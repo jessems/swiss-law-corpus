@@ -4,8 +4,8 @@ sr: "0.631.251.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107"
 title: "Convention douanière du 18 mai 1956 relative à l'importation temporaire pour usage privé des embarcations de plaisance et des aéronefs (avec annexes et protocole de signature)"
 lang: "fr"
-version: "1960-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107/19601025/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1062_1110_1107-19601025-fr-pdf-a.pdf"
+version: "2010-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1062_1110_1107/20100921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1062_1110_1107-20100921-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,30 +22,32 @@ Approuvée par l’Assemblée fédérale le 10 mars 19601
 Instrument de ratification déposé par la Suisse le 7 juillet 1960
 Entrée en vigueur pour la Suisse le 5 octobre 1960
 
-(Etat le 10 août 2004)
+(Etat le 21
+
+septembre 2010)
 
 Préambule
 Les Parties contractantes,
-Considérant l’Accord relatif à l’application provisoire des Projets de Conventions
+considérant l’Accord relatif à l’application provisoire des Projets de Conventions
 internationales douanières sur le tourisme, sur les véhicules routiers commerciaux et
 sur le transport international des marchandises par la route en date, à Genève, du
-16 juin 19492 et, en particulier, l’article V de cet Accord qui prévoit que, dans le cas
-où des conventions mondiales traitant des matières qui font l’objet des Projets de
+16 juin 19492 et, en particulier, l’art. V de cet Accord qui prévoit que, dans le cas où
+des conventions mondiales traitant des matières qui font l’objet des Projets de
 Conventions mis en application provisoire par l’Accord «viendraient à être conclues,
 et à dater du jour de leur entrée en vigueur, tout gouvernement partie à l’Accord, qui
 deviendrait partie à l’une ou à l’autre de ces conventions, sera ipso facto censé avoir
 dénoncé le présent Accord en ce qui concerne le ou les Projets de Conventions
-correspondant à la convention ou aux conventions auxquelles il sera devenu partie»;
-Considérant la Convention sur les facilités douanières en faveur du tourisme3 et la
+correspondant à la convention ou aux conventions auxquelles il sera devenu partie»,
+considérant la Convention sur les facilités douanières en faveur du tourisme3 et la
 Convention douanière relative à l’importation temporaire des véhicules routiers
-privés4, toutes deux en date, à New York, du 4 juin 1954;
-Considérant que, contrairement au Projet de Convention internationale douanière sur
-le tourisme, mis en application provisoire par l’Accord du 16 juin l9495, lesdites
+privés4, toutes deux en date, à New York, du 4 juin 1954,
+considérant que, contrairement au Projet de Convention internationale douanière sur
+le tourisme, mis en application provisoire par l’Accord du 16 juin l949, lesdites
 Conventions ne contiennent aucune disposition relative à l’importation en franchise
 temporaire des aéronefs et des embarcations de plaisance autres que les kayaks et les
-canoës en cours d’usage d’une longueur inférieure à 5,5 m;
-Désireuses de faciliter le développement du tourisme international au moyen d’embarcations de plaisance et d’aéronefs;
-Sont convenues de ce qui suit:
+canoës en cours d’usage d’une longueur inférieure à 5,5 m,
+désireuses de faciliter le développement du tourisme international au moyen d’embarcations de plaisance et d’aéronefs,
+sont convenues de ce qui suit:
 
 RO 1960 1110; FF 1960 I 725
 1
@@ -56,8 +58,6 @@ RO 1960 1085
 RS 0.631.250.21
 4
 RS 0.631.251.4
-5
-[RO 1950 I 97]
 
 1
 
@@ -68,27 +68,27 @@ Régime général
 Chapitre I
 Définitions
 Art. 1
-Aux fins de la présente Convention, on entend
+Aux fins de la présente Convention, on entend:
 a.
 
-Par «droits et taxes d’entrée», non seulement les droits de douane, mais aussi
+par «droits et taxes d’entrée», non seulement les droits de douane, mais aussi
 tous droits et taxes quelconques exigibles du fait de l’importation;
 
 b.
 
-Par «embarcations», tous bateaux de plaisance et embarcations de plaisance,
+par «embarcations», tous bateaux de plaisance et embarcations de plaisance,
 avec ou sans moteur ainsi que leurs pièces de rechange, leurs accessoires
 normaux et leur équipement normal importés avec ces embarcations;
 
 c.
 
-Par «aéronefs», tous aéronefs avec ou sans moteur ainsi que leurs pièces de
+par «aéronefs», tous aéronefs avec ou sans moteur ainsi que leurs pièces de
 rechange, leurs accessoires normaux et leur équipement normal importés
 avec ces aéronefs;
 
 d.
 
-Par «usage privé», l’utilisation d’un aéronef ou d’une embarcation, par le
+par «usage privé», l’utilisation d’un aéronef ou d’une embarcation, par le
 propriétaire ou la personne qui en a la jouissance en location ou à tout autre
 titre, à des fins autres que commerciales et, en particulier, autres que le
 transport de personnes moyennant rémunération, prime ou autre avantage
@@ -97,13 +97,13 @@ sans rémunération;
 
 e.
 
-Par «titre d’importation temporaire», le document douanier permettant
+par «titre d’importation temporaire», le document douanier permettant
 d’identifier l’embarcation ou l’aéronef et de constater la garantie ou la
 consignation des droits et taxes d’entrée;
 
 f.
 
-Par «personnes», à la fois les personnes physiques et les personnes morales,
+par «personnes», à la fois les personnes physiques et les personnes morales,
 à moins que le contraire ne résulte du contexte.
 
 Chapitre II
@@ -111,7 +111,6 @@ Importation temporaire en franchise des droits et taxes d’entrée
 et sans prohibitions ni restrictions d’importation
 Art. 2
 1 Chacune des Parties contractantes admettra temporairement en franchise des droits
-
 et taxes d’entrée, sans prohibitions ni restrictions d’importation, à charge de réexportation et sous les autres conditions prévues par la présente Convention, les embarcations et les aéronefs appartenant à des personnes qui ont leur résidence normale en
 dehors de son territoire et qui sont importés et utilisés pour leur usage privé à
 l’occasion d’une visite temporaire, soit par les propriétaires de ces embarcations ou
@@ -121,7 +120,7 @@ territoire.
 
 temporaire garantissant le paiement des droits et taxes d’entrée et, éventuellement,
 des amendes douanières encourues, sous réserve des dispositions spéciales prévues
-par le paragraphe 4 de l’article 27.
+par le par. 4 de l’art. 27.
 2
 
 Importation temporaire pour usage privé des embarcations
@@ -161,10 +160,10 @@ chaque Partie contractante pourra habiliter des associations, et notamment celle
 sont affiliées à une organisation internationale, à délivrer, soit directement, soit par
 l’intermédiaire d’associations correspondantes, les titres d’importation temporaire
 prévus par la présente Convention.
-
 2 Les titres d’importation temporaire pourront être valables pour un seul pays ou
 
 territoire douanier ou pour plusieurs pays ou territoires douaniers.
+
 3 La durée de validité de ces titres n’excédera pas une année à compter du jour de
 
 leur délivrance.
@@ -186,15 +185,15 @@ figure à l’annexe 1.
 
 res, l’association qui délivre le titre en fera mention sur la couverture et les volets
 d’entrée du carnet.
-3 Les titres d’importation temporaire destinés aux embarcations et valables exclusi-
 
-vement pour le territoire d’une seule Partie contractante pourront être conformes au
+3 Les titres d’importation temporaire destinés aux embarcations et valables exclusivement pour le territoire d’une seule Partie contractante pourront être conformes au
 modèle figurant à l’annexe 3 de la présente Convention. Il sera loisible aux Parties
 contractantes d’utiliser également d’autres documents, conformément à leur législation ou à leur réglementation.
 4 La durée de validité des titres d’importation temporaire autres que ceux délivrés,
 
-conformément à l’article 6, par des associations autorisées sera fixée par chaque
-Partie contractante suivant sa législation ou sa réglementation.
+conformément à l’art. 6, par des associations autorisées sera fixée par chaque Partie
+contractante suivant sa législation ou sa réglementation.
+
 5 Chacune des Parties contractantes transmettra aux autres Parties contractantes, sur
 
 leur demande, les modèles de titres d’importation temporaire valables sur son territoire, autres que ceux figurant aux annexes de la présente Convention.
@@ -215,6 +214,7 @@ Art. 9
 
 embarcations ou aéronefs. Il sera exprimé en unités du système métrique. Lorsqu’il
 s’agit de titres valables pour un seul pays, les autorités douanières de ce pays pourront prescrire l’emploi d’un autre système.
+
 2 La valeur à déclarer sur un titre d’importation temporaire valable pour un seul pays
 
 sera exprimée dans la monnaie de ce pays. La valeur à déclarer sur un carnet de
@@ -230,7 +230,6 @@ de plaisance et des aéronefs
 
 objets et l’outillage constituant l’équipement normal des embarcations ou
 aéronefs n’auront pas à être spécialement déclarés sur les titres d’importation temporaire.
-
 4 Lorsque les autorités douanières l’exigent, les pièces de rechange et accessoires qui
 
 ne sont pas considérés comme constituant l’équipement normal de l’embarcation ou
@@ -280,35 +279,33 @@ réexporté à l’identique, compte tenu de l’usure normale, dans le délai d
 ce titre. Dans le cas d’une embarcation ou d’un aéronef loué, les autorités douanières
 des Parties contractantes auront le droit d’exiger la réexportation de l’embarcation
 ou de l’aéronef au moment où le locataire quitte le pays d’importation temporaire.
-2 La preuve de la réexportation sera fournie par le visa de sortie apposé régulière-
-
-ment sur le titre d’importation temporaire par les autorités douanières du pays où
+2 La preuve de la réexportation sera fournie par le visa de sortie apposé régulièrement sur le titre d’importation temporaire par les autorités douanières du pays où
 l’embarcation ou l’aéronef a été importé temporairement.
-3 Toutefois, les Parties contractantes pourront subordonner la décharge du titre d’importation temporaire délivré pour un aéronef à la preuve de l’arrivée de l’appareil en
+3 Toutefois, les Parties contractantes pourront subordonner la décharge du titre d’im-
+
+portation temporaire délivré pour un aéronef à la preuve de l’arrivée de l’appareil en
 territoire étranger.
-
 Art. 13
-1 Nonobstant l’obligation de réexportation prévue à l’article 12, la réexportation,
 
-en cas d’accident dûment établi, des embarcations et aéronefs gravement endommagés ne sera pas exigée, pourvu qu’ils soient, suivant ce que les autorités douanières
-exigent,
+1 Nonobstant l’obligation de réexportation prévue à l’art. 12, la réexportation, en cas
+
+d’accident dûment établi, des embarcations et aéronefs gravement endommagés ne
+sera pas exigée, pourvu qu’ils soient, suivant ce que les autorités douanières exigent:
 a.
 
-Soumis aux droits et taxes d’entrée dus en l’espèce; ou
+soumis aux droits et taxes d’entrée dus en l’espèce; ou
 
 b.
 
-Abandonnés francs de tous frais au Trésor public du pays d’importation
-temporaire; ou
+abandonnés francs de tous frais au Trésor public du pays d’importation temporaire; ou
 
 c.
 
-Détruits, sous contrôle officiel, aux frais des intéressés, les déchets et les
-pièces récupérées étant soumis aux droits et taxes d’entrée dus en l’espèce.
+détruits, sous contrôle officiel, aux frais des intéressés, les déchets et les pièces récupérées étant soumis aux droits et taxes d’entrée dus en l’espèce.
 
 2 Lorsqu’une embarcation ou un aéronef importé temporairement ne pourra être
-
-réexporté par suite d’une saisie et que cette saisie n’aura pas été pratiquée à la requête de particuliers, l’obligation de réexportation dans le délai de validité du titre
+réexporté par suite d’une saisie et que cette saisie n’aura pas été pratiquée à la
+requête de particuliers, l’obligation de réexportation dans le délai de validité du titre
 d’importation temporaire sera suspendue pendant la durée de la saisie.
 3 Autant que possible, les autorités douanières notifieront à l’association garante les
 
@@ -348,7 +345,7 @@ Art. 17
 Lorsqu’il sera fait usage d’un titre d’importation temporaire comportant des volets
 détachables à chaque passage, chaque constatation d’entrée comportera prise en
 charge du titre par la douane et chaque constatation de sortie ultérieure entraînera
-décharge définitive de ce titre, sous réserve des dispositions de l’article 18.
+décharge définitive de ce titre, sous réserve des dispositions de l’art. 18.
 Art. 18
 Lorsque les autorités douanières d’un pays auront déchargé définitivement et sans
 réserve un titre d’importation temporaire, elles ne pourront plus réclamer à l’association garante le paiement des droits et taxes d’entrée à moins que le certificat de
@@ -396,7 +393,8 @@ Sauf dans le cas où les conditions de l’importation temporaire ne se trouvent
 réalisées, chacune des Parties contractantes autorisera, moyennant telles mesures de
 contrôle qu’elle jugera devoir fixer, le renouvellement des titres d’importation
 temporaire délivrés par les associations autorisées et afférents à des embarcations,
-aéronefs ou pièces détachées importés temporairement sur son territoire. La demande de renouvellement sera présentée par l’association garante.
+aéronefs ou pièces détachées importés temporairement sur son territoire. La
+demande de renouvellement sera présentée par l’association garante.
 
 Chapitre VII
 Régularisation des titres d’importation temporaire
@@ -420,7 +418,7 @@ de plaisance et des aéronefs
 
 trouvent hors du pays d’importation. Si le titre d’importation temporaire n’est pas un
 carnet de passages en douane et s’il n’est pas périmé, ces autorités douanières pourront exiger qu’il leur soit remis à une date antérieure à celle de la constatation de
-présence de l'embarcation ou de l’aéronef en dehors du territoire d’importation
+présence de l’embarcation ou de l’aéronef en dehors du territoire d’importation
 temporaire. S’il s’agit d’un carnet, il sera tenu compte, pour la justification de la
 réexportation de l’embarcation, de l’aéronef ou des pièces détachées, des visas de
 passage apposés par les autorités douanières des pays postérieurement visités.
@@ -442,18 +440,16 @@ douanières de cette Partie effectueront, à la demande de l’association inté
 prise en charge d’un titre de remplacement dont la validité expirera à la date d’expiration de la validité du carnet remplacé. Cette prise en charge annulera la prise en
 charge effectuée antérieurement sur le carnet détruit, perdu ou volé. Si, en vue de la
 réexportation de l’embarcation, de l’aéronef ou des pièces détachées, il est délivré,
-au lieu d’un titre de remplacement, une licence d’exportation ou un document analogue, le visa de sortie apposé sur cette licence ou sur ce document sera accepté
-comme justification de la réexportation.
+au lieu d’un titre de remplacement, une licence d’exportation ou un document analogue, le visa de sortie apposé sur cette licence ou sur ce document sera accepté comme justification de la réexportation.
 4 Lorsqu’une embarcation ou un aéronef est volé après avoir été réexporté du pays
-
 d’importation, sans que la sortie ait été régulièrement constatée sur le titre d’importation temporaire et sans que figurent sur le titre des visas d’entrée apposés par
 les autorités douanières de pays postérieurement visités, ce titre pourra néanmoins
 être régularisé à condition que l’association garante le présente et fournisse des
 preuves du vol qui soient jugées satisfaisantes. Si le titre n’est pas périmé, son dépôt
 pourra être exigé par les autorités douanières.
+
 Art. 25
-Dans les cas visés à l’article 24, les autorités douanières se réservent le droit de
-percevoir une taxe de régularisation.
+Dans les cas visés à l’art. 24, les autorités douanières se réservent le droit de percevoir une taxe de régularisation.
 Art. 26
 Les autorités douanières n’auront pas le droit d’exiger de l’association garante le
 paiement des droits et taxes d’entrée pour une embarcation, un aéronef ou des pièces
@@ -478,16 +474,18 @@ consignera sans retard ou versera à titre provisoire les droits et taxes d’en
 d’un an à compter de la date de la consignation ou du versement provisoire. Pendant
 ce dernier délai, l’association garante pourra encore, en vue de la restitution des
 sommes consignées ou versées, bénéficier des facilités prévues au paragraphe précédent.
+
 3 Pour les pays dont la réglementation ne comporte pas le régime de la consignation
 
 ou du versement provisoire des droits et taxes d’entrée, les perceptions qui seraient
-faites en conformité avec les dispositions du paragraphe précédent auront un caractère définitif, étant entendu que les sommes perçues pourront être remboursées
-lorsque les conditions prévues par le présent article se trouveront remplies.
+faites en conformité avec les dispositions du paragraphe précédent auront un caractère définitif, étant entendu que les sommes perçues pourront être remboursées lorsque
+les conditions prévues par le présent article se trouveront remplies.
 4 En cas de non-décharge d’un titre d’importation temporaire, l’association garante
 
 ne sera pas tenue de verser une somme supérieure au montant des droits et taxes
 d’entrée applicables à l’embarcation, à l’aéronef, ou aux pièces détachées non réexportés, augmenté éventuellement de l’intérêt de retard.
 Art. 28
+
 Les dispositions de la présente Convention n’affectent pas le droit des Parties
 contractantes, en cas de fraude, de contravention ou d’abus, d’intenter des poursuites
 contre les titulaires de titres d’importation temporaire et contre les personnes utilisant ces titres, pour recouvrer les droits et taxes d’entrée ainsi que pour imposer les
@@ -528,30 +526,29 @@ Dispositions finales
 Art. 33
 1 Les pays membres de la Commission économique pour l’Europe et les pays admis
 
-à la Commission à titre consultatif conformément au paragraphe 8 du mandat de
-cette Commission peuvent devenir Parties contractantes à la présente Convention
+à la Commission à titre consultatif conformément au par. 8 du mandat de cette
+Commission peuvent devenir Parties contractantes à la présente Convention:
 a.
 
-En la signant;
+en la signant;
 
 b.
 
-En la ratifiant après l'avoir signée sous réserve de ratification;
+en la ratifiant après l’avoir signée sous réserve de ratification;
 
 c.
 
-En y adhérant.
+en y adhérant.
 
 2 Les pays susceptibles de participer à certains travaux de la Commission économi-
 
-que pour l’Europe en application du paragraphe 11 du mandat de cette Commission
-peuvent devenir Parties contractantes à la présente Convention en y adhérant après
-son entrée en vigueur.
+que pour l’Europe en application du par. 11 du mandat de cette Commission peuvent
+devenir Parties contractantes à la présente Convention en y adhérant après son entrée
+en vigueur.
 3 La Convention sera ouverte à la signature jusqu’au 31 août 1956 inclus. Après
 
 cette date, elle sera ouverte à l’adhésion.
 4 La ratification ou l’adhésion sera effectuée par le dépôt d’un instrument auprès du
-
 Secrétaire général de l’Organisation des Nations Unies.
 
 11
@@ -563,41 +560,48 @@ Régime général
 Art. 34
 1 La présente Convention entrera en vigueur le quatre-vingt-dixième jour après que
 
-cinq des pays mentionnés au paragraphe 1 de l’article 33 l’auront signée sans réserve
-de ratification ou auront déposé leur instrument de ratification ou d’adhésion.
+cinq des pays mentionnés au par. 1 de l’art. 33 l’auront signée sans réserve de ratification ou auront déposé leur instrument de ratification ou d’adhésion.
+
 2 Pour chaque pays qui la ratifiera ou y adhérera après que cinq pays l’auront signée
 
 sans réserve de ratification ou auront déposé leur instrument de ratification ou
 d’adhésion, la présente Convention entrera en vigueur le quatre-vingt-dixième jour
 qui suivra le dépôt de l’instrument de ratification ou d’adhésion dudit pays.
 Art. 35
+
 1 Chaque Partie contractante pourra dénoncer la présente Convention par notification
 
 adressée au Secrétaire général de l’Organisation des Nations Unies.
+
 2 La dénonciation prendra effet quinze mois après la date à laquelle le Secrétaire
 
 général en aura reçu notification.
+
 3 La validité des titres d’importation temporaire délivrés avant la date à laquelle la
 
 dénonciation prendra effet ne sera pas affectée par cette dénonciation et la garantie
 des associations restera effective. Les prolongations accordées dans les conditions
-prévues à l’article 21 de la présente Convention conserveront de même leur validité.
+prévues à l’art. 21 de la présente Convention conserveront de même leur validité.
 Art. 36
-La présente Convention cessera de produire ses effets si, après son entrée en vigueur, le nombre des Parties contractantes est inférieur à cinq pendant une période
+
+La présente Convention cessera de produire ses effets si, après son entrée en
+vigueur, le nombre des Parties contractantes est inférieur à cinq pendant une période
 quelconque de douze mois consécutifs.
 Art. 37
 1 Tout pays pourra, lorsqu’il signera la présente Convention sans réserve de ratifica-
 
-tion ou lors du dépôt de son instrument de ratification ou d’adhésion ou à tout moment ultérieur, déclarer, par notification adressée au Secrétaire général de l’Organisation des Nations Unies, que la présente Convention sera applicable à tout ou
+tion ou lors du dépôt de son instrument de ratification ou d’adhésion ou à tout
+moment ultérieur, déclarer, par notification adressée au Secrétaire général de l’Organisation des Nations Unies, que la présente Convention sera applicable à tout ou
 partie des territoires qu’il représente sur le plan international. La Convention sera
 applicable au territoire ou aux territoires mentionnés dans la notification à dater du
 quatre-vingt-dixième jour après réception de cette notification par le Secrétaire
 général ou, si à ce jour la Convention n’est pas encore entrée en vigueur, à dater de
 son entrée en vigueur.
+
 2 Tout pays qui aura fait, conformément au paragraphe précédent, une déclaration
 
 ayant pour effet de rendre la présente Convention applicable à un territoire qu’il
-représente sur le plan international pourra, conformément à l’article 35, dénoncer la
+représente sur le plan international pourra, conformément à l’art. 35, dénoncer la
 Convention en ce qui concerne ledit territoire.
 
 12
@@ -612,7 +616,6 @@ Art. 38
 
 différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application de la présente Convention sera, autant que possible, réglé
 par voie de négociation entre les Parties en litige.
-
 2 Tout différend qui n’aura pas été réglé par voie de négociation sera soumis à
 
 l’arbitrage si l’une quelconque des Parties contractantes en litige le demande et sera,
@@ -626,19 +629,20 @@ différend sera renvoyé pour décision.
 
 précédent sera obligatoire pour les Parties contractantes en litige.
 Art. 39
+
 1 Chaque Partie contractante pourra, au moment où elle signera ou ratifiera la pré-
 
-sente Convention ou y adhérera, déclarer qu’elle ne se considère pas liée par l’article 38 de la Convention. Les autres Parties contractantes ne seront pas liées par
-l’article 38 envers toute Partie contractante qui aura formulé une telle réserve.
-2 Toute Partie contractante qui aura formulé une réserve conformément au paragra-
+sente Convention ou y adhérera, déclarer qu’elle ne se considère pas liée par l’art. 38
+de la Convention. Les autres Parties contractantes ne seront pas liées par l’art. 38
+envers toute Partie contractante qui aura formulé une telle réserve.
+2 Toute Partie contractante qui aura formulé une réserve conformément au par. 1
 
-phe 1 pourra à tout moment lever cette réserve par une notification adressée au
-Secrétaire général de l’Organisation des Nations Unies.
+pourra à tout moment lever cette réserve par une notification adressée au Secrétaire
+général de l’Organisation des Nations Unies.
 3 Aucune autre réserve à la présente Convention ne sera admise.
 
 Art. 40
 1 Après que la présente Convention aura été en vigueur pendant trois ans, toute
-
 Partie contractante pourra, par notification adressée au Secrétaire général de l’Organisation des Nations Unies, demander la convocation d’une conférence à l’effet de
 reviser la présente Convention. Le Secrétaire général notifiera cette demande à
 toutes les Parties contractantes et convoquera une conférence de revision si, dans un
@@ -651,8 +655,8 @@ dans un délai de trois mois, les propositions qu’elles souhaiteraient voir ex
 par la conférence. Le Secrétaire général communiquera à toutes les Parties contractantes l’ordre du jour provisoire de la conférence, ainsi que le texte de ces propositions, trois mois au moins avant la date d’ouverture de la conférence.
 3 Le Secrétaire général invitera à toute conférence convoquée conformément au
 
-présent article tous les pays visés au paragraphe 1 de l’article 33, ainsi que les pays
-devenus Parties contractantes en application du paragraphe 2 de l’article 33.
+présent article tous les pays visés au par. 1 de l’art. 33, ainsi que les pays devenus
+Parties contractantes en application du par. 2 de l’art. 33.
 13
 
 0.631.251.7
@@ -663,59 +667,64 @@ Art. 41
 1 Toute Partie contractante pourra proposer un ou plusieurs amendements à la pré-
 
 sente Convention. Le texte de tout projet d’amendement sera communiqué au Secrétaire général de l’Organisation des Nations Unies, qui le communiquera à toutes les
-Parties contractantes et le portera à la connaissance des autres pays visés au paragraphe 1 de l’article 33.
+Parties contractantes et le portera à la connaissance des autres pays visés au par. 1 de
+l’art. 33.
+
 2 Tout projet d’amendement qui aura été transmis conformément au paragraphe
 
 précédent sera réputé accepté si aucune Partie contractante ne formule d’objections
 dans un délai de six mois à compter de la date à laquelle le Secrétaire général aura
 transmis le projet d’amendement.
+
 3 Le Secrétaire général adressera le plus tôt possible à toutes les Parties contractantes
 
 une notification pour leur faire savoir si une objection a été formulée contre le projet
 d’amendement. Si une objection a été formulée contre le projet d’amendement,
 l’amendement sera considéré comme n’ayant pas été accepté et sera sans aucun
-effet. En l’absence d’objection,- l’amendement entrera en vigueur pour toutes les
+effet. En l’absence d’objection, l’amendement entrera en vigueur pour toutes les
 Parties contractantes trois mois après l’expiration du délai de six mois visé au paragraphe précédent.
-4 Indépendamment de la procédure d’amendement prévue aux paragraphes 1, 2 et 3
-
-du présent article, les annexes à la présente Convention peuvent être modifiées par
+4 Indépendamment de la procédure d’amendement prévue aux par. 1, 2 et 3 du
+présent article, les annexes à la présente Convention peuvent être modifiées par
 accord entre les administrations compétentes de toutes les Parties contractantes. Le
 Secrétaire général fixera la date d’entrée en vigueur des nouveaux textes résultant de
 telles modifications.
+
 Art. 42
-Outre les notifications prévues aux articles 40 et 41, le Secrétaire général de
-l’Organisation des Nations Unies notifiera aux pays visés au paragraphe 1 de l’article 33, ainsi qu’aux pays devenus Parties contractantes en application du paragraphe 2 de l’article 33,
+Outre les notifications prévues aux art. 40 et 41, le Secrétaire général de
+l’Organisation des Nations Unies notifiera aux pays visés au par. 1 de l’art. 33, ainsi
+qu’aux pays devenus Parties contractantes en application du par. 2 de l’art. 33:
 a.
 
-Les signatures, ratifications et adhésions en vertu de l'article 33;
+les signatures, ratifications et adhésions en vertu de l’art. 33;
 
 b.
 
-Les dates auxquelles la présente Convention entrera en vigueur conformément à l’article 34;
+les dates auxquelles la présente Convention entrera en vigueur conformément à l’art. 34;
 
 c.
 
-Les dénonciations en vertu de l’article 35;
+les dénonciations en vertu de l’art. 35;
 
 d.
 
-L’abrogation de la présente Convention conformément à l’article 36;
+l’abrogation de la présente Convention conformément à l’art. 36;
 
 e.
 
-Les notifications reçues conformément à l’article 37;
+les notifications reçues conformément à l’art. 37;
 
 f.
 
-Les déclarations et notifications reçues conformément aux paragraphes 1 et
-2 de l’article 39;
+les déclarations et notifications reçues conformément aux par. 1 et 2 de l’art.
+39;
 
 g.
 
-L’entrée en vigueur de tout amendement conformément à l’article 41.
+l’entrée en vigueur de tout amendement conformément à l’art. 41.
 
 Art. 43
 Dès qu’un pays qui est Partie contractante à l’Accord relatif à l’application provisoire des Projets de Convention internationales douanières sur le tourisme, sur les
+véhicules routiers commerciaux et sur le transport international des marchandises
 14
 
 Importation temporaire pour usage privé des embarcations
@@ -723,11 +732,11 @@ de plaisance et des aéronefs
 
 0.631.251.7
 
-véhicules routiers commerciaux et sur le transport international des marchandises
-par la route, en date, à Genève, du 16 juin 19496, sera devenu Partie contractante à la
-présente Convention, il prendra les mesures prévues à l’article IV de cet Accord
-pour le dénoncer en ce qui concerne le Projet de Convention internationale douanière sur le tourisme, pour autant que cette dénonciation ne résulte pas déjà ipso
-facto de l’article V de cet Accord.
+par la route, en date, à Genève, du 16 juin 19495, sera devenu Partie contractante à la
+présente Convention, il prendra les mesures prévues à l’art. IV de cet Accord pour le
+dénoncer en ce qui concerne le Projet de Convention internationale douanière sur le
+tourisme, pour autant que cette dénonciation ne résulte pas déjà ipso facto de l’art. V
+de cet Accord.
 Art. 44
 Le Protocole de signature de la présente Convention aura les mêmes force, valeur et
 durée que la Convention elle-même dont il sera considéré comme faisant partie
@@ -735,14 +744,13 @@ intégrante.
 Art. 45
 Après le 31 août 1956, l’original de la présente Convention sera déposé auprès du
 Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des
-copies certifiées conformes à chacun des pays visés aux paragraphes 1 et 2 de
-l’article 33.
+copies certifiées conformes à chacun des pays visés aux par. 1 et 2 de l’art. 33.
 En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présente Convention.
 Fait à Genève, le dix-huit mai mil neuf cent cinquante-six, en un seul exemplaire, en
 langues anglaise et française, les deux textes faisant également foi.
 (Suivent les signatures)
 
-6
+5
 
 [RO 1950 I 97]
 
@@ -791,19 +799,21 @@ Prolongation de la validité du carnet de passages en douane
 la présente annexe.
 La formule est libellée en français. Les mentions qu’elle contient peuvent être répétées en une autre langue.
 2 La personne qui demande la prolongation et l’association garante qui s’occupe de
-
 cette demande se conforment à la procédure indiquée ci-après:
+
 a.
 
 Dès que le titulaire d’un carnet de passages en douane s’aperçoit qu’il est
-contraint de demander une prolongation du délai de validité de son document, il remet avec son carnet, à l’association garante, une demande de prolongation expliquant les circonstances qui l’ont obligé à formuler cette requête. A titre justificatif, il joint à la demande, selon le cas, un certificat
-médical, une attestation de l’atelier de réparation, ou toute autre pièce authentique établissant que la force majeure invoquée est réelle;
+contraint de demander une prolongation du délai de validité de son document, il remet avec son carnet, à l’association garante, une demande de prolongation expliquant les circonstances qui l’ont obligé à formuler cette
+requête. A titre justificatif, il joint à la demande, selon le cas, un certificat
+médical, une attestation de l’atelier de réparation, ou toute autre pièce
+authentique établissant que la force majeure invoquée est réelle;
 
 b.
 
 Si l’association garante estime que la demande de prolongation peut être
-présentée à la douane, elle imprime, au moyen d’un timbre humide, la formule visée au paragraphe 1 sur la couverture du carnet de passages en
-douane, à l’endroit spécialement réservé à cet effet;
+présentée à la douane, elle imprime, au moyen d’un timbre humide, la formule visée au par. 1 sur la couverture du carnet de passages en douane, à
+l’endroit spécialement réservé à cet effet;
 
 c.
 
@@ -820,7 +830,7 @@ Régime général
 
 Pays ......................................................
 
-No...........................................................
+No ...........................................................
 
 Association garante ..............................
 
@@ -829,12 +839,12 @@ Prolongation accordée jusqu’au ............
 La prolongation pour tous les pays
 où ce carnet est valable est demandée
 
-...............................................................
+................................................................
 
 jusqu’au ................................................
 ...............................................................
 (en lettre et en chiffres)
-............................ , le ................ 19 ......
+............................ , le ................ 19 .....
 
 Cachet officiel
 de l’association garante
@@ -845,8 +855,8 @@ de l’association garante
 
 18
 
-...............................................................
-...............................................................
+................................................................
+................................................................
 (en lettre et en chiffres)
 ............................ , le ................ 19 ......
 
@@ -859,7 +869,9 @@ de la douane
 
 d.
 
-La durée de prolongation ne doit pas excéder le délai raisonnablement nécessaire pour terminer le voyage, délai qui ne devrait normalement pas dépasser trois mois à compter de la date de péremption du carnet de passages
+La durée de prolongation ne doit pas excéder le délai raisonnablement
+nécessaire pour terminer le voyage, délai qui ne devrait normalement pas
+dépasser trois mois à compter de la date de péremption du carnet de passages
 en douane;
 
 e.
@@ -892,48 +904,53 @@ Modèle de certificat pour la régularisation des titres d’importation
 temporaire non déchargés, détruits, perdus ou volés
 a. Aéronef
 (Ce certificat doit être rempli soit par une autorité consulaire du pays où le titre
-d’importation temporaire aurait dû être déchargé, soit par une autorité officielle
-[douane, police, maire, huissier, etc.] du pays où l’aéronef a été présenté.)
+d’importation temporaire aurait dû être déchargé, soit par une autorité officielle [douane, police, maire, huissier, etc.] du pays où l’aéronef a été présenté.)
 ................................................................................................................... (nom du pays)
-L’autorité soussignée .........................................................................................................
-............................................................................................................................................
-certifie que ce jour .............................................................. 19................ (préciser la date)
-un aéronef a été présenté à ............................................................................ (lieu et pays)
-par ................................................................................................(nom, prénoms, adresse)
+L’autorité soussignée ...........................................................................................................
+...............................................................................................................................................
+certifie que ce jour .............................................................. 19.............. (préciser la date)
+un aéronef a été présenté à ............................................................................. (lieu et pays)
+par..................................................................................................(nom, prénoms, adresse)
 Il a été constaté que cet aéronef répondait aux caractéristiques suivantes:
-Genre d’aéronef*: ...............................................................................................................
-............................................................................................................................................
-née de construction ............................................................................................................
-Marques de nationalité et d’immatriculation .....................................................................
-Revêtement ou enveloppe: matériau ................................................................................
-couleur ...................................................................................
-Volume, en mètres cubes ou ..............................................................................................
-envergure des ailes, en mètres.............................................................................................
-Moteur(s) (Nombre .............................................................................)
-(Marque ..............................................................................)
-(Numéro(s) .........................................................................)
-Appareil de radio (indiquer la marque et type) ...................................................................
-Divers, notamment les instruments de bord spéciaux.........................................................
-............................................................................................................................................
-............................................................................................................................................
+Genre d’aéronef*: .................................................................................................................
+...............................................................................................................................................
+née de construction ..............................................................................................................
+Marques de nationalité et d’immatriculation .......................................................................
+Revêtement ou enveloppe: matériau ..................................................................................
+couleur.....................................................................................
+Volume, en mètres cubes ou ................................................................................................
+envergure des ailes, en mètres ..............................................................................................
+Moteur(s) (Nombre ..............................................................................)
+(Marque ...............................................................................)
+(Numéro(s) ..........................................................................)
+Appareil de radio (indiquer la marque et type) ....................................................................
+Divers, notamment les instruments de bord spéciaux ..........................................................
+...............................................................................................................................................
+...............................................................................................................................................
+
+Formules
+à adopter
+suivant
+le cas
+
+1re formule
+
+2e formule
+
+Cachet
+
 Cet examen a été effectué sur présentation des titres
 d’importation temporaire ci-après, délivrés, pour
-l’aéronef décrit ci-dessus ...........................................
-Formules
-1re formule
-....................................................................................
-à adopter
+l’aéronef décrit ci-dessus ............................................
+.....................................................................................
 (numéro d’ordre, date et lieu de délivrance du carnet
-suivant
-de passages en douane ou du triptyque, nom de l’orle cas
-ganisme qui l’a délivré)
-Il n’a été présenté aucun titre d’importation tempo2e formule
-raire.
-Fait à ..........................................................................
-le ................................................................................
-Cachet
-Signature(s) ...............................................................
+de passages en douane ou du triptyque, nom de l’organisme qui l’a délivré)
+Il n’a été présenté aucun titre d’importation temporaire.
+Fait à ...........................................................................
+le .................................................................................
+Signature(s) .................................................................
 Qualité du (des) signataire(s) .....................................
+
 * Indiquer le genre d’aéronef (ballon sphérique, ballon dirigeable, aéroplane, amphibie,
 hydro-aéroplane, avion planeur [monoplan, biplan, triplan], autogire, hélicoptère) et,
 le cas échéant, l’appellation donnée par le constructeur.
@@ -948,48 +965,50 @@ Annexe 5
 Page 2
 b. Embarcation de plaisance
 (Ce certificat doit être rempli soit par une autorité consulaire du pays où le titre
-d’importation temporaire aurait dû être déchargé, soit par une autorité officielle
-(douane, police, maire, huissier, etc.) du pays où l’embarcation a été présentée.)
+d’importation temporaire aurait dû être déchargé, soit par une autorité officielle (douane, police, maire, huissier, etc.) du pays où l’embarcation a été présentée.)
 ................................................................................................................... (nom du pays)
-L’autorité soussignée .........................................................................................................
-............................................................................................................................................
-certifie que ce jour .............................................................. 19.............. . (préciser la date)
-une embarcation de plaisance a été présentée à ............................................ (lieu et pays)
-par............................................................................................... (nom, prénoms, adresse)
-Il a été constaté que cette embarcation de plaisance répondait aux caractéristiques suivantes:.................................................................................................................................
-Genre d’embarcation*: .......................................................................................................
-Immatriculée à ............................................................ sous le no ................................... **
+L’autorité soussignée ...........................................................................................................
+...............................................................................................................................................
+certifie que ce jour .............................................................. 19.............. (préciser la date)
+une embarcation de plaisance a été présentée à .............................................(lieu et pays)
+par ................................................................................................ (nom, prénoms, adresse)
+Il a été constaté que cette embarcation de plaisance répondait aux caractéristiques suivantes: ...................................................................................................................................
+Genre d’embarcation*: .........................................................................................................
+Immatriculée à ............................................................ sous le no ....................................**
 Coque
-Matériau ................................................................................................
-Longueur ...............................................................................................
-Largeur extérieure .................................................................................
+Matériau ..................................................................................................
+Longueur .................................................................................................
+Largeur extérieure ...................................................................................
 Moteur
-Marque ..................................................................................................
-Numéro ..................................................................................................
-Nombre de cylindres .............................................................................
-Appareil de radio (indiquer la marque et type)...................................................................
-Divers ................................................................................................................................
-............................................................................................................................................
-............................................................................................................................................
-Cet examen a été effectué sur présentation des titres
-d’importation temporaire ci-après pour l’embarcation décrite ci-dessus .................................................
+Marque ....................................................................................................
+Numéro ....................................................................................................
+Nombre de cylindres ...............................................................................
+Appareil de radio (indiquer la marque et type) ....................................................................
+Divers ...................................................................................................................................
+...............................................................................................................................................
+...............................................................................................................................................
+
 Formules
-1re formule
-....................................................................................
 à adopter
-(numéro d’ordre, date et lieu de délivrance du carnet
 suivant
-de passages en douane ou du triptyque, nom de l’orle cas
-ganisme qui l’a délivré)
-Il n’a été présenté aucun titre d’importation tempo2e formule
-raire.
+le cas
+
+1re formule
+
+2e formule
 
 Cachet
 
-Fait à ..........................................................................
-le ................................................................................
-Signature(s) ...............................................................
-Qualité du (des) signataire(s) ....................................
+Cet examen a été effectué sur présentation des titres
+d’importation temporaire ci-après pour l’embarcation décrite ci-dessus ..................................................
+.....................................................................................
+(numéro d’ordre, date et lieu de délivrance du carnet
+de passages en douane ou du triptyque, nom de l’organisme qui l’a délivré)
+Il n’a été présenté aucun titre d’importation temporaire.
+Fait à ...........................................................................
+le .................................................................................
+Signature(s) .................................................................
+Qualité du (des) signataire(s) .....................................
 
 * Indiquer le genre: bateau à rames ou à pagaies (de tourisme ou de compétition) avec ou
 sans moteur auxiliaire; canoë, kayac, avec ou sans moteur auxiliaire; bateau à voile avec
@@ -1007,15 +1026,15 @@ hélicoptère) et, le cas échéant, l’appellation donnée par le constructeur
 
 Ce carnet peut être utilisé dans les pays suivants:
 
-et portant les marques de nationalité et d’immatriculation suivantes .....................................................................................................................
+et portant les marques de nationalité et d’immatriculation suivantes ...................................................................................................................
 
-Pour un* ......................................................................... immatricule en** .........................................................................................................
+Pour un* ......................................................................... immatricule en** ........................................................................................................
 
 (en lettres majuscules)
 
-Titulaire ........................................................... Résidence normale ou siège d’exploitation ................................................................................
+Titulaire ........................................................... Résidence normale ou siège d’exploitation ..............................................................................
 
-délivré par................................................................................................................................................................................................................
+délivré par ............................................................................................................................................................................................................
 
 sous réserve que le titulaire ne cesse de remplir, pendant cette période, les conditions prévues par les lois et règlements de douane
 des pays visités,
@@ -1029,7 +1048,7 @@ Page 1
 
 0.631.251.7
 
-Valable une année, soit jusqu’au ................................................................................................................................................................. inclus,
+Valable une année, soit jusqu’au ............................................................................................................................................................... inclus,
 
 no
 
@@ -1041,46 +1060,50 @@ Carnet de passages en douane pour aéronef
 
 Importation temporaire pour usage privé des embarcations de plaisance et des aéronefs
 
+Annexe 1
+Page 2
+
+Régime général
+
+Signature du titulaire:
+
+Signature du secrétaire général
+de l’organisation internationale:
+
+Signature du délégué de l’association
+qui délivre le carnet:
+
+à charge pour le titulaire de réexporter l’aéronef dans le délai de validité imparti et de se conformer aux lois et règlements de douane sur l’importation temporaire des aéronefs dans les pays visités, sous la garantie, dans chaque pays où le document est valable, de l’association agréée, affiliée à l’organisation internationale soussignée. A l’expiration, le carnet doit être retourné à l’association qui l’a délivré.
+
 * Voir renvoi ( * ) au recto de la feuille de couverture.
 
 22
 
 Prolongation de la validité
 
-Annexe 1
-Page 2
-
-Régime général
-
 Délivré à .................................................................. le ......................................................... 19................,
-à charge pour le titulaire de réexporter l’aéronef dans le délai de validité imparti et de se conformer aux lois et règlements de douane sur l’importation temporaire des aéronefs dans les pays visités, sous la garantie, dans chaque pays où le document est valable, de l’association agréée, affiliée à l’organisation internationale soussignée. A l’expiration, le carnet doit être retourné à l’association qui l’a délivré.
-Signature du titulaire:
-Signature du secrétaire général
-Signature du délégué de l’association
-de l’organisation internationale:
-qui délivre le carnet:
 
-7 Genre d’aéronef* ....................................................................................
-8 Année de construction ...........................................................................
-9 Marques de nationalité et d’immatriculation .........................................
-10 Valeur de l’aéronef ................................................................................
-11 Poids de l’aéronef à vide ........................................................................
-12 Revêtement ou enveloppe: matériau ....................................................
+7 Genre d’aéronef* .....................................................................................
+8 Année de construction ............................................................................
+9 Marques de nationalité et d’immatriculation ..........................................
+10 Valeur de l’aéronef .................................................................................
+11 Poids de l’aéronef à vide .........................................................................
+12 Revêtement ou enveloppe: matériau .....................................................
 13
-couleur ......................................................
+couleur .......................................................
 14 Volume en mètres cubes ou
-15 envergure des ailes en mètres ................................................................
-16 Moteur(s) (Nombre .................................................)
+15 envergure des ailes en mètres .................................................................
+16 Moteur(s) (Nombre ................................................. )
 17
-(Marque ..................................................)
+(Marque .................................................. )
 18
-(Numéro(s) .............................................)
+(Numéro(s) ............................................. )
 19 Appareil de radio (indiquer la marque et le type) ..................................
-................................................................................................................
+..................................................................................................................
 20 Divers, notamment les instruments de bord spéciaux ............................
-................................................................................................................
-21 ................................................................................................................
-22 ................................................................................................................
+..................................................................................................................
+21 ..................................................................................................................
+22 ..................................................................................................................
 
 Signalement de l’aéronef
 
@@ -1108,7 +1131,7 @@ de douane
 
 1
 
-_______________________________________________
+________________________________________________
 
 8 Signature de l’agent de la douane:
 
@@ -1145,7 +1168,7 @@ ci-contre aux lignes 29 et 30.
 _________________________________________________
 
 28 Signature de l’agent de la douane:
-________________________________________________
+_________________________________________________
 
 Timbre du bureau
 de douane
@@ -1166,9 +1189,9 @@ de douane
 13 couleur ................................................................................
 14 Volumes en mètres cubes ou ..............................................
 15 envergures des ailes en mètres ...........................................
-16 Moteur(s) (Nombre .........................................)
-17 Moteur(s) (Marque..........................................)
-18 Moteur(s) (Numéro(s) .....................................)
+16 Moteur(s) (Nombre ......................................... )
+17 Moteur(s) (Marque .......................................... )
+18 Moteur(s) (Numéro(s) ..................................... )
 19 Appareil de radio (indiquer la marque et le type)
 .............................................................................................
 20 Divers, notamment les instruments de bord spéciaux
@@ -1200,7 +1223,7 @@ de douane
 13 couleur ..............................................................................
 14 Volumes en mètres cubes ou ............................................
 15 envergure des ailes en mètres ...........................................
-16 Moteur(s) (Nombre......................................... )
+16 Moteur(s) (Nombre ......................................... )
 17 Moteur(s) (Marque ......................................... )
 18 Moteur(s) (Numéro(s) .................................... )
 19 Appareil de radio (indiquer la marque et le type)
@@ -1239,7 +1262,7 @@ verso pendant son séjour hors de*
 ............................................................................................
 
 Signature du titulaire .........................................................
-______________________________________________
+_____________________________________________
 (On pourrait faire figurer ici une copie de la déclaration
 faite lors de l’exploitation)
 * Pays d’origine
@@ -1259,7 +1282,7 @@ l’étranger, ou biffer les mots en italique.
 ............................................................................................
 ............................................................................................
 ............................................................................................
-______________________________________________
+_____________________________________________
 
 Date ...................................................................................
 
@@ -1314,7 +1337,7 @@ de douane
 
 2
 
-_______________________________________________
+________________________________________________
 
 8 Signature de l’agent de la douane:
 
@@ -1351,7 +1374,7 @@ de sortie ci-contre aux lignes 29 et 30.
 __________________________________________________
 
 28 Signature de l’agent de la douane:
-________________________________________________
+_________________________________________________
 
 Timbre du bureau
 de douane
@@ -1372,9 +1395,9 @@ de douane
 13 couleur ................................................................................
 14 Volumes en mètres cubes ou ..............................................
 15 envergure des ailes en mètres .............................................
-16 Moteur(s) (Nombre .........................................)
-17 Moteur(s) (Marque..........................................)
-18 Moteur(s) (Numéro(s) .....................................)
+16 Moteur(s) (Nombre ......................................... )
+17 Moteur(s) (Marque .......................................... )
+18 Moteur(s) (Numéro(s) ..................................... )
 19 Appareil de radio (indiquer la marque et le type)
 .............................................................................................
 20 Divers, notamment les instruments de bord spéciaux
@@ -1406,9 +1429,9 @@ de douane
 13 couleur ..............................................................................
 14 Volumes en mètres cubes ou ............................................
 15 envergure des ailes en mètres ...........................................
-16 Moteur(s) (Nombre......................................... )
+16 Moteur(s) (Nombre ......................................... )
 17 Moteur(s) (Marque ......................................... )
-18 Moteur(s) (Numéro(s) .................................... )
+18 Moteur(s) (Numéro(s)..................................... )
 19 Appareil de radio (indiquer la marque et le type)
 ...........................................................................................
 20 Divers, notamment les instruments de bord spéciaux
@@ -1462,17 +1485,17 @@ Ce carnet peut être utilisé dans les pays suivants:
 
 Pour une embarcation immatriculée à ...................................................................... sous le no ..........................................................................*
 
-.................................................................................................................................................................................................................................
+.............................................................................................................................................................................................................................
 
 (en lettres majuscules)
 
-Résidence normale ou siège d’exploitation ............................................................................................................................................................
+Résidence normale ou siège d’exploitation .........................................................................................................................................................
 
 (en lettres majuscules)
 
-Titulaire ..................................................................................................................................................................................................................
+Titulaire ...............................................................................................................................................................................................................
 
-Délivré par ..............................................................................................................................................................................................................
+Délivré par ..........................................................................................................................................................................................................
 
 sous réserve que le titulaire ne cesse de remplir, pendant cette période, les conditions prévues par les lois et règlements de douane
 des pays visités,
@@ -1488,7 +1511,7 @@ Page 1
 
 Régime général
 
-Valable une année, soit jusqu’au ................................................................................................................................................................ inclus,
+Valable une année, soit jusqu’au .............................................................................................................................................................. inclus,
 
 no
 
@@ -1508,6 +1531,12 @@ Annexe 2 – Page 2
 
 0.631.251.7
 
+Signature du secrétaire général
+de l’organisation internationale:
+
+Signature du délégué de l’association
+qui délivre le carnet:
+
 29
 
 * Indiquer le genre: bateau à rames ou à pagaies (de tourisme ou de compétition) avec ou sans moteur auxiliaire; canoë, kayac, avec ou sans moteur auxiliaire,
@@ -1515,38 +1544,36 @@ bateau à voile, avec ou sans moteur (auxiliaire ou fixe); canot ou bateau à mo
 d’un moteur à essence ou Diesel.
 ** A défaut de numéro d’immatriculation, indiquer le nom ou le signe distinctif.
 
-Délivré à .................................................................., le ......................................................... 19................,
+Signature du titulaire:
+
 à charge pour le titulaire de réexporter l’embarcation dans le délai de validité imparti et de se conformer aux lois et règlements de douane sur l’importation
 temporaire des embarcations dans les pays visités, sous la garantie, dans chaque pays où le document est valable, de l’association agréée, affiliée à l’organisation internationale soussignée. A l’expiration, le carnet doit être retourné à l’association qui l’a délivré.
-Signature du titulaire:
-Signature du secrétaire général
-Signature du délégué de l’association
-de l’organisation internationale:
-qui délivre le carnet:
+
+Délivré à .................................................................., le ......................................................... 19................,
 
 9 Coque
-Matériau ............................................................................
+Matériau .............................................................................
 10
-Longueur ..........................................................................
+Longueur ............................................................................
 11
-Largeur extérieure ............................................................
+Largeur extérieure .............................................................
 12 Moteur
-Marque ..............................................................................
+Marque ...............................................................................
 13
-Numéro .............................................................................
+Numéro ..............................................................................
 14
 Nombre de cylindres .........................................................
 15 Appareil de radio (indiquer la marque et le type) ..................................
-................................................................................................................
-16 Divers ....................................................................................................
-17 ................................................................................................................
-18 ................................................................................................................
-19 Poids net de l’embarcation en kg ...........................................................
-20 Valeur de l’embarcation ........................................................................
+..................................................................................................................
+16 Divers ......................................................................................................
+17 ..................................................................................................................
+18 ..................................................................................................................
+19 Poids net de l’embarcation en kg ............................................................
+20 Valeur de l’embarcation .........................................................................
 
 (ville)
 
-7 Genre d’embarcation* ............................................................................
+7 Genre d’embarcation* .............................................................................
 8 Immatriculée à ................................ sous le no ...................................**
 
 Signalement de l’embarcation
@@ -1554,8 +1581,6 @@ Signalement de l’embarcation
 (Page 2 de la couverture)
 
 Importation temporaire pour usage privé des embarcations de plaisance et des aéronefs
-
-8 Signature de l’agent de la douane:
 
 Timbre du bureau
 de douane
@@ -1595,7 +1620,7 @@ de douane
 4 Délivré par ..........................................................................
 5 Titulaire (en lettres majuscules) .........................................
 6 Résidence normale (en lettres majuscules) ........................
-7 Genre d’embarcation*.........................................................
+7 Genre d’embarcation* .........................................................
 8 Immatriculée à .......................................................... sous
 (Ville)
 (Pays)
@@ -1630,7 +1655,7 @@ Annexe 2 – Page 3
 Régime général
 
 25 Signature de l’agent de la douane:
-_________________________________________________
+__________________________________________________
 
 24
 
@@ -1678,7 +1703,9 @@ Nombre de cylindres ....................................
 
 9 La sortie de .......................................................................
 
-________________________________________________
+_________________________________________________
+
+8 Signature de l’agent de la douane:
 
 7
 
@@ -1763,9 +1790,9 @@ _______________________________________
 
 Garantie par ............................................................................
 Délivré par ..............................................................................
-Titulaire ........................................................... ) (en lettres
-Résidence normale .......................................... ) majuscules)
-Genre d’embarcation*.............................................................
+Titulaire ............................................................) (en lettres
+Résidence normale ...........................................) majuscules)
+Genre d’embarcation* .............................................................
 Immatriculée à .............................................................. sous
 (Ville)
 (Pays)
@@ -1812,9 +1839,9 @@ _________________________________________
 
 Garantie par ............................................................................
 Délivré par ..............................................................................
-Titulaire ........................................................... ) (en lettres)
-Résidence normale .......................................... ) (majuscules)
-Genre d’embarcation*.............................................................
+Titulaire ............................................................) (en lettres)
+Résidence normale ...........................................) (majuscules)
+Genre d’embarcation* .............................................................
 Immatriculée à .............................................................. sous
 (Ville)
 (Pays)
@@ -1867,7 +1894,7 @@ par le bureau de ...............................................................
 Signature de l’agent de la douane:
 Ne pas omettrais de remplir de la même façon la partie
 correspondante des volets nos 1 et 2.
-__________________________________________________
+___________________________________________________
 
 Timbre
 du bureau
@@ -1909,8 +1936,8 @@ _______________________________________
 
 Garantie par .............................................................................
 Délivré par ..............................................................................
-Titulaire ............................................................) (en lettres
-Résidence normale ...........................................) majuscules)
+Titulaire ............................................................ ) (en lettres
+Résidence normale ........................................... ) majuscules)
 Genre d’embarcation*..............................................................
 Immatriculée à .............................................................. sous
 (Ville)
@@ -1946,7 +1973,7 @@ Signature du titulaire .........................................................
 Signature du secrétaire
 de l’association garante ..........................................................
 
-......................................................, le ...................... 19..........
+......................................................, le ...................... 19 ..........
 
 35
 
@@ -2003,7 +2030,7 @@ par le bureau de ...............................................................
 Signature de l’agent de la douane:
 Ne pas omettre de remplir de la même façon la partie
 correspondante des volets nos 1 et 3.
-_________________________________________________
+__________________________________________________
 
 Timbre
 du bureau
@@ -2026,9 +2053,7 @@ les soussignés, dûment autorisés, font les déclarations suivantes:
 Partie contractante estime ne pouvoir dispenser certains aéronefs
 commerciaux de carnets de passages en douane, les dispositions de la présente
 Convention s’appliquent mutatis mutandis.
-
 2 Les dispositions de la présente Convention déterminent des facilités minimales. Il
-
 n’est pas dans l’intention des Parties contractantes de restreindre les facilités plus
 grandes que certaines d’entre elles accordent ou pourraient accorder en ce qui
 concerne l’importation temporaire des embarcations de plaisance et des aéronefs.
@@ -2047,7 +2072,7 @@ non-décharge des titres d’importation temporaire prévus par la Convention;
 b.
 
 Le transfert des devises lorsqu’il y a restitution des droits ou taxes d’entrée
-en conformité des dispositions de l’article 27 de la Convention;
+en conformité des dispositions de l’art. 27 de la Convention;
 et
 
 c.
@@ -2067,12 +2092,13 @@ langues anglaise et française, les deux textes faisant également foi.
 
 Régime général
 
-Champ d’application de la convention le 3 mai 2004
+Champ d’application le 21 septembre 20106
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
 Algérie*
 Allemagne
@@ -2094,9 +2120,10 @@ Jamaïque
 Luxembourg
 Malte
 Maurice
-Pays-Bas
+Monténégro
+Pays-Basb
 Antilles néerlandaises
-Arubab
+Arubac
 Portugal
 Royaume-Uni
 Gibraltar
@@ -2105,10 +2132,11 @@ Ile de Man
 Iles Falkland
 Jersey
 Montserrat
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et
+dépendances (Ascension
+et Tristan da Cunha)
 Salomon, Iles
-Serbie-et-Monténégro
+Serbie
 Sierra Leone
 
 31 octobre
@@ -2146,6 +2174,7 @@ Sierra Leone
 13 octobre
 3 mai
 18 juillet
+23 octobre
 27 juillet
 27 juillet
 27 juillet
@@ -2173,6 +2202,7 @@ Sierra Leone
 1964
 1966 S
 1969 S
+2006 S
 1960
 1960 A
 1960 A
@@ -2200,6 +2230,7 @@ Sierra Leone
 11 janvier
 21 septembre
 12 mars
+3 juin
 25 octobre
 25 octobre
 25 octobre
@@ -2227,6 +2258,7 @@ Sierra Leone
 1965
 1964
 1968
+2006
 1960
 1960
 1960
@@ -2259,9 +2291,15 @@ Sierra Leone
 1992
 1961
 
+6
+
 38
 
 Entrée en vigueur
+
+RO 1960 1135, 1975 470, 1983 151, 2004 3671 et 2010 4133.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.631.251.7
 
@@ -2272,7 +2310,8 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
 Slovénie
 Suède
@@ -2283,6 +2322,12 @@ Trinité-et-Tobago
 16 janvier
 7 juillet
 11 avril
+
+*
+a
+
+b
+c
 
 Entrée en vigueur
 
@@ -2301,23 +2346,22 @@ Entrée en vigueur
 1960
 1962
 
-*
-
 Réserves et déclarations, voir ci-après.
 Du 10 août 1960 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.Champ d’application de la
-convention le 1er juillet 1982
-b Au 1er janvier 1986 l'île d'Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n'affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume.
-
-a
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Pour le Royaume en Europe.
+Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis
+son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 Réserves et déclarations
 Algérie
-L’Algérie ne se considère pas liée par les dispositions relatives à l’arbitrage obligatoire de l’article 38 de la convention.
+L’Algérie ne se considère pas liée par les dispositions relatives à l’arbitrage obligatoire de l’art. 38 de la convention.
 Espagne
-L’Espagne ne se considère pas liée par l’article 38 de la convention.
+L’Espagne ne se considère pas liée par l’art. 38 de la convention.
 Suisse
 La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière7.
 
