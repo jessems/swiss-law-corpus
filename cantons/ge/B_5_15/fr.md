@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/175941/fr"
+version: "2010-09-21"
+source: "https://www.lexfind.ch/tolv/175942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -806,8 +806,8 @@ Art. 14(2) Principe
 1 Le Conseil d’Etat est autorisé à adapter au coût de la vie les traitements prévus aux articles 2 et 3 selon les modalités ci-après. (15)
 Indexation annuelle
 
-2 A cette fin, il est autorisé à modifier à la fin de chaque année, pour l'année suivante, les traitements en les adaptant proportionnellement à l’évolution de l’indice genevois des prix à la
-consommation, calculée sur la base de la différence entre l’indice du mois de novembre de l’année précédente et celui du mois de novembre de l'année en cours.(23)
+2 A cette fin, il est autorisé à modifier à la fin de chaque année, pour l'année suivante, les traitements en les adaptant proportionnellement à l'évolution de l'indice genevois des prix à la
+consommation, calculée sur la base de la différence entre l'indice du mois d'octobre de l'année précédente et celui du mois d'octobre de l'année en cours.(36)
 3 L'échelle prévue par la présente loi correspond à celle en vigueur dès le 31 décembre 2007; l'indexation porte sur le traitement minimum de la classe 4, position 0; les écarts, puis les
 augmentations annuelles, sont fixés conformément à l'article 2, alinéa 2. Ces majorations ne peuvent toutefois excéder 15% du total des montants déterminés par la présente loi.(29)
 4 Le Conseil d'Etat verse en outre, afin d'assurer la compensation intégrale du renchérissement, une allocation unique dite de vie chère, au début de chaque année, aux membres du
@@ -965,6 +965,8 @@ l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ai
 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire.
 4 Lorsqu'une institution de prévoyance de droit public cantonale fixe le traitement déterminant de ses assurés en référence à l'échelle des traitements des membres du personnel de
 l'Etat, celui-ci s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi.
+5 L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année
+précédente et celui du mois d’octobre de l'année en cours.(36)
 
 RSG
 
@@ -1064,6 +1066,7 @@ vigueur
 18.03.2010
 18.05.2010
 27.05.2010
+28.05.2010
 
 25.08.2009
 01.06.2010
@@ -1071,6 +1074,7 @@ vigueur
 01.06.2010
 18.05.2010
 01.06.2010
+21.09.2010
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1120,3 +1124,4 @@ a. : 17/4, 19
 33. n.t. : 1
 34. n.t. : rectification selon 7C/1, B 2 05 (25/1)
 35. n.t. : rectification selon 216A/3a, B 1 01 (1)
+36. n. : 46/5; n.t. : 14/2
