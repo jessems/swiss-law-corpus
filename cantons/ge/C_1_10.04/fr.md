@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2010-06-09"
-source: "https://www.lexfind.ch/tolv/174371/fr"
+version: "2010-09-23"
+source: "https://www.lexfind.ch/tolv/174372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -102,12 +102,12 @@ Art. 10 Durée
 Chapitre IV Veille stratégique et coordination
 Art. 11 Commission cantonale pour l'éducation et l'enseignement artistiques
 1 Dans l'accomplissement de ses tâches dans le secteur concerné, le Conseil d'Etat est assisté par une commission consultative et de préavis.
-2 La commission se compose de 18 membres.
+2 La commission se compose de 19 membres. (1)
 3 En font partie :
 a) la conseillère ou le conseiller d'Etat chargé du département ou son représentant, qui la préside;
 b) 1 membre de la direction du service cantonal de la culture;
 c) 4 membres des organismes accrédités, représentant les différents domaines, désignés par la confédération des écoles genevoises de musique;
-d) 1 représentant de l'Association du personnel enseignant, administratif et technique de la confédération des écoles genevoises de musique;
+d) 2 représentants de l'Association du personnel enseignant, administratif et technique de la Confédération des écoles genevoises de musique; (1)
 e) 2 représentants de l'Association des parents d'élèves et des élèves majeurs des écoles genevoises de musique;
 f) 1 représentant de la section cantonale de l'Association suisse des écoles de musique;
 g) 2 représentants de la commission de liaison musique des degrés d'enseignement;
@@ -167,10 +167,17 @@ C 1 10.04
 
 R d’application de l’article 16 de la loi sur l’instruction publique
 
-Modification : néant
-
 Date d'adoption
-09.06.2010
 
 Entrée en vigueur
+
 09.06.2010
+
+09.06.2010
+
+15.09.2010
+
+23.09.2010
+
+Modifications :
+1. n.t. : 11/2, 11/3d
