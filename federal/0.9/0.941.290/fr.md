@@ -4,8 +4,8 @@ sr: "0.941.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145"
 title: "Convention du 12 octobre 1955 instituant une Organisation internationale de Métrologie légale"
 lang: "fr"
-version: "2003-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20030918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20030918-fr-pdf-a.pdf"
+version: "2010-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20100924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20100924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Instrument de ratification déposé par la Suisse le 9 octobre 1956
 Entrée en vigueur pour la Suisse le 28 mai 1958
 Amendée avec effet au 18 janvier 1968
 
-(Etat le 13 janvier 2004)
+(Etat le 24
+
+septembre 2010)
 
 Les Etats parties à la présente Convention,
 désireux de résoudre sur le plan international les problèmes techniques et administratifs posés par l’emploi des instruments de mesure et
@@ -39,7 +41,7 @@ Cette organisation a pour objet:
 
 de former un centre de documentation et d’information:
 – d’une part, sur les différents services nationaux s’occupant de la vérification et du contrôle des instruments de mesure soumis ou pouvant être
-soumis à une réglementation légale;
+soumis à une réglementation légale,
 – d’autre part, sur lesdits instruments de mesure envisagés du point de
 vue de leur conception, de leur construction et de leur utilisation;
 
@@ -96,15 +98,15 @@ Art. III
 L’Organisation comprend:
 –
 
-une Conférence internationale de Métrologie légale,
+une Conférence internationale de Métrologie légale;
 
 –
 
-un Comité international de Métrologie légale,
+un Comité international de Métrologie légale;
 
 –
 
-un Bureau international de Métrologie légale,
+un Bureau international de Métrologie légale;
 
 dont il est traité ci-après.
 Conférence internationale de Métrologie légale
@@ -558,7 +560,7 @@ la présente Convention ou y adhérer sans accepter également cet amendement.
 Art. XL
 La présente Convention sera rédigée en langue française en un seul original, qui sera
 déposé dans les archives du Gouvernement de la République française qui en délivrera des copies certifiées conformes à tous les Gouvernements signataires et adhérents.
-En foi de quoi les plénipotentiaires ci-après, dont les pouvoirs ont été reconnus en
+En foi de quoi, les plénipotentiaires ci-après, dont les pouvoirs ont été reconnus en
 bonne et due forme, ont signé la présente Convention.
 Fait à Paris le 12 octobre 1955
 (Suivent les signatures)
@@ -569,7 +571,7 @@ Fait à Paris le 12 octobre 1955
 
 Commerce
 
-Champ d’application de la convention le 18 septembre 2003
+Champ d’application le 24 septembre 20101
 Etats parties
 
 Ratification
@@ -613,11 +615,6 @@ Japon
 Kazakhstan
 Liban
 Macédoine
-Maroc
-Monaco
-Norvège
-Nouvelle-Zélande
-Pakistan
 
 11 août
 15 novembre
@@ -657,11 +654,8 @@ Pakistan
 14 décembre
 6 novembre
 11 août
-18 septembre
-9 août
-28 avril
-27 août
-12 juillet
+
+1
 
 14
 
@@ -705,11 +699,6 @@ Entrée en vigueur
 1994 A
 1962 A
 1994 A
-1958 A
-1956
-1958
-2003 A
-1973 A
 
 10 septembre
 15 décembre
@@ -749,11 +738,11 @@ Entrée en vigueur
 13 janvier
 6 décembre
 10 septembre
-18 octobre
-28 mai
-28 mai
-26 septembre
-11 août
+
+RO 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987,
+2004 295 et 2010 4477.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 1998
 2001
@@ -793,23 +782,23 @@ Entrée en vigueur
 1995
 1962
 1994
-1958
-1958
-1958
-2003
-1973
 
 0.941.290
 
 Organisation internationale de Métrologie légale
+
+Entrée en vigueur
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Maroc
+Monaco
+Norvège
+Nouvelle-Zélande
+Pakistan
 Pays-Bas
 Territoires outre-mer du
 Royaume des Pays-Bas
@@ -823,23 +812,43 @@ Iles Turques et Caïques
 Iles Vierges britanniques
 Montserrat
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Sri Lanka
 Suède
 Suisse
 Tanzanie
+Turquie
 Venezuela
 Vietnam
-Zambie
 
+18 septembre
+9 août
+28 avril
+27 août
+12 juillet
 12 juin
 
+1958 A
+1956
+1958
+2003 A
+1973 A
 1958
 
+18 octobre
+28 mai
+28 mai
+26 septembre
+11 août
 12 juillet
 
+1958
+1958
+1958
+2003
+1973
 1958
 
 12 juin
@@ -860,9 +869,9 @@ Zambie
 11 juillet
 9 octobre
 29 août
+1er juin
 25 juillet
 25 août
-10 décembre
 
 1958 A
 1957
@@ -882,9 +891,9 @@ Zambie
 1958
 1956
 1979 A
+2005 A
 1960 A
 2003 A
-1990 A
 
 12 juillet
 28 mai
@@ -904,9 +913,9 @@ Zambie
 10 août
 28 mai
 28 septembre
+1er juillet
 24 août
 24 septembre
-9 janvier
 
 1958
 1958
@@ -926,9 +935,9 @@ Zambie
 1958
 1958
 1979
+2005
 1960
 2003
-1991
 
 15
 

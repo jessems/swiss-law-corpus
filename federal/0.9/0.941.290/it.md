@@ -4,13 +4,14 @@ sr: "0.941.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145"
 title: "Convenzione del 12 ottobre 1955 istitutiva di un'Organizzazione internazionale di metrologia legale"
 lang: "it"
-version: "2003-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20030918/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20030918-it-pdf-a.pdf"
+version: "2010-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20100924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20100924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.941.290
 Traduzione1
+
+0.941.290
 
 Convenzione
 istitutiva di un’Organizzazione internazionale
@@ -21,7 +22,7 @@ Strumento di ratificazione depositato dalla Svizzera il 9 ottobre 1956
 Entrata in vigore per la Svizzera il 28 maggio 1958
 Modificata con effetto a contare dal 18 gennaio 1968
 
-(Stato 13 gennaio 2004)
+(Stato 24 settembre 2010)
 
 Gli Stati partecipanti alla presente convenzione,
 animati dal desiderio di risolvere sul piano internazionale i problemi tecnici e amministrativi posti dall’uso degli strumenti di misura e
@@ -51,9 +52,10 @@ presente Raccolta.
 1
 
 0.941.290
-2.
 
 Commercio
+
+2.
 
 tradurre e pubblicare i testi delle prescrizioni legali sugli strumenti di misura
 e il loro uso, in vigore nei diversi Stati, con tutti i commenti, fondati sui relativi diritti costituzionali e amministrativi, necessari per comprendere
@@ -121,7 +123,7 @@ le decisioni relative,
 garantire la costituzione degli organi direttivi incaricati di eseguire i lavori
 dell’Organizzazione;
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 3.
 
@@ -203,7 +205,7 @@ le discussioni.
 
 4
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 0.941.290
 
@@ -282,7 +284,7 @@ Comitato ne stabilisce l’importo.
 Il direttore dell’Ufficio assume la segreteria di detti gruppi di lavoro o di periti.
 6
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 0.941.290
 
@@ -367,7 +369,7 @@ Il direttore dell’Ufficio è autorizzato ad assumere e a pagare, di sua propri
 le spese d’esercizio dell’Organizzazione.
 8
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 0.941.290
 
@@ -467,7 +469,7 @@ per gli altri membri.
 
 10
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 0.941.290
 
@@ -542,7 +544,7 @@ scopo.
 
 12
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 0.941.290
 
@@ -577,94 +579,94 @@ Fatto a Parigi, il 12 ottobre 1955.
 
 Commercio
 
-Campo di applicazione dell’accordo il 18 settembre 2003
+Campo d'applicazione il 24 settebre 20102
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
-15 novembre
 Algeria
-26 giugno
 Arabia Saudita
-19 ottobre
 Australia
-18 agosto
 Austria
-27 giugno
 Belarus
-30 dicembre
 Belgio
-10 novembre
 Brasile
-17 gennaio
 Bulgaria
-4 giugno
 Camerun
-21 settembre
+Ceca, Repubblica
 Cina
-26 marzo
 Cipro
-19 giugno
 Corea (Nord)
-9 maggio
 Corea (Sud)
-2 maggio
 Cuba
-30 ottobre
 Danimarca
-11 febbraio
 Egitto
-28 luglio
 Etiopia
-8 gennaio
 Finlandia
-28 aprile
 Francia
-23 aprile
 Territori d'oltre mare
-23 aprile
 Germania
-8 dicembre
 Giappone
-16 maggio
 Grecia
-26 giugno
 Guinea
-5 marzo
 India
-27 ottobre
 Indonesia
-30 settembre
 Iran
-30 settembre
 Irlanda
-5 marzo
 Israele
-7 luglio
 Italia
-28 ottobre
 Kazakstan
-14 dicembre
 Libano
-6 novembre
 Macedonia
-11 agosto
 Marocco
-18 settembre
 Monaco
-9 agosto
 Norvegia
-28 aprile
 Nuova Zelanda
+
+15 novembre
+26 giugno
+19 ottobre
+18 agosto
+27 giugno
+30 dicembre
+10 novembre
+17 gennaio
+4 giugno
+21 settembre
+13 gennaio
+26 marzo
+19 giugno
+9 maggio
+2 maggio
+30 ottobre
+11 febbraio
+28 luglio
+8 gennaio
+28 aprile
+23 aprile
+23 aprile
+8 dicembre
+16 maggio
+26 giugno
+5 marzo
+27 ottobre
+30 settembre
+30 settembre
+5 marzo
+7 luglio
+28 ottobre
+14 dicembre
+6 novembre
+11 agosto
+18 settembre
+9 agosto
+28 aprile
 27 agosto
-Paesi Bassi
-12 giugno
-Territori d’oltremare del Re12 giugno
-gno dei Paesi Bassi
-Pakistan
-12 luglio
+
+2
+
 14
 
 Entrata in vigore
@@ -679,6 +681,7 @@ Entrata in vigore
 1984 A
 1956 A
 1970 A
+1993 A
 1985 A
 1974 A
 1974 A
@@ -707,7 +710,6 @@ Entrata in vigore
 1956
 1958
 2003 A
-1958
 
 15 dicembre
 26 luglio
@@ -719,6 +721,7 @@ Entrata in vigore
 16 febbraio
 28 maggio
 21 ottobre
+12 febbraio
 25 aprile
 19 luglio
 8 giugno
@@ -747,7 +750,6 @@ Entrata in vigore
 28 maggio
 28 maggio
 26 settembre
-12 luglio
 
 2001
 1979
@@ -759,6 +761,7 @@ Entrata in vigore
 1984
 1958
 1970
+1993
 1985
 1974
 1974
@@ -787,26 +790,26 @@ Entrata in vigore
 1958
 1958
 2003
-1958
 
-1958 A
-1973 A
-
-12 luglio
-11 agosto
-
-1958
-1973
+RU 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987, 2004
+295 e 2010 4477. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
+Internet del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.941.290
 
-Organizzazione internazionale di metrologia legale – Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv. istitutiva
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Paesi Bassi
+Territori d’oltremare del Regno
+dei Paesi Bassi
+Pakistan
 Polonia
 Portogallo
 Regno Unito
@@ -814,10 +817,9 @@ Gibilterra
 Isole Turche e Caicos
 Isole Vergini britanniche
 Montserrat
-Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -827,11 +829,21 @@ Sudafrica
 Svezia
 Svizzera
 Tanzania
+Turchia
 Ungheria
 Venezuela
 Vietnam
-Zambia
 
+12 giugno
+
+1958
+
+12 luglio
+
+1958
+
+12 giugno
+12 luglio
 16 luglio
 26 novembre
 11 maggio
@@ -839,7 +851,6 @@ Zambia
 11 maggio
 11 maggio
 11 maggio
-13 gennaio
 17 ottobre
 18 dicembre
 7 maggio
@@ -852,13 +863,13 @@ Zambia
 11 luglio
 9 ottobre
 29 agosto
+1° giugno
 19 settembre
 25 luglio
 25 agosto
-10 dicembre
 
-Entrata in vigore
-
+1958 A
+1973 A
 1957
 1986 A
 1962 A
@@ -866,7 +877,6 @@ Entrata in vigore
 1962 A
 1962 A
 1962 A
-1993 A
 1956
 1956
 1957
@@ -879,11 +889,13 @@ Entrata in vigore
 1958
 1956
 1979 A
+2005 A
 1956
 1960 A
 2003 A
-1990 A
 
+12 luglio
+11 agosto
 28 maggio
 26 dicembre
 10 giugno
@@ -891,7 +903,6 @@ Entrata in vigore
 10 giugno
 10 giugno
 10 giugno
-12 febbraio
 28 maggio
 28 maggio
 28 maggio
@@ -904,11 +915,13 @@ Entrata in vigore
 10 agosto
 28 maggio
 28 settembre
+1° luglio
 28 maggio
 24 agosto
 24 settembre
-9 gennaio
 
+1958
+1973
 1958
 1986
 1962
@@ -916,7 +929,6 @@ Entrata in vigore
 1962
 1962
 1962
-1993
 1958
 1958
 1958
@@ -929,10 +941,10 @@ Entrata in vigore
 1958
 1958
 1979
+2005
 1958
 1960
 2003
-1991
 
 15
 
