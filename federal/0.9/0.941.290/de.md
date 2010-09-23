@@ -4,8 +4,8 @@ sr: "0.941.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145"
 title: "Übereinkommen vom 12. Oktober 1955 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen"
 lang: "de"
-version: "2003-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20030918/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20030918-de-pdf-a.pdf"
+version: "2010-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20100924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20100924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1956
 In Kraft getreten für die Schweiz am 28. Mai 1958
 Geändert mit Wirkung am 18. Januar 1968
 
-(Stand am 13. Januar 2004)
+(Stand am 24. September 2010)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in dem Wunsch, die durch Verwendung von Messinstrumenten entstehenden technischen und verwaltungsmässigen Probleme auf internationaler Ebene zu lösen,
@@ -280,8 +280,9 @@ Ist ein Mitglied des Ausschusses verhindert, an einer Sitzung teilzunehmen, so k
 es seine Stimme einem seiner Kollegen übertragen, der es alsdann vertritt. In einem
 solchen Fall kann ein Mitglied ausser seiner eigenen höchstens zwei weitere Stimmen abgeben.
 Die Beschlüsse sind nur gültig, wenn die Zahl der anwesenden und der vertretenen
-Mitglieder mindestens drei Viertel der als Ausschussmitglieder bezeichneten Persönlichkeiten beträgt und wenn mindestens vier Fünftel der abgegebenen Stimmen JaStimmen sind. Die Zahl der abgegebenen Stimmen muss mindestens vier Fünftel der
-in der Sitzungsperiode anwesenden und vertretenen Mitglieder betragen.
+Mitglieder mindestens drei Viertel der als Ausschussmitglieder bezeichneten Persönlichkeiten beträgt und wenn mindestens vier Fünftel der abgegebenen Stimmen
+Ja-Stimmen sind. Die Zahl der abgegebenen Stimmen muss mindestens vier Fünftel
+der in der Sitzungsperiode anwesenden und vertretenen Mitglieder betragen.
 Stimmenthaltungen sowie leere oder ungültige Stimmzettel gelten nicht als abgegebene Stimmen.
 Zwischen den Sitzungsperioden und in bestimmten Sonderfällen kann der Ausschuss
 durch Schriftwechsel beraten.
@@ -300,7 +301,8 @@ Errichtung einer internationalen Organisation für das gesetzliche Messwesen
 Art. XVIII
 Der Ausschuss überträgt Sonderuntersuchungen, experimentelle Forschungen und
 Laboratoriumsarbeiten den zuständigen Stellen der Mitgliedstaaten, nachdem er mit
-ihnen zuvor eine entsprechende Vereinbarung getroffen hat. Erfordern diese Aufträge bestimmte Ausgaben, so wird in der Vereinbarung festgelegt, in welchem Verhältnis sie von der Organisation getragen werden.
+ihnen zuvor eine entsprechende Vereinbarung getroffen hat. Erfordern diese Aufträge bestimmte Ausgaben, so wird in der Vereinbarung festgelegt, in welchem
+Verhältnis sie von der Organisation getragen werden.
 Der Direktor des Büros koordiniert und sammelt alle derartigen Arbeiten.
 Der Ausschuss kann einzelne Aufgaben ständig oder vorübergehend Arbeitsgruppen
 oder auch technischen oder juristischen Sachverständigen übertragen, die nach den
@@ -520,8 +522,8 @@ der Aufnahmegebühr seine früheren Beiträge in einem von der Konferenz festzus
 Art. XXXI
 Wird die Organisation aufgelöst, so wird das Vermögen vorbehaltlich jeder etwaigen
 Vereinbarung zwischen den Mitgliedstaaten, die im Zeitpunkt der Auflösung ihrer
-Beitragspflicht genügt haben, und vorbehaltlich der vertraglichen oder wohlerworbenen Rechte des diensttuenden oder pensionierten Personals unter die Staaten im
-Verhältnis zum Gesamtbetrag ihrer früheren Beiträge aufgeteilt.
+Beitragspflicht genügt haben, und vorbehaltlich der vertraglichen oder wohlerworbenen Rechte des diensttuenden oder pensionierten Personals unter die Staaten
+im Verhältnis zum Gesamtbetrag ihrer früheren Beiträge aufgeteilt.
 
 Teil IV
 Allgemeine Bestimmungen
@@ -533,8 +535,7 @@ hinterlegt; diese notifiziert jedem Unterzeichnerstaat den Zeitpunk der Hinterle
 Art. XXXIII
 Die Staaten, die das Übereinkommen nicht unterzeichnet haben, können ihm nach
 Ablauf der in Artikel XXXII vorgesehenen Frist beitreten.
-Die Beitrittsurkunden werden bei der Regierung der Französischen Republik hinterlegt; diese notifiziert allen Unterzeichnerregierungen und beigetretenen Regierungen
-den Zeitpunkt der Hinterlegung.
+Die Beitrittsurkunden werden bei der Regierung der Französischen Republik hinterlegt; diese notifiziert allen Unterzeichnerregierungen und beigetretenen Regierungen den Zeitpunkt der Hinterlegung.
 Art. XXXIV
 Dieses Übereinkommen tritt dreissig Tage nach Hinterlegung der sechzehnten
 Ratifikations- oder Beitrittsurkunde in Kraft.
@@ -608,13 +609,11 @@ Errichtung einer internationalen Organisation für das gesetzliche Messwesen
 
 0.941.290
 
-Geltungsbereich des Übereinkommens am 18. September 2003
+Geltungsbereich des Übereinkommens am 24. September 20102
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-In-Kraft-Treten
 
 Ägypten
 Albanien
@@ -652,12 +651,6 @@ Monaco
 Neuseeland
 Niederlande
 Überseegebiete des Niederländischen Königreichs
-Norwegen
-Österreich
-Pakistan
-Polen
-Portugal
-Rumänien
 
 28. Juli
 15. November
@@ -804,36 +797,31 @@ Rumänien
 1958
 
 12. Juni
-28. April
-27. Juni
-12. Juli
-16. Juli
-26. November
-17. Oktober
 
 1958 B
-1958
-1956
-1973 B
-1957
-1986 B
-1956
 
 12. Juli
-28. Mai
-28. Mai
-11. August
-28. Mai
-26. Dezember
+
+1958
+
+Norwegen
+
+28. April
+
+1958
+
 28. Mai
 
 1958
-1958
-1958
-1973
-1958
-1986
-1958
+
+2
+
+In-Kraft-Treten
+
+AS 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987,
+2004 295 und 2010 4477. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
 15
 
 0.941.290
@@ -845,12 +833,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Österreich
+Pakistan
+Polen
+Portugal
+Rumänien
 Russland
-Sambia
 Saudi-Arabien
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
@@ -858,6 +850,7 @@ Sri Lanka
 Südafrika
 Tansania
 Tschechische Republik
+Türkei
 Ungarn
 Venezuela
 Vereinigte Staaten
@@ -869,8 +862,12 @@ Turks- und Caicosinseln
 Vietnam
 Zypern
 
+27. Juni
+12. Juli
+16. Juli
+26. November
+17. Oktober
 18. Dezember
-10. Dezember
 19. Oktober
 11. Juli
 9. Oktober
@@ -882,14 +879,15 @@ Zypern
 11. August
 29. August
 13. Januar
+1. Juni
 19. September
 25. Juli
 22. September
 11. Mai
-11. Mai
-11. Mai
-11. Mai
-11. Mai
+11. März
+11. März
+11. März
+11. März
 25. August
 19. Juni
 
@@ -898,7 +896,11 @@ Zypern
 In-Kraft-Treten
 
 1956
-1990 B
+1973 B
+1957
+1986 B
+1956
+1956
 1989 B
 1958
 1956
@@ -910,19 +912,24 @@ In-Kraft-Treten
 1998 B
 1979 B
 1993 B
+2005 B
 1956
 1960 B
 1972 B
 1962 B
-1962 B
-1962 B
-1962 B
-1962 B
+1970 B
+1970 B
+1970 B
+1970 B
 2003 B
 1974 B
 
 28. Mai
-9. Januar
+11. August
+28. Mai
+26. Dezember
+28. Mai
+28. Mai
 18. November
 10. August
 28. Mai
@@ -934,19 +941,24 @@ In-Kraft-Treten
 10. September
 28. September
 12. Februar
+1. Juli
 28. Mai
 24. August
 22. Oktober
 10. Juni
-10. Juni
-10. Juni
-10. Juni
-10. Juni
+10. April
+10. April
+10. April
+10. April
 24. September
 19. Juli
 
 1958
-1991
+1973
+1958
+1986
+1958
+1958
 1989
 1958
 1958
@@ -958,13 +970,14 @@ In-Kraft-Treten
 1998
 1979
 1993
+2005
 1958
 1960
 1972
 1962
-1962
-1962
-1962
-1962
+1970
+1970
+1970
+1970
 2003
 1974
