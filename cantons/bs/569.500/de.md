@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "569.500"
 title: "Plakatverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/12676/de"
+version: "2010-09-26"
+source: "https://www.lexfind.ch/tolv/12677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3141"
 format: "pdf"
 ---
@@ -42,14 +42,12 @@ Beseitigungen ist womöglich eine Ersatzstelle zu schaffen.
 
 1)
 
-Titel, Ingress sowie § 3 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit
-6. 2. 1997).
-2)
+Titel in der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
 SG 724.100.
 3)
 SG 724.900.
 4)
-Ingress: Siehe Fussnote 1.
+Ingress in der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
 5)
 § 1: Abs. 2 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008);
 Abs. 3 und 4 beigefügt durch RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
@@ -58,9 +56,10 @@ Abs. 3 und 4 beigefügt durch RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 7)
 § 2 Abs. 1 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+2)
 
 1
-1. 1. 2009 81
+1. 10. 2010 85
 
 569.500
 
@@ -98,7 +97,7 @@ Die Bedingungen und Auflagen sind in den Ausschreibungsunterlagen bekanntzugeben
 
 8)
 
-§ 3: Siehe Fussnote 1.
+§ 3 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
 Titel III. in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
 § 4 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
 11)
@@ -148,27 +147,31 @@ d) zwischen der das Geschlecht verkörpernden Person und dem Produkt kein natür
 e) die Person in rein dekorativer Funktion als Blickfang dargestellt
 wird;
 f) eine unangemessene Darstellung von Sexualität vorliegt.
-4
-Plakatinhalte gelten insbesondere dann als sittenwidrig, wenn sie
-Ekel erregen oder Gewalt verherrlichen.
 
 12)
 
 Titel IV. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
-§§ 6, 7, 8 und 9 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008);
-§ 6 Abs. 1 geändert durch § 3 Ziff. 62 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+§ 6 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008); Abs. 1 geändert durch § 3 Ziff. 62 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
+2009, publiziert am 18. 3. 2009, SG 153.110).
 14)
-§ 7: Siehe Fussnote 13.
+§ 7: Abs. 1–4 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008);
+Abs. 5 beigefügt durch RRB vom 21. 9. 2010 (wirksam seit 26. 9. 2010).
 13)
 
 3
-1. 1. 2009 81
+1. 10. 2010 85
 
 569.500
 
 Sonstige Gewerbe
 
+4
+
+Plakatinhalte gelten insbesondere dann als sittenwidrig, wenn sie
+Ekel erregen oder Gewalt verherrlichen.
+5
+Bei Plakaten im Zusammenhang mit Abstimmungen und Wahlen ist
+der Meinungsäusserungsfreiheit besonderes Gewicht beizumessen.
 § 8.15) Die für die Kontrolle der Plakatinhalte zuständige Behörde
 nimmt Rücksprache mit anderen Fachstellen. Insbesondere nimmt sie
 Rücksprache mit
@@ -201,11 +204,10 @@ V. Konzessionsgebühr17)
 § 10.18) Die Konzessionsgebühr wird im Rahmen der Gesetzgebung
 über die Allmendgebühren in den Ausschreibungsunterlagen oder
 nach den Angeboten der interessierten Unternehmen festgesetzt.
-
 15)
 
-§ 8: Siehe Fussnote 13.
-§ 9: Siehe Fussnote 13.
+§ 8 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+§ 9 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
 Titel V. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
 18)
 § 10 (bisher § 8, gemäss RRB vom 4. 3. 2008 nun § 10) in der Fassung des RRB
