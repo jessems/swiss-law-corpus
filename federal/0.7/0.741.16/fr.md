@@ -4,409 +4,214 @@ sr: "0.741.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/508_508_508"
 title: "Convention européenne du 3 juin 1976 sur les effets internationaux de la déchéance du droit de conduire un véhicule à moteur (avec annexe)"
 lang: "fr"
-version: "2004-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/508_508_508/20040712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-508_508_508-20040712-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/508_508_508/20100927/fr/xml/fedlex-data-admin-ch-eli-cc-1983-508_508_508-20100927-fr-xml-2.xml"
+format: "akn"
 ---
+
+0.741.16
+
+RO **1983** 508; FF **1977** II 1485
 
 Texte original
 
-0.741.16
+Convention européenne <br>sur les effets internationaux de la déchéance <br>du droit de conduire un véhicule à moteur
 
-Convention européenne
-sur les effets internationaux de la déchéance
-du droit de conduire un véhicule à moteur
-Conclue à Bruxelles le 3 juin 1976
-Approuvée par l’Assemblée fédérale le 8 mars 19781
-Instrument de ratification déposé par la Suisse le 10 mai 1978
-Entrée en vigueur pour la Suisse le 28 avril 1983
+Conclue à Bruxelles le 3 juin 1976 <br>Approuvée par l’Assemblée fédérale le 8 mars 1978[^1]<br>Instrument de ratification déposé par la Suisse le 10 mai 1978 <br>Entrée en vigueur pour la Suisse le 28 avril 1983
 
-(Etat le 14 septembre 2004)
+(Etat le 27 septembre 2010)
 
 Préambule
+
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
+
 vu le nombre considérable d’accidents de la circulation et la gravité de leurs conséquences;
-estimant qu’il est de la plus haute importance pour la sécurité de la circulation de
-combattre les infractions routières par des moyens adéquats;
-estimant qu’en dehors des autres mesures de caractère préventif ou répressif, la
-déchéance du droit de conduire constitue à cette fin un moyen efficace;
-estimant que l’augmentation de la circulation internationale justifie une intensification des efforts en vue d’harmoniser les législations nationales et d’assurer aux
-décisions prononçant la déchéance du droit de conduire des effets hors de l’Etat qui
-les a ordonnées;
-considérant que cette coopération a déjà été préconisée dans la Résolution (71) 28 du
-Comité des Ministres du Conseil de l’Europe relative à la déchéance du droit de
-conduire un véhicule à moteur;
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
-entre ses Membres, sont convenus de ce qui suit:
 
-Titre I
-Définitions
-Art. 1
+estimant qu’il est de la plus haute importance pour la sécurité de la circulation de combattre les infractions routières par des moyens adéquats;
+
+estimant qu’en dehors des autres mesures de caractère préventif ou répressif, la déchéance du droit de conduire constitue à cette fin un moyen efficace;
+
+estimant que l’augmentation de la circulation internationale justifie une intensification des efforts en vue d’harmoniser les législations nationales et d’assurer aux décisions prononçant la déchéance du droit de conduire des effets hors de l’Etat qui les a ordonnées;
+
+considérant que cette coopération a déjà été préconisée dans la Résolution (71) 28 du Comité des Ministres du Conseil de l’Europe relative à la déchéance du droit de conduire un véhicule à moteur;
+
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses Membres, sont convenus de ce qui suit:
+
+# Titre I Définitions
+
+###### Art. 1
+
 Aux termes de la présente Convention:
-a)
 
-l’expression «déchéance du droit de conduire» (ci-après en abrégé: «la déchéance») désigne toute mesure définitive qui a pour but de restreindre le
-droit de conduire du conducteur qui a commis une infraction routière. Cette
-mesure peut consister aussi bien en une peine principale qu’accessoire ou en
+- a) l’expression «déchéance du droit de conduire» (ci‑après en abrégé: «la déchéance») désigne toute mesure définitive qui a pour but de restreindre le droit de conduire du conducteur qui a commis une infraction routière. Cette mesure peut consister aussi bien en une peine principale qu’accessoire ou en une mesure de sûreté et peut avoir été prise aussi bien par une autorité judiciaire que par une autorité administrative;
+- b) l’expression «infraction routière» désigne toute infraction prévue dans la liste intitulée «Fonds commun d’infractions routières», annexée à la présente Convention.
 
-RO 1983 508; FF 1977 II 1485
-1
-RO 1978 1231
+# Titre II Effets de la déchéance
 
-1
+###### Art. 2
 
-0.741.16
+La Partie Contractante qui a prononcé la déchéance en avise sans délai la Partie Contractante qui a délivré le permis de conduire ainsi que celle sur le territoire de laquelle l’auteur de l’infraction réside habituellement.
 
-Circulation routière
+###### Art. 3
 
-une mesure de sûreté et peut avoir été prise aussi bien par une autorité judiciaire que par une autorité administrative;
-b)
+La Partie Contractante qui a été avisée d’une telle décision peut prononcer dans le cadre de sa législation la déchéance qu’elle aurait estimé utile de prononcer, si les faits et circonstances ayant motivé l’intervention de l’autre Partie Contractante avaient eu lieu sur son propre territoire.
 
-l’expression «infraction routière» désigne toute infraction prévue dans la
-liste intitulée «Fonds commun d’infractions routières», annexée à la présente
-Convention.
+###### Art. 4
 
-Titre II
-Effets de la déchéance
-Art. 2
-La Partie Contractante qui a prononcé la déchéance en avise sans délai la Partie
-Contractante qui a délivré le permis de conduire ainsi que celle sur le territoire de
-laquelle l’auteur de l’infraction réside habituellement.
-Art. 3
-La Partie Contractante qui a été avisée d’une telle décision peut prononcer dans le
-cadre de sa législation la déchéance qu’elle aurait estimé utile de prononcer, si les
-faits et circonstances ayant motivé l’intervention de l’autre Partie Contractante
-avaient eu lieu sur son propre territoire.
-Art. 4
-Si elle en a été requise, la Partie Contractante à laquelle la notification est faite est
-tenue de faire connaître la suite qui y a été donnée.
-Art. 5
-La présente Convention ne limite pas le droit des Parties Contractantes d’appliquer
-les mesures prévues par leur législation.
+Si elle en a été requise, la Partie Contractante à laquelle la notification est faite est tenue de faire connaître la suite qui y a été donnée.
 
-Titre III
-Procédure
-Art. 6
-(1) Les Parties Contractantes feront connaître, par déclaration adressée au Secrétaire
-Général du Conseil de l’Europe, les autorités habilitées à transmettre et à recevoir les
-notifications prévues à l’article 2 ainsi que toute autre communication pouvant
-résulter de l’application de la présente Convention.
-(2) Ces notifications doivent être accompagnées d’une copie certifiée conforme de
-la décision prononçant la déchéance avec un exposé des faits.
-(3) Si la Partie Contractante à laquelle la notification est faite estime que les renseignements fournis sont insuffisants pour lui permettre d’appliquer la présente
-2
+###### Art. 5
 
-Effets internationaux de la déchéance du droit de conduire un véhicule à moteur
+La présente Convention ne limite pas le droit des Parties Contractantes d’appliquer les mesures prévues par leur législation.
 
-0.741.16
+# Titre III Procédure
 
-Convention, elle demande le complément d’informations nécessaire et éventuellement communication d’une copie conforme du dossier de la procédure.
-Art. 7
-Les Parties Contractantes étendent leurs règles d’entraide internationale en matière
-pénale aux mesures nécessaires à l’application de la présente Convention.
-Art. 8
-(1) Sous réserve des dispositions du paragraphe 2 du présent article, la traduction
-des notifications et des pièces annexes ne peut être exigée.
-(2) Tout Etat peut, au moment de la signature ou du dépôt de son instrument de
-ratification, d’acceptation, d’approbation ou d’adhésion, par déclaration adressée au
-Secrétaire Général du Conseil de l’Europe, se réserver la faculté d’exiger que les
-notifications et pièces annexes lui soient adressées accompagnées soit d’une traduction dans sa propre langue, soit d’une traduction dans l’une quelconque des langues
-officielles du Conseil de l’Europe, ou dans celle de ces langues qu’elle indiquera.
-Les autres Parties Contractantes peuvent appliquer la règle de la réciprocité.
-Art. 9
-Les documents transmis en application de la présente Convention seront dispensés
-de toutes les formalités de légalisation.
-Art. 10
-Les Parties Contractantes renoncent de part et d’autre à réclamer le remboursement
-des frais résultant de l’application de la présente Convention.
+###### Art. 6
 
-Titre IV
-Dispositions finales
-Art. 11
-(1) La présente Convention est ouverte à la signature des Etats membres du Conseil
-de l’Europe. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du
-Conseil de l’Europe.
-(2) La Convention entrera en vigueur trois mois après la date du dépôt du troisième
-instrument de ratification, d’acceptation ou d’approbation.
-(3) Elle entrera en vigueur à l’égard de tout Etat signataire qui la ratifiera,
-l’acceptera ou l’approuvera ultérieurement, trois mois après la date du dépôt de son
-instrument de ratification, d’acceptation ou d’approbation.
+<sup>(1)</sup> Les Parties Contractantes feront connaître, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, les autorités habilitées à transmettre et à recevoir les notifications prévues à l’art. 2 ainsi que toute autre communication pouvant résulter de l’application de la présente Convention.
 
-3
+<sup>(2)</sup> Ces notifications doivent être accompagnées d’une copie certifiée conforme de la décision prononçant la déchéance avec un exposé des faits.
 
-0.741.16
+<sup>(3)</sup> Si la Partie Contractante à laquelle la notification est faite estime que les renseignements fournis sont insuffisants pour lui permettre d’appliquer la présente Convention, elle demande le complément d’informations nécessaire et éventuellement communication d’une copie conforme du dossier de la procédure.
 
-Circulation routière
+###### Art. 7
 
-Art. 12
-(1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
-Conseil de l’Europe pourra inviter tout Etat non-membre du Conseil à adhérer à la
-présente Convention.
-(2) L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
-l’Europe, d’un instrument d’adhésion qui prendra effet trois mois après la date de
-son dépôt.
-Art. 13
-(1) Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou
-les territoires auxquels s’appliquera la présente Convention.
-(2) Tout Etat peut, au moment du dépôt de son instrument de ratification,
-d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite,
-étendre l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont elle assure les relations internationales.
-(3) Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en
-ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet six mois
-après la date de réception de la notification par le Secrétaire Général du Conseil de
-l’Europe.
-Art. 14
-(1) Si deux ou plusieurs Parties Contractantes établissent ou viennent à établir leurs
-relations sur la base d’une législation uniforme ou d’un régime particulier de réciprocité leur imposant des obligations plus étendues, elles auront la faculté de régler
-leurs rapports mutuels en la matière en se fondant exclusivement sur ces systèmes.
-(2) Les Parties Contractantes qui viendraient à exclure de leurs rapports mutuels
-l’application de la présente Convention, conformément au paragraphe 1 du présent
-article, adresseront à cet effet une notification au Secrétaire Général du Conseil de
-l’Europe.
-Art. 15
-(1) Toute Partie Contractante pourra, en ce qui la concerne, dénoncer la présente
-Convention en adressant une notification au Secrétaire Général du Conseil de
-l’Europe.
-(2) La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
+Les Parties Contractantes étendent leurs règles d’entraide internationale en matière pénale aux mesures nécessaires à l’application de la présente Convention.
 
-4
+###### Art. 8
 
-Effets internationaux de la déchéance du droit de conduire un véhicule à moteur
+<sup>(1)</sup> Sous réserve des dispositions du par. 2 du présent article, la traduction des notifications et des pièces annexes ne peut être exigée.
 
-0.741.16
+<sup>(2)</sup> Tout Etat peut, au moment de la signature ou du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, se réserver la faculté d’exiger que les notifications et pièces annexes lui soient adressées accompagnées soit d’une traduction dans sa propre langue, soit d’une traduction dans l’une quelconque des langues officielles du Conseil de l’Europe, ou dans celle de ces langues qu’elle indiquera. Les autres Parties Contractantes peuvent appliquer la règle de la réciprocité.
 
-Art. 16
+###### Art. 9
+
+Les documents transmis en application de la présente Convention seront dispensés de toutes les formalités de légalisation.
+
+###### Art. 10
+
+Les Parties Contractantes renoncent de part et d’autre à réclamer le remboursement des frais résultant de l’application de la présente Convention.
+
+# Titre IV Dispositions finales
+
+###### Art. 11
+
+<sup>(1)</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe. Elle sera ratifiée, acceptée ou approuvée. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+
+<sup>(2)</sup> La Convention entrera en vigueur trois mois après la date du dépôt du troisième instrument de ratification, d’acceptation ou d’approbation.
+
+<sup>(3)</sup> Elle entrera en vigueur à l’égard de tout Etat signataire qui la ratifiera, l’acceptera ou l’approuvera ultérieurement, trois mois après la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
+
+###### Art. 12
+
+<sup>(1)</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter tout Etat non‑membre du Conseil à adhérer à la présente Convention.
+
+<sup>(2)</sup> L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de l’Europe, d’un instrument d’adhésion qui prendra effet trois mois après la date de son dépôt.
+
+###### Art. 13
+
+<sup>(1)</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
+
+<sup>(2)</sup> Tout Etat peut, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite, étendre l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont elle assure les relations internationales.
+
+<sup>(3)</sup> Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet six mois après la date de réception de la notification par le Secrétaire Général du Conseil de l’Europe.
+
+###### Art. 14
+
+<sup>(1)</sup> Si deux ou plusieurs Parties Contractantes établissent ou viennent à établir leurs relations sur la base d’une législation uniforme ou d’un régime particulier de réciprocité leur imposant des obligations plus étendues, elles auront la faculté de régler leurs rapports mutuels en la matière en se fondant exclusivement sur ces systèmes.
+
+<sup>(2)</sup> Les Parties Contractantes qui viendraient à exclure de leurs rapports mutuels l’application de la présente Convention, conformément au par. 1 du présent article, adresseront à cet effet une notification au Secrétaire Général du Conseil de l’Europe.
+
+###### Art. 15
+
+<sup>(1)</sup> Toute Partie Contractante pourra, en ce qui la concerne, dénoncer la présente Convention en adressant une notification au Secrétaire Général du Conseil de l’Europe.
+
+<sup>(2)</sup> La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
+
+###### Art. 16
+
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
-a)
 
-toute signature;
+- a) toute signature;
+- b) le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
+- c) toute date d’entrée en vigueur de la présente Convention conformément à son art. 11;
+- d) toute déclaration reçue en application des dispositions du par. 1 de l’art. 6;
+- e) toute déclaration reçue en application des dispositions du par. 2 de l’art. 8;
+- f) toute déclaration et notification reçues en application des dispositions de l’art. 13;
+- g) toute notification reçue en application des dispositions du par. 2 de l’art. 14;
+- h) toute notification reçue en application des dispositions de l’art. 15 et la date à laquelle la dénonciation prendra effet.
 
-b)
+###### Art. 17
 
-le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion;
+La présente Convention et les déclarations et notifications qu’elle autorise ne s’appliqueront qu’aux infractions routières commises postérieurement à son entrée en vigueur entre les Parties Contractantes intéressées.
 
-c)
+*En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-toute date d’entrée en vigueur de la présente Convention conformément à
-son article 11;
+Fait à Bruxelles, le 3 juin 1976, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacune des Parties signataires et adhérentes.
 
-d)
-
-toute déclaration reçue en application des dispositions du paragraphe 1 de
-l’article 6;
-
-e)
-
-toute déclaration reçue en application des dispositions du paragraphe 2 de
-l’article 8;
-
-f)
-
-toute déclaration et notification reçues en application des dispositions de
-l’article 13;
-
-g)
-
-toute notification reçue en application des dispositions du paragraphe 2 de
-l’article 14;
-
-h)
-
-toute notification reçue en application des dispositions de l’article 15 et la
-date à laquelle la dénonciation prendra effet.
-
-Art. 17
-La présente Convention et les déclarations et notifications qu’elle autorise ne
-s’appliqueront qu’aux infractions routières commises postérieurement à son entrée
-en vigueur entre les Parties Contractantes intéressées.
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-Fait à Bruxelles, le 3 juin 1976, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacune des Parties signataires et adhérentes.
 (Suivent les signatures)
-
-5
-
-0.741.16
-
-Circulation routière
 
 Annexe
 
-Fonds commun d’infractions routières
-(1) Homicide involontaire ou blessures involontaires causés dans le domaine de la
-circulation routière.
-(2) «Délit de fuite», c’est-à-dire violation des obligations incombant aux conducteurs de véhicules à la suite d’un accident de la circulation.
+# Fonds commun d’infractions routières
+
+(1) Homicide involontaire ou blessures involontaires causés dans le domaine de la circulation routière.
+
+(2) «Délit de fuite», c’est‑à‑dire violation des obligations incombant aux conducteurs de véhicules à la suite d’un accident de la circulation.
+
 (3) Conduite d’un véhicule par une personne;
-a)
 
-en état d’ivresse ou sous l’influence de l’alcool;
+- a) en état d’ivresse ou sous l’influence de l’alcool;
+- b) sous l’influence de stupéfiants ou de produits ayant des effets analogues; c) inapte par suite d’une fatigue excessive.
 
-b)
+(4) Conduite d’un véhicule à moteur non couvert par une assurance garantissant la responsabilité civile pour les dommages causés aux tiers du fait de l’emploi de ce véhicule.
 
-sous l’influence de stupéfiants ou de produits ayant des effets analogues; c)
-inapte par suite d’une fatigue excessive.
-
-(4) Conduite d’un véhicule à moteur non couvert par une assurance garantissant la
-responsabilité civile pour les dommages causés aux tiers du fait de l’emploi de ce
-véhicule.
 (5) Refus d’obtempérer aux injonctions d’un agent de l’autorité concernant la circulation routière.
+
 (6) Inobservation des règles concernant:
-a)
 
-la vitesse des véhicules;
-
-b)
-
-la place des véhicules en mouvement et le sens de leur marche, le croisement, le dépassement, le changement de direction et le franchissement des
-passages à niveaux;
-
-c)
-
-la priorité de passage;
-
-d)
-
-le privilège de circulation de certains véhicules tels que les véhicules de lutte
-contre l’incendie, les ambulances, les véhicules de police;
-
-e)
-
-l’inobservation des signaux et des marques sur le sol, notamment du signal
-«Stop»;
-
-f)
-
-le stationnement et l’arrêt des véhicules;
-
-g)
-
-l’accès des véhicules ou de catégories de véhicules à certaines voies, notamment en raison de leur poids ou de leurs dimensions,
-
-h)
-
-l’équipement de sécurité des véhicules et de leur chargement;
-
-i)
-
-la signalisation des véhicules et de leur chargement;
-
-j)
-
-l’éclairage des véhicules et l’usage des feux;
-
-k)
-
-la charge et la capacité des véhicules;
-
-1)
-
-l’immatriculation des véhicules, la plaque d’immatriculation et le signe distinctif de nationalité.
+- a) la vitesse des véhicules;
+- b) la place des véhicules en mouvement et le sens de leur marche, le croisement, le dépassement, le changement de direction et le franchissement des passages à niveaux;
+- c) la priorité de passage;
+- d) le privilège de circulation de certains véhicules tels que les véhicules de lutte contre l’incendie, les ambulances, les véhicules de police;
+- e) l’inobservation des signaux et des marques sur le sol, notamment du signal «Stop»;
+- f) le stationnement et l’arrêt des véhicules;
+- g) l’accès des véhicules ou de catégories de véhicules à certaines voies, notamment en raison de leur poids ou de leurs dimensions,
+- h) l’équipement de sécurité des véhicules et de leur chargement;
+- i) la signalisation des véhicules et de leur chargement;
+- j) l’éclairage des véhicules et l’usage des feux;
+- k) la charge et la capacité des véhicules;
+- 1) l’immatriculation des véhicules, la plaque d’immatriculation et le signe distinctif de nationalité.
 
 (7) Défaut d’habilitation légale du conducteur.
 
-6
+## Champ d’application le 27 septembre 2010[^2]
 
-Effets internationaux de la déchéance du droit de conduire un véhicule à moteur
+| Etats parties | Ratification<br>Adhésion (A) <br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Azerbaïdjan* | 26 juin | 2000 A | 27 septembre | 2000 |
+| Bosnie et Herzégovine | 29 décembre | 1994 A | 30 mars | 1995 |
+| Croatie | 14 septembre | 1994 A | 15 décembre | 1994 |
+| Grèce* | 8 avril | 1981 | 28 avril | 1983 |
+| Italie* | 24 mai | 1985 | 25 août | 1985 |
+| Liechtenstein* | 27 janvier | 1983 | 28 avril | 1983 |
+| Macédoine | 30 mars | 1994 A | 1<sup>er</sup> juillet | 1994 |
+| Monténégro | 6 juin | 2006 S | 6 juin | 2006 |
+| Roumanie* | 10 septembre | 1997 | 11 décembre | 1997 |
+| Serbie | 28 février | 2001 A | 29 mai | 2001 |
+| Slovénie | 20 octobre | 1992 A | 21 janvier | 1993 |
+| Suisse* | 10 mai | 1978 | 28 avril | 1983 |
+| * | Réserves et déclarations. |  |  |  |
+|  | Les réserves et déclarations, à l’exception de la déclaration de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int/Treaty/Commun/ListeDeclarations.asp?NT=088&CM=7&DF=30/09/2010&CL=ENG&VL=1 <br>ou obtenus à la Direction du droit international public (DDIP), <br>Section des traités internationaux, 3003 Berne. |  |  |  |
 
-0.741.16
+## Déclarations
 
-Champ d’application de la convention le 12 juillet 2004
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Azerbaïdjan*
-Bosnie et Herzégovine
-Croatie
-Grèce*
-Italie*
-Liechtenstein*
-Macédoine
-Roumanie*
-Serbie-et-Monténégro
-Slovénie
-Suisse*
-
-26 juin
-29 décembre
-14 septembre
-8 avril
-24 mai
-27 janvier
-30 mars
-10 septembre
-28 février
-20 octobre
-10 mai
-
-*
-
-Entrée en vigueur
-
-2000 A
-1994 A
-1994 A
-1981
-1985
-1983
-1994 A
-1997
-2001 A
-1992 A
-1978
-
-27 septembre
-30 mars
-15 décembre
-28 avril
-25 août
-28 avril
-1er juillet
-11 décembre
-29 mai
-21 janvier
-28 avril
-
-2000
-1995
-1994
-1983
-1985
-1983
-1994
-1997
-2001
-1993
-1983
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l’exception de la déclaration de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-
-Déclarations
 Suisse
-Conformément à l’article 6, paragraphe 1, de la convention, le Gouvernement suisse
-a déclaré que l’autorité suivante est habilitée à transmettre et à recevoir les notifications prévues à l’article 2, ainsi que toute autre communication pouvant résulter de
-l’application de la présente convention:
-Office fédéral de la police
-Section des permis, de la responsabilité civile
-et des questions pénales
-Département fédéral de Justice et Police
-CH – 3003 Berne
 
-7
+Conformément à l’art. 6, par. 1, de la convention, le Gouvernement suisse a déclaré que l’autorité suivante est habilitée à transmettre et à recevoir les notifications prévues à l’art. 2, ainsi que toute autre communication pouvant résulter de l’application de la présente convention:
 
-0.741.16
+- Office fédéral de la police Section des permis, de la responsabilité civile et des questions pénales Département fédéral de Justice et Police
+- CH – 3003 Berne
 
-8
-
-Circulation routière
+[^1]: RO 1978 1231
+[^2]: RO 1983 514, 1985 1491, 1991 2195, 2004 4143 et 2010 4473. Une version du champ d’application mise à jour est publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
