@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/60441/fr"
+version: "2010-09-27"
+source: "https://www.lexfind.ch/tolv/60443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-er
-1 mars 2010
+27 septembre 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -241,8 +240,9 @@ Service de la gérance des immeubles
 Service des communes
 7)
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 22 décembre 2008 (FO 2008
-N° 58) et A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58), A du 22 février 2010 (FO 2010 N° 8)
+er
+et A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
 
 3
 
@@ -337,8 +337,10 @@ Service de l'enseignement obligatoire
 Office de l’enseignement spécialisé
 Bureau de l’informatique scolaire
 Centre de psychomotricité
-Service de la formation professionnelle et des lycées
-Bureau des lycées académiques neuchâtelois
+Service des formations postobligatoires
+Office des apprentissages
+Office des hautes écoles et de la recherche
+Office des lycées
 Service des hautes écoles et de la recherche
 Service de l’orientation scolaire et professionnelle
 Office régional de l’orientation scolaire et professionnelle du Littoral neuchâtelois
@@ -358,5 +360,4 @@ Service du matériel et des imprimés
 
 Contrôle cantonal des finances
 Préposé cantonal à la gestion de l’information
-
 5
