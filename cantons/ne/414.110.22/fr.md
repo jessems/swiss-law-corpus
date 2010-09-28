@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.22"
 title: "Règlement des études pour les formations à plein temps (quatre ans, voie CFC) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/63655/fr"
+version: "2010-09-29"
+source: "https://www.lexfind.ch/tolv/63656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12147"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ des études pour les formations à plein temps
 (quatre ans, voie CFC) de l'Ecole d'arts appliqués du
 Centre interrégional de formation des Montagnes
 neuchâteloises
+
+Etat au
+29 septembre 2010
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -56,8 +59,9 @@ d'admission
 Art. 2 1Pour être admis-e dans une formation à plein temps et en 4 ans, voie
 CFC, de l'EAA, le-la candidat-e doit remplir les conditions cumulatives
 suivantes:
-– être libéré-e de la scolarité obligatoire;
-FO 2008 No 28
+o
+
+FO 2008 N 28
 1)
 RS 412.10
 2)
@@ -72,6 +76,7 @@ RSN 414.110.2
 1
 
 414.110.22
+– être libéré-e de la scolarité obligatoire;
 – avoir réussi le concours d'entrée.
 2
 
@@ -79,7 +84,7 @@ Les modalités du concours d'entrée sont fixées dans des directives.
 
 Temps d'essai
 
-Art. 3
+Art. 3)6
 
 1
 
@@ -98,17 +103,22 @@ résultats intermédiaires obtenus par l'élève.
 
 Si, au terme du temps d'essai, l'élève rencontre des difficultés manifestes, la
 direction de l'EAA peut, sur préavis du conseil de classe et avec l'approbation
-du service de la formation professionnelle et des lycées (ci-après: SFPL),
-prolonger le temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la
-poursuite de la formation ne peut être envisagée que si les conditions de
-promotion prévues à l'article 15 du présent règlement sont satisfaites à l'issue
-du premier semestre.
+du service des formations postobligatoires (ci-après: SFPO), prolonger le
+temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la poursuite de
+la formation ne peut être envisagée que si les conditions de promotion prévues
+à l'article 15 du présent règlement sont satisfaites à l'issue du premier
+semestre.
 Obligation de
 fréquentation des
 cours
 
-Art. 4 1L'élève a l'obligation de suivre tous les cours prévus au plan d'études
+Art. 47)
 cadre.
+
+1
+
+L'élève a l'obligation de suivre tous les cours prévus au plan d'études
+
 2
 
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
@@ -117,50 +127,73 @@ exclusion).
 3
 
 Les modalités de gestion des absences sont fixées dans des directives
-arrêtés par la direction de l'école.
+arrêtés par la direction de l'EAA.
 Dispenses
 
-Art. 5 1L'élève pouvant justifier de connaissances étendues dans une ou
+Art. 58) 1L'élève pouvant justifier de connaissances étendues dans une ou
 plusieurs branches figurant au plan d'études cadre peut être mis au bénéfice
-de dispenses accordées par le SFPL, sur préavis de la direction de l'EAA.
+de dispenses accordées par le SFPO, sur préavis de la direction de l'EAA.
 2
 
 Les modalités d'obtention d'une dispense sont fixées dans des directives
-arrêtées par la direction de l'école.
+arrêtées par la direction de l'EAA.
 Transfert en cours
 d'étude
 
-Art. 6 1Une éventuelle réorientation dans une autre filière de formation en
+Art. 69) 1Une éventuelle réorientation dans une autre filière de formation en
 cours d'études est possible pour autant qu'elle respecte les directives du
 Département de l'éducation, de la culture et des sports (DECS) concernant les
 passerelles entre les filières du secondaire 2.
+
+Transfert en cours
+d'étude
+
 2
 
-Les modalités de transfert internes à l'école sont fixées dans des directives
-arrêtées par la direction de l'école.
+Abrogé.
 
+6)
+
+7)
+
+8)
+
+9)
+
+2
+
+er
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010 et A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année scolaire
+2010-2011
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+
+414.110.22
 TITRE III
 Système de notation
 Notation
 
-Art. 7 1A l'exception de l'éducation physique et sportive, toutes les branches
-qui figurent au plan d'études cadre font l'objet d'une évaluation continue et
-notée au moyen d'épreuves écrites, d'interrogations orales ou de travaux
-personnels.
+Art. 710) 1A l'exception de l'éducation physique et sportive, toutes les
+branches qui figurent au plan d'études cadre font l'objet d'une évaluation
+continue et notée au moyen d'épreuves écrites, d'interrogations orales ou de
+travaux personnels.
 2
 
 L'éducation physique et sportive fait l'objet d'une appréciation sous forme de
 mention (Insuffisant, Suffisant, Bien, Très Bien). Ces mentions figurent en tant
-
-2
-
-414.110.22
 que telles sur les bulletins scolaires, mais n'interviennent pas dans la
 promotion.
 3
 
-En deuxième et troisième année, la branche "Atelier" du plan d'études cadre
-fait obligatoirement l'objet d'un examen en fin d'année.
+En première, deuxième et troisième année, la branche "Atelier" du plan
+d'études cadre fait obligatoirement l'objet d'un examen en fin d'année.
 4
 
 Les épreuves écrites, les interrogations orales et les travaux personnels ont
@@ -191,27 +224,42 @@ suffisante est 4.0.
 Calcul des
 moyennes
 
-Art. 9 1A l'exception de la moyenne générale annuelle de toutes les
-branches, toutes les moyennes sont calculées au centième de point et
-arrondies au demi-point supérieur à partir de vingt-cinq centièmes ou à l'entier
-supérieur à partir de septante-cinq centièmes.
+Art. 911) 1A l'exception de la moyenne générale semestrielle et annuelle de
+toutes les branches, toutes les moyennes sont calculées au centième de point
+et arrondies au demi-point supérieur à partir de vingt-cinq centièmes ou à
+l'entier supérieur à partir de septante-cinq centièmes.
 2
 
-La moyenne générale annuelle de toutes les branches est calculée au
-centième de point et arrondie au dixième supérieur à partir de cinq centièmes.
+La moyenne générale semestrielle et annuelle de toutes les branches est
+calculée au centième de point et arrondie au dixième supérieur à partir de cinq
+centièmes.
 Moyenne
-semestrielle de
+semestrielles de
 branche
 
-Art. 10 Au terme du premier semestre et dans chaque branche, une
+Art. 1012) Au terme de chaque semestre et dans chaque branche, une
 moyenne semestrielle de branche est calculée sur la base des notes obtenues
-durant le premier semestre.
+durant le premier semestre concerné.
 
-Moyenne générale Art. 11 1Au terme du premier semestre, une moyenne générale semestrielle
+10)
+
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+11
+) Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+12)
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+
+3
+
+414.110.22
+Moyenne générale Art. 1113) 1Au terme de chaque semestre, une moyenne générale semestrielle
 semestrielle de
 de toutes les branches est calculée sur la base des moyennes semestrielles
 toutes les
-de branche.
+de branche concernée.
 branches
 2
 
@@ -221,47 +269,40 @@ Moyennes
 annuelles de
 branche
 
-Art. 12 1A l'exception de la moyenne annuelle de la branche "Atelier", les
-moyennes annuelles de branche sont calculées sur la base des notes
-obtenues durant l'année. Cinq notes au minimum sont requises.
+Art. 1214) 1Cinq notes au minimum sont requises. A l'exception de la moyenne
+annuelle de la branche "Atelier", les moyennes annuelles de branche sont
+calculées sur la base des notes obtenues durant l'année.
 2
 
-En première année, la moyenne annuelle de la branche "Atelier" est calculée
-sur la base des moyennes obtenues dans les différents modules composant la
-branche "Atelier".
-3
-
-En deuxième et troisième année, la moyenne annuelle de la branche "Atelier"
-est calculée sur la base de la moyenne des notes obtenues durant l'année
-affectée du coefficient 4 et de la note de l'examen de fin d'année selon la
-formule suivante:
-
-3
-
-414.110.22
+En première, deuxième et troisième année, la moyenne annuelle de la
+branche "Atelier" est calculée sur la base de la moyenne des notes obtenues
+durant l'année affectée du coefficient 4 et de la note de l'examen de fin
+d'année selon la formule suivante:
 MAA = (4 x MN + NE) / 5.
 MAA: moyenne annuelle de la branche "Atelier";
 MN: moyenne des notes obtenues durant l'année dans la branche "Atelier";
 NE: note de l'examen de fin d'année dans la branche "Atelier".
-4
+3
 
 En quatrième année, la moyenne annuelle de la branche "Atelier" est calculée
 sur la base des notes obtenues durant l'année.
+4
+
+Abrogé
+
 Moyenne générale Art. 13 1Au terme de chaque année scolaire, une moyenne générale annuelle
-annuelle de toutes
-de toutes les branches est calculée sur la base des moyennes annuelles de
+annuelle de toutes de toutes les branches est calculée sur la base des moyennes annuelles de
 les branches
 
 branche.
-
 2
 
 La moyenne générale annuelle de toutes les branches s'obtient en calculant
 la moyenne de toutes les moyennes annuelles de branche.
 Bulletin scolaire
 
-Art. 14 1Un bulletin scolaire est délivré au terme de chaque premier semestre
-et de chaque année scolaire.
+Art. 1415) 1Un bulletin scolaire est délivré au terme de chaque premier
+semestre et de chaque année scolaire.
 2
 
 Au terme de chaque premier semestre, il contient:
@@ -273,10 +314,26 @@ c) les observations éventuelles à valeur promotionnelle ou indicative.
 
 Au terme de chaque année scolaire, il contient:
 
-a) les moyennes annuelles de branche;
-b) la moyenne générale annuelle de toutes les branches;
-c) la décision de promotion.
+a) les moyennes semestrielles de la branche;
+b) la moyenne générale semestrielle de toutes les branches;
+c) les moyennes annuelles de branche;
+d) la moyenne générale annuelle de toutes les branches;
+e) la décision de promotion.
 
+13)
+
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+14)
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+15)
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+
+4
+
+414.110.22
 TITRE IV
 Promotion
 Conditions de
@@ -307,10 +364,6 @@ conditionnelle
 
 Art. 17 1Le conseil de classe peut accorder la promotion conditionnelle
 lorsque, pour cause de maladie ou de circonstances indépendantes de la
-
-4
-
-414.110.22
 volonté de l'élève, les résultats ne répondent pas à l'une ou l'autre des
 conditions de promotion prévues à l'article 15 du présent règlement.
 2
@@ -351,12 +404,15 @@ formation
 Art. 19 Au terme de sa formation, le candidat passe les examens pour
 l'obtention du CFC.
 
+5
+
+414.110.22
 Conditions de
 réussite
 
-Art. 20 1Les conditions de réussite sont fixées par les règlements d'examens
-de fin de formation édictées par l'Office fédéral de la formation professionnelle
-et de la technologie (OFFT).
+Art. 2016) 1Les conditions de réussite sont fixées par les règlements
+d'examens de fin de formation ou les ordonnances édictées par l'Office fédéral
+de la formation professionnelle et de la technologie (OFFT).
 2
 
 En cas d'échec à l'examen de fin de formation, l'élève peut répéter l'année et
@@ -364,15 +420,14 @@ suivre tout ou partie des cours. La direction de l'EAA, sur préavis du conseil 
 classe, se prononce dans chaque cas.
 3
 
-Les modalités de répétition de la dernière année d'études suite à un échec à
-l'examen de fin de formation sont fixées dans des directives.
+Abrogé
 
 TITRE VI
 Diplôme de l'Ecole d'arts appliqués
 Conditions
 d'obtention
 
-Art. 21 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé Diplôme
+Art. 2117) 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé Diplôme
 N'mod dans la formation de créateur-créatrice de vêtements N'mod) au terme
 de sa formation, l'élève doit satisfaire, à l'issue de la dernière année, aux
 conditions cumulatives suivantes:
@@ -383,11 +438,7 @@ c) ne pas avoir plus de trois moyennes annuelles de branche inférieures à 4.0;
 d) la somme des écarts entre les différentes moyennes annuelles de branche
 insuffisantes et 4.0 doit être inférieure ou égale à 3.0;
 e) ne pas avoir de moyenne annuelle de branche inférieure à 2.0;
-5
-
-414.110.22
-f) lorsqu'un travail de diplôme est imposé dans la formation choisie, obtenir
-une moyenne au travail de diplôme de 4.0 au moins.
+f) obtenir une moyenne au travail de diplôme de 4.0 au moins.
 2
 
 Les modalités du travail de diplôme pour les formations concernées sont
@@ -403,7 +454,7 @@ TITRE VII
 Dispositions finales
 Recours
 
-Art. 23 1Les décisions rendues en application du présent règlement, hormis
+Art. 2318) 1Les décisions rendues en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
 recours auprès du CIFOM, direction générale, Serre 62, 2300 La Chaux-deFonds.
 2
@@ -411,18 +462,32 @@ recours auprès du CIFOM, direction générale, Serre 62, 2300 La Chaux-deFonds.
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports, Château, 2001 Neuchâtel.
+
+16)
+
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+17)
+Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
+scolaire 2010-2011
+18)
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
+
+6
+
+414.110.22
 3
 
-Le recours doit être adressé par écrit, dans les vingt jours dès la
-communication de la décision, selon la loi sur la procédure et la juridiction
-administratives, du 27 juin 19796).
+Le recours doit être adressé par écrit, dans les 30 jours dès la communication
+de la décision, selon la loi sur la procédure et la juridiction administratives, du
+27 juin 197919).
 Abrogation
 
 Art. 24 Le présent règlement abroge le règlement des études de l'EA,
-formations à plein temps quatre ans, voie CFC, du 29 mars 20007), ainsi que
-l'avenant concernant la modifications des articles 17 et 24 du règlement des
+formations à plein temps quatre ans, voie CFC, du 29 mars 200020), ainsi que
+l'avenant concernant la modification des articles 17 et 24 du règlement des
 études de l'EA, formations à plein temps, quatre ans, voie CFC, du 28 juin
-20018).
+200121).
 
 Entrée en vigueur
 
@@ -438,12 +503,12 @@ Le présent règlement entre en vigueur dès l'année scolaire 2006-
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-6)
-7)
-8)
-
-6
+19)
 
 RSN 152.130
 non publié
+21)
 non publié
+20)
+
+7
