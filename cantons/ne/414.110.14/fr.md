@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/63647/fr"
+version: "2010-09-29"
+source: "https://www.lexfind.ch/tolv/63648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ septembre
 Règlement organique
 du Centre interrégional de formation
 des Montagnes neuchâteloises (CIFOM)
+
+Etat au
+29 septembre 2010
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -61,8 +64,9 @@ a) d'un directeur général;
 b) de services généraux (qui offrent des prestations administratives,
 techniques, à disposition de toutes les unités de formation) comprenant:
 – un administrateur financier;
-– un responsable ressources humaines;
-FO 2008 No 28
+o
+
+FO 2008 N 28
 1)
 RSN 414.10
 2)
@@ -75,10 +79,16 @@ RSN 414.110.01
 1
 
 414.110.14
-– un responsable informatique;
-– un responsable de l'intendance;
-– un responsable qualité.
+–
+–
+–
+–
 Les unités
+
+un responsable ressources humaines;
+un responsable informatique;
+un responsable de l'intendance;
+un responsable qualité.
 
 Art. 4 L'activité pédagogique est répartie en cinq unités:
 a) Ecole d'arts appliqués (EAA-CIFOM);
@@ -155,7 +165,6 @@ Il organise le service informatique en conséquence.
 
 Il apporte son soutien aux directions d'unités dans les tâches liées à
 l'informatique.
-
 2
 
 414.110.14
@@ -297,17 +306,17 @@ Ces mesures et sanctions sont détaillées dans le règlement interne de l'unit�
 
 Recours
 
-Art. 19 1Les décisions rendues par la direction d'une unité peuvent faire
-l'objet d'un recours auprès de la direction générale dans un délai de 20 jours.
+Art. 195) 1Les décisions rendues par la direction d'une unité peuvent faire
+l'objet d'un recours auprès de la direction générale dans un délai de 30 jours.
 2
 
 Les décisions rendues par la direction générale peuvent faire l'objet d'un
-recours dans un délai de 20 jours au département, puis dans le même délai
-auprès du Tribunal administratif.
+recours auprès du Département de l'éducation, de la culture et des sports dans
+un délai de 30 jours.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), s'applique pour le surplus.
+19796), s'applique pour le surplus.
 
 TITRE V
 Dispositions finales
@@ -316,7 +325,9 @@ Entrée en vigueur
 Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
 
 5)
+6)
 
 4
 
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
 RSN 152.130
