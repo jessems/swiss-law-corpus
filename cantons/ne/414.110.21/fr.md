@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.21"
 title: "Règlement des études pour la formation à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/63609/fr"
+version: "2010-09-29"
+source: "https://www.lexfind.ch/tolv/63610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12137"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ des études pour la formation à plein temps
 (trois ans, voie CFC, créateur-créatrice de vêtements)
 de l'Ecole d'arts appliqués du Centre interrégional de
 formation des Montagnes neuchâteloises
+
+Etat au
+29 septembre 2010
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -56,8 +59,9 @@ d'admission
 Art. 2 1Pour être admis-e dans cette formation, le-la candidat-e doit remplir
 les conditions cumulatives suivantes:
 a) être libéré-e de la scolarité obligatoire;
-b) avoir réussi le concours d'entrée.
-FO 2008 No 28
+o
+
+FO 2008 N 28
 1)
 RS 412.10
 2)
@@ -72,13 +76,14 @@ RSN 414.110.2
 1
 
 414.110.21
+b) avoir réussi le concours d'entrée.
 2
 
 Les modalités du concours d'entrée sont fixées dans des directives.
 
 Temps d'essai
 
-Art. 3
+Art. 36)
 
 1
 
@@ -97,11 +102,11 @@ résultats intermédiaires obtenus par l'élève.
 
 Si, au terme du temps d'essai, l'élève rencontre des difficultés manifestes, la
 direction de l'EAA peut, sur préavis du conseil de classe et avec l'approbation
-du service de la formation professionnelle et des lycées (ci-après: SFPL),
-prolonger le temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la
-poursuite de la formation ne peut être envisagée que si les conditions de
-promotion prévues à l'article 15 du présent règlement sont satisfaites à l'issue
-du premier semestre.
+du service des formations postobligatoires (ci-après: SFPO), prolonger le
+temps d'essai jusqu'à la fin du premier semestre. Dans ce cas, la poursuite de
+la formation ne peut être envisagée que si les conditions de promotion prévues
+à l'article 15 du présent règlement sont satisfaites à l'issue du premier
+semestre.
 Obligation de
 fréquentation des
 cours
@@ -119,9 +124,9 @@ Les modalités de gestion des absences sont fixées dans des directives
 arrêtées par la direction de l'école.
 Dispenses
 
-Art. 5 1L'élève pouvant justifier de connaissances étendues dans une ou
+Art. 57) 1L'élève pouvant justifier de connaissances étendues dans une ou
 plusieurs branches figurant au plan d'études cadre peut être mis-e au bénéfice
-de dispenses accordées par le SFPL sur préavis de la direction de l'EAA.
+de dispenses accordées par le SFPO sur préavis de la direction de l'EAA.
 2
 
 Les modalités d'obtention d'une dispense sont fixées dans des directives
@@ -146,16 +151,25 @@ Art. 7 1A l'exception de l'éducation physique et sportive, toutes les branches
 qui figurent au plan d'études cadre font l'objet d'une évaluation continue et
 notée au moyen d'épreuves écrites, d'interrogations orales ou de travaux
 personnels.
+
+6)
+7)
+
+2
+
+er
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+
+414.110.21
 2
 
 L'éducation physique et sportive fait l'objet d'une appréciation sous forme de
 mention (Insuffisant, Sufffisant, Bien, Très Bien). Ces mentions figurent en tant
 que telles sur les bulletins scolaires, mais n'interviennent pas dans la
 promotion.
-
-2
-
-414.110.21
 3
 
 En première et deuxième année, la branche "Atelier" du plan d'études cadre
@@ -231,22 +245,20 @@ affectée du coefficient 4 et de la note de l'examen de fin d'année selon la
 formule suivante:
 MAA = (4 x MN + NE) / 5.
 MAA: moyenne annuelle de la branche "Atelier"
+3
+
+414.110.21
 MN: moyenne des notes obtenues durant l'année dans la branche "Atelier"
 NE: note de l'examen de fin d'année dans la branche "Atelier.
 3
 
 En troisième année, la moyenne annuelle de la branche "Atelier" est calculée
 sur la base des notes obtenues durant l'année.
-3
-
-414.110.21
 Moyenne générale Art. 13 1Au terme de chaque année scolaire, une moyenne générale annuelle
-annuelle de toutes
-de toutes les branches est calculée sur la base des moyennes annuelles de
+annuelle de toutes de toutes les branches est calculée sur la base des moyennes annuelles de
 les branches
 
 branche.
-
 2
 
 La moyenne générale annuelle de toutes les branches s'obtient en calculant
@@ -304,16 +316,16 @@ La direction de l'EAA, sur préavis du conseil de classe, se réserve la
 possibilité de soumettre l'élève à un examen pratique d'atelier dans le courant
 du premier semestre de l'année dans laquelle il-elle a été promu-e
 conditionnellement.
+
+4
+
+414.110.21
 3
 
 La promotion devient définitive si l'élève satisfait aux conditions de promotion
 au terme du premier semestre de l'année dans laquelle il-elle a été promu-e
 conditionnellement. Si l'élève a dû subir un examen pratique d'atelier, la
 moyenne semestrielle de la branche "Atelier" est calculée sur la base de la
-
-4
-
-414.110.21
 moyenne des notes obtenues durant le premier semestre et la note d'examen
 pratique d'atelier selon la formule suivante:
 MSA = (MSA1 + NE) / 2.
@@ -367,28 +379,32 @@ TITRE VI
 Dispositions finales
 Recours
 
-Art. 21 1Les décisions rendues en application du présent règlement, hormis
+Art. 218) 1Les décisions rendues en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
 recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
+
+8)
+
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
+
+5
+
+414.110.21
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports, Château, 2001 Neuchâtel.
-
-5
-
-414.110.21
 3
 
-Le recours doit être adressé par écrit, dans les vingt jours dès la
-communication de la décision, selon la loi sur la procédure et la juridiction
-administratives, du 27 juin 19796).
+Le recours doit être adressé par écrit, dans les 30 jours dès la communication
+de la décision, selon la loi sur la procédure et la juridiction administratives, du
+27 juin 19799).
 Abrogation
 
 Art. 22 Le présent règlement abroge le règlement des études de l'EA,
 formation à plein temps de couturier et de couturière en 3 ans, voie CFC, du
-29 mars 20007).
+29 mars 200010).
 
 Entrée en vigueur
 
@@ -404,8 +420,8 @@ Le présent règlement entre en vigueur dès l'année scolaire 2006-
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-6)
-7)
+9)
+10)
 
 6
 
