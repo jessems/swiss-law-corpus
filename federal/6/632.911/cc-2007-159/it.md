@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20090401-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° aprile 2009)
+del 16 marzo 2007 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -75,7 +75,6 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 200
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
 2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
-
 federale dell’economia (DFE) può aumentare temporaneamente i contingenti per le
 merci della voce di tariffa 1701.1100 dopo aver sentito gli ambienti interessati.
 3 Dopo aver sentito gli ambienti interessati, il DFE può aumentare o ridurre i contin-
@@ -83,17 +82,17 @@ merci della voce di tariffa 1701.1100 dopo aver sentito gli ambienti interessati
 genti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni non
 corrispondono ai prezzi di mercato nell’Unione europea.
 4 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
-
 essere effettuata per via elettronica.
 5 Le quote di contingente doganale per contingenti doganali di cui al capoverso 1
 
 sono assegnate in base all’ordine di accettazione delle dichiarazioni doganali.
+
 6 Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rima-
 
 nente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
-7 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
-nica, lo stato d’utilizzazione dei contingenti doganali.
+7 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
+
 Art. 5
 
 Deroga per le merci competitive a livello internazionale
@@ -103,6 +102,7 @@ Deroga per le merci competitive a livello internazionale
 essere sospese, se una concessione di preferenze tariffali per le merci provenienti da
 questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci
 provenienti da altri Paesi in sviluppo.
+
 2 Condizione per la sospensione di preferenze tariffali è la competitività sul mercato
 
 internazionale del Paese in questione in una sezione della nomenclatura dell’allegato
@@ -149,11 +149,10 @@ Cooperazione amministrativa
 
 amministrativa e la cooperazione amministrativa sono rette dagli
 articoli 38–45 dell’ordinanza del 17 aprile 19967 sulle regole d’origine.
-
 2 Il DFE può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario
+
 se tale Paese non fornisce la collaborazione amministrativa in materia di controllo
 delle prove dell’origine o di lotta contro le pratiche fraudolente.
-
 Art. 8
 
 Ricorso alla clausola preferenziale
@@ -171,16 +170,15 @@ dell’agricoltura e la Segretaria di Stato dell’economia stabiliscono criteri
 Tra questi vi sono una crescita inusuale dei quantitativi importati, un aumento
 dell’offerta interna e una stagnazione della domanda interna, che comportano, o
 rischiano di comportare, un crollo dei prezzi alla produzione in Svizzera.
-
 3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio
 
 di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto
 concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali
 ai sensi dell’articolo 6.
 4 Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno
+
 19828 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
 all’Assemblea federale sulle misure adottate secondo il capoverso 1.
-
 Art. 9
 
 Diritto previgente: abrogazione
@@ -237,7 +235,7 @@ Codice ISO del Paese
 Nome del Paese
 Paesi che sono considerati Paesi in sviluppo meno progrediti
 (art. 6 cpv. 1)
-Paesi che hanno aderito ad un'iniziativa internazionale per la
+Paesi che hanno aderito ad un’iniziativa internazionale per la
 riduzione del debito e che non sono ancora liberati dai debiti
 (art. 6 cpv. 2)
 Sospensioni delle preferenze tariffali
@@ -317,8 +315,8 @@ stato solido) della tariffa doganale
 svizzera non sono applicabili alle
 merci originarie di questo Paese.
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1149).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Aggiornato dal
+n. I dell’O del 17 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4097).
 
 5
 
@@ -679,7 +677,6 @@ PK
 PM
 PN
 PY
-RS
 RW
 SA
 SB
@@ -720,7 +717,6 @@ Pakistan
 Saint Pierre e Miquelon
 Isole Pitcairn
 Paraguay
-Serbia
 Ruanda
 Arabia Saudita
 Isole Salomone
@@ -756,12 +752,14 @@ Uzbekistan
 Saint Vincent e Grenadine
 Venezuela
 Isole Vergini Britanniche
+Isole Vergini Americane
 
 UY
 UZ
 VC
 VE
 VG
+VI
 
 C
 
@@ -809,7 +807,6 @@ B
 
 C
 
-VI
 VN
 VU
 WF
@@ -819,7 +816,6 @@ YE
 ZM
 ZW
 
-Isole Vergini Americane
 Vietnam
 Vanuatu
 Wallis e Futuna
@@ -1927,9 +1923,6 @@ esente
 21 20, 29 20
 
 esente
-esente
-
-esente
 
 cuori di palma; ignami, patate dolci e
 parti commestibili di piante simili con
@@ -1958,6 +1951,9 @@ prugne
 12.50
 non a base di frutta a granella, ciliege o
 prugne
+
+esente
+esente
 14.—
 14.—
 
