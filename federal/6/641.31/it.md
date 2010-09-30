@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Legge federale del 21 marzo 1969 sull'imposizione del tabacco (Legge sull'imposizione del tabacco, LImT)"
 short: "LImT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20100101-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 
 641.31
 
-del 21 marzo 1969 (Stato 1° gennaio 2010)
+del 21 marzo 1969 (Stato 1° ottobre 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 32 e 41bis capoverso 1 lettera c e capoversi 2 e 3 della
@@ -30,44 +30,48 @@ I. Imposizione
 del tabacco
 
 1 La Confederazione riscuote un’imposta sui tabacchi manufatti … 7
-come pure sui prodotti utilizzati come il tabacco (prodotti di sostituzione).
-2 I termini tabacchi manufatti … e prodotti di sostituzione sono definiti
 
+come pure sui prodotti utilizzati come il tabacco (prodotti di sostituzione).
+
+2 I termini tabacchi manufatti e prodotti di sostituzione sono definiti
 nell’ordinanza del 15 dicembre 19698 sull’imposizione del tabacco.
+
 Art. 2
 II. Autorità
 
 Per quanto concerne le tasse gravanti sui tabacchi manufatti (imposta
 sul tabacco, dazi, imposta sul valore aggiunto), la Direzione generale
 delle dogane emana le istruzioni e prende le decisioni che non sono
+espressamente riservate ad un’altra autorità. 9 Essa ha la facoltà
 
 RU 1969 663
 1
 Introdotto dal n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 2
-[CS 1 3; RU 1958 375, 1973 429, 1980 380, 1996 2502]. Queste disposizioni corrispondono
-agli art. 95 cpv. 1, 131 cpv. 1 lett. a, 134 e 164 cpv. 1 della Cost. del 18 aprile 1999
-(RS 101).
+[CS 1 3; RU 1958 375, 1973 429, 1980 380, 1996 2502]. Queste disp. corrispondono agli
+art. 95 cpv. 1, 131 cpv. 1 lett. a, 134 e 164 cpv. 1 della Cost. del 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
-(RU 2003 2460 2461; FF 2002 2453).
+(RU 2003 2460; FF 2002 2453).
 4
 FF 1968 II 580
 5
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 6
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996
-(RU 1996 585 588; FF 1995 I 65).
+(RU 1996 585; FF 1995 I 65).
 7
 Espr. stralciata giusta il n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423). Di detta modifica è tenuto conto in tutto il
-presente testo
+(RU 2009 5561; FF 2008 423). Di detta modifica è tenuto conto in tutto il presente testo
 8
 [RU 1969 1289, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159. RU 2009 5577 art. 43]. Vedi ora l’O del
 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
+9
+Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
+(RU 2009 5561; FF 2008 423).
 
 1
 
@@ -75,7 +79,6 @@ presente testo
 
 Imposte
 
-espressamente riservate ad un’altra autorità. 9 Essa ha la facoltà
 d’impartire alle ditte iscritte nel registro dei fabbricanti, importatori e
 negozianti di materiale greggio, istruzioni circa le indicazioni, giustificazioni e misure necessarie per riscuotere e rimborsare le tasse nonché
 per operare dei controlli.
@@ -103,16 +106,18 @@ b.
 
 …11
 
-c.12 i prodotti di sostituzione.
+c.12
+
+i prodotti di sostituzione.
+
 2 …13
-3 Sono considerati pronti al consumo i tabacchi manufatti … che fino al
+3 Sono considerati pronti al consumo i tabacchi manufatti che fino al
 
 momento del consumo non subiscono più nessun processo di fabbricazione industriale.
 4 È considerato «Svizzera» il territorio doganale secondo l’articolo 3
 
 capoverso 1 della legge del 18 marzo 200514 sulle dogane (LD).15
 
-9
 10
 11
 12
@@ -123,18 +128,16 @@ capoverso 1 della legge del 18 marzo 200514 sulle dogane (LD).15
 2
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Abrogata dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585 588;
+(RU 2009 5561; FF 2008 423).
+Abrogata dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561;
+FF 2008 423).
+Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585;
 FF 1995 I 65).
-Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561;
+FF 2008 423).
 RS 631.0
 Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 
 Legge sull’imposizione del tabacco
 
@@ -152,7 +155,7 @@ b.
 
 c.
 
-i tabacchi manufatti … non destinati al consumo;
+i tabacchi manufatti non destinati al consumo;
 
 d.19 i tabacchi manufatti per attenuare l’asma, se sono registrati
 come medicamenti.
@@ -163,10 +166,10 @@ al pagamento
 Sono soggetti all’imposta:
 a.
 
-sui tabacchi … fabbricati in Svizzera: i fabbricanti dei prodotti
+sui tabacchi fabbricati in Svizzera: i fabbricanti dei prodotti
 pronti al consumo;
 
-b.20 sui tabacchi manufatti … importati: il debitore doganale.
+b.20 sui tabacchi manufatti importati: il debitore doganale.
 Art. 7
 IV. Successione
 fiscale
@@ -193,7 +196,6 @@ la persona giuridica che ritira, con attivo e passivo, il patrimonio
 o l’azienda di un’altra persona giuridica.
 
 3 Se entrano in considerazione più successori fiscali, ciascuno deve
-
 adempiere personalmente i doveri imposti dalla presente legge e può
 valersi dei diritti giusta la medesima. Ogni successore fiscale libera gli
 altri per l’ammontare del suo pagamento; il diritto di ricorso è disciplinato secondo il rapporto giuridico tra loro esistente.
@@ -205,14 +207,14 @@ altri per l’ammontare del suo pagamento; il diritto di ricorso è disciplinato
 20
 
 Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 RS 631.0
 Abrogata dal n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
-1° mag. 2007 (RS 631.0).
-Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585 588;
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585;
 FF 1995 I 65).
 Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 
 3
 
@@ -255,20 +257,21 @@ dell’obbligo
 
 a.
 
-per i tabacchi manufatti … prodotti in Svizzera, dal momento in
-cui sono imballati definitivamente per essere smerciati al consumatore;
+per i tabacchi manufatti prodotti in Svizzera, dal momento in cui
+sono imballati definitivamente per essere smerciati al consumatore;
 
-b.22 per i tabacchi manufatti … importati, secondo le prescrizioni
-che disciplinano l’inizio dell’obbligazione doganale;
+b.22 per i tabacchi manufatti importati, secondo le prescrizioni che
+disciplinano l’inizio dell’obbligazione doganale;
 c.23 per i tabacchi manufatti posti in depositi fiscali autorizzati, al
 momento in cui lasciano il deposito o vi sono utilizzati.
-2 Se i tabacchi manufatti … prodotti in Svizzera, non imballati defini-
+2 Se i tabacchi manufatti prodotti in Svizzera, non imballati definiti-
 
-tivamente per essere smerciati al consumatore, sono consegnati a
-persone o ditte non iscritte nel registro di cui all’articolo 13, oppure
-vanno ad altra destinazione, l’imposta è dovuta dal fabbricante non
-appena la merce lascia l’azienda; l’aliquota d’imposta applicabile è
-quella che grava sul prodotto fabbricato, pronto al consumo, maggiormente imposto.
+vamente per essere smerciati al consumatore, sono consegnati a persone
+o ditte non iscritte nel registro di cui all’articolo 13, oppure vanno ad
+altra destinazione, l’imposta è dovuta dal fabbricante non appena la
+merce lascia l’azienda; l’aliquota d’imposta applicabile è quella che
+grava sul prodotto fabbricato, pronto al consumo, maggiormente
+imposto.
 
 21
 22
@@ -277,10 +280,10 @@ quella che grava sul prodotto fabbricato, pronto al consumo, maggiormente impost
 4
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-Introdotta dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+Introdotta dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 
 Legge sull’imposizione del tabacco
@@ -312,34 +315,31 @@ altri tabacchi manufatti, come pure per il tabacco da masticare e
 da fiuto, in per cento del prezzo al minuto.24
 
 2 Se il prezzo al minuto contribuisce a stabilire l’aliquota d’imposta,
-
 quest’ultima si calcola per gli imballaggi d’assortimenti e gli imballaggi
 speciali, secondo il prezzo dell’imballaggio più usato nella vendita al
 minuto. I termini «imballaggi d’assortimenti» e «imballaggi speciali»
 sono definiti più esattamente nell’ordinanza del 15 dicembre 196925
 concernente l’imposizione sul tabacco.
-3 Il prezzo che il fabbricante o l’importatore ha stampato sugli imbal-
-
-laggi per la vendita al minuto non può essere superato al momento della
+3 Il prezzo che il fabbricante o l’importatore ha stampato sugli imballaggi per la vendita al minuto non può essere superato al momento della
 vendita.26
+
 Art. 11
 III. Calcolo
 dell’imposta
 (tariffa delle
 imposte)
 
-1 L’imposta sui tabacchi manufatti si calcola secondo le tariffe che
-
-figurano negli allegati I–IV.27
-2 Per cofinanziare i contributi della Confederazione all’assicurazione
-
-per la vecchiaia, i superstiti e l’invalidità e alle prestazioni complementari della medesima e in vista dell’adeguamento alle aliquote d’imposta in vigore nella Comunità europea, il Consiglio federale può:
-
 24
 25
 26
 27
 28
+
+1 L’imposta sui tabacchi manufatti si calcola secondo le tariffe che
+
+figurano negli allegati I–IV.27
+2 Per cofinanziare i contributi della Confederazione all’assicurazione
+per la vecchiaia, i superstiti e l’invalidità e alle prestazioni complementari della medesima e in vista dell’adeguamento alle aliquote d’imposta in vigore nella Comunità europea, il Consiglio federale può:
 
 a.
 
@@ -354,12 +354,12 @@ sui sigari e i cigarillos, applicabili all’entrata in vigore della
 modifica del 19 dicembre 2008 della presente legge;
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585 588;
+Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585;
 FF 1995 I 65).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 RU 2003 2460
 
 5
@@ -399,11 +399,11 @@ greggio
 
 a.
 
-dei fabbricanti di tabacchi manufatti … ;
+dei fabbricanti di tabacchi manufatti;
 
 b.
 
-degli importatori di tabacchi manufatti … da rivendere;
+degli importatori di tabacchi manufatti da rivendere;
 
 c.
 
@@ -412,7 +412,8 @@ materiale greggio, anche indigeno.
 
 2 Chiunque, nella Svizzera, fabbrica industrialmente tabacchi manufatti
 
-… oppure li importa per rivenderli,
+oppure li importa per rivenderli,
+
 chiunque importa materiale greggio oppure commercia in Svizzera con
 detto materiale, indigeno o importato, deve farsi iscrivere nel registro
 corrispondente.
@@ -420,9 +421,7 @@ corrispondente.
 
 a.
 
-i fabbricanti e gli importatori di tabacchi manufatti … devono
-avere il domicilio, o la sede principale iscritta, in Svizzera,
-depositare un impegno di garanzia (revers) conformemente
+i fabbricanti e gli importatori di tabacchi manufatti devono avere il domicilio, o la sede principale iscritta, in Svizzera, depositare un impegno di garanzia (revers) conformemente
 all’articolo 14 e presentare una cauzione secondo l’articolo 21;
 
 b.
@@ -442,19 +441,18 @@ delle dogane. Le ditte che abbandonano l’attività commerciale, il
 6
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Abrogato dal n. I della LF del 24 mar. 1995 (RU 1996 585; FF 1995 I 65).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 Legge sull’imposizione del tabacco
 
 641.31
 
 domicilio o la sede commerciale in Svizzera sono cancellate dal registro.
-5 Il termine «materiale greggio» è definito nell’ordinanza del 15 di-
+5 Il termine «materiale greggio» è definito nell’ordinanza del 15 dicembre 196932 concernente l’imposizione sul tabacco.
 
-cembre 196932 concernente l’imposizione sul tabacco.
 Art. 14
 2. Impegno di
 garanzia (revers)
@@ -469,30 +467,30 @@ greggio
 zione generale delle dogane:
 a.
 
-i fabbricanti di tabacchi manufatti … si obbligano a lavorare
-nella propria azienda o a consegnare unicamente a ditte iscritte
-nel registro il materiale greggio, importato o acquistato in
-Svizzera, come anche i tabacchi manufatti, non pronti al consumo, che essi hanno fabbricato o acquistato dalla produzione
-indigena;
+i fabbricanti di tabacchi manufatti si obbligano a lavorare nella
+propria azienda o a consegnare unicamente a ditte iscritte nel
+registro il materiale greggio, importato o acquistato in Svizzera,
+come anche i tabacchi manufatti, non pronti al consumo, che
+essi hanno fabbricato o acquistato dalla produzione indigena;
 
 b.
 
 gli importatori e i negozianti di materiale greggio destinato alla
-fabbricazione industriale di tabacchi manufatti …, si obbligano
-a consegnare il materiale greggio unicamente alle ditte iscritte
-nel registro;
+fabbricazione industriale di tabacchi manufatti, si obbligano a
+consegnare il materiale greggio unicamente alle ditte iscritte nel
+registro;
 
 c.
 
-i fabbricanti di tabacchi manufatti …, gli importatori di tabacchi
-manufatti …33destinati ad essere rivenduti e i negozianti e gli
+i fabbricanti di tabacchi manufatti, gli importatori di tabacchi
+manufatti …33 destinati ad essere rivenduti e i negozianti e gli
 importatori di materiale greggio si obbligano ad osservare le
 prescrizioni commerciali della presente legge e dell’ordinanza
 15 dicembre 196934 concernente l’imposizione sul tabacco.
 
 2 Ai titolari di impegni di garanzia (revers) è assegnato un numero di
-
 controllo.
+
 Art. 15
 3. Misure
 di controllo
@@ -502,9 +500,7 @@ di controllo
 34
 35
 
-1 I fabbricanti di tabacchi manufatti, i gestori di depositi fiscali auto-
-
-rizzati, come anche gli importatori e i negozianti di materiale greggio
+1 I fabbricanti di tabacchi manufatti, i gestori di depositi fiscali autorizzati, come anche gli importatori e i negozianti di materiale greggio
 devono tenere un registro di controllo completo che menzioni anche le
 scorte di magazzino e le loro mutazioni, secondo le istruzioni della
 Direzione generale delle dogane. 35 Essi devono conservare, durante
@@ -513,13 +509,15 @@ giustificativi, presentarli a domanda della Direzione generale delle
 dogane e dare a questa tutte le informazioni sui fatti importanti per
 l’esecuzione della presente legge. La Direzione generale delle dogane
 può, inoltre, far controllare dai suoi organi, in ogni momento e senza
+preavviso, i locali e gli impianti di fabbricazione, i magazzini e gli altri
+locali commerciali.
 
 Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
 Espr. stralciata giusta il n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 7
 
@@ -527,15 +525,13 @@ Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 201
 
 Imposte
 
-preavviso, i locali e gli impianti di fabbricazione, i magazzini e gli altri
-locali commerciali.
 2 L’utilizzazione o la cessione di materiale greggio per scopi diversi
 
 dalla confezione di tabacchi manufatti è subordinata all’autorizzazione
 della Direzione generale delle dogane. Se il materiale greggio è stato
 importato in franchigia, vengono successivamente riscossi i diritti di
 dogana.
-3 La distruzione di materiale greggio e tabacchi manufatti … non ancora
+3 La distruzione di materiale greggio e tabacchi manufatti non ancora
 
 imposti è subordinata all’autorizzazione della Direzione generale delle
 dogane.
@@ -543,8 +539,9 @@ Art. 16
 4. Prescrizioni
 di commercio
 
-1 I tabacchi manufatti pronti al consumo, confezionati in Svizzera,
+1I
 
+tabacchi manufatti pronti al consumo, confezionati in Svizzera,
 possono uscire di fabbrica solo in imballaggi per la vendita al minuto. I
 manufatti di tabacco possono essere importati solo in imballaggi per la
 vendita al minuto. Questi devono recare le indicazioni seguenti:
@@ -563,9 +560,11 @@ il peso del contenuto, per il trinciato, il filato, il tabacco da
 masticare e da fiuto, le spuntature di sigari (cimette).36
 
 1bis Le indicazioni di cui alle lettere a e b non sono necessarie sugli
+
 imballaggi per la vendita al minuto di tabacchi manufatti destinati
 all’esportazione sotto vigilanza doganale o posti in un deposito fiscale
 autorizzato.37
+
 2 Per i tabacchi manufatti pronti al consumo, qui menzionati, sono
 
 autorizzati unicamente i seguenti imballaggi per la vendita al minuto:
@@ -582,31 +581,30 @@ c.
 trinciato, diverso dal fino: 1000 grammi, al massimo, di contenuto.
 
 3 …38
+4 Per l’applicazione della presente legge, l’ordinanza 15 dicembre
+1969 39 concernente l’imposizione sul tabacco può imporre obblighi
+suppletivi ai commercianti e ai negozianti di tabacchi manufatti.
 
 36
 37
 38
+39
 
 8
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+(RU 2009 5561; FF 2008 423).
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
+Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
 
 Legge sull’imposizione del tabacco
 
 641.31
 
-4 Per
-
-l’applicazione della presente legge, l’ordinanza 15 dicembre
-1969 39 concernente l’imposizione sul tabacco può imporre obblighi
-suppletivi ai commercianti e ai negozianti di tabacchi manufatti …
 Art. 17
-
 II. Determinazio- 1 L’aliquota d’imposta applicabile alle sorte di sigari e sigarette fabbrine e pagamento
 cate in Svizzera è prestabilita dalla Direzione generale delle dogane
 dell’imposta
@@ -618,26 +616,24 @@ alle disposizioni dell’ordinanza 15 dicembre 196941 concernente l’ime sigare
 posizione sul tabacco.
 
 2 A richiesta, l’aliquota d’imposta per le sorte di sigari e sigarette che un
-
 importatore importa regolarmente è pure stabilita conformemente al
 capoverso 1.
+
 Art. 18
 2. Ammontare42
 
 1 L’imposta sui tabacchi manufatti, fabbricati in Svizzera o immessi in
-
 consumo all’uscita di un deposito fiscale autorizzato, è stabilita secondo
 la dichiarazione fiscale presentata mensilmente dal fabbricante o dal
 gestore del deposito fiscale autorizzato alla Direzione generale delle
 dogane.43
 2 La dichiarazione fiscale è vincolante per il compilatore e, riservato il
-
 risultato d’un esame ufficiale, costituisce la base per la determinazione
 dell’imposta in ogni singolo caso.
 3 L’imposta sui tabacchi manufatti importati è stabilita dagli uffici
-
 doganali in base alle dichiarazioni doganali loro presentate. La forma
 della dichiarazione è retta dall’articolo 28 LD44.45
+
 Art. 19
 3. Esigibilità46
 
@@ -645,8 +641,9 @@ Art. 19
 
 assoggettati all’imposta che hanno prestato garanzia secondo gli articoli
 21 capoverso 1 o 26c, il termine di pagamento scade l’ultimo giorno del
+secondo mese successivo al giorno dell’esigibilità. L’Amministrazione
+federale delle dogane (Amministrazione delle dogane) può eccezionalmente prorogare il termine di pagamento.47
 
-39
 40
 41
 42
@@ -654,20 +651,22 @@ assoggettati all’imposta che hanno prestato garanzia secondo gli articoli
 44
 45
 46
+47
 
+Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
+(RU 2009 5561; FF 2008 423).
 Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
+(RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 RS 631.0
 Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
+Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
+(RU 2009 5561; FF 2008 423).
 
 9
 
@@ -675,8 +674,6 @@ Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 201
 
 Imposte
 
-secondo mese successivo al giorno dell’esigibilità. L’Amministrazione
-delle dogane può eccezionalmente prorogare il termine di pagamento.47
 2 Per le importazioni in traffico postale e turistico, per cui l’importatore
 
 non produce una dichiarazione doganale scritta (art. 18 cpv. 3) e nei casi
@@ -689,15 +686,13 @@ IIbis. Interessi
 1 In caso di ritardo nel pagamento dell’imposta è dovuto un interesse di
 
 mora a contare dalla sua esigibilità.
-2 L’Amministrazione delle dogane deve versare un interesse remune-
 
-rativo a partire dal momento in cui, a torto, ha riscosso un importo o non
+2 L’Amministrazione delle dogane deve versare un interesse remunerativo a partire dal momento in cui, a torto, ha riscosso un importo o non
 lo ha rimborsato.
 3 Il
 
 Consiglio federale può prevedere eccezioni per la riscossione
 dell’interesse di mora.
-
 4 Il Dipartimento federale delle finanze fissa i tassi d’interesse.
 
 Art. 21
@@ -715,31 +710,8 @@ stati adempiuti tutti gli obblighi. L’importo della garanzia è stabilito
 dalla Direzione generale delle dogane.
 2 La Confederazione ha un diritto di pegno legale sui tabacchi manufatti
 
-… per cui l’imposta è dovuta (diritto di pegno in materia d’imposta sul
+per cui l’imposta è dovuta (diritto di pegno in materia d’imposta sul
 tabacco). Le nome sul pegno doganale sono applicabili per analogia.
-
-47
-48
-49
-50
-51
-
-10
-
-Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-RS 631.0
-Nuovo testo dei per. giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-
-Legge sull’imposizione del tabacco
-
-641.31
-
 Art. 22
 IV. Riscossione
 posticipata e
@@ -747,13 +719,33 @@ restituzione
 d’ufficio
 dell’imposta
 
+48
+49
+50
+51
+
+10
+
 1 Se, in seguito ad errore dell’Amministrazione delle dogane, un’im-
 
 posta non fosse stata determinata affatto o lo fosse stata insufficientemente oppure un rimborso fosse stato stabilito troppo alto, può essere
 rivendicata la differenza, in quanto non sia prescritta giusta l’articolo 23.
-2 Se la verificazione ufficiale della determinazione dell’imposta o il
 
+Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
+(RU 2009 5561; FF 2008 423).
+RS 631.0
+Nuovo testo dei per. giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
+(RU 2009 5561; FF 2008 423).
+
+Legge sull’imposizione del tabacco
+
+641.31
+
+2 Se la verificazione ufficiale della determinazione dell’imposta o il
 controllo aziendale fa scoprire che un’imposta è stata riscossa indebitamente, la somma pagata di troppo è restituita d’ufficio.
+
 Art. 23
 V. Prescrizione
 
@@ -761,7 +753,6 @@ V. Prescrizione
 
 in cui è sorto.52
 2 La prescrizione non decorre, o rimane sospesa, fintanto che dura una
-
 procedura di reclamo, ricorso o revisione concernente l’obbligo di
 pagare l’imposta o il credito fiscale.
 3 La prescrizione è interrotta ogni volta che una persona tenuta al
@@ -769,11 +760,10 @@ pagamento riconosce il credito fiscale e ogni volta che un atto ufficiale
 inteso ad esigerlo è ad essa notificato. Un nuovo termine di prescrizione
 comincia a decorrere ad ogni interruzione.
 4 La sospensione e l’interruzione hanno effetto nei confronti di tutte le
-
 persone tenute al pagamento.
 5 Il credito fiscale si prescrive in ogni caso in quindici anni, a contare
-
 dall’anno civile in cui è sorto.53
+
 Art. 24
 VI. Rimborso e
 condono
@@ -784,8 +774,8 @@ condono
 54
 
 1 L’imposta sui tabacchi manufatti fabbricati in Svizzera e sui tabacchi
-
 manufatti importati è rimborsata all’assoggettato se:
+
 a.
 
 la merce è esportata in territorio doganale estero, sotto vigilanza
@@ -798,14 +788,14 @@ la merce è rimasta presso il fabbricante o l’importatore oppure il
 fabbricante, l’importatore o il gestore di un deposito fiscale
 autorizzato l’hanno ritirata dal mercato, a condizione che, entro
 due anni dal pagamento dell’imposta, venga presentata, in imballaggi intatti per la vendita al minuto, alla Direzione generale
-delle dogane e, sotto il controllo di questa, venga resa inutiliz-
+delle dogane e, sotto il controllo di questa, venga resa inutilizzabile o trattata in modo da poter essere reimpiegata nella fabbricazione;
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+(RU 2009 5561; FF 2008 423).
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 11
 
@@ -813,7 +803,6 @@ Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 201
 
 Imposte
 
-zabile o trattata in modo da poter essere reimpiegata nella fabbricazione;
 c.
 
 è provato che la merce è stata distrutta o resa inutilizzabile,
@@ -824,8 +813,8 @@ accidentalmente o per forza maggiore, nell’azienda del fabbricante o dell’im
 nell’ordinanza 15 dicembre 1969 56 concernente l’imposizione sul
 tabacco.
 3 L’imposta rimborsata è nuovamente dovuta in caso di reimportazione
-
 della merce in questione.
+
 Art. 2557
 2. Condono
 
@@ -850,7 +839,6 @@ trattamento,
 gestione
 
 1 Il fabbricante e gli importatori di tabacchi manufatti che offrono le
-
 garanzie richieste sono autorizzati a fabbricare, trattare e gestire tabacchi manufatti in sospensione d’imposta in un deposito fiscale autorizzato.
 2 Per gestione si intende in particolare l’immagazzinamento, la rice-
 
@@ -866,15 +854,15 @@ zione e la preparazione in vista della spedizione.
 12
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 RS 631.0
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 Legge sull’imposizione del tabacco
 
@@ -927,28 +915,27 @@ Art. 26e65
 VI. Trasporto
 
 1 Per i tabacchi manufatti importati, non ancora imposti, trasportati
-
 dalla frontiera a un deposito fiscale autorizzato, gli importatori assumono gli obblighi derivanti dalla presente legge; devono prestare
 garanzia per l’imposta e gli altri tributi.
 2 Per i tabacchi manufatti non ancora imposti trasportati da un deposito
-
 fiscale autorizzato a un altro o, se si tratta di tabacchi manufatti destinati
 all’esportazione, da un deposito fiscale autorizzato alla frontiera, i
+
 61
 62
 63
 64
 65
 
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 
 13
@@ -1021,14 +1008,14 @@ istituito per cofinanziare il tabacco indigeno;
 14
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. I 31 della LF del 9 ott. 1992 concernente la riduzione di aiuti
-finanziari e di indennità, in vigore dal 1° gen. 1993 (RU 1999 325).
+finanziari e di indennità, in vigore dal 1° gen. 1993 (RU 1993 325; FF 1992 III 294).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 Legge sull’imposizione del tabacco
 
@@ -1038,14 +1025,13 @@ c.71 obbligare i fabbricanti e gli importatori di sigarette e di tabacco
 trinciato fine a versare una tassa di pari importi in un fondo di
 prevenzione del tabagismo.72
 3 Il fondo di finanziamento di cui al capoverso 2 lettera b è gestito dalla
-
 Società cooperativa per l’acquisto del tabacco e sottostà alla vigilanza
 della Direzione generale delle dogane.73
 4 Il fondo di prevenzione del tabagismo di cui al capoverso 2 lettera c è
-
 gestito da un’organizzazione di prevenzione e sottostà alla vigilanza
 dell’Ufficio federale della sanità pubblica in collaborazione con
 l’Ufficio federale dello sport.74
+
 Art. 29
 III. Collaborazione dei Cantoni
 e delle
@@ -1059,14 +1045,11 @@ Sezione 7:
 Restituzione di un importo rimborsato o condonato a torto75
 Art. 3076
 1 Se l’imposta è stata rimborsata o condonata a torto, l’Amministrazione
-
 delle dogane ne chiede la restituzione.
 2 Il diritto alla restituzione si prescrive in cinque anni a contare dal
-
 momento in cui l’Amministrazione delle dogane ne ha avuto notizia, ma
 al più tardi in dieci anni a contare dal giorno in cui è sorto.
 3 La prescrizione è interrotta da qualsiasi azione ufficiale per far valere
-
 la restituzione; essa è sospesa fintanto che l’assoggettato non può essere
 escusso in Svizzera.
 
@@ -1079,18 +1062,18 @@ escusso in Svizzera.
 76
 
 Introdotta dal n. I della LF del 21 mar. 2003 (RU 2003 2460; FF 2002 2435).l Nuovo
-testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996
-(RU 1996 585 588; FF 1995 I 65).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+(RU 1996 585; FF 1995 I 65).
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 15
 
@@ -1105,11 +1088,13 @@ I. Reclamo
 1 Le decisioni della Direzione generale delle dogane possono essere
 
 impugnate con reclamo nel termine di trenta giorni dalla notificazione.
+
 2 Il reclamo deve essere presentato per scritto alla Direzione generale
 
 delle dogane; esso deve contenere delle conclusioni precise e indicare i
 fatti sui quali è fondato. I mezzi di prova devono essere indicati sul
 reclamo e, se possibile, vi saranno allegati.
+
 3 Se il reclamo è ammissibile, la Direzione generale delle dogane riesa-
 
 mina la decisione senza essere vincolata alle conclusioni presentate.
@@ -1120,6 +1105,7 @@ non sia conforme alla legge.
 5 La decisione sul reclamo deve essere motivata e indicare i rimedi
 
 giuridici.
+
 Art. 3278
 II. Ricorso
 doganale
@@ -1143,16 +1129,16 @@ I. Infrazioni
 16
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 RS 631.0
 Abrogato dal n. 53 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
+Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561;
+FF 2008 423).
 
 Legge sull’imposizione del tabacco
 
@@ -1162,8 +1148,8 @@ Art. 3583
 2. Sottrazione
 
 1 Chiunque, intenzionalmente o per negligenza, al fine di procacciare un
-
 profitto a sé o a un terzo:
+
 a.
 
 sottrae alla Confederazione le imposte sui tabacchi manufatti;
@@ -1183,12 +1169,11 @@ altro vantaggio fiscale indebito,
 dell’imposta sottratta o dell’indebito profitto, se tale quintuplo supera
 30 000 franchi.
 2 È fatto salvo l’articolo 14 della legge federale del 22 marzo 197484 sul
-
 diritto penale amministrativo (DPA).
 3 In caso di circostanze aggravanti, l’importo massimo della multa è
-
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva
 fino a un anno.
+
 Art. 3685
 3. Messa
 in pericolo
@@ -1198,9 +1183,8 @@ dell’imposta
 84
 85
 
-1 Chiunque, intenzionalmente o per negligenza, compromette l’appli-
+1 Chiunque, intenzionalmente o per negligenza, compromette l’applicazione legale dell’imposta sui tabacchi manufatti:
 
-cazione legale dell’imposta sui tabacchi manufatti:
 a.
 
 non assolvendo l’obbligo d’annunciarsi come fabbricante,
@@ -1226,10 +1210,10 @@ d.
 contravvenendo all’obbligo di tenere regolarmente e di conservare i libri di commercio, i registri e i documenti giustificativi;
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 RS 313.0
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 17
 
@@ -1264,18 +1248,18 @@ indicato sul pacchetto di vendita al dettaglio,
 
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva
 fino a un anno.
-4È
 
-fatta salva l’azione penale conformemente all’articolo 285 del
+4 È fatta salva l’azione penale conformemente all’articolo 285 del
 Codice penale87 se si tratta di un’infrazione ai sensi del capoverso 1
 lettera e.
+
 Art. 3788
 4. Ricettazione
 fiscale
 
 Chiunque acquista, riceve in dono, in pegno o comunque in consegna,
-occulta, aiuta a spacciare o mette in circolazione tabacchi manufatti …,
-di cui sa o deve presumere che l’imposta è stata sottratta, è punito con la
+occulta, aiuta a spacciare o mette in circolazione tabacchi manufatti, di
+cui sa o deve presumere che l’imposta è stata sottratta, è punito con la
 pena applicabile all’autore.
 Art. 3889
 
@@ -1307,10 +1291,11 @@ la commissione di infrazioni fiscali per mestiere o per abitudine.
 
 RS 313.0
 RS 311.0
-Nuovo testo giusta il n. 9 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+Nuovo testo giusta il n. 9 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+(RU 2009 5561; FF 2008 423).
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 
 Legge sull’imposizione del tabacco
@@ -1325,7 +1310,7 @@ d’ordine
 1 Chiunque contravviene alle prescrizioni commerciali;
 
 chiunque, iscritto nel registro quale fabbricante, importatore o negoziante di materiale greggio, omette d’annunciare il cambiamento di
-ragione sociale, domicilio personale, sede sociale o attività commerciale; chiunque contravviene altrimenti a una prescrizione della presente legge sull’imposizione di tabacchi manufatti … o di un’ordinanza
+ragione sociale, domicilio personale, sede sociale o attività commerciale; chiunque contravviene altrimenti a una prescrizione della presente legge sull’imposizione di tabacchi manufatti o di un’ordinanza
 d’esecuzione, alle istruzioni di carattere generale emanate in base a tali
 prescrizioni o elude una decisione notificatagli individualmente con la
 comminatoria della pena contemplata nel presente articolo,
@@ -1355,11 +1340,8 @@ II. Diritto
 applicabile
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla presente
-
 legge e alla DPA96.
-2 L’autorità incaricata del procedimento e del giudizio è l’Amministra-
-
-zione delle dogane.
+2 L’autorità incaricata del procedimento e del giudizio è l’Amministrazione delle dogane.
 
 91
 92
@@ -1369,13 +1351,13 @@ zione delle dogane.
 96
 
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 RS 313.0
-Abrogato dal n. 9 dell’all. al DPA (RS 313.0).
+Abrogato dal n. 9 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 RS 313.0
 
 19
@@ -1401,6 +1383,7 @@ fiscale, commesse in un’azienda, la Direzione generale delle dogane
 può ordinare la cancellazione dell’azienda, per una durata massima di
 cinque anni, dal registro dei fabbricanti, importatori o negozianti di
 materiale greggio oppure rifiutare l’iscrizione.
+
 2 In casi gravi d’ottenimento illecito di contributi o di elusione di resti-
 
 tuzione, la Direzione generale delle dogane può privare l’autore e
@@ -1417,23 +1400,30 @@ Art. 45101
 I. Tariffa dei dazi
 sui tabacchi
 
-97
-
 La tariffa dei dazi sui tabacchi è prevista al capitolo 24 della tariffa
 generale allegata alla legge del 9 ottobre 1986 102 sulla tariffa delle
-dogane (LTD).
+dogane.
+Art. 46
 
-Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561 5572;
+II. Abrogazione
+del diritto
+anteriore
+
+97
+
+A contare dall’entrata in vigore della presente legge sono abrogati:
+
+Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561;
 FF 2008 423).
 98
 RS 313.0
 99
-Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585 588;
+Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585;
 FF 1995 I 65).
 100 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 101 Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 102 RS 632.10; giusta l’art. 5 cpv. 1 della L sulle pubblicazioni ufficiali del 18 giu. 2004
 (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il
 testo di queste modifiche può essere consultato presso la Direzione generale delle dogane,
@@ -1446,12 +1436,6 @@ Legge sull’imposizione del tabacco
 
 641.31
 
-Art. 46
-II. Abrogazione
-del diritto
-anteriore
-
-A contare dall’entrata in vigore della presente legge sono abrogati:
 a.
 
 il capo quarto della seconda parte e l’allegato «Tariffa dei dazi
@@ -1482,8 +1466,8 @@ Data dell’entrata in vigore: 1° gennaio 1970106
 RS 831.10
 RU 1964 277
 Abrogato dal n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007
-(RS 631.0).
-106 DCF del 7 ago. 1969 (RU 1969 683).
+(RU 2007 1411; FF 2004 485).
+106 DCF del 7 ago. 1969.
 
 21
 
@@ -1495,11 +1479,13 @@ Allegato I107
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per le sigarette
-L’imposta108 ammonta a 9,923 centesimi il pezzo e al 25 per cento del prezzo al
-minuto, ma almeno a 17,298 centesimi il pezzo.
+L’imposta ammonta a 11,494 centesimi il pezzo e al 25 per cento del prezzo al
+minuto, ma almeno a 20,244 centesimi il pezzo.
 Osservazioni
 
 107
+
+22
 
 1.
 
@@ -1514,26 +1500,21 @@ L’aliquota d’imposta globale per 1000 pezzi risultante dall’elemento speci
 prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso.
 Le frazioni di centesimo non contano.
 
-Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
-108 Ora: 10,942 centesimi il pezzo e 25 per cento del prezzo al minuto, ma almeno 19,067
-centesimi il pezzo. Conformemente all’art. 11 cpv. 2, il Consiglio federale ha modificato
-questa tariffa d’imposta che figurava a l’all. IV giusta l’art. 2 dell’O del 24 set. 2004,
-nel testo del 26 nov. 2008 (vedi RU 2008 5733; RS 641.31).
+Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008 (RU 2009 5561; FF 2008 423).
+Aggiornato dall'art. 1 dell’O del 24 set. 2010 che modifica la tariffa d’imposta per le
+sigarette, in vigore dal 1° ott. 2010 (RU 2010 4279
 
-22
-
-Imposizione del tabacco – LF
+Imposizione del tabacco. LF
 
 641.31
-Allegato II109
+Allegato II108
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per i sigari e i cigarillos
 L’imposta ammonta a 0,36 centesimi il pezzo e all’1 per cento del prezzo al minuto.
 Osservazioni
 
-109
+108
 
 1.
 
@@ -1549,7 +1530,7 @@ prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso.
 Le frazioni di centesimo non contano.
 
 Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 23
 
@@ -1557,7 +1538,7 @@ Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° 
 
 Imposte
 
-Allegato III110
+Allegato III109
 (art. 11 cpv. 1)
 
 Tariffa d’imposta per il tabacco trinciato fine
@@ -1565,7 +1546,7 @@ L’imposta ammonta a 30 franchi il chilogrammo e al 25 per cento del prezzo al
 minuto, ma almeno a 50 franchi il chilogrammo.
 Osservazioni
 
-110
+109
 
 24
 
@@ -1584,43 +1565,34 @@ al prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per
 eccesso. Le frazioni di centesimo non contano.
 
 Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
-Imposizione del tabacco – LF
+Imposizione del tabacco. LF
 
 641.31
-Allegato IV111
+Allegato IV110
+(art. 11 cpv. 1)
 
-Tariffa d’imposta per le sigarette …
-L’imposta ammonta:
+Tariffa d’imposta per il tabacco da fumo diverso dal tabacco
+trinciato fine e per gli altri tabacchi manufatti (tabacco in rotoli,
+spuntature di sigari e altro) e per il tabacco da masticare
+e da fiuto
+L’imposta ammonta a:
 –
 
-per le sigarette
-a 10,942 centesimi il pezzo e al 25 per cento del prezzo al minuto, ma almeno
-19,067 centesimi il pezzo;
+per il tabacco da fumo diverso dal tabacco trinciato fine e per gli altri tabacchi
+manufatti (tabacco in rotoli, spuntature di sigari e altro):
+10 per cento del prezzo al minuto;
 
 –
 
-per la carta da sigarette
-a 1,5 centesimi il pezzo.
+per il tabacco da masticare e da fiuto:
+5 per cento del prezzo al minuto.
 
-Osservazioni
-
-111
-
-1.
-
-La competenza di cui dispone il Consiglio federale giusta l’articolo 11 lettera b di aumentare dell’80 per cento le aliquote d’imposta si riferisce all’imposta stabilita per pezzo e all’imposta minima per pezzo, ma non alla parte
-d’imposta stabilita in funzione del prezzo di vendita al minuto.
-
-2.
-
-L’aliquota d’imposta globale per 1000 pezzi risultante dall’elemento specifico relativo al numero di pezzi e dall’elemento proporzionale relativo al
-prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso.
-Le frazioni di centesimo non contano.
+110
 
 Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
 
 25
 
@@ -1628,11 +1600,11 @@ Nuovo testo giusta il n. II cpv. 1 della LF del 19 dic. 2008, in vigore dal 1° 
 
 Imposte
 
-Allegato V112
+Allegato V111
 
-112
+111
 
 26
 
 Abrogato dal n. II cpv. 2 della LF del 19 dic. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5561 5572; FF 2008 423).
+(RU 2009 5561; FF 2008 423).
