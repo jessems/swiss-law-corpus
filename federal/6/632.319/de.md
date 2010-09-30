@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20100701-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Zollansätze für Waren im Verkehr mit
 Freihandelspartnern (ausgenommen EU- und EFTAMitgliedstaaten)
 (Freihandelsverordnung 2)1
-vom 27. Juni 1995 (Stand am 1. Juli 2010)
+vom 27. Juni 1995 (Stand am 1. Oktober 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über
@@ -53,10 +53,10 @@ SR 632.10
 Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3483).
 6
-Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2669). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der
-Arabischen Golfstaaten, für Kolumbien, für Albanien und für Serbien (Art. 1 Bst. a und b)
-wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
+Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010
+2669) und seit 1. Okt. 2010 für Serbien (AS 2010 4095). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien und für
+Albanien (Art. 1 Bst. a und b) wird zu einem späteren Zeitpunkt festgelegt (Ziff. III
+Abs. 2 der genannten Änd.).
 7
 Südafrikanische Zollunion: Botsuana, Lesotho, Namibia, Südafrika, Swasiland.
 8
@@ -83,13 +83,14 @@ Zollkontingente
 1 Waren, für die beschränkte präferenzielle Einfuhrmengen (Zollkontingente) gelten,
 
 sind mit den betreffenden Mengen in Anhang 2 festgelegt.
+
 2 Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elekt-
 
 ronischer Datenverarbeitung zu erfolgen. Die Eidgenössische Zollverwaltung kann
 im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei
 Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
-3 Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach
 
+3 Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach
 Anhang 2 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt,
 bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere
 Bestimmungen nach der Agrareinfuhrverordnung vom 7. Dezember 199810 (AEV)
@@ -97,11 +98,13 @@ und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.
 4 Sind besondere Bestimmungen nach Absatz 3 anwendbar, so werden Zollkontin-
 
 gentsanteile im Rahmen der Zollkontingente nur zugeteilt, wenn ein Zollkontingentsanteil nach der AEV und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung zugeteilt worden ist.
+
 5 Bei Ausschöpfung eines Zollkontingents nach der AEV gestattet das Bundesamt
 
 für Landwirtschaft die Einfuhr zum Präferenz-Zollansatz nach Anhang 2, sofern
 vertragliche Verpflichtungen dies vorsehen, bis das entsprechende Zollkontingent
 ebenfalls ausgeschöpft ist.11
+
 6 Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der
 
 Zollkontingente periodisch auf elektronischem Weg.
@@ -144,6 +147,7 @@ Eidgenössischen Finanzdepartement die Zollansätze nach Anhang 4 sistieren oder
 die Ausfuhr der Waren von Bedingungen abhängig machen oder mit Auflagen
 versehen, damit verhindert wird, dass durch Wiederausfuhr in Länder, die weder
 EU- oder EFTA-Mitgliedstaaten noch Freihandelspartner sind, die für die betreffenden Länder gültigen Zölle des schweizerischen Ausfuhrtarifs umgangen werden.14
+
 2 Die Sistierung der Zollansätze oder die anderen Massnahmen nach Absatz 1 wer-
 
 den aufgehoben, sobald es die Umstände erlauben.
@@ -312,23 +316,24 @@ Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels 
 
 27
 
-28
-29
-30
-31
-32
-33
-
 Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2669). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der
-Arabischen Golfstaaten, für Kolumbien, für Albanien und für Serbien wird zu einem
-späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
+(AS 2010 2669) und seit 1. Okt. 2010 für Serbien (AS 2010 4095). Das Inkrafttreten für
+die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien und
+für Albanien wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten
+Änd.).
 SR 0.632.317.631
 SR 0.632.314.491
 SR 0.632.313.141
 SR 0.632.315.491
 SR 0.632.316.251
 SR 0.632.315.201.1
+
+28
+29
+30
+31
+32
+33
 
 5
 
@@ -483,8 +488,8 @@ SR 0.632.312.631; BBl 2009 2391
 SR 0.632.312.631.1; BBl 2009 2475
 SR 0.632.311.231; BBl 2010 617
 SR 0.632.311.231.1; BBl 2010 639
-SR 0.632.316.821; BBl 2010 759
-SR 0.632.316.821.1; BBl 2010 781
+SR 0.632.316.821
+SR 0.632.316.821.1
 
 7
 
@@ -543,8 +548,7 @@ Anhang 258
 
 632.319
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien, für Albanien und für Serbien wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten
-Änd.).
+Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669) und seit 1. Okt. 2010 für Serbien (AS 2010 4095). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien und für Albanien wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
 
 92 20
 0104. 10 10
@@ -1273,11 +1277,15 @@ Zollkontingente; besondere Bestimmungen
 Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 frei
+
+frei
 frei
 
 frei
 
 frei
+
+90 19/90 90
 
 0506. 10 00/90 00
 0507. 10 00
@@ -1285,8 +1293,6 @@ frei
 90 00
 
 0508. 00 10
-
-16
 
 frei
 frei
@@ -1297,20 +1303,18 @@ frei
 0511. 10 10
 91 90
 
-99 80
+16
 
 frei
 
 0510. 00 00
 
+99 80
+
+frei
+frei
+
 00 99
-
-frei
-frei
-
-frei
-
-90 19/90 90
 
 00 91
 
@@ -1373,32 +1377,14 @@ Zollbehandlung EFTA
 
 17
 
-Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-frei
-frei
-frei
-
 20 79
 20 81/20 82
 
-frei
-
-frei
-frei
-
 20 71/20 72
 
-frei
-frei
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
+20 41/20 49
+20 51
+20 59
 
 20 19
 20 21
@@ -1406,9 +1392,39 @@ frei
 20 31
 20 39
 
-20 41/20 49
-20 51
-20 59
+20 11
+
+20 91
+20 99
+0602. 10 00
+
+20 10
+20 20
+
+0601. 10 10
+10 90
+
+Tarif-Nr.
+
+frei
+
+frei
+frei
+frei
+
+frei
+frei
+
+frei
+frei
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
 
 frei
 frei
@@ -1433,8 +1449,8 @@ TR, IL, MK, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
 TR, IL, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
 –.04 TR, IL
 CL, KR, SACU, EG, JP, GCC, CO, RS, AL
-jährliches Zollkontingent von 30 000 Pflanzen (TarifSACU
-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
+SACU
+jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
 JP
 Bonsai zu Zierzwecken
 JP
@@ -1445,8 +1461,8 @@ JP
 Bonsai zu Zierzwecken
 JP
 Bonsai zu Zierzwecken
-jährliches Zollkontingent von 30 000 Pflanzen (TarifSACU
-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
+SACU
+jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
 JP
 Bonsai zu Zierzwecken
 SACU, JP
@@ -1454,31 +1470,19 @@ SACU, JP, CO
 5.20 SACU, CO
 JP
 Bonsai zu Zierzwecken
-jährliches Zollkontingent von 30 000 Pflanzen (TarifSACU
-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
+SACU
+jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
 JP
 Bonsai zu Zierzwecken
 SACU, JP, CO
-jährliches Zollkontingent von 30 000 Pflanzen (TarifSACU
-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
+SACU
+jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
 JP
 Bonsai zu Zierzwecken
 
 anwend- Normalanbarer satz minus
 
-20 11
-
-20 91
-20 99
-0602. 10 00
-
-20 10
-20 20
-
-0601. 10 10
-10 90
-
-Tarif-Nr.
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Freihandelsverordnung 2
 
@@ -1832,6 +1836,9 @@ frei
 
 90 10/90 11
 
+frei
+frei
+
 5.—
 frei
 frei
@@ -1842,10 +1849,14 @@ frei
 
 frei
 
+0704. 10 10/10 11
+
 10 20/10 21
 10 90/10 91
 
 20 10/20 11
+
+90 11/90 18
 
 90 20/90 21
 
@@ -1854,13 +1865,6 @@ frei
 90 40/90 41
 
 21
-
-frei
-frei
-
-0704. 10 10/10 11
-
-90 11/90 18
 
 3.50
 5.—
@@ -2130,6 +2134,10 @@ Zollkontingente; besondere Bestimmungen
 
 632.319
 
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+00 20/00 21
+
 24
 
 20 10
@@ -2147,21 +2155,6 @@ Zollkontingente; besondere Bestimmungen
 00 40/00 41
 
 00 30/00 31
-
-00 20/00 21
-
-90 90
-0707. 00 10/00 11
-
-90 60/90 61
-
-90 50/90 51
-
-90 40/90 41
-
-Tarif-Nr.
-
-Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 3.50
 frei
@@ -2185,14 +2178,12 @@ frei
 frei
 5.—
 
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-5.—
+90 90
+0707. 00 10/00 11
+
+90 60/90 61
+
+90 50/90 51
 
 Zollkontingente; besondere Bestimmungen
 
@@ -2232,27 +2223,32 @@ MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
 
 anwend- Normalanbarer satz minus
 
+5.—
+frei
+5.—
+frei
+5.—
+frei
+5.—
+5.—
+
+90 40/90 41
+
+Tarif-Nr.
+
 Zollbehandlung EFTA
 
 632.319
 
-90 90
-
-90 81
+25
 
 20 90
 
-3.50
-2.50
-frei
+0709. 20 10/20 11
 
-frei
-frei
-5.—
-frei
-frei
-frei
-frei
+90 90
+
+90 81
 
 90 80
 
@@ -2272,28 +2268,38 @@ frei
 
 20 28
 
+20 21
+
+Tarif-Nr.
+
+3.50
+2.50
+frei
+
 frei
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
+5.—
 frei
 frei
 frei
 frei
 
-0709. 20 10/20 11
-
-25
-
-Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 
@@ -2321,8 +2327,8 @@ MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
 TR, IL
 1.11.–15.11.
 MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
-1.11.–31.3.
 10.— TR, IL
+1.11.–31.3.
 10.— MA, CO
 TR, IL
 1.11.–31.3.
@@ -2341,9 +2347,7 @@ EG
 
 anwend- Normalanbarer satz minus
 
-20 21
-
-Tarif-Nr.
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Freihandelsverordnung 2
 
@@ -2495,8 +2499,8 @@ TR, IL, MA, HR, CL, KR, LB, SACU, JP, CO, RS, AL
 JO
 Typ Baladi
 EG
-Brunnenkresse
 5.— IL
+Brunnenkresse
 5.— MA
 HR, CL, KR, LB, SACU, JP, CO, RS, AL
 EG
@@ -2505,10 +2509,10 @@ TR, IL
 MA, HR, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
 MA, HR, JO, CL, TN, KR, LB, SACU, JP, CO, RS, AL
 EG
-Oliven
 5.— TR, MA, TN
-Oliven, Dill, Gartenmajoran, Sauerampfer, Kerbel,
+Oliven
 5.— IL
+Oliven, Dill, Gartenmajoran, Sauerampfer, Kerbel,
 Koriander, Bohnenkraut, Liebstöckel, Rauke, Estragon
 5.— PS
 Zuckermais
@@ -3377,8 +3381,8 @@ Erdbeeren
 2.— MA, MX
 5.— IL, TN
 Zitrusfrüchte
-Zitrusfrüchte; Himbeeren, Johannisbeeren
 5.— MA
+Zitrusfrüchte; Himbeeren, Johannisbeeren
 5.— MX
 CL, SACU, EG , RS, AL
 Erdbeeren
@@ -3394,10 +3398,10 @@ CL, LB, SACU, EG, JP, CO, RS, AL
 LB, SACU, EG, JP, CO, RS, AL
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
-tropische Früchte
 8.— TR, IL
 tropische Früchte
 8.— TR, IL, MK
+tropische Früchte
 KR, JP
 Persimonen
 KR, LB, SACU, EG, CO
@@ -3460,8 +3464,8 @@ tropische Früchte enthaltend
 RS, AL
 2.— TR, IL, JP
 tropische Früchte enthaltend
-tropische Früchte enthaltend
 2.— TR, IL
+tropische Früchte enthaltend
 2.40 MK
 KR, LB, SACU, EG, JP, CO
 tropische Früchte enthaltend
@@ -4104,9 +4108,11 @@ Zollkontingente; besondere Bestimmungen
 
 632.319
 
-43
+frei
 
 19 00
+
+43
 
 frei
 frei
@@ -4136,14 +4142,21 @@ frei
 
 frei
 
+frei
+
 13 00
-
-frei
-
-frei
 
 1302. 11 00
 12 00
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 632.319
 
@@ -4191,15 +4204,6 @@ IL
 Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 anwend- Normalanbarer satz minus
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 
 1214. 10 90
 90 90
@@ -4273,8 +4277,8 @@ TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
 AL, MK, LB
 TR, IL, MA, PS, MK, MX, HR, JO, SG, CL, TN, KR, LB, SACU,
 EG, CA, JP, GCC, CO, RS, AL
-pflanzliche Stoffe der hauptsächlich zur Herstellung
 MA
+pflanzliche Stoffe der hauptsächlich zur Herstellung
 von Besen oder Bürsten verwendeten Art (z.B. Sorgho,
 Piassava, Reiswurzel, Istel)
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
@@ -5587,8 +5591,8 @@ Ingwer und Schalotten
 Früchte der Gattungen Capsicum oder Pimenta; Pilze
 25.— MA, MX
 Früchte der Gattungen Capsicum oder Pimenta
-Früchte der Gattung Capsicum
 25.— IL, PS
+Früchte der Gattung Capsicum
 
 anwend- Normalanbarer satz minus
 
@@ -5851,10 +5855,10 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, MX,
 CA, GCC, CO, RS, AL
 HR, CO
 HR, CO
-Früchte der Gattung Capsicum, Kapern und Artischo25.— TR, IL, PS, MK
-cken
-Früchte der Gattungen Capsicum oder Pimenta, Kapern
+25.— TR, IL, PS, MK
+Früchte der Gattung Capsicum, Kapern und Artischocken
 25.— MA
+Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken (ohne andere Gemüse)
 25.— MX
 Früchte der Gattungen Capsicum oder Pimenta
@@ -5864,10 +5868,10 @@ Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken (ohne andere Gemüse)
 LB
 Früchte der Gattungen Capsicum oder Pimenta
-Früchte der Gattung Capsicum, Kapern und Artischo25.— TR, IL
-cken
-Früchte der Gattungen Capsicum oder Pimenta, Kapern
+25.— TR, IL
+Früchte der Gattung Capsicum, Kapern und Artischocken
 25.— MA
+Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken (ohne andere Gemüse)
 25.— MK
 Mischungen aus Tomaten und Peperoni «Ajvar»;
@@ -5880,8 +5884,8 @@ LB
 Früchte der Gattungen Capsicum oder Pimenta
 35.— TR, IL, PS, MK
 Früchte der Gattung Capsicum, Kapern und Artischocken
-Früchte der Gattungen Capsicum oder Pimenta, Kapern
 35.— MA
+Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken (ohne andere Gemüse)
 35.— MX
 Früchte der Gattungen Capsicum oder Pimenta
@@ -5989,11 +5993,11 @@ Zollkontingente; besondere Bestimmungen
 
 632.319
 
-99 29
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
-99 21
+61
 
-99 19
+2008. 11 10
 
 30 10
 
@@ -6002,8 +6006,6 @@ Zollkontingente; besondere Bestimmungen
 19 90
 
 19 10
-
-11 90
 
 5.50
 
@@ -6018,9 +6020,17 @@ frei
 frei
 bT
 
+99 29
+
+11 90
+
 frei
 bT
 bT
+
+99 21
+
+99 19
 
 frei
 
@@ -6029,12 +6039,6 @@ frei
 91 10
 91 20
 99 11
-
-2008. 11 10
-
-61
-
-Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
@@ -6066,12 +6070,12 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
 JP, GCC, CO, RS, AL
 44.— MX
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC
-geröstete Erdnüsse
 CA, PS, CO, RS, AL
+geröstete Erdnüsse
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
 CO, RS, AL
-Haselnüsse, Pistazien
 7.50 TR, IL, MA, MK
+Haselnüsse, Pistazien
 7.50 MX
 CL, KR, LB, SACU, EG, JP, CO, RS, AL
 10.— TR, IL, MA, MX
@@ -6267,8 +6271,8 @@ MX, LB, SACU, EG, JP, GCC, CO, RS, AL
 LB, SACU, EG, CO, RS, AL
 TR, IL, MA, PS, MX, JO, SG, CL KR, LB, SACU, EG, JP, GCC,
 CO, RS, AL
-eingedickt
 14.— IL, MA, PS
+eingedickt
 14.— MX
 JO, KR
 eingedickt
@@ -6277,8 +6281,8 @@ LB, SACU, EG, CO, RS, AL
 JO, KR, LB, SACU, EG, CO, RS, AL
 TR, IL, MA, MX, JO, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
 AL
-eingedickt
 14.— IL, MA
+eingedickt
 14.— MX
 JO, KR, LB, SACU, EG, CO, RS, AL
 MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
@@ -6575,8 +6579,8 @@ Zollkontingente; besondere Bestimmungen
 10.— TR, IL, HR
 TR, IL, MK, MX, HR, SG, CL, KR, SACU, EG, CA, PS, GCC,
 CO, RS, AL, LB
-Hefen, natürliche, abgestorben
 6.— TR, IL
+Hefen, natürliche, abgestorben
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
 MK, LB
 IL, MA, JO, TN
@@ -6841,9 +6845,6 @@ frei
 frei
 frei
 
-2206. 00 20
-00 90
-
 2207. 10 00
 20 00
 
@@ -6862,8 +6863,11 @@ frei
 28.—
 frei
 
-30 00
-2205. 10 10/90 20
+7.50
+8.—
+frei
+frei
+frei
 
 7.50
 frei
@@ -6910,11 +6914,11 @@ TR, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK, LB
 
 anwend- Normalanbarer satz minus
 
-7.50
-8.—
-frei
-frei
-frei
+2206. 00 20
+00 90
+
+30 00
+2205. 10 10/90 20
 
 29 41/29 42
 29 50
@@ -6927,16 +6931,11 @@ Tarif-Nr.
 
 Freihandelsverordnung 2
 
-30.—
-frei
-
 frei
 45.—
 
 45.—
 frei
-
-90 22
 
 90 99
 
@@ -6944,24 +6943,29 @@ frei
 
 70
 
-20 90
-
 frei
 frei
 frei
 frei
 frei
 
-22.—
+30.—
 frei
 
-90 21
+90 22
 
 2302. 10 90
 30 90
 40 80
 40 99
 50 90
+
+22.—
+frei
+
+90 21
+
+20 90
 
 frei
 
