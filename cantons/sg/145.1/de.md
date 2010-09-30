@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73696/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/73699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -89,9 +89,8 @@ Kommissionsmitgliedern und Experten, die häufig Amtsreisen mit
 öffentlichen Verkehrsmitteln zu machen haben, werden die Kosten des
 entsprechenden Abonnementes vergütet.
 b) private Fahrzeuge
-Art. 7.16
-1
-Die Vergütung für die Benützung des eigenen Autos richtet sich nach der
+Art. 7.
+1 Die Vergütung für die Benützung des eigenen Autos richtet sich nach der
 Spesenverordnung.
 2 Durch die Vergütung werden alle Kosten abgegolten, einschliesslich der
 Aufwendungen für die Behebung von Schäden, die am Fahrzeug auf
@@ -99,14 +98,14 @@ Amtsreisen entstehen.
 3
 Auf den Dienstreisen hat der Fahrzeughalter nach Möglichkeit andere
 Kommissionsmitglieder und Experten mitzunehmen.
-4 Für Dienstreisen, die mit öffentlichen Verkehrsmitteln ohne wesentlich
+4
+Für Dienstreisen, die mit öffentlichen Verkehrsmitteln ohne wesentlich
 grösseren Zeitaufwand und ohne andere Nachteile billiger ausgeführt werden
 könnten, werden nur die Kosten der Benützung des öffentlichen
 Verkehrsmittels vergütet.
 c) Mietwagen
 Art. 8.
-1
-Wenn der Kommission kein Auto eines Mitgliedes zur Verfügung steht und
+1 Wenn der Kommission kein Auto eines Mitgliedes zur Verfügung steht und
 durch die Benützung eines Wagens angemessene Zeit erspart wird, werden
 die Kosten eines vom Vorsitzenden angeordneten Mietwagens vergütet.
 Unterkunft und Verpflegung
@@ -114,23 +113,21 @@ a) Vergütung für Übernachten
 Art. 9.
 1
 Für auswärtiges Übernachten einschliesslich Frühstück werden die
-tatsächlichen, angemessenen Auslagen vergütet.17
+tatsächlichen, angemessenen Auslagen vergütet.16
 2 Diese Vergütung darf nur ausbezahlt werden, wenn eine Rückkehr zum
 Wohnort am gleichen Tag nicht mehr möglich oder das Übernachten aus
-Rücksicht auf die auswärts zu behandelnden Geschäfte notwendig ist.18
+Rücksicht auf die auswärts zu behandelnden Geschäfte notwendig ist.17
 b) Mahlzeitenvergütungen
-Art. 10.19
+Art. 10.
 1
 Die Mahlzeitenvergütung richtet sich nach der Spesenverordnung vom
 6. Dezember 2004.
-c) mehrtägige Sitzungen und Tagungen 20
-Art. 11. 21
-1
-Bei mehrtägigen Sitzungen oder Tagungen kann der Staat die Verpflegungsund Unterkunftskosten übernehmen.
+c) mehrtägige Sitzungen und Tagungen 18
+Art. 11. 19
+1 Bei mehrtägigen Sitzungen oder Tagungen kann der Staat die Verpflegungsund Unterkunftskosten übernehmen.
 Ersatz anderer Auslagen
 Art. 12.
-1
-Andere amtlich gerechtfertigte Barauslagen, wie Auslagen für Telefon und
+1 Andere amtlich gerechtfertigte Barauslagen, wie Auslagen für Telefon und
 Porti, werden zu den tatsächlichen Kosten besonders vergütet.
 Rechnungstellung
 a) durch den Protokollführer
@@ -142,32 +139,34 @@ Tätigkeit einschliesslich Hin- und Rückreise, die Reisespesen, die
 Protokollführer oder einem Kommissionsmitglied auf einer Präsenzliste
 einzutragen und vom Vorsitzenden zu bestätigen.
 b) durch Mitglieder und Experten
-
 Art. 14.
+
 1 Für Sitzungen und Tagfahrten, die nicht von einem Präsidenten veranlasst
+
 werden, stellen die Mitglieder und Experten selbst Rechnung.
+
 c) Einreichung
-Art. 15. 22
+Art. 15. 20
 1
 Das zuständige Departement bestimmt, in welchen Zeitabständen Rechnung
 zu stellen ist, soweit dies nicht nach jeder Amtshandlung erfolgt, und stellt
 hiefür ein besonderes Formular zur Verfügung.
 d) Rückforderung
-Art. 15bis.23
+Art. 15bis.21
 1
 . Zu Unrecht ausbezahlte Vergütungen können während fünf Jahren
 zurückgefordert werden.
 e) Streitigkeiten
-Art. 15ter. 24
+Art. 15ter. 22
 1 Das zuständige Departement gewährt Vergütungen aufgrund dieser
 Verordnung.
 2
-Streitigkeiten über eine Vergütung werden der Regierung 25 unterbreitet.
+Streitigkeiten über eine Vergütung werden der Regierung 23 unterbreitet.
 
-II. Besondere Bestimmungen26
-1. Gremien und deren Präsidenten 27
+II. Besondere Bestimmungen24
+1. Gremien und deren Präsidenten 25
 Feste Vergütungen
-Art. 16.28
+Art. 16.26
 1
 Die Mitglieder des Erziehungsrates, die Präsidenten der regionalen
 Schulaufsicht, der Präsident der Konferenz der regionalen Schulaufsichten,
@@ -177,77 +176,80 @@ und der Vizepräsident der Ethikkommission erhalten neben den Bezügen
 nach dieser Verordnung von der Regierung beschlossene feste jährliche
 Vergütungen.
 
-2.29
-Art. 17. 30
+2.27
+Art. 17. 28
 1
 
 Vergütungen für besondere Verrichtungen
-Art. 18. 31
+Art. 18. 29
 1
 Für nachstehende Arbeiten werden als Vergütungen ausgerichtet:
 Fr.
 
 a) Protokollführung, je Sitzung
 
-90.- 32
+90.- 30
 
 b) Visitationsbericht von Mitgliedern der Bezirksschulräte sowie von
 nebenamtlichen Lehrer- und Fachberatern
 c) Gesamtbericht von nebenamtlichen Lehrer- und Fachberatern
 
-30.- 33
-30.- 34
+30.- 31
+30.- 32
 
 Stundenentschädigung
-Art. 19. 35
+Art. 19. 33
 1
 Die Mitglieder der Bezirksschulräte, die nebenamtlichen Lehrer- und
 Fachberater sowie die Mitglieder von Jugendschutzkommissionen mit
 individuellen Betreuungsaufgaben werden nach Stunden entschädigt, wenn
 der Zeitaufwand nicht mehr als vier Stunden beträgt.
 
-2bis.36
-Art. 19bis.37
+2bis.34
+Art. 19bis.35
 1
 
-3.38
-Art. 20. 39
+3.36
+Art. 20. 37
 1
 
 III. Schlussbestimmungen
 Aufhebung bisherigen Rechtes
-
 Art. 21.
+
 1
+
 Es werden aufgehoben:
 a) die Verordnung über die Entschädigungen staatlicher Kommissionen und
-Experten vom 22. Januar 196340;
+Experten vom 22. Januar 196338;
 b) die Verordnung über die Entschädigungen der Bezirksschulräte, der
 Turnexperten, der Arbeitsschulinspektorinnen und der Betreuer junger
-Lehrer vom 22. Januar 196341;
+Lehrer vom 22. Januar 196339;
 c) die Verordnung über die Entschädigungen der Jugendschutzkommissionen
-vom 22. Januar 196342;
-43
+vom 22. Januar 196340;
+41
 d)
-e)44
-f)45
-g)46
+e)42
+f)43
+g)44
 h) Art. 20 der Vollzugsverordnung zum Gesetz über die Verhütung und
-Bekämpfung des Alkoholmissbrauchs vom 16. Dezember 196847;
-48
+Bekämpfung des Alkoholmissbrauchs vom 16. Dezember 196845;
+46
 i)
-k)49
-l) Art. 31 der Verordnung über die Jägerprüfung vom 28. Dezember 196650;
+k)47
+l) Art. 31 der Verordnung über die Jägerprüfung vom 28. Dezember 196648;
 m) Art. 38 der Vollzugsverordnung zum Stipendiengesetz vom 22.
-September 196951.
-Art. 22. 52
+September 196949.
+
+Art. 22. 50
 Art. 23.
-53
+51
 
 Vollzugsbeginn
 Art. 24.
-1 Diese Verordnung wird ab 1. März 1970 angewendet.
-Anhang A54
+1
+Diese Verordnung wird ab 1. März 1970 angewendet.
+Anhang A52
 Taggeld von Fr. 175.(Art. 4 Abs. 1 der Verordnung)
 Nr.
 
@@ -269,7 +271,7 @@ Mitglieder der tripartiten Kommission
 Mitglieder des Waldrates
 Ethikkommission
 
-Anhang B55
+Anhang B53
 Taggeld von Fr. 150.(Art. 4 Abs. 1 der Verordnung)
 Nr.
 
@@ -303,8 +305,8 @@ Volkswirtschaftsdepartement
 Departement des Innern
 
 220.0 Prüfungskommission für Grundbuchverwalter
-
 220.5 ...
+
 220.9 ...
 221.3 Kantonales Wahlbüro
 221.8 Kommission für Behindertenfragen
@@ -358,8 +360,9 @@ Gesundheitsdepartement
 282.1 Tierversuchskommission
 282.2 Sachverständige für Tierschutz und Tierhaltung
 283.0 Rindvieh- und Kleinviehexperten
+284.0 AOC-Degustationskommission
 
-Anhang C56
+Anhang C54
 Taggeld von Fr. 125.(Art. 4 Abs. 1 der Verordnung)
 Alle Kommissionen und Experten, für die die Regierung keine andere
 Regelung getroffen hat
@@ -406,7 +409,7 @@ Finanzdepartement
 251.8 Verwaltungskommission der Versicherungskasse für das Staatspersonal
 
 1 nGS 7, 13; nGS 10-93; nGS 23-68; nGS 31-1; nGS 39-30. In Vollzug ab 1.
-März 1970. Geändert durch Art. 16 des RRB über Änderungen der
+März1970. Geändert durch Art. 16 des RRB über Änderungen der
 Organisation und Zuständigkeit der Departemente vom 1. April 1970, nGS 7,
 57 (sGS 141.33); Nachtrag vom 30. Juni 1970, nGS 7, 127; II. Nachtrag vom
 12. Juni 1973, nGS 9, 111; III. Nachtrag vom 8. Januar 1974, nGS 9, 400; IV.
@@ -434,7 +437,8 @@ nGS 40-3 (sGS 143.6); Abschnitt II Ziff. 1 des II. Nachtrags zur JV vom
 V zum EG zur eidg Waldgesetzgebung vom 7. November 2006, nGS 41-81
 (sGS 651.11); Abschnitt II Ziff. 4 des VI. Nachtrags zum GeschR vom
 30. Oktober 2007, nGS 42-101 (sGS 141.3); XI. Nachtrag vom 22. Januar
-2008, nGS 43-49.
+2008, nGS 43-49; Abschnitt II Ziff. 2 des III. Nachtrags zur LaV vom
+17. August 2010, nGS 45-94 (sGS 610.11).
 2 Fassung gemäss X. Nachtrag.
 3 Fassung gemäss X. Nachtrag.
 4 Fassung gemäss X. Nachtrag.
@@ -450,46 +454,44 @@ Amtes, richten sich die Vergütungen nach SpesV, sGS 143.6.
 13 Fassung gemäss VIII. Nachtrag.
 14 Fassung gemäss VIII. Nachtrag.
 15 Eingefügt durch VII. Nachtrag; aufgehoben durch VIII. Nachtrag.
-16 Geändert durch SpesV (sGS 143.6).
-17 Fassung gemäss VII. Nachtrag.
-18 Fassung gemäss V. Nachtrag.
-19 Geändert durch SpesV (sGS 143.6).
+16 Fassung gemäss VII. Nachtrag.
+17 Fassung gemäss V. Nachtrag.
+18 Fassung gemäss VIII. Nachtrag.
+19 Fassung gemäss VIII. Nachtrag.
 20 Fassung gemäss VIII. Nachtrag.
-21 Fassung gemäss VIII. Nachtrag.
-22 Fassung gemäss VIII. Nachtrag.
-23 Eingefügt durch VIII. Nachtrag.
-24 Eingefügt durch VIII. Nachtrag.
-25 Fassung gemäss X. Nachtrag.
+21 Eingefügt durch VIII. Nachtrag.
+22 Eingefügt durch VIII. Nachtrag.
+23 Fassung gemäss X. Nachtrag.
+24 Fassung gemäss XI. Nachtrag.
+25 Fassung gemäss XI. Nachtrag.
 26 Fassung gemäss XI. Nachtrag.
-27 Fassung gemäss XI. Nachtrag.
-28 Fassung gemäss XI. Nachtrag.
-29 Aufgehoben durch VIII. Nachtrag.
-30 Aufgehoben durch VIII. Nachtrag.
-31 Fassung gemäss VIII. Nachtrag.
-32 Fassung gemäss X. Nachtrag.
+27 Aufgehoben durch VIII. Nachtrag.
+28 Aufgehoben durch VIII. Nachtrag.
+29 Fassung gemäss VIII. Nachtrag.
+30 Fassung gemäss X. Nachtrag.
+31 Fassung gemäss X. Nachtrag.
 
-33 Fassung gemäss X. Nachtrag.
-34 Fassung gemäss X. Nachtrag.
-35 Fassung gemäss VIII. Nachtrag
-36 Eingefügt durch II. Nachtrag; aufgehoben durch VIII. Nachtrag.
-37 Eingefügt durch II. Nachtrag; aufgehoben durch II. Nachtrag zur V über
+32 Fassung gemäss X. Nachtrag.
+33 Fassung gemäss VIII. Nachtrag
+34 Eingefügt durch II. Nachtrag; aufgehoben durch VIII. Nachtrag.
+35 Eingefügt durch II. Nachtrag; aufgehoben durch II. Nachtrag zur V über
 die Gebühren und Entschädigungen in der Zivil- und Strafrechtspflege.
-38 Aufgehoben durch VIII. Nachtrag
-39 Aufgehoben durch VIII. Nachtrag.
-40 nGS 2 , 432; nGS 3 , 540; nGS 4, 149; nGS 5 , 426.
-41 nGS 2 , 436; nGS 3 , 133; nGS 5 , 450.
-42 nGS 2 , 443.
-43 Überholt.
-44 Überholt durch Art. 14 der V über das Staatsarchiv, sGS 271.1.
-45 Überholt durch Art. 31 der VV zum ELG, sGS 351.51.
-46 Überholt durch Art. 43 der Sonderschulverordnung, sGS 213.951.
-47 sGS 385.11.
-48 Überholt durch Art. 24 der VV zum FvG, sGS 554.11.
-49 Überholt durch Art. 28 lit. d der Schiffahrtsverordnung, sGS 714.11.
-50 sGS 853.15.
-51 sGS 211.51.
-52 Gegenstandslos infolge Aufhebung des Erlasses.
-53 Gegenstandslos infolge Aufhebung des Erlasses.
-54 Geändert durch XI. Nachtrag.
-55 Geändert durch VI. Nachtrag zum GeschR.
-56 Geändert durch VI. Nachtrag zum GeschR.
+36 Aufgehoben durch VIII. Nachtrag
+37 Aufgehoben durch VIII. Nachtrag.
+38 nGS 2 , 432; nGS 3 , 540; nGS 4, 149; nGS 5 , 426.
+39 nGS 2 , 436; nGS 3 , 133; nGS 5 , 450.
+40 nGS 2 , 443.
+41 Überholt.
+42 Überholt durch Art. 14 der V über das Staatsarchiv, sGS 271.1.
+43 Überholt durch Art. 31 der VV zum ELG, sGS 351.51.
+44 Überholt durch Art. 43 der Sonderschulverordnung, sGS 213.951.
+45 sGS 385.11.
+46 Überholt durch Art. 24 der VV zum FvG, sGS 554.11.
+47 Überholt durch Art. 28 lit. d der Schiffahrtsverordnung, sGS 714.11.
+48 sGS 853.15.
+49 sGS 211.51.
+50 Gegenstandslos infolge Aufhebung des Erlasses.
+51 Gegenstandslos infolge Aufhebung des Erlasses.
+52 Geändert durch XI. Nachtrag.
+53 Geändert durch III. Nachtrag LaV, sGS 610.11.
+54 Geändert durch VI. Nachtrag zum GeschR.
