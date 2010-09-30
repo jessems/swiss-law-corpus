@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.10"
 title: "Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/96623/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/96626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19039"
 format: "pdf"
 ---
@@ -18,20 +18,18 @@ Standortgemeinden für die kantonalen Schulen
 der tertiären Stufe
 vom 11. November 1999
 ______________________________________________________________
-
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 27, Absätze 4 und 5 der Kantonsverfassung;
 eingesehen Artikel 94 des Gesetzes vom 4. Juli 1962 über das öffentliche Unterrichtswesen;
 auf Antrag des Staatsrates,
 verordnet:
-Art. 11
+Art. 1 1
 Ziel und Gegenstand
 1
 Das vorliegende Gesetz legt die Standorte folgender Schulen fest:
 – der Pädagogischen Hochschule Wallis (PH-VS),
 – der Fachhochschule Wallis mit den Bereichen Ingenieurwissenschaften und
-Wirtschaft & Dienstleistungen,
-– der Schweizerischen Tourismusfachschule (STF).
+Wirtschaft & Dienstleistungen.
 2
 Das Gesetz regelt die Beteiligung der Standortgemeinden.
 Art. 2
@@ -40,9 +38,8 @@ Standort der PH-VS
 Die deutschsprachige Abteilung der PH-VS hat ihren Sitz in Brig-Glis.
 2
 Die französischsprachige Abteilung der PH-VS hat ihren Sitz in St-Maurice.
-Art. 3
-Standort der Schweizerischen Tourismusfachschule (STF)
-Die STF hat ihren Standort in Siders.
+Art. 3 2
+…
 Art. 4
 Standort der FH-VS
 1
@@ -52,6 +49,13 @@ Der Standort der FH-Wallis ist:
 2
 Die Standortbestimmung neuer Bereiche liegt in der Kompetenz des Grossen
 Rates.
+1
+
+Fassung gemäss Ziff. 3 des Gesetzes vom 17. Juni 2010, in Kraft seit 1. Okt. 2010
+(Abs. Nr. 49/2010)
+2
+Aufgehoben durch Ziff. 3 des Gesetzes vom 17. Juni 2010, in Kraft seit 1. Okt. 2010
+(Abs. Nr. 49/2010)
 
 417.10
 -23
@@ -72,7 +76,7 @@ Informatikmaterial, Instrumente, Maschinen, Möbel, Mobiliar, Fahrzeuge;
 c) gegebenenfalls die Mietkosten für die Räumlichkeiten.
 3
 Die Beteiligung der Standortgemeinden an den unter Absatz 2 aufgezählten
-Kosten beträgt 20 Prozent für die Schulen der FH-Wallis, die Tourismusfachschule (STF) und die Höhere Pädagogische Lehranstalt (PH-VS).
+Kosten beträgt 20 Prozent für die Bereiche der FH-Wallis und für die PH-VS. 3
 Art. 6
 Beitrag an die Betriebskosten
 1
@@ -80,7 +84,7 @@ Die Standortgemeinden beteiligen sich an den Bruttolohnkosten (Soziallastenantei
 Lehrpersonals nebst Direktion.
 2
 Die Beteiligung der Standortgemeinden an den unter Absatz 1 aufgezählten
-Kosten beträgt zehn Prozent für die Schulen der FH-Wallis, die Tourismusfachschule (STF) und die Höhere Pädagogische Lehranstalt (PH-VS).
+Kosten beträgt zehn Prozent für die Bereiche der FH-Wallis und für die PHVS. 4
 3
 Der Beitrag der Standortgemeinde übersteigt drei Prozent der Nettosteuereinnahmen des Jahres vor der Berechnung nicht.
 Art. 7
@@ -98,12 +102,19 @@ Bis zum Inkrafttreten des vorliegenden Gesetzes gelten die alten Bestimmungen be
 Schulen des Tertiärbereichs.
 Art. 9
 Aufhebung von Gesetzesbestimmungen
-Ab Inkrafttreten des vorliegenden Gesetzes sind alle gegensätzlichen Bestimmungen aufgehoben, namentlich:
-a) Artikel 6 des Dekrets vom 10. November 1982 über die Schaffung einer
-Schweizerischen Tourismusfachschule;
+Ab Inkrafttreten des vorliegenden Gesetzes sind alle gegensätzlichen Bestim3
+
+Fassung gemäss Ziff. 3 des Gesetzes vom 17. Juni 2010, in Kraft seit 1. Okt. 2010
+(Abs. Nr. 49/2010)
+4
+Fassung gemäss Ziff. 3 des Gesetzes vom 17. Juni 2010, in Kraft seit 1. Okt. 2010
+(Abs. Nr. 49/2010)
 
 417.10
--3b) Artikel 25 des Dekrets vom 26. Juni 1987 über die Schaffung einer Höheren technischen Lehranstalt (Ingenieurschule des Kantons Wallis, IVS);
+-3mungen aufgehoben, namentlich:
+a) Artikel 6 des Dekrets vom 10. November 1982 über die Schaffung einer
+Schweizerischen Tourismusfachschule;
+b) Artikel 25 des Dekrets vom 26. Juni 1987 über die Schaffung einer Höheren technischen Lehranstalt (Ingenieurschule des Kantons Wallis, IVS);
 c) die Artikel 1 und 17 des Dekrets vom 29. Januar 1988 über die Schaffung
 einer Höheren Wirtschafts- und Verwaltungsschule (HWV) in Visp;
 d) die Artikel 1, 18 und 19 des Dekrets vom 29. Januar 1988 über die Schaffung einer Höheren Wirtschafts- und Verwaltungsschule (HWV) in SaintMaurice und den damit verbundenen Ankauf des Kollegiums Regina Pacis;
@@ -115,24 +126,11 @@ Referendum und Inkraftsetzung des Gesetzes
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
 Der Staatsrat wacht über die Anwendung des Gesetzes; er bestimmt dessen
-Inkrafttreten. Der Zeitpunkt kann je nach Schule und Standortgemeinde verschieden sein1.
+Inkrafttreten. Der Zeitpunkt kann je nach Schule und Standortgemeinde verschieden sein. 5
 So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 11. November 1999.
 Die Präsidentin des Grossen Rates: Marie-Paule Zufferey-Ravaz
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-Titel und Änderungen
-G zur Standortbestimmung und Beteiligung der
-Standortgemeinden für die kantonalen Schulen
-der tertiären Stufe vom 11. November 1999
-1
-Änderung vom 8. November 2007: n.W.: Art. 1
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
+5
 
-In Kraft
-
-GS/VS 2000, 21
-Abl. Nr. 49/2007
-
-1.4.2000
-1.4.2008
+Inkrafttreten am 1. Apr. 2000 (GS/VS 2000, 21)
