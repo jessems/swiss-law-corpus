@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accordo internazionale del 2001 sul caffè del 28 settembre 2000 (con all.)"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20091001-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 14 marzo 20022
 Ratificato con strumenti depositati dalla Svizzera il 30 aprile 2002
 Entrato in vigore per la Svizzera il 17 maggio 20053
 
-(Stato 1° ottobre 2009)
+(Stato 1° ottobre 2010)
 
 I Governi Parte al presente Accordo,
 riconoscendo l’eccezionale importanza del caffè per le economie di molti Paesi che
@@ -50,9 +50,9 @@ presente Raccolta.
 2
 RU 2005 2645
 3
-Conformemente alle disposizioni del par. 2 dell’art. 45 la Svizzera si è impegnata ad
-applicare provvisoriamente le disposizioni dell’Acc. L’applicazione provvisoria è
-divenuta effettiva il 28 gen. 2002.
+Conformemente alle disp. del par. 2 dell’art. 45 la Svizzera si è impegnata ad
+applicare provvisoriamente le disp. dell’Acc. L’applicazione provvisoria è divenuta
+effettiva il 28 gen. 2002.
 
 1
 
@@ -1424,7 +1424,7 @@ entra in vigore.
 Unite ogni emendamento divulgato alle Parti Contraenti in forza del presente articolo.
 9
 
-Prorogato l'ultima volta fino al 30 set. 2010 (RU 2009 7127).
+Prorogato l'ultima volta fino al 30 set. 2011 (RU 2010 4947).
 
 27
 
@@ -1538,7 +1538,6 @@ Burundi
 Camerun
 Cipro
 Colombia
-Comunità europea (CE/UE/CEE)a
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
@@ -1568,6 +1567,7 @@ Lettonia
 Madagascar
 Malawi
 Messico
+Nicaragua
 
 2 gennaio
 2002 A
@@ -1586,7 +1586,6 @@ Messico
 2002 A
 17 febbraio
 2004
-25 settembre 2001
 25 settembre 2001
 12 aprile
 2002 A
@@ -1634,6 +1633,7 @@ Messico
 2003 A
 9 luglio
 2002
+12 dicembre 2002 A
 
 17 maggio
 17 maggio
@@ -1670,8 +1670,8 @@ Messico
 17 maggio
 17 maggio
 17 maggio
-17 maggio
 4 gennaio
+17 maggio
 17 maggio
 17 maggio
 17 maggio
@@ -1718,8 +1718,8 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2005
 2005
 2005
-2005
 2006
+2005
 2005
 2005
 2005
@@ -1733,7 +1733,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Nicaragua
 Nigeria
 Norvegia
 Paesi Bassia
@@ -1757,12 +1756,12 @@ Tanzania
 Thailandia
 Togo
 Uganda
+Unione europea (UE)a
 Venezuela
 Vietnam
 Zambia
 Zimbabwe
 
-12 dicembre
 26 febbraio
 21 maggio
 25 maggio
@@ -1786,6 +1785,7 @@ Zimbabwe
 24 settembre
 9 maggio
 5 ottobre
+25 settembre
 8 luglio
 2 maggio
 26 marzo
@@ -1795,7 +1795,6 @@ a
 
 Entrata in vigore
 
-2002 A
 2002 A
 2002 A
 2007 A
@@ -1819,12 +1818,12 @@ Entrata in vigore
 2001
 2003 A
 2001
+2001
 2004 A
 2002
 2003 A
 2004 A
 
-17 maggio
 17 maggio
 17 maggio
 25 maggio
@@ -1852,8 +1851,8 @@ Entrata in vigore
 17 maggio
 17 maggio
 17 maggio
+17 maggio
 
-2005
 2005
 2005
 2007
@@ -1869,6 +1868,7 @@ Entrata in vigore
 2008
 2005
 2006
+2005
 2005
 2005
 2005

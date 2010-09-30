@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Internationales Kaffee-Übereinkommen von 2001 vom 28. September 2000 (mit Anhang)"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20091001-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. April 2002
 In Kraft getreten für die Schweiz am 17. Mai 20053
 
-(Stand am 1. Oktober 2009)
+(Stand am 1. Oktober 2010)
 
 Die Vertragsregierungen dieses Übereinkommens,
 in Anerkennung der aussergewöhnlichen Bedeutung des Kaffees für die Wirtschaft
@@ -1376,7 +1376,7 @@ ist, scheidet mit dem Zeitpunkt des Inkrafttretens dieser Änderung von der Teil
 
 28
 
-Zuletzt verlängert bis 30. Sept. 2010 (AS 2009 7127).
+Zuletzt verlängert bis 30. Sept. 2011 (AS 2010 4947).
 
 Internationales Kaffee-Übereinkommen von 2001
 
@@ -1494,8 +1494,7 @@ Deutschland
 Dominikanische Republik
 Ecuador
 El Salvador
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Frankreich
 Gabun
 Griechenland
@@ -1519,6 +1518,7 @@ Madagaskar
 Malawi
 Mexiko
 Nicaragua
+Niederlandea
 
 2. Januar
 2002 B
@@ -1544,37 +1544,6 @@ Nicaragua
 2002
 25. Januar
 2002 B
-
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-15. März
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-
-2005
-2005
-2005
-2005
-2005
-2007
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
 25. September 2001
 25. April
 2005
@@ -1612,7 +1581,23 @@ Nicaragua
 9. Juli
 2002
 12. Dezember 2002 B
+25. Mai
+2007 B
 
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+15. März
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
 17. Mai
 17. Mai
 17. Mai
@@ -1637,7 +1622,26 @@ Nicaragua
 17. Mai
 17. Mai
 17. Mai
+25. Mai
 
+10
+
+32
+
+2005
+2005
+2005
+2005
+2005
+2007
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1662,10 +1666,7 @@ Nicaragua
 2005
 2005
 2005
-
-10
-
-32
+2007
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
@@ -1681,7 +1682,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Niederlandea
 Nigeria
 Norwegen
 Österreich
@@ -1712,8 +1712,6 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
-25. Mai
-2007 B
 26. Februar
 2002 B
 21. Mai
@@ -1767,8 +1765,6 @@ Zypern
 23. Januar
 2002 B
 
-25. Mai
-2007
 17. Mai
 2005
 17. Mai
