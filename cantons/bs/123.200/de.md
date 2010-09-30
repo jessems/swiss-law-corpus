@@ -1,134 +1,372 @@
 ---
 jurisdiction: "BS"
 number: "123.200"
-title: "Verordnung betreffend Einführung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit"
+title: "Verordnung über den Vollzug des Bundesgesetzes zur Wahrung der inneren Sicherheit"
 lang: "de"
-version: "2008-06-05"
-source: "https://www.lexfind.ch/tolv/180747/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/180751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32092"
 format: "pdf"
 ---
 
-Innere Sicherheit. V
+VV zum BG zur Wahrung der inneren Sicherheit
 
 123.200
 
-Verordnung betreffend
-Einführung des Bundesgesetzes über Massnahmen
-zur Wahrung der inneren Sicherheit
-Vom 12. Dezember 2006
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 24b,
-Art. 24d, Art. 24e und Art. 24h des Bundesgesetzes über Massnahmen
-zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 19971) sowie
-gestützt auf Art. 21g Abs. 4 der Verordnung über Massnahmen zur
-Wahrung der inneren Sicherheit (VWIS) vom 27. Juni 20012), beschliesst:
-Zweck
-§ 1. Die vorliegende Verordnung bezweckt die Umsetzung der gesetzlichen Vorgaben gemäss Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) sowie gemäss Verordnung über
-Massnahmen zur Wahrung der inneren Sicherheit (VWIS), namentlich
-die Bezeichnung der zuständigen kantonalen Behörden sowie der richterlichen Instanz bei den Massnahmen:
-a) Rayonverbot;
-b) Meldeauflage;
-c) Polizeigewahrsam.
-Rayonverbot
-§ 2. Für die Festlegung der verschiedenen Rayons im Kantonsgebiet
-(genau umschriebenes Gebiet im Umfeld von Sportveranstaltungen)
-ist die Kantonspolizei zuständig. Sofern nicht ausschliesslich Kantonsgebiet betroffen ist, legt sie die verschiedenen Rayons in Zusammenarbeit mit der zuständigen Behörde des Kantons Basel-Landschaft fest.
+Verordnung über den Vollzug des Bundesgesetzes zur
+Wahrung der inneren Sicherheit
+Vom 21. September 2010 (Stand 1. Oktober 2010)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf Art. 6, 11, 12, 13, 16 und 19ff. des Bundesgesetzes über
+Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21.
+März 1997 1) sowie gestützt auf die Verordnung über den Nachrichtendienst des Bundes (V-NDB) vom 4. Dezember 2009 2),
+beschliesst:
+
+1. Zweck
+§ 1.
+Diese Verordnung regelt die Organisation und das Verfahren zur
+Umsetzung des Bundesgesetzes zur Wahrung der inneren Sicherheit
+(BWIS).
 2
-Zuständig für die Anordnung eines Rayonverbots ist die Kantonspolizei, sofern die vom Rayonverbot betroffene Person ihren Wohnsitz
-im Kantonsgebiet hat oder auf Kantonsgebiet an der Gewalttätigkeit
-beteiligt war.
-3
-Ist die Gewalttätigkeit im Kanton Basel-Stadt geschehen, hat die
-nach Abs. 2 zuständige kantonale Behörde in jedem Fall Vorrang. Sie
-hat jedoch die zuständige Behörde des Wohnsitzkantons der betroffenen Person umgehend über das auferlegte Rayonverbot zu informieren.
-4
-Die Kantonspolizei meldet dem Bundesamt für Polizei, Hauptabteilung Dienst für Analyse und Prävention, die auf dem Kantonsgebiet
-festgelegten Rayons und übermittelt auch die entsprechenden Pläne.
-Sie meldet jegliche zukünftige Änderung resp. Anpassung der Rayons
-und übermittelt auch die entsprechend geänderten resp. angepassten
-Pläne.
+Der Kanton Basel-Stadt betreibt keinen Staatsschutz, der nicht auf
+das Bundesgesetz (BWIS) abgestützt ist.
+1
+
+2. Mitwirkende Behörden
+§ 2.
+
+Staatschutzbehörde des Kantons Basel-Stadt
+
+Die Staatsschutzbehörde, welche im Kanton Basel-Stadt gemäss Art.
+6 Abs. 1 des Bundesgesetzes (BWIS) mit dem Nachrichtendienst des
+Bundes (NDB) des Eidgenössischen Departements für Verteidigung,
+Bevölkerungsschutz und Sport VBS zusammenarbeitet, besteht aus
+a)
+den Mitarbeitenden einer von der Staatsanwaltschaft eingesetzten Fachgruppe des Kriminalkommissariates (Fachgruppe) und
+b)
+der oder dem für die Leitung des Kriminalkommissariates zuständigen Leitenden Staatsanwältin oder Staatsanwalt, der
+oder dem auch die Leitung dieser Fachgruppe obliegt.
+2
+Die Angehörigen der Staatsschutzbehörde haben ungehinderten Zugang zu allen beim Vollzug des Bundesgesetzes (BWIS) anfallenden
+Daten.
+1
+
 1)
 2)
 
 SR 120.
-SR 120.2.
+SR 121.1.
 
 1
-1. 10. 2008 80
+
+123.200
+§ 3.
+
+Innere Sicherheit
+
+Kontrollorgan
+
+Der Regierungsrat wählt zur Wahrnehmung der Dienstaufsicht
+durch die Vorsteherin oder den Vorsteher des Justiz- und Sicherheitsdepartements auf dessen Antrag ein aus drei Mitgliedern bestehendes
+Kontrollorgan auf eine Amtsdauer von vier Jahren. Wählbar sind aufgrund ihrer charakterlichen Integrität, ihrer öffentlichen Vertrauenswürdigkeit und ihrer fachlichen Qualifikation geeignete Personen mit
+Schweizer Bürgerrecht, über die eine Sicherheitsprüfung gemäss Art.
+19 ff. des Bundesgesetzes (BWIS) vor der Wahl oder Wiederwahl positiv ausgegangen ist.
+2
+Unvereinbar mit der Mitgliedschaft im Kontrollorgan ist die Mitgliedschaft
+a)
+im Grossen Rat,
+b)
+im Regierungsrat,
+c)
+in einer mit der Strafverfolgung befassten richterlichen Behörde und
+d)
+in einer nach Art. 13 des Bundesgesetzes (BWIS) auskunftspflichtigen Behörde.
+3
+Die Mitglieder des Kontrollorgans legen ihre Interessenbindungen
+gegenüber dem Regierungsrat in sinngemässer Anwendung von § 81
+des Gerichtsorganisationsgesetzes offen.
+4
+Das Kontrollorgan ist der Vorsteherin oder dem Vorsteher des Justizund Sicherheitsdepartements als vorgesetzte Stelle im Sinne von Art.
+35 Abs. 1 V-NDB verantwortlich. Es ist der Geheimhaltung verpflichtet.
+5
+Die Mitglieder des Kontrollorgans werden durch den Regierungsrat
+nach den Bestimmungen seiner Weisung vom 5. Februar 2002 betreffend Ausrichtung von Sitzungsgeldern honoriert.
+1
+
+§ 4.
+
+Weitere baselstädtische Behörden
+
+Die unter Art. 13 Abs. 1 des Bundesgesetzes (BWIS) fallenden weiteren baselstädtischen Behörden arbeiten ebenfalls mit dem NDB zusammen (Art. 13 Abs. 2 BWIS), indem sie diesem über die Fachgruppe
+a)
+unaufgefordert Meldung erstatten, wenn sie konkrete Gefährdungen der inneren oder der äusseren Sicherheit feststellen;
+b)
+weitere Meldungen aufgrund der allgemeinen Informationsaufträge (Art. 11 BWIS) erstatten;
+c)
+weitere Meldungen aufgrund eines Auftrages im Einzelfall erstatten.
+2
+In dringlichen und in den bundesrechtlich vorgesehenen Fällen
+arbeiten die weiteren baselstädtischen Behörden direkt mit dem NDB
+zusammen und geben der Fachgruppe davon umgehend Kenntnis.
+3
+Die Fachgruppe nimmt die Aufträge, die direkt vom NDB an die
+weiteren baselstädtischen Behörden gegangen sind, und deren Erledigung durch die zuständige Behörde in ihre Geschäftskontrolle (Journal) auf.
+1
+
+2
+
+VV zum BG zur Wahrung der inneren Sicherheit
+
+123.200
+
+3. Vollzug des Bundesgesetzes
+§ 5.
+
+Bestand und Finanzierung des Staatschutzes
+
+Der Regierungsrat bestimmt die Zahl der Stellen der Mitarbeitenden der Fachgruppe nach dem mit der zuständigen Bundesbehörde
+abgesprochenen Bedarf.
+2
+Die Mitarbeitenden der Fachgruppe sind Angestellte des Kantons
+Basel-Stadt. Der Bund leistet dem Kanton für die durch den Vollzug
+des Bundesgesetzes (BWIS) diesem entstehenden Kosten pro Mitarbeiterin oder Mitarbeiter eine pauschale Abgeltung (Art. 28 BWIS).
+1
+
+§ 6.
+
+Informationsbeschaffung und Informationsauswertung
+
+Die Fachgruppe beschafft gemäss den bundesrechtlichen Vorgaben
+und den Aufträgen des NDB Informationen, führt Abklärungen sowie
+Ermittlungen durch und erstattet darüber dem NDB Bericht.
+2
+Sie beobachtet die Entwicklung im Kanton und erstattet dem NDB
+Meldung über die Feststellung von möglichen Gefährdungen der inneren und äusseren Sicherheit.
+3
+Sie nimmt Meldungen entgegen, bewertet sie und leitet sie aufgrund
+ihrer Bewertung an den NDB weiter, wenn sie im Sinne des Bundesgesetzes (BWIS) für die Gewährung der inneren und äusseren Sicherheit von Bedeutung sein können.
+4
+Sie darf Informationen über die politische Betätigung sowie die Ausübung der Meinungs-, Koalitions- und Versammlungsfreiheit nur unter Beachtung der vom Bundesrecht gesetzten besonderen Grenzen
+(Art. 3 BWIS) beschaffen und an den NDB weiterleiten.
+5
+Sie gibt nach Massgabe der bundesrechtlichen Bestimmungen Informationen über die Sicherheitslage im Kanton an andere kantonale
+Behörden, insbesondere an die Kantonspolizei und an den Regierungsrat, weiter.
+1
+
+§ 7.
+
+Datenbewirtschaftung
+
+Die Fachgruppe bearbeitet Daten nach Massgabe der bundesrechtlichen Regelungen. Sie führt diese getrennt von den übrigen Daten der
+Staatsanwaltschaft, der Kantonspolizei und der Verwaltung und ermöglicht den anderen Behörden keinen Zugriff.
+2
+Sie nutzt die Datenbanken des NDB gemäss den bundesrechtlichen
+Bestimmungen.
+3
+Sie führt eine Geschäftskontrolle (Journal). In dieser erfasst sie eingehende Aufträge und Meldungen, setzt Fristen und registriert Zeitpunkt und Art der Erledigung.
+4
+Sie führt eine Arbeitsdatenbank, auf der die Mitarbeitenden die
+nach Massgabe des Bundesrechts zu erstattenden Berichte bearbeiten.
+5
+Sie führt in ihren Dokumentenablagen und Arbeitsdatenbanken nur
+a)
+Daten aus öffentlich zugänglichen Quellen (Art. 14 BWIS)
+und
+b)
+Daten, die sie vom NDB erhalten oder an ihn übermittelt hat.
+1
+
+3
+
+123.200
+§ 8.
+
+Innere Sicherheit
+
+Kontrolle, Weiterleitung und Löschung der Daten
+
+Die Fachgruppe leitet ihre Berichte mit allen dazugehörenden Unterlagen an die Leitende Staatsanwältin oder den Leitenden Staatsanwalt des Kriminalkommissariats; diese oder dieser kontrolliert sie und
+leitet sie an den NDB weiter. Berichte und Unterlagen, die aufgrund
+der Kontrolle nicht an den NDB weitergeleitet werden, werden umgehend vernichtet und die entsprechenden Daten werden in der Arbeitsdatenbank der Fachgruppe umgehend gelöscht.
+2
+Teilt der NDB mit, dass die ihm übermittelten Berichte oder Unterlagen nicht von Bedeutung sind, werden in der Arbeitsdatenbank der
+Fachgruppe die entsprechenden Daten umgehend gelöscht.
+3
+In der Geschäftskontrolle (Journal) der Fachgruppe wird umgehend
+a)
+die Löschung der entsprechenden Daten in der Arbeitsdatenbank vermerkt und
+b)
+es werden gleichzeitig die dazugehörenden personenbezogenen Daten in der Geschäftskontrolle (Journal) gelöscht.
+Nach einem Jahr wird der Vermerk gelöscht.
+4
+Alle anderen Daten werden nach Ablauf von fünf Jahren in der
+Arbeitsdatenbank der Fachgruppe gelöscht.
+1
+
+§ 9.
+
+Flussdiagramme über den Datenfluss
+
+Der aus dem Vollzug des Bundesgesetzes (BWIS) entstehende Datenfluss innerhalb der baselstädtischen Behörden und zwischen den
+baselstädtischen Behörden, insbesondere zwischen der Kantonspolizei
+und der Fachgruppe, und zwischen den baselstädtischen Behörden
+und dem NDB richtet sich nach den vier Flussdiagrammen mitsamt
+Legende, die als Anhänge 1–5 beigefügt sind und Bestandteile dieser
+Verordnung bilden.
+2
+Die Fachgruppe hält mündlich geflossene Daten, die im Sinne des
+Bundesgesetzes (BWIS) von Bedeutung sind, in einer Aktennotiz fest.
+1
+
+4. Aufsicht
+§ 10.
+
+Kompetenzen des Kontrollorgans
+
+Das Kontrollorgan unterstützt die Dienstaufsicht in allen Bereichen,
+die in der Kompetenz des Kantons liegen.
+2
+Es überprüft insbesondere
+a)
+ob die kantonalen Verwaltungsabläufe den massgebenden
+Rechtsvorschriften entsprechen;
+b)
+ob die Staatsschutzbehörde die datenschutzrechtlichen Anforderungen (Datensicherheit, Persönlichkeitsschutz) einhält
+und ob es die Daten zur Wahrung der inneren Sicherheit von
+den übrigen polizeilichen Informationen getrennt bearbeitet;
+c)
+wo und wie die Staatsschutzbehörde Informationen beschafft
+und
+d)
+wie die Staatsschutzbehörde die vom Bund erteilten Aufträge
+erledigt. Es stützt sich dabei auf die Liste des Bundes.
+1
+
+4
+
+VV zum BG zur Wahrung der inneren Sicherheit
+
+123.200
+
+Es ist berechtigt,
+a)
+von der Ersten Staatsanwältin oder vom Ersten Staatsanwalt,
+von der Leitenden Staatsanwältin oder dem Leitenden
+Staatsanwalt und von den Mitgliedern der Fachgruppe Auskunft zu verlangen;
+b)
+die Tätigkeit der Staatsschutzbehörde anhand von Stichproben zu prüfen;
+c)
+den NDB und die Nachrichtendienstliche Aufsicht des VBS
+um Unterstützung zu ersuchen;
+d)
+mit ausdrücklicher Zustimmung des NDB in Daten des Bundes, die der Kanton im Auftrag des Bundes bearbeitet, Einsicht zu nehmen;
+e)
+bei Streitigkeiten bezüglich Dateneinsicht der Vorsteherin
+oder dem Vorsteher des Justiz- und Sicherheitsdepartements
+zu beantragen, an das VBS zu gelangen (Art. 35a Abs. 3 VNDB) und
+f)
+unter Wahrung ihrer Pflicht zur Geheimhaltung, die Datenschutzaufsicht (§ 13) beizuziehen und an die vorgesetzten
+Stellen der Dienstaufsicht (§ 14) zu gelangen.
+4
+Stellt das Kontrollorgan Mängel fest, berät es die Staatsschutzbehörde gemäss § 2 Abs. 1 von sich aus oder auf deren Ersuchen hin und
+weist sie gegebenenfalls auf die Sorgfaltspflicht hin.
+5
+Wenn auf dem Beratungswege keine Einigung erzielt wird, ist es berechtigt, in Absprache mit der Vorsteherin oder dem Vorsteher des
+Justiz- und Sicherheitsdepartements gegenüber der Staatsschutzbehörde Anordnungen zu erlassen. Es können keine Anordnungen erlassen werden, die den Bestimmungen des BWIS und der V-NDB widersprechen.
+3
+
+5. Berichterstattung
+§ 11.
+
+Rechenschaftsablage
+
+Die Fachgruppe informiert im Jahresbericht der Staatsanwaltschaft
+zuhanden der jährlichen Rechenschaftsablage des Regierungsrates
+über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates über ihre Tätigkeit, soweit es ihre Geheimhaltungspflicht zulässt,
+und gibt ihren Bericht dem Kontrollorgan zur Kenntnis.
+1
+
+§ 12.
+
+Bericht des Kontrollorgans
+
+Das Kontrollorgan berichtet der Vorsteherin oder dem Vorsteher des
+Justiz- und Sicherheitsdepartements, dem Regierungsrat und dem
+Grossen Rat jährlich über seine Tätigkeit und Feststellungen, soweit
+es seine Geheimhaltungspflicht zulässt.
+2
+Es stellt seinen Bericht den genannten Organen gleichzeitig zu.
+1
+
+5
 
 123.200
 
 Innere Sicherheit
 
-Meldeauflage
-§ 3. Für die Verfügung einer Meldeauflage ist die Kantonspolizei zuständig, sofern die von der Meldeauflage betroffene Person ihren
-Wohnsitz im Kantonsgebiet hat.
-2
-Die Kantonspolizei berücksichtigt bei der Bestimmung von Meldeort und Meldezeiten in jedem Fall die persönlichen Umstände der von
-der Meldeauflage betroffenen Person. Nach Möglichkeit bestimmt die
-Kantonspolizei als Meldestelle die Polizeistelle am Wohnort der von
-der Meldeauflage betroffenen Person.
-3
-Kann sich die von der Meldeauflage betroffene Person aus wichtigen
-und belegbaren Gründen nicht ordnungsgemäss bei der zuständigen
-Polizeistelle melden, muss sie diese unverzüglich und unter Bekanntgabe ihres Aufenthaltsortes informieren. Die zuständige Polizeistelle
-überprüft daraufhin umgehend den Aufenthaltsort und die Angaben
-der betroffenen Person.
-4
-Die Kantonspolizei meldet dem Bundesamt für Polizei, Hauptabteilung Dienst für Analyse und Prävention, die auf dem Kantonsgebiet
-verfügten resp. wieder aufgehobenen Meldeauflagen. Sie meldet jegliche Verstösse gegen angeordnete Meldeauflagen sowie die entsprechenden Strafentscheide.
-Polizeigewahrsam
-§ 4. Für die Anordnung des Polizeigewahrsams ist die Kantonspolizei
-zuständig, sofern die von der Massnahme betroffene Person ihren
-Wohnsitz im Kantonsgebiet hat oder sofern die Gewalttätigkeit auf
-Kantonsgebiet befürchtet wird. Die Kantonspolizei muss in ihrer Verfügung auf das Recht, den Freiheitsentzug richterlich überprüfen zu
-lassen, hinweisen. Sie muss weiter darauf hinweisen, dass der Betroffene innert 5 Tagen den Antrag auf richterliche Überprüfung des Freiheitsentzugs stellen muss.
-2
-Wird die Gewalttätigkeit auf Kantonsgebiet befürchtet, hat die nach
-Abs. 1 zuständige kantonale Behörde in jedem Fall Vorrang.
-3
-Die Kantonspolizei muss den angeordneten Polizeigewahrsam unverzüglich beenden, wenn seine Voraussetzungen weggefallen sind,
-spätestens jedoch in jedem Fall nach 24 Stunden.
-4
-Die von der Massnahme betroffene Person muss sich zum bezeichneten Zeitpunkt bei der Polizeistelle ihres Wohnortes oder bei einer anderen in der entsprechenden Anordnungsverfügung genannten Polizeistelle einfinden und hat für die Dauer der Massnahme dort zu bleiben.
-Erscheint die von der Massnahme betroffene Person nicht bei der bezeichneten Polizeistelle, so kann die Kantonspolizei sie polizeilich der
-bezeichneten Stelle zuführen.
-5
-Die für den Vollzug des Polizeigewahrsams bezeichnete Polizeistelle
-benachrichtigt die verfügende Polizeistelle über die die Durchführung
-des Gewahrsams. Bei Fernbleiben der betroffenen Person erfolgt die
-Benachrichtigung umgehend, damit die polizeiliche Zuführung gemäss
-Abs. 4 unverzüglich vollzogen werden kann.
+6. Datenschutzaufsicht
+§ 13.
+
+Aufsicht durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten
+
+Die oder der Datenschutzbeauftragte des Kantons Basel-Stadt übt
+im Rahmen ihrer beziehungsweise seiner Kompetenzen die Datenschutzaufsicht aus.
+1
+
+7. Dienstaufsicht
+§ 14.
+
+Stellen der Dienstaufsicht
+
+Die Dienstaufsicht über die Fachgruppe des Kriminalkommissariates
+wird durch die oder den als Chef des Kriminalkommissariates eingesetzte Leitende Staatsanwältin oder Leitenden Staatsanwalt, die Erste
+Staatsanwältin oder den Ersten Staatsanwalt, die Vorsteherin oder
+den Vorsteher des Justiz- und Sicherheitsdepartements und den Regierungsrat, jeweils im Rahmen der Kompetenzen der genannten Stellen, wahrgenommen.
+1
+
+8. Oberaufsicht
+§ 15.
+
+Grosser Rat und Geschäftsprüfungskommission
+
+Diese Verordnung berührt die Oberaufsicht des Grossen Rates und
+seiner Geschäftsprüfungskommission nicht.
+1
+
+9. Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird am 1. Oktober 2010
+wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über den
+Vollzug des Bundesgesetzes zur Wahrung der inneren Sicherheit vom
+8. September 2009 aufgehoben.
+
 6
-Die von der Massnahme betroffene Person kann beantragen, dass die
-Rechtmässigkeit ihres Freiheitsentzuges richterlich zu überprüfen sei.
 
-2
+VV zum BG zur Wahrung der inneren Sicherheit
 
-Innere Sicherheit. V
+Anhang 1 123.200
 
-123.200
+1
 
-7
+VV zum BG zur Wahrung der inneren Sicherheit
 
-Zuständig für die Überprüfung der Rechtmässigkeit des Polizeigewahrsams ist das Verwaltungsgericht3).
-8
-Die Kantonspolizei meldet dem Bundesamt für Polizei, Hauptabteilung Dienst für Analyse und Prävention, die auf dem Kantonsgebiet
-verfügten resp. wieder aufgehobenen Polizeigewahrsame. Sie meldet
-jegliche Verstösse gegen angeordnete Polizeigewahrsame sowie die
-entsprechenden Strafentscheide.
-Rechtsmittel
-§ 5. Gegen Verfügungen gemäss §§ 2 und 3 dieser Verordnung kann
-die betroffene Person Rekurs erheben. Die einschlägigen Bestimmungen des Organisationsgesetzes sowie des Verwaltungsrechtspflegegesetzes sind analog anwendbar.
-§ 6.4)
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2007
-wirksam.
+Anhang 2 123.200
 
-3)
-4)
+1
 
-§ 4 Abs. 7 in der Fassung des RRB vom 27. 5. 2008 (wirksam seit 5. 6. 2008).
-§ 6 aufgehoben durch RRB vom 27. 5. 2008 (wirksam seit 5. 6. 2008).
+VV zum BG zur Wahrung der inneren Sicherheit
 
-3
-1. 10. 2008 80
+Anhang 3 123.200
+
+1
+
+VV zum BG zur Wahrung der inneren Sicherheit
+
+Anhang 4 123.200
+
+1
+
+VV zum BG zur Wahrung der inneren Sicherheit
+
+Anhang 5 123.200
+
+1
