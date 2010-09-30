@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100901-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° settembre 2010)
+del 31 agosto 1983 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -108,6 +108,7 @@ dell’assicurazione contro la disoccupazione
 
 zione non sono prolungati se l’attività svolta era soggetta a contribuzione secondo
 l’articolo 13 LADI.
+
 2 L’assicurato che ha ricevuto prestazioni dell’assicurazione contro la disoccupa-
 
 zione durante l’esercizio della propria attività lucrativa indipendente non può beneficiare del prolungamento del termine quadro per la riscossione della prestazione.
@@ -129,10 +130,10 @@ Ordinanza sull’assicurazione contro la disoccupazione
 837.02
 
 3 Il termine quadro prolungato secondo l’articolo 9a capoverso 1 LADI è sostituito
-
 da un nuovo termine quadro per la riscossione della prestazione non appena
 l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupposti per
 l’apertura del medesimo.
+
 Art. 3b10
 
 Termini quadro in caso di periodo educativo
@@ -150,11 +151,9 @@ prolungamento dei termini quadro per la riscossione della prestazione e per il p
 un termine quadro per la riscossione della prestazione non possono essere computati
 una seconda volta dopo un periodo educativo.
 4 Per la nascita di un nuovo figlio, il termine quadro per il periodo di contribuzione
-
 di quattro anni previsto all’articolo 9b capoverso 2 LADI è prolungato di un periodo
 equivalente alla durata intercorsa tra le due nascite, ma al massimo di due anni.
 5 Il termine quadro prolungato secondo l’articolo 9a capoverso 1 LADI è sostituito
-
 da un nuovo termine quadro per la riscossione della prestazione non appena
 l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupposti per
 l’apertura del medesimo.
@@ -226,17 +225,18 @@ non beneficiano di alcuna formazione professionale completa.
 non sono soggetti a un periodo di attesa speciale. Questa disposizione non si applica
 agli studenti, ai titolari di un diploma di maturità o ai giovani che hanno terminato la
 scuola dell’obbligo privi di una formazione professionale.15
-1ter Le persone che, dopo aver terminato la scuola dell’obbligo in Svizzera, si met-
 
-tono a disposizione dell’ufficio di collocamento possono partecipare a un semestre
+1ter Le persone che, dopo aver terminato la scuola dell’obbligo in Svizzera, si mettono a disposizione dell’ufficio di collocamento possono partecipare a un semestre
 di motivazione secondo l’articolo 64a capoverso 1 lettera c LADI durante il periodo
 di attesa di cui ai capoversi 1 e 1bis.16
 2 Gli altri assicurati esonerati dall’adempimento del periodo di contribuzione devono
 
 compiere un periodo di attesa di cinque giorni.
+
 3 Se le circostanze per la determinazione del periodo di attesa mutano, il nuovo
 
 periodo di attesa si applica nella misura in cui sia più favorevole all’assicurato.
+
 4 Dopo un’attività stagionale (art. 7) o un’attività nell’ambito di una professione in
 
 cui sono usuali frequenti cambiamenti di datore di lavoro o rapporti di impiego di
@@ -280,10 +280,10 @@ se, per un periodo di controllo, l’assicurato non comprova più di cinque
 giorni di lavoro.
 
 6 Il periodo di attesa dev’essere compiuto ulteriormente al periodo di attesa generale
-
 di cui all’articolo 18 capoverso 1 LADI. Sono considerati periodi di attesa soltanto i
 giorni per i quali l’assicurato adempie le condizioni che danno diritto all’indennità
 (art. 8 cpv. 1 LADI).
+
 Art. 6a17
 
 Periodo di attesa generale
@@ -293,14 +293,14 @@ Periodo di attesa generale
 
 nel termine quadro per la riscossione della prestazione. Sono considerati periodi di
 attesa soltanto i giorni per i quali l’assicurato adempie le condizioni che danno diritto all’indennità (art. 8 cpv. 1 LADI).
-2 Il periodo di attesa generale si applica unicamente alle persone il cui guadagno
 
+2 Il periodo di attesa generale si applica unicamente alle persone il cui guadagno
 assicurato, per un’attività a tempo pieno, supera 3000 franchi al mese; per un’attività
 a tempo parziale l’importo è ridotto proporzionalmente al grado di occupazione. Siffatto importo aumenta di 1000 franchi per il primo figlio e di 500 franchi per ogni
 figlio ulteriore per il quale esiste un obbligo di mantenimento conformemente all’articolo 33.
 3 Gli assicurati beneficianti di una quota globale ridotta ai sensi dell’articolo 41
-capoverso 2 devono compiere il periodo di attesa generale.18
 
+capoverso 2 devono compiere il periodo di attesa generale.18
 Art. 7
 
 Attività stagionale
@@ -322,8 +322,8 @@ lavoro o rapporti d’impiego di durata limitata
 (art. 18 cpv. 3 LADI)20
 
 1 Sono considerate professioni in cui sono usuali frequenti cambiamenti di datore di
-
 lavoro o rapporti d’impiego di durata limitata, in particolare le seguenti:
+
 17
 18
 19
@@ -406,6 +406,7 @@ all’indennità ed in particolare sia idoneo al collocamento.
 procedimento o riconosciuti dal datore di lavoro, sono trasferiti alla cassa sino a
 concorrenza dell’importo dell’indennità; la cassa deve far valere senza indugio i
 diritti presso il datore di lavoro.
+
 3 Se il procedimento ricorsuale rivela che l’assicurato, mediante il suo comporta-
 
 mento, in particolare la violazione di obblighi incombentigli in virtù del suo contratto di lavoro, ha fornito al datore di lavoro il motivo per lo scioglimento del rapporto di lavoro, la cassa lo sospende nell’esercizio del suo diritto ed esige da lui la
@@ -468,7 +469,6 @@ Prestazioni volontarie mensili
 per un periodo determinato, la somma di tali prestazioni mensili è decurtata dell’importo annuo massimo di cui all’articolo 3 capoverso 2 LADI e divisa per il numero
 di mesi convenuto. L’importo risultante è dedotto dall’indennità di disoccupazione.
 2 Se non è stato stabilito alcun periodo, il calcolo di cui al capoverso 1 è effettuato
-
 sulla base del numero di mesi che precedono il raggiungimento dell’età ordinaria che
 dà diritto alla rendita AVS.
 
@@ -521,18 +521,15 @@ consensuale del rapporto di lavoro
 lavoro, durante il periodo corrispondente al termine di disdetta o fino alla scadenza
 del termine contrattuale per i contratti di durata determinata, non è computata finché
 le prestazioni del datore di lavoro coprono la perdita di reddito per tale periodo.
-2 Se le prestazioni del datore di lavoro superano l’importo del salario dovuto all’assi-
-
-curato fino alla cessazione ordinaria del rapporto di lavoro, sono applicabili le disposizioni relative alle prestazioni volontarie del datore di lavoro di cui all’articolo 11a
+2 Se le prestazioni del datore di lavoro superano l’importo del salario dovuto all’assicurato fino alla cessazione ordinaria del rapporto di lavoro, sono applicabili le disposizioni relative alle prestazioni volontarie del datore di lavoro di cui all’articolo 11a
 LADI.
+
 Art. 11
 
 Calcolo del periodo di contribuzione
 (art. 13 cpv. 1 LADI)
 
-1 È considerato mese di contribuzione ogni mese civile intero, durante il quale l’as-
-
-sicurato è soggetto a contribuzione.
+1 È considerato mese di contribuzione ogni mese civile intero, durante il quale l’assicurato è soggetto a contribuzione.
 2I
 
 periodi di contribuzione inferiori ad un mese civile intero sono addizionati.
@@ -555,13 +552,14 @@ Ordinanza sull’assicurazione contro la disoccupazione
 837.02
 
 3 I periodi parificati ai periodi di contribuzione (art. 13 cpv. 2 LADI) e quelli durante
-
 i quali l’assicurato riscuote un’indennità di vacanze sono calcolati allo stesso modo.
 4 Il periodo di contribuzione delle persone occupate a tempo parziale è calcolato
 
 secondo le norme applicabili ai lavoratori occupati a tempo pieno. Se l’assicurato
 esercita simultaneamente parecchie attività a tempo parziale, il periodo di contribuzione conta un’unica volta.
-5 Nel caso di un cittadino di uno Stato membro della Comunità europea o dell’Associazione europea di libero scambio (AELS) è applicabile inoltre l’articolo 67 del
+5 Nel caso di un cittadino di uno Stato membro della Comunità europea o dell’Asso-
+
+ciazione europea di libero scambio (AELS) è applicabile inoltre l’articolo 67 del
 Regolamento (CEE) n. 1408/7132 relativo all’applicazione dei regimi di sicurezza
 sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità [Regolamento (CEE) n. 1408/71]. Per i cittadini
@@ -571,7 +569,6 @@ Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’al
 libera circolazione delle persone. Per i cittadini di uno Stato membro dell’AELS
 sono fatti salvi i protocolli 1 e 2 all’appendice 2 dell’allegato K della Convenzione
 istitutiva dell’AELS34.35
-
 Art. 11a e 11b36
 Art. 12
 
@@ -579,7 +576,6 @@ Periodo di contribuzione degli assicurati pensionati anticipatamente
 (art. 13 cpv. 3 LADI)
 
 1 Per gli assicurati che sono stati pensionati prima del raggiungimento dell’età della
-
 rendita AVS, è computata, come periodo di contribuzione, soltanto l’attività contributiva esercitata dopo il pensionamento.
 2 Il capoverso 1 non è applicabile qualora l’assicurato:
 
@@ -638,6 +634,7 @@ Esenzione dall’adempimento del periodo di contribuzione
 1 Sono considerate maternità ai sensi dell’articolo 14 capoverso 1 lettera b LADI la
 
 durata della gravidanza e le 16 settimane successive al parto.42
+
 1bis Vi è motivo analogo ai sensi dell’articolo 14 capoverso 2 LADI segnatamente se
 
 le persone sono costrette ad assumere o a estendere un’attività dipendente in quanto
@@ -695,6 +692,7 @@ temporanei45
 domicilio, sono considerati idonei al collocamento soltanto se sono disposti ad
 assumere parimente lavoro fuori domicilio, a meno che provino di non esserne
 capaci a cagione della loro situazione personale.
+
 3 Gli assicurati, che prima della disoccupazione erano lavoratori temporanei, sono
 
 considerati idonei al collocamento soltanto se sono disposti e capaci ad assumere un
@@ -705,6 +703,7 @@ Esame dell’idoneità al collocamento degli impediti fisici o psichici47
 (art. 32 cpv. 2 LPGA, art. 15 cpv. 2 e 96b LADI)48
 
 1 Per stabilire l’idoneità al collocamento degli impediti fisici o psichici, i servizi
+
 cantonali e le casse cooperano con gli organi competenti dell’assicurazione-invalidità. Il Dipartimento federale dell’economia (DFE) disciplina i particolari d’intesa
 con il Dipartimento federale dell’interno.49
 2 Il capoverso 1 è parimente applicabile, qualora all’esame del diritto all’indennità o
@@ -805,6 +804,7 @@ coli 23 e 25 del Codice civile svizzero55.
 
 sede l’autorità tutoria, possono, con l’autorizzazione scritta del tutore, partecipare ai
 colloqui di consulenza e di controllo con il servizio competente del luogo di soggiorno.
+
 4 I soggiornanti settimanali partecipano ai colloqui di consulenza e di controllo con il
 
 servizio competente del loro domicilio o del loro luogo di soggiorno settimanale.
@@ -843,6 +843,7 @@ Annuncio personale al Comune o al servizio competente
 1 L’assicurato deve annunciarsi personalmente al Comune del suo domicilio (art. 18)
 
 o al servizio competente designato in base alle prescrizioni cantonali.
+
 2 Presso il Comune o il servizio competente, l’assicurato sceglie la cassa. Per l’infor-
 
 mazione e la consulenza ai sensi dell’articolo 27 LPGA, il Comune e il servizio
@@ -862,7 +863,6 @@ Informazione su diritti e obblighi
 gli assicurati sui loro diritti e obblighi, in particolare, sulla procedura di annuncio e
 sull’obbligo di evitare o abbreviare la disoccupazione.
 2 Le casse informano gli assicurati sui diritti e sugli obblighi derivanti dai settori di
-
 competenza delle casse (art. 81 LADI).
 3 I servizi cantonali e gli uffici regionali di collocamento (URC) informano gli assi-
 
@@ -906,6 +906,7 @@ b.61 l’attestazione di domicilio del Comune o, se è straniero, il permesso pe
 c.62 il certificato di assicurazione AVS/AI;
 d.63 la lettera di licenziamento, i certificati degli ultimi datori di lavoro, gli attestati sulla formazione e il perfezionamento nonché la prova degli sforzi intrapresi per trovare lavoro.
 2 Il servizio competente esamina la validità delle indicazioni figuranti sul certificato
+
 di assicurazione AVS/AI; su sua domanda, la Cassa cantonale di compensazione
 compila un certificato di assicurazione valido.
 3 Inserisce i dati d’iscrizione nel sistema di informazione in materia di servizio di
@@ -967,9 +968,11 @@ giorno dal servizio competente.
 2 Il servizio competente fissa le date dei colloqui di consulenza e di controllo per
 
 ogni assicurato.
+
 3 Registra per ogni assicurato le date in cui si è svolto un colloquio di consulenza e
 
 di controllo e stende un verbale sui risultati di ciascun colloquio.
+
 4 Tra il 24 dicembre e il 2 gennaio non si svolge alcun colloquio di consulenza e di
 
 controllo.
@@ -981,11 +984,14 @@ Colloqui di consulenza e di controllo
 1 Il primo colloquio di consulenza e di controllo si svolge entro 15 giorni dalla data
 
 in cui l’assicurato si è annunciato per il collocamento al Comune o al servizio competente.70
+
 2 Il servizio competente effettua un colloquio di consulenza e di controllo con ogni
 
 assicurato almeno una volta al mese. Durante il colloquio esamina l’idoneità e la
 disponibilità al collocamento dell’assicurato.
-3 Se l’assicurato esercita un’attività a tempo pieno da cui ottiene un guadagno intermedio o un’attività volontaria secondo l’articolo 15 capoverso 4 LADI, il servizio
+3 Se l’assicurato esercita un’attività a tempo pieno da cui ottiene un guadagno inter-
+
+medio o un’attività volontaria secondo l’articolo 15 capoverso 4 LADI, il servizio
 competente lo convoca almeno una volta ogni due mesi a un colloquio di consulenza
 e di controllo.
 4 Il servizio competente stabilisce d’intesa con l’assicurato il modo in cui questi può
@@ -1034,12 +1040,14 @@ d’idoneità al collocamento.
 competente compila lo schedario «dati di controllo» o il modulo «indicazioni
 dell’assicurato». Vi indica il nome della cassa scelta dall’assicurato (art. 19
 cpv. 3).72
+
 4 Il servizio competente provvede affinché alla fine del mese l’assicurato disponga di
 
 una copia dello schedario «dati di controllo» o del modulo «indicazioni dell’assicurato».
 5 Per il resto, è applicabile l’articolo 83 capoversi 3 e 4 del Regolamento (CEE)
 
 n. 574/7273.74
+
 Art. 2475
 
 Esame dell’idoneità al collocamento
@@ -1048,6 +1056,7 @@ Esame dell’idoneità al collocamento
 1 Se considera l’assicurato non idoneo o solo parzialmente idoneo al collocamento, il
 
 servizio competente ne informa la cassa.
+
 2 Il servizio competente emana una decisione sul grado d’idoneità al collocamento.76
 3 Esso trasmette alla cassa e ai servizi interessati una copia della sua decisione.
 
@@ -1134,8 +1143,8 @@ Ricerche personali di lavoro dell’assicurato
 
 forma di domande d’impiego ordinarie.
 2 Annunciandosi per riscuotere l’indennità giornaliera, l’assicurato deve provare al
-servizio competente gli sforzi che ha intrapreso per trovare lavoro.83
 
+servizio competente gli sforzi che ha intrapreso per trovare lavoro.83
 78
 79
 80
@@ -1163,9 +1172,11 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 Assicurazione contro la disoccupazione
 
 2bis Egli deve fornire tale prova per ogni periodo di controllo al più tardi entro il
+
 quinto giorno del mese seguente o il primo giorno lavorativo successivo a tale data.
 In caso contrario, il servizio competente gli accorda un termine adeguato per rimediarvi. Nel contempo lo informa per scritto che, se lascia scadere il termine senza
 una giustificazione valida, le ricerche di lavoro non potranno essere prese in considerazione.84
+
 3 Il servizio competente verifica ogni mese le ricerche di lavoro dell’assicurato.85
 
 Art. 2786
@@ -1234,10 +1245,12 @@ Scelta e mutamento della cassa
 
 mune o al servizio competente. Le persone che dimorano temporaneamente in Svizzera scelgono la cassa di disoccupazione in occasione dell’annuncio presso il servizio competente (art. 20a).92
 2 L’assicurato può mutare cassa, durante il termine quadro per la riscossione della
-
 prestazione, soltanto se abbandona il campo d’azione della cassa. Salvo alla scadenza di un termine quadro, il mutamento deve aver luogo all’inizio di un periodo di
 controllo.
-2bis Durante il periodo in cui cercano un impiego, le persone che dimorano temporaneamente in Svizzera non possono mutare cassa.93
+2bis Durante il periodo in cui cercano un impiego, le persone che dimorano tempora-
+
+neamente in Svizzera non possono mutare cassa.93
+
 3 Al mutamento di cassa, la precedente trasmette elettronicamente i dati alla nuova e
 
 le consegna una copia della pratica del beneficiario. Su domanda, la cassa precedente fornisce alla nuova ogni altra indicazione necessaria.
@@ -1250,6 +1263,7 @@ Esercizio del diritto all’indennità
 
 nuova disoccupazione dopo un’interruzione di almeno sei mesi, l’assicurato fa
 valere il suo diritto consegnando alla cassa:
+a.
 
 88
 89
@@ -1258,8 +1272,6 @@ valere il suo diritto consegnando alla cassa:
 92
 93
 94
-
-a.
 
 il modulo di domanda d’indennità debitamente riempito;
 
@@ -1298,6 +1310,7 @@ tutti gli altri documenti chiesti dalla cassa per valutare il diritto all’inde
 2 Al fine di far valere il suo diritto all’indennità per gli ulteriori periodi di controllo,
 
 l’assicurato presenta alla cassa:
+
 a.97 la copia dello schedario «dati di controllo» o il modulo «indicazioni
 dell’assicurato»;
 b.
@@ -1310,7 +1323,6 @@ d.
 …99 100
 
 3 Se necessario, la cassa fissa all’assicurato un congruo termine per completare i
-
 documenti e lo avverte riguardo alle conseguenze dell’omissione.101
 4 Se l’assicurato non può provare, mediante attestazione, fatti rilevanti per valutare il
 
@@ -1325,10 +1337,9 @@ Pagamento delle indennità, dichiarazione fiscale102
 del mese seguente.
 2 L’assicurato riceve un conteggio scritto.
 3 Nel caso di una persona in cerca di impiego di cui all’articolo 20a è applicabile
-inoltre l’articolo 84 del Regolamento (CEE) n. 574/72104. 105
-4 Le casse consegnano agli assicurati a destinazione delle autorità fiscali una dichia-
 
-razione concernente le prestazioni ricevute.106
+inoltre l’articolo 84 del Regolamento (CEE) n. 574/72104. 105
+4 Le casse consegnano agli assicurati a destinazione delle autorità fiscali una dichiarazione concernente le prestazioni ricevute.106
 95
 96
 97
@@ -1387,14 +1398,10 @@ Art. 33111
 Aliquota dell’indennità giornaliera
 (art. 22 cpv. 2 e 3 LADI)112
 
-1 Un obbligo di mantenimento nei confronti dei figli secondo l’articolo 22 capo-
-
-verso 2 LADI è dato qualora l’assicurato abbia un obbligo di mantenimento secondo
+1 Un obbligo di mantenimento nei confronti dei figli secondo l’articolo 22 capoverso 2 LADI è dato qualora l’assicurato abbia un obbligo di mantenimento secondo
 l’articolo 277 del Codice civile svizzero113. Per il resto è applicabile l’articolo 68
 capoverso 2 del Regolamento (CEE) n. 1408/71114.115
-2 Il DFE procede all’adeguamento dell’importo minimo secondo l’articolo 22 capo-
-
-verso 3 LADI basandosi sugli adeguamenti all’evoluzione dei prezzi e dei salari nel
+2 Il DFE procede all’adeguamento dell’importo minimo secondo l’articolo 22 capoverso 3 LADI basandosi sugli adeguamenti all’evoluzione dei prezzi e dei salari nel
 quadro dell’AVS e dell’AI (art. 33ter LF del 20 dic. 1946116 sull’assicurazione per la
 vecchiaia e per i superstiti). Il risultato del calcolo effettuato è arrotondato all’unità
 più vicina.117
@@ -1463,6 +1470,7 @@ e la formazione
 lato secondo la legge disciplinante gli assegni familiari del Cantone dove risiede
 l’assicurato. Per il resto, è applicabile l’articolo 76 del Regolamento (CEE)
 n. 574/72120.121
+
 2 La Segreteria di Stato dell’economia (SECO)122 comunica annualmente agli organi
 d’esecuzione, d’intesa con l’Ufficio federale delle assicurazioni sociali, le aliquote e
 i principali presupposti del diritto agli assegni.
@@ -1473,7 +1481,6 @@ Conteggio AVS per le indennità di disoccupazione
 (art. 32 LPGA e 22a cpv. 2 LADI)123
 
 1 La cassa deduce la parte del contributo AVS/AI/IPG del lavoratore dalle indennità
-
 giornaliere secondo gli articoli 18 e seguenti e 61 della LADI.
 2 L’Ufficio federale delle assicurazioni sociali disciplina, d’intesa con la SECO, il
 
@@ -1520,6 +1527,7 @@ Assicurazione obbligatoria degli infortuni non professionali
 1 I dettagli e la procedura sono retti dall’ordinanza del 24 gennaio 1996126 sull’assi-
 
 curazione contro gli infortuni dei disoccupati.
+
 2 Il contributo del fondo di compensazione ammonta a un terzo del premio dell’assi-
 
 curazione obbligatoria contro gli infortuni non professionali.127
@@ -1542,6 +1550,7 @@ dagno computabile, indipendentemente dalla data dell’annuncio alla disoccupazi
 A quel momento, l’assicurato deve aver versato contributi per almeno dodici mesi
 durante il termine quadro per il periodo di contribuzione.131
 3bis Se il salario varia in seguito all’orario di lavoro usuale nel ramo o al genere di
+
 contratto di lavoro, il guadagno assicurato verrà calcolato in base agli ultimi dodici
 mesi, al massimo però in base al tempo di lavoro medio convenuto contrattualmente.132
 3ter Se l’assicurato ha ottenuto un guadagno intermedio durante un termine quadro
@@ -1611,6 +1620,7 @@ l’idoneità al collocamento dell’assicurato è mutata.134
 abbia esercitato un’attività salariata in uno degli Stati membri o in Norvegia, in
 Islanda o nel Liechtenstein durante il periodo di riferimento per il calcolo del guadagno assicurato, è applicabile l’articolo 68 capoverso 1 del Regolamento (CEE)
 n. 1408/71135.136
+
 Art. 38137
 Art. 39
 
@@ -1689,6 +1699,7 @@ Quote globali per il guadagno assicurato
 
 periodo di contribuzione o che riscuotono un’indennità di disoccupazione dopo il
 compimento del tirocinio valgono le seguenti quote globali:145
+
 a.146 153 franchi al giorno per le persone che hanno concluso una formazione universitaria o che hanno acquisito una formazione professionale superiore o
 una formazione equivalente;
 b.147 127 franchi al giorno per le persone che hanno concluso un tirocinio.
@@ -1739,29 +1750,24 @@ c.
 non hanno obblighi di mantenimento nei confronti di figli ai sensi dell’articolo 33.
 
 3 I capoversi 1 e 2 non sono applicabili alle persone il cui salario di apprendista
-
 supera la quota globale corrispondente.
-4 Mutando le circostanze per la determinazione delle quote globali durante la riscos-
-
-sione dell’indennità giornaliera, è applicabile la nuova quota globale a partire dal
+4 Mutando le circostanze per la determinazione delle quote globali durante la riscossione dell’indennità giornaliera, è applicabile la nuova quota globale a partire dal
 periodo di controllo corrispondente.
 5 Consultata la commissione di vigilanza, il DFE149 può, con effetto dall’inizio
-
 dell’anno civile, adeguare le quote globali all’evoluzione salariale.
+
 Art. 41a150
 
 Indennità compensative
 (art. 16 cpv. 2 lett. h e i nonché 24 LADI)151
 
 1 Se il reddito è inferiore all’indennità di disoccupazione, l’assicurato ha diritto,
-
 nell’ambito del termine quadro per la riscossione della prestazione, a indennità compensative.152
 2 Se non sussiste il diritto a indennità compensative secondo l’articolo 24 capoverso
 
 4 LADI, si ritiene adeguato un reddito a partire dal 70 per cento del guadagno assicurato.153
-3 Nel caso in cui le due parti riprendano i rapporti di lavoro entro un anno o li pro-
 
-seguano dopo una disdetta causata da una modifica del contratto, il guadagno intermedio non è computabile e l’assicurato non ha diritto ad alcuna indennità se:
+3 Nel caso in cui le due parti riprendano i rapporti di lavoro entro un anno o li proseguano dopo una disdetta causata da una modifica del contratto, il guadagno intermedio non è computabile e l’assicurato non ha diritto ad alcuna indennità se:
 
 148
 149
@@ -1801,6 +1807,7 @@ Ordinanza sull’assicurazione contro la disoccupazione
 4 Se l’assicurato non ha più diritto a pagamenti compensativi ai sensi dell’articolo 24
 
 capoverso 4 LADI, il reddito conseguito da un’attività non idonea durante un periodo di controllo è dedotto dall’indennità di disoccupazione cui ha diritto.
+
 5 Il reddito proveniente da un’attività lucrativa indipendente è computato nel periodo
 
 di controllo durante il quale il lavoro è stato fornito. Le spese comprovate per il
@@ -1817,7 +1824,6 @@ prossimi all’età che dà diritto alla rendita AVS
 base all’articolo 13 LADI durante gli ultimi quattro anni precedenti il raggiungimento dell’età ordinaria che dà diritto alla rendita AVS ha diritto a 120 indennità
 giornaliere supplementari.
 2 Il termine quadro per la riscossione della prestazione è prolungato fino alla fine del
-
 mese che precede quello del versamento della rendita AVS. Se il diritto all’indennità
 è esaurito, un nuovo termine quadro per la riscossione della prestazione viene aperto
 qualora il periodo di contribuzione durante l’intero termine quadro sia sufficiente per
@@ -1838,6 +1844,7 @@ superato ampiamente la media nazionale e ha raggiunto in media almeno il 5 per
 cento. Il periodo di riferimento inizia a decorrere otto mesi prima della data d’inizio
 dell’aumento richiesto e si estende sui primi sei mesi di detto periodo.160
 1bis L’aumento del numero massimo di indennità giornaliere si applica a tutti gli
+
 assicurati giusta l’articolo 27 capoverso 2 lettera a LADI o soltanto agli assicurati di
 determinate classi d’età.161
 
@@ -1867,20 +1874,21 @@ del 10 giu. 2005 (RU 2005 2529).
 Assicurazione contro la disoccupazione
 
 2 Hanno diritto a tale aumento del numero di indennità gli assicurati che hanno il
-
 domicilio nel Cantone o nella regione del Cantone interessata.
 3 Durante il termine quadro per la riscossione della prestazione gli assicurati hanno
-
 diritto a 520 indennità al massimo. Il termine quadro non è prolungato.
 4 Il diritto all’aumento del numero di indennità giornaliere sussiste fino al termine
 
 del periodo previsto per tale aumento.
+
 5 L’aumento del numero massimo di indennità giornaliere entra sempre in vigore
 
 all’inizio del mese.
+
 6 Il Cantone presenta la sua domanda all’ufficio di compensazione al più tardi il
 
 decimo giorno del penultimo mese precedente la data d’inizio dell’aumento richiesto. In caso di domanda tardiva, l’inizio dell’aumento è differito al mese seguente.162
+
 7 Nella
 
 domanda, il Cantone deve indicare la data a partire dalla quale chiede
@@ -1888,15 +1896,15 @@ l’aumento, la regione del Cantone interessata e il fatto che il tasso di disoc
 nel Cantone o nella regione del Cantone in questione ha superato ampiamente la
 media nazionale e ha raggiunto in media almeno il 5 per cento nel corso del periodo
 di riferimento.163
-
 8 Nel mese successivo alla scadenza del periodo di validità dell’aumento del numero
+
 massimo di indennità giornaliere il Cantone presenta all’ufficio di compensazione un
 rapporto che descrive il modo in cui sono stati adempiuti gli oneri connessi
 all’aumento. I risultati contenuti in detto rapporto sono presi in considerazione per
 un aumento futuro.164
 9 L’aumento del numero massimo di indennità giornaliere nei Cantoni o in regioni
-
 importanti di Cantoni colpiti da una disoccupazione elevata è pubblicato nell’Allegato.165
+
 Art. 42166
 
 Diritto all’indennità giornaliera in caso di incapacità al lavoro
@@ -1910,6 +1918,7 @@ dall’inizio della medesima.
 2 L’assicurato, se annuncia l’incapacità al lavoro tardivamente e senza valido moti-
 
 vo, perde il diritto all’indennità giornaliera per i giorni di incapacità al lavoro precedenti l’annuncio.
+
 162
 163
 164
@@ -2059,11 +2068,10 @@ esubero effettuate dal lavoratore, non raggiunge il tempo di lavoro normale. Per
 in esubero s’intendono le ore pagate o non pagate che superano il tempo di lavoro
 convenuto contrattualmente. Il saldo di tempo sino a 20 ore risultante dall’orario di
 lavoro flessibile dell’azienda e le ore previste dalla stessa per compensare o recuperare ponti tra giorni festivi non sono considerati ore in esubero.
-3 Dal primo giorno del primo periodo di conteggio per cui è versata un’indennità per
 
+3 Dal primo giorno del primo periodo di conteggio per cui è versata un’indennità per
 lavoro ridotto o per intemperie decorre un termine quadro di due anni per la riscossione della prestazione.
 4 Se al momento dell’introduzione del lavoro ridotto autorizzato per l’azienda o per
-
 il settore d’esercizio non decorre alcun termine quadro per la riscossione della prestazione, le ore in esubero effettuate dai singoli lavoratori nei sei mesi precedenti
 sono dedotte dalla loro perdita di lavoro.
 
@@ -2136,10 +2144,8 @@ Perdita di lavoro computabile per i lavoratori a domicilio
 (art. 32 cpv. 1 LADI)
 
 1 La perdita di lavoro dei lavoratori a domicilio non è computata all’atto del calcolo
-
 della perdita di lavoro dell’azienda.
 2 La perdita di lavoro di un lavoratore a domicilio è computata soltanto nella misura
-
 in cui il suo salario, per un periodo di conteggio, sia inferiore del 20 per cento o più
 al salario medio che detto lavoratore ha ottenuto innanzi il primo periodo di conteggio, ma al massimo durante gli ultimi dodici mesi.
 
@@ -2163,14 +2169,16 @@ Perdita di almeno il 10 per cento delle ore di lavoro
 tare dall’inizio del lavoro ridotto, se l’introduzione di quest’ultimo non coincide con
 l’inizio di un periodo di conteggio e se in quello precedente il lavoro non è stato
 ridotto.
+
 2 La perdita di almeno il 10 per cento è calcolata sulle ore normali di lavoro sino alla
 
 fine del lavoro ridotto, se il lavoro è ripreso a pieno tempo prima della fine di un
 periodo di conteggio e se in quello seguente il lavoro non è ridotto.
+
 3 I periodi di conteggio, nei quali il lavoro è stato ridotto solo parzialmente nel senso
+
 dei capoversi 1 e 2, sono computati integralmente per determinare la durata massima
 dell’indennità (art. 35 LADI).
-
 Art. 48b180
 
 Analisi aziendale
@@ -2179,6 +2187,7 @@ Analisi aziendale
 1 Se ha seri motivi di dubitare che la diminuzione del lavoro sia temporanea e per-
 
 metta di conservare i posti di lavoro in questione (art. 31 cpv. 1 lett. d LADI), il servizio cantonale può chiedere all’ufficio di compensazione di affidare l’analisi aziendale a un terzo.
+
 2 Esso ne informa il datore di lavoro e lo avverte che, se l’ufficio di compensazione
 
 accoglie tale domanda, la decisione relativa al preannuncio di lavoro ridotto sarà
@@ -2303,20 +2312,23 @@ Assicurazione contro la disoccupazione
 nali la mancanza di neve in una regione di sport invernali, se si manifesta in un
 periodo in cui è provato che l’azienda è rimasta aperta in tre degli ultimi cinque anni
 precedenti.
-3 L’attività dell’azienda è considerata notevolmente limitata se la cifra d’affari conseguita nel corrispondente periodo di conteggio non supera il 25 per cento della
+
+3 L’attività dell’azienda è considerata notevolmente limitata se la cifra d’affari con-
+
+seguita nel corrispondente periodo di conteggio non supera il 25 per cento della
 media delle cifre d’affari realizzate nel corso degli ultimi cinque anni durante il
 medesimo periodo.
-4 Per ogni periodo di conteggio viene dedotto dalla durata della perdita di lavoro
 
+4 Per ogni periodo di conteggio viene dedotto dalla durata della perdita di lavoro
 computabile un termine d’attesa di tre giorni interi di lavoro. Nelle aziende la cui
 attività è esclusivamente stagionale, il termine d’attesa è, per la prima perdita di
 lavoro della stagione, di due settimane.
 5 Sono considerati giorni d’attesa compiuti soltanto i giorni di lavoro persi durante i
+
 quali il lavoratore era vincolato da un rapporto di lavoro e per il quale ha ricevuto
 dal datore di lavoro un compenso almeno equivalente all’indennità per lavoro ridotto.
-6 Le disposizioni del presente articolo sono applicabili anche ai lavoratori il cui rap-
+6 Le disposizioni del presente articolo sono applicabili anche ai lavoratori il cui rapporto di lavoro è di durata determinata.
 
-porto di lavoro è di durata determinata.
 Art. 52
 
 Settore d’esercizio
@@ -2343,10 +2355,11 @@ Periodo di conteggio
 (art. 32 cpv. 5 LADI)
 
 1 È considerato periodo di conteggio un periodo di tempo di quattro settimane se i
+
 salari sono pagati ad intervalli di una, due o quattro settimane. In tutti gli altri casi, il
 periodo di conteggio è di un mese.
-2 Se un’azienda prevede diversi periodi di salario, all’indennità per lavoro ridotto è
 
+2 Se un’azienda prevede diversi periodi di salario, all’indennità per lavoro ridotto è
 applicabile il periodo di conteggio corrispondente a un mese o a quattro settimane.
 
 34
@@ -2432,7 +2445,6 @@ Perdita di lavoro massima
 (art. 35 cpv. 1bis LADI)
 
 1 Se, durante il termine quadro, la perdita di lavoro supera l’85 per cento dell’orario
-
 normale di lavoro dell’azienda per più di quattro periodi di conteggio consecutivi o
 singoli, il diritto all’indennità per lavoro ridotto è dato soltanto per i primi quattro
 periodi di conteggio.
@@ -2454,6 +2466,7 @@ Termine di annuncio
 
 di lavoro prova che il lavoro ridotto ha dovuto essere introdotto per circostanze
 improvvise ed imprevedibili.
+
 2 Il lavoro ridotto può essere annunciato immediatamente prima del suo inizio, se
 
 necessario per telefono, qualora in un’azienda le possibilità di lavoro dipendano
@@ -2463,6 +2476,7 @@ per iscritto.
 3 Lo stesso vale se il datore di lavoro non ha potuto dare l’annuncio nel termine pre-
 
 scritto.
+
 4 Se il datore di lavoro ha annunciato il lavoro ridotto tardivamente senza motivo
 
 scusabile, la perdita di lavoro è computabile soltanto a contare dal momento in cui
@@ -2472,7 +2486,9 @@ Art. 59
 Documenti da presentare
 (art. 36 cpv. 2 e 3 LADI)
 
-1 Con il preannuncio di lavoro ridotto, il datore di lavoro deve, in più delle indicazioni prescritte nell’articolo 36 capoverso 2 LADI, presentare:
+1 Con il preannuncio di lavoro ridotto, il datore di lavoro deve, in più delle indica-
+
+zioni prescritte nell’articolo 36 capoverso 2 LADI, presentare:
 
 186
 187
@@ -2526,7 +2542,6 @@ b.
 l’azienda non appartiene più al campo d’attività locale o materiale della cassa (art. 78 cpv. 2 LADI).
 
 3 Il datore di lavoro, se ha fatto valere indennità per intemperie nel corso dell’ultimo
-
 biennio, può far valere indennità per lavoro ridotto presso un’altra cassa soltanto se
 soddisfa una delle condizioni di cui al capoverso 2.
 4 La SECO può autorizzare un mutamento di cassa se il datore di lavoro prova che la
@@ -2587,7 +2602,6 @@ c.
 da 551 a 1000 franchi in caso di colpa grave.
 
 2 Il servizio cantonale consegna senza indugio un doppio della decisione al datore di
-
 lavoro, alla cassa e alla SECO.
 3 Il datore di lavoro, su mandato della cassa, compensa per quanto possibile le ridu-
 
@@ -2678,7 +2692,6 @@ in esubero s’intendono le ore pagate o non pagate che superano il tempo di lav
 convenuto contrattualmente. Il saldo di tempo sino a 20 ore risultante dall’orario di
 lavoro flessibile dell’azienda e le ore previste dalla stessa per compensare o recuperare ponti tra giorni festivi non sono considerati ore in esubero.
 3 Dal primo giorno del primo periodo di conteggio per cui è versata un’indennità per
-
 lavoro ridotto o per intemperie decorre un termine quadro di due anni per la riscossione della prestazione.
 
 191
@@ -2702,9 +2715,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 198
 
 Assicurazione contro la disoccupazione
 
-4 Se al momento in cui si verifica una perdita di lavoro computabile dovuta ad in-
-
-temperie per l’azienda o per il settore d’esercizio non decorre alcun termine quadro
+4 Se al momento in cui si verifica una perdita di lavoro computabile dovuta ad intemperie per l’azienda o per il settore d’esercizio non decorre alcun termine quadro
 per la riscossione della prestazione, le ore in esubero effettuate dai singoli lavoratori
 nei sei mesi precedenti sono dedotte dalla loro perdita di lavoro.
 5 Durante il termine quadro per la riscossione della prestazione, le ore in esubero
@@ -2726,6 +2737,7 @@ Periodo di attesa
 
 state percepite indennità per lavoro ridotto ai periodi di conteggio per cui sono state
 percepite indennità per intemperie.
+
 2 Per ogni periodo di conteggio per cui sono state percepite indennità per lavoro
 
 ridotto o indennità per intemperie, dalla perdita di lavoro computabile sono dedotti:
@@ -2743,8 +2755,10 @@ Periodo di conteggio
 (art. 43 cpv. 4 LADI)
 
 1 È considerato periodo di conteggio dell’indennità per intemperie un periodo di
+
 quattro settimane se i salari sono pagati ad intervalli di una, due o quattro settimane.
 In tutti gli altri casi, il periodo di conteggio è di un mese.
+
 2 Se un’azienda prevede diversi periodi di salario, all’indennità per intemperie è
 
 applicabile il periodo di conteggio corrispondente a un mese o a quattro settimane.
@@ -2760,6 +2774,7 @@ mese civile successivo.
 2 Se il datore di lavoro ha annunciato tardivamente, senza motivo scusabile, la per-
 
 dita di lavoro dovuta ad intemperie, l’inizio del diritto all’indennità subisce un differimento ari alla durata del ritardo.
+
 198
 199
 
@@ -2867,7 +2882,6 @@ datore di lavoro.
 2 L’importo dei contributi alla previdenza professionale obbligatoria risulta dal regolamento dell’istituto di previdenza; la cassa preleva soltanto i contributi corrispondenti al salario coordinato.
 3 La cassa deduce la quota del lavoratore dall’indennità per insolvenza.
 4 La SECO disciplina la procedura d’intesa con l’Ufficio federale delle assicurazioni
-
 sociali.
 5 L’articolo 35 capoverso 3 è applicabile per analogia alla verifica delle deduzioni.
 
@@ -2913,13 +2927,13 @@ Ordinanza sull’assicurazione contro la disoccupazione
 837.02
 
 2 Se necessario, la cassa fissa all’assicurato un congruo termine per completare i
-
 documenti e lo avverte riguardo alle conseguenze dell’omissione.
 3 Se il fallimento di un datore di lavoro ha ripercussioni per succursali o stabili
 
 organizzazioni situate in un altro Cantone, i loro lavoratori possono far valere il
 diritto attraverso la cassa pubblica di detto Cantone. Questa trasmette le domande e
 gli allegati alla cassa competente.
+
 4 Se il datore di lavoro non è oggetto di un’esecuzione forzata in Svizzera, è compe-
 
 tente la cassa pubblica del Cantone in cui si trova il precedente luogo di lavoro. Se
@@ -2949,6 +2963,7 @@ Crediti all’estero
 1 Se un credito deve essere fatto valere all’estero, la cassa sottopone il caso alla
 
 SECO con tutti gli atti.
+
 2 La SECO può autorizzare la cassa a rinunciare all’esercizio dei suoi diritti, se l’esi-
 
 gibilità del credito appare dubbia o se sono prevedibili complicazioni oppure spese
@@ -2990,6 +3005,7 @@ Controllo dell’efficacia delle misure
 1 Il servizio cantonale trasmette i dati necessari per il controllo dell’efficacia delle
 
 misure al sistema di informazione COLSTA.
+
 2 Le istituzioni e le persone che eseguono misure in materia di mercato del lavoro
 
 forniscono informazioni, partecipano alle misure di controllo e valutano i risultati
@@ -3046,6 +3062,7 @@ e l’organizzatore di provvedimenti inerenti al mercato del lavoro
 
 servizio cantonale competente e l’organizzatore del provvedimento definiscono e
 firmano una convenzione sulle prestazioni.
+
 2 La convenzione menziona le parti contraenti e disciplina in particolare il tipo e
 
 l’importo del sussidio, le basi legali, la durata e gli scopi del provvedimento, il mandato, i destinatari, gli obiettivi e gli indicatori, i diritti e i doveri delle parti, le modalità di disdetta o di modifica della convenzione nonché la procedura da seguire in
@@ -3056,12 +3073,12 @@ Competenza e procedura
 (art. 59c LADI)
 
 1 Fatti salvi gli articoli 90a e 95b–95d, chi partecipa a un provvedimento inerente al
+
 mercato del lavoro deve presentare al servizio cantonale competente la domanda di
 consenso al più tardi dieci giorni prima dell’inizio del provvedimento. Se il partecipante presenta la domanda dopo l’inizio del provvedimento, senza motivo scusabile,
 le prestazioni gli sono pagate soltanto a partire dalla data di presentazione della
 domanda.
 2 Il servizio cantonale riassume i provvedimenti inerenti al mercato del lavoro in un
-
 progetto quadro annuale. Previa consultazione della competente commissione tripartita, lo presenta all’ufficio di compensazione almeno otto settimane prima dell’inizio
 del nuovo anno.
 3 I responsabili dei provvedimenti collettivi inerenti al mercato del lavoro presentano
@@ -3131,7 +3148,9 @@ Paese. Eccezionalmente, l’assicurato riceve l’equivalente delle spese compro
 cagionate dall’utilizzazione di un mezzo di trasporto privato, se non è disponibile un
 mezzo di trasporto pubblico oppure se l’utilizzazione di questo non può essere
 ragionevolmente pretesa. Il servizio cantonale stabilisce il contributo spettante
-all’assicurato per le spese di vitto e alloggio nel luogo in cui si svolge il provve217
+all’assicurato per le spese di vitto e alloggio nel luogo in cui si svolge il provve-
+
+217
 218
 
 Abrogato dal n. I dell’O del 28 mag. 2003 (RU 2003 1848).
@@ -3259,10 +3278,9 @@ Art. 90
 Assegni per il periodo di introduzione
 (art. 65 e 66 LADI)227
 
-1 Un assicurato è considerato difficilmente collocabile se, tenuto conto della situa-
-
-zione del mercato del lavoro, ha difficoltà particolarmente gravi per trovarsi un
+1 Un assicurato è considerato difficilmente collocabile se, tenuto conto della situazione del mercato del lavoro, ha difficoltà particolarmente gravi per trovarsi un
 impiego poiché:
+
 a.
 
 è in età avanzata;
@@ -3294,11 +3312,14 @@ Ordinanza sull’assicurazione contro la disoccupazione
 837.02
 
 1bis Gli assegni per il periodo di introduzione possono essere versati per un periodo
+
 di dodici mesi al massimo se, in base alla situazione personale dell’assicurato, si
 deve dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in
 sei mesi.231
 2 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
+
 domanda di assegni per il periodo di introduzione.232
+
 3 Il servizio cantonale esamina presso il datore di lavoro se sono adempiuti i presup-
 
 posti della concessione dell’assegno per il periodo di introduzione. Può esigere che
@@ -3328,6 +3349,7 @@ forma prevista dal diritto cantonale applicabile in materia.236
 3 Il salario d’apprendista corrispondente è calcolato in base al salario dell’ultimo
 
 anno di tirocinio secondo l’uso locale nel ramo economico di cui si tratta.
+
 4 L’importo massimo conformemente all’articolo 66c capoverso 2 LADI ammonta a
 
 3500 franchi mensili. Le borse di studio assegnate sono computate nell’importo
@@ -3365,10 +3387,12 @@ Assicurazione contro la disoccupazione
 2 LADI. Con l’inizio della formazione, detto termine è prolungato fino alla conclusione della formazione per la quale è stato accordato l’assegno. Se la formazione è
 interrotta o conclusa, il termine quadro prolungato è soppresso alla fine del periodo
 di controllo seguente.237
+
 6 …238
 7 Le domande di assegni per la formazione devono essere presentate al servizio can-
 
 tonale otto settimane prima dell’inizio della misura.
+
 8 Il servizio cantonale comunica la sua decisione all’assicurato di regola quattro set-
 
 timane dopo la consegna della domanda.
@@ -3440,6 +3464,7 @@ Versamento delle prestazioni e anticipazioni
 (art. 19 LPGA, 59c cpv. 1 e 68 LADI)242
 
 1 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
+
 domanda di sussidio per le spese di pendolare o di sussidio per le spese di soggiornante settimanale.243
 2 L’assicurato deve indicare al servizio cantonale, con la domanda di un sussidio per
 
@@ -3512,9 +3537,11 @@ indicazioni concernenti il progetto schematico, segnatamente:
 2 Il servizio cantonale esamina le condizioni che danno diritto alle prestazioni e sot-
 
 topone la domanda ad un esame formale e materiale sommario.
+
 3 Esso decide in merito al versamento di indennità giornaliere entro quattro setti-
 
 mane dal ricevimento della domanda e ne stabilisce il numero.248
+
 4 Le indennità giornaliere sono versate solo una volta per termine quadro.249
 
 Art. 95c250
@@ -3564,12 +3591,13 @@ cooperativa regionale di fideiussione competente, per esame materiale.
 3 La cooperativa regionale di fideiussione competente decide entro quattro settimane
 
 dalla consegna della domanda e invia una copia della sua decisione al servizio cantonale.
+
 4 Concessa una fideiussione in virtù del decreto federale del 22 giugno 1949253
+
 inteso a promuovere le cooperative di fideiussione delle arti e mestieri, il fondo di
 compensazione prende ulteriormente a carico il 20 per cento dei rischi di perdita a
 beneficio della cooperativa regionale di fideiussione. Il servizio cantonale emana
 una decisione concernente l’importo garantito dal fondo di compensazione.
-
 Art. 95d254
 
 Domanda di presa a carico del rischio di perdita con indennità
@@ -3580,6 +3608,7 @@ giornaliere
 
 di disoccupazione controllata. Essa deve indicare il progetto schematico dell’attività
 lucrativa indipendente.
+
 2 Entro quattro settimane dalla consegna della domanda, il servizio cantonale esa-
 
 mina le condizioni che danno diritto alle prestazioni e sottopone la domanda ad un
@@ -3589,7 +3618,6 @@ regionale di fideiussione competente e invia alla stessa una copia della decisio
 corrispondente. Il servizio cantonale avverte l’assicurato che, sulla base del suo progetto schematico, deve realizzare un progetto elaborato che sarà sottoposto alla
 cooperativa regionale di fideiussione.
 3 L’assicurato deve sottoporre il progetto elaborato alla cooperativa regionale di
-
 fideiussione competente, per esame materiale, entro le prime 35 settimane di disoccupazione controllata.
 4 Il seguito della procedura è disciplinato dall’articolo 95c capoversi 3 e 4.
 
@@ -3635,6 +3663,7 @@ Attestazione dell’organizzatore e provvedimenti di occupazione258
 
 tardi il terzo giorno lavorativo del mese seguente, un’attestazione a destinazione
 della cassa di disoccupazione, che riporta il numero dei giorni durante i quali l’assicurato è stato effettivamente occupato nonché le eventuali assenze.260
+
 2 e 3 …261
 
 Art. 96a262
@@ -3715,18 +3744,19 @@ le spese necessarie per la progettazione, per il capitale investito e per i loca
 zione sono determinanti per l’applicazione rispettiva del capoverso 1 del presente
 articolo e dell’articolo 88 capoverso 1 ai fini del calcolo delle spese di esecuzione
 necessarie.
+
 3 L’organizzatore del provvedimento di occupazione presenta il conteggio all’ufficio
 
 di compensazione. Quest’ultimo può esigere un conteggio periodico.
-4 I responsabili del provvedimento di occupazione allestiscono un inventario delle
 
+4 I responsabili del provvedimento di occupazione allestiscono un inventario delle
 attrezzature e del materiale acquistato mediante i sussidi dell’assicurazione contro la
 disoccupazione. Tali acquisti possono essere alienati soltanto con il consenso
 dell’ufficio di compensazione. Sul relativo ricavo dev’essere rimborsata, al fondo di
 compensazione, una quota corrispondente al sussidio.
 5 L’assegnazione di sussidi per provvedimenti inerenti al mercato del lavoro può
-
 essere vincolata a oneri.
+
 Art. 97a264
 
 Partecipazione finanziaria del datore di lavoro ai periodi di pratica
@@ -3830,9 +3860,11 @@ Ordinanza sull’assicurazione contro la disoccupazione
 4 Le domande di sussidio devono di regola essere presentate all’ufficio di compen-
 
 sazione almeno tre mesi prima dell’inizio dell’esecuzione del programma.272
+
 5 Il beneficiario dei sussidi presenta un rapporto sui risultati della ricerca all’ufficio
 
 di compensazione, a destinazione della Commissione di sorveglianza.273
+
 Art. 101 a 102274
 Art. 102a a 102b275
 Art. 102c276
@@ -3843,6 +3875,7 @@ Rimborso di provvedimenti inerenti al mercato del lavoro
 1 L’ufficio di compensazione rimborsa le spese comprovate e necessarie sostenute
 
 nell’ambito di provvedimenti inerenti al mercato del lavoro.
+
 2 Il DFE disciplina le modalità di calcolo del rimborso e degli importi massimi.277
 
 Titolo 3: Organizzazione e finanziamento
@@ -3908,7 +3941,10 @@ Tenuta e chiusura dei conti
 1 Le casse tengono i loro libri contabili secondo le istruzioni dell’ufficio di compen-
 
 sazione.
-2 L’anno contabile corrisponde all’anno civile. Le casse presentano all’ufficio di compensazione il conto d’esercizio e il bilancio dell’anno contabile entro la fine di gennaio.283
+
+2 L’anno contabile corrisponde all’anno civile. Le casse presentano all’ufficio di com-
+
+pensazione il conto d’esercizio e il bilancio dell’anno contabile entro la fine di gennaio.283
 
 Capitolo 2: Altri organi esecutivi
 Sezione 1: Ufficio di compensazione dell’assicurazione-disoccupazione
@@ -4054,6 +4090,7 @@ un controllo ordinario del datore di lavoro.
 2 L’ufficio di compensazione fissa le spese computabili nella decisione di restitu-
 
 zione.
+
 Art. 111b298
 
 Sanzione inflitta al datore di lavoro che riscuote indebitamente
@@ -4098,6 +4135,7 @@ Obiezioni e completamento degli atti
 
 può sollevare obiezioni contro le contestazioni provvisorie e presentare o completare
 i documenti giustificativi mancanti o incompleti.
+
 2 L’ufficio di compensazione può prorogare questo termine se la cassa presenta per
 
 scritto, prima della scadenza, una domanda motivata.
@@ -4112,19 +4150,20 @@ Istruzioni e decisioni dell’ufficio di compensazione
 1 L’ufficio di compensazione, trascorso il termine di obiezione, dà alla cassa le istru-
 
 zioni necessarie.
+
 2 Designa i pagamenti contestati, di cui al beneficiario dev’essere chiesta la restitu-
 
 zione, e addebita simultaneamente alla cassa gli importi corrispondenti.
-3 Per i pagamenti contestati, di cui la restituzione non può essere chiesta, l’ufficio di
 
+3 Per i pagamenti contestati, di cui la restituzione non può essere chiesta, l’ufficio di
 compensazione fa valere verso il titolare le sue eventuali pretese di risarcimento.
+
 Art. 114299
 
 Obbligo di risarcimento dei danni da parte del titolare300
 (art. 82, 83 cpv. 1 lett. f e 85g LADI)301
 
 1 Se non è possibile ottenere il rimborso di un versamento indebito, il titolare deve
-
 risarcire i danni.
 2 L’ufficio di compensazione annulla la decisione quando, su ricorso del beneficiario
 
@@ -4138,8 +4177,8 @@ Indennità per rischio di responsabilità
 1 L’ufficio di compensazione accredita alle casse di disoccupazione e ai servizi com-
 
 petenti un’indennità per il rischio di responsabilità fissata individualmente.
-2 Il Consiglio federale delega al DFE la competenza di fissare i tassi dell’indennità
 
+2 Il Consiglio federale delega al DFE la competenza di fissare i tassi dell’indennità
 per il rischio di responsabilità versata ai titolari delle casse e ai Cantoni.
 
 299
@@ -4172,13 +4211,12 @@ dovuto soltanto a colpa lieve della cassa.
 2 Il titolare deve presentare la domanda di liberazione dall’obbligo di risarcimento
 
 entro 90 giorni dopo che la cassa ha avuto conoscenza dell’inesigibilità del rimborso.
-3 La liberazione dall’obbligo di risarcimento è esclusa se, contrariamente alle istru-
-
-zioni dell’ufficio di compensazione, la cassa non ha richiesto al destinatario il rimborso delle prestazioni indebite.
+3 La liberazione dall’obbligo di risarcimento è esclusa se, contrariamente alle istruzioni dell’ufficio di compensazione, la cassa non ha richiesto al destinatario il rimborso delle prestazioni indebite.
 4 L’articolo 114 nonché i capoversi 1 e 2 del presente articolo si applicano per ana-
 
 logia se la cassa reclama di moto proprio il rimborso di un versamento errato.
 Art. 115a305
+
 Gli articoli 109–115 si applicano per analogia anche ai Cantoni per quanto concerne
 i loro servizi competenti.
 Art. 116
@@ -4232,8 +4270,8 @@ Revisione
 1 Il controllo federale delle finanze è l’organo di controllo del fondo di compensa-
 
 zione.
-2 Esamina il conto annuale del fondo di compensazione e comunica i risultati al
 
+2 Esamina il conto annuale del fondo di compensazione e comunica i risultati al
 Consiglio federale. Non è autorizzato a verificare le decisioni della commissione di
 sorveglianza.
 
@@ -4290,6 +4328,7 @@ Assicurazione contro la disoccupazione
 
 Cantone in cui l’assicurato era domiciliato al momento in cui gli è stata notificata la
 decisione di restituzione.311
+
 4 Un servizio, se ha dubbi riguardo alla sua competenza, si accorda con il servizio
 
 che potrebbe essere parimenti competente. Se non giungono a un accordo, tali servizi si rivolgono all’ufficio di compensazione; questi designa il servizio competente.312
@@ -4303,7 +4342,10 @@ inerenti al mercato del lavoro (LPML)314
 1 L’ufficio di compensazione emana istruzioni concernenti l’istituzione e l’esercizio
 
 degli URC. Esso provvede al coordinamento sul piano nazionale nonché all’adempimento di altri compiti di importanza nazionale.
-2 La pianificazione, l’istituzione e il coordinamento degli URC competono al servizio cantonale. Lo stesso vigila sulla gestione degli URC.
+
+2 La pianificazione, l’istituzione e il coordinamento degli URC competono al servi-
+
+zio cantonale. Lo stesso vigila sulla gestione degli URC.
 3 Diversi Cantoni possono accordarsi per istituire e gestire congiuntamente URC e
 
 servizi LPML o stabilire il loro raggio d’attività oltre i confini cantonali. L’accordo
@@ -4373,15 +4415,16 @@ formazione ritenute equivalenti dall’Associazione degli uffici svizzeri del la
 
 camento possiedano le qualifiche richieste. Inoltre, provvedono affinché esse dispongano di una formazione iniziale specifica e di una formazione continua adeguata.
 3 L’ufficio di compensazione fornisce gli strumenti informatici atti a garantire la
+
 trasparenza della formazione. In casi particolari può dichiarare obbligatori i corsi o
 organizzarli di propria iniziativa.
-
 Art. 119c319
 
 Commissioni tripartite
 (art. 85d e 113 cpv. 2 lett. d LADI)
 
 1 Il Cantone elabora per le sue commissioni tripartite un regolamento concernente i
+
 compiti, le competenze e l’organizzazione delle stesse. Detto regolamento dev’essere trasmesso all’ufficio di compensazione per informazione.
 2 Le commissioni tripartite fanno annualmente rapporto sulla loro attività all’ufficio
 
@@ -4428,9 +4471,9 @@ COLSTA.
 compensazione per le prestazioni fornite. L’ufficio di compensazione determina le
 prestazioni che danno diritto a un’indennità e l’importo della stessa.
 4 I dati concernenti gli assicurati o gli impieghi liberi possono essere trasmessi agli
-
 uffici di collocamento privati o a terzi soltanto previo consenso degli assicurati e dei
 datori di lavoro interessati.
+
 Art. 119d321
 
 Collaborazione interistituzionale
@@ -4507,16 +4550,17 @@ Spese amministrative di casse di compensazione AVS
 1 Le spese di riscossione dei contributi sono rimborsate alle casse di compensazione
 
 AVS in forma di una indennità globale.
+
 2 L’indennità alla cassa di compensazione è calcolata secondo il numero dei datori di
 
 lavoro affiliati e l’importo medio dei contributi AVS/AI/IPG per datore di lavoro.
 L’Ufficio federale delle assicurazioni sociali stabilisce le aliquote di risarcimento
 d’intesa con la SECO.
+
 3 L’Ufficio federale delle assicurazioni sociali determina gli anni di riferimento per
 
 il calcolo, fornisce gli elementi di calcolo e stabilisce i singoli risarcimenti.
 4 Le casse di compensazione AVS, le quali provino che il risarcimento non copre
-
 manifestamente le loro spese di riscossione dei contributi, possono esigere dall’Ufficio federale delle assicurazioni sociali un’adeguata indennità complementare.
 L’Ufficio risolve d’intesa con la SECO.
 
@@ -4544,8 +4588,8 @@ LPML e del servizio cantonale
 
 di dubbio, l’ufficio di compensazione decide caso per caso circa la computabilità dei
 costi.
-3 Il DFE definisce la struttura minima necessaria per garantire la disponibilità a
 
+3 Il DFE definisce la struttura minima necessaria per garantire la disponibilità a
 intervenire degli URC, del servizio LPML e del servizio cantonale. Fissa i costi della
 disponibilità a intervenire, tenuto conto della necessità di preservare il livello di
 qualifica del personale e di garantire un ingrandimento rapido delle strutture nel caso
@@ -4559,6 +4603,7 @@ compensazione determina la data di presentazione e la forma del preventivo.
 5 Dopo l’esame del preventivo, l’ufficio di compensazione emana una decisione di
 
 principio (decisione di assegnazione).
+
 6 Gli anticipi non possono rappresentare più dell’80 per cento dei costi preventivati.
 
 Un primo acconto del 30 per cento al massimo è versato all’inizio dell’anno e gli
@@ -4566,9 +4611,11 @@ acconti seguenti sono versati a intervalli regolari.
 7 Alla fine di gennaio al più tardi, il Cantone presenta all’ufficio di compensazione
 
 un conteggio dettagliato dei costi effettivi dell’anno precedente.
+
 8 L’ufficio di compensazione esamina il conteggio conformemente all’ordinanza del
 
 29 giugno 2001326 sull’indennizzo delle spese d’esecuzione della LADI.327
+
 9 Il
 
 servizio cantonale tiene un inventario degli oggetti acquistati con i sussidi
@@ -4599,6 +4646,8 @@ dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
 Ordinanza sull’assicurazione contro la disoccupazione
 
+837.02
+
 a.
 
 l’attuazione degli obiettivi dell’esecuzione della legge;
@@ -4606,8 +4655,6 @@ l’attuazione degli obiettivi dell’esecuzione della legge;
 b.
 
 gli indicatori concernenti la valutazione degli effetti;
-
-837.02
 
 c.
 
@@ -4633,7 +4680,9 @@ la durata della convenzione e la denuncia.
 
 ottenuti a una commissione diretta dall’ufficio di compensazione, nella quale sono
 rappresentate le casse.
+
 3 Se un titolare non ha firmato la convenzione in un anno civile, i costi computabili
+
 sono rimborsati in base alla prestazione. La valutazione degli indicatori concernenti
 la prestazione è effettuata analogamente alla convenzione sulle prestazioni secondo
 l’articolo 92 capoverso 6 LADI, conclusa tra il DFE e gli altri titolari di casse. Se la
@@ -4641,11 +4690,11 @@ prestazione di una cassa si situa nella zona neutra o nella zona del bonus, i co
 computabili secondo l’ordinanza del 12 febbraio 1986329 concernente il rimborso
 delle spese amministrative delle casse di disoccupazione sono interamente rimborsati al titolare. Se la prestazione si trova nella zona del malus, è applicato il disciplinamento del malus della convenzione sulle prestazioni conclusa con gli altri titolari.
 4 Il DFE definisce la struttura minima necessaria per garantire la disponibilità a
-
 intervenire delle casse di disoccupazione. Stabilisce il costo di questa disponibilità a
 intervenire, tenuto conto della necessità di preservare il livello della qualifica del
 personale e di garantire un rapido ingrandimento delle strutture nel caso di un nuovo
 aumento del numero dei disoccupati.
+
 Art. 122c330
 
 Convenzione sulle prestazioni con gli URC, con il servizio LPML
@@ -4698,6 +4747,7 @@ la durata della convenzione e la denuncia.
 
 ottenuti a una commissione diretta dall’ufficio di compensazione, nella quale sono
 rappresentati i Cantoni.
+
 3 Per permettere di paragonare gli effetti ottenuti dai Cantoni, la convenzione può
 
 prevedere l’applicazione di un modello econometrico.
@@ -4726,9 +4776,11 @@ riscossione della prestazione.
 2 Gli atti su casi chiusi possono essere conservati sotto forma di registrazioni su sup-
 
 porti di immagini o di dati. Le registrazioni devono riprodurre fedelmente i documenti originali.
+
 3 Le casse e gli organismi incaricati della conservazione su supporti di immagini e di
 
 dati adottano i provvedimenti necessari per proteggere adeguatamente i dati personali dalla perdita, dal trattamento o dalla consultazione non autorizzati e dall’appropriazione indebita. Le registrazioni devono poter essere rese leggibili in ogni momento.
+
 331
 332
 333
@@ -4748,15 +4800,12 @@ Ordinanza sull’assicurazione contro la disoccupazione
 
 837.02
 
-4 In caso di scioglimento della cassa, il titolare è responsabile della debita conserva-
-
-zione degli atti. In difetto di titolare, la cassa designa, nella decisione di liquidazione, una persona o un ente responsabile della debita conservazione degli atti.
+4 In caso di scioglimento della cassa, il titolare è responsabile della debita conservazione degli atti. In difetto di titolare, la cassa designa, nella decisione di liquidazione, una persona o un ente responsabile della debita conservazione degli atti.
 5 Al più tardi dopo dieci anni, gli atti e le registrazioni su supporti di immagini e di
 
 dati contenenti indicazioni personali, devono essere distrutti. È fatto salvo l’obbligo
 di deposito dei documenti negli archivi pubblici.
 6 Le casse sono responsabili della registrazione degli atti da conservare su supporti
-
 di immagini e di dati. Se delegano tale compito a un servizio centrale, occorre designare una cassa che assuma l’intera responsabilità. Quest’ultima emana un regolamento per il trattamento, contenente le disposizioni prescritte dalla legislazione
 federale in materia di protezione dei dati.
 7 L’autorità di sorveglianza sorveglia l’esecuzione.
@@ -4824,14 +4873,17 @@ Spese di comunicazione e di pubblicazione dei dati
 (art. 97a cpv. 6 LADI)
 
 1 Nei casi di cui all’articolo 97a capoverso 4 LADI, è riscosso un emolumento se la
-
 comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
 14 e 16 dell’ordinanza del 10 settembre 1969341 sulle tasse e spese nella procedura
 amministrativa.
-2 Per le pubblicazioni di cui all’articolo 97a capoverso 3 LADI è riscosso un emolumento a copertura delle spese.
+2 Per le pubblicazioni di cui all’articolo 97a capoverso 3 LADI è riscosso un emo-
+
+lumento a copertura delle spese.
+
 3 L’emolumento può essere ridotto o condonato in caso di indigenza o per altri gravi
 
 motivi.
+
 Art. 127342
 
 Competenza in materia di opposizioni
@@ -4851,9 +4903,10 @@ Competenza del tribunale cantonale delle assicurazioni
 1 La competenza del tribunale cantonale delle assicurazioni per giudicare i ricorsi
 
 contro le decisioni delle casse è disciplinata in analogia con l’articolo 119.
-2 Il tribunale cantonale delle assicurazioni è competente per giudicare i ricorsi contro
 
+2 Il tribunale cantonale delle assicurazioni è competente per giudicare i ricorsi contro
 le decisioni di un servizio dello stesso Cantone.
+
 Art. 128a344
 
 Procedura
@@ -4976,8 +5029,8 @@ Disposizioni transitorie
 1 Il precedente diritto rimane applicabile ai fatti avvenuti prima dell’entrata in vigore
 
 della LADI.
-2 Le prestazioni che un assicurato ha ottenuto in virtù dell’ordinamento transitorio
 
+2 Le prestazioni che un assicurato ha ottenuto in virtù dell’ordinamento transitorio
 (DF dell’8 ott. 1976352 sull’istituzione dell’assicurazione obbligatoria contro la
 disoccupazione) non sono computate nelle pretese massime secondo il nuovo diritto.
 3 I giorni di sospensione (art. 30 LADI), disposti in virtù dell’ordinamento transito-
@@ -4999,6 +5052,7 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 1984, ad eccezione dell’articolo
 
 76 capoversi 1 lettera c e 2.
+
 2 L’articolo 76 capoversi 1 lettera c e 2 entra in vigore il 1° gennaio 1985.
 
 Disposizione finale della modifica del 25 aprile 1985355
@@ -5045,8 +5099,8 @@ Regione di Moutier
 
 120
 
-1° aprile 2010–
-30 settembre 2010
+1° ottobre 2010–
+31 dicembre 2010
 
 Cantone Ticino
 
@@ -5094,8 +5148,8 @@ Cantone Giura
 357
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Aggiornato dai n. I delle O
-del 5 mar. 2010 (RU 2010 1055), del 31 mar. 2010 (RU 2010 1509), del 12 mag. 2010
-(RU 2010 2081) e del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3563).
+del 31 mar. 2010 (RU 2010 1509), del 12 mag. 2010 (RU 2010 2081), del 18 ago. 2010
+(RU 2010 3563) e del 17 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4129).
 
 75
 
