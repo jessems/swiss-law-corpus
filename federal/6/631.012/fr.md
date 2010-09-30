@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100901-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er septembre 2010)
+du 4 avril 2007 (Etat le 1er octobre 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -110,6 +110,7 @@ emplois
 1 Une demande de réduction des taux des droits de douane pour certains emplois au
 
 sens de l’art. 14, al. 1, LD doit être présentée à la DGD.
+
 2 La demande doit comporter les documents et indications suivants:
 
 4
@@ -199,10 +200,10 @@ munir ses documents de vente et de livraison de la réserve d’emploi visée à
 l’art. 8.
 
 3 Lors de l’introduction de marchandises dans le territoire douanier, le bénéficiaire
+
 doit figurer dans la déclaration en douane en tant que destinataire, avec son numéro
 d’engagement, à l’adresse de l’entreposeur ou du transformateur, si des marchandises bénéficiant d’allégements douaniers sont d’abord amenées sur son ordre à un
 tiers pour entreposage ou transformation.
-
 Art. 7
 
 Preuve de l’emploi
@@ -210,6 +211,7 @@ Preuve de l’emploi
 1 Sur demande de l’administration des douanes, le bénéficiaire doit prouver qu’il a
 
 utilisé les marchandises conformément à l’engagement d’emploi.
+
 2 S’il utilise les marchandises dans sa propre entreprise, il doit tenir des contrôles de
 
 fabrication ou apporter la preuve d’une autre manière appropriée.
@@ -219,9 +221,9 @@ Remise en l’état de marchandises bénéficiant
 d’allégements douaniers
 
 1 Lors de toute remise en l’état de marchandises bénéficiant d’allégements douaniers
-
 sur le territoire douanier, les documents de vente et de livraison doivent être munis
 de la réserve d’emploi figurant dans l’annexe 2.
+
 3
 
 631.012
@@ -229,7 +231,6 @@ de la réserve d’emploi figurant dans l’annexe 2.
 Régime général
 
 2 Quiconque utilise des marchandises bénéficiant d’allégements douaniers qui lui ont
-
 été remises en l’état d’une façon qui n’est pas conforme à l’engagement d’emploi
 souscrit par le bénéficiaire ou à la réserve d’emploi doit présenter à la DGD une
 nouvelle déclaration en douane.
@@ -332,6 +333,7 @@ Demande de remboursement
 1 La demande de remboursement doit porter sur un mois civil ou un trimestre civil, à
 
 moins que la DGD n’ait autorisé une période de décompte différente.
+
 2 Elle doit être présentée à la DGD au cours du mois civil ou du trimestre civil
 
 suivant la période de décompte visée à l’al. 1, par écrit et accompagnée des documents suivants:
@@ -399,10 +401,10 @@ pour le calcul fondé sur la statistique des ventes: les quotes-parts de matièr
 premières utilisées selon la formule de fabrication (recette).
 
 4 Dans le calcul fondé sur le contrôle de fabrication, la DGD peut prendre en compte
-
 la perte de production dûment étayée; dans le calcul fondé sur la statistique des
 ventes, elle peut prendre en compte sans preuve particulière une perte de production
 de 4 % au maximum.
+
 Art. 17
 
 Preuve de l’emploi
@@ -488,7 +490,6 @@ droit au remboursement les marchandises bénéficiant d’allégements
 douaniers qui, après avoir été taxées en vue d’un emploi déterminé, ne peuvent plus
 être utilisées conformément à l’emploi déclaré pour des raisons de qualité et sans
 qu’il y ait faute de la personne habilitée à en disposer.
-
 2 Font exception les marchandises pour lesquelles une prestation d’assurance ou une
 
 indemnité de même valeur est fournie.
@@ -524,6 +525,7 @@ Assentiment préalable pour un autre emploi
 1 La marchandise ne peut être utilisée différemment ou remise en vue d’un autre
 
 emploi qu’avec l’assentiment de la DGD.
+
 2 Si une marchandise est utilisée différemment ou remise en vue d’un autre emploi
 
 sans l’assentiment de la DGD, le droit à un remboursement est périmé.
@@ -541,6 +543,7 @@ Comptabilité-matières
 1 Le bénéficiaire doit tenir des relevés concernant les stocks en entrepôt et la circula-
 
 tion des marchandises bénéficiant d’allégements douaniers.
+
 2 Les relevés doivent contenir les indications suivantes:
 
 a.
@@ -561,8 +564,8 @@ sortie des marchandises:
 6. date et numéros des ordres de fabrication, des bons de sortie, des documents de vente et de livraison et documents similaires.
 
 3 Les relevés doivent permettre de constater à tout moment le stock de marchandises
-
 bénéficiant d’allégements douaniers.
+
 Art. 24
 
 Changements de raison sociale
@@ -609,6 +612,7 @@ Paiement subséquent de la dette douanière
 
 de la différence entre le taux de droits de douane réduit et le taux de droits de douane
 normal.
+
 2 Dans des cas justifiés, la DGD renonce au paiement subséquent, notamment:
 
 a.
@@ -627,7 +631,6 @@ oléagineuses et les marchandises dont le traitement produit des déchets
 pour l’affouragement, ainsi que pour le blé dur
 Art. 27
 1 Les entreprises de transformation annoncent à la DGD les rendements obtenus
-
 pour les fourrages, les graines oléagineuses et les marchandises dont le traitement
 produit des déchets pour l’affouragement, ainsi que pour le blé dur, conformément
 aux dispositions figurant dans les actes législatifs autres que douaniers correspondants.
@@ -782,8 +785,8 @@ du 29 janv. 2010 (RO 2010 531), du 23 fév. 2010 (RO 2010 881), du 30 mars 2010,
 (RO 2010 1497), du 28 avril 2010 (RO 2010 2053), du 26 mai 2010 (RO 2010 2211), du
 DFF du 26 mai 2010 (RO 2010 2307), de la DGD du 29 juin 2010 (RO 2010 2961),
 du 29 juillet 2010 (RO 2010 3443), le ch. II de l'O du DFF du 4 août 2010
-(RO 2010 3503) et le ch. I de l'O de la DGD du 30 août 2010, en vigueur depuis le
-1er sept. 2010 (RO 2010 3979).
+(RO 2010 3503), le ch. I des O de la DGD du 30 août 2010 (RO 2010 3979) et du 28 sept.
+2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4479).
 RS 632.10 annexe
 
 11
@@ -1298,7 +1301,7 @@ exempt
 
 6.50
 
-5.—
+4.—
 
 20.—
 20.—
@@ -1388,39 +1391,39 @@ pour usages techniques
 
 10.—
 
+pour usages techniques
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+40.—
+40.—
+10.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+
+10.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
+
 40.—
 
 10.—
 4.50
 4.50
 10.—
-10.—
-
-pour usages techniques
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-
-40.—
-40.—
-10.—
-
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-
-10.—
-
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-
 10.—
 
 10.—
@@ -1490,7 +1493,7 @@ Fr. par 100 kg
 brut
 
 10.—
-10.20
+7.80
 
 —.60
 
@@ -1533,7 +1536,7 @@ humaine, mais pas pour
 dégraissage partiel
 
 10.—
-11.40
+9.—
 
 10.—
 10.—
@@ -1718,8 +1721,8 @@ et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
-Graines de tournesol
 pour l’extraction d’huile
+Graines de tournesol
 et la fabrication
 industrielle de produits
 du numéro du tarif
@@ -1727,8 +1730,8 @@ du numéro du tarif
 Pailles et balles de céréales, autres que pour la litière dans les
 pour usages techniques et autres que
 écuries ou pour la
-pailles non travaillées
 fabrication de litière
+pailles non travaillées
 Linters de coton, blanchis et dégraissés pour la filature ou la
 fabrication de papier,
 d’explosifs, de
@@ -2049,8 +2052,8 @@ base et substances. Une simple
 refonte dans des récipients plus petits
 ou dans des formes déterminées pour
 la vente au détail ne suffit pas.
-1509.
 Huile d’olive et ses fractions, même
+1509.
 10 91 raffinées, mais non chimiquement
 10 99 modifiées
 90 91
@@ -2256,8 +2259,6 @@ pour usages techniques
 1511.
 1511.
 
-1512.
-
 90 18
 90 18
 
@@ -2283,6 +2284,7 @@ Huiles de tournesol, de carthame ou de
 Huiles de tournesol, de carthame ou
 19 98 de
 29 91 coton et leurs fractions, même raffinées, mais non chimiquement modifiées
+1512.
 
 24
 
@@ -2740,8 +2742,8 @@ base et substances. Une simple refonte
 dans des récipients plus petits ou dans
 des formes déterminées pour la vente
 au détail ne suffit pas.
-1516.
-Graisses et huiles animales ou végéta10 99 les et leurs fractions, autres que les
+Graisses et huiles animales ou végéta1516.
+10 99 les et leurs fractions, autres que les
 20 98 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
 élaïdinisées, mais non autrement
@@ -2831,11 +2833,11 @@ pour le raffinage
 
 exempt
 
-exempt
-
 pour usages techniques
 
 ––.60
+
+exempt
 
 29
 
@@ -2932,8 +2934,8 @@ Légumes à cosse, écossés, précuits ou
 2005.
 Peperoncini (capsicum annuum L.),
 9911 en récipients de plus de 50 kg
-2008.
 Pulpes
+2008.
 19 10
 20 00
 30 10
@@ -3040,7 +3042,6 @@ Jus de raisin, non concentré, non
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance
 excédant 3 l
-
 2009.
 
 Jus de fruits tropicaux, non addition80 81 nés de sucre ou d’autres édulcorants
@@ -3051,7 +3052,6 @@ Jus autres que de fruits tropicaux,
 2102.
 Suspensions de levures «Metiozim»
 10 99
-
 2102.
 
 2103.
@@ -3330,18 +3330,6 @@ couches et similaires
 
 —.10
 
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
 —.30
 
 10 00
@@ -3386,6 +3374,18 @@ Papiers et cartons Kraft
 00 00
 
 —.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
 
 33
 
@@ -3575,6 +3575,14 @@ pour le guipage
 
 ––.50
 
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le retordage ou le
+tissage
+
+––.50
+
 11 00
 19 00
 11 00
@@ -3620,15 +3628,8 @@ broderie industrielle
 Cordura, fils texturés de polyamide,
 31 00 titrant de 180 à 370 dtex
 
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-pour le retordage ou le
-tissage
-
 10.—
 
-––.50
 55.—
 
 35
@@ -3649,8 +3650,6 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-40.—
-
 Cordura, fils texturés de polyamide,
 32 00 titrant de 560 dtex
 5402.
@@ -3668,7 +3667,7 @@ pour le retordage ou le
 tissage
 pour le guipage
 
-10.—
+40.—
 
 pour le guipage
 
@@ -3688,7 +3687,6 @@ broderie industrielle
 30.—
 
 5404.
-5407.
 
 Monofilaments synthétiques, d’une
 11 00/ longueur maximale de 1,5 m, même en
@@ -3733,7 +3731,11 @@ Tissus de fibres synthétiques
 91 00
 99 10
 
+5407.
+
 36
+
+10.—
 
 ––.50
 100.—
@@ -3771,7 +3773,6 @@ d’un poids par m2
 – n’excédant pas 170 g
 
 5514.
-5515.
 
 11 00/
 29 00
@@ -3830,6 +3831,7 @@ Masques d’hygiène ou masques
 (norme européenne EN14683)
 6309.
 Articles de friperie en matières texti00 00 les, portant des traces appréciables
+5515.
 
 Taux du droit
 Fr. par 100 kg
@@ -3914,33 +3916,33 @@ pour la fonte et la récupération des métaux
 précieux
 7108.
 Or, sous autres formes mi-ouvrées
-pour la fonte et la récupération des métaux
-13 00
+pour la fonte et la récu13 00
+pération des métaux
 précieux
 7110.
 Platine, sous formes brutes ou en
-pour la fonte et la récupération des métaux
-11 00 poudre
+pour la fonte et la récu11 00 poudre
+pération des métaux
 précieux
 7110.
 Palladium
-pour la fonte et la récupération des métaux
-21 00
-précieux
+pour la fonte et la récu21 00
+pération des métaux
 29 00
+précieux
 7113.
-Articles de bijouterie ou de joaillerie et pour la fonte et la récupération des métaux
-19 00 leurs parties, en autres métaux préprécieux
+Articles de bijouterie ou de joaillerie et pour la fonte et la récu19 00 leurs parties, en autres métaux prépération des métaux
 cieux
+précieux
 7114.
 Articles d’orfèvrerie et leurs parties,
-pour la fonte et la récupération des métaux
-19 90 en autres métaux précieux
+pour la fonte et la récu19 90 en autres métaux précieux
+pération des métaux
 précieux
 7115.
 Autres ouvrages en or ou en platine
-pour la fonte et la récupération des métaux
-90 20
+pour la fonte et la récu90 20
+pération des métaux
 précieux
 7204.
 Véhicules automobiles, usagés, en fer
@@ -3952,21 +3954,21 @@ Fils en fer ou en aciers non alliés
 pour la fabrication de
 10 10
 pointes en fil de fer
-construction de parties
 7225.
-Tôles magnétiques en acier au siliélectriques de machines
+Tôles magnétiques en acier au siliconstruction de parties
 11 11/ cium,
-et d’appareils
+électriques de machines
 19 90 en feuilles ou en bandes, sans égard à
+et d’appareils
 la largeur
 7226.
 11 11/
 19 90
+pour matriçage,
 7601.
 Aluminium sous forme brute
-pour matriçage,
-20 00
 laminage ou étirage
+20 00
 7605.
 Fils en aluminium
 pour l’étirage et pour
