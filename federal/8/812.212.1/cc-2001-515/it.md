@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20080101-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle autorizzazioni nel settore dei medicamenti
 812.212.1
 
 (Ordinanza sull’autorizzazione dei medicamenti, OAM)
-del 17 ottobre 2001 (Stato 1° gennaio 2008)
+del 17 ottobre 2001 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 2, 5 capoverso 2, 7 capoverso 2, 18 capoverso 3
@@ -57,6 +57,7 @@ nonché di ulteriori elementi essenziali della sicurezza della trasfusione nel
 trattamento del sangue e di emoderivati labili.
 
 2 Fatta eccezione per gli articoli 15, 16 e 35, la presente ordinanza si applica anche al
+
 trattamento di espianti standardizzati di cui all’articolo 3 lettera d della legge
 dell’8 ottobre 20044 sui trapianti.
 3 Gli articoli 17–26 non si applicano agli espianti standardizzati di cui all’articolo 3
@@ -71,7 +72,7 @@ RS 812.21
 RS 946.51
 3
 Nuovo testo giusta il n. 1 dell’all. 7 all’ O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 4
 RS 810.21
 
@@ -97,7 +98,7 @@ azienda: le singole parti o i gruppi di edifici o impianti, situati in una o pi�
 sedi, le attrezzature e altri mezzi, che sono coinvolti nella fabbricazione, nei
 test o nella mediazione di medicamenti;
 
-bbis.5sangue: sangue umano;
+bbis.5 sangue: sangue umano;
 c.
 
 partita: una quantità omogenea e definita di materia prima, di medicamenti
@@ -161,8 +162,9 @@ Art. 3
 
 Presupposti per il rilascio dell’autorizzazione
 
-1 Chi richiede un’autorizzazione di fabbricazione deve dimostrare che:
+1 Chi richiede un’autorizzazione di fabbricazione dell’Istituto svizzero per gli agenti
 
+terapeutici (Istituto) deve dimostrare che:7
 a.
 
 l’azienda dispone di un efficace sistema di garanzia della qualità chimicofarmaceutica e che la direzione e il personale dei singoli settori interessati vi
@@ -209,9 +211,10 @@ diligenza conformemente agli articoli 16–26.
 2 I compiti delle persone con funzione direttiva devono essere fissati in capitolati
 
 d’oneri e i loro rapporti gerarchici in organigrammi
-3 L’Istituto svizzero per gli agenti terapeutici (Istituto) può precisare requisiti e det-
+3
 
-tagli tecnici.
+L’Istituto può precisare requisiti e dettagli tecnici.8
+
 Art. 4
 
 Obblighi di diligenza
@@ -219,20 +222,30 @@ Obblighi di diligenza
 1 La persona che detiene un’autorizzazione secondo l’articolo 3 è responsabile dei
 
 processi di trasformazione e delle fasi di lavoro che attua.
+
 2 La fabbricazione di medicamenti deve avvenire secondo le norme della Buona
 
 prassi di fabbricazione (GMP) di cui all’allegato 1.
-3 Nella fabbricazione di medicamenti della medicina complementare devono essere
 
-seguite per analogia le norme della Buona prassi di fabbricazione (GMP) e rispettate
-le prescrizioni specifiche delle farmacopee riconosciute dall’Istituto nonché le particolarità dei rispettivi orientamenti terapeutici.
+7
+8
+
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4031).
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4031).
 
 3
 
 812.212.1
-Art. 5
 
 Sostanze terapeutiche
+
+3 Nella fabbricazione di medicamenti della medicina complementare devono essere
+
+seguite per analogia le norme della Buona prassi di fabbricazione (GMP) e rispettate
+le prescrizioni specifiche delle farmacopee riconosciute dall’Istituto nonché le particolarità dei rispettivi orientamenti terapeutici.
+Art. 5
 
 Responsabile tecnico
 
@@ -242,10 +255,13 @@ cura in particolare un trattamento appropriato dei medicamenti. Risponde della q
 valide e che siano fabbricati secondo le norme della Buona prassi di fabbricazione
 (GMP). È autorizzato a emanare istruzioni nel suo campo d’attività.
 2 Decide, autonomamente dalla direzione dell’azienda, in merito alla liberazione di
+
 una partita.
+
 3 Deve disporre delle necessarie conoscenze in materia ed essere affidabile. L’Isti-
 
 tuto può richiedere un estratto del casellario giudiziale.
+
 4 Egli deve in particolare adempiere i seguenti requisiti professionali:
 
 a.
@@ -264,7 +280,7 @@ per la fabbricazione di principi attivi farmaceutici o di mangimi medicati
 deve disporre di una formazione universitaria in scienze naturali e della
 necessaria esperienza;
 
-d.7 per la fabbricazione di medicinali radiofarmaceutici deve disporre di un certificato di radiofarmacia rilasciato dalla European Association of Nuclear
+d.9 per la fabbricazione di medicinali radiofarmaceutici deve disporre di un certificato di radiofarmacia rilasciato dalla European Association of Nuclear
 Medicine e della necessaria esperienza.
 5
 
@@ -276,30 +292,48 @@ riconoscere anche altre formazioni professionali.
 Sempreché l’estensione e la natura dell’azienda consentano l’esercizio di questa
 attività in un rapporto di lavoro a tempo parziale, le responsabilità sono disciplinate
 per scritto ed è stabilito il tempo di presenza minimo.;
+7 Deve essere assicurata la supplenza del responsabile tecnico con specialisti sufficientemente qualificati.
 
-7 Deve essere assicurata la supplenza del responsabile tecnico con specialisti suffi-
+Art. 610
 
-cientemente qualificati.
-Art. 68
+Autorizzazione di fabbricazione cantonale
 
-Autorizzazione cantonale
+1 Le farmacie ospedaliere e le persone in possesso di un’autorizzazione cantonale
 
-Le farmacie ospedaliere e le persone in possesso di un’autorizzazione cantonale per
-il commercio al dettaglio ai sensi dell’articolo 30 LATer che fabbricano medicamenti secondo la formula magistralis, la formula officinalis o una propria formula (art. 9
-cpv. 2 lett. a, b e c LATer) necessitano, in vece di un’autorizzazione dell’Istituto, di
-un’autorizzazione cantonale.
-
-7
-8
+per il commercio al dettaglio ai sensi dell’articolo 30 LATer che fabbricano medi9
+10
 
 4
 
-Introdotta dal n. II 2 dell'O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Introdotta dal n. II 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4031).
 
 Ordinanza sull’autorizzazione dei medicamenti
 
 812.212.1
+
+camenti ai sensi dell’articolo 9 capoversi 2 lettere a–cbis o 2bis LATer devono effettuare un’analisi dei rischi conformemente all’allegato 1b.
+2 Se dall’analisi dei rischi scaturisce un valore inferiore al valore limite stabilito
+
+nell’allegato 1b, invece dell’autorizzazione dell’Istituto è necessaria un’autorizzazione di fabbricazione cantonale.
+3 L’autorizzazione è rilasciata se è garantito il rispetto delle norme della Buona
+
+prassi di fabbricazione di medicamenti in piccole quantità conformemente all’allegato 1a.
+4 Lo svolgimento delle analisi dei rischi conformemente all’allegato 1b deve essere
+
+documentato. Tale documentazione deve essere presentata, su richiesta, all’autorità
+cantonale di vigilanza.
+5 I Cantoni disciplinano le altre condizioni per il rilascio dell’autorizzazione di cui al
+
+capoverso 2 ed effettuano controlli periodici nelle aziende.
+Art. 6a11
+
+Rilevazione dei medicamenti di cui all’articolo 9 capoverso 2
+lettere a–cbis LATer
+
+I Cantoni possono effettuare rilevazioni presso i fabbricanti in merito ai medicamenti fabbricati ai sensi dell’articolo 9 capoversi 2 lettere a–cbis e 2bis LATer. Su
+richiesta, i fabbricanti sono tenuti a comunicare ai Cantoni i dati necessari.
 
 Sezione 2: Autorizzazione di importazione, di commercio all’ingrosso
 e di esportazione
@@ -310,6 +344,9 @@ Presupposti per il rilascio dell’autorizzazione
 1 Chi richiede un’autorizzazione di importazione di medicamenti pronti per l’uso
 
 deve dimostrare che:
+
+11
+
 a.
 
 l’azienda dispone di un efficace sistema di garanzia della qualità chimicofarmaceutica e che la direzione e il personale dei singoli settori interessati vi
@@ -338,6 +375,14 @@ f.
 l’azienda è organizzata, concepita, rinnovata e mantenuta in modo che sia
 garantita la mediazione sicura di medicamenti;
 
+Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4031).
+
+5
+
+812.212.1
+
+Sostanze terapeutiche
+
 g.
 
 è disponibile un sistema di documentazione con istruzioni di lavoro, descrizioni dei procedimenti e verbali in merito alle operazioni rilevanti nel quadro
@@ -355,13 +400,13 @@ controllo della GMP è riconosciuto dalla Svizzera, oppure garantisce che il
 medicamento viene fabbricato secondo le norme della Buona prassi di fabbricazione (GMP) vigenti in Svizzera;
 
 2 Chi richiede un’autorizzazione di commercio all’ingrosso di medicamenti o di
-
 esportazione di medicamenti pronti per l’uso deve soddisfare i presupposti giusta il
 capoverso 1 lettere a–h.
-3 Chi richiede un’autorizzazione di commercio all’ingrosso di medicamenti o
+3 Chi
+
+richiede un’autorizzazione di commercio all’ingrosso di medicamenti o
 un’autorizzazione di importazione di medicamenti pronti per l’uso e vuole inoltre
 liberare sul mercato medicamenti pronti per l’uso deve inoltre assicurare che:
-
 a.
 
 ogni partita di un medicamento, quanto a composizione, a procedimento di
@@ -372,12 +417,6 @@ b.
 
 la persona che libera sul mercato il medicamento possegga le qualifiche ai
 sensi dell’articolo 10 capoverso 3 lettera a;
-
-5
-
-812.212.1
-
-Sostanze terapeutiche
 
 c.
 
@@ -398,9 +437,8 @@ f.
 
 per la farmacovigilanza sia disponibile una persona che abbia le relative
 conoscenze tecniche e si assuma l’impegno, conformemente agli articoli 35
-e 39 dell’ordinanza del 17 ottobre 20019 sui medicamenti, di notificare effetti indesiderati dei medicamenti. Questa persona non deve obbligatoriamente
-fare parte dell’impresa, ma le sue responsabilità devono in ogni caso essere
-disciplinate per scritto.
+e 39 dell’ordinanza del 17 ottobre 200112 sui medicamenti, di notificare effetti indesiderati dei medicamenti. Questa persona non deve obbligatoriamente fare parte dell’impresa, ma le sue responsabilità devono in ogni caso
+essere disciplinate per scritto.
 
 4 L’Istituto può precisare requisiti e dettagli tecnici.
 
@@ -411,6 +449,17 @@ Analisi successiva
 Se i medicamenti pronti per l’uso vengono fabbricati in uno Stato con il quale la
 Svizzera non ha concluso alcuna convenzione sul reciproco riconoscimento dei
 sistemi di controllo GMP e se sussistono fondati dubbi riguardo alla sicurezza o alla
+
+12
+
+6
+
+RS 812.212.21
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+
 qualità delle partite da importare, l’Istituto può ordinare che ogni partita sia sottoposta in Svizzera a un’analisi successiva.
 Art. 9
 
@@ -419,6 +468,7 @@ Obblighi di diligenza
 1 La persona che detiene un’autorizzazione secondo l’articolo 7 è responsabile delle
 
 procedure di mediazione che svolge.
+
 2 I medicamenti devono essere mediati in conformità con le norme della Buona
 
 prassi di distribuzione (GDP) di cui all’allegato 2. Esse si applicano per analogia
@@ -437,18 +487,7 @@ medicamenti siano mediati secondo le norme della Buona prassi di distribuzione
 
 sarie ed essere affidabile. L’Istituto può richiedere un estratto del casellario giudiziale.
 3 Per il rilascio di un’autorizzazione secondo l’articolo 7 capoverso 3, il responsabile
-
 tecnico deve inoltre adempiere i seguenti requisiti e compiti:
-
-9
-
-6
-
-RS 812.212.21
-
-Ordinanza sull’autorizzazione dei medicamenti
-
-812.212.1
 
 a.
 
@@ -468,9 +507,9 @@ decidere, autonomamente dalla direzione dell’azienda, in merito alla liberazio
 
 attività in un rapporto di lavoro a tempo parziale, le responsabilità sono disciplinate
 per scritto ed è stabilito il tempo di presenza minimo.
-5 Deve essere assicurata la supplenza del responsabile tecnico con specialisti suffi-
 
-cientemente qualificati.
+5 Deve essere assicurata la supplenza del responsabile tecnico con specialisti sufficientemente qualificati.
+
 Art. 11
 
 Eccezioni all’obbligo di autorizzazione
@@ -478,6 +517,12 @@ Eccezioni all’obbligo di autorizzazione
 I medici e i veterinari con esercizio transfrontaliero della professione nel quadro
 degli accordi internazionali vigenti possono importare o esportare senza autorizzazione medicamenti pronti per l’uso in piccole quantità, sempreché sia indispensabile
 per l’esercizio della loro professione.
+
+7
+
+812.212.1
+
+Sostanze terapeutiche
 
 Sezione 3: Autorizzazione di commercio all’estero
 Art. 12
@@ -517,22 +562,17 @@ Obblighi di diligenza
 
 dello svolgimento sicuro del commercio di medicamenti e della tracciabilità degli
 acquisti e delle vendite di medicamenti.
-7
-
-812.212.1
-
-Sostanze terapeutiche
-
 2 Deve in particolare possedere una documentazione che renda conto almeno della
 
 data, della quantità, del numero di partita e della denominazione esatta del medicamento e contenga il nome e l’indirizzo del fornitore e del destinatario.
+
 3
 
 Essa deve inoltrare al destinatario o al fornitore tutte le informazioni rilevanti per
 la qualità e per le autorità, che le sono state comunicate da un fornitore o da un
 destinatario.
-4 Deve in ogni caso comunicare al destinatario il produttore originale e il numero di
 
+4 Deve in ogni caso comunicare al destinatario il produttore originale e il numero di
 partita originale della merce fornita.
 5 Deve tenere pronta una procedura efficace per eventuali ritiri di medicamenti dal
 
@@ -547,13 +587,19 @@ tisce in particolare lo svolgimento sicuro del commercio di medicamenti. È auto
 2 Deve disporre della formazione, delle conoscenze tecniche e dell’esperienza neces-
 
 sarie ed essere affidabile. L’Istituto può richiedere un estratto del casellario giudiziale.
+
 3 Sempreché l’estensione e la natura dell’azienda consentano l’esercizio dell’attività
 
 in un rapporto di lavoro a tempo parziale, le responsabilità sono disciplinate per
 scritto ed è stabilito il tempo di presenza minimo.
-4 Deve essere assicurata la supplenza del responsabile tecnico con specialisti suffi-
 
-cientemente qualificati.
+8
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+
+4 Deve essere assicurata la supplenza del responsabile tecnico con specialisti sufficientemente qualificati.
 
 Sezione 4: Disposizioni particolari per il sangue e gli emoderivati
 Art. 15
@@ -583,13 +629,7 @@ gli obblighi di diligenza qui di seguito sono rispettati.
 
 2 L’Istituto può precisare requisiti e dettagli tecnici.
 
-8
-
-Ordinanza sull’autorizzazione dei medicamenti
-
 Art. 16
-
-812.212.1
 
 Emovigilanza
 
@@ -600,15 +640,14 @@ designare una persona responsabile dell’emovigilanza.
 
 persona responsabile deve essere un medico, avere le relative conoscenze
 tecniche e assumersi l’obbligo, conformemente agli articoli 35 e 39 dell’ordinanza
-del 17 ottobre 200110 sui medicamenti, di notificare effetti indesiderati dei medicamenti.11
-
+del 17 ottobre 200113 sui medicamenti, di notificare effetti indesiderati dei medicamenti.14
 3 L’Istituto può riconoscere quale persona responsabile anche persone con un’altra
 
 formazione professionale, sempre che possano dimostrare di possedere sufficienti
-conoscenze ed esperienze.12
+conoscenze ed esperienze.15
 4 La persona responsabile non deve obbligatoriamente fare parte dell’impresa, ma le
 
-sue responsabilità devono in ogni caso essere disciplinate per scritto.13
+sue responsabilità devono in ogni caso essere disciplinate per scritto.16
 Art. 17
 
 Idoneità a donare il sangue
@@ -618,8 +657,23 @@ Idoneità a donare il sangue
 esperienza nelle trasfusioni di sangue o da una persona formata per tale attività e
 subordinata alla vigilanza di un medico diplomato.
 2 Prima del prelievo i donatori devono essere informati esaurientemente in merito
-
 alla donazione di sangue e al rischio di un’infezione causata da importanti agenti
+13
+14
+15
+16
+
+RS 812.212.21
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Introdotto dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+9
+
+812.212.1
+
+Sostanze terapeutiche
+
 patogeni, in modo tale che rinuncino a donare il sangue qualora non possa essere
 escluso ogni rischio d’infezione.
 3 Devono essere esclusi come donatori in particolare:
@@ -647,31 +701,13 @@ le persone che presentano un rischio specifico d’infezione ai prioni;
 f.
 
 le persone alle quali sono stati trapiantati espianti animali e le loro persone
-di contatto giusta l’articolo 28e dell’ordinanza del 26 giugno 199614 sugli
+di contatto giusta l’articolo 28e dell’ordinanza del 26 giugno 199617 sugli
 espianti.
 
 4 La valutazione dell’idoneità a donare il sangue si basa per il rimanente sull’al-
 
 legato 3.
-
-10
-11
-12
-13
-14
-
-RS 812.212.21
-Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-Introdotto dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-RS 818.111.3
-
-9
-
-812.212.1
 Art. 18
-
-Sostanze terapeutiche
 
 Obbligo di test
 
@@ -679,12 +715,14 @@ Obbligo di test
 
 rivelare la presenza dei virus HIV 1 e 2, del virus dell’epatite B (HBV), del virus
 dell’epatite C (HCV) e del treponema pallidum.
+
 2 Di ogni prelievo di sangue omologo utilizzato per trasfusioni o per la fabbricazione
 
 di emoderivati labili devono essere inoltre esaminati un campione miscelato e uno
 non miscelato per rivelare la presenza del virus HI (HIV-1) e del virus dell’epatite C
 (HCV). Il test avviene mediante un tecnica appropriata di amplificazione degli acidi
-nucleici convalidata conformemente allo stato della scienza e della tecnica.15
+nucleici convalidata conformemente allo stato della scienza e della tecnica.18
+
 3 In occasione dei test deve essere determinato quanto segue:
 
 a.
@@ -705,19 +743,33 @@ anticorpi contro il treponema pallidum;
 
 e.
 
-alanina-amminotransferasi (ALAT).
+...19
 
 4 Di ogni prelievo di sangue devono essere determinati il gruppo sanguigno A, B, 0 e
-
 il fattore Rhesus D.
 5 In caso di plasma destinato al frazionamento, bisogna sottoporre un campione non
 
 miscelato di ogni prelievo a un test per HIV 1 e 2, HBV e HCV. Si devono effettuare
 i test conformemente al capoverso 3 lettere a–c. Il capoverso 4 non vale per il plasma che deve essere destinato al frazionamento.
+
+17
+18
+19
+
+10
+
+RS 818.111.3
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Abrogata dal n. I dell’O dell’8 set. 2010, con effetto dal 1° ott. 2010 (RU 2010 4031).
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+
 6 Prima di procedere a trasfusioni di sangue o di preparati di eritrociti, occorre veri-
 
 ficarne la compatibilità con il ricevente mediante metodi adeguati.
-7 ...16
+7 ...20
 
 Art. 19
 
@@ -726,33 +778,21 @@ Test idonei e relativo procedimento
 1 Si possono utilizzare soltanto test definiti idonei dall’Istituto per l’esame del san-
 
 gue dei donatori e del plasma.
+
 2 Se i test vengono effettuati all’estero, bisogna fornire la prova che corrispondono
 
 allo stato della scienza e della tecnica.
+
 3 L’Istituto può precisare requisiti e dettagli tecnici riguardo all’esecuzione dei test e
 
 dei procedimenti relativi ai test.
+
 4 Nell’effettuare test sul sangue o sui suoi derivati labili per trasfusioni o per la fab-
 
 bricazione di medicamenti devono essere rispettate le norme della Buona prassi di
-cui all’allegato 1 dell’ordinanza del 26 giugno 199617 concernente i laboratori di
+cui all’allegato 1 dell’ordinanza del 26 giugno 199621 concernente i laboratori di
 microbiologia e sierologia.
-
-15
-16
-17
-
-10
-
-Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-Abrogato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-RS 818.123.1
-
-Ordinanza sull’autorizzazione dei medicamenti
-
 Art. 20
-
-812.212.1
 
 Procedura in caso di esito positivo del test
 
@@ -769,9 +809,11 @@ Comunicazione al donatore
 1 L’esito positivo del test può essere comunicato al donatore solamente se è stato
 
 confermato mediante metodi adeguati.
+
 2 La comunicazione dell’esito positivo del test al donatore deve essere accompa-
 
 gnata da un’offerta di consulenza e assistenza.
+
 3 Il donatore può chiedere che l’esito positivo del test non gli sia comunicato.
 
 Art. 22
@@ -781,13 +823,24 @@ Caratterizzazione
 1 Il sangue, i suoi derivati labili e i relativi campioni devono essere caratterizzati
 
 conformemente alle regole della Buona prassi di fabbricazione (GMP) e della Buona
-Prassi di cui all’allegato 1 dell’ordinanza del 26 giugno 199618 concernente i laboratori di microbiologia e sierologia.
-2 In caso di trasfusione autologa l’etichetta deve inoltre indicare il nome del dona-
 
-tore ed essere firmata da quest’ultimo immediatamente prima del prelievo.
+20
+21
+
+Abrogato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+RS 818.123.1
+
+11
+
+812.212.1
+
+Sostanze terapeutiche
+
+Prassi di cui all’allegato 1 dell’ordinanza del 26 giugno 199622 concernente i laboratori di microbiologia e sierologia.
+2 In caso di trasfusione autologa l’etichetta deve inoltre indicare il nome del donatore ed essere firmata da quest’ultimo immediatamente prima del prelievo.
 3 Gli emoderivati destinati a trasfusione autologa devono essere separati dai prodotti
-
 per trasfusione omologa.
+
 Art. 23
 
 Registrazione e tracciabilità
@@ -803,20 +856,10 @@ emoderivati labili fino ai dati della persona che ha donato il sangue. A tal fin
 ogni prelievo di sangue è attribuito un numero che consente in ogni momento di
 assegnare inequivocabilmente il prelievo al donatore, alla sua anamnesi, a tutti i
 derivati fabbricati con tale prelievo e a tutti i documenti concernenti tali derivati.
+
 3 A ogni prelievo di sangue devono essere messi a verbale integralmente i dati
 
 seguenti:
-18
-
-[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82. RU 2007 1961 art. 54].
-Vedi ora l’O del 16 mar. 2007 sui trapianti (RS 810.211).
-
-11
-
-812.212.1
-
-Sostanze terapeutiche
-
 a.
 
 data e identificazione del prelievo e del donatore;
@@ -852,6 +895,17 @@ Provvedimenti cautelari
 
 labili deve prendere immediatamente i provvedimenti cautelari necessari se constata
 che:
+22
+
+12
+
+[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82. RU 2007 1961 art. 54].
+Vedi ora l’O del 16 mar. 2007 sui trapianti (RS 810.211).
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+
 a.
 
 al momento del prelievo il donatore non soddisfaceva i criteri di idoneità;
@@ -875,7 +929,9 @@ si sono manifestati gravi vizi riguardo alla Buona prassi di fabbricazione
 (GMP).
 
 2 Le misure prese a seguito di accertamenti secondo il capoverso 1 lettere b-e vanno
+
 notificate all’Istituto.
+
 3 Le misure prese a seguito di accertamenti secondo il capoverso 1 lettere c e d pos-
 
 sono contenere chiarimenti riguardanti prelievi precedenti o altri donatori.
@@ -889,12 +945,6 @@ solamente se i leucociti sono stati rimossi con un procedimento convalidato conf
 2 Il plasma può essere utilizzato per trasfusioni omologhe solo se, oltre alla deple-
 
 zione dei leucociti e ai test secondo l’articolo 18:
-12
-
-Ordinanza sull’autorizzazione dei medicamenti
-
-812.212.1
-
 a.
 
 è stato immagazzinato per quattro mesi e se, scaduto il termine, un nuovo
@@ -932,13 +982,19 @@ il richiedente soddisfa tutti i presupposti rilevanti per le attività richieste
 2 Al richiedente è rilasciata un’unica autorizzazione che comprende tutte le attività
 
 richieste in conformità con la LATer e con la presente ordinanza.
+13
+
+812.212.1
 Art. 28
+
+Sostanze terapeutiche
 
 Contenuto e periodo di validità di un’autorizzazione
 
 1 L’autorizzazione menziona in particolare il responsabile tecnico, le attività auto-
 
 rizzate e i siti aziendali. Non è trasferibile né ad altre persone né ad altri siti aziendali.
+
 2 Essa è limitata a un massimo di 5 anni e può essere prolungata su richiesta.
 
 Art. 29
@@ -952,6 +1008,7 @@ documentazione.
 2 L’autorizzazione è rinnovata se continuano a essere soddisfatti i presupposti per il
 
 rilascio dell’autorizzazione richiesta.
+
 3 Per il rinnovo dell’autorizzazione può essere effettuata un’ispezione.
 
 Art. 30
@@ -963,20 +1020,15 @@ Modifiche
 rente al contenuto della stessa, una richiesta all’Istituto, corredata della necessaria
 documentazione.
 
-13
-
-812.212.1
-
-Sostanze terapeutiche
-
 2 Essa deve notificare le modifiche sostanziali apportate a impianti, equipaggia-
 
 mento o procedimenti che sono utilizzati per la fabbricazione, l’esame o per la
 mediazione di medicamenti e che potrebbero influenzare la qualità, corredandole
 con le indicazioni necessarie a tale scopo.
-3 L’Istituto si pronuncia in merito alla richieste di cui il capoverso 1 e fa valere entro
-30 giorni eventuali obiezioni riguardo a modifiche secondo il capoverso 2.
 
+3 L’Istituto si pronuncia in merito alla richieste di cui il capoverso 1 e fa valere entro
+
+30 giorni eventuali obiezioni riguardo a modifiche secondo il capoverso 2.
 Art. 31
 
 Disciplinamento di dettagli
@@ -991,28 +1043,34 @@ Autorizzazione per l’importazione singola
 1 Chi importa in Svizzera medicamenti immunologici o sangue e suoi derivati neces-
 
 sita per ogni singola spedizione di un’autorizzazione per l’importazione singola.
-2 Non è necessaria alcuna autorizzazione per l’importazione singola se si importano
 
+2 Non è necessaria alcuna autorizzazione per l’importazione singola se si importano
 sangue o suoi derivati:
+
+23
+
+14
+
 a.
 
 in situazioni di urgenza medica o per trasfusione autologa; oppure
 
 b.
 
-non destinati a essere impiegati sull’uomo.19
+non destinati a essere impiegati sull’uomo.23
+
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+Ordinanza sull’autorizzazione dei medicamenti
 
 Art. 33
+
+812.212.1
 
 Presupposti per il rilascio dell’autorizzazione
 
 La persona che richiede un’autorizzazione secondo l’articolo 32 capoverso 1 deve
 dimostrare che:
-
-19
-
-14
-
 a.
 
 dispone di un’autorizzazione per l’importazione di medicamenti pronti per
@@ -1039,23 +1097,14 @@ in caso di sangue e suoi derivati per uso umano:
 1. non è stata constatata la presenza di agenti patogeni né di loro indicatori;
 2. gli esami sono effettuati su ogni singolo prelievo di sangue e mediante
 test che corrispondono allo stato della scienza e della tecnica;
-
-Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-
-Ordinanza sull’autorizzazione dei medicamenti
-
-3.
-4.
+3. sangue e plasma sono importati soltanto non miscelati, a meno che
+l’Istituto non abbia eccezionalmente acconsentito a un’importazione
+miscelata;
+4. sono rispettati i requisiti dell’articolo 15 capoverso 1 lettera c e degli
+articoli 22, 23 e 25;
 
 Art. 34
 
-812.212.1
-
-sangue e plasma sono importati soltanto non miscelati, a meno che
-l’Istituto non abbia eccezionalmente acconsentito a un’importazione
-miscelata;
-sono rispettati i requisiti dell’articolo 15 capoverso 1 lettera c e degli
-articoli 22, 23 e 25;
 Procedura
 
 1 La richiesta di rilascio dell’autorizzazione per l’importazione singola va indirizzata
@@ -1065,13 +1114,24 @@ all’Istituto, corredata della necessaria documentazione.
 3 Il richiedente deve aver cura che detta autorizzazione sia presentata all’ufficio
 
 doganale al momento dell’importazione.
-4 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
 
-e la spedisce all’Istituto.20
+4 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
+e la spedisce all’Istituto.24
 5 Le spedizioni di medicamenti senza l’autorizzazione per l’importazione singola di
 
 cui all’articolo 32 capoverso 1 sono respinte alla frontiera, con notifica all’Istituto.
+
+24
+
+Nuovo testo giusta il n. 40 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+15
+
+812.212.1
 Art. 35
+
+Sostanze terapeutiche
 
 Importazione singola di medicamenti immunologici per uso
 veterinario
@@ -1080,26 +1140,21 @@ veterinario
 
 nario va indirizzata all’Ufficio federale di veterinaria conformemente all’articolo 34
 capoverso 1.
-2 Il richiedente deve fare in modo che l’autorizzazione sia presentata all’ufficio
-doganale al momento dell’importazione.21
-3 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
 
+2 Il richiedente deve fare in modo che l’autorizzazione sia presentata all’ufficio
+
+doganale al momento dell’importazione.25
+3 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
 e la spedisce all’Istituto di virologia e immunoprofilassi dell’Ufficio federale di
-veterinaria.22
-Art. 3623
+veterinaria.26
+
+Art. 3627
 
 Importazione di medicamenti pronti per l’uso non omologati
 
 1 Una singola persona può importare medicamenti pronti per l’uso non omologati in
 
 Svizzera in piccole quantità necessarie per l’uso proprio. Fanno eccezione:
-
-20
-21
-
-22
-23
-
 a.
 
 i medicamenti che contengono organismi geneticamente modificati;
@@ -1111,56 +1166,73 @@ i medicamenti destinati a essere utilizzati su animali da reddito; e
 c.
 
 i medicamenti immunologici per uso veterinario.
-Nuovo testo giusta il n. 40 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta giusta il n. 2 dell’all. 3 all’O del 18 apr. 2007 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali, in vigore dal 1°
-lug. 2007 (RS 916.443.10).
-Introdotto dal n. 2 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
-e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RS 916.443.10).
-Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
-
-15
-
-812.212.1
-
-Sostanze terapeutiche
 
 2 Per importare un medicamento pronto per l’uso per uso umano non omologato in
+
 Svizzera, un operatore sanitario necessita di un’autorizzazione dell’Istituto nel
 singolo caso. L’autorizzazione è rilasciata per il trattamento di un determinato
 paziente.
+
 3 Un operatore sanitario che dispone di un’autorizzazione per il commercio al detta-
 
-glio rilasciata dal Cantone competente, può importare senza autorizzazione piccole
-quantità di tali medicamenti per uso umano, sempre che:
+glio rilasciata dal Cantone competente può importare senza autorizzazione piccole
+quantità di tali medicamenti per uso umano, sempre che:28
 a.
 
 il medicamento sia destinato a un determinato paziente o a casi urgenti;
 
-b.
-
-il medicamento sia autorizzato da uno Stato con un sistema d’autorizzazione
-riconosciuto equivalente dall’Istituto o un turista necessiti di un medicamento autorizzato nel proprio Paese di domicilio;
-
+b.29 il medicamento in questione sia omologato da un Paese con un sistema di
+omologazione riconosciuto equivalente dall’Istituto o un turista necessiti di
+un medicamento omologato nel proprio Paese di domicilio; e
 c.
 
-l’autorizzazione si riferisca all’indicazione corrispondente; e
+25
 
-d.
+26
+27
+28
+29
+30
 
-in Svizzera non sia autorizzato alcun medicamento utilizzabile in alternativa
-oppure non sia opportuno cambiare la medicazione.
+16
 
+...30
+
+Nuovo testo giusta giusta il n. 2 dell’all. 3 all’O del 18 apr. 2007 concernente
+l’importazione, il transito e l’esportazione di animali e prodotti animali, in vigore dal 1°
+lug. 2007 (RU 2007 1847).
+Introdotto dal n. 2 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
+e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RU 2007 1847).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4031).
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4031).
+Abrogata dal n. I dell’O dell’8 set. 2010, con effetto dal 1° ott. 2010 (RU 2010 4031).
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+
+d.31 in relazione al medicamento in questione:
+1. in Svizzera non sia omologato alcun medicamento utilizzabile in alternativa,
+2. in Svizzera sia omologato ma non disponibile in commercio un medicamento utilizzabile in alternativa, oppure
+3. non sia opportuno cambiare la medicazione.
+3bis Nelle farmacie ospedaliere, l’operatore sanitario che detiene la responsabilità
+
+farmaceutica può importare senza autorizzazione piccole quantità di tali medicamenti per uso umano per l’approvvigionamento della propria clientela se sono soddisfatte le condizioni di cui al capoverso 3 lettere b–d.32
 4 L’operatore sanitario che importa il medicamento verifica le condizioni menziona-
 
 te e le iscrive in un registro.
+
 5 L’importazione di medicamenti secondo l’articolo 32 capoverso 1, di medicamenti
 
 che contengono organismi geneticamente modificati e di medicinali radiofarmaceutici necessita sempre di un’autorizzazione.
-6 L’importazione di medicamenti per animali da parte di operatori sanitari è disciplinata dall’articolo 7 dell’ordinanza del 18 agosto 200424 sui medicamenti per uso
-veterinario.
 
+6 L’importazione di medicamenti per animali da parte di operatori sanitari è discipli-
+
+nata dall’articolo 7 dell’ordinanza del 18 agosto 200433 sui medicamenti per uso
+veterinario.
 Art. 37
 
 Transito
@@ -1182,26 +1254,31 @@ Requisiti degli ispettori
 
 zione universitaria completa o una qualifica equivalente nonché esperienza pratica e
 seguire corsi di formazione continua.
-24
+2 Devono essere indipendenti dalle imprese che ispezionano. Se tale non è il caso,
+l’ispettore deve ricusarsi.
 
-16
+31
+32
+33
 
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4031).
+Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4031).
 RS 812.212.27
 
-Ordinanza sull’autorizzazione dei medicamenti
+17
 
 812.212.1
-
-2 Devono essere indipendenti dalle imprese che ispezionano. Se tale non è il caso,
-
-l’ispettore deve ricusarsi.
 Art. 40
+
+Sostanze terapeutiche
 
 Delega di ispezioni
 
 1 L’Istituto controlla e verifica se i servizi cantonali, ai quali sono delegate ispezioni,
 
 soddisfano i requisiti menzionati negli articoli 38 e 39.
+
 2 Riconosce gli ispettorati che rispondono a questi requisiti.
 
 Art. 41
@@ -1247,7 +1324,7 @@ d.
 
 prelevare campioni di medicamenti, materie prime, prodotti intermedi, materiali di imballaggio o utilizzati nella produzione;
 
-e.25 adottare le misure immediate necessarie.
+e.34 adottare le misure immediate necessarie.
 Art. 44
 
 Direttive relative al sistema d’ispezione svizzero
@@ -1255,15 +1332,15 @@ Direttive relative al sistema d’ispezione svizzero
 L’Istituto, previa consultazione dei Cantoni, emana direttive intese a garantire una
 prassi unitaria nel sistema d’ispezione svizzero.
 
-25
+34
+
+18
 
 Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
-17
+Ordinanza sull’autorizzazione dei medicamenti
 
 812.212.1
-
-Sostanze terapeutiche
 
 Sezione 2: Collaborazione fra l’Istituto e altre autorità
 Art. 45
@@ -1291,6 +1368,7 @@ alle ispezioni.
 3 Le autorità cantonali trasmettono all’Istituto le informazioni di cui sono a cono-
 
 scenza e che indicano la presenza di vizi di qualità o di sicurezza.
+
 4 L’Istituto può sostenere gli ispettorati dei Cantoni nel perfezionamento e nella
 
 formazione continua dei loro ispettori.
@@ -1300,15 +1378,17 @@ Collaborazione con le autorità doganali
 
 1 L’imposizione doganale all’atto dell’importazione, dell’esportazione e del transito
 
-è retta dalle disposizioni della legislazione doganale.26
+è retta dalle disposizioni della legislazione doganale.35
+
 2 Le autorità doganali possono fornire all’Istituto informazioni sull’importazione,
 
 sull’esportazione e sul transito di medicamenti.
+
 3 L’Istituto può incaricare le autorità doganali di fermare medicamenti per ulteriori
 
 chiarimenti e di raccogliere campioni.
 
-Sezione 3:27 Protezione dei dati e informazione del pubblico
+Sezione 3:36 Protezione dei dati e informazione del pubblico
 Art. 46a
 
 Trattamento di dati personali
@@ -1318,10 +1398,8 @@ Trattamento di dati personali
 cui necessitano per adempiere tutti i compiti loro attribuiti dalla presente ordinanza,
 ivi compresi. Possono trattare anche:
 
-26
-27
-
-18
+35
+36
 
 a.
 
@@ -1335,14 +1413,16 @@ i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 esaminare domande di autorizzazione, segnatamente quando si tratta di valutare se un responsabile tecnico è adatto a questo compito specifico.
 
 Nuovo testo giusta il n. 40 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
-Ordinanza sull’autorizzazione dei medicamenti
+19
 
 812.212.1
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199228 sulla protezione dei dati.
+Sostanze terapeutiche
+
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199237 sulla protezione dei dati.
 
 Art. 46b
 
@@ -1373,6 +1453,7 @@ Modifica degli allegati
 1 Il Dipartimento federale dell’interno può adeguare gli allegati della presente ordi-
 
 nanza ai più recenti sviluppi a livello internazionale o nel campo della tecnica.
+
 2 Esso procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio,
 
 d’intesa con il Dipartimento federale dell’economia.
@@ -1384,6 +1465,7 @@ Disposizioni transitorie
 
 fiche di autorizzazioni della Confederazione o di un Cantone che rimangono valide
 in base all’articolo 95 capoverso 5 LATer.
+
 2 L’Istituto e le autorità cantonali disciplinano la consegna reciproca di documenta-
 
 zione risultante da cambiamenti delle attuali competenze.
@@ -1396,38 +1478,54 @@ pria attività finché l’Istituto non li riconosce formalmente.
 5 L’Istituto può concedere ai servizi di ispezione un termine massimo di cinque anni
 
 per soddisfare i requisiti previsti dagli articoli 38 e 39.
-Art. 48a29
+Art. 48a38
 
 Disposizione transitoria concernente gli espianti standardizzati
 
 Chi ha già iniziato un’attività con espianti standardizzati soggetta all’obbligo d’autorizzazione, deve presentare all’Istituto la domanda per il rilascio dell’autorizzazione
 entro il 31 dicembre 2007. Può proseguire l’esercizio della sua attività fino alla
 decisione dell’Istituto.
-28
-29
+37
+38
+
+20
 
 RS 235.1
 Introdotto dal n. 1 dell’all. 7 all’ O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 
-19
+Ordinanza sull’autorizzazione dei medicamenti
+
+Art. 48b39
 
 812.212.1
-Art. 49
 
-Sostanze terapeutiche
+Disposizione transitoria della modifica dell’8 settembre 2010
+
+1 La documentazione dell’analisi dei rischi ai sensi dell’articolo 6 capoverso 4 deve
+
+avvenire al più tardi a partire dal 1° gennaio 2011.
+
+2 Le autorizzazioni di fabbricazione cantonali secondo il diritto anteriore restano
+
+valide fino alla loro scadenza, ma al più tardi fino al 1° ottobre 2015.
+Art. 49
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002
 
-20
+39
+
+Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4031).
+
+21
 
 812.212.1
 
-Ordinanza sull’autorizzazione dei medicamenti
+Sostanze terapeutiche
 
-Allegato 130
+Allegato 140
 (art. 4 cpv. 2, 15 cpv. 1 lett. c)
 
 Norme internazionali della Buona prassi di fabbricazione
@@ -1437,11 +1535,11 @@ a.
 
 Direttiva 2003/94/CE della Commissione, dell’8 ottobre 2003, che stabilisce
 i principi e le linee direttrici delle buone prassi di fabbricazione relative ai
-medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione31;
+medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione41;
 
 b.
 
-Direttiva 91/412/CEE della Commissione del 23 luglio 199132 che stabilisce
+Direttiva 91/412/CEE della Commissione del 23 luglio 199142 che stabilisce
 i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali
 veterinari;
 
@@ -1449,107 +1547,286 @@ c.
 
 Guida per la buona prassi di fabbricazione, medicinali per uso umano e
 medicamenti per uso veterinario della Commissione Europea (EudraLex,
-volume 4)33;
+volume 4)43;
 
 d.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197034 per il riconoscimento reciproco delle ispezioni
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197044 per il riconoscimento reciproco delle ispezioni
 concernenti la fabbricazione di prodotti farmaceutici.
 
 2. ...
-3. Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del Consiglio del 26 marzo 199035 che stabilisce le condizioni di preparazione, di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
+3. Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del Consiglio del 26 marzo 199045 che stabilisce le condizioni di preparazione, di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
 
-30
-31
-32
-33
+40
+41
+42
+43
 
-34
+44
 
-35
+45
+
+22
 
 Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell’O del DFI
 del 7 lug. 2006 (RU 2006 2945).
-GU n. L 262 del 14.10.2003, pag. 22. Il testo di questa direttiva può essere consultato
+GU L 262 del 14.10.2003, pag. 22. Il testo di questa direttiva può essere consultato
 all’indirizzo Internet http://europa.eu.int/eur-lex/it/index.html.
 GU L 228 del 17.8.1991, pag. 70.
-Il testo di questa guida può essere ottenuto presso il Centro svizzero d’informazione sulle
-regole tecniche, Bürglistr. 29, 8400 Winterthur o consultato all’indirizzo internet
-http://ec.europa.eu/enterprise/pharmaceuticals/eudralex/index.htm.
+Il testo di questa guida può essere ottenuto presso il presso il Centro svizzero
+d’informazione sulle regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur o consultato all’indirizzo Internet:
+http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
 RS 0.812.101. Il testo di questi principi e di queste direttrici può essere richiesto al
 Segretariato PIC/S, casella postale 5695, CH-1211 Ginevra 11 o consultato all’indirizzo
-internet www.picscheme.org.
+Internet: www.picscheme.org
 GU L 092 del 7.4.1990, pag. 42.
 
-21
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+Allegato 1a46
+(art. 6 cpv. 3)
+
+Norme della Buona prassi di fabbricazione di medicamenti
+in piccole quantità
+Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice,
+GMP) di medicamenti in piccole quantità sono applicabili le disposizioni dei capitoli
+20.1. e 20.2. della Pharmacopoea Helvetica (Ph. Helv.).
+
+46
+
+Introdotto dal n. II dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4031).
+
+23
 
 812.212.1
 
 Sostanze terapeutiche
 
-Allegato 236
+Allegato 1b47
+(art. 6 cpv. 1)
+
+Analisi dei rischi per la fabbricazione di medicamenti di cui
+all’articolo 9 capoverso 2 lettere a–cbis LATer
+1
+
+Calcolo del rischio
+
+L’analisi dei rischi va effettuata per i singoli medicamenti. Se dalla moltiplicazione
+dei fattori di cui al numero 2 scaturisce un valore inferiore a 100, invece di
+un’autorizzazione dell’Istituto è necessaria un’autorizzazione di fabbricazione
+cantonale.
+
+2
+
+Criteri
+Fattore
+
+1. Genere di applicazione
+a. Applicazione parenterale
+b. Applicazione oftalmica in chirurgia o in caso di lesioni traumatiche
+c. Applicazione inalativa
+d. Applicazione enterale o topica con esigenze di sterilità
+e. Applicazione enterale
+f. Applicazione oftalmica sull’occhio non leso
+g. Applicazione topica
+2. Quantità prodotta annualmente
+a. Medicamenti liquidi in unità d’imballaggio o di applicazione
+correnti, in litri
+1. Più di 2000
+2. 1000–2000
+3. 500–999
+4. 100–499
+5. Meno di 100
+b. Medicamenti solidi, numero di pezzi
+1. Più di 120 000
+2. 60 000–120 000
+3. 30 000–59 999
+4. 6000–29 999
+5. Meno di 6000
+
+47
+
+24
+
+5
+4
+4
+4
+3
+1
+1
+
+5
+4
+3
+2
+1
+5
+4
+3
+2
+1
+
+Introdotto dal n. II dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4031).
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+
+Fattore
+
+c.
+
+d.
+
+e.
+
+Medicamenti semisolidi (supposte), numero di pezzi
+1. Più di 40 000
+2. 20 000–40 000
+3. 10 000–19 999
+4. 2000–9999
+5. Meno di 2000
+Medicamenti semisolidi (unguenti, creme ecc.), in grammi
+1. Più di 200 000
+2. 100 000–200 000
+3. 50 000–99 999
+4. 10 000–49 999
+5. Meno di 10 000
+Gocce per gli occhi, in litri
+1. Più di 200
+2. 100–200
+3. 50–99
+4. 10–49
+5. Meno di 10
+
+3. Rischio intrinseco del principio attivo
+a. Rischio elevato
+b. Rischio medio
+c. Rischio basso
+
+5
+4
+3
+2
+1
+5
+4
+3
+2
+1
+5
+4
+3
+2
+1
+
+5
+3
+1
+
+Per classificare il rischio di un principio attivo sono valutati almeno i seguenti criteri: cancerogenicità, mutagenicità, tossicità ambientale, rischio di allergie, margine
+terapeutico, unità di dosaggio, stabilità (luce, ossigeno, temperatura, variazione
+del ph), qualità farmaceutica (conformità alla farmacopea).
+4. Processo di fabbricazione
+a. Fabbricazione asettica
+b. Fabbricazione asettica con sterilizzazione finale
+c. Soluzione e miscelazione
+d. Diluizione
+e. Travaso di medicamenti non sterili
+
+5
+4
+3
+2
+1
+
+25
+
+812.212.1
+
+Sostanze terapeutiche
+
+Fattore
+
+5. Rapporto quantitativo: medicamenti fabbricati per conto terzi –
+medicamenti fabbricati per la dispensazione alla propria clientela
+a. Esclusivamente per conto terzi
+b. Prevalentemente per conto terzi (rapporto: circa 2:1)
+c. Equilibrato (rapporto: circa 1:1)
+d. Prevalentemente per la propria clientela (rapporto: circa 1:2)
+e. Esclusivamente per la propria clientela
+
+26
+
+5
+4
+3
+2
+0,2
+
+Ordinanza sull’autorizzazione dei medicamenti
+
+812.212.1
+Allegato 248
 (art. 9 cpv. 2)
 
 Norme internazionali della Buona prassi di distribuzione
 Quali principi della Buona prassi di distribuzione (Good Distribution Practice; GDP)
 sono applicabili le seguenti disposizioni:
 
-36
-37
-38
-39
-40
-
-22
+48
+49
+50
+51
+52
 
 a.
 
 gli articoli 76–84 della direttiva 2001/83/CE del Parlamento europeo e del
-Consiglio del 6 novembre 200137 recante un codice comunitario relativo ai
+Consiglio del 6 novembre 200149 recante un codice comunitario relativo ai
 medicinali per uso umano;
 
 b.
 
 Direttrice 94/C 63/03 per la Buona prassi di distribuzione dei medicinali per
-uso umano38.
+uso umano50.
 
 c.
 
-Disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, Part II39;
+Disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, Part II51;
 
 d.
 
 Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del
-Consiglio del 26 marzo 199040 che stabilisce le condizioni di preparazione,
+Consiglio del 26 marzo 199052 che stabilisce le condizioni di preparazione,
 di immissione sul mercato e di utilizzazione di mangimi medicati nella
 Comunità.
 
 Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell’O del DFI
 del 7 lug. 2006 (RU 2006 2945).
-GU n. L 311 del 28.11.2001, pag. 90.
+GU L 311 del 28.11.2001, pag. 90.
 GU L C 63 dell’1.3.1994, pag. 4.
 http://ec.europa.eu/enterprise/pharmaceuticals/eudralex/homev4.htm
 GU L 092 del 7.4.1990, pag. 42.
 
-Ordinanza sull’autorizzazione dei medicamenti
+27
 
 812.212.1
+
+Sostanze terapeutiche
+
 Allegato 3
 (art. 17 cpv. 4)
 
 Raccomandazioni per la valutazione dell’idoneità a donare
 il sangue
-Raccomandazione del Consiglio d’Europa del 12 ottobre 199541 (inclusi allegati) per
+Raccomandazione del Consiglio d’Europa del 12 ottobre 199553 (inclusi allegati) per
 la fabbricazione, l’impiego e la garanzia della qualità di componenti del sangue.
 
-41
+53
+
+28
 
 Questa raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo.
-
-23
-
-812.212.1
-
-24
-
-Sostanze terapeutiche
