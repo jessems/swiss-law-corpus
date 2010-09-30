@@ -5,182 +5,115 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057"
 title: "Ordonnance du 25 octobre 1995 sur l'organisation de l'Institut Fédéral de la Propriété Intellectuelle (OIPI)"
 short: "OIPI"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5057_5057_5057-20041001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057/20101001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-5057_5057_5057-20101001-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’organisation de l’Institut fédéral
-de la Propriété intellectuelle
-
 172.010.311
+
+Ordonnance<br>sur l’organisation de l’Institut Fédéral de la Propriété Intellectuelle
 
 (OIPI)
-du 25 octobre 1995 (Etat le 21 septembre 2004)
+
+du 25 octobre 1995 (État le 1<sup>er</sup> octobre 2010)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 24 mars 19951 sur le statut et les tâches de l’Institut fédéral
-de la Propriété intellectuelle (LIPI),
+
+vu la loi fédérale du 24 mars 1995[^1] sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle (LIPI),
+
 arrête:
-Art. 1
 
-Nomination des organes
-(art. 3 LIPI)
+###### Art. 1 Nomination des organes (art. 3 LIPI)
 
-1 L’ordonnance du 3 juin 1996 sur les commissions extra-parlementaires, les organes
+<sup>1</sup> Le Conseil fédéral nomme les membres du Conseil de l’Institut Fédéral de la Propriété Intellectuelle (Institut) et en désigne le président en vertu de l’art. 8*j*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^2]. Le mandat est de quatre ans; il est renouvelable deux fois au plus. Le Conseil fédéral peut révoquer les membres du Conseil de l’Institut pour de justes motifs.[^3]
 
-de direction et les représentants de la Confédération2 s’applique à la nomination des
-membres du Conseil de l’Institut fédéral de la Propriété intellectuelle (Institut).3
-2 L’organe de révision est nommé pour une période indéterminée. Il peut être révo-
+<sup>2</sup> L’organe de révision est nommé pour une période indéterminée. Il peut être révoqué en tout temps.
 
-qué en tout temps.
-3 Le directeur est nommé pour une période indéterminée. Il peut être révoqué en tout
+<sup>3</sup> Le directeur est nommé pour une période indéterminée. Il peut être révoqué en tout temps; les conventions relatives à son engagement passées avec l’Institut Fédéral de la Propriété Intellectuelle (IPI)[^4] sont réservées.
 
-temps; les conventions relatives à son engagement passées avec l’Institut sont réservées.
-Art. 2
+###### Art. 2 Indemnités versées aux organes
 
-Indemnités versées aux organes
+<sup>1</sup> Le Conseil de l’Institut fixe le montant des indemnités versées à ses membres dans les limites du montant global fixé par le Conseil fédéral.[^5]
 
-1 Le Conseil de l’Institut fixe le montant des indemnités versées à ses membres dans
+<sup>2</sup> L’organe de révision est indemnisé en fonction du travail fourni.
 
-les limites du montant global fixé par le Conseil fédéral.4
-2 L’organe de révision est indemnisé en fonction du travail fourni.
-3 Les frais sont à la charge de l’Institut.
+<sup>3</sup> Les frais sont à la charge de l’IPI.
 
-Art. 3
+###### Art. 3 Conseil de l’Institut (art. 4 LIPI)
 
-Conseil de l’Institut
-(art. 4 LIPI)
+<sup>1</sup> Le quorum est atteint lorsqu’au moins cinq membres du Conseil de l’Institut sont présents. Les décisions se prennent à la majorité simple; en cas d’égalité des voix, le président les départage.
 
-1 Le quorum est atteint lorsqu’au moins cinq membres du Conseil de l’Institut sont
-présents. Les décisions se prennent à la majorité simple; en cas d’égalité des voix, le
-président les départage.
+<sup>1bis</sup> Les membres du Conseil de l’Institut défendent les intérêts de l’IPI. Lorsqu’un conflit d’intérêts surgit, le Conseil de l’Institut adopte les mesures qui s’imposent afin de défendre les intérêts de ce dernier. La personne concernée doit se récuser lors de la décision relative à ces mesures.[^6]
 
-RO 1995 5057
-1
-RS 172.010.31
-2
-RS 172.31
-3
-Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4159).
-4
-Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4159).
+<sup>2</sup>
 
-1
+Le Conseil de l’Institut se réunit au moins deux fois par an pour approuver le rapport de gestion et les comptes annuels ainsi que pour approuver le budget. En outre, des réunions peuvent être convoquées:
 
-172.010.311
+- a. par le président;
+- b. par trois membres du Conseil de l’Institut;
+- c. par la direction de l’IPI.
 
-Organisation de l’administration fédérale
+<sup>3</sup> La direction participe aux réunions du Conseil de l’Institut avec voix consultative; dans les affaires qui concernent sa propre composition (art. 4, al. 4, LIPI), elle a un droit de proposition. Le Conseil de l’Institut peut décider de se réunir sans les membres de la direction.
 
-2 Le Conseil de l’Institut se réunit au moins deux fois par an pour approuver le rap-
+###### Art. 3a[^7] Organe de révision (art. 6 LIPI)
 
-port de gestion et les comptes annuels ainsi que pour approuver le budget. En outre,
-des réunions peuvent être convoquées:
-a.
+Les dispositions du droit de la société anonyme relatives au contrôle ordinaire sont applicables par analogie à l’indépendance et aux attributions de l’organe de révision.
 
-par le président;
+###### Art. 4 Gestion (art. 7 LIPI)
 
-b.
+<sup>1</sup> Les réunions de la direction sont convoquées par le directeur; chaque membre de la direction peut demander la convocation de réunions supplémentaires.
 
-par trois membres du Conseil de l’Institut;
+<sup>2</sup> Dans les cas prévus à l’art. 5, al. 1, LIPI, le directeur décide seul; les autres membres de la direction ont voix consultative.
 
-c.
+<sup>3</sup> Dans les autres cas, les décisions de la direction se prennent à la majorité simple; le quorum est atteint lorsque plus de la moitié des membres sont présents. En cas d’égalité des voix, le directeur les départage.
 
-par la direction de l’Institut.
+<sup>4</sup> Le rapport de gestion expose la marche des affaires ainsi que la situation économique et financière de l’IPI. Les comptes annuels se composent du compte de résultats, du bilan et de l’annexe. [^8]
 
-3 La direction participe aux réunions du Conseil de l’Institut avec voix consultative;
+###### Art. 4a[^9] Surveillance (art. 9 LIPI)
 
-dans les affaires qui concernent sa propre composition (art. 4, al. 4, LIPI), elle a un
-droit de proposition. Le Conseil de l’Institut peut décider de se réunir sans les membres de la direction.
-Art. 4
+<sup>1</sup> Le rapport annuel prescrit à l’art. 5, al. 2, LIPI contient notamment un compte rendu sur l’atteinte des objectifs de la législature et des objectifs annuels du Conseil fédéral dans le domaine de compétence de l’IPI ainsi que sur le personnel de l’IPI.
 
-Gestion
-(art. 7 LIPI)
+<sup>2</sup> Il contient en outre un chapitre spécial consacré aux résultats de la vérification des comptes effectuée par l’organe de révision et à l’approbation du rapport de gestion et des comptes annuels par le Conseil de l’Institut.
 
-1 Les réunions de la direction sont convoquées par le directeur; chaque membre de la
+<sup>3</sup> Il est soumis au Conseil fédéral pour approbation avec la proposition de donner décharge au Conseil de l’Institut.
 
-direction peut demander la convocation de réunions supplémentaires.
-2 Dans les cas prévus à l’art. 5, al. 1, LIPI, le directeur décide seul; les autres mem-
+###### Art. 5 Trésorerie (art. 11 LIPI)
 
-bres de la direction ont voix consultative.
-3 Dans les autres cas, les décisions de la direction se prennent à la majorité simple; le
-quorum est atteint lorsque plus de la moitié des membres sont présents. En cas
-d’égalité des voix, le directeur les départage.
+<sup>1</sup> Le trafic des paiements entre l’IPI et la Confédération ainsi que les placements auprès de la Confédération et les prêts octroyés par la Confédération sont effectués au moyen d’un compte courant auprès de l’Administration fédérale des finances.
 
-Art. 5
+<sup>2</sup> Les conditions sont fixées d’un commun accord entre l’Administration fédérale des finances et l’IPI.
 
-Trésorerie
-(art. 11 LIPI)
+###### Art. 5a[^10] Rémunérations des prestations de service (art. 14 LIPI)
 
-1 Le trafic des paiements entre l’Institut et la Confédération ainsi que les placements
+<sup>1</sup> Les rémunérations des prestations de service fournies sur la base du droit privé (art. 2, al. 1, let. g, LIPI) doivent couvrir au minimum tous les coûts occasionnés par ces dernières.
 
-auprès de la Confédération et les prêts octroyés par la Confédération sont effectués
-au moyen d’un compte courant auprès de l’Administration fédérale des finances.
-2 Les conditions sont fixées d’un commun accord entre l’Administration fédérale des
+<sup>2</sup> Les charges et les produits liés aux différentes prestations de service doivent ressortir de la comptabilité de l’IPI.
 
-finances et l’Institut.
-Art. 6
+###### Art. 6 Pouvoir de signer
 
-Pouvoir de signer
+<sup>1</sup> Le directeur désigne les personnes qui ont le pouvoir de signer dans le domaine relevant de la souveraineté de l’Etat; il en informe le département compétent.
 
-1 Le directeur désigne les personnes qui ont le pouvoir de signer dans le domaine
+<sup>2</sup> La direction désigne les personnes qui ont le pouvoir de signer dans le domaine relevant du droit privé. Leur nom est inscrit au registre du commerce et publié dans la Feuille officielle suisse du commerce.
 
-relevant de la souveraineté de l’Etat; il en informe le département compétent.
-2 La direction désigne les personnes qui ont le pouvoir de signer dans le domaine
+###### Art. 7 Entrée en vigueur
 
-relevant du droit privé. Leur nom est inscrit au registre du commerce et publié dans
-la Feuille officielle suisse du commerce.
-Art. 7
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1996.
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1996.
-
-2
-
-Institut fédéral de la Propriété intellectuelle. Organisation
-
-172.010.311
 Annexe
 
-Modification du droit en vigueur
-1. L’ordonnance du 24 février 19825 concernant l’attribution des offices
-aux départements et des services à la Chancellerie fédérale est modifiée
-comme il suit:
-Art. 1, let. c, ch. 7
-...
+# Modification du droit en vigueur
 
-2. L’ordonnance du 9 mai 19796 réglant les tâches des départements,
-des groupements et des offices est modifiée comme il suit:
-Art. 7, ch. 7
-...
+…[^11]
 
-3. L’ordonnance du 28 mars 19907 sur la délégation de compétences est
-modifiée comme il suit:
-Art. 13
-Abrogé
-
-5
-6
-
-7
-
-[RO 1982 2268, 1989 2118, 1990 1534 1590 1610, 1992 2 art. 2 let. a 509,
-1995 980 4362 art. 2 5057 annexe ch. 1, 1996 1487 1510 1796. RO 1998 649]
-[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
-art. 31 al. 2, 1994 1080. 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
-annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32
-let. a]
-[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
-291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let.c]
-
-3
-
-172.010.311
-
-4
-
-Organisation de l’administration fédérale
+[^1]: RS 172.010.31
+[^2]: RS 172.010.1
+[^3]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3867).
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4159).
+[^6]: Introduit par le ch. I de l’O du 1er sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3867).
+[^7]: Introduit par le ch. I de l’O du 1er sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3867).
+[^8]: Introduit par le ch. I de l’O du 1er sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3867).
+[^9]: Introduit par le ch. I de l’O du 1er sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3867).
+[^10]: Introduit par le ch. I de l’O du 1er sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3867).
+[^11]: Les mod. peuvent être consultées au RO 1995 5057.
