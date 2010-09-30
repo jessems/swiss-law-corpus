@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20100101-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Januar 2010)
+vom 4. April 2007 (Stand am 1. Oktober 2010)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -31,7 +31,6 @@ verordnet:
 
 Art. 1
 1 Von Privatpersonen mit Wohnsitz im Zollausland an Privatpersonen mit Wohnsitz
-
 im Zollgebiet gesandte Geschenke sind bis zu einem Wert von 100 Franken pro
 Sendung zollfrei.
 2 Von der Wertfreigrenze nach Absatz 1 ausgenommen sind:
@@ -59,7 +58,8 @@ SR 631.0
 2
 SR 631.01
 3
-SR 172.215.1
+[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
+Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010 (SR 172.215.1).
 
 1
 
@@ -71,14 +71,14 @@ Zollordnung im Allgemeinen
 Pauschalansätze
 (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
-1 Für
+1 Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach An-
 
-zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach
-Anhang 1.
+hang 1.
 
 2 In den Pauschalansätzen inbegriffen sind die Zollabgaben, die Bier-, Tabak- und
 
 Mineralölsteuer sowie die Monopolgebühr.
+
 3 In den Pauschalansätzen nicht inbegriffen sind die Mehrwertsteuer und alle übri-
 
 gen Steuern und Gebühren.
@@ -131,6 +131,7 @@ Anmeldung des Grenzweidegangs
 1 Die Tierhalterin oder der Tierhalter muss das Eintreffen einer Herde der Zollstelle
 
 zwei Tage im Voraus melden.
+
 2 Die Zollstelle entscheidet über Zeit und Ort der Veranlagung.
 
 2
@@ -144,9 +145,7 @@ Art. 8
 Voraussetzungen für den Grenzweidegang
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-1 Die Tierhalterin oder der Tierhalter muss nachweisen, dass für den Grenzweide-
-
-gang die nach Gattung und Tierzahl erforderlichen Weideplätze oder Futtervorräte
+1 Die Tierhalterin oder der Tierhalter muss nachweisen, dass für den Grenzweidegang die nach Gattung und Tierzahl erforderlichen Weideplätze oder Futtervorräte
 zur Verfügung stehen.
 2 Die Tiere müssen vor einem Grenzweidegang für mindestens einen Monat in ihrem
 
@@ -165,8 +164,7 @@ Anzahl, Gattung, Rasse, Geschlecht, Alter, Herkunftsort und Identitätsmerkmale 
 
 b.
 
-Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der
-Geburt;
+Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der Geburt;
 
 c.
 
@@ -220,9 +218,11 @@ Milch und Milchprodukte
 1 Milch und Milchprodukte der Nutztiere, die im Tierverzeichnis nach Artikel 9
 
 Absatz 2 aufgeführt sind, sind zollfrei.
+
 2 Milchprodukte von inländischen Tieren müssen innerhalb eines Monats nach der
 
 Wiedereinfuhr der Tiere ins Zollgebiet verbracht werden.
+
 3 Milch und Milchprodukte von ausländischen Tieren müssen der Zollstelle nur
 
 gemeldet werden, wenn sie aus dem Zollgebiet verbracht werden.
@@ -268,9 +268,7 @@ c.
 
 in den übrigen Fällen: in bar in Schweizerfranken oder mittels von der Zollverwaltung anerkannter Schecks.
 
-2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen ent-
-
-gegennehmen.
+2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen entgegennehmen.
 
 4
 
@@ -284,7 +282,6 @@ Zahlungserleichterungen
 (Art. 73 Abs. 2 ZG)
 
 1 Im Rahmen des ZAZ beträgt die Zahlungsfrist höchstens 60 Tage, sofern eine
-
 entsprechende Barhinterlage geleistet wird.
 2 Die Zollverwaltung kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die
 
@@ -337,10 +334,10 @@ die Eigentümerin oder den Eigentümer des Zollpfands;
 
 c.
 
-die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache
-befindet.
+die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
 
-SR 641.201.49
+[AS 2007 1801 4653. AS 2009 6835 Art. 3]. Siehe heute: die V des EFD vom
+11. Dez. 2009 (SR 641.207.1).
 
 5
 
@@ -405,16 +402,13 @@ Bezahlung des Steigerungspreises
 1 Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231
 
 OR7).
-2 Die
-
-versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter
-Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
+2 Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
 Steigerin oder des Steigerers.
-
 3 Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann
 
 die Zollverwaltung entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit
 einleiten.
+
 5
 6
 7
@@ -435,7 +429,6 @@ Zweite Versteigerung
 (Art. 87 Abs. 3 ZG; Art. 221 Abs. 3 ZV)
 
 1 Wurde kein Zuschlag erteilt oder der Rücktritt vom Kaufvertrag erklärt, so wird
-
 eine zweite Versteigerung angeordnet.
 2 Bei der zweiten Versteigerung wird kein Mindestzuschlagspreis festgesetzt.
 3 Die Bestimmungen der Artikel 19–22 sind sinngemäss anwendbar.
@@ -470,6 +463,7 @@ Akten protokolliert.
 4 Die Ware oder Sache wird der meistbietenden Person gegen sofortige Bezahlung
 
 des gesamten Kaufpreises ausgehändigt.
+
 5 Die Zollverwaltung führt ein Protokoll über den Freihandverkauf.
 
 Art. 25
@@ -482,7 +476,6 @@ Verwendung des Erlöses
 messene Frist, damit sie oder er erklären kann, welche Schulden getilgt werden
 sollen.
 2 Die Zollverwaltung erstellt über die Verwendung des Erlöses eine schriftliche
-
 Abrechnung.
 
 7
@@ -498,6 +491,7 @@ Verkauf von Wertpapieren
 1 Die Zollverwaltung setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur
 
 Bezahlung der Zollschuld.
+
 2 Der Verkauf von Wertpapieren ist nur zulässig, wenn:
 
 a.
@@ -522,9 +516,11 @@ Funktionen und Grade im Grenzwachtkorps
 1 Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen
 
 zugeordneten Grade sind im Anhang 2 festgelegt.
+
 2 Sind einer Funktion mehrere Grade zugeordnet, so legt die Chefin oder der Chef
 
 des Grenzwachtkorps den Grad im Einzelfall fest.
+
 3 Bei einem Wechsel in eine Funktion, der ein tieferer Grad zugeordnet ist, entschei-
 
 det die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehalten werden kann.
@@ -620,19 +616,6 @@ gesalzen, getrocknet oder geräuchert;
 Würste und ähnliche Erzeugnisse aus Fleisch,
 geniessbaren Schlachtnebenprodukten oder Blut von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel;
-
-3
-
-4
-
-5
-
-6
-
-8
-
-10
-
 Fleischzubereitungen und Fleischkonserven von
 Tieren der Zolltarifgruppe 1 und Hausgeflügel:
 – bis 3,5 kg pro Person
@@ -648,12 +631,16 @@ Butter und Rahm:
 zollfrei
 16.— je kg/l
 
+4
+
 Milch, Käse, Quark und andere Milchprodukte:
 – bis 5 kg/l pro Person
 – 5 kg/l übersteigende Menge
 
 zollfrei
 3.— je kg/l
+
+5
 
 Vogeleier in der Schale:
 – bis 2,5 kg pro Person
@@ -662,6 +649,8 @@ Vogeleier in der Schale:
 zollfrei
 3.70 je kg
 
+6
+
 Schnittblumen:
 – bis 20 kg pro Person
 – 20 kg übersteigende Menge
@@ -669,9 +658,14 @@ Schnittblumen:
 zollfrei
 35.— je kg
 
-Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. I
-der V des EFD vom 26. Nov. 2008 (AS 2008 5731) und vom 6. Nov. 2009, in Kraft seit
-1. Jan. 2010 (AS 2009 5559).
+3
+
+8
+
+10
+
+Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693) und vom
+24. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 4277).
 
 631.011
 
@@ -708,6 +702,8 @@ Pommes-Chips, Pommes frites:
 zollfrei
 7.50 je kg
 
+10
+
 Getreide, ausgenommen Reis; Müllereierzeugnisse:
 – je Sorte bis 20 kg pro Person
 – 20 kg übersteigende Menge
@@ -715,12 +711,16 @@ Getreide, ausgenommen Reis; Müllereierzeugnisse:
 zollfrei
 1.50 je kg
 
+11
+
 Öle, Fette und Margarine zu Speisezwecken:
 – bis 4 kg/l pro Person
 – 4 kg/l übersteigende Menge
 
 zollfrei
 2.10 je kg/l
+
+12
 
 Apfel-, Birnen- und Traubensaft, unvergoren,
 ohne Alkohol; Apfel- und Birnenwein:
@@ -733,12 +733,6 @@ zollfrei
 8
 
 9
-
-10
-
-11
-
-12
 
 13
 
@@ -818,7 +812,7 @@ Pauschalansatz
 Franken
 
 18.— je kg
-148.90 je kg
+157.— je kg
 69.— je kg
 14.— je kg
 –.75 je l
@@ -913,8 +907,8 @@ Zollordnung im Allgemeinen
 
 Grade
 
-Einsatzleiter/in
 Wachtmeister im GWK
+Einsatzleiter/in
 Chef/in Motorisierte Autorevisionsequipe (MAR)
 Stv. Chef/in MAR
 Sachbearbeiter/in mit besonderen Aufgaben

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20100101-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er janvier 2010)
+du 4 avril 2007 (Etat le 1er octobre 2010)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
@@ -33,9 +33,11 @@ Envois cadeaux
 (art. 8, al. 1, let. b, LD)
 
 Art. 1
-1 Les cadeaux que des particuliers domiciliés sur le territoire douanier étranger
+1 Les cadeaux que
 
+des particuliers domiciliés sur le territoire douanier étranger
 envoient à des particuliers domiciliés sur le territoire douanier sont admis en franchise jusqu’à une valeur de 100 francs par envoi.
+
 2 Sont exclus de la franchise-valeur visée à l’al. 1:
 
 a.
@@ -47,9 +49,11 @@ b.
 les boissons alcooliques.
 
 Section 2
-Art. 2
 
 Trafic touristique
+
+Art. 2
+
 Produits agricoles
 (art. 16 LD; art. 66, al. 3, OD)
 
@@ -63,7 +67,9 @@ RS 631.0
 2
 RS 631.01
 3
-RS 172.215.1
+[RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
+1 5363 annexe ch. 2. RO 2010 635 art. 28]. Voir actuellement l'O du 17 fév. 2010
+(RS 172.215.1).
 
 1
 
@@ -155,12 +161,11 @@ Conditions régissant le pacage frontalier
 (art. 43, al. 1, let. a, LD; art. 119, al. 2, OD)
 
 1 Le détenteur des animaux doit prouver que son exploitation dispose, aux fins de
-
 pacage frontalier, des pâturages nécessaires aux espèces et au nombre d’animaux
 que compte le troupeau, ou de stocks de fourrage.
 2 Avant toute période de pacage frontalier, les animaux doivent avoir séjourné au
-
 moins un mois dans leur pays de provenance.
+
 Art. 9
 
 Liste des animaux et liste des instruments et objets
@@ -237,7 +242,6 @@ Lait et produits laitiers
 laitière énumérés dans la liste des animaux visée à l’art. 9, al. 2, sont admis en
 franchise.
 2 Les produits laitiers provenant d’animaux suisses doivent être introduits dans le
-
 territoire douanier dans un délai d’un mois à compter de la réimportation des animaux.
 3 Le lait et les produits laitiers provenant d’animaux étrangers ne doivent être décla-
 
@@ -250,6 +254,7 @@ Animaux morts
 1 La viande fraîche et les peaux brutes d’animaux suisses qui ont péri ou ont été
 
 abattus d’urgence sur le territoire douanier étranger sont admis en franchise.
+
 2 La réexportation des animaux étrangers qui ont péri ou ont été abattus d’urgence
 
 sur le territoire douanier n’est pas exigée si les dépouilles sont détruites sur le territoire douanier. Une attestation de destruction doit être présentée au bureau de
@@ -303,7 +308,6 @@ Facilités de paiement
 (art. 73, al. 2, LD)
 
 1 Dans le cadre de la PCD, le délai de paiement est de 60 jours au maximum pour
-
 autant qu’un dépôt d’espèces adéquat ait été effectué.
 2 Sur demande, l’administration des douanes peut autoriser le paiement par acomptes
 
@@ -319,18 +323,22 @@ l’assujettissement à l’intérêt sont régis par l’art. 1 de l’ordonnan
 2007 sur les taux de l’intérêt moratoire et de l’intérêt rémunératoire4.
 
 Section 5
-Art. 18
 
 Réalisation du gage douanier et vente des titres
+
+Art. 18
+
 Réalisation immédiate
 (art. 87, al. 2, LD; art. 221, al. 3, OD)
 
 1 Une réalisation immédiate est aussi possible si la créance douanière n’est pas
 
 encore exécutable.
+
 2 Avant la réalisation immédiate, l’administration des douanes recherche trois offres
 
 indépendantes. Si ces offres ne sont pas faites par écrit, les indications les concernant sont consignées dans le dossier.
+
 3 La marchandise ou la chose est remise au plus offrant contre paiement immédiat de
 
 la totalité du prix de vente.
@@ -340,7 +348,6 @@ Annonce de la vente aux enchères
 (art. 87, al. 3, LD; art. 221, al. 3, OD)
 
 1 L’administration des douanes annonce publiquement la vente aux enchères d’un
-
 gage douanier.
 2 Elle communique cette information par lettre recommandée, s’ils sont domiciliés
 
@@ -360,7 +367,8 @@ c.
 
 aux personnes chez lesquelles se trouve, en possession ou en garde, la marchandise ou la chose à séquestrer.
 
-RS 641.201.49
+[RO 2007 1801 4653. RO 2009 6835 art. 3]. Voir actuellement l'O du DFF du
+11 déc. 2009 (RS 641.207.1).
 
 5
 
@@ -393,14 +401,15 @@ d.
 l’indication selon laquelle aucune garantie n’est donnée pour les marchandises misées (art. 234, al. 3, du code des obligations, CO5).
 
 2 L’administration des douanes fixe le prix minimal d’adjudication de manière qu’il
-
 atteigne le montant de la créance garantie par le gage douanier.
+
 Art. 21
 
 Procédure
 (art. 87, al. 3, LD; art. 221, al. 3, OD)
 
 1 Les offices des poursuites ou les offices ou organisations compétents au sens du
+
 droit cantonal ont compétence pour l’exécution des ventes aux enchères.
 2 La vente aux enchères peut se dérouler au plus tôt dix jours après la date de
 
@@ -425,6 +434,7 @@ Paiement du prix d’adjudication
 1 La personne à qui la marchandise ou les marchandises ont été adjugées est liée par
 
 son offre (art. 231 CO7).
+
 2 La marchandise ou la chose vendue aux enchères n’est délivrée qu’après paiement
 
 ou fourniture de sûretés. La conservation a lieu aux frais et aux risques de
@@ -445,9 +455,9 @@ O du DFF sur les douanes
 631.011
 
 3 Si l’enchérisseur ne tient pas ses engagements, l’administration des douanes peut
-
 résilier le contrat de vente ou recouvrer le montant dû en mettant à contribution les
 sûretés.
+
 Art. 23
 
 Seconde vente aux enchères
@@ -456,13 +466,15 @@ Seconde vente aux enchères
 1 A défaut d’adjudication ou en cas de résiliation du contrat de vente, une seconde
 
 vente aux enchères est ordonnée.
+
 2 Lors de la seconde vente aux enchères, aucun prix minimal d’adjudication n’est
 
 fixé.
+
 3 Les dispositions des art. 19 à 22 sont applicables par analogie.
 4 Si la seconde vente aux enchères ne permet pas non plus la vente du gage douanier,
-on procède à une vente de gré à gré.
 
+on procède à une vente de gré à gré.
 Art. 24
 
 Vente de gré à gré
@@ -482,12 +494,14 @@ sans l’accord du propriétaire dans le cas visé à l’art. 23, al. 4.
 2 L’accord du propriétaire est irrévocable. Il doit être donné par écrit et ne doit être
 
 assorti ni de conditions ni de charges.
+
 3 Avant la vente de gré à gré, l’administration des douanes recherche trois offres
 
 indépendantes. Si ces offres ne sont pas faites par écrit, les indications les concernant sont consignées dans le dossier.
 4 La marchandise ou la chose est remise au plus offrant contre paiement immédiat de
 
 la totalité du prix de vente.
+
 5 L’administration des douanes dresse un procès-verbal de la vente de gré à gré.
 
 Art. 25
@@ -524,11 +538,8 @@ b.
 si le délai imparti pour le paiement de la dette douanière conformément à
 l’art. 196 OD a expiré sans avoir été mis à profit.
 
-3 La
-
-vente de titres est effectuée par la Banque nationale suisse sur ordre de
+3 La vente de titres est effectuée par la Banque nationale suisse sur ordre de
 l’administration des douanes.
-
 4 Au surplus, l’art. 25 est applicable par analogie.
 
 Section 6
@@ -543,9 +554,11 @@ Fonctions et grades du Corps des gardes-frontière
 1 Les fonctions des membres du Corps des gardes-frontière et les grades attribués
 
 aux fonctions sont fixés dans l’annexe 2.
+
 2 Si plusieurs grades sont attribués à une fonction, c’est au chef du Corps des gardes-
 
 frontière qu’il incombe de fixer le grade au cas par cas.
+
 3 En cas de transfert dans une fonction à laquelle un grade inférieur est attribué, le
 
 chef du Corps des gardes-frontière décide du maintien éventuel de l’ancien grade.
@@ -642,21 +655,6 @@ frais, réfrigérés, congelés, salés, séchés ou fumés;
 saucisses, saucissons et produits similaires, de viande,
 d’abats comestibles ou de sang d’animaux du groupe
 tarifaire 1 et de volaille;
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-10
-
 préparations et conserves de viande d’animaux du
 groupe tarifaire 1 et de volaille:
 – jusqu’à 3,5 kg par personne
@@ -665,12 +663,16 @@ groupe tarifaire 1 et de volaille:
 en franchise
 13.— par kg
 
+3
+
 Beurre et crème:
 – jusqu’à 1 kg/l par personne
 – quantité excédant 1 kg/l
 
 en franchise
 16.— par kg/l
+
+4
 
 Lait, fromage, caillebotte et autres produits laitiers:
 – jusqu’à 5 kg/l par personne
@@ -679,12 +681,16 @@ Lait, fromage, caillebotte et autres produits laitiers:
 en franchise
 3.— par kg/l
 
+5
+
 Œufs d’oiseaux en coquilles:
 – jusqu’à 2,5 kg par personne
 – quantité excédant 2,5 kg
 
 en franchise
 3.70 par kg
+
+6
 
 Fleurs coupées:
 – jusqu’à 20 kg par personne
@@ -693,6 +699,8 @@ Fleurs coupées:
 en franchise
 35.— par kg
 
+7
+
 Légumes, frais ou congelés:
 – par sorte jusqu’à 20 kg par personne
 – quantité excédant 20 kg
@@ -700,9 +708,12 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693), le ch. I des
-O du DFF du 26 nov. 2008 (RO 2008 5731) et du 6 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5559).
+8
+
+10
+
+Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693) et le ch. I de l'O
+du 24 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4277).
 
 631.011
 
@@ -742,12 +753,16 @@ de la minoterie:
 en franchise
 1.50 par kg
 
+11
+
 Huiles, graisses et margarine comestibles:
 – jusqu’à 4 kg/l par personne
 – quantité excédant 4 kg/l
 
 en franchise
 2.10 par kg/l
+
+12
 
 Jus de pomme, de poire et de raisins, non fermenté,
 sans alcool; cidre de pommes et cidre de poires:
@@ -761,10 +776,6 @@ en franchise
 
 10
 
-11
-
-12
-
 13
 
 Vin de raisins frais:
@@ -773,9 +784,14 @@ Vin de raisins frais:
 – jusqu’à 20 l par personne
 – quantité excédant 20 l
 
+–.60 par l
+3.— par l
+
 14
 
 Autres boissons fermentées
+
+–.25 par l
 
 15
 
@@ -785,18 +801,13 @@ substances aromatiques:
 – jusqu’à 22 % vol
 – de plus de 22 % vol
 
-16
-
-17
-
 1.30 par l
-–.60 par l
-3.— par l
-–.25 par l
 
 3.50 par l
 selon le groupe
 tarifaire 16
+
+16
 
 Eaux-de-vie, liqueurs et autres spiritueux:
 – jusqu’à 20 % vol
@@ -809,12 +820,14 @@ Eaux-de-vie, liqueurs et autres spiritueux:
 18.— par l
 23.— par l
 
+17
+
 Tabacs manufacturés:
 – cigares
 – cigarettes
 
 18.— par kg
-148.90 par kg
+157. —par kg
 
 11
 
@@ -827,10 +840,10 @@ Régime général
 
 Désignation des marchandises
 
-Taux forfaitaire en francs
-
 – tabac à coupe fine (tabac pour cigarettes)
 – tabac coupé (tabac pour la pipe)
+
+Taux forfaitaire en francs
 
 69.— par kg
 14.— par kg
@@ -941,8 +954,8 @@ Opérateur
 Sergent-major du Cgfr ou
 sergent du Cgfr
 
-Sergent du Cgfr
 Chef d’engagement
+Sergent du Cgfr
 Chef de l’équipe de vérification des automobiles
 (EVA)
 Suppléant du chef EVA
