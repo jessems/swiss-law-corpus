@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.104"
 title: "Beschluss über die Schulgelder, welche von Studenten der höheren Berufsfachschulen erhoben werden"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/96001/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/96006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18955"
 format: "pdf"
 ---
@@ -16,61 +16,65 @@ Beschluss
 über die Schulgelder, welche von Studenten der
 höheren Berufsfachschulen erhoben werden
 vom 28. Mai 2003
-______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Interkantonale Fachschulvereinbarung (FSV) vom 27. August
 1998;
-eingesehen das Gesetz zum Beitritt zur Interkantonalen Fachschulvereinbarung (FSV) vom 24. Mai 2002;
+eingesehen
+das
+Gesetz
+zum
+Beitritt
+zur
+Interkantonalen
+Fachschulvereinbarung (FSV) vom 24. Mai 2002;
 auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
-Art. 11
-
-Individuelles Schulgeld
-
-Das individuelle Schulgeld zulasten der Studenten der
-a) Schweizerischen Tourismusfachschule (STF), in Siders;
-b) aufgehoben;
-c) die Studiengänge (Mittelschule) der sozial-beruflichen Lehrer und der
-Kleinkinderzieher, die der Fachhochschule Wallis für Gesundheit und soziale Arbeit (FHW-GS) angeschlossen sind,
-wird auf 1’000 Franken pro Jahr festgesetzt.
+Art. 1
+Individuelles Schulgeld1
+Das individuelle Schulgeld zulasten der Studenten der Studiengänge
+(Mittelschule) der sozial-beruflichen Lehrer und der Kleinkinderzieher, die
+der Fachhochschule Wallis für Gesundheit und soziale Arbeit (FHW-GS)
+angeschlossen sind, wird auf 1'000 Franken pro Jahr festgesetzt.
 Art. 2
-1
-
 Weitere Beiträge
-
+1
 Zusätzlich zu dem unter Art. 1 vorgesehenen Schulgeld für die erwähnten
 Schulen und Studiengänge bezahlen Studenten aus Kantonen, die der FSV
 nicht beigetreten sind, persönlich den jährlichen Beitrag für Studierende aus
 anderen Kantonen:
-a) 9000 Franken für die STF, Vollzeitausbildung;
-b) 9000 Franken für die HFW, Vollzeitausbildung;
-bb) 4’200 Franken, berufsbegleitend;
-c) 13 000 Franken für den Studiengang «Werkmeister im Behindertenbereich»;
-cc) 7’000 Franken, berufsbegleitend;
+a) aufgehoben;2
+b) aufgehoben;3
+c) 13 000 Franken für den Studiengang «Werkmeister im
+Behindertenbereich»;
+cc) 7'000 Franken, berufsbegleitend;
 d) 13 000 Franken für den Studiengang «Kleinkinderzieher»;
 dd) 7000 Franken, berufsbegleitend.
-
-417.104
--22
-
-Die gleiche Form der persönlichen Übernahme der im vorangehenden Absatz festgesetzten Beiträge gilt für Studierende aus Kantonen, die zwar der
-FSV beigetreten sind, aber die vorgesehen Beiträge für Schulen und Studiengänge des vorliegenden Beschlusses nicht bezahlen. Dasselbe gilt für Studenten, die nicht in der Schweiz wohnhaft sind, mit Ausnahme der internationalen
+2
+Die gleiche Form der persönlichen Übernahme der im vorangehenden Absatz
+festgesetzten Beiträge gilt für Studierende aus Kantonen, die zwar der FSV
+beigetreten sind, aber die vorgesehen Beiträge für Schulen und Studiengänge
+des vorliegenden Beschlusses nicht bezahlen. Dasselbe gilt für Studenten, die
+nicht in der Schweiz wohnhaft sind, mit Ausnahme der internationalen
 Abkommen sowie von besonderen Fällen.
 Art. 3
 Schulunterlagen und andere Leistungen
 Schulunterlagen (hauptsächlich Kursunterlagen) und andere von den Schulen
 und Studiengängen aufgebrachten Leistungen (hauptsächlich Studienreisen,
 Besuche von Institutionen, Vorbereitung und Betreuung von Praktiken) für die
-Studierenden, gehen zu deren Lasten. Sie werden gemäss den vom Departement für Erziehung, Kultur und Sport beschlossenen Kosten in Rechnung
-gestellt.
+Studierenden, gehen zu deren Lasten. Sie werden gemäss den vom
+Departement für Erziehung, Kultur und Sport beschlossenen Kosten in
+1
+2
+3
+
+Fassung gemäss Art. 3 des Beschlusses vom 24. Nov. 2010, in Kraft seit 1. Okt. 2010 (Abl. Nr. 49/2010)
+Aufgehoben gemäss Art. 3 des Beschlusses vom 24. Nov. 2010, in Kraft seit 1. Okt. 2010 (Abl. Nr. 49/2010)
+Aufgehoben gemäss Art. 3 des Beschlusses vom 24. Nov. 2010, in Kraft seit 1. Okt. 2010 (Abl. Nr. 49/2010)
+
+417.104
+-2Rechnung gestellt.
 Art. 4
-Schweizerische Tourismusfachschule (STF) - Praktikum
-Das Praktikumsjahr ist im Studiengang an der STF eingeschlossen und wird
-mit 800 Franken verrechnet. Während diesem Praktikumsjahr unterliegen die
-Studenten weder dem unter Artikel 1 vorgesehenen individuellen Schulgeld
-noch bezahlen sie die unter Artikel 3 erwähnten Kosten betreffend Praktiken;
-die Kantone, gegebenenfalls die Studenten, sind ebenfalls von den unter Art. 2
-erwähnten Beiträgen befreit.
+...4
 Art. 5
 Entrichtungen
 1
@@ -92,35 +96,26 @@ unter Artikel 2 vorgesehenen Beiträge entrichten,
 zahlen kein Schulgeld wie unter Artikel 1 vorgesehen und zwar bis Ende ihres
 Studiengangs.
 2
-Für Studierende welche ihre Ausbildung vor dem Schuljahr 2003-2004 begonnen haben und nicht in die unter Absatz 1 erwähnten Kategorien fallen, ist
-der Beschluss vom 16. Dezember 1992 über die Schulgelder, welche von Studierenden der höheren Berufsfachschulen TS, STF und SPAZ erhoben werden, anwendbar und zwar bis Ende ihres Studiengangs.
-
-417.104
--3Art. 7
+Für Studierende welche ihre Ausbildung vor dem Schuljahr 2003-2004
+begonnen haben und nicht in die unter Absatz 1 erwähnten Kategorien fallen,
+ist der Beschluss vom 16. Dezember 1992 über die Schulgelder, welche von
+Studierenden der höheren Berufsfachschulen TS, STF und SPAZ erhoben
+werden, anwendbar und zwar bis Ende ihres Studiengangs.
+Art. 7
 Schlussbestimmungen
 1
 Der vorliegende Beschluss ersetzt die Bestimmungen des Beschlusses vom
 16. Dezember 1992 über die Schulgelder, welche von Studenten der höheren
-Berufsfachschulen TS, STF, SPAZ erhoben werden, ausgenommen für Studierende, welche unter Artikel 6 Absatz 2 aufgeführt sind.
+Berufsfachschulen TS, STF, SPAZ erhoben werden, ausgenommen für
+Studierende, welche unter Artikel 6 Absatz 2 aufgeführt sind.
 2
 Er wird im Amtsblatt veröffentlicht und tritt am 1. September 2003 in Kraft.
 So angenommen im Staatsrat zu Sitten, den 28. Mai 2003.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-B über die Schulgelder, welche von Studenten der
-höheren Berufsfachschulen erhoben werden vom
-28. Mai 2003
-1
-Änderung vom 28. Mai 2008: n.W.: Art. 1
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
+4
 
-In Kraft
+Powered by TCPDF (www.tcpdf.org)
 
-GS/VS 2003, 290
-Abl. Nr. 24/2007
-
-1.9.2003
-1.4.2008
+Aufgehoben gemäss Art. 3 des Beschlusses vom 24. Nov. 2010, in Kraft seit 1. Okt. 2010 (Abl. Nr. 49/2010)
