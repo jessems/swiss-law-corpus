@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2009-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20090306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20090306-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 12 marzo 2009)
+(Stato 1° ottobre 2010)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
@@ -275,7 +275,7 @@ gli Stati che hanno firmato la Convenzione.
 Partecipazione di fanciulli a conflitti armati.
 Prot. facoltativo alla Conv. sui diritti del fanciullo
 
-Campo d’applicazione il 6 marzo 20097
+Campo d’applicazione il 1° ottobre 20107
 Stati partecipanti
 
 Ratifica
@@ -283,6 +283,7 @@ Adesione (A)
 
 Afghanistan*
 Albania*
+Algeria*
 Andorra*
 Angola*
 Argentina*
@@ -296,6 +297,7 @@ Belarus*
 Belgio* a
 Belize*
 Benin*
+Bhutan*
 Bolivia*
 Bosnia e Erzegovina*
 Botswana*
@@ -312,15 +314,14 @@ Cile*
 Cina*
 Hong Kong
 Macao
+Cipro* **
 Colombia*
 Congo (Kinshasa)*
 Corea (Sud)*
-Costa Rica*
-Croazia*
-Cuba*
 
 24 settembre
 9 dicembre
+6 maggio
 30 aprile
 11 ottobre
 10 settembre
@@ -334,6 +335,7 @@ Cuba*
 6 maggio
 1 dicembre
 31 gennaio
+9 dicembre
 22 dicembre
 10 ottobre
 4 ottobre
@@ -350,12 +352,10 @@ Cuba*
 20 febbraio
 20 febbraio
 20 febbraio
+2 luglio
 25 maggio
 11 novembre
 24 settembre
-24 gennaio
-13 maggio
-9 febbraio
 
 7
 
@@ -363,6 +363,7 @@ Entrata in vigore
 
 2003 A
 2008 A
+2009 A
 2001
 2007 A
 2002
@@ -376,6 +377,7 @@ Entrata in vigore
 2002
 2003
 2005
+2009
 2004 A
 2003
 2004
@@ -392,15 +394,14 @@ Entrata in vigore
 2008
 2008
 2008
+2010
 2005
 2001
 2004
-2003
-2002
-2007
 
 24 ottobre
 9 gennaio
+6 giugno
 12 febbraio
 11 novembre
 10 ottobre
@@ -414,6 +415,7 @@ Entrata in vigore
 6 giugno
 1 gennaio
 28 febbraio
+9 gennaio
 22 gennaio
 10 novembre
 4 novembre
@@ -430,14 +432,13 @@ Entrata in vigore
 20 marzo
 20 marzo
 20 marzo
+2 agosto
 25 giugno
 12 febbraio
 24 ottobre
-24 febbraio
-13 giugno
-9 marzo
 
 2003
+2009
 2009
 2002
 2007
@@ -452,6 +453,7 @@ Entrata in vigore
 2002
 2004
 2005
+2010
 2005
 2003
 2004
@@ -468,13 +470,13 @@ Entrata in vigore
 2008
 2008
 2008
+2010
 2005
 2002
 2004
-2003
-2002
-2007
 
+RU 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
+2009 1291 e 2010 4523.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -489,6 +491,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Costa Rica*
+Croazia*
+Cuba*
 Danimarca*
 Groenlandia
 Isole Faeröer
@@ -500,12 +507,15 @@ Eritrea*
 Filippine*
 Finlandia* **
 Francia*
+Gabon*
+Georgia*
 Germania* **
 Giamaica*
 Giappone*
 Giordania*
 Grecia*
 Guatemala*
+Guyana*
 Honduras*
 India*
 Iraq*
@@ -528,109 +538,90 @@ Macedonia*
 Madagascar*
 Maldive*
 Mali*
-Malta*
-Marocco*
-Maurizio*
-Messico*
-Moldova*
-Monaco*
 
-27 agosto
-23 ottobre
-23 ottobre
-20 settembre
-7 giugno
-6 febbraio
-18 aprile
-16 febbraio
-26 agosto
-10 aprile
-5 febbraio
-13 dicembre
-9 maggio
-2 agosto
-23 maggio
-22 ottobre
-9 maggio
-14 agosto
-30 novembre
-24 giugno
-18 novembre
-1° ottobre
-18 luglio
-9 maggio
-10 aprile
-28 gennaio
-13 agosto
-26 agosto
-20 settembre
-24 settembre
-19 dicembre
-29 ottobre
-4 febbraio
-20 febbraio
-4 agosto
-12 gennaio
-22 settembre
-29 dicembre
-16 maggio
-9 maggio
-22 maggio
-12 febbraio
-15 marzo
-7 aprile
-13 novembre
-
-8
-
-Entrata in vigore
-
-2002
-2004
-2004
-2002 A
-2004
-2007 A
-2002
-2005 A
+24 gennaio
 2003
-2002
-2003
-2004
-2002
-2004
+1° novembre 2002
+9 febbraio
 2007
-2003
+27 agosto
 2002
+23 ottobre
+2004
+23 ottobre
+2004
+20 settembre 2002 A
+7 giugno
+2004
+6 febbraio
+2007 A
+18 aprile
+2002
+16 febbraio
+2005 A
+26 agosto
+2003
+10 aprile
+2002
+5 febbraio
+2003
+21 settembre 2010
+3 agosto
+2010 A
+13 dicembre 2004
+9 maggio
+2002
+2 agosto
+2004
+23 maggio
+2007
+22 ottobre
+2003
+9 maggio
+2002
+11 agosto
+2010 A
+14 agosto
 2002 A
-2005
+30 novembre 2005
+24 giugno
 2008 A
-2002
+18 novembre 2002
+1° ottobre
 2001
+18 luglio
 2005
+9 maggio
 2002
+10 aprile
 2003
+28 gennaio
 2002
+13 agosto
 2003 A
+26 agosto
 2004 A
-2006 A
-2003
-2005
+20 settembre 2006 A
+24 settembre 2003
+19 dicembre 2005
+29 ottobre
 2004 A
+4 febbraio
 2005
+20 febbraio
 2003
+4 agosto
 2004
+12 gennaio
 2004
-2004
-2004
+22 settembre 2004
+29 dicembre 2004
+16 maggio
 2002
-2002
-2002
-2009
-2002
-2004
-2001
 
+24 febbraio
+1° dicembre
+9 marzo
 27 settembre
 23 novembre
 23 novembre
@@ -642,12 +633,15 @@ Entrata in vigore
 26 settembre
 10 maggio
 5 marzo
+21 ottobre
+3 settembre
 13 gennaio
 9 giugno
 2 settembre
 23 giugno
 22 novembre
 9 giugno
+11 settembre
 14 settembre
 30 dicembre
 24 luglio
@@ -670,13 +664,12 @@ Entrata in vigore
 22 ottobre
 29 gennaio
 16 giugno
-9 giugno
-22 giugno
-12 marzo
-15 aprile
-7 maggio
-12 febbraio
 
+8
+
+2003
+2002
+2007
 2002
 2004
 2004
@@ -688,12 +681,15 @@ Entrata in vigore
 2003
 2002
 2003
+2010
+2010
 2005
 2002
 2004
 2007
 2003
 2002
+2010
 2002
 2005
 2008
@@ -715,12 +711,6 @@ Entrata in vigore
 2004
 2004
 2005
-2002
-2002
-2002
-2009
-2002
-2004
 2002
 
 0.107.1
@@ -733,6 +723,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malta*
+Marocco*
+Maurizio*
+Messico*
+Moldova*
+Monaco*
 Mongolia*
 Montenegro*
 Mozambico*
@@ -742,6 +738,7 @@ Nicaragua*
 Norvegia* **
 Nuova Zelanda* b
 Oman*
+Paesi Bassi*
 Panama*
 Paraguay*
 Perù*
@@ -753,6 +750,7 @@ Romania*
 Ruanda*
 Russia*
 Santa Sede*
+Seicelle*
 Senegal*
 Serbia*
 Sierra Leone*
@@ -763,21 +761,19 @@ Slovenia*
 Spagna* **
 Sri Lanka*
 Stati Uniti*
+Sudafrica*
 Sudan*
 Svezia* **
 Svizzera*
 Tagikistan*
 Tanzania*
-Thailandia*
-Timor-Leste*
-Togo*
-Tunisia*
-Turchia*
-Turkmenistan*
-Ucraina*
-Uganda*
-Uruguay*
 
+9 maggio
+22 maggio
+12 febbraio
+15 marzo
+7 aprile
+13 novembre
 6 ottobre
 2 maggio
 19 ottobre
@@ -787,6 +783,7 @@ Uruguay*
 23 settembre
 12 novembre
 17 settembre
+24 settembre
 8 agosto
 27 settembre
 8 maggio
@@ -798,6 +795,7 @@ Uruguay*
 23 aprile
 24 settembre
 24 ottobre
+10 agosto
 3 marzo
 31 gennaio
 15 maggio
@@ -808,23 +806,21 @@ Uruguay*
 8 marzo
 8 settembre
 23 dicembre
+24 settembre
 26 luglio
 20 febbraio
 26 giugno
 5 agosto
 11 novembre
-27 febbraio
-2 agosto
-28 novembre
-2 gennaio
-4 maggio
-29 aprile
-11 luglio
-6 maggio
-9 settembre
 
 Entrata in vigore
 
+2002
+2002
+2009
+2002
+2004
+2001
 2004
 2007 S
 2004 A
@@ -834,6 +830,7 @@ Entrata in vigore
 2003
 2001
 2004 A
+2009
 2001
 2002
 2002
@@ -845,6 +842,7 @@ Entrata in vigore
 2002 A
 2008
 2001
+2010
 2004
 2003
 2002
@@ -855,21 +853,19 @@ Entrata in vigore
 2002
 2000
 2002
+2009
 2005
 2003
 2002
 2002 A
 2004 A
-2006 A
-2004 A
-2005
-2003
-2004
-2005 A
-2005
-2002 A
-2003
 
+9 giugno
+22 giugno
+12 marzo
+15 aprile
+7 maggio
+12 febbraio
 6 novembre
 3 giugno
 19 novembre
@@ -879,6 +875,7 @@ Entrata in vigore
 23 ottobre
 12 febbraio
 17 ottobre
+24 ottobre
 12 febbraio
 27 ottobre
 8 giugno
@@ -890,6 +887,7 @@ Entrata in vigore
 23 maggio
 24 ottobre
 12 febbraio
+10 settembre
 3 aprile
 28 febbraio
 5 giugno
@@ -900,21 +898,19 @@ Entrata in vigore
 8 aprile
 12 febbraio
 23 gennaio
+24 ottobre
 26 agosto
 20 marzo
 26 luglio
 5 settembre
 11 dicembre
-27 marzo
-2 settembre
-28 dicembre
-2 febbraio
-4 giugno
-29 maggio
-11 agosto
-6 giugno
-9 ottobre
 
+2002
+2002
+2009
+2002
+2004
+2002
 2004
 2007
 2004
@@ -924,6 +920,7 @@ Entrata in vigore
 2003
 2002
 2004
+2009
 2002
 2002
 2002
@@ -935,6 +932,7 @@ Entrata in vigore
 2002
 2008
 2002
+2010
 2004
 2003
 2002
@@ -945,20 +943,12 @@ Entrata in vigore
 2002
 2002
 2003
+2009
 2005
 2003
 2002
 2002
 2004
-2006
-2004
-2005
-2003
-2004
-2005
-2005
-2002
-2003
 9
 
 0.107.1
@@ -970,12 +960,32 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Thailandia*
+Timor-Leste*
+Togo*
+Tunisia*
+Turchia*
+Turkmenistan*
+Ucraina*
+Uganda*
+Ungheria* **
+Uruguay*
 Uzbekistan*
 Vanuatu*
 Venezuela*
 Vietnam*
 Yemen*
 
+27 febbraio
+2 agosto
+28 novembre
+2 gennaio
+4 maggio
+29 aprile
+11 luglio
+6 maggio
+24 febbraio
+9 settembre
 23 dicembre
 26 settembre
 23 settembre
@@ -990,18 +1000,48 @@ b
 
 Entrata in vigore
 
+2006 A
+2004 A
+2005
+2003
+2004
+2005 A
+2005
+2002 A
+2010
+2003
 2008 A
 2007
 2003
 2001
 2007 A
 
+27 marzo
+2 settembre
+28 dicembre
+2 febbraio
+4 giugno
+29 maggio
+11 agosto
+6 giugno
+24 marzo
+9 ottobre
 23 gennaio
 26 ottobre
 23 ottobre
 12 febbraio
 2 aprile
 
+2006
+2004
+2005
+2003
+2004
+2005
+2005
+2002
+2010
+2003
 2009
 2007
 2003
@@ -1010,10 +1050,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni, non sono pubblicate nella RU, eccetto quelle
-della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+Le riserve, le dichiarazioni e le obiezioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
 La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.

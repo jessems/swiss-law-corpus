@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2009-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20090306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20090306-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 12. März 2009)
+(Stand am 1. Oktober 2010)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -289,7 +289,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 12. März 20098
+Geltungsbereich am 1. Oktober 20108
 Vertragsstaaten
 
 Ratifikation
@@ -300,6 +300,7 @@ Inkrafttreten
 Afghanistan*
 Ägypten*
 Albanien*
+Algerien*
 Andorra*
 Angola*
 Argentinien*
@@ -319,6 +320,7 @@ Brasilien*
 Bulgarien*
 Burkina Faso*
 Burundi*
+Bhutan*
 Chile*
 China*
 Hongkong
@@ -334,14 +336,13 @@ El Salvador*
 Eritrea*
 Finnland* **
 Frankreich*
-Griechenland*
-Guatemala*
-Heiliger Stuhl*
 
 24. September 2003 B
-6. Februar
 2007 B
+6. Februar
 9. Dezember 2008 B
+6. Mai
+2009 B
 30. April
 2001
 11. Oktober
@@ -365,14 +366,15 @@ Heiliger Stuhl*
 2003
 4. Oktober
 2004
-27. Januar
 2004
+27. Januar
 12. Februar
 2002
 6. Juli
 2007
 24. Juni
 2008
+9. Dezember 2009
 31. Juli
 2003
 20. Februar
@@ -381,8 +383,8 @@ Heiliger Stuhl*
 2008
 20. Februar
 2008
-24. Januar
 2003
+24. Januar
 27. August
 2002
 23. Oktober
@@ -401,18 +403,14 @@ Heiliger Stuhl*
 2002
 5. Februar
 2003
-22. Oktober
-2003
-9. Mai
-2002
-24. Oktober
-2001
 
 24. Oktober
 2003
 6. März
 2007
 9. Januar
+2009
+6. Juni
 2009
 12. Februar
 2002
@@ -449,6 +447,8 @@ Heiliger Stuhl*
 2007
 24. Juli
 2008
+9. Januar
+2010
 31. August
 2003
 20. März
@@ -476,18 +476,14 @@ Heiliger Stuhl*
 2002
 5. März
 2003
-22. November 2003
-9. Juni
-2002
-12. Februar
-2002
 
 8
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
+2009 1291 und 2010 4523. Eine aktualisierte Fassung des Geltungsbereichs findet sich
+auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.107.1
 
@@ -501,6 +497,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Gabun*
+Georgien*
+Griechenland*
+Guatemala*
+Guyana*
+Heiliger Stuhl*
 Honduras*
 Indien*
 Irak*
@@ -539,13 +541,18 @@ Malta*
 Marokko*
 Mauritius*
 Mazedonien*
-Mexiko*
-Moldau*
-Monaco*
-Mongolei*
-Montenegro*
-Mosambik*
 
+21. September 2010
+3. August
+2010 B
+2003
+22. Oktober
+9. Mai
+2002
+11. August
+2010 B
+2001
+24. Oktober
 14. August
 2002 B
 30. November 2005
@@ -584,8 +591,7 @@ Mosambik*
 2005
 11. November 2001
 24. September 2004
-13. Mai
-2002
+1. November 2002
 9. Februar
 2007
 26. August
@@ -597,8 +603,8 @@ Mosambik*
 2004 B
 4. Februar
 2005
-20. Februar
 2003
+20. Februar
 4. August
 2004
 22. September 2004
@@ -613,18 +619,16 @@ Mosambik*
 2009
 12. Januar
 2004
-15. März
-2002
-7. April
-2004
-13. November 2001
-6. Oktober
-2004
-2. Mai
-2007 N
-19. Oktober
-2004 B
 
+21. Oktober
+2010
+3. September 2010
+22. November 2003
+9. Juni
+2002
+11. September 2010
+12. Februar
+2002
 14. September 2002
 30. Dezember 2005
 24. Juli
@@ -662,8 +666,7 @@ Mosambik*
 2002
 24. Oktober
 2004
-13. Juni
-2002
+1. Dezember 2002
 9. März
 2007
 26. September 2004
@@ -693,16 +696,6 @@ Mosambik*
 2009
 12. Februar
 2004
-15. April
-2002
-7. Mai
-2004
-12. Februar
-2002
-6. November 2004
-3. Juni
-2007
-19. November 2004
 9
 
 0.107.1
@@ -716,10 +709,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mexiko*
+Moldau*
+Monaco*
+Mongolei*
+Montenegro*
+Mosambik*
 Namibia*
 Nepal*
 Neuseeland* b
 Nicaragua*
+Niederlande*
 Norwegen* **
 Oman*
 Österreich*
@@ -736,6 +736,7 @@ Schweden* **
 Schweiz*
 Senegal*
 Serbien*
+Seychellen*
 Sierra Leone*
 Singapur*
 Slowakei*
@@ -743,6 +744,7 @@ Slowenien*
 Spanien* **
 Sri Lanka*
 Sudan*
+Südafrika*
 Syrien*
 Tadschikistan*
 Tansania*
@@ -752,16 +754,18 @@ Togo*
 Tschad*
 Tschechische Republik*
 Tunesien*
-Türkei*
-Turkmenistan*
-Uganda*
-Ukraine*
-Uruguay*
-Usbekistan*
-Vanuatu*
-Venezuela*
-Vereinigte Staaten*
 
+15. März
+2002
+7. April
+2004
+13. November 2001
+6. Oktober
+2004
+2. Mai
+2007 N
+19. Oktober
+2004 B
 16. April
 2002
 3. Januar
@@ -769,6 +773,7 @@ Vereinigte Staaten*
 12. November 2001
 17. März
 2005 B
+24. September 2009
 23. September 2003
 17. September 2004 B
 1. Februar
@@ -788,14 +793,16 @@ Vereinigte Staaten*
 2002 B
 10. November 2001
 24. September 2008
-20. Februar
 2003
+20. Februar
 26. Juni
 2002
 3. März
 2004
 31. Januar
 2003
+10. August
+2010
 15. Mai
 2002
 11. Dezember 2008
@@ -807,6 +814,7 @@ Vereinigte Staaten*
 8. September 2000
 26. Juli
 2005
+24. September 2009
 17. Oktober
 2003 B
 5. August
@@ -820,22 +828,19 @@ Vereinigte Staaten*
 28. August
 2002
 30. November 2001
-2. Januar
 2003
-4. Mai
-2004
-29. April
-2005 B
-6. Mai
-2002 B
-11. Juli
-2005
-9. September 2003
-23. Dezember 2008 B
-26. September 2007
-23. September 2003
-23. Dezember 2002
+2. Januar
 
+15. April
+2002
+7. Mai
+2004
+12. Februar
+2002
+6. November 2004
+3. Juni
+2007
+19. November 2004
 16. Mai
 2002
 3. Februar
@@ -844,14 +849,16 @@ Vereinigte Staaten*
 2002
 17. April
 2005
+24. Oktober
+2009
 23. Oktober
 2003
 17. Oktober
 2004
 12. Februar
 2002
-12. Februar
 2002
+12. Februar
 27. Oktober
 2002
 8. Juni
@@ -874,6 +881,7 @@ Vereinigte Staaten*
 2004
 28. Februar
 2003
+10. September 2010
 5. Juni
 2002
 11. Januar
@@ -888,6 +896,8 @@ Vereinigte Staaten*
 2002
 26. August
 2005
+24. Oktober
+2009
 17. November 2003
 5. September 2002
 11. Dezember 2004
@@ -899,24 +909,6 @@ Vereinigte Staaten*
 12. Februar
 2002
 2. Februar
-2003
-4. Juni
-2004
-29. Mai
-2005
-6. Juni
-2002
-11. August
-2005
-9. Oktober
-2003
-23. Januar
-2009
-26. Oktober
-2007
-23. Oktober
-2003
-23. Januar
 2003
 
 10
@@ -933,15 +925,54 @@ Beitritt (B)
 
 Inkrafttreten
 
+Türkei*
+Turkmenistan*
+Uganda*
+Ungarn* **
+Ukraine*
+Uruguay*
+Usbekistan*
+Vanuatu*
+Venezuela*
+Vereinigte Staaten*
 Vereinigtes Königreich* **
 Vietnam*
+Zypern* **
 
+4. Mai
+2004
+29. April
+2005 B
+6. Mai
+2002 B
+24. Februar
+2010
+11. Juli
+2005
+9. September 2003
+23. Dezember 2008 B
+26. September 2007
+23. September 2003
+23. Dezember 2002
 24. Juni
 2003
 20. Dezember 2001
+2. Juli
+2010
 
+4. Juni
+29. Mai
+6. Juni
+24. März
+11. August
+9. Oktober
+23. Januar
+26. Oktober
+23. Oktober
+23. Januar
 24. Juli
 12. Februar
+2. August
 
 *
 **
@@ -950,15 +981,26 @@ a
 
 b
 
+2004
+2005
+2002
+2010
+2005
+2003
+2009
+2007
+2003
+2003
 2003
 2002
+2010
 
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
-bezogen werden.
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
+der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden
 Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
