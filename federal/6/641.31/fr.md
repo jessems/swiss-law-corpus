@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab)"
 short: "LTab"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20100101-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition du tabac
 641.31
 
 (LTab)1
-du 21 mars 1969 (Etat le 1er janvier 2010)
+du 21 mars 1969 (Etat le 1er octobre 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 32 et 41bis, al. 1, let. c, al. 2 et 3, de la constitution2,3
@@ -32,12 +32,14 @@ I. Imposition
 du tabac
 
 1 La Confédération perçoit un impôt sur les tabacs manufacturés …7
+
 ainsi que sur les matières qui sont utilisées de la même manière que le
 tabac (produits de substitution).
-2 Les expressions «tabacs manufacturés, … et produits de substitution»
 
+2 Les expressions «tabacs manufacturés et produits de substitution»
 utilisés dans la présente loi sont définis dans l’ordonnance du
 15 décembre 1969 réglant l’imposition du tabac8.
+
 Art. 2
 II. Autorités
 
@@ -49,25 +51,25 @@ toutes les décisions qui ne sont pas réservées expressément à une autre
 RO 1969 665
 1
 Introduit par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, en vigueur
-depuis le 1er mai 2007 (RS 631.0).
+depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 2
 [RS 1 3; RO 1958 371, 1973 429, 1980 380, 1996 2502]. Aux dispositions mentionnées
 correspondent actuellement les art. 95 al. 1, 131 al. 1 let. a, 134 et 164 al. 1
 de la Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er août 2003 (RO 2003 2460 2461; FF 2002 2553).
+1er août 2003 (RO 2003 2460; FF 2002 2553).
 4
 FF 1968 II 345
 5
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 6
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+1er mars 1996 (RO 1996 585; FF 1995 I 85).
 7
 Expression biffée par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447). Il a été tenu compte de cette modification dans tout le
+(RO 2009 5561; FF 2008 447). Il a été tenu compte de cette modification dans tout le
 présent texte.
 8
 [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
@@ -115,8 +117,7 @@ b.
 
 c.12 les produits de substitution.
 2 …13
-3 Sont réputés prêts à la consommation les tabacs manufacturés … qui,
-
+3 Sont réputés prêts à la consommation les tabacs manufacturés qui,
 jusqu’à la consommation, ne subissent aucun processus ultérieur de
 fabrication industrielle.
 4 Est réputé «Suisse» le territoire douanier au sens de l’art. 3, al. 1, de
@@ -134,18 +135,18 @@ la loi du 18 mars 2005 sur les douanes (LD)14.15
 2
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
+(RO 1996 585; FF 1995 I 85).
 Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 RS 631.0
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 
 641.31
 
@@ -164,7 +165,7 @@ b.
 
 c.
 
-les tabacs manufacturés … non destinés à la consommation;
+les tabacs manufacturés non destinés à la consommation;
 
 d.19
 
@@ -177,10 +178,11 @@ III. Assujettissement20
 Sont assujettis à l’impôt:
 a.
 
-pour les tabacs … fabriqués en Suisse: les fabricants du produit prêt à la consommation;
+pour les tabacs fabriqués en Suisse: les fabricants du produit
+prêt à la consommation;
 
-b.21 pour les tabacs manufacturés … importés: le débiteur de la
-dette douanière.
+b.21 pour les tabacs manufacturés importés: le débiteur de la dette
+douanière.
 Art. 7
 IV. Succession
 fiscale
@@ -214,16 +216,16 @@ la personne morale qui reprend, avec l’actif et le passif, le
 patrimoine ou l’entreprise d’une autre personne morale.
 
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 RS 631.0
 Abrogée par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
-1er mai 2007 (RS 631.0).
+1er mai 2007 (RO 2007 1411; FF 2004 517).
 Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
+(RO 1996 585; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 
 3
 
@@ -242,9 +244,8 @@ V. Responsabilité solidaire
 concernant
 l’impôt
 
-1 Sont responsables solidairement avec l’assujetti ou le successeur fis-
+1 Sont responsables solidairement avec l’assujetti ou le successeur fiscal:
 
-cal:
 a.
 
 pour l’impôt dû par une personne morale ou une société commerciale sans personnalité juridique qui est dissoute: les personnes chargées de la liquidation, même dans la faillite ou la
@@ -271,7 +272,7 @@ l’assujettissement
 
 a.
 
-pour les tabacs manufacturés … fabriqués en Suisse, dès qu’ils
+pour les tabacs manufacturés fabriqués en Suisse, dès qu’ils
 sont emballés définitivement en vue de la remise au consommateur;
 
 b.23 pour les tabacs manufacturés importés, conformément aux dispositions applicables à la naissance de la dette douanière;
@@ -285,24 +286,24 @@ agréés, au moment où ils quittent l’entrepôt ou y sont utilisés.
 4
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Introduite par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 641.31
 
 Imposition du tabac. LF
 
-2 Lorsque des tabacs manufacturés … fabriqués en Suisse, non embal-
-
-lés définitivement en vue de la remise au consommateur, sont livrés à
-des personnes ou des maisons non inscrites au registre prévu à l’art. 13
-ou sortent de l’entreprise du fabricant pour toute autre destination,
-l’impôt est dû de ce fait par le fabricant dès que la marchandise quitte
+2 Lorsque des tabacs manufacturés fabriqués en Suisse, non emballés
+définitivement en vue de la remise au consommateur, sont livrés à des
+personnes ou des maisons non inscrites au registre prévu à l’art. 13 ou
+sortent de l’entreprise du fabricant pour toute autre destination, l’impôt
+est dû de ce fait par le fabricant dès que la marchandise quitte
 l’entreprise; le taux applicable est celui qui grève le produit fabriqué,
 prêt à la consommation, le plus imposé.
+
 Art. 10
 II. Base de calcul 1 L’impôt est fixé:
 
@@ -322,14 +323,13 @@ autres tabacs manufacturés, ainsi que pour le tabac à mâcher et
 à priser, en pour-cent du prix de vente au détail.25
 
 2 Lorsque le prix de détail contribue à déterminer le taux d’impôt,
-
 celui-ci est fixé, pour les emballages d’assortiments et les emballages
 spéciaux, d’après le prix de l’emballage le plus usuel pour la vente au
 détail. Les termes «emballages d’assortiment» et «emballages spéciaux» sont définis par l’ordonnance du 15 décembre 1969 réglant
 l’imposition du tabac26.
 3 Le prix imprimé par le fabricant ou l’importateur sur les emballages
-
 pour la vente au détail ne peut pas être majoré lors de la vente.27
+
 Art. 11
 III. Calcul de
 l’impôt (tarifs
@@ -338,8 +338,8 @@ d’impôts)
 1 L’impôt grevant les tabacs manufacturés se calcule d’après les tarifs
 
 figurant dans les annexes I à IV.28
-2 En vue du cofinancement des contributions de la Confédération à
 
+2 En vue du cofinancement des contributions de la Confédération à
 l’assurance-vieillesse et survivants, à l’assurance-invalidité ainsi qu’aux
 prestations complémentaires à cette assurance et en vue de l’adaptation
 aux taux d’impôt en vigueur dans la Communauté européenne, le
@@ -351,12 +351,12 @@ Conseil fédéral peut:
 28
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
+(RO 1996 585; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 5
 
@@ -409,6 +409,24 @@ importateurs
 et marchands de
 matières brutes
 
+1 La Direction générale des douanes tient un registre:
+
+a.
+
+des fabricants de tabacs manufacturés;
+
+b.
+
+des importateurs de tabacs manufacturés destinés à la revente;
+
+c.
+
+des importateurs et des marchands de matières brutes, suisses
+ou importées.
+
+2 Est tenu de se faire inscrire dans le registre correspondant: celui qui,
+en Suisse, fabrique industriellement ou importe pour la revente des
+
 29
 30
 31
@@ -417,39 +435,20 @@ matières brutes
 
 6
 
-1 La Direction générale des douanes tient un registre:
-
-a.
-
-des fabricants de tabacs manufacturés …;
-
-b.
-
-des importateurs de tabacs manufacturés … destinés à la
-revente;
-
-c.
-
-des importateurs et des marchands de matières brutes, suisses
-ou importées.
-
 RO 2003 2460
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+1er mars 1996 (RO 1996 585; FF 1995 I 85).
 Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1996 585; FF 1995 I 85).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 641.31
 
 Imposition du tabac. LF
 
-2 Est tenu de se faire inscrire dans le registre correspondant: celui qui,
-
-en Suisse, fabrique industriellement ou importe pour la revente des
-tabacs manufacturés …; celui qui importe des matières brutes ou qui
+tabacs manufacturés; celui qui importe des matières brutes ou qui
 exerce en Suisse le commerce de matières brutes suisses ou importées.
 3 L’inscription a lieu aux conditions suivantes:
 
@@ -464,13 +463,9 @@ les importateurs et les marchands de matières brutes doivent
 avoir leur domicile en Suisse ou un établissement principal
 inscrit en Suisse et déposer un revers conformément à l’art. 14.
 
-4 Tout changement ayant trait à la raison sociale, au domicile person-
-
-nel, au siège de l’entreprise ou à l’activité commerciale doit être
+4 Tout changement ayant trait à la raison sociale, au domicile personnel, au siège de l’entreprise ou à l’activité commerciale doit être
 annoncé à la Direction générale des douanes. Les maisons qui abandonnent leur activité commerciale, leur domicile ou leur siège commercial en Suisse seront radiées du registre.
-5 Le
-
-terme «matières brutes» est défini dans l’ordonnance du
+5 Le terme «matières brutes» est défini dans l’ordonnance du
 15 décembre 1969 réglant l’imposition du tabac34.
 
 Art. 14
@@ -480,12 +475,11 @@ importateurs et
 marchands de
 matières brutes
 
-1 Doivent s’engager par un revers déposé auprès de la Direction géné-
+1 Doivent s’engager par un revers déposé auprès de la Direction générale des douanes:
 
-rale des douanes:
 a.
 
-les fabricants de tabacs manufacturés …:
+les fabricants de tabacs manufacturés:
 à mettre en oeuvre dans leur propre entreprise ou à ne remettre
 qu’à des entreprises inscrites au registre les matières brutes
 qu’ils ont importées ou acquises en Suisse ainsi que les tabacs
@@ -501,16 +495,18 @@ au registre;
 
 c.
 
+les fabricants de tabacs manufacturés, les importateurs de tabacs manufacturés destinés à la revente, ainsi que les marchands et importateurs de matières brutes:
+à observer les prescriptions commerciales établies dans la présente loi et dans l’ordonnance du 15 décembre 1969 réglant
+l’imposition du tabac36.
+
 34
 35
-
-les fabricants de tabacs manufacturés …, les importateurs de
-tabacs manufacturés … destinés à la revente, ainsi que les
-marchands et importateurs de matières brutes:
+36
 
 Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Expression biffée par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
+Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 
 7
 
@@ -518,8 +514,6 @@ Expression biffée par le ch. I de la LF du 19 déc. 2008, avec effet au 1er jan
 
 Impôts
 
-à observer les prescriptions commerciales établies dans la présente loi et dans l’ordonnance du 15 décembre 1969 réglant
-l’imposition du tabac36.
 2 Des numéros de contrôle sont attribués aux personnes assujetties aux
 
 obligations découlant du revers.
@@ -528,7 +522,6 @@ Art. 15
 de contrôle
 
 1 Les fabricants de tabacs manufacturés, les exploitants d’entrepôts
-
 fiscaux agréés, ainsi que les importateurs et marchands de matières
 brutes doivent tenir un contrôle complet, mentionnant aussi les stocks
 et les mutations dans les stocks, contrôle dont les éléments sont fixés
@@ -548,15 +541,11 @@ de la Direction générale des douanes. En outre, les droits de douane
 seront perçus après coup sur la matière brute importée en franchise.
 3 La destruction de matières brutes ainsi que de tabacs manufacturés
 
-… non encore imposés, est subordonnée à une autorisation de la Direction générale des douanes.
+non encore imposés, est subordonnée à une autorisation de la Direction
+générale des douanes.
 Art. 16
 4. Prescriptions
 de commerce
-
-36
-37
-
-8
 
 1 Les
 
@@ -574,14 +563,6 @@ b.
 le numéro du revers ou la raison sociale du fabricant en Suisse
 ou de l’importateur;
 
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-
-641.31
-
-Imposition du tabac. LF
-
 c.
 
 en outre, pour le tabac coupé, le tabac en rouleaux, le tabac à
@@ -591,6 +572,20 @@ contenu.38
 1bis Les indications mentionnées à l’al. 1, let. a et b, ne sont pas exigées
 
 sur les emballages pour la vente au détail de tabacs manufacturés
+37
+38
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+
+641.31
+
+Imposition du tabac. LF
+
 destinés à l’exportation sous surveillance douanière ou au placement
 dans un entrepôt fiscal agréé.39
 2
@@ -612,11 +607,10 @@ tabac coupé, autre que celui à coupe fine: contenu de 1000 gr
 au maximum.
 
 3 …40
-4 Aux
+4 Aux fins de l’application de la présente loi, l’ordonnance du
+15 décembre 1969 réglant l’imposition du tabac41 prévoit que les fabricants et les marchands de tabacs manufacturés peuvent être astreints à
+des obligations supplémentaires.
 
-fins de l’application de la présente loi, l’ordonnance du
-15 décembre 1969 réglant l’imposition du tabac41 prévoit que les fabricants et les marchands de tabacs manufacturés … peuvent être
-astreints à des obligations supplémentaires.
 Art. 17
 II. Détermination 1 Le taux d’impôt applicable aux sortes de cigares et cigarettes fabriet paiement de
 qués en Suisse est fixé à l’avance par la Direction générale des doual’impôt
@@ -628,31 +622,6 @@ l’imposition du tabac43.
 
 l’al. 1 pour les sortes de cigares et de cigarettes qu’un importateur
 importe régulièrement.
-
-38
-39
-40
-41
-42
-43
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010 (RO 2009 5561
-5572; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
-
-9
-
-641.31
-
-Impôts
-
 Art. 18
 2. Montant44
 
@@ -662,6 +631,33 @@ la consommation à la sortie d’un entrepôt fiscal agréé est déterminé au
 vu de la déclaration fiscale que le fabricant ou l’exploitant de
 l’entrepôt fiscal agréé doit présenter mensuellement à la Direction
 générale des douanes.45
+39
+40
+41
+42
+43
+44
+45
+
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010 (RO 2009 5561 ;
+FF 2008 447).
+Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+
+9
+
+641.31
+
+Impôts
+
 2 La déclaration fiscale lie celui qui l’a établie; elle constitue, sous
 
 réserve du résultat de l’examen officiel, la base pour la détermination
@@ -680,6 +676,7 @@ assujettis à l’impôt qui ont fourni des sûretés au sens de l’art. 21, al
 ou 26c, le délai de paiement court jusqu’au dernier jour du second
 mois suivant le jour de l’échéance. L’Administration fédérale des
 douanes (administration des douanes) peut exceptionnellement proroger le délai de paiement. 49
+
 2 L’impôt grevant les importations dans le trafic postal et le trafic
 
 touristique, pour lesquelles l’importateur ne présente pas de déclaration écrite (art. 18, al. 3), ainsi que l’impôt pour lequel il n’existe pas
@@ -691,9 +688,16 @@ IIbis. Intérêts
 1 En cas de retard dans le paiement de l’impôt, un intérêt moratoire est
 
 dû à compter de son exigibilité.
+2 L’administration des douanes doit un intérêt rémunératoire à partir
 
-44
-45
+du moment où elle a perçu un montant à tort ou n’a pas remboursé un
+montant à tort.
+3 Le Conseil fédéral peut prévoir des exceptions à la perception de
+
+l’intérêt moratoire.
+
+4 Le Département fédéral des finances fixe les taux d’intérêt.
+
 46
 47
 48
@@ -703,34 +707,21 @@ dû à compter de son exigibilité.
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
 RS 631.0
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 Imposition du tabac. LF
 
 641.31
-
-2 L’administration des douanes doit un intérêt rémunératoire à partir
-
-du moment où elle a perçu un montant à tort ou n’a pas remboursé un
-montant à tort.
-3 Le Conseil fédéral peut prévoir des exceptions à la perception de
-
-l’intérêt moratoire.
-4 Le Département fédéral des finances fixe les taux d’intérêt.
 
 Art. 21
 III. Sûretés
@@ -745,10 +736,10 @@ résultant ou découlant de l’assujettissement à l’impôt sur le tabac, au
 droit de douane et à la taxe sur la valeur ajoutée.53 Les sûretés ne peuvent être libérées que lorsque l’assujetti a satisfait à toutes ses obligations. Le montant des sûretés est fixé par la Direction générale des
 douanes.
 2 La Confédération a un droit de gage légal sur les tabacs manufacturés
-
 ... pour lesquels les redevances sont dues (droit de gage concernant
 l’impôt sur le tabac). Les prescriptions régissant le gage douanier sont
 applicables par analogie.
+
 Art. 22
 IV. Demande
 de supplément,
@@ -756,7 +747,6 @@ remboursement
 d’office
 
 1 Si, par suite d’une erreur de l’administration des douanes54, un impôt
-
 dû n’a pas été liquidé ou a été liquidé trop bas, ou un remboursement a
 été fixé trop haut, la différence est réclamée, à moins qu’elle ne soit
 prescrite en vertu de l’art. 23.
@@ -768,8 +758,15 @@ Art. 23
 V. Prescription
 
 1 La créance fiscale se prescrit par cinq ans à compter de la fin de
-
 l’année civile durant laquelle elle a pris naissance.55
+2 La prescription ne court pas et, si elle a commencé à courir, elle est
+suspendue pendant la durée d’une procédure de réclamation, de
+recours ou de revision concernant l’assujettissement à l’impôt ou la
+créance fiscale.
+3 La prescription est interrompue chaque fois qu’une personne tenue
+au paiement reconnaît la créance fiscale et chaque fois qu’un acte officiel tendant à recouvrer la créance est porté à la connaissance d’une
+personne tenue au paiement. A chaque interruption un nouveau délai
+de prescription commence à courir.
 
 52
 53
@@ -778,11 +775,11 @@ l’année civile durant laquelle elle a pris naissance.55
 
 RS 631.0
 Nouvelle teneur des phrases selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561 5572; FF 2008 447).
+1er janv. 2010 (RO 2009 5561; FF 2008 447).
 Nouvelle expression selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561 5572; FF 2008 447).
+1er janv. 2010 (RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 11
 
@@ -790,19 +787,10 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1
 
 Impôts
 
-2 La prescription ne court pas et, si elle a commencé à courir, elle est
-
-suspendue pendant la durée d’une procédure de réclamation, de
-recours ou de revision concernant l’assujettissement à l’impôt ou la
-créance fiscale.
-3 La prescription est interrompue chaque fois qu’une personne tenue
-
-au paiement reconnaît la créance fiscale et chaque fois qu’un acte officiel tendant à recouvrer la créance est porté à la connaissance d’une
-personne tenue au paiement. A chaque interruption un nouveau délai
-de prescription commence à courir.
 4 La suspension et l’interruption ont effet à l’égard de toutes les per-
 
 sonnes tenues au paiement.
+
 5 La créance fiscale se prescrit dans tous les cas par quinze ans à
 
 compter de la fin de l’année civile durant laquelle elle a pris naissance.56
@@ -810,10 +798,9 @@ Art. 24
 VI. Remboursement et remise
 1. Remboursement57
 
-1 L’impôt
-
-grevant les tabacs manufacturés fabriqués en Suisse et
+1 L’impôt grevant les tabacs manufacturés fabriqués en Suisse et
 importés est remboursé à l’assujetti:
+
 a.
 
 pour les tabacs manufacturés exportés vers le territoire douanier étranger sous surveillance douanière et par les bureaux de
@@ -833,31 +820,11 @@ pour les tabacs manufacturés qui ont été manifestement
 détruits ou rendus inutilisables, par force majeure ou fortuitement, dans l’entreprise du fabricant ou de l’importateur.58
 
 2 Le délai pour présenter les demandes de remboursement ainsi que la
-
 procédure sont fixés dans l’ordonnance du 15 décembre 1969 réglant
 l’imposition du tabac59.
 3 L’impôt remboursé est de nouveau dû lors de la réimportation de
 
-tabacs manufacturés … exportés.
-56
-57
-58
-59
-
-12
-
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
-
-641.31
-
-Imposition du tabac. LF
-
+tabacs manufacturés exportés.
 Art. 2560
 2. Remise
 
@@ -866,8 +833,30 @@ Art. 2560
 rés fabriqués en Suisse et importés:
 a.
 
+56
+57
+58
+59
+60
+
+12
+
 pour les tabacs manufacturés qui ont été manifestement
 détruits ou rendus inutilisables, par force majeure ou fortuitement, dans un entrepôt fiscal agréé;
+
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+
+641.31
+
+Imposition du tabac. LF
 
 b.
 
@@ -887,12 +876,11 @@ traitement,
 gestion
 
 1 Les fabricants et les importateurs de tabacs manufacturés offrant les
-
 sûretés requises sont autorisés à fabriquer, traiter et gérer des tabacs
 manufacturés en suspension d’impôt dans un entrepôt fiscal agréé.
 2 Par gestion, on entend notamment la réception, l’entreposage et la
-
 préparation en vue de l’expédition.
+
 Art. 26a64
 II. Autorisation
 
@@ -911,14 +899,7 @@ des dépôts francs.
 Conseil fédéral fixe les conditions régissant la création et
 l’exploitation d’entrepôts fiscaux agréés; l’administration des douanes
 octroie l’autorisation.
-
 3 L’autorisation est retirée dans les cas suivants:
-
-60
-61
-62
-63
-64
 
 a.
 
@@ -928,15 +909,27 @@ b.
 
 l’exploitant de l’entrepôt fiscal agréé n’observe pas les engagements auxquels il a souscrit en vertu de la présente loi.
 
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+Art. 26b65
+III. Surveillance
+
+61
+62
+63
+64
+65
+
+Les entrepôts fiscaux agréés sont soumis à la surveillance de
+l’administration des douanes.
+
 RS 631.0
 Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
 
 13
 
@@ -944,13 +937,7 @@ Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv.
 
 Impôts
 
-Art. 26b65
-III. Surveillance
-
-Les entrepôts fiscaux agréés sont soumis à la surveillance de
-l’administration des douanes.
 Art. 26c66
-
 IV. Sûretés
 
 Les exploitants d’entrepôts fiscaux agréés fournissent des sûretés au
@@ -993,26 +980,6 @@ douane.
 
 douanes chaque expédition de tabacs manufacturés non imposés.
 
-65
-66
-67
-68
-
-14
-
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-
-641.31
-
-Imposition du tabac. LF
-
 Section 6
 
 Tabac indigène69
@@ -1022,11 +989,34 @@ I. Fixation
 des prix de
 production
 
+66
+67
+68
+69
+70
+
+14
+
 Le Conseil fédéral fixe, après avoir entendu les milieux intéressés, les
 prix de production en fonction des variétés et qualités, ainsi que les
+
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I 31 de la LF du 9 oct. 1992 sur la réduction d’aides
+financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325).
+
+641.31
+
+Imposition du tabac. LF
+
 suppléments résultant des frais de réception du tabac et de sa fermentation.
 Art. 28
-
 II. Prise en
 charge par les
 fabricants de
@@ -1038,7 +1028,9 @@ prévention du
 tabagisme71
 
 1 L’ordonnance du 15 décembre 1969 réglant l’imposition du tabac72
+
 statue sur le transfert du tabac indigène aux fabricants de tabacs manufacturés.
+
 2 Le Conseil fédéral peut:
 
 a.
@@ -1055,12 +1047,16 @@ c.74 astreindre les fabricants et les importateurs de cigarettes et de
 tabac à coupe fine à verser une taxe de même montant dans un
 fonds de prévention du tabagisme.75
 3 Le fonds de financement visé à l’al. 2, let. b, est géré par la Société
-
 coopérative pour l’achat du tabac indigène et placé sous la surveillance
 de la Direction générale des douanes.76
+4 Le fonds de prévention du tabagisme visé à l’al 2, let. c, est géré par
+une organisation de prévention et placé sous la surveillance de l’Office
+fédéral de la santé publique, en collaboration avec l’Office fédéral du
+sport.77
 
-69
-70
+Art. 29
+III. Collaboration des cantons
+et d’organismes
 71
 72
 73
@@ -1068,23 +1064,25 @@ de la Direction générale des douanes.76
 
 75
 76
+77
+
+Le Conseil fédéral peut faire appel à la collaboration des cantons et
+d’organismes économiques. Toute personne appelée à collaborer est
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I 31 de la LF du 9 oct. 1992 sur la réduction d’aides
-financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Voir actuellement l'O du 14 oct. 2009 sur l’imposition du tabac (RS 641.311).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Introduite par le ch. I de la LF du 21 mars 2003 (RO 2003 2460; FF 2002 2553).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
+1er mars 1996 (RO 1996 585; FF 1995 I 85).
 Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
+Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
 
 15
 
@@ -1092,17 +1090,6 @@ Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv.
 
 Impôts
 
-4 Le fonds de prévention du tabagisme visé à l’al 2, let. c, est géré par
-
-une organisation de prévention et placé sous la surveillance de l’Office
-fédéral de la santé publique, en collaboration avec l’Office fédéral du
-sport.77
-Art. 29
-III. Collaboration des cantons
-et d’organismes
-
-Le Conseil fédéral peut faire appel à la collaboration des cantons et
-d’organismes économiques. Toute personne appelée à collaborer est
 soumise, en ce qui concerne le secret professionnel, aux dispositions
 applicables aux fonctionnaires fédéraux.
 
@@ -1113,7 +1100,6 @@ Art. 3079
 
 l’impôt a été remboursé ou remis à tort, l’administration des
 douanes en réclame la restitution.
-
 2 Le droit à la restitution se prescrit par cinq ans à compter du moment
 
 où l’administration des douanes a eu connaissance de ce droit, mais au
@@ -1139,28 +1125,8 @@ notification.
 des douanes; elle doit contenir des conclusions précises et énoncer les
 faits servant à la motiver. Les moyens de preuve doivent être indiqués
 dans la réclamation et, dans la mesure du possible, y être joints.
-77
-78
-79
-80
-
-16
-
-Introduit par le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-
-641.31
-
-Imposition du tabac. LF
 
 3 Lorsqu’une réclamation est recevable quant à la forme, la Direction
-
 générale des douanes revoit sa décision sans être liée par les conclusions présentées.
 4 La procédure de réclamation est poursuivie nonobstant le retrait de la
 
@@ -1168,6 +1134,24 @@ réclamation s’il y a des indices que la décision attaquée n’est pas confo
 5 La décision sur réclamation doit être motivée et indiquer les voies de
 
 droit.
+
+78
+79
+80
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+
+641.31
+
+Imposition du tabac. LF
+
 Art. 3281
 II. Recours
 douanier
@@ -1190,39 +1174,14 @@ Art. 3586
 d’impôt
 
 1 Est puni d’une amende de 30 000 francs au plus ou, s’il en résulte un
-
 montant supérieur, du quintuple au plus de l’impôt soustrait ou de
 l’avantage illicite, quiconque, intentionnellement ou par négligence,
 pour se procurer ou procurer à un tiers un avantage:
-a.
 
-81
-82
-83
-84
-85
-86
+a.
 
 soustrait à la Confédération des impôts grevant les tabacs
 manufacturés;
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
-RS 631.0
-Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-
-17
-
-641.31
-
-Impôts
 
 b.
 
@@ -1235,28 +1194,47 @@ c.
 obtient indûment un remboursement ou une remise de l’impôt,
 ou un autre avantage illicite en matière fiscale.
 
-2 L’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal admi-
-
-nistratif (DPA)87 est réservé.
+2 L’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)87 est réservé.
 3 En
 
 cas de circonstances aggravantes, le montant maximal de
 l’amende est augmenté de moitié. Une peine privative de liberté d’un
 an au plus peut également être prononcée.
-Art. 3688
 
+81
+82
+83
+84
+85
+86
+87
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+RS 631.0
+Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Abrogé par le ch. I de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+RS 313.0
+
+17
+
+641.31
+
+Impôts
+
+Art. 3688
 3. Mise en péril
 de l’impôt
 
-87
-88
-
-18
-
-1 Est puni d’une amende de 20 000 francs au plus quiconque, inten-
-
-tionnellement ou par négligence, met en péril l’exécution régulière des
+1 Est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement ou par négligence, met en péril l’exécution régulière des
 dispositions relatives à l’impôt sur les tabacs manufacturés:
+
 a.
 
 en ne satisfaisant pas à l’obligation de s’annoncer comme
@@ -1290,14 +1268,6 @@ en remettant des matières brutes pour la fabrication industrielle
 de tabacs manufacturés à des personnes ou des maisons non
 inscrites au registre;
 
-RS 313.0
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-
-641.31
-
-Imposition du tabac. LF
-
 g.
 
 en cédant ou en utilisant des matières brutes à des fins autres
@@ -1310,19 +1280,32 @@ en vendant des tabacs manufacturés au-dessus du prix indiqué
 sur l’emballage de vente au détail.
 
 2 Les art. 14 à 16 DPA89 sont réservés.
-3 En
-
-cas de circonstances aggravantes, le montant maximal de
+3 En cas de circonstances aggravantes, le montant maximal de
 l’amende est augmenté de moitié. Une peine privative de liberté d’un
 an au plus peut également être prononcée.
-
 4 Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite
 
 pénale selon l’art. 285 du code pénal90 est réservée.
+
+88
+89
+90
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+RS 313.0
+RS 311.0
+
+641.31
+
+Imposition du tabac. LF
+
 Art. 3791
 4. Recel fiscal
 
-Celui qui acquiert, reçoit en don ou en gage, prend sous sa garde, dissimule, écoule ou aide à écouler des tabacs manufacturés … alors qu’il
+Celui qui acquiert, reçoit en don ou en gage, prend sous sa garde, dissimule, écoule ou aide à écouler des tabacs manufacturés alors qu’il
 sait ou doit présumer que l’impôt a été soustrait, encourra la peine
 applicable à l’auteur de l’infraction.
 Art. 3892
@@ -1349,40 +1332,35 @@ Art. 39
 de prescription
 d’ordre
 
-89
-90
-91
-92
-93
-
 1 Celui qui contrevient aux dispositions réglant le commerce,
-
 celui qui, en qualité de fabricant, importateur ou marchand de matière
 brute, inscrit au registre, omet d’annoncer un changement de la raison
 de commerce, du domicile personnel, du siège social ou de l’activité
 commerciale,
 
-RS 313.0
-RS 311.0
+celui qui contrevient d’une autre manière à une prescription de la présente loi ayant trait à l’imposition des tabacs manufacturés, à une
+ordonnance d’exécution, à une instruction d’ordre général édictée en
+application d’une de ces dispositions, ou à une décision qui lui est
+signifiée sous menace de la peine prévue au présent article,
+sera puni de l’amende jusqu’à 5000 francs.
+2 Est aussi punissable celui qui aura agi par négligence.
+
+91
+92
+93
+
 Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
+(RO 1974 1857; FF 1971 I 1017).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 Introduit par selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 19
 
 641.31
 
 Impôts
-
-celui qui contrevient d’une autre manière à une prescription de la présente loi ayant trait à l’imposition des tabacs manufacturés …, à une
-ordonnance d’exécution, à une instruction d’ordre général édictée en
-application d’une de ces dispositions, ou à une décision qui lui est
-signifiée sous menace de la peine prévue au présent article,
-sera puni de l’amende jusqu’à 5000 francs.
-2 Est aussi punissable celui qui aura agi par négligence.
 
 Art. 4094
 6bis. Infractions
@@ -1396,7 +1374,7 @@ DPA95 implique des mesures d’instruction hors de proportion par
 rapport à la peine encourue, l’autorité peut renoncer à poursuivre ces
 personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
-4196
+Art. 4196
 Art. 4297
 
 7. Concours
@@ -1411,35 +1389,10 @@ II. Droit
 applicable
 
 1 Les infractions sont poursuivies et jugées conformément à la présente
-
 loi et à la DPA99.
 2 L’autorité ayant compétence pour poursuivre et juger est l’adminis-
 
 tration des douanes.
-
-94
-95
-96
-97
-98
-99
-
-20
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-RS 313.0
-Abrogé par le ch. 9 de l’annexe au DPA (RS 313.0).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-RS 313.0
-
-641.31
-
-Imposition du tabac. LF
-
 Art. 43a100
 IIbis. Prescription
 de l’action
@@ -1447,18 +1400,45 @@ pénale
 
 La prescription de l’action pénale au sens de l’art. 11, al. 2, DPA101
 s’applique à toutes les infractions fiscales.
-Art. 44
 
 III. Mesures
 
 1 Dans les cas graves de soustraction ou de mise en péril de l’impôt ou
 
-de fraude fiscale, commises dans une exploitation, la Direction générale des douanes peut ordonner, pour une durée de cinq ans au maximum, la radiation de l’exploitation du registre des fabricants, importateurs ou marchands de matières brutes, ou refuser l’inscription dans ce
-registre.
-2 Dans les cas graves d’obtention illicite d’une contribution ou de resti-
+Art. 44
+de fraude fiscale, commises dans une exploitation, la Direction générale des douanes peut ordonner, pour une durée de cinq ans au maximum, la radiation de l’exploitation du registre des fabricants, importa-
 
-tution éludée, la Direction générale des douanes peut priver de contributions l’auteur et l’entreprise qu’il représente pour une durée de cinq
+94
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+95
+RS 313.0
+96
+Abrogé par le ch. 9 de l’annexe au DPA (RO 1974 1857; FF 1971 I 1017).
+97
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+98
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+99
+RS 313.0
+100 Introduit par selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+101 RS 313.0
+
+20
+
+641.31
+
+Imposition du tabac. LF
+
+teurs ou marchands de matières brutes, ou refuser l’inscription dans ce
+registre.
+2 Dans les cas graves d’obtention illicite d’une contribution ou de restitution éludée, la Direction générale des douanes peut priver de contributions l’auteur et l’entreprise qu’il représente pour une durée de cinq
 ans au maximum.
+
 Art. 44bis 102
 IV. Montant de
 l’amende
@@ -1473,38 +1453,10 @@ Art. 45104
 I. Tarif des droits
 sur le tabac
 
-100
-101
-102
-103
-104
-105
-
 Le tarif des droits sur le tabac est prévu au chapitre 24 du tarif général
 annexé à la loi du 9 octobre 1986 sur le tarif des douanes105.
-
-Introduit par selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-RS 313.0
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
-(RO 1996 585 588; FF 1995 I 85).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
-RS 632.10. Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications
-officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés au RO.
-Le texte de ces modifications peut être consulté auprès de la Direction générale des
-douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général qui est
-disponible sur l’Internet www.ezv.admin.ch.
-
-21
-
-641.31
-
-Impôts
-
 Art. 46
+
 II. Abrogation
 des dispositions
 légales
@@ -1524,6 +1476,37 @@ le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur
 Art. 47108
 III. …
 
+102
+103
+104
+105
+
+106
+107
+108
+
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er mars 1996
+(RO 1996 585; FF 1995 I 85).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er janv. 2010
+(RO 2009 5561; FF 2008 447).
+RS 632.10. Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications
+officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés au RO.
+Le texte de ces modifications peut être consulté auprès de la Direction générale des
+douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général qui est
+disponible sur l’Internet www.ezv.admin.ch.
+RS 831.10
+RO 1964 277
+Abrogé par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
+1er mai 2007 (RO 2007 1411; FF 2004 517).
+
+21
+
+641.31
+
+Impôts
+
 Art. 48
 IV. Entrée en
 vigueur
@@ -1532,17 +1515,11 @@ et exécution
 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il édicte les dispositions d’exécution nécessaires.
 Date de l’entrée en vigueur: 1er janvier 1970109
 
-106
-107
-108
-
-RS 831.10
-RO 1964 277
-Abrogé par le ch. 8 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
-1er mai 2007 (RS 631.0).
-109 ACF du 7 août 1969 (RO 1969 685)
+109
 
 22
+
+ACF du 7 août 1969
 
 Imposition du tabac – LF
 
@@ -1551,9 +1528,12 @@ Annexe I110
 (art. 11, al. 1)
 
 Tarif d’impôt pour les cigarettes
-L’impôt111 se monte à 9,923 centimes par pièce et à 25 % du prix de vente au détail,
-mais au moins à 17,298 centimes par pièce.
+L’impôt se monte à 11,494 centimes par pièce et à 25 % du prix de vente au détail,
+mais au moins à 20,244 centimes par pièce.
 Remarques
+
+110
+
 1.
 
 L’augmentation de 80 % que peut décider le Conseil fédéral en vertu de
@@ -1564,14 +1544,9 @@ l’art. 11, al. 2, let. a, s’applique à la part d’impôt par pièce et au 
 Le taux d’imposition global par 1000 pièces, résultant de l’élément spécifique relatif au nombre de pièces et de l’élément proportionnel relatif au prix
 de vente au détail, doit être arrondi aux cinq centimes supérieurs. Les fractions de centime ne comptent pas.
 
-110
-
-Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561 5572; FF 2008 447).
-111 Conformément à l’art. 11 al. 2, le Conseil fédéral a augmenté le taux de cet impôt figurant
-anciennement à l’annexe IV, à 10,942 centimes par pièce et 25 % du prix de vente au
-détail, mais au minimum à 19,067 centimes par pièce selon l’art. 2 de l’O du
-24 sept. 2004, dans la teneur du 26 nov. 2008 (voir RO 2008 5733; RS 641.310).
+Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008 (RO 2009 5561;
+FF 2008 447). Mise à jour selon l’art. 1 de l’O du 24 sept. 2010 modifiant le tarif d’impôt
+pour les cigarettes, en vigueur depuis le 1er oct. 2010 (RO 2010 4279).
 
 23
 
@@ -1579,14 +1554,14 @@ détail, mais au minimum à 19,067 centimes par pièce selon l’art. 2 de l’O
 
 Impôts
 
-Annexe II112
+Annexe II111
 (art. 11, al. 1)
 
 Tarif d’impôt pour les cigares et les cigarillos
 L’impôt se monte à 0,36 centime par pièce et à 1 % du prix de vente au détail.
 Remarques
 
-112
+111
 
 24
 
@@ -1602,13 +1577,13 @@ Le taux d’imposition global par 1000 pièces, résultant de l’élément spé
 de vente au détail, doit être arrondi aux cinq centimes supérieurs. Les fractions de centime ne comptent pas.
 
 Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561 5572; FF 2008 447).
+1er janv. 2010 (RO 2009 5561; FF 2008 447).
 
 641.31
 
 Imposition du tabac – LF
 
-Annexe III113
+Annexe III112
 (art. 11, al. 1)
 
 Tarif d’impôt pour le tabac à coupe fine
@@ -1616,7 +1591,7 @@ L’impôt se monte à 30 fr. 00 par kg et à 25 % du prix de vente au détail, 
 50 fr. 00 au moins par kg.
 Remarques
 
-113
+112
 
 1.
 
@@ -1632,7 +1607,7 @@ prix de vente au détail, doit être arrondi aux cinq centimes supérieurs. Les
 fractions de centime ne comptent pas.
 
 Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561 5572; FF 2008 447).
+1er janv. 2010 (RO 2009 5561; FF 2008 447).
 
 25
 
@@ -1640,7 +1615,7 @@ Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depu
 
 Impôts
 
-Annexe IV114
+Annexe IV113
 (art. 11, al. 1)
 
 Tarif d’impôt pour le tabac à fumer autre que le tabac
@@ -1659,23 +1634,23 @@ manufacturés (tabac en rouleaux, rognures de cigares et autres):
 pour le tabac à mâcher et à priser:
 à 5 % du prix de vente au détail.
 
-114
+113
 
 26
 
 Nouvelle teneur selon le ch. II al. 1 de la LF du 19 déc. 2008, en vigueur depuis le
-1er janv. 2010 (RO 2009 5561 5572; FF 2008 447).
+1er janv. 2010 (RO 2009 5561; FF 2008 447).
 
 641.31
 
 Imposition du tabac – LF
 
-Annexe V115
+Annexe V114
 
-115
+114
 
 Abrogée par le ch. II al. 2 de la LF du 19 déc. 2008, avec effet au 1er janv. 2010
-(RO 2009 5561 5572; FF 2008 447).
+(RO 2009 5561; FF 2008 447).
 
 27
 
