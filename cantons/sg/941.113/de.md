@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75539/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/75541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "pdf"
 ---
@@ -103,44 +103,44 @@ Art. 9.17
 Die erste Kammer (Schätzungen im landwirtschaftlichen Bereich,
 Landwirtschaft und Jagd) entscheidet über Rekurse und Beschwerden gegen:
 a) Verfügungen und Einspracheentscheide der für den Vollzug des
-Bundesgesetzes über die landwirtschaftliche Pacht18 zuständigen Behörde;
+Bundesgesetzes über die landwirtschaftliche Pacht zuständigen Behörde;
 b) Verfügungen nach Art. 80 und 86 des Bundesgesetzes über das bäuerliche
-Bodenrecht19;
-c) Verfügungen der Landwirtschaftlichen Kreditkasse des Kantons St.Gallen
-und der Landwirtschaftlichen Bürgschaftsgenossenschaft des Kantons
-St.Gallen betreffend den Vollzug der Vorschriften über Investitionskredite
-und Betriebshilfe in der Landwirtschaft20;
+Bodenrecht;
+c) Verfügungen der Landwirtschaftlichen Kreditgenossenschaft des Kantons
+St.Gallen und der Landwirtschaftlichen Bürgschaftsgenossenschaft des
+Kantons St.Gallen betreffend den Vollzug der Vorschriften über
+Investitionskredite und Betriebshilfe in der Landwirtschaft;
 d) Verfügungen des Amtes für Gesundheits- und Verbraucherschutz
-betreffend Entschädigungen für ungeniessbares Fleisch nach Art. 17 lit. b
-des Veterinärgesetzes21 und Art. 81bis der Tierseuchenverordnung22;
-e) ...
+betreffend Entschädigungen für ungeniessbares Fleisch nach Art. 17
+Bst. b des Veterinärgesetzes18 und Art. 81bis der
+Tierseuchenverordnung19;
+e) ...;
 f) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
 Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des
-Steuergesetzes23, soweit es sich um Grundstücke nach Art. 58 des
-Steuergesetzes 24 handelt;
+Steuergesetzes20, soweit es sich um Grundstücke nach Art. 58 des
+Steuergesetzes 21 handelt;
 g) Entscheide des Gemeinderates betreffend Ermittlung landwirtschaftlich
 genutzter Flächen;
 h) Einspracheentscheide der Meliorationskommission nach Art. 47 Abs. 1
-des Meliorationsgesetzes25;
-i) ...
+des Meliorationsgesetzes22;
+i) ...;
 k) Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz
 über die Melioration der Rheinebene und die Errichtung eines
-Arbeitsbeschaffungskontos26;
+Arbeitsbeschaffungskontos23;
 l) erstinstanzliche Entscheide der Wildschadenkommission nach Art. 55
-Abs. 1 des Jagdgesetzes27.
+Abs. 1 des Jagdgesetzes24.
 c) zweite Kammer
-Art. 10.28
-1
-Die zweite Kammer (Schätzungen im nichtlandwirtschaftlichen Bereich und
+Art. 10.25
+1 Die zweite Kammer (Schätzungen im nichtlandwirtschaftlichen Bereich und
 in Enteignungssachen) entscheidet über Rekurse gegen:
 a) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
 Verfügungen über Grundstückwerte nach Art. 178 bis Abs. 1 des
-Steuergesetzes29 soweit es sich nicht um Grundstücke nach Art. 58 des
-Steuergesetzes30 handelt;
+Steuergesetzes26 soweit es sich nicht um Grundstücke nach Art. 58 des
+Steuergesetzes27 handelt;
 b) Verfügungen und Entscheide der Schätzungskommission bei
-Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 lit. b und Art.
 
-122 Abs. 2 des Baugesetzes 31;
+Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 lit. b und Art.
+122 Abs. 2 des Baugesetzes 28;
 c) ...
 d) Verfügungen und Entscheide der Schätzungskommission für
 Enteignungen;
@@ -149,87 +149,87 @@ e) ...
 d) dritte Kammer
 Art. 11.
 1
-Die dritte Kammer (Schätzungen nach dem Strassengesetz 32 und nach dem
-Wasserbaugesetz33) entscheidet über Rekurse gegen: 34
-a)35 Entscheide der zuständigen Gemeindebehörde oder der
+Die dritte Kammer (Schätzungen nach dem Strassengesetz 29 und nach dem
+Wasserbaugesetz30) entscheidet über Rekurse gegen: 31
+a)32 Entscheide der zuständigen Gemeindebehörde oder der
 Schätzungskommission im Kostenverlegungsverfahren nach
-Strassengesetz36;
-37
-b)
+Strassengesetz33;
+b)34
 c) Entscheide der Schätzungskommission oder des Gemeinderates nach Art.
 8 Abs. 4, Art. 13, 21 Abs. 1, Art. 22, 29 Abs. 1 und Art. 32 Abs. 2 des
-Wasserbaugesetzes38.
+Wasserbaugesetzes35.
 Abteilung III
-Art. 12.39
+Art. 12.36
 1 Der Abteilung III (Arbeitnehmerschutz, Berufsbildung und Sozialhilfe)
 gehören ein hauptamtlicher und zwei nebenamtliche Richter an.
 2
 Die Abteilung entscheidet über Rekurse gegen:
-a) Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes40
+a) Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes37
 zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die
 Arbeits- und Ruhezeit, den Sonderschutz der jugendlichen und weiblichen
 Arbeitnehmer und die Betriebsordnung;
-b) Verfügungen der zum Vollzug des Bundesgesetzes über die Heimarbeit41
+b) Verfügungen der zum Vollzug des Bundesgesetzes über die Heimarbeit38
 zuständigen Stelle;
 c) Verfügungen des Amtes für Berufsbildung gegenüber Lehrbetrieben und
 Lehrlingen;
-d) Verfügungen auf Rückerstattung finanzieller Sozialhilfe42.
+d) Verfügungen auf Rückerstattung finanzieller Sozialhilfe39.
 Abteilung IV
-Art. 13.43
+Art. 13.40
 1
 Der Abteilung IV (Verkehr) gehören ein hauptamtlicher und zwei
 nebenamtliche Richter an.
 2 Die Abteilung entscheidet über Rekurse gegen:
 a) Verfügungen der für den Vollzug der Vorschriften der
-Strassenverkehrsgesetzgebung44 über Fahrzeuge und Fahrzeugführer
+Strassenverkehrsgesetzgebung41 über Fahrzeuge und Fahrzeugführer
 zuständigen Behörden;
 b) Verfügungen der für den Vollzug der Vorschriften der
-Schifffahrtsgesetzgebung45 über Schiffe und Schiffsführer zuständigen
+Schifffahrtsgesetzgebung42 über Schiffe und Schiffsführer zuständigen
 Behörden.
 Abteilung V
-Art. 14.46
+Art. 14.43
 1
 Der Abteilung V (fürsorgerische Freiheitsentziehung und
 vormundschaftliche Massnahmen) gehören ein hauptamtlicher Richter und 24
 bis 30 Fachrichter an.
-2
-Die Abteilung entscheidet über Anfechtungen:
+2 Die Abteilung entscheidet über Anfechtungen:
 a) der fürsorgerischen Freiheitsentziehung nach Art. 314a, 397a bis 397f,
-405a und 406 des Schweizerischen Zivilgesetzbuches47;
+405a und 406 des Schweizerischen Zivilgesetzbuches44;
 b) der Bevormundung, Verbeiratung und Verbeiständung von Erwachsenen
 nach Art. 369 bis 372 und 392 bis 395 des Schweizerischen
-Zivilgesetzbuches48.
+Zivilgesetzbuches45.
 Abteilung VI
-Art. 14bis.49
-1 Der Abteilung VI (Zwangsmassnahmen im Ausländerrecht) gehören drei
+Art. 14bis.46
+1
+Der Abteilung VI (Zwangsmassnahmen im Ausländerrecht) gehören drei
 hauptamtliche Richter an.
 2
 Die nebenamtlichen Richter sind Ersatzrichter.
 Besetzung
-Art. 15.50
+Art. 15.47
 1
 Die Abteilungen und die Kammern sprechen Recht in der Besetzung von
 drei Mitgliedern.
-2 Vorbehalten sind Einzelrichter- und Präsidialentscheide in den gesetzlich
+2
+Vorbehalten sind Einzelrichter- und Präsidialentscheide in den gesetzlich
+
 vorgesehenen Fällen.
-
 3
-
 In der Abteilung VI entscheidet ein hauptamtlicher Richter als Einzelrichter.
 
 Ersatzrichter
 Art. 16.
-1
-Ersatzrichter sind:
+1 Ersatzrichter sind:
 a) die Richter und die Fachrichter der übrigen Abteilungen und Kammern;
-b) die Mitglieder des Versicherungsgerichtes.51
+b) die Mitglieder des Versicherungsgerichtes.48
 2
-Die Ernennung ausserordentlicher Ersatzrichter durch die Regierung 52
-bleibt vorbehalten.53
+Die Ernennung ausserordentlicher Ersatzrichter durch die Regierung 49
+bleibt vorbehalten.50
 Verwaltungsausschuss
-Art. 17.54
-1 Die hauptamtlichen Richter bilden den Verwaltungsausschuss.
-2 Der Verwaltungsausschuss:
+Art. 17.51
+1
+Die hauptamtlichen Richter bilden den Verwaltungsausschuss.
+2
+Der Verwaltungsausschuss:
 a) unterbreitet an der konstituierenden Sitzung je einen Vorschlag für die
 Zuteilung des Vorsitzes an die hauptamtlichen Richter und für die
 Zuteilung der nebenamtlichen Richter an die Abteilungen und Kammern;
@@ -246,14 +246,14 @@ h) unterbreitet Anträge zum Voranschlag;
 i) verwaltet die zur Verfügung stehenden Kredite und entscheidet über
 Erlassgesuche.
 Abteilungspräsident
-Art. 18.55
+Art. 18.52
 1
 Der Abteilungspräsident:
 a) führt die Geschäfte der Abteilung oder der Kammer;
-b) erlässt Präsidialentscheide und -verfügungen 56;
+b) erlässt Präsidialentscheide und -verfügungen 53;
 c) bestimmt die Besetzung der Abteilung oder der Kammer;
-d) bezeichnet die amtlich zu veröffentlichenden Entscheide. 57
-e) beurteilt als Einzelrichter Zwangsmassnahmen im Ausländerrecht 58
+d) bezeichnet die amtlich zu veröffentlichenden Entscheide. 54
+e) beurteilt als Einzelrichter Zwangsmassnahmen im Ausländerrecht 55
 Präsident des Gesamtgerichtes
 Art. 19.
 1
@@ -269,8 +269,8 @@ Verwaltungsausschuss vorbehalten sind.
 Gerichtsschreiber
 Art. 20.
 1
-Der Gerichtsschreiber erfüllt die ihm vom Gerichtsgesetz 59 übertragenen
-Aufgaben60.
+Der Gerichtsschreiber erfüllt die ihm vom Gerichtsgesetz 56 übertragenen
+Aufgaben57.
 2
 Er wird von den Abteilungspräsidenten zur Mitarbeit beigezogen.
 Gesamtgerichtsschreiber
@@ -280,13 +280,14 @@ Der Gesamtgerichtsschreiber:
 a) leitet die Gerichtskanzlei;
 b) ist für das Rechnungswesen verantwortlich;
 c) hat im Verwaltungsausschuss beratende Stimme und führt das Protokoll;
-d)61 vollzieht die ihm vom Verwaltungsausschuss übertragenen Aufgaben.
+d)58 vollzieht die ihm vom Verwaltungsausschuss übertragenen Aufgaben.
 Aufhebung bisherigen Rechts
 Art. 22.
 1
 Die Verordnung über Organisation und Geschäftsgang der
-Verwaltungsrekurskommission vom 6. Juni 196662 wird aufgehoben.
-Art. 23. 63
+Verwaltungsrekurskommission vom 6. Juni 196659 wird aufgehoben.
+Art. 23. 60
+
 1
 
 Vollzugsbeginn
@@ -306,7 +307,8 @@ Oktober 1995, nGS 30-129; Art. 13 GWV vom 12. März 1996, nGS 31-45
 Art. 25 VGS vom 5. Dezember 2000, nGS 36-23 (sGS 814.11); III. Nachtrag
 vom 16. Januar 2001, nGS 36-27; IV. Nachtrag vom 10. August 2004, nGS
 39-95; Abschnitt II Ziff. 71 des VI. Nachtrags zum GeschR vom 30. Oktober
-2007, nGS 42-101 (sGS 141.3).
+2007, nGS 42-101 (sGS 141.3); Abschnitt II Ziff. 3 des III. Nachtrags zur
+LaV vom 17. August 2010, nGS 45-94 (sGS 610.11).
 2 Fassung gemäss II. Nachtrag.
 3 sGS 941.1.
 4 Fassung gemäss IV. Nachtrag.
@@ -323,60 +325,68 @@ Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 14 sGS 811.1.
 15 Fassung gemäss III. Nachtrag.
 16 Fassung gemäss IV. Nachtrag.
-17 Geändert durch VI. Nachtrag zum GeschR.
-18 SR 221.213.2.
-19 SR 211.412.11.
-20 eidgV über die Betriebshilfe als soziale Begleitmassnahme in der
-Landwirtschaft vom 7. Dezember 1998, SR 914.11; GRB über die
-Beteiligung des Kantons an einer st.gallischen Hilfs- und
-Bürgschaftsgenossenschaft für notleidende Kleinbauern, sGS 611.55; VV zu
-den Vorschriften über Investitionskredite und Betriebshilfe in der
-Landwirtschaft, sGS 611.78.
-21 sGS 643.1.
-22 sGS 643.12.
-23 sGS 811.1.
-24 sGS 811.1.
-25 sGS 633.1.
-26 sGS 633.3.
-27 sGS 853.1.
-28 Fassung gemäss III. Nachtrag.
-29 sGS 811.1.
-30 sGS 811.1.
-31 sGS 731.1.
-32 sGS 732.1.
-33 sGS 734.11.
-34 Fassung des Ingresses gemäss II. Nachtrag.
-35 Fassung gemäss II. Nachtrag.
-36 sGS 732.1.
-37 Aufgehoben durch II. Nachtrag.
-38 sGS 734.11.
-39 Fassung gemäss IV. Nachtrag.
-40 SR 822.11.
-41 SR 822.31.
-42 Art. 21 SHG, sGS 381.1.
-43 Fassung gemäss IV. Nachtrag.
-44 Siehe namentlich eidg Strassenverkehrsgesetz vom 19. Dezember 1958,
+17 Geändert durch III. Nachtrag LaV, sGS 610.11.
+18 sGS 643.1.
+19 sGS 643.12.
+20 sGS 811.1.
+21 sGS 811.1.
+22 sGS 633.1.
+23 sGS 633.3.
+24 sGS 853.1.
+25 Fassung gemäss III. Nachtrag.
+26 sGS 811.1.
+27 sGS 811.1.
+28 sGS 731.1.
+29 sGS 732.1.
+30 sGS 734.11.
+31 Fassung des Ingresses gemäss II. Nachtrag.
+32 Fassung gemäss II. Nachtrag.
+33 sGS 732.1.
+34 Aufgehoben durch II. Nachtrag.
+35 sGS 734.11.
+36 Fassung gemäss IV. Nachtrag.
+37 SR 822.11.
+38 SR 822.31.
+39 Art. 21 SHG, sGS 381.1.
+40 Fassung gemäss IV. Nachtrag.
+41 Siehe namentlich eidg Strassenverkehrsgesetz vom 19. Dezember 1958,
 SR 741.01.
-45 Siehe namentlich eidg Transportgesetz, SR 742.40; eidgV über die
+42 Siehe namentlich eidg Transportgesetz, SR 742.40; eidgV über die
 Personenbeförderungskonzession, SR 744.11; BG über die Binnenschifffahrt,
-
 SR 747.201; eidg Binnenschifffahrtsverordnung, SR 747.201.1; BodenseeSchifffahrts-Ordnung, SR 747.223.1; G über die Schifffahrt auf den
 öffentlichen Gewässern, sGS 714.1; Schifffahrtsverordnung, sGS 714.11.
-46 Fassung gemäss III. Nachtrag.
-47 SR 210.
-48 SR 210.
-49 Eingefügt durch IV. Nachtrag.
-50 Fassung gemäss IV. Nachtrag.
-51 Art. 16 Abs. 3 GerG, sGS 941.1.
-52 Fassung gemäss II. Nachtrag.
-53 Art. 46 Abs. 2 GerG, sGS 941.1.
-54 Fassung gemäss III. Nachtrag.
-55 Fassung gemäss III. Nachtrag.
-56 Art. 66 GerG, sGS 941.1.
-57 Art. 63 GerG, sGS 941.1.
-58 Art. 93bis VRP, sGS 951.1.
-59 sGS 941.1.
-60 Art. 67 GerG, sGS 941.1.
-61 Eingefügt durch II. Nachtrag.
-62 nGS 20-106 (sGS 955.1).
-63 Aufgehoben durch II. Nachtrag.
+43 Fassung gemäss III. Nachtrag.
+44 SR 210.
+45 SR 210.
+
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+Eingefügt durch IV. Nachtrag.
+Fassung gemäss IV. Nachtrag.
+Art. 16 Abs. 3 GerG, sGS 941.1.
+Fassung gemäss II. Nachtrag.
+Art. 46 Abs. 2 GerG, sGS 941.1.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss III. Nachtrag.
+Art. 66 GerG, sGS 941.1.
+Art. 63 GerG, sGS 941.1.
+Art. 93bis VRP, sGS 951.1.
+sGS 941.1.
+Art. 67 GerG, sGS 941.1.
+Eingefügt durch II. Nachtrag.
+nGS 20-106 (sGS 955.1).
+Aufgehoben durch II. Nachtrag.
