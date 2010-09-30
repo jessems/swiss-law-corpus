@@ -5,178 +5,115 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057"
 title: "Ordinanza del 25 ottobre 1995 sull'organizzazione dell'Istituto federale della proprietà intellettuale (OIPI)"
 short: "OIPI"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5057_5057_5057-20041001-it-pdf-a.pdf"
-format: "pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057/20101001/it/xml/fedlex-data-admin-ch-eli-cc-1995-5057_5057_5057-20101001-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’organizzazione dell’Istituto federale
-della proprietà intellettuale
-
 172.010.311
+
+Ordinanza<br>sull’organizzazione dell’Istituto federale <br>della proprietà intellettuale
 
 (OIPI)
-del 25 ottobre 1995 (Stato 21 settembre 2004)
+
+del 25 ottobre 1995 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 24 marzo 19951 sullo statuto e sui compiti
-dell’Istituto federale della proprietà intellettuale (LIPI),
+
+vista la legge federale del 24 marzo 1995[^1] sullo statuto e sui compiti <br>dell’Istituto federale della proprietà intellettuale (LIPI),
+
 ordina:
-Art. 1
 
-Nomina degli organi
-(art. 3 LIPI)
+###### Art. 1 Nomina degli organi (art. 3 LIPI)
 
-1 I membri del Consiglio d’Istituto sono nominati giusta l’ordinanza del 3 giugno
+<sup>1</sup> Il Consiglio federale nomina i membri e designa il presidente del Consiglio d’Istituto secondo l’articolo 8*j* capoverso 2 dell’ordinanza del 25 novembre 1998[^2] sull’organizzazione del Governo e dell’Amministrazione. La durata del mandato è di quattro anni; la rielezione è possibile per un massimo di due ulteriori mandati. Il Consiglio federale può revocare il mandato dei membri del Consiglio d’Istituto per motivi gravi.[^3]
 
-19962 sulle commissioni extraparlamentari, nonché gli organi di direzione e i rappresentanti della Confederazione.3
-2 L’organo di revisione è nominato per un periodo indeterminato. Può essere revocato
+<sup>2</sup> L’organo di revisione è nominato per un periodo indeterminato. Può essere revocato in qualsiasi momento.
 
-in qualsiasi momento.
-3 Il direttore è nominato per un periodo indeterminato. Può essere revocato in qual-
+<sup>3</sup> Il direttore è nominato per un periodo indeterminato. Può essere revocato in qualsiasi momento; sono salve le convenzioni di diritto del lavoro con l’Istituto federale della proprietà intellettuale (IPI)[^4].
 
-siasi momento; sono salve le convenzioni di diritto del lavoro con l’Istituto federale
-della proprietà intellettuale (Istituto).
-Art. 2
+###### Art. 2 Indennità agli organi
 
-Indennità agli organi
+<sup>1</sup> Il Consiglio d’Istituto fissa l’ammontare delle indennità ai suoi membri in base all’importo globale stabilito dal Consiglio federale.[^5]
 
-1 Il Consiglio d’Istituto fissa l’ammontare delle indennità ai suoi membri in base
+<sup>2</sup> L’organo di revisione è indennizzato in funzione del lavoro fornito.
 
-all’importo globale stabilito dal Consiglio federale.4
-2 L’organo di revisione è indennizzato in funzione del lavoro fornito.
-3 I costi sono a carico dell’Istituto.
+<sup>3</sup> I costi sono a carico dell’IPI.
 
-Art. 3
+###### Art. 3 Consiglio d’Istituto (art. 4 LIPI)
 
-Consiglio d’Istituto
-(art. 4 LIPI)
+<sup>1</sup> Il Consiglio d’Istituto è decisionale se sono presenti almeno cinque membri. Esso decide a maggioranza semplice; in caso di parità, decide il voto del presidente.
 
-1 Il Consiglio d’Istituto è decisionale se sono presenti almeno cinque membri. Esso
-decide a maggioranza semplice; in caso di parità, decide il voto del presidente.
-2 Il Consiglio d’Istituto si riunisce almeno due volte l’anno per approvare il rapporto
-di gestione e il conto d’esercizio come anche per approvare il preventivo. Possono
-essere convocate altre sedute:
+<sup>1bis</sup> I membri del Consiglio d’Istituto tutelano gli interessi dell’IPI. In caso di conflitti d’interesse, il Consiglio d’Istituto adotta le misure necessarie per la tutela degli interessi dell’IPI. La persona interessata deve ricusarsi durante la delibera sulle relative misure.[^6]
 
-RU 1995 5057
-1
-RS 172.010.31
-2
-RS 172.31
-3
-Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4159).
-4
-Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4159).
+<sup>2</sup>
 
-1
+Il Consiglio d’Istituto si riunisce almeno due volte l’anno per approvare il rapporto di gestione e il conto d’esercizio come anche per approvare il preventivo. Possono essere convocate altre sedute:
 
-172.010.311
+- a. dal presidente;
+- b. da tre membri dell’IPI;
+- c. dalla direzione dell’IPI.
 
-Organizzazione dell'Amministrazione federale
+<sup>3</sup> La direzione partecipa alle sedute del Consiglio d’Istituto con voto consultivo; per affari relativi alla sua composizione (art. 4 cpv. 4 LIPI) ha diritto di proposta. Il Consiglio d’Istituto può riunirsi anche senza i membri della direzione.
 
-a.
+###### Art. 3a[^7] Organo di revisione (art. 6 LIPI)
 
-dal presidente;
+Le disposizioni del diritto delle società anonime relative alla revisione ordinaria si applicano per analogia all’indipendenza e ai compiti dell’organo di revisione.
 
-b.
+###### Art. 4 Gestione (art. 7 LIPI)
 
-da tre membri dell’Istituto;
+<sup>1</sup> Le sedute della direzione sono convocate dal direttore; ciascun membro della direzione può chiedere la convocazione di altre sedute.
 
-c.
+<sup>2</sup> Nei casi di cui all’articolo 5 capoverso 1 LIPI decide il direttore; gli altri membri della direzione hanno voto consultivo.
 
-dalla direzione dell’Istituto.
+<sup>3</sup> Negli altri casi decide la direzione a maggioranza semplice; essa è decisionale se almeno la metà dei suoi membri è presente. In caso di parità decide il voto del direttore.
 
-3 La direzione partecipa alle sedute del Consiglio d’Istituto con voto consultivo; per
+<sup>4</sup> Il rapporto di gestione espone l’andamento degli affari nonché la situazione economica e finanziaria dell’IPI. Il conto d’esercizio si compone del conto economico, del bilancio e dell’allegato.[^8]
 
-affari relativi alla sua composizione (art. 4 cpv. 4 LIPI) ha diritto di proposta. Il
-Consiglio d’Istituto può riunirsi anche senza i membri della direzione.
-Art. 4
+###### Art. 4a[^9] Vigilanza (art. 9 LIPI)
 
-Gestione
-(art. 7 LIPI)
+<sup>1</sup> Il rapporto sull’attività dell’IPI secondo l’articolo 5 capoverso 2 LIPI illustra in particolare il raggiungimento degli obiettivi della legislatura e di quelli annuali del Consiglio federale nel settore di competenza dell’IPI, nonché la situazione del personale dell’IPI.
 
-1 Le
+<sup>2</sup> Contiene inoltre una sezione speciale dedicata all’esito del controllo effettuato dall’organo di revisione e all’approvazione del rapporto di gestione e dei conti annuali da parte del Consiglio d’Istituto.
 
-sedute della direzione sono convocate dal direttore; ciascun membro della
-direzione può chiedere la convocazione di altre sedute.
+<sup>3</sup> Deve essere sottoposto al Consiglio federale per approvazione con la proposta di sgravare il Consiglio d’Istituto.
 
-2 Nei casi di cui all’articolo 5 capoverso 1 LIPI decide il direttore; gli altri membri
+###### Art. 5 Tesoreria (art. 11 LIPI)
 
-della direzione hanno voto consultivo.
-3 Negli altri casi decide la direzione a maggioranza semplice; essa è decisionale se
+<sup>1</sup> Il traffico dei pagamenti tra l’IPI e la Confederazione come anche gli investimenti di denaro presso la Confederazione o i prestiti concessi dalla Confederazione avvengono tramite conto corrente presso l’Amministrazione federale delle finanze.
 
-almeno la metà dei suoi membri è presente. In caso di parità decide il voto del direttore.
-Art. 5
+<sup>2</sup> Le condizioni sono fissate di comune accordo tra l’Amministrazione federale delle finanze e l’IPI.
 
-Tesoreria
-(art. 11 LIPI)
+###### Art. 5a[^10] Rimunerazioni per prestazioni di servizi (art. 14 LIPI)
 
-1 Il traffico dei pagamenti tra l’Istituto e la Confederazione come anche gli investi-
+<sup>1</sup> Le rimunerazioni per prestazioni di servizi fornite sulla base del diritto privato (art. 2 cpv. 1 lett. g LIPI) devono coprire almeno tutti i costi.
 
-menti di denaro presso la Confederazione o i prestiti concessi dalla Confederazione
-avvengono tramite conto corrente presso l’Amministrazione federale delle finanze.
-2 Le condizioni sono fissate di comune accordo tra l’Amministrazione federale delle
+<sup>2</sup> La contabilità dell’IPI deve evidenziare le spese e i ricavi delle singole prestazioni di servizi.
 
-finanze e l’Istituto.
-Art. 6
+###### Art. 6 Facoltà di firma
 
-Facoltà di firma
+<sup>1</sup> Il direttore designa le persone autorizzate a firmare in virtù della sovranità; ne è fatta comunicazione al dipartimento competente.
 
-1 Il direttore designa le persone autorizzate a firmare in virtù della sovranità; ne è fatta
+<sup>2</sup> La direzione designa le persone autorizzate a firmare nell’ambito del diritto privato. I loro nomi sono iscritti nel registro di commercio e pubblicati nel Foglio ufficiale svizzero di commercio.
 
-comunicazione al dipartimento competente.
-2 La direzione designa le persone autorizzate a firmare nell’ambito del diritto privato.
-
-I loro nomi sono iscritti nel registro di commercio e pubblicati nel Foglio ufficiale
-svizzero di commercio.
-Art. 7
-
-Entrata in vigore
+###### Art. 7 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-2
-
-Organizzazione dell'Istituto federale della proprietà intellettuale
-
-172.010.311
 Allegato
 
-Modificazione del diritto previgente
-1. L’ordinanza del 24 febbraio 19825 sull’attribuzione degli uffici ai
-dipartimenti e dei servizi alla Cancelleria federale è modificata come
-segue:
-Art. 1 lett. c n. 7
-...
+# Modifica del diritto previgente
 
-2. L’ordinanza del 9 maggio 19796 sui compiti dei dipartimenti,
-dei gruppi e degli uffici è modificata come segue:
-Art. 7 n. 7
-...
+…[^11]
 
-3. L’ordinanza del 28 marzo 19907 sulla delega di competenze è
-modificata come segue:
-Art. 13
-Abrogato
-
-5
-6
-
-7
-
-[RU 1982 2267, 1989 2118, 1990 1534 1590 1610, 1992 2 art. 2 lett. a 509, 1993 1771,
-1995 980 4362 art. 2, 1996 1487 1510 1796. RU 1998 649]
-[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
-art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2, 2000 243 all. n. 3 291
-all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32 lett. a]
-[RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3, 2000 243 all. n. 4 291
-all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett.c]
-
-3
-
-172.010.311
-
-4
-
-Organizzazione dell'Amministrazione federale
+[^1]: RS 172.010.31
+[^2]: RS 172.010.1
+[^3]: Nuovo testo giusta il n. I dell’O del 1° set. 2010, in vigore dal 1° ott. 2010 (RU 2010 3867).
+[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4159).
+[^6]: Introdotto dal n. I dell’O del 1° set. 2010, in vigore dal 1° ott. 2010 (RU 2010 3867).
+[^7]: Introdotto dal n. I dell’O del 1° set. 2010, in vigore dal 1° ott. 2010 (RU 2010 3867).
+[^8]: Introdotto dal n. I dell’O del 1° set. 2010, in vigore dal 1° ott. 2010 (RU 2010 3867).
+[^9]: Introdotto dal n. I dell’O del 1° set. 2010, in vigore dal 1° ott. 2010 (RU 2010 3867).
+[^10]: Introdotto dal n. I dell’O del 1° set. 2010, in vigore dal 1° ott. 2010 (RU 2010 3867).
+[^11]: Le mod. possono essere consultate alla RU 1995 5057.

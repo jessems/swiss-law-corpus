@@ -5,180 +5,115 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057"
 title: "Verordnung vom 25. Oktober 1995 über die Organisation des Eidgenössischen Instituts für Geistiges Eigentum (IGE-OV)"
 short: "IGE-OV"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5057_5057_5057-20041001-de-pdf-a.pdf"
-format: "pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5057_5057_5057/20101001/de/xml/fedlex-data-admin-ch-eli-cc-1995-5057_5057_5057-20101001-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Organisation des Eidgenössischen
-Instituts für Geistiges Eigentum
-
 172.010.311
+
+Verordnung<br>über die Organisation des Eidgenössischen <br>Instituts für Geistiges Eigentum
 
 (IGE-OV)
-vom 25. Oktober 1995 (Stand am 21. September 2004)
+
+vom 25. Oktober 1995 (Stand am 1. Oktober 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Bundesgesetz vom 24. März 19951 über Statut und Aufgaben
-des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),
+
+gestützt auf das Bundesgesetz vom 24. März 1995[^1] über Statut und Aufgaben <br>des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),
+
 verordnet:
-Art. 1
 
-Wahl der Organe (Art. 3 IGEG)
+###### Art. 1 Wahl der Organe (Art. 3 IGEG)
 
-1 Die Mitglieder des Institutsrates werden nach der Verordnung vom 3. Juni 19962
+<sup>1</sup> Der Bundesrat wählt die Mitglieder des Institutsrates und bestimmt die Präsidentin oder den Präsidenten nach Artikel 8*j* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^2]. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren; eine Wiederwahl ist höchstens zweimal möglich. Der Bundesrat kann die Mitglieder des Institutsrates aus wichtigen Gründen abberufen.[^3]
 
-über ausserparlamentarische Kommissionen sowie Leitungsorgane und Vertretungen
-des Bundes gewählt.3
-2 Die Revisionsstelle wird ohne Befristung gewählt. Eine Abberufung ist jederzeit
+<sup>2</sup> Die Revisionsstelle wird ohne Befristung gewählt. Eine Abberufung ist jederzeit möglich.
 
-möglich.
-3 Der Direktor oder die Direktorin wird ohne Befristung gewählt. Eine Abberufung
+<sup>3</sup> Der Direktor oder die Direktorin wird ohne Befristung gewählt. Eine Abberufung ist jederzeit möglich; die arbeitsrechtlichen Vereinbarungen mit dem Eidgenössischen Institut für Geistiges Eigentum (IGE)[^4] bleiben vorbehalten.
 
-ist jederzeit möglich; die arbeitsrechtlichen Vereinbarungen mit dem Eidgenössischen Institut für Geistiges Eigentum (Institut) bleiben vorbehalten.
-Art. 2
+###### Art. 2 Entschädigung der Organe
 
-Entschädigung der Organe
+<sup>1</sup> Der Institutsrat bestimmt die Höhe der Entschädigungen an seine Mitglieder im Rahmen des vom Bundesrat festgelegten Gesamtbetrages.[^5]
 
-1 Der Institutsrat bestimmt die Höhe der Entschädigungen an seine Mitglieder im
+<sup>2</sup> Die Revisionsstelle wird nach Aufwand entschädigt.
 
-Rahmen des vom Bundesrat festgelegten Gesamtbetrages.4
-2 Die Revisionsstelle wird nach Aufwand entschädigt.
-3 Das Institut trägt die Kosten.
+<sup>3</sup> Das IGE trägt die Kosten.
 
-Art. 3
+###### Art. 3 Institutsrat (Art. 4 IGEG)
 
-Institutsrat (Art. 4 IGEG)
+<sup>1</sup> Der Institutsrat ist beschlussfähig, wenn wenigstens fünf seiner Mitglieder anwesend sind. Er beschliesst mit einfachem Mehr; der Präsident oder die Präsidentin hat den Stichentscheid.
 
-1 Der
+<sup>1bis</sup> Die Mitglieder des Institutsrates wahren die Interessen des IGE. Der Institutsrat ergreift im Falle von Interessenkonflikten die Massnahmen, die zur Wahrung der Interessen des IGE nötig sind. Bei der Beschlussfassung über die entsprechenden Massnahmen muss die betroffene Person in Ausstand treten.[^6]
 
-Institutsrat ist beschlussfähig, wenn wenigstens fünf seiner Mitglieder
-anwesend sind. Er beschliesst mit einfachem Mehr; der Präsident oder die Präsidentin hat den Stichentscheid.
+<sup>2</sup>
 
-AS 1995 5057
-1
-SR 172.010.31
-2
-SR 172.31
-3
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4159).
-4
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4159).
+Der Institutsrat tagt mindestens zweimal jährlich zur Genehmigung von Geschäftsbericht und Jahresrechnung und zur Genehmigung des Voranschlages. Weitere Sitzungen können einberufen werden:
 
-1
+- a. vom Präsidenten oder von der Präsidentin;
+- b. von drei Mitgliedern des Institutsrates;
+- c. von der Direktion des IGE.
 
-172.010.311
+<sup>3</sup> Die Direktion nimmt an den Sitzungen des Institutsrates mit beratender Stimme teil; bei Geschäften im Zusammenhang mit ihrer Zusammensetzung (Art. 4 Abs. 4 IGEG) hat sie Antragsrecht. Der Institutsrat kann auch unter Ausschluss der Direktion tagen.
 
-Organisation der Bundesverwaltung
+###### Art. 3a[^7] Revisionsstelle (Art. 6 IGEG)
 
-2 Der
+In Bezug auf die Unabhängigkeit und die Aufgaben der Revisionsstelle sind die Bestimmungen des Aktienrechts über die ordentliche Revision sinngemäss anwendbar.
 
-Institutsrat tagt mindestens zweimal jährlich zur Genehmigung von
-Geschäftsbericht und Jahresrechnung und zur Genehmigung des Voranschlages.
-Weitere Sitzungen können einberufen werden:
-a.
+###### Art. 4 Geschäftsführung (Art. 7 IGEG)
 
-vom Präsidenten oder von der Präsidentin;
+<sup>1</sup> Direktionssitzungen werden vom Direktor oder von der Direktorin einberufen; jedes Direktionsmitglied kann die Einberufung weiterer Sitzungen verlangen.
 
-b.
+<sup>2</sup> In den Fällen von Artikel 5 Absatz 1 IGEG entscheidet der Direktor oder die Direktorin; die übrigen Direktionsmitglieder haben beratende Stimme.
 
-von drei Mitgliedern des Institutsrates;
+<sup>3</sup> In den übrigen Fällen entscheidet die Direktion mit einfachem Mehr; sie ist beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend sind. Der Direktor oder die Direktorin hat den Stichentscheid.
 
-c.
+<sup>4</sup> Der Geschäftsbericht stellt den Geschäftsverlauf sowie die wirtschaftliche und finanzielle Lage des IGE dar. Die Jahresrechnung besteht aus der Erfolgsrechnung, der Bilanz und dem Anhang.[^8]
 
-von der Direktion des Instituts.
+###### Art. 4a[^9] Aufsicht (Art. 9 IGEG)
 
-3 Die Direktion nimmt an den Sitzungen des Institutsrates mit beratender Stimme
+<sup>1</sup> Der Rechenschaftsbericht nach Artikel 5 Absatz 2 IGEG enthält insbesondere die Berichterstattung über die Erreichung der Legislatur- und der Jahresziele des Bundesrates im Zuständigkeitsbereich des IGE sowie über das Personalwesen des IGE.
 
-teil; bei Geschäften im Zusammenhang mit ihrer Zusammensetzung (Art. 4 Abs. 4
-IGEG) hat sie Antragsrecht. Der Institutsrat kann auch unter Ausschluss der Direktion tagen.
-Art. 4
+<sup>2</sup> Er enthält ferner einen besonderen Abschnitt über das Ergebnis der Prüfung durch die Revisionsstelle sowie die Genehmigung von Geschäftsbericht und Jahresrechnung durch den Institutsrat.
 
-Geschäftsführung (Art. 7 IGEG)
+<sup>3</sup> Er ist dem Bundesrat zusammen mit dem Antrag auf Entlastung des Institutsrates zur Genehmigung zu unterbreiten.
 
-1 Direktionssitzungen werden vom Direktor oder von der Direktorin einberufen;
+###### Art. 5 Tresorerie (Art. 11 IGEG)
 
-jedes Direktionsmitglied kann die Einberufung weiterer Sitzungen verlangen.
-2 In den Fällen von Artikel 5 Absatz 1 IGEG entscheidet der Direktor oder die
+<sup>1</sup> Der Zahlungsverkehr zwischen dem IGE und dem Bund sowie Geldanlagen beim Bund oder Darlehen des Bundes werden über ein Kontokorrent bei der Eidgenössischen Finanzverwaltung abgewickelt.
 
-Direktorin; die übrigen Direktionsmitglieder haben beratende Stimme.
-3 In
+<sup>2</sup> Die Bedingungen werden durch Vereinbarung zwischen der Eidgenössischen Finanzverwaltung und dem IGE festgelegt.
 
-den übrigen Fällen entscheidet die Direktion mit einfachem Mehr; sie ist
-beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend sind. Der Direktor oder die Direktorin hat den Stichentscheid.
-Art. 5
+###### Art. 5a[^10] Entgelte für Dienstleistungen (Art. 14 IGEG)
 
-Tresorerie (Art. 11 IGEG)
+<sup>1</sup> Die Entgelte für Dienstleistungen auf der Grundlage des Privatrechts (Art. 2 Abs. 1 Bst. g IGEG) müssen insgesamt mindestens die Kosten decken.
 
-1 Der Zahlungsverkehr zwischen dem Institut und dem Bund sowie Geldanlagen
+<sup>2</sup> Das betriebliche Rechnungswesen ist so auszugestalten, dass Aufwände und Erträge der einzelnen Dienstleistungen ausgewiesen werden können.
 
-beim Bund oder Darlehen des Bundes werden über ein Kontokorrent bei der Eidgenössischen Finanzverwaltung abgewickelt.
-2 Die
+###### Art. 6 Unterschriftenregelung
 
-Bedingungen werden durch Vereinbarung zwischen der Eidgenössischen
-Finanzverwaltung und dem Institut festgelegt.
-Art. 6
+<sup>1</sup> Der Direktor oder die Direktorin legt die Unterschriftenberechtigungen im hoheitlichen Bereich fest; sie werden dem zuständigen Departement mitgeteilt.
 
-Unterschriftenregelung
+<sup>2</sup> Die Direktion legt die Unterschriftenberechtigungen im privatrechtlichen Bereich fest. Sie werden ins Handelsregister eingetragen sowie im Schweizerischen Handelsamtsblatt veröffentlicht.
 
-1 Der Direktor oder die Direktorin legt die Unterschriftenberechtigungen im hoheit-
-
-lichen Bereich fest; sie werden dem zuständigen Departement mitgeteilt.
-2 Die Direktion legt die Unterschriftenberechtigungen im privatrechtlichen Bereich
-
-fest. Sie werden ins Handelsregister eingetragen sowie im Schweizerischen Handelsamtsblatt veröffentlicht.
-Art. 7
-
-Inkrafttreten
+###### Art. 7 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-2
-
-Organisation des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.311
 Anhang
 
-Änderung bisherigen Rechts
-1. Die Verordnung vom 24. Februar 19825 über die Zuweisung der
-Ämter an die Departemente und der Dienste an die Bundeskanzlei wird
-wie folgt geändert:
-Art. 1 Bst. c Ziff. 7
-...
+# Änderung bisherigen Rechts
 
-2. Die Verordnung vom 9. Mai 19796 über die Aufgaben der
-Departemente, Gruppen und Ämter wird wie folgt geändert:
-Art. 7 Ziff. 7
-...
+…[^11]
 
-3. Die Delegationsverordnung vom 28. März 19907 wird wie folgt
-geändert:
-Art. 13
-Aufgehoben
-
-5
-6
-
-7
-
-[AS 1982 2268, 1987 809, 1989 2118, 1990 3 Art. 2 1534 1590 1610, 1992 2 Art. 2 Bst. a
-509, 1993 1771, 1995 980 4362 Art. 2, 1996 1487 1510 1796. AS 1998 649]
-[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
-Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang
-Ziff. 3 291 Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Abs. 12 Ziff. 1 1837 Art. 19 Ziff. 1.
-AS 2001 267 Art. 32 Bst. a]
-[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
-Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267
-Art. 32 Bst.c]
-
-3
-
-172.010.311
-
-4
-
-Organisation der Bundesverwaltung
+[^1]: SR 172.010.31
+[^2]: SR 172.010.1
+[^3]: Fassung gemäss Ziff. I der V vom 1. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3867).
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^5]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4159).
+[^6]: Eingefügt durch Ziff. I der V vom 1. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3867).
+[^7]: Eingefügt durch Ziff. I der V vom 1. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3867).
+[^8]: Eingefügt durch Ziff. I der V vom 1. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3867).
+[^9]: Eingefügt durch Ziff. I der V vom 1. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3867).
+[^10]: Eingefügt durch Ziff. I der V vom 1. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3867).
+[^11]: Die Änderungen können unter AS 1995 5057 konsultiert werden.
