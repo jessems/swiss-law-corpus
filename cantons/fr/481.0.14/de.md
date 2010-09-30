@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.0.14"
 title: "Verordnung über die Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29915/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/29917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6248"
 format: "pdf"
 ---
@@ -40,11 +40,11 @@ Mittel
 
 Beitrag an den Bau oder den Erwerb von Immobilien, die für kulturelle
 Veranstaltungen vorgesehen sind.
-2 Ausnahmsweise kann die Beteiligung auch in Form einer zeitlich
-begrenzten Finanzhilfe an die Betriebskosten erfolgen. Sie wird auf der
-Grundlage eines mehrjährigen Leistungsauftrags gesprochen.
-3 Die Beiträge an die Betriebskosten, die vor dem Inkrafttreten dieser
-Verordnung gewährt wurden, bleiben vorbehalten.
+2 Die Beteiligung kann auch in Form einer Finanzhilfe zum Erwerb, zur
+Erneuerung oder zur Ersetzung von Einrichtungen in Gastspielhäusern von
+regionaler Bedeutung ausserhalb der Gemeinden des Vereins Coriolis
+Infrastructures erfolgen. Sie kann nicht höher sein als der Betrag, der von
+den Spielbanken in den kantonalen Kulturfonds einbezahlt wird.
 
 1
 
@@ -52,23 +52,35 @@ Kulturelle Institutionen Dritter, staatliche Finanzierung – V
 
 481.0.14
 
+3
+
+Ausnahmsweise kann die Beteiligung auch in Form einer zeitlich
+begrenzten Finanzhilfe an die Betriebskosten erfolgen. Sie wird auf der
+Grundlage eines mehrjährigen Leistungsauftrags gesprochen.
+4 Die Beiträge an die Betriebskosten, die vor dem Inkrafttreten dieser
+Verordnung gewährt wurden, bleiben vorbehalten.
 Art. 3
 Höchstsatz
-1 Die Gesamthöhe eines Beitrags an die Investition für ein bestimmtes
+Die Gesamthöhe eines Beitrags an die Investition für ein bestimmtes
 Objekt wird aufgrund der Bedeutung des Projekts für das kulturelle Leben
 des Kantons festgelegt. Sie kann höchstens 25 % der anrechenbaren
 Ausgaben betragen.
 2 Die Unterstützung kann höchstens 2 Millionen Franken betragen.
 3 Artikel 23 des Subventionsgesetzes vom 17. November 1999 bleibt
 vorbehalten.
+1
+
 Art. 4
 Anrechenbare Ausgaben
 Die anrechenbaren Ausgaben werden auf der Basis der Gesamtausgaben
 nach Abzug der vom Staat aufgrund anderer gesetzlicher Bestimmungen
 gewährten Beiträge sowie der Beiträge anderer Gemeinwesen berechnet.
 Art. 5
+
 Verfahren und Zuständigkeit
+
 1 Das Beitragsgesuch ist bei der Direktion für Erziehung, Kultur und Sport
+
 (die Direktion) einzureichen, zusammen mit einer ausführlichen
 Beschreibung der kulturellen Institution, einem detaillierten Voranschlag
 und einem Finanzierungsplan. Die Institution muss auf Verlangen alle
@@ -79,17 +91,15 @@ Gewährung des beantragten Beitrags oder eines Teils davon entscheiden.
 befindet der Staatsrat.
 Art. 6
 Gewährungskriterien
-1 Ein Beitrag kann gewährt werden, wenn die folgenden Bedingungen
+Ein Beitrag kann gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
 a) Die Notwendigkeit, eine kulturelle Institution zu schaffen und zu
 betreiben, ist wegen ihrer Bedeutung für das kantonale kulturelle
 Leben und weil sie einen Auftrag erfüllt, den noch keine andere
 Institution erfüllt, erwiesen.
 b) Der Rechtsträger der kulturellen Institution ist eine juristische Person.
-c) Das direkt betroffene Gemeinwesen des Orts oder der Region gewährt
-der kulturellen Institution eine Unterstützung gemäss seinen Mitteln.
-d) Die kulturelle Institution muss sicherstellen, dass sie ihre kulturellen
-und finanziellen Ziele erreichen kann.
+
+1
 
 2
 
@@ -97,6 +107,10 @@ Kulturelle Institutionen Dritter, staatliche Finanzierung – V
 
 481.0.14
 
+c) Das direkt betroffene Gemeinwesen des Orts oder der Region gewährt
+der kulturellen Institution eine Unterstützung gemäss seinen Mitteln.
+d) Die kulturelle Institution muss sicherstellen, dass sie ihre kulturellen
+und finanziellen Ziele erreichen kann.
 e) Die Institution muss dem Staat alle nützlichen Informationen über die
 Entwicklung ihres Projekts, dessen Konkretisierung und dessen Betrieb
 liefern.
