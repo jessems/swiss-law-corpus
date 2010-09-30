@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 15.01"
 title: "Règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/170024/fr"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/170025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
 format: "pdf"
 ---
@@ -66,6 +66,8 @@ des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enr
 sous lettres g ou h, mentionnés ci-dessus.(5)
 3 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
 prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 800 F pour les personnes invalides. (11)
+4 Tant qu’une personne invalide séjourne dans un établissement pour personnes handicapées, même lorsqu’elle atteint l’âge de la retraite, son forfait pour dépenses personnelles est
+celui des personnes invalides.(12)
 Art. 4 (8)
 Art. 5 Calcul de la fortune
 La vente d’une exploitation agricole est admise à sa valeur de rendement lorsque l’acheteur est un membre de la famille.
@@ -95,7 +97,6 @@ est de 60 F par année et par abonnement.
 4 Les TPG communiquent au service (9), par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
 
 Chapitre IV Procédure de demande, de versement et de restitution des prestations indues et demande de
-
 remise (3)
 Art. 8 Information
 1 Le service (9) pratique une politique d’information à l’égard des ayants droit potentiels.
@@ -171,10 +172,10 @@ Chapitre VI(3) Dispositions finales et transitoires
 Art. 21(3) Clause abrogatoire
 1 Le règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 23 décembre 1998, est
 abrogé.
+
 Modification du 22 décembre 2004
 
 2 Le règlement relatif à la remise d'abonnements des transports publics, du 5 janvier 1972, est abrogé. (4)
-
 Art. 22(3) Entrée en vigueur
 Le présent règlement entre en vigueur rétroactivement le 1 er janvier 1999.
 Art. 23(3) Dispositions transitoires
@@ -212,6 +213,7 @@ survivants et à l’assurance-invalidité
 11.11.2008
 26.11.2008
 17.06.2009
+15.09.2010
 
 01.01.2005
 01.01.2007
@@ -221,6 +223,7 @@ survivants et à l’assurance-invalidité
 11.11.2008
 01.01.2009
 01.07.2009
+01.10.2010
 
 Modifications :
 1. n.t. : 3/1, 4/1, 13
@@ -236,3 +239,4 @@ n.t. : 9/4, 14, chap. IV
 9. n.t. : rectification selon 7C/1, B 2 05 (6/2b, 7A/2, 7A/4, 8/1, 9/3, 11, 14/1, 14/3, 14/4, 17/1, 17/2, 17/3, 18/2, 19/1, 19/2)
 10. n.t. : 2°cons., 3/1
 11. n.t. : 3/3
+12. n. : 3/4
