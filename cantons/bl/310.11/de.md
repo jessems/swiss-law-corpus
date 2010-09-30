@@ -3,23 +3,18 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/10139/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/10140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
-
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
 
 Erlasstitel
 
 Verordnung
 zum Finanzhaushaltsgesetz
 
-Verordnung
-zum Finanzhaushaltsgesetz
+1
 
 SGS-Nr.
 
@@ -28,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 32.669
+
+Verordnung
+zum Finanzhaushaltsgesetz
 
 Erlass-Datum
 
@@ -40,14 +38,14 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Juli 2009
+1. Oktober 2010
 
 310.11
 
 Vom 26. November 1996
 
 GS 32.669
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 A.
 
@@ -91,7 +89,7 @@ Die Subventionsauszahlung kann in Tranchen erfolgen.
 
 GS 29.492, SGS 310
 
-83 - 1.9.2009
+86 - 1.1.2011
 
 2
 
@@ -160,6 +158,10 @@ Als Grundsätze des Rechnungswesens gelten:
 a. Jährlichkeit: Voranschlag und Rechnung werden für ein Kalenderjahr erstellt;
 b. Klarheit: die Konten sind eindeutig und verständlich zu bezeichnen;
 
+1
+
+Aufgehoben am 2. Juni 2009 (GS 36.1140), mit Wirkung ab 1. Juli 2009.
+
 d.
 e.
 f.
@@ -174,10 +176,7 @@ Schweizerischen Kontenrahmen der Öffentlichen Haushalte 1 geführt.
 Kontenplan
 Die Finanz- und Kirchendirektion bestimmt den detaillierten Aufbau von Budget
 und Rechnung (Kontenplan).
-§ 12
-Investitionsbeiträge
-Investitionsbeiträge werden in der Laufenden Rechnung verbucht, wenn nur eine
-bedingte Rückerstattungspflicht besteht.
+§ 122
 § 13
 Darlehen, Eventualverpflichtungen und -guthaben
 1
@@ -195,15 +194,14 @@ i. Eventualverpflichtungen.
 2
 
 1
-
-Aufgehoben am 2. Juni 2009 (GS 36.1140), mit Wirkung ab 1. Juli 2009.
-
-1
+2
 
 Die Dienststellen verfassen die Erläuternden Bemerkungen.
-Handbuch des Rechnungswesens der öffentlichen Haushalte, 1981, Konferenz der Kantonalen Finanzdirektoren.
 
-83 - 1.9.2009
+Handbuch des Rechnungswesens der öffentlichen Haushalte, 1981, Konferenz der Kantonalen Finanzdirektoren.
+Aufgehoben am 7. September 2010 (GS 37.205), mit Wirkung ab 1. Oktober 2010.
+
+86 - 1.1.2011
 
 4
 
@@ -321,7 +319,7 @@ Die Bau- und Umweltschutzdirektion führt die Inventare über:
 Treuhänderisch verwaltete Mittel
 Die Dienststellen sind verantwortlich für die sachgemässe Aufbewahrung, Verwaltung und die Buchführung der ihnen treuhänderisch übertragenen Vermögenswerte.
 
-83 - 1.9.2009
+86 - 1.1.2011
 
 6
 
@@ -427,7 +425,7 @@ Bauten
 Für die Realisierung von Bauten gelten folgende Projektierungsstufen:
 a. Studien und Konzept;
 b. Vorprojekt;
-83 - 1.9.2009
+86 - 1.1.2011
 
 8
 c.
@@ -544,7 +542,7 @@ folgt geändert: ...10
 9 GS 31.491, SGS 211.71
 10 GS 32.679
 
-83 - 1.9.2009
+86 - 1.1.2011
 
 10
 
@@ -648,7 +646,7 @@ geändert: ...10
 9 GS 22.181, SGS 214.11
 10 GS 32.684
 
-83 - 1.9.2009
+86 - 1.1.2011
 
 12
 
