@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.160"
 title: "Verordnung über Abfallgebühren"
 lang: "de"
-version: "2009-03-15"
-source: "https://www.lexfind.ch/tolv/17849/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/17850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4155"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Ingress in der Fassung des RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
 publiziert am 13. 12. 2008).
 
 1
-1. 7. 2009 82
+1. 10. 2010 85
 
 786.160
 
@@ -177,7 +177,7 @@ denselben RRB wurde der bisherige § 5 zu § 6.
 9)
 
 3
-1. 7. 2009 82
+1. 10. 2010 85
 
 786.160
 
@@ -238,30 +238,23 @@ haben.
 § 6d.15) Ist die KVA Basel mit Abfällen aus ihrem Einzugsgebiet nicht
 ausgelastet, so kann sie in Absprache mit der Aufsichtsbehörde kurzzeitig Abfälle ausserhalb ihres Einzugsgebietes akquirieren und die
 Preise für diese Abfälle flexibel festlegen.
-
 iv. gebühr bei widerhandlungen16)
 § 7.17) Die Gebühr für die Ermittlung des Verursachers und die
 Entsorgung nicht ordnungsgemäss bereitgestellten Abfalls beträgt
-Fr. 200.–.
+CHF 200.–.
 2
+Die Gebühr für Beanstandungen, Mahnungen oder Verwarnungen
+an Verursacher von unzeitig bereitgestellten Abfallsäcken und Containern beträgt CHF 100.–.
+3
 Das Amt für Umwelt und Energie kann in begründeten Fällen die
 Gebühr reduzieren.
-
 v. mahngebühren18)
 § 8.18) Die Zahlungsfrist von Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
 3
 Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
 Umtriebsgebühren für Inkassomassnahmen erhoben werden.
-Diese betragen:
-a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
-b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . je CHF 40.–
-c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . CHF 50.–
-4
-Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 2
-
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
 
 14)
 
@@ -269,7 +262,8 @@ Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
 § 6d eingefügt durch RRB vom 26. 8. 2008 (wirksam seit 1. 9. 2008).
 Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
 17)
-§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
+§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999); Abs. 2 eingefügt durch RRB vom 24. 8. 2010 (wirksam seit 1. 10. 2010); dadurch wurde
+der bisherige Abs. 2 zu Abs. 3.
 18)
 Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
 2003); § 8 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
@@ -277,4 +271,18 @@ Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
 16)
 
 5
-1. 7. 2009 82
+1. 10. 2010 85
+
+786.160
+
+Abfallbeseitigung
+
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . je CHF 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . CHF 50.–
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
+
+6
