@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.211"
 title: "Règlement sur le stage et les examens d’avocat"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/48703/fr"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/48704/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9195"
 format: "pdf"
 ---
@@ -435,12 +435,35 @@ L’entretien vise à évaluer les compétences professionnelles (art. 32 LLCA3)
 du candidat. Celui-ci peut être questionné sur les matières qui font l’objet des
 épreuves de l’examen d’avocat. L’article 30, alinéa 3, est applicable par
 analogie.
-CHAPITRE IV : Dispositions finales
+CHAPITRE IV : Dispositions transitoires et finales7)
+Session
+d'examens
+d'automne
+2010
+
+Art. 33a6) Lors de la session d'examens d'automne 2010, les épreuves orales
+porteront sur les branches suivantes :
+
 Abrogation du
 droit antérieur
 
 Art. 34 Le règlement du 18 novembre 1980 sur le stage et les examens
 d'avocat est abrogé.
+
+a) éléments principaux du Code de procédure civile suisse, procédure civile
+jurassienne, voies de recours au niveau fédéral et procédures judiciaires
+et de plainte du droit de la poursuite pour dettes et de la faillite;
+b) éléments principaux du Code de procédure pénale suisse, procédure
+pénale jurassienne et voies de recours au niveau fédéral;
+c) droit public jurassien, selon une liste des actes normatifs cantonaux établie
+par la commission des examens;
+d) procédure administrative jurassienne, éléments de procédure
+administrative fédérale, voies de recours au niveau fédéral et législation
+sur la profession d'avocat.
+
+8
+
+188.211
 
 Entrée en
 vigueur
@@ -458,6 +481,8 @@ Le premier greffier : Jean Moritz
 4)
 
 5)
+6)
+7)
 
 RSJU 188.11
 RSJU 175.1
@@ -465,5 +490,12 @@ RS 935.61
 Nouvelle teneur selon le ch. l du règlement du 24 janvier 2008, en vigueur depuis le
 1er mars 2008
 Abrogé par le ch. l du règlement du 24 janvier 2008, en vigueur depuis le 1er mars 2008
+Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er octobre 2010
+Nouvelle teneur du titre selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le
+1er octobre 2010
 
-8
+9
+
+188.211
+
+10
