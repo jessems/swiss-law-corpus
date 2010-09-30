@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/521"
 title: "Ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques (OClin)"
 short: "OClin"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20100401-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les essais cliniques de produits thérapeutiques
 812.214.2
 
 (OClin)
-du 17 octobre 2001 (Etat le 1er avril 2010)
+du 17 octobre 2001 (Etat le 1er octobre 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 53 à 57 et 82 de la loi du 15 décembre 2000 sur les produits
@@ -40,15 +40,13 @@ Champ d’application2
 1 La présente ordonnance s’applique aux essais cliniques de produits thérapeutiques
 
 ainsi qu’aux essais cliniques de thérapie génique somatique.
+
 1bis Elle s’applique également, par analogie, aux essais cliniques impliquant l’emploi
 
 de transplants standardisés au sens de l’art. 3, let. d, de la loi du 8 octobre 2004 sur
-la transplantation3 qui sont issus d’organes, de tissus ou de cellules d’origine
-humaine.4
-2 Elle ne s’applique pas aux essais cliniques faisant intervenir des organes, des tissus
-
-ou des cellules vivants d’origine humaine ou animale, ni à la thérapie génique ex
-vivo.
+la transplantation3 qui sont issus d’organes, de tissus ou de cellules d’origine humaine, y compris à la thérapie génique ex vivo, pour autant que celle-ci repose sur la
+mise en œuvre de ce type de transplants.4
+2 ...5
 
 RO 2001 3511
 1
@@ -59,7 +57,10 @@ Nouvelle teneur selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 RS 810.21
 4
 Introduit par le ch. 4 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
+(RO 2007 1961). Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis
+le 1er oct. 2010 (RO 2010 4043).
+5
+Abrogé par le ch. I de l’O du 8 sept. 2010, avec effet au 1er oct. 2010 (RO 2010 4043).
 
 1
 
@@ -67,7 +68,7 @@ en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
 
 Produits thérapeutiques
 
-Art. 35
+Art. 36
 Art. 4
 
 Directives internationales
@@ -75,33 +76,34 @@ Directives internationales
 1 Les essais cliniques de médicaments doivent être conformes aux Directives des
 
 bonnes pratiques cliniques de la Conférence internationale sur l’harmonisation
-(Directives ICH) dans la version du 1er mai 19966.
+(Directives ICH) dans la version du 1er mai 19967.
+
 2 Les essais cliniques de dispositifs médicaux doivent être conformes aux disposi-
 
 tions contenues dans les annexes VIII et X de la directive 93/42/CEE du Conseil, du
-14 juin 1993, relative aux dispositifs médicaux (directive 93/42/CEE)7 ainsi que
+14 juin 1993, relative aux dispositifs médicaux (directive 93/42/CEE)8 ainsi que
 dans les annexes 6 et 7 de la directive 90/385/CEE du Conseil, du 20 juin 1990,
-concernant le rapprochement des législations des Etats membres relatives aux dispositifs médicaux implantables actifs (directive 90/385/CEE)8.9 Les bonnes pratiques
+concernant le rapprochement des législations des Etats membres relatives aux dispositifs médicaux implantables actifs (directive 90/385/CEE)9.10 Les bonnes pratiques
 des essais cliniques de dispositifs médicaux sont précisées par les normes EN ISO
-14155-1 et -2: 200310.11 Toute divergence par rapport aux bonnes pratiques requiert
+14155-1 et -2: 200311.12 Toute divergence par rapport aux bonnes pratiques requiert
 l’avis favorable explicite de la commission d’éthique compétente.
 Art. 5
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.12 essai clinique: toute étude réalisée sur l’être humain et visant à vérifier de
+a.13 essai clinique: toute étude réalisée sur l’être humain et visant à vérifier de
 manière systématique la sécurité, l’efficacité et d’autres propriétés d’un produit thérapeutique ou la biodisponibilité;
 
-5
 6
-
 7
+
 8
 9
 10
 11
 12
+13
 
 2
 
@@ -125,10 +127,10 @@ JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/
 JO L 247 du 21.9.2007, p. 21.
 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
-Nouvelle teneur selon le ch. II de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. II de l’O du 24 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 1215).
-Ces normes peuvent être obtenues auprès du Centre suisse d’information pour les règles
-techniques, Bürglistr. 29, 8400 Winterthour.
+Ces normes peuvent être obtenues auprès de l’Association suisse de normalisation,
+Bürglistr. 29, 8400 Winterthour (www.snv.ch)
 Nouvelle teneur de la phrase selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 Nouvelle teneur selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 
@@ -136,7 +138,7 @@ Essais cliniques de produits thérapeutiques
 
 812.214.2
 
-d.13 sujet de recherche: toute personne participant à un essai clinique, qu’elle
+d.14 sujet de recherche: toute personne participant à un essai clinique, qu’elle
 appartienne au groupe auquel on administre le produit thérapeutique à tester
 ou à un groupe de contrôle.
 
@@ -151,10 +153,12 @@ Protection des sujets de recherche
 1 Dans le cadre d’un essai clinique, la protection des sujets de recherche doit être
 
 garantie au sens des art. 54 à 56 LPTh.
+
 2 Le consentement éclairé des sujets de recherche doit être recueilli avant chaque
 
 essai clinique. Les exigences figurant au ch. 4.8 des Directives ICH (art. 4) doivent
 être respectées.
+
 3 Le promoteur et l’investigateur conviennent, dans l’intérêt des sujets de recherche,
 
 des modalités visant à prévenir tout dommage dans le cadre de l’essai clinique. Ils
@@ -166,12 +170,13 @@ Couverture des dommages
 1 Le promoteur répond des dommages subis par un sujet de recherche dans le cadre
 
 d’un essai clinique.
+
 2 Il doit garantir cette responsabilité. A cet effet, il peut conclure pour lui-même et
 
 pour l’investigateur une assurance couvrant leur responsabilité civile contractuelle et
 extra-contractuelle à l’endroit des sujets de recherche.
-3 S’il a son siège à l’étranger, il doit désigner une personne en Suisse qui garantisse
 
+3 S’il a son siège à l’étranger, il doit désigner une personne en Suisse qui garantisse
 cette responsabilité; il doit en outre accorder au sujet de recherche un droit d’action
 directe contre cette personne.
 4 Il peut exercer un droit de recours contre l’investigateur ou d’autres personnes qui
@@ -180,14 +185,14 @@ répondent des dommages subis par le sujet de recherche.
 5 Le promoteur et l’investigateur peuvent convenir d’assumer ensemble la réparation
 
 des dommages selon une clé de répartition préétablie.
-Art. 814
+Art. 815
 
 Investigateurs
 
 1 Est habilité à réaliser des essais cliniques à titre d’investigateur:
 
-13
 14
+15
 
 a.
 
@@ -224,25 +229,25 @@ Demande
 
 1 L’investigateur doit obtenir l’avis de la commission d’éthique compétente pour le
 
-site de recherche concerné.15
+site de recherche concerné.16
 2 A cette fin, l’investigateur remet à la commission d’éthique un dossier comportant
-
 toutes les pièces nécessaires pour qu’elle puisse donner son avis. Ce dossier doit
 comporter en particulier les pièces suivantes:
-a.16 le protocole ainsi que le cahier d’observation (Case Report Form, CRF);
+
+a.17 le protocole ainsi que le cahier d’observation (Case Report Form, CRF);
 b.
 
 l’ensemble des documents concernant le recrutement, y compris les annonces, l’information et la déclaration de consentement éclairé des sujets de
 recherche;
 
-c.17 le manuel de l’investigateur, comportant toutes les informations pertinentes
+c.18 le manuel de l’investigateur, comportant toutes les informations pertinentes
 déjà connues au sujet du produit thérapeutique à tester, y compris les informations relatives à ses propriétés, les données cliniques et non cliniques
 ainsi qu’une évaluation du mode d’administration, des risques et des précautions prises (brochure de l’investigateur ou dossier de l’essai; Clinical Investigator’s Brochure, CIB) ou, dans le cas des essais selon l’art. 13, al. 2,
 l’information autorisée pour la commercialisation;
 
-15
 16
 17
+18
 
 4
 
@@ -290,9 +295,9 @@ j.
 s’agissant des dispositifs médicaux, la liste des divergences par rapport aux
 bonnes pratiques au sens de l’art. 4, al. 2, ainsi que la liste des normes techniques applicables et des divergences par rapport à ces normes;
 
-k.18 toutes les conventions en relation avec l’essai clinique, prévues ou conclues
+k.19 toutes les conventions en relation avec l’essai clinique, prévues ou conclues
 entre le promoteur d’une part, et l’investigateur ou un organisme de recherche sous contrat d’autre part;
-l.19 la preuve de la formation ou de l’expérience requises de l’investigateur en
+l.20 la preuve de la formation ou de l’expérience requises de l’investigateur en
 matière de bonnes pratiques des essais cliniques.
 3 En sus des documents visés à l’al. 2, la commission d’éthique peut exiger un com-
 
@@ -363,8 +368,8 @@ cadre de l’essai clinique;
 
 m. le mode d’indemnisation de l’investigateur et des sujets de recherche;
 
-18
 19
+20
 
 Introduite par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 Introduite par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
@@ -375,10 +380,10 @@ Introduite par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 
 Produits thérapeutiques
 
-n.20 les clauses déterminantes de chaque convention prévue entre le promoteur
+n.21 les clauses déterminantes de chaque convention prévue entre le promoteur
 d’une part, et l’investigateur ou l’organisme de recherche sous contrat
 d’autre part, ou entre un organisme de recherche sous contrat et l’investigateur;
-o.21 les connaissances de l’investigateur en matière de bonnes pratiques des
+o.22 les connaissances de l’investigateur en matière de bonnes pratiques des
 essais cliniques.
 3 Si l’essai clinique est basé sur un protocole unique, mais réalisé dans des sites de
 
@@ -393,11 +398,12 @@ Délai imparti à la commission pour donner son avis
 1 La commission d’éthique donne son avis dans les 30 jours après réception du dos-
 
 sier complet.
+
 2 Si la commission d’éthique exige un complément d’information ou un rapport
 
 d’expertise externe au sens de l’art. 9, al. 3, le délai commence à courir dès réception
 des documents requis.
-Art. 1222
+Art. 1223
 
 Retrait de l’avis favorable et réévaluation
 
@@ -405,6 +411,7 @@ Retrait de l’avis favorable et réévaluation
 
 veaux, des effets indésirables graves de médicaments ou des incidents graves
 l’exigent. Elle peut retirer son avis favorable.
+
 2 Elle notifie sans délai le retrait de son avis favorable à l’investigateur, au canton
 
 compétent et à l’Institut suisse des produits thérapeutiques (institut).
@@ -420,16 +427,18 @@ Annonce à l’institut
 1 Le promoteur est tenu d’annoncer à l’institut tout essai clinique avant de procéder à
 
 sa réalisation.
+
 2 Les essais cliniques de dispositifs médicaux conformes ne doivent pas être annon-
 
 cés à l’institut, dans la mesure où ces produits:
-a.23 sont autorisés à être mis sur le marché en Suisse et
+
+a.24 sont autorisés à être mis sur le marché en Suisse et
 b.
 
-20
 21
 22
 23
+24
 
 6
 
@@ -455,8 +464,8 @@ a.
 la documentation définie dans les Directives ICH (art. 4), lorsqu’il s’agit
 d’un essai clinique de médicament;
 
-b. 24 la documentation définie à l’annexe VIII de la directive 93/42/CEE25 ou à
-l’annexe 6 de la directive 90/385/CEE26, lorsqu’il s’agit d’un essai clinique
+b. 25 la documentation définie à l’annexe VIII de la directive 93/42/CEE26 ou à
+l’annexe 6 de la directive 90/385/CEE27, lorsqu’il s’agit d’un essai clinique
 de dispositif médical;
 c.
 
@@ -466,7 +475,7 @@ l’avis favorable de la commission d’éthique ainsi que les documents supplé
 
 recherche sous contrat, il faut en outre joindre au dossier une copie du contrat liant
 les deux parties. Ce contrat doit décrire clairement les tâches transférées.
-3 ...27
+3 ...28
 4 Pour autant que la protection des sujets de recherche est garantie, l’institut peut
 
 prévoir une documentation allégée dans les cas suivants:
@@ -475,7 +484,7 @@ a.
 essais cliniques effectués avec des médicaments contenant des principes
 actifs connus, dans le but de recueillir des données sur l’application;
 
-b.28 essais cliniques de phase IV concernant des médicaments.
+b.29 essais cliniques de phase IV concernant des médicaments.
 Art. 15
 
 Autorisation de l’essai clinique
@@ -485,25 +494,25 @@ Autorisation de l’essai clinique
 l’institut n’émet aucune objection dans les 30 jours après réception de la
 demande complète, l’essai clinique peut débuter. Ce délai est de 60 jours lorsque
 l’essai clinique porte sur des produits radiopharmaceutiques au sens de l’art. 29 de
-l’ordonnance du 22 juin 1994 sur la radioprotection29.
-
+l’ordonnance du 22 juin 1994 sur la radioprotection30.
 2 Si l’institut n’a aucune objection à formuler, il autorise l’essai clinique avant la fin
 
 du délai imparti.
+
 3 Si l’institut ou l’Office fédéral de la santé publique (OFSP) exige un complément
 
 d’information ou un rapport d’expertise externe, le délai stipulé à l’al. 1 commence à
-courir dès réception des documents requis par l’institut ou l’OFSP.30
+courir dès réception des documents requis par l’institut ou l’OFSP.31
 
-24
 25
 26
 27
 28
 29
 30
+31
 
-Nouvelle teneur selon le ch. II de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. II de l’O du 24 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 1215).
 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
 JO L 247 du 21.9.2007, p. 21.
@@ -537,7 +546,7 @@ l’introduction d’informations génétiques dans des cellules somatiques (th�
 b.
 
 les essais cliniques de produits thérapeutiques contenant des microorganismes génétiquement modifiés au sens de l’ordonnance du 25 août 1999 sur
-l’utilisation confinée31.
+l’utilisation confinée32.
 
 2 Le promoteur est tenu de déposer une demande d’autorisation. En sus des docu-
 
@@ -571,12 +580,12 @@ Procédure d’autorisation
 1 Avant d’autoriser l’essai clinique, l’institut requiert l’avis de la Commission fédé-
 
 rale d’experts pour la sécurité biologique, de l’Office fédéral de l’environnement
-(OFEV)32 et de l’OFSP.
+(OFEV)33 et de l’OFSP.
 2 Il octroie l’autorisation pour autant que:
 
 a.
-31
 32
+33
 
 8
 
@@ -610,7 +619,6 @@ sur la base de l’évaluation des données environnementales.
 
 statue sur l’octroi de l’autorisation dans les 90 jours après réception de la
 demande complète.
-
 4 L’institut communique sa décision aux autorités fédérales et cantonales compéten-
 
 tes et concernées, à la commission d’éthique compétente ainsi qu’à la Commission
@@ -629,9 +637,11 @@ Art. 19
 
 Modification en cours d’essai clinique
 
-1 Le promoteur annonce à l’institut toute modification de la documentation.33
-1bis Le promoteur communique à l’institut toute modification essentielle du protocole intervenant après le début de l’essai; il indique en particulier les raisons et le
-contenu des modifications et confie à l’investigateur le soin d’obtenir l’avis favorable de la commission d’éthique compétente.34
+1 Le promoteur annonce à l’institut toute modification de la documentation.34
+1bis Le promoteur communique à l’institut toute modification essentielle du proto-
+
+cole intervenant après le début de l’essai; il indique en particulier les raisons et le
+contenu des modifications et confie à l’investigateur le soin d’obtenir l’avis favorable de la commission d’éthique compétente.35
 2 Sont réputées essentielles en particulier les modifications qui:
 
 a.
@@ -650,8 +660,8 @@ influent sur les autres paramètres évalués par la commission d’éthique.
 
 proposition de modification.
 
-33
 34
+35
 
 Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 Anciennement al. 1.
@@ -663,12 +673,10 @@ Anciennement al. 1.
 Produits thérapeutiques
 
 4 Si la commission d’éthique s’exprime en faveur de la modification et que l’institut
-
-ne formule aucune objection dans les 30 jours après réception de l’annonce de modification, le promoteur poursuit l’essai clinique selon le protocole modifié.35 A
+ne formule aucune objection dans les 30 jours après réception de l’annonce de modification, le promoteur poursuit l’essai clinique selon le protocole modifié.36 A
 défaut, le promoteur doit, soit tenir compte des objections et modifier le protocole en
 conséquence, soit retirer sa proposition de modification.
 5 Si le promoteur apporte au protocole des modifications mineures ne tombant pas
-
 sous le coup de l’al. 2, celles-ci doivent être annoncées à la commission d’éthique
 par l’investigateur.
 6 Pour les essais soumis à autorisation, toutes les modifications sont elles aussi sou-
@@ -697,12 +705,13 @@ Annonce de l’achèvement ou de l’arrêt de l’essai
 
 la commission d’éthique par l’investigateur, et ce dans les 90 jours après la fin de
 l’essai.
+
 2 En cas d’arrêt, ce délai est réduit à quinze jours. Les raisons de l’arrêt doivent être
 
 clairement indiquées.
 3 Le promoteur remet un rapport final à l’institut dans les six mois suivant l’arrêt ou
 
-l’achèvement de l’essai clinique.36
+l’achèvement de l’essai clinique.37
 Art. 22
 
 Annonce d’événements indésirables survenant lors d’essais cliniques
@@ -714,8 +723,8 @@ grave, n’ayant pas obligatoirement un rapport évident de cause à effet avec 
 pas être annoncés immédiatement en vertu du protocole ou de la brochure de
 l’investigateur. L’investigateur fournit alors au promoteur un rapport écrit et exhaustif. Les sujets de recherche doivent être désignés par un numéro de code.
 
-35
 36
+37
 
 10
 
@@ -727,9 +736,12 @@ Essais cliniques de produits thérapeutiques
 812.214.2
 
 2 Les événements indésirables et les résultats de laboratoire anormaux qualifiés par
+
 le protocole de déterminants pour les analyses d’innocuité doivent être annoncés au
 promoteur dans les délais fixés par ledit protocole.
+
 3 En cas de décès d’un sujet de recherche, l’investigateur remet au promoteur et à la
+
 commission d’éthique compétente tous les compléments d’information nécessaires.
 4 Le promoteur tient un registre de tous les événements indésirables annoncés par
 
@@ -758,7 +770,7 @@ l’institut par le promoteur, et à la commission d’éthique par l’investig
 état dans leur rapport de la sécurité des sujets de recherche.
 5 Les effets indésirables graves liés à l’emploi de produits radiopharmaceutiques
 
-seront de plus déclarés par le promoteur à l’OFSP dans le délai défini à l’al. 2.37
+seront de plus déclarés par le promoteur à l’OFSP dans le délai défini à l’al. 2.38
 Art. 24
 
 Annonce d’incidents graves liés à l’emploi de dispositifs médicaux
@@ -769,24 +781,23 @@ incident susceptible d’être lié à l’utilisation d’un dispositif médica
 conforme, à l’emploi d’un dispositif médical différent de celui qui est prévu ou à une
 intervention effectuée dans le cadre d’un essai, qui a entraîné ou aurait pu entraîner
 le décès ou porter gravement atteinte à la santé de patients, d’utilisateurs ou de tiers
-doit être immédiatement annoncé à l’institut et à la commission d’éthique compétente. Le promoteur informe l’institut et l’investigateur la commission d’éthique. 38
-
+doit être immédiatement annoncé à l’institut et à la commission d’éthique compétente. Le promoteur informe l’institut et l’investigateur la commission d’éthique. 39
 2 Pendant toute la durée de l’essai clinique, la liste de tous les incidents au sens de
 
 l’al. 1 est présentée une fois par année à l’institut par le promoteur, et à la commission d’éthique par l’investigateur; ils font état dans leur rapport de la sécurité des
 sujets de recherche.
-37
 38
+39
 
 Introduit par le ch. II 3 de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5651).
-Nouvelle teneur selon le ch. II de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. II de l’O du 24 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 1215).
 
 11
 
 812.214.2
-Art. 2539
+Art. 2540
 
 Produits thérapeutiques
 
@@ -798,6 +809,7 @@ jusqu’à la date de péremption du dernier lot livré de la préparation test�
 dernier dispositif médical fabriqué, mais au moins pendant dix ans à partir de
 l’achèvement ou de l’arrêt de l’essai clinique, et pendant quinze ans au moins en cas
 de recours à un dispositif médical implantable.
+
 2 L’investigateur responsable est tenu d’archiver tous les documents nécessaires à
 
 l’identification et au suivi médical des sujets de recherche ainsi que toutes les autres
@@ -813,12 +825,11 @@ Directives sur le système d’autorisation et d’annonce
 édicte des directives techniques sur le système d’autorisation et
 d’annonce ainsi que sur la documentation; ce faisant, il tient compte des normes
 internationales harmonisées correspondantes.
-
 2 L’institut, l’OFSP et l’OFEV édictent en commun des directives sur l’évaluation
+
 des risques pour l’être humain et l’environnement dans le cadre d’essais cliniques au
 sens de l’art. 16.
-
-Art. 26a40
+Art. 26a41
 
 Traitement des données personnelles
 
@@ -838,7 +849,7 @@ qui s’avèrent essentielles pour l’appréciation d’essais cliniques.
 
 2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données41.
+sur la protection des données42.
 
 Section 7
 Inspections, mesures administratives et information des cantons
@@ -849,13 +860,14 @@ Inspections et mesures administratives
 1 L’institut peut en tout temps inspecter ou faire inspecter les promoteurs, les orga-
 
 nismes de recherche sous contrat ainsi que les sites de recherche, les installations et
-39
+
 40
 41
+42
 
 12
 
-Nouvelle teneur selon le ch. II de l'O du 24 mars 2010, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. II de l’O du 24 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 1215).
 Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 RS 235.1
@@ -864,12 +876,12 @@ Essais cliniques de produits thérapeutiques
 
 812.214.2
 
-les laboratoires, et consulter l’ensemble de la documentation et des données concernant un essai clinique.42 Il en informe les autorités cantonales, qui peuvent prendre
+les laboratoires, et consulter l’ensemble de la documentation et des données concernant un essai clinique.43 Il en informe les autorités cantonales, qui peuvent prendre
 part à l’inspection.
 2 L’institut peut interrompre l’essai clinique, le soumettre à des charges et à des
 
 conditions ou l’interdire lorsque:
-a.43 des raisons donnent à penser que les exigences relatives à la réalisation de
+a.44 des raisons donnent à penser que les exigences relatives à la réalisation de
 l’essai clinique ne sont pas remplies ou que la documentation au sens de
 l’art. 14 a été modifiée sans annonce préalable, ou que l’essai n’est pas
 conduit conformément à la documentation;
@@ -879,7 +891,6 @@ de nouvelles informations relatives à l’innocuité ou aux bases scientifiques
 l’exigent.
 
 3 Avant de prendre une décision, l’institut accorde au promoteur ou à l’investigateur
-
 la possibilité de prendre position. Le délai accordé est d’une semaine.
 4 Si l’institut constate que le promoteur, l’investigateur ou toute autre personne par-
 
@@ -901,8 +912,8 @@ Information des cantons
 
 L’institut communique aux cantons concernés les informations suivantes:
 
-42
 43
+44
 
 a.
 
@@ -958,11 +969,12 @@ Organisation
 
 membres. Ils annoncent ceux-ci à l’institut. Ils peuvent aussi déclarer compétente
 une commission d’éthique d’un autre canton.
+
 2 Ils réglementent le financement des commissions d’éthique.
 3 Ils veillent à la formation et au perfectionnement des membres des commissions
+
 d’éthique. L’institut soutient les cantons et fournit des informations spécialisées aux
 membres des commissions d’éthique.
-
 Art. 30
 
 Composition
@@ -972,9 +984,7 @@ Composition
 commissions d’éthique doivent être constituées de manière à disposer de
 l’expérience et des qualifications nécessaires pour vérifier et évaluer les aspects
 scientifiques, médicaux et éthiques d’un essai clinique.
-
 2 Les commissions d’éthique doivent compter parmi leurs membres au moins trois
-
 médecins disposant d’une expérience approfondie dans l’évaluation de l’efficacité et
 de la sécurité des produits thérapeutiques ou dans le domaine des essais cliniques,
 ainsi que trois non-médecins justifiant d’une expérience dans le domaine éthique,
@@ -982,6 +992,7 @@ social ou juridique. Au moins un membre de la commission d’éthique doit être
 3 La composition des commissions d’éthique doit être équilibrée du point de la
 
 représentation des deux sexes et de celle des non-professionnels de la santé.
+
 4 Les commissions d’éthique peuvent faire appel à des experts. Si les connaissances
 
 spécialisées font défaut pour l’évaluation d’un essai clinique, les commissions
@@ -998,9 +1009,9 @@ a.
 ils doivent disposer des connaissances spécialisées et connaître les conditions locales nécessaires pour évaluer l’aptitude de l’investigateur, les installations et le protocole, le choix des sujets de recherche et les mesures
 visant à garantir la confidentialité des données;
 
-abis.44 ils doivent suivre un cours d’introduction en vue des tâches de la commission d’éthique et se perfectionner en permanence en la matière;
+abis.45 ils doivent suivre un cours d’introduction en vue des tâches de la commission d’éthique et se perfectionner en permanence en la matière;
 
-44
+45
 
 14
 
@@ -1047,7 +1058,6 @@ Règlement
 et prend ses décisions.
 2 Ce règlement doit être soumis au canton concerné.
 3 Le canton publie le règlement conjointement avec la liste des membres et de leur
-
 fonction professionnelle et le remet à l’institut.
 
 Section 9
@@ -1058,7 +1068,7 @@ Art. 35
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur les essais cliniques de produits immunologiques45
+L’ordonnance du 26 juin 1996 sur les essais cliniques de produits immunologiques46
 est abrogée.
 Art. 36
 
@@ -1069,14 +1079,14 @@ Droit transitoire
 qu’ils reconnaissent, et ce dans un délai d’une année à compter de l’entrée en
 vigueur de la présente ordonnance.
 2 Les essais cliniques lancés avant l’entrée en vigueur de la présente ordonnance
-
 restent soumis à l’ancien droit.
+
 Art. 37
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
-45
+46
 
 [RO 1996 2342]
 
