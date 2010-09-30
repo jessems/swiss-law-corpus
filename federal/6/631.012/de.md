@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100901-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2010)
+vom 4. April 2007 (Stand am 1. Oktober 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -160,9 +160,10 @@ als tragbar erachteter reduzierter Zollansatz.
 3 Die OZD kann weitere Angaben und Nachweise verlangen, wenn dies für die
 
 Beurteilung des Gesuchs erforderlich ist.
-4 Sie unterbreitet das Gesuch den betroffenen Organisationen und Bundesstellen zur
 
+4 Sie unterbreitet das Gesuch den betroffenen Organisationen und Bundesstellen zur
 Stellungnahme.
+
 Art. 6
 
 Besondere Angaben in der Zollanmeldung
@@ -184,10 +185,10 @@ ihre Verkaufs- und Lieferdokumente mit dem Verwendungsvorbehalt nach
 Artikel 8 versehen.
 
 3 Bei der Verbringung von Waren ins Zollgebiet muss die zollbegünstigte Person mit
-
 ihrer Verpflichtungsnummer in der Zollanmeldung als Empfängerin, per Adresse
 des Lagerhalters oder Verarbeiters, aufgeführt werden, sofern zollbegünstigte Waren
 in ihrem Auftrag vorerst einer Drittperson zur Lagerung oder Verarbeitung zugeführt werden.
+
 Art. 7
 
 Verwendungsnachweis
@@ -195,9 +196,10 @@ Verwendungsnachweis
 1 Die zollbegünstigte Person muss der Zollverwaltung auf Verlangen nachweisen,
 
 dass sie die Waren der Verwendungsverpflichtung entsprechend verwendet hat.
-2 Verwendet sie die Waren im eigenen Betrieb, so muss sie Fabrikationskontrollen
 
+2 Verwendet sie die Waren im eigenen Betrieb, so muss sie Fabrikationskontrollen
 führen oder den Nachweis auf andere geeignete Weise erbringen.
+
 Art. 8
 
 Weitergabe von unveränderten zollbegünstigten Waren
@@ -206,9 +208,8 @@ Weitergabe von unveränderten zollbegünstigten Waren
 
 kaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht
 werden.
-2 Wer unverändert weitergegebene Waren nicht gemäss der Verwendungsverpflich-
 
-tung der zollbegünstigten Person oder gemäss dem Verwendungsvorbehalt verwendet, muss bei der OZD eine neue Zollanmeldung einreichen.
+2 Wer unverändert weitergegebene Waren nicht gemäss der Verwendungsverpflichtung der zollbegünstigten Person oder gemäss dem Verwendungsvorbehalt verwendet, muss bei der OZD eine neue Zollanmeldung einreichen.
 
 3
 
@@ -231,6 +232,7 @@ Verwendungen mit reduzierten Zollansätzen
 
 Zollabgaben unterliegen (Art. 14 Abs. 5 ZG), kann bei der OZD ein Gesuch um
 Rückerstattung der Differenz stellen.
+
 2 Das Gesuch kann nur gestellt werden für:
 
 a.
@@ -372,6 +374,7 @@ nach der Rohmasse, wenn die Rohstoffe unverändert abgegeben werden.
 2 Die OZD legt in Absprache mit der gesuchstellenden Person die Berechnungsart
 
 fest.
+
 3 Massgebend sind:
 
 a.
@@ -395,6 +398,7 @@ Verwendungsnachweis
 
 Rückerstattung beantragt, nach Artikel 13 Absatz 2 verwendet oder verkauft worden
 sind.
+
 2 Als Verwendungsnachweis gelten:
 
 a.
@@ -414,6 +418,7 @@ Verkaufs- und Lieferdokumente.
 3 Für weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder ge-
 
 währt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.10
+
 Art. 18
 
 Fabrikationskontrolle und Verkaufsstatistik
@@ -421,12 +426,11 @@ Fabrikationskontrolle und Verkaufsstatistik
 1 Die Fabrikationskontrolle muss mindestens folgende Angaben zum hergestellten
 
 Produkt enthalten:
+a.
 
 10
 
 6
-
-a.
 
 die Rezeptur;
 
@@ -485,6 +489,7 @@ Rückerstattungsgesuch
 
 und innerhalb von drei Jahren seit der Ausstellung der Veranlagungsverfügung bei
 der OZD eingereicht werden.
+
 2 Die gesuchstellende Person muss die Berechtigung nach Artikel 19 nachweisen.
 
 Art. 21
@@ -499,6 +504,7 @@ Vorgängiges Einverständnis zur anderen Verwendung
 1 Die Ware darf erst anders verwendet oder abgegeben werden, wenn die OZD das
 
 Einverständnis dazu gegeben hat.
+
 2 Wird eine Ware ohne Einverständnis der OZD zu einem geänderten Zweck ver-
 
 wendet oder abgegeben, ist der Anspruch auf eine Rückerstattung verwirkt.
@@ -519,6 +525,7 @@ Warenbuchhaltung
 1 Die zollbegünstigte Person muss Aufzeichnungen über die Lagerbestände und den
 
 Verkehr mit zollbegünstigten Waren führen.
+
 2 Die Aufzeichnungen müssen folgende Angaben enthalten:
 
 a.
@@ -581,6 +588,7 @@ Nachträgliche Bezahlung der Zollschuld
 1 Die zollbegünstigte Person muss in Fällen nach Artikel 25 die Differenz zwischen
 
 dem reduzierten und dem normalen Zollansatz nachzahlen.
+
 2 Die OZD verzichtet in begründeten Fällen auf die Nachzahlung, namentlich wenn:
 
 a.
@@ -691,8 +699,8 @@ Tiere der Schweinegattung, lebend
 
 Zugeschnittene Rindsbinden, ausgebeint,
 30 99 gefroren
-0206.
 Geniessbare Schlachtnebenprodukte
+0206.
 22 90 von Tieren der Rindvieh-, Schweine29 90 oder Schafgattung, gefroren
 41 91
 41 99
@@ -722,28 +730,27 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
-(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom
-24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom
-27 Sept. 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom
-31. Okt. 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der
-OZD vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des
-EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
-(AS 2008 3219), vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008
-(AS 2008 4147), vom 30. Sept. 2008 (AS 2008 4693), vom 29. Okt. 2008
-(AS 2008 5161), vom 26. Nov. 2008 (AS 2008 5991), der V des EFD vom 19. Dez. 2008
-(AS 2009 87), der V der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009
-(AS 2009 579), vom 27. Febr. 2009 (AS 2009 1021), vom 25. März 2009
-(AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom 27. Mai 2009
-(AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
-17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
-28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25. Nov. 2009
-(AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS 2010 531),
-vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
+2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
+2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
+2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
+vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
+vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
+vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
+2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
+5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V der OZD vom 23. Dez.
+2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom 27. Febr. 2009 (AS 2009
+1021), vom 25. März 2009 (AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom
+27. Mai 2009 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des
+EFD vom 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009
+3945), vom 28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25.
+Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS
+2010 531), vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
 28. April 2010 (AS 2010 2053), vom 26. Mai 2010 (AS 2010 2211), der V des EFD vom
-26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom
-29. Juli 2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503)
-und Ziff. I der V der OZD vom 30. Aug. 2010, in Kraft seit 1. Sept. 2010
-(AS 2010 3979).
+26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom 29. Juli
+2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503), Ziff. I
+der V der OZD vom 30. Aug. 2010 (AS 2010 3979) und vom 28. Sept. 2010, in Kraft seit
+1. Okt. 2010 (AS 2010 4479).
 SR 632.10 Anhang
 
 631.012
@@ -944,11 +951,11 @@ Produkten der
 ohne Zusatz von Zucker oder anderen
 Tarifnummer 2007
 Süssstoffen
+zur Herstellung von
 1001.
 Hartweizen
-zur Herstellung von
-10 38 Bemerkung:
-Würzmitteln, Eiweisshydrolysaten, Suppen,
+Würzmitteln, Eiweiss10 38 Bemerkung:
+hydrolysaten, Suppen,
 Die Zollbegünstigung wird gewährt,
 Saucen oder Vitaminwenn aus dem Hartweizen im Durchpräparaten
 schnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen und
@@ -1143,23 +1150,6 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 
-––.60
-
-zur Herstellung von
-Teigwaren
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Alkoholgewinnung
-oder zu technischen
-Zwecken
-
-8.50
-
 1008.
 1008.
 1008.
@@ -1205,6 +1195,18 @@ Triticale
 
 14
 
+zur Herstellung von
+Teigwaren
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur Alkoholgewinnung
+oder zu technischen
+Zwecken
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1215,15 +1217,17 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+––.60
 2.50
 frei
 4.––
 6.50
-5.––
+4.––
 20.—
 20.—
 20.—
 
+8.50
 4.50
 40.—
 4.50
@@ -1268,57 +1272,36 @@ Flocken oder gemahlen
 
 Verwendung
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
 10.—
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
-40.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-10.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
-10.—
-
 10.—
 4.50
 4.50
@@ -1326,9 +1309,26 @@ Zwecken
 10.—
 
 40.—
+40.—
 10.—
 10.—
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+
+10.—
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
+10.—
 10.—
 10.—
 
@@ -1372,10 +1372,6 @@ geschält oder gerollt
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1392,48 +1388,53 @@ Futtermittelanfall
 zur Herstellung von
 Cornflakes
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 10.—
-
-zu technischen
-Zwecken
-
-1.—
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-40.—
-
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
-10.20
+7.80
 —.60
 
 10.—
 4.50
 
-40.—
+zu technischen
+Zwecken
+
 1.—
+
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+
+40.—
+
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
+1.—
+
+40.—
+
 10.—
-11.40
+9. —
 10.—
 10.—
 10.—
@@ -1484,6 +1485,10 @@ Stärke
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur menschlichen
 Ernährung, jedoch nicht
 zur Teilentfettung
@@ -1493,12 +1498,17 @@ Ernährung
 zu technischen
 Zwecken
 
+26.13
+
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
+
+1.50
+
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1529,15 +1539,9 @@ Zwecken
 zu technischen
 Zwecken
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-26.13
 28.80
 10.—
 
-1.50
 10.—
 
 1.50
@@ -1592,30 +1596,6 @@ Cellulose-Azetat und
 Viskose
 zur Herstellung von
 Speisefetten
-
-—.10
-
-als Hilfsmittel bei der
-Schinkenherstellung
-zu technischen
-Zwecken
-
-20.—
-
-zur Herstellung von
-Speisefetten
-
-15.—
-
-zu technischen
-Zwecken
-
-1.—
-
-zu technischen
-Zwecken
-
-1.—
 
 1205.
 
@@ -1678,10 +1658,34 @@ brutto
 
 —.10
 
+—.10
+
 3.—
 3.—
 
 20.—
+
+als Hilfsmittel bei der
+Schinkenherstellung
+zu technischen
+Zwecken
+
+20.—
+
+zur Herstellung von
+Speisefetten
+
+15.—
+
+zu technischen
+Zwecken
+
+1.—
+
+zu technischen
+Zwecken
+
+1.—
 
 1.—
 
@@ -1950,6 +1954,10 @@ Fraktionen der Nr. 1509
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -1962,18 +1970,14 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
+140.90
+
 zur Herstellung von
 Speiseölen und -fetten
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-140.90
+146.15
 
 144.90
-
-146.15
 
 zu technischen
 Zwecken
@@ -1995,28 +1999,7 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
 1511.
-
-zu technischen
-Zwecken
-
-1.—
-
-––.10
-
-1511.
-
-zur Herstellung von
-Produkten der Tarifnummer 2104.1000
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
 
 Palmöl und seine Fraktionen, auch
 10 90 raffiniert, aber nicht chemisch
@@ -2027,6 +2010,7 @@ Palmöl und seine Fraktionen, auch
 1511.
 Palmöl, rohes
 10 90
+1511.
 
 1511.
 
@@ -2063,6 +2047,25 @@ Vermischen mit andern Rohstoffen und
 Materialien einen Fabrikationsprozess
 
 22
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zu technischen
+Zwecken
+
+1.—
+
+zur Herstellung von
+Produkten der Tarifnummer 2104.1000
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+
+––.10
 
 (Die Nachraffination
 umfasst eine oder
@@ -2309,8 +2312,8 @@ Vermischen mit andern Rohstoffen und
 Materialien einen Fabrikationsprozess
 durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
 bestimmte Formen für den Einzelverkauf genügt nicht.
-1513.
 Kokosöl (Kopraöl), Palmkernöl oder
+1513.
 11 90 Babassuöl und ihre Fraktionen, auch
 19 18 raffiniert, aber nicht chemisch
 19 19 modifiziert
@@ -2839,8 +2842,8 @@ Hülsenfrüchte, ausgelöst, vorgekocht
 2005.
 Peperoncini (capsicum annuum L.),
 99 11 in Behältnissen von mehr als 50 kg
-2008.
 Pulpen
+2008.
 19 10
 20 00
 30 10
@@ -2868,18 +2871,18 @@ getaucht und gefroren
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
+
 2009.
 
 Säfte von tropischen Früchte, ohne
 80 81 Zusatz von Zucker oder anderen Süssstoffen
-Andere Säfte als von tropischen
 2009.
+Andere Säfte als von tropischen
 80 89 Früchte, ohne Zusatz von Zucker
 oder anderen Süssstoffen
 2102.
 Hefesuspensionen «Metiozim»
 10 99
-
 2102.
 
 2103.
@@ -2926,7 +2929,6 @@ zur Herstellung von
 Chips
 
 10.––
-––.10
 
 zur Herstellung von
 alkoholfreiem
@@ -2935,9 +2937,6 @@ von Traubensaft mit
 anderen Fruchtsäften
 zur industriellen
 Weiterverarbeitung
-
-15.—
-
 zur Herstellung von
 Produkten der
 Tarifnummer 2007
@@ -2949,9 +2948,10 @@ Lebensmittelindustrie
 zur Weiterverarbeitung
 
 ––.10
+15.—
 
 ––.10
-
+––.10
 1.—
 
 1.—
@@ -3141,6 +3141,41 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
+––.10
+
+zur Herstellung von
+Verpackungsfolien
+zur Herstellung von
+Faserzement
+
+––.10
+
+zur Herstellung von
+fotografischen Filmen,
+auch lediglich Auftragen einer Haftschicht
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten
+Folien zum Bedrucken
+oder Beschriften
+zum Gerben
+
+10.—
+
+zur Herstellung von
+Papier und Pappe oder
+Windeln und dgl.
+
+—.35
+
+zur Herstellung von
+Papier und Pappe oder
+Windeln und dgl.
+zur Herstellung von
+Papier und Pappe oder
+Windeln und dgl.
+
+—.10
+
 3823.
 
 21 00
@@ -3174,27 +3209,7 @@ Nasse an- oder vorgegerbte Leder, mit
 11 00 mehr als 50 Gewichtsprozent Wasser
 19 00
 
-1.—
-
 —.03
-
-zur Herstellung von
-Verpackungsfolien
-zur Herstellung von
-Faserzement
-
-––.10
-
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten
-Folien zum Bedrucken
-oder Beschriften
-zum Gerben
-
-10.—
 
 3.80
 
@@ -3209,10 +3224,9 @@ Sulfat-Holzzellstoff, anderer als solcher
 11 00 zum Auflösen
 19 00
 29 00
-4703.
 Sulfat-Holzzellstoff, anderer als solcher
+4703.
 21 00 zum Auflösen
-
 Halbzellstoff aus Holz, chemisch,
 00 00 thermisch und mechanisch aufgeschlossen (CTMP = Chemical
 Thermo-Mecanical Pulp)
@@ -3223,7 +3237,7 @@ mit einem auf den gesamten Fasergehalt bezogenen Anteil an im Sulfatoder Natronv
 
 32
 
-––.10
+1.—
 
 10 00
 
@@ -3234,21 +3248,6 @@ mit einem auf den gesamten Fasergehalt bezogenen Anteil an im Sulfatoder Natronv
 Zollansatz
 Fr. je 100 kg
 brutto
-
-zur Herstellung von
-Papier und Pappe oder
-Windeln und dgl.
-
-—.35
-
-zur Herstellung von
-Papier und Pappe oder
-Windeln und dgl.
-zur Herstellung von
-Papier und Pappe oder
-Windeln und dgl.
-
-—.10
 
 zur Herstellung von
 Karton zu Verpackungszwecken oder
@@ -3536,17 +3535,18 @@ Gewebe aus synthetischen
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Herstellung von
 Seilen, Kordeln,
 Bändern und Gurten
 zum Umspinnen oder
 Umzwirnen
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 ––.50
+10.—
 
 zur Herstellung von
 Seilen, Kordeln,
@@ -3556,16 +3556,16 @@ Weben
 
 ––.50
 
-10.—
-
-55.—
-
 zum Zwirnen oder
 Weben
 zum Umspinnen oder
 Umzwirnen
 
 40.—
+
+55.—
+
+10.—
 
 zum Umspinnen oder
 Umzwirnen
@@ -3581,8 +3581,6 @@ gewerbsmässige
 Stickerei
 
 30.—
-
-10.—
 
 ––.50
 100.—
@@ -3620,16 +3618,16 @@ Gewebe aus synthetischen Kurzfasern,
 Gewebe aus synthetischen Kurzfasern,
 roh, gebleicht oder gefärbt, mit einem
 Quadratmetergewicht von
-5513.
 – nicht mehr als 170 g
+5513.
 11 00/
 29 00
 5514.
 – mehr als 170 g
 11 00/
 29 00
-5515.
 Andere Gewebe aus synthetischen
+5515.
 11 10 Kurzfasern, roh, gebleicht oder gefärbt
 11 20
 12 10
@@ -3838,10 +3836,8 @@ zur Wiedergewinnung
 von Edelmetallen
 zum Shreddern
 
-8.––
-
 27.—
-
+8.––
 8.––
 8.––
 8.––
@@ -3868,7 +3864,6 @@ Draht aus Eisen oder nicht legiertem
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
-
 7226.
 7601.
 7605.
@@ -3878,6 +3873,10 @@ Elektrobleche aus Siliciumstahl, in
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Herstellung
 von Drahtstiften
 zum Bau des
@@ -3885,11 +3884,19 @@ elektrischen Teiles
 von Maschinen und
 Apparaten
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 ––.10
+
+zum Pressen, Walzen
+oder Ziehen
+zum Ziehen und
+zur industriellen
+Weiterverarbeitung
+zum Einbau in Motortransportkarren für die
+Landwirtschaft der
+Tarifnummer 8704
+
+10.—
+
 —.20
 
 11 11/
@@ -3902,16 +3909,6 @@ Draht aus Aluminium
 
 Kolbenmotoren mit Kompressions20 10 zündung (Dieselmotoren)
 
-zum Pressen, Walzen
-oder Ziehen
-zum Ziehen und
-zur industriellen
-Weiterverarbeitung
-zum Einbau in Motortransportkarren für die
-Landwirtschaft der
-Tarifnummer 8704
-
-10.—
 —.60
 21.––
 
