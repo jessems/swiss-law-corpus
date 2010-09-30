@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20100101-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° gennaio 2010)
+del 4 aprile 2007 (Stato 1° ottobre 2010)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -61,7 +61,8 @@ RS 631.0
 2
 RS 631.01
 3
-RS 172.215.1
+[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
+5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l'O del 17 feb. 2010 (RS 172.215.1).
 
 1
 
@@ -132,6 +133,7 @@ Annuncio del passaggio transfrontaliero di animali per il pascolo
 1 Il detentore degli animali deve annunciare all’ufficio doganale l’arrivo di una
 
 mandria con due giorni di anticipo.
+
 2 L’ufficio doganale decide l’orario e il luogo dell’imposizione.
 
 2
@@ -146,11 +148,10 @@ Condizioni per il passaggio transfrontaliero di animali per il pascolo
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
 1 Il detentore deve comprovare di disporre dei pascoli o delle provviste di foraggio
-
 necessari per la specie e il numero di animali.
 2 Prima di un passaggio transfrontaliero per il pascolo gli animali devono essere
-
 rimasti almeno un mese nel loro paese di provenienza.
+
 Art. 9
 
 Elenco degli animali e lista degli attrezzi
@@ -159,6 +160,7 @@ Elenco degli animali e lista degli attrezzi
 1 Alla dichiarazione doganale vanno allegati un elenco degli animali e una lista degli
 
 attrezzi.
+
 2 L’elenco degli animali deve contenere i seguenti dati:
 
 a.
@@ -196,6 +198,7 @@ Registro del bestiame
 
 del bestiame. Tutte le variazioni del numero degli animali, segnatamente le nascite, i
 decessi o le vendite, vanno iscritte indicandone la data.
+
 2 Al momento del ritorno degli animali nel paese di provenienza il detentore deve
 
 presentare il registro all’ufficio doganale.
@@ -205,10 +208,8 @@ Animali nati
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
 1 Gli animali nati in territorio doganale svizzero devono essere esportati nel paese di
-
 provenienza al più tardi con la mandria. Essi vanno dichiarati nel regime d’esportazione.
 2 Gli animali nati in territorio doganale estero devono essere dichiarati nel regime di
-
 immissione in libera pratica. Essi sono ammessi in franchigia di dazio se sono annotati nel registro del bestiame e se sono importati in territorio doganale svizzero al più
 tardi con la mandria.
 
@@ -229,8 +230,8 @@ secondo l’articolo 9 capoverso 2 sono esenti da dazio.
 
 entro un mese dalla reimportazione degli animali.
 3 Il latte e i latticini di animali esteri devono essere notificati all’ufficio doganale
-
 solamente se sono esportati dal territorio doganale svizzero.
+
 Art. 13
 
 Animali morti
@@ -239,6 +240,7 @@ Animali morti
 1 La carne fresca e le pelli gregge di animali svizzeri periti o abbattuti d’urgenza in
 
 territorio doganale estero sono esenti da dazio.
+
 2 Gli animali esteri periti o abbattuti d’urgenza in territorio doganale svizzero non
 
 devono essere esportati se vengono distrutti in detto territorio. Occorre presentare
@@ -277,12 +279,15 @@ dall’Amministrazione delle dogane.
 2 In casi eccezionali l’Amministrazione delle dogane può accettare anche valute
 
 estere.
+
 Art. 16
 
 Agevolazioni di pagamento
 (art. 73 cpv. 2 LD)
 
-1 Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condizione che venga effettuato un deposito in contanti.
+1 Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condi-
+
+zione che venga effettuato un deposito in contanti.
 
 4
 
@@ -311,10 +316,12 @@ Realizzazione immediata
 1 Una realizzazione immediata è possibile anche se il credito doganale non è ancora
 
 esigibile.
+
 2 Prima della realizzazione immediata l’Amministrazione delle dogane chiede tre
 
 offerte indipendenti. Se esse non pervengono per iscritto, le relative informazioni
 vengono messe agli atti.
+
 3 La merce o la cosa è consegnata al maggior offerente verso pagamento immediato
 
 dell’intero prezzo d’acquisto.
@@ -326,6 +333,7 @@ Avviso d’incanto
 1 L’Amministrazione delle dogane annuncia l’incanto di un pegno doganale con
 
 bando pubblico.
+
 2 Essa informa le seguenti persone per lettera raccomandata in merito alla realizza-
 
 zione, sempreché siano domiciliate o abbiano un recapito in Svizzera:
@@ -346,9 +354,7 @@ Art. 20
 Condizioni dell’incanto
 (art. 87 cpv. 3 LD; art. 221 cpv. 3 OD)
 
-1 Prima di procedere all’incanto, l’Amministrazione delle dogane stabilisce le condi-
-
-zioni dello stesso. Esse comprendono:
+1 Prima di procedere all’incanto, l’Amministrazione delle dogane stabilisce le condizioni dello stesso. Esse comprendono:
 
 4
 
@@ -360,7 +366,8 @@ b.
 
 il prezzo minimo di aggiudicazione;
 
-RS 641.201.49
+[RU 2007 1801 4653. RU 2009 6835 art. 3]. Vedi ora l'O del DFF dell'11 dic. 2009
+(RS 641.207.1).
 
 5
 
@@ -386,12 +393,9 @@ Modo di procedere
 (art. 87 cpv. 3 LD; art. 221 cpv. 3 OD)
 
 1 Gli uffici d’esecuzione oppure le autorità o le organizzazioni competenti secondo il
-
 diritto cantonale sono responsabili dello svolgimento delle vendite all’incanto.
 2 L’incanto può avvenire al più presto dieci giorni dopo l’avviso.
-3 L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al mag-
-
-gior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione.
+3 L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al maggior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione.
 D’intesa con l’Amministrazione delle dogane, esso può consentire la delibera anche
 ad un prezzo inferiore se dalle circostanze si può inferire l’improbabilità che un
 secondo incanto dia miglior risultato.
@@ -399,7 +403,6 @@ secondo incanto dia miglior risultato.
 
 ufficio deve redigere un verbale dell’incanto e trasmetterne una copia
 all’Amministrazione delle dogane.
-
 5 L’incanto può essere impugnato conformemente all’articolo 230 CO6.
 
 Art. 22
@@ -426,6 +429,7 @@ Secondo incanto
 1 Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, viene ordinato
 
 un secondo incanto.
+
 2 In questo secondo incanto non viene fissato un prezzo minimo di aggiudicazione.
 3 Le disposizioni degli articoli 19–22 si applicano per analogia.
 
@@ -444,8 +448,8 @@ O del DFF sulle dogane
 631.011
 
 4 Se il pegno doganale rimane invenduto anche dopo il secondo incanto, si procede a
-una vendita a trattativa privata.
 
+una vendita a trattativa privata.
 Art. 24
 
 Vendita a trattativa privata
@@ -470,11 +474,11 @@ può essere vincolato a condizioni od oneri.
 offerte indipendenti. Se esse non pervengono per iscritto, le relative informazioni
 vengono messe agli atti.
 4 La merce o la cosa è consegnata al maggior offerente dietro pagamento immediato
-
 dell’intero prezzo d’acquisto.
 5 L’Amministrazione delle dogane redige un verbale della vendita a trattativa pri-
 
 vata.
+
 Art. 25
 
 Uso del ricavo
@@ -491,7 +495,10 @@ Art. 26
 Vendita di titoli
 (art. 87 cpv. 5 LD; art. 221 cpv. 3 OD)
 
-1 Prima di procedere alla vendita dei titoli depositati, l’Amministrazione delle dogane fissa un termine per il pagamento del debito doganale.
+1 Prima di procedere alla vendita dei titoli depositati, l’Amministrazione delle doga-
+
+ne fissa un termine per il pagamento del debito doganale.
+
 2 La vendita di titoli è ammessa soltanto se:
 
 a.
@@ -506,7 +513,6 @@ il termine fissato per il pagamento del debito doganale secondo l’articolo 196
 
 vendita di titoli viene effettuata dalla Banca nazionale svizzera su ordine
 dell’Amministrazione delle dogane.
-
 4 Per il rimanente si applica per analogia l’articolo 25.
 
 7
@@ -631,8 +637,6 @@ pollame;
 
 6
 
-7
-
 8
 
 10
@@ -674,14 +678,8 @@ Fiori recisi:
 esenti
 35.— il kg
 
-Ortaggi, freschi o congelati:
-– per sorta, sino a 20 kg per persona
-
-esenti
-
-Aggiornato dal n. III dell'O del DFF del 3 mar. 2008 (RU 2008 693), dai n. I delle O del
-DFF del 26 nov. 2008 (RU 2008 5731) e del 6 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5559).
+Aggiornato dal n. III dell'O del DFF del 3 mar. 2008 (RU 2008 693), dal n. I dell'O
+del 24 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4277).
 
 631.011
 
@@ -692,12 +690,11 @@ tariffale
 
 Designazione della merce
 
-Aliquota forfetaria
-(franchi)
+7
 
+Ortaggi, freschi o congelati:
+– per sorta, sino a 20 kg per persona
 – quantità eccedente 20 kg
-
-3.70 il kg
 
 8
 
@@ -727,12 +724,16 @@ della macinazione:
 esenti
 1.50 il kg
 
+11
+
 Oli, grassi e margarina per l’alimentazione:
 – sino a 4 kg/l per persona
 – quantità eccedente 4 kg/l
 
 esenti
 2.10 il kg/l
+
+12
 
 Succhi di mele, di pere e d’uva, non fermentati,
 senza aggiunta di alcole; sidro di mele o di pere:
@@ -744,11 +745,13 @@ esenti
 
 10
 
-11
-
-12
-
 13
+
+Aliquota forfetaria
+(franchi)
+
+esenti
+3.70 il kg
 
 Vini di uve fresche:
 – vini spumanti
@@ -774,14 +777,6 @@ aromatizzati con piante o con sostanze aromatiche:
 
 16
 
-17
-
-1.30 il l
-
-3.50 il l
-vedi gruppo
-tariffale 16
-
 Acquaviti, liquori ed altre bevande contenenti alcole
 di distillazione:
 – sino a 20 % vol.
@@ -789,34 +784,38 @@ di distillazione:
 – di più di 40 % vol. sino a 60 % vol.
 – di più di 60 % vol.
 
+1.30 il l
+
+3.50 il l
+vedi gruppo
+tariffale 16
+
 6.— il l
 12.— il l
 18.— il l
 23.— il l
 
-Manufatti di tabacco:
-– sigari
-– sigarette
-
-18.— il kg
-148.90 il kg
 11
 
 631.011
 
+Ordinamento generale
+
 Gruppo
 tariffale
 
-Ordinamento generale
-
 Designazione della merce
 
-Aliquota forfetaria
-(franchi)
+17
 
+Manufatti di tabacco:
+– sigari
+– sigarette
 – tabacco trinciato fine (tabacco per sigarette)
 – tabacco trinciato (tabacco da pipa)
 
+18.— il kg
+157.— il kg
 69.— il kg
 14.— il kg
 
@@ -833,6 +832,9 @@ Altre merci
 esenti
 
 12
+
+Aliquota forfetaria
+(franchi)
 
 631.011
 
