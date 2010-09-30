@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41.2"
 title: "RÈGLEMENT d'organisation des Retraites Populaires"
 lang: "fr"
-version: "1990-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/61fff5b7-0569-438d-a86b-166855c3fd60/html"
+version: "2010-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f38bcb70-72b0-4ce5-89ef-d88c1872fd4b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18366"
 format: "portal-html"
 ---
@@ -59,7 +59,7 @@ arrête
 
 ###### Art. 6 Compétences[^2]
 
-<sup>1</sup> Le conseil d'administration édicte un règlement qui fixe les compétences du directeur général, des membres de la direction, des fondés de pouvoir et mandataires.
+<sup>1</sup> Le conseil d'administration édicte un règlement qui fixe les compétences du directeur général et des membres de la direction.
 
 ###### Art. 7 Personnel
 
@@ -83,17 +83,13 @@ arrête
 
 <sup>2</sup> Le Conseil d'Etat et le conseil d'administration peuvent en tout temps faire vérifier la comptabilité.
 
-###### Art. 11 Expert technique[^5]
-
-<sup>1</sup> Le Conseil d'Etat, sur préavis du conseil d'administration, désigne l'expert chargé de contrôler le bilan technique. Cet expert doit être agréé au sens de la LPP.
-
-<sup>2</sup> L'expert établit un rapport qu'il adresse au Conseil d'Etat.
+###### Art. 11 …[^5]
 
 ###### Art. 12 Actuaire-conseil[^6]
 
 <sup>1</sup> Le conseil d'administration désigne un actuaire-conseil choisi en dehors des Retraites Populaires; il fixe ses tâches dans un cahier des charges.
 
-<sup>2</sup> L'actuaire-conseil arrête les bases du bilan technique d'entente avec l'expert technique désigné par le Conseil d'Etat. Ce bilan est dressé chaque année par les soins des Retraites Populaires.
+<sup>2</sup> L'actuaire-conseil arrête les bases du bilan technique d'entente avec l'expert technique désigné par le Conseil d'Etat.
 
 ###### Art. 13 Rapport annuel
 
