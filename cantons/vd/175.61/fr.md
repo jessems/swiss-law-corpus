@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.61"
 title: "LOI sur les fusions de communes"
 lang: "fr"
-version: "2010-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fe84e9dd-4234-4fc2-8b38-0a55594059a3/html"
+version: "2010-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/99700e18-3c16-429c-b52c-7242a4f27a06/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21331"
 format: "portal-html"
 ---
@@ -116,6 +116,8 @@ décrète
 <sup>1</sup> Entre la ratification de la convention de fusion par le Grand Conseil et l'entrée en vigueur de la fusion, les autorités de la nouvelle commune doivent être élues. Si la fusion entre en vigueur en cours de législature, elles sont élues pour la fin de celle-ci. La nouvelle commune forme l'arrondissement électoral, sous réserve de l'article 14.
 
 <sup>2</sup> Si la fusion entre en vigueur dans les six mois avant la fin de la législature, la convention de fusion peut prévoir que les autorités de la nouvelle commune seront constituées sans élection pour la fin de la législature uniquement. Dans ce cas, la convention de fusion doit indiquer le nombre des membres du conseil communal et de la municipalité, ainsi que les modalités de leur désignation. A défaut, le conseil communal et la municipalité sont constitués en réunissant les autorités de chacune des communes qui fusionnent. Dans tous les cas, la convention de fusion désigne nommément le syndic.
+
+<sup>3</sup> Si la fusion entre en vigueur dans les six mois après la fin de la législature, en dérogation à l'alinéa 1, 2ème phrase du présent article, la convention de fusion peut prévoir que le mandat des autorités des communes concernées est prolongé sans élection jusqu'à l'entrée en vigueur de la fusion. Les autorités de la nouvelle commune doivent être élues comme le prévoit l'alinéa 1, 1ère phrase ci-dessus.
 
 ###### Art. 14 Représentativité[^8] – a) Elections
 
@@ -254,18 +256,18 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^2]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010) / Modif. 2 du 16.03.2010 (Introduction Art. 13, Al. 3; entrée en vigueur au 01.10.2010)
-[^3]: Historique: Modif. 2 du 16.03.2010 (Modification Al. t; entrée en vigueur au 01.06.2010; Introduction Al. 2; entrée en vigueur au 01.06.2010) / Modif. 2 du 16.03.2010 (Introduction Art. 13, Al. 3; entrée en vigueur au 01.10.2010)
-[^4]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010; Abrogation Al. 2; entrée en vigueur au 01.06.2010) / Modif. 2 du 16.03.2010 (Introduction Art. 13, Al. 3; entrée en vigueur au 01.10.2010)
+[^2]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
+[^3]: Historique: Modif. 2 du 16.03.2010 (Modification Al. t; entrée en vigueur au 01.06.2010; Introduction Al. 2; entrée en vigueur au 01.06.2010)
+[^4]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010; Abrogation Al. 2; entrée en vigueur au 01.06.2010)
 [^5]: Loi du 07.12.2004 sur les fusions de communes (BLV 175.61)
 [^6]: Historique: Modif. 3 du 30.06.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2-3; entrée en vigueur au 01.01.2016)
 [^7]: Historique: Modif. 2 du 16.03.2010 (Introduction Al. 3; entrée en vigueur au 01.10.2010)
-[^8]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010; Introduction Al. 2bis,2ter; entrée en vigueur au 01.06.2010) / Modif. 2 du 16.03.2010 (Introduction Art. 13, Al. 3; entrée en vigueur au 01.10.2010)
+[^8]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010; Introduction Al. 2bis,2ter; entrée en vigueur au 01.06.2010)
 [^9]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
 [^10]: Loi du 28.02.1956 sur les communes (BLV 175.11)
 [^11]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
-[^12]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010) / Modif. 2 du 16.03.2010 (Introduction Art. 13, Al. 3; entrée en vigueur au 01.10.2010)
-[^13]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010) / Modif. 2 du 16.03.2010 (Introduction Art. 13, Al. 3; entrée en vigueur au 01.10.2010)
+[^12]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
+[^13]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
 [^14]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
 [^15]: Historique: Modif. 4 du 12.03.2019 (Modification ; entrée en vigueur au 01.07.2019)
 [^16]: Historique: Modif. 1 du 07.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 4 du 12.03.2019 (Modification tArt; entrée en vigueur au 01.07.2019; Modification Al. 1; entrée en vigueur au 01.07.2019; Introduction Art. 24a; entrée en vigueur au 01.07.2019; Introduction Art. 24b; entrée en vigueur au 01.07.2019; Introduction Art. 24c; entrée en vigueur au 01.07.2019; Introduction Art. 31b; entrée en vigueur au 01.07.2019)
