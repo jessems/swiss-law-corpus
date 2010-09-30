@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/179174/fr"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/179175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -121,15 +121,19 @@ Lorsqu’une entreprise n’a pas la possibilité d’occuper des travailleurs p
 Commission professionnelle paritaire, de lui trouver un autre emploi. Si tel est le cas et si le cas de maladie en cours ou de l’accident est couvert par l’assurance, la protection contre
 le licenciement prévue à l’alinéa ci-dessus devient caduque.
 
-Chapitre 3 Salaires et indemnités
+Chapitre 3
+
+Salaires et indemnités
+
+Les salaires réels de toutes les catégories professionnelles sont augmentés de 1% dès le 1 er juillet 2010.(5)
 Art. 8 (4) – Salaires (tarifs minima)
 Les salaires minimaux sont fixés comme suit dès le 1 er juillet 2010 :
-Salaires horaires Salaires mensuels
-a) Chef d’équipe :
 
-b)
+a)
 
-c)
+Salaires horaires
+
+Salaires mensuels
 
 1re année de pratique
 
@@ -149,66 +153,25 @@ c)
 
 5 353 F
 
-Jardinier avec CFC ou diplôme équivalent :
-1re année de pratique après l’apprentissage
+Chef d’équipe :
 
-24,75 F
+b) Jardinier avec CFC ou diplôme équivalent :
+1re année de pratique après l’apprentissage 24,75 F 4 555 F
+2e année de pratique après l’apprentissage 26,01 F 4 792 F
+3e année de pratique après l’apprentissage 27,02 F 4 979 F
+4e année de pratique après l’apprentissage 27,27 F 5 020 F
 
-4 555 F
-
-2e année de pratique après l’apprentissage
-
-26,01 F
-
-4 792 F
-
-3e année de pratique après l’apprentissage
-
-27,02 F
-
-4 979 F
-
-4e année de pratique après l’apprentissage
-
-27,27 F
-
-5 020 F
-
-Aide-jardinier :
-1re année de pratique
-
-23,63 F
-
-4 353 F
-
+c) Aide-jardinier :
+1re année de pratique 23,63 F 4 353 F
 dès le 4 e mois
 
-23,89 F
+23,89 F 4 394 F
 
-4 394 F
-
-2e année de pratique
-
-24,09 F
-
-4 434 F
-
-3e année de pratique
-
-24,34 F
-
-4 484 F
-
-4e année de pratique
-
-25,10 F
-
-4 616 F
+2e année de pratique 24,09 F 4 434 F
+3e année de pratique 24,34 F 4 484 F
+4e année de pratique 25,10 F 4 616 F
 
 d) Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
-
-e)
-
 Chauffeur poids lourd
 
 29,29 F
@@ -227,11 +190,8 @@ Paysagiste avec CFC de maçon
 
 5 595 F
 
-Apprentis
-1re année
-
-1 273 F
-
+e) Apprentis
+1re année 1 273 F
 2e année
 
 1 601 F
@@ -264,6 +224,7 @@ concernée.
 11.1 – Calcul
 Les prestations versées par la Caisse de compensation pour les vacances et absences justifiées ne sont pas comprises dans le calcul du salaire brut au sens de l’article 11.
 Art. 12 – Travaux spéciaux
+
 1. Un supplément de salaire horaire est versé pour les travaux suivants :
 – Indemnité pour les travaux exécutés dans l’eau avec des bottes
 
@@ -279,7 +240,6 @@ Art. 12 – Travaux spéciaux
 
 2. Pour la pose d’émulsion à chaud ou à froid, l’employeur fournit l’équipement adéquat.
 Art. 13 – Indemnités de repas, transport et subsistance
-
 1. Dans la zone urbaine, (zones 11-12 des TPG, selon le plan ci-joint), l’employé mangeant sur le chantier ou à l’établissement, ou dans les environs immédiats, reçoit une indemnité
 de repas de 11 F par jour.
 2. Au-delà de cette zone, le travailleur reçoit une indemnité globale de déplacement et de repas de 21 F (10,50 F par demi-journée).
@@ -378,8 +338,6 @@ assurant une ou plusieurs charges légales effectives de famille
 
 journée de recrutement pour les jeunes travailleurs
 
-100%
-
 17.1 – Droits aux indemnités
 Le droit aux indemnités est acquis à tout travailleur ayant travaillé pendant 300 jours au moins dans la profession dans le canton de Genève, dont au moins 150 dans l’année
 précédant immédiatement le cours. Une école de recrues ne peut être invoquée pour réduire ces délais.
@@ -387,6 +345,8 @@ L’article 324a CO est réservé pour les cas où le travailleur ne remplirait 
 Art. 18 – Allocations familiales
 Les travailleurs assujettis à la loi genevoise sur les allocations familiales ont droit aux prestations fixées par la loi et les statuts ou règlements de la caisse de compensation.
 Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
+
+100%
 
 Chapitre 5
 
@@ -399,7 +359,6 @@ salaire pendant une durée d’au moins 730 jours pendant une période de 900 jo
 19.2 – Indemnité journalière
 L’indemnité journalière est garantie dès le 2 e jour de l’incapacité de travail sur la base du salaire effectivement perdu, soit 80%. Le 1 er jour de maladie est à la charge du travailleur.
 19.3 – Prime
-
 La prime est fixée en pourcentage du salaire brut. Elle est supportée à raison des deux tiers par l’employeur et le tiers restant est retenu aux travailleurs.
 19.4 – Droit au salaire
 Sous réserve des cas de travailleurs non assurables , moyennant le versement de la prime, l’employeur est libéré de toute obligation, conformément à l’article 324a CO.
@@ -482,7 +441,6 @@ Pendant la durée du contrat, le travailleur ne doit pas accomplir un quelconque
 tout travail non déclaré aux assurances sociales.
 L’employeur ne doit pas faire exécuter sciemment ou favoriser « le travail au noir » rémunéré ou non.
 27.2 – Résiliation du contrat
-
 Toute infraction à l’article 27.1 constitue un juste motif de résiliation immédiate du contrat de travail au sens de l'article 337 CO.
 27.3 – Peines conventionnelles
 En cas d’infraction à l’interdiction de « travail au noir », de la part de l’employeur et/ou du travailleur, la Commission paritaire peut infliger une peine conventionnelle.
@@ -565,11 +523,13 @@ vigueur
 25.02.2009
 29.04.2009
 21.04.2010
+28.07.2010
 
 01.06.2008
 01.05.2009
 01.06.2009
 01.07.2010
+01.10.2010
 
 a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -578,3 +538,4 @@ Modifications :
 2. n.t. : 8
 3. n. : avenant au chap. 3
 4. n. : 21 bis; n.t. : 8, 27
+5. n. : chap. 3 phr. liminaire
