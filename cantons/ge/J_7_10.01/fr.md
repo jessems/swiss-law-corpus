@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10.01"
 title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/170291/fr"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/170292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30928"
 format: "pdf"
 ---
@@ -36,6 +36,8 @@ au prix de pension agréé par l'autorité cantonale, conformément à la loi su
 personnes handicapées, du 16 mai 2003.(11)
 2 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
 prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 800 F pour les personnes invalides. (10)
+3 Tant qu’une personne invalide séjourne dans un établissement pour personnes handicapées, même lorsqu’elle atteint l’âge de la retraite, son forfait pour dépenses personnelles est
+celui des personnes invalides.(12)
 Art. 5 (7) Frais de maladie et d'invalidité
 Les frais remboursables, en application de l'article 14, alinéas 1 et 2, de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI, du 6 octobre 2006, sont fixés par un
 règlement spécifique.
@@ -87,7 +89,6 @@ Art. 12B(4) Situation difficile
 dispositions des lois spéciales ne peuvent invoquer le fait qu'elles seraient mises dans une situation difficile.
 
 Chapitre III(4) Voies de droit et assistance juridique gratuite
-
 Art. 13(4) Procédure d'opposition
 1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel au service (8).
 2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, le service (8) consigne l'opposition dans un procès-verbal signé par
@@ -162,11 +163,13 @@ survivants et à l’assurance-invalidité
 26.11.2008
 17.06.2009
 16.03.2010
+15.09.2010
 
 11.11.2008
 01.01.2009
 01.07.2009
 01.04.2010
+01.10.2010
 
 Modifications :
 1. n.t. : 2, 3/1, 4/2, 11
@@ -184,3 +187,4 @@ a. : 2, 3
 9. a. : 2°cons.
 10. n.t. : 4/2
 11. n.t. : 4/1
+12. n. : 4/3
