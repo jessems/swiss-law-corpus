@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/57358/de"
+version: "2010-10-01"
+source: "https://www.lexfind.ch/tolv/57359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10854"
 format: "pdf"
 ---
@@ -31,27 +31,65 @@ Fundstelle
 G 2009 241
 
 Änderungen
+
+Tabelle (34KB)
+
 Rechtstext
 
 HTML
 
-PDF (97KB)
+PDF (102KB)
 
 Anhang 1 (48KB)
 Anhang 2 (36KB)
 Anhang 3 (59KB)
 
+Tabelle der Änderungen der Verordnung über die kontrollierte Ursprungsbezeichnung für Weine
+vom 7. Juli 2009 (G 2009 241)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+21. 9. 10
+
+K 2010 2711
+
+G 2010 230
+
+§§ 6, 7, 9, 11
+
+geändert
+
 SRL Nr. 917
 Verordnung
-über die kontrollierte Ursprungsbezeichnung für
-Weine
+über die kontrollierte Ursprungsbezeichnung
+für Weine
 vom 7. Juli 2009*
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom
 29. April 19981, die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr
-von Wein vom 14. November 20072 und auf § 133 der Kantonalen
-Landwirtschaftsverordnung vom 3. November 19983,
+von Wein vom 14. November 20072 und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 19983,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
@@ -66,8 +104,7 @@ Abgrenzung des Produktionsgebietes
 
 1
 
-Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee,
-Vierwaldstättersee und Wiggertal.
+Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee, Vierwaldstättersee und Wiggertal.
 2
 Rebflächen, aus denen Weine mit kontrollierter Ursprungsbezeichnung (KUB-/AOCWeine) gewonnen werden sollen, müssen sich in einer Weinregion befinden.
 
@@ -118,95 +155,113 @@ Die verarbeiteten Rebsorten sind auf der Flasche anzugeben.
 
 Anbaumethoden
 
-Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden,
-müssen aus Rebflächen stammen, die nach einer der im Anhang 2 aufgeführten
-Anbaumethoden bewirtschaftet werden.
+Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müssen aus Rebflächen stammen, die nach einer der im Anhang 2 aufgeführten Anbaumethoden bewirtschaftet werden.
 
-§6
+§ 64
+
 Mindestzuckergehalt
-Für KUB-/AOC-Weine gilt der vom Regierungsrat jährlich für die einzelnen
-zugelassenen Rebsorten festgelegte natürliche Mindestzuckergehalt.
-§7
+Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
+für die einzelnen zugelassenen Rebsorten festgelegte natürliche Mindestzuckergehalt.
+1
+
+2
+
+Die Dienststelle veröffentlicht ihre Verfügung über die Mindestzuckergehalte im Luzerner Kantonsblatt.
+
+§ 75
 
 Maximale Flächenerträge
 
-Für KUB-/AOC-Weine gilt der vom Regierungsrat jährlich für die einzelnen
-zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
+1
+
+Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
+für die einzelnen zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
+2
+Die Dienststelle veröffentlicht ihre Verfügung über die Höchsterträge im Luzerner
+Kantonsblatt.
+
+4
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
+(G 2010 230).
+5
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
+(G 2010 230).
+
+Nr. 917
 
 §8
 
+3
 Methoden der Weinbereitung
 
 KUB-/AOC-Weine müssen nach den im Anhang 3 aufgeführten anerkannten Methoden
 der guten önologischen Herstellungspraxis bereitet sein.
 
-Nr. 917
-
 §9
 
-3
 Analyse und sensorische Prüfung
 
 1
 
 Die Produzentinnen und Produzenten sind verpflichtet, ihre KUB-/AOC-Weine der
-Dienststelle Landwirtschaft und Wald stichprobenweise für eine Analyse und eine
-sensorische Prüfung zur Verfügung zu stellen.
+Dienststelle Landwirtschaft und Wald stichprobenweise für eine Analyse und eine sensorische Prüfung zur Verfügung zu stellen.
 2
 
 Die analytische Prüfung umfasst mindestens die Kriterien Alkoholgehalt und gesamte
 schweflige Säure.
 3
 
-Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und
-Gesamteindruck.
+Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck.
 4
 
-Für die Durchführung der analytischen und der sensorischen Prüfung zieht die
-Dienststelle Landwirtschaft und Wald Fachleute bei.
+Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle
+und Verbraucherschutz bei und erlässt die nötigen Weisungen.6
+5
+
+Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der
+analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und
+Verbraucherschutz mit.7
 
 § 10
 
 Kosten
-
 Die Kosten für die analytische und die sensorische Prüfung sowie die administrativen
 Aufwendungen gehen zulasten der Produzentinnen und Produzenten.
 
 § 11
-
 Weinspezifische Begriffe
-
 Es gelten die folgenden Begriffsbestimmungen:
-a. Auslese/Sélection/Selezione: KUB-/AOC-Wein, der aus Trauben
-überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren
-unterzogen wurde.
-b. Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das
-traditionsgemäss als Schloss bezeichnet wird, mit Reben und Verarbeitungsräumen.
-c. Réserve: KUB-/AOC-Wein, der im Barrique gelagert wird und frühestens am 1.
-November des Jahres nach der Ernte in Verkehr gebracht wird.
+a. Auslese/Sélection/Selezione: KUB-/AOC-Wein, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde.
+b. Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das traditionsgemäss als Schloss bezeichnet wird, mit Reben und Verarbeitungsräumen.
+c. ...8
+
+6
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
+(G 2010 230).
+7
+Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230).
+8
+Aufgehoben durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
+(G 2010 230).
+
+4
 
 § 12
+
+Nr. 917
 Rechtsschutz
+
 Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften
-des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19724 angefochten werden.
+des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19729 angefochten werden.
+
 § 13
 
 Aufhebung eines Erlasses
 
-Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19.
-Oktober 20045 wird aufgehoben.
-
-4
-5
-
-SRL Nr. 40
-G 2004 453 (SRL Nr. 917)
-
-4
+Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 200410 wird aufgehoben.
 
 § 14
 
-Nr. 917
 Inkrafttreten
 
 Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
@@ -215,6 +270,13 @@ Luzern, 7. Juli 2009
 Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
+
+9
+
+SRL Nr. 40
+G 2004 453 (SRL Nr. 917)
+
+10
 
 Anhang 1
 
@@ -231,6 +293,7 @@ sind folgende Rebsorten zugelassen:
 5. Müller-Thurgau / Riesling-Silvaner
 6. Muscat Oliver
 7. Pinot gris / Grauburgunder
+
 8. Pinot blanc / Weissburgunder
 9. Riesling
 10. Sauvignon blanc
@@ -254,7 +317,8 @@ sind folgende Rebsorten zugelassen:
 
 12. Maréchal Foch
 13. Merlot
-14. Pinot noir / Blauburgunder / Clevner
+14. Pinot noir / Blauburgunder /
+Clevner
 15. Regent
 16. St. Laurent
 17. Zweigelt
@@ -287,17 +351,14 @@ Behandlungen
 3. in trockenen Weinen: Verwendung – bis zu einem Höchstwert von 5% der Menge –
 von frischen, gesunden und nicht verdünnten Weinhefen, die Hefen aus der jüngsten
 Bereitung trockener Weine enthalten,
-4. Zentrifugierung, Flotation und Filtrierung mit oder ohne inerte Filterhilfsstoffe,
-sofern diese in dem so behandelten Erzeugnis keine unerwünschten Rückstände
-hinterlassen,
+4. Zentrifugierung, Flotation und Filtrierung mit oder ohne inerte Filterhilfsstoffe, sofern diese in dem so behandelten Erzeugnis keine unerwünschten Rückstände hinterlassen,
 5. Verwendung von Weinhefen,
 6. Verwendung von Heferindenzubereitungen bis zu einem Höchstwert von 40 g/hl,
 7. Verwendung von Polyvinylpolypyrrolidon bis zu einem Höchstwert von 80 g/hl,
 8. Verwendung von Milchsäurebakterien,
 9. zur Förderung der Hefebildung: Verwendung eines oder mehrerer der folgenden
 Verfahren:
-a. Zusatz von Diammoniumphosphat oder Ammoniumsulfat bis zu einem
-Höchstwert von jeweils 0,3 g/l,
+a. Zusatz von Diammoniumphosphat oder Ammoniumsulfat bis zu einem Höchstwert von jeweils 0,3 g/l,
 b. Zusatz von Ammoniumsulfit oder Ammoniumbisulfit bis zu einem Höchstwert
 von 0,2 g/l, wobei diese Produkte auch gemeinsam bis zu einem Höchstwert von
 insgesamt 0,3 g/l verwendet werden können, solange keines den genannten
@@ -332,9 +393,7 @@ so behandelte Wein noch Resteisen enthält,
 dem die Enthefung durch Degorgieren erfolgte, Verwendung von:
 a. Kalziumalginat,
 b. Kaliumalginat,
-18. zur Beseitigung eines geschmacklichen oder geruchlichen Mangels des Weins:
-Verwendung von Kupfersulfat bis zu einem Höchstwert von 1 g/hl, sofern der
-Kupfergehalt des so behandelten Weins 1 mg/l nicht übersteigt,
+18. zur Beseitigung eines geschmacklichen oder geruchlichen Mangels des Weins: Verwendung von Kupfersulfat bis zu einem Höchstwert von 1 g/hl, sofern der Kupfergehalt des so behandelten Weins 1 mg/l nicht übersteigt,
 19. zur Förderung der Weinsteinausfällung: Zusatz von Kaliumbitartrat,
 20. zur Verringerung des Harnstoffgehalts im Wein: Anwendung von Urease für Weine,
 deren Harnstoffgehalt 1 mg/l überschreitet,
@@ -351,9 +410,8 @@ Traubenmost und rektifiziertem konzentriertem Traubenmost,
 II. Grenzen und Bedingungen bestimmter
 önologischer Verfahren
 1. Anreicherungsprozesse
-a. Durch die Zugabe von konzentriertem Traubenmost oder rektifiziertem
-konzentriertem Traubenmost darf das ursprüngliche Volumen um höchstens 8
-Prozent erhöht werden.
+a. Durch die Zugabe von konzentriertem Traubenmost oder rektifiziertem konzentriertem Traubenmost darf das ursprüngliche Volumen um höchstens 8 Prozent erhöht
+werden.
 b. Durch die Anreicherung darf der Alkoholgehalt von Schweizer Landwein und
 Schweizer Tafelwein bei Weisswein nicht über 12 Volumenprozent und bei Roséund Rotwein nicht über 12,5 Volumenprozent steigen. Dabei darf der Alkoholgehalt
 jedoch höchstens um 2,5 Volumenprozent erhöht werden.
@@ -361,9 +419,5 @@ c. Die Anreicherung gilt nicht als Verschnitt.
 d. Jeder der Anreicherungsprozesse schliesst die Anwendung der anderen aus.
 
 2. Anwendung von Eichenspänen
-a. Ausser einer Erhitzung dürfen die Holzspäne keinem anderen physikalischen,
-chemischen oder enzymatischen Verfahren unterzogen worden sein. Zugaben zur
-Beeinflussung des natürlichen Aromas oder der Extraktion der phenolischen
-Verbindungen sind verboten.
-b. 95 Massenprozent der Holzspäne müssen mit einem 2-mm-Sieb (9 Mesh)
-zurückgehalten werden können.
+a. Ausser einer Erhitzung dürfen die Holzspäne keinem anderen physikalischen, chemischen oder enzymatischen Verfahren unterzogen worden sein. Zugaben zur Beeinflussung des natürlichen Aromas oder der Extraktion der phenolischen Verbindungen sind verboten.
+b. 95 Massenprozent der Holzspäne müssen mit einem 2-mm-Sieb (9 Mesh) zurückgehalten werden können.
