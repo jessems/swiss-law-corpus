@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/612"
 title: "Verordnung des UVEK vom 15. September 2008 über die Ausweise für das Personal der Flugsicherungsdienste (VAPF)"
 short: "VAPF"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/612/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-612-20081001-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/612/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-612-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Flugsicherungsdienste
 748.222.3
 
 (VAPF)
-vom 15. September 2008 (Stand am 1. Oktober 2008)
+vom 15. September 2008 (Stand am 1. Oktober 2010)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie
 und Kommunikation (UVEK),
@@ -99,7 +99,6 @@ Abweichungen gemäss Artikel 7 Ziffer 1 des Eurocontrol-Übereinkommens.
 Normen, Empfehlungen und technischen Vorschriften der ICAO und von
 Eurocontrol werden in der Amtlichen Sammlung nicht publiziert und nicht übersetzt.
 Sie können beim Bundesamt für Zivilluftfahrt (BAZL) in französischer und englischer Sprache eingesehen werden.5
-
 Art. 3
 
 Richtlinien
@@ -111,6 +110,7 @@ erlassen.
 2 Werden diese Richtlinien umgesetzt, so wird vermutet, dass die Anforderungen
 
 nach den internationalen Normen und Empfehlungen erfüllt sind.
+
 3 Wird von den Richtlinien abgewichen, so muss dem BAZL nachgewiesen werden,
 
 dass die Anforderungen auf andere Weise erfüllt werden.
@@ -259,10 +259,12 @@ die Ausbildung am Arbeitsplatz selbst.
 2 Sie führt zur Erteilung des Fluglotsenausweises oder eines Ausweises für Flug-
 
 sicherungsangestellte.
+
 3 Die Ausbildungsanbieterin erstellt einen betrieblichen Ausbildungsplan. Dieser zeigt
 
 auf, wie die Vorbereitung zur Ausbildung am Arbeitsplatz sowie die Ausbildung am
 Arbeitsplatz selbst bezüglich Inhalt, Ablauf und Beurteilung durchgeführt werden.
+
 4 Für die Ausbildung am Arbeitsplatz bedarf die auszubildende Person mindestens
 
 des Eintrages der jeweiligen Erlaubnis im Ausweis oder im Auszubildendenausweis.
@@ -289,8 +291,7 @@ Art. 12
 
 Genehmigungsvorbehalt
 
-Die Ausbildungsanbieterin muss sämtliche Ausbildungsgänge, Prüfungs- und
-Beurteilungsverfahren, Ausbildungspläne sowie Ausbildungs- und Kompetenzprogramme dem BAZL zur Genehmigung einreichen.
+Die Ausbildungsanbieterin muss sämtliche Ausbildungsgänge, Prüfungs- und Beurteilungsverfahren, Ausbildungspläne sowie Ausbildungs- und Kompetenzprogramme dem BAZL zur Genehmigung einreichen.
 4
 
 Ausweise für das Personal der Flugsicherungsdienste
@@ -342,15 +343,14 @@ Vermerke:
 gibt an, dass der Inhaber oder die Inhaberin des Ausweises berechtigt
 ist, an einem betrieblichen Arbeitsplatz, für den eine Berechtigung vorliegt, Ausbildung und Beaufsichtigung durchzuführen,
 3. Kompetenzprüfervermerk (Examiner/Competence Assessor Endorsement): Er gibt an, dass der Inhaber oder die Inhaberin des Ausweises
-berechtigt ist, Inhaber und Inhaberinnen von Ausweisen im Rahmen
-eines Kompetenzprogrammes sowie einer betrieblichen Ausbildung
+berechtigt ist, Inhaber und Inhaberinnen von Ausweisen im Rahmen eines Kompetenzprogrammes sowie einer betrieblichen Ausbildung
 durch Prüfungen oder regelmässige Beurteilungen zu bewerten.
 
 2 Die in der Schweiz geltenden Erlaubnisse, Befugnisse und Vermerke werden in
 
 Anhang 1 geregelt.
-3 Das BAZL erlässt Richtlinien über die Berechtigungen und die Sektor(-gruppen)
 
+3 Das BAZL erlässt Richtlinien über die Berechtigungen und die Sektor(-gruppen)
 oder Arbeitsplätze sowie über die jeweilige Zuordnung der Lizenzeinträge gemäss
 Anhang 1.
 
@@ -366,8 +366,8 @@ Gültigkeit
 Der Ausweis erhält Rechtsgültigkeit durch:
 a.
 
-den Eintrag einer oder mehrerer Erlaubnisse sowie der entsprechenden
-Befugnisse, Berechtigungen und Vermerke, für die die Ausbildung erfolgreich abgeschlossen wurde; und
+den Eintrag einer oder mehrerer Erlaubnisse sowie der entsprechenden Befugnisse, Berechtigungen und Vermerke, für die die Ausbildung erfolgreich
+abgeschlossen wurde; und
 
 b.
 
@@ -429,10 +429,7 @@ Medizinisches Tauglichkeitszeugnis
 zuständige Stelle des fliegerärztlichen Dienstes bestätigt für eine sichere
 Ausübung der mit dem Ausweis verbundenen Tätigkeit in einem medizinischen
 Tauglichkeitszeugnis die fortwährende körperliche Tauglichkeit und geistige Eignung des Bewerbers oder der Bewerberin.
-
-2 Für die Erteilung und die Aufrechterhaltung eines medizinischen Tauglichkeits-
-
-zeugnisses gelten die Anforderungen sowie das Verfahren gemäss Anhang 2.
+2 Für die Erteilung und die Aufrechterhaltung eines medizinischen Tauglichkeitszeugnisses gelten die Anforderungen sowie das Verfahren gemäss Anhang 2.
 
 6
 
@@ -449,7 +446,6 @@ Sprachliche Anforderungen
 und Fluglotsinnen sowie das Personal der Fluginformationsdienste
 müssen für die von ihnen verwendeten Radiotelefoniesprachen mindestens der Stufe
 4 gemäss Anhang III der Richtlinie 2006/23/EG genügen.
-
 2 Die übrigen Flugsicherungsangestellten müssen über die für ihre jeweilige Tätig-
 
 keit notwendigen Sprachkenntnisse verfügen.
@@ -502,16 +498,17 @@ Wiedererlangung der Gültigkeit
 
 Inhaberin eines Ausweises die Berechtigung wiedererlangen, so muss er oder sie
 einen vom BAZL genehmigten betrieblichen Ausbildungsplan absolvieren.
-2 Ist eine Tätigkeit, welche eine Erlaubnis oder Befugnis erfordert, während eines
 
-Zeitraums von vier aufeinander folgenden Jahren nicht ausgeübt worden, so muss
-der Erbringer der Flugsicherungsdienste vor der Aufnahme der betrieblichen Ausbildung beurteilen und dem BAZL nachweisen, dass der Inhaber oder die Inhaberin
 7
 
 748.222.3
 
 Luftfahrt
 
+2 Ist eine Tätigkeit, welche eine Erlaubnis oder Befugnis erfordert, während eines
+
+Zeitraums von vier aufeinander folgenden Jahren nicht ausgeübt worden, so muss
+der Erbringer der Flugsicherungsdienste vor der Aufnahme der betrieblichen Ausbildung beurteilen und dem BAZL nachweisen, dass der Inhaber oder die Inhaberin
 des Ausweises die mit der Tätigkeit verknüpften Bedingungen erfüllt sowie über
 eine genügende Leistungsfähigkeit verfügt.
 Art. 24
@@ -561,18 +558,23 @@ Gültigkeit und Gültigkeitsdauer des Auszubildendenausweises
 1 Für die Gültigkeit eines Auszubildendenausweises bedarf es mindestens des Ein-
 
 trages der jeweiligen Erlaubnis.
+
 2 Der Auszubildendenausweis ist zwei Jahre gültig. Er kann erneuert werden. Das
 
 BAZL kann für die Erneuerung eine erneute Überprüfung der Fähigkeiten nach
 Artikel 28 Buchstabe d vornehmen.
+
+8
+
+Ausweise für das Personal der Flugsicherungsdienste
+
 Art. 28
+
+748.222.3
 
 Voraussetzungen für den Erwerb eines Auszubildendenausweises
 
 Der Auszubildendenausweis wird erteilt, wenn der Bewerber oder die Bewerberin:
-
-8
-
 a.
 
 mindestens 18 Jahre alt ist;
@@ -580,10 +582,6 @@ mindestens 18 Jahre alt ist;
 b.
 
 über einen genügenden Bildungsstand verfügt (Art. 29);
-
-Ausweise für das Personal der Flugsicherungsdienste
-
-748.222.3
 
 c.
 
@@ -624,10 +622,9 @@ Ausweiseintragspflicht
 1 Wer Ausbildungen am Arbeitsplatz durchführt und Auszubildende am Arbeitsplatz
 
 beaufsichtigt, bedarf eines gültigen Ausbildnervermerks im Ausweis.
-2 Wer
-
-Inhaber und Inhaberinnen von Ausweisen im Rahmen eines Kompetenzprogrammes sowie einer betrieblichen Ausbildung durch Prüfungen oder regelmässige Beurteilungen bewertet, bedarf eines gültigen Kompetenzprüfervermerks
+2 Wer Inhaber und Inhaberinnen von Ausweisen im Rahmen eines Kompetenzprogrammes sowie einer betrieblichen Ausbildung durch Prüfungen oder regelmässige Beurteilungen bewertet, bedarf eines gültigen Kompetenzprüfervermerks
 im Ausweis.
+
 Art. 31
 
 Ausbildnervermerk
@@ -635,6 +632,7 @@ Ausbildnervermerk
 1 Das BAZL erteilt den Ausbildnervermerk, wenn der Bewerber oder die Bewerbe-
 
 rin:
+
 a.
 
 im Besitz eines gültigen Ausweises ist;
@@ -642,13 +640,14 @@ im Besitz eines gültigen Ausweises ist;
 b.
 
 während eines unmittelbar vorausgehenden Zeitraumes von mindestens zwei
-Jahren selbstständig Dienst im Rahmen der jeweiligen Erlaubnisse und
-Befugnisse sowie von mindestens einem Jahr im Rahmen der jeweiligen
-Berechtigungen und Vermerke, für die die Ausbildung erteilt wird, erbracht
-hat, ohne dabei grobfahrlässig oder vorsätzlich Vorschriften verletzt zu
-haben;
+Jahren selbstständig Dienst im Rahmen der jeweiligen Erlaubnisse und Befugnisse sowie von mindestens einem Jahr im Rahmen der jeweiligen Berechtigungen und Vermerke, für die die Ausbildung erteilt wird, erbracht
+hat, ohne dabei grobfahrlässig oder vorsätzlich Vorschriften verletzt zu haben;
+9
 
+748.222.3
 c.
+
+Luftfahrt
 
 einen Ausbildnerlehrgang für die Ausbildung am Arbeitsplatz erfolgreich
 abgeschlossen hat.
@@ -657,12 +656,6 @@ abgeschlossen hat.
 
 den Voraussetzungen nach Absatz 1 Buchstaben b und c bewilligen. Es bewilligt
 eine Ausnahme auf Gesuch des Inhabers oder der Inhaberin des Ausweises und auf
-9
-
-748.222.3
-
-Luftfahrt
-
 Empfehlung des Erbringers der Flugsicherungsdienste und der Ausbildungsanbieterin.
 Art. 32
 
@@ -671,8 +664,8 @@ Kompetenzprüfer und -prüferinnen
 1 Das BAZL ernennt Kompetenzprüfer und -prüferinnen für die betriebliche Ausbil-
 
 dung und das Kompetenzprogramm.
-2 Die Kompetenzprüfer und -prüferinnen bewerten andere Inhaber und Inhaberinnen
 
+2 Die Kompetenzprüfer und -prüferinnen bewerten andere Inhaber und Inhaberinnen
 von Ausweisen im Rahmen von Prüfungen oder regelmässigen Beurteilungen neutral und objektiv.
 3 Das
 
@@ -688,15 +681,14 @@ einen Kompetenzprüferlehrgang erfolgreich absolviert hat; und
 
 c.
 
-während eines unmittelbar vorausgehenden Zeitraumes von mindestens
-einem Jahr Inhaber oder Inhaberin eines Ausbildnervermerks für mindestens
+während eines unmittelbar vorausgehenden Zeitraumes von mindestens einem Jahr Inhaber oder Inhaberin eines Ausbildnervermerks für mindestens
 die zu prüfenden oder zu beurteilenden Erlaubnisse, Befugnisse und Vermerke war, ohne dabei grobfahrlässig oder vorsätzlich Vorschriften verletzt
 zu haben.
 
 4 Es kann zur Sicherstellung der Prüfungen und Beurteilungen befristete Ausnahmen
-
 von den Voraussetzungen nach Absatz 3 bewilligen. Es bewilligt eine Ausnahme auf
 Gesuch der Ausbildungsanbieterin und auf Empfehlung des Erbringers von Flugsicherungsdiensten.
+
 Art. 33
 
 Gültigkeitsdauer
@@ -711,10 +703,15 @@ Aufrechterhaltung der Kompetenz und Erneuerung des Vermerks
 eines Ausweises mit Ausbildner- oder Kompetenzprüfervermerk ein entsprechendes
 Kompetenzprogramm (Art. 45 ff.) erfüllen. Er oder sie hat im Erneuerungsgesuch
 dafür den Nachweis seit dem letzten Gesuch zu erbringen.
-2 Zur Aufrechterhaltung des Vermerks muss die Gültigkeit der jeweiligen Erlaub-
-
-nisse, Befugnisse, und Sprachvermerke, im Falle des Ausbildnervermerks zudem der
+2 Zur Aufrechterhaltung des Vermerks muss die Gültigkeit der jeweiligen Erlaubnisse, Befugnisse, und Sprachvermerke, im Falle des Ausbildnervermerks zudem der
 jeweiligen Berechtigungen, aufrechterhalten werden.
+
+10
+
+Ausweise für das Personal der Flugsicherungsdienste
+
+748.222.3
+
 3 Die Stunden, die für die Ausbildung und die Aufsicht am Arbeitsplatz oder für die
 
 Beurteilung oder Prüfung aufgewendet werden, können für die jeweilige Berechtigung angerechnet werden.
@@ -722,18 +719,14 @@ Beurteilung oder Prüfung aufgewendet werden, können für die jeweilige Berecht
 
 wenn die Tätigkeit während mehr als zwölf aufeinander folgenden Monaten nicht
 ausgeübt wurde.
-10
-
-Ausweise für das Personal der Flugsicherungsdienste
-
-748.222.3
-
 5 Die Erneuerung des Kompetenzprüfervermerks sowie des Ausbildnervermerks ist
 
 beim BAZL zu beantragen.
+
 6 Ist die Gültigkeit eines Ausbildnervermerks erloschen, so muss ein entsprechender
 
 Ausbildungsplan mit Erfolg absolviert werden.
+
 7 Ist die Ausbildnertätigkeit während vier aufeinander folgenden Jahren nicht ausge-
 
 übt worden, so muss der Erbringer der Flugsicherungsdienste vor der Aufnahme der
@@ -746,7 +739,6 @@ Art. 35
 
 Anerkennung von ausländischen Ausweisen, Einträgen und medizinischen
 Tauglichkeitszeugnissen für Fluglotsen und Fluglotsinnen richten sich nach Artikel 15 der Richtlinie 2006/23/EG. Vorbehalten bleiben die sprachlichen Anforderungen nach Artikel 19.
-
 2 Alle Ausweise und Ausweiseinträge, die nicht gemäss der Richtlinie 2006/23/EG
 
 ausgestellt wurden, sowie alle militärischen Ausweise und Einträge können anerkannt werden, wenn die ihnen zugrunde liegenden Ausbildungen den Ausbildungen
@@ -774,6 +766,12 @@ c.
 
 ihre Leistungsfähigkeit durch den Einfluss von Alkohol, psychoaktiven Substanzen oder Medikamenten beeinträchtigt ist;
 
+11
+
+748.222.3
+
+Luftfahrt
+
 d.
 
 sie nicht über die erforderliche Kompetenz verfügen oder ihre Kompetenz
@@ -787,23 +785,16 @@ f.
 
 sie von einem Kompetenzprüfer oder einer Kompetenzprüferin ganz oder
 bezüglich einzelner Teile ihrer Tätigkeit als nicht kompetent befunden wurden;
-11
 
-748.222.3
 g.
-
-Luftfahrt
 
 eine sichere Erbringung des Dienstes aus andern Gründen verunmöglicht
 oder gefährdet ist.
 
-2 In einem Fall nach Absatz 1 informiert der Inhaber oder die Inhaberin den Erbrin-
-
-ger von Flugsicherungsdiensten ohne Verzug.
+2 In einem Fall nach Absatz 1 informiert der Inhaber oder die Inhaberin den Erbringer von Flugsicherungsdiensten ohne Verzug.
 3 Der Erbringer von Flugsicherungsdiensten suspendiert Inhaber und Inhaberinnen
 
-von Ausweisen umgehend von ihrer Tätigkeit, wenn diese aus Gründen nach
-Absatz 1 die Sicherheit gefährden würden oder aus anderen Gründen ihrer Tätigkeit
+von Ausweisen umgehend von ihrer Tätigkeit, wenn diese aus Gründen nach Absatz 1 die Sicherheit gefährden würden oder aus anderen Gründen ihrer Tätigkeit
 vorübergehend nicht nachgehen können.
 4 Er kann zur Wiedererlangung der Kompetenz oder zu deren Abklärung die Wie-
 
@@ -839,10 +830,9 @@ Entzug und Einschränkung des Ausweises
 
 Das BAZL kann einen Ausweis befristet oder unbefristet entziehen, suspendieren
 oder seinen Geltungsbereich einschränken, wenn:
+a.
 
 12
-
-a.
 
 die medizinische Tauglichkeit nicht mehr erfüllt ist;
 
@@ -859,6 +849,10 @@ d.
 der Inhaber oder die Inhaberin des Ausweises sich für die weitere Ausübung
 der Tätigkeit als nicht mehr geeignet erweist;
 
+Ausweise für das Personal der Flugsicherungsdienste
+
+748.222.3
+
 e.
 
 bekannt wird, dass der Inhaber oder die Inhaberin des Ausweises in der vertrauensärztlichen Untersuchung falsche Angaben gemacht oder wesentliche
@@ -872,10 +866,6 @@ schuldig gemacht hat, insbesondere wenn grobe Fahrlässigkeit nachgewiesen werde
 g.
 
 der Inhaber oder die Inhaberin den Ausweis missbraucht hat;
-
-Ausweise für das Personal der Flugsicherungsdienste
-
-748.222.3
 
 h.
 
@@ -922,6 +912,12 @@ b.
 
 über die erforderlichen und für die Art der angebotenen Ausbildung geeigneten Einrichtungen und Geräte verfügen;
 
+13
+
+748.222.3
+
+Luftfahrt
+
 c.
 
 angeben, nach welcher Methode sie Inhalt, Organisation und Dauer der
@@ -932,12 +928,8 @@ d.
 
 einen Nachweis gemäss Anhang IV Ziffer 1 Buchstabe d der Richtlinie
 2006/23/EG erbringen;
-13
 
-748.222.3
 e.
-
-Luftfahrt
 
 nachweisen, dass ausreichende finanzielle Mittel zur Verfügung stehen, um
 die Ausbildungen entsprechend den Vorschriften dieser Verordnung durchzuführen, und dass ein ausreichender Versicherungsschutz besteht.
@@ -956,8 +948,8 @@ müssen vom Erbringer von Flugsicherungsdiensten
 organisatorisch ausreichend getrennt sein.
 
 2 Sie müssen insbesondere bezüglich der Festlegung der Ausbildungsanforderungen
-
 und der Kompetenzprogramme unabhängig sein.
+
 Art. 43
 
 Gültigkeitsdauer und Auflagen
@@ -965,6 +957,7 @@ Gültigkeitsdauer und Auflagen
 1 Das Zertifikat einer Ausbildungsanbieterin oder deren Anerkennung gilt für höchs-
 
 tens drei Jahre.
+
 2 Das Zertifikat oder die Anerkennung kann auf Gesuch hin erneuert werden.
 3 Das BAZL kann die Erteilung eines Zertifikats oder die Anerkennung mit Auf-
 
@@ -985,19 +978,19 @@ Allgemeine Bestimmungen
 1 Die Ausbildungsanbieterin erstellt Programme zur Aufrechterhaltung der Kompe-
 
 tenz der Inhaber und Inhaberinnen von Ausweisen.
-2 Die Programme müssen vom BAZL mindestens alle drei Jahre genehmigt werden.
-3 Der Erbringer von Flugsicherungsdiensten hat den Nachweis zu erbringen, dass die
-
-von ihm beschäftigten Personen die zur Aufrechterhaltung ihrer Ausweise und
-Einträge erforderlichen Kompetenzprogramme absolviert haben.
 
 14
 
 Ausweise für das Personal der Flugsicherungsdienste
 
-Art. 46
-
 748.222.3
+
+2 Die Programme müssen vom BAZL mindestens alle drei Jahre genehmigt werden.
+3 Der Erbringer von Flugsicherungsdiensten hat den Nachweis zu erbringen, dass die
+
+von ihm beschäftigten Personen die zur Aufrechterhaltung ihrer Ausweise und
+Einträge erforderlichen Kompetenzprogramme absolviert haben.
+Art. 46
 
 Inhalt der Kompetenzprogramme
 
@@ -1066,17 +1059,16 @@ Prüfungsverfahren
 sowie der Einhaltung der Kompetenzprogramme (Art. 45 ff.) erfolgen im Beisein
 eines Inhabers oder einer Inhaberin eines Ausbildnervermerks für die zu prüfenden
 Erlaubnisse, Befugnisse, Berechtigungen und Vermerke.
-2 Ist der Kompetenzprüfer oder die Kompetenzprüferin im Besitz eines gültigen
-
-Eintrages der zu prüfenden Berechtigung, so kann die Prüfung ohne Beisein eines
-Ausbildners oder einer Ausbildnerin erfolgen.
-
 15
 
 748.222.3
 
 Luftfahrt
 
+2 Ist der Kompetenzprüfer oder die Kompetenzprüferin im Besitz eines gültigen
+
+Eintrages der zu prüfenden Berechtigung, so kann die Prüfung ohne Beisein eines
+Ausbildners oder einer Ausbildnerin erfolgen.
 3 Ist eine neutrale und objektive Bewertung durch den Kompetenzprüfer oder die
 
 Kompetenzprüferin zu bezweifeln, so ordnet das BAZL besondere Bedingungen für
@@ -1084,19 +1076,18 @@ die Prüfung oder Beurteilung an. Im Übrigen gilt Artikel 10 des Bundesgesetzes
 vom 20. Dezember 19686 über das Verwaltungsverfahren (VwVG).
 4 Die Prüfenden führen über sämtliche Prüfungen ein Protokoll.
 5 Sie berücksichtigen in der Beurteilung die Beobachtungen des Ausbildners oder
-
 der Ausbildnerin, der oder die an der Prüfung anwesend ist.
 6 Sie eröffnen und begründen der geprüften Person die Ergebnisse der Prüfung oder
-
 Beurteilung schriftlich.
+
 Art. 51
 
 Rechtsmittel
 
 1 Bei Prüfungsergebnissen, die zur Nichterteilung von Ausweisen oder Ausweisein-
 
-trägen führen, kann innert 30 Tagen beim BAZL eine anfechtbare Verfügung
-erwirkt werden.
+trägen führen, kann innert 30 Tagen beim BAZL eine anfechtbare Verfügung erwirkt werden.
+
 2 Das Verfahren richtet sich nach dem VwVG7.
 
 7. Kapitel: Datenbearbeitung
@@ -1181,10 +1172,7 @@ bisherigem Recht ausgestellte Ausweise für Flugverkehrsleiterassistenten
 und -assistentinnen verfallen spätestens per 30. November 2008. Das BAZL stellt
 den Inhabern und Inhaberinnen der Ausweise auf Gesuch hin auf Inkrafttreten dieser
 Verordnung neue Ausweise entsprechend den bisher ausgeübten Tätigkeiten aus.
-
-2 Für Personen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung ohne Aus-
-
-weis einer Tätigkeit als Flugverkehrsleiterassistenten oder -assistentinnen nachgehen, gilt die Ausweispflicht sechs Monate nach Inkrafttreten dieser Verordnung.
+2 Für Personen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung ohne Ausweis einer Tätigkeit als Flugverkehrsleiterassistenten oder -assistentinnen nachgehen, gilt die Ausweispflicht sechs Monate nach Inkrafttreten dieser Verordnung.
 
 8
 
@@ -1205,9 +1193,7 @@ rinnen mit einer eingetragenen Berechtigung als Vorfeld- und Bodenradarverkehrsl
 30. November 2008. Inhabern und Inhaberinnen solcher Ausweise werden auf
 Gesuch für den im Rahmen ihrer bisherigen Tätigkeit erbrachten Flugverkehrskontrolldienst Ausweise als Rollverkehrsmanager oder -managerinnen GMMA9 mit
 einer Erlaubnis GMMA10 ausgestellt.
-2 Nach bisherigem Recht in einem Ausweise für Vorfeldverkehrsleiter und -leite-
-
-rinnen eingetragene Berechtigungen als Dienstleiter oder Dienstleiterinnen auf den
+2 Nach bisherigem Recht in einem Ausweise für Vorfeldverkehrsleiter und -leiterinnen eingetragene Berechtigungen als Dienstleiter oder Dienstleiterinnen auf den
 Flughäfen Genf und Zürich verfallen spätestens per 30. November 2008. Inhabern
 und Inhaberinnen solcher Berechtigungen wird mit Inkrafttreten dieser Verordnung
 auf Gesuch ein Ausweis als Rollverkehrsmanager oder -managerin mit einer Erlaubnis SPVR11 für die jeweilige Dienststelle ausgestellt.
@@ -1222,26 +1208,27 @@ die jeweilige Dienststelle ausgestellt.
 5 Ausweise sowie Ausweiseinträge, die auf Inkrafttreten dieser Verordnung gemäss
 
 den Absätzen 1–4 ausgestellt werden, gelten ausschliesslich in der Schweiz. Die
-Gültigkeit dieser Ausweise sowie deren Einträge können bis längstens zum
-30. September 2010 erstreckt werden (Übergangszeit).
+Gültigkeit dieser Ausweise sowie deren Einträge können bis längstens zum 31. Dezember 2015 erstreckt werden (Übergangszeit).13
+
 6 Für
 
 Schulen, Ausbildungsgänge, Prüfungs- und Beurteilungsverfahren, Ausbildungspläne betreffend die Ausbildung (inkl. Kompetenzerhaltung) von Rollverkehrsmanagern oder -managerinnen gemäss der Übergangszeit ist spätestens
 drei Monate nach Inkrafttreten dieser Verordnung eine neue Genehmigung des
 BAZL erforderlich.
 
-7 Spätestens ab dem 1. Oktober 2010 ist für die Erbringung eines Flugverkehrskon-
+7 Spätestens
 
-trolldienstes in Zürich und Genf auf dem Vorfeld in jedem Fall ein Fluglotsenausweis gemäss Artikel 13 Buchstabe a sowie der Nachweis der damit zusammenhängenden Ausbildung erforderlich. Die gemäss der Übergangsregelung ausgestellten
-Rollverkehrsmanagerausweise verfallen auf diesen Zeitpunkt hin.
+ab dem 1. Januar 2016 ist für die Erbringung eines Flugverkehrskontrolldienstes in Zürich und Genf auf dem Vorfeld in jedem Fall ein Fluglotsenausweis gemäss Artikel 13 Buchstabe a sowie der Nachweis der damit zusammenhängenden Ausbildung erforderlich. Die gemäss der Übergangsregelung ausgestellten Rollverkehrsmanagerausweise verfallen auf diesen Zeitpunkt hin.14
+
 8 Für eine Erteilung eines Ausweises gemäss Artikel 13 können Teile der bereits
 
 absolvierten Ausbildung angerechnet werden.
-
 9
 10
 11
 12
+13
+14
 
 18
 
@@ -1249,6 +1236,10 @@ GMMA = Ground Movement Manager
 GMMA = Ground Movement Management
 SPVR = Supervisor
 OJTI = On the Job Training Instructor
+Fassung gemäss Ziff. I der V des UVEK vom 14. Sept. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 4025).
+Fassung gemäss Ziff. I der V des UVEK vom 14. Sept. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 4025).
 
 Ausweise für das Personal der Flugsicherungsdienste
 
@@ -1298,21 +1289,15 @@ Flugplatz-Fluginformationsdienst
 Flugsicherungsangestellte und Ausbildungsorganisationen, welche Flugplatz-Fluginformationsdienst (AFIS) erbringen, müssen die Anforderungen dieser Verordnung
 erst am 1. Juni 2009 erfüllen.
 
-19
-
-748.222.3
-
 4. Abschnitt: Inkrafttreten
 Art. 66
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
-20
-
-Luftfahrt
+19
 
 748.222.3
 
-Ausweise für das Personal der Flugsicherungsdienste
+Luftfahrt
 
 Anhang 1
 (Art. 14 Abs. 2)
@@ -1384,11 +1369,11 @@ ATFM
 
 FDPO
 
-21
+20
 
 748.222.3
 
-Luftfahrt
+Ausweise für das Personal der Flugsicherungsdienste
 
 2. Befugnisse (Rating Endorsements)
 Für Fluglotsen und Fluglotsinnen:
@@ -1461,11 +1446,11 @@ TFCs
 
 MAC
 
-22
+21
 
 748.222.3
 
-Ausweise für das Personal der Flugsicherungsdienste
+Luftfahrt
 
 Für Flugsicherungsangestellte:
 Name
@@ -1514,11 +1499,11 @@ nicht zugeordnet (NIL)
 FDPO
 nicht zugeordnet (NIL)
 
-23
+22
+
+Ausweise für das Personal der Flugsicherungsdienste
 
 748.222.3
-
-Luftfahrt
 
 4. Vermerke (License- and Language Endorsements)
 Name:
@@ -1543,11 +1528,11 @@ F Level 1-6
 GLevel 1-6
 I Level 1-6
 
-24
+23
 
 748.222.3
 
-Ausweise für das Personal der Flugsicherungsdienste
+Luftfahrt
 
 Anhang 2
 (Art. 18 Abs. 2)
@@ -1560,7 +1545,7 @@ Anforderungen
 Anwendbares Recht
 
 Soweit diese Verordnung keine abweichende Regelung enthält, gilt die Verordnung
-vom 18. Dezember 197513 über den fliegerärztlichen Dienst (VFD).
+vom 18. Dezember 197515 über den fliegerärztlichen Dienst (VFD).
 
 12
 
@@ -1568,37 +1553,37 @@ Fluglotsen und Fluglotsinnen
 
 Inhaber und Inhaberinnen eines Ausweises oder eines Auszubildendenausweises für
 Fluglotsen und Fluglotsinnen müssen die Normen und Empfehlungen gemäss Eurocontrol-Dokument «Requirements for European Class 3 Medical Certification of Air
-Traffic Controllers»14 erfüllen.
+Traffic Controllers»16 erfüllen.
 
 13
 
 Flugsicherungsangestellte
 
-1 Das BAZL kann Richtlinien über die medizinischen Anforderungen für Flugsiche-
-
-rungsangestellte und Flugsicherungsangestellte in Ausbildung erlassen. Die Normen
+1 Das BAZL kann Richtlinien über die medizinischen Anforderungen für Flugsicherungsangestellte und Flugsicherungsangestellte in Ausbildung erlassen. Die Normen
 und Empfehlungen gemäss dem Eurocontrol-Dokument «Requirements for European Class 3 Medical Certification of Air Traffic Controllers» sind anwendbar,
 soweit nicht das BAZL Abweichungen spezifiziert. Dabei berücksichtigt es insbesondere die notwendige medizinische Leistungsfähigkeit für die Ausübung der
 jeweiligen Tätigkeit sowie den Grad der Sicherheitsrelevanz der jeweiligen Tätigkeit.
 2 Die Ausstellung des medizinischen Tauglichkeitszeugnisses gemäss Absatz 1 kann
+
 unter Auflagen erfolgen.
+
 3 Es handelt sich um ein Zeugnis mit rein nationalem Geltungsbereich.
 
-13
-14
+15
+16
+
+24
 
 SR 748.222.5
 Dieses Dokument kann beim BAZL in englischer Sprache eingesehen werden.
 Es kann auch im Buchhandel oder bei der Eurocontrol (www.eurocontrol.int) bestellt oder
 abonniert werden.
 
-25
-
-748.222.3
+Ausweise für das Personal der Flugsicherungsdienste
 
 14
 
-Luftfahrt
+748.222.3
 
 Informationspflicht
 
@@ -1646,7 +1631,7 @@ Verfahren
 Zuständigkeiten
 
 Die Zuständigkeit für die Ausstellung und Erneuerung eines medizinischen Tauglichkeitszeugnisses richtet sich nach den Bestimmungen des Eurocontrol-Dokumentes «Requirements for European Class 3 Medical Certification of Air Traffic
-Controllers» sowie der VFD15.
+Controllers» sowie der VFD17.
 
 22
 
@@ -1673,22 +1658,20 @@ für Flugsicherungsangestellte über einem Alter von 50 Jahren:
 zwölf Monate.
 
 2 Für den Beginn der Laufzeit eines medizinischen Tauglichkeitszeugnisses ist das
-
 Datum der Untersuchung massgebend. Bei der Ausstellung eines Auszubildendenausweises oder bei Wiederaufnahme der Tätigkeit nach längerem Unterbruch darf
 die ärztliche Untersuchung nicht länger als 45 Tage zurückliegen.
 
-15
-
-26
+17
 
 SR 748.222.5
 
-Ausweise für das Personal der Flugsicherungsdienste
+25
 
 748.222.3
 
-3 Beträgt die Zeitspanne zwischen Erneuerungsuntersuchung und Verfalldatum nicht
+Luftfahrt
 
+3 Beträgt die Zeitspanne zwischen Erneuerungsuntersuchung und Verfalldatum nicht
 mehr als 45 Tage, so wird die neue Gültigkeitsdauer ab dem eigentlichen Verfalltag
 an gerechnet werden.
 
@@ -1702,16 +1685,16 @@ Tauglichkeit
 der Gesundheitszustand der untersuchten Person verschlechtern wird, so kann er
 oder sie das medizinische Tauglichkeitszeugnis für eine kürzere als die ordentliche
 Gültigkeitsdauer erteilen.
-2 Die AMS kann in den Fällen gemäss Ziffer 14 die Gültigkeit des medizinischen
 
+2 Die AMS kann in den Fällen gemäss Ziffer 14 die Gültigkeit des medizinischen
 Tauglichkeitszeugnisses widerrufen oder suspendieren und eine ergänzende Untersuchung anordnen.
 3 Die AMS kann bei begründeten Zweifeln jederzeit eine Nachprüfung der medizini-
 
 schen Tauglichkeit anordnen.
-4 Sie
 
-kann das Tauglichkeitszeugnis suspendieren oder widerrufen, wenn der
-Gesundheitszustand des Inhabers oder der Inhaberin es erfordert.
+4 Sie kann das Tauglichkeitszeugnis suspendieren oder widerrufen, wenn der Ge-
+
+sundheitszustand des Inhabers oder der Inhaberin es erfordert.
 
 24
 
@@ -1719,11 +1702,11 @@ Einschränkung des Ausweises
 
 Das BAZL kann aufgrund verminderter medizinischer Tauglichkeit Einschränkungen des Ausweises anordnen.
 
-27
+26
 
 748.222.3
 
-Luftfahrt
+Ausweise für das Personal der Flugsicherungsdienste
 
 Anhang 3
 (Art. 59 Abs. 4)
@@ -1775,9 +1758,6 @@ Allgemeine Bestimmungen
 31
 
 Bewerber und Bewerberinnen müssen für den Erwerb eines Rollverkehrsmanagerausweises:
-
-28
-
 a.
 
 mindestens 20 Jahre alt sein;
@@ -1792,18 +1772,19 @@ die entsprechende Ausbildung abgeschlossen haben;
 
 d.
 
-während einer den Fähigkeiten entsprechenden Zeitdauer unter Aufsicht
-eines berechtigten Rollverkehrsmanagers oder einer berechtigten Rollverkehrsmanagerin gearbeitet haben;
+während einer den Fähigkeiten entsprechenden Zeitdauer unter Aufsicht eines berechtigten Rollverkehrsmanagers oder einer berechtigten Rollverkehrsmanagerin gearbeitet haben;
 
 e.
 
 die entsprechenden Prüfungen bestanden haben.
 
-Ausweise für das Personal der Flugsicherungsdienste
+27
+
+748.222.3
 
 32
 
-748.222.3
+Luftfahrt
 
 Ausbildung und Fähigkeitsprüfungen
 
@@ -1812,9 +1793,11 @@ Ausbildung und Fähigkeitsprüfungen
 migten Schule gemäss vom BAZL genehmigten Ausbildungsgängen, Prüfungs- und
 Beurteilungsverfahren sowie Ausbildungsplänen betreffend die Ausbildung (inkl.
 Kompetenzerhaltung) ausgebildet werden.
+
 2 Das Ausbildungsprogramm muss mindestens den Anforderungen der ICAO ent-
 
 sprechen und vom BAZL genehmigt worden sein.
+
 3 Das BAZL überträgt die Durchführung von Prüfungen geeigneten Stellen.
 4 Die jeweiligen Prüfer und Prüferinnen müssen vom BAZL ernannt werden. Zur
 
@@ -1830,10 +1813,9 @@ beim BAZL eine anfechtbare Verfügung verlangt werden.
 Voraussetzungen für den Eintrag eines Vermerks OJTI
 
 Für den Eintrag eines Vermerks OJTI muss der Gesuchsteller oder die Gesuchstellerin:
+a.
 
 4
-
-a.
 
 Träger oder Trägerin der jeweiligen Erlaubnis und Berechtigung gemäss Ziffer 2 Buchstaben a und b sein;
 
@@ -1843,8 +1825,7 @@ mindestens zwei Jahre Berufserfahrung haben;
 
 c.
 
-den entsprechenden Kurs für Ausbildner und Ausbildnerinnen besucht
-haben;
+den entsprechenden Kurs für Ausbildner und Ausbildnerinnen besucht haben;
 
 d.
 
@@ -1854,24 +1835,25 @@ Medizinisches Tauglichkeitszeugnis
 
 1 Nach bisherigem Recht ausgestellte medizinische Tauglichkeitszeugnisse für bis-
 
-herige Vorfeldverkehrsleiter und -leiterinnen behalten ihre Gültigkeit bis zum
-ordentlichen Ablauf, längstens jedoch bis zum 1. Oktober 2009.
+herige Vorfeldverkehrsleiter und -leiterinnen behalten ihre Gültigkeit bis zum ordentlichen Ablauf, längstens jedoch bis zum 1. Oktober 2009.
+
 2 Ausweisinhaber und -inhaberinnen unterstehen, soweit in diesem Anhang nicht
 
 anders geregelt, den in den Artikeln 36–38 sowie in Anhang 2 enthaltenen Regeln.
+
 3 Für die Erstausstellung oder Erneuerung eines medizinischen Tauglichkeitszeug-
 
 nisses unterstehen Inhaber und Inhaberinnen eines Ausweises mit einer eingetragenen Erlaubnis als Supervisor (SPVR) oder mit einer eingetragenen Erlaubnis Ground
 Movement Management (GMMA) den für Fluglotsen und Fluglotsinnen geltenden
 Anforderungen gemäss Anhang 2.
 
-29
+28
 
-748.222.3
+Ausweise für das Personal der Flugsicherungsdienste
 
 5
 
-Luftfahrt
+748.222.3
 
 Gültigkeitsdauer, Erneuerung sowie Entzug
 und Einschränkungen von Ausweisen und Einträgen
@@ -1884,10 +1866,7 @@ Gültigkeitsdauer
 
 Sonderbewilligungen für die Ausbildung am Arbeitsplatz und die Überwachung am Arbeitsplatz erlöschen mit dem Ablauf der Gültigkeit der betreffenden
 Erlaubnisse und Befugnisse.
-
-3 Die Gültigkeitsdauer für eine Berechtigung wird vom Zeitpunkt der vertrauensärzt-
-
-lichen Untersuchung an gerechnet.
+3 Die Gültigkeitsdauer für eine Berechtigung wird vom Zeitpunkt der vertrauensärztlichen Untersuchung an gerechnet.
 4 Hat der Vertrauensarzt oder die Vertrauensärztin Grund zur Annahme, dass sich
 
 der Gesundheitszustand der untersuchten Person verschlechtern wird, so kann er
@@ -1908,8 +1887,7 @@ körperliche Tauglichkeit vorlegt;
 
 b.
 
-die Tätigkeit, zu der er oder sie berechtigt ist, an den vorgeschriebenen
-Anzahl Tagen nach Absatz 2 ausgeübt hat; und
+die Tätigkeit, zu der er oder sie berechtigt ist, an den vorgeschriebenen Anzahl Tagen nach Absatz 2 ausgeübt hat; und
 
 c.
 
@@ -1924,33 +1902,32 @@ oder Erneuerung an gerechnet mindestens 90 Tage.
 
 Inhaberin des Ausweises berechtigt ist, während mehr als 60 aufeinander folgenden
 Tagen nicht ausgeübt wurde.
-4 Erfüllt
+4 Erfüllt der Inhaber oder die Inhaberin des Ausweises die Bedingungen nach Ab-
 
-der Inhaber oder die Inhaberin des Ausweises die Bedingungen nach
-Absatz 1 Buchstabe b oder c nicht, so muss er oder sie in einem Wiederholungskurs
+satz 1 Buchstabe b oder c nicht, so muss er oder sie in einem Wiederholungskurs
 den entsprechenden Nachweis erbringen oder von der vorgesetzten Stelle die Bestätigung vorweisen, dass die verlangten Kenntnisse und Fähigkeiten vorhanden sind.
-
 5 Als praktische Betätigung gelten die in der Berechtigung umschriebenen Tätigkei-
 
 ten, die praktische Ausbildung, die Überwachung am Arbeitsplatz oder eine entsprechende unmittelbare Führungstätigkeit.
 
-30
+29
 
-Ausweise für das Personal der Flugsicherungsdienste
+748.222.3
 
 53
 
-748.222.3
+Luftfahrt
 
 Entzug und Einschränkung von Ausweisen oder
 Einträgen
 
 Das BAZL kann den Entzug eines Ausweises oder die Einschränkung der Einträge
 eines Ausweises befristet oder unbefristet verfügen, wenn:
-
-16
-
 a.
+
+18
+
+30
 
 der Inhaber oder die Inhaberin des Ausweises den Voraussetzungen nach
 Ziffer 31, 33 oder 4 dieses Anhangs nicht mehr genügt;
@@ -1965,14 +1942,6 @@ bekannt wird, dass er oder sie in der vertrauensärztlichen Untersuchung falsche
 
 d.
 
-er oder sie luftrechtliche Vorschriften verletzt hat (Art. 92 des Luftfahrtgesetzes vom 21. Dez. 194816).
+er oder sie luftrechtliche Vorschriften verletzt hat (Art. 92 des Luftfahrtgesetzes vom 21. Dez. 194818).
 
 SR 748.0
-
-31
-
-748.222.3
-
-32
-
-Luftfahrt

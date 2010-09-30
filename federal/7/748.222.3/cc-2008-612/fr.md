@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/612"
 title: "Ordonnance du DETEC du 15 septembre 2008 concernant les licences du personnel du service de la navigation aérienne (OLPS)"
 short: "OLPS"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/612/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-612-20081001-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/612/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-612-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la navigation aérienne
 748.222.3
 
 (OLPS)
-du 15 septembre 2008 (Etat le 1er octobre 2008)
+du 15 septembre 2008 (Etat le 1er octobre 2010)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication (DETEC),
@@ -86,7 +86,6 @@ relative à l’aviation civile internationale3 (Convention de Chicago), y compr
 prescriptions techniques qui s’y rapportent, sont d’application directe et contraignantes pour les contrôleurs de la circulation aérienne et le personnel du service de la
 navigation aérienne. Demeurent réservées les différences notifiées par la Suisse en
 vertu de l’art. 38 de la convention de Chicago.
-
 3 Les
 
 normes et pratiques recommandées de l’Organisation européenne pour la
@@ -130,6 +129,7 @@ Directives
 
 recommandées et recommandations internationales visées à l’art. 2, l’OFAC peut
 édicter des directives visant à maintenir un niveau de sécurité élevé.
+
 2 Si celles-ci sont mises en œuvre, les exigences imposées par les normes, pratiques
 
 recommandées et recommandations internationales sont réputées remplies.
@@ -271,6 +271,7 @@ Formation initiale
 1 La formation initiale comprend une formation de base et une formation à la quali-
 
 fication.
+
 2 Elle aboutit à l’octroi d’une licence de stagiaire.
 
 Art. 8
@@ -291,13 +292,14 @@ une formation pratique sur la position.
 2 Elle aboutit à l’octroi d’une licence de contrôleur de la circulation aérienne ou
 
 d’une licence d’employé du service de la navigation aérienne.
+
 3 L’organisme de formation établit un plan de formation en unité. Celui-ci décrit le
 
 contenu, le déroulement et l’évaluation de la formation de transition préalable à la
 formation sur la position et de la formation pratique sur la position.
 4 Pour suivre la formation sur la position, la licence ou la licence de stagiaire doit au
-moins porter l’inscription de la qualification adéquate.
 
+moins porter l’inscription de la qualification adéquate.
 Art. 9
 
 Programmes de formation destinés aux instructeurs
@@ -366,8 +368,9 @@ privilèges ou limitations spécifiques liés à une qualification;
 
 c.
 
-Mention d’unité (Unit Endorsement): elle désigne l’indicateur d’emplacement, les secteurs ou les postes de travail pour lesquels le titulaire de licence
-est reconnu compétent pour exercer;
+Mention d’unité (Unit Endorsement): elle désigne l’indicateur
+d’emplacement, les secteurs ou les postes de travail pour lesquels le titulaire
+de licence est reconnu compétent pour exercer;
 
 d.
 
@@ -390,6 +393,7 @@ Aviation
 2 Les qualifications et mentions admises en Suisse sont réglées à l’annexe 1 de la
 
 présente ordonnance.
+
 3 L’OFAC édicte des directives concernant les mentions et les secteurs (groupes de
 
 secteurs) ou les postes de travail ainsi que sur le classement des inscriptions correspondantes dans la licence, visées à l’annexe 1.
@@ -472,6 +476,7 @@ Attestation médicale
 
 tion médicale que le candidat bénéficie durablement des aptitudes physiques et
 mentales requises pour exercer en toute sécurité les activités liées à la licence.
+
 2 L’octroi et le maintien d’une attestation médicale sont régis par les exigences et la
 
 procédure décrites à l’annexe 2.
@@ -479,10 +484,11 @@ Art. 19
 
 Exigences linguistiques
 
-1 Les contrôleurs de la circulation aérienne et les employés des services d’informa-
+1 Les
 
-tion de vol doivent satisfaire, pour les langues utilisées en radiotéléphonie, le niveau
-opérationnel 4 décrit à l’annexe III de la directive 2006/23/CE.
+contrôleurs de la circulation aérienne et les employés des services
+d’information de vol doivent satisfaire, pour les langues utilisées en radiotéléphonie,
+le niveau opérationnel 4 décrit à l’annexe III de la directive 2006/23/CE.
 2 Les autres employés du service de la navigation aérienne doivent posséder les
 
 connaissances linguistiques requises pour leurs tâches respectives.
@@ -543,11 +549,12 @@ Rétablissement de la validité
 1 Pour rétablir la validité d’une mention d’unité échue, son titulaire doit achever un
 
 plan de formation en unité agréé par l’OFAC.
-2 Si une tâche exigeant une qualification ou une mention de qualification n’a pas été
 
+2 Si une tâche exigeant une qualification ou une mention de qualification n’a pas été
 assurée pendant une période de quatre années consécutives, le prestataire de services
 de navigation aérienne doit, avant le début de la formation en unité, vérifier et prouver à l’OFAC que le titulaire de licence remplit les exigences associées à la tâche et
 dispose d’aptitudes suffisantes.
+
 Art. 24
 
 Port obligatoire des documents
@@ -577,9 +584,7 @@ Obligation d’être titulaire d’une licence
 
 aérienne ou d’employé du service de la circulation aérienne doivent être titulaires
 d’une licence de stagiaire délivrée par l’OFAC.
-2 La licence de stagiaire autorise son titulaire à assurer un service sous la surveil-
-
-lance d’un instructeur.
+2 La licence de stagiaire autorise son titulaire à assurer un service sous la surveillance d’un instructeur.
 3 Quiconque possède déjà une licence en cours de validité n’a besoin d’aucune
 
 licence de stagiaire supplémentaire pour suivre la formation sur la position portant
@@ -602,6 +607,7 @@ instructeur sont validées par au moins une inscription de la qualification corr
 
 velée. Pour son renouvellement, l’OFAC peut vérifier à nouveau les aptitudes visées
 à l’art. 28, let. d.
+
 8
 
 Licences du personnel du service de la navigation aérienne
@@ -648,7 +654,6 @@ Niveau de formation suffisant
 sionnelle de base sanctionnée par un certificat fédéral de capacité (CFC) ou posséder
 un diplôme donnant accès aux études universitaires ou un titre équivalent.
 2 Si le candidat ne remplit pas les conditions en matière de formation visées à l’al. 1,
-
 l’OFAC peut procéder à une évaluation individuelle du niveau de formation et
 admettre tout de même le candidat.
 
@@ -663,9 +668,10 @@ Inscription obligatoire dans la licence
 1 La licence des personnes qui forment et surveillent des stagiaires sur la position
 
 doit porter une mention d’instructeur en cours de validité.
-2 La licence des personnes qui évaluent dans le cadre d’un programme de compé-
 
-tence et d’une formation en unité, les titulaires de licences au moyen d’examens ou
+2 La licence des personnes qui évaluent dans le cadre d’un programme de compéten-
+
+ce et d’une formation en unité, les titulaires de licences au moyen d’examens ou
 d’évaluations régulières doit porter une mention d’examinateur de compétence en
 cours de validité.
 Art. 31
@@ -683,7 +689,6 @@ b.
 a assuré de manière autonome des services du contrôle de la circulation
 aérienne au moins pendant les deux ans immédiatement précédents dans le
 cadre des qualifications et des mentions de qualification correspondantes et
-au moins pendant l’année immédiatement précédente dans le cadre des mentions d’unité et des mentions correspondantes, pour lesquelles une formation
 
 9
 
@@ -691,6 +696,7 @@ au moins pendant l’année immédiatement précédente dans le cadre des mentio
 
 Aviation
 
+au moins pendant l’année immédiatement précédente dans le cadre des mentions d’unité et des mentions correspondantes, pour lesquelles une formation
 est assurée, sans avoir enfreint les prescriptions par négligence grave ou
 intentionnellement;
 c.
@@ -708,6 +714,7 @@ Examinateur de compétence
 1 L’OFAC nomme pour la formation en unité et le programme de compétence des
 
 examinateurs de compétences
+
 2 Les
 
 examinateurs de compétence évaluent les autres titulaires de licence de
@@ -747,9 +754,6 @@ Maintien de la compétence et renouvellement de la mention
 
 d’instructeur ou d’examinateur de compétence doit achever un programme de compétence approprié (art. 45 ss). Il joint à sa demande de renouvellement la preuve que
 le programme de compétence a été achevé depuis la dernière demande.
-2 Afin de conserver la mention, la validité des qualifications, mentions de qualifica-
-
-tion, mentions linguistiques correspondantes, et, dans le cas de la mention d’instructeur, des mentions d’unités correspondantes, doit être maintenue.
 
 10
 
@@ -757,6 +761,9 @@ Licences du personnel du service de la navigation aérienne
 
 748.222.3
 
+2 Afin de conserver la mention, la validité des qualifications, mentions de qualifica-
+
+tion, mentions linguistiques correspondantes, et, dans le cas de la mention d’instructeur, des mentions d’unités correspondantes, doit être maintenue.
 3 Les heures consacrées à la formation et à la surveillance sur le poste de travail, à
 
 l’évaluation ou à l’examen, peuvent être comptabilisées pour la qualification correspondante.
@@ -764,13 +771,14 @@ l’évaluation ou à l’examen, peuvent être comptabilisées pour la qualific
 
 mention d’instructeur ou d’examinateur de compétence cesse d’être valide
 lorsque l’activité n’a pas été exercée pendant plus de douze mois consécutifs.
-
 5 Le renouvellement de la mention d’examinateur de compétence doit faire l’objet
 
 d’une demande auprès de l’OFAC.
+
 6 Si la mention d’instructeur est échue, un plan de formation approprié doit être
 
 achevé avec succès.
+
 7 Si l’activité d’instructeur n’a pas été exercée durant quatre années consécutives, le
 
 prestataire de services de navigation aérienne doit, avant le début de la formation en
@@ -786,9 +794,10 @@ Art. 35
 
 des contrôleurs de la circulation aérienne est régie par l’art. 15 de la directive
 2006/23/CE. Les exigences linguistiques visées à l’art. 19 demeurent réservées.
-2 Les licences et inscriptions portées dans la licence qui ne sont pas délivrées confor-
-
-mément à la directive 2006/23/CE, ainsi que toutes les licences et inscriptions militaires, peuvent être reconnues si les formations suivies pour les obtenir sont équivalentes aux formations prévues par la présente ordonnance. L’OFAC statue sur
+2 Les licences et inscriptions portées dans la licence qui ne sont pas délivrées
+conformément à la directive 2006/23/CE, ainsi que toutes les licences et inscriptions
+militaires, peuvent être reconnues si les formations suivies pour les obtenir sont
+équivalentes aux formations prévues par la présente ordonnance. L’OFAC statue sur
 demande au cas par cas.
 
 Section 7
@@ -816,16 +825,16 @@ c.
 leurs capacités sont diminuées sous l’influence de l’alcool, de substances
 psychotropes ou de médicaments;
 
-d.
-
-ils ne disposent pas de la compétence requise ou s’il y a lieu de mettre en
-question leur compétence;
-
 11
 
 748.222.3
 
 Aviation
+
+d.
+
+ils ne disposent pas de la compétence requise ou s’il y a lieu de mettre en
+question leur compétence;
 
 e.
 
@@ -845,6 +854,7 @@ d’autres raisons.
 2 Si l’un des cas visés à l’al. 1 se présente, le titulaire de licence informe sans délai le
 
 prestataire de services de navigation aérienne.
+
 3 Le prestataire de services de navigation aérienne suspend immédiatement de son
 
 activité le titulaire de licence qui compromet la sécurité pour les raisons visées à
@@ -873,8 +883,8 @@ médicale en cours de validité;
 
 d.
 
-lorsque le titulaire de licence est diminué dans sa santé de manière persistante ou pour une longue durée; en particulier en cas d’incapacité de travail
-de plus de 20 jours.
+lorsque le titulaire de licence est diminué dans sa santé de manière persistante ou pour une longue durée; en particulier en cas d’incapacité de travail de
+plus de 20 jours.
 
 Art. 38
 
@@ -906,6 +916,10 @@ e.
 l’on apprend que le titulaire de licence a fourni de fausses indications lors de
 l’examen médical ou qu’il a dissimulé des faits essentiels;
 
+Licences du personnel du service de la navigation aérienne
+
+748.222.3
+
 f.
 
 le titulaire de licence a commis une faute, en particulier lorsqu’il est peut
@@ -914,10 +928,6 @@ le titulaire de licence a commis une faute, en particulier lorsqu’il est peut
 g.
 
 le titulaire de licence a fait un usage abusif de la licence;
-
-Licences du personnel du service de la navigation aérienne
-
-748.222.3
 
 h.
 
@@ -971,14 +981,14 @@ c.
 
 indiquer la méthode selon laquelle il détermine plus précisément le contenu,
 l’organisation et la durée des cours de formation, ainsi que les plans de formation en unité et les programmes de compétence; cela inclura le mode
-d’organisation des examens ou des évaluations; s’agissant des examens portant sur la formation initiale, y compris les formations en simulation, des
-informations détaillées sur les qualifications des examinateurs et des examinateurs de compétence doivent être transmises;
 13
 
 748.222.3
 
 Aviation
 
+d’organisation des examens ou des évaluations; s’agissant des examens portant sur la formation initiale, y compris les formations en simulation, des
+informations détaillées sur les qualifications des examinateurs et des examinateurs de compétence doivent être transmises;
 d.
 
 apporter une preuve conformément à l’annexe IV, ch. 1, let. d de la directive
@@ -998,9 +1008,9 @@ Art. 42
 Séparation organisationnelle d’avec les prestataires de services
 de navigation aérienne
 
-1 Les organismes de formation doivent être suffisamment indépendants du presta-
+1 Les organismes de formation doivent être suffisamment indépendants du prestatai-
 
-taire de services de navigation aérienne sur le plan organisationnel.
+re de services de navigation aérienne sur le plan organisationnel.
 2 Ils doivent en particulier être indépendants pour ce qui a trait à la définition des
 
 exigences en matière de formation et des programmes de compétence.
@@ -1015,6 +1025,7 @@ formation est de trois ans au plus.
 3 L’OFAC peut assortir l’octroi de l’homologation ou de la reconnaissance de condi-
 
 tions.
+
 Art. 44
 
 Retrait ou restriction
@@ -1036,18 +1047,18 @@ Dispositions générales
 
 tence des titulaires de licence.
 2 Les programmes sont agréés par l’OFAC tous les trois ans au moins.
-3 Le prestataire de services de navigation aérienne doit apporter la preuve que les
-
-personnes qu’il emploie ont achevé les programmes de compétence requis pour le
-maintien de leurs licences et inscriptions.
 
 14
 
 Licences du personnel du service de la navigation aérienne
 
-Art. 46
-
 748.222.3
+
+3 Le prestataire de services de navigation aérienne doit apporter la preuve que les
+personnes qu’il emploie ont achevé les programmes de compétence requis pour le
+maintien de leurs licences et inscriptions.
+
+Art. 46
 
 Contenu des programmes de compétence
 
@@ -1117,15 +1128,17 @@ Procédure d’examen
 
 sur le contenu des programmes de compétence visés aux art. 45 ss ont lieu en présence d’une personne titulaire d’une mention d’instructeur pour les qualifications et
 mentions faisant l’objet de l’examen.
-2 Si l’examinateur de compétence possède une inscription en cours de validité de la
-mention d’unité faisant l’objet de l’examen, l’examen peut avoir lieu en l’absence
-d’un instructeur.
 
 15
 
 748.222.3
 
 Aviation
+
+2 Si l’examinateur de compétence possède une inscription en cours de validité de la
+
+mention d’unité faisant l’objet de l’examen, l’examen peut avoir lieu en l’absence
+d’un instructeur.
 
 3 S’il y a lieu de mettre en question l’objectivité et l’impartialité de l’évaluation faite
 
@@ -1134,7 +1147,6 @@ l’examen ou l’évaluation. De surcroît, l’art. 10 de la loi fédérale du
 1968 sur la procédure administrative (PA)6 s’applique.
 4 Les examinateurs établissent un procès-verbal de tout examen.
 5 Ils tiennent compte ans leur évaluation des observations de l’instructeur présent à
-
 l’examen.
 6 Ils notifient et motivent par écrit aux personnes évaluées les résultats de l’examen
 
@@ -1146,6 +1158,7 @@ Voies de droit
 1 Lorsque, du fait du résultat de l’examen, les licences et les inscriptions portées
 
 dans la licence ne sont pas octroyées, une décision sujette à recours peut être obtenue dans les trente jours auprès de l’OFAC.
+
 2 La procédure est régie par la PA7.
 
 Chapitre 7
@@ -1227,6 +1240,7 @@ expirent au plus tard le 30 novembre 2008. A l’entrée en vigueur de la prése
 ordonnance, l’OFAC délivre aux titulaires de licence sur demande de nouvelles
 licences correspondant aux activités exercées jusqu’alors conformément au cadre
 légal. Il peut lier l’octroi de la licence à de conditions.
+
 2 Les licences de contrôleur de la circulation aérienne assorties d’une qualification
 
 de chef de quart délivrées selon l’ancien droit expirent au plus tard le 30 novembre
@@ -1243,7 +1257,6 @@ l’ancien droit expirent au plus tard le 30 novembre 2008. A l’entrée en vig
 présente ordonnance, l’OFAC délivre aux titulaires de licence sur demande de
 nouvelles licences correspondant aux activités exercées jusqu’alors conformément
 au cadre légal. Il peut lier l’octroi de la licence à de conditions.
-
 2 Les
 
 personnes exerçant une activité d’assistant-contrôleur de la circulation
@@ -1278,7 +1291,6 @@ tard le 30 novembre 2008. A l’entrée en vigueur de la présente ordonnance, l
 titulaires desdites qualifications se voient délivrer sur demande une licence de gestionnaire des mouvements au sol portant la qualification SPVR11 pour l’unité de
 service correspondante.
 3 Les licences des contrôleurs de l’aire de trafic assorties d’une autorisation spéciale
-
 pour la surveillance sur le poste de travail (S2) délivrées selon l’ancien droit expirent
 à l’entrée en vigueur de la présente ordonnance. A l’entrée en vigueur de la présente
 ordonnance, les titulaires desdites qualifications se voient délivrer sur demande une
@@ -1287,32 +1299,30 @@ l’unité de service correspondante.
 4 Les détails de la réglementation transitoire sont réglés à l’annexe 3 de la présente
 
 ordonnance.
-5 Les licences ainsi que les inscriptions délivrées à l’entrée en vigueur de la présente
 
-ordonnance conformément aux al. 1 à 4 ne sont valables qu’en Suisse. La validité de
-ces licences et des inscriptions qui y sont portées ne peut excéder le 30 septembre
-2010 (période transitoire).
+5 Les licences et les inscriptions délivrées à l’entrée en vigueur de la présente ordon-
+
+nance conformément aux al. 1 à 4 ne sont valables qu’en Suisse. La validité de ces
+licences et des inscriptions qui y sont portées ne peut excéder le 31 décembre 2015
+(période transitoire).13
+
 6 Un nouvel agrément de l’OFAC est requis trois mois au plus tard après l’entrée en
 
 vigueur de la présente ordonnance pour les écoles, les cursus de formation, les
 procédures d’examen et d’évaluation, les plans de formation concernant la formation
 (y compris le maintien des compétences) des gestionnaires des mouvements au sol
 conformément à la période transitoire.
-7 A partir du 1er octobre 2010 au plus tard, une licence de contrôleur de la circulation
-aérienne conformément à l’art. 13, let. a de la présente ordonnance de même que la
-preuve que la formation correspondante a été suivie sont dans tous les cas requises
-pour la fourniture de services de contrôle de la circulation aérienne sur l’aire de
-trafic des aéroports de Genève et de Zurich. Les licences de gestionnaire des mouvements au sol délivrées conformément à la réglementation transitoire expirent à
-cette date.
-8 Des
-
-parties de la formation déjà accomplies peuvent être validées en vue de
-l’octroi d’une licence conformément à l’art. 13.
-
+7 A partir du 1er janvier 2016 au plus tard, une licence de contrôleur de la circulation
+aérienne conformément à l’art. 13, let. a, et la preuve que la formation correspondante a été suivie sont dans tous les cas requises pour la fourniture de services de
+contrôle de la circulation aérienne sur l’aire de trafic des aéroports de Genève et de
+Zurich. Les licences de gestionnaire des mouvements au sol délivrées conformément
+à la réglementation transitoire expirent à cette date. 14
 9
 10
 11
 12
+13
+14
 
 18
 
@@ -1320,12 +1330,20 @@ GMMA=Ground Movement Manager
 GMMA=Ground Movement Management
 SPVR = Supervisor
 OJTI = On the Job Training Instructor
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 sept. 2010, en vigueur depuis le
+1er oct. 2010 (RO 2010 4025).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 sept. 2010, en vigueur depuis le
+1er oct. 2010 (RO 2010 4025).
 
 Licences du personnel du service de la navigation aérienne
 
-Art. 60
-
 748.222.3
+
+8 Des
+
+parties de la formation déjà accomplies peuvent être validées en vue de
+l’octroi d’une licence conformément à l’art. 13.
+Art. 60
 
 Attestation médicale pour les contrôleurs de la circulation aérienne
 selon l’ancien droit
@@ -1373,18 +1391,24 @@ Les employés du service de la navigation aérienne qui assurent des services
 d’information de vol d’aérodrome (AFIS) doivent satisfaire les exigences de la
 présente ordonnance à dater du 1er juin 2009.
 
+19
+
+748.222.3
+
 Section 4
+
+Aviation
 
 Entrée en vigueur
 
 Art. 66
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-19
+20
 
 748.222.3
 
-Aviation
+Licences du personnel du service de la navigation aérienne
 
 Annexe 1
 (art. 14, al. 2)
@@ -1456,11 +1480,11 @@ ATFM
 
 FDPO
 
-20
+21
 
 748.222.3
 
-Licences du personnel du service de la navigation aérienne
+Aviation
 
 2. Mentions de qualification (Rating Endorsements)
 Pour les contrôleurs de la circulation aérienne:
@@ -1534,11 +1558,11 @@ TFCs
 
 MAC
 
-21
+22
 
 748.222.3
 
-Aviation
+Licences du personnel du service de la navigation aérienne
 
 Pour les employés du service de la navigation aérienne:
 Titre
@@ -1589,11 +1613,11 @@ Non attribuée (néant)
 FDPO
 Non attribuée (néant)
 
-22
-
-Licences du personnel du service de la navigation aérienne
+23
 
 748.222.3
+
+Aviation
 
 4. Mentions (mentions de licence et mentions linguistiques)
 Titre
@@ -1618,11 +1642,11 @@ F Level 1-6
 G Level 1-6
 I Level 1-6
 
-23
+24
 
 748.222.3
 
-Aviation
+Licences du personnel du service de la navigation aérienne
 
 Annexe 2
 (art. 18, al. 2)
@@ -1635,21 +1659,20 @@ Exigences
 Droit applicable
 
 L’ordonnance du 18 décembre 1975 sur le service médical de l’aviation civile
-(OMA)13 s’applique à moins que la présente ordonnance n’en dispose autrement.
+(OMA)15 s’applique à moins que la présente ordonnance n’en dispose autrement.
 
 12
 
 Contrôleurs de la circulation aérienne
 
 Les titulaires de licences ou de licences de stagiaire pour contrôleurs de la circulation aérienne doivent se conformer aux normes et recommandations du document
-«Requirements for European Class 3 Medical Certification of Air Traffic Controllers»14 établi par Eurocontrol.
+«Requirements for European Class 3 Medical Certification of Air Traffic Controllers»16 établi par Eurocontrol.
 
 13
 
 Employés du service de la navigation aérienne
 
 1 L’OFAC peut édicter des directives concernant les exigences médicales auxquelles
-
 sont soumis les employés du service de la navigation aérienne et les employés du
 service de la navigation aérienne en formation. Les normes et recommandations du
 document «Requirements for European Class 3 Medical Certification of Air Traffic
@@ -1660,21 +1683,21 @@ sécurité.
 2 L’attestation médicale visée à l’al. 1 peut être délivrée sous conditions.
 3 La validité de l’attestation est strictement nationale.
 
-13
-14
-
-24
+15
+16
 
 RS 748.222.5
 Ce document peut être consulté auprès de l’OFAC en langue anglaise.
 Il est également disponible en librairie ou peut être commandé ou obtenu par abonnement
 auprès d’Eurocontrol (www.eurocontrol.int).
 
-Licences du personnel du service de la navigation aérienne
+25
+
+748.222.3
 
 14
 
-748.222.3
+Aviation
 
 Obligation d’informer
 
@@ -1721,7 +1744,7 @@ conformément au ch. 23.
 Procédure
 Compétences
 
-La compétence en matière de délivrance et de renouvellement de l’attestation médicale est régie par le document «Requirements for European Class 3 Medical Certification of Air Traffic Controllers» établi par Eurocontrol ainsi que par l’OMA15.
+La compétence en matière de délivrance et de renouvellement de l’attestation médicale est régie par le document «Requirements for European Class 3 Medical Certification of Air Traffic Controllers» établi par Eurocontrol ainsi que par l’OMA17.
 
 22
 
@@ -1753,18 +1776,17 @@ médical. En cas de délivrance d’une licence de stagiaire ou de reprise de l�
 après une longue interruption, l’examen médical ne doit pas remonter à plus de
 45 jours.
 
-15
+17
+
+26
 
 RS 748.222.5
 
-25
+Licences du personnel du service de la navigation aérienne
 
 748.222.3
 
-Aviation
-
 3 Si l’intervalle entre l’examen de renouvellement et la fin de validité de l’attestation
-
 n’excède pas 45 jours, la validité de la nouvelle attestation médicale court à compter
 de la fin de validité de l’attestation précédente.
 
@@ -1773,15 +1795,16 @@ de la fin de validité de l’attestation précédente.
 Restriction et nouveau contrôle de l’aptitude médicale
 
 1 Lorsque le médecin-conseil a des raisons de supposer que l’état de santé de la
-
 personne examinée risque de se détériorer, il peut octroyer l’attestation médicale
 pour une période inférieure à la durée de validité réglementaire.
 2 Dans les cas visés au ch. 14, l’AMS peut révoquer ou suspendre l’attestation médi-
 
 cale et ordonner un examen complémentaire.
+
 3 En cas de doutes fondés, l’AMS peut ordonner en tout temps un nouveau contrôle
 
 de l’aptitude médicale.
+
 4 L’AMS peut suspendre ou révoquer l’attestation médicale, si l’état de santé du
 
 titulaire l’exige.
@@ -1792,11 +1815,11 @@ Restriction de la licence
 
 L’OFAC peut restreindre la licence en cas d’aptitude médicale réduite.
 
-26
+27
 
 748.222.3
 
-Licences du personnel du service de la navigation aérienne
+Aviation
 
 Annexe 3
 (art. 59, al. 4)
@@ -1808,7 +1831,6 @@ de l’aire de trafic en activité
 Obligation d’être titulaire d’une licence
 
 1 Quiconque exerce l’activité de gestionnaire des mouvements au sol (GMMA) dans
-
 le cadre des services de contrôle de la circulation aérienne doit être titulaire d’une
 licence de l’OFAC.
 2 Quiconque veut former sur la position ou surveiller sur le poste de travail le per-
@@ -1847,6 +1869,9 @@ Dispositions générales
 
 Pour obtenir une licence de gestionnaire des mouvements au sol, les candidats
 doivent:
+
+28
+
 a.
 
 être âgés de 20 ans au moins;
@@ -1868,13 +1893,11 @@ e.
 
 avoir réussi les examens correspondants.
 
-27
-
-748.222.3
+Licences du personnel du service de la navigation aérienne
 
 32
 
-Aviation
+748.222.3
 
 Formation et examens d’aptitude
 
@@ -1885,6 +1908,7 @@ d’examen et d’évaluation, aux plans de formation concernant la formation (y
 2 Le programme de formation respecte au moins les exigences de l’OACI et est
 
 agréé par l’OFAC.
+
 3 L’OFAC délègue l’exécution des examens à des organes appropriés.
 4 Les
 
@@ -1927,23 +1951,20 @@ Attestation médicale
 attestations médicales délivrées aux contrôleurs de l’aire de trafic selon
 l’ancien droit conservent leur validité jusqu’à leur échéance réglementaire, mais au
 plus tard jusqu’au 1er octobre 2009.
-
 2 Les titulaires de licence sont soumis aux règles des art. 36 à 38 et de l’annexe 2, à
-
 moins que la présente annexe n’en dispose autrement.
 3 La délivrance initiale et le renouvellement d’une attestation médicale pour les
-
 titulaires de licences portant la qualification de supervisor (SPVR) ou de Ground
 Mouvement Management (GMMA) sont soumis aux exigences applicables aux
 contrôleurs de la circulation aérienne conformément à l’annexe 2.
 
-28
+29
 
-Licences du personnel du service de la navigation aérienne
+748.222.3
 
 5
 
-748.222.3
+Aviation
 
 Durée de validité, renouvellement, retrait et restrictions
 des licences et des inscriptions
@@ -1952,12 +1973,12 @@ Durée de validité
 51
 
 1 La durée de validité des licences ainsi que des inscriptions portées dans les licences
-
 est de un an.
 2 Les autorisations spéciales pour la formation et la surveillance sur la position
 
 cessent d’être valides dès lors que les qualifications et mentions de qualification
 associées sont échues.
+
 3 La validité de l’attestation médicale court à dater du jour où le médecin-conseil a
 
 effectué l’examen médical.
@@ -1971,8 +1992,8 @@ l’activité soumise à licence.
 Renouvellement des inscriptions
 
 1 L’OFAC renouvelle les inscriptions pour une année, mais au plus tard jusqu’au
-30 septembre 2010, à la demande du titulaire de licence, et si celui-ci:
 
+30 septembre 2010, à la demande du titulaire de licence, et si celui-ci:
 a.
 
 présente une attestation d’aptitude physique établie par le médecin-conseil;
@@ -1988,11 +2009,11 @@ prouve, dans le cadre d’un cours périodique de répétition, qu’il possède
 2 Le nombre minimal de jours pendant lesquels le titulaire de licence a exercé
 
 l’activité autorisée est de 90 jours au moins à compter de la délivrance ou du renouvellement de la licence.
+
 3 La mention d’unité cesse d’être valide si le titulaire de licence n’a pas exercé
 
 l’activité autorisée pendant plus de 60 jours consécutifs.
 4 Si le titulaire de licence ne remplit pas les conditions du l’al. 1, let. b ou c, il devra
-
 prouver, dans un cours de répétition, qu’il possède les connaissances et aptitudes
 requises ou fournir une attestation du responsable du service concerné.
 5 Par «activité pratique», on entend les activités transcrites dans la mention d’unité,
@@ -2000,22 +2021,20 @@ requises ou fournir une attestation du responsable du service concerné.
 la formation pratique, la surveillance sur le poste de travail ou une activité analogue
 de gestion spécifique.
 
-29
+30
 
-748.222.3
+Licences du personnel du service de la navigation aérienne
 
 53
 
-Aviation
+748.222.3
 
 Retrait et limitation des licences et des inscriptions
 
 L’OFAC peut ordonner, pour une durée limitée ou illimitée, le retrait d’une licence
 ou la limitation de son champ d’application:
 
-16
-
-30
+18
 
 a.
 
@@ -2034,6 +2053,14 @@ ou qu’il a dissimulé des faits essentiels;
 d.
 
 s’il a violé des dispositions du droit aérien (art. 92 de la LF du 21 déc. 1948
-sur l’aviation, LA16).
+sur l’aviation, LA18).
 
 RS 748.0
+
+31
+
+748.222.3
+
+32
+
+Aviation
