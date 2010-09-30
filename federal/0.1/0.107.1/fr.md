@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2009-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20090306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20090306-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 12 mars 2009)
+(Etat le 1er octobre 2010)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -270,7 +270,7 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d'application le 12 mars 20096
+Champ d'application le 1er octobre 20106
 Etats parties
 
 Ratification
@@ -279,7 +279,9 @@ Déclaration de
 succession (S)
 
 Afghanistan*
+Afrique du Sud*
 Albanie*
+Algérie*
 Allemagne* **
 Andorre*
 Angola*
@@ -294,6 +296,7 @@ Bélarus*
 Belgique* a
 Belize*
 Bénin*
+Bhoutan*
 Bolivie*
 Bosnie et Herzégovine*
 Botswana*
@@ -308,15 +311,14 @@ Chili*
 Chine*
 Hong Kong
 Macao
+Chypre* **
 Colombie*
 Congo (Kinshasa)*
-Corée (Sud)*
-Costa Rica*
-Croatie*
-Cuba*
 
 24 septembre
+24 septembre
 9 décembre
+6 mai
 13 décembre
 30 avril
 11 octobre
@@ -331,6 +333,7 @@ Cuba*
 6 mai
 1er décembre
 31 janvier
+9 décembre
 22 décembre
 10 octobre
 4 octobre
@@ -345,19 +348,18 @@ Cuba*
 20 février
 20 février
 20 février
+2 juillet
 25 mai
 11 novembre
-24 septembre
-24 janvier
-13 mai
-9 février
 
 6
 
 Entrée en vigueur
 
 2003 A
+2009
 2008 A
+2009 A
 2004
 2001
 2007 A
@@ -372,6 +374,7 @@ Entrée en vigueur
 2002
 2003
 2005
+2009
 2004 A
 2003
 2004
@@ -386,15 +389,14 @@ Entrée en vigueur
 2008
 2008
 2008
+2010
 2005
 2001
-2004
-2003
-2002
-2007
 
 24 octobre
+24 octobre
 9 janvier
+6 juin
 13 janvier
 12 février
 11 novembre
@@ -409,6 +411,7 @@ Entrée en vigueur
 6 juin
 1er janvier
 28 février
+9 janvier
 22 janvier
 10 novembre
 4 novembre
@@ -423,14 +426,13 @@ Entrée en vigueur
 20 mars
 20 mars
 20 mars
+2 août
 25 juin
 12 février
-24 octobre
-24 février
-13 juin
-9 mars
 
 2003
+2009
+2009
 2009
 2005
 2002
@@ -446,6 +448,7 @@ Entrée en vigueur
 2002
 2004
 2005
+2010
 2005
 2003
 2004
@@ -460,13 +463,12 @@ Entrée en vigueur
 2008
 2008
 2008
+2010
 2005
 2002
-2004
-2003
-2002
-2007
 
+RO 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
+2009 1291 et 2010 4523.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -483,6 +485,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Corée (Sud)*
+Costa Rica*
+Croatie*
+Cuba*
 Danemark*
 Groenland
 Iles Féroé
@@ -495,9 +501,13 @@ Espagne* **
 Etats-Unis*
 Finlande* **
 France*
+Gabon*
+Géorgie*
 Grèce*
 Guatemala*
+Guyana*
 Honduras*
+Hongrie* **
 Inde*
 Iraq*
 Irlande*
@@ -518,15 +528,11 @@ Libye*
 Liechtenstein*
 Lituanie*
 Luxembourg*
-Macédoine*
-Madagascar*
-Maldives*
-Mali*
-Malte*
-Maroc*
-Maurice*
-Mexique*
 
+24 septembre
+24 janvier
+1er novembre
+9 février
 27 août
 23 octobre
 23 octobre
@@ -539,9 +545,13 @@ Mexique*
 23 décembre
 10 avril
 5 février
+21 septembre
+3 août
 22 octobre
 9 mai
+11 août
 14 août
+24 février
 30 novembre
 24 juin
 18 novembre
@@ -562,19 +572,15 @@ Mexique*
 4 février
 20 février
 4 août
-12 janvier
-22 septembre
-29 décembre
-16 mai
-9 mai
-22 mai
-12 février
-15 mars
 
 8
 
 Entrée en vigueur
 
+2004
+2003
+2002
+2007
 2002
 2004
 2004
@@ -587,9 +593,13 @@ Entrée en vigueur
 2002
 2002
 2003
+2010
+2010 A
 2003
 2002
+2010 A
 2002 A
+2010
 2005
 2008 A
 2002
@@ -610,15 +620,11 @@ Entrée en vigueur
 2005
 2003
 2004
-2004
-2004
-2004
-2002
-2002
-2002
-2009
-2002
 
+24 octobre
+24 février
+1er décembre
+9 mars
 27 septembre
 23 novembre
 23 novembre
@@ -631,9 +637,13 @@ Entrée en vigueur
 23 janvier
 10 mai
 5 mars
+21 octobre
+3 septembre
 22 novembre
 9 juin
+11 septembre
 14 septembre
+24 mars
 30 décembre
 24 juillet
 18 décembre
@@ -654,15 +664,11 @@ Entrée en vigueur
 4 mars
 20 mars
 4 septembre
-12 février
-22 octobre
-29 janvier
-16 juin
-9 juin
-22 juin
-12 mars
-15 avril
 
+2004
+2003
+2002
+2007
 2002
 2004
 2004
@@ -675,9 +681,13 @@ Entrée en vigueur
 2003
 2002
 2003
+2010
+2010
 2003
 2002
+2010
 2002
+2010
 2005
 2008
 2002
@@ -698,14 +708,6 @@ Entrée en vigueur
 2005
 2003
 2004
-2004
-2004
-2005
-2002
-2002
-2002
-2009
-2002
 
 0.107.1
 
@@ -718,6 +720,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Macédoine*
+Madagascar*
+Maldives*
+Mali*
+Malte*
+Maroc*
+Maurice*
+Mexique*
 Moldova*
 Monaco*
 Mongolie*
@@ -733,6 +743,7 @@ Ouganda*
 Ouzbékistan*
 Panama*
 Paraguay*
+Pays-Bas*
 Pérou*
 Philippines*
 Pologne* **
@@ -746,22 +757,21 @@ Rwanda*
 Saint-Siège*
 Sénégal*
 Serbie*
+Seychelles*
 Sierra Leone*
 Singapour*
 Slovaquie*
 Slovénie*
 Soudan*
-Sri Lanka*
-Suède* **
-Suisse*
-Syrie*
-Tadjikistan*
-Tanzanie*
-Tchad*
-Thaïlande*
-Timor-Leste*
-Togo*
 
+12 janvier
+22 septembre
+29 décembre
+16 mai
+9 mai
+22 mai
+12 février
+15 mars
 7 avril
 13 novembre
 6 octobre
@@ -777,6 +787,7 @@ Togo*
 23 décembre
 8 août
 27 septembre
+24 septembre
 8 mai
 26 août
 7 avril
@@ -790,24 +801,23 @@ Togo*
 24 octobre
 3 mars
 31 janvier
+10 août
 15 mai
 11 décembre
 7 juillet
 23 septembre
 26 juillet
-8 septembre
-20 février
-26 juin
-17 octobre
-5 août
-11 novembre
-28 août
-27 février
-2 août
-28 novembre
 
 Entrée en vigueur
 
+2004
+2004
+2004
+2002
+2002
+2002
+2009
+2002
 2004
 2001
 2004
@@ -823,6 +833,7 @@ Entrée en vigueur
 2008 A
 2001
 2002
+2009
 2002
 2003
 2005
@@ -836,22 +847,21 @@ Entrée en vigueur
 2001
 2004
 2003
+2010
 2002
 2008
 2006
 2004
 2005
-2000
-2003
-2002
-2003 A
-2002 A
-2004 A
-2002
-2006 A
-2004 A
-2005
 
+12 février
+22 octobre
+29 janvier
+16 juin
+9 juin
+22 juin
+12 mars
+15 avril
 7 mai
 12 février
 6 novembre
@@ -867,6 +877,7 @@ Entrée en vigueur
 23 janvier
 12 février
 27 octobre
+24 octobre
 8 juin
 26 septembre
 7 mai
@@ -880,22 +891,21 @@ Entrée en vigueur
 12 février
 3 avril
 28 février
+10 septembre
 5 juin
 11 janvier
 7 août
 23 octobre
 26 août
-12 février
-20 mars
-26 juillet
-17 novembre
-5 septembre
-11 décembre
-28 septembre
-27 mars
-2 septembre
-28 décembre
 
+2004
+2004
+2005
+2002
+2002
+2002
+2009
+2002
 2004
 2002
 2004
@@ -911,6 +921,7 @@ Entrée en vigueur
 2009
 2002
 2002
+2009
 2002
 2003
 2005
@@ -924,18 +935,9 @@ Entrée en vigueur
 2002
 2004
 2003
+2010
 2002
 2009
-2006
-2004
-2005
-2002
-2003
-2002
-2003
-2002
-2004
-2002
 2006
 2004
 2005
@@ -952,6 +954,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sri Lanka*
+Suède* **
+Suisse*
+Syrie*
+Tadjikistan*
+Tanzanie*
+Tchad*
+Thaïlande*
+Timor-Leste*
+Togo*
 Tunisie*
 Turkménistan*
 Turquie*
@@ -962,6 +974,16 @@ Venezuela*
 Vietnam*
 Yémen*
 
+8 septembre
+20 février
+26 juin
+17 octobre
+5 août
+11 novembre
+28 août
+27 février
+2 août
+28 novembre
 2 janvier
 29 avril
 4 mai
@@ -980,6 +1002,16 @@ b
 
 Entrée en vigueur
 
+2000
+2003
+2002
+2003 A
+2002 A
+2004 A
+2002
+2006 A
+2004 A
+2005
 2003
 2005 A
 2004
@@ -990,6 +1022,16 @@ Entrée en vigueur
 2001
 2007 A
 
+12 février
+20 mars
+26 juillet
+17 novembre
+5 septembre
+11 décembre
+28 septembre
+27 mars
+2 septembre
+28 décembre
 2 février
 29 mai
 4 juin
@@ -1000,6 +1042,16 @@ Entrée en vigueur
 12 février
 2 avril
 
+2002
+2003
+2002
+2003
+2002
+2004
+2002
+2006
+2004
+2005
 2003
 2005
 2004
