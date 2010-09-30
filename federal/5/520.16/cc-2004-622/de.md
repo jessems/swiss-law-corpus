@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/622"
 title: "Verordnung vom 1. September 2004 über die Koordination des Verkehrswesens im Ereignisfall (VKOVE)"
 short: "VKOVE"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/622/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-622-20041001-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/622/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-622-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Ereignisfall
 520.16
 
 (VKOVE)
-vom 1. September 2004 (Stand am 21. September 2004)
+vom 1. September 2004 (Stand am 1. Oktober 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951
@@ -33,6 +33,7 @@ Gegenstand
 im Verkehrswesen bei der Prävention und Bewältigung von Katastrophen und
 Notlagen mit landesweiten oder internationalen Auswirkungen sowie bewaffneten
 Konflikten (Ereignisfall).
+
 2 Die Kompetenzen der beteiligten Stellen bleiben vorbehalten.
 
 Art. 2
@@ -52,10 +53,9 @@ Art. 4
 Organisation
 
 1 Die KOVE wird durch das Leitungsorgan KOVE wahrgenommen.
-2 Für die Behandlung von spezifischen Problemstellungen stehen dem Leitungs-
-
-organ KOVE Fachleute mit spezifischem Wissen und mit Dienstleistungen zur
+2 Für die Behandlung von spezifischen Problemstellungen stehen dem Leitungsorgan KOVE Fachleute mit spezifischem Wissen und mit Dienstleistungen zur
 Verfügung. Die Fachleute sind nach dem Grundsatz der nationalen Sicherheitskooperation in Fachgruppen organisiert.
+
 AS 2004 4163
 1
 SR 510.10
@@ -65,9 +65,17 @@ SR 520.1
 1
 
 520.16
-Art. 5
 
 Bevölkerungs- und Zivilschutz
+
+3 Für
+
+die Koordination und Abstimmung der Massnahmen zur Prävention und
+Bewältigung von Ereignisfällen stehen dem Leitungsorgan KOVE Systemführerinnen mit spezifischem Wissen und mit Dienstleistungen zur Verfügung.3
+4 Die Systemführerinnen des öffentlichen Verkehrs koordinieren die Massnahmen
+
+zur Prävention und Bewältigung von Ereignisfällen auf operativer Ebene und stimmen sie aufeinander ab.4
+Art. 5
 
 Aufgaben
 
@@ -107,6 +115,11 @@ Zusammensetzung des Leitungsorgans KOVE
 
 a.
 
+3
+4
+
+2
+
 das Bundesamt für Verkehr (Präsidium);
 
 b.
@@ -138,34 +151,35 @@ h.
 das Staatssekretariat des eidgenössischen Departementes für auswärtige
 Angelegenheiten;
 
+Eingefügt durch Ziff. I der V vom 25. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3827).
+Eingefügt durch Ziff. I der V vom 25. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3827).
+
+Koordination des Verkehrswesens im Ereignisfall
+
+520.16
+
 i.
 
 die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD);
 
-j.
+j.5
 
-die Schweizerische Bau-, Planungs- und Umweltschutzdirektoren-Konferenz
+die Schweizerische Bau-, Planungs- und Umweltdirektoren-Konferenz
 (BPUK);
 
 k.
 
 die Konferenz der kantonalen Direktoren des öffentlichen Verkehrs (KöV);
 
-l.
+l.6
 
-die SBB AG;
+die SBB AG (Systemführerin öffentlicher Verkehr Schiene);
 
-m. die Schweizerische Post.
+m.7 die Postauto Schweiz AG (Systemführerin öffentlicher Verkehr Strasse).
 2 Die im Leitungsorgan KOVE vertretenen Stellen bestimmen ihre Mitglieder im
-
 Einvernehmen mit der Präsidentin oder dem Präsidenten des Leitungsorgans.
-
-2
-
-Koordination des Verkehrswesens im Ereignisfall
-
-520.16
-
 3
 
 Die Mitglieder nach Absatz 1 Buchstaben a–d und f müssen der Geschäftsleitung
@@ -177,6 +191,7 @@ Leitung KOVE
 1 Das Bundesamt für Verkehr stellt die Präsidentin oder den Präsidenten des Lei-
 
 tungsorgans KOVE.
+
 2 Die Präsidentin oder der Präsident des Leitungsorgans KOVE:
 
 a.
@@ -206,16 +221,27 @@ Geschäftsstelle KOVE
 2 Die Geschäftsstelle unterstützt das Leitungsorgan KOVE bei der Aufgabenerfül-
 
 lung.
+
+5
+6
+7
+
+Fassung gemäss Ziff. I der V vom 25. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3827).
+Fassung gemäss Ziff. I der V vom 25. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3827).
+Fassung gemäss Ziff. I der V vom 25. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3827).
+
+3
+
+520.16
 Art. 9
+
+Bevölkerungs- und Zivilschutz
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
-3
-
-520.16
-
 4
-
-Bevölkerungs- und Zivilschutz

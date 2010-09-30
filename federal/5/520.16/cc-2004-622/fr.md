@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/622"
 title: "Ordonnance du 1<sup>er</sup> septembre 2004 sur la coordination des transports en cas d'événement (OCTE)"
 short: "OCTE"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/622/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-622-20041001-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/622/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-622-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la coordination des transports en cas d’événement
 (OCTE)
-du 1er septembre 2004 (Etat le 21 septembre 2004)
+du 1er septembre 2004 (Etat le 1er octobre 2010)
 
 Le Conseil fédéral Suisse,
 vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -52,7 +52,6 @@ Organisation
 
 1 La CTE est assurée par l’Organe directeur de la CTE (ODCTE).
 2 Afin de traiter des problèmes spécifiques pour le cas d’événement, les spécialistes
-
 et experts (spécialistes) mettent à disposition de l’ODCTE leur savoir spécifique et
 leurs services selon le principe de coopération nationale en matière de sécurité.
 
@@ -65,9 +64,16 @@ RS 520.1
 1
 
 520.16
-Art. 5
 
 Protection de la population et protection civile
+
+3 Afin de coordonner et d’harmoniser les mesures pour la prévention et la gestion
+des cas d’événements, les gestionnaires du système mettent à disposition de
+l’ODCTE leur savoir spécifique et leurs services.3
+4 Les gestionnaires du système des transports publics coordonnent et harmonisent,
+
+sur le plan opérationnel, les mesures de prévention et de gestion des cas d’événements. 4
+Art. 5
 
 Tâches
 
@@ -105,6 +111,11 @@ Composition de l’ODCTE
 
 a.
 
+3
+4
+
+2
+
 Office fédéral des transports (présidence);
 
 b.
@@ -136,31 +147,33 @@ h.
 
 Secrétariat d’Etat du Département fédéral des affaires étrangères;
 
-i.
-
-Conférence des directrices et directeurs des départements cantonaux de justice et police (CCDJP);
-
-j.
-
-Conférence suisse des directeurs des travaux publics, de l’aménagement du
-territoire et de la protection de l’environnement (DTAP);
-
-k.
-
-Conférence des directeurs cantonaux des transports publics (CTP);
-
-l.
-
-La SA CFF;
-
-m. La Poste suisse.
-
-2
+Introduit par le ch. I de l'O du 25 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3827).
+Introduit par le ch. I de l'O du 25 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3827).
 
 Coordination des transports en cas d'événement
 
 520.16
 
+i.
+
+Conférence des directrices et directeurs des départements cantonaux de justice et police (CCDJP);
+
+j.5
+
+Conférence suisse des directeurs cantonaux des travaux publics, de l’aménagement du territoire et de l’environnement (DTAP);
+
+k.
+
+Conférence des directeurs cantonaux des transports publics (CTP);
+
+l.6
+
+CFF SA (gestionnaire du système des transports publics sur le rail);
+
+m.7 CarPostal Suisse SA (gestionnaire du système des transports publics sur la
+route).
 2 Les offices et organisations représentés dans l’ODCTE désignent leurs membres en
 accord avec le président de l’Organe directeur.
 3 Les membres visés à l’al. 1, let. a à d et f, doivent être membres de la direction de
@@ -204,16 +217,27 @@ Bureau de la CTE
 2 Le Bureau de la CTE assiste l’ODCTE dans l’accomplissement des tâches de la
 
 CTE.
+
+5
+6
+7
+
+Nouvelle teneur selon le ch. I de l'O du 25 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3827).
+Nouvelle teneur selon le ch. I de l'O du 25 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3827).
+Nouvelle teneur selon le ch. I de l'O du 25 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3827).
+
+3
+
+520.16
 Art. 9
+
+Protection de la population et protection civile
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2004.
 
-3
-
-520.16
-
 4
-
-Protection de la population et protection civile
