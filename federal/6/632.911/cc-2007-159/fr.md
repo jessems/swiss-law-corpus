@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20090401-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er avril 2009)
+du 16 mars 2007 (Etat le 1er octobre 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -42,6 +42,7 @@ Préférences tarifaires généralisées
 1 Les droits de douane préférentiels mentionnés à l’annexe 2 s’appliquent aux pro-
 
 duits originaires de pays en développement.
+
 2 Ils ne sont octroyés que sur présentation des preuves de l’origine conformément
 
 aux dispositions de l’ordonnance du 17 avril 1996 relative aux règles d’origine3.
@@ -52,6 +53,7 @@ Contingents tarifaires
 1 Les marchandises dont le volume d’importation annuel à des conditions préféren-
 
 tielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.5
+
 2 En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie
 
 (DFE) peut relever temporairement le contingent tarifaire pour les produits du numéro du tarif 1701.1100, après avoir consulté les milieux concernés.
@@ -79,18 +81,23 @@ Régime tarifaire en faveur des pays en voie de développement
 
 du tarif 1701.9999, après avoir consulté les milieux concernés, si les prix intérieurs
 du sucre ne correspondent pas aux prix de marché pratiqués dans l’Union européenne.
+
 4 La déclaration en douane des marchandises importées dans les limites des contin-
 
 gents tarifaires doit se faire de manière électronique.
+
 5 Les parts des contingents tarifaires visés à l’al. 1 sont attribuées selon l’ordre de
 
 réception des déclarations en douane.
+
 6 Le jour où le contingent tarifaire respectif arrive à épuisement, le solde est réparti
 
 proportionnellement entre les requérants dont les demandes sont arrivées le jour en
 question.
-7 L’Administration fédérale des douanes publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
 
+7 L’Administration fédérale des douanes publie périodiquement, par voie électroni-
+
+que, l’état d’épuisement des contingents tarifaires.
 Art. 5
 
 Exception des produits compétitifs à l’échelle internationale
@@ -99,7 +106,9 @@ Exception des produits compétitifs à l’échelle internationale
 
 en développement plus avancés si leur octroi conduit ou risque de conduire à la mise
 à l’écart de marchandises provenant d’autres pays en développement.
+
 2 La suspension des préférences tarifaires suppose que le pays visé soit compétitif
+
 dans le commerce international dans une section de la nomenclature figurant en
 annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de
 désignation et de codification des marchandises (SH)6 (nomenclature). Un pays est
@@ -109,6 +118,7 @@ exportations pendant les trois dernières années est déterminante.
 3 Pour un même pays, les préférences tarifaires peuvent être suspendues pour les
 
 marchandises de plusieurs sections du SH.
+
 4 Les
 
 préférences tarifaires suspendues en vertu de l’al. 1 sont mentionnées à
@@ -121,7 +131,6 @@ Régime spécial en faveur des pays les moins avancés
 
 de produits originaires des pays les moins avancés (PMA)
 (annexe 1, colonne C) est exempte de droits de douane.
-
 2 Sont assimilés aux PMA des pays qui ont adhéré à une initiative internationale de
 
 désendettement à laquelle la Suisse participe et qui ne sont pas encore désendettés
@@ -144,6 +153,7 @@ Coopération administrative
 1 L’entraide administrative et la coopération administrative sont régies par les art. 38
 
 à 45 de l’ordonnance du 17 avril 1996 relative aux règles d’origine7.
+
 2 Le DFE peut suspendre toutes les préférences tarifaires octroyées à un pays bénéfi-
 
 ciaire si celui-ci n’accorde pas sa coopération administrative en matière de contrôle
@@ -166,9 +176,7 @@ Figurent au nombre de ces critères une hausse inhabituelle des quantités impor
 une augmentation de l’offre domestique et une stagnation de la demande indigène
 qui conduisent ou risquent de conduire à un effondrement des prix des producteurs
 indigènes.
-
 3 Si les préférences tarifaires sont suspendues en vertu de l’al. 1, les taux mentionnés
-
 à l’annexe 2 sont applicables, pendant la durée de la suspension, dans les lignes
 tarifaires concernées, à tous les pays auxquels des préférences particulières sont
 octroyées aux termes de l’art. 6.
@@ -310,8 +318,8 @@ applicables aux marchandises originaires de ce pays. Les droits de douane
 préférentiels de la position 1701 du
 tarif des douanes suisses (sucres de
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 25 mars 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 1149).
+Nouvelle teneur selon le ch. II al. 1 de l'O du 25 mars 2009 (RO 2009 1149). Mise à jour
+selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4097).
 
 5
 
@@ -545,16 +553,6 @@ Régime tarifaire en faveur des pays en voie de développement
 
 B
 
-C
-
-D E
-
-d’autres textiles), 5101.1100/1900,
-5307.2000, 5310.1000/9000,
-5607.9020, ex 5608.9000 (produits en
-jute et en coco), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000,
-ex 6305.9000 (produits en coco).
 KZ
 LA
 LC
@@ -603,6 +601,16 @@ Malaisie
 
 8
 
+C
+
+D E
+
+d’autres textiles), 5101.1100/1900,
+5307.2000, 5310.1000/9000,
+5607.9020, ex 5608.9000 (produits en
+jute et en coco), 5701.1000/5703.9000,
+5705.0000, 5805.0000, 6305.1000,
+ex 6305.9000 (produits en coco).
 X
 X
 
@@ -663,7 +671,6 @@ PK
 PM
 PN
 PY
-RS
 RW
 SA
 SB
@@ -691,6 +698,7 @@ TT
 TV
 TZ
 UA
+UG
 
 Mozambique
 X
@@ -713,7 +721,6 @@ Pakistan
 Saint-Pierre-et-Miquelon
 Iles Pitcairn
 Paraguay
-Serbie
 Rwanda
 X
 Arabie saoudite
@@ -753,6 +760,8 @@ X
 Tanzanie
 X
 Ukraine
+Ouganda
+X
 
 D E
 
@@ -776,15 +785,11 @@ A
 
 B
 
-C
-
-UG
 UM
 UY
 UZ
 VC
 
-Ouganda
 Océanie américaine
 Uruguay
 Ouzbékistan
@@ -801,8 +806,6 @@ Yémen
 Zambie
 Zimbabwe
 
-X
-
 VE
 VG
 VI
@@ -816,6 +819,8 @@ ZM
 ZW
 
 10
+
+C
 
 X
 X
@@ -1910,9 +1915,6 @@ exempt
 99 98
 
 exempt
-exempt
-
-exempt
 
 Contingents tarifaires; dispositions particulières
 
@@ -1932,6 +1934,8 @@ champignons, olives et câpres
 exempt
 exempt
 
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -2136,11 +2140,10 @@ moins
 exempt
 6.40
 5.50
-exempt
-exempt
-
 Beedies
 
+exempt
+exempt
 exempt
 exempt
 exempt
