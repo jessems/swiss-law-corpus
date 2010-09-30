@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/612"
 title: "Ordinanza del DATEC del 15 settembre 2008 sulle licenze del personale dei servizi di navigazione aerea (OLPS)"
 short: "OLPS"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/612/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-612-20081001-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/612/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-612-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulle licenze del personale dei servizi di navigazione aerea
 (OLPS)
-del 15 settembre 2008 (Stato 1° ottobre 2008)
+del 15 settembre 2008 (Stato 1° ottobre 2010)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 visti gli articoli 24 capoverso 1, 25 capoversi 1 e 2, 26 e 138a capoversi 1 e 2
@@ -95,10 +95,11 @@ b.
 
 le deroghe conformemente all’articolo 7 numero 1 della Convenzione Eurocontrol.
 
-4 Le norme, le raccomandazioni e le prescrizioni tecniche dell’OACI e di Eurocontrol non sono pubblicate nella Raccolta ufficiale e non sono tradotte. Possono essere
+4 Le norme, le raccomandazioni e le prescrizioni tecniche dell’OACI e di Eurocon-
+
+trol non sono pubblicate nella Raccolta ufficiale e non sono tradotte. Possono essere
 consultate presso l’Ufficio federale dell’aviazione civile (UFAC) in lingua francese
 e inglese5.
-
 Art. 3
 
 Direttive
@@ -244,6 +245,7 @@ Formazione iniziale
 1 La formazione iniziale si compone della formazione di base e della formazione per
 
 l’abilitazione.
+
 2 Si conclude con il rilascio della licenza di allievo controllore.
 
 Art. 8
@@ -265,10 +267,12 @@ la formazione operativa vera e propria.
 2 Si conclude con il rilascio della licenza di controllore del traffico aereo o di una
 
 licenza di impiegato dei servizi di navigazione aerea.
+
 3 L’organizzazione di formazione elabora un programma di formazione all’interno
 
 dell’unità. Questo programma descrive il contenuto, lo svolgimento e la valutazione
 della formazione propedeutica e della formazione operativa.
+
 4 Per la formazione operativa è necessario che la licenza o la licenza di allievo
 
 controllore del candidato rechi almeno l’iscrizione della corrispondente abilitazione.
@@ -452,6 +456,7 @@ Requisiti linguistici
 devono soddisfare, per le lingue da essi utilizzate nella radiotelefonia, almeno i
 requisiti corrispondenti al livello 4 conformemente all’allegato III della Direttiva
 2006/23/CE.
+
 2 Gli altri impiegati dei servizi di navigazione aerea devono possedere le conoscenze
 
 linguistiche necessarie all’esercizio della rispettiva attività.
@@ -483,12 +488,10 @@ nella licenza
 1 Per mantenere le proprie competenze, il titolare della licenza deve portare a termi-
 
 ne un programma di competenza.
-2 Per
 
-il rinnovo delle iscrizioni nella licenza deve essere fornita la prova che,
+2 Per il rinnovo delle iscrizioni nella licenza deve essere fornita la prova che,
 dall’ultima domanda di rilascio o di rinnovo, il programma di competenza è stato
 portato a termine.
-
 3 Se l’intervallo fra la domanda di rinnovo e la scadenza delle iscrizioni da rinnovare
 
 nella licenza non supera i 45 giorni, la nuova durata di validità è calcolata a partire
@@ -514,12 +517,12 @@ all’interno dell’unità approvato dall’UFAC.
 Navigazione aerea
 
 2 Se un’attività per la quale è richiesta un’abilitazione o una specializzazione di
+
 abilitazione non è stata esercitata per un periodo di quattro anni consecutivi, prima
 dell’inizio del programma di formazione all’interno dell’unità il fornitore di servizi
 di navigazione aerea deve accertare, e fornirne la prova all’UFAC, che il titolare
 della licenza soddisfa le condizioni poste all’esercizio dell’attività e dispone di
 capacità sufficienti.
-
 Art. 24
 
 Obbligo di portare con sé i documenti
@@ -546,9 +549,11 @@ Obbligo di licenza
 
 aereo o impiegati dei servizi di navigazione aerea necessitano di una licenza di
 allievo controllore dell’UFAC.
+
 2 Una licenza di allievo controllore autorizza il titolare a prestare servizio sotto la
 
 sorveglianza di un istruttore.
+
 3 Chi è già in possesso di una licenza valida non necessita, per la formazione opera-
 
 tiva, di una nuova licenza di allievo controllore purché per la nuova attività soddisfi
@@ -566,6 +571,7 @@ Validità e durata di validità della licenza di allievo controllore
 1 Una licenza di allievo controllore è valida se reca almeno l’iscrizione della corri-
 
 spondente abilitazione.
+
 2 La durata di validità di una licenza di allievo controllore è di due anni. Può essere
 
 rinnovata. Per il rinnovo, l’UFAC può verificare nuovamente le capacità di cui
@@ -630,11 +636,12 @@ Obbligo dell’iscrizione nella licenza
 
 zione operativa necessita, nella licenza, di una menzione in corso di validità della
 specializzazione di istruttore.
-2 Chi, nell’ambito di un programma di competenza e di una formazione all’interno
 
+2 Chi, nell’ambito di un programma di competenza e di una formazione all’interno
 dell’unità, valuta i titolari di licenze per mezzo di esami o valutazioni condotti a
 intervalli regolari necessita, nella licenza, di una menzione in corso di validità della
 specializzazione di esaminatore delle competenze.
+
 Art. 31
 
 Specializzazione di istruttore
@@ -675,9 +682,11 @@ Specializzazione di esaminatore delle competenze
 1 L’UFAC nomina gli esaminatori delle competenze per la formazione all’interno
 
 dell’unità e per il programma di competenza.
+
 2 Gli esaminatori delle competenze valutano in modo imparziale e oggettivo altri
 
 titolari di licenze nell’ambito di esami o valutazioni condotti a intervalli regolari.
+
 3 L’UFAC nomina un esaminatore delle competenze su richiesta e su raccomanda-
 
 zione dell’organizzazione di formazione, se la persona:
@@ -695,11 +704,10 @@ c.
 è stata titolare di una specializzazione di istruttore per un periodo immediatamente precedente di almeno un anno, e almeno per le abilitazioni, le specializzazioni di abilitazione e le menzioni per le quali effettua gli esami o le
 valutazioni, senza avere violato le prescrizioni per negligenza grave o intenzionalmente.
 
-4 Per garantire lo svolgimento degli esami e delle valutazioni, l’UFAC può concede-
-
-re deroghe temporanee alle condizioni di cui al capoverso 3. Autorizza una deroga
+4 Per garantire lo svolgimento degli esami e delle valutazioni, l’UFAC può concedere deroghe temporanee alle condizioni di cui al capoverso 3. Autorizza una deroga
 su richiesta dell’organizzazione di formazione e su raccomandazione del fornitore di
 servizi di navigazione aerea.
+
 Art. 33
 
 Durata di validità
@@ -730,11 +738,12 @@ siano mantenute valide.
 3 Le ore impiegate per la formazione operativa e la sorveglianza in posizione opera-
 
 tiva oppure per la valutazione o l’esame possono essere computate per la corrispondente specializzazione di unità.
-4 La validità della menzione della specializzazione di istruttore e della specializzazione di esaminatore delle competenze scade se l’attività non è esercitata per almeno
-oltre 12 mesi consecutivi.
-5 Per il rinnovo della menzione della specializzazione di istruttore e della specializ-
 
-zazione di esaminatore delle competenze è necessario fare domanda all’UFAC.
+4 La validità della menzione della specializzazione di istruttore e della specializza-
+
+zione di esaminatore delle competenze scade se l’attività non è esercitata per almeno
+oltre 12 mesi consecutivi.
+5 Per il rinnovo della menzione della specializzazione di istruttore e della specializzazione di esaminatore delle competenze è necessario fare domanda all’UFAC.
 6 Se la validità della menzione della specializzazione di istruttore è scaduta, è neces-
 
 sario portare a termine un corrispondente programma di formazione all’interno
@@ -748,6 +757,7 @@ della licenza soddisfa le condizioni poste all’esercizio di tale attività.
 Sezione 6: Riconoscimento di licenze straniere
 Art. 35
 1 Il riconoscimento delle licenze, delle relative iscrizioni e dei certificati medici
+
 stranieri per i controllori del traffico aereo è retto dall’articolo 15 della Direttiva
 2006/23/CE. Sono fatti salvi i requisiti linguistici giusta l’articolo 19.
 2 Tutte le licenze e le relative iscrizioni non rilasciate in conformità alla Direttiva
@@ -764,6 +774,7 @@ Restrizioni poste ai diritti e obbligo di informazione
 1 I titolari di licenze non sono autorizzati a esercitare l’attività indicata nella licenza
 
 se:
+
 a.
 
 le loro capacità sono ridotte a causa di motivi medici o per altri motivi;
@@ -802,6 +813,7 @@ motivi.
 2 In uno dei casi di cui al capoverso 1, il titolare della licenza informa senza indugio
 
 il fornitore di servizi di navigazione aerea.
+
 3 Il fornitore di servizi di navigazione aerea sospende immediatamente dalla sua
 
 attività il titolare della licenza se questi, per i motivi di cui al capoverso 1, mette in
@@ -961,8 +973,8 @@ organizzazioni di formazione devono essere sufficientemente separate, sul
 piano organizzativo, dai fornitori di servizi di navigazione aerea.
 
 2 Devono essere indipendenti in particolare per quanto riguarda la definizione dei
-requisiti per la formazione e dei programmi di competenza.
 
+requisiti per la formazione e dei programmi di competenza.
 Art. 43
 
 Durata di validità e oneri
@@ -970,6 +982,7 @@ Durata di validità e oneri
 1 La durata di validità della certificazione o del riconoscimento di un’organizzazione
 
 di formazione è di tre anni al massimo.
+
 2 La certificazione o il riconoscimento possono essere rinnovati su richiesta.
 3 L’UFAC può vincolare a oneri il rilascio della certificazione o il riconoscimento.
 
@@ -988,6 +1001,7 @@ Disposizioni generali
 1 L’organizzazione di formazione elabora programmi di mantenimento delle compe-
 
 tenze destinati ai titolari di licenze.
+
 2 I programmi devono essere approvati dall’UFAC almeno ogni tre anni.
 3 Il fornitore di servizi di navigazione aerea deve provare che le persone alle sue
 
@@ -1094,8 +1108,8 @@ valutazione tengono conto delle osservazioni dell’istruttore presente
 all’esame.
 
 6 Comunicano e motivano per scritto i risultati dell’esame o della valutazione alla
-persona esaminata.
 
+persona esaminata.
 Art. 51
 
 Rimedi giuridici
@@ -1172,16 +1186,15 @@ Controllori del traffico aereo secondo il diritto previgente
 scadono al più tardi il 30 novembre 2008. All’entrata in vigore della presente ordinanza, l’UFAC rilascia su richiesta ai titolari delle licenze una nuova licenza corrispondente all’attività esercitata sino a quel momento in conformità al diritto. Può
 vincolare il rilascio della licenza a oneri.
 2 Le licenze di controllore del traffico aereo con una qualifica di caposala emesse
-
 secondo il diritto previgente scadono al più tardi il 30 novembre 2008. All’entrata in
 vigore della presente ordinanza, l’UFAC rilascia su richiesta ai titolari delle licenze
 una nuova licenza di supervisore ai sensi della presente ordinanza.
+
 Art. 58
 
 Assistenti dei controllori del traffico aereo secondo il diritto previgente
 
 1 Le licenze di assistente del controllore del traffico aereo emesse secondo il diritto
-
 previgente scadono al più tardi il 30 novembre 2008. All’entrata in vigore della
 presente ordinanza, l’UFAC rilascia su richiesta ai titolari delle licenze una nuova
 licenza corrispondente all’attività esercitata sino a quel momento.
@@ -1223,29 +1236,32 @@ licenza di controllore di movimento al suolo con menzione OJTI13 per il rispetti
 servizio.
 4 I dettagli della regolamentazione transitoria sono disciplinati nell’allegato 3.
 5 Le licenze e le relative iscrizioni rilasciate all’entrata in vigore della presente
+
 ordinanza conformemente ai capoversi 1–4 sono valide soltanto in Svizzera. La
 validità di queste licenze e delle relative iscrizioni può essere prorogata al massimo
-fino al 30 settembre 2010 (periodo di transizione).
+fino al 31 dicembre 2015 (periodo di transizione).14
 6 Per le scuole, i cicli di formazione, le procedure d’esame e di valutazione, così
 
 come i programmi di formazione riguardanti la formazione (e il mantenimento delle
 competenze) dei controllori di movimento al suolo conformemente al periodo di
 transizione, è necessaria una nuova approvazione dell’UFAC al più tardi tre mesi
 dopo l’entrata in vigore della presente ordinanza.
-7 Al più tardi dal 1° ottobre 2010, per fornire servizi di controllo del traffico aereo
+7 Al più tardi dal 1° gennaio 2016, per fornire servizi di controllo del traffico aereo
 
 nell’area di traffico di Zurigo e Ginevra sono necessarie in ogni caso una licenza di
 controllore del traffico aereo secondo l’articolo 13 lettera a e la prova che è stata
 portata a termine la corrispondente formazione richiesta. Le licenze di controllore di
-movimento al suolo emesse conformemente alla regolamentazione transitoria scadono a quel momento.
+movimento al suolo emesse conformemente alla regolamentazione transitoria scadono a quel momento.15
+
 8 Per il rilascio di una licenza ai sensi dell’articolo 13 possono essere computati i
 
 moduli di formazione già portati a termine.
-
 10
 11
 12
 13
+14
+15
 
 18
 
@@ -1253,6 +1269,10 @@ GMMA = Ground Movement Manager
 GMMA = Ground Movement Management
 SPVR = Supervisor
 OJTI = On the Job Training Instructor
+Nuovo testo giusta il n. I dell’O del DATEC del 14 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4025).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4025).
 
 Licenze del personale dei servizi di navigazione aerea
 
@@ -1570,14 +1590,14 @@ Requisiti
 Diritto applicabile
 
 Sempre che la presente ordinanza non contenga disposizioni derogatorie, si applica
-l’ordinanza del 18 dicembre 197514 sul servizio medico aeronautico dell’aviazione
+l’ordinanza del 18 dicembre 197516 sul servizio medico aeronautico dell’aviazione
 civile (OMA).
 
 12
 
 Controllori del traffico aereo
 
-I titolari di una licenza di controllore del traffico aereo o di allievo controllore devono soddisfare i requisiti delle norme e delle raccomandazioni stabilite conformemente al documento di Eurocontrol «Requirements for European Class 3 Medical Certification of Air Traffic Controllers»15.
+I titolari di una licenza di controllore del traffico aereo o di allievo controllore devono soddisfare i requisiti delle norme e delle raccomandazioni stabilite conformemente al documento di Eurocontrol «Requirements for European Class 3 Medical Certification of Air Traffic Controllers»17.
 
 13
 
@@ -1589,11 +1609,8 @@ servizi di navigazione aerea e i dipendenti di tali servizi in formazione. Si ap
 le norme e le raccomandazioni stabilite conformemente al documento di Eurocontrol
 «Requirements for European Class 3 Medical Certification of Air Traffic Controllers», a condizione che l’UFAC non precisi delle deroghe. In quest’ambito tiene
 conto in particolare della necessaria idoneità medica per l’esercizio della corrispondente attività e del grado di rilevanza, per la sicurezza, di tale attività.
-2 L’emissione
-
-del certificato medico conformemente al capoverso 1 può essere
+2 L’emissione del certificato medico conformemente al capoverso 1 può essere
 vincolata a oneri.
-
 3 Il certificato medico è un attestato di validità puramente nazionale.
 
 14
@@ -1604,8 +1621,8 @@ Obbligo d’informazione
 
 sua attività, in merito a:
 
-14
-15
+16
+17
 
 RS 748.222.5
 Il doc. può essere consultato presso l’UFAC in lingua inglese, oppure ordinato o
@@ -1657,7 +1674,7 @@ Competenze
 
 La competenza dell’emissione e del rinnovo di un certificato medico è retta dalle
 disposizioni del documento di Eurocontrol «Requirements for European Class 3
-Medical Certification of Air Traffic Controllers» e dall’OMA16.
+Medical Certification of Air Traffic Controllers» e dall’OMA18.
 
 22
 
@@ -1693,7 +1710,7 @@ più di 45 giorni prima.
 45 giorni, la nuova durata di validità è calcolata a partire dal giorno della scadenza
 vero e proprio.
 
-16
+18
 
 26
 
@@ -1712,13 +1729,9 @@ Limitazione e verifica dell’idoneità medica
 peggiorare, il medico di fiducia può emettere il certificato medico con una durata di
 validità inferiore a quella ordinaria.
 2 Nei casi di cui al numero 14, l’AMS può revocare la validità del certificato medico
-
 oppure ordinare una visita medica complementare.
-3 In
-
-caso di dubbi fondati, l’AMS può ordinare in ogni momento una verifica
+3 In caso di dubbi fondati, l’AMS può ordinare in ogni momento una verifica
 dell’idoneità medica.
-
 4 Può sospendere o revocare il certificato medico se lo stato di salute del titolare
 
 della licenza lo richiede.
@@ -1749,7 +1762,6 @@ Obbligo di licenza
 
 trollore di movimento al suolo (GMMA) necessita di una licenza dell’UFAC.
 2 Chi, conformemente al capoverso 1, intende impartire al personale la formazione
-
 operativa o esercitare la sorveglianza in posizione operativa necessita di un permesso speciale dell’UFAC.
 
 2
@@ -1821,19 +1833,13 @@ avere superato i relativi esami.
 Formazione ed esami di capacità
 
 1 I controllori di movimento al suolo possono essere istruiti soltanto in una scuola
-
 riconosciuta dall’UFAC, conformemente ai cicli di formazione, alle procedure
 d’esame e di valutazione e ai programmi di formazione riguardanti la formazione
 (compreso il mantenimento delle competenze).
-2 Il
-
-programma di formazione deve soddisfare almeno i requisiti dell’OACI ed
+2 Il programma di formazione deve soddisfare almeno i requisiti dell’OACI ed
 essere stato approvato dall’UFAC.
-
 3 L’UFAC delega lo svolgimento degli esami ad appositi enti.
-4 I corrispondenti esaminatori devono essere nominati dall’UFAC. Per essere nomi-
-
-nati, i candidati devono essere in possesso delle capacità richieste per poter esercitare la loro attività.
+4 I corrispondenti esaminatori devono essere nominati dall’UFAC. Per essere nominati, i candidati devono essere in possesso delle capacità richieste per poter esercitare la loro attività.
 5 La nomina ha una durata limitata.
 6 Relativamente alla decisione d’esame, entro 30 giorni dalla notifica scritta può
 
@@ -1870,14 +1876,14 @@ Certificato medico
 
 previgente conservano la loro validità fino alla scadenza ordinaria, ma non oltre il
 1° ottobre 2009.
-2 Sempre che il presente allegato non disponga altrimenti, i titolari della licenza
 
+2 Sempre che il presente allegato non disponga altrimenti, i titolari della licenza
 sottostanno alle norme stabilite negli articoli 36–38 e nell’allegato 2.
 3 Per il primo rilascio o il rinnovo di un certificato medico, i titolari di una licenza
-
 con l’iscrizione dell’abilitazione di supervisore (SPVR) o di una licenza con
 l’iscrizione dell’abilitazione Ground Movement Management (GMMA) sottostanno
 ai requisiti applicabili ai controllori del traffico aereo conformemente all’allegato 2.
+
 29
 
 748.222.3
@@ -1898,7 +1904,9 @@ Durata di validità
 operativa perdono la loro validità alla scadere delle corrispondenti abilitazioni e
 specializzazioni di abilitazione.
 3 La durata di validità di una specializzazione di unità è calcolata a partire dal giorno
+
 della visita medica.
+
 4 Se ha ragione di credere che lo stato di salute della persona visitata sia destinato a
 
 peggiorare, il medico di fiducia può chiedere all’UFAC di limitare l’attività soggetta
@@ -1925,9 +1933,7 @@ c.
 
 prova, nell’ambito del corso di ripetizione periodico, che è ancora in possesso delle capacità pratiche e delle conoscenze teoriche necessarie.
 
-2 Il numero minimo di giorni durante i quali il titolare della licenza ha esercitato l’at-
-
-tività alla quale è abilitato ammonta almeno a 90 giorni, a contare dalla data di rilascio o di rinnovo della licenza.
+2 Il numero minimo di giorni durante i quali il titolare della licenza ha esercitato l’attività alla quale è abilitato ammonta almeno a 90 giorni, a contare dalla data di rilascio o di rinnovo della licenza.
 3 La specializzazione di unità perde la sua validità se l’attività alla quale il titolare
 
 della licenza è abilitato non è stata esercitata per oltre 60 giorni consecutivi.
@@ -1953,7 +1959,7 @@ Revoca e limitazione delle licenze e delle relative iscrizioni
 
 L’UFAC può disporre, a tempo determinato o indeterminato, la revoca di una licenza o la limitazione delle relative iscrizioni se:
 
-17
+19
 
 a.
 
@@ -1972,7 +1978,7 @@ si è appreso che il titolare della licenza ha fornito indicazioni false o ha di
 d.
 
 il titolare della licenza ha violato le prescrizioni del diritto aeronautico
-(art. 92 della LF del 21 dic. 194817 sulla navigazione aerea).
+(art. 92 della LF del 21 dic. 194819 sulla navigazione aerea).
 
 RS 748.0
 
