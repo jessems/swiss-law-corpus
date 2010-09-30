@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accord international de 2001 sur le café du 28 septembre 2000 (avec annexe)"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20091001-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,27 +19,27 @@ Approuvé par l’Assemblée fédérale le 14 mars 20021
 Instrument de ratification déposé par la Suisse le 30 avril 2002
 Entré en vigueur pour la Suisse le 17 mai 20052
 
-(Etat le 1er octobre 2009)
+(Etat le 1er octobre 2010)
 
 Les Gouvernements Parties au présent Accord,
 reconnaissant que le café revêt une importance exceptionnelle pour l’économie de
-nombreux pays qui dépendent dans une large mesure de ce produit pour leurs recettes d’exportation et, par conséquent, pour continuer leurs programmes de développement social et économique;
+nombreux pays qui dépendent dans une large mesure de ce produit pour leurs recettes d’exportation et, par conséquent, pour continuer leurs programmes de développement social et économique,
 reconnaissant l’importance du secteur du café qui est la seule source de revenus pour
-des millions de personnes, surtout dans les pays en voie de développement, et compte tenu du fait que, dans nombre de ces pays, la production relève de petites exploitations familiales;
+des millions de personnes, surtout dans les pays en voie de développement, et compte tenu du fait que, dans nombre de ces pays, la production relève de petites exploitations familiales,
 reconnaissant qu’il est nécessaire d’encourager la mise en valeur des ressources
 productives, d’élever et de maintenir l’emploi et le revenu dans l’industrie caféière
 des pays Membres et d’y obtenir ainsi des salaires équitables, un plus haut niveau de
-vie et de meilleures conditions de travail;
+vie et de meilleures conditions de travail,
 considérant qu’une étroite coopération internationale dans le domaine des échanges
 de café permettra d’encourager la diversification et l’expansion de l’économie des
 pays producteurs de café et contribuera à l’amélioration des relations politiques et
 économiques entre pays exportateurs et pays importateurs de café ainsi qu’à
-l’accroissement de la consommation de café;
+l’accroissement de la consommation de café,
 reconnaissant qu’il est souhaitable d’éviter un déséquilibre entre la production et la
 consommation qui peut donner lieu à de fortes fluctuations de prix, préjudiciables
-aux producteurs comme aux consommateurs;
+aux producteurs comme aux consommateurs,
 considérant les liens qui existent entre la stabilité des échanges de café et la stabilité
-des marchés de produits manufacturés;
+des marchés de produits manufacturés,
 
 RO 2005 2647; FF 2002 1492
 1
@@ -71,49 +71,48 @@ Objectifs
 Les objectifs du présent Accord sont:
 1.
 
-De promouvoir la coopération internationale sur les questions ayant trait au
+de promouvoir la coopération internationale sur les questions ayant trait au
 café;
 
 2.
 
-De fournir un cadre pour les consultations intergouvernementales et les
-négociations, le cas échéant, sur les questions ayant trait au café et sur les
-moyens de réaliser un équilibre judicieux entre l’offre et la demande mondiales dans des conditions qui assureront aux consommateurs un approvisionnement suffisant de café à des prix équitables et aux producteurs des
-débouchés à des prix rémunérateurs qui permettront d’équilibrer de façon
+de fournir un cadre pour les consultations intergouvernementales et les négociations, le cas échéant, sur les questions ayant trait au café et sur les
+moyens de réaliser un équilibre judicieux entre l’offre et la demande mondiales dans des conditions qui assureront aux consommateurs un approvisionnement suffisant de café à des prix équitables et aux producteurs des débouchés à des prix rémunérateurs qui permettront d’équilibrer de façon
 durable la production et la consommation;
 
 3.
 
-De constituer, pour les questions ayant trait au café, une instance de consultations avec le secteur privé;
+de constituer, pour les questions ayant trait au café, une instance de consultations avec le secteur privé;
 
 4.
 
-De faciliter l’expansion et la transparence du commerce international du
-café;
+de faciliter l’expansion et la transparence du commerce international du café;
 
 5.
 
-De servir de centre pour le recueil, la diffusion et la publication de renseignements économiques et techniques, de statistiques et d’études, ainsi que
+de servir de centre pour le recueil, la diffusion et la publication de renseignements économiques et techniques, de statistiques et d’études, ainsi que
 d’éléments de recherche et de développement sur des questions caféières, et
 de promouvoir ces activités;
 
 6.
 
-D’encourager les Membres à développer une économie caféière durable;
+d’encourager les Membres à développer une économie caféière durable;
 
 7.
 
-De promouvoir, d’encourager et d’augmenter la consommation du café;
+de promouvoir, d’encourager et d’augmenter la consommation du café;
 
 8.
 
-D’analyser et de guider la préparation de projets, dans l’intérêt de l’économie caféière mondiale, pour soumission consécutive aux organismes donateurs ou de financement, selon les cas;
+d’analyser et de guider la préparation de projets, dans l’intérêt de l’économie
+caféière mondiale, pour soumission consécutive aux organismes donateurs
+ou de financement, selon les cas;
 
 9.
 
-De promouvoir la qualité; et
+de promouvoir la qualité; et
 
-10. De promouvoir des programmes de formation et d’information afin de
+10. de promouvoir des programmes de formation et d’information afin de
 contribuer au transfert, vers les Membres, de technologies appropriées pour
 le café.
 3
@@ -153,21 +152,19 @@ passage en revue, et si le Conseil n’est pas en mesure de statuer, les facteur
 de conversion sont ceux qui ont été utilisés dans l’Accord international de
 1994 sur le Café, lesquels sont énumérés dans l’Annexe I du présent Accord.
 Sous réserve de ces dispositions, les termes figurant ci-dessous ont la signification suivante:
-a) Café vert désigne tout café en grain, déparché, avant torréfaction;
-b) Cerise de café séchée désigne le fruit séché du caféier; l’équivalent en
+a) café vert désigne tout café en grain, déparché, avant torréfaction;
+b) cerise de café séchée désigne le fruit séché du caféier; l’équivalent en
 café vert des cerises de café séchées s’obtient en multipliant par 0,50 le
 poids net des cerises séchées;
-c) Café en parche désigne le grain de café vert dans sa parche;
-l’équivalent en café vert du café en parche s’obtient en multipliant par
-0,80 le poids net du café en parche;
-d) Café torréfié désigne le café vert torréfié à un degré quelconque et
-comprend le café moulu;
-e) Café décaféiné désigne le café vert, torréfié ou soluble, après extraction
+c) café en parche désigne le grain de café vert dans sa parche; l’équivalent
+en café vert du café en parche s’obtient en multipliant par 0,80 le poids
+net du café en parche;
+d) café torréfié désigne le café vert torréfié à un degré quelconque et comprend le café moulu;
+e) café décaféiné désigne le café vert, torréfié ou soluble, après extraction
 de caféine;
-f) Café liquide désigne les solides solubles dans l’eau obtenus à partir du
+f) café liquide désigne les solides solubles dans l’eau obtenus à partir du
 café torréfié et présentés sous forme liquide; et
-g) Café soluble désigne les solides, déshydratés et solubles dans l’eau,
-obtenus à partir du café torréfié.
+g) café soluble désigne les solides, déshydratés et solubles dans l’eau, obtenus à partir du café torréfié.
 
 2.
 
@@ -249,15 +246,12 @@ manière qui sont déterminées par le Conseil.
 
 Accord international de 2001 sur le café
 
-Chapitre IV
+0.916.117.1
 
-Membres
-
+Chapitre IV Membres
 Art. 4
 
 Membres de l’Organisation
-
-0.916.117.1
 
 (1) Chaque Partie Contractante constitue, avec ceux des territoires auxquels
 l’Accord s’applique en vertu du par. 1) de l’art. 48, un seul et même Membre de
@@ -309,18 +303,17 @@ adressé la notification prévue au par. 2) de l’art. 48. Ces Parties Contract
 territoires désignés doivent remplir les conditions suivantes:
 a)
 
-Se déclarer disposés à accepter la responsabilité, aussi bien individuelle que
+se déclarer disposés à accepter la responsabilité, aussi bien individuelle que
 collective, du respect des obligations du groupe; et
 
 b)
 
-Prouver par la suite à la satisfaction du Conseil:
-i) Que le groupe a l’organisation nécessaire à l’application d’une politique
+prouver par la suite à la satisfaction du Conseil:
+i) que le groupe a l’organisation nécessaire à l’application d’une politique
 commune en matière de café, et qu’ils ont les moyens de s’acquitter,
 conjointement avec les autres membres du groupe, des obligations que
-leur impose le présent Accord; et
-ii) Qu’ils ont une politique commerciale et économique commune ou
-coordonnée en matière de café et une politique monétaire et financière
+leur impose le présent Accord, et
+ii) qu’ils ont une politique commerciale et économique commune ou coordonnée en matière de café et une politique monétaire et financière
 coordonnée ainsi que les organes nécessaires à l’application de ces politiques, de façon que le Conseil soit assuré que le groupe est en mesure
 de se conformer à toutes les obligations collectives qui en découlent.
 
@@ -332,24 +325,24 @@ toutefois entendu que chaque membre du groupe sera traité en Membre distinct po
 les questions qui relèvent des dispositions suivantes:
 a)
 
-Art. 11 et 12; et
+art. 11 et 12; et
 
 b)
 
-Art. 51.
+art. 51.
 
 (4) Les Parties Contractantes et les territoires désignés qui entrent en tant que groupe indiquent le gouvernement ou l’organisation qui les représentera au Conseil pour
 les questions dont traite le présent Accord, à l’exception de celles qui sont énumérées au par. 3) du présent article.
 (5) Le droit de vote du groupe s’exerce de la façon suivante:
 a)
 
-Le groupe Membre a, pour chiffre de base, le même nombre de voix qu’un
+le groupe Membre a, pour chiffre de base, le même nombre de voix qu’un
 seul pays Membre entré à titre individuel dans l’Organisation. Le gouvernement ou l’organisation qui représente le groupe reçoit ces voix et en dispose;
 et
 
 b)
 
-Au cas où la question mise aux voix rentre dans le cadre des dispositions
+au cas où la question mise aux voix rentre dans le cadre des dispositions
 énoncées au par. 3) du présent article, les divers membres du groupe peuvent
 disposer séparément des voix que leur attribue le par. 3) de l’art. 13, comme
 si chacun d’eux était un Membre individuel de l’Organisation, sauf que les
@@ -376,16 +369,15 @@ l’entrée en vigueur du présent Accord peut le faire par notification au Cons
 condition que:
 a)
 
-Les autres membres du groupe déclarent qu’ils sont disposés à accepter le
+les autres membres du groupe déclarent qu’ils sont disposés à accepter le
 Membre en question comme partie du groupe Membre; et
 
 b)
 
-Elle notifie au Secrétaire général de l’Organisation des Nations Unies
-qu’elle fait partie du groupe.
+elle notifie au Secrétaire général de l’Organisation des Nations Unies qu’elle
+fait partie du groupe.
 
-(8) Deux ou plusieurs Membres exportateurs peuvent, une fois que le présent
-Accord est entré en vigueur, demander à tout moment au Conseil l’autorisation de se
+(8) Deux ou plusieurs Membres exportateurs peuvent, une fois que le présent Accord est entré en vigueur, demander à tout moment au Conseil l’autorisation de se
 constituer en groupe. Le Conseil les y autorise s’il constate qu’ils lui ont adressé la
 déclaration et les preuves exigées au par. 1) du présent article. Dès que le Conseil a
 donné cette autorisation, les dispositions des par. 3), 4), 5) et 6) du présent article
@@ -399,8 +391,7 @@ Siège et structure de l’Organisation internationale du Café
 (1) L’Organisation internationale du Café créée par l’Accord international de 1962
 sur le Café continue d’exister pour assurer la mise en oeuvre du présent Accord et en
 surveiller le fonctionnement.
-(2) L’Organisation a son siège à Londres, à moins que le Conseil n’en décide
-autrement à la majorité répartie des deux tiers des voix.
+(2) L’Organisation a son siège à Londres, à moins que le Conseil n’en décide autrement à la majorité répartie des deux tiers des voix.
 (3) L’Organisation exerce ses fonctions par l’intermédiaire du Conseil international
 du Café et du Comité exécutif. Ceux-ci bénéficient du concours, le cas échéant, de la
 Conférence mondiale du Café, du Comité consultatif du secteur privé, du Comité de
@@ -426,16 +417,16 @@ Agriculture
 
 a)
 
-Par consentement mutuel du Gouvernement hôte et de l’Organisation;
+par consentement mutuel du Gouvernement hôte et de l’Organisation;
 
 b)
 
-Dans le cas où le siège de l’Organisation serait transféré hors du territoire du
+dans le cas où le siège de l’Organisation serait transféré hors du territoire du
 Gouvernement hôte; ou
 
 c)
 
-Dans le cas où l’Organisation cesserait d’exister.
+dans le cas où l’Organisation cesserait d’exister.
 
 (4) L’Organisation peut conclure avec un ou plusieurs autres Membres des accords
 qui devront recevoir l’approbation du Conseil, portant sur les privilèges et immunités qui pourraient être nécessaires pour le bon fonctionnement du présent Accord.
@@ -444,10 +435,7 @@ monétaires ou de change, le maintien de comptes bancaires et le transfert de fo
 que celles qui sont accordées aux institutions spécialisées de l’Organisation des
 Nations Unies.
 
-Chapitre VI
-
-Conseil international du café
-
+Chapitre VI Conseil international du café
 Art. 9
 
 Composition du Conseil international du Café
@@ -573,7 +561,7 @@ a)
 
 10
 
-Si la proposition n’obtient pas la majorité répartie des deux tiers des voix en
+si la proposition n’obtient pas la majorité répartie des deux tiers des voix en
 raison du vote négatif d’un, deux ou trois Membres exportateurs ou d’un,
 deux ou trois Membres importateurs, elle est, si le Conseil en décide ainsi à
 la majorité des Membres présents et à la majorité répartie simple des voix,
@@ -585,21 +573,19 @@ Accord international de 2001 sur le café
 
 b)
 
-Si, à ce deuxième scrutin, la proposition n’obtient encore pas la majorité
-répartie des deux tiers des voix, en raison du vote négatif d’un ou deux
-Membres exportateurs ou d’un ou deux Membres importateurs, elle est, si le
+si, à ce deuxième scrutin, la proposition n’obtient encore pas la majorité répartie des deux tiers des voix, en raison du vote négatif d’un ou deux Membres exportateurs ou d’un ou deux Membres importateurs, elle est, si le
 Conseil en décide ainsi à la majorité des Membres présents et à la majorité
 répartie simple des voix, remise aux voix dans les 24 heures;
 
 c)
 
-Si, à ce troisième scrutin, la proposition n’obtient toujours pas la majorité
-répartie des deux tiers des voix en raison du vote négatif d’un Membre
-exportateur ou d’un Membre importateur, elle est considérée comme adoptée; et
+si, à ce troisième scrutin, la proposition n’obtient toujours pas la majorité
+répartie des deux tiers des voix en raison du vote négatif d’un Membre exportateur ou d’un Membre importateur, elle est considérée comme adoptée;
+et
 
 d)
 
-Si le Conseil ne remet pas une proposition aux voix, elle est considérée
+si le Conseil ne remet pas une proposition aux voix, elle est considérée
 comme repoussée.
 
 (3) Les Membres s’engagent à accepter comme obligatoires toutes les décisions que
@@ -623,10 +609,9 @@ caféier. Le cas échéant et avec l’accord des parties en cause, l’Organisa
 mettre ces renseignements à la disposition de ces autres organisations ainsi que des
 Membres.
 
-Chapitre VII
+Chapitre VII Comité exécutif
 Art. 17
 
-Comité exécutif
 Composition et réunions du Comité exécutif
 
 (1) Le Comité exécutif se compose de huit Membres exportateurs et de huit Membres importateurs élus pour chaque année caféière conformément aux dispositions de
@@ -646,8 +631,7 @@ du Comité exécutif sont rééligibles. Ils ne sont pas rémunérés par l’Or
 le Président ni le Vice-Président qui fait fonction de Président n’a le droit de vote
 aux réunions du Comité exécutif. Dans ce cas, son suppléant exerce le droit de vote
 du Membre. En règle générale, le Président et le Vice-Président sont tous deux élus
-parmi les représentants de la même catégorie de Membres pour chaque année
-caféière.
+parmi les représentants de la même catégorie de Membres pour chaque année caféière.
 (4) Le Comité exécutif se réunit normalement au siège de l’Organisation, mais peut
 se réunir ailleurs si le Conseil le décide à la majorité répartie des deux tiers des voix.
 Si le Conseil accepte l’invitation d’un Membre à tenir une réunion du Comité exécutif sur son territoire, les dispositions du par. 2) de l’art. 12 concernant les sessions du
@@ -703,33 +687,33 @@ directives générales.
 Comité exécutif tout ou partie de ses pouvoirs à l’exclusion des suivants:
 a)
 
-Voter le budget administratif et fixer les cotisations, en vertu de l’art. 24;
+voter le budget administratif et fixer les cotisations, en vertu de l’art. 24;
 
 b)
 
-Suspendre le droit de vote d’un Membre, en vertu de l’art. 42;
+suspendre le droit de vote d’un Membre, en vertu de l’art. 42;
 
 c)
 
-Se prononcer sur les différends, en vertu de l’art. 42;
+se prononcer sur les différends, en vertu de l’art. 42;
 
 d)
 
-Fixer des conditions d’adhésion, en vertu de l’art. 46;
+fixer des conditions d’adhésion, en vertu de l’art. 46;
 
 e)
 
-Décider l’exclusion d’un Membre de l’Organisation, en vertu de l’art. 50;
+décider l’exclusion d’un Membre de l’Organisation, en vertu de l’art. 50;
 
 f)
 
-Prendre la décision de négocier un nouvel Accord en vertu de l’art. 32, ou
+prendre la décision de négocier un nouvel Accord en vertu de l’art. 32, ou
 décider la prorogation ou la résiliation du présent Accord aux termes de l’art.
 52; et
 
 g)
 
-Recommander un amendement aux Membres, en vertu de l’art. 53.
+recommander un amendement aux Membres, en vertu de l’art. 53.
 
 (3) Le Conseil peut à tout moment, à la majorité répartie simple des voix, annuler
 les pouvoirs qu’il a délégués au Comité exécutif.
@@ -795,24 +779,20 @@ Art. 22
 
 Comité consultatif du secteur privé
 
-(1) Le Comité consultatif du secteur privé (ci-après dénommé le CCSP) est un
-organe consultatif qui est habilité à faire des recommandations lorsqu’il est consulté
-par le Conseil et qui peut inviter le Conseil à se saisir de questions ayant trait au
-présent Accord.
+(1) Le CCSP est un organe consultatif qui est habilité à faire des recommandations
+lorsqu’il est consulté par le Conseil et qui peut inviter le Conseil à se saisir de questions ayant trait au présent Accord.
 (2) Le CCSP est composé de huit représentants du secteur privé des pays exportateurs et de huit représentants du secteur privé des pays importateurs.
 (3) Les membres du CCSP sont des représentants d’associations ou d’organismes
 désignés par le Conseil, toutes les deux années caféières; leur mandat peut être
 reconduit. Le Conseil veille, dans la mesure du possible, à assurer la désignation:
 a)
 
-De deux associations ou organismes relevant du secteur caféier privé de
-régions ou de pays exportateurs représentant chacun les quatre groupes de
-café, et représentant de préférence les producteurs et les exportateurs, ainsi
+de deux associations ou organismes relevant du secteur caféier privé de régions ou de pays exportateurs représentant chacun les quatre groupes de café, et représentant de préférence les producteurs et les exportateurs, ainsi
 qu’un ou plusieurs suppléants pour chaque représentant; et
 
 b)
 
-De huit associations ou organismes relevant du secteur caféier privé de pays
+de huit associations ou organismes relevant du secteur caféier privé de pays
 importateurs, qu’ils soient Membres ou non membres, et représentant de préférence les importateurs et les torréfacteurs, ainsi qu’un ou plusieurs suppléants pour chaque représentant.
 
 (4) Chaque membre du CCSP est habilité à désigner un ou plusieurs conseillers.
@@ -841,15 +821,14 @@ Dispositions financières
 (1) Les dépenses des délégations au Conseil, ainsi que des représentants au Comité
 exécutif et à tout autre comité du Conseil ou du Comité exécutif, sont à la charge de
 l’Etat qu’ils représentent.
-
+(2) Les autres dépenses qu’entraîne l’application du présent Accord sont couvertes
+par les cotisations annuelles des Membres qui sont réparties comme il est dit à
 15
 
 0.916.117.1
 
 Agriculture
 
-(2) Les autres dépenses qu’entraîne l’application du présent Accord sont couvertes
-par les cotisations annuelles des Membres qui sont réparties comme il est dit à
 l’art. 24 ainsi que par les recettes de la vente de services particuliers aux Membres et
 de la vente des renseignements et études résultant de l’application des dispositions
 des art. 29 et 31.
@@ -954,10 +933,7 @@ international des fonctions du Directeur exécutif et du personnel et à ne pas 
 
 Agriculture
 
-Chapitre XI
-
-Information, études et recherches
-
+Chapitre XI Information, études et recherches
 Art. 29
 
 Information
@@ -965,13 +941,13 @@ Information
 (1) L’Organisation sert de centre pour recueillir, échanger et publier:
 a)
 
-Des renseignements statistiques sur la production, les prix, les exportations,
+des renseignements statistiques sur la production, les prix, les exportations,
 les importations et les réexportations, la distribution et la consommation du
 café dans le monde; et
 
 b)
 
-Dans la mesure où elle le juge approprié, des renseignements techniques sur
+dans la mesure où elle le juge approprié, des renseignements techniques sur
 la culture, le traitement et l’utilisation du café.
 
 (2) Le Conseil peut demander aux Membres de lui donner, en matière de café, les
@@ -1030,10 +1006,9 @@ ou les partenaires participant au projet.
 administratif, préparé conformément aux dispositions du par. 1) de l’art. 24, et sont
 exécutées par les membres du personnel de l’Organisation et par des expertsconseils si besoin est.
 
-Chapitre XII
+Chapitre XII Dispositions générales
 Art. 32
 
-Dispositions générales
 Préparatifs d’un nouvel Accord
 
 (1) Le Conseil peut étudier la possibilité de négocier un nouvel Accord international
@@ -1060,16 +1035,18 @@ pourraient, dans des proportions plus ou moins grandes, entraver l’augmentatio
 la consommation du café, en particulier:
 a)
 
-Certains régimes d’importation applicables au café, y compris les tarifs préférentiels ou autres, les contingents, les opérations des monopoles gouvernementaux ou des organismes officiels d’achat et autres règles administratives ou pratiques commerciales;
+certains régimes d’importation applicables au café, y compris les tarifs préférentiels ou autres, les contingents, les opérations des monopoles gouvernementaux ou des organismes officiels d’achat et autres règles administratives ou pratiques commerciales;
 
 b)
 
-Certains régimes d’exportation en ce qui concerne les subventions directes
+certains régimes d’exportation en ce qui concerne les subventions directes
 ou indirectes et autres règles administratives ou pratiques commerciales; et
 
 c)
 
-Certaines conditions intérieures de commercialisation et dispositions internes et régionales de caractère législatif et administratif qui pourraient affecter la consommation.
+certaines conditions intérieures de commercialisation et dispositions internes
+et régionales de caractère législatif et administratif qui pourraient affecter la
+consommation.
 
 (3) Compte tenu des objectifs mentionnés ci-dessus et des dispositions du par. 4) du
 présent article, les Membres s’efforcent de poursuivre la réduction des tarifs sur le
@@ -1139,8 +1116,7 @@ d’interdire la publicité et la vente, sous le nom de café, de produits conte
 de l’équivalent de 95 % de café vert comme matière première de base.
 (2) Le Conseil peut demander à un pays Membre de prendre les mesures nécessaires
 pour assurer le respect des dispositions du présent article.
-(3) Le Directeur exécutif soumet périodiquement au Conseil un rapport sur la
-manière dont sont observées les dispositions du présent article.
+(3) Le Directeur exécutif soumet périodiquement au Conseil un rapport sur la manière dont sont observées les dispositions du présent article.
 Art. 37
 
 Consultations et collaboration avec des organisations
@@ -1215,12 +1191,11 @@ de l’affaire et avant de faire connaître sa décision, l’opinion de la comm
 consultative mentionnée au par. 3) du présent article sur les questions en litige.
 (3) a) Sauf décision contraire prise à l’unanimité par le Conseil, cette commission
 consultative est composée de:
-i) Deux personnes désignées par les Membres exportateurs, dont l’une a
+i) deux personnes désignées par les Membres exportateurs, dont l’une a
 une grande expérience des questions du genre de celle qui est en litige
 et l’autre a de l’autorité et de l’expérience en matière juridique;
-ii) Deux personnes désignées par les Membres importateurs selon les
-mêmes critères; et
-iii) Un président choisi à l’unanimité par les quatre personnes nommées en
+ii) deux personnes désignées par les Membres importateurs selon les mêmes critères; et
+iii) un président choisi à l’unanimité par les quatre personnes nommées en
 vertu des al. i) et ii) ou, en cas de désaccord, par le Président du
 Conseil.
 b)
@@ -1235,7 +1210,8 @@ recevoir d’instructions d’aucun gouvernement.
 
 d)
 
-Les dépenses de la commission consultative sont à la charge de l’Organisation.
+Les dépenses de la commission consultative sont à la charge de
+l’Organisation.
 
 (4) L’opinion motivée de la commission consultative est soumise au Conseil, qui
 tranche le différend après avoir pris en considération toutes les données pertinentes.
@@ -1248,13 +1224,10 @@ au Conseil, qui décide.
 que par décision prise à la majorité répartie simple des voix. Toute constatation
 d’une infraction à l’Accord de la part d’un Membre doit spécifier la nature de
 l’infraction.
-(8) Si le Conseil constate qu’un Membre a commis une infraction au présent
-Accord, il peut, sans préjudice des autres mesures coercitives prévues à d’autres
-articles de l’Accord et par décision prise à la majorité répartie des deux tiers des
-voix, suspendre le droit que ce Membre a de voter au Conseil et le droit qu’il a de
-voter ou de faire voter pour lui au Comité exécutif, jusqu’au moment où il se sera
-acquitté de ses obligations, ou exiger son exclusion de l’Organisation en vertu de
-l’art. 50.
+(8) Si le Conseil constate qu’un Membre a commis une infraction au présent Accord, il peut, sans préjudice des autres mesures coercitives prévues à d’autres articles
+de l’Accord et par décision prise à la majorité répartie des deux tiers des voix, suspendre le droit que ce Membre a de voter au Conseil et le droit qu’il a de voter ou de
+faire voter pour lui au Comité exécutif, jusqu’au moment où il se sera acquitté de ses
+obligations, ou exiger son exclusion de l’Organisation en vertu de l’art. 50.
 (9) Un Membre peut demander un avis préalable au Comité exécutif en cas de
 différend ou de réclamation avant que la question ne soit examinée par le Conseil.
 
@@ -1459,7 +1432,7 @@ dans le délai imparti par le Conseil à cet effet, cette Partie Contractante ou
 l’amendement entre en vigueur.
 8
 
-Cet accord a été prorogé pour la dernière fois jusqu’au 30 sept. 2010 (RO 2009 7127).
+Cet accord a été prorogé pour la dernière fois jusqu’au 30 sept. 2011 (RO 2010 4947).
 
 27
 
@@ -1477,14 +1450,14 @@ Les dispositions suivantes s’appliquent à l’Accord international de 1994 su
 tel que prorogé:
 a)
 
-Toutes les mesures prises en vertu de l’Accord international de 1994 sur le
+toutes les mesures prises en vertu de l’Accord international de 1994 sur le
 Café tel que prorogé qui sont en vigueur au 30 septembre 2001 et dont il
 n’est pas spécifié que leur effet expire à cette date restent en vigueur, à
 moins qu’elles ne soient modifiées par les dispositions du présent Accord; et
 
 b)
 
-Toutes les décisions que le Conseil doit prendre pendant l’année caféière
+toutes les décisions que le Conseil doit prendre pendant l’année caféière
 2000/01 en vue de leur application au cours de l’année caféière 2001/02 sont
 prises au cours de l’année caféière 2000/01; elles sont appliquées à titre provisoire comme si l’Accord était déjà entré en vigueur.
 
@@ -1495,7 +1468,7 @@ Textes de l’Accord faisant foi
 Les textes du présent Accord en anglais, espagnol, français et portugais font tous
 également foi. Les originaux sont déposés auprès du Secrétaire général de
 l’Organisation des Nations Unies.
-En foi de quoi les soussignés, dûment autorisés à cet effet par leur gouvernement,
+En foi de quoi, les soussignés, dûment autorisés à cet effet par leur gouvernement,
 ont signé le présent Accord aux dates qui figurent en regard de leur signature.
 (Suivent les signatures)
 
@@ -1551,7 +1524,7 @@ Irlande
 Japon
 Luxembourg
 Royaume-Uni
-Communauté européenne
+Union européenne
 
 30
 
@@ -1576,8 +1549,6 @@ Burundi
 Cameroun
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
@@ -1605,6 +1576,8 @@ Kenya
 Lettonie
 Madagascar
 Malawi
+Mexique
+Nicaragua
 
 20 décembre
 2 janvier
@@ -1617,44 +1590,6 @@ Malawi
 28 mai
 23 janvier
 17 février
-
-2002
-2002 A
-2002 A
-2003 A
-2002 A
-2001
-2007 A
-2001
-2002 A
-2002 A
-2004
-
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-15 mars
-17 mai
-17 mai
-17 mai
-17 mai
-
-2005
-2005
-2005
-2005
-2005
-2005
-2007
-2005
-2005
-2005
-2005
-
-25 septembre
 25 septembre
 12 avril
 25 septembre
@@ -1682,8 +1617,24 @@ Malawi
 4 janvier
 24 septembre
 12 février
+9 juillet
+12 décembre
 
+9
+
+Entrée en vigueur
+
+2002
+2002 A
+2002 A
+2003 A
+2002 A
 2001
+2007 A
+2001
+2002 A
+2002 A
+2004
 2001
 2002 A
 2002
@@ -1711,7 +1662,19 @@ Malawi
 2006 A
 2001
 2003 A
+2002
+2002 A
 
+17 mai
+17 mai
+17 mai
+17 mai
+17 mai
+17 mai
+15 mars
+17 mai
+17 mai
+17 mai
 17 mai
 17 mai
 17 mai
@@ -1740,7 +1703,19 @@ Malawi
 4 janvier
 17 mai
 17 mai
+17 mai
+17 mai
 
+2005
+2005
+2005
+2005
+2005
+2005
+2007
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1769,10 +1744,8 @@ Malawi
 2006
 2005
 2005
-
-9
-
-Entrée en vigueur
+2005
+2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1788,8 +1761,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Mexique
-Nicaragua
 Nigéria
 Norvège
 Ouganda
@@ -1813,13 +1784,12 @@ Suisse
 Tanzanie
 Thaïlande
 Togo
+Union européenne (UE)
 Venezuela
 Vietnam
 Zambie
 Zimbabwe
 
-9 juillet
-12 décembre
 26 février
 21 mai
 5 octobre
@@ -1843,6 +1813,7 @@ Zimbabwe
 31 octobre
 24 septembre
 9 mai
+25 septembre
 8 juillet
 2 mai
 26 mars
@@ -1856,10 +1827,6 @@ Pour le Royaume en Europe.
 
 Entrée en vigueur
 
-2002
-17 mai
-2002 A
-17 mai
 2002 A
 17 mai
 2002 A
@@ -1905,6 +1872,8 @@ Entrée en vigueur
 17 mai
 2003 A
 17 mai
+2001
+17 mai
 2004 A
 17 mai
 2002
@@ -1914,8 +1883,6 @@ Entrée en vigueur
 2004 A
 17 mai
 
-2005
-2005
 2005
 2005
 2005
@@ -1934,6 +1901,7 @@ Entrée en vigueur
 2005
 2005
 2006
+2005
 2005
 2005
 2005
