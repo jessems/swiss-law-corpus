@@ -1,0 +1,53 @@
+---
+jurisdiction: "ZG"
+number: "511.115-A1"
+title: "Interkantonale Vereinbarung über die Zusammenarbeit der kantonalen Polizeikorps im Bereich Logistik (Anhang: Artikelbezeichnung der Kleidungsstücke Einheitsuniform ZPK 2012)"
+lang: "de"
+version: "2010-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/511.115-A1/versions/585/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21454"
+format: "lexwork"
+---
+
+511.115-A1
+
+Interkantonale Vereinbarung<br>über die Zusammenarbeit der kantonalen Polizeikorps im Bereich Logistik (Anhang: Artikelbezeichnung der Kleidungsstücke Einheitsuniform ZPK 2012)
+
+Vom 22. Juni 2009 (Stand 1. Oktober 2010)
+
+(Auszug aus dem Uniform- und Ausrüstungskatalog, Zentralschweizer Polizeikonkordat, genehmigt durch die ZPKK am 22. Juni 2009)
+
+###### § 1
+
+<sup>1</sup> Kleidungsstücke Einheitsuniform ZPK 2012 (Grunduniform)
+
+- 1. Parka blau
+- 2. Parka orange
+- 3. Fleece / Soft-Shell Jacke
+- 4. Rollkragenpullover
+- 5. Langarmhemd
+- 6. Kurzarmhemd
+- 7. Polo-Shirt
+- 8. Diensthose (Var. 1 mit Saum)
+- 9. Diensthose (Var. 2 mit Gummibord)
+- 10. Regenhose
+- 11. Regenjacke
+- 12. Regenmütze
+- 13. Kopfbedeckung Cap
+- 14. Kopfbedeckung Wollmütze
+- 15. Lumber-P (Kurzfassung Parka blau)
+- 16. Lumber-F/SS (Kurzfassung Fleece /Soft-Shell Jacke)
+
+GS 30, 599
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.06.2009 | 01.10.2010 | Erlass | Erstfassung | GS 30, 599 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.06.2009 | 01.10.2010 | Erstfassung | GS 30, 599 |
