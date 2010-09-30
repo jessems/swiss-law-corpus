@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20100701-de-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ technischen Vorschriften hergestellten Produkten und
 über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Juli 2010)
+vom 19. Mai 2010 (Stand am 1. Oktober 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -43,7 +43,6 @@ regelt für nach ausländischen technischen Vorschriften in Verkehr gebrachte
 Produkte die Marktüberwachung.
 
 2 Ausnahmen nach Artikel 16a Absatz 2 Buchstabe e THG vom Grundsatz nach
-
 Artikel 16a Absatz 1 THG werden in Artikel 2 festgelegt.
 
 2. Abschnitt:
@@ -201,7 +200,7 @@ Erlassen entsprechen:
 von Bahnen
 – Ausführungsbestimmungen zu den in dieser Ziffer genannten
 Erlassen,
-die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
+3. die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
 Luftreinhalte-Verordnung vom 16. Dezember 198521 nicht erfüllen:
 – Gebläsebrenner für Heizöl extraleicht oder Gas bis 350 kW
 – Heizkessel für Gebläsebrenner für Heizöl extraleicht oder Gas bis
@@ -209,27 +208,21 @@ Luftreinhalte-Verordnung vom 16. Dezember 198521 nicht erfüllen:
 – Heizkessel mit atmosphärischen Brennern für Öl und Gas bis
 350 kW
 – Heizkessel für Holz und Kohle bis 350 kW,
-dem Edelmetallkontrollgesetz vom 20. Juni 193322 unterstellte Waren,
+4. dem Edelmetallkontrollgesetz vom 20. Juni 193322 unterstellte Waren,
 welche die Vorschriften betreffend Feingehalte und betreffend die
 Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach
 den Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht
 erfüllen,
-die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
+5. die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
 und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung vom 7. Dezember 199823 nicht einhalten:
 – Wassererwärmer, Warmwasser- und Wärmespeicher
 – netzbetriebene elektrische Haushaltskühl-, Tiefkühl- und Gefriergeräte sowie deren Kombination
 – netzbetriebene elektrische Haushaltswäschetrockner (Tumbler)
 – netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
 – netzbetriebene Elektrobacköfen
-– netzbetriebene komplexe Set-Top-Boxen.
-
-3.
-
-4.
-
-5.
-
-16
+– netzbetriebene komplexe Set-Top-Boxen,
+6.24 der Verordnung vom 4. Juni 201025 über die Deklaration von Holz und
+Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vor16
 17
 18
 19
@@ -237,6 +230,8 @@ und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung 
 21
 22
 23
+24
+25
 
 4
 
@@ -248,12 +243,16 @@ SR 734.42
 SR 814.318.142.1
 SR 941.31
 SR 730.01
+Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
+Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
+SR 944.021
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
-Art. 3
-
 946.513.8
+
+schriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen.
+Art. 3
 
 Überprüfung der Ausnahmen gemäss Artikel 2
 
@@ -321,17 +320,17 @@ den Nachweis, dass das Lebensmittel den technischen Vorschriften der EU
 und, bei unvollständiger oder fehlender Harmonisierung in der EU, den
 technischen Vorschriften eines Mitgliedstaats der EU oder des EWR entspricht;
 
+5
+
+946.513.8
 f.
+
+Aussenhandel
 
 Dokumente oder Darlegungen, die glaubhaft machen, dass das Lebensmittel
 in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig
 in Verkehr ist; Gesuchsteller nach Absatz 1 Buchstabe d müssen glaubhaft
 machen, dass ein entsprechendes Lebensmittel in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig in Verkehr ist.
-5
-
-946.513.8
-
-Aussenhandel
 
 3 Als Nachweis nach Absatz 2 Buchstabe e gilt eine Erklärung der Gesuchstellerin
 
@@ -346,9 +345,7 @@ Art. 5
 Prüfung auf Vollständigkeit
 
 1 Das BAG prüft, ob das Gesuch vollständig ist.
-2 Es bestätigt umgehend und schriftlich den Eingang des Gesuchs und räumt gege-
-
-benenfalls eine angemessene Nachfrist zur Ergänzung des Gesuchs ein. Bis zur
+2 Es bestätigt umgehend und schriftlich den Eingang des Gesuchs und räumt gegebenenfalls eine angemessene Nachfrist zur Ergänzung des Gesuchs ein. Bis zur
 Einreichung der Ergänzung steht die Frist nach Artikel 16d Absatz 4 THG still.
 3 Werden die erforderlichen Angaben nicht fristgemäss eingereicht, so tritt das BAG
 
@@ -360,6 +357,7 @@ Produktinformation
 1 Das BAG prüft, ob das Verpackungsmuster mit Etikette die Anforderungen an die
 
 Produktinformation nach Artikel 16e THG erfüllt.
+
 2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das
 
 BAG eine Änderung der Produktinformation einschliesslich der Sachbezeichnung
@@ -367,36 +365,36 @@ nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit vo
 Personen gefährden würde.
 3 Vorbehalten bleiben:
 
+26
+27
+
+6
+
 a.
 
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199224;
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199226;
 
 b.
 
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199725.
-
-Art. 7
-
-Allgemeinverfügungen
-
-1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG werden im Bundesblatt
-
-veröffentlicht.
-2 Der Eintritt der Rechtskraft solcher Verfügungen wird im Bundesblatt angezeigt.
-
-24
-25
-
-6
+199727.
 
 SR 232.11
 SR 910.12
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
+Art. 7
+
 946.513.8
 
+Allgemeinverfügungen
+
+1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG werden im Bundesblatt
+
+veröffentlicht.
+
+2 Der Eintritt der Rechtskraft solcher Verfügungen wird im Bundesblatt angezeigt.
 3 Das BAG informiert die kantonalen Vollzugsorgane und das Staatssekretariat für
 
 Wirtschaft (SECO) unverzüglich über die Eröffnung einer Allgemeinverfügung und
@@ -404,9 +402,10 @@ den Eintritt von deren Rechtskraft.
 4 Die Abweisung eines Gesuchs erfolgt als Einzelverfügung; sie wird dem SECO
 
 mitgeteilt.
+
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196826 über das Verwaltungsverfahren.
+20. Dezember 196828 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
@@ -440,7 +439,7 @@ Wirkung der Allgemeinverfügung
 
 Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
 
-26
+28
 
 a.
 
@@ -454,26 +453,34 @@ Bezug genommen wird, rechtmässig in Verkehr;
 b.
 
 aus der Schweiz, welche die folgenden Voraussetzungen erfüllen:
-1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
-der Allgemeinverfügung,
-2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
-3. bei ihrer Herstellung werden die schweizerischen Vorschriften über den
-Arbeitnehmer- und den Tierschutz eingehalten.
 
 SR 172.021
 
 7
 
 946.513.8
-Art. 10
 
 Aussenhandel
+
+1.
+
+sie entsprechen der das Lebensmittel identifizierenden Beschreibung
+der Allgemeinverfügung,
+sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
+bei ihrer Herstellung werden die schweizerischen Vorschriften über den
+Arbeitnehmer- und den Tierschutz eingehalten.
+
+2.
+3.
+
+Art. 10
 
 Änderung der technischen Vorschriften
 
 1 Ändern die technischen Vorschriften für ein Lebensmittel, so hat dieses den neuen
 
 Vorschriften zu entsprechen.
+
 2 Werden die einer Allgemeinverfügungen über Lebensmittel zugrunde liegenden
 
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
@@ -494,6 +501,7 @@ Vorlage der erforderlichen Informationen
 
 dieser die Nachweise, Informationen und Muster nach Artikel 19 Absatz 1 THG
 vorlegen kann.
+
 2 Als Nachweis nach Artikel 20 Absatz 1 Buchstabe a THG gilt eine Erklärung des
 
 Inverkehrbringers, dass das Produkt den massgebenden technischen Vorschriften
@@ -514,6 +522,13 @@ Form und Verfahren der Marktüberwachung
 Schweiz in Verkehr gebracht werden, werden in Form einer Allgemeinverfügung
 nach den Artikeln 19 Absatz 7 und 20 Absatz 5 THG getroffen. Betrifft eine Massnahme lediglich einzelne Exemplare oder eine Serie eines Produkts, so kann die
 Massnahme in Form einer Einzelverfügung getroffen werden.
+
+8
+
+Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+946.513.8
+
 2 Erfolgt das Inverkehrbringen eines Produktes gestützt auf einen Staatsvertrag, so
 
 erfolgt die Marktüberwachung nach Massgabe des Staatsvertrages und, subsidiär,
@@ -521,12 +536,6 @@ nach den für das betreffende Produkt massgebenden landesrechtlichen Bestimmunge
 3 Erfolgt das Inverkehrbringen eines Produktes nach schweizerischen technischen
 
 Vorschriften, so erfolgt die Marktüberwachung nach Massgabe dieser schweizerischen technischen Vorschriften. Für Lebensmittel, deren Inverkehrbringen nicht
-8
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-946.513.8
-
 mittels einer Allgemeinverfügung bewilligt worden ist, erfolgt die Marktüberwachung nach Massgabe der Lebensmittelgesetzgebung.
 Art. 14
 
@@ -538,6 +547,7 @@ Erlass einer Allgemeinverfügung beantragen will, hört den Inverkehrbringer vor
 2 Die Behörde des Bundes entscheidet innerhalb von zwei Monaten über die vom
 
 kantonalen Vollzugsorgan beantragten Massnahmen.
+
 3 Besteht begründeter Verdacht auf unmittelbare und ernste Gefährdung öffentlicher
 
 Interessen im Sinne von Artikel 4 Absatz 4 Buchstaben a–e THG, so treffen die
@@ -547,10 +557,9 @@ kantonalen Vollzugsorgane vorsorgliche Massnahmen. Sie melden diese der zuständ
 Massnahmen eines kantonalen Vollzugsorgans bleiben bis zum
 Entscheid der zuständigen Behörde des Bundes, längstens aber für die Dauer von
 zwei Monaten in Kraft.
-
 5 Das kantonale Kontrollorgan für Lebensmittel unterbreitet dem BAG vor einer
-
 Beanstandung:
+
 a.
 
 Fragen hinsichtlich der Auslegung von Allgemeinverfügungen nach Artikel 16d Absatz 2 THG;
@@ -573,6 +582,12 @@ diese im Bundesblatt.
 Vollzugsorgan, das SECO und die Wettbewerbskommission über die Eröffnung
 einer Allgemeinverfügung und den Eintritt von deren Rechtskraft.
 
+9
+
+946.513.8
+
+Aussenhandel
+
 5. Abschnitt: Schlussbestimmungen
 Art. 16
 
@@ -588,11 +603,6 @@ Produkten, die einer Zulassungspflicht unterliegen;
 b.
 
 anmeldepflichtigen Stoffen nach der Chemikaliengesetzgebung;
-9
-
-946.513.8
-
-Aussenhandel
 
 c.
 
@@ -623,12 +633,11 @@ Art. 19
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-2 Energieeffizienzvorschriften
 
-für netzbetriebene, elektrische Normmotoren im
+2 Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199827.
+199829.
 
 Art. 20
 
@@ -637,7 +646,7 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-27
+29
 
 10
 
@@ -651,9 +660,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…28
+…30
 
-28
+30
 
 Die Änd. können unter AS 2010 2631 konsultiert werden.
 

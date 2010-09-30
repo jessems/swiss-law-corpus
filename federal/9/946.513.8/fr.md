@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20100701-fr-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er juillet 2010)
+du 19 mai 2010 (Etat le 1er octobre 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -46,7 +46,6 @@ c.
 la surveillance des produits mis sur le marché conformément à des prescriptions techniques étrangères.
 
 2 Les exceptions selon l’art. 16a, al. 2, let. e, LETC au principe visé à l’art. 16a,
-
 al. 1, LETC sont répertoriées à l’art. 2.
 
 Section 2
@@ -233,7 +232,7 @@ le secteur et les combinaisons de tels appareils
 – les machines lavantes-séchantes domestiques combinées qui sont
 alimentées par le secteur
 – les fours alimentés par le secteur
-– les décodeurs complexes alimentés par secteur (set-top-box).
+– les décodeurs complexes alimentés par secteur (set-top-box),
 
 3.
 
@@ -264,9 +263,12 @@ RS 730.01
 Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
-Art. 3
-
 946.513.8
+
+6.24 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
+la déclaration concernant le bois et les produits en bois25 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
+à 4 de ladite ordonnance.
+Art. 3
 
 Vérification des exceptions énumérées à l’art. 2
 
@@ -278,7 +280,8 @@ harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie ce
 
 b.
 
-par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie (DFE).
+par le Conseil fédéral, tous les cinq ans, sur proposition du Département
+fédéral de l’économie (DFE).
 
 Section 3
 
@@ -311,6 +314,9 @@ pour le marché domestique.
 
 2 La demande contient:
 
+24
+25
+
 a.
 
 le nom et l’adresse du requérant et une adresse de notification en Suisse;
@@ -329,6 +335,16 @@ d.
 les indications concernant les dispositions du droit suisse qui ne sont pas
 respectées;
 
+Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
+produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
+RS 944.021
+
+5
+
+946.513.8
+
+Commerce extérieur
+
 e.
 
 la preuve que la denrée alimentaire est conforme aux prescriptions techniques de l’UE et, lorsque le droit de l’UE n’est pas harmonisé ou ne fait
@@ -337,24 +353,19 @@ aux prescriptions techniques d’un Etat membre de l’UE ou de l’EEE;
 
 f.
 
-les documents ou les explications établissant de manière crédible que la denrée alimentaire est légalement sur le marché du pays aux prescriptions duquel il est fait référence; le requérant selon l’al. 1, let. d, doit établir de manière crédible que la denrée alimentaire correspondante est légalement sur le
-marché du pays aux prescriptions duquel il est fait référence.
-5
+les documents ou les explications établissant de manière crédible que la denrée alimentaire est légalement sur le marché du pays aux prescriptions
+duquel il est fait référence; le requérant selon l’al. 1, let. d, doit établir de
+manière crédible que la denrée alimentaire correspondante est légalement sur
+le marché du pays aux prescriptions duquel il est fait référence.
 
-946.513.8
-
-Commerce extérieur
-
-3 Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la de-
-
-mande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16a, al. 1, let. a, LETC; les actes législatifs
+3 Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la demande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16a, al. 1, let. a, LETC; les actes législatifs
 correspondants et leurs références officielles doivent être indiqués.
 4 La demande doit être rédigée dans une des langues officielles de la Confédération.
+
 Les données et les documents peuvent être rédigés en anglais et envoyés sur support
 électronique plutôt que sur support papier. L’Office fédéral de la santé publique
 (OFSP) peut exiger que les prescriptions techniques déterminantes soient traduites
 dans une des langues officielles de la Confédération ou en anglais.
-
 Art. 5
 
 Vérification de la demande
@@ -364,9 +375,10 @@ Vérification de la demande
 
 prolongation de délai raisonnable pour compléter le dossier. Le délai visé à
 l’art. 16d, al. 4, LETC est suspendu jusqu’à ce que le dossier soit complet.
-3 Si les informations nécessaires ne sont pas communiquées dans le délai indiqué,
 
+3 Si les informations nécessaires ne sont pas communiquées dans le délai indiqué,
 l’OFSP n’entre pas en matière sur la demande.
+
 Art. 6
 
 Information sur le produit
@@ -384,13 +396,24 @@ spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en dang
 
 a.
 
+26
+
+6
+
 les dispositions concernant la mise en avant de la provenance suisse selon la
-loi du 28 août 1992 sur la protection des marques24;
+loi du 28 août 1992 sur la protection des marques26;
+
+RS 232.11
+
+Ordonnance sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
 
 b.
 
+946.513.8
+
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
-transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP25.
+transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP27.
 
 Art. 7
 
@@ -404,24 +427,12 @@ la Feuille fédérale.
 
 d’Etat à l’économie (SECO) d’une décision de portée générale et de son entrée en
 force.
-24
-25
-
-6
-
-RS 232.11
-RS 910.12
-
-Ordonnance sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
-946.513.8
-
 4 Le rejet d’une demande est établi sous la forme d’une décision individuelle; le
+
 SECO en est informé.
 5 Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative26.
+1968 sur la procédure administrative28.
 Art. 8
 
 Contenu des décisions de portée générale
@@ -448,25 +459,36 @@ des travailleurs et à la protection des animaux doivent être respectées si la
 denrée alimentaire est fabriquée en Suisse.
 
 2 La description de la denrée alimentaire doit être aussi générique que possible. Elle
-
 peut différer de la dénomination spécifique que le droit suisse utilise pour désigner
 la denrée alimentaire correspondante.
+
 Art. 9
 
 Effets de la décision de portée générale
 
 La décision de portée générale s’applique aux denrées alimentaires similaires:
-
-26
-
 a.
+
+27
+28
 
 provenant d’un Etat membre de l’UE ou de l’EEE, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
 décision de portée générale,
 2. satisfont aux prescriptions techniques qui font l’objet de la décision de
 portée générale, et
-3. sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
+RS 910.12
+RS 172.021
+
+7
+
+946.513.8
+
+Commerce extérieur
+
+3.
+
+sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
 auquel les prescriptions se réfèrent;
 
 b.
@@ -479,20 +501,14 @@ portée générale, et
 3. sont fabriquées dans le respect des dispositions suisses relatives à la
 protection des travailleurs et à la protection des animaux.
 
-RS 172.021
-
-7
-
-946.513.8
 Art. 10
-
-Commerce extérieur
 
 Modification des prescriptions techniques
 
 1 Si les prescriptions techniques applicables à une denrée alimentaire sont modifiées,
 
 celle-ci doit satisfaire aux nouvelles prescriptions.
+
 2 Si les prescriptions techniques faisant l’objet d’une décision de portée générale sur
 
 des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à
@@ -517,6 +533,7 @@ Présentation des informations nécessaires
 
 raisonnable permettant à celui-ci de fournir les preuves, les informations et les
 échantillons visés à l’art. 19, al. 1, LETC.
+
 2 Est réputée preuve au sens de l’art. 20, al. 1, let. a, LETC une déclaration du res-
 
 ponsable de la mise sur le marché selon laquelle le produit est conforme aux prescriptions techniques déterminantes visées à l’art. 16a, al. 1, let. a, LETC; les actes
@@ -532,7 +549,14 @@ Forme et déroulement
 
 1 Les mesures contre les produits mis sur le marché en Suisse en vertu de l’art. 16a,
 
-al. 1, LETC sont prises sous la forme d’une décision de portée générale conformément aux art. 19, al. 7 et 20, al. 5, LETC. Si une mesure porte uniquement sur quelques exemplaires ou une série d’un produit, elle peut être prise sous la forme d’une
+al. 1, LETC sont prises sous la forme d’une décision de portée générale conformément aux art. 19, al. 7 et 20, al. 5, LETC. Si une mesure porte uniquement sur quel8
+
+Ordonnance sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
+946.513.8
+
+ques exemplaires ou une série d’un produit, elle peut être prise sous la forme d’une
 décision individuelle.
 2 Si un produit est mis sur le marché sur la base d’un traité international, la surveil-
 
@@ -543,14 +567,7 @@ dispositions internes déterminantes pour le produit concerné.
 la surveillance du marché se fonde sur ces prescriptions. Pour les denrées alimentaires dont la mise sur le marché n’a pas été autorisée par une décision de portée
 générale, la surveillance du marché s’exerce conformément à la législation sur les
 denrées alimentaires.
-8
-
-Ordonnance sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
 Art. 14
-
-946.513.8
 
 Mesures des organes d’exécution cantonaux
 
@@ -561,6 +578,7 @@ générale.
 2 L’autorité fédérale se prononce dans les deux mois sur les mesures demandées par
 
 l’organe d’exécution cantonal.
+
 3 Si des soupçons sérieux donnent à penser qu’un danger grave et immédiat menace
 
 un intérêt public au sens de l’art. 4, al. 4, let. a à e, LETC, les organes d’exécution
@@ -592,10 +610,17 @@ décision est publiée dans la Feuille fédérale.
 2 L’entrée en force de la décision de portée générale est publiée dans la Feuille
 
 fédérale.
+
 3 L’autorité fédérale compétente informe sans délai l’organe d’exécution cantonal
 
 concerné, ainsi que le SECO et la Commission de la concurrence, d’une décision de
 portée générale et de son entrée en force.
+
+9
+
+946.513.8
+
+Commerce extérieur
 
 Section 5
 
@@ -623,11 +648,6 @@ aux produits qui requièrent une autorisation d’importation préalable;
 d.
 
 aux produits frappés d’une interdiction d’importer.
-9
-
-946.513.8
-
-Commerce extérieur
 
 2 Le SECO tient à jour la liste visée à l’art. 31, al. 2, let. a, LETC.
 3 L’OFSP tient à jour la liste visée à l’art. 31, al. 2, let. b, LETC.
@@ -650,10 +670,10 @@ Dispositions transitoires
 1 Les allégations de santé relatives aux denrées alimentaires mises sur le marché
 
 conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
-2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
 
-teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie27.
+2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des moteurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie29.
+
 Art. 20
 
 Entrée en vigueur
@@ -661,7 +681,7 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
 2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
 
-27
+29
 
 10
 
@@ -677,9 +697,9 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…28
+...30
 
-28
+30
 
 Les modifications peuvent être consultées au RO 2010 2631.
 
