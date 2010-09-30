@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20100701-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel traffico con partner di libero scambio
 632.319
 
 (Ordinanza sul libero scambio 2)1
-del 27 giugno 1995 (Stato 1° luglio 2010)
+del 27 giugno 1995 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure
@@ -59,9 +59,9 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007
 (RU 2007 3483).
 6
 Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2669). Per gli Stati membri del Consiglio di cooperazione degli Stati Arabi
-del Golfo, per la Colombia, per l’Albania e per la Serbia (n. III cpv. 2), l’entrata in vigore
-sarà determinata più tardi.
+(RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095). Per gli Stati membri
+del Consiglio di cooperazione degli Stati Arabi del Golfo, per la Colombia e per l’Albania
+(n. III cpv. 2), l’entrata in vigore sarà determinata più tardi.
 7
 Unione doganale dell’Africa australe: Botswana, Lesotho, Namibia, Sudafrica, Swaziland.
 8
@@ -96,16 +96,17 @@ essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell�
 l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione
 doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
 3 Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di
+
 dazio preferenziali riportate nell’allegato 2 sono attribuite nell’ordine di accettazione
 delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del
 7 dicembre 199810 sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.
+
 4 Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di con-
 
 tingenti doganali sono attribuite solo se una quota di contingente doganale è stata
 previamente attribuita in virtù dell’OIAgr e delle rispettive regolamentazioni di
 mercato della legislazione in materia di agricoltura.
 5 All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale
-
 dell’agricoltura autorizza, sempre che obblighi convenzionali lo prevedano, l’importazione di una merce all’aliquota preferenziale di cui all’allegato 2 fino ad esaurimento del contingente corrispondente.11
 6 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
@@ -148,7 +149,6 @@ dell’economia può sospendere l’applicazione delle aliquote di dazio fissate
 di evitare che, riesportando le stesse in Stati non appartenenti all’UE o all’AELS o in
 Stati che non sono partner di libero scambio, siano elusi i dazi della tariffa svizzera
 d’esportazione validi per questi Stati.14
-
 2 La sospensione delle aliquote di dazio o le altre misure giusta il capoverso 1 ven-
 
 gono soppresse non appena le circostanze lo permettono.
@@ -324,20 +324,6 @@ Repubblica di Croazia (art. 3–7), e Accordo in forma di scambio di lettere
 
 27
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2669). Per gli Stati membri del Consiglio di cooperazione degli Stati Arabi
-del Golfo, per la Colombia, per l’Albania e per la Serbia (n. III cpv. 2), l’entrata in vigore
-sarà determinata più tardi.
-RS 0.632.317.631
-RS 0.632.314.491
-RS 0.632.313.141
-RS 0.632.315.491
-RS 0.632.316.251
-RS 0.632.315.201.1
-RS 0.632.315.631.1
-RS 0.632.315.631.11
-RS 0.632.312.911
-
 28
 29
 30
@@ -347,6 +333,20 @@ RS 0.632.312.911
 34
 35
 36
+
+Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095). Per gli Stati membri
+del Consiglio di cooperazione degli Stati Arabi del Golfo, per la Colombia e l’Albania
+(n. III cpv. 2), l’entrata in vigore sarà determinata più tardi.
+RS 0.632.317.631
+RS 0.632.314.491
+RS 0.632.313.141
+RS 0.632.315.491
+RS 0.632.316.251
+RS 0.632.315.201.1
+RS 0.632.315.631.1
+RS 0.632.315.631.11
+RS 0.632.312.911
 
 5
 
@@ -483,12 +483,12 @@ la Repubblica di Serbia (art. 2–10), e Accordo agricolo del 17 dicembre
 57
 
 RS 0.946.294.632
-RS 0.632.312.741
-RS 0.632.312.741.1
-RS 0.632.312.631
-RS 0.632.312.631.1
-RS 0.632.311.231
-RS 0.632.311.231.1
+RS 0.632.312.741; FF 2009 6323
+RS 0.632.312.741.1; FF 2009 6323
+RS 0.632.312.631; FF 2009 1933
+RS 0.632.312.631.1; FF 2009 1933
+RS 0.632.311.231; FF 2010 517
+RS 0.632.311.231.1; FF 2010 517
 RS 0.632.316.821
 RS 0.632.316.821.1
 
@@ -551,8 +551,9 @@ Allegato 258
 
 632.319
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669). Per gli Stati membri del Consiglio di cooperazione degli
-Stati Arabi del Golfo, per la Colombia, per l’Albania e per la Serbia (n. III cpv. 2), l’entrata in vigore sarà determinata più tardi.
+Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095). Per gli
+Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo, per la Colombia e per l’Albania (n. III cpv. 2), l’entrata in vigore sarà determinata più
+tardi.
 
 92 20
 0104. 10 10
@@ -1310,11 +1311,15 @@ Contingenti doganali; disposizioni particolari
 632.319
 
 esente
+
+esente
 esente
 
 esente
 
 esente
+
+90 19/90 90
 
 0506. 10 00/90 00
 0507. 10 00
@@ -1322,6 +1327,15 @@ esente
 90 00
 
 0508. 00 10
+
+esente
+esente
+esente
+esente
+esente
+
+0511. 10 10
+91 90
 
 16
 
@@ -1336,28 +1350,15 @@ esente
 esente
 
 esente
-esente
-esente
-esente
-esente
 
-0511. 10 10
-91 90
+0510. 00 00
 
 99 80
 
 esente
-
-0510. 00 00
+esente
 
 00 99
-
-esente
-esente
-
-esente
-
-90 19/90 90
 
 00 91
 
@@ -1419,80 +1420,14 @@ Ordinamento tariffale AELS
 30 00
 40 10
 
-esente
-
-JP
-SACU, JP, CO
-SACU, JP, CO, RS, AL
-5.20 SACU, CO, RS, AL
-JP
-
-esente
-esente
-esente
-
 20 79
 20 81/20 82
 
-esente
-esente
-esente
-
-JP
-SACU, JP, CO
-SACU
-
-esente
-esente
+20 71/20 72
 
 20 41/20 49
 20 51
 20 59
-
-20 71/20 72
-
-JP
-JP
-JP
-JP
-JP
-SACU
-
-TR, IL, MK, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
-TR, IL, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
-–.04 TR, IL
-CL, KR, SACU, EG, JP, GCC, CO, RS, AL
-SACU
-
-JP
-SACU, JP
-SACU, JP, CO
-5.20 SACU, CO
-JP
-SACU
-
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-
-esente
-esente
-
-Aliq. normale meno
-
-Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
-
-applicabile
-
-esente
-esente
-esente
 
 20 19
 20 21
@@ -1507,6 +1442,72 @@ esente
 0602. 10 00
 
 Voce di tariffa
+
+esente
+
+esente
+esente
+esente
+
+JP
+SACU, JP, CO
+SACU, JP, CO, RS, AL
+5.20 SACU, CO, RS, AL
+JP
+
+JP
+SACU, JP, CO
+SACU
+
+esente
+esente
+esente
+
+esente
+esente
+
+JP
+SACU, JP
+SACU, JP, CO
+5.20 SACU, CO
+JP
+SACU
+
+JP
+JP
+JP
+JP
+JP
+SACU
+
+TR, IL, MK, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
+TR, IL, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
+–.04 TR, IL
+CL, KR, SACU, EG, JP, GCC, CO, RS, AL
+SACU
+
+Aliq. normale meno
+
+esente
+esente
+esente
+
+esente
+esente
+esente
+esente
+esente
+esente
+
+esente
+esente
+
+esente
+esente
+
+applicabile
+
+Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 
 Ordinanza sul libero scambio 2
 
@@ -1880,6 +1881,9 @@ esente
 
 90 10/90 11
 
+esente
+esente
+
 5.—
 esente
 esente
@@ -1894,10 +1898,14 @@ esente
 
 esente
 
+0704. 10 10/10 11
+
 10 20/10 21
 10 90/10 91
 
 20 10/20 11
+
+90 11/90 18
 
 90 20/90 21
 
@@ -1910,13 +1918,6 @@ esente
 90 51
 
 21
-
-esente
-esente
-
-0704. 10 10/10 11
-
-90 11/90 18
 
 3.50
 5.—
@@ -2401,8 +2402,8 @@ MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
 TR, IL
 1.11.–15.11.
 MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
-1.11.–31.3.
 10.— TR, IL
+1.11.–31.3.
 10.— MA, CO
 TR, IL
 1.11.–31.3.
@@ -2491,12 +2492,6 @@ esente
 
 40 90/40 91
 
-5.—
-esente
-5.—
-esente
-esente
-
 Contingenti doganali; disposizioni particolari
 
 IL, MA, HR, JO, CL, KR, LB, SACU, JP, CO, RS, AL
@@ -2526,8 +2521,8 @@ TR, IL, MA, HR, CL, KR, LB, SACU, JP, CO, RS, AL
 JO
 di tipo «Baladi»
 EG
-crescione di fontana
 5.— IL
+crescione di fontana
 5.— MA
 HR, CL, KR, LB, SACU, JP, CO, RS, AL
 EG
@@ -2541,6 +2536,12 @@ Aliq. normale meno
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 
 applicabile
+
+5.—
+esente
+5.—
+esente
+esente
 
 40 20/40 21
 
@@ -2718,19 +2719,19 @@ MK, CL, KR, SACU, EG, CO, RS, AL
 15.— MA, MK, RS, AL
 TR, IL, MA, MK, TN, KR, SACU, EG, JP, GCC, CO, RS, AL
 aglio e pomodori, non mescolati
-pomodori
 CL
+pomodori
 10.— IL
 cerfoglio, rucola, dragoncello, prezzemolo
 TR, IL, MA, TN, SACU, CO, RS, AL
 aglio e pomodori, non mescolati
-pomodori
 CL
+pomodori
 20.— IL
 cerfoglio, rucola, dragoncello, prezzemolo
 20.— MK
-granoturco dolce
 15.— IL
+granoturco dolce
 KR
 aglio e pomodori, non mescolati
 EG
@@ -3388,8 +3389,8 @@ RS
 lamponi per la trasformazione industriale
 MA, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL
 TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
-per la trasformazione industriale, senza aggiunta di
 MA, MK, SG
+per la trasformazione industriale, senza aggiunta di
 zucchero o di altri dolcificanti
 MX, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL
 TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
@@ -3397,8 +3398,8 @@ fragole
 2.— MA, MX
 5.— IL, TN
 agrumi
-agrumi; lamponi, ribes
 5.— MA
+agrumi; lamponi, ribes
 5.— MX
 CL, SACU, EG , RS, AL
 fragole
@@ -3500,10 +3501,10 @@ CL, LB, SACU, EG, JP, CO, RS, AL
 LB, SACU, EG, JP, CO, RS, AL
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL
-frutta tropicali
 8.— TR, IL
 frutta tropicali
 8.— TR, IL, MK
+frutta tropicali
 KR, JP
 cachi
 KR, LB, SACU, EG, CO
@@ -3512,8 +3513,8 @@ frutta tropicali
 KR, LB, SACU, EG, JP, CO
 contenenti frutta tropicali
 RS, AL
-contenenti frutta tropicali
 2.— TR, IL, JP
+contenenti frutta tropicali
 contenenti frutta tropicali
 2.— TR, IL
 2.40 MK
@@ -4165,17 +4166,6 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-esente
-
-esente
-
-1302. 11 00
-12 00
-
-13 00
-
-19 00
-
 42
 
 20 21/20 29
@@ -4188,6 +4178,10 @@ esente
 esente
 
 esente
+esente
+
+esente
+
 esente
 
 MA
@@ -4226,7 +4220,7 @@ esente
 esente
 esente
 
-esente
+19 00
 
 JO
 SG
@@ -4234,14 +4228,11 @@ SG
 esente
 esente
 
-1213. 00 10
-1214. 10 90
-90 90
-1301. 20 00
-90 10
-90 80
+esente
 
 TR, MA, TN
+
+esente
 
 Aliq. normale meno
 
@@ -4249,7 +4240,17 @@ Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 
 applicabile
 
-esente
+13 00
+
+1302. 11 00
+12 00
+
+1213. 00 10
+1214. 10 90
+90 90
+1301. 20 00
+90 10
+90 80
 
 99 99
 
@@ -4365,8 +4366,8 @@ SACU, EG, CA, JP, GCC, CO, RS, AL
 per usi tecnici
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG, CL, TN, KR, LB,
 SACU, EG, CA, JP, GCC, CO, RS, AL
-per usi tecnici
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG, CL, TN, KR, LB,
+per usi tecnici
 SACU, EG, JP, GCC, CO, RS, AL
 CA
 per usi tecnici o per l’alimentazione umana sotto forma
@@ -5762,9 +5763,21 @@ Contingenti doganali; disposizioni particolari
 
 em
 
+32.50
+
 10 94
 
 56
+
+HR, KR, JP, CO, RS, AL
+6.— TR, IL, MA, MX
+HR, CL, SACU, JP, CO, RS, AL
+KR
+TR, IL, MA, PS, HR, JO, KR, SACU, JP, GCC, CO, RS, AL
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
+GCC, CO, RS, AL, LB
+14.— MA, MK
+HR, KR, JP, CO, RS, AL
 
 em
 
@@ -5793,8 +5806,6 @@ esente
 
 32.50
 
-32.50
-
 20.60
 21.—
 esente
@@ -5805,21 +5816,6 @@ em
 10 14
 
 90 11
-
-esente
-esente
-esente
-em
-
-HR, KR, JP, CO, RS, AL
-6.— TR, IL, MA, MX
-HR, CL, SACU, JP, CO, RS, AL
-KR
-TR, IL, MA, PS, HR, JO, KR, SACU, JP, GCC, CO, RS, AL
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB
-14.— MA, MK
-HR, KR, JP, CO, RS, AL
 
 MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
 MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL
@@ -5842,6 +5838,11 @@ GCC, CO, RS, AL, LB
 HR, KR, JP, CO, RS, AL
 10.— MA
 10.— MK
+
+esente
+esente
+esente
+em
 
 Aliq. normale meno
 
@@ -5923,19 +5924,19 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, MX,
 CA, GCC, CO, RS, AL
 HR, CO
 HR, CO
-pimenti del genere «Capsicum», capperi e carciofi
 25.— TR, IL, PS, MK
-pimenti del genere «Capsicum» o del genere «Pimen25.— MA
-ta», capperi e carciofi (senza altri ortaggi o legumi)
+pimenti del genere «Capsicum», capperi e carciofi
+25.— MA
+pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri ortaggi o legumi)
 25.— MX
 pimenti del genere «Capsicum» o del genere «Pimenta»
 HR
-pimenti del genere «Capsicum» o del genere «PimenKR, CO
-ta», capperi e carciofi (senza altri ortaggi o legumi)
+KR, CO
+pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri ortaggi o legumi)
 LB
 pimenti del genere «Capsicum» o del genere «Pimenta»
-25.— TR, IL
 pimenti del genere «Capsicum», capperi e carciofi
+25.— TR, IL
 25.— MA
 pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri ortaggi o legumi)
 25.— MK
@@ -6067,54 +6068,34 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
-59
-
-2008. 11 10
+esente
+em
 
 99 29
 
+2008. 11 10
+
+59
+
+esente
+em
+em
+
 99 21
 
+esente
+
+esente
+
 99 19
+
+2007. 10 00
 
 91 10
 91 20
 99 11
 
-2007. 10 00
-
-00 80
-
-00 20
-
-Voce di tariffa
-
 esente
-em
-
-esente
-em
-em
-
-esente
-
-esente
-
-9.50
-9.50
-9.50
-esente
-esente
-esente
-em
-em
-esente
-em
-esente
-
-esente
-
-applicabile
 
 Contingenti doganali; disposizioni particolari
 
@@ -6134,8 +6115,8 @@ ananassi
 22.50 MA
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
 LB
-ananassi
 9.— TR, IL
+ananassi
 22.50 IL
 agrumi
 22.50 MA, MK
@@ -6158,8 +6139,8 @@ KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK, LB
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK, LB
 TR, IL, PS, MK, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
 CO, RS, AL
-pasta di castagne e di nocciole, frutti della passione,
 TR
+pasta di castagne e di nocciole, frutti della passione,
 litchi e jackfruit
 JO, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
 MK
@@ -6167,6 +6148,26 @@ MK
 Aliq. normale meno
 
 Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
+
+applicabile
+
+9.50
+9.50
+9.50
+esente
+esente
+esente
+em
+em
+esente
+em
+esente
+
+00 80
+
+00 20
+
+Voce di tariffa
 
 Ordinanza sul libero scambio 2
 
@@ -6346,8 +6347,8 @@ Contingenti doganali; disposizioni particolari
 JO, KR, LB, SACU, EG, CO, RS, AL
 TR, IL, MA, MX, JO, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
 AL
-concentrati
 14.— IL, MA
+concentrati
 14.— MX
 JO, KR, LB, SACU, EG, CO, RS, AL
 MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
@@ -6696,8 +6697,8 @@ concentrati
 10.— TR, IL, HR
 TR, IL, MK, MX, HR, SG, CL, KR, SACU, EG, CA, PS, GCC,
 CO, RS, AL, LB
-lieviti naturali, morti
 6.— TR, IL
+lieviti naturali, morti
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
 MK, LB
 IL, MA, JO, TN
@@ -6728,20 +6729,6 @@ Voce di tariffa
 
 Ordinamento tariffale AELS
 
-esente
-em
-em
-
-em
-
-em
-
-em
-
-em
-
-em
-
 em
 
 em
@@ -6749,16 +6736,6 @@ em
 esente
 
 esente
-
-20 00
-
-00 20
-
-00 30
-
-00 40
-
-00 51
 
 00 52
 
@@ -6773,20 +6750,44 @@ esente
 65
 
 em
+
+00 51
+
+esente
+
 em
+
+00 40
+
+90 24
+
+em
+
+00 30
+
+em
+em
+
+em
+
+00 20
+
+90 23
+
+em
+
+2105. 00 10
 
 em
 em
 
 esente
+em
+em
+
+20 00
 
 90 21/90 22
-
-90 23
-
-90 24
-
-2105. 00 10
 
 esente
 
@@ -7049,9 +7050,6 @@ Voce di tariffa
 
 Ordinanza sul libero scambio 2
 
-22.—
-esente
-
 30.—
 esente
 
@@ -7061,8 +7059,6 @@ esente
 45.—
 esente
 
-90 21
-
 90 22
 
 90 99
@@ -7071,17 +7067,22 @@ esente
 
 68
 
-20 90
+esente
+esente
 
+22.—
 esente
-esente
+
+90 21
+
+2302. 10 90
+30 90
 
 esente
 
 90 10
 
-2302. 10 90
-30 90
+20 90
 
 esente
 esente
@@ -8072,15 +8073,9 @@ esente
 1516.20 10/
 1602.90 89
 ex1603.00 00
-
-esente
-
 1701.11 00
 2209.00 00
 ex2301.10 11/10 90
-
-esente
-
 2302.10 10/
 2309.90 30
 2309.90 81/
@@ -8100,9 +8095,6 @@ esente
 5001.00 00/
 5003.00 00
 5101.11 00/
-
-esente
-
 60
 
 78
@@ -8114,19 +8106,22 @@ esente
 esente
 esente
 
-esente
-
-esente
-
 merci di queste voci, escluse quelle di pesci o
 di mammiferi marini
+
+esente
+esente
 
 merci di questa voce, escluse quelle di pesci,
 di crostacei, di molluschi o di altri
 invertebrati acquatici
 
+esente
+esente
+
 merci di queste voci, escluse quelle di mammiferi marini
 
+esente
 esente
 esente
 esente
@@ -8227,15 +8222,3 @@ esente
 
 Introdotto dal n. II cpv. 2 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2669).
-
-Ordinanza sul libero scambio 2
-
-632.319
-
-81
-
-632.319
-
-82
-
-Ordinamento tariffale AELS
