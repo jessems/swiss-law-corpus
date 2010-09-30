@@ -3,69 +3,92 @@ jurisdiction: "BS"
 number: "771.310"
 title: "Verordnung zum Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/9936/de"
+version: "2010-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/771.310/versions/2467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2750"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nutzbarmachung der Wasserkräfte: V zum EG
-
 771.310
 
-Verordnung zum Gesetz betreffend Einführung des
-Bundesgesetzes über Nutzbarmachung der Wasserkräfte
-Vom 2. Februar 19181)
-Der Regierungsrat des Kantons Basel-Stadt in Ausführung des Gesetzes vom 10. Januar 19182) beschliesst:
-1. Erstellung von Wasserwerken an Privatgewässern
-und an den Gewerbeteichen
-§ 1.3) Gesuche um die Erlaubnis zur Erstellung von Wasserkraftanlagen an Privatgewässern und an den Gewerbeteichen sind nach den Vorschriften der Bau- und Planungsverordnung dem Bauinspektorat einzureichen.
-2
-Handelt es sich um ein Wasserwerk am St. Albanteich, ist eine Vernehmlassung der Teichkorporation einzuholen.
-3
-Zur Untersuchung kann die Geschäftsleitung der Industriellen
-Werke beigezogen werden.
-Ibis Erlaubnis zur Nutzbarmachung
-§ 1a.4) Die Erlaubnis gemäss § 2 Abs. 1 des Gesetzes erteilt das Bauund Verkehrsdepartement.
-II. Gesuche um Verleihung von Wasserrechten
-§ 2. Gesuche um Verleihung von Wasserrechten sind unter Vorlage
-des Projektes dem Regierungsrat einzureichen.
-2
-Die Projekte werden gemäss den Vorschriften von § 1 geprüft und bekannt gemacht, wobei die Auflagefrist bei Anlagen von grösserer Bedeutung mindestens vier Wochen betragen soll. Einsprachen sind dem
-Petenten zur Vernehmlassung mitzuteilen und wenn nötig mit dem Petenten und den Einsprechern mündlich zu erörtern.
-3
-Über die Leitung des Verfahrens und die Ausarbeitung der Verleihungsbedingungen trifft der Regierungsrat die nötigen Verfügungen
-im Einzelfalle.
-4
-Der Regierungsrat teilt dem Petenten den Entwurf der Verleihungsbedingungen mit und legt den Entwurf dem Grossen Rate mit der Erklärung des Petenten darüber, ob er sich ihnen unterzieht, zur Beschlussfassung vor. Für die Prüfung des Gesuches ist eine Gebühr von
-Fr. 50.– bis Fr. 500.– zu entrichten, die vom Regierungsrat festgesetzt
-wird.
-1)
+Verordnung zum Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte[^1]
 
-Vom BR genehmigt am 16. 2. 1918.
-SG 771.300.
-§ 1: Abs. 1 und 2 in der Fassung von § 114 der Bau- und PlanungsV vom 19. 12.
-2000 (wirksam seit 1. 1. 2001, SG 730.110); Abs. 3 in der Fassung von Abschn. II
-der V zur Einführung des neuen IWB-Gesetzes vom 22. 12. 2009 (wirksam seit
-1. 1. 2010, SG 772.301); Abs. 4 aufgehoben durch dieselbe V.
-4)
-§ 1a eingefügt durch § 3 Ziff. 79 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
-seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-2)
-3)
+Vom 2. Februar 1918 (Stand 1. Oktober 2010)
 
-1
-1. 1. 2010 83
+Der Regierungsrat des Kantons Basel-Stadt
 
-771.310
+in Ausführung des Gesetzes vom 10. Januar 1918[^2]
 
-Wasserläufe und Wasserkräfte
+beschliesst:
 
-III. Bekanntmachung von Wasserwerksprojekten
-der öffentlichen Verwaltung
-§ 3. Die Vorschriften des § 2 über die Bekanntmachung der Projekte
-und über die Behandlung von Einsprachen finden auch Anwendung,
-wenn der Kanton an einem öffentlichen Gewässer ein Wasserwerk anzulegen beabsichtigt, ausgenommen, es handle sich um ein Wasserwerk, dessen Errichtung ihm aufgrund eines Privatrechtes zusteht.
-§ 4. Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
+# I. Erstellen von Wasserwerken an Privatgewässern und an den Gewerbeteichen
 
-2
+###### § 1
+
+<sup>1</sup> Gesuche um die Erlaubnis zur Erstellung von Wasserkraftanlagen an Privatgewässern und an den Gewerbeteichen sind nach den Vorschriften der Bau- und Planungsverordnung dem Bauinspektorat[^3] einzureichen. \*
+
+<sup>2</sup> Handelt es sich um ein Wasserwerk am St. Albanteich, ist eine Vernehmlassung der Teichkorporation einzuholen. \*
+
+<sup>3</sup> Zur Untersuchung kann die Geschäftsleitung der Industriellen Werke beigezogen werden. \*
+
+<sup>4</sup> … \*
+
+# I<sup>bis</sup>. Erlaubnis zur Nutzbarmachung
+
+###### § 1a \*
+
+<sup>1</sup> Die Erlaubnis gemäss § 2 Abs. 1 des Gesetzes erteilt das Departement für Wirtschaft, Soziales und Umwelt.
+
+# II. Gesuche um Verleihung von Wasserrechten
+
+###### § 2
+
+<sup>1</sup> Gesuche um Verleihung von Wasserrechten sind unter Vorlage des Projektes dem Regierungsrat einzureichen.
+
+<sup>2</sup> Die Projekte werden gemäss den Vorschriften von § 1 geprüft und bekannt gemacht, wobei die Auflagefrist bei Anlagen von grösserer Bedeutung mindestens vier Wochen betragen soll. Einsprachen sind dem Gesuchsteller zur Vernehmlassung mitzuteilen und wenn nötig mit dem Gesuchsteller und den Einsprechern mündlich zu erörtern. \*
+
+<sup>3</sup> Über die Leitung des Verfahrens und die Ausarbeitung der Verleihungsbedingungen trifft der Regierungsrat die nötigen Verfügungen im Einzelfalle.
+
+<sup>4</sup> Der Regierungsrat teilt dem Gesuchsteller den Entwurf der Verleihungsbedingungen mit und legt den Entwurf dem Grossen Rat mit der Erklärung des Gesuchstellers darüber, ob er sich ihnen unterzieht, zur Beschlussfassung vor. Für die Prüfung des Gesuches erhebt der Kanton kostendeckende Gebühren bis CHF 10'000. Bei besonders aufwändigen Verfahren kann die Gebühr angemessen erhöht werden. \*
+
+# III. Bekanntmachung von Wasserwerksprojekten der öffentlichen Verwaltung
+
+###### § 3
+
+<sup>1</sup> Die Vorschriften des § 2 über die Bekanntmachung der Projekte und über die Behandlung von Einsprachen finden auch Anwendung, wenn der Kanton an einem öffentlichen Gewässer ein Wasserwerk anzulegen beabsichtigt, ausgenommen, es handle sich um ein Wasserwerk, dessen Errichtung ihm aufgrund eines Privatrechtes zusteht.
+
+###### § 4
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
+
+KB 02.03.1918
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.02.1918 | 02.02.1918 | Erlass | Erstfassung | KB 02.03.1918 |
+| 19.12.2000 | 01.01.2001 | § 1 Abs. 1 | geändert | - |
+| 19.12.2000 | 01.01.2001 | § 1 Abs. 2 | geändert | - |
+| 22.12.2009 | 01.01.2010 | § 1 Abs. 3 | geändert | - |
+| 22.12.2009 | 01.01.2010 | § 1 Abs. 4 | aufgehoben | - |
+| 03.08.2010 | 01.10.2010 | § 1a | totalrevidiert | - |
+| 03.08.2010 | 01.10.2010 | § 2 Abs. 2 | geändert | - |
+| 03.08.2010 | 01.10.2010 | § 2 Abs. 4 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.02.1918 | 02.02.1918 | Erstfassung | KB 02.03.1918 |
+| § 1 Abs. 1 | 19.12.2000 | 01.01.2001 | geändert | - |
+| § 1 Abs. 2 | 19.12.2000 | 01.01.2001 | geändert | - |
+| § 1 Abs. 3 | 22.12.2009 | 01.01.2010 | geändert | - |
+| § 1 Abs. 4 | 22.12.2009 | 01.01.2010 | aufgehoben | - |
+| § 1a | 03.08.2010 | 01.10.2010 | totalrevidiert | - |
+| § 2 Abs. 2 | 03.08.2010 | 01.10.2010 | geändert | - |
+| § 2 Abs. 4 | 03.08.2010 | 01.10.2010 | geändert | - |
+
+[^1]: Vom Bundesrat genehmigt am 16. 2. 1918.
+[^2]: SG 771.300.
+[^3]: § 1 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
