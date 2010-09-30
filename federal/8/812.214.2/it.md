@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/521"
 title: "Ordinanza del 17 ottobre 2001 sulle sperimentazioni cliniche con agenti terapeutici (OClin)"
 short: "OClin"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20100401-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulle sperimentazioni cliniche con agenti terapeutici
 (OClin)
-del 17 ottobre 2001 (Stato 1° aprile 2010)
+del 17 ottobre 2001 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 53–57 e 82 della legge del 15 dicembre 20001 sugli agenti
@@ -35,14 +35,14 @@ Campo d’applicazione2
 1 La presente ordinanza si applica alle sperimentazioni cliniche con agenti terapeu-
 
 tici e alle sperimentazioni cliniche di terapia genica somatica.
+
 1bis Essa si applica per analogia anche alle sperimentazioni cliniche con espianti
 
 standardizzati di cui all’articolo 3 lettera d della legge dell’8 ottobre 20043 sui
-trapianti, fabbricati con organi, tessuti o cellule umani.4
-2 Essa non si applica alle sperimentazioni cliniche con organi, tessuti o cellule vivi
-di origine umana o animale né alla terapia genica ex vivo.
+trapianti, fabbricati con organi, tessuti o cellule di origine umana, compresa la terapia genica ex vivo nella misura in cui preveda l’impiego di siffatti espianti standardizzati.4
+2 …5
 
-Art. 35
+Art. 36
 
 RU 2001 3511
 1
@@ -52,9 +52,12 @@ Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 3
 RS 810.21
 4
-Introdotto dal n. 4 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RU 2007 1961).
+Introdotto dal n. 4 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti (RU 2007 1961).
+Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
+(RU 2010 4043).
 5
+Abrogato dal n. I dell’O dell’8 set. 2010, con effetto dal 1° ott. 2010 (RU 2010 4043).
+6
 Abrogato dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 1
@@ -68,21 +71,22 @@ Direttive internazionali
 
 1 Le sperimentazioni cliniche con medicamenti sono eseguite in conformità con la
 
-linea guida di Buona prassi clinica della Conferenza internazionale di armonizzazione (linea guida ICH) nella versione del 1° maggio 19966.
+linea guida di Buona prassi clinica della Conferenza internazionale di armonizzazione (linea guida ICH) nella versione del 1° maggio 19967.
 2 Le sperimentazioni cliniche con dispositivi medici sono eseguite in conformità con
-
-gli allegati VIII e X della direttiva 93/42/CEE del Consiglio del 14 giugno 19937
+gli allegati VIII e X della direttiva 93/42/CEE del Consiglio del 14 giugno 19938
 concernente i dispositivi medici (direttiva 93/42/CEE) e gli allegati 6 e 7 della
-direttiva 90/385/CEE del Consiglio del 20 giugno 19908 per il ravvicinamento delle
+direttiva 90/385/CEE del Consiglio del 20 giugno 19909 per il ravvicinamento delle
 legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi
-(direttiva 90/385/CEE).9 La Buona prassi delle sperimentazioni cliniche con dispositivi medici è concretizzata dalle norme EN ISO 14155-1 e -2: 200310.11 Ogni deroga
-alla Buona prassi necessita dell’approvazione espressa della competente commissione d’etica.
+(direttiva 90/385/CEE).10 La Buona prassi delle sperimentazioni cliniche con dispositivi medici è concretizzata dalle norme EN ISO 14155-1 e -2: 200311.12 Ogni
+deroga alla Buona prassi necessita dell’approvazione espressa della competente
+commissione d’etica.
+
 Art. 5
 
 Definizioni
 
 Nella presente ordinanza si intende per:
-a.12 sperimentazione clinica: ogni studio eseguito sull’essere umano con lo scopo
+a.13 sperimentazione clinica: ogni studio eseguito sull’essere umano con lo scopo
 di verificare in modo sistematico la sicurezza, l’efficacia nonché altre proprietà di un agente terapeutico oppure la biodisponibilità;
 b.
 
@@ -95,36 +99,37 @@ sperimentazione clinica nonché della protezione della salute e del benessere
 del soggetto dello studio; lo sperimentatore che sotto propria completa
 responsabilità dà inizio alla sperimentazione clinica è anche promotore;
 
-d.13 soggetti dello studio: persone che partecipano a una sperimentazione clinica,
+d.14 soggetti dello studio: persone che partecipano a una sperimentazione clinica,
 sia in quanto soggetti cui è somministrato il prodotto in sperimentazione, sia
 in quanto soggetti di un gruppo di controllo.
-
-6
-
 7
+
 8
 9
 10
 11
+
 12
 13
+14
 
 2
 
 Il testo di questa direttiva può essere consultato presso l’Istituto svizzero degli agenti
 terapeutici, 3003 Berna. La versione originale inglese può essere ottenuta presso il
-Segretariato ICH, c/o IFPMA, 30 rue de St-Jean, casella postale 758, 1211 Ginevra 13 o
-consultata all’indirizzo Internet
+Segretariato ICH, c/o IFPMA, 30 rue de St-Jean, casella postale 758, 1211 Ginevra 13
+o consultata all’indirizzo Internet:
 www.ich.org/MediaServer.jser?@_ID=482&@_MODE=GLB
 (vedi RU 2004 4037 n. I 6)
 GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE,
 GU L 247 del 21.9.2007, pag. 21.
 GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE,
 GU L 247 del 21.9.2007, pag. 21.
-Nuovo testo giusta il n. II dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. II dell’O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
 Queste norme possono essere ottenute presso il Centro svizzero d’informazione sulle
-regole tecniche, Bürglistr. 29, 8400 Winterthur.
+regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur o consultati al sito Internet:
+www.snv.ch
 Nuovo testo del per. giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Introdotta dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
@@ -154,6 +159,7 @@ Copertura dei danni
 1 Il promotore risponde per i danni subiti dal soggetto dello studio nell’ambito della
 
 sperimentazione clinica.
+
 2 Il promotore deve garantire la copertura dei danni. A tale scopo può stipulare
 
 un’assicurazione che copra la sua responsabilità civile contrattuale ed extracontrattuale nei confronti dei soggetti dello studio nonché quella degli sperimentatori nei
@@ -165,10 +171,11 @@ diretta nei confronti di tale persona.
 4 Il promotore può esercitare un diritto di regresso nei confronti dello sperimentatore
 
 o di altre persone responsabili del danno.
-5 Il promotore e lo sperimentatore possono decidere di assumere solidalmente la
 
+5 Il promotore e lo sperimentatore possono decidere di assumere solidalmente la
 riparazione del danno secondo una chiave di ripartizione prestabilita.
-Art. 814
+
+Art. 815
 
 Sperimentatori
 
@@ -184,12 +191,11 @@ dimostri di avere una formazione sufficiente o esperienza nella Buona prassi
 delle sperimentazioni cliniche.
 
 2 Trattandosi di sperimentazioni cliniche con dispositivi medici, anche una persona
-
 priva della qualifica medica può assumersi la responsabilità di sperimentatore,
 sempre che sia autorizzata a esercitare la professione che qualifica in modo specifico
 alla sperimentazione clinica.
 
-14
+15
 
 Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 
@@ -206,11 +212,11 @@ Domanda
 
 1 Lo sperimentatore deve ottenere l’approvazione della commissione d’etica compe-
 
-tente per il centro di sperimentazione.15
-2 A tale scopo lo sperimentatore inoltra alla commissione d’etica una documentazio-
+tente per il centro di sperimentazione.16
 
-ne contenente i dati necessari per l’esame della domanda. La documentazione contiene segnatamente:
-a.16 il protocollo della sperimentazione e il questionario per i rilevamenti (Case
+2 A tale scopo lo sperimentatore inoltra alla commissione d’etica una documentazione contenente i dati necessari per l’esame della domanda. La documentazione contiene segnatamente:
+
+a.17 il protocollo della sperimentazione e il questionario per i rilevamenti (Case
 Report Form, CRF);
 b.
 
@@ -218,7 +224,7 @@ la documentazione completa concernente il reclutamento dei soggetti dello
 studio, inclusi i testi degli annunci nonché l’informazione e la dichiarazione
 di consenso informato dei soggetti dello studio;
 
-c.17 il dossier per lo sperimentatore con tutte le informazioni importanti già note
+c.18 il dossier per lo sperimentatore con tutte le informazioni importanti già note
 in merito al prodotto in sperimentazione, incluse le informazioni sulle sue
 proprietà, i dati clinici e non clinici nonché una valutazione delle modalità
 d’uso, dei rischi e delle misure precauzionali (dossier per lo sperimentatore;
@@ -226,9 +232,9 @@ Clinical Investigator’s Brochure, CIB); oppure l’informazione sui prodotti
 ammessa per la commercializzazione in caso di sperimentazioni ai sensi
 dell’articolo 13 capoverso 2;
 
-15
 16
 17
+18
 
 4
 
@@ -273,10 +279,10 @@ Sperimentazioni cliniche con agenti terapeutici
 
 812.214.2
 
-k.18 tutti gli accordi relativi alla sperimentazione clinica previsti o conclusi tra il
+k.19 tutti gli accordi relativi alla sperimentazione clinica previsti o conclusi tra il
 promotore da una parte, e lo sperimentatore o un’organizzazione di ricerca a
 contratto dall’altra;
-l.19 la prova che lo sperimentatore possiede la formazione necessaria o
+l.20 la prova che lo sperimentatore possiede la formazione necessaria o
 l’esperienza nella Buona prassi della sperimentazione clinica.
 3 Oltre ai documenti di cui al capoverso 2, la commissione d’etica può chiedere
 
@@ -289,8 +295,9 @@ Esame da parte della commissione d’etica
 
 principi etici e verifica la qualità della sperimentazione dal punto di vista scientifico
 e medico. Accerta che sia garantita la protezione dei soggetti dello studio, segnatamente delle persone vulnerabili.
-2 In particolare, la commissione d’etica esamina:
+2
 
+In particolare, la commissione d’etica esamina:
 a.
 
 la pertinenza della sperimentazione clinica e della sua pianificazione;
@@ -347,8 +354,8 @@ nell’ambito della sperimentazione clinica;
 
 m. l’indennità prevista per gli sperimentatori e per i soggetti dello studio;
 
-18
 19
+20
 
 Introdotta dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Introdotta dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
@@ -359,10 +366,10 @@ Introdotta dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Sostanze terapeutiche
 
-n.20 le clausole determinanti di ogni accordo concluso tra il promotore da una
+n.21 le clausole determinanti di ogni accordo concluso tra il promotore da una
 parte e lo sperimentatore o l’organizzazione di ricerca a contratto dall’altra
 oppure tra un’organizzazione di ricerca a contratto e lo sperimentatore;
-o.21 le conoscenze dello sperimentatore nell’ambito della Buona prassi delle sperimentazioni cliniche.
+o.22 le conoscenze dello sperimentatore nell’ambito della Buona prassi delle sperimentazioni cliniche.
 3 Trattandosi di una sperimentazione multicentrica, se lo sperimentatore del primo
 centro di sperimentazione ha ottenuto, a norma della procedura ordinaria, l’approvazione della commissione d’etica competente per tale centro, le altre commissioni
 d’etica interessate possono pronunciarsi secondo una procedura semplificata.
@@ -377,7 +384,7 @@ documentazione completa.
 
 norma dell’articolo 9 capoverso 3, il termine decorre a partire dall’ottenimento delle
 relative documentazioni.
-Art. 1222
+Art. 1223
 
 Ritiro dell’approvazione e nuova valutazione
 
@@ -396,15 +403,15 @@ Notificazione all’Istituto
 
 1 Il promotore notifica all’Istituto ogni sperimentazione clinica prima del suo avvio.
 2 Le sperimentazioni cliniche con dispositivi medici conformi non devono essere
-
 notificate all’Istituto se:
-a.23 la messa in commercio di tali dispositivi è consentita in Svizzera; e
+
+a.24 la messa in commercio di tali dispositivi è consentita in Svizzera; e
 b.
 
-20
 21
 22
 23
+24
 
 6
 
@@ -430,8 +437,8 @@ a.
 
 trattandosi di una sperimentazione clinica con medicamenti, la documentazione a norma della linea guida ICH (art. 4);
 
-b.24 trattandosi di una sperimentazione clinica con dispositivi medici, la documentazione a norma dell’allegato VIII della direttiva 93/42/CEE25 o
-dell’allegato 6 della direttiva 90/385/CEE26;
+b.25 trattandosi di una sperimentazione clinica con dispositivi medici, la documentazione a norma dell’allegato VIII della direttiva 93/42/CEE26 o
+dell’allegato 6 della direttiva 90/385/CEE27;
 c.
 
 l’approvazione della commissione d’etica e la documentazione ulteriore
@@ -441,7 +448,8 @@ approvata da quest’ultima.
 
 contratto, la documentazione comprende anche una copia del contratto concluso
 dalle parti interessate. Il contratto definisce chiaramente i compiti delegati.
-3 ...27
+3 …28
+
 4 Sempreché sia garantita la protezione dei soggetti dello studio, l’Istituto può pre-
 
 vedere agevolazioni per la documentazione in caso di:
@@ -449,7 +457,7 @@ a.
 
 sperimentazioni cliniche eseguite allo scopo di raccogliere prove di applicazione di medicamenti contenenti sostanze attive conosciute;
 
-b.28 sperimentazioni cliniche della fase IV con medicamenti.
+b.29 sperimentazioni cliniche della fase IV con medicamenti.
 Art. 15
 
 Nullaosta alla sperimentazione clinica
@@ -457,25 +465,25 @@ Nullaosta alla sperimentazione clinica
 1 La sperimentazione clinica può essere iniziata se l’Istituto non vi si oppone entro
 
 30 giorni dall’ottenimento della domanda completa. Il termine è di 60 giorni trattandosi di sperimentazioni cliniche con radiofarmaci a norma dell’articolo 29
-dell’ordinanza del 22 giugno 199429 sulla radioprotezione.
+dell’ordinanza del 22 giugno 199430 sulla radioprotezione.
 2 Se non si oppone alla sperimentazione clinica, l’Istituto dà il suo assenso prima di
 
 tale termine.
-3 Se all’Istituto o all’Ufficio federale della sanità pubblica (UFSP) devono essere
 
+3 Se all’Istituto o all’Ufficio federale della sanità pubblica (UFSP) devono essere
 presentate informazioni supplementari o rapporti di periti esterni, il termine di cui al
 capoverso 1 decorre a partire dall’ottenimento delle relative documentazioni da parte
-dell’Istituto o dell’UFSP.30
+dell’Istituto o dell’UFSP.31
 
-24
 25
 26
 27
 28
 29
 30
+31
 
-Nuovo testo giusta il n. II dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. II dell’O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
 GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE,
 GU L 247 del 21.9.2007, pag. 21.
@@ -510,14 +518,14 @@ genica somatica);
 b.
 
 le sperimentazioni cliniche con agenti terapeutici contenenti microrganismi
-geneticamente modificati a norma dell’ordinanza del 25 agosto 199931
+geneticamente modificati a norma dell’ordinanza del 25 agosto 199932
 sull’impiego confinato.
 
 2 Il promotore inoltra la domanda di autorizzazione. La domanda comprende, oltre
-
 alla documentazione di cui all’articolo 14 capoversi 1 e 2, le informazioni seguenti
 ai fini della valutazione dei possibili rischi per l’uomo e per l’ambiente (dati
 sull’ambiente):
+
 a.
 
 le informazioni concernenti i rischi insiti nel prodotto in sperimentazione,
@@ -543,13 +551,13 @@ Procedura di autorizzazione
 
 1 Prima di concedere l’autorizzazione, l’Istituto sente il parere della Commissione
 
-federale per la sicurezza biologica, dell’Ufficio federale dell’ambiente (UFAM)32 e
+federale per la sicurezza biologica, dell’Ufficio federale dell’ambiente (UFAM)33 e
 dell’UFSP.
 2 Concede l’autorizzazione se:
 
 a.
-31
 32
+33
 
 8
 
@@ -596,12 +604,12 @@ Art. 19
 
 Modifiche del protocollo
 
-1 Il promotore comunica ogni modifica della documentazione all’Istituto.33
+1 Il promotore comunica ogni modifica della documentazione all’Istituto.34
 1bis Il promotore informa l’Istituto in merito a modifiche essenziali del protocollo
 
 della sperimentazione decise dopo l’inizio della sperimentazione clinica, indicando
 segnatamente i motivi e il contenuto delle modifiche, e incarica lo sperimentatore di
-ottenere l’approvazione della competente commissione d’etica.34
+ottenere l’approvazione della competente commissione d’etica.35
 2 Sono considerate essenziali segnatamente le modifiche che:
 
 a.
@@ -621,14 +629,13 @@ influiscono sugli altri parametri valutati dalla commissione d’etica.
 
 commissione d’etica esprime il suo parere in merito alle modifiche entro
 30 giorni dall’ottenimento della domanda.
-
 4 Se la commissione d’etica approva le modifiche e l’Istituto non vi si oppone entro
 
 30 giorni dal loro ricevimento, il promotore esegue la sperimentazione clinica
-secondo il protocollo modificato.35 In caso contrario, il promotore modifica il protocollo tenendo conto delle obiezioni oppure rinuncia alle modifiche proposte.
-33
+secondo il protocollo modificato.36 In caso contrario, il promotore modifica il protocollo tenendo conto delle obiezioni oppure rinuncia alle modifiche proposte.
 34
 35
+36
 
 Introdotto dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Originario cpv. 1.
@@ -641,7 +648,6 @@ Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Sostanze terapeutiche
 
 5 Se il promotore apporta al protocollo modifiche minori, diverse da quelle di cui al
-
 capoverso 2, lo sperimentatore le notifica alla commissione d’etica.
 6 Ogni modifica di una sperimentazione clinica sottoposta all’obbligo di autorizza-
 
@@ -658,8 +664,8 @@ Misure di sicurezza
 bili di mettere in pericolo la sicurezza dei soggetti dello studio, il promotore e lo
 sperimentatore prendono immediatamente le misure di sicurezza necessarie per proteggere i soggetti dello studio dai pericoli imminenti.
 2 Il promotore informa immediatamente l’Istituto in merito alla nuova situazione; lo
-sperimentatore ne informa la commissione d’etica.
 
+sperimentatore ne informa la commissione d’etica.
 Art. 21
 
 Notificazione della fine o dell’interruzione della sperimentazione
@@ -668,12 +674,13 @@ clinica
 1 La fine della sperimentazione clinica è notificata entro 90 giorni; il promotore la
 
 notifica all’Istituto, lo sperimentatore alla commissione d’etica.
+
 2 In caso di interruzione della sperimentazione clinica il termine per la notificazione
 
 è di 15 giorni. Nella notificazione sono indicati chiaramente i motivi dell’interruzione.
-3 Lo sperimentatore presenta un rapporto finale all’Istituto entro sei mesi dall’in-
 
-terruzione o dalla conclusione della sperimentazione clinica.36
+3 Lo sperimentatore presenta un rapporto finale all’Istituto entro sei mesi dall’interruzione o dalla conclusione della sperimentazione clinica.37
+
 Art. 22
 
 Notificazione di eventi avversi che si verificano durante le
@@ -695,7 +702,7 @@ promotore entro i termini previsti dal protocollo.
 
 motore e alla competente commissione d’etica tutte le informazioni supplementari
 richieste.
-36
+37
 
 10
 
@@ -706,8 +713,8 @@ Sperimentazioni cliniche con agenti terapeutici
 812.214.2
 
 4 Il promotore tiene un registro di tutti gli eventi avversi che gli sono notificati dallo
-
 sperimentatore. Su richiesta presenta il registro all’Istituto.
+
 Art. 23
 
 Notificazione di reazioni avverse serie da medicamenti
@@ -719,7 +726,6 @@ notifica all’Istituto il più presto possibile, ma al più tardi entro sette g
 constatazione; entro lo stesso termine, lo sperimentatore lo notifica alla commissione
 d’etica.
 2 Ogni altro evento avverso serio di cui si presume che sia dovuto a una reazione
-
 avversa da medicamenti è notificato il più presto possibile, ma al più tardi entro
 15 giorni dalla constatazione.
 3 Trattandosi
@@ -734,8 +740,8 @@ elenco annuale di tutte le reazioni avverse da medicamenti e degli eventi avvers
 cui ai capoversi 1 e 2 e presentano un rapporto annuale in merito alla sicurezza dei
 soggetti dello studio.
 5 Il promotore è inoltre tenuto ad annunciare all’UFSP, entro il termine di cui al
+capoverso 2, reazioni avverse seria da radiofarmaci.38
 
-capoverso 2, reazioni avverse seria da radiofarmaci.37
 Art. 24
 
 Notificazione di eventi gravi nell’impiego di dispositivi medici
@@ -746,27 +752,27 @@ e alla competente commissione d’etica gli eventi riconducibili all’applicazi
 dispositivi medici non conformi, all’applicazione di dispositivi medici al di fuori del
 loro scopo previsto o a un intervento legato alla sperimentazione, che hanno provocato, o avrebbero potuto provocare, la morte o gravi lesioni alla salute dei pazienti,
 degli utilizzatori o di terzi. Il promotore notifica l’Istituto; lo sperimentatore notifica
-la commissione d’etica.38
+la commissione d’etica.39
 2 Per tutta la durata della sperimentazione clinica, il promotore e lo sperimentatore
 
 presentano all’Istituto rispettivamente alla competente commissione d’etica un
 elenco annuale di tutti gli eventi di cui al capoverso 1 e presentano un rapporto
 annuale in merito alla sicurezza dei soggetti dello studio.
-Art. 2539
+Art. 2540
 
 Obbligo di conservazione
 
 1 Il promotore conserva tutte le informazioni relative alla sperimentazione clinica
 
 fino alla data di scadenza dell’ultimo lotto fornito del prodotto in sperimentazione o
-37
 38
 39
+40
 
-Introdotto dal n. II 3 dell'O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-Nuovo testo giusta il n. II dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+Introdotto dal n. II 3 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+Nuovo testo giusta il n. II dell’O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
-Nuovo testo giusta il n. II dell'O del 24 mar. 2010, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. II dell’O del 24 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1215).
 
 11
@@ -791,10 +797,11 @@ Direttive sul regime di autorizzazione e di notificazione
 
 documentazione; a tale scopo tiene conto delle norme internazionali armonizzate in
 questo campo.
+
 2 Per le sperimentazioni cliniche di cui all’articolo 16, l’Istituto, l’UFSP e l’UFAM
 
 emanano direttive congiunte sulla valutazione del rischio per l’uomo e per l’ambiente.
-Art. 26a40
+Art. 26a41
 
 Trattamento di dati personali
 
@@ -813,7 +820,7 @@ b.
 i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 valutare sperimentazioni cliniche.
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199241 sulla protezione dei dati.
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199242 sulla protezione dei dati.
 
 Sezione 7: Ispezioni, misure amministrative e informazione dei Cantoni
 Art. 27
@@ -823,14 +830,15 @@ Ispezioni e misure amministrative
 1 L’Istituto può in ogni momento eseguire o far eseguire ispezioni presso i promoto-
 
 ri, le organizzazioni di ricerca a contratto e i centri di sperimentazione, le strutture e
-i laboratori e accedere a tutta la documentazione e ai dati concernenti la sperimentazione clinica.42 Ne informa le autorità cantonali. Queste possono partecipare
+i laboratori e accedere a tutta la documentazione e ai dati concernenti la sperimentazione clinica.43 Ne informa le autorità cantonali. Queste possono partecipare
 all’ispezione.
+
 2 L’Istituto può sospendere la sperimentazione clinica, vincolarne l’esecuzione a
 
 oneri e condizioni o vietarla se:
-40
 41
 42
+43
 
 12
 
@@ -842,7 +850,7 @@ Sperimentazioni cliniche con agenti terapeutici
 
 812.214.2
 
-a.43 vi sono motivi per ritenere che i requisiti per l’esecuzione delle sperimentazioni cliniche non sono soddisfatti, che la documentazione di cui all’articolo
+a.44 vi sono motivi per ritenere che i requisiti per l’esecuzione delle sperimentazioni cliniche non sono soddisfatti, che la documentazione di cui all’articolo
 14 è stata modificata senza notificazione o che la sperimentazione non è
 eseguita conformemente alla documentazione;
 b.
@@ -915,7 +923,7 @@ Organizzazione
 membri. Notificano i membri all’Istituto. Possono dichiarare competente una commissione d’etica di un altro Cantone.
 2 Disciplinano il finanziamento delle commissioni d’etica.
 
-43
+44
 
 Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 
@@ -926,9 +934,9 @@ Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Sostanze terapeutiche
 
 3 Provvedono alla formazione e al perfezionamento dei membri delle commissioni
+
 d’etica. L’Istituto appoggia i Cantoni in tale ambito e trasmette ai membri delle
 commissioni d’etica informazioni specifiche.
-
 Art. 30
 
 Composizione
@@ -938,18 +946,20 @@ Composizione
 disponga dell’esperienza e delle qualifiche necessarie per esaminare e valutare le
 sperimentazioni cliniche dal punto di vista scientifico, medico ed etico.
 2 Ogni commissione etica si compone di almeno tre medici con provata esperienza
+
 nella valutazione dell’efficacia e della sicurezza di agenti terapeutici o
 nell’esecuzione di sperimentazioni cliniche nonché di almeno tre persone non medici con esperienza negli ambiti etico, sociale o giuridico. Un membro di ogni commissione d’etica deve essere una persona con esperienza in biometria. Almeno un
 membro della commissione deve essere indipendente dall’istituzione che esegue la
 sperimentazione clinica.
+
 3 Nella scelta della composizione delle commissioni d’etica si provvede affinché
 
 siano adeguatamente rappresentate persone di entrambi i sessi nonché persone che
 non esercitano una professione nell’ambito della sanità.
 4 Le commissioni d’etica possono chiedere il parere di periti. Una commissione è
-
 tenuta a chiedere il parere di periti nei casi in cui non dispone delle conoscenze specifiche per la valutazione di una sperimentazione clinica. I periti non hanno diritto di
 voto.
+
 Art. 31
 
 Requisiti dei membri
@@ -963,7 +973,7 @@ delle conoscenze necessarie per valutare l’idoneità degli sperimentatori, le
 strutture, i protocolli delle sperimentazioni, la scelta dei soggetti dello studio
 e le misure per garantire la confidenzialità;
 
-abis.44 devono frequentare un corso introduttivo in vista dei compiti della commissione d’etica e perfezionarsi continuamente in tal senso;
+abis.45 devono frequentare un corso introduttivo in vista dei compiti della commissione d’etica e perfezionarsi continuamente in tal senso;
 b.
 
 sono indipendenti dagli sperimentatori e dai promotori;
@@ -982,7 +992,7 @@ membri e la composizione è equilibrata ai sensi dell’articolo 30.
 2 Un membro di una commissione d’etica si astiene se lui stesso o una persona a lui
 
 vicina è materialmente o personalmente implicato.
-44
+45
 
 14
 
@@ -1009,6 +1019,7 @@ Regolamento
 1 Ogni commissione d’etica emana un regolamento sul suo funzionamento e sulla
 
 forma delle sue decisioni.
+
 2 Il regolamento è sottoposto al Cantone.
 3 Il Cantone pubblica il regolamento unitamente a un elenco dei membri e della loro
 
@@ -1019,7 +1030,7 @@ Art. 35
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 199645 concernente gli studi clinici con prodotti immunobiologici è abrogata.
+L’ordinanza del 26 giugno 199646 concernente gli studi clinici con prodotti immunobiologici è abrogata.
 Art. 36
 
 Diritto transitorio
@@ -1027,6 +1038,7 @@ Diritto transitorio
 1 Entro un anno dall’entrata in vigore della presente ordinanza i Cantoni notificano
 
 all’Istituto le commissioni d’etica da essi nominate o riconosciute.
+
 2 Alle sperimentazioni cliniche iniziate prima dell’entrata in vigore della presente
 
 ordinanza si applica il diritto previgente.
@@ -1036,7 +1048,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-45
+46
 
 [RU 1996 2342]
 
