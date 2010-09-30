@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/622"
 title: "Ordinanza del 1° settembre 2004 concernente il coordinamento dei trasporti in caso di sinistro (OCTS)"
 short: "OCTS"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/622/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-622-20041001-it-pdf-a.pdf"
+version: "2010-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/622/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-622-20101001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ caso di sinistro
 520.16
 
 (OCTS)
-del 1° settembre 2004 (Stato 21 settembre 2004)
+del 1° settembre 2004 (Stato 1° ottobre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 19951;
@@ -69,9 +69,18 @@ RS 520.1
 1
 
 520.16
-Art. 5
 
 Protezione della popolazione e protezione civile
+
+3 Per coordinare e armonizzare le misure di prevenzione e di gestione degli eventi,
+
+sono a disposizione dell’organo direttivo CTS imprese guida che gli forniscono
+conoscenze specifiche e prestazioni.3
+
+4 Le imprese guida dei trasporti pubblici coordinano e armonizzano le misure da
+
+adottare per prevenire e gestire gli eventi a livello operativo.4
+Art. 5
 
 Compiti
 
@@ -106,6 +115,11 @@ Art. 6
 Composizione dell’organo direttivo CTS
 
 1 Nell’organo direttivo CTS sono rappresentati, ognuno con un membro:
+
+3
+4
+
+2
 
 a.
 
@@ -143,35 +157,32 @@ i.
 
 la Conferenza dei direttori cantonali di giustizia e polizia (CDCGP);
 
-j.
+j.5
 
-la Conferenza svizzera dei direttori delle pubbliche costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA);
+la Conferenza svizzera dei direttori delle pubbliche costruzioni, della pianificazione del territorio e dell’ambiente (DCPA);
+
+Introdotto dal n. I dell’O del 25 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3827).
+Introdotto dal n. I dell’O del 25 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3827).
+
+Coordinamento dei trasporti in caso di sinistro
 
 k.
 
 la Conferenza dei direttori cantonali dei trasporti pubblici (CTP);
 
-l.
+l.6
 
-la FFS SA;
+la FFS SA (impresa guida per i trasporti pubblici su ferrovia);
 
-m. la Posta Svizzera.
-2 Gli
+520.16
 
-organi rappresentati nell’organo direttivo CTS designano i propri membri
+m.7 AutoPostale Svizzera SA (impresa guida per i trasporti pubblici su strada).
+2 Gli organi rappresentati nell’organo direttivo CTS designano i propri membri
 d’intesa con il presidente dell’organo direttivo.
-
 3 I membri di cui al capoverso 1 lettere a–d ed f devono appartenere alla direzione
 
 della propria unità organizzativa.
-
-2
-
-Coordinamento dei trasporti in caso di sinistro
-
 Art. 7
-
-520.16
 
 Direzione del CTS
 
@@ -213,6 +224,17 @@ Art. 9
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2004.
+
+5
+6
+7
+
+Nuovo testo giusta il n. I dell’O del 25 ago. 2010, in vigore dal 1° ott. 2010
+(RU 2010 3827).
+Nuovo testo giusta il n. I dell’O del 25 ago. 2010, in vigore dal 1° ott. 2010
+(RU 2010 3827).
+Nuovo testo giusta il n. I dell’O del 25 ago. 2010, in vigore dal 1° ott. 2010
+(RU 2010 3827).
 
 3
 
