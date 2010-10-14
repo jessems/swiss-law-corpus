@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100928-fr-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 28 septembre 2010)
+du 16 mai 2007 (Etat le 15 octobre 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -216,12 +216,13 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire
 (JO L 73 du 20.3.2010, p. 1)
-rectifié par le rectificatif au règlement (UE) no 206/2010 de la
-Commission du 12 mars 2010 établissant des listes des pays
+modifié en dernier lieu par le règlement (UE) no 810/2010 de la
+Commission du 15 septembre 2010 portant modification du
+règlement (UE) no 206/2010 établissant des listes des pays
 tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
 certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
 vétérinaire
-(JO L 146 du 11.6.2010, p. 1)
+(JO L 243 du 16.9.2010, p. 16)
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -233,6 +234,7 @@ l’annexe de la décision 2007/453/CE de la Commission en ce
 qui concerne le statut du Chili, de la Colombie et du Japon à
 l’égard de l’ESB
 (JO L 295 du 12.11.2009, p. 11)
+Décision 2004/432/CE de la Commission du 29 avril 2004
 
 15
 
@@ -248,8 +250,9 @@ du 10 déc. 2009 (RO 2009 6853), du 16 fév. 2010 (RO 2010 671), du 30 mars 2010
 (RO 2010 1441), du 3 mai 2010 (RO 2010 1875), du 15 juin 2010 (RO 2010 2797),
 du 21 juin 2010 (RO 2010 2859), du 28 juin 2010 (RO 2010 2981), du 15 juillet 2010
 (RO 2010 3321), du 20 juillet 2010 (RO 2010 3323), du 16 août 2010 (RO 2010 3567),
-du 31 août 2010 (RO 2010 3851), du 9 sept. 2010 (RO 2010 4049) et du 14 sept. 2010,
-en vigueur depuis le 28 sept. 2010 (RO 2010 4053).
+du 31 août 2010 (RO 2010 3851), du 9 sept. 2010 (RO 2010 4049), du 23 sept. 2010
+(RO 2010 4439), du 14 sept. 2010 (RO 2010 4053) et du 13 oct. 2010, en vigueur depuis
+le 15 oct. 2010 (RO 2010 4801).
 
 Ordonnance sur les contrôles OITE
 
@@ -259,7 +262,6 @@ Catégorie
 
 Texte législatif communautaire
 
-Décision 2004/432/CE de la Commission du 29 avril 2004
 concernant l’approbation des plans de surveillance des résidus
 présentés par les pays tiers conformément à la directive
 96/23/CE du Conseil
@@ -602,8 +604,6 @@ crustacés d’aquaculture,
 produits de ces animaux et
 animaux aquatiques ornementaux
 
-10
-
 Règlement (CE) no 1251/2008 de la Commission du
 12 décembre 2008 portant application de la directive
 2006/88/CE du Conseil en ce qui concerne les conditions et les
@@ -636,9 +636,36 @@ Commission du 11 juin 2010 modifiant l’annexe de la décision
 directive 96/23/CE du Conseil
 (JO L 147 du 12.6.2010, p. 5)
 
+16. produits de la pêche,
+mollusques bivalves,
+échinodermes, tuniciers,
+gastéropodes marins destinés
+à l’alimentation humaine
+
+Décision 2006/766/CE de la Commission du 6 novembre 2006
+établissant les listes des pays tiers et territoires en provenance
+desquels l’importation de mollusques bivalves,
+d’échinodermes, de tuniciers, de gastéropodes marins et
+de produits de la pêche est autorisée, JO L 320 du 18.11.2006,
+p. 53
+modifiée en dernier lieu par la Décision 2010/602/UE de la
+Commission du 6 octobre 2010 modifiant l’annexe II de la
+décision 2006/766/CE concernant les mentions relatives à la
+
+10
+
 Ordonnance sur les contrôles OITE
 
+Catégorie
+
 916.443.106
+
+Texte législatif communautaire
+
+Serbie dans la liste des pays tiers et territoires en provenance
+desquels l’importation des produits de la pêche destinés à
+l’alimentation humaine est autorisée, JO L 264 du 7.10.2010,
+p. 17
 
 2. Entreprises de pays tiers autorisées
 Catégorie
@@ -689,6 +716,16 @@ douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
 
+11
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 5. boyaux d’animaux
 
 Décision 1999/120/CE de la Commission du 27 janvier 1999
@@ -703,21 +740,11 @@ la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
-
-11
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 6. produits d’origine animale
 destinés à la consommation
 humaine
@@ -762,6 +789,17 @@ Décision 97/467/CE de la Commission du 7 juillet 1997
 en provenance desquels les Etats membres autorisent les
 importations de viandes de lapin et de gibier d’élevage
 (JO L 199 du 26.7.1997, p. 57)
+
+12
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -773,17 +811,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-12
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 9. viandes de gibier sauvage
 
 Décision 97/468/CE de la Commission du 7 juillet 1997
@@ -831,6 +858,17 @@ Décision 97/569/CE de la Commission du 16 juillet 1997
 en provenance desquels les Etats membres autorisent les
 importations de produits à base de viande
 (JO L 234 du 26.8.1997, p. 16)
+
+13
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -842,17 +880,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-13
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
 12. lait
 
 Décision 97/252/CE de la Commission du 25 mars 1997
@@ -899,6 +926,17 @@ sperme, ainsi qu’aux conditions de certification
 (JO L 320 du 5.12.2009, p. 12)
 
 15. ...
+
+14
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
 16. produits de la pêche et
 de l’aquaculture
 
@@ -916,17 +954,6 @@ animaux d’aquaculture
 (JO L 337 du 16.12.2008, p. 94)
 
 18. et 19. ...
-
-14
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 20. sperme, ovules et
 embryons d’ovins et de
 caprins
@@ -950,16 +977,16 @@ proboscidiens; abeilles et
 bourdons
 
 Directive 2004/68/CE du Conseil du 26 avril 2004 établissant
-les règles de police sanitaire relatives à l’importation et au
-transit, dans la Communauté, de certains ongulés vivants,
+les règles de police sanitaire relatives à l’importation et
+au transit, dans la Communauté, de certains ongulés vivants,
 modifiant les directives 90/426/CEE et 92/65/CEE et
 abrogeant la directive 72/462/CEE
 (JO L 139 du 30.4.2004, p. 320)
-rectifiée par le rectificatif à la directive 2004/68/CE du Conseil
-du 26 avril 2004 établissant les règles de police sanitaire
-relatives à l’importation et au transit, dans la Communauté, de
-certains ongulés vivants, modifiant les directives 90/426/CEE
-et 92/65/CEE et abrogeant la directive 72/462/CEE
+rectifiée par le rectificatif à la directive 2004/68/CE du
+Conseil du 26 avril 2004 établissant les règles de police
+sanitaire relatives à l’importation et au transit, dans la Communauté, de certains ongulés vivants, modifiant les directives
+90/426/CEE et 92/65/CEE et abrogeant la directive
+72/462/CEE
 (JO L 226 du 25.6.2004, p. 128)
 Règlement (UE) no 206/2010 de la Commission du 12 mars
 2010 établissant des listes des pays tiers, territoires ou parties
@@ -968,12 +995,27 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire
 (JO L 73 du 20.3.2010, p. 1)
-rectifié par le rectificatif au règlement (UE) no 206/2010 de la
-Commission du 12 mars 2010 établissant des listes des pays
-tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
-certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
-vétérinaire
-(JO L 146 du 11.6.2010, p. 1)
+modifié en dernier lieu par le règlement (UE) no 810/2010 de
+la Commission du 15 septembre 2010 portant modification du
+règlement (UE) no 206/2010 établissant des listes des pays
+tiers, territoires ou parties de pays tiers ou territoires en
+
+15
+
+916.443.106
+
+Catégorie
+
+2. équidés
+
+Agriculture
+
+Texte législatif communautaire
+
+provenance desquels l’introduction dans l’Union européenne
+de certains animaux et viandes fraîches est autorisée, et
+définissant les exigences applicables en matière de certification vétérinaire
+(JO L 243 du 16.9.2010, p. 16)
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies
@@ -981,23 +1023,11 @@ spongiformes transmissibles
 (JO L 147 du 31.5.2001, p. 1)
 modifié en dernier lieu par le règlement (CE) no 220/2009 du
 Parlement Européen et du Conseil du 11 mars 2009 modifiant
-le règlement (CE) no 999/2001, fixant les règles pour la prévention, le contrôle et l’éradication de certaines
+le règlement (CE) no 999/2001, fixant les règles pour la
+prévention, le contrôle et l’éradication de certaines
 encéphalopathies en ce qui concerne les compétences
 d’exécution conférées à la Commission
 (JO L 87 du 31.3.2009, p. 155)
-
-15
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
-2. équidés
-
 Directive 2009/156/CE du Conseil du 30 novembre 2009
 relative aux conditions de police sanitaire régissant les mouvements d’équidés et les importations d’équidés en provenance
 des pays tiers
@@ -1019,7 +1049,8 @@ Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
 qui concerne l’admission temporaire, la réadmission après
 exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
+ainsi que l’importation de sperme de l’espèce équine en
+provenance de certaines parties d’Égypte
 (JO L 220 du 21.8.2010, p. 74)
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
@@ -1035,27 +1066,9 @@ manifestations culturelles
 Décision 93/195/CEE de la Commission du 2 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour la réadmission de chevaux enregistrés en vue des
-courses, de la compétition et de manifestations culturelles après
-exportation temporaire
+courses, de la compétition et de manifestations culturelles
+après exportation temporaire
 (JO L 86 du 6.4.1993, p. 1)
-modifiée en dernier lieu par la décision 2010/463/UE de la
-Commission du 20 août 2010 modifiant les décisions
-92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
-qui concerne l’admission temporaire, la réadmission après
-exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
-(JO L 220 du 21.8.2010, p. 74)
-
-5. équidés de boucherie
-
-Décision 93/196/CEE de la Commission du 5 février 1993,
-relative aux conditions sanitaires et à la certification sanitaire
-requises pour les importations d’équidés de boucherie
-(JO L 86 du 6.4.1993, p. 7)
-modifiée en dernier lieu par le règlement (CE) no 1792/2006
-de la Commission du 23 octobre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de
-la libre circulation des marchandises, de la libre circulation
 
 16
 
@@ -1067,12 +1080,32 @@ Catégorie
 
 Texte législatif communautaire
 
-des personnes, de la politique de la concurrence, de
-l’agriculture (législation vétérinaire et phytosanitaire), de la
-pêche, de la politique des transports, de la fiscalité, des
-statistiques, de la politique sociale et de l’emploi, de
-l’environnement, de l’union douanière et des relations extérieures, en raison de l’adhésion de la Bulgarie et de la Roumanie
+modifiée en dernier lieu par la décision 2010/463/UE de la
+Commission du 20 août 2010 modifiant les décisions
+92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
+qui concerne l’admission temporaire, la réadmission après
+exportation temporaire et l’importation de chevaux enregistrés
+ainsi que l’importation de sperme de l’espèce équine en
+provenance de certaines parties d’Égypte
+(JO L 220 du 21.8.2010, p. 74)
+5. équidés de boucherie
+
+Décision 93/196/CEE de la Commission du 5 février 1993,
+relative aux conditions sanitaires et à la certification sanitaire
+requises pour les importations d’équidés de boucherie
+(JO L 86 du 6.4.1993, p. 7)
+modifiée en dernier lieu par le règlement (CE) no 1792/2006
+de la Commission du 23 octobre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de
+la libre circulation des marchandises, de la libre circulation des
+personnes, de la politique de la concurrence, de l’agriculture
+(législation vétérinaire et phytosanitaire), de la pêche, de la
+politique des transports, de la fiscalité, des statistiques, de la
+politique sociale et de l’emploi, de l’environnement, de
+l’union douanière et des relations extérieures, en raison de
+l’adhésion de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 6. équidés enregistrés;
 équidés d’élevage et
 de rente
@@ -1087,7 +1120,8 @@ Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
 qui concerne l’admission temporaire, la réadmission après
 exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte
+ainsi que l’importation de sperme de l’espèce équine en
+provenance de certaines parties d’Égypte
 (JO L 220 du 21.8.2010, p. 74)
 
 7. ...
@@ -1109,27 +1143,28 @@ matière de certification vétérinaire
 (JO L 226 du 23.8.2008, p. 1)
 
 modifié en dernier lieu par le règlement (CE) no 332/2010 de
-la Commission du 22 avril 2010 modifiant les données relatives à Israël dans la liste de pays tiers, de territoires, de zones
-ou de compartiments figurant à l’annexe I du règlement (CE)
-no 798/2008
-(JO L 102 du 23.4.2010, p. 10)
-Décision 2009/494/CE de la Commission du 25 juin 2009
-concernant certaines mesures de protection contre l’influenza
-aviaire hautement pathogène du sous-type H5N1 en Croatie
-et en Suisse
-(JO L 166 du 27.6.2009, p. 74)
-9. à 12. ...
+la Commission du 22 avril 2010 modifiant les données relati-
 
 17
 
 916.443.106
 
-Agriculture
-
 Catégorie
+
+Agriculture
 
 Texte législatif communautaire
 
+ves à Israël dans la liste de pays tiers, de territoires, de zones
+ou de compartiments figurant à l’annexe I du règlement (CE)
+no 798/2008
+(JO L 102 du 23.4.2010, p. 10)
+Décision 2009/494/CE de la Commission du 25 juin 2009
+concernant certaines mesures de protection contre l’influenza
+aviaire hautement pathogène du sous-type H5N1 en Croatie et
+en Suisse
+(JO L 166 du 27.6.2009, p. 74)
+9. à 12. ...
 13. embryons de bovin
 
 Décision 2006/168/CE de la Commission du 4 janvier 2006
@@ -1148,9 +1183,9 @@ l’importation d’embryons de bovins dans la Communauté
 domestiques de l’espèce
 bovine
 
-Décision 2004/639/CE de la Commission du 6 septembre
-2004 établissant les conditions d’importation de sperme
-d’animaux domestiques de l’espèce bovine
+Décision 2004/639/CE de la Commission du 6 septembre 2004
+établissant les conditions d’importation de sperme d’animaux
+domestiques de l’espèce bovine
 (JO L 292 du 15.09.2004, p. 21)
 modifiée en dernier lieu par la Décision 2008/120/CE de la
 Commission du 7 février 2008 modifiant l’annexe D de la
@@ -1173,17 +1208,27 @@ sperme, ainsi qu’aux conditions de certification
 
 Décision 2010/471/UE de la Commission du 26 août 2010
 relative aux importations de sperme, d’ovules et d’embryons
-d’équidés dans l’Union en ce qui concerne les listes des stations et des centres de collecte et de stockage de sperme et des
-équipes de collecte et de production d’embryons ainsi que les
-conditions de certification
+d’équidés dans l’Union en ce qui concerne les listes des
+stations et des centres de collecte et de stockage de sperme et
+des équipes de collecte et de production d’embryons ainsi que
+les conditions de certification
 (JO L 228 du 31.8.2010, p. 52)
 
 17 ...
+
+18
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
 18. échanges et importations
 d’animaux, de spermes,
 d’ovules et d’embryons
-
-18
 
 Directive 92/65/CEE du Conseil du 13 juillet 1992, définissant
 les conditions de police sanitaire régissant les échanges et les
@@ -1196,21 +1241,13 @@ directive 90/425/CEE
 modifiée en dernier lieu par la Décision 2010/270/UE de la
 Commission du 6 mai 2010 modifiant la première et la
 deuxième partie de l’annexe E de la directive 92/65/CEE du
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif communautaire
-
-Conseil relatives aux modèles des certificats sanitaires pour
-les animaux provenant des exploitations et pour les abeilles et
-les bourdons
+Conseil relatives aux modèles des certificats sanitaires pour les
+animaux provenant des exploitations et pour les abeilles et les
+bourdons
 (JO L 118 du 12.5.2010, p. 56 )
-19. oiseaux, à l’exclusion
-des volailles
+
+19. oiseaux, à l’exclusion des
+volailles
 
 Règlement (CE) no 318/2007 de la Commission du
 23 mars 2007 fixant les conditions de police sanitaire
@@ -1220,13 +1257,14 @@ applicables
 (JO L 84 du 24.3.2007, p. 7)
 modifié en dernier lieu par le règlement (UE) no 239/2010 de
 la Commission du 22 mars 2010 modifiant le règlement (CE)
-no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté et les conditions de quarantaine qui leur sont applicables
+no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
+et les conditions de quarantaine qui leur sont applicables
 (JO L 75 du 23.3.2010, p. 18)
-Décision 2007/25/CE de la Commission du 22 décembre
-2006 relative à certaines mesures de protection en relation
-avec l’influenza aviaire hautement pathogène et
-l’introduction dans la Communauté d’oiseaux de compagnie
-accompagnant leur propriétaire
+Décision 2007/25/CE de la Commission du 22 décembre 2006
+relative à certaines mesures de protection en relation avec
+l’influenza aviaire hautement pathogène et l’introduction dans
+la Communauté d’oiseaux de compagnie accompagnant leur
+propriétaire
 (JO L 8 du 13.1.2007, p. 29)
 modifiée en dernier lieu par la décision 2009/818/CE de la
 Commission du 6 novembre 2009 modifiant les décisions
@@ -1240,11 +1278,21 @@ d’application
 Décision 2005/64/CE de la Commission du 26 janvier 2005
 portant modalités d’application de la directive 92/65/CEE en
 ce qui concerne les conditions d’importation des chats, chiens
-ou furets destinés à des organismes, instituts ou centres
-agréés
+ou furets destinés à des organismes, instituts ou centres agréés
 (JO L 27 du 29.1.2005, p. 48)
 
 21. ...
+
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 22. viandes de lapins
 d’élevage, de léporidés
 sauvages et de mammifères
@@ -1268,40 +1316,30 @@ Décision 2007/777/CE de la Commission du
 29 novembre 2007 établissant les conditions sanitaires et de
 police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
-
-19
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 d’estomacs, vessies et boyaux traités destinés à la
 consommation humaine en provenance de pays tiers et
 abrogeant la décision 2005/432/CE
 (JO L 312 du 30.11.2007, p. 49)
 modifiée en dernier lieu par la décision 2009/864/CE de la
 Commission du 30 novembre 2009 modifiant la décision
-2007/777/CE de la Commission en ce qui concerne les
-importations vers la Communauté de lanières de viande
-séchée provenant d’Uruguay et de certaines parties d’Afrique
-du Sud
+2007/777/CE de la Commission en ce qui concerne les importations vers la Communauté de lanières de viande séchée
+provenant d’Uruguay et de certaines parties d’Afrique du Sud
 (JO L 314 du 1.12.2009, p. 97)
+
 24. préparations de viandes
 
-Décision 2000/572/CE de la Commission du 8 septembre
-2000 définissant les conditions de police sanitaire, les conditions sanitaires et la certification vétérinaire pour les importations de viandes hachées et de préparations de viandes en
-provenance de pays tiers et abrogeant la décision 97/29/CE
+Décision 2000/572/CE de la Commission du 8 septembre 2000
+définissant les conditions de police sanitaire, les conditions
+sanitaires et la certification vétérinaire pour les importations de
+viandes hachées et de préparations de viandes en provenance
+de pays tiers et abrogeant la décision 97/29/CE
 (JO L 240 du 23.9.2000, p. 19)
 modifiée en dernier lieu par la décision 2008/592/CE de la
 Commission du 3 juillet 2008 modifiant la décision
 2000/572/CE définissant les conditions de police sanitaire,
-les conditions sanitaires et la certification vétérinaire requises
-à l’importation dans la Communauté de préparations à base
-de viandes en provenance de pays tiers
+les conditions sanitaires et la certification vétérinaire requises à
+l’importation dans la Communauté de préparations à base de
+viandes en provenance de pays tiers
 (JO L 190 du 18.7.2008, p. 27)
 
 24a. gélatine destinée à la
@@ -1316,20 +1354,31 @@ Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application
 relatives à certains produits régis par le règlement (CE)
 no 853/2004 du Parlement européen et du Conseil et à
-l’organisation des contrôles officiels prévus par les règlements (CE) no 854/2004 du Parlement européen et du Conseil
-et (CE) no 882/2004 du Parlement européen et du Conseil,
-portant dérogation au règlement (CE) no 852/2004 du
+l’organisation des contrôles officiels prévus par les règlements
+(CE) no 854/2004 du Parlement européen et du Conseil et (CE)
+no 882/2004 du Parlement européen et du Conseil, portant
+dérogation au règlement (CE) no 852/2004 du
 Parlement européen et du Conseil et modifiant les règlements
 (CE) no 853/2004 et (CE) no 854/2004
 (JO L 338 du 22.12.2005, p. 27)
-modifié en dernier lieu par le règlement (CE) no 1250/2008
-de la Commission du 12 décembre 2008 modifiant le règlement (CE) no 2074/2005 en ce qui concerne les exigences de
-certification applicables à l’importation des produits de la
-pêche ainsi que des mollusques bivalves, échinodermes,
-tuniciers et gastéropodes marins vivants destinés à la
-consommation humaine
-(JO L 337 du 16.12.2008, p. 31)
+modifié en dernier lieu par le règlement (CE) no 1250/2008 de
+la Commission du 12 décembre 2008 modifiant le règlement
+(CE) no 2074/2005 en ce qui concerne les exigences de certification applicables à l’importation des produits de la pêche
 
+20
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
+ainsi que des mollusques bivalves, échinodermes, tuniciers et
+gastéropodes marins vivants destinés à la consommation
+humaine
+(JO L 337 du 16.12.2008, p. 31)
 25. lait
 
 Règlement (UE) no 605/2010 de la Commission du 2 juillet
@@ -1338,16 +1387,6 @@ ainsi que les exigences en matière de certification vétérinaire
 pour l’introduction dans l’Union européenne de lait cru et de
 produits laitiers destinés à la consommation humaine
 (JO L 175 du 10.7.2010, p. 1)
-
-20
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
 
 26. boyaux d’animaux
 
@@ -1370,8 +1409,9 @@ du Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine
 (JO L 273 du 10.10.2002, p. 1)
-modifié en dernier lieu par le règlement (UE) no 790/2010 de la
-Commission du 7 septembre 2010 modifiant les annexes VII,
+modifié en dernier lieu par le règlement (UE) no 790/2010 de
+la Commission du 7 septembre 2010 modifiant les annexes
+VII,
 X et XI du règlement (CE) no 1774/2002 du Parlement européen et du Conseil établissant des règles sanitaires applicables
 aux sous-produits animaux non destinés à la consommation
 humaine
@@ -1389,6 +1429,17 @@ l’égard de l’ESB
 (JO L 295 du 12.11.2009, p. 11)
 
 28. ...
+
+21
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 29. poissons, mollusques
 crustacés d’aquaculture et
 produits de ces animaux et
@@ -1396,26 +1447,16 @@ animaux aquatiques ornementaux
 
 Règlement (CE) no 1251/2008 de la Commission du
 12 décembre 2008 portant application de la directive
-2006/88/CE du Conseil en ce qui concerne les conditions et
-les exigences de certification applicables à la mise sur le
-marché et à l’importation dans la Communauté d’animaux
-d’aquaculture et de produits issus de ces animaux et établissant une liste des espèces vectrices
+2006/88/CE du Conseil en ce qui concerne les conditions et les
+exigences de certification applicables à la mise sur le marché
+et à l’importation dans la Communauté d’animaux
+d’aquaculture et de produits issus de ces animaux et établissant
+une liste des espèces vectrices
 (JO L 337 du 16.12.2008, p. 41)
 modifié en dernier lieu par le règlement (UE) no 346/2010 de
 la Commission du 15 avril 2010 modifiant le règlement (CE)
 no 1251/2008 en ce qui concerne les exigences applicables à la
 mise sur le marché et à l’importation de lots d’animaux
-
-21
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 d’aquaculture destinés à des États membres ou parties d’États
 membres faisant l’objet de mesures nationales approuvées par
 la décision 2010/221/UE
@@ -1425,6 +1466,7 @@ Décision 2008/946/CE de la Commission du
 2006/88/CE du Conseil en ce qui concerne les exigences liées
 à la mise en quarantaine des animaux d’aquaculture
 (JO L 337 du 16.12.2008, p. 94)
+
 30. produits de la pêche et
 d’aquaculture, mollusques
 bivalves, échinodermes,
@@ -1435,21 +1477,23 @@ Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application
 relatives à certains produits régis par le règlement (CE)
 no 853/2004 du Parlement européen et du Conseil et à
-l’organisation des contrôles officiels prévus par les règlements (CE) no 854/2004 du Parlement européen et du Conseil
-et (CE) no 882/2004 du Parlement européen et du Conseil,
-portant dérogation au règlement (CE) no 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE)
+l’organisation des contrôles officiels prévus par les règlements
+(CE) no 854/2004 du Parlement européen et du Conseil et (CE)
+no 882/2004 du Parlement européen et du Conseil, portant
+dérogation au règlement (CE) no 852/2004 du Parlement
+européen et du Conseil et modifiant les règlements (CE)
 no 853/2004 et (CE) no 854/2004
 (JO L 338 du 22.12.2005, p. 27)
-modifié en dernier lieu par le règlement (CE) no 1250/2008
-de la Commission du 12 décembre 2008 modifiant le règlement (CE) no 2074/2005 en ce qui concerne les exigences de
-certification applicables à l’importation des produits de la
-pêche ainsi que des mollusques bivalves, échinodermes,
-tuniciers et gastéropodes marins vivants destinés à la
-consommation humaine
+modifié en dernier lieu par le règlement (CE) no 1250/2008 de
+la Commission du 12 décembre 2008 modifiant le règlement
+(CE) no 2074/2005 en ce qui concerne les exigences de certification applicables à l’importation des produits de la pêche
+ainsi que des mollusques bivalves, échinodermes, tuniciers et
+gastéropodes marins vivants destinés à la consommation
+humaine
 (JO L 337 du 16.12.2008, p. 31)
 Décision 2006/199/CE de la Commission du 22 février 2006
-fixant les conditions particulières d’importation des produits
-de la pêche originaires des Etats-Unis d’Amérique
+fixant les conditions particulières d’importation des produits de
+la pêche originaires des Etats-Unis d’Amérique
 (JO L 71 du 10.3.2006, p. 17)
 
 31. cuisses de grenouilles et
@@ -1459,29 +1503,32 @@ Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application
 relatives à certains produits régis par le règlement (CE)
 no 853/2004 du Parlement européen et du Conseil et à
-l’organisation des contrôles officiels prévus par les règlements (CE) no 854/2004 du Parlement européen et du Conseil
-et (CE) no 882/2004 du Parlement européen et du Conseil,
-portant dérogation au règlement (CE) no 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE)
-no 853/2004 et (CE) no 854/2004
-(JO L 338 du 22.12.2005, p. 27)
-modifié en dernier lieu par le règlement (CE) no 1250/2008
-de la Commission du 12 décembre 2008 modifiant le règlement (CE) no 2074/2005 en ce qui concerne les exigences de
-certification applicables à l’importation des produits de la
-pêche ainsi que des mollusques bivalves, échinodermes,
-tuniciers et gastéropodes marins vivants destinés à la
-consommation humaine
-(JO L 337 du 16.12.2008, p. 31)
+l’organisation des contrôles officiels prévus par les règlements
+(CE) no 854/2004 du Parlement européen et du Conseil et (CE)
+no 882/2004 du Parlement européen et du Conseil, portant
 
 22
 
 Ordonnance sur les contrôles OITE
 
-916.443.106
-
 Catégorie
+
+916.443.106
 
 Texte législatif communautaire
 
+dérogation au règlement (CE) no 852/2004 du Parlement
+européen et du Conseil et modifiant les règlements (CE)
+no 853/2004 et (CE) no 854/2004
+(JO L 338 du 22.12.2005, p. 27)
+modifié en dernier lieu par le règlement (CE) no 1250/2008 de
+la Commission du 12 décembre 2008 modifiant le règlement
+(CE) no 2074/2005 en ce qui concerne les exigences de
+certification applicables à l’importation des produits de la
+pêche ainsi que des mollusques bivalves, échinodermes,
+tuniciers et gastéropodes marins vivants destinés à la
+consommation humaine
+(JO L 337 du 16.12.2008, p. 31)
 32. sperme, ovules et
 embryons d’ovins et de
 caprins
@@ -1494,8 +1541,8 @@ Décision 2008/635/CE de la Commission du 22 juillet 2008
 établissant les listes des pays tiers, des centres de collecte de
 sperme et des équipes de collecte d’embryons en provenance
 desquels les importations de sperme, d’ovules et d’embryons
-des espèces ovine et caprine dans la Communauté sont autorisées, ainsi que les conditions de certification applicables à ces
-importations
+des espèces ovine et caprine dans la Communauté sont autorisées, ainsi que les conditions de certification applicables à
+ces importations
 (JO L 206 du 2.8.2008, p. 17)
 
 33. ...
@@ -1506,18 +1553,27 @@ Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application
 relatives à certains produits régis par le règlement (CE)
 no 853/2004 du Parlement européen et du Conseil et à
-l’organisation des contrôles officiels prévus par les règlements (CE) no 854/2004 du Parlement européen et du Conseil
-et (CE) no 882/2004 du Parlement européen et du Conseil,
-portant dérogation au règlement (CE) no 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE)
+l’organisation des contrôles officiels prévus par les règlements
+(CE) no 854/2004 du Parlement européen et du Conseil et (CE)
+no 882/2004 du Parlement européen et du Conseil, portant
+dérogation au règlement (CE) no 852/2004 du Parlement
+européen et du Conseil et modifiant les règlements (CE)
 no 853/2004 et (CE) no 854/2004
 (JO L 338 du 22.12.2005, p. 27)
-modifié en dernier lieu par le règlement (CE) no 1250/2008
-de la Commission du 12 décembre 2008 modifiant le règlement (CE) no 2074/2005 en ce qui concerne les exigences de
+modifié en dernier lieu par le règlement (CE) no 1250/2008 de
+la Commission du 12 décembre 2008 modifiant le règlement
+(CE) no 2074/2005 en ce qui concerne les exigences de
 certification applicables à l’importation des produits de la
 pêche ainsi que des mollusques bivalves, échinodermes,
 tuniciers et gastéropodes marins vivants destinés à la
 consommation humaine
 (JO L 337 du 16.12.2008, p. 31)
+
+23
+
+916.443.106
+
+Agriculture
 
 3a. Pays tiers bénéficiant des certificats vétérinaires officiels simplifiés
 Catégorie
@@ -1537,12 +1593,6 @@ Commission du 24 août 2006 modifiant la décision
 l’importation d’animaux vivants et de produits animaux en
 provenance de Nouvelle-Zélande
 (JO L 338 du 5.12.2006, p. 45)
-
-23
-
-916.443.106
-
-Agriculture
 
 4. Mesures de protection concernant la santé animale et
 la sécurité alimentaire
@@ -1585,9 +1635,6 @@ matières premières non
 transformées pour aliments
 des animaux qui en sont
 issus; œufs destinés à la
-consommation humaine;
-trophées de chasse de tous
-oiseaux
 
 Décision 2005/692/CE de la Commission du 6 octobre 2005
 concernant certaines mesures de protection contre l’influenza
@@ -1600,6 +1647,19 @@ relatives à l’influenza aviaire en ce qui concerne leur période
 d’application
 (JO L 291 du 7.11.2009, p. 27)
 
+24
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
+consommation humaine;
+trophées de chasse de tous
+oiseaux
 3. mollusques bivalves
 vivants
 
@@ -1612,16 +1672,6 @@ modifiée en dernier lieu par la décision 2009/862/CE de la
 Commission du 30 novembre 2009 modifiant la décision
 2008/866/CE en ce qui concerne sa durée d’application
 (JO L 314 du 1.12.2009, p. 90)
-
-24
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
 
 4. produits de la pêche et
 de l’aquaculture
@@ -1660,6 +1710,16 @@ relative à des mesures d’urgence applicables aux lots de produits de l’aqua
 consommation humaine
 (JO L 174 du 7.7.2010, p. 51)
 
+25
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 5. poissons vivants et produits d’aquaculture
 
 Règlement (CE) no 1252/2008 de la Commission du
@@ -1679,24 +1739,24 @@ particulières et abrogeant la décision 2008/798/CE
 (JO L 311 du 26.11.2009, p. 3 )
 rectifié au JO L 161 du 29.6.2010, p. 12
 
-25
+26
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+Annexe 216
+
+16
+
+Abrogée par le ch. II de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
+
+27
 
 916.443.106
 
 Agriculture
 
-Annexe 216
-
-16
-
-26
-
-Abrogée par le ch. II de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5273).
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
 Annexe 317
 (art. 5a)
 
@@ -1709,6 +1769,8 @@ certificats sanitaires suivants:
 17
 
 18
+
+28
 
 1.
 
@@ -1757,17 +1819,13 @@ Commission du 28 juin 2007 modifiant les annexes I, II, VII, VIII, X et XI du r�
 applicables aux sous-produits animaux non destinés à la consommation humaine,
 JO L 191 du 21.7.2007, p. 1.
 
-27
-
-916.443.106
+Ordonnance sur les contrôles OITE
 
 19
 
 20
 
-28
-
-Agriculture
+916.443.106
 
 7.
 
@@ -1799,9 +1857,11 @@ VIII, X et XI du règlement (CE) no 1774/2002 du Parlement européen et du Conse
 établissant des règles sanitaires applicables aux sous-produits animaux non destinés à la
 consommation humaine, JO L 173 du 8.7.2010, p. 1.
 
+29
+
 916.443.106
 
-Ordonnance sur les contrôles OITE
+Agriculture
 
 Annexe 421
 (art. 5b)
@@ -1898,6 +1958,8 @@ Tous
 
 21
 
+30
+
 Extraits de malt et préparations
 alimentaires de farines, gruaux,
 semoules, amidons, fécules ou extraits
@@ -1919,11 +1981,9 @@ la laiterie
 Introduite par le ch. II de l’O du DFE du 8 avril 2009, en vigueur depuis le
 1er mai 2009 (RO 2009 1619).
 
-29
-
 916.443.106
 
-Agriculture
+Ordonnance sur les contrôles OITE
 
 Numéro de tarif
 des douanes
@@ -2017,9 +2077,6 @@ la laiterie
 
 II. Peuvent être importés sans restriction les produits animaux en provenance
 d’Andorre, de Norvège et de Saint-Marin ainsi que les denrées alimentaires suivantes, à condition qu’elles ne contiennent pas de viande:
-
-30
-
 a.
 
 biscuits et petits produits similaires de la biscuiterie;
@@ -2044,9 +2101,11 @@ f.
 
 capsules en gélatine vides;
 
+31
+
 916.443.106
 
-Ordonnance sur les contrôles OITE
+Agriculture
 
 g.
 
@@ -2134,13 +2193,13 @@ entier éviscéré sans
 limitation de poids par
 personne
 
-31
+32
 
 916.443.106
 
-Produits
+Ordonnance sur les contrôles OITE
 
-Agriculture
+Produits
 
 Origine
 
@@ -2153,8 +2212,6 @@ sous le ch. I, let. b. et sous-produits
 animaux destinés à l’alimentation
 des animaux de compagnie
 
-32
-
 Croatie, îles Féroé,
 Groenland, Islande
 
@@ -2166,3 +2223,11 @@ au maximum 2 kg
 par personne
 au maximum 10 kg par
 personne
+
+33
+
+916.443.106
+
+34
+
+Agriculture
