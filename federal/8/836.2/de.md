@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090601-de-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20101015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20101015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.2
 
 (Familienzulagengesetz, FamZG)
-vom 24. März 2006 (Stand am 1. Juni 2009)
+vom 24. März 2006 (Stand am 15. Oktober 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absätze 2 und 4 der Bundesverfassung1,
@@ -86,12 +86,11 @@ für Kinder- und Ausbildungszulagen als nach Artikel 5 sowie auch Geburts- und
 Adoptionszulagen vorsehen. Die Bestimmungen dieses Gesetzes gelten auch für
 diese Familienzulagen. Andere Leistungen müssen ausserhalb der Familienzulagenordnungen geregelt und finanziert werden. Weitere durch Gesamt- oder Einzelarbeitsvertrag oder andere Regelungen vorgesehene Leistungen gelten nicht als
 Familienzulagen im Sinne dieses Gesetzes.
-3 Die Geburtszulage wird für jedes Kind ausgerichtet, das lebend oder nach mindes-
-
-tens 23 Wochen Schwangerschaft geboren wurde. Der Bundesrat kann weitere
+3 Die Geburtszulage wird für jedes Kind ausgerichtet, das lebend oder nach mindestens 23 Wochen Schwangerschaft geboren wurde. Der Bundesrat kann weitere
 Voraussetzungen festlegen. Die Adoptionszulage wird für jedes minderjährige Kind
 ausgerichtet, das zur späteren Adoption aufgenommen wird. Keinen Anspruch gibt
 die Adoption des Kindes der Ehefrau oder des Ehemannes.
+
 Art. 4
 
 Anspruchsberechtigung für Kinder
@@ -210,9 +209,8 @@ SR 830.1
 
 Familienzulagen
 
-2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Arti-
+2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Artikel 20 Absatz 1 ATSG direkt dem mündigen Kind ausgerichtet werden.
 
-kel 20 Absatz 1 ATSG direkt dem mündigen Kind ausgerichtet werden.
 Art. 10
 
 Ausschluss der Zwangsvollstreckung
@@ -253,6 +251,7 @@ gleichskasse im Kanton, dessen Familienzulagenordnung sie unterstehen, anzuschli
 Unternehmen seinen rechtlichen Sitz hat, oder, wenn ein solcher fehlt, ihres Wohnsitzkantons. Zweigniederlassungen unterstehen der Familienzulagenordnung des
 Kantons, in dem sie sich befinden. Die Kantone können abweichende Regelungen
 vereinbaren.
+
 3 Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber unterstehen der Familienzulagenordnung im Kanton, in dem sie für die AHV erfasst sind.
 
 Art. 13
@@ -264,6 +263,7 @@ Anspruch auf Familienzulagen
 cherten Personen, die von einem diesem Gesetz unterstellten Arbeitgeber beschäftigt
 werden, haben Anspruch auf Familienzulagen. Die Leistungen richten sich nach der
 Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 2. Der Anspruch
+
 10
 
 4
@@ -331,7 +331,6 @@ c.
 der Erlass und die Eröffnung der Verfügungen und der Einspracheentscheide.
 
 2 Die Familienzulagen werden den anspruchsberechtigten Arbeitnehmerinnen und
-
 Arbeitnehmern in der Regel durch den Arbeitgeber ausbezahlt.
 3 Die
 
@@ -344,6 +343,7 @@ Finanzierung
 1 Die Kantone regeln die Finanzierung der Familienzulagen und der Verwaltungs-
 
 kosten.
+
 2 Die Beiträge werden in Prozent des AHV-pflichtigen Einkommens berechnet.
 
 5
@@ -360,11 +360,11 @@ Kompetenzen der Kantone
 
 Kantone errichten eine kantonale Familienausgleichskasse und übertragen
 deren Geschäftsführung der kantonalen AHV-Ausgleichskasse.
-2 Die Familienausgleichskassen stehen unter der Aufsicht der Kantone. Unter Vor-
 
-behalt dieses Gesetzes und in Ergänzung dazu sowie unter Berücksichtigung der
+2 Die Familienausgleichskassen stehen unter der Aufsicht der Kantone. Unter Vorbehalt dieses Gesetzes und in Ergänzung dazu sowie unter Berücksichtigung der
 Organisationsstrukturen und des Verfahrens für die AHV erlassen die Kantone die
 erforderlichen Bestimmungen. Sie regeln insbesondere:
+
 a.
 
 die obligatorische Errichtung einer kantonalen Familienausgleichskasse;
@@ -448,9 +448,9 @@ Finanzierung
 
 1 Die Familienzulagen für Nichterwerbstätige werden von den Kantonen finanziert.
 2 Die Kantone können vorsehen, dass Nichterwerbstätige einen in Prozenten ihrer
-
 AHV-Beiträge zu berechnenden Beitrag leisten müssen, sofern diese Beiträge den
 Mindestbeitrag nach Artikel 10 AHVG12 übersteigen.
+
 Art. 21
 
 Kompetenzen der Kantone
@@ -459,29 +459,43 @@ Unter Vorbehalt dieses Gesetzes und in Ergänzung dazu erlassen die Kantone die
 erforderlichen Bestimmungen betreffend die übrigen Voraussetzungen für den
 Bezug von Familienzulagen, die Organisation und die Finanzierung.
 
-4. Kapitel: Rechtspflege und Strafbestimmungen
-Art. 22
+3a. Kapitel:13 Familienzulagenregister
+Art. 21a
 
-Besonderheiten der Rechtspflege
+Zweck
 
-Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in
-Abweichung von Artikel 58 Absätze 1 und 2 ATSG13 das Versicherungsgericht des
-Kantons, dessen Familienzulagenordnung anwendbar ist.
-Art. 23
+Die Zentrale Ausgleichsstelle führt ein Familienzulagenregister, um:
+a.
 
-Strafbestimmungen
+den Doppelbezug von Familienzulagen nach Artikel 6 zu verhindern;
 
-Die Artikel 87–91 AHVG14 sind anwendbar auf Personen, die in einer in diesen
-Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes
-verletzen.
+b.
+
+Transparenz über bezogene Familienzulagen herzustellen;
+
+c.
+
+die Stellen nach Artikel 21c beim Vollzug dieses Gesetzes zu unterstützen;
+
+d.
+
+dem Bund und den Kantonen als Auskunftsstelle zu dienen, sowie die für die
+statistischen Erhebungen benötigten Daten zu liefern.
+
+Art. 21b
+
+Zugang zu den Daten
+
+1 Der Bundesrat bezeichnet die Stellen, denen das Familienzulagenregister durch
+
+Abrufverfahren zugänglich ist.
 
 12
 13
-14
 
 SR 831.10
-SR 830.1
-SR 831.10
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4491; BBl 2009 6101).
 
 7
 
@@ -489,20 +503,140 @@ SR 831.10
 
 Familienzulagen
 
+2 Öffentlich zugänglich sind die Informationen darüber, ob für ein Kind eine Fami-
+
+lienzulage bezogen wird und welche Stelle diese ausrichtet. Für die Abfrage sind die
+Versichertennummer und das Geburtsdatum des Kindes anzugeben. Zur Wahrung
+des Kindeswohls kann der Bundesrat Ausnahmen von der öffentlichen Zugänglichkeit festlegen.
+Art. 21c
+
+Meldepflicht
+
+Die folgenden Stellen melden der Zentralen Ausgleichsstelle unverzüglich die für
+die Führung des Familienzulagenregisters notwendigen Daten:
+a.
+
+die Familienausgleichskassen nach Artikel 14;
+
+b.
+
+die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198214;
+
+c.
+
+die AHV-Ausgleichskassen für die Erfüllung ihrer Aufgaben nach Artikel 13
+des Bundesgesetzes vom 20. Juni 195215 über die Familienzulagen in der
+Landwirtschaft und nach Artikel 60 Absatz 1 des Bundesgesetzes vom
+19. Juni 195916 über die Invalidenversicherung;
+
+d.
+
+die kantonalen Stellen, die für die Durchführung der Familienzulagen für
+Nichterwerbstätige zuständig sind.
+
+Art. 21d
+
+Finanzierung
+
+Das Familienzulagenregister wird durch den Bund finanziert.
+Art. 21e
+
+Ausführungsbestimmungen
+
+Der Bundesrat erlässt in Zusammenarbeit mit den Stellen nach Artikel 21c die Ausführungsbestimmungen. Dazu gehören insbesondere:
+a.
+
+14
+15
+16
+
+8
+
+die zu erfassenden Daten und deren Bearbeitung;
+
+b.
+
+der Zugriff auf die Daten;
+
+c.
+
+die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
+
+d.
+
+die Aufbewahrungsdauer der Daten.
+
+SR 837.0
+SR 836.1
+SR 831.20
+
+836.2
+
+Bundesgesetz
+
+4. Kapitel: Rechtspflege und Strafbestimmungen
+Art. 22
+
+Besonderheiten der Rechtspflege
+
+Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in
+Abweichung von Artikel 58 Absätze 1 und 2 ATSG17 das Versicherungsgericht des
+Kantons, dessen Familienzulagenordnung anwendbar ist.
+Art. 23
+
+Strafbestimmungen
+
+Die Artikel 87–91 AHVG18 sind anwendbar auf Personen, die in einer in diesen
+Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes
+verletzen.
+
 5. Kapitel: Verhältnis zum europäischen Recht
 Art. 24
-1 Für die in Artikel 2 der Verordnung Nr. 1408/7115 bezeichneten Personen und in
+1 Für die in Artikel 2 der Verordnung Nr. 1408/7119 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.16 das Abkommen vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200418 und vom
-27. Mai 200819 über die Ausdehnung des Freizügigkeitsabkommens auf die
+a.20 das Abkommen vom 21. Juni 199921 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200422 und vom
+27. Mai 200823 über die Ausdehnung des Freizügigkeitsabkommens auf die
 neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
-Nr. 1408/71 und Nr. 574/7220 in ihrer angepassten Fassung;
+Nr. 1408/71 und Nr. 574/7224 in ihrer angepassten Fassung;
+
+17
+18
+19
+
+20
+
+21
+22
+23
+24
+
+SR 830.1
+SR 831.10
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
+Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1), bzw. des revidierten
+EFTA-Übereinkommens (SR 0.632.31).
+Fassung gemäss Art. 3 Ziff. 10 des BB vom 13. Juni 2008 über die Genehmigung der
+Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien
+und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
+SR 0.142.112.681
+AS 2006 995
+SR 0.142.112.681.1
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+
+9
+
+836.2
+
+Familienzulagen
+
 b.
 
-das Übereinkommen vom 4. Januar 196021 zur Errichtung der Europäischen
+das Übereinkommen vom 4. Januar 196025 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
 Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
@@ -513,53 +647,16 @@ angepassten Fassung.
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
-15
-
-16
-
-17
-18
-19
-20
-
-21
-
-8
-
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren
-Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
-gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1), bzw. des
-revidierten EFTA-Übereinkommens (SR 0.632.31).
-Fassung gemäss Art. 3 Ziff. 10 des BB vom 13. Juni 2008 über die Genehmigung der
-Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der
-Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und
-die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf
-Bulgarien und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411 2420;
-BBl 2008 2135).
-SR 0.142.112.681
-AS 2006 995
-SR 0.142.112.681.1
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
-SR 0.632.31
-
-836.2
-
-Bundesgesetz
-
 6. Kapitel: Schlussbestimmungen
 Art. 25
 
 Anwendbarkeit der AHV-Gesetzgebung
 
 Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen
-vom ATSG22 gelten sinngemäss für:
+vom ATSG26 gelten sinngemäss für:
 a.
 
-das Bearbeiten von Personendaten (Art. 49a AHVG23);
+das Bearbeiten von Personendaten (Art. 49a AHVG27);
 
 b.
 
@@ -575,8 +672,10 @@ die Verrechnung (Art. 20 AHVG);
 
 e.
 
-die Höhe der Verzugs- und Vergütungszinsen.
+die Höhe der Verzugs- und Vergütungszinsen;
 
+f.28 die Versichertennummer (Art. 50c AHVG);
+g.29 die systematische Verwendung der Versichertennummer (Art. 50d AHVG).
 Art. 26
 
 Vorschriften der Kantone
@@ -584,9 +683,11 @@ Vorschriften der Kantone
 1 Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieses
 
 Gesetzes an und erlassen die Ausführungsbestimmungen nach Artikel 17.
+
 2 Ist der Erlass der definitiven Regelung nicht fristgerecht möglich, so kann die
 
 Kantonsregierung eine provisorische Regelung treffen.
+
 3 Die kantonalen Ausführungsbestimmungen sind den Bundesbehörden zur Kennt-
 
 nisnahme zuzustellen.
@@ -597,7 +698,28 @@ Ausführungsbestimmungen
 1 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche
 
 Anwendung nötigen Ausführungsbestimmungen.
-2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG24 das
+
+25
+26
+27
+28
+29
+
+10
+
+SR 0.632.31
+SR 830.1
+SR 831.10
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4491; BBl 2009 6101).
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4491; BBl 2009 6101).
+
+836.2
+
+Bundesgesetz
+
+2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG30 das
 
 Bundesamt für Sozialversicherung beauftragen, den mit der Durchführung dieses
 Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu
@@ -607,21 +729,18 @@ Art. 28
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+Art. 28a31
 
-22
-23
-24
+Übergangsbestimmungen zur Änderung vom 18. Juni 2010
 
-SR 830.1
-SR 831.10
-SR 830.1
+1 Die Stellen nach Artikel 21c müssen die für die Inbetriebnahme des Familienzula-
 
-9
+genregisters notwendigen Daten spätestens drei Monate nach Inkrafttreten der vorliegenden Änderung für die Meldung an die Zentrale Ausgleichsstelle aufbereitet
+haben.
+2 Der Bundesrat bestimmt die Einzelheiten der erstmaligen Datenlieferung an die
 
-836.2
+Zentrale Ausgleichsstelle.
 Art. 29
-
-Familienzulagen
 
 Referendum und Inkrafttreten
 
@@ -631,71 +750,33 @@ Referendum und Inkrafttreten
 
 nützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach
 Annahme des Gesetzes in der Volksabstimmung in Kraft.
-Datum des Inkrafttretens: 1. Januar 200925
+Datum des Inkrafttretens: 1. Januar 200932
 Art. 17 und 26: 1. März 2007
 
-25
+30
+31
+32
 
-10
+SR 830.1
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4491; BBl 2009 6101).
+BRB vom 31. Okt. 2007
 
-BRB vom 31. Okt. 2007 (AS 2008 140)
-
-Bundesgesetz
+11
 
 836.2
+
+Familienzulagen
+
 Anhang
 (Art. 28)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…33
 
-1. Bundespersonalgesetz vom 24. März 200026
-Art. 31 Abs. 1
-…
-
-2. Bundesgesetz vom 20. Juni 195227 über die Familienzulagen
-in der Landwirtschaft
-Art. 1a Abs. 3
-…
-Art. 2 Sachüberschrift (Betrifft nur den französischen Text) sowie Abs. 1, 3 und 4
-…
-4 Aufgehoben
-
-Art. 4
-…
-Art. 4a
-…
-Art. 7
-…
-Art. 9
-…
-
-26
-27
-
-SR 172.220.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-11
-
-836.2
-Art. 10 Sachüberschrift sowie Abs. 2 und 3
-…
-Art. 14 Abs. 3
-Aufgehoben
-Art. 24
-…
-Art. 25 Sachüberschrift und Abs. 1
-…
-
-3. Arbeitslosenversicherungsgesetz vom 25. Juni 198228
-Art. 22 Abs. 1
-…
-
-28
+33
 
 12
 
-SR 837.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-
-Familienzulagen
+Die Änderungen können unter AS 2008 131 konsultiert werden.
