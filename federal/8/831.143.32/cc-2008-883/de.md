@@ -4,8 +4,8 @@ sr: "831.143.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/883"
 title: "Verordnung des EFD vom 3. Dezember 2008 über die Zentrale Ausgleichsstelle (ZAS-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/883/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-883-20090101-de-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/883/20101015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-883-20101015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EFD
 831.143.32
 
 (ZAS-Verordnung)
-vom 3. Dezember 2008 (Stand am 1. Januar 2009)
+vom 3. Dezember 2008 (Stand am 15. Oktober 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 110 Absatz 2, 113 Absatz 2 und 175 Absatz 1
@@ -37,6 +37,7 @@ Zusammensetzung
 1 Die Zentrale Ausgleichsstelle ZAS (ZAS) ist eine Hauptabteilung der Eidgenös-
 
 sischen Finanzverwaltung.
+
 2 Sie setzt sich zusammen aus folgenden Einheiten: der Zentralen Ausgleichsstelle,
 
 der Eidgenössischen Ausgleichskasse (EAK) mit der Familienausgleichskasse
@@ -73,6 +74,7 @@ Stellvertretung
 1 Die Eidgenössische Finanzverwaltung regelt im Einvernehmen mit der Direktorin
 
 oder dem Direktor der ZAS deren oder dessen Stellvertretung.
+
 2 Die Direktorin oder der Direktor der ZAS regelt die Stellvertretungen in den Ein-
 
 heiten.
@@ -98,10 +100,17 @@ Art. 6
 Aufgaben der Einheiten der ZAS
 
 Die Aufgaben der Einheiten der ZAS sind wie folgt geregelt:
-a.
+a.4 Zentrale Ausgleichsstelle: in Artikel 71 des Bundesgesetzes vom
+20. Dezember 19465 über die Alters- und Hinterlassenenversicherung
+(AHVG), in Artikel 174 AHVV, in Artikel 21a des Familienzulagengesetzes
+vom 24. März 20066 und in den Artikeln 18a–18i FamZV;
 
-Zentrale Ausgleichsstelle: in Artikel 71 des Bundesgesetzes vom 20. Dezember 19464 über die Alters- und Hinterlassenenversicherung (AHVG) und
-in Artikel 174 AHVV;
+4
+5
+6
+7
+
+2
 
 b.
 
@@ -113,27 +122,23 @@ FAK-EAK: in Artikel 15 FamZV;
 
 d.
 
-IVST: in Artikel 57 des Bundesgesetzes vom 19. Juni 19595 über die Invalidenversicherung und in Artikel 41 IVV.
+IVST: in Artikel 57 des Bundesgesetzes vom 19. Juni 19597 über die Invalidenversicherung und in Artikel 41 IVV.
 
-2. Abschnitt: Auslandvertretungen
-Art. 7
-Die Schweizerischen Auslandvertretungen unterstützen die Zentrale Ausgleichsstelle, die SAK und die IVST bei der Durchführung der freiwilligen Versicherung
-nach Artikel 3 der Verordnung vom 26. Mai 19616 über die freiwillige Alters-,
-Hinterlassenen- und Invalidenversicherung.
-
-4
-5
-6
-
-2
-
+Fassung gemäss Ziff. II der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4495).
 SR 831.10
+SR 836.2
 SR 831.20
-SR 831.111
 
 831.143.32
 
 ZAS-Verordnung
+
+2. Abschnitt: Auslandvertretungen
+Art. 7
+Die Schweizerischen Auslandvertretungen unterstützen die Zentrale Ausgleichsstelle, die SAK und die IVST bei der Durchführung der freiwilligen Versicherung
+nach Artikel 3 der Verordnung vom 26. Mai 19618 über die freiwillige Alters-,
+Hinterlassenen- und Invalidenversicherung.
 
 3. Abschnitt: Bestimmungen über die EAK
 Art. 8
@@ -158,10 +163,10 @@ d.
 
 die selbstständigen Anstalten und Betriebe des Bundes.
 
-2 Der EAK können andere Körperschaften, Anstalten und Organisationen des öffent-
+2 Der EAK können andere Körperschaften, Anstalten und Organisationen des öf-
 
-lichen und privaten Rechts angeschlossen werden, die der Oberaufsicht des Bundes
-unterstellt sind oder zum Bund in enger Beziehung stehen.
+fentlichen und privaten Rechts angeschlossen werden, die der Oberaufsicht des
+Bundes unterstellt sind oder zum Bund in enger Beziehung stehen.
 3 Artikel 118 Absatz 2 AHVV ist sinngemäss anwendbar.
 
 Art. 9
@@ -179,13 +184,25 @@ Verwaltungskosten der EAK
 1 Die Verwaltungskosten der EAK werden von der ZAS festgelegt und in den Vor-
 
 anschlag der EAK aufgenommen.
+
 2 Die Organisationen, Institutionen und Personen, die der EAK nach Artikel 8 Ab-
 
 sätze 1 Buchstabe d, 2 und 3 angeschlossen sind, vergüten der EAK den auf sie
 entfallenden Verwaltungskostenanteil.
+
 3 Allfällige Verwaltungskostenzuschüsse des Ausgleichsfonds der AHV nach Arti-
 
 kel 158 AHVV sind von der EAK über die ZAS dem Bund rückzuerstatten.
+
+8
+
+SR 831.111
+
+3
+
+831.143.32
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 4. Abschnitt: Bestimmungen über die FAK-EAK
 Art. 11
@@ -198,20 +215,14 @@ Art. 12
 Kassenzugehörigkeit
 
 Die Kassenzugehörigkeit richtet sich nach Artikel 8 Absätze 1 und 2.
-
-3
-
-831.143.32
 Art. 13
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Organisation
 
 1 Die FAK-EAK wird von der EAK geführt.
 2 Struktur und Aufgaben der FAK-EAK werden in einer von der EAK erlassenen
-
 Geschäftsordnung geregelt.
+
 Art. 14
 
 Arbeitgeberkontrolle
@@ -227,9 +238,9 @@ Beiträge
 1 Die FAK-EAK setzt die Beiträge der Arbeitgeber gemäss den kantonalen Bestim-
 
 mungen und im Einvernehmen mit der EAK und der ZAS fest.
-2 Die Beiträge werden so festgelegt, dass damit die Leistungen und die Verwal-
 
-tungskosten bezahlt, die Schwankungsreserve gebildet und die Kosten nach Artikel 23 Absatz 2 FamZV zurückerstattet werden können.
+2 Die Beiträge werden so festgelegt, dass damit die Leistungen und die Verwaltungskosten bezahlt, die Schwankungsreserve gebildet und die Kosten nach Artikel 23 Absatz 2 FamZV zurückerstattet werden können.
+
 Art. 16
 
 Schwankungsreserve
@@ -241,39 +252,41 @@ Vermögensverwaltung
 
 1 Das Vermögen der FAK-EAK wird separat verwaltet (Art. 52 des Finanzhaushalt-
 
-gesetzes vom 7. Okt. 20057).
+gesetzes vom 7. Okt. 20059).
+
 2 Die Verzinsung richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverord-
 
-nung vom 5. April 20068.
+nung vom 5. April 200610.
+
+9
+10
+
+4
+
+SR 611.0
+SR 611.01
+
+831.143.32
+
+ZAS-Verordnung
 
 5. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Oktober 19999 über die Zentrale Ausgleichsstelle, die
+Die Verordnung vom 1. Oktober 199911 über die Zentrale Ausgleichsstelle, die
 Eidgenössische Ausgleichskasse, die Schweizerische Ausgleichskasse und die
 IV-Stelle für Versicherte im Ausland (ZAS-Verordnung) wird aufgehoben.
-
-7
-8
-9
-
-4
-
-SR 611.0
-SR 611.01
-[AS 1999 2822, 2001 1579, 2002 3720, 2005 2527]
-
-831.143.32
-
-ZAS-Verordnung
-
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+
+11
+
+[AS 1999 2822, 2001 1579, 2002 3720, 2005 2527]
 
 5
 

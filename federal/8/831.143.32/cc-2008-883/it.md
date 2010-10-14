@@ -4,8 +4,8 @@ sr: "831.143.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/883"
 title: "Ordinanza del DFF del 3 dicembre 2008 sull'Ufficio centrale di compensazione (Ordinanza UCC)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/883/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-883-20090101-it-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/883/20101015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-883-20101015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’Ufficio centrale di compensazione
 831.143.32
 
 (Ordinanza UCC)
-del 3 dicembre 2008 (Stato 1° gennaio 2009)
+del 3 dicembre 2008 (Stato 15 ottobre 2010)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 110 capoverso 2, 113 capoverso 2 e 175 capoverso 1 dell’ordinanza
@@ -37,10 +37,9 @@ Composizione
 
 centrale di compensazione UCC (UCC) è una divisione principale
 dell’Amministrazione federale delle finanze.
-
 2 Esso si compone delle unità seguenti: Ufficio centrale di compensazione, Cassa
+federale di compensazione (CFC) con la Cassa di compensazione per assegni familiari (CAF-CFC), Cassa svizzera di compensazione (CSC) e Ufficio AI per gli assicurati residenti all’estero (UAIE).
 
-federale di compensazione (CFC) con la Cassa di compensazione per assegni familiari (CAF-CFC), Cassa svizzera di compensazione (CSC) e Ufficio AI per gli assicurati all’estero (UAIE).
 Art. 2
 
 Organizzazione
@@ -56,6 +55,7 @@ Supplenza
 1 L’Amministrazione federale delle finanze, d’intesa con il direttore dell’UCC, desi-
 
 gna il sostituto di quest’ultimo.
+
 2 Il direttore dell’UCC designa i sostituti nelle Unità.
 
 RU 2008 6485
@@ -93,12 +93,10 @@ Art. 6
 Compiti delle unità dell’UCC
 
 I compiti delle unità dell’UCC sono regolati nel modo seguente:
-a.
-
-Ufficio centrale di compensazione: articolo 71 della legge federale del
-20 dicembre 19464 su l’assicurazione per la vecchiaia e per i superstiti
-(LAVS) e articolo 174 OAVS;
-
+a.4 Ufficio centrale di compensazione: articolo 71 della legge federale del
+20 dicembre 19465 su l’assicurazione per la vecchiaia e per i superstiti
+(LAVS), articolo 174 OAVS, articolo 21a della legge del 24 marzo 20066
+sugli assegni familiari e articoli 18a–18i OAFami;
 b.
 
 CFC e CSC: articolo 62 LAVS;
@@ -109,21 +107,26 @@ CAF-CFC: articolo 15 OAFami;
 
 d.
 
-UAIE: articolo 57 della legge federale del 19 giugno 19595 su l’assicurazione per l’invalidità e articolo 41 OAI.
+UAIE: articolo 57 della legge federale del 19 giugno 19597 su l’assicurazione per l’invalidità e articolo 41 OAI.
 
 Sezione 2: Rappresentanze svizzere
 Art. 7
 Le rappresentanze svizzere all’estero sostengono l’Ufficio centrale di compensazione, la CSC e l’UAIE in occasione dell’applicazione dell’assicurazione facoltativa
-secondo l’articolo 3 dell’ordinanza del 26 maggio 19616 concernente l’assicurazione
+secondo l’articolo 3 dell’ordinanza del 26 maggio 19618 concernente l’assicurazione
 facoltativa per la vecchiaia, i superstiti e l’invalidità.
 
 4
 5
 6
+7
+8
 
 2
 
+Nuovo testo giusta il n. II dell'O dell’8 set. 2010, in vigore dal 15 ott. 2010
+(RU 2010 4495).
 RS 831.10
+RS 836.2
 RS 831.20
 RS 831.111
 
@@ -155,7 +158,6 @@ d.
 gli istituti e le aziende autonomi della Confederazione.
 
 2 Alla CFC possono essere affiliati anche altri istituti, corporazioni e organizzazioni
-
 di diritto pubblico e privato sottoposte all’alta vigilanza della Confederazione o
 aventi stretti rapporti con essa.
 3 L’articolo 118 capoverso 2 OAVS è applicabile per analogia.
@@ -175,13 +177,12 @@ Spese amministrative della CFC
 1 Le spese amministrative della CFC sono fissate dall’UCC e iscritte nel preventivo
 
 della CFC.
+
 2 Le organizzazioni, le istituzioni e le persone affiliate alla CFC secondo l’articolo 8
 
 capoversi 1 lettera d, 2 e 3 rimborsano alla CFC le spese amministrative da esse
 causate.
-3 Gli eventuali sussidi del Fondo di compensazione dell’AVS alle spese amministra-
-
-tive, versati conformemente all’articolo 158 OAVS, devono essere restituiti dalla
+3 Gli eventuali sussidi del Fondo di compensazione dell’AVS alle spese amministrative, versati conformemente all’articolo 158 OAVS, devono essere restituiti dalla
 CFC, via UCC, alla Confederazione.
 
 Sezione 4: Disposizioni sulla CAF-CFC
@@ -208,8 +209,8 @@ Organizzazione
 
 1 La CAF-CFC è gestita dalla CFC.
 2 La struttura e i compiti della CAF-CFC sono disciplinati in un regolamento interno
-
 emanato dalla CFC.
+
 Art. 14
 
 Controllo dei datori di lavoro
@@ -225,6 +226,7 @@ Contributi
 1 La CAF-CFC fissa i contributi dei datori di lavoro secondo le disposizioni canto-
 
 nali e d’intesa con la CFC e l’UCC.
+
 2 I contributi sono fissati in modo tale da poter con essi pagare le prestazioni e le
 
 spese amministrative, costituire la riserva di fluttuazione e rimborsare le spese
@@ -240,23 +242,24 @@ Amministrazione del patrimonio
 
 1 Il patrimonio della CAF-CFC è gestito separatamente (art. 52 della LF del 7 ott.
 
-20057 sulle finanze della Confederazione).
+20059 sulle finanze della Confederazione).
+
 2 Il tasso d’interesse è disciplinato dall’articolo 70 capoverso 2 dell’ordinanza del
 
-5 aprile 20068 sulle finanze della Confederazione.
+5 aprile 200610 sulle finanze della Confederazione.
 
 Sezione 5: Disposizioni finali
 Art. 18
 
 Abrogazione del diritto in vigore
 
-L’ordinanza del 1° ottobre 19999 sull’Ufficio centrale di compensazione, la Cassa
+L’ordinanza del 1° ottobre 199911 sull’Ufficio centrale di compensazione, la Cassa
 federale di compensazione, la Cassa svizzera di compensazione e l’Ufficio AI per gli
 assicurati all’estero (Ordinanza UCC) è abrogata.
 
-7
-8
 9
+10
+11
 
 4
 
