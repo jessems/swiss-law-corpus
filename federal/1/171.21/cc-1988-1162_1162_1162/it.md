@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Legge federale del 18 marzo 1988 sulla retribuzione e l'infrastruttura dei parlamentari e sui contributi ai gruppi (Legge sulle indennità parlamentari, LI)"
 short: "LI"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080801-it-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20101015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20101015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+171.21
 Legge federale
 sulla retribuzione e l’infrastruttura dei parlamentari
 e sui contributi ai gruppi
-
-171.21
-
 (Legge sulle indennità parlamentari, LI)1
-del 18 marzo 1988 (Stato 1° agosto 2008)
+del 18 marzo 1988 (Stato 15 ottobre 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 79 e 83 della Costituzione federale2,3
@@ -33,7 +31,6 @@ Principio
 
 membro dell’Assemblea federale (in seguito: parlamentare) riceve dalla
 Confederazione una retribuzione, imponibile a titolo di reddito lavorativo.
-
 2 Riceve un contributo a copertura delle spese derivanti dall’attività parlamentare.
 
 Art. 26
@@ -47,8 +44,7 @@ Diaria
 
 1 Il parlamentare riceve a titolo di retribuzione una diaria di 425 franchi9 per ogni
 
-giorno di presenza a sedute del proprio Consiglio, di una commissione o delegazione, del proprio gruppo parlamentare o del comitato di quest’ultimo, nonché per ogni
-RU 1988 1162
+giorno di presenza a sedute del proprio Consiglio, di una commissione o delegazioRU 1988 1162
 1
 Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
@@ -57,7 +53,7 @@ Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 200
 del 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore
-dal 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
+dal 1° dic. 2003 (RU 2003 3661; FF 2002 6323 6343).
 4
 FF 1988 II 765
 5
@@ -67,8 +63,8 @@ Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 200
 Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591). Vedere l’art. 15 qui di seguito.
 7
-Nuova retribuzione annua giusta il n. I dell’O dell’AF del 20 mar. 2008 (RU 2008 1217;
-FF 2008 109 121).
+Nuova retribuzione annua giusta il n. I dell’O dell’AF del 20 mar. 2008
+(RU 2008 1217; FF 2008 109 121).
 8
 Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
@@ -82,6 +78,7 @@ FF 2008 109 121).
 
 Assemblea federale
 
+ne, del proprio gruppo parlamentare o del comitato di quest’ultimo, nonché per ogni
 giornata di lavoro dedicata all’adempimento di compiti speciali su incarico del
 presidente del Consiglio o di una commissione.
 2 Il parlamentare impossibilitato a partecipare a una seduta in seguito a malattia o
@@ -117,10 +114,9 @@ Art. 6a16
 
 Assegno di custodia
 
-Il parlamentare riceve l’assegno di custodia previsto dalla legislazione sul personale
-federale. Gli assegni di custodia versati al parlamentare o all’altro genitore in virtù di
-un’altra attività sono computati.
-
+Al parlamentare è versato un assegno di custodia di importo uguale a quello accordato al personale dell’amministrazione generale della Confederazione conformemente
+alla legge del 24 marzo 200017 sul personale federale. Gli assegni familiari versati al
+parlamentare o all’altro genitore in virtù di un’altra attività sono computati. La
 10
 11
 12
@@ -130,28 +126,35 @@ un’altra attività sono computati.
 15
 16
 
+17
+
 2
 
 Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
-1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
+1° dic. 2003 (RU 2003 3661; FF 2002 6323 6343).
 RS 822.11
 Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
-1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
+1° dic. 2003 (RU 2003 3661; FF 2002 6323 6343).
 Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3629;
 FF 2002 3568 3591). Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal
-1° ago. 2008 (RU 2008 3459 3460; FF 2008 109 121).
+1° ago. 2008 (RU 2008 3459; FF 2008 109 121).
 Nuova indennità annua giusta il n. I dell’O dell’AF del 20 mar. 2008 (RU 2008 1217;
 FF 2008 109 121).
 Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
-Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
-1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
+Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002 (RU 2003 3661;
+FF 2002 6323 6343). Nuovo testo giusta il n. II della LF del 18 giu. 2010, in vigore dal
+15 ott. 2010 (RU 2010 4491; FF 2009 5289).
+RS 172.220.1
 
-Indennità parlamentari – LF
-
-Art. 717
+Indennità parlamentari. LF
 
 171.21
+
+Delegazione amministrativa dell’Assemblea federale può concludere con la Cassa di
+compensazione per assegni familiari della Cassa federale di compensazione un
+contratto d’affiliazione secondo la legge del 24 marzo 200618 sugli assegni familiari.
+Art. 719
 
 Previdenza
 
@@ -163,7 +166,7 @@ denza vecchiaia, invalidità e morte.
 a.
 
 un istituto di previdenza designato dal parlamentare e riconosciuto ai sensi
-della legge federale del 25 giugno 198218 sulla previdenza professionale per
+della legge federale del 25 giugno 198220 sulla previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità; o
 
 b.
@@ -174,6 +177,7 @@ un istituto della previdenza individuale vincolata.
 
 capoverso 2, la parte corrispondente è trasferita a una cassa di previdenza designata
 dal Parlamento presso un istituto di previdenza non registrato.
+
 4 Il parlamentare riceve prestazioni in caso di invalidità e morte, per quanto non
 
 possa ottenere prestazioni equivalenti da altri istituti della previdenza professionale
@@ -181,20 +185,42 @@ o, se esercita un’attività indipendente, da forme di previdenza individuale v
 riconosciute.
 5 L’ordinanza dell’Assemblea federale disciplina i dettagli.
 
-Art. 819
+Art. 821
 
 Assicurazione contro le malattie e gli infortuni
 
 1 Spetta al parlamentare assicurarsi contro le malattie e gli infortuni che possono
 
 sopravvenire durante l’attività parlamentare in Svizzera.
+
 2 La Confederazione prende a carico le spese causate da malattie o infortuni di cui è
 
 vittima un parlamentare che si trova all’estero nell’esercizio delle proprie funzioni in
 quanto tali spese non siano assunte dall’assicurazione personale del parlamentare
 contro le malattie e gli infortuni. L’ordinanza dell’Assemblea federale del 18 marzo
-198820 concernente la legge sulle indennità parlamentari disciplina i dettagli.
-Art. 8a21
+198822 concernente la legge sulle indennità parlamentari disciplina i dettagli.
+
+18
+19
+20
+21
+22
+
+RS 836.2
+Nuovo testo giusta il n. I della LF del 8 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2005 711; FF 2004 1287 1297).
+RS 831.40
+Nuovo testo giusta il n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore
+dal 1° dic. 2003 (RU 2003 3661; FF 2002 6323 6343).
+RS 171.211
+
+3
+
+171.21
+
+Assemblea federale
+
+Art. 8a23
 
 Aiuto transitorio
 
@@ -213,27 +239,6 @@ si trova in stato di bisogno.
 
 del mandato parlamentare è versato per due anni al massimo.
 
-17
-18
-19
-20
-21
-
-Nuovo testo giusta il n. I della LF del 8 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2005 711 712; FF 2004 1287 1297).
-RS 831.40
-Nuovo testo giusta il n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore
-dal 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
-RS 171.211
-Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
-1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
-
-3
-
-171.21
-
-Assemblea federale
-
 3 La Delegazione amministrativa dell’Assemblea federale è competente per esamina-
 
 re le domande.
@@ -245,6 +250,7 @@ Indennità ai presidenti delle commissioni e ai relatori
 
 sottocommissione o un gruppo di lavoro riceve la diaria doppia. Sono eccettuate le
 brevi sedute durante le sessioni.
+
 2 Il parlamentare che, su incarico di una commissione, deve presentare una relazione
 
 orale al Consiglio riceve, per ogni relazione, un’indennità pari alla metà della diaria.
@@ -258,7 +264,7 @@ Consiglio, dell’Ufficio o di una commissione (esame di questioni particolari, 
 voluminosi ecc.) riceve un’indennità speciale.
 2 La Delegazione amministrativa dell’Assemblea federale decide circa l’assegna-
 
-zione e l’importo di questa indennità.22
+zione e l’importo di questa indennità.24
 Art. 11
 
 Assegno di presidenza e di vicepresidenza
@@ -276,9 +282,24 @@ Art. 13
 Spese di rappresentanza e periti
 
 Per le spese di rappresentanza dei due Consigli, dei loro presidenti e delle commissioni, per la cura delle relazioni con i parlamenti esteri, per l’attività svolta in seno ad
+
+23
+24
+
+4
+
+Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
+1° dic. 2003 (RU 2003 3661; FF 2002 6323 6343).
+Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3459; FF 2008 109 121).
+
+Indennità parlamentari. LF
+
+171.21
+
 organizzazioni parlamentari internazionali e per la retribuzione di periti e di altre
 persone consultate i crediti necessari sono stanziati nel bilancio di previsione.
-Art. 1423
+Art. 1425
 
 Esecuzione della legge
 
@@ -286,34 +307,20 @@ Esecuzione della legge
 
 federale.
 
-22
-23
-
-4
-
-Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3459 3460; FF 2008 109 121).
-Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3629; FF 2002 3568 3591).
-
-Indennità parlamentari – LF
-
-171.21
-
 2 All’inizio di ogni periodo di legislatura del Consiglio nazionale, è versata un’ade-
 
 guata indennità di rincaro sulle retribuzioni, sulle indennità e sui contributi disciplinati dalla presente legge; l’importo di tale indennità è stabilito in un’ordinanza
-dell’Assemblea federale24.
-3 In caso di dubbio circa il diritto a una retribuzione o a un’indennità, o di contesta-
+dell’Assemblea federale.
 
-zione dell’esattezza di un conteggio, decide definitivamente la Delegazione amministrativa dell’Assemblea federale.
+3 In caso di dubbio circa il diritto a una retribuzione o a un’indennità, o di contestazione dell’esattezza di un conteggio, decide definitivamente la Delegazione amministrativa dell’Assemblea federale.
+
 Art. 15
 
 Diritto previgente: abrogazione
 
-La legge federale del 17 marzo 197225 sulle indennità parlamentari e il relativo
-decreto federale del 28 giugno 197226 sono abrogati.
-Art. 15a27
+La legge federale del 17 marzo 197226 sulle indennità parlamentari e il relativo
+decreto federale del 28 giugno 197227 sono abrogati.
+Art. 15a28
 
 Disposizione transitoria dell’art. 2
 
@@ -325,25 +332,25 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° luglio 1988.
 
-Disposizione transitoria della modifica del 13 dicembre 200228
-Il parlamentare che ha diritto a un contributo per la propria previdenza privata conformemente all’articolo 729 della legge del 18 marzo 198830 sulle indennità parlamentari, nella versione del 4 ottobre 1996, continua a ricevere tale contributo fino
-alla fine del suo mandato parlamentare anche dopo l’entrata in vigore della presente
+Disposizione transitoria della modifica del 13 dicembre 200229
+Il parlamentare che ha diritto a un contributo per la propria previdenza privata conformemente all’articolo 730 della legge del 18 marzo 1988 sulle indennità parlamentari, nella versione del 4 ottobre 199631, continua a ricevere tale contributo fino alla
+fine del suo mandato parlamentare anche dopo l’entrata in vigore della presente
 modifica, sempreché egli eserciti tale mandato ininterrottamente e anche se ha compiuto 65 anni. I contributi versati sono imponibili a titolo di reddito.
-
-24
 25
 26
 27
 28
 29
 30
+31
 
-RS 171.21
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
+(RU 2002 3629; FF 2002 3568 3591).
 [RU 1972 1688, 1981 1602, 1983 1940]
 [RU 1972 1692, 1983 1442 1940 n. II]
 Introdotto dal n. I della LF del 19 dic. 2003, con effetto sino al 31 dic. 2007
 (RU 2003 5007; FF 2003 4857).
-RU 2003 3661 3663; FF 2002 6323 6343
+RU 2003 3661; FF 2002 6323 6343
 La disp. ha attualmente un altro testo.
 RU 1997 539 540; FF 1996 III 129 140
 
