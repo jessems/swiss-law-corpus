@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam)"
 short: "OAFam"
 lang: "fr"
-version: "2009-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20091108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20091108-fr-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20101015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20101015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,24 +16,26 @@ sur les allocations familiales
 836.21
 
 (OAFam)
-du 31 octobre 2007 (Etat le 8
-
-novembre 2009)
+du 31 octobre 2007 (Etat le 15 octobre 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 4, al. 3, 13, al. 4, et 27, al. 1, de la loi du 24 mars 2006 sur les
-allocations familiales (LAFam)1,
+vu les art. 4, al. 3, 13, al. 4, 21b, al. 1, 21e et 27, al. 1, de la loi du 24 mars 2006
+sur les allocations familiales (LAFam)1,2
 arrête:
 
 Section 1
-Art. 1
 
 Dispositions générales
+
+Art. 1
+
 Allocation de formation professionnelle
 (art. 3, al. 1, let. b, LAFam)
 
-1 Un droit à l’allocation de formation professionnelle existe pour les enfants accomplissant une formation au sens de l’art. 25, al. 5, de la loi fédérale du 20 décembre
-1946 sur l’assurance-vieillesse et survivants (LAVS)2.
+1 Un droit à l’allocation de formation professionnelle existe pour les enfants accom-
+
+plissant une formation au sens de l’art. 25, al. 5, de la loi fédérale du 20 décembre
+1946 sur l’assurance-vieillesse et survivants (LAVS)3.
 2 L’enfant en formation ne donne toutefois pas droit à l’allocation de formation
 
 professionnelle lorsque son revenu annuel est supérieur à la rente de vieillesse
@@ -46,6 +48,7 @@ Allocation de naissance
 1 Un droit à l’allocation de naissance existe lorsque le régime cantonal d’allocations
 
 familiales prévoit une allocation de naissance.
+
 2 Lorsque seule une personne a droit à l’allocation de naissance, celle-ci lui est
 
 versée, même si une autre personne a un droit prioritaire aux allocations familiales
@@ -59,15 +62,17 @@ si un droit aux allocations familiales existe selon la LAFam, et
 b.
 
 si la mère a eu son domicile ou sa résidence habituelle au sens de l’art. 13 de
-la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales3 en Suisse durant les neuf mois précédant la naissance de
-l’enfant; si la naissance se produit avant terme, la durée requise du domicile
+la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales4 en Suisse durant les neuf mois précédant la naissance de
 
 RO 2008 145
 1
 RS 836.2
 2
-RS 831.10
+Nouvelle teneur selon le ch. I de l'O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
+(RO 2010 4495).
 3
+RS 831.10
+4
 RS 830.1
 
 1
@@ -76,8 +81,9 @@ RS 830.1
 
 Allocations familiales
 
+l’enfant; si la naissance se produit avant terme, la durée requise du domicile
 ou de la résidence habituelle en Suisse est réduite conformément à l’art. 27
-du règlement du 24 novembre 2004 sur les allocations pour perte de gain4.
+du règlement du 24 novembre 2004 sur les allocations pour perte de gain5.
 4 Lorsque plusieurs personnes peuvent faire valoir un droit à l’allocation de naissan-
 
 ce pour le même enfant, le droit à cette prestation appartient à la personne qui a droit
@@ -89,6 +95,7 @@ Allocation d’adoption
 (art. 3, al. 2 et 3, LAFam)
 
 1 Un droit à l’allocation d’adoption existe lorsque le régime cantonal d’allocations
+
 familiales prévoit une allocation d’adoption.
 2 Lorsque seule une personne a droit à l’allocation d’adoption, celle-ci lui est versée,
 
@@ -104,7 +111,7 @@ b.
 
 si l’autorisation d’accueillir un enfant prévue à l’art. 11a de l’ordonnance du
 19 octobre 1977 réglant la placement d’enfant à des fins d’entretien et en
-vue d’adoption5 a été définitivement délivrée, et
+vue d’adoption6 a été définitivement délivrée, et
 
 c.
 
@@ -121,16 +128,15 @@ Enfants du conjoint de l’ayant droit
 (art. 4, al. 1, let. b, LAFam)
 
 1 Les enfants du conjoint de l’ayant droit donnent droit aux allocations familiales
-
 s’ils vivent la plupart du temps dans le foyer de l’ayant droit ou y ont vécu jusqu’à
 leur majorité.
 2 Sont aussi considérés comme des enfants du conjoint les enfants du partenaire au
 
-sens de la loi du 18 juin 2004 sur le partenariat6.
+sens de la loi du 18 juin 2004 sur le partenariat7.
 
-4
 5
 6
+7
 
 2
 
@@ -149,7 +155,7 @@ Enfants recueillis
 
 L’enfant recueilli donne droit aux allocations familiales si l’ayant droit assume
 gratuitement et de manière durable les frais d’entretien et d’éducation au sens de
-l’art. 49, al. 1, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants7.
+l’art. 49, al. 1, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants8.
 Art. 6
 
 Frères, sœurs et petits-enfants; entretien de manière prépondérante
@@ -187,7 +193,7 @@ lucrative;
 c.
 
 que l’allocation familiale soit due pour un enfant avec lequel l’ayant droit a
-un lien de filiation en vertu du code civil8 (art. 4, al. 1, let. a, LAFam), et
+un lien de filiation en vertu du code civil9 (art. 4, al. 1, let. a, LAFam), et
 
 d.
 
@@ -195,14 +201,13 @@ que l’enfant n’ait pas atteint l’âge de 16 ans.
 
 2 Pour les salariés assurés obligatoirement à l’AVS conformément à l’art. 1a, al. 1,
 
-let. c ou al. 3, let. a, LAVS9 ou en vertu d’une convention internationale, le droit aux
-allocations familiales pour les enfants domiciliés à l’étranger existe même si aucune
-convention internationale ne le prévoit, pour autant que les conditions prévues à
-l’al. 1, let. a et c, soient remplies.
+let. c ou al. 3, let. a, LAVS10 ou en vertu d’une convention internationale, le droit
+aux allocations familiales pour les enfants domiciliés à l’étranger existe même si
+aucune convention internationale ne le prévoit, pour autant que les conditions prévues à l’al. 1, let. a et c, soient remplies.
 
-7
 8
 9
+10
 
 RS 831.101
 RS 210
@@ -269,11 +274,11 @@ coordination
 
 1 Si le salarié est empêché de travailler pour l’un des motifs énoncés à l’art. 324a,
 
-al. 1 et 3, du code des obligations (CO)10, les allocations familiales sont versées, dès
+al. 1 et 3, du code des obligations (CO)11, les allocations familiales sont versées, dès
 le début de l’empêchement de travailler, pendant le mois en cours et les trois mois
 suivants, même si le droit légal au salaire a pris fin.
 
-10
+11
 
 4
 
@@ -295,8 +300,8 @@ pendant un congé pour activités de jeunesse en vertu de l’art. 329e, al. 1,
 CO.
 
 3 Si le salarié décède, les allocations familiales sont versées pendant le mois en cours
-
 et les trois mois suivants.
+
 Art. 11
 
 Caisse de compensation pour allocations familiales compétente
@@ -307,9 +312,9 @@ Caisse de compensation pour allocations familiales compétente
 pensation pour allocations familiales compétente est celle de l’employeur qui verse
 le salaire le plus élevé.
 2 L’office édicte des directives sur la désignation de la caisse de compensation pour
-
 allocations familiales compétente en cas d’activité irrégulière auprès de plusieurs
 employeurs.
+
 Art. 12
 
 Caisses de compensation pour allocations familiales admises
@@ -358,14 +363,13 @@ Caisse de compensation pour allocations familiales de la
 Caisse fédérale de compensation
 Art. 15
 1 La Caisse fédérale de compensation (CFC) gère pour l’administration fédérale, les
-
 tribunaux fédéraux et les établissements fédéraux une caisse de compensation pour
 allocations familiales. Peuvent également s’y affilier d’autres institutions qui sont
 soumises à la haute surveillance de la Confédération ou qui ont des relations étroites
 avec la Confédération.
 2 La caisse de compensation pour allocations familiales de la CFC est un fonds
 
-spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances11.
+spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances12.
 3 La Confédération met à la disposition de la caisse de compensation pour alloca-
 
 tions familiales de la CFC le personnel, les locaux et les moyens d’exploitation
@@ -389,8 +393,8 @@ Personnes sans activité lucrative
 Ne sont pas considérées comme personnes sans activité lucrative au sens de la
 LAFam:
 
-11
 12
+13
 
 6
 
@@ -406,7 +410,7 @@ au sens de l’AVS ou touche une rente de vieillesse de l’AVS;
 c.
 
 les personnes dont les cotisations à l’AVS sont considérées comme payées
-au sens de l’art. 3, al. 3, LAVS12;
+au sens de l’art. 3, al. 3, LAVS13;
 
 RS 611.0
 RS 831.10
@@ -415,21 +419,249 @@ RS 831.10
 
 Ordonnance
 
-d.13 les requérants d’asile, les personnes admises à titre provisoire, les personnes
+d.14 les requérants d’asile, les personnes admises à titre provisoire, les personnes
 à protéger qui ne sont pas titulaires d’une autorisation de séjour et les personnes frappées d’une décision de renvoi qui, en vertu de l’art. 82 de la loi
-du 26 juin 1998 sur l’asile14, ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2bis LAVS.
+du 26 juin 1998 sur l’asile15, ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2bis LAVS.
 Art. 17
 
 Calcul du revenu des personnes sans activité lucrative
 (art. 19, al. 2, LAFam)
 
 Pour le calcul du revenu des personnes sans activité lucrative, le revenu imposable
-selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct15 est déterminant.
+selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct16 est déterminant.
 Art. 18
 
 Réserve en faveur du droit cantonal
 
 Les cantons peuvent édicter des dispositions plus avantageuses pour les bénéficiaires.
+
+Section 4a17 Registre des allocations familiales
+Art. 18a
+
+Contenu du registre des allocations familiales
+
+1 Le registre des allocations familiales contient les données suivantes:
+
+14
+15
+16
+17
+
+a.
+
+le numéro AVS, le nom de famille, les prénoms, la date de naissance et le
+sexe de l’enfant donnant droit aux allocations familiales;
+
+b.
+
+le numéro AVS, le nom de famille, les prénoms, la date de naissance et le
+sexe de l’ayant droit;
+
+c.
+
+le lien de l’enfant donnant droit aux allocations familiales avec l’ayant droit;
+
+d.
+
+le statut professionnel de l’ayant droit;
+
+e.
+
+le service compétent selon l’art. 21c LAFam pour fixer et verser les allocations familiales;
+
+f.
+
+l’agence ou l’organe de décompte compétent s’il n’est pas identique au service visé à la let. e;
+
+g.
+
+le genre des allocations familiales;
+
+h.
+
+la base légale des allocations familiales;
+
+Introduite par le ch. I de l'O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009
+(RO 2009 5367).
+RS 142.31
+RS 642.11
+Introduite par le ch. I de l'O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
+(RO 2010 4495).
+
+7
+
+836.21
+
+Allocations familiales
+
+i.
+
+le début et la fin du droit;
+
+j.
+
+l’employeur, si la caisse de compensation pour allocations familiales à
+laquelle il est affilié, l’exige.
+
+2 L’office édicte des directives sur le détail des données à saisir.
+
+Art. 18b
+
+Services ayant accès au registre des allocations familiales
+
+Les services suivants ont accès au registre des allocations familiales par une procédure d’appel:
+a.
+
+les services cités à l’art. 21c LAFam;
+
+b.
+
+les services suisses compétents pour la coordination des allocations familiales dans les relations internationales;
+
+c.
+
+les autorités cantonales pour l’exercice de leur fonction de surveillance selon
+l’art. 17, al. 2, LAFam;
+
+d.
+
+l’office, dans la mesure où il exécute les tâches prévues aux art. 27, al. 2,
+LAFam et 72, al. 1, première phrase, LAVS;
+
+e.
+
+le Secrétariat d’état à l’économie, dans la mesure où il exécute les tâches
+prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 198218.
+
+Art. 18c
+
+Exceptions à l’accessibilité au public
+
+1 Les autorités compétentes en matière d’adoption et de mesures de protection de
+
+l’enfant peuvent, pour le bien de l’enfant, demander à la Centrale de compensation
+de rendre inaccessibles au public les données concernant un enfant.
+2 La Centrale de compensation rend les données inaccessibles au public dans le délai
+
+d’un jour ouvré suivant la demande.
+Art. 18d
+
+Obligation de communiquer
+
+1 Dès que les services cités à l’art. 21c LAFam acceptent une demande d’allocations
+
+familiales ou effectuent une modification influençant le droit aux allocations, ils
+communiquent les données selon l’art. 18a, al. 1, à la Centrale de compensation dans
+le délai d’un jour ouvré.
+2 Les employeurs fournissent aux services cités à l’art. 21c LAFam les données
+
+nécessaires à l’accomplissement de l’obligation de communiquer prévue à l’al. 1 de
+manière continue. Lorsqu’ils prennent connaissance d’une modification influençant
+le droit aux allocations, ils la communiquent dans le délai de 10 jours ouvrés.
+
+18
+
+8
+
+RS 837.0
+
+836.21
+
+Ordonnance
+
+Art. 18e
+
+Contrôle de l’obligation de communiquer
+
+1 L’office contrôle au moins une fois par année le nombre de communications faites
+
+par chaque service cités à l’art. 21c LAFam.
+
+2 S’il constate des erreurs ou présume des manquements, il somme le service
+concerné de livrer les données nécessaires en lui impartissant un délai.
+3 Si le service ne se conforme pas à la sommation, l’office en informe l’autorité de
+
+surveillance compétente.
+Art. 18f
+
+Transfert et traitement des données
+
+1 Le transfert des données entre les services cités à l’art. 21c LAFam et la Centrale
+
+de compensation se fait au moyen d’une procédure électronique.
+
+2 La Centrale de compensation saisit les données dans le registre des allocations
+
+familiales après avoir effectué les vérifications nécessaires.
+
+3 Les services cités à l’art. 21c LAFam sont responsables de l’exactitude des don-
+
+nées.
+
+Art. 18g
+
+Collaboration
+
+1 Les services cités à l’art. 21c LAFam sont consultés sur les questions relatives à
+
+l’exploitation et au développement ultérieur du registre des allocations familiales.
+
+2 Ils peuvent en particulier déposer des propositions sur le développement ultérieur
+
+et prendre position sur les propositions de la Confédération.
+Art. 18h
+
+Protection des données et sécurité informatique
+
+1 La protection des données et la sécurité informatique sont régies par les disposi-
+
+tions suivantes:
+a.
+
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
+données19;
+
+b.
+
+les art. 8 à 10 de l’ordonnance du 26 septembre 2003 sur l’informatique dans
+l’administration fédérale20;
+
+c.
+
+les directives du conseil de l’informatique de la Confédération du
+27 septembre 2004 concernant la sécurité informatique dans l’administration
+fédérale21.
+
+2 La
+
+Centrale de compensation, les services cités à l’art. 21c LAFam et les
+employeurs prennent les mesures organisationnelles et techniques nécessaires pour
+sécuriser les données.
+
+19
+20
+21
+
+RS 235.11
+RS 172.010.58
+Ces directives sont consultables en version électronique sur le site internet du CI sous:
+http://www.isb.admin.ch/themen/sicherheit/00150/00836/index.html?lang=fr
+
+9
+
+836.21
+
+Allocations familiales
+
+Art. 18i
+
+Durée de conservation
+
+1 Les données du registre des allocations familiales sont conservées pendant cinq ans
+
+à compter de la fin du mois au cours duquel le droit aux allocations familiales s’est
+éteint. A l’expiration de ce délai, elles sont proposées aux Archives fédérales.
+2 Elles sont détruites si les Archives fédérales ne jugent pas leur archivage utile.
 
 Section 5
 
@@ -459,22 +691,8 @@ cantons prévoient un tel régime, aux personnes de condition indépendante.
 
 a.
 
-13
-14
-15
-
 les caisses de compensation pour allocations familiales, les employeurs qui
 leur sont affiliés et les revenus soumis à cotisations;
-Introduite par le ch. I de l'O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009
-(RO 2009 5367).
-RS 142.31
-RS 642.11
-
-7
-
-836.21
-
-Allocations familiales
 
 b.
 
@@ -503,6 +721,12 @@ Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance sous réserve des art. 15
 et 23, al. 2.
+10
+
+836.21
+
+Ordonnance
+
 Art. 22
 
 Modification du droit en vigueur
@@ -521,74 +745,44 @@ réduite dans un délai de trois ans.
 Confédération les coûts engendrés par sa création, rémunérés d’un intérêt conforme
 à celui du marché, dans un délai de trois ans à partir de l’entrée en vigueur de la
 présente ordonnance. Elle répercute ces coûts sur les employeurs.
+Art. 23a22
+
+Dispositions transitoires de la modification du 8 septembre 2010
+
+1 Le registre des allocations familiales sera mis en service au cours de l’année 2011.
+
+L’office en fixe la date en accord avec la Centrale de compensation et informe les
+services cités à l’art. 21c LAFam au moins deux mois à l’avance.
+2 Les services cités à l’art. 21c LAFam communiquent à la Centrale de compensation, jusqu’au 15 du mois précédant la mise en service, les données selon l’art. 18a,
+al. 1, pour toutes les allocations familiales versées à compter de la date de la mise en
+service.
+
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-8
+22
 
-Ordonnance
+Introduit par le ch. I de l'O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
+(RO 2010 4495).
 
-836.21
-Annexe
-(Art. 22)
-
-Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-
-1. Ordonnance-cadre LPers du 20 décembre 200016
-Art. 10
-…
-
-2. Ordonnance du 3 juillet 2001
-sur le personnel de la Confédération (OPers)17
-Art. 38, al. 1
-…
-Art. 44, al. 2, let. h et i
-…
-Art. 51
-…
-Art. 51a
-…
-Art. 51b
-…
-Art. 62, al. 2
-…
-
-16
-17
-
-RS 172.220.11. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-RS 172.220.111.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-9
+11
 
 836.21
 
 Allocations familiales
 
-Art. 83, al. 2 et 3
-…
-Art. 86, al. 1
-…
+Annexe
+(art. 22)
 
-3. Règlement du 11 novembre 1952 sur les allocations familiales
-dans l’agriculture18
-Art. 1, al. 3
-Abrogé
-Art. 2
-…
-Art. 2a
-…
-Art. 3b
-…
+Modification du droit en vigueur
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
+... 23
 
-18
+23
 
-10
+12
 
-RS 836.11. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
+Les modifications peuvent être consultées au RO 2008 145.

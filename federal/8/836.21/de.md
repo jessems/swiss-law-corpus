@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Verordnung vom 31. Oktober 2007 über die Familienzulagen (Familienzulagenverordnung; FamZV)"
 short: "FamZV"
 lang: "de"
-version: "2009-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20091108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20091108-de-pdf-a.pdf"
+version: "2010-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20101015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20101015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 836.21
 
 (Familienzulagenverordnung, FamZV)
-vom 31. Oktober 2007 (Stand am 8. November 2009)
+vom 31. Oktober 2007 (Stand am 15. Oktober 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absatz 3, 13 Absatz 4 und 27 Absatz 1
-des Familienzulagengesetzes vom 24. März 20061 (FamZG),
+gestützt auf die Artikel 4 Absatz 3, 13 Absatz 4, 21b Absatz 1, 21e und 27 Absatz 1
+des Familienzulagengesetzes vom 24. März 20061 (FamZG),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -31,8 +31,9 @@ Ausbildungszulage
 
 1 Ein Anspruch auf eine Ausbildungszulage besteht für Kinder, die eine Ausbildung
 
-im Sinne von Artikel 25 Absatz 5 des Bundesgesetzes vom 20. Dezember 19462
+im Sinne von Artikel 25 Absatz 5 des Bundesgesetzes vom 20. Dezember 19463
 über die Alters- und Hinterlassenenversicherung (AHVG) absolvieren.
+
 2 Kein Anspruch auf Ausbildungszulage besteht jedoch, wenn das jährliche Ein-
 
 kommen des Kindes in Ausbildung höher ist als die maximale volle Altersrente der
@@ -42,7 +43,10 @@ Art. 2
 Geburtszulage
 (Art. 3 Abs. 2 und 3 FamZG)
 
-1 Ein Anspruch auf eine Geburtszulage besteht, wenn die kantonale Familienzulagenordnung eine Geburtszulage vorsieht.
+1 Ein Anspruch auf eine Geburtszulage besteht, wenn die kantonale Familienzula-
+
+genordnung eine Geburtszulage vorsieht.
+
 2 Hat nur eine Person Anspruch auf die Geburtszulage, so wird sie ihr auch dann
 
 ausgerichtet, wenn für das gleiche Kind eine andere Person in erster Linie Anspruch
@@ -52,6 +56,9 @@ AS 2008 145
 1
 SR 836.2
 2
+Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4495).
+3
 SR 831.10
 
 1
@@ -69,8 +76,8 @@ ein Anspruch auf Familienzulagen nach dem FamZG besteht; und
 b.
 
 die Mutter während der neun Monate unmittelbar vor der Geburt des Kindes
-Wohnsitz oder gewöhnlichen Aufenthalt nach Artikel 13 des Bundesgesetzes vom 6. Oktober 20003 über den Allgemeinen Teil des Sozialversicherungsrechts in der Schweiz hat; erfolgt die Geburt vorzeitig, so wird die erforderliche Dauer des Wohnsitzes oder des gewöhnlichen Aufenthaltes in
-der Schweiz gemäss Artikel 27 der Verordnung vom 24. November 20044
+Wohnsitz oder gewöhnlichen Aufenthalt nach Artikel 13 des Bundesgesetzes vom 6. Oktober 20004 über den Allgemeinen Teil des Sozialversicherungsrechts in der Schweiz hat; erfolgt die Geburt vorzeitig, so wird die erforderliche Dauer des Wohnsitzes oder des gewöhnlichen Aufenthaltes in
+der Schweiz gemäss Artikel 27 der Verordnung vom 24. November 20045
 zum Erwerbsersatzgesetz herabgesetzt.
 
 4 Haben mehrere Personen für das gleiche Kind Anspruch auf eine Geburtszulage,
@@ -82,11 +89,15 @@ Art. 3
 Adoptionszulage
 (Art. 3 Abs. 2 und 3 FamZG)
 
-1 Ein Anspruch auf eine Adoptionszulage besteht, wenn die kantonale Familienzulagenordnung eine Adoptionszulage vorsieht.
+1 Ein Anspruch auf eine Adoptionszulage besteht, wenn die kantonale Familien-
+
+zulagenordnung eine Adoptionszulage vorsieht.
+
 2 Hat nur eine Person Anspruch auf die Adoptionszulage, so wird sie ihr auch dann
 
 ausgerichtet, wenn für das gleiche Kind eine andere Person in erster Linie Anspruch
 auf die Familienzulagen hat.
+
 3 Die Adoptionszulage wird ausgerichtet, wenn:
 
 a.
@@ -96,7 +107,7 @@ ein Anspruch auf Familienzulagen nach dem FamZG besteht;
 b.
 
 die Bewilligung zur Aufnahme des Kindes zur Adoption nach Artikel 11a
-der Verordnung vom 19. Oktober 19775 über die Aufnahme von Kindern zur
+der Verordnung vom 19. Oktober 19776 über die Aufnahme von Kindern zur
 Pflege und zur Adoption endgültig erteilt ist; und
 
 c.
@@ -104,9 +115,9 @@ c.
 das Kind tatsächlich von den künftigen Adoptiveltern in der Schweiz aufgenommen worden ist.
 
 4 Haben mehrere Personen für das gleiche Kind Anspruch auf eine Adoptionszulage,
-
 so steht der Anspruch jener Person zu, die für dieses Kind Anspruch auf Familienzulagen hat. Ist die Adoptionszulage der zweitanspruchsberechtigten Person höher,
 so hat diese Anspruch auf die Differenz.
+
 Art. 4
 
 Stiefkinder
@@ -117,9 +128,9 @@ Stiefkinder
 überwiegend im Haushalt des Stiefelternteils lebt oder bis zu seiner Mündigkeit
 gelebt hat.
 
-3
 4
 5
+6
 
 2
 
@@ -132,15 +143,15 @@ SR 211.222.338
 Verordnung
 
 2 Als Stiefkinder gelten auch die Kinder der Partnerin oder des Partners im Sinne des
+Partnerschaftsgesetzes vom 18. Juni 20047.
 
-Partnerschaftsgesetzes vom 18. Juni 20046.
 Art. 5
 
 Pflegekinder
 (Art. 4 Abs. 1 Bst. c FamZG)
 
 Für Pflegekinder besteht ein Anspruch auf Familienzulagen, wenn sie im Sinne von
-Artikel 49 Absatz 1 der Verordnung vom 31. Oktober 19477 über die Alters- und
+Artikel 49 Absatz 1 der Verordnung vom 31. Oktober 19478 über die Alters- und
 Hinterlassenenversicherung unentgeltlich zu dauernder Pflege und Erziehung aufgenommen worden sind.
 Art. 6
 
@@ -178,7 +189,7 @@ der Anspruch in der Schweiz auf einer Erwerbstätigkeit beruht;
 c.
 
 die Familienzulage für ein Kind bestimmt ist, zu dem ein Kindesverhältnis
-im Sinne des Zivilgesetzbuches8 besteht (Art. 4 Abs. 1 Bst. a FamZG); und
+im Sinne des Zivilgesetzbuches9 besteht (Art. 4 Abs. 1 Bst. a FamZG); und
 
 d.
 
@@ -186,16 +197,16 @@ das Kind das 16. Altersjahr noch nicht vollendet hat.
 
 2 Für Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 1a Absatz 1 Buch-
 
-stabe c oder Absatz 3 Buchstabe a AHVG9 oder aufgrund einer zwischenstaatlichen
+stabe c oder Absatz 3 Buchstabe a AHVG10 oder aufgrund einer zwischenstaatlichen
 Vereinbarung obligatorisch in der AHV versichert sind, besteht der Anspruch auf
 Familienzulagen für Kinder mit Wohnsitz im Ausland auch ohne staatsvertragliche
 Verpflichtung, sofern die Bedingungen nach Absatz 1 Buchstaben a und c erfüllt
 sind.
 
-6
 7
 8
 9
+10
 
 SR 211.231
 SR 831.101
@@ -233,7 +244,6 @@ Beträgt die Kaufkraft im Wohnsitzstaat des Kindes höchstens ein Drittel der
 Kaufkraft in der Schweiz, so wird ein Drittel des gesetzlichen Mindestbetrags ausgerichtet.
 
 2 Die Zuteilung der Wohnsitzstaaten wird auf den gleichen Zeitpunkt angepasst wie
-
 die Mindestansätze der Familienzulagen.
 3 Die Zuordnung eines Staates zu einer der Gruppen nach Absatz 1 erfolgt aufgrund
 
@@ -261,9 +271,9 @@ Koordination
 
 1 Ist der Arbeitnehmer oder die Arbeitnehmerin aus einem der in Artikel 324a Ab-
 
-sätze 1 und 3 des Obligationenrechts (OR)10 genannten Gründe an der Arbeitsleistung verhindert, so werden die Familienzulagen nach Eintritt der Arbeitsverhinderung noch während des laufenden Monats und der drei darauf folgenden Monate
-ausgerichtet, auch wenn der gesetzliche Lohnanspruch erloschen ist.
-10
+sätze 1 und 3 des Obligationenrechts (OR)11 genannten Gründe an der Arbeitsleistung verhindert, so werden die Familienzulagen nach Eintritt der Arbeitsverhinderung noch während des laufenden Monats und der drei darauf folgenden
+Monate ausgerichtet, auch wenn der gesetzliche Lohnanspruch erloschen ist.
+11
 
 4
 
@@ -295,6 +305,7 @@ Zuständige Familienausgleichskasse
 1 Ist eine Person bei mehreren Arbeitgebern beschäftigt, so ist die Familienaus-
 
 gleichskasse des Arbeitgebers zuständig, der den höchsten Lohn ausrichtet.
+
 2 Das Bundesamt für Sozialversicherungen erlässt Weisungen über die Bestimmung
 
 der zuständigen Familienausgleichskasse bei unregelmässiger Beschäftigung bei
@@ -321,9 +332,9 @@ Finanzierung der Familienausgleichskassen
 aus der Schwankungsreserve sowie die Zahlungen aus einem allfälligen kantonalen
 Lastenausgleich finanziert.
 2 Die Schwankungsreserve ist angemessen, wenn ihr Bestand mindestens 20 und
-
 höchstens 100 Prozent einer durchschnittlichen Jahresausgabe für Familienzulagen
 beträgt.
+
 Art. 14
 
 Verwendung der Liquidationsüberschüsse
@@ -346,17 +357,18 @@ Art. 15
 eidgenössischen Gerichte und die Bundesanstalten eine Familienausgleichskasse. Es
 können sich ihr auch andere Institutionen anschliessen, die der Oberaufsicht des
 Bundes unterstellt sind oder zum Bund in enger Beziehung stehen.
+
 2 Die Familienausgleichskasse der EAK ist ein Spezialfonds des Bundes im Sinne
 
-von Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 200511.
+von Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 200512.
+
 3 Der Bund stellt der Familienausgleichskasse der EAK das erforderliche Personal,
 
 die Räumlichkeiten und die Betriebsmittel gegen Entschädigung zur Verfügung. Die
 Entschädigung des Bundes und die übrigen Verwaltungskosten gehen zulasten der
 Arbeitgeber. Die Arbeitgeber beteiligen sich auch an der Bildung der Schwankungsreserve.
-4 Das Eidgenössische Finanzdepartement kann im Einvernehmen mit dem Eidgenös-
 
-sischen Departement des Innern und dem Eidgenössischen Departement für auswärtige Angelegenheiten Ausführungsbestimmungen insbesondere über die Organisation, die Kassenzugehörigkeit, die Arbeitgeberkontrolle, die Beitragsgestaltung, die
+4 Das Eidgenössische Finanzdepartement kann im Einvernehmen mit dem Eidgenössischen Departement des Innern und dem Eidgenössischen Departement für auswärtige Angelegenheiten Ausführungsbestimmungen insbesondere über die Organisation, die Kassenzugehörigkeit, die Arbeitgeberkontrolle, die Beitragsgestaltung, die
 Verwaltungskosten, die Bildung der Schwankungsreserve und die Kassenrevision
 erlassen.
 
@@ -368,8 +380,8 @@ Nichterwerbstätige Personen
 
 Nicht als nichterwerbstätige Personen im Sinne des FamZG gelten:
 
-11
 12
+13
 
 6
 
@@ -386,7 +398,7 @@ AHV bezieht;
 
 c.
 
-Personen, deren AHV-Beiträge nach Artikel 3 Absatz 3 AHVG12 als bezahlt
+Personen, deren AHV-Beiträge nach Artikel 3 Absatz 3 AHVG13 als bezahlt
 gelten.
 
 SR 611.0
@@ -396,8 +408,8 @@ SR 831.10
 
 Verordnung
 
-d.13 Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe
-nach Artikel 82 des Asylgesetzes vom 26. Juni 199814, deren Beiträge nach
+d.14 Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe
+nach Artikel 82 des Asylgesetzes vom 26. Juni 199815, deren Beiträge nach
 Artikel 14 Absatz 2bis des AHVG noch nicht festgesetzt sind.
 Art. 17
 
@@ -405,13 +417,238 @@ Bemessung des Einkommens der Nichterwerbstätigen
 (Art. 19 Abs. 2 FamZG)
 
 Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare
-Einkommen nach dem Bundesgesetz vom 14. Dezember 199015 über die direkte
+Einkommen nach dem Bundesgesetz vom 14. Dezember 199016 über die direkte
 Bundessteuer massgebend.
 Art. 18
 
 Vorbehalt von kantonalen Regelungen
 
 Die Kantone können für die Berechtigten günstigere Regelungen festlegen.
+
+4a. Abschnitt:17 Familienzulagenregister
+Art. 18a
+
+Inhalt des Familienzulagenregisters
+
+1 Das Familienzulagenregister enthält die folgenden Daten:
+
+14
+15
+16
+17
+
+a.
+
+Versichertennummer, Familienname, Vornamen, Geburtsdatum und Geschlecht des anspruchsbegründenden Kindes;
+
+b.
+
+Versichertennummer, Familienname, Vornamen, Geburtsdatum und Geschlecht der anspruchsberechtigten Person;
+
+c.
+
+die Beziehung des anspruchsbegründenden Kindes zur anspruchsberechtigten Person;
+
+d.
+
+den Erwerbsstatus der anspruchsberechtigten Person;
+
+e.
+
+die für die Festsetzung und Ausrichtung der Familienzulage zuständige Stelle nach Artikel 21c FamZG;
+
+f.
+
+die für die Dossierführung zuständige Zweig- oder Abrechnungsstelle,
+sofern sie nicht mit der Stelle nach Buchstabe e identisch ist;
+
+g.
+
+die Art der Familienzulage;
+
+h.
+
+die gesetzliche Grundlage der Familienzulage;
+
+i.
+
+den Beginn und das Ende des Anspruchs;
+
+j.
+
+den Arbeitgeber, sofern die Familienausgleichskasse, der er angeschlossen
+ist, dies verlangt.
+Eingefügt durch Ziff. I der V vom 28. Okt. 2009, in Kraft seit 8. Nov. 2009
+(AS 2009 5367).
+SR 142.31
+SR 642.11
+Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4495).
+
+7
+
+836.21
+
+Familienzulagen
+
+2 Das Bundesamt für Sozialversicherungen erlässt Weisungen über die Einzelheiten
+
+der zu erfassenden Daten.
+Art. 18b
+
+Zugangsberechtigte Stellen
+
+Die folgenden Stellen haben mittels Abrufverfahren Zugang zum Familienzulagenregister:
+a.
+
+die Stellen nach Artikel 21c FamZG;
+
+b.
+
+die schweizerischen Stellen, die für die Koordination der Familienzulagen
+im internationalen Verhältnis zuständig sind;
+
+c.
+
+die kantonalen Behörden, welche die Aufsicht nach Artikel 17 Absatz 2
+FamZG ausüben;
+
+d.
+
+das Bundesamt für Sozialversicherungen, soweit es Aufgaben nach Artikel 27 Absatz 2 FamZG und Artikel 72 Absatz 1 erster Satz AHVG erfüllt;
+
+e.
+
+das Staatssekretariat für Wirtschaft, soweit es Aufgaben nach Artikel 83
+Absatz 1 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198218 erfüllt.
+
+Art. 18c
+
+Ausnahmen von der öffentlichen Zugänglichkeit
+
+1 Die für die Adoption und Kindesschutzmassnahmen zuständigen Behörden können
+
+die Zentrale Ausgleichsstelle anweisen, zur Wahrung des Kindeswohls die Daten zu
+einem Kind von der öffentlichen Zugänglichkeit auszunehmen.
+
+2 Die Zentrale Ausgleichsstelle nimmt die Daten innerhalb eines Arbeitstages nach
+
+Eingang der Anweisung von der öffentlichen Zugänglichkeit aus.
+Art. 18d
+
+Meldepflicht
+
+1 Genehmigen die Stellen nach Artikel 21c FamZG einen Antrag auf Familienzu-
+
+lagen oder nehmen sie eine den Zulagenanspruch beeinflussende Änderung vor, so
+melden sie der Zentralen Ausgleichsstelle die Daten nach Artikel 18a Absatz 1
+innerhalb eines Arbeitstages.
+
+2 Die Arbeitgeber melden den Stellen nach Artikel 21c FamZG laufend die für die
+
+Erfüllung der Meldepflicht nach Absatz 1 erforderlichen Daten. Erhalten sie Kenntnis von einer den Zulagenanspruch beeinflussenden Änderung, so melden sie diese
+innerhalb von zehn Arbeitstagen.
+Art. 18e
+
+Kontrolle der Meldepflicht
+
+1 Das Bundesamt für Sozialversicherungen kontrolliert mindestens einmal pro Jahr
+
+die Anzahl der eingegangenen Meldungen jeder Stelle nach Artikel 21c FamZG.
+2 Stellt es Mängel fest oder vermutet es Versäumnisse, so fordert es die betreffende
+
+Stelle unter Fristansetzung auf, die erforderlichen Daten nachzuliefern.
+
+18
+
+8
+
+SR 837.0
+
+836.21
+
+Verordnung
+
+3 Kommt die Stelle der Aufforderung nicht nach, so meldet das Bundesamt für
+
+Sozialversicherungen sie bei der zuständigen Aufsichtsbehörde.
+Art. 18f
+
+Meldeverkehr und Datenbearbeitung
+
+1 Der Meldeverkehr zwischen den Stellen nach Artikel 21c FamZG und der Zentra-
+
+len Ausgleichsstelle erfolgt in einem elektronischen Verfahren.
+
+2 Die Zentrale Ausgleichsstelle erfasst die Daten im Familienzulagenregister, nach-
+
+dem sie die nötigen Überprüfungen vorgenommen hat.
+
+3 Die Stellen nach Artikel 21c FamZG sind für die Richtigkeit der Daten verant-
+
+wortlich.
+Art. 18g
+
+Mitwirkung
+
+1 Die Stellen nach Artikel 21c FamZG wirken beim Betrieb und bei der Weiter-
+
+entwicklung des Familienzulagenregisters mit.
+
+2 Sie können insbesondere Vorschläge für die Weiterentwicklung einbringen und zu
+
+Vorschlägen des Bundes Stellung nehmen.
+Art. 18h
+
+Datenschutz und Informatiksicherheit
+
+1 Der Datenschutz und die Informatiksicherheit richten sich nach:
+
+a.
+
+der Verordnung vom 14. Juni 199319 zum Bundesgesetz über den Datenschutz;
+
+b.
+
+den Artikeln 8–10 der Verordnung vom 26. September 200320 über die
+Informatik und Telekommunikation in der Bundesverwaltung;
+
+c.
+
+den Weisungen des Informatikrates Bund vom 27. September 200421 über
+die Informatiksicherheit in der Bundesverwaltung.
+
+2 Die Zentrale Ausgleichsstelle, die Stellen nach Artikel 21c FamZG und die Arbeit-
+
+geber treffen die notwendigen organisatorischen und technischen Massnahmen zur
+Sicherung der Daten.
+Art. 18i
+
+Aufbewahrungsdauer
+
+1 Die Daten des Familienzulagenregisters werden ab Ende des Monats, in dem der
+
+Anspruch auf die Familienzulage endet, fünf Jahre aufbewahrt; nach Ablauf dieser
+Frist werden sie dem Bundesarchiv zur Archivierung angeboten.
+
+2 Die vom Bundesarchiv als nicht archivwürdig eingestuften Daten werden vernich-
+
+tet.
+
+19
+20
+21
+
+SR 235.11
+SR 172.010.58
+Diese Weisungen sind in elektronischer Form auf der Internetseite des IRB abrufbar:
+http://www.isb.admin.ch/themen/sicherheit/00150/00836/index.html?lang=de.
+
+9
+
+836.21
+
+Familienzulagen
 
 5. Abschnitt: Beschwerdebefugnis der Behörden
 Art. 19
@@ -420,8 +657,8 @@ Art. 19
 kassen sind berechtigt, gegen Entscheide der kantonalen Versicherungsgerichte beim
 Bundesgericht Beschwerde zu erheben. Das Bundesamt für Sozialversicherungen ist
 auch zur Beschwerde gegen Entscheide des Bundesverwaltungsgerichts berechtigt.
-2 Die Entscheide sind den beschwerdeberechtigten Behörden mit eingeschriebenem
 
+2 Die Entscheide sind den beschwerdeberechtigten Behörden mit eingeschriebenem
 Brief zuzustellen.
 
 6. Abschnitt: Statistik
@@ -433,10 +670,6 @@ Arbeitnehmer, an Nichterwerbstätige und, soweit die Kantone solche Regelungen
 kennen, an Selbstständigerwerbende.
 2 Die Statistik enthält insbesondere Angaben über:
 
-13
-14
-15
-
 a.
 
 die Familienausgleichskassen, die ihnen angeschlossenen Arbeitgeber und
@@ -445,17 +678,6 @@ die der Beitragspflicht unterstellten Einkommen;
 b.
 
 die Finanzierung der Familienzulagen und der Verwaltungskosten;
-
-Eingefügt durch Ziff. I der V vom 28. Okt. 2009, in Kraft seit 8. Nov. 2009
-(AS 2009 5367).
-SR 142.31
-SR 642.11
-
-7
-
-836.21
-
-Familienzulagen
 
 c.
 
@@ -481,6 +703,13 @@ Art. 22
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+10
+
+836.21
+
+Verordnung
+
 Art. 23
 
 Übergangsbestimmungen
@@ -494,71 +723,45 @@ von drei Jahren abzubauen.
 Errichtung zuzüglich einer marktüblichen Verzinsung innerhalb von drei Jahren
 nach dem Inkrafttreten dieser Verordnung zurück. Sie überwälzt diese Kosten auf
 die Arbeitgeber.
+Art. 23a22
+
+Übergangsbestimmungen zur Änderung vom 8. September 2010
+
+1 Das Familienzulagenregister wird im Laufe des Jahres 2011 in Betrieb genommen.
+
+Das Bundesamt für Sozialversicherungen bestimmt in Absprache mit der Zentralen
+Ausgleichsstelle den Zeitpunkt und informiert die Stellen nach Artikel 21c FamZG
+mindestens zwei Monate im Voraus.
+2 Die Stellen nach Artikel 21c FamZG melden der Zentralen Ausgleichsstelle bis
+
+zum 15. des Monats vor Inbetriebnahme die Daten nach Artikel 18a Absatz 1 für
+sämtliche Familienzulagen, die sie ab dem Zeitpunkt der Inbetriebnahme ausrichten.
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-8
+22
 
-Verordnung
+Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010
+(AS 2010 4495).
 
-836.21
-Anhang
-(Art. 22)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Rahmenverordnung BPG vom 20. Dezember 200016
-Art. 10
-…
-
-2. Bundespersonalverordnung vom 3. Juli 200117
-Art. 38 Abs. 1
-…
-Art. 44 Abs. 2 Bst. h und i
-…
-Art. 51
-…
-Art. 51a
-…
-Art. 51b
-…
-Art. 62 Abs. 2
-…
-Art. 83 Abs. 2 und 3
-…
-
-16
-17
-
-SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.220.111.3. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-9
+11
 
 836.21
 
 Familienzulagen
 
-Art. 86 Abs. 1
-…
+Anhang
+(Art. 22)
 
-3. Verordnung vom 11. November 195218 über die Familienzulagen
-in der Landwirtschaft
-Art. 1 Abs. 3
-Aufgehoben
-Art. 2
-…
-Art. 2a
-…
-Art. 3b
-…
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…23
 
-18
+23
 
-10
+12
 
-SR 836.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2008 145 konsultiert werden.
