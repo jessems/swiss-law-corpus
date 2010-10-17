@@ -4,8 +4,8 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2009-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20091221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20091221-de-pdf-a.pdf"
+version: "2010-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20101018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20101018-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,14 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 21. Dezember 2009)
+(Stand am 18. Oktober 2010)
 
 Die Schweizerische Eidgenossenschaft, im Folgenden «Schweiz» genannt,
 und
-die Europäische Gemeinschaft, im Folgenden «Gemeinschaft» genannt,
+die Europäische Gemeinschaft2, im Folgenden «Gemeinschaft» genannt,
 beide im Folgenden «Vertragsparteien» genannt –
 eingedenk der engen Beziehungen zwischen der Gemeinschaft und der Schweiz,
-in Anbetracht des Freihandelsabkommens zwischen der Schweiz und der Europäischen Wirtschaftsgemeinschaft vom 22. Juli 19722,
+in Anbetracht des Freihandelsabkommens zwischen der Schweiz und der Europäischen Wirtschaftsgemeinschaft vom 22. Juli 19723,
 in dem Wunsch, ein Abkommen zu schliessen, das die gegenseitige Anerkennung
 der Ergebnisse der für den Zugang zu den Märkten der Vertragsparteien verbindlich
 vorgeschriebenen Konformitätsbewertungsverfahren ermöglicht,
@@ -47,6 +47,8 @@ AS 2002 1803; BBl 1999 6128
 1
 Art. 1 Abs. 1 Bst. c des BB vom 8. Okt. 1999 (AS 2002 1527)
 2
+Heute: Europäische Union
+3
 SR 0.632.401
 
 1
@@ -65,11 +67,11 @@ Art. 1
 Ziel
 
 (1) Die Gemeinschaft und die Schweiz anerkennen gegenseitig die von den gemäss
-den in diesem Abkommen festgelegten Verfahren anerkannten Stellen (im Folgenden «anerkannte Konformitätsbewertungsstellen» genannt)3 ausgestellten Berichte,
+den in diesem Abkommen festgelegten Verfahren anerkannten Stellen (im Folgenden «anerkannte Konformitätsbewertungsstellen» genannt)4 ausgestellten Berichte,
 Bescheinigungen, Zulassungen und Konformitätskennzeichen sowie die Konformitätserklärungen des Herstellers, mit denen die Übereinstimmung mit den Anforderungen der anderen Vertragspartei in den in Artikel 3 genannten Bereichen bescheinigt wird.
 (2) Zur Vermeidung doppelter Verfahren in den Fällen, in denen die schweizerischen Anforderungen mit denen der Gemeinschaft als gleichwertig beurteilt werden,
 anerkennen die Gemeinschaft und die Schweiz gegenseitig die von den anerkannten
-Konformitätsbewertungsstellen4 ausgestellten Berichte, Bescheinigungen und Zulassungen sowie die Konformitätserklärungen des Herstellers, mit denen die Übereinstimmung mit ihren jeweiligen Anforderungen in den in Artikel 3 genannten Bereichen bescheinigt wird. In den Berichten, Bescheinigungen, Zulassungen und
+Konformitätsbewertungsstellen5 ausgestellten Berichte, Bescheinigungen und Zulassungen sowie die Konformitätserklärungen des Herstellers, mit denen die Übereinstimmung mit ihren jeweiligen Anforderungen in den in Artikel 3 genannten Bereichen bescheinigt wird. In den Berichten, Bescheinigungen, Zulassungen und
 Konformitätserklärungen des Herstellers wird insbesondere angegeben, dass die
 betreffenden Produkte mit den Rechtsvorschriften der Gemeinschaft übereinstimmen. Die in den Rechtsvorschriften einer Vertragspartei vorgeschriebenen Konformitätskennzeichen sind auf den Waren anzubringen, die im Gebiet dieser Vertragspartei in Verkehr gebracht werden.
 (3) Der Ausschuss nach Artikel 10 legt fest, in welchen Fällen Absatz 2 Anwendung findet.
@@ -84,8 +86,8 @@ genügt;
 «Konformitätsbewertungsstelle» die öffentlich-rechtliche oder privatrechtliche
 Stelle, zu deren Tätigkeiten die Durchführung des gesamten Konformitätsbewertungsverfahrens oder einzelner Teile davon gehört;
 
-3
 4
+5
 
 2
 
@@ -101,7 +103,7 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 «Benennende Behörde» die Stelle, die die Befugnis zur Benennung oder zur Rücknahme der Benennung, zur Aussetzung oder zum Widerruf der Aussetzung der
 Benennung der ihrer Zuständigkeit unterstellten Konformitätsbewertungsstellen
 besitzt.
-(2) Zur Bestimmung der Bedeutung der in diesem Abkommen verwendeten allgemeinen Begriffe der Konformitätsbewertung können die von ISO und IEC festgelegten Begriffsbestimmungen herangezogen werden.5
+(2) Zur Bestimmung der Bedeutung der in diesem Abkommen verwendeten allgemeinen Begriffe der Konformitätsbewertung können die von ISO und IEC festgelegten Begriffsbestimmungen herangezogen werden.6
 Art. 3
 
 Geltungsbereich
@@ -126,13 +128,13 @@ Abschnitt V:
 gegebenenfalls zusätzliche Bestimmungen.
 
 (3) Anhang 2 enthält die allgemeinen Grundsätze für die Benennung der Konformitätsbewertungsstellen.
-Art. 46
+Art. 47
 
 Ursprung
 
 Die Bestimmungen dieses Abkommens gelten für die unter dieses Abkommen
 fallenden Waren unabhängig von ihrem Ursprung.
-Art. 57
+Art. 58
 
 Anerkannte Konformitätsbewertungsstellen
 
@@ -140,9 +142,9 @@ Die Vertragsparteien kommen überein, dass Konformitätsbewertungsstellen, die
 nach den in Artikel 11 festlegten Verfahren anerkannt wurden, die Voraussetzungen
 für die Durchführung der Konformitätsbewertung erfüllen.
 
-5
 6
 7
+8
 
 Fassung gemäss Art. 1 Ziff. 2 des Abk. vom 22. Dez. 2006, in Kraft seit
 1. Febr. 2007 (AS 2007 713).
@@ -154,7 +156,7 @@ Fassung gemäss Art. 1 Ziff. 4 des Abk. vom 22. Dez. 2006, in Kraft seit
 3
 
 0.946.526.81
-Art. 68
+Art. 69
 
 Aussenhandel
 
@@ -172,7 +174,8 @@ Art. 7
 Überprüfung der Benennungsverfahren
 
 (1) Die Vertragsparteien unterrichten einander über die Verfahren, die von ihnen
-angewandt werden, um sicherzustellen, dass die in Anhang 2 enthaltenen allgemeinen Grundsätze für die Benennung der anerkannten und ihrer Zuständigkeit unterstellten Konformitätsbewertungsstellen9 vorbehaltlich der Bestimmungen der Abschnitte IV des Anhangs 1 beachtet werden.
+angewandt werden, um sicherzustellen, dass die in Anhang 2 enthaltenen allgemeinen Grundsätze für die Benennung der anerkannten und ihrer Zuständigkeit unterstellten Konformitätsbewertungsstellen10 vorbehaltlich der Bestimmungen der
+Abschnitte IV des Anhangs 1 beachtet werden.
 (2) Die Vertragsparteien vergleichen ihre Methoden, mit denen überprüft wird, ob
 die Konformitätsbewertungsstellen den allgemeinen Grundsätzen für die Benennung
 nach Anhang 2 vorbehaltlich der Bestimmungen der Abschnitte IV des Anhangs 1
@@ -186,15 +189,15 @@ Art. 8
 
 (1) Jede Vertragspartei hat das Recht, in Ausnahmefällen die fachliche Kompetenz
 der von der anderen Vertragspartei vorgeschlagenen oder der anerkannten und der
-Zuständigkeit dieser Vertragspartei unterstellten Konformitätsbewertungsstellen10
+Zuständigkeit dieser Vertragspartei unterstellten Konformitätsbewertungsstellen11
 anzufechten.
 Eine solche Anfechtung ist in einem an die andere Vertragspartei gerichteten
-Schreiben mit objektiven und sachdienlichen Argumenten zu begründen …11.
+Schreiben mit objektiven und sachdienlichen Argumenten zu begründen …12.
 
-8
 9
 10
 11
+12
 
 4
 
@@ -223,7 +226,7 @@ vorgeschriebenen Anforderungen überprüfen zu lassen.
 dem Zeitpunkt, zu dem die Uneinigkeit festgestellt wurde, bis zu einer Einigung im
 Ausschuss ausgesetzt. Eine solche Aussetzung wird in die gemeinsame Liste der
 anerkannten Konformitätsbewertungsstellen, auf die in Anhang 1 verwiesen wird,
-aufgenommen12.
+aufgenommen13.
 Art. 9
 
 Durchführung des Abkommens
@@ -231,17 +234,17 @@ Durchführung des Abkommens
 (1) Die Vertragsparteien arbeiten mit dem Ziel zusammen, eine zufrieden stellende
 Anwendung der Rechts- und Verwaltungsvorschriften nach Anhang 1 sicherzustellen.
 (2) Die benennenden Behörden vergewissern sich mit geeigneten Mitteln, dass die
-in Anhang 2 enthaltenen allgemeinen Grundsätze für die Benennung der anerkannten und ihrer Zuständigkeit unterstellten Konformitätsbewertungsstellen13 vorbehaltlich der Bestimmungen der Abschnitte IV des Anhangs 1 beachtet werden.
+in Anhang 2 enthaltenen allgemeinen Grundsätze für die Benennung der anerkannten und ihrer Zuständigkeit unterstellten Konformitätsbewertungsstellen14 vorbehaltlich der Bestimmungen der Abschnitte IV des Anhangs 1 beachtet werden.
 (3) Im Hinblick auf eine einheitliche Anwendung der Konformitätsbewertungsverfahren, die in den in diesem Abkommen aufgeführten Rechtsvorschriften der
-Vertragsparteien vorgesehen sind, beteiligen sich die anerkannten Konformitätsbewertungsstellen14 in geeigneter Weise an den Koordinierungs- und Vergleichsmassnahmen, die von jeder Vertragspartei in den unter Anhang 1 fallenden Sektoren
+Vertragsparteien vorgesehen sind, beteiligen sich die anerkannten Konformitätsbewertungsstellen15 in geeigneter Weise an den Koordinierungs- und Vergleichsmassnahmen, die von jeder Vertragspartei in den unter Anhang 1 fallenden Sektoren
 durchgeführt werden. Die benennenden Behörden bemühen sich nach besten Kräften
 darum, zu gewährleisten, dass die anerkannten Konformitätsbewertungsstellen in
-geeigneter Weise zusammenarbeiten.15
+geeigneter Weise zusammenarbeiten.16
 
-12
 13
 14
 15
+16
 
 Zweiter Satz eingefügt durch Art. 1 Ziff. 7 iii des Abk. vom 22. Dez. 2006, in Kraft seit
 1. Febr. 2007 (AS 2007 713).
@@ -293,11 +296,11 @@ die Entscheidung über die Rücknahme einer Anerkennung von Konformitätsbewertu
 e)
 
 die Prüfung der Rechts- und Verwaltungsvorschriften, die die Vertragsparteien einander nach Artikel 12 notifizieren, zwecks Bewertung der Auswirkungen auf das Abkommen und Änderung der betroffenen Abschnitte des
-Anhangs 1.16
+Anhangs 1.17
 
 (5) Der Ausschuss kann auf Vorschlag einer Vertragspartei die Anhänge dieses
 Abkommens ändern.
-Art. 1117
+Art. 1118
 
 Anerkennung, Rücknahme der Anerkennung, Änderung des Tätigkeitsbereichs und Aussetzung der Anerkennung von Konformitätsbewertungsstellen
 
@@ -305,8 +308,8 @@ Anerkennung, Rücknahme der Anerkennung, Änderung des Tätigkeitsbereichs und A
 in den einschlägigen Kapiteln in Anhang 1 festgelegten Anforderungen folgendes
 Verfahren:
 
-16
 17
+18
 
 6
 
@@ -368,9 +371,9 @@ Aussenhandel
 
 (2) Jede Vertragspartei unterrichtet die andere Vertragspartei über beabsichtigte
 Änderungen der Rechts- und Verwaltungsvorschriften, die für dieses Abkommen
-von Bedeutung sind, und notifiziert der anderen Vertragspartei schriftlich18 die
+von Bedeutung sind, und notifiziert der anderen Vertragspartei schriftlich19 die
 neuen Bestimmungen spätestens sechzig Tage vor deren Inkrafttreten.
-(2a) Jede Vertragspartei notifiziert der anderen Vertragspartei schriftlich Änderungen bei ihren benennenden Behörden oder zuständigen Behörden.19
+(2a) Jede Vertragspartei notifiziert der anderen Vertragspartei schriftlich Änderungen bei ihren benennenden Behörden oder zuständigen Behörden.20
 (3) Sofern die Rechtsvorschriften einer Vertragspartei vorsehen, dass bestimmte
 Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige Behörde zur Verfügung gehalten werden müssen, kann die zuständige Behörde sich
 auch an die zuständige Behörde der anderen Vertragspartei oder direkt an den Hersteller oder gegebenenfalls an seinen im Gebiet der anderen Vertragspartei ansässigen Bevollmächtigten wenden, um diese Informationen zu erhalten.
@@ -402,8 +405,8 @@ Vertragspartei dieses Abkommens ist, für die andere Vertragspartei keinerlei Ve
 Berichte, Bescheinigungen und Kennzeichen einer Konformitätsbewertungsstelle
 dieses Drittlandes mit sich bringt, ausgenommen in den Fällen, in denen zwischen
 den Vertragsparteien eine ausdrückliche Vereinbarung hierüber getroffen wurde.
-18
 19
+20
 
 8
 
@@ -460,8 +463,8 @@ Inkrafttreten und Geltungsdauer
 (1) Dieses Abkommen bedarf der Ratifikation oder Genehmigung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am ersten Tag des zweiten
 Monats in Kraft, der auf die letzte Notifikation der Hinterlegung der Ratifikationsoder Genehmigungsurkunden aller nachstehenden sieben Abkommen folgt:
 
-20
 21
+22
 
 –
 
@@ -469,11 +472,11 @@ Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen,
 
 –
 
-Abkommen über die Freizügigkeit20,
+Abkommen über die Freizügigkeit21,
 
 –
 
-Abkommen über den Luftverkehr21,
+Abkommen über den Luftverkehr22,
 
 SR 0.142.112.681
 SR 0.748.127.192.68
@@ -486,19 +489,19 @@ Aussenhandel
 
 –
 
-Abkommen über den Güter- und Personenverkehr auf Schiene und Strasse22,
+Abkommen über den Güter- und Personenverkehr auf Schiene und Strasse23,
 
 –
 
-Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen23,
+Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen24,
 
 –
 
-Abkommen über bestimmte Aspekte des öffentlichen Beschaffungswesens24,
+Abkommen über bestimmte Aspekte des öffentlichen Beschaffungswesens25,
 
 –
 
-Abkommen über die wissenschaftliche und technologische Zusammenarbeit25.
+Abkommen über die wissenschaftliche und technologische Zusammenarbeit26.
 
 (2) Dieses Abkommen wird für eine anfängliche Dauer von sieben Jahren geschlossen. Es verlängert sich für unbestimmte Zeit, sofern die Gemeinschaft oder die
 Schweiz der anderen Vertragspartei vor Ablauf der anfänglichen Geltungsdauer
@@ -525,10 +528,10 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-22
 23
 24
 25
+26
 
 10
 
@@ -540,7 +543,7 @@ SR 0.420.513.1
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-Anhang 126
+Anhang 127
 
 Produktbereiche
 Dieser Anhang wird nach Sektoren in die folgenden Kapitel unterteilt:
@@ -613,11 +616,16 @@ Kapitel 17
 
 Aufzüge
 
-26
+Kapitel 18
+
+Biozid-Produkte
+
+27
 
 Fassung gemäss Ziff. 1 des Beschlusses Nr. 2/2008 des Ausschusses vom 16. Mai 2008
 (AS 2009 4621). Bereinigt gemäss Beschluss Nr. 1/2009 des Ausschusses vom
-21. Dez. 2009, in Kraft seit 21. Dez. 2009 (AS 2010 4003).
+21. Dez. 2009 (AS 2010 4003) und gemäss Beschluss Nr. 1/2010 des Ausschusses vom
+18. Okt. 2010, in Kraft seit 18. Okt. 2010 (AS 2011 1355).
 
 11
 
@@ -1646,7 +1654,7 @@ Gemeinschaft
 
 Richtlinie 2000/14/EG des Europäischen Parlaments und des
 Rates vom 8. Mai 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über umweltbelastende
-Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen (ABl. L162 vom
+Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen (ABl. L 162 vom
 3.7.2000, S. 1), geändert durch die Richtlinie 2005/88/EG
 des Europäischen Parlaments und des Rates vom
 14. Dezember 2005 (ABl. L 344 vom 27.12.2005, S. 44) und
@@ -1789,9 +1797,17 @@ Mengendeklaration von Waren in Handel und Verkehr
 101. Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen
 Fertigpackungen (SR 941.281.1) und spätere Änderungen
 
+35
+
+0.946.526.81
+
+Aussenhandel
+
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Gemeinschaft
+
+Schweiz
 
 10.
 
@@ -1799,16 +1815,8 @@ Richtlinie 71/316/EWG des Rates vom 26. Juli 1971 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten
 betreffend gemeinsame Vorschriften über Messgeräte sowie
 über Mess- und Prüfverfahren, zuletzt geändert durch die
-35
-
-0.946.526.81
-
-Aussenhandel
-
 Richtlinie 2007/13/EG der Kommission vom 7. März 2007
 (ABl. L 73 vom 13.3.2007, S. 10)
-
-Schweiz
 
 11.
 
@@ -1861,8 +1869,6 @@ Rates vom 31. März 2004 über Messgeräte (ABl. L 135 vom
 (AS 1994 3109)
 104. Messmittelverordnung vom 15. Februar 2006
 (AS 2006 1453)
-105. Verordnung des Eidgenössischen Justiz- und Polizeidepartement vom 16. April 2004 über nichtselbsttätige
-Waagen (AS 2004 2093)
 
 36
 
@@ -1870,6 +1876,8 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
+105. Verordnung des Eidgenössischen Justiz- und Polizeidepartement vom 16. April 2004 über nichtselbsttätige
+Waagen (AS 2004 2093)
 106. Verordnung des Eidgenössischen Justiz- und Polizeidepartement vom 19. März 2006 über Längenmessmittel
 (AS 2006 1433)
 107. Verordnung des Eidgenössischen Justiz- und Polizeidepartement vom 19. März 2006 über Raummasse
@@ -1956,6 +1964,7 @@ b) Die Zeichnungen, auf die in Anhang II Nummer 3.2.1 Bezug genommen wird, werde
 8
 
 0,0
+
 6
 
 0,27
@@ -2033,784 +2042,184 @@ Kraftfahrzeuge
 
 Abschnitt I
 Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 2
+Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
-Gemeinschaft
+Union
 
 40
 
 1.
 
-Richtlinie 70/156/EWG des Rates vom 6. Februar 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Betriebserlaubnis für Kraftfahrzeuge und Kraftfahrzeuganhänger, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
-2.
-
-Richtlinie 70/157/EWG des Rates vom 6. Februar 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-den zulässigen Geräuschpegel und die Auspuffvorrichtung
-von Kraftfahrzeugen, zuletzt geändert durch die Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
+Richtlinie 2007/46/EG des Europäischen Parlaments und des
+Rates vom 5. September 2007 zur Schaffung eines Rahmens
+für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie) (ABl. L 263 vom 9.10.2007, S. 1), zuletzt
+geändert durch die Verordnung (EG) Nr. 661/2009 des
+Europäischen Parlaments und des Rates vom 13. Juli 2009
+(ABl. L 200 vom 31.7.2009, S. 1), und unter Berücksichtigung der in Anhang IV der Richtlinie 2007/46/EG aufgeführten Rechtsakte in den geänderten Fassungen bis zum
+14. Oktober 2009 sowie der Änderungen des vorstehend
+genannten Anhangs beziehungsweise der darin aufgeführten
+Rechtsakte, die nach dem Verfahren des Abschnitts V Absatz 1 angenommen wurden (im Folgenden insgesamt
+«Rahmenrichtlinie 2007/46/EG» genannt)
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
+Schweiz
+
 0.946.526.81
 
-3.
+100. Verordnung vom 19. Juni 1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (AS 1995
+4145), unter Berücksichtigung der geänderten Fassungen bis
+zum 14. Oktober 2009 (AS 2009 5705) sowie der Änderungen, die nach dem Verfahren des Abschnitts V Absatz 1
+angenommen wurden
+101. Verordnung vom 19. Juni 1995 über die Typengenehmigung
+von Strassenfahrzeugen (AS 1995 3997), unter Berücksichtigung der geänderten Fassungen bis zum 14. Oktober 2009
+(AS 2009 5805) sowie der Änderungen, die nach dem Verfahren des Abschnitts V Absatz 1 angenommen wurden
 
-Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Massnahmen gegen die Verunreinigung der Luft durch Abgase von Kraftfahrzeugmotoren mit Fremdzündung, zuletzt
-geändert durch die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
+Abschnitt II
+Konformitätsbewertungsstellen
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
 
-4.
+Abschnitt III
+Benennende Behörden
+Die Liste der von den Vertragsparteien bekanntgegebenen benennenden Behörden
+wird von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
-Richtlinie 70/221/EWG des Rates vom 20. März 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Behälter für flüssigen Kraftstoff und den Unterfahrschutz
-von Kraftfahrzeugen und Kraftfahrzeuganhängern, zuletzt
-geändert durch die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
+Abschnitt IV
+Besondere Grundsätze für die Benennung der Konformitätsbewertungsstellen
+Bei der Benennung der Konformitätsbewertungsstellen stützen sich die benennenden
+Behörden auf ihre in Abschnitt I genannten Rechts- und Verwaltungsvorschriften.
 
-5.
-
-Richtlinie 70/222/EWG des Rates vom 20. März 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Anbringungsstellen und die Anbringung der amtlichen
-Kennzeichen an der Rückseite von Kraftfahrzeugen und
-Kraftfahrzeuganhängern (ABl. L 76 vom 6.4.1970, S. 25),
-zuletzt angepasst durch den Beschluss des Rates der
-Europäischen Union vom 25. April 2005 (ABl. L 157 vom
-21.6.2005, S. 9)
-
-6.
-
-Richtlinie 70/311/EWG des Rates vom 8. Juni 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Lenkanlagen von Kraftfahrzeugen und Kraftfahrzeuganhängern, zuletzt geändert durch die Richtlinie 1999/7/EG
-der Kommission vom 26. Januar 1999 (ABl. L 40 vom
-13.2.1999, S. 36)
-
-7.
-
-Richtlinie 70/387/EWG des Rates vom 27. Juli 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Türen von Kraftfahrzeugen und Kraftfahrzeuganhängern,
-zuletzt geändert durch die Richtlinie 2001/31/EG der
-Kommission vom 8. Mai 2001 (ABl. L 130 vom 12.5.2001,
-S. 33)
-
-8.
-
-Richtlinie 70/388/EWG des Rates vom 27. Juli 1970 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Vorrichtungen für Schallzeichen von Kraftfahrzeugen,
-zuletzt geändert durch die Richtlinie 2006/96/EWG des
-Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
-9.
-
-Richtlinie 71/127/EWG des Rates vom 1. März 1971 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Rückspiegel von Kraftfahrzeugen, zuletzt geändert durch die
-Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
+Abschnitt V
+Zusätzliche Bestimmungen
+Die Bestimmungen dieses Abschnitts gelten ausschliesslich für die Beziehungen
+zwischen der Schweiz und der Europäischen Union.
 
 41
 
 0.946.526.81
 
-42
-
 Aussenhandel
 
-10.
+1. Änderungen des Anhangs IV beziehungsweise der in Anhang IV der Richtlinie 2007/46/EG aufgeführten Rechtsakte
+Nach dem 14. Oktober 2009 in der Europäischen Union angenommene und in Anhang IV der Richtlinie 2007/46/EG aufgeführte Rechtsvorschriften werden nach
+Abschluss des nachstehenden Verfahrens als unter Artikel 1 Absatz 2 dieses Abkommens fallende Bestimmungen betrachtet:
+a)
 
-Richtlinie 71/320/EWG des Rates vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Bremsanlagen bestimmter Klassen von Kraftfahrzeugen
-und deren Anhängern, zuletzt geändert durch die Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
+Unbeschadet des Artikels 12 Absatz 2 dieses Abkommens notifiziert die Europäische Union der Schweiz die Änderungen des Anhangs IV der Richtlinie
+2007/46/EG beziehungsweise der darin aufgeführten Rechtsakte unverzüglich nach deren Veröffentlichung im Amtsblatt der Europäischen Union.
 
-11.
+b)
 
-Richtlinie 72/245/EWG des Rates vom 20. Juni 1972 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Funkentstörung von Kraftfahrzeugmotoren mit Fremdzündung, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
+Die Schweiz notifiziert der Europäischen Union die Annahme der neuen Bestimmungen und den Erlass der entsprechenden schweizerischen Rechtsvorschriften bevor diese Änderungen in der Europäischen Union zur Anwendung gelangen.
 
-12.
+c)
 
-Richtlinie 72/306/EWG des Rates vom 2. August 1972 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Massnahmen gegen die Emission verunreinigender Stoffe
-aus Dieselmotoren zum Antrieb von Fahrzeugen, zuletzt
-geändert durch die Richtlinie 2005/21/EG der Kommission
-vom 7. März 2005 (ABl. L 61 vom 8.3.2005, S. 21)
+Die Änderungen der Rechtsvorschriften gelten ab dem Zeitpunkt ihrer Notifizierung durch die Schweiz als in Abschnitt I aufgenommen.
 
-13.
+Der Gemischte Ausschuss nimmt regelmässig Kenntnis von den obengenannten
+Änderungen. Die vorgenommenen Änderungen werden veröffentlicht.
+2. Informationsaustausch
+Die für die Typgenehmigung zuständigen Behörden in der Schweiz und in
+den Mitgliedstaaten tauschen insbesondere die Informationen nach Artikel 8 Absätze 5–8 der Rahmenrichtlinie 2007/46/EG aus.
+Verweigert die Schweiz oder ein Mitgliedstaat die Typgenehmigung nach Artikel 8
+Absatz 3 der Rahmenrichtlinie 2007/46/EG, so übermittelt das betreffende Land den
+anderen Mitgliedstaaten, der Schweiz und der Kommission unverzüglich ausführliche Unterlagen mit einer Begründung seiner Entscheidung und Belegen für seine
+Feststellungen.
+3. Anerkennung der Fahrzeug-Typgenehmigung
+Die Schweiz erkennt auch die Fahrzeug-Typgenehmigungen an, die vor Inkrafttreten dieses Abkommens von den für die Typgenehmigungen zuständigen Behörden
+nach der Richtlinie 70/156/EWG des Rates vom 6. Februar 1970 (ABl. L 42 vom
+23.2.1970, S. 1), zuletzt geändert durch die Richtlinie 2007/37/EG der Kommission
+vom 21. Juni 2007 (ABl. L 161 vom 22.6.2007, S. 60), erteilt wurden und in der
+Europäischen Union noch gelten.
+Die Europäische Union erkennt die von der Schweiz erteilten Fahrzeug-Typgenehmigungen an, sofern die schweizerischen Anforderungen als den Anforderungen der
+Rahmenrichtlinie 2007/46/EG gleichwertig befunden werden.
+Die Anerkennung der von der Schweiz erteilten Fahrzeug-Typgenehmigungen wird
+ausgesetzt, wenn die Schweiz es versäumt, ihre Rechtsvorschriften an das jeweils
+geltende Recht der Europäischen Union anzupassen.
 
-Richtlinie 74/60/EWG des Rates vom 17. Dezember 1973
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Innenausstattung der Kraftfahrzeuge (Teile im
-Insassenraum – ausgenommen Innenrückspiegel –, Anordnung der Betätigungseinrichtungen, Dach und Schiebedach,
-Rückenlehne und hinterer Teil der Sitze), zuletzt geändert
-durch die Richtlinie 2000/4/EG des Europäischen Parlaments
-und des Rates vom 28. Februar 2000 (ABl. L 87 vom
-8.4.2000, S. 22)
-
-14.
-
-Richtlinie 74/61/EWG des Rates vom 17. Dezember 1973
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Sicherungseinrichtung gegen unbefugte Benützung
-von Kraftfahrzeugen, zuletzt geändert durch die Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
-
-15.
-
-Richtlinie 74/297/EWG des Rates vom 4. Juni 1974 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Innenausstattung von Kraftfahrzeugen (Verhalten der
-Lenkanlage bei Unfallstössen), zuletzt geändert durch die
-Richtlinie 91/662/EWG der Kommission vom
-6. Dezember 1991 (ABl. L 366 vom 31.12.1991, S. 1),
-berichtigt im ABl. L 172 vom 27.6.1992, S. 86.
+42
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-16.
-
-Richtlinie 74/408/EWG des Rates vom 22. Juli 1974 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Innenausstattung der Kraftfahrzeuge (Widerstandsfähigkeit der Sitze und ihrer Verankerung), zuletzt geändert durch
-die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
-
-17.
-
-Richtlinie 74/483/EWG des Rates vom 17. September 1974
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die vorstehenden Aussenkanten bei Kraftfahrzeugen,
-zuletzt geändert durch die Richtlinie 2007/15/EG der
-Kommission vom 14. März 2007 (ABl. L 75 vom 15.3.2007,
-S. 21)
-
-18.
-
-Richtlinie 75/443/EWG des Rates vom 26. Juni 1975 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-den Rückwärtsgang und das Geschwindigkeitsmessgerät in
-Kraftfahrzeugen, zuletzt geändert durch die Richtlinie 97/39/EG der Kommission vom 24. Juni 1997
-(ABl. L 177 vom 5.7.1997, S. 15)
-
-19.
-
-Richtlinie 76/114/EWG des Rates vom 18. Dezember 1975
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über Schilder, vorgeschriebene Angaben, deren Lage und
-Anbringungsart an Kraftfahrzeugen und Kraftfahrzeuganhängern, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
-20.
-
-Richtlinie 76/115/EWG des Rates vom 18. Dezember 1975
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Verankerungen der Sicherheitsgurte in Kraftfahrzeugen, zuletzt geändert durch die Richtlinie 2005/41/EG
-des Europäischen Parlaments und des Rates vom
-7. September 2005 (ABl. L 255 vom 30.9.2005, S. 149)
-
-21.
-
-Richtlinie 76/756/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-den Anbau der Beleuchtungs- und Lichtsignaleinrichtungen
-für Kraftfahrzeuge und Kraftfahrzeuganhänger, zuletzt
-geändert durch die Richtlinie 2007/35/EG der Kommission
-vom 18. Juni 2007 (ABl. L 157 vom 19.6.2007, S. 14)
-
-22.
-
-Richtlinie 76/757/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Rückstrahler für Kraftfahrzeuge und Kraftfahrzeuganhänger,
-zuletzt geändert durch die Richtlinie 2006/96/EG des Rates
-vom 20. November 2006 (ABl. L 363 vom 25.3.1998, S. 81)
-
+4. Schutzklauseln
+Den geltenden Rechtsvorschriften entsprechende Fahrzeuge, Systeme, Bauteile oder
+selbstständige technische Einheiten
+1. Stellt ein Mitgliedstaat oder die Schweiz fest, dass neue Fahrzeuge, Systeme,
+Bauteile oder selbstständige technische Einheiten ein erhebliches Risiko für die
+Sicherheit im Strassenverkehr darstellen oder die Umwelt oder die öffentliche Gesundheit ernsthaft gefährden, obwohl sie den für sie geltenden Anforderungen entsprechen oder ordnungsgemäss gekennzeichnet sind, so kann das betreffende Land
+die Zulassung solcher Fahrzeuge oder den Verkauf oder die Inbetriebnahme solcher
+Fahrzeuge, Bauteile oder selbstständigen technischen Einheiten in seinem Hoheitsgebiet für eine Dauer von höchstens sechs Monaten untersagen.
+In einem solchen Fall unterrichtet der betreffende Mitgliedstaat oder die Schweiz
+unverzüglich den Hersteller, die anderen Mitgliedstaaten, die Schweiz und die
+Kommission unter Angabe der Gründe für die Entscheidung.
+2. Die Kommission und die Schweiz hören die betroffenen Vertragsparteien, insbesondere ihre jeweiligen Genehmigungsbehörden, die die Typgenehmigung erteilt
+haben, so bald wie möglich an. Der Ausschuss wird laufend unterrichtet und führt
+erforderlichenfalls Konsultationen durch, um eine Lösung herbeizuführen.
+Nicht mit dem genehmigten Typ übereinstimmende Fahrzeuge, Systeme, Bauteile
+und selbstständige technische Einheiten
+1. Hat ein Mitgliedstaat oder die Schweiz eine Typgenehmigung erteilt und stellt
+fest, dass neue Fahrzeuge, Systeme, Bauteile oder selbstständige technische Einheiten, die mit einer Übereinstimmungsbescheinigung oder einem Genehmigungszeichen versehen sind, nicht mit dem Typ übereinstimmen, für den die Genehmigung
+erteilt wurde, so ergreift das betreffende Land die notwendigen Massnahmen, einschliesslich erforderlichenfalls des Entzugs der Typgenehmigung, um sicherzustellen, dass die hergestellten Fahrzeuge, Systeme, Bauteile oder selbstständigen technischen Einheiten mit dem jeweils genehmigten Typ in Übereinstimmung gebracht
+werden. Die Genehmigungsbehörde des betreffenden Mitgliedstaats oder der
+Schweiz unterrichtet die Genehmigungsbehörden der anderen Mitgliedstaaten
+und/oder der Schweiz von den ergriffenen Massnahmen.
+2. Für die Zwecke des Absatzes 1 gelten Abweichungen von den Angaben im
+Typgenehmigungsbogen oder in der Beschreibungsmappe als Nichtübereinstimmung mit dem genehmigten Typ.
+Eine Abweichung des Fahrzeugs vom genehmigten Typ liegt nicht vor, wenn die
+nach den einschlägigen Rechtsakten zulässigen Toleranzen eingehalten werden.
+3. Weist ein Mitgliedstaat oder die Schweiz nach, dass neue Fahrzeuge, Bauteile
+oder selbstständige technische Einheiten, die mit einer Übereinstimmungsbescheinigung oder einem Genehmigungszeichen versehen sind, nicht mit dem genehmigten Typ übereinstimmen, so kann das betreffende Land den Mitgliedstaat, der die
+Typgenehmigung erteilt hat, oder die Schweiz, falls sie die Typgenehmigung erteilt
+hat, auffordern, sich zu vergewissern, dass die hergestellten Fahrzeuge, Systeme,
+Bauteile oder selbstständigen technischen Einheiten weiterhin mit dem jeweils
 43
 
 0.946.526.81
 
+Aussenhandel
+
+genehmigten Typ übereinstimmen. Bei Erhalt einer derartigen Aufforderung ergreift
+der betroffene Mitgliedstaat beziehungsweise die Schweiz möglichst bald, auf jeden
+Fall aber innerhalb von sechs Monaten ab dem Datum der Aufforderung, die hierzu
+notwendigen Massnahmen.
+4. Die Genehmigungsbehörde fordert das Land (Mitgliedstaat oder Schweiz), das
+die Typgenehmigung für das System, das Bauteil, die selbstständige technische
+Einheit oder das unvollständige Fahrzeug erteilt hat, in folgenden Fällen auf, die
+notwendigen Massnahmen zu ergreifen, um sicherzustellen, dass die hergestellten
+Fahrzeuge wieder mit dem genehmigten Typ in Übereinstimmung gebracht werden:
+a)
+
+im Falle einer Typgenehmigung für ein Fahrzeug, wenn die Nichtübereinstimmung eines Fahrzeugs ausschliesslich auf die Nichtübereinstimmung eines Systems, eines Bauteils oder einer selbstständigen technischen Einheit
+zurückzuführen ist;
+
+b)
+
+im Falle einer Mehrstufen-Typgenehmigung, wenn die Nichtübereinstimmung eines vervollständigten Fahrzeugs ausschliesslich auf die Nichtübereinstimmung eines Systems, eines Bauteils oder einer selbstständigen technischen Einheit, das/die Bestandteil des unvollständigen Fahrzeugs ist, oder
+auf die Nichtübereinstimmung des unvollständigen Fahrzeugs selbst zurückzuführen ist.
+
+Bei Erhalt einer derartigen Aufforderung ergreift der betroffene Mitgliedstaat beziehungsweise die Schweiz möglichst bald, auf jeden Fall aber innerhalb von sechs
+Monaten ab dem Tag der Aufforderung die hierzu notwendigen Massnahmen, erforderlichenfalls unter Mitwirkung des auffordernden Mitgliedstaats beziehungsweise
+der Schweiz. Wird eine Nichtübereinstimmung festgestellt, so ergreift die Genehmigungsbehörde des Landes (Mitgliedstaat oder Schweiz), das die Typgenehmigung
+für das System, das Bauteil, die selbstständige technische Einheit oder die Genehmigung für das unvollständige Fahrzeug erteilt hat, die in Absatz 1 genannten Massnahmen.
+5. Die Genehmigungsbehörden unterrichten einander innerhalb von 20 Arbeitstagen
+über jeden Entzug einer Typgenehmigung und die Gründe hierfür.
+6. Bestreitet das Land (Mitgliedstaat oder Schweiz), das die Typgenehmigung erteilt
+hat, die ihm gemeldete Nichtübereinstimmung, so bemühen sich die betroffenen
+Mitgliedstaaten und die Schweiz darum, die Unstimmigkeiten auszuräumen. Der
+Ausschuss wird laufend unterrichtet und führt erforderlichenfalls Konsultationen
+durch, um eine Lösung herbeizuführen.
+
 44
 
-Aussenhandel
-
-23.
-
-Richtlinie 76/758/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über Umrissleuchten, Begrenzungsleuchten, Schlussleuchten
-und Bremsleuchten für Kraftfahrzeuge und Kraftfahrzeuganhänger, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
-24.
-
-Richtlinie 76/759/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Fahrtrichtungsanzeiger für Kraftfahrzeuge und Kraftfahrzeuganhänger, zuletzt geändert durch die Richtlinie
-2006/96/EG des Rates vom 20. November 2006 (ABl. L 363
-vom 20.12.2006, S. 81)
-
-25.
-
-Richtlinie 76/760/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Beleuchtungseinrichtungen für das hintere Kennzeichen von
-Kraftfahrzeugen und Kraftfahrzeuganhängern, zuletzt
-geändert durch die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
-
-26.
-
-Richtlinie 76/761/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Kraftfahrzeugscheinwerfer für Fernlicht und/oder Abblendlicht sowie über Glühlampen für diese Scheinwerfer, zuletzt
-geändert durch die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
-
-27.
-
-Richtlinie 76/762/EWG des Rates vom 27. Juli 1976 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Nebelscheinwerfer für Kraftfahrzeuge und über Glühlampen
-für diese Scheinwerfer, zuletzt geändert durch die Richtlinie
-2006/96/EG des Rates vom 20. November 2006 (ABl. L 363
-vom 20.12.2006, S. 81)
-
-28.
-
-Richtlinie 77/389/EWG des Rates vom 17. Mai 1977 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Abschleppeinrichtungen an Kraftfahrzeugen, zuletzt
-geändert durch die Richtlinie 96/64/EG der Kommission
-vom 2. Oktober 1996 (ABl. L 258 vom 11.10.1996, S. 26)
-
-29.
-
-Richtlinie 77/538/EWG des Rates vom 28. Juni 1977 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Nebelschlussleuchten für Kraftfahrzeuge und Kraftfahrzeuganhänger, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-30.
-
-Richtlinie 77/539/EWG des Rates vom 28. Juni 1977 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Rückfahrscheinwerfer für Kraftfahrzeuge und Kraftfahrzeuganhänger, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
-31.
-
-Richtlinie 77/540/EWG des Rates vom 28. Juni 1977 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Parkleuchten für Kraftfahrzeuge, zuletzt geändert durch die
-Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
-
-32.
-
-Richtlinie 77/541/EWG des Rates vom 28. Juni 1977 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Sicherheitsgurte und Haltesysteme für Kraftfahrzeuge,
-zuletzt geändert durch die Richtlinie 2006/96/EG des Rates
-vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
-S. 81)
-
-33.
-
-Richtlinie 77/649/EWG des Rates vom 27. September 1977
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über das Sichtfeld der Fahrer von Kraftfahrzeugen, zuletzt
-geändert durch die Richtlinie 90/630/EWG der Kommission
-vom 30. Oktober 1990 (ABl. L 341 vom 6.12.1990, S. 20)
-
-34.
-
-Richtlinie 78/316/EWG des Rates vom 21. Dezember 1977
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Innenausstattung der Kraftfahrzeuge (Kennzeichnung der Betätigungseinrichtungen, Kontrollleuchten
-und Anzeiger), zuletzt geändert durch die Richtlinie
-94/53/EG der Kommission vom 15. November 1994
-(ABl. L 299 vom 22.11.1994, S. 26)
-
-35.
-
-Richtlinie 78/317/EWG des Rates vom 21. Dezember 1977
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über Entfrostungs- und Trocknungsanlagen für die verglasten Flächen von Kraftfahrzeugen (ABl. L 81 vom 28.3.1978,
-S. 27) und berichtigt im ABl. L 194 vom 19.7.1978, S. 30
-
-36.
-
-Richtlinie 78/318/EWG des Rates vom 21. Dezember 1977
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Scheibenwischer und die Scheibenwascher von
-Kraftfahrzeugen, zuletzt geändert durch die Richtlinie
-2006/96/EG des Rates vom 20. November 2006 (ABl. L 363
-vom 20.12.2006, S. 81)
-
-37.
-
-Richtlinie 78/549/EWG des Rates vom 12. Juni 1978 zur
-45
-
-0.946.526.81
-
-Aussenhandel
-
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Radabdeckungen von Kraftfahrzeugen, zuletzt geändert
-durch die Richtlinie 94/78/EG der Kommission vom
-21. Dezember 1994 (ABl. L 354 vom 31.12.1994, S. 10),
-berichtigt im ABl. L 153 vom 4.7.1995, S. 35
-
-46
-
-38.
-
-Richtlinie 78/932/EWG des Rates vom 16. Oktober 1978 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Kopfstützen für Sitze von Kraftfahrzeugen, zuletzt geändert
-durch die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
-
-39.
-
-Richtlinie 80/1268/EWG des Rates vom 16. Dezember 1980
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über den Kraftstoffverbrauch von Kraftfahrzeugen, zuletzt
-geändert durch die Richtlinie 2004/3/EG des Europäischen
-Parlaments und des Rates vom 11. Februar 2004 (ABl. L 49
-vom 19.2.2004, S. 36)
-
-40.
-
-Richtlinie 80/1269/EWG des Rates vom 16. Dezember 1980
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Motorleistung von Kraftfahrzeugen, zuletzt
-geändert durch die Richtlinie 99/99/EG der Kommission
-vom 15. Dezember 1999 (ABl. L 334 vom 28.12.1999,
-S. 32)
-
-41.
-
-Richtlinie 88/77/EWG des Rates vom 3. Dezember 1987 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Massnahmen gegen die Emission gasförmiger Schadstoffe
-aus Dieselmotoren zum Antrieb von Fahrzeugen, zuletzt
-geändert durch die Richtlinie 2005/55/EG des Europäischen
-Parlaments und des Rates vom 20.10.2005 (ABl. L 275 vom
-17.2.1996, S. 1)
-
-42.
-
-Richtlinie 89/297/EWG des Rates vom 13. April 1989 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-seitliche Schutzvorrichtungen (Seitenschutz) bestimmter
-Kraftfahrzeuge und Kraftfahrzeuganhänger (ABl. L 124 vom
-5.5.1989, S. 1)
-
-43.
-
-Richtlinie 91/226/EWG des Rates vom 27. März 1991 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Spritzschutzsysteme an bestimmten Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern, zuletzt geändert durch
-die Richtlinie 2006/96/EG des Rates vom 20. November
-2006 (ABl. L 363 vom 20.12.2006, S. 81)
-
-44.
-
-Richtlinie 92/21/EWG des Rates vom 31. März 1992 über
-Massen und Abmessungen von Kraftfahrzeugen der Klasse
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-M1, zuletzt geändert durch die Richtlinie 95/48/EG der
-Kommission vom 20. September 1995 (ABl. L 233 vom
-30.9.1995, S. 73), berichtigt im ABl. L 252 vom 20.10.1995,
-S. 27, und im ABl. L 304 vom 16.12.1995, S. 60
-45.
-
-Richtlinie 92/22/EWG des Rates vom 31. März 1992 über
-Sicherheitsscheiben und Werkstoffe für Windschutzscheiben
-in Kraftfahrzeugen und Kraftfahrzeuganhängern, zuletzt
-geändert durch die Richtlinie 2001/92/EG der Kommission
-vom 30. Oktober 2001 (ABl. L 291 vom 8.11.2001, S. 24)
-
-46.
-
-Richtlinie 92/23/EWG des Rates vom 31. März 1992 über
-Reifen von Kraftfahrzeugen und Kraftfahrzeuganhängern
-und über ihre Montage, zuletzt geändert durch die Richtlinie
-2005/11/EG der Kommission vom 16. Februar 2005
-(ABl. L 46 vom 17.2.2005, S. 42)
-
-47.
-
-Richtlinie 92/24/EWG des Rates vom 31. März 1992 über
-Geschwindigkeitsbegrenzungseinrichtungen und vergleichbare Geschwindigkeitsbegrenzungssysteme für bestimmte
-Kraftfahrzeugklassen (ABl. L 129 vom 14.5.1992, S. 154),
-zuletzt geändert durch die Richtlinie 2004/11/EG des
-Europäischen Parlaments und des Rates vom
-11. Februar 2004 (ABl. L 44 vom 14.2.2004, S. 19)
-
-48.
-
-Richtlinie 92/114/EWG des Rates vom 17. Dezember 1992
-über die vorstehenden Aussenkanten vor der Führerhausrückwand von Kraftfahrzeugen der Klasse N (ABl. L 409
-vom 31.12.1992, S. 17)
-
-49.
-
-Richtlinie 94/20/EG des Europäischen Parlaments und des
-Rates vom 30. Mai 1994 über mechanische Verbindungseinrichtungen von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie ihre Anbringung an diesen Fahrzeugen,
-zuletzt geändert durch die Richtlinie 2006/96/EG des Rates
-vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
-S. 81)
-
-50.
-
-Richtlinie 95/28/EG des Europäischen Parlaments und des
-Rates vom 24. Oktober 1995 über das Brennverhalten von
-Werkstoffen der Innenausstattung bestimmter Kraftfahrzeugklassen, zuletzt geändert durch die Richtlinie 2006/96/EG
-des Rates vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81)
-
-51.
-
-Richtlinie 96/27/EG des Europäischen Parlaments und des
-Rates vom 20. Mai 1996 über den Schutz der Kraftfahrzeug47
-
-0.946.526.81
-
-Aussenhandel
-
-insassen beim Seitenaufprall und zur Änderung der Richtlinie 70/156/EWG (ABl. L 169 vom 8.7.1996, S. 1) und
-berichtigt im ABl. L 102 vom 19.4.1997, S. 46
-
-48
-
-52.
-
-Richtlinie 96/79/EG des Europäischen Parlaments und des
-Rates vom 16. Dezember 1996 über den Schutz der Kraftfahrzeuginsassen beim Frontalaufprall und zur Änderung der
-Richtlinie 70/156/EWG, zuletzt geändert durch die Richtlinie 1999/98/EG der Kommission vom 15. Dezember 1999
-(ABl. L 9 vom 13.1.2000, S. 14)
-
-53.
-
-Richtlinie 97/27/EG des Europäischen Parlaments und des
-Rates vom 22. Juli 1997 über die Massen und Abmessungen
-bestimmter Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern und zur Änderung der Richtlinie 70/156/EWG,
-zuletzt geändert durch die Richtlinie 2003/19/EG der
-Kommission vom 21. März 2003 (ABl. L 79 vom 26.3.2003,
-S. 6)
-
-54.
-
-Richtlinie 98/91/EG des Europäischen Parlaments und des
-Rates vom 14. Dezember 1998 über Kraftfahrzeuge und
-Kraftfahrzeuganhänger, die zur Beförderung gefährlicher
-Güter auf der Strasse bestimmt sind, und zur Änderung der
-Richtlinie 70/156/EWG über die Betriebserlaubnis für Kraftfahrzeuge und Kraftfahrzeuganhänger (ABl. L 11 vom
-16.1.1999, S. 25)
-
-55.
-
-Richtlinie 2000/40/EG des Europäischen Parlaments und des
-Rates vom 26. Juni 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über den vorderen Unterfahrschutz von Kraftfahrzeugen und zur Änderung der Richtlinie
-70/156/EWG des Rates, zuletzt geändert durch die Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
-
-56.
-
-Richtlinie 2001/56/EG des Europäischen Parlaments und des
-Rates vom 27. September 2001 über Heizanlagen für Kraftfahrzeuge und Kraftfahrzeuganhänger und zur Änderung der
-Richtlinie 70/156/EWG des Rates sowie zur Aufhebung der
-Richtlinie 78/548/EWG des Rates, zuletzt geändert durch die
-Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
-
-57.
-
-Richtlinie 2001/85/EG des Europäischen Parlaments und des
-Rates vom 20. November 2001 über besondere Vorschriften
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-für Fahrzeuge zur Personenbeförderung mit mehr als acht
-Sitzplätzen ausser dem Fahrersitz und zur Änderung der
-Richtlinien 70/156/EWG und 97/27/EG, zuletzt geändert
-durch die Richtlinie 2006/96/EG des Rates vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S 81)
-58.
-
-Richtlinie 2003/97/EG des Europäischen Parlaments und des
-Rates vom 10. November 2003 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Typgenehmigung
-von Einrichtungen für indirekte Sicht und von mit solchen
-Einrichtungen ausgestatteten Fahrzeugen sowie zur
-Änderung der Richtlinie 70/156/EWG und zur Aufhebung
-der Richtlinie 71/127/EWG, zuletzt geändert durch die
-Richtlinie 2006/96/EG des Rates vom 20. November 2006
-(ABl. L 363 vom 20.12.2006, S. 81)
-
-59.
-
-Richtlinie 2003/102/EG des Europäischen Parlaments und
-des Rates vom 17. November 2003 zum Schutz von Fussgängern und anderen ungeschützten Verkehrsteilnehmern
-vor und bei Kollisionen mit Kraftfahrzeugen und zur
-Änderung der Richtlinie 70/156/EWG des Rates, ergänzt
-durch die Entscheidung 2004/90/EG der Kommission vom
-23. Dezember 2003 (ABl. L 31 vom 4.2.2004, S. 21),
-berichtigt im ABl. L 25 vom 1.2.2007, S. 12
-
-60.
-
-Richtlinie 2004/108/EG des Europäischen Parlaments und
-des Rates vom 15. Dezember 2004 zur Angleichung der
-Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit und zur Aufhebung der Richtlinie 89/336/EWG (ABl. L 390 vom 31.12.2004, S. 24)
-
-61.
-
-Richtlinie 2005/55/EG des Europäischen Parlaments und des
-Rates vom 28. September 2005 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die
-Emission gasförmiger Schadstoffe und luftverunreinigender
-Partikel aus Selbstzündungsmotoren zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe aus mit
-Flüssiggas oder Erdgas betriebenen Fremdzündungsmotoren
-zum Antrieb von Fahrzeugen, zuletzt geändert durch die
-Richtlinie 2006/81/EG der Kommission vom 23. Oktober
-2006 (ABl. L 362 vom 20.12.2006, S. 92)
-
-62.
-
-Richtlinie 2005/64/EG des Europäischen Parlaments und des
-Rates vom 26. Oktober 2005 über die Typgenehmigung für
-Kraftfahrzeuge hinsichtlich ihrer Wiederverwendbarkeit, Recyclingfähigkeit und Verwertbarkeit und zur Änderung der
-Richtlinie 70/156/EWG (ABl. L 310 vom 25.11.2005, S. 10)
-
-63.
-
-Richtlinie 2005/66/EG des Europäischen Parlaments und des
-Rates vom 26. Oktober 2005 über die Verwendung von
-49
-
-0.946.526.81
-
-Aussenhandel
-
-Frontschutzsystemen an Fahrzeugen und zur Änderung der
-Richtlinie 70/156/EWG des Rates (ABl. L 309 vom
-25.11.2005, S. 37)
-64.
-
-Schweiz
-
-Richtlinie 2006/40/EG des Europäischen Parlaments und
-des Rates vom 17. Mai 2006 über Emissionen aus Klimaanlagen in Kraftfahrzeugen und zur Änderung der Richtlinie 70/156/EWG des Rates (ABl. L 161, 14.6.2006, S. 12)
-
-100. Verordnung vom 19. Juni 1995 über technische
-Anforderungen an Transportmotorwagen und deren
-Anhänger (TAFV 1) (AS 1995 4145), zuletzt geändert am
-28. März 2007 (AS 2007 2177)
-101. Verordnung vom 19. Juni 1995 über die Typengenehmigung
-von Strassenfahrzeugen (TGV) (AS 1995 3997), zuletzt
-geändert am 29. November 2006 (AS 2007 95)
-
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
-
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
-Abschnitt IV
-Besondere Grundsätze für die Benennung der Konformitätsbewertungsstellen
-Für die Benennung der Konformitätsbewertungsstellen beziehen sich die benennenden Behörden auf ihre Rechts- und Verwaltungsvorschriften in Abschnitt I.
-
-Abschnitt V
-Zusätzliche Bestimmungen
-
-50
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-Die Bestimmungen dieses Abschnitts gelten ausschliesslich für die Beziehungen
-zwischen der Schweiz und der Europäischen Gemeinschaft.
-1. Informationsaustausch
-Die für die Erteilung der Typgenehmigung zuständigen Behörden der Schweiz und
-der Mitgliedstaaten tauschen insbesondere die Informationen nach Artikel 4 Absätze 5 und 6 der Richtlinie 70/156/EWG des Rates, zuletzt geändert durch die Richtlinie 2006/96/EG vom 20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81),
-aus.
-Verweigern die Schweiz oder die Mitgliedstaaten die Typgenehmigung gemäss
-Artikel 4 Absatz 2 der Richtlinie 70/156/EWG des Rates, zuletzt geändert durch die
-Richtlinie 2006/96/EG vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
-S. 81), so unterrichten ihre zuständigen Behörden einander unter Angabe der Gründe
-für ihre Entscheidung. Die zuständige schweizerische Behörde unterrichtet ebenfalls
-die Kommission.
-2. Anerkennung der Fahrzeug-Typgenehmigung
-Die Schweiz erkennt auch die Fahrzeug-Typgenehmigung an, die vor Inkrafttreten
-dieses Abkommens von den für die Erteilung der Typgenehmigung zuständigen
-Behörden gemäss den Bestimmungen der Richtlinie 70/156/EWG des Rates, zuletzt
-geändert durch die Richtlinie 2006/96/EG vom 20. November 2006 (ABl. L 363
-vom 20.12.2006, S. 81), erteilt wurde und in der EG noch gilt.
-Die Europäische Gemeinschaft erkennt die von der Schweiz erteilte FahrzeugTypgenehmigung an, sofern die schweizerischen Anforderungen als gleichwertig
-mit den Anforderungen der Richtlinie 70/156/EWG des Rates, zuletzt geändert
-durch die Richtlinie 2006/96/EG vom 20. November 2006 (ABl. L 363 vom
-20.12.2006, S. 81), gelten.
-Die Anerkennung der von der Schweiz erteilten Typgenehmigung wird ausgesetzt,
-wenn die Schweiz es versäumen sollte, ihre Rechtsvorschriften an das jeweils geltende Gemeinschafsrecht für die Typgenehmigung anzupassen.
-3. Schutzklauseln für die Fahrzeug-Typgenehmigung
-Zulassung und Inbetriebnahme
-1. Die einzelnen Mitgliedstaaten und die Schweiz ermöglichen die Zulassung bzw.
-gestatten den Verkauf oder die Inbetriebnahme von neuen Fahrzeugen hinsichtlich
-ihrer Bau- und Wirkungsweise nur dann, wenn sie mit einer gültigen Übereinstimmungsbescheinigung versehen sind. Bei unvollständigen Fahrzeugen dürfen die
-Mitgliedstaaten und die Schweiz den Verkauf nicht verbieten, jedoch können sie
-ihre ständige Zulassung und ihre Inbetriebnahme verweigern, solange sie nicht
-vervollständigt sind.
-2. Die einzelnen Mitgliedstaaten und die Schweiz gestatten den Verkauf oder die
-Inbetriebnahme von Bauteilen und selbständigen technischen Einheiten nur dann,
-wenn sie den Bestimmungen der jeweiligen Einzelrichtlinie bzw. den Anforderungen der schweizerischen Rechtsvorschriften, die der jeweiligen Einzelrichtlinie
-entsprechen, genügen.
-51
-
-0.946.526.81
-
-Aussenhandel
-
-3. Stellt ein Mitgliedstaat oder die Schweiz fest, dass Fahrzeuge, Bauteile oder
-selbständige technische Einheiten eines bestimmten Typs die Sicherheit des Strassenverkehrs ernsthaft gefährden, obwohl sie mit einer gültigen Übereinstimmungsbescheinigung oder einer ordnungsgemässen Kennzeichnung versehen sind, so kann
-er/sie für eine Dauer von höchstens sechs Monaten die Zulassung solcher Fahrzeuge
-verweigern oder den Verkauf oder die Inbetriebnahme solcher Fahrzeuge, Bauteile
-oder selbständigen technischen Einheiten auf seinem/ihrem Hoheitsgebiet verbieten.
-Die anderen Mitgliedstaaten, die Schweiz und die Kommission werden unter Angabe der Gründe für diese Entscheidung unverzüglich hiervon unterrichtet. Bestreitet
-der Mitgliedstaat oder die Schweiz, der/die die Typgenehmigung erteilt hat, die
-ihm/ihr gemeldete Gefährdung der Strassenverkehrssicherheit, so bemühen sich die
-betreffenden Mitgliedstaaten bzw. die Schweiz um die Beilegung des Streitfalles.
-Die Kommission und der Ausschuss werden laufend über den Sachstand unterrichtet
-und führen erforderlichenfalls Konsultationen, um eine Lösung herbeizuführen.
-Massnahmen betreffend die Konformität der Produktion
-1. Erteilt ein Mitgliedstaat oder die Schweiz eine Typgenehmigung, trifft er/sie
-bezüglich dieser Genehmigung die notwendigen Massnahmen gemäss Anhang X der
-Rahmenrichtlinie 70/156/EWG des Rates, zuletzt geändert durch die Richtlinie
-2006/96/EG vom 20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81), um –
-gegebenenfalls in Zusammenarbeit mit den Genehmigungsbehörden der anderen
-Mitgliedstaaten oder der Schweiz – zu prüfen, ob geeignete Vorkehrungen getroffen
-wurden, damit die hergestellten Fahrzeuge, Systeme, Bauteile oder selbständigen
-technischen Einheiten jeweils mit dem genehmigten Typ übereinstimmen.
-2. Hat ein Mitgliedstaat oder die Schweiz eine Typgenehmigung erteilt, trifft er/sie
-bezüglich dieser Genehmigung die notwendigen Massnahmen gemäss Anhang X der
-Rahmenrichtlinie 70/156/EWG des Rates, zuletzt geändert durch die Richtlinie
-2006/96/EG vom 20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81), um –
-gegebenenfalls in Zusammenarbeit mit den Genehmigungsbehörden der anderen
-Mitgliedstaaten oder der Schweiz – zu prüfen, ob die Vorkehrungen nach Absatz 1
-weiterhin angemessen sind und die hergestellten Fahrzeuge, Systeme, Bauteile oder
-selbständigen technischen Einheiten weiterhin mit dem genehmigten Typ übereinstimmen. Die Überwachung der Übereinstimmung der hergestellten Erzeugnisse
-mit dem genehmigten Typ beschränkt sich auf die Verfahren nach Anhang X Abschnitt 2 der Rahmenrichtlinie 70/156/EWG des Rates, zuletzt geändert durch die
-Richtlinie 2006/96/EG vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
-S. 81), sowie auf die Verfahren, die in den besondere Anforderungen enthaltenden
-Einzelrichtlinien vorgesehen sind.
-Nichtübereinstimmung mit dem genehmigten Typ
-1. Eine Nichtübereinstimmung mit dem genehmigten Typ liegt vor, wenn Abweichungen von den Merkmalen im Typgenehmigungsbogen und/oder den Beschreibungsunterlagen festgestellt werden, die von dem Mitgliedstaat oder der Schweiz,
-der/die die Typgenehmigung erteilt hat, nicht gemäss Artikel 5 Absatz 3 oder Absatz 4 genehmigt worden sind. Eine Abweichung des Fahrzeugs von dem genehmigten Typ liegt nicht vor, wenn etwaige in Einzelrichtlinien zugelassene Toleranzen
-eingehalten werden.
-52
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-2. Stellt der Mitgliedstaat oder die Schweiz, der/die die Typgenehmigung erteilt hat,
-fest, dass Fahrzeuge, Bauteile oder selbständige technische Einheiten, die mit einer
-Übereinstimmungsbescheinigung oder einem Genehmigungszeichen versehen sind,
-nicht mit dem Typ übereinstimmen, für den die Genehmigung erteilt wurde, so trifft
-er/sie die notwendigen Massnahmen, um sicherzustellen, dass die hergestellten
-Fahrzeuge, Bauteile oder selbständigen technischen Einheiten wieder mit dem
-genehmigten Typ übereinstimmen. Die Genehmigungsbehörden dieses Mitgliedstaates oder der Schweiz unterrichten die Genehmigungsbehörden der anderen Mitgliedstaaten und/oder der Schweiz von den getroffenen Massnahmen, die bis zum Entzug
-der Typgenehmigung reichen können.
-3. Stellt ein Mitgliedstaat oder die Schweiz fest, dass Fahrzeuge, Bauteile oder
-selbständige technische Einheiten, die mit einer Übereinstimmungsbescheinigung
-oder einem Genehmigungszeichen versehen sind, nicht mit dem genehmigten Typ
-übereinstimmen, so kann er/sie von dem Mitgliedstaat oder der Schweiz, der/die die
-Typgenehmigung erteilt hat, verlangen, dass die hergestellten Fahrzeuge, Bauteile
-oder selbständigen technischen Einheiten auf Übereinstimmung mit dem genehmigten Typ geprüft werden. Die Überprüfung ist möglichst bald, auf jeden Fall aber
-innerhalb einer Frist von sechs Monaten ab Antragsdatum, vorzunehmen.
-4. Wenn im Fall:
-–
-
-einer Fahrzeug-Typgenehmigung die Nichtübereinstimmung eines Fahrzeugs ausschliesslich durch die Nichtübereinstimmung eines Systems, eines
-Bauteils oder einer selbständigen technischen Einheit verursacht wird;
-
-–
-
-im Fall einer Mehrstufen-Typgenehmigung die Nichtübereinstimmung eines
-vervollständigten Fahrzeugs ausschliesslich durch die Nichtübereinstimmung eines Systems, eines Bauteils oder einer selbständigen technischen
-Einheit, das oder die Bestandteil des unvollständigen Fahrzeugs ist, oder des
-unvollständigen Fahrzeugs selbst verursacht wird, so fordert die für die Erteilung der Genehmigung zuständige Behörde den (die) Mitgliedstaaten(en)
-oder die Schweiz, der/die die Genehmigung für das betreffende System, das
-Bauteil, die selbständige technische Einheit oder das unvollständige Fahrzeug erteilt hat (haben) auf, die notwendigen Massnahmen zu treffen, um sicherzustellen, dass die hergestellten Fahrzeuge wieder mit dem genehmigten
-Typ übereinstimmen. Die notwendigen Massnahmen sind möglichst bald,
-auf jeden Fall aber innerhalb einer Frist von sechs Monaten ab Antragsdatum zu treffen, erforderlichenfalls unter Mitwirkung des Mitgliedstaats/der
-Schweiz, der/die den Antrag gestellt hat.
-
-oder
-
-Wird eine Nichtübereinstimmung festgestellt, so treffen die Genehmigungsbehörden
-des Mitgliedstaats oder der Schweiz, der/die die Typgenehmigung für das System,
-das Bauteil, die selbständige technische Einheit oder das unvollständige Fahrzeug
-erteilt hat, die Massnahmen gemäss Artikel 11 Absatz 2 der Richtlinie 70/156/EWG
-des Rates, zuletzt geändert durch die Richtlinie 2006/96/EG vom 20. November
-2006 (ABl. L 363 vom 20.12.2006, S. 81).
-
-53
-
-0.946.526.81
-
-Aussenhandel
-
-5. Die Genehmigungsbehörden der Mitgliedstaaten und der Schweiz unterrichten
-einander innerhalb eines Monats über jeden Entzug einer Typgenehmigung und die
-Gründe hierfür.
-6. Bestreitet der Mitgliedstaat oder die Schweiz, der/die die Typgenehmigung erteilt
-hat, die ihm/ihr gemeldete Nichtübereinstimmung, so bemühen sich die betreffenden
-Mitgliedstaaten und die Schweiz um die Beilegung des Streitfalls. Die Kommission
-und der Ausschuss werden laufend über den Sachstand unterrichtet und führen
-erforderlichenfalls Konsultationen, um eine Lösung herbeizuführen.
 
 Kapitel 13
+
+0.946.526.81
 
 Land- und Forstwirtschaftliche Zugmaschinen
 
@@ -2819,8 +2228,6 @@ Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Gemeinschaft
-
-54
 
 1.
 
@@ -2853,15 +2260,11 @@ ABl. L 351 vom 29.12.1998, S. 42
 
 Richtlinie 74/347/EWG des Rates vom 25. Juni 1974 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 betreffend das Sichtfeld und die Scheibenwischer von landoder forstwirtschaftlichen Zugmaschinen auf Rädern,
 zuletzt geändert durch die Richtlinie 97/54/EG des
 Europäischen Parlaments und des Rates vom
 23. September 1997 (ABl. L 277 vom 10.10.1997, S. 24)
+
 5.
 
 Richtlinie 75/321/EWG des Rates vom 20. Mai 1975 zur
@@ -2870,6 +2273,14 @@ Angleichung der Rechtsvorschriften der Mitgliedstaaten
 Zugmaschinen auf Rädern, zuletzt geändert durch die
 Richtlinie 98/39/EG der Kommission vom 5. Juni 1998
 (ABl. L 170 vom 16.6.1998, S. 15)
+
+45
+
+0.946.526.81
+
+46
+
+Aussenhandel
 
 6.
 
@@ -2914,17 +2325,9 @@ S. 22)
 
 Richtlinie 77/536/EWG des Rates vom 28. Juni 1977 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten
-55
-
-0.946.526.81
-
-Aussenhandel
-
 über Umsturzschutzvorschriften für land- und forstwirtschaftliche Zugmaschinen auf Rädern, zuletzt geändert
 durch die Richtlinie 2006/96/EG des Rates vom
 20. November 2006 (ABl. L 363 vom 20.12.2006, S. 81)
-
-56
 
 11.
 
@@ -2936,6 +2339,10 @@ forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt
 geändert durch die Richtlinie 97/54/EG des Europäischen
 Parlaments und des Rates vom 23. September 1997
 (ABl. L 277 vom 10.10.1997, S. 24)
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 
 12.
 
@@ -2975,14 +2382,10 @@ S. 37)
 
 Richtlinie 79/622/EWG des Rates vom 25. Juni 1979 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 über Umsturzschutzvorrichtungen für land- und forstwirtschaftliche Zugmaschinen auf Rädern (statische
 Prüfungen), zuletzt geändert durch die Richtlinie 2006/96/EG des Rates vom 20. November 2006
 (ABl. L 363 vom 20.12.2006, S. 81)
+
 17.
 
 Richtlinie 80/720/EWG des Rates vom 24. Juni 1980 zur
@@ -2993,6 +2396,14 @@ Zugmaschinen auf Rädern, zuletzt geändert durch die
 Richtlinie 97/54/EG des Europäischen Parlaments und des
 Rates vom 23. September 1997 (ABl. L 277 vom
 10.10.1997, S. 24)
+
+47
+
+0.946.526.81
+
+48
+
+Aussenhandel
 
 18.
 
@@ -3029,18 +2440,10 @@ Richtlinie 2006/96/EG des Rates vom 20. November 2006
 22.
 
 Richtlinie 89/173/EWG des Rates vom 21. Dezember 1988
-zur Angleichung der Rechtsvorschriften der Mitglied57
-
-0.946.526.81
-
-Aussenhandel
-
-staaten über bestimmte Bauteile und Merkmale von landoder forstwirtschaftlichen Zugmaschinen auf Rädern,
+zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über bestimmte Bauteile und Merkmale von landoder forstwirtschaftlichen Zugmaschinen auf Rädern,
 zuletzt geändert durch die Richtlinie 2006/96/EG des Rates
 vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
 S. 81)
-
-Schweiz
 
 23.
 
@@ -3053,7 +2456,13 @@ bestimmt sind, und zur Änderung der Richtlinie
 74/150/EWG des Rates, zuletzt geändert durch die Richtlinie 2006/96/EG des Rates vom 20. November 2006
 (ABl. L 363 vom 20.12.2006, S. 81)
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
 24.
+
+Schweiz
+
+0.946.526.81
 
 Richtlinie 2003/37/EG des Europäischen Parlaments und
 des Rates vom 26. Mai 2003 über die Typgenehmigung für
@@ -3081,19 +2490,18 @@ Abkommens aufgestellt und fortgeschrieben.
 
 Abschnitt III
 Benennende Behörden
-
-58
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
 wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der Konformitätsbewertungsstellen
 Für die Benennung der Konformitätsbewertungsstellen beziehen sich die benennenden Behörden auf ihre Rechts- und Verwaltungsvorschriften in Abschnitt I.
+
+49
+
+0.946.526.81
+
+Aussenhandel
 
 Abschnitt V
 Zusätzliche Bestimmungen
@@ -3116,13 +2524,6 @@ oder 2003/37/EG erteilt wurde und in der EG noch gilt.
 Die Europäische Gemeinschaft erkennt die von der Schweiz erteilte Typgenehmigung an, sofern die schweizerischen Anforderungen als gleichwertig mit den Anforderungen der letzten Fassung der Richtlinie 2003/37/EG gelten.
 Die Anerkennung der von der Schweiz erteilten Typgenehmigung wird ausgesetzt,
 wenn die Schweiz es versäumen sollte, ihre Rechtsvorschriften an das jeweils geltende Gemeinschaftsrecht für die Typgenehmigung anzupassen.
-
-59
-
-0.946.526.81
-
-Aussenhandel
-
 3. Schutzklauseln für die Fahrzeug-Typgenehmigung
 Zulassung und Inbetriebnahme
 1. Jeder Mitgliedstaat und die Schweiz ermöglichen die Zulassung bzw. gestatten
@@ -3130,6 +2531,13 @@ den Verkauf oder die Inbetriebnahme von neuen Zugmaschinen hinsichtlich ihrer
 Bau- und Wirkungsweise nur dann, wenn sie mit einer gültigen Konformitätsbescheinigung versehen sind.
 2. Jeder Mitgliedstaat und die Schweiz gestatten den Verkauf oder die Inbetriebnahme von selbständigen technischen Einheiten nur dann, wenn sie den Bestimmungen der jeweiligen Einzelrichtlinie bzw. den Anforderungen der schweizerischen
 Rechtsvorschriften, die der jeweiligen Einzelrichtlinie entsprechen, genügen.
+
+50
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 3. Stellt ein Mitgliedstaat oder die Schweiz fest, dass Zugmaschinen eines bestimmten Typs die Sicherheit des Strassenverkehrs oder die Sicherheit bei der Arbeit
 gefährden, obwohl sie mit einer gültigen Konformitätsbescheinigung versehen sind,
 so kann er/sie für eine Dauer von höchstens sechs Monaten die Zulassung neuer
@@ -3149,13 +2557,6 @@ Einstellung der Produktion und jeder Veränderung der in den Beschreibungsbogen
 aufgeführten Merkmale unterrichtet wird. Vertritt der betreffende Staat die Auffassung, dass eine im Beschreibungsbogen vorgenommene Änderung neue Prüfungen
 oder neue Tests rechtfertigt und es daher notwendig ist, den vorhandenen Typgenehmigungsbogen zu ändern oder einen neuen Typgenehmigungsbogen auszustellen, so unterrichten die zuständigen Behörden des betreffenden Staates den Hersteller hiervon und übermitteln den zuständigen Behörden der anderen Mitgliedstaaten
 bzw. der Schweiz die neuen Dokumente innerhalb eines Monats nach ihrer Ausstellung.
-
-60
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 Nichtübereinstimmung mit dem genehmigten Typ
 1. Eine Nichtübereinstimmung mit dem genehmigten Typ liegt vor, wenn Abweichungen von den Merkmalen im EG-Typgenehmigungsbogen und/oder den Beschreibungsbogen festgestellt werden, die von dem Mitgliedstaat oder der Schweiz,
 der/die die Typgenehmigung erteilt hat, nicht gemäss Artikel 5 Absatz 3 der letzten
@@ -3166,6 +2567,12 @@ erteilt hat, fest, dass eine Anzahl Fahrzeuge, Systeme, Bauteile oder selbständ
 technische Einheiten, die mit einer Konformitätsbescheinigung oder einem EG-Typgenehmigungszeichen versehen sind, nicht mit dem Typ übereinstimmen, für den
 die Genehmigung erteilt wurde, so trifft er/sie die notwendigen Massnahmen,
 um sicherzustellen, dass die hergestellten Modelle wieder mit dem genehmigten
+51
+
+0.946.526.81
+
+Aussenhandel
+
 Typ übereinstimmen. Die Genehmigungsbehörden dieses Mitgliedstaates oder der
 Schweiz unterrichten die Genehmigungsbehörden der anderen Mitgliedstaaten
 und/oder der Schweiz von den getroffenen Massnahmen, die bis zum Entzug der
@@ -3192,13 +2599,6 @@ Soweit keine anderen Begriffsbestimmungen angegeben sind, gelten die Begriffsbes
 [ENV/MC/CHEM(98)17] auf der Grundlage des Beschlusses des OECD-Rates vom
 12. Mai 1981 [C(81)30(Final)], geändert am 26. November 1997 [C(97)186(Final)],
 sowie der Ratsbeschluss-Empfehlung vom 2. Oktober 1989 [C(89)87(Final)], geändert am 9. März 1995 [C(95)8(Final)], und der «GLP Consensus documents, OECD
-
-61
-
-0.946.526.81
-
-Aussenhandel
-
 Series on Principles of Good Laboratory Practice and Compliance Monitoring»
 sowie deren Änderungen.
 Die Vertragsparteien anerkennen die Programme der jeweils anderen Vertragspartei
@@ -3211,6 +2611,12 @@ gemäss den vorgenannten Grundsätzen und Bestimmungen an deren Programm zur
 Die Vertragsparteien anerkennen gegenseitig die Ergebnisse der Überprüfungen der
 Untersuchungen (Prüfungsaudit) und Inspektionen der Prüfeinrichtungen, die von
 den GLP-Überwachungsbehörden durchgeführt werden.
+
+52
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 
 Abschnitt I
 Rechts- und Verwaltungsvorschriften
@@ -3240,8 +2646,6 @@ Lebensmittel:
 
 Schweiz
 
-62
-
 Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über amtliche
 Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über
 Tiergesundheit und Tierschutz (ABl. L 165 vom 30.4.2004,
@@ -3250,10 +2654,6 @@ ABl. L 204 vom 4.8.2007, S. 29), zuletzt geändert durch die
 Verordnung (EG) Nr. 776/2006 der Kommission vom
 23. Mai 2006 (ABl. L 136 vom 24.5.2006, S. 3)
 keine einschlägige -Gesetzgebung mit Bezug zu GLP
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
 
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
@@ -3275,12 +2675,17 @@ Verordnung (EWG) Nr. 793/93 des Rates vom
 zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003
 des Europäischen Parlaments und des Rates vom
 29. September 2003 zur Anpassung der Bestimmungen über
+53
+
+0.946.526.81
+
+Aussenhandel
+
 die Ausschüsse zur Unterstützung der Kommission bei der
 Ausübung von deren Durchführungsbefugnissen, die in
 Rechtsakten vorgesehen sind, für die das Verfahren des
 Artikels 251 des EG-Vertrags gilt, an den Beschluss
 1999/468/EG des Rates (ABl. L 284 vom 31.10.2003, S. 1)
-
 6.
 
 Richtlinie 1999/45/EG des Europäischen Parlaments und des
@@ -3306,15 +2711,11 @@ Kommission vom 25. Juni 2003 zur Änderung der Richtlinie 2001/83/EG des Europä
 Rates zur Schaffung eines Gemeinschaftskodexes für
 Humanarzneimittel (ABl. L 159 vom 27.6.2003, S. 46)
 enthalten.
-
-63
-
-0.946.526.81
-
-Aussenhandel
-
 Tierarzneimittel:
+
 8.
+
+54
 
 Richtlinie 2001/82/EG des Europäischen Parlaments und des
 Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. L 311 vom
@@ -3322,8 +2723,12 @@ Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarz
 2004/28/EG des Europäischen Parlaments und des Rates
 vom 31. März 2004 zur Änderung der Richtlinie 2001/82/EG
 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. L 136 vom 30.4.2004, S. 58)
-Pflanzenschutzmittel:
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+Pflanzenschutzmittel:
 9.
 
 Richtlinie 91/414/EWG des Rates vom 15. Juli 1991 über
@@ -3366,19 +2771,18 @@ zuletzt geändert am 10. September 2008 (AS 2008 4377)
 104. Verordnung vom 18. Mai 2005 über das Inverkehrbringen
 von Pflanzenschutzmitteln (AS 2005 3035), zuletzt geändert
 am 28. Februar 2007 (AS 2007 821)
-
-64
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 105. Bundesgesetz vom 15. Dezember 2000 über Arzneimittel
 und Medizinprodukte (AS 2001 2790), zuletzt geändert am
 20. Dezember 2006 (AS 2006 5599)
 106. Verordnung vom 17. Oktober 2001 über die Arzneimittel
 (AS 2001 3420), zuletzt geändert am 10. September 2008
 (AS 2008 4377)
+
+55
+
+0.946.526.81
+
+Aussenhandel
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -3404,17 +2808,10 @@ Konformitätsbewertungsstellen» das Verfahren, nach dem die für die Überwachu
 der GLP zuständigen Behörden anerkennen, dass die Prüfeinrichtungen die Grundsätze der GLP einhalten. Zu diesem Zweck wenden sie die Grundsätze und Verfahren ihrer im Folgenden aufgeführten Rechtsvorschriften an, deren Gleichwertigkeit
 und Übereinstimmung mit den Akten des Rates der OECD «OECD Council Act
 C(81)30Final» und «OECD Council Act C(89)87Final» anerkannt wird.
-
-65
-
-0.946.526.81
-
 Europäische
 Gemeinschaft
 
-Schweiz
-
-Aussenhandel
+56
 
 1.
 
@@ -3423,7 +2820,13 @@ Rates vom 11. Februar 2004 zur Angleichung der Rechtsund Verwaltungsvorschriften
 Anwendung bei Versuchen mit chemischen Stoffen
 (ABl. L 50 vom 20.2.2004, S. 44)
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
 2.
+
+Schweiz
+
+0.946.526.81
 
 Richtlinie 2004/9/EG des Europäischen Parlaments und des
 Rates vom 11. Februar 2004 über die Inspektion und Überprüfung der Guten Laborpraxis (GLP) (ABl. L 50 vom
@@ -3457,17 +2860,17 @@ derartigen Ausmass gegen diese Praxis verstösst, dass die Verlässlichkeit oder
 Unverfälschtheit der von ihr durchgeführten Untersuchungen gefährdet ist.
 Eine Vertragspartei erteilt der anderen Vertragspartei auf begründeten Antrag etwaige zusätzliche Auskünfte über die Inspektion einer Prüfeinrichtung oder über die
 Überprüfung der von ihr durchgeführten Untersuchungen (Prüfungsaudit).
-
-66
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 2. Inspektionen der Prüfeinrichtungen
 Jede Vertragspartei kann weitere Inspektionen einer Prüfeinrichtung oder Überprüfungen von Untersuchungen (Prüfungsaudits) verlangen, wenn nachweislich Zweifel
 daran bestehen, dass eine Untersuchung im Einklang mit der Guten Laborpraxis
 durchgeführt wurde.
+
+57
+
+0.946.526.81
+
+Aussenhandel
+
 Bleiben Zweifel bestehen und kann die antragstellende Vertragspartei ihre besondere
 Besorgnis begründen, so kann sie in Ausnahmefällen gemäss Artikel 8 des Abkommens einen oder mehrere Sachverständige ihrer GLP-Überwachungsbehörden benennen, die an der von den Behörden der anderen Vertragspartei durchgeführten
 Inspektion des Labors oder Überprüfung der Untersuchungen (Prüfungsaudit) teilnehmen sollen.
@@ -3496,17 +2899,17 @@ Europäischen Gemeinschaft industriell hergestellt werden und für die die Anfor
 Für die unter dieses Kapitel fallenden Arzneimittel erkennt jede Vertragspartei die
 Ergebnisse der von den zuständigen Inspektoraten der anderen Vertragspartei durchgeführten Inspektionen der Hersteller und die von den zuständigen Behörden der
 anderen Vertragspartei erteilten Herstellungsgenehmigungen an.
-
-67
-
-0.946.526.81
-
-Aussenhandel
-
 Die vom Hersteller vorgenommene Zertifizierung der Konformität jeder Charge mit
 ihren Spezifikationen wird von der anderen Vertragspartei ohne erneute Kontrolle
 bei der Einfuhr anerkannt.
 Ferner werden die amtlichen Freigaben der Chargen durch die Behörden der ausführenden Vertragspartei von der anderen Vertragspartei anerkannt.
+
+58
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 «Arzneimittel» sind alle Produkte, die unter die in Abschnitt I dieses Kapitels aufgeführten Arzneimittelvorschriften der Europäischen Gemeinschaft und der Schweiz
 fallen. Die Definition der Arzneimittel umfasst alle Human- und Tierarzneimittel
 wie z. B. chemische und biologische Arzneimittel, immunologische Arzneimittel,
@@ -3541,16 +2944,16 @@ auf dem Zertifikat vermerkt.
 
 Die Zertifikate weisen ferner den (die) Herstellungsstandort(e) (und gegebenenfalls
 die vertraglich verpflichteten Laboratorien für die Qualitätskontrolle) aus.
-
-68
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 Die Zertifikate werden rasch ausgestellt, spätestens jedoch innerhalb von dreissig
 Kalendertagen. In Ausnahmefällen, wenn z. B. eine neue Inspektion durchgeführt
 werden muss, darf diese Frist auf 60 Tage verlängert werden.
+
+59
+
+0.946.526.81
+
+Aussenhandel
+
 Zertifizierung der Chargen
 Jede exportierte Charge wird von einem Zertifikat begleitet, das der Hersteller
 (Selbstzertifizierung) nach einer vollständigen qualitativen Analyse, einer quantitativen Analyse aller Wirkstoffe und nach Durchführung aller anderen Tests oder
@@ -3584,20 +2987,18 @@ Abschnitt I
 Rechts- und Verwaltungsvorschriften
 In Bezug auf die Gute Herstellungspraxis (GMP) finden die einschlägigen Teile der
 im Folgenden aufgeführten Rechts- und Verwaltungsvorschriften Anwendung. Die
-69
-
-0.946.526.81
-
-Aussenhandel
-
 Bezugs-Qualitätsanforderungen an die auszuführenden Produkte einschliesslich
 ihrer Herstellungsmethode und Produktspezifikationen sind jedoch die, die in der
 von der zuständigen Behörde der einführenden Vertragspartei erteilten Genehmigung für das Inverkehrbringen des entsprechenden Produktes festgelegt sind.
+60
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Gemeinschaft
-
-70
 
 1.
 
@@ -3642,18 +3043,20 @@ zur Festlegung der Grundsätze und Leitlinien der Guten
 Herstellungspraxis für Tierarzneimittel (ABl. L 228 vom
 17.8.1991, S. 70)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-Schweiz
-
-0.946.526.81
-
 7.
 
 Guidelines on Good Distribution Practice of medicinal
 products for human use, veröffentlicht auf der Website der
 Europäischen Kommission (Leitlinien für die gute Vertriebspraxis von Humanarzneimitteln, ABl. C 63 vom
 1. März 1994, S. 4)
+
+61
+
+0.946.526.81
+
+Schweiz
+
+Aussenhandel
 
 8.
 
@@ -3694,16 +3097,16 @@ mit Heilmitteln (AS 2001 3511), zuletzt geändert am
 Abschnitt II
 Konformitätsbewertungsstellen
 Für die Zwecke dieses Kapitels bedeutet der Begriff «Konformitätsbewertungsstellen» die amtlichen GMP-Inspektorate der Vertragsparteien.
-
-71
-
-0.946.526.81
-
-Aussenhandel
-
 Die Daten für die Kontaktaufnahme mit den GMP-Inspektoraten der Mitgliedstaaten
 der Europäischen Union und der Schweiz finden sich auf den nachstehenden Websites:
 http://www.hma.eu/index.php?id=148
+
+62
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 Schweizerische Konformitätsbewertungsstellen:
 Für alle Human- und Tierarzneimittel (ausgenommen immunologische Tierarzneimittel) siehe:
 http://www.swissmedic.ch/?lang=1
@@ -3728,9 +3131,6 @@ zusammengestellten) Stammdaten der Anlage («Site Master File») und einen Beric
 des Inspektorats. Ein «ausführlicher Bericht» dient zur Beantwortung der von der
 anderen Vertragspartei zu einem Unternehmen gestellten spezifischen Fragen.
 3. Bezugs-GMP
-
-72
-
 a)
 
 Die Hersteller werden anhand der geltenden GMP der ausführenden Vertragspartei kontrolliert (siehe Abschnitt I).
@@ -3738,14 +3138,17 @@ Die Hersteller werden anhand der geltenden GMP der ausführenden Vertragspartei 
 b)
 
 Bei Arzneimitteln, die nur unter die Arzneimittelvorschriften der einführenden Vertragspartei, nicht jedoch der ausführenden Vertragspartei fallen, kontrolliert das örtlich zuständige Inspektorat, das sich zur Inspektion der betreffenden Herstellungsvorgänge bereit erklärt, anhand der eigenen GMP oder
+in Ermangelung spezifischer GMP-Anforderungen anhand der geltenden
+GMP der einführenden Vertragspartei.
+Für bestimmte Produkte oder Produktklassen (z. B. Arzneimittel für klinische Versuche, Ausgangsstoffe, und zwar nicht nur pharmazeutische Wirk-
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+63
 
 0.946.526.81
 
-in Ermangelung spezifischer GMP-Anforderungen anhand der geltenden
-GMP der einführenden Vertragspartei.
-Für bestimmte Produkte oder Produktklassen (z. B. Arzneimittel für klinische Versuche, Ausgangsstoffe, und zwar nicht nur pharmazeutische Wirkstoffe) wird die Gleichwertigkeit der GMP-Anforderungen nach einem vom
+Aussenhandel
+
+stoffe) wird die Gleichwertigkeit der GMP-Anforderungen nach einem vom
 Ausschuss festgelegten Verfahren bestimmt.
 4. Art der Inspektionen
 a)
@@ -3775,16 +3178,16 @@ Vertragsparteien alle für die gegenseitige Anerkennung der Inspektionen erforde
 Ferner unterrichten die betreffenden Behörden in der Schweiz und in der Europäischen Gemeinschaft einander über alle neuen technischen Anweisungen oder neue
 Inspektionsverfahren. Die Vertragsparteien konsultieren einander vor der Annahme
 solcher Anweisungen oder Verfahren und bemühen sich um deren Angleichung.
-
-73
-
-0.946.526.81
-
-Aussenhandel
-
 8. Ausbildung der Inspektoren
 Gemäss Artikel 9 des Abkommens sind die von den Behörden veranstalteten Ausbildungslehrgänge für Inspektoren auch für die Inspektoren der anderen Vertragspartei zugänglich. Vertragsparteien des Abkommens unterrichten einander über die
 Durchführung dieser Lehrgänge.
+
+64
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 9. Gemeinsame Inspektionen
 Gemäss Artikel 12 dieses Abkommens und im gegenseitigen Einvernehmen der
 Vertragsparteien können gemeinsame Inspektionen durchgeführt werden. Diese
@@ -3811,13 +3214,12 @@ Amtliche GMP-Inspektorate nach Abschnitt II
 Die Vertragsparteien bemühen sich nach besten Kräften, Meinungsverschiedenheiten, unter anderem hinsichtlich der Erfüllung der Anforderungen durch die Hersteller und der Schlussfolgerungen der Inspektionsberichte, auszuräumen. Ungelöste
 Meinungsverschiedenheiten werden dem mit Artikel 10 dieses Abkommens eingesetzten Ausschuss unterbreitet.
 
-74
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-Kapitel 16
+65
 
 0.946.526.81
+Kapitel 16
+
+Aussenhandel
 
 Bauprodukte
 
@@ -3835,6 +3237,8 @@ zur Angleichung der Rechts- und Verwaltungsvorschriften
 der Mitgliedstaaten über Bauprodukte (ABl. L 40 vom
 11.2.1989, S. 12)
 Durchführungsmassnahmen:
+
+66
 
 2.
 
@@ -3879,13 +3283,9 @@ Entscheidung 96/578/EG der Kommission vom
 Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
 der Richtlinie 89/106/EWG des Rates betreffend Sanitäreinrichtungen (ABl. L 254 vom 8.10.1996, S. 49)
 
-75
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-76
-
-Aussenhandel
 
 6.
 
@@ -3943,9 +3343,13 @@ Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
 der Richtlinie 89/106/EWG des Rates betreffend Produkte
 aus Bauholz für tragende Zwecke und Holzverbindungsmittel (ABl. L 73 vom 14.3.1997, S. 19)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+67
 
 0.946.526.81
+
+68
+
+Aussenhandel
 
 13.
 
@@ -4008,13 +3412,10 @@ Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend Produkte aus Bauholz für
 tragende Zwecke und Holzverbindungsmittel (ABl. L 240
 vom 2.9.1997, S. 4)
-77
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-78
-
-Aussenhandel
 
 21.
 
@@ -4073,9 +3474,13 @@ Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
 der Richtlinie 89/106/EWG des Rates betreffend nichtlasttragende Schalungssysteme/-bausätze, bestehend aus Hohlkörperelementen aus Wärmedämmaterialien und – mitunter
 – Beton (ABl. L 127 vom 29.4.1998, S. 26)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+69
 
 0.946.526.81
+
+70
+
+Aussenhandel
 
 28.
 
@@ -4136,13 +3541,9 @@ Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20
 Glaselementen ausgenommen) (ABl. L 287 vom 24.10.1998,
 S. 35)
 
-79
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-80
-
-Aussenhandel
 
 35.
 
@@ -4165,8 +3566,7 @@ für Fertigtreppen (ABl. L 29 vom 3.2.1999, S. 34)
 Entscheidung 1999/90/EG der Kommission vom
 25. Januar 1999 über das Verfahren zur Bescheinigung der
 Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG des Rates betreffend Dichtungs
-bahnen (bekannt gegeben unter Aktenzeichen K(1999) 114))
+der Richtlinie 89/106/EWG des Rates betreffend Dichtungsbahnen (bekannt gegeben unter Aktenzeichen K(1999) 114))
 (ABl. L 29 vom 3.2.1999, S. 38)
 
 38.
@@ -4201,9 +3601,11 @@ Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
 der Richtlinie 89/106/EWG des Rates betreffend vorgefertigten Normal-, Leicht- oder Porenbeton (ABl. L 29
 vom 3.2.1999, S. 55)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+71
 
 0.946.526.81
+
+Aussenhandel
 
 41a. Entscheidung 1999/453/EG der Kommission vom
 18. Juni 1999 zur Änderung der Entscheidungen 96/579/EG
@@ -4211,6 +3613,9 @@ und 97/808/EG über das Verfahren zur Bescheinigung der
 Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
 der Richtlinie 98/106/EWG des Rates betreffend Strassenausstattungen beziehungsweise Bodenbeläge (ABl. L 178
 vom 14.7.1999, S. 50)
+
+72
+
 42.
 
 Entscheidung 1999/455/EG der Kommission vom
@@ -4256,11 +3661,9 @@ Entscheidung 1999/472/EG vom 1. Juli 1999 über das Verfahren zur Bescheinigung 
 Zubehörteile, die nicht mit Trinkwasser in Berührung
 kommen (ABl. L 184 vom 17.7.1999, S. 42)
 
-81
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 48.
 
@@ -4287,8 +3690,7 @@ europäische technische Zulassungen ohne Leitlinie
 
 Entscheidung 2000/367/EG der Kommission vom
 3. Mai 2000 zur Durchführung der Richtlinie 89/106/EWG
-des Rates im Hinblick auf die Klassifizierung des Feuer
-widerstands von Bauprodukten, Bauwerken und Teilen
+des Rates im Hinblick auf die Klassifizierung des Feuerwiderstands von Bauprodukten, Bauwerken und Teilen
 davon (ABl. L 133 vom 6.6.2000, S. 26)
 
 52.
@@ -4311,18 +3713,17 @@ Artikel 20 der Richtlinie 89/106/EWG des Rates über Bauprodukte einzustufen sin
 S. 36)
 54.
 
-82
-
 Entscheidung 2000/606/EG vom 26. September 2000 über
 das Verfahren zur Bescheinigung der Konformität von
 Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend sechs Produkte für
 europäische technische Zulassungen ohne Leitlinie
 (ABl. L 258 vom 12.10.2000, S. 38)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+73
 
 0.946.526.81
+
+Aussenhandel
 
 55.
 
@@ -4351,6 +3752,9 @@ der Richtlinie 89/106/EWG des Rates betreffend vorgefertigte Aussenwandbekleidun
 über das Verfahren zur Bescheinigung der Konformität
 bestimmter Bauprodukte gemäss Artikel 20 der Richtlinie
 89/106/EWG des Rates (ABl. L 209 vom 2.8.2001, S. 33)
+
+74
+
 57.
 
 Entscheidung 2001/671/EG der Kommission vom
@@ -4376,13 +3780,9 @@ gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des
 Rates, jeweils betreffend Gipsprodukte, ortsfeste Brandbekämpfungssysteme, Sanitäreinrichtungen und Zuschläge
 (ABl. L 192 vom 20.7.2002, S. 57)
 
-83
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-84
-
-Aussenhandel
 
 60.
 
@@ -4443,9 +3843,13 @@ Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend
 Bausätze für vorgehängte Aussenwandbekleidungen
 (ABl. L 226 vom 10.9.2003, S. 21)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+75
 
 0.946.526.81
+
+76
+
+Aussenhandel
 
 68.
 
@@ -4510,13 +3914,9 @@ der Richtlinie 89/106/EWG des Rates betreffend Bausätze
 für Kühlgebäude und Bausätze für Kühlgebäudehüllen
 (ABl. L 173 vom 6.7.2005, S. 15).
 
-85
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-86
-
-Aussenhandel
 
 75.
 
@@ -4579,13 +3979,15 @@ Norm EN 10080:2005 «Stahl für die Bewehrung von Beton
 Richtlinie 89/106/EWG des Rates (ABl. L 343 vom
 8.12.2006, S. 102)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+77
+
+0.946.526.81
+
+Aussenhandel
 
 83.
 
 Schweiz
-
-0.946.526.81
 
 Entscheidung 2007/348/EG der Kommission vom 15. Mai
 2007 zur Änderung der Entscheidung 2003/43/EG zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (Holzwerkstoffe) (ABl. L 131 vom 23.5.2007, S. 21)
@@ -4618,11 +4020,11 @@ Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
 Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
 sowie die in Anhang IV der Richtlinie 89/106/EWG festgelegten Kriterien.
 
-87
+78
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 Abschnitt V
 Zusätzliche Bestimmungen
@@ -4664,12 +4066,11 @@ Die Vertragsparteien benennen die Zulassungsstellen gemäss ihren jeweils
 dafür vorgesehenen Verfahren.
 Die Liste der Zulassungsstellen wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben. Hierfür
 gilt ebenfalls das in Abschnitt II Absatz 1 beschriebene Verfahren im Einklang mit Artikel 11 dieses Abkommens analog für die Zulassungsstellen.
-
-88
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+79
 
 0.946.526.81
+
+Aussenhandel
 
 Die Vertragsparteien erkennen an, dass die auf diese Weise für die Zwecke
 dieses Abkommens aufgelisteten Stellen die Voraussetzungen für die Erteilung europäischer technischer Zulassungen erfüllen.
@@ -4715,11 +4116,11 @@ zuletzt geändert am 17. Juni 2005 (AS 2006 2197)
 Aufzügen (AS 1999 1875) zuletzt geändert am 2. April 2008
 (AS 2008 1785)
 
-89
+80
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -4754,11 +4155,11 @@ Nach Anhang V Nummern A 7 und B 7 der Richtlinie 95/16/EG übermitteln die
 Konformitätsbewertungsstellen, die Baumusterprüfbescheinigungen ausgestellt
 haben, den Mitgliedstaaten, der Schweiz und den übrigen Konformitätsbewertungsstellen zweckdienliche Informationen über die von ihnen erteilten bzw. zurückgezogenen EG-Baumusterprüfbescheinigungen.
 
-90
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+81
 
 0.946.526.81
+
+Aussenhandel
 
 Nach Nummer 6 der Anhänge VIII, IX, XII, XIII und XIV der Richtlinie 95/16/EG
 teilen die im Rahmen dieses Abkommens anerkannten Konformitätsbewertungsstellen den anderen Konformitätsbewertungsstellen die einschlägigen Angaben über die
@@ -4788,12 +4189,269 @@ ihrem Gebiet, die für die Überwachung der Anwendung ihrer in Abschnitt I aufge
 Jede Vertragspartei unterrichtet die andere Vertragspartei über ihre Aktivitäten im
 Bereich der Marktüberwachung im Rahmen der einschlägigen Einrichtungen.
 
-91
+82
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+Kapitel 18
+
+0.946.526.81
+
+Biozid-Produkte
+
+Anwendungs- und Geltungsbereich
+Dieses sektorale Kapitel gilt für Biozid-Produkte im Sinne der Richtlinie 98/8/EG,
+ausgenommen:
+–
+
+Biozid-Produkte, die aus gentechnisch veränderten oder pathogenen Mikroorganismen bestehen oder solche enthalten, und
+
+–
+
+Avizide, Fischbekämpfungsmittel sowie Biozide gegen sonstige Wirbeltiere.
+
+Richtlinien der Kommission über die Aufnahme von Wirkstoffen in die Anhänge I,
+IA oder IB sind Bestandteil dieses Kapitels.
+Es steht der Schweiz frei, den Zugang zu ihrem Markt entsprechend den Anforderungen ihrer zum Zeitpunkt des Inkrafttretens dieses Kapitels bestehenden Rechtsvorschriften bezüglich folgender Produkte zu beschränken:
+–
+
+Biozid-Produkte, die Octylphenol oder seine Ethoxylate enthalten und
+
+–
+
+Aerosolpackungen, die in der Luft stabile Stoffe enthalten.
+
+Die Vertragsparteien werden die Lage im Jahr 2013 gemeinsam überprüfen.
+
+Abschnitt I
+Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 2
+Europäische
+Union
+
+1.
+
+Richtlinie 98/8/EG des Europäischen Parlaments und des
+Rates vom 16. Februar 1998 über das Inverkehrbringen von
+Biozid-Produkten (ABl. L 123 vom 24.4.1998, S. 1), zuletzt
+geändert durch die Richtlinie 2009/107/EG (ABl. L 262 vom
+6.10.2009, S. 40), (im Folgenden «Richtlinie 98/8/EG»
+genannt)
+
+2.
+
+Verordnung (EG) Nr. 1896/2000 der Kommission vom
+7. September 2000 über die erste Phase des Programms
+gemäss Artikel 16 Absatz 2 der Richtlinie 98/8/EG des
+Europäischen Parlaments und des Rates über Biozid-Produkte (ABl. L 228 vom 8.9.2000, S. 6)
+
+3.
+
+Verordnung (EG) Nr. 1687/2002 der Kommission vom
+25. September 2002 über eine zusätzliche Frist für die Notifizierung bestimmter Wirkstoffe, die zur Verwendung in
+Biozid-Produkten bereits in Verkehr waren, gemäss Artikel 4
+Absatz 1 der Verordnung (EG) Nr. 1896/2000 (ABl. L 258
+vom 26.9.2002, S. 15)
+
+83
 
 0.946.526.81
 
 Aussenhandel
 
+4.
+
+Schweiz
+
+Verordnung (EG) Nr. 1451/2007 der Kommission vom
+4. Dezember 2007 über die zweite Phase des Zehn-JahresArbeitsprogramms gemäss Artikel 16 Absatz 2 der Richtlinie
+98/8/EG des Europäischen Parlaments und des Rates über
+das Inverkehrbringen von Biozid-Produkten (ABl. L 325
+vom 11.12.2007, S. 3)
+
+100. Bundesgesetz vom 15. Dezember 2000 über den Schutz vor
+gefährlichen Stoffen und Zubereitungen (AS 2004 4763),
+zuletzt geändert am 17. Juni 2005 (AS 2006 2197)
+101. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
+(AS 1984 1122), zuletzt geändert am 20. März 2008
+(AS 2008 3437)
+102. Verordnung vom 18. Mai 2005 über das Inverkehrbringen
+von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung) (AS 2005 2821), zuletzt geändert am 2. November 2009 (AS 2009 5401)
+
+Abschnitt II
+Konformitätsbewertungsstellen
+Für die Zwecke dieses Kapitels bedeutet der Begriff «Konformitätsbewertungsstellen» die für das Inverkehrbringen von Biozid-Produkten zuständigen Behörden der
+Mitgliedstaaten der Europäischen Union und der Schweiz.
+Die Kontaktdaten der zuständigen Behörden der Mitgliedstaaten und der Schweiz
+finden sich auf den nachstehenden Websites:
+Mitgliedstaaten
+Biozide: «Competent Authorities and other Contact Points» (Zuständige Behörden
+und andere Kontaktstellen)
+http://ec.europa.eu/environment/biocides/pdf/ca_contact.pdf
+Schweiz
+Bundesamt für Gesundheit, Anmeldestelle Chemikalien
+www.bag.admin.ch/biocide
+
+Abschnitt III
+Zusätzliche Bestimmungen
+Für die Zwecke der Absätze 2–5 dieses Abschnitts ist jede Bezugnahme auf die
+Richtlinie 98/8/EG, soweit die Schweiz betroffen ist, auch als Bezugnahme auf die
+entsprechenden schweizerischen Bestimmungen zu verstehen.
+84
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+1. Aufnahme von Wirkstoffen in die Anhänge I, IA oder IB
+Artikel 11 der Richtlinie 98/8/EG gilt zwischen den Vertragsparteien mit folgenden
+Anpassungen:
+Die Aufnahme oder spätere Änderung in Bezug auf die Aufnahme eines Wirkstoffs
+in Anhang I, IA oder IB wird auch erwogen, wenn ein Antragsteller der zuständigen
+schweizerischen Behörde die erforderlichen Unterlagen vorgelegt und diese Behörde
+der Kommission die erforderliche Beurteilung zugeleitet hat.
+2. Gegenseitige Anerkennung der Zulassungen durch die Mitgliedstaaten und
+die Schweiz
+1. Unbeschadet des Artikels 12 der Richtlinie 98/8/EG wird ein in einem Mitgliedstaat oder der Schweiz bereits zugelassenes oder registriertes Biozid-Produkt in
+einem anderen Mitgliedstaat oder der Schweiz innerhalb von 120 bzw. 60 Tagen
+nach Eingang eines Antrags bei dem anderen Mitgliedstaat oder der Schweiz zugelassen oder registriert, wenn der Wirkstoff des Biozid-Produkts in Anhang I oder IA
+der Richtlinie 98/8/EG aufgeführt ist und den dort festgelegten Anforderungen
+entspricht. Zur gegenseitigen Anerkennung der Zulassungen sind dem Antrag eine
+Zusammenfassung der Unterlagen gemäss Artikel 8 Absatz 2 Buchstabe a und
+Anhang IIB Abschnitt X der Richtlinie 98/8/EG sowie eine beglaubigte Kopie der
+ersten Zulassung beizufügen. Zur gegenseitigen Anerkennung der Registrierung von
+Biozid-Produkten mit niedrigem Risikopotenzial sind dem Antrag die erforderlichen
+Angaben gemäss Artikel 8 Absatz 3 der Richtlinie 98/8/EG mit Ausnahme der
+Angaben zur Wirksamkeit, für die eine Zusammenfassung ausreicht, beizufügen.
+Die Zulassung kann mit Auflagen verbunden werden, welche sich aus der Durchführung anderer Massnahmen ergeben, die den Rechtsvorschriften der Vertragsparteien
+in Bezug auf die Bedingungen für den Vertrieb und die Verwendung von BiozidProdukten entsprechen und dem Gesundheitsschutz in den betreffenden Vertriebsunternehmen sowie dem Gesundheitsschutz der Verwender und Arbeitnehmer
+dienen.
+Dieses Verfahren der gegenseitigen Anerkennung lässt die Massnahmen, die die
+Mitgliedstaaten und die Schweiz entsprechend dem Recht der Vertragsparteien zum
+Schutz der Gesundheit von Arbeitnehmern ergreifen, unberührt.
+2. Stellt ein Mitgliedstaat oder die Schweiz gemäss Artikel 5 der Richtlinie 98/8/EG
+fest, dass
+a)
+
+die Zielart nicht in schädlichen Mengen vorkommt,
+
+b)
+
+sich eine unannehmbare Toleranz oder Resistenz des Zielorganismus gegenüber dem Biozid-Produkt zeigt oder
+
+c)
+
+die massgeblichen Umstände bei der Verwendung, wie Klima oder Brutzeit
+der Zielarten, erheblich von denen des Landes (Mitgliedstaat oder Schweiz)
+abweichen, in dem das Biozid-Produkt zuerst zugelassen wurde, und eine
+unveränderte Zulassung daher unannehmbare Gefahren für Mensch oder
+Umwelt darstellen könnte,
+
+85
+
+0.946.526.81
+
+Aussenhandel
+
+so kann der Mitgliedstaat beziehungsweise die Schweiz verlangen, dass bestimmte
+in Artikel 20 Absatz 3 Buchstaben e, f, h, j und l der Richtlinie 98/8/EG genannte
+Vorschriften an die unterschiedlichen Umstände so angepasst werden, dass die in
+Artikel 5 der Richtlinie 98/8/EG genannten Zulassungsbedingungen erfüllt sind.
+3. Gelangt ein Mitgliedstaat oder die Schweiz zu der Ansicht, dass ein BiozidProdukt mit niedrigem Risikopotenzial, das von einem anderen Mitgliedstaat oder
+der Schweiz registriert worden ist, nicht der Begriffsbestimmung nach Artikel 2
+Absatz 1 Buchstabe b der Richtlinie 98/8/EG entspricht, so kann das Land die Registrierung des betreffenden Biozid-Produkts vorläufig zurückweisen; es teilt seine
+Bedenken unverzüglich der für die Überprüfung der Unterlagen zuständigen Behörde mit.
+Ist innerhalb von höchstens 90 Tagen keine Einigung zwischen den betroffenen
+Behörden erzielt worden, so wird die Angelegenheit der Kommission gemäss dem
+Verfahren des Absatzes 4 zur Beschlussfassung unterbreitet.
+4. Gelangt ein Mitgliedstaat oder die Schweiz ungeachtet der Absätze 2 und 3 zu
+der Ansicht, dass ein von einem anderen Mitgliedstaat oder der Schweiz zugelassenes Biozid-Produkt die in Artikel 5 Absatz 1 der Richtlinie 98/8/EG genannten
+Bedingungen nicht erfüllen kann, und beabsichtigt das Land daher, die Zulassung
+oder die Registrierung zurückzuweisen oder die Zulassung unter bestimmten Bedingungen einzuschränken, so teilt es dies der Kommission, den übrigen Mitgliedstaaten, der Schweiz und dem Antragsteller mit und legt ihnen eine Erläuterung mit dem
+Namen und der Spezifikation des Produkts und einer Begründung für die beabsichtigte Zurückweisung oder Beschränkung der Zulassung vor.
+Die Kommission arbeitet in dieser Sache einen Vorschlag gemäss Artikel 27
+der Richtlinie 98/8/EG für einen Beschluss nach dem Verfahren des Artikels 28
+Absatz 2 der Richtlinie 98/8/EG aus.
+5. Wird in dem Verfahren des Absatzes 4 die Zurückweisung einer zweiten oder
+nachfolgenden Registrierung durch einen Mitgliedstaat oder die Schweiz bestätigt,
+so berücksichtigt das Land (Mitgliedstaat oder Schweiz), das das Biozid-Produkt mit
+niedrigem Risikopotenzial zuvor registriert hatte, diese Zurückweisung und überprüft seine Registrierung gemäss Artikel 6 der Richtlinie 98/8/EG, wenn der Ständige Ausschuss dies für angemessen erachtet.
+Wird in diesem Verfahren die ursprüngliche Registrierung bestätigt, so nimmt das
+Land (Mitgliedstaat oder Schweiz), das das Verfahren beantragt hat, die Registrierung des betreffenden Biozid-Produkts mit niedrigem Risikopotenzial vor.
+6. Die Mitgliedstaaten oder die Schweiz dürfen in Abweichung von Absatz 1 die
+gegenseitige Anerkennung der Zulassung von Produkten ablehnen, die unter die
+Produktarten 15, 17 und 23 des Anhangs V der Richtlinie 98/8/EG fallen, sofern
+diese Einschränkung gerechtfertigt werden kann und die Zielsetzung der Richtlinie
+dadurch nicht in Frage gestellt wird.
+Die Mitgliedstaaten und die Schweiz unterrichten einander und auch die Kommission über jede diesbezügliche Entscheidung und teilen die Gründe dafür mit.
+
+86
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+3. Marktzugang
+Der Antragsteller gibt seinen Namen oder seinen Handelsnamen und seine Anschrift
+auf der Kennzeichnung des Biozid-Produkts an. Für die Zwecke des Artikels 8 der
+Richtlinie 98/8/EG genügt es, wenn der Zulassungsantragsteller ein ständiges Büro
+in der Europäischen Union oder der Schweiz unterhält. Die Vertragsparteien vereinbaren, dass die zuständigen Behörden die Zulassungen sowie andere Beschlüsse
+bezüglich der Anwendung dieses Kapitels dem Antragsteller im Hoheitsgebiet der
+anderen Vertragspartei direkt zustellen dürfen.
+4. Informationsaustausch
+Nach Artikel 9 dieses Abkommens tauschen die Vertragsparteien insbesondere die
+in Artikel 18 der Richtlinie 98/8/EG vorgesehenen Informationen aus. Die Einstufung und Behandlung vertraulicher Informationen erfolgt nach Artikel 19 der Richtlinie 98/8/EG.
+5. Schutzklausel
+Hat ein Land (Mitgliedstaat oder Schweiz) berechtigte Gründe zur Annahme, dass
+ein Biozid-Produkt, das es nach Artikel 3 oder 4 der Richtlinie 98/8/EG zugelassen
+oder registriert hat oder zulassen oder registrieren soll, ein unannehmbares Risiko
+für die Gesundheit von Mensch oder Tier oder für die Umwelt darstellt, so kann es
+dessen Verwendung oder Verkauf in seinem Gebiet vorübergehend einschränken
+oder verbieten. Es unterrichtet die Kommission, die übrigen Mitgliedstaaten und die
+Schweiz unverzüglich über ein diesbezügliches Vorgehen und teilt die Gründe dafür
+mit. Eine Entscheidung hierüber ergeht innerhalb von 90 Tagen nach dem Verfahren
+des Artikels 28 Absatz 3. Ist die Schweiz mit dem Beschluss der Kommission nicht
+einverstanden, so wird die Angelegenheit an den Gemischten Ausschuss verwiesen,
+der über ein angemessenes Vorgehen entscheidet, wobei er auch einen Sachverständigenrat einberufen kann. Wird binnen 90 Tagen keine Einigung erzielt, kann jede
+Vertragspartei die Anwendung des Kapitels über Biozid-Produkte ganz oder teilweise aussetzen.
+Diese Schutzklausel sollte nur in Ausnahmefällen in Anspruch genommen werden.
+6. Übergangszeitraum
+Für die Vertragsparteien gilt Artikel 16 Absatz 1 der Richtlinie 98/8/EG, wobei der
+Übergangszeitraum für die Schweiz bis zum 14. Mai 2014 läuft.
+
+Erklärung der Europäischen Kommission
+Insoweit, als die Schweiz den einschlägigen gemeinschaftlichen Besitzstand oder
+entsprechende Massnahmen im Rahmen des Kapitels über Biozid-Produkte angenommen hat, und um die wirksame Anwendung und Durchführung des in Anhang 1
+des Abkommens aufzunehmenden Kapitels über Biozid-Produkte zu gewährleisten,
+konsultiert die Kommission – im Einklang mit der Erklärung des Rates zur Teil-
+
+87
+
+0.946.526.81
+
+Aussenhandel
+
+nahme der Schweiz an den Ausschüssen28 und mit Artikel 100 des Abkommens über
+den Europäischen Wirtschaftsraum – schweizerische Sachverständige bei der Ausarbeitung jener Massnahmenentwürfe, die anschliessend dem nach Artikel 28 der
+Richtlinie 98/8/EG eingesetzten Ausschuss zu unterbreiten sind, der die Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützt.
+Darüber hinaus weist die Kommission darauf hin, dass die schweizerischen Sachverständigen ersucht werden, in der Sachverständigengruppe der für Biozid-Produkte
+zuständigen Behörden mitzuwirken, die die Kommission bei der harmonisierten
+Umsetzung der Richtlinie 98/8/EG unterstützt. Die Kommission merkt ferner an,
+dass der Vorsitz des nach Artikel 28 der Richtlinie 98/8/EG eingesetzten Ausschusses auf Antrag eines Mitglieds oder nach eigenem Ermessen beschliessen kann, dass
+zu besonderen Fragen schweizerische Sachverständige gehört werden, insbesondere
+in Fällen, in denen Erörterungen über die Anwendung der Artikel 4 und 11 der
+Richtlinie 98/8/EG für die Schweiz unmittelbar relevant sind.
+
+28
+
+88
+
+Erklärung zur Teilnahme der Schweiz an den Ausschüssen, ABl. L 114 vom 30.4.2002,
+S. 429.
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 Anhang 2
 
 Allgemeine Grundsätze für die Benennung
@@ -4842,11 +4500,11 @@ der benennenden Behörden und der Konformitätsbewertungsstellen mittels Koordin
 sowie Sitzungen von Ad-hoc-Arbeitsgruppen. Ferner ermutigen die Vertragsparteien
 die Akkreditierungsstellen zur Teilnahme an Vereinbarungen über gegenseitige
 Anerkennung.
-92
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+89
 
 0.946.526.81
+
+Aussenhandel
 
 B. System zur Überprüfung der fachlichen Kompetenz
 der Konformitätsbewertungsstellen
@@ -4888,11 +4546,11 @@ seiner Verwendung usw.) zulassen, die Übereinstimmung des Produkts mit diesen
 wesentlichen Anforderungen zu bewerten. Die Benennung erstreckt sich lediglich
 auf diese Aufgaben der Konformitätsbewertungsstelle.
 
-93
+90
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 b) Sonstige Mittel
 In Ermangelung eines Akkreditierungssystems oder aus anderen Gründen verlangen
@@ -4923,9 +4581,6 @@ den Konformitätsbewertungsstellen selbst.
 D. Förmliche Benennung
 8. Die Vertragsparteien unterbreiten dem Ausschuss ihre Vorschläge für die Aufnahme von Konformitätsbewertungsstellen in die Anhänge; dabei sind für jede
 Stelle folgende Informationen anzugeben:
-
-94
-
 a)
 
 Name;
@@ -4950,9 +4605,11 @@ f)
 
 verwendete Mittel zur Feststellung der fachlichen Kompetenz der Stelle.
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+91
 
 0.946.526.81
+
+Aussenhandel
 
 Schlussakte
 
@@ -4984,11 +4641,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-95
+92
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 Gemeinsame Erklärung zur Revision des Artikels 4
 Die Vertragsparteien verpflichten sich zu einer Revision des Artikels 4 des Abkommens über die gegenseitige Anerkennung von Konformitätsbewertungen, insbesondere um Ursprungserzeugnisse anderer Länder einzubeziehen, sobald sie Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen mit diesen
@@ -5014,18 +4671,18 @@ Die Vertragsparteien verpflichten sich, die Anhänge des Abkommens über die
 gegenseitige Anerkennung von Konformitätsbewertungen spätestens einen Monat
 nach Inkrafttreten dieses Abkommens zu aktualisieren.
 
-96
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+93
 
 0.946.526.81
+
+Aussenhandel
 
 Gemeinsame Erklärung
 über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 227 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 229 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -5038,18 +4695,12 @@ Verwaltungskommission für die soziale Sicherheit der Wanderarbeitnehmer
 Koordinierungsgruppe für die Anerkennung der Hochschuldiplome
 Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln im Luftverkehr.
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen28 konsultieren.
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen30 konsultieren.
 
-27
-28
+29
+30
+
+94
 
 SR 0.632.401.2
 BBl 1992 IV 668
-
-97
-
-0.946.526.81
-
-98
-
-Aussenhandel
