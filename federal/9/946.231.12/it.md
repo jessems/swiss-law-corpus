@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2009-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20090326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20090326-it-pdf-a.pdf"
+version: "2010-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20101018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20101018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 26 marzo 2009)
+del 22 giugno 2005 (Stato 18 ottobre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -78,13 +78,11 @@ l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti
 antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni Unite
 e della Svizzera, dei rappresentanti dei mass media e del personale umanitario.4
 
-3bis La fornitura di beni e servizi di cui al capoverso 3 lettere b e c deve essere noti-
-
-ficata alla Segreteria di Stato dell’economia (SECO) con almeno 30 giorni di anticipo.5
+3bis La fornitura di beni e servizi di cui al capoverso 3 lettere b e c deve essere notificata alla Segreteria di Stato dell’economia (SECO) con almeno 30 giorni di anticipo.5
 4 Sono fatte salve le disposizioni della legge del 13 dicembre 19966 sul controllo dei
-
 beni a duplice impiego e della legge federale del 13 dicembre 19967 sul materiale
 bellico.
+
 Art. 2
 
 Blocco degli averi e delle risorse economiche
@@ -159,8 +157,8 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato.
-2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle
 
+2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle
 decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite
 oppure per tutelare interessi svizzeri.
 
@@ -174,14 +172,16 @@ Controllo ed esecuzione
 Conformemente alla risoluzione 1807 (2008) essa notifica in via preliminare al
 Comitato competente del Consiglio di sicurezza dell’ONU la fornitura di beni e
 servizi di cui all’articolo 1 capoverso 3 lettere b e c.8
+
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
 transito di cui all’articolo 4.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti ne-
+
+cessari al blocco delle risorse economiche, ad esempio la menzione nel registro
 fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento
 di beni di lusso.
-
 Art. 6
 
 Dichiarazioni obbligatorie
@@ -212,6 +212,7 @@ Disposizioni penali
 1 Chiunque viola gli articoli 1, 2 o 4 della presente ordinanza è punito conformemente
 
 all’articolo 9 LEmb.
+
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
@@ -253,9 +254,12 @@ DI NASCITA
 
 Known as:
 «Commandant Jérôme»
-As of December 2008, remains
-in the FARDC, based in
-Kinshasa.
+As of June 2010, has been
+arrested and is now being held in
+Kinshasa central prison. Judicial
+proceedings have been initiated
+against him and two other of the
+five senior FARDC officers.
 
 Congolese
 
@@ -267,7 +271,7 @@ NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
-Nuovo testo giusta il n. I dell’O del DFE del 23 mar. 2009, in vigore dal 26 mar. 2009 (RU 2009 1177).
+Nuovo testo giusta il n. I dell’O del DFE del 28 set. 2010, in vigore dal 18 ott. 2010 (RU 2010 4505).
 
 NOME
 
@@ -288,13 +292,12 @@ arms, in violation of the arms
 embargo.
 Former President of
 UCD/FAPC. FAPC’s control of
-illegal border posts
-between Uganda and the DRC –
-a key transit route for arms
-flows. As President of the
-FAPC, he exercises influence
-over policies and maintains
-command and control over the
+illegal border posts between
+Uganda and the DRC – a key
+transit route for arms flows. As
+President of the FAPC, he
+exercises influence over
+policies and maintains command and control over the
 activities of FAPC forces,
 which have been involved in
 
@@ -317,56 +320,21 @@ NOME
 
 Germain
 
-Thomas
-
-Khawa Panga
-
 COGNOME
 
 KATANGA
 
-LUBANGA
-
-MANDRO
-
 946.231.12
 
-Kawa Mandro
-
-Kawa Panga Mandro
-
-Kawa Panga
-
 ALIAS
-
-20 August 1973,
-Bunia
-
-Ituri
 
 DATA/LUOGO
 DI NASCITA
 
-Arrested in Kinshasa in
-March 2005 for UPC/L
-involvement in human rights
-abuses.
-Transferred to the ICC by the
-Congolese authorities on
-17 March 2006. As of
-December 2008 is being tried
-for war crimes.
-Congolese
-Known as:
-«Chief Kahwa»
-«Kawa»
-Arrested by Congolese authori-
-
-Surrendered by the Government
+Handed over by the Government
 of the DRC to the International
 Criminal Court on 18 October
 2007.
-Congolese
 
 Under house arrest in Kinshasa
 since March 2005 for FRPI
@@ -379,11 +347,114 @@ NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
+arms trafficking and, consequently, in violations of the
+arms embargo. Given the rank
+of General in the FARDC in
+December 2004.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+recruitment and use of children
+in Ituri in 2002.
+One of five senior FARDC
+officers who had been accused
+of serious crimes involving
+sexual violence and whose
+cases the Security Council had
+brought to the Government’s
+attention during its visit in
+2009.
+FRPI chief. Appointed General
+in the FARDC in December
+2004. Involved in weapons
+transfers, in violation of the
+arms embargo.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+recruitment and use of children
+in Ituri from 2002 to 2003.
+
+FUNZIONE/GIUSTIFICAZIONE
+
+Commercio con l'estero
+
+NOME
+
+Thomas
+
+Khawa Panga
+
+COGNOME
+
+LUBANGA
+
+MANDRO
+
+Provvedimenti nei confronti del Congo
+
+Yves Khawa Panga
+Mandro
+
+Mandro Panga Kahwa
+
+Yves Andoul Karim
+
+Kawa Mandro
+
+Kawa Panga Mandro
+
+Kawa Panga
+
+ALIAS
+
+Congolese
+Arrested in Kinshasa in
+March 2005 for UPC/L
+involvement in human rights
+abuses.
+Transferred to the ICC by the
+Congolese authorities on
+17 March 2006.
+As of December 2008 is being
+tried for war crimes.
+Congolese
+Known as:
+«Chief Kahwa»
+«Kawa»
+Arrested by Congolese authorities in October 2005, acquitted
+by the Court of Appeal in
+Kisangani, subsequently transferred to the judicial authorities
+in Kinshasa on new charges of
+crimes against humanity, war
+crimes, murder, aggravated
+assault and battery.
+
+20 August 1973,
+Bunia
+
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+Ituri
+
+DATA/LUOGO
+DI NASCITA
+
 Ex-President of PUSIC, one of
 the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003) involved in
 arms trafficking, in violation of
+the arms embargo. In prison in
+Bunia since 04/05 for sabotage
+of the Ituri peace process.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+recruitment and use of children
+from 2001 to 2002.
 
 President of the UPC/L, one of
 the armed groups and militias
@@ -392,20 +463,19 @@ Res. 1493 (2003), involved in
 the trafficking of arms, in
 violation of the arms
 embargo.
-
-arms trafficking and, consequently, in violations of the
-arms embargo. Given the rank
-of General in the FARDC in
-December 2004.
-FRPI chief. Appointed General
-in the FARDC in December
-2004. Involved in weapons
-transfers, in violation of the
-arms embargo.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+recruitment and use of children
+in Ituri from 2002 to 2003.
 
 FUNZIONE/GIUSTIFICAZIONE
 
-Commercio con l'estero
+7
+
+946.231.12
+
+8
 
 NOME
 
@@ -413,24 +483,21 @@ Callixte
 
 Iruta Douglas
 
+Sylvestre
+
 COGNOME
 
 MBARUSHIMANA
 
 MPAMO
 
-Provvedimenti nei confronti del Congo
+MUDACUMURA
+
+946.231.12
 
 Douglas Iruta Mpamo
 
 Mpano
-
-Yves Khawa Panga
-Mandro
-
-Mandro Panga Kahwa
-
-Yves Andoul Karim
 
 ALIAS
 
@@ -452,6 +519,14 @@ Rwanda
 DATA/LUOGO
 DI NASCITA
 
+Known as:
+«Radja»
+«Mupenzi Bernard»
+«General Major Mupenzi»
+«General Mudacumura»
+
+Rwandan
+
 Address:
 Bld Kanyamuhanga 52, Goma
 
@@ -462,24 +537,17 @@ between Rwanda and Congo.
 
 Congolese
 
-the arms embargo. In prison in
-Bunia since 04/05 for
-sabotage of the Ituri peace
-process.
-
-ties in October 2005, acquitted
-by the Court of Appeal in
-Kisangani, subsequently transferred to the judicial authorities
-in Kinshasa on new charges of
-crimes against humanity, war
-crimes, murder, aggravated
-assault and battery.
 Rwandan
 Current location: Paris or Thaïs,
 France
 
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
 Executive Secretary of the
-FDLR. Political/Military leader
+FDLR and Vice-President of
+the FDLR military high command. Political/Military leader
 of a foreign armed group
 operating in the Democratic
 Republic of the Congo, impeding the disarmament and the
@@ -492,39 +560,33 @@ Lacs and of Great Lakes
 Business Company, whose
 aircraft were used to provide
 assistance to armed groups and
-militias referred to in
-paragraph 20 of Res. 1493
-(2003). Also responsible for
-disguising information on
-flights and cargo apparently to
-allow for the violation of the
-armsembargo.
+militias referred to in paragraph
+20 of Res. 1493 (2003). Also
+responsible for disguising
+information on flights and
+cargo apparently to allow for
+the violation of the armsembargo.
+FDLR Commander, exercising
+influence over policies, and
+maintaining command and
+control over the activities of
+FDLR forces, one of the armed
+groups and militias referred to
+in paragraph 20 of Res. 1493
 
 FUNZIONE/GIUSTIFICAZIONE
 
-NUMERO DI PASSAPORTO/
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-7
-
-946.231.12
-
-8
+Commercio con l'estero
 
 NOME
-
-Sylvestre
 
 Leopold
 
 COGNOME
 
-MUDACUMURA
-
 MUJYAMBERE
 
-946.231.12
+Provvedimenti nei confronti del Congo
 
 Musenyeri
 Achille
@@ -539,25 +601,24 @@ Est. 1966
 DATA/LUOGO
 DI NASCITA
 
-Known as:
-«Radja»
-«Mupenzi Bernard»
-«General Major Mupenzi»
-As of December 2008, continues
-to serve as FDLR-FOCA
-military commander. Based in
-Kibua, Masisi territory, DRC.
-Rwandan
-Rank: Colonel
-Current location:
-Mwenga, South Kivu, DRC
-
-Rwandan
-
-NUMERO DI PASSAPORTO/
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
+(2003), involved in trafficking
+of arms, in violation of the arms
+embargo.
+Mudacumura (or staff) was in
+telephone communication with
+FDLR leader Murwanashyaka
+in Germany, including at the
+time of the Busurungi Massacre
+May 2009, and military commander Major Guillaume
+during Umoja Wetu and Kimia
+II operations in 2009.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+27 cases of recruitment and use
+of children by troops under his
+command in North Kivu from
+2002 to 2007.
 Commander of the Second
 Division of FOCA / the Reserve
 Brigades (an FDLR armed
@@ -572,54 +633,41 @@ Council resolution 1857 (2008)
 OP 4 (b). In evidence collated
 by the UNSC DRC Sanctions
 Committee Group of Experts,
-detailed in its report of 13
-February 2008, girls recovered
-from FDLR-FOCA had previously been abducted and
-sexually abused. Since
-mid-2007, FDLR-FOCA,
-which previously recruited
-boys in their mid to late teens,
-has been forcefully recruiting
 
-FDLR Commander, exercising
-influence over policies, and
-maintaining command and
-control over the activities of
-FDLR forces, one of the armed
-groups and militias referred to
-in paragraph 20 of Res. 1493
-(2003), involved in trafficking
-of arms, in violation of the arms
-embargo.
+As of November 2009, continues to serve as FDLR-FOCA
+military commander. Based in
+Kibua, Masisi territory, DRC.
+
+Rwandan
+Rank: Colonel
+Current location:
+Mwenga, South Kivu, DRC
 
 FUNZIONE/GIUSTIFICAZIONE
 
-Commercio con l'estero
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
 
-NOME
+9
+
+946.231.12
 
 Dr. Ignace
 
-Straton
+MURWANASHYAKA
+
+10
+
+NOME
 
 COGNOME
 
-MURWANASHYAKA
-
-MUSONI
-
-Provvedimenti nei confronti del Congo
-
-IO Musoni
+946.231.12
 
 Ignace
 
 ALIAS
-
-6 April 1961
-(possibly 4 June
-1961), Mugambazi, Kigali,
-Rwanda
 
 Ngoma, Butare
 (Rwanda)
@@ -631,19 +679,20 @@ Butera
 DATA/LUOGO
 DI NASCITA
 
-Resident in Neuffen, Germany
-As of December 2008, still
-recognized as the Vice-President of the
-FDLR-FOCA political branch.
-
-Rwandan passport expired on
-10 September 2004
-
 Resident in Germany
-As of December 2008, still
+As of November 2009, still
 recognized as the President of
 the FDLR-FOCA political
-branch.
+branch and supreme commander of the FDLR armed forces.
+Arrested by German Federal
+Police on 17 November 2009 on
+suspicion of committing crimes
+against humanity and war
+crimes in the DRC, as well as on
+the basis of other charges
+related to the forming and
+membership of a foreign
+terrorist organization.
 
 Rwandan
 
@@ -651,15 +700,24 @@ NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
-youth from the age of
-10 years. The youngest are then
-used as escorts, and older
-children are deployed as
-soldiers on the frontline, per
-Security Council resolution
-1857 (2008) OP4 (d)
+detailed in its report of 13
+February 2008, girls recovered
+from FDLR-FOCA had previously been abducted and
+sexually abused. Since
+mid-2007, FDLR-FOCA,
+which previously recruited
+boys in their mid to late teens,
+has been forcefully recruiting
+youth from the age of 10 years.
+The youngest are then used as
+escorts, and older children are
+deployed as soldiers on the
+frontline, per Security Council
+resolution 1857 (2008) OP4 (d)
 and (e).
-President of FDLR, exercising
+President of FDLR, and
+supreme commander of the
+FDLR armed forces exercising
 influence over policies, and
 maintaining command and
 control over the activities of
@@ -669,9 +727,75 @@ in paragraph 20 of Res. 1493
 (2003), involved in trafficking
 of arms, in violation of the arms
 embargo.
-1st Vice President of Forces
-démocratiques de libération du
-Rwanda (FDLR) in Europe.
+In telephone communication
+with FDLR military field
+commanders (including during
+the Busurungi May 2009
+massacre); gave military orders
+
+FUNZIONE/GIUSTIFICAZIONE
+
+Commercio con l'estero
+
+NOME
+
+Straton
+
+COGNOME
+
+MUSONI
+
+Provvedimenti nei confronti del Congo
+
+IO Musoni
+
+ALIAS
+
+6 April 1961
+(possibly 4 June
+1961), Mugambazi, Kigali,
+Rwanda
+
+DATA/LUOGO
+DI NASCITA
+
+Rwandan passport expired on
+10 September 2004
+Resident in Neuffen, Germany
+As November 2009, still recognized as the 1st Vice-President of the
+FDLR-FOCA political branch
+and President of the FDLR
+military high command.
+Arrested by German Federal
+Police on 17 November 2009 on
+suspicion of committing crimes
+against humanity and war
+
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+11
+
+to the high command; involved
+in coordinating the transfer of
+arms and ammunition to FDLR
+units and relaying specific
+instructions for use; managing
+large sums of money raised
+through illicit sale of natural
+resources in areas of FDLR
+control.
+Traveled to Uganda in 2006 in
+violation of travel ban
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he held command
+responsibility as President and
+military commander of FDLR
+for recruitment and use of
+children by the FDLR in
+Eastern Congo.
 Through his leadership of the
 FDLR, a foreign armed group
 operating in the DRC, Musoni
@@ -684,19 +808,18 @@ breach of resolution 1649
 
 FUNZIONE/GIUSTIFICAZIONE
 
-9
-
 946.231.12
 
 Jules
 
-Matthieu, Cui
+Matthieu,
+Chui
 
 MUTEBUTSI
 
 NGUDJOLO
 
-10
+12
 
 NOME
 
@@ -707,15 +830,24 @@ COGNOME
 Cui Ngudjolo
 
 Jules Mutebuzi
+Colonel Mutebutsi
 
 Jules Mutebusi
 
 ALIAS
 
-South Kivu
+crimes in the DRC, as well as on
+the basis of other charges related
+to the forming and membership
+of a foreign terrorist organization.
+Congolese (South Kivu)
+Arrested by the Rwandan
+authorities in December 2007
+when he tried to cross the border
+into the DRC. Reportedly he is
+currently ’restrained’.
 
-DATA/LUOGO
-DI NASCITA
+South Kivu
 
 «Colonel» or «General»
 Surrendered by the Government
@@ -723,21 +855,12 @@ of the DRC to the International
 Criminal Court on 7 February
 2008.
 
-Known as:
-«Colonel Mutebutsi»
-Arrested by the Rwandan
-authorities in December 2007
-when he tried to cross the border
-into the DRC. Reportedly he is
-currently ’restrained’.
-
-Currently detained in Rwanda.
-
-Congolese (South Kivu)
-
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
+
+DATA/LUOGO
+DI NASCITA
 
 Former FARDC Deputy
 Military Regional
@@ -752,8 +875,9 @@ weapons outside of FARDC
 structures and provision of
 supplies to armed groups and
 militia mentioned in paragraph
-20 of Res. 1493 (2003), in
-violation of the arms embargo.
+20 of Res. 1493 (2003),
+in violation of the arms
+embargo.
 FNI Chief of Staff and former
 Chief of Staff of the FRPI,
 exercising influence over
@@ -765,8 +889,6 @@ referred to in paragraph 20 of
 Res. 1493 (2003), responsible
 for trafficking of arms, in
 violation of the arms embargo.
-Arrested by MONUC in Bunia
-in October 2003.
 
 FUNZIONE/GIUSTIFICAZIONE
 
@@ -779,36 +901,20 @@ Ngabu
 
 Laurent
 
-Pacifique
-
 COGNOME
 
 NJABU
 
 NKUNDA
 
-NTAWUNGUKA
-
 Provvedimenti nei confronti del Congo
-
-Colonel Omega
-Nzeri
-Israel
-Pacifique Ntawungula
-
-Laurent Nkunda Batware
-Nkunda Mihigo Laurent
-
-1 January 1964,
-Gaseke
-Gisenyi Province
-Rwanda
-Est. 1964
 
 2 February 1967
 
 Laurent Nkunda Mahoro
 Batware
+Laurent Nkunda Batware
+Nkunda Mihigo Laurent
 
 Laurent Nkundabatware
 
@@ -828,24 +934,14 @@ Floribert Njabu
 
 ALIAS
 
-As of December 2008,
-commander of the CNDP in
-North Kivu.
-Rwandan
-Rank: Colonel
-Current Location:
-Peti, Walikale - Masisis border,
-DRC
-Other: Received military
-training in Egypt
-
 Known as:
 «Chairman»
 «General Nkunda»
 «Papa Six»
-
-Currently unlocated. Sightings
-in Rwanda and Goma.
+Arrested on Rwandan soil in
+January 2009 and subsequently
+replaced as commander of the
+CNDP in North Kivu
 
 Congolese
 
@@ -857,19 +953,16 @@ NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
-11
+13
 
-Commander of the First
-Division of FOCA (an FDLR
-armed branch). Military leader
-of a foreign armed group
-operating in the Democratic
-Republic of the Congo, impeding the disarmament and the
-voluntary repatriation and
-resettlement of combatants, per
-Security Council resolution
-1857 (2008) OP 4 (b). In
-
+Arrested by MONUC in Bunia
+in October 2003.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+recruitment and use of children
+under 15 years old in Ituri in
+2006.
 President of FNI, one of the
 armed groups and militias
 referred to in paragraph 20 of
@@ -891,16 +984,19 @@ Congolese Democracy-Goma
 (RCD-G), 1998–2006; Officer
 Rwandan Patriotic Front (RPF),
 1992–1998.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
 
 FUNZIONE/GIUSTIFICAZIONE
 
 946.231.12
 
-James
+Pacifique
 
-NYAKUNI
+NTAWUNGUKA
 
-12
+14
 
 NOME
 
@@ -908,48 +1004,64 @@ COGNOME
 
 946.231.12
 
+Colonel Omega
+Nzeri
+Israel
+Pacifique Ntawungula
+
 ALIAS
+
+1 January 1964,
+Gaseke
+Gisenyi Province
+Rwanda
+Est. 1964
 
 DATA/LUOGO
 DI NASCITA
 
-Ugandan
+Rwandan
+Rank: Colonel
+Current Location:
+Peti, Walikale - Masisis border,
+DRC
+Other: Received military
+training in Egypt
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
+264 cases of recruitment and
+use of children by troops under
+his command in North Kivu
+from 2002 to 2009.
+As of November 2009, despite
+arrest in Rwanda in January
+2009 and removal as President
+of CNDP, retains some control
+over CNDP and its international network.
+Commander of the First
+Division of FOCA (an FDLR
+armed branch). Military leader
+of a foreign armed group
+operating in the Democratic
+Republic of the Congo, impeding the disarmament and the
+voluntary repatriation and
+resettlement of combatants, per
+Security Council resolution
+1857 (2008) OP 4 (b). In
 evidence collated by the UNSC
 DRC Sanctions Committee
 Group of Experts, detailed in its
-report of
-13 February 2008, girls recovered from FDLR-FOCA had
-previously been abducted and
-sexually abused. Since
-mid-2007, FDLR-FOCA,
-which previously recruited
-boys in their mid to late teens,
-has been forcefully recruiting
-youth from the age of 10 years.
-The youngest are then used as
-escorts, and older children are
-deployed as soldiers on the
-frontline, per Security Council
-resolution 1857 (2008) OP4 (d)
-and (e).
-Trade partnership with Commandant Jérôme, particularly
-smuggling across the
-DRC/Uganda border,
-including suspected smuggling
-of weapons and military
-material in unchecked trucks.
-Violation of the arms embargo
-and provision of assistance to
-armed groups and militia
-referred to in paragraph 20 of
-Res. 1493 (2003), including
-financial support that allows
-them to operate militarily.
+report of 13 February 2008,
+girls recovered from
+FDLR-FOCA had previously
+been abducted and sexually
+abused. Since mid-2007,
+FDLR-FOCA, which previously recruited boys in their
+mid to late teens, has been
+forcefully recruiting youth from
 
 FUNZIONE/GIUSTIFICAZIONE
 
@@ -957,9 +1069,13 @@ Commercio con l'estero
 
 NOME
 
+James
+
 Stanislas
 
 COGNOME
+
+NYAKUNI
 
 NZEYIMANA
 
@@ -970,6 +1086,7 @@ Izabayo
 Bigaruka
 Bigurura
 Izabayo Deo
+Jules Mateso Mlamba
 
 ALIAS
 
@@ -984,18 +1101,41 @@ Alt.
 DATA/LUOGO
 DI NASCITA
 
-Rwandan
-Rank: Brigadier General
 Current location:
 Kalonge, Masisi, North Kivu,
 DRC or Kibua, DRC.
+
+Rwandan
+As of November 2009, recognized as Major General
+Stanislas Nzeyimana, FDLR
+Deputy Commander
+
+Ugandan
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
 
-13
+15
 
+the age of 10 years. The
+youngest are then used as
+escorts, and older children are
+deployed as soldiers on the
+frontline, per Security Council
+resolution 1857 (2008) OP4 (d)
+and (e).
+Trade partnership with Commandant Jérôme, particularly
+smuggling across the
+DRC/Uganda border, including
+suspected smuggling of weapons and military material in
+unchecked trucks. Violation of
+the arms embargo and provision of assistance to armed
+groups and militia referred to in
+paragraph 20 of Res. 1493
+(2003), including financial
+support that allows them to
+operate militarily.
 Deputy Commander of the
 FOCA (an FDLR armed
 branch). Military leader of a
@@ -1007,6 +1147,33 @@ repatriation and resettlement of
 combatants, per Security
 Council resolution 1857 (2008)
 OP 4 (b).
+
+FUNZIONE/GIUSTIFICAZIONE
+
+946.231.12
+
+Dieudonné
+
+OZIA MAZIO
+
+16
+
+NOME
+
+COGNOME
+
+946.231.12
+
+Ozia Mazio
+
+ALIAS
+
+6 June 1949,
+Ariwara, DRC
+
+DATA/LUOGO
+DI NASCITA
+
 In evidence collated by the
 UNSC DRC Sanctions Committee Group of Experts,
 detailed in its report of
@@ -1024,63 +1191,6 @@ deployed as soldiers on the
 frontline, per Security Council
 resolution 1857 (2008) OP4 (d)
 and (e).
-
-FUNZIONE/GIUSTIFICAZIONE
-
-946.231.12
-
-Dieudonné
-
-Bosco
-
-OZIA MAZIO
-
-TAGANDA
-
-14
-
-NOME
-
-COGNOME
-
-946.231.12
-
-Known as:
-«Terminator»
-«Major»
-As of December 2008, chief of
-staff of the CNDP. Based in
-Bunagana and Rutshuru
-
-Bosco Ntagenda
-
-Deceased in Ariwara on
-23 September 2008
-
-Known as:
-«Omari»
-«Mr Omari»
-
-Congolese
-
-NUMERO DI PASSAPORTO/
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
-
-Congolese
-
-6 June 1949,
-Ariwara, DRC
-
-DATA/LUOGO
-DI NASCITA
-
-Bosco Ntaganda
-
-Ozia Mazio
-
-ALIAS
-
 President of FEC in Aru
 territory. Financial schemes
 with Commandant Jérôme and
@@ -1092,6 +1202,36 @@ Violation of the arms embargo,
 including by providing assistance to armed groups and
 militia referred to in paragraph
 20 of Res. 1493 (2003).
+
+Frequent travel to Kigoma
+
+Deceased in Ariwara on
+23 September 2008
+
+Known as:
+«Omari»
+«Mr Omari»
+
+Congolese
+
+FUNZIONE/GIUSTIFICAZIONE
+
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+Commercio con l'estero
+
+NOME
+
+Bosco
+
+COGNOME
+
+TAGANDA
+
+Provvedimenti nei confronti del Congo
+
 UPC/L military commander,
 exercising influence over
 policies and maintaining
@@ -1107,27 +1247,74 @@ the FARDC in December 2004
 but refused to accept the
 promotion, therefore remaining
 outside of the FARDC.
+According to the Office of the
+SRSG on Children and Armed
+Conflict, he was responsible for
+recruitment and use of children
+in Ituri in 2002 and 2003, and
+155 cases of direct and/or
+command responsibility for
+recruitment and use of children
+in North Kivu from 2002 to
+2009.
+As CNDP Chief of Staff, had
+direct and command responsibility for the massacre at
+Kiwanja (November 2008)
+Congolese
+Known as:
+«Terminator»
+«Major»
+As of November 2009 de facto
+military head of CNDP following arrest of General Laurent
+Nkunda in January 2009,
+Former chief of staff of the
+CNDP. Based in Bunagana and
+Rutshuru
+Since appointment as the de
+facto military head of CNDP in
+January 2009, has been instructed to manage integration into
+FARDC and given the post of
+deputy operational commander
+for Kimia II although this is
+officially denied by FARDC
+
+Bosco Ntaganda
+Bosco Ntagenda
+General Taganda
+
+17
 
 FUNZIONE/GIUSTIFICAZIONE
 
-Commercio con l'estero
+DATA/LUOGO
+DI NASCITA
 
-INDIRIZZO
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+ALIAS
+
+946.231.12
 
 Butembo, DRC
 
 Butembo, DRC,
 Tel.: +253 (0) 99 983 784
 
-NOME
-
 BUTEMBO AIRLINES (BAL)
 
 CONGOCOM TRADING HOUSE
 
+18
+
+INDIRIZZO
+
+NOME
+
 B. Imprese e organizzazioni
 
-Provvedimenti nei confronti del Congo
+946.231.12
 
 Gold trading house in Butembo
 
@@ -1139,8 +1326,6 @@ license in the DRC.
 
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
-
-15
 
 Kisoni Kambale (deceased on 5 July
 2007 and subsequently de-listed on
@@ -1172,7 +1357,13 @@ arms embargo of resolutions 1493
 
 GIUSTIFICAZIONE
 
-946.231.12
+Commercio con l'estero
+
+INDIRIZZO
+
+CAGL, Avenue Président Mobutu,
+Goma, DRC (CAGL also has an
+office in Gisenyi, Rwanda)
 
 GLBC, PO Box 315, Goma, DRC
 (GLBC also has an office in Gisenyi,
@@ -1182,8 +1373,10 @@ Kampala, Uganda
 
 Goma, North Kivu
 
-Kajoka Street, Kisemente, Kampala,
-Uganda; Tel.: +256 41 533 578/9
+NOME
+
+COMPAGNIE AERIENNE DES
+GRANDS LACS (CAGL)
 
 GREAT LAKES BUSINESS
 COMPANY (GLBC)
@@ -1193,30 +1386,7 @@ MACHANGA LTD
 TOUS POUR LA PAIX ET LE
 DEVELOPPEMENT (TPD)
 
-UGANDA COMMERCIAL IMPEX
-(UCI) LTD
-
-16
-
-CAGL, Avenue Président Mobutu,
-Goma, DRC (CAGL also has an
-office in Gisenyi, Rwanda)
-
-COMPAGNIE AERIENNE DES
-GRANDS LACS (CAGL)
-
-Alternative address: PO Box 22709,
-Kampala, Uganda
-
-INDIRIZZO
-
-NOME
-
-946.231.12
-
-Gold export company in Kampala
-(Directors: Mr. Kunal LODHIA and
-Mr. J.V. LODHIA)
+Provvedimenti nei confronti del Congo
 
 As of December 2008, TPD still
 existed and had offices in several
@@ -1235,6 +1405,8 @@ flying in 2008 despite UN sanctions
 
 INFORMAZIONI PER
 L’IDENTIFICAZIONE
+
+19
 
 CAGL is a company owned by
 Douglas Mpamo. CAGL was used to
@@ -1258,13 +1430,42 @@ to RCD-G, particularly in supplying
 trucks to transport arms and troops,
 and also by transporting weapons to be
 distributed to parts of the population in
-Masisi and
-Rutshuru, North Kivu, in early 2005.
+Masisi and Rutshuru, North Kivu, in
+early 2005.
+
+GIUSTIFICAZIONE
+
+946.231.12
+
+20
+
+Kajoka Street, Kisemente, Kampala,
+Uganda; Tel.: +256 41 533 578/9
+
+UGANDA COMMERCIAL IMPEX
+(UCI) LTD
+
+Alternative address: PO Box 22709,
+Kampala, Uganda
+
+INDIRIZZO
+
+NOME
+
+946.231.12
+
+Gold export company in Kampala
+(Directors: Mr. J.V.l LODHIA –
+known as “Chuni”- and his son
+Mr.Kunal LODHIA)
+
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
 UCI bought gold through a regular
 commercial relationship with traders
 in the DRC tightly linked to militias.
-This constitutes «provision of
-assistance» to illegal armed groups in
+This constitutes «provision of assistance» to illegal armed groups in
 breach of the arms embargo of resolutions 1493 (2003) and 1596 (2005).
 
 GIUSTIFICAZIONE
@@ -1288,6 +1489,7 @@ PUSIC
 RCD-G
 RCD-ML
 RPF
+SRSG
 TPD
 UCD
 UCI
@@ -1311,6 +1513,7 @@ Parti pour l’unité et la sauvegarde de l’intégrité du Congo
 Rassemblement congolais pour la démocratie-Goma
 Rassemblement congolais pour la démocratie-Mouvement de libération
 Rwandan Patriotic Front
+Special Representative of the Secretary-General
 Tous pour la paix et le développement
 Union des Congolais pour la démocratie
 Uganda Commercial Impex
@@ -1321,12 +1524,12 @@ Abbreviazioni:
 
 Provvedimenti nei confronti del Congo
 
-17
+21
 
 946.231.12
 
 946.231.12
 
-18
+22
 
 Commercio con l'estero
