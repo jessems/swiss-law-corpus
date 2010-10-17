@@ -4,13 +4,14 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Convenzione dell'11 ottobre 1985 istitutiva dell'Agenzia multilaterale per la garanzia degli investimenti (con All.)"
 lang: "it"
-version: "2004-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20041008/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20041008-it-pdf-a.pdf"
+version: "2010-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20101018/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20101018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.975.1
 Traduzione1
+
+0.975.1
 
 Convenzione istitutiva
 dell’Agenzia multilaterale per la garanzia
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 9 ottobre 19872
 Ratificata dalla Svizzera con strumento depositato 1’8 febbraio 1988
 Entrata in vigore per la Svizzera il 12 aprile 1988
 
-(Stato 10 maggio 2005)
+(Stato 18 ottobre 2010)
 
 Preambolo
 Gli Stati Contraenti,
@@ -175,18 +176,14 @@ Art. 6
 Sottoscrizione delle azioni
 
 Ciascun membro fondatore dell’Agenzia sottoscriverà alla pari il numero delle
-azioni di capitale sociale menzionate accanto al suo nome all’allegato (A) alla
-presente. Ogni altro membro sottoscriverà il numero di azioni di capitale sociale
-3
+azioni di capitale sociale menzionate accanto al suo nome all’allegato (A) alla presente. Ogni altro membro sottoscriverà il numero di azioni di capitale sociale secon3
 
 0.975.1
 
 Cooperazione economica e tecnica
 
-secondo le disposizioni e condizioni decise dal Consiglio, ma in nessun caso ad un
-prezzo di emissione inferiore alla pari. Nessun membro potrà sottoscrivere meno di
-cinquanta azioni. Il Consiglio può decidere le norme in base alle quali i membri
-sottoscrivono titoli addizionali del capitale sociale autorizzato.
+do le disposizioni e condizioni decise dal Consiglio, ma in nessun caso ad un prezzo
+di emissione inferiore alla pari. Nessun membro potrà sottoscrivere meno di cinquanta azioni. Il Consiglio può decidere le norme in base alle quali i membri sottoscrivono titoli addizionali del capitale sociale autorizzato.
 Art. 7
 
 Divisioni e chiamate sul capitale sottoscritto
@@ -424,10 +421,10 @@ Pagamento delle richieste di indennizzo
 
 Il Presidente, su direttive del Consiglio di amministrazione, deciderà il pagamento
 dell’indennizzo a favore di un assicurato conformemente al contratto di garanzia ed
-alle polizze approvate dal Consiglio di amministrazione. I contratti di garanzia
-contempleranno che gli assicurati ricerchino, prima che l’Agenzia effettui il pagamento, le soluzioni amministrative più opportune, purché queste possano essere
-prontamente attuabili in base alle leggi vigenti nel Paese ospite. Tali contratti prevederanno che un ragionevole periodo di tempo intercorra fra gli eventi che hanno
-originato la richiesta di indennizzo ed il pagamento dello stesso.
+alle polizze approvate dal Consiglio di amministrazione. I contratti di garanzia contempleranno che gli assicurati ricerchino, prima che l’Agenzia effettui il pagamento,
+le soluzioni amministrative più opportune, purché queste possano essere prontamente attuabili in base alle leggi vigenti nel Paese ospite. Tali contratti prevederanno
+che un ragionevole periodo di tempo intercorra fra gli eventi che hanno originato la
+richiesta di indennizzo ed il pagamento dello stesso.
 Art. 18
 
 Surrogazione
@@ -461,22 +458,19 @@ un membro o sua agenzia, ovvero da un’agenzia regionale di garanzia degli inve
 amministrazione, a maggioranza qualificata, fisserà periodicamente il tetto massimo
 dell’eventuale responsabilità che l’Agenzia può assumersi per i contratti riassicurativi. Per determinati investimenti effettuati oltre dodici mesi prima della avvenuta
 ricezione, da parte dell’Agenzia, della richiesta di riassicurazione, il tetto massimo
-sarà inizialmente pari al 10 per cento della responsabilità globale assunta
-8
+sarà inizialmente pari al 10 per cento della responsabilità globale assunta dal8
 
 Agenzia multilaterale per la garanzia degli investimenti
 
 0.975.1
 
-dall’Agenzia in base al presente Capitolo. Le condizioni per il diritto di copertura
-assicurativa specificata agli articoli 11–14 troveranno applicazione nei confronti
-degli interventi riassicurativi, salvo che gli investimenti riassicurati non necessitino
-di essere attuati successivamente all’istanza di riassicurazione.
+l’Agenzia in base al presente Capitolo. Le condizioni per il diritto di copertura assicurativa specificata agli articoli 11–14 troveranno applicazione nei confronti degli
+interventi riassicurativi, salvo che gli investimenti riassicurati non necessitino di
+essere attuati successivamente all’istanza di riassicurazione.
 b) I contratti di riassicurazione specificheranno diritto ed obblighi reciproci
 dell’Agenzia e di un membro – o agenzia – riassicurato in base alle norme ed ai
 regolamenti fissati dal Consiglio di amministrazione. Il Consiglio di amministrazione, allo scopo di minimizzare i rischi, autorizzerà qualsiasi contratto riassicurativo
-relativo ad un investimento intrapreso prima dell’avvenuta ricezione da parte
-dell’Agenzia, della richiesta riassicurativa, accertandosi che l’Agenzia percepisca un
+relativo ad un investimento intrapreso prima dell’avvenuta ricezione da parte dell’Agenzia, della richiesta riassicurativa, accertandosi che l’Agenzia percepisca un
 premio commisurato al rischio assunto e che l’ente riassicurato debitamente operi
 per la promozione di nuovi investimenti nei Paesi membri in via di sviluppo.
 c) L’Agenzia, nella misura del possibile, provvederà a far sì che essa, o l’ente riassicurato, abbia gli stessi diritti di surrogazione ed arbitrato equivalenti a quelli che
@@ -484,8 +478,7 @@ l’Agenzia avrebbe se fosse il principale garante. Termini e condizioni riassic
 contempleranno il ricorso a strumenti amministrativi conformemente all’articolo 17,
 prima che un qualsivoglia pagamento sia effettuato dall’Agenzia. La surrogazione
 diverrà effettiva nei confronti del Paese ospite interessato solo dopo l’approvazione
-della riassicurazione effettuata dall’Agenzia. L’Agenzia includerà nei contratti
-riassicurativi disposizioni che prevedano l’obbligo per il riassicurato di far diligentemente valere i diritti e le rivendicazioni relativi all’investimento riassicurato.
+della riassicurazione effettuata dall’Agenzia. L’Agenzia includerà nei contratti riassicurativi disposizioni che prevedano l’obbligo per il riassicurato di far diligentemente valere i diritti e le rivendicazioni relativi all’investimento riassicurato.
 Art. 21
 
 Cooperazione con assicuratori privati e riassicuratori
@@ -503,21 +496,17 @@ Limiti di garanzia
 
 a) Salvo diversamente disposto dal Consiglio a maggioranza qualificata, l’ammontare complessivo dell’eventuale responsabilità che può essere assunta dall’Agenzia
 in base al presente Capitolo non eccederà il 150 per cento del totale dell’intero
-capitale sottoscritto, delle riserve e di quelle quote di copertura riassicurativa
-dell’Agenzia come stabilito dal Consiglio di Amministrazione. Il Consiglio di
-amministrazione rivedrà periodicamente il coefficiente rischio del portafoglio detenuto dall’Agenzia alla luce dell’esperienza acquisita relativamente alle richieste di
-indennizzo, grado di diversificazione del rischio, copertura riassicurativa ed altri
+capitale sottoscritto, delle riserve e di quelle quote di copertura riassicurativa dell’Agenzia come stabilito dal Consiglio di Amministrazione. Il Consiglio di amministrazione rivedrà periodicamente il coefficiente rischio del portafoglio detenuto
+dall’Agenzia alla luce dell’esperienza acquisita relativamente alle richieste di indennizzo, grado di diversificazione del rischio, copertura riassicurativa ed altri fattori
 9
 
 0.975.1
 
 Cooperazione economica e tecnica
 
-fattori rilevanti, onde accertare se raccomandare o meno al Consiglio ritocchi
-all’ammontare complessivo delle eventuali responsabilità globali. Il tetto massimo
-stabilito dal Consiglio non dovrà mai in nessun caso superare il quintuplo
-dell’ammontare dell’intero capitale sottoscritto dall’Agenzia, delle riserve e di quelle
-quote di copertura riassicurativa ritenuta appropriata.
+rilevanti, onde accertare se raccomandare o meno al Consiglio ritocchi all’ammontare complessivo delle eventuali responsabilità globali. Il tetto massimo stabilito dal
+Consiglio non dovrà mai in nessun caso superare il quintuplo dell’ammontare dell’intero capitale sottoscritto dall’Agenzia, delle riserve e di quelle quote di copertura
+riassicurativa ritenuta appropriata.
 b) Senza pregiudizio per il limite massimo di garanzia di cui al paragrafo (a) di cui
 sopra, il Consiglio di amministrazione potrà prescrivere:
 i)
@@ -625,8 +614,7 @@ L’Agenzia pubblicherà un Rapporto Annuale con i rendiconti delle proprie oper
 
 Cooperazione economica e tecnica
 
-revisori esterni. L’Agenzia invierà, ad intervalli regolari, ai propri membri una
-sintesi della propria situazione finanziaria ed un conto profitti e perdite illustrante i
+revisori esterni. L’Agenzia invierà, ad intervalli regolari, ai propri membri una sintesi della propria situazione finanziaria ed un conto profitti e perdite illustrante i
 risultati delle operazioni effettuate.
 
 Capitolo V
@@ -686,8 +674,8 @@ Art. 32
 
 Il Consiglio di amministrazione
 
-a) Il Consiglio di amministrazione sarà responsabile delle attività generali
-dell’Agenzia e nell’assolvere tale impegno adotterà le misure necessarie o contemplate dalla presente convenzione.
+a) Il Consiglio di amministrazione sarà responsabile delle attività generali dell’Agenzia e nell’assolvere tale impegno adotterà le misure necessarie o contemplate
+dalla presente convenzione.
 b) Il Consiglio di amministrazione sarà composto da non meno di dodici amministratori. Il numero degli amministratori potrà essere modificato dal Consiglio dei
 Governatori in considerazione dei cambiamenti intervenuti nel numero dei membri.
 Ogni amministratore potrà nominare un sostituto, che avrà piena facoltà di agire in
@@ -809,8 +797,7 @@ del presente articolo;
 ii)
 
 le quote attribuite a Paesi che non abbiano provveduto a sottoscrivere la
-Convenzione saranno ridistribuite a quei membri ed a quei termini che
-consentano l’equilibrio fra i voti delle categorie sopra menzionate, e
+Convenzione saranno ridistribuite a quei membri ed a quei termini che consentano l’equilibrio fra i voti delle categorie sopra menzionate, e
 
 iii) il Consiglio adotterà misure atte a facilitare la capacità dei membri di sottoscrivere le quote loro attribuite.
 d) Entro il triennio previsto al paragrafo b) del presente articolo, tutte le delibere del
@@ -900,14 +887,14 @@ detenute, saranno esenti da perquisizioni, requisizioni, confische o altre forme
 sequestro a seguito di procedimento esecutivo o legislativo.
 b) Nella misura necessaria all’espletamento delle proprie attività, in base alla presente Convenzione, tutte le proprietà e le attività finanziarie dell’Agenzia saranno
 esenti da qualsiasi tipo di restrizione, regolamentazione, controllo e moratoria; sempre che le attività finanziarie acquisite dall’Agenzia per successione o surrogazione
-di un assicurato, di ente riassicurato o di un investitore assicurato presso un ente riassicurato siano esenti da quelle restrizioni, regolamentazioni e controlli applicabili
+di un assicurato, di ente riassicurato o di un investitore assicurato presso un ente
+riassicurato siano esenti da quelle restrizioni, regolamentazioni e controlli applicabili
 sugli scambi con l’estero vigenti nel territorio del Paese membro interessato in
 quanto l’assicurato, l’ente o l’investitore cui l’Agenzia è subentrata aveva diritto ad
 un simile trattamento.
 c) Ai fini del presente capitolo, il termine «attività finanziarie» include le attività del
 Sponsorship Trust Fund (Fondo fiduciario di sponsorizzazione) di cui è menzione
-nell’allegato I alla presente Convenzione, nonché altre attività amministrate
-dall’Agenzia nel perseguimento dei propri obiettivi.
+nell’allegato I alla presente Convenzione, nonché altre attività amministrate dall’Agenzia nel perseguimento dei propri obiettivi.
 Art. 46
 
 Archivi e Comunicazioni
@@ -943,8 +930,7 @@ Art. 48
 
 Funzionari dell’Agenzia
 
-Tutti i Governatori, gli amministratori, i supplenti, il Presidente e il personale
-dell’Agenzia:
+Tutti i Governatori, gli amministratori, i supplenti, il Presidente e il personale dell’Agenzia:
 i)
 
 saranno esenti da procedimenti legali per gli atti da essi compiuti nell’esercizio delle loro funzioni;
@@ -958,9 +944,8 @@ agevolazioni rispetto alle restrizioni in materia di cambi concesse dai Paesi
 membri interessati ai rappresentanti, funzionari ed impiegati di rango
 analogo di altri Paesi membri, e
 
-iii) godranno dello stesso trattamento, per quanto concerne le facilitazioni di
-viaggio, concesso dai Paesi membri interessati ai rappresentanti, funzionari
-ed impiegati di rango analogo di altri Paesi membri.
+iii) godranno dello stesso trattamento, per quanto concerne le facilitazioni di viaggio, concesso dai Paesi membri interessati ai rappresentanti, funzionari ed
+impiegati di rango analogo di altri Paesi membri.
 Art. 49
 
 Applicazione del presente capitolo
@@ -1076,7 +1061,7 @@ in seno al Consiglio di amministrazione, potrà inviare un suo rappresentante ad
 assistere a quelle riunioni del Consiglio di amministrazione in cui la questione è
 dibattuta.
 b) Ogni qualvolta il Consiglio di amministrazione deliberi conformemente al paragrafo a) di cui sopra, qualunque membro potrà richiedere che la questione sia
-demandata al Consiglio (dei Governatori) la cui decisione sarà inappellabile.
+demandata al Consiglio (dei Governatori) la cui decisione sarà inappellabile. Nel-
 
 20
 
@@ -1084,7 +1069,7 @@ Agenzia multilaterale per la garanzia degli investimenti
 
 0.975.1
 
-Nell’attesa che il Consiglio deliberi, l’Agenzia potrà, se necessario, agire sulla base
+l’attesa che il Consiglio deliberi, l’Agenzia potrà, se necessario, agire sulla base
 della delibera presa dal Consiglio di amministrazione.
 Art. 57
 
@@ -1100,8 +1085,7 @@ b) Le controversie riguardanti le rivendicazioni dell’Agenzia agente per surro
 dall’allegato II alla presente Convenzione, o ii) tramite accordo da stipularsi fra
 l’Agenzia ed il membro in questione quale prassi alternativa per la composizione di
 simili controversie. In quest’ultimo caso, l’allegato II alla presente Convenzione
-servirà da base per tale accordo che dovrà, ad ogni modo, essere approvato dal Consiglio di amministrazione a maggioranza qualificata prima che l’Agenzia avvii
-qualsiasi operazione nel territorio del Paese interessato.
+servirà da base per tale accordo che dovrà, ad ogni modo, essere approvato dal Consiglio di amministrazione a maggioranza qualificata prima che l’Agenzia avvii qualsiasi operazione nel territorio del Paese interessato.
 Art. 58
 
 Controversie tra detentori di garanzia o di una polizza
@@ -1256,12 +1240,10 @@ a) Il Consiglio procederà periodicamente a una revisione generale delle attivit
 dell’Agenzia come pure dei risultati conseguiti al fine di introdurre quei correttivi
 atti a rilanciare le capacità dell’Agenzia di soddisfare i propri obiettivi.
 b) La prima di dette revisioni avrà luogo cinque anni dopo l’entrata in vigore della
-presente Convenzione. Le date delle successive revisioni saranno stabilite dal
-Consiglio.
+presente Convenzione. Le date delle successive revisioni saranno stabilite dal Consiglio.
 Fatto a Seul, l’1l ottobre 1985, in copia unica che rimarrà depositata presso gli
 archivi della Banca Internazionale per la Ricostruzione e lo Sviluppo. La quale con
-propria firma posta in calce adempie alle funzioni demandatele con la presente
-Convenzione.
+propria firma posta in calce adempie alle funzioni demandatele con la presente Convenzione.
 (Seguono le firme)
 
 24
@@ -1330,11 +1312,10 @@ date a copertura di investimenti sponsorizzati pendenti al momento di detto paga
 d) Qualora un membro sponsorizzatore non sia tenuto ad effettuare un versamento a
 seguito di richieste effettuate in base alle disposizioni del presente articolo per via
 delle limitazioni contemplate ai paragrafi b) e c) di cui sopra, o qualora un membro
-sponsorizzatore non versi la somma dovuta in risposta a tale richiesta, la
-responsabilità del pagamento di detta somma ricadrà sugli altri membri
-sponsorizzatori proporzionalmente alle loro quote. La responsabilità dei membri
-conformemente al presente paragrafo sarà soggetta alle limitazioni enunciate ai
-paragrafi b) e c) di cui sopra.
+sponsorizzatore non versi la somma dovuta in risposta a tale richiesta, la responsabilità del pagamento di detta somma ricadrà sugli altri membri sponsorizzatori
+proporzionalmente alle loro quote. La responsabilità dei membri conformemente al
+presente paragrafo sarà soggetta alle limitazioni enunciate ai paragrafi b) e c) di cui
+sopra.
 e) Qualsiasi versamento da parte di un membro sponsorizzatore successivo ad una
 richiesta conforme al presente articolo avverrà tempestivamente ed in valuta convertibile.
 Art. 4
@@ -1405,10 +1386,7 @@ Art. 2
 Negoziato
 
 Le parti coinvolte in una controversia che rientri nell’ambito del presente Allegato
-dovranno tentare di comporre la stessa per via negoziale prima di ricorrere alla
-conciliazione o all’arbitrato. I negoziati dovranno ritenersi esauriti se le parti non
-avranno raggiunto un’intesa entro centoventi giorni dalla data della richiesta di
-negoziato.
+dovranno tentare di comporre la stessa per via negoziale prima di ricorrere alla conciliazione o all’arbitrato. I negoziati dovranno ritenersi esauriti se le parti non avranno raggiunto un’intesa entro centoventi giorni dalla data della richiesta di negoziato.
 Art. 3
 
 Conciliazione
@@ -1428,9 +1406,8 @@ c) Salvo diversamente disposto dal presente Allegato o diversa intesa tra le par
 Conciliatore stabilirà le norme regolanti la procedura conciliativa ed a tal fine si
 ispirerà alle norme conciliative adottate nell’ambito della Convenzione sulla Composizione delle Controversie in materia di Investimenti tra Stati e Cittadini di altri
 Stati.
-d) Le parti coopereranno in buona fede con il conciliatore e gli forniranno in particolare tutte le informazioni e la documentazione che potranno essergli utili
-nell’adempimento delle sue funzioni, e presteranno la massima considerazione alle
-sue raccomandazioni.
+d) Le parti coopereranno in buona fede con il conciliatore e gli forniranno in particolare tutte le informazioni e la documentazione che potranno essergli utili nell’adempimento delle sue funzioni, e presteranno la massima considerazione alle sue
+raccomandazioni.
 
 28
 
@@ -1469,8 +1446,7 @@ Arbitrato
 
 a) Le procedure di arbitrato potranno essere avviate tramite una notifica inoltrata
 dalla parte che richiede l’arbitrato (il richiedente) alla o alle controparti implicate
-nella controversia (il convenuto). La notifica dovrà specificare l’oggetto della
-controversia, la soluzione auspicata nonché il nome dell’arbitro designato dal richiedente. Il convenuto dovrà, entro trenta giorni dalla data di ricevimento della notifica
+nella controversia (il convenuto). La notifica dovrà specificare l’oggetto della controversia, la soluzione auspicata nonché il nome dell’arbitro designato dal richiedente. Il convenuto dovrà, entro trenta giorni dalla data di ricevimento della notifica
 notificare al richiedente il nome dell’arbitro da essa designato. Le due parti dovranno, entro trenta giorni dalla data della designazione del secondo arbitro, scegliere un
 terzo arbitro, il quale fungerà da Presidente del Tribunale Arbitrale (qui di seguito
 denominato Tribunale).
@@ -1480,8 +1456,7 @@ essere nominati su istanza congiunta delle parti dal Segretario Generale dell’
 In difetto di un’istanza congiunta, o qualora il Segretario Generale non abbia proceduto alla nomina entro trenta giorni dall’istanza a lui inoltrata, una delle parti potrà
 chiedere al Presidente della Corte Internazionale di Giustizia di procedere alla nomina.
 c) Nessuna delle parti avrà diritto a sostituire l’arbitro da essa designato una volta
-avviata l’udienza relativa alla controversia. Nel caso in cui un arbitro (incluso il
-Presidente del Tribunale) dovesse dimettersi, morire o divenire incapace, un succes-
+avviata l’udienza relativa alla controversia. Nel caso in cui un arbitro (incluso il Presidente del Tribunale) dovesse dimettersi, morire o divenire incapace, un successore
 
 29
 
@@ -1489,8 +1464,8 @@ Presidente del Tribunale) dovesse dimettersi, morire o divenire incapace, un suc
 
 Cooperazione economica e tecnica
 
-sore sarà nominato secondo i criteri seguiti per la nomina del suo predecessore e
-avrà gli stessi poteri e doveri dell’arbitro al quale succede.
+sarà nominato secondo i criteri seguiti per la nomina del suo predecessore e avrà gli
+stessi poteri e doveri dell’arbitro al quale succede.
 d) Il Tribunale si riunirà una prima volta alla data e nel luogo stabiliti dal Presidente, dopo di che provvederà a fissare il luogo e le date delle riunioni successive.
 e) Salvo diversamente disposto dal presente Allegato o diversa intesa tra le Parti, il
 Tribunale stabilirà la procedura da seguire e si ispirerà al riguardo alle norme in
@@ -1508,12 +1483,9 @@ diritto internazionale applicabili, le leggi interne dello Stato interessato, co
 ove esistano – le disposizioni applicabili del contratto di investimento. Fatto salvo
 quanto disposto dalla presente Convenzione, il Tribunale potrà comporre una controversia ex aequo et bono, sempre che l’Agenzia ed il membro interessato concordino in tal senso. Il Tribunale non potrà pronunciare un non liquet sulla base del
 silenzio o della mancanza di chiarezza della legge.
-h) Il Tribunale assicurerà un’equa udienza a tutte le parti. Tutte le decisioni del
-Tribunale saranno prese con voto maggioritario ed espliciteranno i motivi su cui si
-fondano. La decisione del Tribunale sarà resa per iscritto, sarà controfirmata da
-almeno due arbitri ed una copia della stessa sarà trasmessa ad ognuna delle parti. Il
-giudizio emesso sarà definitivo e vincolante per le parti e non sarà soggetto ad
-appello, annullamento o revisione.
+h) Il Tribunale assicurerà un’equa udienza a tutte le parti. Tutte le decisioni del Tribunale saranno prese con voto maggioritario ed espliciteranno i motivi su cui si fondano. La decisione del Tribunale sarà resa per iscritto, sarà controfirmata da almeno
+due arbitri ed una copia della stessa sarà trasmessa ad ognuna delle parti. Il giudizio
+emesso sarà definitivo e vincolante per le parti e non sarà soggetto ad appello, annullamento o revisione.
 i) Qualora una controversia insorga tra le parti circa il significato o la portata di una
 decisione, ognuna delle parti, entro sessanta giorni dalla pronunzia della stessa, potrà
 richiedere l’interpretazione della decisione tramite una domanda scritta al Presidente
@@ -1526,16 +1498,14 @@ rimarrà pendente una sua decisione sulla richiesta di interpretazione.
 j) Ciascun membro riconoscerà una decisione emessa in conformità con il presente
 Articolo come avente carattere vincolante ed esecutorio nell’ambito dei propri
 territori al pari di un giudizio finale reso da una corte operante in quel dato Paese
-membro. L’esecuzione della decisione sarà regolata dalle leggi relative
-30
+membro. L’esecuzione della decisione sarà regolata dalle leggi relative all’ese30
 
 Agenzia multilaterale per la garanzia degli investimenti
 
 0.975.1
 
-all’esecuzione dei giudizi vigenti nello Stato nei cui territori tale esecuzione è
-richiesta e non derogherà dalle leggi vigenti relative all’immunità in materia di
-esecuzione.
+cuzione dei giudizi vigenti nello Stato nei cui territori tale esecuzione è richiesta e
+non derogherà dalle leggi vigenti relative all’immunità in materia di esecuzione.
 k) Salvo diversa intesa tra le parti, le spese, gli emolumenti da corrispondere ai giudici arbitrali saranno fissati in base alle tariffe applicabili agli arbitrati dell’ICSID.
 Ognuna delle parti sosterrà le proprie spese relative alle procedure arbitrali. Le spese
 del Tribunale saranno equamente sostenute dalle parti, salvo diversa decisione del
@@ -1546,8 +1516,7 @@ Notifica
 
 La trasmissione di qualsiasi notifica o procedura relativa a procedimenti contemplati
 dal presente Allegato avverrà per iscritto. Verrà inoltrata dall’Agenzia all’autorità
-designata del Paese membro interessato conformemente all’Articolo 38 della
-presente Convenzione e da quel membro alla sede centrale dell’Agenzia.
+designata del Paese membro interessato conformemente all’Articolo 38 della presente Convenzione e da quel membro alla sede centrale dell’Agenzia.
 
 31
 
@@ -2113,8 +2082,7 @@ Agenzia multilaterale per la garanzia degli investimenti
 Tabella B
 
 Elezione degli amministratori
-1. I candidati alla carica di Amministratore saranno nominati dai Governatori,
-purché ciascun Governatore nomini una sola persona.
+1. I candidati alla carica di Amministratore saranno nominati dai Governatori, purché ciascun Governatore nomini una sola persona.
 2. L’elezione degli Amministratori avverrà per votazione dei Governatori.
 3. Nel votare gli Amministratori, ogni Governatore convoglierà su di un candidato
 tutti i voti che il membro che rappresenta ha diritto ad esprimere in base all’articolo 40 paragrafo a).
@@ -2129,11 +2097,9 @@ salvo che quel o quei candidati che avranno totalizzato meno della percentuale
 minima dei voti complessivi stabilita dal Consiglio per tale elezione non saranno
 eletti, se un candidato avrà ottenuto più della percentuale massima dei voti complessivi fissata dal Consiglio.
 7. Qualora il numero dei candidati destinati superi il numero dei restanti Amministratori da eleggere, i candidati che avranno ricevuto il maggior numero di voti
-saranno eletti, fatta eccezione per quel candidato che avrà ricevuto meno della
-percentuale minima dei voti complessivi stabilita dal Consiglio.
-8. Qualora tutti i restanti Amministratori non siano eletti in prima votazione, si
-procederà ad una seconda votazione. Il candidato o i candidati non eletti nel corso
-della prima votazione saranno nuovamente eleggibili.
+saranno eletti, fatta eccezione per quel candidato che avrà ricevuto meno della percentuale minima dei voti complessivi stabilita dal Consiglio.
+8. Qualora tutti i restanti Amministratori non siano eletti in prima votazione, si procederà ad una seconda votazione. Il candidato o i candidati non eletti nel corso della
+prima votazione saranno nuovamente eleggibili.
 9. Nel corso della seconda votazione, il voto sarà ristretto a i) quei Governatori che
 abbiano votato nel corso della prima votazione per un candidato non eletto e ii) a
 quei Governatori che abbiano votato durante la prima votazione per un candidato
@@ -2162,7 +2128,7 @@ ritenersi eletto dal totale di tali voti.
 
 Agenzia multilaterale per la garanzia degli investimenti
 
-Campo d’applicazione l’8 ottobre 2004
+Campo d’applicazione il 18 ottobre 20105
 Stati partecipanti
 
 Ratifica
@@ -2171,6 +2137,7 @@ Afghanistan
 Albania
 Algeria
 Angola
+Antigua e Barbuda
 Arabia Saudita
 Argentina
 Armenia
@@ -2196,6 +2163,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca Repubblica
 Ciad
 Cile
 Cina
@@ -2205,17 +2173,12 @@ Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
-Costa Rica
-Costa d’Avorio
-Croazia
-Danimarca
-Dominica
-Ecuador
 
 16 giugno
 15 ottobre
 22 febbraio
 19 settembre
+26 settembre
 6 agosto
 29 novembre
 16 settembre
@@ -2241,6 +2204,7 @@ Ecuador
 7 ottobre
 29 ottobre
 20 aprile
+20 settembre
 11 giugno
 29 marzo
 30 aprile
@@ -2250,12 +2214,8 @@ Ecuador
 5 luglio
 7 febbraio
 24 novembre
-19 marzo
-7 giugno
-6 settembre
-18 agosto
-2 agosto
-15 gennaio
+
+5
 
 Entrata in vigore
 
@@ -2263,6 +2223,7 @@ Entrata in vigore
 1991
 1996
 1989
+2005
 1986
 1990
 1992
@@ -2288,6 +2249,7 @@ Entrata in vigore
 1988
 1987
 1993
+1990
 2002
 1988
 1988
@@ -2297,17 +2259,12 @@ Entrata in vigore
 1990
 1989
 1987
-1993
-1988
-1991
-1987
-1991
-1986
 
 16 giugno
 15 ottobre
 4 giugno
 19 settembre
+26 settembre
 12 aprile
 11 febbraio
 5 dicembre
@@ -2333,6 +2290,7 @@ Entrata in vigore
 7 ottobre
 12 aprile
 10 maggio
+1° gennaio
 11 giugno
 12 aprile
 30 aprile
@@ -2342,17 +2300,12 @@ Entrata in vigore
 16 ottobre
 7 febbraio
 12 aprile
-8 febbraio
-7 giugno
-19 marzo
-12 aprile
-7 ottobre
-12 aprile
 
 2003
 1991
 1996
 1989
+2005
 1988
 1992
 1995
@@ -2378,6 +2331,7 @@ Entrata in vigore
 1988
 1988
 1993
+1993
 2002
 1988
 1988
@@ -2387,12 +2341,11 @@ Entrata in vigore
 1991
 1989
 1988
-1994
-1988
-1993
-1988
-1991
-1988
+
+Completa quello in RU 2005 2103 e 2010 4949.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 39
 
 0.975.1
@@ -2403,6 +2356,13 @@ Stati partecipanti
 
 Ratifica
 
+Costa Rica
+Côte d’Ivoire
+Croazia
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
@@ -2420,18 +2380,21 @@ Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India
 Indonesia
 Iran
+Iraq
 Irlanda
 Islanda
 Israele
@@ -2439,17 +2402,14 @@ Italia
 Kazakistan
 Kenya
 Kirghizistan
-Kuwait
-Laos
-Lesotho
-Lettonia
-Libano
-Libia
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
 
+19 marzo
+7 giugno
+6 settembre
+18 agosto
+2 agosto
+19 novembre
+15 gennaio
 21 settembre
 17 giugno
 20 ottobre
@@ -2467,18 +2427,21 @@ Madagascar
 29 aprile
 15 dicembre
 5 giugno
+12 gennaio
 16 dicembre
 24 maggio
 28 gennaio
 10 luglio
 19 novembre
 17 giugno
+12 luglio
 18 gennaio
 11 dicembre
 30 giugno
 20 settembre
 26 settembre
 15 dicembre
+6 ottobre
 5 luglio
 24 luglio
 21 maggio
@@ -2486,21 +2449,18 @@ Madagascar
 18 settembre
 28 novembre
 28 settembre
-6 luglio
-5 aprile
-30 gennaio
-29 settembre
-7 giugno
-19 febbraio
-22 settembre
-4 giugno
-6 settembre
-8 giugno
 
 40
 
 Entrata in vigore
 
+1993
+1988
+1991
+1987
+1991
+1996
+1986
 1987
 1991
 1993
@@ -2518,18 +2478,21 @@ Entrata in vigore
 1988
 1987
 1987
+2007
 1986
 1989
 1988
 1996
 1993
 1992
+2006
 1989
 1996
 1992
 1993
 1986
 2003
+2008
 1989
 1998
 1992
@@ -2537,17 +2500,14 @@ Entrata in vigore
 1992
 1988
 1992
-1987
-2000
-1987
-1993
-1994
-1992
-1992
-1991
-1991
-1988
 
+8 febbraio
+7 giugno
+19 marzo
+12 aprile
+7 ottobre
+7 marzo
+12 aprile
 12 aprile
 20 dicembre
 20 ottobre
@@ -2565,18 +2525,21 @@ Entrata in vigore
 29 aprile
 12 aprile
 12 aprile
+12 gennaio
 12 aprile
 30 agosto
 12 aprile
 11 luglio
 5 ottobre
 27 ottobre
+12 luglio
 18 gennaio
 11 dicembre
 30 giugno
 6 gennaio
 12 aprile
 15 dicembre
+6 ottobre
 27 ottobre
 25 settembre
 21 maggio
@@ -2584,17 +2547,14 @@ Entrata in vigore
 12 agosto
 28 novembre
 21 settembre
-12 aprile
-5 aprile
-12 aprile
-21 agosto
-19 ottobre
-5 aprile
-8 giugno
-29 agosto
-19 marzo
-8 giugno
 
+1994
+1988
+1993
+1988
+1991
+1997
+1988
 1988
 1991
 1993
@@ -2612,18 +2572,21 @@ Entrata in vigore
 1988
 1988
 1988
+2007
 1988
 1993
 1988
 1996
 1995
 1994
+2006
 1989
 1996
 1992
 1994
 1988
 2003
+2008
 1989
 1998
 1992
@@ -2631,16 +2594,6 @@ Entrata in vigore
 1993
 1988
 1993
-1988
-2000
-1988
-1998
-1994
-1993
-1993
-1991
-1993
-1988
 
 0.975.1
 
@@ -2650,22 +2603,38 @@ Stati partecipanti
 
 Ratifica
 
+Kosovo
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
 Mauritania
 Maurizio
+Messico
 Micronesia
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nepal
 Nicaragua
 Nigeria
 Norvegia
+Nuova Zelanda
 Oman
 Paesi Bassi
 Antille olandesi
@@ -2679,35 +2648,40 @@ Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito5
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-Seychelles
+Regno Unito
 
+29 giugno
+6 luglio
+5 aprile
+30 gennaio
+29 settembre
+7 giugno
+12 aprile
+19 febbraio
+22 settembre
+4 giugno
+6 settembre
+8 giugno
 14 maggio
 2 agosto
+19 maggio
 5 ottobre
 13 febbraio
 16 settembre
 8 ottobre
 19 ottobre
+1° luglio
 11 agosto
 22 settembre
 6 gennaio
+18 gennaio
 30 novembre
 25 settembre
 23 settembre
 13 aprile
 8 marzo
 3 luglio
+22 aprile
 24 gennaio
 9 ottobre
 9 ottobre
@@ -2722,38 +2696,41 @@ Seychelles
 6 giugno
 27 giugno
 12 aprile
-8 settembre
-20 settembre
-19 novembre
-22 giugno
-27 ottobre
-29 dicembre
-16 settembre
-25 luglio
-8 giugno
-17 marzo
-20 agosto
-
-5
 
 Entrata in vigore
 
+2009
+1987
+2000
+1987
+1993
+1994
+2007
+1992
+1992
+1991
+1991
+1988
 1987
 1991
+2005
 1990
 1990
 1992
 1991
 1990
+2009
 1993
 1992
 1992
+2007
 1993
 1990
 1993
 1992
 1988
 1989
+2008
 1989
 1987
 1987
@@ -2768,34 +2745,39 @@ Entrata in vigore
 1988
 1996
 1988
-2000
-1990
-1996
-1992
-1989
-1992
-1999
-1988
-1990
-1987
-1992
 
+29 giugno
+12 aprile
+5 aprile
+12 aprile
+21 agosto
+19 ottobre
+12 aprile
+5 aprile
+8 giugno
+29 agosto
+19 marzo
+8 giugno
 12 aprile
 6 dicembre
+19 maggio
 22 ottobre
 12 settembre
 17 settembre
 8 settembre
 28 dicembre
+1° luglio
 11 agosto
 9 giugno
 21 gennaio
+18 gennaio
 23 novembre
 25 settembre
 9 febbraio
 12 giugno
 12 aprile
 9 agosto
+22 aprile
 24 gennaio
 12 aprile
 12 aprile
@@ -2810,34 +2792,39 @@ Entrata in vigore
 6 giugno
 22 ottobre
 12 aprile
-8 settembre
-1° gennaio
-7 marzo
-10 settembre
-27 settembre
-29 dicembre
-21 settembre
-25 luglio
-10 settembre
-12 aprile
-15 settembre
 
+2009
+1988
+2000
+1988
+1998
+1994
+2007
+1993
+1993
+1991
+1993
+1988
 1988
 1991
+2005
 1992
 1990
 1992
 1992
 1990
+2009
 1993
 1993
 1999
+2007
 1994
 1990
 1994
 1992
 1988
 1989
+2008
 1989
 1988
 1988
@@ -2852,22 +2839,6 @@ Entrata in vigore
 1988
 1996
 1988
-2000
-1993
-1997
-1992
-2002
-1992
-1999
-1988
-1990
-1988
-1992
-
-L’Acc. non si applica ai territori seguenti: Ascension, Bermude, Territori britannici
-dell’Oceano indiano, Georgia del Sud e Sandwich del Sud, Tristan da Gunha, Terra antartica britannica, zone di sovranità del Regno Unito d’Akrotiri e di Dhekelia nell’Isola di
-Cipro.
-
 41
 
 0.975.1
@@ -2878,8 +2849,18 @@ Stati partecipanti
 
 Ratifica
 
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -2897,7 +2878,7 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
-Timor Leste
+Timor–Leste
 Togo
 Trinidad e Tobago
 Tunisia
@@ -2912,9 +2893,17 @@ Vanuatu
 Venezuela
 Vietnam
 Yemen
-Zambia
-Zimbabwe
 
+8 settembre
+22 giugno
+27 ottobre
+29 dicembre
+16 settembre
+25 luglio
+8 giugno
+27 ottobre
+17 marzo
+20 agosto
 10 marzo
 6 settembre
 7 maggio
@@ -2949,13 +2938,21 @@ Zimbabwe
 30 novembre
 4 aprile
 10 gennaio
-6 giugno
-2 aprile
 
 42
 
 Entrata in vigore
 
+2000
+1992
+1989
+1992
+1999
+1988
+1990
+2005
+1987
+1992
 1987
 1991
 1996
@@ -2990,9 +2987,17 @@ Entrata in vigore
 1993
 1994
 1990
-1988
-1992
 
+8 settembre
+10 settembre
+27 settembre
+29 dicembre
+21 settembre
+25 luglio
+10 settembre
+27 ottobre
+12 aprile
+15 settembre
 12 aprile
 19 marzo
 20 giugno
@@ -3027,9 +3032,17 @@ Entrata in vigore
 9 maggio
 5 ottobre
 12 marzo
-6 giugno
-10 aprile
 
+2000
+1992
+2002
+1992
+1999
+1988
+1990
+2005
+1988
+1992
 1988
 1993
 1996
@@ -3064,5 +3077,36 @@ Entrata in vigore
 1994
 1994
 1996
+
+0.975.1
+
+Agenzia multilaterale per la garanzia degli investimenti
+
+Stati partecipanti
+
+Zambia
+Zimbabwe
+
+Ratifica
+
+6 giugno
+2 aprile
+
+Entrata in vigore
+
 1988
 1992
+
+6 giugno
+10 aprile
+
+1988
+1992
+
+43
+
+0.975.1
+
+44
+
+Cooperazione economica e tecnica

@@ -4,8 +4,8 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Übereinkommen vom 11. Oktober 1985 zur Schaffung der Multilateralen Investitionsgarantieagentur (mit Beilagen und Anhängen)"
 lang: "de"
-version: "2004-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20041008/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20041008-de-pdf-a.pdf"
+version: "2010-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20101018/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20101018-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19871
 Schweizerische Ratifikationsurkunde hinterlegt am 8. Februar 1988
 In Kraft getreten für die Schweiz am 12. April 1988
 
-(Stand am 10. Mai 2005)
+(Stand am 18. Oktober 2010)
 
 Präambel
 Die Vertragsstaaten sind,
@@ -134,8 +134,7 @@ Eine «qualifizierte Mehrheit» ist eine Zweidrittelsmehrheit, die mindestens
 e)
 
 «Frei konvertible Währungen» sind
-i) die jeweils vom Internationalen Währungsfonds als frei konvertibel
-bezeichneten Währungen und
+i) die jeweils vom Internationalen Währungsfonds als frei konvertibel bezeichneten Währungen und
 ii) alle anderen frei erhältlichen und tatsächlich verwendbaren Währungen,
 die der in Artikel 30 erwähnte Exekutivrat nach Rücksprache mit dem
 Internationalen Währungsfonds und mit der Genehmigung des betreffenden Staates für die Zwecke dieses Übereinkommens bezeichnen
@@ -232,8 +231,7 @@ ii)
 
 0.975.1
 
-der Abruf wegen Zahlungsverzugs eines Mitglieds erfolgte, dieses den
-geschuldeten Betrag aber nachträglich ganz oder teilweise bezahlt, oder
+der Abruf wegen Zahlungsverzugs eines Mitglieds erfolgte, dieses den geschuldeten Betrag aber nachträglich ganz oder teilweise bezahlt, oder
 
 iii) der Gouverneursrat mit qualifizierter Mehrheit feststellt, dass die finanzielle
 Lage der Agentur eine ganze oder teilweise Rückzahlung solcher Beträge
@@ -254,10 +252,8 @@ a) Unter Vorbehalt der Absätze b) und c) dieses Artikels kann die Agentur versi
 i)
 
 Transferrisiko
-Restriktionen der Regierung des Empfängerlandes für den Transfer der Landeswährung ausser Landes in eine frei konvertible Währung oder in eine
-andere vom versicherten Investor akzeptierte Währung. Als Transferrisiken
-gelten auch Fälle, in denen die Regierung des Empfängerlandes einem
-Gesuch des Investors für einen solchen Transfer nicht binnen angemessener
+Restriktionen der Regierung des Empfängerlandes für den Transfer der Landeswährung ausser Landes in eine frei konvertible Währung oder in eine andere vom versicherten Investor akzeptierte Währung. Als Transferrisiken
+gelten auch Fälle, in denen die Regierung des Empfängerlandes einem Gesuch des Investors für einen solchen Transfer nicht binnen angemessener
 Frist stattgibt.
 
 ii)
@@ -265,19 +261,15 @@ ii)
 Enteignung und ähnliche Massnahmen
 Gesetzgeberische oder administrative Massnahmen oder Unterlassungen der
 Regierung des Empfängerlandes, die dem Investor das Eigentum an seinen
-Investitionen oder die Kontrolle darüber entziehen oder seine Erträge
-wesentlich schmälern. Davon ausgenommen sind die üblichen allgemein
-anwendbaren und nichtdiskriminierenden Massnahmen, die eine Regierung
-zur gesetzlichen Regelung der Wirtschaftstätigkeit auf ihrem Hoheitsgebiet
-ergreift.
+Investitionen oder die Kontrolle darüber entziehen oder seine Erträge wesentlich schmälern. Davon ausgenommen sind die üblichen allgemein anwendbaren und nichtdiskriminierenden Massnahmen, die eine Regierung zur
+gesetzlichen Regelung der Wirtschaftstätigkeit auf ihrem Hoheitsgebiet ergreift.
 
 iii) Vertragsverletzung
 Vertragskündigung oder -verletzung von seiten der Regierung des Empfängerlandes, falls a) dem betreffenden Investor zur Geltendmachung seiner
 Forderungen aus Vertragskündigung oder -verletzung der Zugang zu einer
 Gerichts- oder Schiedsgerichtsbehörde verwehrt ist, b) ein Entscheid einer
 solchen Behörde nicht binnen angemessener Frist ergeht, die gemäss den
-Statuten der Agentur in den Garantieverträgen vorgeschrieben ist, oder c)
-eine ergangene Entscheidung nicht vollstreckt werden kann.
+Statuten der Agentur in den Garantieverträgen vorgeschrieben ist, oder c) eine ergangene Entscheidung nicht vollstreckt werden kann.
 
 5
 
@@ -364,9 +356,7 @@ dem Empfängerland eingetragen sein und dort ihren Hauptsitz haben, oder
 die Kapitalmehrheit muss in den Händen eines Mitgliedstaates, mehrerer
 Mitgliedstaaten oder von Staatsangehörigen eines Mitgliedstaates oder mehrerer Mitgliedstaaten sein, wobei es sich bei keinem der erwähnten Mitgliedstaaten um das Empfängerland selber handeln darf.
 
-iii) Die betreffende juristische Person muss, unabhängig davon, ob sie dem
-öffentlichen oder dem Privatrecht zuzuordnen ist, auf kommerzieller Basis
-arbeiten.
+iii) Die betreffende juristische Person muss, unabhängig davon, ob sie dem öffentlichen oder dem Privatrecht zuzuordnen ist, auf kommerzieller Basis arbeiten.
 b) Ist der Investor Staatsangehöriger mehrerer Länder, so hat in bezug auf Absatz a)
 dieses Artikels die Staatsangehörigkeit eines Mitgliedstaates Vorrang vor jener eines
 Nichtmitgliedstaates und die Staatsangehörigkeit des Empfängerlandes vor jener
@@ -556,8 +546,7 @@ Multilaterale Investitionsagentur
 
 0.975.1
 
-iii) unter seinen Mitgliedern den Abschluss von Investitionsförderungs- und
-Investitionsschutzabkommen zu fördern und zu erleichtern.
+iii) unter seinen Mitgliedern den Abschluss von Investitionsförderungs- und Investitionsschutzabkommen zu fördern und zu erleichtern.
 c) Bei ihrer Tätigkeit zur Investitionsförderung berücksichtigt die Agentur in erster
 Linie die grosse Bedeutung, die einer Zunahme des Investitionsflusses zwischen den
 Entwicklungsländern zukommt.
@@ -637,8 +626,7 @@ ii)
 Suspendierung eines Mitglieds,
 
 iii) Beschluss einer Erhöhung oder Herabsetzung des Grundkapitals,
-iv) Erhöhung der in Artikel 22 Absatz a) festgelegten Höchstgrenze für die
-gesamte übernommene Haftung,
+iv) Erhöhung der in Artikel 22 Absatz a) festgelegten Höchstgrenze für die gesamte übernommene Haftung,
 v)
 
 Einteilung eines Mitglieds in die Kategorie der Entwicklungsländer gemäss
@@ -934,13 +922,11 @@ Eigenschaft vorgenommenen Handlungen,
 ii)
 
 geniessen, wenn sie nicht Staatsangehörige des Aufenthaltslandes sind, die
-gleiche Immunität von Einwanderungsbeschränkungen, von der Meldepflicht für Ausländer und von Militärdienstpflichten und die gleichen
-Erleichterungen in bezug auf Devisenbestimmungen, wie sie die betreffenden Mitgliedstaaten den in vergleichbarem Rang stehenden Vertretern,
-Bediensteten und Angestellten anderer Mitglieder gewähren, und
+gleiche Immunität von Einwanderungsbeschränkungen, von der Meldepflicht für Ausländer und von Militärdienstpflichten und die gleichen Erleichterungen in bezug auf Devisenbestimmungen, wie sie die betreffenden
+Mitgliedstaaten den in vergleichbarem Rang stehenden Vertretern, Bediensteten und Angestellten anderer Mitglieder gewähren, und
 
 iii) erhalten in bezug auf Reiseerleichterungen die gleichen Vorrechte, wie sie
-die Mitgliedstaaten den in vergleichbarem Rang stehenden Vertretern,
-Bediensteten und Angestellten anderer Mitglieder gewähren.
+die Mitgliedstaaten den in vergleichbarem Rang stehenden Vertretern, Bediensteten und Angestellten anderer Mitglieder gewähren.
 
 18
 
@@ -1028,10 +1014,9 @@ Art. 55
 
 Auflösung der Agentur
 
-a) Der Gouverneursrat kann mit qualifizierter Mehrheit die Beendigung der
-Geschäftstätigkeit und die Auflösung der Agentur beschliessen. In der Folge stellt
-die Agentur unverzüglich ihre gesamte Tätigkeit ein, mit Ausnahme der Massnahmen, welche die ordnungsgemässe Verwertung, Sicherstellung und Erhaltung ihrer
-Vermögenswerte und die Regelung ihrer Verbindlichkeiten betreffen. Bis zur endgültigen Regelung und Verteilung der Vermögenswerte bleiben die Agentur und alle
+a) Der Gouverneursrat kann mit qualifizierter Mehrheit die Beendigung der Geschäftstätigkeit und die Auflösung der Agentur beschliessen. In der Folge stellt die
+Agentur unverzüglich ihre gesamte Tätigkeit ein, mit Ausnahme der Massnahmen,
+welche die ordnungsgemässe Verwertung, Sicherstellung und Erhaltung ihrer Vermögenswerte und die Regelung ihrer Verbindlichkeiten betreffen. Bis zur endgültigen Regelung und Verteilung der Vermögenswerte bleiben die Agentur und alle
 Rechte und Verpflichtungen der Mitglieder aus diesem Übereinkommen unvermindert bestehen.
 b) Eine Verteilung von Vermögenswerten an die Mitglieder erfolgt erst, wenn alle
 Verbindlichkeiten gegenüber versicherten Investoren und anderen Gläubigern erfüllt
@@ -1108,9 +1093,7 @@ Artikel 8 Absatz d) vorgesehenen Haftungsbeschränkung ist die Zustimmung aller 
 
 ii)
 
-Für Änderungen der in den Artikeln 1 und 3 der Beilage I zu diesem Übereinkommen vorgesehenen Regelung der gemeinsamen Haftung, die eine
-höhere Haftung eines Mitglieds zur Folge haben, ist die Zustimmung des
-Gouverneurs des betroffenen Staates erforderlich.
+Für Änderungen der in den Artikeln 1 und 3 der Beilage I zu diesem Übereinkommen vorgesehenen Regelung der gemeinsamen Haftung, die eine höhere Haftung eines Mitglieds zur Folge haben, ist die Zustimmung des Gouverneurs des betroffenen Staates erforderlich.
 
 b) Die Anhänge A und B zu diesem Übereinkommen können vom Gouverneursrat
 mit qualifizierter Mehrheit abgeändert werden.
@@ -1123,8 +1106,7 @@ Verfahren
 
 Jeder Vorschlag zur Änderung dieses Übereinkommens wird, unabhängig davon, ob
 er von einem Mitglied, einem Gouverneur oder einem Direktor ausgeht, dem Vorsitzenden des Exekutivrats zugestellt, der ihn dem Exekutivrat unterbreitet. Bei einer
-Empfehlung der vorgeschlagenen Änderung durch den Exekutivrat wird diese
-anschliessend dem Gouverneursrat zur Genehmigung gemäss Artikel 59 vorgelegt.
+Empfehlung der vorgeschlagenen Änderung durch den Exekutivrat wird diese anschliessend dem Gouverneursrat zur Genehmigung gemäss Artikel 59 vorgelegt.
 Nach der ordnungsgemässen Genehmigung der Änderung durch den Gouverneursrat
 bestätigt die Agentur diese in einer allen Mitgliedern zugestellten offiziellen Mitteilung. Änderungen treten für alle Mitglieder 90 Tage nach dem Zeitpunkt der offiziellen Mitteilung in Kraft, sofern nicht der Gouverneursrat eine andere Frist festsetzt.
 
@@ -1143,10 +1125,9 @@ Inkrafttreten
 a) Dieses Übereinkommen liegt für alle Mitglieder der Weltbank und die Schweiz
 zur Unterzeichnung auf und wird von den Unterzeichnerstaaten im Einklang mit
 ihrer Rechtsordnung ratifiziert, angenommen oder genehmigt.
-b) Dieses Übereinkommen tritt in Kraft, wenn zumindest fünf Ratifikations-,
-Annahme- oder Genehmigungsurkunden von den Unterzeichnerstaaten der Kategorie I und zumindest 15 entsprechende Urkunden von den Unterzeichnerstaaten der
-Kategorie II hinterlegt worden sind und wenn die gezeichneten Anteile dieser Staaten zusammen gleichzeitig zumindest ein Drittel des in Artikel 5 vorgesehenen
-genehmigten Stammkapitals darstellen.
+b) Dieses Übereinkommen tritt in Kraft, wenn zumindest fünf Ratifikations-, Annahme- oder Genehmigungsurkunden von den Unterzeichnerstaaten der Kategorie I
+und zumindest 15 entsprechende Urkunden von den Unterzeichnerstaaten der Kategorie II hinterlegt worden sind und wenn die gezeichneten Anteile dieser Staaten
+zusammen gleichzeitig zumindest ein Drittel des in Artikel 5 vorgesehenen genehmigten Stammkapitals darstellen.
 c) Hinterlegt ein Staat seine Ratifikations-, Annahme- oder Genehmigungsurkunde
 nach Inkrafttreten dieses Übereinkommens, so tritt das Übereinkommen für ihn zum
 Zeitpunkt dieser Hinterlegung in Kraft.
@@ -1362,8 +1343,7 @@ Art. 1
 Anwendungsbereich
 
 Alle Streitigkeiten, die in den Geltungsbereich des Artikels 57 dieses Übereinkommens fallen, werden nach dem in dieser Beilage geregelten Verfahren beigelegt.
-Davon ausgenommen sind Fälle, in denen die Agentur mit einem Mitglied ein
-Abkommen im Sinne von Artikel 57 Absatz b) Ziffer ii) getroffen hat.
+Davon ausgenommen sind Fälle, in denen die Agentur mit einem Mitglied ein Abkommen im Sinne von Artikel 57 Absatz b) Ziffer ii) getroffen hat.
 Art. 2
 
 Verhandlungen
@@ -1377,15 +1357,13 @@ Art. 3
 
 Schlichtung
 
-a) Führen die Verhandlungen nicht zum Erfolg, so kann jede Partei nach den
-Bestimmungen des Artikels 4 dieser Beilage ein Schiedsgericht anrufen. Die Parteien können jedoch auch übereinkommen, zuerst ein Schlichtungsverfahren gemäss
-dem vorliegenden Artikel durchzuführen.
+a) Führen die Verhandlungen nicht zum Erfolg, so kann jede Partei nach den Bestimmungen des Artikels 4 dieser Beilage ein Schiedsgericht anrufen. Die Parteien
+können jedoch auch übereinkommen, zuerst ein Schlichtungsverfahren gemäss dem
+vorliegenden Artikel durchzuführen.
 b) In der Vereinbarung über die Durchführung eines Schlichtungsverfahrens werden
 der Streitgegenstand, die entsprechenden gegenseitigen Forderungen der Parteien
 und, wenn möglich, der Name eines von den Parteien bezeichneten Schlichters
-genannt. Können sich die Parteien auf keinen Schlichter einigen, so stellen sie
-gemeinsam entweder beim Generalsekretär des Internationalen Zentrums für die
-Streitschlichtung bei Investitionen (im folgenden ICSID) oder beim Präsidenten des
+genannt. Können sich die Parteien auf keinen Schlichter einigen, so stellen sie gemeinsam entweder beim Generalsekretär des Internationalen Zentrums für die Streitschlichtung bei Investitionen (im folgenden ICSID) oder beim Präsidenten des
 Internationalen Gerichtshofs Antrag auf Ernennung eines Schlichters. Wenn innert
 90 Tagen nach der Vereinbarung über die Durchführung eines Schlichtungsverfahrens noch kein Schlichter ernannt worden ist, so wird das Schlichtungsverfahren
 abgebrochen.
@@ -1415,12 +1393,10 @@ wenn der Schlichter seinen Bericht nicht innert der in Absatz e) dieses Artikels
 
 ii)
 
-wenn die Parteien nicht alle im Bericht enthaltenen Lösungsvorschläge
-innert 60 Tagen nach Erhalt annehmen,
+wenn die Parteien nicht alle im Bericht enthaltenen Lösungsvorschläge innert 60 Tagen nach Erhalt annehmen,
 
-iii) wenn sich die Parteien nach dem Austausch der Stellungnahmen zum
-Bericht in den strittigen Fragen nicht innert 60 Tagen nach Erhalt des
-Berichts des Schlichters einigen können, oder
+iii) wenn sich die Parteien nach dem Austausch der Stellungnahmen zum Bericht in den strittigen Fragen nicht innert 60 Tagen nach Erhalt des Berichts
+des Schlichters einigen können, oder
 iv) wenn eine Partei nicht gemäss Absatz f) dieses Artikels zum Bericht Stellung nimmt.
 h) Sofern die Parteien nichts anderes vereinbart haben, richtet sich das Honorar des
 Schlichters nach den ICSID-Tarifen für Schlichtungsverfahren. Solche Honorare
@@ -1462,10 +1438,8 @@ vereinbart haben, legt das Gericht das Verfahren fest. Es stützt sich dabei auf
 entsprechende im Übereinkommen zur Beilegung von Investitionsstreitigkeiten
 zwischen Staaten und Angehörigen anderer Staaten aufgestellte Verfahrensordnung.
 f) Das Schiedsgericht entscheidet selbst über seine Zuständigkeit. Davon ausgenommen sind Fälle, in denen vor Gericht die Einrede erhoben wird, der Streitgegenstand gehöre nach Artikel 56 in den Zuständigkeitsbereich des Exekutiv- oder
-des Gouverneursrats oder eines Gerichts oder Schiedsgerichts, das in einem
-Abkommen gemäss Artikel 1 dieser Beilage bezeichnet worden ist. Erachtet das
-Gericht die Einrede als begründet, so leitet es diese je nachdem an den Exekutivrat,
-an den Gouverneursrat oder an die bezeichnete Instanz weiter. Das Schiedsverfahren
+des Gouverneursrats oder eines Gerichts oder Schiedsgerichts, das in einem Abkommen gemäss Artikel 1 dieser Beilage bezeichnet worden ist. Erachtet das Gericht die Einrede als begründet, so leitet es diese je nachdem an den Exekutivrat, an
+den Gouverneursrat oder an die bezeichnete Instanz weiter. Das Schiedsverfahren
 wird sistiert, bis eine Entscheidung in der Angelegenheit ergangen ist. Diese ist für
 das Gericht bindend.
 g) Das Schiedsgericht hält sich in Streitigkeiten, die in den Geltungsbereich dieses
@@ -1510,9 +1484,7 @@ Zustellung
 
 Alle Mitteilungen und Notifikationen im Zusammenhang mit den in dieser Beilage
 geregelten Verfahren erfolgen auf schriftlichem Weg. Sie werden von der Agentur
-an die vom betreffenden Mitglied gemäss Artikel 38 dieses Übereinkommens
-bezeichnete Stelle beziehungsweise vom Mitglied an den Hauptsitz der Agentur
-gerichtet.
+an die vom betreffenden Mitglied gemäss Artikel 38 dieses Übereinkommens bezeichnete Stelle beziehungsweise vom Mitglied an den Hauptsitz der Agentur gerichtet.
 
 31
 
@@ -1648,8 +1620,7 @@ Guatemala
 Guinea
 Guinea-Bissau
 Guyana
-Haiti
-Honduras
+
 3
 
 Anzahl Anteile
@@ -1695,8 +1666,6 @@ Zeichnung
 91
 50
 84
-75
-101
 
 1,18
 4,95
@@ -1736,8 +1705,6 @@ Zeichnung
 0,91
 0,50
 0,84
-0,75
-1,01
 
 Die in Kategorie II aufgeführten Staaten werden für die Zwecke dieses Übereink. als
 Entwicklungsländer betrachtet.
@@ -1755,6 +1722,8 @@ Anzahl Anteile
 Zeichnung
 (Mio. SZR)
 
+75
+101
 3 048
 1049
 1 659
@@ -1796,10 +1765,9 @@ Zeichnung
 102
 62
 844
-94
-660
-131
 
+0,75
+1,01
 30,48
 10,49
 16,59
@@ -1841,10 +1809,9 @@ Zeichnung
 1,02
 0,62
 8,44
-0,94
-6,60
-1,31
 
+Haiti
+Honduras
 Indien
 Indonesien
 Iran, Islamische Republik
@@ -1886,9 +1853,7 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Oman
-Pakistan
-Panama
+
 34
 
 0.975.1
@@ -1897,6 +1862,9 @@ Multilaterale Investitionsagentur
 
 Staaten
 
+Oman
+Pakistan
+Panama
 Papua-Neuguinea
 Paraguay
 Peru
@@ -1944,6 +1912,9 @@ Anzahl Anteile
 Zeichnung
 (Mio. SZR)
 
+94
+660
+131
 96
 80
 373
@@ -1986,6 +1957,9 @@ Zeichnung
 372
 220
 
+0,94
+6,60
+1,31
 0,96
 0,80
 3,73
@@ -2027,7 +2001,6 @@ Zeichnung
 14,27
 3,72
 2,20
-
 35
 
 0.975.1
@@ -2106,18 +2079,19 @@ als einstimmig gewählt.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Geltungsbereich am 8. Oktober 2004
+Geltungsbereich am 18. Oktober 20104
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
 Albanien
 Algerien
 Angola
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
@@ -2148,14 +2122,9 @@ Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich
-Gabun
 
 16. Juni
 2003
@@ -2165,13 +2134,14 @@ Gabun
 22. Februar
 1996
 19. September 1989
+26. September 2005
 17. Juni
 1992
 29. November 1990
 16. September 1992
 22. September 1992
-21. Februar
 1991
+21. Februar
 10. Februar
 1999
 2. Juni
@@ -2214,19 +2184,12 @@ Gabun
 2. August
 1991
 19. November 1996
+12. Januar
+2007
 15. Januar
 1986
 17. Juni
 1991
-11. Oktober
-1995
-24. September 1992
-24. Mai
-1990
-28. Dezember 1988
-28. Dezember 1989
-26. März
-2003
 
 16. Juni
 2003
@@ -2237,6 +2200,7 @@ Gabun
 4. Juni
 1996
 19. September 1989
+26. September 2005
 27. Oktober
 1994
 11. Februar
@@ -2286,22 +2250,22 @@ Gabun
 1988
 12. April
 1988
-7. Oktober
 1991
+7. Oktober
 7. März
 1997
+12. Januar
+2007
 12. April
 1988
 20. Dezember 1991
-10. September 1996
-24. September 1992
-24. September 1990
-28. Dezember 1988
-28. Dezember 1989
-26. März
-2003
+
+4
 
 38
+
+AS 2005 2103 und 2010 4949. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.975.1
 
@@ -2311,8 +2275,14 @@ Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreich
+Gabun
 Gambia
 Georgien
 Ghana
@@ -2320,11 +2290,13 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -2346,19 +2318,20 @@ Kolumbien
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Kosovo
 Kroatien
 Kuwait
 Laos
-Lesotho
-Lettland
-Libanon
-Libyen
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
 
+11. Oktober
+1995
+24. September 1992
+24. Mai
+1990
+28. Dezember 1988
+28. Dezember 1989
+26. März
+2003
 15. Oktober
 1991
 20. November 1992
@@ -2371,13 +2344,17 @@ Malaysia
 10. Juli
 1996
 19. November 1993
-18. Januar
+12. Juli
+2006
 1989
+18. Januar
 11. Dezember 1996
 30. Juni
 1992
 20. September 1993
 26. September 1986
+6. Oktober
+2008
 15. Dezember 2003
 5. Juli
 1989
@@ -2396,8 +2373,8 @@ Malaysia
 1. Dezember 1999
 7. Oktober
 1988
-29. Oktober
 1987
+29. Oktober
 20. April
 1993
 18. September 1992
@@ -2411,28 +2388,21 @@ Malaysia
 7. Februar
 1989
 24. November 1987
+29. Juni
+2009
 6. September 1991
 6. Juli
 1987
 5. April
 2000
-30. Januar
-1987
-29. September 1993
-7. Juni
-1994
-19. Februar
-1992
-22. September 1992
-4. Juni
-1991
-8. Juni
-1988
-14. Mai
-1987
-2. August
-1991
 
+10. September 1996
+24. September 1992
+24. September 1990
+28. Dezember 1988
+28. Dezember 1989
+26. März
+2003
 11. September 1992
 29. Dezember 1992
 29. April
@@ -2445,6 +2415,8 @@ Malaysia
 1996
 5. Oktober
 1995
+12. Juli
+2006
 18. Januar
 1989
 11. Dezember 1996
@@ -2454,6 +2426,8 @@ Malaysia
 1994
 12. April
 1988
+6. Oktober
+2008
 15. Dezember 2003
 27. Oktober
 1989
@@ -2490,29 +2464,14 @@ Malaysia
 1989
 12. April
 1988
+29. Juni
+2009
 19. März
 1993
 12. April
 1988
 5. April
 2000
-12. April
-1988
-21. August
-1998
-19. Oktober
-1994
-5. April
-1993
-8. Juni
-1993
-29. August
-1991
-8. Juni
-1988
-12. April
-1988
-6. Dezember 1991
 39
 
 0.975.1
@@ -2523,20 +2482,34 @@ Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malediven
 Mali
 Malta
 Marokko
 Mauretanien
 Mauritius
 Mazedonien
+Mexiko
 Mikronesien
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
+Neuseeland
 Nicaragua
 Niederlande
 Aruba
@@ -2555,24 +2528,29 @@ Philippinen
 Polen
 Portugal
 Ruanda
-Rumänien
-Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Sambia
-Samoa
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Simbabwe
 
-5. Oktober
+30. Januar
+1987
+29. September 1993
+7. Juni
+1994
+12. April
+2007
+19. Februar
+1992
+22. September 1992
+4. Juni
+1991
+8. Juni
+1988
+14. Mai
+1987
+2. August
+1991
+19. Mai
+2005
 1990
+5. Oktober
 13. Februar
 1990
 16. September 1992
@@ -2581,20 +2559,26 @@ Simbabwe
 19. Oktober
 1990
 6. September 1991
+1. Juli
+2009
 11. August
 1993
 22. September 1992
 6. Januar
 1992
+18. Januar
+2007
 30. November 1993
 25. September 1990
 23. September 1993
+22. April
+2008
 13. April
 1992
 9. Oktober
 1987
-9. Oktober
 1987
+9. Oktober
 9. Oktober
 1987
 8. März
@@ -2608,8 +2592,8 @@ Simbabwe
 16. Dezember 1997
 21. Februar
 1997
-29. Oktober
 1990
+29. Oktober
 26. Mai
 1992
 5. Juni
@@ -2620,33 +2604,28 @@ Simbabwe
 1988
 27. Oktober
 1989
-22. Juni
-1992
-29. Dezember 1992
-16. September 1999
-25. Juli
-1988
-8. Juni
-1990
-6. Juni
-1988
-17. März
-1987
-6. August
-1986
-31. Dezember 1987
-8. Februar
-1988
-10. März
-1987
-6. September 1991
-20. August
-1992
-7. Mai
-1996
-2. April
-1992
 
+12. April
+1988
+21. August
+1998
+19. Oktober
+1994
+12. April
+2007
+5. April
+1993
+8. Juni
+1993
+29. August
+1991
+8. Juni
+1988
+12. April
+1988
+6. Dezember 1991
+19. Mai
+2005
 22. Oktober
 1992
 12. September 1990
@@ -2655,16 +2634,22 @@ Simbabwe
 28. Dezember 1990
 19. März
 1993
+1. Juli
+2009
 11. August
 1993
 9. Juni
 1993
 21. Januar
 1999
+18. Januar
+2007
 23. November 1994
 25. September 1990
 9. Februar
 1994
+22. April
+2008
 12. Juni
 1992
 12. April
@@ -2697,31 +2682,6 @@ Simbabwe
 6. Juni
 1988
 27. September 2002
-10. September 1992
-29. Dezember 1992
-21. September 1999
-25. Juli
-1988
-10. September 1990
-6. Juni
-1988
-12. April
-1988
-12. April
-1988
-12. April
-1988
-12. April
-1988
-12. April
-1988
-19. März
-1993
-15. September 1992
-20. Juni
-1996
-10. April
-1992
 
 40
 
@@ -2733,13 +2693,29 @@ Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Rumänien
+Russland
+Salomoninseln
+Sambia
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -2763,13 +2739,30 @@ Uruguay
 Usbekistan
 Vanuatu
 Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreicha
-Vietnam
-Zentralafrikanische Republik
-Zypern
 
+22. Juni
+1992
+29. Dezember 1992
+27. Oktober
+2005
+6. Juni
+1988
+17. März
+1987
+6. August
+1986
+31. Dezember 1987
+1988
+8. Februar
+10. März
+1987
+6. September 1991
+20. August
+1992
+7. Mai
+1996
+2. April
+1992
 20. Juni
 1997
 20. September 1990
@@ -2778,6 +2771,11 @@ Zypern
 1988
 27. Mai
 1988
+16. September 1999
+25. Juli
+1988
+8. Juni
+1990
 2. März
 1994
 21. August
@@ -2817,18 +2815,30 @@ Zypern
 27. Juli
 1988
 30. November 1993
-20. Oktober
-1993
-12. April
-1988
-12. April
-1988
-4. April
-1994
-8. September 2000
-11. März
-1987
 
+10. September 1992
+29. Dezember 1992
+27. Oktober
+2005
+6. Juni
+1988
+12. April
+1988
+12. April
+1988
+12. April
+1988
+12. April
+1988
+12. April
+1988
+19. März
+1993
+15. September 1992
+20. Juni
+1996
+10. April
+1992
 24. Februar
 1998
 1. Januar
@@ -2839,6 +2849,10 @@ Zypern
 1988
 27. Mai
 1988
+21. September 1999
+25. Juli
+1988
+10. September 1990
 10. März
 1994
 7. November 1991
@@ -2882,6 +2896,38 @@ Zypern
 1988
 9. Mai
 1994
+
+41
+
+0.975.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+20. Oktober
+1993
+12. April
+1988
+12. April
+1988
+4. April
+1994
+8. September 2000
+11. März
+1987
+
 20. Oktober
 1993
 12. April
@@ -2894,17 +2940,4 @@ Zypern
 12. April
 1988
 
-a
-
-Das Übereink. gilt nicht für die folgenden Territorien: Ascension, Bermudas, Britisches
-Territorium im Indischen Ozean, Südgeorgien und Südliche Sandwich-Inseln, Tristan da
-Cunha, Britisches Antarktis-Territorium, die britischer Staatshoheit unterstehenden
-Stützpunktgebiete Akrotiri und Dhekelia auf der Insel Zypern.
-
-41
-
-0.975.1
-
 42
-
-Wirtschaftliche und technische Zusammenarbeit
