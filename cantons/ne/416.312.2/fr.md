@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.312.2"
 title: "Règlement d'études et d'examens de la Maîtrise universitaire en logopédie"
 lang: "fr"
-version: "2009-11-02"
-source: "https://www.lexfind.ch/tolv/63358/fr"
+version: "2010-10-18"
+source: "https://www.lexfind.ch/tolv/63360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12075"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'études et d'examens de la
 Maîtrise universitaire en logopédie1)
 
 Etat au
-2 novembre 2009
+18 octobre 2010
 
 Le Conseil de faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
@@ -62,7 +62,6 @@ sont demandés. Ceux-ci doivent être faits avant l’entrée à la Maîtrise
 universitaire spécialisée. Une fois ces compléments acquis, l’admission est
 possible au même titre que pour les étudiants remplissant les conditions de
 l’article 4, alinéa 1.
-
 3
 
 La Maîtrise universitaire en logopédie est une maîtrise universitaire
@@ -95,7 +94,6 @@ conditions de l’article 4, alinéa 1 ou 2 et qui a subi avec succès la procé
 d’admission. L’admission n’est valable que pour la rentrée universitaire qui suit
 la procédure d’admission subie avec succès et pour autant que le candidat ait
 obtenu son Bachelor entre-temps.
-
 Limitation des
 admissions
 
@@ -107,7 +105,6 @@ de Neuchâtel, du 27 mai 20087).
 
 Le nombre de candidats admis chaque année est ratifié par le rectorat sur
 proposition de la Faculté.
-
 Procédure
 d'admission
 
@@ -146,7 +143,6 @@ Au terme de la procédure d’admission, le comité d’admission propose la lis
 des candidats retenus au décanat qui en fait ratifier le nombre par le rectorat,
 conformément à l’article 4 bis alinéa 2. Le service des immatriculations
 prononce l’admission sur la base du préavis du décanat.
-
 5
 
 Le décanat de la Faculté, sur proposition du responsable de la Maîtrise
@@ -184,10 +180,10 @@ Inscription aux
 enseignements et
 aux évaluations
 
-Art. 7 Les étudiants sont soumis aux dispositions de l’article 15 en ce qui
-concerne l’inscription aux enseignements, et des articles 16 à 30 en ce qui
+Art. 710) Les étudiants sont soumis aux dispositions de l’article 23 en ce qui
+concerne l’inscription aux enseignements, et des articles 24 à 42 en ce qui
 concerne les modes d’évaluation du règlement d’études et d’examens de la
-Maîtrise universitaire en lettres et sciences humaines, du 25 janvier 200610).
+faculté des lettres et sciences humaines, du 24 février 201011).
 
 Stages
 
@@ -206,19 +202,17 @@ publique ou privée.
 Le stage clinique consiste en un stage pratique en institution publique ou
 privée. Il ne peut être effectué qu'après avoir obtenu tous les crédits
 correspondant aux enseignements des deux premiers semestres.
-
 4
 
 Un seul échec en stage clinique est admis. Une prolongation est alors
 proposée.
-
 5
 
 Les autres modalités des stages et de leur évaluation sont définies dans le
 plan d'études et dans la directive régissant les stages.
 Place de stage
 
-Art. 8bis11) L’étudiant a la responsabilité de trouver une place pour son stage
+Art. 8bis12) L’étudiant a la responsabilité de trouver une place pour son stage
 clinique, lequel doit être validé par le responsable de la Maîtrise universitaire
 spécialisée.
 
@@ -236,9 +230,11 @@ d’études maximum.
 9)
 
 Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
-RSN 416.310.2
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 44) avec effet au 18 octobre 2010
 11)
-Introduit par A du 30 septembre 2009 (FO 2009 N° 47 )
+RSN 416.310.1
+12)
+Introduit par A du 30 septembre 2009 (FO 2009 N° 47)
 10)
 
 3
@@ -251,7 +247,7 @@ Maîtrise
 universitaire
 spécialisée
 
-Art. 1012) La Maîtrise universitaire spécialisée en logopédie est attribuée à
+Art. 1013) La Maîtrise universitaire spécialisée en logopédie est attribuée à
 l'étudiant qui remplit les conditions suivantes:
 a) être immatriculé à l'Université de Neuchâtel et inscrit à la faculté des lettres
 et sciences humaines;
@@ -264,17 +260,17 @@ pour les titulaires
 d'un diplôme
 d'orthophonie logopédie
 
-Art. 1113) Pour les titulaires du diplôme d’orthophonie – logopédie en 4 ans,
-l‘article 42 du règlement d’études et d’examens de la Maîtrise universitaire en
-lettres et sciences humaines, du 25 janvier 2006, s'applique.
+Art. 1114) Pour les titulaires du diplôme d’orthophonie – logopédie en 4 ans,
+l‘article 17 du règlement d’études et d’examens de la faculté des lettres et
+sciences humaines, du 24 février 2010, s'applique.
 
 Renvoi
 
-Art. 12 Sauf disposition contraire, et en tenant compte du caractère de
+Art. 1215) Sauf disposition contraire, et en tenant compte du caractère de
 Maîtrise spécialisée de la présente formation selon les directives de la CRUS,
-les articles 5, 6, 8, 13 à 15, 16 à 30, 32 à 36, 39 à 41, 43 et 44 du règlement
-d'études et d'examens de la Maîtrise universitaire en lettres et sciences
-humaines (Master of Arts), du 25 janvier 2006, sont applicables par analogie.
+les articles 4, 5, 7, 19, 20, 23, 24 à 42, 48, 50 à 53 du règlement d'études et
+d'examens de la faculté des lettres et sciences humaines (Master of Arts), du
+24 février 2010, sont applicables par analogie.
 
 CHAPITRE 3
 Disposition finale
@@ -285,10 +281,13 @@ rectorat.
 
 Règlement ratifié par le rectorat le 16 janvier 2008.
 
-12)
 13)
 
-4
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47) et A du 29 septembre 2010 (FO
+2010 N° 44) avec effet au 18 octobre 2010
+15)
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 44) avec effet au 18 octobre 2010
+14)
 
-Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
-Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+4
