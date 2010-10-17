@@ -4,8 +4,8 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità (con all. e atto finale)"
 lang: "it"
-version: "2009-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20091221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20091221-it-pdf-a.pdf"
+version: "2010-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20101018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20101018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,14 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 21 dicembre 2009)
+(Stato 18 ottobre 2010)
 
 La Confederazione Svizzera, in appresso denominata «Svizzera»,
 e
-la Comunità europea, in appresso denominata «Comunità»,
+la Comunità europea2, in appresso denominata «Comunità»,
 entrambe in appresso denominate «le Parti»,
 considerando le strette relazioni esistenti tra la Comunità e la Svizzera,
-considerando l’Accordo di libero scambio del 22 luglio 19722 tra la Svizzera e la
+considerando l’Accordo di libero scambio del 22 luglio 19723 tra la Svizzera e la
 Comunità economica europea,
 desiderando concludere un Accordo che consenta il reciproco riconoscimento dei
 risultati delle procedure obbligatorie di valutazione della conformità per l’accesso ai
@@ -47,11 +47,12 @@ considerando che le strette relazioni tra la Comunità e la Svizzera, da una par
 l’Islanda, il Liechtenstein e la Norvegia, dall’altra, rendono opportuna la conclusione
 di accordi paralleli tra tali paesi e la Svizzera,
 hanno deciso di concludere il seguente Accordo:
-
 RU 2002 1803; FF 1999 5092
 1
 Art. 1 cpv. 1 lett. c del DF dell’8 ott. 1999 (RU 2002 1527).
 2
+Ora Unione Europea.
+3
 RS 0.632.401
 
 1
@@ -65,13 +66,13 @@ Oggetto
 
 1. La Comunità e la Svizzera accettano reciprocamente i rapporti, i certificati, le
 autorizzazioni e i marchi di conformità rilasciati dagli organismi riconosciuti conformemente alle procedure di cui al presente Accordo» (in appresso «organismi di
-valutazione della conformità riconosciuti»)3, nonché le dichiarazioni di conformità
+valutazione della conformità riconosciuti»)4, nonché le dichiarazioni di conformità
 del fabbricante che attestano la conformità ai requisiti dell’altra Parte nei settori di cui
 all’articolo 3.
 2. Per evitare la duplicazione delle procedure, qualora i requisiti svizzeri siano
 giudicati equivalenti ai requisiti comunitari la Comunità e la Svizzera accettano
 reciprocamente i rapporti, i certificati, le autorizzazioni rilasciati dagli organismi di
-valutazione della conformità riconosciuti4, nonché le dichiarazioni di conformità del
+valutazione della conformità riconosciuti5, nonché le dichiarazioni di conformità del
 fabbricante che attestano la conformità ai loro rispettivi requisiti nei settori di cui
 all’articolo 3. I rapporti, i certificati, le autorizzazioni e le dichiarazioni di conformità
 del fabbricante indicano in particolare la conformità alla legislazione comunitaria. I
@@ -91,7 +92,7 @@ per «autorità designatrice» si intende l’autorità investita del potere di 
 revocare, di sospendere o di riconfermare gli organismi di valutazione della conformità posti sotto la sua giurisdizione.
 2. Per stabilire il significato dei termini generali relativi alla valutazione della
 conformità ripresi nel presente Accordo, possono essere utilizzate le definizioni
-stabilite da ISO e CEI.5
+stabilite da ISO e CEI.6
 Art. 3
 
 Campo di applicazione
@@ -99,9 +100,9 @@ Campo di applicazione
 1. Il presente Accordo riguarda le procedure obbligatorie di valutazione della conformità derivanti dalle disposizioni legislative, regolamentari e amministrative di cui
 all’Allegato 1.
 
-3
 4
 5
+6
 
 2
 
@@ -112,7 +113,8 @@ Nuova espr. giusta l’art. 1 n. 1 ii) dell’Acc. del 22 dic. 2006, in vigore d
 Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -142,20 +144,20 @@ eventuali disposizioni aggiuntive.
 
 3. L’Allegato 2 definisce i principi generali applicabili per la designazione degli
 organismi.
-Art. 46
+Art. 47
 
 Origine
 
 Le disposizioni di cui al presente Accordo si applicano ai prodotti contemplati dal
 medesimo, indipendentemente dalla loro origine.
-Art. 57
+Art. 58
 
 Organismi di valutazione della conformità riconosciuti
 
 Le Parti convengono che gli organismi di valutazione della conformità riconosciuti
 conformemente alla procedura di cui all’articolo 11 soddisfano le condizioni per
 procedere alla valutazione della conformità.
-Art. 68
+Art. 69
 
 Autorità designatrici
 
@@ -169,9 +171,9 @@ preposte seguono i principi generali di designazione di cui all’Allegato 2, fa
 disposizioni della sezione IV dell’Allegato 1. Dette autorità seguono gli stessi principi
 per la revoca, la sospensione e la riconferma.
 
-6
 7
 8
+9
 
 Nuovo testo giusta l’art. 1 n. 3 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
@@ -192,7 +194,7 @@ Verifica delle procedure di designazione
 1. Ciascuna Parte fornisce all’altra Parte le informazioni relative alle procedure
 utilizzate per accertarsi del rispetto dei principi generali di designazione di cui
 all’Allegato 2, fatte salve le disposizioni delle sezioni IV dell’Allegato 1, degli
-organismi di valutazione della conformità riconosciuti soggetti alla sua giurisdizione9.
+organismi di valutazione della conformità riconosciuti soggetti alla sua giurisdizione10.
 2. Le Parti confrontano i loro metodi di verifica della conformità degli organismi ai
 principi generali di designazione di cui all’Allegato 2, fatte salve le disposizioni delle
 sezioni IV dell’Allegato 1. Per tali procedure di confronto si possono utilizzare i
@@ -205,8 +207,8 @@ Verifica degli organismi di valutazione della conformità
 
 1. Ciascuna Parte ha diritto, in circostanze eccezionali, a contestare la competenza
 tecnica degli organismi di valutazione della conformità proposti dall’altra Parte o
-degli organismi di valutazione della conformità riconosciuti10 e soggetti alla giurisdizione dell’altra Parte.
-Tale contestazione dev’essere oggetto di una giustificazione scritta obiettiva e corredata da argomentazione indirizzata all’altra Parte ...11
+degli organismi di valutazione della conformità riconosciuti11 e soggetti alla giurisdizione dell’altra Parte.
+Tale contestazione dev’essere oggetto di una giustificazione scritta obiettiva e corredata da argomentazione indirizzata all’altra Parte ...12
 2. In caso di disaccordo tra le Parti, confermato in seno al Comitato, le Parti procedono congiuntamente a una verifica, conformemente ai requisiti previsti, della
 competenza tecnica dell’organismo di valutazione della conformità contestato, con la
 partecipazione delle autorità competenti interessate.
@@ -218,12 +220,12 @@ loro competenza tecnica conformemente ai requisiti previsti.
 4. Salvo decisione contraria del Comitato, l’organismo contestato è sospeso dall’autorità designatrice competente dalla data in cui si constata il disaccordo alla data in cui
 si raggiunge un Accordo in seno al Comitato. Detta sospensione viene indicata nella
 lista comune degli organismi di valutazione della conformità riconosciuti di cui
-all’Allegato 1.12
+all’Allegato 1.13
 
-9
 10
 11
 12
+13
 
 4
 
@@ -236,7 +238,8 @@ Espr. abrogata dall’art. 1 n. 7 ii) dell’Acc. del 22 dic. 2006, con effetto 
 Per. introdotto dall’art. 1 n. 7 iii) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 Art. 9
 
@@ -249,13 +252,13 @@ applicazione delle disposizioni legislative, regolamentari e amministrative di c
 all’Allegato 1.
 2. Le autorità designatrici si assicurano nei modi adeguati del rispetto dei principi
 generali di designazione di cui all’Allegato 2, fatte salve le disposizioni delle sezioni
-IV dell’Allegato 1, da parte degli organismi di valutazione della conformità riconosciuti soggetti alla loro giurisdizione13.
-3. Gli organismi di valutazione della conformità riconosciuti14 partecipano nel modo
+IV dell’Allegato 1, da parte degli organismi di valutazione della conformità riconosciuti soggetti alla loro giurisdizione14.
+3. Gli organismi di valutazione della conformità riconosciuti15 partecipano nel modo
 adeguato alle attività di coordinamento e di confronto svolte da ciascuna delle Parti
 per i settori contemplati dall’Allegato 1, al fine di consentire un’applicazione uniforme delle procedure di valutazione della conformità previste dalle legislazioni delle
 Parti oggetto del presente Accordo. Le autorità designatrici si adoperano al meglio per
 garantire l’adeguata collaborazione tra gli organismi di valutazione della conformità
-riconosciuti.15
+riconosciuti.16
 Art. 10
 
 Comitato
@@ -270,9 +273,9 @@ disposizioni, le modalità di convocazione delle riunioni, di designazione del p
 4. Il Comitato si pronuncia su tutte le questioni relative al presente Accordo. Esso è
 responsabile in particolare:
 
-13
 14
 15
+16
 
 a)
 
@@ -311,11 +314,11 @@ e)
 dell’esame delle disposizioni legislative, regolamentari e amministrative che
 le Parti si sono comunicate conformemente all’articolo 12, al fine di valutarne
 le conseguenze per l’Accordo e di modificare le corrispondenti sezioni
-dell’Allegato 1.16
+dell’Allegato 1.17
 
 5. Su proposta dell’una o dell’altra Parte, il Comitato può modificare gli allegati del
 presente Accordo.
-Art. 1117
+Art. 1118
 
 Riconoscimento, revoca del riconoscimento, modifica del campo
 di attività e sospensione degli organismi di valutazione della
@@ -353,8 +356,8 @@ all’articolo 11, paragrafi 1 e 2 rispettivamente.
 organismo di valutazione della conformità riconosciuto posto sotto la giurisdizione
 dell’altra Parte. In tal caso, si applicano le disposizioni di cui all’articolo 8.
 
-16
 17
+18
 
 6
 
@@ -363,7 +366,8 @@ Nuovo testo giusta l’art. 1 n. 9 dell’Acc. del 22 dic. 2006, in vigore dal 1
 Nuovo testo giusta l’art. 1 n. 10 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -382,9 +386,9 @@ Scambio di informazioni
 1. Le Parti si scambiano ogni informazione utile relativa all’attuazione e all’applicazione delle disposizioni legislative, regolamentari e amministrative di cui all’Allegato 1.
 2. Ciascuna delle Parti informa l’altra Parte delle modifiche che intende apportare
 alle disposizioni legislative, regolamentari e amministrative relative all’oggetto
-dell’Accordo e le comunica per iscritto18, al più tardi sessanta giorni prima della loro
+dell’Accordo e le comunica per iscritto19, al più tardi sessanta giorni prima della loro
 entrata in vigore, le nuove disposizioni.
-2a.19 Ciascuna Parte comunica per iscritto all’altra Parte le modifiche relative alle
+2a.20 Ciascuna Parte comunica per iscritto all’altra Parte le modifiche relative alle
 proprie autorità designatrici e alle proprie autorità competenti.
 3. Nei casi in cui la legislazione di una Parte prevede che una determinata informazione debba essere tenuta a disposizione delle autorità competenti da una persona
 stabilita sul suo territorio, dette autorità competenti possono rivolgersi anche alle
@@ -407,8 +411,8 @@ Composizione delle controversie
 Ciascuna delle Parti può sottoporre una divergenza relativa all’interpretazione o
 all’applicazione del presente Accordo al Comitato, che si sforza di comporre la
 controversia. Al Comitato vengono fornite tutte le informazioni utili per consentire un
-18
 19
+20
 
 Term. introdotto dall’art. 1 n. 11 i) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
@@ -471,7 +475,8 @@ prima della notifica del mancato rinnovo o della denuncia del presente Accordo.
 
 8
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 Art. 21
 
@@ -489,27 +494,27 @@ Accordo sul reciproco riconoscimento in materia di valutazione della conformità
 
 –
 
-Accordo sulla libera circolazione delle persone20,
+Accordo sulla libera circolazione delle persone21,
 
 –
 
-Accordo sul trasporto aereo21,
+Accordo sul trasporto aereo22,
 
 –
 
-Accordo sul trasporto di merci e di passeggeri su strada e per ferrovia22,
+Accordo sul trasporto di merci e di passeggeri su strada e per ferrovia23,
 
 –
 
-Accordo sul commercio di prodotti agricoli23,
+Accordo sul commercio di prodotti agricoli24,
 
 –
 
-Accordo su alcuni aspetti relativi agli appalti pubblici24,
+Accordo su alcuni aspetti relativi agli appalti pubblici25,
 
 –
 
-Accordo sulla cooperazione scientifica e tecnologica25.
+Accordo sulla cooperazione scientifica e tecnologica26.
 
 2. Il presente Accordo è concluso per un periodo iniziale di sette anni. Esso è rinnovato con durata indeterminata, a meno che la Comunità o la Svizzera diano notifica
 in senso contrario all’altra Parte prima del termine del periodo iniziale. In caso di
@@ -535,12 +540,12 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-20
 21
 22
 23
 24
 25
+26
 
 RS 0.142.112.681
 RS 0.748.127.192.68
@@ -555,7 +560,7 @@ RS 0.420.513.1
 
 Commercio con l'estero
 
-Allegato 126
+Allegato 127
 
 Settori di prodotti
 Il presente allegato è suddiviso in capitoli corrispondenti ai seguenti settori:
@@ -631,15 +636,20 @@ Capitolo 17
 
 Ascensori
 
-26
+Capitolo 18
+
+Biociti
+
+27
 
 10
 
 Nuovo testo giusta il n. 1 della Dec. n. 2/2008 del Comitato del 16 mag. 2008
-(RU 2009 4621). Aggiornato dalla Dec. n. 1/2009 del 21 dic. 2009, in vigore dal
-21 dic. 2009 (RU 2010 3979).
+(RU 2009 4621). Aggiornato dalle Dec. n. 1/2009 del Comitato del 21 dic. 2009 (RU 2010
+3979) e n. 1/2010 del 18 ott. 2010, in vigore dal 18 ott. 2010 (RU 2011 1355).
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 Capitolo 1
 
@@ -736,7 +746,8 @@ modificata da ultimo dal regolamento (CE) n. 1882/2003 del
 Parlamento europeo e del Consiglio del 29 settembre 2003
 (GU L 284 del 31.10.2003, pag. 1).
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 Svizzera
 
@@ -825,7 +836,8 @@ Per la designazione degli organismi di valutazione della conformità, le autorit
 designatrici rispettano i principi generali contenuti nell’allegato 2 del presente
 14
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -952,7 +964,8 @@ RS 734.0), modificata da ultimo il 17 giugno 2005
 
 16
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1029,7 +1042,8 @@ in Svizzera affinché essi siano inseriti nella banca dati europea.
 
 18
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 Capitolo 5
 
@@ -1151,7 +1165,8 @@ del 10.1.2001, pag. 4) e successive modifiche
 100. Nessun atto legislativo in relazione alle direttive 84/525/CEE,
 84/526/CEE e 84/527/CEE
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1239,7 +1254,8 @@ delle autorità dell’altra Parte.
 
 22
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 Capitolo 7
 
@@ -1360,7 +1376,8 @@ descritta nell’articolo 11 dell’Accordo.
 
 24
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1450,7 +1467,8 @@ appropriate ad assicurarsi che tali prodotti non siano immessi sul mercato.
 
 26
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1550,7 +1568,8 @@ dall’ultima data di fabbricazione del prodotto.
 
 28
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1647,7 +1666,8 @@ immessi sul mercato né a designare un mandatario stabilito su tale territorio.
 
 30
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1735,7 +1755,8 @@ Accordo, nonché i criteri di valutazione di cui all’allegato IX della diretti
 
 32
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1855,7 +1876,8 @@ successive modifiche
 
 34
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -1971,7 +1993,8 @@ descritta nell’articolo 11 dell’Accordo.
 
 36
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -2037,6 +2060,7 @@ disegno:
 8
 
 0,0
+
 6
 
 0,27
@@ -2056,6 +2080,7 @@ disegno:
 8
 
 0,12
+
 0,165
 
 33
@@ -2085,7 +2110,8 @@ ritiri relativi agli attestati già rilasciati;
 
 38
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 –
 –
@@ -2118,833 +2144,189 @@ Veicoli a motore
 Sezione I
 Disposizioni legislative, regolamentari e amministrative
 Disposizioni di cui all’articolo 1, paragrafo 2
-Comunità
+Unione
 europea
 
 1.
 
-Direttiva 70/156/CEE del Consiglio del 6 febbraio 1970
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative all’omologazione dei veicoli a motore e dei
-loro rimorchi, modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
+Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per
+l’omologazione dei veicoli a motore e dei loro rimorchi,
+nonché dei sistemi, componenti ed entità tecniche destinati a
+tali veicoli (direttiva quadro) (GU L 263 del 9.10.2007,
+pag. 1), modificata da ultimo dal regolamento (CE)
+n. 661/2009 del Parlamento europeo e del Consiglio, del
+13 luglio 2009 (GU L 200 del 31.7.2009, pag. 1), che tiene
+conto degli atti di cui all’allegato IV della direttiva
+2007/46/CE, come modificata da ultimo il 14 ottobre 2009 e
+delle modifiche dell’allegato di cui sopra per quanto riguarda
+gli atti citati, approvati secondo la procedura di cui alla
+sezione V, paragrafo 1 (qui di seguito direttiva quadro
+2007/46/CE)
 
-2.
+Svizzera
 
-Direttiva 70/157/CEE del Consiglio del 6 febbraio 1970
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative al livello sonoro ammissibile e al dispositivo
-di scappamento dei veicoli a motore, modificata da ultimo
-dalla direttiva 2006/96/CE del Consiglio del 20 novembre
-2006 (GU L 363 del 20.12.2006, pag. 81)
-
+100. Ordinanza del 19 giugno 1995 concernente le esigenze
+tecniche per gli autoveicoli di trasporto e i loro rimorchi
+(RU 1995 4145), modificata da ultimo il 14 ottobre 2009 (RU
 39
 
 0.946.526.81
 
-40
-
 Commercio con l'estero
 
-3.
-
-Direttiva 70/220/CEE del Consiglio del 20 marzo 1970
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative alle misure da adottare contro
-l’inquinamento atmosferico con i gas prodotti dai motori ad
-accensione comandata dei veicoli a motore, modificata da
-ultimo dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-4.
-
-Direttiva 70/221/CEE del Consiglio del 20 marzo 1970
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative ai serbatoi di carburante liquido e ai
-dispositivi di protezione posteriori dei veicoli a motore e dei
-loro rimorchi, modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
-
-5.
-
-Direttiva 70/222/CEE del Consiglio del 20 marzo 1970
-concernente il ravvicinamento delle legislazioni degli Stati
-membri all’alloggiamento ed al montaggio delle targhe
-posteriori d’immatricolazione dei veicoli a motore e dei loro
-rimorchi (GU L 76 del 6.4.1970, pag. 25), adattata da ultimo
-dalla decisione del Consiglio dell’Unione europea del
-25 aprile 2005 (GU L 157 del 21.6.2005, pag. 9)
-
-6.
-
-Direttiva 70/311/CEE del Consiglio dell’8 giugno 1970
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative ai dispositivi di sterzo dei veicoli a motore e
-dei loro rimorchi, modificata da ultimo dalla direttiva
-1999/7/CE della Commissione del 26 gennaio 1999 (GU L 40
-del 13.2.1999, pag. 36)
-
-7.
-
-Direttiva 70/387/CEE del Consiglio del 27 luglio 1970 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-alle porte dei veicoli a motore e dei loro rimorchi, modificata
-da ultimo dalla direttiva 2001/31/CE della Commissione
-dell’8 maggio 2001 (GU L 130 del 12.5.2001, pag. 33)
-
-8.
-
-Direttiva 70/388/CEE del Consiglio del 27 luglio 1970 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-al segnalatore acustico dei veicoli a motore (rettifica nella GU
-L 329 del 25.11.1982, pag. 31), modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-9.
-
-Direttiva 71/127/CEE del Consiglio del 1° marzo 1971 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-ai retrovisori dei veicoli a motore, modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
-10.
-
-Direttiva 71/320/CEE del Consiglio del 26 luglio 1971 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-alla frenatura di talune categorie di veicoli a motore e dei loro
-rimorchi, modificata da ultimo dalla direttiva 2006/96/CE del
-Consiglio del 20 novembre 2006 (GU L 363 del 20.12.2006,
-pag. 81)
-
-11.
-
-Direttiva 72/245/CEE del Consiglio del 20 giugno 1972
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative alla soppressione delle perturbazioni radioelettriche provocate dai motori ad accensione comandata dei
-veicoli a motore, modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363
-del 20.12.2006, pag. 81)
-
-12.
-
-Direttiva 72/306/CEE del Consiglio del 2 agosto 1972 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-alle misure da adottare contro l’inquinamento prodotto dai
-motori diesel destinati alla propulsione dei veicoli,
-modificata da ultimo dalla direttiva 2005/21/CE della
-Commissione del 7 marzo 2005 (GU L 61 dell’8.3.2005,
-pag. 25)
-
-13.
-
-Direttiva 74/60/CEE del Consiglio del 17 dicembre 1973
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative alle finiture interne dei veicoli a motore (parti
-interne dell’abitacolo diverse dal o dai retrovisori interni,
-disposizione degli organi di comando, tetto o tetto apribile,
-schienale e parte posteriore dei sedili) (rettifica nella GU L
-215 del 6.8.1974, pag. 20), modificata da ultimo dalla direttiva 2000/4/CE del Parlamento europeo e del Consiglio del 28
-febbraio 2000 (GU L 87 dell’8.4.2000, pag. 22)
-
-14.
-
-Direttiva 74/61/CEE del Consiglio del 17 dicembre 1973
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative ai dispositivi di protezione contro un
-impiego non autorizzato dei veicoli a motore (rettifica nella
-GU L 215 del 6.8.1974, pag. 20), modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
-
-15.
-
-Direttiva 74/297/CEE del Consiglio del 4 giugno 1974
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative alle finiture interne dei veicoli a motore
-(comportamento del dispositivo di guida in caso di urto),
-modificata da ultimo dalla direttiva 91/662/CEE della
-Commissione del 6 dicembre 1991 (GU L 366 del
-31.12.1991, pag. 1, rettifiche nella GU L 172 del 27.6.1992,
-pag. 86 e nella GU L 256 del 2.9.1992, pag. 15)
-41
-
-0.946.526.81
-
-42
-
-Commercio con l'estero
-
-16.
-
-Direttiva 74/408/CEE del Consiglio del 22 luglio 1974
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative alle finiture interne dei veicoli a motore
-(resistenza dei sedili e del loro ancoraggio), modificata da
-ultimo dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-17.
-
-Direttiva 74/483/CEE del Consiglio del 17 settembre 1974
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relativa alle sporgenze esterne dei veicoli a motore,
-modificata da ultimo dalla direttiva 2007/15/CE della
-Commissione del 14 marzo 2007 (GU L 75 del 15.3.2007,
-pag. 21)
-
-18.
-
-Direttiva 75/443/CEE del Consiglio del 26 giugno 1975
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative alla retromarcia e al tachimetro (indicatore di
-velocità) dei veicoli a motore, modificata da ultimo dalla
-direttiva 97/39/CE della Commissione del 24 giugno 1997
-(GU L 177 del 5.7.1997, pag. 15)
-
-19.
-
-Direttiva 76/114/CEE del Consiglio del 18 dicembre 1975 per
-il ravvicinamento delle legislazioni degli Stati membri
-relative alle targhette ed alle iscrizioni regolamentari nonché
-alla loro posizione e modo di fissaggio per i veicoli a motore e
-i loro rimorchi, modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363
-del 20.12.2006, pag. 81)
-
-20.
-
-Direttiva 76/115/CEE del Consiglio del 18 dicembre 1975 per
-il ravvicinamento delle legislazioni degli Stati membri
-relative agli ancoraggi delle cinture di sicurezza dei veicoli a
-motore, modificata da ultimo dalla direttiva 2005/41/CE del
-Parlamento europeo e del Consiglio del 7 settembre 2005 (GU
-L 255 del 30.9.2005, pag. 149)
-
-21.
-
-Direttiva 76/756/CEE del Consiglio del 27 luglio 1976
-concernente il ravvicinamento delle legislazioni degli Stati
-Membri relative all’installazione dei dispositivi di
-illuminazione e di segnalazione luminosa dei veicoli a
-motore e dei loro rimorchi, modificata da ultimo dalla
-direttiva 2007/35/CE della Commissione del 18 giugno 2007
-(GU L 157 del 19.6.2007, pag. 14)
-
-22.
-
-Direttiva 76/757/CEE del Consiglio del 27 luglio 1976 per il
-ravvicinamento delle legislazioni degli Stati Membri relative
-ai catadiottri dei veicoli a motore e dei loro rimorchi,
-modificata da ultimo dalla direttiva 2006/96/CE del
-Consiglio del 20 novembre 2006 (GU L 363 del 20.12.2006,
-pag. 81)
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
-23.
-
-Direttiva 76/758/CEE del Consiglio del 27 luglio 1976 per il
-ravvicinamento delle legislazioni degli Stati Membri relative
-alle luci d’ingombro, alle luci di posizione anteriori, alle luci
-di posizione posteriori e alle luci di arresto dei veicoli a
-motore e dei loro rimorchi, modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
-
-24.
-
-Direttiva 76/759/CEE del Consiglio del 27 luglio 1976 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-agli indicatori luminosi di direzione dei veicoli a motore e dei
-loro rimorchi, modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363
-del 20.12.2006, pag. 81)
-
-25.
-
-Direttiva 76/760/CEE del Consiglio del 27 luglio 1976
-concernente il ravvicinamento delle legislazioni degli Stati
-Membri relative ai dispositivi d’illuminazione della targa
-d’immatricolazione posteriore dei veicoli a motore e dei loro
-rimorchi, modificata da ultimo dalla direttiva 2006/96/CE del
-Consiglio del 20 novembre 2006 (GU L 363 del 20.12.2006,
-pag. 81)
-
-26.
-
-Direttiva 76/761/CEE del Consiglio del 27 luglio 1976 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-ai proiettori dei veicoli a motore con funzione di fari
-abbaglianti e/o anabbaglianti nonché di quelle relative alle
-lampade ad incandescenza per tali proiettori, modificata da
-ultimo dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-27.
-
-Direttiva 76/762/CEE del Consiglio del 27 luglio 1976 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-ai proiettori fendinebbia anteriori dei veicoli a motore
-nonché alle lampade per tali proiettori, modificata da ultimo
-dalla direttiva 2006/96/CE del Consiglio del 20 novembre
-2006 (GU L 363 del 20.12.2006, pag. 81)
-
-28.
-
-Direttiva 77/389/CEE del Consiglio del 17 maggio 1977
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative ai dispositivi di rimorchio dei veicoli a
-motore, modificata da ultimo dalla direttiva 96/64/CE della
-Commissione del 2 ottobre 1996 (GU L 258 dell’11.10.1996,
-pag. 26)
-
-43
-
-0.946.526.81
-
-44
-
-Commercio con l'estero
-
-29.
-
-Direttiva 77/538/CEE del Consiglio del 28 giugno 1977 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-ai proiettori fendinebbia posteriori dei veicoli a motore e dei
-loro rimorchi, modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
-
-30.
-
-Direttiva 77/539/CEE del Consiglio del 28 giugno 1977 per il
-ravvicinamento delle legislazioni degli Stati Membri relative
-ai proiettori di retromarcia dei veicoli a motore e dei loro
-rimorchi, modificata da ultimo dalla direttiva 2006/96/CE del
-Consiglio del 20 novembre 2006 (GU L 363 del 20.12.2006,
-pag. 81)
-
-31.
-
-Direttiva 77/540/CEE del Consiglio del 28 giugno 1977 per il
-ravvicinamento delle legislazioni degli Stati Membri relative
-alle luci di stazionamento dei veicoli a motore, modificata da
-ultimo dalla direttiva 2006/96/CE del
-Consiglio del 20 novembre 2006 (GU L 363 del 20.12.2006,
-pag. 81)
-
-32.
-
-Direttiva 77/541/CEE del Consiglio del 28 giugno 1977 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-alle cinture di sicurezza e ai sistemi di ritenuta dei veicoli a
-motore (rettifica nella GU L 296 del 14.10.1989, pag. 40),
-modificata da ultimo dalla direttiva 2006/96/CE del Consiglio
-del 20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-33.
-
-Direttiva 77/649/CEE del Consiglio del 27 settembre 1977
-per il ravvicinamento delle legislazioni degli Stati membri
-relativa al campo di visibilità del conducente dei veicoli a
-motore, modificata da ultimo dalla direttiva 90/630/CEE della
-Commissione del 30 ottobre 1990 (GU L 341 del 6.12.1990,
-pag. 20)
-
-34.
-
-Direttiva 78/316/CEE del Consiglio del 21 dicembre 1977 per
-il ravvicinamento delle legislazioni degli Stati membri
-relative alla sistemazione interna dei veicoli a motore (identificazione di comandi, spie ed indicatori), modificata da
-ultimo dalla direttiva 94/53/CE della Commissione del
-15 novembre 1994 (GU L 299 del 22.11.1994, pag. 26)
-
-35.
-
-Direttiva 78/317/CEE del Consiglio del 21 dicembre 1977 per
-il ravvicinamento delle legislazioni degli Stati membri
-relative ai dispositivi di sbrinamento e di disappannamento
-delle superfici vetrate dei veicoli a motore (GU L 81 del
-28.3.1978, pag. 27; rettifica nella GU L 194 del 19.7.1978,
-pag. 30)
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
-36.
-
-Direttiva 78/318/CEE del Consiglio del 21 dicembre 1977 per
-il ravvicinamento delle legislazioni degli Stati membri
-relative ai tergicristallo e ai lavacristallo dei veicoli a motore
-(rettifica nella GU L 194 del 19.7.1978, pag. 30), modificata
-da ultimo dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-37.
-
-Direttiva 78/549/CEE del Consiglio del 12 giugno 1978 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-ai parafanghi delle ruote dei veicoli a motore,
-modificata da ultimo dalla direttiva 94/78/CE della Commissione del 21 dicembre 1994 (GU L 354 del 31.12.1994,
-pag. 10)
-
-38.
-
-Direttiva 78/932/CEE del Consiglio del 16 ottobre 1978 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-ai poggiatesta dei sedili dei veicoli a motore,
-modificata da ultimo dalla direttiva 2006/96/CE del Consiglio
-del 20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-39.
-
-Direttiva 80/1268/CEE del Consiglio del 16 dicembre 1980
-per il ravvicinamento delle legislazioni degli Stati membri
-relative al consumo di carburante dei veicoli a motore,
-modificata da ultimo dalla direttiva 2004/3/CE del Consiglio
-e del Parlamento europeo dell’11 febbraio 2004 (GU L 49 del
-19.2.2004, pag. 36)
-
-40.
-
-Direttiva 80/1269/CEE del Consiglio del 16 dicembre 1980
-per il ravvicinamento delle legislazioni degli Stati membri
-relative alla potenza dei motori degli autoveicoli, modificata
-da ultimo dalla direttiva 99/99/CE della Commissione del
-15 dicembre 1999 (GU L 334 del 28.12.1999, pag. 32)
-
-41.
-
-Direttiva 88/77/CEE del Consiglio del 3 dicembre 1987
-concernente il ravvicinamento delle legislazioni degli Stati
-membri relative ai provvedimenti da prendere contro
-l’emissione di gas inquinanti prodotti dai motori ad
-accensione spontanea destinati alla propulsione dei veicoli,
-modificata da ultimo dalla direttiva 2005/55/CE del
-Parlamento europeo e del Consiglio del 28 settembre 2005
-(GU L 275 del 20.10.2005, pag. 1)
-
-42.
-
-Direttiva 89/297/CEE del Consiglio del 13 aprile 1989 per il
-ravvicinamento delle legislazioni degli Stati membri relative
-alla protezione laterale di taluni veicoli a motore e dei loro
-rimorchi (GU L 124 del 5.5.1989, pag. 1)
-
-45
-
-0.946.526.81
-
-46
-
-Commercio con l'estero
-
-43.
-
-Direttiva 91/226/CEE del Consiglio del 27 marzo 1991
-concernente il ravvicinamento delle legislazioni degli Stati
-Membri relative ai dispositivi antispruzzi di alcuni veicoli
-a motore e dei loro rimorchi, modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, p. 81)
-
-44.
-
-Direttiva 92/21/CEE del Consiglio del 31 marzo 1992
-relativa alle masse e alle dimensioni dei veicoli a motore della
-categoria M1, modificata da ultimo dalla direttiva 95/48/CE
-della Commissione del 20 settembre 1995
-(GU L 233 del 30.9.1995, pag. 73; rettifiche nella GU L 252
-del 20.10.1995, pag. 27, nella GU L 304 del 16.12.1995,
-pag. 60 e nella GU L 17 del 19.1.2001, pag. 38)
-
-45.
-
-Direttiva 92/22/CEE del Consiglio del 31 marzo 1992
-relativa ai vetri di sicurezza ed ai materiali per vetri sui veicoli
-a motore e sui loro rimorchi, modificata da ultimo dalla
-direttiva 2001/92/CE della Commissione del
-30 ottobre 2001 (GU L 291 dell’8.11.2001, pag. 24)
-
-46.
-
-Direttiva 92/23/CEE del Consiglio del 31 marzo 1992
-relativa ai pneumatici dei veicoli a motore e dei loro rimorchi
-nonché al loro montaggio, modificata da ultimo dalla direttiva
-2005/11/CE della Commissione del
-16 febbraio 2005 (GU L 46 del 17.2.2005, pag. 42)
-
-47.
-
-Direttiva 92/24/CEE del Consiglio del 31 marzo 1992
-relativa ai dispositivi di limitazione della velocità o sistemi
-analoghi di limitazione della velocità montati a bordo di
-talune categorie di veicoli a motore (GU L 129 del 14.5.1992,
-pag. 154), modificata da ultimo dalla direttiva 2004/11/CE
-del Parlamento europeo e del Consiglio
-dell’11 febbraio 2004 (GU L 44 del 14.2.2004, pag. 19)
-
-48.
-
-Direttiva 92/114/CEE del Consiglio del 17 dicembre 1992
-relativa alle sporgenze esterne poste anteriormente al
-pannello posteriore della cabina dei veicoli a motore della
-categoria N (GU L 409 del 31.12.1992, pag. 17)
-
-49.
-
-Direttiva 94/20/CE del Parlamento europeo e del Consiglio
-del 30 maggio 1994 concernente i dispositivi di attacco
-meccanico dei veicoli a motore e dei loro rimorchi ed il loro
-agganciamento a detti veicoli (rettifica nella GU L 130 del
-18.5.2006, pag. 43), modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363
-del 20.12.2006, pag. 81)
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
-50.
-
-Direttiva 95/28/CE del Parlamento europeo e del Consiglio
-del 24 ottobre 1995 relativa al comportamento alla
-combustione dei materiali usati per l’allestimento interno di
-talune categorie di veicoli a motore, modificata da ultimo
-dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-51.
-
-Direttiva 96/27/CE del Parlamento Europeo e del Consiglio
-del 20 maggio 1996 sulla protezione degli occupanti dei
-veicoli a motore in caso di urto laterale e che modifica la
-direttiva 70/156/CEE (GU L 169 dell’8.7.1996, pag. 1;
-rettifica nella GU L 102 del 19.4.1997, pag. 46)
-
-52.
-
-Direttiva 96/79/CE del Parlamento Europeo e del Consiglio
-del 16 dicembre 1996 sulla protezione degli occupanti dei
-veicoli a motore in caso di urto frontale e che modifica la
-direttiva 70/156/CEE (rettifica nella GU L 83 del 25.3.1997,
-pag. 23), modificata da ultimo dalla direttiva 1999/98/CE
-della Commissione del 15 dicembre 1999 (GU L 9 del
-13.1.2000, pag. 14)
-
-53.
-
-Direttiva 97/27/CE del Parlamento europeo e del Consiglio
-del 22 luglio 1997 concernente le masse e le dimensioni di
-alcune categorie di veicoli a motore e dei loro rimorchi e che
-modifica la direttiva 70/156/CEE, modificata da ultimo dalla
-direttiva 2003/19/CE della Commissione del 21 marzo 2003
-(GU L 79 del 26.3.2003, pag. 6)
-
-54.
-
-Direttiva 98/91/CE del Parlamento europeo e del Consiglio
-del 14 dicembre 1998 riguardante i veicoli a motore e i loro
-rimorchi destinati al trasporto di merci pericolose su strada e
-che modifica la direttiva 70/156/CEE relativa all’omologazione dei veicoli a motore e dei loro rimorchi (GU L 11 del
-16.1.1999, pag. 25)
-
-55.
-
-Direttiva 2000/40/CE del Parlamento europeo e del Consiglio
-del 26 giugno 2000 sul ravvicinamento delle legislazioni degli
-Stati membri relative ai dispositivi di protezione antincastro
-anteriori dei veicoli a motore che modifica la direttiva
-70/156/CEE del Consiglio, modificata da ultimo dalla
-direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81)
-
-56.
-
-Direttiva 2001/56/CE del Parlamento europeo e del
-Consiglio del 27 settembre 2001 relativa al riscaldamento dei
-veicoli a motore e dei loro rimorchi, che modifica la direttiva
-70/156/CEE del Consiglio e abroga la direttiva 78/548/CEE
-del Consiglio, modificata da ultimo dalla direttiva
-2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363
-del 20.12.2006, pag. 81)
-47
-
-0.946.526.81
-
-48
-
-Commercio con l'estero
-
-57.
-
-Direttiva 2001/85/CE del Parlamento europeo e del
-Consiglio del 20 novembre 2001 relativa alle disposizioni
-speciali da applicare ai veicoli adibiti al trasporto passeggeri
-aventi più di otto posti a sedere oltre al sedile del conducente e
-recante modifica delle direttive 70/156/CEE e 97/27/CE
-(rettifica nella GU L 125 del 21.5.2003, pag. 14),
-modificata da ultimo dalla direttiva 2006/96/CE
-del Consiglio del 20 novembre 2006 (GU L 363 del
-20.12.2006, pag. 81)
-
-58.
-
-Direttiva 2003/97/CE del Parlamento europeo e del
-Consiglio del 10 novembre 2003 concernente il ravvicinamento delle legislazioni degli Stati membri relative
-all’omologazione dei dispositivi per la visione indiretta e dei
-veicoli muniti di tali dispositivi, che modifica la direttiva
-70/156/CEE e abroga la direttiva 71/127/CEE, modificata
-da ultimo dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81)
-
-59.
-
-Direttiva 2003/102/CE del Parlamento europeo e del
-Consiglio del 17 novembre 2003 relativa alla protezione dei
-pedoni e degli altri utenti della strada vulnerabili prima e in
-caso di urto con un veicolo a motore e che modifica la
-direttiva 70/156/CEE del Consiglio, integrata dalla decisione
-2004/90/CE della Commissione del 23 dicembre 2003
-(GU L 31 del 4.2.2004, pag. 21; rettifica nella GU L 25
-dell’1.2.2007, pag. 12)
-
-60.
-
-Direttiva 2004/108/CE del Parlamento europeo e del
-Consiglio del 15 dicembre 2004 concernente il ravvicinamento delle legislazioni degli Stati membri relative alla
-compatibilità elettromagnetica e che abroga la direttiva
-89/336/CEE (GU L 390 del 31.12.2004, pag. 24)
-
-61.
-
-Direttiva 2005/55/CE del Parlamento europeo e del
-Consiglio del 28 settembre 2005 concernente il ravvicinamento delle legislazioni degli Stati membri relative ai
-provvedimenti da prendere contro l’emissione di inquinanti
-gassosi e di particolato prodotti dai motori ad accensione
-spontanea destinati alla propulsione di veicoli e contro
-l’emissione di inquinanti gassosi prodotti dai motori ad
-accensione comandata alimentati con gas naturale o con gas
-di petrolio liquefatto destinati alla propulsione di veicoli,
-modificata da ultimo dalla direttiva 2006/81/CE della
-Commissione del 23 ottobre 2006 (GU L 362 del 20.12.2006,
-pag. 92)
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-Svizzera
-
-0.946.526.81
-
-62.
-
-Direttiva 2005/64/CE del Parlamento europeo e del
-Consiglio del 26 ottobre 2005 sull’omologazione dei veicoli a
-motore per quanto riguarda la loro riutilizzabilità,
-riciclabilità e recuperabilità e che modifica la direttiva
-70/156/CEE del Consiglio (GU L 310 del 25.11.2005,
-pag. 10)
-
-63.
-
-Direttiva 2005/66/CE del Parlamento europeo e del
-Consiglio, del 26 ottobre 2005 , relativa all’impiego di sistemi
-di protezione frontale sui veicoli a motore e recante modifica
-della direttiva 70/156/CEE del Consiglio
-(GU L 309 del 25.11.2005, pag. 37)
-
-64.
-
-Direttiva 2006/40/CE del Parlamento europeo e del
-Consiglio del 17 maggio 2006 relativa alle emissioni degli
-impianti di condizionamento d’aria dei veicoli a motore,
-che modifica la direttiva 70/156/CEE del Consiglio
-(GU L 161 del 14.6.2006, pag. 12)
-
-100. Ordinanza del 19 giugno 1995 concernente le esigenze
+2009 5705), che tiene conto delle modifiche approvate
+secondo la procedura di cui alla sezione V, paragrafo 1
+101. Ordinanza del 19 giugno 1995 concernente le esigenze
 tecniche per gli autoveicoli di trasporto e i loro rimorchi
-(RU 1995 4145), modificata da ultimo il 28 marzo 2007
-(RU 2007 2177)
-101. Ordinanza del 19 giugno 1995 concernente l’approvazione
-del tipo di veicoli stradali (RU 1995 3997), modificata da
-ultimo il 29 novembre 2006 (RU 2007 95)
-
+(RU 1995 3997), modificata da ultimo il 14 ottobre 2009 (RU
+2009 5805), che tiene conto delle modifiche approvate
+secondo la procedura di cui alla sezione V, paragrafo 1
 Sezione II
 Organismi di valutazione della conformità
-Il comitato istituito a norma dell’articolo 10 dell’Accordo elabora e tiene aggiornato
-un elenco degli organismi di valutazione della conformità secondo la procedura
-descritta nell’articolo 11 dell’Accordo.
+Il comitato istituito dall’articolo 10 del presente accordo stabilisce e aggiorna, conformemente alla procedura di cui all’articolo 11 dell’accordo, una lista degli organismi di valutazione della conformità.
 
 Sezione III
-Autorità designatrici
-Il comitato istituito dall’articolo 10 del presente Accordo stabilisce e aggiorna un
-elenco delle autorità designatrici notificate dalle Parti.
-
-49
-
-0.946.526.81
-
-Commercio con l'estero
+Autorità di designazione
+Il comitato istituito dall’articolo 10 del presente accordo stabilisce e aggiorna un
+elenco delle autorità di designazione notificate dalle parti.
 
 Sezione IV
-Principi particolari per la designazione degli organismi di valutazione della
+Regole particolari per la designazione degli organismi di valutazione della
 conformità
-Per la designazione degli organismi di valutazione della conformità, le autorità
-designatrici fanno riferimento alle loro disposizioni legislative, regolamentari e
+Per la designazione degli organismi di valutazione della conformità, le autorità di
+designazione fanno riferimento alle loro disposizioni legislative, regolamentari e
 amministrative di cui alla sezione I.
 
 Sezione V
 Disposizioni aggiuntive
 Le disposizioni della presente sezione si applicano esclusivamente alle relazioni tra la
-Svizzera, da una parte, e la Comunità europea, dall’altra.
-1. Scambio d’informazioni
-Le autorità competenti che rilasciano l’omologazione in Svizzera e negli Stati membri
-scambiano in particolare le informazioni di cui all’articolo 4, paragrafi 5 e 6, della
-direttiva 70/156/CEE, modificata da ultimo dalla direttiva 2006/96/CE del Consiglio
-del 20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81).
-Se la Svizzera o gli Stati membri rifiutano di accordare un’omologazione conformemente all’articolo 4, paragrafo 2, della direttiva 70/156/CEE, modificata da ultimo
-dalla direttiva 2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363 del
-20.12.2006, pag. 81), le loro autorità competenti se ne informano reciprocamente
-indicando i motivi delle loro decisioni. Le autorità competenti svizzere ne informano
-anche la Commissione.
-2. Riconoscimento delle omologazioni per tipo di veicolo
-La Svizzera riconosce anche le omologazioni per tipo di veicolo rilasciate prima
-dell’entrata in vigore dell’Accordo in conformità della direttiva 70/156/CEE, modificata da ultimo dalla direttiva 2006/96/CE del Consiglio del 20 novembre 2006
-(GU L 363 del 20.12.2006, pag. 81), dalle autorità competenti in materia di omologazioni se tale omologazione è ancora in vigore nella CE.
-La Comunità europea riconosce le omologazioni per tipo di veicolo stabilite dalla
-Svizzera se i requisiti svizzeri sono giudicati equivalenti ai requisiti della direttiva
-70/156/CEE, modificata da ultimo dalla direttiva 2006/96/CE del Consiglio del
-20 novembre 2006 (GU L 363 del 20.12.2006, pag. 81).
-Il riconoscimento delle omologazioni rilasciate dalla Svizzera viene sospeso qualora
-la Svizzera non adegui la sua legislazione a tutta la legislazione comunitaria in vigore
-in materia di omologazione.
-3. Clausole di salvaguardia delle omologazioni per tipo di veicolo
-Immatricolazione e messa in servizio
-1. Ciascuno Stato membro e la Svizzera immatricolano i veicoli nuovi o ne consentono la vendita o la messa in servizio per motivi attinenti alla loro fabbricazione e al
-50
+Svizzera, da una parte, e l’Unione europea, dall’altra.
+1. Modifiche all’allegato IV relative agli atti elencati nell’allegato IV della
+direttiva 2007/46/CE
+Le normative adottate nell’Unione europea e elencate nell’allegato IV della direttiva
+2007/46/CE dopo il 14 ottobre 2009 sono considerate parte delle disposizioni di cui
+all’articolo 1, paragrafo 2, del presente accordo dopo l’espletamento della procedura
+seguente:
+a)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+40
+
+Fatto salvo l’articolo 12, paragrafo 2, del presente accordo, l’Unione europea
+informa senza indugio la Svizzera delle modifiche apportate all’allegato IV
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
-loro funzionamento se e solo se detti veicoli sono accompagnati da un certificato di
-conformità valido. Nel caso di veicoli incompleti, ciascuno Stato membro e la Svizzera non possono vietarne la vendita, ma possono rifiutarne l’immatricolazione
-permanente o l’entrata in servizio finché non sono completati.
-2. Ciascuno Stato membro e la Svizzera permettono la vendita o la messa in servizio
-di componenti o di entità tecniche se e solo se dette componenti o entità tecniche
-soddisfano i requisiti della specifica direttiva pertinente o i requisiti della legislazione
-svizzera corrispondente.
-3. Se uno Stato membro o la Svizzera stabilisce che determinati veicoli, componenti
-o entità tecniche di un particolare tipo, benché accompagnati da un certificato di
-conformità in corso di validità o marcati in maniera adeguata, compromettono
-gravemente la sicurezza stradale, detto Stato membro o la Svizzera può, per un
-periodo massimo di sei mesi, rifiutare di immatricolare detti veicoli o vietare la
-vendita o la messa in servizio sul loro territorio di detti veicoli, componenti o entità
-tecniche. Lo Stato membro in questione o la Svizzera ne informa immediatamente gli
-altri Stati membri, la Svizzera e la Commissione, indicando i motivi della propria
-decisione. Se la Svizzera o lo Stato membro che ha proceduto all’omologazione
-contesta i presunti rischi per la sicurezza stradale che gli sono stati notificati, la
-Svizzera o gli Stati membri interessati si adoperano per risolvere la controversia. La
-Commissione e il Comitato sono tenuti informati e procedono, se del caso, alle
-opportune consultazioni per trovare una soluzione.
-Misure relative alla conformità della produzione
-1. Quando procede a un’omologazione, uno Stato membro o la Svizzera prende le
-misure previste all’allegato X della direttiva quadro 70/156/CEE, modificata da
-ultimo dalla direttiva 2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363 del
-20.12.2006, pag. 81), per quanto riguarda detta omologazione, al fine di verificare, se
-del caso in cooperazione con le autorità competenti in materia di omologazione degli
-altri Stati membri o della Svizzera, se siano state adottate le misure necessarie per
-garantire che i veicoli, i sistemi, le componenti o le entità tecniche prodotti siano
-conformi al tipo omologato.
-2. Quando ha proceduto a un’omologazione, uno Stato membro o la Svizzera prende
-le misure previste all’allegato X della direttiva quadro 70/156/CEE, modificata da
-ultimo dalla direttiva 2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363 del
-20.12.2006, pag. 81), per quanto riguarda detta omologazione, al fine di verificare, se
-del caso in cooperazione con le autorità competenti in materia di omologazione degli
-altri Stati membri o della Svizzera, se le misure di cui al paragrafo 1 continuino ad
-essere adeguate e che i veicoli, i sistemi, le componenti o le entità tecniche prodotti
-continuino ad essere conformi al tipo omologato. La verifica volta a garantire che i
-prodotti siano conformi al tipo omologato si limita alle procedure di cui alla sezione 2
-dell’allegato X della direttiva quadro 70/156/CEE, modificata da ultimo dalla direttiva 2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363 del 20.12.2006, pag.
-81) e di cui alle direttive contenenti requisiti specifici.
+della direttiva 2007/46/CE relative agli atti in esso citati dopo la pubblicazione nella Gazzetta ufficiale dell’Unione europea.
+b)
 
-51
+La Svizzera informa l’Unione europea dell’accettazione delle nuove disposizioni e dell’adozione di una normativa svizzera corrispondente prima che
+tali modifiche siano applicabili nell’Unione europea.
+
+c)
+
+Le modifiche delle disposizioni normative sono considerate incluse nella
+sezione I alla data della notifica da parte della Svizzera.
+
+Il comitato misto prende nota regolarmente delle modifiche di cui sopra. L’introduzione di tali modifiche è messa a disposizione del pubblico.
+2. Scambio di informazioni
+Le autorità di omologazione competenti in Svizzera e negli Stati membri si scambiano
+in particolare le informazioni di cui all’articolo 8, paragrafi da 5 a 8, della direttiva
+quadro 2007/46/CE.
+Se la Svizzera o uno Stato membro rifiuta di accordare un’omologazione conformemente all’articolo 8, paragrafo 3, della direttiva quadro 2007/46/CE, esso invia
+immediatamente agli altri Stati membri, alla Svizzera e alla Commissione un fascicolo dettagliato che motiva la decisione e presenta le relative prove.
+3. Riconoscimento delle omologazioni per tipo di veicolo
+La Svizzera riconosce anche le omologazioni per tipo di veicolo rilasciate prima
+dell’entrata in vigore del presente accordo in conformità della direttiva 70/156/CEE
+del Consiglio, del 6 febbraio 1970 (GU L 42 del 23.2.1970, pag. 1), modificata
+da ultimo dalla direttiva 2007/37/CE della Commissione, del 21 giugno 2007
+(GU L 161 del 22.6.2007, pag. 60), dalle autorità di omologazione competenti se tale
+omologazione è ancora in vigore nell’Unione europea.
+L’Unione europea riconosce le omologazioni stabilite dalla Svizzera se i requisiti
+svizzeri sono giudicati equivalenti ai requisiti della direttiva quadro 2007/46/CE.
+Il riconoscimento delle omologazioni rilasciate dalla Svizzera viene sospeso qualora
+la Svizzera non adegui la sua legislazione a tutta la legislazione dell’Unione europea
+in vigore in materia di omologazione.
+4. Clausole di salvaguardia
+Veicoli, sistemi, componenti o entità tecniche conformi alla legislazione applicabile
+1. Se constata che nuovi veicoli, sistemi, componenti o entità tecniche, anche se
+conformi alle prescrizioni pertinenti o debitamente provvisti di marchio, presentano
+un grave rischio per la sicurezza stradale o nuocciono gravemente all’ambiente o alla
+salute pubblica, uno Stato membro o la Svizzera può rifiutare per un periodo massimo
+di sei mesi di immatricolare detti veicoli o di autorizzare la vendita o la messa in
+circolazione sul proprio territorio di detti veicoli, componenti o entità tecniche.
+Lo Stato membro interessato o la Svizzera ne informa immediatamente il costruttore,
+gli altri Stati membri, la Svizzera e la Commissione, precisando i motivi della propria
+decisione.
+41
 
 0.946.526.81
 
 Commercio con l'estero
 
-Non conformità al tipo omologato
-1. Vi è non conformità al tipo omologato quando, rispetto alla scheda di omologazione e/o al fascicolo di omologazione, si constatano divergenze che non sono state
-autorizzate, ai sensi dell’articolo 5, paragrafo 3 o paragrafo 4, dalla Svizzera o dallo
-Stato membro che ha proceduto all’omologazione. Un veicolo non può essere considerato non conforme al tipo omologato quando le tolleranze previste da specifiche
-direttive sono rispettate.
-2. Se la Svizzera o uno Stato membro che ha proceduto a un’omologazione constata
-che determinati veicoli, componenti o entità tecniche accompagnati da un certificato
-di conformità o recanti un marchio di omologazione non sono conformi al tipo che ha
-omologato, la Svizzera o detto Stato membro prende le misure necessarie affinché i
-veicoli, le componenti o le entità tecniche prodotti ritornino ad essere conformi al tipo
-omologato. Le autorità competenti in materia di omologazione della Svizzera o dello
-Stato membro notificano ai loro corrispondenti degli Stati membri e/o della Svizzera
-le misure adottate, che possono andare sino al ritiro dell’omologazione.
-3. Se uno Stato membro o la Svizzera stabilisce che determinati veicoli, componenti
-o entità tecniche accompagnati da un certificato di conformità o recanti un marchio di
-omologazione non sono conformi al tipo che ha omologato, detto Stato membro o la
-Svizzera può chiedere alla Svizzera o allo Stato membro che ha proceduto
-all’omologazione di verificare se i veicoli, le componenti o le entità tecniche prodotti
-siano conformi al tipo omologato. Tale verifica deve essere effettuata il più presto
-possibile e comunque entro i sei mesi successivi alla data della domanda.
-4. Nel caso di:
-–
+2. La Commissione e la Svizzera consultano le parti non appena possibile e in
+particolare le rispettive autorità di omologazione che hanno rilasciato l’omologazione. Il comitato è tenuto informato e organizza eventualmente opportune consultazioni al fine di giungere a una soluzione.
+Veicoli, sistemi, componenti o entità tecniche indipendenti non conformi al tipo
+omologato
+1. Se constata che nuovi veicoli, sistemi, componenti o entità tecniche accompagnati
+da un certificato di conformità o recanti un marchio di omologazione non sono
+conformi al tipo da esso omologato, lo Stato membro che ha rilasciato l’omologazione
+o la Svizzera adotta i provvedimenti necessari, compresa, se necessario, la revoca
+dell’omologazione, affinché i veicoli, i sistemi, i componenti o le entità tecniche
+prodotti siano messi in conformità con il tipo omologato. L’autorità di omologazione
+di tale Stato membro o della Svizzera comunica alle autorità omologhe degli altri Stati
+membri e/o della Svizzera i provvedimenti presi.
+2. Ai fini del paragrafo 1, le divergenze rispetto a quanto indicato dal certificato di
+omologazione per tipo o dal fascicolo di omologazione sono considerate come non
+conformità al tipo omologato.
+Un veicolo non va considerato come non conforme al tipo omologato se rispetta le
+tolleranze eventualmente previste dagli atti normativi pertinenti.
+3. Se dimostra che nuovi veicoli, componenti o entità tecniche accompagnati da un
+certificato di conformità o recanti un marchio di omologazione non sono conformi al
+tipo omologato, uno Stato membro o la Svizzera può chiedere allo Stato membro che
+ha rilasciato l’omologazione o alla Svizzera di verificare se i veicoli, i sistemi, i
+componenti o le entità tecniche in produzione continuino ad essere conformi al tipo
+omologato. Quando riceve una richiesta in tal senso, lo Stato membro interessato o la
+Svizzera adotta i provvedimenti necessari il più presto possibile e comunque entro sei
+mesi dalla data della richiesta.
+4. L’autorità di omologazione chiede allo Stato membro o alla Svizzera che ha
+rilasciato l’omologazione del sistema, del componente, dell’entità tecnica o del
+veicolo incompleto, di adottare i provvedimenti necessari affinché sia ripristinata la
+conformità dei veicoli in produzione al tipo omologato nei casi seguenti:
+a)
 
-un’omologazione per tipo di veicolo, qualora la non conformità di un veicolo
-derivi esclusivamente dalla non conformità di un sistema, di una componente
-o di un’entità tecnica,
-o
+in relazione a un’omologazione per tipo di un veicolo, se la non conformità di
+un veicolo sia esclusivamente imputabile alla non conformità di un sistema, di
+una componente o di un’entità tecnica indipendente;
 
-–
+b)
 
-un’omologazione per tipo in varie tappe, qualora la non conformità di un
-veicolo completo derivi esclusivamente dalla non conformità di un sistema, di
-una componente o di un’entità tecnica che fa parte integrante del veicolo incompleto, o dello stesso veicolo incompleto, le autorità competenti per
-l’omologazione del veicolo chiedono alla Svizzera, allo Stato membro o agli
-Stati membri che hanno rilasciato l’omologazione del sistema, della componente, dell’entità tecnica o del veicolo incompleto di prendere le misure
-necessarie affinché i veicoli prodotti ritornino ad essere conformi al tipo
-omologato. Tali misure dovranno essere prese il più presto possibile e
-comunque entro i sei mesi successivi alla data della domanda, se del caso in
-cooperazione con la Svizzera o con lo Stato membro che l’ha formulata.
+in relazione a un’omologazione in più fasi, se la non conformità di un veicolo
+completato sia esclusivamente imputabile alla non conformità di un sistema,
+di una componente o di un’entità tecnica indipendente che faccia parte del
+veicolo incompleto o alla non conformità del veicolo incompleto stesso.
 
-Quando è stata dimostrata una non conformità, le autorità competenti in materia di
-omologazione della Svizzera o dello Stato membro che hanno omologato il sistema, la
-componente o l’entità tecnica oppure il veicolo incompleto in questione prendono le
-misure di cui all’articolo 11, paragrafo 2, della direttiva 70/156/CEE, modificata da
-ultimo dalla direttiva 2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363 del
-20.12.2006, pag. 81).
-52
+Quando riceve una richiesta in tal senso, lo Stato membro interessato o la Svizzera
+adotta i provvedimenti necessari al più presto e comunque entro sei mesi dalla data
+della richiesta, se necessario congiuntamente allo Stato membro richiedente o alla
+Svizzera. Qualora venga accertata una mancanza di conformità, le autorità di omologazione dello Stato membro o della Svizzera che hanno rilasciato l’omologazione
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+42
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
-5. Le autorità competenti in materia di omologazione degli Stati membri e della
-Svizzera si informano reciprocamente, entro il termine di un mese, del ritiro di
-un’omologazione e dei motivi che giustificano detta misura.
-6. Se la Svizzera o lo Stato membro che ha proceduto all’omologazione contesta il
+del sistema, componente, entità tecnica o veicolo incompleto prendono i provvedimenti di cui al paragrafo 1.
+5. Le autorità che rilasciano l’omologazione si informano reciprocamente, entro venti
+giorni lavorativi, del ritiro di un’omologazione e dei motivi che lo giustificano.
+6. Se lo Stato membro che ha proceduto all’omologazione o la Svizzera contesta il
 difetto di conformità di cui è stato informato, gli Stati membri interessati e la Svizzera
-si adoperano per risolvere la controversia. La Commissione e il Comitato sono tenuti
-informati e procedono, se del caso, alle opportune consultazioni per trovare una
-soluzione.
+si impegnano a risolvere la controversia. Il comitato è tenuto informato e procede, ove
+necessario, alle opportune consultazioni al fine di pervenire ad una soluzione.
 
 Capitolo 13
 
@@ -2992,11 +2374,11 @@ trattori agricoli o forestali a ruote, modificata da ultimo dalla
 direttiva 97/54/CE del Parlamento europeo e del Consiglio del
 23 settembre 1997 (GU L 277 del 10.10.1997, pag. 24)
 
-53
+43
 
 0.946.526.81
 
-54
+44
 
 Commercio con l'estero
 
@@ -3064,7 +2446,8 @@ forestali a ruote, modificata da ultimo dalla
 direttiva 97/54/CE del Parlamento europeo e del Consiglio del
 23 settembre 1997 (GU L 277 del 10.10.1997, pag. 24)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3120,11 +2503,11 @@ forestali a ruote, modificata da ultimo dalla
 direttiva 97/54/CE del Parlamento europeo e del Consiglio del
 23 settembre 1997 (GU L 277 del 10.10.1997, pag. 24)
 
-55
+45
 
 0.946.526.81
 
-56
+46
 
 Commercio con l'estero
 
@@ -3185,7 +2568,8 @@ del Consiglio, modificata da ultimo dalla direttiva
 2006/96/CE del Consiglio del 20 novembre 2006 (GU L 363
 del 20.12.2006, pag. 81).
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 24.
 
@@ -3228,7 +2612,7 @@ Per la designazione degli organismi di valutazione della conformità, le autorit
 designatrici fanno riferimento alle loro disposizioni legislative, regolamentari e
 amministrative di cui alla sezione I.
 
-57
+47
 
 0.946.526.81
 
@@ -3271,9 +2655,10 @@ loro funzionamento se e solo se questi sono accompagnati da un certificato di co
 di entità tecniche se e solo se queste soddisfano i requisiti della specifica direttiva
 pertinente o i requisiti della legislazione svizzera corrispondente.
 
-58
+48
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3319,7 +2704,7 @@ omologazione della Svizzera o dello Stato membro in questione informano i loro
 omologhi degli Stati membri e/o della Svizzera delle misure adottate, che possono
 andare sino alla revoca dell’omologazione. Dette autorità adottano disposizioni simili
 
-59
+49
 
 0.946.526.81
 
@@ -3364,9 +2749,10 @@ e alle disposizioni di cui sopra.
 Le Parti accettano reciprocamente le conclusioni delle valutazioni degli studi e delle
 ispezioni dei centri di saggio svolte dalle autorità di controllo della GLP.
 
-60
+50
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3392,11 +2778,8 @@ Direttiva 87/153/CEE del Consiglio del 16 febbraio 1987 che
 fissa le linee direttrici per la valutazione degli additivi
 nell’alimentazione degli animali (GU L 64 del 7.2.1987,
 pag. 19) e successive modifiche
-Prodotti alimentari:
 
 3.
-
-Svizzera
 
 Regolamento (CE) n. 882/2004 del Parlamento europeo e del
 Consiglio del 29 aprile 2004 relativo ai controlli ufficiali
@@ -3406,6 +2789,11 @@ benessere degli animali (GU L 165 del 30.4.2004, pag. 1;
 rettifiche nella GU L 191 del 28.5.2004, pag. 1 e nella GU L
 204 del 4.8.2007, pag. 29), modificato da ultimo dal regolamento (CE) 776/2006 della Commissione del
 23 maggio 2006 (GU L 136 del 24.5.2006, pag. 3)
+
+Prodotti alimentari:
+
+Svizzera
+
 Non ci sono disposizioni legislative relative alla GLP
 
 Disposizioni di cui all’articolo 1, paragrafo 2
@@ -3422,7 +2810,7 @@ amministrative relative alla classificazione, all’imballaggio e
 all’etichettatura delle sostanze pericolose (GU L 154 del
 5.6.1992, pag. 1)
 
-61
+51
 
 0.946.526.81
 
@@ -3474,7 +2862,7 @@ Medicinali veterinari:
 
 8.
 
-62
+52
 
 Direttiva 2001/82/CE del Parlamento europeo e del
 Consiglio del 6 novembre 2001 recante un codice
@@ -3485,7 +2873,8 @@ comunitario relativo ai medicinali veterinari (GU L 311 del
 un codice comunitario relativo ai medicinali veterinari
 (GU L 136 del 30.4.2004, pag. 58)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3537,7 +2926,7 @@ dicembre 2006 (RU 2006 5599)
 106. Ordinanza del 18 maggio 2001 sui medicamenti
 (RU 2001 3420), modificata da ultimo il 29 maggio 2009
 (RU 2009 2643)
-63
+53
 
 0.946.526.81
 
@@ -3572,7 +2961,7 @@ dell’OCSE C(81)30 (Final) e C(89)87 (Final):
 Comunità
 europea:
 
-64
+54
 
 1.
 
@@ -3582,7 +2971,8 @@ pratica di laboratorio e al controllo della loro applicazione per
 le prove sulle sostanze chimiche (GU L 50 del 20.2.2004,
 pag. 44)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 2.
 
@@ -3625,13 +3015,13 @@ Ciascuna Parte può chiedere ulteriori ispezioni dei centri di saggio o revision
 se vi è un dubbio documentato sul fatto che una prova sia stata eseguita conformemente alla buona pratica di laboratorio.
 Se, in casi eccezionali, i dubbi persistono e la Parte richiedente può giustificare una
 particolare preoccupazione, essa può designare, conformemente all’articolo 8
-65
+dell’accordo, uno o più esperti delle sue autorità di controllo GLP che partecipino ad
+55
 
 0.946.526.81
 
 Commercio con l'estero
 
-dell’accordo, uno o più esperti delle sue autorità di controllo GLP che partecipino ad
 un’ispezione del centro di saggio o alla revisione di uno studio svolte dalle autorità
 dell’altra Parte.
 3. Riservatezza
@@ -3672,9 +3062,10 @@ radiofarmaci, i prodotti medicinali stabili derivati dal sangue umano o dal plas
 umano, le pre-miscele per la preparazione di mangimi medicamentosi veterinari e, se
 del caso, vitamine, minerali, rimedi erboristici e medicinali omeopatici.
 
-66
+56
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3725,7 +3116,7 @@ Nel compilare un certificato, il produttore tiene conto delle disposizioni del s
 certificazione OMS sulla qualità dei prodotti farmaceutici circolanti nel commercio
 internazionale in vigore. Il certificato riporta nel dettaglio le specifiche concordate del
 prodotto, il riferimento dei metodi analitici e i risultati delle analisi. Esso contiene
-67
+57
 
 0.946.526.81
 
@@ -3756,7 +3147,7 @@ Disposizioni di cui all’articolo 1, paragrafo 2
 Comunità
 europea
 
-68
+58
 
 1.
 
@@ -3775,7 +3166,8 @@ e del Consiglio del 31 marzo 2004 che modifica la direttiva
 2001/83/CE recante un codice comunitario relativo ai
 medicinali per uso umano (GU L 136 del 30.4.2004, pag. 34)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3845,7 +3237,7 @@ buona pratica clinica relativa ai medicinali in fase di
 sperimentazione a uso umano nonché i requisiti per
 l’autorizzazione alla fabbricazione o importazione di tali
 medicinali (GU L 91 del 9.4.2005, pag. 13)
-69
+59
 
 0.946.526.81
 
@@ -3889,9 +3281,10 @@ Disposizioni aggiuntive
 Su presentazione di una richiesta motivata, i servizi ispettivi competenti forniscono
 una copia dell’ultimo rapporto di ispezione del centro di produzione oppure del centro
 di controllo, qualora le attività analitiche siano svolte su mandato all’esterno. La
-richiesta può riguardare un «rapporto di ispezione completo» o un «rapporto parti70
+richiesta può riguardare un «rapporto di ispezione completo» o un «rapporto parti60
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -3943,7 +3336,7 @@ Il regime delle spese di ispezione/stabilimento dipende dal luogo in cui opera i
 produttore. Ai produttori ubicati sul territorio dell’altra Parte non sono imputate spese
 di ispezione/stabilimento.
 
-71
+61
 
 0.946.526.81
 
@@ -3985,9 +3378,10 @@ Ai fini del presente Accordo, i punti di contatto per qualsiasi questione tecnic
 lo scambio di rapporti di ispezione, i corsi di formazione per ispettori e i requisiti
 tecnici, sono i seguenti:
 
-72
+62
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4043,11 +3437,11 @@ recante applicazione dell’articolo 20, paragrafo 2, della
 direttiva 89/106/CEE del Consiglio sui prodotti da
 costruzione (GU L 268 del 10.11.1995, pag. 29)
 
-73
+63
 
 0.946.526.81
 
-74
+64
 
 Commercio con l'estero
 
@@ -4112,7 +3506,8 @@ all’incendio» di cui alla decisione 94/611/CE che attua
 l’articolo 20 della direttiva 89/106/CE del Consiglio sui
 prodotti da costruzione (GU L 267 del 19.10.1996, pag. 23)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4180,11 +3575,11 @@ della direttiva 89/106/CEE del Consiglio per quanto riguarda
 cementi, calci da costruzione e altri leganti idraulici
 (GU L 229 del 20.8.1997, pag. 9)
 
-75
+65
 
 0.946.526.81
 
-76
+66
 
 Commercio con l'estero
 
@@ -4250,7 +3645,8 @@ Consiglio riguardo ai sistemi di membrane flessibili per
 l’impermeabilizzazione dei tetti a fissaggio meccanico
 (GU L 42 del 14.2.1998, pag. 58)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4318,11 +3714,11 @@ relativa alla prova «Incendio di singoli oggetti in un locale»
 (SBI), di cui alla decisione 94/611/CE che attua l’articolo 20
 della direttiva 89/106/CEE del Consiglio sui prodotti da
 costruzione (GU L 201 del 17.7.1998, pag. 114)
-77
+67
 
 0.946.526.81
 
-78
+68
 
 Commercio con l'estero
 
@@ -4390,7 +3786,8 @@ dei prodotti da costruzione a norma dell’articolo 20, paragrafo
 prodotti per l’isolamento termico (GU L 29 del 3.2.1999,
 pag. 44)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4448,11 +3845,11 @@ dell’articolo 20, paragrafo 2, della direttiva 89/106/CEE del
 Consiglio, riguardo ai kit per prefabbricati costituiti da
 strutture e travi di legno (GU L 178 del 14.7.1999, pag. 56)
 
-79
+69
 
 0.946.526.81
 
-80
+70
 
 Commercio con l'estero
 
@@ -4522,7 +3919,8 @@ Consiglio, per quanto riguarda sette prodotti per il benestare
 tecnico europeo senza orientamenti (GU L 86 del 7.4.2000,
 pag. 15)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4586,7 +3984,7 @@ della conformità dei prodotti da costruzione denominati
 direttiva 89/106/CEE del Consiglio (GU L 107 del
 18.04.2001, pag. 25)
 
-81
+71
 
 0.946.526.81
 
@@ -4604,7 +4002,7 @@ procedura di attestazione di conformità di determinati prodotti
 da costruzione a norma dell’articolo 20 della direttiva
 89/106/CEE del Consiglio (GU L 209 del 2.8.2001, pag. 33)
 
-82
+72
 
 57.
 
@@ -4649,7 +4047,8 @@ prodotti per l’isolamento termico, ai geotessili, agli impianti
 fissi di estinzione degli incendi e ai blocchi di gesso conformemente alla direttiva 89/106/CEE del Consiglio (GU L 114
 dell’8.5.2003, pag. 50)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4715,11 +4114,11 @@ Consiglio per quanto riguarda kit di rivestimento
 impermeabile per pavimenti e pareti di ambienti umidi
 (GU L 231 del 17.9.2003, pag. 12)
 
-83
+73
 
 0.946.526.81
 
-84
+74
 
 Commercio con l'estero
 
@@ -4789,7 +4188,8 @@ Decisione 2005/610/CE della Commissione del
 alcuni prodotti da costruzione (GU L 208 dell’11.8.2005,
 pag. 21)
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4855,7 +4255,7 @@ Acciaio saldabile – Generalità» conformemente alla direttiva
 89/106/CEE del Consiglio (GU L 343 dell’8.12.2006,
 pag. 102)
 
-85
+75
 
 0.946.526.81
 
@@ -4902,9 +4302,10 @@ designazione rispettano i principi generali contenuti nell’allegato 2 del pres
 Accordo, nonché i criteri di valutazione definiti nell’allegato IV della direttiva
 89/106/CEE.
 
-86
+76
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -4956,7 +4357,7 @@ di cui all’articolo 11 del presente Accordo, così come descritta alla sezione
 paragrafo 1, è anche applicabile per analogia agli organismi competenti per il
 benestare.
 
-87
+77
 
 0.946.526.81
 
@@ -5008,9 +4409,10 @@ modificata da ultimo il 17 giugno 2005 (RU 2006 2197)
 (RU 1999 1875), modificata da ultimo il 2 aprile 2008
 (RU 2008 1785)
 
-88
+78
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
 
@@ -5048,7 +4450,8 @@ Conformemente all’allegato V, punti A 7 e B 7 della direttiva 95/16/CE gli org
 di valutazione della conformità che hanno rilasciato gli attestati CE del tipo comunicano agli Stati membri, alla Svizzera e agli altri organismi di valutazione della
 conformità le informazioni utili riguardanti gli attestati di esame CE del tipo rilasciati
 o ritirati.
-89
+
+79
 
 0.946.526.81
 
@@ -5082,12 +4485,270 @@ Ciascuna delle Parti indica all’altra Parte le autorità, stabilite sul suo te
 preposte all’esercizio delle attività di sorveglianza connesse all’esecuzione dei
 rispettivi atti legislativi elencati nella sezione I.
 Ciascuna delle Parti informa l’altra Parte sulle proprie attività in materia di sorveglianza del mercato nel quadro degli organismi a tal fine previsti.
+Capitolo 18
 
-90
+Biocidi
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+Ambito di applicazione e prodotti contemplati
+Le disposizioni del presente capitolo settoriale coprono i biocidi, quali definiti nella
+direttiva 98/8/CE, ad eccezione:
+
+80
+
+–
+
+dei biocidi che sono o che contengono microrganismi geneticamente modificati o patogeni, e
+
+–
+
+degli avicidi, dei pescicidi e dei biocidi per il controllo di altri vertebrati.
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
+
+Le direttive della Commissione che hanno come oggetto l’inclusione delle sostanze
+attive negli allegati I, IA o IB fanno parte del presente capitolo.
+La Svizzera può limitare l’accesso al proprio mercato, conformemente alla normativa
+nazionale vigente alla data di entrata in vigore del presente capitolo, di:
+–
+
+biocidi contenenti ottilfenolo o i suoi etossilati, e
+
+–
+
+aerosol contenenti sostanze stabili nell’aria.
+
+Le parti riesamineranno congiuntamente la situazione nel 2013.
+
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1, paragrafo 2
+Unione
+europea
+
+Svizzera
+
+1.
+
+Direttiva 98/8/CE del Parlamento europeo e del Consiglio, del
+16 febbraio 1998, relativa all’immissione sul mercato dei
+biocidi (GU L 123 del 24.4.1998, pag. 1), modificata da
+ultimo dalla direttiva 2009/107/CE del Parlamento europeo e
+del Consiglio, del 16 settembre 2009 (GU L 262 del
+6.10.2009, pag. 40), qui di seguito «la direttiva 98/8/CE»
+
+2.
+
+Regolamento (CE) n. 1896/2000 della Commissione, del
+7 settembre 2000, concernente la prima fase del programma
+di cui all’articolo 16, paragrafo 2, della direttiva 98/8/CE del
+Parlamento europeo e del Consiglio sui biocidi (GU L 228
+dell’8.9.2000, pag. 6)
+
+3.
+
+Regolamento (CE) n. 1687/2002 della Commissione, del
+25 settembre 2002, relativo a un ulteriore termine di cui
+all’articolo 4, paragrafo 1, del regolamento (CE) n. 1896/2000
+per la notifica di alcuni principi attivi già in commercio da
+utilizzare nei biocidi (GU L 258 del 26.9.2002, pag. 15)
+
+4.
+
+Regolamento (CE) n. 1451/2007 della Commissione, del
+4 dicembre 2007, concernente la seconda fase del programma
+di lavoro decennale di cui all’articolo 16, paragrafo 2, della
+direttiva 98/8/CE del Parlamento europeo e del Consiglio
+relativa all’immissione sul mercato dei biocidi (GU L 325
+dell’11.12.2007, pag. 3)
+
+100. Legge federale del 15 dicembre 2000 sulla protezione contro
+le sostanze e i preparati pericolosi (RU 2004 4763), modificata da ultimo il 17 giugno 2005 (RU 2006 2197)
+101. Legge federale del 7 ottobre 1983 sulla protezione
+dell’ambiente (RU 1984 1122), modificata da ultimo il
+20 marzo 2008 (RU 2008 3437)
+81
+
+0.946.526.81
+
+Commercio con l'estero
+
+102. Ordinanza del 18 maggio 2005 sulla commercializzazione e
+sull’impiego dei biocidi (ordinanza sui biocidi)
+(RU 2005 2821), modificata da ultimo il 2 novembre 2009
+(RU 2009 5401)
+
+Sezione II
+Organismi di valutazione della conformità
+Ai fini del presente capitolo per «organismi di valutazione della conformità» si
+intendono le autorità competenti degli Stati membri dell’Unione europea e della
+Svizzera per la commercializzazione dei biocidi.
+I riferimenti delle autorità competenti degli Stati membri e della Svizzera figurano nei
+seguenti siti web:
+Stati membri
+Biocidi: «Competent Authorities and other Contact Points»
+http://ec.europa.eu/environment/biocides/pdf/ca_contact.pdf
+Svizzera
+Ufficio federale della sanità pubblica, autorità di notifica per i prodotti chimici
+www.bag.admin.ch/biocide
+
+Sezione III
+Disposizioni aggiuntive
+Ai fini dei paragrafi da 2–5 della presente sezione, ogni riferimento alla direttiva
+98/8/CE è intesa, per quanto riguarda la Svizzera, come facente riferimento anche alle
+disposizioni svizzere equivalenti.
+1. Iscrizione dei principi attivi nell’allegato I, IA o IB
+L’articolo 11 della direttiva 98/8/CE è applicabile tra le parti con i seguenti adattamenti:
+L’iscrizione o le modifiche successive all’iscrizione di una sostanza attiva nell’allegato I, IA o IB sono prese in considerazione anche se un richiedente ha presentato il
+fascicolo prescritto alle autorità competenti della Svizzera e se tali autorità hanno
+inviato la valutazione richiesta alla Commissione.
+2. Reciproco riconoscimento di autorizzazioni tra gli Stati membri e la Svizzera
+1. Fatto salvo l’articolo 12 della direttiva 98/8/CE, un biocida che sia già stato
+autorizzato o registrato in uno Stato membro o in Svizzera è autorizzato o registrato in
+un altro Stato membro o in Svizzera rispettivamente entro 120 giorni o 60 giorni dal
+momento in cui tale Stato membro o la Svizzera riceve la domanda, a condizione che
+82
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
+il principio attivo del biocida sia incluso nell’allegato I o IA della direttiva 98/8/CE e
+sia conforme alle prescrizioni ivi fissate. Ai fini del riconoscimento reciproco delle
+autorizzazioni la domanda deve contenere una sintesi del fascicolo di cui all’articolo
+8, paragrafo 2, lettera a), e all’allegato IIB, sezione X della direttiva 98/8/CE e una
+copia certificata conforme della prima autorizzazione concessa. Ai fini del reciproco
+riconoscimento della registrazione dei biocidi a basso rischio, la domanda deve
+includere i dati richiesti a norma dell’articolo 8, paragrafo 3, della direttiva 98/8/CE
+ad eccezione dei dati relativi all’efficacia per i quali è sufficiente un sunto.
+L’autorizzazione può essere soggetta a disposizioni derivanti dall’applicazione di
+altre misure basate sulla normativa delle parti, relative alle condizioni di distribuzione
+e uso di biocidi destinati a proteggere la salute dei distributori, degli utilizzatori e dei
+lavoratori interessati.
+La procedura di reciproco riconoscimento lascia impregiudicate le misure adottate
+dagli Stati membri e dalla Svizzera in base alla normativa delle parti destinate a
+proteggere la salute dei lavoratori.
+2. Se, a norma dell’articolo 5 della direttiva 98/8/CE, uno Stato membro o la Svizzera
+stabilisce che:
+a)
+
+la specie bersaglio non è presente in quantità nociva,
+
+b)
+
+è dimostrata una resistenza o tolleranza inaccettabile al biocida da parte
+dell’organismo bersaglio, o
+
+c)
+
+le condizioni d'uso, come il clima o il periodo di riproduzione delle specie
+bersaglio, sono notevolmente diverse da quelle dello Stato membro in cui
+il biocida è stato originariamente autorizzato o della Svizzera e un’autorizzazione invariata può pertanto presentare rischi inaccettabili per l’uomo o per
+l’ambiente,
+
+lo Stato membro o la Svizzera può chiedere che talune condizioni di cui all’articolo 20, paragrafo 3, lettere e), f), h), j) e l), della direttiva 98/8/CE siano adattate alle
+diverse situazioni affinché siano soddisfatte le condizioni per la concessione
+dell’autorizzazione di cui all’articolo 5 della direttiva 98/8/CE.
+3. Qualora uno Stato membro o la Svizzera ritenga che un biocida a basso rischio che
+è stato registrato da un altro Stato membro o dalla Svizzera non corrisponda alla
+definizione di cui all’articolo 2, paragrafo 1, lettera b), della direttiva 98/8/CE, esso
+può rifiutarne provvisoriamente la registrazione; comunica immediatamente i suoi
+dubbi alla competente autorità responsabile della verifica del fascicolo.
+Se entro un periodo massimo di 90 giorni le autorità interessate non raggiungono un
+accordo, la questione è sottoposta alla Commissione perché adotti una decisione
+secondo la procedura di cui al paragrafo 4.
+4. Fatti salvi i paragrafi 2 e 3, qualora uno Stato membro o la Svizzera ritenga che un
+biocida autorizzato da un altro Stato membro o dalla Svizzera non sia tale da soddisfare le condizioni di cui all’articolo 5, paragrafo 1, della direttiva 98/8/CE e proponga pertanto un rifiuto dell’autorizzazione o della registrazione o una limitazione
+dell’autorizzazione a determinate condizioni, lo notifica alla Commissione, agli altri
+Stati membri, alla Svizzera e al richiedente e fornisce loro un documento esplicativo
+83
+
+0.946.526.81
+
+Commercio con l'estero
+
+che indichi la denominazione e le caratteristiche del prodotto e i motivi del rifiuto o
+della limitazione dell’autorizzazione.
+La Commissione prepara una proposta su tali questioni a norma dell’articolo 27 della
+direttiva 98/8/CE per l’adozione di una decisione secondo la procedura di cui
+all’articolo 28, paragrafo 2, della direttiva 98/8/CE.
+5. Se la procedura di cui al paragrafo 4 si conclude con la conferma del rifiuto di una
+seconda o successiva registrazione da parte di uno Stato membro o della Svizzera, lo
+Stato membro che aveva precedentemente registrato il biocida a basso rischio o la
+Svizzera, ove il comitato permanente lo ritenga opportuno, tiene conto di tale rifiuto e
+riesamina la sua registrazione a norma dell’articolo 6 della direttiva 98/8/CE.
+Se tale procedura conferma la registrazione iniziale, lo Stato membro che ha avviato
+la procedura o la Svizzera registra il biocida a basso rischio in questione.
+6. In deroga al paragrafo 1, gli Stati membri o la Svizzera possono rifiutare, nel
+rispetto del trattato, il riconoscimento reciproco delle autorizzazioni concesse per
+prodotti appartenenti ai tipi 15, 17 e 23 di cui all’allegato V della direttiva 98/8/CE,
+purché tale limitazione possa essere giustificata e non ostacoli l’obiettivo del presente
+capitolo.
+Gli Stati membri e la Svizzera si informano reciprocamente e informano la Commissione di qualsiasi decisione adottata al riguardo indicandone le motivazioni.
+3. Accesso al mercato
+Il richiedente indica il suo nome o denominazione commerciale e indirizzo
+sull’etichetta dei biocidi. Ai fini dell’articolo 8 della direttiva 98/8/CE è sufficiente
+che il richiedente abbia un ufficio permanente nell’Unione europea o in Svizzera. Le
+parti concordano che le autorizzazioni e le altre decisioni relative all’applicazione del
+presente capitolo possono essere notificate da parte delle autorità competenti direttamente al richiedente nel territorio dell’altra parte.
+4. Scambio di informazioni
+Conformemente all’articolo 9 dell’accordo, le parti si scambiano in particolare le
+informazioni di cui all’articolo 18 della direttiva 98/8/CE. Le informazioni riservate
+sono definite e trattate a norma dell’articolo 19 della direttiva 98/8/CE.
+5. Clausola di salvaguardia
+Se ha un motivo valido per ritenere che un biocida che esso ha autorizzato, registrato o
+è tenuto ad autorizzare a norma degli articoli 3 o 4 della direttiva 98/8/CE, rappresenti
+un rischio inaccettabile per la salute dell’uomo o degli animali o per l’ambiente, uno
+Stato membro o la Svizzera può limitarne o proibirne provvisoriamente l’uso o la
+vendita nel proprio territorio. Esso informa immediatamente la Commissione, gli altri
+Stati membri e la Svizzera di tale decisione e ne indica i motivi. Una decisione sulla
+questione viene presa entro 90 giorni, secondo la procedura di cui all’articolo 28,
+paragrafo 3. Se la Svizzera contesta la decisione della Commissione, il caso è sottoposto al comitato misto che deciderà i provvedimenti appropriati, tra cui la possibilità
+di convocare una riunione di esperti. Se una soluzione non è raggiunta entro 90 giorni,
+le parti possono sospendere il capitolo sui biocidi in parte o integralmente.
+84
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
+
+0.946.526.81
+
+Il ricorso alla presente clausola di salvaguardia dovrebbe costituire un’eccezione.
+6. Periodo transitorio
+L’articolo 16, paragrafo 1, della direttiva 98/8/CE è applicabile tra le parti con un
+periodo transitorio per la Svizzera fino al 14 maggio 2014.
+
+Dichiarazione della Commissione europea
+Al fine di garantire l’applicazione efficace del capitolo sui biocidi da includere
+nell’allegato 1 dell’accordo, e nella misura in cui la Svizzera abbia adottato l’acquis
+comunitario pertinente o le misure equivalenti a norma del capitolo sui biocidi, la
+Commissione, conformemente alla dichiarazione del Consiglio sulla partecipazione
+svizzera ai comitati28 e all’articolo 100 dell’accordo sullo Spazio economico europeo,
+consulterà gli esperti svizzeri durante le fasi preparatorie delle proposte di misure da
+presentare successivamente al comitato istituito dall’articolo 28 della direttiva
+98/8/CE per assistere la Commissione nell’esercizio dei suoi poteri esecutivi.
+Inoltre la Commissione nota che gli esperti svizzeri sono invitati a partecipare al
+gruppo di esperti delle autorità competenti per i biocidi che assiste la Commissione
+nell’applicazione armonizzata della direttiva 98/8/CE. La Commissione nota inoltre
+che il presidente del comitato istituito a norma dell’articolo 28 della direttiva 98/8/CE
+può, su richiesta di un membro o su propria iniziativa, invitare gli esperti svizzeri ad
+esprimersi su questioni particolari, in particolare nei casi in cui le discussioni
+sull’applicazione degli articoli 4 e 11 della direttiva 98/8/CE abbiano una pertinenza
+diretta per la Svizzera.
+
+28
+
+Dichiarazione relativa alla partecipazione della Svizzera ai comitati, GU L 114 del
+30.4.2002, pag. 429.
+
+85
+
+0.946.526.81
+
+Commercio con l'estero
 
 Allegato 2
 
@@ -5134,11 +4795,12 @@ incontri di coordinamento, partecipazione ad accordi di reciproco riconoscimento
 riunioni di appositi gruppi di lavoro. Le Parti incoraggiano inoltre gli organismi di
 accreditamento a partecipare ad accordi di reciproco riconoscimento.
 
-91
+86
+
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
-
-Commercio con l'estero
 
 B. Sistema per verificare la competenza degli organismi di valutazione
 della conformità
@@ -5179,17 +4841,15 @@ b)
 Altre modalità
 In assenza di sistemi di accreditamento o per altri motivi le autorità responsabili chiedono agli organismi di valutazione della conformità di dimostrare la
 loro competenza in altro modo, ad esempio tramite:
-
-92
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-–
-–
-–
-–
+87
 
 0.946.526.81
+–
+–
+–
+–
+
+Commercio con l'estero
 
 la partecipazione ad accordi regionali o internazionali di reciproco riconoscimento o a sistemi di certificazione;
 periodiche valutazioni dai pari, basate su criteri trasparenti e svolte con le
@@ -5208,6 +4868,9 @@ tali.
 D. Designazione formale
 8. Quando le Parti presentano al Comitato le loro proposte di inclusione degli organismi di valutazione della conformità negli allegati, esse trasmettono, per ciascun
 organismo, le seguenti informazioni:
+
+88
+
 a)
 
 denominazione
@@ -5232,11 +4895,10 @@ f)
 
 mezzi utilizzati per accertare la competenza dell’organismo.
 
-93
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
-
-Commercio con l'estero
 
 Atto finale
 
@@ -5266,11 +4928,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-94
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+89
 
 0.946.526.81
+
+Commercio con l'estero
 
 Dichiarazione comune delle parti contraenti relativa alla revisione
 dell’articolo 4
@@ -5304,19 +4966,21 @@ entrata in vigore.
 Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare
 negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 227 dell’accordo di libero scambio del 1972 e la
+l’aggiornamento del protocollo n. 229 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
-27
+
+29
+
+90
 
 RS 0.632.401.2
 
-95
+Reciproco riconoscimento in materia di valutazione della conformità.
+Acc. con la CE
 
 0.946.526.81
-
-Commercio con l'estero
 
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
@@ -5343,10 +5007,16 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti accordi, per i quali la Svizzera ha ripreso l’acquis comunitario o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’accordo SEE28.
+dell’articolo 100 dell’accordo SEE30.
 
-28
-
-96
+30
 
 FF 1992 IV 481
+
+91
+
+0.946.526.81
+
+92
+
+Commercio con l'estero
