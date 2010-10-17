@@ -4,8 +4,8 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Convention du 11 octobre 1985 portant création de l'Agence multilatérale de garantie des investissements (avec annexes et appendices)"
 lang: "fr"
-version: "2004-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20041008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20041008-fr-pdf-a.pdf"
+version: "2010-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20101018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20101018-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 octobre 19872
 Instrument de ratification déposé par la Suisse le 8 février 1988
 Entrée en vigueur pour la Suisse le 12 avril 1988
 
-(Etat le 10 mai 2005)
+(Etat le 18 octobre 2010)
 
 Préambule
 Les Etats Contractants
@@ -191,7 +191,8 @@ i)
 Dans les 90 jours suivant la date à laquelle la présente Convention entre en
 vigueur pour chaque Etat membre concerné, 10 % du prix de chaque action
 sont versés en numéraire conformément aux dispositions de la section a) de
-l’art. 8 et 10 % supplémentaires sous forme de billets à ordre ou d’effets similaires non négociables, ne portant pas intérêt, que l’Agence encaisse, sur
+l’art. 8 et 10 % supplémentaires sous forme de billets à ordre ou d’effets
+similaires non négociables, ne portant pas intérêt, que l’Agence encaisse, sur
 décision du Conseil d’Administration, pour faire face à ses obligations.
 
 ii)
@@ -236,8 +237,10 @@ a) L’Agence, dès que cela est possible, rembourse aux Etats membres les monta
 versés à la suite d’un appel du capital souscrit, à la condition et pour autant:
 i)
 
-que l’appel ait résulté du versement d’une indemnité due au titre d’une garantie ou d’un contrat de réassurance délivré par l’Agence et que celle-ci ait
-ultérieurement recouvré tout ou partie du montant versé en une monnaie librement utilisable;
+que l’appel ait résulté du versement d’une indemnité due au titre d’une
+garantie ou d’un contrat de réassurance délivré par l’Agence et que celle-ci
+ait ultérieurement recouvré tout ou partie du montant versé en une monnaie
+librement utilisable;
 
 ii)
 
@@ -266,7 +269,8 @@ i)
 Risque de transfert
 le fait que le gouvernement d’accueil ait lui-même apporté toute restriction
 au transfert de sa monnaie hors de son territoire dans une monnaie librement
-utilisable ou dans une autre monnaie jugée acceptable par l’investisseur assuré, y compris le fait que le gouvernement d’accueil n’ait pas donné suite
+utilisable ou dans une autre monnaie jugée acceptable par l’investisseur
+assuré, y compris le fait que le gouvernement d’accueil n’ait pas donné suite
 dans un délai raisonnable à la demande de transfert présentée par ledit investisseur;
 
 ii)
@@ -300,8 +304,8 @@ toute action militaire ou tout trouble civil dans tout territoire du pays
 d’accueil auquel la présente Convention est applicable conformément à
 l’art. 66.
 b) Si l’investisseur et le pays d’accueil le demandent conjointement, le Conseil
-d’Administration, par décision prise à la majorité spéciale, peut étendre la couverture prévue dans le présent article à des risques non commerciaux autres que les
-risques visés dans la section a) ci-dessus, mais en aucun cas aux risques de dévaluation ou de dépréciation du change.
+d’Administration, par décision prise à la majorité spéciale, peut étendre la couverture prévue dans le présent article à des risques non commerciaux autres que les risques visés dans la section a) ci-dessus, mais en aucun cas aux risques de dévaluation
+ou de dépréciation du change.
 c) Les pertes résultant de l’un quelconque des faits énumérés ci-dessous ne sont pas
 couvertes:
 i)
@@ -356,8 +360,11 @@ ii)
 que ledit investissement satisfait à la législation et à la réglementation du
 pays d’accueil;
 
-iii) que ledit investissement est compatible avec les objectifs et les priorités déclarés du pays d’accueil en matière de développement; et
-iv) des conditions offertes aux investissements dans le pays d’accueil et, notamment, de l’existence d’un régime juste et équitable et de protections juridiques.
+iii) que ledit investissement est compatible avec les objectifs et les priorités
+déclarés du pays d’accueil en matière de développement; et
+iv) des conditions offertes aux investissements dans le pays d’accueil et,
+notamment, de l’existence d’un régime juste et équitable et de protections
+juridiques.
 Art. 13
 
 Investisseurs admissibles
@@ -485,8 +492,9 @@ réassurée ait des droits équivalant, en matière de subrogation et d’arbitr
 que l’Agence aurait si elle avait elle-même assuré l’investissement. Les modalités et
 conditions de la réassurance doivent préciser que les recours administratifs sont
 exercés conformément à l’art. 17 avant qu’une indemnité soit payée par l’Agence.
-La subrogation ne peut être opposée au pays d’accueil concerné qu’après que celui-ci a approuvé la réassurance par l’Agence. L’Agence inclut dans les contrats de
-réassurance des dispositions prévoyant que l’entité réassurée doit faire valoir avec
+La subrogation ne peut être opposée au pays d’accueil concerné qu’après que
+celui-ci a approuvé la réassurance par l’Agence. L’Agence inclut dans les contrats
+de réassurance des dispositions prévoyant que l’entité réassurée doit faire valoir avec
 une diligence raisonnable les droits ou créances liés à l’investissement réassuré.
 
 9
@@ -534,8 +542,9 @@ i)
 
 le montant cumulatif maximum des engagements que l’Agence peut prendre
 en application du présent chapitre au titre de toutes les garanties délivrées
-aux investisseurs d’un même Etat membre. Pour déterminer le plafond applicable aux divers Etats membres, le Conseil d’Administration tient dûment
-compte de la part du capital de l’Agence souscrite par l’Etat membre
+aux investisseurs d’un même Etat membre. Pour déterminer le plafond
+applicable aux divers Etats membres, le Conseil d’Administration tient
+dûment compte de la part du capital de l’Agence souscrite par l’Etat membre
 concerné et de la nécessité d’une plus grande souplesse à l’égard des investissements en provenance des Etats membres en développement; et
 
 ii)
@@ -568,7 +577,8 @@ s’emploie à lever les obstacles, dans les Etats membres développés comme
 dans les Etats membres en développement, qui entravent les flux d’investissement vers les Etats membres en développement; et
 
 iii) coordonne son action avec celle des autres organismes s’occupant aussi de la
-promotion des investissements étrangers et en particulier avec celle de la Société Financière Internationale.
+promotion des investissements étrangers et en particulier avec celle de la
+Société Financière Internationale.
 b) De plus, l’Agence:
 i)
 
@@ -578,8 +588,10 @@ d’accueil;
 ii)
 
 s’efforce de conclure avec les Etats membres en développement et, en particulier, avec les pays d’accueil potentiels, des accords en application desquels
-l’Agence bénéficie, pour tout investissement qu’elle a garanti, d’un traitement au moins aussi favorable que celui que l’Etat membre concerné accorde, aux termes d’un accord d’investissement, à l’Etat ou à l’organisme de
-garantie des investissements le plus favorisé; lesdits accords doivent être approuvés par le Conseil d’Administration à la majorité spéciale; et
+l’Agence bénéficie, pour tout investissement qu’elle a garanti, d’un traitement au moins aussi favorable que celui que l’Etat membre concerné
+accorde, aux termes d’un accord d’investissement, à l’Etat ou à l’organisme
+de garantie des investissements le plus favorisé; lesdits accords doivent être
+approuvés par le Conseil d’Administration à la majorité spéciale; et
 
 iii) favorise et facilite la conclusion d’accords, entre ses Etats membres, au sujet
 de la promotion et de la protection des investissements.
@@ -714,10 +726,10 @@ b) Le Conseil d’Administration comprend au moins douze Administrateurs. Le
 Conseil des Gouverneurs peut modifier le nombre des Administrateurs pour tenir
 compte de l’évolution du nombre des Etats membres. Chaque Administrateur peut
 nommer un Administrateur suppléant qui, en cas d’absence ou d’incapacité
-d’exercice de l’Administrateur, a pleins pouvoirs pour agir en ses lieu et place.
-Le Président de la Banque est ex officio le Président du Conseil d’Administration,
-mais il ne peut prendre part aux votes sauf en cas de partage égal des voix, auquel
-cas sa voix est prépondérante.
+d’exercice de l’Administrateur, a pleins pouvoirs pour agir en ses lieu et place. Le
+Président de la Banque est ex officio le Président du Conseil d’Administration, mais
+il ne peut prendre part aux votes sauf en cas de partage égal des voix, auquel cas sa
+voix est prépondérante.
 c) Le Conseil des Gouverneurs fixe la durée du mandat des Administrateurs. Le
 premier Conseil d’Administration est constitué lors de la réunion inaugurale du
 Conseil des Gouverneurs.
@@ -887,7 +899,8 @@ b) Les Administrateurs restent en fonction jusqu’à ce que leurs successeurs s
 élus. Lorsqu’un poste d’Administrateur devient vacant plus de 90 jours avant
 l’expiration du mandat de l’Administrateur qui occupait ledit poste, les Gouverneurs
 ayant élu l’ancien Administrateur élisent un nouvel Administrateur pour la durée du
-mandat restant à courir. Cette élection est effectuée à la majorité des suffrages exprimés. Tant que le poste d’Administrateur reste vacant, le Suppléant de l’ancien
+mandat restant à courir. Cette élection est effectuée à la majorité des suffrages
+exprimés. Tant que le poste d’Administrateur reste vacant, le Suppléant de l’ancien
 Administrateur exerce les pouvoirs dudit Administrateur, à l’exception du pouvoir
 de nommer un Suppléant.
 Art. 42
@@ -926,14 +939,13 @@ Immunités de juridiction
 
 En dehors des cas prévus aux art. 57 et 58, l’Agence ne peut être poursuivie que
 devant un tribunal ayant juridiction sur les territoires d’un Etat membre où elle
-possède un bureau ou bien où elle a nommé un agent chargé de recevoir des
-significations ou sommations. Aucune poursuite ne peut être intentée contre
-l’Agence i) par des Etats membres ou par des personnes agissant pour le compte
-desdits Etats ou faisant valoir des droits cédés par eux ou ii) à propos de questions de
-personnel. Les biens et avoirs de l’Agence, en quelque lieu qu’ils se trouvent et
-quels qu’en soient les détenteurs, sont à l’abri de toutes formes de saisie,
-d’opposition ou d’exécution avant qu’un jugement ou une sentence arbitrale n’ait été
-définitivement rendu contre l’Agence.
+possède un bureau ou bien où elle a nommé un agent chargé de recevoir des significations ou sommations. Aucune poursuite ne peut être intentée contre l’Agence i)
+par des Etats membres ou par des personnes agissant pour le compte desdits Etats ou
+faisant valoir des droits cédés par eux ou ii) à propos de questions de personnel. Les
+biens et avoirs de l’Agence, en quelque lieu qu’ils se trouvent et quels qu’en soient
+les détenteurs, sont à l’abri de toutes formes de saisie, d’opposition ou d’exécution
+avant qu’un jugement ou une sentence arbitrale n’ait été définitivement rendu contre
+l’Agence.
 Art. 45
 
 Avoirs
@@ -1084,9 +1096,8 @@ nouvelles garanties pour une période déterminée.
 b) Dans des circonstances exceptionnelles, le Conseil d’Administration peut suspendre toutes les activités de l’Agence jusqu’au retour d’une situation normale, étant
 entendu que les dispositions nécessaires sont prises pour la protection des intérêts de
 l’Agence et des tiers.
-c) La décision de suspendre les opérations n’a aucun effet sur les obligations incombant aux Etats membres en vertu de la présente Convention ni sur les obligations
-de l’Agence vis-à-vis des titulaires d’une garantie ou d’une police de réassurance ou
-vis-à-vis de tiers.
+c) La décision de suspendre les opérations n’a aucun effet sur les obligations
+incombant aux Etats membres en vertu de la présente Convention ni sur les obligations de l’Agence vis-à-vis des titulaires d’une garantie ou d’une police de réassurance ou vis-à-vis de tiers.
 Art. 55
 
 Dissolution
@@ -1197,8 +1208,8 @@ qu’elle émane d’un Etat membre, d’un Gouverneur ou d’un Administrateur,
 communiquée au Président du Conseil d’Administration, qui en saisit le Conseil
 d’Administration. Si le Conseil d’Administration recommande l’adoption de
 l’amendement proposé, celui-ci est soumis au Conseil des Gouverneurs pour approbation conformément à l’art. 59. Lorsqu’un amendement a été dûment approuvé par
-le Conseil des Gouverneurs, l’Agence en certifie l’acceptation par une communication officielle adressée à tous les Etats membres. Les amendements entrent en vigueur vis-à-vis de tous les Etats membres 90 jours après la date de la communication
-officielle, à moins que le Conseil des Gouverneurs ne spécifie un délai différent.
+le Conseil des Gouverneurs, l’Agence en certifie l’acceptation par une communication officielle adressée à tous les Etats membres. Les amendements entrent en
+vigueur vis-à-vis de tous les Etats membres 90 jours après la date de la communication officielle, à moins que le Conseil des Gouverneurs ne spécifie un délai différent.
 
 23
 
@@ -1239,8 +1250,8 @@ Dépositaire
 
 Les instruments de ratification, d’acceptation ou d’approbation relatifs à la présente
 Convention et aux amendements qui peuvent y être apportés sont déposés auprès de
-la Banque qui agit en qualité de dépositaire de la présente Convention. Le dépositaire fait parvenir des copies certifiées conformes de la présente Convention aux
-Etats membres de la Banque et à la Suisse.
+la Banque qui agit en qualité de dépositaire de la présente Convention. Le dépositaire fait parvenir des copies certifiées conformes de la présente Convention aux Etats
+membres de la Banque et à la Suisse.
 Art. 64
 
 Enregistrement
@@ -1301,12 +1312,10 @@ Révisions périodiques
 a) Le Conseil des Gouverneurs entreprend périodiquement un examen approfondi
 des activités de l’Agence et des résultats qu’elle a obtenus en vue d’adopter toute
 modification nécessaire pour mettre l’Agence mieux à même d’atteindre ses objectifs.
-b) Le premier de ces examens a lieu cinq ans après l’entrée en vigueur de la présente Convention. Le Conseil des Gouverneurs détermine la date des examens
-ultérieurs.
+b) Le premier de ces examens a lieu cinq ans après l’entrée en vigueur de la présente Convention. Le Conseil des Gouverneurs détermine la date des examens ultérieurs.
 Fait à Séoul, le 11 octobre 1985, en un seul exemplaire en langue anglaise, qui sera
 déposé aux archives de la Banque Internationale pour la Reconstruction et le Développement qui a indiqué par sa signature apposée ci-dessus qu’elle acceptait de
 remplir les fonctions dont elle est chargée en vertu de la présente Convention.
-
 (Suivent les signatures)
 
 25
@@ -1325,7 +1334,8 @@ Parrainage
 
 a) Tout Etat membre peut parrainer la garantie d’un investissement que doit (doivent) effectuer un investisseur d’une nationalité quelconque ou des investisseurs
 d’une ou de plusieurs nationalités, quelles qu’elles soient.
-b) Sous réserve des dispositions des sections b) et c) de l’art. 3 de la présente Annexe, chaque Etat membre parrain prend en charge avec les autres Etats membres
+b) Sous réserve des dispositions des sections b) et c) de l’art. 3 de la présente
+Annexe, chaque Etat membre parrain prend en charge avec les autres Etats membres
 parrains les pertes couvertes par les garanties délivrées au titre d’investissements
 parrainés, lorsque et dans la mesure où lesdites pertes ne peuvent être financées par
 les ressources du Fonds Fiduciaire de Parrainage visé dans l’art. 2 de la présente
@@ -1334,7 +1344,8 @@ titre des garanties relatives aux investissements parrainés par ledit Etat memb
 total des engagements maximums pris au titre des garanties relatives aux investissements parrainés par la totalité des Etats membres.
 c) Pour délivrer des garanties en application de la présente Annexe, l’Agence tient
 dûment compte de la mesure dans laquelle il est vraisemblable que l’Etat membre
-parrain sera en mesure de s’acquitter de ses obligations au titre de la présente Annexe et donne la priorité aux investissements coparrainés par les pays d’accueil
+parrain sera en mesure de s’acquitter de ses obligations au titre de la présente
+Annexe et donne la priorité aux investissements coparrainés par les pays d’accueil
 concernés.
 d) L’Agence procède périodiquement à des consultations avec les Etats membres
 parrains au sujet de ses opérations relevant du présent Chapitre.
@@ -1464,7 +1475,8 @@ Art. 3
 Conciliation
 
 a) Si le différend n’est pas réglé par voie de négociation, chacune des parties peut le
-soumettre à arbitrage conformément aux dispositions de l’art. 4 de la présente Annexe, à moins que les parties, par consentement mutuel, n’aient décidé de recourir
+soumettre à arbitrage conformément aux dispositions de l’art. 4 de la présente
+Annexe, à moins que les parties, par consentement mutuel, n’aient décidé de recourir
 d’abord à la procédure de conciliation décrite dans le présent article.
 b) L’accord de recours à la conciliation précise l’objet du différend, les prétentions
 des parties à cet égard et, s’il est connu, le nom du conciliateur désigné d’un commun accord par les parties. Si les parties ne peuvent s’entendre sur le choix d’un
@@ -2187,10 +2199,9 @@ pour un candidat élu ayant déjà recueilli le pourcentage maximum du nombre to
 de voix fixé par le Conseil des Gouverneurs avant que soient prises en compte les
 voix exprimées par lesdits Gouverneurs.
 10. S’agissant de déterminer à partir de quel moment un candidat élu est considéré
-comme ayant déjà reçu le pourcentage maximum des voix, le nombre de voix recueillies par ledit candidat est réputé comprendre en premier lieu les voix exprimées
-par le Gouverneur lui ayant apporté le plus grand nombre de voix, en deuxième lieu
-les voix du Gouverneur lui en ayant apporté le nombre immédiatement inférieur, et
-ainsi de suite jusqu’à ce que ledit pourcentage soit atteint.
+comme ayant déjà reçu le pourcentage maximum des voix, le nombre de voix
+recueillies par ledit candidat est réputé comprendre en premier lieu les voix exprimées par le Gouverneur lui ayant apporté le plus grand nombre de voix, en deuxième lieu les voix du Gouverneur lui en ayant apporté le nombre immédiatement
+inférieur, et ainsi de suite jusqu’à ce que ledit pourcentage soit atteint.
 
 38
 
@@ -2210,7 +2221,7 @@ est réputé avoir été élu par la totalité desdites voix.
 
 Protection des investissements
 
-Champ d’application le 8 octobre 2004
+Champ d’application le 18 octobre 20105
 Etats parties
 
 Ratification
@@ -2221,6 +2232,7 @@ Albanie
 Algérie
 Allemagne
 Angola
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Arménie
@@ -2254,11 +2266,6 @@ Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Danemark
-Dominique
 
 16 juin
 2 mars
@@ -2266,6 +2273,7 @@ Dominique
 22 février
 6 octobre
 19 septembre
+26 septembre
 6 août
 29 novembre
 16 septembre
@@ -2299,11 +2307,8 @@ Dominique
 5 juillet
 7 février
 24 novembre
-19 mars
-7 juin
-6 septembre
-18 août
-2 août
+
+5
 
 40
 
@@ -2315,6 +2320,7 @@ Entrée en vigueur
 1996
 1987
 1989
+2005
 1986
 1990
 1992
@@ -2348,11 +2354,6 @@ Entrée en vigueur
 1990
 1989
 1987
-1993
-1988
-1991
-1987
-1991
 
 16 juin
 10 mars
@@ -2360,6 +2361,7 @@ Entrée en vigueur
 4 juin
 12 avril
 19 septembre
+26 septembre
 12 avril
 11 février
 5 décembre
@@ -2393,11 +2395,6 @@ Entrée en vigueur
 16 octobre
 7 février
 12 avril
-8 février
-7 juin
-19 mars
-12 avril
-7 octobre
 
 2003
 1994
@@ -2405,6 +2402,7 @@ Entrée en vigueur
 1996
 1988
 1989
+2005
 1988
 1992
 1995
@@ -2438,11 +2436,10 @@ Entrée en vigueur
 1991
 1989
 1988
-1994
-1988
-1993
-1988
-1991
+
+RO 2005 2103 et 2010 4949.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.975.1
 
@@ -2452,6 +2449,12 @@ Etats parties
 
 Ratification
 
+Costa Rica
+Côte d’Ivoire
+Croatie
+Danemark
+Djibouti
+Dominique
 Egypte
 El Salvador
 Emirats arabes unis
@@ -2473,6 +2476,7 @@ Grenade
 Guatemala
 Guinée
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -2480,6 +2484,7 @@ Hongrie
 Inde
 Indonésie
 Iran
+Iraq
 Irlande
 Islande
 Israël
@@ -2490,15 +2495,13 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
-Laos
-Lesotho
-Lettonie
-Liban
-Libye
-Lituanie
-Luxembourg
 
+19 mars
+7 juin
+6 septembre
+18 août
+12 janvier
+2 août
 21 septembre
 17 juin
 20 octobre
@@ -2520,6 +2523,7 @@ Luxembourg
 10 juillet
 19 novembre
 17 juin
+12 juillet
 18 janvier
 11 décembre
 30 juin
@@ -2527,6 +2531,7 @@ Luxembourg
 20 septembre
 26 septembre
 15 décembre
+6 octobre
 5 juillet
 24 juillet
 21 mai
@@ -2537,17 +2542,15 @@ Luxembourg
 18 septembre
 28 novembre
 28 septembre
-6 juillet
-5 avril
-30 janvier
-29 septembre
-7 juin
-19 février
-22 septembre
-4 juin
 
 Entrée en vigueur
 
+1993
+1988
+1991
+1987
+2007
+1991
 1987
 1991
 1993
@@ -2569,6 +2572,7 @@ Entrée en vigueur
 1996
 1993
 1992
+2006
 1989
 1996
 1992
@@ -2576,6 +2580,7 @@ Entrée en vigueur
 1993
 1986
 2003
+2008
 1989
 1998
 1992
@@ -2586,15 +2591,13 @@ Entrée en vigueur
 1992
 1988
 1992
-1987
-2000
-1987
-1993
-1994
-1992
-1992
-1991
 
+8 février
+7 juin
+19 mars
+12 avril
+12 janvier
+7 octobre
 12 avril
 20 décembre
 20 octobre
@@ -2616,6 +2619,7 @@ Entrée en vigueur
 11 juillet
 5 octobre
 27 octobre
+12 juillet
 18 janvier
 11 décembre
 30 juin
@@ -2623,6 +2627,7 @@ Entrée en vigueur
 6 janvier
 12 avril
 15 décembre
+6 octobre
 27 octobre
 25 septembre
 21 mai
@@ -2633,15 +2638,13 @@ Entrée en vigueur
 12 août
 28 novembre
 21 septembre
-12 avril
-5 avril
-12 avril
-21 août
-19 octobre
-5 avril
-8 juin
-29 août
 
+1994
+1988
+1993
+1988
+2007
+1991
 1988
 1991
 1993
@@ -2663,6 +2666,7 @@ Entrée en vigueur
 1996
 1995
 1994
+2006
 1989
 1996
 1992
@@ -2670,6 +2674,7 @@ Entrée en vigueur
 1994
 1988
 2003
+2008
 1989
 1998
 1992
@@ -2680,14 +2685,6 @@ Entrée en vigueur
 1993
 1988
 1993
-1988
-2000
-1988
-1998
-1994
-1993
-1993
-1991
 41
 
 0.975.1
@@ -2698,24 +2695,38 @@ Etats parties
 
 Ratification
 
+Kosovo
+Koweït
+Laos
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Lituanie
+Luxembourg
 Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
 Maurice
 Mauritanie
+Mexique
 Micronésie
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
 Nicaragua
 Nigéria
 Norvège
+Nouvelle-Zélande
 Oman
 Ouganda
 Ouzbékistan
@@ -2730,39 +2741,39 @@ Aruba
 Pérou
 Philippines
 Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni*
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Samoa
-Sénégal
 
+29 juin
+6 juillet
+5 avril
+30 janvier
+29 septembre
+7 juin
+12 avril
+19 février
+22 septembre
+4 juin
 6 septembre
 8 juin
 2 août
 14 mai
+19 mai
 5 octobre
 13 février
 16 septembre
 19 octobre
 8 octobre
+1er juillet
 11 août
 22 septembre
 6 janvier
+18 janvier
 30 novembre
 25 septembre
 23 septembre
 13 avril
 8 mars
 3 juillet
+22 avril
 24 janvier
 18 mai
 24 septembre
@@ -2777,43 +2788,43 @@ Sénégal
 5 juin
 22 novembre
 28 décembre
-6 juin
-27 juin
-8 septembre
-19 novembre
-20 septembre
-22 juin
-12 avril
-29 décembre
-27 octobre
-25 juillet
-16 septembre
-8 juin
-17 mars
-10 mars
 
 42
 
 Entrée en vigueur
 
+2009
+1987
+2000
+1987
+1993
+1994
+2007
+1992
+1992
+1991
 1991
 1988
 1991
 1987
+2005
 1990
 1990
 1992
 1990
 1991
+2009
 1993
 1992
 1992
+2007
 1993
 1990
 1993
 1992
 1988
 1989
+2008
 1989
 1992
 1992
@@ -2828,39 +2839,39 @@ Entrée en vigueur
 1991
 1993
 1989
-1988
-1996
-2000
-1996
-1990
-1992
-1988
-1992
-1989
-1988
-1999
-1990
-1987
-1987
 
+29 juin
+12 avril
+5 avril
+12 avril
+21 août
+19 octobre
+12 avril
+5 avril
+8 juin
+29 août
 19 mars
 8 juin
 6 décembre
 12 avril
+19 mai
 22 octobre
 12 septembre
 17 septembre
 28 décembre
 8 septembre
+1er juillet
 11 août
 9 juin
 21 janvier
+18 janvier
 23 novembre
 25 septembre
 9 février
 12 juin
 12 avril
 9 août
+22 avril
 24 janvier
 10 juin
 4 novembre
@@ -2875,67 +2886,53 @@ Entrée en vigueur
 2 décembre
 8 février
 29 juin
-6 juin
-22 octobre
-8 septembre
-7 mars
-1er janvier
-10 septembre
-12 avril
-29 décembre
-27 septembre
-25 juillet
-21 septembre
-10 septembre
-12 avril
-12 avril
 
-1993
+2009
 1988
-1991
-1988
-1992
-1990
-1992
-1990
-1992
-1993
-1993
-1999
-1994
-1990
-1994
-1992
-1988
-1989
-1989
-1992
-1993
-1988
-1997
-1997
-1991
-1992
-1988
-1988
-1988
-1991
-1994
-1990
-1988
-1996
 2000
-1997
+1988
+1998
+1994
+2007
 1993
-1992
+1993
+1991
+1993
 1988
-1992
-2002
+1991
 1988
-1999
+2005
+1992
 1990
+1992
+1990
+1992
+2009
+1993
+1993
+1999
+2007
+1994
+1990
+1994
+1992
+1988
+1989
+2008
+1989
+1992
+1993
+1988
+1997
+1997
+1991
+1992
 1988
 1988
+1988
+1991
+1994
+1990
 
 0.975.1
 
@@ -2945,7 +2942,22 @@ Etats parties
 
 Ratification
 
-Serbie-et-Monténégro
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -2974,9 +2986,22 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
-Zambie
-Zimbabwe
 
+6 juin
+27 juin
+8 septembre
+19 novembre
+20 septembre
+22 juin
+12 avril
+29 décembre
+27 octobre
+25 juillet
+16 septembre
+8 juin
+27 octobre
+17 mars
+10 mars
 6 septembre
 20 août
 7 mai
@@ -3006,13 +3031,24 @@ Zimbabwe
 30 novembre
 4 avril
 10 janvier
-6 juin
-2 avril
-
-*
 
 Entrée en vigueur
 
+1988
+1996
+2000
+1996
+1990
+1992
+1988
+1992
+1989
+1988
+1999
+1990
+2005
+1987
+1987
 1991
 1992
 1996
@@ -3042,9 +3078,22 @@ Entrée en vigueur
 1993
 1994
 1990
-1988
-1992
 
+6 juin
+22 octobre
+8 septembre
+7 mars
+1er janvier
+10 septembre
+12 avril
+29 décembre
+27 septembre
+25 juillet
+21 septembre
+10 septembre
+27 octobre
+12 avril
+12 avril
 19 mars
 15 septembre
 20 juin
@@ -3074,9 +3123,22 @@ Entrée en vigueur
 9 mai
 5 octobre
 12 mars
-6 juin
-10 avril
 
+1988
+1996
+2000
+1997
+1993
+1992
+1988
+1992
+2002
+1988
+1999
+1990
+2005
+1988
+1988
 1993
 1992
 1996
@@ -3106,22 +3168,32 @@ Entrée en vigueur
 1994
 1994
 1996
-1988
-1992
-
-Déclaration, voir ci-après.
-
-Déclaration
-Royaume-Uni
-L’accord ne s’applique pas aux territoires suivants: Ascension, Bermudes, Territoire
-britannique de l’Océan Indien, Géorgie du Sud et Sandwich du Sud, Tristan da
-Cunha, Terre antarctique britannique, zones de souveraineté du Royaume-Uni
-d’Akrotiri et Dhekelia dans l’Ile de Chypre.
 
 43
 
 0.975.1
 
+Protection des investissements
+
+Etats parties
+
+Ratification
+
+Zambie
+Zimbabwe
+
+6 juin
+2 avril
+
 44
 
-Protection des investissements
+Entrée en vigueur
+
+1988
+1992
+
+6 juin
+10 avril
+
+1988
+1992
