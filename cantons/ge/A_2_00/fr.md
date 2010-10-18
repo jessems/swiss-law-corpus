@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176714/fr"
+version: "2010-10-19"
+source: "https://www.lexfind.ch/tolv/176716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ Art. 16(75) Autorités compétentes pour le décerner
 1 Sont compétents pour décerner des mandats d’amener contre celui qui est soupçonné d’un crime ou d’un délit :
 a) le procureur général;
 b) le juge d’instruction;
-c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l'environnement (125);
+c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (125);
 d) le chef de la police et les officiers de police désignés par la loi.
 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
 Art. 17(75) Mandat d’arrêt
@@ -716,9 +716,9 @@ prud’hommes (juridiction du travail).
 
 Titre IXA(114) Cour des comptes
 Art. 141 (114) Cour des comptes
-1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public et des organismes subventionnés est confié à une Cour des comptes.
-Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil
-d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
+1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de
+l’Assemblée constituante, est confié à une Cour des comptes.(126) Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant
+comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
 2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire.
 3 Sont éligibles à la Cour des comptes les électeurs (aa) jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi.
 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté
@@ -1135,6 +1135,9 @@ adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteur
 délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas
 enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120)
 5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123)
+6 Les dispositions transitoires relatives aux juridictions de la loi sur l’organisation judiciaire, du 26 septembre 2010, dans leur teneur à cette date, peuvent prévoir l’élection des
+magistrats du pouvoir judiciaire par le Grand Conseil, respectivement leur maintien ou leur transfert de plein droit dans une juridiction, en dérogation au principe constitutionnel de
+l’élection par le Conseil général.(127)
 
 RSG
 
@@ -1689,6 +1692,8 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5;
 a. : 48/3
 125. n.t. : rectification selon 7C/1, B 2 05 (16/1c)
+126. n.t. : 141/1 phr. 1
+127. n. : 182/6
 
 21.05.2006
 24.09.2006
@@ -1717,5 +1722,9 @@ a. : 48/3
 01.01.2010
 
 18.05.2010
+26.09.2010
+26.09.2010
 
 18.05.2010
+19.10.2010
+19.10.2010
