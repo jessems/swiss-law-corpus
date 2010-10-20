@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171410/fr"
+version: "2010-10-21"
+source: "https://www.lexfind.ch/tolv/171411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -23,8 +23,7 @@ du 25 novembre 1987 (a)
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 42, alinéa 2, et 44, de la loi fédérale sur les substances explosibles, du 25 mars 1977;
 vu l'ordonnance sur les substances explosibles, du 27 novembre 2000 (ci‑après : l’ordonnance); (5)
-vu l’article 151 de la loi sur les constructions et les installations diverses, du 14 avril 1988; (1)
-vu l’article 37, alinéa 1, chiffres 7 et 11, de la loi pénale genevoise, du 20 septembre 1941,
+vu l’article 151 de la loi sur les constructions et les installations diverses, du 14 avril 1988, (1)
 arrête :
 
 Titre I Compétences
@@ -72,37 +71,54 @@ Vente aux mineurs
 2 Le vendeur est tenu d’exercer un contrôle sur l’âge des acheteurs mineurs. Il est responsable de l’observation des dispositions qui précèdent.
 
 Chapitre III Engins pyrotechniques
-Art. 7 (5) Catégories d’engins pyrotechniques
+Art. 7 (7) Catégories d’engins pyrotechniques
 Les engins pyrotechniques sont classifiés conformément aux dispositions de l'annexe 1 de l'ordonnance et comprennent :
-a) Les engins pyrotechniques à des fins professionnelles :
-1° Catégorie G1
-Les engins pyrotechniques servant à des fins industrielles, techniques ou agricoles qui, suivant leur structure et les modes d'emploi les accompagnant, garantissent une
-manipulation sûre et une utilisation sans danger;
-2° Catégorie G2
-Les engins pyrotechniques semblables à ceux de la catégorie G1 qui, suivant leurs caractéristiques ou leur contenu en explosif exigent toutefois des connaissances
-particulières, notamment en ce qui concerne leur manipulation et les mesures de sécurité;
-3° Catégorie G3
-Cartouches et douilles industrielles contenant une charge propulsive qui initie un travail mécanique.
-b) Les engins pyrotechniques à des fins de divertissement :
-1° Catégorie I (jouets pyrotechniques)
-Les engins qui contiennent un élément pyrotechnique de très faible dangerosité, y compris ceux prévus pour une utilisation dans des bâtiments, tels que poudre, allumettes,
-flammes, torches de Bengale, chandelles surprises, pois fulminants, torches en cire, en paraffine ou en résine, moyens propulseurs pour jouets à réaction, amorces, amorces
-à anneaux, amorces en rubans, bombes de table et cigarettes mitrailleuses;
-2° Catégorie II (faible dangerosité)
-Les pièces d'artifice de faible dangerosité destinées à une utilisation à ciel ouvert, dans un petit secteur;
-3° Catégorie III (dangerosité modérée)
-Les pièces d'artifice présentant une dangerosité modérée destinée à une utilisation à ciel ouvert, dans un large secteur;
-4° Catégorie IV (dangerosité élevée)
-Les pièces d'artifice présentant une dangerosité élevée, qui ne peuvent pas être tenues dans le commerce de détail.
-Art. 8 (5) Permis d'acquisition pour engins pyrotechniques et surveillance
-1 Seule l'acquisition d'engins pyrotechniques de la catégorie G2, visée à l'article 7, lettre a, chiffre 2, est soumise à un permis (art. 47, al. 1, de l’ordonnance).
+a) les engins pyrotechniques destinés à des fins professionnelles :
+1° Catégorie T1 :
+les engins pyrotechniques destinés à être utilisés sur scène, à l'intérieur ou à l'extérieur, y compris dans les productions cinématographiques et télévisuelles, ou à une
+utilisation analogue et qui présentent un risque faible,
+2° Catégorie T2 :
+les engins pyrotechniques destinés à être utilisés uniquement par des personnes ayant des connaissances particulières, sur scène, à l'intérieur ou à l'extérieur, y compris
+dans les productions cinématographiques et télévisuelles, ou à une utilisation analogue,
+3° Catégorie P1 :
+les engins pyrotechniques autres que les pièces d'artifice et les engins pyrotechniques destinés à être utilisés sur scène, qui présentent un risque faible,
+4° Catégorie P2 :
+les engins pyrotechniques autres que les pièces d'artifice et les engins pyrotechniques destinés à être utilisés sur scène, qui sont destinés à être manipulés ou utilisés
+uniquement par des personnes ayant des connaissances particulières,
+5° Catégorie P3 :
+les cartouches et douilles industrielles contenant une charge propulsive qui initie un travail mécanique;
+b) les pièces d'artifice de divertissement :
+1° Catégorie 1 :
+les pièces d'artifice qui présentent un risque très faible et un niveau sonore négligeable et sont destinées à être utilisées dans des espaces confinés, y compris les pièces
+d'artifice destinées à être utilisées à l'intérieur d'immeubles d'habitation,
+2° Catégorie 2 :
+les pièces d'artifice qui présentent un risque faible et un faible niveau sonore et sont destinées à être utilisées à l'air libre, dans des zones confinées,
+3° Catégorie 3 :
+les pièces d'artifice qui présentent un risque moyen lorsqu'elles sont utilisées conformément à leur destination, qui sont destinées à être utilisées à l'air libre, dans de grands
+espaces ouverts, et dont le niveau sonore n'est pas dangereux pour la santé humaine,
+4° Catégorie 4 :
+les pièces d'artifice qui présentent un risque élevé même lorsqu'elles sont utilisées conformément à leur destination, qui sont destinées à être utilisées uniquement par des
 
-2 Le département est compétent pour délivrer les permis d'acquisition d'engins pyrotechniques de la catégorie G2 et pour surveiller leur utilisation.
-3 Il contrôle également la vente au détail des engins pyrotechniques de divertissement visés à l'article 7, lettre b.
+personnes ayant des connaissances particulières (normalement désignées par l'expression « pièces d'artifice à usage professionnel ») et dont le niveau sonore n'est pas
+dangereux pour la santé humaine.
+Art. 8 (7) Permis d'acquisition pour engins pyrotechniques
+1 Un permis est requis pour l'acquisition d'engins pyrotechniques des catégories T2, P2 et 4.
+2 Le département est compétent pour délivrer les permis d'acquisition d'engins pyrotechniques des catégories T2, P2 et 4. Il exerce cette tâche par l'intermédiaire de la police
+cantonale.
+Art. 8A (7) Police cantonale
+1 La police cantonale est, sauf disposition contraire du présent règlement, l'autorité cantonale compétente au sens de la législation fédérale sur les substances explosibles.
+2 Elle est notamment compétente pour :
+a) statuer en matière de délivrance de permis d'acquisition d'explosifs, de moyens d'allumage, d'engins pyrotechniques et de pièces d'artifice;
+b) statuer en matière de délivrance d'autorisations de vente de pièces d'artifice;
+c) assurer la surveillance et le contrôle des commerces de substances explosibles;
+d) ordonner la mise sous séquestre de substances explosibles sous réserve des compétences des autorités pénales.
+Art. 8B (7) Importation de pièces d'artifice
+Peuvent être importés sans autorisation dans le trafic touristique les pièces d'artifice des catégories 1 à 3 jusqu'à un poids total brut de 2,5 kilogrammes, à l'exception des pièces
+d'artifice détonant au sol.
 Art. 9 Conditions de vente, restrictions et stockage (5)
-1 Les engins pyrotechniques de divertissement doivent être munis d'un mode d'emploi rédigé en français. (5)
+1 Les pièces d'artifice doivent être munies d'un mode d'emploi rédigé en français. (7)
 2 Il est interdit de faire le commerce de pièces d’artifice détonant au sol.
-3 La vente des engins pyrotechniques de divertissement est interdite :
+3 La vente de pièces d'artifice est interdite : (7)
 a) à l’intérieur de locaux dont la surface accessible au public est supérieure à 400 m 2 de plancher;
 b) à l’intérieur de galeries marchandes;
 c) à l’intérieur de parkings souterrains;
@@ -119,34 +135,37 @@ c) jusqu'à 300 kg, dans un local ayant une résistance au feu EI 60 (porte EI 3
 7 A l'extérieur, la quantité stockée ne doit en aucun cas dépasser 2 000 kg, poids brut. La marchandise doit être entreposée dans un container fermé convenablement, afin d'éviter le
 vol ou la mainmise de tiers non autorisés, et placé à une distance suffisante d'un site à risque d'incendie. Un périmètre de sécurité doit être aménagé alentour (10 m minimum jusqu'à
 1 000 kg de stockage et 20 m minimum au-delà de 1 000 kg de stockage).(5)
-8 Les surveillants responsables et le personnel désignés pour la vente d'engins pyrotechniques doivent avoir 18 ans révolus. Ils doivent être expérimentés dans le maniement de
-substances explosibles, connaître les prescriptions légales et être formés pour prendre les mesures de sécurité nécessaire en cas d'explosion ou d'incendie.(5)
-Art. 10(5) Interdiction de vente aux mineurs
+8 Les surveillants responsables et le personnel désignés pour la vente des pièces d'artifice doivent avoir 18 ans révolus. Ils doivent être expérimentés dans le maniement de
+substances explosibles, connaître les prescriptions légales et être formés pour prendre les mesures de sécurité nécessaires en cas d'explosion ou d'incendie.(7)
+9 Les pièces d'artifice doivent être munies d'un numéro d'identification CH. (7)
+Art. 10(5) Pièces d'artifice – Interdiction de vente (7)
 1 Il est interdit :
-a) de vendre ou de remettre des engins pyrotechniques de la catégorie II à des mineurs de moins de 12 ans;
-b) de vendre ou de remettre des engins pyrotechniques de la catégorie III à des mineurs de moins de 18 ans.
+a) de vendre ou de remettre des pièces d'artifice de la catégorie 1 à des personnes de moins de 12 ans;
+b) de vendre ou de remettre des pièces d'artifice de la catégorie 2 à des personnes de moins de 16 ans;
+c) de vendre ou de remettre des pièces d'artifice de la catégorie 3 à des personnes de moins de 18 ans;
+d) de faire le commerce de détail de pièces d'artifice de la catégorie 4. (7)
 2 Les surveillants responsables et le personnel désignés pour la vente sont tenus d'exercer un contrôle de l'âge des acheteurs. Ils sont responsables de l'observation des dispositions
 du présent règlement.
-Art. 11(5) Période de vente des pièces d’artifice
-La vente d'engins pyrotechniques des catégories II et III est autorisée du 1 er juillet au 1 er août. En dehors de cette période, des autorisations exceptionnelles peuvent être octroyées par
-le département.
-Art. 12(5) Période d’emploi de pièces d’artifice en général
-1 L'emploi d'engins pyrotechniques des catégories II et III est interdit en dehors de la fête du 1 er août. Toutefois, le département peut autoriser l'emploi de ces engins à l'occasion
-d'autres fêtes nationales, commémoratives, ou autres.
-2 L'emploi d'engins pyrotechniques de la catégorie IV est interdit. Toutefois, le département peut autoriser l'emploi de ces engins à l'occasion de fêtes nationales, commémoratives, ou
-autres.
-Art. 13(5) Autres engins pyrotechniques de divertissement
-La vente et l'emploi d'engins pyrotechniques de divertissement de la catégorie I ne sont pas soumis aux restrictions prévues aux articles 11 et 12.
-Art. 14 Conditions d’emploi et restrictions
-1 L'utilisation d'engins pyrotechniques des catégories II et III ne peut avoir lieu qu'en plein air. (5)
-2 Il est interdit d'allumer : (5)
-a) des feux d’artifice et des flammes de Bengale à proximité de personnes et d’immeubles;
-b) des pièces d’artifice détonantes dans des quartiers d’habitation;
-c) des pièces d’artifice détonant au sol;
-d) à des fins de divertissement, des engins pyrotechniques des catégories G1 à G3, au sens de l'article 7, lettre a. (5)
-Art. 15 Autres conditions et restrictions
-Le Conseil d’Etat peut en tout temps soumettre le commerce de détail des engins pyrotechniques de divertissement à d’autres conditions. Il peut également interdire la vente et
-l’utilisation de certaines pièces d’artifice et d’autres engins pyrotechniques de divertissement.
+Art. 11(7) Période de vente des pièces d’artifice
+La vente de pièces d'artifice des catégories 2 et 3 est autorisée du 1 er juillet au 1 er août. En dehors de cette période, des autorisations exceptionnelles peuvent être octroyées par le
+département.
+Art. 12(7) Période d'emploi des pièces d'artifice
+1 L'emploi de pièces d'artifice des catégories 2 et 3 est interdit en dehors de la fête du 1 er Août. Le département peut autoriser l'emploi de ces engins à l'occasion d'autres fêtes
+nationales, commémoratives ou autres.
+2 L'emploi de pièces d'artifice de la catégorie 4 est interdit. Le département peut toutefois autoriser l'emploi de ces pièces à l'occasion de fêtes nationales, commémoratives ou autres.
+Les pièces d'artifice de la catégorie 4 ne peuvent être utilisées que par des personnes ayant des connaissances particulières.
+Art. 13(7) Autres pièces d'artifice
+La vente et l'emploi de pièces d'artifice de la catégorie 1 ne sont pas soumis aux restrictions prévues aux articles 11 et 12.
+Art. 14(7) Conditions d’emploi et restrictions
+1 L'utilisation de pièces d'artifice des catégories 2 et 3 ne peut avoir lieu qu'en plein air.
+2 Il est interdit d'allumer :
+a) des pièces d'artifice et des flammes de Bengale à proximité de personnes;
+b) des pièces d'artifice détonantes dans des quartiers d'habitation;
+c) des pièces d'artifice détonant au sol;
+d) à des fins de divertissement, des engins pyrotechniques des catégories T et P ainsi que d'autres substances explosibles.
+Art. 15(7) Autres conditions et restrictions
+Le Conseil d'Etat peut en tout temps soumettre le commerce de détail des pièces d'artifice et des engins pyrotechniques à d'autres conditions. Il peut également interdire la vente et
+l'utilisation de certaines pièces d'artifice.
 
 Chapitre IV Emoluments
 Art. 16 Tarif
@@ -184,7 +203,6 @@ par le droit fédéral, passibles des arrêts et de l’amende, ou de l’une de
 Chapitre II(3) Dispositions finales
 Art. 42 Clause abrogatoire
 Le règlement concernant les substances explosibles ou facilement inflammables, du 8 septembre 1942, est abrogé.
-
 Art. 43 Entrée en vigueur
 Le présent règlement entre en vigueur après son approbation par le Conseil fédéral.
 
@@ -220,8 +238,10 @@ Entrée en vigueur
 26.04.2007
 
 18.05.2010
+13.10.2010
 
 18.05.2010
+21.10.2010
 
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
@@ -233,3 +253,6 @@ a. : titre III, 17-39, 40, 44
 5. n. : 9/3f, 9/5, 9/6, 9/7, 9/8, 16/e;
 n.t. : intitulé du règlement, 2° cons., 3/1, 7, 8, 9 (note), 9/1, 9/3d, 9/4, 10, 11, 12, 13, 14/1, 14/2 phr. 1, 14/2d, 16/b, 16/c
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 3/1, 5/1, 5/2)
+5. n. : 8A, 8B, 9/9;
+n.t. : 7, 8, 9/1, 9/3 phr. 1, 9/8, 10 (note), 10/1, 11, 12, 13, 14, 15;
+a. : 4°cons.
