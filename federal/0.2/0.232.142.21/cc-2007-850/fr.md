@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Règlement d'exécution du 7 décembre 2006 de la convention sur le brevet européen (RE CBE 2000) (avec R relatif aux taxes)"
 short: "RE CBE 2000"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20100401-fr-pdf-a.pdf"
+version: "2010-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20101026/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20101026-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ de la convention sur le brevet européen
 Approuvé par le Conseil d’administration le 7 décembre 2006
 Entré en vigueur pour la Suisse le 13 décembre 2007
 
-(Etat le 1er avril 2010)
+(Etat le 26 octobre 2010)
 
 Première partie
 Dispositions générales et institutionnelles
@@ -412,7 +412,7 @@ notification visée au par. 3 ni des erreurs dont elle pourrait être entachée.
 
 8
 
-Nouvelle teneur selon l'art. 1 ch. 1 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 1 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -823,12 +823,14 @@ a)
 
 5
 
-la demande divisionnaire soit déposée avant l’expiration d’un délai de vingtquatre mois à compter de la première notification de la division d’examen
-relative à la demande la plus ancienne pour laquelle une notification a été
-émise; ou que
+la demande divisionnaire soit déposée avant l’expiration d’un délai de vingtquatre mois à compter de la première notification émise par la division
+d’examen conformément à l’art. 94, par. 3 et à la règle 71, par. 1 et 2, ou
+conformément à la règle 71, par. 3, relative à la demande la plus ancienne
+pour laquelle une notification a été émise; ou que
 
-Nouvelle teneur selon l'art. 1 ch. 1 de la D du 25 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 471).
+Nouvelle teneur selon l'art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
+26 oct. 2010 (RO 2010 5923). Voir aussi les disp. fin. de cette modification, à la fin du
+présent texte.
 
 15
 
@@ -837,10 +839,9 @@ b)
 
 Propriété industrielle
 
-la demande divisionnaire soit déposée avant l’expiration d’un délai de vingtquatre mois à compter de toute notification dans laquelle la division
-d’examen a objecté que la demande antérieure ne satisfait pas aux exigences
-de l’art. 82, pour autant qu’elle ait soulevé cette objection particulière pour
-la première fois.
+la demande divisionnaire soit déposée avant l’expiration d’un délai de vingtquatre mois à compter de toute notification dans laquelle la division d’examen a objecté que la demande antérieure ne satisfait pas aux exigences de
+l’art. 82, pour autant qu’elle ait soulevé cette objection particulière pour la
+première fois.
 
 (2)6 Une demande divisionnaire doit être déposée dans la langue de la procédure de
 la demande antérieure. Elle peut être déposée dans la langue de la demande antérieure si cette dernière n’a pas été rédigée dans une langue officielle de l’Office
@@ -885,9 +886,9 @@ acquittées pour cette demande sont remboursées.
 
 16
 
-Nouvelle teneur selon l'art. 1 ch. 1 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 471).
-Nouvelle teneur selon l'art. 1 ch. 2 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 2 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -946,9 +947,9 @@ la description et, le cas échéant, les dessins.
 8
 9
 
-Nouvelle teneur selon l'art. 1 ch. 3 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 3 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 ch. 4 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 4 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 17
@@ -1213,7 +1214,7 @@ f)
 
 Les éléments d’une même figure doivent être proportionnés les uns par rapport aux autres, à moins qu’une différence de proportion ne soit indispensable pour la clarté de la figure.
 
-Nouvelle teneur selon l'art. 1 ch. 1 de la D du 6 mars 2008 (RO 2008 1745).
+Nouvelle teneur selon l'art. 1 par. 1 de la D du 6 mars 2008 (RO 2008 1745).
 
 21
 
@@ -1329,7 +1330,7 @@ réunies de façon à pouvoir être facilement feuilletées et aisément sépar�
 à nouveau.
 11
 
-Nouvelle teneur selon l'art. 1 ch. 5 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 23
@@ -1387,7 +1388,7 @@ demande de brevet européen.
 
 24
 
-Nouvelle teneur selon l'art. 1 ch. 5 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -1436,7 +1437,7 @@ droits en vertu de l’art. 122, une taxe annuelle:
 
 13
 
-Nouvelle teneur selon l'art. 1 ch. 6 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 6 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 25
@@ -1676,7 +1677,7 @@ h)
 
 le cas échéant, s’il est satisfait aux exigences de l’art. 133, par. 2;
 
-Nouvelle teneur selon l'art. 1 ch. 2 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 471).
 
 29
@@ -1737,7 +1738,7 @@ de la demande de brevet européen.
 
 30
 
-Nouvelle teneur selon l'art. 1 ch. 7 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 7 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -1786,9 +1787,9 @@ déclaration indiquant les éléments qui doivent faire l’objet de la recherch
 16
 17
 
-Introduite par l'art. 1 ch. 1 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
+Introduite par l'art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
-Nouvelle teneur selon l'art. 1 ch. 2 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
@@ -1844,7 +1845,7 @@ avec le rapport de recherche.
 
 32
 
-Nouvelle teneur selon l'art. 1 ch. 3 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 3 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 
 Conv. sur le brevet européen - R d'ex.
@@ -1894,7 +1895,7 @@ et de la règle 70bis, par. 1.
 
 19
 
-Nouvelle teneur selon l'art. 1 ch. 4 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 4 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 
 33
@@ -1941,7 +1942,7 @@ retirée.
 
 34
 
-Introduite par l'art. 1 ch. 5 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
+Introduite par l'art. 1 par. 5 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 
 Conv. sur le brevet européen - R d'ex.
@@ -1993,12 +1994,12 @@ demande de brevet européen est réputée retirée.
 23
 24
 
-Nouvelle teneur selon l'art. 1 ch. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 ch. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 ch. 2 de la D du 6 mars 2008 (RO 2008 1745).
-Nouvelle teneur selon l'art. 1 ch. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 2 de la D du 6 mars 2008 (RO 2008 1745).
+Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 35
@@ -2052,9 +2053,9 @@ d’administration.
 
 36
 
-Nouvelle teneur selon l'art. 1 ch. 10 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 10 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 ch. 9 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 9 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -2212,7 +2213,7 @@ présentée dans un délai de deux mois à compter de la notification de l’Off
 
 27
 
-Nouvelle teneur selon l'art. 1 ch. 12 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 12 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 39
@@ -2328,7 +2329,7 @@ e)
 
 si le requérant a constitué un mandataire, les indications concernant le mandataire telles que prévues à la règle 41, par. 2 d).
 
-Nouvelle teneur selon l'art. 1 ch. 13 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 13 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 41
@@ -2383,7 +2384,7 @@ rejette la requête.
 
 42
 
-Nouvelle teneur selon l'art. 1 ch. 14 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 14 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -3134,7 +3135,7 @@ en vertu du par. 1.
 
 30
 
-Nouvelle teneur selon l'art. 1 ch. 6 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 6 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 
 55
@@ -3187,7 +3188,7 @@ d’autres Etats désignés.
 
 56
 
-Nouvelle teneur selon l'art. 1 ch. 7 de la D du 25 mars 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 7 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du
 présent texte.
 
@@ -3687,9 +3688,9 @@ les motifs qui ont conduit à sa radiation n’existent plus.
 
 64
 
-Nouvelle teneur selon l'art. 1 ch. 15 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 15 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 ch. 16 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 16 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -3862,12 +3863,12 @@ réputée retirée.
 38
 39
 
-Nouvelle teneur selon l'art. 1 ch. 18 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 18 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 RS 0.232.141.1
-Nouvelle teneur selon l'art. 1 ch. 19 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 19 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
-Nouvelle teneur selon l'art. 1 ch. 1 de la D du 27 oct. 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 1 de la D du 27 oct. 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 1243).
 
 67
@@ -3919,8 +3920,8 @@ applicable.
 
 68
 
-Nouvelle teneur selon l'art. 1 ch. 3 de la D du 6 mars 2008 (RO 2008 1745).
-Nouvelle teneur selon l'art. 1 ch. 20 de la D du 21 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 3 de la D du 6 mars 2008 (RO 2008 1745).
+Nouvelle teneur selon l'art. 1 par. 20 de la D du 21 oct. 2008, en vigueur depuis le
 1er avril 2009 (RO 2009 2539).
 
 Conv. sur le brevet européen - R d'ex.
@@ -3968,7 +3969,7 @@ Dispositions finales de la modification du 21 octobre 200843
 42
 43
 
-Nouvelle teneur selon l'art. 1 ch. 2 de la D du 27 oct. 2009, en vigueur depuis le
+Nouvelle teneur selon l'art. 1 par. 2 de la D du 27 oct. 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 1243).
 RO 2009 2539 art. 2
 
@@ -3995,12 +3996,20 @@ européen pour lesquelles le rapport de recherche européenne ou le rapport comp
 applicable aux demandes de brevet européen pour lesquelles aucune notification n’a
 été émise avant le 1er avril 2010 au titre de l’actuelle règle 161.
 
-Champ d’application du Règlement d’exécution45
+Dispositions finales de la modification du 26 octobre 201045
+(1) La présente décision entre en vigueur le 26 octobre 2010.
+(2) Sans préjudice de l’art. 3 de la décision CA/D 2/09 du Conseil d’administration,
+la règle 36, par. 1, telle que modifiée par l’article premier de la présente décision
+s’applique aux demandes divisionnaires déposées à compter du 1er avril 2010.
+
+Champ d’application du Règlement d’exécution46
 
 44
 45
+46
 
 70
 
 RO 2010 83 art. 2
+RO 2010 5923 art. 2
 Voir le champ d’application de la conv. sur le brevet européen (RS 0.232.142.2).
