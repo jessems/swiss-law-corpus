@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Ausführungsordnung vom 7. Dezember 2006 zum Europäischen Patentübereinkommen (AO EPÜ 2000) (mit Gebührenordnung)"
 short: "AO EPÜ 2000"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20100401-de-pdf-a.pdf"
+version: "2010-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20101026/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20101026-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ zum Europäischen Patentübereinkommen
 Angenommen vom Verwaltungsrat am 7. Dezember 2006
 In Kraft getreten für die Schweiz am 13. Dezember 2007
 
-(Stand am 1. April 2010)
+(Stand am 26. Oktober 2010)
 
 Erster Teil
 Ausführungsvorschriften zum Ersten Teil des Übereinkommens
@@ -785,8 +785,8 @@ Europäische Teilanmeldungen
 a)
 
 die Teilanmeldung vor Ablauf einer Frist von vierundzwanzig Monaten nach
-dem ersten Bescheid der Prüfungsabteilung zu der frühesten Anmeldung
-eingereicht wird, zu der ein Bescheid ergangen ist; oder
+dem ersten Bescheid der Prüfungsabteilung nach Artikel 94 Absatz 3 und
+Regel 71 Absätze 1 und 2, oder Regel 71 Absatz 3 zu der frühesten Anmeldung eingereicht wird, zu der ein Bescheid ergangen ist, oder
 
 b)
 
@@ -806,7 +806,25 @@ als zurückgenommen.
 (4) Die Benennungsgebühr ist innerhalb von sechs Monaten nach dem Tag zu
 entrichten, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts zu der Teilanmeldung hingewiesen worden ist. Regel 39
 Absätze 2 und 3 ist anzuwenden.7
+
+5
+6
+7
+
+16
+
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+26. Okt. 2010 (AS 2010 5923). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 25. März 2009, in Kraft seit
+1. April 2010 (AS 2010 471).
+Fassung gemäss Art. 1 Ziff. 2 des Beschlusses vom 21. Okt. 2008, in Kraft seit
+1. April 2009 (AS 2009 2539).
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 37
+
+0.232.142.21
 
 Übermittlung europäischer Patentanmeldungen
 
@@ -815,23 +833,6 @@ leitet europäische Patentanmeldungen innerhalb der kürzesten Frist, die mit de
 Anwendung des nationalen Rechts betreffend die Geheimhaltung von Erfindungen
 im Interesse des Staats vereinbar ist, an das Europäische Patentamt weiter und
 ergreift alle geeigneten Massnahmen, damit die Weiterleitung:
-5
-6
-7
-
-16
-
-Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 25. März 2009, in Kraft seit
-1. April 2010 (AS 2010 471).
-Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 25. März 2009, in Kraft seit
-1. April 2010 (AS 2010 471).
-Fassung gemäss Art. 1 Ziff. 2 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539).
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 a)
 
 innerhalb von sechs Wochen nach Einreichung der Anmeldung erfolgt,
@@ -864,18 +865,8 @@ entrichten, an dem im Europäischen Patentblatt auf die Veröffentlichung des eu
 (2) Wird die Benennungsgebühr nicht rechtzeitig entrichtet oder wird die Benennung aller Vertragsstaaten zurückgenommen, so gilt die europäische Patentanmeldung als zurückgenommen.
 (3) Unbeschadet der Regel 37 Absatz 2 Satz 2 wird die Benennungsgebühr nicht
 zurückerstattet.
-Regel 40
-
-Anmeldetag
-
-(1) Der Anmeldetag einer europäischen Patentanmeldung ist der Tag, an dem die
-vom Anmelder eingereichten Unterlagen enthalten:
-a)
-
 8
 9
-
-einen Hinweis, dass ein europäisches Patent beantragt wird;
 
 Fassung gemäss Art. 1 Ziff. 3 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 2539).
@@ -885,8 +876,17 @@ Fassung gemäss Art. 1 Ziff. 4 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 17
 
 0.232.142.21
+Regel 40
 
 Gewerblicher Rechtsschutz
+
+Anmeldetag
+
+(1) Der Anmeldetag einer europäischen Patentanmeldung ist der Tag, an dem die
+vom Anmelder eingereichten Unterlagen enthalten:
+a)
+
+einen Hinweis, dass ein europäisches Patent beantragt wird;
 
 b)
 
@@ -932,6 +932,10 @@ gleichgestellt sind, ist die amtliche Bezeichnung anzugeben. Anschriften
 sind gemäss den üblichen Anforderungen für eine schnelle Postzustellung an
 die angegebene Anschrift anzugeben und müssen in jedem Fall alle massgeblichen Verwaltungseinheiten, gegebenenfalls bis zur Hausnummer einschliesslich, enthalten. Gegebenenfalls sollen Fax- und Telefonnummern angegeben werden;
 
+Europäisches Patentübereinkommen. Ausführungsordnung
+
+0.232.142.21
+
 d)
 
 falls ein Vertreter bestellt ist, seinen Namen und seine Geschäftsanschrift
@@ -941,10 +945,6 @@ e)
 
 gegebenenfalls eine Erklärung, dass es sich um eine Teilanmeldung handelt,
 und die Nummer der früheren europäischen Patentanmeldung;
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
 
 f)
 
@@ -1010,7 +1010,6 @@ ist, wenn es sich aus der Beschreibung oder der Art der Erfindung nicht offensic
 (2) Die Beschreibung ist in der in Absatz 1 angegebenen Art und Weise sowie
 Reihenfolge abzufassen, sofern nicht wegen der Art der Erfindung eine andere
 Darstellung zu einem besseren Verständnis führen würde oder knapper wäre.
-
 19
 
 0.232.142.21
@@ -3790,7 +3789,6 @@ sind auf Teilanmeldungen anzuwenden, die ab diesem Datum eingereicht werden.
 2010 in Kraft.
 (2) Die neue Regel 62a, die durch Artikel 1 Nummer 2 dieses Beschlusses geänderte Regel 63, die neue Regel 70a und die durch Artikel 1 Nummer 7 dieses Beschlusses geänderte Regel 137 gelten für europäische Patentanmeldungen, zu denen
 der europäische Recherchenbericht oder der ergänzende europäische Recherchenbericht ab dem 1. April 2010 erstellt wird.
-
 41
 42
 43
@@ -3809,10 +3807,18 @@ Gewerblicher Rechtsschutz
 europäische Patentanmeldungen, zu denen vor dem 1. April 2010 keine Mitteilung
 nach der geltenden Regel 161 ergangen ist.
 
-Geltungsbereich der Ausführungsordnung44
+Übergangsbestimmungen der Änderung vom 26. Oktober 201044
+(1) Dieser Beschluss tritt am 26. Oktober 2010 in Kraft.
+(2) Unbeschadet des Artikels 3 des Beschlusses CA/D 2/09 des Verwaltungsrats gilt
+die mit Artikel 1 dieses Beschlusses neu gefasste Regel 36 Absatz 1 für ab dem
+1. April 2010 eingereichte Teilanmeldungen.
+
+Geltungsbereich der Ausführungsordnung45
 
 44
+45
 
 72
 
+AS 2010 5923 Art. 2
 Siehe Geltungsbereich des Europäischen Patentübereinkommens (SR 0.232.142.2).
