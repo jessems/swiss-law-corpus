@@ -1,0 +1,74 @@
+---
+jurisdiction: "VS"
+number: "412.550"
+title: "Reglement über den Spezialfinanzierungsfonds \"Berufsbildung\""
+lang: "de"
+version: "2010-10-27"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.550/versions/1260/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19451"
+format: "lexwork"
+---
+
+412.550
+
+Reglement<br>über den Spezialfinanzierungsfonds "Berufsbildung"
+
+vom 27.10.2010 (Stand 27.10.2010)
+
+Der Staatsrat des Kantons Wallis
+
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
+
+eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
+
+eingesehen das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980;
+
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (BBG);
+
+eingesehen Artikel 91 Absatz 4 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
+
+eingesehen den Leitfaden des BBT ''Erhebung zu den Kosten der Berufsbildung gemäss dem Gesetz vom 13. Dezember 2002'';
+
+auf Antrag des Departements für Erziehung, Kultur und Sport,
+
+beschliesst:
+
+###### Art. 1 Äufnung - Zuteilung
+
+<sup>1</sup> Der Spezialfinanzierungsfonds "Berufsbildung" (nachstehend: der Fonds BB) ist ein Spezialfinanzierungsfonds im Sinne des Artikels 9 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle.
+
+<sup>2</sup> Der Fonds BB wird vom Kanton durch die Entnahme eines Betrags von der Bundessubvention geäufnet, welche dem Kanton gemäss Artikel 53 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 zugesprochen wird.
+
+<sup>3</sup> Zur Deckung der Investitionen werden jährlich elf Prozent der erhaltenen Bundessubventionen dem Fonds BB zugeteilt.
+
+<sup>4</sup> Der Staatsrat prüft regelmässig den im vorherigen Absatz festgelegten Prozentsatz.
+
+###### Art. 2 Verwendung - Entnahme
+
+<sup>1</sup> Die Ressourcen des Fonds BB decken den Anteil des Bundes an den Investitionskosten, die zu Lasten des Kantons fallen und die für den beruflichen Unterricht und die überbetrieblichen Kurse bestimmt sind.
+
+<sup>2</sup> Die Ausgaben werden gemäss den Bedingungen, welche anlässlich des Investitionsentscheids vom Staatsrat festgesetzt werden, vom Fonds BB finanziert.
+
+###### Art. 3 Verwaltung des Fonds BB
+
+<sup>1</sup> Die zugesprochenen und entnommenen Beträge müssen in die Budgets der Dienststelle eingetragen werden.
+
+<sup>2</sup> Das Departement für Verkehr, Bau und Umwelt (DVBU) wird, durch ihre Dienststelle für Hochbau, Denkmalpflege und Archäologie (DHDA) mit der Verwaltung des Fonds BB im Sinne des vorliegenden Reglements, der gesetzlichen Bestimmungen und im Rahmen ihrer diesbezüglichen finanziellen Kompetenzen beauftragt.
+
+###### Art. 4 Inkrafttreten
+
+<sup>1</sup> Das vorliegende Reglement tritt mit sofortiger Wirkung in Kraft.
+
+CSW BO/Abl. 46/2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 27.10.2010 | 27.10.2010 | Erlass | Erstfassung | BO/Abl. 46/2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 27.10.2010 | 27.10.2010 | Erstfassung | BO/Abl. 46/2010 |
