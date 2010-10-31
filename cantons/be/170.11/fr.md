@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122887/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -91,6 +91,11 @@ doivent être entendues. [Teneur du 23. 6. 2004]
 4 Le canton encourage la fusion de communes. Il peut en particulier y consacrer des ressources
 
 financières.
+Art. 4a [Introduit le 24. 3. 2010]
+Adaptation de la législation suite à des fusions de communes
+Le Conseil-exécutif est habilité à procéder aux adaptations formelles et rédactionnelles de lois, de décrets
+et d'arrêtés du Grand Conseil rendues nécessaires par suite d'une fusion de communes. La compétence
+du Grand Conseil reste réservée concernant les adaptations dépassant ce cadre.
 2. Coopération intercommunale
 Art. 5
 Principe du libre choix
@@ -169,7 +174,6 @@ les grandes lignes de l'organisation ainsi que la nature et l'étendue des resso
 3.1 Notion et compétences
 Art. 9
 Souveraineté organisationnelle
-
 Les communes fixent souverainement leur organisation dans les limites du droit supérieur.
 Art. 10
 Organes
@@ -233,6 +237,7 @@ dans le règlement d'organisation.
 3 Il doit être déposé dans les 30 jours suivant la publication de la décision de l'organe communal, à moins
 
 que le règlement d'organisation ne prévoie un délai plus long.
+
 Art. 15
 Initiative 1. Conditions
 1 Un dixième du corps électoral ou une proportion inférieure fixée dans le règlement d'organisation peut
@@ -288,13 +293,13 @@ Vote électronique
 1 Les communes peuvent introduire le vote électronique pour les votations et élections aux urnes dès que
 
 la possibilité en est offerte au niveau cantonal et que les conditions techniques et organisationnelles sont
+
 réunies.
 2 La volonté des électeurs et électrices doit pouvoir être correctement établie et le secret du vote doit être
 
 garanti.
 Art. 23
 Votation obligatoire
-
 1 Les affaires énumérées ci-après ressortissent exclusivement au corps électoral:
 
 a
@@ -359,6 +364,7 @@ affaires ou dans des domaines déterminés.
 3.5 Commissions
 Art. 28
 Commissions permanentes
+
 1 Les communes fixent dans un acte législatif les tâches, les compétences et l'organisation des
 
 commissions permanentes, pour autant qu'il n'existe pas de prescriptions supérieures en la matière.
@@ -366,7 +372,6 @@ commissions permanentes, pour autant qu'il n'existe pas de prescriptions supéri
 
 varie, la fourchette applicable.
 Art. 29
-
 Commissions non permanentes
 1 Le corps électoral, le parlement communal ou le conseil communal peuvent instituer des commissions
 
@@ -431,7 +436,6 @@ mandat au maximum.
 4 L'éligibilité au sein du parlement communal, du conseil communal, de l'organe de vérification des
 
 comptes et des commissions ainsi qu'à la présidence et à la vice-présidence de l'assemblée communale
-
 ne doit pas être restreinte par le biais de limites d'âge. [Introduit le 23. 6. 2004]
 5 Le règlement peut prévoir des limites d'âge minimales et maximales appropriées pour les mandats au
 
@@ -510,6 +514,7 @@ Champ d'application
 1 La protection des minorités vaut pour l'élection au scrutin majoritaire du parlement communal, du conseil
 
 communal et des commissions.
+
 2 La protection des minorités ne s'applique pas
 
 a
@@ -590,6 +595,7 @@ correspond au nombre d'électeurs et d'électrices participant à l'élection.
 3 Si le résultat du calcul est situé entre
 
 la minorité a droit à
+
 1,40 et 2,80
 
 1 siège
@@ -686,7 +692,6 @@ Les délibérations du corps électoral, du parlement, du conseil communal et de
 consignées dans un procès-verbal.
 Art. 49a [Introduit le 10. 4. 2008]
 Obligation de contester
-
 1 Toute violation de prescriptions fixant une compétence ou une procédure lors d’une assemblée
 
 communale ou d’une séance d’un autre organe communal doit être contestée sans délai.
@@ -696,6 +701,87 @@ de la personne concernée qu’elle invoque le vice à temps.
 3 Quiconque contrevient à l’obligation de contester sans délai perd le droit de recourir ultérieurement
 
 contre les élections et arrêtés concernés.
+3a. Feuilles officielles d'avis [Introduit le 24. 3. 2010]
+Art. 49b [Introduit le 24. 3. 2010]
+Principe
+1 Les feuilles officielles d'avis sont les organes de publication officiels des communes.
+2 La publication des feuilles officielles d'avis incombe aux communes municipales et aux communes
+
+mixtes.
+Art. 49c [Introduit le 24. 3. 2010]
+Désignation et périmètre de diffusion des feuilles officielles d'avis
+1 Chaque commune municipale et chaque commune mixte désigne une feuille officielle d'avis en tant
+
+qu'organe de publication officiel.
+2 Les organes de publication officiels des communes bourgeoises et des corporations bourgeoises sont
+
+les feuilles officielles d'avis désignées par les communes municipales et les communes mixtes
+correspondantes.
+3 Les organes de publication officiels des paroisses et des paroisses générales des Eglises nationales,
+
+des syndicats de communes, des sections de communes, des corporations de digues et des conférences
+régionales sont les feuilles officielles d'avis désignées par les communes municipales et les communes
+mixtes dans le périmètre concerné.
+4 Plusieurs communes sises dans une même région administrative peuvent publier conjointement une
+
+seule feuille officielle d'avis.
+Art. 49d [Introduit le 24. 3. 2010]
+Forme
+1 Les feuilles officielles d'avis sont publiées sous forme imprimée.
+2 Elles peuvent en outre être publiées sous forme électronique. La version imprimée fait foi.
+
+Art. 49e [Introduit le 24. 3. 2010]
+Partie officielle
+1 La partie officielle ne peut contenir que des communications officielles des autorités au sens de l'article
+
+2 de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21], des
+autorités des Eglises nationales ainsi que des autorités fédérales.
+2 Le contenu des communications officielles publiées dans les feuilles officielles d'avis est réputé connu.
+3 Les organismes responsables des feuilles officielles d'avis règlent la question des frais de publication
+
+des communications officielles des communes.
+4 Les communications officielles des autorités des Eglises nationales, du canton et de la Confédération
+
+sont publiées à titre onéreux. Les réglementations dérogatoires des organismes responsables des feuilles
+officielles d'avis sont réservées.
+Art. 49f [Introduit le 24. 3. 2010]
+
+Partie non officielle
+1 Les feuilles officielles d'avis peuvent contenir une partie non officielle qui doit être clairement séparée de
+
+la partie officielle.
+2 Les contributions rédactionnelles et commentaires formateurs d'opinion ainsi que les annonces et autres
+
+contributions qui mettent en danger l'ordre public, sont discriminatoires ou portent atteinte à la morale sont
+exclus.
+3 Les contributions des communes qui servent à l'accomplissement de leur devoir d'information au sens
+
+de la loi sur l'information du public sont admises.
+4 Les organismes responsables des feuilles officielles d'avis déterminent les frais de publication dans la
+
+partie non officielle.
+Art. 49g [Introduit le 24. 3. 2010]
+Obligation de diffusion, accessibilité, conservation
+1 Les feuilles officielles d'avis sont envoyées gratuitement à toutes les entreprises et à tous les ménages
+
+du périmètre de diffusion, exception faite des appartements de vacances ou des résidences secondaires.
+2 Les communes veillent à ce que toute personne puisse consulter gratuitement les communications
+
+officielles qu'elles ont publiées dans les feuilles officielles d'avis pendant l'année en cours et l'année
+précédente.
+3 Les communes municipales et les communes mixtes désignent les services tenus de conserver
+
+durablement les parties officielles des feuilles officielles d'avis les concernant.
+Art. 49h [Introduit le 24. 3. 2010]
+Diffusion et encarts
+1 Les feuilles officielles d'avis peuvent être diffusées sous forme d'encarts volants insérés dans des
+
+quotidiens ou des hebdomadaires. L'article 49g, alinéa 1 est applicable par analogie.
+2 Les feuilles officielles d'avis peuvent contenir des encarts volants. Ces encarts sont régis par les mêmes
+
+règles que la partie non officielle des feuilles officielles d'avis conformément à l'article 49f, alinéa 2. Les
+contributions des communes qui servent à l'accomplissement de leur devoir d'information au sens de la loi
+sur l'information du public, ainsi que les cahiers consacrés à la culture, sont admis.
 4. Compétences législatives
 Art. 50
 Principe de l'activité législative propre à la commune
@@ -720,6 +806,7 @@ appartient au corps électoral ou, le cas échéant, au parlement communal.
 
 le faire, le conseil communal peut arrêter lui-même la modification.
 Art. 53
+
 Délégation
 1 Le corps électoral peut déléguer de ses compétences législatives au parlement ou au conseil
 
@@ -747,7 +834,6 @@ donne lieu à la perception d'aucun émolument. [Teneur du 23. 6. 2004]
 
 compétent en vue d'un examen préalable dont les coûts sont facturés en fonction du temps requis.
 [Teneur du 23. 6. 2004]
-
 3 ... [Abrogé le 23. 6. 2004]
 
 Art. 56
@@ -780,6 +866,7 @@ Art. 59
 décision, le service communal compétent transmet le dossier au ou à la juge d'instruction.
 Art. 60
 3. Procédure pénale
+
 1 L'autorité de jugement informe la commune de l'issue de la procédure pénale.
 2 Le montant de l'amende est versé à la caisse communale.
 
@@ -799,7 +886,6 @@ Contrôle de l'accomplissement des tâches
 Les communes contrôlent en permanence qu'elles accomplissent leurs tâches de manière appropriée et
 économique.
 Art. 64
-
 Organes responsables de l'accomplissement des tâches
 1 Sous réserve de dispositions spéciales, les communes peuvent
 
@@ -852,6 +938,7 @@ gestion financière des communes.
 Art. 67
 Participation à des institutions de droit privé
 Les communes peuvent faire partie d'institutions de droit privé.
+
 Art. 68
 Mandats à des tiers
 1 Les communes fixent dans un règlement la compétence d'attribuer des tâches à des tiers.
@@ -879,7 +966,6 @@ Art. 69a [Introduit le 31. 3. 2009]
 Archivage
 La gestion des archives est soumise à la législation cantonale sur l'archivage.
 6. Finances
-
 Art. 70
 Principe
 1 La commune veille à assurer
@@ -920,6 +1006,7 @@ résulte peut vraisemblablement être compensé conformément à l'article 74.
 3 Le Conseil-exécutif édicte des prescriptions minimales concernant les dépréciations.
 
 Art. 74
+
 Découvert du bilan
 1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
 2 Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impôts.
@@ -943,7 +1030,6 @@ Mesures du Conseil-exécutif
 1 Le Conseil-exécutif arrête le budget et fixe la quotité d’impôt de la commune en dernière instance
 
 cantonale lorsque [Teneur du 10. 4. 2008]
-
 a
 
 le découvert budgété excède la proportion prévue à l'article 74, 2e alinéa,
@@ -996,10 +1082,15 @@ c
 d'autres dérogations aux prescriptions relatives à la gestion financière, dans la mesure où elles
 sont motivées par de nouvelles formes de gestion administrative.
 
-Art. 79
-Apurement du compte annuel
-L'approbation (apurement) du compte annuel des communes ressortit au préfet ou à la préfète en tant
-qu'autorité de surveillance.
+Art. 79 [Teneur du 24. 3. 2010]
+Evolution de la situation financière [Teneur du 24. 3. 2010]
+1 Le service compétent de la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques exploite, sur la base de la planification financière, un système permettant la détection
+précoce d'évolutions critiques des finances des communes municipales, des communes mixtes, des
+paroisses générales et des paroisses.
+2 Les résultats fournis par le système de détection précoce ne sont pas publics.
+
 7. Responsabilités
 Art. 80
 Obligations des membres d'organes communaux et du personnel
@@ -1037,13 +1128,12 @@ c
 suspension des fonctions pendant six mois au plus, assortie d'une réduction ou d'une
 suppression du traitement.
 
-4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques prononce la
+4 Les autorités disciplinaires peuvent proposer à l'autorité cantonale compétente la révocation d'un
 
-révocation sur proposition de l’autorité disciplinaire si, pour cause d’incapacité, de performances
-durablement insuffisantes, de manquement grave ou répété aux obligations professionnelles ou pour un
-autre juste motif, il paraît inacceptable que la personne concernée continue d’exercer ses fonctions. La
-décision peut faire l’objet d’un recours auprès du Tribunal administratif. Ce recours n’a pas d’effet
-suspensif, à moins que l’autorité chargée de l’instruction ne l’ordonne. [Teneur du 16. 9. 2004]
+membre d'autorité ou d'une personne engagée pour une période de fonction si, pour cause d'incapacité,
+de performances durablement insuffisantes, de manquement grave ou répété aux obligations
+professionnelles ou pour un autre juste motif, il paraît inacceptable que la personne concernée continue
+d'exercer ses fonctions. [Teneur du 24. 3. 2010]
 5 Les prescriptions cantonales spéciales en matière disciplinaire sont réservées.
 
 Art. 82
@@ -1052,28 +1142,51 @@ Art. 82
 
 commune est troublée ou sérieusement compromise par de graves violations des devoirs de la charge et
 que l'organe communal supérieur n'intervient pas efficacement.
-2 Le préfet ou la préfète dispose des compétences prévues à l'article 81, 3e et 4e alinéas.
+2 Le préfet ou la préfète dispose des compétences énoncées à l'article 81, alinéa 3 et du droit de
 
-Art. 83
-3. Procédure
-1 Avant de prononcer une peine disciplinaire, il y a lieu de donner à la personne concernée l'occasion de
+proposition prévu à l'article 81, alinéa 4 dans le cas de membres d'autorité. Il ou elle est habilitée à ouvrir
+d'office une procédure de révocation contre une personne engagée pour une période de fonction. [Teneur
+du 24. 3. 2010]
+3 La révocation au sens de l'article 81, alinéa 4 ressortit [Introduit le 24. 3. 2010]
 
-consulter le dossier, de requérir des moyens de preuve et de s'exprimer sur l'affaire. Pour le surplus, la loi
-sur la procédure et la juridiction administratives est applicable.
-2 Pendant la procédure de révocation, la personne concernée est suspendue dans l'exercice de ses
+a
 
-fonctions.
-3 L'organe communal auquel la personne concernée est subordonnée peut, à titre provisoire, requérir la
+à la Direction de la justice, des affaires communales et des affaires ecclésiastiques dans le cas
+de membres d'autorité, et
 
-suspension entière ou partielle du versement du traitement. Le montant retenu est restitué une fois que la
-décision concernant la révocation est entrée en force [Teneur du 10. 4. 2008] .
+b
+
+au préfet ou à la préfète dans le cas de personnes engagées pour une période de fonction.
+
+Art. 83 [Teneur du 24. 3. 2010]
+
+3. Procédure et voies de droit [Teneur du 24. 3. 2010]
+1 Avant le prononcé d'une mesure disciplinaire, la personne concernée doit avoir l'occasion de consulter
+
+le dossier, de requérir des moyens de preuve et de s'exprimer sur l'affaire.
+2 Dès l'ouverture de la procédure de révocation, la personne concernée est suspendue dans l'exercice de
+
+ses fonctions.
+3 L'organe communal auquel la personne concernée est subordonnée peut, à titre provisoire, suspendre
+
+entièrement ou partiellement le versement de la rémunération. Le montant retenu est restitué une fois que
+la décision rejetant la proposition de révocation est entrée en force.
+4 La décision de révocation peut faire l'objet d'un recours de droit administratif. Ce recours n'a pas d'effet
+
+suspensif, à moins que l'autorité chargée de l'instruction ne l'ordonne.
+5 Au surplus, la procédure et les voies de droit sont régies par la loi sur la procédure et la juridiction
+
+administratives.
 Art. 84 [Teneur du 10. 4. 2008]
 Responsabilité civile
-1 Les prescriptions relatives à la responsabilité du canton s’appliquent par analogie aux communes.
+1 La responsabilité civile des communes est régie par les dispositions de la législation sur le personnel
+
+cantonal relatives à la responsabilité qui sont applicables par analogie, à l'exception de l'article 104b de la
+loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01]. [Teneur du 24. 3. 2010]
 2 Le conseil communal statue par voie de décision sur les prétentions contestées qui sont dirigées contre
 
 la commune et concernent des dommages-intérêts ou une indemnité à titre de réparation morale, pour
-autant que le droit communal n’en dispose pas autrement.
+autant que le droit communal n'en dispose pas autrement.
 8. Surveillance
 Art. 85
 Principe
@@ -1086,7 +1199,6 @@ recherche les causes et ordonne les mesures nécessaires.
 2 A cette fin, les communes peuvent faire ou demander une enquête officielle.
 
 Art. 87
-
 Surveillance cantonale
 1. Service cantonal compétent
 1 La surveillance cantonale des communes incombe au préfet ou à la préfète, à moins que des
@@ -1113,6 +1225,7 @@ que la commune ne réagit pas conformément à l'article 86.
 
 Art. 89
 3. Mesures
+
 1 Le service cantonal compétent peut
 
 a
@@ -1166,7 +1279,6 @@ susceptibles de recours au Conseil-exécutif. La procédure est régie par les d
 procédure et la juridiction administratives.
 9. ... [Abrogé le 10. 4. 2008]
 Art. 92 à 107
-
 ... [Abrogés le 10. 4. 2008]
 II. Dispositions spéciales
 1. Communes municipales
@@ -1183,6 +1295,7 @@ Art. 110
 Tâches
 La commune municipale remplit toutes les tâches communales qui ne sont pas accomplies par une autre
 collectivité de droit communal en vertu de dispositions particulières.
+
 Art. 111
 Droit de cité
 Le droit de cité communal est réglé par la législation sur le droit de cité cantonal.
@@ -1230,7 +1343,6 @@ bourgeoise prend en considération les besoins de la commune municipale.
 2 Elle peut céder tout ou partie de ses biens à la commune municipale, sous réserve des fondations
 
 spéciales, ou en employer les revenus à des fins publiques, notamment en faveur de la commune
-
 municipale. Si elle n'use pas de cette faculté, le rendement de sa fortune est utilisé conformément à
 l'affectation prévue dans les règlements.
 Art. 115
@@ -1252,6 +1364,7 @@ l’approbation du service cantonal compétent. Les décisions de ce dernier son
 Direction de la justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 10. 4. 2008]
 Art. 117
 Corporations bourgeoises
+
 Les sociétés bourgeoises ou abbayes de la commune bourgeoise de Berne ainsi que les corporations de
 jouissances bourgeoises sont reconnues comme corporations bourgeoises.
 3. Communes mixtes
@@ -1289,7 +1402,6 @@ dans cette dernière qui ont le droit de vote en matière cantonale.
 2 L'assemblée bourgeoise choisit son président ou sa présidente et son vice-président ou sa vice-
 
 présidente parmi ses membres.
-
 Art. 122
 2. Compétences
 1 L'assemblée bourgeoise statue sur
@@ -1318,6 +1430,7 @@ Notion
 1 La section de commune est une collectivité territoriale de droit public à l'intérieur d'une commune
 
 municipale ou d'une commune mixte.
+
 2 La section de commune est reconnue comme telle et délimitée dans le règlement d'organisation de la
 
 commune générale.
@@ -1354,7 +1467,6 @@ Droit de vote
 
 de la présente loi sont applicables aux paroisses.
 Art. 128
-
 Paroisses générales
 1 Les paroisses générales fixent dans leur règlement d'organisation
 
@@ -1389,6 +1501,7 @@ Ressources financières, responsabilité
 1 Les dispositions de la législation sur les Eglises sont applicables aux ressources financières des
 
 paroisses et des paroisses générales.
+
 2 La paroisse générale répond seule de ses dettes.
 3 En cas de dissolution d'une paroisse générale, les paroisses concernées répondent de l'excédent de
 
@@ -1426,7 +1539,6 @@ parlement syndical; elles règlent la question de la suppléance.
 3 Les communes membres d'un syndicat peuvent donner à leurs représentants et représentantes des
 
 instructions qui peuvent être contraignantes.
-
 Art. 134
 Règlement d'organisation
 1 Les syndicats de communes édictent un règlement d'organisation.
@@ -1464,6 +1576,7 @@ Art. 135
 Responsabilité en cas de liquidation
 En cas de liquidation d'un syndicat de communes, les communes affiliées répondent solidairement des
 dettes syndicales existant au moment de la dissolution.
+
 7. Corporations de digues
 Art. 136
 1 Les corporations de digues qui assument totalement ou en partie l'obligation d'aménager les eaux pour
@@ -1481,6 +1594,9 @@ But, tâches, arrêtés [Teneur du 17. 6. 2007]
 aux communes concernées.
 2 Elles accomplissent les tâches que leur délèguent le canton et les communes.
 3 Les arrêtés des conférences régionales sont contraignants.
+4 Les conférences régionales sont autonomes dans les limites de leurs compétences. [Introduit le 24. 3.
+
+2010]
 
 Art. 138 [Teneur du 17. 6. 2007]
 Création et dissolution [Teneur du 17. 6. 2007]
@@ -1501,7 +1617,6 @@ applicables par analogie. Le droit de vote appartient aux personnes domiciliées
 concerné qui ont le droit de vote en matière cantonale.
 Art. 139 [Teneur du 17. 6. 2007]
 Périmètre [Teneur du 17. 6. 2007]
-
 1 Le Conseil-exécutif fixe le périmètre de chacune des conférences régionales par voie d'ordonnance. Il
 
 entend les communes au préalable.
@@ -1522,6 +1637,7 @@ organisations extracantonales.
 conférences régionales ou à des communes voisines ou les consulter. Elles ne leur accordent toutefois
 pas le droit de vote.
 Art. 141 [Teneur du 17. 6. 2007]
+
 Tâches
 1. Tâches obligatoires [Teneur du 17. 6. 2007]
 1 Les conférences régionales accomplissent en particulier les tâches obligatoires suivantes,
@@ -1565,10 +1681,16 @@ périmètre voisin (sous-conférence élargie).
 3 Si la législation spéciale le prévoit, le règlement d'organisation peut confier l'accomplissement de tâches
 
 obligatoires à une sous-conférence.
-4 Une sous-conférence regroupe les communes qui ont approuvé la délégation des tâches concernées ou
+4 La création d'une sous-conférence en vue de l'accomplissement d'autres tâches requiert l'approbation
 
-qui sont tenues d'accomplir les tâches obligatoires pour lesquelles elle a été constituée.
-5 Les dispositions relatives aux conférences régionales s'appliquent par analogie aux sous-conférences.
+de la conférence régionale. [Teneur du 24. 3. 2010]
+5 Une sous-conférence regroupe les communes qui ont approuvé la délégation des tâches concernées ou
+
+qui sont tenues d'accomplir les tâches obligatoires pour lesquelles elle a été constituée. [Anciens alinéas 4
+et 5]
+6 Les dispositions relatives aux conférences régionales s'appliquent par analogie aux sous-conférences.
+
+[Anciens alinéas 4 et 5]
 
 Art. 144 [Introduit le 17. 6. 2007]
 Organisation
@@ -1608,11 +1730,15 @@ des personnes siégeant à l'assemblée régionale.
 3 Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les débats ont lieu en
 
 allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l'autre langue. Les
+
 documents faisant l'objet des délibérations doivent être disponibles dans les deux langues.
 4 Le Conseil-exécutif édicte un règlement d'organisation par voie d'ordonnance. Les conférences
 
 régionales peuvent adopter une réglementation contraire dans la mesure où l'ordonnance le permet. Cette
 réglementation est soumise à l'approbation du service cantonal compétent.
+5 Les communications officielles des conférences régionales sont publiées dans les feuilles officielles
+
+d'avis. [Introduit le 24. 3. 2010]
 Art. 145 [Introduit le 17. 6. 2007]
 Assemblée régionale
 1. Composition, droit de donner des instructions
@@ -1643,7 +1769,12 @@ d
 
 la constitution du secrétariat, sauf disposition contraire du règlement d'organisation.
 
-2 Elle est compétente, sous réserve de la votation populaire facultative (art. 150), pour
+2 Elle adopte à l'intention des communes les règlements concernant la délégation d'autres tâches à la
+
+conférence régionale ou à une sous-conférence. [Teneur du 24. 3. 2010]
+3 Elle est compétente, sous réserve de la votation populaire facultative (art. 150), pour [Teneur du 24. 3.
+
+2010]
 
 a
 
@@ -1651,31 +1782,42 @@ les objets mentionnés dans la législation spéciale;
 
 b
 
-la modification ou l'abrogation des règlements qui confient l'accomplissement d'autres tâches à la
-conférence régionale, pour autant qu'ils ne soumettent pas de telles décisions à la votation
-obligatoire, ainsi que
+la modification ou l'abrogation des règlements qui délèguent l'accomplissement d'autres tâches à
+la conférence régionale, pour autant qu'ils ne soumettent pas de telles décisions à la votation
+obligatoire;
 
 c
 
-l'édiction ou la modification du règlement d'organisation (art. 144, al. 4).
+l'édiction, la modification ou l'abrogation du règlement d'organisation (art. 144, al. 4), ainsi que
 
-3 L'assemblée régionale arrête les décisions pour autant que cette compétence ne soit pas attribuée à un
+d
 
-autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale.
+l'édiction, la modification ou l'abrogation des autres règlements.
+
+4 Elle peut autoriser le directoire et les commissions à édicter des ordonnances. [Teneur du 24. 3. 2010]
+5 L'assemblée régionale arrête les décisions pour autant que cette compétence ne soit pas attribuée à un
+
+autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale. [Ancien
+alinéa 3]
+
 Art. 147 [Introduit le 17. 6. 2007]
 Commissions
 1 L'assemblée régionale peut instituer des commissions.
 2 Elle en fixe les tâches, les compétences, l'organisation et la composition. Les dispositions de la
 
 législation spéciale sont réservées.
-3 Le transfert de compétences décisionnelles aux commissions requiert une base dans le règlement
+3 Le mandat d'un représentant ou d'une représentante d'une commune au sein d'une commission prend
 
-d'organisation.
+fin si la personne concernée quitte ses fonctions communales ou transfère son domicile dans une
+commune située hors du périmètre de la conférence régionale. [Teneur du 24. 3. 2010]
+4 Le transfert de compétences décisionnelles aux commissions requiert une base dans le règlement
 
-4 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à
+d'organisation. [Anciens alinéas 3 et 4]
+5 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à
 
 des tiers (représentations du canton et des régions voisines, spécialistes, etc.). Les tiers ne disposent pas
-du droit de vote.
+du droit de vote. [Anciens alinéas 3 et 4]
+
 Art. 148 [Introduit le 17. 6. 2007]
 Quorum et pondération des voix
 1 L'assemblée régionale décide valablement lorsque la majorité des voix est représentée.
@@ -1697,9 +1839,13 @@ habitantes ou fraction de tranche, en sus:
 
 1 voix
 
-4 Les règles ci-dessous s'appliquent à la prise de décisions au sein de l'assemblée régionale de la
+4 L'importance démographique servant de base au calcul de la pondération des voix est déterminée en
 
-conférence régionale de Biel/Bienne-Seeland-Jura bernois:
+application des articles 7 et 9 de la loi du 27 novembre 2000 sur la péréquation financière et la
+compensation des charges (LPFC) [RSB 631.1]. [Teneur du 24. 3. 2010]
+5 Les règles ci-dessous s'appliquent à la prise de décisions au sein de l'assemblée régionale de la
+
+conférence régionale de Biel/Bienne-Seeland-Jura bernois: [Ancien alinéa 4]
 a
 
 Si un arrêté de l'assemblée régionale sur une affaire concernant principalement le Jura bernois
@@ -1826,18 +1972,19 @@ Art. 154 [Introduit le 17. 6. 2007]
 Finances
 1 Les conférences régionales gèrent leurs finances conformément aux dispositions applicables aux
 
-communes.
+communes. Elles peuvent se constituer une fortune nette. [Teneur du 24. 3. 2010]
 2 Le directoire est responsable de la gestion financière.
-3 Les comptes sont vérifiés par un organe de contrôle indépendant.
+3 Les comptes sont vérifiés par un organe de contrôle indépendant. L'article 37, alinéa 2 est applicable
 
+par analogie. [Teneur du 24. 3. 2010]
 Art. 155 [Introduit le 17. 6. 2007]
 Financement et répartition des coûts
 1 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes
 
 membres en fonction de leur importance démographique.
-2 L'importance démographique est déterminée en application de l'article 7 de la loi du 27 novembre 2000
+2 L'importance démographique est déterminée en application des articles 7 et 9 LPFC. [Teneur du 24. 3.
 
-sur la péréquation financière et la compensation des charges (LPFC) [RSB 631.1].
+2010]
 
 3 Le canton accorde des subventions appropriées sous forme de subventions de base complétées par
 
@@ -1875,6 +2022,8 @@ conférence régionale compte le plus d’habitants, à moins que des dispositio
 d’autres services cantonaux. [Teneur du 10. 4. 2008]
 3 Les articles 85 ss sont applicables par analogie.
 
+Art. 158a [Introduit le 24. 3. 2010]
+Les articles 31, 32, 34, 36, 47 à 49a et 80 à 84 sont applicables par analogie aux conférences régionales.
 9. Dispositions transitoires et dispositions finales [Introduit le 17. 6. 2007]
 Art. 159 [Anciens articles 137 à 142]
 Equilibre des finances
@@ -1894,6 +2043,7 @@ titre principal ou, s'ils occasionnent une charge de travail comparable, à titr
 adaptent leurs prescriptions dans un délai de trois ans. [Introduit le 23. 6. 2004]
 Art. 161 [Anciens articles 137 à 142]
 Prescriptions du Conseil-exécutif
+
 1 Le Conseil-exécutif édicte les prescriptions nécessaires à l'exécution de la présente loi.
 2 Il édicte en particulier des prescriptions
 
@@ -1981,11 +2131,11 @@ Art. 164 [Anciens articles 137 à 142]
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 16 mars 1998
+
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
 ACE no 1972 du 2 septembre 1998:
-
 entrée en vigueur le 1er janvier 1999
 Appendice
 16.3.1998 L
@@ -2008,10 +2158,10 @@ ACE no 1764 du 24 octobre 2007:
 1. Les modifications de la Constitution cantonale du 6 juin 1993 (ConstC, RSB 101.1) et de la loi du
 16 mars 1998 sur les communes (LCo, RSB 170.11) décidées par le corps électoral du canton
 de Berne le 17 juin 2007 entrent en vigueur le 1er janvier 2008, sous réserve du chiffre 2.
-2. L’article 141, alinéa 1, lettre c LCo et l’article 5a de la loi cantonale du 16 juin 1997 sur l’aide aux
+2. L'article 141, alinéa 1, lettre c LCo et l'article 5a de la loi cantonale du 16 juin 1997 sur l'aide aux
 investissements dans les régions de montagne (LCIM, RSB 902.1) entreront en vigueur à une
-date ultérieure, sur la base d’un arrêté du Conseil-exécutif distinct.
-3. Le Conseil-exécutif peut, par voie d’arrêté, déclarer l’article 141, alinéa 1, lettre c LCo et l’article
+date ultérieure, sur la base d'un arrêté du Conseil-exécutif distinct.
+3. Le Conseil-exécutif peut, par voie d'arrêté, déclarer l'article 141, alinéa 1, lettre c LCo et l'article
 5a LCIM applicables de manière anticipée à une conférence régionale précise.
 ACE no 1214 du 2 juillet 2008:
 Art. 141, alinéa 1, lettre c en vigueur dès le 1. 7. 2008
@@ -2023,3 +2173,5 @@ ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
 ROB 09–111 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2010
 31.3.2009 L
 ROB 09–146 (art. 28); L sur l'archivage (LArch); en vigueur dès le 1. 1. 2010
+24.3.2010 L
+ROB 10–75; en vigueur dès le 1. 11. 2010

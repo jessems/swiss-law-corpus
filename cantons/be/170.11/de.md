@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122887/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -88,6 +88,11 @@ Gemeinden sind anzuhören. [Fassung vom 23. 6. 2004]
 4 Der Kanton fördert die Zusammenlegung von Gemeinden. Er kann dazu insbesondere finanzielle Mittel
 
 einsetzen.
+Art. 4a [Eingefügt am 24. 3. 2010]
+Gesetzestechnischer Nachvollzug von Gemeindezusammenschlüssen
+Der Regierungsrat wird ermächtigt, die infolge eines Gemeindezusammenschlusses nötigen formalen und
+redaktionellen Anpassungen in Gesetzen, Dekreten und Grossratsbeschlüssen zu beschliessen. Für
+weitergehende Anpassungen bleibt die Zuständigkeit des Grossen Rates vorbehalten.
 2. Zusammenarbeit der Gemeinden
 Art. 5
 Grundsatz der Freiwilligkeit
@@ -168,7 +173,6 @@ die Grundzüge der Organisation sowie die Art und den Umfang der eingesetzten Mi
 3. Organe
 3.1 Begriff und Zuständigkeiten
 Art. 9
-
 Organisationshoheit
 Im Rahmen des übergeordneten Rechts steht den Gemeinden die Organisationshoheit zu.
 Art. 10
@@ -233,6 +237,7 @@ Organisationsreglement bestimmten kleineren Teil der Stimmberechtigten unterzeic
 3 Sieht das Organisationsreglement keine längere Frist vor, ist das Begehren innert 30 Tagen seit der
 
 Bekanntmachung des Beschlusses des Gemeindeorgans einzureichen.
+
 Art. 15
 Initiative
 1. Voraussetzungen
@@ -240,7 +245,6 @@ Initiative
 
 mit einer Initiative den Erlass, die Änderung oder die Aufhebung von Reglementen oder Beschlüssen
 verlangen, die in der Zuständigkeit der Stimmberechtigten oder des Gemeindeparlamentes liegen.
-
 2 Das Organisationsreglement kann bestimmt umschriebene weitere Gegenstände, welche in die
 
 Zuständigkeit eines andern als in Absatz 1 genannten Organs fallen, dem Initiativrecht unterstellen.
@@ -289,6 +293,7 @@ Elektronische Stimmabgabe
 1 Die Gemeinden können für Urnenabstimmungen und -wahlen die elektronische Stimmabgabe einführen,
 
 sobald dies kantonal möglich ist und die technischen und organisatorischen Voraussetzungen erfüllt sind.
+
 2 Der Wille der Stimmberechtigten muss korrekt festgestellt werden können, und das Stimmgeheimnis
 
 muss gewahrt bleiben.
@@ -366,7 +371,6 @@ ständigen Kommissionen, soweit nicht übergeordnete Vorschriften bestehen.
 Mitgliederzahl fest.
 Art. 29
 Nichtständige Kommissionen
-
 1 Die Stimmberechtigten, das Gemeindeparlament oder der Gemeinderat können zur Behandlung
 
 einzelner in ihre Zuständigkeit fallender Geschäfte nichtständige Kommissionen einsetzen, soweit nicht
@@ -432,7 +436,6 @@ Amtsdauer.
 Rechnungsprüfungsorgans und von Kommissionen sowie die Wählbarkeit des Präsidiums und des
 Vizepräsidiums der Gemeindeversammlung darf nicht durch Höchstaltersgrenzen beschränkt werden.
 [Eingefügt am 23. 6. 2004]
-
 5 Das Reglement kann für Jugendparlamente angemessene Höchst- und Mindestaltersgrenzen festlegen.
 
 [Eingefügt am 23. 6. 2004]
@@ -586,6 +589,7 @@ W die Zahl der an der Wahl teilnehmenden Stimmberechtigten.
 3 Ergibt die Rechnung
 
 so hat die Minderheit Anspruch auf
+
 wenigstens 1,40 bis 2,80
 
 1 Sitz
@@ -676,11 +680,11 @@ Interessenbindung, Äusserungsrecht
 2 Sie dürfen sich vor Verlassen des Raumes zur Sache äussern.
 
 Art. 49
+
 Protokoll
 Über die Verhandlungen der Stimmberechtigten, des Parlamentes, des Gemeinderates und der
 Kommissionen ist Protokoll zu führen.
 Art. 49a [Eingefügt am 10. 4. 2008]
-
 Rügepflicht
 1 Die Verletzung von Zuständigkeits- und Verfahrensvorschriften an der Gemeindeversammlung oder an
 
@@ -691,6 +695,89 @@ nicht hat zugemutet werden können, den Mangel rechtzeitig zu rügen.
 3 Wer rechtzeitige Rügen pflichtwidrig unterlassen hat, kann gegen Wahlen und Beschlüsse nachträglich
 
 nicht mehr Beschwerde führen.
+3a. Amtliche Anzeiger [Eingefügt am 24. 3. 2010]
+Art. 49b [Eingefügt am 24. 3. 2010]
+Grundsatz
+1 Die amtlichen Anzeiger sind die amtlichen Publikationsorgane der Gemeinden.
+2 Die Herausgabe der amtlichen Anzeiger ist Aufgabe der Einwohnergemeinden und der gemischten
+
+Gemeinden.
+Art. 49c [Eingefügt am 24. 3. 2010]
+Bezeichnung und Geltungsbereich der amtlichen Anzeiger
+1 Jede Einwohnergemeinde und jede gemischte Gemeinde bezeichnet einen amtlichen Anzeiger als
+
+amtliches Publikationsorgan.
+2 Die amtlichen Publikationsorgane der Burgergemeinden und der burgerlichen Korporationen sind die
+
+von den entsprechenden Einwohnergemeinden und gemischten Gemeinden bezeichneten amtlichen
+Anzeiger.
+3 Als amtliche Publikationsorgane der Kirchgemeinden und Gesamtkirchgemeinden der Landeskirchen,
+
+der Gemeindeverbände, der Unterabteilungen, der Schwellenkorporationen und der Regionalkonferenzen
+gelten die von den Einwohnergemeinden und gemischten Gemeinden im betreffenden Gebiet
+bezeichneten amtlichen Anzeiger.
+4 Die Herausgabe eines gemeinsamen amtlichen Anzeigers für mehrere Gemeinden innerhalb derselben
+
+Verwaltungsregion ist zulässig.
+Art. 49d [Eingefügt am 24. 3. 2010]
+Form
+1 Die amtlichen Anzeiger werden in gedruckter Form herausgegeben.
+2 Sie können zusätzlich in elektronischer Form herausgegeben werden. Massgebend ist die gedruckte
+
+Form.
+Art. 49e [Eingefügt am 24. 3. 2010]
+Amtlicher Teil
+1 Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel
+
+2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21], von Behörden
+der Landeskirchen sowie des Bundes veröffentlicht werden.
+2 Der Inhalt der in den amtlichen Anzeigern veröffentlichten amtlichen Bekanntmachungen gilt als
+
+bekannt.
+3 Die Anzeigerträgerschaften regeln die Kosten für die Veröffentlichung von amtlichen
+
+Bekanntmachungen der Gemeinden.
+4 Die Veröffentlichung von amtlichen Bekanntmachungen der Behörden der Landeskirchen, des Kantons
+
+und des Bundes erfolgt entgeltlich. Vorbehalten bleiben abweichende Regelungen der
+Anzeigerträgerschaften.
+Art. 49f [Eingefügt am 24. 3. 2010]
+
+Nichtamtlicher Teil
+1 Die amtlichen Anzeiger dürfen einen nichtamtlichen Teil enthalten, der vom amtlichen Teil klar zu
+
+trennen ist.
+2 Verboten sind redaktionell aufbereitete meinungsbildende Textbeiträge und Kommentare sowie Inserate
+
+und übrige Textbeiträge, welche die öffentliche Ruhe und Ordnung gefährden, diskriminierend oder
+unsittlich sind.
+3 Zulässig sind Textbeiträge der Gemeindebehörden, welche der Wahrnehmung ihres
+
+Informationsauftrages nach Informationsgesetz dienen.
+4 Die Anzeigerträgerschaften legen die Kosten von Veröffentlichungen im nichtamtlichen Teil fest.
+
+Art. 49g [Eingefügt am 24. 3. 2010]
+Zustellungspflicht, Zugänglichkeit, Aufbewahrung
+1 Die amtlichen Anzeiger sind allen Betrieben und Haushaltungen im Verteilgebiet mit Ausnahme von
+
+Ferien- und Zweitwohnungen kostenlos zuzustellen.
+2 Die Gemeinden sorgen dafür, dass ihre in den amtlichen Anzeigern veröffentlichten amtlichen
+
+Bekanntmachungen des laufenden und des vorausgegangenen Jahres von jeder Person kostenlos
+eingesehen werden können.
+3 Die Einwohnergemeinden und gemischten Gemeinden bezeichnen die Stellen, welche die amtlichen
+
+Teile der von ihnen bezeichneten amtlichen Anzeiger dauerhaft aufzubewahren haben.
+Art. 49h [Eingefügt am 24. 3. 2010]
+Vertrieb und Beilagen
+1 Die amtlichen Anzeiger können als lose Beilage zu einer Tages- oder Wochenzeitung vertrieben
+
+werden. Artikel 49g Absatz 1 gilt sinngemäss.
+2 Die amtlichen Anzeiger dürfen lose Beilagen enthalten. Für diese gelten die inhaltlichen Vorschriften wie
+
+für den nichtamtlichen Teil gemäss Artikel 49f Absatz 2. Zulässig sind Textbeiträge der
+Gemeindebehörden, welche der Wahrnehmung ihres Informationsauftrages nach Informationsgesetz
+dienen, sowie Kulturbeilagen.
 4. Rechtsetzung
 Art. 50
 Grundsatz der Selbstgesetzgebung
@@ -717,6 +804,7 @@ Stimmberechtigten oder, wo ein solches besteht, das Gemeindeparlament zur Rechts
 dabei kein Regelungsspielraum offen, kann der Gemeinderat die Änderung selber beschliessen.
 Art. 53
 Delegation
+
 1 Die Stimmberechtigten können eigene Rechtsetzungsbefugnisse an das Parlament oder an den
 
 Gemeinderat und Rechtsetzungsbefugnisse des Parlaments an den Gemeinderat delegieren.
@@ -742,7 +830,6 @@ Vorprüfung wird keine Gebühr erhoben. [Fassung vom 23. 6. 2004]
 2 Nicht genehmigungspflichtige Erlasse können der zuständigen kantonalen Stelle zur Vorprüfung
 
 unterbreitet werden. Für die Vorprüfung wird eine Gebühr nach Zeitaufwand erhoben. [Fassung vom 23. 6.
-
 2004]
 3 ... [Aufgehoben am 23. 6. 2004]
 
@@ -777,6 +864,7 @@ Einspruch, so überweist die zuständige Stelle der Gemeinde die Akten der Unter
 dem Untersuchungsrichter.
 Art. 60
 3. Strafverfahren
+
 1 Die urteilende Behörde orientiert die Gemeinde über den Ausgang des Strafverfahrens.
 2 Die Bussen fallen in die Gemeindekasse.
 
@@ -795,7 +883,6 @@ Art. 63
 Überprüfung der Aufgabenerfüllung
 Die Gemeinden überprüfen die sachgerechte und wirtschaftliche Aufgabenerfüllung laufend.
 Art. 64
-
 Träger der Aufgaben
 1 Die Gemeinden können unter Vorbehalt besonderer Bestimmungen die Aufgaben
 
@@ -848,6 +935,7 @@ Gemeinden unterstehen.
 Art. 67
 Beteiligung an privatrechlichen Institutionen
 Die Gemeinden können sich an privatrechtlichen Institutionen beteiligen.
+
 Art. 68
 Erfüllung durch Dritte
 1 Die Gemeinden ordnen die Zuständigkeit zur Übertragung von Aufgaben an Dritte in einem Reglement.
@@ -875,7 +963,6 @@ Art. 69a [Eingefügt am 31. 3. 2009]
 Archivierung
 Für die Archivführung gelten die Vorschriften der kantonalen Gesetzgebung über die Archivierung.
 6. Finanzhaushalt
-
 Art. 70
 Grundsatz
 1 Die Gemeinde sorgt für
@@ -916,6 +1003,7 @@ Aussicht auf Deckung gemäss Artikel 74 besteht.
 3 Der Regierungsrat erlässt Mindestvorschriften über die Abschreibungen.
 
 Art. 74
+
 Bilanzfehlbetrag
 1 Der Bilanzfehlbetrag muss innert acht Jahren seit der erstmaligen Bilanzierung abgeschrieben sein.
 2 Der Bilanzfehlbetrag darf einen Drittel des ordentlichen Jahressteuerertrages nicht übersteigen.
@@ -991,10 +1079,14 @@ c
 weitere Abweichungen von den Vorschriften über den Finanzhaushalt, soweit die Abweichungen
 durch neue Formen der Verwaltungsführung begründet sind.
 
-Art. 79
-Genehmigung der Jahresrechnung
-Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für die aufsichtsrechtliche
-Genehmigung der Jahresrechnungen der Gemeinden (Passation).
+Art. 79 [Fassung vom 24. 3. 2010]
+
+Entwicklung der Finanzlage
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion betreibt gestützt auf die Finanzplanung
+ein System für die Früherkennung von Fehlentwicklungen bei den Finanzhaushalten der
+Einwohnergemeinden, gemischten Gemeinden, Gesamtkirchgemeinden und Kirchgemeinden.
+2 Die Ergebnisse des Früherkennungssystems sind nicht öffentlich.
+
 7. Verantwortlichkeiten
 Art. 80
 Pflichten der Mitglieder der Organe und des Personals
@@ -1032,12 +1124,12 @@ c
 
 Einstellung im Amt bis zu sechs Monaten mit Kürzung oder Entzug der Besoldung.
 
-4 Die Justiz-, Gemeinde- und Kirchendirektion verfügt die Abberufung auf Antrag der Disziplinarbehörde,
+4 Die Disziplinarbehörden können bei der zuständigen kantonalen Behörde die Abberufung von
 
-wenn Unfähigkeit, dauerhaft ungenügende Leistungen, schwere oder wiederholte Dienstpflichtverletzung
-oder ein anderer wichtiger Grund die Fortsetzung der Amtsführung unzumutbar machen. Gegen diese
-Verfügung kann Verwaltungsgerichtsbeschwerde erhoben werden. Diese Beschwerde hat keine
-aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an. [Fassung vom 16. 9. 2004]
+Behördenmitgliedern oder Personen im Arbeitsverhältnis mit bestimmter Amtsdauer beantragen, wenn
+Unfähigkeit, dauerhaft ungenügende Leistungen, schwere oder wiederholte Dienstpflichtverletzung oder
+ein anderer wichtiger Grund die Fortsetzung der Amtsführung unzumutbar machen. [Fassung vom 24. 3.
+2010]
 5 Besondere kantonale Disziplinarvorschriften bleiben vorbehalten.
 
 Art. 82
@@ -1046,23 +1138,45 @@ Art. 82
 
 ordnungsgemässe Verwaltung der Gemeinde durch grobe Amtspflichtverletzungen gestört oder ernstlich
 gefährdet erscheint und das übergeordnete Gemeindeorgan nicht wirksam einschreitet.
-2 Der Regierungsstatthalterin oder dem Regierungsstatthalter stehen die Befugnisse gemäss Artikel 81
+2 Der Regierungsstatthalterin oder dem Regierungsstatthalter stehen die Befugnis gemäss Artikel 81
 
-Absatz 3 und 4 zu.
-Art. 83
-3. Verfahren
-1 Vor dem Verhängen einer Disziplinarstrafe ist der betroffenen Person Gelegenheit zu geben, die Akten
+Absatz 3 und das Antragsrecht nach Artikel 81 Absatz 4 bei Behördenmitgliedern zu. Sie oder er ist befugt,
+das Abberufungsverfahren bei Personen im Arbeitsverhältnis mit bestimmter Amtsdauer von Amtes wegen
+einzuleiten. [Fassung vom 24. 3. 2010]
+3 Zuständig für die Abberufung gemäss Artikel 81 Absatz 4 ist [Absatz 3 eingefügt am 24. 3. 2010]
 
-einzusehen, Beweisanträge zu stellen und sich zur Sache zu äussern. Im übrigen ist das Gesetz über die
-Verwaltungsrechtspflege anwendbar.
-2 Während eines Abberufungsverfahrens ist die betroffene Person in ihrem Amt eingestellt.
-3 Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung der Besoldung
+a
 
-vorläufig ganz oder teilweise einstellen lassen. Der zurückbehaltene Betrag wird nachbezahlt, wenn über
-die Abberufung rechtskräftig entschieden ist. [Fassung vom 10. 4. 2008]
+die Justiz-, Gemeinde- und Kirchendirektion bei Behördenmitgliedern,
+
+b
+
+die Regierungsstatthalterin oder der Regierungsstatthalter bei Personen im Arbeitsverhältnis mit
+bestimmter Amtsdauer.
+
+Art. 83 [Fassung vom 24. 3. 2010]
+3. Verfahren und Rechtspflege
+1 Vor dem Verhängen einer Disziplinarmassnahme ist der betroffenen Person Gelegenheit zu geben, die
+
+Akten einzusehen, Beweisanträge zu stellen und sich zur Sache zu äussern.
+
+2 Mit der Eröffnung eines Abberufungsverfahrens ist die betroffene Person im Amt eingestellt.
+3 Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung des Gehalts vorläufig
+
+ganz oder teilweise einstellen lassen. Der zurückbehaltene Betrag wird nachbezahlt, wenn die Abberufung
+rechtskräftig abgelehnt ist.
+4 Gegen die Abberufungsverfügung kann Verwaltungsgerichtsbeschwerde erhoben werden. Diese
+
+Beschwerde hat keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
+5 Verfahren und Rechtspflege richten sich im Übrigen nach den Vorschriften des Gesetzes vom 23. Mai
+
+1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
 Art. 84 [Fassung vom 10. 4. 2008]
 Vermögensrechtliche Verantwortlichkeit
-1 Die Gemeinden haften sinngemäss nach den für den Kanton geltenden Bestimmungen.
+1 Für die vermögensrechtliche Verantwortlichkeit gelten die Haftungsbestimmungen der
+
+Personalgesetzgebung des Kantons sinngemäss. Artikel 104b des Personalgesetzes vom 16. September
+2004 (PG) [BSG 153.01] findet keine Anwendung. [Fassung vom 24. 3. 2010]
 2 Der Gemeinderat erlässt die Verfügung über streitige Ansprüche gegen die Gemeinde auf
 
 Schadenersatz oder Genugtuung, wenn das kommunale Recht keine andere Regelung vorsieht.
@@ -1160,7 +1274,6 @@ Verwaltungsrechtspflege [BSG 155.21].
 Art. 92–107
 ... [Aufgehoben am 10. 4. 2008]
 II. Besondere Bestimmungen
-
 1. Einwohnergemeinden
 Art. 108
 Begriff
@@ -1177,6 +1290,7 @@ Den Einwohnergemeinden obliegen alle Gemeindeaufgaben, die nicht aufgrund besond
 von einer anderen gemeinderechtlichen Körperschaft erfüllt werden.
 Art. 111
 Bürgerrecht
+
 Das Gemeindebürgerrecht wird durch die kantonale Bürgerrechtsgesetzgebung geregelt.
 2. Burgergemeinden und burgerliche Korporationen
 Art. 112
@@ -1225,7 +1339,6 @@ Einwohnergemeinde abzutreten oder seinen Ertrag zu öffentlichen Zwecken, nament
 Einwohnergemeinde, zu verwenden. Geschieht dies nicht, so wird der Vermögensertrag nach seiner in
 den Reglementen umschriebenen Bestimmung verwendet.
 Art. 115
-
 4. Übertragung der Verwaltung an die Einwohnergemeinde
 1 Die Burgergemeinden können in ihrem Reglement die Besorgung ihrer Aufgaben der
 
@@ -1245,6 +1358,7 @@ Burgerliche Korporationen
 Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder Zünfte der Burgergemeinde
 Bern und die burgerlichen Nutzungskörperschaften anerkannt.
 3. Gemischte Gemeinden
+
 Art. 118
 Begriff
 1 Die gemischten Gemeinden sind Vereinigungen der Einwohnergemeinden mit einer oder mehreren am
@@ -1312,6 +1426,7 @@ bestehende öffentlich-rechtliche [Fassung vom 17. 6. 2007] Gebietskörperschaft
 
 zur Erfüllung. Sie können weitere Aufgaben übernehmen, soweit die Gesamtgemeinden diese nicht selbst
 erfüllen.
+
 Art. 124
 Bildung
 Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates. Sein Beschluss ist
@@ -1380,6 +1495,7 @@ Bestimmungen der Kirchengesetzgebung.
 3 Löst sich eine Gesamtkirchgemeinde auf, haften die betroffenen Kirchgemeinden für den
 
 Schuldenüberschuss.
+
 6. Gemeindeverbände
 Art. 130
 Begriff
@@ -1415,7 +1531,6 @@ Weisungen erteilen.
 Art. 134
 Organisationsreglement
 1 Die Gemeindeverbände erlassen ein Organisationsreglement.
-
 2 Das Organisationsreglement ordnet mindestens
 
 a
@@ -1464,6 +1579,7 @@ Zweck, Aufgaben, Beschlüsse
 1 Regionalkonferenzen dienen der wirkungsvollen Erfüllung der Aufgaben der beteiligten Gemeinden.
 2 Sie nehmen die ihnen vom Kanton und von den Gemeinden übertragenen Aufgaben wahr.
 3 Die Beschlüsse der Regionalkonferenzen sind verbindlich.
+4 Die Regionalkonferenzen sind im Rahmen ihrer Zuständigkeiten autonom. [Eingefügt am 24. 3. 2010]
 
 Art. 138 [Fassung vom 17. 6. 2007]
 Bildung und Auflösung
@@ -1493,7 +1609,6 @@ abweichende Regelungen in der besonderen Gesetzgebung.
 3 Der Regierungsrat bezeichnet die Gemeinden, die gleichzeitig zwei benachbarten Regionalkonferenzen
 
 als Mitglied angehören können (Doppelmitgliedschaft).
-
 Art. 140 [Fassung vom 17. 6. 2007]
 Grenzüberschreitende Zusammenarbeit und Beizug Dritter
 1 Der Regierungsrat regelt die Mitgliedschaft von ausserkantonalen Gemeinden in den bernischen
@@ -1548,10 +1663,16 @@ benachbarten Gebiet angehören (erweiterte Teilkonferenz).
 3 Sofern es die besondere Gesetzgebung vorsieht, können einer Teilkonferenz im Geschäftsreglement
 
 obligatorische Aufgaben zur Erfüllung zugewiesen werden.
-4 Einer Teilkonferenz gehören die Gemeinden an, die der Übertragung der betreffenden Aufgaben
+4 Die Bildung einer Teilkonferenz zur Erfüllung von weiteren Aufgaben bedarf der Zustimmung der
+
+Regionalkonferenz. [Fassung vom 24. 3. 2010]
+5 Einer Teilkonferenz gehören die Gemeinden an, die der Übertragung der betreffenden Aufgaben
 
 zugestimmt haben oder die zur Erfüllung der betreffenden obligatorischen Aufgaben verpflichtet sind.
-5 Die Bestimmungen für die Regionalkonferenzen gelten für Teilkonferenzen sinngemäss.
+[Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
+6 Die Bestimmungen für die Regionalkonferenzen gelten für Teilkonferenzen sinngemäss. [Absätze 5 und
+
+6 entsprechen den bisherigen Absätzen 4 und 5]
 
 Art. 144 [Eingefügt am 17. 6. 2007]
 Organisation
@@ -1596,7 +1717,11 @@ Die Verhandlungsunterlagen sind in beiden Sprachen vorzulegen.
 
 davon abweichende Regelungen erlassen, soweit die Verordnung dafür Raum lässt. Die Regelungen der
 Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale Stelle.
+5 Die amtlichen Bekanntmachungen der Regionalkonferenzen werden in den amtlichen Anzeigern
+
+veröffentlicht. [Eingefügt am 24. 3. 2010]
 Art. 145 [Eingefügt am 17. 6. 2007]
+
 Regionalversammlung
 1. Zusammensetzung, Weisungsrecht
 1 In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und die
@@ -1627,7 +1752,12 @@ d
 die Einsetzung der Geschäftsstelle, sofern das Geschäftsreglement keine abweichende
 Regelung enthält.
 
-2 Sie ist unter Vorbehalt der fakultativen Volksabstimmung (Art. 150) zuständig für
+2 Sie verabschiedet zuhanden der Gemeinden die Reglemente zur Übertragung von weiteren Aufgaben
+
+an die Regionalkonferenz oder an eine Teilkonferenz. [Fassung vom 24. 3. 2010]
+3 Sie ist unter Vorbehalt der fakultativen Volksabstimmung (Art. 150) zuständig für [Absatz 3 Fassung vom
+
+24. 3. 2010]
 
 a
 
@@ -1637,30 +1767,40 @@ b
 
 die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der
 Regionalkonferenz, sofern die betreffenden Reglemente diese Zuständigkeit nicht der
-obligatorischen Abstimmung unterstellen, und
+obligatorischen Abstimmung unterstellen,
 
 c
 
-den Erlass und die Änderung des Geschäftsreglements (Art. 144 Abs. 4).
+den Erlass, die Änderung und die Aufhebung des Geschäftsreglements (Art. 144 Abs. 4) und
 
-3 Die Regionalversammlung beschliesst, soweit nach den Vorschriften des Bundes, des Kantons oder der
+d
 
-Regionalkonferenz nicht ein anderes Organ zuständig ist.
+den Erlass, die Änderung und die Aufhebung der übrigen Reglemente.
+
+4 Sie kann die Geschäftsleitung und die Kommissionen zum Erlass von Verordnungen ermächtigen.
+
+[Fassung vom 24. 3. 2010]
+5 Die Regionalversammlung beschliesst, soweit nach den Vorschriften des Bundes, des Kantons oder der
+
+Regionalkonferenz nicht ein anderes Organ zuständig ist. [Absatz 5 entspricht dem bisherigen Absatz 3]
 Art. 147 [Eingefügt am 17. 6. 2007]
 Kommissionen
 1 Die Regionalversammlung kann Kommissionen einsetzen.
 2 Sie bestimmt Aufgaben, Zuständigkeit, Organisation und Zusammensetzung der Kommissionen.
 
 Vorbehalten bleiben die Bestimmungen der besonderen Gesetzgebung.
-3 Die Übertragung von Entscheidbefugnissen an die Kommissionen bedarf einer Grundlage im
+3 Die Mitgliedschaft von Gemeindevertreterinnen und Gemeindevertretern in Kommissionen endet, wenn
 
-Geschäftsreglement.
-4 Kommissionen können bei Bedarf Ausschüsse (Subkommissionen) einsetzen und Dritte (Vertretungen
+die betroffenen Personen aus ihren Funktionen in der vertretenen Gemeinde ausscheiden oder ihren
+Wohnsitz in eine andere Gemeinde ausserhalb der Regionalkonferenz verlegen. [Fassung vom 24. 3. 2010]
+4 Die Übertragung von Entscheidbefugnissen an die Kommissionen bedarf einer Grundlage im
+
+Geschäftsreglement. [Absätze 4und 5 entsprechen den bisherigen Absätzen 3 und 4]
+5 Kommissionen können bei Bedarf Ausschüsse (Subkommissionen) einsetzen und Dritte (Vertretungen
 
 des Kantons und der Nachbarregionen, Sachverständige usw.) beiziehen. Die Beigezogenen haben kein
-Stimmrecht.
+Stimmrecht. [Absätze 4und 5 entsprechen den bisherigen Absätzen 3 und 4]
 Art. 148 [Eingefügt am 17. 6. 2007]
-
 Beschlussfassung und Stimmkraft
 1 Die Regionalversammlung ist beschlussfähig, wenn die Mehrheit der Stimmen vertreten ist.
 2 Bei Abstimmungen entscheidet die Mehrheit der vertretenen Stimmen. Vorbehalten bleibt Absatz 4. Das
@@ -1679,9 +1819,13 @@ bis 1000 Einwohnerinnen und Einwohner
 
 pro weitere 3000 Einwohnerinnen und Einwohner 1 Stimme
 oder einen Bruchteil davon zusätzlich
-4 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-
+4 Die für die Berechnung der Stimmkraft massgebliche Einwohnerzahl wird nach den Artikeln 7 und 9 des
 
-Jura bernois gilt Folgendes:
+Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) [BSG 631.1] ermittelt.
+[Fassung vom 24. 3. 2010]
+5 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-
+
+Jura bernois gilt Folgendes: [Absatz 5 entspricht dem bisherigen Absatz 4]
 a
 
 Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten, die den Berner Jura
@@ -1809,26 +1953,27 @@ Art. 154 [Eingefügt am 17. 6. 2007]
 Finanzhaushalt
 1 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die Gemeinden geltenden
 
-Bestimmungen.
+Bestimmungen. Die Bildung von Eigenkapital ist zulässig. [Fassung vom 24. 3. 2010]
 2 Die Geschäftsleitung ist verantwortlich für die Führung des Finanzhaushalts.
-3 Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan.
+3 Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan. Artikel 37 Absatz 2 gilt
 
+sinngemäss. [Fassung vom 24. 3. 2010]
 Art. 155 [Eingefügt am 17. 6. 2007]
 Finanzierung, Kostenverteilung
 1 Die mit der Geschäftsführung einer Regionalkonferenz zusammenhängenden Verwaltungskosten
 
 werden auf die Gemeinden nach Massgabe ihrer Einwohnerzahl verteilt.
-2 Die massgebliche Einwohnerzahl wird nach Artikel 7 des Gesetzes vom 27. November 2000 über den
+2 Die massgebliche Einwohnerzahl wird nach den Artikeln 7 und 9 FILAG ermittelt. [Fassung vom 24. 3.
 
-Finanz- und Lastenausgleich (FILAG [BSG 631.1]) ermittelt.
+2010]
 3 Der Kanton gewährt angemessene Beiträge an die Verwaltungskosten der Regionalkonferenzen in
 
 Form von Grundbeiträgen und zusätzlichen Pro-Kopf-Beiträgen. Die Übersetzungskosten der
 Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
-
 4 Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung von Staatsbeiträgen an
 
 Vorhaben im Bereich der obligatorischen Aufgaben.
+
 5 Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der von den Gemeinden
 
 übertragenen weiteren Aufgaben fest.
@@ -1859,6 +2004,9 @@ Vorbehalten bleiben besondere Vorschriften, die andere kantonale Stellen damit b
 vom 10. 4. 2008]
 3 Die Artikel 85 ff. gelten sinngemäss.
 
+Art. 158a [Eingefügt am 24. 3. 2010]
+Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regionalkonferenzen sinngemäss
+Anwendung.
 9. Übergangs- und Schlussbestimmungen [Titel Fassung vom 17. 6. 2007]
 Art. 159 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Finanzhaushaltsgleichgewicht
@@ -1969,10 +2117,10 @@ Art. 164 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 14
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 16. März 1998
+
 Im Namen des Grossen Rates
 Der Präsident: Seiler
 Der Staatsschreiber: Nuspliger
-
 RRB Nr. 1972 vom 2. September 1998
 Inkraftsetzung auf den 1. Januar 1999
 Anhang
@@ -2007,3 +2155,5 @@ Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
 über die politischen Rechte, BAG 09–111 (II.), in Kraft am 1. 1. 2010
 31.3.2009 G
 über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
+24.3.2010 G
+BAG 10–75, in Kraft am 1. 11. 2010
