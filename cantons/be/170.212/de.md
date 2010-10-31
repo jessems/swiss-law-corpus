@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.212"
 title: "Verordnung über das Geschäftsreglement für die Regionalkonferenzen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130920/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/130926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23276"
 format: "pdf"
 ---
@@ -106,8 +106,8 @@ den Austritt von Gemeinden,
 
 f
 
-die Finanzierung, insbesondere die Verteilung eines Aufwandüberschusses auf die betroffenen
-Gemeinden,
+die Finanzierung, insbesondere die Kostenverteilung auf die Gemeinden, [Fassung vom 25. 8.
+2010]
 
 g
 
@@ -369,19 +369,25 @@ Zuständigkeiten
 
 a
 
-ihre Präsidentin oder ihren Präsidenten,
+ihre Präsidentin oder ihren Präsidenten (Art. 13 Abs. 1), [Fassung vom 25. 8. 2010]
 
 b
 
-die Mitglieder der Geschäftsleitung,
+die Vizepräsidentin oder den Vizepräsidenten (Art. 13 Abs. 2), [Fassung vom 25. 8. 2010]
 
 c
 
-die Mitglieder der Kommissionen,
+die Mitglieder der Geschäftsleitung, [Die Buchstaben c bis e entsprechen den bisherigen Buchstaben
+b bis d]
 
 d
 
-das Kontrollorgan.
+die Mitglieder der Kommissionen, [Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b
+bis d]
+
+e
+
+das Kontrollorgan. [Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b bis d]
 
 2 Sie behandelt zuhanden der regionalen Volksabstimmung zustande gekommene Referenden und
 
@@ -399,8 +405,9 @@ die in der besonderen Gesetzgebung bezeichneten Gegenstände,
 
 b
 
-den Voranschlag, die Jahresrechnung sowie Verpflichtungskredite und Nachkredite mit
-Ausnahme gebundener Ausgaben,
+den Voranschlag, die Jahresrechnung sowie Verpflichtungskredite und unter Vorbehalt von
+Artikel 29 Absatz 1 Buchstabe g Nachkredite mit Ausnahme gebundener Ausgaben, [Fassung
+vom 25. 8. 2010]
 
 c
 
@@ -408,8 +415,7 @@ die Einsetzung von Kommissionen,
 
 d
 
-unter dem Vorbehalt von Absatz 6 Buchstabe d die Ausgestaltung der Geschäftsstelle und den
-Erlass eines allfälligen Personalreglements (Art. 36),
+die Ausgestaltung der Geschäftsstelle (Art. 36), [Fassung vom 25. 8. 2010]
 
 e
 
@@ -438,7 +444,7 @@ Aufgaben der Regionalkonferenz an Dritte,
 
 d
 
-den Erlass eines Personalreglements für die Geschäftsstelle,
+den Erlass eines allfälligen Personalreglements für die Geschäftsstelle, [Fassung vom 25. 8. 2010]
 
 e
 
@@ -496,10 +502,10 @@ aus neun Personen.
 2 Die Präsidentin oder der Präsident der Regionalversammlung sowie die Vertreterin oder der Vertreter
 
 der Stadt Biel/Bienne gehören der Geschäftsleitung von Amtes wegen an.
+
 3 Die übrigen Mitglieder werden aus der Mitte der Regionalversammlung auf eine Amtsdauer von vier
 
 Jahren gewählt.
-
 4 In der Geschäftsleitung müssen die deutschsprachigen und die französischsprachigen Gemeinden
 
 angemessen vertreten sein.
@@ -530,7 +536,7 @@ Tagen ein.
 
 Beschlüsse fasst, finden die für die Regionalversammlung geltenden Bestimmungen sinngemäss
 Anwendung.
-Art. 29
+Art. 29 [Fassung vom 25. 8. 2010]
 Zuständigkeiten
 1 Die Geschäftsleitung
 
@@ -541,66 +547,95 @@ Regionalversammlung vor und führt deren Beschlüsse aus,
 
 b
 
-erstellt den Finanzplan und unterbreitet diesen der Regionalversammlung zur Kenntnisnahme,
+erlässt gestützt auf die entsprechende Ermächtigung der Regionalversammlung (Art. 146 Abs. 4
+GG) Verordnungen,
 
 c
+
+passt die Erlasse der Regionalkonferenz an, wenn das übergeordnete Recht die Anpassungen
+verlangt und der Regionalkonferenz dabei kein Regelungsspielraum offensteht,
+
+d
+
+erstellt den Finanzplan und unterbreitet diesen der Regionalversammlung zur Kenntnisnahme,
+
+e
 
 ist verantwortlich für die Führung des Finanzhaushalts nach den Vorschriften der
 Gemeindegesetzgebung und sorgt für dessen zweckmässige Organisation sowie für ein
 wirksames internes Kontrollsystem,
 
-d
+f
 
 beschliesst gebundene Ausgaben unabhängig von deren Höhe,
 
-e
+g
+
+beschliesst Nachkredite bis zu 5000 Franken sowie Nachkredite zu bewilligten
+Voranschlagskrediten, wenn diese nicht mehr als zehn Prozent des ursprünglichen Kredits und
+nicht mehr als 100 000 Franken betragen,
+
+h
 
 verfügt über bewilligte Mittel,
 
-f
+i
 
 sorgt für die Publikation von Beschlüssen, die der fakultativen Volksabstimmung unterliegen,
 
-g
+k
+
+bescheinigt den Beginn der Unterschriftensammlung für Initiativen,
+
+l
 
 prüft eingereichte Initiativen auf ihre Rechtmässigkeit und verfügt gegebenenfalls deren
 Ungültigkeit, soweit der Mangel reicht,
 
-h
-
-nimmt zuhanden der Regionalversammlung zu eingereichten Initiativen und Referenden Stellung,
-
-i
+m nimmt zuhanden der Regionalversammlung zu eingereichten Initiativen und Referenden Stellung,
+n
 
 ordnet regionale Abstimmungen über Initiativen und Referenden sowie die Auflösung der
 Regionalkonferenz an,
 
-k
+o
 
 legt der Regionalversammlung zuhanden der Gemeinden die Reglemente für die Übertragung
 von weiteren Aufgaben (Art. 5) vor,
 
-l
+p
 
 vertritt die Regionalkonferenz gegenüber dem Kanton, den Gemeinden, den anderen
 Regionalkonferenzen, dem Bund sowie weiteren Dritten,
 
-m sorgt für die Information der Öffentlichkeit und die Konsultationen gemäss Artikel 153 Absätze 2
+q
+
+sorgt für die Information der Öffentlichkeit und die Konsultationen gemäss Artikel 153 Absätze 2
 und 3 GG,
-n
+
+r
 
 wahrt im Fall von Beschwerden die Interessen der Regionalkonferenz, soweit die
 Regionalversammlung nichts anderes beschliesst,
 
-o
+s
 
 berichtet der Regionalversammlung regelmässig über ihre Tätigkeit und die Tätigkeit der
-Geschäftsstelle.
+Geschäftsstelle,
 
-2 Sie kann die Geschäftsstelle zur Verwendung bewilligter Mittel oder zur Vertretung der
+t
+
+beschliesst über geringfügige Änderungen von regionalen Richtplänen.
+
+2 Sie ist zuständig für die Anstellung der Geschäftsführerin oder des Geschäftsführers sowie des übrigen
+
+Personals oder für die Vergabe des Geschäftsführungsauftrags an eine natürliche oder juristische Person.
+Sie kann die Geschäftsführerin oder den Geschäftsführer ermächtigen, das übrige Personal der
+Geschäftsstelle anzustellen.
+3 Sie kann die Geschäftsstelle zur Verwendung bewilligter Mittel oder zur Vertretung der
 
 Regionalkonferenz gegenüber bestimmten Dritten ermächtigen.
-3 Die Regionalversammlung kann der Geschäftsleitung Aufträge oder Weisungen in Bezug auf die Art
+4 Die Regionalversammlung kann der Geschäftsleitung Aufträge oder Weisungen in Bezug auf die Art
 
 ihrer Aufgabenerfüllung erteilen.
 Art. 30
@@ -673,9 +708,16 @@ Referenden Stellung, die ihren Tätigkeitsbereich betreffen,
 
 d
 
-stellen der Regionalversammlung die erforderlichen Anträge.
+stellen der Regionalversammlung die erforderlichen Anträge, [Fassung vom 25. 8. 2010]
 
-2 Sie beschliessen in der Sache selbst nicht abschliessend.
+e
+
+erlassen Verordnungen gestützt auf die entsprechende Ermächtigung der Regionalversammlung.
+[Eingefügt am 25. 8. 2010]
+
+2 Sie beschliessen in der Sache unter Vorbehalt von Absatz 1 Buchstabe e nicht abschliessend. [Fassung
+
+vom 25. 8. 2010]
 3 Sie können
 
 a
@@ -723,6 +765,7 @@ kann einzelne Zuständigkeiten nach Artikel 38 besonderen Dritten übertragen.
 
 Art. 37
 Aufsicht
+
 1 Die Geschäftsstelle steht unter der Aufsicht der Geschäftsleitung.
 2 Die Geschäftsleitung kann der Geschäftsstelle Weisungen in Bezug auf die Erfüllung ihrer Aufgaben
 
@@ -742,7 +785,6 @@ Regionalkonferenz in Zukunft angehen soll.
 4 Sie nimmt weitere Aufgaben wahr, die ihr die Geschäftsleitung überträgt (Art. 29 Abs. 2).
 
 2.2.6 Kontrollorgan
-
 Art. 39
 Zusammensetzung
 1 Die Regionalversammlung wählt als Kontrollorgan eine dazu befähigte Stelle.
@@ -803,7 +845,6 @@ Geschäftsleitung, Geschäftsstelle, Kontrollorgan
 1 Die Teilkonferenzen setzen ihre Geschäftsleitung und ihre Geschäftsstelle ein. Sie bestimmen die
 
 Zusammensetzung der Geschäftsleitung und die Amtsdauer der Mitglieder. Die allgemeinen
-
 Bestimmungen über die Geschäftsleitung und die Geschäftsstelle gelten mit Ausnahme von Artikel 24
 Absatz 2 sinngemäss.
 2 Das Kontrollorgan der Regionalkonferenz erfüllt seine Aufgaben auch für die Teilkonferenzen, sofern
@@ -857,19 +898,17 @@ Kostenverteilung
 1 Die Gemeinden schulden der Regionalkonferenz Beiträge an die Verwaltungskosten gemäss Artikel 155
 
 GG und an weitere Kosten gemäss der besonderen Gesetzgebung.
-2 Die Kostenverteilung für Aufgaben, welche die Gemeinden den Regionalkonferenzen durch Reglement
+2 Die Kostenverteilung im Bereich der übertragenen weiteren Aufgaben (Art. 5) richtet sich nach den
 
-übertragen, gelten die Bestimmungen des betreffenden Reglements.
-3 Für den Aufwandüberschuss der Teilkonferenzen gilt die Kostenverteilung nach den Absätzen 1 und 2
+Bestimmungen des betreffenden Reglements. [Fassung vom 25. 8. 2010]
+3 Für die Kostenverteilung in Teilkonferenzen gelten die Absätze 1 und 2 sinngemäss. [Fassung vom 25. 8.
 
-sinngemäss.
-Art. 52
+2010]
+
+Art. 52 [Fassung vom 25. 8. 2010]
 Bezahlung der Gemeindebeiträge
-1 Die Beiträge der Gemeinden gemäss Artikel 155 GG werden am 1. Januar des Rechnungsjahres fällig.
-
+Die Beiträge der Gemeinden gemäss Artikel 155 GG werden am 1. Januar des Rechnungsjahres fällig.
 Die Gemeinden überweisen ihre Beiträge bis spätestens am 31. März des betreffenden Rechnungsjahres.
-2 Die Regionalkonferenz rechnet die Beiträge nach Abschluss der Rechnung endgültig ab.
-
 2.5 Auflösung
 Art. 53
 Grundsätze
@@ -908,12 +947,13 @@ Regionalversammlung zur Genehmigung.
 
 3 Die Regionalversammlung beschliesst über die Genehmigung der Rechnung und über die Verteilung
 
-der Liquidationsanteile auf die Verbandsgemeinden. Mit diesem Beschluss gilt die Regionalkonferenz als
-aufgelöst.
+der Liquidationsanteile auf die Gemeinden der Regionalkonferenz [Fassung vom 25. 8. 2010] . Mit diesem
+Beschluss gilt die Regionalkonferenz als aufgelöst.
 4 Die Geschäftsleitung führt die letzten administrativen Arbeiten aus.
 
 3. Inkrafttreten
 Art. 55
+
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 Bern, 24. Oktober 2007
 Im Namen des Regierungsrates
@@ -922,3 +962,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 24.10.2007 V
 BAG 07–120, in Kraft am 1. 1. 2008
+Änderungen
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
