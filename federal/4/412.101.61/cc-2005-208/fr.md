@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES)"
 short: "OCM ES"
 lang: "fr"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20050401-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Ordonnance du DFE
 concernant les conditions minimales de reconnaissance
 des filières de formation et des études postdiplômes
 des écoles supérieures
-du 11 mars 2005 (Etat le 22 mars 2005)
+(OCM ES1)
+du 11 mars 2005 (Etat le 1er novembre 2010)
 
 Le Département fédéral de l’économie,
 vu l’art. 29, al. 3, de la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle (LFPr)1,
+professionnelle (LFPr)2,
 vu l’art. 46, al. 2, LFPr en relation avec l’art. 41 de l’ordonnance du
-19 novembre 2003 sur la formation professionnelle (OFPr)2,
+19 novembre 2003 sur la formation professionnelle (OFPr)3,
 arrête:
 
 Chapitre 1
@@ -58,26 +59,34 @@ f.
 
 social et formation des adultes;
 
-g.
-
-arts visuels et arts appliqués.
-
-3 Les
-
-conditions particulières régissant certains domaines définis à l’al. 2 sont
-réglées dans les annexes de la présente ordonnance.
+g.4 arts visuels, arts appliqués et design;
+h.5 trafic et transports.
 
 RO 2005 1389
 1
-RS 412.10
+Sigle introduit par le ch. I de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 2
+RS 412.10
+3
 RS 412.101
+4
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
+5
+Introduite par le ch. I de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 1
 
 412.101.61
 
-Formation spéciale
+Formation professionnelle
+
+3 Les
+
+conditions particulières régissant certains domaines définis à l’al. 2 sont
+réglées dans les annexes de la présente ordonnance.
 
 Chapitre 2 Conditions de reconnaissance
 Section 1
@@ -114,8 +123,8 @@ secondaire II.
 
 2 Un cycle d’études postdiplômes comprend au minimum 900 heures de formation.
 3 Les prestations de formation à atteindre peuvent, sur la base du nombre d’heures
-
 de formation, être converties selon un système de crédits reconnu. Les soldes restants après la conversion sont arrondis.
+
 Art. 4
 
 Formes d’enseignement
@@ -123,32 +132,34 @@ Formes d’enseignement
 1 Les filières de formation et les études postdiplômes peuvent être proposées à plein
 
 temps ou en cours d’emploi.
-2 Pour les filières de formation en cours d’emploi, une activité professionnelle d’au
 
+2 Pour les filières de formation en cours d’emploi, une activité professionnelle d’au
 moins 50 % dans le domaine correspondant aux études est exigée. Les réglementations particulières dans les annexes de la présente ordonnance sont réservées.
 3 L’activité professionnelle en marge des filières de formation en cours d’emploi est
 
 prise en compte de la manière suivante:
 a.
 
-elle équivaut à 720 heures de formation au maximum pour les filières de formation exigeant un certificat fédéral de capacité;
+2
+
+elle équivaut à 720 heures de formation au maximum pour les filières de
+formation exigeant un certificat fédéral de capacité;
+
+Conditions minimales de reconnaissance des filières de formation et
+des études postdiplômes des écoles supérieures
 
 b.
+
+412.101.61
 
 elle équivaut à 1080 heures de formation au maximum pour les filières de
 formation exigeant un autre titre du degré secondaire II.
 
 4 Des formes particulières d’enseignement, comme l’enseignement à distance, l’en-
 
-seignement décentralisé ou l’enseignement sur la base de modules, peuvent être reconnues.
-2
-
-Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
-
+seignement décentralisé ou l’enseignement sur la base de modules, peuvent être
+reconnues.
 Art. 5
-
-412.101.61
 
 Langue d’enseignement
 
@@ -181,7 +192,7 @@ le profil de la profession et les compétences à acquérir;
 
 b.
 
-des titres précis et univoques;
+...6
 
 c.
 
@@ -204,25 +215,33 @@ l’environnement et celle de la santé.
 
 2 Ils peuvent fixer également quels certificats fédéraux de capacité ou diplômes
 
-équivalents du degré secondaire II sont requis pour l’admission aux filières de formation.
+équivalents du degré secondaire II sont requis pour l’admission aux filières de
+formation.
+6
+
+Abrogée par le ch. I de l’O du DFE du 20 sept. 2010, avec effet au 1er nov. 2010
+(RO 2010 4555).
+
+3
+
+412.101.61
+
+Formation professionnelle
+
 3 Ils tiennent compte des normes internationales en vigueur régissant l’exercice des
 
 professions.
-4 Ils sont examinés périodiquement et adaptés en fonction des développements éco-
 
-nomiques, technologiques et didactiques.
+4 Ils
+
+sont examinés périodiquement et adaptés en fonction des développements
+économiques, technologiques et didactiques.
 Art. 8
 
 Règlement des promotions
 
 Les prestataires de la formation édictent un règlement des promotions.
-
-3
-
-412.101.61
 Art. 9
-
-Formation spéciale
 
 Procédures de qualification
 
@@ -240,8 +259,8 @@ des examens écrits ou oraux.
 2 D’autres conditions concernant les procédures de qualification finales, sont réglées
 
 dans les plans d’études cadres.
-3 Les prestataires de la formation règlent les détails des procédures de qualification.
 
+3 Les prestataires de la formation règlent les détails des procédures de qualification.
 Lors de l’élaboration des épreuves d’examen, ils tiennent compte des contenus de
 l’enseignement et des exigences définies par celui-ci conformément aux plans d’études pertinents.
 4 Les organisations du monde du travail participent aux procédures de qualification
@@ -273,24 +292,25 @@ Art. 11
 
 Prestataires de la formation
 
-1 Les responsables des filières de formation et des études postdiplômes doivent justi-
+1 Les responsables des filières de formation et des études postdiplômes doivent
 
-fier des qualifications techniques et des compétences de gestion pertinentes.
-2 Les équipements, les moyens d’enseignement et les moyens auxiliaires doivent
-
-répondre aux exigences d’un enseignement de haut niveau tant du point de vue technique que sous l’angle de la pédagogie professionnelle.
-3 La commission peut, également hors du cadre d’une procédure de reconnaissance,
-
-réexaminer périodiquement d’une manière adéquate si les prestataires de la formation satisfont aux exigences.
+justifier des qualifications techniques et des compétences de gestion pertinentes.
 
 4
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
-Art. 12
-
 412.101.61
+
+2 Les équipements, les moyens d’enseignement et les moyens auxiliaires doivent
+
+répondre aux exigences d’un enseignement de haut niveau tant du point de vue
+technique que sous l’angle de la pédagogie professionnelle.
+3 La commission peut, également hors du cadre d’une procédure de reconnaissance,
+
+réexaminer périodiquement d’une manière adéquate si les prestataires de la formation satisfont aux exigences.
+Art. 12
 
 Corps enseignant
 
@@ -306,14 +326,14 @@ d’une formation didactique et d’une formation à la pédagogie professionnel
 1. 1800 heures de formation lorsqu’ils exercent leur activité à titre principal,
 2. 300 heures de formation lorsqu’ils exercent leur activité à titre accessoire.
 
-2 À défaut d’enseignants diplômés au sens de l’al. 1, let. a, les prestataires de la for-
-
-mation peuvent engager, dans la branche à enseigner, des personnes disposant de
+2 À défaut d’enseignants diplômés au sens de l’al. 1, let. a, les prestataires de la
+formation peuvent engager, dans la branche à enseigner, des personnes disposant de
 l’expérience professionnelle et des connaissances appropriées.
 3 Est réputée activité accessoire toute activité au sens de l’art. 47, al. 1 et 2, OFPr.
 4 La personne enseignant moins de quatre heures hebdomadaires en moyenne n’est
 
 pas assujettie aux dispositions de l’al. 1, let. b.
+
 5 L’OFFT édicte des plans d’études cadres pour la qualification des membres du
 
 corps enseignant. Pour cela, il se fonde sur les art. 48 et 49, al. 1, OFPr.
@@ -343,29 +363,31 @@ un test d’aptitude.
 mation.
 3 L’admission sur la base de qualifications jugées équivalentes est réservée.
 
+5
+
+412.101.61
 Art. 14
+
+Formation professionnelle
 
 Etudes postdiplômes
 
 1 L’admission aux études postdiplômes présuppose un diplôme du degré tertiaire.
 2 L’admission sur la base de qualifications jugées équivalentes est réservée.
 
-5
-
-412.101.61
-
 Section 6
-
-Formation spéciale
 
 Diplômes et titres
 
-Art. 15
+Art. 157
 1 Le diplôme mentionne la filière de formation ou les études postdiplômes, ainsi que
 
-le titre correspondant assorti de l’abréviation dipl. et des compléments ES ou EPDES. Les titres peuvent être complétés avec la mention de l’orientation.
-2 Les titres et leurs compléments sont réglés pour chaque filière de formation et pour
-les études postdiplômes dans les annexes de la présente ordonnance.
+le titre correspondant assorti du terme «diplômée» ou «diplômé» et des compléments
+ES ou EPD-ES. Les titres peuvent être complétés par la mention de l’orientation.
+
+2 Les titres des filières de formation sont réglés dans les annexes.
+3 L’OFFT tient une liste des études postdiplômes reconnues et des titres protégés
+correspondants.
 
 Chapitre 3
 
@@ -381,10 +403,12 @@ plômes doit présenter une demande.
 2 La demande doit être soumise à l’autorité cantonale compétente. Cette dernière se
 
 prononce et transmet sa prise de position à l’OFFT, accompagnée de la demande.
-3 Les organisations du monde du travail privées actives à l’échelle nationale soumet-
-
-tent leur demande directement à l’OFFT.
+3 Les organisations du monde du travail privées actives à l’échelle nationale soumettent leur demande directement à l’OFFT.
 4 La demande renseigne sur:
+
+7
+
+6
 
 a.
 
@@ -419,20 +443,20 @@ h.
 
 les systèmes d’assurance qualité et de développement de la qualité.
 
-Art. 17
-
-Décision
-
-L’OFFT décide de la reconnaissance, sur proposition de la commission.
-
-6
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
-Art. 18
+Art. 17
 
 412.101.61
+
+Décision
+
+L’OFFT décide de la reconnaissance, sur proposition de la commission.
+Art. 18
 
 Annulation de la reconnaissance
 
@@ -441,7 +465,8 @@ Annulation de la reconnaissance
 les lacunes devront être comblées.
 2 Si ce délai n’est pas utilisé ou si les lacunes ne sont pas comblées de façon à ce que
 
-les conditions minimales soient remplies, l’OFFT annule la reconnaissance. Au préalable, l’autorité cantonale compétente est entendue.
+les conditions minimales soient remplies, l’OFFT annule la reconnaissance. Au
+préalable, l’autorité cantonale compétente est entendue.
 Art. 19
 
 Données statistiques
@@ -465,7 +490,8 @@ structure des dépenses et celle des coûts.
 
 2 Le département fixe, d’entente avec l’Office fédéral de la statistique, des modalités
 
-homogènes de saisie des données en rapport avec des listes et des définitions de caractères, des périodicités et des délais.
+homogènes de saisie des données en rapport avec des listes et des définitions de
+caractères, des périodicités et des délais.
 
 Chapitre 4
 
@@ -490,14 +516,15 @@ Tâches
 1 La commission évalue, à l’intention de l’OFFT, les plans d’études cadres ainsi que
 
 les demandes de reconnaissance fédérale de filières de formation et d’études postdiplômes.
-2 Elle examine, en collaboration avec les cantons, à l’intention de l’OFFT, si les
-conditions pour la reconnaissance selon la présente ordonnance sont remplies.
-
 7
 
 412.101.61
 
-Formation spéciale
+Formation professionnelle
+
+2 Elle examine, en collaboration avec les cantons, à l’intention de l’OFFT, si les
+
+conditions pour la reconnaissance selon la présente ordonnance sont remplies.
 
 Chapitre 5
 
@@ -509,70 +536,69 @@ Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
 
-3
-4
-5
-6
-7
 8
 9
 10
 11
 12
 13
+14
+15
+16
+17
+18
 
 8
 
 a.
 
-ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures techniques3;
+ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures techniques8;
 
 b.
 
 ordonnance du 14 décembre 1983 concernant les conditions minimales de
-reconnaissance des écoles supérieures d’arts appliqués4;
+reconnaissance des écoles supérieures d’arts appliqués9;
 
 c.
 
 ordonnance du 10 juillet 1998 concernant les conditions minimales de
-reconnaissance des écoles supérieures d’économie familiale5;
+reconnaissance des écoles supérieures d’économie familiale10;
 
 d.
 
 ordonnance du 18 décembre 1986 concernant les conditions minimales de
-reconnaissance des écoles supérieures de tourisme6;
+reconnaissance des écoles supérieures de tourisme11;
 
 e.
 
-ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures de restauration7;
+ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures de restauration12;
 
 f.
 
-ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures d’économie8;
+ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures d’économie13;
 
 g.
 
-ordonnance du 17 août 1992 concernant les conditions minimales de
-reconnaissance des écoles supérieures d’informatique de gestion9;
+ordonnance du 17 août 1992 concernant les conditions minimales de reconnaissance des écoles supérieures d’informatique de gestion14;
 
 h.
 
 ordonnance du 15 juillet 1993 concernant les conditions minimales de
-reconnaissance des écoles supérieures forestières10;
+reconnaissance des écoles supérieures forestières15;
 
 i.
 
-ordonnance du 15 août 1996 concernant les conditions minimales de reconnaissance des écoles supérieures de droguerie11;
+ordonnance du 15 août 1996 concernant les conditions minimales de reconnaissance des écoles supérieures de droguerie16;
 
 j.
 
 ordonnance du 15 juin 1994 concernant les conditions minimales auxquelles
-doit satisfaire la formation de conseiller d’orientation professionnelle12;
+doit satisfaire la formation de conseiller d’orientation professionnelle17;
 
 k.
 
 ordonnance du 3 mars 1994 relative à l’octroi du titre d’«œnologue» aux
-diplômés des écoles d’ingénieurs ETS, orientation œnologie13.
+diplômés des écoles d’ingénieurs ETS, orientation œnologie18.
 
 [RO 2001 1167]
 [RO 1984 95, 1998 1833 art. 2 let. g]
@@ -597,7 +623,8 @@ Dispositions transitoires
 
 1 Les filières de formation et les études postdiplômes des écoles supérieures recon-
 
-nues par le Département fédéral de l’économie selon l’ancien droit sont toujours réputées reconnues. Il en va de même des filières de formation et des études postdiplômes des écoles supérieures régies par le droit intercantonal.
+nues par le Département fédéral de l’économie selon l’ancien droit sont toujours
+réputées reconnues. Il en va de même des filières de formation et des études postdiplômes des écoles supérieures régies par le droit intercantonal.
 2 Les filières de formation et les études postdiplômes entamées sur la base du droit
 
 fédéral ou intercantonal avant l’entrée en vigueur de la présente ordonnance et avant
@@ -609,8 +636,8 @@ ont enseigné au moins pendant cinq ans dans une filière de formation d’une �
 supérieure ou dans le cadre de stages satisfont aux exigences au sens de l’art. 12.
 4 Les détenteurs d’un titre octroyé par une école supérieure reconnue selon l’ancien
 
-droit fédéral ou régie par l’ancien droit intercantonal sont autorisés à porter les nouveaux titres correspondants, pour autant que les annexes de la présente ordonnance
-n’en disposent pas autrement.
+droit fédéral ou régie par l’ancien droit intercantonal sont autorisés à porter les
+nouveaux titres correspondants, pour autant que les annexes de la présente ordonnance n’en disposent pas autrement.
 Art. 24
 
 Entrée en vigueur
@@ -621,9 +648,9 @@ La présente ordonnance entre en vigueur le 1er avril 2005.
 
 412.101.61
 
-Formation spéciale
+Formation professionnelle
 
-Annexe 1
+Annexe 119
 (art. 1, al. 3)
 
 Ecoles supérieures techniques
@@ -633,46 +660,63 @@ Ecoles supérieures techniques
 
 Orientations
 
-Sont reconnues les filières de formation et les études postdiplômes dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
-secteur de la construction
+conduite des travaux;
 
 b.
 
-exploitation
+planification des travaux;
 
 c.
 
-électrotechnique
+génie électrique;
 
 d.
 
-technique des bâtiments
+technique des bâtiments;
 
 e.
 
-technique du bois
+technique du bois;
 
 f.
 
-informatique
+informatique;
 
 g.
 
-génie mécanique
+agroalimentaire;
 
 h.
 
-technique des médias
+génie mécanique;
 
 i.
 
-microtechnique
+médias;
 
 j.
 
-technique de l’environnement
+construction métallique;
+
+k.
+
+microtechnique;
+
+l.
+
+systèmes industriels;
+
+m. télécommunications;
+n.
+
+textile;
+
+o.
+
+processus d’entreprise.
 
 2
 
@@ -685,23 +729,26 @@ dans une filière de formation.
 
 titulaires d’autres certificats de capacité et d’autres diplômes du degré
 secondaire II sont admis s’ils peuvent, dans le cadre d’un test d’aptitude, attester
-qu’ils possèdent les connaissances de base requises et justifier d’une expérience professionnelle d’une année au moins accomplie dans un champ professionnel correspondant avant l’admission dans la filière de formation.
-
-3 Pour les filières de formation suivies en cours d’emploi, la procédure d’admission
-
-peut être remplacée par une période d’essai de six mois.
-4 Les prestataires des formations peuvent prévoir des conditions d’admission com-
-
-plémentaires.
+qu’ils possèdent les connaissances de base requises et justifier d’une expérience
+professionnelle d’une année au moins accomplie dans un champ professionnel
+correspondant avant l’admission dans la filière de formation.
+19
 
 10
+
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
-3
-
 412.101.61
+
+3 Pour les filières de formation suivies en cours d’emploi, la procédure d’admission
+peut être remplacée par une période d’essai de six mois.
+4 Les prestataires des formations peuvent prévoir des conditions d’admission complémentaires.
+
+3
 
 Procédure de qualification
 
@@ -712,16 +759,15 @@ admises à la procédure de qualification.
 
 Titres
 
-Les ES techniques délivrent les titres protégés «technicienne diplômée ES»/
-«technicien diplômé ES» complétés par l’orientation.
+Les ES techniques délivrent les titres protégés «technicienne diplômée ES»/«technicien diplômé ES» complétés par la préposition «en» et l’orientation.
 
 11
 
 412.101.61
 
-Formation spéciale
+Formation professionnelle
 
-Annexe 2
+Annexe 220
 (art. 1, al. 3)
 
 Ecoles supérieures de restauration, de tourisme et
@@ -732,7 +778,7 @@ d’économie familiale
 
 Orientations
 
-Des filières de formation et des études postdiplômes sont reconnues dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
 hôtellerie et gastronomie;
@@ -743,7 +789,7 @@ tourisme;
 
 c.
 
-économie familiale de grandes entreprises et d’établissements.
+intendance du secteur hôtelier d’établissement.
 
 2
 
@@ -752,18 +798,17 @@ Admission
 1 Les titulaires d’un certificat fédéral de capacité approprié sont admis sans examen
 
 dans une filière de formation.
+
 2 Les
 
 titulaires d’autres certificats de capacité et d’autres diplômes du degré
 secondaire II sont admis s’ils peuvent, dans le cadre d’un test d’aptitude, attester
-qu’ils possèdent les connaissances de base requises et justifier d’une expérience professionnelle d’une année au moins accomplie dans un champ professionnel correspondant avant l’admission dans la filière de formation.
-
+qu’ils possèdent les connaissances de base requises et justifier d’une expérience
+professionnelle d’une année au moins accomplie dans un champ professionnel
+correspondant avant l’admission dans la filière de formation.
 3 Pour les filières de formation suivies en cours d’emploi, la procédure d’admission
-
 peut être remplacée par une période d’essai de six mois.
-4 Les prestataires des formations peuvent prévoir des conditions d’admission com-
-
-plémentaires.
+4 Les prestataires des formations peuvent prévoir des conditions d’admission complémentaires.
 
 3
 
@@ -772,7 +817,12 @@ Procédure de qualification
 Seules les personnes qui ont suivi la filière de formation dans son intégralité sont
 admises à la procédure de qualification.
 
+20
+
 12
+
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
@@ -784,22 +834,22 @@ des études postdiplômes des écoles supérieures
 Titres
 
 Les titres protégés ci-après sont délivrés:
-Filières d’études
+Filière de formation
 
-Titres
+Titre
 
 a. hôtellerie et gastronomie
 
-«restauratrice-hôtelière diplômée ES»/
-«restaurateur-hôtelier diplômé ES»
+«hôtelière-restauratrice diplômée ES»/
+«hôtelier-restaurateur diplômé ES»
 
 b. tourisme
 
 «gestionnaire en tourisme diplômée ES»/
 «gestionnaire en tourisme diplômé ES»
 
-c. économie familiale de grandes
-entreprises et d’établissements
+c. intendance du secteur hôtelier
+d’établissement
 
 «intendante du secteur hôtelier d’établissement
 diplômée ES»/
@@ -810,9 +860,9 @@ diplômé ES»
 
 412.101.61
 
-Formation spéciale
+Formation professionnelle
 
-Annexe 3
+Annexe 321
 (art. 1, al. 3)
 
 Ecoles supérieures d’économie
@@ -822,25 +872,52 @@ Ecoles supérieures d’économie
 
 Orientations
 
-Des filières de formation et des études postdiplômes sont reconnues dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
-économie d’entreprise
+agroéconomie;
 
 b.
 
-gestion d’une droguerie
+économie bancaire;
 
 c.
 
-informatique de gestion
+économie d’entreprise;
+
+d.
+
+gestion d’une droguerie;
+
+e.
+
+marketing management;
+
+f.
+
+assistance en droit;
+
+g.
+
+économie textile;
+
+h.
+
+économie d’assurance;
+
+i.
+
+informatique de gestion;
+
+j.
+
+administration des douanes.
 
 2
 
 Admission
 
 1 Est admis dans la filière de formation «économie d’entreprise», quiconque dispose
-
 d’un diplôme du degré secondaire II et d’au moins deux ans d’expérience professionnelle appropriée.
 2 Est admis à la filière de formation «gestion d’une droguerie», quiconque dispose,
 en plus d’un diplôme du degré secondaire II, d’au moins une année d’expérience
@@ -851,71 +928,110 @@ professionnelle appropriée.
 Procédure de qualification
 
 La procédure de qualification pour les filières de formation et les études postdiplômes comprend au minimum:
+a.
+
+21
 
 14
 
-a.
-
 un travail de diplôme axé sur la pratique;
 
-b.
-
-un examen oral sous la forme d’un entretien professionnel ou d’épreuves
-écrites se rapportant au travail de diplôme.
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
-4
+b.
 
 412.101.61
+
+un examen oral sous la forme d’un entretien professionnel ou d’épreuves
+écrites se rapportant au travail de diplôme.
+
+4
 
 Titres
 
 Les titres protégés ci-après sont délivrés:
-Filières d’études
+Filière de formation
 
-Titres
+Titre
 
-a. économie d’entreprise
+a. agroéconomie
+
+«agrocommerçante diplômée ES»/
+«agrocommerçant diplômé ES»
+
+b. économie bancaire
+
+«économiste bancaire diplômée ES»/
+«économiste bancaire diplômé ES»
+
+c. économie d’entreprise
 
 «économiste d’entreprise diplômée ES»/
 «économiste d’entreprise diplômé ES»
 
-b. gestion d’une droguerie
+d. gestion d’une droguerie
 
 «droguiste diplômée ES»/
 «droguiste diplômé ES»
 
-c. informatique de gestion
+e. marketing management
+
+«marketing manager diplômée ES»/
+«marketing manager diplômé ES»
+
+f. assistance en droit
+
+«assistante en droit diplômée ES»/
+«assistant en droit diplômé ES»
+
+g. économie textile
+
+«économiste en textile diplômée ES»/
+«économiste en textile diplômé ES»
+
+h. économie d’assurance
+
+«économiste d’assurance diplômée ES»/
+«économiste d’assurance diplômé ES»
+
+i. informatique de gestion
 
 «informaticienne de gestion diplômée ES»/
 «informaticien de gestion diplômé ES»
+
+j. administration des douanes
+
+«experte en douane diplômée ES»/
+«expert en douane diplômé ES»
 
 15
 
 412.101.61
 
-Formation spéciale
+Formation professionnelle
 
-Annexe 4
+Annexe 422
 (art. 1, al. 3)
 
-Ecoles supérieures agricoles et sylvicoles
-(ES agricoles et sylvicoles)
+Ecoles supérieures agricoles et d'économie forestière
+(ES agricoles et économie forestière)
 
 1
 
 Orientations
 
-Des filières de formation et des études postdiplômes sont reconnues dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
-l’ensemble du domaine de l’agriculture;
+agrotechnique;
 
 b.
 
-l’ensemble du domaine de la sylviculture.
+économie forestière.
 
 2
 
@@ -924,6 +1040,7 @@ Admission
 1 Les titulaires d’un certificat fédéral de capacité approprié sont admis sans examen
 
 dans une filière de formation.
+
 2 En plus d’un diplôme du degré secondaire II, l’admission aux filières de formation
 
 de la sylviculture présuppose une année d’expérience professionnelle appropriée et
@@ -941,28 +1058,33 @@ admises à la procédure de qualification.
 Titres
 
 Les titres protégés ci-après sont délivrés:
-Filières d’études
+Filière de formation
 
-Titres
+Titre
 
-a. agriculture
+a. agrotechnique
 
-«agricultrice diplômée ES»/
-«agriculteur diplômé ES»
+«agrotechnicienne diplômée ES»/
+«agrotechnicien diplômé ES»
 
-b. sylviculture
+b. économie forestière
 
 «forestière diplômée ES»/
 «forestier diplômé ES»
 
+22
+
 16
+
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
 412.101.61
 
-Annexe 5
+Annexe 523
 (art. 1, al. 3)
 
 Ecoles supérieures de la santé
@@ -972,56 +1094,42 @@ Ecoles supérieures de la santé
 
 Orientations
 
-Des filières de formation et des études postdiplômes sont reconnues dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
-thérapie d’animation
+activation;
 
 b.
 
-hygiène dentaire
+hygiène dentaire;
 
 c.
 
-ergothérapie
+technique en radiologie médicale;
 
 d.
 
-diététique
+analyses biomédicales;
 
 e.
 
-obstétrique
+technique opératoire;
 
 f.
 
-radiologie médicale
+orthoptique;
 
 g.
 
-technique de laboratoire médical
+soins infirmiers;
 
 h.
 
-technique opératoire
+podologie;
 
 i.
 
-orthoptique
-
-j.
-
-soins infirmiers
-
-k.
-
-physiothérapie
-
-l.
-
-podologie
-
-m. sauvetage
+sauvetage.
 
 2
 
@@ -1048,99 +1156,82 @@ c.
 
 un entretien.
 
+2 Les procédures de qualification qui sanctionnent les études postdiplômes comprennent un entretien et au minimum un travail de diplôme ou de projet.
+
+23
+
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
+
 17
 
 412.101.61
 
-Formation spéciale
-
-2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
-
-nent un entretien et au minimum un travail de diplôme ou de projet.
-
 4
+
+Formation professionnelle
 
 Titres
 
 1 Les titres protégés ci-après sont délivrés:
+Filière de formation
 
-Filières d’études
+Titre
 
-Titres
+a. activation
 
-a. thérapie d’animation
-
-«thérapeute d’animation diplômée ES»/
-«thérapeute d’animation diplômé ES»
+«spécialiste en activation diplômée ES»/
+«spécialiste en activation diplômé ES»
 
 b. hygiène dentaire
 
 «hygiéniste dentaire diplômée ES»/
 «hygiéniste dentaire diplômé ES»
 
-c. ergothérapie:
-
-«ergothérapeute diplômée ES»/
-«ergothérapeute diplômé ES»
-
-d. diététique
-
-«diététicienne diplômée ES»/
-«diététicien diplômé ES»
-
-e. obstétrique
-
-«sage-femme diplômée ES»/
-«homme sage-femme diplômé ES»
-
-f. technique en radiologie
+c. technique en radiologie
 médicale
 
 «technicienne en radiologie médicale
 diplômée ES»/
-«technicien en radiologie médicale diplômé»
+«technicien en radiologie médicale diplômé ES»
 
-g. technique de laboratoire
-médical
+d. analyses biomédicales
 
 «technicienne en analyses biomédicales
 diplômée ES»/
 «technicien en analyses biomédicales diplômé ES»
 
-h. technique opératoire
+e. technique opératoire
 
-«technicienne en salle d’opération
-diplômée ES»/
+«technicienne en salle d’opération diplômée ES»/
 «technicien en salle d’opération diplômé ES»
 
-i. orthoptique
+f. orthoptique
 
 «orthoptiste diplômée ES»/
 «orthoptiste diplômé ES»
 
-j. soins infirmiers
+g. soins infirmiers
 
 «infirmière diplômée ES»/
 «infirmier diplômé ES»
 
-k. physiothérapie
+h. podologie
 
-«physiothérapeute diplômée ES»/
-«physiothérapeute diplômé ES»
-
-l. podologie
-
-«podologue diplômé(e) ES»/
+«podologue diplômée ES»/
 «podologue diplômé ES»
 
-m.sauvetage
+i. sauvetage
 
 «ambulancière diplômée ES»/
 «ambulancier diplômé ES»
 
-2 Les titulaires de l’ancien titre d’«infirmière»/«infirmier niveau I» décerné jusqu’à
-présent ne sont pas autorisés à porter le nouveau titre correspondant d’«infirmière
-diplômée ES»/«infirmier diplômé ES». Une procédure, organisée par les prestataires
+2 Les titulaires de l’ancien titre d’«infirmière niveau I»/«infirmier niveau I» ne sont
+
+pas autorisés à porter le nouveau titre correspondant d’«infirmière diplômée
+ES»/«infirmier diplômé ES». Une procédure visant à déterminer l’équivalence est
+cependant réservée. Elle doit être approuvée par l’OFFT et être organisée par les
+prestataires des formations. La procédure est limitée au 31 décembre 2011.
 
 18
 
@@ -1149,26 +1240,7 @@ des études postdiplômes des écoles supérieures
 
 412.101.61
 
-des formations et approuvée par l’OFFT, visant à déterminer l’équivalence est cependant réservée.
-
-5
-
-Etudes postdiplômes
-
-1 Des études postdiplômes communes à plusieurs orientations peuvent également
-
-être reconnues.
-2 En collaboration avec les organisations du monde du travail, les prestataires des
-
-formations élaborent et publient des plans d’études cadre. Ces derniers sont approuvés par l’OFFT.
-
-19
-
-412.101.61
-
-Formation spéciale
-
-Annexe 6
+Annexe 624
 (art. 1, al. 3)
 
 Ecoles supérieures du social et de la formation des adultes
@@ -1178,26 +1250,22 @@ Ecoles supérieures du social et de la formation des adultes
 
 Orientations
 
-Des filières de formation et des études postdiplômes sont reconnues dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
-formation socio-professionnelle
+formation des adultes;
 
 b.
 
-formation des adultes
+éducation de l’enfance;
 
 c.
 
-gérontologie
+éducation sociale;
 
 d.
 
-éducation de l’enfance
-
-e.
-
-éducation sociale
+formation socioprofessionnelle.
 
 2
 
@@ -1234,92 +1302,90 @@ c.
 
 un entretien.
 
-2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
-
-nent un entretien et au minimum un travail de diplôme ou un travail final axé sur la
+2 Les procédures de qualification qui sanctionnent les études postdiplômes comprennent un entretien et au minimum un travail de diplôme ou un travail final axé sur la
 pratique ou sur un projet.
+
+24
+
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
+
+19
+
+412.101.61
+
+4
+
+Formation professionnelle
+
+Titres
+
+Les titres protégés ci-après sont délivrés:
+Filière de formation
+
+Titre
+
+a. formation des adultes
+
+«formatrice d’adultes diplômée ES»/
+«formateur d’adultes diplômé ES»
+
+b. éducation de l’enfance
+
+«éducatrice de l’enfance diplômée ES»/
+«éducateur de l’enfance diplômé ES»
+
+c. éducation sociale
+
+«éducatrice sociale diplômée ES»/
+«éducateur social diplômé ES»
+
+d. formation socioprofessionnelle
+
+«maîtresse socioprofessionnelle diplômée ES»/
+«maître socioprofessionnel diplômé ES»
 
 20
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
-4
-
 412.101.61
 
-Titres
-
-Les titres protégés ci-après sont délivrés:
-Filières d’études
-
-Titres
-
-a. formation socioprofessionnelle
-
-«maîtresse socioprofessionnelle diplômée ES»/
-«maître socioprofessionnel diplômé ES»
-
-b. formation des adultes
-
-«formatrice d’adultes diplômée ES»/
-«formateur d’adultes diplômé ES»
-
-c. gérontologie
-
-«gérontologue diplômée ES»/
-«gérontologue diplômé ES»
-
-d. éducation de l’enfance
-
-«éducatrice de l’enfance diplômée ES»/
-«éducateur de l’enfance diplômé ES»
-
-e. éducation sociale
-
-«éducatrice sociale diplômée ES»/
-«éducateur sociale diplômé ES»
-
-21
-
-412.101.61
-
-Formation spéciale
-
-Annexe 7
+Annexe 725
 (art. 1, al. 3)
 
-Ecoles supérieures d’arts visuels et des arts appliqués
-(ES arts visuels et arts appliqués)
+Ecoles supérieures d’arts visuels, d’arts appliqués et de design
+(ES arts visuels, arts appliqués et design)
 
 1
 
 Orientations
 
-Des filières de formation et des études postdiplômes sont reconnues dans les orientations suivantes:
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
 a.
 
-arts visuels
+arts visuels;
 
 b.
 
-musique
+danse scénique;
 
 c.
 
-arts de la scène
+communication visuelle;
 
 d.
 
-danse scénique
+musique;
 
 e.
 
-photographie et film
+design de produit;
 
 f.
 
-arts appliqués
+arts de la scène.
 
 2
 
@@ -1353,61 +1419,159 @@ c.
 
 un entretien ou une présentation.
 
-2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
+2 Les procédures de qualification qui sanctionnent les études postdiplômes comprennent un entretien et au minimum un travail de diplôme ou de projet axé sur la pratique.
+25
 
-nent un entretien et au minimum un travail de diplôme ou de projet axé sur la pratique.
+Mise à jour selon le ch. II al. 1 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
+
+21
+
+412.101.61
+
+4
+
+Formation professionnelle
+
+Titres
+
+Les titres protégés ci-après sont délivrés:
+Filière de formation
+
+Titre
+
+a. arts visuels
+
+«designer diplômée ES en arts visuels»/
+«designer diplômé ES en arts visuels »
+
+b. danse scénique
+
+«danseuse interprète diplômée ES»/
+«danseur interprète diplômé ES»
+
+c. communication visuelle
+
+«designer diplômée ES en communication
+visuelle»/
+«designer diplômé ES en communication
+visuelle»
+
+d. musique
+
+«musicienne diplômée ES»/
+«musicien diplômé ES»
+
+e. design de produit
+
+«designer diplômée ES en design de produit»/
+«designer diplômé ES en design de produit»
+
+f. arts de la scène
+
+«actrice diplômée ES»/
+«acteur diplômé ES»
 
 22
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures
 
-4
-
 412.101.61
 
-Titres
+Annexe 826
+(art. 1, al. 3)
 
-Les titres protégés ci-après sont délivrés:
-Filières d’études
+Ecoles supérieures du trafic et des transports
+(ES trafic et transports)
 
-Titres
+1
 
-a. arts visuels
+Orientations
 
-«artiste diplômée ES»/
-«artiste diplômé ES»
+Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
+a.
 
-b. musique
+service de la navigation aérienne;
 
-«musicienne diplômée ES»/
-«musicien diplômé ES»
+b.
 
-c. arts de la scène
+contrôle de la circulation aérienne;
 
-«actrice diplômée ES»/«acteur diplômé ES»
+c.
 
-d. danse scénique
+pilotage commercial.
 
-«danseuse scénique diplômée ES»/
-«danseur scénique diplômé ES»
+2
 
-e. photographie et film
+Admission
 
-«photographe diplômée ES»/
-«photographe diplômé ES»
-«cinéaste diplômée ES»/
-«cinéaste diplômé ES»
+1 Sont admises dans une filière de formation les personnes qui:
 
-f. arts appliqués
+a.
 
-«designer diplômée ES»/
-«designer diplômé ES»
+sont titulaires d’un certificat fédéral de capacité ou d’un autre diplôme du
+degré secondaire II;
+
+b.
+
+ont attesté, dans le cadre d’un test d’aptitude, qu’elles possèdent les aptitudes et les connaissances de base requises; et
+
+c.
+
+justifient d’une expérience professionnelle d’une année au minimum dans un
+champ professionnel pertinent.
+
+2 Pour les filières de formation suivies en cours d’emploi, la procédure d’admission
+peut être remplacée par une période d’essai de six mois.
+3 Les prestataires des formations peuvent prévoir des conditions d’admission complémentaires.
+
+3
+
+Procédure de qualification
+
+Seules les personnes qui ont suivi la filière de formation dans son intégralité sont
+admises à la procédure de qualification.
+
+26
+
+Introduite par le ch. II al. 2 de l’O du DFE du 20 sept. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4555).
 
 23
 
 412.101.61
 
-24
+4
 
-Formation spéciale
+Formation professionnelle
+
+Titres
+
+Les titres protégés ci-après sont délivrés:
+Filière de formation
+
+Titre
+
+a. service de la navigation
+aérienne
+
+«spécialiste des services de la navigation
+aérienne diplômée ES»/
+«spécialiste des services de la navigation
+aérienne diplômé ES»
+
+b. contrôle de la circulation
+aérienne
+
+«contrôleuse de la circulation aérienne
+diplômée ES»/
+«contrôleur de la circulation aérienne
+diplômé ES»
+
+c. pilotage commercial
+
+«pilote diplômée ES»/
+«pilote diplômé ES»
+
+24
