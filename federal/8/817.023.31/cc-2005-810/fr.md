@@ -5,19 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/810"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les cosmétiques (OCos)"
 short: "OCos"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20090525-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-817.023.31
-
 Ordonnance du DFI
 sur les cosmétiques
-(OCos)
-du 23 novembre 2005 (Etat le 25
 
-mai 2009)
+817.023.31
+
+(OCos)
+du 23 novembre 2005 (Etat le 1er novembre 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 35, al. 4, et 80, al. 9, de l’ordonnance du 23 novembre 2005 sur les
@@ -60,7 +59,6 @@ teintures capillaires.
 traviolets et autres substances énumérés à l’annexe 3, compte tenu des conditions qui
 y sont spécifiées.
 3 Les substances énumérées à l’annexe 4 ne peuvent entrer dans la composition des
-
 cosmétiques. La présence de traces de ces substances est tolérée à condition qu’elle
 soit techniquement inévitable en dépit des bonnes pratiques de fabrication et qu’elle
 ne mette pas en danger la santé.
@@ -103,10 +101,9 @@ Etiquetage
 1 L’emballage des cosmétiques doit porter, au moment de la remise au consomma-
 
 teur, les indications suivantes:
+a.
 
 2
-
-a.
 
 la composition, dans l’ordre pondéral décroissant, conformément à une nomenclature usuelle (p.ex. INCI, INN); les ingrédients en concentration inférieure à 1 % masse du produit fini peuvent être mentionnés dans le désordre; les colorants peuvent être mentionnés soit par leur numéro CI (Colour
 Index), soit par leur dénomination telle qu’elle figure à l’annexe 2, dans le
@@ -154,10 +151,8 @@ les précautions d’emploi et, en particulier, les mentions visées à l’anne
 Cosmétiques
 
 2 Les indications visées à l’al. 1, let. h, doivent être formulées dans les trois langues
-
 officielles et se distinguer clairement du reste de l’étiquetage.
 3 Lorsque les indications visées à l’al. 1, let. a et h, ne peuvent être apposées sur
-
 l’emballage pour des raisons d’ordre pratique, elles doivent figurer sur une notice
 d’emballage ou à tout autre endroit accessible au consommateur. Dans ce cas,
 l’emballage doit porter une mention écrite ou le pictogramme illustré à l’annexe 6.
@@ -168,9 +163,9 @@ de pâtisserie et de confiserie exempts de sucre.
 5 L’emballage des échantillons ne doit pas obligatoirement porter les indications de
 
 composition.
-6 Dans la liste de la composition, les compositions parfumantes et aromatiques peu-
 
-vent figurer sous la dénomination «parfum» ou «arôme».
+6 Dans la liste de la composition, les compositions parfumantes et aromatiques peuvent figurer sous la dénomination «parfum» ou «arôme».
+
 Art. 4
 
 Modification des annexes
@@ -179,11 +174,10 @@ Modification des annexes
 
 adapte régulièrement les annexes de la présente ordonnance selon
 l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
-
 2 Il peut donner des instructions temporaires aux autorités cantonales d’exécution
-
 jusqu’à la modification des listes annexées. Il publie ces instructions dans la Feuille
 officielle suisse du commerce.
+
 Art. 5
 
 Dispositions transitoires
@@ -227,13 +221,22 @@ de la présente ordonnance peuvent être fabriqués, importés et étiquetés se
 l’ancien droit jusqu’au 30 avril 2010 et remis au consommateur selon l’ancien droit
 jusqu’au 30 avril 2011.
 
+Disposition transitoire de la modification du 12 octobre 20107
+Les cosmétiques non conformes aux dispositions de la modification du 12 octobre
+2010 de la présente ordonnance peuvent être fabriqués, importés et étiquetés selon
+l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur) et remis au
+consommateur selon l’ancien droit jusqu’au 31 octobre 2012 (deux ans après
+l’entrée en vigueur).
+
 5
 6
+7
 
 4
 
 RO 2008 1103
 RO 2009 2309
+RO 2010 4669
 
 Cosmétiques
 
@@ -341,7 +344,7 @@ Produits antirides
 
 Denrées alimentaires et objets usuels
 
-Annexe 27
+Annexe 28
 (art. 2, al. 1, et 3, al. 1, let. a)
 
 Liste des colorants admis dans les cosmétiques,
@@ -363,7 +366,7 @@ substances dont l’emploi n’est pas interdit en vertu de l’annexe 4.
 3 Les colorants portant un numéro E doivent satisfaire aux exigences relatives aux
 
 colorants alimentaires conformément à l’ordonnance sur les additifs du 22 juin
-20078.
+20079.
 Numéro CI
 (Colour Index)
 ou dénomination
@@ -402,8 +405,8 @@ brune
 rouge
 jaune
 
-7
 8
+9
 
 6
 
@@ -436,7 +439,7 @@ Autres restrictions et exigences
 ×
 ×
 
-Nouvelle teneur selon le ch. I de l'O de l'OFSP du 27 avril 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 27 avril 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2309).
 RS 817.022.31
 
@@ -664,17 +667,11 @@ rouge
 jaune
 orange
 
-×
-×
-
 45380*
 45396
 
 rouge
 orange
-
-×
-×
 
 45405
 
@@ -746,6 +743,10 @@ E 142
 ×
 ×
 ×
+
+×
+×
+
 6 % maximum dans le produit fini
 Teneur maximale de 1 % en
 fluorescéine et de 2 % en monobromofluorescéine
@@ -757,6 +758,9 @@ Teneur maximale de 1 % en
 fluorescéine et de 2 % en monobromofluorescéine
 idem
 E 127 idem
+
+×
+×
 
 ×
 ×
@@ -1120,7 +1124,7 @@ ces colorants sont également admis.
 
 12
 
-9
+10
 
 A d’autres concentrations que celles prévues dans la présente annexe, les substances pourvues du symbole (+) peuvent être également
 ajoutées aux cosmétiques à d’autres fins spécifiques ressortant de la présentation du produit, par exemple comme déodorant dans les
@@ -1146,7 +1150,7 @@ Tous les produits finis contenant du formaldéhyde ou des substances de la prés
 
 5.
 
-Nouvelle teneur selon le ch. I de l'O de l'OFSP du 27 avril 2009, en vigueur depuis le 25 mai 2009 (RO 2009 2309).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 12 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4669).
 
 On entend par agents conservateurs les substances ajoutées comme ingrédient à des cosmétiques principalement pour inhiber le développement de micro-organismes dans ces produits.
 
@@ -1157,7 +1161,7 @@ Agents antimicrobiens (agents conservateurs)
 Remarques:
 
 817.023.31
-Annexe 39
+Annexe 310
 (art. 2, al. 2, et 3, al. 1, let. h)
 
 Liste des agents antimicrobiens, des filtres ultraviolets et des autres substances qui ne peuvent entrer
@@ -1168,7 +1172,7 @@ Denrées alimentaires et objets usuels
 13
 
 Abies alba cone oil et extract
-(no CAS 104-54-1)
+(no CAS 90028-76-5)
 Abies alba needle oil et extract
 (no CAS 90028-76-5)
 Abies pectinata needle oil et extract
@@ -1191,15 +1195,16 @@ b. Produits rincés
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
 
 d. Exigences particulières/Avertissements (en italique)
 
@@ -1226,66 +1231,146 @@ Filtres ultraviolets
 
 Cosmétiques
 
+Sels d’acide benzoïque à l’exception
+de ceux listés sous acide benzoïque,
+et les esters d’acide benzoïque
+Teinture capillaire
+Acid Blue No 9 (***);
+Benzèneméthanaminium, Dihydrogéno
+non oxydante
+(éthyl)[4-[4-[éthyl(3- sulfonatobenzyl)]amino]2’- sulfonatobenzhydrylidène] cyclohexa-2,5diène-1-ylidène] (3-sulfonatobenzyl) ammonium, sel de disodium, sel interne, et ses sels
+d’ammonium et d’aluminium
+(no CAS 3844-45-9) CI 42090
+
 14
 
-calculée en acide
-exprimée en %
-d’acide borique
+a.2. 2,5 %
+a.3. 0,5 %
+b. 0,2 %
 
-5,0 %
+a.1. 1 %
+
+a. 0,1 %
+
+0,5 %
 
 calculée en acide
 
 calculée en acide
-calculée en acide
 
 calculée en acide
 
-6,0 %
+calculée en acide
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
 
 Agent antimicrobien
-a. Produits à enlever par
 a. 2,5 %
-rinçage
-b. Produits d’hygiène buccale b. 1,7 %
+a. Produits à enlever
+par rinçage
+b. 1,7 %
+b. Produits d’hygiène
+buccale
 c. Produits destinés à rester c. 0,5 %
 sur la peau
 0,5 %
 
-Sels d’acide benzoïque à l’exception de ceux
-listés sous acide benzoïque, et les esters d’acide
-benzoïque
-Acide benzylidène camphre sulfonique (INCI); Filtre ultraviolet
-Acide α-(2-oxoborn-3-ylidène)toluène-4sulfonique et ses sels
-a. Poudres
-Acide borique, borates et tétraborates
-à l’exception de la substance no 1184 dans
-l’annexe 4
+Tous les produits cosmétiques, à l’exception des
+produits d’hygiène buccale:
+a. Produits non rincés,
+sauf:
+a.1.:Produits hydroalcooliques
+a.2.: Parfum fin
+a.3.: Crème parfumante
+b. Produits rincés
+
+Acetylhexamethyltetraline;
+1-(5,6,7,8-Tétrahydro-3,5,5,6,8,8hexaméthyl-2-naphthyl)-éthan-1-one;
+(AHTN)
+(no CAS 21145-77-7, 1506-02-1)
 
 Acétyl-3 méthyl-6-pyranne 3H-dione-2,4
 et ses sels (voir Acide déhydroacétique)
-Acide benzoïque (No CAS 65-85-0) et son sel
-de sodium (No CAS 532-32-1)
+Acide benzoïque
+(no CAS 65-85-0) et
+son sel de sodium
+(no CAS 532-32-1)
 
-Tous les produits cosmétiques,
-à l’exception des produits
-d’hygiène buccale:
-a. Produits non rincés,
-a. 0,1 %
-sauf:
-a.1.:Produits hydroalcooli- a.1. 1 %
-ques
-a.2.: Parfum fin,
-a.2. 2,5 %
-a.3.: Crème parfumante
-a.3. 0,5 %
-b. Produits rincés
-b. 0,2 %
+b. Champ d’application
 
-Acetylhexamethyltetraline;
-1-(5,6,7,8-Tétrahydro-3,5,5,6,8,8-hexaméthyl2-naphthyl)-éthan-1-one;
-(AHTN)
-(no CAS 21145-77-7, 1506-02-1)
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+a. Sauf les produits d’hygiène buccale
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+0,1 %
+
+3,0 %
+
+18,0 %
+8,0 %
+
+b. Produits d’hygiène
+buccale
+
+c. Autres usages (excepté
+produits pour soins
+capillaires et produits
+pour le bain)
+
+a. Produits pour le bain
+b. Produits pour soins
+capillaires
+
+15
+
+calculée en acide
+borique
+calculée en acide
+borique
+
+5,0 %
+
+a. Poudres
+
+Tétraborate
+
+exprimée en %
+d’acide borique
+
+6,0 %
+
+Filtre ultraviolet
+
+exprimée en %
+d’acide borique
+
+exprimée en %
+d’acide borique
+
+calculée en acide
+
+0,5 %
+
+Teinture capillaire
+non oxydante
+
+Acid Blue No 62 (***);
+1-Amino-4-(cyclo-hexylamino)-9,10dihydro-9,10-dioxoanthracène- 2-sulfonate
+de sodium
+(no CAS 4368-56-3) CI 62045
+Acide benzylidène camphre sulfonique
+(INCI); Acide α-(2-oxoborn-3-ylidène)
+toluène-4-sulfonique et ses sels
+Acide borique, borates et tétraborates
+à l’exception de la substance no 1184 dans
+l’annexe 4
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
@@ -1294,68 +1379,66 @@ b. Champ d’application
 
 a. Nom
 
-Denrées alimentaires et objets usuels
+Cosmétiques
 
-Interdit dans les produits destinés aux enfants de
-moins de 3 ans.
-«Ne pas utiliser pour les soins aux enfants de
-moins de 3 ans» «Ne pas appliquer sur une peau
-irritée ou blessée»
+Interdit dans les produits destinés aux
+enfants de moins de 3 ans.
+«Ne pas utiliser pour les soins aux enfants
+de moins de 3 ans» «Ne pas appliquer sur
+une peau irritée ou blessée»
+Interdit dans les produits destinés aux
+enfants
+de moins de 3 ans.
+«Ne pas utiliser pour les soins aux enfants
+de moins de 3 ans» «Ne pas ingurgiter»
+Interdit dans les produits destinés aux
+enfants
+de moins de 3 ans.
+«Ne pas utiliser pour les soins aux enfants
+de moins de 3 ans» «Ne pas appliquer sur
+une peau irritée ou blessée»; «Contient des
+borates et des tétraborates»
+(pour une teneur en borate soluble > 1,5 %)
+Interdit dans les produits destinés aux
+enfants de moins de 3 ans.
+«Ne pas utiliser pour les soins aux enfants
+de moins de 3 ans»
+«Rincer soigneusement.»
 
-a. Sauf les produits d’hygiène buccale
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-15
+Agent antimicrobien
+Agent antimicrobien
+
+16
+
+Acide hydroxy-1 éthylidène diphosphonique
+(voir acide étidronique)
+Acide 2-hydroxy 4-méthoxybenzo-phénone-5sulfonique et son sel de sodium (voir benzophénone-4 et -5)
+Acide oxalique, ses esters et ses sels alcalins Produits capillaires
+Acide α-(oxo-2 bornylidène-3)-toluène-4sulfonique et ses sels (voir acide benzylidène
+camphre sulfonique)
+Acide 2,2’-bis-(1,4-phénylène) 1Hbenzimidazole-4,6 disulfonique, sel monosodique
+(voir 4-Sulfonate de phényldibenzimidazole,
+sel disodique)
 
 Acide formique et son sel de sodium
 Acide 4-hydroxy benzoïque, ses sels et
 ses esters
 
-Acide déhydroacétique et ses sels;
-Acétyl-3 méthyl-6-pyranne 3H-dione-2,4
-et sels
-Acide étidronique et ses sels;
-Acide hydroxy-1 éthylidène diphosphonique
-
-Tétraborate
-
-a. Nom
-
-Cosmétiques
-
-calculée en acide
-borique
-calculée en acide
-
-18,0 %
-
-8,0 %
-
-a. Produits pour le bain
-
-b. Produits pour soins
-capillaires
-Agent antimicrobien
-
-Agent antimicrobien
-Agent antimicrobien
+1,5 %
 
 a. Produits de soins
 capillaires
 b. Savons
 
-calculée en acide
-borique
-
-3,0 %
-
-c. Autres usages (excepté
-produits pour soins
-capillaires et produits
-pour le bain)
+5,0 %
 
 0,8 %
 
@@ -1364,18 +1447,15 @@ pour le bain)
 
 0,2 %
 
-1,5 %
-
 0,6 %
 
-exprimée en %
-d’acide borique
+Agent antimicrobien
 
-0,1 %
-
-b. Produits d’hygiène
-buccale
-
+Acide déhydroacétique et ses sels;
+Acétyl-3 méthyl-6-pyranne 3H-dione-2,4
+et sels
+Acide étidronique et ses sels;
+Acide hydroxy-1 éthylidène diphosphonique
 exprimée en acide
 libre
 exprimée en acide
@@ -1383,119 +1463,53 @@ libre
 calculée en acide
 calculée en acide,
 pour un ester
-calculée en acide,
-pour les mélanges
-d’esters
+calculée en acide, pour
+les mélanges d’esters
 
-exprimée en %
-d’acide borique
+calculée en acide
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
 b. Champ d’application
-
-Interdit dans les aérosols.
-
-Interdit dans les produits destinés aux enfants
-de moins de 3 ans.
-«Ne pas utiliser pour les soins aux enfants de
-moins de 3 ans» «Ne pas ingurgiter»
-Interdit dans les produits destinés aux enfants
-de moins de 3 ans.
-«Ne pas utiliser pour les soins aux enfants de
-moins de 3 ans» «Ne pas appliquer sur une peau
-irritée ou blessée»; «Contient des borates et des
-tétraborates»
-(pour une teneur en borate soluble > 1,5 %)
-Interdit dans les produits destinés aux enfants de
-moins de 3 ans.
-«Ne pas utiliser pour les soins aux enfants de
-moins de 3 ans»
-Rincer soigneusement.
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-b. Champ d’application
-
-16
-
-Acide hydroxy-1 éthylidène diphosphonique
-(voir acide étidronique)
-Acide 2-hydroxy 4-méthoxybenzo-phénone-5sulfonique et son sel de sodium (voir benzophénone-4 et -5)
-Acide oxalique, ses esters et ses sels alcalins
-Produits capillaires
-Acide α-(oxo-2 bornylidène-3)-toluène-4sulfonique et ses sels (voir acide benzylidène
-camphre sulfonique)
-Acide 2,2’-bis-(1,4-phénylène) 1Hbenzimidazole-4,6 disulfonique, sel monosodique
-(voir 4-Sulfonate de phényldibenzimidazole,
-sel disodique)
-Acide 3,3’-(1,4-phénylène diméthine)-bis-(7,7diméthyl 2-oxo bicyclo [2.2.1]-heptan-1-ylméthanesulfonique) et ses sels
-(voir acide téréphtalylidène dicamphre sulfonique)
-Acide propionique et ses sels
-Agent antimicrobien
-Acide salicylique et ses sels (+)
-Agent antimicrobien
 
 a. Nom
 
 Denrées alimentaires et objets usuels
 
-2,0 %
-0,5 %
-
-5,0 %
-
-calculée en acide
-calculée en acide
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-A ne pas utiliser dans les produits destinés aux
-enfants de moins de 3 ans, à l’exception des
-shampooings.
-Pour les produits qui pourraient être utilisés pour
-les soins aux enfants de moins de 3 ans et qui
-restent en contact prolongé avec la peau:
-«Ne pas utiliser pour les soins aux enfants de
-moins de 3 ans.»
-
 «Réservé à l’usage professionnel»
+
+Interdit dans les aérosols.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-a. Produits pour traitements
-capillaires à être rincés
-b. Autres produits
-
-Acide salicylique
-(No CAS 69-72-7)
+b. Champ d’application
 
 17
 
-Acide sorbique et ses sels
 Agent antimicrobien
-Acide téréphtalylidène dicamphre sulfonique Filtre ultraviolet
+Filtre ultraviolet
+
+Acide sorbique et ses sels
+Acide téréphtalylidène dicamphre sulfonique
 (INCI) et ses sels;
-Acide 3,3’-(1,4-phénylène diméthine)-bis-(7,7diméthyl 2-oxo bicyclo [2.2.1]-heptan-1-ylméthanesulfonique) et ses sels
-
-b. Champ d’application
-
-a. Nom
-
-Cosmétiques
 
 0,6 %
 10,0 %
 
+a. Produits pour traitements a. 3,0 %
+capillaires, destinés à être
+rincés
 b. 2,0 %
+b. Autres produits
 
-a. 3,0 %
+2,0 %
+0,5 %
+
+calculée en acide
+calculée en acide
 
 calculée en acide
 calculée en acide
@@ -1503,17 +1517,41 @@ calculée en acide
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-A ne pas utiliser dans les produits destinés aux
-enfants de moins de 3 ans, à l’exception des
-shampooings.
-Pour les produits qui pourraient être utilisés pour
-les soins aux enfants de moins de 3 ans et qui
-restent en contact prolongé avec la peau:
-«Ne pas utiliser pour les soins aux enfants de
-moins de 3 ans.»
-A des fins autres qu’inhiber le développement de
-microorganismes dans le produit. Cette fin doit
-ressortir de la présentation du produit.
+Acide salicylique
+(No CAS 69-72-7)
+
+Acide 3,3’-(1,4-phénylène diméthine)-bis(7,7-diméthyl 2-oxo bicyclo [2.2.1]-heptan1-yl-méthanesulfonique) et ses sels
+(voir acide téréphtalylidène dicamphre sulfonique)
+Agent antimicrobien
+Acide propionique et ses sels
+Acide salicylique et ses sels (+)
+Agent antimicrobien
+
+a. Nom
+
+Cosmétiques
+
+A ne pas utiliser dans les produits destinés
+aux enfants de moins de 3 ans, à l’exception
+des shampooings.
+Pour les produits qui pourraient être utilisés
+pour les soins aux enfants de moins de 3 ans
+et qui restent en contact prolongé avec la
+peau:
+«Ne pas utiliser pour les soins aux enfants
+de moins de 3 ans.»
+A ne pas utiliser dans les produits destinés
+aux enfants de moins de 3 ans, à l’exception
+des shampooings.
+Pour les produits qui pourraient être utilisés
+pour les soins aux enfants de moins de 3 ans
+et qui restent en contact prolongé avec la
+peau:
+«Ne pas utiliser pour les soins aux enfants
+de moins de 3 ans.»
+A des fins autres qu’inhiber le développement de microorganismes dans le produit.
+Cette fin doit ressortir de la présentation du
+produit.
 
 d. Exigences particulières/Avertissements (en italique)
 
@@ -1523,15 +1561,19 @@ d. Exigences particulières/Avertissements (en italique)
 
 Acide undécylène-10 oïque, ses sels et
 ses esters
-Teinture capillaire non
-Acid Red no 33
-(n° CAS 3567-66-6) et ses sels
-oxydante
-Alcool anisique (alcool 4-méthoxybenzylique) Substance parfumante
-(no CAS 105-13-5)
-2,0 %
+Acid Red No 18 (***);
+1-(1-Naphtylazo)-2-hydroxynaphtalène-4’,
+6, 8-trisulfonate de trisodium et laque
+d’aluminium;
+(no CAS 2611-82-7)
+CI 16255
 
-0,2 %
+Acide 3,3’-(1,4-phénylène diméthine)-bis(7,7-diméthyl 2-oxo bicyclo [2.2.1]-heptan1-yl-méthanesulfonique) et ses sels
+Acide thioglycolique et ses sels
+
+a. Nom
+
+Denrées alimentaires et objets usuels
 
 2,0 %
 
@@ -1539,12 +1581,8 @@ c. Autres produits pour
 traitements capillaires
 rincés
 Agent antimicrobien
-
-prête à l’emploi,
-pH 7 à 9,5;
-calculée en acide
-
-8,0 %
+Teinture capillaire
+non oxydante
 
 prête à l’emploi,
 pH 7 à 12,7;
@@ -1554,43 +1592,40 @@ pH 7 à 9,5;
 calculée en acide
 calculée en acide
 
+5,0 %
+
+b. Dépilatoires
+
+0,5 %
+
+0,2 %
+
+8,0 %
+
+prête à l’emploi,
+pH 7 à 9,5;
+calculée en acide
 prête à l’emploi,
 pH 7 à 9,5;
 calculée en acide
 
-11,0 %
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
 
-5,0 %
+11,0 %
 
 a. Produits pour le frisage
 (permanente) ou le
 défrisage des cheveux
 
-Acide thioglycolique et ses sels
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-b. Dépilatoires
-
 b. Champ d’application
 
-a. Nom
+Mêmes remarques que sous let. a (usage
+général)
 
-Denrées alimentaires et objets usuels
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-Mêmes remarques que sous let. a (usage général)
-
-Usage professionnel: «Pour usage professionnel
-seulement.»
-Autres inscriptions et avertissements: cf. produits
-pour l’usage général.
+Usage professionnel: «Pour usage professionnel seulement.»
+Autres inscriptions et avertissements: cf.
+produits pour l’usage général.
 Usage général: «Contient des sels de l’acide
 thioglycolique. Suivre le mode d’emploi.
 A conserver hors de la portée des enfants.»
@@ -1598,72 +1633,55 @@ Le mode d’emploi doit contenir les phrases
 suivantes:
 – «Eviter tout contact avec les yeux.»
 – «En cas de contact avec les yeux, rincer
-immédiatement et abondamment avec de l’eau
-et consulter un spécialiste.»
+immédiatement et abondamment avec de
+l’eau et consulter un spécialiste.»
 – «Porter des gants appropriés.»
-Mêmes remarques que sous let. a (sauf en ce qui
-concerne le port de gants)
+Mêmes remarques que sous let. a (sauf en ce
+qui concerne le port de gants)
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Substance parfumante
-
-Agent antimicrobien
-Agent antistatique
-
-Alcool β-pentylcinnamylique
-(no CAS 101-85-9)
-
-N-Alkyl(C12–22) triméthylammonium,
-bromure et chlorure de (+)
-Behentrimonium, chlorure de, bromure de
-
 19
 
-Allylbutyrate; 2-Propénylbutanoate
-(no CAS 2051-78-7)
+Teinture capillaire
+non oxydante
 
-Agent antistatique
+0,5 %
 
-5,0 %
+b. 0,6 %
 
-Agent antimicrobien
-Dénaturant pour les alcools
-éthylique et isopropylique
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire
+non oxydante
 
-Alcool dichloro-2,4 benzylique
-Alcool méthylique
+Acid Yellow No 23 (***);
+5-Hydroxy-1-(4-sulfophényl)-4-(4sulfophénylazo)pyrazole-3-carboxylate
+de trisodium et laque d’aluminium
+(no CAS 1934-21-0)
+CI 19140
 
-Cétrimonium, chlorure de
+0,5 %
 
-0,1 %
+Teinture capillaire non
+oxydante
 
-Substance parfumante
-
-Alcool cinnamylique
-(no CAS 104-54-1)
-
-3,0 %
-
-0,15 %
-5,0 %
-
-1,0 %
-libre
-
-Agent antimicrobien
-Solvants, substances
-parfumantes et substances
-aromatisantes
-
-Alcool benzylique (+)
-(no CAS 100-51-6)
-
-calculée en % des
-alcools éthylique et
-isopropylique
+Acid Red No 33 (***);
+5-Amino-4-hydroxy- 3-(phénylazo)
+naphtalène- 2,7-disulfonate de disodium
+(no CAS 3567-66-6)
+CI 17200
+Acid Red No 52 (***);
+Hydrogéno-3,6-bis (diéthylamino)-9(2,4-disulfonatophényl) xanthylium,
+sel de sodium
+(no CAS 3520-42-1)
+CI 45100
+a. Après mélange
+dans des conditions
+d’oxydation, la teneur maximale appliquée à la chevelure ne doit pas
+dépasser 1,5 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
@@ -1674,36 +1692,179 @@ a. Nom
 
 Cosmétiques
 
-Uniquement dans les produits destinés à être
-rincés. «Rincer immédiatement si le produit entre
-en contact avec les yeux.»
-Uniquement dans les produits destinés à être
-rincés.
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
+a. Le ratio de mélange doit être imprimé sur
+l’étiquetage.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
+b. Champ d’application
+
+Substance parfumante
+
+Agent antimicrobien
+Dénaturant pour les alcools
+éthylique et isopropylique
+
+Alcool cinnamylique
+(no CAS 104-54-1)
+
+Alcool dichloro-2,4 benzylique
+Alcool méthylique
+
 20
+
+Agent antimicrobien
+Solvants, substances
+parfumantes et substances
+aromatisantes
+
+Alcool benzylique (+)
+(no CAS 100-51-6)
+
+Alcool anisique (alcool 4-méthoxybenzylique) Substance parfumante
+(no CAS 105-13-5)
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+0,15 %
+5,0 %
+
+1,0 %
+libre
+
+calculée en % des
+alcools éthylique et
+isopropylique
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+5,0 %
+3,0 %
+
+Agent antimicrobien
+Agent antistatique
+Agent antistatique
+
+N-Alkyl(C12–22) triméthylammonium,
+bromure et chlorure de (+)
+Behentrimonium, chlorure de, bromure de
+
+21
+
+Allylbutyrate; 2-Propénylbutanoate
+(no CAS 2051-78-7)
+Allylcaproate; Allylhexanoate
+(no CAS 123-68-2)
+Allylcinnamate; 2-Propényl-3-phényl-2propénoate
+(no CAS 1866-31-5)
+Allylcyclohexylacetate; 2Propénylcyclohexaneacétate
+(no CAS 4728-82-9)
+Allylcyclohexyloxyacetate
+(no CAS 68901-15-5)
+Allylcyclohexylpropionate; 2-Propényl-3cyclohexanepropanoate
+(no CAS 2705-87-5)
+
+Cétrimonium, chlorure de
+
+0,1 %
+
+Substance parfumante
+
+Alcool β-pentylcinnamylique
+(no CAS 101-85-9)
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+
+Uniquement dans les produits destinés à être
+rincés. «Rincer immédiatement si le produit
+entre en contact avec les yeux.»
+Uniquement dans les produits destinés à être
+rincés.
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+22
 
 Allylisoamyloxyacetate
 (no CAS 67634-00-8)
@@ -1715,17 +1876,19 @@ Allylnonanoate
 (no CAS 7493-72-3)
 Allyloctanoate; 2-Allylcaprylate
 (no CAS 4230-97-1)
+Allyl phenethyl ether
+(no CAS 14289-65-7)
+Allylphenoxyacetate; 2Propénylphénoxyacétate
+(no CAS 7493-74-5)
+Allylphenylacetat; 2-Propénylbenzèneacétate
+(no CAS 1797-74-6)
+Allylpropionate
+(no CAS 2408-20-0)
+Allyl-trimethylhexanoate
+(no CAS 68132-80-9)
+Allyl-3,5,5-trimethylhexanoate
+(no CAS 71500-37-3)
 
-Allylcaproate; Allylhexanoate
-(no CAS 123-68-2)
-Allylcinnamate; 2-Propényl-3-phényl-2propénoate
-(no CAS 1866-31-5)
-Allylcyclohexylacetate; 2Propénylcyclohexaneacétate
-(no CAS 4728-82-9)
-Allylcyclohexyloxyacetate
-(no CAS 68901-15-5)
-Allylcyclohexylpropionate; 2-Propényl-3cyclohexanepropanoate
-(no CAS 2705-87-5)
 Allylheptanoate; 2-Propénylheptanoate
 (no CAS 142-19-8)
 Allylheptine carbonate; Allyloct-2-ynoate
@@ -1742,349 +1905,143 @@ b. Champ d’application
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
 
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Cette substance ne doit pas être utilisée en combinaison avec un autre 2-alkynoic acide ester
-(notamment méthyl heptine carbonate)
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’éther doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
 
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Cette substance ne doit pas être utilisée en
+combinaison avec un autre 2-alkynoic acide
+ester (notamment méthyl heptine carbonate)
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
+Le niveau d’alcool allylique libre dans
+l’ester doit être inférieur à 0,1 %
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-b. Champ d’application
+23
 
-21
+4-Amino-m-crésol
+(no CAS 2835-99-6) et ses sels
 
-3-Amino-2,4-dichlorophénol
-(no CAS 61693-42-3) et ses sels
-
-Teinture capillaire oxydante
-
-Allylphenoxyacetate; 2-Propénylphénoxyacétate
-(no CAS 7493-74-5)
-Allylphenylacetat; 2-Propénylbenzèneacétate
-(no CAS 1797-74-6)
-Allylpropionate
-(no CAS 2408-20-0)
-Allyl-trimethylhexanoate
-(no CAS 68132-80-9)
-Allyl-3,5,5-trimethylhexanoate
-(no CAS 71500-37-3)
-bis-(Amidino-4 bromo-2 phénoxy)-1,6n-hexane
-et ses sels
+bis-(Amidino-4 bromo-2 phénoxy)-1,6nhexane et ses sels
 (voir Dibromohexamidine)
 Aminexil;
-Produits pour traitements
 2,4-Diaminopyrimidine 3-oxyde
-capillaires
-a. Teinture capillaire
 2-Amino-6-chloro-4-nitrophénol
-oxydante
 (no CAS 6358-09-4) et ses sels
-b. Teinture capillaire non
-oxydante
-4-Amino-m-crésol
-Teinture capillaire oxydante
-(no CAS 2835-99-6) et ses sels
 
 a. Nom
 
 Cosmétiques
 
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
-
-3,0 %
-
-2,0 %
-
 b. 2,0 %
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
 
 a. 2,0 %
 
 1,5 %
 
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,5 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,0 %
+
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-«Peut provoquer une réaction allergique.»
+Teinture capillaire oxydante 3,0 %
 
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-Le niveau d’alcool allylique libre dans l’ester doit
-être inférieur à 0,1 %
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-a. 3,0 %
-
+Produits pour traitements
+capillaires
 a. Teinture capillaire
 oxydante
 b. Teinture capillaire non
 oxydante
-Teinture capillaire oxydante
 
-Teinture capillaire oxydante
+b. Champ d’application
 
-Substance parfumante
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
 
-4-Amino-3-nitrophénol
-(no CAS 610-81-1) et ses sels
+a. et b.: «
+Les colorants capillaires
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 
-o-Aminophénol
-(no CAS 95-55-6) et ses sels
+d. Exigences particulières/Avertissements (en italique)
 
-Ammoniaque
-Amyl-cinnamaldéhyde
-(no CAS 122-40-7)
+817.023.31
 
-22
-
-Amylcyclopentenone; 2-Pentylcyclopent-2-en1-one
-(no CAS 25564-22-1)
-
-m-Aminophénol
-(no CAS 591-27-5) et ses sels
-
-3,0 %
-
-Teinture capillaire oxydante
-
-4-Amino-2-hydroxytoluène
-(no CAS 2835-95-2) et ses sels
-
-0,1 %
-
-6,0 %
-
-2,0 %
-
-2,0 %
-
-b. 3,0 %
-
-3,0 %
-
-Teinture capillaire oxydante
+Teinture capillaire oxydante 3,0 %
 
 2-Amino-4-hydroxyéthylaminoanisole
 (no CAS 83763-47-7) et ses sels
 
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
-calculée en NH3
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-b. Champ d’application
-
-a. Nom
-
-Denrées alimentaires et objets usuels
-
-Au-delà de 2 %: «Contient de l’ammoniaque.»
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-«Peut provoquer une réaction allergique.»
-
-«Peut provoquer une réaction allergique.»
-
-a. et b.:
-«Peut provoquer une réaction allergique.»
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-b. Champ d’application
-
-Substance parfumante
-
-Benzoate de benzyle
-(no CAS 120-51-4)
-
-23
-
-Agent antimicrobien
-
-Benzéthonium, chlorure de (INCI)
-
-b. Autres produits
-0,1 %
-
-0,1 %
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-exprimée en chlorure a. «Eviter tout contact avec les yeux.»
-de benzalkonium; la
-teneur en chlorure, en
-bromure et en saccharinate de benzalkonium dont la longueur
-de la chaîne alkyl est
-≤ C14 ne doit pas
-dépasser 0,1 %
-(exprimée en chlorure
-de benzalkonium)
-exprimée en chlorure b. «Eviter tout contact avec les yeux.»
-de benzalkonium
-a. Uniquement dans les produits destinés à être
-rincés.
-b. Dans les produits destinés à rester sur la peau,
-sauf dans les produits à usage oral.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-Amylvinylcarbinylacetate;
-a. Produits d’hygiène buccale
-1-Octèn-3-yl-acétate
-b. Autres produits
-b. 0,3 %
-(no CAS 2442-10-6)
-Anisotriazine
-(voir bis-Ethylhexyloxyphénol méthoxyphényl
-triazine)
-Arbutine; Arbutoside
-(voir Hydroquinone-mono-β-Dglucopyranoside)
-Benzalkonium, chlorure de, bromure de,
-a. Produits pour soins
-3,0 %
-saccharinate de (+)
-capillaires, destinés
-à être rincés
-
-a. Nom
-
-Cosmétiques
-
-Filtre ultraviolet
-
-Benzophénone-3 (INCI);
-Oxybenzone (INN)
-
 24
 
-Bismuth (III), gallate basique de et
-nitrate basique de
-Bisymidazylate (voir 4-sulfonate
-de phényldibenzimidazole, sel disodique)
+Teinture capillaire oxydante 2,0 %
 
-3-Benzylidène camphre (INCI);
-3-Benzylidène 2-bornanone
-Benzylmalonate de diméthicodiéthyle (voir
-polysilicone-15)
-Bismuth (III), citrate basique de
-0,5 %
+3-Amino-2,4-dichlorophénol
+(no CAS 61693-42-3) et ses sels
 
-Teinture capillaire
-métallique
-Teintures capillaires
-métalliques
-2,0 %
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,5 %
 
-2,0 %
-
-0,15 %
-
-5,0 %
-
-5,0 %
-
-10,0 %
-
-exprimée en acide
-sulfonique
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,0 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
-
-Filtre ultraviolet
-
-Filtre ultraviolet
-Benzophénone-4 (INCI);
-Acide 2-hydroxy 4-méthoxy benzophénone-5sulfonique; Sulisobenzone (INN)
-Filtre ultraviolet
-Benzophénone-5 (INCI);
-Acide 2-hydroxy 4-méthoxy benzophénone-5sulfonique et son sel de sodium
-2-(2H-Benzotriazole-2-yl)-4-méthyl-6-(2méthyl-3-(1,3,3,3-tétraméthyl-1-(triméthylsilyl)-oxy)-disiloxanyl)-propyl)-phénol
-(voir Drometrizole trisiloxane)
-2-Benzyl 4-chloro phénol (voir chlorophène)
-Benzylhémiformal
-Agent antimicrobien
 
 b. Champ d’application
 
@@ -2092,13 +2049,39 @@ a. Nom
 
 Denrées alimentaires et objets usuels
 
-Uniquement dans les produits destinés à être
-rincés.
-Dégage du formaldéhyde (voir indications au
-début de la présente annexe).
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
 
-«Contient de l’oxybenzone.» (sauf si la concentration est < 0,5 % et si la substance est utilisée pour
-la protection du produit).
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 
 d. Exigences particulières/Avertissements (en italique)
 
@@ -2106,8 +2089,442 @@ d. Exigences particulières/Avertissements (en italique)
 
 25
 
+Teinture capillaire oxydante 3,0 %
+
+4-Amino-2-hydroxytoluène
+(no CAS 2835-95-2) et ses sels
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,5 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+26
+
+Teinture capillaire oxydante 2,0 %
+
+m-Aminophénol
+(no CAS 591-27-5) et ses sels
+
+b. 3,0 %
+
+a. 3,0 %
+
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
+
+4-Amino-3-nitrophénol
+(no CAS 610-81-1) et ses sels
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,0 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,5 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+
+a. et b.:«
+Les colorants capillaires
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+27
+
+Amyl-cinnamaldéhyde
+(no CAS 122-40-7)
+
+Ammoniaque
+Substance parfumante
+
+6,0 %
+
+Teinture capillaire oxydante 2,0 %
+
+o-Aminophénol
+(no CAS 95-55-6) et ses sels
+
+calculée en NH3
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,0 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+Au-delà de 2 %: «Contient de
+l’ammoniaque.»
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+28
+
+Benzéthonium, chlorure de (INCI)
+
+0,1 %
+
+0,1 %
+
+b. Autres produits
+Agent antimicrobien
+
+3,0 %
+
+b. 0,3 %
+
+0,1 %
+
+exprimée en chlorure
+de benzalkonium; la
+teneur en chlorure, en
+bromure et en saccharinate de benzalkonium dont la longueur
+de la chaîne alkyl est ≤
+C14 ne doit pas dépasser 0,1 % (exprimée
+en chlorure de benzalkonium)
+exprimée en chlorure
+de benzalkonium
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a. Produits pour soins
+capillaires, destinés
+à être rincés
+
+a. Produits d’hygiène
+buccale
+b. Autres produits
+
+Amylcyclopentenone; 2-Pentylcyclopent2-en-1-one
+(no CAS 25564-22-1)
+Amylvinylcarbinylacetate;
+1-Octèn-3-yl-acétate
+(no CAS 2442-10-6)
+
+Anisotriazine
+(voir bis-Ethylhexyloxyphénol
+méthoxyphényl triazine)
+Arbutine; Arbutoside
+(voir Hydroquinone-mono-β-Dglucopyranoside)
+Benzalkonium, chlorure de, bromure de,
+saccharinate de (+)
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+a. Uniquement dans les produits destinés à
+être rincés.
+b. Dans les produits destinés à rester sur la
+peau, sauf dans les produits à usage oral.
+
+b. «Eviter tout contact avec les yeux.»
+
+a. «Eviter tout contact avec les yeux.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+5,0 %
+5,0 %
+
+0,15 %
+
+2,0 %
+
+Filtre ultraviolet
+Filtre ultraviolet
+Filtre ultraviolet
+
+Agent antimicrobien
+
+Filtre ultraviolet
+
+Benzophénone-3 (INCI);
+Oxybenzone (INN)
+
+Benzophénone-4 (INCI);
+Acide 2-hydroxy 4-méthoxy benzophénone5-sulfonique; Sulisobenzone (INN)
+Benzophénone-5 (INCI);
+Acide 2-hydroxy 4-méthoxy benzophénone5-sulfonique et son sel de sodium
+2-(2H-Benzotriazole-2-yl)-4-méthyl-6-(2méthyl-3-(1,3,3,3-tétraméthyl-1-(triméthylsilyl)-oxy)-disiloxanyl)-propyl)-phénol
+(voir Drometrizole trisiloxane)
+2-Benzyl 4-chloro phénol (voir chlorophène)
+Benzylhémiformal
+
+29
+
+3-Benzylidène camphre (INCI);
+3-Benzylidène 2-bornanone
+Benzylmalonate de diméthicodiéthyle (voir
+polysilicone-15)
+
+10,0 %
+
+Substance parfumante
+
+Benzoate de benzyle
+(no CAS 120-51-4)
+
+exprimée en acide
+sulfonique
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+Uniquement dans les produits destinés à être
+rincés.
+Dégage du formaldéhyde (voir indications
+au début de la présente annexe).
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+«Contient de l’oxybenzone.» (sauf si la
+concentration est < 0,5 % et si la substance
+est utilisée pour la protection du produit).
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+2,0 %
+
+0,1 %
+0,1 %
+
+Agent antimicrobien
+Agent antimicrobien
+
+30
+
+2-(4-tert-Butylbenzyl) propionaldéhyde
+(no CAS 80-54-6)
+
+Bronopol;
+2-Bromo 2-nitro 1,3-propanediol
+Butoxydiglycol;
+Diéthylène-glycol monobutyl-éther;
+DEGBE
+(no CAS 112-34-5)
+Butoxyethanol;
+Ethylèneglycol monobutyl-éther;
+EGBE
+(no CAS 111-76-2)
+
+Bismuth (III), gallate basique de et
+nitrate basique de
+Bisymidazylate (voir 4-sulfonate
+de phényldibenzimidazole, sel disodique)
+Bromchlorophène (+);
+2,2’-Méthylènebis 4-chloro
+6-bromo phénol
+5-Bromo 5-nitro 1,3-dioxane
+
+a. 4,0 %
+
+a. Solvant pour colorant
+d’oxydation pour la
+coloration des cheveux
+b. Solvant pour colorant
+non oxydant pour la
+coloration des cheveux
+Substance parfumante
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+a. et b.: Interdit dans les aérosols (sprays).
+
+9%
+
+Solvant pour colorant
+d’oxydation pour la coloration des cheveux
+
+b. 2,0 %
+
+Interdit dans les aérosols (sprays).
+
+0,1 %
+
+Uniquement dans les produits destinés à être
+rincés. Eviter la formation de nitrosamines.
+Eviter la formation de nitrosamines.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Agent antimicrobien
+
+0,5 %
+
+Teinture capillaire
+métallique
+Teintures capillaires
+métalliques
+
+Bismuth (III), citrate basique de
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+31
+
+Chlorbutanol;
+1,1,1-Trichloro2-méthyl 2-propanol
+
 Chloramine-T;
 Tosylchloramide sodique
+Chlorates des métaux alcalins
 
 4-tert.-Butyldihydrocinnamaldehyde;
 3-(4-tert.-Butylphényl)propionaldéhyde
@@ -2122,133 +2539,98 @@ Cedrus atlantica wood oil et extract
 (no CAS 92201-55-3)
 Cétylpyridinium, chlorure de
 
-0,2 %
-
-0,05 %
-0,2 %
-0,3 %
-
-Agent antimicrobien
-
-Agent antimicrobien
-
-5,0 %
-
-Filtre ultraviolet
-
-0,6 %
-
-0,1 %
-
-Agent antimicrobien
-Substance parfumante
-
-0,1 %
-
-Agent antimicrobien
-
-Bronopol;
-2-Bromo 2-nitro 1,3-propanediol
-2-(4-tert-Butylbenzyl) propionaldéhyde
-(no CAS 80-54-6)
-
-0,1 %
-
-Agent antimicrobien
-
-Bromchlorophène (+);
-2,2’-Méthylènebis 4-chloro
-6-bromo phénol
-5-Bromo 5-nitro 1,3-dioxane
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-b. Champ d’application
-
 a. Nom
 
 Cosmétiques
 
+5,0 %
+
+0,05 %
+0,2 %
+0,3 %
+0,2 %
+5,0 %
+3,0 %
+0,5 %
+
+Agent antimicrobien
+
+Agent antimicrobien
+a. Dentifrices
+b. Autres usages
+Agent antimicrobien
+
+0,6 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Filtre ultraviolet
+
+b. Champ d’application
+
+Interdit dans les aérosols.
+«Contient du chlorobutanol.»
+
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
 Dans les produits d’hygiène buccale.
-Dans les produits destinés à rester sur la peau.
+Dans les produits destinés à rester sur la
+peau.
 Uniquement dans les produits à enlever par
 rinçage.
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-Uniquement dans les produits destinés à être
-rincés. Eviter la formation de nitrosamines.
-Eviter la formation de nitrosamines.
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-0,14 %
-
 0,35 %
 
-Solutions de rinçage
-bucco-dentaire
+0,5 %
+0,3 %
+0,2 %
+a. 3,0 %
 
 Gommes à mâcher
 et bonbons pour soins
 bucco-dentaires
 
-26
-
-Chlorhydrate de 3-décyloxy 2-hydroxy 1-amino Agent antimicrobien
-propane (Décominol, INN)
-2-Chloro acétamide
 Agent antimicrobien
 Agent antimicrobien
-4-Chloro-m-crésol;
-4-Chloro-4 méthyl-3 phénol
-2-Chloro-6-éthylamino-4-nitrophénol
+Agent antimicrobien
 a. Teinture capillaire
-(no CAS 131657-78-8) et ses sels
 oxydante
 b. Teinture capillaire non
 oxydante
+
+32
+
 b. 3,0 %
 
-a. 3,0 %
+0,14 %
 
-0,3 %
-0,2 %
+Solutions de rinçage
+bucco-dentaire
 
-0,5 %
+Chlorhydrate de 3-décyloxy 2-hydroxy 1amino propane (Décominol, INN)
+2-Chloro acétamide
+4-Chloro-m-crésol;
+4-Chloro-4 méthyl-3 phénol
+2-Chloro-6-éthylamino-4-nitrophénol (***)
+(no CAS 131657-78-8)
 
 0,3 %
 
 Agent antimicrobien
 
-Chlorbutanol;
-1,1,1-Trichloro2-méthyl 2-propanol
 Chlorhexidine, acétate, gluconate,
 chlorhydrate
 
-5,0 %
-3,0 %
-0,5 %
-
-a. Dentifrices
-b. Autres usages
-Agent antimicrobien
-
-Chlorates des métaux alcalins
-
-en combinaison avec
-du peroxyde
+a. en combinaison
+avec du peroxyde
 d’hydrogène:
 max. 1,5 %
 
@@ -2263,54 +2645,44 @@ a. Nom
 
 Denrées alimentaires et objets usuels
 
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+
 «Contient du chloracétamide.»
 Interdit dans les produits destinés à entrer en
 contact avec les muqueuses.
 
-Interdit dans les produits destinés aux enfants de
-moins de 12 ans.
-«Ne pas utiliser pour les soins aux enfants de
-moins de 12 ans». «Limiter l’application
+Interdit dans les produits destinés aux
+enfants de moins de 12 ans.
+«Ne pas utiliser pour les soins aux enfants
+de moins de 12 ans». «Limiter l’application
 à 14 jours maximum.»
-Interdit dans les produits destinés aux enfants de
-moins de 12 ans.
-«Ne pas utiliser pour les soins aux enfants de
-moins de 12 ans.»
+Interdit dans les produits destinés aux
+enfants de moins de 12 ans.
+«Ne pas utiliser pour les soins aux enfants
+de moins de 12 ans.»
 Dose journalière max.: 20 mg chlorhexidine
-[calculée en base] (mention obligatoire du dosage
-recommandé et de la dose journalière maximale).
-
-Interdit dans les aérosols.
-«Contient du chlorobutanol.»
+[calculée en base] (mention obligatoire du
+dosage recommandé et de la dose journalière
+maximale).
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
+0,2 %
+0,3 %
 0,02 %
 
 Agent antimicrobien
-
-27
-
-Cinnamate de benzyle
-(no CAS 103-41-3)
-
-Substance parfumante
-
-Substance parfumante
-
-35,0 %
-0,5 %
-
-0,3 %
-
 Agent antimicrobien
-
-Agent antimicrobien
-
-0,2 %
-
 Agent antimicrobien
 
 Chlorophène;
@@ -2320,12 +2692,7 @@ Ether p-chlorophénylglycérique
 Chlorure d’argent/dioxyde de titane,
 adduct (20 %AgCl + 80 %TiO2)
 
-Chlorure de 1-(3-chloro allyle)-3,5,7-triaza-1azonia adamantane (voir quaternium-15)
-Chlorure de méthylène
-Chlorxylénol (INN) (+);
-4-Chloro 3,5-diméthyl phénol
-Cinnamaldéhyde
-(no CAS 104-55-2)
+33
 
 0,0015 %
 
@@ -2337,8 +2704,7 @@ Mélange de 5-Chloro 2-méthyl
 magnésium et nitrate de magnésium
 
 (rapport 3:1 entre
-chloro-5 méthyl-2
-2H-isothiazolone-3 et
+chloro-5 méthyl-2 2Hisothiazolone-3 et
 méthyl-2 2Hisothiazolone-3).
 
 c. Concentration maximale autorisée
@@ -2350,158 +2716,135 @@ a. Nom
 
 Cosmétiques
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-Teneur maximale en impuretés 0,2 %.
-
-Interdit dans les produits destinés aux enfants de
-moins de 3 ans, dans les produits d’hygiène
-buccale et dans les produits destinés à être
+Interdit dans les produits destinés aux
+enfants de moins de 3 ans, dans les produits
+d’hygiène buccale et dans les produits
+destinés à être
 appliqués autour des yeux ou sur les lèvres.
+
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+b.: «Peut provoquer une réaction allergique.»
+b.:
+– Ne pas utiliser avec des systèmes de
+nitrosation
+– Teneur maximale en nitrosamine:
+50 μg/kg
+– À conserver en récipients sans nitrite
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Substance parfumante
-
-Agent antimicrobien
-
-Citronellol
-(no CAS 106-22-9)
-
-Climbazol;
-1H-1-Imidazolyl 1-(4-chloro phénoxy) 3,3diméthyl 2-butanone
-Commiphora erythrea engler var. glabrescens
-engler gum, extrait et huile
-(no CAS 93686-00-1)
-Coumarine
-(no CAS 91-64-5)
-
-28
-
-Cupressus sempervirens leaf oil et extract
-(no CAS 84696-07-1)
-o-Cymen-5-ol
-(voir 3-méthyl 4-(1-méthyl éthyle) phénol)
-Décominol (INN)
-(voir chlorhydrate de 3-décyloxy
-2-hydroxy 1-amino propane)
-
-Cuminum cyminum, huile du fruit et extrait
-(no CAS 84775-51-9)
+b. Champ d’application
 
 Substance parfumante
 
 Citral
 (no CAS 5392-40-5)
 
-a. Produits non rincés
-b. Produits rincés
+34
 
 Substance parfumante
 
-b. Champ d’application
+Cinnamate de benzyle
+(no CAS 103-41-3)
+
+Chlorure de 1-(3-chloro allyle)-3,5,7-triaza-1azonia adamantane (voir quaternium-15)
+Chlorure de méthylène
+Agent antimicrobien
+Chlorxylénol (INN) (+);
+4-Chloro 3,5-diméthyl phénol
+Cinnamaldéhyde
+Substance parfumante
+(no CAS 104-55-2)
 
 a. Nom
 
 Denrées alimentaires et objets usuels
 
-a. 0,4 %
-d’huile de
-cumin
-
-0,6 %
-
+35,0 %
 0,5 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
+Teneur maximale en impuretés 0,2 %.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Teinture capillaire oxydante
+35
 
-1,3-bis(2,4-diaminophénoxy)-propane
-(no CAS 81892-72-0) et ses sels
+Cupressus sempervirens leaf oil et extract
+(no CAS 84696-07-1)
+Teinture capillaire
+Curry Red (***);
+non oxydante
+6-Hydroxy-5- [(2-méthoxy-4-sulfonato-mtolyl)azo]naphtalène-2-sulfonate de disodium
+(no CAS 25956-17-6)
+CI 16035
 
-29
+0,4 %
+
+a. 0,4 % d’huile
+de cumin
+
+a. Produits non rincés
+b. Produits rincés
+
+Cuminum cyminum, huile du fruit et extrait
+(no CAS 84775-51-9)
 
 0,5 %
+0,6 %
 
-0,1 %
+Substance parfumante
 
-0,5 %
-
-2,0 %
-
-Teinture capillaire oxydante
-
-4,4’-Diamidino 1,6-diphénoxy hexane
-(voir hexamidine)
-2,4-Diaminophénoxyéthanol
-(no CAS 70643-19-5) et ses sels
-
-2,4-Diaminopyrimidine 3-oxyde
-(voir aminexil)
-Agent antimicrobien
-Diazolidinylurée;
-N-Hydrométhyl N-(1,3-dihydroxyméthyl 2,5dioxo 4-imidazolidinyl) N’-hydroxy-méthylurée
-Agent antimicrobien
-Dibromohexamidine et ses sels (y compris
-l’Iséthionate);
-bis 1,6-(4-amidino 2-bromo phénoxy) n-hexane
-Dichlorophène
-Agent antimicrobien
-
-4,0 %
-
-Substances tensioactives
-
-Dialcanolamides et dialcanolamides d’acides
-gras
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 2,0 %
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
+Citronellol
+(no CAS 106-22-9)
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
+
+Agent antimicrobien
+Climbazol;
+1H-1-Imidazolyl 1-(4-chloro phénoxy) 3,3diméthyl 2-butanone
+Commiphora erythrea engler var. glabrescens
+engler gum, extrait et huile
+(no CAS 93686-00-1)
+Substance parfumante
+Coumarine
+(no CAS 91-64-5)
 
 b. Champ d’application
 
@@ -2509,12 +2852,76 @@ a. Nom
 
 Cosmétiques
 
-«Contient du dichlorophène.»
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
 
-Dégage du formaldéhyde (voir indications au
-début de la présente annexe).
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 
-«Peut provoquer une réaction allergique.»
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+36
+
+4,4’-Diamidino 1,6-diphénoxy hexane
+(voir hexamidine)
+2,4-Diaminophénoxyéthanol
+(no CAS 70643-19-5) et ses sels
+
+o-Cymen-5-ol
+(voir 3-méthyl 4-(1-méthyl éthyle) phénol)
+Décominol (INN)
+(voir chlorhydrate de 3-décyloxy
+2-hydroxy 1-amino propane)
+Dialcanolamides et dialcanolamides d’acides
+gras
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 2,0 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Teinture capillaire oxydante 4,0 %
+
+Substances tensioactives
+
+b. Champ d’application
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
 
 Dialcanolamines libres:
 – max. 0,5 % (dans le produit fini)
@@ -2522,61 +2929,302 @@ Dialcanolamines libres:
 Ne pas employer avec des agents nitrosants.
 Teneur max. en N-nitrosodialcanolamines:
 max. 50 μg/kg.
-Conserver dans des récipients ne contenant pas de
-nitrites.
+Conserver dans des récipients ne contenant
+pas de nitrites.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
+b. Champ d’application
+
+37
+
+2,4-Diaminopyrimidine 3-oxyde
+(voir aminexil)
+
+b. Teinture capillaire
+non oxydante
+
+1,3-bis(2,4-Diaminophénoxy)-propane (***); a. Teinture capillaire oxy4,4’-[1,3-Propanediylbis(oxy)]bisbenzènedante
+1,3-diamine et sel de tétrahydrochlorure
+(no CAS 81892-72-0)
+
+a. Nom
+
+Cosmétiques
+
+b. 1,2 %
+
+a. Après mélange
+dans des conditions
+d’oxydation,
+la teneur maximale
+appliquée à la chevelure ne doit pas
+dépasser 1,2 % calculée en base libre
+(1,8 % en sel de
+tétrachlorure)
+b. en base libre
+(1,8 % en sel de
+tétrachlorure)
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+b.: «Peut provoquer une réaction allergique.»
+
+a. Le ratio du mélange doit être imprimé sur
+l’étiquetage.
+
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+38
+
 10,0 %
 
-2,0 %
+calculée en
+base libre
 
-30,0 %
-0,5 %
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
 
-Filtre ultraviolet
+Les colorants capillaires
+a. et b.: «
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+a.: «Contient des phénylènediamines (toluènediamines).»
+«Ne pas employer pour la coloration des cils
+ou des sourcils».
+b.: «Réservé aux professionnels.»
+«Contient des phénylènediamines (toluènediamines).»
+«Porter des gants adéquats.»
 
-Teinture capillaire oxydante
+d. Exigences particulières/Avertissements (en italique)
 
-Aérosol
-Teinture capillaire oxydante
+817.023.31
 
-30
+Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
+substance) ne peut dépasser l’unité.
 
-4-Diméthyl-amino-benzoate d’éthyl-2-hexyle
-(voir ethylhexyl diméthyl PABA)
+Teintures capillaires
+oxydantes
+a. usage général
+b. usage professionnel
 
-Diméthoxyméthane;
-Méthylal
-2,6-Diméthoxy-3,5-pyridinediamine
-(no CAS 85679-78-3) et ses sels
+Diaminotoluènes11, leurs dérivés substitués
+à l’azote et leurs sels à l’exception de
+la substance Diaminotoluène-2,5 et ses sels
+de la présente annexe et des substances
+no 364, 1310 et 1313 de l’annexe 4
 
-10,0 %
+11
 
-Filtre ultraviolet
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+39
+
+a. et b.: Après mélange
+dans des conditions
+d’oxydation, la teneur
+maximale appliquée à
+la chevelure ne doit
+pas dépasser 4 %,
+calculés en base libre
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a. et b.: «
+Les colorants capillaires
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+Le ratio de mélange doit être imprimé sur
+l’étiquetage.
+a.: «Contient des phénylènediamines (toluènediamines).»
+«Ne pas employer pour la coloration des cils
+ou des sourcils».
+b.: «Réservé aux professionnels.»
+«Contient des phénylènediamines (toluènediamines).»
+«Porter des gants adéquats.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
+substance) ne peut dépasser l’unité.
+
+Teinture capillaire
+oxydante
+a. usage général
+b. usage professionnel
+
+Diaminotoluène-2,5 et ses sels12
+(no CAS 95-70-5)
+
+12
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+b. Champ d’application
+
+40
 
 Diéthylaminohydroxybenzoylhexylbenzoate
 (INCI);
 Acide benzoïque, 2-[-4-(diéthylamino)-2hydroxybenzoyl]-, hexylester;
 (no CAS 302776-68-7)
+Diethylene-glycol;
+DEG;
+2,2’-Oxydiéthanol
+(no CAS 111-46-6)
 Diéthylhexylbutamidotriazone (INCI);
 Dioctylbutamidotriazone;
 Ester bis(2-éthylhexylique) de l’acide
 4,4’-[[6-[[4-[[(1,1-diméthyl-éthyl)amino]
 carbonyl]phényl]amino]-1,3,5-triazine2,4-diyl]diimino]bis-benzoïque
 (no CAS 154702-15-5)
-2,6-Dihydroxy-3,4-diméthylpyridine
-(no CAS 84540-47-6) et ses sels
+10,0 %
 
 0,1 %
+
+10,0 %
+
+Traces dans les ingrédients
+
+Filtre ultraviolet
+
 0,25 %
 
-Antiséborrhéique
+0,1 %
 
+0,5 %
+
+0,1 %
+
+0,5 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Filtre ultraviolet
+
+Diazolidinylurée;
+Agent antimicrobien
+N-Hydrométhyl N-(1,3-dihydroxyméthyl 2,5dioxo 4-imidazolidinyl) N’-hydroxyméthylurée
+Agent antimicrobien
+Dibromohexamidine et ses sels (y compris
+l’Iséthionate);
+bis 1,6-(4-amidino 2-bromo phénoxy) n-hexane
+Agent antimicrobien
+Dichlorophène
 Dichlorophényl imidazoldioxolane
+Antiséborrhéique
 (no CAS 85058-43-1)
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+«Contient du dichlorophène.»
+Uniquement dans les produits destinés à
+réguler l’équilibre séborrhéique de la peau.
+Dans les produits destinés à rester sur la
+peau.
+Uniquement dans les produits à enlever par
+rinçage.
+
+Dégage du formaldéhyde (voir indications
+au début de la présente annexe).
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+30,0 %
+
+Aérosol
+
+41
+
+2,0 %
+
+Teinture capillaire
+non oxydante
+
+Dihydroxyindoline (***);
+2,3-Dihydro-1H-indole-5,6-diol et son sel
+d’hydrobromure
+(no CAS 29539-03-5)
+Diméthoxyméthane;
+Méthylal
+2,6-Diméthoxy-3,5-pyridinediamine
+(no CAS 85679-78-3) et ses sels
+Teinture capillaire oxydante 0,5 %
+
+Teinture capillaire oxydante 2,0 %
+
+2,6-Dihydroxy-3,4-diméthylpyridine
+(no CAS 84540-47-6) et ses sels
 
 en combinaison
 avec du peroxyde
@@ -2595,67 +3243,52 @@ b. Champ d’application
 
 a. Nom
 
-Denrées alimentaires et objets usuels
+Cosmétiques
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
 
 «Peut irriter les muqueuses et les voies
 respiratoires.»
-«Peut provoquer une réaction allergique.»
 
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 «Peut provoquer une réaction allergique.»
-
-Uniquement dans les produits destinés à réguler
-l’équilibre séborrhéique de la peau.
-Dans les produits destinés à rester sur la peau.
-Uniquement dans les produits à enlever par
-rinçage.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-31
+b. Champ d’application
+
+42
 
 Domiphène, bromure de;
 Phénododécinium, bromure de
 Drometrizole trisiloxane (INCI);
 2-(2H-benzotriazole-2-yl)-4-méthyl-6-(2méthyl-3-(1,3,3,3-tétraméthyl-1(triméthylsilyloxy)disiloxanyl)propyl)phénol
-Eau oxygénée et autres composés ou mélanges
-libérant du H2O2, dont la carbamide d’eau
-oxygénée et le peroxyde de zinc
-a. Préparations pour
-12,0 %
-traitements capillaires
-b. Préparations pour
-4,0 %
-l’hygiène de la peau
-c. Préparations pour
-2,0 %
-les soins des ongles
-d. Produits d’hygiène buccale 0,1 %
-
-15,0 %
-
-1,0 %
-
-Antipelliculaire
-
-Filtre ultraviolet
-
-25,0 %
-
-Filtre ultraviolet
-
-0,1 %
-
-2,0 %
-
-Filtre ultraviolet
-
-Agent antimicrobien
-
-0,1 %
-
-Agent antimicrobien
 
 Diméthyl PABAmidopropyl laurdimonium
 tosylate (INCI)
@@ -2663,21 +3296,107 @@ Dioxyde de titane
 (no CAS 13463-67-7)
 Disulfure de sélénium
 
-0,6 %
+15,0 %
+
+Filtre ultraviolet
+
+1,0 %
+
+Antipelliculaire
+0,1 %
+
+25,0 %
+
+Filtre ultraviolet
 
 Agent antimicrobien
 
+2,0 %
+
+0,1 %
+
+0,6 %
+
+pH du produit
+fini ≥ 6.
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Filtre ultraviolet
+
+4-Diméthyl-amino-benzoate d’éthyl-2-hexyle
+(voir ethylhexyl diméthyl PABA)
 Diméthylol-diméthylhydantoïne;
+Agent antimicrobien
 bis-1,3-Hydroxyméthyl 5,5’-diméthyl
 2,4-imidazolidinedione;
 [DMDM Hydantoin]
 4,4-Diméthyl 1,3-oxazolidine
+Agent antimicrobien
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+«Contient du disulfure de sélénium Eviter le
+contact avec les yeux et la peau endommagée.»
+Aussi dans les produits d’hygiène buccale.
+
+Produits pour soins capillaires.
+
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+43
+
+Ester 2-éthyl hexylique de l’acide 2-cyano 3,3diphényl acrylique (voir octocrylène)
+
+Esters de l’acide thioglycolique
+
+8,0 %
+
+12,0 %
+a. Préparations pour
+traitements capillaires
+4,0 %
+b. Préparations pour
+l’hygiène de la peau
+2,0 %
+c. Préparations pour
+les soins des ongles
+0,1 %
+d. Produits d’hygiène
+buccale
+Produit pour le frisage
+11,0 %
+(permanente) ou le défrisage
+des cheveux
+
+Eau oxygénée et autres composés ou
+mélanges libérant du H2O2, dont la
+carbamide d’eau oxygénée et le peroxyde
+de zinc
+
+prête à l’emploi
+pH 6 à 9,5; calculée
+en acide
+prête à l’emploi
+pH 6 à 9,5; calculée
+en acide
 
 sous forme liée ou
 libre
-
-pH du produit
-fini ≥ 6.
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
@@ -2688,31 +3407,51 @@ a. Nom
 
 Cosmétiques
 
+Usage général et usage professionnel:
+«Contient des esters de l’acide thioglycolique. Suivre le mode d’emploi. A conserver
+hors de la portée des enfants.»
+Le mode d’emploi doit contenir les mentions
+suivantes:
+– «Peut entraîner une sensibilisation par
+contact avec la peau.»
+– «Eviter tout contact avec les yeux.»
+– «En cas de contact avec les yeux, rincer
+immédiatement et abondamment avec de
+l’eau et consulter un spécialiste.»
+– «Porter des gants appropriés.»
+
+Usage professionnel: «Pour usage professionnel seulement.»
+
 a: «Porter des gants appropriés.»
-a, b, c: «Contient de l’eau oxygénée. Eviter tout
-contact avec les yeux. Rincer immédiatement avec
-de l’eau si le produit entre en contact avec les
-yeux.»
-
-«Contient du disulfure de sélénium Eviter le
-contact avec les yeux et la peau endommagée.»
-Aussi dans les produits d’hygiène buccale.
-
-Produits pour soins capillaires.
+a, b, c: «Contient de l’eau oxygénée. Eviter
+tout contact avec les yeux. Rincer immédiatement avec de l’eau si le produit entre en
+contact avec les yeux.»
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Produit pour le frisage
-(permanente) ou le défrisage
-des cheveux
+b. Champ d’application
 
-Esters de l’acide thioglycolique
+44
 
-32
+Ethylhexyl diméthyl PABA (INCI);
+Filtre ultraviolet
+4-Diméthyl-amino-benzoate d’éthyl-2-hexyle;
+Octyl diméthyl PABA
+Filtre ultraviolet
+Ethylhexyl méthoxycinnamate (INCI);
+Méthoxy-4 cinnamate d’éthyl-2-hexyle;
+Méthoxycinnamate d’octyle
+bis-Ethylhexyloxyphénol-méthoxyphénylFiltre ultraviolet
+triazine (INCI);
+bis-Octoxyphénol-méthoxyphényl-triazine;
+Anisotriazine
+Filtre ultraviolet
+Ethylhexyl salicylate (INCI);
+Salicylate d’éthyl-2-hexyle;
+Octyl salicylate
 
-Ester 2-éthyl hexylique de l’acide 2-cyano 3,3diphényl acrylique (voir octocrylène)
 Ester bis(2-éthylhexylique) de l’acide
 4,4’-[[6-[[4-[[(1,1-diméthyl-éthyl)amino]
 carbonyl]phényl]amino]-1,3,5-triazine2,4-diyl]diimino]bis-benzoïque
@@ -2722,119 +3461,91 @@ Ester éthylique de l’acide 4-amino benzoïque
 éthoxylé (voir PEG-25 PABA)
 Ether p-chlorophénylglycérique
 (voir chlorphénésine)
-
-b. Champ d’application
+5-Ethyl 3,7-dioxa-aza-1-bicyclo[3,3,0] octane Agent antimicrobien
 
 a. Nom
 
 Denrées alimentaires et objets usuels
 
+5,0 %
+
+10,0 %
+
+10,0 %
+
 8,0 %
 
-11,0 %
-
-prête à l’emploi
-pH 6 à 9,5; calculée
-en acide
-prête à l’emploi
-pH 6 à 9,5; calculée
-en acide
+0,3 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Usage général et usage professionnel:
-«Contient des esters de l’acide thioglycolique.
-Suivre le mode d’emploi. A conserver hors de la
-portée des enfants.»
-Le mode d’emploi doit contenir les mentions
-suivantes:
-– «Peut entraîner une sensibilisation par contact
-avec la peau.»
-– «Eviter tout contact avec les yeux.»
-– «En cas de contact avec les yeux, rincer
-immédiatement et abondamment avec de l’eau
-et consulter un spécialiste.»
-– «Porter des gants appropriés.»
-
-Usage professionnel: «Pour usage professionnel
-seulement.»
+Interdit dans les produits destinés à entrer en
+contact avec les muqueuses.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-10,0 %
-10,0 %
+b. Champ d’application
 
-5,0 %
-5,0 %
+Substance parfumante
 
-Filtre ultraviolet
-Filtre ultraviolet
+Substance parfumante
 
-Filtre ultraviolet
-Filtre ultraviolet
-
-33
+Eugénol
+(no CAS 97-53-0)
 
 Evernia furfuracea, extraits
 (no CAS 90028-67-4)
 
-8,0 %
+45
 
-Filtre ultraviolet
+1. 0,8 %
+1. a. Savons
+b. Shampooings
+antipelliculaires
+c. Déodorants autres que
+sous forme de spray
+2. 0,4 %
+2. Agent antimicrobien
 
-Ethylhexyl diméthyl PABA (INCI);
-4-Diméthyl-amino-benzoate d’éthyl-2-hexyle;
-Octyl diméthyl PABA
-Ethylhexyl méthoxycinnamate (INCI);
-Méthoxy-4 cinnamate d’éthyl-2-hexyle;
-Méthoxycinnamate d’octyle
-bis-Ethylhexyloxyphénol-méthoxyphényltriazine (INCI);
-bis-Octoxyphénol-méthoxyphényl-triazine;
-Anisotriazine
-Ethylhexyl salicylate (INCI);
-Salicylate d’éthyl-2-hexyle;
-Octyl salicylate
-Ethylhexyltriazone (INCI); Octyltriazone;
-Ester tris (2-éthylhexylique) de l’acide 4,4’,4’(1,3,5-triazine-2,4,6-tri-yltrii-mino) trisbenzoïque;
-2,4,6-Trianilino (p-carbo-2’-éthyl-hexyl-1’oxy)-1,3,5-triazine
-Eugénol
-(no CAS 97-53-0)
-
-Substance parfumante
-
-Substance parfumante
-
-0,3 %
-
-Agent antimicrobien
-
-5-Ethyl 3,7-dioxa-aza-1-bicyclo[3,3,0] octane
+5,0 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-b. Champ d’application
+Ethyl Lauroyl Arginate HCl;
+Nα-dodécanoyl-L-arginate d’éthyle,
+hydrochloré
+(no CAS 60372-77-2)
+
+Ethylhexyltriazone (INCI); Octyltriazone;
+Filtre ultraviolet
+Ester tris (2-éthylhexylique) de l’acide 4,4’,4’(1,3,5-triazine-2,4,6-tri-yltrii-mino) trisbenzoïque;
+2,4,6-Trianilino (p-carbo-2’-éthyl-hexyl-1’oxy)-1,3,5-triazine
 
 a. Nom
 
 Cosmétiques
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-Interdit dans les produits destinés à entrer en
-contact avec les muqueuses.
+2. Ne pas utiliser dans les produits pour les
+lèvres, les produits bucco-dentaires et les
+sprays.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 
 d. Exigences particulières/Avertissements (en italique)
 
@@ -2850,40 +3561,7 @@ Evernia prunastri
 Farnesol
 (no CAS 4602-84-0)
 
-34
-
-b. Champ d’application
-
-a. Nom
-
-Denrées alimentaires et objets usuels
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-b. Champ d’application
-
-35
-
-Formaldéhyde (+)
-(Paraformaldéhyde)
-
-Agent antimicrobien
+46
 
 Fluor, dérivés du
 Produits d’hygiène buccale
@@ -2901,167 +3579,6 @@ pyridylméthanol-3
 (Hydrofluorure d’hexadécylamine)
 – Hydrofluorure d’octadécénylamine
 – Monofluorphosphate d’ammonium
-– Monofluorphosphate de calcium
-– Monofluorphosphate de potassium
-– Monofluorphosphate de sodium
-– Olaflur
-Gommes à mâcher
-(Dihydrofluorure de bis(hydroxyéthyl)
-et bonbons pour soins
-aminopropyl N-hydroxyéthyl-octadécybucco-dentaires
-lamine)
-– Silicofluorure d’ammonium
-– Silicofluorure de magnésium
-– Silicofluorure de potassium
-– Silicofluorure de sodium
-
-a. Nom
-
-Cosmétiques
-
-b. 0,1 %
-
-a. 0,2 %
-
-calculée en
-formaldéhyde libre
-
-Interdit dans les produits destinés aux enfants de
-moins de 12 ans. Dose journalière maximale:
-0,3 mg de fluorure (mention obligatoire du
-dosage recommandé et de la dose journalière
-maximale). «Ne pas utiliser pour les soins aux
-enfants de moins de 12 ans.»,
-«Contient du fluorure de …»
-(mentionner nommément les dérivés de fluor).
-Voir indications au début de la présente annexe.
-a. Sauf pour les produits d’hygiène buccale.
-Interdit dans les aérosols (sprays).
-b. Dans les produits d’hygiène buccale.
-
-0,01 %
-
-«Contient du fluorure de …»
-(mentionner nommément les dérivés de fluor)
-Pour les dentifrices dont la concentration en fluor
-est comprise entre 0,1 et 0,15 % doivent obligatoirement porter les mentions suivantes, sauf s’il
-est indiqué sur l’étiquettage qu’ils sont contreindiqués pour les enfants (par ex. par une mention
-type «pour adultes seulement»):
-«Enfants de six ans ou moins: utiliser une quantité de dentifrice de la taille d’un petit pois sous la
-surveillance d’un adulte afin d’en minimiser
-l’ingestion. En cas d’apport de fluorures provenant d’autres sources, consulter un dentiste ou un
-médecin.»
-Produits destinés aux enfants de moins de 6 ans.
-«Contient du fluorure de …»
-(mentionner nommément les dérivés de fluor).
-
-calculée en F; seul
-ou mélangé à
-d’autres composés
-fluorés autorisés
-
-d. Exigences particulières/Avertissements (en italique)
-
-0,025 %
-
-0,15 %
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-817.023.31
-
-36
-
-HC Orange no 2
-(no CAS 85765-48-6) et ses sels
-HC Red no 10 + HC Red no 11
-(no CAS 95576-89-9 + 95576-92-4)
-et ses sels
-
-HC Blue no 12
-(no CAS 104516-93-0) et ses sels
-
-Teinture capillaire non
-oxydante
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-Teinture capillaire non
-oxydante
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-
-Agent antimicrobien
-
-Glutaraldéhyde;
-Pentanedial-1,5
-
-Glyoxal (INCI)
-No CAS 107-22-2)
-HC Blue no 2
-(no CAS 33229-34-4) et ses sels
-HC Blue no 11
-(no CAS 23920-15-2) et ses sels
-
-Substance parfumante
-
-b. 1,0 %
-
-a. 2,0 %
-
-1,0 %
-
-b. 1,5 %
-
-a. 1,5 %
-
-b. 2,0 %
-
-a. 3,0 %
-
-2,8 %
-
-0.01%
-
-0,1 %
-
-5,0 %
-
-Durcisseurs d’ongles
-
-Formaldéhyde
-(Paraformaldéhyde)
-Géraniol
-(no CAS 106-24-1)
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 0,75 %
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
-
-calculée en
-formaldéhyde libre
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
 
 b. Champ d’application
 
@@ -3069,101 +3586,318 @@ a. Nom
 
 Denrées alimentaires et objets usuels
 
-a. et b.:
-«Peut provoquer une réaction allergique»
+0,025 %
 
-a. et b.:
-«Peut provoquer une réaction allergique»
+0,15 %
 
-«Protéger les cuticules par un corps gras»
-pour les concentrations supérieures à 0,05 %.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-Interdit dans les aérosols et dans les produits
-d’hygiène buccale. «Contient du glutaraldéhyde.»
-à partir de 0,05 % de glutaraldéhyde libre.
+calculée en F; seul
+ou mélangé à
+d’autres composés
+fluorés autorisés
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+«Contient du fluorure de …»
+(mentionner nommément les dérivés de
+fluor)
+Les dentifrices dont la concentration en fluor
+est comprise entre 0,1 et 0,15 % doivent
+obligatoirement porter les mentions suivantes, sauf s’il est indiqué sur l’étiquettage
+qu’ils sont contre-indiqués pour les enfants
+(par ex. par une mention type «pour adultes
+seulement»):
+«Enfants de six ans ou moins: utiliser une
+quantité de dentifrice de la taille d’un petit
+pois sous la surveillance d’un adulte afin
+d’en minimiser l’ingestion. En cas d’apport
+de fluorures provenant d’autres sources,
+consulter un dentiste ou un médecin.»
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-0,15 %
-0,1 %
+Gommes à mâcher
+et bonbons pour soins
+bucco-dentaires
 
 Agent antimicrobien
 
-37
-
-2-Hexylidencyclopentanone
-(no CAS 17373-89-6)
-
-Hexétidine (INN)
-α-Hexylcinnamaldéhyde
-(no CAS 101-86-0)
-
-Hexamidine et ses sels (incluant l’iséthionate
-et l’4-Hydroxy benzoate);
-4,4’-diamidino 1,6-diphénoxy hexane
-trans-2-Hexenal
-(no CAS 6728-26-3)
-
-HC Violet no 2
-(no CAS 104226-19-9) et ses sels
-HC Yellow no 10
-(no CAS 109023-83-8) et ses sels
-Hexaméthylène tétramine;
-[Méthénamine]
-
-HC Violet no 1
-(no CAS 82576-75-8) et ses sels
-
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,06 %
-
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,002 %
-Agent antimicrobien
-0,1 %
+Durcisseurs d’ongles
 Substance parfumante
 
-0,2 %
+– Monofluorphosphate de calcium
+– Monofluorphosphate de potassium
+– Monofluorphosphate de sodium
+– Olaflur
+(Dihydrofluorure de bis(hydroxyéthyl)
+aminopropyl N-hydroxyéthyl-octadécylamine)
+– Silicofluorure d’ammonium
+– Silicofluorure de magnésium
+– Silicofluorure de potassium
+– Silicofluorure de sodium
+
+Formaldéhyde (+)
+(Paraformaldéhyde)
+
+Formaldéhyde
+(Paraformaldéhyde)
+
+Géraniol
+(no CAS 106-24-1)
+
+47
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+5,0 %
+
+b. 0,1 %
+
+a. 0,2 %
+
+0,01 %
+
+calculée en
+formaldéhyde libre
+
+calculée en
+formaldéhyde libre
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Interdit dans les produits destinés aux
+enfants de moins de 12 ans. Dose journalière
+maximale:
+0,3 mg de fluorure (mention obligatoire du
+dosage recommandé et de la dose journalière
+maximale). «Ne pas utiliser pour les soins
+aux enfants de moins de 12 ans.»,
+«Contient du fluorure de …»
+(mentionner nommément les dérivés de
+fluor).
+Voir indications au début de la présente
+annexe.
+a. Sauf pour les produits d’hygiène buccale.
+Interdit dans les aérosols (sprays).
+b. Dans les produits d’hygiène buccale.
+«Protéger les cuticules par un corps gras»
+pour les concentrations supérieures à 0,05
+%.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+Produits destinés aux enfants de moins de 6
+ans.
+«Contient du fluorure de …»
+(mentionner nommément les dérivés de
+fluor).
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Agent antimicrobien
+
+Teinture capillaire non
+oxydante
+
+Glutaraldéhyde;
+Pentanedial-1,5
+
+Glyoxal (INCI)
+(no CAS 107-22-2)
+HC Blue No 2 (***);
+2,2’-[[4-[(2-Hydroxyéthyl)amino]-3nitrophényl]imino]biséthanol
+(no CAS 33229-34-4)
+
+48
+
+HC Blue No 11 (***);
+Teinture capillaire non
+1-[(2’-Méthoxyéthyl)amino]-2-nitro-4-[di-(2’oxydante
+hydroxyéthyl)amino]benzène
+(no CAS 23920-15-2)
+a. Teinture capillaire
+HC Blue No 12
+(no CAS 104516-93-0) et ses sels
+oxydante
+b. Teinture capillaire non
+oxydante
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+b. 1,5 %
+
+a. 1,5 %
 
 2,0 %
 
-b. 0,5 %
+2,8 %
 
-a. 0,5 %
+0.01 %
 
-b. 2,5 %
-
-a. 2,5 %
-
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-Teinture capillaire non
-oxydante
-Teinture capillaire non
-oxydante
-Agent antimicrobien
-
-HC Red no 13
-(no CAS 29705-39-3) et ses sels
+0,1 %
 
 en combinaison
 avec du peroxyde
 d’hydrogène:
-max. 0,25 %
+max. 0,75 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque d’allergie. Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+«Peut provoquer une réaction allergique»
+Ne pas utiliser avec des systèmes de nitrosation.
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
+
+Interdit dans les aérosols et dans les produits
+d’hygiène buccale. «Contient du glutaraldéhyde.» à partir de 0,05 % de glutaraldéhyde
+libre.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Teinture capillaire non
+oxydante
+
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
+
+HC Orange No 2
+(no CAS 85765-48-6) et ses sels
+
+HC Red No 10 + HC Red No 11
+(no CAS 95576-89-9 + 95576-92-4)
+et ses sels
+
+49
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+b. 1,0 %
+
+a. 2,0 %
+
+1,0 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,0 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
+
+HC Red No 13
+(no CAS 29705-39-3) et ses sels
+
+50
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+b. 2,5 %
+
+a. 2,5 %
 
 en combinaison
 avec du peroxyde
@@ -3173,116 +3907,183 @@ max. 1,25 %
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+0,15 %
+
+Agent antimicrobien
+
+51
+
+0,1 %
+
+Teinture capillaire non
+oxydante
+
+HC Yellow No 10 (***);
+1,5-Di-(beta-hydroxyéthylamino)-2-nitro-4chlorobenzène
+(no CAS 109023-83-8)
+Hexaméthylène tétramine;
+[Méthénamine]
+
+b. 0,5 %
+
+a. 0,5 %
+
+2,0 %
+
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
+
+HC Violet No 1
+(no CAS 82576-75-8) et ses sels
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 0,25 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+HC Violet No 2 (***);
+Teinture capillaire non
+1-Propanol, 3-[[4-[bis(2-hydroxyéthyl)amino]- oxydante
+2-nitrophényl]amino]
+(no CAS 104226-19-9)
+
 b. Champ d’application
 
 a. Nom
 
 Cosmétiques
 
-Interdit dans les produits d’hygiène buccale.
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
+Les colorants capillaires
+a. et b.: «
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+«Peut provoquer une réaction allergique»
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
 Interdit dans les produits d’hygiène buccale.
 Polymère de formaldéhyde
-(voir indications au début de la présente annexe).
+(voir indications au début de la présente
+annexe).
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Antisudoral
-
-2-Hydroxy biphényle et ses sels
-(voir o-phénylphénol)
-Hydroxychlorures d’aluminium et
-de zirconium hydratés AlxZr(OH)yClznH2O
-et leurs complexes avec la glycine
-
-38
-
-Teinture capillaire oxydante
-
-Hydroxybenzomorpholine
-(no CAS 26021-57-8) et ses sels
-
-5,4 %
-
-20,0 %
-
-2,0 %
-
-Agent d’éclaircissement de la 0,04 %
-peau inhibiteur de la tyrosinase
-Produits de peeling
-10,0 %
-
-Hydroquinone-mono-β-D-glucopyranoside;
-Arbutine, Arbutoside
-α-Hydroxy-acides
-
-0,02 %
-
-Préparations pour ongles
-artificiels
-
-0,02 %
-
-Préparations pour ongles
-artificiels
+52
 
 Hydroquinone, méthylether de
-
-10,0 %
-3,0 %
-
-Filtre ultraviolet
 
 Homosalate (INCI, INN)
 Huiles essentielles et leurs composants,
 en général
 Hydroquinone
 
-d. Exigences particulières/Avertissements (en italique)
+2-Hexylidencyclopentanone
+(no CAS 17373-89-6)
 
-817.023.31
+Hexétidine (INN)
+α-Hexylcinnamaldéhyde
+(no CAS 101-86-0)
 
-d’hydroxochlorure
-d’aluminium et de
-zirconium anhydre
-calculée en Zr
+Préparations pour ongles
+artificiels
 
-1. Le rapport entre le nombre d’atomes
-d’aluminium et de zirconium doit être compris
-entre 2 et 10.
-2. Le rapport entre le nombre d’atomes (Al + Zr)
-et d’atomes de chlore doit être compris entre
-0,9 et 2,1.
-3. Interdit dans les générateurs d’aérosols.
-«Ne pas appliquer sur la peau irritée ou blessée.»
+Préparations pour ongles
+artificiels
 
-pH > 3,5; calculée en
-acide glycolique
-en combinaison avec «Peut provoquer une réaction allergique.»
-du peroxyde
-d’hydrogène:
-max. 1,0 %
+a. Produits d’hygiène
+buccale
+b. Autres produits
+Filtre ultraviolet
+
+0,02 %
+
+0,02 %
+
+10,0 %
+3,0 %
+
+b. 0,06 %
+
+0,1 %
+
+b. 0,002 %
+
+(après mélange pour
+application)
 
 seules ou en
-Produits destinés à rester sur la peau;
 mélange
-produits de massage.
-(après mélange pour «Réservé à l’usage professionnel.»
+(après mélange pour
 application)
-«Eviter tout contact avec la peau.»
-«Lire attentivement le mode d’emploi.»
-(après mélange pour «Réservé à l’usage professionnel.»
-application)
-«Eviter tout contact avec la peau.»
-«Lire attentivement le mode d’emploi.»
+
+0,1 %
+
+Agent antimicrobien
+
+Hexamidine et ses sels (incluant l’iséthionate
+et l’4-Hydroxy benzoate);
+4,4’-diamidino 1,6-diphénoxy hexane
+trans-2-Hexenal
+(no CAS 6728-26-3)
+a. Produits d’hygiène
+buccale
+b. Autres produits
+Agent antimicrobien
+Substance parfumante
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
@@ -3293,71 +4094,94 @@ a. Nom
 
 Denrées alimentaires et objets usuels
 
-39
+Produits destinés à rester sur la peau;
+produits de massage.
+«Réservé à l’usage professionnel.»
+«Eviter tout contact avec la peau.»
+«Lire attentivement le mode d’emploi.»
+«Réservé à l’usage professionnel.»
+«Eviter tout contact avec la peau.»
+«Lire attentivement le mode d’emploi.»
 
-a. Produits pour le défrisage 7,0 %
-des cheveux; produits à 2
-composants utilisés avec
-Ca(OH)2 + des sels de guanidine
-b. Régulateurs de pH dans les
-dépilatoires
-c. Régulateurs de pH dans les
-autres produits
-
-Hydroxyde de calcium
-
-≤ pH 11
-
-b. et c.: «Contient un agent alcalin. Eviter tout
-contact avec les yeux. A tenir hors de portée des
-enfants.»
-
-≤ pH 12,7
-
-b.2.: «Réservé aux professionnels.
-Eviter tout contact avec les yeux.»
-
-b.1.: «Contient un agent alcalin. Eviter tout
-contact avec les yeux; danger de cécité.
-A tenir hors de portée des enfants.»
-
-c.: «A tenir hors de portée des enfants. Eviter tout
-contact avec les yeux.»
-a.: «Contient un agent alcalin. Eviter tout contact
-avec les yeux; danger de cécité. A tenir hors de
-portée des enfants.»
-
-calculée en NaOH
-calculée en NaOH
-≤ pH 12,7
-
-2,0 %
-4,5 %
-
-a. et b.:
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-«Contient un agent alcalin. Eviter tout contact
-avec les yeux; danger de cécité. A tenir hors de
-portée des enfants.»
+Interdit dans les produits d’hygiène buccale.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-≤ pH 11
+Teinture capillaire oxydante 2,0 %
 
-calculée en NaOH
+Hydroxybenzomorpholine
+(no CAS 26021-57-8) et ses sels
+
+53
+
+2-Hydroxy biphényle et ses sels
+(voir o-phénylphénol)
+
+α-Hydroxy-acides
+
+Agent d’éclaircissement de la 0,04 %
+peau inhibiteur de la tyrosinase
+Produits de peeling
+10,0 %
+
+Hydroquinone-mono-β-D-glucopyranoside;
+Arbutine, Arbutoside
+pH > 3,5; calculée en
+acide glycolique
+en combinaison avec
+du peroxyde
+d’hydrogène:
+max. 1,0 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
 
 a. Solvants de la cuticule
+5,0 %
 des ongles
 b. Produits pour le défrisage
 des cheveux
 1. Usage général
+2,0 %
 2. Usage professionnel
+4,5 %
 c. Régulateurs de pH dans
 les dépilatoires
 d. Autres usages comme
@@ -3367,15 +4191,167 @@ Hydroxydes d’alcali;
 Potasse ou soude caustique
 (KOH; NaOH)
 
-5,0 %
+54
 
 Substance parfumante
-a. Produits d’hygiène buccale
-b. 1,0 %
+a. Produits d’hygiène
+buccale
 b. Autres produits
 
 7-Hydroxycitronellal
 (no CAS 107-75-5)
+b. 1,0 %
+
+5,4 %
+
+20,0 %
+
+Antisudoral
+
+Hydroxychlorures d’aluminium et
+de zirconium hydratés AlxZr(OH)yClznH2O
+et leurs complexes avec la glycine
+
+≤ pH 11
+
+calculée en NaOH
+calculée en NaOH
+≤ pH 12,7
+
+calculée en NaOH
+
+d’hydroxochlorure
+d’aluminium et de
+zirconium anhydre
+calculée en Zr
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+1. Le rapport entre le nombre d’atomes
+d’aluminium et de zirconium doit être
+compris entre 2 et 10.
+2. Le rapport entre le nombre d’atomes
+(Al + Zr)
+et d’atomes de chlore doit être compris
+entre 0,9 et 2,1.
+3. Interdit dans les générateurs d’aérosols.
+«Ne pas appliquer sur la peau irritée ou
+blessée.»
+a. et b.:
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+«Contient un agent alcalin. Eviter tout
+contact avec les yeux; danger de cécité. A
+tenir hors de portée des enfants.»
+b.1.: «Contient un agent alcalin. Eviter tout
+contact avec les yeux; danger de cécité.
+A tenir hors de portée des enfants.»
+b.2.: «Réservé aux professionnels.
+Eviter tout contact avec les yeux.»
+c.: «A tenir hors de portée des enfants.
+Eviter tout contact avec les yeux.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+55
+
+Hydroxyéthyl-3,4-méthylènedioxyaniline
+(no CAS 81329-90-0) et ses sels
+
+Hydroxyde de strontium
+
+Hydroxyde de lithium
+
+≤ pH 11
+
+c. Régulateurs de pH dans
+les autres produits
+Régulateurs de pH dans les 3,5 %
+dépilatoires
+Teinture capillaire oxydante 3,0 %
+
+calculée en Sr
+pH ≤ 12,7
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,5 %
+
+≤ pH 12,7
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+
+a.1.: Usage professionnel «Réservé à l’usage
+professionnel.»
+a.2.: Usage général «À tenir hors de portée
+des enfants.»
+a.1. et a.2.: «Contient un agent alcalin.
+Eviter tout contact avec les yeux; danger de
+cécité.»
+b.: «Contient un agent alcalin. Eviter tout
+contact avec les yeux. À tenir hors de portée
+des enfants.»
+c.: Uniquement dans les produits destinés à
+être rincés.
+«A tenir hors de portée des enfants.
+Eviter tout contact avec les yeux.»
+seul ou mélangé
+avec NaOH ou
+KOH (exprimée
+en poids NaOH)
+
+≤ pH 11
+
+b. et c.: «Contient un agent alcalin. Eviter
+tout contact avec les yeux. A tenir hors de
+portée des enfants.»
+
+a.: «Contient un agent alcalin. Eviter tout
+contact avec les yeux; danger de cécité. A
+tenir hors de portée des enfants.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+≤ pH 12,7
+
+b. Régulateurs de pH dans
+les dépilatoires
+
+a. Produits pour le défrisage 7,0 %
+des cheveux; produits à 2
+composants utilisés avec
+Ca(OH)2 + des sels de
+guanidine
+b. Régulateurs de pH dans
+les dépilatoires
+c. Régulateurs de pH dans
+les autres produits
+a. Produits pour le défrisage 1. 4,5 %
+2. 1,2 %
+des cheveux
+
+Hydroxyde de calcium
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
@@ -3386,84 +4362,27 @@ a. Nom
 
 Cosmétiques
 
-40
-
-N-Hydroxyméthyl N-(1,3-dihydroxyméthyl 2,5dioxo 4-imidazolidinyl) N’-hydroxyméthylurée
-(voir diazolidinylurée)
-bis-1,3-Hydroxyméthyl)-1,3 diméthyl-5,5’
-imidazolidinedione-2,4
-(voir diméthylol-diméthylhydantoïne)
-
-2-Hydroxyéthyl-picramic acid
-(no CAS 99610-72-7) et ses sels
-
-Hydroxyéthyl-2-nitro-p-toluidine
-(no CAS 100418-33-5) et ses sels
-
-Hydroxyéthyl-3,4-méthylènedioxyaniline
-(no CAS 81329-90-0) et ses sels
-
-Hydroxyde de strontium
-
-a. Produits pour le défrisage
-des cheveux
-
-Hydroxyde de lithium
-1. 4,5 %
-2. 1,2 %
-
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-b. 1,0 %
-
-a. 3,0 %
+56
 
 b. 1,0 %
 
 a. 2,0 %
 
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
 
-calculée en Sr
-pH ≤ 12,7
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,5 %
+Hydroxyéthyl-2-nitro-p-toluidine
+(no CAS 100418-33-5) et ses sels
+
 en combinaison
 avec du peroxyde
 d’hydrogène:
 max. 1,0 %
 
-≤ pH 11
-
-≤ pH 12,7
-
-seul ou mélangé
-avec NaOH ou
-KOH (exprimée
-en poids NaOH)
-
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
-
-b. Régulateurs de pH dans les
-dépilatoires
-c. Régulateurs de pH dans les
-autres produits
-Régulateurs de pH dans les
-3,5 %
-dépilatoires
-Teinture capillaire oxydante 3,0 %
 
 b. Champ d’application
 
@@ -3471,42 +4390,118 @@ a. Nom
 
 Denrées alimentaires et objets usuels
 
-a. et b.:
-«Peut provoquer une réaction allergique.»
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 
-a. et b.:
-«Peut provoquer une réaction allergique.»
-
-a.1.: Usage professionnel «Réservé à l’usage
-professionnel.»
-a.2.: Usage général «À tenir hors de portée des
-enfants.»
-a.1. et a.2.: «Contient un agent alcalin. Eviter tout
-contact avec les yeux; danger de cécité.»
-b.: «Contient un agent alcalin. Eviter tout contact
-avec les yeux. À tenir hors de portée des enfants.»
-c.: Uniquement dans les produits destinés à être
-rincés.
-«A tenir hors de portée des enfants.
-Eviter tout contact avec les yeux.»
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
+57
+
+Préparation pour les soins
+capillaires et les soins des
+ongles
+
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
+
+2-Hydroxyéthyl-picramic acid
+(no CAS 99610-72-7) et ses sels
+
+N-Hydroxyméthyl N-(1,3-dihydroxyméthyl
+2,5-dioxo 4-imidazolidinyl) N’hydroxyméthylurée (voir diazolidinylurée)
+bis-1,3-Hydroxyméthyl)-1,3 diméthyl-5,5’
+imidazolidinedione-2,4
+(voir diméthylol-diméthylhydantoïne)
+N-(Hydroxyméthyl)-glycinate de sodium
+(voir acétate d’hydroxyméthylamine de
+sodium)
+bis(Hydroxyméthyl)-1,3 imidazolidinethione-2
+
 b. Champ d’application
 
-41
+a. Nom
 
-8-Hydroxy quinoléine (voir 8-Quinolinol)
-Imidazolidinylurée;
-1,1’-Méthylène-bis[3-(1-hydroxyméthyl-2,4dioximidazolidin-5-yl) urée
+Cosmétiques
 
-4-Hydroxypropylamino-3-nitrophénol
-(no CAS 92952-81-3) et ses sels
+2,0 %
 
-Agent antimicrobien
+b. 1,0 %
 
+a. 3,0 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,5 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Interdit dans les aérosols.
+pH ≤ 4 pour les soins des ongles.
+
+Les colorants capillaires peuvent
+a.: «
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Substance parfumante
+
+4-(4-Hydroxy-4-méthylpentyl) cyclohex-3ènecarbaldéhyde
+(no CAS 31906-04-4)
+
+58
+
+4-Hydroxypropylamino-3-nitrophénol (***)
+(no CAS 92952-81-3)
 a. Teinture capillaire
 oxydante
 b. Teinture capillaire non
@@ -3516,15 +4511,71 @@ Hydroxy-1 méthyl-4 (triméthyl-2,4,4 pentyl)-6 Agent antimicrobien
 pyridone-2 et son sel de monoéthanolamine;
 (Piroctone olamine)
 
-N-(Hydroxyméthyl)-glycinate de sodium
-(voir acétate d’hydroxyméthylamine de sodium)
-bis(Hydroxyméthyl)-1,3 imidazolidine-thione-2 Préparation pour les soins
-capillaires et les soins des
-ongles
-Substance parfumante
-4-(4-Hydroxy-4-méthylpentyl) cyclohex-3ènecarbaldéhyde
-o
-(n CAS 31906-04-4)
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+b. 2,6 %
+
+b. 0,5 %
+
+a. 1,0 %
+
+a. Après mélange en
+conditions
+d’oxydation, la teneur
+maximale appliquée à
+la chevelure ne doit
+pas dépasser 2,6 %
+calculé en base libre
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+a.: Uniquement dans les produits destinés à
+être rincés.
+b.: Dans les autres produits.
+a.: Le ratio de mélange doit être imprimé sur
+l’étiquetage.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+59
+
+8-Hydroxy quinoléine (voir 8-Quinolinol)
+Imidazolidinylurée;
+1,1’-Méthylène-bis[3-(1-hydroxyméthyl-2,4dioximidazolidin-5-yl) urée
+3-Iodo 2-propynyl butylcarbamate (IPBC)
+(No CAS 55406-53-6)
 
 a. Nom
 
@@ -3532,47 +4583,71 @@ Cosmétiques
 
 0,6 %
 
-b. 2,6 %
-
-a. 5,2 %
-
-b. 0,5 %
-
-a. 1,0 %
-
-2,0 %
-
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 2,6 %
-
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Dégage du formaldéhyde (voir indications au
-début de la présente annexe).
+a. 0,02 %
+a. Produits à enlever par
+rinçage.
+b. Produits destinés à rester b. 0,01 %
+sur la peau.
+c. 0,0075 %
+c. Déodorants/agents anti
+transpirants.
+
+Agent antimicrobien
+
+Agent antimicrobien
+
+b. Champ d’application
+
+Interdit dans les produits d’hygiène buccale
+ainsi que dans les produits de soins et les
+cosmétiques pour les lèvres.
+a.: A ne pas utiliser dans les produits destinés aux enfants de moins de 3 ans, à
+l’exception des produits de bain/gels de
+douche et shampooings. Pour les produits,
+autres que les produits de bain/gels de
+douche et shampooings, qui pourraient être
+utilisés pour les soins aux enfants de moins
+de 3 ans:
+«Ne pas utiliser pour les enfants de moins de
+3 ans»
+b.: A ne pas utiliser dans les lotions et
+crèmes pour le corps. A ne pas utiliser dans
+les produits destinés aux enfants de moins de
+3 ans. Pour les produits qui pourraient être
+utilisés pour les soins aux enfants de moins
+de 3 ans:
+«Ne pas utiliser pour les enfants de moins de
+3 ans»
+
+Dégage du formaldéhyde (voir indications
+au début de la présente annexe).
 
 a. et b.:
-«Peut provoquer une réaction allergique.»
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-a.: Uniquement dans les produits destinés à être
-rincés.
-b.: Dans les autres produits.
-
-Interdit dans les aérosols.
-pH ≤ 4 pour les soins des ongles.
+- Ne pas utiliser avec des systèmes de
+nitrosation
+– Teneur maximale en nitrosamine:
+50 μg/kg
+– À conserver en récipients sans nitrite
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-42
+60
+
+dl-Limonène (racémique);
+1,8(9)-p-Menthadiène;
+p-Mentha-1,8-diène
+(Dipentène)
+(no CAS 138-86-3)
+
+4-Isopropyl métacrésol
+(voir 3-méthyl 4-(1-méthyl éthyle) phénol)
+d-Limonène
+(no CAS 5989-27-5)
 
 Isobergamate;
 Menthadiène-7-méthylformate
@@ -3583,73 +4658,53 @@ Isocyclogeraniol;
 Isoeugénol
 (no CAS 97-54-1)
 
-Agent antimicrobien
+a. Nom
 
-3-Iodo 2-propynyl butylcarbamate (IPBC)
-(No CAS 55406-53-6)
+Denrées alimentaires et objets usuels
+
+Substance parfumante
+
+Substance parfumante
+a. Produits d’hygiène
+buccale
+b. Autres produits
+
+b. Champ d’application
+
+b. 0,02 %
 
 0,5 %
 
 0,1 %
 
-c. 0,0075 %
-
-b. 0,01 %
-
-a. 0,02 %
-
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Substance parfumante
-a. Produits d’hygiène buccale
-b. 0,02 %
-b. Autres produits
-
-a. Produits à enlever par
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas enlever;
+– 0,01 % dans les produits à enlever par
 rinçage.
-b. Produits destinés à rester
-sur la peau.
-c. Déodorants/agents anti
-transpirants.
-
-b. Champ d’application
-
-a. Nom
-
-Denrées alimentaires et objets usuels
+Indice de peroxyde inférieur à 20 mmoles/L
+(*)
+Indice de peroxyde inférieur à 20 mmoles/L
+(*)
 
 a. et b.:
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-Interdit dans les produits d’hygiène buccale ainsi
-que dans les produits de soins et les cosmétiques
-pour les lèvres.
-a.: A ne pas utiliser dans les produits destinés aux
-enfants de moins de 3 ans, à l’exception des
-produits de bain/gels de douche et shampooings.
-Pour les produits, autres que les produits de
-bain/gels de douche et shampooings, qui pourraient être utilisés pour les soins aux enfants de
-moins de 3 ans:
-«Ne pas utiliser pour les enfants de moins de 3
-ans»
-b.: A ne pas utiliser dans les lotions et crèmes
-pour le corps. A ne pas utiliser dans les produits
-destinés aux enfants de moins de 3 ans. Pour les
-produits qui pourraient être utilisés pour les soins
-aux enfants de moins de 3 ans:
-«Ne pas utiliser pour les enfants de moins de 3
-ans»
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-43
+61
 
 Liquidambar orientalis, huile et extrait de
 Baume; (Styrax)
@@ -3659,32 +4714,31 @@ Baume; (Styrax)
 (no CAS 8046-19-3)
 Méthénamine
 (voir Hexaméthylène tétramine)
+Méthosulfate camphre de benzalkonium
+(INCI);
+Sulfate de méthyle de N,N,N-triméthyl
+[(oxo-2 bornylidène-3) méthyle]-4 anilinium
+p-Méthoxycinnamate d’isoamyle (INCI),
+mélange d’isomères;
+Méthoxy-4 cinnamate d’amyle;
+Méthoxy-4 cinnamate d’isoamyle;
+Méthoxy-4 cinnamate d’isopentyle
 
-dl-Limonène (racémique);
-1,8(9)-p-Menthadiène;
-p-Mentha-1,8-diène
-(Dipentène)
-(no CAS 138-86-3)
 l-Limonène;
 (S)-p-Mentha-1,8-diène
 (no CAS 5989-54-8)
 Linalol
 (no CAS 78-70-6)
 
-4-Isopropyl métacrésol
-(voir 3-méthyl 4-(1-méthyl éthyle) phénol)
-d-Limonène
-(no CAS 5989-27-5)
-
 a. Nom
 
 Cosmétiques
 
-Substance parfumante
+6,0 %
 
-Substance parfumante
+10,0 %
 
-b. Champ d’application
+Filtre ultraviolet
 
 0,6 %
 
@@ -3693,21 +4747,21 @@ b. Champ d’application
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
+Filtre ultraviolet
 
-Indice de peroxyde inférieur à 20 mmoles/L (*)
+Substance parfumante
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
+b. Champ d’application
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
 – 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-Indice de peroxyde inférieur à 20 mmoles/L (*)
-Indice de peroxyde inférieur à 20 mmoles/L (*)
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+Indice de peroxyde inférieur à 20 mmoles/L
+(*)
 
 d. Exigences particulières/Avertissements (en italique)
 
@@ -3715,99 +4769,174 @@ d. Exigences particulières/Avertissements (en italique)
 
 b. Champ d’application
 
-44
+62
 
-Filtre ultraviolet
-4-Méthyl benzylidène camphre (INCI);
-4’-dl-Méthyl 3-benzylidène camphre;
-4-Méthyl 3-benzylidène 2-bornanone
-6-Méthyl coumarine
-Produit d’hygiène buccale
-Méthylène bis-benzotriazolyl tétraméthylbutyl- Filtre ultraviolet
-phénol (INCI);
-Méthylène-2,2’bis (6-(2H-benzotriazol-2-yl)-4(1,1,3,3-tétraméthylbutyl)phénol
+a. Après mélange dans
+des conditions
+d’oxydation, la teneur
+maximale appliquée à
+la chevelure ne doit
+pas dépasser 0,68 %
+calculée en base libre
+(1,0 % en dihydrochlorure)
 
-Méthosulfate camphre de benzalkonium (INCI); Filtre ultraviolet
-Sulfate de méthyle de N,N,N-triméthyl
-[(oxo-2 bornylidène-3) méthyle]-4 anilinium
-p-Méthoxycinnamate d’isoamyle (INCI),
-Filtre ultraviolet
-mélange d’isomères;
-Méthoxy-4 cinnamate d’amyle;
-Méthoxy-4 cinnamate d’isoamyle;
-Méthoxy-4 cinnamate d’isopentyle
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
 Méthoxycinnamate d’octyle
 (voir éthylhexyl méthoxycinnamate)
 Methoxydicyclopentadiène carboxaldéhyde;
-Octahydro-5-méthoxy-4,7-méthano-1H-indène2-carboxaldéhyde
+0,5 %
+Octahydro-5-méthoxy-4,7-méthano-1Hindène-2-carboxaldéhyde
 (no CAS 86803-90-9)
-3-Méthylamino-4-nitrophénoxyéthanol
-Teinture capillaire non
-(no CAS 59820-63-2) et ses sels
-oxydante
-p-Méthylaminophénol
-Teinture capillaire oxydante
-(no CAS 150-75-4) et ses sels
+6-Méthoxy-N2-méthylpyridine-2,3-diamine, a. Teinture capillaire oxydandichlorhydrate et sel de dihydrochlorure (***); te
+b. 0,68 % en
+6-Méthoxy-2-méthylamino-3-aminopyridine b. Teinture capillaire
+base libre (1,0
+HCl
+non oxydante
+o
+% en dihydro(n CAS 90817-34-8)
+chlorure)
 
 a. Nom
 
 Denrées alimentaires et objets usuels
 
-0,003 %
-10,0 %
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+a. et b.:
+– Ne pas utiliser avec des systèmes de
+nitrosation
+– Teneur maximale en nitrosamine:
+50 μg/kg
+– À conserver en récipients sans nitrite
+
+a. Le ratio de mélange doit être imprimé sur
+l’étiquetage.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+63
 
 4,0 %
 
-3,0 %
+Filtre ultraviolet
 
-1,0 %
-
-0,5 %
-
-10,0 %
-
-6,0 %
+4-Méthyl benzylidène camphre (INCI);
+4’-dl-Méthyl 3-benzylidène camphre;
+4-Méthyl 3-benzylidène 2-bornanone
 
 en combinaison
 avec du peroxyde
 d’hydrogène:
 max. 1,5 %
 
+0,15 %
+
+Teinture capillaire non
+oxydante
+Teinture capillaire oxydante 3,0 %
+
+0,2 %
+
+Teinture capillaire non
+oxydante
+
+2-[(2-Méthoxy-4-nitrophénol)amino]éthanol
+et ses sels;
+2-Hydroxyethylamino-5-nitroanisole
+(no CAS 66095-81-6)
+3-Méthylamino-4-nitrophénoxyéthanol (***)
+(no CAS 59820-63-2)
+
+p-Méthylaminophénol
+(no CAS 150-75-4) et ses sels
+
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-«Peut provoquer une réaction allergique.»
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+b.: «Peut provoquer une réaction allergique.»
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
+Ne pas utiliser avec des systèmes de nitrosation
+Teneur maximale en nitrosamine: 50 μg/kg
+À conserver en récipients sans nitrite
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-45
+64
 
-Méthylisothiazolinone
-3-Méthyl 4-(1-méthyl éthyle) phénol;
-o-Cymen-5-ol;
-4-Isopropyl métacrésol
-3-Méthylnon-2-enenitrile
-(no CAS 53153-66-5)
-Agent antimicrobien
-Agent antimicrobien
-
-Teinture capillaire oxydante
+Teinture capillaire oxydante 2,0 %
 
 0,2 %
 
-0,01 %
-0,1 %
-
-2,0 %
-
-0,2 %
-
-a. Produits d’hygiène buccale
-b. Autres produits
 b. 0,002 %
 
+a. Produits d’hygiène
+buccale
+b. Autres produits
+
+p-Methyldihydrocinnamaldèhyde;
+Cresylpropionaldéhyde;
+(no CAS 5406-12-2)
+2-Méthyl-5-hydroxyéthylaminophénol
+(no CAS 55302-96-0) et ses sels
+
+0,003 %
+10,0 %
+
+Produit d’hygiène buccale
+Filtre ultraviolet
+
+6-Méthyl coumarine
+Méthylène bis-benzotriazolyl
+tétraméthylbutylphénol (INCI);
+Méthylène-2,2’bis (6-(2H-benzotriazol-2-yl)4-(1,1,3,3-tétraméthylbutyl)phénol
 1,1’-Méthylène-bis[3-(1-hydroxyméthyl-2,4dioximidazolidin-5-yl) urée
 (voir imidazolidinylurée)
 2,2’-Méthylène bis 4-chloro 6-bromo phénol
@@ -3815,11 +4944,7 @@ b. 0,002 %
 Methylheptadienone;
 6-Méthyl-3,5-heptadièn-2-one
 (no CAS 1604-28-0)
-p-Methyldihydrocinnamaldèhyde;
-Cresylpropionaldéhyde;
-(no CAS 5406-12-2)
-2-Méthyl-5-hydroxyéthylaminophénol
-(no CAS 55302-96-0) et ses sels
+
 en combinaison
 avec du peroxyde
 d’hydrogène:
@@ -3827,6 +4952,59 @@ max. 1,0 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+65
+
+Methyl 2-octynoate
+Heptine carbonate de méthyle
+(no CAS 111-12-6)
+
+Agent antimicrobien
+Agent antimicrobien
+
+Méthylisothiazolinone
+3-Méthyl 4-(1-méthyl éthyle) phénol;
+o-Cymen-5-ol;
+4-Isopropyl métacrésol
+3-Méthylnon-2-enenitrile
+(no CAS 53153-66-5)
+Méthyloctinecarbonate;
+Méthylnon-2-ynoate
+(no CAS 111-80-8)
+
+Substance parfumante
+a. Produits d’hygiène
+buccale
+b. Autres produits
+
+a. Produits d’hygiène
+buccale
+b. Autres produits
 
 b. Champ d’application
 
@@ -3834,72 +5012,55 @@ a. Nom
 
 Cosmétiques
 
-«Peut provoquer une réaction allergique.»
+b. 0,01 %
 
-d. Exigences particulières/Avertissements (en italique)
+b. 0,002 %
 
-817.023.31
+0,2 %
 
-46
+0,01 %
+0,1 %
 
-2-Méthylrésorcinol
-(no CAS 608-25-3) et ses sels
-
-Methyl 2-octynoate
-Heptine carbonate de méthyle
-(no CAS 111-12-6)
-
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,002 % quand utilisé seul
 En combinaison avec
-l’heptine carbonate
-de méthyle, le niveau
-combiné dans le
-produit fini ne doit
-pas dépasser 0,01 %
-(dont pas plus de
-0,002 % d’octine
-carbonate de méthyle)
-Substance parfumante
-a. et b.:
-La présence de la substance doit être indiquée
-a. Produits d’hygiène buccale
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-b. Autres produits
-b. 0,01 % En combinaison avec let. a, lorsque sa concentration est supérieure à:
-l’octine carbonate de – 0,001 % dans les produits à ne pas enlever;
+l’octine carbonate de
 méthyle, le niveau
-– 0,01 % dans les produits à enlever par rinçage.
 combiné dans le
-produit fini ne doit
-pas dépasser 0,01 %
-(dont pas plus de
-0,002 % d’octine
-carbonate de
+produit fini ne doit pas
+dépasser 0,01 % (dont
+pas plus de 0,002 %
+d’octine carbonate de
 méthyle)
-Teinture capillaire oxydante 2,0 %
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 1,0 %
 
-d. Exigences particulières/Avertissements (en italique)
-
-Méthyloctinecarbonate;
-Méthylnon-2-ynoate
-(no CAS 111-80-8)
+quand utilisé seul
+En combinaison avec
+l’heptine carbonate de
+méthyle, le niveau
+combiné dans le
+produit fini ne doit pas
+dépasser 0,01 % (dont
+pas plus de 0,002 %
+d’octine carbonate de
+méthyle)
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-b. Champ d’application
+a. et b.:
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
-
-a. Nom
-
-Denrées alimentaires et objets usuels
 
 Substance parfumante
 
@@ -3910,49 +5071,16 @@ Substances tensioactives
 
 Monoalcanolamines
 
-Colorant pour les cils et
-les sourcils
-Inhibiteur de corrosion
-
-Nitrate d’argent
-
-47
-
-Nitrite de sodium
-
-Teinture capillaire oxydante
-
-α-Naphtol
-(no CAS 90-15-3) et ses sels
-
-Myroxylon balsamicum var. pereirae, extraits et
-distillats (Baume du Pérou, absolute et
-anhydrol)
-(no CAS 8007-00-9)
-2,7-Naphtalènediol
-Teinture capillaire oxydante
-(no CAS 582-17-2) et ses sels
-
-b. Champ d’application
-
-a. Nom
-
-Cosmétiques
-
-0,2 %
-
-4,0 %
+66
 
 2,0 %
 
-1,0 %
+Teinture capillaire
+oxydante
 
-0,4 %
+2-Méthylrésorcinol
+(no CAS 608-25-3) et ses sels
 
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 0,5 %
 en combinaison
 avec du peroxyde
 d’hydrogène:
@@ -3961,47 +5089,212 @@ max. 1,0 %
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-«Rincer immédiatement avec de l’eau si le produit
-entre en contact avec les yeux.»
-Ne pas employer avec des amines secondaires ou
-tertiaires ou d’autres substances qui forment des
-nitrosamines.
+b. Champ d’application
 
-«Peut provoquer une réaction allergique.»
-Ne pas appliquer sur la peau (à des fins
-décoratives).
+a. Nom
 
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
+Denrées alimentaires et objets usuels
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 Pureté minimale 99 %.
-Teneur maximale en dialcanolamines et autres
-amines secondaires: 0,5 % (dans les matières
-premières).
+Teneur maximale en dialcanolamines et
+autres amines secondaires: 0,5 % (dans les
+matières premières).
 Ne pas employer avec des agents nitrosants.
 Teneur max. en N-nitrosodialcanolamines:
 50 μg/kg.
-Conserver dans des récipients ne contenant pas de
-nitrites.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-48
+b. Champ d’application
+
+67
+
+α-Naphtol
+(no CAS 90-15-3) et ses sels
+Teinture capillaire oxydante 2,0 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 1,0 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 0,5 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+0,4 %
+Myroxylon balsamicum var. pereirae, extraits
+et distillats (Baume du Pérou, absolute et
+anhydrol)
+(no CAS 8007-00-9)
+Teinture capillaire oxydante 1,0 %
+2,7-Naphtalènediol
+(no CAS 582-17-2) et ses sels
+
+a. Nom
+
+Cosmétiques
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+Conserver dans des récipients ne contenant
+pas de nitrites.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+68
+
+3-Nitro-p-hydroxyéthyl-aminophénol
+(no CAS 65235-31-6) et ses sels
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
+
+Colorant pour les cils et
+les sourcils
+Inhibiteur de corrosion
+
+Nitrate d’argent
+
+Nitrite de sodium
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+b. 6,0 %
+
+a. 6,0 %
+
+0,2 %
+
+4,0 %
+
+en combinaison
+avec du peroxyde
+d’hydrogène:
+max. 3,0 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a. et b.: «
+Les colorants capillaires
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+«Rincer immédiatement avec de l’eau si le
+produit entre en contact avec les yeux.»
+Ne pas employer avec des amines secondaires ou tertiaires ou d’autres substances qui
+forment des nitrosamines.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Inhibiteur de corrosion
+Substances parfumantes
+
+Nitrométhane
+Nitromuscs
+Musc cétone
+(no CAS 81-14-1)
+
+Filtre ultraviolet
 
 Octocrylène (INCI);
 Ester 2-éthyl hexylique de l’acide 2-cyano
 3,3-diphényl acrylique
-bis-Octoxyphénol-méthoxyphényl-triazine
-(voir bis-éthylhexyloxyphénol-méthoxyphényltriazine)
-Octyl Diméthyl PABA
-(voir éthylhexyl diméthyl PABA)
-Octyl salicylate
-(voir éthylhexyl salicylate)
-Octyltriazone (voir éthylhexyltriazone)
+
+69
+
+a. Teinture capillaire
+oxydante
+b. Teinture capillaire non
+oxydante
 
 4-Nitrophényl-aminoethylurée
 (no CAS 27080-42-8) et ses sels
@@ -4009,16 +5302,12 @@ Octyltriazone (voir éthylhexyltriazone)
 Musc xylène
 (no CAS 81-15-2)
 
-Nitrométhane
-Nitromuscs
-Musc cétone
-(no CAS 81-14-1)
+b. Champ d’application
 
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-Filtre ultraviolet
+a. Nom
+
+Cosmétiques
+
 10,0 %
 
 b. 0,5 %
@@ -4033,20 +5322,6 @@ a. 0,5 %
 
 0,3 %
 
-b. 6,0 %
-
-a. 6,0 %
-
-a. Teinture capillaire
-oxydante
-b. Teinture capillaire non
-oxydante
-Inhibiteur de corrosion
-Substances parfumantes
-
-3-Nitro-p-hydroxyéthyl-aminophénol
-(no CAS 65235-31-6) et ses sels
-
 calculée en acide
 
 en combinaison
@@ -4054,19 +5329,26 @@ avec du peroxyde
 d’hydrogène:
 max. 0,25 %
 
-en combinaison
-avec du peroxyde
-d’hydrogène:
-max. 3,0 %
-
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-b. Champ d’application
-
-a. Nom
-
-Denrées alimentaires et objets usuels
+a.: «
+Les colorants capillaires peuvent
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
 
 Dans les parfums.
 Dans les eaux de toilette.
@@ -4079,7 +5361,9 @@ d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Filtre ultraviolet
+b. Champ d’application
+
+70
 
 Opopanax chironium, résine
 (no CAS 93384-32-8)
@@ -4088,96 +5372,51 @@ Oxybenzone (INN)
 N-{-[(Oxoborn-2 ylidène-3)-méthyl]
 (2 et 4)-benzyl}-acrylamide polymère (voir
 polyacrylamidométhyl benzylidène camphre)
+Filtre ultraviolet
 PEG-25 PABA (INCI);
 4-polyéthoxy aminobenzoate d’éthyle;
 Ester éthylique de l’acide 4-amino benzoïque
 éthoxylé
-Perillaldéhyde;
-p-Mentha-1,8-diène-7-al
-(no CAS 2111-75-3)
-Peroxyde de benzoyle
 
-49
-
-Peroxyde d’hydrogène
-(voir eau oxygénée)
-
-Substance parfumante
-
+bis-Octoxyphénol-méthoxyphényl-triazine
+(voir bis-éthylhexyloxyphénol-méthoxyphényltriazine)
+Octyl Diméthyl PABA
+(voir éthylhexyl diméthyl PABA)
+Octyl salicylate
+(voir éthylhexyl salicylate)
+Octyltriazone (voir éthylhexyltriazone)
 Oct-2-ynoate de méthyle
+Substance parfumante
 (no CAS 111-12-6)
+
+a. Nom
+
+Denrées alimentaires et objets usuels
 
 10,0 %
 
 0,6 %
 
-Préparations pour ongles
-artificiels
-
-0,7 %
-
-(après mélange)
-
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,1 %
-
-b. Champ d’application
-
-a. Nom
-
-Cosmétiques
-
-«Pour usage professionnel uniquement».
-«Eviter le contact avec la peau».
-«Lire attentivement le mode d’emploi».
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-50
-
-3-Phénoxy 1-propanol
-Produits rincés
-Phénylbenzimidazole, acide sulfonique (INCI) Filtre ultraviolet
-et ses sels de potassium, de sodium et
-de triéthanolamine;
-Acide 2-phényl-benzimidazol 5 sulfonique
+71
 
 3-Phénoxy 1-propanol (+)
 
-Agent antimicrobien
-
-6,0 %
-
-Astringents, antisudoraux,
-déodorants
-Agent antimicrobien
-Agent solubilisant
-
-2,0 %
-8,0 %
-
-1,0 %
-
-1,0 %
-5,0 %
-
-40,0 %
-
-Produits de nettoyage pour
-les mains, destinés
-à l’industrie et à l’artisanat
+2-Phénoxy éthanol
 
 Pétrole, fractions de
 [Petroleum Distillates]
@@ -4186,59 +5425,234 @@ Phénododécinium, bromure de
 (voir domiphène, bromure de)
 Phénolsulfonate de zinc
 
-2-Phénoxy éthanol
+Peroxyde d’hydrogène
+(voir eau oxygénée)
+Peroxyde de strontium
+
+6,0 %
+
+Astringents, antisudoraux,
+déodorants
+Agent antimicrobien
+Agent solubilisant
+Agent antimicrobien
+
+40,0 %
+
+Produits de nettoyage pour
+les mains, destinés
+à l’industrie et à l’artisanat
+
+1,0 %
+
+1,0 %
+5,0 %
 
 4,5 %
 
-Produits pour soins
-capillaires
-
-Peroxyde de strontium
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-calculée en acide
+b. 0,1 %
+0,7 %
 
 calculée en matière
 anhydre
 
-Dans les colorants capillaires et teintures à action
-directe.
-Uniquement dans les produits à enlever par
-rinçage.
-Interdit dans les produits d’hygiène buccale.
-
-«Eviter tout contact avec les yeux.»
-
-calculée en Sr dans le Dans les produits à enlever par rinçage.
-produit prête à
-Uniquement pour usage professionnel:
-l’emploi
-les produits doivent satisfaire aux exigences pour
-l’eau oxygénée.
-– «Pour usage professionnel uniquement.»
-– «Eviter tout contact avec les yeux.»
-– «Rincer immédiatement avec de l’eau si le
-produit entre en contact avec les yeux.»
-– «Porter des gants appropriés.»
 teneur en benzène
-Uniquement dans les produits à enlever par
-dans le produit fini: rinçage.
+dans le produit fini:
 max. 100 mg/kg
-«Contient des solvants organiques.»
+
+calculée en Sr dans le
+produit prête à
+l’emploi
+
+(après mélange)
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
+
+Produits pour soins
+capillaires
+
+a. Produits d’hygiène
+buccale
+b. Autres produits
+Préparations pour ongles
+artificiels
+
+Perillaldéhyde;
+p-Mentha-1,8-diène-7-al
+(no CAS 2111-75-3)
+
+Peroxyde de benzoyle
 
 b. Champ d’application
 
 a. Nom
 
+Cosmétiques
+
+Dans les colorants capillaires et teintures à
+action directe.
+Uniquement dans les produits à enlever par
+rinçage.
+
+«Eviter tout contact avec les yeux.»
+
+Dans les produits à enlever par rinçage.
+Uniquement pour usage professionnel:
+les produits doivent satisfaire aux exigences
+pour l’eau oxygénée.
+– «Pour usage professionnel uniquement.»
+– «Eviter tout contact avec les yeux.»
+– «Rincer immédiatement avec de l’eau si
+le produit entre en contact avec les yeux.»
+– «Porter des gants appropriés.»
+Uniquement dans les produits à enlever par
+rinçage.
+«Contient des solvants organiques.»
+
+«Pour usage professionnel uniquement».
+«Eviter le contact avec la peau».
+«Lire attentivement le mode d’emploi».
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+b. Champ d’application
+
+72
+
+13
+
+calculée en acide
+
+calculée en base
+libre
+
+2,0 %
+8,0 %
+
+6,0 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a. et b.: «
+Les colorants capillaires
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+a.: «
+«Contient des diaminobenzènes».
+«Ne pas utiliser pour la coloration des cils
+et des sourcils.»
+
+Interdit dans les produits d’hygiène buccale.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
+substance) ne peut être supérieure à 1.
+
+3-Phénoxy 1-propanol
+Produits rincés
+Phénylbenzimidazole, acide sulfonique (INCI) Filtre ultraviolet
+et ses sels de potassium, de sodium et
+de triéthanolamine;
+Acide 2-phényl-benzimidazol 5 sulfonique
+Teintures capillaires
+Dérivés à N-substitution de poxydantes
+Phénylènediamine et leurs sels.
+Dérivés substitués à l’azote de
+a. usage général
+13
+o-Phénylènediamine à l’exception
+b. usage professionnel
+des dérivés figurant dans la présente annexe
+et les substances No 1309, 1311 et 1312
+dans l’annexe 4
+
+a. Nom
+
 Denrées alimentaires et objets usuels
 
-0,2 %
+73
+
+a. et b.: Après mélange
+dans des conditions
+d’oxydation, la teneur
+maximale appliquée à
+la chevelure ne doit
+pas dépasser 2 %,
+calculés en base libre
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+a. et b.: «
+Les colorants capillaires
+peuvent provoquer des réactions allergiques
+sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+Le ratio de mélange doit être imprimé sur
+l’étiquetage.
+a.: «Contient des diaminobenzènes.»
+«Ne pas employer pour la coloration des cils
+et des sourcils».
+
+b.: «Réservé aux professionnels.»
+«Contient des diaminobenzènes.»
+«Porter des gants appropriés.»
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
+substance) ne peut être supérieure à 1.
+
+Teinture capillaire oxydante
+a. usage général
+b. usage professionnel
+
+p-Phénylènediamine et ses sels14
+(no CAS 106-50-3)
+
+14
+
+b. Champ d’application
+
+a. Nom
+
+Cosmétiques
 
 Agent antimicrobien
 
@@ -4248,12 +5662,24 @@ Picea Mariana Leaf Oil et extract
 (no CAS 91722-19-9)
 Pinus cembra leaf et twig oil et extract
 (no CAS 92202-04-5)
-Pinus cembra leaf et twig extract acetylated
-(no CAS 94334-26-6)
-Pinus mugo leaf und twig oil et extract
-(no CAS 90082-72-7)
 
-51
+74
+
+Teinture capillaire oxydante 0,5 %
+
+Phénylméthylpyrazolone
+(no CAS 89-25-8) et ses sels
+
+0,2 %
+
+0,007 %
+
+Agent antimicrobien
+
+Phénylmercure et ses sels
+(y compris le borate)
+
+calculée en phénol
 
 calculée en Hg;
 seul ou mélangé à
@@ -4263,85 +5689,67 @@ en combinaison
 avec du peroxyde
 d’hydrogène:
 max. 0,25 %
-calculée en phénol
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
+b. Champ d’application
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
+a. Nom
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
+Denrées alimentaires et objets usuels
 
-Usage général et usage professionnel: «Contient
-de la phénylènediamine. Peut provoquer une
-réaction allergique.»
-Usage général: «Ne pas utiliser pour la coloration
-des cils et des sourcils.»
-Usage professionnel: «Pour usage professionnel
-uniquement. Porter des gants appropriés.»
-Ne pas appliquer sur la peau (à des fins
-décoratives).
-Uniquement dans les produits de maquillage et de
-démaquillage des yeux.
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+
+Les colorants capillaires peuvent
+«
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+
+b.: «Réservé aux professionnels.»
+«Contient des diaminobenzènes.»
+«Porter des gants appropriés.»
+Uniquement dans les produits de maquillage
+et de démaquillage des yeux.
 «Contient du phénylmercure.»
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
-substance) ne peut être supérieure à 1.
-
-0,5 %
-
-Teinture capillaire oxydante
-
-Phénylméthylpyrazolone
-(no CAS 89-25-8) et ses sels
-
-10
-
-0,007 %
-
-Agent antimicrobien
-
-Phénylmercure et ses sels
-(y compris le borate)
-
-calculée en base
-libre
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-6,0 %
+a. Produits destinés à rester
+sur la peau
+b. Produits à enlever par
+rinçage
 
 b. Champ d’application
 
-p-Phénylènediamines, ses dérivés substitués à Teinture capillaire oxydante
-l’azote et à ses sels.
-Dérivés substitués à l’azote de
-o-phénylènediamine10 à l’exception des dérivés
-figurant dans la présente annexe et les substances No 1309, 1311 et 1312 dans l’annexe 4
+75
 
-a. Nom
-
-Cosmétiques
-
-52
-
-Polyacrylamidométhyl benzylidène camphre
+Polyacrylamidométhyl benzylidène camphre Filtre ultraviolet
 (INCI);
 N-{-[(Oxoborn-2 ylidène-3)-méthyl] (2 et 4)benzyl}-acrylamide polymère
-4-Polyéthoxy aminobenzoate d’éthyle
-(voir PEG-25 PABA)
-Polyhexaméthylène biguanide,
-chlorhydrate
-Polysilicone-15 (INCI );
-Benzylmalonate de diméthicodiéthyle
-(no CAS 207574-74-1)
 
+Pinus cembra leaf et twig extract acetylated
+(no CAS 94334-26-6)
+Pinus mugo leaf und twig oil et extract
+(no CAS 90082-72-7)
 Pinus mugo pumilio leaf et twig oil et extract
 (no CAS 90082-73-8)
 Pinus nigra leaf et twig oil et extract
@@ -4360,62 +5768,56 @@ Polyacrylamide:
 
 a. Nom
 
-Denrées alimentaires et objets usuels
+Cosmétiques
 
 6,0 %
-
-0,3 %
-10,0 %
-
-Agent antimicrobien
-Filtre ultraviolet
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-a. Produits destinés à rester
-sur la peau
-b. Produits à enlever par
-rinçage
-Filtre ultraviolet
-
-b. Champ d’application
-
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
 a.: Teneur résiduelle du monomère acrylamide:
 0,1 mg/kg.
 b.: Teneur résiduelle du monomère acrylamide:
 0,5 mg/kg
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-53
+10,0 %
+
+Filtre ultraviolet
+
+Agent antimicrobien
+a. Produits capillaires
+b. Autres produits
+Agent antimicrobien
+
+76
 
 8-Quinolinol et ses sels;
 8-Hydroxy quinoléine
 
-Quaternium-15 (INCI);
-Chlorure de 1-(3-chloro allyle)-3,5,7 triaza-1azonia adamantane
-Quinine et ses sels
-
-Pyrithione de zinc (+)
-
-0,2 %
+Agent stabilisant de l’eau
+oxygénée
 
 b. Lotions capillaires
 
@@ -4423,34 +5825,21 @@ b. Lotions capillaires
 
 0,3 %
 
+0,2 %
+
 0,5 %
-
-a. Shampooings
-
-Agent stabilisant de l’eau
-oxygénée
 
 a. 1,0 %
 b. 0,5 %
 0,2 %
 
-Agent antimicrobien
-a. Produits capillaires
-b. Autres produits
-Agent antimicrobien
-
-Produits capillaires destinés à 0,1 %
-rester sur la peau.
-
 a. Produits d’hygiène buccale
-b. Autres produits
 b. 0,01 %
+b. Autres produits
+Produits capillaires destinés 0,1 %
+à rester sur la peau.
 
-Propylidenphthalide;
-3-Propylidènphthalide
-(no CAS 17369-59-4)
-Pyrithione de zinc
-No CAS 13463-41-7
+0,3 %
 
 calculée en quinine
 base
@@ -4464,46 +5853,90 @@ base
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
+Agent antimicrobien
+
 b. Champ d’application
+
+Quaternium-15 (INCI);
+Chlorure de 1-(3-chloro allyle)-3,5,7 triaza-1azonia adamantane
+Quinine et ses sels
+a. Shampooings
+
+Pyrithione de zinc (+)
+
+Pyrithione de zinc
+No CAS 13463-41-7
+
+4-Polyéthoxy aminobenzoate d’éthyle
+(voir PEG-25 PABA)
+Polyhexaméthylène biguanide,
+chlorhydrate
+Polysilicone-15 (INCI );
+Benzylmalonate de diméthicodiéthyle
+(no CAS 207574-74-1)
+Propylidenphthalide;
+3-Propylidènphthalide
+(no CAS 17369-59-4)
 
 a. Nom
 
-Cosmétiques
+Denrées alimentaires et objets usuels
 
-Dans les préparations pour traitements capillaires
-à enlever par rinçage.
-Dans des préparations pour traitements capillaires
-à ne pas enlever par rinçage.
+Dans les préparations pour traitements
+capillaires à enlever par rinçage.
+Dans des préparations pour traitements
+capillaires à ne pas enlever par rinçage.
 
 Uniquement pour les produits rincés.
 Interdit dans les produits d’hygiène buccale.
-Dégage du formaldéhyde (voir indications au
-début de la présente annexe).
+Dégage du formaldéhyde (voir indications
+au début de la présente annexe).
 
-A d’autres fins que celle d’agent conservateur
-dans le produit fcosmétique fini. Cette fin doit
-ressortir de la présentation du produit.
+A d’autres fins que celle d’agent conservateur dans le produit cosmétique fini. Cette
+fin doit ressortir de la présentation du
+produit.
 
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-54
+77
 
-11
+b. 0,5 %
 
-Interdit dans les produits d’hygiène buccale.
+a. 5,0 %
 
-Usage général: «Contient du résorcinol. Bien
-rincer les cheveux après l’application. Ne pas
-employer pour la coloration des cils et des
-sourcils. Rincer immédiatement avec de l’eau si le
-produit entre en contact avec les yeux.»
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Les colorants capillaires peuvent
+a.: «
+provoquer des réactions allergiques sévères.
+Lire et suivre les instructions.
+Ce produit n’est pas destiné à être utilisé sur
+les personnes de moins de seize ans.
+Les tatouages temporaires noirs à base de
+henné peuvent augmenter le risque
+d’allergie.
+Ne vous colorez pas les cheveux si:
+– vous présentez une éruption cutanée sur
+le visage ou si votre cuir chevelu est sensible, irrité ou abîmé,
+– vous avez déjà fait une réaction après
+avoir coloré vos cheveux,
+– vous avez fait par le passé une réaction à
+un tatouage temporaire noir à base de
+henné.»
+Usage général: «Contient du résorcinol.
+Bien rincer les cheveux après l’application.
+Ne pas employer pour la coloration des cils
+et des sourcils. Rincer immédiatement avec
+de l’eau si le produit entre en contact avec
+les yeux.»
 Usage professionnel: «Réservé à l’usage
-professionnel. Contient du résorcinol. Rincer
-immédiatement avec de l’eau si le produit entre
-en contact avec les yeux.»
-«Contient du résorcinol.»
+professionnel. Contient du résorcinol.
+Rincer immédiatement avec de l’eau si le
+produit entre en contact avec les yeux.»
+b.: «Contient du résorcinol.»
 
 d. Exigences particulières/Avertissements (en italique)
 
@@ -4512,115 +5945,116 @@ d. Exigences particulières/Avertissements (en italique)
 Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
 substance) ne doit pas être supérieure à 2.
 
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,02 %
-
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,02 %
-
-a. Produits d’hygiène buccale
-b. Autres produits
-b. 0,02 %
-
-0,05 %
-
-0,5 %
-
+a. Teinture capillaire
+oxydante
 b. Lotions capillaires et
 shampooings
 
-Rétinaldéhyde;
-Rétinal
-cis-Rose-Keton-1 (**);
-(Z)-1-(2,6,6-Triméthyl-2-cyclohexèn-1-yl-)-2butèn-1-one
-(cis-α-Damascone)
-(no CAS 23726-94-5)
-trans-Rose-Keton-1 (**);
-1-(2,6,6-Triméthyl-2-cyclohexèn-1-yl)-2butèn-1-one
-(trans-α-Damascone)
-(no CAS 24720-09-0)
-cis-Rose-Keton-2 (**);
-1-(2,6,6-Triméthyl-1-cyclohexèn-1-yl)-2butèn-1-one
-(cis-β-Damascone)
-(no CAS 23726-92-3)
+Résorcinol15
 
-5,0 %
-
-a. Teinture capillaire
-oxydante
-
-Résorcinol11
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
+15
 
 b. Champ d’application
-
-a. Nom
-
-Denrées alimentaires et objets usuels
-
-b. Champ d’application
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-55
-
-a. Produits d’hygiène buccale
-trans-Rose-Keton-2 (**);
-(E)-1-(2,6,6-Triméthyl-1-cyclohexèn-1-yl)-2- b. Autres produits
-b. 0,02 %
-butèn-1-one
-(trans-β-Damascone)
-(no CAS 23726-91-2)
-Rose-Keton-3 (**);
-a. Produits d’hygiène buccale
-1-(2,6,6-Triméthylcyclohexèn-1-yl)-2-butèn-1- b. Autres produits
-b. 0,02 %
-one
-(δ-Damascone)
-(no CAS 57378-68-4)
-a. Produits d’hygiène buccale
-trans-Rose-Keton-3 (**);
-1-(2,6,6-Triméthyl-3-cyclohexèn-1-yl)-2-butèn- b. Autres produits
-b. 0,02 %
-1-one
-(trans-δ-Damascone)
-(no CAS 71048-82-3)
-Rose-Keton-4 (**);
-a. Produits d’hygiène buccale
-1-(2,6,6-Triméthylcyclohexa-1,3-dièn-1-yl)-2- b. Autres produits
-b. 0,02 %
-butèn-1-one
-(Damascenone)
-(no CAS 23696-85-7)
-0,02 %
-Rose-Keton-5 (**);
-1-(2,4,4-Triméthylcyclohexèn-1-yl)-2-butèn-1one
-(no CAS 33673-71-1)
-trans-Rose-Keton-5 (**);
-0,02 %
-(E)-1-(2,4,4-Triméthyl-2-cyclohexèn-1-yl)-2butèn-1-one
-(Isodamascone)
-(no CAS 39872-57-6)
 
 a. Nom
 
 Cosmétiques
 
+b. Champ d’application
+
+78
+
+Rétinaldéhyde;
+Rétinal
+cis-Rose-Keton-1 (**);
+a. Produits d’hygiène
+(Z)-1-(2,6,6-Triméthyl-2-cyclohexèn-1-yl-)-2buccale
+butèn-1-one
+b. Autres produits
+(cis-α-Damascone)
+(no CAS 23726-94-5)
+trans-Rose-Keton-1 (**);
+a. Produits d’hygiène
+1-(2,6,6-Triméthyl-2-cyclohexèn-1-yl)-2buccale
+butèn-1-one
+b. Autres produits
+(trans-α-Damascone)
+(no CAS 24720-09-0)
+a. Produits d’hygiène
+cis-Rose-Keton-2 (**);
+buccale
+1-(2,6,6-Triméthyl-1-cyclohexèn-1-yl)-2butèn-1-one
+b. Autres produits
+(cis-β-Damascone)
+(no CAS 23726-92-3)
+a. Produits d’hygiène
+trans-Rose-Keton-2 (**);
+buccale
+(E)-1-(2,6,6-Triméthyl-1-cyclohexèn-1-yl)-2butèn-1-one
+b. Autres produits
+(trans-β-Damascone)
+(no CAS 23726-91-2)
+Rose-Keton-3 (**);
+a. Produits d’hygiène
+1-(2,6,6-Triméthylcyclohexèn-1-yl)-2-butèn-1- buccale
+one
+b. Autres produits
+(δ-Damascone)
+(no CAS 57378-68-4)
+a. Produits d’hygiène
+trans-Rose-Keton-3 (**);
+buccale
+1-(2,6,6-Triméthyl-3-cyclohexèn-1-yl)-2butèn-1-one (trans-δ-Damascone)
+b. Autres produits
+o
+(n CAS 71048-82-3)
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+b. 0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+0,05 %
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Interdit dans les produits d’hygiène buccale.
+
 d. Exigences particulières/Avertissements (en italique)
 
 817.023.31
 
-Substance parfumante
+a. Produits d’hygiène
+buccale
+b. Autres produits
 
+Rose-Keton-4 (**);
+1-(2,6,6-Triméthylcyclohexa-1,3-dièn-1-yl)2-butèn-1-one
+(Damascenone)
+(no CAS 23696-85-7)
+Rose-Keton-5 (**);
+1-(2,4,4-Triméthylcyclohexèn-1-yl)-2-butèn1-one
+(no CAS 33673-71-1)
+trans-Rose-Keton-5 (**);
+(E)-1-(2,4,4-Triméthyl-2-cyclohexèn-1-yl)2-butèn-1-one
+(Isodamascone)
+(no CAS 39872-57-6)
 Salicylate de benzyle
 (no CAS 118-58-1)
 
-56
+79
 
 Salicylate d’isopropylbenzyle (INCI);
 Filtre ultraviolet
@@ -4633,107 +6067,64 @@ de zinc
 Sulfate de méthyle de N,N,N-triméthyl [(oxo-2
 bornylidène-3) méthyle]-4 anilinium (voir
 Méthosulfate camphre de benzalkonium)
-Sulfites et bisulfites inorganiques
-a. Teintures capillaires oxydantes
-b. Produits pour le défrisage
-des cheveux
-c. Autobronzants pour le
-visage
-d. Autres autobronzants
-Agent antimicrobien
-Sulfites et bisulfites inorganiques (+)
-Filtre ultraviolet
-4-Sulfonate de phényldibenzimidazole,
-sel disodique (INCI);
-Acide 2,2’-bis-(1,4-phénylène) 1H-benzimidazole-4,6- disulfonique, sel monosodique;
-Bisymidazylate
 
-b. Champ d’application
-
-a. Nom
-
-Denrées alimentaires et objets usuels
-
-d. 0,40 %
-0,2 %
-10,0 %
-
-c. 0,45 %
-
-calculée en SO2 libre
-exprimée en acide
-
-calculée en SO2
-libre
-
-a. 0,67 %
-b. 6,7 %
-
-calculée en zinc
-
-2,5 %
-1,0 %
-
-4,0 %
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-A d’autres fins que celle d’agent conservateur
-dans le produit cosmétique fini. Cette fin doit
-ressortir de la présentation du produit.
-
-Dans les produits d’hygiène buccale.
-
-La présence de la substance doit être indiquée
-dans la liste des ingrédients visés à l’art. 3, al. 1,
-let. a, lorsque sa concentration est supérieure à:
-– 0,001 % dans les produits à ne pas enlever;
-– 0,01 % dans les produits à enlever par rinçage.
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-Dépilatoires
-
-Sulfures alcalins
-
-57
-
-Terpene, -alcools et acétates
-(no CAS 69103-01-1)
-Terpene hydrocarbones
-(no CAS 68956-56-9)
-Terpene et Terpénoide, à l’exception du limonène (d-, l- et dl-isomères)
-(no CAS 65996-98-7)
-Terpene terpénoide sinpine
-(no CAS 68917-63-5)
-α-Terpinene; p-Mentha-1,3-diène
-(no CAS 99-86-5)
-γ-Terpinene; p-Mentha-1,4-diène
-(no CAS 99-85-4)
-Terpinolene; p-Mentha-1,4(8)diène
-(no CAS 586-62-9)
-
-a. Poudre pour enfants
-b. Autres produits
-
-Dépilatoires
-
-Sulfophénate de zinc
-(voir phénolsulfonate de zinc)
-Sulfures d’alcalinoterreux
-
-Sulisobenzone (INN)
-(voir benzophénone-4)
-Talc, silicate de magnésium
+Substance parfumante
 
 b. Champ d’application
 
 a. Nom
 
 Cosmétiques
+
+2,5 %
+1,0 %
+
+4,0 %
+
+0,02 %
+
+0,02 %
+
+b. 0,02 %
+
+calculée en zinc
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Dans les produits d’hygiène buccale.
+
+La présence de la substance doit être indiquée dans la liste des ingrédients visés à
+l’art. 3, al. 1, let. a, lorsque sa concentration
+est supérieure à:
+– 0,001 % dans les produits à ne pas
+enlever;
+– 0,01 % dans les produits à enlever par
+rinçage.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+80
+
+Terpene, -alcools et acétates
+(no CAS 69103-01-1)
+Terpene hydrocarbones
+(no CAS 68956-56-9)
+
+a. Poudre pour enfants
+b. Autres produits
+
+Dépilatoires
+
+Sulfures alcalins
+
+Sulisobenzone (INN)
+(voir benzophénone-4)
+Talc, silicate de magnésium
+
+Dépilatoires
 
 libre
 libre
@@ -4747,120 +6138,145 @@ pH ≤ 12,7
 calculée en S
 pH ≤ 12,7
 
+calculée en SO2 libre
+exprimée en acide
+
+calculée en SO2
+libre
+
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-a. «A tenir à l’écart du nez et de la bouche des
-enfants.»
-
-«A tenir hors de portée des enfants.
-Eviter tout contact avec les yeux.»
-«A tenir hors de portée des enfants.
-Eviter tout contact avec les yeux.»
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
-58
-
-12
-
-Substances tensioactives
-
-2,5 %
-
+a. 0,67 %
+a. Teintures capillaires
+oxydantes
+b. Produits pour le défrisage b. 6,7 %
+des cheveux
+c. 0,45 %
+c. Autobronzants pour le
+visage
+d. 0,40 %
+d. Autres autobronzants
+Agent antimicrobien
+0,2 %
+Filtre ultraviolet
 10,0 %
 
-0,007 %
-
-d. Exigences particulières/Avertissements (en italique)
-
-calculée en
-base libre
-
-Dans les produits qui ne sont pas destinés à être
-rincés et dans les autres produits.
-Pureté minimale 99 %.
-Ne pas employer avec des agents nitrosants.
-Teneur maximale en N-nitrosodialcanolamines:
-50 μg/kg.
-Conserver dans des récipients ne contenant pas de
-nitrites.
-
-Usage général: «Peut provoquer une réaction
-allergique. Contient de la toluylènediamine.
-Ne pas employer pour la coloration des cils et des
-sourcils.»
-Usage professionnel: «Réservé aux professionnels. Peut entraîner une sensibilisation par
-contact avec la peau. Porter des gants appropriés.»
-Ne pas appliquer sur la peau (à des fins décoratives).
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-calculée en Hg; seul Uniquement dans les produits de maquillage et de
-ou mélangé à
-démaquillage des yeux.
-d’autres composés du «Contient du thiomersal.»
-mercure autorisés
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-c. Concentration maximale autorisée
-dans le produit cosmétique fini
-
-817.023.31
-
-Ces substances peuvent être utilisées seules ou mélangées. En cas de mélange, la somme des quotients (quantité ajoutée/concentration maximale autorisée par
-substance) ne peut être supérieure à 2.
-
-Tosylchloramide sodique
-(voir chloramine-T)
-Trialcanolamines
-
-Teintures capillaires
-oxydantes
-
-Agent antimicrobien
-
-Thiomersal (INN);
-Thiosalicylate d’éthylmercure sodique
-
-Thuja Occidentalis Leaf Oil et Extract
-(no CAS 90131-58-1)
-Thuja Occidentalis Stem Oel
-(no CAS 90131-58-1)
-o-, m, p-Toluylènediamine12, leurs dérivés
-substitués à l’azote et leurs sels (à l’exception
-des substances no 364, 1310 et 1313 de
-l’annexe 4)
-
 b. Champ d’application
+
+Sulfites et bisulfites inorganiques (+)
+4-Sulfonate de phényldibenzimidazole,
+sel disodique (INCI);
+Acide 2,2’-bis-(1,4-phénylène) 1H-benzimidazole-4,6- disulfonique, sel monosodique;
+Bisymidazylate
+Sulfophénate de zinc
+(voir phénolsulfonate de zinc)
+Sulfures d’alcalinoterreux
+
+Sulfites et bisulfites inorganiques
 
 a. Nom
 
 Denrées alimentaires et objets usuels
 
-59
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
 
-(**) La somme de ces mélanges utilisés en
-combinaison ne doit pas dépasser les limites
-indiquées dans la colonne c.
+a. «A tenir à l’écart du nez et de la bouche
+des enfants.»
+
+«A tenir hors de portée des enfants.
+Eviter tout contact avec les yeux.»
+«A tenir hors de portée des enfants.
+Eviter tout contact avec les yeux.»
+
+A d’autres fins que celle d’agent conservateur dans le produit cosmétique fini. Cette
+fin doit ressortir de la présentation du
+produit.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+b. Champ d’application
+
+81
+
+Tosylchloramide sodique
+(voir chloramine-T)
+
+Thuja Occidentalis Leaf Oil et Extract
+(no CAS 90131-58-1)
+Thuja Occidentalis Stem Oel
+(no CAS 90131-58-1)
+Toluene
+(no CAS 108-88-3)
+Produits pour les ongles
+
+Terpene et Terpénoide, à l’exception du limonène (d-, l- et dl-isomères)
+(no CAS 65996-98-7)
+Terpene et terpénoide
+(no CAS 68917-63-5)
+α-Terpinene; p-Mentha-1,3-diène
+(no CAS 99-86-5)
+γ-Terpinene; p-Mentha-1,4-diène
+(no CAS 99-85-4)
+Terpinolene; p-Mentha-1,4(8)diène
+(no CAS 586-62-9)
+Thiomersal (INN);
+Agent antimicrobien
+Thiosalicylate d’éthylmercure sodique
+
+a. Nom
+
+Cosmétiques
+
+25 %
+
+0,007 %
+
+calculée en Hg; seul
+ou mélangé à
+d’autres composés du
+mercure autorisés
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+«Tenir hors de la portée des enfants».
+«A utiliser par des adultes uniquement».
+
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Uniquement dans les produits de maquillage
+et de démaquillage des yeux.
+«Contient du thiomersal.»
+
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+Produits destinés à être rincés 1.5 %
 
 Agent antimicrobien
+
+Triclocarban
 
 Triclosan
 Turpentine gum (Pinus spp.)
@@ -4869,60 +6285,100 @@ Turpentine, oil et rectified oil
 (no CAS 8006-64-2)
 Turpentine , steam distilled (Pinus spp.)
 (no CAS 8006-64-2)
-White Spirits
-(voir pétrole, fractions de)
+
+82
+
+Agent antimicrobien
+
+2,4,6-Trianilino (p-carbo-2’-éthyl-hexyl-1’oxy)-1,3,5-triazine (voir éthylhexyltriazone)
+Triclocarban (+)
+(No CAS 101-20-2)
 
 0,3 %
 
-Produits destinés à être rincés 1.5 %
+0,2 %
 
-Triclocarban
+2,5 %
+
+Substances tensioactives
+
+Trialcanolamines
+
+c. Concentration maximale autorisée
+dans le produit cosmétique fini
+
+b. Champ d’application
+
+a. Nom
+
+Denrées alimentaires et objets usuels
+
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+Indice de peroxyde inférieur à 10 mmoles/L
+(*)
+
+Critères de pureté:
+Tétrachloro-3,3’,4,4’ azobenzène < 1 mg/kg
+Tétrachloro-3,3’,4,4’ azoxybenzène
+< 1 mg/kg
+A d’autres fins que celle d’agent conservateur dans le produit cosmétique fini. Cette
+fin doit ressortir de la présentation du
+produit.
+Critères de pureté:
+Tétrachloro-3,3’,4,4’ azobenzène < 1 mg/kg
+Tétrachloro-3,3’,4,4’ azoxybenzène
+< 1 mg/kg
+
+Dans les produits qui ne sont pas destinés à
+être rincés et dans les autres produits.
+Pureté minimale 99 %.
+Ne pas employer avec des agents nitrosants.
+Teneur maximale en N-nitrosodialcanolamines: 50 μg/kg.
+Conserver dans des récipients ne contenant
+pas de nitrites.
+
+d. Exigences particulières/Avertissements (en italique)
+
+817.023.31
+
+83
+
+(*)
+(**)
+(***)
+
+b. Champ d’application
 
 0,2 %
 
 c. Concentration maximale autorisée
 dans le produit cosmétique fini
 
-Agent antimicrobien
+817.023.31
 
-b. Champ d’application
+d. Exigences particulières/Avertissements (en italique)
 
-2,4,6-Trianilino (p-carbo-2’-éthyl-hexyl-1’oxy)-1,3,5-triazine (voir éthylhexyltriazone)
-Triclocarban (+)
-(No CAS 101-20-2)
+Cette limite s’applique à la substance et non au produit cosmétique fini.
+La somme de ces mélanges utilisés en combinaison ne doit pas dépasser les limites indiquées dans la colonne c.
+L’utilisation de la base libre et des sels de ce colorant est autorisée, sauf interdiction dans l’annexe 4.
+
+Verveine, absolue de (Lippia citriodora Kunth.)
+(no CAS 8024-12-2)
+White Spirits
+(voir pétrole, fractions de)
 
 a. Nom
 
 Cosmétiques
 
-(*) Cette limite s’applique à la substance et non
-au produit cosmétique fini.
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Indice de peroxyde inférieur à 10 mmoles/L (*)
-
-Critères de pureté:
-Tétrachloro-3,3’,4,4’ azobenzène < 1 mg/kg
-Tétrachloro-3,3’,4,4’ azoxybenzène < 1 mg/kg
-A d’autres fins que celle d’agent conservateur
-dans le produit fcosmétique fini. Cette fin doit
-ressortir de la présentation du produit.
-Critères de pureté:
-Tétrachloro-3,3’,4,4’ azobenzène < 1 mg/kg
-Tétrachloro-3,3’,4,4’ azoxybenzène < 1 mg/kg
-
-d. Exigences particulières/Avertissements (en italique)
-
-817.023.31
-
 817.023.31
 
 Denrées alimentaires et objets usuels
 
-Annexe 413
+Annexe 416
 (art. 2, al. 3)
 
 Liste des substances qui ne peuvent entrer
@@ -4988,11 +6444,11 @@ capillaires
 1330.
 1334.
 
-13
+16
 
-60
+84
 
-Nouvelle teneur selon le ch. I de l'O de l'OFSP du 27 avril 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 27 avril 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2309).
 
 Cosmétiques
@@ -5013,9 +6469,9 @@ Acide [(hydroxy-4 iodo-3 phénoxy)-4 diiodo-3,5 phényl]acétique, (acide triiod
 Acide 3-hydroxy-4-(phénylazo)-2-naphthoïque (no CAS 27757-79-5) et son sel de
 calcium (Pigment Red 64:1, CI 15800) (no CAS 6371-76-2) en cas d’utilisation dans
 les teintures capillaires
-Acide 2-(6-hydroxy-3-oxo-(3H)-xanthène-9-yl)benzoïque; Fluorescéine, (no CAS
-2321-07-5) et son sel disodique (Acid yellow 73 sodium salt, CI 45350) (no CAS .
-518-47-8) en cas d’utilisation dans les teintures capillaires
+Acide 2-(6-hydroxy-3-oxo-(3H)-xanthène-9-yl)benzoïque; Fluorescéine,
+(no CAS 2321-07-5) et son sel disodique (Acid yellow 73 sodium salt, CI 45350)
+(no CAS . 518-47-8) en cas d’utilisation dans les teintures capillaires
 Acide-3 imidazolyl-4 acrylique et son ester éthylique;
 (Acide urocanique)
 Acide kojique
@@ -5073,7 +6529,7 @@ Alcools acétiléniques, leurs esters, leurs éthers et leurs sels
 440.
 16.
 
-61
+85
 
 817.023.31
 
@@ -5099,8 +6555,8 @@ Aminobiphényle, di-(benzidine)
 6-Amino-o-cresol et ses sels, en cas d’utilisation dans des produits de teinture capillaire (no CAS 17672-22-9)
 5-Amino-2,6-Diméthoxy-3-Hydroxypyridine et ses sels, en cas d’utilisation dans des
 produits de teinture capillaire (no CAS 104333-03-1)
-1-Amino-4-[[4-[(diméthylamino)méthyl]phényl]amino]anthraquinone et ses sels, en
-cas d’utilisation dans des produits de teinture capillaire (no CAS 12217-43-5)
+1-Amino-4-[[4-[(diméthylamino)méthyl]phényl]amino]anthraquinone et ses sels,
+en cas d’utilisation dans des produits de teinture capillaire (no CAS 12217-43-5)
 6-Amino-2-(2,4-diméthylphényl)-1H-benz[de]isoquinoline-1,3(2H)-dione (Solvent
 Yellow 44) et ses sels, en cas d’utilisation dans des produits de teinture capillaire
 (no CAS 2478-20-8)
@@ -5108,10 +6564,9 @@ Yellow 44) et ses sels, en cas d’utilisation dans des produits de teinture cap
 teinture capillaire (no CAS 163183-01-5)
 4-Amino-3-fluorphénol (no CAS 399-95-1)
 6-Amino-4-hydroxy-3-[[7-sulfonato-4-[(4-sulfonatophényl)azo]-1naphthyl]azo]naphthalène- 2,7-disulfonate de tétrasodium (Food Black 2, CI 27755)
-en cas d’utilisation dans les teintures capillaires (no CAS 2118
-39-0)
-1-Amino-4-(méthylamino)-9,10-anthracènedione (Disperse Violet 4) et ses sels, en
-cas d’utilisation dans des produits de teinture capillaire (no CAS 1220-94-6)
+en cas d’utilisation dans les teintures capillaires (no CAS 2118-39-0)
+1-Amino-4-(méthylamino)-9,10-anthracènedione (Disperse Violet 4) et ses sels,
+en cas d’utilisation dans des produits de teinture capillaire (no CAS 1220-94-6)
 2-Aminomethyl-p-aminophenol et son sel HCl, en cas d’utilisation dans des produits
 de teinture capillaire (no CAS 79352-72-0)
 Amino-2 méthyl-4 hexane et ses sels
@@ -5119,12 +6574,12 @@ Amino-2 nitro-4 phénol
 Amino-2 nitro-5 phénol
 Amino-4 nitro-2 phénol
 2-Amino-3-nitrophenol et ses sels, en cas d’utilisation dans des produits de teinture
-capillaire (n° CAS 603-85-0)
+capillaire (no CAS 603-85-0)
 (8-[(4-Amino-2-nitrophényl)azo]-7-hydroxy-2-naphthyl)triméthylammonium et ses
-sels, à l’exception de Basic Red n° 118 comme impureté dans Basic Brown no 17, en
+sels, à l’exception de Basic Red no 118 comme impureté dans Basic Brown no 17, en
 cas d’utilisation dans des produits de teinture capillaire (no CAS 71134-97-9)
-N-(4-Amino-4-oxo-3,3-diphenyl-butyl)-N; N-diisopropyl-N-méthylammonium; sels
-de, dont iodure d’isopopamide*
+N-(4-Amino-4-oxo-3,3-diphenyl-butyl)-N; N-diisopropyl-N-méthylammonium;
+sels de, dont iodure d’isopopamide*
 4-[(4-Aminophényl)(4-iminocyclohexa-2,5-diène-1-ylidène)éethyl]-o-toluidine
 (no CAS 3248-93-9) et son sel d’hydrochloride (Basic Violet 14, CI 42510)
 (no CAS 632-99-5) en cas d’utilisation dans les teintures capillaires
@@ -5132,6 +6587,7 @@ de, dont iodure d’isopopamide*
 d’utilisation dans des produits de teinture capillaire
 Aminotoluène et ses isomères, leurs sels, leurs dérivés halogénés et sulfonés
 Aminoxylène et ses isomères, leurs sels, leurs dérivés halogénés et sulfonés
+Amitriptyline* et ses sels
 
 21.
 22.
@@ -5143,7 +6599,6 @@ Aminoxylène et ses isomères, leurs sels, leurs dérivés halogénés et sulfon
 1222.
 1242.
 1354.
-
 1283.
 1230.
 30.
@@ -5157,8 +6612,9 @@ Aminoxylène et ses isomères, leurs sels, leurs dérivés halogénés et sulfon
 1303.
 32.
 33.
+146.
 
-62
+86
 
 Cosmétiques
 
@@ -5168,11 +6624,9 @@ no
 
 Substance
 
-146.
 35.
 143.
 
-Amitriptyline* et ses sels
 Ammi maius L. et ses préparations
 Amydricaïne et ses sels, ((diméthylamino)-1[(diméthylamino)-méthyl]-butanol-2
 benzoate)
@@ -5202,7 +6656,8 @@ Bénactyzine*
 Bendrofluméthiazide* et ses dérivés
 Benzamine (Benzoyloxy-4 triméthyl-2,2,6 pipéridine)
 Benzatropine* et ses sels
-Benzènaminium, 3-[[4-[[diamino(phénylazo)phényl]azo]-2-méthylphényl]azo]N,N,N-triméthyl- et ses sels, en cas d’utilisation dans des produits de teinture capillaire
+Benzènaminium, 3-[[4-[[diamino(phénylazo)phényl]azo]-2-méthylphényl]azo]N,N,N-triméthyl- et ses sels, en cas d’utilisation dans des produits de teinture
+capillaire
 Benzènaminium, 3-[[4-[[diamino(phénylazo)phényl]azo]-1-naphthalényl]azo]-N,N,Ntriméthyl- et ses sels, en cas d’utilisation dans des produits de teinture capillaire
 Benzène
 1,3-Benzènediamine, 4-méthyl-6-(phénylazo)- et ses sels, en cas d’utilisation dans des
@@ -5211,6 +6666,8 @@ produits de teinture capillaire
 capillaire (no CAS 613-03-6)
 Benzimidazolone
 Benzoates de coniféryle, sauf teneurs normales dans les essences naturelles utilisées
+Benzo[a]phénoxazine-7-ium, 9-(diméthylamino)-, et ses sels, en cas d’utilisation dans
+des produits de teinture capillaire (NoCAS 1124-09-0)
 
 50.
 106.
@@ -5242,8 +6699,9 @@ Benzoates de coniféryle, sauf teneurs normales dans les essences naturelles uti
 1254.
 48.
 357.
+1276.
 
-63
+87
 
 817.023.31
 
@@ -5253,10 +6711,8 @@ no
 
 Substance
 
-1276.
+1261.
 
-Benzo[a]phénoxazine-7-ium, 9-(diméthylamino)-, et ses sels, en cas d’utilisation dans
-des produits de teinture capillaire (NoCAS 1124-09-0)
 Benzothaizolium, 2-[[4-[éthyl(2-hydroxyéthyl)amino]phényl]azo]-6-méthoxy-3méthyl- et ses sels, en cas d’utilisation dans des produits de teinture capillaire
 3(ou 5)-[(4-Benzylméthylamino)phényl)Azo]-1,2-(ou 1,4)-diméthyl-1H-1,2,4triazolium et ses sels, en cas d’utilisation dans des produits de teinture capillaire
 Benzyloxy-4 phénol, méthoxy-4 phénol et éthoxy-4 phénol
@@ -5295,8 +6751,10 @@ Catéchol
 Cellules, tissus ou produits d’origine humaine
 Céphéline et ses sels, (éther méthylique de l’émétine)
 Chenopodium ambrosioïdes L. (essence)
+Chloral hydrate, (trichloro-2,2,2 éthanediol-1,1 ou trichloroacétaldéhyde
+monohydrate)
+Chlore élémentaire
 
-1261.
 1259.
 178.
 54.
@@ -5332,8 +6790,10 @@ Chenopodium ambrosioïdes L. (essence)
 416.
 75.
 76.
+77.
+78.
 
-64
+88
 
 Cosmétiques
 
@@ -5343,11 +6803,11 @@ no
 
 Substance
 
-77.
+123.
+87.
+91.
+1219.
 
-Chloral hydrate, (trichloro-2,2,2 éthanediol-1,1 ou trichloroacétaldéhyde
-monohydrate)
-Chlore élémentaire
 Chlorfénotane*
 Chlorméthine* et ses sels
 Chlormézanone*
@@ -5383,16 +6843,14 @@ Chlorphénoxamine*
 Chlorpropamide*
 Chlorprothixène* et ses sels
 Chlortalidone*
-Chlorure de [4-[[4-anilino-1-naphthyl][4(diméthylamino)phényl]méthylène]cyclohexa-2,5-diène-1ylidène]diméthylammonium (Basic Blue 26, CI 44045) en cas d’utilisation dans les
-teintures capillaires (no CAS 2580-56-5)
+Chlorure de [4-[[4-anilino-1-naphthyl][4-(diméthylamino)phényl]méthylène]
+cyclohexa-2,5-diène-1-ylidène]diméthylammonium (Basic Blue 26, CI 44045)
+en cas d’utilisation dans les teintures capillaires (no CAS 2580-56-5)
 Chlorure d’éthyle
 Chlorzoxazone*
+Cinchocaïne* et ses sels
+Cinchophène*, ses sels, dérivés et les sels de ses dérivés
 
-78.
-123.
-87.
-91.
-1219.
 1365.
 1260.
 1347.
@@ -5411,11 +6869,12 @@ Chlorzoxazone*
 84.
 262.
 1340.
-
 96.
 82.
+129.
+8.
 
-65
+89
 
 817.023.31
 
@@ -5425,12 +6884,8 @@ no
 
 Substance
 
-129.
-8.
 431.
 
-Cinchocaïne* et ses sels
-Cinchophène*, ses sels, dérivés et les sels de ses dérivés
 Citraconate de diméthyle, en cas d’utilisation comme ingrédient de parfum
 (no CAS 617-54-9)
 Claviceps purpurea Tul., ses alcaloïdes et ses préparations
@@ -5458,7 +6913,7 @@ N-(Crotonoylamino-4 benzènesulfonyl)N’-butylurée
 Croton tiglium L., huile
 Curare et curarines
 Curarisants de synthèse
-Cyanure de benzyle (n° CAS 140-29-4), en cas d’utilisation comme ingrédient
+Cyanure de benzyle (no CAS 140-29-4), en cas d’utilisation comme ingrédient
 de parfum
 Cyclarbamate*
 Cyclizine* et ses sels
@@ -5472,6 +6927,8 @@ capillaire (no CAS 104903-49-3)
 Cyclophosphamide* et ses sels
 Datura stramonium L. et ses préparations
 Dextrométhorphane* et ses sels
+Dextropropoxyphène*
+Décaméthonium*, sels de, dont bromure de, (bis(triméthylammonium)-1,10 décane)
 
 98.
 85.
@@ -5508,8 +6965,10 @@ Dextrométhorphane* et ses sels
 88.
 301.
 226.
+116.
+214.
 
-66
+90
 
 Cosmétiques
 
@@ -5519,16 +6978,12 @@ no
 
 Substance
 
-116.
-214.
 117.
 411.
 407.
 376.
 81.
 
-Dextropropoxyphène*
-Décaméthonium*, sels de, dont bromure de, (bis(triméthylammonium)-1,10 décane)
 Diacétylnalorphine, (O,O’-diacétyl N-allylnormorphine)
 Dialcanolamines, secondaires
 Diamine-2,4 phényléthanol et ses sels
@@ -5548,13 +7003,14 @@ teinture capillaire (no CAS 537-65-5)
 d’utilisation dans des produits de teinture capillaire (no CAS 2872-48-2)
 2,4-Diamino-5-methylphénetol et son sel HCl, en cas d’utilisation dans des produits
 de teinture capillaire (no CAS 113715-25-6)
-2,4-Diamino-5-méthylphénoxyéthanol et ses sels, en cas d’utilisation dans des produits de teinture capillaire (no CAS 141614-05-3)
+2,4-Diamino-5-méthylphénoxyéthanol et ses sels, en cas d’utilisation dans des
+produits de teinture capillaire (no CAS 141614-05-3)
 4,5-Diamino-1-methylpyrazole et son sel HCl, en cas d’utilisation dans des produits
 de teinture capillaire (no CAS 20055-01-0)
 Dibenzazépine et dibenzodiazépine, leurs sels et leurs dérivés
 4’,5’-Dibromo-3’,6’-dihydroxyspiro[isobenzofuranne-1(3H),9’-[9H]xanthène]-3-one,
 4’,5’-Dibromofluorescéine, (Solvent Red 72) (no CAS 596-03-2) et son sel sodique
-(CI 45370) (n° CAS 4372-02-5) en cas d’utilisation dans les teintures capillaires
+(CI 45370) (no CAS 4372-02-5) en cas d’utilisation dans les teintures capillaires
 (α, β-Dibromo-phényléthyl)-5 méthyl-5 hydantoïne
 Dibromosalicylanilides
 2,2’-[(3,3’-Dichloro[1,1’-biphényl]-4,4’-diyl)bis(azo)]bis[N-(2,4-diméthylphényl)-3oxobutyramid] (Pigment Yellow 13, CI 21100) en cas d’utilisation dans les teintures
@@ -5570,6 +7026,7 @@ Dichlorosalicylanilides
 Dichlorure d’amylène, (D,L-dichloro-2,3 méthyl-2 butane)
 Dicoumarol*
 N,N-Diéthyl (allyl-4 méthoxy-2 phénoxy)-2 acétamide et ses sels
+(Diéthylamino-2 éthyl)phényl-4 hydroxy-3 benzoate
 
 377.
 1229.
@@ -5593,8 +7050,9 @@ N,N-Diéthyl (allyl-4 méthoxy-2 phénoxy)-2 acétamide et ses sels
 36.
 231.
 224.
+128.
 
-67
+91
 
 817.023.31
 
@@ -5604,10 +7062,8 @@ no
 
 Substance
 
-128.
 1223.
 
-(Diéthylamino-2 éthyl)phényl-4 hydroxy-3 benzoate
 N,N-Diéthyl-m-aminophénol , en cas d’utilisation dans des produits de teinture
 capillaire (no CAS 91-68-9)
 4-Diéthylamino-o-toluidine et ses sels, en cas d’utilisation dans des produits de
@@ -5616,9 +7072,10 @@ Bis(Diéthylamino)-1,3 (α-phényl α-cyclohexylméthyl)-2 propane, (féclémine
 Diéthylamino-3 propylcinnamate
 7,11-Diéthyl-4,6,10-dodécatrièn-3-one (no CAS 26651-96-7), en cas d’utilisation
 comme ingrédient de parfum
+Diethylene-glycol (DEG), (2,2’-oxydiéthanol) (no CAS 111-46-6), pour la concentration maximale des traces, voir l’annexe 3.
 Diéthylnitro-4 phényl-thiophosphate
-N,N-Diéthyl-p-phénylènediamine et ses sels, en cas d’utilisation dans des produits de
-teinture capillaire (no CAS 93-05-0)
+N,N-Diéthyl-p-phénylènediamine et ses sels, en cas d’utilisation dans des produits
+de teinture capillaire (no CAS 93-05-0)
 Difencloxazine*
 Digitaline et tous les hétérosides de la digitale
 N,N’-Dihexadécyl-N,N’-bis(2-hydroxyéthyle)propanediamide
@@ -5631,7 +7088,8 @@ capillaire (no CAS 4197-25-5)
 6,7-Dihydrogéraniol, voir 3,7-Diméthyl-2-octèn-1-ol
 Dihydrogéno(éthyl)(4-(4-(éthyl(3-sulfonatobenzyl)amino)(4-hydroxy-2sulfonatobenzhydrylidène)cyclohexa-2,5-diène-1-ylidène)(3sulfonatobenzyl)ammonium, sel de disodium (Fast Green FCF, CI 42053)
 (no CAS 2353-45-9) en cas d’utilisation dans les teintures capillaires
-tris[5,6-Dihydro-5-(hydroxyimino)-6-oxonaphthalène-2-sulfonato(2-)N5,O6]ferrate(3-) de trisodium (Acid Green 1, CI 10020) en cas d’utilisation dans les
+tris[5,6-Dihydro-5-(hydroxyimino)-6-oxonaphthalène-2-sulfonato(2-)-N5,O6]
+ferrate(3-) de trisodium (Acid Green 1, CI 10020) en cas d’utilisation dans les
 teintures capillaires (no CAS 19381-50-1)
 5,12-Dihydroquino[2,3-b]acridine-7,14-dione (Pigment Violet 19, CI 73900)
 (no CAS 1047-16-1) en cas d’utilisation dans les teintures capillaires
@@ -5649,12 +7107,12 @@ parfum (no CAS 6248-20-0)
 2,6-Dihydroxy-4-méthylpyridine et ses sels, en cas d’utilisation dans des produits de
 teinture capillaire (no CAS 4664-16-8)
 Diméthoxan, (acétoxy-6 diméthyl-2,4 dioxanne-1,3)
-Diméthylamine
 
 1310.
 112.
 130.
 432.
+1370.
 131.
 1311.
 270.
@@ -5675,9 +7133,8 @@ Diméthylamine
 428.
 1245.
 368.
-142.
 
-68
+92
 
 Cosmétiques
 
@@ -5687,8 +7144,10 @@ no
 
 Substance
 
+142.
 1292.
 
+Diméthylamine
 5-[(4-(Diméthylamino)phényl)azo)-1,4-diméthyl-1H-1,2,4-triazolium et ses sels, en
 cas d’utilisation dans des produits de teinture capillaire
 N,N-Dimethylanilinium-tétrakis(pentafluorphényl)borat (no CAS 118612-00-3)
@@ -5700,7 +7159,7 @@ d’utilisation dans des produits de teinture capillaire (no CAS 10228-03-2)
 3,7-Diméthyl-2-octèn-1-ol (6,7-dihydrogéraniol), en cas d’utilisation comme
 ingrédient de parfum (no CAS 40607-48-5)
 N,N-Diméthyl-p-phénylenediamine et ses sels, en cas d’utilisation dans des produits
-de teinture capillaire (n° CAS 99-98-9)
+de teinture capillaire (no CAS 99-98-9)
 N,N-Diméthyl-2,6-pyridinediamine et son sel HCl, en cas d’utilisation dans des
 produits de teinture capillaire
 3-[(2,4-Diméthyl-5-sulfonatophényl)azo]-4-hydroxynaphthalène-1-sulfonate de
@@ -5732,7 +7191,6 @@ Endrin, (hexachloro-1,2,3,4,10,10 époxy-6,7 octahydro-1,4,4a,5,6,7,8,8a endo,
 endo-1,4 diméthylènenaphtalène-5,8)
 Ephédrine et ses sels
 Epinéphrine*
-Epoxybutane-1,2
 
 1184
 430.
@@ -5765,9 +7223,8 @@ Epoxybutane-1,2
 196.
 164.
 14.
-400.
 
-69
+93
 
 817.023.31
 
@@ -5777,11 +7234,13 @@ no
 
 Substance
 
+400.
 166.
 170.
 168.
 1328.
 
+Epoxybutane-1,2
 Esérine ou physostigmine et ses sels
 Ester diéthylphosphorique du p-nitrophénol
 Esters de la choline et de la méthylcholine et leurs sels
@@ -5791,7 +7250,7 @@ Ethanaminium, N-(4-[bis[4-(diéthylamino)phényl]méthylène]-2,5-cyclohexadièn
 Ethanaminium, N-[4-[(4-(diéthylamino)phényl)phénylméthylène]-2,5cyclohexadiène-1-ylidène]-Néthyl- et ses sels, en cas d’utilisation dans des produits de
 teinture capillaire
 Ethanol, 2,2’-iminobis-, produits de réaction avec l’épichlorhydrine et 2-nitro-1,4benzènediamine (HC Blue no 5) et ses sels, en cas d’utilisation dans des produits de
-teinture capillaire (no CAS 68478-64-8, n° CAS 158571-58-5)
+teinture capillaire (no CAS 68478-64-8, no CAS 158571-58-5)
 Ether monoéthylique d’éthylèneglycol
 Ethionamide*
 Ethoheptazine* et ses sels
@@ -5812,7 +7271,7 @@ Fényramidol*
 Fluanisone*
 Fluorésone*
 Fluorhydrique, (acide), ses sels, ses composés complexes et les hydrofluorures, sauf
-exceptions figurant à l’annexe 2
+exceptions figurant à l’annexe 3
 Fluorouracil*
 Furazolidone*
 Furocoumarines, dont trioxysalène* et méthoxy-5 et -8 psoralène, sauf teneurs
@@ -5823,7 +7282,6 @@ Furtréthonium*, sels de, dont iodure de, (furfuryltriméthylammonium)
 Galantamine*
 Germanium, ses sels et ses dérivés d’origine organique et inorganique
 Gestagène, substances à effet
-Glucocortioïdes
 
 1271.
 1299.
@@ -5851,9 +7309,8 @@ Glucocortioïdes
 192.
 193.
 194.
-300.
 
-70
+94
 
 Cosmétiques
 
@@ -5863,9 +7320,11 @@ no
 
 Substance
 
+300.
 181.
 420.
 
+Glucocortioïdes
 Glutéthimide* et ses sels
 Goudron de houille (Pix lithanthracis, Pix ex carbonis) et autres produits contenant
 des benzopyrènes
@@ -5890,26 +7349,24 @@ trans-2-Hexénal diméthyl acétal, en cas d’utilisation comme ingrédient de 
 (no CAS 18318-83-7)
 Huile de racine de costus (Sassurea lappa Clarke), en cas d’utilisation comme
 ingrédient de parfum (no CAS 8023-88-9)
-Huile de verveine (Lippia citriodora, Kunth.), en cas d’utilisation comme
-ingrédient de parfum (no CAS 8024-12-2)
+Huiles essentielles de verveine (Lippia citriodora, Kunth.) et dérivés autres que
+l’absolue (no CAS 8024-12-2), en cas d’utilisation comme ingrédient de parfum
 Hydrastine, hydrastinine et leurs sels
 Hydrazides et leurs sels
 Hydrazine, ses dérivés et leurs sels
 Hydrogéno-9-(2-carboxylatophényl)-3-(2-méthylanilino)-6-((2-méthyl-4sulfoanilino)xanthylium, sel interne (no CAS 10213-95-3), et son sel de sodium
-(Acid Violet 9, CI 45190) (n° CAS 6252-76- 2) en cas d’utilisation dans les teintures
+(Acid Violet 9, CI 45190) (no CAS 6252-76- 2) en cas d’utilisation dans les teintures
 capillaires
 Hydrogéno (4-(4-(diéthylamino)-2’,4’-disulfonatobenzhydrylidiène)cyclohexa-2,5diène-1-ylidène)diéthylammonium, sel de sodium (Acid Blue 1, CI 42045)
 (no CAS 129-17-9) en cas d’utilisation dans les teintures capillaires
 bis(Hydrogéno-(4-(4-(diethylamino)-5’-hydroxy-2’, 4’disulfonatobenzhydrylidène)cyclohexa-2,5-diène-1-ylidène)diéthylammonium), sel de
-calcium (Acid Blue 3, CI 42051) (n° CAS 3536-49-0) en cas d’utilisation dans les
+calcium (Acid Blue 3, CI 42051) (no CAS 3536-49-0) en cas d’utilisation dans les
 teintures capillaires
 5-Hydroxy-1,4-benzodioxane et ses sels, en cas d’utilisation dans des produits de
 teinture capillaire (no CAS 10288-36-5)
 1-Hydroxy-2,4-diaminobenzène (2,4-diaminophényl) (no CAS 95-86-3) et son sel de
 dihydrochloride (2,4-Diaminophénol HCl) (no CAS 137-09-7) en cas d’utilisation
 dans les teintures capillaires
-4,6-bis(2-Hydroxyéthoxy)-m-Phénylènediamine et ses sels, en cas d’utilisation dans
-des produits de teinture capillaire
 
 100.
 230.
@@ -5938,9 +7395,8 @@ des produits de teinture capillaire
 
 1246.
 1338.
-1307.
 
-71
+95
 
 817.023.31
 
@@ -5950,8 +7406,10 @@ no
 
 Substance
 
-1215.
+1307.
 
+4,6-bis(2-Hydroxyéthoxy)-m-Phénylènediamine et ses sels, en cas d’utilisation dans
+des produits de teinture capillaire
 2,6-bis(2-Hydroxyéthoxy)-3,5-pyridinediamine et son sel HCl, en cas d’utilisation
 dans des produits de teinture capillaire (no CAS 117907-42-3)
 Hydroxyéthylaminométhyl-p-aminophénol et ses sels, en cas d’utilisation dans des
@@ -5973,7 +7431,7 @@ capillaire (no CAS 822-89-9)
 Hydroxy-8 quinoléine et son sulfate, à l’exception des utilisations figurant
 à l’annexe 3
 3-Hydroxy-4-[(1-sulfonato-2-naphthyl)azo]-2-naphthoate de calcium (Pigment Red
-63:1, CI 15880) en cas d’utilisation dans les teintures capillaires (n° CAS 6417-83-0)
+63:1, CI 15880) en cas d’utilisation dans les teintures capillaires (no CAS 6417-83-0)
 3-Hydroxy-4-(4’-sulfonatonaphthylazo)naphthalène-2,7-disulfonate de trisodium
 (Acid Red 27, CI 16185) en cas d’utilisation dans les teintures capillaires
 (no CAS 915-67-3)
@@ -5985,8 +7443,9 @@ capillaires (no CAS 6535-46-2)
 Hydroxyzine*
 Hyoscyamine, ses sels et ses dérivés
 Hyoscyamus niger L., feuilles, graines, poudres et préparations
-(μ[(7,7’-Iminobis(4-hydroxy-3-[(2-hydroxy-5-(Nméthylsulphamoyl)phényl)azo)naphtalène-2-sulfonato)](6-)])dicuprate(2-) et ses sels,
-en cas d’utilisation dans des produits de teinture capillaire
+(μ[(7,7’-Iminobis(4-hydroxy-3-[(2-hydroxy-5-(N-méthylsulphamoyl)
+phényl)azo)naphtalène-2-sulfonato)](6-)])dicuprate(2-) et ses sels, en cas d’utilisation
+dans des produits de teinture capillaire
 Impératorine, 9-(3-méthyl-2-butényloxy)-7H-furo[3,2-g][1]benzopyrane-7-one
 (amidine)
 3H-Indolium, 2-(2-[(2,4-diméthoxyphényl)amino)éthényl)-1,3,3-triméthyl- et ses sels,
@@ -5996,8 +7455,8 @@ sels, en cas d’utilisation dans des produits de teinture capillaire
 Inproquone*
 Iode élémentaire et composés iodés, à l’exception des substances énumérées aux
 annexes 2 et 3
-Iodothymol, (diiodo-6,6 bithymol)
 
+1215.
 1316.
 1320.
 1326.
@@ -6021,9 +7480,8 @@ Iodothymol, (diiodo-6,6 bithymol)
 1272.
 152.
 213.
-361.
 
-72
+96
 
 Cosmétiques
 
@@ -6033,8 +7491,10 @@ no
 
 Substance
 
+361.
 1358.
 
+Iodothymol, (diiodo-6,6 bithymol)
 1,3-Isobenzofurannedione, 1,3,-produits de réaction avec la méthylquinoléine et la
 quinoléine (Solvent Yellow 33, CI 47000) (no CAS 8003-22-3) en cas d’utilisation
 comme substance dans les teintures capillaires
@@ -6059,6 +7519,9 @@ Maléate de diéthyle, en cas d’utilisation comme ingrédient de parfum
 (no CAS 141-05-9)
 Maléate de pyridine, (maléate de pyrianisamine)
 Mannomustine* et ses sels
+Matières de catégorie 1 et matières de catégorie 2, telles que définies aux art. 4 et 5 de
+l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux
+(OESPA)17
 Mécamylamine*
 Méféclorazine* et ses sels
 Méphésine*
@@ -6072,11 +7535,6 @@ Météthohéptazine* et ses sels
 Metformine* et ses sels
 Métheptazine* et ses sels
 Méthocarbamol*
-Méthotrexate*
-7-Méthoxycoumarine, en cas d’utilisation comme ingrédient de parfum
-(no CAS 531-59-9)
-N-(2-methoxyethyl)-p-phénylenediamine et son sel HCl, en cas d’utilisation dans des
-produits de teinture capillaire (no CAS 72584-59-9)
 
 52.
 198.
@@ -6096,6 +7554,7 @@ produits de teinture capillaire (no CAS 72584-59-9)
 426.
 346.
 89.
+419.
 229.
 141.
 322.
@@ -6109,11 +7568,11 @@ produits de teinture capillaire (no CAS 72584-59-9)
 147.
 174.
 205.
-6.
-442.
-1226.
+17
 
-73
+RS 916.441.22
+
+97
 
 817.023.31
 
@@ -6123,8 +7582,14 @@ no
 
 Substance
 
-1216.
+6.
+442.
 
+Méthotrexate*
+7-Méthoxycoumarine, en cas d’utilisation comme ingrédient de parfum
+(no CAS 531-59-9)
+N-(2-methoxyethyl)-p-phénylenediamine et son sel HCl, en cas d’utilisation dans des
+produits de teinture capillaire (no CAS 72584-59-9)
 2-Méthoxyméthyl-p-aminophenol et son sel HCl, en cas d’utilisation dans des
 produits de teinture capillaire (no CAS 29785-47-5)
 2-Méthoxy-4-nitrophénol (4-nitroguaiacol) et ses sels, en cas d’utilisation dans des
@@ -6167,12 +7632,9 @@ Méthylphénidate* et ses sels
 (Basic Brown no 4) et ses sels, en cas d’utilisation dans des produits de teinture
 capillaire (no CAS 4482-25-1)
 Méthyl-2 m-phénylènediamine
-Méthylsulfate de poldine*
-1-Méthyl-2,4,5-trihydroxybenzène et ses sels, en cas d’utilisation dans des produits de
-teinture capillaire (no CAS 1124-09-0)
-Méthyprylone* et ses sels
-Métyrapone*
 
+1226.
+1216.
 1251.
 443.
 444.
@@ -6192,12 +7654,8 @@ Métyrapone*
 175.
 1296.
 413.
-239.
-1244.
-133.
-292.
 
-74
+98
 
 Cosmétiques
 
@@ -6207,15 +7665,14 @@ no
 
 Substance
 
-372.
-64.
-334.
-353.
-344.
-86.
-20.
-1228.
+239.
+1244.
 
+Méthylsulfate de poldine*
+1-Méthyl-2,4,5-trihydroxybenzène et ses sels, en cas d’utilisation dans des produits de
+teinture capillaire (no CAS 1124-09-0)
+Méthyprylone* et ses sels
+Métyrapone*
 Minoxidil, ses sels et ses dérivés, (1-pipéridinyl)-6 pyrimidinediamine-2,4 oxyde-3)
 Mofébutazone*
 Monochloroéthylène, (momomère chlorure de vinyle)
@@ -6254,13 +7711,17 @@ des produits de teinture capillaire (no CAS 730-40-5)
 teinture capillaire (no CAS 5131-58-8)
 2-Nitro-p-phénylènediamine et ses sels, en cas d’utilisation dans des produits de
 teinture capillaire (no CAS 5307-14-2)
-6-Nitro-2,5-pyridinediamine et ses sels, en cas d’utilisation dans des produits de
-teinture capillaire (no CAS 69825-83-8)
-Nitrosamines
-Nitrostilbènes, homologues et leurs dérivés
-Nitrosylpentacyanoferrates alcalins, (nitroprussiates)
-6-Nitro-o-toluidine (no CAS 570-24-1)
 
+133.
+292.
+372.
+64.
+334.
+353.
+344.
+86.
+20.
+1228.
 1213.
 244.
 241.
@@ -6282,13 +7743,8 @@ Nitrosylpentacyanoferrates alcalins, (nitroprussiates)
 1281.
 1282.
 1319.
-1321.
-410.
-256.
-255.
-1235.
 
-75
+99
 
 817.023.31
 
@@ -6298,8 +7754,14 @@ no
 
 Substance
 
-1324.
+1321.
 
+6-Nitro-2,5-pyridinediamine et ses sels, en cas d’utilisation dans des produits de
+teinture capillaire (no CAS 69825-83-8)
+Nitrosamines
+Nitrostilbènes, homologues et leurs dérivés
+Nitrosylpentacyanoferrates alcalins, (nitroprussiates)
+6-Nitro-o-toluidine (no CAS 570-24-1)
 3-[(2-Nitro-4-(trifluorométhyl)phényl)amino]propane-1,2-diol (HC Yellow no 6) et
 ses sels, en cas d’utilisation dans des produits de teinture capillaire (no CAS 10433300-8)
 Nitroxoline* et ses sels
@@ -6336,14 +7798,12 @@ Phénoxazine-5-ium, 3,7-bis(diéthylamino)-, et ses sels, en cas d’utilisation
 produits de teinture capillaire (no CAS 47367-75-9)
 Phenprobamate*
 Phenprocoumone*
-1-((4-Phénylazo)phénylazo)-2-naphthol (Solvent Red 23, CI 26100) en cas
-d’utilisation dans les teintures capillaires (no CAS 85-86-9)
-4-(Phénylazo)résorcinol (Solvent Orange 1, CI 11920) et ses sels, en cas d’utilisation
-dans les teintures capillaires (no CAS 218-131-9)
-Phénylbutazone*
-Phényl-4 butène-3 one-2, (benzylidèneacétone)
-m-Phénylènediamine et ses sels
 
+410.
+256.
+255.
+1235.
+1324.
 209.
 257.
 258.
@@ -6374,13 +7834,8 @@ m-Phénylènediamine et ses sels
 1275.
 71.
 273.
-1353.
-1343.
-67.
-356.
-1204.
 
-76
+100
 
 Cosmétiques
 
@@ -6390,9 +7845,15 @@ no
 
 Substance
 
-363.
-1293.
+1353.
 
+1-((4-Phénylazo)phénylazo)-2-naphthol (Solvent Red 23, CI 26100) en cas
+d’utilisation dans les teintures capillaires (no CAS 85-86-9)
+4-(Phénylazo)résorcinol (Solvent Orange 1, CI 11920) et ses sels, en cas d’utilisation
+dans les teintures capillaires (no CAS 218-131-9)
+Phénylbutazone*
+Phényl-4 butène-3 one-2, (benzylidèneacétone)
+m-Phénylènediamine et ses sels
 o-Phénylènediamine et ses sels, (diamino-1,2 benzène)
 m-Phénylènediamine, 4-(phénylazo)-, et ses sels, en cas d’utilisation dans des produits
 de teinture capillaire (no CAS 495-54-5)
@@ -6401,12 +7862,13 @@ Phosphore et phosphures métalliques
 [29H,31H-Phthalocyaninato(2-)-N29,N30,N31,N32]-cuivre (Pigment Blue 15, CI
 74160) (no CAS 147-14-8) en cas d’utilisation dans les teintures capillaires
 Phthalocyanine contenant du cuivre, polychloro- (Pigment Green 7, CI 74260)
-(n° CAS 1328-53-6) en cas d’utilisation dans les teintures capillaires
+(no CAS 1328-53-6) en cas d’utilisation dans les teintures capillaires
 [29H,31H-Phthalocyaninedisulfonato(4-)-N29,N30,N31,N32]cuprate(2-) de disodium
 (Direct Blue 86, CI 74180) (no CAS 1330-38-7) en cas d’utilisation dans les teintures
 capillaires
 Physostigma venenosum Balf.
 Phytolacca ssp. et leurs préparations
+Phytonadione, Phytomenadione (no CAS 84-80-0, 81818-54-4)
 Picrotoxine
 Pilocarpine et ses sels
 Pilocarpus jaborandi Holmes et ses préparations
@@ -6429,15 +7891,13 @@ Pyrogallol
 Pyrophosphte de tétraéthyle
 Racine d’aunée (Inula helenium), en cas d’utilisation comme ingrédient de parfum
 (no CAS 97676-35-2)
-Rauwolfia serpentina, alcaloïdes de et leurs sels
-Safrol, sauf teneurs normales dans les essences naturelles utilisées et à condition que
-la concentration ne dépasse pas 100 mg/kg dans le produit fini et 50 mg/kg dans les
-produits pour soins bucco-dentaires. Le safrol ne peut être présent dans les dentifrices
-destinés aux enfants.
-Santonine
-Schoenocaulon officinale Lind., ses graines et préparations
-Scopolamine et ses sels
 
+1343.
+67.
+356.
+1204.
+363.
+1293.
 277.
 279.
 1367.
@@ -6445,6 +7905,7 @@ Scopolamine et ses sels
 1368.
 281.
 374.
+1371.
 282.
 283.
 311.
@@ -6465,14 +7926,8 @@ Scopolamine et ses sels
 409.
 276.
 423.
-15.
-360.
 
-217.
-332.
-295.
-
-77
+101
 
 817.023.31
 
@@ -6482,8 +7937,17 @@ no
 
 Substance
 
-297.
+15.
+360.
 
+Rauwolfia serpentina, alcaloïdes de et leurs sels
+Safrol, sauf teneurs normales dans les essences naturelles utilisées et à condition que
+la concentration ne dépasse pas 100 mg/kg dans le produit fini et 50 mg/kg dans les
+produits pour soins bucco-dentaires. Le safrol ne peut être présent dans les dentifrices
+destinés aux enfants.
+Santonine
+Schoenocaulon officinale Lind., ses graines et préparations
+Scopolamine et ses sels
 Sélénium et ses composés à l’exception du disulfure de sélénium dans les conditions
 prévues à l’annexe 3.
 Sels de chrome, acide chromique et ses sels
@@ -6491,7 +7955,7 @@ Sels d’or
 Sodium hexacyclonate*
 Solanum nigrum L. et ses préparations
 Solvent Red 1 (Cl 12150), en cas d’utilisation dans des produits de teinture capillaire
-(n° CAS 1229-55-6)
+(no CAS 1229-55-6)
 Spartéine et ses sels
 Spironolactone*
 Strontium, lactate de
@@ -6505,7 +7969,7 @@ Stupéfiants: toute substance énumérée aux tableaux I et II de la Convention 
 les stupéfiants signée à New York le 30 mars 1961; excepté le chanvre et les produits
 dérivés du chanvre, à condition que, le cas échéant, la teneur en THC
 (Δ-9-tétrahydrocannabinol) dans le produit fini soit inférieure à 50 mg/kg
-Substances radioactives14
+Substances radioactives18
 Sulfinpyrazone*
 Sulfonamides, (p-amino benzènesulfonamide) et ses dérivés obtenus par substitution
 d’un ou de plusieurs atomes d’hydrogène liés à l’un des deux atomes d’azote et leurs
@@ -6518,14 +7982,11 @@ Tétrabénazine* et ses sels
 Tétrabromosalicylanilides
 Tétracaïne* et ses sels
 Tétrachloro-2,3,7,8 dibenzo-p-dioxine
-Tétrachloroéthylène
-Tétrachlorosalicylanilides
-Tétrachlorure de carbone
-Tétrahydro-6-nitroquinoxaline et ses sels (no CAS 158006-54-3, 41959-35-7)
-Tétrahydrozoline et ses sels
-2’,4’,5’,7’-Tétraiodofluorescéine (no CAS 15905-32-5), son sel disodique (Acid Red
-51, CI 45430) (no CAS 16423-68-0) et son sel d’aluminium (Pigment Red 172 Aluminium lake) (no CAS 12227-78-0) en cas d’utilisation dans les teintures capillaires
 
+217.
+332.
+295.
+297.
 97.
 296.
 114.
@@ -6553,16 +8014,9 @@ Tétrahydrozoline et ses sels
 350.
 63.
 367.
-314.
-348.
-315.
-1240.
-394.
-1337.
+18
 
-14
-
-78
+102
 
 Au sens de l’O du 22 juin 1994 sur la radioprotection (RS 814.501).
 
@@ -6574,18 +8028,20 @@ no
 
 Substance
 
-265.
-316.
-280.
-317.
-306.
-318.
-233.
-207.
-310.
-321.
-419.
+314.
+348.
+315.
+1240.
+394.
+1337.
 
+Tétrachloroéthylène
+Tétrachlorosalicylanilides
+Tétrachlorure de carbone
+Tétrahydro-6-nitroquinoxaline et ses sels (no CAS 158006-54-3, 41959-35-7)
+Tétrahydrozoline et ses sels
+2’,4’,5’,7’-Tétraiodofluorescéine (no CAS 15905-32-5), son sel disodique (Acid Red
+51, CI 45430) (no CAS 16423-68-0) et son sel d’aluminium (Pigment Red 172 Aluminium lake) (no CAS 12227-78-0) en cas d’utilisation dans les teintures capillaires
 Tétranitrate de pentaérythrityle*
 Tétraphosphate d’hexaéthyle
 Thalidomide* et ses sels
@@ -6596,15 +8052,12 @@ Thiamazol*
 Thioporan, (méthylthio-1 bis(hydroxy-4 coumarinyl-3)-3,3 propane)
 Thiotépa*
 Thiourée et ses dérivés
-Matières de catégorie 1 et matières de catégorie 2, telles que définies aux art. 4 et 5 de
-l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux
-(OESPA)15
 Tolboxane*
 Tolbutamide*
 Toluène-3,4-diamine et ses sels, en cas d’utilisation dans des produits de teinture
 capillaire (no CAS 496-72-0)
 m-Toluylènediamine et ses sels, (diamino-2,4 toluène)
-1,4-bis(p-Tolylamino)anthraquinone (Solvent Green 3, CI 61565) (n° CAS 128-80-3)
+1,4-bis(p-Tolylamino)anthraquinone (Solvent Green 3, CI 61565) (no CAS 128-80-3)
 en cas d’utilisation dans les teintures capillaires
 Tosylate de brétylium*
 Tranylcypromine* et ses sels
@@ -6624,11 +8077,17 @@ Bis-(Triméthylammonio)-1,5 pentane (sels de, dont bromure de pentaméthonium*)
 3,6,10-Triméthyl-3,5,9-undécatrièn-2-one, en cas d’utilisation comme ingrédient de
 parfum (no CAS 1117-41-5)
 Triparanol*
-Tripélennamine, (pyribenzamine)
-N1-(Tris(hydroxyméthyl)]méthyl-4-nitro-1,2-phénylènediamine (HC Yellow no 3) et
-ses sels, en cas d’utilisation dans des produits de teinture capillaire
-(no CAS 56932-45-7)
 
+265.
+316.
+280.
+317.
+306.
+318.
+233.
+207.
+310.
+321.
 177.
 65.
 1313.
@@ -6650,14 +8109,8 @@ ses sels, en cas d’utilisation dans des produits de teinture capillaire
 120.
 449.
 92.
-347.
-1286.
 
-15
-
-RS 916.441.22
-
-79
+103
 
 817.023.31
 
@@ -6667,17 +8120,19 @@ no
 
 Substance
 
-27.
-330.
-215.
-323.
+347.
+1286.
 
+Tripélennamine, (pyribenzamine)
+N1-(Tris(hydroxyméthyl)]méthyl-4-nitro-1,2-phénylènediamine (HC Yellow no 3) et
+ses sels, en cas d’utilisation dans des produits de teinture capillaire
+(no CAS 56932-45-7)
 Tuaminoheptane*, ses isomères et ses sels
 Urginea scilla Stern et ses préparations
 Urogoga ipecacuanha Baill. et espèces apparentées, racines et leurs préparations
 Vaccins, toxines ou sérums mentionnés en annexe à la deuxième directive du Conseil
 du 20 mai 1975, concernant le rapprochement des dispositions législatives,
-réglementaires et administratives relatives aux spécialités pharmaceutiques16
+réglementaires et administratives relatives aux spécialités pharmaceutiques19
 Valnoctamide*
 Vératrine et ses sels
 Veratrum ssp. et leurs préparations
@@ -6687,10 +8142,14 @@ Xanthates alcalins et alkylxanthates
 Xanthinol, (Dihydroxy-2,6-méthyl-4-aza-4-hexyl)-7-théophylline
 Xylométazoline* et ses sels
 Yohimbine et ses sels
-Zirconium et ses combinaisons, à l’exception des complexes mentionnés à l’annexe 2
-et des laques, pigments ou sels de zirconium aux conditions prévues à l’annexe 1
+Zirconium et ses combinaisons, à l’exception des complexes mentionnés à l’annexe 3
+et des laques, pigments ou sels de zirconium aux conditions prévues à l’annexe 2
 Zoxazolamine*
 
+27.
+330.
+215.
+323.
 184.
 331.
 333.
@@ -6709,12 +8168,12 @@ International Nonproprietary Names (INN) for
 pharmaceutical products, Lists 1 à 33 of proposed INN», publié par l’Organisation
 mondiale de la santé, Genève, août 1975, sont pourvues d’un astérisque.
 
-16
+19
 
-J.O. L 147 du 9.6.1975, p. 13; cette directive peut être consultée à l’Office fédéral de la
+JO L 147 du 9.6.1975, p. 13; cette directive peut être consultée à l’Office fédéral de la
 santé publique ou commandée à l’OFCL, Vente des publications fédérales, 3003 Berne.
 
-80
+104
 
 Cosmétiques
 
@@ -6725,7 +8184,7 @@ Annexe 5
 Pictogramme à utiliser pour indiquer la durée de conservation
 après l’ouverture
 
-81
+105
 
 817.023.31
 
@@ -6738,4 +8197,4 @@ Pictogramme à utiliser pour indiquer que la composition
 ou les précautions d’emploi figurent sur une notice d’emballage
 ou à tout autre endroit accessible au consommateur
 
-82
+106
