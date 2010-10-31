@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20101001-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel traffico con partner di libero scambio
 632.319
 
 (Ordinanza sul libero scambio 2)1
-del 27 giugno 1995 (Stato 1° ottobre 2010)
+del 27 giugno 1995 (Stato 1° novembre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure
@@ -59,9 +59,10 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007
 (RU 2007 3483).
 6
 Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095). Per gli Stati membri
-del Consiglio di cooperazione degli Stati Arabi del Golfo, per la Colombia e per l’Albania
-(n. III cpv. 2), l’entrata in vigore sarà determinata più tardi.
+(RU 2010 2669), dal 1° ott. 2010 per la Serbia (RU 2010 4095) e dal 1° nov. 2010 per
+l'Albania (RU 2010 4609). Per gli Stati membri del Consiglio di cooperazione degli Stati
+Arabi del Golfo e per la Colombia (n. III cpv. 2), l’entrata in vigore sarà determinata più
+tardi.
 7
 Unione doganale dell’Africa australe: Botswana, Lesotho, Namibia, Sudafrica, Swaziland.
 8
@@ -332,12 +333,12 @@ Repubblica di Croazia (art. 3–7), e Accordo in forma di scambio di lettere
 33
 34
 35
-36
 
 Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095). Per gli Stati membri
-del Consiglio di cooperazione degli Stati Arabi del Golfo, per la Colombia e l’Albania
-(n. III cpv. 2), l’entrata in vigore sarà determinata più tardi.
+(RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095) e dal 1° nov. 2010 per
+l'Albania (RU 2010 4609). Per gli Stati membri del Consiglio di cooperazione degli Stati
+Arabi del Golfo e per la Colombia (n. III cpv. 2), l’entrata in vigore sarà determinata più
+tardi.
 RS 0.632.317.631
 RS 0.632.314.491
 RS 0.632.313.141
@@ -346,7 +347,6 @@ RS 0.632.316.251
 RS 0.632.315.201.1
 RS 0.632.315.631.1
 RS 0.632.315.631.11
-RS 0.632.312.911
 
 5
 
@@ -409,6 +409,7 @@ Confederazione Svizzera e la Repubblica araba d’Egitto relativo al commercio d
 Accordo di libero scambio del 26 gennaio 200847 tra gli Stati dell’AELS e il
 Canada (art. 2–11), e Accordo agricolo del 26 gennaio 200848 tra la Confederazione Svizzera e il Canada;
 
+36
 37
 38
 39
@@ -420,10 +421,10 @@ Canada (art. 2–11), e Accordo agricolo del 26 gennaio 200848 tra la Confederaz
 45
 46
 47
-48
 
 6
 
+RS 0.632.312.911
 RS 0.632.314.671
 RS 0.632.316.891.1
 RS 0.632.316.891.11
@@ -435,7 +436,6 @@ RS 0.632.311.181
 RS 0.632.311.181.1
 RS 0.632.313.211
 RS 0.632.312.32
-RS 0.632.312.321
 
 Ordinanza sul libero scambio 2
 
@@ -472,6 +472,7 @@ Accordo di libero scambio del 17 dicembre 200956 tra gli Stati dell’AELS e
 la Repubblica di Serbia (art. 2–10), e Accordo agricolo del 17 dicembre
 200957 tra la Confederazione Svizzera e la Repubblica di Serbia.
 
+48
 49
 50
 51
@@ -482,13 +483,14 @@ la Repubblica di Serbia (art. 2–10), e Accordo agricolo del 17 dicembre
 56
 57
 
+RS 0.632.312.321
 RS 0.946.294.632
 RS 0.632.312.741; FF 2009 6323
 RS 0.632.312.741.1; FF 2009 6323
 RS 0.632.312.631; FF 2009 1933
 RS 0.632.312.631.1; FF 2009 1933
-RS 0.632.311.231; FF 2010 517
-RS 0.632.311.231.1; FF 2010 517
+RS 0.632.311.231
+RS 0.632.311.231.1
 RS 0.632.316.821
 RS 0.632.316.821.1
 
@@ -551,9 +553,9 @@ Allegato 258
 
 632.319
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669) e dal 1° ott. 2010 per la Serbia (RU 2010 4095). Per gli
-Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo, per la Colombia e per l’Albania (n. III cpv. 2), l’entrata in vigore sarà determinata più
-tardi.
+Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669), dal 1° ott. 2010 per la Serbia (RU 2010 4095) e dal 1°
+nov. 2010 per l'Albania (RU 2010 4609). Per gli Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo e per la Colombia (n. III cpv. 2),
+l’entrata in vigore sarà determinata più tardi.
 
 92 20
 0104. 10 10
@@ -4166,6 +4168,17 @@ Contingenti doganali; disposizioni particolari
 
 632.319
 
+esente
+
+esente
+
+1302. 11 00
+12 00
+
+13 00
+
+19 00
+
 42
 
 20 21/20 29
@@ -4178,10 +4191,6 @@ esente
 esente
 
 esente
-esente
-
-esente
-
 esente
 
 MA
@@ -4220,7 +4229,7 @@ esente
 esente
 esente
 
-19 00
+esente
 
 JO
 SG
@@ -4228,11 +4237,14 @@ SG
 esente
 esente
 
-esente
+1213. 00 10
+1214. 10 90
+90 90
+1301. 20 00
+90 10
+90 80
 
 TR, MA, TN
-
-esente
 
 Aliq. normale meno
 
@@ -4240,17 +4252,7 @@ Aliquota preferenziale Paesi beneficianti (Codice ISO 2 o sigla)
 
 applicabile
 
-13 00
-
-1302. 11 00
-12 00
-
-1213. 00 10
-1214. 10 90
-90 90
-1301. 20 00
-90 10
-90 80
+esente
 
 99 99
 
