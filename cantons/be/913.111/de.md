@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100936/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/100941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -248,8 +248,8 @@ Art. 21
 Beschlussfassung bei nicht körperschaftlich organisierten Personen
 1 Nach Abschluss der Vorarbeiten werden die Stimmberechtigten durch die Gemeinde nach Absprache
 
-mit der zuständigen Stelle mit eingeschriebenem Brief und durch einmalige Veröffentlichung im
-Amtsanzeiger zur Abstimmungsversammlung eingeladen.
+mit der zuständigen Stelle mit eingeschriebenem Brief und durch einmalige Veröffentlichung im amtlichen
+Anzeiger [Fassung vom 25. 8. 2010] zur Abstimmungsversammlung eingeladen.
 2 Die Versammlungsleitung wird durch den Gemeinderat bestimmt. Bei grossen, sich über mehrere
 
 Gemeinden erstreckenden Perimetern können die Genossenschaftsversammlungen sektionsweise
@@ -657,9 +657,9 @@ Auflageort ungeeignet oder berührt das Beizugsgebiet mehrere Gemeinden, so best
 Stelle, nach Anhören der Gemeinden, wo aufzulegen ist.
 3 Die Auflage ist für die Gründung des Unternehmens vom Gemeinderat und in den übrigen Fällen vom
 
-Vorstand im Amtsanzeiger oder auf andere ortsübliche Weise bekanntzumachen mit dem Hinweis, dass
-Einsprachen während der Auflagefrist von 30 Tagen schriftlich mit Begründung bei der
-Gemeindeschreiberei einzureichen sind.
+Vorstand im amtlichen Anzeiger bekannt zu machen mit dem Hinweis, dass Einsprachen während der
+Auflagefrist von 30 Tagen schriftlich mit Begründung bei der Gemeindeschreiberei einzureichen sind.
+[Fassung vom 25. 8. 2010]
 4 Bei Unternehmen, die der Umweltverträglichkeitsprüfung unterliegen, ist in jedem Fall zusätzlich der
 
 Umweltverträglichkeitsbericht und der Bericht des Amts für Umweltkoordination und Energie [Fassung vom
@@ -724,3 +724,5 @@ BAG 99–20, in Kraft am 1. 1. 1999
 Kraft am 1. 1. 2006
 25.10.2006 V
 BAG 06–122, in Kraft am 1. 1. 2007
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010

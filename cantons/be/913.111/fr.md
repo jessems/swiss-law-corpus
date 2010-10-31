@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100936/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/100941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -653,12 +653,12 @@ inapproprié comme lieu de mise à l'enquête ou que le périmètre touche plusi
 compétent décide du lieu de la mise à l'enquête après avoir entendu les communes.
 3 La mise à l'enquête est publiée, pour le lancement du projet par le conseil communal, et dans les autres
 
-cas par le comité, dans la feuille officielle d'avis ou selon l'usage local; elle mentionne que les oppositions
-doivent être motivées et déposées par écrit au secrétariat communal durant le délai de mise à l'enquête de
-30 jours.
+cas par le comité, dans la feuille officielle d'avis; elle mentionne que les oppositions doivent être motivées
+et déposées par écrit au secrétariat communal durant le délai de mise à l'enquête de 30 jours. [Teneur du
+25. 8. 2010]
 4 Pour les projets nécessitant une étude d'impact sur l'environnement, le rapport d'impact sur
 
-l'environnement et le rapport de l’Office de la coordination environnementale et de l’énergie [Teneur du 26.
+l'environnement et le rapport de l'Office de la coordination environnementale et de l'énergie [Teneur du 26.
 10. 2005] sont également mis à l'enquête publique.
 Art. 52
 Oppositions
@@ -716,8 +716,10 @@ Modifications
 27.1.1999 O
 ROB 99–20; en vigueur dès le 1. 1. 1999
 26.10.2005 O
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 25.10.2006 O
 ROB 06–122; O sur l'adaptation d'ordonnances aux nouvelles législations sur les avocats et les avocates;
 en vigueur dès le 1. 1. 2007
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
