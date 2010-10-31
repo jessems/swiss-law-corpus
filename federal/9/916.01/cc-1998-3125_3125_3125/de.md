@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101001-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Oktober 2010)
+vom 7. Dezember 1998 (Stand am 1. November 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -1227,8 +1227,9 @@ Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni
 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007
 (AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der
 V vom 6. Mai 2009 (AS 2009 2585), Ziff. I der V des EVD vom 18. Juni 2009
-(AS 2009 3141), vom 21. Juni 2010 (AS 2010 2851 2855) und Ziff. I der V des BLW
-vom 23. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 4435).
+(AS 2009 3141), vom 21. Juni 2010 (AS 2010 2851), Ziff. I der V des BLW vom
+23. Sept. 2010 (AS 2010 4435) und Ziff. I der V des EVD vom 22. Okt. 2010, in Kraft
+seit 1. Nov. 2010 (AS 2010 4933).
 
 20
 
@@ -4235,17 +4236,17 @@ je 100 kg brutto
 18.70
 18.70
 0.00
-1.10
+0.50
 61.00
-1.50
-3.20
-5.40
+0.60
+1.30
+5.20
 61.00
-3.20
+1.30
 0.00
 0.00
 0.00
-1.50
+0.60
 18.70
 18.70
 0.00
