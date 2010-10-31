@@ -4,8 +4,8 @@ sr: "817.022.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
 title: "Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln"
 lang: "de"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20090525-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nützlicher Stoffe zu Lebensmitteln
 
 817.022.32
 
-vom 23. November 2005 (Stand am 25. Mai 2009)
+vom 23. November 2005 (Stand am 1. November 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 18 Absatz 2 der Lebensmittel- und
@@ -42,8 +42,8 @@ gesundheit dürfen Lebensmitteln die in Anhang 1 aufgeführten Vitamine, Mineral
 2 Zulässig sind Verbindungen von Vitaminen, Mineralstoffen und sonstigen Stoffen
 
 nach Anhang 2.
-3 Der Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen zu Lebensmitteln
 
+3 Der Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen zu Lebensmitteln
 nach Anhang 4 ist verboten.
 4 Vorbehalten bleiben die Bestimmungen zu den einzelnen Lebensmitteln.
 
@@ -87,13 +87,16 @@ Zusätze zu Speisesalz und Trinkwasser
 1 Dem Speisesalz dürfen Fluoride, Jodide oder Jodate zugesetzt werden, soweit dies
 
 aus Gründen der Volksgesundheit angezeigt ist.
+
 2 Speisesalz, dem Fluoride, Jodide oder Jodate zugesetzt worden sind, muss pro kg
 
 250 mg Fluorid, berechnet als Fluor, oder 20–30 mg Jodid oder Jodat, berechnet als
 Jod, enthalten.
+
 3 Dem Trinkwasser dürfen Fluoride zugesetzt werden, soweit dies aus Gründen der
 
 Volksgesundheit angezeigt ist.
+
 4 Trinkwasser, dem Fluoride zugesetzt worden sind, darf pro Liter höchstens 1 mg
 
 Fluorid, berechnet als Fluor, enthalten.
@@ -101,9 +104,10 @@ Art. 6
 
 Kennzeichnung
 
-1 Auf den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu einem Le-
+1 Auf den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu einem Lebens-
 
-bensmittel ist im Verzeichnis der Zutaten des Lebensmittels hinzuweisen.
+mittel ist im Verzeichnis der Zutaten des Lebensmittels hinzuweisen.
+
 1bis Werden einem Lebensmittel Vitamine, Mineralstoffe oder sonstige Stoffe zuge-
 
 setzt so ist eine Nährwertkennzeichnung nach den Artikeln 22–29 der Verordnung
@@ -112,14 +116,17 @@ Lebensmitteln obligatorisch. Davon ausgenommen ist die Verwendung von iodiertem 
 2 Der aufgeführte Vitamingehalt darf auch bei einer Überdosierung nach Artikel 4
 
 nicht grösser sein als die empfohlene Tagesdosis in der Tagesration.7
+
 3 Bei Ergänzungsnahrungen und Nahrungsergänzungsmitteln ist der Vitamingehalt
 
 am Ende der Haltbarkeitsfrist anzugeben.8
-4 Iodiertes oder fluoridiertes Speisesalz muss als «iodiertes Speisesalz/Kochsalz/
+4 Iodiertes
 
+oder fluoridiertes Speisesalz muss als «iodiertes Speisesalz/Kochsalz/
 Salz» oder «Speisesalz/Kochsalz/Salz iodiert» beziehungsweise als «fluoridiertes
 Speisesalz/Kochsalz/Salz» oder «Speisesalz/Kochsalz/Salz fluoridiert» bezeichnet
 werden.9
+
 5 Bei Speisesalz sind folgende Hinweise zulässig:
 
 5
@@ -156,14 +163,13 @@ Bewilligung von Stoffen im Einzelfall
 
 Anhang 1 aufgeführten Stoffen weitere essenzielle oder physiologisch nützliche
 Stoffe bewilligen.
-2 Es prüft die gesundheitliche Unbedenklichkeit, die Zweckmässigkeit, die Kenn-
-
-zeichnung sowie die Anpreisung der betreffenden Zusätze.
+2 Es prüft die gesundheitliche Unbedenklichkeit, die Zweckmässigkeit, die Kennzeichnung sowie die Anpreisung der betreffenden Zusätze.
 3 Für das Bewilligungsverfahren, die Befristung und den Widerruf der Bewilligun-
 
 gen gelten die Artikel 5 Absätze 3 und 4 und Artikel 6 Absätze 1, 2 und 4 LGV
 sinngemäss.
 Art. 810 Anpassung der Anhänge
+
 Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
 Schweiz an. Es berücksichtigt dabei die Entscheidungen der European Food Safety
 Authority (EFSA).
@@ -198,7 +204,21 @@ AS 2009 2305
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 113
+Übergangsbestimmung zur Änderung vom 12. Oktober 201013
+Lebensmittel, die der Änderung vom 12. Oktober 2010 dieser Verordnung nicht
+entsprechen, dürfen noch bis zum 31. Oktober 2012 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und abgegeben werden.
+
+13
+
+4
+
+AS 2010 4659
+
+817.022.32
+
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
+
+Anhang 114
 (Art. 2 Abs. 1 und Art. 3)
 
 Zulässige Vitamine, Mineralstoffe und sonstige Stoffe
@@ -251,58 +271,35 @@ Kupfer
 Mangan
 Chrom
 Molybdän
-Fluorid
 
-800 mg
-700 mg
-14 mg
-375 mg
-10 mg
-150 μg
-55 μg
-1 mg
-2 mg
-40 μg
-50 μg
-3,5 mg
-
-13
-
-4
-
-Fassung gemäss Ziff. I der V des BAG vom 27. April 2009, in Kraft seit 25. Mai 2009
-(AS 2009 2305).
-
-817.022.32
-
-Zusatz essenzieller oder physiologisch nützlicher Stoffe
-
-Stoff
-
-Für Erwachsene
-empfohlene Tagesdosis
-
-Kalium
-Chlorid
-
-2000
 800
+700
+14
+375
+10
+150
+55
+1
+2
+40
+50
 
-Sonstige Stoffe
-Fettsäuren:
-Linolsäure
-Alpha-Linolensäure
-Omega-3-Fettsäuren
-Summe von Eicosapentaensäure und
-Docosahexaensäure (EPA + DHA)
+14
 
 mg
 mg
+mg
+mg
+mg
+μg
+μg
+mg
+mg
+μg
+μg
 
-6,0 g
-1,2 g
-1,7 g
-0,5 g
+Fassung gemäss Ziff. I der V des BAG vom 12. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4659).
 
 5
 
@@ -310,7 +307,40 @@ mg
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 214
+Stoff
+
+Für Erwachsene
+empfohlene Tagesdosis
+
+Fluorid
+Kalium
+Chlorid
+
+3,5 mg
+2000 mg
+800 mg
+
+Sonstige Stoffe
+Fettsäuren:
+mehrfachungesättigte Fettsäuren (n-6)
+Alpha-Linolensäure (n-3)
+Summe von Eicosapentaensäure und
+Docosahexaensäure (EPA + DHA) (n-3)
+
+6
+
+10
+2
+250
+
+g
+g
+mg
+
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
+
+817.022.32
+Anhang 215
 (Art. 2 Abs. 2)
 
 Zulässige Verbindungen der Vitamine, Mineralstoffe
@@ -332,6 +362,7 @@ DL-alpha-Tocopherylacetat
 D-alpha-Tocopherylsäuresuccinat
 Vitamin K
 Phyllochinon (Phytomenadion)
+Menachinon16
 Vitamin B1
 Thiaminhydrochlorid
 Thiaminmononitrat
@@ -341,17 +372,16 @@ Riboflavin-5’-phosphat-Natrium
 Niacin
 Nicotinsäure
 Nicotinamid
+15
+16
 
-14
+Fassung gemäss Ziff. I der V des BAG vom 12. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4659).
+Menachion kommt in erster Linie als Menachion-7 und in geringerem Masse als Menachion-6 vor
 
-6
-
-Fassung gemäss Ziff. III Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1049).
-
-Zusatz essenzieller oder physiologisch nützlicher Stoffe
+7
 
 817.022.32
-
 Pantothensäure
 Kalzium-D-pantothenat
 Natrium-D-pantothenat
@@ -362,6 +392,7 @@ Pyridoxin-5’-phosphat
 Pyridoxindipalmitat
 Folsäure
 Pteroylglutaminsäure
+Calcium-L-methylfolat
 Vitamin B12
 Cyanocobalamin
 Hydroxocobalamin
@@ -375,73 +406,131 @@ Kalium-L-ascorbat
 L-Ascorbyl-6-palmitat
 
 Kategorie 2: Mineralstoffe
-Kalzium
-Carbonat
-Chlorid
-Salze der Zitronensäure
-Gluconat
-Glycerophosphat
-Laktat
-Salze der Orthophosphorsäure
-Hydroxid
-Oxid
-Sulfat
+Bor
+Borsäure
+Natriumborat
+Chrom
+Chrom(III)-chlorid und sein Hexahydrat
+Chrom(III)-sulfat und sein Hexahydrat
+Fluor
+Natriumfluorid
+Kaliumfluorid
 
-7
+8
+
+Lebensmittel und Gebrauchsgegenstände
+
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
+
+817.022.32
+
+Kalium
+Kaliumbicarbonat
+Kaliumcarbonat
+Kaliumchlorid
+Kaliumcitrat
+Kaliumgluconat
+Kaliumglycerophosphat
+Kaliumlactat
+Kaliumhydroxid
+Kaliumsalze der Orthophosphorsäure
+Kalzium
+Kalziumcarbonat
+Kalziumchlorid
+Kalziumcitratmalat
+Kalziumsalze der Zitronensäure
+Kalziumgluconat
+Kalziumglycerophosphat
+Kalziumlaktat
+Kalziumsalze der Orthophosphorsäure
+Kalziumhydroxid
+Kalziummalat
+Kalziumoxid
+Kalziumsulfat
+Magnesium
+Magnesiumacetat
+Magnesiumcarbonat
+Magnesiumchlorid
+Magnesiumsalze der Zitronensäure
+Magnesiumgluconat
+Magnesiumglycerophosphat
+Magnesiumsalze der Orthophosphorsäure
+Magnesiumlaktat
+Magnesiumhydroxid
+Magnesiumoxid
+Magnesiumkaliumcitrat
+Magnesiumsulfat
+Molybdän
+Ammoniummolybdat (Molybdän [VI])
+Natriummolybdat (Molybdän [VI])
+
+9
 
 817.022.32
 
 Lebensmittel und Gebrauchsgegenstände
 
-Magnesium
-Acetat
-Carbonat
-Chlorid
-Salze der Zitronensäure
-Gluconat
-Glycerophosphat
-Salze der Orthophosphorsäure
-Laktat
-Hydroxid
-Oxid
-Sulfat
 Eisen
+Eisenbisglycinat
 Eisencarbonat
 Eisencitrat
 Eisenammoniumcitrat
 Eisengluconat
-Eisenfumarat
+Fumarat
 Eisennatriumdiphosphat
 Eisenlaktat
 Eisensulfat
 Eisendiphosphat (Eisenpyrophosphat)
 Eisensaccharat
-elementares Eisen (Carbonyl + elektrolytisch + wasserstoffreduziert)
+elementares Eisen (elektrolytisch, carbonyl- oder wasserstoffreduziert)
 Iod
 Kaliumiodid
 Kaliumiodat
 Natriumiodid
 Natriumiodat
-Zink
-Acetat
-Chlorid
-Citrat
-Gluconat
-Laktat
-Oxid
-Carbonat
-Sulfat
+Kupfer
+Kupfercarbonat
+Kupfercitrat
+Kupfergluconat
+Kupfersulfat
+Kupferlysinkomplex
+Mangan
+Mangancarbonat
+Manganchlorid
+Mangancitrat
+Mangangluconat
+Manganglycerophosphat
+Mangansulfat
+Natrium
+Natriumbicarbonat
+Natriumcarbonat
+Natriumcitrat
+Natriumgluconat
+Natriumlactat
+Natriumhydroxid
+Natriumsalze der Orthophosphorsäure
 
-8
+10
 
 Zusatz essenzieller oder physiologisch nützlicher Stoffe
 
 817.022.32
 
 Selen
+Selenhefe17
 Natriumselenat
 Natriumhydrogenselenit
 Natriumselenit
+Zink
+Zinkacetat
+Zinkbisglycinat
+Zinkchlorid
+Zinkcitrat
+Zinkcarbonat
+Zinkgluconat
+Zinklaktat
+Zinkoxid
+Zinksulfat
 
 Kategorie 3: Sonstige Stoffe
 Fettsäuren
@@ -449,7 +538,15 @@ Pflanzenöle
 Fischöle
 Algenöle
 
-9
+17
+
+In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten von Selenhefe, die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die
+in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und
+85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen einschliesslich Selencystein darf 10 % des gesamten Selenextraktes nicht
+überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten
+Selenextrakts nicht überschreiten.
+
+11
 
 817.022.32
 
@@ -496,7 +593,7 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 30
 10
 
-10
+12
 
 30
 100
@@ -519,7 +616,7 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 Zusatz essenzieller oder physiologisch nützlicher Stoffe
 
 817.022.32
-Anhang 415
+Anhang 418
 (Art. 2 Abs. 3)
 
 Liste der Lebensmittel, denen keine Vitamine, Mineralstoffe
@@ -527,7 +624,7 @@ oder sonstige Stoffe zugesetzt werden dürfen
 Folgenden Lebensmitteln dürfen keine Vitamine, Mineralstoffe oder sonstige Stoffe
 zugesetzt werden:
 
-15
+18
 
 1.
 
@@ -539,10 +636,10 @@ Getränken mit einem Alkoholgehalt von mehr als 1,2 % vol.
 
 Eingefügt durch Ziff. III Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1049).
 
-11
+13
 
 817.022.32
 
-12
+14
 
 Lebensmittel und Gebrauchsgegenstände
