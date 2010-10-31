@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101001-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er octobre 2010)
+du 16 mars 2007 (Etat le 1er novembre 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -255,7 +255,6 @@ C
 AF
 AG
 AI
-AL
 AM
 AN
 AO
@@ -277,7 +276,6 @@ BR
 Afghanistan
 Antigua-et-Barbuda
 Anguilla
-Albanie
 Arménie
 Antilles néerlandaises
 Angola
@@ -317,9 +315,11 @@ tarif des douanes suisses ne sont pas
 applicables aux marchandises originaires de ce pays. Les droits de douane
 préférentiels de la position 1701 du
 tarif des douanes suisses (sucres de
+canne ou de betterave et saccharose
 
 Nouvelle teneur selon le ch. II al. 1 de l'O du 25 mars 2009 (RO 2009 1149). Mise à jour
-selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4097).
+selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4097
+4609).
 
 5
 
@@ -327,18 +327,6 @@ selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2
 
 A
 
-Régime tarifaire en faveur des pays en voie de développement
-
-B
-
-C
-
-D E
-
-canne ou de betterave et saccharose
-chimiquement pur, à l’état solide) ne
-sont pas applicables aux marchandises
-originaires de ce pays.
 BT
 BV
 BY
@@ -362,7 +350,12 @@ DZ
 EC
 EH
 ER
+ET
 6
+
+Régime tarifaire en faveur des pays en voie de développement
+
+B
 
 Bhoutan
 Ile Bouvet
@@ -389,6 +382,15 @@ Algérie
 Equateur
 Sahara occidental
 Erythrée
+Ethiopie
+
+C
+
+D E
+
+chimiquement pur, à l’état solide) ne
+sont pas applicables aux marchandises
+originaires de ce pays.
 
 X
 
@@ -425,6 +427,7 @@ X
 X
 
 X
+X
 
 X
 
@@ -436,9 +439,6 @@ A
 
 B
 
-C
-
-ET
 FJ
 FM
 GA
@@ -451,7 +451,6 @@ GN
 GQ
 GS
 
-Ethiopie
 Iles Fidji
 Micronésie
 Gabon
@@ -485,8 +484,6 @@ Comores
 Saint-Kitts-et-Nevis
 Corée du Nord
 
-X
-
 GT
 GU
 GW
@@ -506,6 +503,8 @@ KI
 KM
 KN
 KP
+
+C
 
 D E
 
@@ -543,6 +542,7 @@ habutaï, honan, shantung, corah et
 tissus similaires d’Extrême-Orient, de
 soie pure, non mélangés de bourre de
 soie, de déchets de bourre de soie ou
+d’autres textiles), 5101.1100/1900,
 7
 
 632.911
@@ -553,6 +553,15 @@ Régime tarifaire en faveur des pays en voie de développement
 
 B
 
+C
+
+D E
+
+5307.2000, 5310.1000/9000,
+5607.9020, ex 5608.9000 (produits en
+jute et en coco), 5701.1000/5703.9000,
+5705.0000, 5805.0000, 6305.1000,
+ex 6305.9000 (produits en coco).
 KZ
 LA
 LC
@@ -590,6 +599,7 @@ MU
 MV
 MW
 MY
+MZ
 
 Iles Mariannes du Nord
 Mauritanie
@@ -598,19 +608,10 @@ Maurice
 Maldives
 Malawi
 Malaisie
+Mozambique
 
 8
 
-C
-
-D E
-
-d’autres textiles), 5101.1100/1900,
-5307.2000, 5310.1000/9000,
-5607.9020, ex 5608.9000 (produits en
-jute et en coco), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000,
-ex 6305.9000 (produits en coco).
 X
 X
 
@@ -642,6 +643,7 @@ ex 6305.9000 (produits en coco).
 X
 X
 X
+X
 
 632.911
 
@@ -653,7 +655,6 @@ B
 
 C
 
-MZ
 NC
 NE
 NG
@@ -699,9 +700,8 @@ TV
 TZ
 UA
 UG
+UM
 
-Mozambique
-X
 Nouvelle-Calédonie
 Niger
 X
@@ -762,6 +762,7 @@ X
 Ukraine
 Ouganda
 X
+Océanie américaine
 
 D E
 
@@ -785,12 +786,10 @@ A
 
 B
 
-UM
 UY
 UZ
 VC
 
-Océanie américaine
 Uruguay
 Ouzbékistan
 Saint-Vincent-et-lesGrenadines

@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101001-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° ottobre 2010)
+del 16 marzo 2007 (Stato 1° novembre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -137,7 +137,7 @@ temporanea termina dopo lo sdebitamento.
 
 RS 0.632.11
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Art. 7
 
@@ -219,7 +219,7 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Allegato 110
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
@@ -250,7 +250,6 @@ C
 AF
 AG
 AI
-AL
 AM
 AN
 AO
@@ -272,7 +271,6 @@ BR
 Afghanistan
 Antigua e Barbuda
 Anguilla
-Albania
 Armenia
 Antille Olandesi
 Angola
@@ -316,7 +314,7 @@ svizzera non sono applicabili alle
 merci originarie di questo Paese.
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Aggiornato dal
-n. I dell’O del 17 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4097).
+n. I dell’O del 17 set. 2010, in vigore dal 1° nov. 2010 (RU 2010 4097 4609).
 
 5
 
@@ -435,7 +433,7 @@ X
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 A
 
@@ -661,7 +659,7 @@ X
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 A
 
@@ -836,7 +834,7 @@ D E
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Allegato 211
 (art. 3 e 4)
@@ -939,7 +937,7 @@ esente
 
 Nuovo testo giusta il n. II cpv. 1dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
 (RU 2009 1149).
-RS 632.10 allegato
+RS 632.10, all.
 
 11
 
@@ -1063,7 +1061,7 @@ Contingenti doganali; disposizioni particolari
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Voce di tariffa
 
@@ -1312,7 +1310,7 @@ Contingenti doganali; disposizioni particolari
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Voce di tariffa
 
@@ -1547,7 +1545,7 @@ Quinoa (Chenopodium quinoa), Amarant
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Voce di tariffa
 
@@ -1826,7 +1824,7 @@ peso netto
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Voce di tariffa
 
@@ -2081,7 +2079,7 @@ non a base di frutta a granella
 
 632.911
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Voce di tariffa
 
@@ -2278,13 +2276,13 @@ esente
 
 Contingenti doganali; disposizioni particolari
 
-632.911
-
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 Voce di tariffa
 
 Aliquota di dazio preferenziale
+
+632.911
 
 Contingenti doganali; disposizioni particolari
 
@@ -2316,7 +2314,7 @@ Allegato 2a14
 Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053). Abrogato dal II cpv. 2
 dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
 
-O sulle preferenze tariffali
+Ordinanza sulle preferenze tariffali
 
 632.911
 Allegato 3
