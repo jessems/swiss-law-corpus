@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Abstimmungskreise"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129057/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/129065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -29,17 +29,18 @@ Abstimmungskreise mit mehreren Gemeinden
 Die nachgenannten Einwohnergemeinden bilden unter Vorbehalt von Artikel 4 je einen Abstimmungskreis:
 a
 
-die Gemeinden Uttigen und Kienersrüti (Amtsbezirk Seftigen) mit Sitz in Uttigen,
+die Gemeinden Uttigen und Kienersrüti (Verwaltungskreis Thun) mit Sitz in Uttigen, [Fassung vom
+25. 8. 2010]
 
 b
 
-die Gemeinden Kirchdorf, Jaberg und Noflen (Verwaltungskreis Thun [Fassung vom 14. 10. 2009] )
-mit Sitz in Kirchdorf,
+die Gemeinden Kirchdorf, Jaberg und Noflen (Verwaltungskreis Bern-Mittelland) mit Sitz in
+Kirchdorf, [Fassung vom 25. 8. 2010]
 
 c
 
-die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis Thun [Fassung vom 14. 10.
-2009]) mit Sitz in Wald,
+die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis Bern-Mittelland) mit Sitz in
+Wald, [Fassung vom 25. 8. 2010]
 
 d
 
@@ -73,7 +74,9 @@ die Gemeinden Münchenwiler und Clavaleyres (Verwaltungskreis Bern-Mittelland [F
 
 Art. 3
 Abstimmungskreis Eriz
-Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich des Zulzigrabens, InnerHorrenbach, zum Abstimmungskreis Eriz.
+Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich des Zulggrabens [Fassung
+vom 25. 8. 2010], Inner-Horrenbach, zum Abstimmungskreis Eriz.
+
 Art. 4
 Regionale Volksabstimmungen
 Für die regionalen Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel 149 des Gemeindegesetzes
@@ -93,3 +96,5 @@ BAG 08–33, in Kraft am 1. 5. 2008
 Änderungen
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
