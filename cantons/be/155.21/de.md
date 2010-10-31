@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124201/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/124209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -896,8 +896,8 @@ der Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b, soweit die Gesetzgebu
 
 d
 
-anderer Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe c, soweit die Gesetzgebung nicht
-eine andere Rechtsmittelinstanz vorsieht.
+anderer kantonaler [Fassung vom 24. 3. 2010] Behörden im Sinne von Artikel 2 Absatz 1
+Buchstabe c, soweit die Gesetzgebung nicht eine andere Rechtsmittelinstanz vorsieht.
 
 2 Die Direktion entscheidet als letzte kantonale Instanz, wenn es die Gesetzgebung vorsieht.
 
@@ -907,8 +907,9 @@ Regierungsstatthalter
 
 a
 
-Verfügungen von Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b, ausser das Gesetz
-sehe die Beschwerde an eine andere Instanz vor,
+Verfügungen von Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b und kommunalen
+Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe c, ausser das Gesetz sehe die Beschwerde
+an eine andere Instanz vor, [Fassung vom 24. 3. 2010]
 
 b
 
@@ -1015,13 +1016,12 @@ unter Beachtung der Formvorschriften von Artikel 32 zu erheben.
 
 Art. 67a [Eingefügt am 10. 4. 2008]
 2. Kommunale Wahl- und Abstimmungssachen
-1 In Wahlsachen ist die Beschwerde innert zehn Tagen nach der Gemeindeversammlung oder dem
+1 In Wahlsachen ist die Beschwerde innert zehn Tagen nach der Wahl zu erheben. [Fassung vom 24. 3.
 
-Urnengang zu erheben.
-2 In Abstimmungssachen ist die Beschwerde innert 30 Tagen nach der Gemeindeversammlung oder dem
+2010]
+2 In Abstimmungssachen ist die Beschwerde innert 30 Tagen nach der Abstimmung zu erheben. Für die
 
-Urnengang zu erheben. Für die Anfechtung von Vorbereitungshandlungen (Abs. 3) beträgt die Frist zehn
-Tage.
+Anfechtung von Vorbereitungshandlungen (Abs. 3) beträgt die Frist zehn Tage. [Fassung vom 24. 3. 2010]
 3 Werden Handlungen im Zusammenhang mit der Vorbereitung einer Wahl oder einer Abstimmung gerügt
 
 und endet die zehntägige Beschwerdefrist nicht erst nach dem Wahl- oder Abstimmungstermin, so ist
@@ -1092,7 +1092,6 @@ c und d entsprechen den bisherigen Buchstaben b und c]
 2 Die instruierende Behörde stellt dem Regierungsrat Antrag und übt bis zum Entscheid die dem
 
 Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus.
-
 3 Zuständig für die Beurteilung von Beschwerden gegen anfechtbare Zwischenverfügungen der
 
 instruierenden Direktion oder der Staatskanzlei ist der Regierungsrat.
@@ -1340,9 +1339,9 @@ Art. 82
 Aufschiebende Wirkung
 Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung; Artikel 68 ist sinngemäss anwendbar.
 Art. 83
+
 Instruktion
 Die Instruktion des Beschwerdeverfahrens richtet sich sinngemäss nach Artikel 69 und 71.
-
 Art. 84
 Urteil
 1 Hebt das Verwaltungsgericht den angefochtenen Entscheid oder die angefochtene Verfügung auf, so
@@ -1408,6 +1407,7 @@ e
 Art. 88
 Regierungsstatthalterinnen und Regierungsstatthalter
 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage hin
+
 a
 
 ... [Aufgehoben am 10. 4. 2008]
@@ -1480,8 +1480,8 @@ Verfahren
 1 Die Appellation ist innert 30 Tagen seit Eröffnung des Urteils schriftlich und unter Beachtung der
 
 Formvorschriften von Artikel 32 beim Verwaltungsgericht einzulegen.
-2 ... [Aufgehoben am 10. 4. 2008]
 
+2 ... [Aufgehoben am 10. 4. 2008]
 3 Im Übrigen gelten die Artikel 84a, 91 und 92 sinngemäss. [Fassung vom 10. 4. 2008]
 
 VII. Ausserordentliche Rechtsmittel und Rechtsbehelfe
@@ -1543,6 +1543,7 @@ Art. 100
 Entscheidgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die
 Verwaltungsjustizbehörde von Amtes wegen oder auf schriftliches Gesuch hin die nötige Erläuterung oder
 Berichtigung vor.
+
 2 Das Gesuch um Erläuterung oder Berichtigung ist binnen 30 Tagen seit der Eröffnung des Entscheids
 
 zu stellen; zu seiner Erledigung brauchen die andern Parteien nicht angehört zu werden.
@@ -1604,8 +1605,8 @@ angemessenen Kostenvorschuss verlangen.
 2 Im Beschwerdeverfahren vor verwaltungsunabhängigen Verwaltungsjustizbehörden sowie im
 
 Klageverfahren hat die beschwerdeführende bzw. klagende oder appellierende Partei einen
-angemessenen Kostenvorschuss zu leisten. In besonderen Fällen kann die instruierende Behörde von
 
+angemessenen Kostenvorschuss zu leisten. In besonderen Fällen kann die instruierende Behörde von
 dieser Pflicht entbinden.
 3 Hat die gesuchstellende, klagende, appellierende oder beschwerdeführende Partei keinen Wohnsitz in
 
@@ -2289,3 +2290,5 @@ Bereinigung von Gesetzen und Dekreten
 Bestimmungen in Gesetzen durch Dekret anpassen.
 2. Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, welche die
 Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
