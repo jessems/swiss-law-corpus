@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101001-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-su l’assicurazione obbligatoria contro
+sull’assicurazione obbligatoria contro
 la disoccupazione e l’indennità per insolvenza
 
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° ottobre 2010)
+del 31 agosto 1983 (Stato 1° novembre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -1540,18 +1540,17 @@ Periodo di calcolo per il guadagno assicurato
 
 contribuzione (art. 11) che precedono il termine quadro per la riscossione della
 prestazione.129
-2 Il guadagno assicurato è calcolato in base al salario medio degli ultimi dodici mesi
-
-di contribuzione che precedono il termine quadro per la riscossione della prestazione
-se tale salario è più elevato del salario medio di cui al capoverso 1.130
+2 Il guadagno assicurato è calcolato in base al salario medio degli ultimi 12 mesi di
+contribuzione che precedono il termine quadro per la riscossione della prestazione se
+tale salario è più elevato del salario medio di cui al capoverso 1.130
 3 Il periodo di calcolo decorre dal giorno che precede l’inizio della perdita di gua-
 
 dagno computabile, indipendentemente dalla data dell’annuncio alla disoccupazione.
-A quel momento, l’assicurato deve aver versato contributi per almeno dodici mesi
+A quel momento, l’assicurato deve aver versato contributi per almeno 12 mesi
 durante il termine quadro per il periodo di contribuzione.131
 3bis Se il salario varia in seguito all’orario di lavoro usuale nel ramo o al genere di
 
-contratto di lavoro, il guadagno assicurato verrà calcolato in base agli ultimi dodici
+contratto di lavoro, il guadagno assicurato verrà calcolato in base agli ultimi 12
 mesi, al massimo però in base al tempo di lavoro medio convenuto contrattualmente.132
 3ter Se l’assicurato ha ottenuto un guadagno intermedio durante un termine quadro
 
@@ -1597,7 +1596,8 @@ Assicurazione contro la disoccupazione
 a.
 
 la somma del reddito soggetto a contribuzione e delle indennità compensative computabili conformemente all’articolo 23 capoversi 4 e 5 LADI è divisa per il numero di mesi civili da prendere in considerazione; sono presi in
-considerazione i mesi civili necessari al raggiungimento dei sei o dodici mesi di contribuzione secondo i capoversi 1 o 2;
+considerazione i mesi civili necessari al raggiungimento dei sei o 12 mesi di
+contribuzione secondo i capoversi 1 o 2;
 
 b.
 
@@ -2034,7 +2034,7 @@ una sospensione o un periodo di attesa già in corso.
 
 a.
 
-uno a quindici giorni in caso di colpa lieve;
+uno a 15 giorni in caso di colpa lieve;
 
 b.
 
@@ -2092,7 +2092,7 @@ Ordinanza sull’assicurazione contro la disoccupazione
 
 5 Durante il termine quadro per la riscossione della prestazione, le ore in esubero
 effettuate dai singoli lavoratori sino a una nuova perdita di lavoro, ma al massimo
-negli ultimi dodici mesi, sono dedotte dalla loro perdita di lavoro.
+negli ultimi 12 mesi, sono dedotte dalla loro perdita di lavoro.
 
 Art. 46a
 …
@@ -2147,7 +2147,7 @@ Perdita di lavoro computabile per i lavoratori a domicilio
 della perdita di lavoro dell’azienda.
 2 La perdita di lavoro di un lavoratore a domicilio è computata soltanto nella misura
 in cui il suo salario, per un periodo di conteggio, sia inferiore del 20 per cento o più
-al salario medio che detto lavoratore ha ottenuto innanzi il primo periodo di conteggio, ma al massimo durante gli ultimi dodici mesi.
+al salario medio che detto lavoratore ha ottenuto innanzi il primo periodo di conteggio, ma al massimo durante gli ultimi 12 mesi.
 
 178
 
@@ -2415,9 +2415,7 @@ per il periodo di introduzione
 
 d’introduzione (art. 65 LADI) è calcolata secondo il salario convenuto contrattualmente per il periodo di introduzione; non è tenuto conto degli assegni per il periodo
 di introduzione.
-2 L’indennità per lavoro ridotto, se la riduzione raggiunge il cento per cento, e calco-
-
-lata secondo il salario convenuto contrattualmente per il periodo seguente quello
+2 L’indennità per lavoro ridotto, se la riduzione raggiunge il 100 per cento, e calcolata secondo il salario convenuto contrattualmente per il periodo seguente quello
 d’introduzione.
 
 184
@@ -2720,7 +2718,7 @@ per la riscossione della prestazione, le ore in esubero effettuate dai singoli l
 nei sei mesi precedenti sono dedotte dalla loro perdita di lavoro.
 5 Durante il termine quadro per la riscossione della prestazione, le ore in esubero
 effettuate dai singoli lavoratori sino a una nuova perdita di lavoro, ma al massimo
-negli ultimi dodici mesi, sono dedotte dalla loro perdita di lavoro.
+negli ultimi 12 mesi, sono dedotte dalla loro perdita di lavoro.
 
 Art. 67
 
@@ -3092,8 +3090,8 @@ essere presentate direttamente all’ufficio di compensazione entro lo stesso te
 4 L’ufficio di compensazione può delegare al servizio cantonale la competenza di
 
 decidere in merito alle domande di sussidio per provvedimenti collettivi inerenti al
-mercato del lavoro le cui spese di progetto computabili sono inferiori a cinque
-milioni di franchi.
+mercato del lavoro le cui spese di progetto computabili sono inferiori a 5 milioni di
+franchi.
 214
 215
 216
@@ -3313,9 +3311,10 @@ Ordinanza sull’assicurazione contro la disoccupazione
 
 1bis Gli assegni per il periodo di introduzione possono essere versati per un periodo
 
-di dodici mesi al massimo se, in base alla situazione personale dell’assicurato, si
-deve dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in
-sei mesi.231
+di 12 mesi al massimo se, in base alla situazione personale dell’assicurato, si deve
+dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in sei
+mesi.231
+
 2 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
 
 domanda di assegni per il periodo di introduzione.232
@@ -4061,7 +4060,7 @@ Assicurazione contro la disoccupazione
 3 La revisione delle casse si estende ai fatti accaduti dall’ultima revisione. Se dall’ul-
 
 tima revisione è trascorso meno di un anno, il controllo può concernere tutti i fatti
-degli ultimi dodici mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.292
+degli ultimi 12 mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.292
 4 L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano per
 
 sondaggio presso i datori di lavoro le indennità pagate per lavoro ridotto e per intemperie.293
@@ -5133,8 +5132,8 @@ Cantone di Ginevra
 
 120
 
-1° maggio 2010–
-31 ottobre 2010
+1° novembre 2010–
+31 marzo 2011
 
 Cantone Giura
 
@@ -5142,14 +5141,14 @@ Cantone Giura
 
 120
 
-1° maggio 2010–
-31 ottobre 2010
+1° novembre 2010–
+31 marzo 2011
 
 357
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Aggiornato dai n. I delle O
-del 31 mar. 2010 (RU 2010 1509), del 12 mag. 2010 (RU 2010 2081), del 18 ago. 2010
-(RU 2010 3563) e del 17 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4129).
+del 12 mag. 2010 (RU 2010 2081), del 18 ago. 2010 (RU 2010 3563), del 17 set. 2010
+(RU 2010 4129) e del 20 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4799).
 
 75
 

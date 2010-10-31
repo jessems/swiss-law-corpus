@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101001-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 1. Oktober 2010)
+vom 31. August 1983 (Stand am 1. November 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -45,7 +45,8 @@ die kollektiven Beschäftigungsmassnahmen (Art. 64a Abs. 1 AVIG);
 c.
 
 die besonderen kollektiven Massnahmen der Kantone oder der Ausgleichsstelle der Arbeitslosenversicherung, gestützt auf die Bundesgesetzgebung
-über die Arbeitslosenversicherung zu Gunsten von arbeitslosen oder von Arbeitslosigkeit bedrohten Personen.
+über die Arbeitslosenversicherung zu Gunsten von arbeitslosen oder von
+Arbeitslosigkeit bedrohten Personen.
 
 AS 1983 1205
 1
@@ -5187,8 +5188,8 @@ Kanton Genf
 
 120
 
-1. Mai 2010–
-31. Oktober 2010
+1. November 2010–
+31. März 2011
 
 Kanton Jura
 
@@ -5196,14 +5197,14 @@ Kanton Jura
 
 120
 
-1. Mai 2010–
-31. Oktober 2010
+1. November 2010–
+31. März 2011
 
 356
 
 76
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Bereinigt gemäss
-Ziff. I der V vom 31. März 2010 (AS 2010 1509), vom 12. Mai 2010 (AS 2010 2081),
-vom 18. Aug. 2010 (AS 2010 3563) und vom 17. Sept. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 4129).
+Ziff. I der V vom 12. Mai 2010 (AS 2010 2081), vom 18. Aug. 2010 (AS 2010 3563),
+vom 17. Sept. 2010 (AS 2010 4129) und vom 20. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4799).
