@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/123094/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/123098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -35,7 +35,9 @@ eine praktische Ausbildung im Kanton Bern absolviert hat,
 
 c
 
-die Vorprüfung im Fach Buchhaltung an der Universität Bern abgelegt hat und
+die Vorprüfung im Fach Buchhaltung an der Universität Bern oder, falls diese die Vorprüfung in
+französischer Sprache nicht anbietet, in französischer Sprache an den Universitäten Neuenburg
+oder Freiburg abgelegt hat und [Fassung vom 25. 8. 2010]
 
 d
 
@@ -71,10 +73,10 @@ experten für das Fach Buchhaltung für jeweils vier Jahre.
 3. Praktische Ausbildung
 Art. 4
 Grundsatz
+
 1 Das Praktikum soll im Rahmen einer zeitlich befristeten Anstellung eine praxisbezogene Ausbildung
 
 vermitteln.
-
 2 Die Praktikantin oder der Praktikant muss von einer Person mit juristischem Studienabschluss betreut
 
 werden.
@@ -132,10 +134,10 @@ Praktika und Praktikumsteile, die bei Prüfungsbeginn mehr als zehn Jahre zurüc
 angerechnet.
 Art. 10
 Anrechenbarkeit juristischer Berufstätigkeiten
+
 1 Auf Gesuch hin kann die Präsidentin oder der Präsident der Notariatsprüfungskommission eine
 
 juristische Berufstätigkeit ganz oder teilweise an die Praktikumsdauer anrechnen.
-
 2 Die Berufstätigkeit muss an einem der in Artikel 7 Absatz 2 und 3 genannten Orte ausgeübt worden
 
 sein.
@@ -221,6 +223,7 @@ Dauer
 2 Die mündlichen Prüfungen dauern in allen Fächern je 20 Minuten.
 
 Art. 15
+
 Vorprüfung im Fach Buchhaltung
 1 Die Vorprüfung im Fach Buchhaltung erfolgt schriftlich. Die Note wird von der prüfenden Expertin oder
 
@@ -290,9 +293,9 @@ Art. 21
 Eröffnung
 Der Entscheid der Notariatsprüfungskommission über das Bestehen oder Nichtbestehen der
 Notariatsprüfung wird den Kandidatinnen und Kandidaten schriftlich eröffnet.
+
 Art. 22
 Verwendung nicht zulässiger Hilfsmittel
-
 1 Wer eine Prüfungsnote durch Täuschung, namentlich durch Verwendung nicht zulässiger Hilfsmittel,
 
 beeinflusst oder zu beeinflussen versucht, hat die Notariatsprüfung nicht bestanden.
@@ -348,9 +351,9 @@ Anzahl der Prüfungen
 Im Kalenderjahr des Inkrafttretens dieser Verordnung und im folgenden Kalenderjahr werden zwei
 Notariatsprüfungen durchgeführt.
 Art. 28
+
 Aufhebung eines Erlasses
 Die Verordnung vom 19. Oktober 1994 über die Notariatsprüfung (BSG 169.221) wird aufgehoben,
-
 Art. 29
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
@@ -366,3 +369,5 @@ BAG 06–119, in Kraft am 1. 1. 2007
 BAG 08–122, in Kraft am 1. 1. 2009
 13.1.2010 V
 BAG 10–17, in Kraft am 1. 4. 2010
+25.8.2010 V
+BAG 10–67, in Kraft am 1. 11. 2010
