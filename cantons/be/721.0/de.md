@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108000/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Vorschriften und der Einholung anderer Bewilligungen.
 die Baupolizeibehörde die erforderlichen baupolizeilichen Massnahmen an, insbesondere im Interesse der
 Sicherheit und Gesundheit sowie des Ortsbild-, Landschafts- oder Umweltschutzes.
 Art. 2 [Fassung vom 22. 3. 1994]
-2. [Korrekte Nummer 2.3] Allgemeine Voraussetzungen der Bewilligung [;Fassung vom 22. 3. 1994]
+2.3 Allgemeine Voraussetzungen der Bewilligung [Fassung vom 24. 3. 2010]
 1 Bauvorhaben sind zu bewilligen, wenn sie den bau- und planungsrechtlichen Vorschriften und den nach
 
 anderen Gesetzen im Baubewilligungsverfahren zu prüfenden Vorschriften entsprechen, die öffentliche
@@ -906,9 +906,9 @@ ihnen anvertrauten öffentlichen Interessen erheben.
 mindestens zehn Jahren Gegenstand ihres statutarischen Zwecks bilden.
 Art. 35d [Eingefügt am 28. 1. 2009]
 6. Veröffentlichung von Verfügungen
-Verfahrensleitende Verfügungen können nach vorgängiger Ankündigung im Amtsanzeiger oder im
-Amtsblatt veröffentlicht werden, wenn die Postzustellung wegen der grossen Zahl der Einsprachen mit
-unverhältnismässigem Aufwand verbunden wäre.
+Verfahrensleitende Verfügungen können nach vorgängiger Ankündigung im amtlichen Anzeiger [Fassung
+vom 24. 3. 2010] oder im Amtsblatt veröffentlicht werden, wenn die Postzustellung wegen der grossen Zahl
+der Einsprachen mit unverhältnismässigem Aufwand verbunden wäre.
 Art. 35e [Eingefügt am 28. 1. 2009]
 7. Vorzeitiger Baubeginn
 Die Baubewilligungsbehörde kann den Baubeginn schon nach Ablauf der Einsprachefrist gestatten,
@@ -1023,9 +1023,9 @@ der Gemeindebehörde.
 
 3 Die Baubewilligungsbehörde kann nach vorgängiger Ankündigung das Dispositiv des Bauentscheids
 
-zusammen mit der Rechtsmittelbelehrung im Amtsanzeiger oder im Amtsblatt veröffentlichen, wenn die
-Postzustellung wegen der grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden
-wäre. [Fassung vom 28. 1. 2009]
+zusammen mit der Rechtsmittelbelehrung im amtlichen Anzeiger [Fassung vom 24. 3. 2010] oder im
+Amtsblatt veröffentlichen, wenn die Postzustellung wegen der grossen Zahl der Einsprachen mit
+unverhältnismässigem Aufwand verbunden wäre. [Fassung vom 28. 1. 2009]
 Art. 40
 9. Baubeschwerden
 9.1 Allgemeines [Fassung vom 28. 1. 2009]
@@ -1518,6 +1518,26 @@ Gemeinden bezüglich sie betreffende regionale Vorschriften und Pläne.
 von Richtplänen. [Fassung vom 10. 4. 2008]
 4 Die Artikel 35d, 39 Absatz 3, 40a und 41 sind sinngemäss anwendbar. [Fassung vom 28. 1. 2009]
 
+Art. 61b [Eingefügt am 24. 3. 2010]
+7. Aufschiebende Wirkung der Beschwerde und Rechtskraftbescheinigung
+1 Die Beschwerde gegen den Genehmigungsbeschluss gemäss Artikel 61a hat aufschiebende Wirkung.
+
+Artikel 68 Absätze 2 bis 5 VRPG bleibt vorbehalten.
+2 Ist der Genehmigungsbeschluss nur teilweise angefochten, gilt die aufschiebende Wirkung für die nicht
+
+angefochtenen Teile insoweit, als der Ausgang des Beschwerdeverfahrens sie beeinflussen kann.
+3 Die Beschwerdeinstanz stellt auf Gesuch hin oder von Amtes wegen fest, inwieweit
+
+a
+
+die aufschiebende Wirkung gilt bzw.
+
+b
+
+der Genehmigungsbeschluss in Rechtskraft erwachsen ist (Rechtskraftbescheinigung).
+
+4 Für das Verfahren vor dem Verwaltungsgericht gelten die Absätze 1 bis 3 sinngemäss.
+
 1.3 Planungszone
 Art. 62
 1. Voraussetzungen, Zuständigkeit, Dauer [Fassung vom 22. 3. 1994]
@@ -1530,25 +1550,24 @@ mitgeteilt, ist die Planungszone innert drei Monaten aufzulegen. Andernfalls ist
 gegenüber dem gleichen Vorhaben seitens des Gemeinwesens, dem das Vorhaben als Baugesuch oder
 als Vorprojekt durch Zustellung zur Kenntnis gebracht worden ist, während fünf Jahren nur zulässig, wenn
 sich die Verhältnisse inzwischen wesentlich verändert haben. [Fassung vom 22. 3. 1994]
-3 Der Gemeinderat, die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10.
+3 Der Gemeinderat, das zuständige Organ der Regionalkonferenz, die zuständige Stelle der Bau-,
 
-1997] und die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997]
-
+Verkehrs- und Energiedirektion und die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion
 können Planungszonen für zwei Jahre erlassen. Die Gemeinde kann Planungszonen für Nutzungspläne
-der Ortsplanung erlassen, der Kanton für Nutzungspläne der Kantonsplanung wie Strassenpläne,
-kantonale Überbauungsordnungen, Ersatzvornahmen nach Artikel 65 Absatz 2 Buchstabe c oder
-Wasserbaupläne. [Fassung vom 22. 3. 1994]
+der Ortsplanung erlassen, die Regionalkonferenz kann regionale Planungszonen für regionale
+Überbauungsordnungen erlassen, der Kanton kann kantonale Planungszonen für Nutzungspläne der
+Kantonsplanung wie Strassenpläne, kantonale Überbauungsordnungen, Ersatzvornahmen nach Artikel 65
+Absatz 2 Buchstabe c oder Wasserbaupläne erlassen. [Fassung vom 24. 3. 2010]
 4 Die Dauer einer Planungszone kann um ein Jahr, bei Gesamtrevisionen einer Ortsplanung oder
 
 komplexen sonstigen Planungen auf höchstens fünf Jahre verlängert werden, wenn nachgewiesen wird,
 dass die neuen Pläne und Vorschriften innert der ursprünglichen Frist nicht aufgelegt werden konnten.
 [Fassung vom 22. 3. 1994]
-5 Für die Verlängerung ist zuständig [Eingefügt am 22. 3. 1994]
+5 Für die Verlängerung ist zuständig
 
 a
 
-bei der kommunalen Planungszone die zuständige Stelle der Justiz-, Gemeinde- und
-Kirchendirektion [Fassung vom 29. 10. 1997] ;
+bei der kommunalen und regionalen Planungszone die zuständige Stelle der Justiz-, Gemeindeund Kirchendirektion, [Fassung vom 24. 3. 2010]
 
 b
 
@@ -1561,11 +1580,12 @@ Art. 62a [Eingefügt am 22. 3. 1994]
 
 Sie wird mit der öffentlichen Bekanntmachung rechtswirksam. Die Erteilung einer Baubewilligung bedarf
 der Zustimmung jener Behörde, welche die Planungszone angeordnet hat.
-2 Legt die Gemeinde neue oder geänderte Vorschriften oder Pläne auf, so hat sie darüber ohne Verzug zu
 
-beschliessen und die Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
-[Fassung vom 29. 10. 1997] einzuholen. Auf Verlangen des Gesuchstellers hat ihr der Regierungsstatthalter
-dafür eine angemessene Frist anzusetzen.
+2 Legt die Gemeinde oder die Regionalkonferenz neue oder geänderte Vorschriften oder Pläne auf, so hat
+
+sie darüber ohne Verzug zu beschliessen und die Genehmigung der zuständigen Stelle der Justiz-,
+Gemeinde- und Kirchendirektion einzuholen. Auf Verlangen des Gesuchstellers hat ihr der
+Regierungsstatthalter dafür eine angemessene Frist anzusetzen. [Fassung vom 24. 3. 2010]
 3 Baubewilligungsverfahren werden während der Dauer der Planungszone und des Planerlassverfahrens
 
 eingestellt, wenn nicht die Zustimmung nach Absatz 1 vorliegt. Treten die neuen Vorschriften oder Pläne in
@@ -1578,7 +1598,6 @@ Art. 63
 
 bekanntzumachen (Art. 60). Die Publikation bezeichnet das betroffene Gebiet und die mit der
 Planungszone verbundene Planungsabsicht.
-
 2 Mit schriftlicher Einsprache kann innert 30 Tagen seit Bekanntmachung geltend gemacht werden, die
 
 verfügte Planungszone oder ihre Dauer seien nicht notwendig oder die bekanntgegebene Planungsabsicht
@@ -1587,9 +1606,9 @@ sei nicht zweckmässig. Die Einsprache ist zu begründen. Für die Einsprachebef
 3 Gegen die Festlegung kantonaler Planungszonen kann Beschwerde bei der Direktion geführt werden,
 
 die der zuständigen Stelle vorsteht, die die Planungszone erlassen hat. [Fassung vom 10. 4. 2008]
-4 Für die Anfechtung kommunaler Planungszonen sowie für den weiteren Rechtsmittelweg findet Artikel
+4 Für die Anfechtung kommunaler und regionaler Planungszonen sowie für den weiteren Rechtsmittelweg
 
-61a sinngemäss Anwendung. [Eingefügt am 23. 6. 1993]
+finden die Artikel 61a und 61b sinngemäss Anwendung. [Fassung vom 24. 3. 2010]
 2. Ortsplanung
 2.1 Aufgaben und Organisation
 Art. 64
@@ -1645,6 +1664,7 @@ Landschaftsschutzes bezeichnen.
 
 Objekte) in den Plänen und Vorschriften der Gemeinden bestimmt sind, können im
 Baubewilligungsverfahren keine weiteren Objekte bezeichnet werden. Für die Änderung des Bestandes
+
 der Objekte gelten die Vorschriften über die Planänderung.
 Art. 65
 2. Gemeindeautonomie
@@ -1722,6 +1742,7 @@ der Gemeinde wesentlichen Tatsachen zu ermitteln. Artikel 6 des Bundesgesetzes �
 2 Die Richtpläne stimmen die Nutzungszonen, die Erschliessung und den Verkehr aufeinander ab. Sie
 
 können sich namentlich beziehen auf
+
 a
 
 den Schutz der Landschaft, von Ortsbildern, Natur- und Kulturobjekten;
@@ -1752,7 +1773,6 @@ Gemeinde die Verbindlichkeit auf zustimmende regionale Organe und kantonale Beh�
 besondere Erschliessungsträger ausdehnen.
 2.3 Baurechtliche Grundordnung
 Art. 69
-
 1. Baureglement
 1 Das Baureglement enthält die allgemeinen Bauvorschriften der Gemeinde, die Vorschriften zum
 
@@ -1870,7 +1890,6 @@ die subsidiäre Geltung privatrechtlicher Bauvorschriften als öffentliches Baur
 nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den
 Verhältnissen der Gemeinde angemessene Regelung enthält.
 Art. 71
-
 3. Zonenplan
 1 Der Zonenplan legt die Bauzone und ihre Einteilung, die Landwirtschaftszone, die Bauernhofzone, die
 
@@ -1948,7 +1967,6 @@ sichergestellt ist.
 3 Die Gemeinden können in der Grundordnung eine weitergehende Gestaltungsfreiheit vorsehen. Absatz
 
 2 hievor bleibt anwendbar.
-
 4 Die Gestaltungsfreiheit ist ausgeschlossen
 
 a
@@ -2013,6 +2031,7 @@ zu diesen Personentransportmitteln.
 2 Die Grundordnung legt die Zweckbestimmung und die Grundzüge der Überbauung und Gestaltung der
 
 Zonen für öffentliche Nutzungen fest.
+
 3 Das zuständige Gemeinwesen entscheidet, welche Bauten und Anlagen im öffentlichen Interesse auf
 
 den für seine Bedürfnisse ausgeschiedenen Zonen ausgeführt werden sollen.
@@ -2030,7 +2049,6 @@ Gerätemagazine, Bauten zum Schutz vor schlechter Witterung und dergleichen, ers
 Jugendorganisationen, Sporthallen und dergleichen, vorsehen. Für diesen Fall haben sie nähere
 baupolizeiliche Vorschriften zu erlassen.
 Art. 79
-
 8. Grünzonen
 1 Grünzonen (Grünflächen) gliedern die Siedlung, halten im Ortsinnern Grünräume frei, dienen dem
 
@@ -2155,6 +2173,7 @@ Art. 85
 Gewerbe gehörende landwirtschaftliche Betriebs- und Wohngebäude mit dem betriebsnotwendigen
 Umschwung bezeichnet werden, sofern der Weiterbestand des Gewerbes den Interessen der Ortsplanung
 nicht widerspricht.
+
 2 Für die Bauernhofzone gelten grundsätzlich die Nutzungsvorschriften der Landwirtschaftszone.
 
 Betriebsbauten sind aber nur zugelassen, soweit sie für die konventionelle bäuerliche Bewirtschaftung
@@ -2175,7 +2194,6 @@ Art. 86
 Siedlungsteile von besonderer Schönheit, Eigenart, geschichtlichem oder kulturellem Wert sowie von
 ökologischer oder gesundheitlicher Bedeutung, wie See-, Fluss- und Bachufer, Baumbestände, Hecken,
 Aussichtslagen, Orts- und Strassenbilder, sowie einzelne schützenswerte Objekte mit ihrer Umgebung.
-
 2 Die Gemeinden legen die dem Schutzzweck dienenden Bau- und Nutzungsbeschränkungen fest.
 3 In Schutzgebieten sind nur Bauvorhaben gestattet, die den Schutzzweck nicht beeinträchtigen und den
 
@@ -2242,6 +2260,7 @@ weitere in Artikel 69 genannte Gegenstände.
 2 Die Überbauungsordnung kann mit Zustimmung der zuständigen Stelle der Bau-, Verkehrs- und
 
 Energiedirektion [Fassung vom 28. 1. 2009] Angaben über die vorgesehene Verkehrsführung und
+
 Strassensignalisation enthalten. Deren rechtsverbindliche Festsetzung richtet sich nach dem
 Strassenverkehrsrecht.
 3 Sofern die Ausgaben für Landerwerb und Erschliessung nicht höher sind als die gemäss Artikel 60a
@@ -2308,6 +2327,7 @@ Innenhöfe fest.
 
 Abstandsvorschriften bestehen.
 Art. 91a [Eingefügt am 22. 3. 1994]
+
 4. Baulandumlegung
 Bedingt die neue Regelung der Nutzungsordnung eine Neuordnung der Eigentumsverhältnisse, ist
 gleichzeitig mit dem Erlass der Überbauungsordnung das Bauland umzulegen.
@@ -2323,7 +2343,6 @@ Aussenräume festzulegen.
 vorsehen.
 Art. 93 [Fassung vom 22. 3. 1994]
 2. Grundsatz des Bauens nach Überbauungsordnung
-
 1 Das Bauen in einer Zone mit Planungspflicht setzt eine rechtskräftige Überbauungsordnung (Art. 88)
 
 voraus. Wenn aber die Festlegungen der Grundordnung und gegebenenfalls die Richtlinien eingehalten
@@ -2398,7 +2417,6 @@ Art. 95a [Eingefügt am 22. 3. 1994]
 
 wird, bewilligt der Gemeinderat den Kredit für die Kosten des Verfahrens auf Erlass der
 Überbauungsordnung.
-
 2 Gilt die Überbauungsordnung auch als Baubewilligung, erhebt die Gemeinde die
 
 Baubewilligungsgebühr.
@@ -2443,6 +2461,7 @@ Teilkonferenz übertragen.
 einer Regionalkonferenz im bisherigen Umfang mit Beiträgen nach Artikel 139 Absatz 1 Buchstabe a
 weiter unterstützen.
 Art. 98
+
 3. Aufgaben [Fassung vom 17. 6. 2007]
 1 Die Planungsregionen bzw. Regionalkonferenzen bestimmen im Rahmen des Gesetzes, wie sich ihr
 
@@ -2470,7 +2489,6 @@ Siedlung, Verkehr sowie Versorgung und Entsorgung. Regionale Richtpläne haben f
 Mitgliedsgemeinden und für zugewiesene Gemeinden (Art. 97 Abs. 3) verbindliche Wirkung (Art. 57 Abs.
 1). Die Genehmigungsbehörde kann auf Antrag der Planungsregion bzw. Regionalkonferenz [Fassung vom
 17. 6. 2007] die Pläne für kantonale Behörden verbindlich erklären, soweit diese zugestimmt haben.
-
 [Fassung vom 25. 11. 2004]
 4 Die Mitgliedergemeinden können den Planungsregionen bzw. Regionalkonferenzen im Rahmen der
 
@@ -2497,7 +2515,11 @@ Regionalkonferenz die Massnahmen des RGSK als regionalen Teilrichtplan und reich
 Genehmigung gemäss Artikel 61 wieder ein.
 5 In Regionen ohne Regionalkonferenz sorgt der Regierungsrat in Zusammenarbeit mit den betroffenen
 
-regionalen Verkehrskonferenzen und Planungsregionen für die Erarbeitung des RGSK.
+regionalen Verkehrskonferenzen und Planungsregionen für die Erarbeitung des RGSK. Nach der
+Abstimmung und allfälligen Überarbeitung durch den Regierungsrat (Abs. 4) beschliessen die betroffenen
+Planungsregionen die Massnahmen des RGSK nach Anhörung der betroffenen regionalen
+Verkehrskonferenzen als regionalen Teilrichtplan und reichen diesen zur Genehmigung gemäss Artikel 61
+wieder ein. [Fassung vom 24. 3. 2010]
 6 Der Regierungsrat erlässt das RGSK, wenn es nicht innert Frist erarbeitet wird oder nicht den Vorgaben
 
 gemäss Absatz 3 entspricht.
@@ -2513,6 +2535,7 @@ erlassen.
 
 Volksabstimmung (Art. 150 und 152 GG [BSG 170.11]).
 4. Kantonsplanung
+
 Art. 99
 1. Aufgaben und Organisation
 1 Der Regierungsrat bezeichnet Grundlagen, Konzepte und Sachpläne, mit denen die räumliche
@@ -2544,7 +2567,6 @@ erscheinen; Artikel 65 Absatz 2 Buchstabe c bleibt vorbehalten.
 4 Die Beschwerdeführung an das Bundesgericht in den Fällen gemäss Artikel 34 des Bundesgesetzes
 
 über die Raumplanung [SR 700] ist Sache jener Direktion, die den Regierungsrat im Verfahren vor dem
-
 Verwaltungsgericht vertreten hat.
 5 ... [Aufgehoben am 28. 1. 2009]
 
@@ -2624,10 +2646,10 @@ Beschwerde geführt werden. [Fassung vom 10. 4. 2008]
 
 Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] (Art. 97 Abs. 1).
 [Fassung vom 25. 11. 2004]
+5 Artikel 61b ist sinngemäss anwendbar. [Eingefügt am 24. 3. 2010]
 
 5. Richtplan nach Raumplanungsgesetz
 Art. 103 [Fassung vom 25. 11. 2004]
-
 1. Bedeutung
 Im Richtplan nach Raumplanungsgesetz stimmen die Gemeinden, die Planungsregionen bzw.
 Regionalkonferenzen [Fassung vom 17. 6. 2007] , der Kanton und der Bund ihre Planungen und weiteren
@@ -2664,6 +2686,7 @@ Art. 106
 
 zugänglich gemacht, mit Wasser und Energie versorgt und indem die Abwasser beseitigt werden. Die
 Erschliessungsanlagen sind auf diesen Zweck auszurichten.
+
 2 Für die Strassenerschliessung und, soweit die besondere Gesetzgebung oder die zuständigen
 
 Erschliessungsträger keine andere Regelung getroffen haben, auch für die übrige Erschliessung werden
@@ -2836,6 +2859,7 @@ Gebühren anzurechnen sind.
 2 In Überbauungsordnungen können die Grundeigentümerabgaben an die Erschliessung pauschal
 
 festgesetzt werden. Die Vorschriften müssen sicherstellen, dass die Leistungspflichtigen nicht
+
 unverhältnismässig belastet werden und dass die Interessen der besonderen Erschliessungsträger
 gewahrt bleiben.
 Art. 112
@@ -2866,7 +2890,6 @@ Mehrkosten aufzukommen.
 4 Die Gemeinde trägt die Strassenbaukosten, die nach den vorstehenden Grundsätzen nicht auf die
 
 Grundeigentümer überwälzt werden können oder die nicht einbringlich sind.
-
 Art. 113
 7.2 Verfahren
 7.2.1 Kostenanteil der Grundeigentümer [Fassung vom 22. 3. 1994]
@@ -2908,6 +2931,7 @@ Art. 115
 nicht innert zwei Jahren seit Vollendung des Strassenbaus den beteiligten Grundeigentümern eröffnet.
 Falls die Strassenbaukosten nicht innert nützlicher Frist bekannt sind, kann sie die Beitragsverfügung mit
 einem Berichtigungsvorbehalt versehen.
+
 2 Die Gemeinde geniesst für die rechtskräftig festgelegten Beiträge ein den bestehenden Pfandrechten
 
 nachgehendes gesetzliches Grundpfandrecht an den betreffenden Liegenschaften für die Dauer von 10
@@ -2938,7 +2962,6 @@ Rast- und Spielplätze angelegt und Aussichtspunkte erschlossen werden.
 3 Auf Natur und Landschaft wie auch auf andere Interessen, insbesondere solche der Landwirtschaft und
 
 der Forstwirtschaft, ist Rücksicht zu nehmen.
-
 Art. 117
 2. Planung
 1 Die Planungsregion bzw. Regionalkonferenz [Fassung vom 17. 6. 2007] erstellt zusammen mit der Justiz-
@@ -2980,6 +3003,7 @@ d ) und für den Landerwerb im Strassenbau (Art. 19 bis 21 SG [BSG 732.11]) [Fas
 2 Sie besteht in der Umgestaltung von Grundstücken der Bauzone und der Neuordnung der
 
 Eigentumsverhältnisse und der anderweitigen dinglichen Rechte.
+
 3 Ausserhalb der Bauzone gelegene Grundstücke können in eine Baulandumlegung einbezogen werden,
 
 wenn nur so eine zweckmässige Neuordnung zustande kommen kann.
@@ -3011,7 +3035,6 @@ rechtliche oder tatsächliche Änderungen, welche die Umlegung beeinträchtigen 
 3 Durchgeführt wird die Baulandumlegung im Verfahren durch Vereinbarung, durch Gründung einer
 
 Umlegungsgenossenschaft oder von Amtes wegen.
-
 Art. 121
 1.3 Umlegung nach Vereinbarung
 Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können sie ohne Gründung einer
@@ -3052,6 +3075,7 @@ Art. 123
 einer Baulandumlegungsgenossenschaft zustande, so kann der Gemeinderat die Durchführung von Amtes
 wegen anordnen. Die gleiche Anordnung kann auf Antrag der zuständigen Stelle der Justiz-, Gemeindeund Kirchendirektion [Fassung vom 29. 10. 1997] oder im Einvernehmen mit ihr die zuständige Stelle der
 Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 1997] treffen. [Fassung vom 23. 6. 1993]
+
 2 Der Gemeinderat beziehungsweise die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion
 
 beauftragt eine oder mehrere Personen mit den Aufgaben des Umlegungsausschusses und bestimmt den
@@ -3075,7 +3099,6 @@ Art. 125
 2 Auf Antrag der Gemeinde oder eines interessierten Grundeigentümers leitet der Regierungsstatthalter
 
 die Grenzregulierung ein und führt sie durch. [Fassung vom 10. 4. 2008]
-
 3 Gegen die Verfügung des Regierungsstatthalters kann Beschwerde bei der Bau-, Verkehrs- und
 
 Energiedirektion geführt werden. [Fassung vom 10. 4. 2008]
@@ -3121,6 +3144,7 @@ die materielle Enteignung das kantonale Enteignungsgesetz [BSG 711.0].
 Art. 128
 2. Formelle Enteignung
 2.1 Enteignungsrecht
+
 1 Mit der Genehmigung eines Zonenplans oder eines Überbauungsplans ist das Enteignungsrecht erteilt
 
 für die in diesen Plänen festgelegten
@@ -3154,7 +3178,6 @@ Enteignungsrecht besteht.
 
 Gesetz zur Ausführung des Vorhabens befugt sind.
 Art. 130
-
 3. Materielle Enteignung
 3.1 Im allgemeinen
 1 Eigentumsbeschränkungen, wie der dauernde Einbezug eines Grundstücks in eine Zone für öffentliche
@@ -3314,7 +3337,6 @@ Verfügung [Fassung vom 10. 4. 2008] .
 Vorbehalt der Appellation an den Präsidenten der zuständigen Abteilung des Verwaltungsgerichtes
 beurteilt. [Fassung vom 17. 9. 1992]
 5. Finanzierung
-
 Art. 138
 1. Kostentragung; Grundsatz
 1 Die Gemeinden tragen die Kosten der Ortsplanung und der zugehörigen weiteren Aufgaben (Art. 64).
@@ -3440,6 +3462,7 @@ Art. 144
 1 Soweit nicht Dekrete des Grossen Rates vorbehalten sind, erlässt der Regierungsrat die zum Vollzug
 
 des Gesetzes nötigen Vorschriften.
+
 2 Gegenstand der Bauverordnung sind insbesondere
 
 a
@@ -3570,7 +3593,6 @@ baupolizeiliche Massnahmen zum Gegenstand haben, werden nach bisherigem Recht zu
 
 dessen Frist später abläuft, andernfalls nach bisherigem Recht.
 Art. 149
-
 2. Vorschriften und Pläne
 2.1 Im allgemeinen
 1 Die aufgrund des bisherigen Rechts geltenden Vorschriften und Pläne der Gemeinden (u. a.
@@ -3600,6 +3622,7 @@ Art. 150
 voraussetzt, legt die Gemeinde innert drei Jahren nach Inkrafttreten dieser Bestimmung eine
 Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für
 Ferienhauszonen nach Artikel 25 des Baugesetzes vom 7. Juni 1970. [Fassung vom 18. 6. 1997]
+
 2 Nach unbenütztem Ablauf dieser Frist können die Grundeigentümer verlangen,
 
 a
@@ -3666,6 +3689,7 @@ Der Staatsschreiber: i. V. Wissmann
 Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 29 Absatz 3, 47 Absatz 2, 115 Absatz 2 und 120 Absatz 2 werden genehmigt
 Anhang
+
 9.6.1985 G
 GS 1985/186, in Kraft am 1. 1. 1986
 Änderungen
@@ -3695,7 +3719,6 @@ BAG 97–96, in Kraft am 1. 1. 1998
 BAG 97–100, in Kraft am 1. 1. 1998
 8.9.1999 G
 über die Denkmalpflege, BAG 00–123 (Art. 41), in Kraft am 1. 1. 2001
-
 4.4.2001 G
 BAG 01–65, in Kraft am 1. 11. 2001
 25.3.2002 G
@@ -3716,6 +3739,7 @@ Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 4.6.2008 G
+
 Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
@@ -3728,3 +3752,5 @@ während mindestens fünf Jahren vor Inkrafttreten dieser Änderung Gegenstand i
 statutarischen Zwecks bildeten.
 2. Bestehende Vorschriften der Gemeinden im Sinne von Artikel 69 Absatz 3 BauG sind mit dem
 Inkrafttreten dieser Änderung auf baubewilligungsfreie Bauvorhaben nicht mehr anwendbar.
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
