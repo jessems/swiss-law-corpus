@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20101001-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Zollansätze für Waren im Verkehr mit
 Freihandelspartnern (ausgenommen EU- und EFTAMitgliedstaaten)
 (Freihandelsverordnung 2)1
-vom 27. Juni 1995 (Stand am 1. Oktober 2010)
+vom 27. Juni 1995 (Stand am 1. November 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über
@@ -53,10 +53,10 @@ SR 632.10
 Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3483).
 6
-Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010
-2669) und seit 1. Okt. 2010 für Serbien (AS 2010 4095). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien und für
-Albanien (Art. 1 Bst. a und b) wird zu einem späteren Zeitpunkt festgelegt (Ziff. III
-Abs. 2 der genannten Änd.).
+Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095) und seit 1. Nov. 2010 für
+Albanien (AS 2010 4609). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates
+der Arabischen Golfstaaten und für Kolumbien (Art. 1 Bst. a und b) wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
 7
 Südafrikanische Zollunion: Botsuana, Lesotho, Namibia, Südafrika, Swasiland.
 8
@@ -317,10 +317,9 @@ Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels 
 27
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2669) und seit 1. Okt. 2010 für Serbien (AS 2010 4095). Das Inkrafttreten für
-die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien und
-für Albanien wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten
-Änd.).
+(AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095) und seit 1. Nov. 2010 für
+Albanien (AS 2010 4609). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates
+der Arabischen Golfstaaten und für Kolumbien wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
 SR 0.632.317.631
 SR 0.632.314.491
 SR 0.632.313.141
@@ -486,8 +485,8 @@ SR 0.632.312.741; BBl 2009 7279
 SR 0.632.312.741.1; BBl 2009 7331
 SR 0.632.312.631; BBl 2009 2391
 SR 0.632.312.631.1; BBl 2009 2475
-SR 0.632.311.231; BBl 2010 617
-SR 0.632.311.231.1; BBl 2010 639
+SR 0.632.311.231
+SR 0.632.311.231.1
 SR 0.632.316.821
 SR 0.632.316.821.1
 
@@ -548,7 +547,9 @@ Anhang 258
 
 632.319
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669) und seit 1. Okt. 2010 für Serbien (AS 2010 4095). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten, für Kolumbien und für Albanien wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
+Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095) und seit
+1. Nov. 2010 für Albanien (AS 2010 4609). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten und für Kolumbien
+wird zu einem späteren Zeitpunkt festgelegt (Ziff. III Abs. 2 der genannten Änd.).
 
 92 20
 0104. 10 10
@@ -8103,9 +8104,7 @@ frei
 61
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2669). Das Inkrafttreten für die Mitgliedstaaten des Kooperationsrates der
-Arabischen Golfstaaten, für Kolumbien, für Albanien und für Serbien (Art. 1 Bst. a und
-b) wird zu einem späteren Zeitpunkt festgelegt.
+(AS 2010 2669).
 
 83
 
