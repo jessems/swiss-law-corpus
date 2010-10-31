@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "766.11"
 title: "Kantonale Rohrleitungsverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/106172/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/106175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20215"
 format: "pdf"
 ---
@@ -142,8 +142,7 @@ applicables par analogie. L'autorité compétente pour les autorisations peut fi
 convient de présenter les documents de la demande.
 2 Les demandes de construction d'installations de transport par conduites seront publiées une fois dans
 
-les feuilles officielles cantonales et dans la feuille officielle d'avis ou, à défaut de cette dernière, selon
-l'usage local.
+les feuilles officielles cantonales et dans la feuille officielle d'avis. [Teneur du 25. 8. 2010]
 3 La publication officielle peut être remplacée par une communication personnelle de l'autorité compétente
 
 pour les autorisations si les personnes ayant qualité pour faire opposition sont peu nombreuses.
@@ -188,11 +187,13 @@ le chancelier: Nuspliger
 Appendice
 14.10.1998 O
 ROB 98–74; en vigueur dès le 28. 12. 1998
-
 Modifications
+
 26.2.2003 O
 ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 26.10.2005 O
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
