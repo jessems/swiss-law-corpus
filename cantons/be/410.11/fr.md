@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118948/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/118950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -92,8 +92,9 @@ Circonscription territoriale et formation des paroisses
 nationales est maintenue.
 2 La création de nouvelles paroisses, de même que la fusion et le remaniement territorial de paroisses
 
-existantes ont lieu par arrêté du Grand Conseil, les paroisses intéressées et l'autorité ecclésiastique
-supérieure étant préalablement entendues. [Teneur du 12. 9. 1995]
+existantes, ont lieu par arrêté de la commission compétente du Grand Conseil après audition des
+paroisses intéressées et de l'autorité ecclésiastique supérieure. Le droit d'évocation du Grand Conseil est
+réservé. [Teneur du 24. 3. 2010]
 3 Les remaniements territoriaux de paroisses groupées en paroisse générale requièrent l'approbation de
 
 l'Office des affaires communales et de l'organisation du territoire. [Teneur du 23. 6. 1993]
@@ -121,6 +122,7 @@ analogie. Les membres d’une Eglise nationale ont le droit de consulter le regi
 Eglise.
 Art. 12 [Teneur du 23. 6. 1993]
 Paroisses générales
+
 1 Plusieurs paroisses d'une même Eglise nationale peuvent, avec l'assentiment de l'Office des affaires
 
 communales et de l'organisation du territoire, former une paroisse générale pour administrer leurs affaires
@@ -180,6 +182,7 @@ Création de postes d'ecclésiastiques
 d'ecclésiastiques rémunérés par le canton dans les paroisses et pour les ministères spéciaux. L'ensemble
 des postes autorisés équivaut à la somme des postes disponibles exprimée en pour cent. [Teneur du 12. 9.
 1995]
+
 2 Les paroisses sont autorisées à créer des postes d'ecclésiastiques à leur charge. Les organes
 
 ecclésiastiques compétents peuvent réglementer les détails. [Teneur du 12. 9. 1995]
@@ -312,9 +315,9 @@ leurs paroisses. [Teneur du 23. 2. 2005]
 3 Les organes ecclésiastiques compétents édictent des directives sur le temps de travail et les vacances,
 
 congés, jours fériés et jours chômés officiels conformément aux dispositions de la législation sur le
+
 personnel. [Introduit le 12. 9. 1995]
 Art. 30a [Introduit le 28. 2. 1965]
-
 Pour l'Eglise réformée évangélique, les désignations telles que ecclésiastique, pasteur, vicaire, pasteur
 auxiliaire, desservant, titulaire, candidat, pasteur de région employées [Teneur du 11. 12. 1985] dans la
 présente loi et autres textes législatifs s'appliquent par analogie aux femmes pasteurs.
@@ -379,7 +382,6 @@ assemblée paroissiale ou aux urnes. Dans ce dernier cas, il pourra être établ
 2 Quand l'élection en assemblée paroissiale présente des difficultés particulières, le préfet peut, après
 
 avoir entendu l'autorité ecclésiastique supérieure, prescrire le système du vote aux urnes, soit d'une
-
 manière générale, soit pour une élection déterminée. [Teneur du 23. 6. 1993]
 3 Il est loisible à l'autorité ecclésiastique supérieure et au conseil de paroisse de proposer pareille mesure
 
@@ -495,8 +497,8 @@ Le canton peut aider financièrement les Eglises nationales dans l'accomplisseme
 particulièrement importantes pour lui.
 Titre second
 I. Dispositions particulières
-1. L'Eglise nationale réformée évangélique
 
+1. L'Eglise nationale réformée évangélique
 Art. 60
 Qualité de membre
 1 L'Eglise nationale réformée évangélique professe, conformément à son Statut, l'Evangile de Jésus-
@@ -560,10 +562,10 @@ ecclésiastique.
 
 Art. 64 [Teneur du 11. 12. 1985]
 Cercles électoraux procédure électorale [Titre marginal selon teneur du 11. 12. 1985]
+
 1 Les arrondissements ecclésiastiques au sens de l'article 62, 1er alinéa, tiennent lieu de cercles
 
 électoraux pour l'élection des délégués au Synode ecclésiastique. Les dispositions de la Convention du 23
-
 décembre 1958 entre les Etats de Berne et de Soleure [RSB 411.232.12] avec les compléments
 subséquents, sont réservées.
 2 Le mode de procéder aux élections est fixé par décret du Grand Conseil. Le Synode connaît en dernière
@@ -625,8 +627,8 @@ Qualité de membre
 Sont membres de l'Eglise nationale catholique romaine, tous les habitants du canton de Berne qui
 remplissent les exigences canoniques de cette Eglise. Les dispositions de l'article 6 demeurent réservées.
 Art. 69
-Rapports avec l'Evêché de Bâle
 
+Rapports avec l'Evêché de Bâle
 1 La partie catholique romaine de la population du canton de Berne se rattache au Diocèse de Bâle.
 2 Les rapports de ce chef sont réglés par la Convention du 26 mars 1828 sur la réorganisation et nouvelle
 
@@ -687,9 +689,9 @@ droit d'initiative sont réglés par le Synode cantonal.
 Art. 72a [Introduit le 5. 11. 1980]
 Droit de proposition et de préavis
 La Constitution de l'Eglise détermine à qui revient le droit de proposition et de préavis dans les affaires de
+
 l'Eglise catholique romaine, dans la mesure où ces affaires sont du ressort des autorités de l'Etat. Ce droit
 peut être exercé par le Synode cantonal ou le Conseil synodal.
-
 3. L'Eglise nationale catholique chrétienne
 Art. 73 [Teneur du 12. 9. 1995]
 Qualité de membre
@@ -736,10 +738,10 @@ soumettront à la sanction du Conseil-exécutif.
 Art. 79a [Introduit le 11. 12. 1985]
 Fin de la période de fonctions
 Les ecclésiastiques, s'ils sont en poste au moment de l'entrée en vigueur de l'article 33 a, ont la possibilité
+
 de mener à terme leur période de fonctions. Cependant, les ecclésiastiques nommés en vertu de l'article
 32, 1er alinéa et les ecclésiastiques auxiliaires sont tenus de prendre leur retraite au plus tard à la fin de
 l'année au cours de laquelle ils ont atteint l'âge de 70 ans.
-
 Art. 80
 Entrée en vigueur et abrogations
 1 La présente loi entrera en vigueur le 1er janvier 1946. Dès cette date, seront abrogés:
@@ -786,8 +788,8 @@ BL 1993/448; en vigueur dès le 1. 1. 1994
 10.11.1993 O
 BL 1993/714; en vigueur dès le 1. 1. 1994
 12.9.1995 L
-ROB 96–26; en vigueur dès le 1. 7. 1996 [ACE No 735 du 20 mars 1996:
 
+ROB 96–26; en vigueur dès le 1. 7. 1996 [ACE No 735 du 20 mars 1996:
 1. La modification de la loi du 6 mai 1945 sur l'organisation des cultes (RSB 410.11), approuvée le
 12 septembre 1995 par le Grand Conseil, entrera en vigueur le 1er juillet 1996, à l'exception de
 l'article 54 et du chiffre 4 des dispositions transitoires.
@@ -847,8 +849,10 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 [ACE no 1248 du 1. 7. 2009]
 
 10.4.2008 L
-ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010

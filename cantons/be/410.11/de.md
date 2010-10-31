@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118948/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/118950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -91,7 +91,8 @@ Landeskirchen wird beibehalten.
 2 Die Bildung neuer, die Vereinigung sowie die Veränderung in der Umschreibung bestehender
 
 Kirchgemeinden geschieht nach Anhörung der beteiligten Kirchgemeinden und der kirchlichen
-Oberbehörde durch Beschluss des Grossen Rates. [Fassung vom 12. 9. 1995]
+Oberbehörde durch Beschluss der zuständigen Kommission des Grossen Rates. Vorbehalten bleibt das
+Zugrecht des Grossen Rates. [Fassung vom 24. 3. 2010]
 3 Änderungen in der Umschreibung von Kirchgemeinden im Gebiet von Gesamtkirchgemeinden
 
 unterliegen der Genehmigung durch das Amt für Gemeinden und Raumordnung. [Fassung vom 23. 6. 1993]
@@ -121,6 +122,7 @@ Gesamtkirchgemeinden
 Gemeinden und Raumordnung zur Verwaltung ihrer gemeinsamen Angelegenheiten, wie insbesondere zur
 Vermögensverwaltung und zur Erhebung der Kirchensteuern, zu einer Gesamtkirchgemeinde
 zusammenschliessen.
+
 2 Die Organe der Gesamtkirchgemeinde und ihre Befugnisse werden durch ein Reglement bestimmt, das
 
 der Genehmigung durch das Amt für Gemeinden und Raumordnung unterliegt.
@@ -181,7 +183,6 @@ Summe der bewirtschaftbaren Stellenprozente. [Fassung vom 12. 9. 1995]
 2 Die Kirchgemeinden sind befugt, zu ihren Lasten weitere Pfarrstellen zu errichten. Die zuständigen
 
 kirchlichen Organe können nähere Bestimmungen erlassen. [Fassung vom 12. 9. 1995]
-
 3 Der Regierungsrat kann einer Kirchgemeinde die Errichtung von Hilfsgeistlichenstellen bewilligen.
 4 Nach Anhörung der beteiligten Kirchgemeinden können durch Beschluss des Regierungsrates in kleinen
 
@@ -312,7 +313,6 @@ Hilfsgeistlicher, Verweser, Inhaber, Bewerber, Regionalpfarrer [Fassung vom 11. 
 Pfarrerinnen sinngemäss Anwendung.
 
 IV. Die Pfarrwahl
-
 Art. 31 [Fassung vom 12. 9. 1995]
 Zuständigkeit für die Wahl
 1 Die Kirchgemeinden wählen ihre Geistlichen. Zuständiges Wahlorgan ist die Gesamtheit der
@@ -374,8 +374,8 @@ die Einführung des Urnensystems, allgemein oder für eine bestimmte Wahl, vorsc
 3 Die kirchliche Oberbehörde und der Kirchgemeinderat haben das Recht, dem Regierungsstatthalter in
 
 diesem Sinne Antrag zu stellen. [Fassung vom 23. 6. 1993]
-Art. 35
 
+Art. 35
 Gemeindetausch der Pfarrer
 1 Im Einverständnis der beteiligten Pfarrer können zwei Kirchgemeinden auf Antrag ihrer
 
@@ -438,6 +438,7 @@ Kirchgemeinde vergütet.
 gestellte Dienstwohnung während ihrer Amtszeit zu bewohnen. Ausnahmen können von der zuständigen
 Stelle der Justiz-, Gemeinde- und Kirchendirektion nach Anhörung der Kirchgemeinde aus wichtigen
 Gründen bewilligt werden.
+
 4 Befindet sich das Pfarrhaus im Eigentum des Kantons, entscheidet nach erteilter Ausnahmebewilligung
 
 die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 19. 4. 2004] nach Anhörung
@@ -493,7 +494,6 @@ Zugehörigkeit
 1 Die evangelisch-reformierte Landeskirche bekennt sich nach ihrer kirchlichen Ordnung zum Evangelium
 
 Jesu Christi gemäss den Grundsätzen der Reformation. Sie ist ein Glied der allgemeinen christlichen
-
 Kirche und gehört mit den übrigen evangelischen Kirchen zum Schweizerischen evangelischen
 Kirchenbund.
 2 Angehörige der evangelisch-reformierten Landeskirche sind alle Einwohner des Kantons Bern
@@ -543,7 +543,6 @@ Kirchensynode
 
 jeweils auf eine Amtsdauer von vier Jahren durch die in kirchlichen Angelegenheiten Stimmberechtigten
 gewählt.
-Wählbarkeit [Randtitel Eingefügt am 11. 12. 1985]
 2 Wählbar in die Kirchensynode sind alle in kirchlichen Angelegenheiten Stimmberechtigten. [Fassung
 
 vom 12. 9. 1995]
@@ -833,3 +832,5 @@ BAG 05–107, in Kraft am 1. 1. 2006
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
