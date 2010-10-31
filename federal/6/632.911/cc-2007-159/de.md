@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101001-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Oktober 2010)
+vom 16. März 2007 (Stand am 1. November 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -259,6 +259,7 @@ BA
 BB
 BD
 BF
+BH
 BI
 BJ
 BO
@@ -279,6 +280,7 @@ Bosnien und Herzegowina
 Barbados
 Bangladesch
 Burkina Faso
+Bahrain
 Burundi
 Benin
 Bolivien
@@ -296,7 +298,9 @@ X
 X
 X
 X
+X
 
+X
 X
 Die Präferenzansätze der Nrn.
 0901.1200/2200 (Kaffee) und der Nr.
@@ -306,7 +310,7 @@ schweizerischen Zolltarifs sind auf
 Waren mit Ursprung in diesem Land
 nicht anwendbar.
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 25. März 2009 (AS 2009 1148). Bereinigt gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 4097).
+Fassung gemäss Ziff. II Abs. 1 der V vom 25. März 2009 (AS 2009 1148). Bereinigt gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4097 4609).
 
 5
 
@@ -348,6 +352,7 @@ Cook-Inseln
 Kamerun
 China (Volksrepublik)
 
+CO
 CR
 CU
 CV
@@ -361,9 +366,8 @@ ER
 ET
 FJ
 FM
-GA
-GD
 
+Kolumbien
 Costa Rica
 Kuba
 Kap Verde
@@ -377,8 +381,6 @@ Eritrea
 Äthiopien
 Fidschi-Inseln
 Mikronesien
-Gabun
-Grenada
 
 CF
 
@@ -427,6 +429,8 @@ A
 
 B
 
+GA
+GD
 GE
 GH
 GI
@@ -435,6 +439,8 @@ GN
 GQ
 GS
 
+Gabun
+Grenada
 Georgien
 Ghana
 Gibraltar
@@ -521,8 +527,6 @@ ganz aus Seide, nicht mit Schappeseide, Bourretteseide oder anderen Spinnstoffen
 5607.9020, ex 5608.9000 (Jute und
 Kokosprodukte),
 5701.1000/5703.9000, 5705.0000,
-5805.0000, 6305.1000, ex 6305.9000
-(Kokosprodukte).
 7
 
 632.911
@@ -531,6 +535,14 @@ A
 
 B
 
+Zollbehandlung zugunsten der Entwicklungsländer
+
+C
+
+D E
+
+5805.0000, 6305.1000, ex 6305.9000
+(Kokosprodukte).
 KZ
 LA
 LC
@@ -573,8 +585,6 @@ NC
 NE
 NG
 NI
-NP
-NR
 
 Nördliche Marianen
 Mauretanien
@@ -588,16 +598,8 @@ Neukaledonien
 Niger
 Nigeria
 Nicaragua
-Nepal
-Nauru
 
 8
-
-Zollbehandlung zugunsten der Entwicklungsländer
-
-C
-
-D E
 
 X
 X
@@ -627,9 +629,6 @@ X
 X
 X
 X
-X
-
-X
 
 632.911
 
@@ -639,7 +638,14 @@ A
 
 B
 
+C
+
+D E
+
+NP
+NR
 NU
+OM
 PA
 PE
 PF
@@ -649,8 +655,8 @@ PK
 PM
 PN
 PY
-RS
 RW
+SA
 SB
 SC
 SD
@@ -666,7 +672,10 @@ TC
 TD
 TF
 
+Nepal
+Nauru
 Niue-Insel
+Oman
 Panama
 Peru
 Französisch-Polynesien
@@ -676,8 +685,8 @@ Pakistan
 St. Pierre und Miquelon
 Pitcairn-Inseln
 Paraguay
-Serbien
 Ruanda
+Saudiarabien
 Salomoninseln
 Seychellen
 Sudan
@@ -709,9 +718,10 @@ Ozeanien, Amerikanisch
 Uruguay
 Usbekistan
 St. Vincent und die
-Grenadinen
-Venezuela
-Britische Jungferninseln
+
+X
+
+X
 
 TG
 TH
@@ -729,12 +739,6 @@ UM
 UY
 UZ
 VC
-VE
-VG
-
-C
-
-D E
 
 X
 X
@@ -772,20 +776,9 @@ X
 
 A
 
-B
-
+VE
+VG
 VI
-
-Amerikanische Jungferninseln
-Vietnam
-Vanuatu
-Wallis und Futuna
-Samoa
-Kosovo
-Jemen
-Sambia
-Simbabwe
-
 VN
 VU
 WF
@@ -799,7 +792,22 @@ ZW
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
+B
+
 C
+
+Grenadinen
+Venezuela
+Britische Jungferninseln
+Amerikanische Jungferninseln
+Vietnam
+Vanuatu
+Wallis und Futuna
+Samoa
+Kosovo
+Jemen
+Sambia
+Simbabwe
 
 X
 X
