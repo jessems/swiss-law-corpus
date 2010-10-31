@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108676/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -376,8 +376,9 @@ der Entschädigung ist der Enteignete auf die Anmerkungsmöglichkeit aufmerksam 
 
 wenn er das enteignete Recht veräussern oder zu einem Zweck verwenden will, für den das
 Enteignungsrecht nicht gegeben ist. Für nicht bekannte Berechtigte erfolgt die Mitteilung durch
-Bekanntmachung im kantonalen Amtsblatt und im Amtsanzeiger der gelegenen Sache oder, wo kein
-solcher besteht, auf ortsübliche Weise.
+Bekanntmachung im kantonalen Amtsblatt und im amtlichen Anzeiger der gelegenen Sache. [Fassung vom
+24. 3. 2010]
+
 Art. 26
 3. Verwirkung
 1 Wird das Rückforderungsrecht nicht binnen 30 Tagen seit Mitteilung oder öffentlicher Bekanntmachung
@@ -539,9 +540,8 @@ Art. 40
 1 Der Regierungsrat setzt den Personen, die nach dem Verzeichnis des Gesuchstellers von der
 
 Enteignung betroffen werden, eine Frist von 30 Tagen an, innerhalb welcher schriftlich Einsprache
-erhoben werden kann. Ausserdem wird das Gesuch im Amtsblatt und im Amtsanzeiger der gelegenen
-Sache oder, wo kein solcher besteht, in ortsüblicher Weise unter Hinweis auf die Einsprachemöglichkeit
-veröffentlicht.
+erhoben werden kann. Ausserdem wird das Gesuch im Amtsblatt und im amtlichen Anzeiger der
+gelegenen Sache unter Hinweis auf die Einsprachemöglichkeit veröffentlicht. [Fassung vom 24. 3. 2010]
 2 Der Regierungsrat kann den Gesuchsteller verhalten, vor Veröffentlichung des Gesuches den Umfang
 
 des Werkes durch Aussteckungen, Profile, Modelle und dergleichen darzustellen.
@@ -599,7 +599,6 @@ Art. 44 [Fassung vom 28. 3. 2006]
 1 Das Gebiet des Kantons Bern wird in fünf Kreise eingeteilt, für welche je eine
 
 Enteignungsschätzungskommission als Enteignungsgericht ernannt wird.
-
 2 Die Enteignungsschätzungskreise entsprechen den Verwaltungsregionen des Kantons:
 
 1. Kreis die Verwaltungsregion Berner Jura;
@@ -758,9 +757,9 @@ Beschleunigung bis zum Entscheid.
 2 Im Interesse der zuverlässigen Ermittlung des Tatbestandes kann der Präsident der
 
 Schätzungskommission das Verfahren ganz oder teilweise bis zur Vollendung des Werkes einstellen.
-
 Art. 53
 d Entscheid der Schätzungskommission
+
 Im Entscheid der Schätzungskommission sind die einzelnen Bestandteile der Entschädigung ziffermässig
 auseinanderzuhalten.
 Art. 54
@@ -820,7 +819,6 @@ Art. 58
 
 Auszahlung der Entschädigung nicht einigen, so entwirft das Grundbuchamt [Fassung vom 28. 3. 2006]
 einen Verteilungsplan unter Berücksichtigung der Eintragungen im Grundbuch, der Urkunden des
-
 Entschädigungsverfahrens und in sinngemässer Anwendung der Gesetzgebung über die
 Zwangsverwertung von Grundstücken.
 2 Der Verteilungsplan wird unter Anzeige an die in Betracht kommenden Berechtigten und unter
@@ -878,10 +876,10 @@ Anhang
 GS 1965/231, in Kraft am 1. 1. 1966
 Änderungen
 7.9.1978 G
-
 betreffend Anpassung der Gesetzgebung des Kantons Bern in seinen neuen Grenzen, GS 1978/145, in
 Kraft am 1. 1. 1979
 17.9.1992 D
+
 GS 1992/332, in Kraft am 15. 12. 1992
 24.3.1994 G
 über den Finanzhaushalt, BAG 94–89 (II.), in Kraft am 1. 1. 1995
@@ -901,3 +899,5 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
