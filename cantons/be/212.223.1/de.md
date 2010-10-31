@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.1"
 title: "Verordnung über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121934/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/121945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22022"
 format: "pdf"
 ---
@@ -207,8 +207,8 @@ die Genehmigung des Antrags auf Aufhebung einer Stiftung zum Zweck der Liquidati
 
 b
 
-die Vorprüfung eines allfälligen Verteilungsplans, dessen Veröffentlichung im Amtsanzeiger und
-jeweiligen Amtsblatt sowie dessen Genehmigung,
+die Vorprüfung eines allfälligen Verteilungsplans, dessen Veröffentlichung im amtlichen Anzeiger
+[Fassung vom 25. 8. 2010] und jeweiligen Amtsblatt sowie dessen Genehmigung,
 
 c
 
@@ -287,14 +287,14 @@ die Prüfung und Genehmigung des Antrags auf Aufhebung einer Vorsorgeeinrichtung
 
 g
 
-die Veröffentlichung der Aufhebung und beantragten Verteilung von Mitteln im Amtsanzeiger und
-jeweiligen Amtsblatt,
+die Veröffentlichung der Aufhebung und beantragten Verteilung von Mitteln im amtlichen
+Anzeiger [Fassung vom 25. 8. 2010] und jeweiligen Amtsblatt,
 
 h
 
 die Veröffentlichung der beantragten Verteilung eines erheblichen Anteils von Mitteln im
-Amtsanzeiger und jeweiligen Amtsblatt sofern es sich nicht um ein Verfahren zur Teilliquidation
-handelt,
+amtlichen Anzeiger [Fassung vom 25. 8. 2010] und jeweiligen Amtsblatt sofern es sich nicht um
+ein Verfahren zur Teilliquidation handelt,
 
 i
 
@@ -380,7 +380,8 @@ Gemeinden die Gebühren nicht regeln, sind die Gebühren der GebV anwendbar.
 Art. 21
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Verordnung vom 11. August 1993 über die Amtsanzeiger (AnzV [BSG 103.21]):
+1. Verordnung vom 11. August 1993 über die Amtsanzeiger (AnzV) [Aufgehoben durch Änderung
+Gemeindeverordnung, BSG 170.111; BAG 10–68]:
 2. Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-,
 Gemeinde- und Kirchendirektion (Organisationsverordnung JGK, OrV JGK [BSG 152.221.131]):
 3. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
@@ -401,3 +402,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 21.10.2009 V
 BAG 09–127, in Kraft am 1. 1. 2010
+Änderungen
+
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
