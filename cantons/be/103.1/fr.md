@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.1"
 title: "Publikationsgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129983/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/129993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23114"
 format: "pdf"
 ---
@@ -225,67 +225,11 @@ Toute personne peut consulter les feuilles officielles auprès de la Chancelleri
 3. Feuilles officielles d'avis
 Art. 17
 
-Publication
-1 Les feuilles officielles d’avis sont les organes de publication officiels des communes et servent
-
-d’organes de publication spéciaux dans les districts et les arrondissements administratifs. [Teneur du 28. 3.
-2006]
-2 Les feuilles officielles d'avis sont publiées par les communes. Celles-ci peuvent se grouper sous forme
-
-de syndicats de communes, de personnes morales de droit privé ou dans le cadre de rapports
-contractuels de droit public ou privé. Elles peuvent mandater une entreprise privée pour éditer, imprimer et
-diffuser leurs feuilles officielles d'avis.
-3 Les feuilles officielles d'avis sont réputées reconnues par le canton [Teneur du 20. 3. 2006] dès que les
-
-dispositions statutaires qui régissent leurs organismes responsables ou les contrats d'édition ont été
-approuvés par l'Office des affaires communales et de l'organisation du territoire [Teneur du 23. 6. 1993] .
-4 Les feuilles officielles d'avis sont soumises à la surveillance de l'Office des affaires communales et de
-
-l'organisation du territoire [Teneur du 23. 6. 1993] .
+... [Abrogé le 24. 3. 2010]
 Art. 18
-Contenu, publication obligatoire
-1 Les feuilles officielles d'avis comportent une partie officielle et une partie non officielle.
-2 Les éditeurs sont tenus de publier les communiqués officiels dans la partie officielle de ces publications.
-3 Le principe de la neutralité confessionnelle et politique s'applique à la partie non officielle.
-
+... [Abrogé le 24. 3. 2010]
 Art. 19
-Ordonnances
-1 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. Il édicte des dispositions
-
-concernant notamment
-a
-
-les conditions de la reconnaissance par le canton [Teneur du 20. 3. 2006] ,
-
-b
-
-le mode de parution,
-
-c
-
-la surveillance,
-
-d
-
-le contenu autorisé de la partie non officielle, en particulier les annonces de caractère politique,
-
-e
-
-la compétence de refuser des annonces et la procédure à suivre,
-
-f
-
-l'insertion d'annonces émanant des autorités cantonales, ainsi que
-
-g
-
-la conservation et la consultation des feuilles officielles d'avis.
-
-2 Le Conseil-exécutif fixe en outre les catégories, le volume et la fréquence des communiqués du canton
-
-qui sont publiés à titre gracieux dans la partie officielle des feuilles officielles d'avis.
-3 Une procédure de consultation aura lieu préalablement.
-
+... [Abrogé le 24. 3. 2010]
 4. Recueil systématique des lois bernoises (RSB)
 Art. 20
 Contenu
@@ -304,7 +248,6 @@ validité est brève.
 Art. 21 [Teneur du 20. 3. 2006]
 Consultation
 Toute personne peut consulter le Recueil systématique des lois bernoises auprès de la Chancellerie
-
 d’Etat.
 5. Répertoires des textes publiés dans les recueils
 Art. 22
@@ -332,6 +275,7 @@ Art. 24
 Sont abrogés les lois et les décrets qui ne figurent pas dans les volumes I à V du Recueil officiel des lois,
 décrets et ordonnances du canton de Berne et qui ont été édictés avant le 1er janvier 1941.
 7.2 Rectifications
+
 Art. 25 [Teneur du 20. 3. 2006]
 Lois et décrets [Teneur du 20. 3. 2006]
 1 Lorsque des erreurs altérant manifestement le sens d'un acte législatif adopté par le Grand Conseil sont
@@ -356,7 +300,6 @@ dans le Recueil officiel des lois bernoises.
 8. Consultation prévue par le droit fédéral
 Art. 28 [Teneur du 20. 3. 2006]
 Toute personne peut consulter gratuitement le Recueil officiel du droit fédéral, le Recueil systématique du
-
 droit fédéral ainsi que la Feuille fédérale auprès de la Chancellerie d’Etat.
 9. Exécution, dispositions transitoires et finales
 9.1 Exécution
@@ -392,7 +335,10 @@ officielles et dans le Bulletin des lois, décrets et ordonnances sont réputés
 Art. 32
 Modification d'actes législatifs
 Les actes législatifs ci-après sont modifiés comme suit:
-1. Loi du 5 mai 1980 sur les droits politiques [RSB 141.1] (LDP):
+
+1. Loi du 5 mai 1980 sur les droits politiques (LDP): [Abrogée par L du 5. 6. 2012 sur les droits
+politiques (LDP); RSB 141.1]
+
 2. Loi du 8 novembre 1988 sur le Grand Conseil [RSB 151.21]:
 3. Loi du 25 avril 1991 portant adhésion du canton de Berne au concordat du 19 mai 1988 sur le
 contrôle des médicaments [Entrée en vigueur suspendue] (Loi d'adhésion au concordat sur les
@@ -412,7 +358,6 @@ la présidente: Zbinden
 le vice-chancelier: Krähenbühl
 Appendice
 18.1.1993 L
-
 BL 1993/123; en vigueur dès le 1. 1. 1994
 Modifications
 23.6.1993 L
@@ -424,3 +369,6 @@ ROB 06–105; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
 [ACE no 1248 du 1. 7. 2009]
+
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.1"
 title: "Publikationsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129983/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/129993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23114"
 format: "pdf"
 ---
@@ -217,69 +217,14 @@ Mit dem Tag der amtlichen Veröffentlichung gilt deren Inhalt als bekannt.
 Art. 16
 Einsichtnahme
 Jede Person kann die Amtsblätter bei der Staatskanzlei einsehen. [Fassung vom 20. 3. 2006]
-3. Amtsanzeiger
+3. ... [Aufgehoben am 24. 3. 2010]
 Art. 17
-Herausgabe
-1 Die Amtsanzeiger sind die amtlichen Publikationsorgane der Gemeinden und dienen als besondere
-
-Publikationsorgane in den Amtsbezirken und Verwaltungskreisen. [Fassung vom 28. 3. 2006]
-2 Die Amtsanzeiger werden von den Gemeinden herausgegeben. Die Gemeinden können sich zu diesem
-
-Zweck als Gemeindeverband, in einem öffentlichrechtlichen oder privatrechtlichen Vertragsverhältnis oder
-als juristische Person des Privatrechts zusammenschliessen und mit dem Verlag, Druck und Vertrieb eine
-private Unternehmung beauftragen.
-3 Die Amtsanzeiger erhalten die Anerkennung durch den Kanton [Fassung vom 20. 3. 2006] mit der
-
-Genehmigung der Satzungen ihrer Trägerschaft oder der Verlagsverträge durch das Amt für Gemeinden
-und Raumordnung [Fassung vom 23. 6. 1993] .
-4 Das Amt für Gemeinden und Raumordnung [Fassung vom 23. 6. 1993] übt die Aufsicht über die
-
-Amtsanzeiger aus.
+... [Aufgehoben am 24. 3. 2010]
 Art. 18
-Inhalt, Pflicht zur Veröffentlichung
-1 Die Amtsanzeiger bestehen aus einem amtlichen und einem nichtamtlichen Teil.
-2 Die Verleger sind verpflichtet, amtliche Mitteilungen im amtlichen Teil des Amtsanzeigers zu
 
-veröffentlichen.
-3 Für den nichtamtlichen Teil gilt der Grundsatz der konfessionellen und politischen Neutralität.
-
+... [Aufgehoben am 24. 3. 2010]
 Art. 19
-Verordnungen
-1 Der Regierungsrat regelt das Nähere in einer Verordnung. Er erlässt insbesondere Vorschriften über
-
-a
-
-die Voraussetzungen der Anerkennung durch den Kanton, [Fassung vom 20. 3. 2006]
-
-b
-
-die Erscheinungsweise,
-
-c
-
-die Aufsicht,
-
-d
-
-den zulässigen Inhalt des nichtamtlichen Teils, insbesondere die politischen Inserate,
-
-e
-
-die Zuständigkeit und das Verfahren bei der Abweisung von Inseraten,
-
-f
-
-die aufzunehmenden Inserate kantonaler Behörden sowie
-
-g
-
-die Aufbewahrung und Einsichtnahme.
-
-2 Der Regierungsrat regelt ferner Kategorien, Umfang und Häufigkeit der im amtlichen Teil der
-
-Amtsanzeiger unentgeltlich zu veröffentlichenden Mitteilungen des Kantons.
-3 Vorgängig ist ein Vernehmlassungsverfahren durchzuführen.
-
+... [Aufgehoben am 24. 3. 2010]
 4. Bernische Systematische Gesetzessammlung (BSG)
 Art. 20
 Inhalt
@@ -301,7 +246,6 @@ Jede Person kann die Bernische Systematische Gesetzessammlung bei der Staatskanz
 
 5. Register zu den Gesetzessammlungen
 Art. 22
-
 Die in der Bernischen Amtlichen Gesetzessammlung und in der Bernischen Systematischen
 Gesetzessammlung enthaltenen Erlasse werden jährlich je in einem Register zusammengefasst. Die
 Register enthalten ein Stichwortverzeichnis.
@@ -329,6 +273,7 @@ amtlichen Sammlung der Gesetze, Dekrete und Verordnungen des Kantons Bern aufgen
 sind, werden aufgehoben.
 7.2 Redaktionelle Berichtigung
 Art. 25 [Fassung vom 20. 3. 2006]
+
 Gesetze und Dekrete
 1 Werden in einem Gesetz oder Dekret nach der Schlussabstimmung im Grossen Rat sinnstörende
 
@@ -355,7 +300,6 @@ Bernischen Amtlichen Gesetzessammlung zu veröffentlichen.
 Art. 28 [Fassung vom 20. 3. 2006]
 Jede Person kann die Amtliche und die Systematische Sammlung des Bundesrechts sowie das
 Bundesblatt bei der Staatskanzlei kostenlos einsehen.
-
 9. Vollzugs-, Übergangs- und Schlussbestimmungen
 9.1 Vollzug
 Art. 29
@@ -390,7 +334,9 @@ Sammlung der Gesetze, Dekrete und Verordnungen veröffentlicht worden sind, gelt
 Art. 32
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1] (GPR):
+
+1. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR) [Aufgehoben durch G vom 5. 6. 2012
+über die politischen Rechte, BSG 141.1]:
 2. Gesetz vom 8. November 1988 über den Grossen Rat [BSG 151.21] (Grossratsgesetz):
 3. Gesetz vom 25. April 1991 über den Beitritt des Kantons Bern zum Konkordat vom 19. Mai 1988
 über die Kontrolle der Heilmittel [Inkraftsetzung ausstehend] (Heilmittelkonkordat-Gesetz):
@@ -410,7 +356,6 @@ Der Vizestaatsschreiber: Krähenbühl
 Anhang
 18.1.1993 G
 GS 1993/114, in Kraft am 1. 1. 1994
-
 Änderungen
 23.6.1993 G
 GS 1993/425, in Kraft am 1. 1. 1994
@@ -421,3 +366,5 @@ BAG 06–105, in Kraft am 1. 1. 2007
 28.3.2006 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
 2010
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11 .2010
