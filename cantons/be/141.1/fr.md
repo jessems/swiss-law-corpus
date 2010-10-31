@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129164/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/129169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -177,9 +177,9 @@ Fixation
 
 fédérales. Seules des votations cantonales présentant un caractère d'urgence peuvent avoir lieu en même
 temps que les élections au Conseil national ou au Grand Conseil.
-3 Les jours des scrutins sont publiés dans la Feuille officielle cantonale et dans les feuilles d'avis et sont
+3 Les jours des scrutins sont publiés dans la Feuille officielle cantonale et dans les feuilles officielles d'avis
 
-communiqués aux préfectures et aux Conseils communaux.
+[Teneur du 24. 3. 2010] et sont communiqués aux préfectures et aux Conseils communaux.
 4 Les initiatives et les objets soumis au référendum obligatoire sont soumis sans retard à la votation
 
 populaire, au plus tard toutefois dix mois après avoir été adoptés par le Grand Conseil. Le délai est le
@@ -399,8 +399,9 @@ Art. 27
 Candidatures et apparentements
 1 La Chancellerie d'Etat publie sans délai le jour de l'élection dans la Feuille officielle du canton ainsi que
 
-dans les feuilles d'avis ou selon les formes prévues par l'usage local. Elle requiert par ce moyen le dépôt
-de candidature et indique le délai utile ainsi que les prescriptions qui s'appliquent.
+dans les feuilles officielles d'avis [Teneur du 24. 3. 2010] ou selon les formes prévues par l'usage local. Elle
+requiert par ce moyen le dépôt de candidature et indique le délai utile ainsi que les prescriptions qui
+s'appliquent.
 2 Le Grand Conseil édicte par voie de décret les prescriptions utiles sur le contenu, la signature, le dépôt,
 
 la mise au point et la publication des candidatures ainsi que sur les apparentements. Dans la mesure du
@@ -445,7 +446,6 @@ Vote
 1 Celui qui utilise un bulletin électoral sans impression peut y inscrire à la main le nom de candidats
 
 éligibles et indiquer la dénomination ou le numéro d'ordre d'une liste de son choix.
-
 2 Celui qui utilise un bulletin électoral avec impression peut biffer le nom imprimé de candidats; il peut y
 
 porter le nom de candidats d'autres listes (panachages); il peut biffer le numéro d'ordre ou la dénomination
@@ -517,8 +517,8 @@ celui des candidats en lice qui a personnellement obtenu le plus de voix.
 
 sort (art. 39).
 Art. 36
-3. Répartition entre les listes apparentées [Teneur du 22. 9. 2002]
 
+3. Répartition entre les listes apparentées [Teneur du 22. 9. 2002]
 1 Lors de la répartition des sièges, tout groupe de listes apparentées est pris en considération comme s'il
 
 formait une seule liste.
@@ -573,8 +573,8 @@ transfert.
 4 ... [Abrogé le 30. 11. 2008]
 
 Art. 40 à 40b
-... [Abrogés le 30. 11. 2008]
 
+... [Abrogés le 30. 11. 2008]
 Art. 40c [Teneur du 22. 9. 2002]
 Viennent-ensuite [Teneur du 22. 9. 2002]
 1 Lorsqu'une personne élue au Grand Conseil refuse son élection ou qu'un membre du Grand Conseil
@@ -629,7 +629,6 @@ communique au Conseil-exécutif.
 4 ... [Abrogé le 10. 4. 2008]
 
 2. Election selon le mode majoritaire
-
 2.1 Election du Conseil-exécutif et élection des représentants du canton de Berne au Conseil des
 Etats
 Art. 42
@@ -674,8 +673,8 @@ L’article 18 s’applique par analogie à la validation des élections prévue
 Art. 49
 Survenance de motifs d'incompatibilité et d'exclusion
 Le Grand Conseil édicte par voie de décret les prescriptions relatives à la procédure en cas de
-survenance de motifs d'incompatibilité et d'exclusion.
 
+survenance de motifs d'incompatibilité et d'exclusion.
 Art. 50
 Elections complémentaires
 1. Démission
@@ -734,7 +733,7 @@ dans la Feuille officielle, in extenso;
 
 b
 
-dans les feuilles d'avis, par leur seul titre.
+dans les feuilles officielles d'avis [Teneur du 24. 3. 2010] , par leur seul titre.
 
 2 Cette publication a lieu au plus tard trois semaines après la clôture de la session et mentionne:
 
@@ -748,7 +747,6 @@ b
 que le référendum peut être lancé et quels sont les conditions et délais applicables.
 
 Art. 55
-
 Forme et contenu de la demande de référendum
 1. Liste et cartes de signatures
 1 Celui qui veut demander le référendum doit signer une liste ou une carte de signatures qui comporte les
@@ -820,6 +818,7 @@ Dépôt de la demande de référendum
 à la Chancellerie d'Etat ou envoyées à son adresse d'un bureau de poste suisse par l'un ou plusieurs des
 signataires au plus tard trente jours après l'écoulement du délai référendaire.
 2 Une demande de référendum ne peut pas être retirée.
+
 3 Les listes et cartes de signatures remises à la Chancellerie ne peuvent être ni restituées ni consultées.
 
 Art. 59
@@ -877,6 +876,7 @@ Elles sont formulées comme suit:
 2. Acceptez-vous le projet populaire A?
 3. Acceptez-vous le projet populaire B?
 etc.
+
 3 La majorité est déterminée séparément pour chacune des questions. Les suffrages blancs et les
 
 suffrages nuls ne sont pas pris en considération.
@@ -954,8 +954,8 @@ Art. 63
 1 Trois exemplaires définitifs des listes et cartes doivent être déposés auprès de la Chancellerie d'Etat
 
 avant le début de la collecte des signatures.
-2 Le délai pour demander l'attestation de la qualité d'électeur court dès le jour de ce dépôt (art. 64, 2e al.).
 
+2 Le délai pour demander l'attestation de la qualité d'électeur court dès le jour de ce dépôt (art. 64, 2e al.).
 3 Le comité d'initiative doit indiquer sur les listes et cartes la date du dépôt attestée par la Chancellerie
 
 d'Etat.
@@ -1011,8 +1011,8 @@ cantonales et fédérales.
 votations et élections et il valide les résultats des votations et élections pour autant qu’aucune autre
 autorité ne soit compétente en la matière. [Teneur du 10. 4. 2008]
 Art. 68
-Chancellerie d'Etat
 
+Chancellerie d'Etat
 1 La Chancellerie d'Etat remet en temps utile aux préfectures les documents nécessaires à l'exercice des
 
 droits politiques ainsi qu'à l'organisation des votations et élections cantonales et fédérales, à charge pour
@@ -1089,8 +1089,8 @@ outre, la composition du bureau électoral sera publiée selon les formes prévu
 il détermine le résultat du scrutin.
 Art. 72
 2. Membres permanents
-Les membres permanents des bureaux électoraux doivent exercer leur charge ou être disponibles à
 
+Les membres permanents des bureaux électoraux doivent exercer leur charge ou être disponibles à
 toutes les votations et élections ayant lieu dans leur circonscription électorale pendant la durée de leur
 mandat. Au moins un membre permanent du bureau doit assister en permanence aux opérations de
 dépouillement.
@@ -1161,6 +1161,7 @@ Registre des électeurs
 
 précède le scrutin, lorsqu'il est certain que les conditions de participation à la votation ou l'élection seront
 remplies le jour du scrutin.
+
 5 Le registre des électeurs peut être consulté par tout électeur.
 
 Art. 76a [Introduit le 31. 3. 2009]
@@ -1338,7 +1339,6 @@ l’élection ou de la votation, à 8 heures et la veille, de 8 à 18 heures. [T
 2 Dans ce cas, le secret du vote doit être sauvegardé.
 
 Art. 80
-
 Délais
 1. Computation
 1 Lorsqu'un délai se compte par jour et qu'il faut le communiquer aux participants, il commence à courir le
@@ -1399,8 +1399,8 @@ juridiction administratives [RSB 155.21]. [Teneur du 5. 11. 1990]
 
 organes sont responsables des irrégularités constatées.
 2. Recours
-Art. 86
 
+Art. 86
 Voies de recours
 1. Recours en matière de droit de vote
 1 Les décisions des autorités communales ou cantonales qui violent le droit de vote peuvent faire l'objet
@@ -1476,9 +1476,9 @@ que les irrégularités alléguées, en raison de leur nature et de leur ampleur
 déterminante sur le résultat du scrutin.
 Art. 91 [Teneur du 10. 4. 2008]
 Instruction du recours [Teneur du 10. 4. 2008]
+
 Si le Conseil-exécutif est instance de recours, l’instruction du recours incombe à la Chancellerie d’Etat. Si
 des opérations de la Chancellerie d’Etat sont attaquées ou que cette dernière paraisse prévenue en raison
-
 d’une autre forme de collaboration, l’instruction du recours incombe à la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques.
 Art. 92
@@ -1545,6 +1545,7 @@ sur les droits politiques [RS 161.1]).
 
 3. Dispositions pénales
 Art. 96
+
 1 Les agents [Teneur du 14. 12. 2004] cantonaux ou communaux ainsi que les membres des autorités
 
 communales ou des bureaux électoraux qui violent les devoirs de fonction que leur imposent la présente
@@ -1599,8 +1600,8 @@ le président: Krähenbühl
 le vice-chancelier: Maeder
 
 Annexe 1 [Introduite le 30. 11. 2008]
-à l’article 24b
-Le cercle électoral du Mittelland septentrional au sens de l’article 24b se compose des communes
+à l'article 24b
+Le cercle électoral du Mittelland septentrional au sens de l'article 24b se compose des communes
 municipales suivantes:
 1. Allmendingen,
 2. ... [Abrogé le 24. 2. 2009]
@@ -1650,8 +1651,8 @@ municipales suivantes:
 45. Zollikofen,
 46. Zuzwil (BE).
 Annexe 2 [Introduite le 30. 11. 2008]
-à l’article 24b
-Le cercle électoral du Mittelland méridional au sens de l’article 24b se compose des communes
+à l'article 24b
+Le cercle électoral du Mittelland méridional au sens de l'article 24b se compose des communes
 municipales suivantes:
 1. ... [Abrogé le 24. 2. 2009]
 2. Albligen,
@@ -1772,14 +1773,16 @@ en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
 31.3.2009 L
 ROB 09–111; en vigueur dès le 1. 1. 2010
 Dispositions transitoires
-1. Si la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)
-n'entre en vigueur qu’après le 1er janvier 2012, les élections de renouvellement général des
-autorités d’arrondissement au sens de l’article 43, lettres b et c LDP ont lieu au cours du premier
+1. Si la loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
+n'entre en vigueur qu'après le 1er janvier 2012, les élections de renouvellement général des
+autorités d'arrondissement au sens de l'article 43, lettres b et c LDP ont lieu au cours du premier
 semestre de 2011.
 
-2. La période de fonction de ces autorités d’arrondissement débute le 1er janvier 2012 et prend fin à
-la date d’entrée en vigueur de la LOJM.
+2. La période de fonction de ces autorités d'arrondissement débute le 1er janvier 2012 et prend fin à
+la date d'entrée en vigueur de la LOJM.
 La Chancellerie fédérale a approuvé cette modification de loi le 1er décembre 2009. (ROB 10–14)
 11.6.2009 L
 ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
 vigueur dès le 1. 1. 2010 [ACE no 1885 du 28 octobre 2009]
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
