@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/108605/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -68,13 +68,14 @@ werden, das nach den Artikeln 7 oder 8 beitragsberechtigt ist.
 maximal 20 000 Franken pro Region.
 Art. 6a [Eingefügt am 24. 10. 2007]
 Regionalkonferenzen
-1 An die Verwaltungskosten wird jeder Regionalkonferenz ein Grundbeitrag von 8000 bis 12 000 Franken
+1 Der Kanton gewährt jeder Regionalkonferenz einen Grundbeitrag von 8000 bis 12 000 Franken sowie
 
-sowie ein Pro-Kopf- Beitrag von 55 Rappen bis 1 Franken gewährt. Der Regierungsrat legt die Höhe des
-Pro-Kopf-Beitrags jährlich fest.
-2 Die für den Pro-Kopf-Beitrag massgebliche Einwohnerzahl wird nach Artikel 7 des Gesetzes vom 27.
+einen Pro-Kopf-Beitrag von 55 Rappen bis 1 Franken. Der Regierungsrat legt jährlich für jede
+Regionalkonferenz die Höhe des Grundbeitrags und des Pro-Kopf-Beitrags fest. [Fassung vom 25. 8. 2010]
+2 Die für den Pro-Kopf-Beitrag massgebliche Einwohnerzahl wird nach den Artikeln 7 und 9 des Gesetzes
 
-November 2000 über den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) ermittelt.
+vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) ermittelt. [Fassung vom 25. 8.
+2010]
 3 Der zweisprachigen Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden zusätzlich die
 
 ausgewiesenen Übersetzungskosten vergütet.
@@ -279,3 +280,6 @@ BAG 03–95, in Kraft am 1. 1. 2004 bzw. 1. 1. 2006 (Art. 15)
 über die Regionalkonferenzen, BAG 07–119 (Art. 12), in Kraft am 1. 1. 2008
 24.6.2009 V
 Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
+25.8.2010 V
+
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
