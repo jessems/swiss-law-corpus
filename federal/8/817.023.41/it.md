@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20090525-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ contatto con le mucose, la pelle e i capelli nonché
 sulle candele, sui fiammiferi, sugli accendini e sugli articoli
 per scherzi
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano)1
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° novembre 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 38–40, 41 capoverso 2, 42 capoversi 2 e 3, 43
@@ -51,7 +51,8 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 2
 RS 817.02
 3
-Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta mod.
+é stato tenuto conto in tutto il presente testo.
 
 1
 
@@ -62,9 +63,12 @@ Derrate alimentari e oggetti d'uso
 Capitolo 2:
 Oggetti d’uso che vengono a contatto con le mucose, la pelle e i capelli
 Sezione 1:
-Requisiti per gli oggetti contenenti nichelio che vengono a contatto
-con la pelle
-Art. 24
+Requisiti per gli oggetti contenenti nichelio e cadmio che vengono a
+contatto con la pelle4
+Art. 25
+
+Oggetti contenenti nichelio6
+
 1 Gli oggetti che vengono a contatto diretto con la pelle per un periodo prolungato,
 
 come orecchini, montature di occhiali, collane, bracciali e catenelle, braccialetti da
@@ -75,12 +79,25 @@ fibbie di cinture, non devono cedere più di 0,5 μg di nichelio per cm2 e setti
 
 deve essere di qualità tale che il valore limite non sia superato durante un periodo di
 uso normale dell’oggetto di almeno due anni. Il controllo si svolge conformemente
-alle norme tecniche stabilite nell’allegato 1.5
+alle norme tecniche stabilite nell’allegato 1.7
 3 I perni destinati alla prima perforazione e altri perni introdotti nei lobi perforati
-
 degli orecchi o in altre parti del corpo perforate non devono cedere più di 0,2 µg di
 nichelio per cm2 e settimana. Questa regola si applica parimenti ai dispositivi di
-chiusura.6
+chiusura.8
+
+Art. 2a9
+
+Oggetti contenenti cadmio
+
+Gli oggetti di cui all’articolo 2 capoverso 1 possono rilasciare la seguente quantità di
+cadmio se sono destinati a:
+a.
+
+adulti: non più di 100 μg alla settimana;
+
+b.
+
+bambini: non più di 25 μg alla settimana.
 
 Sezione 2: Piercing, tatuaggi, trucco permanente e pratiche affini
 Art. 3
@@ -90,36 +107,43 @@ Definizioni
 1 Per piercing s’intende la perforazione di parti del corpo, ad esempio i lobi degli
 
 orecchi, allo scopo di introdurvi un oggetto ornamentale.
+
+4
+5
+6
+7
+8
+9
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5121).
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
+Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2391).
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+
 2 Per tatuaggio s’intende l’introduzione (microimpianto) di pigmenti coloranti nello
 
 strato dermico della pelle mediante speciali aghi e apposite macchine per tatuaggi.
 Le immagini e gli ornamenti così prodotti durano per tutta la vita della persona
 tatuata.
-3 Per trucco permanente s’intende l’introduzione (microimpianto) di pigmenti colo-
-
-ranti nello strato dermico della pelle; la stabilità dei pigmenti coloranti impiegati è
+3 Per trucco permanente s’intende l’introduzione (microimpianto) di pigmenti coloranti nello strato dermico della pelle; la stabilità dei pigmenti coloranti impiegati è
 inferiore rispetto a quella del tatuaggio.
 4 In relazione ai prodotti di cui alla presente sezione, per sterile s’intende l’assenza
 
 di organismi vitali, compresi i virus.
-
-4
-5
-6
-
-2
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5121).
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
-Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
-(RU 2009 2391).
-
-Oggetti che vengono a contatto con il corpo umano
-
 Art. 4
-
-817.023.41
 
 Obbligo di diligenza
 
@@ -133,12 +157,11 @@ per il trucco permanente
 
 1 I piercing non devono provocare colorazioni indelebili della pelle.
 2 In caso di impiego conforme alla destinazione, i colori per tatuaggi e i colori per il
-
 trucco permanente non devono mettere in pericolo la salute dei consumatori.
 3 I colori per tatuaggi e i colori per il trucco permanente non devono contenere
 
 nessuna delle seguenti sostanze:
-a.7 ammine aromatiche di cui all’allegato 1a e coloranti azoici o pigmenti che a
+a.10 ammine aromatiche di cui all’allegato 1a e coloranti azoici o pigmenti che a
 causa di una dissociazione riduttiva formano le ammine aromatiche di cui
 all’allegato 1a; l’articolo 21 si applica per analogia;
 b.
@@ -148,7 +171,7 @@ coloranti di cui all’allegato 2;
 c.
 
 coloranti di cui all’allegato 2, colonne 2–4 dell’ordinanza del DFI del
-23 novembre 20058 sui cosmetici (OCos);
+23 novembre 200511 sui cosmetici (OCos);
 
 d.
 
@@ -156,7 +179,7 @@ sostanze di cui all’allegato 4 OCos;
 
 e.
 
-sostanze di cui all’articolo 5 lettere g–i dell’ordinanza del 18 maggio 20059
+sostanze di cui all’articolo 5 lettere g–i dell’ordinanza del 18 maggio 200512
 sui prodotti chimici;
 
 f.
@@ -167,44 +190,35 @@ sostanze aromatiche e odorose.
 
 mente conservanti che secondo l’allegato 3 OCos sono ammessi per prodotti che
 rimangono sulla pelle. Si applicano le concentrazioni massime ivi menzionate. Non
-sono ammesse le combinazioni di diversi conservanti che figurano nella OCos.10
-Art. 6
-
-Requisiti relativi all’igiene dei colori per tatuaggi, di colori per il
-trucco permanente e di perni destinati alla prima perforazione11
-
-1 I colori per tatuaggi e per il trucco permanente devono essere fabbricati e confe-
-
-zionati in modo da garantirne la sterilità fino al primo uso. Dopo l’apertura della
-confezione devono essere adottati tutti i provvedimenti volti ad escludere qualsiasi
-contaminazione microbica.12
-7
-8
-9
+sono ammesse le combinazioni di diversi conservanti che figurano nella OCos.13
 10
 11
 12
+13
 
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 RS 817.023.31
 RS 813.11
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5121).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5121).
 
 3
 
 817.023.41
+Art. 6
 
 Derrate alimentari e oggetti d'uso
 
+Requisiti relativi all’igiene dei colori per tatuaggi, di colori per il
+trucco permanente e di perni destinati alla prima perforazione14
+
+1 I colori per tatuaggi e per il trucco permanente devono essere fabbricati e confezionati in modo da garantirne la sterilità fino al primo uso. Dopo l’apertura della
+confezione devono essere adottati tutti i provvedimenti volti ad escludere qualsiasi
+contaminazione microbica.15
 2 Al momento del primo impiego i perni destinati alla prima perforazione devono
 
 essere sterili.
-Art. 713
+Art. 716
 
 Requisiti degli apparecchi e degli strumenti per il piercing,
 il tatuaggio e il trucco permanente
@@ -246,6 +260,12 @@ se necessario, le avvertenze e le istruzioni per l’uso.
 
 2 Sugli imballaggi di gioielli per piercing devono figurare le seguenti indicazioni:
 
+14
+15
+16
+
+4
+
 a.
 
 il nome e l’indirizzo della persona o della ditta che fabbrica, importa, confeziona o consegna l’oggetto per il piercing;
@@ -255,25 +275,25 @@ b.
 i perni destinati alla prima perforazione devono essere caratterizzati come
 tali.
 
-3 Le indicazioni di cui ai capoversi 1 e 2 nonché quelle relative alla composizione
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5121).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5121).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+
+3 Le indicazioni di cui ai capoversi 1 e 2 nonché quelle relative alla composizione
 del materiale per i gioielli per il piercing devono essere rese accessibili ai consumatori su richiesta.
+
 Art. 9
 
 Direttive professionali specifiche
 
 L’Ufficio federale della sanità pubblica (UFSP) può esaminare direttive professionali specifiche di buona prassi di lavoro in materia di piercing, tatuaggio e trucco
 permanente e raccomandarne l’applicazione.
-
-13
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
 
 Sezione 3: Lenti a contatto cosmetiche afocali
 Art. 10
@@ -320,20 +340,31 @@ c.
 l’indicazione che:
 1. la durata di utilizzazione giornaliera individuale delle lenti a contatto
 cosmetiche afocali deve essere stabilita da uno specialista al momento
-della consegna al consumatore;
+della consegna al consumatore,
 2. le lenti a contatto cosmetiche afocali non sono adatte per correggere
-difetti di vista;
+difetti di vista,
 3. le lenti a contatto cosmetiche afocali possono limitare la capacità di
-guidare;
-4. la posizione e la forma delle lenti a contatto cosmetiche afocali dovrebbero essere controllate regolarmente da uno specialista;
-5. le lenti a contatto cosmetiche afocali non sostituiscono gli occhiali da
+guidare,
+4. la posizione e la forma delle lenti a contatto cosmetiche afocali dovrebbero essere controllate regolarmente da uno specialista,
+
+5
+
+817.023.41
+
+Derrate alimentari e oggetti d'uso
+
+5.
+
+le lenti a contatto cosmetiche afocali non sostituiscono gli occhiali da
 sole;
-6. possono essere utilizzate unicamente lenti a contatto cosmetiche afocali
+possono essere utilizzate unicamente lenti a contatto cosmetiche afocali
 estratte da imballaggi originali non aperti e non danneggiati.
 
-3 Le indicazioni di cui al capoverso 2 possono essere sostituite da pittogrammi
+6.
 
+3 Le indicazioni di cui al capoverso 2 possono essere sostituite da pittogrammi
 riconosciuti a livello internazionale secondo l’allegato 3.
+
 Art. 12
 
 Certificato di conformità
@@ -342,12 +373,6 @@ Certificato di conformità
 
 certificato di conformità da cui emerga che il prodotto è stato controllato secondo le
 norme di cui all’allegato 3.
-5
-
-817.023.41
-
-Derrate alimentari e oggetti d'uso
-
 2 Il certificato di conformità deve essere redatto in una lingua ufficiale o in inglese e
 
 contenere le seguenti indicazioni:
@@ -369,65 +394,51 @@ il luogo di conservazione dei rapporti d’analisi.
 contatto cosmetiche afocali. In caso di produzione in serie, il termine decorre a
 partire dal completamento dell’ultimo esemplare.
 
-Sezione 4: Oggetti d’uso per lattanti14 e bambini piccoli
+Sezione 4: Oggetti d’uso per lattanti17 e bambini piccoli
 Art. 13
 
-Campo d’applicazione e definizione15
+Campo d’applicazione e definizione18
 
 1 La presente sezione si applica agli oggetti d’uso per lattanti e bambini fino a
 36 mesi.
 2 Per «articolo di puericultura» ai sensi della presente sezione s’intende qualsiasi
 
 prodotto destinato a conciliare il sonno, il rilassamento, l’igiene o il nutrimento del
-lattante.16
-Art. 1417
+lattante.19
+Art. 1420
 
 Requisiti generali relativi ad articoli di puericultura
 
-1 Gli articoli di puericultura non devono contenere più di 0,1 per cento in massa
+1 Gli articoli di puericultura non devono contenere più dello 0,1 per cento in massa
 
 (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di
-bis(2-etilesile) (DEHP18), ftalato di dibutile (DBP19) e ftalato di butilbenzile
-(BBP20).
-2 Gli articoli di puericultura che possono essere messi in bocca da lattanti e bambini
-
-piccoli non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP21), ftalato
-di disodecile (DIDP22) e ftalato di diottile (DNOP23).
-
-14
-15
-16
 17
-
 18
 19
 20
-21
-22
-23
 
 6
 
-Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta mod.
+é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5121). Vedi anche la disp. trans. della modifica del 15 nov. 2006 alla fine del
-presente testo.
-N. CAS 117-81-7; Einecs-Nr. 204-211-0
-N. CAS 84-74-2; Einecs-Nr. 201-557-4
-N. CAS 85-68-7; Einecs-Nr. 201-622-7
-N. CAS 28553-12-0 e 68515-48-0; n. Einecs 249-079-5 e 271-090-9
-N. CAS 26761-40-0 e 68515-49-1; n. Einecs 247-977-1 e 271-091-4
-N. CAS 117-84-0; n. Einecs 204. 214-7
+(RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 
 Oggetti che vengono a contatto con il corpo umano
 
-Art. 14a24
-
 817.023.41
+
+bis(2-etilesile) (DEHP21), ftalato di dibutile (DBP22) e ftalato di butilbenzile
+(BBP23).24
+2 Gli articoli di puericultura che possono essere messi in bocca da lattanti e bambini
+
+piccoli non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP25), ftalato
+di disodecile (DIDP26) e ftalato di diottile (DNOP27).
+Art. 14a28
 
 Biberon e succhiotti
 
@@ -442,10 +453,9 @@ b.
 
 sostanze N-nitrosificabili: 0,1 mg per kg di parti di elastomero o gomma.
 
-2 I poppatoi per biberon e le tettarelle devono contenere al massimo 0,5 per cento in
+2 ...29
 
-massa di zinco.
-Art. 14b25
+Art. 14b30
 
 Biberon
 
@@ -467,37 +477,32 @@ Campo d’applicazione
 1 La presente sezione si applica ai materiali tessili di cui all’articolo 42 capoverso 1
 
 ODerr.
-2 ...26
-
-Art. 1727
-Art. 1828
-
-Requisiti
-
-1 I materiali tessili devono essere confezionati in modo tale da non presentare un
-
-pericolo eccessivo sotto il profilo dell’infiammabilità e della combustibilità.
-
+21
+22
+23
 24
-
 25
-
 26
 27
 28
+29
+30
 
+N. Chemical Abstract Sevice (CAS) 117-81-7; n. European Inventory of Existing
+Commercial Chemical Substances (Einecs) 204-211-0
+N. CAS 84-74-2; n. Einecs 201-557-4
+N. CAS 85-68-7; n. Einecs 201-622-7
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+N. CAS 28553-12-0 e 68515-48-0; n. Einecs 249-079-5 e 271-090-9
+N. CAS 26761-40-0 e 68515-49-1; n. Einecs 247-977-1 e 271-091-4
+N. CAS 117-84-0; n. Einecs 204. 214-7
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5121). Vedi anche la disp. trans. della modifica del 15 nov. 2006 alla fine del
-presente testo.
+(RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+Abrogato dal n. I dell’O del DFI del 13 ott. 2010, con effetto dal 1° nov. 2010
+(RU 2010 4763).
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5121). Vedi anche la disp. trans. della modifica del 15 nov. 2006 alla fine del
-presente testo.
-Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6123).
-Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6123).
-Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6123).
+(RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 
 7
 
@@ -505,16 +510,28 @@ Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° 
 
 Derrate alimentari e oggetti d'uso
 
+2 ...31
+
+Art. 1732
+Art. 1833
+
+Requisiti
+
+1 I materiali tessili devono essere confezionati in modo tale da non presentare un
+
+pericolo eccessivo sotto il profilo dell’infiammabilità e della combustibilità.
+
 2 Gli indumenti e i filati per la fabbricazione di indumenti devono essere confezio-
 
 nati in modo tale da impedire che la fiamma si propaghi rapidamente sulla superficie
 del tessuto senza che nel contempo bruci la struttura fondamentale di quest’ultimo
 («surface flash»).
-3 L’UFSP stabilisce, nell’allegato 8a della presente ordinanza, norme tecniche atte a
 
+3 L’UFSP stabilisce, nell’allegato 8a della presente ordinanza, norme tecniche atte a
 concretizzare i requisiti di cui ai capoversi 1 e 2. Per quanto possibile, designa
 norme armonizzate a livello internazionale.
-Art. 1929
+
+Art. 1934
 Art. 20
 
 Test
@@ -522,18 +539,47 @@ Test
 1 Per determinare il comportamento al fuoco di tessili ai sensi dell’articolo 18 si
 
 devono applicare le norme tecniche stabilite nell’allegato 5.
-2 ... 30
+2 ... 35
 
 Sezione 6:
-Sostanze chimiche in materiali tessili e in prodotti di pelletteria
+Sostanze chimiche in materiali tessili, in prodotti di pelletteria e in altri
+oggetti che vengono a contatto con il corpo umano36
 Art. 21
 
 Coloranti azoici
 
-1 Gli oggetti di cui all’allegato 6 non devono contenere coloranti azoici che, a causa
+1 I materiali tessili e i prodotti di pelletteria di cui nell’allegato 6 nonché le loro parti
 
-di una dissociazione riduttiva di uno o più gruppi azoici, possono emettere per
-chilogrammo di prodotto più di 30 mg di ammini aromatici secondo l’allegato 7.
+colorate non devono contenere coloranti azoici che, a causa di una dissociazione
+
+31
+32
+33
+34
+35
+36
+
+8
+
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6123).
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+
+riduttiva di uno o più gruppi azoici, possono emettere uno o più ammini aromatici di
+cui nell’allegato 7 in una concentrazione superiore a 30 mg/kg.37
 2 Al fine di determinare gli ammini aromatici secondo l’allegato 7 si applicano le
 
 norme tecniche enunciate nell’allegato 8.
@@ -555,34 +601,68 @@ c.
 
 para-ferilendiamina.
 
+1bis I materiali tessili, i prodotti di pelletteria e gli altri oggetti che vengono a contat-
+
+to con il corpo umano non devono contenere più di 0,1 mg/kg di dimetilfumarato38.39
+
+1ter Nei seguenti oggetti, la concentrazione di stagno proveniente da composti di
+
+dioctilstagno non deve superare lo 0,1 per cento in massa:
+a.
+
+materiali tessili;
+
+b.
+
+guanti;
+
+c.
+
+calzature e loro parti;
+
+d.
+
+articoli di puericultura, compresi i pannolini;
+
+e.
+
+articoli per l’igiene femminile.40
+
 2
 
 L’ammissibilità dell’impiego di altre sostanze, in particolare di sostanze a effetto
-ignifugo, è retta dall’ordinanza del 18 maggio 200531 sulla riduzione dei rischi
+ignifugo, è retta dall’ordinanza del 18 maggio 200541 sulla riduzione dei rischi
 inerenti ai prodotti chimici.
 
-29
-30
-31
+Sezione 7:42 Cordoncini e lacci nell’abbigliamento per bambini
+Art. 22a
+1 I cordoncini e i lacci nei vestiti per bambini fino all’età di 14 anni devono essere
+apposti in modo tale che il pericolo di rimanere impigliati, strangolati o feriti sia
+ridotto al minimo.
 
-8
+37
+38
+39
+40
+41
+42
 
-Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6123).
-Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6123).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+N. CAS 624-49-7
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
 RS 814.81
+Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 
-Oggetti che vengono a contatto con il corpo umano
+9
 
 817.023.41
 
-Sezione 7:32 Cordoncini e lacci nell’abbigliamento per bambini
-Art. 22a
-1 I cordoncini e i lacci nei vestiti per bambini fino all’età di 14 anni devono essere
+Derrate alimentari e oggetti d'uso
 
-apposti in modo tale che il pericolo di rimanere impigliati, strangolati o feriti sia
-ridotto al minimo.
 2 Si presume che i cordoncini e i lacci di cui al capoverso 1 siano conformi ai requi-
 
 siti di sicurezza se soddisfano le norme secondo l’allegato 8a.
@@ -596,6 +676,7 @@ Candele, bastoncini fumiganti e oggetti simili
 
 processo di combustione, sostanze o miscele di sostanze unicamente in quantitativi
 che non mettano in pericolo la salute.
+
 2 Il tenore di piombo degli stoppini di candele non deve superare i 600 mg/kg.
 
 Art. 24
@@ -609,7 +690,7 @@ recanti la ditta del fabbricante o la sua marca depositata.
 3 L’imballaggio posto a diretto contatto con i fiammiferi (scatola, bustine di fiammi-
 
 feri da staccare, ecc.) dev’essere di materiale resistente e tale da garantire un’adeguata protezione dei fiammiferi.
-Art. 2533
+Art. 2543
 
 Accendini
 
@@ -619,29 +700,23 @@ ottenute da uno sfregamento meccanico su una pietra focaia oppure utilizzando
 l’effetto piezo-elettrico. Di regola servono ad accendere di proposito articoli per
 fumatori come sigarette, sigari e pipe oppure materiali come carta e stoppini.
 2 Come combustibili possono essere impiegati benzina o gas liquidi quali propano o
-
 butano.
 3 Gli accendini devono essere provvisti di un dispositivo di sicurezza a prova di
 
 bambino secondo il capoverso 4. Sono eccettuati gli accendini ricaricabili che soddisfano le seguenti condizioni:
-a.
 
-32
-33
+43
+44
+
+10
+
+a.
 
 all’accendino si applica una garanzia del fabbricante valida almeno due anni
 secondo la direttiva 1999/44/CE del Parlamento europeo e del Consiglio del
-Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
-
-9
-
-817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-25 maggio 199934 su taluni aspetti della vendita e delle garanzie dei beni di
+25 maggio 199944 su taluni aspetti della vendita e delle garanzie dei beni di
 consumo;
+
 b.
 
 l’accendino è concepito in modo tale da assicurare una durata di vita di
@@ -651,10 +726,16 @@ in modo sicuro lungo la sua intera durata di vita;
 c.
 
 le parti dell’accendino che non sono di consumo, ma sono soggette a possibile usura o suscettibili di rompersi nel corso di un uso continuativo dopo la
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
+GU L 171 del 7.7.1999, pag. 12
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+
 scadenza del periodo di garanzia devono poter essere sostituite o riparate
 presso un centro servizi post-vendita autorizzato o specializzato con sede in
 Svizzera o nell’Unione europea.
-
 4 Per accendino munito di un dispositivo di sicurezza a prova di bambino si intende
 
 un accendino che, in condizioni di utilizzazione abituali o ragionevolmente prevedibili, non può essere azionato da bambini di età inferiore ai 51 mesi a causa della
@@ -684,11 +765,6 @@ Articoli per scherzi
 Gli articoli per scherzi e gli oggetti destinati a scopi simili non devono contenere
 sostanze in quantità tali da risultare pericolose per la salute. Sono segnatamente
 vietate:
-
-34
-
-10
-
 a.
 
 le parti metalliche;
@@ -713,11 +789,6 @@ la benzidina e suoi derivati;
 f.
 
 la o-nitrobenzaldeide;
-GU L 171 del 7.7.1999, pag. 12
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
 
 g.
 
@@ -727,6 +798,12 @@ h.
 
 gli esteri volatili dell’acido bromacetico: bromacetato di metile, bromacetato
 di etile, bromacetato di propile e bromacetato di butile.
+
+11
+
+817.023.41
+
+Derrate alimentari e oggetti d'uso
 
 Capitolo 4: Disposizioni finali
 Art. 27
@@ -771,29 +848,31 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 199535 sulla combustibilità dei materiali tessili è abrogata.
+L’ordinanza del 26 giugno 199545 sulla combustibilità dei materiali tessili è abrogata.
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-35
-
-[RU 1995 3424, 2005 3389 II 3]
-
-11
-
-817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-Disposizione transitora della modifica del 15 novembre 200636
+Disposizione transitora della modifica del 15 novembre 200646
 Gli oggetti di cui agli articoli 14, 14a e 14b possono essere fabbricati e importati
 secondo il diritto anteriore fino al 16 gennaio 2007. Essi possono essere consegnati
 ai consumatori ancora fino al 31 marzo 2008.
 
-Disposizioni transitorie della modifica del 7 marzo 200837
+45
+46
+
+12
+
+[RU 1995 3424, 2005 3389 II 3]
+RU 2006 5121
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+
+Disposizioni transitorie della modifica del 7 marzo 200847
 1 L’abbigliamento per bambini può ancora essere fabbricato e importato secondo il
 
 diritto anteriore sino al 31 settembre 2008. Può ancora essere consegnato ai consumatori sino al 31 marzo 2009.
@@ -801,45 +880,23 @@ diritto anteriore sino al 31 settembre 2008. Può ancora essere consegnato ai co
 
 anteriore sino al 31 dicembre 2008.
 
-36
-37
+Disposizioni transitorie della modifica del 13 ottobre 201048
+1 Gli oggetti che non corrispondono all’articolo 2a nella versione della modifica del
 
-12
+13 ottobre 2010 della presente ordinanza possono essere fabbricati, importati e
+consegnati ai consumatori secondo il diritto previgente fino al 31 ottobre 2011 (un
+anno dopo l’entrata in vigore).
 
-RU 2006 5121
+2 Gli oggetti che non corrispondono all’articolo 22 capoverso 1ter nella versione
+
+della modifica del 13 ottobre 2010 della presente ordinanza possono essere fabbricati, importati e consegnati ai consumatori secondo il diritto previgente fino al
+31 dicembre 2011.
+
+47
+48
+
 RU 2008 1161
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
-Allegato 138
-(art. 2 cpv. 2)
-
-Norme tecniche applicabili agli oggetti rivestiti
-che rilasciano nichel39
-Numero
-
-Titolo
-
-Riferimenti
-Gazzetta ufficiale
-CE
-
-SN EN 12472:2005
-
-Metodo per la simulazione dell’usura e della
-corrosione per la determinazione del rilascio
-del nichel da prodotti rivestiti
-
-2007/C 60/02
-
-38
-39
-
-Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
-I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052 224 54
-54, fax: 052 224 54 74; www.snv.ch).
+RU 2010 4763
 
 13
 
@@ -847,13 +904,51 @@ sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1a40
+Allegato 149
+(art. 2 cpv. 2)
+
+Norme tecniche applicabili agli oggetti rivestiti
+che rilasciano nichelio50
+Numero
+
+Titolo
+
+Riferimento
+Gazzetta ufficiale
+UE
+
+SN EN
+12472:2005+A1:2009
+
+Metodo per la simulazione dell’usura e della
+corrosione per la determinazione del rilascio
+del nichelio da prodotti rivestiti
+
+pendente
+
+49
+
+50
+
+14
+
+Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Nuovo testo
+giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+
+817.023.41
+
+Oggetti che vengono a contatto con il corpo umano
+
+Allegato 1a51
 (art. 5 cpv. 3 lett. a)
 
 Elenco delle ammine aromatiche che non devono essere
 contenute nei colori per tatuaggi e nei colori per
 trucco permanente
-Numero CAS41
+Numero CAS52
 
 Numero d’indice
 
@@ -930,6 +1025,7 @@ o-anisidina
 2,4’-xilidina
 2,6’-xilidina
 6-ammino-2-etossinaftalina
+p-fenilendiammina
 
 95-80-7
 137-17-7
@@ -939,11 +1035,11 @@ o-anisidina
 95-68-1
 87-62-7
 293733-21-8
+106-50-3
 
-40
-41
+51
 
-14
+52
 
 612-022-00-3
 611-006-00-3
@@ -967,20 +1063,25 @@ o-anisidina
 
 402-230-0
 
-Originario all. 1. Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal
-1° gen. 2007 (RU 2006 5121).
+2003-404-7
+
+Originario all. 1. Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006
+(RU 2006 5121). Aggiornato dal n. II cpv. 2 dell’O del DFI del 13 ott. 2010,
+in vigore dal 1° nov. 2010 (RU 2010 4763).
 CAS = Chemical Abstract Service of the American Chemical Society
+
+15
 
 817.023.41
 
-Oggetti che vengono a contatto con il corpo umano
+Derrate alimentari e oggetti d'uso
 
 Allegato 2
 (art. 5 cpv. 3 lett. b)
 
 Elenco dei coloranti che non possono essere contenuti nei colori
 per tatuaggi e per trucco permanente
-Nome CI42
+Nome CI53
 
 Numero CAS
 
@@ -1088,15 +1189,15 @@ Solvent Violet 9
 45170:1
 42555:1
 
-42
+53
+
+16
 
 CI = Colour Index.
 
-15
-
 817.023.41
 
-Derrate alimentari e oggetti d'uso
+Oggetti che vengono a contatto con il corpo umano
 
 Nome CI
 
@@ -1116,44 +1217,108 @@ Solvent Yellow 3
 11020
 11160
 
-16
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
-Allegato 3
-(art. 10, 11 cpv. 3 e 12 cpv. 1)
-
-Norme tecniche concernenti le lenti a contatto cosmetiche
-afocali43
-Numero
-
-Titolo
-
-SN EN ISO 14534:2002
-
-Ottica oftalmica – Lenti a contatto e prodotti per la cura delle
-lenti a contatto – Requisiti fondamentali
-Simboli grafici utilizzati per l’etichettatura dei dispositivi medici
-
-SN EN 980:2003
-
-43
-
-I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, telefono:
-052 224 54 54, fax: 052 224 54 74, www.snv.ch.
-
 17
 
 817.023.41
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 4
+Allegato 354
 (art. 15)
 
-Norme tecniche concernenti gli oggetti d’uso per lattanti e bambini piccoli44
+Norme tecniche concernenti gli oggetti d’uso per lattanti e
+bambini piccoli55
+Numero
+
+Titolo
+
+Riferimento
+Gazzetta ufficiale
+UE
+
+SN EN 1273-1:2005
+
+Articoli per puericultura – Girelli –
+Requisiti di sicurezza e metodi di prova
+
+SN EN 1400-1:2002
+
+Articoli per puericultura – Succhietti
+per neonati e bambini piccoli –
+Parte 1: requisiti generali di sicurezza e
+informazioni relative al prodotto
+Articoli per puericultura – Succhietti
+per neonati e bambini piccoli –
+Parte 2: Requisiti meccanici e prove
+Articoli per puericultura – Succhietti
+per neonati e bambini piccoli –
+Parte 3: Requisiti chimici e prove
+Articoli per puericultura – Sacche porta
+bambini e supporti – Requisiti di sicurezza e
+metodi di prova
+Articoli per puericultura – Sacche porta
+bambini e supporti – Requisiti di sicurezza e
+metodi di prova
+Articoli per puericultura –
+Zaini porta-bambini – Requisiti di sicurezza e
+metodi di prova – Parte 1: Zaini porta-bambini
+con telaio
+Articoli per puericultura – Parte 1: Dispositivi
+per bere – Requisiti generali meccanici e
+prove
+
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 12
+
+SN EN 1400-2:2002
+SN EN 1400-3:2002
+SN EN 1466:2004
+SN EN 12586:1999 con
+emendamento AC:2002
+SN EN 13209-1:2004
+
+SN EN 14350-1:2004
+
+54
+55
+
+18
+
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 13
+GU C 38
+del 17.2.2009,
+pag. 13
+GU C 38
+del 17.2.2009,
+pag. 13
+GU C 38
+del 17.2.2009,
+pag. 14
+
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
+2010 (RU 2010 4763).
+I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+Allegato 456
+(art. 15)
+
+Norme tecniche concernenti gli oggetti d’uso per lattanti e bambini piccoli57
 Numero
 
 Titolo
@@ -1187,27 +1352,30 @@ SN EN 12586:1999 con
 emendamento AC:2002
 SN EN 14350-1:2004
 
-44
-
-18
+56
+57
 
 2004/C 100/04
 2004/C 100/04
 2004/C 100/04
 2005/L 271/51
 
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
+2010 (RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, telefono:
-052 224 54 54, fax: 052 224 54 74, www.snv.ch.
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
-Oggetti che vengono a contatto con il corpo umano
+19
 
 817.023.41
-Allegato 545
+
+Derrate alimentari e oggetti d'uso
+
+Allegato 558
 (art. 20 cpv. 1)
 
 Norme tecniche per la determinazione del comportamento
-al fuoco di tessili46
+al fuoco di tessili59
 Numero
 
 Titolo
@@ -1224,31 +1392,29 @@ Tessili – Comportamento al fuoco – Tessuti per abbigliamento –
 Procedimento dettagliato per determinare il comportamento al fuoco
 dei tessuti per abbigliamento
 
-45
-46
+58
+59
+
+20
 
 Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur,
-telefono: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch.
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
-19
+Oggetti che vengono a contatto con il corpo umano
 
 817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 6
+Allegato 660
 (art. 21 cpv. 1)
 
 Materiali tessili e prodotti di pelletteria che non possono
 contenere coloranti azoici di cui all’articolo 21 capoverso 1
-I seguenti materiali tessili e prodotti di pelletteria, o parti colorate di questi, che
+I seguenti materiali tessili e prodotti di pelletteria nonché le loro parti colorate che
 rimangono in contatto per lungo tempo con il corpo umano non devono contenere
 coloranti azoici secondo l’articolo 21 capoverso 1:
 
-20
+60
 
 a.
 
@@ -1266,9 +1432,14 @@ d.
 
 fili e tessuti destinati alla consegna ai consumatori.
 
+Aggiornato dal n. II cpv. 3 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
+
+21
+
 817.023.41
 
-Oggetti che vengono a contatto con il corpo umano
+Derrate alimentari e oggetti d'uso
 
 Allegato 7
 (art. 21 cpv. 1)
@@ -1317,52 +1488,14 @@ Nome della sostanza
 615-05-4
 101-77-9
 
-10
-
-bifenil-4-ammine
-4-aminobifenile
-xenilammina
-benzidina
-4-cloro-o-toluidina
-2-naftilammina
-o-ammino-azotoluene
-4-ammino-2’,3-dimetilazobenzene
-4-o-tolilazo-o-toluidina
-5-nitro-o-toluidina
-4-cloranilina
-4-metossi-m-fenilendiammina
-4,4’-metilendianilina
-4,4’-diamminodifenilmetano
-3,3’-diclorobenzidina
-3,3’-diclorodifenil4,4’-ilenediammina
-3,3’-dimetilbenzidina
-o-dianisidina
-3,3’-dimetilbenzidina
-4,4’-bi-o-toluidina
-4,4’-metilenedi-o-toluidina
-6-metossi-m-toluidina
-p-cresidina
-4,4’-metilene-bis-(2-cloro-anilina)
-2,2’-dicloro-4,4’-metilene-dianilina
-4,4’-ossidianilina
-4,4’-tiodianilina
-o-toluidina
-2-amminotoluene
-4-metil-m-fenilendiammina
-2,4,5-trimetilanilina
-o-anisidina
-2-metossianilina
-4-amminoazobenzene
-
-612-022-00-3
-611-006-00-3
-
 612-051-00-1
 
 202-765-8
 203-401-0
 210-406-1
 202-974-4
+
+10
 
 91-94-1
 
@@ -1427,7 +1560,6 @@ o-anisidina
 137-17-7
 90-04-0
 
-612-099-00-3
 612-035-00-4
 
 202-453-1
@@ -1442,80 +1574,96 @@ o-anisidina
 
 200-453-6
 
+bifenil-4-ammine
+4-aminobifenile
+xenilammina
+benzidina
+4-cloro-o-toluidina
+2-naftilammina
+o-ammino-azotoluene
+4-ammino-2’,3-dimetilazobenzene
+4-o-tolilazo-o-toluidina
+5-nitro-o-toluidina
+4-cloranilina
+4-metossi-m-fenilendiammina
+4,4’-metilendianilina
+4,4’-diamminodifenilmetano
+3,3’-diclorobenzidina
+3,3’-diclorodifenil4,4’-ilenediammina
+3,3’-dimetilbenzidina
+o-dianisidina
+3,3’-dimetilbenzidina
+4,4’-bi-o-toluidina
+4,4’-metilenedi-o-toluidina
+6-metossi-m-toluidina
+p-cresidina
+4,4’-metilene-bis-(2-cloro-anilina)
+2,2’-dicloro-4,4’-metilene-dianilina
+4,4’-ossidianilina
+4,4’-tiodianilina
+o-toluidina
+2-amminotoluene
+4-metil-m-fenilendiammina
+2,4,5-trimetilanilina
+o-anisidina
+2-metossianilina
+4-amminoazobenzene
+
+22
+
+612-022-00-3
+611-006-00-3
+
 612-137-00-9
 
-21
+612-099-00-3
+
+Oggetti che vengono a contatto con il corpo umano
 
 817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 8
+Allegato 861
 (art. 21 cpv. 2)
 
-Norme tecniche per la determinazione delle ammine
-aromatiche47
+Norme tecniche per la determinazione delle ammine aromatiche62
 Numero
 
 Titolo
+
+Riferimento Gazzetta
+ufficiale UE
 
 EN 14362-1:2003
 con emendamento
 AC:2005
 
-Tessili – Metodi per la determinazione di alcune
-ammine aromatiche derivate dai coloranti azoici
-– Parte 1: Rilevamento dell’uso di alcuni coloranti azoici accessibili senza estrazione
-2004/L 57/05
-Tessili – Metodi per la determinazione di alcune
-ammine aromatiche derivate dai coloranti azoici
-– Parte 2: Rilevamento dell’uso di alcuni coloranti azoici accessibili per estrazione delle fibre 2004/L 57/05
+Tessili – Metodi per la determinazione di
+alcune ammine aromatiche derivate dai
+coloranti azoici – Parte 1: Rilevamento
+dell’uso di alcuni coloranti azoici accessibili
+senza estrazione
+Tessili – Metodi per la determinazione di
+alcune ammine aromatiche derivate dai
+coloranti azoici – Parte 2: Rilevamento
+dell’uso di alcuni coloranti azoici accessibili
+per estrazione delle fibre
+
+GU L 57 del
+25.2.2004, pag. 5
 
 EN 14362-2:2003
 con emendamento
 AC:2005
 
-47
+61
+62
 
-22
+GU L 57 del
+25.2.2004, pag. 5
 
-Riferimento Gazzetta
-Ufficiale CE
-
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
+2010 (RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, telefono:
-052 224 54 54, fax: 052 224 54 74, www.snv.ch.
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
-Allegato 8a48
-(art. 22a cpv. 2)
-
-Ulteriori norme tecniche per i tessili49
-Numero
-
-Titolo
-
-Riferimenti
-Gazzetta ufficiale
-CE
-
-SN EN 14682:2004
-
-Sicurezza dell’abbigliamento per bambini –
-Cordoncini e lacci nell’abbigliamento per
-bambini – Specifiche
-
-2006/C 171/04
-
-48
-49
-
-Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
-I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052 224 54
-54, fax: 052 224 54 74; www.snv.ch).
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
 23
 
@@ -1523,35 +1671,81 @@ sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 950
-(art. 25 cpv. 6)
+Allegato 8a63
+(art. 22a cpv. 2)
 
-Norme tecniche per accendini51
+Ulteriori norme tecniche concernenti i tessili64
 Numero
 
 Titolo
 
-Riferimenti
+Riferimento
 Gazzetta ufficiale
-CE
+UE
 
-SN EN ISO 9994:2006
-SN EN 13869:2002
+SN EN 14682:2004
 
-Accendini – Specifiche di sicurezza.
-Accendini – Accendini di sicurezza bambini –
-Requisiti in materia di sicurezza e metodi
-di prova
+Sicurezza dell’abbigliamento per bambini –
+Cordoncini e lacci nell’abbigliamento per
+bambini – Specifiche
 
-2006/C 171/04
-2006/L 198/41
+GU C 38
+del 17.2.2009,
+pag. 14
 
-50
-51
+63
+
+64
 
 24
 
-Nuovo testo giusta il n. II cpv. 3 dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
+Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Nuovo testo
+giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4763).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
-sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052 224 54
-54, fax: 052 224 54 74; www.snv.ch).
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+Allegato 965
+(art. 25 cpv. 6)
+
+Norme tecniche concernenti gli accendini66
+Numero
+
+Titolo
+
+SN EN ISO 9994:2006
+
+Accendini – Specifiche di sicurezza
+
+SN EN 13869:2002
+
+65
+66
+
+Riferimento Gazzetta
+ufficiale UE
+
+GU C 38
+del 17.2.2009,
+pag. 13
+Accendini – Accendini di sicurezza bambini – GU L 198
+Requisiti in materia di sicurezza e metodi
+del 20.7.2006,
+di prova
+pag. 44
+
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov.
+2010 (RU 2010 4763).
+I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+
+25
+
+817.023.41
+
+26
+
+Derrate alimentari e oggetti d'uso
