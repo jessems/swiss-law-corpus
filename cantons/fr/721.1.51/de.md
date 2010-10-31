@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.51"
 title: "Beschluss über das Sammeln von Pilzen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/20573/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/20574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4711"
 format: "pdf"
 ---
@@ -36,21 +36,16 @@ Baudirektion,
 
 beschliesst:
 Art. 1
-1 Das Sammeln von Pilzen ist vom 1. bis und mit dem 7. Tag jedes Monats
-verboten.
-2 Ausserhalb der Schontage nach Absatz 1 ist das Sammeln von Pilzen von
-7 bis 20 Uhr gestattet.
+1…
+2 Pilze dürfen von 7 bis 20 Uhr gesammelt werden.
 3 Pro Person und Tag dürfen nicht mehr als 2 Kilogramm Pilze aller Arten
+
 gesammelt werden.
+4 Die mutwillige Zerstörung von Pilzen ist verboten.
 
 1
 
-Sammeln von Pilzen – B
-
 721.1.51
-
-4 Die mutwillige Zerstörung von Pilzen ist verboten.
-
 Art. 2
 1 Die Wildhüter-Fischereiaufseher und das Forstpersonal sorgen für die
 Anwendung dieses Beschlusses.
@@ -81,15 +76,11 @@ Der Beschluss vom 27. März 1979 betreffend das Sammeln von Pilzen
 (SGF 721.1.51) wird aufgehoben.
 Art. 7
 1 Dieser Beschluss tritt am 1. Juli 1998 in Kraft.
+2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+aufgenommen und im Sonderdruck herausgegeben.
 
 2
 
-Sammeln von Pilzen – B
-
 721.1.51
-
-2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-
-aufgenommen und im Sonderdruck herausgegeben.
 
 3
