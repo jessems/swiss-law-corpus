@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/813"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'hygiène (OHyg)"
 short: "OHyg"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20090525-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’hygiène
 817.024.1
 
 (OHyg)
-du 23 novembre 2005 (Etat le 25 mai 2009)
+du 23 novembre 2005 (Etat le 1er novembre 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 48, al. 1, let. a à d, de l’ordonnance du 23 novembre 2005 sur les denrées
@@ -82,7 +82,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis
 817.024.1
 Art. 26
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 Exceptions
 
@@ -192,16 +192,17 @@ critère d’hygiène du procédé.
 2 Un critère de sécurité des denrées alimentaires définit l’acceptabilité d’un produit
 
 mis sur le marché.
+
 3 Un critère d’hygiène du procédé indique l’acceptabilité du fonctionnement du
 
 procédé de production. Son dépassement exige des mesures correctives appropriées
 destinées à maintenir l’hygiène du procédé. Les critères d’hygiène ne sont pas applicables aux produits mis sur le marché.
 4 Les critères microbiologiques sont exprimés par des valeurs limites et des valeurs
-
 de tolérance.
 5 Une valeur limite exprime le nombre de microorganismes au-delà de laquelle un
 
 produit est réputé dangereux pour la santé.
+
 6 Une valeur de tolérance exprime le nombre de microorganismes dont on admet
 
 empiriquement qu’il ne doit pas être dépassé lorsque les matières premières sont
@@ -219,7 +220,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 817.024.1
 Art. 610
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 Méthodes d’analyse
 
@@ -227,6 +228,7 @@ Méthodes d’analyse
 
 méthodes d’analyse microbiologiques de référence figurant dans le Manuel suisse
 des denrées alimentaires11.
+
 2 D’autres méthodes d’analyse sont admises pour autant qu’elles soient validées par
 
 rapport à la méthode de référence, conformément aux protocoles reconnus au niveau
@@ -343,7 +345,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 d.
 
@@ -387,11 +389,14 @@ Installations sanitaires
 
 bre suffisant, équipées d’une chasse d’eau et raccordées au réseau d’égouts. Les toilettes ne doivent pas donner directement sur les locaux dans lesquels des denrées
 alimentaires sont utilisées.
+
 2 Ils doivent être pourvus de lavabos en nombre suffisant et judicieusement situés,
 
 équipés d’eau courante, chaude et froide, et munis de l’équipement nécessaire au
 nettoyage et au séchage hygiéniques des mains.
-3 Toutes les installations sanitaires doivent disposer d’une ventilation adéquate, naturelle ou mécanique.
+3 Toutes les installations sanitaires doivent disposer d’une ventilation adéquate, na-
+
+turelle ou mécanique.
 
 16
 
@@ -411,9 +416,11 @@ Ventilation
 1 Les locaux utilisés pour les denrées alimentaires doivent disposer d’une ventilation
 
 suffisante, naturelle ou mécanique.
+
 2 Il importe d’éviter tout flux d’air pulsé d’une zone contaminée vers une zone pro-
 
 pre.
+
 3 Les systèmes de ventilation doivent être conçus de manière à faciliter l’accès aux
 
 filtres et aux autres éléments à nettoyer ou à remplacer.
@@ -476,7 +483,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 817.024.1
 Art. 13
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 Transport
 
@@ -485,20 +492,20 @@ Transport
 en bon état de manière à ce que les denrées alimentaires soient protégées contre
 toute contamination et doivent être conçus et construits de manière à pouvoir être
 convenablement nettoyés ou désinfectés si nécessaire.
+
 2 S’il existe un risque que les denrées alimentaires soient contaminées par d’autres
 
 marchandises transportées, les conteneurs utilisés doivent être exclusivement réservés au transport des denrées alimentaires.18
 3 Lorsque des conteneurs sont utilisés pour transporter d’autres marchandises que
-
 des denrées alimentaires ou pour transporter simultanément différentes denrées alimentaires, il y a lieu, le cas échéant, de séparer strictement les différents produits.
 4 Les denrées alimentaires en vrac à l’état liquide, granulaire ou poudreux doivent
-
 être transportées dans des conteneurs ou citernes réservés au transport des denrées
 alimentaires. Ces conteneurs doivent porter une mention clairement visible et indélébile, dans l’une des langues officielles, indiquant qu’il s’agit d’un conteneur exclusivement réservé au transport de denrées alimentaires.
 5 Lorsque des conteneurs ont été utilisés pour transporter des produits autres que des
 
 denrées alimentaires ou pour transporter des denrées alimentaires différentes, ils
 doivent être nettoyés avec soin entre deux chargements.
+
 6 Les denrées alimentaires chargées dans des conteneurs doivent être disposées et
 
 protégées de manière à réduire autant que possible le risque de contamination.
@@ -507,7 +514,6 @@ protégées de manière à réduire autant que possible le risque de contaminati
 conteneurs destinés au transport de denrées alimentaires qui doivent être
 maintenues à température contrôlée doivent être conçus de manière que la conservation des denrées alimentaires puisse s’effectuer dans des conditions de température
 adéquates et contrôlables.19
-
 Art. 14
 
 Equipements
@@ -576,8 +582,8 @@ Déchets
 1 Les déchets alimentaires, sous-produits non comestibles et autres déchets doivent
 
 être retirés le plus rapidement possible des locaux dans lesquels des denrées alimentaires sont utilisées.
-2 Ils doivent être conservés dans des récipients munis d’un dispositif de fermeture.
 
+2 Ils doivent être conservés dans des récipients munis d’un dispositif de fermeture.
 Ces récipients doivent être adéquats, en parfait état, faciles à nettoyer et à désinfecter
 si nécessaire.
 3 Les déchets alimentaires, sous-produits non comestibles et autres déchets doivent
@@ -621,11 +627,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 3 L’eau traitée pour servir à la transformation de denrées alimentaires ou pour servir
+
 d’ingrédient ne doit présenter aucune source de risque microbiologique, chimique ou
 physique et doit satisfaire aux mêmes exigences que l’eau potable.
+
 4 La glace entrant en contact avec les denrées alimentaires ou susceptible de conta-
 
 miner celles-ci doit être fabriquée à partir d’eau potable. Elle doit être fabriquée,
@@ -634,11 +642,12 @@ manipulée et entreposée dans des conditions excluant toute contamination.
 
 contenir aucune substance présentant un risque pour la santé ou susceptible de
 contaminer lesdites denrées.
-6 L’eau non potable utilisée pour la lutte contre l’incendie, la production de vapeur
 
+6 L’eau non potable utilisée pour la lutte contre l’incendie, la production de vapeur
 ou la réfrigération, ou à d’autres fins analogues, doit circuler dans un système séparé
 et être dûment identifiée en tant que telle. Le système d’eau non potable ne doit en
 aucun cas être raccordé au réseau d’eau potable ni pouvoir refluer dans ce réseau.
+
 Art. 18
 
 Matières premières, ingrédients et denrées alimentaires
@@ -648,10 +657,12 @@ Matières premières, ingrédients et denrées alimentaires
 dont elle sait ou dont elle a tout lieu de supposer qu’ils sont contaminés par des parasites, des microorganismes pathogènes ou des substances toxiques, décomposées
 ou étrangères, au point qu’ils demeurent impropres à la consommation, même après
 triage, prétraitement ou transformation hygiéniquement irréprochable.
+
 2 Les aliments crus, non prêts à la consommation, doivent être conservés à l’écart
 
 des aliments prêts à la consommation. Lors de la transformation et de la préparation
 (lavage, épluchage, etc.), il y a lieu de prendre les dispositions nécessaires pour séparer les aliments crus des aliments prêts à la consommation.
+
 3 Les matières premières et les ingrédients entreposés dans un établissement du sec-
 
 teur alimentaire doivent être conservés dans des conditions propres à éviter toute
@@ -660,9 +671,10 @@ détérioration dangereuse pour la santé et à protéger contre toute contamina
 
 dant impropres à la consommation lors de la fabrication, de la transformation, du
 traitement, de l’entreposage, de l’emballage, de la remise et du transport.
-5 Les substances dangereuses pour la santé ou impropres à la consommation doivent
 
+5 Les substances dangereuses pour la santé ou impropres à la consommation doivent
 être étiquetées en conséquence et entreposées à part dans des récipients fermés.
+
 Art. 19
 
 Vente en vrac de denrées alimentaires
@@ -674,6 +686,7 @@ qu’elles ne sont pas emballées.
 2 Des ustensiles et emballages appropriés doivent être mis à disposition pour le libre
 
 service.24
+
 24
 
 10
@@ -696,6 +709,7 @@ du bon état et de la propreté des récipients en métal ou en verre avant usag
 2 Les matériaux de conditionnement et d’emballage doivent être entreposés dans des
 
 conditions propres à éviter toute contamination.
+
 3 Les matériaux de conditionnement et d’emballage qui sont réutilisés pour les den-
 
 rées alimentaires doivent être faciles à nettoyer et à désinfecter si nécessaire.
@@ -712,6 +726,7 @@ Hygiène personnelle
 
 veiller à avoir une hygiène personnelle et une propreté adéquates lorsqu’elle utilise
 des denrées alimentaires.
+
 2 Les vêtements et, si nécessaire, les vêtements de protection doivent être propres et
 
 adéquats.
@@ -719,10 +734,9 @@ adéquats.
 
 établissements du secteur alimentaire doivent disposer de vestiaires et
 d’installations permettant d’assurer une hygiène personnelle adéquate.25
-
 4 La personne responsable doit sensibiliser le personnel aux problèmes d’hygiène,
-
 notamment à l’hygiène des mains, à l’hygiène corporelle et à la propreté des vêtements.
+
 Art. 22
 
 Personnes malades ou blessées
@@ -743,14 +757,14 @@ en contact avec des denrées alimentaires doit en informer immédiatement la per
 
 25
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6125).
 
 11
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 4 Si plusieurs cas de maladies transmissibles par les denrées alimentaires font si-
 
@@ -764,9 +778,10 @@ Formation et surveillance
 
 avec les denrées alimentaires soient encadrés et reçoivent des instructions ou une
 formation en matière d’hygiène alimentaire.
-2 La personne responsable doit veiller à ce que les employés responsables de la mise
 
+2 La personne responsable doit veiller à ce que les employés responsables de la mise
 au point et de l’application de la méthode HACCP26 aient reçu une formation appropriée sur l’application des principes HACCP.
+
 Art. 24
 
 Accès des personnes étrangères à l’établissement
@@ -792,6 +807,7 @@ que possible tout phénomène de cette nature.
 tout temps la sécurité des denrées alimentaires. Les valeurs limites et les valeurs de
 tolérance fixées aux annexes 1 et 2 pour les microorganismes doivent être en particulier respectées lors de la remise au consommateur ou, le cas échéant, jusqu’à la
 date limite de consommation.27
+
 3 La chaîne du froid ne doit pas être interrompue. Il peut toutefois être dérogé pen-
 
 dant de courtes périodes aux conditions de températures prescrites si la préparation,
@@ -822,6 +838,7 @@ longer la durée de conservation ou d’en améliorer la sécurité hygiénique 
 
 et les caractéristiques physiques, nutritionnelles et organoleptiques des denrées
 alimentaires.28
+
 3 Les produits surgelés doivent être conservés à une température égale ou inférieure
 
 à –18 °C. La chaîne du froid ne doit pas être interrompue. Cette température peut
@@ -870,7 +887,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 2 Les denrées alimentaires sont réputées:
 
@@ -929,6 +946,7 @@ Maintien au froid, maintien au chaud
 basse température, ils doivent être réfrigérés aussi rapidement que possible après le
 traitement par la chaleur ou après leur préparation spécifique à une température
 n’entraînant pas de risque pour la santé et retardant leur altération.
+
 2 Les mets servis chauds au consommateur doivent être maintenus à des températu-
 
 res empêchant la prolifération des microorganismes nuisibles.
@@ -1005,7 +1023,6 @@ Découpe de la viande
 viande peut être découpée avant d’avoir atteint les températures fixées à
 l’art. 31, al. 1, lorsque l’atelier de découpe se trouve sur le même site que les abattoirs ou que les carcasses fraîchement abattues ont été transportées jusqu’au lieu de
 transformation, dans les 2 heures après l’abattage.
-
 29
 30
 
@@ -1018,13 +1035,12 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
-2 Si un établissement est agréé pour la découpe de viandes issues de différentes es-
-
-pèces animales, il y a lieu de prendre toutes les mesures nécessaires pour éviter les
+2 Si un établissement est agréé pour la découpe de viandes issues de différentes espèces animales, il y a lieu de prendre toutes les mesures nécessaires pour éviter les
 contaminations croisées. Les opérations de découpe doivent être effectuées à des
 moments ou dans des locaux distincts.
+
 Art. 31
 
 Prescriptions de température
@@ -1051,16 +1067,22 @@ viande hachée: 2 °C.
 2 S’agissant de la viande d’ongulés domestiques, il y a lieu de prévoir une ventila-
 
 tion adéquate durant la réfrigération afin d’éviter toute formation d’eau de condensation sur les viandes.
-3 La viande et les produits dérivés destinés à la surgélation doivent être immédiatement surgelés et doivent être conservés à l’état surgelé pendant l’entreposage et le
+
+3 La viande et les produits dérivés destinés à la surgélation doivent être immédiate-
+
+ment surgelés et doivent être conservés à l’état surgelé pendant l’entreposage et le
 transport. Il faut tenir compte d’une éventuelle période de stabilisation avant la
 congélation.
+
 4 Les températures fixées à l’al. 1 doivent être respectées lors du transport. Font ex-
 
 ception à cette règle les transports immédiats de carcasses fraîchement abattues
 jusqu’au lieu de transformation, dans les 2 heures après l’abattage.
+
 5 La viande et les produits dérivés présentés à la vente doivent être maintenus à une
 
 température n’excédant pas 5 °C.
+
 6 Les prescriptions de température ne s’appliquent pas:
 
 31
@@ -1120,7 +1142,6 @@ pour les viandes de bœuf et de veau désossées et emballées sous vide:
 
 emballées immédiatement après la fabrication et réfrigérées ou surgelées aux températures fixées à l’art. 31, al. 1.38
 4 La viande hachée et les préparations de viande ne doivent pas être recongelées
-
 après décongélation.39
 5 Sont admis chez les détaillants:
 
@@ -1175,7 +1196,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 2 Si la séparation mécanique n’intervient pas immédiatement après le désossage, les
 
@@ -1266,7 +1287,6 @@ humaine peuvent aussi produire et entreposer de la gélatine non destinée à la
 consommation humaine, à condition que les matières premières et le processus de
 fabrication soient conformes aux exigences applicables à la gélatine destinée à la
 consommation humaine. 43
-
 Art. 36
 
 Fabrication du collagène
@@ -1303,11 +1323,11 @@ processus de séchage.
 43
 44
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6125).
-Abrogé par le ch. I de l'O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6125).
-Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6125).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167).
 
@@ -1315,7 +1335,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167).
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 6 Les établissements qui fabriquent du collagène destiné à la consommation humaine
 
@@ -1361,9 +1381,10 @@ Matières premières
 cretons doivent être transportées et entreposées dans de bonnes conditions d’hygiène
 et à une température interne ne dépassant pas 7 °C avant d’être fondues. Elles peuvent toutefois être entreposées et transportées sans réfrigération active pour autant
 qu’elles soient fondues dans les 12 heures suivant le jour de leur obtention.
-2 Les cretons qui sont obtenus à une température inférieure ou égale à 70 °C doivent
 
+2 Les cretons qui sont obtenus à une température inférieure ou égale à 70 °C doivent
 être entreposés:
+
 a.
 
 à une température ne dépassant pas 7 °C pendant une période de 24 heures
@@ -1391,7 +1412,7 @@ b.
 
 à l’état surgelé.
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6125).
 
 817.024.1
@@ -1409,7 +1430,6 @@ Mollusques bivalves vivants
 
 Art. 39
 1 Les mollusques bivalves vivants doivent être entreposés, transportés et maintenus à
-
 une température qui n’affecte pas leur viabilité ni la sécurité des denrées alimentaires.
 2 Les mollusques bivalves vivants ne doivent pas être réimmergés ni aspergés d’eau
 
@@ -1454,8 +1474,8 @@ Produits frais de la pêche
 expédiés ni préparés ou transformés immédiatement après leur arrivée dans
 l’établissement récepteur, doivent être entreposés dans la glace dans un lieu approprié. Un reglaçage doit être effectué aussi souvent que nécessaire.47
 2 Les produits de la pêche frais conditionnés doivent être réfrigérés à température de
-
 la glace fondante (ne dépassant pas 2 °C).
+
 46
 47
 
@@ -1468,20 +1488,25 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
-3 De l’eau propre peut être utilisée à la place de l’eau potable pour le lavage extérieur des produits de la pêche frais entiers. Les opérations telles que l’étêtage et
+3 De l’eau propre peut être utilisée à la place de l’eau potable pour le lavage exté-
+
+rieur des produits de la pêche frais entiers. Les opérations telles que l’étêtage et
 l’éviscération doivent être effectuées dans des conditions d’hygiène irréprochables.
 Les produits doivent être lavés abondamment à l’eau propre immédiatement après
 ces opérations. 48
+
 4 Les opérations telles que le filetage et le tranchage doivent être réalisées de telle
 
 sorte que la contamination ou la souillure des filets et des tranches soit évitée. Les
 filets et les tranches ne doivent pas séjourner sur les tables de travail au-delà de la
 durée nécessaire à leur préparation. Les filets et les tranches doivent être conditionnés et, s’il y a lieu, emballés et réfrigérés le plus vite possible après leur préparation.
 5 Les conteneurs utilisés pour le transport, l’expédition ou l’entreposage des produits
+
 frais de la pêche doivent être résistants à l’eau et permettre à l’eau de fonte de
 s’écouler sans rester en contact avec les produits.
+
 6 Si les produits de la pêche sont destinés à la surgélation, ils doivent être surgelés le
 
 plus rapidement possible et conservés à l’état surgelé. Les locaux d’entreposage doivent être munis d’un système de monitorage de la température, dont la sonde thermique doit être située dans la zone la plus chaude.
@@ -1526,10 +1551,10 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis
 Hygiène
 
 4 Avant d’être mis sur le marché, les produits de la pêche doivent être soumis à un
-
 contrôle visuel à l’œil nu pour détecter la présence de parasites visibles. Les produits
 de la pêche qui sont manifestement infestés de parasites ne doivent pas être remis à
 des fins de consommation humaine.
+
 Art. 43
 
 Crustacés et mollusques transformés
@@ -1563,6 +1588,7 @@ entreposés et transportés à la température de la glace fondante (ne dépassa
 surgelé. Font exception à cette règle les poissons entiers congelés en saumure et
 destinés à l’industrie de la conserve; ils peuvent être entreposés et transportés à une
 température ne dépassant pas –9 °C.
+
 3 Les produits de la pêche destinés à être mis vivants sur le marché doivent être en-
 
 treposés et transportés dans des conditions qui n’affectent pas leur viabilité ni la sécurité des denrées alimentaires.
@@ -1589,7 +1615,7 @@ Partie de phrase abrogée par le ch. I de l’O du DFI du 11 mai 2009, avec effe
 
 Section 7
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 Cuisses de grenouille
 
@@ -1696,9 +1722,7 @@ d.
 
 tout autre procédé permettant d’obtenir une conservabilité et une hygiénisation équivalentes ou supérieures par rapport aux procédés cités à la let. a.
 
-2 Le lait peut être soumis à une pasteurisation unique avant d’être chauffé à ultra-
-
-haute température ou stérilisé.
+2 Le lait peut être soumis à une pasteurisation unique avant d’être chauffé à ultrahaute température ou stérilisé.
 
 52
 53
@@ -1716,13 +1740,13 @@ Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédé
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5129).
-Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6125).
 Ces normes, à l’exception des normes électrotechniques, sont disponibles auprès du
 Centre suisse d’information pour les règles techniques (switec), Bürglistrasse 29,
-8400 Winterthour (tél.: 052 224 54 54, télécopie: 052 224 54 74, Internet: www.snv.ch).
-Les normes électrotechniques sont disponibles auprès de l’Association suisse des électriciens (ASE), Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf
-(tél.: 044 956 11 65/66, télécopie: 044 956 11 68, Internet: www.electrosuisse.ch).
+8400 Winterthour ou à l’adresse www.snv.ch
+Les normes électrotechniques sont disponibles auprès de l’Association suisse des électriciens (ASE), Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf ou à
+l’adresse www.electrosuisse.ch
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5129).
 
@@ -1730,18 +1754,22 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
 3 Le traitement par la chaleur du lait cru et des produits laitiers doit satisfaire aux
 
 exigences visées à l’art. 27 ainsi qu’aux principes HACCP.
+
 4 Les établissements qui fabriquent des produits laitiers à partir de lait cru doivent
 
 mettre en place des procédés propres à garantir en tout temps la sécurité des denrées
 alimentaires.
+
 5 La crème est considérée prête à la consommation uniquement après avoir subi un
 
-traitement par la chaleur au sens de l’art. 27, al. 2.59
+traitement par la chaleur au sens de l’art. 27, al. 2. D’autres traitements sont autorisés pour autant qu’ils permettent d’obtenir une conservabilité et une hygiénisation
+équivalentes ou supérieures à celles obtenues sur la base d’un traitement par la
+chaleur en vertu de l’art. 27, al. 2, let. a.59
 Art. 50
 
 Traitement consécutif du lait traité par la chaleur
@@ -1749,9 +1777,8 @@ Traitement consécutif du lait traité par la chaleur
 1 Le lait et les produits laitiers liquides prêts à la consommation doivent être condi-
 
 tionnés immédiatement après le dernier traitement par la chaleur dans des récipients
-fermés empêchant toute contamination. 60 Le système de fermeture doit être conçu
-de manière telle qu’après ouverture, la preuve de l’ouverture reste manifeste et
-aisément contrôlable.
+fermés empêchant toute contamination.60 Le système de fermeture doit être conçu de
+manière telle qu’après ouverture, la preuve de l’ouverture reste manifeste et aisément contrôlable.
 2 Le lait pasteurisé doit être refroidi immédiatement après le traitement par la cha-
 
 leur.61
@@ -1771,6 +1798,29 @@ vrac directement au consommateur si le système de débit (récipient, tireuse, 
 garantit un prélèvement sans contamination. Le détaillant est tenu d’informer les
 consommateurs de la durée et des conditions de conservation du lait et des produits
 laitiers. 62
+
+59
+
+60
+61
+62
+
+26
+
+Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167). Nouvelle teneur
+selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4773).
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6125).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5129).
+Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2393).
+
+817.024.1
+
+Hygiène
+
 Art. 5263
 
 Colostrum et produits à base de colostrum
@@ -1783,27 +1833,6 @@ produits à base de colostrum.
 
 ment. Dans ce cas, il doit rester congelé de son arrivée dans l’établissement de
 transformation jusqu’à sa transformation.
-59
-60
-61
-62
-63
-
-26
-
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167).
-Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6125).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5129).
-Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
-25 mai 2009 (RO 2009 2393).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167).
-
-817.024.1
-
-Hygiène
-
 Art. 53
 
 Lait et produits laitiers provenant d’autres mammifères64
@@ -1828,18 +1857,23 @@ Art. 54
 1 Les œufs doivent être, jusqu’à la remise au consommateur, maintenus propres,
 
 secs, à l’abri d’odeurs étrangères, efficacement protégés contre les chocs et soustraits à l’action directe du soleil.
+
 2 Ils doivent être entreposés et transportés à une température propre à préserver de
-
 façon optimale leurs qualités hygiéniques. La température doit si possible être constante.
-3 Ils doivent être livrés au consommateur dans un délai n’excédant pas 21 jours après
+3 Ils doivent être livrés au consommateur dans un délai n’excédant pas 21 jours
 
-la ponte.
+après la ponte.
 Art. 55
 
 Etablissements de transformation des oeufs
 
 Les établissements de transformation des œufs doivent être conçus, construits et
 équipés de façon à assurer la séparation des opérations, notamment:
+
+63
+64
+65
+
 a.
 
 le lavage, le séchage et la désinfection des œufs, pour autant que cela soit effectué;
@@ -1848,20 +1882,7 @@ b.
 
 le cassage des œufs, la collecte de leur contenu et l’enlèvement des morceaux de coquille et de membrane.
 
-Art. 56
-
-Séparation des œufs d’espèces animales différentes
-
-1 Les œufs autres que les œufs de poule, de dinde ou de pintade doivent être traités et
-
-transformés séparément.
-2 Tous les équipements doivent être nettoyés et désinfectés avant toute nouvelle opéra-
-
-tion de transformation des œufs de poule, de dinde ou de pintade.
-
-64
-65
-
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1167).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5129).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -1870,9 +1891,20 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 27
 
 817.024.1
-Art. 57
+Art. 56
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
+
+Séparation des œufs d’espèces animales différentes
+
+1 Les œufs autres que les œufs de poule, de dinde ou de pintade doivent être traités et
+
+transformés séparément.
+
+2 Tous les équipements doivent être nettoyés et désinfectés avant toute nouvelle opéra-
+
+tion de transformation des œufs de poule, de dinde ou de pintade.
+Art. 57
 
 Procédure de fabrication des ovoproduits
 
@@ -1880,6 +1912,7 @@ Procédure de fabrication des ovoproduits
 
 en particulier en veillant à séparer de façon appropriée cette opération des autres.
 2 Les œufs fêlés doivent être transformés dès que possible.
+
 3 Le contenu des œufs ne doit pas être extrait par centrifugation ni écrasement. De
 
 même, il est interdit d’utiliser la centrifugation de coquilles vides pour extraire des
@@ -1890,13 +1923,16 @@ possible, à une transformation visant à éliminer les risques microbiologiques
 ramener à un niveau acceptable. Un lot dont la transformation a été insuffisante peut
 être soumis sans délai à une nouvelle transformation dans le même établissement, à
 condition que cette transformation le rende propre à la consommation humaine.66
+
 5 Le traitement visé à l’al. 4 n’est pas requis pour le blanc d’œuf servant à la fabri-
 
 cation d’albumine séchée ou cristallisée destinée à subir par la suite un traitement
 par la chaleur.
+
 6 Si un lot est classé impropre à la consommation humaine, il doit être dénaturé afin
 
 qu’il ne puisse pas être utilisé pour la consommation humaine.
+
 7 Si la transformation n’est pas effectuée immédiatement après le cassage, les œufs
 
 liquides doivent être entreposés soit à l’état congelé, soit à une température ne dépassant pas 4 °C. Cette période d’entreposage à l’état non congelé ne doit pas dépasser 48 heures; toutefois, ces exigences ne s’appliquent pas aux produits qui doivent
@@ -1904,7 +1940,19 @@ faire l’objet d’un désucrage si le processus de désucrage est réalisé d�
 8 Les produits qui n’ont pas été stabilisés pour la conservation à température am-
 
 biante doivent être refroidis à une température ne dépassant pas 4 °C.
+
 9 Les produits à congeler doivent être immédiatement surgelés après leur traitement.
+
+66
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5129).
+
+817.024.1
+
+Hygiène
 
 Section 10
 
@@ -1915,22 +1963,6 @@ Si des matières premières d’origine animale sont utilisées pour fabriquer u
 alimentaire qui contient également des ingrédients d’origine végétale (par ex. ravioli), les matières premières d’origine animale doivent être obtenues et transformées
 conformément aux dispositions du présent chapitre et de l’ordonnance du DFI du
 23 novembre 2005 sur les denrées alimentaires d’origine animale68.
-
-66
-67
-68
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5129).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5129).
-RS 817.022.108
-
-817.024.1
-
-Hygiène
 
 Chapitre 5a69
 Dispositions spécifiques concernant l’analyse et l’échantillonnage
@@ -1968,26 +2000,14 @@ fondées sur les principes de la méthode HACCP.
 
 alimentaires ou d’un procédé déterminé, il faut respecter au minimum les plans
 d’échantillonnage définis aux annexes 1 et 3.
-3 La personne responsable peut utiliser d’autres procédures d’échantillonnage et
 
-d’analyse lorsqu’elle est en mesure de démontrer, auprès de l’autorité d’exécution
-compétente, que ces procédures fournissent des garanties au moins équivalentes. Ces
-procédures peuvent prévoir le recours à d’autres sites d’échantillonnage et à des
-analyses de tendances.
-4 Des analyses fondées sur d’autres microorganismes et valeurs connexes ainsi que
-
-des analyses fondées sur des analytes non microbiologiques ne sont autorisées que
-pour les critères d’hygiène des procédés.
-Art. 58c
-
-Fréquence d’échantillonnage
-
-1 La personne responsable décide dans le cadre de l’autocontrôle des fréquences
-
-d’échantillonnage appropriées à appliquer.
-
+67
+68
 69
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5129).
+RS 817.022.108
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5129).
 
@@ -1995,16 +2015,34 @@ Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+Denrées alimentaires et divers objets usuels
 
+3 La personne responsable peut utiliser d’autres procédures d’échantillonnage et
+d’analyse lorsqu’elle est en mesure de démontrer, auprès de l’autorité d’exécution
+compétente, que ces procédures fournissent des garanties au moins équivalentes. Ces
+procédures peuvent prévoir le recours à d’autres sites d’échantillonnage et à des
+analyses de tendances.
+4 Des analyses fondées sur d’autres microorganismes et valeurs connexes ainsi que
+des analyses fondées sur des analytes non microbiologiques ne sont autorisées que
+pour les critères d’hygiène des procédés.
+
+Art. 58c
+
+Fréquence d’échantillonnage
+
+1 La personne responsable décide dans le cadre de l’autocontrôle des fréquences
+
+d’échantillonnage appropriées à appliquer.
 2 La fréquence d’échantillonnage peut être adaptée à la nature et à la taille des éta-
 
 blissements du secteur alimentaire pour autant que la sécurité des denrées alimentaires soit en tout temps garantie.
 3 La personne responsable d’un établissement du secteur alimentaire produisant de la
+
 viande hachée, des préparations de viande ou de la viande séparée mécaniquement
 prélève au moins une fois par semaine des échantillons destinés à une analyse
 microbiologique. Le jour de l’échantillonnage doit être modifié chaque semaine de
 manière à ce que chaque jour de la semaine soit couvert.
+
 4 Cette fréquence d’échantillonnage peut être réduite à une fois tous les quinze jours:
 
 a.
@@ -2033,20 +2071,6 @@ méthode de référence.
 prêtes à consommer susceptibles de présenter un risque pour la santé humaine lié à
 Listeria monocytogenes, prélèvent des échantillons, sur les lieux de transformation
 et sur les équipements utilisés, en vue de détecter la présence de Listeria monocytogenes dans le cadre de leur plan d’échantillonnage.
-3 Les établissements du secteur alimentaire qui fabriquent des préparations en pou-
-
-dre pour nourrissons ou des denrées alimentaires en poudre destinées à des fins
-médicales spéciales pour nourrissons de moins de six mois, présentant un risque lié à
-Enterobacter sakazakii, surveillent les lieux de transformation et les équipements
-utilisés en vue de détecter la présence ’d’entérobactériacés dans le cadre de leur plan
-d’échantillonnage.
-Art. 58e
-
-Analyses de tendances
-
-La personne responsable analyse l’évolution des résultats de ces analyses microbiologiques. Lorsqu’une évolution approchant des résultats insatisfaisants est observée,
-elle prend sans retard des mesures appropriées pour corriger la situation en vue de
-prévenir l’apparition de risques microbiologiques.
 
 70
 
@@ -2060,6 +2084,20 @@ normalisation, Bürglistrasse 29, 8400 Winterthour ou à l’adresse www.snv.ch.
 
 Hygiène
 
+3 Les établissements du secteur alimentaire qui fabriquent des préparations en pou-
+
+dre pour nourrissons ou des denrées alimentaires en poudre destinées à des fins
+médicales spéciales pour nourrissons de moins de six mois, présentant un risque lié à
+Cronobacter spp. (Enterobacter sakazakii), surveillent les lieux de transformation et
+les équipements utilisés en vue de détecter la présence d’entérobactériacés dans le
+cadre de leur plan d’échantillonnage.71
+Art. 58e
+
+Analyses de tendances
+
+La personne responsable analyse l’évolution des résultats de ces analyses microbiologiques. Lorsqu’une évolution approchant des résultats insatisfaisants est observée,
+elle prend sans retard des mesures appropriées pour corriger la situation en vue de
+prévenir l’apparition de risques microbiologiques.
 Art. 58f
 
 Résultats insatisfaisants
@@ -2068,8 +2106,8 @@ Résultats insatisfaisants
 
 résultats insatisfaisants, la personne responsable prend les mesures correctives
 définies dans le cadre de l’autocontrôle ainsi que les mesures visées aux al. 2 à 5.
-2 La personne responsable prend des mesures qui lui permettront de découvrir la
 
+2 La personne responsable prend des mesures qui lui permettront de découvrir la
 cause des résultats insatisfaisants en vue de prévenir la réapparition de la contamination microbiologique inacceptable.
 3 Lorsqu’une valeur limite est dépassée, le produit ou le lot de denrées alimentaires
 
@@ -2084,9 +2122,21 @@ d’autres fins que celles auxquelles il était destiné à l’origine à condi
 utilisation ne présente aucun risque pour la santé humaine ou animale, et que cette
 utilisation ait été décidée dans le cadre des procédures fondées sur les principes de la
 méthode HACCP et autorisée par l’autorité d’exécution compétente.
+
 5 Si les résultats concernant les critères d’hygiène des procédés sont insatisfaisants,
 
 les mesures prévues à l’annexe 3 doivent être prises.
+
+71
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4773).
+
+31
+
+817.024.1
+
+Denrées alimentaires et divers objets usuels
 
 Chapitre 6
 
@@ -2103,7 +2153,7 @@ Art. 60
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1995 sur l’hygiène71 est abrogée.
+L’ordonnance du 26 juin 1995 sur l’hygiène72 est abrogée.
 Art. 61
 
 Dispositions transitoires
@@ -2111,51 +2161,43 @@ Dispositions transitoires
 1 Les denrées alimentaires et les objets usuels peuvent continuer d’être fabriqués
 
 jusqu’au 31 décembre 2006 selon les anciennes prescriptions d’hygiène et les anciens procédés d’hygiène.
-2 Aucun délai transitoire ne s’applique au lait de vache ni aux produits laitiers à base
 
+2 Aucun délai transitoire ne s’applique au lait de vache ni aux produits laitiers à base
 de lait de vache.
 
-71
-
-[RO 1995 3445, 1998 321, 2000 368, 2002 839, 2004 543]
-
-31
-
-817.024.1
 Art. 62
-
-Denrées alimentaires et objets usuels
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Disposition finale de la modification du 15 novembre 200672
+Disposition finale de la modification du 15 novembre 200673
 Les denrées alimentaires et les objets usuels peuvent encore être fabriqués et entreposés selon l’ancien droit jusqu’au 30 juin 2007. Ils peuvent être remis aux
 consommateurs jusqu’à épuisement des stocks.
 
-Dispositions transitoires de la modification du 7 mars 200873
+Dispositions transitoires de la modification du 7 mars 200874
 Les denrées alimentaires non conformes à la modification du 7 mars 2008 de la
 présente ordonnance peuvent être importées et fabriquées selon l’ancien droit jusqu’au 31 mars 2009. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
 
-Disposition transitoire de la modification du 26 novembre 200874
+Disposition transitoire de la modification du 26 novembre 200875
 Les denrées alimentaires non conformes aux modifications apportées au point I
 peuvent être remises au consommateur selon l’ancien droit jusqu’au 31 décembre
 2009.
-
 72
 73
 74
+75
 
 32
 
+[RO 1995 3445, 1998 321, 2000 368, 2002 839, 2004 543]
 RO 2006 5129
 RO 2008 1167
 RO 2008 6125
 
 Produits mis sur le marché pendant leur durée de conservation
 
-Le résultat est insatisfaisant lorsque plus de c/n analyses démontrent une valeur ≥ M (valeur limite).
+Le résultat est insatisfaisant lorsque plus de c/n analyses démontrent une valeur > M (valeur limite).
 
 Champ d’application:
 
@@ -2164,10 +2206,10 @@ des analyses:
 
 33
 
-Nouvelle teneur selon le ch. II de l'O du DFI du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6125).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er janv. 2009 (RO 2010 4773).
 Non publié au RO; le texte peut être consulté gratuitement à l’adresse www.slmb.bag.admin.ch.
 
-Méthodes de référence du Manuel suisse des denrées alimentaires76
+Méthodes de référence du Manuel suisse des denrées alimentaires77
 
 Méthodes:
 
@@ -2185,11 +2227,11 @@ c
 
 Légende:
 
-75
 76
+77
 
 817.024.1
-Annexe 175
+Annexe 176
 (art. 3, al. 2, let. b, 5, 25, al. 2, 58a, al. 2, 58b, al. 1 et 2, et 58f, al. 1 et 5)
 
 Critères de sécurité des denrées alimentaires, valeurs limites
@@ -2198,39 +2240,16 @@ Hygiène
 
 34
 
-10
-
-– Préparations pour nourrissons et préparations de suite,
-prêtes à être consommées ou non
-
-0
-
-5
-
-0
-
-0
-
-0
-
-c
-
-5
-
-5
-
-– Denrées alimentaires prêtes à être consommées,
-permettant le développement de Listeria
+– Denrées alimentaires prêtes à
+être consommées, permettant le
+développement de Listeria
 monocytogenes
 
 Listeria monocytogenes
 
-n
-
-Plan d’échantillonnage
-
-– Denrées alimentaires prêtes à être consommées,
-ne permettant pas le développement de Listeria
+– Denrées alimentaires prêtes à être
+consommées, ne permettant pas le
+développement de Listeria
 monocytogenes
 
 Catégories de produits/Produits
@@ -2239,7 +2258,22 @@ Microorganismes
 
 Denrées alimentaires et divers objets usuels
 
-nd dans 25 g
+0
+
+0
+
+5
+
+5
+
+0
+
+5
+
+c
+
+Plan d’échantillonnage
+n
 
 102 par g
 
@@ -2251,26 +2285,29 @@ m=M
 
 Valeur limite ufc
 
-La personne responsable doit
-pouvoir démontrer que le
-produit respectera la valeur
-limite pendant la durée de
-conservation.
-Ce critère est applicable aux
-produits avant qu’ils ne
-quittent le contrôle immédiat
-de la personne responsable de
-l’établissement de fabrication, lorsque celle-ci n’est pas
-en mesure de démontrer que
-le produit respectera la limite
-de 100 ufc/g pendant la durée
-de conservation.
-Les produits pour lesquels pH
-≤ 4,4 ou aw ≤ 0,92, les
-produits pour lesquels pH ≤
-5,0 et aw ≤ 0,94 et les produits à durée de conservation
-inférieure à cinq jours appartiennent automatiquement à
-cette catégorie.
+Ce critère est applicable aux produits avant qu’ils
+ne quittent le contrôle immédiat de la personne
+responsable de l’établissement de fabrication,
+lorsque celle-ci n’est pas en mesure de démontrer
+que le produit respectera la limite de 100 ufc/g
+pendant la durée de conservation.
+Les produits pour lesquels pH ≤ 4,4 ou
+aw ≤ 0,92, les produits pour lesquels pH ≤ 5,0 et
+aw ≤ 0,94 et les produits à durée de conservation
+inférieure à cinq jours appartiennent automatiquement à cette catégorie.
+Des essais périodiques fondés sur ce critère ne
+sont pas utiles, en temps normal, pour les denrées
+alimentaires prêtes à être consommées suivantes:
+– denrées alimentaires ayant fait l’objet d’un
+traitement thermique ou d’une autre transformation efficace pour éliminer L. monocytogenes, lorsque la recontamination n’est pas possible après ce traitement (par exemple les
+produits traités thermiquement dans leur emballage final);
+– fruits et légumes frais, non découpés et non
+transformés, à l’exception des graines germées;
+– pain, biscuits et produits similaires;
+
+La personne responsable doit pouvoir démontrer
+que le produit respectera la valeur limite pendant
+la durée de conservation.
 
 Remarques
 
@@ -2278,84 +2315,58 @@ Remarques
 
 35
 
-– Préparations déshydratées pour nourrissons et denrées
-alimentaires déshydratées à des fins médicales
-spéciales pour nourrissons de moins de six mois
-– Denrées alimentaires prêtes à être consommées
-contenant des œufs crus, à l’exception des produits
-dont le procédé de fabrication ou la composition
-permettent d’exclure le risque de salmonelles
-– Mollusques bivalves vivants et échinodermes,
-tuniciers et gastéropodes marins vivants
-– Crustacés et mollusques cuits
-– Graines germées prêtes à être consommées
-
 Salmonella spp.
-
-– Fruits et légumes prédécoupés, prêts à être
-consommés
-– Jus de fruits et de légumes non pasteurisés, prêts à être
-consommés
-– Ovoproduits, à l’exception des produits dont le
-procédé de fabrication ou la composition permettent
-d’exclure le risque de salmonelles
-– Glaces comestibles, à l’exception des produits dont le
-procédé de fabrication ou la composition permettent
-d’exclure le risque de salmonelles
-
-Catégories de produits/Produits
 
 Microorganismes
 
 Hygiène
 
+– Préparations pour nourrissons et
+préparations de suite, prêtes à être
+consommées ou non
+– Préparations déshydratées pour
+nourrissons et denrées alimentaires déshydratées à des fins médicales spéciales pour nourrissons
+de moins de six mois et préparations de suite déshydratées
+– Denrées alimentaires prêtes à être
+consommées contenant des œufs
+crus, à l’exception des produits
+dont le procédé de fabrication ou
+la composition permettent
+d’exclure le risque de salmonelles
+– Mollusques bivalves vivants et
+échinodermes, tuniciers et gastéropodes marins vivants
+– Crustacés et mollusques cuits
+– Graines germées prêtes à être
+consommées
+
+Catégories de produits/Produits
+
 0
-0
-
-5
-5
-
-0
-0
-
-5
-5
-
-0
-
-0
-
-5
-
-5
-
-0
-
-5
-
 0
 
 0
 
+0
+0
+0
+
+10
 30
 
 5
 
+5
+5
+5
+
 c
 
+Plan d’échantillonnage
 n
 
-Plan d’échantillonnage
-
+nd dans 25 g
 nd dans 25 g
 
-nd dans 25 g
-
-nd dans 25 g
-
-nd dans 25 g
-
-nd dans 25 g
 nd dans 25 g
 
 nd dans 25 g
@@ -2368,18 +2379,16 @@ m=M
 
 Valeur limite ufc
 
-Ce critère est applicable
-uniquement pour les glaces
-comestibles contenant des
-ingrédients laitiers.
+Analyse: analyse du lot de graines avant le début
+du processus de germination ou échantillonnage
+à l’étape où la probabilité de trouver des salmonelles est la plus grande.
 
-Analyse: analyse du lot de
-graines avant le début du
-processus de germination ou
-échantillonnage à l’étape où
-la probabilité de trouver des
-salmonelles est la plus
-grande.
+– eaux, boissons non alcoolisées, bière, cidre,
+vin, boissons spiritueuses en bouteille ou
+conditionnés et produits similaires;
+– sucre, miel et confiserie, y compris les produits à base de cacao et de chocolat;
+– mollusques bivalves vivants;
+– sel de qualité alimentaire.
 
 Remarques
 
@@ -2387,66 +2396,82 @@ Remarques
 
 36
 
-77
-
-RS 817.022.108
-
 Microorganismes
 
-0
-0
-0
-
-0
-0
-1
-
-5
-5
-5
-
-5
-5
-5
-
-– Lait en poudre et lactosérum en poudre
+– Lait en poudre et lactosérum en
+poudre
 – Gélatine et collagène
-– Produits à base de viande destinés à être consommés
-crus, à l’exception des produits dont le procédé de
-fabrication ou la composition permettent d’exclure le
-risque de salmonelles
-– Viande hachée, préparations de viande destinées à être
-consommées crues
-– Viandes séparées mécaniquement
-– Viande hachée et préparations de viande de toutes
-espèces destinées à être consommées cuites; produits
-à base de viande de volaille destinés à être
-consommées cuits
+– Produits à base de viande destinés
+à être consommés crus, à l’exception des produits dont le procédé
+de fabrication ou la composition
+permettent d’exclure le risque de
+salmonelles
 
-0
-
-c
-
-5
-
-n
-
-Plan d’échantillonnage
-
-– Fromages, beurre et crème fabriqués à partir de lait
-cru ou de lait traité à une température inférieure à celle de la pasteurisation
+– Fruits et légumes prédécoupés,
+prêts à être consommés
+– Jus de fruits et de légumes non
+pasteurisés, prêts à être consommés
+– Ovoproduits, à l’exception des
+produits dont le procédé de fabrication ou la composition permettent d’exclure le risque de salmonelles
+– Glaces comestibles, à l’exception
+des produits dont le procédé de
+fabrication ou la composition
+permettent d’exclure le risque de
+salmonelles
+– Fromages, beurre et crème
+fabriqués à partir de lait cru ou de
+lait traité à une température inférieure à celle de la pasteurisation
 
 Catégories de produits/Produits
 
 Denrées alimentaires et divers objets usuels
 
-nd dans 10 g
-nd dans 10 g
+0
+
+5
+
+0
+0
+
+0
+
+5
+
+5
+5
+
+0
+
+5
+
+0
+
+0
+
+5
+
+5
+
+0
+
+5
+
+c
+
+Plan d’échantillonnage
+n
+
+nd dans 25 g
+nd dans 25 g
 
 nd dans 25 g
 
 nd dans 25 g
+
 nd dans 25 g
+
+nd dans 25 g
+
 nd dans 25 g
 
 nd dans 25 g
@@ -2455,55 +2480,125 @@ m=M
 
 Valeur limite ufc
 
-C = 0 pour les produits
-exportés dans des pays de la
-liste figurant à l’art. 9a de
-l’ordonnance du DFI du
-23 novembre 2005 sur les
-denrées alimentaires
-d’origine animale77.
+A l’exception des produits pour lesquels la
+personne responsable peut démontrer, à la
+satisfaction de l’autorité d’exécution compétente,
+qu’en raison du temps d’affinage et de la valeur
+aw il n’y a aucun risque de contamination par les
+salmonelles.
 
-A l’exception des produits
-pour lesquels la personne
-responsable peut démontrer, à
-la satisfaction de l’autorité
-d’exécution compétente,
-qu’en raison du temps
-d’affinage et de la valeur aw il
-n’y a aucun risque de contamination par les salmonelles.
+Ce critère est applicable uniquement pour les
+glaces comestibles contenant des ingrédients
+laitiers.
 
 Remarques
 
 817.024.1
 
-– Préparations déshydratées pour nourrissons ou
-denrées alimentaires déshydratées destinées à des fins
-médicales spéciales pour nourrissons de moins de six
-mois
-
-– Mollusques bivalves vivants et échinodermes,
-tuniciers et gastéropodes marins vivants
-
-– Cosmétiques pour bébés et cosmétiques appliqués
-à proximité des yeux
-
-Enterobacter sakazakii
+37
 
 Escherichia coli
 
-Pseudomonas aeruginosa
-
-37
-
-Catégories de produits/Produits
+Cronobacter spp. (Enterobacter sakazakii)
 
 Microorganismes
 
 Hygiène
 
+– Mollusques bivalves vivants et
+échinodermes, tuniciers et gastéropodes marins vivants
+
+– Viande hachée, préparations de
+viande destinées à être consommées crues
+– Viandes séparées mécaniquement
+– Viande hachée de volaille,
+préparations de viande de volaille
+et produits à base de viande de
+volaille destinés à être consommés cuits
+– Viande hachée et préparations de
+viande d’autres espèces que la
+volaille destinées à être consommées cuites
+– Préparations déshydratées pour
+nourrissons ou denrées alimentaires déshydratées destinées à
+des fins médicales spéciales pour
+nourrissons de moins de six mois
+
+Catégories de produits/Produits
+
 0
 
 0
+
+5
+
+30
+
+0
+
+0
+0
+
+5
+5
+
+1
+
+0
+
+5
+
+c
+
+Plan d’échantillonnage
+n
+
+230 MPN/100 g
+de chair et de
+liquide intravalvaire
+
+nd dans 10 g
+
+nd dans 10 g
+
+nd dans 10 g
+nd dans 25 g
+
+nd dans 25 g
+
+m=M
+
+Valeur limite ufc
+
+Des essais en parallèle seront réalisés pour les
+Enterobacteriaceae et Cronobacter spp.
+(E. sakazakii), sauf si une corrélation entre ces
+micro-organismes a été établie au niveau d’une
+usine. Si des Enterobacteriaceae sont détectés
+dans un échantillon du produit analysé dans cette
+usine, le lot doit être analysé pour Cronobacter
+spp. (E. sakazakii). Il appartiendra à la personne
+responsable de démontrer, à la satisfaction de
+l’autorité compétente, s’il existe une telle corrélation entre Enterobacteriaceae et Cronobacter
+spp. (E. sakazakii).
+Echantillon groupé comprenant au moins dix
+animaux différents.
+
+Remarques
+
+817.024.1
+
+– Cosmétiques pour bébés et
+cosmétiques appliqués à proximité des yeux
+
+Pseudomonas aeruginosa
+
+38
+
+Catégories de produits/Produits
+
+Microorganismes
+
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -2511,42 +2606,14 @@ Hygiène
 
 c
 
-1
-
-30
-
+Plan d’échantillonnage
 n
 
-Plan d’échantillonnage
-
-230 MPN/100 g
-de chair et de
-liquide intravalvaire
 101 par g
-
-nd dans 10 g
 
 m=M
 
 Valeur limite ufc
-
-Des essais en parallèle seront
-réalisés pour les Enterobacteriaceae et E. sakazakii, sauf
-si une corrélation entre ces
-micro-organismes a été
-établie au niveau d’une usine.
-Si des Enterobacteriaceae
-sont détectés dans un échantillon du produit analysé dans
-cette usine, le lot doit être
-analysé pour E. sakazakii. Il
-appartiendra à la personne
-responsable de démontrer, à
-la satisfaction de l’autorité
-compétente, s’il existe une
-telle corrélation entre Enterobacteriaceae et E. sakazakii.
-Echantillon groupé
-comprenant au moins dix
-animaux différents.
 
 Remarques
 
@@ -2558,7 +2625,7 @@ Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédé
 78
 79
 
-38
+39
 
 Boisson prêtes à consommer, provenant d’un
 distributeur automatique
@@ -2570,8 +2637,6 @@ contenant des ingrédients fermentés.
 
 Articles de pâtisserie
 
-2
-
 10 000 000/g
 10/g
 100/g
@@ -2580,7 +2645,7 @@ Articles de pâtisserie
 100/g
 100 000/g
 
-Crème fouettée
+2
 
 Germes aérobies mésophiles
 Escherichia coli
@@ -2589,6 +2654,8 @@ Germes aérobies mésophiles
 Escherichia coli
 Staphylocoques à coagulase positive
 Germes aérobies mésophiles
+
+Crème fouettée
 
 Remarques
 
@@ -2632,7 +2699,7 @@ Légende:
 
 Critères de sécurité des denrées alimentaires, valeurs de tolérance
 
-Denrées alimentaires et divers objets usuels
+Hygiène
 
 Produits prêts à consommer, à l’exception
 des produits des catégories
@@ -2665,7 +2732,7 @@ Moisissures
 
 12
 
-39
+40
 
 Eau potable non traitée
 – au captage
@@ -2723,7 +2790,7 @@ prêtes à consommer, froides ou chaudes
 
 Produit
 
-Hygiène
+Denrées alimentaires et divers objets usuels
 
 Remarques
 
@@ -2759,6 +2826,10 @@ Glace utilisée pour les mets et les boissons
 
 22
 
+23
+3
+31
+
 4
 41
 
@@ -2766,11 +2837,7 @@ Glace utilisée pour les mets et les boissons
 
 5
 
-40
-
-23
-3
-31
+41
 
 – en récipients
 
@@ -2778,7 +2845,7 @@ Glace utilisée pour les mets et les boissons
 
 Produit
 
-Denrées alimentaires et divers objets usuels
+Hygiène
 
 Germes aérobies mésophiles
 Escherichia coli
@@ -2840,92 +2907,42 @@ Remarques
 
 817.024.1
 
-41
-
-81
-
-2
-
-50/g
-
-500/g
-
-500 000/g 5 000 000/g
-
-Ce critère ne s’applique pas aux viandes
-hachées produites chez le détaillant lorsque la
-durée de conservation est inférieure à
-24 heures.
-Action: amélioration de l’hygiène de
-production et amélioration de la sélection et de
-l’origine des matières premières.
-
-Remarques et action en cas de résultats insatisfaisants
-
-Introduite par le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 5129). Nouvelle teneur selon le ch. II de l'O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6125).
-Non publié au RO; le texte peut être consulté gratuitement à l’adresse www.slmb.bag.admin.ch.
-
-5
-
-Escherichia coli
-
-2
-
-M
-
-80
-
-5
-
-Germes aérobies
-mésophiles
-
-m
-
-Valeur de tolérance UFC
-
-Viande hachée, viandes
-séparées mécaniquement
-
-c
-
-1
-
-n
-
-Plan d’échantillonnage
-
-Le résultat est insatisfaisant lorsqu’au moins une analyse démontre une valeur ≥ M ou lorsque plus de c/n analyses
-démontrent des valeurs ≥ m.
-
 Interprétation des
 résultats des analyses
 
-Microorganismes
+42
+
+81
+
+Introduite par le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 5129). Nouvelle teneur selon le ch. II de l’O du DFI du 26 nov. 2008 (RO 2008 6125). Mise à
+jour selon le ch. II al. 2 de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4773).
+Non publié au RO; le texte peut être consulté gratuitement à l’adresse www.slmb.bag.admin.ch.
 
 Produits à la fin du procédé de fabrication
 
+Le résultat est insatisfaisant lorsqu’au moins une analyse démontre une valeur > M ou lorsque plus de c/n analyses
+démontrent des valeurs >m. Pour les catégories 3, 11, 12 et 13, m = M.
+
 Champ d’application:
 
-Produit
+80
 
 Méthodes de référence du Manuel suisse des denrées alimentaires81
 
 Méthodes:
 
+= non décelable
 = unités formant colonie
 = nombre d’unités constituant l’échantillon
 = nombre maximal de résultats pouvant présenter des valeurs comprises entre m et M
-= non décelable
 
+nd
 ufc
 n
 c
-nd
 
 Annexe 380
-(art. 3, al. 2, let. b, art. 5, 58a, al. 2, 58b, al. 1 et 2, et 58f, al. 1 et 5)
+(art. 3, al. 2, let. b, 5, 58a, al. 2, 58b, al. 1 et 2, et 58f, al. 1 et 5)
 
 817.024.1
 
@@ -2933,7 +2950,9 @@ Légende:
 
 Critères d’hygiène des procédés, valeurs de tolérance
 
-Hygiène
+Denrées alimentaires et divers objets usuels
+
+Préparations de viande
 
 Lait pasteurisé et autres
 produits laitiers liquides
@@ -2947,19 +2966,34 @@ traitement thermique
 Fromages fabriqués à
 partir de lait cru
 
+2
+
 3
 
 4
 
 5
 
-42
+43
 
-Préparations de viande
+Viande hachée, viandes
+séparées mécaniquement
 
-2
+1
 
 Produit
+
+Hygiène
+
+5
+5
+
+Escherichia coli
+
+Enterobacteriaceae
+
+Staphylocoques à
+coagulase positive
 
 5
 
@@ -2969,14 +3003,15 @@ Produit
 
 Escherichia coli
 
-Staphylocoques à
-coagulase positive
+Escherichia coli
 
 5
 
-n
+2
 
 2
+
+0
 
 2
 
@@ -2987,37 +3022,45 @@ n
 c
 
 Plan d’échantillonnage
+n
 
-Enterobacteriaceae
-
-Escherichia coli
+Germes aérobies
+mésophiles
 
 Microorganismes
-
-Denrées alimentaires et divers objets usuels
-
-500/g
+M
 
 10 000/g
 
 100/g
 
-< 1/ml
+10/ml
 
-m
+500/g
+
+50/g
 
 100 000/g
 
 1 000/g
 
-5/ml
-
 5 000/g
 
-M
+500/g
+
+500 000/g 5 000 000/g
+
+m
 
 Valeur de tolérance UFC
 
+Ce critère ne s’applique pas aux viandes
+hachées produites chez le détaillant lorsque la
+durée de conservation est inférieure à
+24 heures.
+Action: amélioration de l’hygiène de
+production et amélioration de la sélection et de
+l’origine des matières premières.
 Action: amélioration de l’hygiène de
 production et amélioration de la sélection et de
 l’origine des matières premières
@@ -3040,18 +3083,13 @@ prélevé avant le saumurage», pour les fromages
 à pâte mi-dure, à l’étape «grain de caillé
 prélevé lors du moulage», et pour les fromages
 à pâte dure et extra-dure, à l’étape «grain de
-caillé prélevé immédiatement après le chauffage».
-Action: amélioration de l’hygiène de
-production et de la sélection des matières
-premières. Lorsque la valeur de 100 000 ufc/g
-est dépassée, le lot doit faire l’objet d’une
-recherche des entérotoxines staphylococciques.
+caillé prélevé immédiatement après le chauffa-
 
 Remarques et action en cas de résultats insatisfaisants
 
 817.024.1
 
-43
+44
 
 6
 
@@ -3062,22 +3100,22 @@ pasteurisation
 
 Produit
 
-Hygiène
-
 Staphylocoques à
 coagulase positive
 
 Microorganismes
 
-5
+Denrées alimentaires et divers objets usuels
 
-n
+5
 
 2
 
 c
 
 Plan d’échantillonnage
+n
+
 m
 
 100/g
@@ -3088,6 +3126,12 @@ M
 
 Valeur de tolérance UFC
 
+ge».
+Action: amélioration de l’hygiène de
+production et de la sélection des matières
+premières. Lorsque la valeur de 100 000 ufc/g
+est dépassée, le lot doit faire l’objet d’une
+recherche des entérotoxines staphylococciques.
 Ce critère s’applique au moment où l’on
 prévoit le nombre de staphylocoques à
 coagulase positive le plus élevé, normalement,
@@ -3122,7 +3166,7 @@ celle de la pasteurisation
 
 8
 
-44
+45
 
 Fromages affinés fabriqués
 à partir de lait ou de
@@ -3135,6 +3179,8 @@ une température supérieure
 
 Produit
 
+Hygiène
+
 Staphylocoques à
 coagulase positive
 
@@ -3143,13 +3189,9 @@ coagulase positive
 
 Microorganismes
 
-Denrées alimentaires et divers objets usuels
-
 5
 
 5
-
-n
 
 2
 
@@ -3158,6 +3200,8 @@ n
 c
 
 Plan d’échantillonnage
+n
+
 m
 
 10/g
@@ -3204,7 +3248,7 @@ Remarques et action en cas de résultats insatisfaisants
 
 817.024.1
 
-45
+46
 
 12
 
@@ -3236,8 +3280,6 @@ Lait en poudre et lactosérum en poudre
 
 Produit
 
-Hygiène
-
 5
 
 5
@@ -3256,8 +3298,6 @@ Enterobacteriaceae
 
 5
 
-n
-
 0
 
 2
@@ -3271,12 +3311,13 @@ n
 c
 
 Plan d’échantillonnage
+n
 
 Escherichia coli
 
 Microorganismes
 
-10/g
+Denrées alimentaires et divers objets usuels
 
 10/g
 
@@ -3284,11 +3325,13 @@ Microorganismes
 
 10/g
 
-M
+10/g
 
 nd dans 10 g
 
 m
+
+M
 
 Valeur de tolérance UFC
 
@@ -3306,18 +3349,16 @@ Action: amélioration de l’hygiène de
 production. Lorsque la valeur de 100 000 ufc/g
 est dépassée, le lot doit faire l’objet d’une
 recherche des entérotoxines staphylococciques.
-Action: amélioration de l’hygiène de
-production en vue de réduire la contamination.
+Action: amélioration de l’hygiène de production en vue de réduire la contamination.
 Des essais en parallèle seront réalisés pour les
-Enterobacteriaceae et E. sakazakii, sauf si une
-corrélation entre ces micro-organismes a été
-établie au niveau d’une usine. Si des Enterobacteriaceae sont détectés dans un échantillon
-du produit analysé dans cette usine, le lot doit
-être analysé pour E. sakazakii. Il appartiendra à
-la personne responsable de démontrer, à la
+Enterobacteriaceae et Cronobacter spp.
+(E. sakazakii), sauf si une corrélation entre ces
+micro-organismes a été établie au niveau d’une
+usine. Si des Enterobacteriaceae sont détectés
+dans un échantillon du produit analysé dans
+cette usine, le lot doit être analysé pour Cronobacter spp. (E. sakazakii). Il appartiendra à la
+personne responsable de démontrer, à la
 satisfaction de l’autorité compétente, s’il existe
-une telle corrélation entre Enterobacteriaceae
-et E. sakazakii.
 
 Action: amélioration de l’hygiène de
 production et de la sélection des matières
@@ -3342,7 +3383,7 @@ Fruits et légumes prédécoupés prêts à consommer
 
 18
 
-46
+47
 
 Ovoproduits
 
@@ -3367,18 +3408,25 @@ desserts lactés congelés
 
 Produit
 
-2
+Hygiène
+
+5
+
+Enterobacteriaceae
 
 2
 
+2
+2
+
+5
+
+5
 5
 
 Staphylocoques à
 coagulase positive
 Escherichia coli
-5
-
-2
 
 2
 
@@ -3388,37 +3436,27 @@ Escherichia coli
 
 0
 
-c
-
-5
-
-5
-
-5
-
-5
-
-5
-
-n
-
-Plan d’échantillonnage
-
 Escherichia coli
 
-Enterobacteriaceae
+5
 
-Enterobacteriaceae
+5
 
 Présomption de
 Bacillus cereus
 
 Enterobacteriaceae
 
+5
+
+c
+
+Plan d’échantillonnage
+n
+
+Enterobacteriaceae
+
 Microorganismes
-
-Denrées alimentaires et divers objets usuels
-
 M
 
 100/g
@@ -3462,6 +3500,8 @@ thermique et prévention de la recontamination.
 Action: amélioration de l’hygiène de
 production.
 
+une telle corrélation entre Enterobacteriaceae
+et Cronobacter spp. (E. sakazakii).
 Action: amélioration de l’hygiène de
 production en vue de réduire la contamination.
 Action: amélioration de l’hygiène de
@@ -3472,7 +3512,7 @@ Remarques et action en cas de résultats insatisfaisants
 
 817.024.1
 
-47
+48
 
 19
 
@@ -3482,21 +3522,21 @@ consommer
 
 Produit
 
-Hygiène
-
 Escherichia coli
 
 Microorganismes
 
-5
+Denrées alimentaires et divers objets usuels
 
-n
+5
 
 2
 
 c
 
 Plan d’échantillonnage
+n
+
 m
 
 100/g
@@ -3516,9 +3556,3 @@ premières.
 Remarques et action en cas de résultats insatisfaisants
 
 817.024.1
-
-817.024.1
-
-48
-
-Denrées alimentaires et divers objets usuels
