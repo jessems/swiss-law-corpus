@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Verordnung des EDI vom 23. November 2005 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20070101-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und deren Erzeugnisse
 
 817.022.109
 
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. November 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -31,52 +31,64 @@ a.
 
 Getreide, Hülsenfrüchte, Müllereiprodukte;
 
-b.
+b.2
 
-Brot, Back- und Dauerbackwaren;
+Backwaren (Brot, Fein- und Dauerbackwaren);
 
 c.
 
 Teigwaren;
 
-d.2
+d.3
 
 Tofu, Tempeh und andere Produkte aus Pflanzenproteinen;
 
 e.
 
-Pudding, Crème.
+Pudding, Crème;
 
-2. Kapitel: Getreide, Hülsenfrüchte, Müllereiprodukte
-1. Abschnitt: Definitionen
-Art. 2
+f.4
 
-Getreide (Cerealien)
-
-Folgende Getreidearten (Cerealien) werden unterschieden:
-a.
-
-die Schliessfrüchte (Karyopsen) von Gräsern (Graminae) wie Weizen
-(Weich-, Hartweizen), Dinkel, Roggen, Mais, Reis, Gerste, Hafer, Sorghum,
-Hirse, Triticale, Emmer und Einkorn;
-
-b.
-
-stärkehaltige Körnerfrüchte wie Buchweizen, Amarant und Quinoa.
+Ölsaaten.
 
 AS 2005 6087
 1
 SR 817.02
 2
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+3
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4965).
+4
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
 
 1
 
 817.022.109
-Art. 3
 
 Lebensmittel und Gebrauchsgegenstände
+
+2. Kapitel:
+Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte und
+Müllereiprodukte5
+1. Abschnitt: Definitionen
+Art. 26
+
+Getreide und stärkehaltige Körnerfrüchte
+
+Es werden unterschieden:
+a.
+
+Getreide (Cerealien): die Schliessfrüchte (Karyopsen) von Gräsern (Graminae) wie Weizen (Weich-, Hartweizen), Dinkel, Roggen, Mais, Reis, Gerste,
+Hafer, Sorghum, Hirse, Triticale, Emmer und Einkorn;
+
+b.
+
+stärkehaltige Körnerfrüchte (Pseudocerealien, Pseudogetreide) wie Buchweizen, Amarant und Quinoa.
+
+Art. 3
 
 Hülsenfrüchte
 
@@ -86,9 +98,9 @@ Art. 4
 
 Müllereiprodukte
 
-1 Müllereiprodukte sind mechanisch zerkleinerte Getreidearten oder Hülsenfrüchte.
+1 Müllereiprodukte
 
-Sie können zusätzlich behandelt werden.
+sind mechanisch zerkleinerte Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte oder Ölsaaten. Sie können zusätzlich behandelt sein.7
 2 Je nach Herstellungsverfahren werden unterschieden:
 
 a.
@@ -99,10 +111,15 @@ b.
 
 Grütze: die geschälten, grob gebrochenen oder geschnittenen Teilkörner;
 
-c.
+c.8 Flocken, Flöckli: aus ganzem geschältem Getreide und stärkehaltigen Körnerfrüchten, aus Nacktfrucht oder aus Grütze oder Graupen mit Dampf und
+anschliessendem Trocknen hergestelltes Müllereiprodukt;
 
-Flocken, Flöckli: aus ganzem, geschältem Getreide, aus Nacktfrucht oder
-aus Grütze oder Graupen mit Dampf und anschliessendem Trocknen hergestelltes Müllereiprodukt;
+5
+6
+7
+8
+
+2
 
 d.
 
@@ -117,28 +134,29 @@ f.
 
 Dunst: weiter zerkleinerter und gereinigter feiner Griess;
 
-g.
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
 
-Mehl: fein vermahlene Körner mit einer Partikelgrösse von mehrheitlich
-weniger als 180 μm;
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
 
+817.022.109
+
+g.9 Mehl: fein vermahlene Körner und Teile von Körnern mit einer Partikelgrösse von mehrheitlich weniger als 180 μm;
 h.
 
 Keimling: fett- und proteinhaltiger Embryo, mit oder ohne Scutellum
 (Schildchen, Kotyledon); er kann durch Hitzebehandlung stabilisiert werden;
 
-i.
-
-Kleie: Müllereiprodukt, das die äusseren nahrungsfaserhaltigen Schichten
-des Korns und einen grossen Teil der darunter liegenden Aleuronschicht
-umfasst;
-
-j.
-
-Gluten (Weizenkleber): gummiähnliche, elastische Masse, die vorwiegend
-aus wasserunlöslichem Protein besteht und nach Auswaschen der Stärke und
-der löslichen Bestandteile des Teiges mit Wasser zurückbleibt;
-
+i.10 Kleie: Müllereiprodukt, das die äusseren nahrungsfaserhaltigen Schichten
+des Korns und Teile der darunterliegenden Aleuronschicht umfasst;
+j.11 Gluten (Weizenkleber): Proteinfraktion von Weizen und sämtlichen Triticum-Arten, Roggen, Gerste, Hafer oder ihren Kreuzungen und Derivaten,
+die in Wasser und 0,5 Molare Natriumchloridlösung nicht löslich ist;
 k.
 
 Quellmehl: Mehl mit verkleistertem Stärkeanteil.
@@ -149,8 +167,6 @@ Normalmehl
 
 1 Normalmehl (Mehl) ist das aus Weizen hergestellte Mehl.
 2 Folgende Sorten werden unterschieden:
-
-2
 
 a.
 
@@ -164,11 +180,7 @@ c.
 
 Ruchmehl: Mehl, das noch einen Teil der äusseren Schalenschichten enthält;
 
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
-
 d.
-
-817.022.109
 
 Vollkornmehl: aus dem ganzen Getreidekorn gewonnenes Mehl, mit oder
 ohne äusserste Schalenteile; die Gesamtausbeute muss mindestens 98 Massenprozent des gesamten Getreidekorns betragen.
@@ -177,13 +189,39 @@ Art. 6
 
 Spezialmehl
 
-Spezialmehl ist Mehl, das sich von Normalmehl entweder durch seine Zusammensetzung oder durch den Verwendungszweck deutlich unterscheidet (z. B. Dinkelmehl, Roggenmehl, Gerstenmehl, Fünfkornmehl, Mehl mit Zugabe von Weizenkeimlingen, Kuchenmehl, Biskuitmehl).
-Art. 7
+1 Spezialmehl ist Mehl, das sich von Normalmehl entweder durch seine Zusammen-
+
+setzung oder durch den Verwendungszweck deutlich unterscheidet (z.B. Dinkelmehl, Roggenmehl, Gerstenmehl, Fünfkornmehl, Mehl mit Zugabe von Weizenkeimlingen, Kuchenmehl, Biskuitmehl).
+2 Spezialvollkornmehl ist ein aus dem ganzen Getreidekorn oder aus ganzen stärkehaltigen Körnerfrüchten gewonnenes Mehl; ausgenommen ist Weizen.12
+
+Art. 713
 
 Stärke
 
-Stärke (Weizen-, Reis-, Kartoffelstärke, Sago oder Tapioka usw.) ist ein Reservepolysaccharid, das aus Pflanzen gewonnen wird.
+Stärke ist ein pflanzliches Reservepolysaccharid.
+9
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+
+3
+
+817.022.109
 Art. 8
+
+Lebensmittel und Gebrauchsgegenstände
 
 Maltodextrin
 
@@ -205,25 +243,15 @@ Malz, Malzmehl, Malzextrakt
 hergestellt.
 2 Malzextrakt kann auch aus einem Gemisch von Malz und Gerste unter Zusatz von
 
-im Malz natürlicherweise vorhandenen Enzymen gewonnen werden. Dabei muss der
-Malzanteil mindestens 25 Massenprozent betragen.
+im Malz natürlicherweise vorhandenen Enzymen gewonnen werden.14
 
 2. Abschnitt: Anforderungen
 Art. 11
-1 Der Wassergehalt von Müllereiprodukten darf 16 Massenprozent nicht übersteigen.
-
-Vorbehalten bleibt Absatz 5 Buchstabe a.
+1 Der Wassergehalt von Müllereiprodukten darf 15,5 Massenprozent nicht übersteigen. Vorbehalten bleibt Absatz 5 Buchstabe a.15
 2 Normalmehle
 
 müssen folgende Mineralstoffgehalte (Aschegehalt) aufweisen
 (bezogen auf die Trockensubstanz):
-
-3
-
-817.022.109
-
-Lebensmittel und Gebrauchsgegenstände
-
 a.
 
 Weissmehl
@@ -252,12 +280,30 @@ min. 1,70 Massenprozent
 
 Verbesserung der Backfähigkeit können dem Normalmehl bis insgesamt
 höchstens 5 Massenprozent Dinkel, Roggen, Quellmehle, Gluten (Weizenkleber),
-enzymaktives Malzmehl sowie Acerolapulver oder andere geeignete Lebensmittel
-mit einem hohen natürlichen Gehalt an Ascorbinsäure zugegeben werden.
+Weizenkeimlinge, enzymaktives Malzmehl sowie Acerolapulver oder andere geeignete Lebensmittel mit einem hohen natürlichen Gehalt an Ascorbinsäure zugegeben
+werden.16
 
-4 Acerolapulver darf als Trägerstoffe Zutaten wie Maniokstärke, Maltodextrin oder
+14
+15
+16
 
-Weizenstärke bis zu 70 Massenprozent enthalten.
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+
+817.022.109
+
+4 Acerolapulver darf als Trägerstoffe Zutaten wie Stärke oder Maltodextrin bis zu
+
+70 Massenprozent enthalten.17
+
 5 Stärke muss folgende Anforderungen erfüllen:
 
 a.
@@ -265,14 +311,13 @@ a.
 Wassergehalt: höchstens 15 Massenprozent; bei Kartoffelstärke höchstens
 21 Massenprozent;
 
-b.3 Mineralstoffgehalt (Aschegehalt): höchstens 1 Massenprozent (bezogen auf
+b.18 Mineralstoffgehalt (Aschegehalt): höchstens 1 Massenprozent (bezogen auf
 die Trockensubstanz).
 
 3. Abschnitt: Behandlungsverfahren
 Art. 12
-1 Die Behandlung von Getreide (z. B. Reis oder Gerste) mit Stärkezucker, Speise-
-
-ölen oder Speisefetten ist bis 0,8 Massenprozent gestattet.
+1 Die Behandlung von Getreide (z.B. Reis oder Gerste) mit Stärkezucker, Speiseölen
+oder Speisefetten ist bis 0,8 Massenprozent gestattet.
 2 Verboten sind die Bleichung von Mehl und die Behandlung von Müllereiprodukten
 
 mit nitrosen Gasen, sauerstoffhaltigen Halogenverbindungen, Persulfaten und anderen sauerstoffabgebenden Stoffen, mit Chlor oder chlorabgebenden Stoffen oder mit
@@ -280,24 +325,48 @@ Verbindungen von ähnlicher Wirkung.
 
 4. Abschnitt: Kennzeichnung
 Art. 13
-1 Bei Malz, Malzmehl und Malzextrakt muss die Getreideart angegeben werden.
-2 Zugaben nach Artikel 11 Absatz 3, einschliesslich die Trägerstoffe der natürlichen
+1 Bei Malz, Malzmehl und Malzextrakt sowie bei Spezialvollkornmehl muss die
 
+Getreideart angegeben werden (z.B. Gerstenmalz, Roggenvollkornmehl).19
+
+2 Zugaben nach Artikel 11 Absatz 3, einschliesslich die Trägerstoffe der natürlichen
 Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.
 
-3
+17
+18
+19
 
-4
-
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4965).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
 
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+5
 
 817.022.109
 
-3. Kapitel: Brot, Back- und Dauerbackwaren
-1. Abschnitt: Brot
+Lebensmittel und Gebrauchsgegenstände
+
+3. Kapitel: Backwaren (Brot, Fein- und Dauerbackwaren)20
+1. Abschnitt:21 Allgemeine Bestimmung
+Art. 13a
+1 Backwaren sind durch Backen oder ähnliche Verfahren (z.B. Extrusion) herge-
+
+stellte Lebensmittel aus Müllereiprodukten und weiteren Zutaten wie Getreide,
+Hülsenfrüchten, Stärke, Zuckerarten, Fetten, Eiern oder Eierbestandteilen.
+2 Sie werden in folgende Untergruppen eingeteilt:
+
+a.
+
+Brot;
+
+b.
+
+Feinbackwaren (Feine Backwaren) und Dauerbackwaren.
+
+2. Abschnitt:22 Brot
 Art. 14
 
 Definitionen
@@ -314,9 +383,9 @@ Normalbrot mit Zutaten wie Milch, Fett, Früchten oder Nahrungsfasern;
 b.
 
 der gebackene Teig aus Spezialmehl mit oder ohne Zutaten wie Milch, Fett,
-Früchten oder Nahrungsfasern.4
+Früchten oder Nahrungsfasern.23
 
-Art. 155
+Art. 1524
 Art. 16
 
 Sachbezeichnung
@@ -324,18 +393,38 @@ Sachbezeichnung
 1 Als «Weiss-», «Halbweiss-», «Ruch-» oder «Vollkornbrot» darf nur Normalbrot
 
 bezeichnet werden.
-2 Spezialbrot muss entsprechend bezeichnet werden (z. B. als Roggenbrot, Dinkel-
+
+2 Spezialbrot muss entsprechend bezeichnet werden (z.B. als Roggenbrot, Dinkel-
 
 brot, Grahambrot, Fünfkornbrot, Milchbrot, Butterzopf, Toastbrot oder Früchtebrot).
 Dabei gelten folgende Anforderungen:
 
-4
-5
+20
+21
+22
+23
+24
+
+6
+
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Ursprünglich 1. Abschn.
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4965).
+
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+
+817.022.109
 
 a.
 
-Wird ein Spezialbrot nach einer Getreideart benannt, so muss der Anteil des
-entsprechenden Mehls betragen:
+Wird ein Spezialbrot nach einer Getreideart benannt, so muss deren Anteil
+an der Gesamtgetreidemenge betragen:25
 1. bei Weizen-, Dinkel- und Roggenmehl: mehr als 50 Massenprozent,
 2. bei Mais, Reis, Gerste, Hafer, Sorghum, Hirse und Triticale: mehr als
 25 Massenprozent.
@@ -353,21 +442,11 @@ Menge Magermilchpulver) verwendet worden sein.
 d.
 
 In der Sachbezeichnung darf auf einen Buttergehalt hingewiesen werden
-(z. B. «Butterzopf»), wenn das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g pro Kilogramm aufweist. Die Zugabe von
+(z.B. «Butterzopf»), wenn das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g pro Kilogramm aufweist. Die Zugabe von
 Speisefetten und -ölen sowie von Margarinen und Minarinen ist in diesem
 Fall nicht erlaubt.
 
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4965).
-Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4965).
-
-5
-
-817.022.109
 Art. 17
-
-Lebensmittel und Gebrauchsgegenstände
 
 Übrige Kennzeichnung
 
@@ -375,21 +454,37 @@ Wird Normalbrot aus Normalmehl hergestellt, dem Zutaten nach Artikel 11
 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich die Trägerstoffe der
 natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
-2. Abschnitt: Back- und Dauerbackwaren
-Art. 18
+3. Abschnitt:26 Back- und Dauerbackwaren
+Art. 1827
 
-Definition
+Definitionen
 
-1 Backwaren sind durch Backen oder ähnliche Verfahren (z. B. Extrusion) herge-
+1 Feinbackwaren (Feine Backwaren) sind aus Teigen oder Massen unter Verwen-
 
-stellte Lebensmittel aus Müllereiprodukten, Zuckerarten, Fetten, Eiern oder Eierbestandteilen, mit oder ohne Füllungen, Überzüge oder Garnituren. Als weitere Zutaten können namentlich Milch und Milchprodukte, Kakao, Schokolade, Couverture,
-Glasurmassen, Honig, Gewürze, Nüsse und Fruchtzubereitungen verwendet werden.
-2 Feinbackwaren sind süsse oder salzige Backwaren wie Nussgipfel, Brioche, Berli-
+dung von Getreide, stärkehaltigen Körnerfrüchten oder Müllereiprodukten, Stärken,
+Fetten und Zuckerarten durch Backen, Rösten, Trocknen oder ähnliche Verfahren
+(z.B. Extrusion) hergestellte Backwaren. Als weitere Zutaten können namentlich
+Milch und Milchprodukte, Kakao, Schokolade, Couverture, Glasurmassen, Honig,
+Gewürze, Nüsse und Fruchtzubereitungen verwendet werden.
+2 Dauerbackwaren sind Feinbackwaren, die bei sachgemässer Lagerung mindestens
+einen Monat haltbar sind.
 
-ner, Brezel oder Salzstengel.
-3 Dauerbackwaren sind Backwaren, die mindestens einen Monat haltbar sind.
+25
+26
+27
 
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Ursprünglich 2. Abschn.
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+
+7
+
+817.022.109
 Art. 19
+
+Lebensmittel und Gebrauchsgegenstände
 
 Sachbezeichnung
 
@@ -399,15 +494,10 @@ a.
 
 Milch: 1 kg des Gebäckanteils muss mindestens 100 g Milch oder die entsprechende Menge Vollmilchpulver enthalten.
 
-b.
-
-Butter: 1 kg des Gebäckanteils muss mindestens 100 g Butter enthalten. Die
-Zugabe von Speisefetten und -ölen sowie von Margarinen und Minarinen ist,
-ausser beim traditionellen Petit-Beurre, nicht erlaubt. Beim Petit-Beurre
-muss der Buttergehalt mindestens 25 g auf 1 kg des Fertigproduktes und der
-Butterfettgehalt mindestens 20 Massenprozent des gesamten Fettanteils
-betragen.
-
+b.28 Butter: 1 kg des Gebäckanteils muss mindestens 82 g Milchfett (Butterfett)
+enthalten. Die Zugabe von Speisefetten und -ölen sowie von Margarinen und
+Minarinen ist, ausser beim traditionellen Petit-Beurre, nicht erlaubt. Beim
+Petit-Beurre müssen der Buttergehalt mindestens 25 g auf 1 kg des Fertigproduktes und der Butterfettgehalt mindestens 20 Massenprozent des gesamten Fettanteils betragen.
 c.
 
 Eier: 1 kg des Gebäckanteils muss mindestens 100 g Eierinhalt oder die entsprechende Menge Trockenvollei enthalten.
@@ -416,22 +506,13 @@ d.
 
 Honig: Der Gebäckanteil muss mindestens gleich viel Honig wie Zuckerarten enthalten.
 
-e.
-
-Vollkorn: Der Mehlanteil muss mindestens 70 Massenprozent Vollkornmahlprodukt enthalten.
-
-Art. 20
+e.29 Vollkorn: Der Mehlanteil muss mindestens 70 Massenprozent Vollkornmahl- oder Spezialvollkornmahlprodukt enthalten.
+Art. 2030
 
 Übrige Kennzeichnung
 
-Werden Back-, Feinback- oder Dauerbackwaren aus Normalmehl hergestellt, dem
-Zutaten nach Artikel 11 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich die Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
-
-6
-
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
-
-817.022.109
+Werden Fein- oder Dauerbackwaren aus Normalmehl hergestellt, dem Zutaten nach
+Artikel 11 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
 4. Kapitel: Teigwaren
 Art. 21
@@ -447,19 +528,41 @@ lediglich angetrocknet werden. Die Behandlung mit heissem Wasser oder mit Wasser
 3 Sterilisierte Teigwaren sind frische Teigwaren, die jedoch vor dem Inverkehrbrin-
 
 gen sterilisiert werden.
+
+28
+29
+30
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+
 Art. 22
+
+817.022.109
 
 Anforderungen
 
 1 Der Wassergehalt von Trockenteigwaren jeder Art darf 13 Massenprozent nicht
 
 überschreiten.
-2 Die titrierbare Säure von Trockenteigwaren darf nicht mehr als 10 ml NaOH
+
+2 Die titrierbare Säure von Trockenteigwaren darf nicht mehr als 10
 
 (1 mol/l) pro 100 g betragen; ausgenommen sind Eierteigwaren.
-3 Die Zugabe von Hühnereiweiss und Klebereiweiss, Speisefett und Speiseöl sowie
 
+ml NaOH
+
+3 Die Zugabe von Hühnereiweiss und Klebereiweiss, Speisefett und Speiseöl sowie
 von Speisesalz ist gestattet.
+
 Art. 23
 
 Sachbezeichnung
@@ -468,10 +571,7 @@ Sachbezeichnung
 
 «Teigwaren» bezeichnete Produkte dürfen nur aus Weizenmahlprodukten
 hergestellt sein.
-
-2 Werden Teigwaren mit anderen Müllereiprodukten (z. B. Mehl von Roggen, Ger-
-
-ste, Hafer, Dinkel oder Soja) hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
+2 Werden Teigwaren mit anderen Müllereiprodukten (z.B. Mehl von Roggen, Gerste, Hafer, Dinkel oder Soja) hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
 3 Die Zugabe von Gemüse oder andern Zutaten muss in der Sachbezeichnung ange-
 
 geben werden. Ausgenommen sind:
@@ -494,31 +594,41 @@ wenn das Erzeugnis mindestens 135 g Eierinhalt von Schalen- oder Gefriereiern
 oder 36 g Trockenvollei auf 1 kg Müllereiprodukte enthält. Bei Verwendung von
 Eierkonserven muss das Verhältnis von Eiweiss und Eigelb demjenigen von Vollei
 entsprechen.
-
 5 In der Sachbezeichnung darf auf Milch hingewiesen werden («Milchteigwaren»),
 
 wenn das Erzeugnis mindestens 20 g Milchtrockenmasse pro Kilogramm Müllereiprodukte enthält.
 6 Enthalten Eierteigwaren Eier, die nicht vom Huhn stammen, so muss die zugege-
 
 bene Eierart in der Sachbezeichnung angegeben werden.
-7
+
+5. Kapitel: Tofu, Tempeh und andere Produkte aus Pflanzenproteinen31
+Art. 24
+
+Tofu und Tempeh32
+
+1 Tofu ist ein Erzeugnis, das hergestellt wird aus Sojabohnen und Wasser unter
+
+Zusatz eines Koagulierungsmittels mit oder ohne Abscheidung von Flüssigkeit.
+
+31
+32
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4965).
+
+9
 
 817.022.109
 
 Lebensmittel und Gebrauchsgegenstände
 
-5. Kapitel: Tofu, Tempeh und andere Produkte aus Pflanzenproteinen6
-Art. 24
-
-Tofu und Tempeh7
-
-1 Tofu ist ein Erzeugnis, das hergestellt wird aus Sojabohnen und Wasser unter
-
-Zusatz eines Koagulierungsmittels mit oder ohne Abscheidung von Flüssigkeit.
 2 Zur Koagulierung dürfen die Mittel gemäss Anhang verwendet werden.
-3 ...8
-4 Tempeh ist ein Erzeugnis aus Sojabohnen, das mit geeigneten Kulturen (z. B.
+3 …33
+4 Tempeh
 
+ist ein Erzeugnis aus Sojabohnen, das mit geeigneten Kulturen (z.B.
 Rhizopus oligosporus) fermentiert wird. Es kann auch aus Getreide hergestellt
 werden.
 Art. 25
@@ -529,49 +639,69 @@ Andere Produkte aus Pflanzenproteinen
 
 nen oder Proteinen aus Hülsenfrüchten und aus weiteren rein pflanzlichen Zutaten
 hergestellt werden und die nicht Produkte nach Artikel 24 sind.
-2 Die Sachbezeichnung richtet sich nach Artikel 3 der Verordnung des EDI vom
 
-23. November 20059 über die Kennzeichnung und Anpreisung von Lebensmitteln.
+2 Die Sachbezeichnung richtet sich nach Artikel 3 der Verordnung des EDI vom
+23. November 200534 über die Kennzeichnung und Anpreisung von Lebensmitteln.
 Fleischersatzprodukte können zusätzlich als «vegetarisches Schnitzel», «vegetarisches Plätzli», «vegetarisches Ragout» usw. bezeichnet werden.
 
 6. Kapitel: Pudding, Crème
-Art. 26
+Art. 2635
 
 Pudding und Crème
 
-1 Pudding und Crème sind halbfeste oder dickflüssige Zubereitungen aus Müllerei-
+1 Pudding und Crème sind halbfeste oder dickflüssige, süsse Zubereitungen aus
 
-produkten oder aus Stärke von Getreide, Leguminosen, Kartoffeln oder anderen
-Knollenfrüchten mit Milch, Fett, Eiern, Zuckerarten, Wasser oder anderen Zutaten.
-2 Sie
+Müllereiprodukten, Stärke, Milch und Milchprodukten, Fett, Eiern, Zuckerarten,
+Wasser oder anderen Zutaten.
+2 Sie können geschmackgebende Zutaten wie Früchte, Fruchtsaft, Kakao, Mandel-
 
-können geschmackgebende Zutaten wie Fruchtsaft, Kakao, Mandelmehl,
-gemahlene Nüsse, getrocknete Früchte oder Fruchtbestandteile und Gewürze enthalten.
-Art. 27
+mehl, gemahlene Nüsse, getrocknete Früchte oder Fruchtbestandteile und Gewürze
+enthalten.
+Art. 2736
 
 Pudding- und Crèmepulver
 
-Puddig- und Crèmepulver muss bei Zubereitung nach Gebrauchsanweisung ein
+Pudding- und Crèmepulver muss bei Zubereitung nach Gebrauchsanweisung ein
 Lebensmittel nach Artikel 26 ergeben.
 
-6
-7
-8
-9
+33
+34
+35
+36
 
-8
+10
 
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4965).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4965).
 Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4965).
 SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
 
 Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
 
 817.022.109
+
+6a. Kapitel:37 Ölsaaten
+Art. 27a
+
+Definition
+
+Unter Ölsaaten werden kleinkörnige Pflanzensamen wie Raps, Sonnenblumenkerne,
+Leinsamen, Mohn oder Sesam verstanden, die vorwiegend zur Gewinnung von
+Pflanzenölen oder ganz oder gemahlen als Zutat zu anderen Lebensmitteln dienen.
+Art. 27b
+
+Chiasamen
+
+1 Chiasamen (Salvia hispanica) und gemahlene Chiasamen sind zur Verwendung in
+
+Backwaren bis zu 5 % des Endproduktes zulässig.
+
+2 Sie müssen der Spezifikation gemäss Anhang der Entscheidung 2009/827/EG38
+
+entsprechen.
 
 7. Kapitel: Anpassung des Anhangs
 Art. 28
@@ -582,7 +712,27 @@ dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspa
 Art. 29
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-9
+Übergangsbestimmung zur Änderung vom 13. Oktober 201039
+Lebensmittel, die der Änderung vom 13. Oktober 2010 dieser Verordnung nicht
+entsprechen, dürfen noch bis zum 31. Oktober 2011 (1 Jahr nach Inkrafttreten) nach
+bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
+noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
+abgegeben werden.
+
+37
+38
+
+39
+
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Entscheidung 2009/827/EG der Kommission vom 13. Oktober 2009 über die Zulassung
+des Inverkehrbringens von Chiasamen (Salvia Hispanica) als neuartige Lebensmittelzutat
+gemäss der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates,
+ABl. L 294 vom 11.11.2009, S. 14.
+AS 2010 4639
+
+11
 
 817.022.109
 
@@ -594,9 +744,10 @@ Anhang
 Für die Tofuherstellung zulässige Koagulierungsmittel
 Bei der Herstellung von Tofu dürfen zur Koagulierung folgende Mittel verwendet
 werden:
-1.
 
-10
+12
+
+1.
 
 Nigari (Magnesiumchlorid und Magnesiumsulfat),
 

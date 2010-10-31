@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20070101-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ le proteine vegetali e i loro derivati
 
 817.022.109
 
-del 23 novembre 2005 (Stato 12 dicembre 2006)
+del 23 novembre 2005 (Stato 1° novembre 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 25 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -29,49 +29,58 @@ a.
 
 cereali, leguminose, prodotti di macinazione;
 
-b.
-
-pane, articoli di panetteria e di biscotteria;
-
+b.2 articoli di panetteria (pane, articoli di panetteria fine e di biscotteria);
 c.
 
 paste alimentari;
 
-d.2 tofu, tempeh e altri prodotti a base di proteine vegetali;
-e
+d.3 tofu, tempeh e altri prodotti a base di proteine vegetali;
+e.
 
-budini e creme.
+budini e creme;
 
-Capitolo 2: Cereali e leguminose, prodotti di macinazione
-Sezione 1: Definizioni
-Art. 2
+f.4
 
-Cereali
-
-Si distinguono le seguenti specie di cereali:
-a.
-
-le cariossidi di certe graminacee (Graminae), come frumento (tenero, duro),
-farro, segale, mais, riso, orzo, avena, sorgo, miglio, triticale, farro e piccola
-spelta;
-
-b.
-
-i grani amidacei come grano saraceno, amaranto e quinoa.
+semi oleosi.
 
 RU 2005 6087
 1
 RS 817.02
 2
-Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+3
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4965).
+4
+Introdotta dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
 
 1
 
 817.022.109
-Art. 3
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
+
+Capitolo 2:
+Cereali, grani amidacei, leguminose e prodotti di macinazione5
+Sezione 1: Definizioni
+Art. 26
+
+Cereali e grani amidacei
+
+Si distinguono:
+a.
+
+cereali: le cariossidi di graminacee (Graminae) come frumento (tenero,
+duro), spelta, segale, mais, riso, orzo, avena, sorgo, miglio, triticale, farro e
+piccola spelta;
+
+b.
+
+grani amidacei (pseudocereali) come grano saraceno, amaranto e quinoa.
+
+Art. 3
 
 Leguminose
 
@@ -80,9 +89,9 @@ Art. 4
 
 Prodotti di macinazione
 
-1 I prodotti di macinazione sono i prodotti ottenuti da cereali o da leguminose,
+1 I prodotti di macinazione sono ottenuti da cereali, grani amidacei, leguminose o
 
-mediante triturazione meccanica. Essi possono essere trattati ulteriormente.
+semi oleosi mediante triturazione meccanica. Essi possono essere trattati ulteriormente.7
 2 Secondo il procedimento di produzione si distinguono:
 
 a.
@@ -95,10 +104,16 @@ b.
 tritello («Grütze», «gruau»): i grani interi o loro parti, decorticati, di rottura
 grossolana;
 
-c.
+c.8 fiocchi: prodotto di macinazione ottenuto mediante trattamento con vapore e
+successiva essiccazione da cereali e grani amidacei interi decorticati, grani
+nudi, tritello o grani mondati;
 
-fiocchi: prodotti ottenuti con la spremitura o la cilindratura di grani interi,
-agliati o decorticati, oppure da tritello con trattamento con vapore e successiva essiccazione;
+5
+6
+7
+8
+
+2
 
 d.
 
@@ -109,35 +124,37 @@ e.
 semola («Griess», «semoule»): particelle di endosperma decorticate, ottenute
 con la triturazione o la macinazione;
 
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+
+Cereali, leguminose, proteine vegetali e loro derivati
+
 f.
+
+817.022.109
 
 friscello («Dunst», «fin finot»): semola fine ulteriormente triturata e depurata;
 
-g.
-
-farina: il prodotto di grani finemente macinati con una grandezza delle particelle perlopiù inferiore a 180 µm;
-
+g.9 farina: grani e parti di grani finemente macinati con una grandezza delle particelle perlopiù inferiore a 180 µm;
 h.
 
 germe: l’embrione contenente grasso e proteine, con o senza scutello (cotiledone); può essere stabilizzato mediante trattamento termico;
 
-i.
-
-crusca: prodotto di macinazione che comprende gli strati esterni del grano,
-contenenti le fibre alimentari, e una gran parte dello strato aleurone sottostante;
-
-j.
-
-glutine (glutine di frumento): massa gommosa, elastica, che è costituita prevalentemente da proteina insolubile in acqua e che rimane dopo l’estrazione
-con acqua dell’amido e dei componenti solubili della pasta;
-
+i.10 crusca: prodotto di macinazione che comprende gli strati esterni del grano,
+contenenti le fibre alimentari, e parti dello strato aleurone sottostante;
+j.11 glutine (glutine di frumento): frazione proteica del frumento e di tutte le specie di Triticum, della segale, dell’orzo, dell’avena o dei loro incroci e derivati insolubile in acqua e soluzione di cloruro di sodio di 0,5 mol/l;
 k.
-
-farina rigonfiante («Quellmehl», «farine de gonflement»): farina il cui amido
-è stato pregelatinizzato.
 
 Art. 5
 
+farina rigonfiante («Quellmehl», «farine de gonflement»): farina il cui amido
+è stato pregelatinizzato.
 Farina normale
 
 1 La farina normale (farina) è il prodotto ottenuto dal frumento.
@@ -145,14 +162,8 @@ Farina normale
 
 a.
 
-2
-
 farina bianca: la farina ottenuta prevalentemente dalla parte interna del grano
 di cereali;
-
-Cereali, leguminose, proteine vegetali e loro derivati
-
-817.022.109
 
 b.
 
@@ -171,15 +182,39 @@ Art. 6
 
 Farina speciale
 
-La farina speciale è una farina che si differenzia dalla farina normale per la sua
+1 La farina speciale è una farina che si differenzia dalla farina normale per la sua
+
 composizione oppure per la sua destinazione (p. es. farina di farro, farina di segale,
 farina di orzo, farina di cinque cereali, farina con aggiunta di germi di frumento,
 farina per torte, farina per biscotti).
-Art. 7
+2 La farina integrale speciale è una farina ottenuta dalla macinazione di chicchi di
 
-Fecola, amido
+cereali o di grani amidacei interi; è escluso il frumento.12
 
-Fecola o amido (amido di frumento, di riso, di patate, sago o tapioca ecc.) è il polisaccaride di riserva che viene ottenuto da vegetali.
+9
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+
+3
+
+817.022.109
+Art. 713
+
+Derrate alimentari e oggetti d’uso
+
+Amido
+
+L’amido è un polisaccaride vegetale di riserva.
 Art. 8
 
 Maltodestrina
@@ -200,25 +235,19 @@ Malto, farina di malto, estratto di malto
 1 Il malto, la farina di malto e l’estratto di malto vengono ottenuti da cereali germi-
 
 nati e seccati.
-2 L’estratto di malto può essere ottenuto anche da una mescolanza di malto e orzo
 
-con aggiunta di enzimi naturalmente presenti nel malto. La parte di malto dev’essere
-almeno del 25 per cento in massa.
+2 L’estratto di malto può essere ottenuto anche da una mescolanza di malto e orzo
+con aggiunta di enzimi naturalmente presenti nel malto.14
 
 Sezione 2: Requisiti
 Art. 11
-1 Il tenore di acqua dei prodotti di macinazione non deve essere superiore al 16 per
+1 Il tenore di acqua dei prodotti di macinazione non deve essere superiore al 15,5 per
 
-cento in massa. Rimane salvo il capoverso 5 lettera a.
+cento in massa. È fatto salvo il capoverso 5 lettera a.15
+
 2 Le farine normali devono presentare i seguenti tenori di sostanze minerali (tenore
 
 di ceneri) (riferiti alla sostanza secca):
-3
-
-817.022.109
-
-Derrate alimentari e oggetti d'uso
-
 a.
 
 farina bianca
@@ -253,13 +282,32 @@ per cento in massa.
 
 3 Per migliorare l’idoneità alla cottura al forno, alla farina normale possono essere
 
-incorporati, fino a un massimo totale del 5 per cento in massa, farro, segale, farine di
-rigonfiamento, glutine di frumento, farina di malto enzimaticamente attivo come
-pure acerola in polvere oppure altre derrate alimentari adeguate che abbiano un
-elevato tenore naturale di acido ascorbico.
+incorporati, fino a complessivamente il 5 per cento in massa, farro, segale, farine di
+rigonfiamento, glutine di frumento, germi di frumento, farina di malto enzimatica-
+
+13
+14
+15
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+
+Cereali, leguminose, proteine vegetali e loro derivati
+
+817.022.109
+
+mente attivo come pure acerola in polvere o altre derrate alimentari adeguate che
+abbiano un elevato tenore naturale di acido ascorbico.16
 4 L’acerola in polvere può contenere ingredienti che fungono da supporto quali
 
-amido di manioca, maltodestrina o amido di frumento fino al 70 per cento in massa.
+amido o maltodestrina fino al 70 per cento in massa.17
+
 5 Le fecole (amidi) devono soddisfare i seguenti requisiti:
 
 a.
@@ -267,7 +315,7 @@ a.
 tenore di acqua: al massimo 15 per cento in massa; per la fecola di patate al
 massimo 21 per cento in massa;
 
-b.3 tenore di sali minerali (tenore di ceneri): al massimo 1 per cento in massa
+b.18 tenore di sali minerali (tenore di ceneri): al massimo 1 per cento in massa
 (riferito alla sostanza secca).
 
 Sezione 3: Procedimenti di trattamento
@@ -283,26 +331,55 @@ aventi azione analoga.
 
 Sezione 4: Caratterizzazione
 Art. 13
-1 Il malto, la farina di malto e l’estratto di malto che non sono ottenuti dall’orzo,
-
-devono essere caratterizzati in modo corrispondente.
+1 Per il malto, la farina di malto e l’estratto di malto nonché per la farina integrale
+speciale deve essere deve essere indicato il genere di cereale (p. es. malto d’orzo,
+farina integrale di segale).19
 2 Aggiunte secondo l’articolo 11 capoverso 3, comprese le sostanze fonti naturali di
 
 acido ascorbico, devono figurare nell’elenco degli ingredienti.
 
-3
+16
+17
+18
+19
 
-4
-
-Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4965).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
 
-Cereali, leguminose, proteine vegetali e loro derivati
+5
 
 817.022.109
 
-Capitolo 3: Pane, articoli di panetteria e di biscotteria
-Sezione 1: Pane
+Derrate alimentari e oggetti d’uso
+
+Capitolo 3:
+Prodotti di panetteria (pane, prodotti di panetteria fine e di
+biscotteria)20
+Sezione 1:21 Disposizione generale
+Art. 13a
+1 Gli articoli di panetteria sono derrate alimentari ottenute mediante cottura al forno
+
+o procedimenti simili (p. es. estrusione) da prodotti di macinazione e altri ingredienti
+come cereali, leguminose, amido, sorte di zuccheri, grassi, uova o componenti delle
+uova.
+
+2 Essi si suddividono nei seguenti sottogruppi:
+
+a.
+
+pane;
+
+b.
+
+articoli di panetteria fine e di biscotteria.
+
+Sezione 2:22 Pane
 Art. 14
 
 Definizioni
@@ -320,9 +397,9 @@ il pane normale con ingredienti come latte, grasso, frutti o fibre alimentari;
 b.
 
 la pasta cotta al forno, da farina speciale con o senza ingredienti come latte,
-grasso, frutti o fibre alimentari.4
+grasso, frutti o fibre alimentari.23
 
-Art. 155
+Art. 1524
 Art. 16
 
 Denominazione specifica
@@ -330,18 +407,38 @@ Denominazione specifica
 1 Solo il pane normale può essere designato come «pane bianco», «pane semibian-
 
 co», «pane bigio» o «pane integrale».
+
 2 I pani speciali devono essere designati in modo corrispondente (p. es. come pane di
 
 segale, pane di farro, pane Graham, pane di cinque cereali, pane al latte, treccia al
+
+20
+21
+22
+23
+24
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Introdotta dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Originaria Sez. 1.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
+Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4965).
+
+Cereali, leguminose, proteine vegetali e loro derivati
+
+817.022.109
+
 burro, pane per toast oppure pane ai frutti). Per tali pani valgono le seguenti esigenze:
-
-4
-5
-
 a.
 
-se il pane speciale viene denominato secondo una specie di cereale, la parte
-di farina di tale specie dev’essere:
+se il pane speciale è denominato secondo un genere di cereale, la quota dello
+stesso sulla quantità totale di cereali dev’essere: 25
 1. superiore al 50 per cento in massa nel caso di farina di frumento, farro e
 segale,
 2. superiore al 25 per cento in massa nel caso di mais, riso, orzo, avena,
@@ -357,68 +454,70 @@ se il pane speciale viene designato come «pane al latte magro», per la sua
 fabbricazione dev’essere stato impiegato almeno tanto latte quanta acqua
 (rispettivamente la corrispondente quantità di polvere di latte magro);
 
-Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4965).
-Abrogato dal n. I dell'O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4965).
-
-5
-
-817.022.109
 d.
-
-Art. 17
-
-Derrate alimentari e oggetti d'uso
 
 nella denominazione specifica si può accennare a un contenuto di burro
 (p. es. treccia al burro), se il prodotto presenta un contenuto di grasso di
 burro nella sostanza secca di almeno 70 g per chilogrammo. L’aggiunta di
 grassi o oli commestibili, nonché di margarina o minarina, è in questo caso
 vietata.
+
+Art. 17
+
 Ulteriore caratterizzazione
 
 Se il pane normale è prodotto da farina normale alla quale sono stati aggiunti ingredienti secondo l’articolo 11 capoverso 3, questi, comprese le sostanze fonti naturali
 di acido ascorbico, devono figurare nell’elenco degli ingredienti.
 
-Sezione 2: Prodotti di panetteria e di biscotteria
-Art. 18
+Sezione 3: Articoli di panetteria fine e di biscotteria26
+Art. 1827
 
 Definizioni
 
-1 I prodotti di panetteria sono derrate alimentari fabbricate mediante cottura o proce-
+1 Gli articoli di panetteria fine sono ottenuti mediante cottura al forno, tostatura,
 
-dimenti simili (p. es. estrusione), con o senza ripieni, rivestimenti o guarnizioni, con
-prodotti di macinazione, sorte di zuccheri, grassi, uova o componenti delle uova.
-Quali ulteriori ingredienti possono venir impiegati segnatamente latte e prodotti di
-latte, cacao, cioccolato, copertura, masse per glassare, miele, spezie, noci e preparazioni di frutti.
-2 Gli articoli di panetteria di piccolo formato sono prodotti di panetteria dolci o
+essiccazione o procedimenti simili (p. es. estrusione) da paste o composti con
+l’impiego di cereali, grani amidacei o prodotti di macinazione, amidi, grassi e sorte
+di zuccheri. Quali ulteriori ingredienti possono venir impiegati segnatamente latte e
+prodotti di latte, cacao, cioccolato, copertura, masse per glassare, miele, spezie, noci
+e preparazioni di frutta.
+2 Gli articoli di biscotteria sono articoli di panetteria fine che, se conservati corret-
 
-salati, come cornetti alle noci, brioches, sgonfiotti berlinesi, brezel o salatini.
-3 Gli articoli di biscotteria sono prodotti di panetteria conservabili almeno un mese.
+tamente, si conservano almeno un mese.
 
+25
+26
+27
+
+Originaria Sez. 2. Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore
+dal 1° nov. 2010 (RU 2010 4639).
+Introdotta dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+
+7
+
+817.022.109
 Art. 19
+
+Derrate alimentari e oggetti d’uso
 
 Denominazione specifica
 
 Se nella denominazione specifica si fa menzione di uno degli ingredienti figuranti
 qui appresso, valgono le esigenze seguenti:
-
-6
-
 a.
 
 per il latte: 1 kg di prodotto deve contenere almeno 100 g di latte oppure la
 quantità corrispondente di polvere di latte intero;
 
-b.
-
-burro: 1 kg della parte biscotto deve contenere almeno 100 g di burro.
-L’aggiunta di grassi o oli commestibili, nonché di margarina o minarina, non
-è permessa, salvo nel tradizionale petit-beurre. Il petit-beurre deve avere un
-tenore di burro pari ad almeno 25 g per kg di prodotto finito, e il grasso di
-burro deve rappresentare almeno il 20 per cento in massa della materia grassa totale;
-
+b.28 per il burro: 1 kg della parte biscotto deve contenere almeno 82 g di grasso
+di latte (grasso di burro). L’aggiunta di grassi o oli commestibili, margarina
+o minarina non è permessa, salvo nel tradizionale petit-beurre. Il petit-beurre
+deve avere un tenore di burro pari ad almeno 25 g per kg di prodotto finito e
+il grasso di burro deve rappresentare almeno il 20 per cento in massa della
+materia grassa totale;
 c.
 
 per le uova: 1 kg di prodotto deve contenere almeno 100 g di contenuto di
@@ -428,21 +527,16 @@ d.
 
 per il miele: la parte di prodotto di panetteria deve contenere almeno la stessa quantità di miele e di sorte di zucchero;
 
-Cereali, leguminose, proteine vegetali e loro derivati
+e.29 per il grano integrale: la parte di farina deve contenere almeno 70 per cento
+in massa di prodotto di macinazione di grano integrale o grano integrale speciale.
+Art. 2030
 
-e.
-
-Art. 20
-
-817.022.109
-
-per il grano integrale: la parte di farina deve contenere almeno 70 per cento
-in massa di prodotto di macinazione di grano integrale.
 Ulteriore caratterizzazione
 
-Se i prodotti di panetteria, gli articoli di panetteria di piccolo formato o gli articoli di
-biscotteria sono prodotti da farina normale alla quale sono stati aggiunti ingredienti
-secondo l’articolo 11 capoverso 3, questi devono figurare nell’elenco degli ingredienti comprese le sostanze fonti naturali di acido ascorbico.
+Se i prodotti di panetteria fine o di biscotteria sono ottenuti da farina normale alla
+quale sono stati aggiunti ingredienti di cui all’articolo 11 capoverso 3, questi devono
+figurare nell’elenco degli ingredienti, comprese le sostanze fonti naturali di acido
+ascorbico.
 
 Capitolo 4: Paste alimentari
 Art. 21
@@ -457,9 +551,26 @@ Esse possono contenere ingredienti come uova, latte od ortaggi.
 sono seccate o lo sono soltanto leggermente. Sono ammessi il trattamento con acqua
 bollente o con vapore acqueo come pure la pastorizzazione, la refrigerazione o la
 surgelazione.
-3 Le paste alimentari sterilizzate sono paste alimentari fresche, che però sono steri-
 
-lizzate prima di essere messe in commercio.
+28
+29
+30
+
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+
+Cereali, leguminose, proteine vegetali e loro derivati
+
+817.022.109
+
+3 Le paste alimentari sterilizzate sono paste alimentari fresche, che però sono sterilizzate prima di essere messe in commercio.
+
 Art. 22
 
 Requisiti
@@ -467,9 +578,11 @@ Requisiti
 1 Il tenore di acqua di paste alimentari secche di ogni specie non deve superare
 
 13 per cento in massa.
+
 2 L’acidità titolabile delle paste alimentari secche non deve superare 10 ml di NaOH
 
 (1 mol/l) per 100 g; sono eccettuate le paste alimentari all’uovo.
+
 3 L’aggiunta di proteine di uova e di proteine di glutine, di grasso commestibile e di
 
 olio commestibile nonché di sale commestibile è permessa.
@@ -480,6 +593,7 @@ Denominazione specifica
 1 I prodotti designati come «paste alimentari» possono essere fabbricati unicamente
 
 con prodotti di macinazione del frumento.
+
 2 Se le paste alimentari vengono fabbricate con altri prodotti di macinazione (p. es.
 
 farina di segale, orzo, avena, farro o soia), ciò dev’essere indicato nella denominazione specifica.
@@ -490,12 +604,6 @@ a.
 
 gli ingredienti secondo l’articolo 22 capoverso 3;
 
-7
-
-817.022.109
-
-Derrate alimentari e oggetti d'uso
-
 b.
 
 le uova;
@@ -504,14 +612,11 @@ c.
 
 il latte.
 
-4 Nella
-
-denominazione specifica si può accennare alle uova («paste alimentari
+4 Nella denominazione specifica si può accennare alle uova («paste alimentari
 all’uovo», «tagliatelle all’uovo») quando il prodotto contiene almeno 135 g di uova
 in guscio o congelate oppure 36 g di polvere di uovo intero per kg di prodotti di
 macinazione. Se vengono impiegate conserve di uova, il rapporto tra albume e tuorlo
 deve corrispondere a quello dell’uovo intero.
-
 5 Nella denominazione specifica si può accennare al latte («paste alimentari al lat-
 
 te»), quando il prodotto contiene almeno 20 g di sostanza secca del latte per kg di
@@ -520,17 +625,24 @@ prodotto di macinazione.
 
 delle uova aggiunte dev’essere indicata nella denominazione specifica.
 
+9
+
+817.022.109
+
+Derrate alimentari e oggetti d’uso
+
 Capitolo 5:
-Tofu, tempeh e altri prodotti a base di proteine vegetali6
+Tofu, tempeh e altri prodotti a base di proteine vegetali31
 Art. 24
 
-Tofu e tempeh7
+Tofu e tempeh32
 
 1 Il tofu è un prodotto ottenuto da fagioli di soia e acqua con l’aggiunta di una
 
 sostanza coagulante con o senza sottrazione di liquidi.
+
 2 Per la coagulazione possono essere usate le sostanze che figurano nell’allegato.
-3 ...8
+3 ...33
 4 Il tempeh è un prodotto di fagioli di soia fermentato con colture adatte (p. es.
 
 Rhizopus Oligosporus). Lo si può ottenere anche da cereali.
@@ -544,46 +656,71 @@ cereali o di legumi e da altri ingredienti puramente vegetali, ma che non rientr
 i prodotti di cui all’articolo 24.
 2 La denominazione specifica è disciplinata nell’articolo 3 dell’ordinanza del DFI
 
-del 23 novembre 20059 sulla caratterizzazione e la pubblicità delle derrate alimentari. I prodotti surrogati della carne possono essere definiti, inoltre, come «fettina
+del 23 novembre 200534 sulla caratterizzazione e la pubblicità delle derrate alimentari. I prodotti surrogati della carne possono essere definiti, inoltre, come «fettina
 vegetale», «scaloppina vegetale», «ragù vegetale» ecc.
 
-6
-7
-8
-9
-
-8
-
-Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4965).
-Nuovo testo giusta il n. I dell'O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4965).
-Abrogato dal n. I dell'O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4965).
-RS 817.022.21
-
-Cereali, leguminose, proteine vegetali e loro derivati
-
-817.022.109
-
 Capitolo 6: Budini e creme
-Art. 26
+Art. 2635
 
 Budini e creme
 
-1 I budini e le creme sono preparazioni semisolide o dense da prodotti di macinazio-
+1 I budini e le creme sono preparazioni dolci semisolide o dense ottenute da prodotti
 
-ne o da amido di cereali, leguminose, patate e altri tuberi con latte, grasso, uova,
-sorte di zuccheri, acqua o altri ingredienti.
-2 Essi possono contenere ingredienti che conferiscono sapore, come succo di frutto,
+di macinazione, amido, latte e prodotti di latte, grasso, uova, sorte di zuccheri, acqua
+o altri ingredienti.
 
-cacao, farina di mandorle, noci macinate, frutta secca o costituenti di frutti e spezie.
+2 Essi possono contenere ingredienti che conferiscono sapore, come frutta, succo di
+
+frutta, cacao, farina di mandorle, noci macinate, frutta secca o costituenti di frutta e
+spezie.
 Art. 27
 
 Polveri per budini o per creme
 
 Le polveri per budini o creme devono dare, se preparate secondo le istruzioni d’uso,
 derrate alimentari secondo l’articolo 26.
+31
+32
+33
+34
+35
+
+10
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4965).
+Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4965).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+
+Cereali, leguminose, proteine vegetali e loro derivati
+
+817.022.109
+
+Capitolo 6a:36 Semi oleosi
+Art. 27a
+
+Definizione
+
+Per semi oleosi s’intendono semi vegetali sotto forma di piccoli granulati come i
+semi di colza, girasole, lino, papavero o sesamo, utilizzati prevalentemente nella
+produzione di oli vegetali oppure, macinati o interi, quali ingredienti di altre derrate
+alimentari.
+Art. 27b
+
+Semi di chia
+
+1 I semi di chia (Salvia hispanica) e i semi di chia macinati possono essere impiegati
+
+in articoli di panetteria fino al 5 per cento del prodotto finale.
+2 Essi
+
+devono corrispondere alle specifiche di cui nell’allegato della decisione
+2009/827/CE37.
 
 Capitolo 7: Adeguamento dell’allegato
 Art. 28
@@ -594,11 +731,30 @@ Capitolo 8: Entrata in vigore
 Art. 29
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-9
+Disposizione transitoria della modifica del 13 ottobre 201038
+Le derrate alimentari che non corrispondono alla modifica del 13 ottobre 2010 della
+presente ordinanza possono essere importate, fabbricate e caratterizzate secondo il
+diritto previgente fino al 31 ottobre 2011 (un anno dopo l’entrata in vigore). Esse
+possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+36
+37
+
+38
+
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4639).
+Dec. 2009/827/CE della Commissione, del 13 ott. 2009, che autorizza l’immissione sul
+mercato dei semi di chia (Salvia hispanica) in qualità di nuovo ingrediente alimentare a
+norma del regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio,
+GU L 294 dell’11.11.2009, pag. 14.
+RU 2010 4639
+
+11
 
 817.022.109
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Allegato
 (art. 24 cpv. 2)
@@ -606,7 +762,7 @@ Allegato
 Sostanze coagulanti ammesse per la produzione di tofu
 Possono essere usati come sostanze coagulanti per la produzione di tofu:
 
-10
+12
 
 1.
 
