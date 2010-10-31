@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/108736/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -72,10 +72,9 @@ Uferschutzorganisationen anzuhören. Weitere interessierte Stellen und Organisat
 beigezogen werden.
 2 Der Entwurf wird in den von ihm berührten Gemeinden und beim Amt für Gemeinden und Raumordnung
 
-[Fassung vom 10. 11. 1993] während 30 Tagen öffentlich aufgelegt. Die Auflage wird im Amtsblatt und im
-Amtsanzeiger oder, wo kein solcher besteht, auf ortsübliche Weise bekanntgemacht. Während der
-Auflagefrist kann jedermann bei der Gemeinde oder beim Amt für Gemeinden und Raumordnung [Fassung
-vom 10. 11. 1993] schriftlich Einwände und Anregungen vorbringen.
+während 30 Tagen öffentlich aufgelegt. Die Auflage wird im Amtsblatt und im amtlichen Anzeiger bekannt
+gemacht. Während der Auflagefrist kann jedermann bei der Gemeinde oder beim Amt für Gemeinden und
+Raumordnung schriftlich Einwände und Anregungen vorbringen. [Fassung vom 25. 8. 2010]
 3 Die Gemeinde nimmt zu den ihr Gebiet betreffenden Einwänden und Anregungen und zum
 
 Richtplanentwurf Stellung. Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] erstellt
@@ -120,14 +119,12 @@ Art. 8
 2. Anerkennung bestehender Pläne
 1 Der Antrag des Gemeinderates auf Anerkennung eines bestehenden Nutzungsplanes als
 
-Uferschutzplan ist im Amtsblatt und im Amtsanzeiger oder, wo kein solcher besteht, auf ortsübliche Weise
-bekannt zu machen.
+Uferschutzplan ist im Amtsblatt und im amtlichen Anzeiger bekannt zu machen. [Fassung vom 25. 8. 2010]
 2 Wer ein schutzwürdiges eigenes Interesse dartut, kann mit schriftlicher und begründeter Einsprache
 
 innert 30 Tagen geltend machen, der Plan widerspreche den Vorschriften des Gesetzes über See- und
 Flussufer [BSG 704.1]. Das gleiche Recht haben die Organisationen, die sich dauernd mit der Wahrung
 der vom Gesetz über See- und Flussufer verfolgten Interessen befassen.
-
 3 Die Gemeinde führt Einspracheverhandlungen durch und stellt den Anerkennungsantrag mit den
 
 unerledigten Einsprachen dem Regierungsstatthalter zu, der die Akten mit seinem Bericht an das Amt für
@@ -423,3 +420,5 @@ BAG 01–23, in Kraft am 1. 5. 2001
 BAG 08–122, in Kraft am 1. 1. 2009
 24.6.2009 V
 Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
