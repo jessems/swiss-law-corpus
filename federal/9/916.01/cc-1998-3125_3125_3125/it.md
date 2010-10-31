@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101001-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° ottobre 2010)
+del 7 dicembre 1998 (Stato 1° novembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1253,8 +1253,8 @@ del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2
 2995), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O
 del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008
 3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del
-18 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851 2855) e del 23 set. 2010,
-in vigore dal 1° ott. 2010 (RU 2010 4435).
+18 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851), del 23 set. 2010
+(RU 2010 4435) e del 22 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4933).
 
 19
 
@@ -4318,17 +4318,17 @@ per 100 kg lordi
 18.70
 18.70
 0.00
-1.10
+0.50
 61.00
-1.50
-3.20
-5.40
+0.60
+1.30
+5.20
 61.00
-3.20
+1.30
 0.00
 0.00
 0.00
-1.50
+0.60
 18.70
 18.70
 0.00
@@ -4354,8 +4354,8 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 
-In corsivo e grassetto le aliquote di dazio che divergono
-dalla tariffa generale
+In corsivo e grassetto le aliquote di dazio che divergono dalla
+tariffa generale
 
 18. Disciplinamento del mercato: vino, succo d’uva e mosto
 Voce di tariffa
@@ -6113,22 +6113,14 @@ specie bovina
 2210
 2910
 
-22 500
-
-Carne koscher di animali della specie
-
-20
-
 05.1
 
 05.2
 05.3
 
-05.4
-
 50
 
-0204. 1010
+22 500
 
 187
 
@@ -6159,8 +6151,28 @@ doganale
 
 [1]
 
+05.4
+
+Carne koscher di animali della specie
 ovina
 
+20
+
+05.5
+
+Carne halal di animali della specie
+Bovina
+
+05.6
+
+Carne halal di animali della specie
+Ovina
+
+05.7
+
+Altre carni
+
+0204. 1010
 2110
 2210
 2310
@@ -6213,21 +6225,6 @@ ovina
 2011
 2091
 3011
-3091
-
-05.5
-
-Carne halal di animali della specie
-Bovina
-
-05.6
-
-Carne halal di animali della specie
-Ovina
-
-05.7
-
-Altre carni
 
 350
 
@@ -6261,6 +6258,7 @@ doganale
 
 [1]
 
+3091
 0204. 1010
 2110
 2210
@@ -6307,8 +6305,8 @@ di cui carne del cosiddetto US-Style-Beef: 0201. 2091
 0202. 2091
 3091
 [b] quantità minima
-di cui carne della specie bovina della
 0201. 1011
+di cui carne della specie bovina della
 qualità «high grade», conforme alle
 1091
 disposizioni dell’Ufficio federale
