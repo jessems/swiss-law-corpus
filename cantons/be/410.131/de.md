@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.131"
 title: "Verordnung über die Pfarrwahlen"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/118926/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/118931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21559"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ Art. 8
 Veröffentlichung
 Der Kirchgemeinderat veröffentlicht Datum, Zeit und Traktanden der Wahlversammlung und gibt zugleich
 seinen Vorschlag nach Artikel 6 bekannt. Diese Veröffentlichung erfolgt mindestens 30 Tage vorher einmal
-im Amtsanzeiger.
+im amtlichen Anzeiger [Fassung vom 25. 8. 2010] .
 Art. 9
 Freie Vorschläge
 1 Während 14 Tagen ab Veröffentlichung des Vorschlags des Kirchgemeinderates können beim
@@ -95,7 +95,7 @@ und die nach Artikel 9 eingereichten freien Vorschläge öffentlich bekannt und 
 Wahltermin gestützt auf Artikel 9 Absatz 4 verschoben werden muss.
 2 Diese Veröffentlichung erfolgt mindestens zehn Tage vor der nach Artikel 8 einberufenen
 
-Wahlversammlung oder Urnenwahl einmal im Amtsanzeiger.
+Wahlversammlung oder Urnenwahl einmal im amtlichen Anzeiger [Fassung vom 25. 8. 2010] .
 Art. 11
 Wahl durch die Kirchgemeindeversammlung
 1 Die Wahl ist geheim vorzunehmen; es entscheidet das absolute Mehr der anwesenden
@@ -196,3 +196,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 31.5.2006 V
 BAG 06–75, in Kraft am 1. 10. 2006
+Änderungen
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
