@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordinanza dell'UFAG del 12 gennaio 2000 concernente la determinazione di periodi e termini nonché la liberazione di quantitativi parziali dei contingenti doganali per l'importazione di verdura e frutta fresche nonché di fiori recisi freschi (Ordinanza sulla liberazione secondo l'OIEVFF)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20070101-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ nonché la liberazione di quantitativi parziali
 dei contingenti doganali per l’importazione
 di verdura e frutta fresche nonché di fiori recisi freschi
 (Ordinanza sulla liberazione secondo l’OIEVFF)
-del 12 gennaio 2000 (Stato 22 agosto 2006)
+del 12 gennaio 2000 (Stato 1° novembre 2010)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 19 dell’ordinanza del 7 dicembre 19981 concernente l’importazione e
@@ -76,16 +76,15 @@ a.
 la sua prestazione all’interno del Paese secondo l’articolo 6 capoverso 1 lettera a OIEVFF entro i termini seguenti:
 1. pomodori, cetrioli, cipolline da semina e cicoria Witloof ritirati nel
 periodo dal 1° gennaio al 31 dicembre: entro il 31 gennaio del periodo
-di contingentamento;
-2. mele ritirate nel periodo dal 1° settembre al 31 agosto: entro il
-31 dicembre precedente l’inizio del periodo di contingentamento;
+di contingentamento,
+2.5 mele ritirate nel periodo dal 1° settembre al 31 agosto: entro il 31 gennaio del periodo di contingentamento;
 
 b.
 
 i suoi ritiri indigeni di verdure indigene fresche secondo l’articolo 11 capoverso 1 lettera b OIEVFF: entro il 15 ottobre precedente l’inizio del periodo
 di contingentamento.
 
-Art. 55
+Art. 56
 
 Termine per l’inoltro di contratti di compra-vendita
 
@@ -95,7 +94,7 @@ Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFAG del 7 dicembre 19986 concernente la determinazione di
+L’ordinanza dell’UFAG del 7 dicembre 19987 concernente la determinazione di
 periodi e la liberazione di quantitativi parziali dei contingenti doganali per l’importazione di verdura e frutta fresche è abrogata.
 Art. 7
 
@@ -106,11 +105,14 @@ La presente ordinanza entra in vigore il 1° marzo 2000.
 4
 5
 6
+7
 
 2
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 2 ago. 2006, in vigore dal 1° ott. 2006
 (RU 2006 3313).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 7 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4593).
 Nuovo testo giusta il n. I dell’O dell’UFAG del 12 ott. 2004 (RU 2004 4393).
 [RU 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2720 3046 3667,
 2000 185. RU 2000 394 art. 6].
@@ -119,7 +121,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 12 ott. 2004 (RU 2004 4393).
 
 Ordinanza sulla liberazione secondo l’OIEVFF
 
-Allegato 17 8
+Allegato 18 9
 (art. 2)
 Voce di tariffa
 
@@ -195,8 +197,8 @@ ex 0703.1061
 16.11.–30.11.
 11.02.–01.03.
 
-7
 8
+9
 
 cipolle bianche, rotonde (cipolle
 argentate o perlate) con diametro non
@@ -482,10 +484,10 @@ diverse dalle zucchine con fiore
 Ordinanza sulla liberazione secondo l’OIEVFF
 
 916.121.100
-Allegato 29
+Allegato 210
 (art. 3 cpv. 1)
 
-9
+10
 
 Conformemente all’art. 19 OIEVFF le modifiche del presente all. non sono pubblicate
 nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
@@ -497,12 +499,12 @@ l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
 
 Agricoltura
 
-Allegato 3 10 11
+Allegato 3 11 12
 (art. 3 cpv. 2)
 
-10
-
 11
+
+12
 
 8
 

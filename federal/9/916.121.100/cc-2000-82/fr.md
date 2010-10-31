@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordonnance de l'OFAG du 12 janvier 2000 sur la fixation des périodes et des délais ainsi que sur l'autorisation de parties de contingent tarifaire de légumes frais, de fruits frais et de fleurs coupées fraîches (Ordonnance sur l'autorisation des importations relative à l'OIELFP)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20070101-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la fixation des périodes et des délais ainsi que
 sur l’autorisation de parties de contingent tarifaire
 de légumes frais, de fruits frais et de fleurs coupées fraîches
 (Ordonnance sur l’autorisation des importations relative à l’OIELFP)
-du 12 janvier 2000 (Etat le 22 août 2006)
+du 12 janvier 2000 (Etat le 1er novembre 2010)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 19 de l’ordonnance du 7 décembre 1998 sur l’importation et l’exportation
@@ -43,8 +43,8 @@ Autorisation de parties de contingent tarifaire
 1 L’autorisation de parties de contingent tarifaire aux termes de l’art. 5, al. 1 et 3,
 
 let. b, OIELFP, est fixée dans l’annexe 2.
-2 L’autorisation de parties de contingent tarifaire aux termes de l’art. 12, al. 3, et le
 
+2 L’autorisation de parties de contingent tarifaire aux termes de l’art. 12, al. 3, et le
 barème d’attribution visé à l’art. 14, let. b, OIELFP sont fixés dans l’annexe 3.3
 
 RO 2000 394
@@ -74,15 +74,15 @@ let. a, OIELFP, dans les délais suivants:
 1. au plus tard le 31 janvier de la période contingentaire pour les tomates,
 les concombres, les oignons à planter et la chicorée Witloof pris en
 charge entre le 1er janvier et le 31 décembre,
-2. au plus tard le 31 décembre précédant la période contingentaire pour les
-pommes prises en charge entre le 1er septembre et le 31 août;
+2.5 au plus tard le 31 janvier de la période contingentaire pour les pommes
+prises en charge entre le 1er septembre et le 31 août;
 
 b.
 
 sa prise en charge, en faveur de la production suisse, de légumes frais suisses
 aux termes de l’art. 11, al. 1, let. b, OIELFP au plus tard le 15 octobre précédant la période contingentaire.
 
-Art. 55
+Art. 56
 
 Délai d’envoi des contrats d’achat
 
@@ -93,7 +93,7 @@ Art. 6
 Abrogation du droit en vigueur
 
 L’ordonnance de l’OFAG du 7 décembre 1998 sur la fixation des périodes et
-l’autorisation de parties de contingent tarifaire de légumes frais et de fruits frais6 est
+l’autorisation de parties de contingent tarifaire de légumes frais et de fruits frais7 est
 abrogée.
 Art. 7
 
@@ -104,20 +104,23 @@ La présente ordonnance entre en vigueur le 1er mars 2000.
 4
 5
 6
+7
 
 2
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 août 2006, en vigueur depuis le
 1er oct. 2006 (RO 2006 3313).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 7 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4593).
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 12 oct. 2004 (RO 2004 4393).
 [RO 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2720 3046 3667,
 2000 185. RO 2000 394 art. 6]
 
 916.121.100
 
-Autorisation des importations relative à l'OIELFP
+Autorisation des importations relative à l’OIELFP
 
-Annexe 17 8
+Annexe 18 9
 (art. 2)
 Numéro du tarif
 
@@ -192,8 +195,8 @@ ex 0703.1061
 16.11.–30.11.
 11.02.–01.03.
 
-7
 8
+9
 
 oignons blancs, ronds (oignons
 argentés ou perlés), dont le diamètre
@@ -331,7 +334,7 @@ autres (sans les radis glaçons)
 
 916.121.100
 
-Autorisation des importations relative à l'OIELFP
+Autorisation des importations relative à l’OIELFP
 
 Numéro du tarif
 
@@ -467,13 +470,13 @@ contingent tarifaire
 
 6
 
-Autorisation des importations relative à l'OIELFP
+Autorisation des importations relative à l’OIELFP
 
 916.121.100
-Annexe 29
+Annexe 210
 (art. 3, al. 1)
 
-9
+10
 
 Selon l’art. 19 OIELFP, les modifications de l’annexe ne sont pas publiées dans
 le Recueil officiel des lois fédérales. Le texte complet des modifications peut être consulté
@@ -486,12 +489,12 @@ ou obtenu auprès de l’Office fédéral de l’agriculture, Section Importatio
 
 Agriculture
 
-Annexe 310 11
+Annexe 311 12
 (art. 3, al. 2)
 
-10
-
 11
+
+12
 
 8
 
