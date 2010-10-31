@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/52996/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/53000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -41,10 +41,14 @@ Rechtstext
 
 HTML
 
-PDF (259KB)
+PDF (260KB)
 
 Anhang 1 (99KB)
 Anhang 2 (91KB)
+
+Hinweise
+
+Erlass ändert per 1. Januar 2011
 
 Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom
 24. September 2002 (G 2002 342)
@@ -155,7 +159,9 @@ geändert
 12.
 13.
 14.
+15.
 
+Änderung
 Änderung
 Änderung
 Änderung
@@ -163,7 +169,9 @@ geändert
 13. 2. 09
 4. 5. 10
 27. 4. 10
+1. 10. 10
 
+—
 —
 —
 —
@@ -171,6 +179,7 @@ geändert
 G 2009 55
 G 2010 83
 G 2010 77
+G 2010 239
 
 §5
 Ingress
@@ -189,9 +198,11 @@ Anhänge 1 und 2
 § 67
 Titel nach § 50, § 50a
 Anhänge 1 und 2
+§ 9a
 
 geändert
 eingefügt
+geändert
 geändert
 
 SRL Nr. 52
@@ -377,10 +388,9 @@ einer Funktionsänderung für maximal fünf Jahre verlängert werden.
 
 § 9a8
 
-Befristete Anstellungen an Fachhochschulen
+Befristete Anstellungen an Schulen der Tertiär- und Quartärstufe
 
-Auf befristete nebenamtliche Arbeitsverhältnisse von Lehrpersonen an Fachhochschulen
-ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar.
+Auf befristete nebenamtliche Arbeitsverhältnisse von Lehrpersonen an Schulen der Tertiär- und Quartärstufe ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar.
 
 § 10
 
@@ -397,7 +407,7 @@ Grundsatz
 
 Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die Dienst8
 
-Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+Fassung gemäss Änderung vom 1. Oktober 2010, in Kraft seit dem 1. November 2010 (G 2010 239).
 
 Nr. 52
 
@@ -2023,8 +2033,8 @@ Entlastung für
 –
 Klassenlehrpersonen an Untergymnasien
 –
-Klassenlehrpersonen an Kurzzeitgymnasien (1.
-Klasse)
+Klassenlehrpersonen an Kurzzeitgymnasien
+(1. Klasse)
 
 33 Lektionen zu 45 Minuten
 28 Lektionen zu 45 Minuten
@@ -2050,6 +2060,7 @@ Klassenlehrpersonen an Brückenangeboten
 28 Lektionen zu 45 Minuten
 
 1/4 Lektion pro Woche und Klasse
+
 1 Lektion pro Woche und Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
@@ -2097,8 +2108,8 @@ Klassenlehrpersonen an Fachmittelschulen
 Klassenlehrpersonen an Obergymnasien
 (3. Klasse)
 –
-Klassenlehrpersonen an Obergymnasien (4. bis 6.
-Klasse)
+Klassenlehrpersonen an Obergymnasien (4. bis
+6. Klasse)
 –
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
