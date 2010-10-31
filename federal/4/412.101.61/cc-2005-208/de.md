@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF)"
 short: "MiVo-HF"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20050401-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,19 +17,19 @@ der höheren Fachschulen
 
 412.101.61
 
-vom 11. März 2005 (Stand am 22. März 2005)
+(MiVo-HF)1
+vom 11. März 2005 (Stand am 1. November 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement ,
-gestützt auf Artike1 29 Absatz 3 des Berufsbildungsgesetzes vom
-13. Dezember 20021 (BBG)
+gestützt auf Artikel 29 Absatz 3 des Berufsbildungsgesetzes vom
+13. Dezember 20022 (BBG)
 und auf Artikel 46 Absatz 2 BBG in Verbindung mit Artikel 41 der
-Berufsbildungsverordnung vom 19. November 20032 (BBV),
+Berufsbildungsverordnung vom 19. November 20033 (BBV),
 verordnet:
 
 1. Kapitel: Gegenstand und Geltungsbereich
 Art. 1
 1 Diese Verordnung regelt die Voraussetzungen, unter denen Bildungsgänge und
-
 Nachdiplomstudien an höheren Fachschulen eidgenössisch anerkannt werden.
 2 Sie gilt für folgende Bereiche:
 
@@ -57,25 +57,35 @@ f.
 
 Soziales und Erwachsenenbildung;
 
-g.
+g.4
 
-Künste und Gestaltung.
+Künste, Gestaltung und Design;
 
-3 Besondere Voraussetzungen, die für einzelne Bereiche nach Absatz 2 gelten, sind
-
-in den Anhängen dieser Verordnung geregelt.
+h.5 Verkehr und Transport.
 
 AS 2005 1389
 1
-SR 412.10
+Abkürzung eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit
+1. Nov. 2010 (AS 2010 4555).
 2
+SR 412.10
+3
 SR 412.101
+4
+Fassung gemäss Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4555).
+5
+Eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4555).
 
 1
 
 412.101.61
 
 Spezialausbildung
+
+3 Besondere Voraussetzungen, die für einzelne Bereiche nach Absatz 2 gelten, sind
+in den Anhängen dieser Verordnung geregelt.
 
 2. Kapitel: Voraussetzungen für die Anerkennung
 1. Abschnitt:
@@ -88,10 +98,11 @@ Ausbildungsziele
 
 den Studierenden Kompetenzen, die sie befähigen, in ihrem Bereich selbständig
 Fach- und Führungsverantwortung zu übernehmen.
+
 2 Sie sind praxisorientiert und fördern insbesondere die Fähigkeit zu methodischem
+
 und vernetztem Denken, zur Analyse von berufsbezogenen Aufgabenstellungen und
 zur praktischen Umsetzung der erworbenen Kenntnisse.
-
 Art. 3
 
 Umfang
@@ -123,9 +134,10 @@ des Studium angeboten werden.
 
 Gebiet von mindestens 50 Prozent vorgeschrieben. Besondere Regelungen in den
 Anhängen bleiben vorbehalten.
-3 Die Berufstätigkeit wird beim berufsbegleitenden Bildungsgang wie folgt ange-
+3 Die Berufstätigkeit wird beim berufsbegleitenden Bildungsgang wie folgt angerechnet:
 
-rechnet:
+2
+
 a.
 
 bei Bildungsgängen, die auf einem einschlägigen eidgenössischen Fähigkeitszeugnis aufbauen: als höchstens 720 Lernstunden;
@@ -135,19 +147,16 @@ b.
 bei Bildungsgängen, die auf einem anderen Abschluss der Sekundarstufe II
 aufbauen: als höchstens 1080 Lernstunden.
 
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen
+
+412.101.61
+
 4 Besondere
 
 Unterrichtsformen wie Fernunterricht, dezentraler Unterricht und
 modularer Unterricht können anerkannt werden.
-
-2
-
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen
-
 Art. 5
-
-412.101.61
 
 Unterrichtssprache
 
@@ -171,7 +180,7 @@ Art. 7
 
 Inhalt der Rahmenlehrpläne
 
-1 Die Rahmenpläne legen fest:
+1 Die Rahmenlehrpläne legen fest:
 
 a.
 
@@ -179,7 +188,7 @@ das Berufsprofil und die zu erreichenden Kompetenzen;
 
 b.
 
-aussagekräftige, eindeutige Titel;
+…6
 
 c.
 
@@ -197,27 +206,29 @@ f.
 
 die allgemeinen inhaltlichen Themenbereiche wie: Genderfragen, nachhaltige Nutzung von Ressourcen, interkulturelle Kompetenz sowie Arbeitssicherheit, Umwelt- und Gesundheitsschutz.
 
-2 Sie
-
-können zudem festlegen, welche Fähigkeitszeugnisse oder gleichwertigen
+2 Sie können zudem festlegen, welche Fähigkeitszeugnisse oder gleichwertigen
 Abschlüsse der Sekundarstufe II Voraussetzung für die Zulassung zu den Bildungsgängen sind.
-
 3 Sie berücksichtigen international gültige Standards der Berufsausübung.
 4 Sie werden periodisch überprüft und den wirtschaftlichen, technologischen und
 
 didaktischen Entwicklungen angepasst.
-Art. 8
 
-Promotionsordnung
+6
 
-Der Bildungsanbieter erlässt eine Promotionsordnung.
+Aufgehoben durch Ziff. I der V des EVD vom 20. Sept. 2010, mit Wirkung seit
+1. Nov. 2010 (AS 2010 4555).
 
 3
 
 412.101.61
-Art. 9
+Art. 8
 
 Spezialausbildung
+
+Promotionsordnung
+
+Der Bildungsanbieter erlässt eine Promotionsordnung.
+Art. 9
 
 Qualifikationsverfahren
 
@@ -235,10 +246,12 @@ mündlichen oder schriftlichen Prüfungen.
 2 Weitere Anforderungen an die abschliessenden Qualifikationsverfahren werden in
 
 den Rahmenlehrplänen geregelt.
+
 3 Die Bildungsanbieter regeln die Qualifikationsverfahren im Detail. Dabei berück-
 
 sichtigen sie in der Aufgabenstellung die Inhalte und Leistungsanforderungen des
 Unterrichts gemäss den jeweiligen Lehrplänen.
+
 4 Die Organisationen der Arbeitswelt wirken in den abschliessenden Qualifikations-
 
 verfahren durch Expertinnen und Experten mit.
@@ -248,9 +261,11 @@ Art. 10
 1 In Bildungsgängen mit Praktikum sind die Bildungsanbieter für die Auswahl der
 
 Praktikumsbetriebe verantwortlich.
+
 2 Die Anforderungen an die Praktikumsbetriebe werden von den Bildungsanbietern
 
 festgelegt.
+
 3 Die
 
 Praktika sind kompetenzorientiert, werden von Fachkräften begleitet und
@@ -265,9 +280,11 @@ Bildungsanbieter
 1 Die Leitung der Bildungsgänge und Nachdiplomstudien verfügt über die nötigen
 
 Fach- und Führungsqualifikationen.
+
 2 Die Einrichtungen, Lehrmittel und Unterrichtshilfen entsprechen den qualitativen
 
 Anforderungen an einen fachlich und berufspädagogisch hoch stehenden Unterricht.
+
 3 Die eidgenössische Kommission für höhere Fachschulen kann auch ausserhalb
 
 eines Anerkennungsverfahrens in geeigneter Form periodisch überprüfen, ob die
@@ -302,11 +319,11 @@ eine berufspädagogische und didaktische Bildung:
 kann der Bildungsanbieter für diesen spezifischen Unterricht Personen einsetzen, die
 über entsprechende Praxiserfahrung und Kenntnisse verfügen.
 3 Als nebenberuflich gilt eine Bildungstätigkeit nach Artikel 47 Absätze 1 und 2
-
 BBV.
 4 Wer weniger als durchschnittlich vier Wochenstunden unterrichtet, unterliegt nicht
 
 den Vorschriften nach Absatz 1 Buchstabe b.
+
 5 Das BBT erlässt Rahmenlehrpläne für die Qualifikation der Lehrkräfte. Es richtet
 
 sich dabei nach den Artikeln 48 und 49 Absatz 1 BBV.
@@ -331,6 +348,7 @@ eine Eignungsabklärung.
 2 Umfang und Inhalt der Eignungsabklärungen werden von den Bildungsanbietern
 
 geregelt.
+
 3 Vorbehalten bleibt eine Zulassung auf Grund gleichwertiger Qualifikationen.
 
 Art. 14
@@ -353,9 +371,10 @@ Art. 15
 1 Im Diplom werden der Bildungsgang oder das Nachdiplomstudium und der ent-
 
 sprechende Titel mit «dipl.» und den Ergänzungen «HF» bzw. «NDS HF» aufgeführt. Die Titel können mit der Bezeichnung der Fachrichtung ergänzt werden.
-2 Die Titel mit ihren Ergänzungen werden für den jeweiligen Bildungsgang und das
 
-jeweilige Nachdiplomstudium in den Anhängen geregelt.
+2 Die Titel für die Bildungsgänge werden in den Anhängen geregelt.7
+3 Das BBT führt ein Verzeichnis der anerkannten Nachdiplomstudien und der für sie
+vergebenen geschützten Titel.8
 
 3. Kapitel: Anerkennungsverfahren
 Art. 16
@@ -372,6 +391,7 @@ das BBT weiter.
 3 Private, gesamtschweizerisch tätige Organisationen der Arbeitswelt reichen ihre
 
 Gesuche direkt dem BBT ein.
+
 4 Das Gesuch gibt Auskunft über:
 
 a.
@@ -413,7 +433,15 @@ Entscheid
 Das Bundesamt entscheidet über die Anerkennung auf Antrag der eidgenössischen
 Kommission für höhere Fachschulen.
 
+7
+8
+
 6
+
+Fassung gemäss Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4555).
+Eingefügt durch Ziff. I der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
@@ -427,6 +455,7 @@ Entzug der Anerkennung
 1 Werden die Mindestvorschriften nicht eingehalten, so setzt das BBT eine Frist zur
 
 Mängelbehebung an.
+
 2 Verstreicht diese Frist ungenutzt oder werden die Mängel nicht entsprechend der
 
 Mindestvorschriften behoben, so entzieht das BBT die Anerkennung. Die zuständige
@@ -451,7 +480,6 @@ c.
 zur Finanzierung, einschliesslich Drittmittel, sowie zur Ausgaben- und Kostenstruktur.
 
 2 Das Departement legt in Absprache mit dem Bundesamt für Statistik einheitliche
-
 Erfassungsmodalitäten bezüglich Merkmalslisten und -definitionen, Häufigkeit und
 Fristen fest.
 
@@ -476,7 +504,6 @@ Aufgaben
 
 Gesuche um eidgenössische Anerkennung von Bildungsgängen und Nachdiplomstudien.
 2 Sie überprüft in Zusammenarbeit mit den Kantonen zuhanden des BBT, ob die
-
 Anerkennungsvoraussetzungen nach dieser Verordnung eingehalten werden.
 
 7
@@ -492,66 +519,69 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-3
-4
-5
-6
-7
-8
 9
 10
 11
 12
 13
+14
+15
+16
+17
+18
+19
 
 8
 
 a.
 
-Verordnung vom 15. März 20013 über die Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik;
+Verordnung vom 15. März 20019 über die Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik;
 
 b.
 
-Verordnung vom 14. Dezember 19834 über die Mindestvorschriften für die
+Verordnung vom 14. Dezember 198310 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Gestaltung;
 
 c.
 
-Verordnung vom 10. Juli 19985 über die Mindestvorschriften für die Anerkennung von höheren hauswirtschaftlichen Fachschulen;
+Verordnung vom 10. Juli 199811 über die Mindestvorschriften für die Anerkennung von höheren hauswirtschaftlichen Fachschulen;
 
 d.
 
-Verordnung vom 18. Dezember 19866 über die Mindestvorschriften für die
+Verordnung vom 18. Dezember 198612 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Tourismus;
 
 e.
 
-Verordnung vom 15. März 20017 über die Mindestvorschriften für die Anerkennung von höheren gastgewerblichen Fachschulen;
+Verordnung vom 15. März 200113 über die Mindestvorschriften für die
+Anerkennung von höheren gastgewerblichen Fachschulen;
 
 f.
 
-Verordnung vom 15. März 20018 über die Mindestvorschriften für die Anerkennung von höheren Fachschulen für Wirtschaft;
+Verordnung vom 15. März 200114 über die Mindestvorschriften für die
+Anerkennung von höheren Fachschulen für Wirtschaft;
 
 g.
 
-Verordnung vom 17. August 19929 über die Mindestvorschriften für die Anerkennung von höheren Fachschulen für Wirtschaftsinformatik;
+Verordnung vom 17. August 199215 über die Mindestvorschriften für die
+Anerkennung von höheren Fachschulen für Wirtschaftsinformatik;
 
 h.
 
-Verordnung vom 15. Juli 199310 über die Mindestvorschriften für die Anerkennung von höheren forstlichen Fachschulen;
+Verordnung vom 15. Juli 199316 über die Mindestvorschriften für die Anerkennung von höheren forstlichen Fachschulen;
 
 i.
 
-Verordnung vom 15. August 199611 über die Mindestvorschriften für die
+Verordnung vom 15. August 199617 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Drogisten und Drogistinnen;
 
 j.
 
-Verordnung vom 15. Juni 199412 über Mindestvorschriften für die Ausbildung in Berufsberatung.
+Verordnung vom 15. Juni 199418 über Mindestvorschriften für die Ausbildung in Berufsberatung.
 
 k.
 
-Verordnung vom 3. März 199413 über die Verleihung des Titels «Önologe/
+Verordnung vom 3. März 199419 über die Verleihung des Titels «Önologe/
 Önologin» an Absolventen und Absolventinnen der Ausbildungsrichtung
 Önologie der Ingenieurschulen HTL.
 
@@ -605,7 +635,7 @@ Diese Verordnung tritt am 1. April 2005 in Kraft.
 
 Spezialausbildung
 
-Anhang 1
+Anhang 120
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Technik
@@ -619,45 +649,63 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-Bauwesen
+Bauführung;
 
 b.
 
-Betriebstechnik
+Bauplanung;
 
 c.
 
-Elektrotechnik
+Elektrotechnik;
 
 d.
 
-Gebäudetechnik
+Gebäudetechnik;
 
 e.
 
-Holzbau
+Holztechnik;
 
 f.
 
-Informatik
+Informatik;
 
 g.
 
-Maschinentechnik
+Lebensmitteltechnologie;
 
 h.
 
-Mediatechnik
+Maschinenbau;
 
 i.
 
-Mikrotechnik
+Medien;
 
 j.
 
-Umwelttechnik
+Metallbau;
+
+k.
+
+Mikrotechnik;
+
+l.
+
+Systemtechnik;
+
+m. Telekommunikation;
 
 2
+
+n.
+
+Textil;
+
+o.
+
+Unternehmensprozesse.
 
 Zulassung
 
@@ -670,21 +718,25 @@ Sekundarstufe II werden aufgenommen, wenn sie sich in einer Eignungsabklärung
 über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den
 Bildungsgang in einem einschlägigen Berufsfeld eine praktische Tätigkeit von
 mindestens einem Jahr ausgeübt haben.
-3 Für
-
-berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
-sechsmonatige Probezeit ersetzt werden.
-
-4 Die Bildungsanbieter können zusätzliche Aufnahmebedingungen vorsehen.
+20
 
 10
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+2010 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-3
-
 412.101.61
+
+3 Für
+
+berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
+sechsmonatige Probezeit ersetzt werden.
+4 Die Bildungsanbieter können zusätzliche Aufnahmebedingungen vorsehen.
+
+3
 
 Qualifikationsverfahren
 
@@ -704,7 +756,7 @@ der Fachrichtung als Ergänzung vergeben.
 
 Spezialausbildung
 
-Anhang 2
+Anhang 221
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Gastgewerbe, Tourismus
@@ -719,15 +771,15 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-Hotellerie und Gastronomie
+Hotellerie und Gastronomie;
 
 b.
 
-Tourismus
+Tourismus;
 
 c.
 
-Hauswirtschaft von Grossbetrieben und Kollektivhaushalten.
+hauswirtschaftliche Betriebsleitung.
 
 2
 
@@ -736,12 +788,14 @@ Zulassung
 1 Prüfungsfrei in einen Bildungsgang aufgenommen wird, wer über ein einschlägi-
 
 ges Fähigkeitszeugnis verfügt.
+
 2 Inhaberinnen und Inhaber anderer Fähigkeitszeugnisse und anderer Abschlüsse der
 
 Sekundarstufe II werden aufgenommen, wenn sie sich in einer Eignungsabklärung
 über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den
 Bildungsgang in einem einschlägigen Berufsfeld eine praktische Tätigkeit von
 mindestens einem Jahr ausgeübt haben.
+
 3 Für
 
 berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
@@ -756,7 +810,12 @@ Qualifikationsverfahren
 Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
 besucht hat.
 
+21
+
 12
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+2010 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
@@ -782,10 +841,10 @@ b. Tourismus:
 «dipl. Tourismusfachfrau HF»/
 «dipl. Tourismusfachmann HF»
 
-c. Hauswirtschaft von Grossbetrieben und Kollektivhaushalten:
+c. hauswirtschaftliche Betriebsleitung:
 
-«dipl. Hauswirtschaftliche Betriebsleiterin HF»/
-«dipl. Hauswirtschaftlicher Betriebsleiter HF»
+«dipl. hauswirtschaftliche Betriebsleiterin HF»/
+«dipl. hauswirtschaftlicher Betriebsleiter HF»
 
 13
 
@@ -793,7 +852,7 @@ c. Hauswirtschaft von Grossbetrieben und Kollektivhaushalten:
 
 Spezialausbildung
 
-Anhang 3
+Anhang 322
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Wirtschaft
@@ -807,25 +866,50 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-Betriebswirtschaft
+Agrowirtschaft;
 
 b.
 
-Drogerieführung
+Bankwirtschaft;
 
 c.
 
-Wirtschaftsinformatik
+Betriebswirtschaft;
+
+d.
+
+Drogerieführung;
+
+e.
+
+Marketingmanagement;
+
+f.
+
+Rechtsassistenz;
+
+g.
+
+Textilwirtschaft;
+
+h.
+
+Versicherungswirtschaft;
+
+i.
+
+Wirtschaftsinformatik;
+
+j.
+
+Zollverwaltung.
 
 2
 
 Zulassung
 
-1 Zum
-
-Bildungsgang «Betriebswirtschaft» wird zugelassen, wer zusätzlich zum
+1 Zum Bildungsgang «Betriebswirtschaft» wird zugelassen, wer zusätzlich zum
 Abschluss der Sekundarstufe II über mindestens 2 Jahre einschlägige Berufserfahrung verfügt.
-
 2 Zum
 
 Bildungsgang «Drogerieführung» wird zugelassen, wer zusätzlich zum
@@ -837,23 +921,27 @@ verfügt.
 Qualifikationsverfahren
 
 Das Qualifikationsverfahren für Bildungsgänge und Nachdiplomen besteht mindestens aus:
+a.
+
+22
 
 14
 
-a.
-
 einer praxisorientierten Diplomarbeit;
 
-b.
-
-einer mündlichen Prüfung im Sinne eines sich auf die Diplomarbeit beziehenden Fachgesprächs oder schriftlichen Prüfungen.
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+1. Nov. 2010 (AS 2010 4555).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-4
+b.
 
 412.101.61
+
+einer mündlichen Prüfung im Sinne eines sich auf die Diplomarbeit beziehenden Fachgesprächs oder schriftlichen Prüfungen.
+
+4
 
 Titel
 
@@ -862,20 +950,55 @@ Bildungsgang
 
 Titel
 
-a. Betriebswirtschaft:
+a. Agrowirtschaft:
+
+«dipl. Agrokauffrau HF»/
+«dipl. Agrokaufmann HF»
+
+b. Bankwirtschaft:
+
+«dipl. Bankwirtschafterin HF»/
+«dipl. Bankwirtschafter HF»
+
+c. Betriebswirtschaft:
 
 «dipl. Betriebswirtschafterin HF»/
 «dipl. Betriebswirtschafter HF»
 
-b. Drogerieführung:
+d. Drogerieführung:
 
 «dipl. Drogistin HF»/
 «dipl. Drogist HF»
 
-c. Wirtschaftsinformatik:
+e. Marketingmanagement:
+
+«dipl. Marketingmanagerin HF»/
+«dipl. Marketingmanager HF»
+
+f. Rechtsassistenz:
+
+«dipl. Rechtsassistentin HF»/
+«dipl. Rechtsassistent HF»
+
+g. Textilwirtschaft:
+
+«dipl. Textilwirtschafterin HF»/
+«dipl. Textilwirtschafter HF»
+
+h. Versicherungswirtschaft:
+
+«dipl. Versicherungswirtschafterin HF»/
+«dipl. Versicherungswirtschafter HF»
+
+i. Wirtschaftsinformatik:
 
 «dipl. Wirtschaftsinformatikerin HF»/
 «dipl. Wirtschaftsinformatiker HF»
+
+j. Zollverwaltung:
+
+«dipl. Zollexpertin HF»/
+«dipl. Zollexperte HF»
 
 15
 
@@ -883,7 +1006,7 @@ c. Wirtschaftsinformatik:
 
 Spezialausbildung
 
-Anhang 4
+Anhang 423
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Land- und Waldwirtschaft
@@ -897,11 +1020,11 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-gesamter Bereich der Landwirtschaft
+Agrotechnik;
 
 b.
 
-gesamter Bereich der Waldwirtschaft
+Waldwirtschaft.
 
 2
 
@@ -910,6 +1033,7 @@ Zulassung
 1 Prüfungsfrei in einen Bildungsgang aufgenommen wird, wer über ein einschlägi-
 
 ges Fähigkeitszeugnis verfügt.
+
 2 Zu
 
 den Bildungsgängen Waldwirtschaft wird zugelassen, wer zusätzlich zum
@@ -927,29 +1051,34 @@ besucht hat.
 
 Titel
 
-Für die Bildungsgänge werden folgende geschützte Titel vergeben:
+Für Bildungsgänge werden folgende geschützte Titel vergeben:
 Bildungsgang
 
 Titel
 
-a. Landwirtschaft:
+a. Agrotechnik:
 
-«dipl. Landwirtin HF»/
-«dipl. Landwirt HF»
+«dipl. Agrotechnikerin HF»/
+«dipl. Agrotechniker HF»
 
 b. Waldwirtschaft:
 
 «dipl. Försterin HF»/
 «dipl. Förster HF»
 
+23
+
 16
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+1. Nov. 2010 (AS 2010 4555).
 
 412.101.61
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-Anhang 5
+Anhang 524
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Gesundheit
@@ -963,53 +1092,39 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-Aktivierungstherapie
+Aktivierung;
 
 b.
 
-Dentalhygiene
+Dentalhygiene;
 
 c.
 
-Ergotherapie
+medizinisch-technische Radiologie;
 
 d.
 
-Ernährungsberatung
+biomedizinische Analytik;
 
 e.
 
-Geburtshilfe
+Operationstechnik;
 
 f.
 
-medizinisch-technische Radiologie
+Orthoptik;
 
 g.
 
-Medizinisches Labor
+Pflege;
 
 h.
 
-Operationstechnik
+Podologie;
 
 i.
 
-Orthoptik
-
-j.
-
-Pflege
-
-k.
-
-Physiotherapie
-
-l.
-
-Podologie
-
-m. Rettungssanität
+Rettungssanität.
 
 2
 
@@ -1038,6 +1153,12 @@ einem Prüfungsgespräch.
 2 Die Qualifikationsverfahren der Nachdiplomstudien bestehen aus einem Prüfungs-
 
 gespräch und mindestens einer praxisorientierten Diplom- oder Projektarbeit.
+
+24
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+1. Nov. 2010 (AS 2010 4555).
+
 17
 
 412.101.61
@@ -1053,70 +1174,50 @@ Bildungsgang
 
 Titel
 
-a. Aktivierungstherapie:
+a. Aktivierung:
 
-«dipl. Aktivierungstherapeutin HF»/
-«dipl. Aktivierungstherapeut HF»
+«dipl. Aktivierungsfachfrau HF»/
+«dipl. Aktivierungsfachmann HF»
 
 b. Dentalhygiene:
 
 «dipl. Dentalhygienikerin HF»/
 «dipl. Dentalhygieniker HF»
 
-c. Ergotherapie:
-
-«dipl. Ergotherapeutin HF»/
-«dipl. Ergotherapeut HF»
-
-d. Ernährungsberatung:
-
-«dipl. Ernährungsberaterin HF»/
-«dipl. Ernährungsberater HF»
-
-e. Geburtshilfe:
-
-«dipl. Hebamme HF»/
-«dipl. Entbindungspfleger HF»
-
-f. medizinisch-technische
+c. medizinisch-technische
 Radiologie:
 
-«dipl. Fachfrau für medizinisch technische
+«dipl. Fachfrau für medizinisch-technische
+Radiologie HF»/
+«dipl. Fachmann für medizinisch-technische
 Radiologie HF»
-«dipl. Fachmann für medizinisch technische
-Radiologie HF»
 
-g. Medizinisches Labor:
+d. biomedizinische Analytik:
 
-«dipl. Biomedizinische Analytikerin HF»/
-«dipl. Biomedizinischer Analytiker HF»
+«dipl. biomedizinische Analytikerin HF»/
+«dipl. biomedizinischer Analytiker HF»
 
-h. Operationstechnik
+e. Operationstechnik:
 
-«dipl. technische Operationsfachfrau HF»/
-«dipl. technischer Operationsfachmann HF»
+«dipl. Fachfrau Operationstechnik HF»/
+«dipl. Fachmann Operationstechnik HF»
 
-i. Orthoptik
+f. Orthoptik:
 
 «dipl. Orthoptistin HF»/
 «dipl. Orthoptist HF»
 
-j. Pflege
+g. Pflege:
 
 «dipl. Pflegefachfrau HF»/
 «dipl. Pflegefachmann HF»
 
-k. Physiotherapie
-
-«dipl. Physiotherapeutin HF»/
-«dipl. Physiotherapeut HF»
-
-l. Podologie
+h. Podologie:
 
 «dipl. Podologin HF»/
 «dipl. Podologe HF»
 
-m.Rettungssanität
+i. Rettungssanität:
 
 «dipl. Rettungssanitäterin HF»/
 «dipl. Rettungssanitäter HF»
@@ -1125,33 +1226,18 @@ m.Rettungssanität
 
 gefachmann DN I» sind nicht berechtigt, den entsprechenden neuen Titel «dipl.
 Pflegefachfrau HF»/«dipl. Pflegefachmann HF» zu führen. Vorbehalten bleibt ein
-Verfahren zur Feststellung der Äquivalenz, welches durch das BBT zu genehmigen
-und durch die Bildungsanbieter durchzuführen ist.
+Verfahren zur Feststellung der Äquivalenz. Dieses muss vom BBT genehmigt sein
+und wird durch die Bildungsanbieter durchgeführt. Es ist bis zum 31. Dezember
+2011 befristet.
 
 18
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen
 
-5
-
 412.101.61
 
-Nachdiplomstudien
-
-1 Es werden auch fachrichtungsübergreifende Nachdiplomstudien anerkannt.
-2 Die Bildungsanbieter entwickeln in Zusammenarbeit mit den Organisationen der
-
-Arbeitswelt Rahmenlehrpläne und erlassen sie. Diese bedürfen der Genehmigung
-durch das BBT.
-
-19
-
-412.101.61
-
-Spezialausbildung
-
-Anhang 6
+Anhang 625
 (Art. 1 Abs. 3)
 
 Höhere Fachschulen für Soziales und Erwachsenenbildung
@@ -1165,23 +1251,19 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-Arbeitsagogik
+Erwachsenenbildung;
 
 b.
 
-Erwachsenenbildung
+Kindererziehung;
 
 c.
 
-Gerontologie
+Sozialpädagogik;
 
 d.
 
-Kindererziehung
-
-e.
-
-Sozialpädagogik
+sozialpädagogische Werkstattleitung.
 
 2
 
@@ -1221,14 +1303,18 @@ einem Prüfungsgespräch.
 gespräch und mindestens einer praxis- resp. projektorientierten Diplom- oder
 Abschlussarbeit.
 
-20
+25
 
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+2010 (AS 2010 4555).
+
+19
+
+412.101.61
 
 4
 
-412.101.61
+Spezialausbildung
 
 Titel
 
@@ -1237,42 +1323,38 @@ Bildungsgang
 
 Titel
 
-a. Arbeitsagogik
-
-«dipl. Arbeitsagogin HF»/
-«dipl. Arbeitsagoge HF»
-
-b. Erwachsenenbildung
+a. Erwachsenenbildung:
 
 «dipl. Erwachsenenbildnerin HF»/
 «dipl. Erwachsenenbildner HF»
 
-c. Gerontologie
-
-«dipl. Gerontologin HF»/
-«dipl. Gerontologe HF»
-
-d. Kindererziehung
+b. Kindererziehung:
 
 «dipl. Kindererzieherin HF»/
 «dipl. Kindererzieher HF»
 
-e. Sozialpädagogik
+c. Sozialpädagogik:
 
 «dipl. Sozialpädagogin HF»/
 «dipl. Sozialpädagoge HF»
 
-21
+d. sozialpädagogische Werkstattleitung:
+
+«dipl. sozialpädagogische Werkstattleiterin HF»
+«dipl. sozialpädagogischer Werkstattleiter HF»
+
+20
 
 412.101.61
 
-Spezialausbildung
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen
 
-Anhang 7
+Anhang 726
 (Art. 1 Abs. 3)
 
-Höhere Fachschulen für Künste und Gestaltung
-(HF Künste und Gestaltung)
+Höhere Fachschulen für Künste, Gestaltung und Design
+(HF Künste, Gestaltung und Design)
 
 1
 
@@ -1282,27 +1364,27 @@ Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
 anerkannt:
 a.
 
-Bildende Kunst
+bildende Kunst;
 
 b.
 
-Musik
+Bühnentanz;
 
 c.
 
-Schauspiel
+Kommunikationsdesign;
 
 d.
 
-Bühnentanz
+Musik;
 
 e.
 
-Fotografie und Film
+Produktdesign;
 
 f.
 
-Gestaltung
+Schauspiel.
 
 2
 
@@ -1338,14 +1420,18 @@ einem Prüfungsgespräch oder einer Präsentation.
 
 gespräch und mindestens einer praxisorientierten Diplom- oder Projektarbeit.
 
-22
+26
 
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 20. Sept. 2010, in Kraft seit
+1. Nov. 2010 (AS 2010 4555).
+
+21
+
+412.101.61
 
 4
 
-412.101.61
+Spezialausbildung
 
 Titel
 
@@ -1354,42 +1440,134 @@ Bildungsgang
 
 Titel
 
-a. Bildende Kunst
+a. bildende Kunst:
 
-«dipl. Bildende Künstlerin HF»/
-«dipl. Bildender Künstler HF»
+«dipl. Gestalterin HF bildende Kunst»/
+«dipl. Gestalter HF bildende Kunst»
 
-b. Musik
-
-«dipl. Musikerin HF»/
-«dipl. Musiker HF»
-
-c. Schauspiel
-
-«dipl. Schauspielerin HF»/
-«dipl. Schauspieler HF»
-
-d. Bühnentanz
+b. Bühnentanz:
 
 «dipl. Bühnentänzerin HF»/
 «dipl. Bühnentänzer HF»
 
-e. Fotografie und Film
+c. Kommunikationsdesign:
 
-«dipl. Fotografin HF»/
-«dipl. Fotograf HF»
-«dipl. Filmerin HF»/
-«dipl. Filmer HF»
+«dipl. Gestalterin HF Kommunikationsdesign»/
+«dipl. Gestalter HF Kommunikationsdesign»
 
-f. Gestaltung
+d. Musik:
 
-«dipl. Gestalterin HF»/
-«dipl. Gestalter HF»
+«dipl. Musikerin HF»/
+«dipl. Musiker HF»
+
+e. Produktdesign:
+
+«dipl. Gestalterin HF Produktdesign»/
+«dipl. Gestalter HF Produktdesign»
+
+f. Schauspiel:
+
+«dipl. Schauspielerin HF»/
+«dipl. Schauspieler HF»
+
+22
+
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen
+
+412.101.61
+
+Anhang 827
+(Art. 1 Abs. 3)
+
+Höhere Fachschulen für Verkehr und Transport
+(HF Verkehr und Transport)
+
+1
+
+Fachrichtungen
+
+Es werden Bildungsgänge und Nachdiplomstudien in folgenden Fachrichtungen
+anerkannt:
+a.
+
+Flugsicherung;
+
+b.
+
+Flugverkehrsleitung;
+
+c.
+
+Verkehrspilotin und Verkehrspilot.
+
+2
+
+Zulassung
+
+1 In einen Bildungsgang aufgenommen werden Personen, die:
+
+a.
+
+im Besitz eines eidgenössischen Fähigkeitszeugnisses oder eines anderen
+Abschlusses auf der Sekundarstufe II sind;
+
+b.
+
+in einer Eignungsabklärung die erforderlichen Grundkenntnisse und Fähigkeiten nachgewiesen haben; und
+
+c.
+
+eine praktische Tätigkeit in einem einschlägigen Berufsfeld von mindestens
+einem Jahr ausgeübt haben.
+
+2 Für
+
+berufsbegleitende Bildungsgänge kann das Aufnahmeverfahren durch eine
+sechsmonatige Probezeit ersetzt werden.
+3 Die Bildungsanbieter können zusätzliche Aufnahmebedingungen vorsehen.
+
+3
+
+Qualifikationsverfahren
+
+Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
+besucht hat.
+
+27
+
+Eingefügt durch Ziff. II Abs. 2 der V des EVD vom 20. Sept. 2010, in Kraft seit 1. Nov.
+2010 (AS 2010 4555).
 
 23
 
 412.101.61
 
-24
+4
 
 Spezialausbildung
+
+Titel
+
+Für Bildungsgänge werden folgende geschützte Titel vergeben:
+Bildungsgang
+
+Titel
+
+a. Flugsicherung:
+
+«dipl. Flugsicherungsfachfrau HF»/
+«dipl. Flugsicherungsfachmann HF»
+
+b. Flugverkehrsleitung:
+
+«dipl. Flugverkehrsleiterin HF»/
+«dipl. Flugverkehrsleiter HF»
+
+c. Verkehrspilotin und
+Verkehrspilot:
+
+«dipl. Pilotin HF»/
+«dipl. Pilot HF»
+
+24
