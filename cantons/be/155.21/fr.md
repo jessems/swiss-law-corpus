@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124201/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/124209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -790,7 +790,7 @@ Art. 59
 Rectification
 Si le dispositif de la décision doit être rectifié en raison d'une faute rédactionnelle ou incombant à la
 chancellerie, le délai pour faire valoir le moyen de droit recommence à courir.
-IV. Procédure de recours interne à l’administration [Teneur du 10. 4. 2008]
+IV. Procédure de recours interne à l'administration [Teneur du 10. 4. 2008]
 1. Objet du recours [Teneur du 10. 4. 2008]
 Art. 60 [Teneur du 10. 4. 2008]
 Principe
@@ -874,7 +874,7 @@ Art. 62
 Direction
 1 La Direction compétente en la matière connaît des recours formés contre des décisions au sens de
 
-l’article 60, alinéa 1, lettre a rendues par [Teneur du 10. 4. 2008]
+l'article 60, alinéa 1, lettre a rendues par [Teneur du 10. 4. 2008]
 a
 
 des organes de l'administration qui lui sont subordonnés (offices, divisions, services), pour autant
@@ -891,8 +891,8 @@ les autorités au sens de l'article 2, 1er alinéa, lettre b, pour autant que la
 
 d
 
-d'autres autorités au sens de l'article 2, 1er alinéa, lettre c, pour autant que la législation ne
-prévoie pas d'autre instance de recours.
+d'autres autorités cantonales [Teneur du 24. 3. 2010] au sens de l'article 2, 1er alinéa, lettre c,
+pour autant que la législation ne prévoie pas d'autre instance de recours.
 
 2 La Direction statue en qualité de dernière instance cantonale lorsque la législation le prévoit.
 
@@ -902,17 +902,18 @@ Préfet
 
 a
 
-les décisions d’autorités au sens de l’article 2, alinéa 1, lettre b, à moins que la loi ne prévoie le
+les décisions d'autorités au sens de l'article 2, alinéa 1, lettre b et d'autorités communales au
+sens de l'article 2, alinéa 1, lettre c [Teneur du 24. 3. 2010] , à moins que la loi ne prévoie le
 recours à une autre instance, et
 
 b
 
-les actes au sens de l’article 60, alinéa 1, lettre b.
+les actes au sens de l'article 60, alinéa 1, lettre b.
 
-2 La compétence appartient au préfet du siège de l’autorité qui a agi. Les recours formés contre des actes
+2 La compétence appartient au préfet du siège de l'autorité qui a agi. Les recours formés contre des actes
 
-émanant d’organes d’une conférence régionale sont traités par le préfet de l’arrondissement administratif
-dans lequel cette conférence compte le plus d’habitants.
+émanant d'organes d'une conférence régionale sont traités par le préfet de l'arrondissement administratif
+dans lequel cette conférence compte le plus d'habitants.
 Art. 64
 Conseil-exécutif
 Le Conseil-exécutif connaît des recours formés contre les décisions et décisions sur recours de ses
@@ -1005,19 +1006,17 @@ Forme et délai
 Le recours doit être déposé par écrit dans les trente jours à compter de la notification ou de la publication
 
 de l’acte attaqué, et respecter les conditions de forme fixées à l’article 32.
-Art. 67a [Introduit le 10. 4. 2008]
-2. Elections et votations communales
-1 En matière électorale, le recours doit être formé dans les dix jours à compter de l’assemblée communale
+Art. 67a [Teneur du 24. 3. 2010]
+Elections, scrutins populaires et votes communaux [Teneur du 24. 3. 2010]
+1 En matière électorale, le recours doit être formé dans les dix jours à compter de l'élection.
+2 En matière de votations, le recours doit être formé dans les 30 jours à compter du scrutin populaire ou
 
-ou du scrutin aux urnes.
-2 En matière de votations, le recours doit être formé dans les trente jours à compter de l’assemblée
+du vote. Le délai pour attaquer les actes préparatoires (al. 3) est de dix jours.
+3 Lorsqu'un acte en relation avec la préparation d'une élection, d'un scrutin populaire ou d'un vote est
 
-communale ou du vote aux urnes. Le délai pour attaquer les actes préparatoires (al. 3) est de dix jours.
-3 Lorsqu’un acte en relation avec la préparation d’une élection ou d’une votation est contesté et que le
-
-délai de recours de dix jours n’échoit pas après le jour du scrutin, le recours doit être formé contre l’acte
-préparatoire. Le délai de recours commence à courir le jour qui suit la notification ou la publication de l’acte
-préparatoire attaqué.
+contesté et que le délai de recours de dix jours n'échoit pas après le jour de la décision, le recours doit être
+formé contre l'acte préparatoire. Le délai de recours commence à courir le jour qui suit la notification ou la
+publication de l'acte préparatoire attaqué.
 Art. 68
 Effet suspensif
 1 Le recours [Teneur du 10. 4. 2008] a effet suspensif à moins que la législation n'en dispose autrement.
@@ -2254,17 +2253,19 @@ ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 
 ROB 08–109; en vigueur dès le 1. 1. 2009
 Dispositions transitoires
 1. Les procédures administratives et les procédures de recours administratif pendantes au moment
-de l’entrée en vigueur de la présente modification sont liquidées par l’autorité compétente selon
-l’ancien droit. La ou les autres voies de droit ainsi que la recevabilité d’un moyen de droit dont est
-saisie une autorité de justice indépendante de l’administration s’apprécie d’après le nouveau
+de l'entrée en vigueur de la présente modification sont liquidées par l'autorité compétente selon
+l'ancien droit. La ou les autres voies de droit ainsi que la recevabilité d'un moyen de droit dont est
+saisie une autorité de justice indépendante de l'administration s'apprécie d'après le nouveau
 droit.
 
-2. Les voies de droit permettant de saisir une autorité de justice indépendante de l’administration
+2. Les voies de droit permettant de saisir une autorité de justice indépendante de l'administration
 selon le nouveau droit ne sont pas ouvertes contre les décisions et décisions sur recours rendues
-selon l’ancien droit en dernière instance cantonale par des autorités administratives et des
-autorités de justice internes à l’administration avant le 1er janvier 2009.
+selon l'ancien droit en dernière instance cantonale par des autorités administratives et des
+autorités de justice internes à l'administration avant le 1er janvier 2009.
 Mise au net de lois et de décrets
 1. Le Grand Conseil peut adapter par voie de décret des dispositions légales contraires à la
-présente modification qui n’ont pas encore été formellement modifiées.
-2. Le Conseil-exécutif est habilité à apporter par voie d’ordonnance des modifications à des lois et à
+présente modification qui n'ont pas encore été formellement modifiées.
+2. Le Conseil-exécutif est habilité à apporter par voie d'ordonnance des modifications à des lois et à
 des décrets ne concernant que la terminologie de la présente modification.
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
