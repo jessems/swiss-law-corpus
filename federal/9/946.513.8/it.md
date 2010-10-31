@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101001-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° ottobre 2010)
+del 19 maggio 2010 (Stato 1° novembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -176,8 +176,7 @@ c.
 
 i seguenti altri prodotti:
 1. tessili che non soddisfano le esigenze in materia di infiammabilità e di
-combustibilità dei materiali tessili di cui agli articoli 16–20
-dell’ordinanza del DFI del 23 novembre 200515 sugli oggetti che vengono a contatto con il corpo umano,
+combustibilità dei materiali tessili di cui agli articoli 16–20 dell’ordinanza del DFI del 23 novembre 200515 sugli oggetti che vengono a contatto con il corpo umano,
 RS 817.064
 RS 817.022.21
 RS 916.51
@@ -223,7 +222,6 @@ di calore
 relative combinazioni
 – asciugabiancheria domestiche elettriche con raccordo alla rete
 – lavasciugatrici domestiche combinate con raccordo alla rete
-– forni elettrici con raccordo alla rete
 
 3.
 
@@ -256,6 +254,7 @@ a prescrizioni tecniche estere
 
 946.513.8
 
+– forni elettrici con raccordo alla rete
 – set top box complessi con raccordo alla rete,
 6.24 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201025
 sulla dichiarazione concernente il legno e i prodotti del legno, che non
@@ -665,29 +664,34 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.29
 
 2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
 elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199829 sull’energia.
 
 29
 
 10
 
-RS 730.01
+Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 
 Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
-Art. 20
-
 946.513.8
+
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199830 sull’energia.
+Art. 20
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2010.
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
+
+30
+
+RS 730.01
 
 11
 
@@ -700,9 +704,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-… 30
+… 31
 
-30
+31
 
 12
 

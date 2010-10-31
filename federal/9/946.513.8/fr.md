@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101001-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er octobre 2010)
+du 19 mai 2010 (Etat le 1er novembre 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -671,8 +671,9 @@ Dispositions transitoires
 
 conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
 
+1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.29
 2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des moteurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie29.
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie30.
 
 Art. 20
 
@@ -682,9 +683,12 @@ Entrée en vigueur
 2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
 
 29
+30
 
 10
 
+Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4611).
 RS 730.01
 
 Ordonnance sur la mise sur le marché de produits fabriqués selon
@@ -697,9 +701,9 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...30
+…31
 
-30
+31
 
 Les modifications peuvent être consultées au RO 2010 2631.
 
