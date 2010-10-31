@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128897/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/128905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -649,11 +649,12 @@ Veröffentlichung der Bedingungen
 Rats [Fassung vom 2. 11. 2005]
 Die Regierungsstatthalterämter veröffentlichen spätestens fünf Wochen vor Ablauf der Anmeldefrist
 gemäss Artikel 77c Absatz 1 Buchstaben a und b des Gesetzes über die politischen Rechte [BSG 141.1] in
-den Amtsanzeigern die Bedingungen zur Teilnahme am Versand des Werbematerials.
+den amtlichen Anzeigern [Fassung vom 25. 8. 2010] die Bedingungen zur Teilnahme am Versand des
+Werbematerials.
 Art. 51a [Fassung vom 3. 9. 1997]
 2. Wahl der Kreisbehörden [Fassung vom 14. 10 .2009]
 Sobald die Durchführung eines öffentlichen Wahlganges feststeht, veröffentlicht das zuständige
-Regierungsstatthalteramt die Bedingungen in den Amtsanzeigern.
+Regierungsstatthalteramt die Bedingungen in den amtlichen Anzeigern [Fassung vom 25. 8. 2010] .
 Art. 51b [Fassung vom 3. 9. 1997]
 Koordination
 1 Die Regierungsstatthalterämter koordinieren in ihrem Verwaltungskreis den Versand des
@@ -666,13 +667,12 @@ Werbematerials. Sie bestimmen insbesondere eine oder mehrere Versandstellen. [Fa
 8.2 Durchführung [Titel Fassung vom 3. 9. 1997]
 Art. 52 [Fassung vom 14. 10. 2009]
 Zentrale Versände
-1 Der Kanton vergütet den Gemeinden die Mehrkosten für Porti, die sich infolge des höheren Gewichts
+1 In den Verwaltungskreisen werden bei den eidgenössischen und kantonalen Wahlen zentrale Versände
 
-durch das Wahlwerbematerial ergeben.
-2 Die Staatskanzlei legt die anteilsmässige Abgeltung pro stimmberechtigte Person fest. Die Abrechnung
+durchgeführt. Absatz 2 bleibt vorbehalten.
+2 Gemeinden mit mehr als 5000 Stimmberechtigten können vom zentralen Versand ausgenommen
 
-erfolgt nach den Wahlen; massgebend sind die Anzahl Stimmberechtigter zum Zeitpunkt der Wahlen und
-das Gewicht des Wahlmaterials.
+werden.
 Art. 52a [Eingefügt am 17. 5. 1995]
 
 Auslandschweizerinnen und Auslandschweizer
@@ -744,3 +744,5 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 BAG 08–122, in Kraft am 1. 1. 2009
 14.10.2009 V
 BAG 09–115, in Kraft am 1. 1. 2010
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
