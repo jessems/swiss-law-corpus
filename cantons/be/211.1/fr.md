@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122150/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -318,12 +318,11 @@ la forme des actes notariés sont déterminés par les dispositions de la légis
 actes demeurent réservés.
 Art. 12
 ... [Abrogé le 8. 2. 1978]
-Art. 13 [Teneur du 14. 3. 1995]
+Art. 13 [Teneur du 24. 3. 2010]
 B. Publication
 I. En général
 Les publications prévues par le droit civil fédéral et les dispositions cantonales d'application ainsi que les
-communications officielles des autorités ont lieu par insertion dans les feuilles officielles d'avis et, pour les
-communes où il n'en existe pas, dans l'une des feuilles officielles.
+communications officielles des autorités ont lieu par insertion dans les feuilles officielles d'avis.
 Art. 14 [Teneur du 8. 2. 1978]
 II. Publication spéciale
 1. Dans la Feuille officielle
@@ -364,7 +363,6 @@ recours dans un délai de trente jours devant la Cour d’appel de la Cour supr�
 Art. 18 [Teneur du 26. 11. 1998]
 2. Droit du personnel [Teneur du 26. 11. 1998]
 1 Les officiers et les officières de l'état civil sont des employés et des employées publics du canton.
-
 2 Le Conseil-exécutif peut édicter par voie d'ordonnance des prescriptions qui dérogent au droit régissant
 
 la fonction publique ou qui le complètent.
@@ -520,6 +518,7 @@ III. Recours
 en vertu des articles 22 et 23 dans un délai de dix jours, devant la Cour d'appel de la Cour suprême. Le
 recours peut être motivé par écrit. La possibilité doit être donnée en pareil cas à la partie adverse de
 déposer une défense écrite.
+
 2 Ces dispositions sont applicables aux décisions du préfet sur les recours dirigés contre le retrait de la
 
 puissance parentale par l'autorité tutélaire selon l'article 312 CCS. [RS 210]
@@ -579,11 +578,11 @@ et avec les autorités compétentes en matière de protection de l'enfant (art. 
 Art. 26b [Introduit le 22. 11. 1989]
 b exercée par le service compétent de la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques [Teneur du 29. 10. 1997]
-
 1 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 29. 10. 1997] est chargé de surveiller le placement d'enfants dans des
 institutions.
+
 2 Il est en outre l'autorité de haute surveillance pour tout le domaine du placement d'enfants
 
 conformément à l'article 316 CCS [RS 210] et aux dispositions d'exécution en la matière.
@@ -641,11 +640,11 @@ l'autorisation dudit service. [Teneur du 20. 11. 2002]
 
 Art. 28 [Teneur du 22. 11. 1989]
 2. Autorité tutélaire bourgeoise
-
 1 Les communes et corporations bourgeoises qui exercent encore la tutelle et l'assistance conserveront,
 
 selon leur organisation particulière, la tutelle de leurs ressortissants habitant le canton tant qu'elles
 resteront chargées de l'assistance.
+
 2 La législation spéciale sur la privation de liberté à des fins d'assistance est réservée.
 
 Art. 29
@@ -759,8 +758,8 @@ Art. 39
 7. Registre des tutelles
 L'autorité tutélaire et l'autorité de surveillance tiennent registre de toutes les tutelles et curatelles de la
 commune ou de l’arrondissement administratif [Teneur du 28. 3. 2006] .
-
 Art. 40
+
 8. Privation partielle de la capacité civile, mainlevée de l'interdiction
 Les articles 31 à 38 de la présente loi sont applicables par analogie aux cas de privation partielle de
 l'exercice des droits civils (art. 395 CCS), ainsi qu'à la mainlevée de l'interdiction et de la curatelle du
@@ -815,7 +814,6 @@ VIII. Rapport sur la personne du pupille [Teneur du 14. 3. 1995]
 
 pupille et sur le lieu de sa résidence, en particulier, s'il est mineur, sur son développement corporel et
 intellectuel et sur son instruction professionnel.
-
 2 Ce rapport peut être fait en même temps que la reddition des comptes.
 
 Art. 46
@@ -875,8 +873,8 @@ justice, des affaires communales et des affaires ecclésiastiques.
 ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour d’appel de la
 Cour suprême.
 Art. 52
-
 6. Garde des comptes de tutelle
+
 1 Les comptes de tutelle approuvés et les inventaires à l'appui seront conservés dans les archives de la
 
 préfecture.
@@ -926,8 +924,8 @@ C. Mesures conservatoires
 I. Apposition des scellés
 1. Dans quels cas elle a lieu
 La succession doit être mise sous scellés sans retard
-
 1. lorsqu'on trouve un testament;
+
 2. lorsque les héritiers connus ne sont pas tous présents ou représentés ou ne sont pas tous
 majeurs;
 3. lorsque l'un des héritiers demande le bénéfice d'inventaire;
@@ -1041,6 +1039,7 @@ I. Principe
 1 Les frais d’établissement d’inventaires successoraux sont retenus sur l’héritage. S’il est insuffisant, ils
 
 sont à la charge des héritiers qui ont demandé l’inventaire. S’il est insuffisant et que la commune a
+
 ordonné l’inventaire de son propre chef (en cas d’héritiers mineurs ou sous tutelle ou en cas d’absence
 d’héritiers), les frais sont à la charge de la commune.
 2 Les frais d’établissement d’un inventaire public au sens de l’article 398, 3e alinéa CCS [RS 210] sont à
@@ -1097,6 +1096,7 @@ encore, appartiennent à l'Etat.
 2 L'Etat peut attribuer ces terres aux propriétaires des fonds contigus ou les destiner à l'entretien du cours
 
 d'eau.
+
 3 Si des terrains boisés ou incultes bordant les rives d'un cours d'eau ne servent pas encore à son
 
 entretien, le Conseil-exécutif peut les affecter à cette destination.
@@ -1154,7 +1154,6 @@ Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et balcons, 
 1,20 m au plus sur la distance à la limite, à compter du mur extérieur.
 Art. 79c [Introduit le 7. 6. 1970]
 4. Fosses d'aisances et à fumier
-
 1 Les installations destinées à recueillir les excréments, le purin, le fumier et d'autres détritus malodorants
 
 seront construites à une distance de 3 m au moins par rapport à la limite.
@@ -1213,10 +1212,10 @@ Art. 79k [Introduit le 7. 6. 1970]
 1 Les clôtures, telles que palissades, murs et haies, peuvent être établies à la limite si elles n'excèdent
 
 pas une hauteur de 1,20 m à compter du sol naturel du fonds le plus élevé.
-
 2 Les clôtures plus hautes seront éloignées de la limite d'une distance équivalant à l'excédent de leur
 
 hauteur, mais au maximum de 3 m.
+
 3 Pour les haies à feuillage persistant, les distances à observer sont augmentées de 50 cm et comptées
 
 jusqu'au milieu de l'endroit où se trouve la plantation.
@@ -1282,8 +1281,8 @@ III. Ouvrages servant à la vidange des forêts
 Les propriétaires dont les bois et forêts ne sont pas reliés suffisamment à une voie publique, peuvent
 exiger, contre pleine et entière indemnité, que leur soit concédé le droit d'établir les ouvrages nécessaires
 pour la vidange, telles que dévaloirs, glissoirs, etc.
-
 Art. 82
+
 IV. Droits de passage, de barre et d'irrigation et clôtures
 1 Demeurent en vigueur les usages suivis jusqu'à présent ainsi que les dispositions de police ou d'ordre
 
@@ -1339,8 +1338,8 @@ F. Forêts et pâturages communs, etc., qui ne peuvent être partagés
 On ne peut partager les forêts, alpages, pâturages, fontaines et ruisseaux qui appartiennent à une
 corporation d'allmend ou à quelque autre association de ce genre, ou dont l'exploitation ou l'usage
 rationnels deviendrait impossible par le fait même.
-
 Art. 103 [Teneur du 21. 6. 1995]
+
 G. Alpes de corporations
 I. Actes de disposition
 1 Les alpages et les mayens appartenant aux corporations au sens de l'article 20 Li peuvent être aliénés,
@@ -1398,8 +1397,8 @@ II. Créances de la Caisse hypothécaire
 La loi sur la Caisse hypothécaire, du 18 juillet 1875 [Abrogée, actuellement L du 7. 2. 1990 sur la DezenniumFinanz AG (LDFAG); abrogée le 5. 11. 2003 (ROB 03–108); RSB 951.11], est, jusqu'à sa révision, modifiée et
 complétée comme il suit:
 Art. 109
-
 III. Hypothèques légales
+
 1 L'hypothèque légale que les associations syndicales d'améliorations foncières peuvent faire inscrire
 
 pour assurer le paiement des contributions des propriétaires aux frais des ouvrages (art. 93, 2e al. de la
@@ -1518,11 +1517,11 @@ montant réclamé atteint 8000 francs. [Teneur du 14. 3. 1995]
 Art. 118 [Teneur du 22. 11. 1989]
 K. Protection de la possession par la voie pénale
 I. Défense comminatoire
-
 Si le possesseur d'un bien-fonds lui en fait la demande, le juge l'autorisera à porter une défense menaçant
 d'une amende de 1000 francs au plus tout trouble de la possession. L'amende sera prononcée sur plainte
 du possesseur du bien-fonds.
 Art. 119
+
 II. Notification
 Si la défense vise des personnes déterminées, elle leur sera notifiée par huissier; si elle s'adresse à des
 personnes indéterminées, elle sera publiée et affichée à l'endroit de l'immeuble où le trouble de
@@ -1573,12 +1572,12 @@ Art. 124 [Teneur du 10. 4. 2008]
 cantonale de surveillance des bureaux du registre foncier. Elle surveille leur conduite dans les domaines
 administratif, organisationnel et technique, et passe avec eux des conventions de prestations. [Teneur du
 11. 6. 2009]
-
 2 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour suprême
 [Teneur du 11. 6. 2009] .
 Art. 125 [Teneur du 14. 3. 1995]
+
 III. Responsabilité [Teneur du 14. 3. 1995]
 La responsabilité des agents des bureaux du registre foncier [Teneur du 11. 6. 2009] est régie par les
 dispositions de la loi sur le personnel.
@@ -1622,13 +1621,13 @@ par les dispositions relatives aux ventes ordinaires.
 Art. 134
 III. Abus
 1 Toutes ventes aux enchères seront clôturées ou suspendues avant l'heure de fermeture des auberges.
-
 2 Il est interdit d'influencer ou de chercher à influencer les enchères en promettant des boissons
 
 spiritueuses aux miseurs ou en leur en servant d'une façon abusive.
 3 Les infractions à ces dispositions seront punies d'une amende de 10 à 100 francs.
 
 Art. 135
+
 B. Défense de morceler
 ... [Abrogé le 5. 12. 1986]
 Art. 136 [Teneur du 14. 3. 1995]
@@ -1677,10 +1676,10 @@ Art. 140a [Introduit le 22. 11. 1989]
 III. Publication de l'inscription d'un représentant d'indivision
 Les inscriptions portant sur les représentants d'indivision (art. 341, 3e al. CCS) seront publiées une fois
 dans la Feuille officielle cantonale.
-
 Art. 141 à 156
 ... [Abrogés le 22. 11. 1989]
 Titre troisième: Dispositions transitoires
+
 Chapitre premier: De la famille
 Art. 157
 Biens de famille
@@ -1729,7 +1728,6 @@ Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander, 
 écrite, que les anciens titres de gage soient remplacés par des cédules hypothécaires du nouveau droit,
 avec maintien de la case hypothécaire.
 Art. 164
-
 5. Emoluments
 1 Il ne sera pas perçu d'émoluments pour l'inscription et la confection des nouveaux titres prévus dans les
 
@@ -1737,6 +1735,7 @@ articles 160 et 161 ci-dessus.
 2 Il ne sera pas perçu de droits proportionnels, mais un émolument fixe pour l'inscription et la confection
 
 des nouveaux titres prévus dans l'article 163; cet émolument sera fixé par un décret du Grand Conseil.
+
 3 Les frais de la réquisition d'inscription seront supportés conjointement par les intéressés.
 
 Art. 165
@@ -1789,11 +1788,11 @@ Art. 169
 III. Droits réels inadmissibles
 Les droits réels qui ne peuvent plus être constitués à teneur du Code civil suisse, doivent être
 transformés, sur la demande des intéressés, en droits réels admissibles (par exemple en copropriété ou
-
 en servitudes foncières) et inscrits comme tels, ou bien ils doivent être mentionnés d'une manière
 convenable.
 Art. 170 [Teneur du 28. 3. 2006]
 IV. Direction des travaux de révision et d'introduction [Teneur du 14. 3.1995]
+
 1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
 conservateur ou une conservatrice du registre foncier spéciale chargée de diriger les travaux de révision
@@ -1843,7 +1842,6 @@ F. Entrée en vigueur de la loi
 2 Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligations n'auront force légale que
 
 lorsque la loi fédérale du 30 mars 1911 complétant le Code civil suisse (livre cinquième: CO) entrera en
-
 vigueur.
 3 Celles de ses articles 75, 2e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle
 
@@ -1896,11 +1894,11 @@ BL 1973/60; en vigueur dès le 1. 8. 1973
 20.5.1973 L
 BL 1973/170; L sur les communes (art. 151, lettre d); RSB 170.11; en vigueur dès le 1. 1. 1974
 16.2.1977 L
-
 BL 1977/42; en vigueur dès le 1. 7. 1977
 8.2.1978 L
 BL 1978/47; en vigueur dès le 1. 1. 1979
 21.6.1978 O
+
 BL 1978/115; O sur l'adaptation de la législation du canton de Berne dans ses nouvelles frontières (ch. 8);
 en vigueur dès le 1. 1. 1979
 5.12.1986 L
@@ -1948,19 +1946,22 @@ ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 ROB 07–73 [ACE no 513 du 21. 3. 2007] ; en vigueur dès le 1. 9. 2007
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
-
 [ACE no 1248 du 1. 7. 2009]
 
 28.11.2006 L
 ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
 21.9.2007 L
+
 ROB 07–101; en vigueur dès le 1. 12. 2007
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 11.6.2009 L
 ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
 de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2010 [ACE no
 1885 du 28 octobre 2009; ROB 10–5]
+
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
