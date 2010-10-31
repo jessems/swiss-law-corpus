@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129164/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/129169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -178,9 +178,9 @@ Anordnung
 
 Abstimmungen. Mit den Nationalrats- und den Grossratswahlen sollen nur dringliche kantonale
 Abstimmungen verbunden werden.
-3 Die Abstimmungstage werden im kantonalen Amtsblatt und in den Amtsanzeigern bekanntgegeben und
+3 Die Abstimmungstage werden im kantonalen Amtsblatt und in den amtlichen Anzeigern [Fassung vom
 
-den Regierungsstatthalterämtern sowie den Gemeinderäten mitgeteilt.
+24. 3. 2010] bekanntgegeben und den Regierungsstatthalterämtern sowie den Gemeinderäten mitgeteilt.
 4 Initiativen und Vorlagen, die dem obligatorischen Referendum unterliegen, werden ohne Verzug,
 
 spätestens jedoch zehn Monate nach ihrer Verabschiedung durch den Grossen Rat, der Volksabstimmung
@@ -398,10 +398,10 @@ Wahltag
 Der Regierungsrat setzt den Wahltag fest. [Fassung vom 22. 9. 2002]
 Art. 27
 Wahlvorschläge und Listenverbindungen
-1 Die Staatskanzlei gibt den Wahltag unverzüglich im kantonalen Amtsblatt sowie in den Amtsanzeigern
+1 Die Staatskanzlei gibt den Wahltag unverzüglich im kantonalen Amtsblatt sowie in den amtlichen
 
-oder auf ortsübliche Weise bekannt; sie fordert dabei zur Einreichung von Wahlvorschlägen auf und nennt
-hierfür den Termin sowie die massgebenden Vorschriften.
+Anzeigern [Fassung vom 24. 3. 2010] oder auf ortsübliche Weise bekannt; sie fordert dabei zur Einreichung
+von Wahlvorschlägen auf und nennt hierfür den Termin sowie die massgebenden Vorschriften.
 2 Der Grosse Rat erlässt in einem Dekret die nötigen Vorschriften über Inhalt, Unterzeichnung,
 
 Einreichung, Bereinigung und Bekanntmachung der Wahlvorschläge sowie über die Listenverbindungen.
@@ -721,7 +721,7 @@ im Amtsblatt den vollen Wortlaut,
 
 b
 
-in den Amtsanzeigern den Titel.
+in den amtlichen Anzeigern [Fassung vom 24. 3. 2010] den Titel.
 
 2 Die Veröffentlichung erfolgt spätestens 3 Wochen nach Sessionsschluss und enthält den Hinweis,
 
@@ -1778,3 +1778,5 @@ Inkrafttretens des GSOG hin.
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 1. 2010
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
