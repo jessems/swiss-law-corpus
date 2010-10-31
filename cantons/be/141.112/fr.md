@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128897/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/128905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les droits politiques (ODP) [Teneur du 18. 10. 2000]
 Le Conseil-exécutif du canton de Berne,
-en exécution des articles 13 et 78 de la loi sur les droits politiques (LDP)[RSB 141.1],
+en exécution des articles 13 et 78 de la loi sur les droits politiques (LDP) [RSB 141.1],
 sur proposition de la Section présidentielle,
 arrête:
 1. Tâches incombant aux autorités
@@ -651,16 +651,14 @@ propagande électorale. En particulier, elles désignent un ou plusieurs centres
 3 Elles communiquent toutes les indications utiles aux participants.
 
 8.2 Déroulement [Titre selon teneur du 3. 9. 1997]
-Art. 52
+Art. 52 [Teneur du 14. 10. 2009]
 Envois centralisés [Teneur du 3. 9. 1997]
-1 Dans les districts, les envois pour l’élection du Conseil national, du Grand Conseil et du Conseil du Jura
+1 Dans les arrondissements administratifs, les envois sont centralisés pour les élections fédérales et
 
-bernois sont centralisés. L’alinéa 2 est réservé. [Teneur du 2. 11. 2005]
-2 Dans le district de Berne, les envois peuvent être assurés par les communes. Dans les autres districts,
+cantonales. L'alinéa 2 est réservé.
+2 Les communes comptant plus de 5000 électeurs et électrices peuvent être dispensées de l'envoi
 
-les communes comptant plus de 20 000 électeurs peuvent être dispensées de l'envoi centralisé. [Teneur
-du 3. 9. 1997]
-
+centralisé.
 Art. 52a [Introduit le 17. 5. 1995]
 Suisses et Suissesses de l'étranger
 1 Les communes peuvent limiter aux personnes qui en ont fait la demande par écrit l'envoi des documents
@@ -670,8 +668,8 @@ de propagande électorale aux électeurs et électrices domiciliés à l'étrang
 
 l'étranger un bulletin de commande à cet effet.
 8.3 Financement [Titre selon teneur du 3. 9. 1997]
-
 Art. 53 [Teneur du 14. 10. 2009]
+
 Fixation des subventions cantonales
 1 Le canton rembourse aux communes les frais de port supplémentaires résultant du surplus de poids
 
@@ -717,9 +715,9 @@ ROB 94–101; en vigueur dès le 1. 1. 1995
 ROB 94–84 (art. 12); O sur l'élection des officiers et officières de l'état civil; en vigueur dès le 1. 11. 1994
 17.5.1995 O
 ROB 95–36; en vigueur dès le 1. 8. 1995
-
 3.9.1997 O
 ROB 97–73; en vigueur dès le 1. 1. 1998
+
 18.10.2000 O
 ROB 00–88; en vigueur dès le 1. 1. 2001
 15.9.2004 O
@@ -730,8 +728,12 @@ ROB 05–108; en vigueur dès le 1. 1. 2006
 ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la minorité francophone du district
 bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 14.10.2009 O
 ROB 09–115; en vigueur dès le 1. 1. 2010
 La Chancellerie fédérale a approuvé cette modification d'ordonnance le 1er décembre 2009. (ROB 10–14)
+Communication
+En raison d'une erreur dans le document fourni à l'imprimerie par la Chancellerie d'Etat, l'article 52 fait
+défaut dans la modification du 14 octobre 2009 de l'ordonnance sur les droits politiques publiée dans le
+ROB 09–115. (ROB 10–116)
