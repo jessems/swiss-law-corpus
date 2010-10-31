@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/124719/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/124723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -4038,20 +4038,22 @@ téméraires (art. 61, al. 4 LC
 procédures relatives aux plans
 d'affectation
 
-2.8
+2.8 [Teneur du 25. 8. 2010]
 
 Lorsque le temps employé pour 400 à 4000
 une décision rendue au sujet
-d'une zone communale réservée
-est particulièrement élevé,
+d'une zone communale ou
+régionale réservée est
+particulièrement élevé,
 notamment en cas de traitement
 et d'admission d'oppositions
 nombreuses et complexes
 
-2.9
+2.9 [Teneur du 25. 8. 2010]
 
 Prolongation de la durée de
-validité d'une zone réservée
+validité d'une zone communale
+ou régionale réservée
 
 200 à 2000
 
@@ -10643,3 +10645,5 @@ vigueur dès le 1. 1. 2010
 ROB 10–10; en vigueur dès le 1. 3. 2010
 30.6.2010 O
 ROB 10–60 (II.); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 9. 2010
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010

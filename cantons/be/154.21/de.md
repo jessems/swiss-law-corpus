@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/124719/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/124723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -3796,18 +3796,22 @@ Nutzungsplanverfahren
 Für besonders hohen
 400 bis 4000
 Arbeitsaufwand beim Entscheid
-über eine kommunale
-Planungszone, namentlich bei
-der Behandlung und Gutheissung
-zahlreicher und schwieriger
-Einsprachen
+über eine kommunale oder eine
+regionale Planungszone,
+namentlich bei der Behandlung
+und Gutheissung zahlreicher und
+schwieriger Einsprachen
+[Fassung vom 25. 8. 2010]
 
 2.9
 
 Genehmigung der Verlängerung
-einer Planungszone
+einer kommunalen oder einer
+regionalen Planungszone
 
 200 bis 2000
+
+[Fassung vom 25. 8. 2010]
 
 2.10
 
@@ -10346,3 +10350,5 @@ Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
 BAG 10–10, in Kraft am 1. 3. 2010
 30.6.2010 V
 über die Harmonisierung amtlicher Register, BAG 10–60 (II.), in Kraft am 1. 9. 2010
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
