@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122150/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -320,13 +320,12 @@ Rechtsgeschäfte bleiben vorbehalten.
 Art. 12
 II. Durch den Zivilstandsbeamten
 ... [Aufgehoben am 8. 2. 1978]
-Art. 13 [Fassung vom 14. 3. 1995]
+Art. 13 [Fassung vom 24. 3. 2010]
 
 B. Veröffentlichung
 I. Im allgemeinen
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen
-Veröffentlichungen und die amtlichen Mitteilungen der Behörden erfolgen in den Amtsanzeigern und für
-Gemeinden, für welche keine Amtsanzeiger bestehen, in einem der Amtsblätter.
+Veröffentlichungen und die amtlichen Mitteilungen der Behörden erfolgen in den amtlichen Anzeigern.
 Art. 14 [Fassung vom 8. 2. 1978]
 II. Besondere Bekanntmachung
 1. Im Amtsblatt
@@ -1983,3 +1982,5 @@ BAG 08–123, in Kraft am 1. 1. 2009
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
 97),[BAG 10–5], in Kraft am 1. 1. 2010
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
