@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122525/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -223,8 +223,7 @@ Buchbeständen zu vergleichen. Abweichungen sind zu belegen und zu verbuchen.
 2 Bargeld und Inhaberpapiere der Gemeinde dürfen nicht mit privaten Mitteln vermengt werden.
 3 In Kasse und Tresor werden Bestände nur aufbewahrt, wenn sie verbucht sind. Ausgenommen von
 
-dieser Bestimmung sind Mündelgelder in Verwaltung der Gemeinde. Die Verbuchung dieser (Depot-)
-Vermögenswerte ist nicht zwingend erforderlich.
+dieser Bestimmung sind Mündelgelder in Verwaltung der Gemeinde. [Fassung vom 26. 8. 2010]
 Art. 9
 Abschluss der Investitionsrechnung
 Die Investitionsrechnung ist brutto abzuschliessen (insbesondere über die Konten 999.590 und 999.690,
@@ -273,9 +272,8 @@ Heimverbandes Schweiz (CURAVIVA) zu führen.
 über die Rechnungsprüfung von Gemeinden sinngemäss. Falls der Betrieb des Spitals oder Heims
 aufgegeben wird und der Gemeindeverband weiter besteht, ist innerhalb von zwei Jahren das
 Harmonisierte Rechnungsmodell (HRM) einzuführen.
-3 Burgergemeinden und andere steuerpflichtige Körperschaften führen ihr Rechnungswesen nach dem
+3 ... [Aufgehoben am 26. 8. 2010]
 
-HRM. Für Abschreibungen und Bewertungen gelten die Vorschriften der Steuergesetzgebung.
 Art. 14
 Sichere Anlagen
 1 Das zuständige Gemeindeorgan legt die Mittel sicher an. Ohne anders lautende reglementarische
@@ -295,7 +293,7 @@ grundpfandgesicherte Forderungen im Rahmen der 1. Hypothek,
 
 c
 
-Darlehen an gemeinderechtliche Körperschaften im Kanton Bern,
+Darlehen an gemeinderechtliche Körperschaften, [Fassung vom 26. 8. 2010]
 
 d
 
@@ -359,8 +357,8 @@ Anforderungen an Belege
 1 Der Beleg beweist die Richtigkeit der Buchung und hat mindestens das Datum, die ausstellende und die
 
 leistungsempfangende Stelle, den Sachverhalt, den Betrag sowie die notwendigen Angaben gemäss der
-
 Gesetzgebung über die Mehrwertsteuer zu enthalten.
+
 2 Die Gemeinde ergänzt den Beleg mit ihren Vermerken laut internem Kontrollsystem, mindestens aber
 
 mit der Belegnummer, dem Visum, der Zahlungsanweisung und der Kontierung.
@@ -436,8 +434,8 @@ die Entwicklung von Aufwand und Ertrag, Ausgaben und Einnahmen sowie Bestandesgr
 
 Art. 22
 Inhalt
-
 Der Finanzplan besteht aus
+
 a
 
 dem Vorbericht,
@@ -808,13 +806,73 @@ anbringen.
 wiegend sind oder wenn sie das Gesamtbild der Gemeindefinanzen grundlegend verfälschen.
 5 Bei Einschränkungen oder Rückweisungsantrag nimmt das Rechnungsprüfungsorgan zwingend an der
 
-Versammlung des kompetenten Organs der Gemeinde teil, an der über die Genehmigung der
-Jahresrechnung beschlossen wird.
+Versammlung oder der Sitzung des zuständigen Organs der Gemeinde teil, an der über die Genehmigung
+der Jahresrechnung beschlossen wird. [Fassung vom 26. 8. 2010]
 6 Eine Kopie des Bestätigungsberichts mit Einschränkungen oder Rückweisungsantrag ist vom
 
-Rechnungsprüfungsorgan unmittelbar nach der definitiven Schlussbesprechung dem AGR sowie dem
-Regierungsstatthalteramt einzureichen. [Fassung vom 6. 10. 2009]
+Rechnungsprüfungsorgan unmittelbar nach Abschluss der Prüfung dem AGR und dem
+Regierungsstatthalteramt einzureichen. [Fassung vom 26. 8. 2010]
+Art. 46a [Eingefügt am 26. 8. 2010]
+Bestätigung der Gemeinde zur Jahresrechnung
+1 Die «Bestätigung der Gemeinde zur Jahresrechnung» von Einwohnergemeinden und gemischten
+
+Gemeinden enthält folgende Punkte:
+a
+
+Vollständigkeitserklärung des Gemeinderates,
+
+b
+
+Bestätigung des Vorhandenseins eines Internen Kontrollsystems (IKS),
+
+c
+
+Bestätigung von Befähigung und Unabhängigkeit des Rechnungsprüfungsorgans,
+
+d
+
+Bestätigung über die Durchführung von Plausibilitätskontrollen,
+
+e
+
+Bestätigung über die Durchführung der Zwischenrevision,
+
+f
+
+Bestätigung über die Durchführung der Revision und Erstellung des Bestätigungsberichts,
+
+g
+
+Bestätigung der korrekten Verbuchung der Wiederbeschaffungsfinanzierung in den Bereichen
+Wasser und Abwasser,
+
+h
+
+Bestand Eigenkapital bzw. Bilanzfehlbetrag,
+
+i
+
+Bestand der Vorschüsse Spezialfinanzierung,
+
+k
+
+Bescheinigung des Beschlusses der Jahresrechnung durch das zuständige Organ,
+
+l
+
+Bemerkungen und
+
+m Unterschrift des Gemeinderats und des Rechnungsprüfungsorgans.
+2 Die Bestätigung der Gesamtkirchgemeinden und Kirchgemeinden enthält die Angaben gemäss Absatz
+
+1, jedoch anstelle der Bestätigung gemäss Buchstabe g verschiedene Positionen aus der Jahresrechnung.
+3 Die Bestätigung der übrigen gemeinderechtlichen Körperschaften enthält zusätzlich zu den Angaben
+
+gemäss Absatz 1 auch Aussagen zur Finanzplanung.
+4 Die Bestätigung erfolgt mit dem amtlichen Formular des AGR.
+
 8. Wirkungsorientierte Steuerungsmodelle und Abweichung von den Bestimmungen über den
+
 Finanzhaushalt
 Art. 47
 Grundsatz
@@ -905,6 +963,7 @@ Art. 51
 Standards
 Die Standards geben die zu erreichenden Werte vor.
 Art. 52
+
 Kosten und Erlöse
 1 Die Aufwendungen bzw. Kosten, die zur Leistungserbringung notwendig sind, sowie die Erträge bzw.
 
@@ -951,36 +1010,7 @@ Art. 54
 Organ zur Ergebnisprüfung
 Die Gemeinde zeigt auf, welches Organ die Ergebnisse der Leistungs- und Wirkungsmessung überprüft.
 Art. 55
-
-Berichterstattung an das AGR
-1 Die Gemeinde hat dem AGR jährlich bis am 31. Juli einen schriftlichen Bericht einzureichen, welcher
-
-mindestens enthält
-a
-
-ein Verzeichnis der Produkte nach wirkungsorientiertem Steuerungsmodell,
-
-b
-
-das Datum sowie die Art und Weise der internen Berichterstattung,
-
-c
-
-das Datum sowie die Art und Weise der Berichterstattung an die Legislative,
-
-d
-
-das Datum und die Bemerkungen der Behandlung durch das Ergebnisprüfungsorgan,
-
-e
-
-die Bestätigung über die Weiterführung bzw. Beendigung des wirkungsorientierten
-Steuerungsmodells.
-
-2 Diese Berichterstattung kann auch mit dem Vorbericht zur beschlossenen Jahresrechnung erfolgen. Die
-
-Gemeinde hat in diesem Fall den Vorbericht zur Jahresrechnung innert der Frist nach Absatz 1 dem AGR
-einzureichen.
+... [Aufgehoben am 26. 8. 2010]
 9. Übergangsbestimmung
 Art. 56
 Für Spezialfinanzierungen für den betriebsbedingten Wertverzehr und den aperiodischen Unterhalt der
@@ -3151,3 +3181,5 @@ BAG 05–20, in Kraft am 1. 5. 2005
 Änderungen
 6.10.2009 V
 BAG 09–114, in Kraft am 1. 1. 2010
+26.8.2010 V
+BAG 10–69, in Kraft am 1. 11. 2010

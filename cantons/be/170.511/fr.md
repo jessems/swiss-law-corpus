@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122525/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -221,8 +221,7 @@ avoirs comptables. Les écarts éventuels sont comptabilisés sur la base d'une 
 2 Les espèces et les titres au porteur de la commune ne doivent pas être mélangés avec des fonds privés.
 3 Seuls les avoirs comptabilisés peuvent être conservés dans la caisse et le coffre-fort. Cette règle ne
 
-s'applique toutefois pas aux biens pupillaires administrés par la commune. La comptabilisation de ce
-patrimoine (en dépôt) n'est pas indispensable.
+s'applique toutefois pas aux biens pupillaires administrés par la commune. [Teneur du 26. 8. 2010]
 Art. 9
 Clôture du compte des investissements
 Les dépenses et les recettes du compte des investissements sont comptabilisées de manière brute (en
@@ -271,9 +270,8 @@ de Suisse ou de Curaviva.
 comptes s'appliquent par analogie aux hôpitaux et foyers au sens de l'alinéa 1. Si l'exploitation d'un hôpital
 ou d'un foyer est abandonnée mais que le syndicat de communes est maintenu, le Modèle de compte
 harmonisé (MCH) doit être introduit dans un délai de deux ans.
-3 Les communes bourgeoises et les autres collectivités de droit communal soumises à l'impôt appliquent
+3 ... [Abrogé le 26. 8. 2010]
 
-le MCH. Les dépréciations et les évaluations sont régies par la législation fiscale.
 Art. 14
 Placements sûrs
 1 L'organe communal compétent effectue les placements de manière sûre. Sauf disposition réglementaire
@@ -293,7 +291,7 @@ les créances garanties en 1er rang par une cédule hypothécaire,
 
 c
 
-les prêts octroyés à des collectivités de droit communal du canton de Berne,
+les prêts octroyés à des collectivités de droit communal, [Teneur du 26. 8. 2010]
 
 d
 
@@ -362,6 +360,7 @@ indications exigées par la législation concernant la taxe sur la valeur ajout�
 2 La commune complète la pièce justificative en application de son système de contrôle interne, mais en
 
 tous les cas avec le numéro de la pièce, le visa, le mandat de paiement et l'imputation de l'écriture
+
 comptable.
 3 Les pièces justificatives sont classées de manière opportune et ordonnée.
 
@@ -809,12 +808,71 @@ l'élimination de défauts mineurs.
 faussent fondamentalement l'impression d'ensemble de l'état des finances communales.
 5 S'il a émis des réserves ou proposé le renvoi du compte annuel, l'organe de vérification des comptes
 
-participe obligatoirement à l'assemblée de l'organe communal compétent dont l'ordre du jour prévoit
-l'approbation du compte annuel.
-6 Immédiatement après l’entretien final, l’organe de vérification des comptes remet à la préfecture et à
+participe obligatoirement à l'assemblée ou à la séance de l'organe communal compétent dont l'ordre du
+jour prévoit l'approbation du compte annuel. [Teneur du 26. 8. 2010]
+6 Immédiatement après l'examen, l'organe de vérification des comptes remet à l'OACOT et à la préfecture
 
-l’OACOT une copie de son rapport succinct contenant des réserves ou une proposition de renvoi. [Teneur
-du 6. 10. 2009]
+une copie de son rapport succinct contenant des réserves ou une proposition de renvoi. [Teneur du 26. 8.
+2010]
+
+Art. 46a [Introduit le 26. 8. 2010]
+Attestation de la commune relative au compte annuel
+1 L'«attestation de la commune relative au compte annuel» des communes municipales et des communes
+
+mixtes contient les points suivants:
+a
+
+déclaration d'intégralité du conseil communal,
+
+b
+
+attestation de l'existence d'un système de contrôle interne (SCI),
+
+c
+
+attestation de la qualification et de l'indépendance de l'organe de vérification des comptes,
+
+d
+
+attestation de l'organisation de contrôles de plausibilité,
+
+e
+
+attestation de l'organisation d'une révision intermédiaire,
+
+f
+
+attestation de l'organisation de la révision et de la rédaction du rapport à ce sujet,
+
+g
+
+attestation de la comptabilisation correcte du financement de la valeur de remplacement dans les
+domaines de l'alimentation en eau et de l'assainissement,
+
+h
+
+état de la fortune nette ou du découvert du bilan,
+
+i
+
+état des avances aux financements spéciaux,
+
+k
+
+attestation de l'approbation du compte annuel par l'organe compétent,
+
+l
+
+remarques et
+
+m signatures du conseil communal et de l'organe de vérification des comptes.
+2 L'attestation des paroisses générales et des paroisses contient les données prévues à l'alinéa 1;
+
+différents postes extraits du compte annuel remplacent cependant l'attestation au sens de la lettre g.
+3 L'attestation des autres collectivités de droit communal contient, outre les données prévues à l'alinéa 1,
+
+des commentaires sur la planification financière.
+4 L'attestation est établie au moyen du formulaire officiel de l'OACOT.
 
 8. Principes de nouvelle gestion publique et dérogation aux dispositions relatives aux finances
 Art. 47
@@ -906,6 +964,7 @@ Art. 51
 Valeurs cibles
 Les valeurs cibles sont les valeurs à atteindre.
 Art. 52
+
 Coûts et rentrées financières
 1 Les charges ou coûts et les revenus ou rentrées financières liés à la fourniture de prestations doivent
 
@@ -953,38 +1012,8 @@ Art. 54
 Organe d'examen des résultats
 La commune précise quel est l'organe chargé d'examiner les résultats de l'évaluation des prestations et
 des effets.
-
 Art. 55
-Rapports destinés à l'OACOT
-1 La commune remet chaque année à l'OACOT, le 31 juillet au plus tard, un rapport écrit mentionnant au
-
-moins
-a
-
-une liste des produits offerts en application de principes de nouvelle gestion publique,
-
-b
-
-la date et les modalités de la reddition interne de rapports,
-
-c
-
-la date et les modalités de la reddition de rapports à l'organe législatif,
-
-d
-
-la date du traitement par l'organe d'examen des résultats et les remarques formulées par ce
-dernier,
-
-e
-
-une attestation selon laquelle l'application de principes de nouvelle gestion publique se poursuit
-ou prend fin.
-
-2 Ce rapport peut également être produit en même temps que le rapport préliminaire concernant le
-
-compte annuel adopté. Dans ce cas, la commune doit remettre le rapport préliminaire à l'OACOT en
-respectant le délai prévu à l'alinéa 1.
+... [Abrogé le 26. 8. 2010]
 9. Disposition transitoire
 Art. 56
 Une base réglementaire doit être créée d'ici au 31 décembre 2010 au plus tard pour les financements
@@ -1194,7 +1223,7 @@ Formation professionnelle, autres
 
 29
 
-Autres tâches d’enseignement
+Autres tâches d'enseignement
 
 290
 
@@ -1465,7 +1494,7 @@ Autres institutions d'aide sociale
 
 583
 
-Demandeurs d’asile
+Demandeurs d'asile
 
 584
 
@@ -1475,7 +1504,7 @@ charges (assistants sociaux)
 585
 
 Aide au recouvrement et avance des contributions
-d’entretien pour enfants
+d'entretien pour enfants
 
 587
 
@@ -1491,15 +1520,15 @@ Autorités sociales, secrétariat
 
 59
 
-Actions d’entraide
+Actions d'entraide
 
 590
 
-Actions d’entraide dans le pays
+Actions d'entraide dans le pays
 
 591
 
-Actions d’entraide à l’étranger
+Actions d'entraide à l'étranger
 
 6
 
@@ -1588,7 +1617,7 @@ Trafic, autres tâches
 
 7
 
-Protection de l’environnement et
+Protection de l'environnement et
 aménagement
 
 70
@@ -1613,7 +1642,7 @@ Assainissement
 
 711
 
-Station d’épuration des eaux usées
+Station d'épuration des eaux usées
 
 72
 
@@ -1625,7 +1654,7 @@ Elimination des déchets
 
 721
 
-Usine d’incinération des ordures ménagères
+Usine d'incinération des ordures ménagères
 
 73
 
@@ -1669,7 +1698,7 @@ Protection de la nature
 
 78
 
-Protection de l’environnement, autres tâches
+Protection de l'environnement, autres tâches
 
 780
 
@@ -1734,7 +1763,7 @@ Entretien des routes et des chemins
 814
 
 Entretien des ouvrages de protection et
-d’assainissement
+d'assainissement
 
 815
 
@@ -1754,7 +1783,7 @@ Hors exploitation
 
 819
 
-Prestations sylvicoles d’intérêt public
+Prestations sylvicoles d'intérêt public
 
 82
 
@@ -1843,7 +1872,7 @@ Taxes immobilières
 
 903
 
-Dépréciation d’avoirs fiscaux
+Dépréciation d'avoirs fiscaux
 
 904
 
@@ -1875,7 +1904,7 @@ Intérêts
 
 941
 
-Charges d’émission
+Charges d'émission
 
 942
 
@@ -2389,6 +2418,7 @@ Revenus imputés
 
 Annexe 3:
 Compte des investissements classé par natures
+
 5
 
 Dépenses
@@ -2745,7 +2775,6 @@ Dépenses reportées au bilan
 Report d'immeubles du patrimoine financier
 
 Annexe 4:
-
 Comptes du bilan
 1
 
@@ -3164,7 +3193,9 @@ Fortune nette
 Appendice
 23.2.2005 OD
 ROB 05–20; en vigueur dès le 1. 5. 2005
-Modification
+Modifications
 6.10.2009 OD
-ROB 09–114; O de Direction sur l’adaptation d’ordonnances de Direction à la réforme de l’administration
+ROB 09–114; O de Direction sur l'adaptation d'ordonnances de Direction à la réforme de l'administration
 cantonale décentralisée; en vigueur dès le 1. 1. 2010
+26.8.2010 OD
+ROB 10–69; en vigueur dès le 1. 11. 2010
