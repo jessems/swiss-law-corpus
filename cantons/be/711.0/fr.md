@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108676/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -367,9 +367,8 @@ possibilité de cette annotation par le jugement fixant l'indemnité.
 2 S'il veut aliéner le droit exproprié ou l'utiliser à une fin pour laquelle le droit d'expropriation n'est pas
 
 accordé, l'expropriant en avisera l'ayant droit à rétrocession, sous peine de dommages-intérêts. La
-communication sera publiée à l'intention des ayants droit inconnus dans la «Feuille officielle» du canton,
-ou dans la «Feuille officielle d'avis» du lieu où est situé l'objet, ou encore, s'il n'en existe pas, de la
-manière usuelle.
+communication sera publiée à l'intention des ayants droit inconnus dans la feuille officielle cantonale et
+dans la feuille officielle d'avis du lieu où est situé l'objet. [Teneur du 24. 3. 2010]
 Art. 26
 3. Péremption
 1 Le droit à rétrocession est périmé s'il n'est pas exercé dans les 30 jours à compter de sa communication
@@ -404,7 +403,6 @@ Art. 30
 
 prendre des mesures préparatoires, telles qu'accès, levées de plans, piquetages, mesurages, sondages,
 études de terrain et autres. L'autorisation peut être accordée sous réserve de sûretés à fournir.
-
 2 Si une commune a l'intention de procéder à des expropriations sur la base d'un plan d'alignement ou de
 
 zones, le préfet est compétent pour accorder l'autorisation.
@@ -472,8 +470,8 @@ Art. 35
 Le transfert de propriété ensuite d'expropriation ou de l'acquisition faite par convention sous menace
 d'expropriation est exempt de droits de mutation; néanmoins, il sera perçu un émolument fixe, dont le
 montant est arrêté par une ordonnance du Conseil-exécutif.
-
 Chapitre III: Procédure d'expropriation
+
 A. Droit applicable
 Art. 36 [Teneur du 17. 9. 1992]
 1. Principe
@@ -522,9 +520,9 @@ Art. 40
 2. Publication de la demande
 1 Le Conseil-exécutif fixe aux personnes touchées par l'expropriation selon la liste du requérant un délai
 
-de 30 jours pour former opposition par écrit. De plus, la demande sera publiée dans la «Feuille officielle»
-et dans la «Feuille officielle d'avis» du lieu de situation de l'objet, ou à défaut de cette dernière, de la
-manière usuelle, en rappelant la possibilité de former opposition.
+de 30 jours pour former opposition par écrit. De plus, la demande sera publiée dans la feuille officielle
+cantonale et dans la feuille officielle d'avis du lieu de situation de l'objet, avec mention de la possibilité de
+former opposition. [Teneur du 24. 3. 2010]
 2 Le Conseil-exécutif peut exiger du requérant qu'avant la publication il représente l'étendue de l'ouvrage
 
 par des piquetages, des profils, des maquettes et autres moyens.
@@ -591,10 +589,10 @@ du canton:
 Art. 45
 2. Commissions d'estimation
 a Election, durée des fonctions et surveillance
-
 1 Le Grand Conseil nomme pour chaque arrondissement d'estimation et pour une durée de fonctions de
 
 quatre années le président, le substitut et les six membres de la commission d'estimation.
+
 2 Le président et le substitut doivent être titulaires du brevet bernois d'avocat ou de notaire [Teneur du 28.
 
 3. 2006].
@@ -691,8 +689,8 @@ d'inobservation du délai l'existence du droit sera reconnue. A la demande d'une
 
 déclaration expresse des parties. Dans ce cas, la décision est aussi susceptible d'appel [Teneur du 17. 9.
 1992] au Tribunal administratif.
-
 Art. 49
+
 e Compétence territoriale
 1 En règle générale, est compétente la commission d'estimation de l'arrondissement où est situé l'objet de
 
@@ -754,8 +752,8 @@ l'indemnité.
 3 ... [Abrogé le 10. 4. 2008]
 
 E. Exécution de l'expropriation
-
 Art. 55
+
 1. Paiement de l'indemnité [Titre marginal selon teneur du 14. 3. 1995]
 1 Les indemnités et les paiements en acomptes pour l'expropriation d'un bien-fonds, d'une partie de bien-
 
@@ -819,7 +817,6 @@ s'effectuera selon les normes du plan de répartition.
 Chapitre IV: Dispositions transitoires et application de la loi
 Art. 59 [Teneur du 24. 3. 1994]
 1. Dispositions d'exécution
-
 1 Le Grand Conseil fixe les émoluments pour les opérations des commissions d'estimation ainsi que les
 
 indemnités en faveur de leurs présidents, membres et secrétaires dans un décret.
@@ -873,11 +870,13 @@ ROB 03–48; en vigueur dès le 1. 8. 2003
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
-
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
 [ACE no 1248 du 1. 7. 2009]
 
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
