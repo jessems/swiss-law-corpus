@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose)"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090525-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ tè di erbe, caffè, succhi, sciroppi, gazose)
 
 817.022.111
 
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° novembre 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoversi 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza del
@@ -93,13 +93,13 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 
 817.022.111
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 m.4 bevanda di soia e bevanda di cereali.
 2 La presente ordinanza non si applica all’acqua per il consumo umano; quest’ultima
-
 è disciplinata dall’ordinanza del DFI del 23 novembre 20055 concernente l’acqua
 potabile, l’acqua sorgiva e l’acqua minerale.
+
 Art. 2
 
 Tenore di alcool etilico
@@ -107,6 +107,7 @@ Tenore di alcool etilico
 1 Il tenore di alcool etilico delle bevande analcoliche non deve superare lo 0,5 per
 
 cento in volume.
+
 2 Per lo sciroppo è determinante la diluizione pronta al consumo.
 
 Capitolo 2: Succo di frutta, nettare di frutta
@@ -127,9 +128,11 @@ della stessa specie.
 3 Il succo di frutta concentrato è un succo di frutta, al quale è stata sottratta acqua per
 
 via fisica.
+
 4 Il succo di frutta disidratato è un succo di frutta, al quale è stata sottratta quasi tutta
 
 l’acqua per via fisica.
+
 5 Il succo di frutta diluito è una bevanda fabbricata mediante diluizione di succo di
 
 frutta, succo di frutta concentrato, polpa di frutta, polpa di frutta concentrata oppure
@@ -208,19 +211,34 @@ lo zuccheraggio e l’acidificazione di un medesimo succo di frutta si escludono
 h.
 
 l’aroma di succo di frutta ricostituito deve essere ripristinato mediante le
-sostanze aromatiche volatili che erano state raccolte nel corso della concentrazione del succo originale.
+sostanze aromatiche volatili che erano state raccolte nel corso della concentrazione del succo originale;
 
+i.10 il succo di frutta ottenuto da un succo concentrato deve presentare le caratteristiche organolettiche e analitiche per lo meno equivalenti a quelle di un
+succo di tipo medio ottenuto a partire da frutta della stessa specie ai sensi
+dell’articolo 3 capoverso 1. All’allegato 3 sono indicati i livelli Brix minimi
+per i succhi di frutta ottenuti da succo concentrato.
 2 Il succo concentrato, disidratato e diluito, destinato alla consegna diretta ai consu-
 
 matori, deve soddisfare i seguenti requisiti:
+a.
 
 8
 9
-
-a.
+10
 
 il succo di frutta concentrato deve essere concentrato almeno alla metà del
 volume del succo di frutta originale;
+
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+Introdotta dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4645).
+
+3
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
 
 b.
 
@@ -236,15 +254,7 @@ d.
 per il rimanente sono applicabili per analogia le disposizioni del capoverso
 1.
 
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-
-3
-
-817.022.111
 Art. 5
-
-Derrate alimentari e oggetti d'uso
 
 Denominazione specifica
 
@@ -255,7 +265,8 @@ permessa l’indicazione delle singole sorte di succhi di frutti in ordine decre
 quantità (p. es. «succo di arancia e di albicocca»).
 2 I succhi di mela e di pera o le loro mescolanze possono essere designati come
 
-«succo di frutti a granelli», «succo di frutti» oppure «sidro dolce».10
+«succo di frutti a granelli», «succo di frutti» oppure «sidro dolce».11
+
 3 Per i succhi di frutta ai quali sono state aggiunte sorte di zuccheri allo scopo di
 
 addolcirli, la denominazione specifica deve essere completata dalla menzione «zuccherato» o «con aggiunta di zucchero», seguita dall’indicazione della quantità massima delle sorte di zuccheri aggiunte.
@@ -271,8 +282,14 @@ Art. 6
 Ulteriore caratterizzazione
 
 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
-200511 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr)
+200512 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr)
 vanno aggiunti:
+
+11
+12
+
+4
+
 a.
 
 una menzione «contiene anidride carbonica» accanto alla denominazione
@@ -284,6 +301,13 @@ b.
 per il succo di frutta diluito, il tenore minimo di succo di frutta, di polpa di
 frutta oppure di una mescolanza di tali componenti, accanto alla denominazione specifica.
 
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+RS 817.022.21
+
+Bevande analcoliche
+
+817.022.111
+
 Sezione 2: Nettare di frutta
 Art. 7
 
@@ -293,30 +317,17 @@ Definizione
 
 mediante diluizione con acqua potabile di succo di frutta, succo di frutta concentrato, polpa di frutta, polpa di frutta concentrata o di una loro mescolanza con aggiunta
 di sorte di zuccheri.
+
 2 Per la fabbricazione sono ammessi i trattamenti e le sostanze secondo l’allegato
 
-1.12
-10
-11
-12
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-RS 817.022.21
-Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-
-Bevande analcoliche
-
+1.13
 Art. 8
-
-817.022.111
 
 Requisiti
 
 1 I prodotti finiti devono presentare, secondo la loro specie, i contenuti minimi di
 
-succo di frutta o di polpa di frutta di cui all’allegato 2.13
+succo di frutta o di polpa di frutta di cui all’allegato 2.14
 2 L’aggiunta di sorte di zuccheri è permessa fino al 20 per cento al massimo in
 
 massa del prodotto finito. Le sorte di zuccheri possono essere sostituite completamente con miele per il quale vale la stessa quantità massima.
@@ -324,7 +335,7 @@ massa del prodotto finito. Le sorte di zuccheri possono essere sostituite comple
 
 con aggiunta di succo di frutta o di polpa di frutta,. In tal caso la somma dei singoli
 quozienti (quota di succo di frutta e di polpa divisa per il tenore minimo del frutto
-corrispondente secondo l’all. 2) deve essere almeno 1.14
+corrispondente secondo l’all. 2) deve essere almeno 1.15
 4 L’aggiunta di anidride carbonica è permessa.
 
 Art. 9
@@ -337,7 +348,13 @@ Art. 10
 
 Ulteriore caratterizzazione
 
-Oltre alle indicazioni secondo l’articolo 2 OCDerr15 devono figurare:
+Oltre alle indicazioni secondo l’articolo 2 OCDerr16 devono figurare:
+
+13
+14
+15
+16
+
 a.
 
 una menzione come «contiene anidride carbonica» accanto alla denominazione specifica per i prodotti che contengono più di 2 g di anidride carbonica
@@ -347,8 +364,19 @@ b.
 
 il tenore minimo di componenti del frutto accanto alla denominazione specifica.
 
-Capitolo 3: Sciroppo, sciroppo di frutta e sciroppo d’acero16
-Art. 1117
+Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+RS 817.022.21
+
+5
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
+
+Capitolo 3: Sciroppo, sciroppo di frutta e sciroppo d’acero17
+Art. 1118
 
 Definizioni
 
@@ -357,46 +385,30 @@ Definizioni
 potabile, spezie, erbe, fiori commestibili, verdure, frutti o aromi con aggiunta di
 sorte di zuccheri. In sostituzione di spezie, erbe, verdure o frutti possono pure essere
 utilizzati i loro estratti.
-2 Lo sciroppo di granatina (granatina) è uno sciroppo aromatizzato essenzialmente
 
+2 Lo sciroppo di granatina (granatina) è uno sciroppo aromatizzato essenzialmente
 con il succo di frutti rossi, con vaniglia o suoi estratti ed eventualmente con succo di
 limone.
-13
-14
-15
-16
-17
-
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-RS 817.022.21
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-
-5
-
-817.022.111
-
-Derrate alimentari e oggetti d'uso
-
 3 Lo sciroppo di frutta è un prodotto liquido denso, preparato con succo di frutta o
 
 suoi concentrati con aggiunta di sorte di zuccheri, secondo il procedimento di solubilizzazione all’ebollizione o a freddo.
-4 Lo sciroppo d’acero è un succo ottenuto dalla linfa addensata dell’acero da zucchero (Acer saccharum) o di un’altra sorta idonea di acero.
 
+4 Lo sciroppo d’acero è un succo ottenuto dalla linfa addensata dell’acero da zucche-
+
+ro (Acer saccharum) o di un’altra sorta idonea di acero.
 Art. 12
 
 Requisiti
 
 1 La sostanza secca solubile dello sciroppo, dello sciroppo di frutta e dello sciroppo
 
-d’acero deve costituire almeno il 60 per cento della massa.18
+d’acero deve costituire almeno il 60 per cento della massa.19
+
 2 Lo sciroppo di frutta deve avere un tenore di succo di frutta pari ad almeno il
 
 30 per cento della massa.
-3 ...19
+
+3 ...20
 
 Art. 13
 
@@ -407,9 +419,33 @@ Denominazione specifica
 chiaramente dalla denominazione specifica (p. es. «sciroppo di frutta misto»). È
 ammessa l’indicazione delle singole specie di succhi di frutta in ordine decrescente
 di quantità (p. es. «sciroppo di arance-albicocche»).
+
 2 Allo sciroppo secondo l’articolo 11 capoverso 1 è applicabile per analogia il capo-
 
-verso 1.20
+verso 1.21
+
+17
+18
+19
+20
+21
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4975).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+
+Bevande analcoliche
+
+817.022.111
 
 Capitolo 4: Bevanda da tavola con succo di frutta
 Art. 14
@@ -426,28 +462,10 @@ Requisiti
 1 La parte di succo di frutta nel prodotto finito deve essere almeno del 10 per cento
 
 in massa.
-2 Le bevande da tavola preparate esclusivamente con succo di limone devono conte-
-
-nere nel prodotto finito almeno il 6 per cento in massa di succo di limone.
+2 Le bevande da tavola preparate esclusivamente con succo di limone devono contenere nel prodotto finito almeno il 6 per cento in massa di succo di limone.
 3 L’aggiunta di anidride carbonica è permessa.
-18
-19
-20
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4975).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-
-Bevande analcoliche
 
 Art. 16
-
-817.022.111
 
 Denominazione specifica
 
@@ -457,14 +475,18 @@ risultare chiaramente dalla denominazione specifica (p. es. «bevanda da tavola 
 succhi di frutti»). È anche permessa l’indicazione delle specie di succhi di frutti
 utilizzate in ordine decrescente di quantità (p. es. «bevanda da tavola con succo di
 arance e albicocche»).
-2 Se nella fabbricazione del prodotto è utilizzata acqua minerale naturale, nella
-denominazione specifica può essere menzionata l’origine dell’acqua minerale corrispondente. È vietato indicare l’analisi dettagliata dell’acqua minerale.
+2 Se
 
+nella fabbricazione del prodotto è utilizzata acqua minerale naturale, nella
+denominazione specifica può essere menzionata l’origine dell’acqua minerale corrispondente. È vietato indicare l’analisi dettagliata dell’acqua minerale.
 Art. 17
 
 Ulteriore caratterizzazione
 
-Le indicazioni secondo l’articolo 2 OCDerr21 vanno completate con:
+Le indicazioni secondo l’articolo 2 OCDerr22 vanno completate con:
+
+22
+
 a.
 
 l’indicazione della parte di succo di frutta nel prodotto finito, in per cento in
@@ -474,6 +496,14 @@ b.
 
 una menzione come «contiene anidride carbonica» accanto alla denominazione specifica per i prodotti che contengono più di 2 g di anidride carbonica
 per litro.
+
+RS 817.022.21
+
+7
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
 
 Capitolo 5: Gazosa
 Art. 18
@@ -490,6 +520,7 @@ Requisiti
 1 La gazosa con anidride carbonica deve contenere almeno 2 g di anidride carbonica
 
 per litro.
+
 2 Le gazose con caffeina non devono contenere più di 250 mg di caffeina per litro.
 3 Le gazose con chinina non devono contenere più di 80 mg di chinina per litro,
 
@@ -503,17 +534,6 @@ Denominazione specifica
 ne specifica si può indicare il tenore di succo di frutta (p. es. «gazosa con succo di
 limone»). Il tenore di succo di frutta nel prodotto finito va indicato in per cento in
 massa accanto alla denominazione specifica.
-
-21
-
-RS 817.022.21
-
-7
-
-817.022.111
-
-Derrate alimentari e oggetti d'uso
-
 2 Se la parte di succo è inferiore al 4 per cento in massa la denominazione specifica è
 
 per esempio «gazosa con aroma di limone»; in tal caso tutta la denominazione
@@ -525,7 +545,6 @@ tavola con succo di limone» o «con aroma di limone»); può essere menzionata
 l’origine dell’acqua minerale in questione. È vietato indicare l’analisi dettagliata
 dell’acqua minerale.
 4 Se il prodotto contiene diverse specie di succo di frutta o aromi, ciò deve risultare
-
 chiaramente dalla denominazione specifica (p. es. «gazosa con succhi di frutti»
 rispettivamente «gazosa con aromi di frutti»). È anche permessa l’indicazione delle
 singole specie di succhi di frutti o aromi in ordine decrescente di quantità (p. es.
@@ -537,8 +556,18 @@ Art. 21
 
 Ulteriore caratterizzazione
 
-Oltre alle indicazioni secondo l’articolo 2 OCDerr22 devono figurare:
-a.23 accanto alla denominazione specifica, una menzione come «contiene caffeina» per i prodotti con un tenore di caffeina superiore a 30mg/l oppure la
+Oltre alle indicazioni secondo l’articolo 2 OCDerr23 devono figurare:
+a.24 accanto alla denominazione specifica, una menzione come «contiene caffeina» per i prodotti con un tenore di caffeina superiore a 30mg/l oppure la
+23
+
+8
+
+RS 817.022.21
+
+Bevande analcoliche
+
+817.022.111
+
 menzione «con tenore di caffeina elevato», seguita dall’indicazione tra
 parentesi del tenore di caffeina in mg/100 ml, per i prodotti con un tenore di
 caffeina superiore a 150 mg/l; se il tenore di caffeina di una bevanda che
@@ -562,19 +591,6 @@ Definizione
 Le bevande da tavola con latte, siero di latte, scotta o altri prodotti di latte sono
 prodotti fabbricati diluendo latte fermentato o non fermentato, latte parzialmente
 scremato, latte magro, latticello, siero di latte o scotta con acqua potabile oppure
-22
-23
-
-8
-
-RS 817.022.21
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-
-Bevande analcoliche
-
-817.022.111
-
 acqua minerale naturale e con eventuale aggiunta di altri ingredienti come sorte di
 zuccheri, succo di frutta o estratti vegetali. Essi possono essere limpidi o torbidi.
 Art. 23
@@ -602,7 +618,21 @@ Art. 25
 
 Ulteriore caratterizzazione
 
-Oltre alle indicazioni secondo l’articolo 2 OCDerr24 devono figurare:
+Oltre alle indicazioni secondo l’articolo 2 OCDerr25 devono figurare:
+
+24
+25
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+RS 817.022.21
+
+9
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
+
 a.
 
 l’indicazione della parte dell’ingrediente di base impiegato nel prodotto finito, accanto alla denominazione specifica (p. es. «25% di scotta»);
@@ -630,16 +660,7 @@ Art. 27
 Requisiti
 
 Le polveri per la preparazione di bevande analcoliche possono contenere idrogencarbonato di potassio o di sodio per produrre anidride carbonica.
-24
-
-RS 817.022.21
-
-9
-
-817.022.111
 Art. 28
-
-Derrate alimentari e oggetti d'uso
 
 Denominazione specifica
 
@@ -657,15 +678,23 @@ alla consegna ai consumatori.
 2 Succo di verdura è anche il succo ottenuto da succo concentrato puro o da polpa di
 
 verdura, che è stato ricostituito nel contenuto originale con acqua potabile.
-3 La polpa di verdura è un prodotto non fermentato ma fermentescibile o che ha
 
+3 La polpa di verdura è un prodotto non fermentato ma fermentescibile o che ha
 subito una fermentazione acidolattica, ottenuto mediante setacciatura della parte
 commestibile della verdura, senza separazione del succo.
 4 Il succo di verdura concentrato è un succo di verdura al quale è stata sottratta acqua
 per via fisica.
+
+10
+
+Bevande analcoliche
+
+817.022.111
+
 5 Il succo di verdura essiccato è un succo di verdura al quale è stata sottratta per via
 
 fisica praticamente tutta l’acqua.
+
 6 Il succo di verdura diluito è una bevanda ottenuta mediante diluizione di succo di
 
 verdura o di concentrato di succo di verdura con acqua potabile e resa conservabile
@@ -675,8 +704,6 @@ Art. 30
 Requisiti
 
 1 Il succo di verdura deve soddisfare i seguenti requisiti:
-
-10
 
 a.
 
@@ -700,11 +727,7 @@ d.
 
 la miscelazione di diversi succhi di verdura è permessa;
 
-Bevande analcoliche
-
 e.
-
-817.022.111
 
 sono permessi come ingredienti:
 1. sale commestibile
@@ -737,7 +760,12 @@ d.
 
 sono applicabili per analogia le disposizioni del capoverso 1 lettere d ed e.
 
+11
+
+817.022.111
 Art. 31
+
+Derrate alimentari e oggetti d’uso
 
 Denominazione specifica
 
@@ -746,6 +774,7 @@ Denominazione specifica
 caratterizzati come tali nella denominazione specifica (p. es. come «succo di carote
 da fermentazione acidolattica» o «concentrato di succo di carote da fermentazione
 acidolattica»).
+
 2 Se un succo di verdura contiene diverse specie di succhi di verdura, ciò deve
 
 risultare evidente dalla denominazione specifica (p. es. «cocktail di succhi di verdura»). È permessa l’indicazione delle specie di verdure impiegate in ordine decrescente di quantità.
@@ -753,6 +782,7 @@ risultare evidente dalla denominazione specifica (p. es. «cocktail di succhi di
 
 lettera e, la denominazione specifica deve essere completata, ad esempio con
 l’indicazione «con aggiunta di zucchero» oppure «zuccherato».
+
 4 Le disposizioni dei capoversi 1–3 sono applicabili per analogia alle miscele di
 
 succhi di verdura e di succhi di frutta.
@@ -760,23 +790,13 @@ Art. 32
 
 Ulteriore caratterizzazione
 
-1 Oltre alle indicazioni secondo l’articolo 2 OCDerr25 devono figurare:
+1 Oltre alle indicazioni secondo l’articolo 2 OCDerr26 devono figurare:
 
 a.
-
-25
 
 per il concentrato di succo di verdura: quante parti di acqua devono essere
 aggiunte al concentrato per ottenere la densità originale del succo di verdura
 corrispondente; per i concentrati di pomodoro questa indicazione può essere
-RS 817.022.21
-
-11
-
-817.022.111
-
-Derrate alimentari e oggetti d'uso
-
 sostituita dalla menzione del tenore minimo della sostanza secca derivante
 dal pomodoro in per cento in massa oppure dalle seguenti indicazioni:
 1. «semplice concentrato»
@@ -785,15 +805,18 @@ sostanza secca
 2. «doppio concentrato»
 per almeno il 24 per cento in massa di
 sostanza secca
-per almeno il 36 per cento in massa di
 3. «triplo concentrato»
+per almeno il 36 per cento in massa di
 sostanza secca ;
+
 b.
 
 per il succo di verdura diluito: l’indicazione della parte di succo di verdura
 nel prodotto finito, in per cento in massa, accanto alla denominazione specifica.
 
-2 La polpa di pomodoro concentrata può essere designata come «purea di pomodoro» o «concentrato di pomodoro».
+2 La polpa di pomodoro concentrata può essere designata come «purea di pomodo-
+
+ro» o «concentrato di pomodoro».
 
 Capitolo 9: Bevande istantanee e bevande pronte
 Art. 33
@@ -803,8 +826,19 @@ Definizione
 1 Le bevande istantanee e le bevande pronte (p. es. «ice-tea», «bevanda rinfrescante
 
 con estratto di tè») sono bevande pronte alla preparazione o al consumo, a base di
+
+26
+
+12
+
+RS 817.022.21
+
+Bevande analcoliche
+
+817.022.111
+
 ingredienti quali il caffè, i surrogati di caffè, il tè, le erbe, i frutti, il guaranà oppure
-di loro estratti o concentrati.26
+di loro estratti o concentrati.27
 2 Esse possono contenere ingredienti come sorte di zuccheri, maltodestrina, latte in
 
 polvere o anidride carbonica.
@@ -812,7 +846,7 @@ Art. 34
 
 Caratterizzazione
 
-1 Oltre alle indicazioni ai sensi dell’articolo 2 OCDerr27 devono figurare:28
+1 Oltre alle indicazioni ai sensi dell’articolo 2 OCDerr28 devono figurare:29
 
 a.
 
@@ -823,35 +857,16 @@ b.
 
 una menzione come «contiene anidride carbonica» accanto alla denominazione specifica se il prodotto contiene più di 2 g per litro di anidride carbonica;
 
-c.29 accanto alla denominazione specifica, una menzione come «contiene caffeina» per i prodotti con un tenore di caffeina superiore a 30mg/l oppure la
+c.30 accanto alla denominazione specifica, una menzione come «contiene caffeina» per i prodotti con un tenore di caffeina superiore a 30mg/l oppure la
 menzione «con tenore di caffeina elevato», seguita dall’indicazione tra
 parentesi del tenore di caffeina in mg/100 ml, per i prodotti con un tenore di
-26
-27
-28
-29
-
-12
-
-Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
-(RU 2009 2023).
-RS 817.022.21
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-
-Bevande analcoliche
-
-817.022.111
-
 caffeina superiore a 150 mg/l; sono esclusi i prodotti che menzionano nella
 denominazione specifica la presenza di caffè o tè.
-2 ..30
+2 ..31
 
 Capitolo 10:
 Vermut analcolico, aperitivo analcolico. bitter analcolico, sidro
-analcolico, birra senz’alcol, vino analcolico, spumante analcolico31
+analcolico, birra senz’alcol, vino analcolico, spumante analcolico32
 Sezione 1: Vermut analcolico
 Art. 35
 
@@ -864,11 +879,35 @@ Art. 36
 Requisiti
 
 L’estratto senza zuccheri deve essere di almeno 10 g per litro.
+27
+28
+29
+30
+31
+32
 
-Sezione 2: 32 ...
+Nuovo testo giusta il n. I dell’O del DFI dell’11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2023).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4975). Abrogato dal
+n. I dell’O del DFI dell’11 mag. 2009, con effetto dal 25 mag. 2009 (RU 2009 2023).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+
+13
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
+
+Sezione 2: 33 ...
 Art. 37 a 40
 
-Sezione 3: 33 Aperitivo analcolico, bitter analcolico
+Sezione 3: 34 Aperitivo analcolico, bitter analcolico
 Art. 41
 
 Definizioni
@@ -876,6 +915,7 @@ Definizioni
 1 L’aperitivo analcolico è una bevanda fabbricata con acqua potabile ed estratti di
 
 piante aromatiche o aromi.
+
 2 Il bitter analcolico è una bevanda secondo il capoverso 1 con un sapore amaro.
 
 Art. 42
@@ -885,27 +925,10 @@ Requisiti
 1 L’aperitivo analcolico e il bitter analcolico possono contenere ingredienti quali
 
 sorte di zuccheri, miele o vino analcolico.
+
 2 L’estratto senza zuccheri deve essere di almeno 10 g per litro.
-30
-31
-32
-33
 
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4975). Abrogato dal
-n. I dell'O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009 (RU 2009 2023).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4975).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-
-13
-
-817.022.111
 Art. 42a
-
-Derrate alimentari e oggetti d'uso
 
 Denominazioni specifiche
 
@@ -920,8 +943,25 @@ senz’alcol».
 quantità superiore a 2 g per litro, accanto alla denominazione specifica deve figurare
 una menzione come «contiene anidride carbonica».
 
-Sezione 4: 34 ...
+Sezione 4: 35 ...
 Art. 43 a 46
+
+33
+34
+35
+
+14
+
+Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4975).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4975).
+
+Bevande analcoliche
+
+817.022.111
 
 Sezione 5: Sidro analcolico
 Art. 47
@@ -954,17 +994,6 @@ Se la bevanda è stata addizionata di più di 2 g/l di anidride carbonica, accan
 denominazione specifica deve figurare una menzione come «contiene anidride
 carbonica».
 
-34
-
-14
-
-Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4975).
-
-Bevande analcoliche
-
-817.022.111
-
 Sezione 6: Birra senz’alcool
 Art. 51
 
@@ -981,15 +1010,24 @@ Requisiti
 centrato.
 2 Alla birra senz’alcool sono applicabili per analogia i requisiti dell’articolo 41
 
-dell’ordinanza del DFI del 23 novembre 200535 sulle bevande alcoliche.
+dell’ordinanza del DFI del 23 novembre 200536 sulle bevande alcoliche.
 Art. 53
 
 Denominazione specifica
 
 La denominazione specifica è «birra analcolica», «birra senz’alcool» oppure «birra
 dealcolizzata».
+36
 
-Sezione 7:36 Vino analcolico, spumante analcolico
+RS 817.022.110
+
+15
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
+
+Sezione 7:37 Vino analcolico, spumante analcolico
 Art. 53a
 
 Definizione
@@ -1004,33 +1042,21 @@ Requisiti
 1 Il vino analcolico può essere addizionato con anidride carbonica. Lo spumante
 
 analcolico deve avere un tenore di anidride carbonica almeno pari a 4 g per litro.
+
 2 L’aggiunta di mosto d’uva, mosto d’uva concentrato rettificato o saccarosio è
 
 ammessa.
+
 3 Le componenti volatili che risultano durante la dealcolizzazione possono essere
 
 nuovamente aggiunte al vino analcolico nella medesima quantità in cui erano state
 sottratte.
+
 4 Per il resto, al vino e allo spumante analcolici sono applicabili per analogia i requi-
 
-siti posti al vino secondo l’articolo 6 dell’ordinanza del DFI del 23 novembre 200537
+siti posti al vino secondo l’articolo 6 dell’ordinanza del DFI del 23 novembre 200538
 sulle bevande alcoliche.
-
-35
-36
-37
-
-RS 817.022.110
-Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
-RS 817.022.110
-
-15
-
-817.022.111
 Art. 53c
-
-Derrate alimentari e oggetti d'uso
 
 Caratterizzazione
 
@@ -1049,6 +1075,19 @@ essere dichiarata.
 
 superiore a 2 g per litro, accanto alla denominazione specifica deve figurare una
 menzione come «contiene anidride carbonica».
+
+37
+38
+
+16
+
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4975).
+RS 817.022.110
+
+Bevande analcoliche
+
+817.022.111
 
 Capitolo 11: Caffè, surrogati di caffè
 Sezione 1: Caffè crudo
@@ -1084,15 +1123,10 @@ Requisiti
 1 Il caffè torrefatto non deve contenere più dell’1 per cento in massa di semi carbo-
 
 nizzati e più del 5 per cento in massa di acqua.
+
 2 Il caffè torrefatto deve, riferito alla sostanza secca, dare almeno il 22 per cento in
 
 massa di estratto idrosolubile.
-
-16
-
-Bevande analcoliche
-
-817.022.111
 
 Sezione 3: Caffè decaffeinato
 Art. 58
@@ -1114,8 +1148,12 @@ quantitativi sottratti.
 a.
 
 13 per cento in massa per il caffè crudo senza caffeina;
+17
 
+817.022.111
 b.
+
+Derrate alimentari e oggetti d’uso
 
 5 per cento in massa per il caffè torrefatto senza caffeina.
 
@@ -1147,13 +1185,7 @@ Definizione
 L’estratto di caffè (estratto di caffè solubile, caffè solubile, caffè istantaneo) è il
 prodotto, più o meno concentrato, ottenuto unicamente mediante estrazione acquosa
 del caffè torrefatto.
-
-17
-
-817.022.111
 Art. 63
-
-Derrate alimentari e oggetti d'uso
 
 Requisiti
 
@@ -1179,11 +1211,18 @@ per l’estratto di caffè liquido: 15–55 per cento.
 4 L’estratto di caffè in forma solida o in pasta non deve contenere sostanze diverse
 
 da quelle provenienti dalla sua estrazione.
+
 5 L’estratto di caffè liquido può contenere sorte di zuccheri, caramellizzate o meno,
 
 fino a un massimo del 12 per cento in massa.
-6 L’estratto di caffè senza caffeina non deve contenere più dello 0,3 per cento in
 
+18
+
+Bevande analcoliche
+
+817.022.111
+
+6 L’estratto di caffè senza caffeina non deve contenere più dello 0,3 per cento in
 massa di caffeina, riferito alla sostanza secca.
 7 Agli estratti di caffè trattato sono applicabili per analogia gli articoli 60 e 61.
 
@@ -1215,12 +1254,6 @@ Requisiti
 
 1 Il tenore di sostanza secca proveniente dalla cicoria deve essere:
 
-18
-
-Bevande analcoliche
-
-817.022.111
-
 a.
 
 per l’estratto di cicoria in forma solida (polvere, tavolette ecc.): almeno 95
@@ -1245,6 +1278,12 @@ per cento in massa.
 massa.
 5 Sono vietati i procedimenti di idrolisi con aggiunta di acidi o di basi.
 
+19
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
+
 Sezione 8: Estratto di altri surrogati di caffè
 Art. 68
 
@@ -1260,6 +1299,7 @@ Requisiti
 1 L’estratto in forma solida deve avere un tenore di sostanza secca almeno del 95 per
 
 cento in massa.
+
 2 Sono vietati i procedimenti di idrolisi con aggiunta di acidi o di basi.
 
 Sezione 9: Caratterizzazione
@@ -1278,18 +1318,18 @@ b.
 
 per l’estratto di cicoria liquido, il cui contenuto di sostanza secca proveniente dalla cicoria è superiore al 45 per cento in massa.
 
-19
-
-817.022.111
 Art. 71
-
-Derrate alimentari e oggetti d'uso
 
 Ulteriore caratterizzazione
 
-1 Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 2 OCDerr38
+1 Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 2 OCDerr39
 
 devono essere completate con:
+
+39
+
+20
+
 a.
 
 la menzione «decaffeinato» o «senza caffeina» per i corrispondenti estratti;
@@ -1311,6 +1351,12 @@ aggiunta di zucchero» se lo zucchero è stato aggiunto alla materia prima
 dopo la torrefazione; se sono impiegate altre sorte di zuccheri invece dello
 zucchero, esse devono essere menzionate.
 
+RS 817.022.21
+
+Bevande analcoliche
+
+817.022.111
+
 2 Per le miscele di caffè con surrogati di caffè nonché per le miscele di estratti di
 
 caffè con estratti di surrogati di caffè, il tenore di caffè nella miscela di partenza
@@ -1331,22 +1377,13 @@ Requisiti
 1 A seconda della sua provenienza, il tè può contenere quantità più o meno rilevanti
 
 di parti di gambi
+
 2 Il tenore di acqua del tè non deve superare il 12 per cento in massa.
 
 Sezione 2: Tè decaffeinato
 Art. 74
 Il tè decaffeinato o tè senza caffeina è tè con un tenore di caffeina non superiore allo
 0,1 per cento in massa.
-
-38
-
-20
-
-RS 817.022.21
-
-Bevande analcoliche
-
-817.022.111
 
 Sezione 3: Mate
 Art. 75
@@ -1369,6 +1406,12 @@ Mate torrefatto
 
 Il mate torrefatto deve corrispondere ai requisiti del mate.
 
+21
+
+817.022.111
+
+Derrate alimentari e oggetti d’uso
+
 Sezione 4: Tè di erbe, tè di frutti
 Art. 78
 
@@ -1385,24 +1428,15 @@ Requisiti
 
 cucina o alle spezie, unicamente erbe non velenose e che non presentano un effetto
 farmacologico prevalente.
+
 2 Per la preparazione di tè di frutti si possono usare unicamente i frutti menzionati
 
-all’articolo 2 dell’ordinanza del DFI del 23 novembre 200539 sulla frutta, la verdura
+all’articolo 2 dell’ordinanza del DFI del 23 novembre 200540 sulla frutta, la verdura
 e i prodotti con esse fabbricati. Invece dei frutti interi possono essere usate anche
 parti di essi (p. es. la buccia).
 3 Sono autorizzate le mescolanze di tè di erbe, tè di frutti e tè nero. È permessa la
 
 colorazione con succhi di frutta e di verdura oppure con i loro concentrati.
-
-39
-
-RS 817.022.107
-
-21
-
-817.022.111
-
-Derrate alimentari e oggetti d'uso
 
 Sezione 5: Caratterizzazione
 Art. 80
@@ -1410,10 +1444,11 @@ Art. 80
 
 di frutti, ciò deve risultare evidente dalla denominazione specifica (p. es. «miscela di
 tè di erbe»). È ammessa l’indicazione delle singole specie di piante in ordine decrescente di quantità (p. es. «tè di menta, melissa e buccia di mela»).
+
 2 Per il tè nero, il tè di erbe o il tè di frutti aromatizzato, la denominazione specifica
 
 è «tè aromatizzato (di erbe o di frutti)» oppure «tè (di erbe o di frutti) aromatizzato».
-3 ...40
+3 ...41
 
 Capitolo 13: Guaranà
 Art. 81
@@ -1423,7 +1458,21 @@ Definizione
 Per guaranà si intende il seme della liana Paullinia cupana var. sorbilis con un
 contenuto di caffeina almeno del 3 per cento in massa. Esso può essere sbucciato ed
 essiccato, nonché torrefatto o macinato.
+
+40
+41
+
+22
+
+RS 817.022.107
+Abrogato dal n. I dell’O del DFI dell’11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 2023).
+
+Bevande analcoliche
+
 Art. 82
+
+817.022.111
 
 Requisiti
 
@@ -1436,30 +1485,20 @@ Caratterizzazione
 1 Accanto alla denominazione specifica deve figurare la menzione «contiene caffei-
 
 na” e va indicato il tenore di caffeina in mg per 100 g.
+
 2 Per le derrate alimentari che contengono guaranà (p. es. gomme da masticare,
 
 dolciumi, barrette, bevande) deve essere apposta la menzione «contiene caffeina» se
 il tenore di caffeina è superiore a 30 mg per razione giornaliera.
 
-40
-
-22
-
-Abrogato dal n. I dell'O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
-(RU 2009 2023).
-
-Bevande analcoliche
-
-817.022.111
-
-Capitolo 13a:41 Bevanda di soia e bevanda di cereali
-Art. 83a42
+Capitolo 13a:42 Bevanda di soia e bevanda di cereali
+Art. 83a43
 
 Bevanda di soia
 
 La bevanda di soia («sojadrink») è l’estratto acquoso dei fagioli di soia ammollati e
 macinati che viene filtrato o decantato e cotto. La bevanda di soia può essere acidificata con adeguati microorganismi innocui per la salute, eventualmente con
-l’aggiunta di sorte di zuccheri come substrato di fermentazione.43
+l’aggiunta di sorte di zuccheri come substrato di fermentazione.44
 Art. 83b
 
 Bevanda di cereali
@@ -1467,23 +1506,13 @@ Bevanda di cereali
 1 La bevanda di cereali è fabbricata con acqua e prodotti di macinazione, con o senza
 
 saccarificazione enzimatica, in cui gli enzimi sono disattivati prima della commercializzazione. Essa può essere filtrata o decantata e può contenere ulteriori ingredienti come olio commestibile, sale commestibile, maltodestrine e amido. La bevanda di cereali può essere acidificata con adeguati microorganismi innocui per la
-salute.44
+salute.45
 2 La denominazione specifica è «bevanda di x», «bevanda di cereali a base di x» o
 
 «bevanda a base di x», dove x sta per la sorta di cereale. Se una bevanda di cereali è
 prodotta con numerose sorte di cereali, le sorte di cereali utilizzate possono essere
 indicate in successione discendente a seconda della quantità presente (p. es. «bevanda di riso e avena» o «bevanda di cereali a base di riso e avena»).
 
-Capitolo 14: Adeguamento dell’allegato
-Art. 8445
-L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati della presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei
-più importanti partner commerciali della Svizzera.
-
-Capitolo 15: Entrata in vigore
-Art. 85
-La presente ordinanza entra in vigore il 1° gennaio 2006.
-
-41
 42
 43
 44
@@ -1492,24 +1521,30 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4975).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-Nuovo testo del per. giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal
+Nuovo testo del per. giusta il n. I dell’O del DFI dell’11 mag. 2009, in vigore dal
 25 mag. 2009 (RU 2009 2023).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
-Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6043).
 
 23
 
 817.022.111
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
-Disposizione finale della modifica del 15 novembre 200646
+Capitolo 14: Adeguamento dell’allegato
+Art. 8446
+L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati della presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei
+più importanti partner commerciali della Svizzera.
+
+Capitolo 15: Entrata in vigore
+Art. 85
+La presente ordinanza entra in vigore il 1° gennaio 2006.
+Disposizione finale della modifica del 15 novembre 200647
 Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
 importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 dicembre
 2007. Esse possono essere consegnate ai consumatori sino a esaurimento delle
 scorte.
-Disposizione transitoria della modifica del 7 marzo 200847
+Disposizione transitoria della modifica del 7 marzo 200848
 Le derrate alimentari interessate dalle modifiche del 7 marzo 2008 della presente
 ordinanza possono essere importate, fabbricate e caratterizzate sino al 31 marzo
 2009 secondo il diritto anteriore. Possono essere consegnate ai consumatori fino a
@@ -1517,16 +1552,19 @@ esaurimento delle scorte.
 
 46
 47
+48
 
 24
 
+Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6043).
 RU 2006 4975
 RU 2008 1021
 
 Bevande analcoliche
 
 817.022.111
-Allegato 148
+Allegato 149
 (art. 3a)
 
 Trattamenti e sostanze ammessi
@@ -1586,7 +1624,7 @@ carboni,
 coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite,
 diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone,
 polistirene), conformi al regolamento (CE) n. 1935/2004, del 27 ottobre
-200449, riguardante i materiali e gli oggetti destinati a venire a contatto con i
+200450, riguardante i materiali e gli oggetti destinati a venire a contatto con i
 prodotti alimentari,
 
 10. coadiuvanti di assorbimento chimicamente inerti conformi al regolamento
@@ -1595,8 +1633,8 @@ destinati a venire a contatto con i prodotti alimentari, utilizzati per ridurre 
 tenore di limonoidi e naringina del succo di agrumi senza incidere in modo
 rilevante sul tenore di glucosidi dei limonoidi, acido, zuccheri (compresi gli
 oligosaccaridi) o minerali.
-48
 49
+50
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
 GU L 338/4 del 13.11.2004, pag. 4; il testo di questo regolamento può essere consultato o
@@ -1606,83 +1644,109 @@ ordinato contro fattura presso l’Ufficio federale della sanità pubblica, 3003
 
 817.022.111
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
-Allegato 250
+Allegato 251
 (art. 8 cpv. 1 e 3)
 
 Contenuti minimi di succo di frutta o polpa di frutta
 nel nettare di frutta
 1
 
-Frutti con succo acido non idoneo al consumo immediato:
-Per cento in massa (rif. al prodotto finito)
+Frutta con succo acido non idoneo al consumo immediato:
+Nome comune
 
-Frutto della passione (Passiflora edulis)
-Arance di Quito (Solanum quitoense)
-Ribes nero (Ribes nigrum)
-Ribes bianco (Ribes rubrum)
-Ribes rosso (Ribes rubrum)
-Uvaspina (Ribes uva-crispa)
-Olivello (Hippophaé elaeguacae,
-Hippophae ramnoides)
-Prugnolo (Prunus spinosa)
-Susine (Prunus domestica)
-Prugne (Prunus domestica)
-Sorbolo (Sorbus aucuparia)
-Rosa canina (frutti della Rosa sp.)
-Amarasche (Prunus cerasus)
+Nome botanico
+
+Per cento in
+massa (rif.
+al prodotto
+finito)
+
+Frutti di passiflora
+Morelle di Quito
+Ribes neri
+Ribes bianchi
+Ribes rossi
+Uva spina
+Frutti di olivello spinoso
+Prugnole
+Susine
+Prugne
+Sorbe
+
+Passiflora edulis Sims
+Solanum quitoense Lam.
+Ribes nigrum L.
+Ribes rubrum L.
+Ribes rubrum L.
+Ribes uva-crispa L.
+Hippophaë rhamnoides L.
+Prunus spinosa L.
+Prunus domestica L.
+Prunus domestica L.
+Sorbus aucuparia L., syn.
+Pyrus aucuparia (L.) Gaertn.
+Rosa canina L.
+Prunus cerasus L.
+
+25
+25
+25
+25
+25
+30
+25
+30
+30
+30
+30
+
+Cinorrodi
+Marasche
 Altre ciliegie
-Mirtilli (Vaccinium myrtillus, Vaccinium
-corymbosum, Vaccinium angustifolium)
-Mirtilli rossi (Vaccinium macrocarpon,
-Vaccinium oxycoccos)
-Mirtilli rossi (Vaccinium vitis-idaea.)
-Sambuco (Sambucus nigra, Sambucus
-canadensis)
-Lamponi (Rubus idaeus, Rubus strigosus)
-Albicocche (Prunus armeniaca)
-Fragole (Fragaria x ananassa, Fragaria
-chiloensis x Fragaria virginia)
-More (Rubus sect. Rubus)
-Cotogne (Cydonnia oblonga)
-Limoni (Citrus limon, Citrus limonum) e
-limette (Citrus aurantiifolia)
-Altri frutti di questa categoria
+Mirtilli
+Bacche di sambuco
+Lamponi
+Albicocche
+Fragole
+More
+Mirtilli rossi
+Cotogne
+Limoni e limette
+Altra frutta di questa categoria
 
-50
+51
 
 26
 
-25
-25
-25
-25
-25
-30
-25
-30
-30
-30
-30
 40
 35
 40
+Vaccinium myrtillus L., Vacci- 40
+nium corymbosum L., Vaccinium angustifolium Aiton
+Sambucus nigra L.
+50
+Rubus idaeus L.
 40
+Prunus armeniaca L.
+40
+Fragaria x ananassa Duch.
+40
+40
+Rubus fruticosus L.agg., syn.
+Rubus sect. Rubus
 30
-25
-50
-40
-40
-40
-40
+Cydonnia oblonga Mill.
 50
 25
+Citrus limon (L.)Burm.f. e
+Citrus aurantiifolia (Christm. et
+Panz.) Swingle
 25
 
-Originario All. Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 7 mar. 2008 (RU 2008
-1021). Aggiornato dal n. II dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6043).
+Originario all. Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010, in vigore
+dal 1° nov. 2010 (RU 2010 4645).
 
 817.022.111
 
@@ -1690,61 +1754,186 @@ Bevande analcoliche
 
 2
 
-Frutti con bassa acidità o molta polpa oppure frutti molto aromatici con
+Frutta con bassa acidità o molta polpa oppure frutti molto aromatici con
 succo non idoneo al consumo immediato:
-Per cento in massa (rif. al prodotto finito)
+Nome comune
 
-Mango (Mangifera indica)
+Nome botanico
+
+Per cento in
+massa (rif.
+al prodotto
+finito)
+
+Manghi
+Banane
+Guaiave
+Papaie
+Litchi
+Azzeruoli
+Crossoli
+Cachirmani o cuori di bue
+Cherimolie
+Melagrane
+Anacardi o noci di acagiù
+Frutti di caja
+Frutti di imbu
+
+Mangifera indica L.
+Musa sp.
+Psidium guajava L.
+Carica papaya L.
+Litchi chinensis Sonn.
+Malpighia sp
+Annona muricata L.
+Annona reticulata L.
+Annona cherimola Mill.
+Punica granatum L.
+Anacardium occidentale L.
+Spondias purpurea L.
+Spondias tuberosa Arruda ex
+H.Kost.
+
 25
-Banane (Musa acuminata, Musa paradisiaca) 25
-Guaiava (Psidium guajava)
 25
-Papaia (Carica papaya)
 25
-Litchi (Litchi chinensis)
 25
-Azzeruolo (Malpighia sp)
 25
-Annona aculeata (Annona muricata)
 25
-Annona reticolata (Annona reticulata)
 25
-Cherimoya (Annona cherimola)
 25
-Melagrana (Punica granatum)
 25
-Mela di acagiù (Anacardium occidentale)
 25
-Susine mombin rosse (Spondias purpurea)
 25
-Umbu (Spondias tuberosa)
 25
-Altri frutti di questa categoria
 25
+
+Altra frutta di questa categoria
 
 3
 
-Frutti con succo idoneo al consumo immediato
-Per cento in massa (rif. al prodotto finito)
+25
 
-Mele (Malus domestica)
-Pere (Pyrus communis)
-Pesche (Prunus persica var. persica)
-Agrumi, eccetto limoni e limette
-Ananas (Ananas comosus, Ananas sativis)
-Altri frutti di questa categoria
+Frutta con succo idoneo al consumo immediato:
+Nome comune
 
+Nome botanico
+
+Per cento in
+massa (rif.
+al prodotto
+finito)
+
+Mele
+Pere
+Pesche
+
+Malus domestica Borkh.
 50
+Pyrus communis L.
 50
+Prunus persica (L.) Batsch var. 50
+persica
+Agrumi, esclusi limoni e limette
 50
+Ananas
+Ananas comosus (L.) Merr.
 50
-50
+Altra frutta di questa categoria
 50
 
 27
 
 817.022.111
 
+Derrate alimentari e oggetti d’uso
+
+Allegato 352
+(art. 4 cpv. 1 lett. i)
+
+Brix minimi per i succhi di frutta ottenuti da succo concentrato
+Nome comune
+
+Nome botanico
+
+Valori Brix minimi per
+succo di frutta ricomposto e per purea di
+frutta ricomposta
+
+Mele (*)
+Albicocche (**)
+Banane (**)
+Ribes neri (*)
+Uva (*)
+
+Malus domestica Borkh.
+Prunus armeniaca L.
+Musa sp.
+Ribes nigrum L.
+Vitis vinifera L. oder deren Hybride
+Vitis labrusca L. oder deren Hybride
+Citrus x paradisi Macfad.
+Psidium guajava L.
+Citrus limon (L.)Burm.f.
+Mangifera indica L.
+Citrus sinensis (L.) Osbeck
+Passiflora edulis Sims
+Prunus persica (L.) Batsch var. persica
+Pyrus communis L.
+Ananas comosus (L.) Merr.
+Rubus idaeus L.
+Prunus cerasus L.
+Fragaria x ananassa Duch.
+Citrus reticulata Blanco
+
+11,2
+11,2
+21,0
+11,6
+15,9
+
+Pompelmi (*)
+Guaiave (**)
+Limoni (*)
+Manghi (**)
+Arance (*)
+Frutti di passiflora (*)
+Pesche (**)
+Pere (**)
+Ananas (*)
+Lamponi (*)
+Amarene (*)
+Fragole (*)
+Mandarini (*)
+
+10,0
+9,5
+8,0
+15,0
+11,2
+13,5
+10,0
+11,9
+12,8
+7,0
+13,5
+7,0
+11,2
+
+1 Se un succo a base di succo concentrato è ottenuto da un frutto non menzionato nell’elenco
+
+che precede, il livello Brix minimo del succo ricomposto è quello del succo estratto dal frutto
+utilizzato per ottenere il succo concentrato.
+2 Per i prodotti contrassegnati da un asterisco (*), che sono prodotti come succo, viene determinata una densità relativa minima rispetto all’acqua a 20/20 °C.
+3 Per i prodotti contrassegnati da due asterischi (**), che sono prodotti come purea, viene
+determinato solo un valore Brix minimo non corretto (senza correzione dell’acidità).
+4 Per quanto riguarda i ribes neri, le guaiave, i manghi e i frutti di passiflora, i valori Brix
+minimi si applicano solo al succo di frutta ricomposto e alla purea di frutta ricomposta prodotti
+in Svizzera.
+
+52
+
 28
 
-Derrate alimentari e oggetti d'uso
+Introdotto dal n. II cpv. 2 dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4645).
