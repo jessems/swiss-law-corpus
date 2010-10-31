@@ -4,19 +4,18 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les confitures et produits similaires"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20090525-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFI
 sur les fruits, les légumes, les confitures
 et produits similaires1
-du 23 novembre 2005 (Etat le 25
 
 817.022.107
 
-mai 2009)
+du 23 novembre 2005 (Etat le 1er novembre 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -121,10 +120,9 @@ e.
 
 les fruits exotiques: ananas, bananes, dattes, figues, avocats, etc.;
 
-f.
+f.3
 
-les fruits à coque: châtaignes, arachides, noisettes, noix de coco, amandes,
-noix du Brésil, pistaches, noix, etc.
+les fruits à coque: châtaignes, noisettes, noix de coco, amandes, noix du Brésil, pistaches, noix, etc.
 
 Art. 3
 
@@ -141,6 +139,7 @@ séchage et à d’autres modes de conservation ou d’utilisation. Ils peuvent 
 des défauts extérieurs, être incomplètement mûrs ou légèrement trop mûrs, légèrement atteints dans leur fraîcheur ou leur durabilité, légèrement ratatinés et amoindris
 dans leur valeur intrinsèque par un stockage inadéquat ou de trop longue durée, ou
 encore par le transport.
+
 3 Les fruits provenant de culture écologique peuvent présenter des défauts extérieurs
 
 minimes. Les exigences fixées aux al. 1 et 2 sont applicables par analogie.
@@ -162,18 +161,25 @@ Définition
 1 Les légumes sont des plantes ou des parties de plantes destinées à l’alimentation
 
 humaine.
-2 On distingue:
 
-a.
+3
 
 2
 
-les légumes-tubercules et les légumes-racines: pommes de terre, carottes,
-céleris-raves, betteraves rouges, scorsonères, choux-raves, radis, raifort, etc.;
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
 
 Fruits, légumes, confitures et produits similaires
 
 817.022.107
+
+2 On distingue:
+
+a.
+
+les légumes-tubercules et les légumes-racines: pommes de terre, carottes,
+céleris-raves, betteraves rouges, scorsonères, choux-raves, radis, raifort, etc.;
 
 b.
 
@@ -190,10 +196,8 @@ d.
 les légumes-fruits: concombres, tomates, courgettes, aubergines, melons,
 etc.;
 
-e.
-
-les légumineuses: haricots, petits pois, pois mange-tout, soja, lentilles, etc.;
-
+e.4 les légumineuses (fraîches): haricots, petits pois, arachides, pois mange-tout,
+soja, lentilles, etc.;
 f.
 
 les légumes-bulbes: oignons de toutes variétés, ail, etc.;
@@ -205,12 +209,20 @@ chicorée pain de sucre, etc.;
 
 h.
 
-les fines herbes.
+les fines herbes;
+
+i.5
+
+les légumes-fleurs: artichauts, choux-fleurs, brocolis, etc.
 
 3 Font également partie des légumes les algues (vertes, brunes, rouges) habituelle-
 
 ment préparées comme des légumes ou consommées en tant que telles, à l’exception
-des micro-algues telles que Spirulina ou chlorella et des algues rouges calcaires.3
+des micro-algues telles que Spirulina ou chlorella et des algues rouges calcaires.6
+4 Font également partie des légumes les pousses vertes comestibles des graines
+
+germées de céréales, de légumineuses et d’autres plantes lorsque ces pousses sont
+consommées crues ou cuites comme fines herbes ou salades. 7
 Art. 6
 
 Exigences
@@ -232,13 +244,38 @@ bien égouttés s’ils ont été lavés.
 2 Les pommes de terre remises au consommateur doivent appartenir à une variété
 
 déterminée et être exemptes le plus possible de terre adhérente.
+4
+
+5
+
+6
+7
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduite par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4945). Nouvelle teneur
+selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1007).
+Introduit par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+
+3
+
+817.022.107
+
+Denrées alimentaires et objets usuels
+
 3 Il est interdit d’augmenter le poids des légumes frais par mouillage. L’humectage
 
 effectué selon les usages commerciaux exclusivement pour maintenir la fraîcheur
 des produits n’est pas considéré comme mouillage.
-Art. 74
-
 Dénomination spécifique
+
+Art. 78
 
 1 Les récipients et les emballages contenant des pommes de terre doivent porter la
 
@@ -248,20 +285,6 @@ désignation de la variété.
 emballages et les étiquettes des algues doivent porter la désignation de
 l’espèce. A défaut d’une dénomination commerciale ou en cas d’ambiguïté, il faut
 indiquer la dénomination latine complète de la souche d’algue.
-
-3
-4
-
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4945). Nouvelle teneur
-selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1007).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-
-3
-
-817.022.107
-
-Denrées alimentaires et objets usuels
 
 Chapitre 4
 
@@ -320,7 +343,19 @@ l’art. 19 ODAlOUs.
 2 Les conserves de fruits ou de légumes stérilisées doivent être mises dans des réci-
 
 pients à fermeture imperméable aux bactéries (p. ex. bocaux, boîtes en fer blanc).
+
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4945).
+
+Fruits, légumes, confitures et produits similaires
+
 Art. 10
+
+817.022.107
 
 Exigences
 
@@ -329,61 +364,95 @@ Exigences
 tueux, des huiles végétales, du vinaigre de fermentation, du sel comestible et des
 sucres aux fins d’assurer la conservation. Au surplus, l’addition d’ingrédients tels
 que des épices et des fines herbes est admise.
-2 La teneur en farine, calculée en amidon anhydre, des conserves d’épinards dites
 
+2 La teneur en farine, calculée en amidon anhydre, des conserves d’épinards dites
 prêtes à être cuisinées ou portant une désignation semblable ne peut dépasser 2 %
 masse du produit.
 3 Les fruits secs peuvent contenir comme agents de conservation, outre les additifs
 
 admis, du sel comestible ou des sucres.
+
 4 Les légumes secs peuvent être additionnés de sel comestible.
-
-4
-
-Fruits, légumes, confitures et produits similaires
-
-817.022.107
 
 Chapitre 5
 Confiture, gelée, marmelade, crème de marrons, produit à tartiner,
 marmelade de boulangerie, confiture de lait
 Section 1
 Confiture et gelée
-Art. 11
+Art. 119
 
-Définitions
+Champ d’application et définitions
 
-1 La confiture est une denrée alimentaire obtenue par cuisson de fruits ou d’autres
+1 Les dispositions du présent chapitre qui concernent les fruits s’appliquent égale-
 
-parties de plantes appropriées avec des sucres.
-2 La confiture simple est un mélange de sucres et de pulpe ou de purée d’une seule
+ment:
+a.
 
-ou de plusieurs sortes de fruits, porté à la consistance gélifiée appropriée.
-3 La confiture extra est un mélange de sucres et de pulpe d’une seule ou de plusieurs
+aux tomates, aux parties comestibles des tiges de rhubarbe, aux carottes, aux
+patates douces, aux concombres, aux citrouilles, aux melons et aux pastèques;
 
-sortes de fruits, porté à la consistance gélifiée appropriée.
-4 La gelée est du jus de fruits cuit avec des sucres ou une décoction de fruits ou de
+b.
 
-parties de fruits traitée de la même façon, qui prend une consistance gélifiée à température ordinaire.
-5 La gelée simple et la gelée extra sont des mélanges suffisamment gélifiés de sucres
+aux racines comestibles de la plante de gingembre, dans un état préservé ou
+frais.
 
-et de jus ou d’extraits aqueux d’une seule ou de plusieurs sortes de fruits.
+2 La pulpe (de fruit) est la partie comestible du fruit entier, éventuellement épluché
+ou épépiné; cette partie comestible peut être coupée en morceaux ou écrasée, mais
+non réduite en purée.
+3 La purée de fruit désigne la partie comestible du fruit entier, épluché ou épépiné si
+
+besoin est, cette partie comestible étant réduite en purée par tamisage ou autre procédé similaire.
+4 L’extrait aqueux de fruits correspond à la partie des fruits soluble dans l’eau, à
+
+l’exception des pertes inévitables selon les bonnes pratiques de fabrication.
+5 La confiture est un mélange de sucres, de pulpe ou de purée d’une seule ou de
+
+plusieurs sortes de fruits et d’eau, porté à la consistance gélifiée appropriée.
+6 La confiture extra est un mélange de sucres, de pulpe non concentrée d’une seule
+
+ou de plusieurs sortes de fruits et d’eau, porté à la consistance gélifiée appropriée.
+9
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+
+5
+
+817.022.107
+
+Denrées alimentaires et objets usuels
+
+7 La gelée et la gelée extra sont des mélanges suffisamment gélifiés de sucres et de
+
+jus ou d’extraits aqueux d’une seule ou de plusieurs sortes de fruits.
+
+8 La confiture et la gelée à base de fruits de Morinda citrifolia (noni) peut contenir
+
+au plus 133 g de purée de fruits de noni par 100 g de produit fini, en se fondant sur
+la quantité avant traitement préalable pour la fabrication de 100 g de produit, et au
+plus 30 g de concentré de fruits de noni par 100 g de produit fini. Les exigences
+relatives à la purée de fruits de noni et au concentré de fruits de noni doivent être
+conformes aux exigences figurant à l’annexe 1 de la décision 2010/228/UE10.
+
 Art. 12
 
 Exigences
 
-1 Pour la fabrication de la confiture extra et de la gelée extra, on ne peut utiliser des
+1 Pour la fabrication de produits au sens du présent chapitre, seuls peuvent être
+
+utilisés des fruits frais, sains, exempts de toute altération, privés d’aucun de leurs
+composants essentiels, parvenus au degré de maturité approprié, nettoyés, parés et
+émouchetés. 11
+2 Pour la fabrication de la confiture extra et de la gelée extra, on ne peut utiliser des
 
 pommes, des poires, des prunes à noyau adhérent, des melons, des pastèques, du
-raisin, des citrouilles, des concombres, ni des tomates.
-2 Pour la fabrication de la gelée, les fruits qui ne se transforment pas en gelée peu-
+raisin, des citrouilles, des concombres, ni des tomates.12
 
-vent être additionnés de jus de pomme uniquement dans la mesure nécessaire pour
-obtenir la consistance voulue.
-3 La quantité de pulpe, de purée, de jus ou d’extraits aqueux utilisée pour la fabrication de 1000 g de confiture simple ou de gelée simple ne peut être inférieure à 350 g.
+3 La quantité de pulpe, de purée, de jus ou d’extraits aqueux utilisée pour la fabrication de 1000 g de confiture ou de gelée ne peut être inférieure à 350 g. 13
 4 En dérogation à l’al. 3, d’autres quantités minimales sont valables pour:
 
-a.5 les cassis, groseilles, sorbes, baies d’argousier, cynorrhodons et coings:
+a.14 les cassis, groseilles, sorbes, baies d’argousier, cynorrhodons et coings:
 250 g;
 b.
 
@@ -402,19 +471,35 @@ les fruits de la passion: 60 g.
 1000 g de confiture extra ou de gelée extra ne peut être inférieure à 450 g.
 6 En dérogation à l’al. 5, d’autres quantités minimales sont valables pour:
 
-5
+a.15 les cassis, groseilles, sorbes, baies d’argousier, cynorrhodons et coings:
+350 g;
+10
 
+11
+12
+13
+
+14
+15
+
+6
+
+Décision 2010/228/UE de la Commission du 21 avril 2010 autorisant la mise sur le
+marché de purée et de concentré des fruits de Morinda citrifolia en tant que nouveaux
+ingrédients alimentaires en application du règlement (CE) n° 258/97 du Parlement européen et du Conseil, JO L 102 du 23.4.2010, p. 49.
+Introduit par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du présent texte.
+Anciennement al. 1.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4945).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 
-5
+Fruits, légumes, confitures et produits similaires
 
-817.022.107
-
-Denrées alimentaires et objets usuels
-
-a.6 les cassis, groseilles, sorbes, baies d’argousier, cynorrhodons et coings:
-350 g;
 b.
 
 le gingembre: 250 g;
@@ -427,12 +512,25 @@ d.
 
 les fruits de la passion: 80 g.
 
+817.022.107
+
 7 La confiture extra de cynorrhodons et la confiture extra sans pépins de framboises,
 
-mûres, cassis, myrtilles et groseilles peuvent être préparées entièrement ou partiellement à partir de purée non concentrée de ces fruits.7
-8 Dans le cas de la gelée simple et de la gelée extra, les quantités prescrites aux al. 3
-à 6 seront calculées après déduction du poids de l’eau utilisée pour la préparation
-des extraits aqueux.
+mûres, cassis, myrtilles et groseilles peuvent être préparées entièrement ou partiellement à partir de purée non concentrée de ces fruits.16
+8 Dans le cas de la gelée et de la gelée extra, les quantités prescrites aux al. 3 à 6
+
+seront calculées après déduction du poids de l’eau utilisée pour la préparation des
+extraits aqueux. 17
+9 La confiture et la confiture extra d’agrumes peuvent être obtenues à partir du fruit
+
+entier, coupé en lamelles ou en tranches. 18
+
+10 La confiture, la confiture extra, la gelée et la gelée extra doivent avoir une teneur
+en matière sèche soluble, déterminée par réfractométrie, égale ou supérieure à 60 %.
+Sont exceptés les produits pour lesquels les sucres ont été remplacés partiellement
+ou totalement par des édulcorants. 19
+11 En cas de mélange, les teneurs minimales fixées aux al. 3 à 6 pour les différentes
+sortes de fruits sont réduites proportionnellement aux pourcentages utilisés. 20
 
 Section 2
 
@@ -442,49 +540,84 @@ Art. 13
 
 Définitions
 
-1 La marmelade est un mélange de sucres et de pulpe, de purée, de jus, d’extraits
+1 La marmelade est un mélange, porté à la consistance gélifiée appropriée, d’eau, de
 
-aqueux ou d’écorce d’agrumes, porté à la consistance gélifiée appropriée.
+sucres et d’un ou de plusieurs des produits suivants, obtenus à partir d’agrumes:
+pulpe, purée, jus, extrait aqueux et écorces. 21
 2 La marmelade-gelée est de la marmelade dont on a retiré la totalité des matières
 
 insolubles, excepté d’éventuelles faibles quantités d’écorce finement coupée.
-Art. 14
+
+16
+17
+
+18
+
+19
+
+20
+
+21
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4945).
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduit par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduit par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduit par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+
+7
+
+817.022.107
+Art. 1422
+
+Denrées alimentaires et objets usuels
 
 Exigences
 
-La quantité d’agrumes utilisée pour la fabrication de 1000 g de produit fini ne peut
+1 La quantité d’agrumes utilisée pour la fabrication de 1000 g de marmelade ne peut
+
 être inférieure à 200 g, dont 75 g au moins doivent provenir de l’endocarpe.
+
+2 La marmelade et la marmelade-gelée doivent avoir une teneur en matière sèche
+
+soluble, déterminée par réfractométrie, égale ou supérieure à 60 %. Sont exceptés les
+produits pour lesquels les sucres ont été remplacés partiellement ou totalement par
+des édulcorants.
 
 Section 3
 
 Crème de marrons
 
-Art. 15
+Art. 1523
 
 Définition
 
-La crème de marrons (purée de marrons) est un mélange de sucres et de purée de
-marrons de Castanea sativa, porté à la consistance appropriée.
+La crème de marrons (purée de marrons) est un mélange d’eau, de sucres et de purée
+de marrons (Castanea sativa Mill.) porté à la consistance appropriée.
 Art. 16
 
 Exigences
 
-La quantité de purée de marrons utilisée pour la fabrication de 1000 g de crème de
+1 La quantité de purée de marrons utilisée pour la fabrication de 1000 g de crème de
+
 marrons ne peut être inférieure à 380 g.
 
-6
-7
+2 La crème de marrons doit avoir une teneur en matière sèche soluble, déterminée
 
-6
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-
-Fruits, légumes, confitures et produits similaires
-
-817.022.107
+par réfractométrie, égale ou supérieure à 60 %. Sont exceptés les produits pour
+lesquels les sucres ont été remplacés partiellement ou totalement par des édulcorants. 24
 
 Section 4
 Produit à tartiner, marmelade de boulangerie, confiture de lait
@@ -492,9 +625,39 @@ Art. 17
 
 Produit à tartiner
 
-1 Le produit à tartiner est une denrée alimentaire obtenue à partir d’ingrédients tels
+1 Le produit à tartiner (pâte à tartiner aux fruits, pâte à tartiner aux noix, etc.) est une
 
-que purée de fruits, concentré de jus de fruits ou pâte de noix et qui, par sa consistance, se prête à être étendue sur du pain.
+denrée alimentaire qui est obtenue à partir d’ingrédients tels que purée de fruits,
+concentré de jus de fruits ou pâte de noix et qui, de par sa consistance, se prête à être
+étendue sur du pain. 25
+
+22
+
+23
+
+24
+
+25
+
+8
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduit par le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+
+Fruits, légumes, confitures et produits similaires
+
+817.022.107
+
 2 Ne sont pas considérées comme tel les denrées alimentaires déjà décrites sous une
 
 dénomination spécifique.
@@ -518,57 +681,61 @@ Ingrédients admis
 
 Art. 20
 Sont admis les ingrédients suivants:
-a.
-
-dans les denrées alimentaires définies à l’art. 11, al. 2, 3 et 5, et aux art. 13
-et 15:
-1. eau potable,
-2. huile et graisse comestibles comme agents anti-moussants,
-3. miel, mélasse ou sucre brun,
-4. spiritueux, vin et vin de liqueur, noix, noisettes, amandes, herbes aromatiques, épices,
-5. tout autre ingrédient pour autant qu’il modifie la saveur du produit;
-
-b.8 dans les denrées alimentaires définies aux art. 11, 13 et 15: pectine liquide
+a.26 dans les denrées alimentaires définies aux art. 11, al. 5 à 8, 13 et 15:
+1. huile et graisse comestibles comme agents anti-moussants,
+2. miel en remplacement total ou partiel des sucres,
+3. spiritueux, vin et vin de liqueur, fruits à coque, arachides, noix, herbes
+aromatiques, épices;
+b.27 dans les denrées alimentaires définies aux art. 11, 13 et 15: pectine liquide
 au sens de l’art. 1, al. 6, let. b, de l’ordonnance du 23 novembre 2005 sur les
-additifs9;
+additifs28;
 c.
-
-8
-9
 
 dans les denrées alimentaires définies aux art. 11, 13 et 15: vanille et extraits
 de vanille;
 
+d.29 dans la confiture extra, la confiture, la gelée extra et la gelée: écorces
+d’agrumes;
+e.30 dans la confiture extra, la confiture, la gelée extra et la gelée, lorsqu’elles ne
+sont pas obtenues à partir d’agrumes: jus d’agrumes;
+26
+
+27
+28
+29
+
+30
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
-RS 817.022.31
+[RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l'O du 22 juin 2007
+(RS 817.022.31).
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
 
-7
+9
 
 817.022.107
-d.
 
 Denrées alimentaires et objets usuels
 
-dans la confiture extra, la confiture simple, la gelée extra et la gelée simple,
-lorsqu’elles sont obtenues à partir de coings: écorces d’agrumes et feuilles
-de Pelargonium odoratissimum;
-
-e.10 dans la confiture extra, la confiture simple, la gelée extra et la gelée simple,
-lorsqu’elles sont obtenues à partir d’autres fruits: jus d’agrumes;
-f.11 dans la confiture simple et la gelée simple obtenues à partir de fraises, de
-framboises, de groseilles à maquereau, de groseilles rouges ou de prunes: jus
-de betterave rouge;
-g.12 dans la confiture extra et la confiture simple obtenues à partir de cynorrhodons, de fraises, de framboises, de groseilles à maquereau, de groseilles
-rouges, de rhubarbe ou de prunes: jus de fruits rouges;
-h.
-
-dans la confiture simple: jus de fruits;
-
-i.13
-
-dans la confiture extra, la confiture simple, la gelée extra et la gelée simple:
-écorces d’agrumes.
+f.31 dans la confiture extra, la confiture, la gelée extra et la gelée, lorsqu’elles
+sont obtenues à partir de coings: feuilles de Pelargonium odoratissimum;
+g.32 dans la confiture et la gelée obtenues à partir de fraises, de framboises, de
+groseilles à maquereau, de groseilles rouges ou de prunes: jus de betterave
+rouge;
+h.33 dans la confiture extra et la confiture obtenues à partir de cynorrhodons, de
+fraises, de framboises, de groseilles à maquereau, de groseilles rouges, de
+rhubarbe ou de prunes: jus de fruits rouges;
+i.34 dans la confiture: jus de fruits;
+j.35 dans la marmelade et la marmelade-gelée: huiles essentielles d’agrumes.
 
 Section 6
 
@@ -592,30 +759,44 @@ c.
 
 concentration.
 
-2 Les abricots et les prunes destinés à la fabrication de confiture simple peuvent être
+2 Les abricots et les prunes destinés à la fabrication de confiture peuvent être soumis
 
-soumis à des traitements de déshydratation autres que la lyophilisation.14
+à des traitements de déshydratation autres que la lyophilisation. 36
 3 Les écorces d’agrumes peuvent être conservées dans de la saumure.
 4 Le gingembre peut être séché ou conservé dans du sirop.
 
+31
+
+32
+
+33
+
+34
+
+35
+
+36
+
 10
-11
-12
-13
-14
 
-8
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4945).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Introduite par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4945). Nouvelle teneur
+selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du présent texte.
+Introduite par selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
 
 Fruits, légumes, confitures et produits similaires
 
@@ -625,72 +806,31 @@ Section 7
 
 Etiquetage
 
-Art. 22
-1 La dénomination spécifique de la confiture simple, de la confiture extra, de la gelée
+Art. 2237
+1 Pour les produits définis aux art. 11, al. 5 à 8, 13 et 15, les indications requises à
 
-simple, de la gelée extra, de la marmelade, de la marmelade-gelée et de la crème de
-marrons doit inclure la mention de tout ingrédient visé à l’art. 20, let. a, ch. 4 et 5,
-ou c, d ou e si celui-ci est ajouté en quantité telle qu’il modifie la saveur de ces
-produits.
-2 Les indications requises à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005
-
-sur l’étiquetage et la publicité des denrées alimentaires15 doivent être complétées par
-les informations suivantes:
+l’art. 2 de l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité
+des denrées alimentaires38 doivent être complétées par les informations suivantes:
 a.
 
 une mention telle que «préparé avec … g de fruits pour 100 g de produit
-fini», en cas d’utilisation:
-1. de pulpe, de purée, de jus et d’extraits aqueux de fruits, pour la fabrication de confiture extra, de confiture simple, de gelée extra, de gelée
-simple et de crème de marrons, si nécessaire après déduction du poids
-de l’eau utilisée pour la préparation des extraits aqueux,
-2. d’agrumes, pour la fabrication de marmelade;
-
-b.16 la mention «teneur totale en sucres: … g par 100 g», pour autant que cette
-indication ne figure pas déjà sur un étiquetage nutritionnel; le chiffre indiqué
-représente la valeur réfractométrique du produit fini, déterminée à 20 °C;
-une tolérance de plus ou moins 3 % masse est admise lors de la détermination réfractométrique;
-c.
-
-une mention telle que «à conserver au frais après ouverture», pour les produits dont la teneur en matière sèche soluble est inférieure à 63 % masse; on
-peut omettre cette mention pour les produits en petits emballages dont le
-contenu est normalement consommé en une fois ainsi que pour les produits
-auxquels des agents conservateurs ont été ajoutés.
-
-3 La liste des ingrédients doit comporter:
-
-a.
-
-dans le cas d’abricots qui sont incorporés dans la confiture simple et qui ont
-subi des traitements de déshydratation autres que la lyophilisation: la mention «abricots secs»;
+fini», dans le même champ visuel que la dénomination spécifique, si nécessaire après déduction du poids de l’eau utilisée pour la préparation des
+extraits aqueux;
 
 b.
 
-dans le cas de jus de betterave rouge ajouté à la gelée simple ou à la confiture simple de fraises, de framboises, de groseilles à maquereaux, de groseilles
-rouges ou de prunes: la mention «jus de betterave rouge pour renforcer la coloration» ou une désignation analogue.
+la mention «teneur totale en sucres: … g par 100 g», dans le même champ
+visuel que la dénomination spécifique, pour autant que cette indication ne
+figure pas déjà sur un étiquetage nutritionnel; le chiffre indiqué représente la
+valeur réfractométrique du produit fini, déterminée à 20 °C; une tolérance de
+plus ou moins 3 % masse est admise lors de la détermination réfractométrique.
 
-4 La dénomination spécifique doit être complétée par la mention des fruits utilisés
+2 La dénomination spécifique doit être complétée par la mention des fruits utilisés
 
 par ordre d’importance pondérale décroissante des produits de base. Dans le cas des
 produits fabriqués à partir de trois fruits ou davantage, la mention des fruits utilisés
-15
-16
-
-RS 817.022.21
-Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
-25 mai 2009 (RO 2009 2017).
-
-9
-
-817.022.107
-
-Denrées alimentaires et objets usuels
-
 peut être remplacée par la mention «multifruits», par une mention analogue ou par
-l’indication du nombre de fruits utilisés.17
-5 Les
-
-confitures obtenues entièrement ou partiellement à partir de fruits séchés
-doivent porter une dénomination correspondante.
+l’indication du nombre de fruits utilisés.
 
 Chapitre 6
 
@@ -699,17 +839,47 @@ Entrée en vigueur
 Art. 23
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Dispositions finales de la modification du 15 novembre 200618
+Dispositions finales de la modification du 15 novembre 200639
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-17
-18
+37
 
-10
+38
+39
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
+Nouvelle teneur selon le ch. I de l'O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4631). Voir aussi les disp. trans. de cette modification à la fin du
+présent texte.
+RS 817.022.21
 RO 2006 4945
+
+11
+
+817.022.107
+
+Denrées alimentaires et objets usuels
+
+Dispositions transitoires de la modification du 13 octobre 201040
+1 Les denrées alimentaires non conformes aux art. 2, al. 2, let. f, et 5, al. 2, let. e et i,
+
+et 4, de la présente ordonnance, dans la version de la modification du 13 octobre
+2010, peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
+31 octobre 2011 (un an après l’entrée en vigueur). Elles peuvent être remises au
+consommateur jusqu’à épuisement des stocks.
+
+2 Les denrées alimentaires non conformes aux art. 11, 12, al. 1 à 3 et 8 à 11, 13, al. 1,
+
+14, 15, 16, al. 2, 20, let. a et d à j, 21, al. 2 et 22, de la présente ordonnance, dans la
+version de la modification du 13 octobre 2010, peuvent être importées, fabriquées et
+étiquetées selon l’ancien droit jusqu’au 31 octobre 2012 (deux ans après l’entrée en
+vigueur). Elles peuvent être remises au consommateur jusqu’à épuisement des
+stocks.
+
+40
+
+12
+
+RO 2010 4631

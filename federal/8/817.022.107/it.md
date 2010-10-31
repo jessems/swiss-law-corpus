@@ -4,8 +4,8 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20090525-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e i prodotti simili alle confetture1
 
 817.022.107
 
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° novembre 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -111,9 +111,10 @@ e.
 
 frutta esotica: ananas, banane, datteri, fichi, avocado, ecc.;
 
-f.
+f.3
 
-frutta con guscio: castagne, arachidi, noci, nocciole, noci di cocco, mandorle, noci del Brasile, pistacchi, ecc.
+frutta con guscio: castagne, nocciole, noci di cocco, mandorle, noci del
+Brasile, pistacchi, noci, ecc.
 
 Art. 3
 
@@ -124,6 +125,7 @@ frutta di coltivazione ecologica
 
 pulita e matura, sviluppata normalmente quanto alla forma, al colore ed alla costituzione interna, esente da difetti che ne compromettano il valore di consumo.
 2 La frutta da conserva o da cuocere è frutta che non soddisfa i requisiti per la frutta
+
 da tavola ma è adatta alla cottura, all’essiccazione e ad altri modi di conservazione o
 di utilizzazione. Essa può presentare difetti esteriori, essere non perfettamente matura o troppo matura, leggermente alterata nella freschezza e conservabilità, un poco
 raggrinzita e leggermente diminuita di valore a causa di conservazione inadeguata o
@@ -145,7 +147,10 @@ Definizione
 1 Per verdura si intendono le piante o parti di piante destinate all’alimentazione
 
 umana.
+
 2 Si distinguono le seguenti specie di verdura:
+
+3
 
 2
 
@@ -158,23 +163,24 @@ b.
 
 verdura a gambo: coste, rabarbaro, asparagi, finocchi, sedano, ecc.;
 
-c.
-
-verdura a foglia: ogni specie di cavoli, spinaci, lattuga, insalata cappuccio ed
-altre insalate a foglia, catalogna, ecc.;
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 Frutta, verdura, confetture e prodotti simili alle confetture
 
 817.022.107
 
+c.
+
+verdura a foglia: ogni specie di cavoli, spinaci, lattuga, insalata cappuccio ed
+altre insalate a foglia, catalogna, ecc.;
+
 d.
 
 verdura a frutti: cocomeri, pomodori, zucchine, melanzane, meloni, ecc.;
 
-e.
-
-leguminose (fresche): fagiolini, piselli, taccole, soia, lenticchie, ecc.;
-
+e.4 leguminose (fresche): fagiolini, piselli, arachidi, taccole, soia, lenticchie,
+ecc.;
 f.
 
 cipolle: ogni specie di cipolle, aglio, ecc.;
@@ -186,12 +192,20 @@ romana, ecc.;
 
 h.
 
-erbette da cucina.
+erbette da cucina;
+
+i.5
+
+ortaggi da fiore: carciofi, cavolfiori, broccoli, ecc
 
 3 Per verdura si intendono anche le alghe (verdi, marroni e rosse) che abitualmente si
 
 preparano o si consumano come verdure, ad eccezione delle microalghe quali la
-Spirulina o la Clorella e delle alghe rosse calcaree.3
+Spirulina o la Clorella e delle alghe rosse calcaree.6
+
+4 Sono considerati verdura anche i germogli commestibili dei semi di cereali, legu-
+
+minose e altre piante, consumati crudi o cotti come erbette da cucina o insalate.7
 Art. 6
 
 Requisiti
@@ -213,10 +227,31 @@ ben sgocciolata, se è stata lavata.
 2 Alla consegna ai consumatori le patate devono essere di una varietà ben determina-
 
 ta ed essere il più possibile prive di terra aderente.
+
 3 È vietato far aumentare il peso della verdura fresca mediante bagnatura. Non è
 
 considerata bagnatura l’usuale umidificazione praticata esclusivamente per mantenere i prodotti allo stato di freschezza.
-Art. 74
+
+4
+5
+6
+7
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Introdotta dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4945). Nuovo testo giusta il
+n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1007).
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+3
+
+817.022.107
+Art. 78
+
+Derrate alimentari e oggetti d'uso
 
 Denominazione specifica
 
@@ -234,24 +269,9 @@ Definizioni
 1 Per conserve di frutta e di verdura si intendono i prodotti di frutta e di verdura le
 
 cui conservabilità e idoneità al deposito sono incrementate mediante adeguati procedimenti.
-
-3
-4
-
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4945). Nuovo testo giusta il
-n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1007).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
-
-3
-
-817.022.107
-
-Derrate alimentari e oggetti d'uso
-
 2 Per specialità («delicatesse») si intendono le conserve di frutta o di verdura quali
-
 conserve di cetrioli, olive ripiene o paste di rafano, che di regola non sono consumate che in piccole quantità o unicamente quali aggiunte a cibi o bevande.
+
 Art. 9
 
 Procedimenti ammessi, conservazione
@@ -299,12 +319,22 @@ Requisiti
 
 bevande spiritose, oli vegetali, aceto di fermentazione, sale commestibile nonché
 sorte di zuccheri. Inoltre è permessa l’aggiunta di spezie e di erbe.
-2 Nelle conserve di spinaci designate come pronte per la cottura o in modo simile, il
 
+8
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+
+Frutta, verdura, confetture e prodotti simili alle confetture
+
+817.022.107
+
+2 Nelle conserve di spinaci designate come pronte per la cottura o in modo simile, il
 contenuto di farina non può superare il 2 per cento in massa, calcolato come amido
 anidro.
 3 La frutta secca può contenere, per la conservazione, oltre agli additivi ammessi,
-
 anche sale commestibile o sorte di zuccheri.
 4 Alla verdura essiccata può essere aggiunto sale commestibile.
 
@@ -312,51 +342,78 @@ Capitolo 5:
 Confettura, gelatina, marmellata, crema di marroni, prodotto
 da spalmare sul pane, marmellata di panetteria e confettura di latte
 Sezione 1: Confettura e gelatina
-Art. 11
+Art. 119
 
-Definizioni
+Campo d’applicazione e definizioni
 
-1 La confettura è una derrata alimentare ottenuta mediante cottura di frutta o di altre
+1 La disposizioni del presente capitolo concernenti la frutta si applicano anche:
 
-parti di piante appropriate con sorte di zuccheri.
+a.
 
-4
+ai pomodori, alle parti commestibili dei gambi di rabarbaro, alle carote, alle
+patate dolci, ai cetrioli, alle zucche, ai meloni e alle angurie;
 
-Frutta, verdura, confetture e prodotti simili alle confetture
+b.
+
+alle radici commestibili di zenzero, fresche o conservate.
+
+2 La polpa (polpa di frutta) è la parte commestibile del frutto intero, eventualmente
+
+sbucciato o privato dei semi; può essere tagliata a pezzi o schiacciata, ma non ridotta
+in purea.
+3 La purea di frutta è la parte commestibile del frutto intero, se necessario sbucciato
+
+o privato dei semi, ridotto in purea mediante passaverdura o con un procedimento
+simile.
+4 Per estratti acquosi di frutti s’intende l’intera parte del frutto solubile in acqua,
+
+eccettuate le perdite tecnicamente inevitabili.
+
+5 La confettura è la mescolanza, portata alla consistenza gelificata appropriata, di
+
+sorte di zuccheri, polpa o purea di frutta di una o più specie di frutti e acqua.
+
+6 La confettura extra è la mescolanza, portata alla consistenza gelificata appropriata,
+
+di sorte di zuccheri, polpa non concentrata di una o più specie di frutti e acqua.
+
+7 La gelatina e la gelatina extra sono mescolanze, sufficientemente gelificate, di
+sorte di zuccheri nonché di succo o di estratti acquosi di una o più specie di frutti.
+8 La confettura e la gelatina di Morinda citrifolia (noni) possono contenere al massimo 133 g di purea di frutti del noni per 100 g di prodotto finito, in base alla quantità prima della trasformazione da cui si ottiene un peso finale del prodotto di 100 g,
+rispettivamente di 30 g al massimo di concentrato di frutti del noni per 100 g di
+
+9
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+5
 
 817.022.107
 
-2 La confettura semplice è la mescolanza, portata alla consistenza appropriata, di
+Derrate alimentari e oggetti d'uso
 
-sorte di zuccheri e di polpa o di purea di una o più specie di frutti.
-3 La confettura extra è la mescolanza, portata alla consistenza gelificata appropriata,
-
-di sorte di zuccheri e di polpa o di purea di una o più specie di frutti.
-4 La gelatina è succo di frutta, cotto con sorte di zuccheri, che gelifica a temperatura
-
-ambiente, oppure un decotto di frutti o parti di frutti, trattati nello stesso modo.
-5 La gelatina semplice è la gelatina extra sono mescolanze, sufficientemente gelifica-
-
-te, di sorte di zuccheri nonché di succo o di estratti acquosi di una o più specie di
-frutti.
+prodotto finito. I requisiti relativi alla purea e al concentrato di frutti del noni devono
+adempiere i requisiti di cui nell’allegato 1 della decisione 2010/228/UE10.
 Art. 12
 
 Requisiti
 
-1 Per la fabbricazione di confettura extra e gelatina extra non possono essere utiliz-
+1 Per la fabbricazione dei prodotti di cui al presente capitolo possono essere utilizzati
 
-zati mele, pere, susine a nocciolo aderente, meloni, angurie, uva, zucche, cetrioli e
-pomodori.
-2 Per la fabbricazione di gelatina di frutti che non gelificano è ammesso aggiungere
+unicamente frutti freschi, sani, non guasti né privati di componenti essenziali, in uno
+stadio di maturità adeguato, puliti e lavati.11
 
-succo di mele, ma unicamente per ottenere la consistenza voluta.
-3 Per la fabbricazione di 1000 g di confettura semplice o di gelatina semplice devono
+2 Per la fabbricazione di confettura extra e gelatina extra non possono essere utilizzati mele, pere, susine a nocciolo aderente, meloni, angurie, uva, zucche, cetrioli e
+pomodori.12
+3 Per la fabbricazione di 1000 g di confettura o di gelatina devono essere utilizzati
 
-essere utilizzati almeno 350 g di polpa o di purea rispettivamente di succo o di
-estratti acquosi.
+almeno 350 g di polpa o di purea di frutta rispettivamente di succo o di estratti
+acquosi.13
+
 4 In deroga al capoverso 3 si applica quanto segue:
 
-a.5 per ribes nero, ribes rosso, sorbola, olivella spinosa, rosa canina e mele cotogne: 250 g;
+a.14 per ribes nero, ribes rosso, sorbola, olivella spinosa, rosa canina e mele cotogne: 250 g;
 b.
 
 per lo zenzero: 150 g;
@@ -372,11 +429,19 @@ per il frutto di granadiglia (frutto della passione): 60 g.
 5 Per la fabbricazione di 1000 g di confettura extra o di gelatina extra devono essere
 
 utilizzati almeno 450 g di polpa rispettivamente succo od estratti acquosi.
+
 6 In deroga al capoverso 5 si applica quanto segue:
 
-a.6 per ribes nero, ribes rosso, sorbola, olivella spinosa, rosa canina e mele cotogne: 350 g;
+a.15 per ribes nero, ribes rosso, sorbola, olivella spinosa, rosa canina e mele cotogne: 350 g;
 
-5
+10
+
+11
+12
+13
+14
+15
+
 6
 
 b.
@@ -391,24 +456,39 @@ d.
 
 per il frutto di granadiglia (frutto della passione): 80 g.
 
+Dec. 2010/228/UE della Commissione, del 21 apr. 2010, che autorizza l’immissione sul
+mercato di purea e concentrato dei frutti di Morinda citrifolia quale nuovo ingrediente
+alimentare a norma del regolamento (CE) n. 258/97 del Parlamento europeo e del
+Consiglio, GU L 102 del 23.04.2010, pag. 49.
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Originario cpv. 1.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4945).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4945).
 
-5
+Frutta, verdura, confetture e prodotti simili alle confetture
 
 817.022.107
 
-Derrate alimentari e oggetti d'uso
-
 7 La confettura extra di rosa canina, nonché la confettura senza semi di lamponi,
 
-more, ribes nero, mirtilli, ribes rosso possono essere prodotte interamente o parzialmente con purea di frutta non concentrata.7
-8 Per la gelatina semplice e la gelatina extra i quantitativi indicati ai capoversi 3–6
+more, ribes nero, mirtilli, ribes rosso possono essere prodotte interamente o parzialmente con purea di frutta non concentrata.16
+8 Per la gelatina e la gelatina extra, i quantitativi di cui ai capoversi 3–6 sono calcolati previa deduzione del peso dell’acqua utilizzata per la preparazione degli estratti
+acquosi.17
+9 La confettura e la confettura extra di agrumi possono essere fabbricate partendo dal
+frutto intero tagliato a strisce o a pezzi.18
+10 La confettura, la confettura extra, la gelatina e la gelatina extra devono contenere
 
-sono calcolati previa deduzione del peso dell’acqua utilizzata per la preparazione
-degli estratti acquosi.
+almeno il 60 per cento di materia secca solubile (valore rifrattometrico). Sono eccettuati i prodotti in cui le sorte di zuccheri sono sostituite, interamente o parzialmente,
+con edulcoranti.19
+
+11 In caso di mescolanze, la quota minima delle singole varietà di frutta di cui ai
+
+capoversi 3–6 è adeguata proporzionalmente alle percentuali utilizzate.20
 
 Sezione 2: Marmellata, marmellata-gelatina
 Art. 13
@@ -417,41 +497,69 @@ Definizioni
 
 1 La marmellata è la mescolanza, portata alla consistenza gelificata appropriata, di
 
-sorte di zuccheri con polpa, purea, succo, estratti acquosi o bucce di agrumi.
+acqua, sorte di zuccheri e uno o più dei seguenti prodotti ottenuti da agrumi: polpa,
+purea di frutta, succo, estratti acquosi, buccia.21
 2 La marmellata-gelatina è la marmellata totalmente esente da sostanze insolubili,
 
 salvo eventuali esigui quantitativi di buccia tagliata finemente.
-Art. 14
+Art. 1422
 
 Requisiti
 
-La quantità di agrumi utilizzata per la fabbricazione di 1000 g di prodotto finito deve
-essere di almeno 200 g. Di essi almeno 75 g devono provenire dall’endocarpo.
+1 Per la fabbricazione di 1000 g di marmellata devono essere utilizzati almeno 200 g
+
+di agrumi. Di essi almeno 75 g devono provenire dall’endocarpo.
+2 La marmellata e la marmellata-gelatina devono contenere almeno il 60 per cento di
+
+materia secca solubile (valore rifrattometrico). Sono eccettuati i prodotti in cui le
+sorte di zuccheri sono sostituite, interamente o parzialmente, con edulcoranti.
+16
+17
+18
+19
+20
+21
+22
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4945).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+7
+
+817.022.107
+
+Derrate alimentari e oggetti d'uso
 
 Sezione 3: Crema di marroni
-Art. 15
+Art. 1523
 
 Definizione
 
 La crema di marroni o purea di castagne è la mescolanza, portata alla consistenza
-appropriata, di sorte di zuccheri con purea di castagne.
+appropriata, di acqua e sorte di zuccheri con purea di castagne (Castanea sativa Mill
 Art. 16
 
 Requisiti
 
-Per la produzione di 1000 g di crema di marroni (purea di castagne) devono essere
+1 Per la produzione di 1000 g di crema di marroni (purea di castagne) devono essere
+
 utilizzati almeno 380 g di purea di castagne.
+2 La crema di marroni deve contenere almeno il 60 per cento di materia secca solubi-
 
-7
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
-
-Frutta, verdura, confetture e prodotti simili alle confetture
-
-817.022.107
+le (valore rifrattometrico). Sono eccettuati i prodotti in cui le sorte di zuccheri sono
+sostituite, interamente o parzialmente, con edulcoranti.24
 
 Sezione 4:
 Prodotto da spalmare sul pane, marmellata di panetteria,
@@ -460,10 +568,10 @@ Art. 17
 
 Prodotto da spalmare sul pane
 
-1 Il prodotto da spalmare sul pane è una derrata alimentare ottenuta da ingredienti
+Il prodotto da spalmare sul pane (a base di frutta, noci, ecc.) è una derrata alimentare ottenuta da ingredienti quali purea di frutta, concentrato di succhi di frutta o
+pasta di noci che, per la sua consistenza, si presta a essere spalmata sul pane.25
+1
 
-quali purea di frutti, concentrato di succhi di frutta o pasta di noci che, per la sua
-consistenza, si presta a essere spalmata sul pane.
 2 Non rientrano in questa categoria le derrate alimentari già descritte nella presente
 
 ordinanza sotto una denominazione specifica.
@@ -478,59 +586,89 @@ Confettura di latte
 
 Per confettura di latte (confiture de lait) si intende un prodotto dal sapore di caramello ottenuto addensando latte e zucchero fino a raggiungere una consistenza pastosa.
 
+23
+24
+25
+
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631).
+
+Frutta, verdura, confetture e prodotti simili alle confetture
+
+817.022.107
+
 Sezione 5: Ingredienti ammessi
 Art. 20
 1 Sono ammessi gli ingredienti seguenti:
 
-a.
-
-per le derrate alimentari descritte nell’articolo 11 capoversi 2, 3 e 5, nonché
-negli articoli 13 e 15:
-1. acqua potabile,
-2. oli e grassi commestibili quali agenti antischiuma,
-3. miele, melassa di zucchero o zucchero bruno,
-4. bevande spiritose, vino e vino liquoroso, noci, nocciole, mandorle, erbe
-aromatiche, spezie,
-5. altri ingredienti, sempre che influiscano sul sapore;
-
-b.8 per le derrate alimentari descritte negli articoli 11, 13 e 15: pectina liquida
+a.26 per le derrate alimentari di cui all’articolo 11 capoversi 5–8 e agli articoli 13
+e 15:
+1. oli e grassi commestibili quali agenti antischiuma,
+2. miele al posto della totalità o di una parte delle sorte di zuccheri,
+3. bevande spiritose, vino e vino liquoroso, frutta con guscio, arachidi,
+erbe aromatiche, spezie;
+b.27 per le derrate alimentari descritte negli articoli 11, 13 e 15: pectina liquida
 secondo l’articolo 1 capoverso 6 lettera b dell’ordinanza del 23 novembre
-20059 sugli additivi;
+200528 sugli additivi;
 c.
-
-8
-9
 
 per le derrate alimentari descritte negli articoli 11, 13 e 15: vaniglia ed
 estratti di vaniglia;
 
+d.29 per la confettura extra, la confettura, la gelatina extra e la gelatina: scorze di
+agrumi;
+e.30 per la confettura extra, la confettura, la gelatina extra e la gelatina non fabbricate con agrumi: succo di agrumi;
+f.31 per la confettura extra, la confettura, la gelatina extra e la gelatina fabbricate
+con mele cotogne: foglie di Pelargonium odoratissimum;
+g.32 per la confettura e la gelatina fabbricate con fragole, lamponi, uva spina,
+ribes rosso o susine: succo di barbabietole rosse;
+h.33 per la confettura extra e la confettura fabbricate con rosa canina, fragole,
+lamponi, uva spina, ribes rosso, rabarbaro o susine: succo di frutti rossi;
+i.34 per la confettura: succhi di frutti;
+26
+27
+28
+29
+30
+31
+32
+33
+
+34
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4945).
-RS 817.022.31
+[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l'O del 22 giu. 2007 (RS 817.022.31).
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche la disp. transitoria della modifica del 13 ott. 2010 alla fine
+del presente testo.
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4945). Nuovo testo giusta
+il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4631). Vedi
+anche le disp. trans. di detta mod. alla fine del presente testo.
 
-7
+9
 
 817.022.107
-d.
 
 Derrate alimentari e oggetti d'uso
 
-per la confettura extra, la confettura semplice, la gelatina extra, la gelatina
-semplice, ottenute da mele cotogne: scorze di agrumi e foglie di Pelargonium odoratissimum;
-
-e.10 per la confettura extra, la confettura semplice, la gelatina extra e la gelatina
-semplice, ottenute da altri frutti: succo di agrumi;
-f.11 per la confettura semplice e la gelatina semplice, fabbricate con fragole,
-lamponi, uva spina, ribes rosso o susine: succo di barbabietole rosse;
-g.12 per la confettura extra e la confettura semplice, fabbricate con rosa canina,
-fragole, lamponi, uva spina, ribes rosso, rabarbaro o susine: succo di frutti
-rossi;
-h.
-
-per la confettura semplice: succhi di frutti;
-
-i.13 per la confettura extra e la confettura semplice, la gelatina extra e la gelatina
-semplice: scorze di agrumi.
+j.35 per la marmellata e la marmellata-gelatina: oli eterici estratti da agrumi.
 
 Sezione 6: Trattamento e conservazione dei prodotti di partenza
 Art. 21
@@ -551,102 +689,56 @@ c.
 
 concentrazione.
 
-2 Le albicocche e le susine destinate alla fabbricazione della confettura semplice
+2 Le albicocche e le susine destinate alla fabbricazione di confettura possono subire,
 
-possono subire, oltre alla liofilizzazione, altri trattamenti di disidratazione.14
+oltre alla liofilizzazione, altri trattamenti di disidratazione.36
+
 3 Le bucce di agrumi possono essere conservate in salamoia.
 4 Lo zenzero può essere conservato essiccato o in sciroppo.
 
+Sezione 7: Caratterizzazione
+Art. 2237
+1 Per i prodotti di cui all’articolo 11 capoversi 5–8 e agli articoli 13 e 15, oltre alle
+
+indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre 200538
+sulla caratterizzazione e la pubblicità delle derrate alimentari devono figurare:
+a.
+
+l’indicazione «fabbricato con … g di frutti per 100 g di prodotto finito» nello
+stesso campo visivo della denominazione specifica, se del caso dopo deduzione del peso dell’acqua usata per la preparazione degli estratti acquosi;
+
+b.
+
+l’indicazione «tenore totale di zucchero: … g per 100 g» nello stesso campo
+visivo della denominazione specifica, se questo dato non è già presente in
+una caratterizzazione del valore nutritivo; il numero indicato rappresenta il
+valore rifrattometrico del prodotto finito, misurato a 20 °C; nella determinazione rifrattometrica è ammessa una differenza di ±3 per cento in massa.
+
+2 La denominazione specifica deve essere completata con l’indicazione dei frutti
+
+utilizzati in ordine decrescente delle percentuali del peso delle sostanze di partenza.
+
+35
+36
+37
+38
+
 10
-11
-12
-13
-14
 
-8
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945
-Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
+Introdotta dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4631). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+RS 817.022.21
 
 Frutta, verdura, confetture e prodotti simili alle confetture
 
 817.022.107
 
-Sezione 7: Caratterizzazione
-Art. 22
-1 Per la confettura semplice, la confettura extra, la gelatina semplice, la gelatina
-
-extra, la marmellata, la marmellata-gelatina e la crema di marroni si applica quanto
-segue: se è aggiunto un ingrediente di cui all’articolo 20 lettere a numeri 4–5 oppure
-c, d o e, in quantità tale da influire sul gusto, nella denominazione specifica tali
-ingredienti devono essere menzionati.
-2 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
-
-200515 sulla caratterizzazione e la pubblicità delle derrate alimentari devono figurare:
-a.
-
-l’indicazione «fabbricato con ... g di frutti per 100 g di prodotto finito», qualora siano utilizzati:
-1. polpa, purea, succo ed estratti acquosi nella fabbricazione di confettura
-extra, confettura semplice, gelatina extra, gelatina semplice e crema di
-marroni (purea di castagne), se del caso dopo deduzione del peso
-dell’acqua usata per la preparazione degli estratti acquosi,
-2. agrumi nella fabbricazione di marmellata;
-
-b.16 l’indicazione «tenore totale di zucchero: … g per 100 g», se questo dato non
-è già presente in una caratterizzazione del valore nutritivo; il numero indicato rappresenta il valore rifrattometrico del prodotto finito, misurato a
-20 °C; nella determinazione rifrattometrica è ammessa una differenza di
-±3 per cento in massa;
-c.
-
-un’indicazione come «dopo l’apertura conservare in fresco» per i prodotti il
-cui contenuto di materia secca solubile è inferiore al 63 per cento in massa;
-per i prodotti finiti in piccoli imballaggi, il cui contenuto è normalmente
-consumato in una sola volta, nonché per i prodotti con sostanze conservanti,
-si può rinunciare a tale indicazione.
-
-3 Nell’elenco degli ingredienti devono figurare:
-
-a.
-
-le albicocche utilizzate per la confettura semplice e che sono state sottoposte
-a procedimenti di essiccazione diversi dalla liofilizzazione, con la menzione
-«albicocche essiccate»;
-
-b.
-
-il succo di barbabietola rossa aggiunto alla gelatina semplice o alla confettura semplice di fragole, lamponi, uva spina, ribes rosso o susine, designato
-come «succo di barbabietola rossa per rinforzare il colore» o un’indicazione
-simile.
-
-4 La denominazione specifica deve essere completata con l’indicazione dei frutti
-
-utilizzati in ordine decrescente delle percentuali del peso delle sostanze di partenza.
-Per i prodotti fabbricati con tre o più specie di frutti la dichiarazione dei frutti utiliz15
-16
-
-RS 817.022.21
-Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
-(RU 2009 2017).
-
-9
-
-817.022.107
-
-Derrate alimentari e oggetti d'uso
-
-zati può essere sostituita dalla menzione «più frutti», da un’indicazione simile o
-dall’indicazione del numero di specie di frutti utilizzate.17
-5 Le confetture fabbricate totalmente o in parte con frutti essiccati devono essere
-
-designate in modo corrispondente.
+Per i prodotti fabbricati con tre o più specie di frutti la dichiarazione dei frutti utilizzati può essere sostituita dalla menzione «più frutti», da un’indicazione simile o
+dall’indicazione del numero di specie di frutti utilizzate.
 
 Capitolo 6: Disposizioni finali
 Art. 23
@@ -655,17 +747,37 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizioni finali della modifica del 15 novembre 200618
+Disposizioni finali della modifica del 15 novembre 200639
 Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
 importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 31 dicembre
 2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle
 scorte.
 
-17
-18
+Disposizioni transitorie della modifica del 13 ottobre 201040
+1 Le derrate alimentari che non corrispondono agli articoli 2 capoverso 2 lettera f
 
-10
+nonché 5 capoverso 2 lettere e ed i nonché capoverso 4 nella versione della modifica
+del 13 ottobre 2010 della presente ordinanza possono essere importate, fabbricate e
+caratterizzate secondo il diritto previgente fino al 31 ottobre 2011 (un anno dopo
+l’entrata in vigore). Esse possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+2 Le derrate alimentari che non corrispondono agli articoli 11, 12 capoversi 1–3 e
 
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
+8–11, 13 capoverso 1, 14, 15, 16 capoverso 2, 20 lettere a e d–j, 21 capoverso 2 e 22
+nella versione della modifica del 13 ottobre 2010 della presente ordinanza possono
+essere importate, fabbricate e caratterizzate secondo il diritto previgente fino al
+31 ottobre 2012 (due anni dopo l’entrata in vigore). Esse possono essere consegnate
+ai consumatori fino a esaurimento delle scorte.
+
+39
+40
+
 RU 2006 4945
+RU 2010 4631
+
+11
+
+817.022.107
+
+12
+
+Derrate alimentari e oggetti d'uso
