@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "766.11"
 title: "Kantonale Rohrleitungsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/106172/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/106175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20215"
 format: "pdf"
 ---
@@ -134,9 +134,9 @@ Bewilligungsverfahren für den Bau
 Artikel 24 bis 29 der eidgenössischen Rohrleitungsverordnung [SR 746.11] für die Aussteckung und die
 Gesuchsunterlagen kommen sinngemäss zur Anwendung. Die Bewilligungsbehörde kann die Form der
 Gesuchsunterlagen festlegen.
-2 Gesuche für den Bau von Rohrleitungsanlagen sind einmal im Amtsblatt und im Amtsanzeiger oder, wo
+2 Gesuche für den Bau von Rohrleitungsanlagen sind einmal im Amtsblatt und im amtlichen Anzeiger
 
-kein solcher besteht, in ortsüblicher Weise bekannt zu machen.
+bekannt zu machen. [Fassung vom 25. 8. 2010]
 3 Die öffentliche Bekanntmachung kann durch eine persönliche Anzeige der Bewilligungsbehörde ersetzt
 
 werden, wenn nur wenige Einspracheberechtigte vorhanden sind.
@@ -188,3 +188,6 @@ BAG 98–74, in Kraft am 28. 12. 1998
 26.10.2005 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
 Kraft am 1. 1. 2006
+25.8.2010 V
+
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
