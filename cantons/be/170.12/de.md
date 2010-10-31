@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122772/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -56,32 +56,27 @@ abgeschlossen ist,
 
 b
 
-die neu entstehende Gemeinde eine Wohnbevölkerung von mindestens 1000 Personen zählt
-und
+die aus dem Zusammenschluss entstandene Gemeinde eine Wohnbevölkerung von mindestens
+1000 Personen zählt, [Fassung vom 24. 3. 2010]
 
 c
 
 die erforderlichen Finanzmittel (Art. 8) zur Verfügung stehen.
 
-2 Auf begründetes Gesuch hin kann die Finanzhilfe ausnahmsweise gewährt werden, wenn die neu
+2 Auf begründetes Gesuch hin kann die Finanzhilfe ausnahmsweise gewährt werden, wenn die aus dem
 
-entstehende Gemeinde eine Wohnbevölkerung von weniger als 1000, aber mindestens 500 Personen
-zählt.
+Zusammenschluss entstandene Gemeinde eine Wohnbevölkerung von weniger als 1000 Personen zählt.
+[Fassung vom 24. 3. 2010]
 3 Die Gesuche werden in der Reihenfolge ihres Eingangs berücksichtigt.
 
-Art. 4
+Art. 4 [Fassung vom 24. 3. 2010]
 Berechnung der Finanzhilfe
-1 Die Finanzhilfe ergibt sich aus der Multiplikation der Wohnbevölkerung aller am Zusammenschluss
-
+Die Finanzhilfe ergibt sich aus der Multiplikation der Wohnbevölkerung aller am Zusammenschluss
 beteiligten Gemeinden, dem Zusammenlegungsmultiplikator und einem Pro-Kopf-Beitrag von 400
 Franken.
-2 Für die Vorbereitung des Zusammenschlusses ausgerichtete projektbezogene Zuschüsse gemäss
-
-Artikel 34 Absätze 2 und 3 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich
-(FILAG [BSG 631.1]) werden bei dieser Berechnung in Abzug gebracht.
-
 Art. 5
 Wohnbevölkerung
+
 1 Die Wohnbevölkerung wird nach Artikel 7 FILAG ermittelt. Massgebend sind die Zahlen für das dem
 
 Zusammenschluss vorausgegangene Jahr.
@@ -118,11 +113,16 @@ entstandene Gemeinde im Rahmen der vom Regierungsrat und vom Grossen Rat bereitg
 
 Gemeinde- und Kirchendirektion angefochten werden. Deren Entscheid ist kantonal letztinstanzlich
 [Fassung vom 10. 4. 2008] .
-Art. 10
-Übergangsbestimmung
-An Gemeinden, die sich vor dem Inkrafttreten dieses Gesetzes, aber nach dem 1. Januar 2003
+Art. 10 [Fassung vom 24. 3. 2010]
+Übergangsbestimmungen
+1 An Gemeinden, die sich vor dem Inkrafttreten dieses Gesetzes, aber nach dem 1. Januar 2003
+
 zusammengeschlossen haben, kann rückwirkend eine Finanzhilfe nach diesem Gesetz ausgerichtet
 werden.
+2 Gemeinden, die eine Finanzhilfe nach diesem Gesetz erhalten haben, werden die bei der Berechnung
+
+der Finanzhilfe in Abzug gebrachten projektbezogenen Zuschüsse (Art. 34 Abs. 2 und 3 FILAG) [BSG
+631.1] rückwirkend erstattet.
 Art. 11
 Änderung eines Erlasses
 Das Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) wird
@@ -147,3 +147,5 @@ BAG 05–28, in Kraft am 1. 6. 2005
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
