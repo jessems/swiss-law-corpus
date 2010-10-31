@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101001-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er octobre 2010)
+du 31 août 1983 (Etat le 1er novembre 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -5430,8 +5430,8 @@ Canton de Genève
 
 120
 
-1er mai 2010–
-31 octobre 2010
+1er novembre 2010–
+31 mars 2011
 
 Canton du Jura
 
@@ -5439,15 +5439,15 @@ Canton du Jura
 
 120
 
-1er mai 2010–
-31 octobre 2010
+1er novembre 2010–
+31 mars 2011
 
 363
 
 Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon le ch. I
-des O du 31 mars 2010 (RO 2010 1509), du 12 mai 2010 (RO 2010 2081),
-du 18 août 2010 (RO 2010 3563) et du 17 sept. 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 4129).
+des O du 12 mai 2010 (RO 2010 2081), du 18 août 2010 (RO 2010 3563), du
+17 sept. 2010 (RO 2010 4129) et du 20 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4799).
 
 79
 
