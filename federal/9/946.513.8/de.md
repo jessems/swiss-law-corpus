@@ -5,19 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101001-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-946.513.8
 Verordnung
-über das Inverkehrbringen von nach ausländischen
-technischen Vorschriften hergestellten Produkten und
+über das Inverkehrbringen
+von nach ausländischen technischen Vorschriften
+hergestellten Produkten und
 über deren Überwachung auf dem Markt
+
+946.513.8
+
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Oktober 2010)
+vom 19. Mai 2010 (Stand am 1. November 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -52,10 +55,6 @@ Art. 2
 Ausnahmekatalog gemäss Artikel 16a Absatz 2 Buchstabe e THG
 
 Vom Grundsatz nach Artikel 16a Absatz 1 THG ausgenommen sind:
-a.
-
-die folgenden mit Chemikalien behandelten oder Chemikalien enthaltenden
-Produkte:
 
 AS 2010 2631
 1
@@ -65,48 +64,39 @@ SR 946.51
 
 946.513.8
 
-Aussenhandel
-
-1.
-
-bleihaltige Anstrichfarben und Lacke sowie damit behandelte Produkte
-(Anhang 2.8 der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 20052, ChemRRV),
-Anstrichfarben und Lacke, Dichtungsmassen, Textilien, Kunststoffe
-und Gummi, die verbotene kurzkettige Chlorparaffine nach Anhang 1.2
-ChemRRV enthalten,
-gefährliche Stoffe und Zubereitungen, die auf der Etikette oder dem
-Sicherheitsdatenblatt keine Angabe eines Herstellers als verantwortliche Person für das Inverkehrbringen nach Artikel 39 Absatz 1
-Buchstabe b und Anhang 2 Ziffer 1 Absatz 1 Buchstabe c in Verbindung mit Artikel 2 Absatz 1 Buchstabe c der Chemikalienverordnung
-vom 18. Mai 20053 enthalten,
-in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit
-solchen Stoffen, welche die Anforderungen nach den Anhängen 1.5,
-2.3, 2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
-Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
-Ziffer 1 und Anhang 2.17 ChemRRV nicht erfüllen,
-Wasch- und Reinigungsmittel, die Phosphat oder schwer abbaubare
-Bestandteile (Komplexbildner) nach Anhang 2.1 Ziffer 2 Absatz 1
-Buchstaben a–d sowie Anhang 2.2 Ziffer 2 Absatz 1 Buchstaben a und
-b ChemRRV enthalten;
-
-2.
-3.
-
-4.
-5.
-6.
-
-b.
-
 2
 3
 4
 5
 6
 7
-8
 
 2
+
+Aussenhandel
+
+a.
+
+die folgenden mit Chemikalien behandelten oder Chemikalien enthaltenden
+Produkte:
+1. bleihaltige Anstrichfarben und Lacke sowie damit behandelte Produkte
+(Anhang 2.8 der Chemikalien-Risikoreduktions-Verordnung vom
+18. Mai 20052, ChemRRV),
+2. Anstrichfarben und Lacke, Dichtungsmassen, Textilien, Kunststoffe
+und Gummi, die verbotene kurzkettige Chlorparaffine nach Anhang 1.2
+ChemRRV enthalten,
+3. gefährliche Stoffe und Zubereitungen, die auf der Etikette oder dem Sicherheitsdatenblatt keine Angabe eines Herstellers als verantwortliche
+Person für das Inverkehrbringen nach Artikel 39 Absatz 1 Buchstabe b
+und Anhang 2 Ziffer 1 Absatz 1 Buchstabe c in Verbindung mit Artikel 2 Absatz 1 Buchstabe c der Chemikalienverordnung vom 18. Mai
+20053 enthalten,
+4. in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit solchen Stoffen, welche die Anforderungen nach den Anhängen 1.5, 2.3,
+2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
+5. Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
+Ziffer 1 und Anhang 2.17 ChemRRV nicht erfüllen,
+6. Wasch- und Reinigungsmittel, die Phosphat oder schwer abbaubare Bestandteile (Komplexbildner) nach Anhang 2.1 Ziffer 2 Absatz 1 Buchstaben a–d sowie Anhang 2.2 Ziffer 2 Absatz 1 Buchstaben a und b
+ChemRRV enthalten;
+
+b.
 
 die folgenden Lebensmittel:
 1. alkoholische Süssgetränke, welche keinen Hinweis auf den Alkoholgehalt nach Artikel 3 Absatz 2 der Verordnung des EDI vom 23. November 20054 über alkoholische Getränke aufweisen,
@@ -117,9 +107,6 @@ nach Artikel 46 der Alkoholverordnung vom 12. Mai 19995 enthalten,
 mit dem Kleinhandelspreis in Schweizerfranken und der Firmenbezeichnung oder Reversnummer des inländischen Herstellers oder des
 Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 19696 in Verbindung mit Artikel 31 der
 Tabaksteuerverordnung vom 14. Oktober 20097 versehen sind,
-4. Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen, deren
-Verpackungen nicht mit die Warnhinweise ergänzenden Abbildungen
-nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober 20048
 
 SR 814.81
 SR 813.11
@@ -127,12 +114,16 @@ SR 817.022.110
 SR 680.11
 SR 641.31
 SR 641.311
-SR 817.06
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
+4.
+
+Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen, deren
+Verpackungen nicht mit die Warnhinweise ergänzenden Abbildungen
+nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober 20048
 in Verbindung mit der Verordnung des EDI vom 10. Dezember 20079
 über kombinierte Warnhinweise auf Tabakprodukten versehen sind,
 5. Lebensmittel und Rohstoffe, die keine Angabe des Produktionslandes
@@ -145,9 +136,7 @@ Käfighaltung von Hühnern und ohne Deklaration nach den Artikeln 2,
 26. November 200311 (LDV),
 7. Lebensmittel ohne Deklaration hinsichtlich unbeabsichtigter Vermischungen mit allergenen Substanzen nach Artikel 8 Absatz 3 LKV,
 8. Lebensmittel, die einen Hinweis auf die Herstellung ohne Gentechnik
-tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der
-Verordnung des EDI vom 23. November 200512 über gentechnisch
-veränderte Lebensmittel nicht genügt,
+tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des EDI vom 23. November 200512 über gentechnisch veränderte Lebensmittel nicht genügt,
 9. Lebensmittel, die mit Verfahren hergestellt wurden, die nach Artikel 20
 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 23. November 200513 bewilligungspflichtig sind, sowie Lebensmittel,
@@ -161,6 +150,7 @@ nicht erfüllen,
 Deklaration nach den Artikeln 2, 3 und 5 LDV;
 c.
 
+8
 9
 10
 11
@@ -173,7 +163,7 @@ die folgenden übrigen Produkte:
 1. Textilien, welche die Anforderungen bezüglich Entflammbarkeit und
 Brennbarkeit textiler Materialien nach den Artikeln 16–20 der Verordnung des EDI vom 23. November 200515 über Gegenstände für den
 Humankontakt nicht erfüllen,
-
+SR 817.06
 SR 817.064
 SR 817.022.21
 SR 916.51
@@ -200,7 +190,7 @@ Erlassen entsprechen:
 von Bahnen
 – Ausführungsbestimmungen zu den in dieser Ziffer genannten
 Erlassen,
-3. die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
+die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
 Luftreinhalte-Verordnung vom 16. Dezember 198521 nicht erfüllen:
 – Gebläsebrenner für Heizöl extraleicht oder Gas bis 350 kW
 – Heizkessel für Gebläsebrenner für Heizöl extraleicht oder Gas bis
@@ -208,12 +198,10 @@ Luftreinhalte-Verordnung vom 16. Dezember 198521 nicht erfüllen:
 – Heizkessel mit atmosphärischen Brennern für Öl und Gas bis
 350 kW
 – Heizkessel für Holz und Kohle bis 350 kW,
-4. dem Edelmetallkontrollgesetz vom 20. Juni 193322 unterstellte Waren,
-welche die Vorschriften betreffend Feingehalte und betreffend die
-Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach
-den Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht
-erfüllen,
-5. die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
+dem Edelmetallkontrollgesetz vom 20. Juni 193322 unterstellte Waren,
+welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
+Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
+die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
 und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung vom 7. Dezember 199823 nicht einhalten:
 – Wassererwärmer, Warmwasser- und Wärmespeicher
 – netzbetriebene elektrische Haushaltskühl-, Tiefkühl- und Gefriergeräte sowie deren Kombination
@@ -221,8 +209,14 @@ und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung 
 – netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
 – netzbetriebene Elektrobacköfen
 – netzbetriebene komplexe Set-Top-Boxen,
-6.24 der Verordnung vom 4. Juni 201025 über die Deklaration von Holz und
-Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vor16
+
+3.
+
+4.
+
+5.
+
+16
 17
 18
 19
@@ -230,8 +224,6 @@ Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vor16
 21
 22
 23
-24
-25
 
 4
 
@@ -243,15 +235,13 @@ SR 734.42
 SR 814.318.142.1
 SR 941.31
 SR 730.01
-Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
-Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
-SR 944.021
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-schriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen.
+6.24 der Verordnung vom 4. Juni 201025 über die Deklaration von Holz und
+Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen.
 Art. 3
 
 Überprüfung der Ausnahmen gemäss Artikel 2
@@ -295,6 +285,9 @@ Markt produzieren.
 
 2 Das Gesuch muss enthalten:
 
+24
+25
+
 a.
 
 den Namen und die Adresse der Gesuchstellerin oder des Gesuchstellers und
@@ -309,6 +302,16 @@ c.
 
 Angaben über die Zusammensetzung sowie die wesentlichen Spezifikationen des Lebensmittels;
 
+Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
+Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
+SR 944.021
+
+5
+
+946.513.8
+
+Aussenhandel
+
 d.
 
 Angaben darüber, welche Bestimmungen des schweizerischen Rechts nicht
@@ -320,12 +323,7 @@ den Nachweis, dass das Lebensmittel den technischen Vorschriften der EU
 und, bei unvollständiger oder fehlender Harmonisierung in der EU, den
 technischen Vorschriften eines Mitgliedstaats der EU oder des EWR entspricht;
 
-5
-
-946.513.8
 f.
-
-Aussenhandel
 
 Dokumente oder Darlegungen, die glaubhaft machen, dass das Lebensmittel
 in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig
@@ -357,7 +355,6 @@ Produktinformation
 1 Das BAG prüft, ob das Verpackungsmuster mit Etikette die Anforderungen an die
 
 Produktinformation nach Artikel 16e THG erfüllt.
-
 2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das
 
 BAG eine Änderung der Produktinformation einschliesslich der Sachbezeichnung
@@ -365,10 +362,11 @@ nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit vo
 Personen gefährden würde.
 3 Vorbehalten bleiben:
 
-26
-27
-
 6
+
+Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+946.513.8
 
 a.
 
@@ -379,14 +377,7 @@ b.
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
 199727.
 
-SR 232.11
-SR 910.12
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
 Art. 7
-
-946.513.8
 
 Allgemeinverfügungen
 
@@ -438,22 +429,15 @@ Art. 9
 Wirkung der Allgemeinverfügung
 
 Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
-
-28
-
 a.
 
+26
+27
+28
+
 aus einem EU- oder EWR-Mitgliedstaat, welche die folgenden Voraussetzungen erfüllen:
-1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
-der Allgemeinverfügung,
-2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
-3. sie sind in dem EU- oder EWR-Mitgliedstaat, auf dessen Vorschriften
-Bezug genommen wird, rechtmässig in Verkehr;
-
-b.
-
-aus der Schweiz, welche die folgenden Voraussetzungen erfüllen:
-
+SR 232.11
+SR 910.12
 SR 172.021
 
 7
@@ -467,20 +451,26 @@ Aussenhandel
 sie entsprechen der das Lebensmittel identifizierenden Beschreibung
 der Allgemeinverfügung,
 sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
-bei ihrer Herstellung werden die schweizerischen Vorschriften über den
-Arbeitnehmer- und den Tierschutz eingehalten.
+sie sind in dem EU- oder EWR-Mitgliedstaat, auf dessen Vorschriften
+Bezug genommen wird, rechtmässig in Verkehr;
 
 2.
 3.
+b.
 
 Art. 10
 
+aus der Schweiz, welche die folgenden Voraussetzungen erfüllen:
+1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
+der Allgemeinverfügung,
+2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
+3. bei ihrer Herstellung werden die schweizerischen Vorschriften über den
+Arbeitnehmer- und den Tierschutz eingehalten.
 Änderung der technischen Vorschriften
 
 1 Ändern die technischen Vorschriften für ein Lebensmittel, so hat dieses den neuen
 
 Vorschriften zu entsprechen.
-
 2 Werden die einer Allgemeinverfügungen über Lebensmittel zugrunde liegenden
 
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
@@ -513,7 +503,14 @@ diese vorzulegen.
 Vollzugsorgan kann verlangen, dass von den massgebenden technischen
 Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch
 vorgelegt wird.
+
+8
+
+Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
 Art. 13
+
+946.513.8
 
 Form und Verfahren der Marktüberwachung
 
@@ -522,13 +519,6 @@ Form und Verfahren der Marktüberwachung
 Schweiz in Verkehr gebracht werden, werden in Form einer Allgemeinverfügung
 nach den Artikeln 19 Absatz 7 und 20 Absatz 5 THG getroffen. Betrifft eine Massnahme lediglich einzelne Exemplare oder eine Serie eines Produkts, so kann die
 Massnahme in Form einer Einzelverfügung getroffen werden.
-
-8
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-946.513.8
-
 2 Erfolgt das Inverkehrbringen eines Produktes gestützt auf einen Staatsvertrag, so
 
 erfolgt die Marktüberwachung nach Massgabe des Staatsvertrages und, subsidiär,
@@ -576,17 +566,18 @@ Veröffentlichung der Massnahmen
 
 Form einer Allgemeinverfügung nach Artikel 19 Absatz 7 THG, so veröffentlicht sie
 diese im Bundesblatt.
-2 Sie zeigt den Eintritt der Rechtskraft der Allgemeinverfügung im Bundesblatt an.
-3 Die zuständige Behörde des Bundes informiert umgehend das zuständige kantonale
-
-Vollzugsorgan, das SECO und die Wettbewerbskommission über die Eröffnung
-einer Allgemeinverfügung und den Eintritt von deren Rechtskraft.
 
 9
 
 946.513.8
 
 Aussenhandel
+
+2 Sie zeigt den Eintritt der Rechtskraft der Allgemeinverfügung im Bundesblatt an.
+3 Die zuständige Behörde des Bundes informiert umgehend das zuständige kantonale
+
+Vollzugsorgan, das SECO und die Wettbewerbskommission über die Eröffnung
+einer Allgemeinverfügung und den Eintritt von deren Rechtskraft.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 16
@@ -634,42 +625,47 @@ Art. 19
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
 
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.29
 2 Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199829.
+199830.
+
+29
+30
+
+10
+
+Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4611).
+SR 730.01
+
+Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 Art. 20
+
+946.513.8
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-29
-
-10
-
-SR 730.01
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
+11
 
 946.513.8
+
+Aussenhandel
+
 Anhang
 (Art. 18)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…30
+…31
 
-30
-
-Die Änd. können unter AS 2010 2631 konsultiert werden.
-
-11
-
-946.513.8
+31
 
 12
 
-Aussenhandel
+Die Änd. können unter AS 2010 2631 konsultiert werden.
