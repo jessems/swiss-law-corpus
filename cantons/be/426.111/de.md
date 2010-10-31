@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117307/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/117310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -226,9 +226,10 @@ d
 
 die Möglichkeit zur Einsprache und der Kreis der Einspracheberechtigten.
 
-2 Der Schutzbeschluss nach Artikel 40 des Gesetzes ist im Amtsblatt und Amtsanzeiger zu
+2 Der Schutzbeschluss nach Artikel 40 des Gesetzes ist im Amtsblatt und im amtlichen Anzeiger [Fassung
 
-veröffentlichen.
+vom 25. 8. 2010] zu veröffentlichen.
+
 Art. 10
 Verzeichnis der Naturschutzgebiete und -objekte
 1 Das Naturschutzinspektorat führt ein öffentlich zugängliches Verzeichnis der geschützten Gebiete von
@@ -1624,3 +1625,5 @@ Jagdverordnung, BAG 03–29 (Art. 38), in Kraft am 1. 5. 2003
 BAG 03–97, in Kraft am 1. 1. 2004
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010

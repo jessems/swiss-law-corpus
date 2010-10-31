@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117307/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/117310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -230,7 +230,7 @@ la possibilité de former opposition et les personnes habilitées à le faire.
 
 2 La décision de mise sous protection selon l'article 40 de la loi est publiée dans la Feuille officielle du
 
-Jura bernois et dans la feuille d'avis officielle. [Introduit le 24. 1. 1996]
+Jura bernois et dans la feuille officielle d'avis [Teneur du 25. 8. 2010] . [Introduit le 24. 1. 1996]
 Art. 10
 Liste des réserves naturelles et des objets naturels protégés
 1 L'Inspection de la protection de la nature tient une liste, accessible au public, des réserves naturelles
@@ -1587,5 +1587,7 @@ ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégiq
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
