@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20100301-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.51
 
 (VGVL)
-vom 23. November 2005 (Stand am 1. März 2010)
+vom 23. November 2005 (Stand am 1. November 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 22 Absatz 4, 23 Absatz 2, 24 Absatz 5, 25 Absatz 2,
@@ -93,6 +93,7 @@ Gesuch
 1 Das Gesuch um Bewilligung eines GVO-Erzeugnisses ist dem Bundesamt für
 
 Gesundheit (BAG) in einer Amtssprache oder in Englisch einzureichen.
+
 2 Es muss die folgenden Angaben enthalten:3
 
 a.4 die Angaben gemäss Anhang 1;
@@ -105,9 +106,10 @@ c.
 die Angaben nach Artikel 14 Absätze 1 und 3 der Freisetzungsverordnung
 vom 25. August 19995.
 
-3 Das BAG kann weitere Unterlagen einfordern oder, nach Absprache mit der Ge-
+3 Das
 
-suchstellerin, auf deren Kosten beschaffen.
+BAG kann weitere Unterlagen einfordern oder, nach Absprache mit der
+Gesuchstellerin, auf deren Kosten beschaffen.
 Art. 46
 
 Prüfung der Unterlagen
@@ -136,11 +138,11 @@ nach Artikel 22 Absatz 2 LGV genügt.7
 3 Die Bewilligung ist auf zehn Jahre zu befristen. Sie kann auf Gesuch hin erneuert
 
 werden. Sie erlischt, wenn vor Ablauf der Bewilligungsfrist kein Gesuch auf Erneuerung eingereicht wird.
+
 4 Die Bewilligung wird erneuert, wenn nicht neue wissenschaftliche Erkenntnisse
 
 eine Neubeurteilung erfordern.
 5 Die Bewilligung wird widerrufen, wenn die Voraussetzungen, unter denen sie
-
 erteilt wurde, nicht mehr gegeben sind, insbesondere, wenn:
 
 3
@@ -194,20 +196,20 @@ fen oder Verarbeitungshilfsstoffen, die gentechnisch veränderte Pflanzen sind,
 enthalten oder daraus gewonnen wurden, wenn:
 a.
 
-sie von einer ausländischen Behörde in einem Verfahren, das mit demjenigen nach VGVL vergleichbar ist, als geeignet für die Verwendung in Lebensmitteln beurteilt worden sind; und
+sie von einer ausländischen Behörde in einem Verfahren, das mit demjenigen nach VGVL vergleichbar ist, als geeignet für die Verwendung in
+Lebensmitteln beurteilt worden sind; und
 
 b.
 
 die folgenden Voraussetzungen erfüllt sind:
-1. Die Anteile überschreiten nicht den Wert von 0,5 Massenprozent, bezogen auf die Zutat.
+1. Die Anteile überschreiten nicht den Wert von 0,5 Massenprozent,
+bezogen auf die Zutat.
 2. Eine Gesundheitsgefährdung kann aufgrund einer Beurteilung durch
 das BAG nach dem Stand der Wissenschaft ausgeschlossen werden.
 3. Geeignete Nachweisverfahren und Referenzmaterialien sind öffentlich
 verfügbar.
 
-2 Handelt es sich um geringe Anteile von Lebensmitteln, Zusatzstoffen oder Ver-
-
-arbeitungshilfsstoffen, die gentechnisch veränderte Pflanzen sind oder enthalten, so
+2 Handelt es sich um geringe Anteile von Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, die gentechnisch veränderte Pflanzen sind oder enthalten, so
 setzt die Tolerierung zudem voraus, dass eine Umweltgefährdung aufgrund einer
 Beurteilung durch das BAFU nach dem Stand der Wissenschaft ausgeschlossen
 werden kann.
@@ -238,6 +240,7 @@ Lebensmittel und Gebrauchsgegenstände
 4 Es kann das Inverkehrbringen von Erzeugnissen nach Absatz 1 einschränken oder
 
 mit Auflagen versehen.
+
 5 Gentechnisch veränderte Materialien, die nach Absatz 1 in Lebensmitteln, Zusatz-
 
 stoffen oder Verarbeitungshilfsstoffen toleriert werden, werden in Anhang 2 aufgeführt.
@@ -264,6 +267,7 @@ dem Hinweis «gentechnisch verändert» oder «genetisch verändert» zu kennzei
 fenden Zutat, dem betreffenden Stoff oder dem betreffenden Mikroorganismus
 anzubringen. Falls kein Verzeichnis der Zutaten vorhanden ist, ist der Hinweis bei
 der Sachbezeichnung aufzuführen.
+
 5 Ist eine Zutat oder ein Stoff im Verzeichnis der Zutaten oder in der Sachbezeich-
 
 nung bereits als «aus X hergestellt» aufgeführt, so kann der Hinweis zu «gentechnisch verändert» oder «genetisch verändert» abgekürzt werden.
@@ -272,6 +276,7 @@ nung bereits als «aus X hergestellt» aufgeführt, so kann der Hinweis zu «gen
 nisch verändert» oder «genetisch verändert» in einer Fussnote zum Verzeichnis der
 Zutaten angebracht werden. Die Angaben in der Fussnote müssen in mindestens
 gleicher Schriftgrösse angebracht werden wie das Verzeichnis der Zutaten.
+
 7 Auf den Hinweis kann beim Vorhandensein von Material, das aus GVO besteht,
 
 solche enthält oder daraus gewonnen ist, verzichtet werden, wenn:
@@ -321,7 +326,8 @@ a.
 
 anhand einer lückenlosen Dokumentation belegt werden kann, dass:
 1. das Lebensmittel und die für das Lebensmittel verwendeten Zutaten,
-Stoffe, Verarbeitungshilfsstoffe oder Mikroorganismen nach den Absätzen 1–3 nicht aus gentechnisch veränderten Organismen stammen,
+Stoffe, Verarbeitungshilfsstoffe oder Mikroorganismen nach den
+Absätzen 1–3 nicht aus gentechnisch veränderten Organismen stammen,
 2. bei der Produktion des Lebensmittels keine GVO verwendet wurden;
 davon ausgenommen sind Tierarzneimittel, und
 3. die geeigneten Massnahmen ergriffen wurden, um das Vorhandensein
@@ -418,7 +424,8 @@ a.
 6
 
 die Identifikation von Punkten entlang des Warenflusses beim Umgang mit
-Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, an denen unerwünschte Vermischungen auftreten können;
+Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, an denen
+unerwünschte Vermischungen auftreten können;
 SR 817.022.21
 ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
 Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
@@ -426,9 +433,9 @@ bezogen werden.
 
 Gentechnisch veränderte Lebensmittel
 
-b.
-
 817.022.51
+
+b.
 
 die Festlegung von Vorgaben und Massnahmen an den Punkten nach Buchstabe a, um unerwünschte Vermischungen zu vermeiden;
 
@@ -743,11 +750,16 @@ MON-ØØ6Ø3-6
 
 keine
 
+Mais GA21
+MON-ØØØ21-9
+
+keine
+
 22
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1057).
-Fassung gemäss Ziff. I der V des BAG vom 8. Febr. 2010, in Kraft seit 1. März 2010
-(AS 2010 667).
+Fassung gemäss Ziff. I der V des BAG vom 15. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4667).
 
 11
 
