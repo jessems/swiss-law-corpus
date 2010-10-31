@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/117426/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/117435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -565,12 +565,13 @@ Artenschutz
 Bundesrecht genannten geschützt sind.
 3 Er legt die erforderlichen Schutzmassnahmen fest, soweit sie für das ganze Kantonsgebiet gelten. In
 
-den übrigen Fällen ist die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10.
-1997]zuständig.
-4 Das Naturschutzinspektorat kann widerrechtlich behändigte Pflanzen und Tiere beschlagnahmen und
+den übrigen Fällen ist die Volkswirtschaftsdirektion zuständig.
+4 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] kann widerrechtlich
 
-fehlbare Personen um Ersatz innert Frist verpflichten, unter Androhung der Ersatzvornahme. In
-Ausnahmefällen kann eine angemessene Ersatzleistung in Geld festgesetzt werden.
+behändigte Pflanzen und Tiere beschlagnahmen und fehlbare Personen um Ersatz innert Frist
+
+verpflichten, unter Androhung der Ersatzvornahme. In Ausnahmefällen kann eine angemessene
+Ersatzleistung in Geld festgesetzt werden.
 Art. 32
 2. Ausnahmen
 1 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] kann aus wichtigen
@@ -603,10 +604,12 @@ Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] , soweit dafür nicht eine 
 Tierschutzgesetzgebung, der Jagdgesetzgebung oder der Fischereigesetzgebung erforderlich ist.
 Art. 35
 Ansiedlung fremder Tier- und Pflanzenarten
-1 Gesuche um Ansiedlung landes- und standortfremder Tier- und Pflanzenarten sind beim
+1 Gesuche um Ansiedlung landes- und standortfremder Tier- und Pflanzenarten sind bei der zuständigen
 
-Naturschutzinspektorat einzureichen.
-2 Das Naturschutzinspektorat leitet die Gesuche mit seinem Mitbericht an die Bundesbehörden weiter.
+Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] einzureichen.
+2 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] leitet die Gesuche mit
+
+ihrem Mitbericht an die Bundesbehörden weiter.
 3 Bei Gesuchen um Ansiedlung landes- oder standortfremder Tierarten, die der Jagd- oder der
 
 Fischereigesetzgebung unterstehen, treten die Fachstellen für Jagd oder Fischerei an die zuständige
@@ -626,7 +629,7 @@ Schutzziel und die Schutzmassnahmen.
 Schutzbeschlüsse.
 4 Unterschutzstellungen können bei der zuständigen Stelle der Volkswirtschaftsdirektion [Fassung vom 29.
 
-10. 1997]oder der Gemeinde beantragt werden.
+10. 1997] oder der Gemeinde beantragt werden.
 
 Art. 37
 2. Einspracheverfahren
@@ -634,9 +637,8 @@ Art. 37
 1 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] veranlasst die öffentliche
 
 Auflage des Planentwurfs und der Vorschriften in den betroffenen Gemeinden und orientiert soweit
-
 bekannt die betroffenen Grundeigentümer.
-2 Die Auflage wird im Amtsblatt und im Amtsanzeiger veröffentlicht.
+2 Die Auflage wird im Amtsblatt und im amtlichen Anzeiger [Fassung vom 24. 3. 2010] veröffentlicht.
 3 Nach der Mitteilung oder der Veröffentlichung im Amtsblatt darf im Schutzgebiet oder am Schutzobjekt
 
 gemäss Planentwurf nichts mehr unternommen werden, was den Schutzzweck beeinträchtigen könnte.
@@ -699,8 +701,8 @@ Art. 42
 Beratung
 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] berät und unterstützt die
 Gemeinden bei der Durchführung der Naturschutzaufgaben.
-Art. 43
 
+Art. 43
 Naturschutzpolizei
 1. Aufgaben
 1 Die Naturschutzpolizei ist unter Aufsicht der Volkswirtschaftsdirektion Sache der zuständigen Stelle der
@@ -764,7 +766,6 @@ Formelle Enteignung
 1 Mit dem Schutzbeschluss nach Artikel 40 ist dem Kanton oder den Gemeinden das Enteignungsrecht für
 
 die Erreichung der im Beschluss festgehaltenen Schutzziele erteilt.
-
 2 Das Enteignungsrecht erstreckt sich auf die dinglichen und obligatorischen Rechte sowie
 
 Nachbarrechte, die zur Erreichung des Schutzzieles nötig sind oder ihm entgegenstehen.
@@ -832,8 +833,8 @@ aufgenommen.
 
 Jahres der Teuerung angepasst, sobald diese zehn Prozent erreicht hat.
 Art. 54
-Vergütungen
 
+Vergütungen
 1 Der Kanton vergütet den von ihm beauftragten Organisationen und Fachstellen die Aufwendungen, die
 
 mit der zweckmässigen und rationellen Aufgabenerfüllung verbunden sind und nicht durch Einnahmen
@@ -900,8 +901,8 @@ Beschwerde geführt werden.
 2 Im Übrigen gilt das VRPG.
 
 Art. 61 [Fassung vom 28. 1. 2009]
-Beschwerdebefugnis von Gemeinden und Organisationen
 
+Beschwerdebefugnis von Gemeinden und Organisationen
 Gegen Verfügungen über vorläufige Massnahmen, Bewilligungen, Ausnahmen, Beschlagnahmung,
 Wiederherstellung und Ersatz sind auch die zuständigen Gemeindebehörden und private Organisationen
 nach Artikel 40a des Baugesetzes [BSG 721.0] zur Beschwerde befugt.
@@ -950,8 +951,8 @@ Baugesetz, BAG 97–130 (III.), in Kraft am 1. 1. 1998
 BAG 97–94, in Kraft am 1. 1. 1998
 27.11.2000 G
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
-25.3.2002 G
 
+25.3.2002 G
 über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
@@ -959,3 +960,5 @@ BAG 97–94, in Kraft am 1. 1. 1998
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 28.1.2009 G
 Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
+24.3.2010 G
+Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
