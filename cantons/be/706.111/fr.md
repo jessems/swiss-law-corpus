@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/108605/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -71,22 +71,23 @@ subvention en vertu des articles 7 et 8.
 et 20 000 francs.
 Art. 6a [Introduit le 24. 10. 2007]
 Conférences régionales
-1 Une subvention de base de 8000 à 12 000 francs et une subvention par habitant de 55 centimes à un
+1 Le canton accorde à chaque conférence régionale une subvention de base de 8000 à 12 000 francs
 
-franc sont accordées à chaque conférence régionale pour ses frais administratifs. Le Conseil-exécutif fixe
-chaque année le montant de la subvention par habitant.
-2 L’importance démographique dont dépend la subvention par habitant est déterminée en application de
+ainsi qu'une subvention par habitant de 55 centimes à un franc. Le Conseil-exécutif fixe chaque année le
+montant de la subvention de base et de la subvention par habitant pour chaque conférence régionale.
+[Teneur du 25. 8. 2010]
+2 L'importance démographique dont dépend la subvention par habitant est déterminée en application des
 
-l’article 7 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges
-(LPFC) [RSB 631.1].
+articles 7 et 9 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges
+(LPFC) [RSB 631.1]. [Teneur du 25. 8. 2010]
 3 Les frais de traduction effectifs de la conférence régionale bilingue de Biel/Bienne-Seeland-Jura bernois
 
 sont pris en charge en sus par le canton.
-4 En vue de l’accomplissement des tâches régionales conformément aux prescriptions de la législation sur
+4 En vue de l'accomplissement des tâches régionales conformément aux prescriptions de la législation sur
 
-la politique régionale, le canton accorde aux conférences régionales une subvention de base ainsi qu’une
+la politique régionale, le canton accorde aux conférences régionales une subvention de base ainsi qu'une
 subvention variant en fonction des prestations; ces subventions sont versées en sus de celles qui sont
-prévues à l’alinéa 1, en particulier sur la base des critères suivants:
+prévues à l'alinéa 1, en particulier sur la base des critères suivants:
 a
 
 nombre de communes que compte la région,
@@ -97,16 +98,16 @@ nombre et importance des projets figurant dans le programme cantonal de mise en 
 
 c
 
-travaux effectués au cours de l’exercice, et
+travaux effectués au cours de l'exercice, et
 
 d
 
 prestations propres de la région.
 
-5 Les subventions au sens de l’alinéa 4 se montent à 75 pour cent au plus des frais afférents à
+5 Les subventions au sens de l'alinéa 4 se montent à 75 pour cent au plus des frais afférents à
 
-l’accomplissement des tâches régionales et sont versées par le service compétent de la Direction de
-l’économie publique.
+l'accomplissement des tâches régionales et sont versées par le service compétent de la Direction de
+l'économie publique.
 Art. 7 [Teneur du 24. 10. 2007]
 Plans
 1 Les plans des régions peuvent bénéficier d’une subvention de 75 pour cent des frais au plus. Le
@@ -302,3 +303,5 @@ article 15
 ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
 24.6.2009 O
 ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
