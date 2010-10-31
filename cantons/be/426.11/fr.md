@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/117426/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/117435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -648,7 +648,9 @@ Art. 37
 
 publication du projet de plan ainsi que des prescriptions prévues dans les communes touchées et il
 renseigne les propriétaires fonciers concernés qui lui sont connus.
-2 La mise à l'enquête est publiée dans la Feuille officielle et dans la feuille d'avis officielle.
+2 La mise à l'enquête est publiée dans la Feuille officielle et dans la feuille officielle d'avis [Teneur du 24. 3.
+
+2010].
 3 Après la communication ou la publication dans la Feuille officielle, rien qui puisse porter atteinte au but
 
 de la protection ne saurait être entrepris dans la zone protégée ou sur l'objet protégé en vertu du plan.
@@ -703,6 +705,7 @@ fondamentale en matière de construction.
 2 La procédure relative à une modification minime de plans d'affectation s'applique par analogie à de
 
 minimes modifications de la décision de mise sous protection.
+
 3 Le préfet ou la préfète statue sur les dérogations aux décisions de mise sous protection. Les
 
 prescriptions sur la procédure d'octroi du permis de construire s'appliquent par analogie à cette procédure.
@@ -766,7 +769,6 @@ Décisions de l'autorité cantonale de surveillance
 
 l'économie publique lui impartit un délai convenable pour qu'elle prenne les mesures nécessaires, sous
 commination d'exécution par substitution.
-
 2 Lorsque les mesures nécessaires ne sont pas prises durant le délai fixé ou ne sont pas exécutées
 
 conformément aux prescriptions, la Direction de l'économie publique les fait exécuter aux frais de la
@@ -829,6 +831,7 @@ biotopes et pour les mesures de compensation écologique d'importance locale.
 
 Art. 53
 Dédommagements et indemnités
+
 1 Un dédommagement équitable est convenu en compensation des charges imposées à l'exploitation
 
 ainsi que des mesures prises en matière d'entretien, d'aménagement et de plantation. Il n'excédera pas le
@@ -899,8 +902,8 @@ Prescription
 2 La prescription absolue survient après six ans.
 
 Art. 59
-Dispositions diverses
 
+Dispositions diverses
 1 Lorsque l'acte punissable a été commis dans l'entreprise commerciale d'une personne morale ou d'une
 
 société en nom collectif ou en commandite, celle-ci répond solidairement de l'amende, du gain à restituer,
@@ -953,8 +956,8 @@ la présidente: Zbinden
 le vice-chancelier: Krähenbühl
 ACE no 3993 du 17 novembre 1993:
 entrée en vigueur le 1er janvier 1994
-Appendice
 
+Appendice
 15.9.1992 L
 BL 1993/6; en vigueur dès le 1. 1. 1994
 Modifications
@@ -976,3 +979,5 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 28.1.2009 L
 ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
+24.3.2010 L
+ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
