@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/123094/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/123098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -13,20 +13,20 @@ format: "pdf"
 25 octobre 2006
 
 Ordonnance
-sur l’examen de notaire (OExN)
+sur l'examen de notaire (OExN)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 5, alinéa 4 de la loi du 22 novembre 2005 sur le notariat (LN) [RSB 169.11],
+vu l'article 5, alinéa 4 de la loi du 22 novembre 2005 sur le notariat (LN) [RSB 169.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-1. Admission à l’examen de notaire
+1. Admission à l'examen de notaire
 Art. 1
-1 Est admise à se présenter à l’examen, toute personne qui
+1 Est admise à se présenter à l'examen, toute personne qui
 
 a
 
-possède une licence ou un diplôme de master en droit d’une université suisse ou un diplôme
-équivalent délivré par une université de l’un des Etats qui ont conclu avec la Suisse un accord de
-reconnaissance mutuelle des diplômes et qui assurent la réciprocité pour l’admission à l’examen
+possède une licence ou un diplôme de master en droit d'une université suisse ou un diplôme
+équivalent délivré par une université de l'un des Etats qui ont conclu avec la Suisse un accord de
+reconnaissance mutuelle des diplômes et qui assurent la réciprocité pour l'admission à l'examen
 de notaire;
 
 b
@@ -35,15 +35,16 @@ a suivi un stage dans le canton de Berne;
 
 c
 
-a passé l’examen préliminaire en comptabilité à l’Université de Berne, et
+a passé l'examen préliminaire en comptabilité à l'Université de Berne ou, si celle-ci ne le propose
+pas en français, à l'Université de Neuchâtel ou à celle de Fribourg, et [Teneur du 25. 8. 2010]
 
 d
 
 présente une attestation de capacité civile.
 
-2 Le président ou la présidente de la commission des examens de notaire statue sur l’admission à
+2 Le président ou la présidente de la commission des examens de notaire statue sur l'admission à
 
-l’examen.
+l'examen.
 2. Commission des examens de notaire
 Art. 2
 Composition et nomination
@@ -73,8 +74,8 @@ les expertes en comptabilité nécessaires pour un mandat de quatre ans.
 
 particuliers.
 3. Stage
-Art. 4
 
+Art. 4
 Principe
 1 Le stage doit offrir une formation centrée sur la pratique dans le cadre d’un engagement pour une durée
 
@@ -134,6 +135,7 @@ Les stages ou les parties de stage effectués plus de dix ans avant le début de
 imputables.
 Art. 10
 Imputabilité d’activités professionnelles juridiques
+
 1 Le président ou la présidente de la commission des examens de notaire peut, sur demande, imputer
 
 entièrement ou partiellement une activité professionnelle juridique sur la durée du stage.
@@ -222,7 +224,6 @@ Durée
 2 Les épreuves orales durent 20 minutes chacune.
 
 Art. 15
-
 Examen préliminaire de comptabilité
 1 L’examen préliminaire de comptabilité est écrit. La note est fixée par l’expert ou l’experte en comptabilité
 
@@ -290,8 +291,8 @@ Art. 21
 Notification
 La décision de la commission des examens de notaire constatant la réussite ou l’échec à l’examen de
 notaire est notifiée par écrit aux candidats et aux candidates.
-Art. 22
 
+Art. 22
 Utilisation de moyens non autorisés
 1 Quiconque influe ou essaie d’influer sur une note d’examen en trichant, notamment en utilisant des
 
@@ -347,8 +348,8 @@ Nombre d’examens
 Deux examens de notaire sont prévus au cours de l’année civile où la présente ordonnance entre en
 vigueur ainsi que lors de l’année civile suivante.
 Art. 28
-Abrogation d’un acte législatif
 
+Abrogation d’un acte législatif
 L’ordonnance du 19 octobre 1994 sur l’examen de notaire (RSB 169.221) est abrogée.
 Art. 29
 Entrée en vigueur
@@ -362,7 +363,9 @@ Appendice
 ROB 06–119; en vigueur dès le 1. 1. 2007
 Modifications
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 13.1.2010 O
 ROB 10–17; en vigueur dès le 1. 4. 2010
+25.8.2010 O
+ROB 10–67; en vigueur dès le 1. 11. 2010
