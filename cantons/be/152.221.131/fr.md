@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/127248/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/127252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ affaires communales,
 
 f
 
-feuilles officielles d'avis,
+... [Abrogée le 25. 8. 2010]
 
 g
 
@@ -413,12 +413,12 @@ L'Office des affaires communales et de l'organisation du territoire
 a
 
 coordonne les affaires communales dans l'administration cantonale et s'occupe des affaires concernant l'organisation des
-communes, les finances communales, le droit communal et la haute surveillance des communes, pour autant que ces
-affaires ne soient pas attribuées à une autre unité administrative;
+communes, les réformes communales, les finances communales, le droit communal et la haute surveillance des
+communes, pour autant que ces affaires ne soient pas attribuées à une autre unité administrative; [Teneur du 25. 8. 2010]
 
 b
 
-accomplit les tâches relatives à la surveillance des feuilles officielles d'avis;
+... [Abrogée le 25. 8. 2010]
 
 c
 
@@ -431,12 +431,12 @@ construire [Teneur du 25. 5. 2005] , pour autant qu'elles ne soient pas attribu�
 
 e
 
-statue sur la conformité à l’affectation de la zone agricole et sur les demandes de dérogation au sens des articles 24 à 24d
-et 37a de la loi fédérale sur l’aménagement du territoire (LAT) [RS 700] ; [Teneur du 25. 5. 2005]
+statue sur la conformité à l'affectation de la zone agricole et sur les demandes de dérogation au sens des articles 24 à 24d
+et 37a de la loi fédérale sur l'aménagement du territoire (LAT) [RS 700] ; [Teneur du 25. 5. 2005]
 
 f
 
-accomplit les tâches de haute surveillance du canton sur l’aménagement du territoire; [Teneur du 25. 5. 2005]
+accomplit les tâches de haute surveillance du canton sur l'aménagement du territoire; [Teneur du 25. 5. 2005]
 
 g
 
@@ -444,17 +444,22 @@ assume le secrétariat de la Commission de protection des sites et du paysage; [
 
 h
 
-prépare la législation dans son domaine; [Ancienne lettre [g]]
+accomplit les tâches dans le domaine des parcs d'importance nationale et du patrimoine naturel mondial, pour autant
+qu'elles ne soient pas attribuées à une autre unité administrative; [Teneur du 25. 8. 2010]
 
 i
 
-s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs; [Ancienne lettre [h]]
+prépare la législation dans son domaine; [Anciennes lettres h à k]
 
 k
 
-prépare les propositions relatives aux procédures prioritaires au sens de l’article 2a de la loi de coordination du 21 mars
-1994 (LCoord) [RSB 724.1] présentées au Conseil-exécutif. [Introduite le 24. 6. 2009]
+s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
+relatifs; [Anciennes lettres h à k]
+
+l
+
+prépare les propositions relatives aux procédures prioritaires au sens de l'article 2a de la loi de coordination du 21 mars
+1994 (LCoord) [RSB 724.1] présentées au Conseil-exécutif. [Anciennes lettres h à k]
 
 Art. 13
 Office des mineurs du canton de Berne (OM)
@@ -531,6 +536,7 @@ Art. 14
 Office juridique (OJ JCE)
 1. Généralités
 L'Office juridique
+
 a
 
 instruit les recours à l'intention du Conseil-exécutif et de la Direction;
@@ -675,7 +681,6 @@ Annexe:
 organigramme
 
 Appendice
-
 18.10.1995 O
 ROB 95–92; en vigueur dès le 1. 1. 1996
 Modifications
@@ -708,7 +713,7 @@ ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en 
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction administratives; en vigu
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction administratives; en vigu
 dès le 1. 1. 2009
 8.4.2009 O
 ROB 09–47; en vigueur dès le 1. 7. 2009
@@ -716,6 +721,8 @@ ROB 09–47; en vigueur dès le 1. 7. 2009
 ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
 14.10.2009 O
 
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée; en vigueur dès le 1. 1. 2
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 20
 21.10.2009 O
 ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI; en vigueur dès le 1. 1. 2010
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/127248/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/127252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ des Gemeindewesens,
 
 f
 
-des Amtsanzeigerwesens,
+... [Aufgehoben am 25. 8. 2010]
 
 g
 
@@ -402,12 +402,12 @@ Das Amt für Gemeinden und Raumordnung
 a
 
 koordiniert das Gemeindewesen in der kantonalen Verwaltung und besorgt die Geschäfte, welche die
-Gemeindeorganisation, die Gemeindefinanzen, das Gemeinderecht und die Oberaufsicht über die Gemeinden betreffen,
-soweit sie nicht einer anderen Verwaltungsstelle zugewiesen sind;
+Gemeindeorganisation, die Gemeindereformen, die Gemeindefinanzen, das Gemeinderecht und die Oberaufsicht über die
+Gemeinden betreffen, soweit sie nicht einer anderen Verwaltungsstelle zugewiesen sind; [Fassung vom 25. 8. 2010]
 
 b
 
-erfüllt die Aufgaben betreffend die Aufsicht über die Amtsanzeiger;
+... [Aufgehoben am 25. 8. 2010]
 
 c
 
@@ -433,18 +433,23 @@ führt das Sekretariat der Kommission zur Pflege der Orts- und Landschaftsbilder
 
 h
 
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben h und i entsprechen den bisherigen Buchstaben g
-und h]
+erfüllt die Aufgaben im Bereich der Pärke von nationaler Bedeutung und des Weltnaturerbes, soweit sie nicht einer anderen
+Verwaltungsstelle zugewiesen sind; [Fassung vom 25. 8. 2010]
 
 i
 
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die
-Buchstaben h und i entsprechen den bisherigen Buchstaben g und h]
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h
+bis k]
 
 k
 
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die
+Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k]
+
+l
+
 bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren nach Artikel 2a des Koordinationsgesetzes
-vom 21. März 1994 (KoG [BSG 724.1]) vor. [Eingefügt am 24. 6. 2009]
+vom 21. März 1994 (KoG [BSG 724.1]) vor. [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k]
 
 Art. 13
 Kantonales Jugendamt (KJA)
@@ -671,9 +676,9 @@ Organigramm
 
 Anhang II
 18.10.1995 V
+
 BAG 95–92, in Kraft am 1. 1. 1996
 Änderungen
-
 27.8.1997 V
 BAG 97–68, in Kraft am 1. 11. 1997
 29.10.1997 V
@@ -712,3 +717,5 @@ Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
 BAG 09–119, in Kraft am 1. 1. 2010
 21.10.2009 V
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1. 1. 2010
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
