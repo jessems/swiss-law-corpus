@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122661/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -338,7 +338,9 @@ geführten Protokolle sowie die Öffentlichkeit von Akten der Gemeinde richtet s
 über die Information der Bevölkerung und über den Datenschutz.
 Art. 34
 Veröffentlichungen
-Informationen, welche die Gemeinde veröffentlichen muss, werden im Amtsanzeiger bekanntgemacht.
+Informationen, welche die Gemeinde veröffentlichen muss, werden im amtlichen Amtsanzeiger [Fassung
+vom 25. 8. 2010] bekanntgemacht.
+
 V. Protokoll
 Art. 35
 1 Über die Beratung der Gemeindeorgane ist Protokoll zu führen.
@@ -377,8 +379,9 @@ Art. 38
 1 Reglemente von Gemeindeverbänden, die von den Stimmberechtigten erlassen werden, sind in allen
 
 Verbandsgemeinden aufzulegen.
-2 Die Auflage wird in den Amtsanzeigern der Verbandsgemeinden veröffentlicht.
+2 Die Auflage wird in den amtlichen Anzeigern [Fassung vom 25. 8. 2010] der Verbandsgemeinden
 
+veröffentlicht.
 Art. 39
 Genehmigung
 1. Zuständigkeit
@@ -389,7 +392,6 @@ einholen.
 3 Besondere Vorschriften bleiben vorbehalten.
 
 Art. 40
-
 2. Verfahren
 1 Genehmigungspflichtige Reglemente sind der Regierungsstatthalterin oder dem Regierungsstatthalter in
 
@@ -457,8 +459,8 @@ Vorschriften.
 
 Art. 46
 Änderung und Aufhebung von Vorschriften
-Gemeindevorschriften werden im gleichen Verfahren geändert oder aufgehoben wie sie erlassen werden.
 
+Gemeindevorschriften werden im gleichen Verfahren geändert oder aufgehoben wie sie erlassen werden.
 Art. 47
 Zugang zu Erlassen
 Die nachgeführten Erlasse können bei der Gemeinde bezogen werden; sie kann dafür kostendeckende
@@ -514,7 +516,6 @@ Hauptverfahren zurückziehen. Diesfalls wird die Bussenverfügung der Gemeinde r
 2 Wird der Einspruch zurückgezogen, sind die entstandenen Mehrkosten der einsprechenden Person
 
 aufzuerlegen.
-
 Art. 55
 5. Vollzug
 1 Die rechtskräftige Busse ist innert 30 Tagen an die Gemeinde zu bezahlen.
@@ -613,15 +614,15 @@ das interne Kontrollsystem einschliesslich der Kreditkontrolle,
 
 g
 
-das Controlling für Gemeinden mit neuen Steuerungsmodellen,
+das Controlling für Gemeinden mit neuen Steuerungsmodellen und, [Fassung vom 25. 8. 2010]
 
 h
 
-die Rechnungsprüfung und
+die Rechnungsprüfung.
 
 i
 
-die aufsichtsrechtliche Genehmigung der Jahresrechnung. [Fassung vom 23. 2. 2005]
+... [Aufgehoben am 25. 8. 2010]
 
 4 Es trägt den Unterschieden der verschiedenen Gemeindearten Rechnung.
 
@@ -653,26 +654,31 @@ Konto zuzuordnen.
 2.2 Finanzplan
 Art. 64
 Pflicht und Inhalt
-1 Die Gemeinden erstellen einen Finanzplan, welcher durch das zuständige Organ behandelt wird. Die
+1 Die Gemeinden erstellen einen Finanzplan, welcher durch das zuständige Organ beschlossen wird.
 
-Tabelle «Ergebnisse der Finanzplanung» ist danach vor Ende Dezember dem Amt für Gemeinden und
-Raumordnung zuzustellen. [Fassung vom 23. 2. 2005]
-2 Der Finanzplan gibt einen Überblick über die mutmassliche Entwicklung des Finanzhaushaltes in den
+[Fassung vom 25. 8. 2010]
+2 Einwohnergemeinden, gemischte Gemeinden, Gesamtkirchgemeinden und Kirchgemeinden stellen die
 
-nächsten vier bis acht Jahren.
-3 Der Finanzplan ist mindestens jährlich der Entwicklung anzupassen.
-4 Die Justiz-, Gemeinde- und Kirchendirektion erlässt Bestimmungen zu Form und Inhalt des Finanzplans.
+Tabelle «Ergebnisse der Finanzplanung» vor Ende Dezember dem Amt für Gemeinden und Raumordnung
+zu. [Fassung vom 25. 8. 2010]
+3 Der Finanzplan gibt einen Überblick über die mutmassliche Entwicklung des Finanzhaushaltes in den
 
-[Eingefügt am 23. 2. 2005]
-5 Der Finanzplan ist öffentlich. [Eingefügt am 23. 2. 2005]
+nächsten vier bis acht Jahren. [Die Absätze 3 bis 6 entsprechen den bisherigen Absätzen 2 bis 5]
+4 Der Finanzplan ist mindestens jährlich der Entwicklung anzupassen. [Die Absätze 3 bis 6 entsprechen den
+
+bisherigen Absätzen 2 bis 5]
+5 Die Justiz-, Gemeinde- und Kirchendirektion erlässt Bestimmungen zu Form und Inhalt des Finanzplans.
+
+[Die Absätze 3 bis 6 entsprechen den bisherigen Absätzen 2 bis 5]
+6 Der Finanzplan ist öffentlich. [Die Absätze 3 bis 6 entsprechen den bisherigen Absätzen 2 bis 5]
 
 Art. 64a [Eingefügt am 23. 2. 2005]
+
 Kleinstkörperschaften
 1 Für den Finanzplan von Kleinstkörperschaften gelten erleichterte Anforderungen.
 2 Als Kleinstkörperschaften im Sinne von Absatz 1 gelten Unterabteilungen, Kirchgemeinden,
 
 Burgergemeinden und burgerliche Korporationen, Gemeindeverbände und Schwellenkorporationen, deren
-
 Bestandesrechnung eine Bilanzsumme von weniger als 1 000 000 Franken oder deren Laufende
 Rechnung einen Umsatz von weniger als 100 000 Franken aufweisen. Massgebend ist dabei je der
 Durchschnitt der drei vorangehenden Rechnungsjahre.
@@ -680,8 +686,8 @@ Art. 65
 Finanzplan bei Bilanzfehlbeträgen
 1 Budgetiert eine Gemeinde einen Bilanzfehlbetrag oder weist sie einen solchen in der Jahresrechnung
 
-aus, enthält der Finanzplan einen Überblick gemäss Artikel 64 Absatz 2 und zeigt zusätzlich auf, wie und
-innert welcher Frist der Bilanzfehlbetrag ausgeglichen wird.
+aus, enthält der Finanzplan einen Überblick gemäss Artikel 64 Absatz 3 [Fassung vom 25. 8. 2010] und
+zeigt zusätzlich auf, wie und innert welcher Frist der Bilanzfehlbetrag ausgeglichen wird.
 2 Die Frist für den Ausgleich darf acht Jahre seit der erstmaligen Bilanzierung des Fehlbetrages nicht
 
 übersteigen.
@@ -747,6 +753,7 @@ Beschluss
 1 Der Voranschlag der Laufenden Rechnung und die Anlage der obligatorischen [Fassung vom 23. 2. 2005]
 
 Gemeindesteuern bzw. der Kirchensteuern sind gemeinsam zu beschliessen.
+
 2 Der Voranschlag wird vor Beginn des Rechnungsjahres beschlossen.
 3 Ist dies ausnahmsweise nicht möglich, informiert der Gemeinderat das Amt für Gemeinden und
 
@@ -894,7 +901,6 @@ e
 Wiederbeschaffungswerte und Einlagen in die Spezialfinanzierung Abwasser.
 
 2.5 Bewertungsgrundsätze und Abschreibungen
-
 Art. 81
 Finanzvermögen
 1 Das Finanzvermögen wird zu seinem Beschaffungs- oder Herstellungswert bilanziert.
@@ -960,7 +966,6 @@ zum Buchwert zu erfolgen, falls die Gemeinde diese Trägerschaft errichtet oder 
 deshalb aufgewertet wird, muss im Rahmen der Aufwertung eine Rückstellung in Form einer
 Spezialfinanzierung «Übertragung Verwaltungsvermögen» gebildet werden. Diese Spezialfinanzierung ist
 nicht zu verzinsen.
-
 3 Die Einlage in diese Spezialfinanzierung muss bei der Übertragung des Verwaltungsvermögens
 
 erfolgen, um die Aufwertung zu neutralisieren.
@@ -971,6 +976,11 @@ der Gemeinde zu einem Teil oder ganz entfällt.
 5 Werden gebührenfinanzierte Vermögenswerte zu einem anderen als dem Buchwert übertragen, so ist
 
 für jede Aufgabenart eine separate Spezialfinanzierung «Übertragung Verwaltungsvermögen» zu bilden.
+Art. 85b [Eingefügt am 25. 8. 2010]
+Burgergemeinden und andere steuerpflichtige Körperschaften
+Bei Burgergemeinden und anderen steuerpflichtigen öffentlich-rechtlichen Körperschaften gelten für
+Abschreibungen, Rückstellungen, Rücklagen und Wertberichtigungen die Vorschriften der
+Steuergesetzgebung.
 2.6 Spezialfinanzierungen
 Art. 86
 Grundsatz
@@ -1031,7 +1041,6 @@ kostendeckenden Preisen am Markt angeboten werden.
 Art. 91
 Mehrwertsteuer
 Unterliegen von den Gemeinden vereinnahmte Entgelte der Mehrwertsteuer, ist diese zusätzlich zu den
-
 erhobenen Gebühren, Beiträgen oder sonstigen Abgaben geschuldet, soweit die Gemeinden keine eigene
 Regelung treffen.
 2.8 Zweckbestimmte Zuwendungen Dritter (verwaltete unselbständige Stiftungen)
@@ -1140,10 +1149,10 @@ Rechnungswesen der Gemeinden verlangen.
 2 Die Resultate werden den Gemeinden auf Wunsch kostenlos zur Verfügung gestellt.
 
 3. Finanzrechtliche Zuständigkeiten und Kreditarten
-Art. 99
+Art. 99 [Fassung vom 25. 8. 2010]
 Abweichende Regelungen der Gemeinden
-Die Gemeinden können durch ein Reglement von den Artikeln 100 Absatz 2, 3 und 4, 101, 105, 108, 109
-Absatz 2 und 3, 111 sowie 112 abweichen. [Fassung vom 23. 2. 2005]
+Die Gemeinden können durch ein Reglement von den Artikeln 100 Absätze 2, 3 und 4, 101, 105, 108, 109
+Absätze 2 und 3, 111 sowie 112 Absätze 2 und 3 abweichen.
 Art. 100
 Ausgaben
 1 Ausgaben sind geld- und buchmässige Vorfälle, die der Verwaltungsrechnung belastet werden. Sie
@@ -1196,7 +1205,6 @@ Gebundene Ausgaben
 
 Modalitäten kein Entscheidungsspielraum besteht.
 2 Der Gemeinderat beschliesst gebundene Ausgaben.
-
 3 Ein Beschluss über einen gebundenen Verpflichtungskredit ist gemäss Artikel 34 zu veröffentlichen,
 
 wenn er die ordentliche Kreditzuständigkeit des Gemeinderates für neue Ausgaben übersteigt.
@@ -1244,6 +1252,7 @@ Rahmenkredit
 1 Der Rahmenkredit ist ein Verpflichtungskredit für mehrere Einzelvorhaben, die zueinander in einer
 
 sachlichen Beziehung stehen.
+
 2 Bei Beschlussfassung über den Rahmenkredit ist festzulegen, welches Organ die Einzelvorhaben
 
 beschliessen kann.
@@ -1256,7 +1265,6 @@ beschlossen hat.
 3 Die Abrechnung über Verpflichtungskredite der Stimmberechtigten ist in Gemeinden mit einem
 
 Parlament diesem zur Kenntnis zu bringen.
-
 Art. 110
 Voranschlagskredit
 1 Jeder Betrag, der einem Konto der Verwaltungsrechnung zugeordnet ist, stellt einen Voranschlagskredit
@@ -1275,9 +1283,9 @@ oder des Gemeindeparlaments fallen.
 der Laufenden Rechnung nur im Rahmen seiner Ausgabenbefugnis beschliessen.
 Art. 112
 Nachkredite
-1 Reicht ein Kredit nicht aus, um die mit dem Kreditbeschluss bezweckte Aufgabe zu erfüllen, können mit
+1 Reicht ein Kredit nicht aus, um die mit dem Kreditbeschluss bezweckte Aufgabe zu erfüllen, sind die
 
-einem Nachkredit die erforderlichen zusätzlichen Ausgaben beschlossen werden.
+erforderlichen zusätzlichen Ausgaben mit einem Nachkredit zu beschliessen. [Fassung vom 25. 8. 2010]
 2 Nachkredite sind dem zuständigen Organ zu unterbreiten, bevor weitere Verpflichtungen eingegangen
 
 werden.
@@ -1304,6 +1312,7 @@ führen, sind die Bestimmungen dieses Abschnittes anwendbar.
 2 Soweit dieser Abschnitt keine Abweichungen vorsieht, gelten die Bestimmungen über den
 
 Finanzhaushalt. Insbesondere sind die Finanzbuchhaltung und die Jahresrechnung nach dem
+
 anwendbaren Rechnungsmodell zu führen bzw. zu erstellen. [Fassung vom 25. 6. 2003]
 3 Abweichungen von den Bestimmungen über den Finanzhaushalt, die für die Einführung von
 
@@ -1317,7 +1326,6 @@ wirkungsorientiert zu führen.
 2 Die Justiz-, Gemeinde- und Kirchendirektion legt den Minimalinhalt dieses Nachweises und das
 
 Verfahren fest.
-
 Art. 117 [Fassung vom 25. 6. 2003]
 Wirkungs- und leistungsorientierte Führung
 1 Die kommunalen Aufgaben werden als Produkte umschrieben. Mehrere Produkte können zu einer
@@ -1384,7 +1392,6 @@ durchführen.
 
 Art. 123
 Befähigung
-
 1 Die Rechnungsprüfungsorgane müssen befähigt sein, ihre Aufgaben bei der zu prüfenden Gemeinde zu
 
 erfüllen.
@@ -1424,9 +1431,25 @@ Berichterstattung
 1 Das Organ der Rechnungsprüfung erstattet dem für die Genehmigung der Jahresrechnung zuständigen
 
 Gemeindeorgan Bericht und stellt Antrag.
-2 Der Gemeinderat ist vorgängig über den Bericht und den Antrag zu orientieren. Er kann dazu Stellung
+2 Ist nicht der Gemeinderat Genehmigungsorgan gemäss Absatz 1, ist er vorgängig über den Bericht und
 
-nehmen.
+den Antrag zu orientieren. Er kann dazu Stellung nehmen. [Fassung vom 25. 8. 2010]
+Art. 126a [Eingefügt am 25. 8. 2010]
+Bestätigung der Gemeinde zur Jahresrechnung
+1 Der Gemeinderat und das Rechnungsprüfungsorgan erstellen jährlich eine «Bestätigung der Gemeinde
+
+zur Jahresrechnung».
+2 Das Amt für Gemeinden und Raumordnung prüft gestützt auf diesen Bestätigungsbericht, ob es
+
+aufsichtsrechtliche Massnahmen gestützt auf Artikel 142 einleiten muss und beschafft sich so zudem
+
+allgemeine Finanzdaten und Informationen zur Beurteilung der Finanzlage der Gemeinden.
+3 Die Gemeinden reichen die Bestätigung dem Amt für Gemeinden und Raumordnung mit Kopie an das
+
+Regierungsstatthalteramt vor Ende Juli ein.
+4 Die Justiz-, Gemeinde- und Kirchendirektion erlässt nähere Vorschriften zum Inhalt der «Bestätigung der
+
+Gemeinde zur Jahresrechnung».
 Art. 127
 Sonderprüfung
 1 Ist die Rechnungsprüfung nicht einer Revisionsstelle gemäss Artikel 122 Absatz 1 Buchstabe c
@@ -1467,39 +1490,24 @@ Art. 142
 Finanzaufsicht
 1 Das Amt für Gemeinden und Raumordnung unterstützt und beaufsichtigt die Gemeinden bei der
 
-Führung ihrer Finanzhaushalte, soweit nicht für bestimmte Bereiche andere kantonale Stellen zuständig
-sind.
+Führung ihrer Finanzhaushalte, soweit nicht für bestimmte aufsichtsrechtliche Massnahmen der
+Regierungsrat zuständig ist. [Fassung vom 25. 8. 2010]
 2 Das Amt für Gemeinden und Raumordnung kann jederzeit alle erforderlichen Unterlagen verlangen und
 
 die Gemeinden zu Kontrollzwecken besuchen.
-Art. 143
-Passation der Jahresrechnung
-1 Die Gemeinden reichen die beschlossene Jahresrechnung vor Ende Juli in gebundener oder gehefteter
+Art. 143 [Fassung vom 25. 8. 2010]
+Früherkennungssystem
+1 Das Amt für Gemeinden und Raumordnung erstellt aufgrund der Tabelle «Ergebnisse der
 
-Form der Regierungsstatthalterin oder dem Regierungsstatthalter ein. [Fassung vom 23. 2. 2005]
-2 Gemeinden, die ganz oder teilweise nach wirkungsorientiertem Steuerungsmodell geführt werden,
+Finanzplanung» ein internes System für die Früherkennung von Fehlentwicklungen bei den
 
-reichen ihre Jahresrechnung in der funktionalen und in der Artengliederung ein. [Fassung vom 23. 2. 2005]
-3 Die Regierungsstatthalterin oder der Regierungsstatthalter prüft bis spätestens Ende Dezember, ob die
+Finanzhaushalten der Einwohnergemeinden, gemischten Gemeinden, Gesamtkirchgemeinden und
+Kirchgemeinden. Es informiert das Regierungsstatthalteramt über das Resultat des
+Früherkennungssystems.
+2 Es stellt den Gemeinden die Indikatoren und das Bewertungssystem auf dem Internet zur Ermittelung
 
-Jahresrechnung den Vorschriften entspricht. [Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis
-4]
-4 Sie oder er kann [Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
-
-a
-
-die Jahresrechnung mit oder ohne Bemerkungen passieren,
-
-b
-
-nach Anhörung der Gemeinden
-1. die Jahresrechnung mit Auflagen passieren oder
-2. die Passation von Bedingungen abhängig machen.
-
-5 Bemerkt sie oder er Unregelmässigkeiten, orientiert sie oder er das Amt für Gemeinden und
-
-Raumordnung und koordiniert mit diesem die weiteren Massnahmen. [Die Absätze 3 bis 5 entsprechen den
-bisherigen Absätzen 2 bis 4]
+der gemeindeeigenen Ergebnisse des Früherkennungssystems zur Verfügung.
+3 Es unterstützt und berät die Gemeinden bei einer kritischen Entwicklung der Finanzlage.
 
 Art. 144
 Information bei Aufhebung von Wahlen oder Beschlüssen
@@ -1509,7 +1517,6 @@ Entscheides.
 XI. Gemeindeverbindungen
 Art. 145
 Verbände von Gemeinden aus mehreren Verwaltungskreisen [Fassung vom 14. 10. 2009]
-
 Gehören einem Verband Gemeinden aus mehreren Verwaltungskreisen [Fassung vom 14. 10. 2009] an,
 bestimmt die zuständige kantonale Stelle bei der Genehmigung des Organisationsreglementes das für den
 Verband zuständige Regierungsstatthalteramt.
@@ -1621,6 +1628,7 @@ BAG 05–22, in Kraft am 1. 5. 2005
 Die Vorschriften über den erweiterten Anhang zur Jahresrechnung (Art. 80a), über die Integration von
 Gemeindeunternehmen (Art. 95 Abs. 2) sowie über das zu führende Verzeichnis (Art. 97) finden erstmals
 Anwendung für die Ablage der Jahresrechnung 2006.
+
 26.4.2006 V
 BAG 06–51, in Kraft am 1. 1. 2007
 29.10.2008 V
@@ -1629,3 +1637,5 @@ BAG 08–122, in Kraft am 1. 1. 2009
 BAG 09–119, in Kraft am 1. 1. 2010
 4.11.2009 V
 über die Archivierung, BAG 09–137 (Art. 33), in Kraft am 1. 1. 2010
+25.8.2010 V
+BAG 10–68, in Kraft am 1. 11. 2010
