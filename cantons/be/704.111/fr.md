@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/108736/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/108742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -80,11 +80,10 @@ protection de la nature et des rives. Les autres services et organisations inté
 consultés.
 2 Le projet est mis pendant 30 jours à l'enquête publique auprès des communes concernées et de l'Office
 
-des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] . L'enquête publique doit
-être annoncée dans la Feuille officielle et les Feuilles d'avis, ou à défaut d'une telle publication,
-conformément à l'usage local. Durant l'enquête publique, chacun peut formuler par écrit ses objections et
-propositions auprès des communes ou de l'Office des affaires communales et de l'organisation du
-territoire.
+des affaires communales et de l'organisation du territoire. L'enquête publique doit être annoncée dans la
+Feuille officielle du Jura bernois et la feuille officielle d'avis. Durant l'enquête publique, chacun peut
+formuler par écrit ses objections et propositions auprès des communes ou de l'Office des affaires
+communales et de l'organisation du territoire. [Teneur du 25. 8. 2010]
 3 La commune prend position au sujet des objections et propositions qui portent sur son territoire et au
 
 sujet du projet de plan directeur. La Direction de la justice, des affaires communales et des affaires
@@ -130,7 +129,6 @@ la protection du paysage des rives et pour l'accès aux rives.
 programme de réalisation décrit l'ordre chronologique que la commune entend suivre et les moyens qu'elle
 envisage d'utiliser pour réaliser les mesures du plan de protection des rives. Le programme de réalisation
 a la portée d'un plan directeur communal.
-
 4 Au moment d'édicter le plan de protection des rives, la commune peut voter un crédit-cadre destiné à
 
 financer la réalisation des mesures prévues.
@@ -138,8 +136,8 @@ Art. 8
 2. Reconnaissance des plans existants
 1 La proposition du conseil communal en vue de la reconnaissance d'un plan d'affectation existant au titre
 
-de plan de protection des rives doit être annoncée dans la Feuille officielle et la Feuille d'avis, ou, à défaut
-d'une telle publication, conformément à l'usage local.
+de plan de protection des rives doit être annoncée dans la Feuille officielle du Jura bernois et la feuille
+officielle d'avis. [Teneur du 25. 8. 2010]
 2 Quiconque justifiant d'un intérêt propre et digne de protection, peut faire valoir au moyen d'une
 
 opposition écrite et motivée, déposée dans les 30 jours, que le plan est contraire aux dispositions de la loi
@@ -195,8 +193,8 @@ la Banque cantonale bernoise aux hypothèques de premier rang sur les immeubles 
 du 2. 12. 1992]
 
 Art. 12
-
 c Directives
+
 1 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] édicte des
 
 directives auxquelles doit être conforme la mesure pour laquelle une subvention est demandée.
@@ -277,8 +275,8 @@ surveillance et aux infractions.
 5 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] peut verser des
 
 acomptes appropriés, si les moyens du fonds de protection des rives le permettent.
-
 Art. 15
+
 4. Surveillance
 La surveillance de la phase de planification incombe à l'Office des affaires communales et de
 l'organisation du territoire, celle des phases d'élaboration du projet, de construction et d'entretien à l'Office
@@ -402,10 +400,10 @@ constructions [Abrogée par L du 9. 6. 1985 sur les constructions; RSB 721.0] .
 2 Quiconque justifiant d'un intérêt propre et digne de protection peut faire valoir au moyen d'une
 
 opposition écrite et motivée déposée dans les 30 jours à compter de la publication, que la réduction de la
-
 bande de terrain interdite à la construction compromet l'accomplissement du but de la loi sur les rives des
 lacs et des rivières [RSB 704.1], ou bien que l'élargissement de cette bande de terrain est, à cet égard,
 inutile. Ce droit appartient également aux organisations qui s'occupent en permanence de poursuivre les
+
 buts de la loi sur les rives des lacs et des rivières.
 3 La commune organise des pourparlers de conciliation et remet la proposition, accompagnée des plans
 
@@ -460,9 +458,9 @@ BL 1993/268; en vigueur dès le 1. 1. 1993
 BL 1993/725; en vigueur dès le 1. 1. 1994
 26.10.1994 O
 ROB 94–126 (art. 35); O sur l'information du public; en vigueur dès le 1. 1. 1995
-
 13.9.1995 O
 ROB 95–61; en vigueur dès le 1. 1. 1996
+
 29.10.1997 O
 ROB 97–96; en vigueur dès le 1. 1. 1998
 21.2.2001 O
@@ -471,7 +469,9 @@ ROB 01–23; en vigueur dès le 1. 5. 2001
 ROB 01–60 (art. 31); O sur la péréquation financière et la compensation des charges (OPFC); en vigueur
 dès le 1. 1. 2002
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 24.6.2009 O
 ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
