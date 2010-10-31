@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100901-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° settembre 2010)
+del 27 gennaio 2005 (Stato 1° novembre 2010)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -36,10 +36,10 @@ Esportazioni verso determinati Paesi
 
 nonché verso le enclavi doganali svizzere sono equiparate alle esportazioni verso gli
 Stati membri dell’UE.
+2 Per le merci esportate, introdotte nel Paese di destinazione nell’ambito di un accor-
 
-2 Per le merci esportate, introdotte nel Paese di destinazione nell’ambito di un accordo bilaterale con la Svizzera, le aliquote dei contributi all’esportazione soggiacciono
+do bilaterale con la Svizzera, le aliquote dei contributi all’esportazione soggiacciono
 alle disposizioni del relativo accordo.
-
 Art. 3
 
 Diritto previgente: abrogazione
@@ -75,13 +75,13 @@ delle materie prime del latte
 1. Per il calcolo delle aliquote dei contributi all’esportazione delle materie prime del
 latte fanno stato le quote parte di materie grasse e di proteine del latte qui appresso:
 
-(a )
+a 
 
 Quota parte
 di proteine
 del latte
 
-(b )
+b 
 
 Latte scremato in polvere (MMP) 0,35 %
 Latte intero in polvere (VMP)
@@ -125,9 +125,9 @@ latte
 
 2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso:
 
-(cUE )
+cUE 
 
-(cmondo )
+cmondo 
 
 Designazione
 abbreviata
@@ -145,24 +145,24 @@ MMP
 VMP
 BUT
 
-119.20
-213.60
-548.15
+131.95
+247.00
+566.30
 
 4
 5
 
 2
 
-117.85
-218.95
-560.20
+133.00
+269.60
+585.00
 
-(d )
+d 
 
-(eUE = cUE + d )
+eUE  cUE  d 
 
-(emondo = c mondo + d )
+emondo  c mondo  d 
 
 Aiuto interno
 (fr./100 kg)
@@ -177,20 +177,20 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-119.20
-213.60
-548.15
+131.95
+247.00
+566.30
 
-117.85
-218.95
-560.20
+133.00
+269.60
+585.00
 
 0.00
 0.00
 0.00
 
-Aggiornato dai n. I delle O del DFF del 13 apr. 2010 (RU 2010 1499) e del 14 set. 2010,
-in vigore dal 1° set. 2010 (RU 2010 4091).
+Aggiornato dai n. I delle O del DFF del 13 apr. 2010 (RU 2010 1499) e del 19 nov. 2010,
+in vigore dal 1° nov. 2010 (RU 2010 5507).
 RS 632.10 all.
 
 Contributi all’esportazione dei prodotti agricoli di base
@@ -200,115 +200,113 @@ Contributi all’esportazione dei prodotti agricoli di base
 3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
-Aliquota materie grasse del latte UE =
+Aliquota materie grasse del latte UE 
 
-Aliquota proteine del latte UE =
+Aliquota proteine del latte UE 
 
 Aliquota
 (fr./100 kg)
+MMP
+MMP
+e VMP
+ e UE
+ b VMP
+UE  b
+
+aVMP  b MMP  a MMP  b VMP
 
 MMP
 MMP
 e VMP
-− e UE
-⋅ b VMP
-UE ⋅ b
+ e UE
+ a VMP
+UE  a
 
-aVMP ⋅ b MMP − a MMP ⋅ b VMP
-
-MMP
-MMP
-e VMP
-− e UE
-⋅ a VMP
-UE ⋅ a
-
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
+b VMP  a MMP  b MMP  a VMP
 
 =
 
-491.20
+584.80
 
 =
 
-343.50
+379.80
 
 Altre esportazioni6
 
 Aliquota
 (fr./100 kg)
 
-Aliquota materie grasse del latte mondo =
+Aliquota materie grasse del latte mondo 
 
-Aliquota proteine del latte mondo =
-
-MMP
-MMP
-e VMP
-− e mondo
-⋅ b VMP
-mondo ⋅ b
-
-aVMP ⋅ b MMP − a MMP ⋅ b VMP
+Aliquota proteine del latte mondo 
 
 MMP
 MMP
 e VMP
-− e mondo
-⋅ a VMP
-mondo ⋅ a
+ e mondo
+ b VMP
+mondo  b
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
+aVMP  b MMP  a MMP  b VMP
+
+MMP
+MMP
+e VMP
+ e mondo
+ a VMP
+mondo  a
+
+b VMP  a MMP  b MMP  a VMP
 
 =
 
-515.90
+669.60
 
 =
 
-339.30
+382.00
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
-Aliquota materie grasse del latte UE =
+Aliquota materie grasse del latte UE 
 
-Aliquota proteine del latte UE =
+Aliquota proteine del latte UE 
 
 Aliquota
 (fr./100 kg)
+BUT
+BUT
+e UE
+ b VMP  e VMP
+UE  b
+
+a BUT  b VMP  a VMP  b BUT
 
 BUT
 BUT
 e UE
-⋅ b VMP − e VMP
-UE ⋅ b
+ a VMP  e VMP
+UE  a
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
-
-BUT
-BUT
-e UE
-⋅ a VMP − e VMP
-UE ⋅ a
-
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
+b BUT  a VMP  b VMP  a BUT
 
 =
 
-666.50
+687.30
 
 =
 
-161.20
+273.20
 Aliquota
 (fr./100 kg)
 
 Altre esportazioni7
 
-Aliquota materie grasse del latte mondo =
+Aliquota materie grasse del latte mondo 
 
-Aliquota proteine del latte mondo =
+Aliquota proteine del latte mondo 
 
 6
 7
@@ -316,29 +314,29 @@ Aliquota proteine del latte mondo =
 BUT
 BUT
 e mondo
-⋅ b VMP − e VMP
-mondo ⋅ b
+ b VMP  e VMP
+mondo  b
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 
 BUT
 BUT
 e mondo
-⋅ a VMP − e VMP
-mondo ⋅ a
+ a VMP  e VMP
+mondo  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
-
-=
-
-681.10
+b BUT  a VMP  b VMP  a BUT
 
 =
 
-167.40
+709.30
 
-Fatto salvo l’art. 2 n. 2.
-Fatto salvo l’art. 2 n. 2.
+=
+
+340.80
+
+Fatto salvo l’art. 2 cpv. 2.
+Fatto salvo l’art. 2 cpv. 2.
 
 3
 
@@ -410,7 +408,6 @@ ex
 3048
 4019
 4021
-4029
 
 ex
 
@@ -427,16 +424,15 @@ verso altri Paesi
 41.47a
 78.36a
 21.61a
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
-26.50c
+22.50c
+22.50c
+22.50c
+22.50c
+22.50c
+22.50c
+22.50c
+22.50c
 14.40e
-0.00
 0.00
 0.00
 0.00
@@ -454,28 +450,27 @@ verso altri Paesi
 41.47a, b
 78.36a
 21.61a
-25.60d
-25.60d
-25.60d
-25.60d
-25.60d
-25.60d
-25.60d
-25.60d
+21.70d
+21.70d
+21.70d
+21.70d
+21.70d
+21.70d
+21.70d
+21.70d
 14.40e
 0.00
 0.00
 14.65f, g
 18.89f
 0.00
-1.21f
+0.55f
 61.61f
-1.52f
-3.52f
-5.94f
+0.61f
+1.43f
+5.72f
 61.61f
 53.55f
-3.52f
 
 632.111.723.1
 
@@ -487,6 +482,7 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+4029
 6010
 6021
 6028
@@ -520,16 +516,18 @@ gli Stati membri dell’UE
 0.00
 0.00
 0.00
+0.00
 
 Per le esportazioni
 verso altri Paesi
 
+1.43f
 18.89f
 53.55f
 0.00
 0.00
 0.00
-1.52f
+0.61f
 18.89f
 53.55f
 0.00
@@ -558,9 +556,9 @@ L’aliquota dei contributi all’esportazione si basa sull’aliquota
 del dazio per le uova di trasformazione destinate all’industria
 alimentare. Essa è ridotta del 50 %.
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
-L’aliquota dei contributi all’esportazione si basa sull’aliquota
-del dazio per farina di grano tenero per l’alimentazione umana.
-Essa è ridotta del 50 %.
+L’aliquota dei contributi all’esportazione è calcolata in base
+alla differenza di prezzi Svizzera – UE per farina di grano
+tenero. Essa è ridotta del 50 %.
 L’aliquota dei contributi all’esportazione è calcolata in base
 alla differenza di prezzi Svizzera – mercato mondiale per farina
 di grano tenero. Essa è ridotta del 50 %.
