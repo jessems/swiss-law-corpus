@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20100301-fr-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20101101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les denrées alimentaires génétiquement modifiées
 (ODAlGM)
-du 23 novembre 2005 (Etat le 1er mars 2010)
+du 23 novembre 2005 (Etat le 1er novembre 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 22, al. 4, 23, al. 2, 24, al. 5, 25, al. 2, 26, al. 5, et 80, al. 9, de l’ordonnance
@@ -77,7 +77,7 @@ RO 2005 6353
 1
 RS 817.02
 2
-Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
+Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
 
 1
 
@@ -96,6 +96,7 @@ Demande d’autorisation
 1 La demande d’autorisation pour un produit OGM doit être soumise à l’Office
 
 fédéral de la santé publique (OFSP) dans une des langues officielles ou en anglais.
+
 2 Elle doit comporter:
 
 a.3 les indications définies à l’annexe 1;
@@ -140,6 +141,7 @@ l’art. 22, al. 2, ODAlOUs.6
 
 devient caduque si aucune demande de renouvellement n’a été déposée avant
 l’expiration de la durée de validité.
+
 4 Elle
 
 est renouvelée pour autant que de nouvelles connaissances scientifiques
@@ -159,12 +161,12 @@ a.
 2
 
 lorsque le titulaire de l’autorisation contrevient gravement aux charges attachées à cette dernière;
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
 [RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
 2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
-2006 4705 ch. II 81. RO 2008 4377 art. 60]. Voir actuellement l'O du 10 sept. 2008
+2006 4705 ch. II 81. RO 2008 4377 art. 60]. Voir actuellement l’O du 10 sept. 2008
 (RS 814.911).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4987).
 
@@ -210,7 +212,7 @@ si les conditions ci-après sont satisfaites:
 
 liaires technologiques qui sont des plantes génétiquement modifiées ou en contiennent, la tolérance présuppose en outre qu’une évaluation de l’OFEV permet, en l’état
 actuel de la science, d’exclure tout danger pour l’environnement.
-3 Dans un délai de 30 jours, l’OFSP soumet son rapport d'évaluation pour avis:
+3 Dans un délai de 30 jours, l’OFSP soumet son rapport d’évaluation pour avis:
 
 a.
 
@@ -230,7 +232,7 @@ l’al. 1.
 
 7
 
-Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
+Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
 
 3
 
@@ -250,9 +252,11 @@ Art. 7
 1 Les denrées alimentaires et les additifs qui sont des produits OGM doivent porter
 
 l’indication «produit à partir de X génétiquement modifié»8.
+
 2 Les auxiliaires technologiques qui sont des produits OGM et qui sont remis comme
 
 tels doivent porter l’indication visée à l’al. 1.
+
 3 Les
 
 denrées alimentaires qui contiennent des microorganismes génétiquement
@@ -264,8 +268,8 @@ ils doivent porter sur l’étiquette l’indication «génétiquement modifié�
 
 tement après le nom de l’ingrédient, de la substance ou du microorganisme en question. S’il n’existe pas de liste des ingrédients, l’indication doit apparaître à proximité
 de la dénomination spécifique du produit.
-5 Lorsqu’un ingrédient ou une substance figure déjà dans la liste des ingrédients ou
 
+5 Lorsqu’un ingrédient ou une substance figure déjà dans la liste des ingrédients ou
 dans la dénomination spécifique comme étant «produit à partir de X», l’indication
 peut être abrégée en «génétiquement modifié».
 6 Si
@@ -289,6 +293,7 @@ lorsqu’il peut être prouvé que les mesures appropriées ont été prises pou
 prévenir la présence d’un tel matériel dans l’ingrédient.
 
 7bis On peut renoncer à l’indication pour les denrées alimentaires, les additifs ou les
+
 auxiliaires technologiques:
 
 8
@@ -500,7 +505,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 19
 
 Anciennement avant l’art. 11.
-Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
 [RO 1996 2983]
 [RO 2005 1057]
 RS 814.912
@@ -758,11 +763,16 @@ MON-ØØ6Ø3-6
 
 aucune
 
+Maïs GA21
+MON-ØØØ21-9
+
+aucune
+
 21
 
-Introduite par le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1057).
-Nouvelle teneur selon le ch. I de l'O du DFI du 8 fév. 2010, en vigueur depuis le
-1er mars 2010 (RO 2010 667).
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1057).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 oct. 2010, en vigueur depuis
+le 1er nov. 2010 (RO 2010 4667).
 
 11
 
