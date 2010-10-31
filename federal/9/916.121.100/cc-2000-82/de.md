@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Verordnung des BLW vom 12. Januar 2000 über die Festlegung von Perioden und Fristen sowie die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem Gemüse, frischem Obst und von frischen Schnittblumen (VEAGOG-Freigabeverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20070101-de-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20101101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung des BLW
 von Zollkontingentsteilmengen für die Einfuhr von frischem Gemüse,
 frischem Obst und von frischen Schnittblumen
 (VEAGOG-Freigabeverordnung)
-vom 12. Januar 2000 (Stand am 22. August 2006)
+vom 12. Januar 2000 (Stand am 1. November 2010)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 19 der Verordnung vom 7. Dezember 19981 über die Einfuhr
@@ -43,6 +43,7 @@ Freigabe von Zollkontingentsteilmengen
 1 Die Freigabe von Zollkontingentsteilmengen nach Artikel 5 Absätze 1 und 3 Buch-
 
 stabe b der VEAGOG ist in Anhang 2 festgelegt.
+
 2 Die Freigabe von Zollkontingentsteilmengen nach Artikel 12 Absatz 3 und der
 
 Verteilschlüssel nach Artikel 14 Absatz 4 der VEAGOG sind in Anhang 3 festgelegt.3
@@ -72,8 +73,8 @@ ihre Inlandleistung nach Artikel 6 Absatz 1 Buchstabe a der VEAGOG
 innerhalb der folgenden Frist:
 1. bei Tomaten, Gurken, Setzzwiebeln und Witloof-Zichorien, die in der
 Zeit vom 1. Januar bis zum 31. Dezember übernommen wurden, bis
-zum 31. Januar der Kontingentsperiode;
-2. bei Äpfeln, die in der Zeit vom 1. September bis zum 31. August übernommen wurden, bis zum 31. Dezember vor Beginn der Kontingentsperiode.
+zum 31. Januar der Kontingentsperiode,
+2.5 bei Äpfeln, die in der Zeit vom 1. September bis zum 31. August übernommen wurden, bis zum 31. Januar der Kontingentsperiode;
 
 b.
 
@@ -81,7 +82,7 @@ ihre Inlandübernahmen von frischem Schweizer Gemüse nach Artikel 11
 Absatz 1 Buchstabe b der VEAGOG bis zum 15. Oktober vor Beginn der
 Kontingentsperiode.
 
-Art. 55
+Art. 56
 
 Frist für die Einreichung von Kaufverträgen
 
@@ -91,7 +92,7 @@ Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BLW vom 7. Dezember 19986 über die Festlegung von Perioden und die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem
+Die Verordnung des BLW vom 7. Dezember 19987 über die Festlegung von Perioden und die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem
 Gemüse und frischem Obst wird aufgehoben.
 Art. 7
 
@@ -102,11 +103,14 @@ Diese Verordnung tritt am 1. März 2000 in Kraft.
 4
 5
 6
+7
 
 2
 
 Fassung gemäss Ziff. I der V des BLW vom 2. Aug. 2006, in Kraft seit 1. Okt. 2006
 (AS 2006 3313).
+Fassung gemäss Ziff. I der V des BLW vom 7. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4593).
 Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2004 (AS 2004 4393).
 [1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2760 3046 3667.
 AS 2000 394 Art. 6]
@@ -115,7 +119,7 @@ AS 2000 394 Art. 6]
 
 VEAGOG-Freigabeverordnung
 
-Anhang 17
+Anhang 18
 (Art. 2)
 Tarifnummer
 
@@ -187,7 +191,7 @@ ex 0703.1061
 01.05.–12.05.
 16.11.–30.11.
 
-7
+8
 
 Ergänzender Text
 
@@ -473,10 +477,10 @@ andere als Zucchettiblüten
 VEAGOG-Freigabeverordnung
 
 916.121.100
-Anhang 28
+Anhang 29
 (Art. 3 Abs. 1)
 
-8
+9
 
 Nach Art. 19 VEAGOG werden die Änderungen dieses Anhangs in der AS nicht
 veröffentlicht. Der vollständige Text der Änderungen kann beim BLW, Sektion Ein- und
@@ -488,10 +492,10 @@ Ausfuhr, 3003 Bern, eingesehen oder bezogen werden.
 
 Landwirtschaft
 
-Anhang 39
+Anhang 310
 (Art. 3 Abs. 2)
 
-9
+10
 
 8
 
