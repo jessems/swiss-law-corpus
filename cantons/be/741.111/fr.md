@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107191/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/107196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -497,15 +497,15 @@ l'alinéa 3.
 exécuter le mandat.
 3 L'autorité compétente dresse la liste des tiers répondant aux exigences de l'alinéa 2, la publie chaque
 
-année dans la Feuille officielle d'avis et la communique à l'Office de la coordination environnementale et de
-l'énergie (OCEE) [Teneur du 26. 10. 2005] .
+année dans la feuille officielle d'avis [Teneur du 25. 8. 2010] et la communique à l'Office de la coordination
+environnementale et de l'énergie (OCEE) [Teneur du 26. 10. 2005] .
 Art. 19
 Procédure
 1 L'observation des prescriptions énergétiques sera vérifiée dans le cadre de la procédure d'octroi du
 
 permis de construire. Les dispositions du décret du 22 mars 1994 concernant la procédure d'octroi du
-permis de construire (DPC) s'appliquent pour autant que la présente ordonnance ne contienne aucune
-disposition particulière à cet égard.
+permis de construire (DPC) [RSB 725.1] s'appliquent pour autant que la présente ordonnance ne contienne
+aucune disposition particulière à cet égard.
 2 Si le projet nécessite un petit permis, l'autorité délivrant le permis peut dispenser le maître d'ouvrage de
 
 produire un justificatif énergétique des mesures d'économie prises.
@@ -556,35 +556,37 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 Annexe 1 [Teneur du 27. 8. 2008]
-à l’article 4, alinéa 1, lettre a, chiffre 1
+à l'article 4, alinéa 1, lettre a, chiffre 1
 
 Annexe 2 [Teneur du 27. 8. 2008]
-à l’article 4, alinéa 1, lettre a, chiffre 2
+à l'article 4, alinéa 1, lettre a, chiffre 2
 
 Annexe 3 [Teneur du 27. 8. 2008]
-à l’article 4, alinéa 1, lettre b
+à l'article 4, alinéa 1, lettre b
 
 Annexe 4 [Teneur du 27. 8. 2008]
-à l’article 11, alinéa 1
+à l'article 11, alinéa 1
 
 Annexe 5 [Introduite le 27. 8. 2008]
-à l’article 13, alinéa 1
+à l'article 13, alinéa 1
 
 Annexe 6 [Introduite le 27. 8. 2008]
-à l’article 13, alinéa 3
+à l'article 13, alinéa 3
 
 Annexe 7 [Introduite le 27. 8. 2008]
-à l’article 15, alinéa 1
+à l'article 15, alinéa 1
 
 Annexe 8 [Introduite le 27. 8. 2008]
-à l’article 17b
+à l'article 17b
 
 Appendice
 13.1.2003 O
 ROB 03–18; en vigueur dès le 1. 7. 2003
 Modifications
 26.10.2005 O
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et de
-l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
+l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 27.8.2008 O
 ROB 08–96; en vigueur dès le 1. 1. 2009
+25.8.2010 O
+ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010

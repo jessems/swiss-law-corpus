@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107191/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/107196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -453,10 +453,10 @@ beauftragende Person aus der Liste nach Absatz 3 selbst bezeichnen.
 2 Die beauftragten Dritten müssen über die erforderlichen Fachkenntnisse und die Eignung für die
 
 Erledigung der Aufträge verfügen.
-3 Die zuständige Behörde führt über die Dritten nach Absatz 2 eine Liste, die jährlich im Amtsanzeiger zu
+3 Die zuständige Behörde führt über die Dritten nach Absatz 2 eine Liste, die jährlich im amtlichen
 
-veröffentlichen und dem Amt für Umweltkoordination und Energie (AUE) [Fassung vom 26. 10. 2005] zur
-Kenntnis zu bringen ist.
+Anzeiger [Fassung vom 25. 8. 2010] zu veröffentlichen und dem Amt für Umweltkoordination und Energie
+(AUE) [Fassung vom 26. 10. 2005] zur Kenntnis zu bringen ist.
 Art. 19
 Verfahren
 1 Die Einhaltung der energierechtlichen Vorschriften wird im Baubewilligungsverfahren sichergestellt. Die
@@ -546,3 +546,5 @@ Kraft am 1. 1. 2006
 27.8.2008 V
 
 BAG 08–96, in Kraft am 1. 1. 2009
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
