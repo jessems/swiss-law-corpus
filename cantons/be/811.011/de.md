@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.011"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/105968/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/105979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20192"
 format: "pdf"
 ---
@@ -228,7 +228,8 @@ die Beendigung der medizinischen Zwangsmassnahmen.
 4. Information der Bevölkerung über die Entnahme von Organen und Gewebe bei Verstorbenen
 Art. 11
 Das Kantonsarztamt orientiert die Bevölkerung regelmässig über die Voraussetzungen der Entnahme von
-Organen und Gewebe bei Verstorbenen, insbesondere durch Publikationen in den Amtsanzeigern.
+Organen und Gewebe bei Verstorbenen, insbesondere durch Publikationen in den amtlichen Anzeigern
+[Fassung vom 25. 8. 2010] .
 5. Rechte und Pflichten der Patientinnen und Patienten und des Personals in öffentlich-rechtlichen
 Institutionen des Gesundheitswesens des Kantons
 Art. 12
@@ -336,8 +337,8 @@ Das nach Artikel 4 Absatz 3 erforderliche Schutzmassnahmenkonzept für elektroni
 Behandlungsdokumentationen ist innert zwölf Monaten nach Inkraftreten dieser Verordnung zu erstellen.
 Art. 19
 Änderung eines Erlasses
-Die Verordnung vom 11. August 1993 über die Amtsanzeiger (AnzV) [BSG 103.21] wird wie folgt
-geändert:
+Die Verordnung vom 11. August 1993 über die Amtsanzeiger (AnzV) [Aufgehoben durch Änderung
+Gemeindeverordnung, BSG 170.111; BAG 10–68] wird wie folgt geändert:
 Art. 20
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
@@ -348,3 +349,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 23.10.2002 V
 BAG 02–74, in Kraft am 1. 1. 2003
+Änderungen
+25.8.2010 V
+Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
