@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122661/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/122664/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -615,15 +615,16 @@ le système de contrôle interne, y compris le contrôle des crédits,
 
 g
 
-le controlling pour les communes appliquant de nouveaux modèles de gestion,
+le controlling pour les communes appliquant de nouveaux modèles de gestion et [Teneur du 25.
+8. 2010]
 
 h
 
-la vérification des comptes et
+la vérification des comptes. [Teneur du 25. 8. 2010]
 
 i
 
-l'approbation du compte annuel [Teneur du 23. 2. 2005] par l'autorité de surveillance.
+... [Abrogée le 25. 8. 2010]
 
 4 Il tient compte des différents types de communes existants.
 
@@ -653,22 +654,23 @@ correct.
 2.2 Plan financier
 Art. 64
 Obligation et contenu
-1 Les communes établissent un plan financier traité par l'organe compétent. Le tableau des «résultats de
+1 Les communes établissent un plan financier traité par l'organe compétent. [Teneur du 25. 8. 2010]
+2 Les communes municipales, les communes mixtes, les paroisses générales et les paroisses adressent
 
-la planification financière» doit ensuite être adressé à l'Office des affaires communales et de l'organisation
-du territoire avant la fin du mois de décembre. [Teneur du 23. 2. 2005]
-2 Le plan financier donne un aperçu de l'évolution probable des finances de la commune pour les quatre à
+le tableau des «résultats de la planification financière» à l'Office des affaires communales et de
+l'organisation du territoire avant la fin du mois de décembre. [Teneur du 25. 8. 2010]
+3 Le plan financier donne un aperçu de l'évolution probable des finances de la commune pour les quatre à
 
-huit années à venir.
-3 Il est actualisé au moins annuellement.
-4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques édicte des
+huit années à venir. [Anciens alinéas 2 à 5]
+4 Il est actualisé au moins annuellement. [Anciens alinéas 2 à 5]
+5 La Direction de la justice, des affaires communales et des affaires ecclésiastiques édicte des
 
-prescriptions sur la forme et le contenu du plan financier. [Introduit le 23. 2. 2005]
-5 Le plan financier est public. [Introduit le 23. 2. 2005]
+prescriptions sur la forme et le contenu du plan financier. [Anciens alinéas 2 à 5]
+6 Le plan financier est public. [Anciens alinéas 2 à 5]
 
 Art. 64a [Introduit le 23. 2. 2005]
-Petites collectivités
 
+Petites collectivités
 1 Les exigences auxquelles doit satisfaire le plan financier des petites collectivités sont allégées.
 2 Sont réputés petites collectivités au sens de l'alinéa 1 les sections de communes, les paroisses, les
 
@@ -680,14 +682,14 @@ Art. 65
 Plan financier en cas de découvert du bilan
 1 Si le budget ou le compte annuel de la commune comporte un découvert du bilan, le plan financier
 
-contiendra, outre un aperçu au sens de l'article 64, 2e alinéa, des précisions sur les modalités et le délai
-d'amortissement du découvert du bilan.
+contiendra, outre un aperçu au sens de l'article 64, alinéa 3 [Teneur du 25. 8. 2010] , des précisions sur les
+modalités et le délai d'amortissement du découvert du bilan.
 2 Le délai d'amortissement ne doit pas excéder huit ans à compter de la première inscription du découvert
 
 au bilan.
 3 Aussi longtemps que le découvert du bilan n'est pas amorti, le plan financier doit être remis chaque
 
-année à l’Office des affaires communales et de l’organisation du territoire avec copie au préfet ou à la
+année à l'Office des affaires communales et de l'organisation du territoire avec copie au préfet ou à la
 préfète [Teneur du 14. 10. 2009] .
 4 Le revenu annuel ordinaire des impôts au sens de l'article 74, alinéa 2 LCo [RSB 170.11] est composé
 
@@ -745,6 +747,7 @@ Principe
 prescriptions sur le contenu minimal du budget. [Introduit le 23. 2. 2005]
 Art. 68
 Arrêté
+
 1 Le budget du compte de fonctionnement et la quotité des impôts communaux obligatoires [Teneur du 23.
 
 2. 2005] ou de l'impôt paroissial sont arrêtés en même temps.
@@ -804,8 +807,8 @@ Le patrimoine administratif comprend les valeurs indispensables à l'accomplisse
 publiques.
 Art. 75a [Introduit le 23. 2. 2005]
 Subdivision de biens-fonds
-Un bien-fonds peut être subdivisé entre le patrimoine administratif et le patrimoine financier
 
+Un bien-fonds peut être subdivisé entre le patrimoine administratif et le patrimoine financier
 a
 
 si une répartition en propriétés par étages est possible;
@@ -950,8 +953,8 @@ Dépréciations complémentaires
 1 La commune peut comptabiliser des dépréciations complémentaires si celles-ci ont été autorisées avec
 
 le budget ou par l'adoption d'un crédit additionnel.
-2 Les dépréciations complémentaires sont récapitulées séparément.
 
+2 Les dépréciations complémentaires sont récapitulées séparément.
 3 Les crédits additionnels au sens de l'alinéa 1 doivent faire l'objet d'un point distinct de l'ordre du jour et
 
 être approuvés avant que l'organe compétent ne statue sur l'adoption du compte annuel. [Introduit le 23. 2.
@@ -979,6 +982,11 @@ partie, d'accomplir la tâche publique en question.
 
 que la valeur comptable, un financement spécial intitulé «transfert de patrimoine administratif» est créé
 pour chaque type de tâche.
+Art. 85b [Introduit le 25. 8. 2010]
+Communes bourgeoises et autres collectivités soumises à l'impôt
+Dans le cas des communes bourgeoises et d'autres collectivités de droit public soumises à l'impôt, les
+amortissements, les provisions, les réserves d'amortissement et les rectifications de valeur sont régies par
+les prescriptions de la législation fiscale.
 2.6 Financements spéciaux
 Art. 86
 Principe
@@ -1012,6 +1020,7 @@ Avances
 Les avances aux financements spéciaux sont remboursées dans un délai de huit ans à compter de leur
 première inscription au bilan par les futurs excédents de revenus réalisés par la tâche concernée.
 2.7 Facturation des activités et prestations de la commune
+
 Art. 89
 Bases légales à la perception d'émoluments
 1 La commune fixe les principes applicables au calcul et à la perception des émoluments dans un acte
@@ -1088,6 +1097,7 @@ assurer la transparence et la comparabilité des comptes annuels.
 2 Les imputations internes, en particulier celles d'intérêts et de dépréciations, sont comptabilisées sur la
 
 base des charges et des revenus effectifs lorsqu'un financement spécial est concerné.
+
 2.10 Comptabilités séparées et entreprises communales [Teneur du 23. 2. 2005]
 Art. 95
 Admissibilité et intégration
@@ -1150,10 +1160,10 @@ données extraites de leur comptabilité à des fins statistiques.
 2 Les résultats sont mis gratuitement à la disposition des communes qui le souhaitent.
 
 3. Compétences financières et types de crédits
-Art. 99
+Art. 99 [Teneur du 25. 8. 2010]
 Dispositions dérogatoires des communes
 Les communes peuvent déroger par voie réglementaire aux articles 100, alinéas 2, 3 et 4, 101, 105, 108,
-109, alinéas 2 et 3, 111 et 112. [Teneur du 23. 2. 2005]
+109, alinéas 2 et 3, 111 et 112, alinéas 2 et 3.
 Art. 100
 Dépenses
 1 Les dépenses sont des opérations en argent et des transferts comptables à charge du compte
@@ -1236,10 +1246,10 @@ Taxe sur la valeur ajoutée
 Le montant des crédits et les arrêtés de compte y relatifs doivent inclure la taxe sur la valeur ajoutée.
 Art. 106
 Types de crédits
+
 Les dépenses sont décidées sous forme de crédit d'engagement, de crédit budgétaire ou de crédit
 additionnel.
 Art. 107
-
 Crédit d'engagement
 Un crédit d'engagement est décidé pour
 a
@@ -1291,7 +1301,8 @@ Art. 112
 Crédit additionnel
 1 Lorsqu'un crédit ne suffit pas à l'accomplissement de la tâche à laquelle il était destiné, les dépenses
 
-supplémentaires nécessaires peuvent être décidées par le biais d'un crédit additionnel.
+supplémentaires nécessaires doivent être décidées par le biais d'un crédit additionnel. [Teneur du 25. 8.
+2010]
 2 Les crédits additionnels sont soumis à l'organe compétent avant que de nouveaux engagements
 
 financiers ne soient contractés.
@@ -1301,13 +1312,13 @@ cette dernière peut faire examiner s'il y a eu violation du devoir de diligence
 prises.
 Art. 113
 Placements
+
 1 Les placements sont des opérations financières qui modifient la structure du patrimoine financier mais
 
 pas son total.
 2 Les placements seront faits de manière sûre.
 
 4. Organisation et système de contrôle interne
-
 Art. 114 [Teneur du 23. 2. 2005]
 Le conseil communal veille à l'organisation opportune de la gestion financière et à l'instauration d'un
 système de contrôle interne efficace. La Direction de la justice, des affaires communales et des affaires
@@ -1362,12 +1373,12 @@ l'enveloppe budgétaire pour chaque produit ou groupe de produits, ou pour tous 
 d'une unité d'organisation. Le règlement peut autoriser le report de crédits sur l'exercice suivant.
 Art. 119 [Teneur du 25. 6. 2003]
 Controlling [Teneur du 25. 6. 2003]
+
 La commune veille au moyen du controlling à ce que les prestations, les effets, ainsi que les charges et
 les revenus ou les coûts et les rentrées financières soient enregistrés et évalués. Les résultats sont portés
 à la connaissance du corps électoral ou du parlement communal.
 Art. 120
 ... [Abrogé le 25. 6. 2003]
-
 Art. 121
 Examen des résultats
 1 La commune désigne un organe chargé d'examiner les résultats de l'évaluation des prestations et des
@@ -1429,6 +1440,7 @@ comptes communaux en application du 1er alinéa doivent prouver qu'ils ont concl
 responsabilité civile garantissant une somme appropriée.
 Art. 125
 Tâches
+
 1 L'organe de vérification des comptes contrôle la comptabilité et le compte annuel aux points de vue
 
 formel et matériel.
@@ -1436,14 +1448,31 @@ formel et matériel.
 3 Le guide précise les tâches de l'organe de vérification des comptes.
 
 Art. 126
-
 Rapports
 1 L'organe de vérification des comptes soumet un rapport assorti d'une proposition à l'organe communal
 
 compétent pour approuver le compte annuel.
-2 Le conseil communal doit être préalablement informé au sujet du rapport et de la proposition. Il peut
+2 S'il n'est pas l'organe d'approbation au sens de l'alinéa 1, le conseil communal doit être préalablement
 
-prendre position à leur égard.
+informé au sujet du rapport et de la proposition. Il peut prendre position à leur égard. [Teneur du 25. 8.
+2010]
+
+Art. 126a [Introduit le 25. 8. 2010]
+Attestation de la commune relative au compte annuel
+1 Le conseil communal et l'organe de vérification des comptes établissent chaque année une «attestation
+
+de la commune relative au compte annuel».
+2 L'Office des affaires communales et de l'organisation du territoire examine, sur la base de ce rapport
+
+d'attestation, s'il doit engager une procédure portant sur des mesures de surveillance conformément à
+l'article 142, et se procure en outre des données financières et des informations générales qui lui
+permettent d'évaluer la situation financière des communes.
+3 Les communes remettent l'attestation à l'Office des affaires communales et de l'organisation du territoire
+
+et une copie à la préfecture compétente avant la fin de juillet.
+4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques édicte les modalités
+
+de détail sur le contenu de l'«attestation de la commune relative au compte annuel».
 Art. 127
 Vérification spéciale
 1 Si la vérification des comptes n'a pas été confiée à un organe de révision au sens de l'article 122, 1er
@@ -1472,6 +1501,7 @@ Obligation d'informer
 Tous les services cantonaux qui accomplissent des tâches de surveillance informent les autres services
 cantonaux concernés des événements importants et de la manière dont ils les ont traités.
 Art. 141
+
 Visites de contrôle
 1 Le préfet ou la préfète se rend aussi souvent que nécessaire, mais au moins tous les quatre ans, dans
 
@@ -1485,38 +1515,23 @@ Art. 142
 Surveillance financière
 1 L'Office des affaires communales et de l'organisation du territoire soutient et surveille les communes en
 
-matière de gestion financière pour autant que d'autres services cantonaux ne soient pas compétents dans
-des domaines déterminés.
+matière de gestion financière pour autant que le Conseil-exécutif ne soit pas compétent pour prendre des
+mesures de surveillance déterminées. [Teneur du 25. 8. 2010]
 2 Il peut en tout temps demander tous les documents nécessaires et effectuer des visites dans les
 
 communes.
-Art. 143
-Apurement du compte annuel
-1 Les communes soumettent au préfet ou à la préfète, fin juillet au plus tard, le compte annuel relié ou
+Art. 143 [Teneur du 25. 8. 2010]
+Système de détection précoce [Teneur du 25. 8. 2010]
+1 L'Office des affaires communales et de l'organisation du territoire établit, sur la base du tableau des
 
-agrafé qui a été approuvé par l'organe compétent. [Teneur du 23. 2. 2005]
-2 Les communes administrées entièrement ou partiellement selon des principes de nouvelle gestion
+«résultats de la planification financière», un système interne permettant la détection précoce d'évolutions
+critiques des finances des communes municipales, des communes mixtes, des paroisses générales et des
+paroisses. Il informe la préfecture du résultat obtenu avec ce système.
+2 Il met à la disposition des communes, sur Internet, les indicateurs et le système d'évaluation afin qu'elles
 
-publique présentent leur compte annuel selon la classification par natures et la classification par tâches.
-[Teneur du 23. 2. 2005]
-3 Le préfet ou la préfète examine jusqu'à fin décembre si le compte annuel est conforme aux
+puissent calculer les résultats fournis par le système de détection précoce qui les concernent.
+3 Il soutient et conseille les communes en cas d'évolution critique de leur situation financière.
 
-prescriptions. [Anciens alinéas 2 à 4]
-4 Il ou elle peut [Anciens alinéas 2 à 4]
-
-a
-
-apurer le compte annuel avec ou sans remarques,
-
-b
-
-après avoir entendu la commune,
-1. apurer le compte annuel en fixant des charges ou
-2. faire dépendre l'apurement de conditions.
-
-5 S'il ou elle constate des irrégularités, il ou elle en informe l'Office des affaires communales et de
-
-l'organisation du territoire et coordonne avec lui les mesures à prendre. [Anciens alinéas 2 à 4]
 Art. 144
 Information en cas d'annulation d'une élection ou d'un arrêté
 Si le préfet ou la préfète annule une élection ou un arrêté du corps électoral, la commune veille à la
@@ -1556,6 +1571,7 @@ le groupement de communes et ses usagers.
 4 Le droit applicable et la juridiction doivent être clairement précisés dans le règlement du groupement de
 
 communes.
+
 5 Le Conseil-exécutif peut, pour de justes motifs, autoriser une autre réglementation. Il lui incombe de
 
 régler avec les cantons voisins le statut des groupements de communes intercantonaux.
@@ -1566,7 +1582,6 @@ Vérification des comptes
 
 ordonnance peuvent achever leur mandat même s'ils ne satisfont pas aux conditions prévues aux articles
 123 et 124.
-
 2 La responsabilité des organes de vérification des comptes au bénéfice d'une dérogation au sens du 1er
 
 alinéa est régie par la loi du 20 mai 1973 sur les communes [RSB 170.11].
@@ -1620,6 +1635,7 @@ Entrée en vigueur
 
 officielles (publication extraordinaire).
 Berne, 16 décembre 1998
+
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
@@ -1628,7 +1644,6 @@ Appendice
 ROB 99–7; en vigueur dès le 1. 1. 1999
 Modifications
 25.10.2000 O
-
 ROB 00–113 (art. 43); O sur la protection du patrimoine; en vigueur dès le 1. 1. 2001
 25.6.2003 O
 ROB 03–70; en vigueur dès le 1. 9. 2003
@@ -1641,10 +1656,12 @@ s'appliquent pour la première fois à la reddition du compte annuel de 2006.
 26.4.2006 O
 ROB 06–51; en vigueur dès le 1. 1. 2007
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
 4.11.2009 O
-ROB 09–137 (art. 33); O sur l’archivage (OArch); en vigueur dès le 1. 1. 2010
+ROB 09–137 (art. 33); O sur l'archivage (OArch); en vigueur dès le 1. 1. 2010
+25.8.2010 O
+ROB 10–68; en vigueur dès le 1. 11. 2010
