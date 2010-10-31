@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.1"
 title: "Verordnung über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121934/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/121945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22022"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ des institutions de prévoyance placées sous la surveillance du canton conform�
 89bis, alinéa 6, chiffre 12 CCS et 61, alinéa 1 LPP.
 
 2. Fondations
-2.1. Champ d’application
+2.1. Champ d'application
 Art. 2
 Les dispositions de la présente section s’appliquent aux fondations au sens de l’article 1, lettre a qui ne
 sont pas des institutions de prévoyance au sens de l’article 1, lettre b.
@@ -352,7 +352,7 @@ la condamnation des institutions de prévoyance au versement d'une amende.
 2 Les coûts de l’exécution des mesures relevant du droit de la surveillance au sens de l’alinéa 1 sont en
 
 principe à la charge de la fondation ou de l’institution de prévoyance.
-5. Communications à l’Intendance cantonale des impôts
+5. Communications à l'Intendance cantonale des impôts
 Art. 19
 L’Office des assurances sociales et de la surveillance des fondations communique à l’Intendance
 cantonale des impôts
@@ -382,16 +382,18 @@ Si la commune ne fixe pas ses émoluments, le tarif prévu par l’ordonnance su
 applicable.
 7. Dispositions finales
 Art. 21
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Ordonnance du 11 août 1993 sur les feuilles officielles d’avis des districts (OFOA): [RSB 103.21]
-2. Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques (ordonnance d’organisation JCE; OO JCE):
+1. Ordonnance du 11 août 1993 sur les feuilles officielles d'avis des districts (OFOA): [RSB 103.21;
+abrogée par modification du 25. 8. 2010 de l'O sur les communes (OCo); ROB 10–68]
+
+2. Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la justice, des
+affaires communales et des affaires ecclésiastiques (ordonnance d'organisation JCE; OO JCE):
 [RSB 152.221.131]
 
-3. Ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance
+3. Ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance
 sur les émoluments; OEmo): [RSB 154.21]
-4. Ordonnance du 18 octobre 2000 sur l’exonération de l’impôt des personnes morales (OEI): [RSB
+4. Ordonnance du 18 octobre 2000 sur l'exonération de l'impôt des personnes morales (OEI): [RSB
 661.261]
 
 Art. 22
@@ -406,7 +408,7 @@ Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Nuspliger
 Le Département fédéral de l'intérieur a pris acte de la présente ordonnance le
-Appendice
 
+Appendice
 21.10.2009 O
 ROB 09–127; en vigueur dès le 1. 1. 2010
