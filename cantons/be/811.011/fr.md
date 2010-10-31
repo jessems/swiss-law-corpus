@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.011"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/105968/fr"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/105979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20192"
 format: "pdf"
 ---
@@ -328,8 +328,8 @@ La liste des mesures de protection requises pour les dossiers médicaux électro
 4, alinéa 3 doit être établie dans les douze mois suivant l'entrée en vigueur de la présente ordonnance.
 Art. 19
 Modification d'un acte législatif
-L'ordonnance du 11 août 1993 sur les feuilles officielles d'avis des districts (OFOA) [RSB 103.21] est
-modifiée comme suit:
+L'ordonnance du 11 août 1993 sur les feuilles officielles d'avis des districts (OFOA) [RSB 103.21; abrogée
+par modification du 25. 8. 2010 de l'O sur les communes (OCo); ROB 10–68] est modifiée comme suit:
 Art. 20
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2003.
