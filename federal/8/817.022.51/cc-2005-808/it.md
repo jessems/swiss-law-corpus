@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20100301-it-pdf-a.pdf"
+version: "2010-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20101101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le derrate alimentari geneticamente modificate
 (ODerrGM)1
-del 23 novembre 2005 (Stato 1° marzo 2010)
+del 23 novembre 2005 (Stato 1° novembre 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 22 capoverso 4, 23 capoverso 2, 24 capoverso 5, 25 capoverso 2,
@@ -74,7 +74,7 @@ Abbreviazione introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore d
 2
 RS 817.02
 3
-Introdotta dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1057).
+Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
 4
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4987).
@@ -83,7 +83,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 
 817.022.51
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Sezione 2: Procedura di autorizzazione
 Art. 3
@@ -94,7 +94,6 @@ Domanda di autorizzazione
 
 domanda per l’autorizzazione di un prodotto OGM deve essere presentata
 all’Ufficio federale della sanità pubblica (UFSP) in una lingua ufficiale o in inglese.
-
 2 La domanda deve contenere i seguenti dati:
 
 a.5 le indicazioni di cui all’allegato 1;
@@ -136,7 +135,6 @@ Rilascio e revoca dell’autorizzazione
 all’articolo 22 capoverso 2 ODerr.8
 2 L’UFSP pubblica l’autorizzazione nel Foglio ufficiale svizzero di commercio.
 3 La durata dell’autorizzazione è fissata a dieci anni. Su domanda, l’autorizzazione
-
 può essere rinnovata. Se non è presentata domanda di rinnovo, essa si estingue dopo
 dieci anni.
 4 L’autorizzazione è rinnovata, salvo nel caso in cui sia necessaria una nuova valuta-
@@ -158,11 +156,11 @@ a.
 il titolare dell’autorizzazione trasgredisce in modo grave gli oneri legati
 all’autorizzazione;
 
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1057).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
 [RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2, 2004
 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 ch. II 14 3035 art. 69 ch. 2, 2006 4705 n.
-II 81. RU 2008 4377 art. 60]. Vedi ora l'O del 10 set. 2008 (RS 814.911).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1057).
+II 81. RU 2008 4377 art. 60]. Vedi ora l’O del 10 set. 2008 (RS 814.911).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4987).
 
@@ -217,7 +215,7 @@ escludere, in base allo stato attuale della scienza, un pericolo per l’ambient
 
 a.
 
-all'UFAM;
+all’UFAM;
 
 b.
 
@@ -233,13 +231,13 @@ al capoverso 1.
 
 9
 
-Introdotta dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1057).
+Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
 
 3
 
 817.022.51
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 5 Nell’allegato 2 sono elencati i materiali geneticamente modificati che sono tollerati
 
@@ -257,17 +255,17 @@ devono essere contrassegnati con un’indicazione secondo il capoverso 1.11
 
 impiegati per fini tecnologici, devono essere contrassegnate con la menzione «ottenuto da Y12 geneticamente modificato». Se i microrganismi sono consegnati come
 tali, devono essere contrassegnati con la menzione «geneticamente modificato».
-4 La menzione deve figurare nell’elenco degli ingredienti, tra parentesi, immediata-
-
-mente dopo il nome dell’ingrediente, della sostanza o del microrganismo corrispondente. Nel caso in cui non vi sia un elenco degli ingredienti, la menzione deve figurare accanto alla denominazione specifica del prodotto.
+4 La menzione deve figurare nell’elenco degli ingredienti, tra parentesi, immediatamente dopo il nome dell’ingrediente, della sostanza o del microrganismo corrispondente. Nel caso in cui non vi sia un elenco degli ingredienti, la menzione deve figurare accanto alla denominazione specifica del prodotto.
 5 Se un ingrediente o una sostanza figura già nell’elenco degli ingredienti o nella
 
 denominazione specifica come «ottenuto da X», la menzione può essere abbreviata
 in «geneticamente modificato».
+
 6 Se devono essere contrassegnati più ingredienti o sostanze, la menzione «geneti-
 
 camente modificato» può essere riportata in una nota in calce all’elenco degli ingredienti. Le indicazioni figuranti nella nota devono essere stampate in caratteri di
 grandezza almeno equivalente a quella dei caratteri dell’elenco degli ingredienti.
+
 7 Si può omettere la menzione della presenza di materiale che è OGM, contiene
 
 OGM o è stato ottenuto da OGM se:
@@ -280,9 +278,8 @@ b.
 
 si può dimostrare che sono state adottate misure adeguate per evitare la presenza di tale materiale nell’ingrediente.
 
-7bis Si può omettere la menzione per derrate alimentari, additivi e coadiuvanti tecno-
+7bis Si può omettere la menzione per derrate alimentari, additivi e coadiuvanti tecnologici, se:
 
-logici, se:
 a.
 
 10
@@ -312,9 +309,8 @@ c.
 sono stati fabbricati in un sistema chiuso secondo l’articolo 3 lettera d
 dell’ordinanza del 25 agosto 199913 sull’impiego confinato.14
 
-8 Le derrate alimentari, gli additivi o i coadiuvanti tecnologici possono essere con-
+8 Le derrate alimentari, gli additivi o i coadiuvanti tecnologici possono essere contrassegnati con la menzione «ottenuto senza ricorso alla tecnologia genetica», se:15
 
-trassegnati con la menzione «ottenuto senza ricorso alla tecnologia genetica», se:15
 a.
 
 per mezzo di una documentazione senza lacune può essere provato che:
@@ -370,7 +366,7 @@ l’Ufficio federale della sanità pubblica o ordinato presso l’UFCL, Vendita 
 
 817.022.51
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 a.19 che la derrata alimentare, l’additivo o il coadiuvante tecnologico è un prodotto OGM;
 b.20 la designazione degli OGM contenuti nella derrata alimentare, nell’additivo
@@ -389,9 +385,9 @@ La designazione dell’OGM deve essere fatta mediante l’identificatore di cui
 all’allegato al regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio
 200423, che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati. In mancanza di tale identificatore, la designazione va fatta mediante la specificazione dell’identità degli organismi, comprese le proprietà e le caratteristiche rilevanti.
 3 L’UFSP può designare in modo più preciso le derrate alimentari, gli additivi e i
-
 coadiuvanti tecnologici che sottostanno all’obbligo di documentazione e disciplinare
 le modalità della documentazione mediante ordinanza.24
+
 Art. 9
 
 Durata della conservazione
@@ -496,7 +492,7 @@ sull’impiego confinato e se le sostanze sono state separate ed epurate dagli
 organismi.
 
 Originaria avanti art. 11.
-Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1057).
+Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
 [RU 1996 2983]
 [RU 2005 1057]
 RS 814.912
@@ -505,7 +501,7 @@ RS 814.912
 
 817.022.51
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Sezione 6: Entrata in vigore
 Art. 13
@@ -617,7 +613,7 @@ Originario "allegato".
 
 2.8.4
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 dati sulla patogenicità, contagiosità e tossicità nonché sui fattori di
 virulenza conosciuti (in termini di plasmidi o genomi codificati), gli
@@ -750,7 +746,7 @@ indesiderati.
 
 817.022.51
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Allegato 231
 (art. 6a cpv. 5)
@@ -766,10 +762,15 @@ MON-ØØ6Ø3-6
 
 nessuna
 
+Mais GA21
+MON-ØØØ21-9
+
+nessuna
+
 31
 
 12
 
-Introdotto dal n. II cpv. 2 dell'O del DFI dell'O del DFI del 7 mar. 2008 (RU 2008 1057).
-Nuovo testo giusta il n. I dell'O dell'UFSP dell'8 feb. 2010, in vigore dal 1° mar. 2010
-(RU 2010 667).
+Introdotto dal n. II cpv. 2 dell’O del DFI dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 15 ott. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4667).
