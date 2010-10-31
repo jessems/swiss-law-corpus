@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/41094/de"
+version: "2010-11-01"
+source: "https://www.lexfind.ch/tolv/41096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -39,18 +39,21 @@ h) die Anleitung des zuständigen Departementes zur Schätzung von
 Waldgrundstücken;
 i) die Schätzungsanweisungen des zuständigen Amtes.
 Art. 3
-1
 Jedes Grundstück ist einzeln zu schätzen und jede Schätzung ist einzeln Schätzungsregeln
 1. Im Allgemeinen
 zu eröffnen.
 2
 Mehrere Grundstücke gleicher Eigentümer oder Eigentümerinnen, die
 wirtschaftlich eine Betriebseinheit bilden, sind in der Regel gesamthaft zu
+1
+
 1) BR 850.100
+
 2) SR 211.412.11
+
 3) SR 211.412.110
 
-1.07.2009
+1.01.2011
 
 1
 
@@ -67,7 +70,6 @@ Bei Einzelschätzungen sind die Schätzungsergebnisse in der Regel innert
 Faktoren
 
 Art. 4
-1
 Für die Schätzung sind alle den betreffenden Wert beeinflussenden Faktoren zu berücksichtigen, insbesondere:
 a) Bauart, Alter, Zustand und Zweckbestimmung der Gebäude;
 b) Anzahl, Grösse, Ausbau, Zustand, Zweckmässigkeit, Ertragsverhältnisse, Grundausstattung und Isolation der einzelnen Räume;
@@ -84,47 +86,49 @@ i) Form, Topographie, Umfang und Beschaffenheit des Bodens.
 2
 Für die Bewertung ist der Zustand der Schätzungsobjekte im Zeitpunkt
 der Schätzung massgebend.
+1
 
 II.
 Schätzungsbezirke
 1. Einteilung
 
-2
-
 Organisation
 
-Art. 5
+Art. 5 1)
 Der Kanton wird in folgende Schätzungsbezirke eingeteilt:
-Kreise Chur, Rhäzüns, Schanfigg, Trins, GeSchätzungsbezirk 1:
-meinden Praden und Tschiertschen;
-Schätzungsbezirk 2:
-Kreise Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein, Maienfeld, Schiers, Seewis;
-Schätzungsbezirk 3:
-Kreise Alvaschein, Belfort, Bergün, Churwalden
-(ohne Gemeinden Praden und Tschiertschen),
-Davos, Surses;
-Schätzungsbezirk 4:
-Kreise Disentis, Ilanz, Lugnez, Ruis, Safien;
+Schätzungsbezirk 1:
+Kreise Chur, Churwalden, Fünf Dörfer, Maienfeld, Rhäzüns, Schanfigg, , Gemeinden Tamins
+und Felsberg;
 
-1.07.2009
+1) Fassung gemäss RB vom 24. August 2010; am 1. November 2010 in Kraft
+
+getreten.
+
+2
+
+1.01.2011
 
 Verordnung über die amtlichen Schätzungen (SchV)
+Schätzungsbezirk 2:
+Schätzungsbezirk 3:
+Schätzungsbezirk 4:
 Schätzungsbezirk 5:
 Schätzungsbezirk 6:
-Schätzungsbezirk 7:
 
 850.110
 
-Kreise Bregaglia, Brusio, Oberengadin (ohne
-Gemeinden La Punt - Chamues-ch, Madulain,
-S-chanf und Zuoz), Poschiavo;
-Kreise Ramosch, Suot Tasna, Sur Tasna, Val
-Müstair, Gemeinden La Punt - Chamues-ch, Madulain, S-chanf und Zuoz;
 Kreise Avers, Calanca, Domleschg, Mesocco,
-Rheinwald, Roveredo, Schams, Thusis.
+Rheinwald, Roveredo, Schams, Thusis, Gemeinde Vaz/Obervaz;
+Kreise Alvaschein (ohne Gemeinde Vaz/Obervaz), Belfort, Bergün, Davos, Jenaz, Klosters,
+Küblis, Luzein, Schiers, Seewis, Surses;
+Kreise Disentis, Ilanz, Lugnez, Ruis, Safien, Gemeinden Flims und Trin;
+Kreise Bregaglia, Brusio, Oberengadin (ohne
+Gemeinden La Punt - Chamues-ch, Madulain, Schanf und Zuoz), Poschiavo;
+Kreise Ramosch, Suot Tasna, Sur Tasna, Val
+Müstair; Gemeinden La Punt - Chamues-ch,
+Madulain, S-chanf und Zuoz
 
 Art. 6
-1
 Die Schätzungsbezirke sind mit Ausnahme der Transport- und Wasser- 2. Zuständigkeit
 kraftanlagen für die Schätzungen der in ihren Bezirken gelegenen Objekte
 zuständig.
@@ -136,6 +140,8 @@ Das Amt kann die Schätzungsorgane auch mit Schätzungen in anderen
 Bezirken beauftragen.
 4 1)
 Das Amt bestimmt die Reihenfolge der gemeindeweise vorzunehmenden Revisionsschätzungen.
+1
+
 Art. 7
 1
 Für die Schätzung von Transport- und Wasserkraftanlagen ist für das Besondere
@@ -149,32 +155,30 @@ Art. 8
 1
 Die Schätzungen werden von einer kantonalen Schätzungskommission Schätzungsvorgenommen, bestehend aus einem Kommissionsleiter oder einer Kom- kommissionen
 missionsleiterin und in der Regel jeweils einem nebenamtlichen Gemeindeschätzer oder einer nebenamtlichen Gemeindeschätzerin.
-2
-Liegen Schätzungswerte vergleichbarer Grundstücke vor oder handelt es
-sich um einfach zu schätzende Grundstücke oder solche von geringem
-Wert, kann die Schätzung von einem Kommissionsmitglied allein vorgenommen werden.
-3
-Für Schätzungen, die besondere Fachkenntnisse erfordern, können Sachverständige beigezogen werden.
 
 1) Fassung gemäss Art. 1 Ziff. 20 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-1.07.2009
+
+1.01.2011
 
 3
 
 850.110
 
 Verordnung über die amtlichen Schätzungen (SchV)
+Liegen Schätzungswerte vergleichbarer Grundstücke vor oder handelt es
+sich um einfach zu schätzende Grundstücke oder solche von geringem
+Wert, kann die Schätzung von einem Kommissionsmitglied allein vorgenommen werden.
+3
+Für Schätzungen, die besondere Fachkenntnisse erfordern, können Sachverständige beigezogen werden.
+2
 
 III.
 Einleitung
 
 Besichtigung
-
-Neuwert
-1. Begriff
 
 Durchführung der Schätzung
 
@@ -212,6 +216,14 @@ Sachlage im konkreten Einzelfall, ob und in welchem Umfang eine Besichtigung sta
 Im Falle einer Besichtigung ist den Schätzungsorganen Zutritt zu allen
 Räumen zu gewähren.
 
+1) Nunmehr Gebäudeversicherung Graubünden
+
+4
+
+1.01.2011
+
+Verordnung über die amtlichen Schätzungen (SchV)
+
 IV.
 
 Schätzungswerte
@@ -220,20 +232,12 @@ Schätzungswerte
 
 NEU- UND ZEITWERT
 
-Art. 11
-Der Neuwert entspricht dem Kostenaufwand, der für die Erstellung eines
-Gebäudes gleicher Art, gleicher Grösse und gleichen Ausbaus am gleichen
-Standort erforderlich ist.
-1) Nunmehr Gebäudeversicherung Graubünden
-
-4
-
-1.07.2009
-
-Verordnung über die amtlichen Schätzungen (SchV)
-
 850.110
 
+Art. 11
+Der Neuwert entspricht dem Kostenaufwand, der für die Erstellung eines Neuwert
+Gebäudes gleicher Art, gleicher Grösse und gleichen Ausbaus am gleichen 1. Begriff
+Standort erforderlich ist.
 Art. 12
 Für die Schätzung von Neubauten und baulichen Änderungen ist von der 2. Berechnung
 a) Neu- und UmBauabrechnung auszugehen.
@@ -273,25 +277,23 @@ Er setzt sich zusammen aus:
 a) Zeitwert der Gebäude;
 b) Bodenwert;
 c) Arbeiten für die Vorbereitung und den Aushub der Baugrube;
-d) Zeitwert der Leitungen ausserhalb des Gebäudes, insbesondere für
-Wasser, Strom, Gas, Kanalisation;
-e) Anschlussgebühren für Wasser, Strom, Gas, Kanalisation und dergleichen;
-f) Zeitwert der Umgebungsarbeiten und Gartengestaltung;
-g) Zeitwert der Bestandteile und Zugehör, soweit sie nicht mit den Gebäuden versichert werden.
-
-1.07.2009
+1.01.2011
 
 5
 
 850.110
+
+Verordnung über die amtlichen Schätzungen (SchV)
+d)
+e)
+f)
+g)
 
 Bewertung
 1. Boden
 
 2. Wirtschaftliche
 Entwertung
-
-Verordnung über die amtlichen Schätzungen (SchV)
 
 Art. 16
 1
@@ -314,9 +316,13 @@ Nettomietertrag
 Berechnung
 1. Grundsatz
 
-2. Kapitalisierungssatz
-
 6
+
+Zeitwert der Leitungen ausserhalb des Gebäudes, insbesondere für
+Wasser, Strom, Gas, Kanalisation;
+Anschlussgebühren für Wasser, Strom, Gas, Kanalisation und dergleichen;
+Zeitwert der Umgebungsarbeiten und Gartengestaltung;
+Zeitwert der Bestandteile und Zugehör, soweit sie nicht mit den Gebäuden versichert werden.
 
 MIET- UND ERTRAGSWERT
 
@@ -327,6 +333,7 @@ einer Liegenschaft.
 2
 Als Nettomietertrag gilt in der Regel der durchschnittliche Bruttomietertrag der letzten drei Jahre abzüglich der Nebenkosten.
 Art. 19
+1
 Der Nettomietertrag setzt sich zusammen aus den Erträgnissen der
 Fremd- und Eigennutzung von Gebäuden, überbauten Grundflächen und
 dem betriebsnotwendigen Umschwung.
@@ -336,25 +343,22 @@ Entspricht der Nettomietertrag nicht dem Marktwert, wird auf die Ertragsfähigke
 Nicht dazu gehören die Vergütungen für Nebenkosten wie Heizung,
 Warmwasserversorgung, Treppenhausreinigung, Beleuchtung, Aufzug,
 Waschmaschine sowie Vergütungen für die Benützung von Mobiliar.
-1
-
 Art. 20
 Der Ertragswert ergibt sich aus der Kapitalisierung des Nettomietertrages
 mit einem angemessenen Kapitalisierungssatz.
-Art. 21
-1
-Der Kapitalisierungssatz ist der Prozentsatz, mit dem der Ertragswert aus
-dem Nettomietertrag errechnet wird.
-2
-Er setzt sich zusammen aus dem Kapitalzinssatz und den prozentualen
-Zuschlägen der Bewirtschaftungskosten.
-
-1.07.2009
+1.01.2011
 
 Verordnung über die amtlichen Schätzungen (SchV)
 
 850.110
 
+Art. 21
+1
+Der Kapitalisierungssatz ist der Prozentsatz, mit dem der Ertragswert aus 2. Kapitalisierungssatz
+dem Nettomietertrag errechnet wird.
+2
+Er setzt sich zusammen aus dem Kapitalzinssatz und den prozentualen
+Zuschlägen der Bewirtschaftungskosten.
 Art. 22
 Der Kapitalzinssatz entspricht dem abtempierten Richtsatz für erstklas- 3. Kapitalzinssatz
 sige variable Hypotheken (Althypotheken) der Kantonal- oder Leitbank
@@ -367,7 +371,6 @@ Das zuständige Amt gibt die anzuwendenden Kapitalzinssätze den Schätzungsorga
 1
 
 Art. 23
-1
 4. BewirtschafDie Bewirtschaftungskosten sind wie folgt zu berücksichtigen:
 tungskosten
 a) Betriebskosten wie laufende öffentliche Lasten des Grundstückes,
@@ -381,6 +384,8 @@ d) Risiko für Mietzinsausfälle 0,1 bis 0,4 Prozent;
 e) Abschreibungen mit 0,5 bis 1,0 Prozent.
 2
 Ausserordentlichen Kosten ist im Kapitalisierungssatz Rechnung zu tragen.
+1
+
 Art. 24
 1
 Der Nettoertrag entspricht dem Nettomietertrag abzüglich der effektiven 5. Nettoertrag
@@ -390,19 +395,16 @@ Liegt der Nachweis der effektiven Bewirtschaftungskosten vor, ergibt
 sich der Ertragswert aus der Kapitalisierung des Nettoertrages mit dem
 entsprechenden Kapitalzinssatz.
 
-4.
-
-VERKEHRSWERT
-
-Art. 25
-Der Verkehrswert richtet sich nach den bei gleichen oder ähnlichen Begriff
-Grundstücken unter normalen Verhältnissen erzielten Verkaufspreisen.
-
-1.07.2009
+1.01.2011
 
 7
 
 850.110
+
+Verordnung über die amtlichen Schätzungen (SchV)
+
+4.
+Begriff
 
 Fehlen von
 Vergleichswerten
@@ -415,8 +417,11 @@ Objekte
 
 8
 
-Verordnung über die amtlichen Schätzungen (SchV)
+VERKEHRSWERT
 
+Art. 25
+Der Verkehrswert richtet sich nach den bei gleichen oder ähnlichen
+Grundstücken unter normalen Verhältnissen erzielten Verkaufspreisen.
 Art. 26
 Fehlen zuverlässige Vergleichsmöglichkeiten aus jüngster Zeit, ist der
 Verkehrswert unter Berücksichtigung der veränderten Verhältnisse auf frühere Verkaufspreise abzustellen oder nach der Mischwertmethode wie
@@ -427,7 +432,6 @@ b) für unüberbaute Grundstücke können folgende Hilfsmethoden angewendet werd
 – Rückwärtsrechnung aus Ertragswert oder Verkaufspreis;
 – Strukturwertmethode (Barwertmethode).
 Art. 27
-1
 Der Gewichtskoeffizient ist nach der wirtschaftlichen Bedeutung des Ertragswertes festzulegen.
 2
 In der Regel gelten folgende Gewichtskoeffizienten:
@@ -436,6 +440,7 @@ a)
 b) 0.2 - 2 für Wohnhäuser mit drei und mehr Wohnungen;
 c)
 1 -6 für Gastgewerbe, Geschäfts-, Gewerbe- und Industrieliegenschaften.
+1
 
 V.
 
@@ -452,16 +457,17 @@ Berechnung des Nettomietertrages insbesondere Geschäftsgang, Rendite,
 Beschäftigungslage, Bodenreserve und Zukunftsaussichten mitzuberücksichtigen.
 2
 Fehlen Vergleichsmöglichkeiten, ist der Nettomietertrag nach dem Geschäftsumsatz der letzten drei Jahre zu berechnen.
-3
-Bei neuen Betrieben oder wesentlichen betrieblichen und baulichen Änderungen ist der zu erwartende Geschäftsumsatz massgebend.
 
-1.07.2009
+1.01.2011
 
 Verordnung über die amtlichen Schätzungen (SchV)
 
-2.
-
 850.110
+
+3
+Bei neuen Betrieben oder wesentlichen betrieblichen und baulichen Änderungen ist der zu erwartende Geschäftsumsatz massgebend.
+
+2.
 
 WASSERKRAFTANLAGEN
 
@@ -505,8 +511,7 @@ a) zuzüglich:
 b) abzüglich:
 – kalkulatorische Abschreibungen;
 – betriebsfremde Gewinne beziehungsweise Erträge.
-
-1.07.2009
+1.01.2011
 
 Ertragswert
 
@@ -541,11 +546,10 @@ f) Heime, Konvikte, Personalrestaurants, Kliniken.
 2
 Anlagen, welche nur dem Gastgewerbebetrieb dienen, wie Personalhäuser, Sportanlagen, Garagen, Kegelbahnen, Hallenbäder, Parks und Hotelgärten, sind als Teil desselben zu schätzen.
 Art. 35
+1
 Nebenbetriebe und Teile eines Grundstückes, die nicht zum Gastgewerbebetrieb gehören, sind gesondert zu schätzen.
 2
 Darunter fallen insbesondere Läden, Kioske, Tankstellen, Landwirtschaftsbetriebe und Mietwohnungen.
-1
-
 Art. 36
 1
 Bei selbstbetriebenen Objekten wird bei der Festsetzung des Ertragswertes vom erzielten Geschäftsumsatz ausgegangen.
@@ -562,7 +566,7 @@ h) kleiner Liegenschaftsunterhalt;
 i) durchschnittlicher Zins auf Betriebskapital;
 j) Abschreibungen auf Kaufsinventar.
 
-1.07.2009
+1.01.2011
 
 Verordnung über die amtlichen Schätzungen (SchV)
 
@@ -576,7 +580,6 @@ Art. 37
 Geschätzt werden Grundstücke, auf denen der Abbau, die Ablagerung und Begriff
 die Aufbereitung von Material rechtlich zulässig sind.
 Art. 38
-1
 Der Wert setzt sich zusammen aus den für den Abbau, die Lagerung und Schätzung
 die Aufbereitung des Materials benötigten Gebäuden und Anlagen sowie
 aus den Abbau- und Lagerreserven.
@@ -584,6 +587,7 @@ aus den Abbau- und Lagerreserven.
 Wesentliche Grundlagen der Wertbeurteilung bilden Umfang und Dauer
 der Abbaubewilligung und deren Auflagen sowie allfällige vertragliche
 Abbaurechte.
+1
 
 6.
 
@@ -615,7 +619,7 @@ verfahren
 a) 1)für die erstmalige Schätzung von Grundstücken sowie bei Neubauten, einschliesslich Bestandteile und Zugehör 1,2 Promille des Verkehrswertes;
 1) Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
 
-1.07.2009
+1.01.2011
 
 11
 
@@ -658,18 +662,22 @@ Schätzungen vom 25. September 2001 4);
 
 1) Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
 2) Fassung gemäss RB vom 9. Juni 2009, am 1. Juli 2009 in Kraft getreten.
+
 3) Der Gebührenrahmen beträgt gemäss Art. 16 Abs. 1 SchG zwischen 100 Fran-
 
 ken und 20 000 Franken je Grundstück.
+
 4) AGS 2001, KA 2001_4191 und AGS 2004, KA 2004_2186
+
 5) AGS 2001, KA 2001_4180; AGS 2002, KA 2002_3050 und AGS 2003,
 
 KA_2003_3842
+
 6) AGS 1999, 4559; AGS 2003, KA 2003_3843 und AGS 2003, KA 2003_3970
 
 12
 
-1.07.2009
+1.01.2011
 
 Verordnung über die amtlichen Schätzungen (SchV)
 
@@ -681,14 +689,13 @@ Schätzungen in Kraft 1).
 
 1) 1. Januar 2007
 
-1.07.2009
+1.01.2011
 
 13
 
 850.110
 
 Verordnung über die amtlichen Schätzungen (SchV)
-
 Anhang
 (Art. 41 Abs. 2 SchV)
 Tabelle für die Gebührenreduktion gemäss Artikel 41 Absatz 2
@@ -763,4 +770,4 @@ Reduktion in Prozent
 19.00
 20.00
 
-1.07.2009
+1.01.2011
