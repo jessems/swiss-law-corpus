@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2009-04-28"
-source: "https://www.lexfind.ch/tolv/2994/de"
+version: "2010-11-02"
+source: "https://www.lexfind.ch/tolv/2995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2009
+Gesetzessammlung Appenzell I. Rh. – November 2010
 1
 
 413.011
@@ -25,10 +25,11 @@ gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vo
 (VEG BBG) und Art. 11 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art. 3
 der Schulverordnung vom 21. Juni 2004 (SchV)
 beschliesst:
-Art. 1
+Art. 12
 1
 
-Brückenangebote bereiten Jugendliche mit individuellen Bildungsdefiziten und Bildungsbedürfnissen, die am Ende der Sekundarstufe I keinen Ausbildungsplatz gefunden haben, auf den Einstieg in eine Ausbildung vor.
+Brückenangebote bereiten Jugendliche mit individuellen Bildungsdefiziten und Bildungsbedürfnissen, die am Ende der Sekundarstufe I keinen Ausbildungsplatz gefunden haben, oder in begründeten Fällen Jugendliche, die vom Abbruch eines
+Lehrverhältnisses betroffen sind, auf den Einstieg oder Wiedereinstieg in eine Ausbildung vor.
 
 Zweck
 
@@ -54,26 +55,26 @@ Art. 3
 
 Ein Brückenangebot dauert höchstens ein Schuljahr.
 
+1 Mit Revisionen vom 28. April 2009 und 2. November 2010
+2 Abgeändert (Abs. 1) durch StKB vom 2. November 2010.
+
 Dauer
 
-Art. 4
-1
-
-Das Erziehungsdepartement bewilligt eine Beteiligung des Kantons an den Aufwendungen für eigene oder anerkannte Brückenangebote, wenn
-
-1 Mit Revision vom 28. April 2009.
-
-Beteiligung des
-Kantons
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2009
+Gesetzessammlung Appenzell I. Rh. – November 2010
 
 413.011
 
 2
 
-a) der Jugendliche1 das Brückenangebot für den Eintritt in die berufliche Bildung
-braucht;
+Art. 41
+Beteiligung des
+Kantons
+
+1
+
+Das Erziehungsdepartement bewilligt eine Beteiligung des Kantons an den Aufwendungen für eigene oder anerkannte Brückenangebote, wenn
+a) der Jugendliche* das Brückenangebot für den Eintritt oder Wiedereintritt in die
+berufliche Bildung braucht;
 b) zu erwarten ist, dass das Brückenangebot erfolgreich absolviert werden kann;
 c) der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
 d) das bisherige Verhalten genügend war.
@@ -114,6 +115,15 @@ aber Fr. 12'000.-- pro Schüler.
 Handelt es sich um ein Angebot des Kantons, wird der Beitrag des Kantons durch
 Bereitstellen des Angebotes erbracht, wobei die Kostengrenzen gemäss vorstehendem Absatz gelten, so dass 10 % der Kosten oder ein Fr. 12'000.-- übersteigender
 Betrag als Schulgeld erhoben wird.
+
+1 Abgeändert (Abs. 1 lit. a) durch StKB vom 2. November 2010.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – November 2010
+3
+
+413.011
+
 3
 
 Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen Grundbildung anerkannt wird.
@@ -121,14 +131,9 @@ Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern 
 
 In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme der
 Schulkosten bis zum Gesamtbetrag bewilligen.
-1Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+Art. 71
+1
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2009
-3
-
-413.011
-
-Art. 7
 Die Auszahlung des Kantonsbeitrages erfolgt nach erfolgreichem Abschluss des
 Schuljahres unter der Bedingung, dass
 a) das Brückenangebot nachweislich absolviert wurde;
@@ -138,6 +143,14 @@ c) eine quittierte Schulgeldrechnung vorgelegt wird.
 
 Auszahlung
 
+2
+
+In Härtefällen kann das Departement den Kantonsbeitrag früher auszahlen, im Regelfall direkt an das Brückenangebot. Es verfügt eine Rückzahlung durch den Jugendlichen oder dessen Eltern, wenn das Angebot nicht ordentlich absolviert wurde
+oder wenn
+a) im Falle einer fehlenden beruflichen Lösung kein Nachweis erbracht ist, dass
+dies trotz grösster Bemühungen nicht gelungen ist;
+b) im Falle der unterbliebenen Direktzahlung kein quittierte Schulgeldrechnung
+vorgelegt wird.
 Art. 8
 Für Brückenangebote werden keine Stipendien ausgerichtet, es sei denn, sie bilden
 einen anerkannten Teil der beruflichen Ausbildung.
@@ -161,18 +174,23 @@ Die Beschlüsse der Standeskommission betreffend das fakultative zehnte Schuljah
 vom 13. Juni 2006 (GS 411.013) sowie über die Berufsbildung vom 27. Juni 2006
 (GS 413.011) werden aufgehoben.
 
+1 Neue Fassung durch StKB vom 2. November 2010.
+
 Aufhebung bisherigen Rechts
 
-Art. 11
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
-
-Inkrafttreten
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2009
+Gesetzessammlung Appenzell I. Rh. – November 2010
 
 413.011
 
 4
+
+Art. 11
+Inkrafttreten
+
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+Gesetzessammlung Appenzell I. Rh. – November 2010
+5
 
 Anhang1
 
@@ -192,14 +210,6 @@ h)
 
 2.
 
-Sprachaufenthalte
-a)
-b)
-c)
-d)
-
-3.
-
 Berufsvorbereitungsjahr GBS St. Gallen
 Zehntes Schuljahr SBW Herisau
 Zehntes Schuljahr Kantonsschule Trogen
@@ -209,14 +219,18 @@ Gestalterischer Vorkurs varwe Wil
 Integrationskurs für Fremdsprachige GBS St. Gallen
 Juniorprogramm Ortega Schule St. Gallen
 
-Didac-Schulen (Zehntes Schuljahr)
-Go2talk (Au-pair)
-Profilia (Au-pair)
-Logo-Schulen (Kombiprogramm)
+Sprachaufenthalte
+a) Didac-Schulen
+b) Go2talk (Au-pair)
+c) Profilia (Au-pair)
+
+3.
 
 Berufspraktische, einjährige Angebote mit schulischem Anteil
 a) Vorlehre GBS St. Gallen
 b) Brücke AR
 c) Juniorprogramm Ortega Schule St. Gallen
 
-1 Abgeändert durch StkB vom 28. April 2009.
+1 Abgeändert durch StkB vom 28. April 2009 und 2. November 2010.
+
+413.011
