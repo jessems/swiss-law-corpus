@@ -4,8 +4,8 @@ sr: "0.425.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019"
 title: "Übereinkommen vom 30. Mai 1975 zur Gründung einer Europäischen Weltraumorganisation (ESA) (mit Anlagen)"
 lang: "de"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20060117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20060117-de-pdf-a.pdf"
+version: "2010-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20101108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20101108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. September 19761
 Schweizerische Ratifikationsurkunde hinterlegt am 19. November 1976
 In Kraft getreten für die Schweiz am 30. Oktober 1980
 
-(Stand am 28. Februar 2006)
+(Stand am 8. November 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 von der Erwägung geleitet, dass der im Bereich der Weltraumtätigkeit notwendige
@@ -38,9 +38,7 @@ in dem Wunsch, die europäische Zusammenarbeit für ausschliesslich friedliche
 Zwecke auf dem Gebiet der Weltraumforschung, der Weltraumtechnologie und ihrer
 weltraumtechnischen Anwendungen im Hinblick auf deren Nutzung für die Wissenschaft und für operationelle Weltraumanwendungssysteme fortzuführen und zu
 verstärken;
-in dem Wunsch, zur Erreichung dieser Ziele eine einzige europäische Weltraumorganisation zu gründen, um die Wirksamkeit der gesamten europäischen Weltraumanstrengungen durch bessere Nutzung der derzeit für den Weltraum aufgewendeten
-Mittel zu erhöhen, und ein europäisches Weltraumprogramm für ausschliesslich
-friedliche Zwecke aufzustellen,
+in dem Wunsch, zur Erreichung dieser Ziele eine einzige europäische Weltraumorganisation zu gründen, um die Wirksamkeit der gesamten europäischen Weltraumanstrengungen durch bessere Nutzung der derzeit für den Weltraum aufgewendeten Mittel zu erhöhen, und ein europäisches Weltraumprogramm für ausschliesslich friedliche Zwecke aufzustellen,
 sind wie folgt übereingekommen:
 Art. I
 
@@ -48,7 +46,7 @@ Gründung der Organisation
 
 1. Hiermit wird eine europäische Organisation mit dem Namen Europäische Weltraumorganisation gegründet, sie wird im Folgenden als «Organisation» bezeichnet.
 
-AS 1980 2019; BB1 1976 I 1181
+AS 1980 2019; BBl 1976 I 1181
 1
 AS 1980 2018
 
@@ -190,8 +188,7 @@ Europäische Weltraumorganisation (ESA)
 
 (b) die Wettbewerbsfähigkeit der europäischen Industrie in der Welt zu verbessern, indem sie die Weltraumtechnologie erhält und entwickelt und die Rationalisierung und Entwicklung einer den Markterfordernissen entsprechenden
 Industriestruktur fördert, wobei in erster Linie das vorhandene Industriepotential aller Mitgliedstaaten genutzt wird;
-(c) zu gewährleisten, dass alle Mitgliedstaaten in gerechter Weise, unter Berücksichtigung ihres finanziellen Beitrages, an der Durchführung des europäischen Weltraumprogramms und an der damit zusammenhängenden Entwicklung der Weltraumtechnologie teilnehmen; insbesondere räumt die
-Organisation bei der Durchführung ihrer Programme der Industrie aller Mitgliedstaaten soweit wie möglich Vorrang ein und bietet ihr weitestgehende
+(c) zu gewährleisten, dass alle Mitgliedstaaten in gerechter Weise, unter Berücksichtigung ihres finanziellen Beitrages, an der Durchführung des europäischen Weltraumprogramms und an der damit zusammenhängenden Entwicklung der Weltraumtechnologie teilnehmen; insbesondere räumt die Organisation bei der Durchführung ihrer Programme der Industrie aller Mitgliedstaaten soweit wie möglich Vorrang ein und bietet ihr weitestgehende
 Möglichkeiten zur Teilnahme an der technologisch interessanten Arbeit, die
 für die Organisation geleistet wird;
 (d) die Vorteile des offenen Ausschreibungsverfahrens in allen Fällen zu nutzen,
@@ -240,7 +237,9 @@ aller Mitgliedstaaten die Unterstützung durch die Organisation beschliessen. Di
 Organisation hieraus entstehenden Kosten werden von dem oder den betreffenden
 Mitgliedstaaten getragen.
 3. (a) Die im Rahmen eines Programms der Organisation entwickelten Erzeugnisse
-werden jedem Mitgliedstaat geliefert, der sich an der Finanzierung des betreffenden Programms beteiligt hat und der solche Erzeugnisse für seine eigenen Zwecke zu verwenden begehrt.
+werden jedem Mitgliedstaat geliefert, der sich an der Finanzierung des
+betreffenden Programms beteiligt hat und der solche Erzeugnisse für seine
+eigenen Zwecke zu verwenden begehrt.
 Der Rat legt mit Zweidrittelmehrheit aller Mitgliedstaaten die Regeln fest,
 nach denen solche Erzeugnisse zu liefern sind, und insbesondere die Massnahmen, die die Organisation in Bezug auf ihre Auftragnehmer treffen muss,
 damit sich der betreffende Mitgliedstaat die Erzeugnisse beschaffen kann.
@@ -272,11 +271,10 @@ Europäische Weltraumorganisation (ESA)
 
 zur Koordinierung der Tätigkeiten der Organe der Organisation bei. Er hält
 in Grundsatzfragen, die die Organisation betreffen, Verbindung mit den
-Mitgliedstaaten durch deren Delegierte im Rat und bemüht sich, ihre diesbezüglichen Auffassungen miteinander in Einklang zu bringen. Zwischen den
-Tagungen berät er den Generaldirektor und erhält von ihm alle erforderlichen Informationen.
+Mitgliedstaaten durch deren Delegierte im Rat und bemüht sich, ihre diesbezüglichen Auffassungen miteinander in Einklang zu bringen. Zwischen
+den Tagungen berät er den Generaldirektor und erhält von ihm alle erforderlichen Informationen.
 (b) Dem Vorsitzenden steht ein Ratsbüro zur Seite, dessen Zusammensetzung
-der Rat beschliesst und dessen Sitzungen vom Vorsitzenden anberaumt
-werden. Das Büro berät den Vorsitzenden bei der Vorbereitung der Ratstagungen.
+der Rat beschliesst und dessen Sitzungen vom Vorsitzenden anberaumt werden. Das Büro berät den Vorsitzenden bei der Vorbereitung der Ratstagungen.
 4. Tagt der Rat auf Ministerebene, so wählt er einen Vorsitzenden für die Tagung.
 Dieser beraumt die nächste Ministertagung an.
 5. Der Rat nimmt ausser den an anderer Stelle in diesem Übereinkommen festgelegten Aufgaben und im Einklang mit dessen Bestimmungen folgende Aufgaben wahr:
@@ -389,7 +387,6 @@ Rates. Die Niederlassungen der Organisation sind ihm unterstellt. Hinsichtlich d
 mit Anlage II. Er erstattet dem Rat einen Jahresbericht, der veröffentlicht
 wird. Er kann auch Tätigkeiten und Programme sowie Massnahmen vorschlagen, die zur Erfüllung des Zwecks der Organisation geeignet sind. Er
 wohnt den Tagungen der Organisation ohne Stimmrecht bei.
-
 (c) Der Rat kann die Ernennung des Generaldirektors nach Inkrafttreten dieses
 Übereinkommens oder bei einem späteren Freiwerden des Postens solange
 zurückstellen, wie er es für notwendig erachtet. In diesem Fall bestimmt er
@@ -408,8 +405,8 @@ Empfehlung des Generaldirektors vom Rat eingestellt und entlassen. Die
 vom Rat vorgenommenen Einstellungen und Entlassungen bedürfen der
 Zweidrittelmehrheit aller Mitgliedstaaten.
 (b) Das übrige Personal wird vom Generaldirektor im Auftrag des Rates eingestellt und entlassen.
-(c) Die Mitglieder des Personals werden aufgrund ihrer Befähigung unter Berücksichtigung einer angemessenen Verteilung der Stellen auf Staatsangehörige der Mitgliedstaaten eingestellt. Die Einstellung und die Beendigung des
-Beschäftigungsverhältnisses erfolgen in Übereinstimmung mit der Personalordnung.
+(c) Die Mitglieder des Personals werden aufgrund ihrer Befähigung unter Berücksichtigung einer angemessenen Verteilung der Stellen auf Staatsangehörige der Mitgliedstaaten eingestellt. Die Einstellung und die Beendigung des Beschäftigungsverhältnisses erfolgen in Übereinstimmung mit der
+Personalordnung.
 (d) Wissenschaftler, die nicht zum Personal gehören und in den Niederlassungen
 der Organisation Forschungsarbeiten ausführen, unterstehen dem Generaldirektor und unterliegen allen vom Rat angenommenen allgemeinen Bestimmungen.
 4. Die Verantwortlichkeiten des Generaldirektors und des Personals gegenüber der
@@ -472,8 +469,7 @@ Zusammenarbeit
 1. Die Organisation kann aufgrund von einstimmigen Ratsbeschlüssen aller Mitgliedstaaten mit anderen internationalen Organisationen und Einrichtungen sowie
 mit Regierungen, Organisationen und Einrichtungen von Nichtmitgliedstaaten
 zusammenarbeiten und hierzu Vereinbarungen mit ihnen treffen.
-2. Diese Zusammenarbeit kann in Form einer Teilnahme von Nichtmitgliedstaaten
-oder internationalen Organisationen an einzelnen oder mehreren Programmen nach
+
 2
 
 [AS 1966 1246, 1970 888]
@@ -484,6 +480,8 @@ oder internationalen Organisationen an einzelnen oder mehreren Programmen nach
 
 Wissenschaft und Forschung
 
+2. Diese Zusammenarbeit kann in Form einer Teilnahme von Nichtmitgliedstaaten
+oder internationalen Organisationen an einzelnen oder mehreren Programmen nach
 Artikel V Absatz 1 Buchstabe (a) Ziffer (ii) oder Buchstabe (b) geschehen. Vorbehaltlich der Beschlüsse nach Absatz 1 werden die einzelnen Bedingungen jeder
 derartigen Zusammenarbeit jeweils vom Rat mit Zweidrittelmehrheit der Teilnehmerstaaten des betreffenden Programms festgelegt. Diese Bedingungen können
 vorsehen, dass ein Nichtmitgliedstaat im Rat stimmberechtigt ist, wenn der Rat
@@ -600,9 +598,8 @@ Eidgenossenschaft, Spanien und das Vereinigte Königreich Grossbritannien und
 Nordirland. Für einen Staat, der dieses Übereinkommen nach seinem Inkrafttreten
 ratifiziert, annimmt oder ihm beitritt, tritt das Übereinkommen an dem Tag in Kraft,
 an dem dieser Staat seine Ratifikations-, Annahme- oder Beitrittsurkunde hinterlegt.
-2. Das Übereinkommen zur Gründung einer Europäischen Weltraumforschungs-Organisation3 und das Übereinkommen zur Gründung einer Europäischen
-Organisation für die Entwicklung und den Bau von Raumfahrzeugträgern treten am
-Tag des Inkrafttretens des vorliegenden Übereinkommens ausser Kraft.
+2. Das Übereinkommen zur Gründung einer Europäischen WeltraumforschungsOrganisation3 und das Übereinkommen zur Gründung einer Europäischen Organisation für die Entwicklung und den Bau von Raumfahrzeugträgern treten am Tag des
+Inkrafttretens des vorliegenden Übereinkommens ausser Kraft.
 Art. XXII
 
 Beitritt
@@ -827,8 +824,6 @@ und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines
 Personals der Organisation oder eines Schadens, der durch ein ihm gehörendes oder von ihm geführtes Kraftfahrzeug verursacht wurde;
 (b) sind von jeder Verpflichtung zum Wehrdienst befreit;
 (c) geniessen Unverletzlichkeit aller ihrer amtlichen Schriftstücke und Urkunden;
-(d) geniessen dieselbe Befreiung von den Einwanderungsbeschränkungen und
-der Meldepflicht der Ausländer, wie sie allgemein den Bediensteten interna-
 
 20
 
@@ -836,14 +831,18 @@ Europäische Weltraumorganisation (ESA)
 
 0.425.09
 
-tionaler Organisationen gewährt wird, das gleiche gilt für die in ihrem Haushalt lebenden Familienangehörigen;
-(e) geniessen dieselben Vorrechte in Bezug auf Devisenvorschriften, wie sie allgemein den Bediensteten internationaler Organisationen gewährt werden;
+(d) geniessen dieselbe Befreiung von den Einwanderungsbeschränkungen und
+der Meldepflicht der Ausländer, wie sie allgemein den Bediensteten internationaler Organisationen gewährt wird, das gleiche gilt für die in ihrem
+Haushalt lebenden Familienangehörigen;
+(e) geniessen dieselben Vorrechte in Bezug auf Devisenvorschriften, wie sie
+allgemein den Bediensteten internationaler Organisationen gewährt werden;
 (f) geniessen im Fall einer internationalen Krise dieselben Erleichterungen bei
 der Rückführung in ihren Heimatstaat wie Diplomaten; das gleiche gilt für
 die in ihrem Haushalt lebenden Familienangehörigen;
-(g) haben das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände bei Antritt ihres Dienstes in dem betreffenden Mitgliedstaat zollfrei einzuführen und bei Beendigung ihres Dienstes in diesem Mitgliedstaat zollfrei wieder auszuführen; dies gilt vorbehaltlich der
-Bedingungen, die der Mitgliedstaat, in dessen Hoheitsgebiet dieses Recht
-ausgeübt wird, bei der Ein- oder Ausfuhr für erforderlich erachtet.
+(g) haben das Recht, ihre Wohnungseinrichtung und ihre persönlichen
+Gebrauchsgegenstände bei Antritt ihres Dienstes in dem betreffenden Mitgliedstaat zollfrei einzuführen und bei Beendigung ihres Dienstes in diesem
+Mitgliedstaat zollfrei wieder auszuführen; dies gilt vorbehaltlich der Bedingungen, die der Mitgliedstaat, in dessen Hoheitsgebiet dieses Recht ausgeübt
+wird, bei der Ein- oder Ausfuhr für erforderlich erachtet.
 Art. XVII
 Sachverständige, die nicht Mitglieder des Personals im Sinne des Artikels XVI sind,
 geniessen während ihrer dienstlichen Tätigkeit im Zusammenhang mit der Organisation oder bei der Durchführung von Aufträgen für die Organisation, einschliesslich
@@ -896,11 +895,7 @@ Art. XXII
 Einhaltung der Polizeivorschriften, der Vorschriften über den Umgang mit Sprengstoffen und leicht entzündlichem Material, der Gesundheits-, der Arbeitsaufsichtsund ähnlicher staatlicher Rechtsvorschriften zu gewährleisten und jeden Missbrauch
 der in dieser Anlage vorgesehenen Vorrechte, Immunitäten und Erleichterungen zu
 verhindern.
-2. Die Einzelheiten der Zusammenarbeit nach Absatz 1 können in den in Artikel
-XXVIII bezeichneten Ergänzungsabkommen festgelegt werden.
-Art. XXIII
-Jeder Mitgliedstaat behält das Recht, alle im Interesse seiner Sicherheit notwendigen
-Vorsichtsmassnahmen zu ergreifen.
+2. Die Einzelheiten der Zusammenarbeit nach Absatz 1 können in den in Artikel XXVIII bezeichneten Ergänzungsabkommen festgelegt werden.
 
 22
 
@@ -908,6 +903,9 @@ Europäische Weltraumorganisation (ESA)
 
 0.425.09
 
+Art. XXIII
+Jeder Mitgliedstaat behält das Recht, alle im Interesse seiner Sicherheit notwendigen
+Vorsichtsmassnahmen zu ergreifen.
 Art. XXIV
 Ein Mitgliedstaat ist nicht verpflichtet, seinen eigenen Staatsangehörigen oder Personen, die im Zeitpunkt ihres Dienstantritts in diesem Mitgliedstaat ihren ständigen
 Aufenthalt haben, die Vorrechte und Immunitäten nach den Artikeln XIV und XV,
@@ -924,13 +922,9 @@ internationalen Schiedsgericht jede Streitigkeit unterbreiten,
 (a) die einen durch die Organisation verursachten Schaden betrifft,
 (b) die sich aus einer anderen nichtvertraglichen Verpflichtung der Organisation
 ergibt,
-(c) an der der Generaldirektor, ein Mitglied des Personals oder ein Sachverständiger der Organisation beteiligt ist und für die der Betreffende nach Artikel
-XV, Artikel XVI Buchstabe (a) oder Artikel XVII Buchstabe (a) Anspruch
-auf Immunität von der Gerichtsbarkeit hat, sofern diese Immunität nicht
-nach Artikel XXI aufgehoben wird. In Streitigkeiten, in denen die Immunität
-von der Gerichtsbarkeit nach Artikel XVI Buchstabe (a) oder Artikel XVII
-Buchstabe (a) in Anspruch genommen wird, tritt für dieses Schiedsverfahren
-die Haftung der Organisation an die Stelle der Haftung der betreffenden Person.
+(c) an der der Generaldirektor, ein Mitglied des Personals oder ein Sachverständiger der Organisation beteiligt ist und für die der Betreffende nach Artikel XV, Artikel XVI Buchstabe (a) oder Artikel XVII Buchstabe (a) Anspruch auf Immunität von der Gerichtsbarkeit hat, sofern diese Immunität
+nicht nach Artikel XXI aufgehoben wird. In Streitigkeiten, in denen die Immunität von der Gerichtsbarkeit nach Artikel XVI Buchstabe (a) oder Artikel
+XVII Buchstabe (a) in Anspruch genommen wird, tritt für dieses Schiedsverfahren die Haftung der Organisation an die Stelle der Haftung der betreffenden Person.
 Art. XXVII
 Die Organisation trifft geeignete Vorsorge zur zufrieden stellenden Regelung von
 Streitigkeiten, die zwischen der Organisation und dem Generaldirektor, Mitgliedern
@@ -952,111 +946,183 @@ wirksame Tätigkeit der Organisation und den Schutz ihrer Interessen zu gewährl
 Europäische Weltraumorganisation (ESA)
 
 0.425.09
-Anlage II
+Anlage II5
 
 Finanzielle Bestimmungen
 Art. I
-1. Das Rechnungsjahr der Organisation läuft vorn 1. Januar bis zum 3 1. Dezember
+
+Allgemeine Grundsätze
+
+Das Finanzmanagement der Organisation dient den in Artikel II des Übereinkommens dargelegten Zwecken und unterstützt die Durchführung der vom Rat genehmigten langfristigen europäischen Weltraumpolitik. Die Organisation wendet international anerkannte Rechnungslegungsnormen an und folgt den Grundsätzen des
+soliden Finanzmanagements, der Sparsamkeit und der Wirtschaftlichkeit bei der
+Planung und Verwaltung der Mittel, der Transparenz, der Rechenschaftspflicht und
+der Kontrolle bei der Verwendung öffentlicher Mittel und der Finanzierungskapazität der Mitgliedstaaten und der Ausgewogenheit bei der Inanspruchnahme ihrer
+Mittel. Das Finanzsystem spiegelt den mehrjährigen Charakter der Tätigkeiten und
+Programme der Organisation wider. Es wird einer wirksamen internen Kontrolle und
+einer unabhängigen Rechnungsprüfung unterzogen.
+Die Finanzplanung, die Aufstellung der Haushaltspläne und die Rechnungslegung
+einschliesslich für die Beiträge der Mitgliedstaaten erfolgt in Euro, der für die Berichterstattung und die Finanzgeschäfte verwendeten Währung.
+Das Rechnungsjahr der Organisation läuft vom 1. Januar bis zum 31. Dezember
 desselben Jahres.
-2. Der Generaldirektor sendet den Mitgliedstaaten bis zum 1. September jedes
-Jahres
-(a) den Entwurf eines Allgemeinen Haushaltsplans,
-(b) die Entwürfe von Programmhaushaltsplänen.
-3. Der Allgemeine Haushaltsplan umfasst
-(a) einen Ausgabenteil, der die Ausgabenvoranschläge für die Tätigkeiten nach
-Artikel V Absatz 1 Buchstabe (a) Ziffern (i), (iii) und (iv) des Übereinkommens einschliesslich der fest zugeordneten gemeinsamen Kosten sowie für
-die nicht fest zugeordneten gemeinsamen Kosten und die Unterstützungskosten für die Programme nach Artikel V Absatz 1 Buchstabe (a) Ziffer (ii) und
-Buchstabe (b) des Übereinkommens ausweist; die fest zugeordneten und die
-nicht fest zugeordneten gemeinsamen Kosten und die Programmunterstützungskosten sind in der Finanzordnung definiert; die Ansätze werden nach
-Tätigkeitsarten und allgemeinen Titeln gegliedert;
-(b) einen Einnahmenteil, der ausweist:
-(i) die Beiträge aller Mitgliedstaaten zu den Ausgaben für die Tätigkeiten
-nach Artikel V Absatz 1 Buchstabe (a) Ziffern (i), (iii) und (iv) des
-Übereinkommens einschliesslich der fest zugeordneten gemeinsamen
-Kosten;
-(ii) die Beiträge der Teilnehmerstaaten zu den nach Massgabe der Finanzordnung auf die Programme nach Artikel V Absatz 1 Buchstabe (a) Ziffer (ii) und Buchstabe (b) des Übereinkommens entfallenden nicht fest
-zugeordneten gemeinsamen Kosten und Unterstützungskosten;
-(iii) sonstige Einnahmen.
-4. Jeder Programmhaushaltsplan umfasst
-(a) einen Ausgabenteil, der ausweist:
-(i) die veranschlagten direkten Ausgaben für das betreffende Programm,
-gegliedert nach allgemeinen Titeln nach Massgabe der Finanzordnung;
-(ii) die veranschlagten nicht fest zugeordneten gemeinsamen Kosten und
-Unterstützungskosten für das Programm;
-(b) einen Einnahmenteil, der ausweist:
-(i) die Beiträge der Teilnehmerstaaten zu den unter Buchstabe (a) Ziffer (i)
-bezeichneten direkten Ausgaben;
-(ii) sonstige Einnahmen;
+Art. II
+
+Planung
+
+1 Der Generaldirektor erstellt die für die Optimierung der Verwendung der Mittel
+der Organisation, die Gewährleistung der laufenden Konsolidierung der Programmdurchführung und die Aufstellung der entsprechenden Finanzierung durch die Mitgliedstaaten als zweckmässig erachteten Planungswerkzeuge. Diese umfassen unter
+anderem
+–
+
+einen Langfristigen Plan über zehn Jahre, der alle genehmigten und vorgesehenen Programme und Tätigkeiten mit den geschätzten Finanzbeiträgen und
+Ausgaben ausweist;
+
+–
+
+jährliche und mehrjährige Kostenpläne, die auf der Grundlage der Verpflichtungen der Mitgliedstaaten für die genehmigten Tätigkeiten und Programme
+und der mit anderen Finanzierungsstellen geschlossenen Übereinkünfte erstellt werden; in diesen Kostenplänen werden auch die in Artikel I Absatz 3
+und Artikel XIII Absatz 1 des Übereinkommens vorgesehenen gemeinsamen
+Kosten erfasst.
+
+2 Diese Pläne werden im Einklang mit der Finanzordnung mindestens einmal jährlich rechtzeitig zur Genehmigung der Haushaltspläne und je nach Bedarf fortgeschrieben und dem Rat beziehungsweise den von ihm bevollmächtigten nachgeordneten Gremien unterbreitet.
+5
+
+Fassung gemäss Beschluss des Rats vom 10. Juni 2009, in Kraft seit 1. Jan. 2010
+(AS 2010 5367).
+
 25
 
 0.425.09
+Art. III
 
 Wissenschaft und Forschung
 
-(iii) erinnerungshalber die Beiträge der Teilnehmerstaaten zu den unter
-Buchstabe (a) Ziffer (ii) bezeichneten nicht fest zugeordneten gemeinsamen Kosten und Unterstützungskosten nach Massgabe des Allgemeinen Haushaltsplans.
-5. Die Genehmigung des Allgemeinen Haushaltsplans und der Programmhaushaltspläne durch den Rat erfolgt vor Beginn jedes Rechnungsjahres.
-6. Die Vorbereitung und Durchführung des Allgemeinen Haushaltsplans und der
-Programmhaushaltspläne erfolgt nach Massgabe der Finanzordnung.
-Art. II
-1. Wenn die Umstände es erfordern, kann der Rat den Generaldirektor ersuchen,
-ihm einen geänderten Haushaltsplan vorzulegen.
-2. Eine Entscheidung, deren Durchführung zusätzliche Ausgaben erfordert, gilt erst
-dann als genehmigt, wenn der Rat einen vom Generaldirektor vorgelegten Voranschlag über die zusätzlichen Ausgaben genehmigt hat.
-Art. III
-1. Der Generaldirektor nimmt, wenn er vom Rat darum ersucht wird, in den Allgemeinen Haushaltsplan oder in den betreffenden Programmhaushaltsplan Ausgabenvoranschläge für die folgenden Jahre auf.
-2. Bei der Annahme der Jahreshaushaltspläne der Organisation prüft der Rat erneut
-die Höhe der Mittel und nimmt unter Berücksichtigung der Schwankungen des
-Preisniveaus und etwaiger unvorhergesehener Änderungen während der Durchführung der Programme die erforderlichen Anpassungen vor.
+Finanzierung
+
+1 Die Jahreshaushaltspläne der Organisation stellen für die Mitgliedstaaten und die
+anderen Finanzierungsstellen das jährliche Instrument zur schrittweisen Erfüllung
+ihrer mehrjährigen Verpflichtungen dar und gewährleisten die kontinuierliche
+Durchführung der genehmigten Programme und Tätigkeiten der Organisation. Sie
+bilden die verbindliche Grundlage für den Abruf der Beiträge der Mitgliedstaaten.
+2 Alle Kosten (einschliesslich der Investitionskosten für die Nutzung der gemeinsamen Infrastruktur) in Verbindung mit Tätigkeiten und Programmen ausserhalb des
+Geltungsbereichs von Artikel V Absatz 1 des Übereinkommens, wie die in Artikel V
+Absatz 2 und Artikel IX des Übereinkommens genannten, werden vom Antragsteller
+getragen, sofern vom Rat nicht anders beschlossen.
+3 Der Generaldirektor sorgt für eine angemessene Rechnungslegung und Berichterstattung an die Mitgliedstaaten und die anderen Finanzierungsstellen, um die Transparenz und Rückverfolgbarkeit ihres jeweiligen Finanzierungsstands in Bezug auf
+die einzelnen Tätigkeiten und Programme zu gewährleisten.
 Art. IV
-1. Die genehmigten Ausgaben für die Tätigkeiten nach Artikel V des Übereinkommens werden durch nach Artikel XIII des Übereinkommens festgesetzte Beiträge
-gedeckt.
-2. Tritt ein Staat dem Übereinkommen nach dessen Artikel XXII bei, so werden die
-Beiträge der anderen Mitgliedstaaten neu festgesetzt. Ein neuer Beitragsschlüssel,
-der an einem vom Rat zu beschliessenden Tag in Kraft tritt, wird auf der Grundlage
-der Statistiken über das Volkseinkommen für die Jahre, die dem derzeitigen Beitragsschlüssel zugrunde liegen, festgelegt. Gegebenenfalls werden Rückzahlungen
-vorgenommen, damit die von allen Mitgliedstaaten für das laufende Jahr gezahlten
-Beiträge dem Beschluss des Rates entsprechen.
-3. (a) Die Einzelheiten der Beitragsentrichtung zur Deckung des laufenden Finanzbedarfs der Organisation werden in der Finanzordnung festgelegt.
-(b) Der Generaldirektor teilt den Mitgliedstaaten die Höhe ihrer Beiträge und
-die Zahlungstermine mit.
+
+Haushaltspläne
+
+1 Der Generaldirektor erstellt auf der Grundlage der in Artikel 2 Absatz 2 genannten Pläne die folgenden Entwürfe von Haushaltsplänen mit den Mittelanforderungen
+für das Folgejahr und unterbreitet sie dem Rat:
+a)
+
+den Entwurf eines Allgemeinen Haushaltsplans für die in Artikel V Absatz 1
+Buchstabe a des Übereinkommens genannten obligatorischen Tätigkeiten;
+
+b)
+
+gegebenenfalls die Entwürfe von in der Finanzordnung vorgesehenen dem
+Allgemeinen Haushaltsplan angegliederten Haushaltsplänen;
+
+c)
+
+die Entwürfe von Haushaltsplänen für die in Artikel V Absatz 1 Buchstabe b
+des Übereinkommens vorgesehenen fakultativen Programme.
+
+2 Die Entwürfe der Haushaltspläne für ein bestimmtes Jahr werden dem Rat vor
+Ende des vorangehenden Rechnungsjahres zur Genehmigung unterbreitet. Die
+Bedingungen für die Änderung von Haushaltsplänen und die bei Nichtgenehmigung
+von Haushaltsplänen vor dem Beginn des Rechnungsjahres erforderlichen Übergangsmassnahmen sind in der Finanzordnung dargelegt.
+3 Weitere Haushaltspläne werden dem Rat für von anderen Stellen finanzierte
+Programme und Tätigkeiten vorgelegt.
+Art. V
+
+Kassenführung
+
+Die der Organisation von den Mitgliedstaaten bereitgestellten Zahlungsmittel werden vom Generaldirektor als Gemeinsame Kassenmittel verwaltet. Die Zinserträge
+werden jedem Mitgliedstaat im Einklang mit den in der Finanzordnung festgelegten
+Vorschriften gutgeschrieben.
 
 26
 
 Europäische Weltraumorganisation (ESA)
 
+Art. VI
+
 0.425.09
 
-Art. V
-1. Die Haushaltspläne der Organisation werden in Rechnungseinheiten aufgestellt.
-Eine Rechnungseinheit entspricht 0,88867088 Gramm Feingold, der Rat kann durch
-einstimmigen Beschluss aller Mitgliedstaaten eine andere Definition der Rechnungseinheit festlegen.
-2. Jeder Mitgliedstaat zahlt seine Beiträge in seiner eigenen Währung.
-Art. VI
-1. Der Generaldirektor sorgt für eine ordnungsgemässe Buchführung über alle
-Einnahmen und Ausgaben. Am Ende jedes Rechnungsjahres stellt der Generaldirektor nach Massgabe der Finanzordnung getrennte Jahresrechnungen für jedes Programm nach Artikel V des Übereinkommens auf.
-2. Die Haushaltsrechnung, der Haushalt und das Finanzgebaren sowie alle sonstigen
-Massnahmen mit finanziellen Auswirkungen werden von einer Rechnungsprüfungskommission geprüft. Der Rat bestimmt mit Zweidrittelmehrheit aller Mitgliedstaaten
-diejenigen Mitgliedstaaten, die in angemessenem Wechsel aufzufordern sind, Rechnungsprüfer für diese Kommission zu benennen, und zwar vorzugsweise Beamte
-ihres höheren Dienstes; mit der gleichen Mehrheit bestellt der Rat aus dem Kreis der
-Rechnungsprüfer einen Vorsitzenden der Kommission für die Dauer von höchstens
-drei Jahren.
-3. Der Zweck der Rechnungsprüfung, die an Hand von Belegen und nötigenfalls an
-Ort und Stelle erfolgt, besteht darin, festzustellen, dass die Ausgaben den Mittelansätzen der Haushaltspläne entsprechen und dass die Buchungen vorschriftsmässig
-und richtig sind. Die Kommission berichtet ferner über die wirtschaftliche Verwaltung der Mittel der Organisation. Am Ende jedes Rechnungsjahres erstellt die
-Kommission einen Bericht, den sie mit der Mehrheit ihrer Mitglieder annimmt und
-dann dem Rat zuleitet.
-4. Die Rechnungsprüfungskommission nimmt alle sonstigen Aufgaben wahr, die in
-der Finanzordnung aufgeführt sind.
-5. Der Generaldirektor erteilt den Rechnungsprüfern alle Auskünfte und gewährt
-ihnen jede Hilfe, deren sie zur Erfüllung ihrer Aufgaben bedürfen.
+Rechnungslegung
 
-27
+1 Das Finanzbuchführungs- und Kostenrechnungssystem der Organisation ist ihr
+wichtigstes Instrument zur finanziellen Erfassung ihrer Tätigkeiten und Geschäftsvorfälle. Es unterstützt die wirksame Verwaltung und Kontrolle der Mittel der Organisation durch die genaue und zeitnahe Erfassung der Finanzgeschäfte und die
+Ermittlung und Messung der Kosten.
+2 Das Finanzbuchführungssystem der Organisation folgt allgemein anerkannten
+Rechnungslegungsgrundsätzen; der Jahresabschluss wird nach den Internationalen
+Rechnungslegungsnormen für den öffentlichen Sektor veröffentlicht.
+3 Der Generaldirektor sorgt dafür, dass die Konten ein zuverlässiges und vollständiges Bild der jährlichen finanziellen Leistung der Organisation und eine getreue
+Wiedergabe ihrer Finanzlage am Ende jedes Rechnungsjahres liefern.
+4 Bis spätestens 31. Oktober jedes Jahres legt der Generaldirektor dem Rat den
+geprüften Jahresabschluss des Vorjahres zur Genehmigung und zur Entlastung für
+seine Geschäftsführung vor.
+Art. VII
+
+Beiträge
+
+1 Die in Artikel V des Übereinkommens vorgesehenen Tätigkeiten und Programme
+werden aus den nach Artikel XIII des Übereinkommens festgesetzten Beiträgen der
+Mitgliedstaaten finanziert.
+2 Tritt ein Staat dem Übereinkommen nach dessen Artikel XXII bei, so werden die
+Beiträge der anderen Mitgliedstaaten neu festgesetzt. Ein neuer Beitragsschlüssel,
+der an einem vom Rat zu beschliessenden Tag in Kraft tritt, wird auf der Grundlage
+der Statistiken über das Volkseinkommen für die Jahre, die dem derzeitigen Beitragsschlüssel zugrunde liegen, festgelegt.
+3 Die Einzelheiten der Beitragsentrichtung zur Deckung des laufenden Finanzbedarfs der Organisation werden in der Finanzordnung festgelegt.
+4 Der Generaldirektor teilt den Mitgliedstaaten die Höhe ihrer Beiträge und die
+Zahlungstermine mit.
+Art. VIII
+
+Interne Kontrolle
+
+Der Generaldirektor richtet ein umfassendes System der internen Kontrolle ein, das
+der Überwachung der Leistung und der Erfüllung der Ziele, der Bewertung der
+Sparsamkeit, Wirksamkeit und Effizienz der Vorgänge sowie der Überprüfung ihrer
+Ordnungsmässigkeit und der Befolgung der anwendbaren Regeln und Vorschriften
+dient.
+Art. IX
+
+Externe Kontrolle
+
+1 Die Konten der Organisation, ihr Jahresabschluss und ihr Finanzmanagement
+werden von einer unabhängigen Rechnungsprüfungskommission geprüft. Der Rat
+bestimmt mit Zweidrittelmehrheit aller Mitgliedstaaten diejenigen Mitgliedstaaten,
+die in angemessenem Wechsel aufzufordern sind, Rechnungsprüfer für diese Kom27
 
 0.425.09
 
 Wissenschaft und Forschung
 
+mission zu benennen, und zwar vorzugsweise erfahrene Rechnungsprüfer ihres
+öffentlichen Dienstes. Ein Mitglied der Rechnungsprüfungskommission amtiert im
+vorletzten Jahr seiner Dienstzeit als Vorsitzender der Kommission.
+2 Der Zweck der Rechnungsprüfung besteht darin, festzustellen und zu bescheinigen, dass der Jahresabschluss mit den Büchern und Belegen der Organisation übereinstimmt und gesetzmässig und richtig ist. Nach Ablauf jedes Rechnungsjahres
+erstellt die Kommission einen Bericht, den sie mit der Mehrheit ihrer Mitglieder
+annimmt und dann dem Rat zuleitet. Die Kommission berichtet ferner über die
+wirtschaftliche Verwaltung der Mittel der Organisation.
+3 Die Rechnungsprüfungskommission nimmt alle sonstigen Aufgaben wahr, die in
+der Finanzordnung aufgeführt sind, und hat jederzeit Zugang zu allen Rechnungsund Buchungsunterlagen, die sie für die Wahrnehmung ihrer Prüftätigkeit für notwendig erachtet. Der Zugang zu Verschlusssachen unterliegt den anwendbaren
+Regeln und Vorschriften.
+Art. X
+
+Finanzordnung
+
+Die genaue Anwendung dieser Anlage und anderer einschlägiger Bestimmungen des
+Übereinkommens ist in der vom Rat genehmigten Finanzordnung geregelt.»
+
+28
+
+Europäische Weltraumorganisation (ESA)
+
+0.425.09
 Anlage III
 
 Fakultative Programme
@@ -1089,11 +1155,11 @@ Die Beschlüsse des Rates werden nach Massgabe dieser Anlage und der Durchführu
 keine besonderen Bestimmungen enthalten, finden die im Übereinkommen oder in
 der Geschäftsordnung des Rates niedergelegten Abstimmungsvorschriften Anwendung.
 
-28
-
-Europäische Weltraumorganisation (ESA)
+29
 
 0.425.09
+
+Wissenschaft und Forschung
 
 2. Beschlüsse über den Beginn einer neuen Phase werden mit Zweidrittelmehrheit
 aller Teilnehmerstaaten gefasst, vorausgesetzt, dass diese Mehrheit mindestens zwei
@@ -1116,7 +1182,8 @@ sofern nicht die Kostenüberschreitung insgesamt um mehr als 20 Prozent
 über dem anfänglichen Finanzrahmen oder dem nach Absatz 1 geänderten
 Rahmen liegt.
 (b) Liegt die Kostenüberschreitung insgesamt um mehr als 20 Prozent über dem
-entsprechenden Finanzrahmen, so kann jeder Teilnehmerstaat von dem Programm zurücktreten. Diejenigen Staaten, die das Programm dennoch fortzusetzen wünschen, konsultieren einander, treffen Vorkehrungen für die Fortsetzung und berichten dem Rat darüber, der alle eventuell erforderlichen
+entsprechenden Finanzrahmen, so kann jeder Teilnehmerstaat von dem Programm zurücktreten. Diejenigen Staaten, die das Programm dennoch fortzusetzen wünschen, konsultieren einander, treffen Vorkehrungen für die
+Fortsetzung und berichten dem Rat darüber, der alle eventuell erforderlichen
 Massnahmen trifft.
 Art. IV
 Die Organisation, die für die Teilnehmerstaaten handelt, ist Eigentümerin der im
@@ -1124,11 +1191,11 @@ Rahmen des Programms geschaffenen Satelliten, Weltraumsysteme und sonstigen
 Gegenstände sowie der zur Durchführung des Programms erworbenen Anlagen und
 Ausrüstungen. Über Eigentumsübertragungen entscheidet der Rat.
 
-29
+30
+
+Europäische Weltraumorganisation (ESA)
 
 0.425.09
-
-Wissenschaft und Forschung
 
 Art. V
 1. Die Kündigung des Übereinkommens durch einen Mitgliedstaat gilt als Rücktritt
@@ -1141,23 +1208,23 @@ wirksam, an dem der Rat die in den genannten Artikeln vorgesehenen Mitteilungen
 erhält.
 3. Ein Teilnehmerstaat, der nach Artikel II Absatz 2 beschliesst, ein Programm nicht
 fortzusetzen, oder nach Artikel III Absatz 1 und Absatz 4 Buchstabe (b) von einem
-Programm zurücktritt, behält die von den Teilnehmerstaaten bis zum Tag des Wirksamwerdens seines Rücktritts erworbenen Rechte. Nach diesem Zeitpunkt erwachsen ihm aus dem Teil des Programms, an dem er nicht mehr teilnimmt, keine weiteren Rechte oder Pflichten. Er bleibt verpflichtet, seinen Anteil an den
-Ausgabemitteln zu tragen, die den Verpflichtungsermächtigungen entsprechen,
-welche im Rahmen des Haushaltsplans des laufenden oder der vorhergegangenen
-Rechnungsjahre für die jeweils in der Durchführung befindliche Programmphase
-genehmigt worden waren. Die Teilnehmerstaaten können jedoch in der Erklärung
-einhellig übereinkommen, dass ein Staat, der beschliesst, ein Programm nicht fortzusetzen, oder davon zurücktritt, verpflichtet bleibt, seinen Gesamtanteil an dem
-anfänglichen Finanzrahmen oder an den Finanzteilrahmen des Programms zu tragen.
+Programm zurücktritt, behält die von den Teilnehmerstaaten bis zum Tag des Wirksamwerdens seines Rücktritts erworbenen Rechte. Nach diesem Zeitpunkt erwachsen ihm aus dem Teil des Programms, an dem er nicht mehr teilnimmt, keine weiteren Rechte oder Pflichten. Er bleibt verpflichtet, seinen Anteil an den Ausgabemitteln zu tragen, die den Verpflichtungsermächtigungen entsprechen, welche im
+Rahmen des Haushaltsplans des laufenden oder der vorhergegangenen Rechnungsjahre für die jeweils in der Durchführung befindliche Programmphase genehmigt
+worden waren. Die Teilnehmerstaaten können jedoch in der Erklärung einhellig
+übereinkommen, dass ein Staat, der beschliesst, ein Programm nicht fortzusetzen,
+oder davon zurücktritt, verpflichtet bleibt, seinen Gesamtanteil an dem anfänglichen
+Finanzrahmen oder an den Finanzteilrahmen des Programms zu tragen.
 Art. VI
 1. Die Teilnehmerstaaten können mit der Zweidrittelmehrheit aller Teilnehmerstaaten, die mindestens zwei Drittel der Beiträge zu dem Programm vertritt, die Einstellung eines Programms beschliessen.
 2. Die Organisation notifiziert den Teilnehmerstaaten den Abschluss des Programms nach Massgabe der Durchführungsvorschriften; mit dem Eingang dieser
 Notifikation treten die Durchführungsvorschriften ausser Kraft.
 
-30
-
-Europäische Weltraumorganisation (ESA)
+31
 
 0.425.09
+
+Wissenschaft und Forschung
+
 Anlage IV
 
 Internationalisierung nationaler Programme
@@ -1174,7 +1241,8 @@ welche der Mitgliedstaat, der das Vorhaben in die Wege leitet, an die Zuteilung 
 Organisation frühzeitig mitzuteilen;
 (c) erläutert der Mitgliedstaat, der das Vorhaben in die Wege leitet, die für die
 technische Durchführung geplante Verfahrensweise sowie die dafür massgebenden Gründe;
-(d) bemüht sich der Mitgliedstaat, der das Vorhaben in die Wege leitet, nach besten Kräften, alle vernünftigen Antworten unter dem Vorbehalt bei dem
+(d) bemüht sich der Mitgliedstaat, der das Vorhaben in die Wege leitet, nach
+besten Kräften, alle vernünftigen Antworten unter dem Vorbehalt bei dem
 Vorhaben zu berücksichtigen, dass im Rahmen des durch die Beschlüsse
 über das Vorhaben bedingten Zeitplans Einvernehmen über die Höhe der
 Kosten und die Art der Kosten- und Arbeitsteilung erzielt wird; der Mitgliedstaat unterbreitet danach einen förmlichen Vorschlag nach Anlage III
@@ -1189,22 +1257,23 @@ durch zweiseitige oder mehrseitige Weltraumvorhaben, die sie in Zusammenarbeit
 mit Nichtmitgliedstaaten unternehmen, beeinträchtigt werden. Insbesondere
 (a) unterrichten sie die Organisation über derartige Vorhaben, soweit sie nicht
 der Ansicht sind, dass die Vorhaben dadurch beeinträchtigt würden;
-31
-
-0.425.09
-
-Wissenschaft und Forschung
-
-(b) erörtern sie die der Organisation mitgeteilten Vorhaben mit den anderen
-Mitgliedstaaten, um den Rahmen für eine weitergehende Teilnahme festzulegen. Erweist sich eine weitergehende Teilnahme als möglich, so finden die
-in Artikel I Buchstaben (b) bis (e) vorgesehenen Verfahren Anwendung.
-
 32
 
 Europäische Weltraumorganisation (ESA)
 
 0.425.09
-Anlage V
+
+(b) erörtern sie die der Organisation mitgeteilten Vorhaben mit den anderen
+Mitgliedstaaten, um den Rahmen für eine weitergehende Teilnahme festzulegen. Erweist sich eine weitergehende Teilnahme als möglich, so finden die
+in Artikel I Buchstaben (b) bis (e) vorgesehenen Verfahren Anwendung.
+
+33
+
+0.425.09
+
+Wissenschaft und Forschung
+
+Anlage V6
 
 Industriepolitik
 Art. I
@@ -1228,16 +1297,21 @@ Vorzugsklausel abweichen kann.
 des Unternehmens, seiner Entscheidungszentren und Forschungszentren; Hoheitsgebiet, in dem die Arbeit ausgeführt werden soll. In Zweifelsfällen entscheidet der Rat,
 ob ein Unternehmen als einem der Mitgliedstaaten angehörend anzusehen ist oder
 nicht.
-Art. III
-1. Der Generaldirektor legt dem Rat in einem frühen Stadium der Auftragsvergabe,
-bevor die Ausschreibungen versandt werden, seine Vorschläge für das anzuwendende Beschaffungsverfahren für jeden Auftrag zur Genehmigung vor,
 
-33
+6
+
+34
+
+Bereinigt gemäss Beschlüssen des Rats vom 15. Nov. 2001 und 22. Juni 2005, in Kraft
+seit 22. Juni 2005 (AS 2010 5367).
+
+Europäische Weltraumorganisation (ESA)
 
 0.425.09
 
-Wissenschaft und Forschung
-
+Art. III
+1. Der Generaldirektor legt dem Rat in einem frühen Stadium der Auftragsvergabe,
+bevor die Ausschreibungen versandt werden, seine Vorschläge für das anzuwendende Beschaffungsverfahren für jeden Auftrag zur Genehmigung vor,
 (a) der entweder einen Schätzwert hat, der oberhalb der in den Vorschriften über
 die Industriepolitik festzulegende und von der Art der Arbeiten abhängigen
 Grenzen liegt, oder
@@ -1262,72 +1336,58 @@ dem Rat die Möglichkeit zu geben, die Durchführung der Industriepolitik der Or
 Art. IV
 Die geographische Verteilung der gesamten Aufträge der Organisation bestimmt
 sich nach den folgenden allgemeinen Vorschriften:
-1.
+1. Der Gesamtrückflusskoeffizient eines Mitgliedstaates ist das Verhältnis zwischen
+seinem prozentualen Anteil am Gesamtwert aller an die Mitgliedstaaten vergebenen
+Aufträge und seinem Gesamtbeitragsanteil. Bei der Berechnung des Gesamtrückflusskoeffizienten bleiben jedoch Aufträge, die in den Mitgliedstaaten im Rahmen
+eines Programms vergeben und Beiträge, die von den Mitgliedstaaten im Rahmen
+eines Programms geleistet werden, unberücksichtigt, wenn das Programm
+35
 
-5
+0.425.09
 
-34
+Wissenschaft und Forschung
 
-Der Gesamtrückflusskoeffizient eines Mitgliedstaates ist das Verhältnis zwischen seinem prozentualen Anteil am Gesamtwert aller an die Mitgliedstaaten vergebenen Aufträge und seinem Gesamtbeitragsanteil. Bei der Berechnung des Gesamtrückflusskoeffizienten bleiben jedoch Aufträge, die in den
-Mitgliedstaaten im Rahmen eines Programms vergeben und Beiträge, die
-von den Mitgliedstaaten im Rahmen eines Programms geleistet werden, unberücksichtigt, wenn das Programm
-(a) nach Artikel VIII des Übereinkommens zur Gründung einer Europäischen Weltraumforschungs-Organisation5 durchgeführt wird, sofern die
+(a) nach Artikel VIII des Übereinkommens zur Gründung einer Europäischen
+Weltraumforschungs-Organisation7 durchgeführt wird, sofern die betreffende Vereinbarung diesbezügliche Bestimmungen enthält oder alle Teilnehmerstaaten dies durch einstimmigen Beschluss vereinbaren;
+(b) nach Artikel V Absatz 1 Buchstabe (b) des Übereinkommens durchgeführt
+wird, sofern alle ursprünglichen Teilnehmerstaaten dies durch einstimmigen
+Beschluss vereinbaren.
+2. Zur Berechnung des Rückflusskoeffizienten wird der Wert jedes Auftrags nach
+seiner technologischen Bedeutung beurteilt. Die Bewertungsfaktoren werden vom
+Rat festgelegt. Bei einem einzelnen Auftrag von erheblichem Wert kann mehr als
+ein Bewertungsfaktor angewendet werden.
+3. Im Idealfall soll die Verteilung der durch die Organisation vergebenen Aufträge
+dazu führen, dass alle Staaten einen Gesamtrückflusskoeffizienten von 1 haben.
+4. Die Rückflusskoeffizienten werden vierteljährlich berechnet und für die in Absatz 5 vorgesehenen förmlichen Überprüfungen kumulativ ausgewiesen.
+5. Alle fünf Jahre finden förmliche Überprüfungen der geographischen Verteilung
+der Aufträge statt, wobei jeweils vor dem Ende des dritten Jahres eine vorläufige
+Überprüfung erfolgt.
+6. Zwischen den förmlichen Überprüfungen sollten die Aufträge so verteilt werden,
+dass bei jeder förmlichen Überprüfung der kumulative Gesamtrückflusskoeffizient
+jedes Mitgliedstaates nicht wesentlich vom Idealwert abweicht. Bei jeder förmlichen
+Überprüfung kann der Rat die Untergrenze des kumulativen Rückflusskoeffizienten
+für den nachfolgenden Abschnitt neu festsetzen, sie darf jedoch nie unter 0,8 liegen.
+7. Für verschiedene vom Rat festzulegende Auftragskategorien, insbesondere Aufträge für fortgeschrittene Forschung und Entwicklung und Aufträge für projektbezogene Technologie, werden gesonderte Bewertungen des Rückflusskoeffizienten
+durchgeführt und dem Rat mitgeteilt. Der Generaldirektor erörtert diese Bewertungen mit dem Rat in noch festzulegenden regelmässigen Abständen und vor allem bei
+der vorläufigen Überprüfung, um die zur Beseitigung etwaiger Ungleichgewichte
+erforderlichen Massnahmen zu bestimmen.
+Art. V
+Zeichnet sich zwischen zwei förmlichen Überprüfungen eine Entwicklung ab, die
+darauf schliessen lässt, dass der Gesamtrückflusskoeffizient eines Mitgliedstaats
+wahrscheinlich unter der nach Artikel IV Absatz 6 festgesetzten Untergrenze liegen
+wird, legt der Generaldirektor dem Rat Vorschläge vor, in denen der Notwendigkeit
+des Ausgleichs Vorrang vor den Regeln der Organisation für die Auftragsvergabe
+gegeben wird.
+
+7
+
+36
 
 [AS 1966 1246, 1970 888]
 
 Europäische Weltraumorganisation (ESA)
 
 0.425.09
-
-betreffende Vereinbarung diesbezügliche Bestimmungen enthält oder
-alle Teilnehmerstaaten dies durch einstimmigen Beschluss vereinbaren;
-(b) nach Artikel V Absatz 1 Buchstabe (b) des Übereinkommens durchgeführt wird, sofern alle ursprünglichen Teilnehmerstaaten dies durch einstimmigen Beschluss vereinbaren.
-2.
-
-Zur Berechnung des Rückflusskoeffizienten wird der Wert jedes Auftrags
-nach seiner technologischen Bedeutung beurteilt. Die Bewertungsfaktoren
-werden vom Rat festgelegt. Bei einem einzelnen Auftrag von erheblichem
-Wert kann mehr als ein Bewertungsfaktor angewendet werden.
-
-3.
-
-Im Idealfall soll die Verteilung der durch die Organisation vergebenen Aufträge dazu führen, dass alle Staaten einen Gesamtrückflusskoeffizienten von
-1 haben.
-
-4.
-
-Die Rückflusskoeffizienten werden vierteljährlich berechnet und für die in
-Absatz 5 vorgesehenen förmlichen Überprüfungen kumulativ ausgewiesen.
-
-5.
-
-Alle drei Jahre finden förmliche Überprüfungen des Standes der geographischen Verteilung der Aufträge statt.
-
-6.
-
-Zwischen den förmlichen Überprüfungen sollten die Aufträge so verteilt
-werden, dass bei jeder förmlichen Überprüfung der kumulative Gesamtrückflusskoeffizient jedes Mitgliedstaates nicht wesentlich vom Idealwert abweicht. Für den ersten Dreijahresabschnitt wird die Untergrenze des kumulativen Rückflusskoeffizenten auf 0,8 festgesetzt. Bei jeder förmlichen
-Überprüfung kann der Rat die Untergrenze für den folgenden Dreijahresabschnitt neu festsetzen, sie darf jedoch nie unter 0,8 liegen.
-
-7.
-
-Für verschiedene vom Rat festzulegende Auftragskategorien, insbesondere
-Aufträge für fortgeschrittene Forschung und Entwicklung sowie Aufträge für
-projektbezogene Technologie, werden gesonderte Bewertungen des Rückflusskoeffizienten durchgeführt und dem Rat mitgeteilt. Der Generaldirektor
-erörtert diese Bewertungen mit dem Rat in noch festzulegenden regelmässigen Abständen, um die zur Behebung etwaiger Unausgeglichenheiten erforderlichen Massnahmen zu bestimmen.
-
-Art. V
-1. Ergibt sich bei einer der am Ende jedes Dreijahresabschnitts durchzuführenden
-förmlichen Überprüfungen, dass der Gesamtrückflusskoeffizient eines Mitgliedstaates unter der in Artikel IV Absatz 6 vorgesehenen Untergrenze liegt, so macht der
-Generaldirektor dem Rat Vorschläge für einen Ausgleich innerhalb eines Jahres.
-Diese Vorschläge haben sich im Rahmen der Regeln der Organisation für die Auftragsvergabe zu halten.
-2. Ist nach Ablauf dieser Jahresfrist ein Ausgleich nicht erfolgt, so legt der Generaldirektor dem Rat Vorschläge vor, in denen der Notwendigkeit des Ausgleichs Vorrang vor den Regeln der Organisation für die Auftragsvergabe gegeben wird.
-
-35
-
-0.425.09
-
-Wissenschaft und Forschung
 
 Art. VI
 Alle aus industriepolitischen Gründen gefassten Beschlüsse, durch die bestimmte
@@ -1339,13 +1399,13 @@ In anderen Amtssprachen der Mitgliedstaaten abgefasste Wortlaute dieses Überein
 gemacht. Diese Wortlaute werden im Archiv der französischen Regierung hinterlegt,
 die allen Unterzeichnerstaaten und allen beitretenden Staaten beglaubigte Abschriften übermittelt.
 
-36
+37
 
 0.425.09
 
-Europäische Weltraumorganisation (ESA)
+Wissenschaft und Forschung
 
-Geltungsbereich am 17. Januar 20066
+Geltungsbereich am 8. November 20108
 Vertragsstaaten
 
 Ratifikation
@@ -1369,6 +1429,7 @@ Portugal
 Schweden
 Schweiz
 Spanien
+Tschechische Republik
 Vereinigtes Königreich
 
 3. Oktober
@@ -1396,6 +1457,8 @@ Vereinigtes Königreich
 19. November 1976
 7. Februar
 1979
+8. Juli
+2008 B
 28. März
 1978
 
@@ -1426,18 +1489,15 @@ Vereinigtes Königreich
 1980
 30. Oktober
 1980
+8. Juli
+2008
 30. Oktober
 1980
 
-6
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
-
-37
-
-0.425.09
+8
 
 38
 
-Wissenschaft und Forschung
+AS 1980 2054, 1984 1063, 1990 1157, 2006 787 und 2010 5367. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).

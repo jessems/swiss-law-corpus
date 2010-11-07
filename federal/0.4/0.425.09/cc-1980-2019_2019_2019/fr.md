@@ -4,8 +4,8 @@ sr: "0.425.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019"
 title: "Convention du 30 mai 1975 portant création d'une Agence spatiale européenne (ESA) (avec annexes)"
 lang: "fr"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20060117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20060117-fr-pdf-a.pdf"
+version: "2010-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20101108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20101108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19761
 Instrument de ratification déposé par la Suisse le 19 novembre 1976
 Entrée en vigueur pour la Suisse le 30 octobre 1980
 
-(Etat le 28 février 2006)
+(Etat le 8
+
+novembre 2010)
 
 Les Etats parties à la présente Convention,
 Considérant que l’importance des ressources humaines, techniques et financières
@@ -29,8 +31,8 @@ nécessaires aux activités relevant du domaine spatial est telle que ces ressou
 dépassent les possibilités individuelles des pays européens;
 Considérant la Résolution de la Conférence spatiale européenne adoptée le
 20 décembre 1972 et confirmée par la Conférence spatiale européenne le 31 juillet
-1973, qui décide qu’une nouvelle organisation appelée «Agence spatiale européenne» sera créée à partir de l’Organisation européenne de recherches spatiales et
-de l’Organisation européenne pour la mise au point et la construction de lanceurs
+1973, qui décide qu’une nouvelle organisation appelée «Agence spatiale européenne» sera créée à partir de l’Organisation européenne de recherches spatiales et de
+l’Organisation européenne pour la mise au point et la construction de lanceurs
 d’engins spatiaux et qu’une intégration des programmes spatiaux nationaux européens, aussi poussée et aussi rapide qu’il est raisonnablement possible, sera recherchée pour former un programme spatial européen;
 Désireux de poursuivre et de renforcer la coopération européenne, à des fins exclusivement pacifiques, dans les domaines de la recherche et de la technologie spatiales
 et de leurs applications spatiales, en vue de leur utilisation à des fins scientifiques et
@@ -47,13 +49,11 @@ Création de l’Agence
 1. Il est institué par la présente Convention une organisation européenne appelée
 «Agence spatiale européenne», ci-après dénommée «l’Agence».
 2. Les membres de l’Agence, ci-après dénommés «les Etats membres», sont les
-Etats qui sont parties à la présente Convention en application des articles XX et
-XXII.
+Etats qui sont parties à la présente Convention en application des art. XX et XXII.
 
 RO 1980 2019; FF 1976 I 1189
-RO 1980 2018
-
 1
+RO 1980 2018
 
 1
 
@@ -62,7 +62,7 @@ RO 1980 2018
 Science et recherche
 
 3. Tous les Etats membres participent aux activités obligatoires mentionnées à
-l’article V, 1 (a) et contribuent aux frais communs fixes de l’Agence visés à l’annexe II.
+l’art. V, 1 (a) et contribuent aux frais communs fixes de l’Agence visés à l’annexe II.
 4. Le siège de l’Agence est situé dans la région de Paris.
 Art. II
 
@@ -91,7 +91,7 @@ de leurs applications spatiales, étant entendu qu’aucun Etat membre n’est t
 communiquer une information obtenue en dehors du cadre de l’Agence s’il estime
 une telle communication incompatible avec les exigences de sa sécurité, les stipulations de ses accords avec des tiers ou les conditions sous lesquelles il a lui-même
 acquis cette information.
-2. En assurant l’exécution des activités visées à l’article V, l’Agence veille à ce que
+2. En assurant l’exécution des activités visées à l’art. V, l’Agence veille à ce que
 leurs résultats scientifiques soient publiés ou, de toute autre façon, rendus largement
 accessibles après avoir été utilisés par les chercheurs responsables des expériences.
 Les données dépouillées qui en résultent sont la propriété de l’Agence.
@@ -100,6 +100,7 @@ ce qui concerne les inventions et données techniques en découlant, les droits 
 programme considéré, ainsi que de ceux des personnes physiques et morales relevant
 de leur juridiction. Ces droits comportent notamment les droits d’accès, de communication et d’utilisation. Ces inventions et données techniques sont portées à la
 connaissance des Etats participants.
+
 2
 
 Agence spatiale européenne
@@ -107,7 +108,8 @@ Agence spatiale européenne
 0.425.09
 
 4. Les inventions et données techniques qui sont la propriété de l’Agence sont
-communiquées aux Etats membres et peuvent être utilisées pour leurs propres besoins, gratuitement, par lesdits Etats et par les personnes physiques ou morales
+communiquées aux Etats membres et peuvent être utilisées pour leurs propres
+besoins, gratuitement, par lesdits Etats et par les personnes physiques ou morales
 relevant de leur juridiction.
 5. Les règles détaillées d’application des dispositions ci-dessus sont adoptées par le
 Conseil à la majorité des deux tiers de tous les Etats membres.
@@ -132,12 +134,15 @@ participer.
 documentation, l’étude de projets futurs et les travaux de recherche
 technologique;
 (ii) assure l’élaboration et l’exécution d’un programme scientifique comportant des satellites et autres systèmes spatiaux;
-(iii) rassemble et diffuse aux Etats membres les informations pertinentes, signale les lacunes ou les doubles emplois, fournit des conseils et une
+(iii) rassemble et diffuse aux Etats membres les informations pertinentes,
+signale les lacunes ou les doubles emplois, fournit des conseils et une
 aide en vue de l’harmonisation des programmes internationaux et nationaux;
 (iv) maintient des contacts réguliers avec les utilisateurs de techniques spatiales et s’informe de leurs besoins.
 (b) Au titre des activités facultatives, l’Agence assure, conformément aux
-dispositions de l’annexe III, l’exécution de programmes qui peuvent notamment comporter:
-(i) l’étude, le développement, la construction, le lancement, la mise en orbite et le contrôle de satellites et d’autres systèmes spatiaux;
+dispositions de l’annexe III, l’exécution de programmes qui peuvent
+notamment comporter:
+(i) l’étude, le développement, la construction, le lancement, la mise en
+orbite et le contrôle de satellites et d’autres systèmes spatiaux;
 (ii) l’étude, le développement, la construction et la mise en œuvre de
 moyens de lancement et de systèmes de transport spatiaux.
 2. Dans le domaine des applications spatiales, l’Agence peut, le cas échéant, assurer
@@ -157,8 +162,8 @@ d’applications;
 (c) exécute toute autre activité demandée par les utilisateurs et approuvée par le
 Conseil.
 Les coûts de ces activités opérationnelles sont supportés par les utilisateurs intéressés.
-3. Au titre de la coordination et de l’intégration des programmes visés à l’article II
-(c), l’Agence reçoit des Etats membres communication, en temps utile, des projets
+3. Au titre de la coordination et de l’intégration des programmes visés à l’art. II (c),
+l’Agence reçoit des Etats membres communication, en temps utile, des projets
 relatifs à de nouveaux programmes spatiaux, facilite les consultations entre les Etats
 membres, procède à toutes évaluations nécessaires et formule des règles appropriées
 qui sont adoptées par le Conseil à l’unanimité de tous les Etats membres. Les objectifs et les procédures de l’internationalisation des programmes figurent à l’annexe IV.
@@ -181,10 +186,11 @@ Art. VII
 Politique industrielle
 
 1. La politique industrielle que l’Agence a pour mission d’élaborer et d’appliquer en
-vertu de l’article II (d) doit être conçue notamment de façon à:
+vertu de l’art. II (d) doit être conçue notamment de façon à:
 (a) répondre aux besoins du programme spatial européen et des programmes
 spatiaux nationaux coordonnés, d’une manière économiquement efficiente;
-(b) améliorer la compétitivité de l’industrie européenne dans le monde, en maintenant et développant la technologie spatiale et en encourageant la rationalisation et le développement d’une structure industrielle appropriée aux besoins du marché, en utilisant en premier lieu le potentiel industriel déjà
+(b) améliorer la compétitivité de l’industrie européenne dans le monde, en maintenant et développant la technologie spatiale et en encourageant la rationalisation et le développement d’une structure industrielle appropriée aux
+besoins du marché, en utilisant en premier lieu le potentiel industriel déjà
 existant de tous les Etats membres;
 
 4
@@ -207,7 +213,7 @@ l’annexe V et dans des règlements qui sont adoptés par le Conseil à la majo
 deux tiers de tous les Etats membres et qui font l’objet de révisions périodiques.
 2. Pour l’exécution de ses programmes, l’Agence fait appel au maximum à des
 contractants extérieurs, dans la mesure compatible avec le maintien de la capacité
-interne mentionnée à l’article VI, 1.
+interne mentionnée à l’art. VI, 1.
 Art. VIII
 
 Lanceurs et autres systèmes de transport spatiaux
@@ -217,10 +223,13 @@ un Etat membre, soit avec une contribution substantielle de l’Agence, et elle 
 la préférence à leur utilisation pour les charges utiles appropriées sauf si cette utilisation présente, par rapport à l’utilisation d’autres lanceurs ou moyens de transport
 spatiaux disponibles à l’époque envisagée, un désavantage déraisonnable sur le plan
 du coût, de la fiabilité et de l’adéquation à la mission.
-2. Si des activités ou programmes visés à l’article V comportent l’utilisation de
-lanceurs ou autres systèmes de transport spatiaux, les Etats participants font connaître au Conseil, au moment où le programme en question lui est soumis pour approbation ou acceptation, quel est le lanceur ou le système de transport spatial envisagé.
-Si, au cours de l’exécution d’un programme, les Etats participants souhaitent recourir à un lanceur ou à un système de transport spatial autre que celui adopté initialement, le Conseil se prononce sur ce changement, en suivant les mêmes règles que
-pour l’approbation ou l’acceptation initiales du programme.
+2. Si des activités ou programmes visés à l’art. V comportent l’utilisation de lanceurs ou autres systèmes de transport spatiaux, les Etats participants font connaître
+au Conseil, au moment où le programme en question lui est soumis pour approbation
+ou acceptation, quel est le lanceur ou le système de transport spatial envisagé. Si, au
+cours de l’exécution d’un programme, les Etats participants souhaitent recourir à un
+lanceur ou à un système de transport spatial autre que celui adopté initialement, le
+Conseil se prononce sur ce changement, en suivant les mêmes règles que pour
+l’approbation ou l’acceptation initiales du programme.
 Art. IX
 
 Usage des installations, aide aux Etats membres et fourniture
@@ -238,9 +247,9 @@ membres, les modalités pratiques relatives à cette mise à disposition.
 
 Science et recherche
 
-2. Si, en dehors des activités et programmes visés à l’article V, mais dans le cadre
-de la mission de l’Agence, un ou plusieurs Etats membres désirent entreprendre un
-projet, le Conseil peut décider à la majorité des deux tiers de tous les Etats membres
+2. Si, en dehors des activités et programmes visés à l’art. V, mais dans le cadre de la
+mission de l’Agence, un ou plusieurs Etats membres désirent entreprendre un projet,
+le Conseil peut décider à la majorité des deux tiers de tous les Etats membres
 d’accorder l’aide de l’Agence. Les dépenses qui en résultent pour l’Agence sont
 supportées par l’Etat membre ou les Etats membres intéressés.
 3. (a) Les produits développés dans le cadre d’un programme de l’Agence sont
@@ -271,10 +280,13 @@ niveau des ministres. Sauf décision contraire du Conseil, les réunions ont lie
 siège de l’Agence.
 3. (a) Le Conseil élit pour deux ans un Président et des vice-présidents, dont les
 mandats sont renouvelables une fois pour une période d’un an. Le Président
-dirige les travaux du Conseil et assure la préparation de ses décisions; il informe les Etats membres des propositions de réalisation d’un programme facultatif; il apporte son concours à la coordination des activités des organes
+dirige les travaux du Conseil et assure la préparation de ses décisions; il
+informe les Etats membres des propositions de réalisation d’un programme
+facultatif; il apporte son concours à la coordination des activités des organes
 de l’Agence. Il maintient la liaison avec les Etats membres, par l’intermédiaire de leurs délégués au Conseil, au sujet des questions de politique
-générale relatives à l’Agence et s’efforce d’harmoniser leurs vues en la matière. Dans l’intervalle des réunions, il conseille le Directeur général et reçoit
-de lui toutes informations nécessaires.
+générale relatives à l’Agence et s’efforce d’harmoniser leurs vues en la
+matière. Dans l’intervalle des réunions, il conseille le Directeur général et
+reçoit de lui toutes informations nécessaires.
 (b) Le Président est assisté d’un Bureau dont la composition est décidée par le
 Conseil et qui se réunit sur convocation du Président. Le Bureau joue auprès
 du Président un rôle consultatif pour la préparation des réunions du Conseil.
@@ -289,20 +301,23 @@ Agence spatiale européenne
 durée de la session. Celui-ci convoque la session ministérielle suivante.
 5. Outre les fonctions définies dans d’autres articles de la présente Convention et
 conformément à ses dispositions, le Conseil,
-(a) en ce qui concerne les activités et le programme visés à l’article V, 1 (a) (i)
-et (ii):
+(a) en ce qui concerne les activités et le programme visés à l’art. V, 1 (a) (i) et
+(ii):
 (i) approuve à la majorité de tous les Etats membres ces activités et ce programme; les décisions prises à ce titre ne peuvent être modifiées que
 par de nouvelles décisions prises à la majorité des deux tiers de tous les
 Etats membres;
-(ii) détermine, par une décision unanime de tous les Etats membres, le niveau des ressources devant être mises à la disposition de l’Agence pendant la période quinquennale à venir;
+(ii) détermine, par une décision unanime de tous les Etats membres, le
+niveau des ressources devant être mises à la disposition de l’Agence
+pendant la période quinquennale à venir;
 (iii) détermine, par une décision unanime de tous les Etats membres, vers la
 fin de la troisième année de chaque période quinquennale et après un
 réexamen de la situation, le niveau des ressources devant être mises à la
 disposition de l’Agence pour une nouvelle période quinquennale commençant à l’expiration de cette troisième année;
-(b) en ce qui concerne les activités visées à l’article V, 1 (a) (iii) et (iv):
+(b) en ce qui concerne les activités visées à l’art. V, 1 (a) (iii) et (iv):
 (i) définit une politique de l’Agence qui réponde à sa mission;
-(ii) adopte, à la majorité des deux tiers de tous les Etats membres, des recommandations à l’adresse des Etats membres;
-(c) en ce qui concerne les programmes facultatifs visés à l’article V, 1 (b):
+(ii) adopte, à la majorité des deux tiers de tous les Etats membres, des
+recommandations à l’adresse des Etats membres;
+(c) en ce qui concerne les programmes facultatifs visés à l’art. V, 1 (b):
 (i) accepte, à la majorité de tous les Etats membres, chacun de ces programmes;
 (ii) détermine le cas échéant, au cours de leur exécution, l’ordre de priorité
 entre les programmes;
@@ -314,7 +329,7 @@ tous les Etats membres;
 (f) arrête, à la majorité des deux tiers de tous les Etats membres, le règlement
 financier et toutes autres dispositions financières de l’Agence;
 (g) suit les dépenses relatives aux activités obligatoires et facultatives visées à
-l’article V, 1 ;
+l’art. V, 1;
 (h) approuve et publie les comptes annuels contrôlés de l’Agence;
 (i)
 
@@ -328,17 +343,19 @@ personnel;
 
 Science et recherche
 
-adopte, à la majorité des deux tiers de tous les Etats membres, les règles selon lesquelles est autorisé, en tenant compte des buts pacifiques de l’Agence,
-le transfert hors des territoires des Etats membres des technologies et des
-produits réalisés dans le cadre des activités de l’Agence ou avec son concours;
+adopte, à la majorité des deux tiers de tous les Etats membres, les règles
+selon lesquelles est autorisé, en tenant compte des buts pacifiques de
+l’Agence, le transfert hors des territoires des Etats membres des technologies
+et des produits réalisés dans le cadre des activités de l’Agence ou avec son
+concours;
 
-(k) décide de l’admission de nouveaux Etats membres conformément à l’article
-XXII;
+(k) décide de l’admission de nouveaux Etats membres conformément à
+l’art. XXII;
 (l)
 
 décide des mesures à prendre conformément à l’article XXIV dans le cas où
 un Etat membre dénonce la présente Convention ou cesse d’être membre en
-vertu de l’article XVIII;
+vertu de l’art. XVIII;
 
 (m) prend toutes autres mesures nécessaires à l’accomplissement de la mission
 de l’Agence dans le cadre de la présente Convention.
@@ -346,23 +363,27 @@ de l’Agence dans le cadre de la présente Convention.
 membre n’a pas droit de vote sur les questions intéressant exclusivement un
 programme accepté auquel il ne participe pas.
 (b) Un Etat membre n’a pas droit de vote au Conseil si l’arriéré de ses contributions à l’Agence au titre de l’ensemble des activités et programmes visés à
-l’article V auxquels il participe dépasse le montant de ses contributions fixé
+l’art. V auxquels il participe dépasse le montant de ses contributions fixé
 pour l’exercice financier courant. En outre, si l’arriéré de contributions dû
 par un Etat membre au titre de l’un quelconque des programmes visés à
-l’article V, 1 (a) (à) ou (b) auxquels il participe dépasse le montant de ses
+l’art. V, 1 (a) (à) ou (b) auxquels il participe dépasse le montant de ses
 contributions à ce programme fixé pour l’exercice financier courant, cet Etat
-membre n’a pas droit de vote au Conseil pour les questions se rapportant exclusivement à ce programme. En pareil cas, ledit Etat membre peut néanmoins être autorisé à voter au Conseil si la majorité des deux tiers de tous les
+membre n’a pas droit de vote au Conseil pour les questions se rapportant
+exclusivement à ce programme. En pareil cas, ledit Etat membre peut néanmoins être autorisé à voter au Conseil si la majorité des deux tiers de tous les
 Etats membres estime que le défaut de paiement est dû à des circonstances
 indépendantes de sa volonté.
 (c) La présence de délégués de la majorité de tous les Etats membres est nécessaire pour que le Conseil délibère valablement.
 (d) Sauf dispositions contraires de la présente Convention, les décisions du
-Conseil sont prises à la majorité simple des Etats membres représentés et votants.
-(e) Pour déterminer l’unanimité ou les majorités prévues dans la présente Convention, il n’est pas tenu compte d’un Etat membre n’ayant pas droit de vote.
+Conseil sont prises à la majorité simple des Etats membres représentés et
+votants.
+(e) Pour déterminer l’unanimité ou les majorités prévues dans la présente
+Convention, il n’est pas tenu compte d’un Etat membre n’ayant pas droit de
+vote.
 7. Le Conseil arrête son règlement intérieur.
 8. (a) Le Conseil crée un Comité du programme scientifique qu’il saisit de toute
-question relative au programme scientifique obligatoire visé à l’article V, 1
-(a) (à). Il l’autorise à prendre des décisions pour ce programme, tout en conservant dans tous les cas la fonction de déterminer le niveau des ressources
-et d’adopter le budget annuel. Le mandat du Comité du programme scientifique est défini par le Conseil à la majorité des deux tiers de tous les Etats
+question relative au programme scientifique obligatoire visé à l’art. V, 1 (a)
+(à). Il l’autorise à prendre des décisions pour ce programme, tout en conservant dans tous les cas la fonction de déterminer le niveau des ressources et
+d’adopter le budget annuel. Le mandat du Comité du programme scientifique est défini par le Conseil à la majorité des deux tiers de tous les Etats
 membres et conformément aux dispositions du présent article.
 
 8
@@ -376,8 +397,8 @@ l’accomplissement de la mission de l’Agence. Le Conseil, à la majorité des
 deux tiers de tous les Etats membres, décide de la création de ces organes, en
 définit les attributions et détermine les cas dans lesquels ils sont habilités à
 prendre des décisions.
-(c) Lorsqu’un organe subsidiaire examine une question se rapportant exclusivement à un seul des programmes facultatifs visés à l’article V, 1 (b), les
-Etats non participants n’ont pas droit de vote, à moins que tous les Etats participants n’en décident autrement.
+(c) Lorsqu’un organe subsidiaire examine une question se rapportant exclusivement à un seul des programmes facultatifs visés à l’art. V, 1 (b), les Etats
+non participants n’ont pas droit de vote, à moins que tous les Etats participants n’en décident autrement.
 Art. XII
 
 Directeur général et personnel
@@ -386,7 +407,8 @@ Directeur général et personnel
 les Etats membres, pour une période déterminée, et il peut mettre fin à son
 mandat à la même majorité.
 (b) Le Directeur général est le fonctionnaire exécutif supérieur de l’Agence et la
-représente dans tous ses actes. Il prend toutes mesures nécessaires à la gestion de l’Agence, à l’exécution de ses programmes, à l’application de sa politique et à l’accomplissement de sa mission selon les directives reçues du
+représente dans tous ses actes. Il prend toutes mesures nécessaires à la gestion de l’Agence, à l’exécution de ses programmes, à l’application de sa
+politique et à l’accomplissement de sa mission selon les directives reçues du
 Conseil. Tous les établissements de l’Agence sont placés sous son autorité.
 Pour l’administration financière de l’Agence, il se conforme aux dispositions
 de l’annexe II. Il établit pour le Conseil un rapport annuel qui est publié. Il
@@ -405,8 +427,9 @@ licencié par le Conseil sur la proposition du Directeur général. Les engageme
 deux tiers de tous les Etats membres.
 (b) Les autres membres du personnel sont nommés ou licenciés par le Directeur
 général, agissant par délégation du Conseil.
-(c) L’ensemble du personnel est recruté sur la base de ses qualifications en tenant compte d’une répartition adéquate des postes entre les ressortissants des
-Etats membres. Les engagements sont effectués et prennent fin conformément au statut du personnel.
+(c) L’ensemble du personnel est recruté sur la base de ses qualifications en
+tenant compte d’une répartition adéquate des postes entre les ressortissants
+des Etats membres. Les engagements sont effectués et prennent fin conformément au statut du personnel.
 
 9
 
@@ -414,7 +437,8 @@ Etats membres. Les engagements sont effectués et prennent fin conformément au 
 
 Science et recherche
 
-(d) Les chercheurs qui ne font pas partie du personnel et qui effectuent des recherches dans les établissements de l’Agence sont placés sous l’autorité du
+(d) Les chercheurs qui ne font pas partie du personnel et qui effectuent des
+recherches dans les établissements de l’Agence sont placés sous l’autorité du
 Directeur général et soumis à toutes règles générales adoptées par le Conseil.
 4. Les responsabilités du Directeur général et des membres du personnel envers
 l’Agence sont de caractère exclusivement international. Dans l’accomplissement de
@@ -426,11 +450,11 @@ Art. XIII
 
 Contributions financières
 
-1. Chaque Etat membre contribue aux frais d’exécution des activités et du programme visés à l’article V, 1 (a) et, conformément à l’annexe II, aux frais communs
-de l’Agence, suivant un barème que le Conseil adopte à la majorité des deux tiers de
-tous les Etats membres, soit tous les trois ans au moment du réexamen visé à l’article
-XI, 5 (a) (iii), soit lorsqu’il décide à l’unanimité de tous les Etats membres d’établir
-un nouveau barème. Le barème des contributions est établi sur la base de la
+1. Chaque Etat membre contribue aux frais d’exécution des activités et du programme visés à l’art. V, 1 (a) et, conformément à l’annexe II, aux frais communs de
+l’Agence, suivant un barème que le Conseil adopte à la majorité des deux tiers de
+tous les Etats membres, soit tous les trois ans au moment du réexamen visé à
+l’art. XI, 5 (a) (iii), soit lorsqu’il décide à l’unanimité de tous les Etats membres
+d’établir un nouveau barème. Le barème des contributions est établi sur la base de la
 moyenne du revenu national de chaque Etat membre pendant les trois années les
 plus récentes pour lesquelles des statistiques sont disponibles. Toutefois,
 (a) aucun Etat membre n’est tenu de verser des contributions dépassant
@@ -439,20 +463,17 @@ Conseil pour couvrir ces frais;
 (b) le Conseil peut décider, à la majorité des deux tiers de tous les Etats
 membres, de réduire temporairement la contribution d’un Etat membre
 en raison de circonstances spéciales. En particulier, lorsque le revenu
-annuel par habitant d’un Etat membre est inférieur à une certaine
-somme fixée par le Conseil à la même majorité, cette situation est considérée comme une circonstance spéciale au sens de la présente disposition.
+annuel par habitant d’un Etat membre est inférieur à une certaine somme fixée par le Conseil à la même majorité, cette situation est considérée comme une circonstance spéciale au sens de la présente disposition.
 2. Chaque Etat membre contribue aux frais d’exécution de chaque programme
-facultatif couvert par J’article V, 1 (b), à moins qu’il ne se déclare formellement non
+facultatif couvert par l’art. V, 1 (b), à moins qu’il ne se déclare formellement non
 intéressé à y participer et, de ce fait, n’y participe pas. Sauf si tous les Etats participants en décident autrement, le barème des contributions à un programme donné est
 établi sur la base de la moyenne du revenu national de chaque Etat participant pendant les trois années les plus récentes pour lesquelles des statistiques sont disponibles. Ce barème est révisé soit tous les trois ans, soit lorsque le Conseil décide
-d’établir un nouveau barème conformément au paragraphe 1. Cependant, aucun Etat
-participant n’est tenu de verser, par le jeu de ce barème, des contributions dépassant
+d’établir un nouveau barème conformément au par. 1. Cependant, aucun Etat participant n’est tenu de verser, par le jeu de ce barème, des contributions dépassant
 vingt-cinq pour cent du montant total des contributions au programme considéré.
 Toutefois, le pourcentage de contribution de chaque Etat participant doit être au
 moins équivalent à vingt-cinq pour cent de son pourcentage de contribution établi
-selon les modalités visées au paragraphe 1, à moins que tous les Etats participants
-n’en décident autrement au moment de l’adoption ou au cours de l’exécution du
-programme.
+selon les modalités visées au par. 1, à moins que tous les Etats participants n’en
+décident autrement au moment de l’adoption ou au cours de l’exécution du programme.
 
 10
 
@@ -460,13 +481,13 @@ Agence spatiale européenne
 
 0.425.09
 
-3. Les systèmes de statistiques utilisés pour l’établissement des barèmes de contributions visés aux paragraphes 1 et 2 sont les mêmes, et ils sont précisés dans le
-règlement financier.
+3. Les systèmes de statistiques utilisés pour l’établissement des barèmes de contributions visés aux par. 1 et 2 sont les mêmes, et ils sont précisés dans le règlement
+financier.
 4. (a) Tout Etat qui n’était pas partie à la Convention portant création d’une Organisation européenne de recherches spatiales2 ou à la Convention portant
 création d’une Organisation européenne pour la mise au point et la construction de lanceurs d’engins spatiaux et qui devient partie à la présente Convention est tenu, en sus du versement de ses contributions, d’effectuer un versement spécial en fonction de la valeur actuelle des biens de l’Agence. Le
 montant de ce versement spécial est fixé par le Conseil à la majorité des
 deux tiers de tous les Etats membres.
-(b) Les versements effectués conformément à l’alinéa (a) servent à diminuer les
+(b) Les versements effectués conformément à l’al. (a) servent à diminuer les
 contributions des autres Etats membres, à moins que le Conseil, à la majorité
 des deux tiers de tous les Etats membres, n’en décide autrement.
 5. Les contributions dues en vertu du présent article sont versées conformément à
@@ -480,17 +501,18 @@ Coopération
 
 1. L’Agence peut, en vertu de décisions du Conseil prises à l’unanimité de tous les
 Etats membres, coopérer avec d’autres organisations et institutions internationales et
-avec les Gouvernements, organisations et institutions d’Etats non membres et conclure avec eux des accords à cet effet.
+avec les Gouvernements, organisations et institutions d’Etats non membres et
+conclure avec eux des accords à cet effet.
 2. Cette coopération peut prendre la forme d’une participation d’Etats non membres
 ou d’organisations internationales à l’un ou à plusieurs des programmes entrepris au
-titre de l’article V, 1 (a) (à) ou V, 1 (b). Sous réserve des décisions à prendre en
-vertu du paragraphe 1, les modalités détaillées de cette coopération sont définies
-dans chaque cas par le Conseil à la majorité des deux tiers des Etats participant au
-programme considéré. Ces modalités peuvent prévoir que l’Etat non membre dispose du droit de vote au Conseil lorsque celui-ci examine des questions liées exclusivement au programme auquel cet Etat participe.
+titre de l’art. V, 1 (a) (à) ou V, 1 (b). Sous réserve des décisions à prendre en vertu
+du paragraphe 1, les modalités détaillées de cette coopération sont définies dans
+chaque cas par le Conseil à la majorité des deux tiers des Etats participant au programme considéré. Ces modalités peuvent prévoir que l’Etat non membre dispose du
+droit de vote au Conseil lorsque celui-ci examine des questions liées exclusivement
+au programme auquel cet Etat participe.
 3. Cette coopération peut également prendre la forme de l’octroi du statut de membre associé aux Etats non membres qui s’engagent à contribuer au minimum aux
-études de projets futurs entreprises au titre de l’article V, 1 (a) (i). Les modalités
-détaillées de cette association sont définies dans chaque cas par le Conseil à la
-majorité des deux tiers de tous les Etats membres.
+études de projets futurs entreprises au titre de l’art. V, 1 (a) (i). Les modalités détaillées de cette association sont définies dans chaque cas par le Conseil à la majorité
+des deux tiers de tous les Etats membres.
 
 2
 
@@ -508,7 +530,8 @@ Statut juridique, privilèges et immunités
 1. L’Agence a la personnalité juridique.
 2. L’Agence, les membres de son personnel et les experts, ainsi que les représentants de ses Etats membres, jouissent de la capacité juridique, des privilèges et des
 immunités prévus à l’annexe I.
-3. Des accords concernant le siège de l’Agence et les établissements créés conformément à l’article VI sont conclus entre l’Agence et les Etats membres sur le territoire desquels sont situés ledit siège et lesdits établissements.
+3. Des accords concernant le siège de l’Agence et les établissements créés conformément à l’art. VI sont conclus entre l’Agence et les Etats membres sur le territoire
+desquels sont situés ledit siège et lesdits établissements.
 Art. XVI
 
 Amendements
@@ -532,16 +555,16 @@ Différends
 
 1. Tout différend entre deux ou plusieurs Etats membres, ou entre un ou plusieurs
 Etats membres et l’Agence, au sujet de l’interprétation ou de l’application de la
-présente Convention ou de ses annexes, ainsi que tout différend visé à l’article
-XXVI de l’annexe I qui n’auront pas été réglés par l’entremise du Conseil sont
-soumis à l’arbitrage sur la demande d’une des parties au différend.
+présente Convention ou de ses annexes, ainsi que tout différend visé à l’art. XXVI
+de l’annexe I qui n’auront pas été réglés par l’entremise du Conseil sont soumis à
+l’arbitrage sur la demande d’une des parties au différend.
 2. A moins que les parties au différend n’en disposent autrement, la procédure
 d’arbitrage est conduite conformément au présent article et à un règlement additionnel qui est adopté par le Conseil à la majorité des deux tiers de tous les Etats membres.
 3. Le tribunal d’arbitrage est composé de trois membres. Chaque partie au différend
 désigne un arbitre; les deux premiers arbitres désignent le troisième qui assume la
-présidence du tribunal d’arbitrage. Le règlement additionnel visé au paragraphe 2
-détermine la procédure à suivre au cas où ces désignations n’ont pas eu lieu dans un
-délai déterminé.
+présidence du tribunal d’arbitrage. Le règlement additionnel visé au par. 2 détermine
+la procédure à suivre au cas où ces désignations n’ont pas eu lieu dans un délai
+déterminé.
 
 12
 
@@ -563,8 +586,9 @@ Art. XVIII
 
 Inexécution des obligations
 
-Tout Etat membre qui ne remplit pas les obligations découlant de la présente Convention cesse d’être membre de l’Agence à la suite d’une décision du Conseil prise à
-la majorité des deux tiers de tous les Etats membres. Les dispositions de l’article
+Tout Etat membre qui ne remplit pas les obligations découlant de la présente
+Convention cesse d’être membre de l’Agence à la suite d’une décision du Conseil
+prise à la majorité des deux tiers de tous les Etats membres. Les dispositions de l’art.
 XXIV sont applicables dans ce cas.
 Art. XIX
 
@@ -579,7 +603,8 @@ Signature et ratification
 Etats qui sont membres de la Conférence spatiale européenne. Les annexes de la
 présente Convention en forment partie intégrante.
 2. La présente Convention est soumise à ratification ou à acceptation. Les instruments de ratification ou d’acceptation sont déposés auprès du Gouvernement français.
-3. Après l’entrée en vigueur de la Convention et en attendant le dépôt de son instrument de ratification ou d’acceptation, un Etat signataire peut participer aux réunions de l’Agence, sans droit de vote.
+3. Après l’entrée en vigueur de la Convention et en attendant le dépôt de son instrument de ratification ou d’acceptation, un Etat signataire peut participer aux
+réunions de l’Agence, sans droit de vote.
 Art. XXI
 
 Entrée en vigueur
@@ -626,7 +651,7 @@ Le Gouvernement français notifie à tous les Etats signataires et adhérents:
 (a) la date du dépôt de chaque instrument de ratification,’ d’acceptation ou
 d’adhésion,
 (b) la date d’entrée en vigueur de la présente Convention et des amendements
-couverts par l’article XVI, 2,
+couverts par l’art. XVI, 2,
 (c) la dénonciation de la Convention par un Etat membre.
 Art. XXIV
 
@@ -679,8 +704,8 @@ Art. XXVI
 Enregistrement
 
 Dès l’entrée en vigueur de la présente Convention, le Gouvernement français la fait
-enregistrer auprès du Secrétariat des Nations Unies, conformément à l’article 102 de
-la Charte des Nations Unies4.
+enregistrer auprès du Secrétariat des Nations Unies, conformément à l’art. 102 de la
+Charte des Nations Unies4.
 
 4
 
@@ -699,8 +724,8 @@ Art. I
 L’Agence a la personnalité juridique. Elle a notamment la capacité de contracter,
 d’acquérir et d’aliéner des biens immobiliers et mobiliers ainsi que d’ester en justice.
 Art. II
-Les bâtiments et locaux de l’Agence sont inviolables, compte tenu des articles XXII
-et XXIII.
+Les bâtiments et locaux de l’Agence sont inviolables, compte tenu des art. XXII et
+XXIII.
 Art. III
 Les archives de l’Agence sont inviolables.
 Art. IV
@@ -714,13 +739,16 @@ accident causé par un véhicule à moteur appartenant à l’Agence ou circulan
 pour son compte, ou en cas d’infraction à la réglementation de la circulation
 automobile intéressant un tel véhicule;
 (c) en cas d’exécution d’une sentence arbitrale rendue en application soit de
-l’article XXV, soit de l’article XXVI;
+l’art. XXV, soit de l’art. XXVI;
 (d) en cas de saisie, ordonnée par décision des autorités judiciaires, sur les traitements et émoluments dus par l’Agence à un membre de son personnel.
 2. Quel que soit le lieu où ils se trouvent, les propriétés et biens de l’Agence bénéficient de l’immunité à l’égard de toutes formes de réquisition, confiscation, expropriation et séquestre. Ils bénéficient également de l’immunité à l’égard de toutes
 formes de contrainte administrative ou des mesures préalables à un jugement, sauf
 dans le cas où le nécessitent temporairement la prévention des accidents mettant en
 cause des véhicules à moteur appartenant à l’Agence ou circulant pour le compte de
 celle-ci, et les enquêtes auxquelles peuvent donner lieu de tels accidents.
+Art. V
+1. Dans le cadre de ses activités officielles, l’Agence, ses biens et ses revenus sont
+exonérés des impôts directs.
 
 16
 
@@ -728,9 +756,6 @@ Agence spatiale européenne
 
 0.425.09
 
-Art. V
-1. Dans le cadre de ses activités officielles, l’Agence, ses biens et ses revenus sont
-exonérés des impôts directs.
 2. Lorsque des achats ou services d’un montant important qui sont strictement
 nécessaires pour l’exercice des activités officielles de l’Agence sont effectués ou
 utilisés par l’Agence ou pour son propre compte, et lorsque le prix de ces achats ou
@@ -743,37 +768,37 @@ nécessaires pour l’exercice de ses activités officielles, sont exonérés de
 et tous droits d’importation ou d’exportation et de toutes prohibitions et restrictions à
 l’importation ou à l’exportation.
 Art. VII
-1. Pour l’application des articles V et VI, les activités officielles de l’Agence comprennent ses activités administratives, y compris ses opérations relatives au régime
-de prévoyance sociale, et les activités entreprises dans le domaine de la recherche et
-de la technologie spatiales et de leurs applications spatiales, conformément à la
-mission de l’Agence telle qu’elle est définie dans la Convention.
+1. Pour l’application des art. V et VI, les activités officielles de l’Agence comprennent ses activités administratives, y compris ses opérations relatives au régime de
+prévoyance sociale, et les activités entreprises dans le domaine de la recherche et de
+la technologie spatiales et de leurs applications spatiales, conformément à la mission
+de l’Agence telle qu’elle est définie dans la Convention.
 2. La mesure dans laquelle les autres applications de cette recherche et de cette
-technologie et les activités exécutées au titre des articles V, 2 et IX de la Convention
+technologie et les activités exécutées au titre des art. V, 2 et IX de la Convention
 peuvent être considérées comme faisant partie des activités officielles de l’Agence
 est déterminée dans chaque cas par le Conseil après consultation des autorités compétentes des Etats membres intéressés.
-3. Les dispositions prévues aux articles V et VI ne s’appliquent pas aux impôts,
-droits et taxes qui ne constituent que la simple rémunération de services d’utilité
-publique.
+3. Les dispositions prévues aux art. V et VI ne s’appliquent pas aux impôts, droits et
+taxes qui ne constituent que la simple rémunération de services d’utilité publique.
 Art. VIII
-Aucune exonération n’est accordée, au titre des articles V ou VI, en ce qui concerne
-les achats et importations de biens ou la fourniture de services destinés aux besoins
+Aucune exonération n’est accordée, au titre des art. V ou VI, en ce qui concerne les
+achats et importations de biens ou la fourniture de services destinés aux besoins
 propres des membres du personnel de l’Agence.
 Art. IX
-1. Les biens acquis conformément à l’article V ou importés conformément à
-l’article VI ne peuvent être vendus ou cédés qu’aux conditions fixées par les Etats
-membres qui ont accordé les exonérations.
+1. Les biens acquis conformément à l’art. V ou importés conformément à l’art. VI
+ne peuvent être vendus ou cédés qu’aux conditions fixées par les Etats membres qui
+ont accordé les exonérations.
 2. Les transferts de biens ou de prestations de services opérés entre le siège et les
 établissements de l’Agence, soit entre ses divers établissements, soit dans le but
+d’exécuter un programme de l’Agence, entre ceux-ci et une institution nationale
+d’un Etat membre, ne sont soumis à aucune charge ni restriction; les Etats membres
+prennent, le cas échéant, toutes mesures appropriées en vue de l’exonération ou du
+remboursement de telles charges ou en vue de la levée de telles restrictions.
+
 17
 
 0.425.09
 
 Science et recherche
 
-d’exécuter un programme de l’Agence, entre ceux-ci et une institution nationale
-d’un Etat membre, ne sont soumis à aucune charge ni restriction; les Etats membres
-prennent, le cas échéant, toutes mesures appropriées en vue de l’exonération ou du
-remboursement de telles charges ou en vue de la levée de telles restrictions.
 Art. X
 La circulation des publications et autres matériels d’information expédiés par
 l’Agence ou à celle-ci n’est soumise à aucune restriction.
@@ -799,9 +824,12 @@ personnels;
 (b) immunité de juridiction, même après la fin de leur mission, pour les actes, y
 compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs
 fonctions; cette immunité ne joue cependant pas dans le cas d’infraction à la
-réglementation de la circulation des véhicules à moteur commise par un représentant d’un Etat membre ou de dommage causé par un véhicule à moteur
-lui appartenant ou conduit par lui;
+réglementation de la circulation des véhicules à moteur commise par un
+représentant d’un Etat membre ou de dommage causé par un véhicule à moteur lui appartenant ou conduit par lui;
 (c) inviolabilité pour tous leurs papiers et documents officiels;
+(d) droit de faire usage de codes et de recevoir des documents ou de la correspondance par courrier spécial ou par valises scellées;
+(e) exemption pour eux-mêmes et pour leurs conjoints de toute mesure limitant
+l’entrée et de toutes formalités d’enregistrement des étrangers;
 
 18
 
@@ -809,9 +837,6 @@ Agence spatiale européenne
 
 0.425.09
 
-(d) droit de faire usage de codes et de recevoir des documents ou de la correspondance par courrier spécial ou par valises scellées;
-(e) exemption pour eux-mêmes et pour leurs conjoints de toute mesure limitant
-l’entrée et de toutes formalités d’enregistrement des étrangers;
 (f) mêmes facilités en ce qui concerne les réglementations monétaires ou de
 change que celles accordées aux représentants de Gouvernements étrangers
 en mission officielle temporaire;
@@ -822,42 +847,47 @@ non pour leur bénéfice personnel, mais pour qu’ils puissent exercer en toute
 devoir de lever l’immunité d’un représentant dans tous les cas où son maintien est
 susceptible d’entraver l’action de la justice et où elle peut être levée sans compromettre les fins pour lesquelles elle a été accordée.
 Art. XV
-Outre les privilèges et immunités prévus à l’article XVI, le Directeur général de
+Outre les privilèges et immunités prévus à l’art. XVI, le Directeur général de
 l’Agence, ainsi que, pendant la vacance de son poste, la personne désignée pour agir
-en ses lieu et place, jouissent des privilèges et immunités reconnus aux agents diplomatiques de rang comparable.
+en ses lieu et place, jouissent des privilèges et immunités reconnus aux agents
+diplomatiques de rang comparable.
 Art. XVI
 Les membres du personnel de l’Agence:
 (a) jouissent, même après qu’ils ont cessé d’être au service de l’Agence, de
-l’immunité de juridiction pour les actes, y compris leurs paroles et écrits, accomplis dans l’exercice de leurs fonctions; cette immunité ne joue cependant
-pas dans le cas d’infraction à la réglementation de la circulation des véhicules à moteur commise par un membre du personnel de l’Agence ou de dommage causé par un véhicule à moteur lui appartenant ou conduit par lui;
+l’immunité de juridiction pour les actes, y compris leurs paroles et écrits,
+accomplis dans l’exercice de leurs fonctions; cette immunité ne joue cependant pas dans le cas d’infraction à la réglementation de la circulation des
+véhicules à moteur commise par un membre du personnel de l’Agence ou de
+dommage causé par un véhicule à moteur lui appartenant ou conduit par lui;
 (b) sont exempts de toute obligation relative au service militaire;
 (c) jouissent de l’inviolabilité pour tous leurs papiers et documents officiels;
 (d) jouissent, avec les membres de leur famille vivant à leur foyer, des mêmes
 exceptions aux dispositions limitant l’immigration et réglant l’enregistrement des étrangers que celles généralement reconnues aux membres du
 personnel des organisations internationales;
-(e) jouissent, en ce qui concerne les réglementations de change, des mêmes privilèges que ceux généralement reconnus aux membres du personnel des organisations internationales;
+(e) jouissent, en ce qui concerne les réglementations de change, des mêmes privilèges que ceux généralement reconnus aux membres du personnel des
+organisations internationales;
 (f) jouissent, en période de crise internationale, ainsi que les membres de leur
 famille vivant à leur foyer, des mêmes facilités de rapatriement que les
 agents diplomatiques;
+(g) jouissent du droit d’importer en franchise leur mobilier et leurs effets personnels, à l’occasion de leur première installation dans l’Etat membre intéressé, et du droit, à la cessation de leurs fonctions dans ledit Etat membre,
+d’exporter en franchise leur mobilier et leurs effets personnels sous réserve,
 19
 
 0.425.09
 
 Science et recherche
 
-(g) jouissent du droit d’importer en franchise leur mobilier et leurs effets personnels, à l’occasion de leur première installation dans l’Etat membre intéressé, et du droit, à la cessation de leurs fonctions dans ledit Etat membre,
-d’exporter en franchise leur mobilier et leurs effets personnels sous réserve,
 dans l’un et l’autre cas, des conditions jugées nécessaires par l’Etat membre
 sur le territoire duquel le droit est exercé.
 Art. XVII
-Les experts autres que les membres du personnel visés à l’article XVI, lorsqu’ils
-exercent des fonctions auprès de l’Agence ou accomplissent des missions pour cette
+Les experts autres que les membres du personnel visés à l’art. XVI, lorsqu’ils exercent des fonctions auprès de l’Agence ou accomplissent des missions pour cette
 dernière, jouissent des privilèges et immunités ci-après, dans la mesure où ceux-ci
 leur sont nécessaires pour l’exercice de leurs fonctions, y compris durant les voyages
 effectués dans l’exercice de ces fonctions ou au cours de ces missions:
 (a) immunité de juridiction pour les actes accomplis dans l’exercice de leurs
 fonctions, y compris leurs paroles et écrits, sauf dans le cas d’infraction à la
-réglementation de la circulation des véhicules à moteur commise par un expert ou de dommage causé par un véhicule à moteur lui appartenant ou conduit par lui; les experts continuent à bénéficier de cette immunité après la
+réglementation de la circulation des véhicules à moteur commise par un
+expert ou de dommage causé par un véhicule à moteur lui appartenant ou
+conduit par lui; les experts continuent à bénéficier de cette immunité après la
 cessation de leurs fonctions auprès de l’Agence;
 (b) inviolabilité pour tous leurs papiers et documents officiels;
 (c) mêmes facilités, en ce qui concerne les réglementations monétaires ou de
@@ -870,26 +900,26 @@ un impôt sur les traitements et émoluments versés par elle. Lesdits traitemen
 émoluments sont exempts d’impôts nationaux sur le revenu; mais les Etats membres
 se réservent la possibilité de faire état de ces traitements et émoluments pour le
 calcul du montant de l’impôt à percevoir sur les revenus d’autres sources.
-2. Les dispositions du paragraphe 1 ne sont pas applicables aux rentes et pensions
-payées par l’Agence à ses anciens Directeurs généraux et aux anciens membres de
-son personnel.
+2. Les dispositions du par. 1 ne sont pas applicables aux rentes et pensions payées
+par l’Agence à ses anciens Directeurs généraux et aux anciens membres de son
+personnel.
 Art. XIX
-Les articles XVI et XVIII s’appliquent à toutes les catégories de personnel régies par
-le statut du personnel de l’Agence. Le Conseil détermine les catégories d’experts
-auxquels l’article XVII est applicable. Les noms, qualités et adresses des membres
-du personnel et experts visés par le présent article sont communiqués périodiquement aux Etats membres.
-
+Les art. XVI et XVIII s’appliquent à toutes les catégories de personnel régies par le
+statut du personnel de l’Agence. Le Conseil détermine les catégories d’experts
+auxquels l’art. XVII est applicable. Les noms, qualités et adresses des membres du
+personnel et experts visés par le présent article sont communiqués périodiquement
+aux Etats membres.
+Art. XX
+Dans le cas où elle établit un régime propre de prévoyance sociale, l’Agence, son
+Directeur général et les membres du personnel sont exemptés de toutes contributions
+obligatoires à des organismes nationaux de prévoyance sociale, sous réserve des
+accords conclus avec les Etats membres conformément à l’art. XXVIII.
 20
 
 Agence spatiale européenne
 
 0.425.09
 
-Art. XX
-Dans le cas où elle établit un régime propre de prévoyance sociale, l’Agence, son
-Directeur général et les membres du personnel sont exemptés de toutes contributions
-obligatoires à des organismes nationaux de prévoyance sociale, sous réserve des
-accords conclus avec les Etats membres conformément à l’article XXVIII.
 Art. XXI
 1. Les privilèges et immunités prévus par la présente annexe ne sont pas accordés au
 Directeur général, aux membres du personnel et aux experts de l’Agence pour leur
@@ -903,15 +933,22 @@ Art. XXII
 d’explosifs et de matières inflammables, la santé publique et l’inspection du travail
 ou autres lois nationales de nature analogue, et d’empêcher tout abus des privilèges,
 immunités et facilités prévus par la présente annexe.
-2. Les modalités de la coopération mentionnée au paragraphe 1 peuvent être précisées dans les accords complémentaires visés à l’article XXVIII.
+2. Les modalités de la coopération mentionnée au par. 1 peuvent être précisées dans
+les accords complémentaires visés à l’art. XXVIII.
 Art. XXIII
 Chaque Etat membre conserve le droit de prendre toutes les précautions utiles dans
 l’intérêt de sa sécurité.
 Art. XXIV
 Aucun Etat membre n’est tenu d’accorder les privilèges et immunités mentionnés
-aux articles XIV, XV, XVI (b), (e), (g) et XVII (c) à ses propres ressortissants ou
-aux personnes qui, au moment de prendre leurs fonctions dans cet Etat membre, y
-sont résidents permanents.
+aux art. XIV, XV, XVI (b), (e), (g) et XVII (c) à ses propres ressortissants ou aux
+personnes qui, au moment de prendre leurs fonctions dans cet Etat membre, y sont
+résidents permanents.
+Art. XXV
+1. Lors de la conclusion de tous contrats écrits, autres que ceux conclus conformément au statut du personnel, l’Agence est tenue de prévoir le recours à l’arbitrage.
+La clause d’arbitrage, ou l’accord particulier conclu à cet effet, spécifie la loi applicable et le pays dans lequel siègent les arbitres. La procédure de l’arbitrage est celle
+de ce pays.
+2. L’exécution de la sentence arbitrale est régie par les règles en vigueur dans l’Etat
+sur le territoire duquel la sentence est exécutée.
 
 21
 
@@ -919,20 +956,15 @@ sont résidents permanents.
 
 Science et recherche
 
-Art. XXV
-1. Lors de la conclusion de tous contrats écrits, autres que ceux conclus conformément au statut du personnel, l’Agence est tenue de prévoir le recours à l’arbitrage.
-La clause d’arbitrage, ou l’accord particulier conclu à cet effet, spécifie la loi applicable et le pays dans lequel siègent les arbitres. La procédure de l’arbitrage est celle
-de ce pays.
-2. L’exécution de la sentence arbitrale est régie par les règles en vigueur dans l’Etat
-sur le territoire duquel la sentence est exécutée.
 Art. XXVI
-Tout Etat membre peut saisir le tribunal d’arbitrage international visé à l’article
-XVII de la Convention de tout différend:
+Tout Etat membre peut saisir le tribunal d’arbitrage international visé à l’art. XVII
+de la Convention de tout différend:
 (a) relatif à tout dommage causé par l’Agence;
 (b) impliquant toute autre responsabilité non contractuelle de l’Agence;
 (c) mettant en cause le Directeur général, un membre du personnel ou un expert
-de l’Agence et pour lequel l’intéressé peut se réclamer de l’immunité de juridiction conformément aux articles XV, XVI (a) ou XVII (a), si cette immunité n’est pas levée conformément à l’article XXI. Dans les différends où
-l’immunité de juridiction est réclamée conformément aux articles XVI (a) ou
+de l’Agence et pour lequel l’intéressé peut se réclamer de l’immunité de
+juridiction conformément aux art. XV, XVI (a) ou XVII (a), si cette immunité n’est pas levée conformément à l’art. XXI. Dans les différends où
+l’immunité de juridiction est réclamée conformément aux art. XVI (a) ou
 XVII (a), la responsabilité de l’Agence est substituée, pour cet arbitrage, à
 celle des personnes visées auxdits articles.
 Art. XXVII
@@ -947,79 +979,113 @@ intérêts.
 Agence spatiale européenne
 
 0.425.09
-Annexe II
+Annexe II5
 
 Dispositions financières
 Art. I
-1. L’exercice financier de l’Agence court du premier janvier jusqu’au trente et un
+
+Principes généraux
+
+La gestion financière de l’Agence sert les fins énoncées à l’art. II de la Convention
+et contribue à la mise en oeuvre de la politique spatiale européenne à long terme
+approuvée par le Conseil. L’Agence applique des normes comptables reconnues au
+niveau international et suit les principes de bonne gestion financière, d’économie et
+d’efficience en matière de planification et de gestion des ressources, de transparence,
+de responsabilité et de contrôle en ce qui concerne l’utilisation des fonds publics,
+ainsi que de faisabilité budgétaire et d’équité pour mobiliser les ressources des Etats
+membres. Le système financier rend compte du caractère pluriannuel des activités et
+programmes de l’Agence. Il est soumis à un contrôle interne efficace et à un audit
+indépendant.
+La planification financière, l’établissement des budgets et la comptabilité, y compris
+en ce qui concerne les contributions des Etats membres, sont exprimés en euro,
+monnaie de référence utilisée pour les comptes rendus et les opérations financières.
+L’exercice financier de l’Agence court du premier janvier jusqu’au trente et un
 décembre de la même année.
-2. Le Directeur général envoie aux Etats membres, au plus tard le premier septembre de chaque année:
-(a) un projet de budget général,
-(b) des projets de budgets de programme.
-3. Le budget général comprend:
-(a) une partie «Dépenses» où sont inscrites les prévisions de dépenses afférentes
-aux activités visées à l’article V, 1 (a) (i), (iii) et (iv) de la Convention, frais
-communs fixes compris, ainsi qu’aux frais communs non fixes et aux frais
-de soutien concernant les programmes visés à l’article V, 1 (a) (ii) et V, 1 (b)
-de la Convention; les frais communs fixes et non fixes et les frais de soutien
-sont définis dans le règlement financier. Les prévisions de dépenses sont réparties par types d’activité et par grands titres;
-(b) une partie «Recettes» où sont inscrites:
-(i) les contributions de tous les Etats membres aux dépenses afférentes aux
-activités visées à l’article V, 1 (a) (i), (iii) et (iv) de la Convention, frais
-communs fixes compris;
-(ii) les contributions des Etats participants aux frais communs non fixes et
-aux frais de soutien affectés, conformément au règlement financier, aux
-programmes visés à l’article V, 1 (a) (ii) et V, 1 (b) de la Convention;
-(iii) les recettes diverses.
-4. Chaque budget de programme comprend:
-(a) une partie «Dépenses», où sont inscrites:
-(i) les prévisions de dépenses directes afférentes au programme, réparties
-par grands titres tels qu’ils sont définis dans le règlement financier;
-(ii) les prévisions de frais communs non fixes et de frais de soutien affectés
-au programme;
-(b) une partie «Recettes», où sont inscrites:
-(i) les contributions des Etats participants aux dépenses directes visées à
-l’alinéa (a) (i);
-(ii) les recettes diverses;
-(iii) pour mémoire, les contributions des Etats participants aux frais communs non fixes et aux frais de soutien visés à l’alinéa (a) (ii), telles
-qu’elles sont prévues au budget général.
+Art. II
+
+Planification
+
+1. Le Directeur général établit les outils de planification qu’il juge utiles pour optimiser l’utilisation des ressources de l’Agence, consolider en continu l’exécution des
+programmes et préparer leur financement par les Etats membres. Ces plans comprennent notamment:
+–
+
+un plan à long terme décennal couvrant la totalité des programmes et activités approuvés et en projet, assorti d’une estimation des contributions financières et des dépenses;
+
+–
+
+des plans de coût annuels et pluriannuels, établis sur la base des obligations
+contractées par les Etats membres en rapport avec les programmes et activités approuvés ainsi que des accords conclus avec d’autres bailleurs de fonds;
+ces plans couvrent les coûts communs mentionnés aux art. I.3 et XIII.1 de la
+Convention.
+
+2. Les plans susmentionnés sont révisés et soumis au Conseil ou aux organes subsidiaires compétents, au moins une fois par an en temps utile pour l’approbation des
+budgets ou en tant que de besoin, conformément aux dispositions du Règlement
+financier.
+
+5
+
+Nouvelle teneur selon la D du Conseil de l'ESA du 10 juin 2009, en vigueur depuis le
+1er janv. 2010 (RO 2010 5367).
 
 23
 
 0.425.09
+Art. III
 
 Science et recherche
 
-5. L’approbation du budget général et de chaque budget de programme par le Conseil intervient avant le début de chaque exercice.
-6. La préparation et l’exécution du budget général et des budgets de programme
-s’effectuent conformément au règlement financier.
-Art. II
-1. Si les circonstances l’exigent, le Conseil peut demander au Directeur général de
-lui soumettre un budget révisé.
-2. Aucune décision entraînant des dépenses supplémentaires n’est réputée approuvée tant que le Conseil n’a pas donné son accord aux prévisions de dépenses nouvelles présentées par le Directeur général.
-Art. III
-1. Le Directeur général est tenu, si le Conseil le demande, de faire figurer au budget
-général ou au budget du programme considéré les prévisions de dépenses pour les
-exercices suivants.
-2. Lors de l’adoption des budgets annuels de l’Agence, le Conseil réexamine le
-niveau des ressources et procède aux ajustements nécessaires, compte tenu des
-variations du niveau des prix et des changements imprévus survenant au cours de
-l’exécution des programmes.
+Financement
+
+1. Les budgets annuels de l’Agence constituent, pour les Etats membres et autres
+bailleurs de fonds, l’instrument annuel qui leur permet d’honorer progressivement
+leurs obligations pluriannuelles tout en assurant la continuité de l’exécution des
+programmes et activités approuvés de l’Agence. Ils constituent le cadre de référence
+ayant force exécutoire pour l’appel des contributions auprès des Etats membres.
+2. Tous les coûts (y compris les coûts d’investissement concernant l’utilisation de
+l’infrastructure commune) relatifs aux activités et programmes exclus du champ de
+l’art. V.1 de la Convention, tels que ceux qui sont prévus aux art. V.2 et IX de la
+Convention, sont à la charge du demandeur, sauf décision contraire du Conseil.
+3. Le Directeur général tient une comptabilité appropriée et communique les informations voulues aux Etats membres et aux autres bailleurs de fonds pour assurer la
+transparence et la traçabilité de leur situation financière respective dans le cadre des
+activités et programmes concernés.
 Art. IV
-1. Les dépenses autorisées au titre des activités visées à l’article V de la Convention
-sont couvertes par des contributions qui sont déterminées conformément à l’article
-XIII de la Convention.
-2. Lorsqu’un Etat adhère à la Convention conformément à son article XXII, il est
-procédé à une nouvelle détermination des contributions des autres Etats membres.
-Un nouveau barème, qui prend effet à une date fixée par le Conseil, est établi sur la
-base des statistiques du revenu national relatives aux mêmes années de référence que
-pour le barème existant. Des remboursements sont effectués, le cas échéant, afin que
-les contributions versées par tous les Etats membres pour l’exercice en cours soient
-conformes à la décision du Conseil.
-3. (a) Les modalités de versement des contributions propres à assurer la trésorerie
-de l’Agence sont déterminées par le règlement financier.
-(b) Le Directeur général communique aux Etats membres le montant de leurs
-contributions et les dates auxquelles les versements doivent être effectués.
+
+Budgets
+
+1. Sur la base des plans mentionnés à l’art. 2.2 ci-dessus, le Directeur général prépare et soumet au Conseil les projets de budgets ci-après, mentionnant les demandes de
+financement pour l’exercice suivant:
+a)
+
+un projet de budget général pour les activités obligatoires visées à
+l’art. V.1.a) de la Convention;
+
+b)
+
+des projets de budgets associés au budget général, le cas échéant, conformément aux dispositions du Règlement financier;
+
+c)
+
+des projets de budgets pour les programmes facultatifs visés à l’art. V.1.b)
+de la Convention.
+
+2. Les projets de budgets portant sur un exercice donné sont soumis au Conseil pour
+approbation avant la fin de l’exercice précédent. Les modalités de révision des
+budgets et les éventuelles mesures transitoires à prendre en cas de non approbation
+des budgets avant le début de l’exercice sont définies dans le Règlement financier;
+3. Le Conseil est saisi des autres budgets relatifs à des programmes et activités
+financés par d’autres entités.
+Art. V
+
+Trésorerie
+
+Les fonds versés à l’Agence par les Etats membres sont gérés par le Directeur général dans le cadre d’une trésorerie générale. Les intérêts produits sont crédités à
+chaque Etat membre conformément aux règles établies dans le Règlement financier.
+Art. VI
+
+Comptabilité
+
+1. Le système de comptabilité financière et de comptabilité analytique de l’Agence
+constitue le principal instrument d’enregistrement financier des activités et opérations de l’Agence. Il contribue à l’efficacité de la gestion et du contrôle des res-
 
 24
 
@@ -1027,30 +1093,51 @@ Agence spatiale européenne
 
 0.425.09
 
-Art. V
-1. Les budgets de l’Agence sont exprimés en unités de compte. L’unité de compte
-est définie par un poids de 0,88867088 gramme d’or fin; le Conseil peut, par décision prise à l’unanimité de tous les Etats membres, adopter une autre définition de
-l’unité de compte.
-2. Chaque Etat membre verse le montant de ses contributions dans sa propre monnaie.
-Art. VI
-1. Le Directeur général tient un compte exact de toutes les recettes et dépenses. A la
-clôture de l’exercice, le Directeur général établit, conformément au règlement financier, des comptes annuels distincts pour chacun des programmes visés à l’article V
-de la Convention.
-2. Les comptes budgétaires, le budget et la gestion financière, ainsi que tous autres
-actes ayant des incidences financières, sont examinés par une commission de vérification des comptes. Le Conseil désigne, à la majorité des deux tiers de tous les Etats
-membres, les Etats membres qui, par rotation sur une base équitable, sont invités à
-nommer, de préférence parmi leurs propres fonctionnaires de rang élevé, des commissaires aux comptes, et nomme, parmi ceux-ci, à la même majorité et pour une
-période ne dépassant pas trois ans, le Président de la commission.
-3. La vérification, qui a lieu sur pièces et au besoin sur place, a pour objet de
-s’assurer que les dépenses sont conformes aux prévisions budgétaires et de constater
-la légalité et la régularité des écritures. La Commission fait également rapport sur la
-gestion économique des ressources financières de l’Agence. Après la clôture de
-chaque exercice, la Commission établit un rapport qu’elle adopte à la majorité de ses
-membres et adresse ensuite au Conseil.
-4. La Commission de vérification des comptes accomplit toutes autres fonctions
-prescrites par le règlement financier.
-5. Le Directeur général fournit aux commissaires aux comptes toute information et
-assistance dont ils peuvent avoir besoin pour s’acquitter de leur tâche.
+sources de l’Agence par l’enregistrement exact et en temps utile des opérations
+financières ainsi que par l’identification et la mesure des coûts.
+2. Le système de comptabilité financière de l’Agence suit les principes comptables
+généralement admis et applique les normes comptables internationales du secteur
+public pour la publication des états financiers annuels.
+3. Le Directeur général veille à ce que les comptes donnent une image fiable et
+complète des performances financières annuelles de l’Agence et reflètent fidèlement
+sa situation financière à la fin de chaque exercice.
+4. Au 31 octobre de chaque année, le Directeur général soumet au Conseil, pour
+approbation et quitus de sa gestion, les états financiers annuels apurés de l’exercice
+précédent.
+Art. VII
+
+Contributions
+
+1. Les activités et programmes prévus à l’art. V de la Convention sont financés par
+les contributions des Etats membres déterminées conformément à l’art. XIII de la
+Convention.
+2. Lorsqu’un Etat adhère à la Convention conformément à son art. XXII, il est
+procédé à une nouvelle détermination des contributions des autres Etats membres.
+Un nouveau barème qui prend effet à une date fixée par le Conseil, est établi sur la
+base des statistiques du revenu national relatives aux mêmes années de référence que
+pour le barème existant.
+3. Les modalités de versement des contributions propres à assurer le financement de
+l’Agence sont déterminées par le Règlement financier.
+4. Le Directeur général communique aux Etats membres le montant de leurs contributions et les dates auxquelles les versements doivent être effectués.
+Art. VIII
+
+Contrôle interne
+
+Le Directeur général met en oeuvre un système global de contrôle interne afin
+d’assurer le suivi des performances et de la réalisation des objectifs, d’évaluer
+l’économie, l’efficacité et l’efficience des opérations et d’en vérifier la régularité et
+la conformité avec les règles et règlements applicables.
+Art. IX
+
+Contrôle externe
+
+1. Les comptes, les états financiers et la gestion financière de l’Agence sont examinés par une Commission de vérification des comptes indépendante. Le Conseil
+désigne, à la majorité des deux tiers de tous les Etats membres, les Etats membres
+qui, par rotation sur une base équitable, sont invités à nommer, de préférence parmi
+des fonctionnaires expérimentés en matière d’audit, les commissaires aux comptes
+qui siègent à cette Commission. L’un des membres de la Commission de vérification
+des comptes exerce les fonctions de Président au cours de l’avant-dernière année de
+son mandat.
 
 25
 
@@ -1058,24 +1145,47 @@ assistance dont ils peuvent avoir besoin pour s’acquitter de leur tâche.
 
 Science et recherche
 
+2. La vérification a pour objet de s’assurer et de certifier que les états financiers
+annuels sont en accord avec les livres et écritures de l’Agence et de constater leur
+légalité et leur régularité. Après la clôture de chaque exercice, la Commission établit
+un rapport qu’elle adopte à la majorité de ses membres et adresse ensuite au Conseil.
+La Commission fait également rapport sur la gestion économique des ressources
+financières de l’Agence.
+3. La Commission de vérification des comptes accomplit toutes autres fonctions
+prescrites par le Règlement financier et a accès à tout moment à tous les livres de
+comptes et écritures qu’elle juge nécessaires pour effectuer l’audit. L’accès aux
+informations classifiées est soumis aux règles et règlements applicables.
+Art. X
+
+Règlement financier
+
+Les règles de mise en oeuvre de la présente Annexe II et des autres dispositions
+pertinentes de la Convention sont précisées dans le Règlement financier approuvé
+par le Conseil.
+
+26
+
+Agence spatiale européenne
+
+0.425.09
 Annexe III
 
 Programmes facultatifs
-couverts par l’article V, 1 (b) de la convention
+couverts par l’art. V, 1 (b) de la convention
 Art. I
 1. Lorsqu’une proposition tendant à la réalisation d’un programme facultatif couvert
-par l’article V, 1 (b) de la Convention est présentée, le Président du Conseil la communique à tous les Etats membres pour examen.
-2. Lorsque le Conseil, conformément à l’article XI, 5 (c) (i) de la Convention, a
-accepté la réalisation d’un programme facultatif dans le cadre de l’Agence, tout Etat
+par l’art. V, 1 (b) de la Convention est présentée, le Président du Conseil la communique à tous les Etats membres pour examen.
+2. Lorsque le Conseil, conformément à l’art. XI, 5 (c) (i) de la Convention, a accepté la réalisation d’un programme facultatif dans le cadre de l’Agence, tout Etat
 membre qui n’a pas l’intention d’y participer doit, dans un délai de trois mois, se
 déclarer formellement non intéressé à y participer; les Etats participants établissent
-une déclaration qui, sous réserve de l’article III, 1, précise leurs engagements en ce
-qui concerne:
+une déclaration qui, sous réserve de l’art. III, 1, précise leurs engagements en ce qui
+concerne:
 (a) les Phases du programme;
 (b) les conditions de sa réalisation, notamment le calendrier, l’enveloppe financière indicative et les sous-enveloppes indicatives relatives aux Phases du
 programme, ainsi que toute autre disposition concernant sa gestion et son
 exécution;
-(c) Le barème des contributions fixé conformément à l’article XIII, 2 de la Convention;
+(c) Le barème des contributions fixé conformément à l’art. XIII, 2 de la
+Convention;
 (d) la durée et le montant du premier engagement financier ferme.
 3. La déclaration est transmise au Conseil pour information, en même temps qu’un
 projet de règlement d’exécution soumis à son approbation.
@@ -1090,22 +1200,22 @@ sauf stipulation contraire de la présente annexe ou du règlement d’exécutio
 règles et procédures en vigueur à l’Agence. Les décisions du Conseil sont prises
 conformément à la présente annexe et au règlement d’exécution. A défaut de dispositions expresses de la présente annexe ou du règlement d’exécution, les règles de
 vote fixées par la Convention ou le règlement intérieur du Conseil s’appliquent.
-
-26
-
-Agence spatiale européenne
+2. Les décisions relatives au démarrage d’une nouvelle Phase sont prises à la majorité des deux tiers de tous les Etats participants, à condition que cette majorité représente au moins les deux tiers des contributions au programme. Si la décision
+d’entreprendre une nouvelle phase ne peut être prise, les Etats participants qui dési27
 
 0.425.09
 
-2. Les décisions relatives au démarrage d’une nouvelle Phase sont prises à la majorité des deux tiers de tous les Etats participants, à condition que cette majorité représente au moins les deux tiers des contributions au programme. Si la décision
-d’entreprendre une nouvelle phase ne peut être prise, les Etats participants qui désirent néanmoins poursuivre l’exécution du programme se consultent et fixent les
+Science et recherche
+
+rent néanmoins poursuivre l’exécution du programme se consultent et fixent les
 modalités de sa continuation. Ils en informent le Conseil qui prend, le cas échéant,
 toutes dispositions nécessaires.
 Art. III
 1. Lorsque le programme comprend une phase de définition de projet, les Etats
 participants procèdent, au terme de celle-ci, à une nouvelle évaluation du coût du
 programme. Si cette nouvelle évaluation fait apparaître un dépassement de plus de
-20 pour cent de l’enveloppe financière indicative visée à l’article I, tout Etat participant peut se retirer du programme. Les Etats participants qui désirent néanmoins en
+20 pour cent de l’enveloppe financière indicative visée à l’art. I, tout Etat participant
+peut se retirer du programme. Les Etats participants qui désirent néanmoins en
 poursuivre l’exécution se consultent et fixent les modalités de sa continuation. Ils en
 informent le Conseil qui prend, le cas échéant, toutes dispositions nécessaires.
 2. Au cours de chacune des phases définies dans la déclaration, le Conseil, à la
@@ -1113,38 +1223,34 @@ majorité des deux tiers de tous les Etats participants, adopte les budgets annu
 l’intérieur de l’enveloppe ou des sous-enveloppes financières considérées.
 3. Le Conseil fixe une procédure permettant de réviser l’enveloppe ou les sousenveloppes financières en cas de variation du niveau des prix.
 4. Lorsque J’enveloppe ou une sous-enveloppe financière doit être révisée pour des
-motifs autres que ceux visés aux paragraphes 1 et 3, les Etats participants appliquent
-la procédure suivante:
-(a) Nul Etat participant ne peut se retirer du programme s’il n’y a pas de dépassements cumulatifs de coût supérieurs à 20 pour cent du montant de
-J’enveloppe financière initiale ou de la nouvelle enveloppe financière définie
-conformément à la procédure fixée au paragraphe 1.
-(b) En cas de dépassements cumulatifs de coût supérieurs à 20 pour cent du
-montant de l’enveloppe considérée, chaque Etat participant peut se retirer du
-programme. Les Etats qui désirent néanmoins en poursuivre l’exécution se
-consultent, fixent les modalités de sa continuation et informent le Conseil
-qui prend, le cas échéant, toutes dispositions nécessaires.
+motifs autres que ceux visés aux par. 1 et 3, les Etats participants appliquent la
+procédure suivante:
+(a) Nul Etat participant ne peut se retirer du programme s’il n’y a pas de dépassements cumulatifs de coût supérieurs à 20 % du montant de J’enveloppe
+financière initiale ou de la nouvelle enveloppe financière définie conformément à la procédure fixée au paragraphe 1.
+(b) En cas de dépassements cumulatifs de coût supérieurs à 20 % du montant de
+l’enveloppe considérée, chaque Etat participant peut se retirer du programme. Les Etats qui désirent néanmoins en poursuivre l’exécution se consultent, fixent les modalités de sa continuation et informent le Conseil qui
+prend, le cas échéant, toutes dispositions nécessaires.
 Art. IV
 L’Agence, agissant pour le compte des Etats participants, est propriétaire des satellites, systèmes spatiaux et autres biens produits dans le cadre du programme ainsi que
 des installations et équipements acquis pour son exécution. Toute cession de propriété est décidée par le Conseil.
+Art. V
+1. La dénonciation de la Convention par un Etat membre entraîne le retrait de
+celui-ci de tous les programmes auxquels il participe. L’art. XXIV de la Convention
+s’applique aux droits et obligations résultant de ces programmes.
+2. La décision de ne pas continuer à participer à un programme en application de
+l’art. II, 2 ou de s’en retirer en application de l’art. III, 1 et III, 4 (b) prend effet à la
+date à laquelle le Conseil a reçu les informations visées dans lesdits articles.
+28
 
-27
+Agence spatiale européenne
 
 0.425.09
 
-Science et recherche
-
-Art. V
-1. La dénonciation de la Convention par un Etat membre entraîne le retrait de celui-ci de tous les programmes auxquels il participe. L’article XXIV de la Convention
-s’applique aux droits et obligations résultant de ces programmes.
-2. La décision de ne pas continuer à participer à un programme en application de
-l’article II, 2 ou de s’en retirer en application de l’article III, 1 et III, 4 (b) prend effet
-à la date à laquelle le Conseil a reçu les informations visées dans lesdits articles.
 3. L’Etat participant qui décide de ne pas continuer à participer à un programme en
-application de l’article II, 2 ou qui s’en retire en application de l’article III, 1 et III, 4
-(b) conserve les droits acquis aux Etats participants au jour de la prise d’effet du
-retrait. A partir de cette date, aucun droit ou obligation le concernant ne peut naître
-de la partie du programme à laquelle il ne participe plus. Il reste tenu de financer sa
-quote-part des crédits de paiement correspondant aux crédits d’engagement votés au
+application de l’art. II, 2 ou qui s’en retire en application de l’art. III, 1 et III, 4 (b)
+conserve les droits acquis aux Etats participants au jour de la prise d’effet du retrait.
+A partir de cette date, aucun droit ou obligation le concernant ne peut naître de la
+partie du programme à laquelle il ne participe plus. Il reste tenu de financer sa quote-part des crédits de paiement correspondant aux crédits d’engagement votés au
 titre du budget de l’exercice en cours ou des exercices antérieurs et relatifs à la
 Phase du programme dont l’exécution est en cours. Toutefois, les Etats participants
 peuvent convenir à l’unanimité, dans la déclaration, qu’un Etat qui décide de ne pas
@@ -1157,11 +1263,12 @@ tiers des contributions au programme.
 2. L’Agence notifie aux Etats participants l’achèvement du programme conformément au règlement d’exécution, celui-ci cesse d’être en vigueur dès réception de
 cette notification.
 
-28
-
-Agence spatiale européenne
+29
 
 0.425.09
+
+Science et recherche
+
 Annexe IV
 
 Internationalisation des programmes nationaux
@@ -1186,35 +1293,38 @@ réserve qu’un accord sur le niveau des dépenses et le mode de répartition d
 ces dépenses et des travaux intervienne dans les limites du calendrier imposé
 par les décisions relatives au projet; il présente ensuite une proposition formelle au titre de l’annexe III, lorsque le projet doit être exécuté conformément à ladite annexe;
 (e) l’exécution d’un projet dans le cadre de l’Agence n’est pas exclue du seul fait
-que ce projet ne suscite pas la participation d’autres Etats membres dans la mesure proposée à l’origine par l’Etat membre qui prend l’initiative du projet.
-
-29
-
-0.425.09
-
-Science et recherche
-
+que ce projet ne suscite pas la participation d’autres Etats membres dans la
+mesure proposée à l’origine par l’Etat membre qui prend l’initiative du projet.
 Art. II
 Les Etats membres font ce qui est en leur pouvoir afin que les projets spatiaux
 bilatéraux ou multilatéraux qu’ils entreprennent en coopération avec des Etats -non
 membres ne portent pas préjudice aux objectifs scientifiques, économiques ou industriels de l’Agence. En particulier:
-(a) ils en informent l’Agence dans la mesure où ils estiment que cette communication ne porte pas préjudice auxdits projets;
-(b) ils discutent les projets ainsi communiqués avec les autres Etats membres en
-vue d’établir le cadre d’une participation plus étendue. Si une participation
-plus étendue s’avère possible, les procédures prévues à l’article I (b) à (e)
-s’appliquent.
 
 30
 
 Agence spatiale européenne
 
 0.425.09
-Annexe V
+
+(a) ils en informent l’Agence dans la mesure où ils estiment que cette communication ne porte pas préjudice auxdits projets;
+(b) ils discutent les projets ainsi communiqués avec les autres Etats membres en
+vue d’établir le cadre d’une participation plus étendue. Si une participation
+plus étendue s’avère possible, les procédures prévues à l’art. I (b) à (e)
+s’appliquent.
+
+31
+
+0.425.09
+
+Science et recherche
+
+Annexe V6
 
 Politique industrielle
 Art. I
-1. Pour l’application de la politique industrielle visée à l’article VII de la Convention, le Directeur général agit en se conformant aux dispositions de la présente
-annexe et aux directives du Conseil.
+1. Pour l’application de la politique industrielle visée à l’art. VII de la Convention,
+le Directeur général agit en se conformant aux dispositions de la présente annexe et
+aux directives du Conseil.
 2. Le Conseil examine le potentiel et la structure de l’industrie en fonction des
 activités de l’Agence, et notamment:
 (a) la structure générale de l’industrie et les groupements industriels,
@@ -1230,8 +1340,7 @@ d’être en mesure de suivre, et le cas échéant, d’adapter la politique ind
 l’Agence.
 Art. II
 1. Dans la passation de tous les contrats, l’Agence donne la préférence à l’industrie
-et aux organisations des Etats membres. Cependant, à l’intérieur de chaque programme facultatif couvert par l’article V, 1 (b) de la Convention, une préférence
-particulière est donnée à l’industrie et aux organisations des Etats participants.
+et aux organisations des Etats membres. Cependant, à l’intérieur de chaque programme facultatif couvert par l’art. V, 1 (b) de la Convention, une préférence particulière est donnée à l’industrie et aux organisations des Etats participants.
 2. Le Conseil détermine si et dans quelle mesure l’Agence peut déroger à la clause
 de préférence ci-dessus.
 3. L’appartenance d’une entreprise à l’un des Etats membres est jugée à la lumière
@@ -1239,33 +1348,38 @@ des critères suivants: localisation de son siège social, de ses centres de dé
 ses centres de recherche, et territoire sur lequel les travaux doivent être exécutés.
 Dans les cas douteux, le Conseil décide si une entreprise doit être considérée comme
 relevant ou non de l’un des Etats membres.
+
+6
+
+32
+
+Mise à jour selon les D du Conseil de l'ESA du 15 nov. 2001 et du 22 juin 2005, en
+vigueur depuis le 22 juin 2005 (RO 2010 5367).
+
+Agence spatiale européenne
+
+0.425.09
+
 Art. III
 1. Le Directeur général doit, pendant le stade initial de l’action conduisant à
 l’attribution du contrat et avant l’envoi des appels d’offres, soumettre à l’approbation du Conseil la politique d’approvisionnement qu’il se propose de suivre pour tout
 contrat:
-
-31
-
-0.425.09
-
-Science et recherche
-
 (a) dont le montant estimatif est supérieur à certaines limites, qui sont fixées par
 les règlements relatifs à la politique industrielle et qui dépendent de la nature
 des travaux;
 (b) ou qui, de l’avis du Directeur général, n’est pas suffisamment couvert par les
 règlements relatifs à la politique industrielle ou par les directives supplémentaires établies par le Conseil ou qui pourrait donner lieu à conflit avec ces
 règlements ou directives.
-2. Les directives supplémentaires mentionnées au paragraphe 1 (b) sont établies
-périodiquement par le Conseil s’il les juge utiles afin de préciser les domaines
-pour lesquels il y a lieu de lui en référer préalablement ainsi qu’il est prévu au paragraphe 1.
+2. Les directives supplémentaires mentionnées au par. 1 (b) sont établies périodiquement par le Conseil s’il les juge utiles afin de préciser les domaines pour lesquels
+il y a lieu de lui en référer préalablement ainsi qu’il est prévu au par. 1.
 3. Le Directeur général attribue directement les contrats de l’Agence sans autre
 recours au Conseil, sauf dans les cas suivants:
-(a) lorsqu’il ressort de l’évaluation des soumissions qu’il y a lieu de recommander un contractant dont le choix va à l’encontre soit des instructions préalables données par le Conseil en application du paragraphe 1, soit des directives générales sur la politique industrielle adoptées à la suite des études du
-Conseil visées à l’article I, 2; le Directeur général soumet alors le cas au
-Conseil pour décision en exposant les raisons pour lesquelles il estime
-qu’une dérogation est nécessaire et en indiquant également si une autre décision du Conseil constituerait, sur le plan technique, opérationnel ou autre,
-une alternative recommandable;
+(a) lorsqu’il ressort de l’évaluation des soumissions qu’il y a lieu de recommander un contractant dont le choix va à l’encontre soit des instructions préalables données par le Conseil en application du par. 1, soit des directives générales sur la politique industrielle adoptées à la suite des études du Conseil
+visées à l’art. I, 2; le Directeur général soumet alors le cas au Conseil pour
+décision en exposant les raisons pour lesquelles il estime qu’une dérogation
+est nécessaire et en indiquant également si une autre décision du Conseil
+constituerait, sur le plan technique, opérationnel ou autre, une alternative
+recommandable;
 (b) lorsque, pour des raisons spécifiques, le Conseil a décidé de procéder à un
 nouvel examen avant l’attribution d’un contrat.
 4. Le Directeur général fait rapport au Conseil, à intervalles réguliers à définir, sur
@@ -1281,18 +1395,17 @@ des contrats passés dans l’ensemble des Etats membres, et son pourcentage tot
 contribution. Toutefois, dans le calcul de ce coefficient de retour global, il n’est pas
 tenu compte des contrats passés ni des contributions versées par les Etats membres
 dans le cadre d’un programme entrepris:
-
-32
-
-Agence spatiale européenne
+33
 
 0.425.09
 
-(a) au titre de l’article VIII de la Convention portant création d’une Organisation
-européenne de recherches spatiales5, sous réserve que l’arrangement pertinent contienne des dispositions à cet effet ou que tous les Etats participants
+Science et recherche
+
+(a) au titre de l’art. VIII de la Convention portant création d’une Organisation
+européenne de recherches spatiales7, sous réserve que l’arrangement pertinent contienne des dispositions à cet effet ou que tous les Etats participants
 donnent ultérieurement leur accord à l’unanimité;
-(b) au titre de l’article V, 1 (b) de la présente Convention, sous réserve que tous
-les Etats participants initiaux donnent leur accord à l’unanimité.
+(b) au titre de l’art. V, 1 (b) de la présente Convention, sous réserve que tous les
+Etats participants initiaux donnent leur accord à l’unanimité.
 2. Pour le calcul des coefficients de retour, le montant de chaque contrat est pondéré
 en fonction de son intérêt technologique. Les facteurs de pondération sont définis
 par le Conseil. Plusieurs facteurs de pondération peuvent être appliqués pour un
@@ -1300,44 +1413,41 @@ même contrat lorsque son montant est important.
 3. La répartition des contrats passés par l’Agence doit tendre vers une situation
 idéale dans laquelle tous les coefficients de retour global sont égaux à 1.
 4. Les coefficients de retour sont calculés trimestriellement et cumulés en vue des
-examens formels prévus au paragraphe 5.
-5. Des examens formels de la situation de la répartition géographique des contrats
-ont lieu tous les trois ans.
-6. Pour chaque Etat membre, la répartition des contrats entre deux examens formels
-de la situation doit être telle que, lors de chaque examen formel, le coefficient de
-retour global cumulé ne s’écarte pas sensiblement de la valeur idéale. Pour les trois
-premières années, la limite inférieure du coefficient de retour cumulé est fixée à 0,8.
-Lors de chaque examen formel, le Conseil peut réviser la valeur de cette limite
-inférieure pour la période triennale suivante, étant entendu qu’elle ne doit jamais
-descendre au-dessous de 0,8.
+examens formels prévus au par. 5.
+5. Des examens formels de la répartition géographique des contrats ont lieu tous les
+cinq ans ainsi qu’un examen intermédiaire avant la fin de la troisième année.
+6. Pour chaque Etat membre, la répartition géographique des contrats entre deux
+examens formels de la situation doit être telle que, lors de chaque examen formel, le
+coefficient de retour global cumulé ne s’écarte pas sensiblement de la valeur idéale.
+Lors de chaque examen formel, le Conseil peut réviser la limite inférieure du coefficient de retour cumulé applicable à la période suivante, étant entendu qu’elle ne doit
+jamais descendre au-dessous de 0,8.
 7. Des évaluations distinctes des coefficients de retour sont faites et communiquées
 au Conseil pour des catégories de contrats à définir par celui-ci, en particulier les
 contrats de recherche et de développement de pointe et les contrats portant sur les
 technologies liées aux projets. Le Directeur général discute ces évaluations avec le
-Conseil, à intervalles réguliers à définir, en vue de déterminer les mesures nécessaires pour corriger les déséquilibres éventuels.
+Conseil, à intervalles réguliers à définir, et en particulier lors de l’examen intermédiaire, en vue de déterminer les mesures nécessaires pour corriger les déséquilibres
+éventuels.
 Art. V
-1. Si, à l’occasion de l’un des examens formels prévus pour la fin de chaque période
-triennale, le coefficient de retour global d’un Etat membre se situe au-dessous de la
-limite inférieure définie à l’article IV, 6, le Directeur général soumet au Conseil des
-propositions visant à redresser la situation dans un délai d’un an. Ces propositions
-s’inscrivent dans le cadre des règles de l’Agence régissant la passation des contrats.
-2. Si, après ce délai d’un an, le déséquilibre persiste, le Directeur général soumet au
-Conseil des propositions dans lesquelles la nécessité de redresser la situation
-l’emporte sur les règles de l’Agence régissant la passation des contrats.
+Si, entre deux examens formels, la tendance est telle que le coefficient de retour
+global d’un Etat membre va probablement se situer au-dessous de la limite inférieure
+définie à l’art. IV.6, le Directeur général soumet au Conseil des propositions dans
+lesquelles la nécessité de redresser la situation l’emporte sur les règles de l’Agence
+régissant la passation des contrats.
 
-5
+7
+
+34
 
 [RO 1966 1292, 1970 887]
 
-33
+Agence spatiale européenne
 
 0.425.09
 
-Science et recherche
-
 Art. VI
 Toute décision prise pour des raisons de politique industrielle et ayant pour effet
-d’exclure une entreprise donnée ou une organisation d’un Etat membre des soumissions en vue de l’attribution des contrats de l’Agence dans un domaine donné requiert l’accord de cet Etat membre.
+d’exclure une entreprise donnée ou une organisation d’un Etat membre des soumissions en vue de l’attribution des contrats de l’Agence dans un domaine donné
+requiert l’accord de cet Etat membre.
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés à cet effet, ont
 signé la présente Convention.
 Fait à Paris, le 30 mai 1975, dans les langues allemande, anglaise, espagnole, française, italienne, néerlandaise et suédoise, tous ces textes faisant également foi, en un
@@ -1347,19 +1457,17 @@ Des textes de la présente Convention rédigés en d’autres langues officielle
 membres seront authentifiés par décision unanime de tous les Etats membres. Ces
 textes seront déposés dans les archives du Gouvernement français, lequel en délivrera des copies certifiées conformes à tous les Etats signataires ou adhérents,
 
-34
+35
 
 0.425.09
 
-Agence spatiale européenne
+Science et recherche
 
-Champ d'application le 17 janvier 20066
+Champ d’application le 8 novembre 20108
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Allemagne
 Autriche
@@ -1375,77 +1483,93 @@ Luxembourg
 Norvège
 Pays-Bas
 Portugal
+République tchèque
 Royaume-Uni
 Suède
 Suisse
 
 26 juillet
-1977
-30 décembre 1986 A
+30 décembre
 3 octobre
-1978
-15 septembre 1977
+15 septembre
 7 février
-1979
 1er janvier
-1995 A
 30 octobre
-1980
 9 mars
-2005
-10 décembre 1980 A
+10 décembre
 20 février
-1978
-1er décembre 2005
-30 décembre 1986 A
+1er décembre
+30 décembre
 6 février
-1979
-14 novembre 2000 A
+14 novembre
+8 juillet
 28 mars
-1978
 6 avril
-1976
-19 novembre 1976
+19 novembre
 
-30 octobre
-1980
-30 décembre 1986
-30 octobre
-1980
-30 octobre
-1980
-30 octobre
-1980
-1er janvier
-1995
-30 octobre
-1980
-9 mars
-2005
-10 décembre 1980
-30 octobre
-1980
-1er décembre 2005
-30 décembre 1986
-30 octobre
-1980
-14 décembre 2000
-30 octobre
-1980
-30 octobre
-1980
-30 octobre
-1980
-
-6
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-35
-
-0.425.09
+8
 
 36
 
-Science et recherche
+Entrée en vigueur
+
+1977
+1986 A
+1978
+1977
+1979
+1995 A
+1980
+2005
+1980 A
+1978
+2005
+1986 A
+1979
+2000 A
+2008 A
+1978
+1976
+1976
+
+30 octobre
+30 décembre
+30 octobre
+30 octobre
+30 octobre
+1er janvier
+30 octobre
+9 mars
+10 décembre
+30 octobre
+1er décembre
+30 décembre
+30 octobre
+14 décembre
+8 juillet
+30 octobre
+30 octobre
+30 octobre
+
+1980
+1986
+1980
+1980
+1980
+1995
+1980
+2005
+1980
+1980
+2005
+1986
+1980
+2000
+2008
+1980
+1980
+1980
+
+RO 1980 2053, 1984 1063, 1990 1157, 2006 787 et 2010 5367.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).

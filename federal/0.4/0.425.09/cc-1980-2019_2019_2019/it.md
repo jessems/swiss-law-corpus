@@ -4,13 +4,12 @@ sr: "0.425.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019"
 title: "Convenzione del 30 maggio 1975 istitutiva di un'Agenzia spaziale europea (ESA) (con All.)"
 lang: "it"
-version: "2006-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20060117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20060117-it-pdf-a.pdf"
+version: "2010-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20101108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20101108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.425.09
-
 Traduzione1
 
 Convenzione
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19762
 Istrumenti di ratificazione depositati dalla Svizzera il 19 novembre 1976
 Entrata in vigore per la Svizzera il 30 ottobre 1980
 
-(Stato 28 febbraio 2006)
+(Stato 8 novembre 2010)
 
 Gli Stati contraenti della presente Convenzione,
 Considerando che l’ampiezza delle risorse umane, tecniche e finanziarie necessarie
@@ -45,7 +44,6 @@ Istituzione dell’Agenzia
 «Agenzia spaziale europea», qui appresso denominata «l’Agenzia».
 2. I membri dell’Agenzia, qui appresso denominati «gli Stati membri», sono gli
 Stati contraenti della presente Convenzione conformemente agli articoli XX e XXII.
-
 RU 1980 2019; FF 1976 I 1157
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -82,8 +80,9 @@ Informazioni e dati
 
 1. Gli Stati membri e l’Agenzia facilitano lo scambio di informazioni scientifiche e
 tecniche relative ai settori della ricerca e della tecnologia spaziali e delle loro applicazioni spaziali, restando inteso che nessuno Stato membro è obbligato a comunicare
-un’informazione ottenuta al di fuori dell’Agenzia quando ritiene che ciò sia incompatibile con le esigenze della sua sicurezza, con le clausole dei suoi accordi con
-terzi o con le condizioni in base alle quali ha ottenuto detta informazione.
+un’informazione ottenuta al di fuori dell’Agenzia quando ritiene che ciò sia
+incompatibile con le esigenze della sua sicurezza, con le clausole dei suoi accordi
+con terzi o con le condizioni in base alle quali ha ottenuto detta informazione.
 2. L’Agenzia, assicurando l’esecuzione delle attività indicate nell’articolo V, cura
 che i loro risultati scientifici siano pubblicati o, comunque, resi ampiamente accessibili dopo la loro utilizzazione da parte dei ricercatori responsabili degli esperimenti.
 I dati spogliati che ne risultano sono di proprietà dell’Agenzia.
@@ -178,7 +177,8 @@ sviluppando la tecnologia spaziale e incoraggiando la razionalizzazione e lo
 sviluppo di una struttura industriale adeguata alle esigenze del mercato, utilizzando, in primo luogo, il potenziale industriale, già esistente, di tutti gli
 Stati membri;
 (c) garantire che tutti gli Stati membri partecipino, in equa misura rispetto al
-loro contributo finanziario, alla messa in opera del programma spaziale europeo e al connesso sviluppo della tecnologia spaziale; in particolare,
+loro contributo finanziario, alla messa in opera del programma spaziale
+europeo e al connesso sviluppo della tecnologia spaziale; in particolare,
 l’Agenzia, per l’esecuzione dei suoi programmi, accorda, nei limiti del possibile, la preferenza alle industrie della totalità degli Stati membri, le quali
 ricevono le più ampie possibilità di partecipare ai lavori di interesse tecnologico intrapresi per suo conto;
 
@@ -189,7 +189,8 @@ Agenzia spaziale europea
 0.425.09
 
 (d) beneficiare dei vantaggi del ricorso alla concorrenza in tutti i casi, salvo
-quando ciò sia incompatibile con gli altri obiettivi definiti per la politica industriale.
+quando ciò sia incompatibile con gli altri obiettivi definiti per la politica
+industriale.
 Altri obiettivi possono essere definiti dal Consiglio deliberante all’unanimità di tutti
 gli Stati membri.
 Le disposizioni particolareggiate per la realizzazione di tali obiettivi figurano
@@ -222,7 +223,8 @@ del predetto Stato. Il Consiglio determina, a maggioranza dei due terzi di tutti
 Stati membri, le modalità pratiche relative a tale messa a disposizione.
 2. Se, al di fuori delle attività e dei programmi menzionati nell’articolo V, ma
 nell’ambito degli scopi dell’Agenzia, uno o più Stati membri desiderano intraprendere un progetto, il Consiglio può decidere a maggioranza dei due terzi di tutti gli
-Stati membri di accordare l’assistenza dell’Agenzia. Le spese effettuate a questo titolo dall’Agenzia sono a carico dello Stato membro o degli Stati membri interessati.
+Stati membri di accordare l’assistenza dell’Agenzia. Le spese effettuate a questo
+titolo dall’Agenzia sono a carico dello Stato membro o degli Stati membri interessati.
 
 5
 
@@ -256,9 +258,10 @@ contraria del Consiglio.
 3. (a) Il Consiglio elegge per due anni un presidente e dei vicepresidenti, i cui
 mandati sono rinnovabili una sola volta per un periodo di un anno. Il presidente dirige i lavori del Consiglio e assicura la preparazione delle sue decisioni; informa gli Stati membri delle proposte per la realizzazione di un programma facoltativo; apporta il suo contributo al coordinamento delle attività
 degli organi dell’Agenzia. Mantiene il collegamento con gli Stati membri,
-attraverso i loro delegati al Consiglio, per le questioni di politica generale relative all’Agenzia e cerca di armonizzare i loro punti di vista in materia. Tra
-una sessione e l’altra, consiglia il Direttore generale e riceve da lui tutte le
-informazioni necessarie.
+attraverso i loro delegati al Consiglio, per le questioni di politica generale
+relative all’Agenzia e cerca di armonizzare i loro punti di vista in materia.
+Tra una sessione e l’altra, consiglia il Direttore generale e riceve da lui tutte
+le informazioni necessarie.
 (b) Il presidente è assistito da un ufficio, la cui composizione è decisa dal Consiglio e che si riunisce su convocazione del presidente. L’ufficio svolge una
 funzione consultiva presso il presidente per la preparazione delle riunioni del
 Consiglio.
@@ -278,7 +281,8 @@ e (ii):
 solo da nuove decisioni prese a maggioranza dei due terzi di tutti gli
 Stati membri;
 (ii) determina, con decisione unanime di tutti gli Stati membri, il livello
-delle risorse che debbono essere messe a disposizione dell’Agenzia durante il quinquennio avvenire;
+delle risorse che debbono essere messe a disposizione dell’Agenzia
+durante il quinquennio avvenire;
 (iii) determina, con decisione unanime di tutti gli Stati membri, verso la fine
 del terzo anno di ciascun quinquennio e dopo un riesame della situazione, il livello delle risorse che debbono essere messe a disposizione
 dell’Agenzia per il nuovo quinquennio che comincia con lo spirare di
@@ -381,13 +385,16 @@ annuale che viene pubblicato. Ha inoltre la facoltà di formulare proposte di
 attività e di programmi nonché di misure atte ad assicurare il conseguimento
 dello scopo dell’Agenzia. Partecipa alle riunioni dell’Agenzia senza diritto
 di voto.
-(c) Il Consiglio può differire la nomina del Direttore generale fin quando lo giudichi necessario dopo l’entrata in vigore della presente Convenzione o in caso di vacanza successiva. In tal caso, il Consiglio designa una persona, che
+(c) Il Consiglio può differire la nomina del Direttore generale fin quando lo giudichi necessario dopo l’entrata in vigore della presente Convenzione o in
+caso di vacanza successiva. In tal caso, il Consiglio designa una persona, che
 agisce in luogo e vece del Direttore generale, determinandone i poteri e le
 responsabilità.
 2. Il Direttore generale è assistito dal personale scientifico, tecnico, amministrativo
 e di segretariato che egli ritiene necessario, entro i limiti autorizzati dal Consiglio.
 3. (a) Il personale di direzione, quale è definito dal Consiglio, è assunto o licenziato
-dal Consiglio su proposta del Direttore generale. Le assunzioni e i licenziamenti effettuati dal Consiglio richiedono la maggioranza dei due terzi di tutti gli Stati membri.
+dal Consiglio su proposta del Direttore generale. Le assunzioni e i licenziamenti
+effettuati dal Consiglio richiedono la maggioranza dei due terzi di tutti gli Stati
+membri.
 (b) Gli altri membri del personale sono nominati o licenziati dal Direttore generale, che agisce su delega del Consiglio.
 (c) L’insieme del personale è reclutato in base alle sue qualifiche e tenendo conto di un’equa ripartizione dei posti fra i cittadini degli Stati membri. Le
 assunzioni e i licenziamenti avvengono conformemente allo Statuto del personale.
@@ -434,8 +441,7 @@ al venticinque per cento della sua percentuale di contributo stabilita con le mo
 previste nel paragrafo 1, a meno che tutti gli Stati partecipanti non decidano diversamente al momento dell’adozione del programma o durante l’esecuzione del programma stesso.
 3. I sistemi di statistiche utilizzati per stabilire le tabelle di contributi previste ai
 paragrafi 1 e 2 sono gli stessi e vengono precisati nel Regolamento finanziario.
-4. (a) Ogni Stato che non era parte contraente nella Convenzione istitutiva
-dell’Organizzazione europea per le Ricerche spaziali3 o nella Convenzione
+4. (a) Ogni Stato che non era parte contraente nella Convenzione istitutiva dell’Organizzazione europea per le Ricerche spaziali3 o nella Convenzione istitutiva
 3
 
 10
@@ -446,12 +452,11 @@ Agenzia spaziale europea
 
 0.425.09
 
-istitutiva dell’Organizzazione europea per la messa a punto e la costruzione
-di vettori spaziali e che diviene parte contraente nella presente Convenzione
-è tenuto a effettuare, oltre al versamento dei suoi contributi, un versamento
-speciale in funzione del valore attuale dei beni dell’Agenzia. L’ammontare
-di tale versamento speciale è fissato dal Consiglio con la maggioranza dei
-due terzi di tutti gli Stati membri.
+dell’Organizzazione europea per la messa a punto e la costruzione di vettori
+spaziali e che diviene parte contraente nella presente Convenzione è tenuto a
+effettuare, oltre al versamento dei suoi contributi, un versamento speciale in
+funzione del valore attuale dei beni dell’Agenzia. L’ammontare di tale versamento speciale è fissato dal Consiglio con la maggioranza dei due terzi di
+tutti gli Stati membri.
 (b) I versamenti effettuati conformemente all’alinea (a) servono a ridurre i contributi degli altri Paesi membri, a meno che il Consiglio, a maggioranza dei
 due terzi di tutti gli Stati membri, non decida diversamente.
 5. I contributi dovuti in applicazione del presente articolo sono versati conformemente all’allegato II.
@@ -468,10 +473,9 @@ Governi, le organizzazioni e le istituzioni di Stati non membri, nonché stipula
 essi degli accordi a tal fine.
 2. Tale cooperazione può assumere la forma di una partecipazione di Stati non
 membri o di organizzazioni internazionali a uno o a più programmi intrapresi a titolo
-dell’articolo V, 1 (a) (ii) o V, 1 (b). Con riserva delle decisioni da adottare in applicazione del paragrafo 1, le modalità particolareggiate di tale cooperazione sono definite caso per caso dal Consiglio a maggioranza dei due terzi degli Stati partecipanti
-al programma contemplato. Queste modalità possono prevedere che lo Stato non
-membro disponga del diritto di voto nel Consiglio quando esso esamina questioni
-legate esclusivamente al programma al quale detto Stato partecipa.
+dell’articolo V, 1 (a) (ii) o V, 1 (b). Con riserva delle decisioni da adottare in applicazione del paragrafo 1, le modalità particolareggiate di tale cooperazione sono
+definite caso per caso dal Consiglio a maggioranza dei due terzi degli Stati partecipanti al programma contemplato. Queste modalità possono prevedere che lo Stato
+non membro disponga del diritto di voto nel Consiglio quando esso esamina questioni legate esclusivamente al programma al quale detto Stato partecipa.
 3. Tale cooperazione può anche assumere la forma della concessione dello status di
 membro associato agli Stati non membri che si impegnino a contribuire almeno agli
 studi dei progetti futuri intrapresi a titolo dell’articolo V, 1 (a) (i). Le modalità particolareggiate di tale associazione sono definite caso per caso dal Consiglio, a maggioranza dei due terzi di tutti gli Stati membri.
@@ -543,7 +547,8 @@ Art. XVIII
 
 Mancata esecuzione delle obbligazioni
 
-Lo Stato membro che non ottemperi alle obbligazioni derivanti dalla presente Convenzione cessa di essere membro dell’Agenzia in seguito a deliberazione del Consiglio adottata a maggioranza dei due terzi di tutti gli Stati membri. In tal caso, si applicano le disposizioni dell’articolo XXIV.
+Lo Stato membro che non ottemperi alle obbligazioni derivanti dalla presente Convenzione cessa di essere membro dell’Agenzia in seguito a deliberazione del Consiglio adottata a maggioranza dei due terzi di tutti gli Stati membri. In tal caso, si
+applicano le disposizioni dell’articolo XXIV.
 Art. XIX
 
 Continuità di diritti e di obbligazioni
@@ -612,7 +617,8 @@ Art. XXIV
 Denuncia
 
 1. Allo scadere del termine di sei anni a far data dalla sua entrata in vigore, la presente Convenzione può essere denunciata da qualsiasi Stato membro mediante una
-notifica al Governo francese, che la notifica agli Stati membri e al Direttore generale. La denuncia ha effetto alla fine dell’esercizio finanziario che segue quello durante il quale essa è stata notificata al Governo francese. Dopo che la denuncia ha
+notifica al Governo francese, che la notifica agli Stati membri e al Direttore generale. La denuncia ha effetto alla fine dell’esercizio finanziario che segue quello
+durante il quale essa è stata notificata al Governo francese. Dopo che la denuncia ha
 preso effetto, lo Stato interessato rimane obbligato a versare la sua quota di pagamenti corrispondente agli impegni già votati e utilizzati sia per i bilanci ai quali esso
 partecipava nell’esercizio in cui è stata notificata la sua denuncia al Governo francese, sia per i bilanci degli esercizi precedenti.
 2. Lo Stato membro che denuncia la Convenzione deve indennizzare l’Agenzia per
@@ -679,14 +685,16 @@ Art. IV
 (a) nella misura in cui, con decisione del Consiglio, essa vi rinunci espressamente in un caso particolare; il Consiglio ha il dovere di togliere l’immunità
 in tutti i casi in cui il mantenerla possa intralciare l’azione della giustizia e
 quando detta immunità possa essere tolta senza portar pregiudizio agli interessi dell’Agenzia;
-(b) nel caso di azione civile intentata da un terzo per i danni risultanti da un incidente causato da un autoveicolo appartenente all’Agenzia o circolante per
-suo conto, oppure nel caso d’infrazione alla disciplina della circolazione
+(b) nel caso di azione civile intentata da un terzo per i danni risultanti da un
+incidente causato da un autoveicolo appartenente all’Agenzia o circolante
+per suo conto, oppure nel caso d’infrazione alla disciplina della circolazione
 degli autoveicoli che coinvolga tale autoveicolo;
 (c) nel caso di esecuzione di una sentenza arbitrale resa in applicazione o
 dell’articolo XXV o dell’articolo XXVI;
 (d) in caso di pignoramento pronunciato dalle autorità giudiziarie, sui trattamenti ed emolumenti dovuti dall’Agenzia a un membro del suo personale.
 2. Le proprietà e i beni dell’Agenzia, qualunque sia il luogo in cui questi si trovino,
-godono dell’immunità da ogni forma di requisizione, confisca, espropriazione e sequestro. Godono inoltre dell’immunità da qualsiasi forma di coercizione amministrativa o da misure preventive a un giudizio, salvo nel caso in cui ciò sia temporaneamente necessario per la prevenzione degli incidenti che coinvolgano autoveicoli
+godono dell’immunità da ogni forma di requisizione, confisca, espropriazione e
+sequestro. Godono inoltre dell’immunità da qualsiasi forma di coercizione amministrativa o da misure preventive a un giudizio, salvo nel caso in cui ciò sia temporaneamente necessario per la prevenzione degli incidenti che coinvolgano autoveicoli
 appartenenti all’Agenzia o circolanti per suo conto, nonché per le indagini alle quali
 possano dar luogo tali incidenti.
 Art. V
@@ -755,7 +763,8 @@ Art. XIV
 loro viaggi quando si recano nel luogo delle riunioni o ne tornano, godono dei privilegi e delle immunità seguenti:
 (a) immunità dall’arresto o dalla detenzione, nonché dal sequestro dei loro
 bagagli personali;
-(b) immunità di giurisdizione, anche dopo la fine della loro missione, per gli atti, ivi compresi parole e scritti, compiuti nell’esercizio delle loro funzioni;
+(b) immunità di giurisdizione, anche dopo la fine della loro missione, per gli
+atti, ivi compresi parole e scritti, compiuti nell’esercizio delle loro funzioni;
 tale immunità è tuttavia inoperante nel caso di infrazione alla disciplina della
 circolazione degli autoveicoli commessa da un rappresentante di uno Stato
 membro, o di danni causati da un autoveicolo appartenente a detto rappresentante o dallo stesso condotto:
@@ -774,9 +783,11 @@ Agenzia spaziale europea
 (g) le stesse facilitazioni doganali per i loro bagagli personali di quelle accordate
 agli agenti diplomatici.
 2. I privilegi e le immunità non sono accordati ai rappresentanti degli Stati membri
-per loro personale vantaggio, ma per consentire agli stessi di esercitare in piena indipendenza le loro funzioni presso l’Agenzia. In conseguenza, ogni Stato membro ha
-il dovere di togliere l’immunità di un rappresentante in tutti i casi nei quali il mantenerla possa intralciare l’azione della giustizia e quando detta immunità possa essere
-tolta senza compromettere i fini per i quali è stata accordata.
+per loro personale vantaggio, ma per consentire agli stessi di esercitare in piena
+indipendenza le loro funzioni presso l’Agenzia. In conseguenza, ogni Stato membro
+ha il dovere di togliere l’immunità di un rappresentante in tutti i casi nei quali il
+mantenerla possa intralciare l’azione della giustizia e quando detta immunità possa
+essere tolta senza compromettere i fini per i quali è stata accordata.
 Art. XV
 Oltre ai privilegi e alle immunità previsti nell’articolo XVI, il Direttore generale
 dell’Agenzia, come pure la persona designata ad agire in suo luogo e vece durante la
@@ -796,11 +807,13 @@ possesso;
 (e) godono, in materia di regolamenti di cambio, degli stessi privilegi di quelli
 generalmente concessi ai membri del personale delle organizzazioni internazionali;
 (f) godono, unitamente ai familiari conviventi, in periodo di crisi internazionale,
-delle stesse facilitazioni di rimpatrio che vengono accordate agli agenti diplomatici;
+delle stesse facilitazioni di rimpatrio che vengono accordate agli agenti
+diplomatici;
 (g) godono del diritto di importare in franchigia doganale la loro mobilia e i loro
 effetti personali in occasione della loro prima installazione nello Stato membro interessato e del diritto, in occasione della cessazione delle loro funzioni
-nel detto Stato, di esportare in franchigia doganale la loro mobilia e i loro effetti personali, fatta riserva per le condizioni giudicate necessarie, nell’uno e
-nell’altro caso, dallo Stato membro sul cui territorio il diritto è esercitato.
+nel detto Stato, di esportare in franchigia doganale la loro mobilia e i loro
+effetti personali, fatta riserva per le condizioni giudicate necessarie, nell’uno
+e nell’altro caso, dallo Stato membro sul cui territorio il diritto è esercitato.
 
 19
 
@@ -903,7 +916,8 @@ L’Agenzia adotta le disposizioni appropriate in vista di una soddisfacente com
 Direttore generale, i membri del personale o gli esperti.
 Art. XXVIII
 L’Agenzia, su decisione del Consiglio, può concludere accordi complementari con
-uno o più Stati membri in vista dell’esecuzione delle disposizioni del presente allegato nei confronti dello Stato o degli Stati membri considerati, come pure altri accordi destinati ad assicurare il buon funzionamento dell’Agenzia e la salvaguardia
+uno o più Stati membri in vista dell’esecuzione delle disposizioni del presente allegato nei confronti dello Stato o degli Stati membri considerati, come pure altri
+accordi destinati ad assicurare il buon funzionamento dell’Agenzia e la salvaguardia
 dei suoi interessi.
 
 22
@@ -911,112 +925,195 @@ dei suoi interessi.
 Agenzia spaziale europea
 
 0.425.09
-Allegato Il
+Allegato II6
 
 Disposizioni finanziarie
 Art. I
-1. L’esercizio finanziario dell’Agenzia ha inizio il primo gennaio e si chiude il
-trentuno dicembre dello stesso anno.
-2. Il Direttore generale invia agli Stati membri, entro e non oltre il primo settembre
-di ogni anno:
-(a) il progetto di bilancio generale,
-(b) i progetti di bilanci di programma.
-3. Il bilancio generale comprende:
-(a) una parte «Spese» in cui sono iscritte le previsioni di spese afferenti alle attività indicate all’articolo V, 1 (a), (i), (iii) e (iv) della Convenzione, ivi comprese le spese comuni fisse, nonché alle spese comuni non fisse e alle spese
-di sostegno per i programmi indicati all’articolo V, 1 (a) (ii) e V, 1 (b) della
-Convenzione; le spese comuni fisse e non fisse e le spese di sostegno sono
-definite nel Regolamento finanziario; le previsioni di spese sono ripartite per
-tipi di attività e per grandi titoli;
-(b) una parte «Entrate» in cui sono iscritti:
-(i) i contributi di tutti gli Stati membri alle spese afferenti alle attività indicate all’articolo V, 1 (a), (i), (iii) e (iv) della Convenzione, comprese le
-spese comuni fisse;
-(ii) i contributi degli Stati partecipanti alle spese comuni non fisse e alle
-spese di sostegno destinate, conformemente alle disposizioni del Regolamento finanziario, ai programmi di cui all’articolo V, 1 (a), (ii) e V, 1
-(b) della Convenzione;
-(iii) le entrate diverse.
-4. Ogni bilancio di programma comprende:
-(a) una parte «Spese» in cui sono iscritte:
-(i) le previsioni di spese dirette afferenti al programma, ripartite per grandi
-titoli, quali sono definiti nel Regolamento finanziario;
-(ii) le previsioni di spese comuni non fisse e di spese di sostegno destinate
-al programma;
-(b) una parte «Entrate» in cui sono iscritti:
-(i) i contributi degli Stati che partecipano alle spese dirette indicate
-all’alinea (a) (i);
-(ii) le entrate diverse;
-(iii) per memoria, i contributi degli Stati che partecipano alle spese comuni
-non fisse e alle spese di sostegno indicate all’alinea (a) (ii), quali sono
-previste nel bilancio generale.
+
+Principi generali
+
+La gestione finanziaria dell’Agenzia persegue gli scopi previsti nell’articolo II della
+Convenzione e contribuisce all’attuazione della politica spaziale europea a lungo
+termine approvata dal Consiglio. L’Agenzia applica regole contabili riconosciute a
+livello internazionale e si ispira ai principi della sana gestione finanziaria, dell’efficienza economica in materia di pianificazione e gestione delle risorse, della trasparenza, della responsabilità e del controllo nell’impiego dei fondi pubblici, nonché
+della capacità di finanziamento degli Stati membri e dell’equità nello stanziamento
+delle loro risorse. Il sistema finanziario rispecchia il carattere pluriennale delle
+attività e dei programmi dell’Agenzia. È sottoposto a un efficace controllo interno e
+a un audit indipendente.
+La pianificazione finanziaria, l’allestimento dei bilanci e la presentazione dei conti,
+anche con riguardo ai contributi degli Stati membri, sono espressi in Euro, la moneta
+di riferimento utilizzata per il rendiconto e le operazioni finanziarie.
+L’esercizio finanziario dell’Agenzia ha inizio il primo gennaio e si chiude il trentuno
+dicembre dello stesso anno.
+Art. II
+
+Pianificazione
+
+1. Il Direttore generale definisce gli strumenti di pianificazione che reputa utili ai
+fini dell’ottimizzazione dell’impiego delle risorse dell’Agenzia, del consolidamento
+continuo dell’esecuzione dei programmi e dell’allestimento del relativo finanziamento da parte degli Stati membri. Questi strumenti comprendono:
+–
+
+un piano decennale a lungo termine che illustri tutti i programmi e le attività
+approvati e pianificati, corredato di una stima dei contributi finanziari e delle
+spese;
+
+–
+
+piani annuali e pluriennali dei costi, elaborati sulla base degli obblighi contratti dagli Stati membri in relazione ai programmi e alle attività approvati,
+nonché degli accordi conclusi con altri enti finanziatori; questi piani documentano le spese comuni contemplate negli articoli I, 3 e XIII, 1 della Convenzione.
+
+2. I piani menzionati sopra sono rivisti e sottoposti al Consiglio o ai competenti
+organi sussidiari almeno una volta l’anno e in tempo utile per l’approvazione dei
+bilanci, o in base a necessità, conformemente alle disposizioni del Regolamento
+finanziario.
+
+6
+
+Nuovo testo giusta la Dec. del Consiglio dell’ESA del 10 giu. 2009, in vigore dal
+1° gen. 2010 (RU 2010 5367).
+
 23
 
 0.425.09
+Art. III
 
 Scienza e ricerca
 
-5. L’approvazione del bilancio generale e di ciascun bilancio di programma, da
-parte del Consiglio, avviene prima dell’inizio di ogni esercizio finanziario.
-6. La preparazione e l’esecuzione del bilancio generale e dei bilanci di programma
-si effettuano conformemente al Regolamento finanziario.
-Art. II
-1. Se le circostanze lo esigono, il Consiglio può domandare al Direttore generale di
-presentargli un bilancio riveduto.
-2. Nessuna decisione che comporti spese supplementari deve ritenersi approvata fin
-quando il Consiglio non esprime il suo accordo sulle nuove previsioni di spese presentate dal Direttore generale.
-Art. III
-1. Il Direttore generale, a richiesta del Consiglio, è tenuto a far figurare nel bilancio
-generale o nel bilancio del programma considerato le previsioni di spese per gli esercizi successivi.
-2. All’atto dell’approvazione dei bilanci annuali dell’Agenzia, il Consiglio riesamina il livello delle risorse e procede ai ritocchi necessari, tenendo conto delle
-variazioni dei prezzi e delle modifiche impreviste che possano verificarsi nel corso
-dell’esecuzione dei programmi.
-Art. IV
-1. Le spese autorizzate per le attività previste all’articolo V della Convenzione sono
-finanziate da contributi determinati conformemente all’articolo XIII della Convenzione.
-2. Quando uno Stato aderisce alla Convenzione conformemente all’articolo XXII di
-quest’ultima, si procede a una nuova determinazione dei contributi degli altri Stati
-membri. Una nuova tabella, che entra in vigore ad una data fissata dal Consiglio, è
-stabilita in base alle statistiche del reddito nazionale relative agli stessi anni considerati ai fini della tabella esistente. Quando è necessario, si effettuano rimborsi affinché i contributi versati da tutti gli Stati membri per l’esercizio in corso risultino
-conformi alla decisione del Consiglio.
-3. (a) Le modalità di versamento dei contributi atte ad assicurare il funzionamento
-di tesoreria dell’Agenzia sono stabilite nel Regolamento finanziario.
-(b) Il Direttore generale comunica agli Stati membri l’ammontare dei loro contributi e le date alle quali i versamenti debbono essere effettuati.
-Art. V
-1. I bilanci dell’Agenzia sono espressi in unità di conto. L’unità di conto è definita
-da un peso di grammi 0,88867088 di oro fino; con decisione unanime di tutti gli
-Stati membri, il Consiglio può adottare un’altra definizione dell’unità di conto.
+Finanziamento
 
+1. I bilanci annuali dell’Agenzia rappresentano, per gli Stati membri e gli altri enti
+finanziatori, lo strumento annuo per adempiere progressivamente agli obblighi
+pluriennali da essi assunti, garantendo continuità nell’esecuzione dei programmi e
+delle attività approvati dall’Agenzia. I bilanci annuali costituiscono il quadro di
+riferimento vincolante per la richiesta dei contributi agli Stati membri.
+2. Tutti i costi (inclusi i costi d’investimento per l’utilizzazione dell’infrastruttura
+comune) correlati alle attività e ai programmi che esulano dal campo d’applicazione
+dell’articolo V paragrafo 1 della Convenzione, come quelli previsti agli articoli V, 2
+e IX della Convenzione, sono a carico del richiedente, salvo decisione contraria del
+Consiglio.
+3. Il Direttore generale tiene una contabilità adeguata e comunica agli Stati membri
+e agli altri enti finanziatori le informazioni richieste, in modo da garantire la trasparenza e la tracciabilità della loro situazione finanziaria rispettiva nel quadro delle
+attività e dei programmi svolti.
+Art. IV
+
+Bilanci
+
+1. Sulla base dei piani menzionati all’articolo II paragrafo 2 di cui sopra, il Direttore
+generale allestisce e sottopone al Consiglio i progetti di bilanci elencati di seguito,
+corredati delle richieste di finanziamento per l’esercizio successivo:
+a)
+
+un progetto di bilancio generale per le attività obbligatorie contemplate
+nell’articolo V paragrafo 1 (a) della Convenzione;
+
+b)
+
+eventuali progetti di bilancio associati al bilancio generale, conformemente
+alle disposizioni del Regolamento finanziario;
+
+c)
+
+i progetti di bilancio per i programmi facoltativi contemplati nell’articolo V
+paragrafo 1 (b) della Convenzione.
+
+2. I progetti di bilancio relativi a un esercizio sono sottoposti per approvazione al
+Consiglio prima della fine dell’esercizio precedente. Le modalità di revisione dei
+bilanci e le eventuali misure transitorie necessarie in caso di non approvazione dei
+bilanci prima dell’inizio dell’esercizio sono definiti nel Regolamento finanziario.
+3. Al Consiglio sono sottoposti altri bilanci relativi a programmi e attività finanziati
+da altri enti.
+Art. V
+
+Tesoreria
+
+I fondi versati all’Agenzia dagli Stati membri sono gestiti dal Direttore generale
+nell’ambito di una tesoreria generale. Gli interessi maturati sono accreditati a ciascuno Stato membro conformemente a quanto stabilito nel Regolamento finanziario.
+Art. VI
+
+Presentazione dei conti
+
+1. Il sistema di contabilità finanziaria e contabilità analitica dell’Agenzia costituisce
+il principale strumento di registrazione finanziaria delle attività e delle operazioni
+dell’Agenzia. Esso favorisce una gestione e un controllo efficaci delle risorse
 24
 
 Agenzia spaziale europea
 
 0.425.09
 
-2. Ogni Stato membro versa l’ammontare dei suoi contributi nella propria moneta.
-Art. VI
-1. Il Direttore generale tiene un conto esatto di tutte le entrate e le spese. Alla chiusura dell’esercizio, il Direttore generale, in conformità al Regolamento finanziario,
-prepara conti annuali distinti per ciascuno dei programmi previsti nell’articolo V
-della Convenzione.
-2. I conti in bilancio, il bilancio e la gestione finanziaria, nonché tutti gli altri atti
-che hanno incidenze finanziarie, sono esaminati da una Commissione di verifica dei
-conti. li Consiglio, a maggioranza dei due terzi di tutti gli Stati membri, designa gli
-Stati membri che, su un’equa base dì rotazione, sono invitati a nominare, preferibilmente fra i propri funzionari di grado elevato, dei revisori dei conti e nomina fra di
-essi il Presidente della Commissione con la stessa maggioranza e per un periodo non
-superiore a tre anni.
-3. La verifica, che viene effettuata su documenti e, quando è il caso, sul luogo, è
-destinata a controllare la conformità delle spese alle previsioni di bilancio, nonché a
-constatare la legalità e la regolarità delle scritture. La Commissione riferisce inoltre
-sulla gestione economica delle risorse finanziarie dell’Agenzia. Dopo la chiusura di
-ogni esercizio, la Commissione stende una relazione che adotta a maggioranza dei
-suoi membri e che in seguito trasmette al Consiglio.
-4. La Commissione di verifica dei conti svolge tutte le altre funzioni prescritte dal
-Regolamento finanziario.
-5. Il Direttore generale fornisce ai revisori dei conti ogni informazione e assistenza
-di cui essi possano aver bisogno per assolvere il loro compito.
+dell’Agenzia, poiché consente di registrare con esattezza e tempestività le operazioni
+finanziarie e di determinare e misurare i costi.
+2. Il sistema di contabilità finanziaria dell’Agenzia si ispira a principi di presentazione dei conti generalmente riconosciuti; la pubblicazione del rendiconto annuale
+avviene secondo le regole internazionali di presentazione dei conti nel settore pubblico.
+3. Il Direttore generale provvede affinché i conti riproducano un quadro attendibile
+e completo del rendimento finanziario annuo dell’Agenzia e rispecchino fedelmente
+la sua situazione finanziaria alla fine di ogni esercizio.
+4. Entro il trentuno ottobre di ogni anno, il Direttore generale sottopone al Consiglio
+il rendiconto finanziario annuale dell’esercizio precedente ai fini dell’approvazione e
+del discarico della sua gestione.
+Art. VII
+
+Contributi
+
+1. Le attività e i programmi previsti all’articolo V della Convenzione sono finanziati
+con i contributi degli Stati membri determinati conformemente all’articolo XIII della
+Convenzione.
+2. Quando uno Stato aderisce alla Convenzione conformemente all’articolo XXII
+della stessa, si procede a una nuova determinazione dei contributi dovuti dagli altri
+Stati membri. Una nuova tabella, che entra in vigore a una data fissata dal Consiglio,
+è stabilita in base alle statistiche del reddito nazionale relative agli anni considerati
+nella tabella esistente.
+3. Le modalità di versamento dei contributi atti ad assicurare il finanziamento
+dell’Agenzia sono definite nel Regolamento finanziario.
+4. Il Direttore generale comunica agli Stati membri l’ammontare dei loro contributi
+e le date alle quali i versamenti devono essere effettuati.
+Art. VIII
+
+Controllo interno
+
+Il Direttore generale istituisce un sistema globale di controllo interno che consenta di
+sorvegliare l’operato e il raggiungimento degli obiettivi, di valutare l’efficienza
+economica e l’efficacia delle operazioni e di verificarne la regolarità e la conformità
+alle normative e disposizioni applicabili.
+Art. IX
+
+Controllo esterno
+
+1. I conti, il rendiconto finanziario e la gestione finanziaria dell’Agenzia sono
+esaminati da una Commissione indipendente di verifica dei conti. Il Consiglio, a
+maggioranza dei due terzi di tutti gli Stati membri, designa gli Stati membri che, a
+rotazione e su base equa, sono invitati a nominare, preferibilmente tra funzionari
+esperti in materia di audit, i revisori dei conti che presiedono la Commissione. Uno
+dei membri della Commissione di verifica dei conti esercita le funzioni di presidente
+nel corso del penultimo anno del suo mandato.
 
 25
 
 0.425.09
 
 Scienza e ricerca
+
+2. Lo scopo della verifica è quello di accertare e certificare che il rendiconto finanziario annuale coincide con i libri e le scritture contabili dell’Agenzia, è conforme
+alla legge e corretto. Alla chiusura di ogni esercizio, la Commissione stende una
+relazione che sottopone al Consiglio dopo averla adottata a maggioranza dei suoi
+membri. La Commissione riferisce inoltre sulla gestione economica delle risorse
+finanziarie dell’Agenzia.
+3. La Commissione di verifica dei conti espleta tutte le altre funzioni previste nel
+Regolamento finanziario. Essa ha in qualsiasi momento accesso a tutti i libri e le
+scritture contabili che essa giudica necessari ai fini dell’audit. L’accesso alle informazioni classificate è soggetto alle norme e ai regolamenti applicabili.
+Art. X
+
+Regolamento finanziario
+
+Le regole per la corretta applicazione del presente allegato II e delle altre disposizioni pertinenti della Convenzione sono definite nel Regolamento finanziario
+approvato dal Consiglio.
+
+26
+
+0.425.09
+
+Agenzia spaziale europea
 
 Allegato III
 
@@ -1033,7 +1130,8 @@ gli Stati partecipanti redigono una Dichiarazione che, con riserva dell’artico
 precisa i loro impegni per quanto riguarda i punti seguenti:
 (a) le Fasi del programma;
 (b) le condizioni per la sua realizzazione e in particolare: il calendario,
-l’ammontare indicativo dell’onere finanziario globale e quello degli oneri finanziari parziali, relativi alle Fasi del programma, nonché ogni altra disposizione concernente la sua gestione e la sua esecuzione;
+l’ammontare indicativo dell’onere finanziario globale e quello degli oneri
+finanziari parziali, relativi alle Fasi del programma, nonché ogni altra disposizione concernente la sua gestione e la sua esecuzione;
 (c) la tabella dei contributi stabilita conformemente all’articolo XIII, 2 della
 Convenzione;
 (d) la durata e l’ammontare del primo impegno finanziario definitivo.
@@ -1053,32 +1151,34 @@ del Consiglio dell’Agenzia.
 2. Le decisioni relative all’inizio di una nuova fase sono adottate a maggioranza dei
 due terzi di tutti gli Stati partecipanti, a condizione che tale maggioranza rappresenti
 almeno i due terzi dei contributi al programma. Se la decisione di iniziare una nuova
-26
-
-Agenzia spaziale europea
+27
 
 0.425.09
+
+Scienza e ricerca
 
 fase non può essere adottata, gli Stati partecipanti che intendano comunque proseguire l’esecuzione del programma si consultano e stabiliscono le modalità della prosecuzione. Essi ne informano il Consiglio che adotta, quando è il caso, tutte le
 disposizioni necessarie.
 Art. III
 1. Quando il programma comprende una fase di definizione di progetto, gli Stati
 partecipanti procedono, al termine di essa, a una nuova valutazione del costo del
-programma. Se da questa nuova valutazione risulta che l’ammontare dell’onere finanziario indicativo di cui all’articolo 1 viene superato di oltre il 20 per cento, ogni
+programma. Se da questa nuova valutazione risulta che l’ammontare dell’onere
+finanziario indicativo di cui all’articolo 1 viene superato di oltre il 20 per cento, ogni
 Stato partecipante può ritirarsi dal programma. Gli Stati partecipanti che intendono
 nondimeno proseguirne l’esecuzione si consultano e stabiliscono le modalità della
 prosecuzione. Essi ne informano il Consiglio che adotta, quando è il caso, tutte le
 disposizioni necessarie.
 2. Durante ciascuna delle fasi definite nella Dichiarazione, il Consiglio approva,
-deliberando a maggioranza dei due terzi di tutti gli Stati partecipanti, i bilanci annuali entro i limiti dell’onere finanziario globale o degli oneri finanziari parziali
-considerati.
-3. Il Consiglio stabilisce una procedura atta a consentire la revisione dell’onere finanziario globale o degli oneri finanziari parziali nel caso di variazione dei prezzi.
+deliberando a maggioranza dei due terzi di tutti gli Stati partecipanti, i bilanci annuali entro i limiti dell’onere finanziario globale o degli oneri finanziari parziali considerati.
+3. Il Consiglio stabilisce una procedura atta a consentire la revisione dell’onere
+finanziario globale o degli oneri finanziari parziali nel caso di variazione dei prezzi.
 4. Quando l’onere finanziario globale o un onere finanziario parziale deve essere
 riveduto per motivi diversi da quelli previsti dai paragrafi 1 e 3, gli Stati partecipanti
 applicano la procedura seguente:
 (a) nessuno Stato partecipante può ritirarsi dal programma se non vi sono
 aumenti cumulativi di costo superiori al 20 per cento dell’ammontare
-dell’onere finanziario inizialmente previsto o del nuovo onere finanziario determinato conformemente alla procedura stabilita al paragrafo l;
+dell’onere finanziario inizialmente previsto o del nuovo onere finanziario
+determinato conformemente alla procedura stabilita al paragrafo l;
 (b) nel caso di aumenti cumulativi di costo superiori al 20 per cento
 dell’ammontare dell’onere considerato, ogni Stato partecipante può ritirarsi
 dal programma. Gli Stati che invece intendono proseguirne l’esecuzione, si
@@ -1092,11 +1192,11 @@ Art. V
 1. La denuncia della Convenzione da parte di uno Stato membro comporta il suo
 ritiro da tutti i programmi ai quali partecipa. L’articolo XXIV della Convenzione si
 applica ai diritti e alle obbligazioni che derivano da tali programmi.
-27
+28
+
+Agenzia spaziale europea
 
 0.425.09
-
-Scienza e ricerca
 
 2. La decisione di non proseguire nella partecipazione a un programma in applicazione dell’articolo II, 2 o di ritirarsene conformemente all’articolo III, 1 e III, 4 (b)
 ha effetto dalla data in cui il Consiglio riceve le comunicazioni previste nei suddetti
@@ -1104,7 +1204,8 @@ articoli.
 3. Lo Stato partecipante che decide di non proseguire nella partecipazione a un programma in applicazione dell’articolo Il, 2 o che se ne ritira conformemente
 all’articolo III, 1 e III, 4 (b) conserva i diritti acquisiti dagli Stati partecipanti alla
 data in cui ha effetto il suo ritiro. A decorrere da tale data, nessun diritto o obbligazione potrà derivargli dalla parte del programma alla quale non partecipa più. Esso
-resta obbligato a versare la sua quota di pagamenti corrispondente agli impegni votati per il bilancio dell’esercizio in corso o degli esercizi anteriori e riferentisi alla
+resta obbligato a versare la sua quota di pagamenti corrispondente agli impegni
+votati per il bilancio dell’esercizio in corso o degli esercizi anteriori e riferentisi alla
 Fase del programma la cui esecuzione è in corso. Tuttavia, gli Stati partecipanti possono convenire all’unanimità, nella Dichiarazione, che lo Stato che decide di non
 proseguire nella partecipazione a un programma, o che se ne ritira, resta obbligato a
 versare la totalità della sua quota di onere finanziario globale iniziale o degli oneri
@@ -1114,11 +1215,12 @@ Art. VI
 2. L’Agenzia notifica agli Stati partecipanti il compimento del programma conformemente al regolamento di esecuzione; quest’ultimo cessa di aver vigore alla data di
 ricezione di tale notifica.
 
-28
-
-Agenzia spaziale europea
+29
 
 0.425.09
+
+Scienza e ricerca
+
 Allegato IV
 
 Internazionalizzazione dei programmi nazionali
@@ -1136,8 +1238,7 @@ l’attribuzione dei lavori ad altri Stati membri;
 (c) lo Stato membro che prende l’iniziativa del progetto precisa le modalità che
 egli propone per la gestione tecnica del progetto e indica nello stesso tempo i
 motivi sui quali si basa;
-(d) lo Stato membro che prende l’iniziativa del progetto fa quanto è in suo potere per integrare nell’ambito del progetto tutte le risposte ragionevoli, con
-riserva di concludere un accordo sull’ammontare delle spese e sul modo di
+(d) lo Stato membro che prende l’iniziativa del progetto fa quanto è in suo potere per integrare nell’ambito del progetto tutte le risposte ragionevoli, con riserva di concludere un accordo sull’ammontare delle spese e sul modo di
 ripartire le spese stesse e i lavori nei limiti del calendario imposto dalle decisioni relative al progetto; presenta, in seguito, una formale proposta ai sensi
 dell’allegato III, quando il progetto deve essere eseguito conformemente al
 detto allegato;
@@ -1150,24 +1251,24 @@ multilaterali che essi intraprendono in cooperazione con Stati non membri non ar
 particolare:
 (a) ne informano l’Agenzia, nella misura in cui ritengono che detta comunicazione non arreca pregiudizio a tali progetti;
 
-29
+30
+
+Agenzia spaziale europea
 
 0.425.09
-
-Scienza e ricerca
 
 (b) esaminano con gli altri Stati membri i progetti così comunicati in vista di
 predisporre le basi per una più ampia partecipazione. Se una partecipazione
 più ampia diviene realmente possibile, si applicano le procedure previste
 all’articolo I da (b) a (e).
 
-30
+31
 
 0.425.09
 
-Agenzia spaziale europea
+Scienza e ricerca
 
-Allegato V
+Allegato V7
 
 Politica industriale
 Art. I
@@ -1196,25 +1297,33 @@ appartenente a uno degli Stati membri.
 Art. III
 1. Durante lo stadio iniziale delle operazioni per l’attribuzione del contratto, e prima
 ancora dell’invio delle richieste di offerte, il Direttore generale deve sottoporre
-all’approvazione del Consiglio la politica di forniture che si propone di seguire per
-ogni contratto
+7
 
-31
+32
+
+Aggiornato dalle Dec. del Consiglio dell’ESA dei 15 nov. 2001 e 22 giu. 2005, in vigore
+dal 22 giu. 2010 (RU 2010 5367).
+
+Agenzia spaziale europea
 
 0.425.09
 
-Scienza e ricerca
-
+all’approvazione del Consiglio la politica di forniture che si propone di seguire per
+ogni contratto
 (a) il cui ammontare estimativo risulti superiore a determinati limiti fissati dai
 regolamenti ’relativi alla politica industriale e dipendenti dalla natura dei
 lavori,
-(b) o che, secondo il parere del Direttore generale, non sia sufficientemente coperto dai regolamenti relativi alla politica industriale o dalle direttive supplementari del Consiglio; ovvero che possa risultare in contrasto con i suddetti regolamenti o direttive.
+(b) o che, secondo il parere del Direttore generale, non sia sufficientemente
+coperto dai regolamenti relativi alla politica industriale o dalle direttive supplementari del Consiglio; ovvero che possa risultare in contrasto con i suddetti regolamenti o direttive.
 2. Le direttive supplementari di cui al paragrafo 1 (b) sono emanate periodicamente
-dal Consiglio quando esso le giudica utili alla precisazione dei settori sui quali occorre riferirgli preventivamente, così come è previsto al paragrafo 1.
+dal Consiglio quando esso le giudica utili alla precisazione dei settori sui quali
+occorre riferirgli preventivamente, così come è previsto al paragrafo 1.
 3. Il Direttore generale attribuisce direttamente i contratti dell’Agenzia senza altro
 ricorso al Consiglio, salvo nei seguenti casi:
 (a) quando risulta dalla valutazione delle offerte che è opportuno raccomandare
-un contraente la cui scelta è in contrasto sia con le istruzioni preventive impartite dal Consiglio in applicazione del paragrafo 1, sia con le direttive generali sulla politica industriale che sono adottate in seguito agli studi del
+un contraente la cui scelta è in contrasto sia con le istruzioni preventive
+impartite dal Consiglio in applicazione del paragrafo 1, sia con le direttive
+generali sulla politica industriale che sono adottate in seguito agli studi del
 Consiglio, previsti dall’articolo I, 2; il Direttore generale sottopone allora il
 caso al Consiglio, per decisione, esponendo le ragioni per le quali ritiene che
 una deroga sia necessaria e indicando parimenti come una diversa decisione
@@ -1235,18 +1344,18 @@ la sua percentuale totale di contributi. Tuttavia, nel calcolo del suddetto coef
 di ritorno globale, non si tiene conto dei contratti stipulati né dei contributi versati
 dagli Stati membri nell’ambito di un programma intrapreso:
 (a) a titolo dell’articolo VIII della Convenzione istitutiva dell’Organizzazione
-europea per le ricerche spaziali6 sempre che l’Accordo pertinente contenga
-disposizioni a tale effetto o che tutti gli Stati partecipanti diano successivamente il loro unanime consenso;
-6
-
-32
+europea per le ricerche spaziali8 sempre che l’Accordo pertinente contenga
+8
 
 [RU 1966 1284, 1970 884]
 
-Agenzia spaziale europea
+33
 
 0.425.09
 
+Scienza e ricerca
+
+disposizioni a tale effetto o che tutti gli Stati partecipanti diano successivamente il loro unanime consenso;
 (b) a titolo dell’articolo V, 1 (b) della Convenzione, a condizione che gli Stati
 partecipanti iniziali diano il loro unanime consenso.
 2. Per il calcolo dei coefficienti di ritorno, l’ammontare di ciascun contratto è ponderato in funzione del suo interesse tecnologico. I fattori di ponderazione sono definiti dal Consiglio. Vari fattori di ponderazione possono essere applicati per uno
@@ -1255,40 +1364,36 @@ stesso contratto quando il suo importo è considerevole.
 ideale in cui tutti i coefficienti di ritorno globale siano eguali a 1.
 4. I coefficienti di ritorno sono calcolati trimestralmente e cumulati in vista degli
 esami formali previsti nel paragrafo 5.
-5. Esami formali della situazione della ripartizione geografica dei contratti vengono
-effettuati ogni tre anni.
-6. Per ciascuno degli Stati membri, la ripartizione dei contratti fra due esami formali
-della situazione deve essere tale che, al momento di ogni esame formale, il coefficiente di ritorno globale cumulato non si allontani sensibilmente dal valore ideale.
-Per il primo periodo di tre anni, il limite inferiore fissato per il coefficiente di ritorno
-cumulato è 0,8. Al momento di ogni esame formale, il Consiglio può rivedere il valore del limite inferiore per il successivo periodo di tre anni, restando inteso che tale
-valore non deve scendere mai al disotto di 0,8.
-7. Per alcune categorie di contratti che il Consiglio deve definire, in particolare
-contratti di ricerca e di sviluppo di punta e contratti concernenti le tecnologie connesse ai progetti, vengono effettuate e comunicate al Consiglio stesso valutazioni
-distinte dei coefficienti di ritorno. Il Direttore generale discute tali valutazioni con il
-Consiglio, a regolari intervalli da precisare, per determinare le misure necessarie a
-correggere gli eventuali squilibri.
+5. Ogni cinque anni hanno luogo esami formali della ripartizione geografica dei
+contratti e prima dello scadere del terzo anno viene effettuato un esame intermedio.
+6. Per ciascuno degli Stati membri, la ripartizione geografica dei contratti fra due
+esami formali della situazione deve essere tale che, a ogni esame formale, il coefficiente di ritorno globale cumulativo non si discosti sensibilmente dal valore ideale.
+A ogni esame formale, il Consiglio può rivedere il valore del limite inferiore del
+coefficiente di ritorno cumulativo per il periodo successivo, fermo restando che tale
+valore non deve mai scendere sotto lo 0,8.
+7. Per alcune categorie di contratti che il Consiglio deve definire, in particolare i
+contratti di ricerca e sviluppo di punta e i contratti relativi a tecnologie riferite ai
+progetti, vengono effettuate e notificate al Consiglio valutazioni distinte dei coefficienti di ritorno. Il Direttore generale discute queste valutazioni con il Consiglio, a
+intervalli regolari da definire e in particolar modo durante l’esame intermedio, per
+determinare le misure necessarie a correggere eventuali squilibri.
 Art. V
-1. Se, in occasione di uno degli esami formali previsti alla fine di ogni triennio, il
-coefficiente di ritorno globale di uno Stato membro risulta al disotto del limite inferiore precisato all’articolo IV, 6, il Direttore generale sottopone al Consiglio le sue
-proposte intese a correggere la situazione nel termine di un anno. Tali proposte
-rientrano nell’ambito delle norme dell’Agenzia che regolano la stipulazione dei
+Se, fra due esami formali, il coefficiente di ritorno globale di uno degli Stati membri
+tende ad attestarsi sotto il limite inferiore definito nell’articolo IV paragrafo 6, il
+Direttore generale sottopone al Consiglio proposte nelle quali la necessità di correggere la situazione prevale sulle regole dell’Agenzia in materia di stipulazione dei
 contratti.
-2. Se, dopo il termine di un anno, lo squilibrio persiste, il Direttore generale sottopone al Consiglio delle proposte, nelle quali la necessità di correggere la situazione
-prevale sulle norme dell’Agenzia che regolano la stipulazione dei contratti.
 Art. VI
 Qualsiasi decisione adottata per ragioni di politica industriale e che comporti
 l’esclusione di una determinata impresa o di un’organizzazione di uno Stato membro
 dalle offerte per l’attribuzione dei contratti dell’Agenzia in un settore determinato
 richiede l’accordo di tale Stato membro.
+In fede di che i plenipotenziari sottoscritti, all’uopo debitamente autorizzati, hanno
+apposto la loro firma in calce alla Convenzione.
+34
 
-33
+Agenzia spaziale europea
 
 0.425.09
 
-Scienza e ricerca
-
-In fede di che i plenipotenziari sottoscritti, all’uopo debitamente autorizzati, hanno
-apposto la loro firma in calce alla Convenzione.
 Fatto a Parigi, il 30 maggio 1975, nelle lingue tedesca, inglese, spagnola, francese,
 italiana, olandese e svedese; questi testi facenti tutti egualmente fede, in un unico
 esemplare originale che verrà depositato negli archivi del Governo francese, il quale
@@ -1298,13 +1403,13 @@ saranno autenticati per decisione unanime di tutti gli Stati membri. Tali testi 
 depositati negli archivi del Governo francese il quale ne rilascerà copie certificate
 conformi a tutti gli Stati firmatari o aderenti.
 
-34
+35
 
 0.425.09
 
-Agenzia spaziale europea
+Scienza e ricerca
 
-Campo d'applicazione il 17 gennaio 20067
+Campo d’applicazione l’8 novembre 20109
 Stati partecipanti
 
 Ratifica
@@ -1312,6 +1417,7 @@ Adesione (A)
 
 Austria
 Belgio
+Ceca, Repubblica
 Danimarca
 Finlandia
 Francia
@@ -1330,6 +1436,7 @@ Svizzera
 
 30 dicembre
 3 ottobre
+8 luglio
 15 settembre
 1° gennaio
 30 ottobre
@@ -1346,12 +1453,15 @@ Svizzera
 6 aprile
 19 novembre
 
-7
+9
+
+36
 
 Entrata in vigore
 
 1986 A
 1978
+2008 A
 1977
 1995 A
 1980
@@ -1370,6 +1480,7 @@ Entrata in vigore
 
 30 dicembre
 30 ottobre
+8 luglio
 30 ottobre
 1° gennaio
 30 ottobre
@@ -1386,8 +1497,13 @@ Entrata in vigore
 30 ottobre
 30 ottobre
 
+RU 1980 2053, 1984 1063, 1990 1157, 2006 787 e 2010 5367.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea.html).
+
 1986
 1980
+2008
 1980
 1995
 1980
@@ -1403,14 +1519,3 @@ Entrata in vigore
 1980
 1980
 1980
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-35
-
-0.425.09
-
-36
-
-Scienza e ricerca
