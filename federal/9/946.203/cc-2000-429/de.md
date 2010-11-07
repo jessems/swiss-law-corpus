@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2010-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100916/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100916-de-pdf-a.pdf"
+version: "2010-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20101108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20101108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 16. September 2010)
+vom 2. Oktober 2000 (Stand am 8. November 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -286,17 +286,17 @@ Anfangsbuchstaben des Namens einer Organisation. Die Liste ist somit alphabetisc
 geordnet. Die erste Ziffer der Referenznummer zeigt an, um den wievielten Listeneintrag des Sanktionskomitees es sich handelt. Die zweite Ziffer gibt das Jahr der
 Auflistung an.
 Die originalsprachliche Schreibung gewisser Namen ist unter folgender Internetadresse abrufbar: http://www.un.org/sc/committees/1267/consolist.shtml
-Die Namen der natürlichen Personen und Organisationen, die von der Liste gestrichen wurden, können unter folgender Internetadresse abgerufen werden:
-http://www.un.org/sc/committees/1267/removed.shtml
+
 28
 
 6
 
 Fassung gemäss Ziff. I der V des EVD und vom 3. März 2010 (AS 2010 1085). Siehe
 auch die Änd. vom 9. März 2010 (AS 2010 891), vom 22. März 2010 (AS 2010 1235),
-vom 21. April 2010 (AS 2010 1607), vom 19. Mai 2010 (AS 2010 2183), vom 19. Juli
-2010 (AS 2010 3331), vom 6. Aug. 2010 (AS 2010 3515), vom 14. Aug. 2010 (AS 2010
-3627) und vom 10. Sept. 2010, in Kraft seit 16. Sept. 2010 (AS 2010 4057).
+vom 21. April 2010 (AS 2010 1607), vom 19. Mai 2010 (AS 2010 2183), vom
+19. Juli 2010 (AS 2010 3331), vom 6. Aug. 2010 (AS 2010 3515), vom 14. Aug. 2010
+(AS 2010 3627), vom 10. Sept. 2010 (AS 2010 4057) und vom 18. Okt. 2010, in Kraft
+seit 8. Nov. 2010 (AS 2010 4935).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende
 Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen,
 Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch
@@ -307,6 +307,9 @@ Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
+
+Die Namen der natürlichen Personen und Organisationen, die von der Liste gestrichen wurden, können unter folgender Internetadresse abgerufen werden:
+http://www.un.org/sc/committees/1267/removed.shtml
 
 Abkürzungen
 Natürliche Personen
@@ -337,15 +340,14 @@ Good quality a.k.a. (a.k.a. = «also known as»)
 Zweifelsfreier Deckname: Alias (auch bekannt als), Deckname, der zur zweifelsfreien Identifizierung der betroffenen Person ausreicht.
 Low quality a.k.a. (a.k.a. = «also known as»)
 Zweifelhafter Deckname: Alias (auch bekannt als), Deckname, der zur zweifelsfreien Identifizierung der betroffenen Person wahrscheinlich nicht ausreicht.
-Nationality
-Nationalität: Bezeichnet die Staatsangehörigkeit/Nationalität.
-
 7
 
 946.203
 
 Aussenhandel
 
+Nationality
+Nationalität: Bezeichnet die Staatsangehörigkeit/Nationalität.
 Passport no.
 Pass Nr.: Passnummer(n).
 National identification no.
