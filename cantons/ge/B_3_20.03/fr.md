@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 20.03"
 title: "Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier"
 lang: "fr"
-version: "2010-06-17"
-source: "https://www.lexfind.ch/tolv/174838/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/174839/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31363"
 format: "pdf"
 ---
@@ -42,7 +42,9 @@ j) la constitution, la modification ou la radiation de droits de superficie éri
 k) la constitution, la modification, le dégrèvement ou la radiation d'annotations ou de mentions en faveur de l'Etat de Genève;
 l) la constitution, la modification (dégrèvement, extension, augmentation) ou la radiation de gages immobiliers en faveur de l'Etat de Genève;
 m) l'acquisition par l'Etat de Genève d'immeubles, ensuite de l'exercice de son droit de préemption légal, ayant fait l'objet d'une décision du Conseil d'Etat définitivement entrée en
-force.
+force;
+n) l’acquisition, l’aliénation, l’échange ou la cession de terrains dans le cadre de la mise en œuvre d’un plan localisé de quartier en force; (3)
+o) l’acquisition, l’aliénation, l’échange ou la cession de terrains dans le cadre de la mise en œuvre de projets dotés de la clause d’utilité publique. (3)
 2 Le conseiller d'Etat chargé du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints, ainsi
 que le directeur général ou un directeur de l'office des bâtiments de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes réalisant les opérations visées à
 l'alinéa 1.(2)
@@ -83,10 +85,13 @@ Entrée en vigueur
 
 18.05.2010
 09.06.2010
+03.11.2010
 
 18.05.2010
 17.06.2010
+11.11.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 1/1, 2/1j, 2/2, 3/2
+3. n. : 2/1n, 2/1o
