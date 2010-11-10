@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/171489/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/171490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -239,7 +239,12 @@ L’annonce du changement de propriétaire (art. 20 de la loi) doit être faite 
 Chapitre III Obligations de l’exploitant
 
 Art. 31 Exploitation personnelle et effective
-1 Un exploitant peut être autorisé à exploiter au maximum 3 établissements, pour autant qu’ils soient situés à proximité les uns des autres.
+1 Un exploitant peut être autorisé à exploiter jusqu'à 3 établissements, pour autant que, dans ce cas, il n'exerce aucune autre activité professionnelle. Sur demande motivée de
+l'exploitant, le service peut exceptionnellement l'autoriser à exploiter plus de 3 établissements, s'il prouve qu'il est en mesure d'assurer une exploitation personnelle et effective de
+chaque établissement. Le service, dans le cadre de sa décision, prend notamment en compte les critères suivants :
+a) l'unicité de l'immeuble dans lequel sont situés les établissements ou plusieurs d'entre eux;
+b) la simplicité de la gestion des établissements;
+c) les qualifications professionnelles de l'exploitant dans le domaine de la gestion d'établissements visés par la loi. (32)
 2 Toutefois, l’exploitation simultanée d’un café-restaurant et d’un cercle, d’un dancing ou d’un cabaret-dancing n’est pas autorisée.
 Art. 32 Remplacement de l’exploitant
 1 L’exploitant doit désigner une personne compétente et instruite de ses devoirs, qui soit en mesure de le remplacer immédiatement lors de toute absence, même fortuite, de sa part.
@@ -284,16 +289,17 @@ admettre des mineurs de moins de 18 ans
 charges et conditions, notamment en interdisant le débit de boissons alcooliques.(29)
 
 Chapitre IV Conditions relatives aux établissements
-Art. 38 Superficie d’exploitation
-1 Est réputée surface d'exploitation celle désignée comme telle par le service sur le plan « ne varietur » joint à la décision (art. 8, al. 4, du règlement). (29)
-2 Ne sont pas compris dans la surface d’exploitation :
+Art. 38(32) Surface utile
+1 Est réputée surface utile celle désignée comme telle par le service sur le plan « ne varietur » joint à la décision (art. 8, al. 4, du règlement).
+2 Ne sont pas compris dans la surface utile :
 a) les cuisines;
 b) les sanitaires;
-c) les vestiaires et halls d’entrée, pour autant qu’il s’agisse de locaux séparés ou d’installations fixes figurant sur le plan;
+c) les vestiaires et halls d'entrée, pour autant qu'il s'agisse de locaux séparés ou d'installations fixes figurant sur le plan;
 d) les comptoirs et les zones affectés au service;
 e) les escaliers;
-f) les zones de sécurité à proximité des portes d’accès, des sorties de secours et des escaliers;
-g) les colonnes, piliers ou autres obstacles fixes permanents.
+f) les zones de sécurité à proximité des portes d'accès, des sorties de secours et des escaliers;
+g) les colonnes, piliers ou autres obstacles fixes permanents;
+h) les terrasses.
 Art. 39 Enseignes et risques de confusion
 1 Les enseignes de nature à créer une confusion quant à la catégorie à laquelle appartient un établissement sont interdites (art. 32, al. 3, de la loi).
 2 L’appellation « club privé » ne peut en aucun cas être utilisée pour désigner un établissement à caractère public au sens de l’article 26 du règlement.
@@ -308,12 +314,12 @@ L'exploitant est tenu d'annoncer par écrit au service toute modification des st
 [Art. 45, 46, 47, 48] (19)
 
 Titre III Hébergement
+
 Chapitre I Obligations du propriétaire
 Art. 49 Renvoi
 Le propriétaire est soumis aux obligations prévues par les articles 29 et 30 du présent règlement.
 
 Chapitre II Obligations de l’exploitant
-
 Art. 50 Renvoi
 L’exploitant est soumis aux obligations prévues aux articles 31 à 34, 35, alinéa 2, 36 et 37 du présent règlement.
 Art. 51 Bulletins d’arrivée et livre de police
@@ -343,20 +349,20 @@ Art. 55(23)
 
 Titre V Emoluments et taxes
 Chapitre I Emoluments
-Art. 56(28) Montant
+Art. 56(32) Montant
 Les autorités mentionnées à l'article 1 du présent règlement sont habilitées, dans les limites de leurs compétences, à percevoir les émoluments suivants (art. 76 de la loi) :
 a) autorisation d'exploiter :
 1° buvettes temporaires
 
-50 F
+51 F
 
 2° autres établissements
 
-250 F
+257 F
 
 b) accord de principe de création
 
-120 F
+123 F
 
 c) autorisation de prolongation de l'horaire d'exploitation :
 1° ponctuelles
@@ -365,7 +371,7 @@ c) autorisation de prolongation de l'horaire d'exploitation :
 
 2° autres
 
-100 F
+42 F
 
 d) autorisation de danse :
 1° ponctuelles pour un soir
@@ -374,7 +380,7 @@ d) autorisation de danse :
 
 2° autres
 
-100 F
+102 F
 
 e) autorisation d'animation et de présentation de spectacles :
 1° ponctuelles pour un soir
@@ -383,21 +389,21 @@ e) autorisation d'animation et de présentation de spectacles :
 
 2° autres
 
-100 F
+102 F
 
 f) certificat de capacité
 
-300 F
+308 F
 
 Chapitre II Taxes
 Art. 57 Montant
-1 Le service est habilité à percevoir les taxes suivantes (art. 79 de la loi) : (29)
-a) établissements voués à la restauration et au débit de boissons : (19)
+1 Le service est habilité à percevoir les taxes suivantes (art. 79 de la loi) :
+a) établissements voués à la restauration et au débit de boissons :
 Etablissements dont la surface utile
-est:
+est :
 
-inférieure à 50
-m2
+inférieure à
+50 m2
 
 comprise entre
 50
@@ -417,139 +423,148 @@ m2
 
 A Cafés-restaurants
 
-800 F
+890 F
 
-1000 F
+1120 F
 
-1200 F
+1340 F
 
-1600 F
+1790 F
 
-2000 F
+2240 F
 
-2400 F
+2690 F
 
 B Cantines
 
-200 F
+220 F
 
-300 F
+330 F
 
-400 F
+440 F
 
-600 F
+670 F
 
-800 F
+890 F
 
-1000 F
+1120 F
 
 C Cercles
 
-400 F
+440 F
 
-500 F
+560 F
 
-600 F
+670 F
 
-800 F
+890 F
 
-1000 F
+1120 F
 
-1200 F
+1340 F
 
 D Clubs sportifs
 
-800 F
+890 F
 
-1000 F
+1120 F
 
-1200 F
+1340 F
 
-1600 F
+1790 F
 
-2000 F
+2240 F
 
-2400 F
+2690 F
 
-F Dancings (21)
+F Dancings
 
-1200 F
+1330 F
 
-1600 F
+1780 F
 
-2000 F
+2230 F
 
-2400 F
+2670 F
 
-2800 F
+3120 F
 
-3200 F
+3570 F
 
-G Cabarets-dancings(21)
+G Cabarets-dancings
 
-1200 F
+1330 F
 
-1600 F
+1780 F
 
-2000 F
+2230 F
 
-2400 F
+2670 F
 
-2800 F
+3120 F
 
-3200 F
+3570 F
 
 H Buvettes permanentes
 
-400 F
+440 F
 
-500 F
+560 F
 
-600 F
+670 F
 
-800 F
+890 F
 
-1000 F
+1120 F
 
-1200 F
+1340 F
 
-b) établissements voués à l’hébergement : (4)
-Etablissements dont la capacité d’hébergement est : inférieure à 30 pers. comprise entre 30 et 99 personnes comprise entre 100 et 300 personnes supérieure à 300 personnes
+b) établissements voués à l'hébergement :
+Etablissements dont la capacité d’hébergement
+est :
+
+inférieure à 30 personnes
+
+comprise entre 30 et
+99 personnes
+
+comprise entre 100 et 300 personnes supérieure à 300 personnes
+
 K
 
 Hôtels
 
-400 F
+520 F
 
-600 F
+780 F
 
-800 F
+1050 F
 
-1000 F
+1310 F
 
 L
 
 Résidences
 
-400 F
+520 F
 
-600 F
+780 F
 
-800 F
+1050 F
 
-1000 F
+1310 F
 
 P
 
 Campings
 
-200 F
+260 F
 
-300 F
+390 F
 
-400 F
+520 F
 
-500 F
+650 F (32)
 
 2 (19)
 3 Les exploitants de cafés-restaurants et de dancings sont tenus d'adresser au service leur tarif des consommations avant le 1 er mars de chaque année. En cas d'ouverture d'un nouvel
@@ -651,9 +666,11 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 
 10.03.2010
 18.05.2010
+03.11.2010
 
 01.06.2010
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : 43/2
@@ -694,3 +711,4 @@ a. : 20/1b-c, 20/1e (d.: 20/1d >> 20/1b),
 a. : 1/3
 30. n.t. : 14, 16
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+32. n.t. : 31/1, 38, 56, 57/1
