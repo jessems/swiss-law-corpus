@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/170305/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/170306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -23,11 +23,8 @@ vu l’article 62 de la loi sur le notariat, du 25 novembre 1988 (ci-après : la
 arrête :
 
 Chapitre I(9) Dispositions générales
-Art. 1 (9) Délégation de compétences
-Conformément à l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, et sur délégation du Conseil d’Etat, le
-département de la sécurité, de la police et de l’environnement(12) (ci-après : département) est compétent pour :
-a) nommer les notaires ou refuser leur nomination (art. 38, 39, 42 et 44 de la loi); (10)
-b) désigner un notaire en tant que gardien des minutes (art. 4 et 29 de la loi).
+Art. 1 (13) Compétence
+Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 
 Chapitre IA(9) Actes notariés, minutes et répertoires
 Art. 1A (9) Modalités de l’instrumentation
@@ -81,7 +78,7 @@ Art. 10 Epreuve de droit notarial (7)
 2 Elle est passée devant une sous-commission formée de 2 notaires au moins.
 3 Le maximum est 6. L’épreuve est réussie si la note obtenue est au moins de 4.
 4 En cas de note égale ou supérieure à 5, l’épreuve est définitivement acquise.
-5 Le candidat peut demander à passer l’épreuve dès qu’il a accompli deux ans de stage.
+5 Le candidat peut demander à passer l’épreuve dès qu’il a accompli 2 ans de stage.
 6 Si le candidat échoue à 3 reprises, il ne peut se présenter à nouveau.
 7 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté,
 l’établissement arbitraire d’un fait étant assimilé à une violation du droit. (5)
@@ -91,9 +88,9 @@ Art. 11(4) Epreuves orales
 a) droit de la famille, droit des successions et droit international privé suisse;
 b) droit immobilier et droit des obligations;
 c) droit de l'entreprise et droit fiscal;
-
 d) droit genevois dans les matières concernant le notariat. (7)
 Art. 12(4) Epreuves écrites
+
 1 Les épreuves écrites sont au nombre de 4, dont 3 consistent dans la rédaction d’un acte notarié, à laquelle peuvent s’ajouter des questions ponctuelles.
 2 Elles portent sur les branches suivantes :
 a) droit civil (sauf droits réels);
@@ -208,10 +205,12 @@ Entrée en vigueur
 18.08.2009
 10.03.2010
 18.05.2010
+03.11.2010
 
 01.08.2009
 01.06.2010
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -233,3 +232,4 @@ n.t. : 14
 10. n.t. : 1/a
 11. n.t. : 8, 9/1
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 5)
+13. n.t. : 1
