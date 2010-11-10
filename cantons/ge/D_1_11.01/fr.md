@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2007-01-18"
-source: "https://www.lexfind.ch/tolv/178652/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/178653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 31 mai 2006
 (Entrée en vigueur : 8 juin 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (1) Application
-La loi sur les indemnités et les aides financières, du 15 décembre 2005 (ci‑après : loi), ne s'applique qu'aux indemnités et aux aides financières de fonctionnement. Les subventions
+La loi sur les indemnités et les aides financières, du 15 décembre 2005 (ci‑après : la loi), ne s'applique qu'aux indemnités et aux aides financières de fonctionnement. Les subventions
 d'investissement sont soumises à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, et au règlement sur les investissements, du 22 novembre
 2006.
 Art. 2 Définitions
@@ -38,13 +38,13 @@ Art. 3 Exceptions au champ d’application
 1 Dans les cas visés à l’article 4, lettres b, i, k et n, de la loi, le Conseil d’Etat décide des exceptions au champ d’application de la loi.
 2 Les départements compétents soumettent chaque cas concerné par l’alinéa 1 au Conseil d’Etat.
 Art. 4 Etendue de la base légale ou de l'arrêté
-Doivent faire l'objet d'une base légale formelle ou d'un arrêté, au sens des articles 5, alinéa 2, 6, alinéas 1 et 10, de la loi, les indemnités et les aides financières :
+Doivent faire l'objet d'une base légale formelle ou d'un arrêté, au sens des articles 5, alinéa 2, 6, alinéa 1, et 10 de la loi, les indemnités et les aides financières :
 a) nouvelles;
 b) arrivées à échéance et qui doivent être renouvelées;
 c) octroyées sur la base d'une seule inscription au budget;
 d) fondées sur une loi dont le contenu n'est pas conforme à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
-Art. 5 Contenu de la base légale ou de l'arrêté
-1 La base légale ou l'arrêté doivent contenir :
+Art. 5 Contenu de la base légale, de l’arrêté ou de la décision (2)
+1 La base légale, l’arrêté ou la décision doivent contenir : (2)
 a) la désignation du ou des bénéficiaires;
 b) le but visé par l'octroi d'une indemnité ou d'une aide financière;
 c) la nature ou la catégorie (indemnité ou aide financière) concernée;
@@ -102,7 +102,7 @@ Art. 11 Aides financières uniques égales ou inférieures à 200 000 F
 1 Les aides financières égales ou inférieures à 200 000 F doivent faire l'objet :
 a) d'un arrêté du Conseil d'Etat;
 b) d'un contrat de droit public ou d'une décision.
-2 L'arrêté du Conseil d'Etat contient les indications prévues à l'article 5 du présent règlement.
+2 L’arrêté du Conseil d’Etat ou la décision du département dans les cas prévus par l’article 6, alinéa 3, de la loi contient les indications prévues à l’article 5 du présent règlement. (2)
 3 Sont réservées les dispositions non applicables, en totalité ou en partie, en raison de la nature, du montant de l'aide financière ou en vertu du principe de la proportionnalité.
 
 Chapitre III Compétences des départements
@@ -132,7 +132,9 @@ e) du contrat de droit public conclu ou de la décision notifiée ainsi que de l
 f) de toutes les indemnités et aides financières de fonctionnement ou d'investissement obtenues des différents départements;
 g) de la date du dernier examen périodique effectué;
 h) de la date du prochain examen périodique planifié.
-4 Chaque département est tenu de communiquer au département des finances tous les renseignements nécessaires à l'établissement et à la mise à jour de l'inventaire.
+4 Chaque département est tenu de communiquer au département des finances tous les renseignements nécessaires à l’établissement et à la mise à jour de l’inventaire. Les
+départements communiquent également au département des finances les décisions prises en application de l’article 6, alinéa 3, de la loi. Le département des finances fixe par directive
+la forme que doivent prendre ces communications. (2)
 5 Le Conseil d'Etat adopte l'inventaire, y compris ses modifications, après le vote du budget et avant le vote des comptes.
 6 Après son adoption par le Conseil d'Etat, l'inventaire est publié dans la Feuille d'avis officielle et sur le site Internet de l'Etat de Genève.
 
@@ -150,7 +152,7 @@ des examens.
 etc.). Ces documents sont standardisés et adaptés au montant de l'indemnité ou de l'aide financière, en vertu du principe de proportionnalité.
 4 Le département des finances assure la formation des personnes impliquées dans le processus d'examen.
 Art. 16 Propositions et rapport destinés au Conseil d'Etat
-1 Le département des finances présente chaque année au Conseil d'Etat, sur la base de l'inventaire, un plan actualisé des examens portant sur quatre ans et indiquant la liste des
+1 Le département des finances présente chaque année au Conseil d'Etat, sur la base de l'inventaire, un plan actualisé des examens portant sur 4 ans et indiquant la liste des
 indemnités et des aides financières à examiner.
 2 Il présente au Conseil d'Etat un rapport annuel consolidé, à destination du Grand Conseil, sur les examens effectués et ses propositions de mesures.
 
@@ -187,8 +189,11 @@ Entrée en vigueur
 08.06.2006
 
 10.01.2007
+03.11.2010
 
 18.01.2007
+11.11.2010
 
 Modifications :
 1. n.t. : 1, 5/e, 9/2
+2. n.t. : 5 (note), 5/1 phr. 1, 11/2, 13/4
