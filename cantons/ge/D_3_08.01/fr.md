@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2010-01-21"
-source: "https://www.lexfind.ch/tolv/179647/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/179648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -60,12 +60,8 @@ Art. 7 Prélèvements de marchandises
 les branches suivantes, ils doivent être estimés en règle générale comme suit :
 a) boulangers et pâtissiers
 
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 13 ans
 Par an
 
 3 000 F
@@ -91,12 +87,8 @@ ajoutés à ces montants. Si l'exploitation sert aussi des repas, les normes pou
 2° Lorsque d’autres denrées alimentaires sont également vendues dans une mesure étendue, les normes pour détaillants en denrées alimentaires sont applicables.
 b) détaillants en denrées alimentaires
 
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 13 ans
 Par an
 
 5 280 F
@@ -119,12 +111,8 @@ Par mois
 
 1° Pour chaque fumeur, 1 500 à 2 200 F par an pour tabacs, cigares et cigarettes sont ajoutés à ces montants.
 2° En cas d’assortiment moins étendu, les déductions suivantes sont admises (par an) :
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 13 ans
 Légumes frais
 
 300 F
@@ -157,12 +145,8 @@ Viande et charcuterie
 
 c) laitiers
 
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 13 ans
 Par an
 
 2 460 F
@@ -184,12 +168,8 @@ Par mois
 150 F
 
 1° En cas d’assortiment plus étendu, les suppléments suivants sont pris en considération (par an) :
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 13 ans
 Légumes frais
 
 300 F
@@ -227,9 +207,8 @@ d) bouchers
 Adultes
 
 Enfants
-plus de 6 ans plus de 13 ans
-plus de 3 ans jusqu’à 13 ans jusqu’à 18 ans
-jusqu’à 6 ans
+plus de 6 ans plus de 13 ans jusqu’à 18 ans
+plus de 3 ans jusqu’à 6 ans jusqu’à 13 ans
 
 Par an
 
@@ -253,12 +232,8 @@ Par mois
 
 e) restaurateurs et hôteliers
 
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 13 ans
 Par an
 
 6 480 F
@@ -293,15 +268,7 @@ Art. 9 Part privée aux frais de chauffage, éclairage, nettoyage, communication
 Pour les frais de chauffage, courant électrique, gaz, matériel de nettoyage, lessive, articles de ménage, raccordement à des moyens de communication modernes, radio et télévision,
 les montants suivants sont ordinairement pris en compte comme part privée aux frais généraux, si tous les frais de ce genre concernant le ménage privé ont été portés au débit de
 l’exploitation :
-Ménage
-avec 1 adulte
-
-Supplément
-par adulte en plus
-
-Supplément
-par enfant
-
+Ménage avec 1 adulte Supplément par adulte en plus Supplément par enfant
 Par an
 
 3 540 F
@@ -325,9 +292,8 @@ Art. 11 Déduction des salaires en nature des employés
 Les prestations en nature (nourriture, logement) accordées au personnel de l’entreprise doivent être débitées dans les comptes de l’entreprise à leur prix de revient, et non pas aux taux
 à forfait valables pour les employés. Si le prix de revient n’est pas connu et s’il n’est pas non plus déterminé sur la base d’un « compte de ménage », les montants suivants sont
 ordinairement déductibles pour la nourriture, par personne :
-Dans les hôtels Dans les autres
+Dans les hôtels Dans les autres exploitations
 et restaurants
-exploitations
 Par jour
 
 16 F
@@ -350,12 +316,7 @@ Sous-section 2 Prélèvements en nature et parts privées aux frais généraux d
 Art. 12 Prélèvements en nature
 1 Les montants indiqués ci-dessous représentent la valeur des denrées alimentaires de l’exploitant, de sa famille et des employés provenant de l’exploitation (auto-approvisionnement).
 Pour les employés de l’exploitation, leurs parts sont déduites au titre de salaire en nature, conformément à l’article 17.
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans
-jusqu’à 6 ans jusqu’à 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans jusqu’à 13 ans plus de 13 ans jusqu’à 18 ans
 En règle générale
 
 960 F
@@ -386,7 +347,9 @@ Avec lait, sans viande
 
 455 F
 
-Exploitation sans animaux 240 F
+Exploitation sans animaux
+
+240 F
 
 60 F
 
@@ -403,9 +366,8 @@ Pour les frais de chauffage, courant électrique, gaz, matériel de nettoyage, l
 les montants suivants sont ordinairement pris en compte, par an, comme part privée aux frais généraux, si tous les frais de ce genre concernant le ménage privé ont été inscrits au
 débit de l’exploitation :
 Ménage
-Supplément
-Supplément
-avec 1 adulte par adulte en plus par enfant
+Supplément par adulte en plus Supplément par enfant
+avec 1 adulte
 Conditions favorables (selon l’article 9)
 
 3 540 F
@@ -436,17 +398,7 @@ Art. 16 Salaires en nature (pension et logement) pour employés agricoles
 1 Les salaires en nature des employés agricoles sont estimés de la manière suivante :
 a) pension
 
-Adultes
-
-Déjeuner
-
-Dîner
-
-Souper
-
-Pension
-complète
-
+Adultes Déjeuner Dîner Souper Pension complète
 jour
 
 3,50 F
@@ -467,25 +419,15 @@ mois
 
 645 F
 
-an
-
-1 260 F
-
-3 600 F
-
-2 880 F
+1 260 F 3 600 F 2 880 F
 
 7 740 F
 
+an
+
 b) logement
 
-Adultes
-
-Logement
-
-Pension
-et logement
-
+Adultes Logement Pension et logement
 jour
 
 11,50 F
@@ -512,11 +454,9 @@ Art. 17 Déduction du salaire en nature chez l’employeur
 1 La déduction du salaire payé en nature par l'employeur se détermine de la manière suivante (prix de revient) :
 En règle générale
 
-Si la valeur locative
-des locaux occupés
-par le personnel
-est ajoutée au revenu
-de l’exploitant
+Si la valeur locative des locaux
+occupés par le personnel
+est ajoutée au revenu de l’exploitant
 
 par jour
 
@@ -546,55 +486,28 @@ ci-après, par personne :
 Adultes
 jour
 Déjeuner
-
-3,50 F
+Dîner
+Souper
 
 mois
 
 an
-105 F
 
-1 260 F
-
-Dîner
-
-10 F
-
-300 F
-
-3 600 F
-
-Souper
-
-8F
-
-240 F
-
-2 880 F
+3,50 F 105 F 1 260 F
+10 F 300 F 3 600 F
+8 F 240 F 2 880 F
 
 Pension complète
 
-21,50 F
-
-645 F
-
-7 740 F
+21,50 F 645 F 7 740 F
 
 Logement (chambre)
 
-11,50 F
-
-345 F
-
-4 140 F
-
-33 F
-
-990 F
-
-11 880 F
+11,50 F 345 F 4 140 F
 
 Pension complète avec logement
+
+33 F 990 F 11 880 F
 
 Enfants
 jusqu’à 6 ans
@@ -605,21 +518,15 @@ jusqu’à 13 ans
 plus de 13 ans
 jusqu’à 18 ans
 
-jour
-
-mois
+jour mois
 
 an
 
-jour
-
-mois
+jour mois
 
 an
 
-jour
-
-mois
+jour mois
 
 an
 
@@ -640,8 +547,6 @@ F
 F
 
 F
-
-Déjeuner
 
 1
 
@@ -653,9 +558,7 @@ Déjeuner
 
 45
 
-540
-
-2,50
+540 2,50
 
 25
 
@@ -669,17 +572,7 @@ Dîner
 
 900
 
-5
-
-150
-
-1 800
-
-7,50
-
-225
-
-2 700
+5 150 1 800 7,50 225 2 700
 
 Souper
 
@@ -689,77 +582,30 @@ Souper
 
 720
 
-4
+4 120 1 440
 
-120
+6 180 2 160
 
-1 440
+5,50 165 1 980 10,50 315 3 780
 
-6
+16 480 5 760
 
-180
-
-2 160
+Déjeuner
 
 Pension complète
-
-5,50
-
-165
-
-1 980
-
-10,50
-
-315
-
-3 780
-
-16
-
-480
-
-5 760
-
 Logement (chambre)
 
 3
 
-90
+90 1 080
 
-1 080
+6 180 2 160
 
-6
+9 270 3 240
 
-180
+Pension complète avec logement 8,50 255 3 060 16,50 495 5 940
 
-2 160
-
-9
-
-270
-
-3 240
-
-8,50
-
-255
-
-3 060
-
-16,50
-
-495
-
-5 940
-
-25
-
-750
-
-9 000
-
-Pension complète avec logement
+25 750 9 000
 
 2 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge du blanchissage et de l'entretien, il convient d’ajouter 80 F par mois,
 respectivement 960 F par an.
@@ -789,8 +635,8 @@ Art. 20 Déduction forfaitaire
 1 Au lieu du montant effectif des frais et primes ainsi que des investissements destinés à économiser l’énergie et à ménager l’environnement, qui sont assimilés aux frais d’entretien, le
 contribuable peut, pour son propre logement, faire valoir une déduction forfaitaire.
 2 Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, LIPP, est la suivante :
-a) 7%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans;
-b) 17,5%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans.
+a) 10%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans;
+b) 20%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans. (1)
 Art. 21 Liberté de choisir du contribuable
 Le contribuable peut choisir entre la déduction des frais effectifs et la déduction forfaitaire lors de chaque période fiscale et pour chaque immeuble qu’il occupe à titre privé.
 
@@ -818,18 +664,27 @@ la demande, une contribution ecclésiastique, du 7 juillet 1945, est considéré
 Section 3 Déduction pour charges de famille
 (art. 39 LIPP)
 Art. 24 Détermination des charges de famille
-
 1 Le revenu au sens de l’article 39, alinéa 2, lettres b et c, LIPP s’entend de l’ensemble des revenus bruts, prestations et avantages, qu’ils soient uniques ou périodiques, en espèces ou
 en nature, exonérés ou non, et quelle qu’en soit l’origine, dont bénéficie la personne considérée.
 2 Il comprend notamment le revenu découlant d’une activité lucrative, les prestations d’assurances sociales, les allocations d’études, les subsides, les prestations d’assistance, ainsi
 que le rendement de la fortune mobilière et immobilière.
 
 Chapitre III Impôt sur la fortune
-Art. 25 Taux de capitalisation servant à l’estimation des immeubles locatifs – Principes (art. 50, lettre a, LIPP)
+Art. 25 Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP) (2)
+Principes(2)
 1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article 50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur
+
 le marché immobilier entre le 1er janvier de l’année précédant l’année fiscale et le 30 juin de l’année fiscale.
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office financier du logement.
+Année fiscale 2010
+
+3 Pour l'année fiscale 2010, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 4,96% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+b) 6,29% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+c) 7,00% pour les immeubles HBM, HLM, HCM et HM;
+d) 4,86% pour les immeubles commerciaux et autres immeubles locatifs situés dans les zones d'affectation du sol 1 et 2;
+e) 6,36% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (2)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 26 Clause abrogatoire
@@ -851,10 +706,20 @@ D 3 08.01
 
 R d’application de la loi sur l’imposition des personnes physiques
 
-Modification : néant
-
 Date d'adoption
-13.01.2010
 
 Entrée en vigueur
+
+13.01.2010
+
 21.01.2010
+
+03.11.2010
+03.11.2010
+
+11.11.2010
+11.11.2010
+
+Modifications :
+1. n.t. : 20/2
+2. n. : 25/1 (sous-note), 25/3; n.t. : 25 (note)
