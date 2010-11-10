@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.06"
 title: "Règlement fixant le tarif des émoluments du service de la mensuration officielle"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177128/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/177129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31573"
 format: "pdf"
 ---
@@ -132,8 +132,9 @@ séparée de ce service.
 Art. 10 Exonération
 1 Aucun émolument n’est perçu :
 a) lorsque les frais de l’opération sont à la charge de l’Etat de Genève;
-b) lorsque les frais de l’opération, reconnue d’intérêt public par le Conseil d’Etat, sont à la charge d’une commune du canton de Genève.
+b) lorsque les frais de l’opération, reconnue d’intérêt public par le Conseil d’Etat ou le département chargé de la surveillance des communes, sont à la charge d’une commune du
 
+canton de Genève.(3)
 2 La justification de l’exonération doit figurer dans l’acte déposé au registre foncier ou y être annexée.
 Art. 11 Emolument complémentaire
 Il est perçu un émolument complémentaire, par catégorie d'employé et par heure, lorsqu'un dossier de mutation doit faire l'objet d'un travail supplémentaire de vérification, compte tenu
@@ -176,10 +177,13 @@ Entrée en vigueur
 
 11.11.2008
 18.05.2010
+03.11.2010
 
 11.11.2008
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 1/3, 9, 12)
 2. n.t. : rectification selon 7C/1, B 2 05 (12)
+3. n.t. : 10/1b
