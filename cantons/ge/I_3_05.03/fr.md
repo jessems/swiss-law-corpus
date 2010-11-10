@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172700/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/172701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -152,23 +152,23 @@ d) du règlement relatif à l’organisation de tirs aux armes à feu, à air co
 2 Sont en outre réservées les prescriptions de police concernant les manifestations organisées sur la voie publique.
 
 Chapitre V Emoluments
-Art. 27(10) Montant
+Art. 27(18) Montant
 Les autorités mentionnées à l'article 1 du présent règlement sont habilitées, dans les limites de leurs compétences, à percevoir les émoluments suivants (art. 36 de la loi) :
 a) autorisation d'exploiter un salon de jeux
 
-350 F
+364 F
 
 b) autorisation d'organiser un spectacle ou un divertissement
 
-75 à 350 F
+78 à 364 F
 
 c) autorisation de prolongation de l'horaire d'exploitation des salles de théâtre, d'opéra, de concert et de cinéma
 
-30 à 60 F
+31 à 62 F
 
 d) autorisation d'abaissement de l'âge d'admission aux bals ou au cinéma
 
-200 F (13)
+206 F
 
 Chapitre VI(12) Dispositions finales et transitoires
 Art. 28(12) Clause abrogatoire
@@ -177,7 +177,6 @@ a) le règlement concernant les spectacles et les divertissements, ainsi que la 
 b) le règlement concernant les salles de spectacle ou de réunion et, d’une manière générale, tous les grands établissements publics, du 23 novembre 1945;
 c) le règlement d’application des dispositions fédérales sur le cinéma, du 25 janvier 1963.
 Art. 29(12) Entrée en vigueur
-
 Le présent règlement entre en vigueur le 1 er septembre 1993.
 
 RSG
@@ -229,12 +228,14 @@ R concernant les spectacles et divertissements
 22.07.2009
 07.10.2009
 18.05.2010
+03.11.2010
 
 18.12.2007
 11.11.2008
 30.07.2009
 31.10.2009
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : 16/2-3
@@ -257,3 +258,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 15. n.t. : 12/3
 16. a. : 12/2, 12/3
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
+18. n.t. : 27
