@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/175380/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/175381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -26,14 +26,9 @@ arrête :
 Chapitre I Nomination
 Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
-Art. 1A (9) Délégation de compétences
-Conformément à l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993, et sur délégation du Conseil d'Etat, le
-département de la sécurité, de la police et de l’environnement(11) (ci-après : département) est compétent pour :
-a) nommer, parmi les candidats qui ont réussi l'examen, celui ou ceux qui lui paraissent les plus aptes à assumer la fonction d'huissier (art. 144 de la loi);
-b) refuser des nominations (art. 144 de la loi);
-c) prononcer la suspension pour un an au plus ou la destitution d'un huissier judiciaire, sur préavis de la commission de surveillance (art. 149D, al. 2, de la loi);
-d) prononcer une amende (art. 149D, al. 3, de la loi);
-e) agréer le dépôt d'une garantie de 10 000 F (art. 147, al. 2, de la loi).
+Art. 1A (12) Compétence
+Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer les articles 144 à 149F de la loi et le présent
+règlement.
 Art. 2 (8) Vacance
 En cas de vacance, une inscription est ouverte pendant 15 jours au moins, au département; elle est annoncée par la voie de la Feuille d’avis officielle.
 Art. 3 Inscription
@@ -90,11 +85,11 @@ acception de personne, sous réserve des prohibitions pour cause de parenté pr�
 2 Ils ont cependant le droit d’exiger le paiement préalable de leurs émoluments et déboursés, conformément au tarif.
 Art. 13 Secret de fonction
 1 Les huissiers sont tenus d’observer le secret dans tous les actes de leur ministère, notamment lorsqu’il s’agit de mesures provisionnelles.
-
 2 Il leur est interdit de donner connaissance, directement ou indirectement, à la partie contre laquelle ils sont chargés d’instrumenter, des mesures requises contre elle avant leur
 exécution.
 Art. 14 Légitimation
 Toutes les fois qu’ils exécutent les actes de leur ministère, les huissiers doivent, sur demande, exhiber leur carte de légitimation avant de commencer leur mission.
+
 Art. 15(3) Ventes aux enchères
 En matière de ventes volontaires aux enchères publiques, les obligations des huissiers judiciaires sont déterminées par la loi sur les ventes volontaires aux enchères publiques, du 24
 juin 1983, et par le règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques, du 19 octobre 1983.
@@ -162,10 +157,12 @@ Entrée en vigueur
 18.08.2009
 10.03.2010
 18.05.2010
+03.11.2010
 
 01.08.2009
 01.06.2010
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : 1
@@ -181,3 +178,4 @@ a. : 4
 9. n.t. : 1A
 10. n. : 10/4; n.t. : 10/1
 11. n.t. : rectification selon 7C/1, B 2 05 (1A, 10/2)
+12. n.t. : 1A
