@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173564/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/173566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ du 21 décembre 1988
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 13 et 24 de la loi sur le domaine public, du 24 juin 1961; (2)
-vu les articles 2, 56 et 96 de la loi sur les routes, du 28 avril 1967, (2)
+vu les articles 2, 56 et 96 de la loi sur les routes, du 28 avril 1967; (2)
+vu l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, (9)
 arrête :
 
 Chapitre I Dispositions générales
@@ -73,6 +74,10 @@ Art. 9 Installations occasionnelles
 1 Les permissions pour les installations occasionnelles ponctuelles doivent faire l’objet d’une requête 5 jours au moins avant le début de la date prévue pour l’installation. Elles sont
 octroyées pour une courte durée.(2)
 2 Elles font l’objet d’une taxe fixe qui doit être payée avant l’utilisation de la permission.
+Art. 9A (9) Désaffectation
+Avec l’accord du département des constructions et des technologies de l’information, le département chargé de la surveillance des communes est compétent pour approuver la
+désaffectation du domaine public communal, lorsqu’il s’agit d’une situation visée par l’article 11, alinéa 2, de la loi sur le domaine public, du 24 juin 1961, et qu’une délibération du
+Conseil municipal y relative a été approuvée.
 
 Chapitre II Utilisation du domaine public(2)
 Section 1 Saillies, enseignes, panneaux et banderoles
@@ -88,7 +93,6 @@ Art. 18 Mesures de sécurité
 L’autorité compétente peut limiter les dimensions des soupiraux, des sacs d’eaux pluviales et des descentes diverses d’immeubles empiétant sur le domaine public et imposer, lors de
 leur établissement, l’observation de certaines précautions concernant la sécurité publique. La partie extrême de leur construction ne peut dépasser, en aucun cas, 0,80 m à partir de la
 limite de propriété définie à l’article 10.
-
 Art. 19 Etablissement et entretien
 L’établissement, l’entretien et la suppression des soupiraux, des sacs d’eaux pluviales, des descentes et de leurs encadrements sont à la charge du propriétaire.
 Art. 20 Modification des trottoirs
@@ -159,12 +163,12 @@ Art. 37 Prérogatives des services
 1 Le propriétaire qui construit à front de rue autorise implicitement les services publics à poser contre la face de son immeuble les plaques indicatrices et toutes fixations destinées à
 supporter des installations aériennes de services publics.
 2 La pose de ces divers objets est faite après entente avec le propriétaire.
+
 Art. 38 Mesures de sécurité
 Toute personne qui a obtenu la permission d’exécuter des travaux ou de faire des dépôts sur ou sous le domaine public doit placer un écriteau visible indiquant le nom et l’adresse de
 l’entrepreneur chargé de l’exécution des travaux et responsable, à ce titre, de l’observation des règlements de police et de voirie.
 Art. 39 Canalisations souterraines
 1 Le bénéficiaire de la permission doit s’informer auprès des services publics de la situation exacte des canalisations souterraines.
-
 2 Il demeure responsable des dégâts causés aux canalisations publiques ou privées.
 Art. 40 Eclairage et moyens de protection
 Les chantiers doivent être signalés, éclairés et clôturés conformément aux dispositions de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979, et aux instructions
@@ -241,11 +245,11 @@ le directeur de l’aménagement du département de l’intérieur et de la mobi
 principaux utilisateurs, publics ou privés, du sous-sol incorporé au domaine public. Cette commission délivre les attestations de demande de coordination.
 5 Une charte, signée par l’ensemble des partenaires, fixe les engagements réciproques et règle le fonctionnement de l’OGETA.
 Art. 51 Panneaux clôturés
+
 1 Dans tous les cas où les circonstances l’imposent, l’autorité compétente exige que l’emplacement soit clôturé au moyen de panneaux pleins ayant au minimum 2,50 m de hauteur.
 2 Sur ces clôtures, l’emploi des procédés de réclame est régi par la loi sur les procédés de réclame, du 9 juin 2000 et ses dispositions d’exécution. (3)
 Art. 52 Remise en état
 1 A la fin de l’occupation, l’emplacement doit être rendu par le requérant en parfait état.
-
 2 Dans le cas contraire, les travaux de remise en état lui sont facturés.
 Art. 53 Remblayage
 Le remblayage des fouilles et la réfection des revêtements sont effectués par les soins et aux frais du requérant, sous le contrôle et conformément aux prescriptions de l’autorité
@@ -316,12 +320,14 @@ Entrée en vigueur
 30.05.2006
 11.11.2008
 18.05.2010
+03.11.2010
 
 15.11.2001
 15.09.2005
 30.05.2006
 11.11.2008
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -336,3 +342,4 @@ a. : 2, 12-17
 6. n.t. : rectification selon 7C/1, B 2 05 (1, 7, 32, 40, 48, 49, 50, 56, 57)
 7. n.t. : rectification selon 7C/1, B 2 05 (49B/1, 49C/1, 49C/2)
 8. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/5, 32/1, 40, 50/2)
+9. n. : 3°cons., 9A
