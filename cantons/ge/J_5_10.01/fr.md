@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178169/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/178170/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -65,15 +65,16 @@ a) les statuts de la caisse;
 b) la liste de ses représentants;
 c) la liste contenant nom, prénom, raison sociale et adresse des employeurs et personnes exerçant une activité indépendante qu’elle regroupe;
 d) l’indication du nombre des salariés occupés par chaque employeur mentionné à la lettre c.
-2 Le Conseil d’Etat statue par écrit dans les trois mois dès la réception de la demande complète.
+2 Le département de la solidarité et de l’emploi (ci-après : département) statue par écrit dans les 3 mois dès la réception de la demande complète. (2)
 Art. 6 Procédure d'autorisation pour une caisse d'allocations familiales privée gérée par une caisse de compensation AVS – Art. 14, al. 2, de la loi
-1 Ces caisses doivent s'annoncer par écrit auprès du fonds cantonal de compensation des allocations familiales et joindre l'attestation de l'office fédéral des assurances sociales
+1 Ces caisses doivent s'annoncer par écrit auprès du fonds cantonal de compensation des allocations familiales et joindre l'attestation de l'Office fédéral des assurances sociales
 autorisant la caisse de compensation concernée à gérer une caisse d'allocations familiales.
 2 L'annonce doit être effectuée au plus tard 3 mois avant le début de leur activité.
-3 Le fonds cantonal de compensation des allocations familiales transmet cette annonce au Conseil d'Etat qui délivre une autorisation valable tant que la caisse se conforme aux
-exigences de la loi et de ses dispositions d'exécution. Le fonds cantonal de compensation des allocations familiales est compétent pour vérifier le respect de ces conditions.
+3 Le fonds cantonal de compensation des allocations familiales transmet cette annonce au département qui délivre une autorisation valable tant que la caisse se conforme aux
+exigences de la loi et de ses dispositions d'exécution. Le fonds cantonal de compensation des allocations familiales est compétent pour vérifier le respect de ces conditions.(2)
 Art. 7 Devoir d'information des caisses d'allocations familiales privées – Art. 16 de la loi
-1 Les caisses portent sans délai à la connaissance du Conseil d’Etat toutes modifications des statuts et règlements, ainsi que tous les changements dans la liste de leurs représentants.
+1 Les caisses portent sans délai à la connaissance du département toutes les modifications des statuts et règlements, ainsi que tous les changements dans la liste de leurs
+représentants.(2)
 2 Les caisses privées au sens de l'article 14, alinéa 1, de la loi, lui remettent, dans le délai prévu à l’article 17, alinéa 3, de la loi, la liste de leurs affiliés et indiquent le nombre de
 salariés occupés par ces derniers.
 Art. 8 Organes de révision des caisses – Art. 17 de la loi
@@ -87,15 +88,15 @@ Art. 9 Organisation des caisses d’allocations familiales publiques – Art. 18
 La caisse cantonale genevoise de compensation, instituée par la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002, gère le service cantonal d'allocations
 familiales ainsi que la caisse d'allocations familiales des administrations et institutions cantonales et la caisse d'allocations familiales pour personnes sans activité qui sont rattachées
 administrativement au service cantonal d'allocations familiales.
-Art. 10 Approbation des comptes des caisses d’allocations familiales publiques – Art. 20 de la loi
-Les comptes des caisses d’allocations familiales publiques sont approuvés par le Conseil d’Etat.
+Art. 10(2) Approbation des comptes des caisses d’allocations familiales publiques – Art. 20 de la loi
+Les comptes des caisses d’allocations familiales publiques sont approuvés par le département.
 
 Chapitre V Tâches des caisses d'allocations familiales
 Art. 11 Tâches des caisses – Art. 21 et 31 de la loi
 Les caisses autorisées à pratiquer les allocations familiales dans le canton de Genève :
+
 a) tiennent une comptabilité conforme aux directives émises par le fonds cantonal de compensation des allocations familiales, lesquelles s'inspirent des prescriptions applicables
 dans le domaine de l'AVS;
-
 b) veillent à ce que toutes les contributions dues en vertu de la loi leur soient versées et opèrent à cet effet les contrôles nécessaires des employeurs selon les prescriptions
 applicables dans le domaine de l'AVS;
 c) décomptent les cotisations perçues auprès de leurs affiliés et les allocations versées aux bénéficiaires avec le fonds cantonal de compensation des allocations familiales,
@@ -194,8 +195,11 @@ Entrée en vigueur
 01.01.2009
 
 09.03.2009
+03.11.2010
 
 01.01.2009
+11.11.2010
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
+2. n.t. : 5/2, 6/3, 7/1, 10
