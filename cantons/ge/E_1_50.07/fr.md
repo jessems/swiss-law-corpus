@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.07"
 title: "Règlement fixant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/174283/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/174284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31316"
 format: "pdf"
 ---
@@ -36,20 +36,16 @@ Chapitre II Emoluments
 Art. 2 Propriété
 Il est perçu :
 a) pour toute inscription relative à la propriété, à l’exception des cas prévus aux lettres b à g :
-1° 3‰ du prix fixé dans l’acte, ou à défaut, de la valeur vénale qui peut être conférée à
-l’objet de l’acte, ou, sinon, de l’estimation fiscale, sans déduction des accessoires ou
+1° 3‰ du prix fixé dans l’acte, ou à défaut, de la valeur vénale qui peut être conférée à l’objet de l’acte, ou, sinon, de l’estimation fiscale, sans déduction des accessoires ou
 du mobilier,
-2° en cas d’échange, l’émolument est calculé sur la valeur totale des immeubles
-échangés,
-3° en cas d’acte portant sur une part, divise ou indivise, d’un immeuble, l’émolument est
-proportionnel à cette part,
+2° en cas d’échange, l’émolument est calculé sur la valeur totale des immeubles échangés,
+3° en cas d’acte portant sur une part, divise ou indivise, d’un immeuble, l’émolument est proportionnel à cette part,
 4° minimum pour une opération
 
 100 F
 
-b) pour une mutation successorale 0,5‰ de la valeur de l’immeuble énoncée dans l’acte ou,
-sinon, de l’estimation fiscale, sans déduction des accessoires ou du mobilier, minimum pour
-une opération
+b) pour une mutation successorale 0,5‰ de la valeur de l’immeuble énoncée dans l’acte ou, sinon, de l’estimation fiscale, sans déduction des accessoires ou du mobilier,
+minimum pour une opération
 
 100 F
 
@@ -71,15 +67,13 @@ e) pour une division, une réunion d’immeubles ou toute modification d’une p
 100 F
 
 f) pour l’immatriculation d’un droit distinct et permanent :
-1° de superficie : 3‰ de la valeur du droit (à défaut d’autre indication, cette valeur est
-égale à 20 fois la redevance annuelle); si un bâtiment est intégré dans le droit de
+1° de superficie : 3‰ de la valeur du droit (à défaut d’autre indication, cette valeur est égale à 20 fois la redevance annuelle); si un bâtiment est intégré dans le droit de
 superficie, l’émolument de l’article 2, lettre a, est ajouté selon la valeur du bâtiment,
 2° de concession ou de source ou autre
-g) pour la simple modification du nom ou de la raison sociale d’un propriétaire, sans qu’il se
-produise un transfert
 
 100 F
-20 F
+
+g) pour la simple modification du nom ou de la raison sociale d’un propriétaire, sans qu’il se produise un transfert
 
 Art. 3 Gages immobiliers
 Il est perçu :
@@ -90,8 +84,7 @@ a) pour l’inscription ou l’augmentation d’un gage immobilier radiation tot
 
 50 F
 
-b) en cas de modification du gage ou de la créance, quel que soit le nombre d’immeubles
-concernés :
+b) en cas de modification du gage ou de la créance, quel que soit le nombre d’immeubles concernés :
 1° extension,
 2° dégrèvement,
 3° postposition,
@@ -118,37 +111,31 @@ f) pour une répartition de gage opérée d’office
 
 100 F
 
+20 F
+
 g) pour toute inscription au registre des créanciers, par gage, radiation comprise
 
 20 F
 
 Art 4 Servitudes
 Il est perçu :
-a) pour l’inscription d’une servitude ou d’une charge foncière, radiation totale comprise
-
-150 F
-
+a) pour l’inscription d’une servitude ou d’une charge foncière, radiation totale comprise 150 F
 b) pour toute modification ou réinscription
 
 60 F
 
 Art. 5 Annotations et mentions
 Il est perçu :
-a) pour toute annotation ou mention, radiation totale comprise
-
-100 F
-
+a) pour toute annotation ou mention, radiation totale comprise 100 F
 b) pour une modification
 
 50 F
 
 Art. 6 Réunion parcellaire volontaire
-Il est perçu pour une réunion parcellaire volontaire, par immeuble concerné dans l’ancien état
+Il est perçu pour une réunion parcellaire volontaire, par immeuble concerné dans l’ancien état 200 F
+
 Art. 7 Extraits et consultation
 1 Il est perçu, droit de timbre compris :
-
-200 F
-
 a) pour un extrait des registres concernant la propriété ou l’absence de propriété
 
 20 F
@@ -169,8 +156,7 @@ e) pour la photocopie d’une pièce ou d’un croquis par page en format A4
 
 5F
 
-f) pour un extrait relatif aux droits et charges sur un immeuble non disponible sur ordinateur, par
-droit ou charge
+f) pour un extrait relatif aux droits et charges sur un immeuble non disponible sur ordinateur, par droit ou charge
 
 20 F
 
@@ -178,16 +164,13 @@ g) pour toute autre attestation
 
 20 F
 
-2 Pour la consultation du registre nécessitant le concours d’un employé ou pour toute recherche
-spécifique effectuée pour un requérant privé, au temps consacré, par heure
+2 Pour la consultation du registre nécessitant le concours d’un employé ou pour toute recherche spécifique effectuée pour un requérant privé, au temps consacré, par heure
 
 60 F
 
 Accès direct aux données informatisées
 
-3 Il est perçu par connexion directe à la base de données du registre foncier (4)
-
-3F
+3 Il est perçu par connexion directe à la base de données du registre foncier 3 F(4)
 
 Art. 8 Opérations diverses – Recueil des titres
 Il est perçu :
@@ -207,14 +190,15 @@ d) pour les opérations relatives au recueil des titres, au temps consacré, par
 
 60 F
 
-e) pour la publication d’un transfert immobilier dans la Feuille d’avis officielle (4)
+e) pour la publication d’un transfert immobilier dans la Feuille d’avis officielle
 
-100 F
+100 F (4)
 
 Art. 9 Exonération
 1 Aucun émolument n’est perçu :
 a) lorsque les frais de l’opération sont à la charge de l’Etat de Genève;
-b) lorsque les frais de l’opération, reconnue d’intérêt public par le Conseil d’Etat, sont à la charge d’une commune du canton de Genève;
+b) lorsque les frais de l’opération, reconnue d’intérêt public par le Conseil d’Etat ou le département chargé de la surveillance des communes, sont à la charge d’une commune du
+canton de Genève;(6)
 c) lorsque l’opération est déterminée par des améliorations du sol ou par des échanges en vue d’arrondir une exploitation agricole;
 d) pour les mentions de restriction de la propriété fondée sur le droit public fédéral ou cantonal.
 2 La justification de l’exonération doit figurer dans l’acte ou y être annexée.
@@ -250,12 +234,14 @@ Entrée en vigueur
 22.12.1993
 09.06.1997
 28.02.2006
+03.11.2010
 
 26.10.1989
 30.12.1989
 01.01.1994
 19.06.1997
 28.02.2006
+11.11.2010
 
 Modifications :
 1. n. : 8/e
@@ -263,3 +249,4 @@ Modifications :
 3. n.t. : dénomination du département (10)
 4. n. : 7/3; n.t. : 8/e
 5. n.t. : rectification selon 7C/1, B 2 05 (10)
+6. n.t. : 9/1b
