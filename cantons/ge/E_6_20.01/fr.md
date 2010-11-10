@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/176601/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/176602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -26,13 +26,13 @@ arrête :
 
 Chapitre I Représentation des parties en matière de poursuite pour dettes et faillites par les agents
 d’affaires
-Art. 1
+Art. 1 Principe (18)
 1 L’agent d’affaires suit, en vertu des titres dont il est porteur, à toutes les opérations de la poursuite sans procuration littérale de son mandant.
 2 Toutefois, il peut, à la réquisition du débiteur ou exceptionnellement des offices, être tenu de justifier de son mandat; cette justification peut résulter d’une simple lettre.
-Art. 2
+Art. 2 Honoraires et débours(18)
 Un règlement du Conseil d’Etat fixe les émoluments que les agents d’affaires peuvent réclamer à leurs commettants pour toute représentation devant les offices. Les agents d’affaires
 sont tenus de fournir à leurs clients la note détaillée et signée des émoluments et déboursés dont ils réclament le paiement, avec indication des articles du tarif.
-Art. 3 (3)
+Art. 3 (3) Commission de taxation (18)
 1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal de première instance, qui la préside, du
 préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que son suppléant sont nommés par le Conseil d'Etat. (16)
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
@@ -41,14 +41,8 @@ des poursuites, (4) et l’agent d’affaires par son suppléant.
 4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité, de la police et de l’environnement (17).
 
 Chapitre II Exercice de la profession d’agent d’affaires Conditions d’admission
-Art. 4 (13) Délégation de compétences
-Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (17) (ci-après : département) est compétent
-pour :
-a) autoriser la représentation professionnelle en application de l'article 27, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 (art. 1, lettre d, de la
-loi);
-b) recevoir et instruire les requêtes et délivrer les autorisations (art. 4 de la loi);
-c) refuser les autorisations (art. 4 de la loi); (15)
-d) retirer les autorisations (art. 7 de la loi). (15)
+Art. 4 (18) Autorité compétente
+Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 5 (13) Requête
 1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -77,7 +71,7 @@ Art. 9 (13) Emolument
 2 L'émolument est réduit à 20 F s'il s'agit d'un changement d'adresse ou de qualités.
 
 Chapitre III Examen
-Art. 10
+Art. 10 Contenu de l’examen (18)
 L’examen prévu à l’article 6 est oral et écrit.
 a) Les épreuves orales portent sur :
 1° le droit civil et le droit des obligations,
@@ -87,16 +81,16 @@ a) Les épreuves orales portent sur :
 b) Les épreuves écrites comprennent :
 1° une composition sur un sujet en rapport avec les connaissances que doit posséder un agent d’affaires,
 2° la rédaction d’actes de poursuites.
-Art. 10A(11)
+Art. 10A(11) Evaluation(18)
 1 Le maximum sur chaque branche d’épreuve est 6. L’examen est admis sans autre indication si la moyenne des chiffres atteint 4 et si le chiffre zéro n’a été donné pour aucune
 branche.
 2 N’est admis à subir les épreuves orales que le candidat dont les épreuves écrites ont été admises selon les règles posées à l’alinéa précédent.
 3 Après le troisième échec, le candidat est définitivement éliminé.
-
-Art. 10B(11)
+Art. 10B(11) Recours (18)
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
 arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 11 Commission d’examen (13)
+
 1 La commission d'examens, nommée par le Conseil d'Etat, se compose de 7 à 9 membres et de 2 suppléants, pris parmi les magistrats du pouvoir judiciaire, les professeurs ou
 chargés de cours à la faculté de droit, les avocats inscrits au tableau et de 2 agents d'affaires au moins. Les préposés aux offices des poursuites et des faillites en font partie de
 droit.(16)
@@ -104,25 +98,25 @@ droit.(16)
 Art. 12(13) Convocation
 1 Le département convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins 8 jours d'avance du jour de l'examen.
 2 Un émolument de 250 F doit être versé au département préalablement à tout examen.
-Art. 13
+Art. 13 Dispense de l’examen (18)
 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l’examen.
 
 Chapitre IV Devoirs des agents d’affaires
-Art. 14
+Art. 14 Obligation de tenir un registre (18)
 Les agents d’affaires qui ne sont pas inscrits au registre du commerce doivent avoir un livre uniquement destiné à inscrire, par ordre de date, tous les titres et pièces qui leur sont remis
 pour la direction d’une poursuite, les valeurs encaissées pour le compte de leurs commettants, ainsi que leurs déboursés et émoluments.
-Art. 15
+Art. 15 Récépissé des pièces et titres(18)
 Les agents d’affaires doivent remettre à leurs commettants, si ceux-ci le demandent, un récépissé des pièces et titres qu’ils ont reçus d’eux.
-Art. 16
+Art. 16 Reddition de comptes (18)
 Les agents d’affaires sont tenus, pendant le cours des affaires dont ils sont chargés, de rendre compte à leurs commettants et de leur représenter les titres qui leur sont confiés, chaque
 fois qu’ils en sont requis.
-Art. 17
+Art. 17 Restitution des pièces en cas de retrait d’autorisation (18)
 L’agent d’affaires auquel l’autorisation d’exercer a été retirée (art. 7 de la loi réglementant la profession d’agent d’affaires, du 2 novembre 1927) est tenu, sous peine de tous
 dommages-intérêts, de remettre immédiatement à ses commettants leurs titres, ainsi que les actes de poursuite.
 
 Chapitre V Commission de surveillance
-Art. 18
+Art. 18 Composition(18)
 Les agents d’affaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d’une commission de sept membres, comprenant :
 a) le procureur général;
 b) le président de la Cour de justice;
@@ -130,13 +124,13 @@ c) le président du Tribunal de première instance;
 d) 2 membres titulaires et 2 membres suppléants désignés par les agents d'affaires; (16)
 e) 2 membres titulaires et 2 membres suppléants désignés par le Conseil d'Etat. (16)
 [Art. 19, 20] (16)
-Art. 21
+Art. 21 Quorum – Suppléance (18)
 La commission siège au moins au nombre de cinq. En cas d’empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses substituts, les présidents de la
 Cour de justice et du Tribunal de première instance par le juge le plus ancien de ces tribunaux, et les autres membres de la commission par leurs suppléants.
 Art. 22(13) Convocation
 La commission de surveillance peut être convoquée par le département toutes les fois qu'il le juge nécessaire ou que la demande lui en est faite par un membre de la commission ou
 par une autorité judiciaire. Ces demandes doivent être motivées.
-Art. 23
+Art. 23 Compétences(18)
 1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour six mois au plus (retrait temporaire de l’autorisation) ou la destitution
 (retrait définitif de l’autorisation). Aucune de ces peines ne peut être prononcée contre l’agent d’affaires qu’après l’avoir entendu ou dûment appelé et par une décision motivée.
 2 Ces peines doivent être ratifiées par le département. Celui-ci n'est pas lié par le préavis de la commission de surveillance. (15)
@@ -145,13 +139,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 E 6 20.01
 
 R sur l’exercice de la profession d’agent d’affaires
-
-Date d'adoption
-
-Entrée en vigueur
 
 04.09.1928
 
@@ -189,11 +181,13 @@ Entrée en vigueur
 18.08.2009
 10.03.2010
 18.05.2010
+03.11.2010
 
 01.07.2009
 01.08.2009
 01.06.2010
 18.05.2010
+11.11.2010
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -214,3 +208,5 @@ n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
 15. n. : 4/c, 4/d; n.t. : 23/2
 16. n.t. : 3/1 phr. 2, 11/1, 18/d, 18/e; a. : 19, 20
 17. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
+18. n. : 1 (note), 2 (note), 3 (note), 10 (note), 10A (note), 10B (note), 13 (note), 14 (note), 15 (note), 16 (note), 17 (note), 18 (note), 21 (note), 23 (note);
+n.t. : 4
