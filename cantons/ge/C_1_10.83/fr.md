@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/175477/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/175478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -125,11 +125,12 @@ Art. 9 Caducité de l’autorisation
 
 Chapitre III Autorisation personnelle d’enseigner
 Art. 10 Autorisation personnelle d’enseigner
-1 Les étrangers non visés par les Accords sur la libre circulation des personnes doivent être mis au bénéfice d’une autorisation du Conseil d’Etat pour enseigner dans une école privée
-déterminée.
+1 Les étrangers non visés par les Accords sur la libre circulation des personnes doivent être mis au bénéfice d’une autorisation du département pour enseigner dans une école privée
+déterminée. (4)
 2 La requête en autorisation d’enseigner contient un curriculum vitae, la copie des diplômes obtenus ou une attestation de reconnaissance d’acquis, un extrait de casier judiciaire ou
 tout autre document officiel attestant de la bonne réputation et précise la discipline d’enseignement; au besoin, les documents sont traduits par un traducteur-juré assermenté dans le
 canton.
+3 L’autorisation personnelle d’enseigner fait l’objet d’un émolument de 20 F à 100 F. Elle est délivrée après paiement de l’émolument. (4)
 
 Chapitre IV Mesures administratives
 Art. 11 Principes
@@ -140,7 +141,7 @@ légales et réglementaires, si la conformité dudit programme n’est pas réta
 c) suspendre et, dans les cas graves, retirer l’autorisation provisoire d’exploiter ou l’autorisation d’exploiter confirmée si la direction refuse dans les délais fixés de se conformer
 aux exigences nécessaires au maintien de l’autorisation provisoire ou confirmée;
 d) interdire de diriger une école, de participer à la direction, d’enseigner ou d’encadrer des mineurs à toute personne ne répondant pas ou plus aux exigences de moralité et de
-capacité en suspendant et, dans les cas graves, en retirant l’autorisation personnelle; le retrait de l’autorisation d’enseigner par le Conseil d’Etat demeure réservé;
+capacité en suspendant et, dans les cas graves, en retirant l’autorisation personnelle; (4)
 e) dans les cas graves d’infractions répétées à la loi et au présent règlement et après mise en demeure :
 1° ordonner la fermeture d’une école, si nécessaire en ayant recours à la force publique,
 2° informer les parents ou le répondant légal des élèves mineurs, voire le public, des mesures décidées, par les moyens qu’il juge adéquats.
@@ -152,7 +153,7 @@ a) d’assurer la coordination entre les écoles privées et les autres services
 b) de délivrer l’autorisation préalable d’exploiter une école privée;
 c) de délivrer une autorisation complémentaire de dispenser un nouveau programme d’enseignement;
 d) de délivrer la confirmation de l’autorisation d’exploiter l’école privée en principe au terme de trois ans d’activité d’une école;
-e) d’instruire les demandes d’autorisation personnelle d’enseigner en vue de la décision du Conseil d’Etat, ainsi que le retrait éventuel de celle-ci;
+e) d’instruire les demandes d’autorisation personnelle d’enseigner en vue de la décision du département, ainsi que le retrait éventuel de celle-ci; (4)
 f) de prendre tout ou partie des mesures et décisions prévues à l’article 11, lettres a à e, du présent règlement;
 g) de délivrer à d’autres services du département et de l’Etat des préavis en rapport avec des prestations de formation en s’assurant de la sécurité des locaux, en application de
 l’article 5, alinéa 2, du présent règlement.
@@ -191,9 +192,9 @@ b) les mesures prises pour assurer un enseignement correspondant au plan d’ét
 Cet avis doit être renouvelé chaque année et lors de chaque changement de résidence habituelle de l’enfant.
 
 Titre III Dispositions finales et transitoires
+
 Art. 16 Clause abrogatoire
 Le règlement relatif à l’enseignement privé, du 28 juillet 1971, est abrogé.
-
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2008.
 
@@ -216,12 +217,15 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 09.06.2010
+03.11.2010
 
 01.06.2010
 18.05.2010
 30.08.2010
+11.11.2010
 
 Modifications :
 1. n. : 13/3
 2. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
 3. n.t. : 15/1b
+4. n. : 10/3; n.t. : 10/1, 11/d, 12/1e
