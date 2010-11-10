@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "K 2 05.20"
-title: "Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de la solidarité et de l'emploi et du département des affaires régionales, de l'économie et de la santé"
+title: "Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de la solidarité et de l’emploi et du département des affaires régionales, de l’économie et de la santé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177678/fr"
+version: "2010-11-11"
+source: "https://www.lexfind.ch/tolv/177679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 Règlement concernant l’élection de divers
 représentants au sein de conseils et
 commissions dépendant du département de la
-solidarité et de l'emploi et du département des
-affaires régionales, de l'économie et de la santé(4)
+solidarité et de l’emploi et du département des
+affaires régionales, de l’économie et de la santé(4)
 (RERCC)
 
 K 2 05.20
@@ -22,8 +22,9 @@ Tableau historique
 du 22 décembre 1993
 (Entrée en vigueur : 30 décembre 1993)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’exercice des droits politiques, du 15 octobre 1982;
+vu l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993; (5)
 vu la loi sur l’assistance publique, du 19 septembre 1980;
 vu la loi sur le centre d’intégration professionnelle, du 13 avril 1984;
 vu la loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales, du 19 avril 1985;
@@ -52,7 +53,8 @@ j) des membres désignés par le personnel des centres d'action sociale et de sa
 k) des membres désignés par le personnel et les pensionnaires de « La Maison de Vessy »; (1)
 l) des membres désignés par le personnel de la Fondation pour l'hébergement des personnes handicapées psychiques. (1)
 Art. 2 Renvoi aux autres règles
-Sauf dispositions contraires, les dispositions de la loi sur l’exercice des droits politiques, du 15 octobre 1982, sont applicables par analogie.
+1 Sauf dispositions contraires, les dispositions de la loi sur l’exercice des droits politiques, du 15 octobre 1982, sont applicables par analogie.
+2 Les arrêtés fixant la date, constatant et validant les résultats de l’élection sont adoptés par le département compétent. (5)
 Art. 3 Droit d’éligibilité
 Les membres désignés par le personnel doivent être choisis au sein du personnel ayant le droit de vote.
 Art. 4 (1) Droit de vote
@@ -102,9 +104,11 @@ a. : 1e (d. : 1f >> 1e)
 2. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 5, 8)
 3. a. : 8°cons.
 4. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
+5. n. : 2°cons., 2/2
 
 23.11.2005 01.12.2005
 
 30.05.2006 30.05.2006
 16.03.2010 01.04.2010
 18.05.2010 18.05.2010
+03.11.2010 11.11.2010
