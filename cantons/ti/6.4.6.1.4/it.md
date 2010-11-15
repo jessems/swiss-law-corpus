@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/123860/it"
+version: "2010-11-16"
+source: "https://www.lexfind.ch/tolv/123862/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -394,6 +394,18 @@ Bellinzona e santésuisse per la retribuzione delle prestazioni di assistenza e 
 secondo LAMal - 30 giugno 2010 (BU 2010, 348).
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di Moncucco,
 Lugano e santésuisse - 31 agosto 2010 (BU 2010, 405).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il servizio Assieme Sagl, Paradiso e santésuisse
+per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 19
+ottobre 2010 (BU 2010, 484).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Istituto EAHA di prevenzione e riabilitazione delle
+malattie vascolari e cardiache, Vezia e santésuisse, per quanto riguarda la malattia occlusiva arteriosa
+periferica sintomatica, dallo stadio IIa secondo Fontaine - 16 novembre 2010 (BU 2011, 1).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il servizio Chapman SA, Croglio e santésuisse per
+la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 16 novembre
+2010 (BU 2011, 10).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Istituto di prevenzione e riabilitazione delle
+malattie vascolari e cardiache, Locarno e santésuisse, per quanto riguarda la malattia occlusiva arteriosa
+periferica sintomatica, dallo stadio IIa secondo Fontaine - 16 novembre 2010 (BU 2011, 23).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto all’Uﬃcio
 della legislazione e delle pari opportunità a Bellinzona - tel. 091 814 30 10.
