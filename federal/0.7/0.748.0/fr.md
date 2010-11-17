@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2008-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20080314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20080314-fr-pdf-a.pdf"
+version: "2010-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20101118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20101118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 14 mars 2008)
+(Etat le 18
+
+novembre 2010)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -126,7 +128,7 @@ Introduit par le prot. du 10 mai 1984, approuvé par l’Ass. féd. le 2 déc. 1
 pour la Suisse depuis le 1er oct. 1998 (RO 2004 4000 3997; FF 1985 II 187).
 RS 0.120
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 d)
 
@@ -228,7 +230,7 @@ transmises à l’Organisation de l’Aviation civile internationale, instituée
 
 4
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -327,7 +329,7 @@ Un aéronef ne peut être valablement immatriculé dans plus d’un Etat, mais s
 
 6
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Art. 19
 
@@ -349,8 +351,7 @@ Rapports d’immatriculation
 Chaque Etat contractant s’engage à fournir, sur demande, à tout autre Etat contractant ou à l’Organisation de l’Aviation civile internationale, des renseignements sur
 l’immatriculation et la propriété de tout aéronef immatriculé dans ledit Etat. De plus,
 chaque Etat contractant fournit à l’Organisation de l’Aviation civile internationale,
-selon les règlements que cette dernière peut édicter, des rapports donnant les renseignements pertinents qui peuvent être rendus disponibles sur la propriété et le
-contrôle des aéronefs immatriculés dans cet Etat et habituellement employés à la navigation aérienne internationale. Sur demande, l’Organisation de l’Aviation civile
+selon les règlements que cette dernière peut édicter, des rapports donnant les renseignements pertinents qui peuvent être rendus disponibles sur la propriété et le contrôle des aéronefs immatriculés dans cet Etat et habituellement employés à la navigation aérienne internationale. Sur demande, l’Organisation de l’Aviation civile
 internationale met les renseignements ainsi obtenus à la disposition des autres Etats
 contractants.
 
@@ -427,7 +428,7 @@ la part ou au nom de cet Etat ou de toute personne qui s’y trouve, du fait que
 la construction, le mécanisme, les pièces, les accessoires ou l’exploitation de
 l’aéronef porteraient atteinte aux droits afférents à tout brevet, dessin ou mo-
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -570,7 +571,7 @@ présente Convention.
 
 10
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Art. 34
 
@@ -706,7 +707,7 @@ annexe à celle-ci, l’énumération complète des points sur lesquels il ne sa
 
 12
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Art. 40
 
@@ -825,7 +826,7 @@ accordée partout où elle est compatible avec la constitution et les lois de l�
 Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956 et entré en
 vigueur le 16 mai 1958 (RO 1958 289; FF 1955 II 499).
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -980,7 +981,7 @@ exercer au nom du Conseil les fonctions que celui-ci lui assigne.
 Amendé par le Prot. du 26 oct. 1990, en vigueur pour la Suisse depuis le 28 nov. 2002
 (RO 2004 4002).
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Art. 52
 
@@ -1111,7 +1112,7 @@ comporter, pour le développement de la navigation aérienne internationale,
 des obstacles qui peuvent être évités et, après enquête, publier les rapports
 qui lui semblent indiqués.
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -1211,8 +1212,7 @@ Art. 64
 
 Arrangements en matière de sécurité
 
-Pour les questions aériennes de sa compétence qui concernent directement la sécurité mondiale, l’Organisation peut, par un vote de l’Assemblée, conclure des arrangements appropriés avec toute organisation générale établie par les nations du
-monde pour préserver la paix.
+Pour les questions aériennes de sa compétence qui concernent directement la sécurité mondiale, l’Organisation peut, par un vote de l’Assemblée, conclure des arrangements appropriés avec toute organisation générale établie par les nations du monde pour préserver la paix.
 11
 
 20
@@ -1220,7 +1220,7 @@ monde pour préserver la paix.
 Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956 et
 en vigueur depuis le 12 déc. 1956 (RO 1957 206; FF 1955 II 499).
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Art. 65
 
@@ -1326,7 +1326,7 @@ des aéroports ou d’autres installations et services en totalité ou en partie
 
 22
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -1415,7 +1415,7 @@ la présente Convention.
 
 24
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Art. 83
 
@@ -1519,7 +1519,7 @@ de justice - RS 0.193.501).
 Actuellement «Cour internationale de justice» (art. 37 du statut de la Cour internationale
 de justice - RS 0.193.501).
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -1579,7 +1579,7 @@ Organisation de l’aviation civile internationale,
 Groupe de la vente des documents,
 999, rue de l’Université
 Montréal, Québec, Canada H3C 5H7
-(voir RO 1999 2691 2692, 2002 2604 2726, 2006 87).
+(voir RO 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941 et 2011 3617).
 
 27
 
@@ -1653,7 +1653,7 @@ La dénonciation prend effet un an après la date de réception de la notificati
 
 28
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
@@ -1925,7 +1925,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.748.0
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Etats parties
 
@@ -2405,7 +2405,7 @@ Entrée en vigueur
 
 0.748.0
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 Etats parties
 
@@ -2788,7 +2788,7 @@ déclaration suivante:
 
 34
 
-Aviation civile international - conv.
+Aviation civile internationale. Conv.
 
 0.748.0
 
