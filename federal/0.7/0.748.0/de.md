@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2008-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20080314/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20080314-de-pdf-a.pdf"
+version: "2010-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20101118/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20101118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 14. März 2008)
+(Stand am 18. November 2010)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -1551,8 +1551,10 @@ Grund einer Berufung aufgehoben wird. In jeder anderen Angelegenheit werden
 14
 15
 
-Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs SR 0.193.501).
-Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs SR 0.193.501).
+Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –
+SR 0.193.501).
+Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –
+SR 0.193.501).
 
 27
 
@@ -1607,7 +1609,8 @@ Rat ihre Ablehnung mitgeteilt hat.
 Die Anhänge und ihre Änd. sind in der AS nicht veröffentlicht. Die Texte dieser Anhänge
 und der Änd. können beim Bundesamt für Zivilluftfahrt eingesehen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale,
 Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada
-H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726, 2006 87).
+H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726, 2006 87,
+2008 2941, 2011 3617).
 
 Internationale Zivilluftfahrt
 
@@ -1798,8 +1801,8 @@ Burkina Faso
 Burundi
 Chile
 China*
-Hong-Konga*
-Macaub*
+Hong-Konga *
+Macaub *
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
@@ -2742,7 +2745,7 @@ b
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Vereinigten
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten
 Staaten von Amerika, Depositar für dieses Übereink.: http://www.state.gov/s/l/c9841.htm
 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
 bezogen werden.
@@ -2751,8 +2754,8 @@ zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-1. März 1947: In-Kraft-Treten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999
-ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
+1. März 1947: Inkrafttreten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999 ist
+das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
 
 Vorbehalte und Erklärungen
 Schweiz
