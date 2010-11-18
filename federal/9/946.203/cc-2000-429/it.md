@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2010-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20101108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20101108-it-pdf-a.pdf"
+version: "2010-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20101119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20101119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 8 novembre 2010)
+del 2 ottobre 2000 (Stato 19 novembre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -31,12 +31,9 @@ paramilitari nonché dei relativi accessori e pezzi di ricambio alle persone fis
 giuridiche, ai gruppi o alle organizzazioni menzionati nell’allegato 2.5
 2 ... 6
 3 È vietata la fornitura, la vendita e la mediazione di consulenza tecnica, assistenza o
-
 istruzione legate alle attività militari alle persone fisiche e giuridiche, ai gruppi o alle
 organizzazioni menzionati nell’allegato 2.7
-
 3 È vietata la fornitura, la vendita e la mediazione di consulenza tecnica, assistenza o
-
 istruzione legate alle attività militari delle persone armate poste sotto il controllo dei
 Taliban.
 4 I capoversi 1 e 3 si applicano soltanto per quanto non siano applicabili la legge
@@ -85,8 +82,9 @@ Blocco degli averi e delle risorse economiche
 
 gruppi o alle organizzazioni menzionati nell’allegato 2 o controllati da questi ultimi
 sono bloccati.
+2 È vietato trasferire fondi alle persone fisiche e giuridiche, ai gruppi o alle organiz-
 
-2 È vietato trasferire fondi alle persone fisiche e giuridiche, ai gruppi o alle organizzazioni menzionati nell’allegato 2 o mettere, direttamente o indirettamente, fondi o
+zazioni menzionati nell’allegato 2 o mettere, direttamente o indirettamente, fondi o
 risorse economiche a loro disposizione.
 3 La Segreteria di stato dell’economia (SECO)14 può esentare i pagamenti per pro-
 
@@ -107,11 +105,9 @@ indugio alla SECO.
 2 Le persone e le istituzioni che sono a conoscenza di risorse economiche presumi-
 
 bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio alla SECO.15
-
 3 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 
 averi e delle risorse economiche bloccati.16
-
 Art. 4a17
 
 Entrata in Svizzera e transito
@@ -148,10 +144,11 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-2 L’Ufficio federale della migrazione19 può, in conformità con le decisioni del
+2 L’Ufficio
+
+federale della migrazione19 può, in conformità con le decisioni del
 Consiglio di sicurezza delle Nazioni Unite o per tutelare interessi svizzeri, accordare
 deroghe.
-
 Art. 4b20
 
 Esecuzione del blocco delle risorse economiche
@@ -216,15 +213,12 @@ Disposizioni penali
 1 Chiunque viola gli articoli 1, 3 e 4a della presente ordinanza è punito conforme-
 
 mente all’articolo 9 della legge sugli embarghi.
-
 2 Chiunque
 
 viola l’articolo 4 della presente ordinanza è punito conformemente
 all’articolo 10 della legge sugli embarghi.
 
-3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embar-
-
-ghi sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
 4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
 Art. 7 a 1026
@@ -299,7 +293,8 @@ Nuovo testo giusta il n. I dell’O del DFE del 3 mar. 2010 (RU 2010 1085).
 Vedi anche le mod. dei 9 mar. 2010 (RU 2010 891), 22 mar. 2010 (RU 2010 1235),
 21 apr. 2010 (RU 2010 1607), 19 mag. 2010 (RU 2010 2183), 19 lug. 2010 (RU 2010
 3331), 6 ago. 2010 (RU 2010 3515), 24 ago. 2010 (RU 2010 3627), del 10 set. 2010
-(RU 2010 4057) e del 18 ott. 2010, in vigore dall'8 nov. 2010 (RU 2010 4935).
+(RU 2010 4057), del 18 ott. 2010 (RU 2010 4935) e del 17 nov. 2010, in vigore dal
+19 nov. 2010 (RU 2010 5249).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni,
@@ -671,9 +666,9 @@ Versione
 
 946.203
 
-Entrata in vigore
-
 Commercio con l’estero
+
+Entrata in vigore
 
 Versione
 
