@@ -4,24 +4,25 @@ sr: "0.672.931.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720"
 title: "Abkommen vom 23. November 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Verhandlungsprotokoll und Briefwechsel)"
 lang: "de"
-version: "1997-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/19971230/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-19971230-de-pdf-a.pdf"
+version: "2010-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20101122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20101122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.672.931.41
+
 Originaltext
 
-0.672.931.41
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft
-und dem Königreich Dänemark
-zur Vermeidung der Doppelbesteuerung auf dem Gebiete
-der Steuern vom Einkommen und vom Vermögen1 , 2
+und dem Königreich Dänemark zur Vermeidung
+der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen
+und vom Vermögen1,2
 Abgeschlossen am 23. November 1973
 Von der Bundesversammlung genehmigt am 16. September 19743
 In Kraft getreten durch Notenaustausch am 15. Oktober 1974
 
-(Stand am 12. September 2000)
+(Stand am 29. November 2010)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -47,18 +48,13 @@ vom Einkommen und vom Vermögen, die für Rechnung eines der beiden Vertragsstaa
 ausserordentlichen Steuern, die vom Gesamteinkommen, vom Gesamtvermögen
 oder von Teilen des Einkommens oder des Vermögens erhoben werden, einschliesslich der Steuern vom Gewinn aus der Veräusserung beweglichen oder unbeweglichen Vermögens sowie der Steuern vom Vermögenszuwachs.
 3. Zu den zur Zeit bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere:
-a)
-
-in Dänemark:
-
 AS 1974 1720; BBl 1974 I 649
 1
-Das vorliegende Abk. ist auch auf die Färöer-Inseln anwendbar (siehe SR
-0.672.931.411).
+Das vorliegende Abk. und die Prot. sind auch auf die Färöer-Inseln anwendbar (siehe
+SR 0.672.931.411/.412).
 2
-Alle in diesem Abk. enthaltenen Bestimmungen über und Bezugnahmen auf
-Vermögenssteuern finden nur solange Anwendung, als beide Staaten eine
-Vermögenssteuer erheben (siehe Art. 1 des Prot. vom 11. März 1997 - AS 2000 2216).
+Alle in diesem Abk. enthaltenen Bestimmungen über und Bezugnahmen auf Vermögenssteuern finden nur solange Anwendung, als beide Staaten eine Vermögenssteuer erheben
+(siehe Art. 1 des Prot. vom 11. März 1997 – AS 2000 2216).
 3
 AS 1974 1719
 
@@ -68,17 +64,16 @@ AS 1974 1719
 
 Doppelbesteuerung
 
-i)
-ii)
-iii)
-iv)
+a)
 
-die Einkommensteuern des Staates (indkomstskatten til staten)
-die Einkommensteuern der Gemeinden (den kommunale indkomstskat)
-die Einkommensteuern der Bezirke (den amtskommunale indkomstskat)
-die Steuern nach dem Hydrocarbon Tax Act (skatter i henhold til
+in Dänemark:
+i) die Einkommensteuern des Staates (indkomstskatten til staten)
+ii) die Einkommensteuern der Gemeinden (den kommunale indkomstskat)
+iii) die Einkommensteuern der Bezirke (den amtskommunale indkomstskat)
+iv) die Steuern nach dem Hydrocarbon Tax Act (skatter i henhold til
 kulbrinteskatteloven)
 (im Folgenden als ‹dänische Steuer› bezeichnet);
+
 b)
 
 in der Schweiz:
@@ -103,7 +98,7 @@ b)
 
 für die an der Quelle erhobenen Steuern von Lotteriegewinnen.
 
-6. ...5
+6. …5
 
 Abschnitt II: Definitionen
 Art. 3
@@ -114,9 +109,7 @@ Allgemeine Definitionen
 a)6 bedeutet der Ausdruck ‹Dänemark› das Königreich Dänemark einschliesslich der in Übereinstimmung mit dem Völkerrecht festgelegten Territorialgewässer; der Ausdruck schliesst die Färöer-Inseln und Grönland und ihre
 Territorialgewässer nicht ein;
 b)
-
 4
-
 5
 6
 
@@ -124,15 +117,14 @@ b)
 
 bedeutet der Ausdruck «Schweiz» die Schweizerische Eidgenossenschaft;
 
-Fassung gemäss Art. 2 Ziff. 1 des Prot. vom 11. März 1997, von der BVers genehmigt
-am 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III
-1118).
-Aufgehoben durch Art. 2 Ziff. 2 des Prot. vom 11. März 1997, von der BVers genehmigt
+Fassung gemäss Art. Abs. 1 des Prot. vom 11. März 1997, von der BVers genehmigt am
+19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+Aufgehoben durch Art. 2 Abs. 2 des Prot. vom 11. März 1997, von der BVers genehmigt
 am 19. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
 Fassung gemäss Art. 3 des Prot. vom 11. März 1997, von der BVers genehmigt am
 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
 
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 0.672.931.41
 
@@ -152,8 +144,9 @@ bedeutet der Ausdruck «Gesellschaft» juristische Personen oder Rechtsträger, 
 
 f)
 
-bedeuten die Ausdrücke «Unternehmen eines Vertragsstaates» und «Unternehmen des anderen Vertragsstaates»,je nachdem, ein Unternehmen, das von
-einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein Unternehmen, das von einer in dem anderen Vertragsstaat ansässigen Person
+bedeuten die Ausdrücke «Unternehmen eines Vertragsstaates» und «Unternehmen des anderen Vertragsstaates», je nachdem, ein Unternehmen, das
+von einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein
+Unternehmen, das von einer in dem anderen Vertragsstaat ansässigen Person
 betrieben wird;
 
 g)
@@ -178,7 +171,8 @@ Art. 4
 Steuerlicher Wohnsitz
 
 1. Im Sinne dieses Abkommens bedeutet der Ausdruck «eine in einem Vertragsstaat
-ansässige Person» eine Person, die nach dem Recht dieses Staates dort auf Grund ihres Wohnsitzes, ihres ständigen Aufenthalts, des Ortes ihrer Geschäftsleitung oder
+ansässige Person» eine Person, die nach dem Recht dieses Staates dort auf Grund
+ihres Wohnsitzes, ihres ständigen Aufenthalts, des Ortes ihrer Geschäftsleitung oder
 eines anderen ähnlichen Merkmals steuerpflichtig ist; er umfasst ferner die nach dem
 Recht eines Vertragsstaates errichteten oder organisierten Personengesellschaften.
 2. Ist nach Absatz 1 eine natürliche Person in beiden Vertragsstaaten ansässig, so
@@ -274,7 +268,7 @@ Bestände von Gütern oder Waren des Unternehmens, die ausschliesslich zu
 dem Zweck unterhalten werden, durch ein anderes Unternehmen bearbeitet
 oder verarbeitet zu werden;
 
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 0.672.931.41
 
@@ -287,16 +281,20 @@ e)
 eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten wird, für das Unternehmen zu werben, Informationen zu erteilen, wissenschaftliche Forschung zu betreiben oder ähnliche Tätigkeiten auszuüben,
 die vorbereitender Art sind oder eine Hilfstätigkeit darstellen.
 
-4. Ist eine Person – mit Ausnahme eines unabhängigen Vertreters im Sinne des Absatzes 5 – in einem Vertragsstaat für ein Unternehmen des anderen Vertragsstaates
-tätig, so gilt eine in dem erstgenannten Staat gelegene Betriebsstätte als gegeben,
-wenn die Person eine Vollmacht besitzt, im Namen des Unternehmens Verträge abzuschliessen, und die Vollmacht in diesem Staat gewöhnlich ausübt, es sei denn,
+4. Ist eine Person – mit Ausnahme eines unabhängigen Vertreters im Sinne des
+Absatzes 5 – in einem Vertragsstaat für ein Unternehmen des anderen Vertragsstaates tätig, so gilt eine in dem erstgenannten Staat gelegene Betriebsstätte als gegeben,
+wenn die Person eine Vollmacht besitzt, im Namen des Unternehmens Verträge
+abzuschliessen, und die Vollmacht in diesem Staat gewöhnlich ausübt, es sei denn,
 dass sich ihre Tätigkeit auf den Einkauf von Gütern oder Waren für das Unternehmen beschränkt.
-5. Ein Unternehmen eines Vertragsstaates wird nicht schon deshalb so behandelt, als
-habe es eine Betriebsstätte in dem anderen Vertragsstaat, weil es dort seine Tätigkeit
-durch einen Makler, Kommissionär oder einen anderen unabhängigen Vertreter ausübt, sofern diese Personen im Rahmen ihrer ordentlichen Geschäftstätigkeit handeln.
-6. Allein dadurch, dass eine in einem Vertragsstaat ansässige Gesellschaft eine Gesellschaft beherrscht oder von einer Gesellschaft beherrscht wird, die in dem anderen Vertragsstaat ansässig ist oder dort (entweder durch eine Betriebsstätte oder in
-anderer Weise) ihre Tätigkeit ausübt, wird eine der beiden Gesellschaften nicht zur
-Betriebsstätte der anderen.
+5. Ein Unternehmen eines Vertragsstaates wird nicht schon deshalb so behandelt,
+als habe es eine Betriebsstätte in dem anderen Vertragsstaat, weil es dort seine
+Tätigkeit durch einen Makler, Kommissionär oder einen anderen unabhängigen
+Vertreter ausübt, sofern diese Personen im Rahmen ihrer ordentlichen Geschäftstätigkeit handeln.
+6. Allein dadurch, dass eine in einem Vertragsstaat ansässige Gesellschaft eine
+Gesellschaft beherrscht oder von einer Gesellschaft beherrscht wird, die in dem
+anderen Vertragsstaat ansässig ist oder dort (entweder durch eine Betriebsstätte oder
+in anderer Weise) ihre Tätigkeit ausübt, wird eine der beiden Gesellschaften nicht
+zur Betriebsstätte der anderen.
 
 Abschnitt III: Besteuerung des Einkommens
 Art. 6
@@ -313,14 +311,16 @@ forstwirtschaftlicher Betriebe, die Rechte, auf die die Vorschriften des Privatr
 Bodenschätzen; Schiffe und Luftfahrzeuge gelten nicht als unbewegliches Vermögen.
 3. Absatz 1 gilt für Einkünfte aus der unmittelbaren Nutzung, der Vermietung oder
 Verpachtung sowie jeder anderen Art der Nutzung unbeweglichen Vermögens.
-4. Die Absätze 1 und 3 gelten auch für Einkünfte aus unbeweglichem Vermögen eines Unternehmens und für Einkünfte aus unbeweglichem Vermögen, das der Ausübung eines freien Berufes dient.
+
 5
 
 0.672.931.41
 
-Art. 7
-
 Doppelbesteuerung
+
+4. Die Absätze 1 und 3 gelten auch für Einkünfte aus unbeweglichem Vermögen
+eines Unternehmens und für Einkünfte aus unbeweglichem Vermögen, das der Ausübung eines freien Berufes dient.
+Art. 7
 
 Unternehmensgewinne
 
@@ -347,29 +347,27 @@ wird einer Betriebsstätte kein Gewinn zugerechnet.
 7. Bei Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
 8. Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens
 behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
-9. Dieser Artikel gilt auch für Einkünfte aus einer offenen oder stillen Beteiligung an
-einer gesellschaftlichen Unternehmung (einfache Gesellschaft, Kollektiv- oder
-Kommanditgesellschaft des schweizerischen Rechts; Interessengemeinschaft
-[interessentskab] oder Kommanditgesellschaft des dänischen Rechts).
-
+9. Dieser Artikel gilt auch für Einkünfte aus einer offenen oder stillen Beteiligung
+an einer gesellschaftlichen Unternehmung (einfache Gesellschaft, Kollektiv- oder
+Kommanditgesellschaft des schweizerischen Rechts; Interessengemeinschaft [interessentskab] oder Kommanditgesellschaft des dänischen Rechts).
 6
 
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 Art. 8
 
 0.672.931.41
 
-Seeschiffahrt und Luftfahrt
+Seeschifffahrt und Luftfahrt
 
-1. Gewinne aus dem Betrieb von Seeschiffen oder Luftfahrzeugen im internationalen
-Verkehr können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der
-tatsächlichen Geschäftsleitung des Unternehmens befindet.
+1. Gewinne aus dem Betrieb von Seeschiffen oder Luftfahrzeugen im internationalen Verkehr können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort
+der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 2. Befindet sich der Ort der tatsächlichen Geschäftsleitung eines Unternehmens der
-Seeschiffahrt an Bord eines Schiffes, so gilt er als in dem Vertragsstaat gelegen, in
-dem der Heimathafen des Schiffes liegt, oder, wenn kein Heimathafen vorhanden ist,
-in dem Vertragsstaat, in dem die Person, die das Schiff betreibt, ansässig ist.
-3. Absatz 1 gilt auch für Gewinne aus der Beteiligung an einem Pool, an einer gemeinsamen Betriebsorganisation oder an einer internationalen Betriebskörperschaft.
+Seeschifffahrt an Bord eines Schiffes, so gilt er als in dem Vertragsstaat gelegen, in
+dem der Heimathafen des Schiffes liegt, oder, wenn kein Heimathafen vorhanden
+ist, in dem Vertragsstaat, in dem die Person, die das Schiff betreibt, ansässig ist.
+3. Absatz 1 gilt auch für Gewinne aus der Beteiligung an einem Pool, an einer
+gemeinsamen Betriebsorganisation oder an einer internationalen Betriebskörperschaft.
 4. Auf Gewinne des dänischen, norwegischen und schwedischen Luftfahrtkonsortiums Scandinavian Airlines System (SAS) finden die Absätze 1 und 3 Anwendung,
 jedoch nur nach Massgabe der Beteiligung der SAS Danmark A/S, des dänischen
 Partners im Scandinavian Airlines System (SAS), in diesem Konsortium.7
@@ -389,21 +387,22 @@ Kontrolle oder am Kapital eines Unternehmens eines Vertragsstaates und eines Unt
 
 und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen
 dieses Unternehmens zugerechnet und entsprechend besteuert werden.
-Art. 10
+Art. 108
 
 Dividenden
 
-1. Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine in dem
-anderen Vertragsstaat ansässige Person zahlt, können nur in dem anderen Staat besteuert werden.
-2. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte aus
-Aktien, Genussaktien oder Genussscheinen, Gründeranteilen oder anderen Rechten
-– ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des Staates, in dem
-die ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien gleichgestellt
-sind.
+1. Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine im
+anderen Vertragsstaat ansässige Person zahlt, können im anderen Staat besteuert
+werden.
+2. Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die
+Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Dividenden
 7
+8
 
 Eingefügt durch Art. 4 des Prot. vom 11. März 1997, von der BVers genehmigt am
 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+Fassung gemäss Art. I des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
 
 7
 
@@ -411,23 +410,68 @@ Eingefügt durch Art. 4 des Prot. vom 11. März 1997, von der BVers genehmigt am
 
 Doppelbesteuerung
 
-3. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Empfänger der Dividenden in dem anderen Vertragsstaat, in dem die die Dividenden
-zahlende Gesellschaft ansässig ist, eine Betriebsstätte hat und die Beteiligung, für
-die die Dividenden gezahlt werden, tatsächlich zu dieser Betriebsstätte gehört. In
-diesem Fall ist Artikel 7 anzuwenden.
-4. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die Dividenden besteuern, die die Gesellschaft an nicht in diesem anderen Staat ansässige
-Personen zahlt, noch Gewinne der Gesellschaft einer Steuer für nichtausgeschüttete
-Gewinne unterwerfen, selbst wenn die gezahlten Dividenden oder die nichtausgeschütteten Gewinne ganz oder teilweise aus in dem anderen Staat erzielten Gewinnen oder Einkünften bestehen.
+eine im anderen Vertragsstaat ansässige Person ist, 15 Prozent des Bruttobetrags der
+Dividenden nicht übersteigen.
+3. Ungeachtet von Absatz 2 können Dividenden, die eine in einem Vertragsstaat
+ansässige Gesellschaft an eine im anderen Vertragstaat ansässige Person zahlt, nur in
+diesem anderen Staat besteuert werden, wenn der Nutzungsberechtigte:
+a)
+
+eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar
+über mindestens 10 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft verfügt; oder
+
+b)
+
+eine Vorsorgeeinrichtung oder eine andere ähnliche Einrichtung ist, die Vorsorgepläne anbietet, an denen sich natürliche Personen zur Sicherung von
+Alters-, Invaliditäts- oder Hinterbliebenenleistungen beteiligen können, sofern die Vorsorgeeinrichtung oder ähnliche Einrichtung nach dem Recht des
+anderen Vertragsstaates errichtet und steuerlich anerkannt ist sowie der entsprechenden Aufsicht unterliegt.
+
+Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmungen durchzuführen sind.
+Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf Gewinne,
+aus denen die Dividenden gezahlt werden.
+4. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte aus
+Aktien, Genussaktien oder Genussscheinen, Gründeranteilen oder anderen Rechten –
+ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des Staates, in dem die
+ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien gleichgestellt sind.
+5. Die Absätze 1, 2 und 3 sind nicht anzuwenden, wenn der in einem Vertragsstaat
+ansässige Nutzungsberechtigte der Dividenden in dem anderen Vertragsstaat, in dem
+die die Dividenden zahlende Gesellschaft ansässig ist, eine gewerbliche Tätigkeit
+durch eine dort gelegene Betriebsstätte oder eine selbstständige Arbeit durch eine
+dort gelegene feste Einrichtung ausübt und die Beteiligung, für die die Dividenden
+gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört.
+In diesen Fällen ist Artikel 7 oder Artikel 14 anzuwenden.
+6. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
+Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
+eine im anderen Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
+die die Dividenden gezahlt werden, tatsächlich zu einer im anderen Staat gelegenen
+Betriebsstätte oder festen Einrichtung gehört, noch Gewinne der Gesellschaft einer
+Steuer für nicht ausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
+Dividenden oder die nicht ausgeschütteten Gewinne ganz oder teilweise aus im
+anderen Staat erzielten Gewinnen oder Einkünften bestehen.
+
+8
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
+
 Art. 11
+
+0.672.931.41
 
 Zinsen
 
-1. Zinsen, die aus einem Vertragsstaat stammen und an eine in dem anderen Vertragsstaat ansässige Person gezahlt werden, können nur in dem anderen Staat besteuert werden.
-2. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus öffentlichen Anleihen, aus Obligationen, auch wenn sie durch Pfandrechte an Grundstücken gesichert oder mit einer Gewinnbeteiligung ausgestattet sind, und aus Forderungen jeder Art sowie alle anderen Einkünfte, die nach dem Steuerrecht des
+1. Zinsen, die aus einem Vertragsstaat stammen und deren Nutzungsberechtigte eine
+im anderen Vertragsstaat ansässige Person ist, können nur in diesem anderen Staat
+besteuert werden.9
+2. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus
+öffentlichen Anleihen, aus Obligationen, auch wenn sie durch Pfandrechte an
+Grundstücken gesichert oder mit einer Gewinnbeteiligung ausgestattet sind, und aus
+Forderungen jeder Art sowie alle anderen Einkünfte, die nach dem Steuerrecht des
 Staates, aus dem sie stammen, den Einkünften aus Darlehen gleichgestellt sind.
-3. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Empfänger der Zinsen in dem anderen Vertragsstaat, aus dem die Zinsen stammen, eine
-Betriebsstätte hat und die Forderung, für die die Zinsen gezahlt werden, tatsächlich
-zu dieser Betriebsstätte gehört. In diesem Fall ist Artikel 7 anzuwenden.
+3. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Nutzungsberechtigte der Zinsen in dem anderen Vertragsstaat, aus dem die Zinsen
+stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder
+eine selbstständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die
+Forderung, für die die Zinsen gezahlt werden, tatsächlich zu dieser Betriebsstätte
+oder festen Einrichtung gehört. In diesen Fällen ist Artikel 7 oder Artikel 14 anzuwenden.10
 4. Zinsen gelten dann als aus einem Vertragsstaat stammend, wenn der Schuldner
 dieser Staat selbst, eine seiner politischen Unterabteilungen, eine seiner lokalen
 Körperschaften oder eine in diesem Staat ansässige Person ist. Hat aber der Schuldner der Zinsen, ohne Rücksicht darauf, ob er in einem Vertragsstaat ansässig ist oder
@@ -435,28 +479,42 @@ nicht, in einem Vertragsstaat eine Betriebsstätte und ist die Schuld, für die 
 Betriebsstätte die Zinsen, so gelten die Zinsen als aus dem Vertragsstaat stammend,
 in dem die Betriebsstätte liegt.
 5. Bestehen zwischen Schuldner und Gläubiger oder zwischen jedem von ihnen und
-einem Dritten besondere Beziehungen und übersteigen deshalb die gezahlten Zinsen, gemessen an der zugrundeliegenden Forderung, den Betrag, den Schuldner und
+einem Dritten besondere Beziehungen und übersteigen deshalb die gezahlten Zinsen,
+gemessen an der zugrundeliegenden Forderung, den Betrag, den Schuldner und
 Gläubiger ohne diese Beziehungen vereinbart hätten, so wird dieser Artikel nur auf
 diesen letzten Betrag angewendet. In diesem Fall kann der übersteigende Betrag
-nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
-
-8
-
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
-
+nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der anderen
+Bestimmungen dieses Abkommens besteuert werden.
 Art. 12
-
-0.672.931.41
 
 Lizenzgebühren
 
-1. Lizenzgebühren, die aus einem Vertragsstaat stammen und an eine in dem anderen Vertragsstaat ansässige Person gezahlt werden, können nur in dem anderen Staat
-besteuert werden.
-2. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematographischer Filme, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Benutzung oder das
+Lizenzgebühren, die aus einem Vertragsstaat stammen und deren Nutzungsberechtigte eine im anderen Vertragsstaat ansässige Person ist, können nur in diesem
+anderen Staat besteuert werden.11
+2. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urhe9
+10
+11
+
+Fassung gemäss Art. II Abs. 1 des Prot. vom 21. Aug. 2009, von der BVers genehmigt
+am 18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+Fassung gemäss Art. II Abs. 2 des Prot. vom 21. Aug. 2009, von der BVers genehmigt
+am 18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+Fassung gemäss Art. III Abs. 1 des Prot. vom 21. Aug. 2009, von der BVers genehmigt
+am 18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+
+9
+
+0.672.931.41
+
+Doppelbesteuerung
+
+berrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematographischer Filme, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Benutzung oder das
 Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
-3. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Empfänger der Lizenzgebühren in dem anderen Vertragsstaat, aus dem die Lizenzgebühren stammen, eine Betriebsstätte hat und die Rechte oder Vermögenswerte, für die
-die Lizenzgebühren gezahlt werden, tatsächlich zu dieser Betriebsstätte gehören. In
-diesem Fall ist Artikel 7 anzuwenden.
+3. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Nutzungsberechtigte der Lizenzgebühren in dem anderen Vertragsstaat, aus dem die
+Lizenzgebühren stammen, eine gewerbliche Tätigkeit durch eine dort gelegene
+Betriebsstätte oder eine selbstständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die Lizenzgebühren
+gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört.
+In diesen Fällen ist Artikel 7 oder Artikel 14 anzuwenden.12
 4. Bestehen zwischen Schuldner und Gläubiger oder zwischen jedem von ihnen und
 einem Dritten besondere Beziehungen und übersteigen deshalb die gezahlten Lizenzgebühren, gemessen an der zugrundeliegenden Leistung, den Betrag, den
 Schuldner und Gläubiger ohne diese Beziehungen vereinbart hätten, so wird dieser
@@ -470,38 +528,53 @@ Gewinne aus der Veräusserung von Vermögen
 6 Absatz 2 können in dem Vertragsstaat besteuert werden, in dem dieses Vermögen
 liegt.
 2. Gewinne aus der Veräusserung beweglichen Vermögens, das Betriebsvermögen
-einer Betriebsstätte darstellt, die ein Unternehmen eines Vertragsstaates in dem anderen Vertragsstaat hat, oder das zu einer festen Einrichtung gehört, über die eine in
-einem Vertragsstaat ansässige Person für die Ausübung eines freien Berufes in dem
-anderen Vertragsstaat verfügt, einschliesslich derartiger Gewinne, die bei der Veräusserung einer solchen Betriebsstätte (allein oder zusammen mit dem übrigen Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können in dem anderen Staat besteuert werden. ...8
-3. Gewinne aus der Veräusserung von Seeschiffen oder Luftfahrzeugen, die im internationalen Verkehr betrieben werden oder von beweglichem Vermögen, das dem
-Betrieb dieser Schiffe oder Luftfahrzeuge dient, können nur in dem Vertragsstaat
+einer Betriebsstätte darstellt, die ein Unternehmen eines Vertragsstaates in dem
+anderen Vertragsstaat hat, oder das zu einer festen Einrichtung gehört, über die eine
+in einem Vertragsstaat ansässige Person für die Ausübung eines freien Berufes in
+dem anderen Vertragsstaat verfügt, einschliesslich derartiger Gewinne, die bei der
+Veräusserung einer solchen Betriebsstätte (allein oder zusammen mit dem übrigen
+Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können in dem
+anderen Staat besteuert werden. …13
+3. Gewinne aus der Veräusserung von Seeschiffen oder Luftfahrzeugen, die im
+internationalen Verkehr betrieben werden oder von beweglichem Vermögen, das
+dem Betrieb dieser Schiffe oder Luftfahrzeuge dient, können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des
+Unternehmens befindet.14
 
-8
+12
+13
+14
 
-Zweiter Satz aufgehoben durch Art. 5 Ziff. 1 des Prot. vom 11. März 1997, von der
+10
+
+Fassung gemäss Art. III Abs. 2 des Prot. vom 21. Aug. 2009, von der BVers genehmigt
+am 18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+Zweiter Satz aufgehoben durch Art. 5 Abs. 1 des Prot. vom 11. März 1997, von der
 BVers genehmigt am 19. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+Fassung gemäss Art. 5 Abs. 2 des Prot. vom 11. März 1997, von der BVers genehmigt am
+19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
 
-9
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 0.672.931.41
 
-Doppelbesteuerung
-
-besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.9
 4. Auf Gewinne des dänischen, norwegischen und schwedischen Luftfahrtkonsortiums Scandinavian Airlines System (SAS) findet Absatz 3 Anwendung, jedoch nur
 nach Massgabe der Beteiligung der SAS Danmark A/S, des dänischen Partners im
-Scandinavian Airlines System (SAS), in diesem Konsortium.10
+Scandinavian Airlines System (SAS), in diesem Konsortium.15
 5. Gewinne aus der Veräusserung des in den Absätzen 1 bis 4 nicht genannten Vermögens können nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer
-ansässig ist.11
+ansässig ist.16
 Art. 14
 
 Selbständige Arbeit
 
-1. Einkünfte, die eine in einem Vertragsstaat ansässige Person aus einem freien Beruf oder aus sonstiger selbständiger Tätigkeit ähnlicher Art bezieht, können nur in
+1. Einkünfte, die eine in einem Vertragsstaat ansässige Person aus einem freien
+Beruf oder aus sonstiger selbständiger Tätigkeit ähnlicher Art bezieht, können nur in
 diesem Staat besteuert werden, es sei denn, dass die Person für die Ausübung ihrer
 Tätigkeit in dem anderen Vertragsstaat regelmässig über eine feste Einrichtung verfügt. Verfügt sie über eine solche feste Einrichtung, so können die Einkünfte in dem
 anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser festen Einrichtung zugerechnet werden können.
-2. Der Ausdruck «freier Beruf» umfasst insbesondere die selbständig ausgeübte wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende Tätigkeit sowie die selbständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure, Architekten, Zahnärzte und Bücherrevisoren.
+2. Der Ausdruck «freier Beruf» umfasst insbesondere die selbständig ausgeübte
+wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende
+Tätigkeit sowie die selbständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure,
+Architekten, Zahnärzte und Bücherrevisoren.
 Art. 15
 
 Unselbständige Arbeit
@@ -516,30 +589,7 @@ ansässige Person für eine in dem anderen Vertragsstaat ausgeübte unselbständ
 Arbeit bezieht, nur in dem erstgenannten Staat besteuert werden, wenn
 a)
 
-9
-
-10
-
-11
-
-10
-
-der Empfänger sich in dem anderen Staat insgesamt nicht länger als 183
-Tage während des betreffenden Steuerjahres aufhält,
-
-Fassung gemäss Art. 5 Ziff. 2 des Prot. vom 11. März 1997, von der BVers genehmigt
-am 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III
-1118).
-Eingefügt durch Art. 5 Ziff. 3 des Prot. vom 11. März 1997, von der BVers genehmigt
-am 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III
-1118).
-Eingefügt durch Art. 5 Ziff. 4 des Prot. vom 11. März 1997, von der BVers genehmigt
-am 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III
-1118).
-
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
-
-0.672.931.41
+der Empfänger sich in dem anderen Staat insgesamt nicht länger als 183 Tage während des betreffenden Steuerjahres aufhält,
 
 b)
 
@@ -551,45 +601,14 @@ c)
 die Vergütungen nicht von einer Betriebsstätte oder einer festen Einrichtung
 getragen werden, die der Arbeitgeber in dem anderen Staat hat.
 
-3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen
-für unselbständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges im internationalen Verkehr ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem
-sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet. Werden
-diese Vergütungen in diesem Staat nicht besteuert, so können sie in dem anderen
-Vertragsstaat besteuert werden.
-4. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen, die eine in Dänemark ansässige Person für unselbständige Arbeit bezieht, die
-an Bord eines vom Konsortium Scandinavian Airlines System (SAS) im internationalen Verkehr betriebenen Luftfahrzeugs ausgeübt wird, nur in Dänemark besteuert
-werden.12
-Art. 16
+3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges im
+internationalen Verkehr ausgeübt wird, in dem Vertragsstaat besteuert werden, in
+15
+16
 
-Aufsichtsrats- und Verwaltungsratsvergütungen
-
-Aufsichtsrats- oder Verwaltungsratsvergütungen und ähnliche Zahlungen, die eine
-in einem Vertragsstaat ansässige Person in ihrer Eigenschaft als Mitglied des Aufsichts- oder Verwaltungsrates einer Gesellschaft bezieht, die in dem anderen Vertragsstaat ansässig ist, können in dem anderen Staat besteuert werden.
-Art. 17
-
-Künstler und Sportler
-
-Ungeachtet der Artikel 7, 14 und 15 können Einkünfte, die berufsmässige Künstler,
-wie Bühnen, Film, Rundfunk- oder Fernsehkünstler und Musiker, sowie Sportler aus
-ihrer in dieser Eigenschaft persönlich ausgeübten Tätigkeit beziehen, in dem Vertragsstaat besteuert werden, in dem sie diese Tätigkeit ausüben. Das gilt auch für die
-Einkünfte, die einer anderen Person für die Tätigkeit oder Überlassung des Künstlers, Sportlers oder Artisten zufliessen.
-Art. 18
-
-Ruhegehälter
-
-Vorbehaltlich des Artikels 19 können Ruhegehälter und ähnliche Vergütungen, die
-einer in einem Vertragsstaat ansässigen Person für frühere unselbständige Arbeit gezahlt werden, nur in diesem Staat besteuert werden.
-Art. 19
-
-Öffentliche Funktionen
-
-Vergütungen, einschliesslich der Ruhegehälter, die von einem Vertragsstaat, einer
-seiner politischen Unterabteilungen, einer seiner lokalen Körperschaften oder von
-einer juristischen Person des öffentlichen Rechts dieses Vertragsstaates unmittelbar
-oder aus einem Sondervermögen an eine natürliche Person für erbrachte Dienste
-12
-
-Eingefügt durch Art. 6 des Prot. vom 11. März 1997, von der BVers genehmigt am
+Eingefügt durch Art. 5 Abs. 3 des Prot. vom 11. März 1997, von der BVers genehmigt am
+19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+Eingefügt durch Art. 5 Abs. 4 des Prot. vom 11. März 1997, von der BVers genehmigt am
 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
 
 11
@@ -598,13 +617,82 @@ Eingefügt durch Art. 6 des Prot. vom 11. März 1997, von der BVers genehmigt am
 
 Doppelbesteuerung
 
-gewährt werden, können nur in diesem Staat besteuert werden. Jedoch können Vergütungen, ausgenommen Ruhegehälter, für Dienste, die in dem anderen Vertragsstaat von einem Staatsangehörigen dieses Staates erbracht werden, der nicht zugleich die Staatsangehörigkeit des erstgenannten Staates besitzt, nur in dem anderen
-Staat besteuert werden.
+dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
+Werden diese Vergütungen in diesem Staat nicht besteuert, so können sie in dem
+anderen Vertragsstaat besteuert werden.
+4. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen, die eine in Dänemark ansässige Person für unselbständige Arbeit bezieht, die an
+Bord eines vom Konsortium Scandinavian Airlines System (SAS) im internationalen
+Verkehr betriebenen Luftfahrzeugs ausgeübt wird, nur in Dänemark besteuert werden.17
+Art. 16
+
+Aufsichtsrats- und Verwaltungsratsvergütungen
+
+Aufsichtsrats- oder Verwaltungsratsvergütungen und ähnliche Zahlungen, die eine in
+einem Vertragsstaat ansässige Person in ihrer Eigenschaft als Mitglied des Aufsichts- oder Verwaltungsrates einer Gesellschaft bezieht, die in dem anderen Vertragsstaat ansässig ist, können in dem anderen Staat besteuert werden.
+Art. 17
+
+Künstler und Sportler
+
+Ungeachtet der Artikel 7, 14 und 15 können Einkünfte, die berufsmässige Künstler,
+wie Bühnen, Film, Rundfunk- oder Fernsehkünstler und Musiker, sowie Sportler aus
+ihrer in dieser Eigenschaft persönlich ausgeübten Tätigkeit beziehen, in dem Vertragsstaat besteuert werden, in dem sie diese Tätigkeit ausüben. Das gilt auch für die
+Einkünfte, die einer anderen Person für die Tätigkeit oder Überlassung des Künstlers, Sportlers oder Artisten zufliessen.
+Art. 1818
+
+Ruhegehälter19
+
+1. Ruhegehälter und andere ähnliche Vergütungen, die aus einem Vertragsstaat
+stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden,
+können, ungeachtet dessen, ob sie als Gegenleistung für vergangene Erwerbstätigkeit gezahlt werden oder nicht, im erstgenannten Staat besteuert werden, wenn:
+
+17
+18
+19
+
+12
+
+a)
+
+der Begünstigte des Vorsorgeplans die von ihm bezahlten Beiträge an den
+Vorsorgeplan im erstgenannten Vertragsstaat nach dem Recht dieses Staates
+vom steuerbaren Einkommen in Abzug gebracht hat; oder
+
+b)
+
+die Beiträge des Arbeitgebers an den Vorsorgeplan des Begünstigten im
+erstgenannten Vertragsstaat nach dem Recht dieses Staates nicht als steuerbares Einkommen des Begünstigten erfasst wurden.
+
+Eingefügt durch Art. 6 des Prot. vom 11. März 1997, von der BVers genehmigt am
+19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+Fassung gemäss Art. IV des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+Für Ruhegehälter, die am Tag der Unterzeichnung des Protokolls bereits liefen und an
+Empfänger gezahlt werden, die ihren Wohnsitz vor diesem Zeitpunkt von einem Vertragsstaat in den anderen Vertragsstaat verlegt haben, gilt die bisherige Regelung weiter
+(AS 1974 1720).
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
+
+0.672.931.41
+
+2. Der in diesem Artikel verwendete Ausdruck «Ruhegehälter und andere ähnliche
+Leistungen» umfasst keine Leistungen aufgrund der Gesetze über die soziale Sicherheit eines Vertragsstaates.
+Art. 19
+
+Öffentliche Funktionen
+
+Vergütungen, einschliesslich der Ruhegehälter, die von einem Vertragsstaat, einer
+seiner politischen Unterabteilungen, einer seiner lokalen Körperschaften oder von
+einer juristischen Person des öffentlichen Rechts dieses Vertragsstaates unmittelbar
+oder aus einem Sondervermögen an eine natürliche Person für erbrachte Dienste
+gewährt werden, können nur in diesem Staat besteuert werden. Jedoch können Vergütungen, ausgenommen Ruhegehälter, für Dienste, die in dem anderen Vertragsstaat von einem Staatsangehörigen dieses Staates erbracht werden, der nicht zugleich
+die Staatsangehörigkeit des erstgenannten Staates besitzt, nur in dem anderen Staat
+besteuert werden.
 Art. 20
 
 Studenten
 
-Zahlungen, die ein Student, Praktikant oder Lehrling, der in einem Vertragsstaat ansässig ist oder vorher dort ansässig war und der sich in dem anderen Vertragsstaat
+Zahlungen, die ein Student, Praktikant oder Lehrling, der in einem Vertragsstaat
+ansässig ist oder vorher dort ansässig war und der sich in dem anderen Vertragsstaat
 ausschliesslich zum Studium oder zur Ausbildung aufhält, für seinen Unterhalt, sein
 Studium oder seine Ausbildung erhält, werden in dem anderen Staat nicht besteuert,
 sofern ihm diese Zahlungen aus Quellen ausserhalb des anderen Staates zufliessen.
@@ -612,8 +700,15 @@ Art. 21
 
 Nicht ausdrücklich erwähnte Einkünfte
 
-Die in den vorstehenden Artikeln nicht ausdrücklich erwähnten Einkünfte einer in
-einem Vertragsstaat ansässigen Person können nur in diesem Staat besteuert werden.
+1. Die in den vorstehenden Artikeln nicht ausdrücklich erwähnten Einkünfte einer
+in einem Vertragsstaat ansässigen Person können nur in diesem Staat besteuert
+werden.
+2. Absatz 1 ist auf andere Einkünfte als solche aus unbeweglichem Vermögen im
+Sinne von Artikel 6 Absatz 2 nicht anwendbar, wenn der in einem Vertragsstaat
+ansässige Empfänger im anderen Vertragsstaat eine gewerbliche Tätigkeit durch
+eine dort gelegene Betriebsstätte oder eine selbstständige Arbeit durch eine dort
+gelegene feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die
+Einkünfte gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehören. In diesen Fällen ist Artikel 7 oder Artikel 14 anzuwenden.20
 
 Abschnitt IV: Besteuerung des Vermögens
 Art. 22
@@ -621,32 +716,35 @@ Art. 22
 Vermögen
 
 1. Unbewegliches Vermögen im Sinne des Artikels 6 Absatz 2 kann in dem Vertragsstaat besteuert werden, in dem dieses Vermögen liegt.
-2. Bewegliches Vermögen, das Betriebsvermögen einer Betriebsstätte eines Unternehmens darstellt oder das zu einer der Ausübung eines freien Berufes dienenden festen Einrichtung gehört, kann in dem Vertragsstaat besteuert werden, in dem sich
+
+20
+
+Eingefügt durch Art. V Abs. 2 des Prot. vom 21. Aug. 2009, von der BVers genehmigt
+am 18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+
+13
+
+0.672.931.41
+
+Doppelbesteuerung
+
+2. Bewegliches Vermögen, das Betriebsvermögen einer Betriebsstätte eines Unternehmens darstellt oder das zu einer der Ausübung eines freien Berufes dienenden
+festen Einrichtung gehört, kann in dem Vertragsstaat besteuert werden, in dem sich
 die Betriebsstätte oder die feste Einrichtung befindet.
 3. Seeschiffe und Luftfahrzeuge im internationalen Verkehr sowie bewegliches
 Vermögen, das dem Betrieb dieser Schiffe und Luftfahrzeuge dient, können nur in
 dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
-4. Alle anderen Vermögensteile einer in einem Vertragsstaat ansässigen Person können nur in diesem Staat besteuert werden.
+4. Alle anderen Vermögensteile einer in einem Vertragsstaat ansässigen Person
+können nur in diesem Staat besteuert werden.
 
 Abschnitt V: Methoden zur Vermeidung der Doppelbesteuerung
 Art. 23
 1. In Dänemark wird eine Doppelbesteuerung wie folgt vermieden:
 a)
 
-12
-
 Bezieht eine in Dänemark ansässige Person Einkünfte oder hat sie Vermögen und können diese Einkünfte oder dieses Vermögen nach diesem Abkommen in der Schweiz besteuert werden, so rechnet Dänemark vorbehaltlich des Buchstabens c
-
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
-
-i)
-
-ii)
-
-0.672.931.41
-
-auf der vom Einkommen dieser Person zu erhebenden Steuer den Betrag an, der der in der Schweiz gezahlten Steuer vom Einkommen entspricht;
-auf der vom Vermögen dieser Person zu erhebenden Steuer den Betrag
+i) auf der vom Einkommen dieser Person zu erhebenden Steuer den Betrag an, der der in der Schweiz gezahlten Steuer vom Einkommen entspricht;
+ii) auf der vom Vermögen dieser Person zu erhebenden Steuer den Betrag
 an, der der in der Schweiz gezahlten Steuer vom Vermögen entspricht;
 
 b)
@@ -663,14 +761,53 @@ nur in der Schweiz besteuert werden, so kann Dänemark diese Einkünfte
 oder dieses Vermögen in die Bemessungsgrundlage einbeziehen. Dänemark
 bringt jedoch von der Einkommensteuer oder von der Vermögenssteuer den
 Teil der Einkommensteuer oder Vermögenssteuer in Abzug, der anteilig auf
-die aus der Schweiz bezogenen Einkünfte oder auf das in der Schweiz gehaltene Vermögen entfällt.13
+die aus der Schweiz bezogenen Einkünfte oder auf das in der Schweiz gehaltene Vermögen entfällt.21
 
-2. Bei einer in der Schweiz ansässigen Person nimmt die Schweiz die Einkünfte
-oder Vermögensteile, für die nach den vorhergehenden Artikeln Dänemark ein Besteuerungsrecht hat, von der Besteuerung aus; sie kann aber bei der Festsetzung der
-Steuer für das übrige Einkommen oder die übrigen Vermögensteile dieser Person
-den Steuersatz anwenden, der anzuwenden wäre, wenn die betreffenden Einkünfte
-oder Vermögensteile nicht von der Besteuerung ausgenommen wären.
-3. ...14
+2.22 In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
+
+21
+22
+
+14
+
+Fassung gemäss Art. 7 Abs. 1 des Prot. vom 11. März 1997, von der BVers genehmigt am
+19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+Fassung gemäss Art. VI des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
+
+0.672.931.41
+
+a)
+
+Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen und können diese Einkünfte oder dieses Vermögen nach diesem Abkommen in Dänemark besteuert werden, so nimmt die Schweiz, unter Vorbehalt von Buchstabe b, diese Einkünfte oder dieses Vermögen von der
+Besteuerung aus; sie kann aber bei der Festsetzung der Steuer für das übrige
+Einkommen oder das übrige Vermögen dieser ansässigen Person den Steuersatz anwenden, der anzuwenden wäre, wenn die betreffenden Einkünfte oder
+das betreffende Vermögen nicht von der Besteuerung ausgenommen wären.
+
+b)
+
+Bezieht eine in der Schweiz ansässige Person Dividenden, die nach Artikel 10 in Dänemark besteuert werden können, so gewährt die Schweiz dieser
+ansässigen Person auf Antrag eine Entlastung. Die Entlastung besteht:
+(i) in der Anrechnung der nach Artikel 10 in Dänemark erhobenen Steuer
+auf die vom Einkommen dieser ansässigen Person geschuldete schweizerische Steuer; der anzurechnende Betrag darf jedoch den Teil der vor
+der Anrechnung ermittelten schweizerischen Steuer nicht übersteigen,
+der auf die Einkünfte entfällt, die in Dänemark besteuert werden können; oder
+(ii) in einer pauschalen Ermässigung der schweizerischen Steuer; oder
+(iii) in einer teilweisen Befreiung der betreffenden Dividenden von der
+schweizerischen Steuer, mindestens aber im Abzug der in Dänemark
+erhobenen Steuer vom Bruttobetrag der Dividenden.
+Die Schweiz bestimmt die Art der Entlastung gemäss den Vorschriften über
+die Durchführung von zwischenstaatlichen Abkommen des Bundes zur
+Vermeidung der Doppelbesteuerung und ordnet das Verfahren dementsprechend.
+
+c)
+
+Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in Dänemark ansässigen Gesellschaft bezieht, geniesst bei der Erhebung der
+schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, die ihr zustehen würden, wenn die die Dividenden zahlende Gesellschaft in der Schweiz ansässig wäre.
+
+3. …23
 
 Abschnitt VI: Besondere Bestimmungen
 Art. 24
@@ -678,32 +815,29 @@ Art. 24
 Gleichbehandlung
 
 1. Die Staatsangehörigen eines Vertragsstaates dürfen in dem anderen Vertragsstaat
-weder einer Besteuerung noch einer damit zusammenhängenden Verpflichtung unterworfen werden, die anders oder belastender sind als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen die Staatsangehörigen des anderen
-Staates unter gleichen Verhältnissen unterworfen sind oder unterworfen werden
-können.
+weder einer Besteuerung noch einer damit zusammenhängenden Verpflichtung
+unterworfen werden, die anders oder belastender sind als die Besteuerung und die
+damit zusammenhängenden Verpflichtungen, denen die Staatsangehörigen des
+anderen Staates unter gleichen Verhältnissen unterworfen sind oder unterworfen
+werden können.
+23
+
+Aufgehoben durch Art. 7 Abs. 2 des Prot. vom 11. März 1997, von der BVers genehmigt
+am 19. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
+
+15
+
+0.672.931.41
+
+Doppelbesteuerung
+
 2. Der Ausdruck «Staatsangehörige» bedeutet:
 a)
-
-13
-
-14
 
 alle natürlichen Personen, die die Staatsangehörigkeit eines Vertragsstaates
 besitzen;
 
-Fassung gemäss Art. 7 Ziff. 1 des Prot. vom 11. März 1997, von der BVers genehmigt
-am 19. Dez. 1997 und in Kraft seit 30. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III
-1118).
-Aufgehoben durch Art. 7 Ziff. 2 des Prot. vom 11. März 1997, von der BVers genehmigt
-am 19. Dez. 1997 (AS 2000 2216 2215; BBl 1997 III 1118).
-
-13
-
-0.672.931.41
-
 b)
-
-Doppelbesteuerung
 
 alle juristischen Personen, Personengesellschaften und anderen Personenvereinigungen, die nach dem in einem Vertragsstaat geltenden Recht errichtet worden sind.
 
@@ -734,19 +868,45 @@ nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich 
 3. Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens entstehen, in gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam
 darüber beraten, wie eine Doppelbesteuerung in Fällen, die in dem Abkommen nicht
 behandelt sind, vermieden werden kann.
-4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer
-Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
-Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
-zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durch-
 
-14
+16
 
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 0.672.931.41
 
-geführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
+4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer
+Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
+Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
+zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
+5.24 Hat eine Person:
+a)
+
+der zuständigen Behörde eines Vertragsstaats gemäss Absatz 1 einen Fall
+auf der Grundlage unterbreitet, dass die Massnahmen eines Vertragsstaats
+oder beider Vertragsstaaten für sie zu einer Besteuerung geführt haben, die
+diesem Abkommen nicht entspricht; und
+
+b)
+
+sind die zuständigen Behörden nicht in der Lage, eine einvernehmliche Lösung im Sinn des Absatzes 2 innerhalb von drei Jahren ab der Vorlage des
+Falles an die zuständige Behörde des anderen Vertragsstaats herbeizuführen;
+
+so sind alle ungelösten Streitpunkte dieses Falles auf Ersuchen dieser Person einem
+Schiedsverfahren zuzuleiten. Die ungelösten Streitpunkte dürfen jedoch dann nicht
+einem Schiedsverfahren zugeleitet werden, wenn in dieser Angelegenheit bereits
+eine Entscheidung durch ein Gericht oder ein Verwaltungsgericht eines der beiden
+Staaten ergangen ist. Sofern nicht eine von diesem Fall unmittelbar betroffene
+Person, die den Schiedsspruch umsetzende Verständigungsregelung ablehnt, oder
+die zuständigen Behörden und die unmittelbar betroffenen Personen sich nicht
+innerhalb von sechs Monaten seit dem Zeitpunkt, in dem ihnen der Schiedsspruch
+bekannt gegeben wurde, auf eine abweichende Lösung einigen, ist dieser Schiedsspruch für beide Vertragsstaaten bindend und ungeachtet der Fristen des innerstaatlichen Rechts der Vertragsstaaten umzusetzen. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie das Verfahren nach diesem
+Absatz durchzuführen ist.
+Die Vertragsstaaten können dem aufgrund dieses Absatzes gebildeten Schiedsgericht die für die Durchführung des Schiedsverfahrens erforderlichen Informationen
+zugänglich machen. Die Mitglieder des Schiedsgerichts unterliegen hinsichtlich
+dieser Informationen den Geheimhaltungsvorschriften von Artikel 27 Absatz 2 des
+Abkommens.
 Art. 26
 
 Erstattungsverfahren
@@ -757,24 +917,77 @@ zur Vornahme des Steuerabzugs durch dieses Abkommen nicht berührt.
 2. Die im Abzugswege (an der Quelle) einbehaltene Steuer ist jedoch auf Antrag zu
 erstatten, soweit ihre Erhebung durch das Abkommen eingeschränkt wird.
 3. Die Frist für den Antrag auf Erstattung beträgt drei Jahre nach Ablauf des Kalenderjahres, in dem die Dividenden, Zinsen oder Lizenzgebühren fällig geworden sind.
+24
+
+Eingefügt durch Art. VII des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+
+17
+
+0.672.931.41
+
+Doppelbesteuerung
+
 4. Die Anträge müssen stets eine amtliche Bescheinigung des Staates, in dem der
 Steuerpflichtige ansässig ist, über die Erfüllung der Voraussetzungen für die unbeschränkte Steuerpflicht in diesem Staat enthalten.
 5. Die zuständigen Behörden werden sich über die weiteren Einzelheiten des Verfahrens gemäss Artikel 25 verständigen.
-Art. 27
+Art. 2725
 
 Austausch von Informationen
 
-1. Die zuständigen Behörden der Vertragsstaaten können auf Verlangen diejenigen
-(gemäss den Steuergesetzgebungen der beiden Staaten im Rahmen der normalen
-Verwaltungspraxis erhältlichen) Auskünfte austauschen, die notwendig sind für eine
-richtige Durchführung dieses Abkommens. Jede auf diese Weise ausgetauschte Auskunft soll geheimgehalten und niemandem zugänglich gemacht werden, der sich
-nicht mit der Veranlagung, der Erhebung, der Rechtsprechung oder der Strafverfolgung hinsichtlich der unter dieses Abkommen fallenden Steuern befasst. Auskünfte,
-die irgendein Handels- oder Bank-, gewerbliches oder Berufsgeheimnis oder ein Geschäftsverfahren offenbaren würden, dürfen nicht ausgetauscht werden.
-2. Die Bestimmungen dieses Artikels dürfen auf keinen Fall dahin ausgelegt werden,
-dass sie einem der Vertragsstaaten die Verpflichtung auferlegen, Verwaltungsmassnahmen durchzuführen, die von seinen eigenen Vorschriften oder von seiner Verwaltungspraxis abweichen oder die seiner Souveränität, seiner Sicherheit, seinen
-allgemeinen Interessen oder dem Ordre public widersprechen, oder Angaben zu
-vermitteln, die nicht auf Grund seiner eigenen und auf Grund der Gesetzgebung des
-ersuchenden Staates beschafft werden können.
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern
+voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung
+nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1
+nicht eingeschränkt.
+2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich
+der Gerichte und der Verwaltungsbehörden) zugänglich gemacht werden, die mit der
+Veranlagung oder der Erhebung, der Vollstreckung oder Strafverfolgung oder mit
+der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten Steuern
+befasst sind. Diese Personen oder Behörden dürfen die Informationen nur für diese
+Zwecke verwenden. Sie dürfen die Informationen in einem öffentlichen Gerichtsverfahren oder in einer Gerichtsentscheidung offenlegen. Ungeachtet der vorstehenden
+Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen für andere
+Zwecke verwenden, wenn solche Informationen nach dem Recht beider Staaten für
+solche andere Zwecke verwendet werden dürfen und die zuständige Behörde desjenigen Staates, der die Informationen erteilt hat, dieser anderen Verwendung zustimmt.
+3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
+a)
+
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder auf dem üblichen
+Verwaltungsweg dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+4. Ersucht ein Vertragsstaat gemäss diesem Artikel um Informationen, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn dieser andere Staat diese Informationen für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden
+25
+
+18
+
+Fassung gemäss Art. VIII des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
+
+0.672.931.41
+
+Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei
+diese jedoch nicht so auszulegen sind, dass ein Vertragsstaat die Erteilung von
+Informationen nur deshalb ablehnen kann, weil er kein innerstaatliches steuerliches
+Interesse an solchen Informationen hat.
+5. Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer
+Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder
+Treuhänder befinden oder weil sie sich auf das Eigentum an einer Person beziehen.
+Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats über die
+Befugnis, die Offenlegung der in diesem Absatz genannten Informationen durchzusetzen.
 Art. 28
 
 Verschiedenes
@@ -782,22 +995,40 @@ Verschiedenes
 1. Ein unverteilter Nachlass gilt als in dem Vertragsstaat ansässig, in dem der Erblasser im Sinne von Artikel 4 ansässig gewesen ist.
 2. Einkommen, das aus einer Erbschaft herrührt, oder Vermögen, das zu ihr gehört,
 kann insoweit nach den Bestimmungen dieses Abkommens beim Erwerber im anderen Vertragsstaat besteuert werden, als nicht der unverteilte Nachlass selbst in dem
-Vertragsstaat, in dem der Erblasser seinen letzten Wohnsitz gehabt hat, der Besteuerung für das in Rede stehende Einkommen und Vermögen unterliegt. Zur Vermei15
+Vertragsstaat, in dem der Erblasser seinen letzten Wohnsitz gehabt hat, der Besteuerung für das in Rede stehende Einkommen und Vermögen unterliegt. Zur Vermeidung der Doppelbesteuerung in Einzelfällen werden sich die zuständigen Behörden
+der beiden Vertragsstaaten gegebenenfalls verständigen.
+3.26 Beiträge, die von oder für Rechnung einer natürlichen Person, die in einem
+Vertragsstaat Dienste leistet, an eine im anderen Vertragsstaat errichtete und dort
+steuerlich anerkannte Vorsorgeeinrichtung oder andere ähnliche Einrichtung, die
+Vorsorgepläne anbietet, entrichtet werden, sind für Zwecke der Ermittlung der im
+erstgenannten Staat von der natürlichen Person zu zahlenden Steuer und der Ermittlung der Unternehmensgewinne, die dort besteuert werden können, in gleicher
+Weise und unter den gleichen Bedingungen und Einschränkungen zu behandeln wie
+Beiträge, die an eine im erstgenannten Staat steuerlich anerkannte Vorsorgeeinrichtung gezahlt werden, sofern:
+a)
+
+die natürliche Person unmittelbar vor der Aufnahme ihrer Tätigkeit in diesem Staat dort nicht ansässig war und schon zu diesem Zeitpunkt der Vorsorgeeinrichtung angehört hatte; und
+
+b)
+
+die zuständige Behörde dieses Vertragsstaats anerkennt, dass die Vorsorgeeinrichtung allgemein einer Vorsorgeeinrichtung entspricht, die in diesem
+Staat als solche für steuerliche Zwecke anerkannt ist.
+
+4. …27
+
+26
+27
+
+Fassung gemäss Art. IX des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+Aufgehoben durch Art. IX des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und mit Wirkung seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+
+19
 
 0.672.931.41
+Art. 29
 
 Doppelbesteuerung
-
-dung der Doppelbesteuerung in Einzelfällen werden sich die zuständigen Behörden
-der beiden Vertragsstaaten gegebenenfalls verständigen.
-3. Beiträge von in Dänemark ansässigen schweizerischen Staatsangehörigen an die
-öffentliche schweizerische Alters-, Hinterlassenen- und Invalidenversicherung werden in Dänemark zum Abzug vom steuerpflichtigen Einkommen zugelassen.
-4. Beiträge, die eine in einem Vertragsstaat ansässige natürliche Person, die nicht
-die Staatsangehörigkeit dieses Vertragsstaates besitzt, an eine steuerlich anerkannte
-Personalfürsorgeeinrichtung im anderen Vertragsstaat zahlt, der die Person schon
-angehört hat, bevor sie im erstgenannten Vertragsstaat ansässig geworden ist, werden im erstgenannten Vertragsstaat in gleicher Weise zum Abzug vom steuerpflichtigen Einkommen zugelassen wie Beiträge an eine steuerlich anerkannte Personalfürsorgeeinrichtung in diesem Staat; Beiträge des Arbeitgebers gelten in diesem
-Falle nicht als steuerpflichtiges Einkommen des Arbeitnehmers.
-Art. 29
 
 Diplomatische und konsularische Beamte
 
@@ -817,15 +1048,7 @@ Art. 30
 Ausdehnung des territorialen Geltungsbereichs
 
 1. Dieses Abkommen kann entweder als Ganzes oder mit den erforderlichen Änderungen auf jeden Teil des Gebiets von Dänemark, der nach Artikel 3 Absatz 1 Buchstabe a ausdrücklich vom Geltungsbereich dieses Abkommens ausgenommen ist,
-ausgedehnt werden, in dem Steuern erhoben werden, die gleich oder im wesentlichen ähnlich den Steuern sind, für die das Abkommen gilt. Eine solche Ausdehnung
-wird von dem Zeitpunkt an und mit den Änderungen und Bedingungen wirksam, die
-zwischen den Vertragsstaaten durch auf diplomatischem Weg auszutauschende Noten vereinbart werden.
-16
-
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
-
-0.672.931.41
-
+ausgedehnt werden, in dem Steuern erhoben werden, die gleich oder im wesentlichen ähnlich den Steuern sind, für die das Abkommen gilt. Eine solche Ausdehnung wird von dem Zeitpunkt an und mit den Änderungen und Bedingungen wirksam, die zwischen den Vertragsstaaten durch auf diplomatischem Weg auszutauschende Noten vereinbart werden.
 2. Haben die beiden Vertragsstaaten nichts anderes vereinbart, so tritt mit der Beendigung dieses Abkommens durch einen Vertragsstaat nach Artikel 32 das Abkommen auch für jedes Gebiet ausser Kraft, auf das es nach diesem Artikel ausgedehnt
 worden ist.
 
@@ -834,12 +1057,19 @@ Art. 31
 
 Inkrafttreten
 
-1. Das Abkommen tritt mit dem Austausch der Noten, die den Abschluss des in jedem der Vertragsstaaten für das Inkrafttreten erforderlichen verfassungsrechtlichen
+1. Das Abkommen tritt mit dem Austausch der Noten, die den Abschluss des in
+jedem der Vertragsstaaten für das Inkrafttreten erforderlichen verfassungsrechtlichen
 Verfahrens bestätigen, in Kraft, und das Abkommen findet hierauf Anwendung
 a)
 
+20
+
 auf die im Abzugswege an der Quelle erhobenen Steuern von Dividenden
 und Zinsen, die nach dem 31. Dezember 1973 fällig werden;
+
+0.672.931.41
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 b)
 
@@ -852,7 +1082,7 @@ schweizerischen Steuern vom Einkommen und vom Vermögen.
 
 2. Mit dem Inkrafttreten dieses Abkommens tritt das Abkommen zwischen der
 Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und
-vom Vermögen vom 14. Januar 195715 ausser Kraft. Seine Bestimmungen finden
+vom Vermögen vom 14. Januar 195728 ausser Kraft. Seine Bestimmungen finden
 nicht mehr Anwendung auf Steuern, auf die dieses Abkommen nach Absatz 1 anzuwenden ist.
 Art. 32
 
@@ -862,9 +1092,6 @@ Dieses Abkommen bleibt in Kraft, solange es nicht von einem der Vertragsstaaten
 gekündigt worden ist. Jeder Vertragsstaat kann das Abkommen auf diplomatischem
 Wege unter Einhaltung einer Frist von mindestens sechs Monaten zum Ende eines
 Kalenderjahres kündigen. In diesem Fall findet das Abkommen letztmals Anwendung
-
-15
-
 a)
 
 auf die im Abzugswege an der Quelle erhobenen Steuern auf Dividenden
@@ -882,14 +1109,6 @@ c)
 auf die sonstigen schweizerischen Steuern vom Einkommen und vom Vermögen, die für das Kalenderjahr, auf dessen Ende die Kündigung erfolgt ist,
 erhoben werden.
 
-[AS 1957 757]
-
-17
-
-0.672.931.41
-
-Doppelbesteuerung
-
 Geschehen zu Bern, im Doppel, am 23. November 1973, in deutscher und dänischer
 Urschrift, die gleicherweise authentisch sind.
 
@@ -903,11 +1122,15 @@ Graber
 
 Melchior
 
-18
+28
 
-Steuern vom Einkommen und vom Vermögen - Abk. mit Dänemark
+[AS 1957 757]
+
+21
 
 0.672.931.41
+
+Doppelbesteuerung
 
 Verhandlungsprotokoll
 Vom 17. Mai 1973
@@ -940,10 +1163,249 @@ Locher
 
 Thielsen
 
-19
+22
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
 
 0.672.931.41
 
-20
+Protokoll29
+Die Schweizerische Eidgenossenschaft
+und
+das Königreich Dänemark
+haben sich bei der Unterzeichnung des Protokolls zwischen der Schweizerischen
+Eidgenossenschaft und dem Königreich Dänemark zur Änderung des Abkommens
+zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen, unterzeichnet in Bern am 23. November 1973, geändert
+durch das am 11. März 1997 in Kopenhagen unterzeichnete Protokoll, auf die folgenden Bestimmungen geeinigt, die einen integrierenden Bestandteil des Abkommens bilden:
+1. Zu Art. 10 Abs. 3 Bst. b und zu Art. 28 Abs. 3
+Es besteht Einvernehmen darüber, dass der Ausdruck «Vorsorgeeinrichtung oder
+andere ähnliche Einrichtung, die Vorsorgepläne anbietet» folgende Einrichtungen
+sowie alle gleichen oder im Wesentlichen vergleichbaren Einrichtungen umfasst, die
+aufgrund von nach der Unterzeichnung des Protokolls erlassenen Gesetzen errichtet
+werden:
+a)
+
+in Dänemark, Vorsorgeeinrichtungen gemäss Teil I des Gesetzes über die
+Besteuerung von Pensionen (Pensionsbeskatningsloven);
+
+b)
+
+in der Schweiz, sämtliche Pläne und Modelle gemäss:
+(i) dem Bundesgesetz vom 20. Dezember 194630 über die Alters- und Hinterlassenenversicherung,
+(ii) dem Bundesgesetz vom 19. Juni 195931 über die Invalidenversicherung,
+(iii) dem Bundesgesetz vom 6. Oktober 200632 über Ergänzungsleistungen
+zur Alters-, Hinterlassenen- und Invalidenversicherung,
+(iv) dem Bundesgesetz vom 25. Juni 198233 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge, einschliesslich der nicht registrierten Vorsorgeeinrichtungen, die berufliche Vorsorgepläne anbieten,
+(v) den mit der beruflichen Vorsorge vergleichbaren anerkannten Formen
+der gebundenen Selbstvorsorge gemäss Artikel 82 des Bundesgesetzes
+vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+
+Weiter besteht Einvernehmen darüber, dass der Ausdruck «Vorsorgeeinrichtungen
+oder Vorsorgeplan» Anlagefonds und Anlagetrusts umfasst, sofern sämtliche Fondsoder Trustanteile von Vorsorgeeinrichtungen oder Vorsorgeplänen gehalten werden.
+29
+30
+31
+32
+33
+
+Eingefügt durch Art. X des Prot. vom 21. Aug. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 22. Nov. 2010 (AS 2010 5939 5937; BBl 2010 89).
+SR 831.10
+SR 831.20
+SR 831.30
+SR 831.40
+
+23
+
+0.672.931.41
+
+Doppelbesteuerung
+
+2. Zu Art. 18 und 19
+Es besteht Einvernehmen darüber, dass der in den Artikeln 18 und 19 verwendete
+Ausdruck «Ruhegehälter» nicht nur wiederkehrende Zahlungen, sondern auch
+Kapitalleistungen umfasst.
+3. Zu Art. 27
+
+24
+
+a)
+
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
+
+b)
+
+Es besteht Einvernehmen darüber, dass die in Artikel 27 vorgesehene Amtshilfe nicht Massnahmen einschliesst, die lediglich der Beweisausforschung
+dienen («fishing expeditions»).
+
+c)
+
+Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
+Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 27 des Abkommens den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+(i) den Namen und die Adresse der in eine Überprüfung oder Untersuchung einbezogenen Person(en) und, sofern verfügbar, weitere Angaben welche die Identifikation dieser Person(en) erleichtern, wie das Geburtsdatum, den Zivilstand oder die Steuernummer;
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) den Namen und die Adresse des mutmasslichen Inhabers der verlangten
+Informationen.
+
+d)
+
+Es besteht im Weiteren Einvernehmen darüber, dass Artikel 27 des Abkommens die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder spontaner Basis auszutauschen.
+
+e)
+
+Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten
+bleiben, bevor die Informationen an den ersuchenden Staat übermittelt werden. Es besteht im Weiteren Einvernehmen darüber, dass diese Bestimmung
+dazu dient, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu
+gewähren und nicht bezweckt, den wirksamen Informationsaustausch zu
+verhindern oder übermässig zu verzögern.
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
+
+0.672.931.41
+
+Artikel XI des Protokolls vom 21. August 200934
+Dieses Protokoll tritt mit dem Austausch der Noten in Kraft, welche die Erfüllung
+der verfassungsrechtlichen Erfordernisse für das Inkrafttreten des Protokolls in
+jedem Vertragsstaat bestätigen. Seine Bestimmungen finden Anwendung:
+
+34
+
+a)
+
+in Bezug auf die Artikel 10 und 23 des Abkommens für Dividenden, die am
+oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden
+Jahres fällig werden;
+
+b)
+
+in Bezug auf Artikel 18 des Abkommens für Ruhegehälter, die am oder nach
+dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Jahres fällig
+werden; ausgenommen sind Ruhegehälter, die am Tag der Unterzeichnung
+des Protokolls bereits liefen und an Empfänger gezahlt werden, die ihren
+Wohnsitz vor diesem Zeitpunkt von einem Vertragsstaat in den anderen Vertragsstaat verlegt haben;
+
+c)
+
+in Bezug auf Artikel 25 Absatz 5 des Abkommens mit der Mitteilung Dänemarks über das Inkrafttreten der Grundlage und des Verfahrens für die
+Umsetzung dieser Bestimmung im innerstaatlichen Recht oder mit dem Inkrafttreten eines Doppelbesteuerungsabkommens zwischen Dänemark und
+einem Drittstaat, das eine ähnliche Bestimmung über ein Schiedsverfahren
+enthält, je nachdem, welches dieser beiden Ereignisse früher eintritt;
+
+d)
+
+in Bezug auf Artikel 27 des Abkommens auf Steuerjahre, die am oder nach
+dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Jahres
+beginnen;
+
+e)
+
+in Bezug auf Artikel 28 Absatz 3 des Abkommens auf Beiträge, die für Steuerjahre gezahlt werden, die am oder nach dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Jahres beginnen.
+
+AS 2010 5939 5937; BBl 2010 89
+
+25
+
+0.672.931.41
+
+Doppelbesteuerung
+
+Briefwechsel vom 14./21. Juni 201235
+zwischen dem Schweizerischen Bundesrat und der
+Regierung des Königreichs Dänemark betreffend das Abkommen
+vom 23. November 1973 zur Vermeidung der Doppelbesteuerung
+auf dem Gebiete der Steuern vom Einkommen und vom Vermögen in
+der Fassung der Protokolle vom 11. März 1997 und 21. August 2009
+sowie den Briefwechsel vom 22. September 2009 betreffend
+die Ausdehnung der Protokolle auf die Färöer Inseln
+In Kraft getreten zwischen der Schweiz und Dänemark am 22. November 2010
+In Kraft getreten zwischen der Schweiz und Dänemark-Färöer am 29. November 2010
+
+Übersetzung36
+Minister für Steuern
+
+Kopenhagen, 21. Juni 2012
+Seiner Exzellenz
+Herrn Viktor Christen
+Schweizer Botschafter in
+des Königreichs Dänemark
+Kopenhagen
+
+Exzellenz,
+Ich habe die Ehre, den Empfang Ihres Briefs vom 14. Juni 2012 mit folgendem
+Inhalt zu bestätigen:
+«Ich habe die Ehre, mich auf das Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen, unterzeichnet in Bern am 23. November 197337, in der Fassung der am 11. März 199738
+und 21. August 200939 in Kopenhagen unterzeichneten Protokolle, (im Folgenden
+als ‹Abkommen› bzw. ‹Protokolle› bezeichnet) sowie den Briefwechsel vom 22.
+September 200940 betreffend die Ausdehnung der Protokolle auf die Färöer Inseln
+(im Folgenden als ‹Briefwechsel› bezeichnet) zu beziehen, und mache Ihnen namens
+des Schweizerischen Bundesrats die folgenden Vorschläge zur Verständigung:
+
+35
+36
+37
+38
+39
+40
+
+26
+
+AS 2012 5757
+Übersetzung des englischen Originaltextes.
+SR 0.672.931.41
+AS 2000 2216
+AS 2010 5939
+SR 0.672.931.412
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Dänemark
+
+0.672.931.41
+
+1. Die folgende Regel ist in Bezug auf Ersuchen um Informationsaustausch nach
+Artikel 27 (Informationsaustausch) des Abkommens anzuwenden (im Folgenden als
+‹Auslegungsregel› bezeichnet): Der Zweck der Verweisung auf Informationen, die
+voraussichtlich erheblich sind, besteht darin, einen möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu
+erlauben, «fishing expeditions» zu betreiben oder um Informationen zu ersuchen,
+deren Erheblichkeit hinsichtlich der Steuerbelange einer bestimmten steuerpflichtigen Person unwahrscheinlich ist. Die im Amtshilfegesuch zu liefernden Angaben
+sind zwar wichtige verfahrenstechnische Voraussetzungen für die Vermeidung von
+‹fishing expeditions›; sie sind jedoch nicht so auszulegen, dass sie einen wirksamen
+Informationsaustausch behindern.
+2. In Übereinstimmung mit der Auslegungsregel ist einem Amtshilfegesuch zu
+entsprechen, wenn der ersuchende Staat:
+a)
+
+die in eine Überprüfung oder Untersuchung einbezogene Person identifiziert,
+wobei diese Identifikation auch auf andere Weise als durch Angabe des Namens und der Adresse erfolgen kann; und
+
+b)
+
+den Namen und die Adresse des mutmasslichen Informationsinhabers angibt, soweit sie bekannt sind;
+
+vorausgesetzt, das Ersuchen ist keine ‹fishing expedition›.
+Sofern die oben stehenden Vorschläge die Zustimmung der Regierung des Königreichs Dänemark finden, habe ich ferner die Ehre, die Anregung zu machen, dass
+dieses Schreiben und die darauf Bezug nehmende Antwort Ihrer Exzellenz als eine
+Vereinbarung zwischen den beiden Regierungen betrachtet werden, die zwischen
+der Schweiz und Dänemark ab dem Datum des Inkrafttretens des am 21. August
+2009 in Kopenhagen unterzeichneten Protokolls zur Änderung des Abkommens und
+zwischen der Schweiz und den Färöer Inseln ab dem Datum des Inkrafttretens des
+Briefwechsels Anwendung findet.
+Genehmigen Sie die Versicherung meiner ausgezeichneten Hochachtung.»
+Ich habe die Ehre im Namen der Regierung des Königreichs Dänemark zu bestätigen, dass der Vorschlag im obenerwähnten Brief die Zustimmung der Regierung des
+Königreichs Dänemark findet. Der Brief Ihrer Exzellenz und diese Antwort werden
+daher als eine Vereinbarung zwischen den beiden Regierungen betrachtet, die zwischen der Schweiz und Dänemark ab dem Datum des Inkrafttretens des am
+21. August 2009 in Kopenhagen unterzeichneten Protokolls zur Änderung des
+Abkommens und zwischen der Schweiz und den Färöer Inseln ab dem Datum des
+Inkrafttretens des Briefwechsels Anwendung findet.
+
+Thor Möger Pedersen
+
+27
+
+0.672.931.41
+
+28
 
 Doppelbesteuerung
