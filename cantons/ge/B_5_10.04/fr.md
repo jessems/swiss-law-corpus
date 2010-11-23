@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/173793/fr"
+version: "2010-11-24"
+source: "https://www.lexfind.ch/tolv/173794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -256,15 +256,21 @@ a) mariage ou partenariat enregistré
 
 1 semaine avec traitement plein (5)
 
-b) mariage ou partenariat enregistré d’un enfant, d’un frère, d’une sœur, d’un beau-frère, d’une belle-sœur, d’un enfant 1 jour (5)
-du conjoint ou partenaire enregistré
-Dans les autres cas d’invitation à un mariage ou à un partenariat enregistré, une retenue de la moitié du traitement est
-opérée
+b) mariage ou partenariat enregistré
+d’un enfant, d’un frère, d’une sœur,
+d’un beau-frère, d’une belle-sœur,
+d’un enfant du conjoint ou partenaire enregistré
+Dans les autres cas d’invitation à un mariage ou à un partenariat enregistré, une retenue de la
+moitié du traitement est opérée
+
+1 jour (5)
+
 c) pour le père : naissance ou adoption d’un enfant
 
 2 semaines (15)
 
-d) dècès du conjoint, du partenaire enregistré, du père, de la mère, d’un enfant
+d) dècès du conjoint, du partenaire enregistré, du père, de la mère,
+d’un enfant
 
 1 semaine (5)
 
@@ -272,11 +278,13 @@ e) décès d’un ascendant ou d’un descendant au 2 e degré
 
 3 jours
 
-f) décès d’un ascendant ou d’un descendant au 1 er degré du conjoint ou du partenaire enregistré
+f) décès d’un ascendant ou d’un descendant au 1 er degré du conjoint
 
 2 jours (5)
 
-g) décès d’un ascendant ou descendant au 2 e degré du conjoint ou du partenaire enregistré, d’un oncle, d’une tante,
+ou du partenaire enregistré
+g) décès d’un ascendant ou descendant
+au 2 e degré du conjoint ou du partenaire enregistré, d’un oncle, d’une tante,
 
 1 jour (5)
 
@@ -289,16 +297,18 @@ i) décès d’autres personnes : temps nécessaire pour assister aux obsèques
 
 ½ jour à 1 jour
 
-j) maladie grave de père, mère, conjoint ou partenaire enregistré, enfant ou d’une personne en faveur de laquelle le
-membre du personnel remplit une obligation d’entretien, et qui fait ménage commun avec lui
+j) maladie grave de père, mère, conjoint
+ou partenaire enregistré, enfant ou
+d’une personne en faveur de laquelle
+le membre du personnel remplit une obligation d’entretien, et qui fait
+ménage commun avec lui
 
-3 semaines par année moyennant certificat médical dès le
-1 er jour (sauf pour les enfants jusqu’à 6 ans)
+3 semaines par année moyennant certificat médical dès le 1 er jour (sauf pour
+les enfants jusqu’à 6 ans)
 
 ou lorsque ces personnes ne font pas ménage commun avec l’intéressé
 
-2 semaines par année, avec retenue d’un quart du
-traitement(5)
+2 semaines par année, avec retenue d’un quart du traitement (5)
 
 k) déménagement
 
@@ -306,8 +316,8 @@ k) déménagement
 
 l) titres universitaires
 
-2 semaines avec traitement plein; la 3 e semaine, retenue
-d’un quart du traitement;
+2 semaines avec traitement plein; la 3 e semaine, retenue d’un quart du
+traitement;
 
 1° Lorsqu’il s’agit d’examens passés en vue d’un titre exigé, un congé peut être obtenu sans retenue de traitement pendant 2 semaines; la 3 e semaine de congé entraîne une
 retenue d’un quart de traitement; à partir de la 4e semaine, le traitement est supprimé. Lorsque la maîtresse ou le maître scinde ses examens, les différents congés pris dans le
@@ -368,11 +378,11 @@ Chapitre VII Traitements
 Art. 36 Compensation – créance
 L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel enseignant que dans la mesure où le traitement est saisissable; toutefois, les créances
 dérivant d’un dommage causé intentionnellement peuvent être compensées sans restriction.
+
 Art. 37 Service obligatoire
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoire, le membre du personnel enseignant de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l'école de recrue ou le service civil de remplacement.
-
 3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
 subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
 4 Durant une période d’avancement, le membre du personnel enseignant a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins
@@ -446,11 +456,11 @@ Art. 49 Affectation
 1 La lettre de nomination, le cas échéant de stabilisation, ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre
 école ou, le cas échéant, dans un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire non HES) que celui pour lequel il a été nommé ou, le cas échéant, stabilisé.
 En principe, un changement d'affectation ne peut entraîner de diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la
+
 résiliation des rapports de service pour motif fondé au sens de l'article129A, alinéa 3, de la loi sur l'instruction publique. (11)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
-
 Art. 50(11)
 Art. 51 Formation générale dans l'enseignement secondaire (10)
 1 Dans l'enseignement secondaire général, lorsque le département envisage une nomination, il ouvre une inscription de 15 jours au moins. (10)
@@ -531,13 +541,13 @@ Art. 58(7) Suspension provisoire
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l'Etat.
+
 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
 devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.
 Art. 59 Autorité disciplinaire
 Administrative
 
 1 Lorsque les faits reprochés à un fonctionnaire relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
-
 Civile et pénale
 
 2 Lorsque les faits reprochés à un fonctionnaire peuvent faire l’objet d’une action civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
@@ -616,11 +626,11 @@ professionnelle exigée :
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
 4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
+
 Art. 67(10) Autorité d’engagement
 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale dans l’enseignement primaire. Il relève de la direction d’établissement scolaire dans
 l’enseignement secondaire et dans l'enseignement professionnel supérieur. L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions
 d’engagement (titres et taux d’activité).
-
 Art. 67A(20) Inscription avant engagement – formation professionnelle
 Lorsqu’une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
@@ -702,11 +712,11 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
 Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
+
 2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
 Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
-
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la chargée ou le chargé d’enseignement dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
 d’enseignement, doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et
@@ -788,7 +798,6 @@ d'heures que précédemment.(20)
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
 Art. 89 Traitement
 Le traitement est fixé par la loi sur le traitement.
-
 Art. 90 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service à l’Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
@@ -866,12 +875,12 @@ décision sur recours ouvre la voie de recours auprès du Tribunal administratif
 
 Titre VI(20) Dispositions relatives aux maîtresses et maîtres stagiaires en responsabilité dans
 l'enseignement secondaire général
+
 Chapitre I(20) Définition, engagement, modalités du stage
 Art. 98(20) Conditions
 1 Peuvent être engagées en tant que maîtresses et maîtres stagiaires en responsabilité toutes les personnes inscrites à la maîtrise universitaire spécialisée en enseignement
 secondaire à l'Université de Genève, ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département.
 2 Peuvent également être engagées en tant que maîtresses et maîtres stagiaires en responsabilité les personnes engagées pour suppléer à un manque circonstanciel de maîtresses ou
-
 de maîtres stagiaires en responsabilité inscrits à la maîtrise universitaire spécialisée en enseignement secondaire à l'Université de Genève, ou dans tout institut de formation
 d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département. Le contrat de stage conclu à cette fin peut être renouvelé une fois au maximum, et ce
 l'année suivante, sauf cas de force majeure.
@@ -948,6 +957,7 @@ Art. 110 (20) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
 
 Chapitre IV(20) Fin des rapports de service
+
 Art. 111 (20) Résiliation des rapports de service
 1 Pendant toute la durée du stage, tant l'autorité d'engagement que les maîtresses et maîtres stagiaires en responsabilité peuvent résilier les rapports de service.
 2 Si le stage a duré moins d'une année, le délai de résiliation est d'un mois pour la fin d'un mois.
@@ -1025,6 +1035,7 @@ Chapitre IV Fin des rapports de service
 Art. 123 (20) Non-renouvellement
 1 Le non-renouvellement de l'engagement d'une suppléante ou d'un suppléant n'est possible que dans les cas suivants :
 a) s'il résulte de l'engagement d'un fonctionnaire ou d'une chargée ou d'un chargé d'enseignement, ou si l'activité exercée par la suppléante ou le suppléant est supprimée;
+
 b) si la suppléante ou le suppléant cesse de remplir les conditions d'engagement et, en particulier, si elle ou il ne poursuit pas régulièrement sa formation pédagogique
 complémentaire au sens de l'article 113;
 c) si les prestations professionnelles sont jugées insuffisantes.
@@ -1032,7 +1043,6 @@ c) si les prestations professionnelles sont jugées insuffisantes.
 31 mai pour le début de l'année scolaire suivante.
 3 Dans la mesure où leur engagement a duré, d'une part, plus d'une année scolaire et, d'autre part, a porté sur un poste d'enseignement, les suppléantes et les suppléants dont les
 rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
-
 Art. 124 (20) Résiliation avant la fin de l’année scolaire
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
@@ -1107,13 +1117,13 @@ Art. 134 (20) Absence pour cause de maladie ou d'accident
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
+
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
 3 En cas d'accident ou lorsque la suppléance a duré plus d'une année, les dispositions de l'article 54 sont applicables.
 
 Chapitre III(20) Responsabilité disciplinaire et sanctions
-
 Art. 135 (20) Responsabilité disciplinaire pour faute
 1 Les suppléantes ou suppléants qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le suppléantet sur les poursuites pénales dont elle ou il peut être l'objet.
@@ -1191,7 +1201,6 @@ Art. 147 (20) Principe
 1 Le traitement est fixé par la loi sur le traitement.
 2 La rémunération de la suppléante ou du suppléant auxiliaire est fixée à la journée ou à l'heure. Toutefois, lorsque la suppléance porte sur une période dépassant 3 mois, la
 rémunération est fixée sur une base mensuelle.
-
 Art. 148 (20) Absence pour cause de maladie ou d'accident
 1 En cas d'absence pour cause de maladie ou d'accident, attestée par certificat médical, ou pour cause de service obligatoire, seuls la suppléante ou le suppléant auxiliaire faisant
 l'objet d'une rétribution mensuelle ont droit à une indemnité se substituant au salaire.
@@ -1262,13 +1271,13 @@ d) faire toute remarque, critique ou suggestion propre à atteindre les buts ass
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs des membres du
 corps enseignant;
+
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
 professionnels au sein de l'Etat;
 h) participer aux efforts de réadaptation des invalides et d'insertion des personnes handicapées;
 i) veiller à l’exercice normal des droits syndicaux au sein de l’administration scolaire;
 j) se prononcer sur les cahiers des charges et les normes d’engagement de toutes les catégories de personnel enseignant.
 Art. 162 (20) Composition et organisation
-
 1 La commission paritaire est composée d’une présidente ou d’un président et de 18 membres, soit 9 représentantes et représentants du Conseil d’Etat et 9 représentantes ou
 représentants du corps enseignant.
 2 Elle est présidée par la conseillère ou le conseiller d’Etat chargé du département ou à défaut par sa représentante ou son représentant.
@@ -1295,10 +1304,20 @@ Art. 166 (20) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2002.
 Art. 167 (20) Dispositions transitoires
 1 Pour les membres du corps enseignant en 3 e année probatoire au 1 er septembre 2007, l'article 46, alinéa 2, s'applique dans son ancienne teneur du 12 juin 2002.
-Modifications du 9 juin 2010
+Modifications du 10 novembre 2010
 
-2 Les maîtresses et maîtres en formation dans la formation générale de l'enseignement secondaire qui n'ont pas achevé leur formation en juin 2010 sont soumis aux dispositions du titre
-VI dans sa nouvelle teneur.
+2 Les personnes en formation auprès de l'institut universitaire de formation des enseignants pour l'obtention de la maîtrise universitaire d'études avancées en enseignement secondaire
+qui étaient sous le statut de maîtresses ou maîtres en formation durant l'année scolaire 2009-2010 voient, pour l'année scolaire 2010-2011, leur statut de stagiaire adapté de la manière
+suivante, et ce en dérogation aux articles 100, alinéa 2, et 101 :
+a) la durée de leur contrat d'engagement s'étend du 1 er septembre 2010 au 31 août 2011;
+b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
+c) une fiche d'engagement annuel leur est remise.
+En dérogation à l'article 111, les articles 93 à 96 dans leur teneur du 9 juin 2010, réglant la fin des rapports de service pour les maîtresses et maîtres en formation dans l’enseignement
+professionnel, s’appliquent par analogie.
+En dérogation à l’article 112, alinéa 1, s'agissant des voies de recours, l’intéressé a le droit de recourir dans un délai de 30 jours auprès du Tribunal administratif dans les cas prévus à
+l’article 130B de la loi sur l'instruction publique et aux articles 4, 35, 95, 96 et 109, lettre b, du présent règlement. Au surplus, l'article 112, alinéas 2 à 6, est applicable.
+Ces conditions sont étendues à l'année scolaire 2011-2012 aux ayants droit qui n'ont pas pu achever leur formation pour une cause de maternité, d'accident, de maladie ou, cas échéant,
+dans le respect des engagements pris par l'autorité scolaire en matière de durée des études avant le 1er septembre 2010. Les cas d'abus sont réservés. (22)
 
 RSG
 
@@ -1374,3 +1393,5 @@ Renumérotation des articles :
 (d. : 121-128 >> 160-167)
 21. n.t. : rectification selon 7C/1, B 2 05 (5°cons., 24/1, 62/7)
 31.08.2010 31.08.2010
+22. n.t. : 167/2
+10.11.2010 24.11.2010
