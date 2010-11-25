@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.413"
 title: "Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule"
 lang: "de"
-version: "2002-10-01"
-source: "https://zh.odat.ch/cc/414.413-039.html"
+version: "2010-11-26"
+source: "https://zh.odat.ch/cc/414.413-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22349"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,38 +12,72 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule
 
-(vom 2. Oktober 2002)[^1]
+(vom 17. November 2010)[^1][^2]
 
-Der Regierungsrat beschliesst:
+Der Regierungsrat,
+
+gestützt auf § 7 Abs. 2 des Gesetzes über die Pädagogische Hochschule vom 25. Oktober 1999 (PHG)[^3],
+
+beschliesst:
 
 ###### § 1 Zweck
 
-Diese Verordnung regelt das besondere Aufnahmeverfahren für die praxisbegleiteten Studiengänge gemäss § 7 Abs. 2 des Gesetzes über die Pädagogische Hochschule[^2].
+Diese Verordnung regelt das besondere Aufnahmeverfahren für Quereinsteigende in Studiengänge der Kindergartenstufe, der Kindergarten/Unterstufe sowie der Primar- und Sekundarstufe I gemäss § 7 Abs. 2 PHG[^3].
 
-###### § 2 Mindestalter
+###### § 2 Zulassungsvoraussetzungen – a. Kindergartenstufe
 
-Das Mindestalter für die Zulassung zu den praxisbegleiteten Studiengängen beträgt 28 Jahre.
+Voraussetzungen für die Zulassung zu einem Studiengang der Kindergartenstufe sind:
 
-###### § 3 Assessment
+- a. vollendetes 30. Altersjahr,
+- b. mit eidgenössischem Fähigkeitszeugnis abgeschlossene berufliche Grundbildung und Berufserfahrung,
+- c. ausreichende Allgemeinbildung,
+- d. Erfahrung im Umgang mit Kindern.
 
-Alle Bewerberinnen und Bewerber haben ein Assessment-verfahren zu bestehen.
+###### § 3 b. Kindergarten/ Unterstufe sowie Primar- und Sekundarstufe I
 
-###### § 4 Provisorische Aufnahme
+<sup>1</sup> Voraussetzungen für die Zulassung zu Studiengängen der Kindergarten/Unterstufe sowie der Primar- und Sekundarstufe I sind:
 
-Wer bei der Aufnahmeprüfung nur in einem Fach eine ungenügende Note erreicht, wird provisorisch zum Studium zugelassen.
+- a. vollendetes 30. Altersjahr,
+- b. Bachelorabschluss auf Hochschulstufe bzw. gleichwertiger Ausbildungsausweis oder der Nachweis vergleichbarer Kompetenzen,
+- c. Berufserfahrung.
 
-Die Prüfung in diesem Fach ist innert Jahresfrist zu wiederholen. Aus wichtigen Gründen kann die Frist um höchstens ein Jahr erstreckt werden.
+<sup>2</sup> Bewerberinnen und Bewerber für einen verkürzten Studiengang (Fast Track) müssen zusätzlich zu den Voraussetzungen gemäss Abs. 1 über einen Hochschulabschluss in einem dem Studiengang verwandten Fachbereich verfügen.
 
-Wer auch in der Wiederholungsprüfung keine genügende Note erreicht, wird endgültig vom Studium ausgeschlossen.
+###### § 4 Aufnahmeverfahren
 
-###### § 5 Aufnahmeverfahren
+Die Bewerberinnen und Bewerber absolvieren ein mehrstufiges Aufnahmeverfahren. Dieses umfasst insbesondere:
 
-Ergänzend gelten die Bestimmungen über das allgemeine Aufnahmeverfahren des Reglements über die Zulassung an die Pädagogische Hochschule[^3].
+- a. eine Selbsteinschätzung,
+- b. ein strukturiertes Interview,
+- c. eine zweitägige Begleitung einer Lehrperson der betreffenden Schulstufe.
 
-###### § 6 Inkraftsetzung und Geltungsdauer
+###### § 5 Aufnahmekommission – a. Zusammensetzung und Ernennung
 
-Diese Verordnung tritt am 1. Oktober 2002 in Kraft. Sie gilt für die bis Wintersemester 2006 beginnenden Studiengänge.
+<sup>1</sup> Die Aufnahmekommission setzt sich zusammen aus sieben bis neun Mitgliedern.
 
-[^1]: OS 57, 283.
-[^2]: 414.41.
-[^3]: 414.412.
+<sup>2</sup> Der Fachhochschulrat ernennt die Mitglieder der Aufnahmekommission.
+
+###### § 6 b. Zulassungsentscheid
+
+Die Aufnahmekommission entscheidet aufgrund der Ergebnisse des Aufnahmeverfahrens über die Zulassung der Bewerberinnen und Bewerber zu den Studiengängen.
+
+###### § 7 Allgemeine Zulassungsbestimmungen
+
+Die Bestimmungen des Reglements über die Zulassung für das Studium an der Pädagogischen Hochschule vom 13. Dezember 2004[^4] sind ergänzend anwendbar.
+
+###### § 8 Abschluss auf der Kindergartenstufe
+
+Wer einen Studiengang der Kindergartenstufe mit dem «Bachelor of Pre-Primary Education» abschliessen will, muss die Zulassungsvoraussetzungen gemäss § 6 PHG[^3] erfüllen.
+
+###### § 9 Abschluss auf der Sekundarstufe I
+
+Wer einen Studiengang der Sekundarstufe I mit dem «Master of Arts in Secondary Education» abschliessen will, muss über einen Bachelorabschluss auf Hochschulstufe oder einen gleichwertigen Ausbildungsausweis in einem dem Studium verwandten Fachbereich oder in einem auf der Sekundarstufe unterrichteten Fach verfügen.
+
+###### § 10 Geltungsdauer
+
+Diese Verordnung gilt bis 31. Dezember 2013.
+
+[^1]: OS 65, 877; Begründung siehe ABl 2010, 2612.
+[^2]: Inkrafttreten: 26. November 2010.
+[^3]: LS 414.41.
+[^4]: LS 414.412.
