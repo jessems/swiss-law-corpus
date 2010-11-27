@@ -3,1006 +3,878 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2009-09-27"
-source: "https://www.lexfind.ch/tolv/103703/de"
+version: "2010-11-28"
+source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/1037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
-format: "pdf"
+format: "lexwork"
 ---
 
 111.1
 
-Verfassung des Kantons Zug
-vom 31. Januar 18941)
-1. TITEL
-
-Allgemeine Grundsätze
-§1
-Der Kanton Zug ist ein demokratischer Freistaat.
-2
-Er ist als solcher, soweit die Kantonalsouveränität durch die Bundesverfassung2) nicht beschränkt wird, ein souveränes Bundesglied der Schweizerischen Eidgenossenschaft.
-1
-
-§2
-Die Souveränität beruht in der Gesamtheit des Volkes.
-§3
-Die Glaubens- und Gewissensfreiheit sowie die freie Ausübung gottesdienstlicher Handlungen werden nach Massgabe der Art. 49 bis 53 der
-Bundesverfassung vom 29. Mai 18743) gewährleistet.
-§4
-Der Kanton, unterstützt von den Gemeinden, sorgt unter Beobachtung
-des Art. 27 der Bundesverfassung für den öffentlichen Unterricht.
-2
-Die Errichtung von Privatschulen und Privat-Lehranstalten ist gewährleistet; soweit dieselben den Primarschulunterricht betreffen, bleiben die Bestimmungen des 2. Alineas von Art. 27 der Bundesverfassung vorbehalten.
-1
-
-GS 7, 362 (SH I, 3). KRB vom 31. Jan. 1894, angenommen in der Volksabstimmung vom 18. März 1894
-(GS 7, 392), gewährleistet durch BB vom 26. Juni 1894 (AS 14, 280), in Kraft seit 28. Juli 1894 (ABl 1894,
-583 f., Ziff. 1094 f.; vgl. § 1 UeB KV).
-2)
-SR 101.
-3)
-Die Art. 51 und 52 BV sind heute aufgehoben.
-1)
-
-1
-2. A. – 1. 8. 2010 – 11
-
-111.1
-§ 51)
-Alle Bürger und Bürgerinnen sind vor dem Gesetze gleich.
-2
-Der Kanton fördert die Verwirklichung der tatsächlichen Gleichstellung
-von Mann und Frau.
-§6
-1
-Niemand darf seinem verfassungsmässigen Gerichtsstande entzogen
-und es dürfen keine Ausnahmegerichte eingeführt werden.
-2
-Schiedsgerichte sind zulässig.
-1
-
-§7
-Die Unentgeltlichkeit der Rechtspflege und des Rechtsbeistandes ist bei
-ausgewiesenem Bedürfnisse gewährleistet. Bedingungen und Organisation
-werden durch das Gesetz bestimmt.
-§8
-Die persönliche Freiheit ist gewährleistet.
-2
-Jeder Angeklagte ist so lange als schuldlos zu betrachten, bis das Urteil
-dessen Schuld ausgesprochen hat.
-3
-Niemand darf verhaftet werden ausser in den vom Gesetze bezeichneten
-Fällen und vorgeschriebenen Formen. Jeder Verhaftete soll in der Regel sofort einvernommen werden.
-4
-Ungesetzlich oder unschuldig Verhafteten ist vom Staate Genugtuung
-und angemessene Entschädigung zu leisten.
-5
-Zur Erzielung eines Geständnisses dürfen keinerlei Zwangsmittel angewendet werden.
-§9
-1
-Das Hausrecht ist unverletzlich.
-2
-Zu Hausdurchsuchungen bedarf es entweder der Einwilligung des Wohnungsinhabers oder der Ermächtigung durch einen zuständigen Beamten,
-welch letzterer den Zweck und die Ausdehnung dieser Massregel genau bezeichnen soll. Ausnahmen von dieser Regel sind gestattet, wenn Gefahr im
-Verzuge liegt.
-1
-
-§ 10
-Die freie Meinungsäusserung durch Wort und Schrift, das Petitions-, Vereins- und Versammlungsrecht sind gewährleistet. Der Missbrauch dieser
-Rechte unterliegt den Bestimmungen des Strafgesetzes2).
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990 (GS
-24, 179), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Heute des StGB.
-1)
-
-2
-
-111.1
-§ 11
-Das Eigentum der Privaten, der geistlichen und weltlichen Korporationen und der Gemeinden ist unverletzlich. Den Gemeinden sowie den geistlichen und weltlichen Korporationen wird auch die Verwaltung desselben und
-die rechtmässige, beziehungsweise stiftungsgemässe Verfügung über dessen
-Ertrag unter Oberaufsicht des Staates gewährleistet.
-2
-Die Errichtung neuer Korporationen ist an die Bewilligung des Kantonsrates geknüpft.
-3
-Die Entäusserung von Grundeigentum für öffentliche Zwecke kann nur
-aus Rücksichten der allgemeinen Wohlfahrt des Staates oder der Gemeinden
-und gegen volle Entschädigung verlangt werden.
-1
-
-§ 12
-Die Öffentlichkeit des gesamten Staatshaushaltes ist gewährleistet; keinem Stimmberechtigten des Kantons kann die Einsicht in denselben verweigert werden.
-§ 13
-Die Handels- und Gewerbefreiheit ist anerkannt. Das Gesetz trifft innert
-den Grenzen der Bundesverfassung diejenigen beschränkenden Bestimmungen, welche das allgemeine Wohl erfordert.
-§ 141)
-Die Gebäude sind im Rahmen des Gesetzes gegen Brand- und Elementarschäden bei der kantonalen Gebäudeversicherung zu versichern.
-§ 15
-Die Steuerpflichtigen haben im Verhältnis der ihnen zu Gebote stehenden Mittel an die Staats- und Gemeindelasten beizutragen2).
-2
-Steuerfrei sind der Staat, die Einwohner-, Bürger- und Kirchgemeinden,
-das Kirchen- und Pfrundvermögen und sein Ertrag sowie die ausschliesslich
-gemeinnützigen öffentlichen Zwecken gewidmeten Vermögen und Einkommen. Das Gesetz kann weitere Ansprüche auf Steuerfreiheit oder -erleichterung gewähren2).
-3
-Die Stimmberechtigung verpflichtet zu einem mässigen, auf alle gleich
-zu verlegenden Beitrag an die öffentlichen Lasten.
-1
-
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 173), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Fassung gemäss Änderung vom 3. Juni 1946, angenommen in der Volksabstimmung vom 14. Juli 1946
-(GS 15, 413), gewährleistet durch BB vom 10. Okt. 1946 (AS 62, 879).
-1)
-
-3
-2. A. – 1. 8. 2010 – 11
-
-111.1
-4
-Der Staat ist berechtigt, zu den bisherigen noch neue indirekte Steuern
-zu beschliessen. Er hat den Einwohnergemeinden die ihnen gegenwärtig zugesicherten Anteile fernerhin, sowie von den neuen indirekten Steuern ebenfalls gesetzlich zu bestimmende Anteile zu verabfolgen.
-5
-Der Staat erhebt eine Erbschaftssteuer progressiv nach der Entfernung
-der Verwandtschaft und der Grösse der Erbschaft. Das Gesetz bestimmt die
-von dieser Steuer zu befreienden Verwandtschaftsgrade und Minimalsummen. Das Gesetz regelt im weiteren die Aufteilung der Steuern zwischen
-Kanton und Einwohnergemeinden, wobei mindestens die Hälfte der Erbschaftssteuern den Einwohnergemeinden zufällt.1)
-6
-Die Gesetzgebung wird diejenigen Vorschriften erlassen, welche zu genauer Ermittlung der Steuerkraft zweckdienlich erscheinen.
-
-§ 162)
-§ 17
-Jeder Stimmberechtigte ist pflichtig, an den Gemeindeversammlungen
-zu erscheinen und an den Verhandlungen teilzunehmen.
-2
-Wahlbestechungen und Wahleinschüchterungen sind verboten. Das korrektionelle Strafgesetz3) wird die Strafe auf Zuwiderhandlung bestimmen.
-1
-
-§ 184)
-Die vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und
-Beamten sowie die vom Volk gewählten Behörden und Beamten der Gemeinden sind bei Beginn jeder Amtsdauer durch Eid oder Gelöbnis auf die
-Verfassung und die Gesetze zu verpflichten.
-§ 195)
-Staat und Gemeinden sowie deren Behörden und Beamte haften für ihre
-Tätigkeit im Rahmen des Gesetzes.
-2
-In gleicher Weise haften die andern Körperschaften und die Anstalten
-des öffentlichen Rechts.
-3
-…6)
-1
-
-Fassung gemäss Änderung vom 25. Mai 2000 (GS 26, 753), angenommen in der Volksabstimmung vom
-26. Nov. 2000, gewährleistet durch den BB vom 11. Dez. 2001, in Kraft am 1. Jan. 2001.
-2)
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 175), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-3)
-Heute StGB.
-4)
-Fassung gemäss Änderung vom 1. Sept. 1994 (GS 24, 529), angenommen in der Volksabstimmung vom
-4. Dez. 1994, gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
-5)
-Fassung gemäss Änderung vom 1. Febr. 1979 (GS 21, 449), angenommen in der Volksabstimmung vom
-20. Mai 1979 (ABl 1979, 654, Ziff. 1359), gewährleistet durch BB vom 19. Juni 1980 (BBl 1980 II 650), in
-Kraft seit 1. Jan. 1981 (GS 21, 563).
-6)
-Aufgehoben durch Änderung vom 1. Sept. 1994 (GS 24, 529), angenommen in der Volksabstimmung vom
-4. Dez. 1994, in Kraft am 1. Jan. 1995.
-1)
-
-4
-
-111.1
-§ 19bis 1)
-Die Mitglieder des Kantonsrates können wegen mündlicher oder schriftlicher Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich nicht zur Verantwortung gezogen werden. Den selben
-Schutz geniessen die Mitglieder des Regierungsrates für Äusserungen in Ausübung ihres Amtes. Der Kantonsrat kann die Immunität aufheben, wenn sie
-missbraucht wird.
-§ 202)
-In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder sein:
-a) zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine dauernde Lebensgemeinschaft führen;
-b) Verwandte und Verschwägerte in gerader Linie oder bis zum vierten
-Grade in der Seitenlinie;
-c) zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner
-Geschwister sind.
-2
-Das Gleiche ist zu beobachten zwischen Präsident und Schreiber einer
-solchen Behörde.
-1
-
-§ 213)
-Die gesetzgebende, die vollziehende und die richterliche Gewalt sind getrennt. Keine Gewalt darf in den durch Verfassung oder Gesetz festgelegten
-Wirkungsbereich der anderen eingreifen.
-2
-Niemand darf gleichzeitig Mitglied des Kantonsrates, des Regierungsrates oder eines Gerichtes sein.
-3
-Die Leiter der Ämter und Abteilungen gemäss Gesetz über die Organisation der Staatsverwaltung, die Staatsanwälte, Untersuchungsrichter, Einzelrichter4) und Gerichtsschreiber sowie die vom Kantonsrat gewählten oder
-bestätigten hauptamtlichen Beamten dürfen nicht Mitglieder des Kantonsrates, des Regierungsrates oder eines Gerichtes sein
-1
-
-Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 169), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
-(GS 29, 229), gewährleistet durch BB vom 3./6. März 2008.
-3)
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-4)
-Terminologie in Angleichung an § 19 GO.
-1)
-
-5
-2. A. – 1. 8. 2010 – 11
-
-111.1
-§ 22
-Jeder Bürger des Kantons geniesst, unter Beobachtung der gesetzlichen
-Vorschriften, das Recht freier Niederlassung in allen Gemeinden.
-2
-Die Niederlassung der Schweizer Bürger richtet sich nach den Vorschriften des Bundes und jene der Ausländer nach den bestehenden Staatsverträgen.
-1
-
-§ 23
-Das Kantonsbürgerrecht kann nur solchen Personen erteilt werden, die
-im Besitze eines Gemeindebürgerrechtes sind. Das erlangte Gemeindebürgerrecht fällt dahin, wenn das Kantonsbürgerrecht nicht innert Jahresfrist erworben wird.
-2
-Das Nähere wird durch das Gesetz bestimmt.
-1
-
-6
-
-111.1
-2. TITEL
-Einteilung des Kantons und politischer Stand der Bürger
-
-§ 24
-Der Kanton Zug besteht aus den elf Einwohnergemeinden Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch,
-Walchwil und Neuheim.1)
-2
-Die Stadt Zug ist der Hauptort des Kantons und der Sitz der Kantonsbehörden.
-1
-
-§ 25
-Die Stimmfähigkeit ist eine dreifache:
-a) für eidgenössische,
-b) für kantonale und
-c) für Gemeinde-Angelegenheiten.
-§ 26
-Das Stimmrecht für eidgenössische Wahlen und Abstimmungen richtet
-sich nach der eidgenössischen Gesetzgebung; es wird in derjenigen Gemeinde ausgeübt, in welcher der Betreffende wohnt, d. h. seinen ordentlichen Aufenthalt hat.
-§ 27
-Das Stimmrecht für kantonale Wahlen und Abstimmungen wird ausschliesslich in der Wohngemeinde ausgeübt.
-2
-Das Recht, zu stimmen und zu wählen sowie die Wählbarkeit besitzen:
-Alle Kantonsbürger und -bürgerinnen und im Kanton gesetzlich niedergelassenen Schweizer Bürger und Bürgerinnen, welche das 18. Altersjahr zurückgelegt haben und sich nicht in einem der unten aufgeführten Ausnahmefälle
-befinden.2)
-1
-
-Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-2)
-Fassung gemäss Änderung vom 24. April 1980 (GS 22, 87), angenommen in der Volksabstimmung vom
-28. Sept. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 88).
-1)
-
-7
-2. A. – 1. 8. 2010 – 11
-
-111.1
-3
-Wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist, hat
-kein Stimmrecht.1) 2)
-
-§ 281)
-Das Gesetz bestimmt für jede Gemeindeart den Kreis der Stimmberechtigten.
-§ 293)
-Das Gesetz regelt die Einrichtung der Stimmregister und das Verfahren
-bei den Wahlen und Abstimmungen.
-
-Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-2)
-Die 10-tägige Karenzfrist im Abs. 3 wurde mit der Änderung vom 28. Sept. 2006 aufgehoben, angenommen
-in der Volksabstimmung vom 17. Juni 2007. Abs. 6 a.F. wird neu zu Abs. 3 (GS 29, 231).
-3)
-Fassung gemäss Änderung vom 25. Okt. 1954, angenommen in der Volksabstimmung vom 6. Dez. 1954 (GS
-17, 192), gewährleistet durch BB vom 25. März 1955 (BBl 1955 I 567).
-1)
-
-8
-
-111.1
-3. TITEL
-
-Öffentliche Gewalten
-1. Abschnitt
-Souveräne Gewalt
-§ 30
-Das souveräne Volk übt seine Souveränitätsrechte teils selbst aus, teils
-überträgt es deren Ausübung seinen Vertretern.
-§ 31
-Die verfassungsmässigen Rechte werden vom Volk ausgeübt:
-a) durch Annahme oder Verwerfung der Verfassung und ihrer Abänderungen;
-b) durch Genehmigung oder Verwerfung der Gesetze;
-c) durch das Vorschlagsrecht (Initiative);
-d) durch die Wahl folgender Behörden und Beamten:
-1. der beiden Mitglieder des schweizerischen Ständerates für eine vierjährige Amtsdauer;
-2. der Mitglieder des Kantonsrates;
-3. der Mitglieder des Regierungsrates;
-4. der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes1), des Obergerichtes und des Verwaltungsgerichtes; vorbehalten bleibt die Wahl ausserordentlicher Ersatzmitglieder durch den
-Kantonsrat gemäss § 41 Bst. l;2)
-§ 32
-Jede Veränderung der schweizerischen Bundesverfassung muss dem
-Volke zur Annahme oder Verwerfung vorgelegt werden.
-2
-Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme der Bundesverfassung.
-1
-
-§ 333)
-Fassung gemäss Änderung vom 28. Sept. 2006 (redaktionelle Nachführung des Strafgerichtes); angenommen in der Volksabstimmung vom 17. Juni 2007 (GS 29, 233), gewährleistet durch BB vom 3./6. März 2008.
-2)
-Fassung gemäss Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
-(GS 25, 287), in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
-3)
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-1)
-
-9
-2. A. – 1. 8. 2010 – 11
-
-111.1
-§ 341)
-Gesetze und allgemeinverbindliche Kantonsratsbeschlüsse sowie Beschlüsse, die eine neue einmalige Ausgabe von mehr als 500 000 Franken oder
-eine neue wiederkehrende Ausgabe von mehr als 50000 Franken im Jahr zur
-Folge haben, unterliegen der Volksabstimmung, wenn ein entsprechendes
-von 1500 Stimmberechtigten unterzeichnetes Begehren eingereicht wird
-(Referendum).
-2
-Die Referendumsfrist beträgt 60 Tage seit der amtlichen Veröffentlichung des Beschlusses des Kantonsrates.
-3
-Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
-4
-Die Volksabstimmung kann ferner von einem Drittel der Mitglieder des
-Kantonsrates unmittelbar nach der Schlussabstimmung beschlossen werden
-(Behördenreferendum).
-5
-Die Volksabstimmung ist innert sechs Monaten nach der Einreichung der
-Unterschriften bei der Staatskanzlei bzw. nach der Beschlussfassung im Kantonsrat durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist
-ein eidgenössischer oder kantonaler Urnengang statt, kann die Abstimmung
-mit diesem zusammengelegt werden.
-6
-Dem Kantonsrat steht das Recht zu, ein Gesetz oder einen Beschluss in
-seiner Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
-§ 351)
-1
-2000 Stimmberechtigte können unterschriftlich das Begehren um Erlass,
-Aufhebung oder Änderung eines Gesetzes oder eines Kantonsratsbeschlusses
-stellen (Gesetzesinitiative) sowie die Einreichung einer Standesinitiative
-beim Bund verlangen. Ausgenommen sind Beschlüsse, die ausschliesslich in
-die Zuständigkeit des Kantonsrates fallen.
-2
-Solche Begehren können in der Form der allgemeinen Anregung oder
-des formulierten Entwurfs eingebracht werden. Sie dürfen sich nur auf ein
-einheitliches Sachgebiet beziehen (Einheit der Materie). Die Initiativen müssen eine Rückzugsklausel enthalten.
-3
-Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
-4
-Der Kantonsrat nimmt an seiner ersten Sitzung nach der Einreichung der
-Unterschriften von der Initiative Kenntnis. Er hat sie innert Jahresfrist abschliessend zu behandeln. Ausnahmsweise kann er die Frist aufgrund eines
-Zwischenberichts seiner vorberatenden Kommission um längstens sechs
-Monate erstrecken.
-5
-Der Kantonsrat hat zu entscheiden, ob er einer Initiative entsprechen
-oder ob er sie ablehnen will. Entspricht er dem Begehren nicht, ist innert
-1
-
-1)
-
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-
-10
-
-111.1
-sechs Monaten seit der Schlussabstimmung eine Volksabstimmung durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist ein eidgenössischer oder kantonaler Urnengang statt, kann die Abstimmung mit diesem zusammengelegt werden.
-6
-Lehnt der Kantonsrat die Initiative ab, hat er dem Volk die Verwerfung
-des Begehrens zu beantragen oder der Initiative einen Gegenvorschlag in
-Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs gegenüberzustellen.
-7
-Nimmt das Volk eine Initiative oder einen Gegenvorschlag in Form der
-allgemeinen Anregung an, ist der entsprechende Erlass innert drei Jahren seit
-der Abstimmung unter dem Vorbehalt des Referendums in Kraft zu setzen.
-Der Kantonsrat kann diese Frist aufgrund eines Zwischenberichts ausnahmsweise um längstens ein Jahr erstrecken.
-§ 36
-Die Volksabstimmungen über Verfassung und Gesetze, Initiativ-Vorschläge und über Beschlüsse des Kantonsrates finden geheim und mittels der
-Urnen statt.
-2
-Das nähere Verfahren wird im Sinne der möglichsten Erleichterung der
-Stimmabgabe durch die Gesetzgebung geregelt.
-3
-Bei allen Volksabstimmungen entscheidet die absolute Mehrheit der
-Stimmenden.
-1
-
-§ 37
-Alle Volksbegehren sind der Stempelpflicht enthoben. Für Beglaubigung
-der Stimmberechtigung dürfen keine Gebühren bezogen werden.
-
-2. Abschnitt
-Gesetzgebende und aufsehende Gewalt
-§ 381)
-Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglieder des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe
-der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember
-des vorangehenden Kalenderjahres) gewählt.2)
-1
-
-Fassung gemäss Änderung vom 28. Mai 1914, angenommen in der Volksabstimmung vom 26. Juli 1914
-(GS 10, 287), gewährleistet durch BB vom 23. Dez. 1914 (AS 30, 669).
-2)
-Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
-(GS 29, 227), gewährleistet durch BB vom 3./6. März 2008.
-1)
-
-11
-2. A. – 1. 8. 2010 – 11
-
-111.1
-2
-Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungszahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu
-wählen ist.
-
-§ 391)
-§ 40
-Der Kantonsrat ernennt durch geheime Abstimmung auf die Dauer von
-zwei Jahren aus seiner Mitte den Präsidenten, den Vizepräsidenten und zwei
-Stimmenzähler.
-2
-. . . 2)
-§ 41
-Dem Kantonsrat kommen folgende Obliegenheiten zu:3)
-a) die Entscheidung über die Vollmachten seiner Mitglieder;
-b) das ausschliessliche Recht der Gesetzgebung, mit Vorbehalt der Bestimmungen der §§ 33, 34 und 35;
-c) die Oberaufsicht über die Behörden sowie über die Erhaltung und Vollziehung der Verfassung und der Gesetze;
-d) die Oberaufsicht über den Staatshaushalt;
-e) die Festsetzung der Besoldungen und amtlichen Gebühren;
-f) das Recht der Begnadigung und der Amnestie für politische Verbrechen
-und Vergehen;
-g) die Prüfung der Amtsberichte des Regierungsrates, des Obergerichtes und
-des Verwaltungsgerichtes sowie der vom Regierungsrat jährlich abzulegenden Staatsrechnung;4)
-h) die Feststellung der Jahres-Voranschläge und Nachtragskredite;
-i) die Genehmigung aller Verträge mit andern Kantonen unter Vorbehalt der
-Bundeskompetenz sowie der Verträge über Salzlieferungen;
-k) die Behandlung eingehender Bittschriften und Beschwerden;
-l) 1. die Festsetzung der Zahl der Mitglieder und der Ersatzmitglieder des
-Kantonsgerichtes und des Strafgerichtes,5)
-1
-
-Aufgehoben durch Änderung vom 30. Jan. 1997, angenommen in der Volksabstimmung vom 8. Juni 1997
-(GS 25, 619), gewährleistet durch BB vom 15. Juni 1998 (BBl 1998 IV 3597).
-2)
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-3)
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-4)
-Fassung gemäss Änderung vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976
-(GS 20, 689), gewährleistet durch BB vom 17. Dez. 1976 (BBl 1976 III 1547).
-5)
-Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
-(GS 26, 583 und 585); in Kraft am 1. Jan. 2000, gewährleistet durch BB vom 20. März 2001.
-1)
-
-12
-
-111.1
-2. die Festsetzung der Zahl der hauptamtlichen Richter in jedem Gericht
-und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,1)
-3. die Wahl des Präsidenten des Kantonsgerichtes und des Präsidenten
-des Strafgerichtes aus den Mitgliedern des Kantonsgerichtes,
-4. die Wahl des Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
-5. die Wahl ausserordentlicher Ersatzmitglieder des Kantonsgerichtes,
-des Obergerichtes und des Verwaltungsgerichtes; die Einzelheiten regelt das Gesetz.2)
-je auf die Dauer von sechs Jahren;3)
-m) die Wahl des Landschreibers;1)
-n) die Bestätigung der vom Regierungsrat vorgenommenen Wahl der vom
-Kanton zu wählenden Mitglieder des Bankrates und der Revisionsstelle
-der Zuger Kantonalbank;4)
-o) der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden
-und der richterlichen Gewalt;1)
-p) … 5)
-q) die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt sind;1)
-r) die Ausübung der den Kantonen in der Bundesverfassung eingeräumten
-bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).6)
-§ 42
-Die Mitglieder des Kantonsrates werden vom Kanton entschädigt.
-§ 43
-Der Kantonsrat versammelt sich, so oft es der Präsident für notwendig
-erachtet und wenn der Regierungsrat oder ein Viertel der Kantonsräte in
-schriftlichem Gesuche unter Angabe der Gründe es verlangt.
-1
-
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 165), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Fassung gemäss Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
-(GS 25, 287); in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
-3)
-Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
-(GS 26, 583 und 585); in Kraft am 1. Jan. 2000, gewährleistet durch BB vom 20. März 2001.
-4)
-Fassung gemäss Änderung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994
-(GS 24, 533), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357); Buchstabe o) in der Fassung
-vom 28. Juni 1990 aufgehoben durch Änderung vom 1. Sept. 1994.
-5)
-Aufgehoben durch Änderung vom 29. Jan. 2009, angenommen in der Volksabstimmung vom 27. Sept. 2009
-(GS 30, 277); in Kraft am 27. Sept. 2009, gewährleistet durch BB vom 1./8. Juni 2010.
-6)
-Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-1)
-
-13
-2. A. – 1. 8. 2010 – 11
-
-111.1
-2
-
-Die Sitzungen des Kantonsrates sind in der Regel öffentlich.
-
-§ 44
-Um gültig verhandeln zu können, ist die Anwesenheit der absoluten
-Mehrheit der Mitglieder des Kantonsrates erforderlich. Kein Gesetzesvorschlag kann definitiv angenommen werden, bevor derselbe in zwei Sitzungen,
-zwischen welchen ein Zeitraum von wenigstens zwei Monaten liegen soll,
-durchberaten worden ist. Das Nähere bestimmt das Reglement1).
-
-3. Abschnitt
-Verwaltende und vollziehende Gewalt
-§ 45
-Der Regierungsrat besteht aus sieben Mitgliedern.2)
-2
-In den eidgenössischen Räten dürfen gleichzeitig nicht mehr als zwei
-Mitglieder des Regierungsrates sitzen.
-1
-
-§ 46
-Aus der Mitte des Regierungsrates wählt der Kantonsrat den Landammann und den Statthalter auf die Dauer von zwei Jahren. In Abwesenheit des
-Landammanns und des Statthalters führt das der Amtsdauer nach älteste Mitglied den Vorsitz im Regierungsrate.
-§ 47
-Der Regierungsrat ist mit dem Vollzug der Gesetze, Verordnungen und
-Beschlüsse und mit der Staatsverwaltung und Rechnungsführung in allen Teilen beauftragt. Ihm kommen insbesondere folgende Befugnisse und Verpflichtungen zu:
-a) Die Besorgung der innern und äussern Angelegenheiten.
-b) Die Vorsorge für Erhaltung der öffentlichen Ordnung und Sicherheit.
-c) Die Beaufsichtigung und Leitung aller Zweige der Verwaltung.
-d) Der Erlass der notwendigen Verordnungen.3)
-e) Die Einreichung von Vorschlägen zu Gesetzen und Beschlüssen an den
-Kantonsrat.
-1
-
-Vgl. § 55 des KRB vom 1. Dez. 1932 über die Geschäftsordnung des Kantonsrates (BGS 141.1).
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-3)
-Fassung gemäss Änderung vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
-(GS 14, 379), gewährleistet durch BB vom 26. März 1941 (AS 57, 321).
-1)
-2)
-
-14
-
-111.1
-f) Die Vorlage eines Berichtes über seine Geschäftsführung, der Staatsrechnung und des Voranschlages (Budgets) des nächsten Rechnungsjahres.
-g) Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden und Beamten.1)
-h) Die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der Zuständigkeit des Verwaltungsgerichtes.2)
-i) Der Vollzug der in Rechtskraft erwachsenden Strafurteile.1)
-k) Die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht durch
-Verfassung oder Gesetz einer andern Behörde oder dem Volk übertragen
-sind.1)
-2
-Die Mitglieder des Regierungsrates haben im Kantonsrat beratende
-Stimme und das Recht, zu allen Geschäften Anträge zu stellen.3)
-§ 48
-Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrate aufzustellendes Reglement4) bestimmt.
-
-4. Abschnitt1)
-Richterliche Gewalt2)
-A. Friedensrichter
-§ 49
-Jede Gemeinde wählt einen Friedensrichter und einen Ersatzmann.
-§ 50
-Der Friedensrichter sucht alle Zivilstreitigkeiten mit Inbegriff der Ehrverletzungsklagen vermittelnd zu erledigen.
-2
-Wo dies nicht möglich ist und der im Gesetz vorgesehene Streitwert
-seine Zuständigkeit nicht übersteigt, hat er endschaftlich zu urteilen.
-1
-
-Fassung gemäss Änderung vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
-(GS 14, 379), gewährleistet durch BB vom 26. März 1941 (AS 57, 321).
-2)
-Fassung gemäss Änderung vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976
-(GS 20, 689), gewährleistet durch BB vom 17. Dez. 1976 (BBl 1976 III 1547).
-3)
-Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-4)
-Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und der Direktionen
-(BGS 151.1).
-1)
-
-15
-2. A. – 1. 8. 2010 – 11
-
-111.1
-§ 51
-Mit Ausnahme der durch das Gesetz bestimmten Fälle kann keine Zivilstreitsache, die nicht zuerst vor Friedensrichteramt verhandelt wurde und mit
-einem Weisungsschein begleitet ist, von den Gerichten an die Hand genommen werden.
-B. Kantonsgericht
-§ 52
-1
-Das Kantonsgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.1)
-2
-…2)
-C. Strafgericht
-§ 53
-1
-Das Strafgericht besteht aus dem Präsidenten und einer vom Kantonsrat
-bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.3)
-2
-…4)
-D. Obergericht
-§ 545)
-1
-Das Obergericht besteht aus dem Präsidenten, sechs Mitgliedern und
-sechs Ersatzmitgliedern.
-2
-Das Obergericht ist die oberste kantonale Gerichtsbehörde in Zivil- und
-Strafsachen. Es übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der gemeindlichen Polizeiämter – sowie über das Konkursamt und die Betreibungsämter aus.
-3
-In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und
-Beschlüssen vorschlagen.
-E. Verwaltungsgericht 5)
-§ 55
-1
-Das Verwaltungsgericht besteht aus dem Präsidenten, sechs Mitgliedern
-und sechs Ersatzmitgliedern.
-Fassung gemäss Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
-(GS 25, 287), in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
-Aufgehoben durch Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
-(GS 25, 287), in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
-3)
-Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
-(GS 26, 583), gewährleistet durch BB vom 20. März 2001.
-4)
-Aufgehoben durch Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März
-2000 (GS 26, 583), gewährleistet durch BB vom 20. März 2001.
-5)
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990 (GS
-24, 161), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145). – In den neuen § 54 wurde auch der
-bisherige § 55 integriert, der damit materiell aufgehoben ist.
-1)
-
-2)
-
-16
-
-111.1
-2
-Das Verwaltungsgericht ist die oberste kantonale Gerichtsbehörde in
-Verwaltungssachen.
-3
-Im Bereich der Verwaltungsgerichtsbarkeit kann es dem Kantonsrat den
-Erlass von Gesetzen und Beschlüssen vorschlagen.
-
-§ 55bis 1)
-F. Jugendstrafrechtspflege 2)
-§ 56
-Für die Untersuchung und Beurteilung strafbarer Handlungen von Kindern und Jugendlichen kann das Gesetz besondere Gerichte, Untersuchungsund Verfahrensvorschriften aufstellen.
-
-G. Schiedsgerichte 2)
-§ 57
-1
-Dem Gesetz bleibt die Einführung gewerblicher Schiedsgerichte überlassen.
-2
-Vertragliche Schiedsgerichte sind zulässig.
-
-H. Allgemeine Bestimmungen 2)
-§ 58
-1
-Das Gesetz bestimmt die Organisation und Zuständigkeit der Gerichtsbehörden sowie das gerichtliche Verfahren vor ihnen unter Wahrung der in der
-Verfassung aufgestellten Grundsätze.
-2
-Innerhalb der Gerichte können Abteilungen mit besonderer Zuständigkeit geschaffen und den Präsidenten bestimmte Entscheidungsbefugnisse eingeräumt werden.
-§ 59
-Die Verhandlungen vor den Gerichten sind öffentlich.3)
-2
-Das Gesetz bestimmt die Ausnahmen.
-1
-
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 161), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Buchstabenzählung des Zwischentitels infolge der Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990 (GS 24, 161), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-3)
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 161), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-1)
-
-17
-2. A. – 1. 8. 2010 – 11
-
-111.1
-§ 60
-Das Prozessverfahren soll so geordnet werden, dass es der Ermittlung der
-Wahrheit und der Rechtssicherheit dient. Seine Kosten sollen dem Streitwert
-angemessen sein. Für Prozesse von geringem Streitwert ist ein abgekürztes
-Verfahren einzuführen.
-§ 61
-Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten
-Mitgliederzahl der Gerichte oder ihrer Abteilungen erforderlich.
-§ 621)
-§ 63
-Die Justizverwaltung ist Sache der Gerichte. Das Gesetz regelt die Einzelheiten.2)
-2
-Streitigkeiten aus Arbeitsverhältnissen von Behördemitgliedern und
-Mitarbeitern, die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördemitgliedern und Mitarbeitern, die der Aufsicht des
-Verwaltungsgerichts unterstehen, ist das Obergericht zuständig.3)
-1
-
-§§ 64 – 694)
-5. Abschnitt
-Die Gemeinden
-A. Einwohnergemeinde
-§ 70
-1
-Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen.5)
-2
-Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der Gemeinde.5)
-3–6
-. . . 6)
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 161), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-3)
-Eingefügt durch Änderung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994
-(GS 24, 531), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
-4)
-Aufgehoben durch Änderung vom 22. Juli 1940, angenommen in der Volksabstimmung vom 22. Sept. 1940
-(GS 14, 379), gewährleistet durch BB vom 26. März 1941 (AS 57, 321).
-5)
-Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-6)
-Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-1)
-
-18
-
-111.1
-B. Bürgergemeinde
-§ 711)
-Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
-C. Kirchgemeinde
-§ 72
-Die Kirchgemeinde umfasst die in ihrem Gebiet wohnhaften Personen
-gleicher Konfession.1)
-2
-Kollaturrechte bleiben vorbehalten, sind aber zuhanden der Kirchgemeinde ablösbar.1)
-3–5
-. . . 2)
-1
-
-D. Korporationsgemeinde
-§ 731)
-Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde.
-2
-Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen.
-1
-
-E. Gemeinsame Bestimmungen1)
-§ 741)
-Die Gemeinden, ausgenommen die Korporationsgemeinden, erheben
-Steuern, wenn ihre Einnahmen zur Erfüllung ihrer Aufgaben nicht ausreichen.
-2
-Das Gesetz regelt den Finanzausgleich unter den Gemeinden.
-1
-
-§ 75
-Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört,
-auferlegt werden.
-
-Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-2)
-Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-1)
-
-19
-2. A. – 1. 8. 2010 – 11
-
-111.1
-§ 76
-Die nähere Organisation der Gemeinden und deren Befugnisse werden
-durch das Gesetz bestimmt.1)
-2–3
-. . . 2)
-1
-
-Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-2)
-Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-1)
-
-20
-
-111.1
-4. TITEL
-
-Amtsdauer und Wahlart der Behörden
-§ 77
-Die Amtsdauer der vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und Beamten sowie der vom Volk gewählten Behörden und
-Beamten der Gemeinden beträgt vier Jahre.1)
-2
-Die Amtsdauer der Mitglieder und der Ersatzmitglieder der Gerichte
-beträgt sechs Jahre.2)
-1
-
-§ 78
-An der Urne werden gewählt:
-a) die beiden Ständeräte;
-b) von den kantonalen Behörden:
-die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts,
-des Kantonsgerichts, des Strafgerichts3) und des Verwaltungsgerichts;
-c) von den Behörden der Einwohnergemeinde:
-die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der
-Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.4)
-2
-Bei diesen Wahlen muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
-3
-Die Mitglieder der Gerichte werden im Majorzverfahren gewählt.5)
-1
-
-4 – 5 6)
-
-Fassung gemäss Änderung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994
-(GS 24, 527), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357), in Kraft am 1. Jan. 1995.
-2)
-Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
-(GS 26, 585), gewährleistet durch BB vom 20. März 2001, in Kraft am 1. Jan. 2000.
-3)
-Fassung gemäss Änderung vom 28. Sept. 2006 (redaktionelle Nachtragung des Strafgerichts), angenommen
-in der Volksabstimmung vom 17. Juni 2007 (GS 29, 233), gewährleistet durch BB vom 3./6. März 2008.
-4)
-Fassung gemäss Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94). Die Urnenwahl der Gemeindeschreiber wurde mit Änderung vom 28. Sept. 2006 aufgehoben (angenommen in der Volksabstimmung vom
-17. Juni 2007; GS 29, 235).
-5)
-Fassung gemäss Änderung vom 25. Jan. 2001 (GS 27, 391); angenommen in der Volksabstimmung vom
-10. Juni 2001, gewährleistet durch BB vom 4. März / 12. März 2003 (GS 27, 391).
-6)
-Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volksabstimmung vom
-30. Nov. 1980, gewährleistet durch BB vom 19. Juni 1981 (GS 22, 94).
-1)
-
-21
-2. A. – 1. 8. 2010 – 11
-
-111.1
-5. TITEL
-
-Bestimmungen betreffend Verfassungsrevision
-§ 791)
-Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-2
-Die Revision wird auf dem Weg der Gesetzgebung vorgenommen. Wird
-die Revision durch ein Volksbegehren verlangt (Verfassungsinitiative), gelten
-die Vorschriften über die Gesetzesinitiative.
-3
-Die Verfassungsrevision unterliegt der obligatorischen Volksabstimmung.
-4
-Dem Kantonsrat steht das Recht zu, eine Verfassungsrevision in ihrer
-Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
-1
-
-§§ 80 – 832)
-
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-1)
-
-22
-
-111.1
-6. TITEL1)
-
-Notrecht 1)
-
-§ 841)
-Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr
-sind auf dem Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen
-für den Fall von Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausserordentlicher sachlicher und zeitlicher Dringlichkeit
-im vorgeschriebenen Verfahren und mit den ordentlichen Mitteln nicht bewältigt werden können.
-2
-In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend Befugnisse eingeräumt werden, die von der Verfassung abweichen. Die in Ausübung dieser Befugnisse getroffenen Anordnungen und
-Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden, aufzuheben, sobald die Voraussetzungen gemäss Absatz 1 nicht mehr
-gegeben sind.
-1
-
-1)
-
-Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 177), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-
-23
-2. A. – 1. 8. 2010 – 11
-
-111.1
-7. TITEL1)
-
-Schluss- und Übergangsbestimmungen
-§1
-Ist die vorwürfige Verfassung von der Mehrheit der an der Abstimmung
-teilnehmenden Stimmberechtigten angenommen, so ist sie unverzüglich zu
-publizieren und tritt sofort in Kraft.
-§2
-Die bestehenden Gesetze und Verordnungen, soweit solche der gegenwärtigen Verfassung nicht widersprechen, bleiben in Kraft, bis sie von der zuständigen Behörde abgeändert werden.
-2
-Diejenigen Gesetze, welche mit der Verfassung im Widerspruch stehen,
-sind sofort zu revidieren.
-3
-Für die Vorberatung dieser Gesetzesentwürfe hat der Kantonsrat eigene
-Kommissionen zu bezeichnen.
-1
-
-§ 32)
-Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht, fallen auch Personen weiblichen Geschlechtes unter diese Bestimmung, soweit sich nicht ausdrücklich oder aus dem Zweck etwas anderes
-ergibt.
-§ 43)
-§5
-Der Kantonsrat wird unmittelbar nach Annahme der Verfassung die
-Zeitpunkte festsetzen, an denen die in diesem Grundgesetze vorgesehenen
-Behörden gewählt werden sollen und wird deren erstmalige Amtsdauer bestimmen.
-2
-Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht
-zur gleichen Zeit stattfinden.
-1
-
-§ 63)
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 177), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Eingefügt durch Änderung vom 19. Nov. 1970, angenommen in der Volksabstimmung vom 7. Febr. 1971
-(GS 20, 75), gewährleistet durch BB vom 10. Juni 1971 (BBl 1971 I 1514).
-3)
-Gegenstandslose UeB.
-1)
-
-24
-
-111.1
-§ 71)
-Die am 1.1.2007 beginnende Amtsdauer der Mitglieder des Ständerates
-wird um ein Jahr verlängert. Sie endet mit Beginn der Wintersession des Ständerates im Jahre 2011.
-§ 81)
-Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Abs. 1
-Bst. c) der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum
-Ablauf der laufenden Amtsperiode im Amt.
-
-1)
-
-Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
-(GS 29, 235, 237), gewährleistet durch BB vom 3./6. März 2008.
-
-25
-2. A. – 1. 8. 2010 – 11
+Verfassung<br>des Kantons Zug
+
+Vom 31. Januar 1894 (Stand 28. November 2010)
+
+# 1. Allgemeine Grundsätze
+
+###### § 1
+
+<sup>1</sup> Der Kanton Zug ist ein demokratischer Freistaat.
+
+<sup>2</sup> Er ist als solcher, soweit die Kantonalsouveränität durch die Bundesverfassung[^1] nicht beschränkt wird, ein souveränes Bundesglied der Schweizerischen Eidgenossenschaft.
+
+###### § 2
+
+<sup>1</sup> Die Souveränität beruht in der Gesamtheit des Volkes.
+
+###### § 3
+
+<sup>1</sup> Die Glaubens- und Gewissensfreiheit sowie die freie Ausübung gottesdienstlicher Handlungen werden nach Massgabe der Art. 49 bis 53 der Bundesverfassung vom 29. Mai 1874[^2] gewährleistet.
+
+###### § 4
+
+<sup>1</sup> Der Kanton, unterstützt von den Gemeinden, sorgt unter Beobachtung des Art. 27 der Bundesverfassung für den öffentlichen Unterricht.
+
+<sup>2</sup> Die Errichtung von Privatschulen und Privat-Lehranstalten ist gewährleistet; soweit dieselben den Primarschulunterricht betreffen, bleiben die Bestimmungen des 2. Alineas von Art. 27 der Bundesverfassung vorbehalten.
+
+###### § 5 \*
+
+<sup>1</sup> Alle Bürger und Bürgerinnen sind vor dem Gesetze gleich.
+
+<sup>2</sup> Der Kanton fördert die Verwirklichung der tatsächlichen Gleichstellung von Mann und Frau.
+
+###### § 6
+
+<sup>1</sup> Niemand darf dem verfassungs- und gesetzmässigen Gericht entzogen werden. Es dürfen keine Ausnahmegerichte eingeführt werden. \*
+
+<sup>2</sup> Schiedsgerichte sind zulässig.
+
+###### § 7
+
+<sup>1</sup> Die Unentgeltlichkeit der Rechtspflege und des Rechtsbeistandes ist bei ausgewiesenem Bedürfnisse gewährleistet. Bedingungen und Organisation werden durch das Gesetz bestimmt.
+
+###### § 8
+
+<sup>1</sup> Die persönliche Freiheit ist gewährleistet.
+
+<sup>2</sup> Jeder Angeklagte ist so lange als schuldlos zu betrachten, bis das Urteil dessen Schuld ausgesprochen hat.
+
+<sup>3</sup> Niemand darf verhaftet werden ausser in den vom Gesetze bezeichneten Fällen und vorgeschriebenen Formen. Jeder Verhaftete soll in der Regel sofort einvernommen werden.
+
+<sup>4</sup> Ungesetzlich oder unschuldig Verhafteten ist vom Staate Genugtuung und angemessene Entschädigung zu leisten.
+
+<sup>5</sup> Zur Erzielung eines Geständnisses dürfen keinerlei Zwangsmittel angewendet werden.
+
+###### § 9
+
+<sup>1</sup> Das Hausrecht ist unverletzlich. Vorbehalten bleiben die im Gesetz geregelten Fälle zum Schutz eines überwiegenden öffentlichen oder privaten Interesses. \*
+
+###### § 10
+
+<sup>1</sup> Die freie Meinungsäusserung durch Wort und Schrift, das Petitions-, Vereins- und Versammlungsrecht sind gewährleistet. Der Missbrauch dieser Rechte unterliegt den Bestimmungen des Strafgesetzes[^3].
+
+###### § 11
+
+<sup>1</sup> Das Eigentum der Privaten, der geistlichen und weltlichen Korporationen und der Gemeinden ist unverletzlich. Den Gemeinden sowie den geistlichen und weltlichen Korporationen wird auch die Verwaltung desselben und die rechtmässige, beziehungsweise stiftungsgemässe Verfügung über dessen Ertrag unter Oberaufsicht des Staates gewährleistet.
+
+<sup>2</sup> Die Errichtung neuer Korporationen ist an die Bewilligung des Kantonsrates geknüpft.
+
+<sup>3</sup> Die Entäusserung von Grundeigentum für öffentliche Zwecke kann nur aus Rücksichten der allgemeinen Wohlfahrt des Staates oder der Gemeinden und gegen volle Entschädigung verlangt werden.
+
+###### § 12
+
+<sup>1</sup> Die Öffentlichkeit des gesamten Staatshaushaltes ist gewährleistet; keinem Stimmberechtigten des Kantons kann die Einsicht in denselben verweigert werden.
+
+###### § 13
+
+<sup>1</sup> Die Handels- und Gewerbefreiheit ist anerkannt. Das Gesetz trifft innert den Grenzen der Bundesverfassung diejenigen beschränkenden Bestimmungen, welche das allgemeine Wohl erfordert.
+
+###### § 14 \*
+
+<sup>1</sup> Die Gebäude sind im Rahmen des Gesetzes gegen Brand- und Elementarschäden bei der kantonalen Gebäudeversicherung zu versichern.
+
+###### § 15
+
+<sup>1</sup> Die Steuerpflichtigen haben im Verhältnis der ihnen zu Gebote stehenden Mittel an die Staats- und Gemeindelasten beizutragen. \*
+
+<sup>2</sup> Steuerfrei sind der Staat, die Einwohner-, Bürger- und Kirchgemeinden, das Kirchen- und Pfrundvermögen und sein Ertrag sowie die ausschliesslich gemeinnützigen öffentlichen Zwecken gewidmeten Vermögen und Einkommen. Das Gesetz kann weitere Ansprüche auf Steuerfreiheit oder -erleichterung gewähren. \*
+
+<sup>3</sup> Die Stimmberechtigung verpflichtet zu einem mässigen, auf alle gleich zu verlegenden Beitrag an die öffentlichen Lasten.
+
+<sup>4</sup> Der Staat ist berechtigt, zu den bisherigen noch neue indirekte Steuern zu beschliessen. Er hat den Einwohnergemeinden die ihnen gegenwärtig zugesicherten Anteile fernerhin, sowie von den neuen indirekten Steuern ebenfalls gesetzlich zu bestimmende Anteile zu verabfolgen.
+
+<sup>5</sup> Der Staat erhebt eine Erbschaftssteuer progressiv nach der Entfernung der Verwandtschaft und der Grösse der Erbschaft. Das Gesetz bestimmt die von dieser Steuer zu befreienden Verwandtschaftsgrade und Minimalsummen. Das Gesetz regelt im weiteren die Aufteilung der Steuern zwischen Kanton und Einwohnergemeinden, wobei mindestens die Hälfte der Erbschaftssteuern den Einwohnergemeinden zufällt. \*
+
+<sup>6</sup> Die Gesetzgebung wird diejenigen Vorschriften erlassen, welche zu genauer Ermittlung der Steuerkraft zweckdienlich erscheinen.
+
+###### § 16 \* …
+
+###### § 17
+
+<sup>1</sup> Jeder Stimmberechtigte ist pflichtig, an den Gemeindeversammlungen zu erscheinen und an den Verhandlungen teilzunehmen.
+
+<sup>2</sup> Wahlbestechungen und Wahleinschüchterungen sind verboten. Das korrektionelle Strafgesetz[^4] wird die Strafe auf Zuwiderhandlung bestimmen.
+
+###### § 18 \*
+
+<sup>1</sup> Die vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und Beamten sowie die vom Volk gewählten Behörden und Beamten der Gemeinden sind bei Beginn jeder Amtsdauer durch Eid oder Gelöbnis auf die Verfassung und die Gesetze zu verpflichten.
+
+###### § 19 \*
+
+<sup>1</sup> Staat und Gemeinden sowie deren Behörden und Beamte haften für ihre Tätigkeit im Rahmen des Gesetzes.
+
+<sup>2</sup> In gleicher Weise haften die andern Körperschaften und die Anstalten des öffentlichen Rechts.
+
+<sup>3</sup> … \*
+
+###### § 19<sup>bis</sup> \*
+
+<sup>1</sup> Die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes können wegen mündlicher oder schriftlicher Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich nicht zur Verantwortung gezogen werden.
+
+<sup>2</sup> Der Kantonsrat kann die Immunität aufheben, wenn sie missbraucht wird.
+
+###### § 20 \*
+
+<sup>1</sup> In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder sein:
+
+- a) zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine dauernde Lebensgemeinschaft führen;
+- b) Verwandte und Verschwägerte in gerader Linie oder bis zum vierten Grade in der Seitenlinie;
+- c) zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner Geschwister sind.
+
+<sup>2</sup> Das Gleiche ist zu beobachten zwischen Präsident und Schreiber einer solchen Behörde.
+
+###### § 21 \*
+
+<sup>1</sup> Die gesetzgebende, die vollziehende und die richterliche Gewalt sind getrennt. Keine Gewalt darf in den durch Verfassung oder Gesetz festgelegten Wirkungsbereich der anderen eingreifen.
+
+<sup>2</sup> Niemand darf gleichzeitig Mitglied des Kantonsrates, des Regierungsrates oder eines Gerichtes sein.
+
+<sup>3</sup> Die Leiter der Ämter und Abteilungen gemäss Gesetz über die Organisation der Staatsverwaltung, die Personen mit staatsanwaltschaftlichen Funktionen und Gerichtsschreiber sowie der Landschreiber dürfen nicht Mitglieder des Kantonsrates, des Regierungsrates oder eines Gerichtes sein. \*
+
+<sup>4</sup> Das Gesetz kann weitere Unvereinbarkeiten vorsehen. \*
+
+<sup>5</sup> Absatz 3 findet keine Anwendung auf die Wahl von Gerichtsschreibern als ausserordentliche Ersatzmitglieder eines Gerichts im Sinne von § 41 Bst. l Ziff. 5. \*
+
+###### § 22
+
+<sup>1</sup> Jeder Bürger des Kantons geniesst, unter Beobachtung der gesetzlichen Vorschriften, das Recht freier Niederlassung in allen Gemeinden.
+
+<sup>2</sup> Die Niederlassung der Schweizer Bürger richtet sich nach den Vorschriften des Bundes und jene der Ausländer nach den bestehenden Staatsverträgen.
+
+###### § 23
+
+<sup>1</sup> Das Kantonsbürgerrecht kann nur solchen Personen erteilt werden, die im Besitze eines Gemeindebürgerrechtes sind. Das erlangte Gemeindebürgerrecht fällt dahin, wenn das Kantonsbürgerrecht nicht innert Jahresfrist erworben wird.
+
+<sup>2</sup> Das Nähere wird durch das Gesetz bestimmt.
+
+# 2. Einteilung des Kantons und politischer Stand der Bürger
+
+###### § 24
+
+<sup>1</sup> Der Kanton Zug besteht aus den elf Einwohnergemeinden Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil und Neuheim. \*
+
+<sup>2</sup> Die Stadt Zug ist der Hauptort des Kantons und der Sitz der Kantonsbehörden.
+
+###### § 25
+
+<sup>1</sup> Die Stimmfähigkeit ist eine dreifache:
+
+- a) für eidgenössische,
+- b) für kantonale und
+- c) für Gemeinde-Angelegenheiten.
+
+###### § 26
+
+<sup>1</sup> Das Stimmrecht für eidgenössische Wahlen und Abstimmungen richtet sich nach der eidgenössischen Gesetzgebung; es wird in derjenigen Gemeinde ausgeübt, in welcher der Betreffende wohnt, d. h. seinen ordentlichen Aufenthalt hat.
+
+###### § 27
+
+<sup>1</sup> Das Stimmrecht für kantonale Wahlen und Abstimmungen wird ausschliesslich in der Wohngemeinde ausgeübt.
+
+<sup>2</sup> Das Recht, zu stimmen und zu wählen sowie die Wählbarkeit besitzen: Alle Kantonsbürger und -bürgerinnen und im Kanton gesetzlich niedergelassenen Schweizer Bürger und Bürgerinnen, welche das 18. Altersjahr zurückgelegt haben und sich nicht in einem der unten aufgeführten Ausnahmefälle befinden. \*
+
+<sup>3</sup> Wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist, hat kein Stimmrecht. \*
+
+###### § 28 \*
+
+<sup>1</sup> Das Gesetz bestimmt für jede Gemeindeart den Kreis der Stimmberechtigten.
+
+###### § 29 \*
+
+<sup>1</sup> Das Gesetz regelt die Einrichtung der Stimmregister und das Verfahren bei den Wahlen und Abstimmungen.
+
+# 3. Öffentliche Gewalten
+
+## 3.1. Souveräne Gewalt
+
+###### § 30
+
+<sup>1</sup> Das souveräne Volk übt seine Souveränitätsrechte teils selbst aus, teils überträgt es deren Ausübung seinen Vertretern.
+
+###### § 31
+
+<sup>1</sup> Die verfassungsmässigen Rechte werden vom Volk ausgeübt:
+
+- a) durch Annahme oder Verwerfung der Verfassung und ihrer Abänderungen;
+- b) durch Genehmigung oder Verwerfung der Gesetze;
+- c) durch das Vorschlagsrecht (Initiative);
+- d) durch die Wahl folgender Behörden und Beamten:
+  -  der beiden Mitglieder des schweizerischen Ständerates für eine vierjährige Amtsdauer;
+  -  der Mitglieder des Kantonsrates;
+  -  der Mitglieder des Regierungsrates;
+  -  der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes, des Obergerichtes und des Verwaltungsgerichtes; vorbehalten bleibt die Wahl ausserordentlicher Ersatzmitglieder durch den Kantonsrat gemäss § 41 Bst. l;
+
+###### § 32
+
+<sup>1</sup> Jede Veränderung der schweizerischen Bundesverfassung muss dem Volke zur Annahme oder Verwerfung vorgelegt werden.
+
+<sup>2</sup> Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme der Bundesverfassung.
+
+###### § 33 \* …
+
+###### § 34 \*
+
+<sup>1</sup> Gesetze und allgemeinverbindliche Kantonsratsbeschlüsse sowie Beschlüsse, die eine neue einmalige Ausgabe von mehr als 500000 Franken oder eine neue wiederkehrende Ausgabe von mehr als 50000 Franken im Jahr zur Folge haben, unterliegen der Volksabstimmung, wenn ein entsprechendes von 1500 Stimmberechtigten unterzeichnetes Begehren eingereicht wird (Referendum).
+
+<sup>2</sup> Die Referendumsfrist beträgt 60 Tage seit der amtlichen Veröffentlichung des Beschlusses des Kantonsrates.
+
+<sup>3</sup> Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
+
+<sup>4</sup> Die Volksabstimmung kann ferner von einem Drittel der Mitglieder des Kantonsrates unmittelbar nach der Schlussabstimmung beschlossen werden (Behördenreferendum).
+
+<sup>5</sup> Die Volksabstimmung ist innert sechs Monaten nach der Einreichung der Unterschriften bei der Staatskanzlei bzw. nach der Beschlussfassung im Kantonsrat durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist ein eidgenössischer oder kantonaler Urnengang statt, kann die Abstimmung mit diesem zusammengelegt werden.
+
+<sup>6</sup> Dem Kantonsrat steht das Recht zu, ein Gesetz oder einen Beschluss in seiner Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
+
+###### § 35 \*
+
+<sup>1</sup> 2000 Stimmberechtigte können unterschriftlich das Begehren um Erlass, Aufhebung oder Änderung eines Gesetzes oder eines Kantonsratsbeschlusses stellen (Gesetzesinitiative) sowie die Einreichung einer Standesinitiative beim Bund verlangen. Ausgenommen sind Beschlüsse, die ausschliesslich in die Zuständigkeit des Kantonsrates fallen.
+
+<sup>2</sup> Solche Begehren können in der Form der allgemeinen Anregung oder des formulierten Entwurfs eingebracht werden. Sie dürfen sich nur auf ein einheitliches Sachgebiet beziehen (Einheit der Materie). Die Initiativen müssen eine Rückzugsklausel enthalten.
+
+<sup>3</sup> Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
+
+<sup>4</sup> Der Kantonsrat nimmt an seiner ersten Sitzung nach der Einreichung der Unterschriften von der Initiative Kenntnis. Er hat sie innert Jahresfrist abschliessend zu behandeln. Ausnahmsweise kann er die Frist aufgrund eines Zwischenberichts seiner vorberatenden Kommission um längstens sechs Monate erstrecken.
+
+<sup>5</sup> Der Kantonsrat hat zu entscheiden, ob er einer Initiative entsprechen oder ob er sie ablehnen will. Entspricht er dem Begehren nicht, ist innert sechs Monaten seit der Schlussabstimmung eine Volksabstimmung durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist ein eidgenössischer oder kantonaler Urnengang statt, kann die Abstimmung mit diesem zusammengelegt werden.
+
+<sup>6</sup> Lehnt der Kantonsrat die Initiative ab, hat er dem Volk die Verwerfung des Begehrens zu beantragen oder der Initiative einen Gegenvorschlag in Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs gegenüberzustellen.
+
+<sup>7</sup> Nimmt das Volk eine Initiative oder einen Gegenvorschlag in Form der allgemeinen Anregung an, ist der entsprechende Erlass innert drei Jahren seit der Abstimmung unter dem Vorbehalt des Referendums in Kraft zu setzen. Der Kantonsrat kann diese Frist aufgrund eines Zwischenberichts ausnahmsweise um längstens ein Jahr erstrecken.
+
+###### § 36
+
+<sup>1</sup> Die Volksabstimmungen über Verfassung und Gesetze, Initiativ-Vorschläge und über Beschlüsse des Kantonsrates finden geheim und mittels der Urnen statt.
+
+<sup>2</sup> Das nähere Verfahren wird im Sinne der möglichsten Erleichterung der Stimmabgabe durch die Gesetzgebung geregelt.
+
+<sup>3</sup> Bei allen Volksabstimmungen entscheidet die absolute Mehrheit der Stimmenden.
+
+###### § 37
+
+<sup>1</sup> Alle Volksbegehren sind der Stempelpflicht enthoben. Für Beglaubigung der Stimmberechtigung dürfen keine Gebühren bezogen werden.
+
+## 3.2. Gesetzgebende und aufsehende Gewalt
+
+###### § 38 \*
+
+<sup>1</sup> Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglieder des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember des vorangehenden Kalenderjahres) gewählt. \*
+
+<sup>2</sup> Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungszahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu wählen ist.
+
+###### § 39 \* …
+
+###### § 40
+
+<sup>1</sup> Der Kantonsrat ernennt durch geheime Abstimmung auf die Dauer von zwei Jahren aus seiner Mitte den Präsidenten, den Vizepräsidenten und zwei Stimmenzähler.
+
+<sup>2</sup> … \*
+
+###### § 41
+
+<sup>1</sup> Dem Kantonsrat kommen folgende Obliegenheiten zu: \*
+
+- a) die Entscheidung über die Vollmachten seiner Mitglieder;
+- b) das ausschliessliche Recht der Gesetzgebung, mit Vorbehalt der Bestimmungen der §§ 33, 34 und 35;
+- c) die Oberaufsicht über die Behörden sowie über die Erhaltung und Vollziehung der Verfassung und der Gesetze;
+- d) die Oberaufsicht über den Staatshaushalt;
+- e) die Festsetzung der Besoldungen und amtlichen Gebühren;
+- f) das Recht der Begnadigung und der Amnestie für politische Verbrechen und Vergehen;
+- g) \* die Beschlussfassung über die Amtsberichte des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes sowie über die vom Regierungsrat jährlich abzulegende Staatsrechnung;
+- h) \* die Beschlussfassung über die Budgets und Nachtragskredite sowie die Genehmigung der Leistungsaufträge;
+- i) die Genehmigung aller Verträge mit andern Kantonen unter Vorbehalt der Bundeskompetenz sowie der Verträge über Salzlieferungen;
+- k) die Behandlung eingehender Bittschriften und Beschwerden;
+- l) \* je auf die Dauer von sechs Jahren:
+  -  die Festsetzung der Zahl der Mitglieder und der Ersatzmitglieder des Kantonsgerichtes und des Strafgerichtes,
+  -  die Festsetzung der Zahl der hauptamtlichen Richter in jedem Gericht und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,
+  -  die Wahl der Präsidenten des Kantonsgerichtes und des Strafgerichtes aus den Mitgliedern dieser Gerichte,
+  -  die Wahl des Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
+  -  die Wahl ausserordentlicher Ersatzmitglieder der Gerichte; die Einzelheiten regelt das Gesetz.
+- m) die Wahl des Landschreibers;
+- n) \* die Bestätigung der vom Regierungsrat vorgenommenen Wahl der vom Kanton zu wählenden Mitglieder des Bankrates und der Revisionsstelle der Zuger Kantonalbank;
+- o) der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden und der richterlichen Gewalt;
+- p) \* …
+- q) die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt sind;
+- r) die Ausübung der den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).
+
+###### § 42
+
+<sup>1</sup> Die Mitglieder des Kantonsrates werden vom Kanton entschädigt.
+
+###### § 43
+
+<sup>1</sup> Der Kantonsrat versammelt sich, so oft es der Präsident für notwendig erachtet und wenn der Regierungsrat oder ein Viertel der Kantonsräte in schriftlichem Gesuche unter Angabe der Gründe es verlangt.
+
+<sup>2</sup> Die Sitzungen des Kantonsrates sind in der Regel öffentlich.
+
+###### § 44
+
+<sup>1</sup> Um gültig verhandeln zu können, ist die Anwesenheit der absoluten Mehrheit der Mitglieder des Kantonsrates erforderlich. Kein Gesetzesvorschlag kann definitiv angenommen werden, bevor derselbe in zwei Sitzungen, zwischen welchen ein Zeitraum von wenigstens zwei Monaten liegen soll, durchberaten worden ist. Das Nähere bestimmt das Reglement[^5].
+
+## 3.3. Verwaltende und vollziehende Gewalt
+
+###### § 45
+
+<sup>1</sup> Der Regierungsrat besteht aus sieben Mitgliedern. \*
+
+<sup>2</sup> In den eidgenössischen Räten dürfen gleichzeitig nicht mehr als zwei Mitglieder des Regierungsrates sitzen.
+
+###### § 46
+
+<sup>1</sup> Aus der Mitte des Regierungsrates wählt der Kantonsrat den Landammann und den Statthalter auf die Dauer von zwei Jahren. In Abwesenheit des Landammanns und des Statthalters führt das der Amtsdauer nach älteste Mitglied den Vorsitz im Regierungsrate.
+
+###### § 47
+
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug der Gesetze, Verordnungen und Beschlüsse und mit der Staatsverwaltung und Rechnungsführung in allen Teilen beauftragt. Ihm kommen insbesondere folgende Befugnisse und Verpflichtungen zu:
+
+- a) Die Besorgung der innern und äussern Angelegenheiten.
+- b) Die Vorsorge für Erhaltung der öffentlichen Ordnung und Sicherheit.
+- c) Die Beaufsichtigung und Leitung aller Zweige der Verwaltung.
+- d) \* Der Erlass der notwendigen Verordnungen.
+- e) Die Einreichung von Vorschlägen zu Gesetzen und Beschlüssen an den Kantonsrat.
+- f) Die Vorlage eines Berichtes über seine Geschäftsführung, der Staatsrechnung und des Voranschlages (Budgets) des nächsten Rechnungsjahres.
+- g) \* Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden und Beamten.
+- h) \* Die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der Zuständigkeit des Verwaltungsgerichtes.
+- i) \* Der Vollzug der in Rechtskraft erwachsenen Strafurteile, sofern das Gesetz nichts anderes bestimmt.
+- k) \* Die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht durch Verfassung oder Gesetz einer andern Behörde oder dem Volk übertragen sind.
+
+<sup>2</sup> Die Mitglieder des Regierungsrates haben im Kantonsrat beratende Stimme und das Recht, zu allen Geschäften Anträge zu stellen. \*
+
+###### § 48
+
+<sup>1</sup> Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrate aufzustellendes Reglement[^6] bestimmt.
+
+## 3.4. Richterliche Gewalt
+
+### 3.4.1. Schlichtungsbehörden \*
+
+###### § 49 \*
+
+<sup>1</sup> Ordentliche Schlichtungsbehörde ist der Friedensrichter.
+
+<sup>2</sup> Jede Gemeinde wählt einen Friedensrichter und die vom Gesetz bestimmte Anzahl Ersatzleute.
+
+<sup>3</sup> Das Gesetz kann vorsehen, dass zwei oder mehrere Gemeinden einen gemeinsamen Friedensrichter einsetzen.
+
+###### § 50 \*
+
+<sup>1</sup> Das Gesetz kann für bestimmte Streitsachen besondere Schlichtungsbehörden vorsehen.
+
+###### § 51 \* …
+
+### 3.4.2. Kantonsgericht
+
+###### § 52
+
+<sup>1</sup> Das Kantonsgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern. \*
+
+<sup>2</sup> … \*
+
+### 3.4.3. Strafgericht
+
+###### § 53
+
+<sup>1</sup> Das Strafgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern. \*
+
+<sup>2</sup> … \*
+
+### 3.4.4. Obergericht
+
+###### § 54
+
+<sup>1</sup> Das Obergericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern. \*
+
+<sup>2</sup> Es ist die oberste kantonale Gerichtsbehörde in Zivil- und Strafsachen und übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der Übertretungsstrafbehörden der Gemeinden – sowie über das Konkursamt und die Betreibungsämter aus. \*
+
+<sup>3</sup> In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und Beschlüssen vorschlagen. \*
+
+### 3.4.5. Verwaltungsgericht \*
+
+###### § 55
+
+<sup>1</sup> Das Verwaltungsgericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern. \*
+
+<sup>2</sup> Das Verwaltungsgericht ist die oberste kantonale Gerichtsbehörde in Verwaltungssachen.
+
+<sup>3</sup> Im Bereich der Verwaltungsgerichtsbarkeit kann es dem Kantonsrat den Erlass von Gesetzen und Beschlüssen vorschlagen.
+
+###### § 55<sup>bis</sup> \* …
+
+### 3.4.6. Jugendstrafrechtspflege
+
+###### § 56
+
+<sup>1</sup> Das Gesetz regelt die Organisation der Jugendstrafrechtspflege. Es kann für diese besondere Gerichte vorsehen. \*
+
+### 3.4.7. … \*
+
+###### § 57 \* …
+
+### 3.4.8. Allgemeine Bestimmungen
+
+###### § 58
+
+<sup>1</sup> Das Gesetz bestimmt die Organisation und Zuständigkeit der Gerichtsbehörden. \*
+
+<sup>2</sup> Innerhalb der Gerichte können Abteilungen mit besonderen Zuständigkeiten geschaffen und den Präsidenten sowie Einzelrichtern bestimmte Entscheidungsbefugnisse eingeräumt werden. \*
+
+###### § 59
+
+<sup>1</sup> Die Verhandlungen vor den Gerichten sind öffentlich. \*
+
+<sup>2</sup> Das Gesetz bestimmt die Ausnahmen.
+
+###### § 60 \* …
+
+###### § 61
+
+<sup>1</sup> Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten Mitgliederzahl der Gerichte oder ihrer Abteilungen erforderlich.
+
+###### § 62 \* …
+
+###### § 63
+
+<sup>1</sup> Die Justizverwaltung ist Sache der Gerichte. Das Gesetz regelt die Einzelheiten. \*
+
+<sup>2</sup> Streitigkeiten aus Arbeitsverhältnissen von Behördemitgliedern und Mitarbeitern, die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördemitgliedern und Mitarbeitern, die der Aufsicht des Verwaltungsgerichts unterstehen, ist das Obergericht zuständig. \*
+
+###### § 64 \* …
+
+###### § 65 \* …
+
+###### § 66 \* …
+
+###### § 67 \* …
+
+###### § 68 \* …
+
+###### § 69 \* …
+
+## 3.5. Die Gemeinden
+
+### 3.5.1. Einwohnergemeinde
+
+###### § 70
+
+<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen. \*
+
+<sup>2</sup> Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der Gemeinde. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+<sup>6</sup> … \*
+
+### 3.5.2. Bürgergemeinde
+
+###### § 71 \*
+
+<sup>1</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
+
+### 3.5.3. Kirchgemeinde
+
+###### § 72
+
+<sup>1</sup> Die Kirchgemeinde umfasst die in ihrem Gebiet wohnhaften Personen gleicher Konfession. \*
+
+<sup>2</sup> Kollaturrechte bleiben vorbehalten, sind aber zuhanden der Kirchgemeinde ablösbar. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+### 3.5.4. Korporationsgemeinde
+
+###### § 73 \*
+
+<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde.
+
+<sup>2</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen.
+
+### 3.5.5. Gemeinsame Bestimmungen \*
+
+###### § 74 \*
+
+<sup>1</sup> Die Gemeinden, ausgenommen die Korporationsgemeinden, erheben Steuern, wenn ihre Einnahmen zur Erfüllung ihrer Aufgaben nicht ausreichen.
+
+<sup>2</sup> Das Gesetz regelt den Finanzausgleich unter den Gemeinden.
+
+###### § 75
+
+<sup>1</sup> Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört, auferlegt werden.
+
+###### § 76
+
+<sup>1</sup> Die nähere Organisation der Gemeinden und deren Befugnisse werden durch das Gesetz bestimmt. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+# 4. Amtsdauer und Wahlart der Behörden
+
+###### § 77
+
+<sup>1</sup> Die Amtsdauer der vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und Beamten sowie der vom Volk gewählten Behörden und Beamten der Gemeinden beträgt vier Jahre. \*
+
+<sup>2</sup> Die Amtsdauer der Mitglieder und Ersatzmitglieder der Gerichte sowie der Schlichtungsbehörden beträgt sechs Jahre. Ersatz- und Ergänzungswahlen erfolgen für den Rest der Amtsdauer. \*
+
+###### § 78
+
+<sup>1</sup> An der Urne werden gewählt:
+
+- a) die beiden Ständeräte;
+- b) \* von den kantonalen Behörden: die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des Kantonsgerichts, des Strafgerichts und des Verwaltungsgerichts;
+- c) \* von den Behörden der Einwohnergemeinde: die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.
+
+<sup>2</sup> Bei diesen Wahlen muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
+
+<sup>3</sup> Die Mitglieder der Gerichte werden im Majorzverfahren gewählt. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+# 5. Bestimmungen betreffend Verfassungsrevision
+
+###### § 79 \*
+
+<sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+
+<sup>2</sup> Die Revision wird auf dem Weg der Gesetzgebung vorgenommen. Wird die Revision durch ein Volksbegehren verlangt (Verfassungsinitiative), gelten die Vorschriften über die Gesetzesinitiative.
+
+<sup>3</sup> Die Verfassungsrevision unterliegt der obligatorischen Volksabstimmung.
+
+<sup>4</sup> Dem Kantonsrat steht das Recht zu, eine Verfassungsrevision in ihrer Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
+
+###### § 80 \* …
+
+###### § 81 \* …
+
+###### § 82 \* …
+
+###### § 83 \* …
+
+# 6. Notrecht \*
+
+###### § 84 \*
+
+<sup>1</sup> Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind auf dem Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für den Fall von Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausserordentlicher sachlicher und zeitlicher Dringlichkeit im vorgeschriebenen Verfahren und mit den ordentlichen Mitteln nicht bewältigt werden können.
+
+<sup>2</sup> In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend Befugnisse eingeräumt werden, die von der Verfassung abweichen. Die in Ausübung dieser Befugnisse getroffenen Anordnungen und Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden, aufzuheben, sobald die Voraussetzungen gemäss Absatz 1 nicht mehr gegeben sind.
+
+# 7. Schluss- und Übergangsbestimmungen \*
+
+###### § Ueb1
+
+<sup>1</sup> Ist die vorwürfige Verfassung von der Mehrheit der an der Abstimmung teilnehmenden Stimmberechtigten angenommen, so ist sie unverzüglich zu publizieren und tritt sofort in Kraft.
+
+###### § Ueb2
+
+<sup>1</sup> Die bestehenden Gesetze und Verordnungen, soweit solche der gegenwärtigen Verfassung nicht widersprechen, bleiben in Kraft, bis sie von der zuständigen Behörde abgeändert werden.
+
+<sup>2</sup> Diejenigen Gesetze, welche mit der Verfassung im Widerspruch stehen, sind sofort zu revidieren.
+
+<sup>3</sup> Für die Vorberatung dieser Gesetzesentwürfe hat der Kantonsrat eigene Kommissionen zu bezeichnen.
+
+###### § Ueb3 \*
+
+<sup>1</sup> Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht, fallen auch Personen weiblichen Geschlechtes unter diese Bestimmung, soweit sich nicht ausdrücklich oder aus dem Zweck etwas anderes ergibt.
+
+###### § Ueb4 [^7]
+
+###### § Ueb5
+
+<sup>1</sup> Der Kantonsrat wird unmittelbar nach Annahme der Verfassung die Zeitpunkte festsetzen, an denen die in diesem Grundgesetze vorgesehenen Behörden gewählt werden sollen und wird deren erstmalige Amtsdauer bestimmen.
+
+<sup>2</sup> Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur gleichen Zeit stattfinden.
+
+###### § Ueb6 [^8]
+
+###### § Ueb7 \*
+
+<sup>1</sup> Die am 1.1.2007 beginnende Amtsdauer der Mitglieder des Ständerates wird um ein Jahr verlängert. Sie endet mit Beginn der Wintersession des Ständerates im Jahre 2011.
+
+###### § Ueb8 \*
+
+<sup>1</sup> Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Abs. 1 Bst. c) der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum Ablauf der laufenden Amtsperiode im Amt.
+
+KRB vom 31. Jan. 1894, angenommen in der Volksabstimmung vom 18. März 1894 (GS 7, 392), gewährleistet durch BB vom 26. Juni 1894 (AS 14, 280), in Kraft seit 28. Juli 1894 (ABl 1894, 583 f., Ziff. 1094 f.; vgl. § 1 UeB KV).
+
+GS 7, 362 (SH I, 3)
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 31.01.1894 | 28.07.1894 | Erlass | Erstfassung | GS 7, 362 (SH I, 3) |
+| 28.05.1914 | 26.07.1914 | § 38 | unbekannt | GS 10, 287 |
+| 22.07.1940 | 26.03.1941 | § 47 Abs. 1, d) | unbekannt | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 47 Abs. 1, g) | unbekannt | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 47 Abs. 1, k) | unbekannt | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 64 | aufgehoben | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 65 | aufgehoben | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 66 | aufgehoben | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 67 | aufgehoben | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 68 | aufgehoben | GS 14, 379 |
+| 22.07.1940 | 26.03.1941 | § 69 | aufgehoben | GS 14, 379 |
+| 03.06.1946 | 14.07.1946 | § 15 Abs. 1 | geändert | GS 15, 413 |
+| 03.06.1946 | 14.07.1946 | § 15 Abs. 2 | unbekannt | GS 15, 413 |
+| 25.10.1954 | 01.07.1955 | § 29 | unbekannt | GS 17, 192 |
+| 19.11.1970 | 07.02.1971 | § Ueb3 | eingefügt | GS 20, 75 |
+| 01.04.1976 | 13.06.1976 | § 47 Abs. 1, h) | unbekannt | GS 20, 689 |
+| 01.02.1979 | 20.05.1979 | § 19 | unbekannt | GS 21, 449 |
+| 24.04.1980 | 01.08.1981 | § 27 Abs. 2 | unbekannt | GS 22, 87 |
+| 04.09.1980 | 01.01.1982 | § 24 Abs. 1 | geändert | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 27 Abs. 3 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 28 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 70 Abs. 1 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 70 Abs. 2 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 70 Abs. 3 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 70 Abs. 4 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 70 Abs. 5 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 70 Abs. 6 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 71 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 72 Abs. 1 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 72 Abs. 2 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 72 Abs. 3 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 72 Abs. 4 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 72 Abs. 5 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 73 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | Titel 3.5.5. | geändert | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 74 | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 76 Abs. 1 | geändert | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 76 Abs. 2 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 76 Abs. 3 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 78 Abs. 1, c) | unbekannt | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 78 Abs. 4 | aufgehoben | GS 22, 91 |
+| 04.09.1980 | 01.01.1982 | § 78 Abs. 5 | aufgehoben | GS 22, 91 |
+| 28.06.1990 | 01.01.1991 | § 5 | unbekannt | GS 24, 179 |
+| 28.06.1990 | 01.01.1991 | § 14 | unbekannt | GS 24, 173 |
+| 28.06.1990 | 01.01.1991 | § 16 | aufgehoben | GS 24, 175 |
+| 28.06.1990 | 01.01.1991 | § 21 | unbekannt | GS 24, 159 |
+| 28.06.1990 | 01.01.1991 | § 33 | aufgehoben | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 34 | unbekannt | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 35 | unbekannt | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 40 Abs. 2 | aufgehoben | GS 24, 159 |
+| 28.06.1990 | 01.01.1991 | § 41 Abs. 1 | unbekannt | GS 24, 159 |
+| 28.06.1990 | 01.01.1991 | § 45 Abs. 1 | geändert | GS 24, 159 |
+| 28.06.1990 | 01.01.1991 | § 47 Abs. 2 | eingefügt | GS 24, 159 |
+| 28.06.1990 | 01.01.1991 | § 54 Abs. 3 | unbekannt | GS 24, 161 |
+| 28.06.1990 | 01.01.1991 | Titel 3.4.5. | geändert | GS 24, 161 |
+| 28.06.1990 | 01.01.1991 | § 55<sup>bis</sup> | aufgehoben | GS 24, 161 |
+| 28.06.1990 | 01.01.1991 | § 59 Abs. 1 | geändert | GS 24, 161 |
+| 28.06.1990 | 01.01.1991 | § 62 | aufgehoben | GS 24, 159 |
+| 28.06.1990 | 01.01.1991 | § 63 Abs. 1 | eingefügt | GS 24, 161 |
+| 28.06.1990 | 01.01.1991 | § 79 | unbekannt | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 80 | aufgehoben | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 81 | aufgehoben | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 82 | aufgehoben | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | § 83 | aufgehoben | GS 24, 155 |
+| 28.06.1990 | 01.01.1991 | Titel 6. | eingefügt | GS 24, 177 |
+| 28.06.1990 | 01.01.1991 | § 84 | eingefügt | GS 24, 177 |
+| 28.06.1990 | 01.01.1991 | Titel 7. | geändert | GS 24, 177 |
+| 01.09.1994 | 01.01.1995 | § 18 | unbekannt | GS 24, 529 |
+| 01.09.1994 | 01.01.1995 | § 19 Abs. 3 | aufgehoben | GS 24, 529 |
+| 01.09.1994 | 01.01.1995 | § 41 Abs. 1, n) | unbekannt | GS 24, 533 |
+| 01.09.1994 | 01.01.1995 | § 63 Abs. 2 | eingefügt | GS 24, 531 |
+| 01.09.1994 | 01.01.1995 | § 77 Abs. 1 | geändert | GS 24, 529 |
+| 28.03.1996 | 01.01.1997 | § 31 Abs. 1, d), 4. | unbekannt | GS 25, 287 |
+| 28.03.1996 | 01.01.1997 | § 52 Abs. 1 | geändert | GS 25, 287 |
+| 28.03.1996 | 01.01.1997 | § 52 Abs. 2 | aufgehoben | GS 25, 287 |
+| 30.01.1997 | 01.01.1998 | § 39 | aufgehoben | GS 25, 619 |
+| 30.09.1999 | 01.01.2000 | § 41 Abs. 1, l) | unbekannt | GS 26, 583, 585 |
+| 30.09.1999 | 01.01.2000 | § 41 Abs. 1, l), 1. | unbekannt | GS 26, 583, 585 |
+| 30.09.1999 | 01.01.2000 | § 53 Abs. 1 | geändert | GS 26, 583 |
+| 30.09.1999 | 01.01.2000 | § 53 Abs. 2 | aufgehoben | GS 26, 583 |
+| 25.05.2000 | 01.01.2001 | § 15 Abs. 5 | unbekannt | GS 26, 753 |
+| 25.01.2001 | 01.01.2002 | § 78 Abs. 3 | geändert | GS 27, 391 |
+| 28.09.2006 | 30.06.2007 | § 20 | unbekannt | GS 29, 229 |
+| 28.09.2006 | 30.06.2007 | § 27 Abs. 3 | unbekannt | GS 29, 233 |
+| 28.09.2006 | 30.06.2007 | § 31 Abs. 1, d), 4. | geändert | GS 29, 233 |
+| 28.09.2006 | 30.06.2007 | § 38 Abs. 1 | geändert | GS 29, 227 |
+| 28.09.2006 | 30.06.2007 | § 78 Abs. 1, b) | geändert | GS 29, 233 |
+| 28.09.2006 | 17.06.2007 | § 78 Abs. 1, c) | geändert | GS 29, 235 |
+| 28.09.2006 | 30.06.2007 | § Ueb7 | totalrevidiert | GS 29, 235, 237 |
+| 28.09.2006 | 30.06.2007 | § Ueb8 | totalrevidiert | GS 29, 235, 237 |
+| 29.01.2009 | 27.09.2009 | § 41 Abs. 1, p) | aufgehoben | GS 30, 277 |
+| 06.05.2010 | 28.11.2010 | § 41 Abs. 1, g) | geändert | GS 30, 739 |
+| 06.05.2010 | 28.11.2010 | § 41 Abs. 1, h) | aufgehoben | GS 30, 739 |
+| 26.08.2010 | 01.01.2011 | § 6 Abs. 1 | geändert | GS 30, 741 |
+| 26.08.2010 | 01.01.2011 | § 9 Abs. 1 | geändert | GS 30, 741 |
+| 26.08.2010 | 01.01.2011 | § 19<sup>bis</sup> | totalrevidiert | GS 30, 743 |
+| 26.08.2010 | 01.01.2011 | § 21 Abs. 3 | geändert | GS 30, 745 |
+| 26.08.2010 | 01.01.2011 | § 21 Abs. 4 | geändert | GS 30, 745 |
+| 26.08.2010 | 01.01.2011 | § 21 Abs. 5 | geändert | GS 30, 745 |
+| 26.08.2010 | 01.01.2011 | § 41 Abs. 1, l), 3. | geändert | GS 30, 745 |
+| 26.08.2010 | 01.01.2011 | § 41 Abs. 1, l), 5. | geändert | GS 30, 745 |
+| 26.08.2010 | 01.01.2011 | § 47 Abs. 1, i) | geändert | GS 30, 745 |
+| 26.08.2010 | 01.01.2011 | Titel 3.4.1. | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 49 | totalrevidiert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 50 | totalrevidiert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 51 | aufgehoben | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 54 Abs. 1 | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 54 Abs. 2 | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 55 Abs. 1 | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 56 Abs. 1 | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | Titel 3.4.7. | aufgehoben | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 57 | aufgehoben | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 58 Abs. 1 | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 58 Abs. 2 | geändert | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 60 | aufgehoben | GS 30, 749 |
+| 26.08.2010 | 01.01.2011 | § 77 Abs. 2 | geändert | GS 30, 749 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.01.1894 | 28.07.1894 | Erstfassung | GS 7, 362 (SH I, 3) |
+| § 5 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 179 |
+| § 6 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 741 |
+| § 9 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 741 |
+| § 14 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 173 |
+| § 15 Abs. 1 | 03.06.1946 | 14.07.1946 | geändert | GS 15, 413 |
+| § 15 Abs. 2 | 03.06.1946 | 14.07.1946 | unbekannt | GS 15, 413 |
+| § 15 Abs. 5 | 25.05.2000 | 01.01.2001 | unbekannt | GS 26, 753 |
+| § 16 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 175 |
+| § 18 | 01.09.1994 | 01.01.1995 | unbekannt | GS 24, 529 |
+| § 19 | 01.02.1979 | 20.05.1979 | unbekannt | GS 21, 449 |
+| § 19 Abs. 3 | 01.09.1994 | 01.01.1995 | aufgehoben | GS 24, 529 |
+| § 19<sup>bis</sup> | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 743 |
+| § 20 | 28.09.2006 | 30.06.2007 | unbekannt | GS 29, 229 |
+| § 21 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 159 |
+| § 21 Abs. 3 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
+| § 21 Abs. 4 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
+| § 21 Abs. 5 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
+| § 24 Abs. 1 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 91 |
+| § 27 Abs. 2 | 24.04.1980 | 01.08.1981 | unbekannt | GS 22, 87 |
+| § 27 Abs. 3 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 27 Abs. 3 | 28.09.2006 | 30.06.2007 | unbekannt | GS 29, 233 |
+| § 28 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 29 | 25.10.1954 | 01.07.1955 | unbekannt | GS 17, 192 |
+| § 31 Abs. 1, d), 4. | 28.03.1996 | 01.01.1997 | unbekannt | GS 25, 287 |
+| § 31 Abs. 1, d), 4. | 28.09.2006 | 30.06.2007 | geändert | GS 29, 233 |
+| § 33 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 155 |
+| § 34 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 155 |
+| § 35 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 155 |
+| § 38 | 28.05.1914 | 26.07.1914 | unbekannt | GS 10, 287 |
+| § 38 Abs. 1 | 28.09.2006 | 30.06.2007 | geändert | GS 29, 227 |
+| § 39 | 30.01.1997 | 01.01.1998 | aufgehoben | GS 25, 619 |
+| § 40 Abs. 2 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 159 |
+| § 41 Abs. 1 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 159 |
+| § 41 Abs. 1, g) | 06.05.2010 | 28.11.2010 | geändert | GS 30, 739 |
+| § 41 Abs. 1, h) | 06.05.2010 | 28.11.2010 | aufgehoben | GS 30, 739 |
+| § 41 Abs. 1, l) | 30.09.1999 | 01.01.2000 | unbekannt | GS 26, 583, 585 |
+| § 41 Abs. 1, l), 1. | 30.09.1999 | 01.01.2000 | unbekannt | GS 26, 583, 585 |
+| § 41 Abs. 1, l), 3. | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
+| § 41 Abs. 1, l), 5. | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
+| § 41 Abs. 1, n) | 01.09.1994 | 01.01.1995 | unbekannt | GS 24, 533 |
+| § 41 Abs. 1, p) | 29.01.2009 | 27.09.2009 | aufgehoben | GS 30, 277 |
+| § 45 Abs. 1 | 28.06.1990 | 01.01.1991 | geändert | GS 24, 159 |
+| § 47 Abs. 1, d) | 22.07.1940 | 26.03.1941 | unbekannt | GS 14, 379 |
+| § 47 Abs. 1, g) | 22.07.1940 | 26.03.1941 | unbekannt | GS 14, 379 |
+| § 47 Abs. 1, h) | 01.04.1976 | 13.06.1976 | unbekannt | GS 20, 689 |
+| § 47 Abs. 1, i) | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
+| § 47 Abs. 1, k) | 22.07.1940 | 26.03.1941 | unbekannt | GS 14, 379 |
+| § 47 Abs. 2 | 28.06.1990 | 01.01.1991 | eingefügt | GS 24, 159 |
+| Titel 3.4.1. | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 49 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 749 |
+| § 50 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 749 |
+| § 51 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 749 |
+| § 52 Abs. 1 | 28.03.1996 | 01.01.1997 | geändert | GS 25, 287 |
+| § 52 Abs. 2 | 28.03.1996 | 01.01.1997 | aufgehoben | GS 25, 287 |
+| § 53 Abs. 1 | 30.09.1999 | 01.01.2000 | geändert | GS 26, 583 |
+| § 53 Abs. 2 | 30.09.1999 | 01.01.2000 | aufgehoben | GS 26, 583 |
+| § 54 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 54 Abs. 2 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 54 Abs. 3 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 161 |
+| Titel 3.4.5. | 28.06.1990 | 01.01.1991 | geändert | GS 24, 161 |
+| § 55 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 55<sup>bis</sup> | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 161 |
+| § 56 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| Titel 3.4.7. | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 749 |
+| § 57 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 749 |
+| § 58 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 58 Abs. 2 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 59 Abs. 1 | 28.06.1990 | 01.01.1991 | geändert | GS 24, 161 |
+| § 60 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 749 |
+| § 62 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 159 |
+| § 63 Abs. 1 | 28.06.1990 | 01.01.1991 | eingefügt | GS 24, 161 |
+| § 63 Abs. 2 | 01.09.1994 | 01.01.1995 | eingefügt | GS 24, 531 |
+| § 64 | 22.07.1940 | 26.03.1941 | aufgehoben | GS 14, 379 |
+| § 65 | 22.07.1940 | 26.03.1941 | aufgehoben | GS 14, 379 |
+| § 66 | 22.07.1940 | 26.03.1941 | aufgehoben | GS 14, 379 |
+| § 67 | 22.07.1940 | 26.03.1941 | aufgehoben | GS 14, 379 |
+| § 68 | 22.07.1940 | 26.03.1941 | aufgehoben | GS 14, 379 |
+| § 69 | 22.07.1940 | 26.03.1941 | aufgehoben | GS 14, 379 |
+| § 70 Abs. 1 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 70 Abs. 2 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 70 Abs. 3 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 70 Abs. 4 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 70 Abs. 5 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 70 Abs. 6 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 71 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 72 Abs. 1 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 72 Abs. 2 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 72 Abs. 3 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 72 Abs. 4 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 72 Abs. 5 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 73 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| Titel 3.5.5. | 04.09.1980 | 01.01.1982 | geändert | GS 22, 91 |
+| § 74 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 76 Abs. 1 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 91 |
+| § 76 Abs. 2 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 76 Abs. 3 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 77 Abs. 1 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 529 |
+| § 77 Abs. 2 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 749 |
+| § 78 Abs. 1, b) | 28.09.2006 | 30.06.2007 | geändert | GS 29, 233 |
+| § 78 Abs. 1, c) | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
+| § 78 Abs. 1, c) | 28.09.2006 | 17.06.2007 | geändert | GS 29, 235 |
+| § 78 Abs. 3 | 25.01.2001 | 01.01.2002 | geändert | GS 27, 391 |
+| § 78 Abs. 4 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 78 Abs. 5 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
+| § 79 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 155 |
+| § 80 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 155 |
+| § 81 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 155 |
+| § 82 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 155 |
+| § 83 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 155 |
+| Titel 6. | 28.06.1990 | 01.01.1991 | eingefügt | GS 24, 177 |
+| § 84 | 28.06.1990 | 01.01.1991 | eingefügt | GS 24, 177 |
+| Titel 7. | 28.06.1990 | 01.01.1991 | geändert | GS 24, 177 |
+| § Ueb3 | 19.11.1970 | 07.02.1971 | eingefügt | GS 20, 75 |
+| § Ueb7 | 28.09.2006 | 30.06.2007 | totalrevidiert | GS 29, 235, 237 |
+| § Ueb8 | 28.09.2006 | 30.06.2007 | totalrevidiert | GS 29, 235, 237 |
+
+[^1]: SR 101.
+[^2]: Die Art. 51 und 52 BV sind heute aufgehoben.
+[^3]: Heute des StGB.
+[^4]: Heute StGB.
+[^5]: Vgl. § 55 des KRB vom 1. Dez. 1932 über die Geschäftsordnung des Kantonsrates (BGS 141.1).
+[^6]: Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und der Direktionen (BGS 151.1).
+[^7]: Gegenstandslose UeB.
+[^8]: Gegenstandslose UeB.
