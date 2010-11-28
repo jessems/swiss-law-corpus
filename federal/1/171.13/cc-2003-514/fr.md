@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2009-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20090302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20090302-fr-pdf-a.pdf"
+version: "2010-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20101129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20101129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,9 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 2 mars 2009)
+du 3 octobre 2003 (Etat le 29
+
+novembre 2010)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -942,9 +944,8 @@ b.
 chaque année en session spéciale d’une durée maximale d’une semaine, à
 condition qu’un nombre suffisant d’objets soient prêts à être examinés.
 
-2 L’organisation de sessions extraordinaires est réservée (art. 2 de la loi du 13 déc.
+2 L’organisation de sessions extraordinaires est réservée (art. 2 LParl19).
 
-2002 sur le Parlement19).
 Art. 34
 
 Horaire des séances
@@ -1222,7 +1223,6 @@ II:
 
 débat organisé
 
-III: débat réduit
 IIIa:21 débat de groupe
 IIIb:22 débat de groupe réduit
 IV: bref débat
@@ -1234,11 +1234,14 @@ gories dans lesquelles classer les objets qui seront soumis à délibération.
 
 s’exprimer sur tout objet soumis à délibération, quelle que soit la catégorie dans
 laquelle il a été classé.
+
 21
+
 22
 
-Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit
+parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733;
+FF 2008 1687 2813).
 Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
 en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
@@ -1376,9 +1379,10 @@ diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 19
 
 171.13
-Art. 54
 
 Assemblée fédérale
+
+Art. 54
 
 Mise au net du texte
 
@@ -1416,12 +1420,43 @@ que scrutin. Les suffrages des députés et le résultat du vote sont affichés 
 panneaux électroniques.
 2 Le président communique le résultat du vote.
 3 Le résultat du vote est publié sous la forme d’une liste nominative. 27
-4 Pour chacun des députés, il sera indiqué sur la liste nominative s’il a voté oui ou
+4 Pour chacun des députés, une des mentions suivantes figure sur la liste nominative:
 
-non, s’il s’est abstenu ou s’il n’a pas participé au vote. Si un député est empêché en
-raison d’un mandat qui lui a été confié par une délégation permanente au sens de
-l’art. 60 LParl, ce motif sera indiqué sur la liste précitée.
-5 ...28
+27
+
+20
+
+a.
+
+oui;
+
+b.
+
+non;
+
+c.
+
+abstention;
+
+d.
+
+n’a pas participé au vote;
+
+e.
+
+excusé; le député qui, avant le début de la séance, a annoncé son absence
+pour l’ensemble de la séance en raison d’un mandat qui lui a été confié par
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+Règlement du Conseil national
+
+171.13
+
+une délégation permanente au sens de l’art. 60 LParl ou pour cause de
+maternité, d’accident ou de maladie est considéré comme excusé.28
+5 ...29
 
 Art. 58
 
@@ -1429,22 +1464,7 @@ Exceptions à l’utilisation du système de vote électronique
 
 Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe
 en panne, le vote a lieu par assis et levé, ou à l’appel nominal.
-
-27
-28
-
-20
-
-Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Abrogé par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-
-Règlement du Conseil national
-
 Art. 59
-
-171.13
 
 Vote par assis et levé
 
@@ -1465,7 +1485,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution29.
+la Constitution30.
 
 Art. 60
 
@@ -1495,8 +1515,23 @@ Accès à la salle du conseil et aux salles adjacentes
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes (anti-
 
 chambres et salles des pas perdus) est réservé:
+28
 
 29
+30
+
+Nouvelle teneur selon le ch. I de l’A du 1er oct. 2010 (Députés excusés sur les listes
+nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010
+(RO 2011 1; FF 2010 5451 5461).
+Abrogé par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+RS 101
+
+21
+
+171.13
+
+Assemblée fédérale
 
 a.
 
@@ -1524,13 +1559,6 @@ f.
 
 aux photographes et aux cadreurs qui sont porteurs d’un laissez-passer établi
 par les Services du Parlement.
-RS 101
-
-21
-
-171.13
-
-Assemblée fédérale
 
 2 Ont également accès aux salles adjacentes pendant les sessions les journalistes
 
@@ -1564,6 +1592,10 @@ de manière inconvenante ou à troubler les débats.
 
 ment dans la salle du conseil ou dans les tribunes.
 
+22
+
+Règlement du Conseil national
+
 Chapitre 5
 
 Dispositions finales
@@ -1572,36 +1604,26 @@ Art. 63
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil national du 22 juin 199030 est abrogé.
+171.13
+
+Le règlement du Conseil national du 22 juin 199031 est abrogé.
 Art. 64
 
 Dispositions transitoires relatives à la vérification des pouvoirs
 
 1 Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa ver-
 
-sion du 12 mars 200031, le conseil, sur proposition du bureau provisoire, se prononce
+sion du 12 mars 200032, le conseil, sur proposition du bureau provisoire, se prononce
 sur les recours déposés contre une décision prise par un gouvernement cantonal
 portant sur la validité de l’élection d’un député.
 2 Le conseil se prononce:
 
 a.
 
-30
-31
-
-22
-
 sur proposition du bureau provisoire, et avant qu’il n’ait constaté sa constitution: sur les recours déposés contre l’élection d’un député dans le cadre du
 renouvellement intégral;
-[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
-1999 161 2612]
-RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
-
-Règlement du Conseil national
 
 b.
-
-171.13
 
 sur proposition du bureau, et avant l’assermentation du député concerné: sur
 les recours déposés contre l’élection d’un député en cours de législature.
@@ -1616,7 +1638,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-Dispositions transitoires de la modification du 3 octobre 200832
+Dispositions transitoires de la modification du 3 octobre 200833
 1. Disposition transitoire concernant l’art. 15
 Tout groupe ayant droit à des sièges supplémentaires au sein des commissions en
 vertu de l’art. 15, al. 1, let. a, se les voit attribuer à l’entrée en vigueur de la présente
@@ -1625,8 +1647,13 @@ modification pour la durée restante du mandat.
 Les art. 28a et 28b s’appliquent aux initiatives parlementaires, motions et postulats
 qui n’ont pas encore été déposés au moment de l’entrée en vigueur de la modification du 3 octobre 2008.
 
+31
 32
+33
 
+[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
+1999 161 2612]
+RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
 RO 2009 733
 
 23
