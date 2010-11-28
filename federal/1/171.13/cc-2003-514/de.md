@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2009-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20090302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20090302-de-pdf-a.pdf"
+version: "2010-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20101129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20101129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ Geschäftsreglement des Nationalrates
 171.13
 
 (GRN)
-vom 3. Oktober 2003 (Stand am 2. März 2009)
+vom 3. Oktober 2003 (Stand am 29. November 2010)
 
 Der Nationalrat,
-gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 2002 (ParlG)1,
+gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
 nach Einsicht in den Bericht der Staatspolitischen Kommission des Nationalrates
 vom 10. April 20032,
 beschliesst:
@@ -307,16 +307,16 @@ g.
 Es wählt auf Vorschlag der Fraktionen die Präsidentinnen und Präsidenten,
 die Vizepräsidentinnen und Vizepräsidenten sowie die Mitglieder der Kommissionen.
 
-h.
-
-Es ermittelt das Ergebnis der Wahlen und Abstimmungen; sind Stimmenzählerinnen oder Stimmenzähler und ihre Vertretungen verhindert, so kann die
-Präsidentin oder der Präsident andere Ratsmitglieder beiziehen.
-
 SR 161.1
 
 Geschäftsreglement des Nationalrates
 
 171.13
+
+h.
+
+Es ermittelt das Ergebnis der Wahlen und Abstimmungen; sind Stimmenzählerinnen oder Stimmenzähler und ihre Vertretungen verhindert, so kann die
+Präsidentin oder der Präsident andere Ratsmitglieder beiziehen.
 
 i.
 
@@ -338,17 +338,17 @@ Art. 10
 Ständige Kommissionen
 
 Es bestehen folgende ständige Kommissionen:
-1. Finanzkommission (FK),
-2. Geschäftsprüfungskommission (GPK),
-3. Aussenpolitische Kommission (APK),
-4. Kommission für Wissenschaft, Bildung und Kultur (WBK),
-5. Kommission für soziale Sicherheit und Gesundheit (SGK),
-6. Kommission für Umwelt, Raumplanung und Energie (UREK),
-7. Sicherheitspolitische Kommission (SiK),
-8. Kommission für Verkehr und Fernmeldewesen (KVF),
-9. Kommission für Wirtschaft und Abgaben (WAK),
-10. Staatspolitische Kommission (SPK),
-11. Kommission für Rechtsfragen (RK),
+1. Finanzkommission (FK);
+2. Geschäftsprüfungskommission (GPK);
+3. Aussenpolitische Kommission (APK);
+4. Kommission für Wissenschaft, Bildung und Kultur (WBK);
+5. Kommission für soziale Sicherheit und Gesundheit (SGK);
+6. Kommission für Umwelt, Raumplanung und Energie (UREK);
+7. Sicherheitspolitische Kommission (SiK);
+8. Kommission für Verkehr und Fernmeldewesen (KVF);
+9. Kommission für Wirtschaft und Abgaben (WAK);
+10. Staatspolitische Kommission (SPK);
+11. Kommission für Rechtsfragen (RK);
 12. Kommission für öffentliche Bauten (KöB).
 Art. 11
 
@@ -416,7 +416,7 @@ Art. 16
 
 Leitung
 
-1 Die Präsidentin oder der Präsident der Kommission :
+1 Die Präsidentin oder der Präsident der Kommission:
 
 a.
 b.
@@ -832,9 +832,7 @@ Erklärung des Nationalrates
 1 Der Rat kann auf Antrag der Mehrheit einer Kommission zu wichtigen Ereignissen
 
 oder Problemen der Aussen- oder Innenpolitik eine Erklärung abgeben.
-2 Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion
 
-zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
 14
 15
 
@@ -849,6 +847,9 @@ Geschäftsreglement des Nationalrates
 
 171.13
 
+2 Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion
+
+zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
 3 Der Entwurf zu einer Erklärung wird abgeschrieben, wenn er nicht in der laufen-
 
 den oder nächsten Session behandelt wird.
@@ -935,9 +936,8 @@ jedes Jahr mindestens einmal zu einer höchstens eine Woche dauernden
 Sondersession, sofern genügend Beratungsgegenstände behandlungsreif
 sind.
 
-2 Ausserordentliche Sessionen (Art. 2 des Parlamentsgesetzes vom 13. Dez. 200219)
+2 Ausserordentliche Sessionen (Art. 2 ParlG) bleiben vorbehalten.
 
-bleiben vorbehalten.
 Art. 34
 
 Sitzungszeiten
@@ -976,14 +976,12 @@ Tagesordnung
 
 17
 18
-19
 
 14
 
 Eingefügt durch Ziff. I des Beschlusses vom 19. Dez. 2008 (Geschäftsbericht des Bundesrates), in Kraft seit 1. März 2009 (AS 2009 699; BBl 2008 1095 1105).
 Eingefügt durch Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-SR 171.10
 
 Geschäftsreglement des Nationalrates
 
@@ -1056,13 +1054,13 @@ Verhandlungsfähigkeit
 
 Die Präsidentin oder der Präsident prüft, ob der Rat verhandlungsfähig ist:
 
-20
+19
 
 a.
 
 vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen über
 Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss
-Artikel 159 Absatz 3 der Bundesverfassung20 erforderlich ist;
+Artikel 159 Absatz 3 der Bundesverfassung19 erforderlich ist;
 
 b.
 
@@ -1137,16 +1135,15 @@ Ausführungen und eine Begründung sind nicht zulässig.
 2 Die Zwischenfrage darf erst gestellt werden, wenn die Rednerin oder der Redner
 
 diese auf eine entsprechende Frage der Präsidentin oder des Präsidenten zulässt.
+3 Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
 
 16
 
 Geschäftsreglement des Nationalrates
 
-171.13
-
-3 Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
-
 Art. 43
+
+171.13
 
 Persönliche Erklärung und Fraktionserklärung
 
@@ -1214,17 +1211,21 @@ II:
 
 Organisierte Debatte
 
+IIIa:20 Fraktionsdebatte
+
+20
+
+Ursprünglich Ziff. III. Fassung gemäss Ziff. I des Beschlusses vom 3. Okt. 2008
+(Parlamentsrecht. Verschiedene Änderungen), in Kraft seit 2. März 2009 (AS 2009 733;
+BBl 2008 1869 3177).
+
 17
 
 171.13
 
 Bundesversammlung
 
-III: Reduzierte Debatte
-Fraktionsdebatte
-IIIa:21
-IIIb:22
-Verkürzte Fraktionsdebatte
+IIIb:21 Verkürzte Fraktionsdebatte
 IV: Kurzdebatte
 V: Schriftliches Verfahren
 2 Das Büro beschliesst gleichzeitig mit dem Sessionsprogramm, in welcher Form die
@@ -1265,12 +1266,16 @@ Fraktionsmitgliedern aufgeteilt wird.
 der Gesamtredezeit zur Verfügung gestellt.
 Art. 48
 
-Fraktionsdebatte und Kurzdebatte23
+Fraktionsdebatte und Kurzdebatte22
 
 1 Bei der normalen Fraktionsdebatte wird das Rederecht auf die Sprecherinnen und
 
 Sprecher der Fraktionen sowie die Antragstellenden beschränkt. Bei der verkürzten
 Fraktionsdebatte werden die Redezeiten in der Eintretensdebatte gemäss Artikel 44
+halbiert, mit Ausnahme der Redezeit für die übrigen Rednerinnen und Redner gemäss Artikel 44 Absatz 1 Buchstabe d.23
+2 Bei der Kurzdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der
+
+Kommissionsminderheiten beschränkt.
 
 21
 22
@@ -1280,7 +1285,7 @@ Fraktionsdebatte werden die Redezeiten in der Eintretensdebatte gemäss Artikel 
 
 Eingefügt durch Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Eingefügt durch Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
+Fassung gemäss Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 Fassung gemäss Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
@@ -1289,14 +1294,9 @@ Geschäftsreglement des Nationalrates
 
 171.13
 
-halbiert, mit Ausnahme der Redezeit für die übrigen Rednerinnen und Redner gemäss Artikel 44 Absatz 1 Buchstabe d.24
-2 Bei der Kurzdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der
-
-Kommissionsminderheiten beschränkt.
 2bis Bei einer Kurzdebatte zu Motionen und Postulaten von Ratsmitgliedern oder
-
 Fraktionen erhält das Wort, wer zuerst die Ablehnung des Vorstosses beantragt
-hat.25
+hat.24
 3 Artikel 46 Absätze 3 und 4 bleibt in jedem Fall vorbehalten.
 
 Art. 49
@@ -1341,26 +1341,25 @@ kurze Begründung des Antrages und eines allfälligen Gegenantrages gehört hat.
 3 Stimmt der Rat dem Rückkommensantrag zu, so wird der betreffende Artikel oder
 
 Abschnitt nochmals beraten.
-24
-25
-
-Fassung gemäss Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
-Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Eingefügt durch Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
-Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-
-19
-
-171.13
 Art. 52
-
-Bundesversammlung
 
 Schluss der Beratung
 
 1 Die Präsidentin oder der Präsident schliesst die Beratung, wenn das Wort nicht
 
 mehr verlangt wird oder die Gesamtredezeit (Art. 47) abgelaufen ist.
+
+24
+
+Eingefügt durch Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
+Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+
+19
+
+171.13
+
+Bundesversammlung
+
 2 Sie oder er kann die Schliessung der Rednerliste beantragen, nachdem die Vertre-
 
 terinnen und Vertreter der Fraktionen gesprochen haben und alle Anträge begründet
@@ -1404,14 +1403,7 @@ Stimmabgabe erfolgt in der Regel mit dem elektronischen Abstimmungssystem.
 4 Die Berichterstatterinnen und -erstatter stimmen von ihrem Pult aus, die übrigen
 
 Ratsmitglieder an ihrem Platz.
-
-20
-
-Geschäftsreglement des Nationalrates
-
 Art. 57
-
-171.13
 
 Veröffentlichung der Abstimmungsdaten
 
@@ -1422,11 +1414,37 @@ Stimmen bei jeder Abstimmung. Das Stimmverhalten der Ratsmitglieder und das
 Resultat werden auf Anzeigetafeln angezeigt.
 
 2 Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
-3 Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht.26
-4 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es Ja oder Nein
 
-stimmt, sich der Stimme enthält oder an der Abstimmung nicht teilnimmt. Ist ein
-Ratsmitglied aufgrund eines Auftrages der ständigen Delegationen gemäss Artikel 60 ParlG entschuldigt, so ist dieser Grund anzugeben.
+20
+
+Geschäftsreglement des Nationalrates
+
+171.13
+
+3 Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht.25
+4 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
+
+a.
+
+Ja stimmt;
+
+b.
+
+Nein stimmt;
+
+c.
+
+sich der Stimme enthält;
+
+d.
+
+an der Abstimmung nicht teilnimmt; oder
+
+e.
+
+entschuldigt ist; als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für eine ganze Sitzung aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Mutterschaft, Unfall oder
+Krankheit abgemeldet hat.26
+
 5 …27
 
 Art. 58
@@ -1465,19 +1483,18 @@ Namensaufruf
 
 Ordnungsantrag 30 Ratsmitglieder zustimmen. Ausser bei geheimer Beratung wird
 das Abstimmungsergebnis nach Artikel 57 veröffentlicht.
-2 Bei
 
-der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der
-alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom
-Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein»
-oder «Enthaltung».
-
+25
 26
+
 27
 28
 
 Fassung gemäss Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+Fassung gemäss Ziff. I des Beschlusses vom 1. Okt. 2010 (Entschuldigungen auf
+Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1;
+BBl 2010 5997 6007).
 Aufgehoben durch Ziff. I des Beschlusses vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene Änderungen), mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 SR 101
 
@@ -1486,6 +1503,13 @@ SR 101
 171.13
 
 Bundesversammlung
+
+2 Bei
+
+der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der
+alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom
+Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein»
+oder «Enthaltung».
 
 3 Nach jeder Antwort teilt die Generalsekretärin oder der Generalsekretär der Bun-
 
@@ -1546,19 +1570,19 @@ kann sie oder er das Recht auf den Besuch der Tribüne bei grossem Andrang zeitl
 beschränken.
 6 Sie oder er kann die Benützung der Räume ausserhalb der Sessionen regeln.
 
+22
+
+Geschäftsreglement des Nationalrates
+
 Art. 62
+
+171.13
 
 Verhalten von Dritten im Ratssaal
 
 1 Die Besucherinnen und Besucher auf den Tribünen wahren Ruhe. Sie unterlassen
 
 insbesondere jede Äusserung des Beifalls oder der Missbilligung. Bild- und Tonaufnahmen sind nur mit Bewilligung der Parlamentsdienste gestattet.
-22
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
 2 Die Präsidentin oder der Präsident weist nicht zutrittsberechtigte Personen aus dem
 
 Ratssaal.

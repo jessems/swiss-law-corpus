@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2009-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20090302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20090302-it-pdf-a.pdf"
+version: "2010-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20101129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20101129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio nazionale
 171.13
 
 (RCN)
-del 3 ottobre 2003 (Stato 2 marzo 2009)
+del 3 ottobre 2003 (Stato 29 novembre 2010)
 
 Il Consiglio nazionale,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -336,18 +336,18 @@ Art. 10
 Commissioni permanenti
 
 La Camera dispone delle seguenti commissioni permanenti:
-1. Commissione delle finanze (CdF),
-2. Commissione della gestione (CdG),
-3. Commissione della politica estera (CPE),
-4. Commissione della scienza, dell’educazione e della cultura (CSES),
-5. Commissione della sicurezza sociale e della sanità (CSSS),
+1. Commissione delle finanze (CdF);
+2. Commissione della gestione (CdG);
+3. Commissione della politica estera (CPE);
+4. Commissione della scienza, dell’educazione e della cultura (CSEC);
+5. Commissione della sicurezza sociale e della sanità (CSSS);
 6. Commissione dell’ambiente, della pianificazione del territorio e dell’energia
-(CAPTE),
-7. Commissione della politica di sicurezza (CPS),
-8. Commissione dei trasporti e delle telecomunicazioni (CTT),
-9. Commissione dell’economia e dei tributi (CET),
-10. Commissione delle istituzioni politiche (CIP),
-11. Commissione degli affari giuridici (CAG),
+(CAPTE);
+7. Commissione della politica di sicurezza (CPS);
+8. Commissione dei trasporti e delle telecomunicazioni (CTT);
+9. Commissione dell’economia e dei tributi (CET);
+10. Commissione delle istituzioni politiche (CIP);
+11. Commissione degli affari giuridici (CAG);
 12. Commissione delle costruzioni pubbliche (CCP).
 Art. 11
 
@@ -920,9 +920,8 @@ b.
 
 almeno una volta all’anno in una sessione speciale di al massimo una settimana, per quanto vi siano sufficienti oggetti pronti per essere trattati.
 
-2 È fatta salva la convocazione di sessioni straordinarie (art. 2 della L del 13 dic.
+2 È fatta salva la convocazione di sessioni straordinarie (art. 2 LParl).
 
-200219 sul Parlamento).
 Art. 34
 
 Orari
@@ -963,17 +962,16 @@ a.
 
 17
 18
-19
 
 14
 
 per la prima seduta della sessione: assieme all’invio del programma della
 sessione;
+
 Introdotta dal n. I del D del 19 dic. 2008 (Rapporto di gestione del Consiglio federale), in
 vigore dal 1° mar. 2009 (RU 2009 699; FF 2008 939 949).
 Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-RS 171.10
 
 R del Consiglio nazionale
 
@@ -1042,12 +1040,12 @@ Numero legale
 
 Il presidente accerta se la Camera è in numero legale:
 
-20
+19
 
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale20;
+conformemente all’articolo 159 capoverso 3 della Costituzione federale19;
 
 b.
 
@@ -1190,13 +1188,14 @@ II:
 
 dibattito organizzato
 
-III: dibattito ridotto
-IIIa:21 dibattito dei gruppi
-
+IIIa:20 dibattito dei gruppi
+IIIb:21 dibattito dei gruppi breve
+20
 21
 
-Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
-in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Originario n. III. Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Introdotta n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in
+vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 
 17
 
@@ -1204,7 +1203,6 @@ in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 
 Assemblea federale
 
-IIIb:22 dibattito dei gruppi breve
 IV: dibattito breve
 V: procedura scritta.
 2 Contemporaneamente al programma della sessione l’Ufficio decide in quale forma
@@ -1244,15 +1242,20 @@ tempo di parola che loro spetta.
 grua parte del tempo di parola complessivo.
 Art. 48
 
-Dibattito dei gruppi e dibattito breve23
+Dibattito dei gruppi e dibattito breve22
 
 1 Nel dibattito dei gruppi hanno diritto di parola soltanto i portavoce dei gruppi
+
 parlamentari e i proponenti. Nel dibattito dei gruppi ridotto il tempo di parola previsto per il dibattito di entrata in materia dall’articolo 44 è dimezzato, eccezion fatta
 per il tempo di parola assegnato agli altri oratori di cui all’articolo 44 capoverso 1
-lettera d.24
+lettera d.23
 2 Nel dibattito breve, hanno diritto di parola soltanto i relatori delle minoranze delle
 
 commissioni.
+2bis Nel dibattito breve su mozioni e postulati di singoli deputati o di gruppi, ha
+
+diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.24
+3 Rimane salvo in ogni caso l’articolo 46 capoversi 3 e 4.
 
 22
 23
@@ -1260,22 +1263,18 @@ commissioni.
 
 18
 
-Introdotta n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in
-vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Introdotta dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
+in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 
 R del Consiglio nazionale
 
-171.13
-
-2bis Nel dibattito breve su mozioni e postulati di singoli deputati o di gruppi, ha
-diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.25
-3 Rimane salvo in ogni caso l’articolo 46 capoversi 3 e 4.
-
 Art. 49
+
+171.13
 
 Procedura scritta
 
@@ -1326,18 +1325,6 @@ trascorso il tempo di parola complessivo (art. 47).
 2 Il presidente può proporre di chiudere la lista degli oratori dopo che si sono espres-
 
 si i portavoce dei gruppi e dopo che tutte le proposte sono state motivate.
-
-25
-
-Introdotta dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
-in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-
-19
-
-171.13
-
-Assemblea federale
-
 3 Esaurita la lista degli oratori, il rappresentante del Consiglio federale ed in seguito
 
 i relatori delle commissioni possono rispondere brevemente a chi è intervenuto nella
@@ -1349,7 +1336,12 @@ Seconda lettura
 Sui progetti di modifica del presente regolamento si procede a una seconda lettura, a
 meno che non si tratti di modifiche di poco conto. Dopo l’esame da parte della
 Commissione di redazione, si procede alla votazione finale.
+19
+
+171.13
 Art. 54
+
+Assemblea federale
 
 Messa a punto del testo
 
@@ -1385,22 +1377,43 @@ Pubblicazione dei dati relativi alle votazioni
 
 voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
 2 Il presidente comunica il risultato della votazione.
-3 Il risultato è pubblicato sotto forma di elenco nominativo.26
-4 Sull’elenco nominativo si menziona per ogni deputato se ha votato «sì» o «no», se
+3 Il risultato è pubblicato sotto forma di elenco nominativo.25
+4 Sull’elenco nominativo si menziona per ogni deputato se:
 
-si è astenuto o se non ha partecipato al voto. Se un deputato non ha partecipato al
+25
 26
 
 20
 
+a.
+
+ha votato «sì»;
+
+b.
+
+ha votato «no»;
+
+c.
+
+si è astenuto;
+
+d.
+
+non ha partecipato al voto; o
+
+e.
+
+è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio
+della seduta, ha annunciato la sua assenza per l’intera durata della stessa a
+causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl o a causa di maternità, infortunio o malattia.26
 Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Nuovo testo giusta il n. I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; 2010 5261 5271).
 
 R del Consiglio nazionale
 
 171.13
 
-voto perché assente per svolgere un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, se ne indica questa ragione.
 5 ...27
 
 Art. 58
@@ -1460,8 +1473,17 @@ Accesso all’aula della Camera e alle sale laterali
 1 Durante la sessione hanno accesso all’aula della Camera e alle sale laterali (sala dei
 
 passi perduti e anticamera):
+
 27
 28
+
+a.
+
+i membri delle Camere federali;
+
+b.
+
+i consiglieri federali e il cancelliere della Confederazione;
 
 Abrogato dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
@@ -1472,14 +1494,6 @@ RS 101
 171.13
 
 Assemblea federale
-
-a.
-
-i membri delle Camere federali;
-
-b.
-
-i consiglieri federali e il cancelliere della Confederazione;
 
 c.
 
