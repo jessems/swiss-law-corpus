@@ -4,8 +4,8 @@ sr: "0.672.931.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720"
 title: "Convenzione del 23 novembre 1973 tra la Confederazione Svizzera e il Regno di Danimarca intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo dei negoziati e scambio di lettere)"
 lang: "it"
-version: "2010-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20101122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20101122-it-pdf-a.pdf"
+version: "2010-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1720_1720_1720/20101129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1720_1720_1720-20101129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -118,8 +118,8 @@ diversa interpretazione:
 
 2
 
-Nuovo testo giusta l’art. 2 par. 1 del Prot. dell’11 mar. 1997, approvato dall’AF il
-19 dic. 1997 e in vigore dal 30 dic. 1997 (RU 2000 2216 2215; FF 1997 III 1015).
+Nuovo testo giusta l’art. 2 par. 1 del Prot. dell’11 mar. 1997, approvato dall’AF il 19 dic.
+1997 e in vigore dal 30 dic. 1997 (RU 2000 2216 2215; FF 1997 III 1015).
 Abrogato dall’art. 2 n. 2 del Prot. dell’11 mar. 1997, approvato dall’AF il 19 dic. 1997
 (RU 2000 2216 2215; FF 1997 III 1015).
 
@@ -706,7 +706,7 @@ residente di uno Stato contraente e che soggiorna nell’altro Stato contraente 
 Nuovo testo giusta l’art. IV del Prot. del 21 ago. 2009, approvato dall’AF il 18 giu. 2010
 e in vigore dal 22 nov. 2010 (RU 2010 5939 5937; FF 2010 87).
 Per le pensioni già in corso al momento della firma del Prot. e pagate ai beneficiari che
-hanno trasferito prima di questa data il loro domicilio da uno Stato contraente all’altro
+hanno trasferito prima di questa data il loro domicilio da uno Stato contraente all'altro
 Stato contraente vale la norma finora vigente (RU 1974 1719).
 
 Imposte sul reddito e sulla sostanza. Conv. con la Danimarca
@@ -1335,99 +1335,6 @@ RU 2010 5939 5937; FF 2010 87
 
 0.672.931.41
 
-Imposte
-
-Scambio di lettere del 14/21 giugno 201236
-tra il Consiglio federale svizzero e il Governo del Regno di Danimarca
-riguardo la Convenzione del 23 novembre 1973 tra la Confederazione
-Svizzera e il Regno di Danimarca intesa ad evitare la doppia
-imposizione nel campo delle imposte sul reddito e sulla sostanza,
-nel tenore dei Protocolli dell’11 marzo 1997 e del 21 agosto 2009
-nonché dello scambio di lettere del 22 settembre 2009 concernente
-l’estensione dei Protocolli alle Isole Feröe
-Entrato in vigore tra la Svizzera e la Danimarca il 22 novembre 2010
-Entrato in vigore tra la Svizzera e la Danimarca – Isole Färöer il 29 novembre 2010
-
-Traduzione37
-Ministro delle contribuzioni
-
-Copenhagen, 21 giugno 2012
-Sua Eccellenza
-signor Viktor Christen
-ambasciatore svizzero nel
-Regno di Danimarca
-Kopenhagen
-
-Eccellenza,
-Ho l’onore di confermare la Sua lettera del 14 giugno 2012 del seguente tenore:
-«Ho l’onore, in riferimento alla Convenzione tra la Confederazione Svizzera e il
-Regno di Danimarca intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza firmata a Berna il 23 novembre 197338, nel tenore dei
-Protocolli dell’11 marzo 199739 e del 21 agosto 200940 firmati a Copenhagen (di
-seguito ‹Convenzione› e ‹Protocolli›) nonché dello scambio di lettere del 22 settembre 200941 concernente l’estensione dei Protocolli alle Isole Feröe (di seguito
-‹Scambio di lettere›), di sottoporle a nome del Consiglio federale svizzero le seguenti proposte per accordo:
-
-36
-37
-38
-39
-40
-41
-
 26
-
-RU 2012 5757
-Traduzione dal testo originale inglese.
-RS 0.672.931.41
-RU 2000 2216
-RU 2010 5939
-RS 0.672.931.412
-
-0.672.931.41
-
-Imposte sul reddito e sulla sostanza. Conv. con la Danimarca
-
-1. La seguente disposizione è applicabile a domande di scambio di informazioni
-secondo l’articolo 27 (Scambio d’informazioni) della Convenzione (di seguito
-‹regola d’interpretazione›): il riferimento alle informazioni verosimilmente rilevanti
-ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio
-possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca
-generalizzata e indiscriminata di informazioni (‹fishing expedition›) o di domandare
-informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene le informazioni da fornire nella richiesta di assistenza amministrativa costituiscano importanti requisiti procedurali volti a impedire la
-‹fishing expedition›, esse non devono essere interpretate in modo da ostacolare uno
-scambio effettivo di informazioni.
-2. In conformità con la regola d’interpretazione è possibile rispondere a una
-domanda di assistenza amministrativa, se lo Stato richiedente
-a)
-
-identifica la persona oggetto del controllo o dell’inchiesta, fermo restando
-che questa identificazione può essere effettuata anche in altro modo che
-indicandone il nome e l’indirizzo; e
-
-b)
-
-indica, sempre che le siano noti, il nome e l’indirizzo della persona per cui vi è
-motivo di ritenere che sia in possesso delle informazioni richieste;
-
-a condizione che non si tratti di una ‹fishing expedition›.
-Nel caso in cui il Governo del Regno di Danimarca accetti le proposte succitate, ho
-inoltre l’onore di proporre che la presente nota e la risposta di Sua Eccellenza siano
-considerate come un accordo tra i due Governi applicabile, tra la Svizzera e la
-Danimarca, dal giorno dell’entrata in vigore del Protocollo che modifica la Convenzione firmato a Copenhagen il 21 agosto 2009 e, tra la Svizzera e le Isole Feröe, dal
-giorno dell’entrata in vigore dello scambio di lettere.
-Voglia gradire, Sua Eccellenza, l’espressione della mia alta stima.»
-In nome del Governo del Regno di Danimarca, ho l’onore di confermare che la
-proposta contenuta nella lettera di cui sopra è accettata dal Governo del Regno di
-Danimarca. La lettera di Sua Eccellenza e la presente risposta sono considerate come
-un accordo tra i due Governi applicabile, tra la Svizzera e la Danimarca, dal giorno
-dell’entrata in vigore del Protocollo che modifica la Convenzione firmato a Copenhagen il 21 agosto 2009 e, tra la Svizzera e le Isole Feröe, dal giorno dell’entrata in
-vigore dello scambio di lettere.
-
-Thor Möger Pedersen
-
-27
-
-0.672.931.41
-
-28
 
 Imposte
