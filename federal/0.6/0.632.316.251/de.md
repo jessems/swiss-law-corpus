@@ -4,8 +4,8 @@ sr: "0.632.316.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/525"
 title: "Interimsabkommen vom 30. November 1998 zwischen den EFTA-Staaten und der PLO handelnd zu Gunsten der Palästinensischen Behörde (mit Prot., Verständigungsprotokoll und Anhängen)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/525/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-525-20101001-de-pdf-a.pdf"
+version: "2010-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/525/20101130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-525-20101130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1999
 In Kraft getreten für die Schweiz am 1. Juli 1999
 
-(Stand am 1. Oktober 2010)
+(Stand am 30. November 2010)
 
 Präambel
 Die Republik Island,
@@ -846,55 +846,55 @@ englischer Sprache, die bei der Regierung Norwegens hinterlegt wird. Der Deposit
 Zollbehandlung EFTA
 
 Inhaltsverzeichnis
-Zielsetzung ....................................................................................Art. 1
-Geltungsbereich .............................................................................Art. 2
+Zielsetzung ..................................................................................... Art. 1
+Geltungsbereich ............................................................................. Art. 2
 Ursprungsregeln und Zusammenarbeit auf dem Gebiet der
-Zollverwaltung ..............................................................................Art. 3
-Einfuhrzölle und Abgaben gleicher Wirkung ................................Art. 4
-Fiskalzölle......................................................................................Art. 5
-Ausfuhrzölle und Abgaben gleicher Wirkung ...............................Art. 6
+Zollverwaltung ............................................................................... Art. 3
+Einfuhrzölle und Abgaben gleicher Wirkung ................................ Art. 4
+Fiskalzölle ...................................................................................... Art. 5
+Ausfuhrzölle und Abgaben gleicher Wirkung ............................... Art. 6
 Mengenmässige Ein- oder Ausfuhrbeschränkungen und
-Massnahmen gleicher Wirkung .....................................................Art. 7
-Allgemeine Ausnahmen.................................................................Art. 8
-Staatsmonopole..............................................................................Art. 9
-Technische Regelungen ...............................................................Art. 10
-Handel mit landwirtschaftlichen Erzeugnissen ............................Art. 11
-Interne Steuern und Regelungen ..................................................Art. 12
-Zahlungen und Überweisungen ...................................................Art. 13
-Öffentliches Beschaffungswesen .................................................Art. 14
-Schutz des geistigen Eigentums ...................................................Art. 15
-Wettbewerbsregeln betreffend Unternehmen ..............................Art. 16
-Staatliche Beihilfen......................................................................Art. 17
-Dumping ......................................................................................Art. 18
+Massnahmen gleicher Wirkung ..................................................... Art. 7
+Allgemeine Ausnahmen................................................................. Art. 8
+Staatsmonopole .............................................................................. Art. 9
+Technische Regelungen ............................................................... Art. 10
+Handel mit landwirtschaftlichen Erzeugnissen ........................... Art. 11
+Interne Steuern und Regelungen .................................................. Art. 12
+Zahlungen und Überweisungen ................................................... Art. 13
+Öffentliches Beschaffungswesen ................................................. Art. 14
+Schutz des geistigen Eigentums................................................... Art. 15
+Wettbewerbsregeln betreffend Unternehmen .............................. Art. 16
+Staatliche Beihilfen ...................................................................... Art. 17
+Dumping ...................................................................................... Art. 18
 Dringlichkeitsmassnahmen für Einfuhren bestimmter
-Erzeugnisse ..................................................................................Art. 19
-Strukturanpassungen ....................................................................Art. 20
-Wiederausfuhr und ernster Versorgungsengpass .........................Art. 21
-Zahlungsbilanzschwierigkeiten....................................................Art. 22
-Verfahren für die Anwendung von Schutzmassnahmen ..............Art. 23
-Ausnahmen aus Gründen der Sicherheit ......................................Art. 24
-Dienstleistungen und Investitionen ..............................................Art. 25
-Technische Unterstützung............................................................Art. 26
-Gemischter Ausschuss .................................................................Art. 27
-Verfahren des Gemischten Ausschusses ......................................Art. 28
-Schiedsverfahren .........................................................................Art. 29
-Erfüllung von Verpflichtungen ....................................................Art. 30
-Anhänge und Protokolle ..............................................................Art. 31
-Diesem Abkommen unterliegende Handelsbeziehungen .............Art. 32
-Räumlicher Anwendungsbereich .................................................Art. 33
-Zollunionen, Freihandelszonen und Grenzverkehr ......................Art. 34
+Erzeugnisse .................................................................................. Art. 19
+Strukturanpassungen .................................................................... Art. 20
+Wiederausfuhr und ernster Versorgungsengpass......................... Art. 21
+Zahlungsbilanzschwierigkeiten ................................................... Art. 22
+Verfahren für die Anwendung von Schutzmassnahmen ............. Art. 23
+Ausnahmen aus Gründen der Sicherheit...................................... Art. 24
+Dienstleistungen und Investitionen.............................................. Art. 25
+Technische Unterstützung ........................................................... Art. 26
+Gemischter Ausschuss ................................................................. Art. 27
+Verfahren des Gemischten Ausschusses ..................................... Art. 28
+Schiedsverfahren.......................................................................... Art. 29
+Erfüllung von Verpflichtungen .................................................... Art. 30
+Anhänge und Protokolle .............................................................. Art. 31
+Diesem Abkommen unterliegende Handelsbeziehungen ............ Art. 32
+Räumlicher Anwendungsbereich ................................................. Art. 33
+Zollunionen, Freihandelszonen und Grenzverkehr...................... Art. 34
 20
 
 Interimsabkommen mit der Palästinensischen Behörde
 
 0.632.316.251
 
-Änderungen ................................................................................ Art. 35
-Beitritt ......................................................................................... Art. 36
-Evolutivklausel ........................................................................... Art. 37
-Rücktritt und Beendigung ........................................................... Art. 38
-Inkrafttreten ................................................................................ Art. 39
-Depositar..................................................................................... Art. 40
+Änderungen ..................................................................................Art. 35
+Beitritt ...........................................................................................Art. 36
+Evolutivklausel .............................................................................Art. 37
+Rücktritt und Beendigung.............................................................Art. 38
+Inkrafttreten ..................................................................................Art. 39
+Depositar.......................................................................................Art. 40
 
 Verständigungsprotokoll
 
@@ -905,18 +905,9 @@ Verständigungsprotokoll
 Zollbehandlung EFTA
 
 Liste der Anhänge7
-Record of understanding
+Record of understanding – Verständigungsprotokoll
 Annex I
-Annex II
-Annex III
-Annex IV
-Annex V
-Annex VI
-Protocol A
 
-Protocol B
-Protocol C
-Protocol D
 Protocol E
 
 Referred to in Sub-paragraph (a) of Article 2 – Products not covered by this
@@ -931,14 +922,10 @@ arbitral tribunal
 Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural
 products
 Table I to Protocol A
-Table II to Protocol A
-Iceland
-Table III to Protocol A
-Liechtenstein, Switzerland
-Norway
-Table IV to Protocol A
-Table V to Protocol A
-Palestinian Authority
+Table II to Protocol A – Iceland
+Table III to Protocol A – Liechtenstein, Switzerland
+Table IV to Protocol A – Norway
+Table V to Protocol A – Palestinian Authority
 Referred to in Article 3(1) – Concerning the definition of the concept of
 «originating products» and methods of administrative co-operation
 Referred to in Article 9 – Liechtenstein and Swiss monopolies not adjusted in
@@ -947,41 +934,51 @@ Concerning the treatment that may be applied by Liechtenstein and Switzerland to
 compulsory reserves
 Referred to in Article 33 – Territorial application
 
-Joint Committee Decisions
 No 1-10
-Updating from RoO to PEM model
 No 3-08
-Annex II – Fish and other marine products
 No 2-08
-Protocol A Annex I
 No 1-08
-Protocol A PAPs
 No 5-03
-Amendment to Protocol A
 No 4-03
-Annex II
 No 3-03
-Annex I
 No 2-03
-Establishment of a Sub-Committee on customs and origin matters
 No 1-03
+
+Joint Committee Decisions
+Updating from RoO to PEM model
+Annex II – Fish and other marine products
+Protocol A Annex I
+Protocol A PAPs
+Amendment to Protocol A
+Annex II
+Annex I
+Establishment of a Sub-Committee on customs and origin matters
 Rules of procedure of the Joint Committee
+
+Annex II
+Annex III
+Annex IV
+Annex V
+Annex VI
+Protocol A
+
+Protocol B
+Protocol C
+Protocol D
 
 7
 
 22
 
-Die Anhänge, Protokolle und Erklärungen (mit Ausnahme des Verständigungsprotokolls)
-werden weder in der AS noch der SR veröffentlicht (AS 2010 4533). Sie sind nur in
-englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite
-der EFTA unter folgender Adresse:
+Diese Dokumente (teilweise publiziert in AS 2004 3731) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 4533
+5433). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
 http://www.efta.int/legal-texts/free-trade-relations/palestinian-authority/
 
 0.632.316.251
 
 Interimsabkommen mit der Palästinensischen Behörde
 
-Geltungsbereich des Interimsabkommens am 8. März 2004
+Geltungsbereich am 8. März 2004
 Vertragsstaaten
 
 Ratifikation
