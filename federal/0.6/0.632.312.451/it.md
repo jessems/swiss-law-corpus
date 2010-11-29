@@ -4,8 +4,8 @@ sr: "0.632.312.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/99"
 title: "Accordo di libero scambio del 26 giugno 2003 tra gli Stati dell'AELS e la Repubblica del Cile (con allegati)"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/99/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-99-20101001-it-pdf-a.pdf"
+version: "2010-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/99/20101130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-99-20101130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -2579,9 +2579,9 @@ Appendix 7 to Annex X – EFTA States
 Referred to in Article 38(2) – Current payments and capital movements
 
 Questi doc. (in parte pubblicati nella RU 2005 789) non sono pubblicati né nella RU né
-nella RS (vedi RU 2010 5433, 2011 2231 2343). Sono disponibili solo in inglese e possono
-essere consultati sul sito Internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/free-trade/free-trade-agreements/chile/
+nella RS (vedi RU 2010 5433). Sono disponibili solo in inglese e possono essere consultati
+sul sito Internet dell’AELS, all’indirizzo seguente:
+http://www.efta.int/legal-texts/free-trade-relations/chile/
 
 Acc. tra gli Stati dell’AELS ed il Cile
 
