@@ -4,8 +4,8 @@ sr: "0.632.316.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/525"
 title: "Accordo interinale del 30 novembre 1998 tra gli Stati dell'AELS e l'OLP per conto dell'Autorità palestinese (con prot., prot. d'intesa e all.)"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/525/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-525-20101001-it-pdf-a.pdf"
+version: "2010-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/525/20101130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-525-20101130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 marzo 19993
 Strumento di ratifica depositato dalla Svizzera il 29 giugno 1999
 Entrata in vigore per la Svizzera il 1° luglio 1999
 
-(Stato 1° ottobre 2010)
+(Stato 30 novembre 2010)
 
 Preambolo
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia,
@@ -872,14 +872,13 @@ all’Autorità palestinese in questioni di politica commerciale nell’ambito d
 materia di politica commerciale e questioni doganali nonché di altri progetti di
 sostegno tecnico, su cui le Parti hanno trovato un’intesa.
 
-Clausola di riesame
-
 17
 
 0.632.316.251
 
 Ordinamento tariffale AELS
 
+Clausola di riesame
 14. L’Accordo verrà riesaminato per accertare la possibilità di un ulteriore trasferimento di competenze all’Autorità palestinese e di una conclusione di negoziati sullo
 statuto definitivo, allo scopo di giungere a un accordo definitivo.
 15. Gli Stati dell’AELS e l’Autorità palestinese riesamineranno l’Accordo, non
@@ -896,42 +895,42 @@ Accordo interinale tra gli Stati dell’AELS e l’OLP
 0.632.316.251
 
 Indice
-Obiettivi ........................................................................................ Art. 1
-Campo d’applicazione .................................................................. Art. 2
+Obiettivi ..........................................................................................Art. 1
+Campo d’applicazione ....................................................................Art. 2
 Regole d’origine e cooperazione in materia di
-amministrazione doganale ............................................................ Art. 3
-Dazi d’importazione e gravami con effetti equivalenti ................. Art. 4
-Dazi fiscali .................................................................................... Art. 5
-Dazi d’esportazione e gravami con effetti equivalenti .................. Art. 6
+amministrazione doganale ..............................................................Art. 3
+Dazi d’importazione e gravami con effetti equivalenti ..................Art. 4
+Dazi fiscali ......................................................................................Art. 5
+Dazi d’esportazione e gravami con effetti equivalenti ...................Art. 6
 Restrizioni quantitative delle importazioni o delle
-esportazioni e provvedimenti con effetto equivalente ................... Art. 7
-Eccezioni generali ......................................................................... Art. 8
-Monopoli di Stato ......................................................................... Art. 9
-Regolamenti tecnici .................................................................... Art. 10
-Scambio di prodotti agricoli........................................................ Art. 11
-Imposizioni e disciplinamenti interni .......................................... Art. 12
-Pagamenti e trasferimenti ........................................................... Art. 13
-Mercati pubblici .......................................................................... Art. 14
-Protezione della proprietà intellettuale........................................ Art. 15
-Regole di concorrenza tra imprese .............................................. Art. 16
-Aiuti governativi ......................................................................... Art. 17
-Dumping ..................................................................................... Art. 18
+esportazioni e provvedimenti con effetto equivalente ....................Art. 7
+Eccezioni generali ..........................................................................Art. 8
+Monopoli di Stato ...........................................................................Art. 9
+Regolamenti tecnici ......................................................................Art. 10
+Scambio di prodotti agricoli .........................................................Art. 11
+Imposizioni e disciplinamenti interni ...........................................Art. 12
+Pagamenti e trasferimenti .............................................................Art. 13
+Mercati pubblici............................................................................Art. 14
+Protezione della proprietà intellettuale .........................................Art. 15
+Regole di concorrenza tra imprese ...............................................Art. 16
+Aiuti governativi ...........................................................................Art. 17
+Dumping .......................................................................................Art. 18
 Misure urgenti applicabili all’importazione di taluni
-prodotti ....................................................................................... Art. 19
-Adeguamenti strutturali .............................................................. Art. 20
-Riesportazione e penuria grave ................................................... Art. 21
-Difficoltà nella bilancia dei pagamenti ....................................... Art. 22
+prodotti .........................................................................................Art. 19
+Adeguamenti strutturali ................................................................Art. 20
+Riesportazione e penuria grave ....................................................Art. 21
+Difficoltà nella bilancia dei pagamenti.........................................Art. 22
 Procedure d’applicazione dei provvedimenti di
-salvaguardia ................................................................................ Art. 23
-Deroghe per ragioni di sicurezza ................................................ Art. 24
-Servizi ed investimenti................................................................ Art. 25
-Assistenza tecnica ....................................................................... Art. 26
-Comitato misto ........................................................................... Art. 27
-Procedure del Comitato misto ..................................................... Art. 28
-Procedura arbitrale ...................................................................... Art. 29
-Adempimento degli obblighi ...................................................... Art. 30
-Allegati e protocolli .................................................................... Art. 31
-Relazioni commerciali rette dal presente Accordo...................... Art. 32
+salvaguardia ..................................................................................Art. 23
+Deroghe per ragioni di sicurezza ..................................................Art. 24
+Servizi ed investimenti .................................................................Art. 25
+Assistenza tecnica .........................................................................Art. 26
+Comitato misto .............................................................................Art. 27
+Procedure del Comitato misto ......................................................Art. 28
+Procedura arbitrale........................................................................Art. 29
+Adempimento degli obblighi ........................................................Art. 30
+Allegati e protocolli ......................................................................Art. 31
+Relazioni commerciali rette dal presente Accordo .......................Art. 32
 
 19
 
@@ -939,15 +938,15 @@ Relazioni commerciali rette dal presente Accordo...................... Art. 32
 
 Ordinamento tariffale AELS
 
-Applicazione territoriale ..............................................................Art. 33
+Applicazione territoriale .............................................................. Art. 33
 Unioni doganali, zone di libero scambio e commercio
-frontaliero ....................................................................................Art. 34
-Emendamenti ...............................................................................Art. 35
-Adesione ......................................................................................Art. 36
-Clausola evolutiva .......................................................................Art. 37
-Ritiro e scadenza ..........................................................................Art. 38
-Entrata in vigore ..........................................................................Art. 39
-Governo depositario ....................................................................Art. 40
+frontaliero .................................................................................... Art. 34
+Emendamenti ............................................................................... Art. 35
+Adesione ...................................................................................... Art. 36
+Clausola evolutiva ....................................................................... Art. 37
+Ritiro e scadenza .......................................................................... Art. 38
+Entrata in vigore .......................................................................... Art. 39
+Governo depositario..................................................................... Art. 40
 
 Protocollo d’intesa
 
@@ -958,18 +957,9 @@ Accordo interinale tra gli Stati dell’AELS e l’OLP
 0.632.316.251
 
 Lista degli allegati9
-Record of understanding
+Record of understanding – Protocollo d’intesa
 Annex I
-Annex II
-Annex III
-Annex IV
-Annex V
-Annex VI
-Protocol A
 
-Protocol B
-Protocol C
-Protocol D
 Protocol E
 
 Referred to in Sub-paragraph (a) of Article 2 – Products not covered by this
@@ -981,16 +971,13 @@ Rules for the implementation of Article 17(3) – State Aid
 Referred to in Paragraph 1 of Article 20 – List of products
 Referred to in Paragraph 2 of Article 29 – Constitution and functioning of the
 arbitral tribunal
-Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products
+Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural
+products
 Table I to Protocol A
-Table II to Protocol A
-Iceland
-Table III to Protocol A
-Liechtenstein, Switzerland
-Table IV to Protocol A
-Norway
-Table V to Protocol A
-Palestinian Authority
+Table II to Protocol A – Iceland
+Table III to Protocol A – Liechtenstein, Switzerland
+Table IV to Protocol A – Norway
+Table V to Protocol A – Palestinian Authority
 Referred to in Article 3(1) – Concerning the definition of the concept of
 «originating products» and methods of administrative co-operation
 Referred to in Article 9 – Liechtenstein and Swiss monopolies not adjusted in
@@ -999,33 +986,44 @@ Concerning the treatment that may be applied by Liechtenstein and Switzerland to
 compulsory reserves
 Referred to in Article 33 – Territorial application
 
-Joint Committee Decisions
 No 1-10
-Updating from RoO to PEM model
 No 3-08
-Annex II – Fish and other marine products
 No 2-08
-Protocol A Annex I
 No 1-08
-Protocol A PAPs
 No 5-03
-Amendment to Protocol A
 No 4-03
-Annex II
 No 3-03
-Annex I
 No 2-03
-Establishment of a Sub-Committee on customs and origin matters
 No 1-03
+
+Joint Committee Decisions
+Updating from RoO to PEM model
+Annex II – Fish and other marine products
+Protocol A Annex I
+Protocol A PAPs
+Amendment to Protocol A
+Annex II
+Annex I
+Establishment of a Sub-Committee on customs and origin matters
 Rules of procedure of the Joint Committee
+
+Annex II
+Annex III
+Annex IV
+Annex V
+Annex VI
+Protocol A
+
+Protocol B
+Protocol C
+Protocol D
 
 9
 
-Questi all., prot. e dichiarazioni (con l’eccezione del Prot. d’intesa) non sono pubblicati né
-nella RU né nella RS (RU 2010 4533). Possono essere ottenute in versione originale inglese
-presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003
-Berna. Sono inoltre disponibile in Internet sul sito del Segretariato dell’AELS:
-http://www.efta.int/free-trade/free-trade-agreements/palestinian-authority/jcds.aspx
+Questi doc. (in parte pubblicati nella RU 2004 3731) (con l’eccezione del Prot. d’intesa)
+non sono pubblicati né nella RU né nella RS (vedi RU 2010 4533 5433). Sono disponibili
+solo in inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo
+seguente: http://www.efta.int/free-trade/free-trade-agreements/palestinian-authority/
 
 21
 
