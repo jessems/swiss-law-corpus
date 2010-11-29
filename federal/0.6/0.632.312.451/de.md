@@ -4,8 +4,8 @@ sr: "0.632.312.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/99"
 title: "Freihandelsabkommen vom 26. Juni 2003 zwischen den EFTA-Staaten und der Republik Chile (mit Anhängen)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/99/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-99-20101001-de-pdf-a.pdf"
+version: "2010-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/99/20101130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-99-20101130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -2486,9 +2486,8 @@ Appendix 6 to Annex X – All Parties
 Appendix 7 to Annex X – EFTA States
 
 Diese Dokumente (teilweise publiziert in AS 2005 789) werden weder in der AS noch der
-SR veröffentlicht (siehe AS 2010 5433, 2011 2231 2343). Sie sind nur in englischer
-Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA
-unter folgender Adresse: http://www.efta.int/free-trade/free-trade-agreements/chile/
+SR veröffentlicht (siehe AS 2010 5433). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender
+Adresse: http://www.efta.int/legal-texts/free-trade-relations/chile/
 
 55
 

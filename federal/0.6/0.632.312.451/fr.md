@@ -4,8 +4,8 @@ sr: "0.632.312.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/99"
 title: "Accord de libre-échange du 26 juin 2003 entre les États de l'AELE et la République du Chili (avec annexes)"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/99/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-99-20101001-fr-pdf-a.pdf"
+version: "2010-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/99/20101130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-99-20101130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -2479,10 +2479,9 @@ Appendix 6 to Annex X – All Parties
 Appendix 7 to Annex X – EFTA States
 Referred to in Article 38(2) – Current payments and capital movements
 
-Ces documents et leurs modifications (publiés en partie au RO 2005 789) ne sont publiés
-ni au RO ni au RS (voir RO 2010 5433, 2011 2231 2343). Ils ne sont disponibles qu’en
-anglais et peuvent être consultés sur le site Internet de l’AELE, à l’adresse suivante:
-http://www.efta.int/free-trade/free-trade-agreements/chile/
+Ces documents (publiés en partie au RO 2005 789) ne sont publiés ni au RO ni au RS
+(voir RO 2010 5433). Ils ne sont disponibles qu’en anglais et peuvent être consultés sur le
+site Internet de l’AELE, à l’adresse suivante: http://www.efta.int/legal-texts/free-traderelations/chile/
 
 53
 
