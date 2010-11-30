@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/43910/rm"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/43911/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ chasas.
 3) CS 142.20
 4) pagina 593
 
-1-1-2010
+1-1-2011
 
 1
 
@@ -97,9 +97,9 @@ Art. 6
 1
 Las persunas estras ston annunziar lur arriv e lur partenza a l'autoritad
 cumpetenta da lur lieu da domicil.
-2
+2 1)
 Ina midada d'adressa entaifer il lieu da domicil sto vegnir annunziada a
-l'autoritad cumpetenta entaifer 8 dis.
+l'autoritad cumpetenta entaifer 14 dis.
 
 Restituziun
 
@@ -112,8 +112,6 @@ tras la media
 u tras il medi
 da confidenza
 
-2
-
 Art. 8
 1
 Las autoritads cumpetentas pon obligar persunas estras da sa suttametter
@@ -122,8 +120,13 @@ sanadad ha ina impurtanza tar l'applicaziun da la legislaziun davart las
 persunas estras e davart ils fatgs d'asil.
 2
 Sche la controlla tras la media u tras il medi da confidenza vegn refusada, sto la persuna estra purtar las consequenzas da la mancanza da la cumprova.
+1) integrà tenor l'art. 40 cifra 2 da la LItLAVS/LAI, DG 544.000; entrà en vigur il
 
-1-1-2010
+1. da december 2010
+
+2
+
+1-1-2011
 
 LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
@@ -178,7 +181,7 @@ Sche questas obligaziuns na vegnan betg ademplidas senza motivs perstgisabels, p
 champ da cumpetenza.
 1
 
-1-1-2010
+1-1-2011
 
 3
 
@@ -240,7 +243,7 @@ Il post da servetsch cumpetent garantescha che l'obligaziun d'infurmaziun dal ch
 El è responsabel per barattar infurmaziuns ed experientschas cun las autoritads chantunalas ch'èn pertutgadas da dumondas da migraziun sco er
 cun las vischnancas.
 
-1-1-2010
+1-1-2011
 
 LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
@@ -301,7 +304,7 @@ siun
 l'autoritad giudiziala per prolungar l'arrest, e quai 5 dis da lavur avant la
 fin da l'arrest.
 
-1-1-2010
+1-1-2011
 
 5
 
@@ -366,7 +369,7 @@ estra ch'è obligada da bandunar la Svizra. Exclusas da quest agid per il return
 
 6
 
-1-1-2010
+1-1-2011
 
 LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
@@ -420,7 +423,7 @@ sutvart midads sco suonda:
 1) DG 370.100
 2) DG 618.120
 
-1-1-2010
+1-1-2011
 
 7
 
@@ -481,4 +484,4 @@ vegnids inoltrads nagins referendums
 
 8
 
-1-1-2010
+1-1-2011
