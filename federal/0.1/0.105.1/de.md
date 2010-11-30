@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2009-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20091024/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20091024-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 24. Oktober 2009)
+(Stand am 1. Dezember 2010)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -643,7 +643,7 @@ Strafe. Fakultativprot.
 
 0.105.1
 
-Geltungsbereich am 15. Oktober 20098
+Geltungsbereich am 1. Dezember 20108
 Vertragsstaaten
 
 Ratifikation
@@ -659,22 +659,27 @@ Benin
 Bolivien
 Bosnien und Herzegowina
 Brasilien
+Burkina Faso
 Chile
 Costa Rica
 Dänemark
 Deutschland*
+Ecuador
 Estland
 Frankreich*
+Gabun
 Georgien
 Guatemala
 Honduras
 Kambodscha
-Kasachstan
+Kasachstan*
 Kirgisistan
+Kongo (Kinshasa)
 Kroatien
 Libanon
 Liberia
 Liechtenstein
+Luxemburg
 Malediven
 Mali
 Malta
@@ -685,11 +690,6 @@ Moldau
 Montenegro*
 Neuseelanda
 Nicaragua
-Nigeria
-Paraguay
-Peru
-Polen
-Rumänien*
 
 1. Oktober
 2003 B
@@ -704,13 +704,18 @@ Rumänien*
 2008
 12. Januar
 2007
+7. Juli
+2010
 12. Dezember 2008
 1. Dezember 2005
 25. Juni
 2004
 4. Dezember 2008
+20. Juli
+2010
 18. Dezember 2006
 11. November 2008
+22. September 2010
 9. August
 2005 B
 9. Juni
@@ -722,11 +727,14 @@ Rumänien*
 22. Oktober
 2008
 29. Dezember 2008 B
+23. September 2010 B
 25. April
 2005
 22. Dezember 2008 B
 22. September 2004 B
 3. November 2006
+19. Mai
+2010
 15. Februar
 2006
 12. Mai
@@ -746,13 +754,6 @@ Rumänien*
 2007
 25. Februar
 2009
-27. Juli
-2009 B
-2. Dezember 2005
-14. September 2006 B
-14. September 2005
-2. Juli
-2009
 
 22. Juni
 2006
@@ -769,6 +770,8 @@ Rumänien*
 23. November 2008
 11. Februar
 2007
+6. August
+2010
 11. Januar
 2009
 22. Juni
@@ -777,9 +780,13 @@ Rumänien*
 2006
 3. Januar
 2009
+19. August
+2010
 17. Januar
 2007
 11. Dezember 2008
+22. Oktober
+2010
 22. Juni
 2006
 9. Juli
@@ -791,6 +798,8 @@ Rumänien*
 21. November 2008
 28. Januar
 2009
+23. Oktober
+2010
 22. Juni
 2006
 21. Januar
@@ -798,6 +807,8 @@ Rumänien*
 22. Juni
 2006
 3. Dezember 2006
+18. Juni
+2010
 22. Juni
 2006
 22. Juni
@@ -818,21 +829,11 @@ Rumänien*
 2007
 27. März
 2009
-26. August
-2009
-22. Juni
-2006
-14. Oktober
-2006
-22. Juni
-2006
-1. August
-2009
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 5463 und 2010 6407. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -847,18 +848,33 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niederlandeb
+Nigeria
+Paraguay
+Peru
+Polen
+Rumänien*
 Schweden
 Schweiz
 Senegal
 Serbien
 Slowenien
 Spanien
+Togo
 Tschechische Republik
 Ukraine
 Uruguay
 Vereinigtes Königreich
 Zypern
 
+28. September 2010
+27. Juli
+2009 B
+2. Dezember 2005
+14. September 2006 B
+14. September 2005
+2. Juli
+2009
 14. September 2005
 24. September 2009
 18. Oktober
@@ -868,6 +884,8 @@ Zypern
 2007 B
 4. April
 2006
+20. Juli
+2010
 10. Juli
 2006
 19. September 2006
@@ -876,6 +894,18 @@ Zypern
 29. April
 2009
 
+28. Oktober
+2010
+26. August
+2009
+22. Juni
+2006
+14. Oktober
+2006
+22. Juni
+2006
+1. August
+2009
 22. Juni
 2006
 24. Oktober
@@ -887,6 +917,8 @@ Zypern
 2007
 22. Juni
 2006
+19. August
+2010
 9. August
 2006
 19. Oktober
@@ -899,12 +931,15 @@ Zypern
 2009
 
 a
+b
+
 *
 
 16
 
 Das Protokoll gilt nicht für Tokelau.
-Vorbehalte und Erklärungen
+Für das Königreich in Europa.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.

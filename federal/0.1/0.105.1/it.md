@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2009-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20091024/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20091024-it-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20101201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall'Assemblea federale il 20 marzo 20092
 Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009
 Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 24 ottobre 2009)
+(Stato 1° dicembre 2010)
 
 Preambolo
 Gli Stati Parte al presente Protocollo,
@@ -654,7 +654,7 @@ copia certificata conforme a tutti gli Stati.
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti.
 Prot. facoltativo
 
-Campo d’applicazione il 15 ottobre 2009
+Campo d’applicazione il 1° dicembre 20108
 Stati partecipanti
 
 Ratifica
@@ -668,24 +668,29 @@ Benin
 Bolivia
 Bosnia ed Erzegovina
 Brasile
+Burkina Faso
 Cambogia
 Ceca, Repubblica
 Cile
 Cipro
+Congo (Kinshasa)
 Costa Rica
 Croazia
 Danimarca
+Ecuador
 Estonia
 Francia*
+Gabon
 Georgia
 Germania*
 Guatemala
 Honduras
-Kazakistan
+Kazakistan*
 Kirghizistan
 Libano
 Liberia
 Liechtenstein
+Lussemburgo
 Macedonia
 Maldive
 Mali
@@ -694,14 +699,6 @@ Maurizio
 Messico
 Moldova
 Montenegro*
-Nicaragua
-Nigeria
-Nuova Zelandaa
-Paraguay
-Perù
-Polonia
-Regno Unito
-Romania*
 
 1° ottobre
 15 novembre
@@ -711,15 +708,19 @@ Romania*
 23 maggio
 24 ottobre
 12 gennaio
+7 luglio
 30 marzo
 10 luglio
 12 dicembre
 29 aprile
+23 settembre
 1° dicembre
 25 aprile
 25 giugno
+20 luglio
 18 dicembre
 11 novembre
+22 settembre
 9 agosto
 4 dicembre
 9 giugno
@@ -729,6 +730,7 @@ Romania*
 22 dicembre
 22 settembre
 3 novembre
+19 maggio
 13 febbraio
 15 febbraio
 12 maggio
@@ -737,14 +739,8 @@ Romania*
 11 aprile
 24 luglio
 6 marzo
-25 febbraio
-27 luglio
-14 marzo
-2 dicembre
-14 settembre
-14 settembre
-10 dicembre
-2 luglio
+
+8
 
 Entrata in vigore
 
@@ -756,15 +752,19 @@ Entrata in vigore
 2006
 2008
 2007
+2010
 2007
 2006
 2008
 2009
+2010 A
 2005
 2005
 2004
+2010
 2006
 2008
+2010
 2005 A
 2008
 2008
@@ -774,6 +774,7 @@ Entrata in vigore
 2008 A
 2004 A
 2006
+2010
 2009
 2006
 2005
@@ -781,14 +782,6 @@ Entrata in vigore
 2005 A
 2005
 2006
-2009
-2009
-2009 A
-2007
-2005
-2006 A
-2005
-2003
 2009
 
 22 giugno
@@ -799,15 +792,19 @@ Entrata in vigore
 22 giugno
 23 novembre
 11 febbraio
+6 agosto
 29 aprile
 9 agosto
 11 gennaio
 29 maggio
+23 ottobre
 22 giugno
 22 giugno
 22 giugno
+19 agosto
 17 gennaio
 11 dicembre
+22 ottobre
 22 giugno
 3 gennaio
 9 luglio
@@ -817,6 +814,7 @@ Entrata in vigore
 21 gennaio
 22 giugno
 3 dicembre
+18 giugno
 15 marzo
 22 giugno
 22 giugno
@@ -825,14 +823,6 @@ Entrata in vigore
 22 giugno
 23 agosto
 5 aprile
-27 marzo
-26 agosto
-13 aprile
-22 giugno
-14 ottobre
-22 giugno
-22 giugno
-1° agosto
 
 2006
 2006
@@ -842,15 +832,19 @@ Entrata in vigore
 2006
 2008
 2007
+2010
 2007
 2006
 2009
 2009
+2010
 2006
 2006
 2006
+2010
 2007
 2008
+2010
 2006
 2009
 2008
@@ -860,6 +854,7 @@ Entrata in vigore
 2009
 2006
 2006
+2010
 2009
 2006
 2006
@@ -868,14 +863,11 @@ Entrata in vigore
 2006
 2006
 2009
-2009
-2009
-2007
-2006
-2006
-2006
-2006
-2009
+
+RU 2009 5463, 2010 6407.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 15
 
 0.105.1
@@ -887,61 +879,114 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Nicaragua
+Nigeria
+Nuova Zelandaa
+Paesi Bassib
+Paraguay
+Perù
+Polonia
+Regno Unito
+Romania*
 Senegal
 Serbia
 Slovenia
 Spagna
 Svezia
 Svizzera
+Togo
 Ucraina
 Uruguay
 
+25 febbraio
+27 luglio
+14 marzo
+28 settembre
+2 dicembre
+14 settembre
+14 settembre
+10 dicembre
+2 luglio
 18 ottobre
 26 settembre
 23 gennaio
 4 aprile
 14 settembre
 24 settembre
+20 luglio
 19 settembre
 8 dicembre
 
 *
 
 a
+b
 
 16
 
 Entrata in vigore
 
+2009
+2009 A
+2007
+2010
+2005
+2006 A
+2005
+2003
+2009
 2006
 2006
 2007 A
 2006
 2005
 2009
+2010
 2006
 2005
 
+27 marzo
+26 agosto
+13 aprile
+28 ottobre
+22 giugno
+14 ottobre
+22 giugno
+22 giugno
+1° agosto
 17 novembre
 26 ottobre
 22 febbraio
 22 giugno
 22 giugno
 24 ottobre
+19 agosto
 19 ottobre
 22 giugno
 
+2009
+2009
+2007
+2010
+2006
+2006
+2006
+2006
+2009
 2006
 2006
 2007
 2006
 2006
 2009
+2010
 2006
 2006
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+Le riserve e dichiarazioni non sono pubblicate nella RU.Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non vale per Tokelau.
+Al Regno in Europa.
