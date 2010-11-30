@@ -4,8 +4,8 @@ sr: "817.023.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/812"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les générateurs d'aérosols"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20070101-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les générateurs d’aérosols
 
 817.023.61
 
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er décembre 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, et 45, al. 2, de l’ordonnance du 23 novembre 2005 sur
@@ -61,8 +61,48 @@ l’annexe 1.
 
 Section 2
 
-Exigences générales
+Exigences générales2
 
+Art. 2a3
+
+Analyse des risques
+
+1 L’entreprise de conditionnement ou l’entreprise importatrice est tenue d’analyser
+
+les risques que présentent ses générateurs d’aérosols en se fondant sur:
+
+RO 2005 6507
+1
+RS 817.02
+2
+Anciennement avant l'art. 3.
+3
+Introduit par le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5079).
+
+1
+
+817.023.61
+
+Denrées alimentaires et objets usuels
+
+a.
+
+l’inflammabilité selon l’annexe 1, ch. 8 et 9;
+
+b.
+
+la pression selon l’annexe 1, ch. 1.
+
+2 Le cas échéant, l’analyse des risques doit comprendre une appréciation des risques
+
+liés à l’inhalation du produit vaporisé par le générateur d’aérosol dans des conditions
+d’utilisation normales ou raisonnablement prévisibles, en tenant compte de la distribution des tailles des gouttelettes par rapport aux propriétés physiques et chimiques
+des composants.
+3 Les résultats de l’analyse doivent être pris en compte lors de la conception, de
+
+l’élaboration et des essais du générateur d’aérosol ainsi que pour l’élaboration de
+mentions spécifiques relatives à son utilisation, le cas échéant.
 Art. 3
 
 Construction et équipement
@@ -71,17 +111,6 @@ Construction et équipement
 2 Il ne doit céder au contenu de l’aérosol aucun composant susceptible d’en altérer la
 
 qualité.
-
-RO 2005 6507
-1
-RS 817.02
-
-1
-
-817.023.61
-
-Denrées alimentaires et divers objets usuels
-
 3 Les substances contenues dans le récipient ne doivent en aucun cas altérer la résis-
 
 tance mécanique du générateur d’aérosol, même en cas de stockage prolongé.
@@ -105,6 +134,8 @@ d.
 
 permettre de déterminer clairement la direction du jet.
 
+5 A 50 C, le volume de la phase liquide ne peut dépasser 90 % de la capacité nette. 4
+
 Art. 4
 
 Protection contre les éclats
@@ -119,6 +150,15 @@ pression est inférieure à 1,5 bar à 20 °C.
 
 doivent pas s’altérer pendant la durée de stockage prévue par le fabricant.
 
+4
+
+2
+
+Introduit par le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5079).
+
+Générateurs d’aérosols
+
 Section 3
 
 Générateurs d’aérosols à récipient en verre
@@ -126,6 +166,8 @@ Générateurs d’aérosols à récipient en verre
 Art. 5
 
 Récipients en verre avec protection permanente
+
+817.023.61
 
 1 Les récipients en verre avec protection permanente peuvent être utilisés pour le
 
@@ -138,31 +180,23 @@ sous sous pression doivent résister à une pression d’épreuve au moins égal
 4 Les récipients en verre utilisés pour le conditionnement de gaz liquéfiés doivent
 
 résister à une pression d’épreuve au moins égale à 10 bars.
-5 A 50 °C, le volume de la phase liquide ne peut dépasser 90 % de la capacité nette
-
-de tels récipients.
+5 ... 5
 6 Le conditionnement doit satisfaire aux exigences suivantes:
-
-2
 
 a.
 
 les récipients en verre remplis de gaz comprimés ne doivent pas être exposés
-à une pression dépassant 9 bars à 50 °C;
+à une pression dépassant 9 bars à 50 C;
 
 b.
 
 les récipients en verre remplis de gaz dissous ne doivent pas être exposés à
-une pression dépassant 8 bars à 50 °C;
-
-Générateurs d’aérosols
+une pression dépassant 8 bars à 50 C;
 
 c.
 
-817.023.61
-
 les récipients en verre remplis de gaz liquéfiés ou d’un mélange de gaz liquéfiés ne doivent pas être exposés à une pression dépassant les limites
-prescrites à l’annexe 2, à 20 °C.
+prescrites à l’annexe 2, à 20 C.
 
 Art. 6
 
@@ -173,20 +207,32 @@ Récipients en verre non protégés
 fiés ou dissous sous pression.
 2 La capacité totale de tels récipients ne peut excéder 150 ml.
 3 Ces récipients doivent résister à une pression d’épreuve au moins égale à 12 bars.
-4 Le volume de la phase liquide ne peut dépasser 90 % de la capacité nette de tels
-
-récipients.
+4 ... 6
 5 Le conditionnement doit satisfaire aux exigences suivantes:
+
+5
+6
 
 a.
 
 les récipients en verre remplis de gaz dissous sous pression ne doivent pas
-être exposés à une pression dépassant 8 bars à 50 °C;
+être exposés à une pression dépassant 8 bars à 50 C;
 
 b.
 
 les récipients en verre remplis de gaz liquéfiés ne doivent pas être exposés à
-une pression dépassant les limites prescrites à l’annexe 3, à 20 °C.
+une pression dépassant les limites prescrites à l’annexe 3, à 20 C.
+
+Abrogé par le ch. I de l'O du DFI du 3 nov. 2010, avec effet au 1er déc. 2010
+(RO 2010 5079).
+Abrogé par le ch. I de l'O du DFI du 3 nov. 2010, avec effet au 1er déc. 2010
+(RO 2010 5079).
+
+3
+
+817.023.61
+
+Denrées alimentaires et objets usuels
 
 Section 4
 
@@ -198,40 +244,32 @@ Capacité
 
 La capacité totale des générateurs d’aérosols à récipient en métal ne peut excéder
 1000 ml.
-Art. 8
+Art. 87
 
 Conditionnement
 
-A 50 °C, les récipients en métal ne doivent pas être exposés à une pression dépassant
-12 bars, quel que soit le type de gaz conditionné.
+1 A 50 C, la pression du générateur d’aérosol dont le récipient est en métal ne doit
+
+pas dépasser 12 bars.
+2 Si
+
+le générateur d’aérosol ne contient aucun gaz inflammable au sens de
+l’annexe 1, ch. 8.1, let. c, la pression maximale admissible à 50 °C est de 13,2 bars.
 Art. 9
 
 Pression d’épreuve des récipients en métal
 
 1 Pour les récipients en métal destinés à être remplis avec une pression inférieure à
 
-6,7 bars à 50 °C, la pression d’épreuve doit être au moins égale à 10 bars.
+6,7 bars à 50 C, la pression d’épreuve doit être au moins égale à 10 bars.
 
 2 Pour les récipients en métal destinés à être remplis avec une pression égale ou su-
 
-périeure à 6,7 bars à 50 °C, la pression d’épreuve doit être de 50 % supérieure à la
-pression interne à 50 °C.
-Art. 10
-
-Volume de la phase liquide
-
-1 A 50 °C, le volume de la phase liquide ne peut dépasser 87 % de la capacité nette.
-2 Pour les récipients à fond concave devenant convexe avant l’éclatement, le volume
-
-de la phase liquide peut atteindre 95 % de la capacité nette à 50 °C.
-
-3
-
-817.023.61
+périeure à 6,7 bars à 50 C, la pression d’épreuve doit être de 50 % supérieure à la
+pression interne à 50 C.
+Art. 108
 
 Section 5
-
-Denrées alimentaires et divers objets usuels
 
 Générateurs d’aérosols à récipient en plastique
 
@@ -243,6 +281,18 @@ récipient en plastique ne se brisant pas en éclats à la rupture.
 
 récipient en plastique susceptibles de se briser en éclats à la rupture.
 
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+Abrogé par le ch. I de l'O du DFI du 3 nov. 2010, avec effet au 1er déc. 2010
+(RO 2010 5079).
+
+Générateurs d’aérosols
+
 Section 6
 
 Gaz propulseurs
@@ -250,6 +300,8 @@ Gaz propulseurs
 Art. 12
 
 Gaz propulseurs admis
+
+817.023.61
 
 1 Les gaz propulseurs utilisés dans les générateurs d’aérosols qui contiennent des
 
@@ -274,8 +326,6 @@ Etiquetage
 Art. 14
 1 Les générateurs d’aérosols doivent porter les indications suivantes:
 
-4
-
 a.
 
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
@@ -287,43 +337,48 @@ l’identification du lot;
 
 c.
 
-la mention: «Récipient sous pression. A protéger du soleil et à ne pas exposer à une température supérieure à 50 °C. Ne pas percer ou brûler, même
+la mention: «Récipient sous pression. A protéger du soleil et à ne pas exposer à une température supérieure à 50 C. Ne pas percer ou brûler, même
 après usage»;
 
-d.
+d.9 lorsqu’ils sont classés comme «inflammable» ou «extrêmement inflammable», selon les critères énoncés à l’annexe 1, ch. 9:
+1. le symbole d’une flamme, conformément à l’annexe 1 de l’ordonnance
+du 18 mai 2005 sur les produits chimiques (OChim)10, accompagné de
+la mention «inflammable» ou «extrêmement inflammable»; les conseils
+de prudence S2 et S16 figurant à l’annexe 1, ch. 3, OChim, accompagnés de la phrase «Ne pas vaporiser vers une flamme ou un corps
+incandescent», ou
 
-lorsqu’ils contiennent des substances combustibles; les mentions suivantes:
-1. «Ne pas vaporiser vers une flamme ou un corps incandescent», à moins
-que le générateur d’aérosol ait été prévu à cet effet,
+9
+10
 
-Générateurs d’aérosols
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+RS 813.11
+
+5
 
 817.023.61
 
-2. «Conserver à l’écart de toute source d’ignition. Ne pas fumer», et
-3.2 «Conserver hors de portée des enfants»;
-e.
+Denrées alimentaires et objets usuels
 
-si nécessaire: le mode d’emploi.
+2.
 
-2 Lorsque le générateur d’aérosol contient des composants combustibles au sens de
+le pictogramme SGH avec la mention d’avertissement, la mention de
+danger et les conseils de prudence, conformément au tableau 2.3.2 du
+règlement (CE) no 1272/200811 ainsi que la phrase «Ne pas vaporiser
+vers une flamme ou un corps incandescent».
 
-l’annexe 1, ch. 8, les indications prévues à l’al. 1 doivent être complétées par:
-a.
+e.12 toute précaution additionnelle d’emploi qui informe les consommateurs sur
+les autres dangers du produit; si le générateur d’aérosol est accompagné
+d’une notice d’utilisation séparée, cette dernière doit également faire état de
+telles précautions.
+2 Lorsque le générateur d’aérosol contient des composants inflammables au sens de
 
-le symbole de danger F ainsi que l’indication de danger «facilement inflammable» conformément à l’annexe 1, ch. 1.1, de l’ordonnance du 18 mars
-2005 sur les produits chimiques (OChim)3;
-
-b.
-
-les phrases R appropriées conformément à l’annexe 1 OChim.
-
-3 Lorsqu’il peut être démontré que le générateur d’aérosol, bien qu’il contienne des
-
-composants inflammables, ne présente pas de risque d’inflammation dans des conditions d’utilisation normales ou raisonnablement prévisibles, il peut porter, en lieu et
-place des indications prévues aux al. 1, let. d, et 2, la mention «Contient × % de
-composants inflammables».
-4 Les indications prévues aux al. 1, let. c à e, et 3 doivent:
+la définition figurant au ch. 8 de l’annexe 1 mais que le générateur même n’est pas
+considéré comme «inflammable» ou «extrêmement inflammable», conformément
+aux critères énoncés au ch. 9 de l’annexe 1, la quantité de composants inflammables
+contenus dans le générateur d’aérosol doit apparaître sur l’étiquette de manière
+visible, lisible et indélébile sous la forme: «Contient  % de composants inflammables». 13
+3 Les indications prévues à l’al. 1, let. c à e, doivent:
 
 a.
 
@@ -331,12 +386,13 @@ figurer dans deux langues officielles;
 
 b.
 
-se détacher nettement du reste du texte.
+se détacher nettement du reste du texte. 14
 
-5 Dans le cas des générateurs d’aérosols dont la capacité totale est inférieure à
+4 Dans le cas des générateurs d’aérosols dont la capacité totale est inférieure à
 
-150 ml, les indications visées aux al. 1 à 4 peuvent figurer sur une étiquette attachée
-au générateur d’aérosol ou sur une notice d’emballage.
+150 ml, les indications visées aux al. 1 à 3 peuvent figurer sur une étiquette attachée
+au générateur d’aérosol ou sur une notice d’emballage. 15
+5 ... 16
 
 Section 8
 
@@ -346,6 +402,33 @@ Art. 15
 Les générateurs d’aérosols qui sont destinés à un usage spécial et qui ne satisfont pas
 aux prescriptions de la présente ordonnance doivent être autorisés par l’autorité
 cantonale d’exécution.
+11
+
+12
+13
+14
+15
+16
+
+6
+
+Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008
+relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
+modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
+(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1, modifié par le règlement (CE)
+no 790/2009, JO L 235 du 5.9.2009, p. 1.
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+Abrogé par le ch. I de l'O du DFI du 3 nov. 2010, avec effet au 1er déc. 2010
+(RO 2010 5079).
+
+Générateurs d’aérosols
 
 Section 9
 
@@ -355,29 +438,15 @@ Art. 16
 
 Contrôle
 
+817.023.61
+
 1 L’entreprise de conditionnement établie en Suisse ou l’importateur du générateur
 
 d’aérosol prêt à l’emploi est responsable du respect des prescriptions de la présente
 ordonnance.
+2 Les générateurs d’aérosols doivent être contrôlés selon le ch. 6 de l’annexe de la
 
-2
-
-3
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5127). Ces générateurs d’aérosols peuvent encore être remis aux
-consommateurs selon l’ancien droit jusqu’au 31 déc. 2008 (ch. II de ladite modification).
-RS 813.11
-
-5
-
-817.023.61
-
-Denrées alimentaires et divers objets usuels
-
-2 Les générateurs d’aérosols doivent être contrôlés selon les méthodes d’essai spéci-
-
-fiées à l’annexe 5.
+directive 75/324/CEE17.18
 3 Lorsque la personne visée à l’al. 1 n’est pas en mesure d’effectuer elle-même les
 
 tests, elle doit les confier à un laboratoire officiel de contrôle des denrées alimentaires, à l’Inspection fédérale des matières dangereuses (IFMD) ou à une tierce personne reconnue par l’IFMD.
@@ -391,26 +460,51 @@ Le transport et le stockage des générateurs d’aérosols sont soumis aux pres
 suivantes:
 a.
 
-la convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)4;
+la convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)19;
 
-b.
+b.20 la loi du 20 mars 2009 sur le transport des voyageurs21;
 
-la loi fédérale du 4 octobre 1985 sur les transports publics5;
+17
+
+18
+19
+20
+21
+22
+23
 
 c.
 
-la loi fédérale du 19 décembre 1958 sur la circulation routière6;
+la loi fédérale du 19 décembre 1958 sur la circulation routière22;
 
 d.
 
 l’accord européen du 30 septembre 1957 relatif au transport international des
-marchandises dangereuses par route (ADR)7;
+marchandises dangereuses par route (ADR)23;
 
 e.
 
 les prescriptions des autorités cantonales et communales compétentes.
 
+Directive 75/324/CEE du Conseil, du 20 mai 1975, concernant le rapprochement des
+législations des Etats membres relatives aux générateurs d’aérosols; JO L 147 du
+9.6.1975, p. 40; modifiée par la directive 2008/47/CE, JO L 96 du 9.4.2008, p. 15.
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+RS 0.742.403.1
+Nouvelle teneur selon le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
+RS 745.1
+RS 741.01
+RS 0.741.621
+
+7
+
+817.023.61
+
 Section 10
+
+Denrées alimentaires et objets usuels
 
 Modification des annexes
 
@@ -425,32 +519,31 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFI du 26 juin 1995 sur les générateurs d’aérosols8 est abrogée.
+L’ordonnance du DFI du 26 juin 1995 sur les générateurs d’aérosols24 est abrogée.
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-4
-5
-6
-7
+Disposition transitoire de la modification du 3 novembre 201025
+Les générateurs d’aérosols peuvent être contrôlés selon l’ancien droit jusqu’au
+31 mai 2011 (6 mois après l’entrée en vigueur) et remis aux consommateurs selon
+l’ancien droit jusqu’au 30 novembre 2011 (12 mois après l’entrée en vigueur).
+
+24
+25
+
 8
 
-6
-
-RS 0.742.403.1
-RS 742.40
-RS 741.01
-RS 0.741.621
 [RO 1995 3434, 2002 836, 2005 3389 ch. II 5]
+RO 2010 5079
 
 Générateurs d’aérosols
 
 817.023.61
-Annexe 1
-(art. 2 et 14, al. 2)
+Annexe 126
+(art. 2, 2a et 14, al. 1 et 2)
 
 Définitions
 1
@@ -464,7 +557,7 @@ Pression d’épreuve
 Par pression d’épreuve, on entend la pression à laquelle le récipient vide du
 générateur d’aérosol peut être soumis pendant 25 secondes sans qu’il y ait de
 fuite ni, dans le cas des récipients en métal ou en plastique, de déformation
-visible et permanente; font exception les déformations admises conformément au ch. 1.2 de l’annexe 5.
+visible et permanente.
 
 3
 
@@ -494,23 +587,198 @@ l’emploi.
 7
 
 Conditions d’essai
-Par conditions d’essai, on entend les pressions d’épreuve et de rupture exercées hydrauliquement à 20 °C (±5 °C).
+Par conditions d’essai, on entend les pressions d’épreuve et de rupture exercées hydrauliquement à 20 C (5 C).
 
 8
 
-Composants combustibles
-Par composants combustibles, on entend les substances réputées «extrêmement inflammables», «facilement inflammables» ou «inflammables» au sens
-de l’art. 4, let. c à e, OChim9.
+Composants inflammables
+
+8.1
+
+Les composants d’un aérosol sont considérés comme inflammables dès lors
+qu’ils contiennent un composant quelconque classé comme inflammable:
+a.
+
+26
+
+liquides inflammables: liquides ayant un point d’éclair ne dépassant pas
+93 °C;
+
+Mise à jour selon le ch. II al. 1 de l'O du DFI du 3 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5079).
 
 9
 
-RS 813.11
+817.023.61
 
-7
+Denrées alimentaires et objets usuels
+
+b.
+
+matières solides inflammables: substances ou mélanges solides qui sont
+facilement inflammables ou qui peuvent causer un incendie ou y contribuer par frottement; les matières solides facilement inflammables sont
+des substances ou mélanges pulvérulents, granulaires ou pâteux, qui
+sont dangereux s’ils prennent feu facilement au contact bref d’une
+source d’inflammation, telle qu’une allumette qui brûle, et si la flamme
+se propage rapidement;
+
+c.
+
+un gaz inflammable: gaz ou mélange de gaz ayant un domaine
+d’inflammabilité en mélange avec l’air à 20 °C et à une pression normale de 1,013 bar.
+
+8.2
+
+La présente définition ne comprend pas les substances et mélanges pyrophoriques, autoéchauffants ou hydroréactifs. Ils ne peuvent en aucun cas être
+utilisés comme composants de générateurs d’aérosols.
+
+9
+
+Aérosols inflammables (aérosols vaporisés et mousses d’aérosols inflammables)
+Aux fins de la présente ordonnance, un aérosol est considéré comme «ininflammable», «inflammable» ou «extrêmement inflammable» en fonction de
+sa chaleur chimique de combustion et de sa teneur massique en composants
+inflammables:
+
+9.1
+
+a.
+
+Un aérosol est classé comme «extrêmement inflammable» s’il contient
+au moins 85 % de composants inflammables et si sa chaleur chimique
+de combustion est égale ou supérieure à 30 kJ/g.
+
+b.
+
+Un aérosol est classé comme «ininflammable» s’il contient au plus 1 %
+de composants inflammables et si sa chaleur chimique de combustion
+est inférieure à 20 kJ/g.
+
+c.
+
+Tous les autres aérosols doivent être soumis aux procédures figurant
+aux ch. 9.1 et 9.2 pour la classification de leur inflammabilité ou, à
+défaut, sont classés comme «extrêmement inflammables». Les essais de
+la distance d’inflammation, d’inflammabilité dans un espace clos et
+d’inflammabilité des mousses doivent respecter les exigences du ch. 6.3
+de la directive 75/324/CEE27.
+
+Aérosols vaporisés inflammables
+Dans le cas des aérosols vaporisés, la classification doit être fondée sur la
+chaleur chimique de combustion et sur les résultats de l’essai de la distance
+d’inflammation, comme suit:
+a.
+
+27
+
+10
+
+Si la chaleur chimique de combustion est inférieure à 20 kJ/g:
+– l’aérosol est classé comme «inflammable» si l’inflammation se
+produit à une distance comprise entre 15 cm et 75 cm;
+– l’aérosol est classé comme «extrêmement inflammable» si
+l’inflammation se produit à une distance égale ou supérieure à
+75 cm;
+
+Voir la note de bas de page relative à l’art. 16, al. 2.
+
+Générateurs d’aérosols
+
+–
+
+b.
+
+9.2
 
 817.023.61
 
-Denrées alimentaires et divers objets usuels
+si aucune inflammation ne se produit lors de l’essai de la distance
+d’inflammation, il est procédé à l’essai d’inflammabilité dans un
+espace clos et, dans ce cas, l’aérosol est classé comme «inflammable» si le temps d’inflammation équivalent est inférieur ou égal à
+300 s/m3 ou si la densité de déflagration est inférieure ou égale à
+300 g/m3; l’aérosol est classé comme «ininflammable» dans les
+autres cas.
+
+Si la chaleur chimique de combustion est égale ou supérieure à 20 kJ/g,
+l’aérosol est classé comme «extrêmement inflammable» si l’inflammation se produit à une distance égale ou supérieure à 75 cm; l’aérosol
+est classé comme «inflammable» dans les autres cas.
+
+Mousses d’aérosols inflammables
+Dans le cas des mousses d’aérosols, la classification doit être fondée sur les
+résultats de l’essai d’inflammabilité des mousses:
+a.
+
+L’aérosol est classé comme «extrêmement inflammable»:
+– si la hauteur de la flamme est égale ou supérieure à 20 cm et la
+durée de la flamme est égale ou supérieure à 2 secondes; ou
+– si la hauteur de la flamme est égale ou supérieure à 4 cm et la
+durée de la flamme est égale ou supérieure à 7 secondes.
+
+b.
+
+L’aérosol qui ne répond pas aux critères de la let. a est classé comme
+«inflammable» si la hauteur de la flamme est égale ou supérieure à
+4 cm et la durée de la flamme est égale ou supérieure à 2 secondes.
+
+10
+
+Chaleur chimique de combustion
+
+10.1
+
+La valeur de la chaleur chimique de combustion (ΔHc) est déterminée:
+a.
+
+conformément aux règles techniques généralement reconnues, reprises
+notamment dans les normes ASTM D 240, ISO 13943 86.1 à 86.3 et
+NFPA 30B ou dans la littérature scientifique attestée; ou
+
+b.
+
+conformément aux méthodes de calcul suivantes:
+la chaleur chimique de combustion (ΔHc), exprimée en kilojoules par
+gramme (kJ/g), est le produit de la chaleur théorique de combustion
+(ΔHcomb) et du coefficient de rendement de la combustion, qui est en
+général inférieur à 1,0 (il est le plus souvent de l’ordre de 0,95 ou
+95 %),
+pour une préparation d’aérosol comprenant plusieurs composants, la
+chaleur chimique de combustion est la somme des valeurs pondérées
+des chaleurs de combustion pour les composants individuels, calculée
+comme suit:
+
+11
+
+817.023.61
+
+Denrées alimentaires et objets usuels
+
+n
+
+ΔHc =  [wi % x ΔHc(i) ]
+i
+
+où:
+ΔHc =
+wi % =
+ΔHc(i) =
+10.2
+
+12
+
+chaleur chimique de combustion du produit (en kJ/g),
+fraction en masse du composant i dans le produit,
+chaleur de combustion spécifique du composant i dans le
+produit (en kJ/g).
+
+Si la chaleur chimique de combustion est un des paramètres de l’évaluation
+de l’inflammabilité des aérosols selon les dispositions de la présente ordonnance, le responsable de la mise sur le marché du générateur d’aérosol est
+tenu de décrire la méthode utilisée pour calculer ladite donnée dans un
+document qui soit facile à se procurer, dans une des langues officielles
+suisses ou en anglais, à l’adresse indiquée sur l’étiquette, conformément à
+l’art. 14, al. 1, let. a.
+
+817.023.61
+
+Générateurs d’aérosols
 
 Annexe 2
 (art. 5, al. 6, let. c)
@@ -520,7 +788,7 @@ en verre avec protection permanente pour gaz liquéfiés
 ou mélanges de gaz liquéfiés
 1.
 
-Le tableau indique les limites de pression admissibles à 20 °C en fonction du
+Le tableau indique les limites de pression admissibles à 20 C en fonction du
 pourcentage de gaz.
 
 2.
@@ -561,11 +829,11 @@ de plus de 160 ml à 220 ml
 
 1,8 bar
 
-8
+13
 
 817.023.61
 
-Générateurs d’aérosols
+Denrées alimentaires et objets usuels
 
 Annexe 3
 (art. 6, al. 5, let. b)
@@ -574,7 +842,7 @@ Limites de pression pour les générateurs d’aérosols à récipient
 en verre non protégé pour gaz liquifiés
 1.
 
-le tableau indique les limites de pression admissibles à 20 °C en fonction du
+le tableau indique les limites de pression admissibles à 20 C en fonction du
 pourcentage de gaz liquéfié.
 
 2.
@@ -607,13 +875,13 @@ de plus de 70 à 150 ml
 
 1
 
-bar
+14
 
-9
+bar
 
 817.023.61
 
-Denrées alimentaires et divers objets usuels
+Générateurs d’aérosols
 
 Annexe 4
 (art. 12, al. 2)
@@ -723,12 +991,11 @@ diméthylether CH3OCH3 (DME),
 3.10
 
 difluoréthane CH3CHF2 et (CH2F)2 (gaz propulseur HFA 152a),
-
-10
-
-Générateurs d’aérosols
+15
 
 817.023.61
+
+Denrées alimentaires et objets usuels
 
 3.11
 
@@ -744,74 +1011,22 @@ Sont admis pour les autres usages prévus les gaz propulseurs mentionnés aux
 ch. 1 à 3, ainsi que le mélange de ces gaz, pour autant que le contenu des générateurs d’aérosols n’entre pas en contact avec le corps humain ou que le
 gaz propulseur, dans le cas des générateurs aérosols à plusieurs compartiments, n’entre pas en contact avec le reste du contenu.
 
-11
+16
+
+Générateurs d’aérosols
+
+817.023.61
+Annexe 528
+
+28
+
+Abrogé par le ch. II al. 2 de l'O du DFI du 3 nov. 2010, avec effet au 1er déc. 2010
+(RO 2010 5079).
+
+17
 
 817.023.61
 
-Denrées alimentaires et divers objets usuels
+18
 
-Annexe 5
-(art. 16, al. 2)
-
-Méthodes d’essai applicables aux générateurs d’aérosols
-1
-
-Epreuve hydraulique sur les récipients vides
-
-1.1
-
-Les récipients en verre, en métal ou en matière plastique des générateurs
-d’aérosols doivent pouvoir résister à un test de pression hydraulique
-conformément aux art. 5, al. 3, 6, al. 3, et 9.
-
-1.2
-
-Les récipients en métal comportant des déformations asymétriques ou des
-déformations importantes ou autres défauts similaires doivent être éliminés.
-Les déformations symétriques légères du fond, du profil ou de la paroi supérieure sont admises si le récipient satisfait au test de rupture.
-
-2
-
-Test de rupture des récipients vides en métal
-La pression de rupture du récipient doit être supérieure d’au moins 20 % à la
-pression d’épreuve prévue. Tant que la pression d’épreuve établie n’est pas
-atteinte, le générateur d’aérosol ne doit pas présenter de déformation visible
-et permanente ni de fuite.
-
-3
-
-Test de chute des récipients en verre protégé
-Lorsque le générateur d’aérosol fermé et prêt à l’emploi, porté à la température de 20 °C, tombe d’une hauteur de 1,8 m sur un sol en béton, aucun éclat
-de verre ne doit être projeté.
-
-4
-
-Vérification individuelle des générateurs d’aérosols fermés et prêts
-à l’emploi
-
-4.1
-
-Chaque générateur d’aérosol fermé et prêt à l’emploi doit être immergé dans
-un bain d’eau. La température de l’eau et le temps de séjour du générateur
-d’aérosol dans le bain doivent être tels qu’ils permettent:
-a.
-
-au contenu du générateur d’aérosol d’atteindre la température uniforme
-de 50 °C, ou
-
-b.
-
-à la pression du générateur d’aérosol d’atteindre celle exercée par le
-contenu à une température uniforme de 50 °C.
-
-4.2
-
-Tout générateur d’aérosol présentant une déformation visible et permanente
-ou une fuite doit être éliminé.
-
-4.3
-
-Le test du bain d’eau peut être remplacé par tout système d’essai permettant
-d’obtenir un résultat équivalent.
-
-12
+Denrées alimentaires et objets usuels
