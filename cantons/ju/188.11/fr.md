@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.11"
 title: "Loi concernant la profession d'avocat"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/50159/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/50161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9476"
 format: "pdf"
 ---
@@ -68,7 +68,6 @@ professionnelle en préservant l'indépendance de chacun.
 
 L'association ne peut avoir pour effet de restreindre la liberté de chaque
 associé de refuser un dossier ou une clientèle.
-
 3
 
 Les associés s'interdisent toute intervention professionnelle quelconque en
@@ -97,7 +96,6 @@ déclarer sa sortie de l'Ordre des avocats.
 
 L'Ordre des avocats assume la formation continue des avocats et collabore
 à la formation des stagiaires.
-
 5
 
 Il dispense le service juridique gratuit prévu par le droit cantonal.
@@ -121,7 +119,7 @@ Art. 8 1 La surveillance des avocats incombe à la Chambre des avocats.
 
 La Chambre des avocats est composée de trois titulaires et de trois
 suppléants nommés, sur proposition de l'Ordre des avocats, par le
-Gouvernement pour une période de quatre ans.
+Gouvernement pour la législature.16)
 3
 
 Tâches
@@ -187,7 +185,6 @@ documents requis par le droit fédéral3).
 
 La Chambre des avocats inscrit l’avocat au registre s’il remplit les conditions
 posées par le droit fédéral4).
-
 4
 
 Elle publie l’inscription au Journal officiel et la communique, le cas échéant,
@@ -204,8 +201,8 @@ la radiation, elle offre à l’avocat touché la possibilité de se déterminer
 de la radiation envisagée.
 2
 
-La décision de radiation est sujette à recours à la Chambre administrative du
-Tribunal cantonal.
+La décision de radiation est sujette à recours à la Chambre administrative
+du Tribunal cantonal.
 3
 
 La décision de radiation entrée en force est publiée au Journal officiel.
@@ -416,7 +413,6 @@ communiquée à l'avocat ainsi qu'au maître du secret.
 
 Elle est sujette à recours à la Chambre administrative. L'avocat et le maître
 du secret ont qualité pour recourir.
-
 Effets
 
 Art. 26 1 La levée du secret professionnel autorise l'avocat à divulguer des
@@ -446,8 +442,8 @@ examens
 d'avocat
 
 Art. 28 1 La commission des examens d’avocat est composée de sept à neuf
-membres nommés par le Tribunal cantonal pour une durée de quatre ans.
-Leur mandat est renouvelable.
+membres nommés par le Tribunal cantonal pour la législature. Leur mandat
+est renouvelable.16)
 2
 
 Trois membres au moins sont choisis parmi les juges des tribunaux
@@ -513,11 +509,11 @@ La durée du stage est de deux ans au moins.
 
 Le stage est effectué durant douze mois au moins auprès d'un avocat inscrit
 au registre cantonal et six mois au moins auprès d'un tribunal jurassien. Pour
-le surplus, le candidat peut effectuer une période de stage auprès d'un service
-de l'administration cantonale, d'une banque ou d'une fiduciaire. Sur requête, il
-peut en outre être autorisé à faire une période de stage dans une étude d'avocat ou dans un tribunal d'un autre canton, dans l'administration fédérale, au
-Tribunal fédéral ou auprès d'une institution judiciaire à l'étranger.
-
+le surplus, le candidat peut effectuer une période de stage auprès d'un
+service de l'administration cantonale, d'une banque ou d'une fiduciaire. Sur
+requête, il peut en outre être autorisé à faire une période de stage dans une
+étude d'avocat ou dans un tribunal d'un autre canton, dans l'administration
+fédérale, au Tribunal fédéral ou auprès d'une institution judiciaire à l'étranger.
 4
 
 Le Tribunal cantonal organise les cours de formation dispensés aux avocats
@@ -733,6 +729,9 @@ Nouvelle teneur selon le ch. l de la loi du 20 décembre 2006, en vigueur depuis
 15)
 Nouvelle teneur selon le ch. Il de la modification du 27 mai 2009 du Code de procédure
 administrative, en vigueur depuis le 1er septembre 2009
+16)
+Nouvelle teneur selon le ch. XII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 2)
 
 14
