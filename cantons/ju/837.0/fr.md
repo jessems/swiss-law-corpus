@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "837.0"
 title: "Loi portant introduction de la loi fédérale sur le service de l'emploi et la location de services et de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/180809/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/180814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32099"
 format: "pdf"
 ---
@@ -64,37 +64,30 @@ obligations3).
 
 Sous réserve des compétences attribuées expressément à d'autres
 organes, il exécute les prescriptions en matière d'assurance-chômage.
+3 Il exerce la surveillance sur les Offices régionaux de placement, sur la
 
-3
-
-Il exerce la surveillance sur les Offices régionaux de placement, sur la
 Logistique des mesures du marché du travail et les offices communaux du
 travail et veille à la formation et au perfectionnement de leur personnel.
 4
 
 Il veille en outre à une collaboration efficace entre les services qui
 exécutent des tâches d'aide sociale, d'éducation et de formation.
-
 5
 
 Il coopère avec les partenaires sociaux, les organisations et les
 entreprises privées s'occupant de placement.
-
 Caisse publique
 de chômage
 
 Art. 5 1 L'Etat gère une caisse publique de chômage sous le nom de
 "Caisse publique de chômage de la République et Canton du Jura".
-2
+2 La Caisse publique de chômage est un établissement autonome de droit
 
-La Caisse publique de chômage est un établissement autonome de droit
-public dépourvue de la personnalité juridique. Son siège est à Saignelégier.
-
+public dépourvu de la personnalité juridique. Son siège est à Saignelégier.
 3
 
 Le Gouvernement règle par voie d'ordonnance les autres questions
 relatives aux statuts et à l'organisation de la Caisse publique de chômage.
-
 Offices
 régionaux de
 placement
@@ -102,14 +95,11 @@ a) Création
 
 Art. 6 1 L'Etat institue les Offices régionaux de placement conformément à
 la loi fédérale sur l'assurance-chômage.
-2
+2 Le Gouvernement détermine leur nombre et décide de leur création ou de
 
-Le Gouvernement détermine leur nombre et décide de leur création ou de
 leur suppression par voie d'arrêté.
+3 Les Offices régionaux de placement sont rattachés au Service des arts et
 
-3
-
-Les Offices régionaux de placement sont rattachés au Service des arts et
 métiers et du travail.
 b) Mission
 
@@ -120,9 +110,7 @@ professionnelle des demandeurs d'emploi.
 
 837.0
 
-2
-
-Ils ont notamment pour tâches :
+2 Ils ont notamment pour tâches :
 
 a) de déterminer le profil professionnel des demandeurs d'emploi;
 b) de rechercher des places vacantes et recueillir les emplois vacants dont
@@ -145,9 +133,8 @@ dans les situations prévues à l'article 30, alinéas 2 et 4, de la loi fédér
 sur l'assurance-chômage;
 j) de remettre aux personnes concernées les formulaires pour l'institution
 supplétive LPP et les déclarations d'accidents pour la SUVA.
-3
+3 Le Service des arts et métiers et du travail et les Offices régionaux de
 
-Le Service des arts et métiers et du travail et les Offices régionaux de
 placement traitent les demandes de permis en matière de main-d'œuvre
 étrangère en conformité avec le droit fédéral.
 4
@@ -170,9 +157,8 @@ a) Création
 Art. 9 1 Le Gouvernement peut instituer une Logistique des mesures du
 marché du travail conformément à l'article 119d de l'ordonnance fédérale du
 31 août 1983 sur l'assurance-chômage4).
-2
+2 La Logistique des mesures du marché du travail est rattachée au Service
 
-La Logistique des mesures du marché du travail est rattachée au Service
 des arts et métiers et du travail.
 
 3
@@ -207,19 +193,16 @@ comprenant quatre représentants des employeurs, quatre représentants des
 travailleurs et quatre représentants de l'autorité du marché du travail, dont
 trois recrutés dans les communes. Un représentant de la Caisse publique
 de chômage y siège avec voix consultative.
-2
+2 Le Gouvernement arrête le règlement de la commission.
 
 b) Nomination et
 durée des
 fonctions
 
-Le Gouvernement arrête le règlement de la commission.
+Art. 12 1 Le Gouvernement nomme, par voie d'arrêté, les membres de la
+commission pour la législature.11)
+2 Les membres désignés en cours de période administrative le sont pour la
 
-Art. 12 1 Le Gouvernement nomme les membres de la commission par voie
-d'arrêté pour une durée de quatre ans.
-2
-
-Les membres désignés en cours de période administrative le sont pour la
 fin de celle-ci.
 c) Tâches
 
@@ -231,32 +214,28 @@ Conformément à l'article 16, alinéa 2, lettre i, de la loi fédérale sur
 l'assurance-chômage, elle donne son approbation à l'Office régional de
 placement lorsqu'il s'agit de déclarer convenable un travail dont la
 rémunération est inférieure au taux prévu par la législation fédérale.
-3
+3 Elle propose des mesures nouvelles en matière de politique d'intégration
 
-Elle propose des mesures nouvelles en matière de politique d'intégration
 des chômeurs au marché du travail.
 
 4
 
 837.0
 
-4
+4 Elle veille à la qualité de toutes les mesures relatives au marché du travail,
 
-Elle veille à la qualité de toutes les mesures relatives au marché du travail,
 aux programmes d'occupation, aux stages et aux initiations au travail ainsi
 qu'aux placements.
-5
+5 Elle incite les entreprises et les partenaires sociaux à proposer des places
 
-Elle incite les entreprises et les partenaires sociaux à proposer des places
 de stage ou des possibilités d'occupation.
 SECTION 2 : Autorités communales
 Communes
 
 Art. 14 1 Les communes apportent leur concours à l'organisation des
 mesures actives du marché du travail de la loi fédérale sur l'assurancechômage et à l'organisation d'autres mesures cantonales.
-2
+2 Elles désignent le service qui fonctionne en qualité d'office communal du
 
-Elles désignent le service qui fonctionne en qualité d'office communal du
 travail.
 Offices
 communaux
@@ -264,19 +243,17 @@ du travail
 
 Art. 15 1 Chaque commune entretient un office du travail ou se rattache à
 un office existant.
-2
+2 L'office communal reçoit l'annonce du demandeur d'emploi domicilié dans
 
-L'office communal reçoit l'annonce du demandeur d'emploi domicilié dans
 sa circonscription, renseigne celui-ci sur l'exercice de son droit à l'indemnité
 et le dirige vers l'Office régional de placement et vers la caisse de son
 choix.
-3
+3 Il
 
-Il communique sans délai les données recueillies à l'Office régional de
+communique sans délai les données recueillies à l'Office régional de
 placement.
-4
+4 Il est en outre à la disposition des demandeurs d'emploi pour leur donner
 
-Il est en outre à la disposition des demandeurs d'emploi pour leur donner
 des informations générales sur les organes qui peuvent leur venir en aide.
 5
 
@@ -295,11 +272,9 @@ moins six travailleurs.
 
 837.0
 
-2
+2 L'annonce doit intervenir le plus tôt possible, mais au plus tard au moment
 
-L'annonce doit intervenir le plus tôt possible, mais au plus tard au moment
 où les congés sont notifiés aux travailleurs.
-
 Emplois vacants
 
 Art. 17 1 En cas de chômage prononcé et persistant, le Gouvernement peut
@@ -311,19 +286,16 @@ particulièrement touchées ou de manière générale.
 L'annonce de l'emploi vacant est obligatoire préalablement à une
 demande de permis pour un travailleur étranger exerçant une première
 activité en Suisse.
-
 CHAPITRE IV : Placement privé et location de services
 Autorisation
 
 Art. 18 1 Le placement privé de personnel et la location de services sont
 soumis à l'octroi d'une autorisation conformément à la législation fédérale
 en la matière.
-2
+2 Le Service des arts et métiers et du travail délivre les autorisations, exerce
 
-Le Service des arts et métiers et du travail délivre les autorisations, exerce
 la surveillance de ce secteur et exécute les tâches que la législation
 fédérale confie au canton.
-
 For et procédure
 en cas de litige
 
@@ -331,12 +303,10 @@ Art. 19 1 Le Conseil de prud'hommes connaît des litiges relevant du contrat
 de placement entre le placeur et le demandeur d'emploi et du contrat de
 travail entre le bailleur de services et le travailleur, quelle qu'en soit la valeur
 litigieuse.
-2
+2 La procédure est régie par la loi du 30 juin 1983 instituant le Conseil de
 
-La procédure est régie par la loi du 30 juin 1983 instituant le Conseil de
 prud'hommes5).
 CHAPITRE V : Jours fériés
-
 Jours fériés
 
 Art. 20 En sus du Nouvel-An, de l'Ascension et de Noël, sont considérés
@@ -357,9 +327,8 @@ Fonds cantonal
 pour l'emploi
 
 Art. 21 1 L'Etat gère un fonds cantonal pour l'emploi.
-2
+2 Le fonds est un financement spécial au sens de l'article 35 de la loi sur les
 
-Le fonds est un financement spécial au sens de l'article 35 de la loi sur les
 finances cantonales6).
 Alimentation
 
@@ -367,13 +336,11 @@ Art. 22 1 Le fonds est alimenté par une contribution des pouvoirs publics
 répartie entre l'Etat et les communes selon les dispositions de la loi
 concernant la péréquation financière10), ainsi que par les revenus de sa
 fortune.9)
-2
+2 La répartition entre les communes s'effectue selon les dispositions de la loi
 
-La répartition entre les communes s'effectue selon les dispositions de la loi
 concernant la péréquation financière10).8)9)
-3
+3 L'alimentation du fonds est suspendue lorsque la fortune de celui-ci atteint
 
-L'alimentation du fonds est suspendue lorsque la fortune de celui-ci atteint
 le montant de 6 millions de francs.
 Utilisation
 
@@ -393,7 +360,7 @@ Procédure
 
 Art. 25 Sous réserve de prescriptions impératives du droit fédéral, la
 procédure devant les autorités cantonales ou communales et devant les
-instances de recours est régie par le Code de procédure administrative7).
+instances de recours est régie par le Code de procédure administrative 7).
 
 Voies de droit
 
@@ -408,28 +375,22 @@ logistique des mesures du marché du travail.
 
 837.0
 
-2
+2 Les décisions en matière d'assurance-chômage sont sujettes à recours à
 
-Les décisions en matière d'assurance-chômage sont sujettes à recours à
 la Chambre des assurances du Tribunal cantonal, sans opposition
 préalable.
-
 Disposition
 pénale
 
 Art. 27 1 Celui qui contrevient aux prescriptions de la présente loi et à ses
 dispositions d'exécution est passible d'une amende allant jusqu'à 50 000
 francs. Demeurent réservées les dispositions fédérales.
-2
-
-La poursuite pénale incombe aux autorités judiciaires ordinaires.
-
+2 La poursuite pénale incombe aux autorités judiciaires ordinaires.
 3
 
 Le Service des arts et métiers et du travail est informé de tous les
 jugements pénaux rendus en application de la législation sur le service de
 l'emploi, de l'assurance-chômage et de l'aide aux chômeurs.
-
 CHAPITRE VIII : Dispositions transitoire et finales
 Exécution
 
@@ -441,9 +402,7 @@ abrogatoire
 
 Art. 29 1 Toutes les dispositions contraires aux normes de la présente loi
 sont abrogées.
-2
-
-Sont notamment abrogés :
+2 Sont notamment abrogés :
 
 a) la loi du 9 novembre 1978 sur le service de l'emploi;
 b) le décret du 6 décembre 1978 sur le secours de crise en faveur de
@@ -480,28 +439,29 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
 
+Approuvée par le Département fédéral de l'économie, de la formation et de
+la recherche le 16 décembre 2014
+
 1)
 
 RS 823.11
 RS 837.0
-3)
-RS 220
-4)
-RS 837.02
-5)
-RSJU 182.34
-6)
-RSJU 611
-7)
-RSJU 175.1
-8)
-Nouvelle teneur selon l'article 43, alinéa 12, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
-9)
-Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+3) RS 220
+4) RS 837.02
+5) RSJU 182.34
+6) RSJU 611
+7) RSJU 175.1
+8) Nouvelle teneur selon l'article 43, alinéa 12, de la loi du 20 octobre 2004 concernant la
+péréquation financière, en vigueur depuis le 1er janvier 2005 (RSJU 651)
+9) Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
-10)
-RSJU 651
+10) RSJU 651
+11) Nouvelle teneur selon le ch. XXIV de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
 2)
 
 9
+
+837.0
+
+10
