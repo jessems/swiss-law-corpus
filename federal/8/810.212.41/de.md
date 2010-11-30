@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Verordnung des EDI vom 2. Mai 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung EDI)"
 lang: "de"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20081015-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Transplantation
 810.212.41
 
 (Organzuteilungsverordnung EDI)
-vom 2. Mai 2007 (Stand am 15. Oktober 2008)
+vom 2. Mai 2007 (Stand am 1. Dezember 2010)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Verordnung vom 16. März 20071 über die Zuteilung von Organen
@@ -54,7 +54,9 @@ Berechnung der Wartezeit
 1 Die Wartezeit beginnt mit dem Tag der Aufnahme in die Warteliste. Sie wird in
 
 Tagen berechnet.
+1bis Ist die rechtzeitige Aufnahme in die Warteliste aus Gründen unterblieben, wel-
 
+che die Patientin oder der Patient nicht zu verantworten hat, so beginnt die Wartezeit
 AS 2007 2007
 1
 SR 810.212.4
@@ -65,6 +67,9 @@ SR 810.212.4
 
 Medizin und Menschenwürde
 
+mit dem Tag, an dem die Voraussetzungen für die Aufnahme erfüllt waren. Das
+zuständige Transplantationszentrum teilt der Nationalen Zuteilungsstelle diesen Tag
+mit.2
 2 Wird die Beschwerde einer Patientin oder eines Patienten gegen einen Entscheid
 
 des Transplantationszentrums über die Nichtaufnahme in die Warteliste gutgeheissen, so beginnt die Wartezeit mit dem Tag dieses Entscheids.
@@ -77,7 +82,7 @@ so wird die Zeit ab der Streichung als Wartezeit angerechnet.
 so beginnt die Wartezeit mit dem Tag der erneuten Aufnahme in die Warteliste.
 4bis Ist bei einer Patientin oder einem Patienten innerhalb von 90 Tagen nach der
 
-Transplantation einer Niere eine erneute Transplantation indiziert, so wird als Wartezeit die gesamte Zeit angerechnet, während deren sie oder er auf die Transplantation einer Niere gewartet hat.2
+Transplantation einer Niere eine erneute Transplantation indiziert, so wird als Wartezeit die gesamte Zeit angerechnet, während deren sie oder er auf die Transplantation einer Niere gewartet hat.3
 5 Die Zeit, während deren eine Transplantation vorübergehend nicht möglich ist, gilt
 
 als Wartezeit.
@@ -94,7 +99,7 @@ haben.
 9 Die Wartezeit im Ausland wird ab dem Tag der Aufnahme in die ausländische
 
 Warteliste angerechnet, wenn die Patientin oder der Patient über deren Dauer eine
-schriftliche Bestätigung der zuständigen ausländischen Stelle vorlegt.3
+schriftliche Bestätigung der zuständigen ausländischen Stelle vorlegt.4
 
 2. Abschnitt: Zuteilung von Herzen
 Art. 4
@@ -103,17 +108,28 @@ Medizinische Dringlichkeit
 
 1 Eine unmittelbare Bedrohung des Lebens liegt vor bei Patientinnen und Patienten:
 
+a.
+
 2
 3
+4
 
 2
-
-a.
 
 die sich auf einer Intensivpflegestation befinden und hochdosierte positive
 inotrope oder äquivalente vasoaktive Medikamente benötigen;
+Eingefügt durch Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5073). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+Organzuteilungsverordnung EDI
 
 b.
+
+810.212.41
 
 bei denen nach Implantation eines ventrikulären Unterstützungssystems
 methodenbedingte Komplikationen auftreten;
@@ -122,16 +138,7 @@ c.
 
 die ein transplantiertes Herz akut abgestossen haben;
 
-Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-
-Organzuteilungsverordnung EDI
-
 d.
-
-810.212.41
 
 die die Kriterien nach den Buchstaben a–c nicht erfüllen, ohne Transplantation aber eine ähnlich schlechte Prognose haben.
 
@@ -186,6 +193,12 @@ grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehr
 Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach
 Absatz 1.
 
+3
+
+810.212.41
+
+Medizin und Menschenwürde
+
 3. Abschnitt: Zuteilung von Lungen
 Art. 7
 
@@ -195,13 +208,6 @@ Medizinische Dringlichkeit
 
 Patienten, bei denen die Notwendigkeit einer invasiven mechanischen Beatmung auf
 der Intensivpflegestation besteht.
-
-3
-
-810.212.41
-
-Medizin und Menschenwürde
-
 2 Eine medizinische Dringlichkeit gilt während 28 Tagen. Sie bleibt für jeweils
 
 weitere 28 Tage bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
@@ -220,11 +226,11 @@ b.
 
 an zweiter Stelle Patientinnen und Patienten mit pulmonaler Hypertonie;
 
-c.4
+c.5
 
 an dritter Stelle Patientinnen und Patienten unter 35 Jahren, wenn die Spenderin oder der Spender weniger als 35 Jahre alt ist;
 
-d.5 an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
+d.6 an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
 2 Lungen von adäquater Qualität sind wie folgt zuzuteilen:
 
 a.
@@ -233,7 +239,7 @@ an erster Stelle Patientinnen und Patienten unter 35 Jahren, wenn die Spenderin 
 
 b.
 
-an zweiter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.6
+an zweiter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.7
 
 Art. 9
 
@@ -242,6 +248,13 @@ Zuteilung bei gleicher Priorität
 1 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die
 
 Lunge wie folgt zuzuteilen:
+
+5
+6
+7
+
+4
+
 a.
 
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
@@ -256,28 +269,22 @@ c.
 
 an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-2 Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit
-
-nach Artikel 7 Absatz 1 vor, so ist die Lunge der Patientin oder dem Patienten mit
-der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach
-Absatz 1.
-
-4
-5
-6
-
-4
-
-Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
-Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
-Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
 
 Organzuteilungsverordnung EDI
 
 810.212.41
+
+2 Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit
+
+nach Artikel 7 Absatz 1 vor, so ist die Lunge der Patientin oder dem Patienten mit
+der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach
+Absatz 1.
 
 4. Abschnitt: Zuteilung von Lebern
 Art. 10
@@ -307,7 +314,7 @@ nach Ablauf von jeweils zwei Tagen bestehen, wenn das zuständige Transplantatio
 3 Ist eine Zuteilung nach der Identität oder Kompatibilität der Blutgruppe nicht
 
 möglich, so kann eine Leber einer Patientin oder einem Patienten mit nicht kompatibler Blutgruppe zugeteilt werden, wenn sie oder er darin einwilligt.
-Art. 117
+Art. 118
 
 Zuteilung nach Punktesystem
 
@@ -332,7 +339,18 @@ an dritter Stelle einer Patientin oder einem Patienten ab 18 Jahren.
 
 ab 18 Jahren ist die Leber der Patientin oder dem Patienten zuzuteilen, der oder dem
 nach Anhang 1 die meisten Punkte zugeordnet wurden.
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+5
+
+810.212.41
 Art. 12
+
+Medizin und Menschenwürde
 
 Zuteilung bei gleicher Priorität
 
@@ -340,19 +358,8 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 Leber wie folgt zuzuteilen:
 a.
 
-7
-
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
 ist;
-
-Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-
-5
-
-810.212.41
-
-Medizin und Menschenwürde
 
 b.
 
@@ -369,7 +376,7 @@ Medizinische Dringlichkeit
 
 Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
 Patienten, bei denen eine Dialyse nicht oder nicht mehr möglich ist.
-Art. 13a8
+Art. 13a9
 
 Übereinstimmung der Blutgruppe und des Alters
 
@@ -397,7 +404,7 @@ an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe 
 
 zuzuteilen:
 
-8
+9
 
 6
 
@@ -413,23 +420,23 @@ c.
 
 an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
 
-d.
-
-an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
-
-Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
 
 Organzuteilungsverordnung EDI
 
-Art. 14
+d.
 
 810.212.41
+
+an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
+
+Art. 14
 
 Immunisierung, Infektionsstatus und Übereinstimmung
 der Gewebemerkmale
 
-1 Nieren sind in dritter Priorität wie folgt zuzuteilen:9
+1 Nieren sind in dritter Priorität wie folgt zuzuteilen:10
 
 a.
 
@@ -471,7 +478,7 @@ denjenigen der Spenderin oder des Spenders vollständig übereinstimmen.
 2 Für eine Zuteilung in den Fällen nach Absatz 1 Buchstaben a–d ist zusätzlich
 
 erforderlich, dass die Patientinnen und Patienten in Bezug auf mindestens drei
-Gewebemerkmale mit der Spenderin oder dem Spender wie folgt übereinstimmen:10
+Gewebemerkmale mit der Spenderin oder dem Spender wie folgt übereinstimmen:11
 a.
 
 je eine Übereinstimmung auf dem HLA-A-, HLA-B- und HLA-DR-Locus;
@@ -484,28 +491,27 @@ c.
 
 zwei Übereinstimmungen auf dem HLA-B-Locus und eine Übereinstimmung auf dem HLA-DR-Locus.
 
-Art. 1511
+Art. 1512
 
 Zuteilung nach Punktesystem
 
 Nieren sind in vierter Priorität der Patientin oder dem Patienten zuzuteilen, der oder
 dem nach Anhang 2 die meisten Punkte zugeordnet wurden.
-
-9
 10
 11
+12
 
-Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Fassung gemäss Ziff. I des V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
-Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Fassung gemäss Ziff. I des V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
-Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Fassung gemäss Ziff. I des V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
 
 7
 
 810.212.41
-Art. 15a12
+Art. 15a13
 
 Medizin und Menschenwürde
 
@@ -561,11 +567,11 @@ Zuteilung bei gleicher Priorität
 
 Bauchspeicheldrüse oder die Inseln wie folgt zuzuteilen:
 
-12
+13
 
 8
 
-Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4469).
 
 Organzuteilungsverordnung EDI
@@ -662,22 +668,35 @@ an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 Art. 22
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
+Übergangsbestimmung zur Änderung vom 3. November 201014
+1 Artikel 3 Absatz 1bis gilt auch für Patientinnen und Patienten, die beim Inkraft-
+
+treten dieser Änderung bereits in die Warteliste aufgenommen worden sind.
+2 Patientinnen und Patienten, die bereits in die Warteliste aufgenommen worden sind
+
+oder bei denen die rechtzeitige Aufnahme nach Artikel 3 Absatz 1bis unterblieben
+ist, wird bis zum Inkrafttreten dieser Änderung im Punktesystem nach Anhang 2 pro
+Monat Wartezeit vor Beginn der Dialyse 1 Punkt zugeordnet.
+
+14
+
 10
+
+AS 2010 5073
 
 Organzuteilungsverordnung EDI
 
 810.212.41
-Anhang 113
+Anhang 115
 (Art. 11)
 
 Punktesystem für die Zuteilung von Lebern
 1.
 
 Die für die Zuteilung von Lebern nach Artikel 11 relevanten Punkte sind
-nach dem Model for End-Stage Liver Disease (MELD) Scoring System
-gemäss Ziffer 3.6.4.1 der Organ Distribution Policy: Allocation of Livers in
-der Fassung vom 20. Juni 200814 des United Network for Organ Sharing
-(UNOS) zu ermitteln.
+nach dem Model for End-Stage Liver Disease (MELD) Scoring System nach
+Ziffer 3.6.4.1 der Organ Distribution Policy: Allocation of Livers in der Fassung vom 22. Juni 201016 des United Network for Organ Sharing (UNOS)
+zu ermitteln.
 
 2.
 
@@ -698,15 +717,15 @@ e. einer länger dauernden oralen Antikoagulation.
 Die Nationale Zuteilungsstelle legt die Punktezahl nach Konsultation von
 Expertinnen und Experten auch für Patientinnen und Patienten unter 12 Jahren im Einzelfall fest.
 
-13
-14
+15
+16
 
-Bereinigt gemäss Ziff. II der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
+Bereinigt gemäss Ziff. II der V des EDI vom 17. Sept. 2008 (AS 2008 4469) und Ziff. II
+Abs. 1 der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5073).
 Der Text der Organ Distribution Policy: Allocation of Livers kann beim Bundesamt für
-Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse http://www.bag.admin.ch/transplantation/
-abgerufen werden.
+Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter folgender Internetadresse abgerufen werden:
+www.bag.admin.ch/transplantation > Rechtliche Grundlagen > Verordnungen.
 
 11
 
@@ -714,7 +733,7 @@ abgerufen werden.
 
 Medizin und Menschenwürde
 
-Anhang 2
+Anhang 217
 (Art. 15 und 19)
 
 Punktesystem für die Zuteilung von Nieren,
@@ -738,7 +757,7 @@ für jede Übereinstimmung auf dem HLA-A-Locus
 Wartezeit pro Monat seit der Aufnahme in die Warteliste und vor Beginn
 der Dialyse
 
-1
+0,75
 
 Wartezeit pro Monat seit der Aufnahme in die Warteliste und nach Beginn
 der Dialyse
@@ -755,7 +774,12 @@ der Wartezeit zu berücksichtigen.
 Für die Ermittlung der besten Übereinstimmung der Gewebemerkmale nach
 Artikel 19 Absatz 2 ist das Kriterium der Wartezeit nicht zu berücksichtigen.
 
+17
+
 12
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez.
+2010 (AS 2010 5073).
 
 810.212.41
 

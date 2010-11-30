@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordinanza del DFI del 2 maggio 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza del DFI sull'attribuzione di organi)"
 lang: "it"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20081015-it-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20101201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente l’attribuzione di organi per il trapianto
 (Ordinanza del DFI sull’attribuzione di organi)
-del 2 maggio 2007 (Stato 15 ottobre 2008)
+del 2 maggio 2007 (Stato 1° dicembre 2010)
 
 Il Dipartimento federale dell’interno,
 vista l’ordinanza del 16 marzo 20071 concernente l’attribuzione di organi per il
@@ -53,10 +53,9 @@ Calcolo del tempo d’attesa
 1 Il tempo d’attesa inizia a decorrere dal giorno dell’iscrizione nella lista d’attesa. È
 
 calcolato in giorni.
-2 Se il ricorso di un paziente contro una decisione di non iscrizione nella lista
+1bis Se, per motivi non imputabili al paziente, l’iscrizione nella lista d’attesa non è
 
-d’attesa emessa dal centro di trapianto è accolto, il tempo d’attesa è calcolato dal
-giorno in cui il centro ha emanato tale decisione.
+avvenuta tempestivamente, il tempo d’attesa inizia a decorrere dal giorno in cui le
 
 RU 2007 2007
 1
@@ -68,6 +67,12 @@ RS 810.212.4
 
 Medicina e dignità umana
 
+condizioni d’iscrizione erano soddisfatte. Il centro di trapianto competente comunica
+questo giorno al servizio nazionale di attribuzione.2
+2 Se il ricorso di un paziente contro una decisione di non iscrizione nella lista
+
+d’attesa emessa dal centro di trapianto è accolto, il tempo d’attesa è calcolato dal
+giorno in cui il centro ha emanato tale decisione.
 3 Se il ricorso di un paziente contro una decisione di cancellazione dalla lista d’attesa
 emessa dal centro di trapianto è accolto, il periodo decorso dalla cancellazione è
 computato come tempo d’attesa.
@@ -77,7 +82,7 @@ giorno del suo reinserimento nella lista d’attesa.
 4bis Se nei primi 90 giorni dopo il trapianto di un rene per un paziente è indicato un
 
 nuovo trapianto, l’intero periodo durante il quale il paziente ha atteso il trapianto di
-un rene è computato come tempo d’attesa.2
+un rene è computato come tempo d’attesa.3
 5 Il periodo in cui un paziente non può temporaneamente subire un trapianto vale
 
 come tempo d’attesa.
@@ -94,7 +99,7 @@ cui essi hanno atteso un trapianto.
 
 tempo d’attesa all’estero è computato dal giorno dell’iscrizione nella lista
 d’attesa estera, a condizione che il paziente presenti un’attestazione scritta emanante
-dal centro estero che confermi la durata dell’attesa.3
+dal centro estero che confermi la durata dell’attesa.4
 
 Sezione 2: Attribuzione di un cuore
 Art. 4
@@ -102,6 +107,13 @@ Art. 4
 Urgenza medica
 
 1 È considerato in imminente pericolo di morte il paziente che:
+
+2
+
+3
+4
+
+2
 
 a.
 
@@ -116,20 +128,9 @@ ventricolare;
 c.
 
 ha subìto un rigetto acuto del cuore trapiantato;
-
-d.
-
-non adempie i criteri di cui alle lettere a–c, ma presenta una prognosi negativa analoga in assenza di trapianto.
-
-2 Un’urgenza medica ha una durata di 14 giorni. È prorogata ogni volta di ulteriori
-
-14 giorni se confermata dal centro di trapianto competente.
-
-2
-3
-
-2
-
+Introdotto dal n. I dell’O del DFI del 3 nov. 2010, in vigore dal 1° dic. 2010
+(RU 2010 5073). Vedi anche la disp. trans. della modifica del 3 nov. 2010 alla fine del
+presente testo.
 Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
 Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
@@ -137,9 +138,16 @@ Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 
 O del DFI sull’attribuzione di organi
 
-Art. 5
+d.
 
 810.212.41
+
+non adempie i criteri di cui alle lettere a–c, ma presenta una prognosi negativa analoga in assenza di trapianto.
+
+2 Un’urgenza medica ha una durata di 14 giorni. È prorogata ogni volta di ulteriori
+
+14 giorni se confermata dal centro di trapianto competente.
+Art. 5
 
 Efficacia dal punto di vista medico
 
@@ -203,22 +211,16 @@ a.
 
 in primo luogo a pazienti che necessitano di un trapianto combinato del
 polmone e del cuore;
-
-b.4 in terzo luogo a pazienti d’età inferiore a 35 anni, se il donatore ha meno di
-35 anni;
-4
-
-Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-
 3
 
 810.212.41
 
 Medicina e dignità umana
 
-c.5 in quarto luogo a pazienti affetti da fibrosi polmonare.
-d.6 in quarto luogo a pazienti affetti da fibrosi polmonare.
+b.5 in terzo luogo a pazienti d’età inferiore a 35 anni, se il donatore ha meno di
+35 anni;
+c.6 in quarto luogo a pazienti affetti da fibrosi polmonare.
+d.7 in quarto luogo a pazienti affetti da fibrosi polmonare.
 2 Il polmone di qualità adeguata è attribuito:
 
 a.
@@ -228,7 +230,7 @@ in primo luogo a pazienti d’età inferiore a 35 anni, se il donatore ha meno d
 
 b.
 
-in secondo luogo a pazienti affetti da fibrosi polmonare.7
+in secondo luogo a pazienti affetti da fibrosi polmonare.8
 
 Art. 9
 
@@ -262,6 +264,13 @@ Urgenza medica
 
 1 È considerato in imminente pericolo di morte, in particolare, il paziente che:
 
+5
+6
+7
+8
+
+4
+
 a.
 
 presenta, nei primi 8 giorni dopo un trapianto, un non funzionamento primario del fegato o un non funzionamento dovuto a una trombosi a un’arteria
@@ -276,16 +285,8 @@ c.
 è colpito da degenerazione epatolenticolare (Morbo di Wilson) fulminante
 scompensata.
 
-2 Un’urgenza medica ha una durata massima di 6 giorni. È prorogata ogni volta di
-
-ulteriori 2 giorni se è confermata dal centro di trapianto competente.
-
-5
-6
-7
-
-4
-
+Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
 Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
 Introdotta dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
@@ -297,11 +298,14 @@ O del DFI sull’attribuzione di organi
 
 810.212.41
 
+2 Un’urgenza medica ha una durata massima di 6 giorni. È prorogata ogni volta di
+
+ulteriori 2 giorni se è confermata dal centro di trapianto competente.
 3 Un fegato che non è attribuibile secondo i criteri d’identità o compatibilità del
 
 gruppo sanguigno, può essere attribuito a un paziente il cui gruppo sanguigno non è
 compatibile se egli vi acconsente.
-Art. 118
+Art. 119
 
 Attribuzione secondo un sistema a punti
 
@@ -350,25 +354,19 @@ Urgenza medica
 
 È considerato in imminente pericolo di morte, in particolare, il paziente che non può
 o non può più essere sottoposto a dialisi.
-Art. 13a9
+Art. 13a10
 
 Compatibilità del gruppo sanguigno e corrispondenza dell’età
 
 1 Se non vi è un’urgenza medica secondo l’articolo 13 e se il donatore ha 60 anni o
 
 meno, il rene è attribuito in seconda priorità:
-
-8
-9
-
 a.
 
+9
+10
+
 in primo luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è identico a quello del donatore;
-
-b.
-
-in secondo luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è compatibile con quello del donatore;
-
 Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
 Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
@@ -379,6 +377,10 @@ Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 810.212.41
 
 Medicina e dignità umana
+
+b.
+
+in secondo luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è compatibile con quello del donatore;
 
 c.
 
@@ -414,7 +416,11 @@ Art. 14
 Immunizzazione, stato infettivo e compatibilità delle caratteristiche
 tissutali
 
-1 In terza priorità il rene è attribuito:10
+1 In terza priorità il rene è attribuito:11
+
+11
+
+6
 
 a.
 
@@ -452,17 +458,6 @@ g.
 in settimo luogo ai pazienti le cui caratteristiche tissutali sono interamente
 compatibili con quelle del donatore.
 
-2 Nei casi di cui al capoverso 1 lettere a–d è inoltre necessario che almeno tre carat-
-
-teristiche tissutali dei pazienti siano compatibili con quelle del donatore come
-segue:11
-10
-11
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
 Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
 
@@ -470,6 +465,10 @@ O del DFI sull’attribuzione di organi
 
 810.212.41
 
+2 Nei casi di cui al capoverso 1 lettere a–d è inoltre necessario che almeno tre carat-
+
+teristiche tissutali dei pazienti siano compatibili con quelle del donatore come
+segue:12
 a.
 
 una compatibilità a livello di ognuno dei loci HLA-A, HLA-B e HLA-DR;
@@ -484,13 +483,13 @@ c.
 due compatibilità a livello del locus HLA-B e una compatibilità a livello del
 locus HLA-DR.
 
-Art. 1512
+Art. 1513
 
 Attribuzione secondo un sistema a punti
 
 Il rene va attribuito in quarta priorità al paziente che ha ottenuto il maggior numero
 di punti secondo l’allegato 2.
-Art. 15a13
+Art. 15a14
 
 Attribuzione in caso di insufficiente compatibilità
 delle caratteristiche tissutali
@@ -521,6 +520,7 @@ Un pancreas destinato a un trapianto di isole di Langerhans è attribuito come s
 
 12
 13
+14
 
 a.
 
@@ -533,6 +533,8 @@ in secondo luogo ai pazienti ai quali devono essere trapiantate per la prima
 volta isole di Langerhans o che necessitano di un ulteriore trapianto di isole
 di Langerhans dopo oltre un anno dal primo trapianto.
 
+Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
 Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
 Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
@@ -653,13 +655,26 @@ Capitolo 3: Entrata in vigore
 Art. 22
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
+Disposizione transitoria della modifica del 3 novembre 201015
+1 L’articolo 3 capoverso 1bis si applica anche ai pazienti che all’entrata in vigore
+della presente modifica erano già iscritti nella lista d’attesa.
+2 I pazienti già iscritti nella lista d’attesa o la cui iscrizione in tale lista non è avvenu-
+
+ta tempestivamente secondo l’articolo 3 capoverso 1bis ottengono nel sistema a punti
+secondo l’allegato 2 un punto per mese di tempo d’attesa prima dell’inizio della
+dialisi, fino all’entrata in vigore della presente modifica.
+
+15
+
+RU 2010 5073
+
 9
 
 810.212.41
 
 Medicina e dignità umana
 
-Allegato 114
+Allegato 116
 (art. 11)
 
 Sistema a punti per l’attribuzione di un fegato
@@ -668,7 +683,7 @@ Sistema a punti per l’attribuzione di un fegato
 I punti rilevanti per l’attribuzione di un fegato secondo l’articolo 11 sono
 determinati in base al Model for End-Stage Liver Disease (MELD) Scoring
 System, conformemente al numero 3.6.4.1 dell’Organ Distribution Policy:
-Allocation of Livers nella versione del 20 giugno 200815 dello United
+Allocation of Livers nella versione del 22 giugno 201017 dello United
 Network for Organ Sharing (UNOS).
 
 2.
@@ -688,21 +703,22 @@ Il Centro nazionale di attribuzione stabilisce nel singolo caso il numero di
 punti, previa consultazione di esperti, anche per pazienti di età inferiore ai
 12 anni.
 
-14
-15
+16
+17
 
 10
 
-Aggiornato dal n. II dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Il testo dell’Organ Distribution Policy: Allocation of Livers può essere acquistato contro
+Aggiornato dal n. II dell’O del DFI del 17 set. 2008 (RU 2008 4469) e dal n. II cpv. 1
+dell’O del DFI del 3 nov. 2010, in vigore dal 1° dic. 2010 (RU 2010 5073).
+Il testo dell’Organ Distribution Policy: Allocation of Livers può essere acquistato dietro
 fattura o consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna,
-oppure richiamato all’indirizzo Internet www.bag.admin.ch/transplantation/.
+oppure richiamato all’indirizzo Internet www.bag.admin.ch/transplantation/,
+> Basi legali > Ordinanze.
 
 O del DFI sull’attribuzione di organi
 
 810.212.41
-Allegato 2
+Allegato 218
 (art. 15 e 19)
 
 Sistema a punti per l’attribuzione di reni,
@@ -726,7 +742,7 @@ Per ogni compatibilità con il locus HLA-A
 Tempo d’attesa al mese a partire dall’iscrizione nella lista d’attesa
 e prima dell’inizio della dialisi
 
-1
+0,75
 
 Tempo d’attesa al mese a partire dall’iscrizione nella lista d’attesa
 e dopo l’inizio della dialisi
@@ -743,6 +759,11 @@ soltanto il criterio del tempo d’attesa.
 Per la determinazione della migliore compatibilità delle caratteristiche
 tissutali secondo l’articolo 19 capoverso 2 non si prende in considerazione il
 criterio del tempo d’attesa.
+
+18
+
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 3 nov. 2010, in vigore
+dal 1° dic. 2010 (RU 2010 5073).
 
 11
 
