@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20100801-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. August 2010)
+vom 25. November 1998 (Stand am 1. Dezember 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -2600,8 +2600,9 @@ Eidgenössische Kommission für nukleare Sicherheit
 60
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II
-Abs. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175). Siehe auch
-die UeB dieser Änd. hievor.
+Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor.
+Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 4961).
 
 41
 
@@ -2733,13 +2734,14 @@ Schlichtungskommission nach Gleichstellungsgesetz
 
 172.010.1
 
-Organisation der Bundesverwaltung
-
 Zuständiges
 Departement
 
+Organisation der Bundesverwaltung
+
 Ausserparlamentarische Kommission
 
+MWST-Konsultativgremium
 EJPD
 
 Eidgenössische Kommission für das Messwesen
@@ -2783,7 +2785,6 @@ UVEK
 Eidgenössische Arbeitszeitgesetzkommission
 Eidgenössische Kommission für Lufthygiene
 Eidgenössische Kommission für Lärmbekämpfung
-Fachkommission für die VOC-Lenkungsabgabe
 
 44
 
@@ -2796,6 +2797,7 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
 Nationale Plattform Naturgefahren
 VBS
