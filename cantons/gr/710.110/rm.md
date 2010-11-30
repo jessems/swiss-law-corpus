@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "rm"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/43580/rm"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/43585/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -58,13 +58,13 @@ per il 1. da schaner 2008
 7) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
 1. da schaner 2008
-1-1-2010
+1-1-2011
 
 1
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 Art.
 Regularitad e
@@ -117,10 +117,9 @@ Art. 7
 Il quint d'investiziun cuntegna quellas expensas che creeschan atgnas valurs impurtantas u valurs subvenziunadas impurtantas da la facultad administrativa e las entradas d'in onn chalendar destinadas per quest intent. En
 il resultat cumprova ella las investiziuns nettas.
 Art. 8
+1
 Expensas d'investiziun per investiziuns materialas fin 200 000 francs per
 unitad vegnan messas a quint al quint current.
-1
-
 1) versiun tenor CR dals 16 d'avrigl 2007; entrà en vigur il 1. da matg 2007
 2) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
@@ -129,9 +128,9 @@ unitad vegnan messas a quint al quint current.
 
 2
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 710.110
 
@@ -181,13 +180,13 @@ francs.
 1) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
 1. da schaner 2008
-1-1-2010
+1-1-2011
 
 3
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 Il departament da finanzas e vischnancas ha da procurar per in'administraziun segira ed uschè productiva sco pussaivel da la facultad finanziala
 sco er per l'acquisiziun dals meds finanzials necessaris.
 3
@@ -248,9 +247,9 @@ quint administrativ.
 
 4
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 710.110
 
@@ -296,7 +295,7 @@ da december 2005
 2) abolì tenor CR dals 16 d'avrigl 2007; entrà en vigur il 1. da matg 2007
 3) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
-1-1-2010
+1-1-2011
 
 5
 
@@ -313,7 +312,7 @@ retgav or da la
 TTPDP a la FS
 vias
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 Art. 19
 Las cumpetenzas dispositivas ed administrativas e las ulteriuras prescripziuns necessarias davart ils singuls fonds, davart ils singuls legats e davart
@@ -359,9 +358,9 @@ b) ina survista da las investiziuns previsiblas;
 
 6
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 c)
 d)
 e)
@@ -414,13 +413,13 @@ documents necessaris per examinar las expensas e las entradas.
 3) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
 1. da schaner 2008
-1-1-2010
+1-1-2011
 
 7
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 1)La missiva da preventiv vegn cumplettada cun il program annual ed en
 spezial cun las suandantas indicaziuns:
 a) 2)rapport explicativ al cussegl grond cun las propostas da la regenza
@@ -479,9 +478,9 @@ l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun admi
 
 8
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 Art.
 1
@@ -544,13 +543,13 @@ l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun admi
 6) versiun tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember
 2009
 7) DG 710.100
-1-1-2010
+1-1-2011
 
 9
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 4 1)
 Ils departaments decidan davart surpassaments da credits en il senn da
 l'artitgel 23 alinea 2 litera e da la lescha davart las finanzas e la surveglianza da las finanzas (defensiun cunter donns). La regenza sto vegnir
@@ -595,9 +594,9 @@ l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun admi
 
 10
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 710.110
 
@@ -644,13 +643,13 @@ Per expensas imprevisas pon els cuntegnair ina reserva averta da maximalmain 10 
 zas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
 en vigur il 1. da schaner 2009
 5) DG 710.100
-1-1-2010
+1-1-2011
 
 11
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 Sch'in project cuntegna tant expensas novas tenor il dretg da finanzas
 sco er expensas liadas, ston quellas vegnir eruidas e cumprovadas.
 4
@@ -703,9 +702,9 @@ ils 31 da december 2005
 
 12
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 710.110
 
@@ -750,13 +749,13 @@ l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun admi
 2009
 4) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 1. da schaner 2008
-1-1-2010
+1-1-2011
 
 13
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 das generalmain per il rendaquint da las finanzas publicas. Integradas ston
 vegnir spezialmain las suandantas indicaziuns:
 a) 1)in rapport explicativ al cussegl grond cun las propostas da la regenza respectivamain da la dretgira chantunala e da la dretgira administrativa da prender in conclus;
@@ -805,11 +804,13 @@ l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun admi
 
 14
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 710.110
+
+b)
 
 l'impurtanza da la fatschenta per las persunas obligadas da pajar
 taxas e lur interess a l'execuziun.
@@ -818,8 +819,6 @@ Per regla vegnan incassadas taxas pauschalas. Prestaziuns ed expensas
 spezialas pon vegnir messas a quint supplementarmain.
 4
 Tut las remuneraziuns da prestaziuns ston vegnir examinadas periodicamain sin fundament d'ina calculaziun dals custs e ston vegnir adattadas regularmain al svilup dals custs.
-
-b)
 
 Art. 39 1)
 Per incumbensas che dovran pauca lavur na vegnan incassadas naginas Exemziun
@@ -857,7 +856,7 @@ nistrativas dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 1. da schaner 2008
 3) DG 710.100
 
-1-1-2010
+1-1-2011
 
 15
 
@@ -870,17 +869,17 @@ pendentas
 Minimum da las
 contribuziuns
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 Art. 43 1)
 Ils posts da servetsch annunzian a l'administraziun da finanzas il stadi da
 las contribuziuns concedidas, liberadas e anc pendentas, mintgamai suenter la scadenza d'in onn chalendar. Per quest intent ston vegnir cumprovadas quellas contribuziuns che n'han betg pudì vegnir pajadas per mancanza dals credits chantunals tenor preventiv.
 Art. 44
+1
 Contribuziuns chantunalas vegnan pajadas mo, sch'ellas muntan per retschavidra u per retschavider, per sectur e per onn almain 500 francs.
 2
 Resalvadas restan contribuziuns cun obligaziun legala sco er contribuziuns da commembras e da commembers.
-1
-
 Art.
+
 Cumpetenzas
 
 1
@@ -931,9 +930,9 @@ en vigur il 1. da schaner 2009
 
 16
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 
 710.110
 
@@ -1001,13 +1000,13 @@ vigur il 1. da schaner 2009
 5) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 6) versiun tenor CR dals 1. da settember 2009; entrà en vigur il 1. da settember
 2009
-1-1-2010
+1-1-2011
 
 17
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
 finanzas e vischnancas per in'examinaziun preliminara avant ch'i vegn
 prendì il conclus. Exceptadas da quai èn fatschentas en il rom da la
 realisaziun ordinaria dal preventiv.
@@ -1021,8 +1020,9 @@ chantunalas
 Departaments,
 chanzlia chantunala
 
-Posts da
-servetsch
+Cunvegnas da
+program da la
+NGF
 
 Art. 48a 1)
 1
@@ -1046,13 +1046,11 @@ advocats e la cumissiun da notariat tutgan – areguard il credit – tar il
 champ da cumpetenza dal departament da giustia, segirezza e sanadad.
 4
 ...
-Art. 50
-Ils posts da servetsch:
-a) controlleschan currentamain il diever dals credits da preventiv e
-d'impegn concedids e procuran che quels vegnian observads;
-b) garanteschan il diever prescrit, spargnus ed economic da lur credits e
-da las valurs da facultad affidadas ad els;
-c) procuran per in sistem intern da controlla ch'è cunvegnent;
+Art. 49a 5)
+Per lur sectur d'incumbensas ed en enclegientscha cun il departament da
+finanzas e vischnancas pon ils departaments approvar midadas da
+cunvegnas da program vertentas cun la confederaziun, sche questas
+midadas èn en emprima lingia da natira tecnica e pon vegnir realisadas en
 1) integraziun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun
 
 e l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1054; entrà en vigur il 1. d'avrigl 2007
@@ -1061,23 +1059,32 @@ l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun admi
 3) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 1. da schaner 2008
 4) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+5) integraziun tenor CR dals 23 da november 2010; entrà en vigur il 1. da
+december 2010
 
 18
 
-1-1-2010
+1-1-2011
 
-Ordinaziun davart las finanzas (OFC)
-d)
-e)
-f)
-g)
+Ordinaziun davart las finanzas
 
 710.110
 
-fan controllas davart las contribuziuns concedidas e davart las obligaziuns eventualas existentas;
-fan in inventari davart valurs da facultad impurtantas;
-fan valair ils dretgs finanzials visavi terzas persunas;
-... 1)
+il rom dal preventiv e dal plan da finanzas senza avair consequenzas per
+las finanzas.
+Art. 50
+Posts da
+Ils posts da servetsch:
+servetsch
+a) controlleschan currentamain il diever dals credits da preventiv e
+d'impegn concedids e procuran che quels vegnian observads;
+b) garanteschan il diever prescrit, spargnus ed economic da lur credits e
+da las valurs da facultad affidadas ad els;
+c) procuran per in sistem intern da controlla ch'è cunvegnent;
+d) fan controllas davart las contribuziuns concedidas e davart las obligaziuns eventualas existentas;
+e) fan in inventari davart valurs da facultad impurtantas;
+f) fan valair ils dretgs finanzials visavi terzas persunas;
+g) ... 1)
 
 VII.
 
@@ -1107,12 +1114,6 @@ Sche l'expensa permessa oriundamain vegn surpassada per maximalmain
 las expensas supplementaras tenor ils alineas 2 fin 4. Uschiglio èn
 decisivs ils custs totals (incl. las expensas supplementaras) per las
 cumpetenzas d'expensas.
-Art. 52
-1
-Champ d'applicaLas cumpetenzas d'expensas valan per:
-ziun da las cuma) 3)surdar lavurs;
-petenzas d'expenb) cumprar bains e rauba sco er far diever da prestaziuns da terzas per- sas
-sunas;
 
 1) abolì tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
@@ -1121,29 +1122,34 @@ sunas;
 
 zas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
 en vigur il 1. da schaner 2009
-3) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
-1. da schaner 2008
-1-1-2010
+1-1-2011
 
 19
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
-
-c)
-d)
-e)
-f)
-2
-3
+Champ d'applicaziun da las cumpetenzas d'expensas
 
 Vendita da bains
 materials e locaziuns
 
-… 3)
-… 4)
+Ordinaziun davart las finanzas
 
+Art. 52
+1
+Las cumpetenzas d'expensas valan per:
+a) 1)surdar lavurs;
+b) cumprar bains e rauba sco er far diever da prestaziuns da terzas persunas;
+c) 2)concluder contracts da fittanza, da locaziun, da leasing e contracts
+d'assicuranza che chaschunan custs per il chantun;
+d) processar e far enclegientschas;
+e) conceder e desdir emprests da facultad administrativa;
+f) 3)acquistar participaziuns en la facultad administrativa e surpigliar
+obligaziuns eventualas.
+2
+… 4)
+3
+… 5)
 Art. 53
 Las cumpetenzas per la vendita da mobilias, da maschinas e da vehichels
 amortisads dal tuttafatg da la facultad administrativa e per la locaziun
@@ -1157,56 +1163,53 @@ Art.
 Renunzias ad
 entradas
 
-1)concluder contracts da fittanza, da locaziun, da leasing e contracts
-d'assicuranza che chaschunan custs per il chantun;
-processar e far enclegientschas;
-conceder e desdir emprests da facultad administrativa;
-2)acquistar participaziuns en la facultad administrativa e surpigliar
-obligaziuns eventualas.
-
 1
 
 54
 
-5)La renunzia ad entradas vala da princip sco expensa en il senn da
+6)La renunzia ad entradas vala da princip sco expensa en il senn da
 
 l'artitgel 9 alinea 1 da la lescha davart las finanzas e la surveglianza da las
-finanzas 6).
+finanzas 7).
 2
 Da requirir dabuns dastgan ins renunziar dal tuttafatg u parzialmain mo,
 sche:
-a) il pajament represchenta ina direzza insupportabla per las persunas
+1) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
+
+1. da schaner 2008
+2) versiun tenor l'art. 1 cifra 14 da l'ordinaziun davart la delegaziun da cumpeten-
+
+zas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
+en vigur il 1. da schaner 2009
+3) integrà tenor l'art. 1 cifra 14 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
+en vigur il 1. da schaner 2009
+4) abolì tenor l'art. 1 cifra 14 da l'ordinaziun davart la delegaziun da cumpetenzas
+da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà en
+vigur il 1. da schaner 2009
+5) abolì tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember 2009
+6) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
+1. da schaner 2008
+7) DG 710.100
+
+20
+
+1-1-2011
+
+Ordinaziun davart las finanzas
+
+710.110
+
+a)
+
+il pajament represchenta ina direzza insupportabla per las persunas
 obligadas da pajar;
 b) il post da servetsch cumpetent constatescha la nunincassabladad;
 c) l'attest da perdita po vegnir convertì en munaida.
 3
 Ils departaments pon conceder renunzias ad entradas fin 20 000 francs
 per unitad.
-
-1) versiun tenor l'art. 1 cifra 14 da l'ordinaziun davart la delegaziun da cumpeten-
-
-zas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
-en vigur il 1. da schaner 2009
-2) integrà tenor l'art. 1 cifra 14 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà
-en vigur il 1. da schaner 2009
-3) abolì tenor l'art. 1 cifra 14 da l'ordinaziun davart la delegaziun da cumpetenzas
-da la regenza als departaments ed als posts da servetsch, DG 170.340; entrà en
-vigur il 1. da schaner 2009
-4) abolì tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember 2009
-5) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
-1. da schaner 2008
-6) DG 710.100
-
-20
-
-1-1-2010
-
-Ordinaziun davart las finanzas (OFC)
-
 Art.
 1
-
-710.110
 
 55
 
@@ -1240,15 +1243,10 @@ Sche la cumpetenza d'expensas è vegnida delegada tras ina instanza surordinada 
 departament), pon las persunas cun dretg da far expensas dal post da servetsch cumpetent generar tut ils pajaments respectivs.
 3 4)
 Las scheffas ed ils schefs dals departaments sco er las secretarias ed ils
-secretaris dals departaments, las presidentas ed ils presidents da las dretgiras, lur substitutas e lur substituts sco er la direcziun da la chanzlia han il
-dretg da far expensas er per tut ils posts da servetsch e per tut ils champs
-specifics ch'èn suttamess ad ellas ed ad els.
-4
-Tgi che vegn favurisà tras in'expensa u tgi che ha ordinà sulet la prestaziun correspundenta, n'ha en quest cas betg il dretg da far l'expensa.
-5 5)
-Il num e la funcziun da las persunas cun dretg da far expensas ston
-vegnir communitgads a l'administraziun da finanzas cun l'agiunta dals
-exempels da lur suttascripziuns.
+ils secretaris dals departaments, las presidentas ed ils presidents da las
+dretgiras, lur substitutas e lur substituts sco er la direcziun da la chanzlia
+han il dretg da far expensas er per tut ils posts da servetsch e per tut ils
+champs specifics ch'èn suttamess ad ellas ed ad els.
 
 1) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
@@ -1258,16 +1256,19 @@ exempels da lur suttascripziuns.
 4) versiun tenor CR dals 22 da schaner 2008; mess en vigur retroactivamain per il
 
 1. da schaner 2008
-5) versiun tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember
-
-2009
-1-1-2010
+1-1-2011
 
 21
 
 710.110
 
-Ordinaziun davart las finanzas (OFC)
+Ordinaziun davart las finanzas
+4
+Tgi che vegn favurisà tras in'expensa u tgi che ha ordinà sulet la prestaziun correspundenta, n'ha en quest cas betg il dretg da far l'expensa.
+5 1)
+Il num e la funcziun da las persunas cun dretg da far expensas ston
+vegnir communitgads a l'administraziun da finanzas cun l'agiunta dals
+exempels da lur suttascripziuns.
 
 VIII. Cudeschaziuns e pajaments
 Execuziun da
@@ -1290,7 +1291,7 @@ expensas.
 Mintga mussament d'ina expensa sto cuntegnair, ultra da la conferma da
 la correctadad materiala ed aritmetica, la suttascripziun d'ina persuna che
 ha il dretg da far expensas.
-3 1)
+3 2)
 Mussaments d'entradas basegnan la suttascripziun d'ina persuna cun
 dretg da far expensas. En cas spezials po la direcziun dal post da
 servetsch delegar en scrit quest dretg da suttascriver. Ils exempels
@@ -1308,30 +1309,30 @@ Art. 59
 Ils documents da la contabilitad ston vegnir tegnids en salv uschè ditg sco
 ch'els ston star a disposiziun sco meds da cumprova per constatar relaziuns da debit e da pretensiun, almain però durant 10 onns.
 
+1) versiun tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember
+
+2009
+2) versiun tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember
+
+2009
+
+22
+
+1-1-2011
+
+Ordinaziun davart las finanzas
+
 IX.
-Aboliziun da
-relaschs
+
+710.110
 
 Disposiziuns finalas
 
 Art. 60
-Cun l'entrada en vigur da questa ordinaziun vegnan abolidas las disposiziuns executivas tar la lescha davart las finanzas dals 8 da december
-1998 2).
-
-1) versiun tenor CR dal 1. da settember 2009; entrà en vigur il 1. da settember
-
-2009
-2) CUL 1998, 4409 e midadas tenor il register da la CUL
-
-22
-
-1-1-2010
-
-Ordinaziun davart las finanzas (OFC)
-
-710.110
-
-Art. 60a 1)
+Cun l'entrada en vigur da questa ordinaziun vegnan abolidas las disposi- Aboliziun da
+ziuns executivas tar la lescha davart las finanzas dals 8 da december relaschs
+1998 1).
+Art. 60a 2)
 La nova gestiun publica vegn introducida en etappas. Fin a la midada Disposiziuns
 resta en vigur per ils posts da servetsch pertutgads l'ordinaziun tar la le- transitoricas
 scha davart las finanzas dals 14 da december 2004. Percunter èn valaivlas
@@ -1341,8 +1342,9 @@ Questa ordinaziun entra en vigur il 1. da schaner 2005.
 
 Entrada en vigur
 
-1) integraziun tenor CR dals 16 d'avrigl 2007; entrà en vigur il 1. da matg 2007
+1) CUL 1998, 4409 e midadas tenor il register da la CUL
+2) integraziun tenor CR dals 16 d'avrigl 2007; entrà en vigur il 1. da matg 2007
 
-1-1-2010
+1-1-2011
 
 23

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/43580/it"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/43585/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ gen. 2008
 7) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
-1.1.2010
+1.1.2011
 
 1
 
@@ -116,8 +116,8 @@ La gestione contabile si basa sul modello contabile armonizzato (MCA)
 raccomandato dalla Conferenza dei direttori cantonali delle finanze.
 2 3)
 Il conto amministrativo è strutturato in linea di principio per istituzioni
-(Dipartimenti e servizi) e per gruppi di prodotti. Esso è completato da una
-strutturazione per tipi (gruppi specifici).
+istituzioni (Dipartimenti e servizi) e per gruppi di prodotti. Esso è
+completato da una strutturazione per tipi (gruppi specifici).
 Art. 6
 Il conto di gestione corrente contiene tutti i costi e i ricavi risultanti o
 effettivamente dovuti nel corso di un anno civile.
@@ -125,10 +125,9 @@ Art. 7
 Il conto degli investimenti contiene le uscite che creano cospicui valori
 propri o sovvenzionati dei beni amministrativi e le entrate di un anno civile destinate a tale scopo. Il risultato indica gli investimenti netti.
 Art. 8
+1
 Le spese di investimento per immobilizzazioni materiali fino a 200'000
 franchi per unità sono addebitate al conto di gestione corrente.
-1
-
 1) Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
 2) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
@@ -137,7 +136,7 @@ franchi per unità sono addebitate al conto di gestione corrente.
 
 2
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -186,7 +185,7 @@ capitali e sull'alienazione di immobilizzazioni finanziarie, nonché sulla
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
-1.1.2010
+1.1.2011
 
 3
 
@@ -253,7 +252,7 @@ contabile.
 
 4
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -311,7 +310,7 @@ Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto 
 2) Abrogazione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
 3) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
-1.1.2010
+1.1.2011
 
 5
 
@@ -374,7 +373,7 @@ provvedimenti precauzionali da adottare.
 
 6
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -422,7 +421,7 @@ particolare dai seguenti dati:
 2008
 4) Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
 
-1.1.2010
+1.1.2011
 
 7
 
@@ -485,7 +484,7 @@ AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 8
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -546,7 +545,7 @@ AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 6) CSC 710.100
 7) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-1.1.2010
+1.1.2011
 
 9
 
@@ -587,8 +586,7 @@ crediti
 
 Art. 29 5)
 Ai sensi dell'articolo 23 capoverso 2 lettera i della legge della legge sulla
-gestione e sulla vigilanza finanziaria 6) i servizi possono procedere a
-trasferimenti di crediti tra i loro preventivi globali. Trasferimenti importanti devono essere commentati nel rapporto di gestione. Hanno la prece
+
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
@@ -602,24 +600,25 @@ AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 4) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 5) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-6) CSC 710.100
 
 10
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
 710.110
 
+gestione e sulla vigilanza finanziaria 1) i servizi possono procedere a
+trasferimenti di crediti tra i loro preventivi globali. Trasferimenti importanti devono essere commentati nel rapporto di gestione. Hanno la prece
 denza limitazioni relative a trasferimenti di crediti per il personale conformemente all'articolo 28.
-Art. 29a 1)
+Art. 29a 2)
 I ricavi supplementari possono essere utilizzati soltanto nella misura in Utilizzo di entrate
 supplementari
 cui sono necessari per il raggiungimento degli effetti e obiettivi fissati.
-Art. 30 2)
+Art. 30 3)
 Ai sensi dell'articolo 23 capoverso 2 lettera i della legge della legge sulla Trasferimenti di
-per costrugestione e sulla vigilanza finanziaria 3) i trasferimenti all'interno dei crediti
+per costrugestione e sulla vigilanza finanziaria 4) i trasferimenti all'interno dei crediti
 zione di strade
 crediti d'investimento per lo sviluppo di strade nazionali, cantonali e
 strade di collegamento (gruppo di conto 501) possono venire autorizzati,
@@ -628,6 +627,7 @@ tecnico per un importo fino a 100 000 franchi per caso, dal Dipartimento
 per un importo fino a 600 000 franchi per caso e dal Governo per un
 importo superiore a 600 000 franchi.
 Art. 31
+1
 I crediti d'impegno sono autorizzati quali crediti d'oggetto o crediti qua- Crediti d'impegno
 1. Tipi
 dro.
@@ -635,8 +635,6 @@ dro.
 Il credito d'oggetto è un credito d'impegno per un singolo progetto.
 3
 Il credito quadro è un credito d'impegno per un programma con più progetti.
-1
-
 Art. 32
 1
 Il credito d'impegno comprende tutti i costi diretti registrati nella 2. Elementi dei
@@ -648,29 +646,31 @@ massimo il 10 percento della somma di credito.
 3
 Se un progetto contiene dal punto di vista del diritto finanziario sia spese
 nuove che vincolate, esse devono essere determinate e dichiarate.
-4
-I costi devono venire calcolati secondo lo stato dei prezzi più attuale.
-Qualora si debba tenere conto di un futuro rincaro, il credito d'impegno
-deve essere provvisto di una clausola sul prezzo.
-5
-Il presunto momento del verificarsi dei costi deve essere indicato nella
-richiesta.
-1) Introduzione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
-2) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
+
+1) CSC 710.100
+2) Introduzione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
+3) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
 
 ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
-3) CSC 710.100
+4) CSC 710.100
 
-1.1.2010
+1.1.2011
 
 11
 
 710.110
 
 Ordinanza sulla gestione finanziaria
+I costi devono venire calcolati secondo lo stato dei prezzi più attuale.
+Qualora si debba tenere conto di un futuro rincaro, il credito d'impegno
+deve essere provvisto di una clausola sul prezzo.
+5
+Il presunto momento del verificarsi dei costi deve essere indicato nella
+richiesta.
 6
 Nel conto amministrativo deve essere tenuto per quanto possibile un
 conto separato per ogni credito d'impegno.
+4
 
 3. Procedura
 
@@ -709,34 +709,30 @@ Art. 35
 1
 Per spese supplementari dovute al rincaro e alla legislazione non è
 necessario un credito aggiuntivo.
-2 3)
-I Dipartimenti sottopongono al Governo le domande di credito aggiuntivo. Il Governo trasmette per approvazione al Gran Consiglio, su riserva
 1) Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic.
 
 2005
 2) Introduzione giusta DG del 18 apr. 2006; posta in vigore retroattivamente al 31
 
 dic. 2005
-giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
-ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
-AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
-
-3) Testo
 
 12
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
 710.110
 
+1)I Dipartimenti sottopongono al Governo le domande di credito aggiuntivo. Il Governo trasmette per approvazione al Gran Consiglio, su riserva
 di un'eventuale votazione popolare, le richieste di credito aggiuntivo
 decretate.
-3 1)
+3 2)
 I crediti aggiuntivi devono essere richiesti al Gran Consiglio con un
 messaggio speciale, nella misura in cui sia anche stato richiesto con un
 messaggio speciale il relativo credito d'impegno.
+2
+
 Art. 36
 Un credito d'impegno deve essere conteggiato, non appena il progetto è 6. Conteggio
 stato realizzato e sono stati definitivamente garantiti e stabiliti eventuali
@@ -748,7 +744,7 @@ l'accantonamento devono essere compensate tramite il conto amministrativo. Gli a
 3
 Per il corretto allestimento del conteggio è responsabile il servizio che
 ha sviluppato il progetto.
-4 2)
+4 3)
 Il Dipartimento competente approva i conteggi d'intesa con il Dipartimento delle finanze e dei comuni. Fanno eccezione i conteggi che sono
 stati approvati dalla Confederazione. Questi devono essere approvati dal
 Dipartimento delle finanze e dei comuni.
@@ -758,12 +754,10 @@ Art. 37
 Il rapporto sul consuntivo si compone del conto amministrativo, del Consuntivo
 conto delle giacenze, del conto di finanziamento e del conto del flusso di
 fondi.
-2 3)
+2 4)
 Esso deve essere completato da un allegato che fornisca informazioni
 più dettagliate sulla situazione patrimoniale, finanziaria e di reddito del
 Cantone. Dal punto di vista contenutistico esso si basa sulle norme
-generalmente riconosciute sulla stesura del rendiconto delle gestioni
-finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
 1
 
 1) Testo
@@ -771,18 +765,23 @@ finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
 giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
 ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
 AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
-2) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
+2) Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
+ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
+AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
+3) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
 ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
-3) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
+4) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-1.1.2010
+1.1.2011
 
 13
 
 710.110
 
 Ordinanza sulla gestione finanziaria
-1)un rapporto esplicativo con le proposte di decisione del Governo
+generalmente riconosciute sulla stesura del rendiconto delle gestioni
+finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
+a) 1)un rapporto esplicativo con le proposte di decisione del Governo
 rispettivamente del Tribunale cantonale e del Tribunale amministrativo a destinazione del Gran Consiglio;
 b) 2)il confronto con il preventivo e il conto dell'anno precedente, nonché la motivazione per divergenze sostanziali rispetto al preventivo;
 c) la strutturazione funzionale delle spese;
@@ -800,8 +799,6 @@ sull'esistenza di finanziamenti speciali.
 3
 L'Amministrazione delle finanze coordina dal profilo temporale e materiale i lavori per la chiusura del consuntivo ed emana le istruzioni
 necessarie.
-
-a)
 
 IV.
 Principi per il
@@ -822,7 +819,6 @@ interesse per l'operazione.
 3
 Vengono di regola riscosse tasse forfettarie. Possono venire anche
 fatturate prestazioni e spese particolari.
-
 1) Testo
 
 giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
@@ -835,7 +831,7 @@ AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
 14
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -876,10 +872,10 @@ I servizi comunicano alla fine di ogni anno civile all'Amministrazione Impegni c
 Devono essere dichiarati in particolare gli importi che non hanno potuto
 essere versati a causa dell'assenza di crediti di preventivo cantonali.
 Art. 44
+1
 I sussidi cantonali vengono versati unicamente se ammontano almeno a Importo minimo
 dei sussidi
 500 franchi per beneficiario, settore e anno.
-1
 
 1) Testo
 
@@ -890,7 +886,7 @@ amministrative del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 3) CSC 710.100
 4) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-1.1.2010
+1.1.2011
 
 15
 
@@ -977,7 +973,7 @@ ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 16
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -1028,7 +1024,7 @@ Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 4) Introduzione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
 di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
 AGS 2007, FUC 1054; entrata in vigore il 1° apr. 2007
-1.1.2010
+1.1.2011
 
 17
 
@@ -1037,6 +1033,9 @@ AGS 2007, FUC 1054; entrata in vigore il 1° apr. 2007
 Dipartimenti,
 Cancelleria dello
 Stato
+
+Accordi di
+programma NPC
 
 Servizi
 
@@ -1055,6 +1054,10 @@ rientrano, per quanto riguarda i crediti, nella sfera di competenze del
 Dipartimento di giustizia, polizia e sanità.
 4
 ...
+Art. 49a 4)
+Nel loro settore di competenza, i dipartimenti, in accordo con il Dipartimento delle finanze e dei comuni, possono approvare modifiche ad accordi di programma in corso con la Confederazione, se queste modifiche
+sono prevalentemente di natura tecnica e se possono venire attuate senza
+incidere sulle finanze nei limiti del preventivo e del piano finanziario.
 Art. 50
 I servizi:
 a) controllano costantemente l'utilizzo dei crediti di preventivo e
@@ -1065,18 +1068,7 @@ c) provvedono ad un sistema di controllo interno opportuno;
 d) effettuano controlli sui sussidi garantiti e sugli impegni eventuali esistenti;
 e) tengono un inventario sui valori patrimoniali importanti;
 f) fanno valere i diritti finanziari nei confronti di terzi;
-g) ... 4)
-
-VII.
-Delega di competenze di spesa
-
-Competenze di spesa e di entrata
-
-Art. 51
-1
-La competenza di spesa prevede il diritto di utilizzare crediti di preventivo approvati. Essa spetta al Governo, nella misura in cui non venga
-delegata.
-
+g) ... 5)
 1) Testo
 
 e nuova numerazione dei capoversi 2 e 3, nonché abrogazione del
@@ -1086,20 +1078,29 @@ AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 2) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
 3) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
-4) Abrogazione giusta DG del 22 gen. 2008; posta in vigore retroattivamente al 1°
+4) Introduzione giusta DG del 23 novembre 2010; entrata in vigore il 1° dicembre
+2010
+5) Abrogazione giusta DG del 22 gen. 2008; posta in vigore retroattivamente al 1°
 gen. 2008
 
 18
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
+VII.
+
 710.110
 
+Competenze di spesa e di entrata
+
+Art. 51
+1
+La competenza di spesa prevede il diritto di utilizzare crediti di preven- Delega di competivo approvati. Essa spetta al Governo, nella misura in cui non venga tenze di spesa
+delegata.
 2 1)
 I Dipartimenti decidono spese uniche (impegni o pagamenti) fino a
-
 300 000 franchi per unità. Essi possono contrarre impegni ricorrenti fino a
 100 000 franchi per unità e anno. I Dipartimenti possono decidere spese
 per tutela da danni senza limiti di importo.
@@ -1125,17 +1126,12 @@ d) la conduzione di processi e la conclusione di transazioni;
 e) la concessione e la revoca di prestiti dei beni amministrativi;
 f) 3)l'acquisto di partecipazioni nei beni amministrativi e l'assunzione
 di impegni individuali.
+4)
 2
-… 4)
+…
 3
 In tutti gli altri casi i servizi dispongono illimitatamente dei crediti di
 preventivo approvati.
-Art. 53
-1
-Le competenze per la vendita di beni mobili, macchinari e veicoli Vendita di beni
-e locacompletamente ammortizzati dei beni amministrativi e la locazione di materiali
-zioni
-immobili si conformano per analogia all'articolo 51 capoversi 3 e 4 (delega di competenze di spesa).
 1) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
 
 ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
@@ -1149,19 +1145,26 @@ Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 4) Abrogazione giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del
 Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 1° gennaio 2009
-1.1.2010
+1.1.2011
 
 19
 
 710.110
 
+Vendita di beni
+materiali e locazioni
+
 Ordinanza sulla gestione finanziaria
 
+Art. 53
+1
+Le competenze per la vendita di beni mobili, macchinari e veicoli
+completamente ammortizzati dei beni amministrativi e la locazione di
+immobili si conformano per analogia all'articolo 51 capoversi 3 e 4 (delega di competenze di spesa).
 2
-
 La vendita o la locazione deve avvenire a condizioni di mercato.
-
 Art.
+
 Rinunce ad
 entrate
 
@@ -1215,12 +1218,7 @@ diritto di autorizzare spese
 
 zare spese ai capiservizio e ai loro vice per la loro sezione specifica. Nei
 servizi più grandi questa competenza può essere concessa, previa
-approvazione del Dipartimento delle finanze e dei comuni, anche ad altri
-collaboratori.
-2
-Nel caso in cui la competenza di spesa sia stata delegata da un'istanza
-superiore in una forma particolare (decreto governativo, decisione dipartimentale), le persone del servizio competente aventi diritto di autorizzare
-spese possono provvedere a tutti i relativi pagamenti.
+
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
@@ -1233,12 +1231,19 @@ spese possono provvedere a tutti i relativi pagamenti.
 
 20
 
-1.1.2010
+1.1.2011
 
 Ordinanza sulla gestione finanziaria
 
 710.110
 
+approvazione del Dipartimento delle finanze e dei comuni, anche ad altri
+collaboratori.
+2
+Nel caso in cui la competenza di spesa sia stata delegata da un'istanza
+superiore in una forma particolare (decreto governativo, decisione dipartimentale), le persone del servizio competente aventi diritto di autorizzare
+spese possono provvedere a tutti i relativi pagamenti.
+3
 I direttori dei Dipartimenti e i segretari di concetto, i presidenti dei
 Tribunali e i loro vice, nonché la direzione della Cancelleria hanno inoltre
 il diritto di autorizzare spese anche per tutti i servizi e le sezioni
@@ -1250,7 +1255,6 @@ prestazione, non ha in questo caso il diritto di autorizzare la spesa.
 Il nome e la funzione delle persone aventi diritto di autorizzare spese
 devono essere resi noti al Controllo delle finanze allegando un campione
 della loro firma.
-3
 
 VIII. Registrazioni contabili e pagamenti
 Art. 57
@@ -1276,20 +1280,22 @@ Pagamenti parziali possono essere effettuati nella misura in cui le prestazioni 
 complessive prevedibili del Cantone.
 1
 
-Art. 59
-I documenti contabili devono essere conservati fintanto che devono essere Obbligo di condisponibili in qualità di mezzi di prova e per la determinazione dei rap- servazione
-porti di debito e di credito, tuttavia almeno per 10 anni.
-
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
-1.1.2010
+1.1.2011
 
 21
 
 710.110
 
 Ordinanza sulla gestione finanziaria
+
+Obbligo di conservazione
+
+Art. 59
+I documenti contabili devono essere conservati fintanto che devono essere
+disponibili in qualità di mezzi di prova e per la determinazione dei rapporti di debito e di credito, tuttavia almeno per 10 anni.
 
 IX.
 Abrogazione di
@@ -1319,4 +1325,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 22
 
-1.1.2010
+1.1.2011
