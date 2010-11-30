@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/48049/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/48051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -318,12 +318,10 @@ La procédure d'opposition ne s'applique pas.
 
 Le recours n'a pas d'effet suspensif, à moins que la décision ne le prévoie
 ou que l'autorité de recours n'en décide autrement, d'office ou sur requête.
-
 4
 
 Si une partie le requiert, l'autorité de recours peut en tout temps retirer l'effet
 suspensif accordé ou prendre d'autres mesures provisionnelles.
-
 III. Renvoi
 
 Art. 20c45) Au surplus, la procédure est régie par le Code de procédure
@@ -412,7 +410,6 @@ Il ne peut être mis ni émoluments ni débours à la charge des parties.
 
 Pour le surplus, la procédure est réglée par les dispositions du Code de
 procédure administrative.
-
 II. Son
 rétablissement
 
@@ -460,12 +457,10 @@ Plusieurs communes peuvent, avec l'assentiment du Département de la
 tutélaire ordinaire
 
 Justice, se réunir en un arrondissement de tutelle.
-
 3
 
 Les règlements y relatifs sont soumis à l'approbation du Département de la
 Justice.
-
 2. Autorités
 tutélaires
 bourgeoises
@@ -542,7 +537,6 @@ Il ne peut être mis ni émoluments ni débours à la charge des parties.
 
 Pour le surplus, la procédure est réglée par les dispositions du Code de
 procédure civile.
-
 2. Interdiction
 volontaire
 
@@ -551,9 +545,8 @@ cause légale établie (art. 372 CC), le juge civil prononce l'interdiction apr�
 avoir entendu l'autorité tutélaire.
 2
 
-La procédure est sommaire et il ne peut être mis ni émoluments ni débours à
-la charge de la personne à interdire.
-
+La procédure est sommaire et il ne peut être mis ni émoluments ni débours
+à la charge de la personne à interdire.
 3. Publication
 
 Art. 34 Le Département de la Justice pourvoit à l'exécution du jugement
@@ -613,22 +606,25 @@ semblables
 Placement des
 deniers
 
+Art. 40 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix,
+documents importants et autres choses semblables du pupille et les déposera
+en lieu sûr.
+
 VI. Rapport sur
 la personne du
 pupille
 
-Art. 40 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix,
-documents importants et autres choses semblables du pupille et les déposera
-en lieu sûr.
+Art. 41 1 Le tuteur est tenu de faire rapport au moins tous les deux ans à
+l'autorité tutélaire sur la personne du pupille et sur le lieu de sa résidence, en
+particulier, s'il est mineur, sur son développement corporel et intellectuel et
+sur sa formation professionnelle.
+
 2
 
 L'argent comptant sera placé à la Banque cantonale ou dans toute autre
 maison de banque désignée par l'autorité tutélaire sous sa propre
 responsabilité (art. 426 CC).
-Art. 41 1 Le tuteur est tenu de faire rapport au moins tous les deux ans à
-l'autorité tutélaire sur la personne du pupille et sur le lieu de sa résidence, en
-particulier, s'il est mineur, sur son développement corporel et intellectuel et
-sur sa formation professionnelle.
+
 2
 
 VII. Comptes de
@@ -650,8 +646,8 @@ Chaque opération sera justifiée par toutes pièces voulues. L'état de la
 fortune du pupille sera indiqué à la fin du compte, lequel sera signé du tuteur.
 4
 
-La reddition des comptes se fera au plus tard dans les deux mois après la fin
-de la période comptable.
+La reddition des comptes se fera au plus tard dans les deux mois après la
+fin de la période comptable.
 2. Mesures en
 cas de
 négligence du
@@ -682,7 +678,6 @@ compte.
 
 Les héritiers du pupille ont le droit de prendre connaissance des comptes
 présentés par le tuteur.
-
 4. Examen et
 approbation
 a) Par l'autorité
@@ -712,12 +707,10 @@ et le pupille (art. 44 LiCC).
 Il examine le compte de la manière prescrite à l'article précédent, confirme
 ou rectifie les constatations de l'autorité tutélaire et fixe, en arrêtant le compte,
 le reliquat dû par le tuteur au pupille ou par celui-ci au tuteur.
-
 3
 
 L'apurement sera transcrit dans le compte et communiqué à l'autorité
 tutélaire, ainsi qu'au pupille si c'est possible.
-
 5. Recours
 
 Art. 47 L'autorité tutélaire, le tuteur et le pupille peuvent recourir contre
@@ -737,7 +730,6 @@ Le dernier compte reste en mains du tuteur jusqu'à la reddition suivante.
 
 Les comptes de clôture de tutelle doivent être remis au Département de la
 Justice dans les trois mois de l'apurement.
-
 4
 
 Le secrétaire de l'autorité tutélaire tient un registre où sont transcrits tous les
@@ -841,7 +833,6 @@ conformément aux articles 16 et 17.
 
 Lorsqu'un inventaire est ordonné, les sommations sont faites par le notaire
 chargé de le dresser.
-
 lV. Testaments
 1. Annonce au
 registre central
@@ -862,9 +853,8 @@ reçu en dépôt un testament ou, à défaut, celui proposé par les héritiers.
 désignation du notaire est définitive.
 2
 
-Le notaire avise les exécuteurs testamentaires du mandat que leur a conféré
-le défunt (art. 517, al. 2 CC).
-
+Le notaire avise les exécuteurs testamentaires du mandat que leur a
+conféré le défunt (art. 517, al. 2 CC).
 3. Garde39)
 
 Art. 56 1 Les testaments restent après leur ouverture en la garde du notaire
@@ -967,14 +957,12 @@ surveillance de l'Etat.
 Si cet usage et cette exploitation portent atteinte à l'intérêt public, en
 particulier au service des digues, le Département de l'Environnement et de
 l'Equipement peut les interdire.
-
 3
 
 Le Département de l'Environnement et de l'Equipement peut concéder
 exclusivement aux associations de digues l'exploitation du lit des lacs et
 rivières, ou l'assujettir au paiement d'un droit, si elle a une importance
 considérable.
-
 III. Territoires en
 mouvement
 permanent
@@ -987,12 +975,10 @@ permanent.
 Les géomètres d'arrondissement et les géomètres chargés de la mise au
 courant des plans cadastraux sont tenus de signaler les territoires en
 mouvement permanent au Service de l'aménagement du territoire.
-
 3
 
 Avant de requérir la mention, le Service de l'aménagement du territoire invite
 les propriétaires intéressés à se déterminer au sujet de la mention envisagée.
-
 4
 
 En cas de contestation de la part des propriétaires, le Service de
@@ -1015,7 +1001,6 @@ ou presque contigu.
 Si la manière de construire en ordre contigu est admise, mais non prescrite,
 le propriétaire foncier qui ne pose pas les murs extérieurs latéraux à la limite
 est tenu d'observer une distance à la limite de 6 m.
-
 3
 
 Si, en vertu de la législation antérieure, un bâtiment voisin avec mur
@@ -1112,12 +1097,10 @@ ou de talus.
 L'inclinaison maximale des talus sera de 45° (100 %). Dans les terrains
 abrupts demeure réservée une inclinaison plus forte des talus qui se sont
 formés naturellement ou ont été suffisamment consolidés.
-
 3
 
 Le mur de soutènement peut être placé à la limite. S'il sert au remblai, il ne
 doit pas dépasser de plus de 1,20 m le sol naturel le plus élevé.
-
 b) Propriété
 
 Art. 72 1 Le mur de soutènement placé sur la limite est considéré comme
@@ -1142,7 +1125,6 @@ Les clôtures plus hautes seront éloignées de la limite d'une distance
 Pour les haies à feuillage persistant, les distances à observer sont
 augmentées de 50 cm et comptées jusqu'au milieu de l'endroit où se trouve la
 plantation.
-
 9. Arbres et
 buissons
 
@@ -1163,8 +1145,8 @@ hauteur de 3 m;
 que pour les buissons à baies et les vignes.
 2
 
-Ces distances seront observées aussi pour les arbres et buissons sauvages.
-
+Ces distances seront observées aussi pour les arbres et buissons
+sauvages.
 3
 
 Pour les prétentions tendant à supprimer les plantations trop proches, le
@@ -1247,7 +1229,6 @@ comme aussi en ce qui touche les fossés, haies, murs et autres clôtures.
 Les dispositions y relatives seront réunies et précisées dans un décret du
 Parlement. Les droits qui en découlent ne seront pas inscrits au registre
 foncier.
-
 D. Restrictions
 de droit public
 I. Antiquités,
@@ -1265,7 +1246,6 @@ En tant et pour aussi longtemps que le Gouvernement ne fait pas usage de
 cette faculté, les communes pourront l'exercer à sa place. Les ordonnances
 qu'elles rendront à cette fin seront soumises à l'approbation du
 Gouvernement.
-
 3
 
 L'Etat et les communes peuvent protéger et rendre accessibles par voie
@@ -1369,7 +1349,6 @@ des particuliers pour des travaux liés à un bien-fonds.21)
 L'hypothèque légale pour les créances mentionnées à l'alinéa 1 prend rang
 avant tous les droits de gage conventionnels, dans l'ordre préférentiel décrit
 ci-devant.
-
 III. Cédules
 hypothécaires et
 lettres de rentes
@@ -1385,23 +1364,24 @@ Estimation
 officielle
 
 Art. 91 1 L'estimation officielle qui doit avoir lieu pour la constitution d'une
-lettre de rente sera faite :
-1. par une commission cantonale d'estimation de cinq membres lorsqu'il
+lettre de rente est faite :
+1.50) par une commission cantonale d'estimation de cinq membres lorsqu'il
 s'agit de déterminer la valeur de rendement d'un immeuble rural ou la
-valeur du terrain d'un immeuble urbain; quatre membres sont nommés par
-le Gouvernement; le teneur du registre de l'impôt foncier de la commune
-où est sis l'immeuble est membre d'office; la durée des fonctions est de
-quatre ans; les suppléants seront désignés de la même façon;
-2. par les commissions d'estimation de l'Etablissement cantonal d'assurance
-immobilière lorsqu'il s'agit de déterminer la valeur de construction d'un
-bâtiment.
+valeur du terrain d'un immeuble urbain; quatre membres sont nommés
+par le Gouvernement; le teneur du registre de l'impôt foncier de la
+commune où est sis l'immeuble est membre d'office; la durée des
+fonctions correspond à la législature; les suppléants sont désignés de la
+même façon;
+2.
+par les commissions d'estimation de l'Etablissement cantonal
+d'assurance immobilière lorsqu'il s'agit de déterminer la valeur de
+construction d'un bâtiment.
 2
 
 Le Gouvernement édicte les ordonnances et instructions nécessaires pour
 organiser ces commissions et pour régler le mode de procéder aux
 estimations officielles et de les contrôler; il fixe en outre les émoluments à
 payer pour lesdites estimations, sous réserve de la loi sur les émoluments24).
-
 3
 
 Le créancier peut aussi demander l'estimation officielle quand il s'agit de la
@@ -1500,7 +1480,6 @@ Justice26). La procédure d'opposition est exclue.
 
 Les décisions du Département de la Justice sont sujettes à recours à la
 Chambre administrative du Tribunal cantonal.
-
 3. Statut du
 personnel
 
@@ -1585,6 +1564,7 @@ juge administratif si de justes motifs l'exigent.
 
 Les ventes aux enchères ont lieu par le ministère d'un notaire du Canton qui
 en dressera procès-verbal; la criée est faite par :
+
 a) un agent de poursuites du district ou, à défaut, d'un autre district, s'il s'agit
 d'immeubles;
 b) un agent de poursuites ou une personne qualifiée proposée par le
@@ -1660,7 +1640,6 @@ impose.
 
 Il est compétent pour infliger des amendes d'ordre aux contrevenants,
 conformément à l'article 943 du Code des obligations.
-
 3. Surveillance,
 recours
 
@@ -1745,7 +1724,6 @@ propriété et d'usufruit grevant les arbres situés sur le fonds d'un tiers31).
 
 Le droit de vaine pâture et de parcours sera aboli dès que la moitié des
 propriétaires fonciers le demanderont.
-
 B. Gages
 immobiliers
 I. Assimilation
@@ -1983,6 +1961,9 @@ RS 311.0
 49)
 Nouvelle teneur selon le ch. I de la loi du 28 octobre 2009, en vigueur depuis le 1er janvier
 2010
+50)
+Nouvelle teneur selon le ch. XVI de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 
 31
 
