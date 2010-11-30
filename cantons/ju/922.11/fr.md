@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "922.11"
 title: "Loi sur la chasse et la protection de la faune sauvage"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/48930/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/48932/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9237"
 format: "pdf"
 ---
@@ -143,9 +143,9 @@ Art. 8 1 Le Gouvernement désigne une commission de la faune, présidée
 par le chef du Département.
 2
 
-Elle est désignée pour quatre ans et composée de huit représentants de
-la chasse, de l'économie forestière, de l'agriculture et de la protection de la
-nature, chasseurs et non-chasseurs y figurant à parité.
+Elle est désignée pour la législature et composée de huit représentants
+de la chasse, de l'économie forestière, de l'agriculture et de la protection
+de la nature, chasseurs et non-chasseurs y figurant à parité.11)
 3
 
 Le Gouvernement fixe par voie d'ordonnance l'organisation et le cahier
@@ -1100,7 +1100,15 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1e
 10)
 Nouvelle teneur selon l'article 60, alinéa 1, de la loi du 28 octobre 2009 sur la pêche,
 en vigueur depuis le 1er février 2010 (RSJU 923.11)
+11)
+Nouvelle teneur selon le ch. XXVIII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
+2010
 
 2)
 
 19
+
+922.11
+
+20
