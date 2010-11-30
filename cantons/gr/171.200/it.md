@@ -1,0 +1,482 @@
+---
+jurisdiction: "GR"
+number: "171.200"
+title: "Gesetz über die Einwohnerregister"
+lang: "it"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/52027/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9817"
+format: "pdf"
+---
+
+171.200
+
+Legge sui registri degli abitanti (LRAb)
+del 15 giugno 2010 (stato 1 dicembre 2010)
+
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visto l'art. 31 cpv. 1 della Costituzione cantonale2); visto il messaggio del Governo
+del 2 marzo 20103)
+decide:
+
+1. Disposizioni generali
+Art. 1
+Scopo
+1
+La presente legge serve all'esecuzione della legge federale sull'armonizzazione dei
+registri degli abitanti e di altri registri ufficiali di persone 4). Essa disciplina in particolare la tenuta dei registri degli abitanti comunali, nonché la residenza e il soggior no.
+Art. 2
+Competenza
+1
+La competenza per l'esecuzione della presente legge spetta ai comuni.
+2
+Il Governo designa le autorità cantonali competenti.
+Art. 3
+Definizioni
+1
+Il significato dei concetti espressi nella presente legge si conforma alle definizioni
+della legge sull'armonizzazione dei registri e delle relative disposizioni d'esecuzione.
+In particolare significano:
+a)
+comune di residenza: comune in cui una persona risiede con l'intenzione di
+stabilirvisi durevolmente per costituirvi il centro della propria vita in modo riconoscibile agli occhi di terzi;
+1)
+2)
+3)
+4)
+
+PGC 2009/2010, 814
+CSC 110.100
+Pagina 707
+Legge sull'armonizzazione dei registri, RS 431.02
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+171.200
+b)
+c)
+
+d)
+
+comune di soggiorno: comune in cui una persona dimora per un determinato
+scopo almeno per 90 giorni consecutivi o per 90 giorni sull'arco di un anno,
+senza l'intenzione di stabilirvisi durevolmente;
+collettività: case per anziani e case di cura; alloggi e case di educazione per
+fanciulli e adolescenti; internati, nonché case per scolari, apprendisti e studenti; istituti per disabili; ospedali, cliniche e stabilimenti sanitari analoghi; istituti per l'esecuzione delle pene e delle misure; alloggi collettivi per richiedenti
+l'asilo; conventi e altri alloggi di organizzazioni religiose;
+servizi industriali: gestori di diritto privato o pubblico di infrastrutture per
+l'approvvigionamento idrico ed energetico sul territorio di un comune.
+
+Art. 4
+Carattere gratuito
+1
+Se non prescritto altrimenti, le notifiche, il rilascio di informazioni e le trasmissioni
+di dati secondo la presente legge devono avvenire gratuitamente.
+
+2. Tenuta dei registri
+Art. 5
+Registri
+1
+I comune tiene:
+a)
+un registro degli abitanti con le caratteristiche prescritte, relativo a tutte le persone con residenza o soggiorno nel comune;
+b)
+un registro degli oggetti aggiornato con le caratteristiche del Registro federale
+degli edifici e delle abitazioni (REA) necessarie per l'attribuzione affidabile
+dell'identificatore federale delle abitazioni (EWID) alle persone iscritte nel registro degli abitanti.
+2
+Il comune tiene i registri in forma elettronica.
+Art. 6
+Caratteristiche minime
+1
+Le caratteristiche minime da tenere nei registri degli abitanti si conformano al diritto di rango superiore.
+Art. 7
+Caratteristiche supplementari
+1
+Il Governo può stabilire caratteristiche supplementari da tenere nel registro degli
+abitanti, se esiste una relativa base legale.
+Art. 8
+Caratteristiche facoltative
+1
+Per adempiere ai compiti conferitigli dalla legge, il comune può stabilire altre caratteristiche da tenere nei registri degli abitanti.
+2
+Il Governo può limitare la scelta delle caratteristiche facoltative.
+
+2
+
+171.200
+Art. 9
+Registrazione delle caratteristiche
+1
+Quale base per la registrazione delle caratteristiche fungono in primo luogo le iscri zioni nel registro dello stato civile (Infostar), in secondo luogo quelle del Sistema
+d'informazione centrale sulla migrazione (SIMIC).
+2
+Per la corretta registrazione delle caratteristiche, il comune può richiedere che la
+persona in questione presenti i propri documenti ufficiali e non ufficiali e che fornisca informazioni.
+3
+Se le indicazioni di Infostar e SIMIC, nonché quelle fornite dalla persona in questione non sono sufficienti, il comune può richiedere informazioni sulle caratteristiche al datore di lavoro.
+4
+Nei comuni che hanno introdotto un numero ufficiale dell'abitazione, la persona in
+questione deve comunicare il numero amministrativo o il numero fisico dell'abitazione.
+5
+La persona tenuta ad annunciarsi e a fornire informazioni deve fornire indicazioni
+veritiere.
+Art. 10
+Correzione del REA, determinazione dell'EWID
+1
+Per la tenuta del registro degli oggetti, il comune deve sempre correggere e mantenere aggiornati i relativi dati del REA.
+2
+Per la tenuta del registro degli oggetti, per la correzione e l'aggiornamento del
+REA, nonché per la determinazione e la tenuta a giorno dell'EWID, il comune può
+utilizzare i dati delle autorità e delle istituzioni seguenti:
+a)
+Ufficio delle stime;
+b)
+uffici del registro fondiario;
+c)
+servizi industriali.
+3
+Su richiesta, i dati devono essere trasmessi al comune. L'accesso ai dati può avvenire tramite una procedura di richiamo.
+Art. 11
+Indicazioni di privati
+1
+In singoli casi, per garantire l'attualità del registro degli oggetti e del REA, nonché
+per attribuire con sicurezza l'EWID, il comune può richiedere ai proprietari e alle
+amministrazioni immobiliari indicazioni sulle abitazioni, sugli inquilini e sugli utenti.
+
+3. Residenza e soggiorno
+Art. 12
+Domicilio e soggiorno
+1
+Il domicilio si trova nel comune di residenza (domicilio principale, residenza).
+2
+Oltre a un comune di residenza, una persona può avere uno o più comuni di soggiorno (domicilio secondario, soggiorno).
+
+3
+
+171.200
+Art. 13
+Obbligo di annunciare l'arrivo e la partenza
+1
+Chi si trasferisce in un comune a scopo di residenza o soggiorno deve annunciarsi
+al comune entro 14 giorni.
+2
+Chi trasloca all'interno del comune, deve notificarlo al comune entro 14 giorni.
+Questo obbligo di notifica vale anche in caso di trasloco o cambiamento di abitazione all'interno dello stesso edificio.
+3
+Chi pone termine alla residenza o al soggiorno deve annunciare in anticipo la partenza al comune.
+4
+Chi trasferisce o pone termine a una residenza, deve comunicarlo entro 14 giorni a
+tutti i comuni di soggiorno.
+5
+Chi costituisce o pone termine a un soggiorno in un comune, deve comunicarlo al
+comune di residenza entro 14 giorni.
+Art. 14
+
+Obbligo di notifica:
+1. Responsabili di collettività
+1
+I responsabili di collettività notificano entro 14 giorni al comune di ubicazione della collettività, nonché al comune di residenza delle relative persone le nuove persone
+che soggiornano in questa collettività per almeno 90 giorni consecutivi o per 90
+giorni nel corso di un anno.
+2
+Vanno parimenti annunciati le partenze e i decessi.
+Art. 15
+2. Locatori e datori di lavoro
+1
+Le amministrazioni immobiliari, i locatori e altri alloggiatori devono annunciare al
+comune entro 14 giorni dall'arrivo i conduttori e le persone alloggiate che prendono
+la residenza o che soggiorneranno per 90 giorni consecutivi o per 90 giorni nel corso
+di un anno.
+2
+Vanno parimenti annunciati le partenze e i traslochi. Ciò vale anche per traslochi
+all'interno dello stesso immobile.
+3
+Il Governo può prevedere gli stessi obblighi di notifica anche per i datori di lavoro,
+per quanto riguarda i loro dipendenti.
+Art. 16
+3. Attività commerciali
+1
+Chi in un comune avvia o liquida un'attività commerciale, deve notificarlo al comune entro 14 giorni.
+Art. 17
+Documenti
+1
+Chi si annuncia in un comune a scopo di residenza deve depositare l'atto di origine.
+2
+Chi si annuncia in un comune a scopo di soggiorno deve depositare l'autorizzazio ne di soggiorno.
+3
+Chi parte da un comune ha diritto alla restituzione dei documenti depositati, fatte
+salve disposizioni di procedura penale.
+4
+
+171.200
+4. Numerazione delle abitazioni
+Art. 18
+Introduzione della numerazione
+1
+Per determinare e aggiornare l'EWID, il comune può prevedere l'introduzione di un
+numero ufficiale dell'abitazione per determinati edifici o per tutti gli edifici sul loro
+territorio.
+2
+La numerazione delle abitazioni può essere amministrativa o fisica.
+3
+Il comune si assume le spese per la numerazione, se la presente legge o la relativa
+ordinanza non dispongono diversamente.
+Art. 19
+REA e registro degli oggetti
+1
+Il numero amministrativo e fisico dell'abitazione va gestito quale caratteristica nel
+REA e nel registro degli oggetti del comune.
+Art. 20
+Fonti di dati
+1
+Per la prima attribuzione, la gestione e l'aggiornamento del numero ufficiale
+dell'abitazione, il comune può utilizzare i dati delle autorità e delle istituzioni se guenti:
+a)
+Ufficio delle stime;
+b)
+uffici del registro fondiario;
+c)
+servizi industriali.
+2
+L'accesso ai dati può avvenire tramite una procedura di richiamo.
+3
+I proprietari e le amministrazioni immobiliari sono tenuti a fornire, dietro richiesta
+del comune, elenchi delle abitazioni e degli inquilini.
+4
+Se le fonti di dati summenzionate e un sopralluogo non sono sufficienti, anche gli
+inquilini degli immobili sono tenuti a fornire informazioni in merito alle abitazioni e
+agli inquilini dell'immobile in questione.
+Art. 21
+Diritto di accedere e di apporre
+1
+Per effettuare il sopralluogo, le persone incaricate della numerazione sono autorizzate ad accedere agli edifici fino alla porta di ingresso della singola abitazione, nonché ad apporre il numero fisico dell'abitazione all'abitazione stessa o alla bucalettere.
+Art. 22
+Obbligo di tollerare e di informare
+1
+I proprietari e i conduttori devono tollerare il numero fisico dell'abitazione.
+2
+Se il numero viene danneggiato, cade o diviene illeggibile, devono informare il comune.
+
+5
+
+171.200
+Art. 23
+Comunicazione del numero dell'abitazione e pubblicazione
+1
+Il comune comunica in forma adeguata, e per quanto sensato in forma elettronica, i
+numeri ufficiali dell'abitazione alle seguenti persone e autorità:
+a)
+ai proprietari;
+b)
+alle amministrazioni immobiliari;
+c)
+all'Ufficio delle stime;
+d)
+agli uffici del registro fondiario;
+e)
+ai servizi industriali.
+2
+Il comune pubblica sul Foglio ufficiale l'introduzione della numerazione delle abitazioni.
+3
+Una volta avvenute le comunicazioni e la pubblicazione, la numerazione delle abitazioni è considerata introdotta.
+Art. 24
+Contratti di locazione e numero dell'abitazione
+1
+Dal momento dell'introduzione della numerazione delle abitazioni, i locatori devono dotare i contratti di locazione nuovi e quelli modificati del numero dell'abitazione
+o comunicare quest'ultimo in forma adeguata ai conduttori.
+Art. 25
+Obblighi del committente
+1
+Dal momento dell'introduzione della numerazione delle abitazioni, in caso di nuove
+costruzioni o di trasformazioni il committente è tenuto a proprie spese:
+a)
+a numerare secondo il sistema prescritto dal comune le abitazioni sulla documentazione per la domanda di costruzione;
+b)
+a notificare modifiche a questa numerazione successive alla domanda di costruzione;
+c)
+in caso di divisione o unione di abitazioni, ad assegnare a tutte le abitazioni
+interessate nuovi numeri ufficiali dell'abitazione e a notificare tali numeri.
+2
+Se il comune prescrive una numerazione fisica, in caso di nuove costruzioni e tra sformazioni, non appena le abitazioni sono agibili il committente deve apporre alle
+unità abitative dell'immobile, a proprie spese, in modo ben visibile e secondo il sistema prescritto, le targhette messe a disposizione gratuitamente dal comune.
+Art. 26
+Servizi industriali
+1
+Il comune può prescrivere ai servizi industriali l'utilizzo sul suo territorio del numero ufficiale dell'abitazione.
+
+6
+
+171.200
+5. Utilizzo dei dati
+Art. 27
+
+Scambio di dati
+1. con la Confederazione
+1
+La trasmissione di dati alla Confederazione e lo scambio di dati con essa conformemente al diritto di rango superiore avvengono in forma elettronica tramite la piattaforma informatica e di comunicazione centrale della Confederazione (Sedex).
+Art. 28
+2. tra i comuni
+1
+In caso di partenza, trasloco e arrivo di persone con residenza o soggiorno, i comu ni scambiano i relativi dati fra i propri registri degli abitanti direttamente tramite Se dex.
+Art. 29
+3. con il Cantone
+1
+Il comune trasmette al Cantone i dati dei loro registri delle persone e degli oggetti.
+Il Governo disciplina l'indennità per le trasmissioni di dati che superano quelle alla
+Confederazione.
+2
+A questo scopo, il Cantone può gestire una piattaforma dati.
+3
+I dati possono essere utilizzati solo per valutazioni statistiche e per altri scopi previsti dalla legislazione. I dati vanno anonimizzati appena lo scopo dell'elaborazione
+lo consente.
+Art. 30
+4. con i servizi industriali
+1
+Il comune può comunicare dati ai servizi industriali per quanto ciò serva all'esercizio dell'infrastruttura sul suo territorio comunale. Ciò può avvenire tramite una procedura di richiamo e dietro indennizzo.
+Art. 31
+Rilevamenti supplementari e propri rilevamenti di dati
+1
+Qualora il rilevamento dei dati dai registri degli abitanti non sia sufficiente, il Governo può prevedere, per valutazioni statistiche, un aumento dei rilevamenti di dati
+dell'Ufficio federale di statistica (UST). Può inoltre disporre propri rilevamenti di
+dati.
+2
+Se il Governo dispone tali rilevamenti di dati, le persone interrogate sono tenute a
+fornire informazioni.
+Art. 32
+Protezione dei dati
+1
+Su richiesta, il comune fornisce informazioni sul nome, sull'anno di nascita e
+sull'indirizzo di singole persone tenute nel registro degli abitanti. Qualora questi dati
+vengano utilizzati esclusivamente per scopi ideali e non vengano trasmessi a terzi,
+possono essere resi noti tramite elenchi.
+
+7
+
+171.200
+2
+
+Il comune può comunicare altri dati riguardanti singole persone tenute nel registro
+degli abitanti, se è dimostrato un interesse legittimo.
+3
+È fatto salvo il diritto di bloccare la trasmissione di dati.
+4
+È vietata la trasmissione sistematica di dati a scopi di pubblicità commerciale.
+5
+Ogni residente o soggiornante può richiedere al comune informazioni in merito a
+tutti i dati che lo riguardano.
+6
+Il comune disciplina i dettagli dell'elaborazione dei dati, segnatamente per quanto
+concerne l'utilizzo dei dati, il diritto d'accesso, la procedura di correzione, la durata
+della conservazione e la cancellazione dei dati, la trasmissione dei dati e la procedura di informazione.
+7
+Il comune può riscuotere una tassa per informazioni dal registro degli abitanti.
+
+6. Soggiorno statistico
+Art. 33
+Definizione e regolamentazione speciale
+1
+Il Governo stabilisce quali collettività costituiscono un soggiorno statistico per i
+loro ospiti.
+2
+Per quanto riguarda il soggiorno statistico valgono le disposizioni contenute nella
+presente sezione.
+Art. 34
+Obbligo di annunciare l'arrivo e la partenza
+1
+Il Governo disciplina gli obblighi di annunciare l'arrivo e la partenza per le persone
+con soggiorno statistico.
+Art. 35
+Registrazione
+1
+Il Governo disciplina la registrazione del soggiorno statistico da parte del comune,
+in considerazione dei requisiti minimi dell'UST.
+Art. 36
+Obbligo di annuncio per responsabili di collettività
+1
+Il Governo disciplina gli obblighi di annuncio dei responsabili delle collettività che
+costituiscono un soggiorno statistico per i loro ospiti.
+Art. 37
+Trasmissione dei dati alla Confederazione
+1
+Il Governo disciplina la trasmissione dei dati concernenti le persone con soggiorno
+statistico, in considerazione dei requisiti minimi dell'UST.
+
+8
+
+171.200
+7. Disposizioni finali
+Art. 38
+Pena
+1
+Chi infrange prescrizioni della presente legge viene punito dal comune con la mul ta fino a 2000 franchi.
+2
+In casi di lieve entità è possibile pronunciare un ammonimento o prescindere da
+un'azione penale.
+Art. 39
+Abrogazione del diritto previgente
+1
+Con l'entrata in vigore della presente legge è abrogata la legge sul domicilio degli
+Svizzeri del 20 maggio 19841).
+Art. 40
+
+Modifica del diritto previgente2)
+
+Art. 41
+Referendum ed entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo.
+2
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 3).
+
+1)
+2)
+3)
+
+AGS 1984, 1289
+Le modifiche del diritto previgente non vengono indicate.
+Posta in vigore il 1° dicembre 2010 con DG del 26 ottobre 2010
+
+9
+
+171.200
+
+Tabella modifiche - Secondo decisione
+Decisione
+15.06.2010
+
+10
+
+Entrata in vigore
+01.12.2010
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+171.200
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+Decisione
+15.06.2010
+
+Entrata in vigore
+01.12.2010
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+11
