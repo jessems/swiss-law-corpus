@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/273_273_273"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 12. Dezember 1996 über die Betäubungsmittel und psychotropen Stoffe (Betäubungsmittelverordnung Swissmedic, BetmV-Swissmedic)"
 short: "BetmV-Swissmedic"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/273_273_273/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-273_273_273-20100501-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/273_273_273/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-273_273_273-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über die Betäubungsmittel und psychotropen Stoffe
 (Betäubungsmittelverordnung Swissmedic, BetmV-Swissmedic)1
-vom 12. Dezember 1996 (Stand am 1. Mai 2010)
+vom 12. Dezember 1996 (Stand am 1. Dezember 2010)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),2
 gestützt auf Artikel 3 Buchstaben a–e der Betäubungsmittelverordnung vom
@@ -174,7 +174,7 @@ Alfentanil
 
 Allobarbital
 
-7611746164005 b
+7611746164005
 
 Allylprodin
 
@@ -194,17 +194,23 @@ Alphamethadol
 
 Anhänge
 
+b
+
 Alphaprodin [()-Isomer; cis]
 
 7611746008002
 
 Alprazolam
 
-7611746165002 b
+7611746165002
+
+b
 
 Amfepramon
 
-7611746167006 b
+7611746167006
+
+b
 
 Amineptin
 
@@ -230,11 +236,15 @@ d
 
 Aminorex
 
-7611746225003 b
+7611746225003
+
+b
 
 Amobarbital
 
-7611746166009 b
+7611746166009
+
+b
 
 Amphetamin [()-Isomer]
 
@@ -245,33 +255,44 @@ Anileridin
 7611746009009
 
 Barbexaclon siehe unter Phenobarbital (-)Propylhexedrin (1:1)
-Barbital
-
-10
 
 b
-7611746168003 b
 
-Fassung gemäss Ziff. I der V des Institutsrates vom 12. März 2010, in Kraft seit
-1. Mai 2010 (AS 2010 1273 5375).
+Barbital
 
-3
-
-812.121.2
-
-Heilmittel
-
-Bezeichnung
-
-EAN-A
+7611746168003
 
 Benzethidin
 
 7611746010005
 
+10
+
+b
+
+Fassung gemäss Ziff. I der V des Institutsrates vom 10. Sept. 2010, in Kraft seit
+1. Dez. 2010 (AS 2010 4099 5375).
+
+3
+
+812.121.2
+
+Bezeichnung
+
+Heilmittel
+
+EAN-A
+
+1-(benzo[d][1,3]dioxol-5-yl)-2-(pyrrolidin-1-yl)
+pentan-1-on siehe unter 3,4-Methylenedioxypyrovaleron
+
+Anhänge
+
+d
+
 Benzphetamin
 
-7611746169000 b
+7611746169000
 
 Benzylmorphin
 
@@ -279,7 +300,7 @@ Benzylmorphin
 
 Benzylpiperazin
 
-7611123456789
+7611746269007
 
 Betacetylmethadol
 
@@ -303,26 +324,34 @@ Bezitramid
 
 Brolamfetamin siehe unter 4-Brom-2,5dimethoxyamphetamin
 
-Anhänge
+b
 
 d
 
 Bromazepam
 
-7611746170006 b
+7611746170006
+
+b
 
 4-Brom-2,5-dimethoxyamphetamin (DOB)
 [(±)-Isomer]
 
-7611746137009 d
+7611746137009
+
+d
 
 4-Brom-2,5-dimethoxyphenylethylamin (2C-B)
 
-7611746350002 d
+7611746350002
+
+d
 
 Brotizolam
 
-7611746226000 b
+7611746226000
+
+b
 
 Buprenorphin
 
@@ -330,59 +359,81 @@ Buprenorphin
 
 Butalbital
 
-7611746171003 b
+7611746171003
+
+b
 
 Butobarbital
 
-7611746239000 b
+7611746239000
 
-Camazepam
+b
 
-7611746172000 b
-
-Cannabis zur Betäubungsmittelgewinnung
-
-7611746999522 d
-
-Cannabisextrakt zur Betäubungsmittelgewinnung
-
-7611746999515 d
-
-Cannabisharz (Haschisch)
-
-7611746999508 d
-
-Cannabisöl zur Betäubungsmittelgewinnung
-
-7611746999485 d
-
-Cannabistinktur zur Betäubungsmittelgewinnung
-
-7611746999492 d
-
-Catha edulis, Blätter (Blätter der Kath-Pflanze)
-
-7611746999270 d
-
-Cathin [(+)-Norpseudoephedrin]
-
-7611746173007 b
-
-Cathinon
-
-7611746134008 d
-
-2C-B siehe unter 4-Brom-2,5dimethoxyphenylethylamin
+1-Butyl-3-(1-Naphthoyl)indol siehe unter JWH-073
 
 d
 
-Cetobemidon siehe unter Ketobemidon
-Chlordiazepoxid
-2C-I siehe unter 2,5-Dimethoxy-4-iodo-phenethylamin
+Butylon siehe unter 2-Methylamino-1-(3,4methylenedioxyphenyl)butan-1-on
 
+d
+
+Camazepam
+
+7611746172000
+
+b
+
+Cannabis zur Betäubungsmittelgewinnung
+
+7611746999522
+
+d
+
+Cannabisextrakt zur Betäubungsmittelgewinnung
+
+7611746999515
+
+d
+
+Cannabisharz (Haschisch)
+
+7611746999508
+
+d
+
+Cannabisöl zur Betäubungsmittelgewinnung
+
+7611746999485
+
+d
+
+Cannabistinktur zur Betäubungsmittelgewinnung
+
+7611746999492
+
+d
+
+Catha edulis, Blätter (Blätter der Kath-Pflanze)
+
+7611746999270
+
+d
+
+Cathin [(+)-Norpseudoephedrin]
+
+7611746173007
+
+b
+
+Cathinon
+
+7611746134008
+
+d
+
+2C-B siehe unter 4-Brom-2,5dimethoxyphenylethylamin
 4
 
-7611746174004 b
 d
 
 812.121.2
@@ -393,13 +444,59 @@ Bezeichnung
 
 EAN-A
 
+Anhänge
+
+Cetobemidon siehe unter Ketobemidon
+Chlordiazepoxid
+
+7611746174004
+
+b
+
+1-(2-Chlorphenyl)piperazin siehe unter
+o-Chlorphenyl-piperazin
+
+d
+
+1-(3-Chlorphenyl)piperazin siehe unter
+m-Chlorphenyl-piperazin
+
+d
+
+1-(4-Chlorphenyl)piperazin siehe unter
+p-Chlorphenyl-piperazin
+
+d
+
+m-Chlorphenylpiperazin (m-CPP)
+
+7611746991038
+
+d
+
+o-Chlorphenylpiperazin (o-CPP)
+
+7611746991045
+
+d
+
+p-Chlorphenylpiperazin (p-CPP)
+
+7611746991021
+
+d
+
 Clobazam
 
-7611746175001 b
+7611746175001
+
+b
 
 Clonazepam
 
-7611746176008 b
+7611746176008
+
+b
 
 Clonitazen
 
@@ -407,15 +504,21 @@ Clonitazen
 
 Clorazepat
 
-7611746224006 b
+7611746224006
+
+b
 
 Clotiazepam
 
-7611746177005 b
+7611746177005
+
+b
 
 Cloxazolam
 
-7611746178002 b
+7611746178002
+
+b
 
 Cocablätter
 
@@ -429,6 +532,10 @@ Cocain
 
 7611746021001
 
+2C-I siehe unter 2,5-Dimethoxy-4-iodo-phenethylamin
+
+d
+
 Cocatinkturen
 
 7611746999454
@@ -437,9 +544,6 @@ Codein (unter Vorbehalt der Bestimmungen,
 die für codeinhaltige Präparate anwendbar sind)
 
 7611746022008
-
-Anhänge
-
 c
 
 Codeinhaltige Präparate
@@ -449,8 +553,7 @@ Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Codein oder in nicht abgeteilter
 Form höchstens 2,5 % Codein enthalten. Die Einteilung
 dieser Präparate in Abgabekategorien erfolgt durch das
-Institut (siehe Art. 22 der Verordnung vom 17. Oktober
-200111 über die Arzneimittel).
+Institut (siehe Art. 22 der Verordnung über die Arzneimittel vom 17. Oktober 200111).
 Codein-N-oxid
 
 7611746023005
@@ -459,7 +562,59 @@ Codoxim
 
 7611746024002
 
+11
+
+SR 812.212.21
+
+5
+
+812.121.2
+
+Bezeichnung
+
+Heilmittel
+
+EAN-A
+
 Conocybe siehe unter Halluzinogene Pilze
+
+Anhänge
+
+d
+
+CP 47,497, 3-[4-(1,1-Dimethylheptyl)2hydroxyphenyl]-cyclohexanol
+
+7611746990963
+
+d
+
+CP 47,497-C6-Homologes, 3-[4-(1,1-Dimethylhexyl)2-hydroxyphenyl]-cyclohexanol
+
+7611746990956
+
+d
+
+CP 47,497-C8-Homologes, 3-[4-(1,1-Dimethyloctyl)2-hydroxyphenyl]-cyclohexanol
+
+7611746990949
+
+d
+
+CP 47,497-C9-Homologes, 3-[4-(1,1-Dimethylnonyl)2-hydroxyphenyl]-cyclohexanol
+
+7611746990932
+
+d
+
+m-CPP siehe unter m-Chlorphenylpiperazin
+
+d
+
+o-CPP siehe unter o-Chlorphenylpiperazin
+
+d
+
+p-CPP siehe unter p-Chlorphenylpiperazin
 
 d
 
@@ -473,11 +628,15 @@ d
 
 Cyclobarbital
 
-7611746179009 b
+7611746179009
+
+b
 
 Delorazepam
 
-7611746180005 b
+7611746180005
+
+b
 
 Desomorphin
 
@@ -496,27 +655,10 @@ Dextromoramid
 
 7611746026006
 
-11
-
-SR 812.212.21
-
-5
-
-812.121.2
-
-Heilmittel
-
-Bezeichnung
-
-EAN-A
-
-Dextropropoxyphen (unter Vorbehalt der Bestimmungen, die für dextropropoxyphenhaltige Präparate anwendbar sind)
+Dextropropoxyphen (unter Vorbehalt der Bestimmungen, die für dextropropoxyphenhaltige Präparate
+anwendbar sind)
 
 7611746027003
-
-Anhänge
-
-c
 
 Dextropropoxyphenhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
@@ -524,8 +666,27 @@ sie zur oralen Anwendung bestimmt sind und die Dosis
 als Base berechnet je Einnahme-Einheit nicht mehr als
 135 mg Dextropropoxyphen beträgt oder die Konzentration in nicht abgeteilter Form 2,5 % Dextropropoxyphen
 nicht übersteigt. Sie dürfen keine anderen Betäubungsmittel oder psychotropen Stoffe enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch
-das Institut (siehe Art. 22 der V vom 17. Oktober 2001).
+das Institut (siehe Art. 22 der Verordnung über die
+Arzneimittel vom 17. Oktober 200112).
+12
+
+6
+
+SR 812.212.21
+
+c
+
+812.121.2
+
+Betäubungsmittelverordnung Swissmedic
+
+Bezeichnung
+
+EAN-A
+
 Diacetylmorphin siehe unter Heroin
+
+Anhänge
 
 d
 
@@ -539,7 +700,9 @@ Diampromid
 
 Diazepam
 
-7611746181002 b
+7611746181002
+
+b
 
 Didehydro-9,10-N,N-diethyl-methyl-6-ergolincarboxamid-8 siehe unter Lysersäurediethylamid
 
@@ -550,8 +713,8 @@ N,N-Diethyltryptamin
 
 d
 
-N,N-Diethyllysergamid siehe
-unter Lysersäurediethylamid
+N,N-Diethyllysergamid siehe unter
+Lysersäurediethylamid
 
 d
 
@@ -565,46 +728,33 @@ Diethylthiambuten
 
 N,N-Diethyltryptamin (DET)
 
-7611746135005 d
+7611746135005
 
-Difenoxin (unter Vorbehalt der Bestimmungen, die für
-difenoxinhaltige Präparate anwendbar sind)
+Difenoxin (unter Vorbehalt der Bestimmungen,
+die für difenoxinhaltige Präparate anwendbar sind)
 
 7611746031000
+
+d
+
+c
 
 Difenoxinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie als Base berechnet je Abgabe-Einheit höchstens
-0,5 mg Difenoxin und eine mindesten 5 % der Difenoxin-Menge entsprechende Menge Atropinsulfat enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V vom
-17. Oktober 2001).
-Dihydrocodein (unter Vorbehalt der Bestimmungen,
+0,5 mg Difenoxin und eine mindesten 5 % der Difenoxin-Menge entsprechende Menge Atropinsulfat enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der Verordnung über die Arzneimittel vom 17. Oktober 200113).
 7611746032007
+Dihydrocodein (unter Vorbehalt der Bestimmungen,
 die für dihydrocodeinhaltige Präparate anwendbar sind)
-
-6
-
-c
-
-812.121.2
-
-Betäubungsmittelverordnung Swissmedic
-
-Bezeichnung
-
-EAN-A
-
-Anhänge
-
-c
-
 Dihydrocodeinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie einen oder mehrere andere Bestandteile (Wirk- oder
 Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Dihydrocodein oder in nicht
-abgeteilter Form höchstens 2,5 % Dihydrocodein
-enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der
-V vom 17. Oktober 2001).
+abgeteilter Form höchstens 2,5 % Dihydrocodein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der Verordnung über die Arzneimittel vom 17. Oktober 200114).
+
+c
+
 Dihydrocodeinon siehe unter Hydrocodon
 Dihydroetorphin
 
@@ -613,6 +763,24 @@ Dihydroetorphin
 Dihydromorphin
 
 7611746033004
+
+13
+14
+
+SR 812.212.21
+SR 812.212.21
+
+7
+
+812.121.2
+
+Bezeichnung
+
+Heilmittel
+
+EAN-A
+
+Anhänge
 
 Dihydromorphinon siehe unter Hydromorphon
 Dimenoxadol
@@ -625,25 +793,36 @@ Dimepheptanol
 
 2,5-Dimethoxyamphetamin (DMA)
 
-7611746136002 d
+7611746136002
 
-2,5-Dimethoxy-4-ethylamphetamin (DOET) [(±)Isomer]
+d
 
-7611746138006 d
+2,5-Dimethoxy-4-ethylamphetamin (DOET)
+[(±)-Isomer]
+
+7611746138006
+
+d
 
 2,5-Dimethoxy-4-iodo-phenethylamin (2C-I)
 
-7611746137023 d
+7611746137023
+
+d
 
 2,5-Dimethoxy-4-methylamphetamin (DOM, STP)
 [(±)-Isomer]
 
-7611746133001 d
+7611746133001
+
+d
 
 2,5-Dimethoxy-4-(n)-propylthiophenethylamin
 (2C-T-7)
 
-7611746138013 d
+7611746138013
+
+d
 
 6-Dimethylamino-4,4-diphenyl-3-heptanon
 siehe unter Methadon
@@ -661,40 +840,78 @@ d
 
 d
 
+5-(1,1-Dimethylheptyl)-2-[3-hydroxycyclohexyl]phenol siehe unter CP 47,497
+
+d
+
+3-[4-(1,1-Dimethylheptyl)-2-hydroxyphenyl]cyclohexanol siehe unter CP 47,497
+
+d
+
 Dimethylheptyltetrahydrocannabinol (DMHP)
 
-7611746141006 d
+7611746141006
+
+d
+
+5-(1,1-Dimethylhexyl)-2-[3-hydroxycyclohexyl]phenol siehe unter CP 47,497-C6-Homologes
+
+d
+
+3-[4-(1,1-Dimethylhexyl)-2-hydroxyphenyl]cyclohexanol siehe unter CP 47,497-C6-Homologes
+
+d
+
+5-(1,1-Dimethylnonyl)-2-[3-hydroxy-cyclohexyl]phenol siehe unter CP 47,497-C9-Homologes
+
+d
+
+3-[4-(1,1-Dimethylnonyl)-2-hydroxyphenyl]cyclohexanol siehe unter CP 47,497-C9-Homologes
+
+d
+
+5-(1,1-Dimethyloctyl)-2-[3-hydroxy-cyclohexyl]phenol siehe unter CP 47,497-C8-Homologes
+
+d
+
+3-[4-(1,1-Dimethyloctyl)-2-hydroxyphenyl]cyclohexanol siehe unter CP 47,497-C8-Homologes
+
+d
 
 Dimethylthiambuten
+8
 
-7611746030003 d
+7611746030003
+
+d
+
+812.121.2
+
+Betäubungsmittelverordnung Swissmedic
+
+Bezeichnung
+
+EAN-A
 
 N,N-Dimethyltryptamin (DMT)
 
-7611746297000 d
+7611746297000
 
 Dioxaphetylbutyrat
 
-7611746037002 a
+7611746037002
 
 Diphenoxylat
 
-7611746038009 b
+7611746038009
 
 Dipipanon
 
 7611746039006
-7
-
-812.121.2
-
-Bezeichnung
-
-Heilmittel
-
-EAN-A
 
 Anhänge
+
+d
 
 DMA siehe unter 2,5-Dimethoxyamphetamin
 
@@ -736,34 +953,46 @@ d
 
 Estazolam
 
-7611746182009 b
+7611746182009
+
+b
 
 Ethchlorvynol
 
-7611746183006 b
+7611746183006
+
+b
 
 Ethinamat
 
-7611746184003 b
+7611746184003
+
+b
 
 N-Ethylamphetamin siehe unter Etilamfetamin
 Ethyl-Loflazepat
 
 b
-7611746185000 b
+7611746185000
+
+b
 
 N-Ethyl-MDA siehe unter N-Ethyl-3,4methylendioxyamphetamin
 
 d
 
-N-Ethyl-3,4-methylendioxyamphetamin (MDE,
-MDEA) [(±)-Isomer]
+N-Ethyl-3,4-methylendioxyamphetamin
+(MDE, MDEA) [(±)-Isomer]
 
-7611746132004 d
+7611746132004
+
+d
 
 alpha-Ethyl-N-methyl-3,4methylendioxyamphetamin (MBDB)
 
-7611746976806 d
+7611746976806
+
+d
 
 Ethylmethylthiambuten
 
@@ -779,40 +1008,46 @@ sind von der Kontrolle teilweise ausgenommen, wenn
 sie einen oder mehrere andere Bestandteile (Wirk- oder
 Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Ethylmorphin oder in nicht
-abgeteilter Form höchstens 2,5 % Ethylmorphin
-enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der
-V vom 17. Oktober 2001).
-
-8
 
 c
 
-812.121.2
+9
 
-Betäubungsmittelverordnung Swissmedic
+812.121.2
 
 Bezeichnung
 
+Heilmittel
+
 EAN-A
 
-N-Ethyl-1-phenyl-cyclohexylamin siehe
-unter Eticyclidin
-
 Anhänge
+
+abgeteilter Form höchstens 2,5 % Ethylmorphin
+enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der
+V vom 17. Oktober 2001).
+N-Ethyl-1-phenyl-cyclohexylamin siehe unter
+Eticyclidin
 
 d
 
 4-Ethylthio-2,5-dimethoxyphenethylamin (2C-T-2)
 
-7611746137016 d
+7611746137016
+
+d
 
 Eticyclidin (PCE)
 
-7611746140009 d
+7611746140009
+
+d
 
 Etilamfetamin [(+)-Isomer]
 
-7611746186007 b
+7611746186007
+
+b
 
 Etonitazen
 
@@ -828,11 +1063,15 @@ Etoxeridin
 
 Etryptamin
 
-7611746227007 d
+7611746227007
+
+d
 
 Fencamfamin
 
-7611746187004 b
+7611746187004
+
+b
 
 Fenetyllin
 
@@ -840,7 +1079,7 @@ Fenetyllin
 
 Fenproporex
 
-7611746188001 b
+7611746188001
 
 Fentanyl
 
@@ -848,41 +1087,68 @@ Fentanyl
 
 Fludiazepam
 
-7611746189008 b
+7611746189008
+
+b
 
 Flunitrazepam
 
-7611746190004 b
+7611746190004
+
+b
+
+4-Fluoroamphetamin
+
+7611746991052
+
+d
 
 p-Fluorofentanyl
 
 7611746048008
 
+1-(4-Fluorophenyl)propan-2-amin siehe unter
+4-Fluoro-amphetamin
+
+b
+
+d
+
 Flurazepam
 
-7611746191001 b
+7611746191001
 
 Furethidin
 
 7611746049005
 
+b
+
 GHB siehe unter 4-Hydroxybuttersäure
 Glutethimid
 
-7611746192008 b
+7611746192008
+
+b
 
 Halazepam
 
-7611746193005 b
+7611746193005
+
+b
 
 Halluzinogene Pilze der Gattungen Conocybe,
 Panaeolus, Psilocybe und Stropharia
 
-7611746370000 d
+7611746370000
+
+d
 
 Haloxazolam
 
-7611746194002 b
+7611746194002
+
+b
 
 Hanf siehe unter Cannabis
 
@@ -894,7 +1160,23 @@ d
 
 Heroin (Diacetylmorphin / Diamorphin)
 
-7611746050001 d
+10
+
+7611746050001
+
+d
+
+812.121.2
+
+Betäubungsmittelverordnung Swissmedic
+
+Bezeichnung
+
+EAN-A
+
+1-Hexyl-3-(1-Naphthoyl)indol siehe unter JWH-019
+
+d
 
 Hydrocodon
 
@@ -914,24 +1196,13 @@ Hydromorphon
 
 1-Hydroxy-3-(1,2-dimethylheptyl)-7,8,9,10tetrahydro-6,6,9-trimethyl-6H-dibenzo[b,d]pyran
 siehe unter Dimethylheptyltetrahydrocannabinol
+beta-Hydroxyfentanyl
+
+Anhänge
 
 d
 
-9
-
-812.121.2
-
-Heilmittel
-
-Bezeichnung
-
-EAN-A
-
-beta-Hydroxyfentanyl
-
 7611746054009
-
-Anhänge
 
 1-Hydroxy-3-n-hexyl-7,8,9,10-tetrahydro-6,6,9trimethyl-6H-benzo[b,d]pyran siehe unter Parahexyl
 
@@ -944,7 +1215,9 @@ d
 N-Hydroxy-3,4-methylendioxyamphetamin
 (N-Hydroxy-MDA)
 
-7611746142003 d
+7611746142003
+
+d
 
 beta-Hydroxy-3-methylfentanyl
 
@@ -956,19 +1229,47 @@ Hydroxypethidin
 
 Ibogain
 
-7611746235002 d
+7611746235002
 
 Isomethadon
 
 7611746057000
 
+JWH-018, 1-Pentyl-3-(1-Naphthoyl)indol
+
+7611746990925
+
+d
+
+JWH-019, 1-Hexyl-3-(1-Naphthoyl)indol
+
+7611746990918
+
+d
+
+JWH-073, 1-Butyl-3-(1-Naphthoyl)indol
+
+7611746990901
+
+d
+
+JWH-250, 1-Pentyl-3-(2-Methoxyphenylacetyl)indol
+
+7611746990895
+
+d
+
 Ketazolam
 
-7611746195009 b
+7611746195009
+
+b
 
 Ketobemidon
 
 7611746058007
+
+d
 
 Kokablätter siehe unter Cocablätter
 Kokaextrakte siehe unter Cocaextrakte
@@ -977,7 +1278,7 @@ Kokatinkturen siehe unter Cocatinkturen
 LAAM siehe unter Levacetylmethadol
 Lefetamin (SPA)
 
-7611746196006 b
+7611746196006
 
 Levacetylmethadol [(-)-Isomer] (LAAM)
 
@@ -990,6 +1291,18 @@ Levamphetamin [(-)-Isomer]
 Levomethamphetamin
 
 7611746290001
+
+b
+
+11
+
+812.121.2
+
+Heilmittel
+
+Bezeichnung
+
+EAN-A
 
 Levomethadon
 
@@ -1013,6 +1326,8 @@ Dextrorphan untersteht nicht der Kontrolle
 
 7611746062004
 
+Anhänge
+
 Loflazepat-Ethyl siehe unter Ethyl-Loflazepat
 
 b
@@ -1023,29 +1338,23 @@ d
 
 Loprazolam
 
-7611746198000 b
+7611746198000
+
+b
 
 Lorazepam
 
-7611746228004 b
+7611746228004
+
+b
 
 Lormetazepam
 
-7611746200000 b
+7611746200000
 
-10
-
-812.121.2
-
-Betäubungsmittelverordnung Swissmedic
-
-Bezeichnung
-
-EAN-A
+b
 
 LSD siehe unter Lysergsäurediethylamid
-
-Anhänge
 
 d
 
@@ -1059,11 +1368,15 @@ d
 
 Lysergsäurediethylamid (LSD-25)
 
-7611746143000 d
+7611746143000
+
+d
 
 Mazindol
 
-7611746201007 b
+7611746201007
+
+b
 
 MBDB siehe unter alpha-Ethyl-N-methyl-3,4methylendioxyamphetamin
 
@@ -1085,34 +1398,64 @@ MDMA siehe unter 3,4-Methylendioxymethamphetamin
 
 d
 
+MDPV siehe unter 3,4-Methylenedioxypyrovaleron
+
+d
+
 Mecloqualon
 
 7611746126003
 
 Medazepam
 
-7611746202004 b
+7611746202004
+
+b
 
 Mefenorex [(±)-Isomer]
 
-7611746203001 b
+7611746203001
+
+b
+
+Mephedron siehe unter 4-Methylmethcathinon
+
+d
 
 Meprobamat
 
-7611746204008 b
+7611746204008
+
+b
 
 Meskalin
 
-7611746144007 d
+7611746144007
+
+d
 
 Mesocarb
 
-7611746229001 b
+7611746229001
+
+b
 
 Metamfetamin siehe unter Methamphetamin
+12
+
+812.121.2
+
+Betäubungsmittelverordnung Swissmedic
+
+Bezeichnung
+
+EAN-A
+
 Metazocin
 
 7611746063001
+
+Anhänge
 
 Methadol siehe unter Dimepheptanol
 Methadon [()-Isomer]
@@ -1133,37 +1476,40 @@ Methaqualon
 
 Methcathinon (Ephedron) [(±-Isomer)
 
-7611746331001 d
+7611746331001
 
 para-Methoxyamphetamin siehe unter
 Paramethoxyamphetamin (PMA)
+5-Methoxy-3,4-methylendioxyamphetamin (MMDA)
 
 d
+7611746145004
 
-5-Methoxy-3,4-methylendioxyamphetamin (MMDA)
-2-(Methylamino)-1-phenylpropan-1-on siehe
-unter Methcathinon
+2-(2-Methoxyphenyl)-1-(1-pentylindol-3-yl)ethanon
+siehe unter JWH-250
+2-Methylamino-1-(3,4-methylenedioxyphenyl)
+butan-1-on (Butylon)
+
+d
+d
+
+7611746990994
+
+2-(Methylamino)-1-phenylpropan-1-on siehe unter
+Methcathinon
 4-Methylaminorex
 
-7611746145004 d
 d
-7611746999379 d
 
-11
+d
+d
 
-812.121.2
-
-Bezeichnung
-
-Heilmittel
-
-EAN-A
+7611746999379
 
 N-Methyl-1-(1,3-benzodioxol-5-yl)-2-butylamin
 siehe unter alpha-Ethyl-N-methyl-3,4methylendioxyamphetamin
 
-Anhänge
-
+d
 d
 
 Methyldesorphin
@@ -1176,12 +1522,29 @@ Methyldihydromorphin
 
 3,4-Methylendioxyamphetamin (MDA) [()-Isomer]
 
-7611746459002 d
+7611746459002
+
+d
 
 3,4-Methylendioxymethamphetamin (MDMA)
 [()-Isomer]
 
-7611746148005 d
+7611746148005
+
+d
+
+3,4-Methylenedioxymethcathinon (Methylon)
+
+7611746990987
+
+(3,4-Methylenedioxyphenyl)-2-methylaminopropan1-on siehe unter 3,4-Methylenedioxymethcathinon
+
+d
+d
+
+3,4-Methylenedioxypyrovaleron (MDPV)
+
+7611746990970
 
 alpha-Methylfentanyl
 
@@ -1191,13 +1554,42 @@ alpha-Methylfentanyl
 
 7611746997795
 
+4-Methylmethcathinon (Mephedron)
+
+7611746991007
+
+Methylon siehe unter 3,4-Methylenedioxymethcathinon
+
+d
+
+d
+d
+
 Methylphenidat
 
 7611746122005
 
 Methylphenobarbital
 
-7611746199007 b
+7611746199007
+
+b
+13
+
+812.121.2
+
+Bezeichnung
+
+Heilmittel
+
+EAN-A
+
+1-(4-Methylphenyl)-2-methylaminopropan-1-on
+siehe unter 4-Methylmethcathinon
+
+Anhänge
+
+d
 
 1-Methyl-4-phenyl-4-propionoxypiperidin (MPPP)
 
@@ -1205,7 +1597,7 @@ Methylphenobarbital
 
 4-Methylthioamphetamin (4-MTA)
 
-7611746354000 d
+7611746354000
 
 alpha-Methylthiofentanyl
 
@@ -1217,7 +1609,7 @@ alpha-Methylthiofentanyl
 
 Methyprylon
 
-7611746206002 b
+7611746206002
 
 Metopon
 
@@ -1225,10 +1617,14 @@ Metopon
 
 Midazolam
 
-7611746207009 b
+7611746207009
 
 MMDA siehe unter 5-Methoxy-3,4methylendioxyamphetamin
 
+d
+
+b
+b
 d
 
 Mohnstroh nach Artikel 1 Absatz 2 Buchstabe a
@@ -1263,26 +1659,27 @@ Morphin-N-oxid
 
 7611746080008
 
-12
-
-812.121.2
-
-Betäubungsmittelverordnung Swissmedic
-
-Bezeichnung
-
-EAN-A
-
-Anhänge
-
 MPPP siehe unter 1-Methyl-4-phenyl-4propionoxypiperidin
 4-MTA siehe unter 4-Methylthioamphetamin
+Myrophin
+
+d
+7611746081005
+
+(Naphtalen-1-yl)(1-butyl-1H-indol-3-yl)methanon
+siehe unter JWH-073
 
 d
 
-Myrophin
+(Naphtalen-1-yl)(1-hexyl-1H-indol-3-yl)methanon
+siehe unter JWH-019
 
-7611746081005
+d
+
+(Naphtalen-1-yl)(1-pentyl-1H-indol-3-yl)methanon
+siehe unter JWH-018
+
+d
 
 Nicocodin
 
@@ -1292,17 +1689,31 @@ Nicodicodin
 
 7611746083009
 
+14
+
+812.121.2
+
+Betäubungsmittelverordnung Swissmedic
+
+Bezeichnung
+
+EAN-A
+
 Nicomorphin
 
 7611746084006
 
 Nimetazepam
 
-7611746208006 b
+7611746208006
+
+b
 
 Nitrazepam
 
-7611746209003 b
+7611746209003
+
+b
 
 Noracymethadol
 
@@ -1314,7 +1725,7 @@ Norcodein
 
 Nordazepam
 
-7611746210009 b
+7611746210009
 
 Norlevorphanol
 
@@ -1334,15 +1745,21 @@ Norpipanon
 
 (+)-Norpseudoephedrin, siehe unter Cathin
 
+Anhänge
+
+b
+
 b
 
 (±)-Norpseudoephedrin
 
-7611746173014 b
+7611746173014
 
 Opial (Salzsaure Alkaloide des Opiums)
 
 7611746997931
+
+b
 
 Opii Crocata Tinctura 1 % Morphin siehe unter
 Opiumtinktur Safranhaltig 1 % Morphin
@@ -1362,27 +1779,26 @@ Opiumhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie höchstens 0,2 % Morphin als Morphinbase berechnet
 sowie einen oder mehrere andere Bestandteile (Wirkoder Hilfsstoff) in der Weise enthalten, dass Morphin
-nicht in einem für die öffentliche Gesundheit eine Ge-
+nicht in einem für die öffentliche Gesundheit eine Gefahr darstellenden Umfang oder auf einfache Art zurückgewonnen und auch seine Präparate nicht in einem sol.
+chen Umfang verwendet werden können. Die Einteilung
+dieser Präparate in Abgabekategorien erfolgt durch das
+Institut (siehe Art. 22 der Verordnung über die Arzneimittel vom 17. Oktober 200115).
+15
 
 c
 
-13
+SR 812.212.21
+
+15
 
 812.121.2
 
-Bezeichnung
-
 Heilmittel
+
+Bezeichnung
 
 EAN-A
 
-Anhänge
-
-fahr darstellenden Umfang oder auf einfache Art zurückgewonnen und auch seine Präparate nicht in einem
-solchen Umfang verwendet werden können.
-Die Einteilung dieser Präparate in Abgabekategorien
-erfolgt durch das Institut (siehe Art. 22 der V vom
-17. Oktober 2001).
 Opiumpulver 10 % Morphin
 
 7611746078302
@@ -1397,15 +1813,19 @@ Opiumtinktur Safranhaltig 1 % Morphin
 
 Oripavin
 
-7611123456789
+7611746270003
 
 Oxazepam
 
-7611746211006 b
+7611746211006
+
+b
 
 Oxazolam
 
-7611746212003 b
+7611746212003
+
+b
 
 Oxycodon
 
@@ -1417,20 +1837,28 @@ Oxymorphon
 
 Panaeolus siehe unter Halluzinogene Pilze
 
+Anhänge
+
 d
 
 Para-fluorofentanyl siehe unter p-Fluorofentanyl
 Parahexyl (Synhexyl)
 
-7611746149002 d
+7611746149002
+
+d
 
 Paramethoxyamphetamin (PMA)
 
-7611746150008 d
+7611746150008
+
+d
 
 Paramethoxymethamphetamin (PMMA)
 
-7611746150015 d
+7611746150015
+
+d
 
 Para-methoxymethamphetamin siehe unter
 Paramethoxymethamphetamin (PMMA)
@@ -1446,7 +1874,7 @@ PCPY siehe unter Rolicyclidin
 Pemolin
 
 d
-7611746123002 b
+7611746123002
 
 Pentazocin [()-Isomer; cis]
 
@@ -1454,7 +1882,19 @@ Pentazocin [()-Isomer; cis]
 
 Pentobarbital
 
-7611746213000 b
+7611746213000
+
+b
+b
+
+1-Pentyl-3-(2-methoxyphenylacetyl)indol
+siehe unter JWH-250
+
+d
+
+1-Pentyl-3-(1-Naphthoyl)indol siehe unter JWH-018
+
+d
 
 PEPAP siehe unter 1-(2-Phenethyl)-4-phenyl-4acetoxypiperidin
 Pethidin
@@ -1475,13 +1915,19 @@ Pethidin-Zwischenprodukt C
 
 Peyotl (Lophophora williamsii)
 
-7611746371007 d
+7611746371007
 
 Phenadoxon
 
 7611746097006
 
-14
+Phenampromid
+
+7611746098003
+
+16
+
+d
 
 812.121.2
 
@@ -1491,13 +1937,11 @@ Bezeichnung
 
 EAN-A
 
-Phenampromid
-
-7611746098003
-
 Phenazocin
 
 7611746099000
+
+Anhänge
 
 Phencyclidin (PCP)
 
@@ -1505,7 +1949,7 @@ Phencyclidin (PCP)
 
 Phendimetrazin [(±)-Isomer; trans]
 
-7611746205012 b
+7611746205012
 
 Phenmetrazin
 
@@ -1513,11 +1957,15 @@ Phenmetrazin
 
 Phenobarbital
 
-7611746214007 b
+7611746214007
+
+b
 
 Phenobarbital (-)-Propylhexedrin (1:1) (Barbexaclon)
 
-7611746168010 b
+7611746168010
+
+b
 
 Phenomorphan
 
@@ -1529,13 +1977,14 @@ Phenoperidin
 
 Phentermin
 
-7611746215004 b
+7611746215004
 
 1-(1-Phenyl-cyclohexyl)-pyrrolidin siehe unter
 Rolicyclidin
 
-Anhänge
+b
 
+b
 d
 
 1-(2-Phenylethyl)-4-phenyl-4-acetoxypiperidin
@@ -1547,16 +1996,17 @@ Pholcodin (unter Vorbehalt der Bestimmungen,
 die für pholcodinhaltige Präparate anwendbar sind)
 
 7611746103004
-c
 
 Pholcodinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie einen oder mehrere andere Bestandteile (Wirk- oder
 Hilfsstoff) und als Base berechnet je Einnahme-Einheit
-nicht mehr als 100 mg Pholcodin oder in nicht abgeteilter Form höchstens 2,5 % Pholcodin enthalten.
-Die Einteilung dieser Präparate in Abgabekategorien
-erfolgt durch das Institut (siehe Art. 22 der V vom
-17. Oktober 2001).
+nicht mehr als 100 mg Pholcodin oder in nicht abgeteilter Form höchstens 2,5 % Pholcodin enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt
+durch das Institut (siehe Art. 22 der Verordnung über die
+Arzneimittel vom 17. Oktober 200116).
+
+c
+
 PHP siehe unter Rolicyclidin
 
 d
@@ -1567,11 +2017,15 @@ Piminodin
 
 Pinazepam
 
-7611746216001 b
+7611746216001
+
+b
 
 Pipradol
 
-7611746217008 b
+7611746217008
+
+b
 
 Piritramid
 
@@ -1587,7 +2041,7 @@ d
 
 Prazepam
 
-7611746218005 b
+7611746218005
 
 Proheptazin
 
@@ -1600,7 +2054,14 @@ Properidin
 Propiram
 
 7611746108009
-15
+
+16
+
+b
+
+SR 812.212.21
+
+17
 
 812.121.2
 
@@ -1612,23 +2073,19 @@ EAN-A
 
 Psilocin
 
-7611746151005 d
-
-Psilocybe siehe unter Halluzinogene Pilze
-Psilocybin
-
-Anhänge
+7611746151005
 
 d
-7611746152002 d
 
-Pyrahexyl siehe unter Parahexyl
+7611746152002
 
 d
 
 Pyrovaleron
 
-7611746219002 b
+7611746219002
+
+b
 
 Racemethorphan
 Dextromethorphan untersteht nicht der Kontrolle
@@ -1647,7 +2104,7 @@ Dextrorphan untersteht nicht der Kontrolle
 Rauchopium und die bei seiner Herstellung oder
 seinem Gebrauch entstehenden Rückstände
 
-7611746131007 d
+7611746131007
 
 Remifentanil
 
@@ -1655,23 +2112,46 @@ Remifentanil
 
 Rolicyclidin (PHP, PCPY)
 
-7611746153009 d
+7611746153009
+
+d
 
 Salvia divinorum
 
-7611123456789 d
+7611746271000
+
+d
+
+Psilocybe siehe unter Halluzinogene Pilze
+Psilocybin
+
+Anhänge
+
+d
+
+Pyrahexyl siehe unter Parahexyl
+
+d
+
+d
 
 San Pedro (Trichocereus pachanoi)
 
-7611746372004 d
+7611746372004
+
+d
 
 Secbutabarbital
 
-7611746231004 b
+7611746231004
+
+b
 
 Secobarbital
 
-7611746128137 b
+7611746128137
+
+b
 
 SPA siehe unter Lefetamin
 
@@ -1688,36 +2168,42 @@ d
 7611746112006
 
 Synhexyl siehe unter Parahexyl
+Tapentadol
 
 d
+7611746990888
 
 TCP siehe unter Tenocyclidin
+Temazepam
 
 d
+7611746220008
 
-Temazepam
 Tenamfetamin siehe unter 3,4Methylendioxyamphetamin
+
+b
+d
+
 Tenocyclidine (TCP)
 
-7611746220008 b
+7611746154006
+
 d
-7611746154006 d
 
 Tetrabamat
 
-7611746998358 b
+7611746998358
+
+b
 
 (-)-trans-delta-9-Tetrahydrocannabinol (Dronabinol,
 [-]-trans-9-THC)
 
-7611746155010 d
+7611746155010
 
-Tetrahydrocannabinol (THC), alle Isomere und deren
-stereochemischen Varianten ausser (-)-trans-9-THC
+d
 
-7611746155003 d
-
-16
+18
 
 812.121.2
 
@@ -1727,9 +2213,22 @@ Bezeichnung
 
 EAN-A
 
+Tetrahydrocannabinol (THC), alle Isomere und deren
+stereochemischen Varianten ausser (-)-trans-9-THC
+
+7611746155003
+
+d
+
 Tetrazepam
 
-7611746221005 b
+7611746221005
+
+b
+
+TFMPP siehe unter Trifluoromethylphenylpiperazin
+
+d
 
 Thebacon
 
@@ -1741,8 +2240,6 @@ Thebain
 
 1-[1-(2-Thienyl)-cyclohexyl]-piperidin siehe unter
 Tenocyclidin
-
-Anhänge
 
 d
 
@@ -1759,14 +2256,26 @@ TMA siehe unter 3,4,5-Trimethoxyamphetamin
 d
 
 TMA-2 siehe unter 2,4,5-Trimethoxyamphetamin
+Triazolam
+
+d
+7611746222002
+
+b
+
+7611746991014
 
 d
 
-Triazolam
-
-7611746222002 b
-
 Trichocereus pachanoi siehe unter San Pedro
+Trifluoromethylphenylpiperazin (TFMPP)
+
+Anhänge
+
+d
+
+1-(3-Trifluoromethylphenyl)piperazin siehe unter
+Trifluoromethylphenylpiperazin
 
 d
 
@@ -1776,20 +2285,22 @@ Trimeperidin
 
 3,4,5-Trimethoxyamphetamin (TMA)
 
-7611746156000 d
+7611746156000
 
 2,4,5-Trimethoxyamphetamin (TMA-2)
 
-7611746136019 d
+7611746136019
 
 1-(3,4,5-Trimethoxyphenyl)-2-aminoethan
 siehe unter Meskalin
 
 d
+d
+d
 
 Vinylbital
 
-7611746223009 b
+7611746223009
 
 Zipeprol
 
@@ -1797,15 +2308,18 @@ Zipeprol
 
 Zolpidem
 
-7611746360001 b
+7611746360001
 
-17
+b
+b
+
+19
 
 812.121.2
 
 Heilmittel
 
-Anhang b12
+Anhang b17
 (Art. 2)
 
 Verzeichnis der von der Kontrolle teilweise ausgenommenen
@@ -1834,22 +2348,21 @@ Cyclobarbital
 Delorazepam
 Diazepam
 Diethylpropion siehe unter Amfepramon
-Diphenoxylat
 Estazolam
 Ethchlorvynol
-12
+Ethinamat
+N-Ethylamphetamin siehe unter Etilamfetamin
+17
 
-18
+20
 
-Fassung gemäss Ziff. I der V des Institutsrates vom 22. Sept. 2005, in Kraft seit
-1. Jan. 2006 (AS 2005 4961).
+Fassung gemäss Ziff. I der V des Institutsrates vom 10. Sept. 2010, in Kraft seit
+1. Dez. 2010 (AS 2010 4099).
 
 Betäubungsmittelverordnung Swissmedic
 
 812.121.2
 
-Ethinamat
-N-Ethylamphetamin siehe unter Etilamfetamin
 Ethyl-Loflazepat
 Etilamfetamin [(+)-Isomer]
 Fencamfamin
@@ -1881,14 +2394,13 @@ Nordazepam
 (±)-Norpseudoephedrin
 Oxazepam
 Oxazolam
-
-19
-
-812.121.2
-
 Pemolin
 Pentobarbital
 Phendimetrazin [(±)-Isomer; trans]
+21
+
+812.121.2
+
 Phenobarbital
 Phenobarbital (-)-propylhexedrine (1:1) (Barbexaclon)
 Phentermin
@@ -1906,14 +2418,14 @@ Triazolam
 Vinylbital
 Zolpidem
 
-20
+22
 
 Heilmittel
 
 Betäubungsmittelverordnung Swissmedic
 
 812.121.2
-Anhang c13
+Anhang c18
 (Art. 3)
 
 Verzeichnis der von der Kontrolle teilweise ausgenommenen
@@ -1923,7 +2435,7 @@ Codeinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn sie einen oder mehrere andere
 Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Codein oder in nicht abgeteilter Form höchstens 2,5 % Codein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch
-das Institut (siehe Art. 22 der V über die Arzneimittel vom 17. Okt. 200114).
+das Institut (siehe Art. 22 der V über die Arzneimittel vom 17. Okt. 200119).
 Dextropropoxyphenhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn sie zur oralen Anwendung
 bestimmt sind und die Dosis als Base berechnet je Einnahme-Einheit nicht mehr als
@@ -1941,14 +2453,14 @@ nicht mehr als 100 mg Dihydrocodein oder in nicht abgeteilter Form höchstens
 2,5 % Dihydrocodein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V über die Arzneimittel vom
 17. Okt. 2001).
 
-13
-14
+18
+19
 
 Fassung gemäss Ziff. I der V des Institutsrates vom 22. Sept. 2005, in Kraft seit
 1. Jan. 2006 (AS 2005 4961, 2010 5375).
 SR 812.212.21
 
-21
+23
 
 812.121.2
 
@@ -1972,13 +2484,13 @@ nicht mehr als 100 mg Pholcodin oder in nicht abgeteilter Form höchstens 2,5 %
 Pholcodin enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt
 durch das Institut (siehe Art. 22 der V über die Arzneimittel vom 17. Okt. 2001).
 
-22
+24
 
 812.121.2
 
 Betäubungsmittelverordnung Swissmedic
 
-Anhang d15
+Anhang d20
 (Art. 4)
 
 Verzeichnis der verbotenen Betäubungsmittel
@@ -1986,9 +2498,12 @@ Verzeichnis der verbotenen Betäubungsmittel
 2-Amino-1-(2,5-dimethoxy-4-methyl)-phenyl-propan siehe unter 2,5-Dimethoxy4-methylamphetamin
 cis-2-Amino-4-methyl-phenyl-2-oxazolin siehe unter 4-Methylaminorex
 2-Aminopropiophenon siehe unter Cathinon
+1-(benzo[d][1,3]dioxol-5-yl)-2-(pyrrolidin-1-yl)pentan-1-on siehe unter 3,4Methylenedioxypyrovaleron
 Brolamfetamin siehe unter 4-Brom-2,5-dimethoxyamphetamin
 4-Brom-2,5-dimethoxyamphetamin (DOB) [(±)-Isomer]
 4-Brom-2,5-dimethoxyphenylethylamin (2C-B)
+1-Butyl-3-(1-Naphthoyl)indol siehe unter JWH-073
+Butylon siehe unter 2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on
 Cannabis zur Betäubungsmittelgewinnung
 Cannabisextrakt zur Betäubungsmittelgewinnung
 Cannabisharz (Haschisch)
@@ -1997,8 +2512,32 @@ Cannabistinktur zur Betäubungsmittelgewinnung
 Catha edulis, Blätter (Blätter der Kath-Pflanze)
 Cathinon
 2C-B siehe unter 4-Brom-2,5-dimethoxyphenylethylamin
+1-(2-Chlorphenyl)piperazin siehe unter o-Chlorphenylpiperazin
+1-(3-Chlorphenyl)piperazin siehe unter m-Chlorphenylpiperazin
+1-(4-Chlorphenyl)piperazin siehe unter p-Chlorphenylpiperazin
+m-Chlorphenylpiperazin (m-CPP)
+o-Chlorphenylpiperazin (o-CPP)
+p-Chlorphenylpiperazin (p-CPP)
 2C-I siehe unter 2,5-Dimethoxy-4-iodo-phenethylamin
 Conocybe siehe unter Halluzinogene Pilze
+CP 47,497, 3-[4-(1,1-Dimethylheptyl)-2-hydroxyphenyl]-cyclohexanol
+20
+
+Fassung gemäss Ziff. I der V des Institutsrates vom 10. Sept. 2010, in Kraft seit
+1. Dez. 2010 (AS 2010 4099).
+
+25
+
+812.121.2
+
+Heilmittel
+
+CP 47,497-C6-Homologes, 3-[4-(1,1-Dimethylhexyl)-2-hydroxyphenyl]cyclohexanol
+CP 47,497-C8-Homologes, 3-[4-(1,1-Dimethyloctyl)-2-hydroxyphenyl]cyclohexanol
+CP 47,497-C9-Homologes, 3-[4-(1,1-Dimethylnonyl)-2-hydroxyphenyl]cyclohexanol
+m-CPP siehe unter m-Chlorphenylpiperazin
+o-CPP siehe unter o-Chlorphenylpiperazin
+p-CPP siehe unter p-Chlorphenylpiperazin
 2C-T-2 siehe unter 4-Ethylthio-2,5-dimethoxyphenethylamin
 2C-T-7 siehe unter 2,5-Dimethoxy-4-(n)-propylthiophenethylamin
 DET siehe unter N,N-Diethyltryptamin
@@ -2009,18 +2548,6 @@ Lysersäurediethylamid
 3-(2-Diethylaminoethyl)-indol siehe unter N,N-Diethyltryptamin
 N,N-Diethyllysergamid siehe unter Lysersäurediethylamid
 N,N-Diethyltryptamin (DET)
-
-15
-
-Fassung gemäss Ziff. I der V des Institutsrates vom 12. März 2010, in Kraft seit
-1. Mai 2010 (AS 2010 1273).
-
-23
-
-812.121.2
-
-Heilmittel
-
 2,5-Dimethoxyamphetamin (DMA)
 2,5-Dimethoxy-4-ethylamphetamin (DOET) [(±)-Isomer]
 2,5-Dimethoxy-4-iodo-phenethylamin (2C-I)
@@ -2029,7 +2556,27 @@ Heilmittel
 3-(2-Dimethylaminoethyl)-indol siehe unter N,N-Dimethyltryptamin
 3-(2-Dimethylaminoethyl)-indol-4-ol siehe unter Psilocin
 3-(2-Dimethylaminoethyl)-indol-4-yl-dihydrogenphosphat siehe unter Psilocybin
+5-(1,1-Dimethylheptyl)-2-[3-hydroxy-cyclohexyl]-phenol siehe unter CP 47,497
+3-[4-(1,1-Dimethylheptyl)-2-hydroxyphenyl]-cyclohexanol siehe unter CP 47,497
 Dimethylheptyltetrahydrocannabinol (DMHP)
+5-(1,1-Dimethylhexyl)-2-[3-hydroxy-cyclohexyl]-phenol siehe unter
+CP 47,497-C6-Homologes
+3-[4-(1,1-Dimethylhexyl)-2-hydroxyphenyl]-cyclohexanol siehe unter
+CP 47,497-C6-Homologes
+5-(1,1-Dimethylnonyl)-2-[3-hydroxy-cyclohexyl]-phenol siehe unter
+CP 47,497-C9-Homologes
+26
+
+Betäubungsmittelverordnung Swissmedic
+
+812.121.2
+
+3-[4-(1,1-Dimethylnonyl)-2-hydroxyphenyl]-cyclohexanol siehe unter
+CP 47,497-C9-Homologes
+5-(1,1-Dimethyloctyl)-2-[3-hydroxy-cyclohexyl]-phenol siehe unter
+CP 47,497-C8-Homologes
+3-[4-(1,1-Dimethyloctyl)-2-hydroxyphenyl]-cyclohexanol siehe unter
+CP 47,497-C8-Homologes
 N,N-Dimethyltryptamin (DMT)
 DMA siehe unter 2,5-Dimethoxyamphetamin
 DMHP siehe unter Dimethylheptyltetrahydrocannabinol
@@ -2046,23 +2593,30 @@ N-Ethyl-1-phenyl-cyclohexylamin siehe unter Eticyclidin
 4-Ethylthio-2,5-dimethoxyphenethylamin (2C-T-2)
 Eticyclidin (PCE)
 Etryptamin
+4-Fluoroamphetamin
+1-(4-Fluorophenyl)propan-2-amin siehe unter 4-Fluoroamphetamin
 Halluzinogene Pilze der Gattungen Conocybe, Panaeolus, Psilocybe und
 Stropharia
 Hanf siehe unter Cannabis
 Haschisch siehe unter Cannabisharz
 Heroin (Diacetylmorphin/ Diamorphin)
+1-Hexyl-3-(1-Naphthoyl)indol siehe unter JWH-019
 1-Hydroxy-3-(1,2-dimethylheptyl)-7,8,9,10-tetrahydro-6,6,9-trimethyl-6Hdibenzo[b,d]pyran siehe unter Dimethylheptyltetrahydrocannabinol
 1-Hydroxy-3-n-hexyl-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-benzo[b,d]pyran
 siehe unter Parahexyl
 N-hydroxy-MDA siehe unter N-Hydroxy-3,4-methylendioxyamphetamin
-24
-
-Betäubungsmittelverordnung Swissmedic
+N-Hydroxy-3,4-methylendioxyamphetamin (N-Hydroxy-MDA)
+27
 
 812.121.2
 
-N-Hydroxy-3,4-methylendioxyamphetamin (N-Hydroxy-MDA)
+Heilmittel
+
 Ibogain
+JWH-018, 1-Pentyl-3-(1-Naphthoyl)indol
+JWH-019, 1-Hexyl-3-(1-Naphthoyl)indol
+JWH-073, 1-Butyl-3-(1-Naphthoyl)indol
+JWH-250, 1-Pentyl-3-(2-Methoxyphenylacetyl)indol
 Lophophora williamsii siehe unter Peyotl
 LSD siehe unter Lysergsäurediethylamid
 LSD-25 siehe unter Lysergsäurediethylamid
@@ -2073,19 +2627,40 @@ MDA siehe unter 3,4-Methylendioxyamphetamin
 MDE siehe unter N-Ethyl-3,4-methylendioxyamphetamin
 MDEA siehe unter N-Ethyl-3,4-methylendioxyamphetamin
 MDMA siehe unter 3,4-Methylendioxymethamphetamin
+MDPV siehe unter 3,4-Methylenedioxypyrovaleron
+Mephedron siehe unter 4-Methylmethcathinon
 Meskalin
 Methcathinon (Ephedron) [(±-Isomer)
 para-Methoxyamphetamin siehe unter Paramethoxyamphetamin (PMA)
 5-Methoxy-3,4-methylendioxyamphetamin (MMDA)
+2-(2-Methoxyphenyl)-1-(1-pentylindol-3-yl)ethanon siehe unter JWH-250
+2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on (Butylon)
 2-(Methylamino)-1-phenylpropan-1-on siehe unter Methcathinon
 4-Methylaminorex
 N-Methyl-1-(1,3-benzodioxol-5-yl)-2-butylamin
 siehe unter alpha-Ethyl-N-methyl-3,4-methylendioxyamphetamin
 3,4-Methylendioxyamphetamin (MDA) [()-Isomer]
 3,4-Methylendioxymethamphetamin (MDMA) [()-Isomer]
+3,4-Methylenedioxymethcathinon (Methylon)
+(3,4-Methylenedioxyphenyl)-2-methylaminopropan-1-on siehe unter
+3,4-Methylenedioxymethcathinon
+3,4-Methylenedioxypyrovaleron (MDPV)
+4-Methylmethcathinon (Mephedron)
+Methylon siehe unter 3,4-Methylenedioxymethcathinon
+28
+
+Betäubungsmittelverordnung Swissmedic
+
+812.121.2
+
+1-(4-Methylphenyl)-2-methylaminopropan-1-on siehe unter
+4-Methylmethcathinon
 4-Methylthioamphetamin (4-MTA)
 MMDA siehe unter 5-Methoxy-3,4-methylendioxyamphetamin
 4-MTA siehe unter 4-Methylthioamphetamin
+(Naphtalen-1-yl)(1-butyl-1H-indol-3-yl)methanon siehe unter JWH-073
+(Naphtalen-1-yl)(1-hexyl-1H-indol-3-yl)methanon siehe unter JWH-019
+(Naphtalen-1-yl)(1-pentyl-1H-indol-3-yl)methanon siehe unter JWH-018
 Panaeolus siehe unter Halluzinogene Pilze
 Parahexyl (Synhexyl)
 Paramethoxyamphetamin (PMA)
@@ -2094,14 +2669,10 @@ Para-methoxymethamphetamin siehe unter Paramethoxymethamphetamin
 (PMMA)
 PCE siehe unter Eticyclidin
 PCPY siehe unter Rolicyclidin
+1-Pentyl-3-(2-methoxyphenylacetyl)indol siehe unter JWH-250
+1-Pentyl-3-(1-Naphthoyl)indol siehe unter JWH-018
 Peyotl (Lophophora williamsii)
 1-(1-Phenyl-cyclohexyl)-pyrrolidin siehe unter Rolicyclidin
-25
-
-812.121.2
-
-Heilmittel
-
 PHP siehe unter Rolicyclidin
 PMA siehe unter Paramethoxyamphetamin
 PMMA siehe unter Para-methoxymethamphetamin
@@ -2117,18 +2688,27 @@ San Pedro (Trichocereus pachanoi)
 STP (DOM) siehe unter 2,5-Dimethoxy-4-methylamphetamin
 Stropharia siehe unter Halluzinogene Pilze
 Synhexyl siehe unter Parahexyl
+29
+
+812.121.2
+
+Heilmittel
+
 TCP siehe unter Tenocyclidin
 Tenamfetamin siehe unter 3,4-Methylendioxyamphetamin
 Tenocyclidine (TCP)
 (-)-trans-delta-9-Tetrahydrocannabinol (Dronabinol, [-]-trans-9-THC)
 Tetrahydrocannabinol (THC), alle Isomere und deren stereochemischen Varianten
 ausser (-)-trans-9-THC
+TFMPP siehe unter Trifluoromethylphenylpiperazin
 1-[1-(2-Thienyl)-cyclohexyl]-piperidin siehe unter Tenocyclidin
 TMA siehe unter 3,4,5-Trimethoxyamphetamin
 TMA-2 siehe unter 2,4,5-Trimethoxyamphetamin
 Trichocereus pachanoi siehe unter San Pedro
+Trifluoromethylphenylpiperazin (TFMPP)
+1-(3-Trifluoromethylphenyl)piperazin siehe unter Trifluoromethylphenylpiperazin
 3,4,5-Trimethoxyamphetamin (TMA)
 2,4,5-Trimethoxyamphetamin (TMA-2)
 1-(3,4,5-Trimethoxyphenyl)-2-aminoethan siehe unter Meskalin
 
-26
+30
