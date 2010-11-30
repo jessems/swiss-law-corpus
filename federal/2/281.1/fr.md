@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)"
 short: "LP"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20100101-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la poursuite pour dettes et la faillite (LP)1
 
 281.1
 
-du 11 avril 1889 (Etat le 1er janvier 2010)
+du 11 avril 1889 (Etat le 1er décembre 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64 de la constitution2,3
@@ -63,19 +63,19 @@ sous une même direction.
 RO 11 488 et RS 3 3
 1
 Abréviation introduite par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 2
 [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122, al. 1 de la
 Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2531 2532; FF 1999 8486 8886).
+1er janv. 2001 (RO 2000 2531; FF 1999 8486 8886).
 4
 Chaque article est pourvu d’un titre marginal selon le ch. I de la LF du 16 déc. 1994,
-en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 5
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 1
 
@@ -138,13 +138,13 @@ sable soumis par le droit pénal à un délai de prescription de plus longue dur
 2
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
@@ -214,11 +214,11 @@ la délivrance d’un extrait.
 12
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 3
 
@@ -288,13 +288,13 @@ compte du créancier poursuivant.
 4
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Introduit par le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
+depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 Loi fédérale
 
@@ -363,17 +363,17 @@ bre.
 22
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
+en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
+en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 
 5
 
@@ -435,11 +435,11 @@ de recours sont de cinq jours seulement; l’autorité est tenue de statuer
 dans un délai de même durée.
 
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
+en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 RS 173.110
 
 281.1
@@ -497,19 +497,19 @@ l’acte qui en fait l’objet; elle ordonne l’exécution des opérations auxq
 retarde l’accomplissement.
 
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I 6 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Abrogé par le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
-au 1er janv. 2007 (RS 173.110).
+au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
+en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 Nouvelle teneur selon le ch. I 6 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Introduit par le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
+en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 
 7
 
@@ -574,15 +574,15 @@ l’opposition dans la procédure pour effets de change
 8
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
@@ -644,21 +644,21 @@ fixer le tarif des indemnités applicable en matière de représentation profess
 professionnelle peut demander l’autorisation d’exercer cette activité
 dans tout autre canton, pour autant que ses aptitudes professionnelles
 et sa moralité aient été vérifiées de manière appropriée.
+3 Nul ne peut être contraint d’avoir recours à un représentant. Les frais
 
+de représentation ne peuvent être mis à la charge du débiteur.
 38
 39
-
 40
 41
 
 Abrogé par l’art. 398 al. 2 let. c CP (RS 3 193).
-Abrogé par l’art. 3 al. 2 de la LF du 29 avril 1920 sur les conséquences de droit public de
-la saisie infructueuse et de la faillite [RS 3 73]. Nouvelle teneur selon le ch. I de la LF du
-16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227 ; FF 1991 III 1).
 
 9
 
@@ -666,9 +666,6 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Poursuite pour dettes et faillite
 
-3 Nul ne peut être contraint d’avoir recours à un représentant. Les frais
-
-de représentation ne peuvent être mis à la charge du débiteur.
 Art. 2842
 P. Information
 sur l’organisation cantonale
@@ -723,11 +720,11 @@ Nouvelle teneur selon le ch. I 6 de l’O de l’Ass. féd. du 20 déc. 2006 con
 l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 RS 291
 
 281.1
@@ -789,12 +786,12 @@ lorsqu’une partie à la procédure habite à l’étranger ou qu’elle est as
 50
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Abrogé par l’art. 169 OJ [RS 3 521].
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par l’art. 169 de la LF du 16 déc. 1943 d'organisation judiciaire (RS 3 521).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 11
 
@@ -856,12 +853,13 @@ d’un immeuble.
 12
 
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
 
 281.1
 
@@ -947,7 +945,7 @@ RS 220
 Abrogé par le ch. 3 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), avec effet au
-1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 13
 
@@ -993,8 +991,6 @@ se continue par la réalisation du gage (art. 151 à 158), même contre les
 débiteurs sujets à la poursuite par voie de faillite.
 1bis Lorsqu’une poursuite par voie de saisie ou de faillite est introduite
 pour une créance garantie par gage, le débiteur peut demander, par le
-biais d’une plainte (art. 17), que le créancier exerce d’abord son droit
-sur l’objet du gage.
 
 57
 58
@@ -1011,25 +1007,28 @@ sur l’objet du gage.
 
 RS 210
 Introduit par le ch. II 3 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
-en vigueur depuis le 1er janv. 2007 (RS 951.31).
+en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 RS 951.31
 Introduit par le ch. II 3 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
-en vigueur depuis le 1er janv. 2007 (RS 951.31).
+en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Abrogé par l’art. 15 ch. 1 disp. fin. et trans. tit. XXIV à XXXIII CO (RS 220 in fine).
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par l’art. 15 ch. 1 disp. fin. et trans. tit. XXIV à XXXIII CO (RO 53 185;
+FF 1928 I 233, 1932 I 217).
 Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette modification
+dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
 Loi fédérale
 
+biais d’une plainte (art. 17), que le créancier exerce d’abord son droit
+sur l’objet du gage.
 2 La poursuite qui a pour objet des intérêts ou annuités garantis par
 
 gage immobilier s’opère, au choix du créancier, soit par la réalisation
@@ -1075,7 +1074,6 @@ spéciales
 1. Réalisation
 d’objets
 confisqués
-
 66
 67
 68
@@ -1086,13 +1084,13 @@ La réalisation d’objets confisqués en vertu des lois pénales et fiscales
 de la Confédération et des cantons s’opère en conformité des dispositions de ces lois.
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2004
-(RO 2004 2757 2758; FF 2002 6622 6631).
+(RO 2004 2757; FF 2002 6622 6631).
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 RS 211.231
 
 15
@@ -1119,7 +1117,7 @@ de la poursuite
 sont poursuivies à leur siège social, les personnes morales non inscrites, au siège principal de leur administration.73
 3 Chacun des indivis peut, en raison des dettes d’une indivision qui n’a
 
-pas de représentant, être poursuivi dans le lieu où ils exploitent l’indivision en commun.74
+pas de représentant, être poursuivi dans le lieu où ils exploitent l’indivision en commun. 74
 4 La communauté des propriétaires par étages est poursuivie au lieu de
 
 situation de l’immeuble.75
@@ -1153,15 +1151,17 @@ Aussi longtemps que le partage n’a pas eu lieu, qu’une indivision contractue
 lui était applicable.
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 RS 210
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
+(RO 1995 1227; FF 1991 III 1).
+Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245 tit. fin.
+art. 60; FF 1904 IV 1, 1907 VI 402).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
+Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245 tit. fin.
+art. 60; FF 1904 IV 1, 1907 VI 402).
 
 Loi fédérale
 
@@ -1232,9 +1232,9 @@ de la Suisse. Elle est réputée ouverte là où elle a été prononcée en
 premier lieu.
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 17
 
@@ -1301,20 +1301,20 @@ protection civile ne bénéficient pas de la suspension.86
 18
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon l’art. 2 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle expression selon le ch. 4 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0). Il a été tenu compte de cette modification
-dans tout le présent texte.
+en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597). Il a été tenu compte
+de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
@@ -1371,22 +1371,22 @@ la suspension, les effets prévus par l’art. 164.96 Le créancier doit toutefo
 96
 
 Introduit par l’art. 2 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201). Voir aussi la note à l’art. 57.
+(RO 1950 I 57; FF 1948 I 1201). Voir aussi la note à l’art. 57.
 RS 311.0
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 Introduit par l’art. 2 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201). Voir aussi la note à l’art. 57.
+(RO 1950 I 57; FF 1948 I 1201). Voir aussi la note à l’art. 57.
 RS 210
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par l’art. 2 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201). Voir aussi la note à l’art. 57.
+(RO 1950 I 57; FF 1948 I 1201). Voir aussi la note à l’art. 57.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 19
 
@@ -1430,18 +1430,18 @@ Les dispositions relatives à la suspension des poursuites sont également appli
 est au service militaire, service civil ou protection civile, aussi longtemps qu’elles ne sont pas en mesure de désigner un autre représentant.
 
 Introduit par l’art. 2 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201). Voir aussi la note à l’art. 57.
+(RO 1950 I 57; FF 1948 I 1201). Voir aussi la note à l’art. 57.
 98
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 99
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 100 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 101 Introduit par l’art. 2 de la LF du 28 sept. 1949 (RO 1950 I 57; FF 1948 I 1201). Nouvelle
 teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 20
 
@@ -1468,7 +1468,7 @@ pendant deux semaines à partir du jour du décès, ainsi que pendant les
 délais accordés pour accepter ou répudier la succession.103
 2 La poursuite commencée avant le décès peut être continuée contre la
 
-succession en conformité de l’art. 49.104
+succession en conformité de l’art. 49. 104
 3 Elle n’est continuée contre l’héritier que s’il s’agit de réalisation de
 
 gages ou si, dans une poursuite par voie de saisie, les délais de participation prévus aux art. 110 et 111 sont écoulés.
@@ -1500,12 +1500,13 @@ de certaines catégories de personnes.
 102
 
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 103 Nouvelle teneur selon l’art. 2 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
-104 Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
+(RO 1950 I 57; FF 1948 I 1201).
+104 Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
 105 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 21
 
@@ -1567,15 +1568,15 @@ association inscrite au registre du commerce;
 22
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
@@ -1594,7 +1595,7 @@ s’agit d’une société en nom collectif ou en commandite.
 employé.
 3 Si des poursuites sont faites contre une succession non partagée, les
 
-actes de poursuite sont notifiés au représentant désigné de la succession ou, s’il n’existe pas de représentant connu, à l’un des héritiers.112
+actes de poursuite sont notifiés au représentant désigné de la succession ou, s’il n’existe pas de représentant connu, à l’un des héritiers. 112
 Art. 66
 C. Au débiteur
 domicilié à
@@ -1637,12 +1638,13 @@ le débiteur est domicilié à l’étranger et que la notification prévue à l
 115
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
+(RO 1995 1227; FF 1991 III 1).
+Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245 tit. fin.
+art. 60; FF 1904 IV 1, 1907 VI 402).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 
 23
@@ -1664,7 +1666,7 @@ lement. Elle énonce:
 le nom et le domicile du créancier et, s’il y a lieu, de son mandataire; le domicile élu en Suisse, s’il demeure à l’étranger. A
 défaut d’indication spéciale, l’office est réputé domicile élu;
 
-2.116 le nom et le domicile du débiteur, et, le cas échéant, de son
+2. 116 le nom et le domicile du débiteur, et, le cas échéant, de son
 représentant légal; dans les réquisitions de poursuites contre
 une succession, il y a lieu de désigner les héritiers auxquels la
 notification doit être faite;
@@ -1695,6 +1697,17 @@ pas été avancés; mais il doit en aviser le créancier.
 
 débiteur.
 
+116
+
+24
+
+Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
+
+281.1
+
+Loi fédérale
+
 VI.117
 Poursuite des époux placés sous un régime de communauté
 Art. 68a118 119
@@ -1703,28 +1716,10 @@ des actes de
 poursuite.
 Opposition
 
-116
-117
-118
-
 1 Lorsque la poursuite est dirigée contre un époux placé sous un régi-
 
 me de communauté, le commandement de payer et tous les autres actes
 de poursuite doivent être notifiés aussi au conjoint du débiteur; s’il
-
-Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
-Anciennement «ch. Vbis».
-Introduit par l’art. 15 ch. 3 disp. fin. et trans. tit. XXIV à XXXIII CO (RS 220 in fine).
-Nouvelle teneur selon le ch. II 3 de la LF du 5 oct. 1984 modifiant le CC, en vigueur
-depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-119 Anciennement «art. 68bis».
-
-24
-
-281.1
-
-Loi fédérale
-
 n’apparaît qu’au cours de la procédure que le débiteur est placé sous
 un régime de communauté, l’office procède sans délai à cette notification.
 2 Chaque époux peut faire opposition au commandement de payer.
@@ -1755,6 +1750,32 @@ enchères.
 
 tion de biens.
 
+117
+118
+
+119
+120
+121
+122
+
+Anciennement «ch. Vbis».
+Introduit par l’art. 15 ch. 3 disp. fin. et trans. tit. XXIV à XXXIII CO (RO 53 185;
+FF 1928 I 233, 1932 I 217). Nouvelle teneur selon le ch. II 3 de la LF du 5 oct. 1984
+modifiant le CC, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1;
+FF 1979 II 1179).
+Anciennement «art. 68bis».
+Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. II 3 de la LF du 5 oct. 1984 modifiant le CC, en vigueur depuis le
+1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+25
+
+281.1
+
+Poursuite pour dettes et faillite
+
 VII.123
 Poursuite en cas de représentation légale ou de curatelle
 Art. 68c
@@ -1767,24 +1788,6 @@ sentant légal, la notification est faite à l’autorité responsable.
 2 Néanmoins, si la créance résulte de l’exercice d’une activité autorisée
 
 ou si elle est en rapport avec l’administration des revenus de son travail ou des biens laissés à sa disposition (art. 321, al. 2, 323, al. 1, 412,
-
-120
-121
-
-Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Introduit par le ch. II 3 de la LF du 5 oct. 1984 modifiant le CC, en vigueur depuis le
-1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-122 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-123 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-25
-
-281.1
-
-Poursuite pour dettes et faillite
-
 414, CC124), les actes de poursuite sont notifiés au débiteur et à son
 représentant légal.
 3 Si le débiteur est pourvu d’un conseil légal chargé de la gestion de
@@ -1813,9 +1816,22 @@ Art. 68e
 3. Limitation de
 la responsabilité
 
+123
+
 Si le débiteur ne répond que sur ses biens disponibles, il est possible de
 faire valoir dans la procédure de revendication (art. 106 à 109) qu’un
 bien saisi n’en fait pas partie.
+
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+124 RS 210
+125 RS 210
+
+26
+
+281.1
+
+Loi fédérale
 
 VIII.126 Commandement de payer et opposition127
 Art. 69
@@ -1827,11 +1843,6 @@ A. Commandement de payer
 mandement de payer.128
 2 Cet acte contient:
 
-124
-125
-126
-127
-
 1.
 
 les indications prescrites pour la réquisition de poursuite;
@@ -1841,20 +1852,6 @@ les indications prescrites pour la réquisition de poursuite;
 la sommation de payer dans les vingt jours le montant de la
 dette et les frais, ou, lorsque la poursuite a des sûretés pour
 objet, de les fournir dans ce délai;
-
-RS 210
-RS 210
-Anciennement «ch. VI».
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-128 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-26
-
-281.1
-
-Loi fédérale
 
 3.
 
@@ -1889,6 +1886,26 @@ notifier tous les commandements de payer en même temps.
 3 Aucune réquisition ne peut être exécutée avant celle qui est plus
 
 ancienne.
+
+126
+127
+
+Anciennement «ch. VI».
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+128 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+129 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+130 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+27
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 72
 4. Forme de la
 notification
@@ -1908,24 +1925,6 @@ preuve
 
 moyens de preuve afférents à sa créance à l’office des poursuites avant
 l’expiration du délai d’opposition.
-
-129
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-130 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-131 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-132 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-27
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Si le créancier ne s’exécute pas, le délai d’opposition n’en continue
 pas moins à courir. Dans un litige ultérieur, le juge tient néanmoins
 compte, lors de la décision relative aux frais de procédure, du fait que
@@ -1957,6 +1956,30 @@ dant motivée n’est pas limité par la suite aux moyens énoncés.
 
 265a) doit le mentionner expressément dans son opposition, sauf à être
 déchu du droit de faire valoir ce moyen.
+
+131
+132
+133
+134
+135
+
+28
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 3 Les dispositions sur l’opposition tardive (art. 77) et sur l’opposition
 
 dans la poursuite pour effets de change (art. 179, al. 1) sont réservées.
@@ -1970,22 +1993,6 @@ payer, destiné au créancier; s’il n’y a pas eu opposition, il en est égal
 2 Cet exemplaire est remis au créancier immédiatement après l’opposi-
 
 tion ou à l’expiration du délai d’opposition.
-
-133
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-134 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-135 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-28
-
-281.1
-
-Loi fédérale
-
 Art. 77136
 4. Opposition
 tardive en cas de
@@ -2020,6 +2027,17 @@ Art. 78
 2 Si le débiteur ne conteste qu’une partie de la dette, la poursuite peut
 être continuée pour la somme reconnue.
 
+136
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+29
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 79137
 D. Annulation de 1 Le créancier à la poursuite duquel il est fait opposition agit par la
 l’opposition
@@ -2040,20 +2058,6 @@ assigne au débiteur un délai de dix jours pour soulever les exceptions
 prévues à l’art. 81, al. 2. Si le débiteur soulève de telles exceptions, le
 créancier ne peut requérir la continuation de la poursuite qu’après
 avoir obtenu une décision du juge de la mainlevée au for de la poursuite.
-
-136
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-137 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-29
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 80138
 2. Par la mainlevée définitive
 a. Titre de
@@ -2091,6 +2095,23 @@ b. Exceptions
 une autorité de la Confédération ou du canton dans lequel la poursuite
 a lieu, le juge ordonne la mainlevée définitive de l’opposition, à moins
 que l’opposant ne prouve par titre que la dette a été éteinte ou qu’il a
+
+137
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+138 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+139 Introduit par le ch. 3 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+140 RS 822.41
+
+30
+
+281.1
+
+Loi fédérale
+
 obtenu un sursis, postérieurement au jugement, ou qu’il ne se prévale
 de la prescription.141
 2 Si le jugement exécutoire a été rendu dans un autre canton, l’oppo-
@@ -2104,33 +2125,10 @@ Art. 82
 3. Par la mainlevée provisoire
 a. Conditions
 
-138
-139
-140
-141
-142
-
-30
-
 1 Le créancier dont la poursuite se fonde sur une reconnaissance de
 
 dette constatée par acte authentique ou sous seing privé peut requérir la
 mainlevée provisoire.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. 3 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
-en vigueur depuis le 1er janv. 2008 (RS 822.41).
-RS 822.41
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
 2 Le juge la prononce si le débiteur ne rend pas immédiatement vrai-
 
 semblable sa libération.143
@@ -2155,6 +2153,33 @@ définitives.145
 l’action en libération de dette et le jugement. Le juge de la faillite met
 toutefois fin aux effets de l’inventaire lorsque les conditions pour
 l’ordonner ne sont plus réunies.146
+
+141
+142
+143
+144
+145
+146
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+31
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 84147
 4. Procédure de
 mainlevée
@@ -2172,38 +2197,12 @@ juge
 1. En procédure
 sommaire
 
-143
-144
-145
-146
-147
-148
-
 Le débiteur poursuivi peut en tout temps requérir du tribunal du for de
 la poursuite l’annulation de la poursuite, s’il prouve par titre que la
 dette est éteinte en capital, intérêts et frais, ou la suspension de la
 poursuite, s’il prouve par titre que le créancier lui a accordé un sursis.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-31
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 85a149
+
 2. En procédure
 accélérée
 
@@ -2242,33 +2241,35 @@ droit de la répéter dans l’année par la voie de la procédure ordinaire.
 2 L’action est introduite au for de la poursuite ou à celui du défendeur,
 
 selon le choix du demandeur.
-3 En dérogation à l’art. 63 du code des obligations (CO)150, la preuve
 
-que la somme n’était pas due est la seule qui incombe au demandeur.151
-Art. 87
-G. Poursuites
-en réalisation de
-gages et pour
-effets de change
+147
 
-149
-
-En matière de réalisation de gages, le commandement de payer est régi
-par les dispositions spéciales des art. 151 à 153; le commandement de
-payer et l’opposition dans la poursuite pour effets de change sont régis
-par les dispositions spéciales des art. 178 à 189.
-
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-150 RS 220
-151 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+148 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+149 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 32
 
 281.1
 
 Loi fédérale
+
+3 En dérogation à l’art. 63 du code des obligations (CO)150, la preuve
+que la somme n’était pas due est la seule qui incombe au demandeur.151
+
+Art. 87
+G. Poursuites
+en réalisation de
+gages et pour
+effets de change
+
+En matière de réalisation de gages, le commandement de payer est régi
+par les dispositions spéciales des art. 151 à 153; le commandement de
+payer et l’opposition dans la poursuite pour effets de change sont régis
+par les dispositions spéciales des art. 178 à 189.
 
 IX. Continuation de la poursuite152
 Art. 88153
@@ -2290,31 +2291,16 @@ tement au créancier qui en fait la demande.
 convertie de nouveau en valeur légale suisse au cours du jour de la
 réquisition de continuer la poursuite.
 
-Titre troisième:154 De la poursuite par voie de saisie
-I.155 De la saisie
-Art. 89156
-A. Exécution de
-la saisie
-1. Moment
+150
+151
 
-152
-153
-154
-155
-156
-
-Lorsque le débiteur est sujet à la poursuite par voie de saisie, l’office,
-après réception de la réquisition de continuer la poursuite, procède
-sans retard à la saisie ou y fait procéder par l’office du lieu où se trouvent les biens à saisir.
-
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+RS 220
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Anciennement avant l’art. 88.
-Anciennement avant l’art. 88.
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+152 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+153 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 33
 
@@ -2322,7 +2308,18 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Poursuite pour dettes et faillite
 
+Titre troisième:154 De la poursuite par voie de saisie
+I.155 De la saisie
+Art. 89156
+A. Exécution de
+la saisie
+1. Moment
+
+Lorsque le débiteur est sujet à la poursuite par voie de saisie, l’office,
+après réception de la réquisition de continuer la poursuite, procède
+sans retard à la saisie ou y fait procéder par l’office du lieu où se trouvent les biens à saisir.
 Art. 90
+
 2. Avis
 
 Le débiteur doit être avisé de la saisie la veille au plus tard. L’avis rappelle les dispositions de l’art. 91.
@@ -2362,25 +2359,19 @@ teur a des créances ont, sous menace des peines prévues par la loi
 
 sur leurs obligations ainsi que sur les conséquences pénales de leur
 inobservation.
-Art. 92
-4. Biens
-insaisissables
 
-157
+154
+155
+156
 
-1 Sont insaisissables:
-
-1.160 les objets réservés à l’usage personnel du débiteur ou de sa
-famille, tels que les vêtements, effets personnels, ustensiles de
-ménage, meubles ou autres objets mobiliers, en tant qu’ils sont
-indispensables;
-
+Anciennement avant l’art. 88.
+Anciennement avant l’art. 88.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+157 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 158 RS 311.0
 159 RO 2005 79
-160 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
 
 34
 
@@ -2388,6 +2379,16 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Loi fédérale
 
+Art. 92
+4. Biens
+insaisissables
+
+1 Sont insaisissables:
+
+1.160 les objets réservés à l’usage personnel du débiteur ou de sa
+famille, tels que les vêtements, effets personnels, ustensiles de
+ménage, meubles ou autres objets mobiliers, en tant qu’ils sont
+indispensables;
 1a.161 les animaux qui vivent en milieu domestique et ne sont pas
 gardés dans un but patrimonial ou de gain;
 2.162 les objets et livres du culte;
@@ -2405,10 +2406,8 @@ d’une personne astreinte au service civil ainsi que l’habillement, l’équi
 servir dans la protection civile;
 7.167 le droit aux rentes viagères constituées en vertu des art. 516 à
 520 CO168;
-8.169 les prestations d’assistance et subsides alloués par une caisse
-ou société de secours en cas de maladie, d’indigence, de décès,
-etc.;
 
+160
 161
 162
 163
@@ -2417,25 +2416,24 @@ etc.;
 166
 167
 168
-169
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. IV de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
 Nouvelle teneur selon l’art. 3 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon l’art. 3 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon l’art. 3 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RS 824.0).
+en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 RS 220
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
 
 35
 
@@ -2443,6 +2441,9 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Poursuite pour dettes et faillite
 
+8.169 les prestations d’assistance et subsides alloués par une caisse
+ou société de secours en cas de maladie, d’indigence, de décès,
+etc.;
 9.170 les rentes, indemnités en capital et autres prestations allouées à
 la victime ou à ses proches pour lésions corporelles, atteinte à
 la santé ou mort d’homme, en tant qu’elles constituent une
@@ -2461,11 +2462,8 @@ comme détenteurs de la puissance publique;
 d’admettre d’emblée que le produit de leur réalisation excéderait de si
 peu le montant des frais que leur saisie ne se justifie pas. Ils sont toutefois mentionnés avec leur valeur estimative dans le procès-verbal de
 saisie.177
-3 Les objets mentionnés à l’al. 1, ch. 1 à 3, sont saisissables lorsqu’ils
 
-ont une valeur élevée; ils ne peuvent cependant être enlevés au débiteur que si le créancier met à la disposition de ce dernier, avant leur
-enlèvement, des objets de remplacement qui ont la même valeur
-d’usage, ou la somme nécessaire à leur acquisition.178
+169
 170
 171
 172
@@ -2476,14 +2474,15 @@ d’usage, ou la somme nécessaire à leur acquisition.178
 176
 
 177
-178
 
 36
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 RS 831.10
 RS 831.20
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
@@ -2492,19 +2491,22 @@ ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
 RO 2007 6055 art. 35]. Actuellement "au sens de l’art. 20 de la LF du 6 oct. 2006 sur les
 prestations complémentaires à l’AVS et à l’AI" (RS 831.30).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par l’art. 3 de la LF du 28 sept. 1949 (RO 1950 I 57; FF 1948 I 1201). Nouvelle
 teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
 Loi fédérale
 
+3 Les objets mentionnés à l’al. 1, ch. 1 à 3, sont saisissables lorsqu’ils
+
+ont une valeur élevée; ils ne peuvent cependant être enlevés au débiteur que si le créancier met à la disposition de ce dernier, avant leur
+enlèvement, des objets de remplacement qui ont la même valeur
+d’usage, ou la somme nécessaire à leur acquisition.178
 4 Sont réservées les dispositions spéciales sur l’insaisissabilité figurant
 
 dans la loi fédérale du 2 avril 1908 sur le contrat d’assurance179
@@ -2555,24 +2557,22 @@ dans les vignes, avant le 20 août.
 2 L’aliénation faite par le débiteur antérieurement ou à ces époques
 
 mêmes n’est pas opposable au saisissant.
-3 Sont réservés les droits des créanciers garantis par des gages immo-
-
-biliers sur les récoltes pendantes faisant partie intégrante de l’immeuble grevé, à la condition toutefois que le créancier ait lui-même requis
-la poursuite en réalisation de son gage avant que les récoltes saisies
-aient été réalisées.184
+178
 179
 180
 181
 182
+183
 
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 RS 221.229.1
 RS 231.1
 RS 311.0. Actuellement «l’art. 83 al. 2».
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-183 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-184 Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 37
 
@@ -2580,6 +2580,11 @@ Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv.
 
 Poursuite pour dettes et faillite
 
+3 Sont réservés les droits des créanciers garantis par des gages immo-
+
+biliers sur les récoltes pendantes faisant partie intégrante de l’immeuble grevé, à la condition toutefois que le créancier ait lui-même requis
+la poursuite en réalisation de son gage avant que les récoltes saisies
+aient été réalisées. 184
 Art. 95
 7. Ordre
 de la saisie
@@ -2613,49 +2618,47 @@ conjoint ou le
 partenaire
 enregistré
 
-Les créances d’un époux contre son conjoint ou son partenaire enregistré ne sont saisies qu’en cas d’insuffisance des biens du poursuivi.
-
-Art. 96
-B. Effets
-de la saisie
-
+184
 185
 186
 187
 188
 
-189
-190
-
 38
+
+Les créances d’un époux contre son conjoint ou son partenaire enregistré ne sont saisies qu’en cas d’insuffisance des biens du poursuivi.
+
+Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. II 3 de la LF du 5 oct. 1984 modifiant le CC (RO 1986 122;
+FF 1979 II 1179). Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur
+le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+
+281.1
+
+Loi fédérale
+
+Art. 96
+B. Effets
+de la saisie
 
 1 Il est interdit au débiteur, sous menace des peines prévues par la loi
 
 (art. 169 CP189), de disposer des biens saisis sans la permission du préposé. Le fonctionnaire qui procède à la saisie attire expressément son
 attention sur cette interdiction ainsi que sur les conséquences pénales
 de sa violation.190
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. II 3 de la LF du 5 oct. 1984 modifiant le CC (RO 1986 122;
-FF 1979 II 1179). Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur
-le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
 2 Sous réserve des effets de la possession acquise par les tiers de bonne
 
 foi, les actes de disposition accomplis par le débiteur sont nuls dans la
-mesure où ils lèsent les droits que la saisie a conférés aux créanciers.191
+mesure où ils lèsent les droits que la saisie a conférés aux créanciers.
+191
+
 Art. 97
 C. Estimation.
 Etendue de la
@@ -2691,6 +2694,26 @@ constitués en sa faveur par la saisie.193
 
 trouvait nanti à titre de gage; il les restitue si la réalisation n’en a pas
 lieu.
+
+189
+190
+
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+191 Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245 tit. fin.
+art. 60; FF 1904 IV 1, 1907 VI 402).
+192 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+193 Nouvelle teneur selon le ch. I de la LF du 3 avril 1924, en vigueur depuis le 1er janv. 1925
+(RO 40 379; FF 1921 I 579).
+
+39
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 99
 2. Pour les
 créances
@@ -2707,23 +2730,8 @@ des créances
 
 L’office pourvoit à la conservation des droits saisis et à l’encaissement
 des créances échues.
-
-191
-192
-
-Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-193 Nouvelle teneur selon le ch. I de la LF du 3 avril 1924, en vigueur depuis le 1er janv. 1925
-(RO 40 379 384; FF 1921 I 579).
-
-39
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 101194
+
 4. Pour les
 immeubles
 a. Annotation au
@@ -2762,6 +2770,22 @@ fruits
 2 Si le débiteur est sans ressources, il est prélevé ce qui est nécessaire à
 
 son entretien et à celui de sa famille.
+
+194
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+195 Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
+196 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+40
+
+281.1
+
+Loi fédérale
+
 Art. 104
 5. Pour les biens
 communs
@@ -2773,26 +2797,10 @@ Art. 105197
 conservation des
 biens saisis
 
-194
-
 Le créancier qui en est requis est tenu de faire l’avance des frais de
 conservation des biens saisis.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-195 Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
-196 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-197 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-40
-
-281.1
-
-Loi fédérale
-
 Art. 106198
+
 E. Prétentions de
 tiers (revendication)
 1. Mention et
@@ -2837,6 +2845,22 @@ paraît mieux fondée que celle du tiers;
 
 un immeuble et que la prétention ne résulte pas du registre foncier.
 
+197
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+198 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+199 RS 210
+200 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+41
+
+281.1
+
+Poursuite pour dettes et faillite
+
 2 L’office des poursuites leur assigne un délai de dix jours à cet effet.
 3 A la demande du débiteur ou du créancier, le tiers est invité à présen-
 
@@ -2850,21 +2874,6 @@ poursuite en question.
 de 20 jours au tiers pour ouvrir action en constatation de son droit
 contre celui qui le conteste. Si le tiers n’ouvre pas action, sa prétention
 n’est pas prise en considération dans la poursuite en question.
-
-198
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-199 RS 210
-200 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-41
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 108201
 b. En cas de
 possession ou de
@@ -2914,6 +2923,20 @@ domicilié à l’étranger.
 2 Lorsque l’action fondée sur l’art. 108, al. 1, est dirigée contre un
 
 défendeur domicilié en Suisse, elle est intentée au domicile de ce dernier.
+
+201
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+202 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+42
+
+281.1
+
+Loi fédérale
+
 3 Le for des actions relatives aux droits sur un immeuble est, dans tous
 les cas, au lieu de situation de l’immeuble ou de la partie de l’immeuble qui a la valeur la plus élevée.
 4 Le juge avise l’office des poursuites de l’introduction de l’action et
@@ -2923,20 +2946,6 @@ du jugement définitif. Le procès est instruit en la forme accélérée.
 
 due jusqu’au jugement définitif et les délais pour requérir la réalisation
 (art. 116) ne courent pas.
-
-201
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-202 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-42
-
-281.1
-
-Loi fédérale
-
 Art. 110203
 F. Participation à 1 Les créanciers qui requièrent la continuation de la poursuite dans les
 la saisie
@@ -2962,6 +2971,13 @@ privilégiée
 
 un délai de 40 jours à compter de l’exécution de la saisie:
 1.205 le conjoint ou le partenaire enregistré du débiteur;
+
+203
+204
+205
+206
+207
+
 2.
 
 les enfants et les pupilles du débiteur, ainsi que les personnes
@@ -2978,6 +2994,21 @@ de leurs créances fondées sur les art. 334 et 334bis CC206;
 le bénéficiaire d’un contrat d’entretien viager en raison de sa
 créance fondée sur l’art. 529 CO207.
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+RS 210
+RS 220
+
+43
+
+281.1
+
+Poursuite pour dettes et faillite
+
 2 Toutefois, les personnes mentionnées à l’al. 1, ch. 1 et 2, ne peuvent
 
 exercer leur droit que si la saisie a été exécutée pendant la durée du
@@ -2988,31 +3019,6 @@ tutélaire peut aussi participer à la saisie au nom des enfants, des pupilles e
 3 Si l’office des poursuites connaît les personnes ayant le droit de
 
 participer à la saisie, il les informe de celle-ci par pli simple.
-
-203
-204
-205
-206
-207
-208
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-RS 210
-RS 220
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-43
-
-281.1
-
-Poursuite pour dettes et faillite
-
 4 L’office des poursuites porte les demandes de participation à la con-
 
 naissance du débiteur et des créanciers; il leur assigne un délai de dix
@@ -3049,9 +3055,23 @@ Art. 114210
 aux créanciers et
 au débiteur
 
+208
+
 A l’expiration du délai de participation de 30 jours, l’office des poursuites notifie sans retard une copie du procès-verbal aux créanciers et
 au débiteur.
-Art. 115
+
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+209 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+210 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+44
+
+Loi fédérale
+
+281.1
 
 4. Procès-verbal
 de saisie valant
@@ -3060,25 +3080,12 @@ défaut de biens
 
 1 S’il n’y a pas de biens saisissables, le procès-verbal de saisie vaut
 
+Art. 115
 comme un acte de défaut de biens dans le sens de l’art. 149.
 2 Il tient lieu d’acte de défaut de biens provisoire et confère au créan-
 
 cier les droits mentionnés aux art. 271, ch. 5, et 285, lorsque les biens
 saisissables sont insuffisants d’après l’estimation.
-
-209
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-210 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-44
-
-281.1
-
-Loi fédérale
-
 3 L’acte de défaut de biens provisoire confère en outre au créancier le
 
 droit d’exiger dans le délai d’une année prévu à l’art. 88, al. 2, la saisie
@@ -3113,9 +3120,6 @@ fait partie.
 2 Les créanciers peuvent même requérir la réalisation des biens dont ils
 
 n’ont saisi que la plus-value (art. 110, al. 3).
-Art. 118
-3. En cas de
-saisie provisoire
 
 211
 212
@@ -3123,19 +3127,16 @@ saisie provisoire
 214
 215
 
-Le créancier dont la saisie n’est que provisoire ne peut requérir la
-réalisation. Les délais de l’art. 116 ne courent pas à son égard.
-
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Tit. abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette modification
+dans tout le présent texte.
 
 45
 
@@ -3143,7 +3144,14 @@ modification dans tout le présent texte.
 
 Poursuite pour dettes et faillite
 
+Art. 118
+3. En cas de
+saisie provisoire
+
+Le créancier dont la saisie n’est que provisoire ne peut requérir la
+réalisation. Les délais de l’art. 116 ne courent pas à son égard.
 Art. 119216
+
 4. Effets
 
 1 La réalisation s’opère conformément aux art. 122 à 143a.
@@ -3181,42 +3189,32 @@ de la réception de la réquisition.219
 2 Les récoltes pendantes ne peuvent être réalisées avant maturité sans
 
 le consentement du débiteur.
-Art. 123220
-b. Sursis à la
-réalisation
 
 216
-217
 
-218
-219
-220
-221
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+217 Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette modification
+dans tout le présent texte.
+218 Tit. abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+219 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 46
-
-1 Si le débiteur rend vraisemblable qu’il peut acquitter sa dette par
-
-acomptes, et s’il s’engage à verser à l’office des poursuites des acomptes réguliers et appropriés, le préposé peut renvoyer la réalisation de
-douze mois au plus, une fois le premier versement effectué.221
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
-modification dans tout le présent texte.
-Tit. abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon l’art. 5 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
 
 281.1
 
 Loi fédérale
 
+Art. 123220
+b. Sursis à la
+réalisation
+
+1 Si le débiteur rend vraisemblable qu’il peut acquitter sa dette par
+
+acomptes, et s’il s’engage à verser à l’office des poursuites des acomptes réguliers et appropriés, le préposé peut renvoyer la réalisation de
+douze mois au plus, une fois le premier versement effectué.221
 2 Dans les poursuites requises en raison de créances colloquées en
 
 première classe (art. 219, al. 4), la réalisation peut être renvoyée de six
@@ -3254,25 +3252,26 @@ d’une publication qui en indique le lieu, le jour et l’heure.
 2 La publicité à donner à cet avis et le mode, le lieu et le jour des
 
 enchères226, sont déterminés par le préposé de la manière qu’il estime
-la plus favorable pour les intéressés. L’insertion dans la feuille officielle n’est pas de rigueur.
 
+220
+221
 222
 223
 224
 225
-226
 
+Nouvelle teneur selon l’art. 5 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 47
 
@@ -3280,6 +3279,7 @@ modification dans tout le présent texte.
 
 Poursuite pour dettes et faillite
 
+la plus favorable pour les intéressés. L’insertion dans la feuille officielle n’est pas de rigueur.
 3 Si le débiteur, le créancier et les tiers intéressés ont en Suisse une
 résidence connue ou un représentant, l’office des poursuites les informe au moins trois jours à l’avance, par pli simple, des lieu, jour et
 heure des enchères.227
@@ -3316,45 +3316,48 @@ paiement et
 conséquences de
 la demeure
 
-1 Le prix d’adjudication est payé comptant.231
-2 Toutefois le préposé peut accorder un terme de vingt jours au plus.
+226
 
-Dans tous les cas la délivrance n’a lieu que contre paiement232.
-3 Si le paiement n’est pas effectué dans le délai, l’office ordonne une
-
-nouvelle enchère à laquelle l’art. 126 est applicable.233
-4 Le précédent adjudicataire et ses cautions sont tenus de la moins-
-
-value sur le prix des premières enchères, ainsi que de tout autre dommage. La perte d’intérêt est calculée au taux de 5 %.
 227
 228
 229
 230
 231
 232
-233
 
 48
 
+1 Le prix d’adjudication est payé comptant.231
+2 Toutefois le préposé peut accorder un terme de vingt jours au plus.
+
+Dans tous les cas la délivrance n’a lieu que contre paiement232.
+
+Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette
+modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon l’art. 6 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon l’art. 6 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 La teneur de cette phrase correspond aux textes allemand et italien. Le texte français du
 RO contenait une faute manifeste de rédaction.
-Nouvelle teneur selon l’art. 7 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
 
 281.1
 
 Loi fédérale
 
+3 Si le paiement n’est pas effectué dans le délai, l’office ordonne une
+
+nouvelle enchère à laquelle l’art. 126 est applicable.233
+4 Le précédent adjudicataire et ses cautions sont tenus de la moins-
+
+value sur le prix des premières enchères, ainsi que de tout autre dommage. La perte d’intérêt est calculée au taux de 5 %.
 Art. 130
 3. Vente de
 gré à gré
@@ -3389,32 +3392,22 @@ poursuites. La somme qu’ils pourront obtenir servira, dans ce cas, à
 couvrir leurs propres créances et les frais. Le solde est remis à l’office
 des poursuites.237
 
-Art. 132238
-5. Procédures
-spéciales de
-réalisation
-
+233
 234
 235
 236
 237
-238
 
-1 Lorsqu’il s’agit de biens non spécifiés aux articles précédents, tels
-
-qu’un usufruit, une part dans une succession indivise, dans une indivision de famille, dans une société ou dans une autre communauté, le
-préposé demande à l’autorité de surveillance de fixer le mode de réalisation.
-
+Nouvelle teneur selon l’art. 7 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
+(RO 1950 I 57; FF 1948 I 1201).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon l’art. 8 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
+(RO 1995 1227; FF 1991 III 1).
 
 49
 
@@ -3422,6 +3415,15 @@ Nouvelle teneur selon l’art. 8 de la LF du 28 sept. 1949, en vigueur depuis le
 
 Poursuite pour dettes et faillite
 
+Art. 132238
+5. Procédures
+spéciales de
+réalisation
+
+1 Lorsqu’il s’agit de biens non spécifiés aux articles précédents, tels
+
+qu’un usufruit, une part dans une succession indivise, dans une indivision de famille, dans une société ou dans une autre communauté, le
+préposé demande à l’autorité de surveillance de fixer le mode de réalisation.
 2 La même règle est valable pour la réalisation des inventions, des
 
 titres de protection des variétés, des dessins et modèles industriels, des
@@ -3457,6 +3459,29 @@ réception de la réquisition de réaliser.
 
 iers gagistes et saisissants, la réalisation peut avoir lieu même avant
 qu’un créancier ne soit en droit de la requérir.
+
+238
+239
+240
+241
+242
+
+50
+
+Nouvelle teneur selon l’art. 8 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
+(RO 1950 I 57; FF 1948 I 1201).
+Nouvelle teneur selon l’art. 52 ch. 1 de la LF du 20 mars 1975 sur la protection des
+obtentions végétales, en vigueur depuis le 1er juin 1977 (RO 1977 862; FF 1974 I 1409).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Tit. abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 Art. 134
 2. Conditions des 1 L’office des poursuites arrête les conditions des enchères d’après
 enchères
@@ -3465,23 +3490,6 @@ a. Dépôt
 2 Les conditions restent déposées au moins dix jours avant les enchères
 
 au bureau de l’office, où chacun peut en prendre connaissance.
-
-239
-
-Nouvelle teneur selon l’art. 52 ch. 1 de la LF du 20 mars 1975 sur la protection des
-obtentions végétales, en vigueur depuis le 1er juin 1977 (RS 232.16).
-240 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-241 Tit. abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-242 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-50
-
-281.1
-
-Loi fédérale
-
 Art. 135
 b. Contenu
 
@@ -3524,6 +3532,23 @@ droits
 
 l’indication des lieu, jour et heure des enchères;
 
+243
+244
+
+RS 210
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+245 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+246 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+51
+
+281.1
+
+Poursuite pour dettes et faillite
+
 2.
 
 l’indication de la date à partir de laquelle les conditions des
@@ -3532,31 +3557,12 @@ enchères seront déposées;
 3.247 la sommation aux créanciers gagistes et autres intéressés de
 produire à l’office des poursuites, dans le délai de 20 jours,
 leurs droits sur l’immeuble, notamment leurs réclamations
-243
-244
-
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-245 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-246 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-247 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-51
-
-281.1
-
-Poursuite pour dettes et faillite
-
 d’intérêts et de frais. Avertissement leur sera donné que, passé
 ce délai, ils seront exclus de la répartition, pour autant que
 leurs droits ne soient pas inscrits au registre foncier.
 3 Cette sommation s’adresse aussi à ceux qui ont des droits de servi-
 
-tude, s’il y a lieu d’appliquer encore la législation cantonale.248
+tude, s’il y a lieu d’appliquer encore la législation cantonale. 248
 Art. 139249
 b. Avis aux
 intéressés
@@ -3585,34 +3591,40 @@ Art. 141251
 d. Sursis aux
 enchères
 
+247
+248
+249
+250
+251
+
+52
+
 1 Lorsqu’un droit inscrit à l’état des charges est litigieux, il est sursis
 
 aux enchères jusqu’au règlement du litige si l’on peut admettre que
 celui-ci influe sur le montant du prix d’adjudication ou que les enchères léseraient d’autres intérêts légitimes, si elles étaient pratiquées
 avant que le litige ne soit réglé.
-2 Lorsque seule est litigieuse la qualité d’accessoire ou la question de
 
-savoir si un accessoire ne sert de gage qu’à certains créanciers gagistes
-à l’exclusion des autres, les enchères de l’immeuble et de l’accessoire
-peuvent avoir lieu avant que le litige ne soit réglé.
-
-248
-249
-
-Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-250 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-251 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-52
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
 Loi fédérale
 
+2 Lorsque seule est litigieuse la qualité d’accessoire ou la question de
+
+savoir si un accessoire ne sert de gage qu’à certains créanciers gagistes
+à l’exclusion des autres, les enchères de l’immeuble et de l’accessoire
+peuvent avoir lieu avant que le litige ne soit réglé.
 Art. 142252
 e. Double mise
 à prix
@@ -3655,22 +3667,15 @@ révoquée et l’office des poursuites ordonne immédiatement de nouvelles ench
 2 Le précédent adjudicataire et ses cautions sont tenus de la moins-
 
 value sur le prix des premières enchères ainsi que de tout autre dommage. La perte d’intérêts est calculée au taux du 5 %.
-Art. 143a255
-6. Dispositions
-complémentaires
-
-Les art. 123 et 132a s’appliquent en outre à la réalisation des immeubles.
 
 252
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 253 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 254 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-255 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 53
 
@@ -3678,7 +3683,13 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Poursuite pour dettes et faillite
 
+Art. 143a255
+6. Dispositions
+complémentaires
+
+Les art. 123 et 132a s’appliquent en outre à la réalisation des immeubles.
 Art. 143b256
+
 7. Vente de
 gré à gré
 
@@ -3718,16 +3729,7 @@ Art. 145260
 2. Saisie
 complémentaire
 
-1 Lorsque le produit de la réalisation ne suffit pas à désintéresser les
-
-créanciers, l’office des poursuites exécute aussitôt une saisie complémentaire et réalise les biens saisis le plus rapidement possible. Une
-autre réquisition d’un créancier n’est pas nécessaire et l’office n’est
-pas tenu de respecter les délais ordinaires.
-2 Si l’office des poursuites a procédé entre-temps à une autre saisie, les
-
-droits ainsi acquis ne sont pas touchés par la saisie complémentaire.
-3 Les dispositions sur la participation (art. 110 et 111) sont applicables.
-
+255
 256
 257
 258
@@ -3736,19 +3738,32 @@ droits ainsi acquis ne sont pas touchés par la saisie complémentaire.
 
 54
 
+1 Lorsque le produit de la réalisation ne suffit pas à désintéresser les
+
+créanciers, l’office des poursuites exécute aussitôt une saisie complémentaire et réalise les biens saisis le plus rapidement possible. Une
+
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 Tit. abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
 Loi fédérale
+
+autre réquisition d’un créancier n’est pas nécessaire et l’office n’est
+pas tenu de respecter les délais ordinaires.
+2 Si l’office des poursuites a procédé entre-temps à une autre saisie, les
+
+droits ainsi acquis ne sont pas touchés par la saisie complémentaire.
+3 Les dispositions sur la participation (art. 110 et 111) sont applicables.
 
 Art. 146261 262
 3. Etat de
@@ -3788,6 +3803,29 @@ ouvrir contre celui-ci une action en contestation de l’état de collocation; l
 défendeur selon le tableau de distribution est dévolu au demandeur,
 dans la mesure nécessaire à couvrir sa perte et les frais de procès. Le
 solde éventuel est remis au défendeur.265
+
+261
+262
+263
+264
+265
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Voir la disp. fin. 24 mars 2000 à la fin de la présente loi.
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+55
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 149
 4. Acte de
 défaut de biens
@@ -3800,35 +3838,6 @@ gralement reçoit un acte de défaut de biens pour le montant impayé. Le
 débiteur reçoit une copie de l’acte de défaut de biens.266
 1bis L’office des poursuites délivre l’acte de défaut de biens dès que le
 montant de la perte est établi.267
-
-261
-262
-263
-264
-265
-266
-267
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Voir la disp. fin. 24 mars 2000 à la fin de la présente loi.
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-55
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Cet acte vaut comme reconnaissance de dette dans le sens de l’art. 82
 
 et confère les droits mentionnés aux art. 271, ch. 5, et 285.
@@ -3863,32 +3872,39 @@ Art. 150270
 du titre de la
 créance
 
+266
+267
+268
+269
+270
+
+56
+
 1 Le créancier intégralement désintéressé est tenu de remettre son titre
 
 acquitté à l’office des poursuites à l’intention du débiteur.
-2 Le créancier désintéressé partiellement conserve son titre; toutefois
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
+2 Le créancier désintéressé partiellement conserve son titre; toutefois
 l’office y atteste, ou y fait attester par l’autorité compétente, la somme
 pour laquelle le titre demeure valable.
 3 L’office des poursuites pourvoit aux radiations et modifications de
 
 servitudes, charges foncières, gages immobiliers et droits personnels
 annotés au registre foncier.
-
-268
-269
-
-Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-270 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-56
-
-281.1
-
-Loi fédérale
 
 Titre quatrième: De la poursuite en réalisation du gage
 Art. 151271
@@ -3931,10 +3947,6 @@ le délai de paiement est d’un mois, s’il s’agit d’un gage mobilier; de 
 2.276 l’avertissement porte que le gage sera réalisé si le débiteur
 n’obtempère pas au commandement de payer ou ne forme pas
 opposition.
-2 S’il s’agit d’un immeuble loué ou affermé et si le créancier gagiste
-
-poursuivant exige que le gage comprenne les loyers et fermages
-(art. 806 CC277 ), l’office des poursuites avise de la poursuite les locataires et les fermiers et les invite à payer en ses mains les loyers et fermages qui viendront à échéance.278
 
 271
 272
@@ -3942,23 +3954,17 @@ poursuivant exige que le gage comprenne les loyers et fermages
 274
 275
 276
-277
-278
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 RS 210
 RS 211.231
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 210
-Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210). Nouvelle
-teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 57
 
@@ -3966,6 +3972,10 @@ teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 
 
 Poursuite pour dettes et faillite
 
+2 S’il s’agit d’un immeuble loué ou affermé et si le créancier gagiste
+
+poursuivant exige que le gage comprenne les loyers et fermages
+(art. 806 CC277 ), l’office des poursuites avise de la poursuite les locataires et les fermiers et les invite à payer en ses mains les loyers et fermages qui viendront à échéance. 278
 Art. 153
 2. Rédaction.
 Situation du tiers
@@ -3992,11 +4002,47 @@ opposition au même titre que le débiteur.283
 le tiers a introduit la procédure de purge hypothécaire
 (art. 828 et 829 CC), l’immeuble ne peut être réalisé que si le créancier
 poursuivant prouve à l’office des poursuites, après la fin de la procédure, qu’il possède encore sur ledit immeuble un gage garantissant sa
-créance.284
+créance. 284
 
 4 Sont en outre applicables les dispositions des art. 71 à 86, concernant
 
 le commandement de payer et l’opposition.285
+
+277
+278
+
+279
+280
+281
+282
+283
+284
+
+285
+
+58
+
+RS 210
+Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245 tit. fin.
+art. 60; FF 1904 IV 1, 1907 VI 402). Nouvelle teneur selon le ch. I de la LF du 16 déc.
+1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+RS 210
+RS 211.231
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245 tit. fin.
+art. 60; FF 1904 IV 1, 1907 VI 402). Nouvelle teneur selon le ch. I de la LF du 16 déc.
+1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+Anciennement al. 3.
+
+281.1
+
+Loi fédérale
+
 Art. 153a286
 C. Opposition.
 Annulation de
@@ -4014,38 +4060,6 @@ mainlevée, il peut ouvrir action dans les dix jours à compter de la notificati
 3 S’il n’observe pas ces délais, l’avis aux locataires et aux fermiers est
 
 annulé.
-
-279
-280
-281
-282
-283
-284
-
-285
-286
-
-58
-
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-RS 210
-RS 211.231
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
-Introduit par l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210). Nouvelle
-teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Anciennement al. 3.
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
 Art. 154
 D. Délais de
 réalisation
@@ -4077,6 +4091,24 @@ conditions d’enchères (art. 135) prescrivent toutefois que la part du
 prix de réalisation afférente à la créance du poursuivant doit être payée
 en espèces, sauf convention contraire entre les intéressés. Elles prescrivent en outre que les charges foncières inscrites au registre foncier
 en faveur du poursuivant doivent être radiées.
+
+286
+
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+287 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+288 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+289 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+59
+
+281.1
+
+Poursuite pour dettes et faillite
+
 2 Les titres de gage créés au nom du propriétaire ou au porteur et don-
 
 nés en nantissement par le propriétaire, seront ramenés au montant du
@@ -4090,30 +4122,6 @@ d’administration, de réalisation et de distribution.290
 2 Le produit net est distribué aux créanciers gagistes jusqu’à concur-
 
 rence de leurs créances, intérêts jusqu’au moment de la dernière réalisation et frais de poursuite compris.291
-
-287
-288
-289
-290
-291
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-59
-
-281.1
-
-Poursuite pour dettes et faillite
-
 3 Lorsque le produit ne suffit pas pour payer intégralement les créanc-
 
 iers, le préposé détermine le rang et le dividende afférent à chacun
@@ -4133,10 +4141,33 @@ certificat d’insuffisance de gage.292
 2 Le créancier perdant peut procéder par voie de saisie ou de faillite,
 
 suivant la qualité du débiteur, à moins que son droit ne résulte d’une
-lettre de rente ou d’une autre charge foncière. Il est dispensé du commandement de payer, s’il agit dans le mois.293
+lettre de rente ou d’une autre charge foncière. Il est dispensé du commandement de payer, s’il agit dans le mois. 293
 3 Le certificat d’insuffisance de gage vaut reconnaissance de dette au
 
 sens de l’art. 82.294
+
+290
+291
+292
+293
+294
+
+60
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
 
 Titre cinquième: De la poursuite par voie de faillite
 I. De la poursuite ordinaire par voie de faillite
@@ -4164,29 +4195,6 @@ la date du commandement de payer;
 
 3.296 l’avertissement que le créancier pourra requérir la faillite à
 l’expiration d’un délai de 20 jours;
-
-292
-293
-294
-295
-296
-
-60
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
 4.297 l’avis que le débiteur peut, dans les dix jours, recourir devant
 l’autorité de surveillance (art. 17), s’il estime n’être pas sujet à
 la poursuite par voie de faillite.
@@ -4207,10 +4215,35 @@ B. Inventaire des
 biens
 1. Décision
 
+295
+296
+297
+298
+299
+300
+
 A la demande du créancier, le juge de la faillite décide, si cette mesure
 lui paraît nécessaire, qu’il sera dressé inventaire des biens du débiteur.
-Art. 163
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+
+61
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 163
 2. Exécution
 
 1 L’office des poursuites dresse l’inventaire. Il ne peut commencer
@@ -4233,34 +4266,6 @@ avoir abandonné pour son entretien et celui de sa famille.
 2 Le préposé attire expressément l’attention du débiteur sur ses obliga-
 
 tions ainsi que sur les conséquences pénales de leur inobservation.
-
-297
-298
-299
-300
-301
-302
-303
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 311.0
-
-61
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 165
 b. Durée
 
@@ -4285,10 +4290,32 @@ le jugement définitif.305
 Art. 167
 2. Retrait
 
+301
+302
+303
+304
+305
+
+62
+
 Le créancier qui a retiré la réquisition de faillite ne peut la renouveler
 qu’un mois après.
-Art. 168
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
+Art. 168
 3. Audience de
 faillite
 
@@ -4308,25 +4335,10 @@ Art. 170
 5. Mesures
 conservatoires
 
-304
-
 Le juge peut ordonner préalablement toutes mesures conservatoires
 qu’il estime nécessaires dans l’intérêt des créanciers.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-305 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-306 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-62
-
-281.1
-
-Loi fédérale
-
 Art. 171307
+
 D. Jugement de
 faillite
 1. Déclaration
@@ -4360,6 +4372,24 @@ de nullité
 
 surveillance saisie d’une plainte ou par le juge selon les art. 85 ou 85a,
 al. 2, le juge ajourne sa décision sur le jugement de faillite.309
+
+306
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+307 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+308 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+309 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+63
+
+281.1
+
+Poursuite pour dettes et faillite
+
 2 Si le juge lui-même estime qu’une décision nulle a été rendue dans la
 
 procédure antérieure (art. 22, al. 1), il ajourne également sa décision et
@@ -4373,35 +4403,10 @@ demande d’un
 sursis concordataire ou extraordinaire ou
 d’office
 
-307
-308
-309
-310
-311
-
 1 Si le débiteur ou un créancier ont introduit une demande de sursis
 
 concordataire ou de sursis extraordinaire, le tribunal peut ajourner le
 jugement de faillite.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par l’art. 12 de la LF du 28 sept. 1949 (RO 1950 I 57; FF 1948 I 1201). Nouvelle
-teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-63
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Le tribunal peut aussi ajourner d’office le jugement de faillite lors-
 
 qu’un concordat paraît possible; il transmet dans ce cas le dossier au
@@ -4430,6 +4435,34 @@ parties peuvent faire valoir des faits nouveaux lorsqu’ils se sont produits av
 2 L’autorité judiciaire supérieure peut annuler le jugement de faillite
 
 lorsque le débiteur, en déposant le recours, rend vraisemblable sa solvabilité et qu’il établit par titre que depuis lors:
+
+310
+311
+
+312
+313
+314
+315
+
+64
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par l’art. 12 de la LF du 28 sept. 1949 (RO 1950 I 57; FF 1948 I 1201). Nouvelle
+teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. II 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2004
+(RO 2004 2767; FF 2002 7476).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+RS 952.0
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 1.
 
 la dette, intérêts et frais compris, a été payée;
@@ -4452,24 +4485,8 @@ E. Moment
 de la déclaration
 de faillite
 
-312
-
 1 La faillite est ouverte au moment où le jugement la prononce.
 2 Le jugement constate ce moment.
-
-Introduit par le ch. II 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2004
-(RO 2004 2767 2776; FF 2002 7476).
-313 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-314 RS 952.0
-315 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-64
-
-281.1
-
-Loi fédérale
 
 Art. 176316
 F. Communication des
@@ -4513,39 +4530,12 @@ peut, alors même que la créance est garantie par un gage, requérir la
 poursuite pour effets de change, lorsque le débiteur est sujet à la poursuite par voie de faillite.
 2 Le créancier joint à sa réquisition l’effet de change ou le chèque.
 
-Art. 178
-B. Commandement de payer
-
-1 Après avoir constaté l’existence des conditions ci-dessus, l’office des
-
-poursuites notifie immédiatement le commandement de payer.
-2 Le commandement de payer énonce:318
-
-1.
-
-les indications de la réquisition de poursuite;
-
-2.319 la sommation de payer, dans les cinq jours, le montant de la
-créance et les frais.
-3.320 l’avis que le débiteur peut former opposition (art. 179) ou
-recourir devant l’autorité de surveillance (art. 17 et 20) pour
-violation de la loi;
 316
-317
-318
-319
-320
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2004 (Mention de la faillite au registre
-foncier), en vigueur depuis le 1er janv. 2005 (RO 2004 4033 4034; FF 2003 5935 5943).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon l’art. 15 ch. 4 disp. fin. et trans. tit. XXIV à XXXIII CO, en vigueur
-depuis le 1er juillet 1937 (RS 220 in fine).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+317 Nouvelle teneur selon le ch. I de la LF du 19 mars 2004 (Mention de la faillite au registre
+foncier), en vigueur depuis le 1er janv. 2005 (RO 2004 4033; FF 2003 5935 5943).
 
 65
 
@@ -4553,6 +4543,22 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Poursuite pour dettes et faillite
 
+Art. 178
+B. Commandement de payer
+
+1 Après avoir constaté l’existence des conditions ci-dessus, l’office des
+poursuites notifie immédiatement le commandement de payer.
+2 Le commandement de payer énonce:318
+
+1.
+
+les indications de la réquisition de poursuite;
+
+2. 319 la sommation de payer, dans les cinq jours, le montant de la
+créance et les frais.
+3.320 l’avis que le débiteur peut former opposition (art. 179) ou
+recourir devant l’autorité de surveillance (art. 17 et 20) pour
+violation de la loi;
 4.321 l’avis que le créancier peut requérir la faillite si le débiteur
 n’obtempère pas au commandement de payer bien qu’il n’ait
 pas formé opposition, ou si celle-ci a été écartée (art. 188).
@@ -4584,6 +4590,29 @@ fait mention.
 2 L’office remet ce double au créancier aussitôt après l’opposition ou
 
 l’expiration du délai d’opposition.
+318
+319
+320
+321
+322
+
+66
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon l’art. 15 ch. 4 disp. fin. et trans. tit. XXIV à XXXIII CO, en vigueur
+depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 Art. 181323
 3. Transmission
 au juge
@@ -4596,8 +4625,6 @@ Art. 182
 
 4. Recevabilité
 
-321
-
 Le juge déclare l’opposition recevable:
 1.
 
@@ -4608,19 +4635,6 @@ accordé un sursis;
 2.
 
 lorsqu’il allègue la fausseté du titre et que son dire paraît vraisemblable;
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-322 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-323 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-66
-
-281.1
-
-Loi fédérale
 
 3.
 
@@ -4637,7 +4651,7 @@ Mesures conservatoires
 
 vatoires nécessaires, notamment l’inventaire en conformité des art. 162
 à 165.
-2 Il peut aussi exiger que le créancier fournisse des sûretés.326
+2 Il peut aussi exiger que le créancier fournisse des sûretés. 326
 
 Art. 184
 6. Notification
@@ -4652,6 +4666,29 @@ notifiée aux parties.327
 
 invité à intenter dans les dix jours son action en paiement. Faute par lui
 d’obtempérer dans ce délai, le dépôt est restitué.
+
+323
+324
+325
+326
+327
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 220
+Nouvelle teneur selon l’art. 15 ch. 6 disp. fin. et trans. tit. XXIV à XXXIII CO, en vigueur
+depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+67
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 185328
 7. Recours
 
@@ -4664,32 +4701,10 @@ l’opposition
 déclarée
 recevable
 
-324
-325
-326
-327
-328
-
 Si l’opposition a été déclarée recevable, la poursuite est suspendue et
 le créancier fait valoir son droit par la voie de la procédure ordinaire.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-Nouvelle teneur selon l’art. 15 ch. 6 disp. fin. et trans. tit. XXIV à XXXIII CO, en vigueur
-depuis le 1er juillet 1937 (RS 220 in fine).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-67
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 187
+
 D. Action en
 répétition
 
@@ -4719,6 +4734,21 @@ réquisition de faillite. Il statue, même en l’absence des parties, dans les
 dix jours à compter du dépôt de la réquisition.
 2 Les art. 169, 170, 172, ch. 3, 173, 173a, 175 et 176 sont applicables.
 
+328
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+329 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+330 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+68
+
+281.1
+
+Loi fédérale
+
 III. Des cas de faillite sans poursuite préalable
 Art. 190
 A. A la
@@ -4746,19 +4776,6 @@ dans le cas de l’art. 309.
 2 Le débiteur qui a une résidence ou un représentant en Suisse est assi-
 
 gné à bref délai devant le juge pour être entendu.
-329
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-330 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-68
-
-281.1
-
-Loi fédérale
-
 Art. 191
 B. A la demande
 du débiteur
@@ -4784,6 +4801,13 @@ D. Succession
 répudiée ou
 insolvable
 
+331
+332
+333
+334
+335
+336
+
 1 L’autorité compétente informe le juge de la faillite de ce que:
 
 1.
@@ -4795,6 +4819,22 @@ que celle-ci est présumée répudiée (art. 566 et s. et 573 CC336);
 
 une succession dont la liquidation officielle a été requise ou
 ordonnée se révèle insolvable (art. 597 CC).
+
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 220
+Actuellement «820».
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 210
+
+69
+
+281.1
+
+Poursuite pour dettes et faillite
 
 2 Dans ces cas, le juge ordonne la liquidation selon les règles de la
 
@@ -4811,32 +4851,6 @@ suite préalable. L’art. 169 ne s’applique toutefois pas à la faillite pré
 2 La communication au registre du commerce (art. 176) n’a pas lieu si
 
 le débiteur n’était pas sujet à la poursuite par voie de faillite.
-
-331
-332
-333
-334
-335
-336
-337
-
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-Actuellement «820».
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-69
-
-281.1
-
-Poursuite pour dettes et faillite
 
 IV. De la révocation de la faillite
 Art. 195
@@ -4868,9 +4882,24 @@ B. En cas de
 succession
 répudiée
 
+337
+
 La liquidation par voie de faillite d’une succession répudiée est en
 outre arrêtée lorsque se présente, avant la clôture, un ayant droit qui
 déclare accepter la succession et qui fournit des sûretés pour le paiement des dettes.
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+338 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+339 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+70
+
+281.1
+
+Loi fédérale
 
 Titre sixième: Des effets juridiques de la faillite
 I. Des effets de la faillite quant aux biens du débiteur
@@ -4890,23 +4919,10 @@ Art. 198
 2. Bien remis en
 gage
 
-338
-
 Rentrent également dans la masse les biens sur lesquels il existe un
 gage, sous réserve des droits de préférence du créancier gagiste.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-339 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-70
-
-281.1
-
-Loi fédérale
-
 Art. 199
+
 3. Biens saisis ou 1 Les biens saisis non réalisés au moment de l’ouverture de la faillite et
 séquestrés
 
@@ -4938,13 +4954,24 @@ créances ou
 restitution du
 prix
 
+340
+
 Lorsque le failli a vendu une chose appartenant à autrui et n’en a pas
 touché le prix avant l’ouverture de la faillite, le propriétaire a le droit
 d’exiger la cession de la créance contre l’acheteur ou la restitution du
 prix, s’il a été versé à la masse, le tout contre remboursement de ce qui
 peut être dû à celle-ci pour ladite chose.
-Art. 203
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+71
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 203
 7. Droit de retrait 1 Les choses vendues et expédiées dont le débiteur n’a pas pris possesdu
 sion avant la déclaration de faillite peuvent être revendiquées par le
 vendeur
@@ -4959,22 +4986,10 @@ Art. 204
 B. Incapacité du
 failli de disposer
 
-340
-
 1 Sont nuls à l’égard des créanciers tous actes par lesquels le débiteur
 
 aurait disposé, depuis l’ouverture de la faillite, de biens appartenant à
 la masse.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-71
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Cependant si, avant la publication de la faillite, le débiteur a payé à
 
 l’échéance un billet de change souscrit par lui ou une lettre de change
@@ -5009,6 +5024,18 @@ liquidation de la faillite.
 3 Durant la procédure de faillite, le débiteur ne peut requérir l’ouver-
 
 ture d’une autre faillite en se déclarant insolvable (art. 191).
+
+341
+
+72
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 Art. 207342
 1 Sauf dans les cas d’urgence, les procès civils auxquels le failli est
 E. Suspension
@@ -5026,19 +5053,6 @@ conditions que les procès civils.
 3 Les délais de prescription et de péremption ne courent pas pendant
 
 les suspensions d’instance.
-341
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-342 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-72
-
-281.1
-
-Loi fédérale
-
 4 La présente disposition ne s’applique pas aux actions en dommages-
 
 intérêts pour cause d’injures et de lésions corporelles ni aux procédures relevant du droit de la famille.
@@ -5067,6 +5081,22 @@ rêts.
 courir jusqu’à la réalisation dans la mesure où le produit du gage
 dépasse le montant de la créance et des intérêts échus au moment de
 l’ouverture de la faillite.
+
+342
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+343 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+344 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+73
+
+281.1
+
+Poursuite pour dettes et faillite
+
 Art. 210345
 C. Créances
 subordonnées à
@@ -5090,22 +5120,6 @@ forme en une créance de valeur équivalente.
 
 n’est pas encore exécuté au moment de l’ouverture de la faillite ou qui
 ne l’est que partiellement, l’administration de la faillite peut se charger
-343
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-344 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-345 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-346 RS 220
-
-73
-
-281.1
-
-Poursuite pour dettes et faillite
-
 de l’effectuer en nature à la place du débiteur. Le contractant peut exiger des sûretés.347
 2bis Le droit de l’administration de la faillite prévu à l’al. 2 est cependant exclu dans le cas d’engagements à terme strict (art. 108, ch. 3,
 CO348), ainsi que dans celui d’opérations financières à terme, de swaps
@@ -5123,16 +5137,42 @@ E. Droit de
 résiliation du
 vendeur
 
+345
+346
+347
+348
+349
+350
+351
+
+74
+
 Celui qui, avant l’ouverture de la faillite, a vendu et livré un objet au
 débiteur ne peut ni résilier le contrat, ni réclamer l’objet, alors même
 qu’il se serait expressément réservé cette faculté.
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 220
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 210
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
+Art. 213
 F. Compensation
 1. Conditions
 
 1 Le créancier a le droit de compenser sa créance avec celle que le
 
-Art. 213
 failli peut avoir contre lui.
 2 Toute compensation est toutefois exclue:352
 
@@ -5141,36 +5181,6 @@ obligation née antérieurement ou qu’il ait dégrevé une chose
 mise en gage pour la dette du failli et qu’il possède sur cette
 chose un droit de propriété ou un droit réel limité (art. 110,
 ch. 1, CO354);
-
-347
-348
-349
-350
-351
-352
-353
-354
-
-74
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-
-281.1
-
-Loi fédérale
-
 2.
 
 lorsque le créancier du failli est devenu son débiteur ou celui
@@ -5194,13 +5204,39 @@ statutaires de la société coopérative ne peuvent pas être compensés.357
 Art. 214
 2. Contestation
 
+352
+353
+354
+355
+356
+357
+358
+
 La compensation peut être contestée lorsque le débiteur du failli a
 acquis, avant l’ouverture de la faillite, mais ayant connaissance de
 l’insolvabilité de son créancier, une créance contre lui, en vue de se
 procurer ou de procurer à un tiers, au moyen de la compensation, un
 avantage au préjudice de la masse.
-Art. 215359
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 220
+Abrogé par l’art. 13 de la LF du 28 sept. 1949 (RO 1950 I 57; FF 1948 I 1201).
+Introduit par l’art. 13 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
+(RO 1950 I 57; FF 1948 I 1201).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Anciennement al. 3.
+
+75
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 215359
 G. Obligations
 communes
 du failli
@@ -5220,34 +5256,10 @@ simultanées de
 plusieurs
 coobligés
 
-355
-356
-357
-358
-359
-360
-
 1 Lorsque plusieurs personnes engagées pour la même dette se trou-
 
 vent simultanément en faillite, le créancier peut faire valoir sa créance
 entière dans chacune des faillites.
-
-Abrogé par l’art. 13 de la LF du 28 sept. 1949 (RO 1950 I 57; FF 1948 I 1201).
-Introduit par l’art. 13 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Anciennement al. 3.
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-
-75
-
-281.1
-
-Poursuite pour dettes et faillite
-
 2 Si les dividendes réunis sont supérieurs au montant de la créance,
 
 l’excédent est dévolu aux masses qui ont payé au delà de la part dont
@@ -5281,10 +5293,23 @@ société en
 commandite et
 de leurs associés
 
+359
+
 1 Lorsqu’une société en nom collectif et un associé se trouvent simul-
 
 tanément en faillite, les créanciers de la société ne peuvent faire valoir
 dans la faillite de l’associé que la somme pour laquelle ils sont renvoyés perdants dans celle de la société. Les art. 216 et 217 sont applicables au paiement de ce solde par les différents associés.
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+360 RS 220
+
+76
+
+281.1
+
+Loi fédérale
+
 2 Si l’un des associés tombe en faillite sans qu’il y ait faillite de la
 
 société, les créanciers de celle-ci sont admis au passif pour le montant
@@ -5303,48 +5328,69 @@ produit des gages.363
 2 Lorsqu’une créance est garantie par plusieurs gages, le produit est
 
 imputé proportionnellement sur la dette.
-
-361
-
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-362 Voir la disp. fin. 24 mars 2000 à la fin de la présente loi.
-363 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-76
-
-281.1
-
-Loi fédérale
-
 3 L’ordre des créances garanties par gage immobilier, de même que
 
 l’extension de cette garantie aux intérêts et autres accessoires, sont
-réglés par les dispositions sur le gage immobilier.364
+réglés par les dispositions sur le gage immobilier. 364
 4 Les créances non garanties ainsi que les créances garanties qui n’ont
 
 pas été couvertes par le gage sont colloquées dans l’ordre suivant sur
 le produit des autres biens de la masse:
 Première classe
 a.365 les créances que le travailleur peut faire valoir en vertu du
-contrat de travail et qui sont nées ou qui sont devenues exigibles pendant le semestre précédant l’ouverture de la faillite,
-ainsi que les créances résultant d’une résiliation anticipée du
-contrat de travail pour cause de faillite de l’employeur et les
-créances en restitution de sûretés.
+contrat de travail et qui sont nées ou devenues exigibles pendant les six mois précédant l’ouverture de la faillite ou ultérieurement, au total jusqu’à concurrence du montant annuel
+maximal du gain assuré dans l’assurance-accidents obligatoire;
+abis.366 les créances que le travailleur peut faire valoir en restitution
+de sûretés;
+ater. 367 les créances que le travailleur peut faire valoir en vertu d’un
+plan social et qui sont nées ou devenues exigibles pendant les
+six mois précédant l’ouverture de la faillite ou ultérieurement.
+361
+362
+363
+364
+365
+
+366
+
+367
+
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Voir la disp. fin. 24 mars 2000 à la fin de la présente loi.
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RO 24 245
+tit. fin. art. 60; FF 1904 IV 1, 1907 VI 402).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 4921; FF 2009 7215 7225). Voir aussi la disp. trans. de cette modification à la
+fin du présent texte.
+Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 4921; FF 2009 7215 7225). Voir aussi la disp. trans. de cette modification à la
+fin du présent texte.
+Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 4921; FF 2009 7215 7225). Voir aussi la disp. trans. de cette modification à la
+fin du présent texte.
+
+77
+
+281.1
+
+Poursuite pour dettes et faillite
+
 b.
 
 les droits des assurés au sens de la loi fédérale du 20 mars
-1981 sur l’assurance-accidents366 ainsi que les prétentions
+1981 sur l’assurance-accidents368 ainsi que les prétentions
 découlant de la prévoyance professionnelle non obligatoire et
 les créances des institutions de prévoyance à l’égard des
 employeurs affiliés;
 
-c.367 les créances pécuniaires d’entretien et d’aliments découlant du
+c.369 les créances pécuniaires d’entretien et d’aliments découlant du
 droit de la famille ainsi que les créances pécuniaires
-d’entretien découlant de la loi du 18 juin 2004 sur le partenariat368 si ces créances sont nées dans les six mois précédant
+d’entretien découlant de la loi du 18 juin 2004 sur le partenariat370 si ces créances sont nées dans les six mois précédant
 l’ouverture de la faillite.
-Deuxième classe369
+Deuxième classe371
 a.
 
 les créances des personnes dont la fortune se trouvait placée
@@ -5356,41 +5402,14 @@ l’année qui suit;
 
 b.
 
-364
-365
-366
-367
-368
-369
-370
-371
-
 les créances de cotisations au sens de la loi fédérale du
-20 décembre 1946 sur l’assurance-vieillesse et survivants370,
-de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité371,
-
-Nouvelle teneur selon l’art. 58 tit. fin. CC, en vigueur depuis le 1er janv. 1912 (RS 210).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (Créances salariales), en vigueur
-depuis le 1er janv. 2005 (RO 2004 4031 4032; FF 2003 5811 5819).
-RS 832.20
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-RS 211.231
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2531 2532; FF 1999 8486 8886).
-RS 831.10
-RS 831.20
-
-77
-
-281.1
-
-Poursuite pour dettes et faillite
-
+20 décembre 1946 sur l’assurance-vieillesse et survivants372,
+de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité373,
 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents, de
 la loi fédérale du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes servant dans
-l’armée, dans le service civil ou dans la protection civile372 et
-de la loi du 25 juin 1982 sur l’assurance chômage373;
+l’armée, dans le service civil ou dans la protection civile374 et
+de la loi du 25 juin 1982 sur l’assurance chômage375;
+
 c.
 
 les créances de primes et de participation aux coûts de l’assurance-maladie sociale;
@@ -5399,11 +5418,43 @@ d.
 
 les cotisations et contributions dues aux caisses de compensation pour allocations familiales;
 
-e.374 les créances fiscales au sens de la loi du 12 juin 2009 sur la
-TVA375, à l’exclusion des créances fondées sur des prestations
+e.376 les créances fiscales au sens de la loi du 12 juin 2009 sur la
+TVA377, à l’exclusion des créances fondées sur des prestations
 fournies en vertu de la loi ou sur ordre de l’autorité publique.
+368
+369
+370
+371
+372
+373
+374
+375
+376
+377
+
+78
+
+RS 832.20
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+RS 211.231
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2531; FF 1999 8486 8886).
+RS 831.10
+RS 831.20
+RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
+maternité».
+RS 837.0
+Introduite par l'art. 111 ch. 1 de la loi du 12 juin 2009 sur la TVA, en vigueur depuis le
+1er janv. 2010 (RO 2009 5203; FF 2008 6277).
+RS 641.20
+
+281.1
+
+Loi fédérale
+
 Troisième classe
-Toutes les autres créances.376
+Toutes les autres créances.378
 5 Dans les délais fixés pour les créances de première et de deuxième
 
 classe, ne sont pas comptés:
@@ -5415,7 +5466,7 @@ la faillite;
 2.
 
 la durée d’un ajournement de la faillite conformément aux
-art. 725a, 764, 817 ou 903 CO377;
+art. 725a, 764, 817 ou 903 CO379;
 
 3.
 
@@ -5425,7 +5476,7 @@ la durée d’un procès relatif à la créance;
 
 en cas de liquidation d’une succession par voie de faillite, le
 temps écoulé entre le jour du décès et la décision de procéder à
-cette liquidation.378
+cette liquidation.380
 
 Art. 220
 I. Rapport
@@ -5435,40 +5486,11 @@ elles
 1 Les créanciers concourent dans chaque classe à droits égaux.
 2 Tant que les créanciers d’une classe précédente n’ont pas été complè-
 
-tement désintéressés, ceux des classes suivantes ne reçoivent rien.379
-
-372
-373
-374
-375
-376
-377
-378
-379
-
-78
-
-RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
-maternité».
-RS 837.0
-Introduite par l'art. 111 ch. 1 de la loi du 12 juin 2009 sur la TVA, en vigueur depuis le
-1er janv. 2010 (RS 641.20).
-RS 641.20
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 220
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
+tement désintéressés, ceux des classes suivantes ne reçoivent rien.381
 
 Titre septième: De la liquidation de la faillite
 I. Formation de la masse et détermination de la
-procédure380
+procédure382
 Art. 221
 A. Prise
 d’inventaire
@@ -5476,9 +5498,33 @@ d’inventaire
 1 Dès que l’office a reçu communication de l’ouverture de la faillite, il
 
 procède à l’inventaire des biens du failli et prend les mesures nécessaires pour leur conservation.
-2 …381
+2 …383
 
-Art. 222382
+378
+379
+380
+381
+382
+383
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 220
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+
+79
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 222384
 B. Obligation de
 renseigner et de
 remettre les
@@ -5486,7 +5532,7 @@ objets
 
 1 Le failli est tenu, sous menace des peines prévues par la loi (art. 163,
 
-ch. 1, 323, ch. 4, CP383), d’indiquer tous ses biens à l’office et de les
+ch. 1, 323, ch. 4, CP385), d’indiquer tous ses biens à l’office et de les
 mettre à sa disposition.
 2 Si le failli est décédé ou en fuite, ces obligations incombent, sous
 
@@ -5516,22 +5562,6 @@ des créanciers.
 2 Il prend sous sa garde l’argent comptant, les valeurs, livres de comp-
 
 tabilité, livres de ménage et actes de quelque importance.
-
-380
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-381 Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-382 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-383 RS 311.0
-
-79
-
-281.1
-
-Poursuite pour dettes et faillite
-
 3 Quant aux autres biens, il les met sous scellés jusqu’à l’inventaire.
 
 Les scellés peuvent être maintenus si l’office l’estime nécessaire.
@@ -5550,12 +5580,23 @@ E. Droits des
 tiers
 1. Sur les
 meubles
+384
 
 Sont de même compris dans l’inventaire les objets indiqués comme
 étant la propriété de personnes tierces ou réclamés par des tiers.
 L’inventaire mentionne ces revendications.
-Art. 226
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+385 RS 311.0
+
+80
+
+281.1
+
+Loi fédérale
+
+Art. 226
 2. Sur les
 immeubles
 
@@ -5584,32 +5625,18 @@ faveur
 
 1 Le failli est tenu, sous menace des peines prévues par la loi (art. 323,
 
-ch. 5, CP384), de rester à la disposition de l’administration pendant la
+ch. 5, CP386), de rester à la disposition de l’administration pendant la
 durée de la liquidation, à moins qu’il n’en soit expressément dispensé.
 Au besoin, il est contraint par la force publique de se présenter.
 L’administration attire expressément son attention sur cette obligation
-ainsi que sur les conséquences pénales de son inobservation.385
+ainsi que sur les conséquences pénales de son inobservation.387
 2 L’administration peut lui allouer une assistance équitable, notamment
 
 si elle le retient à sa disposition.
-
-384
-385
-
-80
-
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
 3 L’administration fixe les conditions auxquelles le failli et sa famille
 
 pourront rester dans leur logement et la durée de ce séjour, dans la
-mesure où le logement fait partie de la masse en faillite.386
+mesure où le logement fait partie de la masse en faillite.388
 Art. 230
 I. Suspension
 de la faillite
@@ -5619,21 +5646,41 @@ faute d’actif
 1 Lorsqu’il est probable que la masse ne suffira pas à couvrir les frais
 
 de liquidation sommaire, le juge qui a ordonné la faillite prononce la
-suspension de celle-ci à la demande de l’office.387
+suspension de celle-ci à la demande de l’office.389
 2 L’office publie cette décision. La publication porte que la faillite sera
 
 clôturée si, dans les dix jours, les créanciers n’en requièrent pas la
 liquidation et ne fournissent pas la sûreté exigée pour les frais qui ne
-seront pas couverts par la masse.388
+seront pas couverts par la masse.390
+
+386
+387
+
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+388 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+389 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+390 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+81
+
+281.1
+
+Poursuite pour dettes et faillite
+
 3 Dans les deux ans après la suspension de la liquidation, le débiteur
 
-peut aussi être poursuivi par voie de saisie.389
+peut aussi être poursuivi par voie de saisie.391
 4 Les poursuites engagées avant l’ouverture de la faillite renaissent
 
 après la suspension de celle-ci. Le temps écoulé entre l’ouverture et la
 suspension de la faillite ne compte pas pour le calcul des délais prévus
-par la présente loi.390
-Art. 230a391
+par la présente loi.392
+Art. 230a393
 2. Succession
 répudiée et
 personnes
@@ -5652,33 +5699,6 @@ intérêt.
 valeurs grevées de droits de gage et que la faillite a été suspendue faute
 d’actif, chaque créancier gagiste peut néanmoins exiger de l’office la
 réalisation de son gage. L’office lui impartit un délai à cet effet.
-
-386
-387
-388
-389
-390
-391
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par l’art. 15 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
-(RO 1950 I 57 71; FF 1948 I 1201).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-81
-
-281.1
-
-Poursuite pour dettes et faillite
-
 3 A défaut de cession au sens de l’al. 1, et si aucun créancier ne
 
 demande la réalisation de son gage dans le délai imparti par l’office,
@@ -5688,9 +5708,11 @@ compétente ne la refuse pas.
 4 Si l’autorité cantonale compétente refuse la cession, l’office procède
 
 à la réalisation des actifs.
-Art. 231392
+Art. 231394
 K. Liquidation
 sommaire
+
+391
 
 1 L’office propose au juge de la faillite d’appliquer la procédure som-
 
@@ -5704,6 +5726,21 @@ couvrir les frais de liquidation ou que
 
 le cas est simple.
 
+Introduit par l’art. 15 de la LF du 28 sept. 1949, en vigueur depuis le 1er fév. 1950
+(RO 1950 I 57; FF 1948 I 1201).
+392 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+393 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+394 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+82
+
+281.1
+
+Loi fédérale
+
 2 Si le juge agrée cette proposition, il est procédé à la liquidation
 
 sommaire de la faillite, à moins qu’un créancier ne demande, avant la
@@ -5712,11 +5749,6 @@ et ne fournisse une sûreté suffisante pour les frais qui ne seront probablemen
 3 La liquidation sommaire a lieu selon les règles de la procédure ordi-
 
 naire, sous réserve des exceptions suivantes:
-
-392
-
-82
-
 1.
 
 en règle générale, il n’y a pas lieu de convoquer d’assemblée
@@ -5742,72 +5774,35 @@ qu’il dépose en même temps que l’état de collocation;
 
 il n’est pas nécessaire de déposer le tableau de distribution.
 
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
-II. Appel aux créanciers393
+II. Appel aux créanciers395
 Art. 232
 A. Publication
 
 1 L’office publie l’ouverture de la faillite, dès qu’il a été décidé si la
 
-liquidation a lieu en la forme ordinaire ou sommaire.394
-2 La publication indique ou contient:395
+liquidation a lieu en la forme ordinaire ou sommaire.396
+2 La publication indique ou contient:397
 
 1.
 
 la désignation du failli et de son domicile, ainsi que l’indication de la date de l’ouverture de la faillite;
 
-2.396 la sommation aux créanciers du failli et à ceux qui ont des
+2.398 la sommation aux créanciers du failli et à ceux qui ont des
 revendications à faire valoir, de produire leurs créances ou
 revendications à l’office dans le mois qui suit la publication et
 de lui remettre leurs moyens de preuve (titres, extraits de
 livres, etc.);
-3.397 la sommation aux débiteurs du failli de s’annoncer auprès de
-l’office sous menace des peines prévues par la loi (art. 324,
-ch. 2, CP398), dans le même délai;
-4.399 la sommation à ceux qui détiennent des biens du failli, à quelque titre que ce soit, de les mettre à la disposition de l’office
-dans le même délai, faute de quoi ils encourront les peines
-prévues par la loi (art. 324, ch. 3, CP) et seront déchus de leur
-droit de préférence, sauf excuse suffisante;
-5.400 la convocation de la première assemblée des créanciers, qui
-doit avoir lieu au plus tard dans les 20 jours à compter de la
-publication et à laquelle codébiteurs, cautions et autres garants
-du failli peuvent aussi assister;
-6.401 l’avis que les notifications destinées aux intéressés demeurant
-à l’étranger leur seront adressées à l’office, tant qu’ils n’auront
-pas élu un autre domicile de notification en Suisse.
 
-393
-394
 395
 396
-397
-398
-399
-400
-401
 
 Anciennement avant l’art. 231.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+397 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+398 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 83
 
@@ -5815,20 +5810,62 @@ Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv.
 
 Poursuite pour dettes et faillite
 
-Art. 233402
+3.399 la sommation aux débiteurs du failli de s’annoncer auprès de
+l’office sous menace des peines prévues par la loi (art. 324,
+ch. 2, CP400), dans le même délai;
+4.401 la sommation à ceux qui détiennent des biens du failli, à quelque titre que ce soit, de les mettre à la disposition de l’office
+dans le même délai, faute de quoi ils encourront les peines
+prévues par la loi (art. 324, ch. 3, CP) et seront déchus de leur
+droit de préférence, sauf excuse suffisante;
+5.402 la convocation de la première assemblée des créanciers, qui
+doit avoir lieu au plus tard dans les 20 jours à compter de la
+publication et à laquelle codébiteurs, cautions et autres garants
+du failli peuvent aussi assister;
+6.403 l’avis que les notifications destinées aux intéressés demeurant
+à l’étranger leur seront adressées à l’office, tant qu’ils n’auront
+pas élu un autre domicile de notification en Suisse.
+Art. 233404
 B. Avis
 spéciaux aux
 créanciers
 
 L’office adresse par pli simple un exemplaire de la publication à tous
 les créanciers connus.
-Art. 234403
+Art. 234405
 
 C. Cas spéciaux
+
+399
+400
+401
+402
+403
+404
+405
+
+84
 
 Si, avant la liquidation d’une succession répudiée ou dans une procédure concordataire précédant la faillite, il a déjà été fait appel aux
 créanciers, l’office réduit le délai pour produire à dix jours et indique
 dans la publication que les créanciers qui ont déjà produit sont dispensés de le faire à nouveau.
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
 
 III. Administration de la masse
 Art. 235
@@ -5849,33 +5886,16 @@ créanciers.
 4 Les décisions sont prises à la majorité absolue des créanciers votants.
 
 En cas d’égalité des voix, le président fait usage de sa voix prépondérante. Le bureau tranche les contestations relatives au compte des
-voix.404
-Art. 236405
+voix.406
+Art. 236407
 2. Absence
 de quorum
-
-402
 
 Si le quorum n’est pas atteint, l’office en prend acte. Il informe les
 créanciers présents de l’état de la masse et administre celle-ci jusqu’à
 la seconde assemblée des créanciers.
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-403 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-404 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-405 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-84
-
-281.1
-
-Loi fédérale
-
 Art. 237
+
 3. Compétences 1 Si l’assemblée est constituée, l’office lui fait rapport sur l’inventaire
 a. Désignation de et sur la masse.
 l’administration
@@ -5887,7 +5907,7 @@ tes ou bien à une administration spéciale composée d’une ou de plu-
 sieurs personnes de son choix.
 3 Dans l’un et l’autre cas, l’assemblée peut constituer en son sein une
 
-commission de surveillance qui, sauf décision contraire de l’assemblée, aura pour tâches:406
+commission de surveillance qui, sauf décision contraire de l’assemblée, aura pour tâches:408
 1.
 
 de surveiller l’administration de la faillite, de lui donner des
@@ -5899,13 +5919,28 @@ qui lui paraîtrait contraire aux intérêts des créanciers;
 d’autoriser la continuation du commerce ou de l’industrie du
 failli et d’en régler les conditions;
 
-3.407 d’approuver les comptes, d’autoriser l’administration à plaider,
+406
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+407 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+408 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+85
+
+281.1
+
+Poursuite pour dettes et faillite
+
+3.409 d’approuver les comptes, d’autoriser l’administration à plaider,
 à transiger ou à conclure un compromis;
 4.
 
 de contester les créances admises par l’administration;
 
-5.408 d’autoriser des répartitions provisoires en cours de liquidation.
+5.410 d’autoriser des répartitions provisoires en cours de liquidation.
 Art. 238
 b. Résolutions
 d’urgence
@@ -5916,8 +5951,8 @@ ce qui concerne la continuation de l’industrie ou du commerce du
 failli, l’ouverture de ses ateliers, magasins ou débits, les procès pendants et les ventes de gré à gré.
 2 Si le failli propose un concordat, l’assemblée peut suspendre la liqui-
 
-dation.409
-Art. 239410
+dation.411
+Art. 239412
 4. Plainte contre
 des décisions
 
@@ -5928,29 +5963,6 @@ les cinq jours devant l’autorité de surveillance.
 
 l’office et, si elle le juge à propos, le plaignant et les créanciers qui en
 ont fait la demande.
-406
-407
-408
-409
-410
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-85
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 240
 B. Administration de la faillite
 1. Tâches en
@@ -5958,17 +5970,40 @@ général
 
 L’administration est chargée des intérêts de la masse et pourvoit à sa
 liquidation. Elle représente la masse en justice.
-Art. 241411
+Art. 241413
 
 2. Situation de
 l’administration
 spéciale
 
+409
+410
+411
+412
+413
+
+86
+
 Les dispositions des art. 8 à 11, 13, 14, al. 2, ch. 1, 2 et 4, ainsi que des
 art. 17 à 19, 34 et 35 relatives à l’office des faillites s’appliquent à
 l’administration spéciale.
-Art. 242412
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
+Art. 242414
 3. Revendications de tiers et
 de la masse
 
@@ -5996,25 +6031,10 @@ besoin par voie de poursuite.
 2 Elle réalise sans retard les biens sujets à dépréciation rapide, dispen-
 
 dieux à conserver ou dont le dépôt occasionne des frais disproportionnés. Elle peut en outre ordonner la réalisation immédiate des valeurs et
-objets cotés en bourse ou sur le marché.413
+objets cotés en bourse ou sur le marché.415
 3 Les autres biens ne sont réalisés qu’après la seconde assemblée des
 
 créanciers.
-
-411
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-412 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-413 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-86
-
-281.1
-
-Loi fédérale
 
 IV. Vérification des créances et collocation
 Art. 244
@@ -6029,15 +6049,30 @@ B. Décision
 
 L’administration statue sur l’admission au passif; elle n’est pas liée par
 les déclarations du failli.
-Art. 246414
+Art. 246416
 
 C. Créances
 inscrites d’office
 
 Les créances inscrites au registre foncier sont admises avec l’intérêt
 courant, même si elles n’ont pas été produites.
-Art. 247415
 
+414
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+415 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+416 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+87
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 247417
 D. Etat de
 collocation
 1. Etablissement
@@ -6071,25 +6106,11 @@ de collocation et
 avis spécial aux
 2 L’administration en avise les créanciers par publication.
 créanciers
-
-414
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-415 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-87
-
-281.1
-
-Poursuite pour dettes et faillite
-
 3 Les créanciers dont les productions ont été écartées en tout ou en
 
 partie, ou qui n’ont pas été admis au rang auquel ils prétendaient, en
 sont informés directement.
-Art. 250416
+Art. 250418
 4. Action en
 contestation de
 l’état de
@@ -6107,6 +6128,20 @@ fondée, le dividende afférent à cette créance est dévolu au demandeur
 jusqu’à concurrence de sa production, y compris les frais de procès. Le
 surplus éventuel est distribué conformément à l’état de collocation
 rectifié.
+
+417
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+418 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+88
+
+281.1
+
+Loi fédérale
+
 3 Le procès est instruit en la forme accélérée.
 
 Art. 251
@@ -6121,24 +6156,11 @@ lite.
 lequel peut être astreint à en faire l’avance.
 3 Il n’a pas droit aux répartitions provisoires effectuées avant sa pro-
 
-duction.417
+duction.419
 4 Si l’administration admet la production, elle procède à la rectification
 
 de la collocation et en avise les créanciers au moyen d’une publication.
 5 L’art. 250 est applicable.
-
-416
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-417 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-88
-
-281.1
-
-Loi fédérale
 
 V. Liquidation de la masse
 Art. 252
@@ -6150,7 +6172,7 @@ créanciers
 1 Après le dépôt de l’état de collocation, l’administration convoque la
 
 deuxième assemblée des créanciers; y sont appelés ceux dont les
-créances n’ont pas encore été écartées de manière définitive. La convocation doit avoir lieu au moins 20 jours à l’avance.418
+créances n’ont pas encore été écartées de manière définitive. La convocation doit avoir lieu au moins 20 jours à l’avance.420
 2 S’il y a lieu de délibérer sur une demande de concordat, la convoca-
 
 tion l’indique.
@@ -6170,14 +6192,28 @@ marche de la liquidation et sur l’état de l’actif et du passif.
 stration et les membres de la commission de surveillance; elle prend
 souverainement toutes les décisions qu’elle juge nécessaires dans
 l’intérêt de la masse.
-Art. 254419
+
+419
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+420 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+89
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 254421
 3. Absence de
 quorum
 
 Si le quorum n’est pas atteint, l’administration en prend acte et informe les créanciers présents de l’état de la masse. L’administration et la
 commission de surveillance restent en fonction jusqu’à la clôture de la
 liquidation.
-Art. 255420
+Art. 255422
 
 B. Assemblées
 ultérieures des
@@ -6186,7 +6222,7 @@ créanciers
 De nouvelles assemblées peuvent être convoquées si le quart des
 créanciers ou la commission de surveillance le demandent ou si
 l’administration le juge nécessaire.
-Art. 255a421
+Art. 255a423
 
 C. Décisions
 proposées par
@@ -6196,24 +6232,6 @@ circulaires
 
 dans l’une des assemblées des créanciers, l’administration peut leur
 soumettre des propositions par voie de circulaire. Une proposition est
-
-418
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-419 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-420 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-421 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-89
-
-281.1
-
-Poursuite pour dettes et faillite
-
 acceptée lorsque la majorité des créanciers l’a approuvée expressément
 ou tacitement dans le délai fixé.
 2 Si tous les créanciers ne sont pas connus, l’administration peut en
@@ -6229,27 +6247,54 @@ nistration aux enchères publiques ou de gré à gré si les créanciers le
 jugent préférable.
 2 Les biens sur lesquels il existe des droits de gage ne peuvent être
 
-réalisés de gré à gré qu’avec l’assentiment des créanciers gagistes.422
+réalisés de gré à gré qu’avec l’assentiment des créanciers gagistes.424
 3 Les biens de valeur élevée et les immeubles ne sont réalisés de gré à
 
 gré que si l’occasion a été donnée aux créanciers de formuler des
-offres supérieures.423
+offres supérieures.425
 4 Les prétentions fondées sur les art. 286 à 288 ne doivent ni faire
 
-l’objet d’enchères publiques ni être aliénées.424
+l’objet d’enchères publiques ni être aliénées.426
+
+421
+422
+423
+424
+425
+426
+
+90
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+281.1
+
+Loi fédérale
+
 Art. 257
 E. Enchères
 1. Publication
 
-1 La publication indique le lieu, le jour et l’heure des enchères.425
+1 La publication indique le lieu, le jour et l’heure des enchères.427
 2 S’il s’agit de réaliser des immeubles, la publication a lieu au moins
 
 un mois à l’avance et indique le jour à partir duquel les conditions
-d’enchères pourront être consultées à l’office.426
+d’enchères pourront être consultées à l’office.428
 3 Chaque créancier hypothécaire recevra un exemplaire de la publica-
 
 tion et sera avisé en même temps du prix d’estimation.
-Art. 258427
+Art. 258429
 2. Adjudication
 
 1 Les biens mis aux enchères sont adjugés au plus offrant après trois
@@ -6259,33 +6304,7 @@ criées.
 
 cable. Les créanciers peuvent en outre décider de fixer un prix
 d’adjudication minimum pour les premières enchères.
-422
-423
-424
-425
-426
-427
-
-90
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
-Art. 259428
+Art. 259430
 3. Conditions
 d’enchères
 
@@ -6298,7 +6317,7 @@ droits
 
 1 Si l’ensemble des créanciers renonce à faire valoir une prétention,
 
-chacun d’eux peut en demander la cession à la masse.429
+chacun d’eux peut en demander la cession à la masse.431
 2 Le produit, déduction faite des frais, sert à couvrir les créances des
 
 cessionnaires dans l’ordre de leur rang et l’excédent est versé à la
@@ -6306,10 +6325,36 @@ masse.
 3 Si l’ensemble des créanciers renonce à faire valoir une prétention et
 
 qu’aucun d’eux n’en demande la cession, cette prétention peut être
-réalisée conformément à l’art. 256.430
+réalisée conformément à l’art. 256.432
+
+427
+428
+429
+430
+431
+432
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+91
+
+281.1
+
+Poursuite pour dettes et faillite
 
 VI. Distribution des deniers
-Art. 261431
+Art. 261433
 A. Tableau de
 distribution et
 compte final
@@ -6317,7 +6362,7 @@ compte final
 Lorsque l’état de collocation est définitif et que l’administration est en
 possession du produit de la réalisation de tous les biens, elle dresse le
 tableau de distribution des deniers et établit le compte final.
-Art. 262432
+Art. 262434
 
 B. Frais de
 procédure
@@ -6328,30 +6373,6 @@ taire sont couverts en premier lieu.
 2 Le produit des biens remis en gage ne sert à couvrir que les frais
 
 d’inventaire, d’administration et de réalisation du gage.
-
-428
-429
-430
-431
-432
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-91
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 263
 C. Dépôt du
 tableau de
@@ -6394,11 +6415,25 @@ dans le sens de l’art. 82.
 
 les effets juridiques mentionnés aux art. 149, al. 4, et 149a. Toutefois
 une nouvelle poursuite ne peut être requise sur la base de cet acte que
-si le débiteur revient à meilleure fortune. Sont également considérées
-comme meilleure fortune les valeurs dont le débiteur dispose économiquement.433
-3 …434
 
-Art. 265a435
+433
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+434 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+92
+
+281.1
+
+Loi fédérale
+
+si le débiteur revient à meilleure fortune. Sont également considérées
+comme meilleure fortune les valeurs dont le débiteur dispose économiquement.435
+3 …436
+
+Art. 265a437
 1 Si le débiteur fait opposition en contestant son retour à meilleure
 2. Constatation
 du retour à
@@ -6410,21 +6445,6 @@ Celui-ci statue définitivement après avoir entendu les parties.
 
 ses revenus et de sa fortune et s’il rend vraisemblable qu’il n’est pas
 revenu à meilleure fortune.
-
-433
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-434 Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-435 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-92
-
-281.1
-
-Loi fédérale
-
 3 Si le juge déclare l’opposition irrecevable, il détermine dans quelle
 
 mesure le débiteur est revenu à meilleure fortune (art. 265, al. 2). Le
@@ -6438,7 +6458,7 @@ non retour ou du retour à meilleure fortune par la voie de la procédure
 ordinaire, devant le juge du for de la poursuite dans les 20 jours à
 compter de la notification de la décision sur opposition. Le procès est
 instruit en la forme accélérée.
-Art. 265b436
+Art. 265b438
 3. Pas de déclaration de faillite
 à la demande du
 débiteur
@@ -6446,7 +6466,7 @@ débiteur
 Si le débiteur s’oppose à une poursuite en alléguant le défaut de retour
 à meilleure fortune, il ne peut requérir lui-même sa faillite (art. 191)
 pendant la durée de cette poursuite.
-Art. 266437
+Art. 266439
 
 F. Répartitions
 provisoires
@@ -6456,7 +6476,29 @@ provisoires
 délai pour agir en contestation de l’état de collocation.
 2 L’art. 263 s’applique par analogie.
 
-Art. 267438
+435
+436
+437
+438
+439
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+93
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 267440
 G. Créances non
 produites
 
@@ -6476,22 +6518,6 @@ juge qui a déclaré la faillite.
 2 Celui-ci prononce la clôture après avoir constaté que la liquidation
 
 est terminée.
-
-436
-
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-437 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-438 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-93
-
-281.1
-
-Poursuite pour dettes et faillite
-
 3 Si l’administration de la faillite lui paraît donner lieu à des observa-
 
 tions, il en fait part à l’autorité de surveillance.
@@ -6505,10 +6531,10 @@ découverts ultérieurement
 
 à la liquidation, l’office en prend possession, les réalise et en distribue
 le produit sans autre formalité entre les créanciers perdants, suivant
-leur rang.439
+leur rang.441
 2 Il en est de même des dépôts qui deviennent disponibles ou qui n’ont
 
-pas été retirés dans les dix ans.440
+pas été retirés dans les dix ans.442
 3 S’il s’agit d’un droit douteux, l’office en donne avis aux créanciers
 
 par publication ou par lettre et il est procédé conformément aux dispositions de l’art. 260.
@@ -6519,8 +6545,25 @@ faillite
 
 1 La faillite doit être liquidée dans le délai d’un an à compter de son
 
-ouverture.441
+ouverture.443
 2 Au besoin, l’autorité de surveillance peut prolonger le délai.
+
+440
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+441 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+442 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+443 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+94
+
+281.1
+
+Loi fédérale
 
 Titre huitième: Du séquestre
 Art. 271
@@ -6529,40 +6572,16 @@ séquestre
 
 1 Le créancier d’une dette échue et non garantie par gage peut requérir
 
-le séquestre des biens du débiteur:442
+le séquestre des biens du débiteur:444
 1.
 
 lorsque le débiteur n’a pas de domicile fixe;
 
-2.443 lorsque le débiteur, dans l’intention de se soustraire à ses obligations, fait disparaître ses biens, s’enfuit ou prépare sa fuite;
-
-439
-440
-441
-442
-443
-
-94
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-281.1
-
-Loi fédérale
-
-3.444 lorsque le débiteur est de passage ou rentre dans la catégorie
+2.445 lorsque le débiteur, dans l’intention de se soustraire à ses obligations, fait disparaître ses biens, s’enfuit ou prépare sa fuite;
+3.446 lorsque le débiteur est de passage ou rentre dans la catégorie
 des personnes qui fréquentent les foires et les marchés, si la
 créance est immédiatement exigible en raison de sa nature;
-4.445 lorsque le débiteur n’habite pas en Suisse, s’il n’y a pas d’autre
+4.447 lorsque le débiteur n’habite pas en Suisse, s’il n’y a pas d’autre
 cas de séquestre, pour autant que la créance ait un lien suffisant avec la Suisse ou qu’elle se fonde sur un jugement exécutoire ou sur une reconnaissance de dette au sens de l’art. 82,
 al. 1;
 5.
@@ -6573,9 +6592,9 @@ défaut de biens provisoire ou définitif.
 2 Dans les cas énoncés aux ch. 1 et 2, le séquestre peut être requis pour
 
 une dette non échue; il rend la créance exigible à l’égard du débiteur.
-3 …446
+3 …448
 
-Art. 272447
+Art. 272449
 B. Autorisation
 de séquestre
 
@@ -6597,7 +6616,33 @@ qu’il existe des biens appartenant au débiteur.
 2 Lorsque le créancier est domicilié à l’étranger et qu’il n’a pas élu
 
 domicile en Suisse, il est réputé domicilié à l’office des poursuites.
-Art. 273448
+
+444
+445
+446
+447
+448
+449
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+
+95
+
+281.1
+
+Poursuite pour dettes et faillite
+
+Art. 273450
 C. Responsabilité en cas de
 séquestre
 injustifié
@@ -6609,36 +6654,13 @@ sûretés.
 2 L’action en dommages-intérêts peut aussi être intentée au for du
 
 séquestre.
-
-444
-445
-446
-447
-448
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Abrogé par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-
-95
-
-281.1
-
-Poursuite pour dettes et faillite
-
 Art. 274
 D. Ordonnance
 de séquestre
 
 1 Le juge du séquestre charge le préposé ou tel autre fonctionnaire ou
 
-employé de l’exécution du séquestre et lui remet à cet effet une ordonnance de séquestre.449
+employé de l’exécution du séquestre et lui remet à cet effet une ordonnance de séquestre.451
 2 Cette ordonnance énonce:
 
 1.
@@ -6663,7 +6685,7 @@ les objets à séquestrer;
 la mention que le créancier répond du dommage et l’indication
 des sûretés à fournir.
 
-Art. 275450
+Art. 275452
 E. Exécution du
 séquestre
 
@@ -6680,28 +6702,18 @@ transmis immédiatement à l’office des poursuites.
 2 L’office des poursuites en notifie immédiatement une copie au créan-
 
 cier et au débiteur et informe les tiers dont les droits sont touchés par
-le séquestre.451
-Art. 277452
-G. Sûretés à
-fournir par le
-débiteur
+le séquestre.453
 
-449
-
-Les biens séquestrés sont laissés à la libre disposition du débiteur à
-charge de les présenter en nature ou en valeur en cas de saisie ou de
-déclaration de faillite et de fournir à cet effet des sûretés. Celles-ci
-doivent être fournies par dépôt, par cautionnement solidaire ou par une
-autre sûreté équivalente.
+450
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-450 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 451 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 452 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+453 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 96
 
@@ -6709,7 +6721,18 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Loi fédérale
 
-Art. 278453
+Art. 277454
+G. Sûretés à
+fournir par le
+débiteur
+
+Les biens séquestrés sont laissés à la libre disposition du débiteur à
+charge de les présenter en nature ou en valeur en cas de saisie ou de
+déclaration de faillite et de fournir à cet effet des sûretés. Celles-ci
+doivent être fournies par dépôt, par cautionnement solidaire ou par une
+autre sûreté équivalente.
+Art. 278455
+
 H. Opposition à
 l’ordonnance de
 séquestre
@@ -6729,7 +6752,7 @@ ses effets.
 5 Les délais fixés à l’art. 279 ne courent pas pendant la procédure
 
 d’opposition et de recours.
-Art. 279454
+Art. 279456
 I. Validation du
 séquestre
 
@@ -6750,17 +6773,15 @@ créancier doit requérir la continuation de la poursuite dans les dix jours
 à compter de la date où il est en droit de le faire (art. 88). La poursuite
 est continuée par voie de saisie ou de faillite, suivant la qualité du
 débiteur.
-4 Si le créancier a intenté l’action en reconnaissance de dette sans
 
-poursuite préalable, il doit requérir la poursuite dans les dix jours à
-compter de la notification du jugement.
-
-453
+454
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-454 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
+455 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+456 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 97
 
@@ -6768,7 +6789,11 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 
 Poursuite pour dettes et faillite
 
-Art. 280455
+4 Si le créancier a intenté l’action en reconnaissance de dette sans
+
+poursuite préalable, il doit requérir la poursuite dans les dix jours à
+compter de la notification du jugement.
+Art. 280457
 K. Caducité du
 séquestre
 
@@ -6797,12 +6822,12 @@ les objets séquestrés viennent à être saisis par un autre
 créancier avant que le séquestrant ne soit dans les délais pour opérer la
 saisie, ce dernier participe de plein droit à la saisie à titre provisoire.
 
-2 Les frais du séquestre sont prélevés sur le produit de la réalisation.456
+2 Les frais du séquestre sont prélevés sur le produit de la réalisation.458
 3 Le séquestre ne crée pas d’autres droits de préférence.
 
 Titre neuvième:
 Dispositions particulières sur les loyers et fermages
-Art. 282457
+Art. 282459
 Art. 283
 1 Le bailleur de locaux commerciaux peut requérir l’office, même sans
 Prise
@@ -6810,7 +6835,7 @@ d’inventaire pour
 poursuite préalable, de le protéger provisoirement dans son droit de
 sauvegarde des
 droits de
-rétention (art. 268 et s. et 299c CO458).459
+rétention (art. 268 et s. et 299c CO460).461
 rétention
 2 Il peut aussi, s’il y a péril en la demeure, requérir l’assistance de la
 
@@ -6819,25 +6844,24 @@ force publique ou des autorités communales.
 
 assigne au bailleur un délai pour requérir la poursuite en réalisation
 des gages.
-
-455
-456
 457
 458
 459
+460
+461
 
 98
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
-ferme) (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
+ferme) (RO 1990 802 disp. fin. des tit. VIII et VIIIbis; FF 1985 I 1369).
 RS 220
 Nouvelle teneur selon le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO
-(bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp.
-fin. tit. VIII et VIIIbis).
+(bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RO 1990 802 disp. fin.
+des tit. VIII et VIIIbis ;FF 1985 I 1369).
 
 281.1
 
@@ -6852,7 +6876,7 @@ réintégrés avec l’assistance de la force publique, dans les dix jours de
 leur déplacement. Sont réservés les droits des tiers de bonne foi. En cas
 de contestation, le juge statue en la forme de la procédure accélérée.
 
-Titre neuvièmebis:460
+Titre neuvièmebis:462
 Dispositions particulières sur les relations de trust
 Art. 284a
 A. Poursuite
@@ -6860,7 +6884,7 @@ pour dettes du
 patrimoine d’un
 trust
 
-1 Lorsque le patrimoine d’un trust au sens du chap. 9a LDIP461 répond
+1 Lorsque le patrimoine d’un trust au sens du chap. 9a LDIP463 répond
 d’une dette, la poursuite doit être dirigée contre un trustee en qualité
 de représentant du trust.
 2 Le for de la poursuite est le siège du trust selon l’art. 21, al. 3, LDIP.
@@ -6878,8 +6902,8 @@ Dans la faillite d’un trustee, le patrimoine du trust est distrait de la
 masse en faillite après déduction des créances du trustee contre ce
 patrimoine.
 
-Titre dixième: Révocation462
-Art. 285463
+Titre dixième: Révocation464
+Art. 285465
 A. But. Qualité
 pour agir
 
@@ -6888,16 +6912,16 @@ pour agir
 qui lui ont été soustraits par suite d’un acte mentionné aux art. 286 à
 288.
 
-460
+462
 
 Introduit par l’art. 3 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la
 conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur
-depuis le 1er juillet 2007 (RO 2007 2849 2853; FF 2006 561).
-461 RS 291
-462 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-463 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+depuis le 1er juillet 2007 (RO 2007 2849; FF 2006 561).
+463 RS 291
+464 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+465 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
 
 99
 
@@ -6923,7 +6947,7 @@ B. Différents cas
 1 Toute donation et toute disposition à titre gratuit, à l’exception des
 
 cadeaux usuels, sont révocables si elles ont été faites par le débiteur
-dans l’année qui précède la saisie ou la déclaration de faillite.464
+dans l’année qui précède la saisie ou la déclaration de faillite.466
 2 Sont assimilés aux donations:
 
 1.
@@ -6931,7 +6955,7 @@ dans l’année qui précède la saisie ou la déclaration de faillite.464
 les actes par lesquels le débiteur a accepté un prix notablement
 inférieur à la valeur de sa prestation;
 
-2.465 les actes par lesquels le débiteur a constitué en sa faveur ou en
+2.467 les actes par lesquels le débiteur a constitué en sa faveur ou en
 faveur d’un tiers une rente viagère, un entretien viager, un usufruit ou un droit d’habitation.
 Art. 287
 2. Surendettement
@@ -6939,8 +6963,8 @@ Art. 287
 1 Les actes suivants sont révocables lorsqu’ils ont été accomplis par un
 
 débiteur surendetté dans l’année qui précède la saisie ou l’ouverture de
-la faillite:466
-1.467 toute constitution de sûretés pour une dette existante que le
+la faillite:468
+1.469 toute constitution de sûretés pour une dette existante que le
 débiteur ne s’était pas auparavant engagé à garantir;
 2.
 
@@ -6954,30 +6978,30 @@ tout paiement de dette non échue.
 2 La révocation est exclue lorsque celui qui a profité de l’acte établit
 
 qu’il ne connaissait pas ni ne devait connaître le surendettement du
-débiteur.468
+débiteur.470
 3 La révocation est en particulier exclue lorsque des valeurs mobiliè-
 
 res, des titres intermédiés ou d’autres instruments financiers négociés
 sur un marché représentatif sont remis en sûreté et que le débiteur
 remplit une des conditions suivantes:
-464
-465
 466
 467
 468
+469
+470
 
 100
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 281.1
 
@@ -6991,16 +7015,16 @@ la valeur de la sûreté ou de la dette garantie;
 2.
 
 le droit de remplacer la sûreté par une sûreté de même valeur
-lui avait été octroyé.469
+lui avait été octroyé.471
 
-Art. 288470
+Art. 288472
 3. Dol
 
 Sont enfin révocables tous actes faits par le débiteur dans les cinq ans
 qui précèdent la saisie ou la déclaration de faillite dans l’intention
 reconnaissable par l’autre partie de porter préjudice à ses créanciers ou
 de favoriser certains créanciers au détriment des autres.
-Art. 288a471
+Art. 288a473
 
 4. Calcul des
 délais
@@ -7014,7 +7038,7 @@ la faillite;
 2.
 
 la durée d’un ajournement de la faillite conformément aux
-art. 725a, 764, 817 ou 903 CO472;
+art. 725a, 764, 817 ou 903 CO474;
 
 3.
 
@@ -7026,40 +7050,40 @@ en cas de succession selon les règles de la faillite, le temps
 
 la durée de la poursuite préalable.
 
-Art. 289473
+Art. 289475
 C. Action
 révocatoire
 1. For
 
 L’action révocatoire est intentée au domicile du défendeur. Si le défendeur n’a pas de domicile en Suisse, l’action peut être intentée au for de
 la saisie ou de la faillite.
-Art. 290474
+Art. 290476
 
 2. Qualité pour
 défendre
 
-469
-470
 471
 472
 473
 474
+475
+476
 
 L’action révocatoire est intentée contre les personnes qui ont traité
 avec le débiteur ou qui ont bénéficié d’avantages de sa part, contre
 leurs héritiers ou leurs autres successeurs à titre universel et contre les
 
 Introduit par le ch. 4 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RS 957.1).
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 RS 220
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 101
 
@@ -7079,11 +7103,11 @@ débiteur ou que celui-ci en est enrichi. Le surplus ne peut être réclamé
 au débiteur qu’à titre de créance.
 2 Le créancier qui a restitué ce qui lui a été payé en vertu d’un acte
 
-révocable rentre dans ses droits.475
+révocable rentre dans ses droits.477
 3 Le donataire de bonne foi n’est tenu à restitution que pour le montant
 
 dont il se trouve enrichi.
-Art. 292476
+Art. 292478
 E. Péremption
 
 Le droit d’intenter l’action révocatoire est périmé:
@@ -7097,7 +7121,7 @@ biens après saisie (art. 285, al. 2, ch. 1);
 par deux ans à compter de l’ouverture de la faillite (art. 285,
 al. 2, ch. 2).
 
-Titre onzième:477 Procédure concordataire
+Titre onzième:479 Procédure concordataire
 I. Sursis concordataire
 Art. 293
 A. Procédure
@@ -7110,22 +7134,22 @@ provisionnelles
 du concordat une requête motivée et un projet. Il y joint un bilan
 détaillé, un compte d’exploitation ou tous autres documents correspondants laissant apparaître l’état de son patrimoine et de ses revenus,
 ainsi qu’un état de ses livres, s’il est soumis à l’obligation d’en tenir
-(art. 957 CO478).
+(art. 957 CO480).
 2 Tout
 
 créancier en mesure de requérir la faillite peut également
 demander au juge du concordat, par une requête motivée, l’ouverture
 de la procédure concordataire.
 
-475
+477
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-476 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-477 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
-478 RS 220
+(RO 1995 1227; FF 1991 III 1).
+478 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+479 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
+(RO 1995 1227; FF 1991 III 1).
+480 RS 220
 
 102
 
@@ -7212,7 +7236,7 @@ Art. 296
 4. Publication
 
 Le sursis est rendu public et communiqué sans délai tant à l’office des
-poursuites qu’au registre foncier. Le sursis concordataire est mentionné au registre foncier au plus tard deux jours après son octroi.479
+poursuites qu’au registre foncier. Le sursis concordataire est mentionné au registre foncier au plus tard deux jours après son octroi.481
 Art. 297
 
 B. Effets du
@@ -7244,13 +7268,13 @@ de disposition contraire.
 4 La compensation est régie par les art. 213 à 214a. La publication du
 
 sursis et, le cas échéant, celle de l’ajournement préalable de la faillite
-tiennent, conformément aux art. 725a, 764, 817 et 903 CO480, lieu
+tiennent, conformément aux art. 725a, 764, 817 et 903 CO482, lieu
 d’ouverture de la faillite.
 Art. 298
 2. Sur les droits
 du débiteur
 
-479
+481
 
 1 Le
 
@@ -7260,9 +7284,9 @@ du commissaire, ou autoriser le commissaire à poursuivre l’activité de
 l’entreprise à la place du débiteur.
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2004 (Mention de la faillite
-au registre foncier), en vigueur depuis le 1er janv. 2005 (RO 2004 4033 4034;
+au registre foncier), en vigueur depuis le 1er janv. 2005 (RO 2004 4033;
 FF 2003 5935 5943).
-480 RS 220
+482 RS 220
 
 104
 
@@ -7359,7 +7383,7 @@ contre les coobligés, cautions et garants du débiteur (art. 216).
 
 au moins dix jours à l’avance, du jour et du lieu de l’assemblée, en leur
 offrant de leur céder ses droits contre paiement (art. 114, 147, 501
-CO481).
+CO483).
 3 Le créancier peut aussi, sans préjudice à son recours, les autoriser à
 
 assister eux-mêmes aux délibérations et s’en remettre à leur décision.
@@ -7394,21 +7418,21 @@ les trois quarts des créances à recouvrer, y ont adhéré.
 
 débiteur ne sont comptés ni à raison de leur personne ni à raison de
 leurs créances. Les créances garanties par gage ne comptent que pour
-le montant réputé non garanti suivant l’estimation du commissaire.482
-481
-482
+le montant réputé non garanti suivant l’estimation du commissaire.484
+483
+484
 
 106
 
 RS 220
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 281.1
 
 Loi fédérale
 
-3 Le juge du concordat483 décide si et dans quelle mesure les créances
+3 Le juge du concordat485 décide si et dans quelle mesure les créances
 contestées ou subordonnées à une condition suspensive ou à un terme
 incertain doivent être comptées; le tout sous réserve des jugements qui
 pourront intervenir ultérieurement.
@@ -7457,10 +7481,10 @@ que la réalisation risquerait de compromettre sa situation matérielle.
 vations écrites avant les débats sur l’homologation du concordat
 (art. 304); ils sont convoqués personnellement à l’assemblée des créanciers (art. 302) et aux débats devant l’autorité de concordat.
 
-483
+485
 
 Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1). Il a été tenu compte de cette
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette
 modification dans tout le présent texte.
 
 107
@@ -7550,7 +7574,7 @@ c. Nullité des
 promesses
 
 Est nulle de plein droit toute promesse faite par le débiteur à l’un de
-ses créanciers en sus des stipulations du concordat (art. 20 CO484).
+ses créanciers en sus des stipulations du concordat (art. 20 CO486).
 Art. 313
 
 D. Révocation
@@ -7558,7 +7582,7 @@ du concordat
 
 1 Tout créancier peut demander la révocation d’un concordat entaché
 
-de mauvaise foi (art. 20, 28, 29 CO485).
+de mauvaise foi (art. 20, 28, 29 CO487).
 2 Les art. 307 à 309 sont applicables par analogie.
 
 III. Concordat ordinaire
@@ -7587,8 +7611,8 @@ dividende.
 débiteur à la caisse des dépôts et consignations jusqu’au jugement
 définitif, si le juge du concordat l’ordonne.
 
-484
-485
+486
+487
 
 RS 220
 RS 220
@@ -7601,7 +7625,7 @@ Poursuite pour dettes et faillite
 
 Art. 316
 C. Révocation du 1 Pareillement, tout créancier peut demander la révocation d’un conconcordat à
-cordat entaché de mauvaise foi.486
+cordat entaché de mauvaise foi.488
 l’égard d’un
 créancier
 2 L’art. 307 s’applique par analogie.
@@ -7649,7 +7673,7 @@ publications destinées aux créanciers doivent être faites.
 
 teur, il indiquera exactement toutes les distinctions nécessaires.
 
-486
+488
 
 110
 
@@ -7757,7 +7781,7 @@ d’une vente de gré à gré ou par une vente en bourse.
 
 liquidateurs peuvent impartir au créancier gagiste un délai de six mois
 au moins pour procéder à la réalisation. Ils somment simultanément,
-sous menace des peines prévues par la loi (art. 324, ch. 4, CP487), le
+sous menace des peines prévues par la loi (art. 324, ch. 4, CP489), le
 créancier gagiste qui n’agit pas dans ce délai de leur remettre le gage et
 l’avise qu’à défaut et sauf excuse suffisante, il sera déchu de son droit
 de préférence.
@@ -7778,7 +7802,7 @@ des deniers
 1. Tableau de
 distribution
 
-487
+489
 
 112
 
@@ -7861,7 +7885,7 @@ du concordat sont sujets à révocation, conformément aux principes
 2 L’octroi
 
 du sursis concordataire ou l’ajournement de la faillite
-(art. 725a, 764, 817 ou 903 CO488), lorsque ce dernier précède le sursis, tient lieu de saisie ou d’ouverture de la faillite pour le calcul des
+(art. 725a, 764, 817 ou 903 CO490), lorsque ce dernier précède le sursis, tient lieu de saisie ou d’ouverture de la faillite pour le calcul des
 délais.
 3 Dans la mesure où elles permettent d’écarter des créances en tout ou
 
@@ -7898,7 +7922,7 @@ Art. 334
 désignation d’un
 commissaire
 
-488
+490
 
 114
 
@@ -7949,7 +7973,7 @@ concordataire
 En cas de procédure concordataire subséquente, la durée du sursis
 selon les art. 333 et suivants est imputée sur celle du sursis concordataire.
 
-Titre douzième:489 Sursis extraordinaire
+Titre douzième:491 Sursis extraordinaire
 Art. 337
 A. Application
 
@@ -7963,7 +7987,7 @@ Art. 338
 B. Octroi
 1. Conditions
 
-489
+491
 
 1 Le débiteur qui, par suite des circonstances extraordinaires prévues à
 
@@ -7971,7 +7995,7 @@ l’art. 337, se trouve, sans sa faute, hors d’état de remplir ses obligation
 
 Introduit par le ch. IV de la LF du 3 avril 1924 (RO 40 379; FF 1921 I 579). Nouvelle
 teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997
-(RO 1995 1227 1309; FF 1991 III 1).
+(RO 1995 1227; FF 1991 III 1).
 
 115
 
@@ -8074,7 +8098,7 @@ réquisition de vente ou à une réquisition de faillite.
 
 sont prolongés de la durée du sursis. Il en va de même de la garantie
 réelle pour les intérêts des créances garanties par gage immobilier
-(art. 818, al. 1, ch. 3, CC490).
+(art. 818, al. 1, ch. 3, CC492).
 Art. 344
 2. Sur le pouvoir
 de disposition du
@@ -8091,7 +8115,7 @@ b. En vertu de la
 décision du juge
 du concordat
 
-490
+492
 
 1 Le juge du concordat peut, en accordant le sursis, statuer que le
 
@@ -8206,11 +8230,11 @@ la faillite
 1 Lorsqu’une société anonyme a obtenu un sursis extraordinaire, aucun
 
 ajournement de la déclaration de la faillite ne peut lui être accordé en
-vertu de l’art. 725 CO491 dans le délai d’une année à compter de
+vertu de l’art. 725 CO493 dans le délai d’une année à compter de
 l’expiration du sursis.
 2 Lorsque le juge a ajourné la déclaration de la faillite d’une société
 
-anonyme en vertu de l’art. 725 CO492, aucun sursis extraordinaire ne
+anonyme en vertu de l’art. 725 CO494, aucun sursis extraordinaire ne
 peut lui être accordé dans le délai d’une année à compter de
 l’expiration de cet ajournement.
 3 Ces dispositions s’appliquent aussi à l’ajournement de la déclaration
@@ -8219,8 +8243,8 @@ de la faillite de la société en commandite par actions, de la société à
 responsabilité limitée et de la société coopérative (art. 764, 817 et 903
 CO).
 
-491
-492
+493
+494
 
 RS 220. Actuellement art. 725a.
 Actuellement art. 725a.
@@ -8231,7 +8255,7 @@ Actuellement art. 725a.
 
 Poursuite pour dettes et faillite
 
-Titre treizième:493 Dispositions finales
+Titre treizième:495 Dispositions finales
 Art. 351
 A. Entrée en
 vigueur
@@ -8248,11 +8272,11 @@ Art. 352
 B. Publication
 
 Le Conseil fédéral est chargé, conformément aux dispositions de la loi
-fédérale du 17 juin 1874494 concernant les votations populaires sur les
+fédérale du 17 juin 1874496 concernant les votations populaires sur les
 lois et arrêtés fédéraux, de publier la présente loi.
 
 Dispositions finales de la modification
-du 16 décembre 1994495
+du 16 décembre 1994497
 Art. 1
 A. Dispositions
 d’exécution
@@ -8279,13 +8303,13 @@ vigueur de la présente loi.
 spéciale, située entre la deuxième et la troisième classe, dans les cas
 suivants:
 
-493
+495
 
 Nouvelle numérotation selon le ch. V de la LF du 3 avril 1924
 (RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994,
-en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-494 [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
-495 RO 1995 1227; FF 1991 III 1
+en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+496 [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
+497 RO 1995 1227; FF 1991 III 1
 
 120
 
@@ -8297,7 +8321,7 @@ a.
 
 lorsque les époux continuent à vivre sous le régime de l’union
 des biens ou sous le régime externe de la communauté de biens
-selon les art. 211 et 224 CC496 dans sa teneur de 1907;
+selon les art. 211 et 224 CC498 dans sa teneur de 1907;
 
 b.
 
@@ -8319,23 +8343,23 @@ vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Disposition finale de la modification du 24 mars 2000497
+Disposition finale de la modification du 24 mars 2000499
 Les privilèges prévus par l’ancien droit (art. 146 et 219) s’appliquent
 aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés avant l’entrée en vigueur de la présente loi.
 
-Disposition finale de la modification du 19 décembre 2003498
+Disposition finale de la modification du 19 décembre 2003500
 Les privilèges prévus par l’ancien droit s’appliquent aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés
 avant l’entrée en vigueur de la présente modification.
 
-Disposition finale de la modification du 17 juin 2005499 500
+Disposition finale de la modification du 17 juin 2005501 502
 Les ordonnances d’exécution du Tribunal fédéral qui ne dérogent pas
 matériellement au nouveau droit restent en vigueur jusqu’à leur abrogation ou leur modification par le Conseil fédéral.
 
-496
-497
 498
 499
 500
+501
+502
 
 RS 210
 RO 2000 2531; FF 1999 8486 8886
@@ -8348,6 +8372,21 @@ RO 2006 1205; FF 2001 4000
 281.1
 
 Poursuite pour dettes et faillite
+
+Disposition transitoire de la modification du 18 juin 2010 503
+Les privilèges prévus par l’ancien droit s’appliquent aux faillites
+prononcées, aux saisies exécutées et aux sursis concordataires octroyés
+avant l’entrée en vigueur de la présente modification.
+
+503
+
+122
+
+RO 2010 4921; FF 2009 7215 7225
+
+Loi fédérale
+
+281.1
 
 Table des matières
 Titre premier: Dispositions générales
@@ -8401,8 +8440,6 @@ M. Plainte et recours
 
 N. Nullité des mesures
 
-122
-
 Art. 8
 Art. 8a
 
@@ -8425,9 +8462,11 @@ Art. 21
 
 Art. 22
 
-Loi fédérale
+123
 
 281.1
+
+Poursuite pour dettes et faillite
 
 O. Dispositions cantonales d’exécution
 1. Autorités judiciaires
@@ -8489,6 +8528,8 @@ F. Réserve de dispositions spéciales
 1. Réalisation d’objets confisqués
 2. Prêts sur gages
 
+124
+
 Art. 38
 Art. 39
 Art. 40
@@ -8499,11 +8540,9 @@ Art. 43
 Art. 44
 Art. 45
 
-123
+Loi fédérale
 
 281.1
-
-Poursuite pour dettes et faillite
 
 II. Du for de la poursuite
 A. For ordinaire de la poursuite
@@ -8574,15 +8613,15 @@ partagées
 C. Au débiteur domicilié à l’étranger ou lorsque la
 notification est impossible
 
-124
-
 Art. 64
 Art. 65
 Art. 66
 
-Loi fédérale
+125
 
 281.1
+
+Poursuite pour dettes et faillite
 
 V. De la réquisition de poursuite
 A. Réquisition de poursuite
@@ -8646,6 +8685,8 @@ a. Conditions
 b. Effets
 4. Procédure de mainlevée
 
+126
+
 Art. 79
 Art. 80
 Art. 81
@@ -8653,11 +8694,9 @@ Art. 82
 Art. 83
 Art. 84
 
-125
+Loi fédérale
 
 281.1
-
-Poursuite pour dettes et faillite
 
 E. Annulation ou suspension de la poursuite par le juge
 1. En procédure sommaire
@@ -8725,18 +8764,18 @@ Art. 105
 E. Prétentions de tiers (revendication)
 1. Mention et communication
 
-126
-
 Art. 106
 
-Loi fédérale
+127
+
+281.1
+
+Poursuite pour dettes et faillite
 
 2. Procédure ultérieure
 a. En cas de possession exclusive du débiteur
 b. En cas de possession ou de copossession du tiers
 c. For
-
-281.1
 
 Art. 107
 Art. 108
@@ -8793,6 +8832,8 @@ e. Mode de paiement et conséquences de la demeure
 5. Procédures spéciales de réalisation
 6. Contestation de la réalisation
 
+128
+
 Art. 122
 Art. 123
 Art. 124
@@ -8806,11 +8847,9 @@ Art. 131
 Art. 132
 Art. 132a
 
-127
+Loi fédérale
 
 281.1
-
-Poursuite pour dettes et faillite
 
 C. Réalisation des immeubles
 1. Délai
@@ -8876,7 +8915,6 @@ B. Commandement de payer
 C. Opposition. Annulation de l’avis aux locataires et aux
 fermiers
 D. Délais de réalisation
-128
 
 Art. 151
 Art. 152
@@ -8884,10 +8922,11 @@ Art. 153
 
 Art. 153a
 Art. 154
-
-Loi fédérale
+129
 
 281.1
+
+Poursuite pour dettes et faillite
 
 E. Procédure de réalisation
 1. Introduction
@@ -8948,6 +8987,8 @@ b. En cas de demande d’un sursis concordataire ou extraordinaire ou d’office
 E. Moment de la déclaration de faillite
 F. Communication des décisions judiciaires
 
+130
+
 Art. 171
 Art. 172
 Art. 173
@@ -8958,11 +8999,9 @@ Art. 174
 Art. 175
 Art. 176
 
-129
+Loi fédérale
 
 281.1
-
-Poursuite pour dettes et faillite
 
 II. De la poursuite pour effets de change
 A. Conditions
@@ -9026,7 +9065,6 @@ A. Masse de la faillite
 5. Titres au porteur et valeurs à ordre
 6. Cession de créances ou restitution du prix
 7. Droit de retrait du vendeur
-130
 
 Art. 197
 Art. 198
@@ -9035,16 +9073,17 @@ Art. 200
 Art. 201
 Art. 202
 Art. 203
+131
 
-Loi fédérale
+281.1
+
+Poursuite pour dettes et faillite
 
 B. Incapacité du failli de disposer
 C. Paiements en mains du failli
 D. Poursuites contre le failli
 E. Suspension des procès civils et des procédures
 administratives
-
-281.1
 
 Art. 204
 Art. 205
@@ -9100,6 +9139,7 @@ E. Droits des tiers
 2. Sur les immeubles
 
 F. Estimation
+132
 
 Art. 221
 Art. 222
@@ -9109,11 +9149,8 @@ Art. 225
 Art. 226
 
 Art. 227
-131
 
-281.1
-
-Poursuite pour dettes et faillite
+Loi fédérale
 
 G. Déclaration du failli sur l’inventaire
 H. Coopération du failli. Assistance en sa faveur
@@ -9122,6 +9159,8 @@ I. Suspension de la faillite faute d’actif
 2. Succession répudiée et personnes morales
 
 K. Liquidation sommaire
+
+281.1
 
 Art. 228
 Art. 229
@@ -9178,8 +9217,6 @@ D. Etat de collocation
 4. Action en contestation de l’état de collocation
 5. Productions tardives
 
-132
-
 Art. 244
 Art. 245
 Art. 246
@@ -9189,9 +9226,11 @@ Art. 249
 Art. 250
 Art. 251
 
-Loi fédérale
+133
 
 281.1
+
+Poursuite pour dettes et faillite
 
 V. Liquidation de la masse
 A. Deuxième assemblée des créanciers
@@ -9262,16 +9301,14 @@ A. Cas de séquestre
 B. Autorisation de séquestre
 C. Responsabilité en cas de séquestre injustifié
 D. Ordonnance de séquestre
+134
 
 Art. 271
 Art. 272
 Art. 273
 Art. 274
-133
 
-281.1
-
-Poursuite pour dettes et faillite
+Loi fédérale
 
 E. Exécution du séquestre
 F. Procès-verbal de séquestre
@@ -9280,6 +9317,8 @@ H. Opposition à l’ordonnance de séquestre
 I. Validation du séquestre
 K. Caducité du séquestre
 L. Participation provisoire du séquestrant à des saisies
+
+281.1
 
 Art. 275
 Art. 276
@@ -9339,18 +9378,19 @@ I. Sursis concordataire
 A. Procédure
 1. Requête; mesures provisionnelles
 
-134
-
 Art. 293
 
-Loi fédérale
+135
+
+281.1
+
+Poursuite pour dettes et faillite
 
 2. Convocation, décision et recours
 3. Octroi et durée du sursis, désignation et fonctions du
 commissaire
 4. Publication
 
-281.1
 Art. 294
 Art. 295
 Art. 296
@@ -9421,13 +9461,11 @@ Art. 316
 
 IV. Concordat par abandon d’actif
 A. Principe
+136
 
 Art. 317
-135
 
-281.1
-
-Poursuite pour dettes et faillite
+Loi fédérale
 
 B. Contenu
 C. Effets de l’homologation
@@ -9439,6 +9477,8 @@ F. Réalisation
 2. Immeubles grevés d’un gage
 3. Gages mobiliers
 4. Cession de prétentions aux créanciers
+
+281.1
 
 Art. 318
 Art. 319
@@ -9499,11 +9539,13 @@ Art. 342
 C. Effets du sursis extraordinaire
 1. Sur les poursuites et les délais
 
-136
-
 Art. 343
 
-Loi fédérale
+137
+
+281.1
+
+Poursuite pour dettes et faillite
 
 2. Sur le pouvoir de disposition du débiteur
 a. En général
@@ -9514,8 +9556,6 @@ D. Prolongation
 E. Révocation
 F. Rapport avec le sursis concordataire
 G. Rapport avec l’ajournement de la faillite
-
-281.1
 
 Art. 344
 Art. 345
@@ -9550,10 +9590,4 @@ Art. 1
 Disposition finale de la modification du
 19 décembre 2003
 
-137
-
-281.1
-
 138
-
-Poursuite pour dettes et faillite
