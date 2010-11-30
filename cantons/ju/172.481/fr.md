@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.481"
 title: "Loi instituant le Conseil de la santé publique"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/46178/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/46180/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8645"
 format: "pdf"
 ---
@@ -28,10 +28,12 @@ au service du Gouvernement, est institué par la présente loi.
 
 II aide le Gouvernement à définir et à réaliser la politique de la santé
 et de l’hygiène publiques.
+
 3
 
 Le Conseil de la santé publique représente les usagers et les
 collectivités locales auprès des autorités sanitaires cantonales.2)
+
 Attributions
 
 Art. 23) Le Conseil de la santé publique a les attributions suivantes :
@@ -56,9 +58,8 @@ d) les assureurs;
 e) le service de santé scolaire.6)
 2
 
-Les membres du Conseil sont nommés pour quatre ans par le
-Gouvernement, sur proposition des institutions, associations et milieux
-intéressés; ils sont rééligibles deux fois consécutivement.
+Les membres du Conseil sont nommés par le Gouvernement pour la
+législature.7)
 
 1
 
@@ -77,8 +78,8 @@ des experts ou des représentants d’associations, qui siègent avec voix
 consultative.
 Organisation
 
-Art. 4 1 Le Conseil s’organise lui-même; il nomme son président et
-son vice-président pour quatre ans.
+Art. 4 1 Le Conseil s’organise lui-même; il désigne son président et
+son vice-président pour la législature.7)
 2
 
 Le secrétariat en est assuré par le Service de la santé4).
@@ -90,6 +91,7 @@ Affaires sociales4) ou un tiers de ses membres le demandent.
 
 Les frais qu’entraîne l’activité du Conseil émargent au budget du
 Service de la santé4).
+
 3
 
 Pour ses travaux, le Conseil peut recourir aux services de
@@ -132,6 +134,8 @@ Le secrétaire : Jean-Claude Montavon
 5)
 6)
 
+7)
+
 RSJU 101
 Introduit par l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en vigueur depuis
 le 1er janvier 1995 (RSJU 810.11)
@@ -144,5 +148,12 @@ l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier
 Nouvelle teneur selon l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en
 vigueur depuis le 1er janvier 1995 (RSJU 810.11). Nouvelle teneur selon le ch. l
 de la loi du 25 juin 2008, en vigueur depuis le 1er octobre 2008
+Nouvelle teneur selon le ch. VII de la loi du 1er septembre 2010 modifiant les
+actes législatifs liés à la prolongation de la législature, en vigueur depuis le
+1er décembre 2010
 
 3
+
+172.481
+
+4
