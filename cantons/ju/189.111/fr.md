@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "189.111"
 title: "Décret concernant l'exécution de la loi sur le notariat"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49130/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/49131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9275"
 format: "pdf"
 ---
@@ -28,9 +28,9 @@ notaires
 a) Organisation
 
 Article premier 1 La Chambre des notaires se compose de cinq membres,
-qui sont nommés pour quatre ans par le Gouvernement. Ses membres
-doivent être dans leur majorité des notaires pratiquants. Ils sont rééligibles. Le
-Gouvernement désigne le président parmi les membres.
+qui sont nommés par le Gouvernement pour la législature. Ses membres
+doivent être dans leur majorité des notaires pratiquants. Leur mandat est
+renouvelable. Le Gouvernement désigne le président parmi les membres.9)
 2
 
 Pour le surplus, la Chambre s'organise elle-même.
@@ -155,7 +155,6 @@ Si le notaire inculpé laisse passer le délai sans obtempérer, le Département
 fait rapport au Gouvernement, qui statuera après enquête. Dans les cas
 douteux un rapport sera demandé à la Chambre des notaires avant que
 décision ne soit rendue.
-
 4
 
 La restitution volontaire ou le retrait de la patente ou de l'acte d'autorisation
@@ -195,7 +194,6 @@ de la plainte, à lui faire parvenir sa justification par écrit.
 
 Il lui fixe à cette fin un délai suffisant et lui permettra de prendre
 connaissance des pièces.
-
 b) Enquête et
 décision
 
@@ -207,7 +205,6 @@ d'enquête qui peuvent lui paraître nécessaires.
 Une fois l'enquête terminée, ou s'il n'a point paru nécessaire d'en faire une,
 le Département statue, puis communique sa décision, qui devra être motivée,
 aux intéressés et à la Chambre des notaires.
-
 c) Mode de
 procéder en cas
 de suspension et
@@ -222,7 +219,6 @@ fera encore compléter l'enquête, s'il le juge nécessaire, et statuera ensuite
 
 Si le Gouvernement est d'avis qu'il y a lieu d'appliquer une peine moins
 grave que le retrait du brevet ou la suspension, il prononce cette peine luimême, sans renvoyer l'affaire au Département.
-
 d) Recours
 
 Art. 13 1 Le notaire inculpé peut recourir à la Cour administrative contre toute
@@ -232,7 +228,6 @@ décision du Département et du Gouvernement (art. 31, al. 1, de la loi).
 La Cour administrative peut ordonner une nouvelle enquête et notamment
 demander un rapport à la Chambre des notaires. S'il s'agit d'une plainte, le
 plaignant peut aussi être entendu.
-
 3
 
 L'arrêt motivé de la Cour administrative sera notifié au recourant et il en sera
@@ -259,7 +254,6 @@ assister à la réception de l'acte ou s'y faire représenter.
 
 Lorsqu'une personne ne peut, en vertu de la loi, contracter sans y être
 autorisée, l'autorisation devra être présentée au notaire.
-
 Représentants
 
 Art. 16 1 Le notaire exigera d'un représentant légal ou institué qu'il justifie
@@ -311,7 +305,6 @@ Si, au cours des opérations mêmes, les parties demandent des
 modifications ou des additions au projet, le notaire y procédera
 immédiatement, en observant les prescriptions de l'article 36 du présent
 décret.
-
 Marche à suivre
 pour recevoir les
 actes notariés
@@ -345,7 +338,6 @@ constatant qu'elle en a reçu connaissance et en approuve la teneur.
 L'expert attestera qu'il a fidèlement donné connaissance de l'acte à la
 personne en question; cette attestation sera inscrite dans l'acte par le notaire,
 puis signée par l'expert.
-
 Muets
 
 Art. 22 La personne qui peut entendre la lecture, mais qui, pour cause de
@@ -374,7 +366,6 @@ A la demande du notaire ou d'une partie, on peut aussi avoir recours aux
 services d'un interprète, qui attestera qu'il a traduit fidèlement le contenu de
 l'acte et la déclaration approbative de la partie; cette attestation sera inscrite
 dans l'acte par le notaire, puis signée par l'interprète.
-
 Unité de l'acte
 
 Art. 24 Toutes les personnes qui concourent à la réception de l'acte doivent
@@ -393,7 +384,6 @@ manifestement ressortir de l'acte même (art. 38, al. 1, de la loi).
 L'observation des règles prescrites pour l'établissement d'actes portant sur
 des dispositions de dernière volonté ou des pactes successoraux suffit en vue
 de la passation des actes notariés.
-
 SECTION 3 : Des formes spéciales à suivre pour dresser certains actes
 Légalisation de
 signatures
@@ -423,7 +413,6 @@ copie et portant que celle-ci est conforme à l'acte présenté au notaire.
 L'attestation fera mention de la nature de l'acte (original même ou copie
 vidimée), ainsi que des additions, intercalations, ratures, radiations et
 surcharges qu'il contient.
-
 3
 
 Le notaire collationnera lui-même soigneusement l'acte présenté avec la
@@ -438,7 +427,6 @@ celui-ci lui a été présenté.
 
 L'article 26, alinéa 3, et l'article 27, alinéa 2, sont applicables par analogie.
 La présence de l'auteur de l'acte n'est pas nécessaire.
-
 Attestation de
 faits
 
@@ -462,12 +450,10 @@ des propositions présentées, si leur auteur le requiert.
 
 Le procès-verbal sera signé par le président et le secrétaire de l'assemblée
 et par le notaire.
-
 3
 
 L'identité des personnes qui concourent à une décision ne sera constatée
 que si la demande formelle en est faite.
-
 Vente aux
 enchères
 a) Préliminaires
@@ -493,7 +479,6 @@ leurs résultats.
 Les ventes immobilières ont lieu avec la collaboration d'un notaire. Le
 procès-verbal est signé par le notaire, ainsi que par le vendeur, l'adjudicateur
 ou leurs fondés de pouvoirs et les cautions.4)
-
 3
 
 Le cahier des charges peut stipuler que seules seront inscrites dans le
@@ -577,7 +562,6 @@ Les changements et additions seront faits soit en marge, soit dans le corps
 ou à la fin de l'acte et expressément approuvés tant par le notaire que par les
 autres personnes qui ont concouru à l'acte. Les additions et intercalations non
 approuvées sont nulles.
-
 Dispositions
 spéciales
 
@@ -587,7 +571,6 @@ emploiera les dénominations prescrites par les lois en vigueur.
 
 Les actes doivent énoncer leur date et les sommes totales en toutes lettres
 et en chiffres.
-
 3
 
 Le Gouvernement pourra édicter par voie d'ordonnance des prescriptions
@@ -608,8 +591,8 @@ garde du notaire avec les originaux ou des copies vidimées des pièces
 produites pour dresser l'acte, telles que procurations, actes d'autorisation, etc.
 2
 
-Il est fait exception à cette règle pour les attestations notariées apposées sur
-des actes déjà existants, telles que les légalisations de signatures, les
+Il est fait exception à cette règle pour les attestations notariées apposées
+sur des actes déjà existants, telles que les légalisations de signatures, les
 vidimations de copies, les attestations concernant le transfert de créances,
 etc., ainsi que pour certains cas particuliers, qui seront déterminés par un
 décret du Parlement.
@@ -631,7 +614,6 @@ et sur chaque expédition. Il n'y aura qu'une seule série de numéros.
 
 Les actes de dernière volonté seront numérotés, répertoriés et gardés à
 part.
-
 Dessaisissement
 de minutes
 
@@ -646,8 +628,8 @@ certifiera conforme; cette copie restera substituée à la minute, dont elle tie
 lieu jusqu'à la réintégration de celle-ci.
 3
 
-La minute de dispositions de dernière volonté peut toujours être réclamée au
-notaire par le testateur, soit pour la supprimer, soit à toute autre fin. Le
+La minute de dispositions de dernière volonté peut toujours être réclamée
+au notaire par le testateur, soit pour la supprimer, soit à toute autre fin. Le
 dessaisissement fait alors l'objet d'un procès-verbal, qui est mis par le notaire
 au rang de ses minutes.
 Communication
@@ -656,6 +638,7 @@ des minutes
 Art. 41 Sans une ordonnance de l'autorité compétente, le notaire ne peut
 permettre de prendre connaissance de ses minutes qu'aux personnes
 directement intéressées, à leurs héritiers et à leurs ayants cause.
+
 11
 
 189.111
@@ -674,7 +657,6 @@ Les expéditions de minutes déposées au bureau du registre foncier
 conformément à l'article 13 de la loi sont délivrées par un notaire que le
 Département désigne parmi les notaires pratiquants du district. Il en sera de
 même en cas de suspension du notaire qui a reçu l'acte.
-
 3
 
 Dans tous les cas, le notaire doit faire mention, sur la minute, du nombre et
@@ -690,9 +672,8 @@ avec les mentions prescrites par la loi.
 Les changements, rectifications et additions qui ont été faits sur la minute
 avec les formalités requises peuvent être inscrits à leur place dans le contexte
 de l'expédition. A la suite de l'expédition de l'acte seront reproduites en entier
-ou en extrait les pièces qui doivent rester annexées à la minute conformément
-à l'article 35 du présent décret.
-
+ou en extrait les pièces qui doivent rester annexées à la minute
+conformément à l'article 35 du présent décret.
 c) Expéditions
 partielles
 
@@ -760,9 +741,7 @@ première. Celle-ci sera annexée à la minute.
 i) Seconde
 expédition
 
-1
-Art. 50
-Quand une partie a besoin d'une seconde expédition, le
+Art. 50 1 Quand une partie a besoin d'une seconde expédition, le
 Département peut, à la réquisition de cette partie, en autoriser la délivrance,
 s'il est hors de doute qu'on n'en peut faire abus et si tous les contractants y
 consentent.
@@ -832,15 +811,19 @@ Le secrétaire général : Joseph Boinay
 14
 
 189.111
+
 1)
 2)
 3)
 
 4)
+
 5)
 6)
 7)
+
 8)
+9)
 
 RSJU 101
 RSJU 189.11
@@ -854,5 +837,11 @@ RS 281.1
 Nouvelle teneur selon le ch. l du décret du 22 septembre 2004, en vigueur depuis le 1er
 janvier 2005
 Introduit par le ch. l du décret du 22 septembre 2004, en vigueur depuis le 1er janvier 2005
+Nouvelle teneur selon le ch. XIII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 
 15
+
+189.111
+
+16
