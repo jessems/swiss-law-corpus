@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/13332/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/13334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2010 (rw)
+1. Dezember 2010
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -81,7 +81,7 @@ e. Pflegekindsverhältnis.
 GS 36.752, SGS 211
 SR 431.02
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 2
 
@@ -193,7 +193,7 @@ GS 36.752, SGS 111
 SR 431.021
 Ergänzung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 4
 
@@ -254,30 +254,45 @@ Die vom Kanton zu tragenden Kosten der Datenübermittlung umfassen:
 a. die Einrichtung und die W artung der Gemeindeschnittstellen zu Sedex,
 b. die Einrichtung und der Betrieb der Übermittlungsleitungen.
 
+1
+
+2
+
+Die Kosten gemäss Absatz 1 Buchstabe a werden den Einwohnergemeinden
+einmalig mit 400'000 Fr. vergütet.1
+3 2
+Von den 400'000 Fr. werden 331'274 Fr. wie folgt verteilt:
+a. die Hälfte auf die nicht unter Absatz 4 genannten Einwohnergemeinden je zu
+gleichen Teilen,
+b. die Hälfte auf die nicht unter Absatz 4 genannten Einwohnergemeinden je
+anteilsmässig gemäss deren Einwohnerzahl per 31. Dezember 2009.
+4 3
+Die restlichen 68'726 Fr. werden aufgrund nachgewiesenen Mehraufwands
+wie folgt verteilt:
+a. 12'191 Fr. an die Einwohnergemeinde Aesch,
+b. 8'902 Fr. an die Einwohnergemeinde Bubendorf,
+c. 3'895 Fr. an die Einwohnergemeinde Burg i.L.,
+d. 8'717 Fr. an die Einwohnergemeinde Duggingen,
+e. 5'610 Fr. an die Einwohnergemeinde Känerkinden,
+f. 5'233 Fr. an die Einwohnergemeinde Pfeffingen,
+g. 3'384 Fr. an die Einwohnergemeinde Ramlinsburg,
+h. 10'039 Fr. an die Einwohnergemeinde W aldenburg,
+i. 10'755 Fr. an die Einwohnergemeinde Zwingen.
+5
+
+Die Auszahlung erfolgt bis zum 31. Dezember 2010.4
+
 D.
 
 Schlussbestimmungen
 
 § 17
 Änderung der Verordnung über die politischen Rechte
-Die Verordnung vom 17. Dezember 19911 zum Gesetz über die politischen Rechte wird wie folgt geändert: ...2
+Die Verordnung vom 17. Dezember 1991 5 zum Gesetz über die politischen Rechte wird wie folgt geändert: ...6
 § 18
 Änderung der Datenschutzverordnung
-Die Verordnung vom 13. August 1991 3 zum Datenschutzgesetz wird wie folgt
-geändert: ...4
-§ 20
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. das Reglement vom 30. Oktober 1973 5 über Niederlassung und Aufenthalt,
-b. die Verordnung vom 8. Juni 1976 6 über Gebühren für Niederlassung und
-Aufenthalt.
-§ 20
-Inkrafttreten, Kenntnisgabe
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
-2
-Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen7 .
-1
-
+Die Verordnung vom 13. August 1991 7 zum Datenschutzgesetz wird wie folgt
+geändert: ...8
 1
 2
 3
@@ -285,24 +300,43 @@ Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen7 .
 5
 6
 7
+8
 
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
 GS 30.773, SGS 120.11
 GS 36.980
 GS 30.634, SGS 162.11
 GS 36.980
-GS 25.303, SGS 111.11
-GS 26.111, SGS 111.12
-Von der Bundeskanzlei am 17. August 2009 genehmigt.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 6
 
 111.11
 
+§ 20
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. das Reglement vom 30. Oktober 1973 1 über Niederlassung und Aufenthalt,
+b. die Verordnung vom 8. Juni 1976 2 über Gebühren für Niederlassung und
+Aufenthalt.
+§ 20
+Inkrafttreten, Kenntnisgabe
+1
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
+2
+Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen3 .
+
+7
+
+111.11
+
 Anhang I
 Auszüge aus dem Bundesrecht
-Bundesgesetz vom 23. Juni 2006 1 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG):
+Bundesgesetz vom 23. Juni 20061 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG):
 Art. 3 Begriffe
 In diesem Gesetz bedeuten:
 a. Einwohnerregister: manuell oder elektronisch durch den Kanton oder die
@@ -329,11 +363,21 @@ d. W ohnungsidentifikator nach dem GW R, Haushaltszugehörigkeit und Haushaltsar
 
 1
 2
+3
+
+GS 25.303, SGS 111.11
+GS 26.111, SGS 111.12
+Von der Bundeskanzlei am 17. August 2009 genehmigt.
+
+1
+2
 
 SR 431.02
 SR 831.10
 
-7
+86 - 1.1.2011
+
+8
 
 111.11
 
@@ -373,5 +417,3 @@ a. Kollektivhaushalte:
 1
 
 SR 431.021
-
-85 - 1.9.2010
