@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Legge federale del 20 giugno 1997 sulle armi, gli accessori di armi e le munizioni (Legge sulle armi, LArm)"
 short: "LArm"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20100728-it-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20101201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.54
 
 (Legge sulle armi, LArm)
-del 20 giugno 1997 (Stato 28 luglio 2010)
+del 20 giugno 1997 (Stato 1° dicembre 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 107 capoverso 1 e 118 capoverso 2 lettera a della Costituzione
@@ -689,8 +689,9 @@ c.38 tipo, fabbricante, designazione, calibro, numero dell’arma, nonché data 
 luogo dell’alienazione;
 d.39 tipo e numero del documento ufficiale di legittimazione dell’acquirente
 dell’arma o della parte essenziale di arma;
-e.40 un’indicazione sul trattamento di dati in relazione con il contratto (art. 32f
-cpv. 2), se sono alienate armi da fuoco.
+e.40 un’indicazione sul trattamento di dati personali in relazione con il contratto
+secondo le disposizioni federali o cantonali in materia di protezione dei dati,
+se sono alienate armi da fuoco.
 3 Chiunque aliena un’arma da fuoco ai sensi dell’articolo 10 capoversi 1 e 341 deve
 
 inviare, entro 30 giorni dalla conclusione del contratto, una copia del contratto al
@@ -704,12 +705,12 @@ persona legittimata all’acquisto.43
 5 È competente il servizio di comunicazione del Cantone di domicilio dell’acquirente
 o, per le persone domiciliate all’estero, il servizio di comunicazione del Cantone in
 cui l’arma da fuoco è stata acquistata.
-
 37
 
 38
 39
 40
+
 41
 42
 43
@@ -725,7 +726,10 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 Introdotta dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
+5405 art. 2 lett. d; FF 2006 2531). Nuovo testo giusta il n. 6 della LF del 19 mar. 2010 che
+traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati
+personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale,
+in vigore dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
 Ora: ai sensi dell’art. 10 cpv. 1 e 2.
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
@@ -2120,77 +2124,14 @@ adeguata della persona interessata.
 4 Il Consiglio federale definisce la portata delle garanzie da prestare e le relative
 
 modalità.
-Art. 32f
-
-Obbligo d’informare in occasione della raccolta di dati personali
-
-1 Se vengono raccolti dati personali, la persona interessata deve esserne informata.
-
-L’obbligo d’informare non sussiste se la persona interessata è già informata.
-2 La persona interessata deve essere almeno informata in merito:
-
-a.
-
-al detentore della collezione di dati;
-
-b.
-
-alle finalità del trattamento dei dati;
-
-c.
-
-alle categorie dei destinatari, se è prevista una comunicazione dei dati;
-
-d.
-
-al diritto d’accesso di cui all’articolo 32g;
-
-e.
-
-alle conseguenze di un rifiuto di fornire i dati richiesti.
-
-3 Se i dati non sono raccolti presso di lei, la persona interessata deve essere informa-
-
-ta al più tardi all’inizio della registrazione dei dati o al momento della loro prima
-comunicazione a un terzo, salvo che ciò si riveli impossibile o esiga mezzi sproporzionati oppure che la memorizzazione o la comunicazione siano esplicitamente
-previste dalla legge.
+Art. 32f114
 Art. 32g
 
 Diritto d’accesso
 
-Il diritto d’accesso è retto dall’articolo 8 della legge federale del 19 giugno 1992114
-sulla protezione dei dati (LPD). Il detentore della collezione di dati fornisce inoltre
-le informazioni di cui dispone sull’origine dei dati.
-Art. 32h
-
-Restrizione dell’obbligo d’informare e del diritto d’accesso
-
-1 La restrizione dell’obbligo d’informare e del diritto d’accesso è retta dall’articolo 9
-
-capoversi 1, 2 e 4 LPD115.
-2 Se è stata rifiutata, limitata o differita, l’informazione o la comunicazione delle
-informazioni oggetto del diritto d’accesso deve avvenire non appena sia cessato il
-motivo del rifiuto, della limitazione o del differimento, salvo che ciò si riveli impossibile o esiga mezzi sproporzionati.
-
-114
-115
-
-RS 235.1
-RS 235.1
-
-29
-
-514.54
-
-Equipaggiamento
-
-Art. 32i
-
-Legittimazione a ricorrere dell’Incaricato federale
-della protezione dei dati
-
-L’Incaricato federale della protezione dei dati è legittimato a ricorrere contro le
-decisioni ai sensi dell’articolo 27 capoverso 5 LPD116 e contro le decisioni dell’autorità di ricorso.
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.115 Il detentore della collezione di dati fornisce inoltre le informazioni
+di cui dispone sull’origine dei dati.
+Art. 32h e 32i116
 
 Sezione 3:117 Obblighi di comunicazione
 Art. 32j
@@ -2209,7 +2150,26 @@ l’identità delle persone che, al proscioglimento dall’obbligo militare o al
 cessazione dell’attività in seno al Corpo delle guardie di confine, ricevono in
 proprietà un’arma, indicando il genere e il numero dell’arma;
 
+114
+
+Abrogato dal n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
+quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010
+3387 3418; FF 2009 5873).
+115 Nuovo testo giusta il n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
+decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU
+2010 3387 3418; FF 2009 5873).
+116 Abrogati dal n. 6 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
+quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010
+(RU 2010 3387 3418; FF 2009 5873).
+117 Introdotta dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+
+29
+
+514.54
 b.
+
+Equipaggiamento
 
 l’identità delle persone alle quali, in base alla legislazione militare, è stata
 ritirata l’arma personale o l’arma personale in prestito.
@@ -2221,12 +2181,6 @@ di comunicazione
 
 Le competenti autorità cantonali e i servizi di comunicazione trasmettono all’Ufficio
 centrale le informazioni di cui dispongono circa:
-
-116
-117
-
-30
-
 a.
 
 l’identità delle persone senza permesso di domicilio in Svizzera che hanno
@@ -2243,14 +2197,6 @@ c.
 
 l’acquisto di armi o parti di armi, essenziali o costruite appositamente.
 
-RS 235.1
-Introdotta dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-
-Armi, accessori di armi e munizioni. LF
-
-514.54
-
 Capitolo 8: Disposizioni penali
 Art. 33118
 
@@ -2261,6 +2207,9 @@ Delitti e crimini119
 intenzionalmente:
 a.120 senza diritto offre, aliena, procura per mediazione, acquista, possiede, fabbrica, modifica, trasforma, porta, esporta in uno Stato Schengen o introduce
 sul territorio svizzero armi, parti di armi essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni;
+
+118
+
 b.
 
 in qualità di titolare di una patente di commercio di armi, in previsione o in
@@ -2276,7 +2225,24 @@ d.
 
 viola gli obblighi di cui all’articolo 21;
 
+Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+119 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
+direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+120 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
+direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+
+30
+
+Armi, accessori di armi e munizioni. LF
+
 e.
+
+514.54
 
 in qualità di titolare di una patente di commercio di armi non custodisce in
 modo sicuro armi, parti di armi, essenziali o costruite appositamente, accessori di armi, munizioni o elementi di munizioni (art. 17 cpv. 2 lett. d).
@@ -2292,33 +2258,9 @@ introdotti illecitamente sul territorio svizzero.
 g.
 
 offre, aliena o procura per mediazione armi, parti di armi, essenziali o
-costruite appositamente, accessori di armi, munizioni o elementi di munizio-
-
-118
-
-Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
-(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-119 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
-direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
-120 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
-direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
-121 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
-direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
-
-31
-
-514.54
-
-Equipaggiamento
-
-ni a persone ai sensi dell’articolo 7 capoverso 1 che non sono in grado di
+costruite appositamente, accessori di armi, munizioni o elementi di munizioni a persone ai sensi dell’articolo 7 capoverso 1 che non sono in grado di
 presentare un’autorizzazione eccezionale ai sensi dell’articolo 7 capoverso 2.
+
 2 Chi ha agito per negligenza è punito con la multa. Nei casi di poca gravità si può
 
 prescindere da ogni pena.
@@ -2336,13 +2278,36 @@ b.
 c.124 offre, acquista, aliena o procura per mediazione armi da fuoco, loro parti
 essenziali o costruite appositamente, accessori di armi o munizioni non contrassegnati conformemente all’articolo 18a o 18b o introdotti illecitamente
 sul territorio svizzero.
+121
+
+Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
+direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+122 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
+direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+123 Abrogata dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero lo
+scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva 2008/51/CE
+che modifica la direttiva sulle armi, con effetto dal 28 lug. 2010 (RU 2010 2899;
+FF 2009 3051).
+124 Introdotta dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
+lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
+2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+
+31
+
+514.54
+
+Equipaggiamento
+
 Art. 34125
 
 Contravvenzioni
 
 1 È punito con la multa chiunque:
-
-122
 
 a.
 
@@ -2363,27 +2328,6 @@ d.
 
 non adempie gli obblighi secondo l’articolo 11 capoversi 1 e 2 o iscrive
 indicazioni false o incomplete nel contratto;
-
-Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
-direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
-123 Abrogata dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero lo
-scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva 2008/51/CE
-che modifica la direttiva sulle armi, con effetto dal 28 lug. 2010 (RU 2010 2899;
-FF 2009 3051).
-124 Introdotta dall’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto svizzero
-lo scambio di note tra la Svizzera e la CE relativo al recepimento della direttiva
-2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
-125 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
-(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-
-32
-
-Armi, accessori di armi e munizioni. LF
-
-514.54
 
 e.
 
@@ -2426,10 +2370,25 @@ armi da fuoco, parti di armi, essenziali o costruite appositamente, oppure
 munizioni senza la carta europea d’armi da fuoco (art. 25a cpv. 4);
 n.
 
+125
+
 trasporta un’arma da fuoco senza tenere separate arma e munizioni (art. 28
 cpv. 2);
 
+Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+126 Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
+dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
+127 Introdotta dal n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
+dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
+
+32
+
+Armi, accessori di armi e munizioni. LF
+
 o.
+
+514.54
 
 in altro modo contravviene intenzionalmente a una disposizione della
 presente legge la cui violazione è dichiarata punibile dal Consiglio federale
@@ -2450,21 +2409,6 @@ Perseguimento penale
 1 Procedimento e giudizio delle infrazioni spettano ai Cantoni. La Confederazione
 
 sostiene il coordinamento del procedimento tra i Cantoni.
-
-126
-
-Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
-dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
-127 Introdotta dal n. I della LF dell’11 dic. 2009 (Adeguamento della trasposizione
-dell’acquis di Schengen), in vigore dal 28 lug. 2010 (RU 2010 2823; FF 2009 3051).
-128 RS 313.0
-
-33
-
-514.54
-
-Equipaggiamento
-
 2 L’Amministrazione delle dogane è competente per il procedimento e il giudizio
 
 delle contravvenzioni alla presente legge in materia di transito nel traffico turistico e
@@ -2486,6 +2430,22 @@ competente la Confederazione.
 2 Essi emanano le disposizioni per l’esecuzione cantonale e le comunicano alle auto-
 
 rità federali.
+
+128
+129
+
+RS 313.0
+Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+130 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+
+33
+
+514.54
+
+Equipaggiamento
+
 Art. 39131
 Art. 40
 
@@ -2501,25 +2461,6 @@ legge.
 
 federazione.132
 4 Può deferire compiti d’esecuzione all’Amministrazione delle dogane.
-
-129
-
-Nuovo testo giusta il n. 6 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1411; FF 2004 485).
-130 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-131 Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-132 Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
-direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
-(RU 2010 2899; FF 2009 3051).
-
-34
-
-Armi, accessori di armi e munizioni. LF
-
-514.54
 
 Art. 41133
 Art. 42
@@ -2543,6 +2484,36 @@ di armi, munizioni ed elementi di munizione può continuare a introdurre sul ter
 mente secondo l’articolo 5 capoverso 2, oppure accessori di armi secondo l’articolo 5 capoverso 1 lettera g deve notificarlo alle autorità cantonali competenti per il
 rilascio delle autorizzazioni eccezionali entro tre mesi dall’entrata in vigore della
 presente disposizione. 137
+131
+132
+
+133
+134
+135
+136
+137
+
+34
+
+Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+Nuovo testo giusta l’art. 2 del DF dell'11 dic. 2009 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE relativo al recepimento della
+direttiva 2008/51/CE che modifica la direttiva sulle armi, in vigore dal 28 lug. 2010
+(RU 2010 2899; FF 2009 3051).
+Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+[RU 1973 113. RU 1998 794 art. 44]
+RS 514.51
+Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+
+Armi, accessori di armi e munizioni. LF
+
+514.54
+
 6 Entro sei mesi dall’entrata in vigore del divieto ai sensi dell’articolo 5 capoverso 2
 
 può essere presentata una domanda di autorizzazione eccezionale. La presente
@@ -2552,34 +2523,6 @@ mesi dall’entrata in vigore del divieto, alienare gli oggetti a una persona le
 7 Se la domanda di autorizzazione eccezionale è respinta, gli oggetti in questione
 
 devono essere alienati a una persona legittimata entro quattro mesi dalla reiezione.139
-
-133
-134
-135
-136
-137
-138
-139
-
-Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-[RU 1973 113. RU 1998 794 art. 44]
-RS 514.51
-Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
-5405 art. 2 lett. d; FF 2006 2531).
-
-35
-
-514.54
-
-Equipaggiamento
-
 Art. 42a140
 
 Disposizione transitoria della modifica del 17 dicembre 2004
@@ -2608,19 +2551,24 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° gennaio 1999141
 
-140
+138
 
-Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+139 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499
+5405 art. 2 lett. d; FF 2006 2531).
+140 Introdotto dall’art. 3 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
 Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. e;
 FF 2004 5273).
 141 DCF del 21 set. 1998
 
-36
-
-Armi, accessori di armi e munizioni. LF
+35
 
 514.54
+
+Equipaggiamento
+
 Allegato142
 (art. 4 cpv. 2bis)
 
@@ -2633,6 +2581,8 @@ Gli accordi di associazione alla normativa di Schengen sono:
 145
 146
 147
+
+36
 
 a.
 
@@ -2672,11 +2622,3 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311; non ancora pubblicato.
-
-37
-
-514.54
-
-38
-
-Equipaggiamento
