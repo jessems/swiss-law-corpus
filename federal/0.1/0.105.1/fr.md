@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2009-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20091024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20091024-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification suisse déposé le 24 septembre 2009
 Entré en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 24 octobre 2009)
+(Etat le 1er décembre 2010)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -665,7 +665,14 @@ des Nations Unies.
 certifiée conforme du présent Protocole à tous les Etats.
 (Suivent les signatures)
 
-Champ d’application le 15 octobre 2009
+14
+
+Torture et autres peines ou traitements cruels, inhumains ou dégradants.
+Prot. facultatif
+
+0.105.1
+
+Champ d’application le 1er décembre 20107
 Etats parties
 
 Ratification
@@ -680,19 +687,36 @@ Bénin
 Bolivie
 Bosnie et Herzégovine
 Brésil
+Burkina Faso
 Cambodge
 Chili
 Chypre
+Congo (Kinshasa)
 Costa Rica
 Croatie
 Danemark
+Equateur
 Espagne
 Estonie
 France*
+Gabon
 Géorgie
 Guatemala
 Honduras
-Kazakhstan
+Kazakhstan*
+Kirghizistan
+Liban
+Libéria
+Liechtenstein
+Luxembourg
+Macédoine
+Maldives
+Mali
+Malte
+Maurice
+Mexique
+Moldova
+Monténégro*
 
 1er octobre
 4 décembre
@@ -703,21 +727,38 @@ Kazakhstan
 23 mai
 24 octobre
 12 janvier
+7 juillet
 30 mars
 12 décembre
 29 avril
+23 septembre
 1er décembre
 25 avril
 25 juin
+20 juillet
 4 avril
 18 décembre
 11 novembre
+22 septembre
 9 août
 9 juin
 23 mai
 22 octobre
+29 décembre
+22 décembre
+22 septembre
+3 novembre
+19 mai
+13 février
+15 février
+12 mai
+24 septembre
+21 juin
+11 avril
+24 juillet
+6 mars
 
-14
+7
 
 Entrée en vigueur
 
@@ -730,19 +771,36 @@ Entrée en vigueur
 2006
 2008
 2007
+2010
 2007
 2008
 2009
+2010 A
 2005
 2005
 2004
+2010
 2006
 2006
 2008
+2010
 2005 A
 2008
 2006
 2008
+2008 A
+2008 A
+2004 A
+2006
+2010
+2009
+2006
+2005
+2003
+2005 A
+2005
+2006
+2009
 
 22 juin
 3 janvier
@@ -753,19 +811,36 @@ Entrée en vigueur
 22 juin
 23 novembre
 11 février
+6 août
 29 avril
 11 janvier
 29 mai
+23 octobre
 22 juin
 22 juin
 22 juin
+19 août
 22 juin
 17 janvier
 11 décembre
+22 octobre
 22 juin
 9 juillet
 22 juin
 21 novembre
+28 janvier
+21 janvier
+22 juin
+3 décembre
+18 juin
+15 mars
+22 juin
+22 juin
+22 juin
+22 juin
+22 juin
+23 août
+5 avril
 
 2006
 2009
@@ -776,44 +851,56 @@ Entrée en vigueur
 2006
 2008
 2007
+2010
 2007
+2009
+2009
+2010
+2006
+2006
+2006
+2010
+2006
+2007
+2008
+2010
+2006
+2008
+2006
+2008
 2009
 2009
 2006
 2006
+2010
+2009
 2006
 2006
-2007
-2008
 2006
-2008
 2006
-2008
+2006
+2006
+2009
 
-Torture et autres peines ou traitements cruels, inhumains ou dégradants.
-Prot. facultatif
+RO 2009 5463 et 2010 6407. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+
+15
+
+0.105.1
+
+Droits de l'homme et libertés fondamentales
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Kirghizistan
-Liban
-Libéria
-Liechtenstein
-Macédoine
-Maldives
-Mali
-Malte
-Maurice
-Mexique
-Moldova
-Monténégro*
 Nicaragua
 Nigéria
 Nouvelle-Zélandea
 Paraguay
+Pays-Basb
 Pérou
 Pologne
 République tchèque
@@ -824,25 +911,15 @@ Serbie
 Slovénie
 Suède
 Suisse
+Togo
 Ukraine
 Uruguay
 
-29 décembre
-22 décembre
-22 septembre
-3 novembre
-13 février
-15 février
-12 mai
-24 septembre
-21 juin
-11 avril
-24 juillet
-6 mars
 25 février
 27 juillet
 14 mars
 2 décembre
+28 septembre
 14 septembre
 14 septembre
 10 juillet
@@ -853,33 +930,24 @@ Uruguay
 23 janvier
 14 septembre
 24 septembre
+20 juillet
 19 septembre
 8 décembre
 
 *
 
 a
+b
 
-0.105.1
+16
 
 Entrée en vigueur
 
-2008 A
-2008 A
-2004 A
-2006
-2009
-2006
-2005
-2003
-2005 A
-2005
-2006
-2009
 2009
 2009 A
 2007
 2005
+2010
 2006 A
 2005
 2006
@@ -890,25 +958,15 @@ Entrée en vigueur
 2007 A
 2005
 2009
+2010
 2006
 2005
 
-28 janvier
-21 janvier
-22 juin
-3 décembre
-15 mars
-22 juin
-22 juin
-22 juin
-22 juin
-22 juin
-23 août
-5 avril
 27 mars
 26 août
 13 avril
 22 juin
+28 octobre
 14 octobre
 22 juin
 9 août
@@ -919,37 +977,9 @@ Entrée en vigueur
 22 février
 22 juin
 24 octobre
+19 août
 19 octobre
 22 juin
-
-2009
-2009
-2006
-2006
-2009
-2006
-2006
-2006
-2006
-2006
-2006
-2009
-2009
-2009
-2007
-2006
-2006
-2006
-2006
-2009
-2006
-2006
-2006
-2007
-2006
-2009
-2006
-2006
 
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -957,11 +987,23 @@ anglais pourront être consultés à l’adresse du site Internet des Nations Un
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas à Tokélaou.
+Pour le Royaume en Europe.
 
-15
-
-0.105.1
-
-16
-
-Droits de l'homme et libertés fondamentales
+2009
+2009
+2007
+2006
+2010
+2006
+2006
+2006
+2009
+2006
+2006
+2006
+2007
+2006
+2009
+2010
+2006
+2006
