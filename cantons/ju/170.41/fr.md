@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.41"
 title: "Loi sur la protection des données à caractère personnel"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/50435/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/50436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9531"
 format: "pdf"
 ---
@@ -71,6 +71,7 @@ La communication consiste en toute opération qui tend à diffuser ou
 Un fichier est un ensemble de données à caractère personnel
 organisé de manière à en permettre le traitement et l'accès selon
 l'identification des personnes concernées.
+
 Champ
 d'application
 
@@ -161,6 +162,7 @@ personnel cause à la personne concernée ou à un tiers.
 
 Elles disposent d'un droit récursoire contre le responsable du fichier,
 quelle que soit la gravité de la faute.
+
 Collecte
 
 Art. 12 1 La collecte de données à caractère personnel se fait en
@@ -217,10 +219,10 @@ origine, nationalité et provenance d'une personne, si le requérant
 invoque un intérêt légitime.
 2
 
-D'autres données à caractère personnel peuvent être communiquées
-à un requérant s'il prouve un intérêt particulièrement digne de
-protection et que cet intérêt prime celui de la personne concernée à ce
-que ses données ne soient pas communiquées.
+D'autres données à caractère personnel peuvent être
+communiquées à un requérant s'il prouve un intérêt particulièrement
+digne de protection et que cet intérêt prime celui de la personne
+concernée à ce que ses données ne soient pas communiquées.
 3
 
 Lorsque le requérant établit que les données à caractère personnel
@@ -228,6 +230,7 @@ serviront exclusivement à des fins idéales dignes d'être soutenues et
 s'engage à ne pas les communiquer à des tiers sous une forme
 quelconque, le contrôle des habitants peut les lui communiquer selon
 un classement systématique.
+
 c) Etat civil
 
 Art. 16 1 Les naissances, les décès, les célébrations de mariage et
@@ -307,6 +310,7 @@ lui-même à une telle obligation.
 
 Demeurent réservées les prescriptions légales qui exigent l'accord
 de la personne concernée.
+
 6. Obligation de
 communiquer les
 modifications
@@ -464,6 +468,7 @@ Administrations de district.
 
 Le catalogue comprend la liste de tous les fichiers et l'indication de
 leurs responsables.
+
 Destruction,
 archivage
 
@@ -556,11 +561,13 @@ c) faire constater l'illicéité du traitement.
 
 Sont réservées les dispositions du Code civil suisse2) relatives à la
 protection de la personnalité.
+
 3
 
 Si le responsable du fichier conteste l'atteinte invoquée par la
 personne concernée, il doit apporter la preuve que le traitement ne
 viole pas la loi.
+
 Rectification
 
 Art. 37 1 Toute personne concernée peut exiger du responsable du
@@ -575,6 +582,7 @@ ces données.
 Si l'inexactitude est contestée, il appartient au responsable du fichier
 d'établir la preuve de l'exactitude des données à caractère personnel
 contestées.
+
 4
 
 Lorsque ni l'exactitude ni l'inexactitude ne peuvent être établies, le
@@ -629,6 +637,7 @@ responsable du fichier.
 
 La requête contient les indications nécessaires à l'identification de la
 personne concernée et la référence du fichier.
+
 3
 
 Si plusieurs organes utilisent un fichier commun, la requête doit être
@@ -708,6 +717,7 @@ juriste et un spécialiste en informatique.
 Le Parlement désigne deux membres et deux suppléants; ces
 derniers répondent aux mêmes critères que les titulaires et les
 remplacent en cas de récusation et de déport.
+
 3
 
 Le Gouvernement désigne le troisième membre, qui assume la
@@ -715,9 +725,9 @@ présidence.
 4
 
 Les membres de la commission sont choisis hors de l'administration
-cantonale; ils sont nommés pour une période de quatre ans et sont
-rééligibles, sous réserve des prescriptions relatives à l'âge de la
-retraite.
+cantonale; ils sont désignés pour la législature; leur mandat est
+renouvelable, sous réserve des prescriptions relatives à l'âge de la
+retraite.10)
 
 12
 
@@ -819,6 +829,7 @@ responsable du fichier.
 
 Celle-ci décide si ces données peuvent être communiquées ou non
 au requérant.
+
 Communication
 à des tiers
 
@@ -855,6 +866,7 @@ Art. 59 1 Le Gouvernement exécute la présente loi.
 Il édicte une ordonnance relative notamment à la sécurité des
 données, à l'enregistrement des fichiers et aux compétences de la
 commission.
+
 Disposition
 transitoire
 
@@ -867,8 +879,8 @@ directement à la commission.
 3
 
 Les communes disposent du même délai pour édicter leurs
-dispositions sur la protection des données à caractère personnel; dans
-l'intervalle, elles ne sont pas soumises à la loi.
+dispositions sur la protection des données à caractère personnel;
+dans l'intervalle, elles ne sont pas soumises à la loi.
 Entrée en
 vigueur
 
@@ -888,12 +900,6 @@ Le secrétaire : Jean-Claude Montavon
 
 6)
 
-7)
-
-8)
-
-9)
-
 RSJU 101
 RS 210
 RSJU 175.1
@@ -904,10 +910,22 @@ même sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 Abrogé par le ch. lll de l'annexe à la loi du 22 novembre 2006 portant application
 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
 (RSJU 211.2), en vigueur depuis le 1er janvier 2007
-Nouvelle teneur selon le ch. l de la loi du 25 juin 2008, en vigueur depuis le
-1er octobre 2008
-Introduit(e) par le ch. l de la loi du 25 juin 2008, en vigueur depuis le 1er octobre
-2008
-Abrogé par le ch. l de la loi du 25 juin 2008, en vigueur depuis le 1er octobre 2008
 
 15
+
+170.41
+7)
+
+Nouvelle teneur selon le ch. l de la loi du 25 juin 2008, en vigueur depuis le
+1er octobre 2008
+8)
+Introduit(e) par le ch. l de la loi du 25 juin 2008, en vigueur depuis le 1er octobre
+2008
+9)
+Abrogé par le ch. l de la loi du 25 juin 2008, en vigueur depuis le 1er octobre 2008
+10)
+Nouvelle teneur selon le ch. II de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er
+décembre 2010
+
+16
