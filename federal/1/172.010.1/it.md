@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20100801-it-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20101201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° agosto 2010)
+del 25 novembre 1998 (Stato 1° dicembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -1017,7 +1017,9 @@ Art. 17
 Pianificazione
 (art. 6 cpv. 1, 25 cpv. 2 lett. a, 32 lett. a, 36 cpv. 1, 51, 52 LOGA)
 
-1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianificazioni.
+1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianifica-
+
+zioni.
 2 Le pianificazioni del Consiglio federale constano di:
 
 a.
@@ -2568,37 +2570,35 @@ Commissione federale per la protezione della natura e del paesaggio
 Commissione federale per la sicurezza nucleare
 Commissione di esperti in ecotossicologia
 Commissione per la gestione delle scorie radioattive
-Commissione per le condizioni di raccordo delle energie rinnovabili
 
 58
 
 42
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. II cpv. 1
-dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175). Vedi anche la disp.
-trans. della mod. del 30 giu. 2010 qui avanti.
+dell’O del 30 giu. 2010 (RU 2010 3175). Aggiornato dal n. I dell'O del 20 nov. 2010, in
+vigore dal 1° dic. 2010 (RU 2010 4961). Vedi anche la disp. trans. della mod. del 30 giu.
+2010 qui avanti.
 
 Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
 
 Dipartimento
 competente
 
+172.010.1
+
 Commissione extraparlamentare
 
+Commissione per le condizioni di raccordo delle energie rinnovabili
 DDPS
+
+1.2
 
 Commissione federale di geologia
 Commissione federale per la protezione NBC
 Commissione federale per la medicina militare e la medicina in caso
 di catastrofi
 Comitato svizzero della protezione dei beni culturali
-
-DDPS
-
-1.2
-
 Categoria S2, diaria 300 franchi
 
 Dipartimento
@@ -2646,24 +2646,22 @@ Commissione consultiva per la cooperazione internazionale allo
 sviluppo
 Commissione svizzera per l’UNESCO
 
+43
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
+Dipartimento
+competente
+
+Commissione extraparlamentare
+
 DFI
 
 Gruppo di lavoro Influenza
 Commissione di sorveglianza della Collezione Oskar Reinhart Am
 Römerholz a Winterthur
-43
-
-172.010.1
-
-Dipartimento
-competente
-
-DFI
-
-Organizzazione dell’Amministrazione federale
-
-Commissione extraparlamentare
-
 Commissione federale dei medicamenti
 Commissione federale del design
 Commissione federale per l’alimentazione
@@ -2696,18 +2694,6 @@ Svizzeri all’estero
 Commissione delle statistiche dell’assicurazione contro gli infortuni
 Comitato nazionale svizzero del Codex Alimentarius
 
-DFF
-
-Commissione per l’armonizzazione delle imposte dirette della
-Confederazione, dei Cantoni e dei Comuni
-Commissione di conciliazione secondo la legge sulla parità dei sessi
-
-DFGP
-
-Commissione federale di metrologia
-Commissione federale della migrazione
-Commissione federale degli esperti del registro di commercio
-
 44
 
 Organizzazione del Governo e dell’Amministrazione. O
@@ -2719,8 +2705,18 @@ competente
 
 Commissione extraparlamentare
 
+DFF
+
+Commissione per l’armonizzazione delle imposte dirette della
+Confederazione, dei Cantoni e dei Comuni
+Commissione di conciliazione secondo la legge sulla parità dei sessi
+Organo consultivo per l’IVA
+
 DFGP
 
+Commissione federale di metrologia
+Commissione federale della migrazione
+Commissione federale degli esperti del registro di commercio
 Commissione incaricata di esaminare le domande di sussidio per
 progetti sperimentali
 Commissione federale in materia di esecuzione e fallimento
@@ -2752,16 +2748,6 @@ Comitato svizzero per la FAO
 Commissione tripartita federale per le misure accompagnatorie alla
 libera circolazione delle persone
 Commissione di periti doganali
-
-DATEC
-
-Commissione federale della legge sulla durata del lavoro
-Commissione federale d’igiene dell’aria
-Commissione federale per la lotta contro il rumore
-Commissione per la tassa d’incentivazione sui COV
-Commissione per la ricerca nel settore stradale
-Piattaforma nazionale «Pericoli naturali»
-
 45
 
 172.010.1
@@ -2772,6 +2758,15 @@ Dipartimento
 competente
 
 Commissione extraparlamentare
+
+DATEC
+
+Commissione federale della legge sulla durata del lavoro
+Commissione federale d’igiene dell’aria
+Commissione federale per la lotta contro il rumore
+Commissione per la tassa d’incentivazione sui COV
+Commissione per la ricerca nel settore stradale
+Piattaforma nazionale «Pericoli naturali»
 
 DDPS
 
@@ -2853,9 +2848,6 @@ Commissione d’arbitrato
 in materia ferroviaria
 Commissione Uffici
 postali
-Autorità indipendente
-di ricorso in materia
-radiotelevisiva
 
 M1
 
@@ -2870,24 +2862,45 @@ DATEC
 DFGP
 DATEC
 DATEC
-DATEC
 
 46
 
+172.010.1
+
 Organizzazione del Governo e dell’Amministrazione. O
 
-172.010.1
-Allegato 359
+Dipartimento Commissione extraparlamentare
+competente
 
-59
+DATEC
 
-Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Abrogato dal n. II cpv. 2 dell’O del
-30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
+Categoria
+
+Presidente
+(100 %)
+in franchi
+
+Vicepresidente Membro
+(100 %)
+(100 %)
+in franchi
+in franchi
+
+Autorità indipendente
+di ricorso in materia
+radiotelevisiva
 
 47
 
 172.010.1
 
+Organizzazione dell’Amministrazione federale
+
+Allegato 359
+
+59
+
 48
 
-Organizzazione dell’Amministrazione federale
+Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Abrogato dal n. II cpv. 2 dell’O del
+30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
