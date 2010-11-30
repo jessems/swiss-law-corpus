@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2010/11"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2011/12"
 lang: "fr"
-version: "2009-11-15"
-source: "https://www.lexfind.ch/tolv/30312/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/30314/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Ordonnance
-du 9 novembre 2009
+du 16 novembre 2010
 
 concernant l’admission des candidats et candidates
 étrangers aux études de médecine à l’Université de
-Fribourg pour l’année académique 2010/11
+Fribourg pour l’année académique 2011/12
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
@@ -36,7 +36,7 @@ l’admission des candidats et candidates étrangers aux études de médecine.
 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l’Université de Fribourg, en sa séance du 3 novembre 2009.
+l’Université de Fribourg, en sa séance du 19 octobre 2010.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
@@ -44,14 +44,14 @@ Arrête :
 
 1
 
-Université, admission des étrangers aux études de médecine – O
+Université, admisssion des étrangers aux études de médecine – O
 
 431.63
 
 Art. 1
 Champ d’application et but
 1 La présente ordonnance s’applique aux études de médecine humaine et
-dentaire à l’Université de Fribourg pour l’année académique 2010/11.
+dentaire à l’Université de Fribourg pour l’année académique 2011/12.
 2 Elle règle la limitation de l’admission aux études de médecine humaine et
 dentaire des candidats et candidates étrangers.
 Art. 2
@@ -66,7 +66,7 @@ c) les étrangers et étrangères domiciliés en Suisse
 Etat membre de la Communauté européenne (CE), à condition
 qu’ils aient moins de 21 ans ou soient à charge (conformément à
 l’annexe I de l’Accord sur la libre circulation avec la CE, art. 3,
-§6) ;
+§ 6) ;
 – qui sont mariés avec un ressortissant ou une ressortissante suisse ou
 dont le conjoint ou la conjointe est soit établi-e en Suisse depuis au
 moins cinq ans, soit en possession d’un permis de travail suisse
@@ -89,7 +89,7 @@ diplomates en Suisse ;
 e) les réfugié-e-s reconnus par la Suisse.
 2
 
-Université, admission des étrangers aux études de médecine – O
+Université, admisssion des étrangers aux études de médecine – O
 
 431.63
 
@@ -104,12 +104,12 @@ b) les réfugié-e-s mentionnés à l’alinéa 1 let. e doivent avoir déposé 
 demande d’asile en Suisse au plus tard le jour de l’échéance du délai
 d’inscription aux études de médecine fixé par la CUS et avoir obtenu
 l’asile au plus tard le jour du début des cours du semestre d’automne
-2010.
+2011.
 3 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg ainsi qu’une éventuelle limitation fondée sur un test
 d’aptitudes.
 Art. 3
 Entrée en vigueur
-Cette ordonnance entre en vigueur le 15 novembre 2009.
+Cette ordonnance entre en vigueur le 1er décembre 2010.
 
 3
