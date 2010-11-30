@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101101-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2010)
+du 4 avril 2007 (Etat le 1er décembre 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -793,8 +793,8 @@ DFF du 26 mai 2010 (RO 2010 2307), de la DGD du 29 juin 2010 (RO 2010 2961),
 du 29 juillet 2010 (RO 2010 3443), le ch. II de l’O du DFF du 4 août 2010
 (RO 2010 3503), le ch. I des O de la DGD du 30 août 2010 (RO 2010 3979),
 du 28 sept. 2010 (RO 2010 4479), le ch. I de l’O du DFF du 14 oct. 2010
-(RO 2010 4607) et le ch. I de l'O de la DGD du 28 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 5015).
+(RO 2010 4607), le ch. I des O de la DGD du 28 oct. 2010 (RO 2010 5015) et du
+26 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5831).
 RS 632.10 annexe
 
 11
@@ -1305,7 +1305,7 @@ brut
 
 1.85
 —.50
-6.50
+2.—
 
 —.60
 
@@ -1317,7 +1317,7 @@ exempt
 
 6.50
 
-4.—
+3.—
 
 20.—
 20.—
@@ -1552,7 +1552,7 @@ pour usages techniques
 4.50
 
 10.—
-9.—
+8.40
 
 10.—
 10.—
@@ -1958,7 +1958,6 @@ au détail ne suffit pas.
 1507/
 Graisses et huiles végétales
 1515
-
 1508.
 
 Huile d’arachide et ses fractions,
@@ -2856,7 +2855,7 @@ exempt
 
 pour usages techniques
 
-––.20
+exempt
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -2970,8 +2969,8 @@ sauces prêtes à la
 consommation
 pour la fabrication de
 soupes et de sauces
-prêtes à la cuisson ou à la
-consommation
+prêtes à la cuisson ou à
+la consommation
 pour la mise en œuvre
 industrielle
 pour la mise en œuvre
@@ -3034,11 +3033,20 @@ Jus autres que de fruits tropicaux,
 2102.
 Suspensions de levures «Metiozim»
 10 99
-
 2102.
 
 2103.
 2103.
+
+2106.
+2106.
+2106.
+
+2106.
+
+2204.
+
+2207.
 
 Levures fermentées en cave, d’une
 10 99 teneur en substances sèches
@@ -3047,13 +3055,36 @@ n’excédant pas 20 %
 10 00
 90 00
 
+10 11
+10 19
+
 Sauce de soja
 Sauces
 
+Concentrat de protéines de soja
+Concentrat de protéines de soja
+
+Hydrolysats de protéines et autolysats
+90 30 de levure
+
+90 74
+90 75
+90 76
+29 41
+29 42
+
+Préparations alimentaires
+
+Vins industriels, blancs et rouges
+
+Alcool éthylique non dénaturé d’un
+10 00 titre alcoométrique volumique de 80 %
+vol ou plus
+
 Emploi
 
-pour la préparation de jus
-de raisins sans
+pour la préparation de
+jus de raisins sans
 alcool ou mélanges de
 jus de raisins avec
 d’autres jus de fruits sans
@@ -3082,6 +3113,16 @@ pour la mise en œuvre
 (préparation de
 condiments pour
 potages, etc.)
+pour la fabrication de
+gommes à mâcher
+pour la mise en œuvre,
+autre que pour la
+fabrication de boissons
+contenant de l’alcool
+acheminement direct
+à alcosuisse, centre de
+profits de la Régie fédérale des alcools, pour
+réserves obligatoires
 
 Taux du droit
 Fr. par 100 kg
@@ -3098,58 +3139,13 @@ brut
 10.—
 10.—
 
-210
-6. 10 11
-210
-6. 10 19
-2106.
-90 30
-
-Concentrat de protéines de soja
-
-2106.
-
-Préparations alimentaires
-
-pour la fabrication de
-gommes à mâcher
-
-––.10
-
-Vins industriels, blancs et rouges
-
-pour la mise en œuvre,
-autre que pour la
-fabrication de boissons
-contenant de l’alcool
-acheminement direct
-à alcosuisse, centre de
-profits de la Régie fédérale des alcools, pour
-réserves obligatoires
-
-4.—
-
-2204.
-
-2207.
-
-90 74
-90 75
-90 76
-29 41
-29 42
-
-Concentrat de protéines de soja
-Hydrolysats de protéines et autolysats
-de levure
-
-Alcool éthylique non dénaturé d’un
-10 00 titre alcoométrique volumique de 80 %
-vol ou plus
-
 ––.10
 ––.10
 20.—
+
+––.10
+
+4.—
 
 18.—
 
