@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.31"
 title: "Décret sur la fusion de communes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/45947/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/45948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8584"
 format: "pdf"
 ---
@@ -60,10 +60,12 @@ communes intéressées.
 1
 
 190.31
+
 2
 
 Le Service des communes peut prendre les contacts nécessaires pour
 inciter des communes à créer un comité intercommunal.
+
 3
 
 Si la création d'un comité intercommunal fait suite à une demande émanant
@@ -80,7 +82,6 @@ souhaits et l'état actuel des collaborations intercommunales.
 
 Le Gouvernement approuve la création d’un comité intercommunal. Il en fixe
 le périmètre et détermine son statut juridique.
-
 6
 
 Composition et
@@ -93,8 +94,8 @@ communes concernées. D'autres personnes peuvent en outre y être
 désignées en raison de leurs compétences particulières.
 2
 
-Les comités intercommunaux sont renouvelés tous les quatre ans, au début
-de la nouvelle législature communale.
+Les comités intercommunaux sont renouvelés à chaque nouvelle législature
+communale.4)
 
 3
 
@@ -119,10 +120,10 @@ charges
 
 Art. 9 1 Six mois après son entrée en fonction, le comité intercommunal
 établit :
-− l'inventaire des besoins en matière de coopération intercommunale;
-− la planification des infrastructures et des services intercommunaux qu'il
+l'inventaire des besoins en matière de coopération intercommunale;
+la planification des infrastructures et des services intercommunaux qu'il
 estime souhaitables;
-− les projets spécifiques qu'il entend promouvoir ou développer.
+les projets spécifiques qu'il entend promouvoir ou développer.
 
 2
 
@@ -145,7 +146,6 @@ Art. 10 1 Un fonds d'aide aux fusions de communes est institué.
 
 Il est alimenté conformément à la législation sur la péréquation financière
 directe.
-
 3
 
 Il est géré par le Gouvernement.
@@ -175,7 +175,6 @@ population de 1 000 habitants.
 En cas de fusions successives, les anciennes communes qui ont été prises
 en considération pour le calcul d'un premier subside ne le sont plus pour le
 calcul du ou des subsides complémentaires.
-
 Moment
 déterminant pour
 le calcul
@@ -186,14 +185,15 @@ signature de la convention de fusion par les exécutifs communaux.
 3
 
 190.31
+
 2
 
 Si la fusion intervient sans convention ou si la convention est conclue après
 les votes communaux selon l'article 74, alinéa 1, lettre c, de la loi sur les
 communes2), le moment déterminant est celui du jour où le premier avis
 communal favorable a été exprimé, au sens de la disposition précitée.
-
 SECTION 4 : Autres mesures propres à faciliter la fusion
+
 Tâches du
 Service des
 communes
@@ -232,10 +232,12 @@ alinéa 1, lettre c, de la loi sur les communes2).
 Les votes communaux sont organisés dans un délai de six mois dès
 l’introduction de la procédure de consultation et leur résultat est communiqué
 immédiatement au Département.
+
 3
 
 Les votes sur les conventions de fusions (art. 19) peuvent tenir lieu d'avis
 communal.
+
 Décision de nonlieu
 
 Art. 17 Si, après réception de l'ensemble des avis communaux, une fusion
@@ -255,16 +257,16 @@ au Parlement un projet d'arrêté (art. 112 de la Constitution cantonale1)).
 2
 
 Le projet d'arrêté doit comporter les dispositions nécessaires concernant :
-
-− le statut de sections de communes et de communes bourgeoises sur le
+le statut de sections de communes et de communes bourgeoises sur le
 territoire de la commune municipale ou mixte, nouvelle ou élargie;
-− le tracé des limites de la commune et de celles du district;
-− les compétences permettant d'approuver le dernier compte d'une commune
+le tracé des limites de la commune et de celles du district;
+les compétences permettant d'approuver le dernier compte d'une commune
 appelée à être supprimée;
-− la mise à jour des documents cadastraux et la tenue du registre foncier;
-− les cercles électoraux pour les élections et votations cantonales ainsi que les
+la mise à jour des documents cadastraux et la tenue du registre foncier;
+les cercles électoraux pour les élections et votations cantonales ainsi que les
 arrondissements de l'état civil;
-− la date à laquelle la fusion entre en force.
+la date à laquelle la fusion entre en force.
+
 3
 
 Si les communes intéressées ont conclu une convention sur leur fusion (art.
@@ -274,20 +276,19 @@ nouvelle ou élargie. Si, par la suite, la situation subit un changement
 fondamental, la commune nouvelle ou élargie peut, avec l’accord du
 Gouvernement, modifier ou abroger de telles dispositions conventionnelles au
 moyen de ses règlements.
-
 Conventions de
 fusion
 
 Art. 19 1 Dans la limite des dispositions légales, les communes concernées
 peuvent, par convention, avec effet sur la nouvelle commune ou la commune
 élargie, régler notamment :
-− les limites, le nom et les armoiries de la commune (art. 71 de la loi sur les
+les limites, le nom et les armoiries de la commune (art. 71 de la loi sur les
 communes2));
-− l'organisation, les tâches et les redevances publiques;
-− le statut du personnel;
-− l'utilisation de fortunes à destinations déterminées de la commune appelée à
+l'organisation, les tâches et les redevances publiques;
+le statut du personnel;
+l'utilisation de fortunes à destinations déterminées de la commune appelée à
 être supprimée et celle du subside d'aide aux fusions;
-− le maintien, à titre exceptionnel, sous forme de section de commune, d'une
+le maintien, à titre exceptionnel, sous forme de section de commune, d'une
 commune municipale ou mixte qui a disparu (art. 119 de la loi sur les
 communes2)).
 2
@@ -299,18 +300,20 @@ Gouvernement.
 5
 
 190.31
+
 3
 
 Les conventions concernant la fusion de communes ont valeur de
 règlements de la nouvelle commune ou de la commune élargie, pour autant
 qu'elles ne comportent pas de dispositions de droit civil.
+
 Exécution
 
 Art. 20 1 Avant l'entrée en force de la fusion, les communes concernées :
-− adaptent le droit communal à la situation nouvelle;
-− procèdent aux élections des autorités de la nouvelle commune pour la
+adaptent le droit communal à la situation nouvelle;
+procèdent aux élections des autorités de la nouvelle commune pour la
 période courant jusqu'à la fin de la législature;
-− mettent en œuvre les dispositions prévues dans l'arrêté du Parlement et, cas
+mettent en œuvre les dispositions prévues dans l'arrêté du Parlement et, cas
 échéant, dans la convention de fusion.
 2
 
@@ -318,6 +321,7 @@ Le Gouvernement prend les mesures qui s'imposent (art. 54 de la loi sur les
 communes2)) si les communes fusionnées ne s'acquittent pas de leurs
 obligations en temps utile. Au préalable, il consulte les conseils communaux
 concernés.
+
 Versement du
 subside
 
@@ -366,9 +370,16 @@ Le vice-chancelier : Jean-Claude Montavon
 1)
 2)
 3)
+4)
 
 RSJU 101
 RSJU 190.11
 1er janvier 2005
+Nouvelle teneur selon le ch. XV de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 
 7
+
+190.31
+
+8
