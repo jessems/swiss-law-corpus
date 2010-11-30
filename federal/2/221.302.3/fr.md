@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090901-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302.3
 
 (Ordonnance sur la surveillance de la révision, OSRev)
-du 22 août 2007 (Etat le 1er septembre 2009)
+du 22 août 2007 (Etat le 1er décembre 2010)
 
 Le Conseil fédéral,
 vu les art. 10, al. 2, 15, al. 2, 21, al. 3, 33, al. 2, 39, al. 1, let. d, et 41 de la loi
@@ -113,13 +113,13 @@ Diplôme délivré par une université ou une haute école spécialisée
 
 On entend par diplôme délivré par une université ou une haute école spécialisée le
 bachelor, le master, le diplôme d’avocat ou la licence.
-Art. 6
+Art. 64
 
 Preuve des connaissances requises du droit suisse
 
-Le requérant prouve qu’il a les connaissances requises du droit suisse en suivant une
-formation reconnue par l’autorité de surveillance (art. 34) dont il obtient le diplôme
-final.
+Le requérant prouve qu’il a les connaissances requises du droit suisse en produisant
+l’attestation de réussite d’un examen dont l’autorité de surveillance a reconnu le
+règlement (art. 34).
 Art. 7
 
 Pratique professionnelle
@@ -135,17 +135,23 @@ Inscription au registre du commerce
 
 indépendant que si elle est inscrite au registre du commerce en tant qu’entreprise
 individuelle.
+
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5171).
+
+Ordonnance sur la surveillance de la révision
+
+221.302.3
+
 2 Une entreprise de révision ayant son siège à l’étranger ne peut fournir des presta-
 
 tions de révision au sens du droit suisse que si elle a une succursale inscrite au
 registre du commerce suisse.
-2
-
-Ordonnance sur la surveillance de la révision
-
 Art. 9
-
-221.302.3
 
 Structure de direction
 
@@ -163,7 +169,7 @@ font l’objet d’une supervision.
 
 2 Les entreprises de révision dans lesquelles seulement une personne dispose de
 l’agrément nécessaire doivent soumettre leur activité de révision à un système
-d’évaluation régulière menée par des professionnels de même rang.4
+d’évaluation régulière menée par des professionnels de même rang.5
 
 Art. 10
 
@@ -190,6 +196,9 @@ sociétés ouvertes au public ou si elle dispose de sûretés financières équi
 2 La somme assurée doit se monter au minimum, pour l’ensemble des sinistres sur
 
 une année, à:
+
+5
+
 a.
 
 5 millions de francs si les honoraires de révision dépassent 20 millions de
@@ -204,17 +213,6 @@ c.
 
 1 million de francs dans tous les autres cas.
 
-3 Sont compris comme honoraires de révision au sens de l’al. 2 tous ceux qui figu-
-
-rent dans les derniers comptes annuels approuvés de l’entreprise de révision soumise
-à la surveillance de l’Etat au titre de prestations en matière de révision fournies à des
-sociétés ouvertes au public.
-4 L’al. 2, let. c, s’applique aux entreprises de révision soumises à la surveillance de
-
-l’Etat qui n’enregistrent aucun honoraire de révision provenant de sociétés ouvertes
-au public.
-4
-
 Nouvelle teneur selon le ch. I de l'O du 19 août 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 3965).
 
@@ -224,6 +222,15 @@ Nouvelle teneur selon le ch. I de l'O du 19 août 2009, en vigueur depuis le 1er
 
 Dispositions complémentaires et d’exécution du CO
 
+3 Sont compris comme honoraires de révision au sens de l’al. 2 tous ceux qui figu-
+
+rent dans les derniers comptes annuels approuvés de l’entreprise de révision soumise
+à la surveillance de l’Etat au titre de prestations en matière de révision fournies à des
+sociétés ouvertes au public.
+4 L’al. 2, let. c, s’applique aux entreprises de révision soumises à la surveillance de
+
+l’Etat qui n’enregistrent aucun honoraire de révision provenant de sociétés ouvertes
+au public.
 5 L’autorité de surveillance peut, dans des cas d’espèce, augmenter la somme assu-
 
 rée si elle n’est pas en adéquation avec l’activité de la société ou avec les risques qui
@@ -271,7 +278,13 @@ Les personnes physiques et les entreprises qui, d’après leur inscription au r
 commerce, leur activité ou leur publicité, pourraient être soumises à la LSR sont
 tenues de fournir sur demande à l’autorité de surveillance tous les documents et
 renseignements dont elle a besoin pour examiner si leur activité requiert un agrément.
+4
+
+Ordonnance sur la surveillance de la révision
+
 Art. 15
+
+221.302.3
 
 Communication du retrait de l’agrément
 
@@ -279,17 +292,12 @@ Lorsque l’autorité de surveillance retire l’agrément à une personne physi
 une entreprise pour une durée déterminée ou indéterminée, elle en informe les offices compétents du registre du commerce, le cas échéant la bourse et les autorités de
 surveillance qui, aux termes de l’inscription au registre des réviseurs, l’ont agréée en
 vertu d’une loi spéciale.
-4
-
-Ordonnance sur la surveillance de la révision
 
 Section 2
 
-221.302.3
-
 Registre des réviseurs
 
-Art. 165
+Art. 166
 Art. 17
 
 Exigences relatives au registre
@@ -316,7 +324,7 @@ Personnes physiques
 
 L’inscription d’une personne physique agréée comprend les indications suivantes:
 
-5
+6
 
 a.
 
@@ -348,6 +356,15 @@ le cas échéant, la raison de commerce ou le nom inscrit au registre du commerc
 la personne est le chef, à laquelle elle participe, par laquelle elle est
 employée ou à laquelle elle est liée de manière similaire;
 
+Abrogé par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+
+5
+
+221.302.3
+
+Dispositions complémentaires et d’exécution du CO
+
 h.
 
 le cas échéant, la mention de l’appartenance à une association professionnelle;
@@ -357,15 +374,7 @@ i.
 le cas échéant, les agréments découlant de lois spéciales suisses et permettant de fournir des prestations en matière de révision, y compris le nom et
 l’adresse de l’autorité d’agrément.
 
-Abrogé par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
-
-5
-
-221.302.3
 Art. 20
-
-Dispositions complémentaires et d’exécution du CO
 
 Entreprises de révision
 
@@ -430,25 +439,19 @@ personnes ou à des entreprises.
 
 a.
 
+6
+
 pour une personne physique, le nom et le prénom et, pour une entreprise, la
 raison de commerce ou le nom, tels qu’ils sont inscrits au registre du commerce;
-
-b.6 le numéro d’enregistrement personnel de la personne ou le numéro
-d’identification de l’entreprise;
-
-6
-
-6
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
 
 Ordonnance sur la surveillance de la révision
 
 221.302.3
 
-c.7 la nature et la base juridique de l’agrément; et
-d.8 la date de l’agrément.
+b.7 le numéro d’enregistrement personnel de la personne ou le numéro
+d’identification de l’entreprise;
+c.8 la nature et la base juridique de l’agrément; et
+d.9 la date de l’agrément.
 4 Les autorités de surveillance instituées en vertu de lois spéciales et l’autorité de
 
 surveillance se communiquent mutuellement tout retrait d’agrément pour une durée
@@ -499,7 +502,24 @@ que.
 2 Une fois les pièces saisies et conservées sous forme électronique, leur support
 
 papier peut être détruit. Les documents originaux sont renvoyés à leur expéditeur.
+
+7
+8
+9
+
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Introduite par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+
+7
+
+221.302.3
 Art. 25
+
+Dispositions complémentaires et d’exécution du CO
 
 Exigences en matière de conservation électronique et sécurité
 des données
@@ -509,22 +529,8 @@ des données
 de pièces doivent remplir les exigences suivantes:
 a.
 
-7
-8
-
 l’existence et la qualité des données saisies doivent être garanties à long
 terme;
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
-Introduite par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
-
-7
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
 
 b.
 
@@ -591,6 +597,12 @@ L’autorité de surveillance peut collaborer et échanger des données avec les
 du registre du commerce en vue de l’application des dispositions du CO et de la LSR
 et de leurs dispositions d’exécution.
 
+8
+
+Ordonnance sur la surveillance de la révision
+
+221.302.3
+
 Section 3
 Contrôle des entreprises de révision soumises à la surveillance de l’Etat
 Art. 28
@@ -601,13 +613,6 @@ Normes de révision
 
 normes de révision lorsqu’elles fournissent des prestations en matière de révision à
 des sociétés ouvertes au public.
-
-8
-
-Ordonnance sur la surveillance de la révision
-
-221.302.3
-
 2 L’autorité de surveillance fixe les normes de révision. Pour ce faire, elle renvoie
 
 aux normes reconnues au plan national et international. Si ces normes sont insuffisantes ou si elles font totalement défaut, elle peut édicter ses propres normes ou alors
@@ -655,6 +660,13 @@ Procédure de contrôle
 
 matière le contrôle des entreprises de révision soumises à la surveillance de l’Etat.
 2 Elle fixe la forme et l’objet du contrôle et détermine la manière de procéder.
+
+9
+
+221.302.3
+
+Dispositions complémentaires et d’exécution du CO
+
 3 Elle peut mener le contrôle conjointement avec les autorités de surveillance insti-
 
 tuées en vertu de lois spéciales.
@@ -666,35 +678,36 @@ Contrôle des entreprises de révision soumises volontairement
 Lorsque l’entreprise de révision s’est soumise volontairement à la surveillance de
 l’Etat, l’autorité de surveillance contrôle les prestations en matière de révision
 fournies à des entreprises qui ne sont pas des sociétés ouvertes au public.
-9
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
 
 Section 4
 
 Autorité de surveillance
 
-Art. 34
+Art. 3410
 
-Reconnaissance d’une formation
+Reconnaissance d’un règlement d’examen
 
-1 L’autorité de surveillance reconnaît une formation lorsque celle-ci:
+1 L’autorité de surveillance reconnaît un règlement d’examen lorsque celui-ci:
 
 a.
 
-comprend l’enseignement des dispositions juridiques et administratives suisses nécessaires à la fourniture des prestations en matière de révision prescrites par la loi, et
+comprend l’évaluation des connaissances des dispositions juridiques et
+administratives suisses nécessaires à la fourniture des prestations en matière
+de révision prescrites par la loi, et qu’il;
 
 b.
 
-est dispensée dans une langue officielle de la Confédération ou en anglais.
+prévoit que l’examen est proposé dans toutes les langues officielles; le
+règlement d’examen peut également prévoir, en sus, la possibilité de passer
+l’examen en anglais.
 
-2 Elle peut édicter d’autres dispositions, notamment concernant le contenu de la
+2 Elle peut édicter d’autres dispositions, notamment concernant le contenu du règle-
 
-formation et le diplôme.
-3 Elle peut dispenser elle-même une formation.
+ment d’examen.
+3 Elle
 
+peut établir elle-même un règlement d’examen et organiser des sessions
+d’examen.
 Art. 35
 
 Prévention des conflits d’intérêts
@@ -715,6 +728,18 @@ Organe paritaire de la caisse de prévoyance
 
 l’organisation de l’organe paritaire de la caisse de prévoyance de l’autorité de surveillance. En cas de caisse de prévoyance commune, les employeurs fixent ensemble
 les dispositions réglementaires.
+
+10
+
+10
+
+Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5171).
+
+Ordonnance sur la surveillance de la révision
+
+221.302.3
+
 2 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
 
 tes et qualifiées pour l’exercice de leur tâche de gestion. Les sexes et les langues
@@ -734,21 +759,10 @@ Principe
 1 L’autorité de surveillance perçoit des émoluments pour ses décisions, ses contrôles
 
 et ses prestations.
-2 L’ordonnance générale du 8 septembre 2004 sur les émoluments9 est applicable
+2 L’ordonnance générale du 8 septembre 2004 sur les émoluments11 est applicable
 
 sauf disposition particulière de la présente ordonnance.
-
-9
-
-10
-
-RS 172.041.1
-
-Ordonnance sur la surveillance de la révision
-
 Art. 38
-
-221.302.3
 
 Agrément
 
@@ -785,6 +799,17 @@ de l’Etat
 1 Un émolument calculé en fonction du temps consacré est perçu pour le contrôle
 
 d’une entreprise de révision soumise à la surveillance de l’Etat.
+
+11
+
+RS 172.041.1
+
+11
+
+221.302.3
+
+Dispositions complémentaires et d’exécution du CO
+
 2 Il est de 1000 à 2500 francs par jour et par personne pour le personnel de l’autorité
 
 de surveillance, selon le degré de spécialisation requis. Pour les tiers, il se détermine
@@ -814,13 +839,6 @@ Redevance de surveillance
 
 soumises à la surveillance de l’Etat une redevance de surveillance pour financer les
 coûts non couverts par les émoluments.
-
-11
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
-
 2 La redevance de surveillance d’une entreprise de révision soumise à la surveillance
 
 de l’Etat est calculée en fonction des honoraires de révision qu’elle a perçus par
@@ -850,7 +868,13 @@ imputée sur l’acompte de l’année suivante.
 
 recours.
 
+12
+
+Ordonnance sur la surveillance de la révision
+
 Section 6
+
+221.302.3
 
 Contraventions
 
@@ -879,14 +903,7 @@ Art. 46
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-
-12
-
-Ordonnance sur la surveillance de la révision
-
 Art. 47
-
-221.302.3
 
 Agrément provisoire
 
@@ -916,6 +933,13 @@ le délai de manière appropriée pour de justes motifs.
 en informe par écrit les autorités de surveillance concernées instituées en vertu de
 lois spéciales et, le cas échéant, la bourse et adapte le registre. Dans ce cas, la
 demande d’agrément peut être renouvelée selon la procédure ordinaire.
+
+13
+
+221.302.3
+
+Dispositions complémentaires et d’exécution du CO
+
 7 Les prestations en matière de révision fournies en vertu d’un agrément provisoire
 
 restent valables même si la personne physique ou l’entreprise n’est pas agréée définitivement par la suite.
@@ -938,13 +962,7 @@ si, durant les trois années précédant la demande d’agrément, elles ont tra
 majoritairement pour une entreprise de révision ayant son siège en Suisse et si elles
 ont fourni essentiellement des services en matière de révision en vertu du droit
 suisse.
-
-13
-
-221.302.3
-Art. 4910
-
-Dispositions complémentaires et d’exécution du CO
+Art. 4912
 
 Système d’assurance-qualité
 
@@ -961,7 +979,7 @@ en tant qu’experts-réviseurs ou en tant que réviseurs si elles prouvent:
 a.
 
 qu’elles avaient accompli, au 1er juillet 1992, l’une des formations requises
-par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés11 et qu’elles avaient
+par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés13 et qu’elles avaient
 l’expérience pratique requise par cette disposition;
 
 b.
@@ -972,13 +990,27 @@ comptable.
 2 Il n’est pas nécessaire qu’elles attestent d’une pratique professionnelle acquise
 
 sous supervision.
+
+12
+13
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
+(RO 2009 3965).
+[RO 1992 1210]
+
+Ordonnance sur la surveillance de la révision
+
 Art. 51
+
+221.302.3
 
 Devoir de rotation
 
 Le délai de sept ans fixé pour la rotation des personnes qui dirigent la révision
 (art. 730a, al. 2, CO) commence à courir dès l’entrée en vigueur de la modification
-du code des obligations du 16 décembre 200512. Une fois cette dernière entrée en
+du code des obligations du 16 décembre 200514. Une fois cette dernière entrée en
 vigueur, la personne qui dirige la révision ne peut réviser plus que sept exercices
 comptables.
 Art. 52
@@ -993,156 +1025,31 @@ l’art. 8, LSR.
 3 L’art. 21 entre en vigueur le 1er septembre 2009.
 4 Les ch. II/7, II/8 et II/9 de l’annexe entrent en vigueur le 1er janvier 2008.
 
-10
-11
-12
-
 14
 
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
-(RO 2009 3965).
-[RO 1992 1210]
 RO 2007 4791
 
-Ordonnance sur la surveillance de la révision
+15
 
 221.302.3
+
+Dispositions complémentaires et d’exécution du CO
+
 Annexe
 (art. 46)
 
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
-particulièrement qualifiés13 est abrogée.
+particulièrement qualifiés15 est abrogée.
 II
 Sont modifiés comme suit:
+...16
 
-1. Ordonnance du 25 novembre 1998
-sur l’organisation du gouvernement et de l’administration14
-Annexe
-…
-
-2. Ordonnance du 17 novembre 1999
-sur l’organisation du Département fédéral de justice et police15
-Titre précédant l’art. 29a
-…
-Art. 29a
-…
-
-3. Ordonnance du 24 août 2005
-concernant l’organe de révision des fondations16
-Art. 1, al. 1 et 2
-…
-13
-14
 15
+16
+
 16
 
 [RO 1992 1210]
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.213.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 211.121.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-15
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
-
-Art. 2
-Abrogé
-
-4. Ordonnance sur la communication du 10 novembre 200417
-Art. 3, ch. 25bis
-…
-Annexe, ch. 21bis
-…
-
-5. Règlement du 1er juin 1948 de la Fondation Gottfried Keller18
-Art. 26a, al. 1
-…
-
-6. Ordonnance du 20 novembre 1956 sur la navigation maritime19
-Art. 5f
-…
-
-7. Ordonnance du 18 avril 1984
-sur la prévoyance professionnelle vieillesse, survivants et invalidité20
-Art. 33
-…
-Art. 36, al. 3
-…
-
-17
-18
-19
-20
-
-16
-
-RS 312.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 442.13. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 747.301. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 831.441.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur la surveillance de la révision
-
-221.302.3
-
-8. Ordonnance du 27 juin 1995 sur l’assurance-maladie21
-Art. 86
-…
-Art. 87, al. 1
-…
-Art. 88, al. 1 et 2
-…
-Disposition transitoire relative à la modification du 22 août 2007
-…
-
-9. Ordonnance du 24 septembre 2004 sur les maisons de jeu22
-Art. 75, al. 1, 1bis et 1ter
-…
-
-10. Ordonnance du 22 novembre 2006 sur les placements collectifs23
-Art. 136
-…
-
-11. Ordonnance du 9 novembre 2005
-sur la surveillance des entreprises d’assurance privées24
-Art. 14, al. 2
-…
-
-21
-22
-23
-24
-
-RS 832.102. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 935.521. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 951.311. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 961.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-17
-
-221.302.3
-Art. 113
-…
-Art. 114, al. 1, let. b
-…
-Art. 115
-…
-Art. 116
-…
-Art. 216a
-…
-
-18
-
-Dispositions complémentaires et d’exécution du CO
+Les modifications peuvent être consultées au RO 2007 3989.
