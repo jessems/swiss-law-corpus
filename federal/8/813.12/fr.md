@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2010-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20101115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20101115-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 15 novembre 2010)
+du 18 mai 2005 (Etat le 1er décembre 2010)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -55,7 +55,6 @@ dispositions régissant la mise sur le marché s’appliquent également à
 l’importation à des fins non professionnelles ou non commerciales dans le cas des
 produits biocides consistant en des microorganismes pathogènes ou contenant de tels
 microorganismes.
-
 3 La présente ordonnance ne s’applique pas:
 
 a.
@@ -189,21 +188,24 @@ Autorisation, enregistrement ou reconnaissance obligatoire
 1 Les produits biocides doivent avoir été autorisés, enregistrés ou reconnus pour être
 
 mis sur le marché.
+1bis En cas d’importation de produits biocides à titre professionnel ou commercial,
 
+l’obligation prévue à l’al. 1 doit être remplie avant la première remise, ou le premier
+emploi.9
 2 Ne sont pas soumis à l’obligation prévue à l’al. 1 les produits biocides mis sur le
 
 marché à des fins de recherche et de développement. Si ces produits biocides consistent en des microorganismes pathogènes ou génétiquement modifiés, ou qu’ils
 contiennent de tels microorganismes, les prescriptions de l’ordonnance du 25 août
-1999 sur l’utilisation confinée (OUC)9 et de l’ordonnance du 10 septembre 2008 sur
-la dissémination dans l’environnement (ODE)10 sont réservées.11
+1999 sur l’utilisation confinée (OUC)10 et de l’ordonnance du 10 septembre 2008
+sur la dissémination dans l’environnement (ODE)11 sont réservées.12
 Art. 4
 
 Produits biocides exclus de l’autorisation, de l’enregistrement
 ou de la reconnaissance
 
 1 Ne sont pas autorisés, enregistrés ou reconnus les produits biocides relevant des
-types de produits suivants au sens de l’annexe 10:
 
+types de produits suivants au sens de l’annexe 10:
 a.
 
 type de produits 15 (avicides);
@@ -217,14 +219,13 @@ c.
 type de produits 23 (lutte contre d’autres vertébrés).
 
 2 Les produits biocides visés à l’al. 1 peuvent être mis sur le marché à des fins de
-
-recherche et de développement au sens des art. 31 et 32.
-3 Ils peuvent être autorisés lors de situations exceptionnelles au sens de l’art. 30.
-
 9
 10
 11
+12
 
+Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
 RS 814.912
 RS 814.911
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
@@ -236,9 +237,11 @@ dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 
 Produits chimiques
 
+recherche et de développement au sens des art. 31 et 32.
+3 Ils peuvent être autorisés lors de situations exceptionnelles au sens de l’art. 30.
 4 Les restrictions prévues par l’ordonnance du 18 mai 2005 sur la réduction des ris-
 
-ques liés aux produits chimiques (ORRChim)12 sont réservées en cas de mise sur le
+ques liés aux produits chimiques (ORRChim)13 sont réservées en cas de mise sur le
 marché en vertu l’al. 2 ou d’autorisation en vertu de l’al. 3.
 Art. 5
 
@@ -269,9 +272,9 @@ l’enregistrement ou la reconnaissance d’un produit biocide est
 octroyé à une personne définie, à titre personnel et incessible.
 
 3 Seules les personnes ayant leur domicile, leur siège social ou leur succursale en
+
 Suisse peuvent demander et détenir une autorisation, un enregistrement ou une
 reconnaissance.
-
 Art. 6
 
 Substances de base employées comme produits biocides
@@ -286,7 +289,7 @@ Types d’autorisation
 On distingue les types d’autorisation suivants:
 a.
 
-12
+13
 
 4
 
@@ -296,8 +299,6 @@ active figurant dans la liste I et qui contiennent par ailleurs exclusivement de
 la base d’une évaluation approfondie du produit biocide,
 2. pour les produits biocides qui contiennent une substance active ne figurant ni sur la liste I, ni sur la liste IA, ni sur la liste des substances actives notifiées: autorisation AnL sur la base d’une évaluation approfondie
 du produit biocide et de ses substances actives,
-3. pour les produits biocides dont au moins une substance active figure
-dans la liste des substances actives notifiées et pour laquelle l’inscription à la liste I ou IA n’a pas encore été décidée, et dont les autres substances actives figurent dans l’une desdites listes: autorisation AN,
 
 RS 814.81
 
@@ -305,10 +306,14 @@ RS 814.81
 
 Produits biocides
 
+3.
+
 4.
 
 5.
 
+pour les produits biocides dont au moins une substance active figure
+dans la liste des substances actives notifiées et pour laquelle l’inscription à la liste I ou IA n’a pas encore été décidée, et dont les autres substances actives figurent dans l’une desdites listes: autorisation AN,
 pour les produits biocides qui sont déjà sur le marché au moment de
 l’entrée en vigueur de la présente ordonnance et dont au moins une
 substance active figure dans la liste des substances actives notifiées et
@@ -337,12 +342,15 @@ Durée de validité
 1 Les
 
 autorisations, les enregistrements et les reconnaissances sont limités. Les
-durées de validité maximales sont les suivantes:13
+durées de validité maximales sont les suivantes:14
+
 a. autorisation AL, enregistrement,
 reconnaissance:
-b.14 autorisation AnL:
 
 10 ans;
+
+b.15 autorisation AnL:
+
 1. 4 ans, ou
 2. si elle intervient avant:
 – jusqu’à l’inscription de la substance
@@ -355,19 +363,9 @@ ne pas inscrire la substance dans les
 listes I ou IA et qu’il en révoque
 l’autorisation;
 
-c.15 autorisation AN et AC:
-
-13
 14
 15
 
-1. 6 mois après l’inscription de la
-dernière substance active du produit
-biocide dans la liste I (annexe 1) ou IA
-(annexe 2),
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
 Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
@@ -377,20 +375,27 @@ Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1
 
 813.12
 
+c.16 autorisation AN et AC:
+
 Produits chimiques
 
-2. 2 ans après l’inscription de la dernière
+1. 6 mois après l’inscription de la
+dernière substance active du produit
+biocide dans la liste I (annexe 1) ou IA
+(annexe 2),
+2.17 2 ans après l’inscription de la dernière
 substance active du produit biocide
-dans la liste I (annexe 1) ou IA (annexe
-2), pour autant que le titulaire satisfasse
-aux exigences posées à l’art. 22, al. 2,
-ou
+dans la liste I (annexe 1) ou IA
+(annexe 2), pour autant que le titulaire
+satisfasse aux exigences posées à
+l’art. 22, al. 2 et, le cas échéant, 3, ou
 3. jusqu’à ce que l’organe de réception
 des notifications décide, en se fondant
 sur une décision analogue de la CE,
 de ne pas inscrire la substance dans
 les listes I ou IA et qu’il en révoque
 l’autorisation.
+
 d. autorisation AL, autorisation AnL et
 enregistrement octroyés en relation
 avec une formulation-cadre:
@@ -405,11 +410,37 @@ lequel repose la formulation-cadre
 
 1bis Dans les cas visés à l’al. 1, let. c, ch. 1 et 3, les produits biocides peuvent être
 
-remis aux utilisateurs finaux pendant 12 mois encore après l’inscription de la dernière substance active ou après la décision de la CE.16
+remis aux utilisateurs finaux pendant 12 mois encore après l’inscription de la dernière substance active ou après la décision de la CE.18
+1ter Les produits biocides mis sur le marché sur la base d’une autorisation AL ou d’un
+
+enregistrement en lieu et place d’une autorisation AN ou AC peuvent être remis aux
+utilisateurs finaux ou être employés à titre professionnel ou commercial avec
+l’ancienne étiquette pendant douze mois à compter de l’obtention de l’autorisation
+AL ou de l’enregistrement. 19
 
 2 Le renouvellement d’une autorisation, d’un enregistrement ou d’une reconnais-
 
 sance est régi par l’art. 26.
+
+16
+17
+18
+19
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+
+813.12
+
+Produits biocides
 
 Section 2
 
@@ -419,32 +450,14 @@ Art. 9
 
 Listes des substances actives
 
-1 Pour l’autorisation, l’enregistrement ou la reconnaissance font foi, par analogie à la
+1 Pour l’autorisation, l’enregistrement ou la reconnaissance font foi, conformément à
 
-directive 98/8/CE du Parlement européen et du Conseil, du 16 février 1998, concernant la mise sur le marché des produits biocides (directive 98/8/CE)17, les listes de
-substances actives suivantes:
+la directive 98/8/CE20, les listes de substances actives suivantes: 21
 a.
-
-16
-17
-
-6
 
 liste I des substances actives et exigences y relatives pour inclusion dans les
 produits biocides, selon annexe 1, correspondant à l’annexe I de la directive
 98/8/CE;
-
-Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
-présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
-auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
-ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch. ou
-http://eur-lex.europa.eu/.
-
-813.12
-
-Produits biocides
 
 b.
 
@@ -457,9 +470,7 @@ c.
 liste IB des substances de base, selon annexe 3, correspondant à l’annexe IB
 de la directive 98/8/CE;
 
-d.18 liste des substances actives notifiées pour inclusion dans les produits biocides, selon le règlement (CE) no 1451/2007 de la Commission du 7 décembre 2007 concernant la seconde phase du programme de travail de dix ans
-visé à l’art. 16, par. 2, de la directive 98/8/CE du Parlement européen et du
-Conseil concernant la mise sur le marché des produits biocides19.
+d.22 liste des substances actives notifiées pour inclusion dans les produits biocides, selon le règlement (CE) no 1451/200723.
 2 En accord avec l’Office fédéral de l’environnement (OFEV), l’Office fédéral de la
 
 santé publique (OFSP) adapte:
@@ -470,19 +481,59 @@ les annexes précisées à l’al. 1, let. a à c;
 b.
 
 la référence à la liste des substances actives notifiées applicable, citée à
-l’al. 1, let. d.20
+l’al. 1, let. d.24
 
 3 L’organe de réception des notifications publie de façon appropriée la liste citée en
 
-référence dans l’al. 1, let. d21.22
-Art. 1023
+référence dans l’al. 1, let. d25.26
+
+20
+
+21
+22
+23
+
+24
+25
+
+26
+
+Directive 98/8/CE du Parlement européen et du Conseil du 16 fév. 1998 concernant la
+mise sur le marché des produits biocides, JO L 123 du 24.4.1998, p. 1, modifiée en
+dernier lieu par la directive 2010/51/UE, JO L 211 du 12.8.2010, p. 14. Ce texte peut être
+consulté à l’adresse suivante: www.cheminfo.ch.
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Règlement (CE) no 1451/2007 de la Commission du 7 déc. 2007 concernant la seconde
+phase du programme de travail de dix ans visé à l’art. 16, par. 2, de la directive 98/8/CE
+du Parlement européen et du Conseil concernant la mise sur le marché des produits biocides, JO L 235 du 11.12.2007, p. 3; modifié en dernier lieu par le règlement (UE)
+no 298/2010, JO L 90 du 10.4.2010, p. 4 . Ce texte peut être consulté à l’adresse suivante:
+www.cheminfo.ch.
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+La liste actualisée des substances actives notifiées peut être commandée contre facture ou
+consultée gratuitement auprès de l’organe de réception des notifications pour les produits
+chimiques, 3003 Berne; elle peut également être consultée à l’adresse Internet suivante:
+www.cheminfo.ch.
+Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+
+7
+
+813.12
+
+Produits chimiques
+
+Art. 1027
 
 Mise sur le marché de substances actives
 
-1 Seules les substances actives qui figurent dans la liste I, la liste IA ou la liste des
+1 Seules les substances actives qui figurent dans la liste I ou la liste IA ou qui figu-
 
-substances actives notifiées peuvent être mises sur le marché pour inclusion dans des
-produits biocides.
+rent dans la liste des substances actives notifiées et dont l’inscription à la liste I ou
+IA n’a pas été refusée sur la base d’une décision de l’Union européenne (UE) peuvent être mises sur le marché pour inclusion dans des produits biocides. 28
 2 Toute personne qui entend mettre pour la première fois sur le marché une autre
 
 substance active en la destinant à l’inclusion dans des produits biocides doit présenter à l’organe de réception des notifications des informations relatives à la substance
@@ -492,44 +543,16 @@ l’incluant est exporté. Ces informations doivent satisfaire aux exigences pr�
 l’annexe 5. L’organe de réception des notifications doit avoir confirmé que le dossier est complet. Dès qu’une telle substance active a été légalement mise sur le
 marché, elle peut continuer à être mise sur le marché au même titre qu’une substance
 active au sens de l’al. 1.
-18
-19
-20
-21
-
-22
-23
-
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-JO no L 325 du 11.12.2007, p. 3.
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-La liste actualisée des substances actives notifiées peut être commandée contre facture ou
-consultée gratuitement auprès de l’organe de réception des notifications pour les produits
-chimiques, 3003 Berne; elle peut également être consultée à l’adresse Internet suivante:
-www.cheminfo.ch.
-Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-
-7
-
-813.12
-
-Produits chimiques
-
 3 Les substances actives ne peuvent être remises pour inclusion dans des produits
 
-biocides que si elles sont classées conformément à l’art. 35, al. 2, emballées conformément à l’art. 36 et étiquetées conformément à l’art. 38, al. 6. Pour chacune
+biocides que si elles sont classées conformément à l’art. 35, al. 2 ou 3, emballées
+conformément à l’art. 36 et étiquetées conformément à l’art. 38, al. 6. Pour chacune
 d’elles, il y a lieu en outre d’établir et de remettre une fiche de données de sécurité
-conformément aux art. 51 à 56 OChim24.
-
+conformément aux art. 51 à 56 OChim29.30
 4 Les substances actives consistant en des microorganismes pathogènes ou généti-
 
 quement modifiés, ou contenant de tels microorganismes, ne peuvent être mises sur
-le marché pour inclusion dans des produits biocides que si les conditions de l’OUC25
+le marché pour inclusion dans des produits biocides que si les conditions de l’OUC31
 sont satisfaites.
 
 Section 3
@@ -543,12 +566,37 @@ Autorisation AL, AnL et enregistrement
 
 a.
 
+27
+28
+29
+30
+31
+
+8
+
 si, en l’état des connaissances techniques et scientifiques et en cas d’emploi
 conforme à l’usage prévu, ledit produit biocide:
 1. est suffisamment efficace,
-2. n’a pas d’effet inacceptable sur les organismes cibles, tel qu’une résistance inacceptable, une résistance croisée ou, chez les vertébrés, des
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+RS 813.11
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+RS 814.912
+
+813.12
+
+Produits biocides
+
+2.
+3.
+
+n’a pas d’effet inacceptable sur les organismes cibles, tel qu’une résistance inacceptable, une résistance croisée ou, chez les vertébrés, des
 souffrances ou des douleurs inutiles, et
-3. n’a pas, intrinsèquement ou par l’intermédiaire de ses résidus, d’effet
+n’a pas, intrinsèquement ou par l’intermédiaire de ses résidus, d’effet
 prévisible et inacceptable sur l’être humain, les animaux et l’environnement;
 
 b.
@@ -562,13 +610,9 @@ si ses propriétés physico-chimiques permettent son emploi, son transport et
 son stockage dans des conditions acceptables.
 
 2 S’il est destiné à être enregistré, le produit biocide ne doit en outre contenir aucune
+
 substance préoccupante.
 3 Au surplus, on tient compte des dispositions suivantes:
-
-24
-25
-
-8
 
 a.
 
@@ -580,13 +624,6 @@ b.
 pour les produits biocides contenant des substances actives de la liste IA: ces
 substances actives doivent satisfaire aux exigences formulées à la liste IA;
 
-RS 813.11
-RS 814.912
-
-813.12
-
-Produits biocides
-
 c.
 
 pour les produits biocides contenant des substances actives qui ne figurent ni
@@ -596,8 +633,8 @@ la directive 98/8/CE.
 4 Tout produit biocide consistant en des microorganismes génétiquement modifiés
 
 ou contenant de tels microorganismes n’est autorisé ou enregistré que s’il satisfait
-aux exigences de l’ODE26.
-Art. 1227
+aux exigences de l’ODE32.
+Art. 1233
 
 Reconnaissance
 
@@ -605,15 +642,29 @@ Reconnaissance
 
 l’AELE est reconnu si aucun indice ne permet de conclure que le produit en question
 ne peut être autorisé ou enregistré en Suisse.
-
 2 En accord avec les organes d’évaluation, l’organe de réception des notifications
 
 peut modifier les conditions ou les charges imposées par l’autorisation ou l’enregistrement dans un Etat membre de l’UE ou de l’AELE sur la base de l’évaluation
 au sens de l’art. 17.
-3 L’étiquetage et la fiche de données de sécurité doivent être adaptés selon les dispositions des art. 38 et 40.
+3 L’étiquetage et la fiche de données de sécurité doivent être adaptés selon les dispo-
+
+sitions des art. 38 et 40.
 4 L’autorisation ou l’enregistrement sont reconnus uniquement à la condition que
 
 l’étiquetage soit modifié conformément à l’art. 38:
+32
+33
+
+RS 814.911
+Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+
+9
+
+813.12
+
+Produits chimiques
+
 a.
 
 si les organismes ciblés par le produit en question ne sont pas présents en
@@ -638,33 +689,20 @@ l’état des connaissances techniques et scientifiques et en cas d’emploi con
 l’usage prévu, ledit produit:
 a.
 
-26
-27
-
 n’a pas, intrinsèquement ou par l’intermédiaire de ses résidus, d’effet prévisible et inacceptable sur l’être humain, les animaux et l’environnement;
-
-RS 814.911
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-
-9
-
-813.12
-
-Produits chimiques
 
 b.
 
 est suffisamment efficace, s’agissant d’un produit de protection du bois ou
 d’un désinfectant.
 
-Art. 13a28
+Art. 13a34
 
 Régime des garanties
 
 Quiconque entend mettre en circulation des produits biocides consistant en des
 microorganismes pathogènes ou contenant de tels microorganismes est soumis au
-régime des garanties au sens de l’art. 14 ODE29.
+régime des garanties au sens de l’art. 14 ODE35.
 
 Section 4
 
@@ -672,24 +710,43 @@ Procédure
 
 Art. 14
 
-Demande et déclaration d’intention30
+Demande et déclaration d’intention36
 
 1 Toute
 
 demande d’autorisation, d’enregistrement ou de reconnaissance et toute
-déclaration d’intention doivent être adressées à l’organe de réception des notifications.31
+déclaration d’intention doivent être adressées à l’organe de réception des notifications.37
+
+34
+35
+36
+37
+
+10
+
+Introduit par le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+RS 814.911
+Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+
+813.12
+
+Produits biocides
 
 2 Lors d’une demande d’autorisation AL, AnL ou d’enregistrement pour un produit
+
 biocide, il est possible de déposer simultanément une demande d’autorisation ou
 d’enregistrement pour une formulation-cadre. Cette demande peut aussi être déposée
 après coup.
+
 3 La forme et le contenu de la demande sont régis par les annexes suivantes:
 
 a.
 
 pour les demandes d’autorisation AL ou AnL:
-
-annexe 5
 
 b.
 
@@ -715,10 +772,10 @@ pour les demandes d’autorisation AC:
 
 annexe 9
 
-f.32
-
-pour les déclarations d'intention
+f.38 pour les déclarations d'intention
 selon l'art. 22, al. 2, let. b:
+
+annexe 5
 
 annexe 7bis
 
@@ -726,34 +783,7 @@ annexe 7bis
 
 modifiés ou contenant de tels microorganismes, la demande d’autorisation ou
 d’enregistrement doit en outre satisfaire aux exigences des art. 28 et 34, al. 2,
-ODE33.34
-28
-29
-30
-31
-32
-33
-34
-
-10
-
-Introduit par le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
-l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-RS 814.911
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-Introduite par le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-RS 814.911
-Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-
-813.12
-
-Produits biocides
-
+ODE39.40
 5 La demande et le dossier doivent être soumis:
 
 a.
@@ -777,33 +807,16 @@ ledit produit correspond à la formulation-cadre d’un autre produit biocide (p
 2 Une formulation identique à celle du produit-mère est considérée au même titre
 
 qu’une formulation-cadre.
-
 3 Dans la mesure où le demandeur n’est pas le titulaire de l’autorisation ou de
 
 l’enregistrement du produit-mère, il doit présenter une lettre d’accès en sus des justificatifs visés à l’al. 1.
-Art. 16
 
-Vérification du caractère complet du dossier et transmission
+38
+39
+40
 
-1 L’organe de réception des notifications vérifie, le cas échéant avec l’aide des orga-
-
-nes d’évaluation, si le dossier de demande est complet.
-
-2 Si le dossier n’est pas complet, il accorde au demandeur, après l’avoir entendu, un
-
-délai approprié pour compléter ledit dossier.
-
-3 Il transmet la demande et le dossier complet aux organes d’évaluation.
-4 S’il s’agit d’un produit biocide consistant en des microorganismes génétiquement
-modifiés ou contenant de tels microorganismes, l’organe de réception des notifications dirige la procédure d’autorisation en tenant compte de l’ODE35.
-5 S’il s’agit d’un produit biocide consistant en des microorganismes pathogènes ou
-
-contenant de tels microorganismes, mais génétiquement non modifiés, la publication, la consultation des documents non confidentiels et la procédure sont régies par
-les art. 42 et 43 ODE.36
-
-35
-36
-
+Introduite par le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
 RS 814.911
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
@@ -811,9 +824,27 @@ dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 11
 
 813.12
-Art. 17
+Art. 16
 
 Produits chimiques
+
+Vérification du caractère complet du dossier et transmission
+
+1 L’organe de réception des notifications vérifie, le cas échéant avec l’aide des orga-
+
+nes d’évaluation, si le dossier de demande est complet.
+2 Si le dossier n’est pas complet, il accorde au demandeur, après l’avoir entendu, un
+
+délai approprié pour compléter ledit dossier.
+3 Il transmet la demande et le dossier complet aux organes d’évaluation.
+4 S’il s’agit d’un produit biocide consistant en des microorganismes génétiquement
+
+modifiés ou contenant de tels microorganismes, l’organe de réception des notifications dirige la procédure d’autorisation en tenant compte de l’ODE41.
+5 S’il s’agit d’un produit biocide consistant en des microorganismes pathogènes ou
+
+contenant de tels microorganismes, mais génétiquement non modifiés, la publication, la consultation des documents non confidentiels et la procédure sont régies par
+les art. 42 et 43 ODE.42
+Art. 17
 
 Evaluation
 
@@ -836,9 +867,10 @@ des substances actives aux annexes I, IA ou IB. Si le demandeur présente, pour 
 substance active encore non inscrite, l’évaluation et la recommandation émanant
 d’un Etat membre de l’UE ou de l’AELE conformément à l’art. 11, par. 2, de la
 directive 98/8/CE, ces documents sont pris en compte par les organes d’évaluation.
-4 Les organes d’évaluation transmettent le résultat de leurs évaluations à l’organe de
 
+4 Les organes d’évaluation transmettent le résultat de leurs évaluations à l’organe de
 réception des notifications.
+
 Art. 18
 
 Compléments d’information
@@ -846,6 +878,20 @@ Compléments d’information
 L’organe de réception des notifications exige du demandeur des échantillons ou des
 compléments d’information, y compris les données et les résultats d’essais supplémentaires, s’il s’avère, en cours d’évaluation, que de tels essais sont nécessaires pour
 l’évaluation des risques.
+
+41
+42
+
+12
+
+RS 814.911
+Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+
+813.12
+
+Produits biocides
+
 Art. 19
 
 Délais de traitement
@@ -853,17 +899,16 @@ Délais de traitement
 1 Après réception du dossier complet, l’organe de réception des notifications rend sa
 
 décision sans délai excessif, mais au plus tard dans les délais suivants:
-a.37 pour une autorisation AL:
+a.43 pour une autorisation AL:
+b.44
 
 12 mois
 
-b.38 pour un enregistrement:
+pour un enregistrement:
 
 60 jours
 
-c.39
-
-pour une autorisation AN:
+c.45 pour une autorisation AN:
 
 60 jours
 
@@ -880,56 +925,35 @@ pour une autorisation AnL, avec évaluation et recommandation
 
 6 mois
 
+f.
+
 pour la reconnaissance d’une autorisation émanant d’un Etat
 membre de l’UE ou de l’AELE:
 
 4 mois
 
-f.
-
-37
-38
-39
-
-12
-
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-
-813.12
-
-Produits biocides
-
-g.40 pour la reconnaissance d’un enregistrement émanant d’un Etat
+g.46 pour la reconnaissance d’un enregistrement émanant d’un Etat
 membre de l’UE ou de l’AELE:
 
 60 jours
 
-h.41
-
-pour l’autorisation ou l’enregistrement d’une formulationcadre:
-
-60 jours
+h.47 pour l’autorisation ou l’enregistrement d’une formulationcadre:
+pour l’autorisation ou l’enregistrement de produits biocides
+consistant en des microorganismes pathogènes ou génétiquement modifiés, ou contenant de tels microorganismes:
 
 i.
 
-pour l’autorisation ou l’enregistrement de produits biocides
-consistant en des microorganismes pathogènes ou génétiquement modifiés, ou contenant de tels microorganismes:
+60 jours
 
 12 mois.
 
 2 Si l’organe de réception des notifications exige un complément d’information, les
 
 délais sont suspendus jusqu’au dépôt des données complémentaires.
-
 3 Au surplus, la procédure est régie par l’ordonnance du 17 novembre 1999 sur les
 
 délais d’ordre impartis pour le traitement des demandes de première instance dans
-les procédures de droit fédéral de l’économie42.
+les procédures de droit fédéral de l’économie48.
 Art. 20
 
 Décision
@@ -937,15 +961,35 @@ Décision
 1 L’organe de réception des notifications statue sur les demandes d’autorisation,
 
 d’enregistrement ou de reconnaissance par voie de décision.
+
+43
+44
+45
+46
+47
+48
+
+Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+RS 172.010.14
+
+13
+
+813.12
+
+Produits chimiques
+
 2 La décision mentionne:
 
-a.43 le nom ainsi que le domicile, le siège social ou la succursale du demandeur;
-
-40
-41
-42
-43
-
+a.49 le nom ainsi que le domicile, le siège social ou la succursale du demandeur;
 b.
 
 le nom commercial sous lequel le produit biocide est admis sur le marché;
@@ -984,20 +1028,6 @@ i.
 
 les informations confidentielles.
 
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-RS 172.010.14
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-
-13
-
-813.12
-
-Produits chimiques
-
 3 L’organe de réception des notifications peut assortir sa décision de conditions. Il
 
 peut notamment:
@@ -1018,6 +1048,11 @@ Le titulaire d’une autorisation, d’un enregistrement ou d’une reconnaissan
 (ci-après: le titulaire) est tenu de transmettre, spontanément et immédiatement, à
 l’organe de réception des notifications toute nouvelle information touchant à son
 produit biocide et susceptible d’influencer le maintien de l’autorisation, de l’enregistrement ou de la reconnaissance, en particulier:
+
+49
+
+14
+
 a.
 
 les nouvelles connaissances sur les effets du produit biocide ou de toute
@@ -1039,6 +1074,12 @@ les modifications relatives à la composition du produit biocide;
 e.
 
 le développement de résistances;
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+
+813.12
+
+Produits biocides
 
 f.
 
@@ -1048,18 +1089,20 @@ g.
 
 les aspects particuliers tels que le genre d’emballage.
 
-Art. 2244
+Art. 2250
 
 Inscription d’une substance active notifiée à la liste I ou IA
 
-1 Lorsqu’une substance active notifiée est portée sur la liste I ou IA, l’organe de
+1 Lorsqu’une substance active notifiée est inscrite sur la liste I ou IA, l’organe de
 
-réception des notifications le communique à tout titulaire d’une autorisation AN ou
-AC pour un produit biocide contenant cette substance active.
-2 Lorsque toutes les substances actives notifiées d’un produit biocide sont portées
+réception des notifications le communique au moment de la publication de la liste à
+tout titulaire d’une autorisation AN ou AC pour un produit biocide contenant cette
+substance active. 51
+2 Lorsque toutes les substances actives notifiées d’un produit biocide sont inscrites
+
 sur la liste I ou IA, le titulaire de l’autorisation de ce produit biocide doit remettre à
-l’organe de réception des notifications:
-
+l’organe de réception des notifications, au plus tard au moment de l’inscription de la
+dernière substance active: 52
 a.
 
 une demande d’autorisation AL ou d’enregistrement, ou
@@ -1069,22 +1112,10 @@ b.
 une déclaration indiquant qu’il a l’intention de soumettre une demande de
 reconnaissance.
 
-3 Les demandes d’autorisation A
-
-L ou d’enregistrement peuvent faire l’objet d’une
+3 Les demandes d’autorisation A ou d’enregistrement peuvent faire l’objet d’une
+L
 demande de prolongation de 12 mois du délai de remise. Le titulaire doit dûment
 motiver sa demande.
-
-44
-
-14
-
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-
-813.12
-
-Produits biocides
 
 Art. 23
 
@@ -1115,6 +1146,24 @@ Modification
 1 L’organe de réception des notifications peut modifier une autorisation, un enregis-
 
 trement ou une reconnaissance sur demande motivée du titulaire.
+
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+
+15
+
+813.12
+
+Produits chimiques
+
 2 A la demande d’un organe d’évaluation, l’organe de réception des notifications
 
 modifie une autorisation, un enregistrement ou une reconnaissance lorsque cela
@@ -1163,12 +1212,6 @@ b.
 
 pour l’utilisation prolongée du produit biocide.
 
-15
-
-813.12
-
-Produits chimiques
-
 Art. 26
 
 Renouvellement
@@ -1176,7 +1219,6 @@ Renouvellement
 1 Le titulaire d’une autorisation, d’un enregistrement ou d’une reconnaissance peut
 
 en demander le renouvellement à l’échéance de la validité.
-
 2 La demande de renouvellement doit être adressée à l’organe de réception des noti-
 
 fications:
@@ -1200,21 +1242,27 @@ d.
 
 la base de l’autorisation, de l’enregistrement ou de la reconnaissance existant. Il peut
 exiger du demandeur des échantillons ou un complément d’information pour procéder à l’évaluation des risques liés au produit biocide.
+
+16
+
+813.12
+
+Produits biocides
+
 4 Il peut prolonger l’autorisation, l’enregistrement ou la reconnaissance jusqu’à la
 
 décision définitive de renouvellement.
-
 5 Le renouvellement est accordé pour les durées de validité maximales fixées à
 
 l’art. 8, al. 1.
+5bis L’organe de réception des notifications peut prolonger une autorisation A
 
-5bis L’organe de réception des notifications peut prolonger une autorisation A ou A
-N
-C
-si l’évaluation d’une demande d’autorisation AL prend du retard parce qu’un complément d’information est exigé en vertu de l’art. 19, al. 2.45
+N ou AC
+si l’évaluation d’une demande d’autorisation AL prend du retard parce qu’un complément d’information est exigé en vertu de l’art. 19, al. 2.53
+
 6 Les autorisations A
 
-nL accordées sur la base d’une évaluation et d’une recommandation émanant d’un Etat membre de l’UE ou de l’AELE ne sont pas renouvelables. 46
+nL accordées sur la base d’une évaluation et d’une recommandation émanant d’un Etat membre de l’UE ou de l’AELE ne sont pas renouvelables. 54
 
 Section 5
 Recours aux données de demandeurs précédents et durée de protection
@@ -1226,12 +1274,6 @@ Recours aux données de demandeurs précédents
 1 L’organe de réception des notifications renonce aux données du demandeur et
 
 recourt aux données d’un demandeur précédent dans les cas suivants:
-
-45
-46
-
-16
-
 a.
 
 lorsque le nouveau demandeur présente une lettre d’accès délivrée par le
@@ -1241,22 +1283,12 @@ b.
 
 lorsque la durée de protection des données est expirée.
 
-Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1759).
-
-813.12
-
-Produits biocides
-
 2 Si le demandeur démontre que son produit biocide est similaire à un produit bio-
 
 cide déjà autorisé ou enregistré et que les substances actives des deux produits sont
 identiques, y compris le degré de pureté et la nature des impuretés, il peut exiger que
 l’organe de réception des notifications se réfère au dossier déposé par le demandeur
 précédent, sous réserve de l’al. 1 et de l’art. 28.
-
 3 Les dispositions de la présente section sont sans préjudice des règles du droit de la
 
 concurrence et du droit de la propriété intellectuelle.
@@ -1267,16 +1299,26 @@ Durées de protection des données
 Les durées de protection des données sont les suivantes:
 a.
 
+53
+54
+
 pour une substance active non notifiée: quinze ans à compter de l’inscription
 dans la liste I ou IA;
 
-b.
+Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1759).
 
-pour une substance active notifiée: jusqu’au 14 mai 2010 pour les données
+17
+
+813.12
+
+Produits chimiques
+
+b.55 pour une substance active notifiée: jusqu’au 14 mai 2014 pour les données
 présentées pour la première fois; si la substance active est inscrite dans la liste I ou IA ou que son inscription est élargie à un type de produit supplémentaire, les nouvelles données présentées sont protégées pendant dix ans à
-partir de l’inscription de la substance active dans l’une des listes ou à partir
-de l’élargissement de l’inscription à un nouveau type de produit;
-
+compter de l’inscription de la substance active dans l’une des listes ou à partir de l’élargissement de l’inscription à un nouveau type de produit;
 c.
 
 pour de nouvelles informations entraînant le transfert de la substance active
@@ -1289,58 +1331,60 @@ bénéfice d’une autorisation AL ou AnL, d’un enregistrement ou d’une reco
 biocide, à compter de son autorisation ou de son enregistrement dans un Etat
 membre de l’UE ou de l’AELE;
 
-e.
-
-pour un produit biocide contenant des substances actives notifiées: jusqu’au
-14 mai 2010 pour les données présentées (autorisation AN); si les substances
+e.56 pour un produit biocide contenant des substances actives notifiées: jusqu’au
+14 mai 2014 pour les données présentées (autorisation AN); si les substances
 actives sont inscrites dans la liste I ou IA ou que leur inscription est élargie à
 un type de produit supplémentaire, les nouvelles données présentées sont
-protégées pendant dix ans à partir de l’inscription de la dernière substance
+protégées pendant dix ans à compter de l’inscription de la dernière substance
 active dans l’une des listes ou à partir de l’élargissement de l’inscription à un
 nouveau type de produit (autorisation AL ou enregistrement ou reconnaissance);
-
 f.
 
 pour de nouvelles informations concernant un produit biocide: la durée de la
 protection prévue à la let. d ou e poursuit ses effets, mais est d’au moins
 cinq ans.
 
-17
-
-813.12
-
-Produits chimiques
-
 Art. 29
 
 Obligation de déposer une demande préalable pour éviter des essais
 sur les vertébrés, recours aux données et indemnisation
 
-1 Les art. 22, al. 1, 23 et 24 OChim47 s’appliquent par analogie à l’obligation de
-
+1 Les art. 22, al. 1, 23 et 24 OChim57 s’appliquent par analogie à l’obligation de
 déposer une demande préalable pour éviter des essais sur les vertébrés, au recours
 aux données et à l’indemnisation du demandeur précédent; lorsque l’OChim parle de
 notification de substances, il faut entendre par analogie l’autorisation ou l’enregistrement de produits biocides au sens de la présente ordonnance.
-
 2 Le
 
 demandeur doit, dans sa demande préalable, apporter la preuve qu’il a
 l’intention de demander une autorisation ou un enregistrement en son nom propre.
+
+55
+56
+57
+
+18
+
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+RS 813.11
+
+813.12
+
+Produits biocides
 
 Section 6
 
 Autorisation lors de situations exceptionnelles (AE)
 
 Art. 30
-1 L’organe de réception des notifications peut déroger aux dispositions de l’art. 4 et
-
-des sections 2 à 4, et autoriser certains produits biocides pour un emploi limité et
+1 L’organe de réception des notifications peut déroger aux dispositions des art. 4 et 5
+et des sections 2 à 4, et autoriser certains produits biocides pour un emploi limité et
 contrôlé (autorisation AE), s’il n’y a pas d’autres moyens pour maîtriser un danger
-imprévu.
+imprévu. 58
 2 Les produits biocides doivent remplir les conditions prévues à l’art. 11, al. 1.
-3 L’autorisation AE est exclue pour les produits biocides consistant en des micro-
-
-organismes génétiquement modifiés ou contenant de tels microorganismes.
+3 L’autorisation AE est exclue pour les produits biocides consistant en des microorganismes génétiquement modifiés ou contenant de tels microorganismes.
 
 Chapitre 3
 
@@ -1354,11 +1398,6 @@ Obligation de consigner et d’annoncer
 
 ment, des produits biocides n’étant ni autorisés, ni enregistrés, ni reconnus, ou des
 substances actives exclusivement destinées à être incorporées dans des produits biocides, est tenue de consigner les données suivantes:
-
-47
-
-18
-
 a.
 
 l’identité et l’origine des produits biocides ou des substances actives;
@@ -1381,23 +1420,30 @@ e.
 toutes les données disponibles concernant les éventuels effets sur l’être
 humain, les animaux et l’environnement.
 
-RS 813.11
-
-813.12
-
-Produits biocides
-
 2 Toute personne qui met sur le marché des produits biocides ou des substances acti-
 
 ves visés à l’al. 1 à des fins de recherche et de développement scientifiques au sens
-de l’art. 2, al. 2, let. h, OChim48, est tenue de mettre les données consignées à la
+de l’art. 2, al. 2, let. h, OChim59, est tenue de mettre les données consignées à la
 disposition de l’organe de réception des notifications, si celui-ci en fait la demande.
-
 3 Toute personne qui met sur le marché des produits biocides ou des substances acti-
 
 ves visés à l’al. 1 à des fins de recherche et de développement de production au sens
 de l’art. 2, al. 2, let. i, OChim, est tenue d’annoncer les données consignées à
 l’organe de réception des notifications avant la mise sur le marché.
+
+58
+59
+
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+RS 813.11
+
+19
+
+813.12
+
+Produits chimiques
+
 Art. 32
 
 Permis obligatoire des essais de dissémination
@@ -1426,9 +1472,10 @@ c.
 la limitation des zones à traiter.
 
 5 Si les produits biocides ou substances actives destinés à faire l’objet d’essais
+
 consistent en des microorganismes pathogènes ou génétiquement modifiés, ou qu’ils
 contiennent de tels microorganismes, il y a lieu de suivre la procédure d’autorisation
-obligatoire prévue par l’ODE49.
+obligatoire prévue par l’ODE60.
 
 Chapitre 4
 
@@ -1442,41 +1489,39 @@ Principe
 
 tion ou d’affaires et qui doivent être traitées confidentiellement. Il doit motiver de
 manière exhaustive cette désignation.
-
 2 Les données confidentielles relatives aux produits biocides et aux substances acti-
 
 ves sont traitées par les autorités d’exécution conformément à l’art. 85, al. 1 à 4,
-OChim50.
-
-48
-49
-50
-
-RS 813.11
-RS 814.911
-RS 813.11
-
-19
-
-813.12
-
-Produits chimiques
-
+OChim61.
 3 Les données présentées pour la reconnaissance d’une autorisation ou d’un enregis-
 
 trement sont traitées de manière confidentielle si elles sont considérées comme
 confidentielles par un Etat membre de l’UE ou de l’AELE.
-
 4 L’accès aux données sur les produits biocides et les substances actives qui consis-
 
 tent en des organismes pathogènes ou génétiquement modifiés, qui contiennent de
 tels organismes ou qui sont obtenus à partir d’organismes génétiquement modifiés,
 est régi par l’art. 18 LGG ou par l’art. 29h LPE.
+
+60
+61
+
+20
+
+RS 814.911
+RS 813.11
+
+813.12
+
+Produits biocides
+
 Art. 34
 
 Exclusion de la confidentialité
 
-Une fois l’autorisation, l’enregistrement ou la reconnaissance accordés, la confidentialité ne s’applique en aucun cas:
+1 Une fois l’autorisation, l’enregistrement ou la reconnaissance accordés, la confi-
+
+dentialité ne s’applique en aucun cas:
 a.
 
 au nom et à l’adresse du demandeur;
@@ -1500,7 +1545,7 @@ e.
 f.
 
 à la dénomination des autres substances considérées comme dangereuses aux
-termes des art. 3 à 6 OChim51 et qui contribuent à la classification du produit
+termes des art. 3 à 6 OChim62 et qui contribuent à la classification du produit
 biocide;
 
 g.
@@ -1534,17 +1579,6 @@ dangers;
 
 m. aux procédures à suivre et aux mesures à prendre au cas où le produit se
 serait répandu ou en cas de fuite;
-
-51
-
-20
-
-RS 813.11
-
-813.12
-
-Produits biocides
-
 n.
 
 aux premiers soins et aux conseils médicaux à donner en cas de lésions corporelles;
@@ -1557,6 +1591,23 @@ p.
 
 aux informations figurant sur la fiche de données de sécurité.
 
+2 La publication de données non confidentielles concernant des produits biocides est
+
+régie par l’art. 85, al. 6, OChim. 63
+
+62
+63
+
+RS 813.11
+Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+
+21
+
+813.12
+
+Produits chimiques
+
 Chapitre 5
 Classification, emballage, dénaturation, étiquetage et fiche de données
 de sécurité
@@ -1564,28 +1615,31 @@ Art. 35
 
 Classification
 
-1 Les art. 8 à 14 OChim52 s’appliquent par analogie à la classification des produits
+1 Les art. 8 à 14 OChim64 s’appliquent par analogie à la classification des produits
 
 biocides; lorsque l’OChim parle de fabricant, il faut entendre le demandeur de
 l’autorisation, de l’enregistrement ou de la reconnaissance.
-
 2 Les art. 8 et 9 OChim s’appliquent à la classification des substances actives desti-
 
 nées à être incorporées dans les produits biocides.
+3 En plus de la classification selon les al. 1 et 2, les produits biocides et les substan-
+
+ces actives peuvent être classés selon l’art. 56c OChim. 65
 Art. 36
 
 Emballage
 
-1 Les art. 35 à 37 OChim53 s’appliquent par analogie à l’emballage des produits
+1 Les art. 35 à 37 OChim66 s’appliquent par analogie à l’emballage des produits
 
 biocides et des substances actives destinées à être incorporées dans les produits
-biocides; lorsque l’OChim parle de substances et de préparations dangereuses, il faut
-entendre tous les produits biocides et les substances actives destinées à être incorporées dans les produits biocides.54
-
+biocides et l’art. 56d, al. 1, OChim à celui des produits biocides et des substances
+actives classés selon l’art. 35, al. 3. Lorsque l’OChim parle de substances et de
+préparations dangereuses, il faut entendre tous les produits biocides et les substances
+actives destinées à être incorporées dans les produits biocides. 67
 2 Les produits biocides susceptibles d’être confondus avec des denrées alimentaires
 
-au sens de la loi du 9 octobre 1992 sur les denrées alimentaires55 ou avec des aliments pour animaux au sens de l’art. 2, al. 1, de l’ordonnance du 26 mai 1999 sur les
-aliments pour animaux56 doivent être emballés de manière à ce que le risque de
+au sens de la loi du 9 octobre 1992 sur les denrées alimentaires68 ou avec des aliments pour animaux au sens de l’art. 2, al. 1, de l’ordonnance du 26 mai 1999 sur les
+aliments pour animaux69 doivent être emballés de manière à ce que le risque de
 méprise soit réduit au strict minimum.
 Art. 37
 
@@ -1595,24 +1649,27 @@ Les produits biocides susceptibles d’être confondus avec des denrées aliment
 des aliments pour animaux et accessibles au grand public doivent être additionnés
 d’un agent dénaturant.
 
-52
-53
-54
-55
-56
+64
+65
+66
+67
+68
+69
+
+22
 
 RS 813.11
+Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
 RS 813.11
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
 RS 817.0
 RS 916.307
 
-21
-
 813.12
 
-Produits chimiques
+Produits biocides
 
 Art. 38
 
@@ -1623,16 +1680,20 @@ Etiquetage
 comporter des données fausses ou incomplètes, ni taire des faits de sorte que
 l’acquéreur puisse se méprendre au sujet de la nature, de la composition ou de
 l’usage prévu du produit biocide.
-2 Les art. 39 à 49 OChim57 s’appliquent par analogie à l’étiquetage des produits
-biocides; lorsque l’OChim parle de fabricant, il faut entendre le titulaire.
-3 En sus des données visées aux art. 39 et 40 OChim, l’étiquetage doit porter les
+2 Les art. 39 à 49 OChim70 s’appliquent par analogie à l’étiquetage des produits
 
-indications suivantes:
+biocides et l’art. 56d OChim à celui des produits biocides classés selon l’art. 35,
+al. 3. Lorsque l’OChim parle de fabricant, il faut entendre le titulaire. 71
+3 En
+
+sus des données visées aux art. 39, 40 et, le cas échéant, 56d OChim,
+l’étiquetage doit porter les indications suivantes: 72
+
+70
+71
+72
+
 a.
-
-57
-
-22
 
 l’identité de toute substance active et sa concentration en unités métriques;
 
@@ -1689,15 +1750,25 @@ le cas échéant, les données suivantes:
 et l’emploi consécutif de la chose traitée ou l’accès consécutif de l’être
 humain ou des animaux à la zone traitée avec le produit biocide, y
 compris les indications concernant:
-– les moyens et mesures de décontamination et la durée de ventilation nécessaire des zones traitées,
-– le nettoyage du matériel,
-4. les mesures de précaution pour l’emploi, le stockage et le transport.
 
 RS 813.11
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+
+23
 
 813.12
 
-Produits biocides
+Produits chimiques
+
+–
+4.
+
+les moyens et mesures de décontamination et la durée de ventilation nécessaire des zones traitées,
+– le nettoyage du matériel,
+les mesures de précaution pour l’emploi, le stockage et le transport.
 
 4 Le cas échéant, il y a lieu d’indiquer en sus:
 
@@ -1717,17 +1788,19 @@ dans le cas de produits biocides consistant en des microorganismes pathogènes o
 données d’étiquetage requises par la directive 2000/54/CE du Parlement
 européen et du Conseil, du 18 septembre 2000, concernant la protection des
 travailleurs contre les risques liés à l’exposition à des agents biologiques au
-travail58;
+travail73;
 
 5 Les données visées aux al. 3, let. c, e, f, g, i à l, et 4, let. b, peuvent figurer sur
-l’emballage ou dans une notice explicative jointe à l’emballage.59
+
+l’emballage ou dans une notice explicative jointe à l’emballage.74
 5bis S’il s’agit de produits biocides consistant en des microorganismes pathogènes ou
 
 génétiquement modifiés ou contenant de tels microorganismes, les données visées à
-l’al. 4, let. b, doivent figurer sur l’étiquette.60
-6 Les art. 39 à 49 OChim s’appliquent à l’étiquetage des substances actives destinées
+l’al. 4, let. b, doivent figurer sur l’étiquette.75
+6 Les art. 39 à 49 OChim s’appliquent par analogie à l’étiquetage des substances
 
-à être incorporées dans les produits biocides.
+actives destinées à être incorporées dans les produits biocides, l’art. 56d OChim à
+celui des substances actives classées selon l’art. 35, al. 3. 76
 Art. 39
 
 Déclaration des microorganismes génétiquement modifiés
@@ -1736,6 +1809,13 @@ Déclaration des microorganismes génétiquement modifiés
 
 ou contenant de tels microorganismes doivent être étiquetés en tant que tels.
 2 L’étiquetage de ces produits doit comporter l’une des indications suivantes:
+
+73
+74
+75
+76
+
+24
 
 a.
 
@@ -1746,48 +1826,42 @@ b.
 
 «aus genetisch verändertem X/produit à partir de X génétiquement modifié/da X geneticamente modificato/a».
 
-3 S’agissant des produits biocides contenant des traces involontaires de microorga-
-
-nismes génétiquement modifiés qui sont au bénéfice d’une autorisation et dont la
-concentration est inférieure à 0,1 % masse, l’organe de réception des notifications
-peut accorder, cas par cas, une dérogation à l’obligation de déclarer.61
-
-58
-59
-60
-61
-
 JOCE no L 262 du 17.10.2000, p. 21
 Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 Introduit par le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
-Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-
-23
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
 
 813.12
-Art. 4062
 
-Produits chimiques
+Produits biocides
+
+3 S’agissant des produits biocides contenant des traces involontaires de microorga-
+
+nismes génétiquement modifiés qui sont au bénéfice d’une autorisation et dont la
+concentration est inférieure à 0,1 % masse, l’organe de réception des notifications
+peut accorder, cas par cas, une dérogation à l’obligation de déclarer.77
+Art. 4078
 
 Fiche de données de sécurité
 
 Une fiche de données de sécurité doit être établie, remise ou fournie ultérieurement
-conformément aux art. 7 et 51 à 55 OChim63 pour tout produit biocide ou substance
+conformément aux art. 7 et 51 à 55 OChim79 pour tout produit biocide ou substance
 active destinée à être incorporée dans un produit biocide; il n’est pas nécessaire d’y
 joindre les scénarios d’exposition exigés selon l’art. 53, al. 1bis OChim; lorsque
 l’OChim parle de fabricant, il faut entendre par analogie le demandeur.
-Art. 40a64
+Art. 40a80
 
 Conservation des dossiers, des échantillons et des fiches de données
 de sécurité
 
 1 Les dossiers relatifs à l’évaluation et à la classification des substances actives et
 
-des produits biocides ainsi que les spécimens et les échantillons doivent être conservés conformément à l’art. 58, al. 2, OChim65.
+des produits biocides ainsi que les spécimens et les échantillons doivent être conservés conformément à l’art. 58, al. 2, OChim81.
 2 Les fiches de données de sécurité doivent être conservées conformément à l’art. 56
+
 OChim.
 
 Chapitre 6
@@ -1801,7 +1875,6 @@ Devoir de diligence
 1 Toute personne qui effectue des opérations en rapport avec un produit biocide ou
 
 ses déchets doit veiller à ce qu’ils ne mettent pas en danger l’être humain, les animaux et l’environnement.
-
 2 Il y a lieu d’observer les informations figurant sur l’emballage, sur la fiche de don-
 
 nées de sécurité et sur les instructions d’emploi.
@@ -1810,44 +1883,50 @@ nées de sécurité et sur les instructions d’emploi.
 les appareils permettant un emploi correct et ciblé du produit biocide.
 4 L’emploi du produit biocide doit être limité au strict minimum.
 
-Art. 42
+77
+78
+79
+80
+81
 
-Entreposage
-
-Les art. 72 et 77 OChim66 s’appliquent à l’entreposage des produits biocides.
-Art. 43
-
-Remise
-
-1 Les produits biocides qui sont classés toxiques au sens de l’art. 5, let. b, OChim67
-
-ne doivent pas être remis au grand public.
-62
-63
-64
-65
-66
-67
-
-24
-
+Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 janv. 2009, en vigueur depuis le
 1er fév. 2009 (RO 2009 401).
 RS 813.11
 Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
 RS 813.11
-RS 813.11
-RS 813.11
+
+25
 
 813.12
+Art. 41a82
 
-Produits biocides
+Produits chimiques
 
+Obligations subséquentes
+
+Concernant les obligations subséquentes liées à la classification ou à l’étiquetage,
+l’art. 56e OChim83 s’applique par analogie aux substances et produits biocides déjà
+classées et étiquetées selon le règlement (CE) no 1272/200884.
+Art. 42
+
+Entreposage
+
+Les art. 72 et 77 OChim85 s’appliquent à l’entreposage des produits biocides.
+Art. 43
+
+Remise
+
+1 Les produits biocides qui sont classés toxiques au sens de l’art. 5, let. b, OChim86
+
+ne doivent pas être remis au grand public.
 2 Au
 
-surplus, les art. 73, 74 et 78 à 81 OChim et l’annexe 1.10 ORRChim68
-s’appliquent à la remise des produits biocides.69
+surplus, les art. 73, 74 et 78 à 81 OChim et l’annexe 1.10 ORRChim87
+s’appliquent à la remise des produits biocides.88
+
 Art. 44
 
 Obligation de reprendre et obligation de rapporter
@@ -1858,67 +1937,82 @@ les produits biocides qu’elle a remis au consommateur lorsque celui-ci n’en 
 besoin, et d’en assurer l’élimination conforme; les produits biocides vendus au détail
 doivent être repris gratuitement.
 2 L’obligation de rapporter les produits biocides est régie par l’annexe 2.4, ch. 5,
-ORRChim70.
 
+ORRChim89.
 Art. 45
 
 Vol, perte, mise sur le marché par erreur
 
-L’art. 82 OChim71 s’applique au vol, à la perte ou à la mise sur le marché par erreur
+L’art. 82 OChim90 s’applique au vol, à la perte ou à la mise sur le marché par erreur
 de produits biocides toxiques, très toxiques, corrosifs ou explosibles.
-Art. 46
 
-Emploi
+82
+83
+84
 
-Seuls les produits biocides autorisés, enregistrés ou reconnus et étiquetés conformément aux dispositions de la présente ordonnance peuvent être employés à des fins
-professionnelles ou commerciales, à l’exception de la recherche et du développement.
-Art. 4772
+85
+86
+87
+88
+89
+90
 
-Restrictions d’emploi
+26
 
-Les produits biocides consistant en des microorganismes pathogènes ou contenant
-de tels microorganismes sont soumis aux restrictions prévues à l’art. 13 ODE73; les
-produits de protection du bois sont en sus soumis par analogie aux restrictions
-d’emploi prévues à l’annexe 2.4, ch. 1, ORRChim74.
-Art. 48
-
-Usages soumis à autorisation
-
-L’emploi de certains produits biocides est soumis à une autorisation au sens des
-art. 4 à 6 ORRChim75.
-
-68
-69
-70
-71
-72
-73
-74
-75
-
+Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+RS 813.11
+Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008
+relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
+modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
+(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le
+règlement (CE) no 790/2009, JO L 235 du 5.9.2009, p. 1. Ce texte peut être consulté à
+l’adresse suivante: www.cheminfo.ch.
+RS 813.11
+RS 813.11
 RS 814.81
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
 RS 814.81
 RS 813.11
-Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-RS 814.911
-RS 814.81
-RS 814.81
-
-25
 
 813.12
 
-Produits chimiques
+Produits biocides
 
+Art. 4691
+
+Emploi
+
+1 Seuls les produits biocides autorisés, enregistrés ou reconnus et étiquetés confor-
+
+mément aux dispositions de la présente ordonnance peuvent être employés à des fins
+professionnelles ou commerciales, à l’exception de la recherche et du développement.
+2 En dérogation à l’al. 1, les produits biocides dont l’organe de réception des notifi-
+
+cations a révoqué une autorisation sur la base d’une décision de l’UE peuvent être
+employés à titre professionnel ou commercial pendant douze mois à compter de la
+décision de l’UE.
+Art. 4792
+
+Restrictions d’emploi
+
+Les produits biocides consistant en des microorganismes pathogènes ou contenant
+de tels microorganismes sont soumis aux restrictions prévues à l’art. 13 ODE93; les
+produits de protection du bois sont en sus soumis par analogie aux restrictions
+d’emploi prévues à l’annexe 2.4, ch. 1, ORRChim94.
+Art. 48
+
+Usages soumis à autorisation
+
+L’emploi de certains produits biocides est soumis à une autorisation au sens des
+art. 4 à 6 ORRChim95.
 Art. 49
 
 Permis
 
 Toute personne qui emploie des produits biocides au sens de l’art. 7, al. 1, let. a,
-ch. 2 à 4, et al. 2, ORRChim76, doit être en possession d’un permis au sens des art. 7
+ch. 2 à 4, et al. 2, ORRChim96, doit être en possession d’un permis au sens des art. 7
 à 13 ORRChim.
 Art. 50
 
@@ -1927,15 +2021,36 @@ Publicité
 1 Seuls les produits biocides autorisés, enregistrés ou reconnus peuvent faire l’objet
 
 de publicité.
-
 2 La publicité pour un produit biocide ne doit en aucun cas être présentée de manière
 
 à induire en erreur à propos des risques que le produit représente pour l’être humain
 et l’environnement; les mentions telles que «produit biocide à faible risque», «non
 toxique» ou «ne nuit pas à la santé» sont interdites.
 3 La publicité pour un produit biocide doit être présentée en mettant clairement en
-
 évidence les mentions suivantes:
+
+91
+92
+93
+94
+95
+96
+
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+RS 814.911
+RS 814.81
+RS 814.81
+RS 814.81
+
+27
+
+813.12
+
+Produits chimiques
+
 a.
 
 «Utilisez les biocides avec précaution»; le terme «biocide» peut être remplacé par le type de produit correspondant selon l’annexe 10;
@@ -1945,9 +2060,7 @@ b.
 «Avant toute utilisation, lisez l’étiquette et les informations concernant le
 produit».
 
-4 Les échantillons de produits biocides corrosifs ne peuvent être remis qu’aux utili-
-
-sateurs professionnels et commerciaux.
+4 L’art. 83 OChim97 s’applique par analogie aux échantillons. 98
 
 Chapitre 7
 Section 1
@@ -1960,18 +2073,12 @@ Art. 51
 Organe de réception des notifications et comité de direction
 
 L’organe de réception des notifications et le comité de direction sont réglés à
-l’art. 89 OChim77.
+l’art. 89 OChim99.
 Art. 52
 
 Organes d’évaluation
 
 Les organes d’évaluation pour les produits biocides sont:
-
-76
-77
-
-26
-
 a.
 
 l’OFSP, pour la protection de la vie et de la santé humaines;
@@ -1992,12 +2099,6 @@ l’Office fédéral de l’agriculture (OFAG), pour l’agronomie;
 e.
 
 l’Office vétérinaire fédéral (OVF), pour la santé animale.
-RS 814.81
-RS 813.11
-
-813.12
-
-Produits biocides
 
 Art. 53
 
@@ -2018,7 +2119,15 @@ c.
 analyse par échantillonnage la composition des produits biocides mis sur le
 marché.
 
-2 Il invite les autorités cantonales d’exécution, le cas échéant à la demande des organes d’évaluation:
+2 Il invite les autorités cantonales d’exécution, le cas échéant à la demande des orga-
+
+nes d’évaluation:
+
+97
+98
+99
+
+28
 
 a.
 
@@ -2028,6 +2137,15 @@ b.
 
 à prélever des échantillons pour les analyses visées à l’al. 1, let. c.
 
+RS 813.11
+Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 5223).
+RS 813.11
+
+813.12
+
+Produits biocides
+
 3 Les demandes faites par les organes d’évaluation en vertu des art. 23 à 25 et 56
 
 lient l’organe de réception des notifications.
@@ -2035,12 +2153,12 @@ Art. 54
 
 Centre d’information toxicologique
 
-L’art. 91 OChim78 s’applique au centre d’information toxicologique.
+L’art. 91 OChim100 s’applique au centre d’information toxicologique.
 Art. 55
 
 Commissions d’experts
 
-Les art. 92 et 93 OChim79 s’appliquent aux commissions d’experts.
+Les art. 92 et 93 OChim101 s’appliquent aux commissions d’experts.
 Art. 56
 
 Surveillance des importations et des exportations
@@ -2059,21 +2177,7 @@ Emoluments
 Le régime et le calcul des émoluments pour les actes administratifs auxquels les
 autorités fédérales d’exécution procèdent en vertu de la présente ordonnance sont
 régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de
-la législation sur les produits chimiques80.
-
-78
-79
-80
-
-RS 813.11
-RS 813.11
-RS 813.153.1
-
-27
-
-813.12
-
-Produits chimiques
+la législation sur les produits chimiques102.
 
 Section 2
 
@@ -2086,8 +2190,11 @@ Contrôles ultérieurs
 1 Les autorités cantonales d’exécution contrôlent les produits biocides mis sur le
 
 marché ou employés par les fabricants.
-
 2 Elles vérifient:
+
+100
+101
+102
 
 a.
 
@@ -2102,6 +2209,16 @@ c.
 
 que les produits biocides mis sur le marché à des fins de recherche et de
 développement satisfont aux conditions prévues aux art. 31 et 32;
+
+RS 813.11
+RS 813.11
+RS 813.153.1
+
+29
+
+813.12
+
+Produits chimiques
 
 d.
 
@@ -2121,7 +2238,6 @@ que les dispositions particulières concernant l’utilisation des produits bioc
 3 Elles prélèvent des échantillons sur demande de l’organe de réception des notifi-
 
 cations.
-
 4 Au surplus, elles exercent les compétences que leur confère l’art. 42 LChim.
 5 Si les contrôles donnent lieu à contestation, l’autorité qui a procédé au contrôle en
 
@@ -2145,13 +2261,6 @@ Art. 60
 
 public ou à des particuliers tout ou partie des tâches et des compétences qui leur sont
 conférées par la présente ordonnance.
-
-28
-
-813.12
-
-Produits biocides
-
 2 En matière d’exécution de la protection de la santé, la délégation est limitée:
 
 a.
@@ -2168,8 +2277,17 @@ Section 4
 Transmission des données
 
 Art. 61
-Les art. 86 à 88 OChim81 s’appliquent par analogie à la transmission des données
+Les art. 86 à 88 OChim103 s’appliquent par analogie à la transmission des données
 relatives aux produits biocides.
+103
+
+30
+
+RS 813.11
+
+813.12
+
+Produits biocides
 
 Chapitre 8
 
@@ -2182,7 +2300,6 @@ Dispositions transitoires
 1 Les produits biocides emballés et étiquetés conformément à l’ancien droit peuvent
 
 être:
-
 a.
 
 mis sur le marché jusqu’au 31 août 2006;
@@ -2191,10 +2308,7 @@ b.
 
 remis aux utilisateurs finaux jusqu’au 31 juillet 2007;
 
-c.82
-
-employés à titre professionnel ou commercial jusqu’au 31 juillet 2010.
-
+c.104 employés à titre professionnel ou commercial jusqu’au 31 juillet 2010.
 2 Si, pour un produit biocide emballé et étiqueté conformément à l’ancien droit, une
 
 demande d’autorisation AL, AnL ou AC, ou d’enregistrement a été déposée auprès de
@@ -2206,16 +2320,12 @@ mis sur le marché jusqu’au 31 juillet 2008;
 
 b.
 
-remis aux utilisateurs finaux jusqu’au 31 juillet 2009.83
+remis aux utilisateurs finaux jusqu’au 31 juillet 2009.105
 
 3 Les demandes d’autorisation AL et AnL peuvent faire l’objet d’une demande de
 prolongation concernant le délai fixé à l’al. 2. Le demandeur doit déposer sa
 demande le 31 juillet 2006 au plus tard, et motiver le délai demandé pour le dépôt de
 la demande complète. Il doit en outre soumettre:
-
-81
-82
-83
 
 a.
 
@@ -2227,62 +2337,46 @@ b.
 le cas échéant, des propositions concernant la fiche de données de sécurité,
 et
 
-RS 813.11
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-
-29
-
-813.12
 c.
-
-Produits chimiques
 
 sur demande de l’organe de réception des notifications, un spécimen
 d’emballage et des projets d’étiquetage, de notice explicative et d’étiquette.
 
 4 Si l’organe de réception des notifications accepte la demande de prolongation selon
-
 l’al. 3, le produit biocide peut rester sur le marché jusqu’à ce que ledit organe ait
 statué sur l’autorisation AL ou AnL; les dispositions du chap. 5 doivent toutefois être
 respectées à partir du 1er août 2007 au plus tard.
+5 La classification prévue à l’art. 106, al. 2, OChim106 s’applique à l’utilisation des
 
-5 La classification prévue à l’art. 106, al. 2, OChim84 s’applique à l’utilisation des
-
-produits biocides emballés et étiquetés selon l’ancien droit.85
-
+produits biocides emballés et étiquetés selon l’ancien droit.107
 Art. 63
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-84
-85
+104
 
-30
-
-RS 813.11
-Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+105 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 851).
+106 RS 813.11
+107 Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
 
-Annexe 186
+31
+
+Annexe 1108
 (art. 9, al. 1, let. a)
 
 813.12
 
-31
+Acide borique
+No CE: 233-139-2
+No CAS: 10043-35-3
 
-87
-
-990 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Acide borique
 
 Date d’expiration
 de l’inscription
@@ -2293,6 +2387,13 @@ Date d’inscription
 
 1er septembre
 2011
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+990 g/kg
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -2305,22 +2406,18 @@ Lorsqu’ils accordent l’autorisation du produit, les OE
 évaluent les risques et veillent ensuite à ce que des
 mesures appropriées soient prises ou des conditions
 
-Type Dispositions particulières87
+Type Dispositions particulières109
 de
 produit
 
+32
+
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 2 nov. 2009 (RO 2009 5401). Mise à jour selon le ch. I des O de l'OFSP du 28 avril 2010 (RO 2010 1863) et
 du 26 oct. 2010, en vigueur depuis le 15 nov. 2010 (RO 2010 4925).
-Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 fév. 1998 concernant
+109 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 fév. 1998 concernant
 la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site web de la Commission européenne: http://ec.europa.eu/comm/environment/biocides/index.htm
 
-Acide borique
-No CE: 233-139-2
-No CAS: 10043-35-3
-
-Acide borique
-
-86
+108
 
 Dénomination de l’UICPA
 Numéros d’identification
@@ -2337,22 +2434,21 @@ Explications
 
 Liste I: substances actives et exigences y afférentes pour inclusion dans des produits biocides
 
-Produits biocides
+Produits chimiques
 
-32
+33
 
 Nom commun
 
+Produits biocides
+
 Dénomination de l’UICPA
 Numéros d’identification
-
-Produits chimiques
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’inscription
 
 Date d’expiration
@@ -2391,7 +2487,7 @@ No CAS: 107-02-8
 
 Acroléine
 
-33
+34
 
 Alphachloralose (R)-1,2-O-(2,2,2trichloroéthylidène)α-D-glucofurannose
 No CE: 240-016-7
@@ -2402,11 +2498,16 @@ Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
+
+Date d’expiration
+de l’inscription
 
 31 août 2020
 
 30 juin 2021
+
+Date d’inscription
 
 1er septembre
 2010
@@ -2416,11 +2517,6 @@ Produits biocides
 913 g/kg
 
 825 g/kg
-
-Date d’expiration
-de l’inscription
-
-Date d’inscription
 
 Pureté minimale
 de la substance active
@@ -2474,21 +2570,14 @@ No CAS: 1303-86-2
 Anhydride
 borique
 
-34
+35
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits chimiques
-
-975 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -2499,6 +2588,13 @@ Date d’inscription
 
 1er septembre
 2011
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+975 g/kg
 
 8
 
@@ -2540,20 +2636,19 @@ produit
 
 813.12
 
-35
+36
 
 Nom commun
 
-Produits biocides
-
 Dénomination de l’UICPA
 Numéros d’identification
+
+Produits chimiques
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’inscription
 
 Date d’expiration
@@ -2594,12 +2689,21 @@ produit
 
 813.12
 
-36
+37
+
+31 janvier 2017
+
+1er février 2012
 
 3-[3-(4’-bromobiphényl- 950 g/kg
 4-yl)-1,2,3,4- tétra-
 
 Brodifacoum
+
+31 août 2021
+
+1er septembre
+2011
 
 999 g/kg
 
@@ -2608,6 +2712,11 @@ No CE: 231-783-9
 No CAS: 7727-37-9
 
 Azote
+
+Date d’expiration
+de l’inscription
+
+Date d’inscription
 
 Pureté minimale
 de la substance active
@@ -2619,21 +2728,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
-
-Date d’expiration
-de l’inscription
-
-31 août 2021
-
-31 janvier 2017
-
-Date d’inscription
-
-1er septembre
-2011
-
-1er février 2012
+Produits biocides
 
 14
 
@@ -2672,13 +2767,11 @@ produit
 
 813.12
 
-37
+38
 
 Bromadiolone
 
 Nom commun
-
-Produits biocides
 
 3-[3-(4′-bromo[1,1′biphényl]-4-yl)-3- hydroxy-1-phénylpropyl]4-hydroxy-2H-1benzopyrane-2-one
 No CE: 249-205-9
@@ -2690,6 +2783,8 @@ No CAS: 56073-10-0
 
 Dénomination de l’UICPA
 Numéros d’identification
+
+Produits chimiques
 
 969 g/kg
 
@@ -2746,7 +2841,7 @@ produit
 Dénomination de l’UICPA
 Numéros d’identification
 
-38
+39
 
 Chlorophacinone Chlorophacinone
 No CE: 223-003-0
@@ -2754,14 +2849,7 @@ No CAS: 3691-35-8
 
 Nom commun
 
-Produits chimiques
-
-978 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -2771,6 +2859,13 @@ de l’inscription
 Date d’inscription
 
 1er juillet 2011
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+978 g/kg
 14
 
 Les autorisations sont soumises aux conditions suivantes:
@@ -2801,10 +2896,10 @@ produit
 
 813.12
 
-39
+40
 
-(E)-1-(2-chloro-1,3950 g/kg
-thiazole-5-ylméthyl)-3méthyl-2-nitroguanidine
+950 g/kg
+(E)-1-(2-chloro-1,3thiazole-5-ylméthyl)-3méthyl-2-nitroguanidine
 No CE: 433-460-1
 No CAS: 210880-92-5
 
@@ -2820,7 +2915,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -2866,7 +2961,11 @@ produit
 
 813.12
 
-40
+41
+
+31 juillet 2022
+
+1er août 2012
 
 tétrahydro-3,5-diméthyl- 960 g/kg
 1,3,5-thiadiazine-2thione
@@ -2875,6 +2974,10 @@ No CAS: 533-74-4
 
 Dazomet
 
+30 juin 2016
+
+1er juillet 2011
+
 980 g/kg
 
 Coumatétralyl
@@ -2882,6 +2985,11 @@ No CE: 227-424-0
 No CAS: 5836-29-3
 
 Coumatétralyl
+
+Date d’expiration
+de l’inscription
+
+Date d’inscription
 
 Pureté minimale
 de la substance active
@@ -2893,20 +3001,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
-
-Date d’expiration
-de l’inscription
-
-30 juin 2016
-
-31 juillet 2022
-
-Date d’inscription
-
-1er juillet 2011
-
-1er août 2012
+Produits biocides
 
 8
 
@@ -2949,7 +3044,7 @@ produit
 
 813.12
 
-41
+42
 
 N(dichlorofluoromethyl- > 96 % p/p
 thio)-N’,N’-diméhylNphénylsulfamide
@@ -2968,7 +3063,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -2994,6 +3089,8 @@ dur imperméable pour éviter des pertes directes dans
 le sol et que les pertes doivent être récupérées en
 vue de leur réutilisation ou de leur élimination.
 
+échéant, les risques liés à un usage autre que l’utilisation professionnelle à l’extérieur pour le traitement
+curatif des poteaux de bois par injection de granulés.
 Les autorisations sont soumises à la condition suivante:
 les produits autorisés à des fins industrielles ou professionnelles doivent être utilisés avec un équipement de
 protection individuelle approprié, à moins qu’il puisse
@@ -3002,55 +3099,52 @@ que les risques pour les utilisateurs industriels ou
 professionnels peuvent être ramenés à un niveau
 acceptable par d’autres moyens.
 
-échéant, les risques liés à un usage autre que l’utilisation professionnelle à l’extérieur pour le traitement
-curatif des poteaux de bois par injection de granulés.
-
 Type Dispositions particulières
 de
 produit
 
 813.12
 
-42
+31 mars 2015
+
+1er avril 2010
 
 960 g/kg
+
+Difenacoum
+
+43
+
+31 juillet 2022
+
+1er août 2012
+
+970 g/kg
+
+N,N-diéthylN,N-diéthyl-mméta-toluamide toluamide
+No CE: 205-149-7
+No CAS: 134-62-3
 
 3-(3-biphényl-4-yl1,2,3,4-tétrahydro-1naphtyl)-4hydroxycoumarine
 No CE: 259-978-4
 No CAS: 56073-07-5
 
-Difenacoum
+Date d’expiration
+de l’inscription
+
+Date d’inscription
+
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-970 g/kg
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-N,N-diéthylN,N-diéthyl-mméta-toluamide toluamide
-No CE: 205-149-7
-No CAS: 134-62-3
-
 Nom commun
 
-Produits chimiques
-
-Date d’expiration
-de l’inscription
-
-31 juillet 2022
-
-31 mars 2015
-
-Date d’inscription
-
-1er août 2012
-
-1er avril 2010
+Produits biocides
 
 14
 
@@ -3092,7 +3186,7 @@ produit
 
 813.12
 
-43
+44
 
 dioxyde de carbone
 No CE: 204-696-9
@@ -3121,7 +3215,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -3181,7 +3275,7 @@ produit
 
 813.12
 
-44
+45
 
 éther 3-phénoxybenzy- 970 g/kg
 lique de 2-(4 éthoxyphényl)-2-méthylpropyle
@@ -3200,7 +3294,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -3252,7 +3346,7 @@ produit
 Dénomination de l’UICPA
 Numéros d’identification
 
-45
+46
 
 Fenpropimorphe (+/–)-cis-4-[3-(p-tertbutylphényl)-2méthylpropyl]- 2,6diméthylmorpholine
 No CE: 266-719-9
@@ -3260,7 +3354,7 @@ No CAS: 67564-91-4
 
 Nom commun
 
-Produits biocides
+Produits chimiques
 
 930 g/kg
 
@@ -3268,7 +3362,6 @@ Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’expiration
 de l’inscription
 
@@ -3316,10 +3409,10 @@ produit
 
 813.12
 
-46
+47
 
-4-hydroxy-3955 g/kg
-[(1RS,3RS;1RS,3RS)1,2,3,4-tétrahydro-3[4-(4-trifluorométhylbenzyloxy)phényl]-1naphtyl]coumarine
+955 g/kg
+4-hydroxy-3[(1RS,3RS;1RS,3RS)1,2,3,4-tétrahydro-3[4-(4-trifluorométhylbenzyloxy)phényl]-1naphtyl]coumarine
 No CE: 421-960-0
 No CAS: 90035-08-8
 
@@ -3335,7 +3428,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -3393,19 +3486,24 @@ de sulfuryle
 Fluorure de
 sulfuryle
 
-47
+48
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
+
+Date d’expiration
+de l’inscription
 
 31 décembre
 2018
 
 30 juin 2021
+
+Date d’inscription
 
 1er janvier 2009
 
@@ -3414,11 +3512,6 @@ Produits biocides
 > 994 g/kg
 
 994 g/kg
-
-Date d’expiration
-de l’inscription
-
-Date d’inscription
 
 Pureté minimale
 de la substance active
@@ -3463,10 +3556,10 @@ produit
 
 813.12
 
-48
+49
 
-Masse de réaction du
 796 g/kg
+Masse de réaction du
 méthyl (S)- et du méthyl
 (R)-7- chloro-2,3,4a,5tétrahydro-2- [méthoxycarbonyl-(4trifluorométhoxyphényl)
 carbamoyl]indéno[1,2e][1,3,4]oxadiazine-4acarboxylate (cette entrée
@@ -3497,7 +3590,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -3552,21 +3645,14 @@ No CAS: 55406-53-6
 
 IPBC
 
-49
+50
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits biocides
-
-980 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -3576,6 +3662,13 @@ de l’inscription
 Date d’inscription
 
 1er juillet 2010
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+980 g/kg
 8
 
 Les autorisations sont soumises aux conditions
@@ -3615,7 +3708,7 @@ produit
 
 813.12
 
-50
+51
 
 1-oxyde de cyclohexyl- 977 g/kg
 hydroxydiazène,
@@ -3638,7 +3731,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -3682,29 +3775,21 @@ produit
 
 813.12
 
-Octaborate de disodium
-tétrahydraté
-No CE: 234-541-0
-No CAS: 12280-03-4
-
-Octaborate de
-disodium tétrahydraté
-
-51
-
 Dénomination de l’UICPA
 Numéros d’identification
 
+52
+
+Octaborate de
+Octaborate de disodium
+disodium tétra- tétrahydraté
+hydraté
+No CE: 234-541-0
+No CAS: 12280-03-4
+
 Nom commun
 
-Produits biocides
-
-975 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -3715,6 +3800,13 @@ Date d’inscription
 
 1er septembre
 2011
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+975 g/kg
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -3752,7 +3844,7 @@ produit
 
 813.12
 
-52
+53
 
 Phosphure d’aluminium 830 g/kg
 No CE: 244-088-0
@@ -3773,7 +3865,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -3821,9 +3913,11 @@ produit
 
 813.12
 
-53
+54
 
 RS 817.021.23
+
+880 g/kg
 
 Diphosphure de
 trimagnésium
@@ -3835,21 +3929,19 @@ magnésium
 libérant de la
 phosphine
 
-88
+110
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits biocides
-
-880 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -3887,7 +3979,7 @@ les étiquettes ou les fiches de données de sécurité
 des produits autorisés doivent contenir des instructions concernant leur emploi, telles que les périodes
 d’attente à respecter, qui garantissent le respect des
 dispositions de l’ordonnance du 26 juin 1995 sur les
-substances étrangères et les composants (OSEC)88.
+substances étrangères et les composants (OSEC)110.
 
 Type Dispositions particulières
 de
@@ -3895,20 +3987,19 @@ produit
 
 813.12
 
-54
+55
 
 Nom commun
 
+Produits biocides
+
 Dénomination de l’UICPA
 Numéros d’identification
-
-Produits chimiques
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’inscription
 
 Date d’expiration
@@ -3950,7 +4041,7 @@ produit
 
 813.12
 
-55
+56
 
 1-[[2-(2,4930 g/kg
 dichlorophényl)-4propyl-1,3-dioxolane-2yl]méthyl]-1H-1,2,4triazole
@@ -3969,7 +4060,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -4020,7 +4111,7 @@ produit
 
 813.12
 
-56
+57
 
 Tétraborate de disodium 990 g/kg
 No CE: 215-540-4
@@ -4052,7 +4143,7 @@ Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -4107,20 +4198,19 @@ produit
 
 813.12
 
-57
+58
 
 Nom commun
 
-Produits biocides
-
 Dénomination de l’UICPA
 Numéros d’identification
+
+Produits chimiques
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’inscription
 
 Date d’expiration
@@ -4164,21 +4254,14 @@ No CAS: 148-79-8
 
 Thiabendazole
 
-58
+59
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits chimiques
-
-985 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -4188,6 +4271,13 @@ de l’inscription
 Date d’inscription
 
 1er juillet 2010
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+985 g/kg
 8
 
 Les autorisations sont soumises aux conditions
@@ -4232,21 +4322,14 @@ No CAS: 111988- 49-9
 
 Thiaclopride
 
-59
+60
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits biocides
-
-975 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits chimiques
 
 Date d’expiration
 de l’inscription
@@ -4257,6 +4340,13 @@ de l’inscription
 Date d’inscription
 
 1er janvier 2010
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+975 g/kg
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -4297,7 +4387,7 @@ produit
 Dénomination de l’UICPA
 Numéros d’identification
 
-60
+61
 
 Thiaméthoxame thiaméthoxame
 No CE: 428-650-4
@@ -4305,14 +4395,7 @@ No CAS: 153719-23-4
 
 Nom commun
 
-Produits chimiques
-
-980 g/kg
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+Produits biocides
 
 Date d’expiration
 de l’inscription
@@ -4322,6 +4405,14 @@ de l’inscription
 Date d’inscription
 
 1er juillet 2010
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+980 g/kg
+
 8
 
 Les autorisations sont soumises aux conditions
@@ -4365,14 +4456,14 @@ No CAS: 731-27-1
 
 Tolylfluanide
 
-61
+62
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits biocides
+Produits chimiques
 
 960 g/kg
 
@@ -4380,7 +4471,6 @@ Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’expiration
 de l’inscription
 
@@ -4438,14 +4528,14 @@ Warfarine
 Warfarine
 sodique
 
-62
+63
 
 Dénomination de l’UICPA
 Numéros d’identification
 
 Nom commun
 
-Produits chimiques
+Produits biocides
 
 910 g/kg
 
@@ -4455,7 +4545,6 @@ Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’expiration
 de l’inscription
 
@@ -4507,20 +4596,19 @@ produit
 
 813.12
 
-63
+64
 
 Nom commun
 
-Produits biocides
-
 Dénomination de l’UICPA
 Numéros d’identification
+
+Produits chimiques
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-
 Date d’inscription
 
 Date d’expiration
@@ -4540,12 +4628,12 @@ produit
 
 813.12
 
-Annexe 289
+Annexe 2111
 (art. 9, al. 1, let. b)
 
 813.12
 
-64
+65
 
 990 ml/l
 
@@ -4564,7 +4652,7 @@ Uniquement destiné à être utilisé dans des cartouches
 de gaz prêtes à l’emploi fonctionnant en association
 avec un piège.
 
-Date d’expiration de Type Dispositions particulières90
+Date d’expiration de Type Dispositions particulières112
 l’inscription
 de
 produit
@@ -4581,8 +4669,8 @@ No CAS: 124-38-9
 Dioxyde
 de carbone
 
-89
-90
+111
+112
 
 Numéros d’identification
 Dénomination de l’UICPA
@@ -4601,45 +4689,45 @@ Explications
 Liste IA: substances actives et exigences y afférentes pour inclusion dans des produits biocides
 à faible risque
 
-Produits chimiques
+Produits biocides
 
 813.12
 
-Produits biocides
+Produits chimiques
 
 Annexe 3
 (art. 6 et 9, al. 1, let. c)
 
 Liste IB: substances de base et exigences y relatives
-Cette liste correspond à l’annexe IB de la directive 98/8/CE91.
+Cette liste correspond à l’annexe IB de la directive 98/8/CE113.
 
-91
+113
+
+66
 
 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 
-65
+813.12
+
+Produits biocides
+
+Annexe 4114
+
+114
+
+Abrogée par le ch. II al. 1 de l’O du 28 fév. 2007, avec effet au 1er avril 2007
+(RO 2007 851).
+
+67
 
 813.12
 
 Produits chimiques
 
-Annexe 492
-
-92
-
-66
-
-Abrogée par le ch. II al. 1 de l’O du 28 fév. 2007, avec effet au 1er avril 2007
-(RO 2007 851).
-
-813.12
-
-Produits biocides
-
-Annexe 593
+Annexe 5115
 (art. 14, al. 3, let. a)
 
 Demande d’autorisation AL ou AnL
@@ -4666,10 +4754,9 @@ Dispositions générales
 1 Les pièces du dossier doivent être présentées à l’organe de réception des notifica-
 
 tions sous forme de documents techniques.
-
 2 Le dossier doit répondre aux exigences fixées dans les annexes de la directive
 
-98/8/CE94, compte tenu de l’état des connaissances scientifiques et techniques les
+98/8/CE116, compte tenu de l’état des connaissances scientifiques et techniques les
 plus récentes.
 
 2.2
@@ -4680,36 +4767,32 @@ Exigences quantitatives et qualitatives
 
 essais fixés dans les annexes suivantes de la directive 98/8/CE:
 
-93
-94
-
-95
-96
+115
 
 a.
 
-pour le produit: annexe IVB95 ou IIB et, le cas échéant, les parties pertinentes de l’annexe IIIB;
+pour le produit: annexe IVB117 ou IIB et, le cas échéant, les parties pertinentes de l’annexe IIIB;
 
 b.
 
-pour les substances actives: annexe IVA96 ou IIA et, le cas échéant, les parties pertinentes de l’annexe IIIA.
+pour les substances actives: annexe IVA118 ou IIA et, le cas échéant, les parties pertinentes de l’annexe IIIA.
 
-Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
+l'appendice à l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+116 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
-Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+117 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
-Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+118 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
 
-67
+68
 
 813.12
 
-Produits chimiques
+Produits biocides
 
 2 Les art. 35 et 38 de la présente ordonnance s’appliquent dans tous les cas où les
 
@@ -4732,61 +4815,56 @@ d’étiquette.
 4 Les documents doivent comporter une description détaillée et complète des essais
 effectués et des méthodes appliquées ou une référence bibliographique à ces méthodes.
 5 Ils doivent être suffisants pour permettre l’évaluation des effets et des propriétés
+
 visés à l’art. 11.
 
 2.3
 
 Méthodes de détection et d’identification prescrites
 
-1 On appliquera les méthodes de détection et d’identification décrites à l’annexe V
+1 On appliquera les méthodes de détection et d’identification décrites dans le règle-
 
-de la directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la
-classification, l’emballage et l’étiquetage des substances dangereuses (directive
-67/548/CEE)97.
-
+ment (CE) no 440/2008119.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
 choix de la méthode.
-
 3 Le cas échéant, les essais doivent être réalisés:
 
 a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques98, et
+scientifiques120, et
 
 b.
 
-dans le respect des principes et des exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim99.
+dans le respect des principes et des exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim121.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
-97
 
-98
-99
+119
 
-68
+Règlement (CE) no 440/2008 de la Commission du 30 mai 2008 établissant des méthodes
+d’essai conformément au règlement (CE) no 1907/2006 du Parlement européen et du
+Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 142 du
+31.05.2008, p. 1; modifié en dernier lieu par le règlement (CE) no 761/2009, JO L 220 du
+24.8.2009, p. 1. Ce texte peut être consulté à l’adresse suivante: www.cheminfo.ch.
+120 JOCE no L 358 du 18.12.1986, p. 1.
+121 RS 813.11
 
-JOCE no L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la directive 2004/73/CE
-(JOCE no L 152 du 30.4.2004, p. 1, rectifié par JOCE no L 216 du 16.6.2004, p. 3 et
-JOCE no L 236 du 7.7.2004, p. 18). Les actes communautaires mentionnés dans la
-présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
-auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
-ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
-JOCE no L 358 du 18.12.1986, p. 1.
-RS 813.11
+69
 
 813.12
 
-Produits biocides
-
 2.4
+
+Produits chimiques
 
 Autres méthodes de détection et d’identification
 
 1 Si des résultats d’essais ont été obtenus avant l’entrée en vigueur de la présente
+
 ordonnance par des méthodes autres que celles qui sont prévues à l’annexe V de la
 directive 67/548/CEE, il convient de statuer cas par cas sur la pertinence de ces
 résultats aux fins de la présente ordonnance et sur la nécessité d’effectuer de nouveaux essais conformément à l’annexe V de la directive 67/548/CEE.
@@ -4819,13 +4897,13 @@ peut joindre l’évaluation et la recommandation délivrées par l’autorité 
 d’un Etat membre de l’UE ou de l’AELE, conformément à l’art. 11, par. 2, de la
 directive 98/8/CE.
 
-69
+70
 
 813.12
 
-Produits chimiques
+Produits biocides
 
-Annexe 6100
+Annexe 6122
 (art. 14, al. 3, let. b)
 
 Demande d’enregistrement
@@ -4852,10 +4930,9 @@ Dispositions générales
 1 Les pièces du dossier doivent être présentées à l’organe de réception des notifica-
 
 tions sous forme de documents techniques.
-
 2 Le dossier doit répondre aux exigences fixées dans les annexes de la directive
 
-98/8/CE101, compte tenu de l’état des connaissances scientifiques et techniques les
+98/8/CE123, compte tenu de l’état des connaissances scientifiques et techniques les
 plus récentes.
 
 2.2
@@ -4866,8 +4943,6 @@ Exigences quantitatives et qualitatives
 
 a.
 
-100
-
 pour le produit:
 1. les nom et adresse du demandeur,
 2. les nom et adresse du fabricant du produit biocide et des substances
@@ -4876,18 +4951,20 @@ actives,
 4. la composition complète du produit biocide,
 5. les propriétés physico-chimiques du produit biocide,
 
-Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-101 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+122
+
+Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
+l'appendice à l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+123 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 
-70
+71
 
 813.12
 
-Produits biocides
+Produits chimiques
 
 6.
 
@@ -4903,7 +4980,7 @@ indications concernant l’emballage visées aux art. 35 à 38,
 b.
 
 pour les substances actives: les documents techniques doivent comporter les
-informations et les résultats des essais selon les annexes IVA102 ou IIA et, le
+informations et les résultats des essais selon les annexes IVA124 ou IIA et, le
 cas échéant, selon les parties pertinentes de l’annexe IIIA de la directive
 98/8/CE. Les art. 35 et 38 de la présente ordonnance s’appliquent dans tous
 les cas où l’annexe IIA de la directive 98/8/CE renvoie à la législation communautaire pour la classification et l’étiquetage.
@@ -4925,6 +5002,7 @@ d’étiquette.
 3 Les documents doivent comporter une description détaillée et complète des essais
 effectués et des méthodes appliquées ou une référence bibliographique à ces méthodes.
 4 Ils doivent être suffisants pour permettre l’évaluation des effets et des propriétés
+
 visés à l’art. 11.
 
 2.3
@@ -4933,42 +5011,34 @@ Méthodes de détection et d’identification prescrites
 
 1 Les essais doivent être effectués selon les méthodes de détection et d’identification
 
-décrites à l’annexe V de la directive 67/548/CEE du Conseil, du 27 juin 1967,
-concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances
-dangereuses (directive 67/548/CEE)103.
-102
-
-Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
-98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
-103 JOCE no L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la directive 2004/73/CE
-(JOCE no L 152 du 30.4.2004, p. 1, rectifié par JOCE no L 216 du 16.6.2004, p. 3 et
-JOCE no L 236 du 7.7.2004, p. 18). Les actes communautaires mentionnés dans la
-présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
-auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
-ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
-
-71
-
-813.12
-
-Produits chimiques
-
+décrites dans le règlement (CE) no 440/2008125.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
 choix de la méthode.
-
 3 Le cas échéant, les essais doivent être réalisés:
+
+124
+
+Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
+125 Voir note relative à l’annexe 5, ch. 2.3.
+
+72
+
+813.12
+
+Produits biocides
 
 a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques104, et
+scientifiques126, et
 
 b.
 
-dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim105.
+dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim127.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
@@ -4990,10 +5060,8 @@ Lettre d’accès et référence
 Si l’organe de réception des notifications est déjà en possession des documents
 complets selon les ch. 1 et 2, le demandeur peut:
 
-104
-105
-
-72
+126
+127
 
 a.
 
@@ -5007,10 +5075,13 @@ l’art. 28 est expirée.
 JOCE no L 358 du 18.12.1986, p. 1.
 RS 813.11
 
-Produits biocides
+73
 
 813.12
-Annexe 7106
+
+Produits chimiques
+
+Annexe 7128
 (art. 14, al. 3, let. c)
 
 Demande de reconnaissance
@@ -5018,7 +5089,9 @@ Demande de reconnaissance
 
 d’un Etat membre de l’EU ou de l’AELE doit être présentée avec les pièces suivantes:
 
-106
+128
+
+74
 
 a.
 
@@ -5059,31 +5132,29 @@ domaine d’utilisation,
 Mise à jour selon le ch. II al. 1 de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
-73
+Produits biocides
 
 813.12
-
-Produits chimiques
 
 2 L’organe de réception des notifications peut exiger du demandeur, pour la ou les
 
 substances actives incorporées dans le produit biocide, les documents prévus aux
-annexes IIA et IIIA de la directive 98/8/CE107.
+annexes IIA et IIIA de la directive 98/8/CE129.
 
-107
-
-74
+129
 
 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 
+75
+
 813.12
 
-Produits biocides
+Produits chimiques
 
-Annexe 7bis108
+Annexe 7bis130
 (art. 14, al. 3, let. f)
 
 Déclaration d’intention concernant la demande
@@ -5124,18 +5195,18 @@ l’organe de réception des notifications est habilité à révoquer une autori
 
 te une lettre d’accès, la déclaration d’intention au sens de l’al. 1, let. e, doit comporter en plus une déclaration indiquant que la lettre d’accès est valable en Suisse.
 
-108
+130
+
+76
 
 Introduite par le ch. II al. 2 de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
-75
-
 813.12
 
-Produits chimiques
+Produits biocides
 
-Annexe 8109
+Annexe 8131
 (art. 14, al. 3, let. d)
 
 Demande d’autorisation AN
@@ -5201,43 +5272,26 @@ produit biocide est suffisamment efficace pour les usages prévus.
 
 2
 
-Dossier relatif aux substances actives définies
-
-1 S’il s’agit d’une substance active figurant à la liste I ou IA, le dossier doit com-
-
-porter les pièces suivantes:
-
-109
-
-76
-
-a.
-
-une lettre d’accès, ou
-
-b.
-
-les documents complets, si l’organe de réception des notifications n’est pas
-encore en possession de ces documents.
-
-Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
-
-813.12
-
-Produits biocides
-
-2 Dans le cas de l’al. 1, let. b, il y a lieu de présenter les documents conformément
-
-aux exigences des annexes IVA110 ou IIA et, le cas échéant, des parties pertinentes
-de l’annexe IIIA de la directive 98/8/CE111.
+...
 
 3
 
 Documents supplémentaires
 
 1 L’organe de réception des notifications peut exiger du demandeur les documents
+
 supplémentaires suivants:
+
+131
+
+Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
+l'appendice à l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+
+77
+
+813.12
+
+Produits chimiques
 
 a.
 
@@ -5247,7 +5301,7 @@ document justifiant les données visées au ch. 1;
 b.
 
 les données selon l’annexe II du Règlement (CE) no 1896/2000 de la Commission, du 7 septembre 2000, concernant la première phase du programme
-visé à l’art. 16, par. 2, de la directive 98/8/CE112;
+visé à l’art. 16, par. 2, de la directive 98/8/CE132;
 
 c.
 
@@ -5271,45 +5325,40 @@ Méthodes de détection et d’identification prescrites
 
 1 Les essais doivent être effectués selon les méthodes de détection et d’identification
 
-décrites à l’annexe V de la directive 67/548/CEE du Conseil, du 27 juin 1967,
-concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances
-dangereuses (directive 67/548/CEE)113.
+décrites dans le règlement (CE) no 440/2008133.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
 choix de la méthode.
-110
-
-Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
-98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
-111 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
-présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
-auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
-ils peuvent également être consultés à l’adresse Internet suivante: www.cheminfo.ch.
-112 JOCE no L 228 du 8.9.2000, p. 6.
-113 JOCE no L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la directive 2004/73/CE
-(JOCE no L 152 du 30.4.2004, p. 1, rectifié par JOCE no L 216 du 16.6.2004, p. 3 et
-JOCE no L 236 du 7.7.2004, p. 18).
-
-77
-
-813.12
-
-Produits chimiques
-
 3 Le cas échéant, les essais doivent être réalisés:
 
 a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques114, et
+scientifiques134, et
 
 b.
 
-dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim115.
+dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim135.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
+
+132
+133
+134
+135
+
+78
+
+JOCE no L 228 du 8.9.2000, p. 6.
+Voir note relative à l’annexe 5, ch. 2.3.
+JOCE no L 358 du 18.12.1986, p. 1.
+RS 813.11
+
+813.12
+
+Produits biocides
 
 4.2
 
@@ -5322,24 +5371,21 @@ directive 67/548/CEE, il convient de statuer cas par cas sur la pertinence de ce
 résultats aux fins de la présente ordonnance et sur la nécessité d’effectuer de nouveaux essais conformément à l’annexe V de la directive 67/548/CEE.
 2 Il convient de limiter autant que possible les essais sur les vertébrés.
 
-114
-115
-
-78
-
-JOCE no L 358 du 18.12.1986, p. 1.
-RS 813.11
+79
 
 813.12
 
-Produits biocides
+Produits chimiques
 
-Annexe 9116
+Annexe 9136
 (art. 14, al. 3, let. e)
 
 Demande d’autorisation AC
 La demande d’autorisation AC (confirmation) doit être présentée à l’organe de
 réception des notifications jusqu’au 31 juillet 2006 avec les pièces suivantes:
+
+136
+
 a.
 
 les nom et adresse du demandeur;
@@ -5368,7 +5414,7 @@ f.
 pour une substance active figurant dans la liste I ou IA: une lettre d’accès ou
 les documents complets; si l’organe de réception des notifications n’est pas
 en possession de ces documents, ils doivent être présentés conformément
-aux exigences des annexes IVA117 ou IIA et, le cas échéant, des parties pertinentes de l’annexe IIIA de la directive 98/8/CE118; les art. 35 et 38 de la
+aux exigences des annexes IVA137 ou IIA et, le cas échéant, des parties pertinentes de l’annexe IIIA de la directive 98/8/CE138; les art. 35 et 38 de la
 présente ordonnance s’appliquent dans tous les cas où les annexes IIA et
 IVA de la directive 98/8/CE renvoient à la législation communautaire pour
 la classification et l’étiquetage;
@@ -5392,22 +5438,20 @@ j.
 
 le cas échéant, une fiche de données de sécurité conformément à l’art. 40.
 
-116
-
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
-117 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+137 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE L no 142 du 30.5.2006, p. 6).
-118 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+138 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse Internet suivante: www.cheminfo.ch.
 
-79
+80
 
 813.12
 
-Produits chimiques
+Produits biocides
 
 Annexe 10
 (art. 4, al. 1, 50, al. 3, et annexes 6 à 9)
@@ -5460,13 +5504,13 @@ Désinfectants pour eau potable
 
 Produits utilisés pour désinfecter l’eau potable (destinée à l’homme et aux animaux).
 
-80
+81
 
 813.12
 
-Produits biocides
-
 Groupe 2
+
+Produits chimiques
 
 Produits de protection
 
@@ -5524,11 +5568,11 @@ les matériaux, équipements et structures utilisés dans l’industrie, par exe
 bois et la pâte à papier ou les strates de sable poreuses dans l’industrie de
 l’extraction du pétrole.
 
-81
+82
 
 813.12
 
-Produits chimiques
+Produits biocides
 
 Type de produits 13
 
@@ -5589,13 +5633,13 @@ ou les aliments pour animaux
 Produits utilisés pour protéger les denrées alimentaires et les aliments pour animaux
 contre les organismes nuisibles.
 
-82
+83
 
 813.12
 
-Produits biocides
-
 Type de produits 21
+
+Produits chimiques
 
 Produits antisalissure
 
@@ -5612,10 +5656,4 @@ Lutte contre d’autres vertébrés
 
 Produits utilisés pour lutter contre la vermine.
 
-83
-
-813.12
-
 84
-
-Produits chimiques
