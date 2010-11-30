@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.611"
 title: "Décret concernant la Commission cantonale des recours en matière d'impôts"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/48130/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/48131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9062"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Article premier 1 La Commission cantonale des recours en matière d'impôts
 trois suppléants.
 2
 
-Les membres et les suppléants sont nommés pour quatre ans par le
+Les membres et les suppléants sont élus pour la législature par le
 Parlement, qui veille à ce que les différentes régions du Canton et les divers
-groupes économiques soient représentés.
+groupes économiques soient représentés.13)
 3
 
 Lorsqu'il est procédé à une révision générale des valeurs officielles des
@@ -51,17 +51,16 @@ incompatibilités
 
 Art. 32) 1 Toute personne ayant l'exercice des droits civils et politiques en
 matière cantonale est éligible en qualité de membre de la Commission.
-
-1
-
-641.611
-
 2
 
 Sont incompatibles avec la fonction de membre de la Commission celles de
 membre du Gouvernement, de député ou suppléant au Parlement, de
 magistrat de l'ordre judiciaire au sens de l'article 6 de la loi d'organisation
 judiciaire3), ainsi que de collaborateur au Service des contributions.
+1
+
+641.611
+
 Promesse
 solennelle
 
@@ -79,17 +78,18 @@ récusation
 
 2
 
+La Commission statue sur la demande de récusation en l'absence du
+membre concerné.
+
 c) Autres
 dispositions
 
 3
 
-La Commission statue sur la demande de récusation en l'absence du
-membre concerné.
 Pour le surplus, les dispositions du Code de procédure administrative5) sont
 applicables par analogie.
-SECTION 3 : Organisation
 
+SECTION 3 : Organisation
 I. Commission
 cantonale des
 recours
@@ -114,9 +114,10 @@ Art. 7 1 Les chambres établissent une proposition écrite à l'intention de la
 Commission au sujet des recours qui leur sont soumis.2)
 2
 
-La proposition est élaborée par le président ou un membre de la chambre, et
-discutée au sein de la chambre, qui l'accepte ou formule une autre
+La proposition est élaborée par le président ou un membre de la chambre,
+et discutée au sein de la chambre, qui l'accepte ou formule une autre
 proposition.
+
 3
 
 Les chambres ne peuvent valablement siéger qu'en présence de leurs trois
@@ -127,14 +128,15 @@ Art. 8 Les séances de la Commission et de ses chambres ne sont pas
 publiques. Le président décide de la publication des jugements, sans
 indication du nom des parties.
 
-2
-
-641.611
-
 4. Vote
 
 Art. 9 1 Les décisions de la Commission sont prises à la majorité simple des
 voix. Le président participe au vote.
+
+2
+
+641.611
+
 2
 
 5. Validité des
@@ -158,17 +160,15 @@ Commission.
 
 2
 
+Le secrétaire est nommé par le Gouvernement pour la législature. Il doit
+faire la promesse solennelle devant le chef du Département des Finances.13)
+
 3. Tâches du
 secrétaire
 
 Art. 12 1 Le secrétaire agit selon les instructions du président. Il tient le
 procès-verbal des séances des chambres, des séances plénières, des
 auditions et des inspections.2)
-
-Le secrétaire est nommé par le Gouvernement pour une période de quatre
-ans. Il doit faire la promesse solennelle devant le chef du Département des
-Finances.
-
 2
 
 Il est responsable de la tenue du contrôle des affaires, de la notification des
@@ -199,10 +199,6 @@ alinéa 3, 160 et suivants, 171, 175, alinéa 3, 205, alinéa 2, 206, alinéa 3,
 loi d'impôt, ainsi que des affaires qui lui sont attribuées par d'autres
 dispositions légales.
 
-3
-
-641.611
-
 II. Recours du
 contribuable
 1. Introduction du
@@ -212,6 +208,11 @@ Art. 14 1 Le mémoire de recours doit être déposé à l'adresse de la
 Commission dans les 30 jours qui suivent la notification de la décision
 attaquée (art. 161, al. 1, LI), par écrit, signé par le recourant ou son
 représentant, et en deux exemplaires.
+
+3
+
+641.611
+
 2
 
 Les représentants contractuels doivent joindre une procuration écrite.
@@ -235,6 +236,7 @@ informalités.
 Elle l'avise en même temps que, si le délai n'est pas utilisé, elle statuera sur
 la base du dossier ou que, si les conclusions, les motifs ou la signature font
 défaut, le recours sera déclaré irrecevable.
+
 4. Recours
 collectifs
 
@@ -270,38 +272,35 @@ sans être liés par les allégués et les réquisitions de preuve des parties.2
 Tous les moyens de preuve prévus par le Code de procédure administrative
 sont admis, à l'exception de l'affirmation supplétoire.
 
-4
-
-641.611
+1. Auditions
 
 Art. 22 1 Les présidents des chambres ou un membre délégué par eux
 procèdent aux auditions.2)
 
-1. Auditions
+4
+
+641.611
 
 2
 
-Ils peuvent fixer le lieu de l'audition eu égard au domicile ou au lieu de travail
-du recourant. Les communes sont tenues de mettre gratuitement un local à la
-disposition de la Commission.2)
+Ils peuvent fixer le lieu de l'audition eu égard au domicile ou au lieu de
+travail du recourant. Les communes sont tenues de mettre gratuitement un
+local à la disposition de la Commission.2)
 3
 
 Un procès-verbal signé de la personne qui procède à l'audition, de la
 personne entendue et de son auteur doit être établi pour chaque audition. Si
 la personne entendue refuse de signer, il en est fait mention.
+2. Témoins
+
 Art. 23 1 L'audition de témoins est admise pour établir des faits particuliers.
 Les moyens de coercition prévus par le Code de procédure civile8) sont
 applicables au témoin récalcitrant.
-
-2. Témoins
-
 2
 
 Un mandat d'amener doit être décerné par le président du Tribunal de
 première instance.2)
-3. Inspections
-
-2)
+3. Inspections2)
 
 Art. 24 1 Les présidents des chambres, un ou plusieurs membres délégués
 par eux, peuvent procéder à des inspections. Avec l'accord du président de la
@@ -332,16 +331,16 @@ Celui-ci doit mettre un local convenable à la disposition de l'expert et lui
 donner les renseignements qu'il requiert. Dans des cas spéciaux, le président
 de la Commission peut ordonner la production des livres et des pièces
 comptables en un endroit défini par lui.
-
-5
-
-641.611
-
 3
 
 Le président de la Commission peut également requérir de la part des
 experts du Service des contributions les informations ou explications
 complémentaires au sujet de leurs rapports.
+
+5
+
+641.611
+
 6. Copie des
 procès-verbaux
 
@@ -386,19 +385,18 @@ Les décisions de la Commission contiennent un résumé des faits, des
 considérants en droit et le dispositif. Elles sont notifiées au contribuable, au
 Service des contributions et à la commune, avec indication des voies de droit.
 Elles sont communiquées à la Recette et Administration de district.
-Art. 319)
-Art. 329)
 
-6
-
-641.611
-
+Art. 31 et 329)
 SECTION 5 : Frais de procédure
 1. Emoluments
 
 Art. 33 La Commission perçoit des émoluments conformément à la loi sur les
 émoluments10) et au décret fixant les émoluments de la Commission
 cantonale des recours en matière d'impôts11).
+
+6
+
+641.611
 
 2. Frais
 
@@ -436,10 +434,6 @@ Abrogation
 Art. 38 Le décret du 6 décembre 1978 concernant la Commission cantonale
 des recours en matière d'impôts est abrogé.
 
-7
-
-641.611
-
 Entrée en
 vigueur
 
@@ -451,11 +445,14 @@ REPUBLIQUE ET CANTON DU JURA
 Le premier vice-président : Jean-Michel Conti
 Le secrétaire : Jean-Claude Montavon
 
+7
+
+641.611
+
 1)
 
 RSJU 641.11
-er
-Nouvelle teneur selon le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1
+Nouvelle teneur selon le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er
 janvier 2001
 3)
 RSJU 181.1
@@ -466,21 +463,22 @@ l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1
 5)
 RSJU 175.1
 6)
-er
-Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1 janvier 2001
+Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
 7)
 RS 220
 8)
 RSJU 271.1
 9)
-er
-Abrogé par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1 janvier 2001
+Abrogé par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
 10)
 RSJU 176.11
 11)
 RSJU 176.533
 12)
 Texte inséré dans ledit décret
+13)
+Nouvelle teneur selon le ch. XXI de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 2)
 
 8
