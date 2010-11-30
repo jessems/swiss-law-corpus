@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47093/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/47094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -34,7 +34,12 @@ s'applique pas aux élections qui ont lieu en assemblée communale.2)
 Le Gouvernement édicte, par voie d'ordonnance, les règles nécessaires à
 l'exécution de la présente loi, ainsi qu'à celle de la loi fédérale sur les droits
 politiques3).
+Terminologie
+
+Art. 1a32) Les termes utilisés dans la présente loi pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 SOUS-TITRE PREMIER : Qualité d’électeur, éligibilité4)
+
 Electeurs
 
 Art. 2 1 Les Suisses, hommes et femmes, âgés de dix-huit ans et domiciliés
@@ -44,18 +49,19 @@ domiciliés depuis trente jours dans la commune.2)
 2
 
 Possèdent le droit de vote en matière bourgeoise tous les bourgeois et
-bourgeoises domiciliés dans la commune ou section de commune et qui ont le
-droit de vote en matière cantonale. Le règlement de la commune bourgeoise
-peut accorder le droit de vote à tous les bourgeois et bourgeoises jouissant
-des droits civiques et domiciliés hors de la commune.
+bourgeoises domiciliés dans la commune ou section de commune et qui ont
+le droit de vote en matière cantonale. Le règlement de la commune
+bourgeoise peut accorder le droit de vote à tous les bourgeois et bourgeoises
+jouissant des droits civiques et domiciliés hors de la commune.
+
+1
+
+161.1
 3
 
 Les gens du voyage ont le droit de vote en matière cantonale s’ils
 s’inscrivent dans le registre des électeurs de leur commune d’origine où ils
 exercent leur droit de vote.5)
-1
-
-161.1
 4
 
 Les Suisses de l'étranger sont électeurs en matière cantonale s'ils
@@ -67,7 +73,6 @@ présente loi.7)
 
 Les personnes interdites pour cause de maladie mentale ou de faiblesse
 d'esprit ne sont pas électeurs.
-
 Etrangers
 
 Art. 3 1 Les étrangers domiciliés en Suisse depuis dix ans et dans le Canton
@@ -76,13 +81,11 @@ depuis un an sont électeurs en matière cantonale.28)
 
 Les étrangers ne participent pas au scrutin touchant la matière
 constitutionnelle (art. 77, lettres a, b et f, de la Constitution cantonale).
-
 3
 
-Les étrangers domiciliés en Suisse depuis dix ans, dans le Canton depuis un
-an et dans la commune depuis trente jours sont électeurs en matière
+Les étrangers domiciliés en Suisse depuis dix ans, dans le Canton depuis
+un an et dans la commune depuis trente jours sont électeurs en matière
 communale.8)28)
-
 Registre des
 électeurs
 
@@ -94,7 +97,11 @@ Les électeurs sont enregistrés d'office lorsqu'ils réunissent les conditions
 légales. Ils sont également enregistrés s'ils établissent qu'ils réuniront ces
 conditions au jour du plus prochain scrutin. Nul ne peut être enregistré dans
 plus d'une commune.
+2bis
 
+Pour le vote des Suisses de l'étranger, un registre est tenu par chaque
+commune. Celui-ci est informatisé et harmonisé dans tout le Canton. La
+Chancellerie d'Etat y a accès.32)
 3
 
 Correction du
@@ -108,17 +115,14 @@ l'être peut demander au préposé de compléter le registre.
 
 La décision du préposé peut être attaquée dans les dix jours auprès du
 conseil communal. Celui-ci statue sans retard.
+2
 
+161.1
 3
 
 Tout électeur qui estime qu'une personne est enregistrée à tort peut
 demander au conseil communal de corriger le registre. La personne dont
 l'enregistrement est contesté est, si possible, mise en mesure de se défendre.
-
-2
-
-161.1
-
 Eligibilité
 
 Art. 6 1 Sont éligibles à toutes les fonctions publiques les Suisses, hommes
@@ -153,9 +157,9 @@ Temps du scrutin
 Art. 12 1 Le dimanche est le jour du scrutin.
 2
 
-Le scrutin doit être ouvert la veille. Le conseil communal peut l'ouvrir dès le
-jeudi.
 Matériel de vote
+
+Le conseil communal peut ouvrir le scrutin dès le vendredi.33)
 
 Art. 13 1 La qualité d'électeur est établie par la présentation de la carte
 d'électeur.
@@ -163,30 +167,28 @@ d'électeur.
 
 2
 
-Fourniture du
-matériel de vote
-
 …13)
 
 Le droit de vote est exercé au moyen d'un bulletin officiel.
 
-Art. 14 1 Les communes font parvenir à tous les électeurs de leur ressort, au
-moins dix jours avant celui du scrutin, leur carte d'électeur, ainsi que le ou les
-bulletins officiels et, s'il s'agit d'un référendum, le texte soumis au vote.
-
 3
 
 161.1
+
+Fourniture du
+matériel de vote
+
+Art. 14 1 Les communes font parvenir à tous les électeurs de leur ressort, au
+moins dix jours avant celui du scrutin, leur carte d'électeur, ainsi que le ou les
+bulletins officiels et, s'il s'agit d'un référendum, le texte soumis au vote.
 2
 
 Des bulletins officiels sont mis à la disposition des électeurs dans les
 administrations communales et dans les locaux de vote.
-
 3
 
 L'Etat ou la commune prend en charge les frais d'impression et de
 distribution des bulletins officiels.7)
-
 3bis
 
 Lors d'élections selon le système proportionnel, l'alinéa 3 n'est applicable
@@ -202,12 +204,20 @@ qu'aux candidats ayant obtenu un nombre de suffrages équivalant à trois pour
 cent au moins du nombre des bulletins valables. Les frais d'impression et de
 distribution des bulletins des candidats n'ayant pas obtenu ce résultat sont à
 leur charge.14)28)
-
 4
 
 Les bulletins supplémentaires sont à la charge des personnes ou
 organisations qui les ont commandés.10)
+Distribution de la
+propagande des
+partis
+
+Art. 14a32) 1 Les communes distribuent la propagande des partis politiques.
+2
+
 Bureau électoral
+
+Ceux-ci collaborent autant que possible à cette tâche.
 
 Art. 15 1 Chaque commune constitue un bureau électoral désigné par le
 conseil communal; il est composé d'au moins trois électeurs domiciliés dans
@@ -218,11 +228,14 @@ former un bureau électoral.8)
 
 La participation au bureau électoral est un devoir auquel nul ne peut se
 soustraire sans justes motifs.
-
 3
 
 Le bureau électoral veille à la régularité du scrutin et procède au
 dépouillement.
+
+4
+
+161.1
 
 Vote personnel à
 l’urne
@@ -231,23 +244,14 @@ Art. 16 1 Les électeurs déposent personnellement leur bulletin dans l’urne; 
 carte d’électeur est déposée dans une urne séparée.15)
 2
 
-Une délégation du bureau électoral se rend, à leur demande, au domicile
-des malades et des infirmes pour recueillir leurs bulletin et carte d'électeur.
-
-4
-
-161.1
+…34)
 
 3
 
 Le bureau électoral prend les mesures propres à permettre aux invalides de
 participer au vote lorsqu'ils sont incapables d'accomplir eux-mêmes les actes
 nécessaires.
-Vote préalable
-
-Art. 17 Dès qu'il a reçu sa carte et jusqu'à l'ouverture du scrutin, l'électeur
-peut voter personnellement auprès de l'administration communale8).
-
+Art. 1734)
 Vote par
 correspondance
 
@@ -258,6 +262,11 @@ ayant voté par correspondance tout en garantissant le secret du vote.15)
 
 Le vote peut être exercé de n’importe quel endroit.15)
 
+2bis
+
+L'enveloppe de vote peut également être remise directement à
+l'administration communale avant le scrutin durant les heures d'ouverture du
+bureau communal.32)
 3
 
 Les militaires en service et les personnes accomplissant un service dans
@@ -273,9 +282,8 @@ Secret du vote
 Art. 19 1 Le secret du vote doit être assuré.
 2
 
-Les bulletins envoyés par correspondance, ceux qui ont été remis à titre de
-vote préalable et ceux qui ont été recueillis à domicile sont introduits dans
-l'urne avant le dépouillement du scrutin.
+Les bulletins envoyés par correspondance sont introduits dans l'urne avant
+le dépouillement du scrutin.33)
 Timbre
 
 Art. 20 Tous les bulletins doivent recevoir le timbre du bureau électoral avant
@@ -286,6 +294,9 @@ Bulletins nuls
 Art. 21 Sont nuls :
 a) les bulletins qui ne sont pas officiels;
 b) les bulletins qui ne portent pas le timbre du bureau électoral;
+5
+
+161.1
 c) lors d'un vote, les bulletins qui ne sont pas remplis à la main; lors d'une
 élection, les bulletins blancs qui ne sont pas remplis à la main et les
 bulletins imprimés qui sont modifiés autrement qu'à la main;
@@ -294,12 +305,7 @@ e) les bulletins qui portent des signes qui permettent d’en reconnaître
 l’auteur;
 f) les bulletins qui portent des mentions étrangères au scrutin;
 g) …16)
-5
-
-161.1
-h) les bulletins qui, envoyés par correspondance, sont contenus dans une
-enveloppe de transmission dont l’expéditeur ne correspond pas à la carte
-d’électeur.
+h) …34)
 SOUS-TITRE III : Autres dispositions
 Calendrier des
 élections
@@ -309,22 +315,18 @@ jour, soit l'avant-dernier dimanche d'octobre.2)
 2
 
 L'élection des conseils généraux, des conseils communaux, des maires, des
-présidents et vice-présidents des assemblées ont lieu le même jour, soit le
-dernier dimanche de novembre, deux ans après l'élection du Parlement.8)
+présidents et vice-présidents des assemblées a lieu le même jour, soit l'avantdernier dimanche d'octobre, deux ans après l'élection du Parlement.8)33)
 3
 
 Le règlement de la commune bourgeoise fixe le calendrier des élections
 bourgeoises.
-
 4
 
 L'élection des conseillers aux Etats a lieu le même jour que celle du Conseil
 national.
-
 Commencement
-de la législature
-et de la période
-administrative
+de la
+législature33)
 
 Art. 238) 1 Le Parlement se constitue durant la troisième semaine de
 décembre qui suit son élection; à cette occasion, il procède à l'élection des
@@ -337,17 +339,20 @@ Le Gouvernement se constitue le lendemain.
 
 Les autres autorités se constituent dans les quinze premiers jours de l'année
 civile qui suit le jour de l'élection.
-
 4
 
 Les charges des anciennes autorités prennent fin la veille de la séance
 constitutive des nouvelles autorités.
-
 5
 
 L'autorité de recours peut, au besoin, prolonger la période de fonction des
 anciennes autorités en cas de recours dirigé contre l'élection des nouvelles
 autorités.
+
+6
+
+161.1
+
 Organisation des
 scrutins
 
@@ -360,10 +365,6 @@ résultats des
 scrutins
 
 Art. 258) 1 La Chancellerie d'Etat vérifie et publie le résultat des scrutins.
-
-6
-
-161.1
 2
 
 Le conseil communal procède à la publication des résultats selon l'usage
@@ -397,7 +398,7 @@ TITRE II : Election du Parlement
 Périodicité
 
 Art. 29 Le Parlement est composé de soixante membres élus simultanément
-pour une durée de quatre ans.
+pour une durée de cinq ans.33)
 
 Réélection
 
@@ -407,23 +408,22 @@ consécutivement.
 
 En cas d'accession à la fonction de suppléant en cours de législature, la
 période n'est pas prise en considération.
-
-Circonscriptions
-électorales
-
 3
 
 Toute période entamée est réputée complète.
+
+7
+
+161.1
 
 4
 
 La période commence le jour de la séance constitutive du Parlement.
 
+Circonscriptions
+électorales
+
 Art. 30 L'élection a lieu par district.
-
-7
-
-161.1
 
 Répartition des
 sièges entre les
@@ -431,13 +431,18 @@ circonscriptions
 
 Art. 31 Les sièges du Parlement sont répartis entre les districts selon les
 règles suivantes :
-a) trois sièges sont attribués à chaque district;
-b) la population résidente selon le dernier recensement fédéral est divisée par
-le nombre des sièges qui n'ont pas été attribués dans la première
-répartition. Le résultat, arrondi au nombre entier immédiatement supérieur,
-est le quotient. Chaque district reçoit autant de sièges que le chiffre de sa
-population de résidence contient de fois le quotient;
-c) les sièges qui n'ont pas été attribués lors de la deuxième répartition sont
+a)
+trois sièges sont attribués à chaque district;
+33)
+b)
+la population résidante au 31 décembre de l'année précédant l'élection
+est divisée par le nombre des sièges qui n'ont pas été attribués dans la
+première répartition. Le résultat, arrondi au nombre entier
+immédiatement supérieur, est le quotient. Chaque district reçoit autant
+de sièges que le chiffre de sa population de résidence contient de fois le
+quotient;
+c)
+les sièges qui n'ont pas été attribués lors de la deuxième répartition sont
 attribués aux districts qui ont obtenu les restes les plus forts.
 
 Système
@@ -449,8 +454,8 @@ proportionnelle.
 Listes
 
 Art. 33 1 Pour chaque district, les listes de candidats doivent parvenir à la
-Chancellerie d'Etat au plus tard le lundi de la cinquième semaine qui précède
-l'élection, à 18 heures.7)
+Chancellerie d'Etat au plus tard le lundi de la sixième semaine qui précède
+l'élection, à 18 heures.7)33)
 2
 
 Une liste ne peut porter plus de noms qu'il n'y a de sièges dans le district.
@@ -469,12 +474,15 @@ Chaque liste doit porter la signature manuscrite d'au moins trente électeurs
 domiciliés dans le district, dont deux mandataires et un suppléant; si ceux-ci
 ne sont pas désignés, sont considérés comme tels les électeurs dont le nom
 figure en tête de liste.8)
-
 6
 
-Domicile
-
 Un électeur ne peut apposer sa signature sur plus d'une liste.
+
+8
+
+161.1
+
+Domicile
 
 Art. 34 1 Le député est domicilié dans sa circonscription électorale.
 2
@@ -482,11 +490,6 @@ Art. 34 1 Le député est domicilié dans sa circonscription électorale.
 En cas de fusion de sa commune de domicile et du rattachement de celle-ci
 à un autre district, le député exerce son mandat jusqu'à la fin de la législature
 pour laquelle il a été élu.31)
-
-8
-
-161.1
-
 Candidatures
 multiples
 
@@ -498,12 +501,12 @@ Corrections et
 compléments
 
 Art. 36 1 Les personnes qui déclinent leur candidature le font savoir à la
-Chancellerie d'Etat au plus tard le vendredi de la cinquième semaine qui
-précède l'élection, à 18 heures.7)
+Chancellerie d'Etat au plus tard le vendredi de la sixième semaine qui précède
+l'élection, à 18 heures.7)33)
 2
 
 Les mandataires de la liste la corrigent ou la complètent, s'il y a lieu, au plus
-tard le lundi de la quatrième semaine qui précède l'élection, à 18 heures.7)
+tard le lundi de la cinquième semaine qui précède l'élection, à 18 heures.7)33)
 3
 
 Les candidatures déclinées ou contraires à la loi sont considérées comme
@@ -533,6 +536,10 @@ candidats sont attribués à la liste dont la dénomination figure en tête du
 bulletin;
 c) il dépose un bulletin officiel blanc où il a porté le nom de candidats du
 district, en en cumulant s'il lui plaît;
+
+9
+
+161.1
 d) il dépose un bulletin officiel blanc où, sans porter le nom d'aucun candidat,
 il attribue ses suffrages à une liste de son choix en la désignant
 clairement;
@@ -541,10 +548,6 @@ que le nom d'un ou de plusieurs candidats.10)
 3
 
 Aucun candidat ne peut recevoir plus de deux suffrages par bulletin.
-
-9
-
-161.1
 
 4
 
@@ -589,6 +592,10 @@ Un siège est attribué à la liste qui a le plus fort quotient.
 L'opération se répète jusqu'à ce que tous les sièges soient répartis.
 En cas d'égalité de quotient pour le dernier siège, le sort décide.
 
+10
+
+161.1
+
 Désignation des
 élus
 
@@ -599,10 +606,6 @@ suffrages nominatifs.
 
 Les candidats non élus sont rangés selon le nombre des suffrages
 nominatifs obtenus par eux.
-
-10
-
-161.1
 3
 
 En cas d'égalité des suffrages, est élu le candidat qui a obtenu le plus de
@@ -632,7 +635,8 @@ celui-ci refuse de siéger, le suivant prend sa place.
 
 S'il ne reste aucun candidat, la majorité des électeurs qui ont signé la liste
 peuvent désigner un candidat supplémentaire, qui est élu sans vote; faute de
-désignation dans le délai imparti, on procède à une élection complémentaire.8)
+désignation dans le délai imparti, on procède à une élection
+complémentaire.8)
 Election
 complémentaire
 
@@ -647,8 +651,12 @@ Défaut de liste
 Art. 46 Si, dans l'un quelconque des cas d'élection, aucune liste n'a été
 déposée, l'élection a lieu à la majorité relative. Les électeurs peuvent donner
 leurs suffrages à toute personne éligible. Le cumul n'est pas admis.
-TITRE III : Election des suppléants
 
+11
+
+161.1
+
+TITRE III : Election des suppléants
 Principe
 
 Art. 47 1 Les électeurs élisent les suppléants en même temps que les
@@ -657,21 +665,14 @@ membres du Parlement.
 
 Les suppléants remplacent les membres du Parlement lors des séances
 plénières.
-
-11
-
-161.1
-
 3
 
 Les suppléants ont les mêmes droits et obligations que les titulaires. Ils
 peuvent être désignés pour représenter leur groupe dans les commissions.
-
 4
 
 Toutefois, ils ne peuvent être ni président du Parlement, ni vice-président, ni
 scrutateur.18)
-
 Listes
 
 Art. 48 Il sera établi une seule liste pour l'élection des députés et des
@@ -700,8 +701,9 @@ TITRE IV : Election du Gouvernement
 
 Périodicité
 
-Art. 51 Le Gouvernement est composé de cinq membres élus simultanément
-pour une durée de quatre ans.
+Art. 5133)
+Le Gouvernement est composé de cinq membres élus
+simultanément pour une durée de cinq ans.
 
 Circonscription
 électorale
@@ -709,6 +711,10 @@ Circonscription
 Art. 52
 L'élection a lieu dans le Canton, qui constitue une seule
 circonscription.
+
+12
+
+161.1
 
 Système
 électoral
@@ -719,16 +725,13 @@ tours.
 Actes de
 candidature
 
-Art. 54 1 Les actes de candidature doivent parvenir à la Chancellerie d'Etat au
-plus tard le lundi de la cinquième semaine qui précède l'élection, à 18 heures.7)
+Art. 54 1 Les actes de candidature doivent parvenir à la Chancellerie d'Etat
+au plus tard le lundi de la sixième semaine qui précède l'élection, à
+18 heures.7)33)
 2
 
 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 profession, le domicile (adresse exacte) et le lieu d'origine du candidat.
-
-12
-
-161.1
 3
 
 Il doit porter la signature manuscrite du candidat et celle d'au moins
@@ -747,7 +750,7 @@ Corrections et
 compléments
 
 Art. 56 1 Les actes de candidature peuvent être corrigés au plus tard le lundi de
-la quatrième semaine qui précède l'élection, à 18 heures.7)
+la cinquième semaine qui précède l'élection, à 18 heures.7)33)
 2
 
 Ils ne peuvent être complétés que si un candidat devient inéligible; ce
@@ -760,9 +763,10 @@ La candidature, une fois signée, ne peut plus être déclinée.
 Report de
 l’élection
 
-Art. 57 Si un candidat devient inéligible entre le lundi qui précède l'élection et
-la clôture du scrutin, l'élection est annulée et reportée au deuxième dimanche
-suivant. Le Gouvernement prend les mesures nécessaires et fixe les délais.
+Art. 5733) Si un candidat devient inéligible entre le lundi qui précède l'élection
+et la clôture du scrutin, l'élection est annulée et reportée. Le Gouvernement
+prend les mesures nécessaires et fixe les délais. Il peut en particulier déroger
+aux délais fixés par la présente loi, notamment à l'article 23, alinéa 2.
 
 Bulletins officiels
 
@@ -771,6 +775,10 @@ moins dix jours avant l'élection, des bulletins officiels imprimés portant le 
 du ou des candidats et un bulletin officiel blanc. Si un acte de candidature est
 complété ultérieurement, le Gouvernement distribue un nouveau bulletin
 officiel imprimé.
+
+13
+
+161.1
 
 Manière de voter
 
@@ -785,11 +793,6 @@ Les candidats en surnombre sont annulés comme suit :
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
 b) sur les bulletins blancs, les derniers noms inscrits.
-
-13
-
-161.1
-
 Détermination du
 résultat
 
@@ -809,13 +812,11 @@ supérieur à la moitié du nombre des bulletins valables (majorité absolue).
 
 Si plus de cinq candidats ont obtenu la majorité absolue, sont élus ceux
 d'entre eux qui ont obtenu le plus grand nombre de suffrages.
-
 3
 
 En cas d'égalité des suffrages pour le dernier siège, une élection
 complémentaire départage les candidats ayant obtenu le même nombre de
 suffrages.
-
 Ballottage
 
 Art. 62 1 Si moins de cinq candidats ont obtenu la majorité absolue (ballottage),
@@ -824,7 +825,6 @@ il est procédé à un second tour de scrutin pour les sièges qui restent à po
 
 Le second tour du scrutin a lieu le troisième dimanche après le premier
 tour.15)
-
 Candidatures
 pour le second
 tour
@@ -836,6 +836,10 @@ deuxième tour.
 Les candidatures doivent parvenir à la Chancellerie d'Etat le mercredi qui
 suit le premier tour, à 18 heures. Elles sont rendues publiques par le Journal
 officiel et par affichage dans les communes.15)
+
+14
+
+161.1
 
 3
 
@@ -850,10 +854,6 @@ Manière de voter
 
 Art. 65 Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à
 pourvoir.
-
-14
-
-161.1
 
 Désignation des
 élus au second
@@ -878,16 +878,15 @@ S'ils sont moins nombreux, il est procédé, pour les sièges non pourvus, à
 une élection complémentaire à la majorité relative.
 Vacance
 pendant la
-période
-administrative
+législature
 
-Art. 69 1 En cas de vacance pendant une période administrative, il est procédé
-à une élection complémentaire selon le système de la majoritaire à deux tours.
+Art. 6933) 1 En cas de vacance pendant la législature, il est procédé à une
+élection complémentaire selon le système de la majoritaire à deux tours.
 2
 
 Défaut de listes
 
-Les personnes élues le sont pour la fin de la période administrative.
+Les personnes élues le sont pour la fin de la législature.
 
 Art. 70 Si, dans l'un quelconque des cas d'élection, aucun acte de
 candidature n'a été déposé, l'élection se fait à la majorité relative. Les
@@ -898,6 +897,10 @@ Périodicité
 
 Art. 71 Les deux députés au Conseil des Etats sont élus simultanément pour
 une durée de quatre ans.
+
+15
+
+161.1
 
 Circonscription
 électorale
@@ -917,32 +920,26 @@ Renvoi
 Art. 74 Les dispositions qui régissent l'élection du Parlement sont applicables
 par analogie, sous réserve de celles qui suivent.
 
-15
-
-161.1
-
 Listes
 
-Art. 75 1 Les listes de candidats doivent parvenir à la Chancellerie d'Etat le
-lundi de la septième semaine qui précède l'élection, à 18 heures.8)
+Art. 75 1 Les listes de candidats doivent parvenir à la Chancellerie d'Etat au
+plus tard le lundi de la sixième semaine qui précède l'élection, à 18 heures.8)33)
 2
 
 Chaque liste doit porter la signature manuscrite du ou des candidats et celle
 d'au moins cinquante électeurs domiciliés dans le Canton, dont deux
-mandataires et un suppléant; si ceux-ci ne sont pas désignés, sont considérés
-comme tels les électeurs dont le nom figure en tête de liste.8)
-
+mandataires et un suppléant; si ceux-ci ne sont pas désignés, sont
+considérés comme tels les électeurs dont le nom figure en tête de liste.8)
 3
 
 La candidature, une fois signée, ne peut plus être déclinée.
 
 4
 
-Les listes peuvent être corrigées jusqu'au lundi de la sixième semaine qui
-précède l'élection, à 18 heures; elles ne peuvent être complétées que si un
-candidat devient inéligible; ce complément peut être apporté jusqu'au lundi de
-la deuxième semaine qui précède l'élection, à 18 heures.8)
-
+Les listes peuvent être corrigées au plus tard le lundi de la cinquième
+semaine qui précède l'élection, à 18 heures; elles ne peuvent être complétées
+que si un candidat devient inéligible; ce complément peut être apporté au plus
+tard le lundi de la deuxième semaine qui précède l'élection, à 18 heures.8)33)
 Report de
 l’élection
 
@@ -957,18 +954,22 @@ Art. 77 1 L'électeur dispose de deux suffrages. Il vote pour un ou pour deux
 candidats.
 2
 
+Il ne peut donner qu'un suffrage à un candidat.
+
+16
+
+161.1
+
 Elections
 complémentaires
 
-Il ne peut donner qu'un suffrage à un candidat.
-
-Art. 78 1 En cas de vacance pendant la période de quatre ans, le député
-sortant est remplacé par le candidat de la même liste qui n'a pas été élu lors de
-la dernière élection. A défaut, les signataires de la liste à laquelle appartenait le
-député ont le droit de présenter une candidature qui doit être approuvée par au
-moins trente signataires. Le candidat proposé est élu tacitement. Si les
-signataires de la liste initiale ne font pas usage de leur droit de présenter un
-candidat, un scrutin a lieu à la majorité relative.
+Art. 78 1 En cas de vacance pendant la législature, le député sortant est
+remplacé par le candidat de la même liste qui n'a pas été élu lors de la dernière
+élection. A défaut, les signataires de la liste à laquelle appartenait le député ont
+le droit de présenter une candidature qui doit être approuvée par au moins
+trente signataires. Le candidat proposé est élu tacitement. Si les signataires de
+la liste initiale ne font pas usage de leur droit de présenter un candidat, un
+scrutin a lieu à la majorité relative.33)
 2
 
 En cas de double vacance simultanée durant la législature, et à défaut de
@@ -978,15 +979,11 @@ la représentation proportionnelle.8)
 
 Les députés élus en cours de période le sont pour la fin de la période.
 
-16
-
-161.1
-
 TITRE Vbis : Election des députés au Conseil national11)
 Listes
 
-Art. 78a11) Les listes de candidats doivent parvenir à la Chancellerie d’Etat le
-lundi de la septième semaine qui précède l’élection, à 18 heures.
+Art. 78a11) 33) Les listes de candidats doivent parvenir à la Chancellerie d’Etat
+au plus tard le lundi de la sixième semaine qui précède l’élection, à 18 heures.
 TITRE VI9)
 Art. 79 et 809)
 TITRE VII : Elections communales19)
@@ -997,9 +994,8 @@ communes
 Art. 818) 1 La commune forme en principe une seule circonscription électorale.
 2
 
-La période de fonction de toutes les autorités communales et des
-fonctionnaires est de quatre ans, sauf disposition fédérale ou cantonale
-contraire.
+La législature de toutes les autorités communales est de cinq ans, sauf
+disposition fédérale ou cantonale contraire.33)
 3
 
 Le Gouvernement édicte par voie d'ordonnance les dispositions d'exécution
@@ -1011,10 +1007,16 @@ adaptée à la présente loi.
 Les listes et les actes de candidature doivent porter la signature manuscrite
 d'au moins cinq électeurs domiciliés dans la commune; pour l'élection des
 conseils généraux, ce nombre est porté à vingt électeurs.20)
+
+17
+
+161.1
+
 5
 
 Les élus sont domiciliés dans la commune; demeurent réservées les
 dispositions contraires des règlements des communes bourgeoises.
+
 Système de la
 représentation
 proportionnelle
@@ -1028,33 +1030,26 @@ c) de tous les autres organes des communes municipales, mixtes, bourgeoises
 et des sections de commune qui, en vertu d'une disposition du règlement
 d'organisation, a lieu aux urnes selon le système de la représentation
 proportionnelle.
-
-17
-
-161.1
 2
 
 Sous réserve de l'article 82a, les dispositions qui régissent l'élection du
 Parlement sont applicables par analogie.7)
-
 3
 
 Le règlement d'organisation peut prévoir la possibilité de supprimer le cumul
 des candidats; il peut aussi prévoir l’élection de suppléants pour le conseil
 général.
-
 Listes,
 corrections et
 compléments
 
 Art. 82a14) 1 Les listes des candidats doivent parvenir au conseil communal au
-plus tard le lundi de la quatrième semaine qui précède l'élection, à 18 heures.
+plus tard le lundi de la sixième semaine qui précède l'élection, à 18 heures.33)
 2
 
 Les personnes qui déclinent leur candidature le font savoir au conseil
-communal au plus tard le vendredi de la quatrième semaine qui précède
-l'élection, à 18 heures.
-
+communal au plus tard le vendredi de la sixième semaine qui précède
+l'élection, à 18 heures.33)
 3
 
 Les mandataires de la liste la corrigent, ou la complètent s'il y a lieu, au plus
@@ -1068,15 +1063,18 @@ a) du maire;
 b) du président et du vice-président des assemblées communales;
 c) du conseil communal, à moins que le règlement d'organisation ne prévoie le
 système de la représentation proportionnelle;
-d) des autres autorités des communes municipales, mixtes, bourgeoises et des
-sections de commune, de leurs fonctionnaires et enseignants qui, en vertu
-d'une disposition du règlement d'organisation, a lieu aux urnes selon le
-système majoritaire.
+d) des autres autorités des communes municipales, mixtes, bourgeoises et
+des sections de commune, de leurs fonctionnaires et enseignants qui, en
+vertu d'une disposition du règlement d'organisation, a lieu aux urnes selon
+le système majoritaire.
+
+18
+
+161.1
 2
 
 Sous réserve de l'article 83a, les dispositions qui régissent l'élection du
 Gouvernement sont applicables par analogie.7)
-
 3
 
 Si le nombre des actes de candidature, dans l'un des cas mentionnés cidessus, est supérieur à trois, le conseil communal peut ne distribuer qu'un
@@ -1085,18 +1083,13 @@ bulletin officiel blanc et la liste des candidatures déposées.
 
 Les dispositions du décret sur la protection des minorités21) demeurent
 réservées.
-
 Actes de
 candidature,
 corrections
 
 Art. 83a14) 1 Les actes de candidature doivent parvenir au conseil communal
-au plus tard le lundi de la quatrième semaine qui précède l’élection, à 18
-heures.
-
-18
-
-161.1
+au plus tard le lundi de la sixième semaine qui précède l’élection, à 18
+heures.33)
 2
 
 Les actes de candidature peuvent être corrigés au plus tard le lundi de la
@@ -1137,6 +1130,10 @@ normes à adopter.29)
 
 La Chancellerie d'Etat vérifie, avant la récolte des signatures, si la liste
 satisfait aux exigences des alinéas 1 et 1bis.8)28)
+
+19
+
+161.1
 3
 
 Si tel est le cas, elle publie le titre éventuel et le texte de l'initiative dans le
@@ -1153,13 +1150,9 @@ prénom, son année de naissance, son adresse et sa signature sur la liste de
 signatures.
 2
 
-Il ne peut signer qu'une fois la même initiative.
-
-19
-
-161.1
-
 Attestation
+
+Il ne peut signer qu'une fois la même initiative.
 
 Art. 87 1 Les signatures doivent être attestées par l'administration communale.
 2
@@ -1167,7 +1160,6 @@ Art. 87 1 Les signatures doivent être attestées par l'administration communale
 L'attestation n'est pas donnée lorsque le signataire ne peut pas être identifié
 ou lorsqu'il n'est pas inscrit dans le registre des électeurs de la commune
 politique qui est indiquée sur la liste de signatures.
-
 Signatures nulles
 
 Art. 88 Sont nulles :
@@ -1186,7 +1178,6 @@ en la forme; si elle l'est, il la soumet sans retard au Parlement.8)
 
 Le Parlement constate si l'initiative est valable au fond, après avoir pris
 contact avec les représentants du comité d'initiative.
-
 Traitement de
 l’initiative
 a) En général
@@ -1198,14 +1189,17 @@ Gouvernement.
 
 Le Parlement doit traiter l’initiative dans les deux ans qui suivent le jour où il
 l'a déclarée valide.28)
+3
+
+Avant de traiter l'initiative, il entend les représentants du comité d'initiative.28)
+
+20
+
+161.1
 
 b) Initiative
 conçue en
 termes généraux
-
-3
-
-Avant de traiter l'initiative, il entend les représentants du comité d'initiative.28)
 
 4
 
@@ -1226,11 +1220,6 @@ a) en élaborant des dispositions constitutionnelles ou légales;
 b) en opposant à l'initiative un contre-projet conçu en termes généraux;
 c) ou encore en décidant de n'édicter aucune norme constitutionnelle ou
 légale, à savoir de ne pas donner suite à l'initiative.
-
-20
-
-161.1
-
 2
 
 Les normes constitutionnelles ou légales élaborées à la suite d'une initiative
@@ -1276,6 +1265,11 @@ Art. 90d29) 1 Le Parlement doit avoir traité l'initiative (art. 90a, al. 1, et 
 al. 1) dans les deux ans qui suivent le jour où il l'a déclarée valide. Une simple
 option prise par le Parlement en faveur de l'une des possibilités énumérées
 aux articles 90a, alinéa 1, et 90b, alinéa 1, n'est pas suffisante.
+
+21
+
+161.1
+
 2
 
 Passé ce délai, le Parlement ne peut plus traiter l'objet visé par l'initiative
@@ -1294,11 +1288,6 @@ suivent le vote populaire.
 Les normes constitutionnelles ou légales consécutives à une initiative
 conçue en termes généraux ou à un contre-projet sont adoptées selon la
 procédure législative ordinaire applicable à ces normes.
-
-21
-
-161.1
-
 Initiative rédigée
 de toutes pièces
 ou contre-projet
@@ -1329,7 +1318,6 @@ valide par le Parlement, si celui-ci ne l'a pas traitée dans ce délai.
 
 Le retrait est décidé par le comité d'initiative statuant à la majorité de ses
 membres.
-
 Information
 
 Art. 928) Un message explicatif du Gouvernement est adressé aux électeurs;
@@ -1350,6 +1338,10 @@ acceptés, celui qui a obtenu le plus grand nombre de voix est adopté.
 En cas d'égalité, la proposition qui recueille le moins de voix négatives est
 acceptée.
 
+22
+
+161.1
+
 TITRE XII : Référendum cantonal
 Délai pour le
 référendum
@@ -1368,10 +1360,6 @@ suivantes :
 a) la commune politique où le signataire est enregistré;
 b) la désignation de l'acte attaqué, avec le titre et la date de l'adoption par le
 Parlement.
-22
-
-161.1
-
 2
 
 Les auteurs du référendum déposent des listes dans les secrétariats
@@ -1412,6 +1400,11 @@ compétente
 Art. 100 1 Dans les cas où des communes déposent une initiative, la décision
 dans chaque commune est prise, sauf disposition contraire du règlement
 communal, par l'assemblée communale ou par le conseil général.
+
+23
+
+161.1
+
 2
 
 En cas de demande de référendum, la décision de la commune est prise par
@@ -1427,11 +1420,6 @@ ou par le conseil général.
 
 Le délai prescrit pour le retrait d'une initiative populaire vaut pour le retrait
 d'une initiative de communes.
-
-23
-
-161.1
-
 TITRE XIV : Initiative populaire dans les communes
 Principe
 
@@ -1449,7 +1437,6 @@ communal, après avoir constaté que l'initiative est valable en la forme, la so
 
 L'initiative doit contenir un texte formulé. L'assemblée communale se
 prononce également sur d'éventuels contre-projets.
-
 Communes à
 conseil général
 
@@ -1464,31 +1451,35 @@ L'initiative peut contenir un texte formulé. Dans ce cas, le conseil général
 doit, dans le délai d'un an, l'approuver sans modification ou le soumettre au
 vote populaire en lui opposant, s'il le juge opportun, un contre-projet.
 L'électeur peut alors voter pour l'un et pour l'autre.
-
 3
 
 Si l'initiative ne contient qu'une proposition générale, les dispositions sur
 l'initiative populaire cantonale sont applicables par analogie. Le conseil
-général a un an pour se déterminer et, dans le cas où les électeurs acceptent
-l'initiative ou un contre-projet, un an pour y satisfaire.
-
-TITRE XV : Référendum dans les communes
-Principe
-
-Art. 1057) Dans les communes qui ont un conseil général, toutes les
-décisions de celui-ci, à l'exception des décisions strictement personnelles,
-sont soumises au vote populaire si un dixième des électeurs de la commune
-ou une fraction inférieure à celui-ci fixée dans le règlement communal le
-demandent.
-
-Délai
-
-Art. 106 1 La demande doit être faite dans les trente jours qui suivent la
-publication de la décision contestée.
+général a un an pour se déterminer et, dans le cas où les électeurs
+acceptent l'initiative ou un contre-projet, un an pour y satisfaire.
 
 24
 
 161.1
+
+TITRE XV : Référendum dans les communes
+Principe
+
+Art. 1057)33) 1 Dans les communes qui ont un conseil général, les décisions
+de celui-ci sont soumises au vote populaire si un dixième des électeurs de la
+commune ou une fraction inférieure à celui-ci fixée dans le règlement
+communal le demandent.
+2
+
+Ne sont toutefois pas soumises au vote populaire les décisions du conseil
+général :
+a) qui sont strictement personnelles;
+b) qui portent sur le dépôt ou le retrait d'une initiative cantonale ou sur une
+demande de référendum cantonal (art. 100 et 101).
+Délai
+
+Art. 106 1 La demande doit être faite dans les trente jours qui suivent la
+publication de la décision contestée.
 2
 
 Renvoi
@@ -1519,6 +1510,11 @@ Le droit de recourir appartient à chaque électeur. En matière communale, il
 appartient à chaque électeur de la commune. Lorsqu'un conseil communal
 refuse d'inscrire une personne dans le registre des électeurs, le droit de
 recourir est réservé à cette personne.
+
+25
+
+161.1
+
 3
 
 Le recours doit être déposé dans les dix jours qui suivent la découverte du
@@ -1540,10 +1536,6 @@ Droit de recours
 Art. 1118) 1 Dans les cas visés à l'article 110, le droit de recours appartient à
 chaque électeur de la commune; demeure réservé l'article 58, alinéa 1, de la
 loi sur les communes22).
-
-25
-
-161.1
 2
 
 Recours contre
@@ -1562,8 +1554,7 @@ participé à la procédure devant le juge administratif.
 TITRE XVII : Dispositions pénales et disciplinaires23)
 Dispositions
 pénales et
-23)
-disciplinaires
+disciplinaires23)
 
 Art. 113 1 Sont applicables les articles 279 à 283 du Code pénal suisse24).
 2
@@ -1579,6 +1570,17 @@ aux opérations d'un vote ou d'une élection sans excuse suffisante; pour le
 surplus, sont applicables les dispositions du décret concernant le pouvoir
 répressif des communes25).10)
 
+26
+
+161.1
+
+TITRE XVIIBIS : Entrée en vigueur des dispositions constitutionnelles35)
+Art. 113a32) 1 Les dispositions constitutionnelles entrent en vigueur dès leur
+acceptation par le peuple.
+2
+
+Toutefois, l'arrêté soumis au vote populaire peut conférer au Gouvernement
+la compétence de fixer l'entrée en vigueur ultérieurement.
 TITRE XVIII : Dispositions transitoires et finales
 Election des
 premières
@@ -1601,10 +1603,6 @@ officiel blanc. Les bulletins officiels imprimés portant le nom des candidats
 sont mis en temps utile à disposition des électeurs dans les secrétariats
 communaux et dans les bureaux de vote. L'Assemblée constituante prend
 par décret les dispositions d'application nécessaires;
-
-26
-
-161.1
 5. dans le premier Parlement, le district de Delémont dispose de vingt-sept
 sièges, celui de Porrentruy de vingt-trois sièges, celui des FranchesMontagnes de dix sièges;
 6. l'Assemblée constituante nomme une commission de neuf membres et
@@ -1617,6 +1615,11 @@ octobre 1979. Celui des autorités cantonales et des juges de district aura
 lieu en octobre 1982;
 8. l'article 2, alinéas 3 et 4, l'article 3 et l'article 6, alinéas 2 et 3, ne sont
 applicables qu'une année après l'entrée en vigueur de la présente loi.
+
+27
+
+161.1
+
 Adaptation des
 règlements
 communaux
@@ -1650,8 +1653,10 @@ Modification du 8 juin 1994 approuvée par la Chancellerie fédérale le 19 sept
 1995
 Modification du 9 décembre 1998 approuvée par la Chancellerie fédérale le 12 mars
 1999
+Modification du 1er septembre 2010 approuvée par la Chancellerie fédérale le
+29 novembre 2010
 
-27
+28
 
 161.1
 
@@ -1733,6 +1738,22 @@ Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er sep
 Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
 31)
 Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1er janvier 2009
+32)
+Introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er décembre
+2010
+33)
+Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
+1er décembre 2010
+34)
+Abrogé(e) par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er décembre
+2010
+35)
+Titre introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
+1er décembre 2010
 2)
 
-28
+29
+
+161.1
+
+30
