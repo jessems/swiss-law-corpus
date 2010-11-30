@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/106380/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/106386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -320,3 +320,7 @@ BAG 98–77, in Kraft am 1. 1. 1999
 Strassenverkehrsverordnung, BAG 04–84 (Art. 71), in Kraft am 1. 1. 2005
 28.2.2007 V
 BAG 07–37, in Kraft am 1. 6. 2007
+16.12.2009 V
+BAG 10–9, aufgehoben durch BAG 10–82
+20.10.2010 V
+BAG 10–82, in Kraft am 1. 12. 2010
