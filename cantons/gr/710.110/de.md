@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/43580/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/43585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -39,24 +39,24 @@ Forderungen auf einer genügenden Rechtsgrundlage beruhen.
 
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
 in Kraft gesetzt
 3) BR 110.100
 4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 5) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 6) Einfügung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar
 
-2008 in Kraft gesetzt.
+2008 in Kraft gesetzt
 7) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
-1.01.2010
+in Kraft gesetzt
+1.01.2011
 
 1
 
@@ -119,15 +119,15 @@ Investitionsausgaben für Sachanlagen bis 200 000 Franken pro Einheit
 werden der Laufenden Rechnung belastet.
 1
 
-1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
-3) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+in Kraft gesetzt
+3) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
 2
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -171,8 +171,8 @@ Fremdkapital von jeweils bis 10 Millionen Franken.
 
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
-1.01.2010
+in Kraft gesetzt
+1.01.2011
 
 3
 
@@ -226,17 +226,17 @@ Veränderungen des Verwaltungsvermögens sind über die Verwaltungsrechnung zu v
 
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 
 4
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -285,10 +285,10 @@ die Regierung je in einem Reglement fest.
 1) Fassung gemäss RB vom 18. April 2006; rückwirkend auf
 
 den 31. Dezember
-2005 in Kraft gesetzt.
-2) Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+2005 in Kraft gesetzt
+2) Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-1.01.2010
+1.01.2011
 
 5
 
@@ -338,18 +338,18 @@ c) eine Schätzung des Finanzbedarfs und seiner Deckung;
 d) eine Übersicht über die Entwicklung des Vermögens und der Schulden;
 e) einen Ausblick auf die finanzpolitischen Konsequenzen und allenfalls auf die einzuleitenden vorsorglichen Massnahmen.
 1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
-2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
+2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getre-
 
-getreten.
+ten
 3) SR 725.13
 4) Aufgehoben gemäss RB vom 1. September 2009; am 1. September 2009 in
 
-Kraft getreten.
+Kraft getreten
 5) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 6
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -397,13 +397,13 @@ mit folgenden Angaben ergänzt:
 1) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
-4) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+in Kraft gesetzt
+4) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
-1.01.2010
+1.01.2011
 
 7
 
@@ -455,16 +455,16 @@ Zweck oder gemäss der beabsichtigten Wirkung der Produktgruppe verwendet werden
 
 nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053;
 am 1. April 2007 in Kraft getreten.
-2) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+2) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 4) BR 710.100
-5) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
-6) Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+5) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
+6) Aufgehoben gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
 8
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -505,24 +505,23 @@ Mehrausgaben im Sinne von Artikel 23 Absatz 2 Litera d des Finanzhaushalts- und 
 kommentieren. Entsprechende Mehrausgaben auf Einzelkrediten sind
 dem Finanzdepartement vorgängig mit entsprechendem Formular mitzuteilen.
 
-1) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft ge-
+1) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getre-
 
-treten.
+ten.
 2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 5) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverord-
 
 nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053;
 am 1. April 2007 in Kraft getreten.
-6) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
-getreten.
+6) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getreten
 7) BR 710.100
-1.01.2010
+1.01.2011
 
 9
 
@@ -560,24 +559,24 @@ Im Sinne von Artikel 23 Absatz 2 Litera i des Finanzhaushalts- und Finanzaufsich
 zwischen ihren Globalbudgets vornehmen. Wesentliche Umlagerungen
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 3) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverord-
 
 nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1053;
-am 1. April 2007 in Kraft getreten.
+am 1. April 2007 in Kraft getreten
 4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 5) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 6) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 7) BR 710.100
 
 10
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -625,13 +624,13 @@ Sofern eine künftige Teuerung zu berücksichtigen ist, ist der Verpflichtungskr
 Der mutmassliche zeitliche Anfall der Kosten ist im Antrag anzugeben.
 6
 In der Verwaltungsrechnung ist pro Verpflichtungskredit nach Möglichkeit ein separates Konto zu führen.
-1) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+1) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
+170.340; am 1. Januar 2009 in Kraft getreten
 3) BR 710.100
-1.01.2010
+1.01.2011
 
 11
 
@@ -681,15 +680,15 @@ Volksabstimmung, die beschlossenen Zusatzkreditbegehren zur Genehmigung an den G
 1) Fassung gemäss RB vom 18. April 2006; rückwirkend auf
 
 den 31. Dezember
-2005 in Kraft gesetzt.
+2005 in Kraft gesetzt
 2) Einfügung gemäss RB vom 18. April 2006; rückwirkend auf den 31. Dezember
-2005 in Kraft gesetzt.
+2005 in Kraft gesetzt
 3) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
 am 1. April 2007 in Kraft getreten.
 
 12
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -730,12 +729,12 @@ Grossen Rat;
 
 nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
 am 1. April 2007 in Kraft getreten.
-2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getreten.
+2) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getreten
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 4) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054;
 am 1. April 2007 in Kraft getreten.
-1.01.2010
+1.01.2011
 
 13
 
@@ -781,15 +780,15 @@ Es werden in der Regel Pauschalgebühren erhoben. Besondere Leistungen und Ausla
 Alle Leistungsentgelte sind periodisch aufgrund einer Kostenberechnung
 zu überprüfen und regelmässig der Kostenentwicklung anzupassen.
 
-1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+1) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 3) Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 14
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 Art. 39 1)
@@ -830,15 +829,15 @@ Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbei
 
 1) Fassung gemäss Art. 18, Ziff. 5 der Verordnung über die Kosten in Verwaltungs-
 
-verfahren vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+verfahren vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 3) BR 710.100
 4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
-1.01.2010
+in Kraft gesetzt
+1.01.2011
 
 15
 
@@ -903,19 +902,19 @@ sowie für die Behandlung sämtlicher Schadensfälle der kantonalen Verwaltung u
 
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 2) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
+170.340; am 1. Januar 2009 in Kraft getreten
 3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 4) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 5) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 16
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
@@ -957,17 +956,17 @@ Dem Kantons- und dem Verwaltungsgericht obliegen die Aufgaben gemäss Artikel 50
 
 1) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
+in Kraft gesetzt
 2) Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
 
 von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
+170.340; am 1. Januar 2009 in Kraft getreten
 3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 4) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
-getreten.
+getreten
 5) Einfügung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA
 1054; am 1. April 2007 in Kraft getreten.
-1.01.2010
+1.01.2011
 
 17
 
@@ -975,6 +974,8 @@ getreten.
 
 Departemente,
 Standeskanzlei
+
+NFAProgrammvereinbarungen
 
 Dienststellen
 
@@ -989,6 +990,11 @@ Die Standeskanzlei und die Finanzkontrolle sind kreditmässig den Departementen 
 Die Aufsichtskommission über Rechtsanwälte und die Notariatskommission fallen kreditmässig in den Zuständigkeitsbereich des Departementes für Justiz, Sicherheit und Gesundheit.
 4
 ...
+Art. 49a 4)
+Die Departemente können in ihrem Aufgabenbereich im Einvernehmen
+mit dem Departement für Finanzen und Gemeinden Änderungen an laufenden Programmvereinbarungen mit dem Bund genehmigen, sofern diese
+Änderungen vorwiegend technischer Natur sind sowie haushaltsneutral im
+Rahmen des Budgets und Finanzplanes vollzogen werden können.
 Art. 50
 Die Dienststellen:
 a) kontrollieren laufend die Beanspruchung der bewilligten Budget- und
@@ -998,41 +1004,39 @@ c) sorgen für ein zweckmässiges internes Kontrollsystem;
 d) führen über die zugesicherten Beiträge und die bestehenden Eventualverpflichtungen Kontrolle;
 e) führen ein Inventar über bedeutende Vermögenswerte;
 f) machen die finanziellen Ansprüche gegenüber Dritten geltend;
-g) ... 4)
-
-VII.
-Delegation von
-Ausgabenkom
-petenzen
-
-Ausgaben- und Einnahmenkompetenzen
-
-Art. 51
-1
-Die Ausgabenkompetenz beinhaltet das Recht, bewilligte Budgetkedite
-zu verwenden. Sie steht der Regierung zu, soweit sie nicht delegiert ist.
-
+g) ... 5)
 1) Fassung und neue Nummerierung der Absätze 2 und 3 sowie Aufhebung von
 
 Absatz 4 gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA
 1054; am 1. April 2007 in Kraft getreten.
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 3) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-4) Aufgehoben gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar
-2008 in Kraft gesetzt.
+4) Einfügung gemäss RB vom 23. November 2010; am 1. Dezember 2010 in Kraft
+getreten
+5) Aufgehoben gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar
+2008 in Kraft gesetzt
 
 18
 
-1.01.2010
+1.01.2011
 
 Finanzhaushaltsverordnung (FHVO)
 
+VII.
+
 710.110
 
+Ausgaben- und Einnahmenkompetenzen
+
+Art. 51
+1
+Die Ausgabenkompetenz beinhaltet das Recht, bewilligte Budgetkedite Delegation von
+Ausgabenkom
+zu verwenden. Sie steht der Regierung zu, soweit sie nicht delegiert ist.
+petenzen
 2 1)
 Die Departemente beschliessen einmalige Ausgaben (Verpflichtungen
-
 oder Auszahlungen) bis 300 000 Franken pro Einheit. Sie können wiederkehrende Verpflichtungen bis zu 100 000 Franken pro Einheit und Jahr
 eingehen. Ausgaben zur Schadenabwehr können die Departemente ohne
 betragliche Limiten beschliessen.
@@ -1056,41 +1060,36 @@ c) 3)den Abschluss von Pacht-, Miet-, Leasing- und für den Kanton
 kostenwirksame Versicherungsverträge;
 d) die Führung von Prozessen und den Abschluss von Vergleichen;
 e) die Gewährung und Kündigung von Darlehen des Verwaltungsvermögens;
-f) 4)den Erwerb von Beteiligungen im Verwaltungsvermögen sowie das
-Eingehen von Eventualverbindlichkeiten.
-2
-… 5)
 
 1) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
+170.340; am 1. Januar 2009 in Kraft getreten
 2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-in Kraft gesetzt.
+in Kraft gesetzt
 3) Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-4) Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
-von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-5) Aufgehoben gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
-von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2010
+170.340; am 1. Januar 2009 in Kraft getreten
+1.01.2011
 
 19
 
 710.110
 
 Finanzhaushaltsverordnung (FHVO)
+1)den Erwerb von Beteiligungen im Verwaltungsvermögen sowie das
+Eingehen von Eventualverbindlichkeiten.
 
+f)
+2
 3
 
 Verkauf von
 Sachgütern und
 Vermietungen
 
-… 1)
+… 2)
+… 3)
 
 Art. 53
 Die Kompetenzen für den Verkauf von vollständig abgeschriebenen
@@ -1107,7 +1106,7 @@ Einnahmenverzichte
 
 1
 
-von Artikel 9 Absatz 1 des Finanzhaushalts- und Finanzaufsichtsgesetzes 3).
+von Artikel 9 Absatz 1 des Finanzhaushalts- und Finanzaufsichtsgesetzes 5).
 2
 Auf die Einforderung von Guthaben darf nur ganz oder teilweise
 verzichtet werden, wenn:
@@ -1124,50 +1123,54 @@ von Forderungen
 
 54
 
-2)Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne
+4)Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne
 
 1
 
 55
 
-4)Wenn die Eintreibung einer Schuld aufgrund vorliegender Unterlagen
+6)Wenn die Eintreibung einer Schuld aufgrund vorliegender Unterlagen
 
 im Voraus aussichtslos erscheint, kann der Ausstand administrativ abgeschrieben werden.
-2
+1) Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
+
+von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
+170.340; am 1. Januar 2009 in Kraft getreten
+2) Aufgehoben gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung
+von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
+170.340; am 1. Januar 2009 in Kraft getreten.
+3) Aufgehoben gemäss RB vom 1. September 2009; am 1. September 2009 in
+Kraft getreten
+4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+in Kraft gesetzt
+5) BR 710.100
+6) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+in Kraft gesetzt
+
+20
+
+1.01.2011
+
+Finanzhaushaltsverordnung (FHVO)
+
+710.110
+
 Nach Möglichkeit ist ein Verlustschein zu erwirken.
-3
 Für die Abschreibungen aufgrund von Verlustscheinen sind die mit dem
 Inkasso betrauten Dienststellen zuständig.
 4
 Über die übrigen Abschreibungen entscheiden im Einzelfall:
 a) bis 5 000 Franken die mit dem Inkasso betraute Dienststelle;
-b) 5)in den übrigen Fällen das Departement für Finanzen und Gemeinden.
-1) Aufgehoben gemäss RB vom 1. September 2009; am 1. September 2009 in
-
-Kraft getreten.
-2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-
-in Kraft gesetzt.
-3) BR 710.100
-4) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
-
-in Kraft gesetzt.
-5) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-
-20
-
-1.01.2010
-
-Finanzhaushaltsverordnung (FHVO)
+b) 1)in den übrigen Fällen das Departement für Finanzen und Gemeinden.
+2
+3
 
 Art.
 1
 
-710.110
-
 56
 
-1)Die Departemente können in erster Linie die jeweiligen Dienststellen- Ausgabenbe-
+2)Die Departemente können in erster Linie die jeweiligen Dienststellen- Ausgabenbe-
 
 leitenden und Stellvertretungen für ihren Fachbereich als ausgabenberech- rechtigte
 Personen
@@ -1177,13 +1180,13 @@ Mitarbeitenden gewährt werden.
 Falls die Ausgabenkompetenz durch eine übergeordnete Instanz in besonderer Form (Regierungsbeschluss, Departementsverfügung) delegiert
 wurde, können die ausgabenberechtigten Personen der zuständigen
 Dienststelle sämtliche entsprechenden Zahlungen auslösen.
-3 2)
+3 3)
 Die Departementsvorstehenden sowie die Departementssekretärinnen
 und Departementssekretäre, die Gerichtspräsidien und deren Stellvertretungen sowie die Kanzleidirektion sind auch für alle ihnen unterstellten
 Dienststellen und Fachbereiche ausgabenberechtigt.
 4
 Wer durch eine Ausgabe begünstigt wird oder die entsprechende Leistung alleine bestellt hat, ist für diesen Fall nicht ausgabenberechtigt.
-5 3)
+5 4)
 Der Name und die Funktion der ausgabenberechtigten Personen sind
 der Finanzverwaltung unter Beilage der Unterschriftenmuster bekannt zu
 geben.
@@ -1196,34 +1199,32 @@ und
 die entsprechenden Belege von den Dienststellen vorschriftsgemäss über- Buchungen
 Zahlungen
 prüft, kontiert, visiert und wenn die Ausgaben von den zuständigen ausgabenberechtigten Instanzen bewilligt worden sind.
-2
-Jeder Ausgabenbeleg muss neben der Bestätigung der materiellen und
-rechnerischen Richtigkeit die Unterschrift einer ausgabenberechtigten
-Person tragen.
-3 4)
-Einnahmenbelege bedürfen der Unterschrift einer ausgabenberechtigten Person. In besonderen Fällen kann der Dienststellenleitende diese Unterschriftenberechtigung schriftlich delegieren. Entsprechende Unterschriftenmuster sind der Finanzverwaltung zuzustellen.
-1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft ge-treten.
-2) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
+1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft ge-treten.
+3) Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008
 
-in Kraft gesetzt.
-3) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft ge-
+in Kraft gesetzt
+4) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft getre-
 
-treten.
-4) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
-
-getreten.
-1.01.2010
+ten
+1.01.2011
 
 21
 
 710.110
 
+Finanzhaushaltsverordnung (FHVO)
+Jeder Ausgabenbeleg muss neben der Bestätigung der materiellen und
+rechnerischen Richtigkeit die Unterschrift einer ausgabenberechtigten
+Person tragen.
+3 1)
+Einnahmenbelege bedürfen der Unterschrift einer ausgabenberechtigten Person. In besonderen Fällen kann der Dienststellenleitende diese Unterschriftenberechtigung schriftlich delegieren. Entsprechende Unterschriftenmuster sind der Finanzverwaltung zuzustellen.
+2
+
 Vorschuss- und
 Teilzahlungen
 
 Aufbewahrungspflicht
-
-Finanzhaushaltsverordnung (FHVO)
 
 Art. 58
 1
@@ -1246,16 +1247,19 @@ In-Kraft-Treten
 Schlussbestimmungen
 
 Art. 60
-Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestimmungen zum Finanzhaushaltsgesetz vom 8. Dezember 1998 1) aufgehoben.
-Art. 60a 2)
+Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestimmungen zum Finanzhaushaltsgesetz vom 8. Dezember 1998 2) aufgehoben.
+Art. 60a 3)
 Die wirkungsorientierte Verwaltungsführung wird in Etappen eingeführt.
 Bis zur Umstellung bleibt für die betroffenen Dienststellen die Verordnung zum Finanzhaushaltsgesetz vom 14. Dezember 2004 in Kraft. Wirksam sind hingegen Revisionen, die unabhängig von der wirkungsorientierten Verwaltungsführung vorgenommen werden.
 Art. 61
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-1) AGS 1998, 4409 und Änderungen gemäss Register AGS
-2) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+1) Fassung gemäss RB vom 1. September 2009; am 1. September 2009 in Kraft
+
+getreten
+2) AGS 1998, 4409 und Änderungen gemäss Register AGS
+3) Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten
 
 22
 
-1.01.2010
+1.01.2011
