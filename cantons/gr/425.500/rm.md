@@ -1,211 +1,307 @@
 ---
 jurisdiction: "GR"
 number: "425.500"
-title: "Benützungs- und Gebührenverordnung für die kantonalen Turn- und Sportanlagen Sand der Bündner Kantonsschule"
+title: "Benützungs- und Gebührenverordnung für die Bündner Kantonsschule"
 lang: "rm"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/47090/rm"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/47103/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8855"
 format: "pdf"
 ---
 
 425.500
 
-Ordinaziun davart il diever e las taxas dals
-stabiliments chantunals da gimnastica e sport Sand
-da la scola chantunala grischuna (ODT Sand)
-relaschada da la regenza ils 27 d'october 1998
+Ordinaziun davart il diever e las taxas da la scola
+chantunala grischuna (ODT da la scola chantunala
+grischuna)
+dals 16-11-2010 (versiun dals 01-12-2010)
+
+sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 19 da la lescha davart
+las scolas medias dals 7 d'october 19622)
+relaschada da la regenza ils 16 da november 2010
 Art. 1
+Metter a disposiziun a terzas persunas
 1
-Ils stabiliments chantunals da gimnastica e sport Sand pon vegnir mess a Metter a
-a
-disposiziun da la scola chantunala oravant tut a scolas, uniuns da disposiziun
-terzas persunas
-gimnastica e da sport sco er ad organisaturas ed organisaturs da curs e da
-concurrenzas, sch'els na vegnan betg duvrads da la scola chantunala.
-2
-La direcziun da la scola fixescha las premissas per metter a disposiziun
-ils stabiliments e regla las modalitads da permissiun.
+La direcziun da la scola po metter a disposiziun las localitads sco er ils stabiliments
+da gimnastica e da sport Sand da la scola chantunala grischuna (stabiliments da
+scola) cunter ina indemnisaziun a terzas persunas, en spezial a scolas, ad uniuns da
+gimnastica e da sport sco er ad organisaturas ed ad organisaturs da curs e da
+cumpetiziuns, uschenavant ch'ils stabiliments da scola na vegnan betg duvrads da la
+scola chantunala per l'instrucziun.
 Art. 2
-La surveglianza da l'utilisaziun dals stabiliments è chaussa da la persuna Surveglianza
-che maina la gestiun e da las pedellas u dals pedels.
+Surveglianza, reglament da manaschi
+1
+La surveglianza dal diever dals stabiliments da scola è chaussa da la direcziun da la
+scola. Ella po surdar la surveglianza a collavuraturas ed a collavuraturs u a terzas
+persunas.
+2
+La direcziun da la scola relascha in reglament da manaschi. En quel vegnan fixadas
+las prescripziuns per duvrar ils stabiliments da scola, las uras d'avertura e da
+manaschi sco er las cumpetenzas per emetter las permissiuns d'utilisaziun inclusiv
+in'eventuala permissiun per manar in manaschi da restauraziun entaifer ils
+stabiliments da scola.
+
+1)
+2)
+
+DG 110.100
+DG 425.000
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+425.500
 Art. 3
-1
-La direcziun da la scola relascha las prescripziuns d'utilisaziun e regla Prescripziuns
-d'utilisaziun, uras
-las uras d'avertura e da manaschi dals stabiliments.
-d'avertura
-2
-Ella regla las cundiziuns d'engaschament da las persunas ch'èn
-responsablas per il mantegniment dals stabiliments, e quai suenter avair
-consultà l'uffizi da persunal e d'organisaziun.
-Art. 4
-Per pudair manar in'ustaria en cas d'occurrenzas sto vegnir dumandà en Manar in'ustaria
-scrit e cun la dumonda d'utilisaziun il consentiment da la persuna che
-maina la gestiun.
-Art. 5
-1
-Persunas d'instrucziun da gimnastica e persunas che mainan in trenament Prevenziun
-han da procurar per la segirezza en ils stabiliments ch'èn vegnids d'accidents
-attribuids ad ellas.
-2
-Ina stanza da sanitad stat a disposiziun en la halla d'entrada davant il
-bogn. L'organisaziun d'in servetsch da sanitad è chaussa da las persunas
-che han il dretg d'utilisar ils stabiliments.
-3
-La direcziun da la scola ordinescha mesiras per la prevenziun d'accidents
-en las prescripziuns d'utilisaziun.
-
-1-7-2008
-
-1
-
-425.500
-
 Responsabladad
-
-Retratga da la
-permissiun
-d'utilisaziun
-
-Taxas
-d'utilisaziun
-1. en cas d'ina
-utilisaziun per
-onn da scola
-
-2. en cas d'ina
-utilisaziun
-occasiunala
-
+1
+Uschenavant che quai è legalmain permess refusa il chantun mintga
+responsabladad, cur ch'ils stabiliments da scola vegnan surlaschads a locatarias ed a
+locataris per l'utilisaziun.
 2
-
-O davart il diever e las taxas dals stabiliments da gimnastica e sport Sand
-
+Las locatarias ed ils locataris stattan buns per tut ils donns che vegnan chaschunads
+dad ellas e dad els ubain da terzas persunas che sa trategnan cun lur consentiment en
+il stabiliment da scola.
+Art. 4
+Retratga da la permissiun d'utilisaziun
+1
+En cas da cuntravenziuns cunter las prescripziuns d'utilisaziun sco er en cas che las
+ordinaziuns e las instrucziuns da las persunas ch'èn incumbensadas cun la
+surveglianza na vegnan betg observadas po la direcziun da la scola retrair la
+permissiun d'utilisaziun.
+Art. 5
+Taxas d'utilisaziun
+1
+Per surlaschar ils stabiliments da scola per l'utilisaziun valan las taxas d'utilisaziun
+che vegnan numnadas en l'agiunta. Questas tariffas correspundan al stadi da l'index
+naziunal dals pretschs da consum da 103.2 puncts (index da basa dal december
+2005).
+2
+Sche l'index naziunal dals pretschs da consum s'augmenta per 10 puncts, vegnan
+las taxas d'utilisaziun auzadas correspundentamain.
 Art. 6
+Taxas d'utilisaziun reducidas
 1
-Dal chantun vegn refusada mintga responsabladad – uschenavant che
-quai è legalmain permess – en cas d'ina utilisaziun dals stabiliments da
-sport Sand tras terzas persunas.
-2
-Scolas, uniuns sco er autras organisaturas ed auters organisaturs èn
-responsabels er per donns che vegnan chaschunads da sportistas e da
-sportists, da funcziunarias e da funcziunaris sco er d'aspectaturas e
-d'aspectaturs.
+Sch'ils stabiliments da scola vegnan surlaschads a scolas dal chantun, a scolas
+professiunalas, ad atgnas uniuns da la scola, a curs da perfecziunament da G+S u a
+curs da manadras e da manaders da G+S sco er per il sport da persunas cun
+impediments, vegnan incassadas taxas d'utilisaziun en l'autezza da 75 pertschient da
+las taxas d'utilisaziun ordinarias.
 Art. 7
-Cuntravenziuns cunter las prescripziuns d'utilisaziun sco er l'inobservanza
-d'ordinaziuns e d'instrucziuns da las persunas ch'èn incumbensadas cun la
-surveglianza pon avair per consequenza la retratga da la permissiun tras la
-persuna che maina la gestiun.
+Cundiziuns d'annullaziun
+1
+Annullaziuns da la reservaziun ston vegnir communitgadas en scrit al post
+cumpetent.
+2
+Sch'ina annullaziun vegn fatga pli tard che 24 uras avant il termin fixà da
+l'occurrenza, sto vegnir pajada ina indemnisaziun en l'autezza da la taxa d'utilisaziun
+cumplaina.
+3
+Sch'ina annullaziun da la reservaziun vegn fatga pli tard che 3 emnas avant il
+termin fixà da l'occurrenza, sto vegnir pajada ina indemnisaziun en l'autezza da la
+mesadad da la taxa d'utilisaziun cumplaina.
+4
+En ils auters cas d'annullaziun vegn messa a quint ina taxa d'elavuraziun da 20
+pertschient da l'autezza da la taxa d'utilisaziun, almain dentant 20 francs.
+
+2
+
+425.500
 Art. 8
-Per metter a disposiziun ils stabiliments da sport per l'utilisaziun vegnan
-incassadas las suandantas taxas (senza TPV) per onn da scola e lecziun
-dubla:
-1. per ina halla u per in stabiliment da sport al liber 280.– francs.
-2. per in local da trenament da forza u per ina stanza da teoria 180.–
-francs.
-3. per il bogn 960.– francs.
+Execuziun
+1
+L'uffizi per la furmaziun media-superiura regla l'execuziun.
 Art. 9
+Entrada en vigur, aboliziun dal dretg vertent
 1
-Per metter a disposiziun ils stabiliments da sport per l'utilisaziun vegnan
-incassadas las suandantas taxas (senza (TPV) per in quart di a 2 uras e per
-in mez di a 5 uras:
-1. per permissiuns durant la fin d'emna:
-a) per halla u stabiliment da sport al liber fr. 40.–per mintga quart di;
-fr. 60.–per mintga mez di;
-b) per local da trenament da forza u per
-stanza da teoria
-fr. 15.–per mintga quart di;
-fr. 20.–per mintga mez di;
-c) per il bogn
-fr. 80.–per mintga quart di;
-fr. 150.–per mintga mez di.
-2. per permissiuns durant las vacanzas da stad:
-a) per halla u stabiliment da sport al liber fr. 30.–per mintga quart di;
-fr. 40.–per mintga mez di;
-b) per local da trenament da forza u per
-stanza da teoria
-fr. 10.–per mintga mez di;
-c) per il bogn
-fr. 70.–per mintga quart di;
-fr. 120.–per mintga mez di.
-
-1-7-2008
-
-O davart il diever e las taxas dals stabiliments da gimnastica e sport Sand
-
-425.500
-
-En cas d'in surpassament dal temp d'utilisaziun vegn messa a quint per
-mintga ura cumenzada la suandanta tariffa per ura:
-1. per ina halla u per in stabiliment da sport al liber
-fr. 20.–.
-2. per in local da trenament da forza u per ina stanza da
-teoria
-fr. 10.–.
-3. per il bogn
-fr. 40.–.
+Questa ordinaziun entra en vigur il 1. da december 2010.
 2
+Per quest termin vegn abolida l'ordinaziun davart il diever e las taxas dals
+stabiliments chantunals da gimnastica e sport Sand da la scola chantunala grischuna
+dals 27 d'october 19981).
 
-Art. 10
-1
-Per utilisar in letg cun pussaivladad da sa lavar ston vegnir pajads 6 Metter a
-disposiziun in
-francs per notg.
-letg
-2
-Per il nettegiament vegnan mess a quint 20 fin 100 francs tut tenor la
-lavur.
-Art. 11
-Sche l'index naziunal dals pretschs da consum s'augmenta per 10 Adattaziun a la
-pertschient, vegnan las taxas d'utilisaziun dauzadas correspundentamain. chareschia
-Art. 12
-Sch'ils stabiliments da sport vegnan mess a disposiziun a scolas dal Excepziuns
-chantun, a scolas da la citad, a scolas professiunalas, ad uniuns scolasticas
-da sport, a curs (curs da perfecziunament J+S, curs da manaders J+S e
-curs da persunas d'instrucziun) sco er per occurrenzas cun ina finamira
-sociala (sport per persunas impedidas, nudar per persunas impedidas
-e.u.v.) vegnan incassadas taxas d'utilisaziun en l'autezza da 75 pertschient
-da las taxas d'utilisaziun ordinarias.
-Art. 13
-1
-Annullaziuns da las reservaziuns ston vegnir drizzadas en scrit al Cundiziuns
-d'annullaziun
-manader da gestiun.
-2
-Sch'ina annullaziun vegn inoltrada pli tard che 24 uras avant il termin
-fixà da l'occurrenza, sto vegnir pajada ina indemnisaziun en l'autezza da la
-taxa d'utilisaziun cumplaina.
-3
-Sch'ina annullaziun vegn inoltrada pli tard che trais emnas avant il
-termin fixà da l'occurrenza, correspunda l'autezza da l'indemnisaziun che
-sto vegnir pajada a la mesadad da la taxa d'utilisaziun.
-4
-En auters cas d'ina annullaziun vegn messa a quint ina taxa d'elavuraziun
-da maximalmain 20 pertschient da l'autezza da la taxa d'utilisaziun.
-Art. 14
-1
-Entrada en vigur,
-Questa ordinaziun entra retroactivamain en vigur il 1. d'avust 1998.
-aboliziun dal
-2
-Per quest termin vegnan abolidas l'ordinaziun davart il diever dals dretg vertent
-stabiliments chantunals da gimnastica e sport Sand da la scola chantunala
+1)
 
-1-7-2008
+CUL 1998, 4193
 
 3
 
 425.500
 
-O davart il diever e las taxas dals stabiliments da gimnastica e sport Sand
-grischuna dal 1. da zercladur 1993 1) e las prescripziuns d'utilisaziun dals
-stabiliments chantunals da gimnastica e sport Sand da la scola chantunala
-grischuna dals 17 d'avust 1993 2).
-
-1) CUL 1993, 2741
-2) CUL 1993, 2823
+Tabella da las modificaziuns - tenor conclus
+Conclus
+16-11-2010
 
 4
 
-1-7-2008
+Entrada en vigur
+01-12-2010
+
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+425.500
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+Conclus
+16-11-2010
+
+Entrada en vigur
+01-12-2010
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+5
+
+425.500-A1
+
+Agiunta 1: art. 5
+(versiun dals 01-12-2010)
+
+Taxas (100%) en francs exclusiv TPV
+
+aula Halde
+sala 1 u 2
+halla da gimnastica
+veglia
+(duvrada sco aula)
+aula Halde
+sala 1 u 2
+aula Plessur
+stanza da scola, da
+musica e da sesidas
+laboratori/stanza da
+computers/lavuratori da
+la furmaziun creativa
+sala da musica
+Plessur, plaun sur
+cella da clavazin
+stabiliment da sport
+Sand, sala da gimnastica
+implant exteriur
+stabiliment da sport
+Sand, local da trenament da forza
+local da teoria
+bogn cuvert
+
+1 ura
+
+fin 2.5
+uras
+
+per bloc
+da 5
+uras
+
+1 di
+
+1 di &
+saira
+
+23
+
+44
+
+80
+
+130
+
+200
+
+45
+
+86
+
+155
+
+260
+
+390
+
+23
+
+44
+
+80
+
+130
+
+200
+
+35
+
+67
+
+120
+
+200
+
+300
+
+35
+
+67
+
+120
+
+200
+
+300
+
+12
+
+23
+
+40
+
+70
+
+23
+
+44
+
+80
+
+130
+
+12
+
+23
+
+40
+
+70
+
+200
+
+50
+
+95
+
+170
+
+290
+
+1060
+
+200
+
+per onn
+da scola
+
+310
+
+1
