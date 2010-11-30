@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/43910/it"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/43911/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ allontanamento e di respingimento, rinvii coatti, nonché misure coercitive.
 3) RS 142.20
 4) pagina 593
 
-1.1.2010
+1.1.2011
 
 1
 
@@ -92,9 +92,9 @@ Art. 6
 1
 Gli stranieri devono notificare l'arrivo e la partenza presso l'autorità
 competente del loro luogo di residenza.
-2
+2 1)
 Un cambiamento di indirizzo all'interno del luogo di residenza deve
-essere notificato all'autorità competente entro otto giorni.
+essere notificato all'autorità competente entro 14 giorni.
 
 Rimborso
 
@@ -113,8 +113,6 @@ informazioni,
 diritto di prendere
 visione degli atti
 
-2
-
 8
 
 Le autorità competenti possono obbligare gli stranieri a sottoporsi a una
@@ -131,18 +129,25 @@ Tutte le autorità cantonali e comunali, nonché i datori di lavoro sono
 tenuti, su richiesta, a fornire informazioni ai servizi competenti e a
 concedere loro visione degli atti in relazione a procedure in materia di
 diritto degli stranieri e di asilo.
-2
-Il Governo stabilisce quali informazioni e atti di autorità comunali e
-cantonali devono venire comunicate rispettivamente trasmessi
-spontaneamente ai servizi competenti.
 
-1.1.2010
+1) Testo giusta art. 40 n. 2 LI alle LAVS/LAI, CSC 544.000; entrata in vigore il 1°
+
+dicembre 2010
+
+2
+
+1.1.2011
 
 LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
 
-III.
-
 618.100
+
+Il Governo stabilisce quali informazioni e atti di autorità comunali e
+cantonali devono venire comunicate rispettivamente trasmessi
+spontaneamente ai servizi competenti.
+2
+
+III.
 
 Integrazione
 
@@ -190,24 +195,24 @@ legalmente e a lungo termine in Svizzera.
 La partecipazione ai costi da parte del comune ammonta al 50 percento
 del contributo cantonale e si conforma al numero di abitanti della
 popolazione residente permanente.
-3
-Contributi finanziari a progetti e misure d'integrazione vengono concessi
-di regola soltanto in presenza di un'adeguata partecipazione finanziaria di
-terzi.
-4
-I partecipanti a progetti e misure d'integrazione promossi dallo Stato
-devono di regola fornire un contributo adeguato alle spese.
 
-1.1.2010
+1.1.2011
 
 3
 
 618.100
 
 LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
+Contributi finanziari a progetti e misure d'integrazione vengono concessi
+di regola soltanto in presenza di un'adeguata partecipazione finanziaria di
+terzi.
+4
+I partecipanti a progetti e misure d'integrazione promossi dallo Stato
+devono di regola fornire un contributo adeguato alle spese.
+5
 Il Cantone e i comuni possono stipulare tra loro o con terzi accordi di
 prestazioni per l'attuazione di progetti o misure d'integrazione.
-5
+3
 
 Somma forfetaria
 a favore
@@ -251,11 +256,6 @@ IV.
 Condizioni
 mutate
 
-Udienza per
-l'esame della
-carcerazione
-1. Traduzione
-
 4
 
 Misure coercitive nel diritto sugli stranieri
@@ -265,17 +265,20 @@ Il servizio competente annulla, d'ufficio o su richiesta dello straniero, le
 misure coercitive oppure le adegua alle mutate condizioni se i presupposti
 per disporre una misura privativa o limitativa della libertà mutano o
 vengono meno.
-Art. 18
-Se necessario, l'autorità giudiziaria convoca un interprete affinché
-l'udienza possa essere tradotta in una lingua nota allo straniero
-incarcerato.
 
-1.1.2010
+1.1.2011
 
 LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
 
 618.100
 
+Art. 18
+Se necessario, l'autorità giudiziaria convoca un interprete affinché Udienza per
+della
+l'udienza possa essere tradotta in una lingua nota allo straniero l'esame
+carcerazione
+incarcerato.
+1. Traduzione
 Art. 19
 1
 Lo straniero incarcerato ha diritto di ricorrere a un patrocinatore legale 2. Patrocinatore
@@ -326,20 +329,15 @@ collaborare e a lasciare la Svizzera, il servizio competente presenta carcerazio
 cautelativa
 all'autorità giudiziaria, cinque giorni lavorativi prima della scadenza della
 carcerazione, una domanda di proroga della carcerazione.
-Art. 24
-1
-Le domande di scarcerazione devono essere presentate al servizio Domanda di
-competente. Quest'ultimo trasmette la domanda e la propria presa di scarcerazione
-posizione all'autorità giudiziaria entro tre giorni lavorativi.
-2
-Per la procedura si applicano per analogia gli articoli da 18 a 21 della
-presente legge.
 
-1.1.2010
+1.1.2011
 
 5
 
 618.100
+
+Domanda di
+scarcerazione
 
 Regime
 disciplinare
@@ -349,10 +347,16 @@ partenza e
 dell'esecuzione,
 aiuto al ritorno
 
-Procedura
-
 LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
 
+Art. 24
+1
+Le domande di scarcerazione devono essere presentate al servizio
+competente. Quest'ultimo trasmette la domanda e la propria presa di
+posizione all'autorità giudiziaria entro tre giorni lavorativi.
+2
+Per la procedura si applicano per analogia gli articoli da 18 a 21 della
+presente legge.
 Art. 25
 1
 Infrazioni dello straniero incarcerato al regolamento del carcere e contro
@@ -387,6 +391,14 @@ Non vi è un diritto alla concessione dell'aiuto cantonale al ritorno. Nel
 processo decisionale, allo straniero non spetta qualità di parte.
 1
 
+1) RS 142.31
+
+6
+
+1.1.2011
+
+LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
+
 V.
 
 Rimedi legali
@@ -395,22 +407,12 @@ Rimedi legali
 
 GIUSTIZIA AMMINISTRATIVA
 
-Art. 27
-Per quanto la presente legge non preveda prescrizioni particolari, si
-applicano per analogia le disposizioni della legge sulla giustizia
-amministrativa 2).
-
-1) RS 142.31
-2) CSC 370.100
-
-6
-
-1.1.2010
-
-LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
-
 618.100
 
+Art. 27
+Per quanto la presente legge non preveda prescrizioni particolari, si Procedura
+applicano per analogia le disposizioni della legge sulla giustizia
+amministrativa 1).
 Art. 28
 1
 Contro la disposizione dell'obbligo di notificazione, nonché contro Rimedi giuridici,
@@ -434,7 +436,7 @@ denuncia penale, se nell'esecuzione della legislazione sugli stranieri e denunci
 sull'asilo vengono a conoscenza di infrazioni contro prescrizioni della
 legislazione sugli stranieri e sull'asilo.
 Art. 30
-Infrazioni contro la presente legge e le relative disposizioni esecutive 1) Disposizioni
+Infrazioni contro la presente legge e le relative disposizioni esecutive 2) Disposizioni
 penali
 vengono punite con la multa fino a 2 000 franchi.
 
@@ -446,6 +448,17 @@ Art. 31
 Al momento dell'entrata in vigore della presente legge, i seguenti atti Modifica di atti
 normativi
 normativi sono modificati come segue:
+
+1) CSC 370.100
+2) CSC 618.120
+
+1.1.2011
+
+7
+
+618.100
+
+LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
 
 1. Legge sull'assistenza alle persone nel bisogno (Legge
 cantonale sull'assistenza; CSC 546.250)
@@ -464,15 +477,6 @@ limitate all'aiuto d'urgenza.
 Agli stranieri privi di diritto di soggiorno o che si trovano in Svizzera per
 un soggiorno che non richiede un permesso va garantito unicamente
 l'aiuto d'urgenza.
-1) CSC 618.120
-
-1.1.2010
-
-7
-
-618.100
-
-LA della legislazione federale sugli stranieri e sull'asilo (LAdLSA)
 
 2. Legge sugli assegni maternità (CSC 548.200)
 Art. 1 cpv. 2
@@ -505,4 +509,4 @@ Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
 
 8
 
-1.1.2010
+1.1.2011
