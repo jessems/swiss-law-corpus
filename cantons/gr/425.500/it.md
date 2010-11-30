@@ -1,194 +1,280 @@
 ---
 jurisdiction: "GR"
 number: "425.500"
-title: "Benützungs- und Gebührenverordnung für die kantonalen Turn- und Sportanlagen Sand der Bündner Kantonsschule"
+title: "Benützungs- und Gebührenverordnung für die Bündner Kantonsschule"
 lang: "it"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/47090/it"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/47103/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8855"
 format: "pdf"
 ---
 
 425.500
 
-Ordinanza sull'utilizzazione e sulle tariffe degli
-impianti cantonali Sand per la ginnastica e lo sport
-della Scuola cantonale grigione
-emanata dal Governo il 27 ottobre 1998
+Ordinanza sull'utilizzazione e sulle tariffe per la Scuola
+cantonale grigione
+del 16 novembre 2010 (stato 1 dicembre 2010)
+
+emanata dal Governo il 16 novembre 2010
+visti l'art. 45 della Costituzione cantonale 1) e l'art. 19 della legge sulle scuole medie
+del 7 ottobre 19622)
 Art. 1
+Cessione in uso a terzi
 1
-Gli impianti cantonali Sand per la ginnastica e lo sport possono essere Affidamento a
-messi a disposizione dalla Scuola cantonale in particolare a scuole, società terzi
-ginniche e sportive nonché per l'organizzazione di corsi e gare, per quanto
-non vengano utilizzati dalla Scuola cantonale.
-2
-La direzione della Scuola stabilisce le premesse per l'affidamento e
-disciplina le modalità per l'ottenimento del permesso.
+Dietro compenso, la direzione scolastica può mettere a disposizione di terzi, segnatamente di scuole, associazioni ginniche e sportive, nonché di organizzatori di corsi
+e gare, i locali e gli impianti per la ginnastica e lo sport Sand della Scuola cantonale
+grigione, per quanto la Scuola cantonale non necessiti degli impianti scolastici per le
+attività d'insegnamento.
 Art. 2
-La sorveglianza sull'utilizzazione degli impianti spetta al direttore Sorveglianza
-dell'esercizio e ai custodi.
+Vigilanza, regolamento d'esercizio
+1
+La vigilanza sull'utilizzazione degli impianti scolastici spetta alla direzione scolastica. Essa può incaricare collaboratori o terzi della vigilanza sul posto.
+2
+La direzione scolastica emana un regolamento d'esercizio. In esso figurano le prescrizioni sull'utilizzazione degli impianti scolastici e gli orari di apertura e d'esercizio, nonché vengono stabilite le competenze per il rilascio dei permessi di utilizzazione, inclusa un'eventuale autorizzazione per la gestione di una buvette all'interno
+degli impianti scolastici.
 Art. 3
-1
-La direzione della Scuola emana prescrizione per l'utilizzazione e disci- Prescrizioni per
-l'utilizzazione,
-plina gli orari di apertura e di esercizio degli impianti.
-orari di apertura
-2
-Essa regola, dopo aver ascoltato l'Ufficio del personale e dell'organizzazione, le condizioni di assunzione dei custodi responsabili per gli impianti.
-Art. 4
-Nel caso di manifestazioni, per la gestione di esercizi economici occorre Esercizi
-richiedere il permesso del direttore dell'esercizio tramite domanda d'utiliz- economici
-zazione da inoltrare in forma scritta.
-Art. 5
-1
-Gli insegnanti di ginnastica e gli allenatori devono provvedere alla sicu- Prevenzione degli
-infortuni
-rezza negli impianti loro assegnati.
-2
-Nell'atrio d'ingresso davanti alla piscina è a disposizione un locale sanitario. L'organizzazione di un servizio sanitario spetta agli aventi diritto
-all'utilizzazione.
-3
-La direzione della scuola disciplina nelle prescrizioni per l'utilizzazione
-le misure per la prevenzione degli infortuni.
-
-1
-
-425.500
-
 Responsabilità
+1
+In caso di cessione in uso degli impianti scolastici a conduttori, il Cantone, per
+quanto ammesso dalla legge, declina ogni responsabilità.
+2
+I conduttori rispondono per qualsiasi danno cagionato da essi stessi o da terzi che si
+trovano all'interno dell'impianto scolastico con il loro consenso.
 
-Revoca del
-permesso di
-utilizzazione
+1)
+2)
 
+CSC 110.000
+CSC 425.000
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+425.500
+Art. 4
+Revoca del permesso di utilizzazione
+1
+In caso di infrazione alle prescrizioni di utilizzazione, nonché in caso di inosservanza di disposizioni e direttive delle persone incaricate della vigilanza, la direzione
+scolastica può revocare il permesso di utilizzazione.
+Art. 5
 Tariffe di utilizzazione
-1. In caso di
-affidamento per
-anno scolastico
-
-2. In caso di
-affidamento
-occasionale
-
+1
+Per l'utilizzazione degli impianti scolastici vengono riscosse le tariffe indicate in
+appendice. Queste si basano sullo stato dell'indice nazionale dei prezzi al consumo
+di 103,2 punti, indice base dicembre 2005.
 2
-
-O sull'utilizzazione degli impianti Sand per la ginnastica e lo sport
-
+Se l'indice nazionale dei prezzi al consumo sale di 10 punti, le tariffe di utilizzazione vengono aumentate di conseguenza.
 Art. 6
+Tariffe di utilizzazione ridotte
 1
-Nel caso di utilizzazione degli impianti sportivi Sand ad opera di terzi il
-Cantone declina, per quanto legalmente permesso, ogni responsabilità.
-2
-Scuole, associazioni e altri organizzatori rispondono anche per danni
-causati da quanti esercitano sport, da funzionari o spettatori.
+In caso di cessione in uso a scuole e scuole professionali cantonali, ad associazioni
+proprie della scuola, per corsi di perfezionamento o per monitori G+S, nonché per lo
+sport per disabili, vengono riscosse tariffe di utilizzazione pari al 75 percento delle
+tariffe di utilizzazione ordinarie.
 Art. 7
-Violazioni delle prescrizioni per l'utilizzazione nonché inosservanze di
-disposizioni e istruzioni delle persone incaricate della sorveglianza possono implicare la revoca del permesso da parte del direttore dell'esercizio.
-Art. 8
-Per l'affidamento a fine di utilizzazione degli impianti sportivi vengono
-riscosse, per ogni anno scolastico e doppia ora, le seguenti tariffe di utilizzazione (escl. IVA):
-1. per una palestra o un impianto esterno
-fr. 280.–;
-2. per un locale fitness o un locale teoria
-fr. 180.–;
-3. per la piscina
-fr. 960.–.
-Art. 9
+Condizioni di annullamento
 1
-Per l'affidamento a fine di utilizzazione degli impianti sportivi vengono
-riscosse, per ogni quarto di giornata a 2 ore e per ogni mezza giornata a 5
-ore, le seguenti tariffe di utilizzazione (esci. IVA):
-1. Per permessi durante la fine settimana:
-a) per palestra o impianto esterno
-fr. 40.–
-per ogni quarto di giornata;
-fr. 60.–
-per ogni mezza giornata;
-b) per locale fitness o locale teoria
-fr. 15.–
-per ogni quarto di giornata;
-fr. 20.–
-per ogni mezza giornata;
-c) per la piscina
-fr. 80.–
-per ogni quarto di giornata;
-fr. 150.–
-per ogni mezza giornata.
-2. Per permessi durante le vacanze estive:
-a) per palestra o impianto esterno
-fr. 30.–
-per ogni quarto di giornata;
-fr. 40.–
-per ogni mezza giornata;
-b) per locale fitness o locale teoria
-fr. 10.–
-per ogni mezza giornata;
-c) per la piscina
-fr. 70.–
-per ogni quarto di giornata;
-fr. 120.–
-per ogni mezza giornata.
+Annullamenti di una prenotazione vanno comunicati per iscritto all'ufficio competente.
 2
-Nel caso di superamento della durata di utilizzazione per ogni ora iniziata si fattura la seguente tariffa oraria:
-1. per una palestra o un impianto esterno
-fr.
-20.–;
-2. per un locale fitness o un locale teoria
-fr.
-10.–;
+In caso di annullamento meno di 24 ore prima del termine convenuto per la mani festazione, va versato un indennizzo pari all'intera tariffa di utilizzazione.
+3
+In caso di annullamento della prenotazione meno di tre settimane prima del termine
+convenuto per la manifestazione, va versato un indennizzo pari alla metà della tariffa
+di utilizzazione.
+4
+Negli altri casi di annullamento è fatturata una tassa amministrativa pari al 20 percento della tariffa di utilizzazione, tuttavia però pari almeno a 20 franchi.
+Art. 8
+Esecuzione
+1
+L'Ufficio della formazione medio-superiore disciplina l'esecuzione.
+Art. 9
+Entrata in vigore, abrogazione del diritto previgente
+1
+La presente ordinanza entra in vigore il 1° dicembre 2010.
+2
+Per questa data è abrogata l'ordinanza sull'utilizzazione e sulle tariffe degli impianti
+cantonali Sand per la ginnastica e lo sport della Scuola cantonale grigione del 27 ottobre 19981).
+
+1)
+
+2
+
+AGS 1998, 4193
 
 425.500
 
-O sull'utilizzazione degli impianti Sand per la ginnastica e lo sport
-3.
+Tabella modifiche - Secondo decisione
+Decisione
+16.11.2010
 
-perla piscina
+Entrata in vigore
+01.12.2010
 
-fr.
+Elemento
+atto normativo
 
-40.–.
+Cambiamento
+prima versione
 
-Art. 10
-1
-Per l'utilizzo di un posto per dormire con possibilità di usufruire i servizi Posti per dormire
-igienici devono essere riscossi 6 franchi per notte.
-2
-Per la pulizia si calcolano, a dipendenza del dispendio, da 20 a 100 franchi.
-Art. 11
-Se l'indice nazionale dei prezzi al consumo sale del 10 percento, vengono Adeguamento al
-rincaro
-incrementate di conseguenza le tariffe di utilizzazione.
-Art. 12
-In caso di affidamento a scuole cantonali, scuole cittadine, scuole profes- Eccezioni
-sionali, società sportive scolastiche oppure per l'organizzazione di corsi
-(corsi di perfezionamento G+S, corsi di monitore e di insegnante G+S)
-nonché per manifestazioni con obiettivi sociali (sport per disabili, nuoto
-per disabili ecc.) vengono riscosse tariffe di utilizzazione pari al 75 percento delle tariffe di utilizzazione ordinarie.
-Art. 13
-1
-Gli annullamenti di prenotazioni devono essere indirizzati in forma Condizioni di
-annullamento di
-scritta al direttore dell'esercizio.
-prenotazioni
-2
-Se una disdetta perviene meno di 24 ore prima del termine convenuto per
-la manifestazione, va versato un indennizzo pari all'intera tariffa di utilizzazione.
+Rimando AGS
+-
+
 3
-Se una disdetta perviene meno di tre settimane prima del termine convenuto per la manifestazione, l'indennizzo da versare corrisponde alla
-metà della tariffa di utilizzazione.
+
+425.500
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
 4
-Negli altri casi di disdetta è fatturata una tariffa di elaborazione ammontante al massimo al 20 percento della tariffa di utilizzazione.
-Art. 14
+
+Decisione
+16.11.2010
+
+Entrata in vigore
+01.12.2010
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+425.500-A1
+
+Appendice 1: Art. 5
+(stato 1° dicembre 2010)
+
+Tariffe (100 %) in franchi, IVA esclusa
+
+Aula magna Halde
+Sala 1 o 2
+Vecchia palestra
+(utilizzata quale aula
+magna)
+Aula magna Halde
+Sala 1 e 2
+Aula magna Plessur
+Aula scolastica, di
+musica e sala riunioni
+Laboratorio/
+sala computer / aula
+di arti figurative
+Aula di musica
+Plessur piano superiore
+Locale pianoforte
+Palestra impianto
+sportivo Sand
+Impianto esterno
+Sala fitness impianto
+sportivo Sand
+Aula di teoria
+Piscina
+
+1 ora
+
+Fino a
+2,5 ore
+
+Per
+blocco
+di 5 ore
+
+1 giorno
+
+23
+
+44
+
+80
+
+130
+
+200
+
+45
+
+86
+
+155
+
+260
+
+390
+
+23
+
+44
+
+80
+
+130
+
+200
+
+35
+
+67
+
+120
+
+200
+
+300
+
+35
+
+67
+
+120
+
+200
+
+300
+
+12
+
+23
+
+40
+
+70
+
+23
+
+44
+
+80
+
+130
+
+12
+
+23
+
+40
+
+70
+
+200
+
+50
+
+95
+
+170
+
+290
+
+1060
+
+1 giorno Per anno
+& sera scolastico
+
+200
+
+310
+
 1
-Entrata in vigore,
-La presente ordinanza entra in vigore il 1o agosto 1998.
-abrogazione del
-2
-In questa data sono abrogate l'ordinanza sull'utenza degli impianti canto- diritto finora
-nali Sand per la ginnastica e lo sport della Scuola cantonale grigione del vigente
-1o giugno 1993 e le norme d'uso delle palestre e degli impianti sportivi
-cantonali Sand della Scuola cantonale grigione del 17 agosto 1993 1).
-
-1) CSC 425.510
-
-3
