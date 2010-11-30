@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20100801-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er août 2010)
+du 25 novembre 1998 (Etat le 1er décembre 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2652,25 +2652,28 @@ DFI
 
 Commission d’experts pour l’analyse génétique humaine
 Commission des produits radiopharmaceutiques
-Commission des professions médicales
 
 57
 
 Introduite par l'O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. II al. 1
-de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175). Voir aussi les
-disp. trans. de cette modification, ci-devant.
+de l'O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de cette modification,
+ci-devant. Mise à jour selon le ch. I de l'O du 20 oct. 2010, en vigueur depuis le
+1er déc. 2010 (RO 2010 4961).
 
 43
 
 172.010.1
 
+Organisation de l’administration fédérale
+
 Département
 compétent
 
-Organisation de l’administration fédérale
-
 Commission
 
+DFI
+
+Commission des professions médicales
 Commission fédérale d’experts du secret professionnel
 en matière de recherche médicale
 Commission fédérale de protection contre les radiations
@@ -2680,6 +2683,7 @@ Commission nationale d’éthique dans le domaine
 de la médecine humaine
 Conseil suisse d’accréditation
 Conseil suisse de la science et de la technologie
+
 1.2
 
 Type S2; indemnité journalière: 300 francs
@@ -2730,7 +2734,6 @@ DDPS
 Commission de l’armement
 Commission du service militaire sans arme pour raisons
 de conscience
-Commission fédérale de tir
 
 44
 
@@ -2745,6 +2748,7 @@ Commission
 
 DDPS
 
+Commission fédérale de tir
 Commission fédérale des enquêtes auprès de la jeunesse et des
 recrues
 Commission fédérale du sport
@@ -2790,7 +2794,6 @@ la Convention sur la conservation des espèces
 Commission fédérale pour les expériences sur animaux
 Commission fédérale pour les responsables
 de la formation professionnelle
-
 45
 
 172.010.1
@@ -2819,6 +2822,7 @@ DFF
 Commission de conciliation selon la loi sur l’égalité
 Commission pour l’harmonisation des impôts directs
 de la Confédération, des cantons et des communes
+Organe consultatif en matière de TVA
 
 DFI
 
@@ -2847,7 +2851,6 @@ Commission fédérale des prestations générales et
 des principes
 Commission fédérale du cinéma
 Commission fédérale du design
-Commission fédérale pour l’enfance et la jeunesse
 
 46
 
@@ -2862,6 +2865,7 @@ Commission
 
 DFI
 
+Commission fédérale pour l’enfance et la jeunesse
 Commission fédérale pour la prévention du tabagisme
 Commission fédérale pour les affaires spatiales
 Commission fédérale pour les problèmes liés à l’alcool
