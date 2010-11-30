@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "215.124.1"
 title: "Loi introductive à la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/45613/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/45615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8510"
 format: "pdf"
 ---
@@ -64,7 +64,6 @@ détention d'un diplôme délivré par une école d'agriculture reconnue ou d'un
 certificat fédéral de capacité en agriculture. La détention d'un tel titre n'est pas
 exigée si l'acquéreur potentiel dispose d'une expérience de cinq ans à la tête
 d'une entreprise agricole similaire.
-
 Droit de
 préemption légal
 
@@ -77,7 +76,6 @@ leurs travaux.
 
 Ce droit de préemption sur les immeubles agricoles est soumis à
 autorisation conformément à l'article 6.
-
 Surfaces
 minimales
 
@@ -122,8 +120,9 @@ La commission est composée de cinq membres et de trois suppléants.
 b) nomination
 
 Art. 7 1 Le Gouvernement nomme les membres de la commission et désigne
-son président et son vice-président pour une période de quatre ans; les
-membres et les suppléants de la commission sont rééligibles deux fois.
+son président et son vice-président pour la législature; le mandat des
+membres et des suppléants de la commission est renouvelable deux fois;
+cette limitation ne touche pas le président.14)
 2
 
 La profession, les districts et les forces politiques sont équitablement
@@ -169,17 +168,16 @@ Art. 10 Demeure réservée la compétence du Service de l'économie rurale
 d'autoriser des transactions passées pendant les travaux d'une amélioration
 foncière collective5).
 
+3
+
+215.124.1
+
 3. Procédure
 
 Art. 11 1 La demande d'autorisation ou de décision est adressée à la
 commission par le requérant ou un notaire agissant en son nom. Elle désigne
 l'entreprise ou les immeubles agricoles faisant l'objet de la requête et en
 indique les motifs.
-
-3
-
-215.124.1
-
 2
 
 Lorsque la vente ou le partage de l'entreprise agricole est aussi soumis à
@@ -188,7 +186,6 @@ commission invite l'autorité cantonale à statuer sur la vente ou le partage de
 forêts qui font partie de l'entreprise agricole avant de rendre sa propre
 décision. La commission est liée par la décision de l'autorité cantonale qui fait
 partie intégrante de sa propre décision.
-
 3
 
 Lorsque la décision implique une autorisation ou une décision portant sur
@@ -197,12 +194,10 @@ communique aux parties contractantes, au Service du registre foncier et du
 registre du commerce, au fermier et aux titulaires du droit d'emption, du droit
 de préemption ou du droit à l'attribution, ainsi qu'au Département de
 l'Economie.
-
 4
 
 Dans les autres cas, elle la communique aux parties intéressées et au
 Département de l'Economie.
-
 5
 
 Pour le surplus, la procédure est régie par le Code de procédure
@@ -404,6 +399,9 @@ Texte inséré dans ladite loi
 Nouvelle teneur selon le ch. l de la loi du 16 décembre 2005, en vigueur depuis le
 1er janvier 2006. Nouvelle teneur selon le ch. l de la loi du 18 février 2009, en vigueur
 depuis le 1er mai 2009
+14)
+Nouvelle teneur selon le ch. XVII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 2)
 
 7
