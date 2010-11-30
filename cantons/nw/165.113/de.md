@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.113"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/67821/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/67822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13218"
 format: "pdf"
 ---
@@ -151,33 +151,30 @@ Vor dem Personalgespräch mit der Mitarbeiterin oder dem Mitarbeiter bespricht d
 Gesamtbeurteilung im Hinblick auf die Lohngerechtigkeit mit der indirekt vorgesetzten Person.
 § 10
 
-Berechnung des individuellen Lohnes
+Berechnung der Lohnerhöhungsbeträge für die Ämter 19
 
-1 Der individuelle Lohn wird aufgrund der Position im Leistungslohnband und der Gesamtbeurteilung mittels der
-Lohnentwicklungsmatrix gemäss Anhang 4 berechnet.
-2 Für Mitarbeiterinnen und Mitarbeiter, deren Lohn aufgrund einer aufsteigenden Lohnleitlinie zu berechnen ist, wird
-zusätzlich das Resultat gemäss Abs. 1 mit dem Prozentsatz gemäss Anhang 4 und unter Berücksichtigung des
-Lohnentwicklungsindexes multipliziert. Der Regierungsrat legt fest, in welchem Umfang die beiden Resultate gewichtet
-werden. 12
+1 Für die Festlegung der individuellen Lohnerhöhungen wird je Direktion ein Gesamtbetrag zur Verfügung gestellt.
+2 Das Personalamt berechnet diesen Gesamtbetrag auf der Basis der aktuellen Löhne der einzelnen Mitarbeiterinnen
+und Mitarbeiter mittels Lohnentwicklungsindex.
+3 Der Lohnentwicklungsindex wird aufgrund der Position im Leistungslohnband gemäss der Lohnentwicklungsmatrix in
+Anhang 4 und einem die Lohnleitlinie berücksichtigenden Berechnungsfaktor berechnet.
 
 § 11
 
-Lohnvorschlag
+Lohnfestsetzung 19
 
-1 Das Personalamt berechnet die Lohnvorschläge für das folgende Jahr aufgrund der Bandposition, der
-Gesamtbeurteilung, der Lohnentwicklungsmatrix, der Gewichtung gemäss § 10 Abs. 2 sowie der für die generelle und
-individuelle Lohnentwicklung zur Verfügung stehenden Mittel. 12
-2 Die Monatslöhne werden auf zehn Franken gerundet.
+1 Die Vorgesetzten bestimmen die individuellen Lohnerhöhungen unter Berücksichtigung der Gesamtbeurteilung.
+2 Sie sind an den ihnen zur Verfügung gestellten Gesamtbetrag für die individuellen Lohnerhöhungen gebunden.
+3 Die Monatslöhne werden auf zehn Franken gerundet.
 
 § 12
 
-Lohnfestsetzung
+Mitteilungen 19
 
-1 Die vom Personalamt berechneten Lohnvorschläge werden der für die Lohnfestsetzung zuständigen Instanz gemäss
-Anhang 1 der Personalverordnung 3 schriftlich mitgeteilt. Sie kann diese Lohnvorschläge verändern, ist jedoch an die
-zur Verfügung stehende Lohnsumme gebunden.
-2 Die Lohnliste wird von den zuständigen Instanzen unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
-3 Der individuell festgesetzte Lohn ist der Mitarbeiterin oder dem Mitarbeiter durch die vorgesetzte Person mitzuteilen.
+1 Die direkten Vorgesetzten teilen den Mitarbeiterinnen und Mitarbeitern die individuellen Lohnerhöhungen persönlich
+mit.
+2 Die Lohnlisten werden von den direkten Vorgesetzten unterzeichnet und dem Personalamt zugestellt. Sie gelten als
+Belege für die Lohnauszahlungen.
 
 § 13
 
@@ -190,12 +187,15 @@ IV.
 ZULAGEN
 
 A.
-§ 14
 
 Sozialzulagen
+
+§ 14
+
 Geburtszulage
 
 1 Bei der Geburt eines Kindes wird den Mitarbeiterinnen und Mitarbeitern eine Geburtszulage entrichtet. Sie beträgt Fr.
+
 500.–. 15
 2 Die Arbeitgeberin oder der Arbeitgeber entrichtet je Geburt eine Geburtszulage. Haben beide Elternteile Anspruch
 auf dieselbe Geburtszulage, wird sie anteilsmässig entrichtet. 15
@@ -207,7 +207,6 @@ nächstfolgenden Lohnzahlung.
 Familienzulage 17
 
 1 Mitarbeiterinnen und Mitarbeiter, die gestützt auf das Bundesgesetz vom 24. März 2006 über die Familienzulagen
-
 (FamZG) 18 sowie das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über die Familienzulagen (kFamZG)
 4 eine Kinder- oder Ausbildungszulage erhalten, haben Anspruch auf eine Familienzulage im Betrage Fr. 100.– je
 Monat.
@@ -340,15 +339,17 @@ Für Sitzungen 15
 Ausschusssitzungen teilnehmen müssen, gilt die entsprechende Zeit als Arbeitszeit.
 2 Es besteht kein Anspruch auf Sitzungsgelder.
 
+2. als Behördenmitglied 19
+
 § 26
 
-2. als Behördenmitglied
-
-1 Mitarbeiterinnen und Mitarbeiter, die einer auf Amtsdauer gewählten kantonalen Behörde oder Kommission als
-Mitglieder angehören und als solche an Sitzungen teilnehmen müssen, haben Anspruch auf die Entschädigungen
-gemäss dem Entschädigungsgesetz 6 . Die Zeit gilt als bezahlte Abwesenheit. 15
-2 Die durch die Beanspruchung als Behördenmitglied entstehende Überzeit darf weder durch eine zusätzliche
-Entschädigung noch durch Freizeit ausgeglichen werden.
+1 Mitarbeiterinnen und Mitarbeiter, die einer auf Amtsdauer gewählten kantonalen oder kommunalen Behörde oder
+Kommission angehören und als solche an Sitzungen teilnehmen, haben Anspruch auf die Entschädigung gemäss
+Entschädigungsgesetz 6 .
+2 Sie dürfen für ihre nebenamtliche Behördentätigkeit, die sie während der ordentlichen Arbeitszeit leisten müssen,
+höchstens fünf Urlaubstage beziehen. Die Zeit gilt als bezahlte Abwesenheit.
+3 Zusätzlich benötigte Zeit darf nur durch Kompensation mit Gleitzeit oder Ferien bezogen werden.
+4 Art. 49 des Personalgesetzes bleibt vorbehalten.
 
 § 27
 
@@ -368,15 +369,16 @@ eine Spesenentschädigung von Fr. 10.– je Halbtag;
 b)
 
 eine Spesenentschädigung von Fr. 30.– je auswärts eingenommene Hauptmahlzeit, wenn diese nicht von der
-
 Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen wird;
-c)
 
-§ 28
+c)
 
 eine Entschädigung von Fr. 100.–, sofern auswärts übernachtet werden muss und die Kosten nicht von der
 Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen werden; kostet die Übernachtung
 mit dem Frühstück mehr, können die tatsächlichen Kosten in Rechnung gestellt werden.
+
+§ 28
+
 Reiseentschädigung
 
 1 Mitarbeiterinnen und Mitarbeiter beziehen bei beruflicher Inanspruchnahme ausserhalb ihres Arbeitsortes:
@@ -413,7 +415,8 @@ V.
 § 29
 
 ENTLÖHNUNG UNTER BESONDEREN UMSTÄNDEN
-Entlöhnung während des Militär- oder Bevölkerungsschutzdienstes
+Entlöhnung während des Militär- oder
+Bevölkerungsschutzdienstes
 1. Anspruch
 
 Mitarbeiterinnen und Mitarbeiter haben während eines Militär- oder Bevölkerungsschutzdienstes (obligatorische Kurse,
@@ -454,8 +457,8 @@ gemäss Abs. 1 und 2 anteilsmässig zurückzuzahlen.
 
 1 Wird Mitarbeiterinnen oder Mitarbeitern während eines Militär- oder Bevölkerungsschutzdienstes, J+S-Kurses und
 dergleichen die Entlöhnung durch die Arbeitgeberin oder den Arbeitgeber ganz oder teilweise ausbezahlt, fallen die
-durch die Ausgleichskasse zu entrichtenden Erwerbsausfallentschädigungen an die Arbeitgeberin oder den Arbeitgeber.
 
+durch die Ausgleichskasse zu entrichtenden Erwerbsausfallentschädigungen an die Arbeitgeberin oder den Arbeitgeber.
 2 Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die Erwerbsausfallentschädigung, wenn die Dienstleistung nur
 an einzelnen arbeitsfreien Tagen erfolgt.
 3 Die Dienstmeldekarte für die Geltendmachung der Erwerbsausfallentschädigung ist binnen zehn Tagen nach
@@ -473,6 +476,24 @@ entrichtet.
 5. Ernstfalleinsätze
 
 Für den Ernstfalleinsatz bleibt eine besondere Regelung vorbehalten.
+§ 33a
+
+Übergangsrente 19
+
+1 Als Ruhestand gemäss Art. 72 des Personalgesetzes 2 gilt die ganze oder teilweise Aufgabe der Erwerbstätigkeit.
+2 Eine teilweise Aufgabe der Erwerbstätigkeit kann nur von Mitarbeiterinnen oder Mitarbeitern mit einem Pensum von
+mindestens 50 Prozent in höchstens drei Teilschritten von jeweils mindestens 20 Prozent eines vollen Pensums und im
+Einvernehmen mit der Arbeitgeberin oder dem Arbeitgeber vollzogen werden. Die Übergangsrente wird dabei
+anteilsmässig ausbezahlt.
+3 Wenn neues Erwerbseinkommen bei einer ganzen oder teilweisen Aufgabe der Erwerbstätigkeit von mehr als 20
+Prozent des vorher erzielten gesamten Erwerbseinkommens erarbeitet wird, ist die Übergangsrente um den Betrag zu
+kürzen, welcher den Grenzbetrag von 20 Prozent übersteigt. Das massgebende Erwerbseinkommen wird auf der Basis
+eines Vollpensums je Kalenderjahr berechnet.
+4 Das gesamte Erwerbseinkommen und die Übergangsrente dürfen in jedem Fall nicht mehr als 80 Prozent des vor
+dem Ruhestand erzielten gesamten Erwerbseinkommens betragen.
+1 Die Bezügerin oder der Bezüger einer Übergangsrente ist verpflichtet, dem Personalamt unaufgefordert und ohne
+Verzug zu melden, wenn der Anspruch auf eine Übergangsrente ganz oder teilweise entfällt.
+
 § 34
 
 Entlöhnungsnachgenuss
@@ -480,11 +501,9 @@ Entlöhnungsnachgenuss
 Beim Tod von Mitarbeiterinnen und Mitarbeitern sind zuhanden der Erben ab dem Todestag zwei Monatsbetreffnisse der
 bisherigen Entlöhnung auszubezahlen.
 VI.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
 § 35
 
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Übergangsbestimmung betreffend Treueprämien
 
 Mitarbeiterinnen oder Mitarbeiter, die am 31. Dezember 1998 das 10. oder 15. Anstellungsjahr bereits überschritten
@@ -515,9 +534,10 @@ Gesetzessammlung aufzunehmen.
 Polizeikorps 7 , das Reglement vom 22. Juli 1991 über die ausserordentlichen Entschädigungen an die
 Gefängnisbeamten 8 , das Reglement vom 8. Juli 1991 über ausserordentliche Entschädigungen an das
 Kasernenpersonal 9 , das Reglement vom 20. Januar 1992 über ausserordentliche Entschädigungen der Revierförster
-10 sowie das Reglement vom 8. Juli 1991 über die ausserordentlichen Entschädigungen des
-Strassenunterhaltsdienstes 11 .
 
+10 sowie das Reglement vom 8. Juli 1991 über die ausserordentlichen Entschädigungen des
+
+Strassenunterhaltsdienstes 11 .
 Endnoten
 1
 
@@ -589,4 +609,8 @@ Fassung gemäss Regierungsratsbeschluss vom 18. November 2008, A 2008, 2317; in 
 
 18
 
-NG 836.2
+SR 836.2
+
+19
+
+Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1835; in Kraft seit 1. Dezember 2010
