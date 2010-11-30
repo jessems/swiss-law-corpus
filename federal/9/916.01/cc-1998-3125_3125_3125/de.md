@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101101-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. November 2010)
+vom 7. Dezember 1998 (Stand am 1. Dezember 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -34,8 +34,8 @@ Generaleinfuhrbewilligung
 
 Verordnung oder in einer marktordnungsspezifischen Produkteverordnung aufgeführten Zolltarifnummern bedarf einer Bewilligung. Die Bewilligung wird als Generaleinfuhrbewilligung (GEB) für bestimmte Erzeugnisse erteilt. Die Ausnahmen von
 der Bewilligungspflicht sind im 4. Kapitel, in Anhang 1 oder in den marktordnungsspezifischen Produkteverordnungen geregelt.
-
 2 Die GEB wird auf schriftliches Gesuch hin natürlichen und juristischen Personen
+
 sowie Personengemeinschaften (nachfolgend alle Personen genannt) erteilt, die im
 schweizerischen Zollgebiet Wohnsitz oder Sitz haben.
 3 Die GEB ist unbefristet gültig und nicht übertragbar.
@@ -95,15 +95,14 @@ Zollansätze für Zucker
 1 Die Zollansätze der Zolltarifnummern 1701, 1702 und 1703 (im Anhang 1 Ziff. 17)
 
 werden durch das Eidgenössische Volkswirtschaftsdepartement (EVD) festgelegt.
-
 2 Das EVD setzt die Zollansätze in der Regel alle drei Monate so fest, dass die Preise
 
 für importierten Zucker, zuzüglich Zollansätze und Garantiefondsbeitrag, den
 Marktpreisen in der EU entsprechen.14
+3 Die Preise, zuzüglich Zollansätze und Garantiefondsbeitrag, dürfen von den EU-
 
-3 Die Preise, zuzüglich Zollansätze und Garantiefondsbeitrag, dürfen von den EUMarktpreisen innerhalb einer Bandbreite von 3 Franken je 100 Kilogramm nach
+Marktpreisen innerhalb einer Bandbreite von 3 Franken je 100 Kilogramm nach
 oben und unten abweichen, ohne dass die Zollansätze angepasst werden müssen.15
-
 7
 8
 9
@@ -149,6 +148,7 @@ Zollansätze für Getreide zur menschlichen Ernährung
 
 Zollansätze der Zolltarifnummern 1001.9032, 1002.0032, 1007.0021,
 1008.1021, 2021, 9022 und 9051 werden durch das EVD festgelegt.
+
 2 Das EVD setzt die Zollansätze auf den 1. Januar, 1. April, 1. Juli und 1. Oktober
 
 fest. Die Zollansätze werden nicht angepasst, wenn der Preis für importierten Weizen, zuzüglich Zollansätze und Garantiefondsbeitrag, vom Referenzpreis von
@@ -161,11 +161,12 @@ nicht überschreiten.18
 
 Berechnungsgrundlage für die Festlegung der Zollansätze dient der Weltmarktpreis. Der Weltmarktpreis wird insbesondere auf der Grundlage der Börseninformationen, der Preise franko Zollgrenze, nicht veranlagt, und der repräsentativen
 Preisinformationen verschiedener Handelspartner bestimmt.
+
 5 Das EVD kann für die Zolltarifnummern 1101, 1102, 1103, 1104 und 1107 die
+
 Zollansätze aufgrund der Zollansätze und der Garantiefondsbeiträge auf den Rohstoffen bestimmen. Es kann die anhand der Ausbeuteziffern berechneten Zollansätze
 um einen Zuschlag von maximal 20 Franken je 100 kg für verarbeitetes Getreide
 erhöhen.20
-
 Art. 6
 
 Schwellenpreise
@@ -214,11 +215,12 @@ b.
 
 den Kosten für Fracht und Versicherung des landwirtschaftlichen Erzeugnisses franko Waggon Zollgrenze.
 
-2 Die Ermittlung der Preise landwirtschaftlicher Erzeugnisse franko Zollgrenze,
+2 Die
+
+Ermittlung der Preise landwirtschaftlicher Erzeugnisse franko Zollgrenze,
 nicht veranlagt, wird vom Bundesamt vorgenommen. Als Berechnungsgrundlagen
 dienen insbesondere Börsennotierungen sowie repräsentative Preisinformationen
 verschiedener Handelspartner.
-
 Art. 9
 
 Anpassung der Zollansätze
@@ -251,8 +253,9 @@ Begriffe
 
 und die besonderen Voraussetzungen für die Zuteilung eines Zollkontingentanteils
 erfüllen.
+2 Als Zollkontingentanteilsinhaber gelten die Personen, denen ein Zollkontingents-
 
-2 Als Zollkontingentanteilsinhaber gelten die Personen, denen ein Zollkontingentsanteil zugeteilt wurde.
+anteil zugeteilt wurde.
 
 21
 
@@ -273,7 +276,6 @@ von Zollkontingentsanteilen
 1 Zollkontingentsanteile können Personen, die im schweizerischen Zollgebiet Wohn-
 
 sitz oder Sitz haben, zugeteilt werden.
-
 2 Die Zuteilung eines Zollkontingentsanteiles setzt eine GEB voraus.
 
 Art. 1422
@@ -285,7 +287,6 @@ Vereinbarung über die Ausnützung von Zollkontingentsanteilen
 ten vereinbaren, dass die Einfuhren von landwirtschaftlichen Erzeugnissen des
 Zollkontingentanteilsberechtigten dem Zollkontingentsanteil des Anteilsinhabers
 angerechnet werden.
-
 2 Vereinbarungen über die Ausnützung von prozentualen Zollkontingentsanteilen
 
 sind über den gesicherten Internetzugang innerhalb der vom Bundesamt angesetzten
@@ -295,10 +296,13 @@ ausserhalb der von ihm angesetzten Frist zulassen.
 
 die vor der Zuteilung abgeschlossen werden, können dem Bundesamt innerhalb der
 von ihm angesetzten Frist schriftlich gemeldet werden.
-4 Vereinbarungen über die Ausnützung in bestimmten Mengen müssen vor der
+4 Vereinbarungen
+
+über die Ausnützung in bestimmten Mengen müssen vor der
 Annahme der Zollanmeldung erfolgen. Sie sind vom Zollkontingentanteilsinhaber
 spätestens an dem der Einfuhrveranlagung vorausgehenden Arbeitstag über den
 gesicherten Internetzugang zu verbuchen.
+
 5 Das
 
 Bundesamt kann für Vereinbarungen über die Ausnützung in bestimmten
@@ -307,6 +311,7 @@ gestatten, wenn es sich um Vereinbarungen über geringe Zollkontingentsanteile o
 für einzelne Zollveranlagungen handelt oder wenn die Vereinbarungen vor der
 Zuteilung des Zollkontingentanteils abgeschlossen werden. Solche Vereinbarungen
 sind dem Bundesamt innerhalb der von ihm angesetzten Frist schriftlich zu melden.
+
 6 In der Zollanmeldung ist die GEB-Nummer der Person anzugeben, die zur Ausnüt-
 
 zung des Zollkontingentsanteils berechtigt ist.
@@ -333,7 +338,6 @@ Veröffentlichung
 1 Die Ausnützung der Anteile am Zollkontingent wird vom Bundesrat im Bericht
 
 über zolltarifarische Massnahmen veröffentlicht.
-
 2 Veröffentlicht werden:
 
 a.
@@ -374,7 +378,6 @@ bis zu der in der Ausschreibung festgesetzten Frist eintreffen.23
 2 Jede bietende Person kann für die ausgeschriebene Menge maximal fünf Gebote
 
 mit verschiedenen Preisen und Mengen einreichen.
-
 3 Die Gebote können nach Ablauf der Einreichungsfrist weder geändert noch zu-
 
 rückgezogen werden.
@@ -401,11 +404,12 @@ Agrareinfuhrverordnung
 916.01
 
 2 Auf dem tiefsten noch zu berücksichtigenden Preisniveau wird gegebenenfalls eine
+
 proportional gekürzte Menge zugeteilt. Falls die zugeteilte Menge kleiner ist als die
 Mindesteingabemenge, kann die bietende Person ihr Gebot zurückziehen.
 3 Wird durch die Zuteilung die ausgeschriebene Zollkontingentsmenge nicht voll
-ausgenützt, so kann die Restmenge:
 
+ausgenützt, so kann die Restmenge:
 a.
 
 unter die erstmalig bietenden Personen auf dem Zirkularweg neu ausgeschrieben werden; oder
@@ -419,13 +423,18 @@ Art. 19
 Zuschlagspreis und Zahlungsfrist
 
 1 Der Zuschlagspreis entspricht dem Gebotspreis.
-2 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll gemäss Freihandelsverordnung vom 8. März 200225 ist erst zulässig, wenn der gesamte Zuschlagspreis bezahlt worden ist.26
-3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 90 Tage nach dem Ausstelldatum der Verfügung.27
+2 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll gemäss Freihan-
+
+delsverordnung vom 8. März 200225 ist erst zulässig, wenn der gesamte Zuschlagspreis bezahlt worden ist.26
+3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 90 Tage nach dem Ausstell-
+
+datum der Verfügung.27
 4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
 
 wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 49 der Finanzhaushaltverordnung vom 5. April 200628 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.29
-5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen geregelt.30
+5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen gere-
 
+gelt.30
 Art. 20
 
 Veröffentlichung der Zuteilung
@@ -462,17 +471,17 @@ Art. 21
 1 Als Inlandleistung gilt die Übernahme von gleichartigen schweizerischen landwirt-
 
 schaftlichen Erzeugnissen handelsüblicher Qualität während eines festgelegten Zeitraumes.
-2 Eine Inlandleistung kann nur geltend gemacht werden, soweit die landwirtschaftlichen Erzeugnisse direkt beim Produzenten übernommen und bezahlt worden sind.
+2 Eine Inlandleistung kann nur geltend gemacht werden, soweit die landwirtschaft-
+
+lichen Erzeugnisse direkt beim Produzenten übernommen und bezahlt worden sind.
 Die Ausnahmen von der direkten Übernahme beim Produzenten sind in den Produkteverordnungen geregelt.
 3 Die Erfüllung der Qualitätsanforderungen wird vermutet, wenn die landwirtschaft-
 
 lichen Erzeugnisse den Qualitätskriterien der vom Bundesamt mit der Überwachung
 beauftragten Firmen oder Organisationen entsprechen.
-
 4 Ein inländisches landwirtschaftliches Erzeugnis kann insgesamt nur einmal Gegen-
 
 stand einer Inlandleistung bilden.
-
 5 …31
 
 3a. Abschnitt:32
@@ -486,7 +495,6 @@ Einreichung der Gesuche
 
 Gesuche bei der Bewilligungsstelle zugeteilt, können die Gesuche erst ab dem ersten
 Werktag im Dezember vor Beginn der Kontingentsperiode bei der Bewilligungsstelle eingereicht werden.
-
 2 Am selben Tag eingereichte Gesuche gelten als gleichzeitig eingereicht.33
 
 Art. 21b
@@ -537,6 +545,7 @@ Schlachttiere, Wildpferde und Wildesel.
 
 entsprechend der Reihenfolge der Annahme der Zollanmeldung zugeteilt.
 3 Fohlen bei Fuss (bis zum Alter von sechs Monaten) können ohne Ausnützung eines
+
 Zollkontingentanteils zum KZA eingeführt werden, wenn:
 
 34
@@ -582,12 +591,9 @@ von Buchstabe a mit dem bei der Verarbeitung anfallenden Futtermittelanteil
 
 Absatz 1 die Zollansätze nach Artikel 14 Absatz 3 des Zollgesetzes vom 18. März
 2005 an.
+3 Das EVD kann für landwirtschaftliche Erzeugnisse und Verarbeitungsprodukte
 
-3 Das EVD kann für landwirtschaftliche
-
-Erzeugnisse und Verarbeitungsprodukte
 aufgrund von deren Zusammensetzung Ausbeuteziffern festlegen.35
-
 4 Das
 
 EVD kann für Mischfutter der Tarifnummern 2309.9011, 2309.9081,
@@ -605,17 +611,17 @@ Einfuhr von Grobgetreide zur menschlichen Ernährung
 1 Beim Zollkontingent Nr. 28 (Grobgetreide zur menschlichen Ernährung) wird auf
 
 eine Regelung zur Verteilung verzichtet.
-
 2 Schweizerische
 
 Gersten-, Hafer- und Maismüller können Grobgetreide zur
 menschlichen Ernährung der Tarifnummern 1003.0061, 1004.0031 und 1005.9021
 zum Kontingentszollansatz einführen, wenn sie:
-a.
 
 35
 
 10
+
+a.
 
 die Ware zu Mahlzwecken auf eigene Rechnung und Gefahr einführen;
 
@@ -649,8 +655,9 @@ sich verpflichten, bei Speisehafer und Speisegerste mindestens 15 Prozent
 und bei Essmais mindestens 45 Prozent für die menschliche Ernährung zu
 verwenden.
 
-3 Das Bundesamt entscheidet mittels Verfügung über das Gesuch um die Berechtigung.
+3 Das Bundesamt entscheidet mittels Verfügung über das Gesuch um die Berechti-
 
+gung.
 Art. 22d
 
 Zollkontingent Hartweizen
@@ -679,6 +686,7 @@ Zollkontingent Brotgetreide
 
 am Zollkontingent Nr. 27 (Brotgetreide) werden in der
 Reihenfolge der Annahme der Zollanmeldung zugeteilt.
+
 2 Zollkontingentanteilsberechtigt ist, wer über eine Generaleinfuhrbewilligung der
 
 réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198237
@@ -720,20 +728,15 @@ hiervon sind diejenigen Verarbeitungsprodukte ausgenommen, für die das EVD
 Ausbeuteziffern festgelegt hat. Wird die maximale Menge überschritten, so ist auf
 der Differenzmenge der massgebende Zoll nachzuzahlen.
 2 Hält ein Verarbeitungsbetrieb die in Artikel 22c Absatz 2 Buchstabe f und in
-
 Artikel 22d Absatz 3 festgelegten Ausbeuten nicht ein, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig
 gewesenen Ausserkontingentszollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht
 feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.
-
-3 Erreicht ein Verarbeitungsbetrieb die in Artikel 22d Absatz 3 festgelegten Ausbeu-
-
-ten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen Zollansatz der Tarif-Nr. 1101.0059 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar,
+3 Erreicht ein Verarbeitungsbetrieb die in Artikel 22d Absatz 3 festgelegten Ausbeuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen Zollansatz der Tarif-Nr. 1101.0059 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar,
 gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.
-
 4 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
+
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
 in den Verarbeitungsbetrieben.
-
 Art. 22g
 
 Nachträgliche Bezahlung der Zollschuld
@@ -786,17 +789,18 @@ Zuteilung der Zollkontingentsanteile an den Teilzollkontingenten
 vom 22. Dezember 193342 über die Einfuhr der Erzeugnisse der Freizonen in die
 Schweiz an die Zollkontingentsanteilsberechtigten zugeteilt.
 2 Das Teilzollkontingent Nr. 7.2 wird in zwei Tranchen versteigert, die erste Tranche
+
 von 100 Tonnen zur Einfuhr innerhalb der ganzen Kontingentsperiode, die zweite
 Tranche von 200 Tonnen zur Einfuhr innerhalb des zweiten Semesters der Kontingentsperiode.
-3 Zollkontingentsanteile am Teilzollkontingent Nr. 7.3 werden entsprechend der Rei-
-
-henfolge des Eingangs der Gesuche beim Bundesamt zugeteilt. Produkte, die innerhalb des Teilzollkontingents Nr. 7.3 eingeführt werden, dürfen ausschliesslich zur
+3 Zollkontingentsanteile am Teilzollkontingent Nr. 7.3 werden entsprechend der Reihenfolge des Eingangs der Gesuche beim Bundesamt zugeteilt. Produkte, die innerhalb des Teilzollkontingents Nr. 7.3 eingeführt werden, dürfen ausschliesslich zur
 menschlichen Ernährung verwendet werden.
 4 Das Teilzollkontingent Nr. 7.4 von 100 Tonnen wird versteigert. Butter im Rah-
 
 men des Teilzollkontingents Nr. 7.4 darf nur in Grossgebinden von mindestens
 25 kg eingeführt werden.
-5 Zollkontingentsanteile am Teilzollkontingent 7.5 werden entsprechend der Reihenfolge der Annahme der Zollanmeldung zugeteilt.
+5 Zollkontingentsanteile am Teilzollkontingent 7.5 werden entsprechend der Reihen-
+
+folge der Annahme der Zollanmeldung zugeteilt.
 6 Beim Teilzollkontingent Nr. 7.6 wird auf eine Regelung zur Verteilung verzichtet.
 7 Beim Zollkontingent Nr. 8 wird auf eine Regelung zur Verteilung verzichtet.
 
@@ -933,9 +937,9 @@ Veredelungsbetriebe während der Bemessungsperiode zur Verarbeitung
 2 Als Bemessungsperiode gilt der Zeitraum zwischen dem 18. Monat (Juli) und dem
 
 7. Monat (Juni) vor der betreffenden Kontingentsperiode.
+3 In den Gesuchsunterlagen ist die geltend gemachte Inlandleistung lückenlos nach-
 
-3 In den Gesuchsunterlagen ist die geltend gemachte Inlandleistung lückenlos nachzuweisen.
-
+zuweisen.
 Art. 22q
 
 Gesuche
@@ -950,8 +954,9 @@ Zollkontingentsanteile für Kartoffelprodukte
 1 Zollkontingentsanteile am Teilzollkontingent Nr. 14.2 (Kartoffelprodukte) werden
 
 versteigert.
+2 Für Halbfabrikate nach Artikel 22l Absatz 2 Buchstabe a sind nur Personen zoll-
 
-2 Für Halbfabrikate nach Artikel 22l Absatz 2 Buchstabe a sind nur Personen zollkontingentanteilsberechtigt, welche diese Produkte im eigenen Betrieb weiterverarbeiten.
+kontingentanteilsberechtigt, welche diese Produkte im eigenen Betrieb weiterverarbeiten.
 
 15
 
@@ -1031,8 +1036,8 @@ in den Mengen nach Anhang 5 von der GEB ausgenommen; und
 b.50 in den Mengen nach Anhang 6 ohne Anrechnung an das Zollkontingent zu
 den Pauschalansätzen nach Anhang 1 der Zollverordnung des Eidgenössischen Finanzdepartements vom 4. April 200751 zugelassen.
 2 Artikel 66 der Zollverordnung vom 1. November 200652 ist nicht anwendbar auf
-
 Mengen, die zum Ausserkontingentszollansatz zollpflichtig sind.
+
 Art. 2753
 
 Änderung der Anhänge
@@ -1043,12 +1048,13 @@ Das EVD kann nach Rücksprache mit dem Eidgenössischen Finanzdepartement
 5. Kapitel: Datenerhebung, Gebühren und Schutzmassnahmen
 1. Abschnitt: Erhebung notwendiger Daten
 Art. 28
-1 Soweit es für die Durchführung der Einfuhrregelung für landwirtschaftliche Erzeugnisse oder für die Einhaltung internationaler Verpflichtungen notwendig ist,
+1 Soweit es für die Durchführung der Einfuhrregelung für landwirtschaftliche Er-
+
+zeugnisse oder für die Einhaltung internationaler Verpflichtungen notwendig ist,
 können unter anderem die Produzenten, Verlader, Lagerhalter, Verarbeiter, Händler,
 Grossisten, Detaillisten, Importeure, Spediteure und deren jeweilige Organisationen
 sowie Zentralstellen zur Erhebung und Meldung von Daten über die Marktlage beigezogen werden.
 2 Die Daten müssen den zum Erhebungszeitpunkt vorliegenden Tatsachen entsprechen
-
 und für die mit dem Massnahmenvollzug beauftragten Amtsstellen kontrollierbar sein.
 
 2. Abschnitt: Gebühren
@@ -1096,14 +1102,12 @@ Abkommen im Agrarbereich.
 2 Fällt aus Gründen der zeitlichen Dringlichkeit die Einholung des Entscheides des
 
 Bundesrates ausser Betracht, entscheidet das EVD über die Anwendung.
-
 3 Wenn angenommen werden muss, dass alle Voraussetzungen dazu erfüllt sind,
 
 können die Schutzklauseln ausnahmsweise auch dann angerufen werden, bevor alle
 notwendigen Informationen bezüglich des tatsächlich gewährten Marktzuganges und
 die notwendigen statistischen Voraussetzungen vorliegen oder ausgewertet sind. Bei
 fehlenden statistischen Grundlagen pro Tarifnummer können Daten von landwirtschaftlichen Erzeugnissen, die gleichartig sind, herangezogen werden.
-
 4 Um den Besonderheiten verderblicher und saisonabhängiger landwirtschaftlicher
 
 Erzeugnisse Rechnung zu tragen, können für diese Produkte kürzere Bemessungszeiträume verwendet werden.
@@ -1227,9 +1231,8 @@ Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni
 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007
 (AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der
 V vom 6. Mai 2009 (AS 2009 2585), Ziff. I der V des EVD vom 18. Juni 2009
-(AS 2009 3141), vom 21. Juni 2010 (AS 2010 2851), Ziff. I der V des BLW vom
-23. Sept. 2010 (AS 2010 4435) und Ziff. I der V des EVD vom 22. Okt. 2010, in Kraft
-seit 1. Nov. 2010 (AS 2010 4933).
+(AS 2009 3141), vom 21. Juni 2010 (AS 2010 2851) und Ziff. I der V des BLW vom
+19. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5535).
 
 20
 
@@ -2504,17 +2507,17 @@ Tarif-Nr. Zollansatz
 
 6.00
 5.00
-6.00
+4.00 *
 4.85
-6.00
+4.00 *
 0.35
-0.50
-5.00
+0.30 *
+3.00 *
 4.85
-5.00
+3.00 *
 0.35
-0.50
-6.00
+0.30 *
+4.00 *
 4.85
 0.00
 0.00
@@ -2526,16 +2529,16 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-0.00 *
+0.00
 45.90
 0.00
-0.00 *
-13.00
+0.00
+4.00 *
 0.15
 0.95
 28.35
-8.00 *
-16.00
+6.00 *
+13.00 *
 3.00
 
 Tarif-Nr. Zollansatz
@@ -2578,40 +2581,40 @@ Tarif-Nr. Zollansatz
 1102.9062
 
 6.00
-5.00
-0.60
-6.00
+3.00 *
+0.40 *
+4.00 *
 4.85
-5.00
+3.00 *
 1.25
-0.50
-5.00
+0.30 *
+3.00 *
 4.85
-5.00
+3.00 *
 0.35
-0.60
-17.00
+0.40 *
+0.00
 0.00
 0.00
 0.00
 5.00
+6.00 *
+6.00 *
 8.00 *
-8.00 *
-11.00
-3.50 *
-7.00 *
-0.00 *
+3.00 *
+6.00 *
+0.00
 43.00
-7.00 *
+7.00
 0.95
 3.35
-0.40
+0.10 *
 0.95
 8.00
 13.00
-0.25 *
-14.00
-13.00 *
+0.20 *
+11.00 *
+11.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2653,39 +2656,39 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 0.00
-7.00 *
+7.00
 1.25
-0.60
-5.00
+0.40 *
+3.00 *
 4.85
-5.00
+3.00 *
 1.25
-0.50
-5.00
+0.30 *
+3.00 *
 4.85
-5.00
+3.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
+0.60 *
+0.60 *
 0.80 *
-0.80 *
-1.10
 0.20 *
-1.05 *
+0.90 *
 45.90
 0.85
-0.70 *
+0.70
 0.00
 0.00
 0.95
 0.00
 0.25
 1.30
-13.00 *
-9.00 *
+11.00 *
+9.00
 4.85
 
 Tarif-Nr. Zollansatz
@@ -2728,18 +2731,18 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 5.00
-7.00 *
-6.00
+7.00
+4.00 *
 0.35
-0.50
-5.00
+0.30 *
+3.00 *
 4.85
-5.00
+3.00 *
 1.25
-0.50
-5.00
+0.30 *
+3.00 *
 4.85
-6.00
+4.00 *
 0.00
 0.00
 0.00
@@ -2748,10 +2751,10 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-1.60 *
+1.40 *
 42.00
-0.00 *
-1.75 *
+0.00
+1.75
 0.95
 3.35
 0.95
@@ -2759,9 +2762,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-10.00 *
+8.00 *
 16.00
-13.00 *
+11.00 *
 
 31
 
@@ -2842,7 +2845,7 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-9.00
+7.00 *
 3.00
 5.00
 0.00
@@ -2948,18 +2951,18 @@ Tarif-Nr. Zollansatz
 1504.1091
 1505.0091
 
-13.00 *
-17.00
+11.00 *
+14.00 *
 1.00
+11.00 *
 13.00 *
-15.00 *
-13.00 *
-19.00 *
-12.00 *
+11.00 *
+17.00 *
+12.00
 2.00
-18.00 *
+16.00 *
 2.00
-20.00
+3.00
 0.00
 0.00
 10.35
@@ -2999,7 +3002,7 @@ Tarif-Nr. Zollansatz
 8.00
 16.00
 0.00
-4.00 *
+2.00 *
 0.00
 2.00
 0.00
@@ -3116,7 +3119,7 @@ Tarif-Nr. Zollansatz
 0.80
 4.00
 10.00
-2.00
+0.00
 0.00
 0.00
 0.00
@@ -3182,15 +3185,15 @@ Tarif-Nr. Zollansatz
 1504.3010
 1506.0012
 
-12.00 *
+12.00
+9.00
 13.00 *
-15.00 *
-17.00
-13.00 *
-15.00 *
-13.00 *
-12.00 *
-15.00 *
+14.00 *
+12.00
+14.00 *
+12.00
+10.00 *
+14.00 *
 6.00
 12.00
 0.00
@@ -3288,7 +3291,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-3.00 *
+0.00 *
 0.00
 2.00
 0.00
@@ -3342,14 +3345,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 10.00
-3.00 *
-3.00 *
+0.00 *
+0.00 *
 3.00
 1.00
 0.00
 2.00
-6.00
-163.20 *
+4.00 *
+163.10 *
 13.00
 0.00
 
@@ -3396,14 +3399,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 17.00
-3.00 *
+0.00 *
 0.00
 0.00
 0.00
 0.00
 4.00
-2.00
-5.50 *
+0.00
+4.70 *
 19.00
 
 Tarif-Nr. Zollansatz
@@ -3449,14 +3452,14 @@ Tarif-Nr. Zollansatz
 3.00
 0.00
 19.00
-7.00 *
+3.00 *
 15.00
 0.00
 0.00
-1.00 *
+1.00
 0.00
-5.50 *
-5.50 *
+4.70 *
+4.70 *
 0.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -4417,7 +4420,6 @@ brutto
 9099
 
 4.–
-
 [1]
 
 909.–
@@ -4994,9 +4996,6 @@ Warenbezeichnung
 
 Landwirtschaft
 
-1021
-2021
-
 43.00
 43.00
 43.00
@@ -5020,8 +5019,6 @@ Landwirtschaft
 46.00
 48.00
 46.00
-40.00
-42.00
 
 1010
 2010
@@ -5033,6 +5030,10 @@ Mehl, Griess und Pulver von:
 trockenen Hülsenfrüchten der Nr. 0713
 Sagomark, von Wurzeln oder Knollen der Nr. 0714
 Mehl und Griess von Erzeugnissen des Kapitels 8
+
+42.00
+40.00
+51.00
 
 1013
 1094
@@ -5058,9 +5059,11 @@ Maisstärke
 40.00
 40.00
 
-42.00
+1021
+2021
+
 40.00
-51.00
+42.00
 
 Agrareinfuhrverordnung
 
@@ -5131,8 +5134,6 @@ Kopra
 0010
 
 48.00
-43.00
-43.00
 
 9010
 9040
@@ -5144,6 +5145,9 @@ Rapssamen
 andere:
 Rübsensamen
 Rapssamen
+
+43.00
+43.00
 
 0010
 0040
@@ -5192,7 +5196,6 @@ Anderes Mehl von Ölsaaten/ölhaltigen Früchten,
 ausgenommen Senfmehl
 
 51.00
-51.00
 
 1010
 2911
@@ -5232,6 +5235,8 @@ Andere pflanzliche Waren wie Lupinenmehl und -schrot
 
 43.00
 43.00
+
+51.00
 
 Zugleich Schwellenpreis
 
@@ -5343,7 +5348,6 @@ Andere aus Wollfett stammende Fettstoffe, einschliesslich
 Lanolin (raffiniert)
 
 60.00
-76.00
 
 0011
 
@@ -5352,14 +5356,41 @@ anders ausgezogen
 Andere tierische Fette und Öle, roh
 Andere (raffiniert)
 
+1010
+9011
+
+76.00
 37.00
 60.00
 76.00
 
-1010
-9011
+Sojaöl, roh
+Sojaölfraktionen mit höherem Schmelzpunkt (partiell
+hydriert/
+fraktioniert)
+Andere (raffiniert)
+
+60.00
+
+60.00
+
 9091
 
+Erdnussöl
+Erdnussölfraktionen mit höherem Schmelzpunkt (partiell
+hydriert/fraktioniert)
+Andere (raffiniert)
+
+1010
+9010
+
+Olivenöl, roh
+Andere (raffiniert)
+
+60.00
+76.00
+
+9091
 1508.
 
 Warenbezeichnung
@@ -5376,39 +5407,14 @@ Landwirtschaft
 1010
 9011
 
-Sojaöl, roh
-Sojaölfraktionen mit höherem Schmelzpunkt (partiell
-hydriert/
-fraktioniert)
-Andere (raffiniert)
-
-60.00
-95.00
-76.00
-
-9091
-
-Erdnussöl
-Erdnussölfraktionen mit höherem Schmelzpunkt (partiell
-hydriert/fraktioniert)
-Andere (raffiniert)
+Zugleich Schwellenpreis
+Zugleich Schwellenpreis
 
 95.00
 76.00
 
-1010
-9010
-
-Olivenöl, roh
-Andere (raffiniert)
-
-60.00
+95.00
 76.00
-
-Zugleich Schwellenpreis
-Zugleich Schwellenpreis
-
-60.00
 
 Agrareinfuhrverordnung
 
@@ -5464,10 +5470,6 @@ Baumwollsamenöl, raffiniert
 76.00
 60.00
 76.00
-60.00
-86.00
-76.00
-60.00
 
 9110
 9910
@@ -5485,6 +5487,9 @@ Rüb- oder Rapsöl (partiell hydriert/fraktioniert)
 Andere:
 Rüb-, Raps- oder Senföl, roh
 Rüb-, Raps- oder Senföl (raffiniert)
+
+60.00
+76.00
 
 1110
 1910
@@ -5571,12 +5576,14 @@ Warenbezeichnung
 1110
 1910
 
+60.00
+86.00
+76.00
+60.00
 86.00
 76.00
 60.00
 95.00
-60.00
-76.00
 
 76.00
 
@@ -5795,8 +5802,6 @@ Fr. je 100 kg
 29.00
 38.00
 38.00
-21.00
-29.00
 
 0050
 0060
@@ -5806,6 +5811,12 @@ Trauben-, Apfel- und Birnentrester
 Rückstände von der Gewinnung von Kaffee- und Kamillenextrakt
 Maispflanzenprodukte
 Andere
+
+21.00
+29.00
+25.00
+34.00
+28.00
 
 9041
 
@@ -5839,10 +5850,6 @@ Andere technische Fettsäuren
 76.00
 76.00
 60.00
-
-25.00
-34.00
-28.00
 
 Bandbreite
 Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise und
@@ -6235,16 +6242,16 @@ davon Rindfleisch der unter 05.711,
 des GATT im Sinne einer Mindestmenge siehe dazu Beilage 19 zum
 Genfer Protokoll (1979),
 SR 0.632.231.53
-davon sogenanntes US-Style-Beef:
 0201. 2091
+davon sogenanntes US-Style-Beef:
 3091
 0202. 2091
 3091
 [b] im Sinne einer Mindestmenge
 davon Rindfleisch der Qualität
 0201. 1011
-«high grade» in Übereinstimmung mit
 1091
+«high grade» in Übereinstimmung mit
 den Bestimmungen des Bundesamtes
 2011
 der folgenden Tarifnummern:
@@ -6338,15 +6345,15 @@ Luftgetrockneter Rohschinken
 
 –
 
+4500
+[d]
+
 0205. 0010
 
 4000
 [e]
-
-4500
-[d]
-
 54 500
+
 0210. 1191
 1991
 
@@ -6538,6 +6545,9 @@ ex 0403. 9091
 0404. 9081
 0405. 2011
 2019
+
+300
+
 0405. 1011
 1091
 9010
@@ -6572,10 +6582,10 @@ ex
 3010
 3090
 
-300
+100
+
 200
 
-100
 2 624
 [7]
 [8]
@@ -6660,13 +6670,13 @@ Vogeleier in der Schale, davon
 0407. 0010
 Konsumeier
 0407. 0010
-0407. 0010
 Vorübergehende Erhöhung
+0407. 0010
 des Zollkontingentes für 200977
-Verarbeitungseier für die Nahrungs0407. 0010
-mittelindustrie
 0407. 0010
+Verarbeitungseier für die Nahrungsmittelindustrie
 Vorübergehende Erhöhung
+0407. 0010
 des Zollkontingentes für 200978
 Es dürfen ausschliesslich Eier importiert
 werden, die von Haushühnern stammen,
@@ -7039,8 +7049,8 @@ Zollkontingentes
 9051
 9060
 9061
-ex
 9090
+ex
 0707. 0010
 0011
 0020
@@ -7205,26 +7215,24 @@ Zollkontingentes
 4092
 4093
 4095
-ex 0810.
+ex 0810. 1010
 ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-
-1010
 1011
+ex
 2010
+ex
 2011
+ex
 2020
+ex
 2021
+ex
 2030
+ex
 9093
+ex
 9094
+ex
 9096
 
 15 800
