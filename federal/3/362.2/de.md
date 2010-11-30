@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/815"
 title: "Bundesgesetz vom 12. Juni 2009 über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG)"
 short: "SIaG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/815/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-815-20100101-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/815/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-815-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ denjenigen der anderen Schengen-Staaten
 362.2
 
 (Schengen-Informationsaustausch-Gesetz, SIaG)
-vom 12. Juni 2009 (Stand am 1. Januar 2010)
+vom 12. Juni 2009 (Stand am 1. Dezember 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 54 Absatz 1 und 123 Absatz 1 der Bundesverfassung1,
@@ -52,8 +52,6 @@ Informationen zwischen den Strafverfolgungsbehörden des Bundes und den
 Strafverfolgungsbehörden der anderen Schengen-Staaten zum Zweck der
 Verhütung und Verfolgung von Straftaten gelten.
 
-2 Die Schengen-Assoziierungsabkommen sind in Anhang 2 aufgeführt.
-
 AS 2009 6583
 1
 SR 101
@@ -68,6 +66,7 @@ BBl 2008 9061
 
 Polizeikoordination und Dienstleistungen
 
+2 Die Schengen-Assoziierungsabkommen sind in Anhang 2 aufgeführt.
 3 Vorbehalten bleiben:
 
 a.
@@ -99,7 +98,7 @@ zu verstehen.
 
 3 Die Bearbeitung von Informationen nach diesem Gesetz unterliegt dem Daten-
 
-schutzrecht des Bundes und der Kantone.
+schutzrecht des Bundes und der Kantone; vorbehalten bleiben die Artikel 6a–6c.5
 Art. 3
 
 Strafverfolgungsbehörden des Bundes
@@ -117,7 +116,22 @@ Strafverfolgungsbehörden der anderen Schengen-Staaten
 
 Als zuständige Strafverfolgungsbehörden der anderen Schengen-Staaten gelten die
 Behörden nach Artikel 2 Buchstabe a des Rahmenbeschlusses.
+
+4
+5
+
+2
+
+SR 351.1
+Fassung gemäss Ziff. 5 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+
+Schengen-Informationsaustausch-Gesetz
+
 Art. 5
+
+362.2
 
 Kommunikationswege und Anlaufstellen
 
@@ -128,18 +142,7 @@ Zusammenarbeit im Bereich der Strafverfolgung verfügbaren Kanäle.
 2 Das Bundesamt für Polizei kann als zentrale Anlaufstelle für andere Strafverfol-
 
 gungsbehörden auftreten.
-
-4
-
-2
-
-SR 351.1
-
-Schengen-Informationsaustausch-Gesetz
-
 Art. 6
-
-362.2
 
 Gleichbehandlung
 
@@ -150,6 +153,138 @@ Weitergabe an schweizerische Strafverfolgungsbehörden.
 2 Spezialgesetze, die strengere Regeln für die Weitergabe an ausländische Strafver-
 
 folgungsbehörden vorsehen, finden auf die Weitergabe an die zuständigen Strafverfolgungsbehörden der anderen Schengen-Staaten keine Anwendung.
+Art. 6a6
+
+Informationspflicht bei der Beschaffung von Personendaten
+
+Die Strafverfolgungsbehörde informiert die betroffene Person nicht, wenn der
+Schengen-Staat, der die Daten übermittelt oder bereitgestellt hat, dies ausdrücklich
+verlangt.
+Art. 6b7
+
+Bekanntgabe von Personendaten aus einem Schengen-Staat
+an einen Drittstaat oder ein internationales Organ
+
+1 Die Strafverfolgungsbehörden können Personendaten, die von einem Schengen-
+
+Staat übermittelt oder bereitgestellt wurden, der zuständigen Behörde eines Drittstaates oder einem internationalen Organ bekanntgeben, wenn:
+
+6
+
+7
+
+a.
+
+die Bekanntgabe zur Verhütung, Feststellung oder Verfolgung einer Straftat
+erforderlich ist;
+
+b.
+
+die empfangende Stelle für die Verhütung, Feststellung oder Verfolgung einer Straftat zuständig ist;
+
+c.
+
+der Schengen-Staat, der die Daten übermittelt oder bereitgestellt hat, der Bekanntgabe vorgängig zugestimmt hat; und
+
+d.
+
+der Drittstaat oder das internationale Organ einen angemessenen Schutz der
+Daten gewährleistet.
+
+Eingefügt durch Ziff. 5 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+Eingefügt durch Ziff. 5 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+
+3
+
+362.2
+
+Polizeikoordination und Dienstleistungen
+
+2 Abweichend von Absatz 1 Buchstabe c dürfen Personendaten im Einzelfall be-
+
+kanntgegeben werden, wenn:
+a.
+
+die vorgängige Zustimmung des Schengen-Staates nicht rechtzeitig eingeholt werden kann; und
+
+b.
+
+die Bekanntgabe zur Abwehr einer unmittelbar drohenden ernsthaften Gefahr für die öffentliche Sicherheit eines Schengen-Staates oder eines Drittstaates oder zur Wahrung der wesentlichen Interessen eines SchengenStaates unerlässlich ist.
+
+3 Die
+
+Strafverfolgungsbehörden informieren den Schengen-Staat, der die Daten
+übermittelt oder bereitgestellt hat, unverzüglich über die Bekanntgabe von Personendaten nach Absatz 2.
+
+4 Abweichend von Absatz 1 Buchstabe d dürfen Personendaten im Einzelfall be-
+
+kanntgegeben werden, wenn:
+a.
+
+dies zur Wahrung überwiegender schutzwürdiger Interessen der betroffenen
+Person oder einer Drittperson erforderlich ist;
+
+b.
+
+dies zur Wahrung eines überwiegenden öffentlichen Interesses erforderlich
+ist; oder
+
+c.
+
+hinreichende Garantien einen angemessenen Schutz der Daten gewährleisten.
+
+Art. 6c8
+
+Bekanntgabe von Personendaten aus einem Schengen-Staat
+an natürliche oder juristische Personen
+
+1 Die Strafverfolgungsbehörden können Personendaten, die von einem Schengen-
+
+Staat übermittelt oder bereitgestellt wurden, natürlichen oder juristischen Personen
+in Schengen-Staaten im Einzelfall bekanntgeben, wenn:
+
+8
+
+4
+
+a.
+
+die Spezialgesetzgebung oder ein völkerrechtlicher Vertrag dies vorsieht;
+
+b.
+
+der Schengen-Staat, der die Personendaten übermittelt oder bereitgestellt
+hat, der Bekanntgabe vorgängig zugestimmt hat;
+
+c.
+
+überwiegende schutzwürdige Interessen der betroffenen Person der Bekanntgabe nicht entgegenstehen; und
+
+d.
+
+die Bekanntgabe unerlässlich ist für:
+1. die Erfüllung einer gesetzlichen Aufgabe der natürlichen oder juristischen Person,
+2. die Verhütung, Feststellung oder Verfolgung einer Straftat,
+3. die Abwehr einer unmittelbar drohenden ernsthaften Gefahr für die öffentliche Sicherheit, oder
+4. die Abwehr einer schweren Verletzung der Rechte Dritter.
+
+Eingefügt durch Ziff. 5 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+
+Schengen-Informationsaustausch-Gesetz
+
+362.2
+
+2 Die
+
+Strafverfolgungsbehörde gibt der natürlichen oder juristischen Person die
+Daten mit der ausdrücklichen Auflage bekannt, sie ausschliesslich für den Zweck zu
+verwenden, den die Behörde nennt.
 
 2. Abschnitt: Informationsaustausch
 Art. 7
@@ -210,18 +345,19 @@ Beantwortung
 1 Für die Beantwortung von Informationsersuchen ist das Formular nach Artikel 10
 
 Buchstabe b zu verwenden.
+2 Erhält eine Behörde ein Ersuchen und ist sie dafür nicht zuständig, so leitet sie das
 
-3
+Ersuchen von Amtes wegen weiter.
+3 Die Weiterleitung von Ersuchen, die Verweigerung von Informationen und die
+
+Verzögerung bei der Beantwortung sind auf dem Formular nach Absatz 1 zu begründen.
+
+5
 
 362.2
 
 Polizeikoordination und Dienstleistungen
 
-2 Erhält eine Behörde ein Ersuchen und ist sie dafür nicht zuständig, so leitet sie das
-Ersuchen von Amtes wegen weiter.
-3 Die Weiterleitung von Ersuchen, die Verweigerung von Informationen und die
-
-Verzögerung bei der Beantwortung sind auf dem Formular nach Absatz 1 zu begründen.
 4 Ist die Zustimmung einer Justizbehörde nötig, so fordert die ersuchte Strafverfol-
 
 gungsbehörde diese Zustimmung von Amtes wegen an.
@@ -282,15 +418,11 @@ die Informationen, um die ersucht wird, nicht als sachdienlich und erforderlich 
 
 2 Der Informationsaustausch ist zu verweigern, wenn:
 
+6
+
 a.
 
-4
-
 die Informationen als Beweismittel vor einer Justizbehörde verwendet werden sollen;
-
-Schengen-Informationsaustausch-Gesetz
-
-362.2
 
 b.
 
@@ -301,6 +433,10 @@ c.
 
 der Zugang zu den Informationen und deren Austausch durch eine Justizbehörde genehmigt werden muss und diese die Genehmigung verweigert
 hat.
+
+Schengen-Informationsaustausch-Gesetz
+
+362.2
 
 3. Abschnitt: Schlussbestimmungen
 Art. 13
@@ -320,13 +456,13 @@ Vollzug durch die Kantone
 
 Die Kantone wenden beim Vollzug von Bundesrecht dieses Gesetz an, soweit keine
 kantonalen Bestimmungen zum Informationsaustausch mit den anderen SchengenStaaten bestehen.
-Datum des Inkrafttretens: 1. Januar 20105
+Datum des Inkrafttretens: 1. Januar 20109
 
-5
+9
 
 Präsidialentscheid vom 25. Nov. 2009 (AS 2009 6915)
 
-5
+7
 
 362.2
 
@@ -336,7 +472,7 @@ Anhang 1
 (Art. 7 Abs. 1 und 11 Abs. 1)
 
 Straftaten nach schweizerischem Recht, die denjenigen des
-Rahmenbeschlusses 2002/584/JI6 entsprechen oder gleichwertig sind
+Rahmenbeschlusses 2002/584/JI10 entsprechen oder gleichwertig sind
 RB 2RB 2002/584/JI
 
 Straftaten nach schweizerischem Recht
@@ -348,7 +484,7 @@ Körperverletzung
 
 Tötung (vorsätzliche Tötung, Mord,
 Totschlag, Tötung auf Verlangen, Kindestötung), schwere Körperverletzung
-(Art. 111–114, 116 und 122 StGB7)
+(Art. 111–114, 116 und 122 StGB11)
 
 2.
 
@@ -389,15 +525,15 @@ Betrug
 
 Betrug (Art. 146 Abs. 1 und 2 StGB)
 
-6
+10
 
 Rahmenbeschluss des Rates vom 13. Juni 2002 über den Europäischen Haftbefehl und die
 Übergabeverfahren zwischen den Mitgliedstaaten, ABl. L 190 vom 18.7.2002, S. 1.
 Strafgesetzbuch, SR 311.0
 
-7
+11
 
-6
+8
 
 362.2
 
@@ -409,25 +545,22 @@ Straftaten nach schweizerischem Recht
 
 6.
 
-Betrugsdelikte, einschliesslich
-Betrug zum Nachteil der finanziellen Interessen der Europäischen
-Gemeinschaften im Sinne des
-Übereinkommens vom 26. Juli
-19958 aufgrund von Artikel K3 des
-Vertrags über die Europäische
-Union über den Schutz der finanziellen Interessen der Europäischen
-Gemeinschaften
-
-Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Check- und
+Betrügerischer Missbrauch einer DatenBetrugsdelikte, einschliesslich
+Betrug zum Nachteil der finanziel- verarbeitungsanlage, Check- und
 Kreditkartenmissbrauch, Zechprellerei,
+len Interessen der Europäischen
 Erschleichen einer Leistung, arglistige
+Gemeinschaften im Sinne des
 Vermögensschädigung, unwahre Angaben
-über kaufmännische Gewerbe, unwahre
-Angaben gegenüber Handelsregisterbehörden, Warenfälschung, betrügerischer
-Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen Nachlassvertrages (Art. 147–150, 151–155, 163
+Übereinkommens vom 26. Juli
+199512 aufgrund von Artikel K3 des über kaufmännische Gewerbe, unwahre
+Angaben gegenüber HandelsregisterVertrags über die Europäische
+behörden, Warenfälschung, betrügerischer
+Union über den Schutz der finanziellen Interessen der Europäischen Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen NachlassGemeinschaften
+vertrages (Art. 147–150, 151–155, 163
 und 170 StGB)
 Leistungs- und Abgabebetrug gemäss
-Bundesgesetz über das Verwaltungsstrafrecht (Art. 14 Abs. 1 VStR9)
+Bundesgesetz über das Verwaltungsstrafrecht (Art. 14 Abs. 1 VStR13)
 
 7.
 
@@ -437,12 +570,12 @@ Warenfälschung (Art. 155 StGB)
 Markenrechtsverletzung, betrügerischer
 Markengebrauch, Gebrauch unzutreffender Herkunftsangaben (Art. 61 Abs. 3,
 62 Abs. 1 und 2 sowie 64 Abs. 2
-MSchG10)
+MSchG14)
 Designrechtsverletzung (Art. 41 Abs. 2
-DesG11)
+DesG15)
 Urheberrechtsverletzung, Verletzung von
 verwandten Schutzrechten (Art. 67 Abs. 2
-und 69 Abs. 2 URG12)
+und 69 Abs. 2 URG16)
 
 8.
 
@@ -467,11 +600,11 @@ Hehlerei (Art. 160 StGB)
 
 Menschenhandel (Art. 182 StGB)
 
-8
-9
-10
-11
 12
+13
+14
+15
+16
 
 ABl. C 316 vom 27.11.1995, S. 49.
 BG vom 22. März 1974 über das Verwaltungsstrafrecht, SR 313.0
@@ -479,7 +612,7 @@ Markenschutzgesetz vom 28. Aug. 1992, SR 232.11
 Designgesetz vom 5. Okt. 2001, SR 232.12
 Urheberrechtsgesetz vom 9. Okt. 1992, SR 231.1
 
-7
+9
 
 362.2
 
@@ -519,7 +652,7 @@ und radioaktiven Substanzen
 Gefährdung durch Kernenergie, Radioaktivität und ionisierende Strahlen, strafbare
 Vorbereitungshandlungen (Art. 226bis und
 226ter StGB)
-Missachtung von Sicherheits- und Sicherungsmassnahmen des Kernenergiegesetzes (Art. 88 KEG13)
+Missachtung von Sicherheits- und Sicherungsmassnahmen des Kernenergiegesetzes (Art. 88 KEG17)
 
 17. Geldfälschung, einschliesslich
 der Euro-Fälschung
@@ -557,12 +690,12 @@ Munition und Sprengstoffen
 Gefährdung der öffentlichen Sicherheit
 mit Waffen (Art. 260quater StGB)
 Vergehen gemäss Waffengesetz
-(Art. 33 Abs. 1 und 3 WG14)
+(Art. 33 Abs. 1 und 3 WG18)
 
-13
-14
+17
+18
 
-8
+10
 
 Kernenergiegesetz vom 21. März 2003, SR 732.1
 Waffengesetz vom 20. Juni 1997, SR 514.54
@@ -599,37 +732,37 @@ Bestechung fremder Amtsträger
 Bestechen und sich bestechen lassen und
 unlauterer Wettbewerb gemäss Bundesgesetz gegen den unlauteren Wettbewerb
 (Art. 4a in Verbindung mit Art. 23
-UWG15)
+UWG19)
 
 27. Beihilfe zur illegalen Einreise
 und zum illegalen Aufenthalt
 
 Förderung der rechtswidrigen Ein- und
-Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a in Verbindung mit Abs. 3 AuG16)
+Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a in Verbindung mit Abs. 3 AuG20)
 
 28. Illegaler Handel mit Hormonen
 und anderen Wachstumsförderern
 
 Strafbestimmung des Bundesgesetzes
 über die Förderung von Turnen und
-Sport17 (Art. 11f)
+Sport21 (Art. 11f)
 Vergehen gemäss Lebensmittelgesetz
-(Art. 47 Abs. 1 und 2 LMG18)
+(Art. 47 Abs. 1 und 2 LMG22)
 Vergehen gemäss Heilmittelgesetz
-(Art. 86 Abs. 1 und 2 HMG19)
+(Art. 86 Abs. 1 und 2 HMG23)
 
 29. Illegaler Handel mit Kulturgütern,
 einschliesslich Antiquitäten und
 Kunstgegenstände
 
-Strafbestimmungen gemäss Kulturgütertransfergesetz (Art. 24–29 KGTG20)
+Strafbestimmungen gemäss Kulturgütertransfergesetz (Art. 24–29 KGTG24)
 
-15
-16
-17
-18
 19
 20
+21
+22
+23
+24
 
 BG vom 19. Dez. 1986 gegen den unlauteren Wettbewerb, SR 241
 BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer, SR 142.20
@@ -638,7 +771,7 @@ Lebensmittelgesetz vom 9. Okt. 1992, SR 817.0
 Heilmittelgesetz vom 15. Dez. 2000, SR 812.21
 Kulturgütertransfergesetz vom 20. Juni 2003, SR 444.1
 
-9
+11
 
 362.2
 
@@ -651,40 +784,40 @@ Straftaten nach schweizerischem Recht
 30. Illegaler Handel mit Organen und
 menschlichem Gewebe
 
-Vergehen gemäss Stammzellenforschungsgesetz (Art. 24 Abs. 1–3 StFG21)
+Vergehen gemäss Stammzellenforschungsgesetz (Art. 24 Abs. 1–3 StFG25)
 Missbrauch von Keimgut und Handeln
 ohne Einwilligung oder Bewilligung
 gemäss Fortpflanzungsmedizingesetz
-(Art. 32 und 34, FMedG22)
-Vergehen gemäss Transplantationsgesetz23 (Art. 69 Abs. 1 und 2)
+(Art. 32 und 34, FMedG26)
+Vergehen gemäss Transplantationsgesetz27 (Art. 69 Abs. 1 und 2)
 
 31. Illegaler Handel mit Drogen und
 psychotropen Stoffen
 
 Strafbestimmungen des Betäubungsmittelgesetzes (Art. 19 Ziff. 1 und 2
-BetmG24)
+BetmG28)
 
 32. Umweltkriminalität, einschliesslich
 des illegalen Handels mit bedrohten
 Tierarten oder mit bedrohten Pflanzen- und Baumarten
 
 Vergehen gemäss Umweltschutzgesetz
-(Art. 60 Abs. 1 USG25)
+(Art. 60 Abs. 1 USG29)
 Vergehen gemäss Gewässerschutzgesetz
-(Art. 70 Abs. 1 GSchG26)
-Strafbestimmungen des Strahlenschutzgesetzes (Art. 43 und 43a Abs. 1 StSG27)
-Strafbestimmungen des Gentechnikgesetzes (Art. 35 Abs. 1 und 2 GTG28)
+(Art. 70 Abs. 1 GSchG30)
+Strafbestimmungen des Strahlenschutzgesetzes (Art. 43 und 43a Abs. 1 StSG31)
+Strafbestimmungen des Gentechnikgesetzes (Art. 35 Abs. 1 und 2 GTG32)
 
-21
-22
-23
-24
 25
 26
 27
 28
+29
+30
+31
+32
 
-10
+12
 
 Stammzellenforschungsgesetz vom 19. Dez. 2003, SR 810.31
 Fortpflanzungsmedizingesetz vom 18. Dez. 1998, SR 810.11
@@ -704,39 +837,39 @@ Anhang 2
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-29
-30
-31
-32
 33
+34
+35
+36
+37
 
 a.
 
-Abkommen vom 26. Oktober 200429 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+Abkommen vom 26. Oktober 200433 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
 über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
 Entwicklung des Schengen-Besitzstands;
 
 b.
 
-Abkommen vom 26. Oktober 200430 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200434 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200431 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200435 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200532 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200536 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
 Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200833 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 200837 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
@@ -747,10 +880,10 @@ SR 0.362.32
 SR 0.362.33
 SR 0.632.311; noch nicht in Kraft getreten
 
-11
+13
 
 362.2
 
-12
+14
 
 Polizeikoordination und Dienstleistungen
