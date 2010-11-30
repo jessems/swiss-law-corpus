@@ -3,107 +3,72 @@ jurisdiction: "JU"
 number: "172.411"
 title: "Loi sur le Conseil consultatif des Jurassiens domiciliés à l’extérieur de la République et Canton du Jura"
 lang: "fr"
-version: "1991-03-01"
-source: "https://www.lexfind.ch/tolv/46516/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/46519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8721"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-172.411
+Loi sur le Conseil consultatif des Jurassiens domiciliés à l’extérieur de la République et Canton du Jura
 
-Loi
-sur le Conseil consultatif des Jurassiens domiciliés à
-l’extérieur de la République et Canton du Jura
 du 1er juillet 1981
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 98 de la Constitution cantonale1),
+
+vu l'article 98 de la Constitution cantonale[^1],
+
 arrête :
-Institution
 
-Article premier Il est institué un Conseil consultatif des Jurassiens
-domiciliés à l'extérieur du Canton (dénommé ci-après : "Conseil").
+###### Article premier Institution
 
-Mission
+Il est institué un Conseil consultatif des Jurassiens domiciliés à l'extérieur du Canton (dénommé ci-après : "Conseil").
 
-Art. 2 1 Le Conseil a pour mission de contribuer au développement
-culturel, économique et social de la République et Canton du Jura.
-2
+###### Art. 2 Mission
 
-A cette fin, il peut faire des suggestions au Gouvernement, lui
-communiquer des informations touchant les intérêts de l'Etat jurassien,
-se voir confier certaines tâches et être associé à l'activité d'institutions
-cantonales.
-Composition
+<sup>1</sup> Le Conseil a pour mission de contribuer au développement culturel, économique et social de la République et Canton du Jura.
 
-Art. 3 Le Conseil comprend quinze membres.
+<sup>2</sup> A cette fin, il peut faire des suggestions au Gouvernement, lui communiquer des informations touchant les intérêts de l'Etat jurassien, se voir confier certaines tâches et être associé à l'activité d'institutions cantonales.
 
-Nomination
+###### Art. 3 Composition
 
-Art. 4 1 Le Gouvernement nomme les membres du Conseil par appel et
-pour une période de quatre ans.
-2
+Le Conseil comprend quinze membres.
 
-Il peut renouveler leur mandat deux fois consécutivement.2)
+###### Art. 4 Nomination
 
-3
+<sup>1</sup> Le Gouvernement nomme les membres du Conseil par appel et pour la législature.[^2]
 
-Les associations groupant des Jurassiens établis à l'extérieur du
-Canton ont la possibilité de faire des propositions.
-Organisation
+<sup>2</sup> Il peut renouveler leur mandat deux fois consécutivement.[^3]
 
-Art. 5 1 Le Conseil s'organise lui-même et se donne un règlement
-soumis au Gouvernement pour approbation.
-2
+<sup>3</sup> Les associations groupant des Jurassiens établis à l'extérieur du Canton ont la possibilité de faire des propositions.
 
-Les activités du Conseil font l'objet d'une information qui figure dans le
-rapport établi par le Gouvernement au terme de la législature.
-Frais
+###### Art. 5 Organisation
 
-Art. 6 1 Les frais qu'entraîne l'activité du Conseil émargent au budget de
-la Chancellerie d'Etat.
+<sup>1</sup> Le Conseil s'organise lui-même et se donne un règlement soumis au Gouvernement pour approbation.
 
-1
+<sup>2</sup> Les activités du Conseil font l'objet d'une information qui figure dans le rapport établi par le Gouvernement au terme de la législature.
 
-172.411
+###### Art. 6 Frais
 
-2
+<sup>1</sup> Les frais qu'entraîne l'activité du Conseil émargent au budget de la Chancellerie d'Etat.
 
-Le règlement fixe le montant des indemnités dans les limites prévues
-selon l'ordonnance concernant les indemnités journalières et de
-déplacement des membres de commissions cantonales3).
-Référendum
+<sup>2</sup> Le règlement fixe le montant des indemnités dans les limites prévues selon l'ordonnance concernant les indemnités journalières et de déplacement des membres de commissions cantonales[^4].
 
-Art. 7 La présente loi est soumise au référendum facultatif.
+###### Art. 7 Référendum
 
-Exécution et
-entrée en
-vigueur
+La présente loi est soumise au référendum facultatif.
 
-Art. 8 1 Le Gouvernement est chargé de l'application de la présente loi.
-2
+###### Art. 8 Exécution et entrée en vigueur
 
-Il en fixe l'entrée en vigueur4).
+<sup>1</sup> Le Gouvernement est chargé de l'application de la présente loi.
+
+<sup>2</sup> Il en fixe l'entrée en vigueur[^5].
 
 Delémont, le 1er juillet 1981
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Auguste Hoffmeyer
-Le secrétaire : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Auguste Hoffmeyer Le secrétaire : Jean-Claude Montavon
 
-1)
-2)
-
-3)
-4)
-
-RSJU 101
-er
-Nouvelle teneur selon le ch. l de la loi du 22 novembre 1990, en vigueur depuis Ie 1
-mars 1991
-RSJU 172.356
-er
-1 janvier 1982
-
-2
+[^1]: RSJU 101
+[^2]:
+[^3]: Nouvelle teneur selon le ch. l de la loi du 22 novembre 1990, en vigueur depuis Ie 1er mars 1991
+[^4]: RSJU 172.356
+[^5]: 1er janvier 1982 5 Nouvelle teneur selon le ch. V de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
