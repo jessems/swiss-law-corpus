@@ -1,91 +1,74 @@
 ---
 jurisdiction: "JU"
 number: "181.111"
-title: "Ordonnance concernant l'exercice de la fonction de magistrat judiciaire à mi-temps"
+title: "Ordonnance concernant l'exercice de la fonction de juge et de procureur à temps partiel"
 lang: "fr"
-version: "2002-04-30"
-source: "https://www.lexfind.ch/tolv/45211/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/45214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8427"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-181.111
+Ordonnance concernant l'exercice de la fonction de juge et de procureur à temps partiel
 
-Ordonnance
-concernant l'exercice de la fonction de magistrat judiciaire
-à mi-temps
-du 30 avril 2002
+du 30 novembre 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 10, alinéa 3, et 73 de la loi d'organisation judiciaire du 23
-février 20001),
+
+vu les articles 10 et 73 de la loi d'organisation judiciaire du 23 février 2000[^1],
+
 arrête :
-Champ
-d'application
 
-Article premier La présente ordonnance règle l'exercice de la fonction
-de magistrat judiciaire à mi-temps.
+###### Article premier Champ d'application
 
-Conditions
-a) élections
+La présente ordonnance règle l'exercice de la fonction de juge et de procureur à temps partiel.
 
-Art. 2 1 La fonction de magistrat judiciaire à mi-temps ne peut être
-exercée qu'à la suite d'une élection ordinaire ou d'une élection
-complémentaire. L'intéressé doit annoncer son intention d'exercer à mitemps lorsqu'il présente sa candidature.
-2
+###### Art. 2 Terminologie
 
-Exceptionnellement, deux magistrats judiciaires peuvent, d'entente entre
-eux, réduire leur taux d'occupation à 50 % dès le début de la deuxième
-année de la période administrative, à condition qu'ils exercent au sein de
-la même autorité judiciaire et que le Parlement ait élu un magistrat au
-poste devenu vacant à la suite de la réduction du taux d'occupation des
-deux juges.
-b) défaut de
-candidat
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 Si aucun magistrat ou aucune personne éligible ne présente sa
-candidature pour occuper l'autre mi-temps, le président de l'autorité
-judiciaire compétente désigne un juge extraordinaire parmi les personnes
-éligibles jusqu'à ce que le Parlement ait pu procéder à l'élection
-complémentaire, au plus tard jusqu'à la prochaine élection ordinaire.
+###### Art. 3 Taux d'occupation minimal
 
-Exercice de la
-fonction
+Le taux d'occupation des juges et procureurs est au minimum de 50 %.
 
-Art. 4 1 La fonction est exercée à mi-temps jusqu'à la fin de la période
-administrative.
-2
+###### Art. 4 Conditions a) Temps partiel durable
 
-En cas de vacance partielle en cours de période, le Parlement procède
-à une élection complémentaire afin de pourvoir le poste entièrement. En
-l'absence de candidature, l'article 3 s'applique.
+<sup>1</sup> La fonction de juge ou de procureur à temps partiel ne peut en principe être exercée qu'à la suite d'une élection ordinaire ou d'une élection complémentaire.
 
-1
+<sup>2</sup> Un juge ou un procureur ou, d'entente entre eux, plusieurs juges appartenant à la même autorité judiciaire ou plusieurs procureurs, peuvent réduire leur taux d'occupation lorsqu'ils se soumettent à réélection pour une nouvelle législature, à condition que le poste devenu vacant suite à la réduction de leur taux d'occupation soit de 50 % au moins.
 
-181.111
-Organisation du
-travail
+<sup>3</sup> Si aucune personne éligible ne présente sa candidature pour occuper le poste devenu vacant, le président du Tribunal cantonal désigne un juge extraordinaire ou un procureur extraordinaire parmi les personnes éligibles jusqu'à ce que le Parlement ait pu procéder à l'élection complémentaire, au plus tard jusqu'à la prochaine élection ordinaire.
 
-Art. 5 1 Les magistrats judiciaires élus à mi-temps organisent leur travail
-selon un horaire garantissant le bon fonctionnement de l'autorité judiciaire
-au sein de laquelle ils exercent leur activité.
-2
+<sup>4</sup> Exceptionnellement, un juge ou un procureur ou, d'entente entre eux, plusieurs juges appartenant à la même autorité judiciaire ou plusieurs procureurs, peuvent réduire leur taux d'occupation dès le début de la deuxième année de la législature en cours, à condition que le Parlement ait élu un magistrat au poste devenu vacant suite à l’annonce de l'intention de réduire le taux d'occupation.
 
-Ils doivent notamment assurer le déroulement normal des procédures
-dont ils ont la responsabilité et le suivi des dossiers qui leur sont confiés.
-Entrée en
-vigueur
+<sup>5</sup> Avant de présenter sa candidature à temps partiel pour la première fois ou de réduire son taux d’activité, l'intéressé doit faire part de son intention au Parlement.
 
-Art. 6 La présente ordonnance entre en vigueur immédiatement.
-Delémont, le 30 avril 2002
+<sup>6</sup> S'il juge inopportun le fractionnement de postes qui lui est proposé, le Parlement peut le refuser, après avoir entendu l'avis des juges ou procureurs concernés, de l'autorité judiciaire et du Gouvernement.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Anita Rion
-Le chancelier : Sigismond Jacquod
+###### Art. 5 b) Temps partiel temporaire
 
-1)
+<sup>1</sup> Un juge ou un procureur peut demander la réduction de son taux d'occupation pour une durée déterminée n'excédant pas une année, prolongeable une seconde année au maximum, pour de justes motifs. Il indique préalablement la durée de réduction de son activité. Sur préavis de l'autorité judiciaire concernée et avec l'accord du chef du Département de la Justice, le président du Tribunal cantonal statue sur la demande et désigne un juge ou un procureur extraordinaire pour assurer son remplacement. Le taux d’occupation du juge ou du procureur qui réduit temporairement son activité ne peut être inférieur à 50 %. Celui du juge ou du procureur extraordinaire qui le remplace ne peut être inférieur à 20 %.
 
-RSJU 181.1
+<sup>2</sup> A la demande conjointe des magistrats concernés au sein d'une même autorité judiciaire et sur préavis de celle-ci, le chef du Département de la Justice peut autoriser des variations de leur taux d'occupation en cours de législature.
 
-2
+###### Art. 6 Organisation du travail
+
+<sup>1</sup> Les juges et procureurs élus à temps partiel organisent leur travail selon un horaire garantissant le bon fonctionnement de l'autorité judiciaire au sein de laquelle ils exercent leur activité.
+
+<sup>2</sup> Ils doivent notamment assurer le déroulement normal des procédures dont ils ont la responsabilité et le suivi des dossiers qui leur sont confiés.
+
+<sup>3</sup> Autant que possible, les postes de travail sont partagés.
+
+###### Art. 7 Abrogation
+
+L'ordonnance du 30 avril 2002 concernant l'exercice de la fonction de magistrat judiciaire à mi-temps est abrogée.
+
+###### Art. 8 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er décembre 2010.
+
+Delémont, le 30 novembre 2010
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Sigismond Jacquod
+
+[^1]: RSJU 181.1
