@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.112"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67840/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/67846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13222"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ ALLGEMEINE BESTIMMUNGEN
 
 Geltungsbereich
 
-Diese Verordnung gilt im Rahmen der Art. 1-3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
+Diese Verordnung gilt im Rahmen der Art. 1–3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
 beschäftigten Personen, soweit die Spezialgesetzgebung für einzelne Personalkategorien keine abweichenden
 Bestimmungen enthält.
 § 2
@@ -39,8 +39,8 @@ am Nachmittag zwischen 14.00 Uhr und 17.00 Uhr geöffnet. 5
 
 Betriebsschliessung
 
-1 Der Betrieb ist geschlossen vom 24. Dezember mittags bis und mit dem 2. Januar; fällt der 24. Dezember auf einen
-Montag oder der 3. Januar auf einen Freitag, ist er an diesen Tagen ebenfalls geschlossen.
+1 Der Betrieb ist geschlossen vom 23. Dezember, 17.00 Uhr bis und mit dem 2. Januar; fällt der 3. Januar auf einen
+Freitag, ist er an diesem Tag ebenfalls geschlossen. 6
 2 Die gemäss Abs. 1 ausfallende Arbeitszeit ist verteilt auf das ganze Jahr vorzuholen.
 3 Für einzelne Mitarbeiterinnen und Mitarbeiter kann die Direktionsvorsteherin oder der Direktionsvorsteher besondere
 Vorschriften erlassen.
@@ -113,9 +113,9 @@ Teilnahme an Sitzungen als Behördenmitglied gemäss § 26 Entlöhnungsverordnun
 2. unbezahlte
 
 Alle übrigen Abwesenheiten gelten nicht als Arbeitszeit und haben in der Regel ausserhalb der Blockzeit zu erfolgen.
-Art. 9a
-
 3. Gemeinschaftsaktivitäten 5
+
+§ 9a
 
 1 Für Gemeinschaftsaktivitäten dürfen die Direktionen je Kalenderjahr höchstens einen halben Arbeitstag als bezahlte
 Abwesenheit zu Lasten des Arbeitgebers oder der Arbeitgeberin aufwenden. Es dürfen auch zwei Jahre zusammen
@@ -144,7 +144,7 @@ Unter Vorbehalt von § 6 können die Mitarbeiterinnen und Mitarbeiter Beginn, Mi
 Arbeitszeit frei wählen, sofern aus betrieblichen Gründen keine weiteren Einschränkungen angeordnet werden.
 § 12
 
-... 5
+… 5
 
 § 13
 
@@ -163,7 +163,7 @@ vorgesetzten Person. 5
 1 Zeitguthaben oder Zeitschulden können im Umfang von höchstens 40 Stunden auf das Folgejahr übertragen werden.
 Zeitguthaben, die 40 Stunden übersteigen, verfallen. Zeitschulden werden durch Lohnabzug gemäss § 24 der
 Entlöhnungsverordnung 4 ausgeglichen, soweit sie 40 Stunden übersteigen.
-2 ... 5
+2… 5
 
 § 15
 
@@ -182,13 +182,9 @@ Die Arbeitszeit kann jeweils für ein Jahr in folgenden Bandbreiten vereinbart w
 Variante
 
 Wöchentliche
-Arbeitszeit in
-Stunden
+Arbeitszeit in Stunden
 
-Jahreslohn in
-Prozenten
-
-Kompensationstage
+Jahreslohn in Prozenten Kompensationstage
 
 1
 
@@ -300,7 +296,7 @@ der Personalverordnung.
 IV.
 § 19
 
-... 5
+… 5
 JAHRESARBEITSZEIT
 Grundsatz
 
@@ -331,6 +327,7 @@ angerechnet. § 8 ist anwendbar.
 Beendigung des Arbeitsverhältnisses
 
 1 Bei Beendigung des Arbeitsverhältnisses vor dem Jahresende ist der Stundensaldo nach Möglichkeit während der
+
 Kündigungsfrist auszugleichen.
 2 Der verbleibende Saldo wird gemäss § 24 der Entlöhnungsverordnung 4 ausbezahlt beziehungsweise
 
@@ -398,11 +395,9 @@ Der Ausgleich von Überzeit durch Freizeit hat grundsätzlich binnen eines Jahre
 2 Die Entschädigung je Stunde Überzeit richtet sich nach § 24 der Entlöhnungsverordnung 4 .
 
 VI.
-
-BESONDERE BESTIMMUNGEN
-
 § 29
 
+BESONDERE BESTIMMUNGEN
 Zeiterfassung 5
 
 Die Mitarbeiterinnen und Mitarbeiter erfassen täglich ihre Arbeitszeit und ihre Leistungen. Vorgesetzte sowie
@@ -444,3 +439,7 @@ NG 165.113
 5
 
 Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1869; in Kraft seit 1. Januar 2008
+
+6
+
+Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1833; in Kraft seit 1. Dezember 2010
