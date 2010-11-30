@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101101-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2010)
+vom 4. April 2007 (Stand am 1. Dezember 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -739,8 +739,8 @@ Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS
 26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom 29. Juli
 2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503), Ziff. I
 der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010 (AS 2010 4479),
-der V des EFD vom 14. Okt. 2010 (AS 2010 4607) und der V der OZD vom 28. Okt.
-2010, in Kraft seit 1. Nov. 2010 (AS 2010 5015).
+der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD vom 28. Okt. 2010
+(AS 2010 5015) und vom 26. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5831).
 SR 632.10 Anhang
 
 631.012
@@ -1208,13 +1208,13 @@ brutto
 
 1.85
 —.50
-6.50
+2. ––
 ––.60
 2.50
 frei
 4.––
 6.50
-4.––
+3.––
 20.—
 20.—
 20.—
@@ -1441,7 +1441,7 @@ Futtermittelanfall
 40.—
 1.—
 10.—
-9. —
+8.40
 10.—
 10.—
 
@@ -2780,7 +2780,7 @@ frei
 zu technischen
 Zwecken
 
-––.20
+frei
 
 als Nährstoff für
 Bakterien bei der
@@ -2789,14 +2789,14 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-zur industriellen
-Weiterverarbeitung
-zur industriellen
-Weiterverarbeitung
-zur industriellen
-Weiterverarbeitung
-
 frei
+
+zur industriellen
+Weiterverarbeitung
+zur industriellen
+Weiterverarbeitung
+zur industriellen
+Weiterverarbeitung
 
 6.—
 
