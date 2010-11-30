@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.441"
 title: "Loi instituant le Conseil scolaire"
 lang: "fr"
-version: "1983-01-01"
-source: "https://www.lexfind.ch/tolv/50298/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/50300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9509"
 format: "pdf"
 ---
@@ -18,6 +18,7 @@ du 1er juillet 1982
 Le Parlement de la République et Canton du Jura,
 vu l'article 41 de la Constitution cantonale1),
 arrête :
+
 Caractère et
 mission
 
@@ -50,19 +51,20 @@ départements concernés.
 
 Il remplit en outre les tâches et exerce les compétences qui lui sont
 dévolues par la législation.
+
 Composition
 
 Art. 3 1 Le Conseil scolaire se compose de dix-neuf membres :
 a) six représentants des enseignants, dont un issu de l'enseignement
 privé;
 b) un représentant de l'éducation des adultes;
-c) six représentants de parents d'élèves, dont un issu des associations
-de parents d'enfants handicapés et un issu des milieux étrangers;
-d) deux représentants des étudiants;
 
 1
 
 172.441
+c) six représentants de parents d'élèves, dont un issu des associations
+de parents d'enfants handicapés et un issu des milieux étrangers;
+d) deux représentants des étudiants;
 e) deux représentants des apprentis;
 f) un représentant des syndicats et un représentant des associations
 patronales.
@@ -90,14 +92,14 @@ représentation géographique ainsi que de l'équilibre nécessaire entre les
 divers degrés de l'enseignement.
 2
 
-Les membres du Conseil scolaire sont nommés pour une période de
-quatre ans, à l'exception des représentants des étudiants et des
-apprentis, qui le sont pour une période de deux ans; ils sont rééligibles
-une fois.
+Les membres du Conseil scolaire sont nommés pour la législature, à
+l'exception des représentants des étudiants et des apprentis, qui le sont
+pour une période de deux ans; leur mandat est renouvelable une fois.3)
+
 Organisation
 
-Art. 5 1 Le Conseil scolaire se constitue lui-même; il nomme son
-président et son vice-président pour quatre ans.
+Art. 5 1 Le Conseil scolaire se constitue lui-même; il désigne son
+président et son vice-président pour la législature.3)
 2
 
 Fonctionnement
@@ -133,9 +135,16 @@ Le secrétaire : Jean-Claude Montavon
 
 1)
 2)
+3)
 
 RSJU 101
-er
-1 janvier 1983
+1er janvier 1983
+Nouvelle teneur selon le ch. VI de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
+2010
 
 3
+
+172.441
+
+4
