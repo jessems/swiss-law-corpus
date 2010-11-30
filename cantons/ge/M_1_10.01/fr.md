@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169558/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/169559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
@@ -71,6 +71,17 @@ d) le prix de la transaction avec répartition des valeurs des terres en fonctio
 e) le motif de l’opération;
 f) le projet d’acte.
 3 A cet effet, la commission peut établir un formulaire servant à récolter les informations nécessaires.
+Art. 6A (9) Offre publique d'achat
+1 L'appel d'offres doit notamment contenir :
+a) l'indication selon laquelle l'offre s'adresse en priorité aux exploitants à titre personnel et intervient en application de l'article 64, alinéa 1, lettre f, de la loi fédérale sur le doit
+foncier rural, du 4 octobre 1991;
+b) le numéro de la parcelle considérée;
+c) la commune ainsi que la zone d'aménagement;
+d) la surface de la parcelle;
+e) le prix maximum licite autorisé; en cas de constructions, d'infrastructures ou de capital-plantes, le prix de ceux-ci doit être spécifié séparément.
+2 Un délai minimum de 4 semaines doit être accordé pour répondre à l'appel.
+3 L’appel d’offres doit faire l'objet d'une publication dans la Feuille d'avis officielle, ainsi que dans 2 revues professionnelles agricoles d'importance régionale.
+4 La copie de l'appel d'offres ainsi que la totalité des réponses et offres formulées sont communiquées à la commission.
 Art. 7 Décision de la commission
 La commission adresse sa décision aux parties intéressées et en transmet une copie à la direction générale (7).
 
@@ -83,6 +94,7 @@ b) le feuillet du registre foncier;
 c) l’état de contenance.
 Art. 9 Décision de la commission
 1 La commission adresse sa décision et le rapport d’expertise au requérant et en transmet une copie à la direction générale (7).
+
 2 Si l’estimation à la valeur de rendement est sollicitée en vue d’une taxation fiscale, le rapport d’expertise est transmis à l’administration fiscale cantonale.
 
 Section 4 Constatation de l’assujettissement
@@ -92,7 +104,6 @@ soumis ou n’est pas soumis à la loi fédérale.
 2 La commission rend une décision et requiert, le cas échéant, l’une des mentions prévues à l’article 86 de la loi fédérale.
 3 La décision est adressée au requérant et une copie est transmise à la direction générale (7).
 Art. 10A(2) Immeubles situés en zone de développement
-
 1 Le notaire peut constater qu’une transaction portant sur un immeuble situé en zone de développement, dont la zone ordinaire est agricole, n’est pas assujettie à la loi :
 a) si l’immeuble est bâti;
 b) s’il est au bénéfice d’une autorisation de construire entrée en force;
@@ -141,6 +152,7 @@ Entrée en vigueur
 30.04.2008
 11.11.2008
 18.05.2010
+10.11.2010
 
 24.03.1994
 17.10.1995
@@ -150,6 +162,7 @@ Entrée en vigueur
 08.05.2008
 11.11.2008
 18.05.2010
+01.12.2010
 
 Modifications :
 1. n.t. : 2/2
@@ -160,3 +173,4 @@ Modifications :
 6. n.t. : 2/2
 7. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4, 3/2, 3/4, 4, 5/4, 7, 9/1, 10/3)
 8. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
+9. n. : 6A
