@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
 lang: "fr"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/106380/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/106386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -174,7 +174,7 @@ Conseil-exécutif pour les impôts directs de l'année de taxation concernée.
 IV. Exonérations de la taxe cantonale
 Art. 13
 Exonérations de la taxe fixées d'office
-Les exonérations de la taxe conformes à l'article 3, 2e alinéa, lettres a et b de la loi sur l'imposition des
+Les exonérations de la taxe conformes à l'article 3, 2e alinéa, lettres a et bde la loi sur l'imposition des
 véhicules routiers [RSB 761.611] sont fixées d'office dans le cadre de la procédure d'immatriculation.
 Art. 14
 Véhicules de la Confédération
@@ -311,3 +311,8 @@ Modifications
 ROB 04–84 ( art. 71); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 1. 2005
 28.2.2007 O
 ROB 07–37; en vigueur dès le 1. 6. 2007
+16.12.2009 O
+ROB 10–9; abrogé par ROB 10–82
+
+20.10.2010 O
+ROB 10–82; en vigueur dès le 1. 12. 2010
