@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/43910/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/43911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ durch.
 3) SR 142.20
 4) Seite 593
 
-1.01.2010
+1.01.2011
 
 1
 
@@ -82,13 +82,14 @@ und Meldungen
 
 Rückforderung
 
+Pflichten und Verfahren
+
 Art. 6
 1
 Ausländerinnen und Ausländer haben die An- und Abmeldung bei der
 zuständigen Behörde ihres Wohnortes vorzunehmen.
-2
-Ein Adresswechsel innerhalb des Wohnortes ist der zuständigen Behörde
-innert acht Tagen zu melden.
+2 1)
+Ein Adresswechsel innerhalb des Wohnortes ist der zuständigen Behörde innert 14 Tagen zu melden.
 Art. 7
 Die zuständige Dienststelle verfügt die Rückforderung der entstandenen
 Kosten der öffentlichen Hand bei Personen, die eine Verpflichtungserklärung im Rahmen des Einreiseverfahrens einer Drittperson abgegeben haben.
@@ -96,33 +97,36 @@ Art.
 
 Vertrauensärztliche Untersuchung
 
-2
-
-Pflichten und Verfahren
-
 8
 
 Die zuständigen Behörden können ausländische Personen verpflichten,
 sich einer vertrauensärztlichen Untersuchung zu unterziehen, sofern der
 Gesundheitszustand bei der Anwendung der Ausländer- und Asylgesetzgebung von Bedeutung ist.
-2
-Bei Verweigerung der vertrauensärztlichen Untersuchung hat die Ausländerin oder der Ausländer die Folgen der Beweislosigkeit zu tragen.
 1
 
-1.01.2010
+1) Fassung gemäss Artikel 40 Ziffer 2 EGzAHVG/IVG, BR 544.000; am 1. De-
+
+zember 2010 in Kraft getreten.
+
+2
+
+1.01.2011
 
 EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
 618.100
 
+Bei Verweigerung der vertrauensärztlichen Untersuchung hat die Ausländerin oder der Ausländer die Folgen der Beweislosigkeit zu tragen.
+2
+
 Art. 9
+1
 Sämtliche kantonalen und kommunalen Behörden sowie die Arbeitgeber Auskunftspflicht,
 sind im Zusammenhang mit ausländer- und asylrechtlichen Verfahren ver- Akteneinsichtsrecht
 pflichtet, den zuständigen Dienststellen auf Begehren hin Auskünfte zu
 erteilen und Akteneinsicht zu gewähren.
 2
 Die Regierung bestimmt, welche Informationen und Akten von kommunalen und kantonalen Behörden unaufgefordert den zuständigen Dienststellen mitgeteilt und zugestellt werden müssen.
-1
 
 III.
 
@@ -150,19 +154,18 @@ Art. 12
 Die zuständige Dienststelle kann bei der Erteilung oder Verlängerung Integrationsvervon Aufenthalts- oder Kurzaufenthaltsbewilligungen Integrationsverein- einbarungen
 barungen gemäss dem Bundesgesetz über Ausländerinnen und Ausländer
 abschliessen.
-2
-Kantonale und kommunale Behörden können in ihrem Zuständigkeitsbereich über gesetzliche Verpflichtungen mit den Ausländerinnen und Ausländern weiterführende Vereinbarungen zur Integration abschliessen.
 
-1.01.2010
+1.01.2011
 
 3
 
 618.100
 
 EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
-Wird diesen Verpflichtungen ohne entschuldbaren Grund nicht nachgekommen, ergreifen die Behörden Massnahmen im Rahmen der gesetzlichen Grundlagen ihres Kompetenzbereichs.
-
+Kantonale und kommunale Behörden können in ihrem Zuständigkeitsbereich über gesetzliche Verpflichtungen mit den Ausländerinnen und Ausländern weiterführende Vereinbarungen zur Integration abschliessen.
 3
+Wird diesen Verpflichtungen ohne entschuldbaren Grund nicht nachgekommen, ergreifen die Behörden Massnahmen im Rahmen der gesetzlichen Grundlagen ihres Kompetenzbereichs.
+2
 
 Finanzielle
 Beiträge
@@ -171,8 +174,6 @@ Integrationspauschale
 
 Steuerung und
 Koordination
-
-Information
 
 4
 
@@ -202,22 +203,21 @@ der Planung von integrationsrelevanten Massnahmen beizuziehen.
 3
 Die Gemeinden bezeichnen für die zuständige kantonale Dienststelle
 eine Ansprechstelle für Integrationsfragen.
-Art. 16
-Die zuständige Dienststelle stellt die Umsetzung der bundesrechtlichen
-Informationspflicht des Kantons und der Gemeinden gegenüber Ausländerinnen und Ausländern sowie der Öffentlichkeit sicher.
 
-1
-
-1.01.2010
+1.01.2011
 
 EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
 618.100
 
+Art. 16
+Die zuständige Dienststelle stellt die Umsetzung der bundesrechtlichen Information
+Informationspflicht des Kantons und der Gemeinden gegenüber Ausländerinnen und Ausländern sowie der Öffentlichkeit sicher.
+2
 Sie ist verantwortlich für den Informations- und Erfahrungsaustausch mit
 den von Migrationsfragen betroffenen kantonalen Behörden sowie mit
 den Gemeinden.
-2
+1
 
 IV.
 
@@ -254,18 +254,18 @@ Art. 21
 Die richterliche Behörde entscheidet in der Regel unmittelbar nach der 4. Entscheid und
 Eröffnung
 mündlichen Verhandlung.
-2
-Der Entscheid wird nach Möglichkeit sofort mündlich eröffnet und nachträglich in einer Amtssprache schriftlich und begründet zugestellt.
-3
-Im Entscheid ist auf das Recht und die Voraussetzungen, ein Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
 
-1.01.2010
+1.01.2011
 
 5
 
 618.100
 
 EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+Der Entscheid wird nach Möglichkeit sofort mündlich eröffnet und nachträglich in einer Amtssprache schriftlich und begründet zugestellt.
+3
+Im Entscheid ist auf das Recht und die Voraussetzungen, ein Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
+2
 
 Verlängerung der
 Ausschaffungshaft
@@ -286,10 +286,6 @@ Verlängerung der Haft ein.
 Haftentlassungsgesuch
 
 Disziplinarwesen
-
-Ausreise- und
-Vollzugskosten,
-Rückkehrförderung
 
 6
 
@@ -313,24 +309,27 @@ des Radio- und TV-Konsums;
 7. Arrest bis zu 20 Tagen.
 3
 Die gleichzeitige Anordnung mehrerer Disziplinarmassnahmen ist zulässig. Zelleneinschluss und Arrest dürfen nicht gleichzeitig angeordnet werden.
-Art. 26
-1
-Die Ausländerin oder der Ausländer hat in der Regel sämtliche Ausreiseund Vollzugskosten selbst zu tragen.
-2
-Die zuständige Dienststelle kann zur Förderung der Rückkehr einem
-ausreisepflichtigen Ausländer oder einer ausreisepflichtigen Ausländerin
-1.01.2010
+
+1.01.2011
 
 EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
 618.100
 
+Art. 26
+Die Ausländerin oder der Ausländer hat in der Regel sämtliche Ausreise- Ausreise- und
+Vollzugskosten,
+und Vollzugskosten selbst zu tragen.
+Rückkehr2
+Die zuständige Dienststelle kann zur Förderung der Rückkehr einem förderung
+ausreisepflichtigen Ausländer oder einer ausreisepflichtigen Ausländerin
 eine einmalige Rückkehrhilfe in der Höhe von höchstens 3 000 Franken
 ausrichten. Ausgeschlossen von der Gewährung dieser Rückkehrhilfe sind
 Personen, welche Rückkehrhilfeleistungen gemäss Asylgesetz 1) erhalten.
 3
 Ein Anspruch auf die Ausrichtung der kantonalen Rückkehrhilfe besteht
 nicht. Im Entscheidungsprozess kommt der Ausländerin oder dem Ausländer keine Parteistellung zu.
+1
 
 V.
 
@@ -360,21 +359,22 @@ STRAFRECHTSPFLEGE
 Art. 29
 Die Mitarbeiterinnen und Mitarbeiter der kommunalen und kantonalen VerzeigungsBehörden sind zur Strafanzeige verpflichtet, wenn sie beim Vollzug der pflicht
 Ausländer- und Asylgesetzgebung von Widerhandlungen gegen Vorschriften der Ausländer- und Asylgesetzgebung Kenntnis erhalten.
-Art. 30
-Widerhandlungen gegen dieses Gesetz und dessen Ausführungsbestim- Strafbestimmungen
-mungen 3) werden mit Busse bis zu 2 000 Franken bestraft.
 
 1) SR 142.31
 2) BR 370.100
-3) BR 618.120
 
-1.01.2010
+1.01.2011
 
 7
 
 618.100
 
+Strafbestimmungen
+
 EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+
+Art. 30
+Widerhandlungen gegen dieses Gesetz und dessen Ausführungsbestimmungen 1) werden mit Busse bis zu 2 000 Franken bestraft.
 
 VI.
 Änderung von
@@ -411,17 +411,27 @@ von diesem Gesetz ausgenommen.
 
 Übergangsrecht
 
-Referendum,
-Inkrafttreten
-
 Art. 32
 1
 Hängige Verfahren werden auch nach Inkrafttreten dieses Gesetzes nach
 bisherigem Recht weitergeführt.
 2
 Das Rechtsmittelverfahren richtet sich nach neuem Recht, wenn bei dessen Inkrafttreten die Rechtsmittelfrist noch nicht abgelaufen ist.
+
+1) BR 618.120
+
+8
+
+1.01.2011
+
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+
+618.100
+
 Art. 33
+Referendum,
 Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Inkrafttreten
 2
 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
 1
@@ -429,6 +439,6 @@ Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
 1) Die Referendumsfrist ist am 18. März 2009 unbenutzt abgelaufen.
 2) Mit RB vom 30. Juni 2009 auf den 1. August 2009 in Kraft gesetzt.
 
-8
+1.01.2011
 
-1.01.2010
+9
