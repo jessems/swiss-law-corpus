@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "853.21"
 title: "Loi sur la politique de la jeunesse"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/50689/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/50691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9579"
 format: "pdf"
 ---
@@ -83,8 +83,8 @@ personnes concernées et du principe de subsidiarité.
 3
 
 L'enfant a le droit d'exprimer librement son opinion sur toute question le
-concernant; son avis est pris en considération en tenant compte de son âge et
-de son degré de maturité.
+concernant; son avis est pris en considération en tenant compte de son âge
+et de son degré de maturité.
 SECTION 2 : Des diverses mesures
 Promotion de la
 jeunesse
@@ -196,7 +196,6 @@ compétences d'autres organismes dans les cas d'urgence.
 Les mesures de droit pénal sont ordonnées et exécutées par le Tribunal des
 mineurs, en collaboration, le cas échéant, avec les institutions éducatives et
 médicales cantonales et extracantonales.
-
 Droit d'aviser
 
 Art. 12 Toute personne qui constate ou dispose d'éléments fondés pour
@@ -411,8 +410,9 @@ et du Gouvernement.
 5
 
 Elle est composée d'au moins neuf membres issus des milieux concernés,
-nommés par le Gouvernement pour une période de quatre ans, renouvelable.
-Deux membres du bureau du Parlement de la jeunesse en font partie de droit.
+nommés par le Gouvernement pour la législature; leur mandat est
+renouvelable. Deux membres du bureau du Parlement de la jeunesse en font
+partie de droit.9)
 6
 
 Le délégué à la jeunesse participe aux séances de la commission avec voix
@@ -494,3 +494,12 @@ Texte inséré dans ladite loi
 1er février 2007
 
 9
+
+853.21
+
+9)
+
+Nouvelle teneur selon le ch. XXV de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+
+10
