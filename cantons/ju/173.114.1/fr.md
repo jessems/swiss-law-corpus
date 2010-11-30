@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.114.1"
 title: "Règlement de la commission du personnel de l’administration jurassienne"
 lang: "fr"
-version: "1991-01-15"
-source: "https://www.lexfind.ch/tolv/49074/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/49077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9263"
 format: "pdf"
 ---
@@ -14,16 +14,17 @@ format: "pdf"
 Règlement
 de la commission du personnel de l’administration
 jurassienne
+(Abrogé le 18 décembre 2013)
 du 31 mai 1990
 
 Le Parlement de la République et Canton du Jura,
 vu l'article 53 de la loi du 26 octobre 1978 sur le statut des magistrats,
 fonctionnaires et employés de la République et Canton du Jura1),
 arrête :
+
 Nature
 
-Article premier
-La commission du personnel de l'administration
+Article premier La commission du personnel de l'administration
 jurassienne (dénommée ci-après : "commission") est le représentant de
 l'ensemble du personnel de l'administration vis-à-vis du Gouvernement.
 
@@ -54,22 +55,22 @@ souverainement.
 3
 
 Le Syndicat des enseignants jurassiens a droit à un siège
-d'observateur, ce siège étant réservé à un membre du syndicat rémunéré
-selon l'échelle des traitements applicable aux fonctionnaires.
-Nomination
-
-Art. 4 1 Sur proposition des organisations concernées, les membres de
-la commission sont nommés par le Gouvernement pour une période de
-quatre ans; ils sont rééligibles deux fois consécutivement.
+d'observateur, ce siège étant réservé à un membre du syndicat
+rémunéré selon l'échelle des traitements applicable aux fonctionnaires.
 
 1
 
 173.114.1
 
+Nomination
+
+Art. 4 1 Sur proposition des organisations concernées, les membres de
+la commission sont nommés par le Gouvernement pour la législature;
+leur mandat est renouvelable deux fois consécutivement.5)
 2
 
-Un membre nommé en cours de période exerce ses fonctions jusqu'à la
-fin de celle-ci.
+Un membre nommé en cours de période exerce ses fonctions jusqu'à
+la fin de celle-ci.
 Organisation
 
 Art. 5 1 La commission désigne son président et son vice-président.
@@ -77,19 +78,19 @@ Art. 5 1 La commission désigne son président et son vice-président.
 
 Convocation
 
+Le secrétariat est assumé par le Service du personnel.
+
 Art. 6 1 La commission se réunit au moins quatre fois par année.
 2
 
+Elle est convoquée par le président ou à la demande de trois
+membres.
 Délibérations
 
 Rapport
 
-Le secrétariat est assumé par le Service du personnel.
-
-Elle est convoquée par le président ou à la demande de trois membres.
-
-Art. 7 1 La commission ne peut délibérer que si cinq membres au moins
-sont présents.
+Art. 7 1 La commission ne peut délibérer que si cinq membres au
+moins sont présents.
 2
 
 Le président participe au vote et tranche en cas d'égalité.
@@ -98,8 +99,8 @@ Le président participe au vote et tranche en cas d'égalité.
 
 Les délibérations sont consignées dans un procès-verbal.
 
-Art. 8 1 La commission adresse un rapport au Gouvernement sur toutes
-les questions qu'elle traite.
+Art. 8 1 La commission adresse un rapport au Gouvernement sur
+toutes les questions qu'elle traite.
 2
 
 Avant de prendre une décision, le Gouvernement informe la
@@ -110,42 +111,42 @@ Collaboration
 
 La commission peut demander la discussion.
 
-Art. 9 1 A la demande du président de la commission, le chef du Service
-du personnel assiste aux séances.
+Art. 9 1 A la demande du président de la commission, le chef du
+Service du personnel assiste aux séances.
 2
 
-Lorsque la nature particulière d'un objet à traiter l'oblige, la commission
-peut, avec l'accord du département concerné, inviter d'autres membres
-du personnel de l'Etat à lui fournir des renseignements ou, au besoin, à
-assister aux séances.
+Lorsque la nature particulière d'un objet à traiter l'oblige, la
+commission peut, avec l'accord du département concerné, inviter
+d'autres membres du personnel de l'Etat à lui fournir des
+renseignements ou, au besoin, à assister aux séances.
 Secret des
 délibérations
 
-Art. 10 Les informations données à la commission à titre confidentiel ou
-traitées par elle comme telles relèvent du secret de fonction.
-
-Indemnisation
-
-Art. 11 Les membres de la commission sont indemnisés conformément
-à l'ordonnance concernant le remboursement des dépenses des
-magistrats, fonctionnaires et employés de la République et Canton du
-Jura3).
-
-Abrogation du
-droit en vigueur
-
-Art. 12 Le règlement du 6 décembre 1978 concernant la commission du
-personnel est abrogé.
+Art. 10 Les informations données à la commission à titre confidentiel
+ou traitées par elle comme telles relèvent du secret de fonction.
 
 2
 
 173.114.1
 
+Indemnisation
+
+Art. 11
+Les membres de la commission sont indemnisés
+conformément à l'ordonnance concernant le remboursement des
+dépenses des magistrats, fonctionnaires et employés de la République
+et Canton du Jura3).
+
+Abrogation du
+droit en vigueur
+
+Art. 12 Le règlement du 6 décembre 1978 concernant la commission
+du personnel est abrogé.
+
 Entrée en
 vigueur
 
-Art. 13
-Le Gouvernement fixe l'entrée en vigueur4) du présent
+Art. 13 Le Gouvernement fixe l'entrée en vigueur4) du présent
 règlement.
 Delémont, le 31 mai 1990
 
@@ -159,13 +160,20 @@ Le secrétaire : Jean-Claude Montavon
 
 3)
 4)
+5)
 
 RSJU 173.11
 Nouvelle teneur selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
 RSJU 173.461
-er
-1 janvier 1991
+1er janvier 1991
+Nouvelle teneur selon le ch. VIII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
+2010
 
 3
+
+173.114.1
+
+4
