@@ -1,511 +1,455 @@
 ---
 jurisdiction: "GR"
 number: "171.210"
-title: "Übergangsbestimmungen für den Vollzug des Registerharmonisierungsgesetzes"
+title: "Verordnung zum Gesetz über die Einwohnerregister"
 lang: "rm"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/51643/rm"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/51649/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9783"
 format: "pdf"
 ---
 
 171.210
 
-Disposiziuns transitoricas per l'execuziun da
-la lescha davart l'armonisaziun dals registers
-(DTpLAR)
-sa basond sin l'art. 21 da la lescha federala dals 23 da zercladur 2006 davart l'armonisaziun dals registers d'abitants e d'auters registers uffizials da
-persunas (LAR) 1)
-relaschadas da la regenza ils 16 da settember 2008
+Ordinaziun tar la lescha davart ils registers d'abitantas e
+d'abitants (ordinaziun davart ils registers d'abitantas e
+d'abitants, ORAb)
+dals 26-10-2010 (versiun dals 01-12-2010)
 
-I.
+relaschada da la regenza ils 26 d'october 2010
 
-Disposiziuns generalas
-
+1. Disposiziuns generalas
 Art. 1
-Fin ch'ina lescha formala vegn messa en vigur, reglan questas disposiziuns Intent
-transitoricas l'execuziun da la lescha federala davart l'armonisaziun dals
-registers d'abitants e d'auters registers uffizials da persunas (lescha davart
-l'armonisaziun dals registers) 2).
+Cumpetenza
+1
+Il departament d'economia publica e fatgs socials è il post cumpetent per coordinar
+e per realisar l'armonisaziun dals registers sco er per controllar sia qualitad tenor il
+dretg surordinà.
+2
+El è ultra da quai il post da cussegliaziun e da consultaziun en chaussas da
+l'armonisaziun dals registers.
 Art. 2
+Noziuns
 1
-Per l'execuziun da questas disposiziuns transitoricas èn cumpetentas las Cumpetenza
-vischnancas, nun ch'il chantun vegnia declerà expressivamain sco cumpe- ed execuziun
-tent.
-2
-Tar il chantun è cumpetent il departament d'economia publica e fatgs socials, il qual è plinavant il post cumpetent per l'armonisaziun dals registers
-tenor il dretg surordinà.
-Art. 3
-1
-La significaziun da las noziuns en questas disposiziuns transitoricas sa Noziuns e
-drizza tenor las definiziuns da la lescha davart l'armonisaziun dals regi- scursanidas
-sters 3) e dals relaschs executivs respectivs.
-2
-Sco ovras industrialas valan ovras idraulicas, ovras da gas ed ovras electricas dal stadi ubain manaschis ch'èn organisads tenor il dretg privat e che
-han ina incumbensa da provediment tenor il dretg public.
-3
-I vegnan duvradas las suandantas scursanidas:
-a) REA: register federal dals edifizis e da las abitaziuns;
-1) CS 431.02
-2) CS 431.02
-3) CS 431.02
-
-1-1-2009
-
-1
-
-171.210
-
-Execuziun da la lescha davart l'armonisaziun dals registers
+En questa ordinaziun signifitgan:
+a)
+REA: register federal dals edifizis e da las abitaziuns;
 b)
-c)
-d)
-e)
-f)
-
-Gratuitadad
-
-Art. 4
-Las communicaziuns, las infurmaziuns e la furniziun da datas tenor questas disposiziuns transitoricas ston vegnir fatgas gratuitamain, nun ch'i
-saja prescrit insatge auter.
-
-II.
-Registers
-
-Caracteristicas
-generalas
-
-Ulteriuras
-caracteristicas
-
-2
-
-EGID: identificatur federal d'edifizis respectivamain numer da l'edifizi tras l'uffizi federal tenor il REA;
-EWID: identificatur federal d'abitaziuns respectivamain numer da
-l'abitaziun tras l'uffizi federal tenor il REA;
 UST: uffizi federal da statistica;
-UCC: uffizi central da cumpensaziun da la AVS;
-SEDEX: plattafurma centrala d'informatica e da communicaziun che
-la confederaziun metta a disposiziun per la transmissiun segira da datas (secure data exchange).
-
-Gestiun dals registers
-
-Art. 5
-1
-Las vischnancas mainan:
-a) in register d'abitantas e d'abitants davart tut las persunas cun domicil
-u cun dimora en la vischnanca;
-b) in register actual dals objects che cuntegna las caracteristicas
-necessarias dal REA, per ch'il EWID possia vegnir attribuì en moda
-segira a las persunas che figureschan en il register d'abitantas e
-d'abitants.
-2
-Las vischnancas mainan ils registers en moda electronica. La software
-per ils registers d'abitantas e d'abitants sto esser publitgada dal UST sco
-software certifitgada.
-3
-Ils registers d'abitantas e d'abitants ston vegnir colliads cun la SEDEX.
-Art. 6
-Las caracteristicas che ston esser cuntegnidas en general e minimalmain
-en ils registers d'abitantas e d'abitants sa drizzan tenor il dretg surordinà.
-Las expressiuns, las nomenclaturas e las codaziuns da las caracteristicas
-sa drizzan tenor las glistas da las caracteristicas da la confederaziun.
-Art. 7
-1
-La regenza po fixar che ulteriuras caracteristicas stoppian esser cuntegnidas en il register d'abitantas e d'abitants.
-2
-Las vischnancas pon determinar che las suandantas caracteristicas stoppian esser cuntegnidas en lur registers d'abitantas e d'abitants:
-a) la patruna u il patrun;
-b) la professiun;
-1-1-2009
-
-Execuziun da la lescha davart l'armonisaziun dals registers
-
-171.210
-
 c)
+Sedex: centrala d'informatica e da communicaziun da la confederaziun (secure
+data exchange);
+d)
+Infostar: register da stadi civil;
+e)
+SIMIC: sistem d'infurmaziun central davart la migraziun;
+f)
+UPI: unique person identification.
 
-l'adressa da dimora da la persuna che ha sia dimora en in'autra vischnanca svizra;
-d) la data d'in eveniment da stadi civil;
-e) la lingua da correspundenza;
-f) il numer uffizial da l'abitaziun, sche quel vegn manà en la vischnanca;
-g) l'obligaziun da far servetsch da pumpiers;
-h) las relaziuns da famiglia respectivamain da partenadi;
-i) las relaziuns dal dretg da tgirar ils uffants;
-j) mesiras tutelaras.
-3
-Las caracteristicas en il senn dals alineas 1 e 2 ston vegnir manadas cun
-lur expressiuns, cun lur nomenclaturas e cun lur codaziuns tenor las
-glistas da las caracteristicas da la confederaziun sco er tenor las normas da
-l'uniun per la determinaziun dals standards dal e-government, uschenavant
-che las caracteristicas correspundentas èn definidas.
-Art. 8
+2. Gestiun dals registers
+Art. 3
+Software dal register d'abitantas e d'abitants
 1
-Sco basa per registrar las caracteristicas servan en emprima lingia las in- Registraziun da
-las caracteristicas
-scripziuns en il register da stadi civil (infostar).
-2
-Per che las caracteristicas possian vegnir determinadas cleramain, po la
-vischnanca pretender che la persuna ch'è obligada da s'annunziar preschentia ses documents uffizials. La persuna ch'è obligada da s'annunziar
-sto far indicaziuns che correspundan a la vardad.
-3
-Sch'i dat intschertezzas tar la registraziun, communitgeschan ils uffizis
-da stadi civil – sin dumonda da las vischnancas – ad ellas las caracteristicas, uschenavant che quellas èn cuntegnidas en il register da stadi civil.
-4
-Sche eveniments da stadi civil da burgaisas svizras e da burgais svizzers
-han gì lieu a l'exteriur, ston quels vegnir inscrits en il register d'abitantas e
-d'abitants pir, cur che quels vegnan inscrits en il register da stadi civil.
-Art. 9
+La software dal register d'abitantas e d'abitants sto esser publitgada dal UST sco
+software certifitgada per la Sedex.
+* tabellas da las modificaziuns a la fin dal relasch
+
 1
-Per manar il register actual dals objects ston las vischnancas rectifitgar Rectificaziun
-dal REA
-ed actualisar permanentamain las datas correspundentas dal REA.
-2
-Per rectifitgar e per actualisar il REA dastga la vischnanca utilisar las datas da las suandantas persunas ed autoritads:
-a) uffizi da stimaziun;
-b) assicuranza d'edifizis dal Grischun;
-c) uffizis dal register funsil;
-d) ovras industrialas.
-
-1-1-2009
-
-3
 
 171.210
-
-Execuziun da la lescha davart l'armonisaziun dals registers
-
-Dretg d'access
-da la vischnanca
-
-Art. 10
-Per rectifitgar e per actualisar il REA sco er per attribuir il EWID dastga
-la vischnanca entrar en ils edifizis fin tar la porta d'entrada da las singulas
-abitaziuns.
-
-Obligaziuns da
-persunas privatas
-
-Ovras industrialas
-
-Art. 11
-1
-Per l'emprima attribuziun dal EWID han las proprietarias ed ils proprietaris, las locaturas ed ils locaturs, las allogiantas ed ils allogiants sco er las
-administraziuns d'immobiglias l'obligaziun da consegnar – sin dumonda
-da la vischnanca – glistas da las abitaziuns sco er da las abitantas e dals
-abitants.
 2
-Questas glistas cuntegnan en spezial il dumber da stanzas e l'auzada da
-tut las abitaziuns, las locatarias ed ils locataris principals da las abitaziuns
-ch'èn dadas en locaziun sco er ulteriuras abitantas ed ulteriurs abitants.
-Art. 12
-Sin dumonda da la vischnanca han las ovras industrialas da transmetter
-ad ella ina giada u regularmain quellas datas ch'èn necessarias per determinar e per actualisar il EWID da persunas ch'èn sa domiciliadas u che sa
-trategnan en la vischnanca.
-2
-En quest connex valan las suandantas premissas:
-a) las ovras furneschan lur prestaziuns sin il territori communal;
-b) las ovras mainan las datas pretendidas en il rom da lur activitad;
-c) la transmissiun da las datas po vegnir pretendida da las ovras tenor
-las circumstanzas.
+
+La software sto sustegnair ils suandants tips d'annunzia da la Sedex (transmissiun e
+recepziun):
+a)
+furniziun da las datas statisticas al UST mintga quartal (tip d'annunzia 99);
+b)
+utilisaziun regulara dal servetsch da validaziun (tip d'annunzia 94);
+c)
+consultaziun da la UPI (tip d'annunzia 85);
+d)
+actualisaziun da la glista da las vischnancas (tip d'annunzia 71) e da la glista
+dals stadis e dals territoris (tip d'annunzia 72).
 3
-La vischnanca determinescha, tge datas che ston vegnir transmessas, tge
-circul da persunas ch'è pertutgà sco er en tge furma e quant savens che las
-datas ston vegnir transmessas.
+A partir dal 1. da schaner 2012 ston ultra da quai vegnir sustegnids ils suandants
+tips d'annunzia:
+a)
+cumparegliaziun da la UPI (tip d'annunzia 86);
+b)
+recepziun d'annunzias da mutaziuns da l'Infostar (tip d'annunzia 20001) e dal
+SIMIC (tip d'annunzia 20101);
+c)
+annunzias da midadas da chasa tranter ils registers d'abitantas e d'abitants (tip
+d'annunzia 93);
+d)
+annunzias da mutaziuns ad ina plattafurma chantunala (tip d'annunzia 10001);
+e)
+furniziun da tut las datas ad ina plattafurma chantunala (tip d'annunzia 10099).
+Art. 4
+Software dal register dals edifizis
 1
-
-III.
-Introducziun
-da la numeraziun
-
-4
-
-Numeraziun da las abitaziuns
-
-Art. 13
-1
-Per determinar e per actualisar il EWID pon las vischnancas prevair d'introducir in numer uffizial da l'abitaziun per tscherts edifizis u per tut ils
-edifizis sin lur territori communal.
+La vischnanca maina sia administraziun da construcziun cun ina software da
+construcziun adattada che vegn er duvrada per annunziar la statistica da construcziun
+al REA. Questa software sto esser certifitgada per ils servetschs d'internet actuals dal
+UST e permetter d'armonisar las datas communalas cun il REA.
 2
-La numeraziun da las abitaziuns po esser da gener administrativ u da gener fisic.
+Vischnancas cun damain che 1500 abitantas ed abitants dastgan manar la statistica
+da construcziun cun l'applicaziun d'internet dal UST.
+Art. 5
+Specificaziun da las caracteristicas
+1
+Las caracteristicas ston vegnir manadas cun lur specificaziuns, cun lur
+nomenclaturas e cun lur codaziuns en emprima lingia tenor las glistas da las
+caracteristicas da la confederaziun.
+2
+En segunda lingia ston las caracteristicas vegnir manadas tenor las normas da
+l'uniun per la determinaziun dals standards dal e-government, uschenavant che las
+caracteristicas correspundentas èn definidas.
 3
-Ils numers administrativs e fisics da las abitaziuns ston vegnir manads
-sco caracteristicas en il REA ed en il register dals objects.
-4
-Las vischnancas pon far sezzas la numeraziun u incumbensar
-instituziuns privatas da far quai.
-
-1-1-2009
-
-Execuziun da la lescha davart l'armonisaziun dals registers
+En cas da burgaisas estras e da burgais esters ch'èn inscrits en l'Infostar maina la
+vischnanca en il register d'abitantas e d'abitants – ultra dal num uffizial che
+figurescha là – er il num ch'è inscrit en il SIMIC tenor il passaport ester.
+Art. 6
+Registraziun da las caracteristicas
+1
+Per registrar las caracteristicas po la vischnanca pretender ch'i vegnian
+preschentads ils suandants documents uffizials:
+a)
+l'attest da stadi civil, il certificat da famiglia u l'attest da partenadi;
+b)
+la carta d'identitad;
+c)
+il passaport;
+2
 
 171.210
-
-Las vischnancas ston surpigliar ils custs per la numeraziun, nun ch'i saja
-determinà insatge auter en questas disposiziuns transitoricas.
+d)
+il permiss da manischar;
+e)
+la legitimaziun da persunas estras.
+2
+Sche quests documents na bastan betg, dastga la vischnanca pretender ulteriurs
+documents correspundents, sco il contract da lavur u il contract da locaziun.
+3
+Ella po pretender ch'i vegnian inditgads la professiun sco er la patruna u il patrun.
+4
+Ella po laschar manar natiers la persuna, sche quai è necessari per registrar las
+caracteristicas.
 5
+Sche eveniments da stadi civil da burgaisas svizras e da burgais svizzers han gì lieu
+a l'exteriur, ston quels vegnir surpigliads en il register d'abitantas e d'abitants pir, cur
+ch'els èn inscrits en l'Infostar.
+6
+Sche la vischnanca suppona che l'Infostar u ch'il SIMIC cuntegnia sbagls, sto ella
+render attent ils posts cumpetents en chaussa.
+Art. 7
+Rectificaziun dal REA
+1
+Tut ils projects da construcziun e da renovaziun ston vegnir inscrits sin via
+electronica en il REA directamain suenter avair dà la permissiun da construcziun.
+2
+Mintga midada dal status da quests projects sto vegnir actualisada regularmain.
+Art. 8
+Utilisaziun da datas da las ovras industrialas
+1
+La vischnanca determinescha, tge datas che ston vegnir transmessas, tge circul da
+persunas ch'è pertutgà sco er en tge furma e quant savens che las datas ston vegnir
+transmessas.
+Art. 9
+Indicaziuns da persunas privatas
+1
+Las indicaziuns davart las abitaziuns ston cumpigliar en spezial il dumber da
+chombras, il plaun e la posiziun sin il plaun.
+2
+En quest connex sto la vischnanca tegnair uschè bass sco pussaivel ils custs per las
+persunas privatas.
 
+3. Domicil e dimora
+Art. 10
+Obligaziun d'annunzia per interpresas
+1
+L'annunzia sto cuntegnair en spezial l'adressa da l'interpresa u inditgar las
+localitads che vegnan duvradas per manar l'interpresa.
+2
+Sch'ina possessura u sch'in possessur d'ina firma singula n'ha betg ses domicil al
+lieu da sia interpresa, sto ella u el deponer ina conferma da domicil actual tar la
+vischnanca al lieu da l'interpresa.
+3
+Persunas giuridicas sco er societads collectivas u societads commanditaras ston
+deponer in extract dal register da commerzi.
+
+3
+
+171.210
+Art. 11
+Annunzia per il domicil, burgaisas estras e burgais esters
+1
+Burgaisas estras e burgais esters ston deponer ina conferma davart il stadi civil tar
+la vischnanca da domicil, sch'ina inscripziun en l'Infostar è avant maun.
+2
+Sch'ina tala inscripziun n'è betg avant maun, ston vegnir deponids documents
+correspundents, sche tals pon vegnir organisads.
+Art. 12
+
+Attest da domicil
+1. emissiun
+1
+La vischnanca da domicil emetta l'attest da domicil per pudair annunziar in domicil
+secundar en ina vischnanca da dimora. Quest attest cuntegna:
+a)
+tut las caracteristicas minimalas;
+b)
+la vischnanca da dimora;
+c)
+confurm al senn la remartga «per annunziar la dimora»;
+d)
+la data d'emissiun.
+2
+Per Svizras e per Svizzers è la designaziun alternativa da l'attest da domicil il
+certificat d'origin.
+Art. 13
+2. actualisaziun e renovaziun
+1
+La vischnanca da dimora dastga pretender mintga 12 mais in nov attest da domicil.
+In'actualisaziun da l'attest cun il bul e cun la suttascripziun da la vischnanca da
+domicil è admessa.
+2
+Sche la vischnanca da domicil u sch'il stadi civil sa mida, sto vegnir deponì in nov
+attest da domicil.
 Art. 14
-La vischnanca definescha tut las abitaziuns che ston vegnir numeradas.
+Conferma da domicil
+1
+Per auters intents motivads emetta la vischnanca da domicil ina conferma da
+domicil sin dumonda.
+2
+Cun la conferma da domicil cumprova la persuna respectiva ch'ella saja
+s'annunziada correctamain tar la vischnanca per il domicil.
+3
+In'actualisaziun da la conferma da domicil cun il bul e cun la suttascripziun è
+admessa.
 
-Abitaziuns che
-ston vegnir numeradas
-
+4. Numeraziun da las abitaziuns
 Art. 15
+Definiziun da las abitaziuns
 1
-Il schema da numeraziun sco er il plazzament da las tavlas dals numers Schema da
-fisics sa drizzan tenor la directiva ch'il UST ha publitgà per la numeraziun numeraziun,
-plazzament
-da las abitaziuns.
-e concepziun
-2
-Tar ina numeraziun fisica determinescha la vischnanca il gener da las tavlas. Sin dumonda po ella admetter autras tavlas per singuls edifizis. Ils
-custs vegnan surpigliads da las petentas e dals petents.
-3
-Numeraziuns existentas pon vegnir surpigliadas.
+La vischnanca definescha tut las abitaziuns che ston vegnir numeradas.
 Art. 16
+Schema da numeraziun e plazzament
 1
-Per l'emprima surdada dal numer uffizial da l'abitaziun dastga la visch- Funtaunas
-da datas
-nanca utilisar las datas da las suandantas persunas ed autoritads:
-a) uffizi da stimaziun;
-b) assicuranza d'edifizis dal Grischun;
-c) uffizis dal register funsil;
-d) ovras industrialas.
-2
-Sin dumonda da la vischnanca han las proprietarias ed ils proprietaris u
-las administraziuns d'immobiglias l'obligaziun da consegnar glistas da las
-abitaziuns sco er da las abitantas e dals abitants. Questas glistas cuntegnan
-en spezial il dumber da stanzas e l'auzada da tut las abitaziuns, las locatarias ed ils locataris principals da las abitaziuns ch'èn dadas en locaziun sco
-er ulteriuras abitantas ed ulteriurs abitants.
-3
-Sche las funtaunas da datas ch'èn numnadas en ils alineas 1 e 2 e sch'ina
-inspecziun al lieu tras la vischnanca u tras terzas persunas incumbensadas
-na bastan betg, èn las abitantas ed ils abitants da las immobiglias medemamain obligads da dar infurmaziuns davart las abitaziuns sco er davart las
-abitantas e davart ils abitants da l'immobiglia respectiva.
+Il schema da numeraziun sco er il plazzament da las tavlas dals numers fisics sa
+drizzan tenor la directiva ch'il UST ha publitgà per la numeraziun da las abitaziuns.
 4
-Suenter che la numeraziun è terminada, returna la vischnanca las glistas
-rectifitgadas cun las abitantas e cun ils abitants sco er cun il numer uffizial
-da l'abitaziun a las persunas ed a las autoritads che han furnì oriundamain
-las datas tenor ils alineas 1 e 2.
+
+171.210
+2
+
+Numeraziuns existentas pon vegnir surpigliadas.
 
 Art. 17
-Per l'inspecziun al lieu han las persunas ch'èn incumbensadas cun la nu- Dretg d'access
-meraziun il dretg d'entrar en ils edifizis fin tar la porta d'entrada da las sin- e da montascha
-gulas abitaziuns sco er da montar il numer fisic da l'abitaziun vi da l'abitaziun u vi da la chascha da brevs.
-1-1-2009
+Concepziun dal numer fisic da l'abitaziun
+1
+En cas d'ina numeraziun fisica determinescha la vischnanca il gener da las tavlas.
+Sin dumonda po ella admetter autras tavlas per singuls edifizis. Ils custs vegnan
+surpigliads da las petentas e dals petents.
+Art. 18
+Funtaunas da datas
+1
+Las glistas da las abitaziuns sco er da las abitantas e dals abitants che ston vegnir
+consegnadas sin dumonda da las vischnancas cuntegnan en spezial il dumber da
+chombras, il plaun, la posiziun sin il plaun, las locatarias ed ils locataris sco er
+ulteriuras abitantas ed ulteriurs abitants, en cas che tals èn enconuschents.
+2
+Suenter che la numeraziun è terminada, returna la vischnanca las glistas
+rectifitgadas cun las abitantas e cun ils abitants sco er cun il numer uffizial da
+l'abitaziun a las persunas ed a las autoritads che han furnì oriundamain las datas.
+Art. 19
+Communicaziuns en cas da midadas da maun
+1
+L'uffizi dal register funsil communitgescha mintga midada da maun entaifer 1 mais
+a la vischnanca, premess che questa vischnanca haja introducì il numer uffizial da
+l'abitaziun.
+2
+En cas da midadas da maun infurmescha la vischnanca l'acquistadra u l'acquistader
+davart il numer uffizial da l'abitaziun.
+
+5. Utilisaziun da las datas
+Art. 20
+
+Barat da datas
+1. cun la confederaziun
+1
+La vischnanca furnescha las datas da ses register d'abitantas e d'abitants
+directamain a la confederaziun tenor il dretg surordinà.
+2
+Las vischnancas retschaivan las annunzias da mutaziuns da l'Infostar e dal SIMIC
+sur la Sedex.
+Art. 21
+2. tranter las vischnancas
+1
+Sch'ina persuna mida vischnanca da domicil, transmetta la veglia vischnanca da
+domicil las datas correspundentas a la nova vischnanca da domicil. La nova
+vischnanca da domicil infurmescha las vischnancas da dimora davart la midada da
+chasa.
+2
+Sch'ina persuna stabilescha ina dimora en ina vischnanca, transmetta la vischnanca
+da domicil las datas correspundentas a la nova vischnanca da dimora.
 
 5
 
 171.210
+3
 
-Execuziun da la lescha davart l'armonisaziun dals registers
-
-Numer da l'abitaziun e contracts
-da locaziun
-
-Art. 18
-Sch'ina vischnanca ha introducì il numer uffizial da l'abitaziun, ston – a
-partir dal mument che la numeraziun da las abitaziuns è terminada – novs
-contracts da locaziun e contracts da locaziun midads vegnir munids da la
-locatura u dal locatur cun il numer da l'abitaziun.
-
-Communicaziun
-dal numer da
-l'abitaziun
-
-Obligaziuns
-da la patruna
-e dal patrun
-da construcziun
-
-Communicaziuns
-tar midadas da
-maun
-
-Art. 19
-La vischnanca communitgescha en moda adequata ils numers da las abitaziuns a las suandantas persunas ed autoritads:
-a) a las proprietarias ed als proprietaris;
-b) a las administraziuns d'immobiglias;
-c) a l'uffizi da stimaziun;
-d) als uffizis dal register funsil;
-e) a las ovras industrialas.
-Art. 20
+Sch'ina persuna banduna ina vischnanca da dimora, annunzia questa vischnanca la
+partenza a la vischnanca da domicil.
+Art. 22
+Garanzia da la qualitad e validaziun
 1
-Tar construcziuns novas e tar midadas da construcziun po la vischnanca
-obligar la patruna u il patrun da construcziun:
-a) da numerar sin agens custs las abitaziuns tenor il sistem prescrit e da
-communitgar quests numers ensemen cun l'inoltraziun da la dumonda
-da construcziun;
-b) da communitgar midadas che vegnan fatgas vi da la numeraziun,
-suenter che la dumonda da construcziun è vegnida inoltrada;
-c) d'attribuir novs numers uffizials a tut quellas abitaziuns che vegnan
-partidas u reunidas e da communitgar quests novs numers.
+Almain ina giada avant la fin da mintga mais utiliseschan las vischnancas il
+servetsch da validaziun da la confederaziun.
 2
-Sche la vischnanca prescriva ina numeraziun fisica, ston las tavlas dals
-numers, che vegnan messas a disposiziun gratuitamain da la vischnanca,
-vegnir montadas da la patruna u dal patrun da construcziun en moda bain
-vesaivla e tenor il sistem prescrit vi da las singulas abitaziuns da sia immobiglia, e quai uschespert che las abitaziuns èn prontas per abitar.
-Art. 21
-L'uffizi dal register funsil communitgescha mintga midada da maun entaifer 1 mais a la vischnanca, premess che questa vischnanca haja introducì il numer uffizial da l'abitaziun.
-2
-Tar midadas da maun infurmescha la vischnanca l'acquistadra u l'acquistader davart il numer uffizial da l'abitaziun.
+Sin basa da las respostas dal servetsch da validaziun ston las caracteristicas vegnir
+curregidas e cumplettadas correspundentamain.
+Art. 23
+Segirezza da las datas
 1
+Ils registers ston vegnir segirads cunter enguladitsch e cunter perdita da datas.
 
-IV.
-Confederaziun
+6. Dimora statistica
+Art. 24
+Definiziun
+1
+Las suandantas chasadas collectivas stabileschan ina dimora statistica per lur
+abitantas e per lur abitants (pazientas e pazients u praschunieras e praschuniers):
+a)
+stabiliments per l'execuziun giudiziala;
+b)
+instituziuns da l'execuziun staziunara da mesiras;
+c)
+instituziuns da la mesa-praschunia;
+d)
+centers minimals;
+e)
+clinicas psichiatricas.
+Art. 25
+Obligaziun d'annunziar l'arriv e la partenza
+1
+Persunas che han ina dimora statistica en ina vischnanca èn liberadas da
+l'obligaziun d'annunziar l'arriv e la partenza concernent questa dimora e na ston
+deponer naginas scrittiras.
+Art. 26
+Registraziun
+1
+Persunas cun ina dimora statistica na vegnan betg manadas en il register d'abitantas
+e d'abitants da la vischnanca al lieu da la chasada collectiva.
+2
+En la vischnanca da domicil na sto la vischnanca da staziunament d'ina tala
+chasada collectiva betg vegnir manada sco caracteristica.
+Art. 27
+Obligaziun d'annunzia per las direcziuns da chasadas collectivas
+1
+Las direcziuns da chasadas collectivas tenor questa part na ston far naginas
+annunzias a la vischnanca da staziunament da la chasada ed a la vischnanca da
+domicil davart las abitantas e davart ils abitants.
 
 6
 
-Barat e furniziun da datas
-
-Art. 22
-La furniziun da datas a la confederaziun ed il barat da datas cun la confederaziun tenor il dretg surordinà han lieu sin via electronica sur la SEDEX
-1-1-2009
-
-Execuziun da la lescha davart l'armonisaziun dals registers
-
 171.210
-
-e – tenor las disposiziuns da la lescha davart la signatura electronica 1) –
-en furma codada.
-Art. 23
-Tar partenzas, tar midadas da chasa e tar arrivs da persunas cun domicil u Vischnancas
-cun dimora barattan las vischnancas las datas correspundentas tranter lur
-registers d'abitantas e d'abitants directamain sur la SEDEX.
-Art. 24
-1
-Las vischnancas furneschan al chantun las datas da lur registers da Furniziun da
-persunas e da lur registers dals objects. La regenza regla la periodicitad, il datas al chantun
-modus da transmissiun e l'indemnisaziun.
 2
-Las datas dastgan vegnir duvradas mo per evaluaziuns statisticas e per
-ulteriuras finamiras ch'èn previsas da la legislaziun.
-3
-Per quest intent po il chantun manar ina plattafurma da datas.
 
-V.
-
-Nov numer d'assicuranza da la AVS
-
-Art. 25
+Las direcziuns da talas chasadas collectivas annunzian la chasada fin il pli tard ils
+31 d'october da mintga onn al departament. En quest connex inditgeschan ellas ils
+edifizis pertutgads sco er ina persuna da contact per la furniziun da las datas al UST.
+Art. 28
+Furniziuns da datas a la confederaziun
 1
-Per retrair il nov numer d'assicuranza da la AVS (NAVS13) tramettan las Retratga
-vischnancas al UST las datas necessarias sur la SEDEX en il format eCH0099 u eCH-0083.
+Las direcziuns da chasadas collectivas tenor questa part transmettan al UST las
+datas da las abitantas e dals abitants che han pernottà tranter il 1. d'october ed ils 31
+da december senza interrupziun en la chasada collectiva.
 2
-Las vischnancas procuran che las datas, ch'èn vegnidas cumplettadas cun
-il nov numer d'assicuranza da la AVS e ch'èn vegnidas furnidas enavos sur
-la SEDEX, vegnian importadas – en il format eCH-0083 – en moda correcta ed automatisada en la software da la controlla d'abitantas e d'abitants.
+Questas datas ston vegnir furnidas tranter il 1. ed ils 15 da schaner. Las datas ston
+vegnir conservadas fin la fin d'avrigl.
 3
-Las vischnancas stattan a disposiziun al UCC per dumondas en connex
-cun cas intscherts e designeschan per quest intent ina persuna da contact
-inclusiv in numer da telefon ed in'adressa dad e-mail da la vischnanca.
-Questas indicaziuns communitgeschan ellas al departament.
-Art. 26
+Per questas persunas ston vegnir transmessas tut las caracteristicas tenor las
+pretensiuns minimalas dal UST.
+4
+La furma da la furniziun da datas sto correspunder a las pretensiuns dal UST.
+Art. 29
+Obligaziun da dar infurmaziuns per pudair furnir las datas
 1
-Vischnancas pli pitschnas che han concludì fin la fin da november 2008 Regulaziun
-da fusiunar u ch'èn londervi da fusiunar per il 1. da schaner 2010 e che excepziunala
-n'han betg anc ina software da la controlla d'abitantas e d'abitants ch'è
-cumpatibla cun la SEDEX, pon furnir al UST las datas ch'èn necessarias
-per retrair il nov numer d'assicuranza da la AVS sur in servetsch d'internet
-che vegn mess a disposiziun dal UST. Suenter che las datas èn vegnidas
-cumplettadas cun il nov numer d'assicuranza da la AVS, pon ellas vegnir
-clamadas enavos sur la medema via. En quest cas vegnan las datas trans1) CS 943.03
+Las persunas cun dimora statistica sco er lur represchentantas e lur represchentants
+èn obligads d'infurmar en moda vardaivla las direcziuns da chasadas collectivas
+davart tut las caracteristicas necessarias e da cumprovar questas indicaziuns en cas
+da basegn.
+2
+Sin dumonda è la vischnanca da domicil obligada da communitgar gratuitamain a
+las direcziuns da chasadas collectivas tenor questa part las caracteristicas
+correspundentas da las abitantas e dals abitants.
 
-1-1-2009
+7. Disposiziuns finalas
+Art. 30
+Aboliziun dal dretg vertent
+1
+Cun l'entrada en vigur da questa ordinaziun vegnan abolidas las disposiziuns
+transitoricas per l'execuziun da la lescha davart l'armonisaziun dals registers dals 16
+da settember 20081) sco er las disposiziuns executivas tar la lescha davart il domicil
+dals Svizzers dals 27 d'avust 19842).
+Art. 31
+
+Midada dal dretg vertent3)
+
+Art. 32
+Entrada en vigur
+1
+Questa ordinaziun entra en vigur il medem mument sco la lescha davart ils
+registers d'abitantas e d'abitants 4).
+1)
+2)
+3)
+4)
+
+CUL 2008, 3394
+CUL 1984, 1291
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+1. da december 2010
 
 7
 
 171.210
 
-Execuziun da la lescha davart l'armonisaziun dals registers
-messas en tuttas duas direcziuns sco datoteca da text dal format CSV
-(comma separated value). La conversiun da las datas è chaussa da las
-vischnancas.
-2
-Las vischnancas che vulan profitar da questa regulaziun excepziunala
-ston dumandar ina permissiun dal departament fin la fin da november
-2008.
-
-VI.
-
-Protecziun da datas, qualitad da las datas
-
-Protecziun da
-datas
-
-Art. 27
-Sche questas disposiziuns transitoricas na determineschan betg insatge auter, valan – per la protecziun da datas – las disposiziuns da la confederaziun 1) e dal chantun 2).
-
-Validaziun
-
-Art. 28
-Per las datas da la controlla d'abitantas e d'abitants ston las vischnancas
-utilisar il servetsch da validaziun dal UST e rectifitgar questas datas sin
-basa dal resultat da la validaziun.
-
-VII.
-Chasti
-
-Termins
-
-Disposiziuns finalas
-
-Art. 29
-1
-Tgi che violescha prescripziuns da questas disposiziuns transitoricas,
-vegn chastià da la vischnanca cun ina multa fin 2 000 francs.
-2
-En cas levs poi vegnir pronunzià in avertiment u vegnir desistì d'ina persecuziun penala.
-Art. 30
-Per l'execuziun tras las vischnancas valan ils suandants termins:
-a) Rectificaziun dal REA:
-Il REA sto esser rectifitgà tenor l'instrucziun dal UST fin la fin da
-l'onn 2008.
-b) Attribuziun dal EGID e dal EWID:
-L'attribuziun dal EGID e la furmaziun da chasadas cun l'attribuziun
-dal EWID ston esser terminadas fin la fin da l'onn 2009.
-c) Software e colliaziun cun la SEDEX:
-La software ch'è necessaria per manar ils registers sco er la colliaziun
-cun la SEDEX ston esser installadas fin la fin da l'onn 2008.
-1
-
-1) CS 235.1
-2) DG 171.100
+Tabella da las modificaziuns - tenor conclus
+Conclus
+26-10-2010
 
 8
 
-1-1-2009
+Entrada en vigur
+01-12-2010
 
-Execuziun da la lescha davart l'armonisaziun dals registers
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
 
 171.210
 
-A vischnancas pli pitschnas che han concludì fin la fin da november
-2008 da fusiunar u ch'èn londervi da fusiunar per il 1. da schaner
-2010, po il departament conceder in termin fin la fin da l'onn 2009.
-d) Validaziun:
-Fin la fin da l'onn 2008 ston las vischnancas avair utilisà almain ina
-giada il servetsch da validaziun dal UST. Sin basa dal resultat da la
-validaziun ston las datas vegnir rectifitgadas, cun excepziun dal
-EGID, dal EWID e dal numer d'assicuranza da la AVS (NAVS13).
-Las vischnancas controlleschan almain anc in'ulteriura giada la qualitad da las datas cun agid dal servetsch da validaziun e rectifitgeschan
-las datas fin la fin da l'onn 2009.
-e) Numer d'assicuranza da la AVS:
-Per retrair il nov numer d'assicuranza da la AVS (NAVS13) tramettan
-las vischnancas al UST las datas necessarias sur la SEDEX u excepziunalmain sur in servetsch spezial d'internet, e quai fin ils 15 da
-schaner 2009 u fin il termin che vegn fixà dal UST. Las datas, ch'èn
-vegnidas cumplettadas cun il nov numer d'assicuranza da la AVS, vegnan furnidas enavos tras la confederaziun a partir da l'avrigl 2009.
-2
-Sin dumonda da la vischnanca po il departament permetter termins
-divergents en cas motivads, premess ch'ils termins dal dretg surordinà na
-vegnian betg tangads. La dumonda sto vegnir fatga almain 1 mais avant la
-scadenza dal termin ordinari.
-Art. 31
-Questas disposiziuns transitoricas entran en vigur il 1. d'october 2008.
+Tabella da las modificaziuns - tenor element
+Element
+relasch
 
-1-1-2009
+Conclus
+26-10-2010
 
 Entrada en vigur
+01-12-2010
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
 
 9

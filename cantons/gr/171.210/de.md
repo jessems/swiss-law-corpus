@@ -1,473 +1,422 @@
 ---
 jurisdiction: "GR"
 number: "171.210"
-title: "Übergangsbestimmungen für den Vollzug des Registerharmonisierungsgesetzes"
+title: "Verordnung zum Gesetz über die Einwohnerregister"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/51643/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/51649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9783"
 format: "pdf"
 ---
 
 171.210
 
-Übergangsbestimmungen für den Vollzug des Registerharmonisierungsgesetzes (ÜBzRHG)
-Gestützt auf Art. 21 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (RHG) 1) vom 23.
-Juni 2006
-von der Regierung erlassen am 16. September 2008
+Verordnung zum Gesetz über die Einwohnerregister
+(Einwohnerregisterverordnung, ERV)
+Vom 26. Oktober 2010 (Stand 1. Dezember 2010)
 
-I.
+Von der Regierung erlassen am 26. Oktober 2010
 
-Allgemeine Bestimmungen
-
+1. Allgemeine Bestimmungen
 Art. 1
-Diese Verordnung regelt bis zur Inkraftsetzung eines formellen Gesetzes Zweck
-den Vollzug des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) 2).
+Zuständigkeit
+1
+Das Departement für Volkswirtschaft und Soziales ist die zuständige Stelle für die
+Koordination, Durchführung und Qualitätskontrolle der Registerharmonisierung gemäss übergeordnetem Recht.
+2
+Es ist zudem die kantonale Beratungs- und Anlaufstelle in Sachen der Registerhar monisierung.
 Art. 2
-Zuständig für den Vollzug dieser Übergangsbestimmungen sind die Ge- Zuständigkeit und
-meinden, sofern nicht der Kanton ausdrücklich für zuständig erklärt wird. Vollzug
-2
-Zuständig im Kanton ist das Departement für Volkswirtschaft und Soziales. Es ist zudem die zuständige Amtsstelle für die Registerharmonisierung gemäss übergeordnetem Recht.
+Begriffe
 1
-
-Art. 3
-1
-Die Bedeutung der Begriffe in diesen Übergangsbestimmungen richtet Begriffe und
-sich nach den Begriffsbestimmungen im Registerharmonisierungsgesetz 3) Abkürzungen
-und den dazugehörigen Ausführungserlassen.
-2
-Als industrielle Werke gelten staatliche Wasser-, Gas- und Elektrizitätswerke oder privatrechtlich organisierte Betriebe mit öffentlich-rechtlichem
-Versorgungsauftrag.
-3
-Es werden folgende Abkürzungen verwendet:
-a) GWR: eidgenössisches Gebäude- und Wohnungsregister;
-b) EGID: eidgenössischer Gebäudeidentifikator beziehungsweise Gebäudenummer des Bundesamts gemäss GWR;
-1) SR 431.02
-2) SR 431.02
-3) SR 431.02
-
-1.01.2009
-
-1
-
-171.210
-
-Gesetz über die Einwohnerregister
-c)
-d)
-e)
-f)
-
-Unentgeltlichkeit
-
-Art. 4
-Meldungen, die Erteilung von Auskünften und Lieferungen von Daten gemäss diesen Übergangsbestimmungen haben unentgeltlich zu erfolgen, sofern es nicht anders vorgeschrieben wird.
-
-II.
-Register
-
-Grundsätzliche
-Merkmale
-
-Zusätzliche
-Merkmale
-
-2
-
-EWID: eidgenössischer Wohnungsidentifikator beziehungsweise
-Wohnungsnummer des Bundesamts gemäss GWR;
+In dieser Verordnung bedeuten:
+a)
+GWR: eidgenössisches Gebäude- und Wohnungsregister;
+b)
 BFS: Bundesamt für Statistik;
-ZAS: zentrale Ausgleichsstelle der AHV;
-Sedex: zentrale Informatik- und Kommunikationsplattform, die der
-Bund für die sichere Datenübermittlung zur Verfügung stellt (secure
-data exchange).
+c)
+Sedex: zentrale Informatik- und Kommunikationsplattform des Bundes (secure data exchange);
+d)
+Infostar: Personenstandsregister;
+e)
+ZEMIS: Zentrales Migrationsinformationssystem;
+f)
+UPI: Unique Person Identification.
 
-Führung der Register
+2. Führung der Register
+Art. 3
+Einwohnerregister-Software
+1
+Die Software für die Einwohnerregister muss vom BFS als für Sedex zertifiziert
+veröffentlicht sein.
 
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+171.210
+2
+
+Die Software muss folgende Sedexmeldungen (Senden und Empfangen) unterstützen:
+a)
+Vierteljährliche Statistikdatenmeldung an das BFS (Meldungstyp 99);
+b)
+Regelmässige Nutzung Validierungsservice (Meldungstyp 94);
+c)
+UPI-Abfrage (Meldungstyp 85);
+d)
+Update Gemeindeverzeichnis (Meldungstyp 71) und Verzeichnis Staaten und
+Gebiete (Meldungstyp 72).
+3
+Ab 1. Januar 2012 müssen zudem folgende Meldungen unterstützt werden:
+a)
+UPI-Vergleich (Meldungstyp 86);
+b)
+Empfang von Mutationsmeldungen von Infostar (Meldungstyp 20001) und
+ZEMIS (Meldungstyp 20101);
+c)
+Umzugsmeldungen zwischen Einwohnerregistern (Meldungstyp 93);
+d)
+Mutationsmeldungen an eine kantonale Plattform (Meldungstyp 10001);
+e)
+Gesamtdatenlieferung an eine kantonale Plattform (Meldungstyp 10099).
+Art. 4
+Gebäuderegister-Software
+1
+Die Gemeinde führt ihre Bauverwaltung mit einer geeigneten Bausoftware, mit
+welcher auch die Baustatistikmeldungen an das GWR getätigt werden. Diese Software muss für die aktuellen Web-Services des BFS zertifiziert sein und einen Abgleich der kommunalen Daten mit dem GWR ermöglichen.
+2
+Gemeinden mit weniger als 1500 Einwohnerinnen und Einwohnern dürfen die
+Baustatistik mit der Internetapplikation des BFS führen.
 Art. 5
+Ausprägung der Merkmale
 1
-Die Gemeinden führen:
-a) ein Einwohnerregister über sämtliche Personen mit Niederlassung
-oder Aufenthalt in der Gemeinde;
-b) ein aktuelles Objektregister mit den notwendigen Merkmalen des
-GWR zur zuverlässigen Zuweisung des EWID zu den im Einwohnerregister geführten Personen.
+Die Merkmale sind mit ihren Ausprägungen, Nomenklaturen und Codierungen in
+erster Linie gemäss den Merkmalskatalogen des Bundes zu führen.
 2
-Die Gemeinden führen die Register elektronisch. Die Software für die
-Einwohnerregister muss vom BFS als zertifiziert veröffentlicht sein.
+In zweiter Linie sind die Merkmale nach den Normen des Vereins für die Festlegung von Standards von eGovernment zu führen, soweit die entsprechenden Merkmale definiert sind.
 3
-Die Einwohnerregister sind an Sedex anzuschliessen.
+Die Gemeinde führt im Einwohnerregister bei ausländischen Staatsangehörigen mit
+Eintragung in Infostar nebst dem dort aufgeführten amtlichen Namen auch den in
+ZEMIS eingetragenen Namen gemäss ausländischem Pass.
 Art. 6
-Die in den Einwohnerregistern grundsätzlich und im Minimum zu führenden Merkmale richten sich nach übergeordnetem Recht. Die Ausprägungen, Nomenklaturen und Codierungen der Merkmale richten sich nach
-den Merkmalskatalogen des Bundes.
-Art. 7
+Erfassung der Merkmale
 1
-Die Regierung kann weitere im Einwohnerregister zu führende Merkmale festlegen.
-2
-Die Gemeinden können bestimmen, dass folgende weitere Merkmale in
-ihren Einwohnerregistern geführt werden:
-a) Arbeitgeber;
-b) Beruf;
-c) bei einem Aufenthalt in einer anderen schweizerischen Gemeinde die
-Aufenthaltsdresse der Person;
-d) Datum eines Zivilstandsereignisses;
-e) Korrespondenzsprache;
-1.01.2009
+Die Gemeinde kann zur Erfassung der Merkmale die Vorlage folgender amtlicher
+Dokumente verlangen:
+a)
+Personenstandausweis, Familienausweis oder Partnerschaftsausweis;
+b)
+Identitätskarte;
+c)
+Pass;
+d)
+Führerausweis;
+e)
+Ausländerausweis.
 
-Gesetz über die Einwohnerregister
+2
 
 171.210
-
-f) amtliche Wohnungsnummer, falls sie in der Gemeinde geführt wird;
-g) Feuerwehrpflicht;
-h) Familien- bzw. Partnerbeziehungen;
-i) Sorgerechtsbeziehungen;
-j) vormundschaftliche Massnahmen.
-3
-Die Merkmale im Sinne der Absätze 1 und 2 sind mit ihren Aus–prägungen, Nomenklaturen und Codierungen gemäss den Merkmalskatalogen
-des Bundes sowie den Normen des Vereins für die Festlegung von Standards von eGovernment zu führen, soweit die entsprechenden Merkmale
-definiert sind.
-Art. 8
-1
-Als Grundlage zur Erfassung der Merkmale dienen in erster Linie die Erfassung der
-Merkmale
-Eintragungen im Zivilstandsregister (Infostar).
 2
-Die Gemeinde kann zur eindeutigen Bestimmung der Merkmale verlangen, dass die meldepflichtige Person ihre amtlichen Dokumente vorlegt.
-Die meldepflichtige Person hat wahrheitsgetreue Angaben zu machen.
+
+Reichen diese Dokumente nicht aus, so darf die Gemeinde entsprechende weitere
+Unterlagen, wie Arbeitsvertrag oder Mietvertrag, einfordern.
 3
-Treten bei der Erfassung Unklarheiten auf, so teilen die Zivilstandsämter
-den Gemeinden auf deren Anfrage die Merkmale mit, soweit sie im Zivilstandsregister geführt werden.
+Sie kann die Angabe von Beruf und Arbeitgeber verlangen.
 4
-Zivilstandsereignisse von schweizerischen Staatsangehörigen, welche
-sich im Ausland ereignet haben, sind erst ins Einwohnerregister zu übertragen, wenn sie im Zivilstandsregister geführt werden.
-Art. 9
-Zur Führung des aktuellen Objektregisters haben die Gemeinden die ent- Bereinigung des
-sprechenden Daten des GWR zu bereinigen und ständig aktuell zu halten. GWR
-2
-Für die Bereinigung und Aktualisierung des GWR darf die Gemeinde die
-Daten folgender Behörden und Personen verwenden:
-a) Amt für Schätzungswesen;
-b) Gebäudeversicherung Graubünden;
-c) Grundbuchämter;
-d) industrielle Werke.
-1
-
-Art. 10
-Die Gemeinde darf für die Bereinigung und Aktualisierung des GWR so- Zutrittsrecht der
-wie die Zuweisung des EWID die Gebäude bis zum Eingang der einzelnen Gemeinde
-Wohnungen betreten.
-Art. 11
-1
-Für die Erstzuweisung des EWID sind die Eigentümerinnen beziehungs- Pflichten von
-weise Eigentümer, Vermietenden, Logisgebenden und Liegenschaftsver- Privaten
-
-1.01.2009
-
-3
-
-171.210
-
-Gesetz über die Einwohnerregister
-waltungen auf Verlangen der Gemeinde zur Abgabe von Wohnungs- und
-Bewohnerlisten verpflichtet.
-2
-Diese Listen enthalten insbesondere die Zimmeranzahl und das Stockwerk aller Wohnungen, die Hauptmietenden der vermieteten Wohnungen
-sowie weitere Bewohnende.
-
-Industrielle
-Werke
-
-Art. 12
-Die industriellen Werke haben der Gemeinde auf Anfrage einmalig oder
-regelmässig diejenigen Daten zu übermitteln, die zur Bestimmung und
-Nachführung des EWID von Personen, die sich in der Gemeinde niedergelassen haben oder sich dort aufhalten, notwendig sind.
-2
-Dabei ist vorausgesetzt, dass
-a) die Werke ihre Leistungen auf dem Gemeindegebiet erbringen;
-b) die Werke die geforderten Daten im Rahmen ihrer Tätigkeit führen;
-c) die Übermittlung der Daten den Werken den Umständen nach zumutbar ist.
-3
-Die Gemeinde bestimmt die zu übermittelnden Daten, den betreffenden
-Personenkreis sowie die Form und die Periodizität der Übermittlung.
-1
-
-III.
-Einführung der
-Nummerierung
-
-Wohnungsnummerierung
-
-Art. 13
-1
-Die Gemeinden können zur Bestimmung und Nachführung des EWID
-die Einführung einer amtlichen Wohnungsnummer für bestimmte oder alle
-Gebäude auf ihrem Gebiet vorsehen.
-2
-Die Wohnungsnummerierung kann administrativ oder physisch erfolgen.
-3
-Die administrativen und physischen Wohnungsnummern sind als Merkmal im GWR und im Objektregister der Gemeinde zu führen.
-4
-Die Gemeinden können die Nummerierung selber vornehmen oder private Institutionen damit beauftragen.
+Sie kann die Person vorführen lassen, falls dies zur Erfassung der Merkmale notwendig ist.
 5
-Die Gemeinden tragen die Kosten für die Nummerierung, soweit in diesen Übergangsbestimmungen nichts Abweichendes bestimmt ist.
+Zivilstandsereignisse von schweizerischen Staatsangehörigen, welche sich im Ausland zugetragen haben, sind erst ins Einwohnerregister zu übernehmen, wenn sie in
+Infostar geführt werden.
+6
+Vermutet die Gemeinde Fehler in Infostar oder ZEMIS, so hat sie die zuständigen
+Stellen darauf aufmerksam zu machen.
+Art. 7
+Bereinigung des GWR
+1
+Alle bewilligungspflichtigen Bau- und Umbauprojekte sind unmittelbar nach Erteilung der Baubewilligung auf elektronischem Weg im GWR zu erfassen.
+2
+Alle Statusveränderungen dieser Projekte sind regelmässig nachzuführen.
+Art. 8
+Verwendung von Daten der industriellen Werke
+1
+Die Gemeinde bestimmt die zu übermittelnden Daten, den betreffenden Personenkreis sowie die Form und die Periodizität der Übermittlung.
+Art. 9
+Angaben von Privaten
+1
+Die Angaben über die Wohnungen haben insbesondere die Zimmeranzahl, das
+Stockwerk und die Lage darauf zu umfassen.
+2
+Die Gemeinde hat dabei den Aufwand für die Privaten so gering wie mög lich zu
+halten.
 
-Zu
-nummerierende
-Wohnungen
+3. Niederlassung und Aufenthalt
+Art. 10
+Meldepflicht für Gewerbe
+1
+Die Meldung hat insbesondere die Adresse des Gewerbes und die Angabe der
+Räumlichkeiten zu enthalten, welche für die Führung des Gewerbes benötigt werden.
+2
+Hat ein Inhaber einer Einzelfirma nicht Wohnsitz am Ort seines Gewerbes, so hat
+er bei der Gemeinde am Ort des Gewerbes eine aktuelle Wohnsitzbestätigung zu hinterlegen.
+3
+Für juristische Personen sowie Kollektiv- und Kommanditgesellschaften ist ein
+Auszug aus dem Handelsregister zu hinterlegen.
 
+3
+
+171.210
+Art. 11
+Anmeldung zur Niederlassung, ausländische Staatsangehörige
+1
+Ausländische Staatsangehörige haben bei der Niederlassungsgemeinde eine Bestätigung über den Personenstand zu hinterlegen, falls ein Eintrag in Infostar besteht.
+2
+Besteht kein solcher Eintrag, so sind, sofern beibringbar, entsprechende Dokumente zu hinterlegen.
+Art. 12
+
+Wohnsitzausweis
+1. Ausstellung
+1
+Die Niederlassungsgemeinde stellt den Wohnsitzausweis zwecks Anmeldung eines
+Nebenwohnsitzes in einer Aufenthaltsgemeinde aus. Der Ausweis enthält:
+a)
+alle minimalen Merkmale;
+b)
+die Aufenthaltsgemeinde;
+c)
+sinngemäss die Anmerkung "für die Anmeldung zum Aufenthalt";
+d)
+das Ausstellungsdatum.
+2
+Alternative Bezeichnung für den Wohnsitzausweis für Schweizerinnen und
+Schweizer ist Heimatausweis.
+Art. 13
+2. Aktualisierung und Erneuerung
+1
+Die Aufenthaltsgemeinde darf alle zwölf Monate einen neuen Wohnsitzausweis
+verlangen. Eine Aktualisierung des Ausweises mit Stempel und Unterschrift der Niederlassungsgemeinde ist zulässig.
+2
+Wechselt die Niederlassungsgemeinde oder der Personenstand, so ist ein neuer
+Wohnsitzausweis zu hinterlegen.
 Art. 14
+Wohnsitzbestätigung
+1
+Für andere begründete Zwecke stellt die Niederlassungsgemeinde auf Gesuch eine
+Wohnsitzbestätigung aus.
+2
+Mit der Wohnsitzbestätigung bescheinigt die betreffende Person, dass sie sich bei
+der Gemeinde zur Niederlassung korrekt angemeldet hat.
+3
+Eine Aktualisierung der Wohnsitzbestätigung mit Stempel und Unterschrift ist zulässig.
+
+4. Wohnungsnummerierung
+Art. 15
+Definition der Wohnungen
+1
 Die Gemeinde definiert die Gesamtheit der zu nummerierenden Wohnungen.
 
-Nummerierungsschema,
-Platzierung und
-Ausgestaltung
-
-Art. 15
-1
-Das Nummerierungsschema sowie die Platzierung der physischen Nummernschilder richten sich nach der durch das BFS publizierten Richtlinie
-zur Wohnungsnummerierung.
-
 4
-
-1.01.2009
-
-Gesetz über die Einwohnerregister
 
 171.210
-
-Die Gemeinde bestimmt bei einer physischen Nummerierung die Art der
-Schilder. Sie kann für einzelne Gebäude auf Antrag andere Schilder zulassen. Die Kosten tragen die Verursachenden.
-3
-Bestehende Nummerierungen können übernommen werden.
-2
-
 Art. 16
+Nummerierungsschema und Platzierung
 1
-Für die Erstvergabe der amtlichen Wohnungsnummer darf die Gemeinde Datenquellen
-die Daten folgender Behörden und Personen verwenden:
-a) Amt für Schätzungswesen;
-b) Gebäudeversicherung Graubünden;
-c) Grundbuchämter;
-d) industrielle Werke.
+Das Nummerierungsschema sowie die Platzierung der physischen Nummernschilder richten sich nach der durch das BFS publizierten Richtlinie zur Wohnungsnummerierung.
 2
-Die Eigentümerinnen und Eigentümer oder Liegenschaftsverwaltungen
-sind auf Verlangen der Gemeinde zur Abgabe von Wohnungs- und Bewohnerlisten verpflichtet. Diese Listen enthalten insbesondere die Zimmeranzahl und das Stockwerk aller Wohnungen, die Hauptmietenden der
-vermieteten Wohnungen sowie weitere Bewohnende.
-3
-Wenn die unter den Absätzen 1 und 2 genannten Datenquellen sowie eine
-Begehung vor Ort durch die Gemeinde oder beauftragte Dritte nicht ausreichen, so sind die Bewohnenden der Liegenschaften ebenfalls zur Auskunft über die Wohnungen und Bewohnenden der betreffenden Liegenschaft verpflichtet.
-4
-Nach Abschluss der Nummerierung gibt die Gemeinde die bereinigten
-Listen mit den Bewohnenden und der amtlichen Wohnungsnummer an die
-ursprünglichen Datenlieferanten gemäss den Absätzen 1 und 2 zurück.
+Bestehende Nummerierungen können übernommen werden.
 Art. 17
-Die mit der Nummerierung beauftragen Personen sind befugt, für die Zutritts- und AnBegehung vor Ort die Gebäude bis zur Eingangstüre der einzelnen Woh- bringungsrecht
-nung zu betreten sowie die physische Wohnungsnummer an der Wohnung
-oder am Briefkasten anzubringen.
+Ausgestaltung der physischen Wohnungsnummer
+1
+Die Gemeinde bestimmt bei einer physischen Nummerierung die Art der Schilder.
+Sie kann für einzelne Gebäude auf Antrag andere Schilder zulassen. Die Kosten tragen die Verursachenden.
 Art. 18
-Hat eine Gemeinde die amtliche Wohnungsnummer eingeführt, so sind ab Wohnungsnumund MietFertigstellung der Wohnungsnummerierung neu abgeschlossene und geän- mer
-verträge
-derte Mietverträge von der Vermieterin oder vom Vermieter mit der Wohnungsnummer zu versehen.
+Datenquellen
+1
+Die auf Verlangen der Gemeinden abzugebenden Wohnungs- und Bewohnendenlisten enthalten insbesondere die Zimmeranzahl, das Stockwerk, die Lage auf
+dem Stockwerk, die Mietenden sowie, soweit bekannt, weitere Bewohnende.
+2
+Nach Abschluss der Nummerierung gibt die Gemeinde die bereinigten Listen mit
+den Bewohnenden und der amtlichen Wohnungsnummer an die ursprünglichen Datenlieferanten zurück.
 Art. 19
-Die Gemeinde teilt die Wohnungsnummern den folgenden Personen und Mitteilung der
-WohnungsBehörden in geeigneter Weise mit:
-nummer
-a) den Eigentümerinnen und Eigentümern;
-b) den Liegenschaftsverwaltungen;
-1.01.2009
+Meldungen bei Handänderungen
+1
+Das Grundbuchamt meldet der Gemeinde jede Handänderung innert Monatsfrist,
+sofern in der entsprechenden Gemeinde die amtliche Wohnungsnummer eingeführt
+wurde.
+2
+Die Gemeinde informiert bei Handänderungen die Erwerberin oder den Erwerber
+über die amtliche Wohnungsnummer.
 
+5. Nutzung der Daten
+Art. 20
+
+Datenaustausch
+1. mit dem Bund
+1
+Die Gemeinde liefert die Daten ihrer Einwohnerregister gemäss übergeordnetem
+Recht direkt dem Bund.
+2
+Die Gemeinden empfangen die elektronischen Mutationsmeldungen von Infostar
+und ZEMIS über Sedex.
+Art. 21
+2. zwischen Gemeinden
+1
+Wechselt eine Person die Niederlassungsgemeinde, so übermittelt die alte Niederlassungsgemeinde die entsprechenden Daten der neuen Niederlassungsgemeinde.
+Die neue Niederlassungsgemeinde informiert die Aufenthaltsgemeinden über den
+Umzug.
 5
 
 171.210
-
-Gesetz über die Einwohnerregister
-c)
-d)
-e)
-
-Art. 20
-Die Gemeinde kann die Bauherrschaft bei Neu- und Umbauten verpflichten:
-a) die Wohnungen nach dem vorgegebenen System auf eigene Kosten
-zu nummerieren und diese Nummern bei der Baueingabe bekannt zu
-geben;
-b) Änderungen an der Nummerierung nach der Baueingabe zu melden;
-c) bei Wohnungsteilungen oder Wohnungszusammenlegungen allen betroffenen Wohnungen neue amtliche Wohnungsnummern zuzuteilen
-und diese zu melden.
 2
-Schreibt die Gemeinde eine physische Nummerierung vor, so sind die
-von der Gemeinde unentgeltlich zur Verfügung gestellten Nummernschilder durch die Bauherrschaft gut sichtbar und nach dem vorgegebenen System an den Wohnungseinheiten ihrer Liegenschaft anzubringen, sobald die
-Wohnungen bezugsbereit sind.
 
-Pflichten der
-Bauherrschaft
-
-1
-
-Meldungen bei
-Handänderungen
-
-1
-
-Art. 21
-Das Grundbuchamt meldet der Gemeinde jede Handänderung innert Monatsfrist, sofern in der entsprechenden Gemeinde die amtliche Wohnungsnummer eingeführt wurde.
-2
-Die Gemeinde informiert bei Handänderungen die Erwerberin oder den
-Erwerber über die amtliche Wohnungsnummer.
-
-IV.
-Bund
-
-Gemeinden
-
-dem Amt für Schätzungswesen;
-den Grundbuchämtern;
-den industriellen Werken.
-
-Datenaustausch und -lieferung
-
+Begründet eine Person Aufenthalt in einer Gemeinde, so übermittelt die Niederlassungsgemeinde die entsprechenden Daten der neuen Aufenthaltsgemeinde.
+3
+Zieht eine Person von einer Aufenthaltsgemeinde weg, so meldet diese den Weg zug der Niederlassungsgemeinde.
 Art. 22
-Die Datenlieferung an den und der Datenaustausch mit dem Bund gemäss
-übergeordnetem Recht erfolgen elektronisch über Sedex und nach den Bestimmungen des Bundesgesetzes über die elektronische Signatur 1) in verschlüsselter Form.
+Qualitätssicherung und Validierung
+1
+Die Gemeinden benutzen den Validierungsservice des Bundes mindestens einmal
+vor Ende eines jeden Monats.
+2
+Aufgrund der Rückmeldungen des Validierungsservice sind die Merkmale entsprechend zu korrigieren und zu ergänzen.
 Art. 23
-Bei Weg-, Um- und Zuzügen von Personen mit Niederlassung oder
-Aufenthalt tauschen die Gemeinden die entsprechenden Daten zwischen
-ihren Einwohnerregistern direkt über Sedex aus.
+Datensicherheit
+1
+Die Register sind gegen Diebstahl und Datenverlust zu sichern.
 
-1) SR 943.03
-
+6. Statistischer Aufenthalt
+Art. 24
+Definition
+1
+Folgende Kollektivhaushalte begründen statistischen Aufenthalt für ihre Bewohnenden (Patienten oder Insassen):
+a)
+Justizvollzugsanstalten;
+b)
+Institutionen des stationären Massnahmenvollzugs;
+c)
+Halbgefangenschaftseinrichtungen;
+d)
+Minimalzentren;
+e)
+psychiatrische Kliniken.
+Art. 25
+An- und Abmeldepflicht
+1
+Personen, welche statistischen Aufenthalt in einer Gemeinde haben, sind bezüglich
+dieses Aufenthalts von der An- und Abmeldepflicht befreit und haben keine Schriften zu hinterlegen.
+Art. 26
+Erfassung
+1
+Personen mit statistischem Aufenthalt werden im Einwohnerregister der Gemeinde
+am Standort des Kollektivhaushaltes nicht geführt.
+2
+In der Niederlassungsgemeinde ist die Standortgemeinde eines solchen Kollektivhaushaltes nicht als Merkmal zu führen.
+Art. 27
+Meldepflicht für Leitende von Kollektivhaushalten
+1
+Leitende von Kollektivhaushalten gemäss diesem Abschnitt haben der Standortgemeinde des Haushalts und der Niederlassungsgemeinde keine Meldung über die Bewohnenden zu machen.
 6
 
-1.01.2009
-
-Gesetz über die Einwohnerregister
-
 171.210
-
-Art. 24
-Die Gemeinden liefern dem Kanton die Daten ihrer Personen- und Datenlieferungen
-Objektregister. Die Periodizität, der Übermittlungsmodus und die Entgelt- an den Kanton
-lichkeit werden von der Regierung geregelt.
 2
-Die Daten dürfen nur für statistische Auswertungen und weitere von der
-Gesetzgebung vorgesehene Zwecke verwendet werden.
+
+Die Leitenden solcher Kollektivhaushalte melden den Haushalt dem Departement
+bis spätestens am 31. Oktober eines jeden Jahres. Sie geben dabei die betroffenen
+Gebäude sowie eine Ansprechperson für die Datenlieferungen an das BFS bekannt.
+Art. 28
+Datenlieferungen an den Bund
+1
+Die Leitenden von Kollektivhaushalten gemäss diesem Abschnitt übermitteln dem
+BFS die Daten der Bewohnenden, welche zwischen dem 1. Oktober und 31. Dezember ohne Unterbruch im Kollektivhaushalt übernachteten.
+2
+Diese Datenlieferung hat zwischen dem 1. und 15. Januar zu erfolgen. Die Daten
+sind bis Ende April aufzubewahren.
 3
-Der Kanton kann dafür eine Datenplattform betreiben.
+Es müssen alle Merkmale gemäss Minimalanforderungen des BFS für diese Personen übermittelt werden.
+4
+Die Form dieser Datenlieferung hat den Anforderungen des BFS zu entsprechen.
+Art. 29
+Auskunftspflichten zwecks Datenlieferung
 1
-
-V.
-
-Neue AHV-Versichertennummer
-
-Art. 25
-1
-Für den Bezug der neuen AHV-Versichertennummer (AHVN13) senden Bezug
-die Gemeinden die verlangten Daten über Sedex im Format eCH-0099
-oder eCH-0083 an das BFS.
+Die Personen mit statistischem Aufenthalt sowie deren Vertreter sind gegenüber
+den Leitenden von Kollektivhaushalten dazu verpflichtet, über die notwendigen
+Merkmale wahrheitsgetreu Auskunft zu geben und diese Angaben im Bedarfsfall zu
+belegen.
 2
-Die Gemeinden sorgen für den fehlerfreien und automatisierten Import
-der, ergänzt durch die neue AHV-Versichertennummer, im Format
-eCH-0083 über Sedex zurück gelieferten Daten in die Einwohnerkontrollsoftware.
-3
-Die Gemeinden stehen der ZAS für Rückfragen bei unklaren Fällen zur
-Verfügung und bezeichnen dafür eine Kontaktperson samt Telefonnummer
-und gemeindeeigener E-Mail-Adresse. Sie melden diese dem Departement.
-Art. 26
+Die Niederlassungsgemeinde ist verpflichtet, den Leitenden von Kollektivhaushalten gemäss diesem Abschnitt auf Verlangen kostenlos die entsprechenden
+Merkmale der Bewohnenden mitzuteilen.
+
+7. Schlussbestimmungen
+Art. 30
+Aufhebung bisherigen Rechts
 1
-Kleinere Gemeinden, welche bis Ende November 2008 eine Fusion be- Ausnahmeschlossen haben oder im Begriff sind, per 1. Januar 2010 zu fusionieren, regelung
-und noch keine sedexfähige Einwohnerkontrollsoftware besitzen, können
-die Daten für den Bezug der neuen AHV-Versichertennummer über ein
-vom BFS zur Verfügung gestellten Internet-Upload-Service an das BFS
-liefern. Der Rückruf dieser Daten kann auf demselben Weg erfolgen,
-nachdem sie durch die neue AHV-Versichertennummer ergänzt worden
-sind. Die Daten werden in diesem Fall in beide Richtungen als Textdatei
-CSV (comma separated value) übermittelt. Für die Konvertierung der Daten sind die Gemeinden zuständig.
-2
-Die Gemeinden, welche die Ausnahmeregelung in Anspruch nehmen
-wollen, haben beim Departement bis Ende November 2008 um eine
-Bewilligung zu ersuchen.
+Mit dem Inkrafttreten dieser Verordnung werden die Übergangsbestimmungen für
+den Vollzug des Registerharmonisierungsgesetzes vom 16. September 20081) sowie
+die Ausführungsbestimmungen zum Gesetz über die Niederlassung der Schweizer
+vom 27. August 19842) aufgehoben.
 
-VI.
+1)
+2)
 
-Datenschutz und –qualität
-
-Art. 27
-Soweit nichts Abweichendes in dieser Verordnung bestimmt wird, gelten Datenschutz
-1.01.2009
+AGS 2008, 3394
+AGS 1984, 1291
 
 7
 
 171.210
+Art. 31
 
-Gesetz über die Einwohnerregister
-die Datenschutzbestimmungen des Bundes 1) und Kantons 2).
+Änderung bisherigen Rechts1)
 
-Validierung
-
-Art. 28
-Die Gemeinden haben den Validierungsservice des BFS für die Daten der
-Einwohnerkontrolle zu benutzen und diese aufgrund der Rückmeldung zu
-bereinigen.
-
-VII.
-Strafe
-
-Fristen
-
-Schlussbestimmungen
-
-Art. 29
+Art. 32
+Inkrafttreten
 1
-Wer Vorschriften dieser Verordnung verletzt, wird von der Gemeinde mit
-Busse bis zu 2 000 Franken bestraft.
-2
-In leichten Fällen kann eine Verwarnung ausgesprochen oder von einer
-Strafverfolgung abgesehen werden.
-Art. 30
-Es gelten folgende Fristen für den Vollzug durch die Gemeinden:
-a) GWR-Bereinigung:
-Die Bereinigung des GWR gemäss Anleitung des BFS ist bis Ende
-2008 durchgeführt.
-b) Zuweisung des EGID/EWID:
-Die Zuweisung des EGID und die Haushaltsbildung mit Zuweisung
-des EWID sind bis Ende 2009 abgeschlossen.
-c) Software und Sedex-Anschluss:
-Die notwendige Software für die Registerführung sowie der Anschluss an Sedex sind bis Ende 2008 installiert.
-Kleineren Gemeinden, die bis November 2008 eine Fusion beschlossen haben oder im Begriff sind, auf den 1. Januar 2010 zu fusionieren, kann vom Departement eine Frist bis Ende 2009 gewährt werden.
-d) Validierung:
-Die Gemeinden müssen bis Ende 2008 den Validierungsservice des
-BFS mindestens einmal benutzt haben. Aufgrund der Rückmeldung
-sind die Daten mit Ausnahme des EGID, EWID und der AHV-Versichertennummer (AHVN13) zu bereinigen.
-Die Gemeinden prüfen die Qualität der Daten mit dem Validierungsservice mindestens ein weiteres Mal und bereinigen diese bis Ende
-2009.
-e) AHV-Versichertennummer:
-Für den Bezug der neuen AHV-Versichertennummer (AHVN13) sen1
+Diese Verordnung tritt mit dem Gesetz über die Einwohnerregister in Kraft 2).
 
-1) SR 235.1
-2) BR 171.100
+1)
+2)
 
 8
 
-1.01.2009
-
-Gesetz über die Einwohnerregister
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+1. Dezember 2010
 
 171.210
 
-den die Gemeinden die verlangten Daten am 15. Januar 2009 oder am
-vom BFS vorgegebenen Termin per Sedex oder ausnahmsweise per
-speziellem Upload an das BFS. Die Rücklieferung der Daten durch
-den Bund, ergänzt durch die neue AHV-Versichertennummer, erfolgt
-ab April 2009.
-2
-Das Departement kann auf Gesuch der Gemeinde in begründeten Fällen
-abweichende Termine bewilligen, sofern die Fristen des übergeordneten
-Rechts nicht tangiert werden. Das Gesuch ist mindestens einen Monat vor
-Ablauf der ordentlichen Frist zu stellen.
-Art. 31
-Diese Übergangsbestimmungen treten am 1. Oktober 2008 in Kraft.
-
-1.01.2009
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.10.2010
 
 Inkrafttreten
+01.12.2010
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
 
 9
+
+171.210
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+10
+
+Beschluss
+26.10.2010
+
+Inkrafttreten
+01.12.2010
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-

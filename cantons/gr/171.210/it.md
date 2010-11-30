@@ -1,524 +1,421 @@
 ---
 jurisdiction: "GR"
 number: "171.210"
-title: "Übergangsbestimmungen für den Vollzug des Registerharmonisierungsgesetzes"
+title: "Verordnung zum Gesetz über die Einwohnerregister"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/51643/it"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/51649/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9783"
 format: "pdf"
 ---
 
 171.210
 
-Disposizioni transitorie per l'esecuzione della legge
-sull'armonizzazione dei registri (DT LArRa)
-emanate dal Governo il 16 settembre 2008
-visto l'art. 21 della legge federale sull'armonizzazione dei registri degli
-abitanti e di altri registri ufficiali di persone (LArRa) 1) del 23 giugno
-2006
+Ordinanza relativa alla legge sui registri degli abitanti
+(ordinanza sui registri degli abitanti; ORAb)
+del 26 ottobre 2010 (stato 1 dicembre 2010)
 
-I.
+emanata dal Governo il 26 ottobre 2010
 
-Disposizioni generali
-
+1. Disposizioni generali
 Art. 1
-La presente ordinanza disciplina l'esecuzione della Legge federale Scopo
-sull'armonizzazione dei registri degli abitanti e di altri registri ufficiali di
-persone (Legge sull'armonizzazione dei registri) 2) fino all'entrata in
-vigore di una legge formale.
-Art. 2
+Competenza
 1
-I comuni sono competenti per l'esecuzione delle presenti disposizioni Competenza ed
-transitorie, se non viene espressamente dichiarato competente il Cantone. esecuzione
+Il Dipartimento dell'economica pubblica e socialità è il servizio competente per il
+coordinamento, lo svolgimento e il controllo della qualità dell'armonizzazione dei
+registri conformemente al diritto di rango superiore.
 2
-Nel Cantone la competenza spetta al Dipartimento dell'economia
-pubblica e socialità. Esso è inoltre il Servizio competente per
-l'armonizzazione dei registri conformemente al diritto di rango superiore.
+Esso è inoltre il servizio cantonale di consulenza e di riferimento per questioni relative all'armonizzazione dei registri.
+Art. 2
+Definizioni
+1
+Nella presente ordinanza, le seguenti espressioni significano:
+a)
+REA: registro federale degli edifici e delle abitazioni;
+b)
+UST: Ufficio federale di statistica;
+c)
+Sedex: piattaforma informatica e di comunicazione centrale della Confederazione (secure data exchange);
+d)
+Infostar: registro dello stato civile;
+e)
+ZEMIS: sistema d'informazione centrale sulla migrazione;
+f)
+UPI: Unique Person Identification.
+
+2. Tenuta dei registri
 Art. 3
-1 Il significato dei concetti espressi nelle presenti disposizioni transitorie Concetti e
-si conforma alle definizioni della legge sull'armonizzazione dei registri 3) abbreviazioni
-e alle relative disposizioni d'esecuzione.
+Software per i registri degli abitanti
+1
+Il software per i registri degli abitanti deve essere pubblicato dall'UST sull'elenco
+dei software certificati per Sedex.
 2
-Sono considerate servizi industriali le aziende statali di fornitura di
-acqua, gas ed elettricità, oppure aziende organizzate secondo il diritto
-privato con mandato di approvvigionamento di diritto pubblico.
-3
-Vengono utilizzate le seguenti abbreviazioni:
-a) REA: registro federale degli edifici e delle abitazioni;
-b) EGID: identificatore federale degli edifici, risp. numero dell'edificio
-dell'Ufficio federale conformemente al REA;
-
-1) RS 431.02
-2) RS 431.02
-3) RS 431.02
-
-1.1.2009
+Il software deve supportare le seguenti notifiche Sedex (invio e ricezione):
+a)
+notifica trimestrale dei dati statistici all'UST (tipo di messaggio 99);
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 171.210
-
-Legge sul registro degli abitanti
+b)
 c)
 d)
+
+utilizzo regolare del servizio di convalida (tipo di messaggio 94);
+interrogazione UPI (tipo di messaggio 85);
+aggiornamento elenco dei comuni (tipo di messaggio 71) ed elenco degli Stati
+e dei territori (tipo di messaggio 72).
+3
+Dal 1° gennaio 2012 devono inoltre essere supportate le seguenti notifiche:
+a)
+confronto UPI (tipo di messaggio 86);
+b)
+ricezione di notifiche di mutazioni da Infostar (tipo di messaggio 20001) e
+ZEMIS (tipo di messaggio 20101);
+c)
+notifiche di traslochi tra registri degli abitanti (tipo di messaggio 93);
+d)
+notifiche di mutazioni a una piattaforma cantonale (tipo di messaggio 10001);
 e)
-f)
-
-Carattere gratuito
-
+fornitura dei dati completi a una piattaforma cantonale (tipo di messaggio
+10099).
 Art. 4
-Notifiche, rilascio di informazioni e trasmissioni di dati secondo le
-presenti disposizioni transitorie devono avvenire gratuitamente, se non
-prescritto altrimenti.
-
-II.
-Registri
-
-Caratteristiche
-fondamentali
-
-Caratteristiche
-supplementari
-
+Software per i registri degli edifici
+1
+Il comune gestisce la propria amministrazione delle costruzioni con un software
+edilizio adeguato, tramite il quale vengono anche effettuate le notifiche al REA relative alla statistica delle costruzioni. Questo software deve essere certificato per i servizi web attuali dell'UST e permettere un'armonizzazione dei dati comunali con
+quelli del REA.
 2
-
-EWID: identificatore federale delle abitazioni, risp. numero
-dell'abitazione dell'Ufficio federale conformemente al REA;
-UST: Ufficio federale di statistica;
-UCC: Ufficio centrale di compensazione dell'AVS;
-Sedex: piattaforma informatica e di comunicazione centrale che la
-Confederazione mette a disposizione per la trasmissione sicura dei
-dati (secure data exchange).
-
-Tenuta dei registri
-
+I comuni con meno di 1500 abitanti possono gestire la loro statistica delle costruzioni con l'applicazione internet dell'UST.
 Art. 5
+Specificità delle caratteristiche
 1
-I comuni tengono:
-a) un registro degli abitanti relativo a tutte le persone con residenza o
-soggiorno nel comune;
-b) un registro degli oggetti aggiornato con le caratteristiche del REA
-necessarie per l'attribuzione affidabile dell'EWID alle persone iscritte
-nel registro degli abitanti.
+Le caratteristiche vanno tenute con le loro specificità, nomenclature e codici in pri mo luogo conformemente ai cataloghi delle caratteristiche della Confederazione.
 2
-I comuni tengono i registri in forma elettronica. Il software per i registri
-degli abitanti deve essere pubblicato dall'UST quale software certificato.
+In secondo luogo le caratteristiche vanno tenute secondo le norme dell'associazione
+per la determinazione di standard dell'e-government, se sono definite le caratteristiche corrispondenti.
 3
-I registri degli abitanti vanno allacciati a Sedex.
+In caso di cittadini stranieri iscritti in Infostar, il comune tiene nel registro degli
+abitanti, oltre al nome ufficiale indicato in Infostar, anche il nome figurante in ZE MIS conformemente al passaporto straniero.
 Art. 6
-Le caratteristiche da gestire di principio e come minimo nei registri degli
-abitanti si conformano al diritto di rango superiore. Le specificità, le
-nomenclature e i codici delle caratteristiche si conformano al catalogo
-delle caratteristiche della Confederazione.
+Registrazione delle caratteristiche
+1
+Per la registrazione delle caratteristiche, il comune può richiedere che vengano esibiti i seguenti documenti ufficiali:
+a)
+certificato di stato civile, certificato di famiglia oppure certificato di unione
+domestica;
+b)
+carta d'identità;
+c)
+passaporto;
+d)
+licenza di condurre;
+e)
+carta di soggiorno;
+
+2
+
+171.210
+2
+
+Qualora questi documenti non siano sufficienti, il comune può richiedere ulteriore
+documentazione pertinente, quale il contratto di lavoro o il contratto di locazione.
+3
+Può richiedere che vengano indicati la professione e il datore di lavoro.
+4
+Può richiedere un mandato di accompagnamento per una persona, qualora ciò risulti necessario per rilevare le caratteristiche.
+5
+Eventi dello stato civile di cittadini svizzeri verificatisi all'estero vanno ripresi nel
+registro degli abitanti solo se tenuti in Infostar.
+6
+Se il comune sospetta che vi siano errori in Infostar oppure in ZEMIS, deve rendere attenti i servizi competenti.
 Art. 7
+Correzione del REA
 1
-Il Governo può stabilire altre caratteristiche da gestire nel registro degli
-abitanti.
+Tutti i progetti di costruzione e trasformazione soggetti ad autorizzazione vanno re gistrati in forma elettronica nel REA subito dopo il rilascio della licenza edilizia.
 2
-I comuni possono decidere che nei loro registri degli abitanti vengano
-gestite le seguenti altre caratteristiche:
-a) datore di lavoro;
-b) professione;
-c) secondo indirizzo, in caso di soggiorno della persona in un altro
-comune svizzero;
-d) data di un evento dello stato civile;
-e) lingua per la corrispondenza;
-1.1.2009
-
-Legge sul registro degli abitanti
-
-171.210
-
-f)
-
-numero ufficiale dell'abitazione, nel caso in cui nel comune questo
-venga gestito;
-g) obbligo di prestare servizio nei pompieri;
-h) relazioni familiari, risp. di coppia;
-i) relazioni d'affidamento;
-j) misure tutorie.
-3
-Le caratteristiche ai sensi dei capoversi 1 e 2 vanno registrate con le loro
-specificità, nomenclature e codici conformemente al catalogo delle
-caratteristiche della Confederazione, nonché alle norme dell'associazione
-per l'elaborazione di standard per l'e-government, nella misura in cui siano
-definite le relative caratteristiche.
+Ogni modifica dello stato di questi progetti va regolarmente aggiornata.
 Art. 8
+Utilizzo dei dati dei servizi industriali
 1
-Quale base per la registrazione delle caratteristiche fungono in primo Registrazione
-delle
-luogo le iscrizioni nel registro dello stato civile (Infostar).
-caratteristiche
-2
-Per la determinazione univoca delle caratteristiche, il comune può
-esigere che la persona soggetta all'obbligo di notifica esibisca i propri
-documenti ufficiali. La persona soggetta all'obbligo di notifica deve
-fornire indicazioni veritiere.
-3
-Se durante la registrazione emergono punti non chiari, gli Uffici dello
-stato civile comunicano le caratteristiche ai comuni, dietro richiesta di
-questi ultimi, nella misura in cui queste caratteristiche sono gestite nel
-registro dello stato civile.
-4
-Eventi dello stato civile di cittadini svizzeri verificatisi all'estero vanno
-riportati nel registro degli abitanti solo quando vengono gestiti nel registro
-dello stato civile.
+Il comune stabilisce i dati da trasmettere, il gruppo di persone interessato, nonché
+la forma e la periodicità della trasmissione.
 Art. 9
+Indicazioni di privati
 1
-Per la tenuta del registro degli oggetti aggiornato, i comuni devono Correzione del
-REA
-correggere i relativi dati del REA e mantenerli sempre aggiornati.
+Le indicazioni relative alle abitazioni devono comprendere in particolare il numero
+di locali, il piano e la posizione sul piano.
 2
-Per la correzione e l'aggiornamento del REA, il comune può utilizzare i
-dati delle autorità e delle persone seguenti:
-a) Ufficio delle stime;
-b) Assicurazione fabbricati dei Grigioni;
-c) uffici del registro fondiario;
-d) servizi industriali.
+Il comune deve mantenere il più basso possibile l'onere per i privati.
+
+3. Residenza e soggiorno
 Art. 10
-Per la correzione e l'aggiornamento del REA, nonché per l'attribuzione Diritto di accesso
-dell'EWID, il comune può accedere agli edifici fino all'ingresso delle del comune
-singole abitazioni.
-
-1.1.2009
-
+Obbligo di annuncio per attività commerciali
+1
+La notifica deve contenere in particolare l'indirizzo dell'attività commerciale e
+l'indicazione degli spazi necessari per condurre l'attività commerciale.
+2
+Se il titolare di una ditta individuale non è domiciliato nel luogo in cui si trova la
+sua attività commerciale, egli deve depositare un certificato di domicilio recente
+presso il comune in cui si trova l'attività commerciale.
 3
-
-171.210
-
-Obblighi di
-privati
-
-Servizi industriali
-
-Legge sul registro degli abitanti
-
+Per le persone giuridiche, come pure per le società collettive e in accomandita va
+depositato un estratto del registro di commercio.
 Art. 11
+Notifica per il domicilio, cittadini stranieri
 1
-Per la prima attribuzione dell'EWID, proprietari, locatori, alloggiatori e
-amministrazioni di immobili sono tenuti, dietro richiesta del comune, a
-fornire elenchi delle abitazioni e degli abitanti.
+Se esiste un'iscrizione in Infostar, i cittadini stranieri devono depositare presso il
+comune di domicilio una conferma dello stato civile.
+
+3
+
+171.210
 2
-Tali elenchi contengono, in particolare, il numero delle stanze e il piano
-di tutte le abitazioni, i conduttori principali delle abitazioni affittate,
-nonché altri abitanti.
+
+In assenza di una tale iscrizione vanno depositati documenti corrispondenti, per
+quanto producibili.
 Art. 12
+
+Autorizzazione di soggiorno
+1. Rilascio
 1
-Dietro richiesta, i servizi industriali devono trasmettere al comune, una
-sola volta o regolarmente, i dati delle persone che si sono stabilite nel
-comune o che vi soggiornano necessari per la determinazione e
-l'aggiornamento dell'EWID.
+Il comune di domicilio rilascia l'autorizzazione di soggiorno per poter annunciare
+un domicilio secondario in un comune di soggiorno. L'autorizzazione contiene
+a)
+tutte le caratteristiche minime;
+b)
+il comune di soggiorno;
+c)
+l'annotazione "per l'annuncio a scopo di dimora" o simile;
+d)
+la data di emissione.
 2
-Al riguardo si presuppone che
-a) i servizi forniscano le loro prestazioni sul territorio del Comune;
-b) i servizi gestiscano i dati richiesti nell'ambito della loro attività;
-c) la trasmissione dei dati ai servizi sia ragionevole in base alle
-circostanze.
-3
-Il comune stabilisce i dati da trasmettere, il gruppo di persone
-interessato, nonché la forma e la periodicità della trasmissione.
-
-III.
-Introduzione
-della
-numerazione
-
-Abitazioni da
-numerare
-
-4
-
-Numerazione delle abitazioni
-
+Una denominazione alternativa per l'autorizzazione di soggiorno per i cittadini
+svizzeri è certificato di cittadinanza.
 Art. 13
+2. Aggiornamento e rinnovo
 1
-Per la determinazione e l'aggiornamento dell'EWID, i comuni possono
-prevedere l'introduzione di un numero ufficiale dell'abitazione per
-determinati edifici o per tutti gli edifici sul loro territorio.
+Il comune di soggiorno può esigere ogni dodici mesi l'esibizione di una nuova autorizzazione di soggiorno. È ammesso un aggiornamento dell'autorizzazione con
+timbro e firma del comune di domicilio.
 2
-La numerazione delle abitazioni può avvenire amministrativamente o
-fisicamente.
-3
-I numeri amministrativi e fisici delle abitazioni vanno gestiti nel REA e
-nel registro degli oggetti del comune quali caratteristiche.
-4
-I comuni possono effettuare da sé la numerazione o incaricare istituzioni
-private.
-5
-I comuni si assumono le spese per la numerazione, se le presenti
-disposizioni transitorie non dispongono diversamente.
+In caso di cambiamento del comune di domicilio o dello stato civile, va depositata
+una nuova autorizzazione di soggiorno.
 Art. 14
+Certificato di domicilio
+1
+Per altri motivi fondati, il comune di domicilio rilascia su richiesta un certificato di
+domicilio.
+2
+Con il certificato di domicilio la persona in questione attesta di essersi correttamen te annunciata a scopo di domicilio presso il comune.
+3
+È ammesso un aggiornamento del certificato di domicilio con timbro e firma.
+
+4. Numerazione delle abitazioni
+Art. 15
+Definizione delle abitazioni
+1
 Il comune definisce l'insieme delle abitazioni da numerare.
+Art. 16
+Schema di numerazione e apposizione
+1
+Lo schema di numerazione, nonché l'apposizione delle targhe fisiche numerate, si
+conformano alle Istruzioni concernenti la numerazione delle abitazioni pubblicate
+dall'UST.
+2
+Possono venire riprese numerazioni esistenti.
 
-1.1.2009
-
-Legge sul registro degli abitanti
+4
 
 171.210
-
-Art. 15
-1
-Lo schema di numerazione, nonché l'apposizione delle targhe fisiche Schema di
-numerate, si conformano alle Istruzioni concernenti la numerazione delle numerazione,
-apposizione e
-abitazioni pubblicate dall'UST.
-strutturazione
-2
-In caso di numerazione fisica, il comune definisce il tipo di targa. Per
-singoli edifici, dietro richiesta, può consentire targhe diverse. Le spese
-sono a carico di chi le ha generate.
-3
-Possono venire riprese numerazioni esistenti.
-Art. 16
-1
-Per la prima attribuzione del numero ufficiale dell'abitazione, il comune Fonti di dati
-può utilizzare i dati delle autorità e delle persone seguenti:
-a) Ufficio delle stime;
-b) Assicurazione fabbricati dei Grigioni;
-c) uffici del registro fondiario;
-d) servizi industriali.
-2
-I proprietari o le amministrazioni di immobili sono tenuti a fornire,
-dietro richiesta del comune, elenchi delle abitazioni e degli abitanti. Tali
-elenchi contengono, in particolare, il numero delle stanze e il piano di
-tutte le abitazioni, i locatari principali delle abitazioni affittate, nonché
-altri abitanti.
-3
-Qualora le fonti di dati nominate ai capoversi 1 e 2, nonché un
-sopralluogo da parte del comune o di terzi incaricati non fossero
-sufficienti, gli abitanti degli immobili sono anch'essi tenuti a fornire
-informazioni sulle abitazioni e sugli abitanti dell'immobile in questione.
-4
-Al termine della numerazione, il comune restituisce gli elenchi corretti
-con gli abitanti e con il numero ufficiale dell'abitazione a chi ha fornito
-originariamente i dati secondo i capoversi 1 e 2.
 Art. 17
-Per effettuare il sopralluogo, le persone incaricate della numerazione sono Diritto di accesso
-autorizzate ad accedere agli edifici fino alla porta di ingresso della singola e di apposizione
-abitazione, nonché ad apporre il numero fisico dell'abitazione
-all'abitazione o alla bucalettere.
+Aspetto del numero fisico dell'abitazione
+1
+In caso di numerazione fisica, il comune definisce il tipo di targa. Per singoli edifici, dietro richiesta, può consentire targhe diverse. Le spese sono a carico di chi le ha
+generate.
 Art. 18
-Se un comune ha introdotto il numero ufficiale dell'abitazione, da quando Numero
-e
-la numerazione delle abitazioni è conclusa il locatore deve indicare il dell'abitazione
-contratti di
-numero dell'abitazione sui nuovi contratti di locazione stipulati e su quelli locazione
-modificati.
+Fonti di dati
+1
+Gli elenchi delle abitazioni e degli inquilini da consegnare su richiesta dei comuni
+contengono in particolare il numero di locali, il piano, la posizione sul piano, il conduttore, nonché, se noto, il nome di altri inquilini.
+2
+Al termine della numerazione, il comune restituisce gli elenchi corretti con gli abitanti e con il numero ufficiale dell'abitazione a chi ha fornito originariamente i dati.
+Art. 19
+Notifiche in caso di trapassi di proprietà
+1
+L'ufficio del registro fondiario notifica al comune ogni trapasso di proprietà entro il
+termine di un mese, se nel relativo comune è stato introdotto il numero ufficiale
+dell'abitazione.
+2
+In caso di trapassi di proprietà, il comune informa l'acquirente in merito al numero
+ufficiale dell'abitazione.
 
-1.1.2009
+5. Utilizzo dei dati
+Art. 20
 
+Scambio di dati
+1. con la Confederazione
+1
+Il comune fornisce direttamente alla Confederazione i dati dei propri registri degli
+abitanti, conformemente al diritto di rango superiore.
+2
+I comuni ricevono tramite Sedex le notifiche elettroniche delle mutazioni di Info star e ZEMIS.
+Art. 21
+2. tra comuni
+1
+Se una persona cambia comune di domicilio, il precedente comune di domicilio comunica i dati corrispondenti al nuovo comune di domicilio. Il nuovo comune di domicilio informa del trasferimento i comuni di soggiorno.
+2
+Se una persona costituisce una dimora in un comune, il comune di domicilio comunica i dati corrispondenti al nuovo comune di soggiorno.
+3
+Se una persona lascia un comune di soggiorno, quest'ultimo comunica la partenza
+al comune di domicilio.
+Art. 22
+Garanzia della qualità e convalida
+1
+I comuni utilizzano il servizio di convalida della Confederazione almeno una volta
+prima della fine di ogni mese.
 5
 
 171.210
-
-Comunicazione
-del numero
-dell'abitazione
-
-Obblighi del
-committente
-
-Notifiche in caso
-di trapassi di
-proprietà
-
-Legge sul registro degli abitanti
-
-Art. 19
-Il comune comunica in forma adeguata i numeri dell'abitazione alle
-seguenti persone e autorità:
-a) ai proprietari;
-b) alle amministrazioni degli immobili;
-c) all'Ufficio delle stime;
-d) agli uffici del registro fondiario;
-e) ai servizi industriali.
-Art. 20
-1
-In caso di nuove costruzioni o trasformazioni, il comune può obbligare il
-committente:
-a) a numerare a proprie spese le abitazioni secondo il sistema prescritto
-e a rendere noti questi numeri nella domanda di costruzione;
-b) a notificare modifiche alla numerazione successive alla domanda di
-costruzione;
-c) in caso di divisione o fusione di abitazioni, ad assegnare a tutte le
-abitazioni interessate nuovi numeri ufficiali dell'abitazione e a
-notificare tali numeri.
 2
-Se il comune prescrive una numerazione fisica, le targhe messe a
-disposizione gratuitamente dal comune vanno apposte dal committente
-alle unità abitative dell'immobile in modo ben visibile secondo il sistema
-prescritto, non appena le abitazioni sono agibili.
-Art. 21
-L'ufficio del registro fondiario notifica al comune ogni trapasso di
-proprietà entro il termine di un mese, se nel relativo comune è stato
-introdotto il numero ufficiale dell'abitazione.
-2
-In caso di trapassi di proprietà, il comune informa l'acquirente sul
-numero ufficiale dell'abitazione.
+
+Le caratteristiche vanno corrette e completate di conseguenza, sulla base delle os servazioni del servizio di convalida.
+Art. 23
+Sicurezza dei dati
 1
+I registri vanno assicurati contro il furto e contro la perdita di dati.
 
-IV.
-Confederazione
-
-Scambio e comunicazione di dati
-
-Art. 22
-La comunicazione e lo scambio di dati con la Confederazione
-conformemente al diritto di rango superiore avvengono per via elettronica
-tramite Sedex e in forma criptata secondo le disposizioni della legge
-federale sulla firma elettronica 1).
-
-1) RS 943.03
-
+6. Soggiorno statistico
+Art. 24
+Definizione
+1
+Le seguenti collettività costituiscono un soggiorno statistico per i loro ospiti (pazienti o detenuti).
+a)
+penitenziari;
+b)
+istituzioni per l'esecuzione stazionaria delle misure;
+c)
+strutture di semiprigionia;
+d)
+centri di assistenza minima;
+e)
+cliniche psichiatriche.
+Art. 25
+Obbligo di annunciare l'arrivo e la partenza
+1
+Le persone che hanno un soggiorno statistico in un comune sono esonerate
+dall'obbligo di annunciare l'arrivo e la partenza relativamente a questo soggiorno e
+non devono depositare documenti.
+Art. 26
+Registrazione
+1
+Le persone con un soggiorno statistico non figurano nel registro degli abitanti del
+comune in cui si trova la collettività.
+2
+Nel comune di domicilio, il comune di ubicazione di una tale collettività non va tenuto quale caratteristica.
+Art. 27
+Obbligo di annuncio per responsabili di collettività
+1
+I responsabili di collettività conformemente alla presente sezione non devono for nire al comune di ubicazione della collettività e al comune di domicilio alcuna comunicazione in merito agli ospiti.
+2
+I responsabili di tali collettività comunicano la collettività al Dipartimento entro il
+31 ottobre di ogni anno. Essi comunicano gli edifici interessati, nonché una persona
+di riferimento per gli invii di dati all'UST.
+Art. 28
+Invii di dati alla Confederazione
+1
+I responsabili di collettività conformemente alla presente sezione inviano all'UST i
+dati degli ospiti che tra il 1° ottobre e il 31 dicembre hanno pernottato senza interru zioni nella collettività.
 6
 
-1.1.2009
-
-Legge sul registro degli abitanti
-
 171.210
-
-Art. 23
-In caso di partenza, trasloco e arrivo di persone con residenza o Comuni
-soggiorno, i comuni scambiano i relativi dati fra i propri registri degli
-abitanti direttamente tramite Sedex.
-Art. 24
-1
-I comuni inviano al Cantone i dati dei loro registri delle persone e degli Comunicazioni di
-oggetti. La periodicità, la modalità di trasmissione e la gratuità vengono dati al Cantone
-disciplinati dal Governo.
 2
-I dati possono essere utlizzati solo per valutazioni statistiche e per altri
-scopi previsti dalla legislazione.
+
+Questo invio di dati deve avvenire tra il 1° e il 15 gennaio. I dati vanno conservati
+fino alla fine di aprile.
 3
-A questo scopo, il Cantone può gestire una piattaforma dati.
-
-V.
-
-Nuovo numero d'assicurato AVS
-
-Art. 25
+Vanno inviate tutte le caratteristiche conformemente ai requisiti minimi dell'UST
+per queste persone.
+4
+La forma di questo invio di dati deve corrispondere ai requisiti dell'UST.
+Art. 29
+Obbligo di informazione per l'invio dei dati
 1
-Per l'attribuzione del nuovo numero d'assicurato AVS (NAVS13), i Attribuzione
-comuni inviano all'UST i dati richiesti tramite Sedex, in formato eCH0099 oppure eCH-0083.
+Le persone con soggiorno statistico e i loro rappresentanti sono tenuti a fornire ai
+responsabili di collettività informazioni veritiere in merito alle caratteristiche necessarie e, all'occorrenza, a dimostrare queste indicazioni.
 2
-I comuni provvedono all'importazione corretta e automatizzata nel
-software del controllo abitanti dei dati completati con il nuovo numero
-d'assicurato AVS ritornati tramite Sedex in formato eCH-0083.
-3
-I comuni restano a disposizione dell'UCC per casi non chiari, e
-designano per questo una persona di riferimento, con numero di telefono e
-indirizzo e-mail comunale. Comunicano questi dati al Dipartimento.
-Art. 26
-1
-Piccoli comuni che hanno deciso entro fine novembre 2008 di procedere
-alla fusione o che la effettueranno entro il 1° gennaio 2010 e che non
-possiedono ancora un sofware del controllo abitanti compatibile con
-Sedex possono comunicare all'UST i dati per l'attribuzione del nuovo
-numero d'assicurato AVS tramite un servizio di upload internet messo a
-disposizione dall'UST. Dopo che sono stati completati con il nuovo
-numero d'assicurato AVS, tali dati possono venire richiamati con lo stesso
-tipo di trasmissione. In questo caso i dati vengono trasmessi in entrambe
-le direzioni come file di testo CSV (comma separated value). La
-conversione dei dati compete ai comuni.
-2
-I comuni che vogliono avvalersi della regolamentazione d'eccezione
-devono chiedere un'autorizzazione al Dipartimento entro fine novembre
-2008.
+Il comune di domicilio è tenuto a comunicare gratuitamente, dietro richiesta, ai responsabili di collettività conformemente alla presente sezione le corrispondenti caratteristiche degli ospiti.
 
-1.1.2009
+7. Disposizioni finali
+Art. 30
+Abrogazione del diritto previgente
+1
+Con l'entrata in vigore della presente ordinanza sono abrogate le disposizioni transitorie per l'esecuzione della legge sull'armonizzazione dei registri del 16 settembre
+20081), nonché le disposizioni di attuazione della legge sul domicilio degli Svizzeri
+del 27 agosto 19842).
+
+1)
+2)
+
+AGS 2008, 3394
+AGS 1984, 1291
 
 7
 
 171.210
+Art. 31
 
-Legge sul registro degli abitanti
+Modifica del diritto previgente1)
 
-VI.
-
-Protezione e qualità dei dati
-
-Protezione dei
-dati
-
-Art. 27
-Per quanto la presente ordinanza non disponga altrimenti, valgono le
-disposizioni sulla protezione dei dati della Confederazione 1) e del
-Cantone 2).
-
-Convalida
-
-Art. 28
-I comuni devono utilizzare il servizio di convalida dell'UST per i dati del
-controllo abitanti e devono correggerli sulla base del feedback.
-
-VII.
-Pena
-
-Termini
-
-Disposizioni finali
-
-Art. 29
+Art. 32
+Entrata in vigore
 1
-Chi infrange prescrizioni della presente ordinanza viene punito dal
-comune con una multa fino a 2 000 franchi.
-2
-In casi di lieve entità è possibile pronunciare un ammonimento o
-prescindere da un'azione penale.
-Art. 30
-1
-Per l'esecuzione da parte dei comuni fanno stato i seguenti termini:
-a) Correzione del REA:
-la correzione del REA, secondo le Istruzioni dell'UST, va effettuata
-entro fine 2008.
-b) Attribuzione di EGID/EWID:
-l'attribuzione dell'EGID e la composizione delle economie
-domestiche con attribuzione dell'EWID sono concluse entro fine
-2009.
-c) Software e allacciamento a Sedex:
-il software necessario per la tenuta dei registri, nonché
-l'allacciamento a Sedex sono installati per fine 2008.
-A piccoli comuni che hanno deciso entro novembre 2008 di
-procedere alla fusione o che la effettueranno entro il 1° gennaio 2010
-il Dipartimento può concedere un termine fino alla fine 2009.
-d) Convalida:
-entro fine 2008, i comuni devono aver utilizzato almeno una volta il
-servizio di convalida dell'UST. I dati vanno corretti sulla base del
-feedback, fatta eccezione per l'EGID, l'EWID e il numero
-d'assicurato AVS (NAVS13).
+La presente ordinanza entra in vigore insieme alla legge sui registri degli abitanti 2).
 
-1) RS 235.1
-2) CSC 170.100
+1)
+2)
 
 8
 
-1.1.2009
-
-Legge sul registro degli abitanti
+Le modifiche del diritto previgente non vengono indicate.
+1° dicembre 2010
 
 171.210
 
-Entro fine 2009 i comuni verificano almeno un'altra volta la qualità
-dei dati con il servizio di convalida e li correggono.
-e) Numero d'assicurato AVS:
-per l'attribuzione del nuovo numero d'assicurato AVS (NAVS13), i
-comuni inviano i dati richiesti all'UST tramite Sedex o in via
-eccezionale tramite speciale upoload il 15 gennaio 2009 o nella data
-stabilita dall'UST. La ritrasmissione dei dati completati con il nuovo
-numero d'assicurato AVS da parte della Confederazione avviene da
-aprile 2009.
-2
-Su domanda del comune, in casi motivati il Dipartimento può
-autorizzare termini diversi, a condizione che i termini del diritto di rango
-superiore non ne siano interessati. La domanda va inoltrata almeno un
-mese prima della scadenza del termine ordinario.
-Art. 31
-Le presenti disposizioni transitorie entrano in vigore il 1° ottobre 2008.
-
-1.1.2009
+Tabella modifiche - Secondo decisione
+Decisione
+26.10.2010
 
 Entrata in vigore
+01.12.2010
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
 
 9
+
+171.210
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+10
+
+Decisione
+26.10.2010
+
+Entrata in vigore
+01.12.2010
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
