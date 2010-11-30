@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945"
 title: "Loi fédérale du 19 juin 1992 sur la protection des données (LPD)"
 short: "LPD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20080101-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la protection des données
 235.1
 
 (LPD)
-du 19 juin 1992 (Etat le 1er janvier 2008)
+du 19 juin 1992 (Etat le 1er décembre 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, al. 2, 64, 64bis et 85, ch. 1, de la constitution1,2
+vu les art. 95, 122 et 173, al. 2, de la Constitution1,2
 vu le message du Conseil fédéral du 23 mars 19883,
 arrête:
 
@@ -51,7 +51,8 @@ des organes fédéraux.
 
 a.
 
-aux données personnelles qu’une personne physique traite pour un usage exclusivement personnel et qu’elle ne communique pas à des tiers;
+aux données personnelles qu’une personne physique traite pour un usage
+exclusivement personnel et qu’elle ne communique pas à des tiers;
 
 b.
 
@@ -65,16 +66,15 @@ d.
 
 aux registres publics relatifs aux rapports juridiques de droit privé;
 
-RO 1993 1945
-1
-[RS 1 3]. Aux dispositions mentionnées correspondent les art. 95, 122, 123 et 173, al. 2
-de la Constitution du 18 avril 1999 (RS 101). Le renvoi a été rectifié par la Commission
-de rédaction de l’Ass. féd. [art. 33 al. 1 LREC – RO 1974 1051].
-2
-Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
+RO 2003 1945
+RS 101
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 3
 FF 1988 II 421
+1
+2
 
 1
 
@@ -158,9 +158,9 @@ k.
 ...5
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Abrogée par le ch. I de la LF du 24 mars 2006, avec effet au 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
+(RO 2007 4983; FF 2003 1915).
 
 Protection des données – LF
 
@@ -230,15 +230,15 @@ b.
 la personne concernée a, en l’espèce, donné son consentement;
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
+(RO 2007 4983; FF 2003 1915).
 Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
+(RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 
 3
 
@@ -290,57 +290,6 @@ par des mesures organisationnelles et techniques appropriées.
 
 les en matière de sécurité des données.
 Art. 7a11
-
-Devoir d’informer lors de la collecte de données personnelles
-sensibles et de profils de la personnalité
-
-1 Le maître du fichier a l’obligation d’informer la personne concernée lorsqu’il
-
-collecte des données sensibles ou des profils de la personnalité la concernant, que la
-collecte soit effectuée directement auprès d’elle ou auprès d’un tiers.
-2 La personne concernée doit au minimum recevoir les informations suivantes:
-
-a.
-
-l’identité du maître du fichier;
-
-b.
-
-les finalités du traitement pour lequel les données sont collectées;
-
-c.
-
-les catégories de destinataires des données si la communication des données
-est envisagée.
-
-3 Si les données ne sont pas collectées auprès de la personne concernée, celle-ci doit
-
-être informée au plus tard lors de leur enregistrement ou, en l’absence d’un enregistrement, lors de leur première communication à un tiers.
-
-11
-
-4
-
-Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
-
-Protection des données – LF
-
-235.1
-
-4 Le maître du fichier est délié de son devoir d’information si la personne concernée
-
-a déjà été informée; il n’est pas non plus tenu d’informer cette dernière dans les cas
-prévus à l’al. 3:
-a.
-
-si l’enregistrement ou la communication sont expressément prévus par la loi;
-
-b.
-
-si le devoir d’information est impossible à respecter ou nécessite des efforts
-disproportionnés.
-
 Art. 8
 
 Droit d’accès
@@ -353,9 +302,27 @@ sont traitées.
 a.12 toutes les données la concernant qui sont contenues dans le fichier, y compris les informations disponibles sur l’origine des données;
 b.
 
+11
+
+12
+
+4
+
 le but et éventuellement la base juridique du traitement, les catégories de
 données personnelles traitées, de participants au fichier et de destinataires
 des données.
+
+Introduit par le ch. I de la LF du 24 mars 2006 (RO 2007 4983; FF 2003 1915). Abrogé
+par le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans
+le cadre de la coopération policière et judiciaire en matière pénale, avec effet au
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+
+Protection des données – LF
+
+235.1
 
 3 Le maître du fichier peut communiquer à la personne concernée des données sur sa
 
@@ -370,59 +337,45 @@ Suisse.
 forme d’imprimé ou de photocopie. Le Conseil fédéral règle les exceptions.
 6 Nul ne peut renoncer par avance au droit d’accès.
 
-Art. 9
+Art. 913
 
-Restriction du devoir d’information et du droit d’accès13
+Restriction du droit d’accès
 
-1 Le maître du fichier peut refuser ou restreindre l’information visée à l’art. 7a ou la
-communication des renseignements demandés visée à l’art. 8, voire en différer
-l’octroi, dans la mesure où:
+1 Le maître du fichier peut refuser ou restreindre la communication des renseigne-
 
+ments demandés, voire en différer l’octroi, dans la mesure où:
 a.
 
 une loi au sens formel le prévoit;
 
 b.
 
-les intérêts prépondérants d’un tiers l’exigent.14
+les intérêts prépondérants d’un tiers l’exigent.
 
-2 Un organe fédéral peut en outre refuser ou restreindre l’information ou la commu-
+2 Un organe fédéral peut en outre refuser ou restreindre la communication des ren-
 
-nication des renseignements demandés, voire en différer l’octroi, dans la mesure où:
-
-12
-13
-14
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-
-5
-
-235.1
-
-Protection des données
-
+seignements demandés, voire en différer l’octroi, dans la mesure où:
 a.
 
 un intérêt public prépondérant, en particulier la sûreté intérieure ou extérieure de la Confédération, l’exige;
 
 b.
 
-l’information ou la communication des renseignements risque de compromettre une instruction pénale ou une autre procédure d’instruction.15
+la communication des renseignements risque de compromettre une instruction pénale ou une autre procédure d’instruction.
 
-3 Un maître de fichier privé peut en outre refuser ou restreindre l’information ou la
+3 Dès
 
-communication des renseignements demandés, voire en différer l’octroi, dans la
-mesure où ses intérêts prépondérants l’exigent et à condition qu’il ne communique
-pas les données personnelles à des tiers.16
-4 Le maître du fichier doit indiquer le motif pour lequel il refuse de fournir, limite ou
+que le motif justifiant le refus, la restriction ou l’ajournement disparaît,
+l’organe fédéral est tenu de communiquer les renseignements demandés, pour autant
+que cela ne s’avère pas impossible ou ne nécessite pas un travail disproportionné.
 
-ajourne les renseignements.
+4 Un maître de fichier privé peut en outre refuser ou restreindre la communication
+
+des renseignements demandés ou en différer l’octroi, dans la mesure où ses intérêts
+prépondérants l’exigent et à condition qu’il ne communique pas les données personnelles à un tiers.
+5 Le maître du fichier doit indiquer le motif pour lequel il refuse de fournir, restreint
+
+ou ajourne les renseignements.
 Art. 10
 
 Restriction du droit d’accès applicable aux médias
@@ -431,6 +384,19 @@ Restriction du droit d’accès applicable aux médias
 
 rédactionnelle d’un média à caractère périodique peut refuser ou restreindre la communication des renseignements demandés, voire en différer l’octroi, dans la mesure
 où:
+
+13
+
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+
+5
+
+235.1
+
+Protection des données
+
 a.
 
 les données personnelles fournissent des indications sur les sources d’information;
@@ -446,7 +412,7 @@ la libre formation de l’opinion publique serait compromise.
 2 Les journalistes peuvent en outre refuser ou restreindre la communication des ren-
 
 seignements demandés, voire en différer l’octroi, lorsqu’un fichier leur sert exclusivement d’instrument de travail personnel.
-Art. 10a17
+Art. 10a14
 
 Traitement de données par un tiers
 
@@ -467,24 +433,7 @@ aucune obligation légale ou contractuelle de garder le secret ne l’interdit.
 nées.
 3 Le tiers peut faire valoir les mêmes motifs justificatifs que le mandant.
 
-15
-16
-17
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
-
-Protection des données – LF
-
-Art. 1118
-
-235.1
+Art. 1115
 
 Procédure de certification
 
@@ -499,7 +448,7 @@ organismes de certification agréés et indépendants.
 certification et sur l’introduction d’un label de qualité de protection des données. Il
 tient compte du droit international et des normes techniques reconnues au niveau
 international.
-Art. 11a19
+Art. 11a16
 
 Registre des fichiers
 
@@ -509,6 +458,23 @@ consulter ce registre.
 2 Les organes fédéraux sont tenus de déclarer leurs fichiers au préposé pour enregis-
 
 trement.
+14
+15
+16
+
+6
+
+Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
+(RO 2007 4983; FF 2003 1915).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
+(RO 2007 4983; FF 2003 1915).
+
+Protection des données – LF
+
+235.1
+
 3 Les personnes privées sont tenues de déclarer leurs fichiers dans les cas suivants:
 
 a.
@@ -523,10 +489,6 @@ elles communiquent régulièrement des données personnelles à des tiers.
 5 Par dérogation aux al. 2 et 3, le maître du fichier n’est pas tenu de déclarer son
 
 fichier:
-
-18
-19
-
 a.
 
 si les données sont traitées par une personne privée en vertu d’une obligation
@@ -550,17 +512,6 @@ e.
 s’il a désigné un conseiller à la protection des données indépendant chargé
 d’assurer l’application interne des dispositions relatives à la protection des
 données et de tenir un inventaire des fichiers;
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
-
-7
-
-235.1
-
-Protection des données
 
 f.
 
@@ -595,9 +546,15 @@ b.
 traiter des données contre la volonté expresse de la personne concernée sans
 motifs justificatifs;
 
+7
+
+235.1
+
+Protection des données
+
 c.
 
-communiquer à des tiers des données sensibles ou des profils de la personnalité sans motifs justificatifs.20
+communiquer à des tiers des données sensibles ou des profils de la personnalité sans motifs justificatifs.17
 
 3 En règle générale, il n’y a pas atteinte à la personnalité lorsque la personne concer-
 
@@ -613,11 +570,6 @@ ment de la victime, par un intérêt prépondérant privé ou public, ou par la 
 
 intérêts prépondérants de la personne qui traite des données personnelles
 entrent notamment en considération si:
-
-20
-
-8
-
 a.
 
 le traitement est en relation directe avec la conclusion ou l’exécution d’un
@@ -627,13 +579,6 @@ b.
 
 le traitement s’inscrit dans un rapport de concurrence économique actuel ou
 futur avec une autre personne, à condition toutefois qu’aucune donnée personnelle traitée ne soit communiquée à des tiers;
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-
-Protection des données – LF
-
-235.1
 
 c.
 
@@ -658,42 +603,96 @@ f.
 les données recueillies concernent une personnalité publique, dans la mesure
 où ces données se réfèrent à son activité publique.
 
-Art. 1421
+Art. 1418
+
+Devoir d’informer lors de la collecte de données
+sensibles et de profils de la personnalité
+
+1 Le maître du fichier a l’obligation d’informer la personne concernée de toute
+
+collecte de données sensibles ou de profils de la personnalité la concernant, que la
+collecte soit effectuée directement auprès d’elle ou auprès d’un tiers.
+17
+18
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+
+Protection des données – LF
+
+235.1
+
+2 La personne concernée doit au moins recevoir les informations suivantes:
+
+a.
+
+l’identité du maître du fichier;
+
+b.
+
+les finalités du traitement pour lequel les données sont collectées;
+
+c.
+
+les catégories de destinataires des données si la communication des données
+est envisagée.
+
+3 Si les données ne sont pas collectées auprès de la personne concernée, celle-ci doit
+
+être informée au plus tard lors de leur enregistrement ou, en l’absence d’un enregistrement, lors de la première communication à un tiers.
+4 Le maître du fichier est délié de son devoir d’informer si la personne concernée a
+
+déjà été informée; il n’est pas non plus tenu d’informer cette dernière dans les cas
+prévus à l’al. 3:
+a.
+
+si l’enregistrement ou la communication sont expressément prévus par la loi;
+
+b.
+
+si le devoir d’informer est impossible à respecter ou nécessite des efforts
+disproportionnés.
+
+5 Il peut refuser, restreindre ou différer l’information pour les mêmes motifs que
+
+ceux prévus à l’art. 9, al. 1 et 4.
 Art. 15
 
 Prétentions et procédure
 
 1 Les actions et les mesures provisionnelles concernant la protection de la personna-
 
-lité sont régies par les art. 28 à 28l du code civil22. Le demandeur peut en particulier
+lité sont régies par les art. 28 à 28l du code civil19. Le demandeur peut en particulier
 requérir que le traitement des données, et notamment leur communication à des tiers,
-soient interdits ou que les données soient rectifiées ou détruites.23
+soient interdits ou que les données soient rectifiées ou détruites.20
 2 Si ni l’exactitude, ni l’inexactitude d’une donnée personnelle ne peut être établie,
 
 le demandeur peut requérir que l’on ajoute à la donnée la mention de son caractère
 litigieux.
 3 Le demandeur peut requérir que la rectification ou la destruction des données,
 
-l’interdiction du traitement, et plus particulièrement de la communication, la mention du caractère litigieux ou le jugement soient communiqués à des tiers ou publiés.24
+l’interdiction du traitement, et plus particulièrement de la communication, la mention du caractère litigieux ou le jugement soient communiqués à des tiers ou publiés.21
 4 Le juge statue selon une procédure simple et rapide sur les actions en exécution du
 
-droit d’accès.25
+droit d’accès.22
 
+19
+20
 21
 22
-23
-24
-25
 
-Abrogé par le ch. I de la LF du 24 mars 2006, avec effet au 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
 RS 210
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
+en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
 9
 
@@ -705,7 +704,7 @@ Section 4
 Traitement de données personnelles par des organes fédéraux
 Art. 16
 
-Organe responsable et contrôle26
+Organe responsable et contrôle23
 
 1 Il incombe à l’organe fédéral responsable de pourvoir à la protection des données
 
@@ -713,7 +712,7 @@ personnelles qu’il traite ou fait traiter dans l’accomplissement de ses tâc
 2 Lorsqu’un organe fédéral traite des données conjointement avec d’autres organes
 
 fédéraux, avec des organes cantonaux ou avec des personnes privées, le Conseil
-fédéral peut régler de manière spécifique les procédures de contrôle et les responsabilités en matière de protection des données.27
+fédéral peut régler de manière spécifique les procédures de contrôle et les responsabilités en matière de protection des données.24
 Art. 17
 
 Bases juridiques
@@ -723,14 +722,14 @@ Bases juridiques
 existe une base légale.
 2 Des données sensibles ou des profils de la personnalité ne peuvent être traités que
 
-si une loi au sens formel le prévoit expressément, ou si exceptionnellement:28
+si une loi au sens formel le prévoit expressément, ou si exceptionnellement:25
 a.
 
 l’accomplissement d’une tâche clairement définie dans une loi au sens formel l’exige absolument;
 
-b.29 le Conseil fédéral l’a autorisé en l’espèce, considérant que les droits des personnes concernées ne sont pas menacés; ou si
-c.30 la personne concernée y a, en l’espèce, consenti ou a rendu ses données accessibles à tout un chacun et ne s’est pas opposée formellement au traitement.
-Art. 17a31
+b.26 le Conseil fédéral l’a autorisé en l’espèce, considérant que les droits des personnes concernées ne sont pas menacés; ou si
+c.27 la personne concernée y a, en l’espèce, consenti ou a rendu ses données accessibles à tout un chacun et ne s’est pas opposée formellement au traitement.
+Art. 17a28
 
 Traitement de données automatisé dans le cadre d’essais pilotes
 
@@ -740,12 +739,12 @@ vigueur d’une loi au sens formel, le traitement automatisé de données sensib
 de profils de la personnalité:
 a.
 
+23
+24
+25
 26
 27
 28
-29
-30
-31
 
 10
 
@@ -753,18 +752,18 @@ si les tâches qui nécessitent ce traitement sont réglées dans une loi au sen
 formel;
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 4873; FF 2003 1915,
 2006 3421). Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-15 déc. 2006 (RO 2007 4983 4992; FF 2003 1915).
+15 déc. 2006 (RO 2007 4983; FF 2003 1915).
 
 Protection des données – LF
 
@@ -815,28 +814,29 @@ Collecte de données personnelles
 
 de questionnaires, est tenu de préciser le but et la base juridique du traitement, les
 catégories de participants au fichier et de destinataires des données.
-2 ...32
+2 ...29
 
-Art. 19
+Art. 18a30
 
-Communication de données personnelles
+Devoir d’informer lors de la collecte de données personnelles
 
-1 Les organes fédéraux ne sont en droit de communiquer des données personnelles
+1 L’organe fédéral a l’obligation d’informer la personne concernée de toute collecte
 
-que s’il existe une base légale au sens de l’art. 17 ou à l’une des conditions suivantes:33
+de données la concernant, qu’elle soit effectuée directement auprès d’elle ou auprès
+d’un tiers.
+2 La personne concernée doit au moins recevoir les informations suivantes:
+
 a.
+29
+30
 
-le destinataire a, en l’espèce, absolument besoin de ces données pour accomplir sa tâche légale;
-
-b.34 la personne concernée y a, en l’espèce, consenti;
-
-32
-33
-
+l’identité du maître du fichier;
 Abrogé par le ch. I de la LF du 24 mars 2006, avec effet au 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+(RO 2007 4983; FF 2003 1915).
+Introduit par le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 
 11
 
@@ -844,7 +844,90 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
 
 Protection des données
 
-c.35 la personne concernée a rendu ses données accessibles à tout un chacun et ne
+b.
+
+les finalités du traitement pour lequel les données sont collectées;
+
+c.
+
+les catégories de destinataires des données si la communication des données
+est envisagée;
+
+d.
+
+le droit d’accéder aux données la concernant conformément à l’art. 8;
+
+e.
+
+les conséquences liées au refus de sa part de fournir les données personnelles
+demandées.
+
+3 Si les données ne sont pas collectées auprès de la personne concernée, celle-ci doit
+
+être informée au plus tard lors de leur enregistrement ou, en l’absence d’un enregistrement, lors de la première communication à un tiers.
+4 L’organe fédéral est délié de son devoir d’informer si la personne concernée a déjà
+
+été informée; il n’est pas non plus tenu d’informer cette dernière dans les cas prévus
+à l’al. 3:
+a.
+
+si l’enregistrement ou la communication sont expressément prévus par la loi;
+
+b.
+
+si le devoir d’informer est impossible à respecter ou nécessite des efforts
+disproportionnés.
+
+5 Le Conseil fédéral peut limiter le devoir d’informer de l’organe fédéral aux collec-
+
+tes de données sensibles et de profils de la personnalité, si le devoir d’informer porte
+atteinte à la capacité de concurrence de cet organe.
+Art. 18b31
+
+Restrictions du devoir d’informer
+
+1 L’organe fédéral peut refuser, restreindre ou différer l’information pour les mêmes
+
+motifs que ceux prévus à l’art. 9, al. 1 et 2.
+2 Dès
+
+que le motif justifiant le refus, la restriction ou l’ajournement disparaît,
+l’organe fédéral est tenu par le devoir d’informer, pour autant que cela ne s’avère
+pas impossible ou ne nécessite pas un travail disproportionné.
+Art. 19
+
+Communication de données personnelles
+
+1 Les organes fédéraux ne sont en droit de communiquer des données personnelles
+
+que s’il existe une base légale au sens de l’art. 17 ou à l’une des conditions suivantes:32
+a.
+
+le destinataire a, en l’espèce, absolument besoin de ces données pour accomplir sa tâche légale;
+
+b.33 la personne concernée y a, en l’espèce, consenti;
+
+31
+
+32
+33
+
+12
+
+Introduit par le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+
+Protection des données – LF
+
+235.1
+
+c.34 la personne concernée a rendu ses données accessibles à tout un chacun et ne
 s’est pas formellement opposée à la communication;
 d.
 
@@ -854,7 +937,7 @@ se prévaloir de prétentions juridiques ou de faire valoir d’autres intérêt
 
 1bis Les organes fédéraux peuvent communiquer des données personnelles dans le
 cadre de l’information officielle du public, d’office ou en vertu de la loi du
-17 décembre 2004 sur la transparence36 aux conditions suivantes:
+17 décembre 2004 sur la transparence35 aux conditions suivantes:
 
 a.
 
@@ -863,7 +946,7 @@ publiques;
 
 b.
 
-la communication répond à un intérêt public prépondérant.37
+la communication répond à un intérêt public prépondérant.36
 
 2 Les organes fédéraux sont en droit de communiquer, sur demande, le nom, le pré-
 
@@ -873,11 +956,11 @@ l’al. 1 ne sont pas remplies.
 
 bles en ligne que si cela est prévu expressément. Les données sensibles ou les profils
 de la personnalité ne peuvent être rendus accessibles en ligne que si une loi au sens
-formel le prévoit expressément.38
+formel le prévoit expressément.37
 3bis Les organes fédéraux peuvent rendre accessibles des données personnelles à tout
 un chacun au moyen de services d’information et de communication automatisés,
 lorsqu’une base juridique prévoit la publication de ces données ou lorsque ces organes rendent des informations accessibles au public sur la base de l’al. 1bis. Lorsqu’il
-n’existe plus d’intérêt public à rendre accessibles ces données, elles doivent être retirées du service d’information et de communication automatisé.39
+n’existe plus d’intérêt public à rendre accessibles ces données, elles doivent être retirées du service d’information et de communication automatisé.38
 4 L’organe fédéral refuse la communication, la restreint ou l’assortit de charges, si:
 
 34
@@ -885,9 +968,6 @@ n’existe plus d’intérêt public à rendre accessibles ces données, elles d
 36
 37
 38
-39
-
-12
 
 a.
 
@@ -899,22 +979,22 @@ b.
 une obligation légale de garder le secret ou une disposition particulière relevant de la protection des données l’exige.
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 RS 152.3
 Introduit par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur
-depuis le 1er juillet 2006 (RS 152.3).
+depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Introduit par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur
-depuis le 1er juillet 2006 (RS 152.3).
+depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807).
 
-Protection des données – LF
-
-Art. 20
+13
 
 235.1
+
+Protection des données
+
+Art. 20
 
 Opposition à la communication de données personnelles
 
@@ -932,13 +1012,13 @@ b.
 le défaut de communication risque de compromettre l’accomplissement de
 ses tâches.
 
-3 L’art. 19, al. 1bis, est réservé.40
+3 L’art. 19, al. 1bis, est réservé.39
 
-Art. 2141
+Art. 2140
 
 Proposition des documents aux Archives fédérales
 
-1 Conformément à la loi fédérale du 26 juin 1998 sur l’archivage42, les organes
+1 Conformément à la loi fédérale du 26 juin 1998 sur l’archivage41, les organes
 
 fédéraux proposent aux Archives fédérales de reprendre toutes les données personnelles dont ils n’ont plus besoin en permanence.
 2 Les organes fédéraux détruisent les données personnelles que les Archives fédéra-
@@ -948,10 +1028,8 @@ a.
 
 ne soient rendues anonymes;
 
-b.
-
-ne doivent être conservées à titre de preuve ou par mesure de sûreté.
-
+b.42 ne doivent être conservées à titre de preuve, par mesure de sûreté ou afin de
+sauvegarder un intérêt digne de protection de la personne concernée.
 Art. 22
 
 Traitements à des fins de recherche, de planification et de statistique
@@ -975,33 +1053,37 @@ d’identifier les personnes concernées.
 
 2 Les dispositions suivantes ne sont pas applicables en la matière:
 
+a.
+
+39
 40
 41
 42
 
-a.
+14
 
-art. 4, al. 3, relatif au but du traitement,
+art. 4, al. 3, relatif au but du traitement;
+
+Introduit par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur
+depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+RS 152.1
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+
+Protection des données – LF
+
+235.1
 
 b.
 
-art. 17, al. 2, relatif à la base juridique pour le traitement de données sensibles et de profils de la personnalité, et
+art. 17, al. 2, relatif à la base juridique pour le traitement de données sensibles et de profils de la personnalité; et
 
 c.
 
 art. 19, al. 1, relatif à la communication de données personnelles.
-
-Introduit par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur
-depuis le 1er juillet 2006 (RS 152.3).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-RS 152.1
-
-13
-
-235.1
-
-Protection des données
 
 Art. 23
 
@@ -1053,7 +1135,22 @@ administrative44. Toutefois, les exceptions prévues aux art. 2 et 3 de cette lo
 pas applicables.
 5 ...45
 
+43
+44
+45
+
+Abrogé par l’art. 31 de la LF du 21 mars 1997 instituant des mesures visant au maintien
+de la sûreté intérieure (RO 1998 1546; FF 1994 II 1123).
+RS 172.021
+Abrogée par le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+
+15
+
+235.1
 Art. 25bis 46
+
+Protection des données
 
 Procédure en cas de communication de documents
 officiels contenant des données personnelles
@@ -1063,38 +1160,83 @@ l’objet d’une procédure au sens de la loi du 17 décembre 2004 sur la trans
 la personne concernée peut, dans le cadre de cette procédure, faire valoir les droits
 que lui confère l’art. 25 de la présente loi par rapport aux documents qui sont l’objet
 de la procédure d’accès.
-43
-44
-45
+
+Section 5
+Préposé fédéral à la protection des données et à la transparence
+Art. 2648
+
+Nomination et statut
+
+1 Le préposé est nommé par le Conseil fédéral pour une période de fonction de
+
+quatre ans. Sa nomination est soumise à l’approbation de l’Assemblée fédérale.
+2 Pour autant que la présente loi n’en dispose pas autrement, les rapports de travail
+
+du préposé sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération49.
+3 Le
+
+préposé exerce ses fonctions de manière indépendante et sans recevoir
+d’instructions de la part d’une autorité. Il est rattaché administrativement à la Chancellerie fédérale.
+
+4 Il dispose d’un secrétariat permanent et de son propre budget. Il engage son per-
+
+sonnel.
+5 Le préposé n’est pas soumis au système d’évaluation prévu à l’art. 4, al. 3, de la loi
+
+du 24 mars 2000 sur le personnel de la Confédération.
+Art. 26a50
+
+Renouvellement et fin des rapports de fonction
+
+1 La période de fonction est reconduite tacitement, à moins que le Conseil fédéral
+
+décide de ne pas la renouveler pour des motifs objectifs suffisants au plus tard six
+mois avant son échéance.
+2 Le préposé peut demander au Conseil fédéral, en respectant un délai de six mois,
+de mettre fin à la période de fonction pour la fin d’un mois.
+
 46
 47
+48
 
-14
+49
+50
 
-Abrogé par l’art. 31 de la LF du 21 mars 1997 instituant des mesures visant au maintien
-de la sûreté intérieure (RS 120).
-RS 172.021
-Abrogée par le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+16
+
 Introduit par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur
-depuis le 1er juillet 2006 (RS 152.3).
+depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807).
 RS 152.3
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+RS 172.220.1
+Introduit par le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 
 Protection des données – LF
 
 235.1
 
-Section 5
-Préposé fédéral à la protection des données et à la transparence
-Art. 26
+3 Le Conseil fédéral peut révoquer le préposé avant la fin de sa période de fonction:
 
-Nomination et statut
+a.
 
-1 Le préposé est nommé par le Conseil fédéral.
-2 Il s’acquitte de ses tâches de manière autonome et est rattaché administrativement
-à la Chancellerie fédérale.48
-3 Il dispose d’un secrétariat permanent et de son propre budget.49
+s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou
+par négligence grave;
 
+b.
+
+s’il a durablement perdu la capacité d’exercer sa fonction.
+
+Art. 26b51
+
+Autre activité
+
+Le Conseil fédéral peut autoriser le préposé à exercer une autre activité pour autant
+que son indépendance et sa réputation n’en soient pas affectées.
 Art. 27
 
 Surveillance des organes fédéraux
@@ -1107,7 +1249,7 @@ autres dispositions fédérales relatives à la protection des données. Aucune 
 
 renseignements et se faire présenter des traitements. Les organes fédéraux sont tenus
 de collaborer à l’établissement des faits. Le droit de refuser de témoigner au sens
-prévu à l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative50 s’applique par analogie.
+prévu à l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative52 s’applique par analogie.
 4 S’il apparaît que des prescriptions sur la protection des données ont été violées, le
 
 préposé recommande à l’organe fédéral responsable de modifier ou de cesser le traitement. Il informe le département compétent ou la Chancellerie fédérale de sa recommandation.
@@ -1117,48 +1259,49 @@ décision auprès du département ou de la Chancellerie fédérale. La décision
 communiquée aux personnes concernées.
 6 Le préposé a qualité pour recourir contre la décision visée à l’al. 5 et contre celle
 
-de l’autorité de recours.51
+de l’autorité de recours.53
 Art. 28
 
 Conseil aux personnes privées
 
 Le préposé conseille les personnes privées en matière de protection des données.
+
+51
+
+52
+53
+
+Introduit par le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+RS 172.021
+Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
+(RO 2007 4983; FF 2003 1915).
+
+17
+
+235.1
+
+Protection des données
+
 Art. 29
 
 Etablissement des faits et recommandations dans le secteur privé
 
 1 Le préposé établit les faits d’office ou à la demande de tiers lorsque:
 
-48
-49
-50
-51
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-RS 172.021
-Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
-
-15
-
-235.1
-
-Protection des données
-
 a.
 
 une méthode de traitement est susceptible de porter atteinte à la personnalité
 d’un nombre important de personnes (erreur de système);
 
-b.52 des fichiers doivent être enregistrés (art. 11a);
-c.53 il existe un devoir d’information au sens de l’art. 6, al. 3.
+b.54 des fichiers doivent être enregistrés (art. 11a);
+c.55 il existe un devoir d’information au sens de l’art. 6, al. 3.
 2 Il peut en outre exiger la production de pièces, demander des renseignements et se
 
 faire présenter des traitements. Le droit de refuser de témoigner au sens prévu à
-l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative54
+l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative56
 s’applique par analogie.
 3 Après avoir établi les faits, le préposé peut recommander de modifier ou de cesser
 
@@ -1166,33 +1309,55 @@ le traitement.
 4 Si la recommandation du préposé est rejetée ou n’est pas suivie, il peut porter
 
 l’affaire devant le Tribunal fédéral administratif pour décision. Il a qualité pour
-recourir contre cette décision.55
+recourir contre cette décision.57
 Art. 30
 
 Information
 
-1 Le préposé fait rapport au Conseil fédéral à intervalles réguliers et selon les be-
+1 Le préposé fait rapport à l’Assemblée fédérale à intervalles réguliers et selon les
 
-soins. Les rapports périodiques sont publiés.
+besoins. Il transmet simultanément son rapport au Conseil fédéral. Les rapports
+périodiques sont publiés. 58
 2 S’il en va de l’intérêt général, il peut informer le public de ses constatations et de
 
 ses recommandations. Il ne peut porter à la connaissance du public des données
 soumises au secret de fonction qu’avec le consentement de l’autorité compétente. Si
 celle-ci ne donne pas son consentement, le président de la cour du Tribunal administratif fédéral qui est compétente en matière de protection des données tranche; sa
-décision est définitive.56
+décision est définitive.59
+
+54
+55
+56
+57
+58
+
+59
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+Nouvelle teneur de la phrase selon le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF
+2001 4000).
+
+Protection des données – LF
+
 Art. 31
+
+235.1
 
 Autres attributions
 
 1 Le préposé a notamment les autres attributions suivantes:
-
-52
-53
-54
-55
-56
-
-16
 
 a.
 
@@ -1208,27 +1373,13 @@ c.
 collaborer avec les autorités chargées de la protection des données en Suisse
 et à l’étranger;
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Nouvelle teneur de la phrase selon le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-Protection des données – LF
-
-235.1
-
-d.57 examiner l’adéquation du niveau de protection assuré à l’étranger;
-e.58 examiner les garanties ainsi que les règles de protection des données qui lui
+d.60 examiner l’adéquation du niveau de protection assuré à l’étranger;
+e.61 examiner les garanties ainsi que les règles de protection des données qui lui
 ont été annoncées au sens de l’art. 6, al. 3;
-f.59 examiner les procédures de certification au sens de l’art. 11 et émettre des
+f.62 examiner les procédures de certification au sens de l’art. 11 et émettre des
 recommandations y relatives au sens de l’art. 27, al. 4, ou de l’art. 29, al. 3;
-g.60 assumer les tâches qui lui sont conférées par la loi du 17 décembre 2004 sur
-la transparence61.
+g.63 assumer les tâches qui lui sont conférées par la loi du 17 décembre 2004 sur
+la transparence64.
 2 Il peut conseiller les organes de l’administration fédérale, même si la présente loi
 
 n’est pas applicable en vertu de l’art. 2, al. 2, let. c et d. Les organes de
@@ -1239,68 +1390,64 @@ Attributions en matière de recherche médicale
 
 1 Le préposé conseille la Commission d’experts du secret professionnel en matière
 
-de recherche médicale (art. 321bis CP62).
+de recherche médicale (art. 321bis CP65).
 2 Si cette commission a autorisé la levée du secret professionnel, il surveille le res-
 
 pect des charges qui grèvent l’autorisation. A cet effet, il peut établir les faits au sens
 de l’art. 27, al. 3.
 3 Il peut recourir auprès du Tribunal administratif fédéral contre les décisions de la
 
-commission d’experts.63
+commission d’experts.66
 4 Il fait en sorte que les patients soient informés de leurs droits.
 
-Section 664
-
-Voies de droit
-
-Art. 33
-1 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
-
-57
-58
-
-59
 60
 61
+
 62
 63
 64
+65
+66
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-Introduite par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence (RS 152.3).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+Introduite par le ch. 4 de l’annexe à la loi du 17 déc. 2004 sur la transparence (RO 2006
+2319; FF 2003 1807). Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur
+depuis le 1er janv. 2008 (RO 2007 4983; FF 2003 1915).
 Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
+(RO 2007 4983; FF 2003 1915).
 Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 4983 4992; FF 2003 1915).
+(RO 2007 4983; FF 2003 1915).
 RS 152.3
 RS 311.0
 Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
-17
+19
 
 235.1
 
 Protection des données
 
+Section 667
+
+Voies de droit
+
+Art. 33
+1 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 2 Si le préposé constate à l’issue de l’enquête qu’il a menée en application de
 
 l’art. 27, al. 2, ou de l’art. 29, al. 1, que la personne concernée risque de subir un
 préjudice difficilement réparable, il peut requérir des mesures provisionnelles du
 président de la cour du Tribunal administratif fédéral qui est compétente en matière
 de protection des données. Les art. 79 à 84 de la loi fédérale du 4 décembre 1947 de
-la procédure civile fédérale65 s’appliquent par analogie à la procédure.
+la procédure civile fédérale68 s’appliquent par analogie à la procédure.
 
 Section 7
 
 Dispositions pénales
 
-Art. 3466
+Art. 3469
 
 Violation des obligations de renseigner, de déclarer et de collaborer
 
@@ -1308,13 +1455,13 @@ Violation des obligations de renseigner, de déclarer et de collaborer
 
 a.
 
-qui contreviennent à leurs obligations prévues aux art. 7a et 8 à 10, en fournissant intentionnellement des renseignements inexacts ou incomplets;
+qui contreviennent aux obligations prévues aux art. 8 à 10 et 14, en fournissant intentionnellement des renseignements inexacts ou incomplets;
 
 b.
 
 qui, intentionnellement, omettent:
-1. d’informer la personne concernée, conformément à l’art. 7a, al. 1, ou
-2. de lui fournir les indications prévues à l’art. 7a, al. 2, let. a à c.
+1. d’informer la personne concernée, conformément à l’art. 14, al. 1,
+2. de lui fournir les indications prévues à l’art. 14, al. 2. 70
 
 2 Sont punies de l’amende les personnes privées qui intentionnellement:
 
@@ -1334,31 +1481,36 @@ Violation du devoir de discrétion
 
 1 La personne qui, intentionnellement, aura révélé d’une manière illicite des données
 
-personnelles secrètes et sensibles ou des profils de la personnalité portés à sa connaissance dans l’exercice d’une profession qui requiert la connaissance de telles
-données, est, sur plainte, punie de l’amende.67
+personnelles secrètes et sensibles ou des profils de la personnalité portés à sa con-
+
+67
+68
+69
+70
+
+20
+
+Nouvelle teneur selon le ch. 26 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+RS 273
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+
+Protection des données – LF
+
+235.1
+
+naissance dans l’exercice d’une profession qui requiert la connaissance de telles
+données, est, sur plainte, punie de l’amende.71
 2 Est passible de la même peine la personne qui, intentionnellement, aura révélé
 
 d’une manière illicite des données personnelles secrètes et sensibles ou des profils
 de la personnalité portés à sa connaissance dans le cadre des activités qu’elle exerce
 pour le compte de la personne soumise à l’obligation de garder le secret ou lors de sa
 formation chez elle.
-
-65
-66
-67
-
-18
-
-RS 273
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-Protection des données – LF
-
-235.1
-
 3 La révélation illicite de données personnelles secrètes et sensibles ou de profils de
 
 la personnalité demeure punissable alors même que les rapports de travail ou de
@@ -1373,7 +1525,7 @@ Art. 36
 Exécution
 
 1 Le Conseil fédéral édicte les dispositions d’exécution.
-2 ...68
+2 ...72
 3 Il peut prévoir des dérogations aux art. 8 et 9 en ce qui concerne l’octroi de renseignements par les représentations diplomatiques et consulaires suisses à l’étranger.
 4 Il peut en outre déterminer:
 
@@ -1406,7 +1558,24 @@ Exécution par les cantons
 
 nées assurant un niveau de protection adéquat, le traitement de données personnelles
 par des organes cantonaux en exécution du droit fédéral est régi par les dispositions
-des art. 1 à 11a, 16, 17, 18 à 22 et 25, al. 1 à 3, de la présente loi.69
+des art. 1 à 11a, 16, 17, 18 à 22 et 25, al. 1 à 3, de la présente loi.73
+71
+72
+73
+
+Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Abrogé par l’art. 25 de la LF du 26 juin 1998 sur l’archivage (RO 1999 2243; FF 1997 II
+829).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 4983; FF 2003 1915).
+
+21
+
+235.1
+
+Protection des données
+
 2 Les cantons désignent un organe chargé de veiller au respect de la protection des
 
 données. Les art. 27, 30 et 31 sont applicables par analogie.
@@ -1418,20 +1587,6 @@ Dispositions transitoires
 
 fichier doivent déclarer les fichiers existants pour enregistrement, conformément à
 l’art. 11.
-
-68
-69
-
-Abrogé par l’art. 25 de la LF du 26 juin 1998 sur l’archivage (RS 152.1).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
-1er janv. 2008 (RO 2007 4983 4992; FF 2003 1915).
-
-19
-
-235.1
-
-Protection des données
-
 2 Dans le délai d’une année à compter de l’entrée en vigueur de la présente loi, ils
 
 doivent prendre les mesures nécessaires pour assurer l’exercice du droit d’accès au
@@ -1440,35 +1595,27 @@ sens de l’art. 8.
 
 fichiers existants qui contiennent des données personnelles sensibles ou des profils
 de la personnalité, quand bien même les conditions de traitement posées à l’art. 17,
-al. 2, ne seraient pas réunies.70
+al. 2, ne seraient pas réunies.74
 4 Pour ce qui concerne le domaine de l’asile et des étrangers, le délai fixé à l’al. 3 est
 
-prorogé jusqu’à la date d’entrée en vigueur de la loi du 26 juin 1998 sur l’asile71
+prorogé jusqu’à la date d’entrée en vigueur de la loi du 26 juin 1998 sur l’asile75
 totalement révisée ainsi que de la modification de la loi fédérale du 26 mars 1931 sur
-le séjour et l’établissement des étrangers72.73
-Art. 39
+le séjour et l’établissement des étrangers76.77
+Art. 38a78
 
-Référendum et entrée en vigueur
+Disposition transitoire relative à la modification du 19 mars 2010
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+L’ancien droit s’applique à la nomination et à la fin des rapports de travail du préposé jusqu’à la fin de la législature au cours de laquelle la modification du 19 mars
+2010 entre en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199374
-
-Disposition transitoire de la modification du 24 mars 200675
-Dans le délai d’un an à compter de l’entrée en vigueur de la présente loi, les maîtres
-de fichier doivent être en mesure d’assurer l’information des personnes concernées
-au sens de l’art. 4, al. 4, et de l’art. 7a.
-
-70
-71
-72
-
-73
 74
 75
+76
 
-20
+77
+78
+
+22
 
 Nouvelle teneur selon le ch. I de l’AF du 26 juin 1998, en vigueur jusqu’au 31 déc. 2000
 (RO 1998 1586; FF 1998 1303 1307).
@@ -1481,67 +1628,48 @@ ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 a
 ch. I]
 Introduit par le ch. II de l’AF du 20 juin 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2372, FF 1997 I 825). Les lois mentionnées entrent en vigueur le 1er oct. 1999.
-ACF du 14 juin 1993 (RO 1993 1959)
-RO 2007 4983
+Introduit par le ch. 3 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 
 Protection des données – LF
 
+Art. 39
+
 235.1
-Annexe
 
-Modification de lois fédérales
-1. La loi fédérale d’organisation judiciaire du 16 décembre 194376
-est modifiée comme il suit:
-Art. 100, première phrase
-...
+Référendum et entrée en vigueur
 
-2. Le code des obligations77 est modifié comme il suit:
-Art. 328b
-...
-Art. 362, al. 1
-...
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-3. La loi fédérale du 18 décembre 198778 sur le droit international privé
-(LDIP) est modifiée comme il suit:
-Art. 130, al. 3
-...
-Art. 139, al. 3
-...
+Date de l’entrée en vigueur: 1er juillet 199379
 
-76
+Disposition transitoire de la modification du 24 mars 200680
+Dans le délai d’un an à compter de l’entrée en vigueur de la présente loi, les maîtres
+de fichier doivent être en mesure d’assurer l’information des personnes concernées
+au sens de l’art. 4, al. 4, et de l’art. 7a.
 
-77
-78
+79
+80
 
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1,
-1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe
-ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe
-ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416
-ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11
-al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe
-ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719
-annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1].
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-RS 291. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+ACF du 14 juin 1993
+RO 2007 4983; FF 2003 1915
 
-21
+23
 
 235.1
 
 Protection des données
 
-4. Le code pénal suisse79 est modifié comme il suit:
-Art. 179novies
-...
-Art. 321bis
-...
+Annexe
 
-79
+Modification de lois fédérales
+...81
 
-22
+81
 
-RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+24
+
+Les modifications peuvent être consultées au RO 2003 1945.
