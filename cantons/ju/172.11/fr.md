@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/47039/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/47040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -114,6 +114,7 @@ législative.
 
 Il peut présenter au Parlement tout projet de revision constitutionnelle,
 de loi ou de décret (art. 90, al. 1, CJU).
+
 3
 
 Il répond, sous réserve des compétences du Parlement, aux
@@ -183,6 +184,7 @@ actes
 L'importance des affaires doit être appréciée notamment en fonction de
 leur portée économique, sociale, politique et de leurs conséquences pour
 les particuliers.
+
 Délégation de
 compétences
 administratives
@@ -222,6 +224,7 @@ pour traiter certaines affaires.
 
 Les délégations sont formées de trois membres; leur mandat ne peut
 excéder la durée d'une législature; il peut être reconduit.
+
 3
 
 Les délégations sont chargées de préparer des dossiers à l'intention du
@@ -283,6 +286,7 @@ Gouvernement peut ordonner des mesures provisionnelles.
 
 S'il n'est pas possible de tenir une séance extraordinaire, il décide,
 sous réserve de ratification du Gouvernement.
+
 Suppléance du
 président
 
@@ -294,8 +298,7 @@ Election
 
 Art. 21 Le président et le vice-président du Gouvernement sont élus par
 le Parlement (art. 94 CJU) pour la durée d'un an. Ils ne sont pas
-immédiatement rééligibles; au surplus, ils ne sont éligibles qu'une seule
-fois par législature à chacune de ces fonctions.
+immédiatement rééligibles.11)
 TITRE TROISIEME : Les unités administratives
 CHAPITRE PREMIER : La Chancellerie d'Etat
 
@@ -378,6 +381,7 @@ Art. 29 1 L'administration cantonale est divisée en cinq départements.
 
 Chaque département comprend des services fixes regroupés en blocs
 de base ainsi que des services mobiles9).
+
 3
 
 Les services fixes et mobiles sont définis par voie de décret9).
@@ -390,6 +394,7 @@ Les services fixes et mobiles sont définis par voie de décret9).
 
 Les services peuvent être subdivisés en sections et les offices en
 bureaux.
+
 Répartition des
 départements
 
@@ -398,10 +403,12 @@ dirige un département.
 2
 
 Le Gouvernement répartit les départements et attribue les services
-mobiles au début de chaque législature, en tenant compte en priorité des
-impératifs d'une gestion efficace. Lors d'un renouvellement partiel, il peut
-être procédé, pour la même raison, à des mutations dans la répartition
-des départements telle que faite au début de la législature.9)
+mobiles au début de chaque législature,
+en tenant compte en
+priorité des impératifs d'une gestion efficace. Lors d'un renouvellement
+partiel, il peut être procédé, pour la même raison, à des mutations dans
+la répartition des départements telle que faite au début de la législature.9)
+
 3
 
 A défaut d'entente, les membres du Gouvernement sont tenus
@@ -436,6 +443,7 @@ l'exécution n'est pas attribuée à une instance administrative déterminée.
 
 Sont réservées les tâches administratives attribuées par la législation à
 des particuliers ou à des institutions spéciales de droit public ou privé.
+
 Conflits de
 compétence au
 sein des
@@ -511,6 +519,7 @@ Il arrête les blocs départementaux fixes et les services mobiles.
 
 Il définit les principales tâches des départements, de la Chancellerie et
 des services et offices qui leur sont subordonnés.
+
 4
 
 Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
@@ -533,7 +542,30 @@ Le Gouvernement, les chefs de département, le chancelier, les chefs
 de service et d'office peuvent édicter sous la forme de circulaires, des
 prescriptions de détail portant en particulier sur l'organisation et la
 gestion administratives. L'article 8, alinéa 2, est réservé.
-TITRE QUATRIEME : Dispositions finales
+TITRE QUATRIEME : Dispositions transitoires et finales13)
+Prolongation de
+la législature
+Durée de
+fonction de
+commissions
+ou groupes de
+travail
+
+Art. 38a12) 1 Lorsque, selon l'ancienne législation, la durée de fonction
+des membres de commissions ou groupes de travail cantonaux est de
+quatre ans, cette durée est portée à cinq ans, coïncidant avec la
+législature.
+2
+
+Lorsqu'une personne est nommée en cours de législature pour une
+durée de quatre ans à une fonction au sens de l'alinéa 1, celle-ci se
+termine à la fin de la législature en cours.
+
+3
+
+Le Gouvernement peut, par voie d'arrêté, déroger dans une situation
+particulière aux alinéas 1 et 2.
+
 Clause
 abrogatoire
 
@@ -556,30 +588,26 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-1)
-2)
-3)
-4)
-
-5)
-
-6)
-
-RSJU 101
-RSJU 175.1
-RSJU 170.51
-Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1er
-janvier 1981
-Abrogé par le ch. ll, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le 1er
-mars 2007
-Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
-1991
-
 9
 
 172.11
-7)
 
+1)
+
+RSJU 101
+RSJU 175.1
+3)
+RSJU 170.51
+4)
+Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1er
+janvier 1981
+5)
+Abrogé par le ch. ll, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le 1er
+mars 2007
+6)
+Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
+1991
+7)
 Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le 15 janvier
 1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er
 juillet 1991
@@ -587,9 +615,21 @@ juillet 1991
 Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
 1991
 9)
-Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis le
-15 janvier 1991
+Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis
+le 15 janvier 1991
 10)
 5 décembre 1978
+11)
+Nouvelle teneur selon le ch. IV de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
+2010
+12)
+Introduit par le ch. IV de la loi du 1er septembre 2010 modifiant les actes législatifs
+liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+13)
+Nouvelle teneur du titre selon le ch. IV de la loi du 1er septembre 2010 modifiant les
+actes législatifs liés à la prolongation de la législature, en vigueur depuis le
+1er décembre 2010
+2)
 
 10
