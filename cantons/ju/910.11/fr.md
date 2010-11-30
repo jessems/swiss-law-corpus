@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.11"
 title: "Décret sur le développement rural"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/47015/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/47016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8838"
 format: "pdf"
 ---
@@ -79,7 +79,6 @@ sections 4 à 9.
 
 Il peut allouer des subventions et octroyer des prêts dans les cas où la
 Confédération n'en accorde pas.
-
 Exigences de
 formation
 
@@ -167,7 +166,6 @@ rural3) sont également compétents pour octroyer les prêts.
 
 Au surplus la législation fédérale et cantonale en matière de crédits
 d'investissements dans l'agriculture s'applique par analogie.
-
 SECTION 3 : …11)
 Art. 14 à 1611)
 
@@ -249,7 +247,6 @@ accessoire peuvent bénéficier de prêts et de subventions.
 Des prêts et des subventions peuvent également être accordés pour
 financer l'étude et la réalisation de mesures collectives liées à la
 diversification des activités.
-
 SECTION 6 : Mise en valeur et écoulement de produits agricoles
 Principe
 
@@ -292,8 +289,8 @@ les producteurs, les transformateurs et les consommateurs.
 
 3
 
-Les membres de la commission sont nommés par le Gouvernement pour
-quatre ans; ils sont rééligibles deux fois.
+Les membres de la commission sont nommés par le Gouvernement pour la
+législature; leur mandat est renouvelable deux fois.12)
 4
 
 La commission a notamment pour mandat, en collaboration avec les
@@ -329,7 +326,6 @@ de
 
 Il peut participer au financement de marchés tendant à faciliter l'écoulement
 de la production agricole par l'octroi de subventions.
-
 SECTION 7 : Production ménageant l'environnement et sauvegarde des
 espèces
 Principe
@@ -394,7 +390,6 @@ contrôles qui y sont liés.
 Les préposés à l'agriculture sont nommés par le Département de l'Economie
 pour quatre ans; au terme d'une période, ils peuvent être reconduits dans
 leurs fonctions.
-
 3
 
 Les préposés à l'agriculture doivent être au bénéficie d'un certificat fédéral
@@ -414,7 +409,6 @@ plusieurs communes, la participation de ces dernières se détermine sur la
 base de leurs surface agricoles utiles (SAU; article 14 de l'ordonnance
 fédérale du 7 décembre 1998 sur la terminologie agricole (Oterm)5))
 respectives.
-
 SECTION 9 : Dispositions particulières
 Collaborations
 extérieures
@@ -487,6 +481,13 @@ Introduit par le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1er
 11)
 Abrogé(e)(s) par le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1er mars
 2005
+12)
+Nouvelle teneur selon le ch. XXVI de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 2)
 
 9
+
+910.11
+
+10
