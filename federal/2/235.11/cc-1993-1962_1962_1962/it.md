@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962"
 title: "Ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati (OLPD)"
 short: "OLPD"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20080101-it-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20101201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sulla protezione dei dati
 235.11
 
 (OLPD)
-del 14 giugno 1993 (Stato 1° gennaio 2008)
+del 14 giugno 1993 (Stato 1° dicembre 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6 capoverso 3, 7 capoverso 2, 8, 11a capoverso 6, 16 capoverso 2, 17a
@@ -96,9 +96,10 @@ Eccezione alla gratuità delle informazioni
 
 a.
 
-le informazioni richieste sono già state comunicate al richiedente nei dodici
-mesi prima dell’inoltro della domanda, a meno che questi provi un interesse
-degno di protezione, segnatamente la modificazione dei dati che lo concernono senza che ne sia stato informato;
+le informazioni richieste sono già state comunicate al richiedente nei 12 mesi
+prima dell’inoltro della domanda, a meno che questi provi un interesse degno
+di protezione, segnatamente la modificazione dei dati che lo concernono senza
+che ne sia stato informato;
 
 b.
 
@@ -152,7 +153,7 @@ Nuova espr. giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 Di detta modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 
-Protezione dei dati – O
+Protezione dei dati. O
 
 g.
 
@@ -187,8 +188,9 @@ scientifici;
 
 d.
 
-le collezioni che contengono esclusivamente dati pubblicati o dati che la persona interessata ha reso accessibili al pubblico senza opporsi formalmente al
-loro trattamento;
+le collezioni che contengono esclusivamente dati pubblicati o dati che la
+persona interessata ha reso accessibili al pubblico senza opporsi formalmente
+al loro trattamento;
 
 e.
 
@@ -298,7 +300,7 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 
-Protezione dei dati – O
+Protezione dei dati. O
 
 a.
 
@@ -449,7 +451,7 @@ dalle circostanze.
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 
-Protezione dei dati – O
+Protezione dei dati. O
 
 235.11
 
@@ -593,18 +595,18 @@ h.
 
 8
 
-Nuovo testo giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RS 152.31).
+Nuovo testo giusta il n. 3 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RU 2006 2331).
 RS 511.22
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
-Abrogato dall’art. 26 cpv. 2 dell’O dell’8 sett. 1999 sull’archiviazione (RS 152.11).
+Abrogato dall’art. 26 cpv. 2 dell’O dell’8 sett. 1999 sull’archiviazione (RU 1999 2424).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
-Nuovo espr. giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.31). Di tale modificazione è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. 3 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RU 2006 2331). Di tale modifica è tenuto conto in tutto il presente testo.
 Abrogata dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4993).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 
-Protezione dei dati – O
+Protezione dei dati. O
 
 235.11
 
@@ -753,13 +755,13 @@ la provenienza dei dati;
 c.
 
 gli scopi per i quali i dati sono regolarmente comunicati;
-Nuovo testo giusta il n. II 7 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell’Amministrazione federale, in vigore dal 1° apr. 2000 [RU 2000 1227].
+Nuovo testo giusta il n. II 7 dell’all. all’O del 23 feb. 2000 sull’informatica
+nell’Amministrazione federale, in vigore dal 1° apr. 2000 (RU 2000 1227).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 RS 172.010.58
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 
-Protezione dei dati – O
+Protezione dei dati. O
 
 d.
 
@@ -845,18 +847,12 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 Proprietà intellettuale
 
 Sezione 5: Disposizioni particolari
-Art. 24
+Art. 2435
 
 Raccolta di dati
 
-1 Se la persona interrogata ha l’obbligo legale di fornire un’informazione, l’organo
-
-federale che raccoglie i dati personali la rende attenta sulle conseguenze di un rifiuto di
-rispondere o di una risposta inesatta.
-2 Se non è obbligata a fornire l’informazione, l’organo federale che raccoglie siste-
-
-maticamente dati mediante moduli deve informarla del carattere facoltativo della
-risposta.
+Se la persona interrogata non è tenuta a fornire un’informazione, l’organo federale che
+raccoglie sistematicamente dati mediante moduli deve informarla del carattere facoltativo della sua risposta.
 Art. 25
 
 Numero personale d’identificazione
@@ -880,7 +876,7 @@ Comunicazione dei dati
 
 L’organo federale responsabile informa il destinatario dei dati sull’attualità e l’affidabilità dei dati personali nella misura in cui non è dato desumerle da quest’ultimi o
 dalle circostanze.
-Art. 2735
+Art. 2736
 
 Procedura d’autorizzazione di sistemi pilota
 
@@ -894,14 +890,9 @@ capoversi 1 e 2 LPD. A tal fine, l’organo federale competente gli mette a disp
 tutti i documenti necessari, e in particolare:
 
 35
+36
 
 12
-
-Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
-
-Protezione dei dati – O
-
-235.11
 
 a.
 
@@ -913,6 +904,13 @@ un rapporto attestante che l’adempimento dei compiti previsti dalla legge
 richiede il trattamento di dati degni di particolare protezione o profili della
 personalità e rende imperativa una fase sperimentale prima dell’entrata in
 vigore della legge in senso formale (art. 17a cpv. 1 lett. c LPD);
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° dic. 2010 (RU 2010 3399).
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
+
+Protezione dei dati. O
+
+235.11
 
 c.
 
@@ -940,7 +938,7 @@ concerne il rispetto delle condizioni poste dall’articolo 17a LPD. Se necessar
 l’Incaricato esprime un nuovo preavviso.
 5 Il preavviso dell’Incaricato è allegato alla proposta indirizzata al Consiglio federale.
 
-Art. 27a36
+Art. 27a37
 
 Rapporto di valutazione sul sistema pilota
 
@@ -950,26 +948,33 @@ preavviso dell’Incaricato è comunicato al Consiglio federale.
 
 Capitolo 3:
 Registro delle collezioni di dati, Incaricato federale della protezione dei
-dati e della trasparenza37 e Procedura davanti al Tribunale
-amministrativo federale38
+dati e della trasparenza38 e Procedura davanti al Tribunale
+amministrativo federale39
 Sezione 1: Registro e registrazione delle collezioni di dati
-Art. 2839
+Art. 2840
 
 Registro delle collezioni di dati
 
 1 Il registro delle collezioni di dati gestito dall’Incaricato contiene le informazioni di
 
 cui agli articoli 3 e 16.
+2 Il registro è accessibile al pubblico online. Su richiesta, l’Incaricato allestisce estratti
 
-36
+gratuitamente.
+3 L’incaricato stila un elenco dei detentori di collezioni di dati esonerati dall’obbligo
+
+di notifica secondo l’articolo 11a capoverso 5 lettere e ed f LPD. Questo elenco è
+accessibile al pubblico online.
+
 37
 38
-
 39
 
+40
+
 Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
-Nuovo espr. giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.31).
+Nuova espr. giusta il n. 3 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RU 2006 2331).
 Nuova espr. giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705). Di detta modifica é stato tenuto conto
@@ -982,19 +987,12 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 
 Proprietà intellettuale
 
-2 Il registro è accessibile al pubblico online. Su richiesta, l’Incaricato allestisce estratti
-
-gratuitamente.
-3 L’incaricato stila un elenco dei detentori di collezioni di dati esonerati dall’obbligo
-
-di notifica secondo l’articolo 11a capoverso 5 lettere e ed f LPD. Questo elenco è
-accessibile al pubblico online.
 4 Se il detentore della collezione di dati non notifica la collezione o lo fa incompiu-
 
 tamente, l’Incaricato lo invita a rimediare entro un determinato termine. Trascorso il
 termine e sulla base delle informazioni di cui dispone, l’Incaricato può procedere
 d’ufficio alla registrazione della collezione o raccomandare la cessazione del trattamento dei dati.
-Art. 2940
+Art. 2941
 
 Sezione 2:
 Incaricato federale della protezione dei dati e della trasparenza
@@ -1005,30 +1003,39 @@ Sede e statuto
 1 Sede dell’Incaricato e del segretariato è Berna.
 2 I rapporti di lavoro del segretariato dell’Incaricato sono retti dalla legge del 24 marzo
 
-200041 sul personale federale e dalle relative disposizioni esecutive.42
+200042 sul personale federale e dalle relative disposizioni esecutive.43
 3 Il budget dell’Incaricato figura in una voce specifica del budget della Cancelleria
 
-federale.43
+federale.44
 Art. 31
 
 Relazioni con altre autorità e privati
 
 1 L’Incaricato comunica con il Consiglio federale per il tramite del cancelliere della
 
-Confederazione.44 Questi trasmette al Consiglio federale rapporti e raccomandazioni
+Confederazione.45 Questi trasmette al Consiglio federale rapporti e raccomandazioni
 dell’Incaricato, anche se non li approva.
+1bis L’Incaricato trasmette i rapporti all’attenzione dell’Assemblea federale direttamente ai Servizi del Parlamento.46
 2 L’Incaricato comunica direttamente con le altre unità amministrative, i Tribunali
 
 della Confederazione, le autorità estere di protezione dei dati e ogni altra autorità o
 persona privata sottoposta alla legislazione federale sulla protezione dei dati o a quella
-sul principio di trasparenza dell’amministrazione.45
+sul principio di trasparenza dell’amministrazione.47
+Art. 32
 
-40
+Documentazione
+
+1 Gli organi federali comunicano all’Incaricato tutti i disegni di atti legislativi con-
+
+cernenti il trattamento di dati personali, la protezione dei dati e l’accesso a documenti
+
 41
 42
 43
 44
 45
+46
+47
 
 14
 
@@ -1037,38 +1044,32 @@ RS 172.220.1
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° dic. 2010 (RU 2010 3399).
 Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
-Protezione dei dati – O
-
-Art. 32
+Protezione dei dati. O
 
 235.11
 
-Documentazione
-
-1 Gli organi federali comunicano all’Incaricato tutti i disegni di atti legislativi con-
-
-cernenti il trattamento di dati personali, la protezione dei dati e l’accesso a documenti
-ufficiali.46 In materia di protezione dei dati, i dipartimenti e la Cancelleria federale gli
-comunicano le loro decisioni in forma anonima nonché le loro direttive.47
+ufficiali.48 In materia di protezione dei dati, i dipartimenti e la Cancelleria federale gli
+comunicano le loro decisioni in forma anonima nonché le loro direttive.49
 2 L’Incaricato deve disporre della documentazione necessaria per la sua attività.
 
 Gestisce un sistema d’informazioni e di documentazione autonomo per la registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e delle pratiche,
 così come per la pubblicazione online di informazioni d’interesse generale e del
-registro delle collezioni di dati.48
+registro delle collezioni di dati.50
 3 Il Tribunale amministrativo federale ha accesso alla documentazione scientifica
 
-dell’Incaricato.49
+dell’Incaricato.51
 Art. 33
 
 Emolumenti
 
 1 I pareri dell’Incaricato (art. 28 LPD) sono sottoposti a emolumento. Si applicano le
 
-disposizioni dell’ordinanza generale dell’8 settembre 200450 sugli emolumenti.51
+disposizioni dell’ordinanza generale dell’8 settembre 200452 sugli emolumenti.53
 2 Non si prelevano emolumenti presso autorità federali o cantonali.
 
 Art. 34
@@ -1079,15 +1080,6 @@ Esame del trattamento di dati personali
 
 fatti, in particolare per valutare la legittimità di un trattamento, l’Incaricato può
 chiedere al detentore di una collezione di dati informazioni relative segnatamente a:
-
-46
-47
-48
-49
-
-50
-51
-
 a.
 
 misure tecniche e organizzative prese o previste (art. 8 a 10, 20);
@@ -1117,12 +1109,26 @@ g.
 accesso degli utenti alla collezione di dati, nonché natura e estensione di
 questo accesso.
 
+2 In caso di comunicazioni all’estero l’Incaricato può chiedere informazioni com-
+
+plementari relative in particolare alle possibilità di trattamento dei dati da parte del
+destinatario o alle misure di protezione dei dati.
+
+48
+49
+50
+51
+
+52
+53
+
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
-Nuovo testo giusta il n. 3 dell’all. 2 dell’O del 24 mag. 2006 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RS 152.31).
+Nuovo testo giusta il n. 3 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RU 2006 2331).
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 RS 172.041.1
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4993).
 
@@ -1132,14 +1138,9 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 
 Proprietà intellettuale
 
-2 In caso di comunicazioni all’estero l’Incaricato può chiedere informazioni com-
-
-plementari relative in particolare alle possibilità di trattamento dei dati da parte del
-destinatario o alle misure di protezione dei dati.
-
 Sezione 3:
 Procedura davanti al Tribunale amministrativo federale
-Art. 3552
+Art. 3554
 1 Il Tribunale amministrativo federale può esigere che gli siano presentati trattamenti
 di dati.
 2 Esso comunica le decisioni all’Incaricato.
@@ -1149,91 +1150,8 @@ Art. 36
 
 Modificazione del diritto vigente
 
-1. e 2. ...53
-3. L’ordinanza dell’11 dicembre 198954 concernente il Servizio di controllo
-amministrativo è modificata come segue:
-Art. 6 cpv. 2
-...
-4. L’ordinanza del 31 agosto 199255sul sistema per il trattamento provvisorio dei dati
-relativi alla protezione dello Stato è modificata come segue:
-Ingresso
-...
-Art. 5 titolo
-...
-Art. 18
-Abrogato
-
-52
-
-53
-54
-55
-
-16
-
-Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogati dal n. II 7 dell’all. dell’O del 23 feb. 2000 sull’informatica nell’Amministrazione
-federale [RU 2000 1227].
-[RU 1990 260]
-[RU 1992 1659, 1996 3101, 1999 704 n. II 7. RU 1999 3471 art. 24]
-
-Protezione dei dati – O
-
-235.11
-
-Art. 20 cpv. 1
-...
-Art. 22
-Abrogato
-5. L’ordinanza del 26 ottobre 198856 sul censimento federale della popolazione 1990
-è modificata come segue:
-Art 8 cpv. 2 primo periodo e cpv. 4
-2 Primo periodo abrogato
-4 ...
-
-Art. 29 titolo
-...
-6. L’ordinanza del 27 giugno 199057 sul sistema informatizzato per le indagini
-di polizia è modificata come segue:
-Ingresso
-...
-7. L’ordinanza del 1° dicembre 198658 sull’Ufficio centrale nazionale INTERPOL
-Svizzera è modificata come segue:
-Ingresso
-...
-Art. 14 cpv. 1
-...
-Art. 16 cpv. 1
-...
-Art. 17 cpv. 2 in fine
-...59
-
-56
-57
-58
-59
-
-[RU 1988 1915]
-[RU 1990 1070, 1991 ch. I 4, 1993 3293. RU 1995 3641 art. 23 cpv. 1]
-RS 351.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-Questo art. ha attualmente un nuovo testo.
-
-17
-
-235.11
-
-Proprietà intellettuale
-
-8. L’ordinanza del 1° dicembre 198660 concernente il Servizio d’identificazione del
-Ministero pubblico della Confederazione è modificata come segue:
-Ingresso
-...
-Art. 20 cpv. 2
-...
-Art. 23 cpv. 2 in fine
-...
+1. e 2. ...55
+3. a 8. ...56
 Art. 37
 
 Disposizioni transitorie
@@ -1251,9 +1169,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1993.
 
-60
+54
 
-18
+55
+56
 
-[RU 1986 2346, 1990 1591 n. I 5 1879, 1992 1618 allegato n. 6, 1996 3099, 1998 1562 2337
-all. 3 n. 3, 2000 1369 art. 30 n. 1 2949]
+16
+
+Nuovo testo giusta il n. II 24 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 7 dell’all. all’O del 23 feb. 2000 sull’informatica nell’Amministrazione
+federale (RU 2000 1227).
+Le modifiche possono essere consultate alla RU 1993 1962.

@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962"
 title: "Ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)"
 short: "OLPD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20080101-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-235.11
 Ordonnance
 relative à la loi fédérale sur la protection des données
+
+235.11
+
 (OLPD)
-du 14 juin 1993 (Etat le 1er janvier 2008)
+du 14 juin 1993 (Etat le 1er décembre 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 6, al. 3, 7, al. 2, 8, 11a, al. 6, 16, al. 2, 17a et 36, al. 1, 4 et 6, de
@@ -193,8 +195,7 @@ fins historiques ou scientifiques;
 d.
 
 les fichiers contenant exclusivement des données qui ont été publiées ou qui
-ont été rendues accessibles au public par la personne concernée sans que
-cette dernière se soit formellement opposée au traitement;
+ont été rendues accessibles au public par la personne concernée sans que cette dernière se soit formellement opposée au traitement;
 
 e.
 
@@ -616,16 +617,16 @@ f.
 les catégories de destinataires des données;
 
 Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O du 24 mai 2006 sur la transparence,
-en vigueur depuis le 1er juillet 2006 (RS 152.31).
+en vigueur depuis le 1er juillet 2006 (RO 2006 2331).
 RS 511.22
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
-Abrogé par l’art. 26 al. 2 de l’O du 8 sept. 1999 sur l’archivage (RS 152.11).
+Abrogé par l’art. 26 al. 2 de l’O du 8 sept. 1999 sur l’archivage (RO 1999 2424).
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
 Nouvelle abréviation selon le ch. 3 de l’annexe 2 à l’O du 24 mai 2006 sur la
-transparence, en vigueur depuis le 1er juillet 2006 (RS 152.31). Il a été tenu compte de
-cette modification dans tout le présent texte.
+transparence, en vigueur depuis le 1er juillet 2006 (RO 2006 2331). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 235.11
 
@@ -754,6 +755,7 @@ telles mesures.
 
 demeurant, les instructions édictées par les organes fédéraux en vertu de
 l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale (OIAF)30 sont applicables.31
+
 Art. 21
 
 Règlement de traitement
@@ -781,7 +783,7 @@ b.
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993, 2008 189).
 Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 23 fév. 2000 sur l’informatique dans
-l’administration fédérale, en vigueur depuis le 1er avril 2000 [RO 2000 1227].
+l’administration fédérale, en vigueur depuis le 1er avril 2000 (RO 2000 1227).
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
 RS 172.010.58
@@ -901,16 +903,12 @@ Section 5
 
 Dispositions particulières
 
-Art. 24
+Art. 2434
 
-Collecte de données
+Collecte de données personnelles
 
-1 Si la personne interrogée a l’obligation légale de fournir un renseignement, l’or-
-
-gane fédéral qui collecte des données personnelles attire son attention sur les conséquences qu’aurait un refus de répondre ou une réponse inexacte.
-2 Si elle n’est pas tenue de fournir le renseignement, l’organe fédéral qui collecte
-
-systématiquement des données au moyen de questionnaires doit l’informer du caractère facultatif de sa réponse.
+Si une personne interrogée n’est pas tenue de fournir des renseignements, l’organe
+fédéral qui collecte systématiquement des données personnelles au moyen de questionnaires doit l’informer du caractère facultatif de sa réponse.
 Art. 25
 
 Numéro personnel d’identification
@@ -929,11 +927,14 @@ sont en relation étroite avec le domaine pour lequel l’identifiant requis a �
 4 Au demeurant, l’utilisation du numéro AVS est régie par la législation sur l’AVS.
 
 33
+34
 
 12
 
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
+Nouvelle teneur selon le ch. I de l'O du 4 juin 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 3399).
 
 235.11
 
@@ -945,7 +946,7 @@ Communication des données
 
 L’organe fédéral responsable indique au destinataire l’actualité et la fiabilité des
 données personnelles qu’il communique, dans la mesure où ces informations ne ressortent pas des données elles-mêmes ou des circonstances.
-Art. 2734
+Art. 2735
 
 Procédure d’autorisation d’essais pilotes
 
@@ -998,14 +999,14 @@ prend à nouveau position.
 5 La prise de position du préposé est annexée à la proposition adressée au Conseil
 
 fédéral.
-Art. 27a35
+Art. 27a36
 
 Rapport d’évaluation de l’essai pilote
 
 L’organe fédéral responsable soumet pour avis au préposé le projet de rapport
 d’évaluation à l’intention du Conseil fédéral (art. 17a, al. 4, LPD). La prise de position du préposé est portée à la connaissance du Conseil fédéral.
-34
 35
+36
 
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
@@ -1021,10 +1022,10 @@ Protection des données
 Chapitre 3
 Registre des fichiers, Préposé fédéral à la protection
 des données et à la transparence et Procédure devant le Tribunal
-administratif fédéral36
+administratif fédéral37
 Section 1
 Registre des fichiers et enregistrement
-Art. 2837
+Art. 2838
 
 Registre des fichiers
 
@@ -1044,10 +1045,10 @@ l’expiration du délai et sur la base des informations dont il dispose, le pr�
 procéder d’office à l’enregistrement du fichier ou recommander la cessation du
 traitement des données.
 
-Art. 2938
+Art. 2939
 
 Section 2
-Préposé fédéral à la protection des données et à la transparence39
+Préposé fédéral à la protection des données et à la transparence40
 Art. 30
 
 Siège et statut
@@ -1055,15 +1056,15 @@ Siège et statut
 1 Le siège du préposé et de son secrétariat est à Berne.
 2 Les rapports de travail du secrétariat du préposé sont régis par la loi du 24 mars
 
-2000 sur le personnel de la Confédération40 et ses dispositions d’exécution.41
-
-36
+2000 sur le personnel de la Confédération41 et ses dispositions d’exécution.42
 
 37
+
 38
 39
 40
 41
+42
 
 14
 
@@ -1075,7 +1076,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1
 (RO 2007 4993).
 Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 4993).
 Nouvelle dénomination selon le ch. 3 de l’annexe 2 à l’O du 24 mai 2006 sur la
-transparence, en vigueur depuis le 1er juillet 2006 (RS 152.31).
+transparence, en vigueur depuis le 1er juillet 2006 (RO 2006 2331).
 RS 172.220.1
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
@@ -1086,19 +1087,21 @@ Ordonnance
 
 3 Le budget du préposé figure dans une rubrique spécifique du budget de la Chancel-
 
-lerie fédérale.42
+lerie fédérale.43
 Art. 31
 
 Relations avec les autres autorités et les personnes privées
 
 1 Le préposé communique avec le Conseil fédéral par l’intermédiaire du chancelier
 
-de la Confédération.43 Celui-ci transmet au Conseil fédéral tous les rapports et
+de la Confédération.44 Celui-ci transmet au Conseil fédéral tous les rapports et
 propositions du préposé, même s’il ne peut y adhérer.
+1bis Le préposé transmet les rapports destinés à l’Assemblée fédérale directement aux
+Services du Parlement. 45
 2 Le préposé communique directement avec les autres unités administratives, les
 
 tribunaux fédéraux, les autorités étrangères de protection des données et toutes les
-autres autorités ou personnes privées soumises à la législation fédérale sur la protection des données ou à celle sur le principe de la transparence dans l’administration.44
+autres autorités ou personnes privées soumises à la législation fédérale sur la protection des données ou à celle sur le principe de la transparence dans l’administration.46
 Art. 32
 
 Documentation
@@ -1107,38 +1110,41 @@ Documentation
 
 organes fédéraux communiquent au préposé tous leurs projets législatifs
 concernant le traitement de données personnelles, la protection des données et
-l’accès aux documents officiels.45 En matière de protection des données, les départements et la Chancellerie fédérale lui communiquent leurs décisions sous forme
-anonyme, ainsi que leurs directives.46
+l’accès aux documents officiels.47 En matière de protection des données, les départements et la Chancellerie fédérale lui communiquent leurs décisions sous forme
+anonyme, ainsi que leurs directives.48
 2 Le préposé doit avoir à sa disposition la documentation nécessaire à son activité. Il
 
 gère un système d’information autonome pour la documentation, l’enregistrement, la
 gestion, l’indexation et le contrôle de la correspondance et des dossiers, ainsi que
 pour la publication en ligne d’informations d’intérêt général et du registre des
-fichiers.47
+fichiers.49
 3 Le Tribunal administratif fédéral a accès à la documentation scientifique du prépo-
 
-sé.48
+sé.50
 
-42
 43
 44
-
 45
 46
+
 47
 48
+49
+50
 
 Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
+Introduit par le ch. I de l'O du 4 juin 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 3399).
 Nouvelle teneur selon le ch. II 24 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
 Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O du 24 mai 2006 sur la transparence,
-en vigueur depuis le 1er juillet 2006 (RS 152.31).
+en vigueur depuis le 1er juillet 2006 (RO 2006 2331).
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4993).
 Nouvelle teneur selon le ch. II 24 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
@@ -1155,9 +1161,9 @@ Art. 33
 
 Emoluments
 
-1 Les avis (art. 28 LPD) du préposé sont soumis à émolument. L’ordonnance géné-
+1 Les avis (art. 28 LPD) du préposé sont soumis à émolument. L’ordonnance généra-
 
-rale du 8 septembre 2004 sur les émoluments49 est applicable.50
+le du 8 septembre 2004 sur les émoluments51 est applicable.52
 2 Aucun émolument ne peut être prélevé auprès des autorités fédérales ou cantona-
 
 les.
@@ -1205,15 +1211,15 @@ des informations complémentaires ayant trait notamment aux possibilités de tra
 
 Section 3
 Procédure devant le Tribunal administratif fédéral
-Art. 3551
+Art. 3553
 1 Le Tribunal administratif fédéral peut exiger que des traitements de données lui
 
 soient présentés.
 2 Il communique ses décisions au préposé.
 
-49
-50
 51
+52
+53
 
 16
 
@@ -1236,72 +1242,9 @@ Art. 36
 
 Modification du droit en vigueur
 
-1. et 2...52
-3. L’ordonnance du 11 décembre 198953 concernant le Service de contrôle
-administratif est modifiée comme il suit:
-Art. 6, al. 2, première phrase
-...
-4. L’ordonnance du 31 août 199254 sur le système provisoire de traitement
-des données relatives à la protection de l’Etat est modifiée comme il suit:
-Préambule
-...
-Art. 5, titre médian
-...
-Art. 18
-Abrogé
-Art. 20, al. 1
-...
-Art. 22
-Abrogé
-5. L’ordonnance du 26 octobre 198855 sur le recensement fédéral de la population
-en 1990 est modifiée comme il suit:
-Art. 28, al. 2, première phrase, et al. 4
-2 Première phrase abrogée
-
-4 ...
-
-Art. 29, titre médian
-...
-
-52
-53
-54
-55
-
-Abrogés par le ch. II 7 de l’annexe à l’O du 23 fév. 2000 sur l’informatique dans
-l’administration fédérale [RO 2000 1227].
-[RO 1990 260]
-[RO 1992 1659, 1996 3101, 1999 704 ch. II 7. RO 1999 3471 art. 24]
-[RO 1988 1915. RO 1999 921 art. 41]
-
-17
-
-235.11
-
-Protection des données
-
-6. L’ordonnance du 27 juin 199056 sur le système de recherches informatisées
-de police est modifiée comme il suit:
-Préambule
-...
-7. L’ordonnance du 1er décembre 198657 concernant le Bureau central national
-INTERPOL Suisse est modifiée comme il suit:
-Préambule
-...
-Art. 14, al. 1
-...
-Art. 16, al. 1
-...
-Art. 17, al. 2, seconde partie de la phrase58
-...
-8. L’ordonnance du 1er décembre 198659 concernant le Service d’identification
-de l’office fédéral de la police est modifiée comme il suit:
-Préambule
-...
-Art. 20, al. 2
-...
-Art. 23, al 2., seconde partie de la phrase
-...
+1. et 2. ...54
+3. à 8.
+...55
 Art. 37
 
 Dispositions transitoires
@@ -1313,34 +1256,23 @@ nance doivent être annoncés au préposé d’ici au 30 juin 1994.
 
 ses dans un délai de cinq ans à compter de la date de l’entrée en vigueur de la présente ordonnance pour l’ensemble des traitements automatisés de données et des
 fichiers existants.
-56
-57
-58
-59
-
-18
-
-[RO 1990 1070 1591 ch. I 4, 1993 3293. RO 1995 3641 art. 23 al. 1]
-RS 351.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Cette disp. a actuellement une nouvelle teneur.
-[RO 1986 2346, 1990 1591 ch. I 5 1879, 1992 1618 annexe ch. 6, 1996 3099,
-1998 1562 2337 annexe 3 ch. 3, 2000 1369 art. 30 ch. 1 2949]
-
-235.11
-
-Ordonnance
-
 Art. 38
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1993.
 
-19
+54
+55
+
+Abrogés par le ch. II 7 de l’annexe à l’O du 23 fév. 2000 sur l’informatique dans
+l’administration fédérale (RO 2000 1227).
+Les modifications peuvent être consultées au RO 1993 1962.
+
+17
 
 235.11
 
-20
+18
 
 Protection des données

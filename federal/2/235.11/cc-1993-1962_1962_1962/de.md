@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962"
 title: "Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz (VDSG)"
 short: "VDSG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20080101-de-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20101201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über den Datenschutz
 235.11
 
 (VDSG)
-vom 14. Juni 1993 (Stand am 1. Januar 2008)
+vom 14. Juni 1993 (Stand am 1. Dezember 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 3, 7 Absatz 2, 8, 11a Absatz 6, 16 Absatz 2, 17a
@@ -52,9 +52,7 @@ vor dem Zugriff unberechtigter Dritter zu schützen.4
 
 hin kann die betroffene Person ihre Daten auch an Ort und Stelle einsehen. Die
 Auskunft kann auch mündlich erteilt werden, wenn die betroffene Person eingewilligt hat und vom Inhaber identifiziert worden ist.
-4 Die Auskunft oder der begründete Entscheid über die Beschränkung des Aus-
 
-kunftsrechts (Art. 9 und 10 DSG) wird innert 30 Tagen seit dem Eingang des Auskunftsbegehrens erteilt. Kann die Auskunft nicht innert 30 Tagen erteilt werden, so
 AS 1993 1962
 1
 SR 235.1
@@ -73,6 +71,9 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Datenschutz
 
+4 Die Auskunft oder der begründete Entscheid über die Beschränkung des Aus-
+
+kunftsrechts (Art. 9 und 10 DSG) wird innert 30 Tagen seit dem Eingang des Auskunftsbegehrens erteilt. Kann die Auskunft nicht innert 30 Tagen erteilt werden, so
 muss der Inhaber der Datensammlung den Gesuchsteller hierüber benachrichtigen
 und ihm die Frist mitteilen, in der die Auskunft erfolgen wird.
 5 Werden eine oder mehrere Datensammlungen von mehreren Inhabern gemeinsam
@@ -160,7 +161,7 @@ g.
 Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die in
 die Datensammlung Daten eingeben und Änderungen an den Daten vornehmen dürfen.
 
-2 Jeder Inhaber einer Datensammlung aktualisiert diese Angaben laufend. ...7
+2 Jeder Inhaber einer Datensammlung aktualisiert diese Angaben laufend. …7
 
 Art. 48
 
@@ -200,12 +201,9 @@ e.
 Daten, die ausschliesslich der Erfüllung der Anforderungen nach Artikel 10
 dienen;
 
-f.
-
-Buchhaltungsunterlagen;
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
-Zweiter Satz aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
+Satz aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
 1. Jan. 2008 (AS 2007 4993).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
@@ -213,9 +211,14 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 3
 
 235.11
-g.
 
 Datenschutz
+
+f.
+
+Buchhaltungsunterlagen;
+
+g.
 
 Hilfsdatensammlungen für die Personalverwaltung des Inhabers der Datensammlung, soweit sie keine besonders schützenswerten Personendaten oder
 Persönlichkeitsprofile enthalten.
@@ -258,9 +261,6 @@ innerhalb derselben juristischen Person oder Gesellschaft oder zwischen juristis
 verträge oder Standardvertragsklauseln übermittelt werden, die vom Beauftragten
 erstellt oder anerkannt wurden, und der Beauftragte vom Inhaber der Datensammlung in allgemeiner Form über die Verwendung dieser Musterverträge oder Standardvertragsklauseln informiert wurde. Der Beauftragte veröffentlicht eine Liste der
 von ihm erstellten oder anerkannten Musterverträge und Standardvertragsklauseln.
-4 Der Inhaber der Datensammlung trifft angemessene Massnahmen um sicherzustel-
-
-len, dass der Empfänger die Garantien und die Datenschutzregeln beachtet.
 
 9
 10
@@ -276,6 +276,9 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Verordnung
 
+4 Der Inhaber der Datensammlung trifft angemessene Massnahmen um sicherzustel-
+
+len, dass der Empfänger die Garantien und die Datenschutzregeln beachtet.
 5 Der Beauftragte prüft die Garantien und die Datenschutzregeln, die ihm mitgeteilt
 
 werden (Art. 31 Abs. 1 Bst. e DSG) und teilt dem Inhaber der Datensammlung das
@@ -336,7 +339,7 @@ d.
 gegenwärtiger Stand der Technik.
 
 3 Diese Massnahmen sind periodisch zu überprüfen.
-4 ...13
+4 …13
 
 11
 12
@@ -346,8 +349,8 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
-1. Jan. 2008 (AS 2007 4993).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4993).
 
 5
 
@@ -417,7 +420,7 @@ sie erhoben oder bekannt gegeben wurden. Der Beauftragte14 kann die Protokollier
 6
 
 Ausdruck gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31). Diese Änd. ist im ganzen Erlass berücksichtigt.
+in Kraft seit 1. Juli 2006 (AS 2006 2331). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 235.11
 
@@ -545,7 +548,7 @@ Kontrollwesen.19
 8
 
 Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31).
+in Kraft seit 1. Juli 2006 (AS 2006 2331).
 SR 511.22
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
@@ -595,7 +598,7 @@ Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die Daten in
 
 h.
 
-...22
+…22
 
 2 Das verantwortliche Bundesorgan aktualisiert diese Angaben laufend.23
 
@@ -626,15 +629,15 @@ Datensammlungen von Lieferanten oder Kunden, soweit sie keine besonders
 schützenswerten Personendaten oder Persönlichkeitsprofile enthalten;
 
 Aufgehoben gemäss Art. 26 Abs. 2 der Archivierungsverordnung vom 8. Sept. 1999
-(SR 152.11).
+(AS 1999 2424).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
-1. Jan. 2008 (AS 2007 4993).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4993).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
-1. Jan. 2008 (AS 2007 4993).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4993).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 
@@ -709,7 +712,7 @@ lichen technischen und organisatorischen Massnahmen zum Schutz der Persönlichke
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993, 2008 189).
 Fassung gemäss Anhang Ziff. II 7 der Bundesinformatikverordnung vom 23. Febr. 2000
-[AS 2000 1227].
+(AS 2000 1227).
 
 235.11
 
@@ -783,10 +786,6 @@ d.
 
 die Kontrollverfahren und insbesondere die technischen und organisatorischen Massnahmen nach Artikel 20;
 
-e.
-
-die Beschreibung der Datenfelder und die Organisationseinheiten, die darauf
-Zugriff haben;
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 SR 172.010.58
@@ -796,8 +795,12 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 11
 
 235.11
+e.
 
 Datenschutz
+
+die Beschreibung der Datenfelder und die Organisationseinheiten, die darauf
+Zugriff haben;
 
 f.
 
@@ -822,7 +825,7 @@ Art. 22
 
 Datenbearbeitung im Auftrag
 
-1 ...31
+1 …31
 2 Das Bundesorgan, das Personendaten durch Dritte bearbeiten lässt, bleibt für den
 
 Datenschutz verantwortlich. Es sorgt dafür, dass die Daten auftragsgemäss bearbeitet werden, insbesondere was deren Verwendung und Bekanntgabe betrifft.
@@ -854,21 +857,13 @@ zur Anmeldung ihrer Datensammlungen befreit werden, so sind die Artikel 12a und
 12b anwendbar.
 3 Die Bundesorgane verkehren mit dem Beauftragten über den Berater.
 
-5. Abschnitt: Besondere Bestimmungen
-Art. 24
-
-Beschaffung von Personendaten
-
-1 Ist die befragte Person gesetzlich zur Erteilung einer Auskunft verpflichtet, muss
-
-sie von dem Bundesorgan, das die Personendaten erhebt, auf die Folgen der Auskunftsverweigerung oder einer falschen Antwort hingewiesen werden.
 31
 32
 
 12
 
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
-1. Jan. 2008 (AS 2007 4993).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4993).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 
@@ -876,10 +871,14 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Verordnung
 
-2 Ist die befragte Person nicht zur Auskunftserteilung verpflichtet, muss sie vom
+5. Abschnitt: Besondere Bestimmungen
+Art. 2433
 
-Bundesorgan, das die Personendaten systematisch mittels Fragebogen erhebt, auf die
-Freiwilligkeit der Auskunftserteilung hingewiesen werden.
+Beschaffung von Personendaten
+
+Ist die befragte Person nicht zur Auskunftserteilung verpflichtet, so muss sie vom
+Bundesorgan, das die Personendaten systematisch mittels Fragebogen beschafft, auf
+die Freiwilligkeit der Auskunftserteilung hingewiesen werden.
 Art. 25
 
 Persönliche Identifikationsnummer
@@ -907,7 +906,7 @@ Bekanntgabe der Daten
 Das verantwortliche Bundesorgan meldet dem Datenempfänger die Aktualität und
 die Zuverlässigkeit der von ihm bekannt gegebenen Personendaten, soweit diese
 Informationen nicht aus den Daten selbst oder aus den Umständen ersichtlich sind.
-Art. 2733
+Art. 2734
 
 Verfahren bei der Bewilligung von Pilotversuchen
 
@@ -922,20 +921,15 @@ lädt ihn zur Stellungnahme ein.
 
 nach Artikel 17a Absätze 1 und 2 DSG erfüllt sind. Das zuständige Bundesorgan
 stellt ihm alle dazu notwendigen Unterlagen zur Verfügung, insbesondere:
+a.
 
 33
-
-a.
+34
 
 eine allgemeine Beschreibung des Pilotversuches;
 
-b.
-
-einen Bericht, der nachweist, dass die Erfüllung der gesetzlich vorgesehenen
-Aufgaben die Bearbeitung von besonders schützenswerten Personendaten
-oder Persönlichkeitsprofilen erfordert und dass eine Testphase vor dem Inkrafttreten des Gesetzes im formellen Sinn zwingend erforderlich ist
-(Art. 17a Abs. 1 Bst. c DSG);
-
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 3399).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 
@@ -944,6 +938,13 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 235.11
 
 Datenschutz
+
+b.
+
+einen Bericht, der nachweist, dass die Erfüllung der gesetzlich vorgesehenen
+Aufgaben die Bearbeitung von besonders schützenswerten Personendaten
+oder Persönlichkeitsprofilen erfordert und dass eine Testphase vor dem Inkrafttreten des Gesetzes im formellen Sinn zwingend erforderlich ist
+(Art. 17a Abs. 1 Bst. c DSG);
 
 c.
 
@@ -973,7 +974,7 @@ Der Beauftragte nimmt, falls erforderlich, erneut Stellung.
 
 5 Die Stellungnahme des Beauftragten ist dem Antrag an den Bundesrat beizufügen.
 
-Art. 27a34
+Art. 27a35
 
 Evaluationsbericht bei Pilotversuchen
 
@@ -981,32 +982,28 @@ Das zuständige Bundesorgan legt dem Beauftragten den Entwurf des Evaluationsber
 
 3. Kapitel:
 Register der Datensammlungen, Eidgenössischer Datenschutz- und
-Öffentlichkeitsbeauftragter35 und Verfahren vor dem
-Bundesverwaltungsgericht36
+Öffentlichkeitsbeauftragter36 und Verfahren vor dem
+Bundesverwaltungsgericht37
 1. Abschnitt: Register und Registrierung von Datensammlungen
-Art. 2837
+Art. 2838
 
 Register der Datensammlungen
 
 1 Das vom Beauftragten geführte Register enthält die Informationen nach den Arti-
 
 keln 3 und 16.
-2 Das Register ist für die Öffentlichkeit online zugänglich. Der Beauftragte erstellt
-
-auf Gesuch hin kostenlos Auszüge.
-
-34
 35
 36
-
 37
+
+38
 
 14
 
 Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 Ausdruck gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31).
+in Kraft seit 1. Juli 2006 (AS 2006 2331).
 Ausdruck gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
@@ -1016,6 +1013,9 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Verordnung
 
+2 Das Register ist für die Öffentlichkeit online zugänglich. Der Beauftragte erstellt
+
+auf Gesuch hin kostenlos Auszüge.
 3 Der Beauftragte führt ein Verzeichnis der Inhaber von Datensammlungen, die ihrer
 
 Pflicht zur Anmeldung der Datensammlungen nach Artikel 11a Absatz 5 Buchstaben e und f DSG enthoben sind. Dieses Verzeichnis ist für die Öffentlichkeit
@@ -1025,7 +1025,7 @@ online zugänglich.
 vollständig anmeldet, setzt ihm der Beauftragte eine Frist, um seinen Verpflichtungen nachzukommen. Nach Ablauf der Frist kann er gestützt auf die Angaben, die
 ihm zur Verfügung stehen, von Amtes wegen die Datensammlung registrieren oder
 die Einstellung der Bearbeitung empfehlen.
-Art. 2938
+Art. 2939
 
 2. Abschnitt:
 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
@@ -1036,32 +1036,29 @@ Sitz und Rechtsstellung
 1 Sitz und Sekretariat des Beauftragten befinden sich in Bern.
 2 Das Arbeitsverhältnis des Sekretariats des Beauftragten bestimmt sich nach dem
 
-Bundespersonalgesetz vom 24. März 200039 sowie nach dessen Vollzugsbestimmungen.40
+Bundespersonalgesetz vom 24. März 200040 sowie nach dessen Vollzugsbestimmungen.41
 3 Das Budget des Beauftragten wird in einem besonderen Abschnitt des Budgets der
 
-Bundeskanzlei aufgeführt.41
+Bundeskanzlei aufgeführt.42
 Art. 31
 
 Beziehungen zu anderen Behörden und privaten Personen
 
-1 Der Beauftragte verkehrt mit dem Bundesrat über den Bundeskanzler.42 Dieser
+1 Der Beauftragte verkehrt mit dem Bundesrat über den Bundeskanzler.43 Dieser
 
-übermittelt dem Bundesrat alle Empfehlungen und Berichte des Datenschutzbeauftragten, selbst wenn er diesen nicht zustimmen kann.
-2 Der Beauftragte verkehrt direkt mit den anderen Verwaltungseinheiten, den eid-
+übermittelt dem Bundesrat alle Empfehlungen und Berichte des Beauftragten, selbst
+wenn er diesen nicht zustimmen kann.
+1bis Der Beauftragte übermittelt die für die Bundesversammlung bestimmten Berichte direkt den Parlamentsdiensten.44
 
-genössischen Gerichten, den ausländischen Datenschutzbehörden und mit allen
-anderen Behörden und privaten Personen, die der Datenschutzgesetzgebung des
-Bundes oder der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung
-unterstehen.43
-38
 39
 40
 41
 42
 43
+44
 
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit
-1. Jan. 2008 (AS 2007 4993).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4993).
 SR 172.220.1
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
@@ -1069,39 +1066,46 @@ Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4993).
-Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 3399).
 
 15
 
 235.11
-Art. 32
 
 Datenschutz
+
+2 Der Beauftragte verkehrt direkt mit den anderen Verwaltungseinheiten, den eid-
+
+genössischen Gerichten, den ausländischen Datenschutzbehörden und mit allen
+anderen Behörden und privaten Personen, die der Datenschutzgesetzgebung des
+Bundes oder der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung
+unterstehen.45
+Art. 32
 
 Dokumentation
 
 1 Die Bundesorgane legen dem Beauftragten alle Rechtsetzungsentwürfe vor, welche
 
-die Bearbeitung von Personendaten, den Datenschutz sowie den Zugang zu amtlichen Dokumenten betreffen.44 Im Bereich des Datenschutzes teilen ihm die Departemente und die Bundeskanzlei ihre Entscheide in anonymisierter Form sowie ihre
-Richtlinien mit.45
+die Bearbeitung von Personendaten, den Datenschutz sowie den Zugang zu amtlichen Dokumenten betreffen.46 Im Bereich des Datenschutzes teilen ihm die Departemente und die Bundeskanzlei ihre Entscheide in anonymisierter Form sowie ihre
+Richtlinien mit.47
 2 Der Beauftragte muss über eine für seine Tätigkeit ausreichende Dokumentation
 
 verfügen. Er betreibt ein unabhängiges Informations- und Dokumentationssystem
 für die Verwaltung, Indexierung und Kontrolle der Korrespondenz und der Dossiers
 sowie für die Publikation von Informationen von allgemeinem Interesse und des
-Registers der Datensammlungen im Internet.46
+Registers der Datensammlungen im Internet.48
 3 Das Bundesverwaltungsgericht hat Zugriff auf die wissenschaftliche Dokumenta-
 
-tion des Beauftragten.47
+tion des Beauftragten.49
 Art. 33
 
 Gebühren
 
 1 Für die Gutachten (Art. 28 DSG) des Beauftragten wird eine Gebühr erhoben. Die
 
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200448
-sind anwendbar.49
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200450
+sind anwendbar.51
 2 Gegenüber Verwaltungseinheiten des Bundes, Behörden und der Kantone wird
 
 keine Gebühr erhoben.
@@ -1112,16 +1116,35 @@ Prüfung der Datenbearbeitung von Personendaten
 1 Für die Abklärung des Sachverhalts nach den Artikeln 27 und 29 DSG, insbeson-
 
 dere bei der Prüfung der Rechtmässigkeit der Datenbearbeitung, kann der Beauftragte vom Inhaber der Datensammlung insbesondere folgende Auskünfte verlangen:
-
-44
 45
+
 46
 47
-
 48
 49
 
+50
+51
+
 16
+
+Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4993).
+Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (AS 2006 2331).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4993).
+Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+SR 172.041.1
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4993).
+
+235.11
+
+Verordnung
 
 a.
 
@@ -1139,22 +1162,6 @@ die Konfiguration der Informatikmittel;
 d.
 
 die Verknüpfungen mit anderen Datensammlungen;
-
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4993).
-Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4993).
-Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-SR 172.041.1
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4993).
-
-235.11
-
-Verordnung
 
 e.
 
@@ -1174,7 +1181,7 @@ Art und Umfang des Zugriffs der Benutzer auf die Daten der Datensammlung.
 
 3. Abschnitt:
 Verfahren vor dem Bundesverwaltungsgericht
-Art. 3550
+Art. 3552
 1 Das
 
 Bundesverwaltungsgericht kann verlangen, dass ihm Datenbearbeitungen
@@ -1187,88 +1194,26 @@ Art. 36
 
 Änderung des bisherigen Rechts
 
-1.–2. ...51
-3. Die Verordnung vom 11. Dezember 198952 über die Dienststelle für Verwaltungskontrolle wird wie folgt geändert:
-Art. 6 Abs. 2 erster Satz
-...
-4. Die Verordnung vom 31. August 199253 über das provisorische
-Staatsschutz-Informations-System wird wie folgt geändert:
-Ingress
-...
+1.–2. …53
+3.–8. …54
 
-50
-
-51
 52
+
 53
+54
 
 Fassung gemäss Ziff. II 24 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 Aufgehoben durch Anhang Ziff. II 7 der Bundesinformatikverordnung vom
-23. Febr. 2000 [AS 2000 1227].
-[AS 1995 363]
-[AS 1992 1659, 1996 3101, 1999 704 Ziff. II 7. AS 1999 3461 Art. 24]
+23. Febr. 2000 (AS 2000 1227).
+Die Änderungen können unter AS 1993 1962 konsultiert werden.
 
 17
 
 235.11
+Art. 37
 
 Datenschutz
-
-Art. 5 Sachüberschrift
-...
-Art. 18
-Aufgehoben
-Art. 20 Abs. 1
-...
-Art. 22
-Aufgehoben
-5. Die Verordnung vom 26. Oktober 198854 über die Eidgenössische
-Volkszählung 1990 wird wie folgt geändert:
-Art. 28 Abs. 2 erster Satz und Abs. 4
-2 Erster Satz aufgehoben
-
-...
-Art. 29 Sachüberschrift
-...
-6. Die Verordnung vom 27. Juni 199055 über das automatisierte Fahndungssystem
-wird wie folgt geändert:
-Ingress
-...
-7. Die Verordnung vom 1. Dezember 198656 über das Nationale Zentralbüro
-INTERPOL Schweiz wird wie folgt geändert:
-Ingress
-...
-Art. 14 Abs. 1
-...
-Art. 16 Abs. 1
-...
-Art. 17 Abs. 2 zweiter Satzteil
-...
-
-54
-55
-56
-
-18
-
-[AS 1988 1915. AS 1999 921 Art. 41]
-[AS 1990 1070 1591 Ziff. I 4, 1993 3293. AS 1995 3641 Art. 23 Abs. 1]
-SR 351.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-235.11
-
-Verordnung
-
-8. Die Verordnung vom 1. Dezember 198657 über den Erkennungsdienst
-der Bundesanwaltschaft wird wie folgt geändert:
-Ingress
-...
-Art. 20 Abs. 2
-...
-Art. 23 Abs. 2 zweiter Satzteil
-...
-Art. 37
 
 Übergangsbestimmungen
 
@@ -1285,15 +1230,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 
-57
-
-[AS 1986 2346, 1990 1591 Ziff. I 5 1879, 1992 1618 Anhang Ziff. 6, 1996 3099,
-1998 1562 2337 Anhang 3 Ziff. 3, 2000 1369 Art. 30 Ziff. 1 2949]
-
-19
-
-235.11
-
-20
-
-Datenschutz
+18
