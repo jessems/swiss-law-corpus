@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.721"
 title: "Verfügung über die Delegation der Zeichnungsberechtigung und von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur"
 lang: "de"
-version: "2008-08-02"
-source: "https://www.lexfind.ch/tolv/114958/de"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/114962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21103"
 format: "pdf"
 ---
@@ -32,22 +32,24 @@ delegieren. Eine Subdelegation der Entscheidungskompetenzen ist ausgeschlossen.
 Personalgeschäfte
 1
 Die Leiterinnen und Leiter der Ämter bzw. die Abteilungsleiterinnen
-und Abteilungsleiter der kantonalen Schulen entscheiden vorbehältlich der
-Bestimmungen des Finanzhaushaltgesetzes und unter Zustellung dieser
-Entscheide an das Direktionssekretariat über folgende Personalgeschäfte:
+und Abteilungsleiter des Amts für Mittelschulen5) entscheiden vorbehältlich
 GS 29, 685
 BGS 153.1
 3)
 BGS 153.3
 4)
 BGS 154.21
+5)
+Fassung gemäss Änderung vom 30. Nov. 2010 (GS 30, 789); in Kraft am 1. Dez. 2010.
 1)
 2)
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2011 – 12
 
 153.721
+der Bestimmungen des Finanzhaushaltgesetzes und unter Zustellung dieser
+Entscheide an das Direktionssekretariat über folgende Personalgeschäfte:
 a) Begründung, Änderung und Auflösung von öffentlichrechtlichen oder
 privatrechtlichen Arbeitsverhältnissen (befristet oder unbefristet) gemäss
 §§ 8, 9, 10 Abs. 1 und 3 (Kündigung/Kürzung der Kündigungsfrist), 19
@@ -79,9 +81,6 @@ Die Kompetenzdelegationen zur Funktionsänderung gemäss §§ 10
 Abs. 4 und 32 PG sowie zur einvernehmlichen Auflösung des Arbeitsverhältnisses gemäss § 19 PG setzen zudem voraus, dass keine Leistungen ausgerichtet werden, die über die ordentliche Besoldung gemäss § 40 PG in
 der neuen Funktion hinausgehen bzw. dass keine Leistungen ausgerichtet
 werden, die über die Besoldung gemäss § 40 PG während der Dauer des
-Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen
-gemäss §§ 24 – 26 PG hinausgehen.
-
 1)
 
 2
@@ -89,12 +88,13 @@ gemäss §§ 24 – 26 PG hinausgehen.
 BGS 154.211
 
 153.721
+Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen
+gemäss §§ 24 – 26 PG hinausgehen.
 4
 Die Auflösung der Arbeitsverhältnisse bedarf zudem der vorgängigen
 Rücksprache mit der Direktionsvorsteherin bzw. dem Direktionsvorsteher.
 5
 Die in diesem Paragraphen erwähnten Geschäfte bedürfen der vorgängigen Rücksprache gemäss § 3a Abs. 2 PV mit dem Personalamt.
-
 §3
 Kantonsbeiträge zur Kulturförderung
 Die Leiterin bzw. der Leiter des Amts für Kultur entscheidet erstinstanzlich über Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds
@@ -117,13 +117,7 @@ c) die Einsetzung von Kommissionen zur Begutachtung von Spezialfragen
 im Bereich der Schulentwicklung (§ 66 Abs. 4 SchulG);
 d) die Führung von kantonalen Schulentwicklungsprojekten (§ 66 Abs. 3
 Bst. d SchulG);
-e) den Beschluss der Lehrmittel und die dazugehörigen Unterrichtshilfen für
-die obligatorische Schulzeit (§ 66 Abs. 3 Bst. g).
-2
-Der bzw. die Beauftragte für Sonderpädagogik entscheidet über
-die Mitfianzierung von Sonderschulbesuchen sowie die Finanzierung der
-heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag
-Fr. 20 000.– nicht übersteigt (§ 34 Abs. 4 und § 37 Abs. 1 SchulG)6).
+e) die Lehrmittel und die dazugehörigen Unterrichtshilfen für die obligatorische Schulzeit der gemeindlichen Schulen (§ 66 Abs. 3 Bst. g SchulG);7)
 BGS 421.1
 BGS 611.1
 3)
@@ -134,13 +128,26 @@ Fassung gemäss Änderung vom 1. Juni 2008 (GS 29, 795); in Kraft am 1. Juni 200
 BGS 412.11
 6)
 Fassung gemäss Änderung vom 15. Juli 2008 (GS 29, 875); in Kraft am 2. Aug. 2008.
+7)
+Fassung gemäss Änderung vom 14. Juni 2010 (GS 30, 711); in Kraft am 1. Aug. 2010.
 1)
 2)
 
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2011 – 12
 
 153.721
+f) die Mitfinanzierung der Schulgeldkosten betreffend Talentförderung in
+Kunst und Sport (§ 37bis Abs. 2 SchulG).1)
+2
+Die Leiterin bzw. der Leiter des Amts für Mittelschulen entscheidet über
+die Lehrmittel und die dazugehörigen Unterrichtshilfen für die obligatorische
+Schulzeit des Gymnasiums (§ 66 Abs. 3 Bst. g SchulG).2)
+3
+Der bzw. die Beauftragte für Sonderpädagogik entscheidet über
+die Mitfianzierung von Sonderschulbesuchen sowie die Finanzierung der
+heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag
+Fr. 20 000.– nicht übersteigt (§ 34 Abs. 4 und § 37 Abs. 1 SchulG)3).
 §5
 Verwaltungs- und Beschwerdeverfahren
 Führt die Direktion für Bildung und Kultur ein Verwaltungs- oder Beschwerdeverfahren, trifft das Direktionssekretariat die verfahrensleitenden
@@ -154,13 +161,18 @@ bleiben vorbehalten.
 Aufhebung bisherigen Rechts
 Die Verfügung über die Delegation der Zeichnungsberechtigung und von
 Entscheidungsbefugnissen in der Direktion für Bildung und Kultur vom
-26. Februar 20071) wird aufgehoben.
+26. Februar 20074) wird aufgehoben.
 §8
 Inkrafttreten
 Diese Verfügung tritt am 1. März 2008 in Kraft.
 
+Fassung gemäss Änderung vom 30. Nov. 2010 (GS 30, 789); in Kraft am 1. Dez. 2010.
+Fassung gemäss Änderung vom 14. Juni 2010 (GS 30, 711); in Kraft am 1. Aug. 2010.
+3)
+Fassung gemäss Änderung vom 15. Juli 2008 (GS 29, 875); in Kraft am 2. Aug. 2008.
+4)
+GS 28, 181
 1)
+2)
 
 4
-
-GS 28, 181
