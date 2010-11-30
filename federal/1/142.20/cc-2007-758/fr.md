@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI)"
 short: "LEI"
 lang: "fr"
-version: "2010-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20100515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20100515-fr-pdf-a.pdf"
+version: "2010-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20101201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les étrangers
 142.20
 
 (LEtr)
-du 16 décembre 2005 (Etat le 15 mai 2010)
+du 16 décembre 2005 (Etat le 1er décembre 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,
@@ -135,7 +135,7 @@ mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Chapitre 3
 
@@ -290,7 +290,7 @@ Abrogé par l’art. 127 ci-après, avec effet au 12 déc. 2008 (RO 2008 5405 ar
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Art. 11
 
@@ -432,7 +432,7 @@ du pays.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Art. 21
 
@@ -599,7 +599,7 @@ départ de Suisse doivent être garantis.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Section 3
 
@@ -752,7 +752,7 @@ il n’existe aucun motif de révocation au sens de l’art. 62.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 3 L’autorisation d’établissement peut être octroyée au terme d’un séjour plus court si
 
@@ -882,7 +882,7 @@ ment est remis pour une durée de cinq ans.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Chapitre 7
 
@@ -1035,7 +1035,7 @@ tion de séjour et, cinq ans après son arrivée, à l’octroi d’une autorisa
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Art. 49
 
@@ -1178,7 +1178,7 @@ politique migratoire et la situation particulière des étrangers.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Art. 57
 
@@ -1314,7 +1314,7 @@ Nouvelle teneur selon le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Section 2
 
@@ -1480,7 +1480,7 @@ JO L 50 du 25.2.2003, p. 1.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 4 Les accords d’association à Dublin sont mentionnés à l’annexe 1, ch. 2.
 
@@ -1640,7 +1640,7 @@ prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 2 Si l’étranger a la possibilité de se rendre légalement dans plusieurs Etats, l’autorité
 
@@ -1791,7 +1791,7 @@ pas être renvoyée immédiatement;
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 d.
 
@@ -1932,7 +1932,7 @@ d’examen est régi par l’art. 80, al. 2 et 4.
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 5 Les conditions de détention sont régies par l’art. 81.
 6 La détention est levée dans les cas suivants:
@@ -2081,7 +2081,7 @@ RS 142.31
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 2 L’exécution n’est pas possible lorsque l’étranger ne peut pas quitter la Suisse pour
 
@@ -2229,7 +2229,7 @@ RS 832.10
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Art. 87
 
@@ -2372,7 +2372,7 @@ Nouvelle teneur selon l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 b.
 
@@ -2524,7 +2524,7 @@ RS 364
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 Art. 99
 
@@ -2681,7 +2681,7 @@ Nouvelle teneur de la phrase selon l’art. 127 ci-après, en vigueur depuis le 
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 2 Les autorités compétentes avertissent le SRC si, lors de la surveillance effectuée
 
@@ -2842,7 +2842,7 @@ en vue de l’exécution du renvoi ou de l’expulsion dans cet Etat que si cett
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 a.
 
@@ -3012,7 +3012,7 @@ FF 2006 7351).
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
 5 Dans la mesure où l’accomplissement de leur mandat légal l’exige, l’office peut
 
@@ -3104,7 +3104,7 @@ diligence visé à l’art. 92 et à la prise en charge de passagers au sens de 
 2 A ce titre, elles peuvent communiquer et recevoir notamment les données person-
 
 nelles visées à l’art. 111b, al. 2, let. b à d.
-3 Les art. 111a et 111d à 111h sont applicables par analogie.
+3 Les art. 111a, 111d et 111f sont applicables par analogie.79
 
 Art. 111d
 
@@ -3137,75 +3137,30 @@ l’al. 2 lorsque des garanties suffisantes permettent d’assurer, dans des cas
 4 Le Conseil fédéral fixe l’étendue des garanties à fournir et les modalités selon
 
 lesquelles elles doivent être fournies.
-Art. 111e
 
-Information sur la collecte de données personnelles
-
-1 La personne concernée doit être informée de toute collecte de données personnelles
-
-la concernant. Le devoir d’informer ne s’applique pas si la personne concernée a
-déjà été informée.
-2 Elle doit recevoir au moins les informations suivantes:
+79
 
 42
 
-a.
-
-l’identité du maître du fichier;
-
-b.
-
-les finalités du traitement des données;
-
-c.
-
-les catégories de destinataires si la communication des données est envisagée;
+Nouvelle teneur selon le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 
 142.20
 
-Etrangers – LF
+Etrangers. LF
 
-d.
-
-le droit d’accéder aux données la concernant conformément à l’art. 111f;
-
-e.
-
-les conséquences liées au refus de sa part de fournir les données personnelles
-demandées.
-
-3 Si les données ne sont pas collectées auprès de la personne concernée, celle-ci doit
-
-être informée au plus tard lors de l’enregistrement des données ou de leur première
-communication à un tiers, à moins que cela ne s’avère impossible, ne nécessite un
-surcroît de travail disproportionné ou que l’enregistrement ou la communication ne
-soient expressément prévus par la loi.
+Art. 111e80
 Art. 111f
 
 Droit d’accès
 
-Le droit d’accès est régi par l’art. 8 LPD79. En outre, le maître du fichier fournit les
-informations dont il dispose concernant l’origine des données.
-Art. 111g
+Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection
+des données.81 En outre, le maître du fichier fournit les informations dont il dispose
+concernant l’origine des données.
+Art. 111g et 111h82
 
-Refus ou restriction du droit d’accès
-
-1 L’art. 9, al. 1, 2 et 4, LPD80 s’applique à la restriction du devoir d’informer et du
-
-droit d’accès.
-2 Si une information ou un renseignement sont refusés, restreints ou différés, ils
-
-doivent être donnés dès que le motif pour lequel ils ont été refusés, restreints ou
-différés n’existe plus et pour autant que cela ne s’avère pas impossible ou ne nécessite pas un surcroît de travail disproportionné.
-Art. 111h
-
-Recours du Préposé fédéral à la protection des données
-
-Le Préposé fédéral à la protection des données a qualité pour recourir contre toute
-décision rendue en vertu de l’art. 27, al. 5, LPD81 et contre celle de l’autorité de
-recours.
-
-Chapitre 14ter 82 Eurodac
+Chapitre 14ter 83 Eurodac
 Art. 111i
 1 Les postes frontière et les autorités cantonales et communales de police relèvent
 
@@ -3216,24 +3171,7 @@ lié par un des accords d’association à Dublin et ne sont pas refoulés.
 
 a.
 
-79
-80
-81
-82
-
 le lieu où la personne a été appréhendée et la date;
-
-RS 235.1
-RS 235.1
-RS 235.1
-Introduit par l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008 (RO 2008 5405 art. 2
-let. a).
-
-43
-
-142.20
-
-Droit de cité. Etablissement. Séjour
 
 b.
 
@@ -3260,6 +3198,34 @@ lié par un des accords d’association à Dublin.
 4 Les données relevées conformément aux al. 2 et 3 sont communiquées à l’office en
 
 vue de leur transmission à l’unité centrale.
+80
+
+81
+
+82
+
+83
+
+Abrogé par le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, avec effet au
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+Nouvelle teneur selon le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+Abrogés par le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, avec effet au
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+Introduit par l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008 (RO 2008 5405 art. 2
+let. a).
+
+43
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 5 Les données transmises conformément à l’al. 2 sont enregistrées par l’unité centra-
 
 le dans la banque de données Eurodac et sont détruites automatiquement deux ans
@@ -3279,12 +3245,12 @@ c.
 a acquis la nationalité d’un Etat lié par un des accords d’association à
 Dublin.
 
-6 Les art. 102b à 102g LAsi83 sont applicables aux procédures définies aux al. 1 à 5.
+6 Les art. 102b à 102g LAsi84 sont applicables aux procédures définies aux al. 1 à 5.
 
 Chapitre 15 Voies de droit
 Art. 112
 
-…84
+…85
 
 1 La procédure des autorités fédérales est régie par les dispositions générales sur la
 
@@ -3292,27 +3258,7 @@ procédure fédérale.
 2 Les dispositions sur la suspension des délais ne sont pas applicables aux procédu-
 
 res prévues aux art. 65 et 76, al. 1, let. b, ch. 5.
-Art. 113 et 114 85
-
-83
-84
-
-85
-
-44
-
-RS 142.31
-Abrogé par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes
-législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599; FF 2006 7351).
-Abrogés par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation
-d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599;
-FF 2006 7351).
-
-142.20
-
-Etrangers – LF
+Art. 113 et 114 86
 
 Chapitre 16 Dispositions pénales et sanctions administratives
 Art. 115
@@ -3323,6 +3269,14 @@ autorisation
 1 Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire
 
 quiconque:
+
+84
+85
+
+86
+
+44
+
 a.
 
 contrevient aux dispositions sur l’entrée en Suisse (art. 5);
@@ -3335,6 +3289,19 @@ séjour non soumis à autorisation ou du séjour autorisé;
 c.
 
 exerce une activité lucrative sans autorisation;
+
+RS 142.31
+Abrogé par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes
+législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599; FF 2006 7351).
+Abrogés par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation
+d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
+Tribunal administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599;
+FF 2006 7351).
+
+142.20
+
+Etrangers. LF
 
 d.
 
@@ -3377,21 +3344,12 @@ le pays applicables dans cet Etat.
 2 Dans les cas de peu de gravité, la peine peut consister en une simple amende.
 3 La peine encourue est une peine privative de liberté de cinq ans au plus additionnée
 
-d’une peine pécuniaire ou une peine pécuniaire si:86
+d’une peine pécuniaire ou une peine pécuniaire si:87
 a.
-
-86
 
 l’auteur agit pour se procurer ou procurer à un tiers un enrichissement illégitime;
 
-RO 2009 3541
-
-45
-
-142.20
 b.
-
-Droit de cité. Etablissement. Séjour
 
 l’auteur agit dans le cadre d’un groupe ou d’une association de personnes,
 formé dans le but de commettre de tels actes de manière suivie.
@@ -3408,6 +3366,17 @@ d’une peine privative de liberté d’un an au plus ou d’une peine pécuniai
 cas graves, la peine sera une peine privative de liberté de trois ans au plus ou une
 peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est
 également prononcée.
+
+87
+
+RO 2009 3541
+
+45
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 2 Quiconque, ayant fait l’objet d’une condamnation exécutoire en vertu de l’al. 1,
 
 contrevient de nouveau, dans les cinq années suivantes, à l’al. 1, est puni d’une peine
@@ -3430,7 +3399,7 @@ facilite ou le rend possible, est puni d’une peine privative de liberté de tr
 plus ou d’une peine pécuniaire.
 3 La peine encourue est une peine privative de liberté de cinq ans au plus additionnée
 
-d’une peine pécuniaire ou une peine pécuniaire si: 87
+d’une peine pécuniaire ou une peine pécuniaire si: 88
 a.
 
 l’auteur agit pour se procurer ou procurer à un tiers un enrichissement illégitime;
@@ -3452,16 +3421,6 @@ liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Le juge peut renoncer à poursuivre l’étranger, à le renvoyer devant le tribunal ou à
 
 lui infliger une peine:
-87
-
-46
-
-RO 2009 3541
-
-142.20
-
-Etrangers – LF
-
 a.
 
 si le renvoi ou l’expulsion peut être exécuté immédiatement;
@@ -3477,6 +3436,10 @@ Autres infractions
 
 1 Est puni d’une amende quiconque, intentionnellement ou par négligence:
 
+88
+
+46
+
 a.
 
 contrevient à l’obligation de déclarer son arrivée ou son départ (art. 10 à 16);
@@ -3485,6 +3448,12 @@ b.
 
 change d’emploi ou passe d’une activité lucrative salariée à une activité
 lucrative indépendante sans être titulaire de l’autorisation requise (art. 38);
+
+RO 2009 3541
+
+142.20
+
+Etrangers. LF
 
 c.
 
@@ -3503,7 +3472,7 @@ ne collabore pas à l’obtention de documents de voyage (art. 90, al. 1, let. c
 2 Le Conseil fédéral peut prévoir une amende de 5000 francs au plus pour les infrac-
 
 tions aux dispositions d’exécution de la présente loi.
-Art. 120a88
+Art. 120a89
 
 Violation du devoir de diligence des entreprises de transport
 
@@ -3529,7 +3498,7 @@ l’entreprise de transport a été contrainte de transporter une personne;
 d.
 
 l’entrée en Suisse de la personne transportée a été autorisée conformément à
-l’art. 22 LAsi89;
+l’art. 22 LAsi90;
 
 e.
 
@@ -3543,21 +3512,7 @@ couverts.
 4 S’il existe un accord de collaboration au sens de l’art. 92, al. 3, il en est tenu comp-
 
 te pour fixer le montant de l’amende.
-88
-
-89
-
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
-mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-RS 142.31
-
-47
-
-142.20
-Art. 120b90
-
-Droit de cité. Etablissement. Séjour
+Art. 120b91
 
 Violation de l’obligation des entreprises de transport aérien
 de communiquer des données personnelles
@@ -3568,6 +3523,26 @@ prévue à l’art. 104 est punie d’une amende d’un million de francs au plu
 2 Il y a violation de l’obligation de communiquer lorsque les données prévues à
 
 l’art. 104, al. 2, n’ont pas été transmises à temps, ou sont incomplètes ou fausses.
+
+89
+
+90
+91
+
+Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+RS 142.31
+Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+
+47
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 3 L’entreprise de transport aérien agit intentionnellement lorsqu’elle ne prend pas
 
 toutes les mesures d’organisation raisonnables et nécessaires pour empêcher une
@@ -3575,20 +3550,20 @@ violation de l’obligation d’annonce.
 4 S’il existe un accord de collaboration au sens de l’art. 92, al. 3, il en est tenu comp-
 
 te pour fixer le montant de l’amende.
-Art. 120c91
+Art. 120c92
 
 Dispositions communes relatives aux sanctions prises à l’encontre
 des entreprises de transport
 
 1 La violation du devoir de diligence (art. 120a) ou de l’obligation d’annonce
 (art. 120b) est également poursuivie si elle est commise à l’étranger. L’art. 6, al. 3
-et 4, du code pénal92 est applicable par analogie.
+et 4, du code pénal93 est applicable par analogie.
 2 La représentation de l’entreprise de transport est régie par l’art. 102a du code
 
 pénal.
 3 La poursuite pénale se prescrit par sept ans, la peine par cinq ans.
 
-Art. 120d93
+Art. 120d94
 
 Poursuite pénale
 
@@ -3600,36 +3575,8 @@ engagées.
 2 L’office est compétent, en première instance, pour la poursuite et le jugement des
 
 infractions prévues aux art. 120a et 120b. La loi fédérale du 22 mars 1974 sur le
-droit pénal administratif94 est applicable sauf dispositions contraires de la présente
+droit pénal administratif95 est applicable sauf dispositions contraires de la présente
 loi.
-
-90
-
-91
-
-92
-93
-
-94
-
-48
-
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
-mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
-mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-RS 311.0
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
-mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-RS 313.0
-
-142.20
-
-Etrangers – LF
-
 Art. 121
 
 Confiscation et saisie de documents de voyage
@@ -3644,6 +3591,28 @@ Sanctions administratives et prise en charge des frais
 
 peut rejeter entièrement ou partiellement ses demandes d’admission de travailleurs
 étrangers, à moins que ceux-ci aient un droit à l’autorisation.
+92
+
+93
+94
+
+95
+
+48
+
+Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+RS 311.0
+Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+RS 313.0
+
+142.20
+
+Etrangers. LF
+
 2 L’autorité compétente peut menacer les contrevenants de ces sanctions.
 3 Les frais non couverts occasionnés à la collectivité publique par la subsistance du
 
@@ -3677,13 +3646,7 @@ Art. 125
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-
-49
-
-142.20
 Art. 126
-
-Droit de cité. Etablissement. Séjour
 
 Dispositions transitoires
 
@@ -3701,18 +3664,25 @@ avant son entrée en vigueur lorsqu’elles sont plus favorables à leur auteur.
 5 L’art. 107 ne s’applique qu’aux accords de réadmission et de transit conclus après
 
 le 1er mars 1999.
+
+49
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 6 A l’entrée en vigueur de la loi fédérale du 20 juin 2003 sur le système d’informa-
 
-tion commun aux domaines des étrangers et de l’asile95, les art. 108 et 109 sont
+tion commun aux domaines des étrangers et de l’asile96, les art. 108 et 109 sont
 abrogés.
-Art. 126a96
+Art. 126a97
 
-Dispositions transitoires relatives à la modification de la LAsi97
+Dispositions transitoires relatives à la modification de la LAsi98
 du 16 décembre 2005
 
 1 Si une raison de procéder à un décompte intermédiaire ou au décompte final en
 
-vertu de l’art. 87 LAsi dans sa version du 26 juin 199898 apparaît avant l’entrée en
+vertu de l’art. 87 LAsi dans sa version du 26 juin 199899 apparaît avant l’entrée en
 vigueur de la modification du 16 décembre 2005 de la loi sur l’asile, le décompte
 intermédiaire ou final et la liquidation du compte seront effectués selon l’ancien
 droit.
@@ -3733,24 +3703,6 @@ pendantes au moment de l’entrée en vigueur de la modification du 16 décembre
 vigueur de la modification du 16 décembre 2005 LAsi et de la présente loi seront
 soumises au nouveau droit. Toute admission provisoire prononcée en vertu de
 l’art. 44, al. 3, LAsi restera valable.
-
-95
-96
-97
-98
-
-50
-
-RS 142.51
-Introduit par le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359).
-RS 142.31
-RO 1999 2262
-
-142.20
-
-Etrangers – LF
-
 5 La Confédération verse aux cantons un forfait au sens des art. 88, al. 1 et 2, et 89
 
 LAsi pour chaque personne admise à titre provisoire avant l’entrée en vigueur de la
@@ -3763,8 +3715,27 @@ professionnelle. Le Conseil fédéral en fixe le montant.
 6 Les procédures pendantes en vertu de l’art. 20, al. 1, let. b, de la loi fédérale du
 
 26 mars 1931 sur le séjour et l’établissement des étrangers (LSEE) dans sa version
-du 19 décembre 200399 au moment de l’entrée en vigueur de la modification du
+du 19 décembre 2003100 au moment de l’entrée en vigueur de la modification du
 16 décembre 2005 LAsi sont soumises au droit applicable jusque-là.
+
+96
+97
+
+RS 142.51
+Introduit par le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+98
+RS 142.31
+99
+RO 1999 2262
+100 RO 2004 1633
+
+50
+
+142.20
+
+Etrangers. LF
+
 7 La Confédération verse aux cantons une indemnité unique de 15 000 francs pour
 
 chaque personne dont la protection provisoire est levée par une décision exécutoire
@@ -3776,7 +3747,7 @@ Coordination avec les accords d’association à Schengen
 
 A l’entrée en vigueur des accords d’association à Schengen, les articles suivants de
 la présente loi sont modifiés comme suit:
-…100
+…101
 Art. 128
 
 Référendum et entrée en vigueur
@@ -3784,15 +3755,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:101 1er janvier 2008
-Les art. 92 à 95 et 127: 12 décembre 2008102
+Date de l’entrée en vigueur:102 1er janvier 2008
+Les art. 92 à 95 et 127: 12 décembre 2008103
 
-99
-100
 101
 102
+103
 
-RO 2004 1633
 Les modifications peuvent être consultées au RO 2007 5437.
 ACF du 24 oct. 2007
 Art. 2 let. a de l’O du 26 nov. 2008 (RO 2008 5405)
@@ -3803,32 +3772,32 @@ Art. 2 let. a de l’O du 26 nov. 2008 (RO 2008 5405)
 
 Droit de cité. Etablissement. Séjour
 
-Annexe 1103
+Annexe 1104
 (art. 2, al. 4, et 64a, al. 4)
 
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-103
-
 104
+
 105
 106
 107
 108
+109
 
 52
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)104;
+Schengen (AAS)105;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs105;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs106;
 
 c.
 
@@ -3836,13 +3805,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège106;
+d’asile introduite en Suisse, en Islande ou en Norvège107;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne107;
+instituant la Communauté européenne108;
 
 e.
 
@@ -3851,7 +3820,7 @@ européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhés
 de la Principauté du Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
 Confédération suisse à la mise en œuvre, à l’application et au développement
-de l’acquis de Schengen108.
+de l’acquis de Schengen109.
 
 Introduite par le ch. III al. 1 de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur
@@ -3862,24 +3831,24 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311; pas encore en vigueur
 
-Etrangers – LF
+Etrangers. LF
 
 142.20
 
 2. Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-109
 110
 111
 112
+113
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)109;
+Etat membre ou en Suisse (AAD)110;
 
 b.
 
@@ -3887,21 +3856,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège110;
+d’asile introduite en Suisse, en Islande ou en Norvège111;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse111;
+présentée dans un Etat membre ou en Suisse112;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse112.
+Membre ou en Suisse113.
 
 RS 0.142.392.68
 RS 0.362.32
@@ -3914,19 +3883,19 @@ RS 0.142.395.141; pas encore en vigueur
 
 Droit de cité. Etablissement. Séjour
 
-Annexe 2113
+Annexe 2114
 (art. 125)
 
 Abrogation et modification du droit en vigueur
 I
-La loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers114 est
+La loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers115 est
 abrogée.
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…115
+…116
 
-113
 114
+115
 
 Anciennement annexe.
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
@@ -3934,6 +3903,6 @@ Anciennement annexe.
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1]
-115 Les modifications peuvent être consultées au RO 2007 5437
+116 Les modifications peuvent être consultées au RO 2007 5437
 
 54
