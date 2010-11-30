@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175633/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/175634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -61,8 +61,8 @@ de moins de 14 ans qui l’accompagnent.
 de l'année suivante.(2)
 6 La restitution peut s’effectuer par envoi postal.
 Art. 7 Délivrance des permis
-1 Les permis journaliers pour la pêche dans le lac Léman et la pêche en rivières sont délivrés par les postes de gendarmerie du canton, ainsi que par les marchands d’articles de pêche
-et par les loueurs de bateaux agréés par le département.
+1 Les permis journaliers pour la pêche dans le lac Léman et la pêche en rivières sont délivrés par le service, ainsi que par les marchands d'articles de pêche et par les loueurs de
+bateaux agréés par le département.(8)
 2 Pour l’obtention de tous les autres permis, une requête sur formule officielle doit être adressée au service.
 3 Les permis ne sont délivrés que si toutes les conditions préalables fixées par la législation fédérale et cantonale sont remplies. (6)
 4 Les titulaires de permis sont tenus de se procurer la législation et les documents officiels qui concernent l’exercice de la pêche.
@@ -402,8 +402,10 @@ R d’application de la loi sur la pêche
 05.03.2009
 
 18.05.2010
+01.12.2010
 
 18.05.2010
+01.12.2010
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -419,3 +421,4 @@ a. : 23/1a 7°
 n.t. : 7/3, 13/1, 18/c, 19/1 phr. 2, 19/2 phr. 2;
 a. : 23/1e (d. : 23/1f >> 23/1e)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+8. n.t. : 7/1
