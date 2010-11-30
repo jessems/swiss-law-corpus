@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "836.1"
 title: "Loi portant introduction à la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47440/fr"
+version: "2010-12-01"
+source: "https://www.lexfind.ch/tolv/47442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8910"
 format: "pdf"
 ---
@@ -339,7 +339,7 @@ familiales.
 2
 
 La commission consultative est composée de sept membres nommés par le
-Gouvernement pour une période de quatre ans.
+Gouvernement pour la législature.10)
 3
 
 Les employeurs, comprenant des représentants des caisses de
@@ -415,24 +415,27 @@ Le président : François-Xavier Boillat
 Le secrétaire : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RS 836.2
 RS 831.10
+3)
 RSJU 831.10
+4)
 RSJU 831.101
+5)
 RSJU 651
+6)
 RSJU 413.12
+7)
 RS 311.0
+8)
 Texte inséré dans ladite loi
+9)
 Pour l'article 7 : 1er août 2008
 Pour les autres articles : 1er janvier 2009
+10)
+Nouvelle teneur selon le ch. XXIII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+2)
 
 8
