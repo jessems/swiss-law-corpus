@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.03"
 title: "Règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève"
 lang: "fr"
-version: "2010-07-08"
-source: "https://www.lexfind.ch/tolv/171790/fr"
+version: "2010-12-02"
+source: "https://www.lexfind.ch/tolv/171792/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31071"
 format: "pdf"
 ---
@@ -69,12 +69,31 @@ Art. 9 Pouvoir provisionnel
 1 Le président exerce en cas d’urgence ou de nécessité le pouvoir provisionnel qui lui est conféré par la Constitution, s’il n’est pas possible de tenir une séance extraordinaire du
 Conseil d’Etat.
 2 Il en réfère au Conseil d’Etat lors de sa plus proche séance.
+3 Lorsque l’objet pris par pouvoir provisionnel est soumis au Conseil d’Etat par le département dont le président du Conseil d’Etat a par ailleurs la charge, le pouvoir provisionnel est
+adopté par le vice-président, sur proposition du président. (2)
+4 En cas d’absence du président, le vice-président ne peut faire usage du pouvoir provisionnel que pour les objets normalement soumis au Conseil d’Etat par un autre département que
+celui dont il a lui-même la charge. (2)
+Art. 9A (2) Cas d’application
+1 Sont notamment susceptibles au vu de leur nature de faire l’objet d’un pouvoir provisionnel au sens de l’article 9, alinéa 1, les décisions du Conseil d’Etat suivantes :
+a) l’arrêté de constatation des résultats d’une votation ou d’une élection, tant sur le plan fédéral que cantonal ou communal;
+b) l’arrêté de publication, de promulgation ou d’entrée en vigueur d’une loi cantonale;
+c) la communication écrite d’ordre protocolaire destinée à être reçue dans les plus brefs délais par son destinataire;
+d) la déclaration relative à l’exercice du droit de préemption du Conseil d’Etat.
+2 Ne sont en revanche pas susceptibles de faire l’objet d’un pouvoir provisionnel, en dépit de la réalisation de la condition de l’urgence ou de la nécessité prévue à l’article 9, alinéa 1,
+les décisions du Conseil d’Etat suivantes :
+a) l’arrêté de validation d’une opération électorale;
+b) l’arrêté de fixation d’une opération électorale;
+c) l’arrêté d’annulation d’une opération électorale;
+d) l’arrêté statuant sur un recours adressé au Conseil d’Etat en sa qualité de juridiction administrative;
+e) la prise d’un extrait de procès-verbal;
+f) l’adoption d’un règlement ou d’un projet de loi.
 Art. 10 Communication gouvernementale
 1 Le président veille à la cohérence de la politique de communication du Conseil d’Etat.
 2 Il exprime l’avis du conseil sur les affaires de grande importance, préside les points presse et les conférences de presse du Conseil d’Etat.
 Art. 11 Surveillance de la Chancellerie d’Etat
 Le président exerce la surveillance sur la chancellerie d’Etat.
 Art. 12 Surveillance de l’administration cantonale
+
 Le président veille à ce que le Conseil d’Etat organise et exerce efficacement la surveillance de l’administration cantonale.
 Art. 13 Signature
 Le président signe avec le chancelier les expéditions faites au nom du Conseil d’Etat, soit les lettres du Conseil d’Etat et les communications destinées au Grand Conseil, tels les
@@ -91,7 +110,6 @@ Le chancelier d’Etat est nommé par le Conseil d’Etat lors de sa séance d�
 Art. 17 Serment
 A son entrée en fonctions, le chancelier d’Etat prête au Conseil d’Etat le serment suivant :
 Je jure ou je promets solennellement :
-
 d’être fidèle à la République et canton de Genève ;
 de remplir avec dévouement les devoirs des fonctions auxquelles je suis appelé ;
 de me conformer scrupuleusement à ce qu’exigent les lois et règlements qui les concernent ;
@@ -161,6 +179,7 @@ Art. 24 Direction des débats
 3 Il cherche à concilier les points de vue.
 Art. 25 Ordre de parole
 1 Les membres du conseil s’expriment dans l’ordre de la parole demandée et donnée par le président.
+
 2 En tous temps, le président peut procéder à un tour de table.
 Art. 26 Procédure de vote
 1 En règle générale, le conseil statue par consensus.
@@ -176,7 +195,6 @@ Art. 28 Procès-verbal
 1 Le chancelier d’Etat rédige le procès-verbal des séances du Conseil d’Etat.
 2 Ce procès-verbal doit contenir :
 a) les noms des conseillers d’Etat présents;
-
 b) l’énoncé de tous les objets introduits;
 c) l’énoncé de toutes les décisions prises, le résultat de tous les votes et, cas échéant, l’opposition formalisée d’un membre du conseil à l’égard d’une décision prise.
 3 Il ne contient d’autres développements qu’en vertu d’une décision spéciale.
@@ -248,8 +266,11 @@ Entrée en vigueur
 30.08.2005
 
 30.06.2010
+24.11.2010
 
 08.07.2010
+02.12.2010
 
-Modification :
+Modifications :
 1. n.t. : 22
+2. n. : 9/3, 9/4, 9A
