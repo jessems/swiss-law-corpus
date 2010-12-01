@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2010-06-09"
-source: "https://www.lexfind.ch/tolv/179740/fr"
+version: "2010-12-02"
+source: "https://www.lexfind.ch/tolv/179742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Art. 4 Département de la sécurité, de la police et de l’environnement
 Dépendent du département de la sécurité, de la police et de l’environnement :
 a) la commission consultative de l'intégration;
 b) la commission consultative sur les relations avec la Genève internationale;
-c) la commission consultative de l'égalité des droits entre homme et femme;
+c) la commission consultative de l'égalité entre homme et femme;
 d) la commission consultative de la solidarité internationale;
 e) la commission de préavis en matière de médiation civile et pénale;
 f) la commission de surveillance des notaires;
@@ -121,19 +121,18 @@ g) la commission cantonale de nomenclature;
 h) la commission consultative pour la gestion du Rhône et de l’Arve;
 i) la commission technique des arbres;
 j) la commission consultative sur le ramonage et les contrôles spécifiques;
-k) la commission d'experts prévue par la loi d'application de la loi fédérale sur le droit foncier rural;
-l) la commission foncière agricole;
-m) la commission d'affermage agricole;
-n) la commission d'attribution du fonds de promotion agricole;
-o) la commission d'attribution du fonds de compensation agricole;
-p) la commission de dégustation chargée de procéder à la contre-expertise;
-q) la commission interprofessionnelle des vins de Genève;
-r) la commission consultative d'experts du cadastre viticole;
-s) la commission de dégustation des AOC;
-t) la commission constitutionnelle prévue par l'article 178A de la constitution de la République et canton de Genève;
-u) la commission de la pêche;
-v) la commission consultative en vertu de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique;
-w) la commission consultative de la diversité biologique.
+k) la commission foncière agricole; (3)
+l) la commission d'affermage agricole; (3)
+m) la commission d'attribution du fonds de promotion agricole; (3)
+n) la commission d'attribution du fonds de compensation agricole; (3)
+o) la commission de dégustation chargée de procéder à la contre-expertise; (3)
+p) la commission interprofessionnelle des vins de Genève; (3)
+q) la commission consultative d'experts du cadastre viticole; (3)
+r) la commission de dégustation des AOC; (3)
+s) la commission constitutionnelle prévue par l'article 178A de la constitution de la République et canton de Genève; (3)
+t) la commission de la pêche; (3)
+u) la commission consultative en vertu de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique; (3)
+v) la commission consultative de la diversité biologique. (3)
 Art. 7 Département de la solidarité et de l’emploi
 Dépendent du département de la solidarité et de l’emploi :
 a) le conseil de surveillance du marché de l'emploi;
@@ -201,9 +200,9 @@ a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
 d) représente, cas échéant, la commission.
+
 Art. 16 Secrétariat
 Le département auquel la commission est rattachée pourvoit aux besoins en matière de secrétariat.
-
 Art. 17 Délégation de tâches
 La commission peut désigner des rapporteurs pour l'instruction de questions particulières et entendre des experts lorsque c’est nécessaire.
 Art. 18 Dates des séances et convocation
@@ -244,8 +243,11 @@ c) chambre des architectes et des ingénieurs.
 4 En dérogation à l’alinéa 2, les membres des commissions suivantes sont rémunérés à raison de 125 F par heure :
 a) commission d'examens des avocats;
 b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions.
-5 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.
+5 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétaire-juriste en application de l’article 2, alinéa 2, du règlement d’exécution de la
+loi d’application de la loi fédérale sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que rédaction d’un jugement, d’une décision,
+d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.(3)
+6 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
+est rattachée.(3)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
@@ -278,6 +280,7 @@ Art. 31 Conseil d’Etat
 leur réception.
 Art. 32 Chancellerie d’Etat et départements
 1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
+
 2 A cet effet, la chancellerie d’Etat gère une base de données contenant :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
 b) les nom, prénom, sexe, date de naissance, qualités et adresse des membres;
@@ -285,7 +288,6 @@ c) la qualité de président, de membre titulaire ou de suppléant de chaque mem
 d) la base constitutionnelle, légale ou règlementaire, sur laquelle la commission se fonde.
 3 Les données suivantes sont publiques :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
-
 b) les nom, prénom, sexe, année de naissance, qualités et lieu de domicile des membres;
 c) la qualité de président, de membre titulaire ou de suppléant de chaque membre;
 d) la base constitutionnelle, légale ou règlementaire, sur laquelle la commission se fonde.
@@ -317,10 +319,14 @@ Entrée en vigueur
 
 19.05.2010
 09.06.2010
+24.11.2010
 
 01.06.2010
 09.06.2010
+02.12.2010
 
 Modifications :
 1. n. : 7/k
 2. n.t. : 3/c
+3. n. : (d. : 24/5 >> 24/6) 24/5;
+a. : 6/k (d. : 6/l-w >> 6/k-v)
