@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/174211/fr"
+version: "2010-12-07"
+source: "https://www.lexfind.ch/tolv/174212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31309"
 format: "pdf"
 ---
@@ -209,11 +209,14 @@ Art. 26(3) Soustraction d’impôt
 2 En règle générale, l’amende est fixée au montant de l’impôt soustrait. Si la faute est légère, l’amende peut être réduite jusqu’au tiers de ce montant; si la faute est grave, elle peut au
 plus être triplée.
 Art. 27(4) Détournement de l’impôt à la source
-Celui qui, tenu de percevoir l’impôt à la source, détourne à son profit ou à celui d’un tiers les montants perçus sera puni d'une peine privative de liberté de trois ans au plus ou d'une
-peine pécuniaire.
+Celui qui, tenu de percevoir l’impôt à la source, détourne à son profit ou à celui d’un tiers les montants perçus sera puni d'une peine privative de liberté de 3 ans au plus ou d'une peine
+pécuniaire.
 Art. 27A(5) Droit subsidiaire
-Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes
+1 Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes
 physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie.
+2 Tel est notamment le cas des articles 69, alinéa 3, 71, alinéa 3, et 74A (dénonciation spontanée non punissable) de la loi de procédure fiscale, du 4 octobre 2001. En cas de
+dénonciation spontanée non punissable d’un détournement de l’impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de
+détourner des impôts à la source.(7)
 
 Chapitre V Dispositions finales et transitoires
 Art. 28 Règlement d’exécution
@@ -251,6 +254,10 @@ Entrée en vigueur
 01.01.2009
 01.01.2010
 
+23.09.2010
+
+07.12.2010
+
 Modifications :
 1. n. : 27/2
 2. n.t. : 10/3, 11/3
@@ -259,3 +266,4 @@ Modifications :
 5. n. : 18A, 21A, 21B, 21C, 21D; n.t. : 27A
 6. n. : 1/1 phr. 2, 4/3, 7 phr. 2;
 n.t. : 10/3, 11/3
+7. n. :27A/2
