@@ -4,8 +4,8 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Verfassung des Kantons Aargau, vom 25. Juni 1980"
 lang: "de"
-version: "2009-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20090528/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20090528-de-pdf-a.pdf"
+version: "2010-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20101208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20101208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Aargau
 
 131.227
 
-vom 25. Juni 1980 (Stand am 28. Mai 2009)
+vom 25. Juni 1980 (Stand am 8. Dezember 2010)
 
 Das Aargauer Volk
 in der Absicht
@@ -1139,21 +1139,47 @@ Die Mitglieder von Behörden und die Beamten werden vor Amtsantritt auf Verfassu
 
 Verantwortlichkeiten
 
-1 Der Kanton und die Gemeinden haften für den Schaden, den ihre Behörden oder
+1 Der Kanton und die Gemeinden haften für den Schaden, den ihre Behörden, Beam-
 
-Beamten in Ausübung der amtlichen Tätigkeit widerrechtlich verursachen.
-2 Sie haften auch für Schäden, die ihre Behörden oder Beamten rechtmässig verur-
+ten und übrigen Mitarbeitenden in Ausübung der amtlichen Tätigkeit Dritten widerrechtlich verursachen. Sie haften auch für rechtmässig verursachte Schäden, wenn
+Einzelne davon schwer betroffen sind und ihnen nicht zugemutet werden kann, den
+Schaden selbst zu tragen. Das Gesetz kann Ausnahmen vorsehen und regelt die
+Geltendmachung des Haftungsanspruchs.21
+2 Organisationen
 
-sacht haben, wenn Einzelne davon schwer betroffen sind und ihnen nicht zugemutet
-werden kann, den Schaden selbst zu tragen.
-3 Das Gesetz regelt die Verantwortlichkeiten der Mitglieder von Behörden und Be-
+und Personen, die übertragene öffentliche Aufgaben erfüllen,
+haften für den von ihnen widerrechtlich verursachten Schaden mit ihrem Vermögen;
+reicht dieses zur Deckung des Schadens nicht aus, haftet das auftraggebende Gemeinwesen für den Ausfall. Das Gesetz kann Ausnahmen vorsehen und regelt die
+Geltendmachung des Haftungsanspruchs.22
 
-amten gegenüber dem Kanton und den Gemeinden.
+3 Das Gesetz regelt den Rückgriff von Kanton und Gemeinden auf die Person, die
+
+den Schaden gemäss Absatz 1 und 2 verursacht hat.23
 4 Für Äusserungen im Grossen Rat und in seinen Kommissionen sind die Mitglieder
 
 des Grossen Rates rechtlich nicht verantwortlich. Der Grosse Rat ist jedoch befugt,
 hinsichtlich einer Äusserung die Straffreiheit aufzuheben, wenn diese offensichtlich
 missbraucht wird.
+
+20
+21
+22
+23
+
+Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
+vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 9, 2007 7663).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1, 2010 4901).
+
+17
+
+131.227
+
+Kantonsverfassungen
 
 B. Der Grosse Rat
 § 76
@@ -1163,34 +1189,19 @@ B. Der Grosse Rat
 1 Der Grosse Rat ist die gesetzgebende und die oberste aufsichtsführende Behörde
 
 des Kantons.
-2 Er besteht aus hundertvierzig Mitgliedern.21
+2 Er besteht aus hundertvierzig Mitgliedern.24
 
 § 77
 
 2. Wahl
 
 1 Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
-
-20
-21
-
-Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
-vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 9, 2007 7663).
-Angenommen in der Volksabstimmung vom 18. Mai 2003. Gewährleistungsbeschluss
-vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 5, 2003 8087).
-
-17
-
-131.227
-
-Kantonsverfassungen
-
 2 Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen Gruppie-
 
-rungen erfolgt entsprechend deren Wählerstärke im Kanton.22
+rungen erfolgt entsprechend deren Wählerstärke im Kanton.25
 3 Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise
 
-verteilt.23
+verteilt.26
 § 78
 
 3. Die Zuständigkeiten des Grossen Rates.
@@ -1199,7 +1210,7 @@ a) Rechtssetzung
 1 Der Grosse Rat erlässt in der Form des Gesetzes alle wichtigen Bestimmungen,
 
 insbesondere diejenigen, welche die Rechte und Pflichten der Bürger oder Grundzüge der Organisation des Kantons und der Gemeinden festlegen. Er regelt den Vollzug des Bundesrechts durch Gesetz, soweit das Bundesrecht, diese Verfassung oder
-Gesetze nichts anderes bestimmen.24
+Gesetze nichts anderes bestimmen.27
 2 Er kann für ausführende Bestimmungen Dekrete erlassen, soweit die Gesetze ihn
 
 dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner Volksabstimmung.
@@ -1207,25 +1218,11 @@ dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner Volksabstimmung.
 4 Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft ge-
 
 setzt werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die
-Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 Bst. b oder § 63 Abs. 1 Bst. a dieser Verfassung.25
+Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 Bst. b oder § 63 Abs. 1 Bst. a dieser Verfassung.28
 5 Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen vorsehen.
 
-Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit.26
-§ 7927
+Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit.29
 
-b) Planung
-
-1 Der
-
-Grosse Rat genehmigt die vom Gesetz bezeichneten Pläne der staatlichen
-Tätigkeiten.28
-
-2 Das Gesetz regelt die Bindung der Behörden, die Mitbeteiligung des Grossen Rates
-
-sowie das Verfahren.29
-
-22
-23
 24
 25
 26
@@ -1235,6 +1232,8 @@ sowie das Verfahren.29
 
 18
 
+Angenommen in der Volksabstimmung vom 18. Mai 2003. Gewährleistungsbeschluss
+vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 5, 2003 8087).
 Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
 vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 4, 2008 6053).
 Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
@@ -1243,12 +1242,6 @@ Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vo
 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
 Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
 Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
 
@@ -1256,6 +1249,18 @@ Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vo
 
 Aargau
 
+§ 7930
+
+b) Planung
+
+1 Der
+
+Grosse Rat genehmigt die vom Gesetz bezeichneten Pläne der staatlichen
+Tätigkeiten.31
+
+2 Das Gesetz regelt die Bindung der Behörden, die Mitbeteiligung des Grossen Rates
+
+sowie das Verfahren.32
 § 80
 
 c) Parlamentarische Oberaufsicht
@@ -1263,11 +1268,11 @@ c) Parlamentarische Oberaufsicht
 Der Grosse Rat übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
 § 81
 
-d) Budgetierung und Berichterstattung30
+d) Budgetierung und Berichterstattung33
 
 1 Der Grosse Rat setzt das Budget fest und genehmigt den Jahresbericht mit der
 
-Jahresrechnung.31
+Jahresrechnung.34
 2 Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue Ausgaben
 
 und die Aufnahme fremder Gelder.
@@ -1277,6 +1282,14 @@ e) Weitere Zuständigkeiten
 
 1 Der Grosse Rat
 
+30
+31
+32
+33
+34
+35
+36
+
 a.
 
 genehmigt die internationalen und interkantonalen Verträge, soweit nicht der
@@ -1285,7 +1298,7 @@ wird;
 
 b.
 
-übt die den Kantonen in der Bundesverfassung32 eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 9333);
+übt die den Kantonen in der Bundesverfassung35 eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 9336);
 
 c.
 
@@ -1299,6 +1312,27 @@ entscheidet Zuständigkeitskonflikte zwischen kantonalen Behörden;
 e.
 
 regelt die vom Kanton ausgerichteten Besoldungen, Pensionen, Ruhegehälter und allfällige Invaliden- und Hinterbliebenenrenten;
+
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+SR 101
+[BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
+heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
+(SR 101).
+
+19
+
+131.227
+
+Kantonsverfassungen
 
 f.
 
@@ -1320,34 +1354,10 @@ k.
 
 übt das Begnadigungsrecht aus;
 
-l.34 regelt durch Dekret das öffentliche Beschaffungswesen.
+l.37 regelt durch Dekret das öffentliche Beschaffungswesen.
 2 Weitere Zuständigkeiten können dem Grossen Rat durch Gesetz eingeräumt wer-
 
 den, sofern sie nicht rechtsetzender Natur sind.
-30
-31
-32
-33
-
-34
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-SR 101
-[BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
-heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
-(SR 101).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-19
-
-131.227
-
-Kantonsverfassungen
-
 3 Erfordern internationale oder interkantonale Verträge Verfassungsänderungen, sind
 
 diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
@@ -1356,7 +1366,7 @@ diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
 4. Verfahrensordnung.
 a) Konstituierung
 
-Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei Vizepräsidenten. Der Präsident und die beiden Vizepräsidenten werden jährlich neu gewählt.35
+Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei Vizepräsidenten. Der Präsident und die beiden Vizepräsidenten werden jährlich neu gewählt.38
 § 84
 
 b) Kommissionen und Fraktionen
@@ -1377,7 +1387,25 @@ c) Vorschlagsrecht
 
 Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben
 die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates, der
-Regierungsrat und das Leitungsorgan der Gerichte.36
+Regierungsrat und das Leitungsorgan der Gerichte.39
+
+37
+38
+39
+
+20
+
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+
+131.227
+
+Aargau
+
 § 86
 
 5. Organisationsrecht
@@ -1397,20 +1425,6 @@ C. Der Regierungsrat
 
 1 Der Regierungsrat ist die leitende und oberste vollziehende Behörde des Kantons.
 2 Er besteht aus fünf Mitgliedern.
-
-35
-36
-
-20
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-131.227
-
-Aargau
 
 § 88
 
@@ -1461,31 +1475,6 @@ dern Träger von öffentlichen Aufgaben.
 2 Er sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung und be-
 
 stimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
-3 Im Rahmen des Budgets der grossrätlichen Steuerungsbereiche setzt er die Budgets
-
-der ihm zugewiesenen Steuerungsbereiche fest.37
-4 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.38
-5 Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungs-
-
-oder Gesetzesrecht widersprechen.39
-§ 91
-
-c) Rechtssetzung
-
-1 Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsänderungen, Ge-
-
-setzen und Dekreten vor.
-
-37
-38
-39
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
 
 21
 
@@ -1493,6 +1482,20 @@ Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vo
 
 Kantonsverfassungen
 
+3 Im Rahmen des Budgets der grossrätlichen Steuerungsbereiche setzt er die Budgets
+
+der ihm zugewiesenen Steuerungsbereiche fest.40
+4 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.41
+5 Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungs-
+
+oder Gesetzesrecht widersprechen.42
+§ 91
+
+c) Rechtssetzung
+
+1 Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsänderungen, Ge-
+
+setzen und Dekreten vor.
 2 Er kann rechtsetzende Bestimmungen in der Form der Verordnung erlassen. Der
 
 Zweck und die Grundsätze der inhaltlichen Gestaltung der Verordnung müssen im
@@ -1506,7 +1509,7 @@ soweit das Bundesrecht den Inhalt des Ausführungsrechts im Sinne von Absatz 2 f
 b.
 
 in den übrigen Fällen, sofern zeitliche Dringlichkeit besteht; die Verordnungsbestimmungen verlieren spätestens zwei Jahre nach ihrem Inkrafttreten
-die Gültigkeit.40
+die Gültigkeit.43
 
 3 Er erlässt zu internationalen und interkantonalen Verträgen die notwendigen Ver-
 
@@ -1530,6 +1533,26 @@ Eine Wiederwahl für das nächstfolgende Jahr ist ausgeschlossen.
 3 Der Staatsschreiber leitet die Staatskanzlei, die dem Regierungsrat als allgemeine
 
 Stabsstelle dient.
+40
+41
+42
+43
+
+22
+
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
+12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
+
+131.227
+
+Aargau
+
 § 93
 
 5. Kantonale Verwaltung
@@ -1541,18 +1564,6 @@ lisierte Verwaltungseinheiten gebildet werden.
 3 Verwaltungsobliegenheiten des Kantons können selbständigen Anstalten, Gemein-
 
 den, interkantonalen und interkommunalen Organisationen oder gemischtwirtschaftlichen Unternehmen übertragen werden. Ausnahmsweise können auch privatrechtliche Organisationen mit der Erfüllung solcher Aufgaben betraut werden, sofern der Rechtsschutz der Bürger und die Aufsicht durch den Regierungsrat sichergestellt sind.
-
-40
-
-22
-
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-
-131.227
-
-Aargau
-
 § 94
 
 6. Organisations- und Anstaltsrecht
@@ -1576,16 +1587,30 @@ D. Die Gerichte
 kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 § 96
 
-2. Justizverwaltung und Leitung der Gerichte41
+2. Justizverwaltung und Leitung der Gerichte44
 
 1 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
 
 anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte
-und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden.42
+und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden.45
 2 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversamm-
 
 lung angehören.
+
+44
+45
+
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+
+23
+
+131.227
 § 97
+
+Kantonsverfassungen
 
 3. Gerichtsorganisation und Verfahrensrecht.
 a) Allgemeines
@@ -1600,25 +1625,10 @@ Gericht kann für mehrere Gerichtsbarkeiten eingesetzt werden.
 4 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
 
 Schiedsurteile können nach Massgabe des Gesetzes an staatliche Gerichte weitergezogen werden.
-
-41
-42
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-23
-
-131.227
-
-Kantonsverfassungen
-
 5 Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
 
 über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret
-festgelegt sein.43
+festgelegt sein.46
 § 98
 
 b) Zivilgerichte
@@ -1672,8 +1682,20 @@ gen, geringfügige Bussen auszufällen.
 3 Die Strafkompetenz für die vom Bundesrecht vorgesehenen Bussen des Steuer-
 
 strafrechts wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung kann
+
+46
+
+24
+
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+
+131.227
+
+Aargau
+
 durch das Gesetz den Steuerbehörden und den Verwaltungsgerichten zugewiesen
-werden.44
+werden.47
 § 100
 
 d) Verwaltungsgerichte
@@ -1695,20 +1717,10 @@ das Verwaltungsgericht.
 2 Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten
 
 entscheidet das Verwaltungsgericht.
+3 Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisati-
 
-43
-44
-
-24
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 18. April 1999. Gewährleistungsbeschluss
-vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 5 1107).
-
-131.227
-
-Aargau
+onen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet das
+Verwaltungsgericht. Das Gesetz kann Ausnahmen vorsehen.48
 
 E. Ombudsmann
 § 101
@@ -1737,6 +1749,20 @@ burg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
 können durch Gesetz vorgenommen werden. Die betroffenen
 Gemeinden sind vorgängig anzuhören.
 
+47
+48
+
+Angenommen in der Volksabstimmung vom 18. April 1999. Gewährleistungsbeschluss
+vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 5 1107).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1 2010 4901).
+
+25
+
+131.227
+
+Kantonsverfassungen
+
 B. Die Gemeinden
 § 104
 
@@ -1762,13 +1788,7 @@ und die Genehmigung des Grossen Rates erforderlich.
 2 In einer Einwohnergemeinde gibt es nur eine einzige Ortsbürgergemeinde. Orts-
 
 bürgergemeinden können sich mit den entsprechenden Einwohnergemeinden vereinigen, wenn beide Gemeinden es beschliessen.
-
-25
-
-131.227
 § 106
-
-Kantonsverfassungen
 
 Selbständigkeit
 
@@ -1791,15 +1811,29 @@ und der Gemeindeammann.
 einer Gemeindeordnung fest.
 § 108
 
-Zusammenarbeit der Gemeinden; Zusammenschlüsse45
+Zusammenarbeit der Gemeinden; Zusammenschlüsse49
 
 1 Der Kanton fördert und regelt die Zusammenarbeit unter den Gemeinden. Er kann
 
-Gemeindezusammenschlüsse unterstützen.46
+Gemeindezusammenschlüsse unterstützen.50
 2 Mehrere Gemeinden können sich zur Erfüllung bestimmter Aufgaben zu Gemein-
 
 deverbänden zusammenschliessen. Die Organisation wird in Satzungen getroffen,
 die der Genehmigung des Regierungsrates unterliegen.
+49
+50
+
+26
+
+Angenommen in der Volksabstimmung vom 30. Nov. 2003. Gewährleistungsbeschluss
+vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Angenommen in der Volksabstimmung vom 30. Nov. 2003. Gewährleistungsbeschluss
+vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+
+131.227
+
+Aargau
+
 3 Durch Gesetz können die Gemeinden verpflichtet werden, Gemeindeverbände zu
 
 bilden oder einem Gemeindeverband beizutreten.
@@ -1826,20 +1860,6 @@ Anwendung kommen.
 
 Möglichkeit, die Zugehörigkeit ihrer Mitglieder in staatlichen Registern eintragen zu
 lassen.
-45
-46
-
-26
-
-Angenommen in der Volksabstimmung vom 30. Nov. 2003. Gewährleistungsbeschluss
-vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 30. Nov. 2003. Gewährleistungsbeschluss
-vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-131.227
-
-Aargau
-
 § 110
 
 Selbständigkeit der Landeskirchen
@@ -1874,7 +1894,13 @@ aus Kirchgemeinden zusammen.
 
 eigener Rechtspersönlichkeit. Jede Kirchgemeinde wählt eine Kirchenpflege als
 vollziehendes Organ ihre Abgeordneten in die Synode und ihre Pfarrer.
+
+27
+
+131.227
 § 113
+
+Kantonsverfassungen
 
 Finanzwesen
 
@@ -1901,13 +1927,6 @@ Rechtsschutz
 1 Die Landeskirchen sind für einen genügenden Rechtsschutz der Konfessionsange-
 
 hörigen und der Kirchgemeinden besorgt.
-
-27
-
-131.227
-
-Kantonsverfassungen
-
 2 Letztinstanzliche Entscheide der landeskirchlichen Behörden sind nach Massgabe
 
 der Gesetzgebung an staatliche Organe weiterziehbar. Diesen steht die Kontrolle
@@ -1935,6 +1954,13 @@ nanzplanung, die mit der Finanzplanung des Bundes in Einklang zu halten ist.
 3 Die Aufgaben und Ausgaben sind laufend auf ihre Notwendigkeit und Zweckmäs-
 
 sigkeit sowie auf ihre finanziellen Auswirkungen und ihre Tragbarkeit hin zu überprüfen.
+
+28
+
+131.227
+
+Aargau
+
 § 117
 
 Gesetzliche Grundlagen
@@ -1971,13 +1997,6 @@ die Aufnahme von Darlehen und Anleihen.
 2 Gemeindeverbände bestreiten ihre Ausgaben aus Leistungen der Mitglieder sowie
 
 aus Gebühren und Beiträgen.
-
-28
-
-131.227
-
-Aargau
-
 § 119
 
 Gestaltung der Steuern
@@ -2011,7 +2030,12 @@ Neunter Abschnitt: Die Revision der Verfassung
 1. Freie Revisionsmöglichkeit
 
 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+29
+
+131.227
 § 122
+
+Kantonsverfassungen
 
 2. Teilrevisionen
 
@@ -2038,12 +2062,7 @@ a) Einleitung einer Totalrevision
 ses des Grossen Rates vorweg, ob eine Totalrevision der Verfassung einzuleiten ist.
 2 Die Totalrevision ist durch einen Verfassungsrat vorzunehmen.
 
-29
-
-131.227
 § 124
-
-Kantonsverfassungen
 
 b) Ausarbeitung durch den Verfassungsrat
 
@@ -2066,16 +2085,32 @@ Inkrafttreten
 
 1 Diese Verfassung tritt auf den 1. Januar des der Gewährleistung durch die Bundes-
 
-versammlung47 folgenden Jahres in Kraft.
-2 Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 188548 des Kantons
+versammlung51 folgenden Jahres in Kraft.
+2 Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 188552 des Kantons
 
 Aargau aufgehoben.
-§ 126a49
+§ 126a53
 
 Personen- und Funktionsbezeichnungen
 
 Die in der Kantonsverfassung genannten Personen- und Funktionsbezeichnungen
 beziehen sich auf beide Geschlechter.
+
+51
+52
+53
+
+30
+
+Die Gewährleistung erfolgte am 15. Dez. 1981 (BBl 1981 III 1131).
+[AGS 1 1]
+Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
+12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+
+131.227
+
+Aargau
+
 § 127
 
 Aufhebung bisherigen Rechts
@@ -2098,28 +2133,12 @@ auf dem Wege der Gesetzgebung abgeändert werden.
 3 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungs-
 
 mässigen Grundlage im Sinne von § 26 Absatz 1 dieser Verfassung entbehren, bleiben bis zu ihrer Änderung in Kraft.
-
-47
-48
-49
-
-30
-
-Die Gewährleistung erfolgte am 15. Dez. 1981 (BBl 1981 III 1131).
-[AGS 1 1]
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-131.227
-
-Aargau
-
 4 Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet
 
 § 82 Absatz 3 dieser Verfassung Anwendung.
 5 Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen
 
-oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren.50
+oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren.54
 § 129
 
 Übergangsfristen für behördliche Ermächtigungen
@@ -2142,6 +2161,18 @@ Erlass neuen Rechts
 2 Die Gesetzgebung zu § 69 Absätze 3 und 4 ist spätestens bis ein Jahr vor Beginn
 
 der Amtsperiode 1985/89 der Volksabstimmung zu unterbreiten.
+
+54
+
+Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
+12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
+
+31
+
+131.227
+
+Kantonsverfassungen
+
 3 Die
 
 Landeskirchen haben ihre Organisationsstatute innert drei Jahren, vom Inkrafttreten dieser Verfassung an gerechnet, dem Grossen Rat zur Genehmigung zu
@@ -2152,7 +2183,9 @@ Begehren um fakultative Volksabstimmungen
 
 Bis zum Erlass gesetzlicher Bestimmungen gelten für das Recht, fakultative Volksabstimmungen gemäss § 63 Absatz 1 dieser Verfassung zu begehren, folgende Bestimmungen:
 
-50
+55
+
+32
 
 a.
 
@@ -2168,19 +2201,9 @@ c.
 Jede Unterschriftenliste muss die Bezeichnung des referendumspflichtigen
 Erlasses oder Beschlusses mit dem Datum der Verabschiedung durch den
 Grossen Rat, die Einwohnergemeinde der stimmberechtigten Unterzeichner
-sowie den Hinweis darauf enthalten, dass sich strafbar macht, wer das Er-
+sowie den Hinweis darauf enthalten, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282
+StGB55).
 
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-
-31
-
-131.227
-
-Kantonsverfassungen
-
-gebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282
-StGB51).
 d.
 
 Der Stimmberechtigte muss seinen Namen handschriftlich und leserlich auf
@@ -2210,6 +2233,12 @@ h.
 
 Das Referendumsbegehren ist innerhalb der Referendumsfrist der Staatskanzlei einzureichen.
 
+SR 311.0
+
+131.227
+
+Aargau
+
 i.
 
 Die Staatskanzlei kann Mängel der Bescheinigung vor und nach Ablauf der
@@ -2237,16 +2266,6 @@ laufende Amtsperiode nach bisherigem Recht.
 
 satz 2 dieser Verfassung gelten für den Verwandtenausschluss in Behörden und für
 die Wählbarkeit in den Grossen Rat die Bestimmungen der bisherigen Verfassung.
-51
-
-32
-
-SR 311.0
-
-Aargau
-
-131.227
-
 3 Die Bezirksamtmann-Stellvertreter, die beim Inkrafttreten dieser Verfassung be-
 
 reits im Amte stehen, unterliegen für ihre Wiederwahlen nicht § 61 Absatz 1 Bst. g
@@ -2275,7 +2294,7 @@ Altstoffe Wiederverwertung 44
 Anhörung bei Vorlagen 66
 Anleihen
 – Kompetenz des Grossen Rates 812
-– Volksabstimmung 63 1 e, 3
+– Volksabstimmung 631 e, 3
 Anregung allgemeine
 – bei Gesetzesinitiativen 641
 – bei Volksinitiativbegehren 642
@@ -2303,7 +2322,7 @@ Aufsicht (Oberaufsicht)
 Ausbildung s. Erziehung und Ausbildung
 Ausgaben
 – laufende Überprüfung 1163
-– Volksabstimmung, fakultative 63 1 d, 2
+– Volksabstimmung, fakultative 631 d, 2
 – in Kirchgemeinden 1132
 – Zuständigkeit des Grossen Rates 811
 
@@ -2315,7 +2334,7 @@ Bauwesen 47
 Beamte
 – Ausstand, Unvereinbarkeit 694, 5
 – Beamtenrecht, Regelung durch Gesetz 941
-– Verantwortlichkeit 751–3
+– Verantwortlichkeit 751, 3
 – Verpflichtung auf Verfassung und
 Gesetz 74
 – Wahl durch
@@ -2392,7 +2411,7 @@ Einwohnergemeinden s. Gemeinden
 Einwohnerrat 622, 634, 1071
 Energie 54
 Enteignung 213, 4
-Entlastung, administrative von Unternehmen 50 2bis
+Entlastung, administrative von Unternehmen 502bis
 Erholungslandschaft Schutz 43
 Erwachsenenbildung 304
 Erziehung 28–35
@@ -2458,9 +2477,9 @@ Gerichte
 Gesetz
 – Begriff 781
 – dringliches 784
-– Gesetzesinitiative 62 1 d, 64
+– Gesetzesinitiative 621 d, 64
 – Rückwirkung, Verbot 24
-– Volksabstimmung 62 1 b, 63
+– Volksabstimmung 621 b, 63
 – Volksinitiativbegehren 64
 – Vollzug 871
 – Zuständigkeit zur Rechtsetzung 78
@@ -2481,7 +2500,7 @@ Glaubens- und Gewissensfreiheit
 Grenzänderungen und -bereinigungen
 471, 1032
 Grosser Rat
-– Beschlüsse 62 1 c, e, 63 1 c-e
+– Beschlüsse 621 c, e, 631 c-e
 – bundesstaatliche Mitwirkungsrechte 821 b
 – Finanzzuständigkeiten 129
 – Fraktionen 843
@@ -2515,7 +2534,7 @@ Information der Öffentlichkeit 73
 Informationsfreiheit 13
 Initiative
 – Volksinitiative
-– Abstimmung 62 1 c, d
+– Abstimmung 621 c, d
 – Gesetzesinitiative 64
 – Verfassungsinitiative 64
 – Behandlung von Initiativen durch den
@@ -2558,7 +2577,7 @@ Landammann Wahl 922
 Landeskirchen s. Kirchen
 Landschaftsschutz s. Umweltschutz
 Landstatthalter Wahl 922
-Landwirtschaft Förderung 51 a, d
+Landwirtschaft Förderung 51a, d
 Lärmbekämpfung s. Umweltschutz
 Leben
 – polizeilicher Schutz 27
@@ -2571,10 +2590,10 @@ Medizinalpersonen s. Gesundheitswesen
 Medizinische Versorgung s. Gesundheitswesen
 Mehrheitswahlverfahren 613
 Meinungsäusserung im Grossen Rat 754
-Meinungsfreiheit 13
 
 Aargau
 
+Meinungsfreiheit 13
 Menschen hilfsbedürftige 391
 Menschenwürde Achtung 9, 154
 Mietgerichte 982
@@ -2587,11 +2606,13 @@ Obergericht s. Gerichte
 Öffentliche Aufgaben
 – Allgemeines 25–27
 – einzelne Aufgaben 28 ff.
+– Verantwortlichkeit von Organisationen
+und Privaten 752, 3, 1003
 Öffentliche Ordnung und Sicherheit
 Wahrung
 – Grundsatz 27
 – Zuständigkeit des Regierungsrates 892 a
-Öffentliches Beschaffungswesen 821l
+Öffentliches Beschaffungswesen 821 l
 Öffentliches Interesse Wahrung 68
 Öffentliche Sachen 46
 Öffentlicher Verkehr s. Verkehrswesen
@@ -2600,19 +2621,28 @@ Wahrung
 – Information 73
 – Verhandlungen im Grossen Rat 722
 Ombudsmann 101
+Organisationen
+– Verantwortlichkeit bei der Erfüllung
+öffentlicher Aufgaben 752, 3, 1003
 Ortsbürgergemeinden 1043, 1052
 Parlament s. Grosser Rat
 Parteien politische 67
 Partialrevision s. Revision
-Personalrecht 70 2
+Personalrecht 702
 Personenbezeichnungen 126a
 Persönliche Freiheit 15
 Petitionsfreiheit 19
-Planungsreferendum 63 1 a
+Planungsreferendum 631 a
 Polizeiklausel 27
 Pressefreiheit 13
-Private Ausführungsbestimmungen 785
+Private
+– Ausführungsbestimmungen 785
+– Verantwortlichkeit bei der Erfüllung
+öffentlicher Aufgaben 752, 3, 1003
 Privatschulen s. Schulwesen
+
+131.227
+
 Privatsphäre Schutz 152
 Raumplanung 45
 Rechte
@@ -2622,9 +2652,6 @@ Rechte
 – Volksabstimmung 62, 63
 – Volkswahlen 61
 – verfassungsmässige s. Grundrechte
-
-131.227
-
 Rechtliches Gehör Ansprach 221, 231
 Rechtsauskunftsstellen 972
 Rechtsgleichheit 10
@@ -2666,6 +2693,11 @@ Rückwirkung von Erlassen Verbot 24
 Salzverkaufsregal 55
 Sittlichkeit öffentliche Schutz 27
 Sonderschulen s. Schulwesen
+
+37
+
+131.227
+
 Souveränität des Volkes 1
 Sozialhilfe 39
 Spitäler s. Gesundheitswesen
@@ -2674,10 +2706,6 @@ Schadenshaftung von Kanton und
 Gemeinde 75
 Schulwesen 28–35
 – Grundlage 28, 35
-
-37
-
-131.227
 – Hochschulen 32
 – Kostentragung 34
 – Mittelschulen 30
@@ -2721,6 +2749,11 @@ Tierwelt Schutz s. Umweltschutz
 Totalrevision der Verfassung
 s. Verfassung
 Turnen und Sport Förderung 416
+
+38
+
+Kantonsverfassungen
+
 Übergangsordnung 126–132
 Umschulung s. Arbeitslosigkeit
 Umweltschutz
@@ -2728,16 +2761,13 @@ Umweltschutz
 – Abfallbeseitigung 44
 – Heilquellen 43
 Unselbständige Anstalten s. Anstalten
-
-38
-
-Kantonsverfassungen
-
 Unternehmen
 – gemischtwirtschaftliche
 – Beteiligung des Kantons 58
 – Übertragung von Verwaltungsaufgaben 933
-– kleine und mittlere 50 2bis
+– kleine und mittlere 502bis
+– Verantwortlichkeit bei der Erfüllung
+öffentlicher Aufgaben 752, 3, 1003
 Unterricht an öffentlichen Schulen
 – Grundsätze 35
 – Unentgeltlichkeit 341
@@ -2752,7 +2782,9 @@ Unvereinbarkeiten
 Unversehrtheit Recht auf – 15
 Verantwortlichkeit
 – Behörden und Beamte 751, 3
+– Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen 752, 3
 – Mitglieder des Grossen Rates 754
+– Rechtsweg 1003
 Vereinigungsfreiheit 18
 Verfahrensgarantien
 – allgemeine 22
@@ -2763,7 +2795,7 @@ Aufgaben 261
 – Verfassungsinitiative s. Initiative
 – Verfassungsrat 611 b, 124
 – Verfassungsrevision s. Revision
-– Volksabstimmung 62 1 a
+– Volksabstimmung 621 a
 Verhaftung s. Freiheitsentzug
 Verhältnis
 – zu andern Kantonen 4
@@ -2771,6 +2803,9 @@ Verhältnis
 – Zuständigkeit des Regierungsrates 892 c
 Verhältnismässigkeit der öffentlichen Tätigkeit 2
 Verhältniswahlverfahren 612
+
+Aargau
+
 Verkehrswesen 49
 Vermessung und Kataster 472
 Vernehmlassungen s. Anhörung
@@ -2778,13 +2813,10 @@ Versammlungsfreiheit 17
 Versicherungen 56
 Versicherungsgericht s. Gerichte
 Verträge interkantonale und internationale
-– fakultative Volksabstimmung 63 1 c
+– fakultative Volksabstimmung 631 c
 – Genehmigung durch den
 – Grossen Rat 821 a
 – Voraussetzung 823
-
-Aargau
-
 – Regierungsrat 892 d
 – Übergangsregelung 1284
 Vertretung des Kantons durch den Regierungsrat 892 b
@@ -2807,10 +2839,13 @@ Volksabstimmungen
 s. auch Revision der Verfassung
 Volksinitiativbegehren s. Initiative
 Volksschulen 29
+
+131.227
+
 Volkswahlen s. Wahlen
 Vollzug
-– des Bundesrechts 78 1, 91 2bis
-– der kantonalen Gesetze 87 1
+– des Bundesrechts 781, 912bis
+– der kantonalen Gesetze 871
 Vorschläge der Bürger 19, 662
 Vorsorgeeinrichtungen s. Sozialhilfe
 Wählbarkeit Voraussetzung 69
@@ -2819,9 +2854,6 @@ Wahlen
 – durch den Grossen Rat 821 h
 – durch den Regierungsrat 892 e
 – in die Landeskirchen 111
-
-131.227
-
 Wahlen
 – Volkswahlen 61
 – Wahlkreise 77

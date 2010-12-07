@@ -4,8 +4,8 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Constitution du canton d'Argovie, du 25 juin 1980"
 lang: "fr"
-version: "2009-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20090528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20090528-fr-pdf-a.pdf"
+version: "2010-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20101208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20101208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton d’Argovie
-du 25 juin 1980 (Etat le 28 mai 2009)
+du 25 juin 1980 (Etat le 8 décembre 2010)
 
 Le peuple argovien,
 dans le dessein
@@ -1145,21 +1145,50 @@ s’engagent envers la constitution et la loi.
 
 Responsabilités
 
-1 Le canton et les communes répondent du dommage causé sans droit par leurs autorités
+1 Le canton et les communes répondent du dommage causé sans droit à des tiers par
 
-ou leurs fonctionnaires dans l’exercice de leur activité officielle.
-2 Ils répondent également des dommages causés de manière licite par leurs autorités
+leurs autorités ou par leurs fonctionnaires ou autres collaborateurs dans l’exercice de
+leur activité officielle. Ils répondent également des dommages causés de manière
+licite lorsque des particuliers en sont gravement lésés et qu’on ne peut leur demander
+de supporter eux-mêmes le dommage. La loi peut prévoir des exceptions et règle
+l’exercice du droit à la réparation du dommage.22
+2 Les organisations et les personnes chargées d’exécuter des tâches publiques répon-
 
-ou fonctionnaires, lorsque des particuliers en sont gravement lésés et qu’on ne peut
-leur demander de supporter eux-mêmes le dommage.
-3 La loi règle les responsabilités des membres des autorités et des fonctionnaires
+dent du dommage qu’elles ont causé sans droit sur leur patrimoine; si celui-ci ne
+suffit pas à réparer le dommage, la commune qui leur a délégué les tâches répond de
+la somme restante. La loi peut prévoir des exceptions et règle l’exercice du droit à la
+réparation du dommage.23
+3 La loi règle le recours du canton et des communes envers la personne qui a causé
 
-envers le canton et les communes.
+le dommage aux sens des al. 1 et 2.24
 4 Les membres du Grand Conseil ne sont pas juridiquement responsables des décla-
 
 rations faites au Grand Conseil ou dans ses commissions. Le Grand Conseil peut
 cependant lever l’impunité pour une déclaration, lorsqu’il est manifeste qu’il en a été
 fait un usage abusif.
+
+20
+21
+22
+23
+24
+
+Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
+(FF 2008 2273 art. 1 ch. 9, 2007 7197).
+Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
+(FF 2008 2273 art. 1 ch. 9, 2007 7197).
+Accepté en votation populaire du 27 sept. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 1, 2010 4463).
+Accepté en votation populaire du 27 sept. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 1, 2010 4463).
+Accepté en votation populaire du 27 sept. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 1, 2010 4463).
+
+17
+
+131.227
+
+Constitutions cantonales
 
 B. Le Grand Conseil
 § 76
@@ -1169,35 +1198,19 @@ B. Le Grand Conseil
 1 Le Grand Conseil est l’autorité législative et la plus haute autorité de surveillance
 
 du canton.
-2 II se compose de 140 membres.22
+2 II se compose de 140 membres.25
 
-20
-21
-22
-
-Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1 ch. 9, 2007 7197).
-Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
-(FF 2008 2273 art. 1 ch. 9, 2007 7197).
-Accepté en votation populaire du 18 mai 2003. Garanti par l’Ass. féd. le 10 mars 2004
-(FF 2004 1273 art. 1 ch. 5, 2003 7377).
-
-17
-
-131.227
 § 77
-
-Constitutions cantonales
 
 2. Election
 
 1 Le peuple nomme le Grand Conseil selon le système proportionnel.
 2 Les districts forment les cercles électoraux. Les sièges sont répartis entre les grou-
 
-pements politiques en fonction de la force électorale de ces derniers dans le canton.23
+pements politiques en fonction de la force électorale de ces derniers dans le canton.26
 3 Les mandats sont répartis entre les cercles électoraux proportionnellement à la
 
-population résidante.24
+population résidante.27
 § 78
 
 3. Les attributions du Grand Conseil
@@ -1208,7 +1221,7 @@ a) législation
 notamment celles qui définissent les droits et les devoirs des citoyens ou les grandes
 lignes de l’organisation du canton et des communes. Il règle l’exécution du droit
 fédéral sous la forme d’une loi, à moins que le droit fédéral, la présente constitution
-ou une loi n’en dispose autrement.25
+ou une loi n’en dispose autrement.28
 2 II peut édicter des décrets pour des dispositions d’exécution, dans la mesure où les
 
 lois l’y autorisent expressément. Les décrets ne sont pas soumis au vote populaire.
@@ -1217,29 +1230,21 @@ lois l’y autorisent expressément. Les décrets ne sont pas soumis au vote pop
 
 vigueur immédiatement, si la majorité absolue de tous les membres du Grand
 Conseil décide l’urgence. Ces lois seront soumises ultérieurement au vote populaire
-conformément aux § 62, al. 1, let. b, ou 63, al. 1, let. a, de la présente constitution.26
+conformément aux § 62, al. 1, let. b, ou 63, al. 1, let. a, de la présente constitution.29
 5 La loi peut prévoir l’applicabilité de dispositions d’exécution privées. Elle règle les
 
-conditions et les limites de cette applicabilité. 27
-§ 79
-
-b) Planification
-
-1 Le Grand Conseil approuve les plans des activités étatiques désignés par la loi.28
-2 La loi règle les effets juridiques de ces plans pour les autorités, l’implication du
-
-Grand Conseil et la procédure.29
-
-23
-24
+conditions et les limites de cette applicabilité. 30
 25
 26
 27
 28
 29
+30
 
 18
 
+Accepté en votation populaire du 18 mai 2003. Garanti par l’Ass. féd. le 10 mars 2004
+(FF 2004 1273 art. 1 ch. 5, 2003 7377).
 Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
 (FF 2009 465 art. 1 ch. 4, 2008 5497).
 Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
@@ -1248,10 +1253,6 @@ Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 
 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
 Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
 Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
 (FF 2006 5853 art. 1 ch. 4 2725).
 
@@ -1259,27 +1260,42 @@ Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12
 
 Argovie
 
-§ 80
+§ 79
 
+b) Planification
+
+1 Le Grand Conseil approuve les plans des activités étatiques désignés par la loi.31
+2 La loi règle les effets juridiques de ces plans pour les autorités, l’implication du
+
+Grand Conseil et la procédure.32
 c) Haute surveillance parlementaire
+
+§ 80
 
 Le Grand Conseil exerce la haute surveillance sur toutes les autorités et tous les
 organes assumant des tâches cantonales.
 § 81
 
-d) Etablissement du budget et rapport30
+d) Etablissement du budget et rapport33
 
 1 Le Grand Conseil adopte le budget et approuve le rapport de gestion et les comptes
 
-annuels.31
+annuels.34
 2 II décide, sous réserve des compétences du peuple, des nouvelles dépenses et du
-recours à des capitaux extérieurs.
 
+recours à des capitaux extérieurs.
 § 82
 
 e) Autres attributions
 
 1 Le Grand Conseil:
+
+31
+32
+33
+34
+35
+36
 
 a)
 
@@ -1289,7 +1305,7 @@ d’Etat ne soit déclaré compétent par la loi pour conclure définitivement;
 b)
 
 exerce les droits de participation à l’Etat fédéral accordés aux cantons par la
-constitution fédérale32 (art. 86, 89, 89bis et 9333);
+constitution fédérale35 (art. 86, 89, 89bis et 9336);
 
 c)
 
@@ -1314,6 +1330,25 @@ g)
 
 édicté les plans cantonaux d’affectation du territoire ayant une portée générale;
 
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+RS 101
+[RS 1 3; RO 1949 614, 1977 807 2228]. Aux dispositions mentionnées correspondent
+actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Constitution du 18 avril
+1999 (RS 101).
+
+19
+
+131.227
+
+Constitutions cantonales
+
 h)
 
 élit les membres et les présidents des tribunaux cantonaux;
@@ -1326,45 +1361,21 @@ k)
 
 exerce le droit de grâce;
 
-l)34 réglemente les marchés publics par décret.
+l)37 réglemente les marchés publics par décret.
 2 La loi peut attribuer au Grand Conseil de plus amples compétences, à condition
 
 qu’elles ne soient pas de nature législative.
-30
-31
-32
-33
-
-34
-
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
-RS 101
-[RS 1 3; RO 1949 614, 1977 807 2228]. Aux dispositions mentionnées correspondent
-actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Constitution du 18 avril
-1999 (RS 101).
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
-
-19
-
-131.227
-
-Constitutions cantonales
-
 3 Lorsque des traités internationaux ou intercantonaux exigent des modifications
+
 constitutionnelles, celles-ci doivent être entreprises avant l’approbation ou la
 conclusion définitive.
-
 § 83
 
 4. Règlement de procédure
 a) Constitution
 
 La présidence du Grand Conseil est constituée du président et de deux viceprésidents. Le président et les deux vice-présidents font chaque année l’objet d’une
-nouvelle élection.35
+nouvelle élection.38
 § 84
 
 b) Commissions et groupes
@@ -1385,7 +1396,7 @@ c) Droit de présentation
 
 Le droit de soumettre au Grand Conseil de nouveaux objets pour qu’il en délibère
 appartient aux membres, aux groupes et aux commissions permanentes du Grand
-Conseil, au Conseil d’Etat et à l’organe de direction des tribunaux.36
+Conseil, au Conseil d’Etat et à l’organe de direction des tribunaux.39
 § 86
 
 5. Droit d’organisation
@@ -1394,14 +1405,15 @@ Conseil, au Conseil d’Etat et à l’organe de direction des tribunaux.36
 
 l’organisation du Grand Conseil et des rapports entre ce dernier et le Conseil d’Etat
 ou le Tribunal cantonal sont réglées par la loi.
-2 Le Grand Conseil prend dans un règlement interne les autres dispositions relatives
-à la gestion.
 
-35
-36
+37
+38
+39
 
 20
 
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
 Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
 (FF 2006 5853 art. 1 ch. 4 2725).
 Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
@@ -1410,6 +1422,9 @@ Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12
 131.227
 
 Argovie
+
+2 Le Grand Conseil prend dans un règlement interne les autres dispositions relatives
+à la gestion.
 
 C. Le Conseil d’Etat
 § 87
@@ -1471,18 +1486,6 @@ chargés de tâches publiques.
 2 II veille à la conformité au droit et à l’efficacité de l’activité de l’administration et
 assure, dans les limites de la constitution et de la loi, l’organisation adéquate de
 l’administration.
-3 Dans le cadre du budget concernant les domaines de gestion incombant au Grand
-
-Conseil, il adopte les budgets des domaines de gestion qui relèvent de sa compétence.37
-4 Il statue dans la mesure prévue par la loi sur les recours administratifs.38
-
-37
-38
-
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
-Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 4 2725).
 
 21
 
@@ -1490,9 +1493,13 @@ Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12
 
 Constitutions cantonales
 
+3 Dans le cadre du budget concernant les domaines de gestion incombant au Grand
+
+Conseil, il adopte les budgets des domaines de gestion qui relèvent de sa compétence.40
+4 Il statue dans la mesure prévue par la loi sur les recours administratifs.41
 5 Il refuse l’application d’actes normatifs contraires au droit fédéral, au droit consti-
 
-tutionnel cantonal ou aux lois cantonales.39
+tutionnel cantonal ou aux lois cantonales.42
 § 91
 
 c) Législation
@@ -1515,7 +1522,7 @@ l’al. 2,
 b.
 
 dans les autres cas, lorsqu’il y a urgence; les dispositions des ordonnances
-perdent leur validité au plus tard deux ans après leur entrée en vigueur.40
+perdent leur validité au plus tard deux ans après leur entrée en vigueur.43
 
 3 II édicté les ordonnances requises par les traités internationaux et intercantonaux, à
 
@@ -1537,22 +1544,17 @@ réélection pour l’année suivante est exclue.
 3 Le chancelier dirige la chancellerie, qui fonctionne comme état-major général du
 Conseil d’Etat.
 
-§ 93
-
-5. Administration cantonale
-
-1 L’administration cantonale est subdivisée en départements. Des unités administra-
-
-tives décentralisées peuvent être formées.
-2 Les départements sont dirigés par des membres du Conseil d’Etat.
-3 Des charges administratives cantonales peuvent être déléguées à des institutions
-indépendantes, des communes, des organisations intercantonales ou intercommuna-
-
-39
 40
+41
+42
+43
 
 22
 
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
 Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
 (FF 2006 5853 art. 1 ch. 4 2725).
 Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
@@ -1562,8 +1564,18 @@ Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 
 
 Argovie
 
-les ou des entreprises d’économie mixte. A titre d’exception, même des organisations de droit privé peuvent être chargées de l’accomplissement de telles tâches, à
+§ 93
+
+5. Administration cantonale
+
+1 L’administration cantonale est subdivisée en départements. Des unités administra-
+
+tives décentralisées peuvent être formées.
+2 Les départements sont dirigés par des membres du Conseil d’Etat.
+3 Des charges administratives cantonales peuvent être déléguées à des institutions
+indépendantes, des communes, des organisations intercantonales ou intercommunales ou des entreprises d’économie mixte. A titre d’exception, même des organisations de droit privé peuvent être chargées de l’accomplissement de telles tâches, à
 condition que soient assurés la protection juridique des citoyens et le droit de surveillance du Conseil d’Etat.
+
 § 94
 
 6. Droit relatif à l’organisation et aux établissements
@@ -1589,26 +1601,17 @@ au droit constitutionnel cantonal ou aux lois cantonales.
 
 § 96
 
-2. Administration de la justice et direction des tribunaux41
+2. Administration de la justice et direction des tribunaux44
 
 1 L’administration de la justice est l’affaire des tribunaux. Sous réserve de la compétence d’autres autorités, l’organe de direction des tribunaux planifie l’activité des
 tribunaux et adopte leur budget. Il représente les tribunaux dans les relations avec
-d’autres autorités.42
+d’autres autorités.45
 2 Deux membres seulement du Tribunal cantonal peuvent faire partie de l’Assemblée
 
 fédérale.
-§ 97
 
-3. Organisation judiciaire et procédure
-a) Généralités
-
-1 Les tribunaux et leur procédure seront organisés clairement et simplement par la
-
-loi. Il faut que le droit puisse être dit sûrement et rapidement.
-2 Le canton pourvoit à la création d’offices de renseignements juridiques gratuits.
-
-41
-42
+44
+45
 
 Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
 (FF 2006 5853 art. 1 ch. 4 2725).
@@ -1618,9 +1621,17 @@ Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12
 23
 
 131.227
+§ 97
 
 Constitutions cantonales
 
+3. Organisation judiciaire et procédure
+a) Généralités
+
+1 Les tribunaux et leur procédure seront organisés clairement et simplement par la
+
+loi. Il faut que le droit puisse être dit sûrement et rapidement.
+2 Le canton pourvoit à la création d’offices de renseignements juridiques gratuits.
 3 Des tribunaux existent pour la juridiction civile, pénale et administrative. Un
 tribunal peut être institué pour plusieurs juridictions.
 4 La juridiction arbitrale est reconnue dans les différends en matière de droits patrimoniaux. Les jugements d’arbitrage peuvent être déférés à des tribunaux étatiques
@@ -1628,7 +1639,7 @@ conformément à la loi.
 5 L’organe de direction des tribunaux peut adopter en la forme d’un règlement des
 
 dispositions sur l’organisation des tribunaux. La loi ou un décret arrêtent le but et les
-principes d’organisation matérielle du règlement.43
+principes d’organisation matérielle du règlement.46
 § 98
 
 b) Tribunaux civils
@@ -1682,21 +1693,12 @@ nales à infliger des amendes minimes.
 3 La loi peut donner aux autorités fiscales et aux tribunaux administratifs la compé-
 
 tence d’infliger les amendes de droit pénal fiscal prévues par le droit fédéral pour
-violation des obligations de procédure et soustraction d’impôt.44
-§ 100
+violation des obligations de procédure et soustraction d’impôt.47
 
-d) Tribunaux administratifs
-
-1 La juridiction administrative est exercée par:
-
-a)
-
-43
-44
+46
+47
 
 24
-
-les commissions de recours et d’estimation,
 
 Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
 (FF 2006 5853 art. 1 ch. 4 2725).
@@ -1706,6 +1708,16 @@ Accepté en votation populaire du 18 avril 1999. Garantie par l’Ass. féd. le 
 131.227
 
 Argovie
+
+§ 100
+
+d) Tribunaux administratifs
+
+1 La juridiction administrative est exercée par:
+
+a)
+
+les commissions de recours et d’estimation,
 
 b)
 
@@ -1718,6 +1730,10 @@ le tribunal administratif.
 2 Le tribunal administratif statue sur les conflits de compétences entre les autorités
 
 administratives et les tribunaux administratifs.
+3 Il statue sur les différends relatifs à la responsabilité du canton, des communes et
+
+des organisations et personnes chargées d’exécuter des tâches publiques. La loi peut
+prévoir des exceptions.48
 
 E. Ombudsman
 § 101
@@ -1753,6 +1769,17 @@ Position et tâches
 1 Les communes sont des corporations autonomes de droit public. Elles ont pour but de
 
 promouvoir le bien et l’épanouissement de leurs habitants.
+48
+
+Accepté en votation populaire du 27 sept. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 1, 2010 4463).
+
+25
+
+131.227
+
+Constitutions cantonales
+
 2 Les
 
 communes politiques accomplissent les tâches d’importance locale, pour
@@ -1761,13 +1788,7 @@ autant que celles-ci ne soient pas de la compétence d’autres organisations.
 3 Les communes bourgeoises administrent les biens bourgeoisiaux locaux, soutien-
 
 nent les communes politiques et encouragent la vie culturelle.
-
-25
-
-131.227
 § 105
-
-Constitutions cantonales
 
 Effectif
 
@@ -1803,12 +1824,13 @@ organisation dans un règlement communal.
 
 § 108
 
-Collaboration des communes; fusions45
+Collaboration des communes; fusions49
 
 1 Le canton encourage et règle la collaboration entre les communes. Il peut soutenir
 
-la fusion de communes.46
+la fusion de communes.50
 2 En vue d’accomplir certaines tâches, plusieurs communes peuvent s’associer en
+
 unions de communes. L’organisation en est fixée dans des statuts, qui sont soumis à
 l’approbation du Conseil d’Etat.
 3 La loi peut obliger les communes à former des unions de communes ou à adhérer à
@@ -1816,9 +1838,8 @@ une union de communes.
 4 Les électeurs des communes associées ont dans les unions de communes, confor-
 
 mément à la loi, les droits de vote, de plainte et de décision.
-
-45
-46
+49
+50
 
 26
 
@@ -2095,20 +2116,20 @@ Entrée en vigueur
 
 1 La présente constitution entrera en vigueur le 1er janvier de l’année qui suivra
 
-l’octroi de la garantie par l’Assemblée fédérale.47
+l’octroi de la garantie par l’Assemblée fédérale.51
 2 A cette même date sera abrogée la Constitution du canton d’Argovie du 23 avril
 
-1885.48
-§ 126a49
+1885.52
+§ 126a53
 
 Désignation des personnes et des fonctions
 
 Dans la Constitution cantonale, la désignation des personnes et des fonctions
 s’adresse aux deux sexes.
 
-47
-48
-49
+51
+52
+53
 
 30
 
@@ -2145,7 +2166,7 @@ internationaux et intercantonaux actuellement en vigueur.
 
 d’adopter des arrêtés selon le § 63 de la présente constitution sont traitées selon
 l’ancien droit si elles sont pendantes devant le Grand Conseil au moment de l’entrée
-en vigueur de la modification constitutionnelle du 18 décembre 2001.50
+en vigueur de la modification constitutionnelle du 18 décembre 2001.54
 § 129
 
 Compétences accordées aux autorités: délais transitoires
@@ -2170,7 +2191,7 @@ Droit nouveau
 69, al. 3 et 4, devra être soumise au vote du peuple au
 plus tard une année avant le début de la législature 1985/89.
 
-50
+54
 
 Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
@@ -2192,7 +2213,7 @@ Demande de votations populaires facultatives
 Jusqu’à la promulgation de dispositions légales, on appliquera, en ce qui concerne le
 droit de demander des votes populaires facultatifs au sens du § 63, al. 1 de la présente constitution, les dispositions suivantes:
 
-51
+55
 
 32
 
@@ -2210,7 +2231,7 @@ c)
 Chaque liste de signatures doit contenir la désignation de l’acte normatif ou
 de l’arrêté soumis au référendum avec la date de son adoption par le Grand
 Conseil, la commune politique du signataire ayant le droit de vote et la mention que celui qui aura falsifié le chiffre de signatures recueillies à l’appui
-d’une demande de référendum est punissable (art. 282 CP51).
+d’une demande de référendum est punissable (art. 282 CP55).
 
 d)
 
