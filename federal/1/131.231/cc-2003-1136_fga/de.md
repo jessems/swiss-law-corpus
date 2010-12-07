@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Verfassung des Kantons Waadt, vom 14. April 2003"
 lang: "de"
-version: "2009-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20091210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20091210-de-pdf-a.pdf"
+version: "2010-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20101208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20101208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Waadt
-vom 14. April 2003 (Stand am 10. Dezember 2009)
+vom 14. April 2003 (Stand am 8. Dezember 2010)
 
 Im Bestreben, die Entfaltung des Einzelnen in einer harmonischen Gesellschaft
 zu fördern,
@@ -895,8 +895,27 @@ Schutz von abhängigen Personen.
 Kantonsverfassungen
 
 131.231
-Art. 64
+Art. 63a3
+Tagesschule
 
+1 Die Gemeinden organisieren in Zusammenarbeit mit dem Staat und
+
+Privaten während der ganzen obligatorischen Schulzeit ein für die
+Familien fakultatives ausserschulisches Betreuungsangebot in der
+Form von Tagesschulen in den Schulräumlichkeiten oder in deren
+Nähe.
+2 Die Betreuung kann auch privaten Organisationen anvertraut wer-
+
+den.
+3 Die
+
+Gemeinden bestimmen, unter welchen Voraussetzungen die
+ausserschulische Betreuung in Anspruch genommen werden kann.
+
+4 Die Eltern tragen zur Finanzierung der ausserschulischen Betreuung
+
+bei.
+Art. 64
 1 Solange keine eidgenössische Mutterschaftsversicherung besteht,
 Mutterschaftsversicherung und
 richtet der Staat eine kantonale Mutterschaftsversicherung ein.
@@ -925,6 +944,9 @@ c.
 die Hauspflege fördern, damit Patientinnen und Patienten zu
 Hause bleiben können;
 
+cbis.4 sicherstellen, dass sozial-medizinische Pflegeeinrichtungen für
+Betagte und für Behinderte vorhanden sind, die den Erwartungen und Bedürfnissen dieser Menschen angemessen Rechnung
+tragen;
 d.
 
 öffentliche und private Institutionen, die in Prävention und
@@ -934,8 +956,22 @@ Pflege tätig sind, unterstützen.
 
 Staat und die Gemeinden schenken schwachen, abhängigen,
 behinderten und betagten Personen besondere Aufmerksamkeit.
-Art. 65a3
 
+3
+4
+
+14
+
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+
+131.231
+
+Waadt
+
+Art. 65a5
 Schutz vor
 Passivrauchen
 
@@ -944,10 +980,6 @@ Passivrauchen
 öffentlichen Anlagen oder in öffentlich zugänglichen geschlossenen
 Räumen zu rauchen.
 2 Dies gilt namentlich für:
-
-3
-
-14
 
 a.
 
@@ -964,13 +996,6 @@ c.
 
 alle öffentlichen Einrichtungen im Sinne der Gesetzgebung
 über die Beherbergung und den Getränkeausschank, unter Vorbehalt der Einrichtung abgeschlossener, unbedienter Raucherräume, die über ein geeignetes Belüftungssystem verfügen;
-
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-der BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
-
-131.231
-
-Waadt
 
 d.
 
@@ -1004,6 +1029,17 @@ können.
 sowie die Schaffung eines Systems der personalisierten Wohnungsbeihilfe.
 3 Sie fördern den Zugang zum Wohneigentum.
 
+5
+
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+der BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
+
+15
+
+Kantonsverfassungen
+
+131.231
+
 8. Kapitel:
 Integration der Ausländerinnen und Ausländer sowie
 Einbürgerung
@@ -1032,12 +1068,6 @@ Ausländerinnen und Ausländern.
 
 fahren; es sieht eine Beschwerdeinstanz vor.
 
-15
-
-Kantonsverfassungen
-
-131.231
-
 9. Kapitel: Vereinsleben und ehrenamtliche Tätigkeit
 Art. 70
 1 Der Staat und die Gemeinden tragen der Rolle des Vereinslebens
@@ -1060,6 +1090,13 @@ Art. 71
 
 Behörden sowie mit den betreffenden Organisationen und Unternehmen zur humanitären Hilfe, zur Entwicklungszusammenarbeit und zur
 Förderung des fairen Handels bei.
+
+16
+
+131.231
+
+Waadt
+
 2 Sie setzen sich für die Achtung der Menschenrechte und für eine
 
 Friedenspolitik ein.
@@ -1077,11 +1114,6 @@ Art. 73
 
 die Gemeinden für Schäden haften, die ihre Amtsträger rechtmässig
 verursachen.
-16
-
-131.231
-
-Waadt
 
 IV. Titel: Das Volk
 1. Kapitel: Politische Rechte
@@ -1106,13 +1138,17 @@ Gegenstand der politischen Rechte sind die Beteiligung an Wahlen
 und Abstimmungen, die Wählbarkeit sowie das Unterzeichnen von
 Initiativ- und Referendumsbegehren.
 
+17
+
+Kantonsverfassungen
+
+131.231
+Art. 76
 Ausübung der
 politischen
 Rechte
 
 1 Das Gesetz regelt die Ausübung der politischen Rechte.
-
-Art. 76
 2 Es sieht vor, dass leere Stimmzettel, die in Wahlen und Abstimmun-
 
 gen getrennt ausgezählt werden, für die Berechnung der absoluten
@@ -1139,12 +1175,6 @@ die Waadtländer Mitglieder des Ständerates.
 
 für die gleiche Amtsdauer gewählt wie die Mitglieder des Nationalrates. Der Wahlmodus ist derjenige, der für die Wahl des Staatsrates
 gilt.
-
-17
-
-Kantonsverfassungen
-
-131.231
 
 3. Kapitel: Volksinitiative und Referendum
 A. Volksinitiative
@@ -1174,10 +1204,17 @@ Form der
 Initiative,
 Unterschriften
 
+18
+
 1 Die Volksinitiative kann in der Form der allgemeinen Anregung
 
 oder, soweit nicht die Totalrevision der Verfassung verlangt wird, in
 der Form des ausgearbeiteten Entwurfs eingereicht werden.
+
+131.231
+
+Waadt
+
 2 Sie kommt zustande, wenn sie innerhalb von vier Monaten 12 000
 
 Unterschriften oder, falls die Totalrevision der Verfassung verlangt
@@ -1210,13 +1247,6 @@ Initiative ein Gegenvorschlag gegenübergestellt wird.
 2 Die Artikel 173 und 174 über die Verfassungsrevision bleiben vor-
 
 behalten.
-
-18
-
-131.231
-
-Waadt
-
 Art. 82
 Behandlungsfrist
 
@@ -1252,6 +1282,12 @@ d.
 Stellungnahmen, Gesetze oder allgemeine Bestimmungen
 betreffend Nutzung, Transport und Lagerung von Kernenergie
 oder Kernmaterial.
+
+19
+
+Kantonsverfassungen
+
+131.231
 
 2 Den Stimmberechtigten sind ausserdem die Massnahmen zur Sanie-
 
@@ -1297,12 +1333,6 @@ f.
 
 die vom Grossen Rat nach Bundesrecht ausgeübten Initiativund Referendumsrechte.
 
-19
-
-Kantonsverfassungen
-
-131.231
-
 3 Das Referendum kommt zustande, wenn es innerhalb von vierzig
 
 Tagen ab Veröffentlichung des Erlasses 12 000 Unterschriften auf sich
@@ -1332,6 +1362,13 @@ sie betreffen, angehört.
 3 Die Parteien achten auf die Umsetzung des Grundsatzes der ausge-
 
 wogenen Vertretung von Frauen und Männern.
+
+20
+
+131.231
+
+Waadt
+
 Art. 87
 Öffentliche
 Information
@@ -1359,13 +1396,6 @@ Gewaltenteilung
 1 Die Organisation der Behörden richtet sich nach dem Grundsatz der
 
 Gewaltenteilung.
-
-20
-
-131.231
-
-Waadt
-
 2 Die Behörden umfassen:
 
 a.
@@ -1405,6 +1435,12 @@ Mitglied des Grossen Rates sein.
 
 5 Das Gesetz kann weitere Unvereinbarkeiten vorsehen.
 
+21
+
+Kantonsverfassungen
+
+131.231
+
 2. Kapitel: Grosser Rat
 A. Grundsatz
 Art. 91
@@ -1426,13 +1462,6 @@ Quorum
 1 Die Mitglieder des Grossen Rates werden von den Stimmberechtig-
 
 ten nach dem Verhältniswahlverfahren gewählt.
-
-21
-
-Kantonsverfassungen
-
-131.231
-
 2 Die Bezirke bilden die Wahlkreise. Stark bevölkerte Bezirke sowie
 
 solche, die schwach bevölkerte Randregionen umfassen, können in
@@ -1462,6 +1491,13 @@ men.
 2 Wenn ein Fünftel seiner Mitglieder oder der Staatsrat es verlangen,
 
 tritt er zu einer ausserordentlichen Sitzung zusammen.
+
+22
+
+131.231
+
+Waadt
+
 3 Er ist nur beschlussfähig, wenn die absolute Mehrheit der Mitglieder
 
 anwesend ist.
@@ -1482,21 +1518,16 @@ Art. 98
 Dienste des
 Grossen Rates
 
-22
-
 Der Grosse Rat verfügt über eigene Dienste. Er kann die Dienste der
 Kantonsverwaltung in Anspruch nehmen.
 
-131.231
-
-Waadt
-
-Art. 99
 Unabhängigkeit,
 Offenlegung von
 Interessenbindungen
 
 1 Die Mitglieder des Grossen Rates üben ihr Mandat frei aus.
+
+Art. 99
 2 Sie legen ihre Verbindungen zu Interessengruppen offen.
 
 Art. 100
@@ -1521,6 +1552,12 @@ Entgelt der
 Abgeordneten
 
 Die Abgeordneten haben Anspruch auf ein Entgelt.
+
+23
+
+Kantonsverfassungen
+
+131.231
 
 D. Befugnisse
 Art. 103
@@ -1556,11 +1593,6 @@ a.
 
 den Betriebs- und den Investitionshaushalt;
 
-23
-
-Kantonsverfassungen
-
-131.231
 b.
 
 den kantonalen Steuerfuss;
@@ -1604,7 +1636,20 @@ die Mitglieder des Rechnungshofs;
 
 d.
 
-die Ombudsperson.
+die Ombudsperson;
+
+e.6 den Generalstaatsanwalt.
+
+6
+
+24
+
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+
+131.231
+
+Waadt
 
 2 Er ernennt die Mitglieder der in den Artikeln 131 und 166 vorgese-
 
@@ -1626,25 +1671,13 @@ Beteiligungen
 1 Der Grosse Rat entscheidet über die staatliche Beteiligung an juristi-
 
 schen Personen.
-2 Das Gesetz sieht Ausnahmen vor.4
+2 Das Gesetz sieht Ausnahmen vor.7
 
 Art. 109
 Sonstige
 Befugnisse
 
-4
-
-24
-
 1 Der Grosse Rat gewährt die Begnadigung und die Amnestie.
-
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
-
-131.231
-
-Waadt
-
 2 Er übt das Initiativ- und Referendumsrecht aus, welches das Bundes-
 
 recht den Kantonen einräumt.
@@ -1672,6 +1705,18 @@ Initiative, Antrag 1 Die Initiative steht Mitgliedern, Fraktionen und Kommission
 und AusarbeiGrossen Rates sowie dem Staatsrat zu. Die Bestimmungen zur Volkstung von
 Erlassen
 initiative bleiben vorbehalten.
+
+7
+
+Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
+der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
+
+25
+
+Kantonsverfassungen
+
+131.231
+
 2 Erlasse, die vom Grossen Rat beschlossen werden sollen, können
 
 entweder vom Staatsrat oder vom Grossen Rat selbst ausgearbeitet
@@ -1696,18 +1741,11 @@ eine Dauer von fünf Jahren gewählt werden.
 2 Leere Sitze werden innerhalb von neunzig Tagen neu besetzt, ausser
 
 wenn die Legislatur in den nächsten sechs Monaten zu Ende geht.
-
-25
-
-131.231
-
-Kantonsverfassungen
-
+Art. 114
 Wahlmodus
 
 1 Die Mitglieder des Staatsrates werden von den Stimmberechtigten
 
-Art. 114
 gleichzeitig mit den Mitgliedern des Grossen Rates gewählt.
 2 Die Wahl erfolgt nach dem Mehrheitswahlverfahren in zwei Wahl-
 
@@ -1724,16 +1762,20 @@ Art. 116
 Kollegialität und
 Autonomie
 
-1 Der Staatsrat ist eine Kollegialbehörde.
+26
 
+1 Der Staatsrat ist eine Kollegialbehörde.
+2 Er organisiert sich im Rahmen des Gesetzes selbständig.
+
+131.231
+
+Waadt
+
+Art. 117
 Departementssystem und
 Verwaltungsführung
 
 1 Jedes Mitglied des Staatsrates leitet ein Departement.
-
-2 Er organisiert sich im Rahmen des Gesetzes selbständig.
-
-Art. 117
 2 Die Präsidentin oder der Präsident des Staatsrates bestimmt über die
 
 allgemeine Verwaltung, koordiniert die Tätigkeit der Departemente
@@ -1756,13 +1798,6 @@ die Mittel zur Zielerreichung umschreibt und den Zeitplan festlegt.
 2 Alle Mitglieder des Staatsrates sind an den Inhalt dieses Programms
 
 gebunden.
-
-26
-
-131.231
-
-Waadt
-
 3 Der Staatsrat kann das Programm im Laufe der Legislatur abändern;
 
 er unterbreitet die Änderungen dem Grossen Rat zur Kenntnisnahme.
@@ -1789,6 +1824,11 @@ Aussenbeziehungen
 kann selbständig Konkordate und völkerrechtliche Verträge
 abschliessen, sofern ein vom Grossen Rat genehmigtes Gesetz oder
 Konkordat beziehungsweise ein vom Grossen Rat genehmigter völkerrechtlicher Vertrag dies vorsieht.
+27
+
+Kantonsverfassungen
+
+131.231
 
 3 Er kann Verwaltungsvereinbarungen mit dem Bund oder mit anderen
 
@@ -1827,16 +1867,31 @@ Lagen
 Art. 125
 Massnahmen ergreifen, um schwerwiegende Gefahren abzuwenden
 oder anderen Ausnahmesituationen zu begegnen.
-
-27
-
-Kantonsverfassungen
-
-131.231
-
 2 Das Gesetz legt das Verfahren für die Bestätigung durch den Gros-
 
 sen Rat fest.
+Art. 125a8
+Staatsanwaltschaft
+
+1 Die Staatsanwaltschaft führt die Strafuntersuchung und erhebt An-
+
+klage.
+2 In der Ausübung ihrer gesetzlichen Pflichten ist sie unabhängig.
+3 Sie ist administrativ dem Staatsrat unterstellt.
+4 Das Gesetz regelt ihre Organisation, ihre Funktionen und ihre Zu-
+
+ständigkeiten.
+
+8
+
+28
+
+Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 3, 2010 4901).
+
+131.231
+
+Waadt
 
 4. Kapitel: Gerichte
 A. Allgemeine Grundsätze
@@ -1889,22 +1944,24 @@ B. Kantonsgericht
 Art. 130
 Grundsatz
 
-28
-
 Das Kantonsgericht ist die oberste Gerichtsbehörde des Kantons.
-
-131.231
-
-Waadt
-
 Art. 131
+
 Zusammensetzung, Wahl
 der Richter
 
 1 Die Richter und die Ersatzrichter des Kantonsgerichts werden vom
 
-Grossen Rat gestützt auf eine Stellungnahme der Wahlvorbereitungskommission für die Dauer von fünf Jahren ab 1. Januar des Jahres, das
-auf die Gesamterneuerung des Grossen Rates folgt, gewählt.5
+Grossen Rat gestützt auf eine Stellungnahme der Wahlvorbereitungs-
+
+29
+
+Kantonsverfassungen
+
+131.231
+
+kommission für die Dauer von fünf Jahren ab 1. Januar des Jahres, das
+auf die Gesamterneuerung des Grossen Rates folgt, gewählt.9
 2 Die Kommission wird vom Grossen Rat ernannt. Sie setzt sich aus
 
 Abgeordneten und aus unabhängigen Experten zusammen.
@@ -1916,7 +1973,7 @@ der unterschiedlichen politischen Meinungsrichtungen.
 4 Das Gesetz regelt die Wahl der beisitzenden Richter der verwal-
 
 tungsrechtlichen und öffentlich-rechtlichen Abteilung sowie der
-sozialversicherungsrechtlichen Abteilung des Kantonsgerichts.6
+sozialversicherungsrechtlichen Abteilung des Kantonsgerichts.10
 Art. 132
 Organisation und 1 Das Kantonsgericht ist organisatorisch, administrativ und finanziell
 Autonomie
@@ -1958,8 +2015,10 @@ Art. 134
 Abweichende
 Meinungen
 
-5
-6
+9
+10
+
+30
 
 Die Richter des Kantonsgerichts können in den Urteilen und Entscheiden Minderheitsmeinungen äussern.
 
@@ -1968,11 +2027,10 @@ der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
 Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
 der BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
 
-29
-
-Kantonsverfassungen
-
 131.231
+
+Waadt
+
 Art. 135
 Oberaufsicht
 
@@ -2028,12 +2086,11 @@ Erhaltung nachhaltiger Lebensbedingungen.
 Staat überträgt den Gemeinden die Aufgaben, welche diese
 besser erfüllen können als er selbst.
 
-30
+31
+
+Kantonsverfassungen
 
 131.231
-
-Waadt
-
 Art. 139
 Gemeindeautonomie
 
@@ -2101,11 +2158,11 @@ wohnhaft sind.
 
 und Abstimmungen, die Wählbarkeit sowie das Unterzeichnen von
 
-31
-
-Kantonsverfassungen
+32
 
 131.231
+
+Waadt
 
 Initiativ- und, in Gemeinden mit einem Gemeinderat, von Referendumsbegehren.
 3 Das Gesetz regelt die Einzelheiten der Ausübung dieser Rechte. Die
@@ -2178,12 +2235,11 @@ verabschiedet die Rechnung.
 3 Der Gemeinderat oder der Generalrat kann mit einer Motion die
 
 Gemeindeexekutive verpflichten, ihm einen Bericht oder einen Entwurf zu unterbreiten. Er kann dafür eine Frist setzen.
-32
+33
+
+Kantonsverfassungen
 
 131.231
-
-Waadt
-
 Art. 147
 Referendum und
 Volksinitiative
@@ -2236,11 +2292,11 @@ Gemeindeexekutive, koordiniert die Tätigkeit von deren Mitgliedern
 und bestimmt über die Gemeindeverwaltung. Das Gesetz legt ihre
 oder seine übrigen Aufgaben fest.
 
-33
-
-Kantonsverfassungen
+34
 
 131.231
+
+Waadt
 
 C. Zusammenschluss von Gemeinden
 Art. 151
@@ -2296,11 +2352,11 @@ Zusammenarbeit 1 Der Staat fördert die Zusammenarbeit unter Gemeinden, insbeson
 
 re die Gemeindeverbände.
 
-34
+35
+
+Kantonsverfassungen
 
 131.231
-
-Waadt
 
 2 Die Gemeinden können eine oder mehrere Aufgaben an Gemeinde-
 
@@ -2348,16 +2404,17 @@ Definition,
 Anzahl und
 Aufgaben
 
+36
+
 1 Das Kantonsgebiet ist in Bezirke aufgeteilt. Das Gesetz legt deren
 
 Anzahl fest und bestimmt die Zuordnung der einzelnen Gemeinden zu
 einem Bezirk.
 
-35
-
-Kantonsverfassungen
-
 131.231
+
+Waadt
+
 2 Die
 
 Bezirke sind Verwaltungs- und Gerichtseinheiten, in denen
@@ -2412,12 +2469,11 @@ sie wirkt darauf hin, die Auswirkungen der Konjunkturzyklen abzumildern.
 entwurfs stellt der Staatsrat die Finanzierung sicher und beantragt
 gegebenenfalls die notwendigen Fiskal- oder Ausgleichsmassnahmen.
 
-36
+37
+
+Kantonsverfassungen
 
 131.231
-
-Waadt
-
 Art. 164
 Verfahren für
 den Voranschlag
@@ -2461,11 +2517,11 @@ Grosse Rat Aufträge erteilen.
 
 überwiegendes öffentliches oder privates Interesse entgegensteht.
 
-37
-
-Kantonsverfassungen
+38
 
 131.231
+
+Waadt
 
 3. Kapitel:
 Besteuerung und Lastenausgleich unter den Gemeinden
@@ -2531,12 +2587,11 @@ Institutionen mit Rechtspersönlichkeit anerkannt.
 Aufgaben, die sie im Kanton im Dienste aller wahrnehmen.
 3 Das Gesetz legt die Leistungen des Staates und der Gemeinden fest.
 
-38
+39
+
+Kantonsverfassungen
 
 131.231
-
-Waadt
-
 Art. 171
 Religionsgemeinschaften
 von öffentlichem
@@ -2590,17 +2645,17 @@ ab, so erarbeitet das für die Totalrevision zuständige Organ einen
 zweiten Entwurf. Bei erneuter Ablehnung durch das Stimmvolk wird
 die Revision hinfällig.
 
-39
+40
 
 131.231
 
-Kantonsverfassungen
+Waadt
 
+Art. 174
 Teilrevision
 
 1 Die Teilrevision kann vom Grossen Rat beantragt oder mit einer
 
-Art. 174
 Volksinitiative verlangt werden.
 2 Sie kann sich auf die Revision einer oder, falls sie inhaltlich eng
 
@@ -2663,12 +2718,11 @@ im Frühjahr 2007 für die Kantonsbehörden; die laufende Legislatur endet am 30
 
 die auf das Inkrafttreten dieser Verfassung folgt, anwendbar.
 
-40
+41
+
+Kantonsverfassungen
 
 131.231
-
-Waadt
-
 3 Bis
 
 zum Inkrafttreten der neuen Gebietsaufteilung des Kantons
@@ -2681,7 +2735,7 @@ Sitze.
 4 Die Amtsdauer der Richter und der Ersatzrichter des Kantonsge-
 
 richts und des Verwaltungsgerichts wird bis zum 31. Dezember 2007
-verlängert.7
+verlängert.11
 Art. 179
 Einzelne
 Übergangsbestimmungen
@@ -2697,7 +2751,7 @@ nach Inkrafttreten dieser Verfassung in Kraft.
 Die Vollzugsgesetzgebung zum VI. Titel Gemeinden und Bezirke
 muss innerhalb von zwei Jahren ab Inkrafttreten dieser Verfassung
 verabschiedet werden.
-3bis.8 Zu Art. 129
+3bis.12 Zu Art. 129
 Die nach Artikel 129 der Verfassung des Kantons Waadt erforderliche
 Ausführungsgesetzgebung muss spätestens bei Ablauf der in Artikel 130 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht vorgesehenen Frist zur Anpassung der kantonalen Bestimmungen
 in Zivil- und Strafsachen erlassen sein.
@@ -2706,19 +2760,19 @@ Den Gemeinden, die sich innerhalb von zehn Jahren ab Veröffentlichung des Geset
 5. Zu Art. 158
 Innerhalb von zehn Jahren ab Inkrafttreten dieser Verfassung beantragt der Staatsrat eine neue Gebietsaufteilung des Kantons im Hinblick auf die Verringerung der Anzahl der Bezirke; dabei sind die
 
-7
-8
+11
+12
+
+42
 
 Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
 der BVers vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 5 629).
 Angenommen in der Volksabstimmung vom 21. Okt. 2007. Gewährleistungsbeschluss der
 BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
 
-41
-
-Kantonsverfassungen
-
 131.231
+
+Waadt
 
 Bedürfnisse der Bevölkerung sowie die Kommunikationsmöglichkeiten zu berücksichtigen. Die Anzahl der Bezirke wird zwischen acht
 und zwölf betragen.
@@ -2750,10 +2804,9 @@ sung angemeldet wurden, bleibt das bisherige Recht gültig.
 
 auf Teilrevision der Verfassung vom 1. März 1885 werden vom Grossen Rat in Revisionsentwürfe zu dieser Verfassung umgewandelt.
 
-42
+43
 
 131.231
-
 Waadt
 
 Sachregister
@@ -2789,21 +2842,26 @@ Ausländer
 – Einbürgerung 69
 Behinderte
 – Integration 61
+– Betreuung 652c bis
 Behörden
 – Behörden des Staats
 – Gerichtsbehörden 126–136
 – Grosser Rat 91–111
 – Grundsätze 89, 90
+– Staatsanwaltschaft 125a
 – Staatsrat 112–125
 – Gemeindebehörden 137–150
 – Gewaltenteilung s. Gewaltenteilung
 – Kompetenzkonflikte 1362c
 – Oberaufsicht s. Oberaufsicht
 – Souveränität 12
-Betreuung
-– Existenzminimum 33
-– Sozialhilfe 60b
 
+Betreuung
+– Betagte und Behinderte 652c bis
+– Existenzminimum 33
+– Institutionen 652d
+– Sozialhilfe 60b
+– zu Hause 652c
 Bezirke
 – Aufteilung des Kantons 158
 Budget s. Haushalt
@@ -2842,14 +2900,15 @@ Eigentum
 Einbürgerung
 – Kompetenz des Staats und der Gemeinden 69
 – Nichtunterstellung unter das Referendum 822e
+
+44
+
+Waadt
+
 Entschädigungen
 – an die Mitglieder des Grossen Rats
 102
 – bei Enteignung 25
-
-43
-
-131.231
 Finanzausgleich
 – Verringerung der Ungleichheiten
 zwischen Gemeinden 1682
@@ -2866,6 +2925,7 @@ Gemeinden
 – Grundsätze 137–140
 – Öffentlich-rechtliche Kirchen 1703
 – Staatsaufsicht 140
+– Tagesschule 63a
 – Zusammenarbeit unter Gemeinden
 – Agglomerationen 157
 – Gemeindeverbände 156
@@ -2899,14 +2959,12 @@ Gesetz
 Gesundheit
 – Gesundheitswesen 65
 – Schutz vor Passivrauchen 65a
+
+131.231
+
 Gewalten s. Behörden, s. Vollzug
 Gewaltenteilung
 – Grundsatz 89
-
-44
-
-Kantonsverfassungen
-
 Glaubens- und Gewissensfreiheit 16
 Grosser Rat
 – Kompetenz anlässlich der Revision der
@@ -2956,11 +3014,12 @@ Kirchgemeinden s. Gemeinden
 Lavaux 52a, 1791
 Legislatur 92
 Mediation 43, 1061d
+
+45
+
+131.231
 Medien
 – Medienfreiheit 20
-
-Waadt
-
 Mehrheit
 – der Stimmen bei Volksabstimmungen
 76
@@ -2987,7 +3046,12 @@ Oberaufsicht
 – der Sitzungen des Grossen Rats 96
 Passivrauchen, Schutz vor 65a
 Petition 31
+Pflege
+– Zugang 652a
+– s. a. Betreuung
 Presse s. Medien
+Private
+– Führung von Tagesschulen 63a2
 Rechnungshof
 – Funktion und Aufgaben 1662
 – Wahl der Mitglieder 1061c
@@ -3007,6 +3071,11 @@ Wahlrecht 75
 – Meinungs- und Informationsfreiheit 17
 – Niederlassungsfreiheit 24
 – persönliche Freiheit 16, 17
+
+46
+
+Kantonsverfassungen
+
 – Petitionsrecht 31
 – politische Freiheit 32
 – Rechtsgleichheit 10
@@ -3014,9 +3083,6 @@ Wahlrecht 75
 – Verfahrensgarantien 27–29
 – Vereinigungsfreiheit 22
 – Versammlungs- und Kundgebungsfreiheit 21
-
-131.231
-
 – Wirtschaftsfreiheit 26
 – Wissenschaftsfreiheit 19
 – politische Rechte
@@ -3061,7 +3127,11 @@ unparteiischen Richte 28
 Schule
 – öffentliche Schulen 46, 51
 – private Stätten 50, 51
+– Tagesschule 63a
 Schutzgebiet 52a, 1791
+
+Waadt
+
 Sicherheit und öffentliche Ordnung
 – im Allgemeinen 6
 – Staatsrat 124, 125
@@ -3069,10 +3139,6 @@ Sitzungen
 – des Grossen Rats 95
 – Gültigkeitsvoraussetzungen 953
 Sozialhilfe 60b
-
-45
-
-131.231
 Sozialversicherungen s. Gerichte
 Staat
 – Behörden s. Behörden
@@ -3094,6 +3160,7 @@ Staat
 – Steuern und Abgaben
 – Grundsatz 167
 – Mittel zur Zielerreichung 119
+Staatsanwaltschaft 125a, 1061e
 Staatsrat
 – Ausarbeitung von Erlassen 1112
 – ausserordentlichen Sitzung des Grossen Rats 952
@@ -3115,6 +3182,9 @@ Rat 1053
 – Staatsrechnung und Anleihen 105
 – Staatsrechnung und Bilanz, Präsentation an den Grossen Rat 122
 – über die Verwaltung der Rechtspflege 107
+
+131.231
+
 Ständerat
 – Wahl der Mitglieder 771c
 Steuern und Abgaben
@@ -3125,11 +3195,6 @@ Strafrecht
 – Todesstrafe 121
 Unterricht
 – Ausbildung von Erwachsenen 49
-
-46
-
-Kantonsverfassungen
-
 – öffentlicher 45
 Unvereinbarkeiten
 – Gemeinden 168
@@ -3170,11 +3235,15 @@ Vollzug
 Wählbarkeit
 – Grundsätze 75
 – Grosser Rat 93
+
+47
+
+131.231
 – Wiederwahl
 – Präsidentin oder Präsident des
 Grossen Rats 94
 Wahlen, Ernennungen
-– durch den Grossen Rat
+– durch den Grossen Rat 106
 – Kantonsgericht 1311
 – Präsident des Grossen Rats 94
 – durch den Staatsrat
@@ -3184,11 +3253,6 @@ Wahlen, Ernennungen
 – Volkswahlen
 – Gemeindeexekutive 149
 – Gemeinderat 144
-
-131.231
-
-Waadt
-
 – Generalrat 144
 – Grosser Rat 77
 – Staatsrat 77
@@ -3198,17 +3262,13 @@ Waadt
 – Wahlmodus, Wahlkörper (Staatsrat)
 114, 74
 
+48
+
+Kantonsverfassungen
+
 Wahlrecht
 – Grundsatz 32
 – Inhalt 75, 1422
 Wohnung
 – Unversehrtheit 15
 Zukunftsforschung 72
-
-47
-
-131.231
-
-48
-
-Kantonsverfassungen
