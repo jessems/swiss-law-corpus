@@ -4,18 +4,17 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Constitution de la République et canton du Jura, du 20 mars 1977"
 lang: "fr"
-version: "2009-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20091210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20091210-fr-pdf-a.pdf"
+version: "2010-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20101208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20101208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Constitution
 de la République et Canton du Jura
-du 20 mars 1977 (Etat le 10
 
 131.235
 
-décembre 2009)
+du 20 mars 1977 (Etat le 8 décembre 2010)
 
 Le peuple jurassien
 conscient de ses responsabilités devant Dieu et devant les hommes, voulant rétablir
@@ -208,7 +207,7 @@ Effets des droits fondamentaux
 
 2
 
-Abrogé en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+Abrogé en votation populaire du 30 nov. 2008. Garantie de l’Ass. féd. du 10 déc. 2009
 (FF 2009 8295 art. 1 ch. 5 5361).
 
 3
@@ -699,9 +698,6 @@ Durée des fonctions
 1 Les députés, les membres du Gouvernement, les juges, le procureur et les membres
 
 des autorités de district et de commune sont élus pour quatre ans.
-2 Les présidents et vice-présidents du Parlement, du Gouvernement et du Tribunal
-
-cantonal sont élus pour un an.
 
 6
 7
@@ -717,6 +713,9 @@ Abrogé en votation populaire du 5 avril 1987. Garantie de l’Ass. féd. du 9 m
 
 Constitutions cantonales
 
+2 Les présidents et vice-présidents du Parlement, du Gouvernement et du Tribunal
+
+cantonal sont élus pour un an.
 3 Toute personne élue en cours de période exerce son mandat jusqu’à la fin de celle-ci.
 
 Art. 66
@@ -766,10 +765,6 @@ Electeurs
 citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans le canton.
 
 2 …9
-3 Sont électeurs en matière communale tout homme et toute femme possédant la
-
-citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans la commune.
-4 La loi règle les cas dans lesquels un électeur est privé de ses droits politiques.
 
 8
 9
@@ -778,12 +773,17 @@ citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans la comm
 
 Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
 (FF 2000 3419 art. 1 ch. 9 1048).
-Abrogé en votation populaire du 29 nov. 1998. Garanti de l’Ass. féd. du 14 juin 2000
+Abrogé en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 14 juin 2000
 (FF 2000 3419 art. 1 ch. 9 1048).
 
 131.235
 
 Jura
+
+3 Sont électeurs en matière communale tout homme et toute femme possédant la
+
+citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans la commune.
+4 La loi règle les cas dans lesquels un électeur est privé de ses droits politiques.
 
 Art. 71
 
@@ -855,7 +855,7 @@ seils généraux sont élus au scrutin proportionnel.
 10
 11
 
-Abrogé en votation populaire du 29 nov. 1998. Garanti de l’Ass. féd. du 14 juin 2000
+Abrogé en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 14 juin 2000
 (FF 2000 3419 art. 1 ch. 9 1048).
 Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
 (FF 2000 3419 art. 1 ch. 9 1048).
@@ -927,9 +927,6 @@ d.
 Toute dépense non déterminée par une loi, s’il s’agit d’une dépense unique
 supérieure à cinq centièmes du montant des recettes portées au dernier budget ou d’une dépense périodique supérieure à cinq millièmes du même montant;
 
-e.
-
-les lois et arrêtés qui entraînent des dépenses soumises au référendum obligatoire;
 Accepté en votation populaire du 26 sept. 2004. Garanti par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 7 2715).
 Accepté en votation populaire du 26 sept. 2004. Garanti par l’Ass. féd. le 6 oct. 2005
@@ -943,11 +940,16 @@ Jura
 
 131.235
 
+e.
+
+les lois et arrêtés qui entraînent des dépenses soumises au référendum obligatoire;
+
 f.
 
 les traités, concordats et autres conventions de droit public qui dérogent à la
-Constitution, la complètent ou entraînent des dépenses soumises au référendum obligatoire.
+Constitution, la complètent ou entraînent des dépenses soumises au référendum obligatoire;
 
+g.16 le budget de l’État conformément à l’art. 123a, al. 4 et 6.
 Art. 78
 
 Référendum facultatif
@@ -999,6 +1001,17 @@ Partis politiques
 
 L’Etat reconnaît le rôle des partis politiques et favorise leur activité.
 
+16
+
+Acceptée en votation populaire du 17 mai 2009. Garantie par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 5, 2010 4463).
+
+15
+
+131.235
+
+Constitutions cantonales
+
 3. Le Parlement
 Art. 82
 
@@ -1007,13 +1020,6 @@ Rôle
 1 Le Parlement est le principal représentant du peuple.
 2 Il détermine la politique du canton.
 3 Il exerce le pouvoir législatif, sous réserve des droits du peuple.
-
-15
-
-131.235
-
-Constitutions cantonales
-
 4 Il exerce la haute surveillance sur le Gouvernement, l’administration et les autorités
 
 judiciaires.
@@ -1043,6 +1049,9 @@ Art. 84
 Autres compétences
 
 Sous réserve des droits du peuple, le Parlement:
+
+16
+
 a.
 
 élit les membres du Tribunal cantonal, le procureur et les membres des autres
@@ -1085,6 +1094,10 @@ i.
 
 autorise les emprunts publics;
 
+Jura
+
+131.235
+
 j.
 
 approuve les rapports de gestion du Gouvernement, des tribunaux et des établissements cantonaux autonomes;
@@ -1099,12 +1112,6 @@ l.
 exerce le droit de grâce;
 
 m. accorde l’amnistie;
-16
-
-Jura
-
-131.235
-
 n.
 
 se prononce sur la réponse donnée par le Gouvernement aux consultations
@@ -1170,6 +1177,12 @@ Indépendance des parlementaires
 mandat.
 3 Ils n’en sont responsables que devant le Parlement.
 
+17
+
+131.235
+
+Constitutions cantonales
+
 4. Le Gouvernement
 Art. 89
 
@@ -1179,12 +1192,7 @@ Rôle
 2 Il exerce le pouvoir exécutif et dirige l’administration.
 3 Il représente l’Etat.
 
-17
-
-131.235
 Art. 90
-
-Constitutions cantonales
 
 Législation
 
@@ -1224,6 +1232,8 @@ décide la conclusion de transactions immobilières, l’octroi de cautionnement
 
 2 En outre, le Gouvernement:
 
+18
+
 a.
 
 conclut les conventions de droit public portant sur des matières d’ordre mineur;
@@ -1255,6 +1265,10 @@ g.
 
 assure l’ordre public et dispose à cette fin des forces militaires cantonales:
 
+131.235
+
+Jura
+
 h.
 
 exécute les lois, décrets et arrêtés, ainsi que les jugements;
@@ -1277,12 +1291,6 @@ l.
 statue sur les plaintes et recours dans les cas prévus par la loi;
 
 m. accorde la citoyenneté cantonale;
-18
-
-Jura
-
-131.235
-
 n.
 
 répond, sous réserve des compétences du Parlement, aux consultations des
@@ -1337,7 +1345,13 @@ Art. 98
 Conseil consultatif des Jurassiens de l’extérieur
 
 L’Etat institue le Conseil consultatif des Jurassiens domiciliés à l’extérieur du canton.
+
+19
+
+131.235
 Art. 99
+
+Constitutions cantonales
 
 Administration
 
@@ -1350,28 +1364,22 @@ Etablissements ou institutions autonomes
 
 La loi peut confier certaines tâches de l’Etat à des établissements ou institutions autonomes.
 
-19
-
-131.235
-
-Constitutions cantonales
-
 5. Les Autorités judiciaires
 Art. 101
 
 Indépendance
 
 Les tribunaux sont indépendants.
-Art. 10216
+Art. 10217
 
 Tribunaux de première instance
 
 1 La justice de première instance est rendue sur l’ensemble du territoire cantonal par
 
-le Tribunal de première instance. 17
+le Tribunal de première instance. 18
 2 Le Tribunal cantonal statue en première instance dans les cas prévus par la loi.
 
-Art. 10318
+Art. 10319
 
 Tribunal cantonal
 
@@ -1382,8 +1390,15 @@ Cour constitutionnelle
 
 1 La Cour constitutionnelle du Tribunal cantonal contrôle, sur requête et avant mise
 
-en vigueur, la constitutionnalité des lois. 19
+en vigueur, la constitutionnalité des lois. 20
 2 Elle juge dans les limites de la loi:
+
+17
+18
+19
+20
+
+20
 
 a.
 
@@ -1400,6 +1415,18 @@ c.
 les litiges relatifs à l’exercice des droits politiques, à la validité des élections
 et votes cantonaux et, sur recours, à celle des élections et votes organisés
 dans les districts et les communes;
+Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
+(FF 2000 3419 art. 1 ch. 9 1048).
+Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 5 5361).
+Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 5 5361).
+Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 5 5361).
+
+Jura
+
+131.235
 
 d.
 
@@ -1415,33 +1442,12 @@ Art. 105
 Mineurs
 
 En matière pénale, la protection des mineurs relève d’une juridiction particulière.
-
-16
-17
-18
-19
-
-20
-
-Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
-(FF 2000 3419 art. 1 ch. 9 1048).
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 5 5361).
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 5 5361).
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 5 5361).
-
-131.235
-
-Jura
-
-Art. 10620
+Art. 10621
 
 Instruction pénale et ministère public
 
 L’action publique est exercée par le ministère public.
-Art. 10721
+Art. 10722
 
 Organisation, compétences et procédure
 
@@ -1454,10 +1460,10 @@ Art. 108
 
 Statut
 
-1 Les districts sont des circonscriptions administratives du canton.22
+1 Les districts sont des circonscriptions administratives du canton.23
 2 La loi en règle l’organisation.
 3 Elle fixe le mode d’élection des autorités et leurs attributions.
-4 …23
+4 …24
 
 Art. 109
 
@@ -1467,6 +1473,26 @@ Nombre et étendue
 
 tagnes, Porrentruy.
 2 Les districts sont délimités par la loi.
+
+21
+22
+23
+24
+
+Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 5 5361).
+Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 5 5361).
+Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
+(FF 2000 3419 art. 1 ch. 9 1048).
+Abrogé en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 14 juin 2000
+(FF 2000 3419 art. 1 ch. 9 1048).
+
+21
+
+131.235
+
+Constitutions cantonales
 
 2. Les communes
 a. Dispositions générales
@@ -1478,27 +1504,7 @@ Nature juridique et autonomie
 2 Leur existence et leur autonomie sont garanties dans les limites de la Constitution
 
 et de la loi.
-
-20
-21
-22
-23
-
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 5 5361).
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 5 5361).
-Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
-(FF 2000 3419 art. 1 ch. 9 1048).
-Abrogé en votation populaire du 29 nov. 1998. Garanti de l’Ass. féd. du 14 juin 2000
-(FF 2000 3419 art. 1 ch. 9 1048).
-
-21
-
-131.235
 Art. 111
-
-Constitutions cantonales
 
 Surveillance
 
@@ -1543,6 +1549,12 @@ sur les communes.
 
 dicat de communes et en établir l’acte constitutif et le règlement.
 
+22
+
+131.235
+
+Jura
+
 b. Les communes municipales
 Art. 114
 
@@ -1554,13 +1566,6 @@ Art. 115
 Organisation
 
 1 La commune municipale se donne un règlement d’organisation.
-
-22
-
-131.235
-
-Jura
-
 2 Ce règlement doit être adopté par le corps électoral et approuvé par le Gouverne-
 
 ment.
@@ -1615,16 +1620,16 @@ nicipale.
 2 Il est présidé par le maire.
 3 L’élection, les compétences, l’organisation et le fonctionnement du conseil sont réglés par la loi, qui peut renvoyer au règlement communal.
 
-c. Les autres communes
-Art. 120
-Le canton connaît, outre les communes municipales, des communes mixtes, des
-communes bourgeoises et des sections de commune, dont la loi règle le statut.
-
 23
 
 131.235
 
 Constitutions cantonales
+
+c. Les autres communes
+Art. 120
+Le canton connaît, outre les communes municipales, des communes mixtes, des
+communes bourgeoises et des sections de commune, dont la loi règle le statut.
 
 VI. Les finances
 1. Les impôts et redevances
@@ -1657,6 +1662,45 @@ tâches publiques.
 4 Les principes de gestion des finances publiques sont réglés par la loi.
 5 L’Etat organise le contrôle des finances cantonales et communales.
 
+Art. 123a25
+
+Frein à l’endettement
+
+1 Le budget de l’État doit présenter un degré d’autofinancement supérieur ou égal à
+
+80 %.
+2 En cas de découvert au bilan ou si la dette brute est supérieure à une fois et demie
+
+le montant budgétisé au titre des impôts cantonaux, le degré d’autofinancement doit
+être de 100 % au moins.
+
+25
+
+24
+
+Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 5, 2010 4463).
+
+131.235
+
+Jura
+
+3 Le Parlement peut, à une majorité d’au moins deux tiers des députés, déroger aux
+
+al. 1 et 2 si des circonstances extraordinaires le justifient; il ne peut cependant pas y
+déroger deux années consécutives.
+4 Lorsque la majorité des deux tiers des députés ne peut être atteinte ou lorsque le
+
+Parlement a dérogé aux al. 1 et 2 l’année précédente, le budget qui ne répond pas aux
+conditions de ceux-ci est soumis au référendum obligatoire.
+5 Si le peuple accepte le budget, la dérogation au sens de l’al. 3 peut s’appliquer au
+
+prochain budget.
+6 Si le peuple refuse le budget, le Parlement en adopte un nouveau. Si celui-ci ne
+
+répond pas aux conditions des al. 1 et 2, il est soumis au référendum obligatoire.
+7 Au surplus, la loi règle les modalités du frein à l’endettement.
+
 Art. 124
 
 Publicité des comptes et du budget
@@ -1675,12 +1719,6 @@ Art. 126
 L’Etat prend des mesures pour atténuer les inégalités entre communes de capacité
 économique et financière différente.
 
-24
-
-131.235
-
-Jura
-
 4. Les établissements économiques autonomes
 Art. 127
 
@@ -1695,6 +1733,12 @@ Art. 128
 Autres établissements
 
 L’Etat, les communes et les syndicats de communes peuvent participer à des entreprises économiques ou en créer.
+
+25
+
+131.235
+
+Constitutions cantonales
 
 5. Les régales
 Art. 129
@@ -1733,12 +1777,7 @@ Appartenance à une Eglise reconnue
 conditions qu’elle exige.
 2 Tout membre d’une Eglise reconnue peut en sortir par une déclaration écrite.
 
-25
-
-131.235
 Art. 133
-
-Constitutions cantonales
 
 Paroisses
 
@@ -1757,9 +1796,16 @@ de suppléments aux impôts spécifiés par la loi.
 2 L’Etat et les communes collaborent à la perception de l’impôt ecclésiastique par
 
 l’entremise de leurs services administratifs.
+
+26
+
+131.235
+
+Jura
+
 3 Les décisions des Eglises reconnues ou de leurs paroisses en matière d’impôts sont
 
-susceptibles de recours conformément à la loi. 24
+susceptibles de recours conformément à la loi. 26
 4 La loi règle les cas dans lesquels l’Etat verse des subsides aux Eglises.
 
 VIII. La revision de la Constitution
@@ -1789,19 +1835,7 @@ populaire ou par le Parlement.
 3 Si l’additif constitutionnel est rejeté, le Parlement soumet au peuple un nouveau
 
 projet dans le délai d’un an.
-
-24
-
-26
-
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 5 5361).
-
-131.235
-
-Jura
-
-Art. 13825
+Art. 13827
 
 Modifications territoriales
 
@@ -1809,8 +1843,25 @@ Dispositions finales et transitoires
 Art. 1
 L’Assemblée constituante décrète l’entrée en vigueur simultanée ou successive des
 dispositions de la présente Constitution.
+
+26
+27
+
+Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 5 5361).
+Cette disposition qui prévoyait que le canton du Jura «… peut accueillir toute partie du
+territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s’est
+régulièrement séparée au regard du droit fédéral et du droit du canton intéressé.» n’a pas
+obtenu la garantie fédérale (art. 1 de l’AF du 28 sept. 1977 – FF 1977 III 266).
+
+27
+
+131.235
+
+Constitutions cantonales
+
 Art. 2
-La Constitution jurassienne remplace celle du canton de Berne26 sur le territoire de la
+La Constitution jurassienne remplace celle du canton de Berne28 sur le territoire de la
 République et Canton du Jura.
 Art. 3
 1 La législation du canton de Berne est reçue en l’état qui est le sien le jour qui pré-
@@ -1836,24 +1887,9 @@ le Gouvernement jurassien est constitué.
 titution.
 3 L’Assemblée constituante définit les tâches du Bureau.
 
-25
-
-26
-
-Cette disposition qui prévoyait que le canton du Jura «… peut accueillir toute partie du
-territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s’est
-régulièrement séparée au regard du droit fédéral et du droit du canton intéressé.» n’a pas
-obtenu la garantie fédérale (art. 1 de l’AF du 28 sept. 1977 – FF 1977 III 266).
-RS 131.212
-
-27
-
-131.235
-
-Constitutions cantonales
-
 Art. 6
 1 L’élection du Parlement et celle du Gouvernement ont lieu au plus tard le douzième
+
 dimanche qui suit l’entrée en vigueur des dispositions constitutionnelles y relatives.
 2 Le Parlement se constitue le troisième lundi après son élection et le Gouvernement,
 
@@ -1864,8 +1900,19 @@ la constatation des résultats sont jugées par une commission de l’Assemblée
 Art. 7
 Les députés au Conseil des Etats sont élus pour une période qui prend fin en même
 temps que la législature du Conseil national.
+
+28
+
+28
+
+RS 131.212
+
+131.235
+
+Jura
+
 Art. 8
-En dérogation à l’art. 62, al. 427 de la Constitution, aucun membre du Gouvernement
+En dérogation à l’art. 62, al. 429 de la Constitution, aucun membre du Gouvernement
 ne peut siéger à l’Assemblée fédérale dans les huit ans qui suivent l’élection du premier Gouvernement.
 Art. 9
 1 La
@@ -1884,7 +1931,7 @@ Jura lorsque celles ci sont constituées.
 
 accords avec le canton de Berne pour que certaines affaires pendantes s’achèvent devant
 les autorités bernoises, le consentement des personnes en cause étant réservé.
-Art. 1128
+Art. 1130
 1 Le Gouvernement fixe l’entrée en vigueur de la présente modification.
 2 La loi peut prévoir une période transitoire pour la mise en place de la nouvelle or-
 
@@ -1892,39 +1939,42 @@ ganisation judiciaire.
 3 Pour la période allant de l’entrée en vigueur de la présente modification à 2002, le
 
 Parlement élit les juges du tribunal de première instance et les juges d’instruction.
-27
-28
-
-28
-
-Il s’agissait de l’al. 4 dans sa teneur du 20 mars 1977.
-Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
-(FF 2000 3419 art. 1 ch. 9 1048).
-
-131.235
-
-Jura
-
 4 Jusqu’à l’entrée en vigueur de la modification de la loi d’organisation judiciaire, le
-Gouvernement peut arrêter les dispositions nécessaires par voie d’ordonnance.
 
-Art. 1229
-Le Gouvernement fixe l’entrée en vigueur de la présente modification30.
-Art. 1331
+Gouvernement peut arrêter les dispositions nécessaires par voie d’ordonnance.
+Art. 1231
 Le Gouvernement fixe l’entrée en vigueur de la présente modification32.
-Art. 1433
-Le Gouvernement fixe l’entrée en vigueur de la présente modification34.
 
 29
 30
 31
 32
-33
-34
 
+Il s’agissait de l’al. 4 dans sa teneur du 20 mars 1977.
+Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 14 juin 2000
+(FF 2000 3419 art. 1 ch. 9 1048).
 Accepté en votation populaire du 26 sept. 2004. Garanti par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 7 2715).
 Il s’agit de la modification de l’art. 26 al. 2.
+
+29
+
+131.235
+
+Constitutions cantonales
+
+Art. 1333
+Le Gouvernement fixe l’entrée en vigueur de la présente modification34.
+Art. 1435
+Le Gouvernement fixe l’entrée en vigueur de la présente modification36.
+
+33
+34
+35
+36
+
+30
+
 Accepté en votation populaire du 26 sept. 2004. Garanti par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 7 2715).
 Il s’agit de la modification des art. 102 al. 1, 103, 104 al. 1, 106, 107, 134 al. 3 et de
@@ -1933,11 +1983,9 @@ Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10
 (FF 2009 8295 art. 1 ch. 5 5361).
 Il s’agit de la modification de l’art. 26 al. 2.
 
-29
-
 131.235
 
-Constitutions cantonales
+Jura
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution
@@ -1990,8 +2038,6 @@ disp. fin. et trans. 1
 – législation disp. fin. et trans. 31
 – rôle de parlement disp. fin. et trans. 4
 
-30
-
 – rôle du Bureau disp. fin. et trans. 5
 Assemblée fédérale
 – fonctions incompatibles 624,
@@ -2026,6 +2072,7 @@ Autorités judiciaires 101 à 107
 bernoises disp. fin. et trans. 10
 Banque cantonale 127
 Budget et comptes
+– vote populaire 77 g, 123a 4,6
 – compétence du Parlement 84 f
 – compétence du Gouvernement 922e
 – publicité 124
@@ -2038,7 +2085,9 @@ Canton
 d’arbitrage 21
 Cantons coopération 41 , 84 p
 
-Jura
+31
+
+131.235
 
 Cautionnements cf. transactions immobilières
 Censure interdiction 11
@@ -2096,7 +2145,10 @@ avec l’Etat 18, 19, 22, 23
 Compétences
 – délégation 59, 60
 
-131.235
+32
+
+Constitutions cantonales
+
 – du Parlement 83, 84
 – du Gouvernement 89 à 92
 – droit de nécessité 60
@@ -2153,9 +2205,8 @@ Constitution
 – compétence du Parlement 831a
 – dérogation, droit de nécessité 60
 
-31
+Jura
 
-131.235
 – principe 135
 – revision partielle 136, 77 b, 831 a, 3
 – revision totale 137
@@ -2210,10 +2261,7 @@ Députés
 – fonctions incompatibles 62
 – durée des fonctions 651
 
-32
-
-Constitutions cantonales
-
+131.235
 – indépendance 88
 – informations et renseignements aux
 parlementaires fédéraux 922n
@@ -2268,7 +2316,9 @@ Education
 – école 32 à 41
 – culture et éducation des adultes 42, 43
 
-Jura
+33
+
+131.235
 
 Egalité
 – devant la loi 6
@@ -2322,9 +2372,12 @@ Entreprises économiques
 – compétence du Gouvernement 92 c
 Environnement protection 45
 Etablissement liberté 8 l
-Etablissements
 
-131.235
+34
+
+Constitutions cantonales
+
+Etablissements
 – autonomes 100
 – économiques 127, 128
 – Banque cantonale 127
@@ -2371,6 +2424,7 @@ l’Etat 92 f
 – devoir fiscal 122
 – gestion des finances publiques
 – dispositions générales 123
+– frein à l'endettement 123a
 – publicité des comptes et du budget 124
 – financement 125
 – péréquation financière 126
@@ -2378,13 +2432,11 @@ l’Etat 92 f
 127, 128
 – régales 129
 – des Eglises 134
+
+Jura
+
 – plans financiers de l’Etat, approbation par
 le Parlement 84 e
-
-33
-
-131.235
-
 Flore protection 453
 Fonctionnaires
 – administration 99
@@ -2405,6 +2457,7 @@ Formation
 – hors du canton 37
 – du corps enseignant 354
 – des handicapés 36
+Frein à l'endettement 123a
 Fusion, division, modification de communes
 112
 Gouvernement
@@ -2436,14 +2489,12 @@ Handicapés
 – formation 36
 – intégration économique et sociale 195
 – soins 252
+
+131.235
+
 Hôpitaux
 – organisation du système hospitalier 26
 Hygiène 251
-
-34
-
-Constitutions cantonales
-
 Impôts
 – et redevances 121, 122
 – ecclésiastique 134
@@ -2493,12 +2544,14 @@ Législation
 – compétence du Parlement 83
 Libertés droits fondamentaux 8
 Locataires Protection contre les abus 223
+
+35
+
+131.235
+
 Logement droit 22
 Lois
 – compétences du Parlement 831 b, 84 p
-
-Jura
-
 – compétence du Gouvernement 922h
 – constitutionnalité 1041
 – référendum
@@ -2547,13 +2600,16 @@ disp. fin. et trans. 4
 – scrutin proportionnel 745
 – réélection
 – des députés 661
+
+36
+
+Constitutions cantonales
+
 – du président et du vice-président 663
 – fonctions incompatibles 621, 4
 – droit d’initiative en matière fédérale 752
 – référendum facultatif 78 f
 – référendum sur décision du Parlement 79
-
-131.235
 – publicité des débats 67
 – siège du Parlement 691
 Parlementaires cf. députés
@@ -2600,13 +2656,12 @@ Pouvoirs, autorités
 – autorités judiciaires cf. autorités judiciaires
 – coordination de l’activité des autorités
 922i
+
+Jura
+
 Pouvoir public
 – limitation 141
 Préemption
-
-35
-
-131.235
 – droit conféré à l’Etat et aux communes
 125
 Presse liberté 8 f
@@ -2654,14 +2709,12 @@ Responsabilité
 – de l’Etat et des communes 57
 – des députés 883
 Ressources naturelles 50
+
+131.235
+
 Rétroactivité des lois 58
 Réunion liberté 8 g
 Routes cf. Constructions et routes
-
-36
-
-Constitutions cantonales
-
 Santé publique 25 à 31
 – hôpitaux cf. hôpitaux
 – soins cf. soins
@@ -2709,25 +2762,28 @@ Travail
 Tribunal cantonal
 – élection par le Parlement 84 a
 – réélection du président et du viceprésident 663
+
+37
+
+131.235
 – durée des fonctions du président et du
 vice-président 652
 – siège 692
 – Cour constitutionnelle 103 a, 104
 – Cour administrative 103 d
-
-131.235
-
-Jura
-
 – jugement en première instance 1022
 – décisions des Eglises, recours 1343
 Tribunaux de première instance 102
 – siège 692
 Vie droit
 – et intégrité physique et morale 8 a
+
+38
+
+Constitutions cantonales
+
 – vie privée et domicile 8 b
 – vie de famille 8 c
-
 Votes populaires
 – droit 71 a
 – initiative populaire cantonale 762
@@ -2736,11 +2792,3 @@ Votes populaires
 – loi ou arrêté fédéral, compétence
 du Parlement 84 p
 – validité, litiges 1042c
-
-37
-
-131.235
-
-38
-
-Constitutions cantonales
