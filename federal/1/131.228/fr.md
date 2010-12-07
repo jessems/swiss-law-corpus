@@ -4,8 +4,8 @@ sr: "131.228"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga"
 title: "Constitution du canton de Thurgovie, du 16 mars 1987"
 lang: "fr"
-version: "2009-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20091210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20091210-fr-pdf-a.pdf"
+version: "2010-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20101208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20101208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Thurgovie
-du 16 mars 1987 (Etat le 10 décembre 2009)
+du 16 mars 1987 (Etat le 8 décembre 2010)
 
 I. Rôle du canton
 §1
@@ -199,9 +199,9 @@ Constitutions cantonales
 
 Citoyens actifs
 
-1 Tout citoyen suisse habitant le canton a le droit de vote s'il est âgé d'au moins 18
+1 Tout citoyen suisse habitant le canton a le droit de vote s’il est âgé d’au moins 18
 
-ans et n'est pas interdit pour cause de maladie mentale ou de faiblesse d'esprit.2 La
+ans et n’est pas interdit pour cause de maladie mentale ou de faiblesse d’esprit.2 La
 loi règle l’exercice du droit de vote.
 2 Tout citoyen actif est éligible à une fonction officielle. La loi peut prévoir les
 
@@ -235,7 +235,7 @@ les présidents, membres et suppléants des tribunaux de district;
 
 5.
 
-les préfets et vice-préfets (Bezirksstatthalter und Vizestatthalter);
+...3
 
 6.
 
@@ -271,19 +271,22 @@ Référendum en matière législative
 
 Les lois ainsi que les arrêtés du Grand Conseil sur les traités internationaux et les
 concordats sont soumis au vote du peuple lorsque 30 membres du Grand Conseil
-s’expriment dans ce sens ou lorsque 2000 citoyens actifs l’exigent dans les trois
-mois suivant leur publication.
 2
+3
 
 4
 
 Acceptée en votation populaire du 2 juin 1991. Garantie par l’Ass. féd. le 9 oct. 1992
 (FF 1992 VI 142 art. 1 ch. 5, III 645).
+Abrogé en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 131.228
 
 Thurgovie
 
+s’expriment dans ce sens ou lorsque 2000 citoyens actifs l’exigent dans les trois
+mois suivant leur publication.
 § 23
 
 Référendum en matière financière
@@ -342,8 +345,6 @@ Procédure en matière d’initiatives populaires
 
 1 Le Conseil d’Etat constate l’aboutissement de l’initiative populaire.
 2 Le Grand Conseil se prononce sur sa validité.
-3 Le Grand Conseil décide s’il entend donner suite à l’initiative. Lorsqu’il la rejette,
-celle-ci doit être soumise au vote populaire.
 
 5
 
@@ -351,6 +352,8 @@ celle-ci doit être soumise au vote populaire.
 
 Constitutions cantonales
 
+3 Le Grand Conseil décide s’il entend donner suite à l’initiative. Lorsqu’il la rejette,
+celle-ci doit être soumise au vote populaire.
 4 Lorsque le Grand Conseil oppose un contre-projet à l’initiative populaire, le projet
 
 en faveur duquel la majorité s’est exprimée est adopté. L’initiative et le contre-projet
@@ -373,18 +376,18 @@ A. Principes en matière d’organisation
 Incompatibilités
 
 1 Nul ne peut appartenir à l’autorité de surveillance dont il dépend directement.
-2 Les membres du Conseil d’Etat, le chancelier d’Etat, les membres et les suppléants
+2 Les membres du Conseil d’État, le chancelier d’État, les membres et les suppléants
 
-de la Cour suprême, du Tribunal administratif, de la Chambre d’accusation et des
-commissions de recours, ainsi que les collaborateurs des tribunaux de district, des
-tribunaux, de l’administration et des établissements de droit public du canton qui ne
-sont pas élus par le peuple, ne peuvent pas siéger au Grand Conseil.3
+de la Cour suprême, du Tribunal administratif, du tribunal des mesures de contrainte
+et des commissions de recours, ainsi que les collaborateurs des tribunaux de district,
+des tribunaux, de l’administration et des établissements de droit public du canton qui
+ne sont pas élus par le peuple, ne peuvent pas siéger au Grand Conseil.4
 3 Les membres et suppléants d’un tribunal ou d’une autorité communale ne peuvent
 
 pas faire partie du Conseil d’Etat.
 4 La loi règle les autres incompatibilités de fonctions.
 
-§ 304
+§ 305
 
 Exclusion des parents et alliés
 
@@ -405,30 +408,30 @@ des frères et sœurs et leurs conjoints.
 2 Les personnes liées par un partenariat enregistré ou formant une communauté de
 
 vie de fait sont assimilées aux conjoints.
-3 L’exclusion des parents et alliés ne s’applique pas au Grand Conseil ni aux législa-
 
-tifs des communes.
-4 La loi règle les autres exceptions à l’exclusion des parents et alliés.
-3
 4
+5
 
 6
 
-Accepté en votation populaire du 28 nov. 1999. Garantie par l’Ass. féd. le 27 sept. 2000
-(FF 2000 4772 art. 1 ch. 3 3310).
-Accepté en votation populaire du 8 fév. 2009. Garanti par l'Ass. féd. le 10 déc. 2009
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 8 fév. 2009. Garanti par l’Ass. féd. le 10 déc. 2009
 (FF 2009 8295 art. 1 ch. 2 5361).
 
 131.228
 
 Thurgovie
 
+3 L’exclusion des parents et alliés ne s’applique pas au Grand Conseil ni aux législatifs des communes.
+4 La loi règle les autres exceptions à l’exclusion des parents et alliés.
+
 § 31
 
 Récusation
 
 Les membres d’une autorité sont tenus de respecter l’obligation de se récuser lorsqu’ils ont dans une affaire un intérêt direct ou un intérêt indirect important.
-§ 325
+§ 326
 
 Période de fonction
 
@@ -469,14 +472,10 @@ Compétence en matière législative
 
 mentales et importantes, notamment en ce qui concerne les droits et obligations des
 particuliers, l’organisation du canton et de ses établissements et corporations, ainsi
-que la procédure devant les autorités. Les lois sont soumises à une double délibération.
-2 II décide en matière de traités internationaux et de concordats, dans la mesure où le
 
-Conseil d’Etat n’est pas compétent. Les traités internationaux et les concordats ont
-les mêmes effets que la loi.
-5
+6
 
-Accepté en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
+Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
 (FF 2002 6133 art. 1 ch. 7 3304).
 
 7
@@ -485,6 +484,11 @@ Accepté en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 2
 
 Constitutions cantonales
 
+que la procédure devant les autorités. Les lois sont soumises à une double délibération.
+2 II décide en matière de traités internationaux et de concordats, dans la mesure où le
+
+Conseil d’Etat n’est pas compétent. Les traités internationaux et les concordats ont
+les mêmes effets que la loi.
 3 II peut édicter des ordonnances dans la mesure où la constitution l’y autorise.
 
 § 37
@@ -502,9 +506,9 @@ Compétence en matière d’élection
 1 Le Grand Conseil élit le président et le vice-président du Conseil d’Etat pour la
 
 durée d’une année. Le président n’est pas rééligible pour l’année suivante.
-2 Il élit le chancelier d’Etat, les présidents, membres et suppléants des tribunaux
+2 Il élit le chancelier d’État, les présidents, membres et suppléants des tribunaux
 
-cantonaux et de la Chambre d’accusation, ainsi que les avocats des mineurs.6
+cantonaux et le procureur général.7
 § 39
 
 Compétence en matière financière
@@ -523,7 +527,7 @@ Autres attributions
 
 1 Le Grand Conseil exerce, sous réserve des droits populaires, les droits de participa-
 
-tion que la constitution fédérale7 confère aux cantons.
+tion que la constitution fédérale8 confère aux cantons.
 2 II prend position sur les planifications directrices du canton, pour autant que la loi
 
 ne prévoie pas leur approbation. Il peut donner des injonctions au Conseil d’Etat
@@ -533,22 +537,22 @@ concernant de telles planifications.
 
 la mesure où la loi ne déclare pas le Conseil d’Etat ou les organes de l’établissement
 compétents à cet égard.
-5 II accorde le droit de cité cantonal.
-6 II exerce le droit de grâce.
-7 La loi peut lui conférer d’autres attributions.
-
-6
 7
+8
 
 8
 
-Accepté en votation populaire du 28 nov. 1999. Garantie par l’Ass. féd. le 27 sept. 2000
-(FF 2000 4772 art. 1 ch. 3 3310).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
 RS 101
 
 131.228
 
 Thurgovie
+
+5 II accorde le droit de cité cantonal.
+6 II exerce le droit de grâce.
+7 La loi peut lui conférer d’autres attributions.
 
 C. Conseil d’Etat
 § 41
@@ -600,7 +604,13 @@ en rendre compte au Grand Conseil.
 2 Les mesures prises en état de nécessité restent valables lorsque le Grand Conseil
 
 les approuve. Elles cessent de porter effet au plus tard après une année.
+
+9
+
+131.228
 § 45
+
+Constitutions cantonales
 
 Compétence en matière financière
 
@@ -610,13 +620,6 @@ de l’Etat.
 2 II est compétent en ce qui concerne le recours à des crédits ou à l’emprunt et
 
 l’acquisition ou l’aliénation de droits réels immobiliers jusqu’à 500 000 francs.
-
-9
-
-131.228
-
-Constitutions cantonales
-
 3 II
 
 est compétent en matière de dépenses uniques et non déterminées jusqu’à
@@ -659,12 +662,24 @@ façon indépendante.
 
 2 La sous-délégation n’est pas admise.
 
-§ 498
+§ 499
 
 Personnel
 
 Le Conseil d’Etat règle les rapports de service du personnel de l’Etat et du corps
 enseignant dans la mesure où la constitution n’en dispose pas autrement.
+
+9
+
+10
+
+Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 7 3304).
+
+131.228
+
+Thurgovie
+
 § 50
 
 Commissions
@@ -673,22 +688,10 @@ Commissions
 
 tements dans des domaines particuliers peuvent être instituées par la loi, par voie
 d’ordonnance ou par décision du Conseil d’Etat.
-
-8
-
-10
-
-Accepté en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
-
-131.228
-
-Thurgovie
-
 2 Ces commissions n’ont pas de compétence de décision.
 3 Les membres de ces commissions peuvent être engagés pour une période de fonc-
 
-tion, pour une durée limitée ou pour une durée illimitée.9
+tion, pour une durée limitée ou pour une durée illimitée.10
 
 D. Autorités judiciaires
 § 51
@@ -701,51 +704,58 @@ leur jugement.
 2 La loi règle l’organisation et la procédure judiciaires. Elle détermine les compéten-
 
 ces des tribunaux en matière de nomination et d’engagement ainsi qu’en matière
-normative.10
+normative.11
 § 52
 
 Juridiction civile
 
 1 La juridiction civile est exercée par:
 
-1.11 la Cour suprême;
-2.
-
-les tribunaux de district, les commissions des tribunaux de district et les présidents des tribunaux de district;
-
+1.12 la Cour suprême;
+2.13 les tribunaux de district;
 3.
 
 les juges de paix.
 
-2 La loi peut prévoir des tribunaux particuliers et reconnaître la juridiction arbitrale.
+2 La loi peut prévoir des tribunaux particuliers.14
 
-§ 53
+§ 5315
 
 Juridiction pénale
 
-1 La juridiction pénale est exercée par:
+1 Ont des attributions judiciaires dans le cadre de la procédure pénale:
 
-1.12 la Cour suprême;
-2. les tribunaux de district et les commissions des tribunaux de district;
-3. les avocats des mineurs;
-4. les préfectures.13
-
-9
 10
 11
 12
 13
+14
+15
 
-Accepté en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
+1.
+
+la Cour suprême;
+
+2.
+
+les tribunaux de district;
+
+3.
+
+le tribunal des mesures de contrainte;
+
+Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
 (FF 2002 6133 art. 1 ch. 7 3304).
-Accepté en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
+Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
 (FF 2002 6133 art. 1 ch. 7 3304).
-Accepté en votation populaire du 28 nov. 1999. Garantie par l’Ass. féd. le 27 sept. 2000
+Accepté en votation populaire du 28 nov. 1999. Garanti par l’Ass. féd. le 27 sept. 2000
 (FF 2000 4772 art. 1 ch. 3 3310).
-Accepté en votation populaire du 28 nov. 1999. Garantie par l’Ass. féd. le 27 sept. 2000
-(FF 2000 4772 art. 1 ch. 3 3310).
-Accepté en votation populaire du 16 fév. 1992. Garantie par l’Ass. féd. le 17 déc. 1992
-(FF 1994 III 883 art. 1 ch. 2; 1992 V 1157).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 11
 
@@ -753,23 +763,27 @@ Accepté en votation populaire du 16 fév. 1992. Garantie par l’Ass. féd. le 
 
 Constitutions cantonales
 
+4.
+
+le procureur général et les ministères publics;
+
+5.
+
+les avocats des mineurs.
+
 2 La poursuite pénale est exercée par:
 
 1.
 
-la Chambre d’accusation;
+la police;
 
 2.
 
-le ministère public;
+le procureur général et les ministères publics;
 
 3.
 
-les avocats des mineurs;
-
-4.
-
-les juges d’instruction.
+les avocats des mineurs.
 
 § 54
 
@@ -786,18 +800,16 @@ Surveillance
 
 pénale, le Tribunal administratif celle de la juridiction administrative en dehors de
 l’administration.
-2 La Chambre d’accusation exerce la surveillance de la poursuite pénale.
+2 ... 16
 
 V. Territoire cantonal
-A. Districts et cercles
-§ 56
+A. Districts17
+§ 5618
 
 Divisions du canton
 
-1 Le territoire du canton est divisé en huit districts. La loi détermine leur étendue et
-
+Le territoire du canton est divisé en cinq districts. La loi détermine leur étendue et
 les tâches des autorités.
-2 La loi prévoit une division en cercles pour certaines tâches particulières.
 
 B. Communes
 § 57
@@ -808,16 +820,28 @@ Statut, types, tâches
 2 Les communes politiques assument les tâches locales dans la mesure où la loi ne
 
 prévoit pas la compétence d’autres collectivités. Elles confèrent le droit de cité.
-3 Les communes scolaires exercent les tâches relevant de l’éducation scolaire et de
 
-la formation. La loi règle leur statut, leur organisation et le territoire qu’elles recouvrent.
-4 Les communes bourgeoises gèrent les biens bourgeoisiaux.
+16
+17
+18
 
 12
+
+Abrogé en votation populaire du 29 nov. 2009. Garantie de l’Ass. féd. du 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 131.228
 
 Thurgovie
+
+3 Les communes scolaires exercent les tâches relevant de l’éducation scolaire et de
+
+la formation. La loi règle leur statut, leur organisation et le territoire qu’elles recouvrent.
+4 Les communes bourgeoises gèrent les biens bourgeoisiaux.
 
 § 58
 
@@ -847,7 +871,7 @@ du Conseil d’Etat.
 3 Les communes désignent leurs autorités, règlent les rapports de service de leur
 
 personnel, tiennent leurs comptes et exercent, dans leur domaine propre, leurs tâches
-de façon indépendante.14
+de façon indépendante.19
 § 60
 
 Collaboration intercommunale
@@ -868,6 +892,17 @@ créer des syndicats de communes ou à y adhérer.
 citoyens actifs des droits de participation suffisants. Les statuts des syndicats doivent
 être soumis à l’approbation du Conseil d’Etat.
 
+19
+
+Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 7 3304).
+
+13
+
+131.228
+
+Constitutions cantonales
+
 VI. Tâches de l’Etat
 A. Principes
 § 62
@@ -876,17 +911,7 @@ But de l’Etat
 
 L’Etat protège la liberté et favorise la prospérité du peuple, de la famille et de
 l’individu.
-14
-
-Accepté en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
-
-13
-
-131.228
 § 63
-
-Constitutions cantonales
 
 Compétence
 
@@ -930,6 +955,12 @@ conséquences.
 professionnelle permanente et accorde son soutien au recyclage.
 3 II peut faire office de médiateur entre les partenaires sociaux.
 
+14
+
+131.228
+
+Thurgovie
+
 § 68
 
 Santé
@@ -939,13 +970,6 @@ Santé
 3 Le canton surveille et coordonne le secteur de la santé. Il veille à l’existence d’une
 
 assistance médicale suffisante.
-
-14
-
-131.228
-
-Thurgovie
-
 § 69
 
 Hôpitaux, établissements de soins, réadaptation
@@ -990,7 +1014,7 @@ des écoles de degré secondaire supérieur.
 3 Le canton peut soutenir des écoles privées ou des établissements d’éducation. Le
 
 principe et l’existence de l’école publique doivent être sauvegardés.
-§ 7215
+§ 7220
 
 Hautes écoles, écoles spécialisées
 
@@ -999,7 +1023,17 @@ Hautes écoles, écoles spécialisées
 aux autres hautes écoles, aux écoles supérieures et aux écoles spécialisées.
 2 Il peut gérer ou soutenir de telles écoles.
 
+20
+
+Accepté en votation populaire du 13 juin 1999. Garanti par l’Ass. féd. le 14 juin 2000
+(FF 2000 3419 art. 1 ch. 6 1048).
+
+15
+
+131.228
 § 73
+
+Constitutions cantonales
 
 Bourses
 
@@ -1009,18 +1043,7 @@ Le canton accorde des contributions ou des prêts pour le financement de la form
 Formation des adultes
 
 Le canton et les communes encouragent la formation des adultes.
-
-15
-
-Accepté en votation populaire du 13 juin 1999. Garantie par l’Ass. féd. le 14 juin 2000
-(FF 2000 3419 art. 1 ch. 6 1048).
-
-15
-
-131.228
 § 75
-
-Constitutions cantonales
 
 Culture
 
@@ -1068,6 +1091,12 @@ communication.
 
 ports.
 
+16
+
+131.228
+
+Thurgovie
+
 5. Economie
 § 80
 
@@ -1079,13 +1108,6 @@ thurgovienne.
 2 Ils peuvent soumettre l’exercice des activités économiques à des règles de police
 
 dans la mesure où l’exigent l’ordre et la sécurité publics.
-
-16
-
-131.228
-
-Thurgovie
-
 § 81
 
 Agriculture et économie forestière
@@ -1141,6 +1163,12 @@ du commerce du sel.
 2 II peut en concéder l’exploitation.
 3 Les droits privés existants demeurent réservés.
 
+17
+
+131.228
+
+Constitutions cantonales
+
 VII. Régime financier
 § 85
 
@@ -1150,13 +1178,7 @@ Compétence en matière fiscale
 2 Les communes politiques et les communes scolaires ont le droit de prélever des
 
 impôts sous forme de suppléments aux impôts principaux.
-
-17
-
-131.228
 § 86
-
-Constitutions cantonales
 
 Impôts principaux
 
@@ -1203,6 +1225,13 @@ Eglises nationales de droit public reconnues.
 Organisation
 
 1 Les Eglises nationales règlent leurs affaires internes de façon indépendante.
+
+18
+
+131.228
+
+Thurgovie
+
 2 Elles règlent les affaires qui concernent aussi bien le domaine étatique que le
 
 domaine ecclésiastique dans un acte normatif qui doit être conforme aux principes
@@ -1211,13 +1240,6 @@ l’Eglise nationale et doit être approuvé par le Grand Conseil.
 3 L’autorité supérieure de chaque Eglise nationale est un parlement. Celui-ci adopte
 
 la loi d’organisation et élit les organes d’exécution.
-
-18
-
-131.228
-
-Thurgovie
-
 § 93
 
 Paroisses
@@ -1262,19 +1284,19 @@ dans les formes prescrites par la présente constitution.
 3 Les tâches que le canton assume en vertu d’une loi au moment de l’entrée en
 
 vigueur de la présente constitution ne nécessitent pas de fondement dans la constitution, pour autant qu’elles ne soient pas élargies.
+
+19
+
+131.228
 § 97
+
+Constitutions cantonales
 
 Référendum concernant les projets en cours
 
 Les textes normatifs adoptés par le Grand Conseil au moment de l’entrée en vigueur
 de la présente constitution sont soumis au vote du peuple selon l’ancien droit.
-
-19
-
-131.228
 § 98
-
-Constitutions cantonales
 
 Districts et communes
 
@@ -1288,7 +1310,16 @@ l’entrée en vigueur de la présente constitution. Par la suite, la loi désig
 3 Les nouveaux régimes prévus par les al. 1 et 2 doivent être mis sur pied dans les 15
 
 ans suivant l’entrée en vigueur de la présente constitution.
-§ 9916
+§ 9921
+
+Fin des périodes de fonction en cours
+
+Les juges de paix, les fonctionnaires des offices des poursuites, les préfets et les
+vice-préfets (Bezirksstatthalter und Vizestatthalter), les juges d’instruction, les
+avocats des mineurs, les procureurs et les membres et suppléants des tribunaux de
+district, de la Chambre d’accusation et de la Cour suprême qui sont en fonction au
+moment de l’entrée en vigueur de la présente loi verront leur mandat s’achever au
+moment de l’entrée en vigueur du code de procédure civile, suisse du code de procédure pénale suisse et de la loi fédérale sur la procédure pénale applicable aux mineurs.
 § 100
 
 Entrée en vigueur
@@ -1302,12 +1333,12 @@ présente constitution remplace la constitution du canton de Thurgovie du
 
 par le peuple et l’octroi de la garantie par les Chambres fédérales.
 
-16
+21
 
 20
 
-Abrogé en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 7 3304).
+Accepté en votation populaire du 29 nov. 2009. Garanti par l’Ass. féd. le 8 déc. 2010
+(FF 2011 255 art. 1 ch. 2, 2010 4463).
 
 131.228
 
@@ -1403,7 +1434,7 @@ D. Autorités judiciaires
 Thurgovie
 
 V. Territoire cantonal
-A. Districts et cercles
+A. Districts
 § 56 .......................................................................... Divisions du canton
 
 B. Communes
@@ -1480,7 +1511,7 @@ X. Dispositions transitoires et finales
 § 96 ................................................................ Validité du droit antérieur
 § 97 ....................................Référendum concernant les projets en cours
 § 98 ...................................................................... Districts et communes
-§ 99 .............................................................................................. Abrogé
+§ 99 .............................................. Fin des périodes de fonction en cours
 § 100 ........................................................................... Entrée en vigueur
 
 24
