@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Verfassung der Republik und des Kantons Jura, vom 20. März 1977"
 lang: "de"
-version: "2009-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20091210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20091210-de-pdf-a.pdf"
+version: "2010-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20101208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20101208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 der Republik und des Kantons Jura
-vom 20. März 1977 (Stand am 10. Dezember 2009)
+vom 20. März 1977 (Stand am 8. Dezember 2010)
 
 Das jurassische Volk
 im Bewusstsein seiner Verantwortung vor Gott und den Menschen, in der Absicht,
@@ -261,11 +261,6 @@ und ihrer wirtschaftlichen oder sozialen Lage Hilfe brauchen.
 3 Sie fördern die Eingliederung der Wanderbevölkerung in ihre jurassische soziale
 
 Umwelt.
-Art. 19
-
-Recht auf Arbeit
-
-1 Das Recht auf Arbeit ist anerkannt.
 
 4
 
@@ -273,6 +268,11 @@ Recht auf Arbeit
 
 Jura
 
+Art. 19
+
+Recht auf Arbeit
+
+1 Das Recht auf Arbeit ist anerkannt.
 2 Der Staat strebt mit Unterstützung der Gemeinden die Vollbeschäftigung an.
 3 Jeder Erwerbstätige hat Anspruch auf den Lohn, der ihm einen menschenwürdigen
 
@@ -915,11 +915,6 @@ Kantonale Volksinitiative: Voraussetzungen
 1 Zweitausend Stimmberechtigte oder acht Gemeinden können mit einer Initiative in
 
 der Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs die Annahme, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.13
-2 Fünftausend
-
-Stimmberechtigte können in der Form der allgemeinen Anregung
-verlangen, dass das Parlament das Standesinitiativrecht in Bundesangelegenheiten
-ausübt.
 
 11
 12
@@ -937,6 +932,12 @@ vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
 131.235
 
 Jura
+
+2 Fünftausend
+
+Stimmberechtigte können in der Form der allgemeinen Anregung
+verlangen, dass das Parlament das Standesinitiativrecht in Bundesangelegenheiten
+ausübt.
 
 3 Die Volksinitiative muss mit dem übergeordneten Recht vereinbar sein, darf nur
 
@@ -997,11 +998,6 @@ e.
 
 die Gesetze und Beschlüsse, die dem obligatorischen Referendum unterliegende Ausgaben zur Folge haben;
 
-f.
-
-die Verträge, Konkordate und anderen öffentlichrechtlichen Vereinbarungen,
-die von der Verfassung abweichen oder sie ergänzen oder die dem obligatorischen Referendum unterliegende Ausgaben zur Folge haben.
-
 Angenommen in der Volksabstimmung vom 26. Sept. 2004. Gewährleistungsbeschluss
 vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
 Angenommen in der Volksabstimmung vom 26. Sept. 2004. Gewährleistungsbeschluss
@@ -1012,9 +1008,15 @@ vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
 15
 
 131.235
-Art. 78
+f.
 
 Kantonsverfassungen
+
+die Verträge, Konkordate und anderen öffentlichrechtlichen Vereinbarungen,
+die von der Verfassung abweichen oder sie ergänzen oder die dem obligatorischen Referendum unterliegende Ausgaben zur Folge haben;
+
+g.17 das Staatsbudget gemäss Artikel 123a Absätze 4 und 6.
+Art. 78
 
 Fakultatives Referendum
 
@@ -1068,6 +1070,17 @@ Politische Parteien
 Der Staat anerkennt die Aufgabe der politischen Parteien und unterstützt deren
 Tätigkeit.
 
+17
+
+16
+
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
+
+131.235
+
+Jura
+
 3. Das Parlament
 Art. 82
 
@@ -1079,13 +1092,6 @@ Stellung
 4 Es übt die Oberaufsicht über die Regierung, die Verwaltung und die richterlichen
 
 Behörden aus.
-
-16
-
-131.235
-
-Jura
-
 Art. 83
 
 Gesetzgebungsbefugnis
@@ -1144,7 +1150,12 @@ jede nicht gesetzlich festgelegte Ausgabe zu beschliessen, sofern es sich um
 eine einmalige Ausgabe von mehr als 5/10'000 oder um eine wiederkehrende
 Ausgabe von mehr als 5/100'000 der Einnahmen des letzten Staatsvoranschlags handelt;
 
+17
+
+131.235
 h.
+
+Kantonsverfassungen
 
 über den Abschluss von Immobiliengeschäften und von Bürgschaften sowie
 über die Beteiligung an Wirtschaftsunternehmen zu beschliessen, sofern die
@@ -1167,12 +1178,6 @@ in Kompetenzstreitigkeiten zu entscheiden, in denen der Verfassungsgerichtshof P
 l.
 
 das Begnadigungsrecht auszuüben;
-
-17
-
-131.235
-
-Kantonsverfassungen
 
 m. Amnestie zu gewähren;
 n.
@@ -1214,6 +1219,9 @@ Art. 87
 Einberufung
 
 Das Parlament tritt auf Einberufung durch den Präsidenten zusammen:
+
+18
+
 a.
 
 in den im Geschäftsreglement vorgesehenen Fällen;
@@ -1229,6 +1237,10 @@ auf Verlangen der Regierung;
 d.
 
 wenn 12 Abgeordnete es unter Angabe der Verhandlungsgegenstände verlangen.
+
+131.235
+
+Jura
 
 Art. 88
 
@@ -1246,13 +1258,6 @@ Art. 89
 Stellung
 
 1 Die Regierung leitet die Politik des Kantons.
-
-18
-
-131.235
-
-Jura
-
 2 Sie übt die vollziehende Gewalt aus und führt die Verwaltung.
 3 Sie vertritt den Staat.
 
@@ -1306,6 +1311,12 @@ b.
 
 dem Parlament zu Beginn jeder Legislaturperiode ein allgemeines Regierungsprogramm vorzulegen;
 
+19
+
+131.235
+
+Kantonsverfassungen
+
 c.
 
 dem Parlament am Ende jeder Legislaturperiode einen Bericht über die Verwirklichung ihres Regierungsprogramms vorzulegen;
@@ -1334,11 +1345,6 @@ die Gesetze, Dekrete und Beschlüsse sowie die Gerichtsurteile zu vollziehen;
 i.
 
 die Arbeit der Behörden zu koordinieren und die Verwaltung in den Schranken des Gesetzes zu organisieren;
-19
-
-131.235
-
-Kantonsverfassungen
 
 j.
 
@@ -1386,6 +1392,12 @@ Kollegialitätsprinzip
 1 Die Regierung handelt als Kollegialbehörde.
 2 Die wichtigen Geschäfte fallen immer in ihre Zuständigkeit.
 
+20
+
+131.235
+
+Jura
+
 Art. 96
 
 Departemente
@@ -1411,13 +1423,6 @@ Konsultativrat der auswärtigen Jurassier
 
 Der Staat schafft einen Konsultativrat der Jurassier, die ausserhalb des Kantons
 Wohnsitz haben.
-
-20
-
-131.235
-
-Jura
-
 Art. 99
 
 Verwaltung
@@ -1437,17 +1442,31 @@ Art. 101
 Unabhängigkeit
 
 Die Gerichte sind unabhängig.
-Art. 10217
+Art. 10218
 
 Erstinstanzliches Gericht
 
 1 Die erstinstanzliche Gerichtsbarkeit wird für das ganze Kantonsgebiet vom Gericht
 
-erster Instanz ausgeübt.18
+erster Instanz ausgeübt.19
 2 Das Kantonsgericht entscheidet erstinstanzlich in den vom Gesetz vorgesehenen
 
 Fällen.
-Art. 10319
+
+18
+19
+
+Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
+vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+
+21
+
+131.235
+Art. 10320
+
+Kantonsverfassungen
 
 Kantonsgericht
 
@@ -1458,13 +1477,8 @@ Verfassungsgerichtshof
 
 1 Der Verfassungsgerichtshof des Kantonsgerichts überprüft die Verfassungsmässig-
 
-keit der Gesetze auf Antrag und vor deren Inkrafttreten.20
+keit der Gesetze auf Antrag und vor deren Inkrafttreten.21
 2 Er beurteilt in den Schranken des Gesetzes:
-
-17
-18
-19
-20
 
 a.
 
@@ -1480,22 +1494,8 @@ c.
 
 Streitigkeiten über die Ausübung der politischen Rechte, über die Gültigkeit
 kantonaler Wahlen und Abstimmungen und, auf Beschwerde hin, über die
-Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
-vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-
-21
-
-131.235
-
-Kantonsverfassungen
-
 Gültigkeit von Wahlen und Abstimmungen in den Bezirken und den Gemeinden;
+
 d.
 
 Kompetenzstreitigkeiten zwischen kantonalen Behörden, sofern der Verfassungsgerichtshof nicht selber Partei ist;
@@ -1509,16 +1509,36 @@ Art. 105
 Jugendliche
 
 Der Jugendschutz untersteht in Strafsachen einer besonderen Gerichtsbarkeit.
-Art. 10621
+Art. 10622
 
 Strafuntersuchung und Staatsanwaltschaft
 
 Die Strafverfolgung wird von der Staatsanwaltschaft wahrgenommen.
-Art. 10722
+Art. 10723
 
 Organisation, Befugnisse und Verfahren
 
 Das Gesetz regelt die Einzelheiten der Wahl der richterlichen Behörden, ihrer Organisation, ihrer Befugnisse sowie das Verfahrensrecht unter Vorbehalt des Bundesrechts.
+
+20
+21
+22
+23
+
+22
+
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+
+131.235
+
+Jura
 
 V. Die Bezirke und die Gemeinden
 1. Die Bezirke
@@ -1526,10 +1546,10 @@ Art. 108
 
 Rechtsstellung
 
-1 Die Bezirke sind kantonale Verwaltungskreise.23
+1 Die Bezirke sind kantonale Verwaltungskreise.24
 2 Das Gesetz regelt ihre Organisation.
 3 Es bestimmt die Art der Wahl ihrer Behörden und deren Aufgaben.
-4 …24
+4 …25
 
 Art. 109
 
@@ -1537,26 +1557,6 @@ Anzahl und Grenzen
 
 1 Das Kantonsgebiet ist in drei Bezirke eingeteilt: Delsberg, Freiberge, Pruntrut.
 2 Die Grenzen der Bezirke werden durch das Gesetz festgelegt.
-
-21
-22
-23
-24
-
-22
-
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
-der BVers vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-Aufgehoben in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss der
-BVers vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-
-131.235
-
-Jura
 
 2. Die Gemeinden
 a. Allgemeine Bestimmungen
@@ -1587,7 +1587,21 @@ und durch eine ausserordentliche Verwaltung ersetzen.
 5 Können die Gemeindeorgane nicht bestellt werden, so setzt die Regierung eine
 
 ausserordentliche Verwaltung ein.
+
+24
+25
+
+Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
+der BVers vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+Aufgehoben in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss der
+BVers vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+
+23
+
+131.235
 Art. 112
+
+Kantonsverfassungen
 
 Zusammenschluss, Teilung, Grenzänderung
 
@@ -1618,11 +1632,6 @@ Gemeinden.
 
 Gemeindeverbands beschliessen und dessen Gründungsurkunde und Reglement
 erstellen.
-23
-
-131.235
-
-Kantonsverfassungen
 
 b. Die Einwohnergemeinden
 Art. 114
@@ -1647,6 +1656,9 @@ Art. 116
 Organe
 
 Die Einwohnergemeinde muss die folgenden Organe haben:
+
+24
+
 a.
 
 die stimmberechtigten Einwohner;
@@ -1658,6 +1670,10 @@ den Gemeinderat;
 c.
 
 die vom Gesetz bestimmten ständigen Kommissionen.
+
+131.235
+
+Jura
 
 Art. 117
 
@@ -1688,13 +1704,6 @@ Gemeinderat
 
 meinde.
 2 Der Gemeindepräsident hat den Vorsitz.
-
-24
-
-131.235
-
-Jura
-
 3 Die Wahl, die Befugnisse, die Organisation und der Geschäftsgang des Gemeinde-
 
 rats werden durch das Gesetz geregelt, das auf das Gemeindereglement verweisen
@@ -1716,7 +1725,13 @@ gen Steuern und anderen öffentlichen Abgaben.
 2 Die öffentlichen Abgaben werden durch Gesetz eingeführt und in den Grundzügen
 
 geregelt.
+
+25
+
+131.235
 Art. 122
+
+Kantonsverfassungen
 
 Steuerpflicht
 
@@ -1738,18 +1753,51 @@ fentlichen Aufgaben ausgehen.
 4 Das Gesetz regelt die Grundsätze der Verwaltung der öffentlichen Finanzen.
 5 Der Staat organisiert die Kontrolle der Kantons- und der Gemeindefinanzen.
 
+Art. 123a26
+
+Schuldenbremse
+
+1 Das Staatsbudget muss einen Selbstfinanzierungsgrad von 80 % oder höher aufwei-
+
+sen.
+2 Im Falle eines Bilanzfehlbetrags oder falls die Bruttoschuld um das Anderthalbfa-
+
+che höher ist als der für die kantonalen Steuereinnahmen budgetierte Betrag, muss
+der Selbstfinanzierungsgrad mindestens 100 % betragen.
+3 Das Parlament kann mit einer Mehrheit von mindestens zwei Dritteln der Stimmen
+
+der Parlamentsmitglieder von den Absätzen 1 und 2 abweichen, wenn ausserordentliche Umstände dies erfordern; es kann indessen nicht während zweier aufeinander
+folgender Jahre davon abweichen.
+4 Falls eine Mehrheit von zwei Dritteln der Parlamentsmitglieder nicht erreicht
+werden kann oder wenn das Parlament von den Absätzen 1 und 2 im Vorjahr abgewichen ist, muss ein Staatsbudget, welches deren Anforderungen nicht entspricht,
+obligatorisch dem Volk zur Abstimmung unterbreitet werden.
+5 Nimmt das Volk das Staatsbudget an, so kann die Ausnahmeregelung im Sinne von
+
+Absatz 3 auf das nächste Budget wieder Anwendung finden.
+6 Lehnt das Volk das Staatsbudget ab, so arbeitet das Parlament ein neues aus. Falls
+
+dieses den Anforderungen der Absätze 1 und 2 nicht entspricht, ist es obligatorisch
+dem Volk zur Abstimmung zu unterbreiten.
+7 Im Weiteren regelt das Gesetz die Einzelheiten der Schuldenbremse.
+
+26
+
+26
+
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
+
+131.235
+
+Jura
+
 Art. 124
 
 Öffentlichkeit von Rechnung und Voranschlag
 
 Voranschlag und Rechnung des Staates, der Gemeinden, der Gemeindeverbände,
 ihrer Anstalten und Einrichtungen sind öffentlich.
-25
-
-131.235
 Art. 125
-
-Kantonsverfassungen
 
 Finanzierung
 
@@ -1788,16 +1836,17 @@ Anerkannte Kirchen
 1 Die römisch-katholische Kirche und die evangelisch-reformierte Kirche des Kan-
 
 tons sind als Körperschaften des öffentlichen Rechts anerkannt.
+
+27
+
+131.235
+
+Kantonsverfassungen
+
 2 Das Parlament kann andere Kirchen von Bedeutung und dauerndem Bestand als
 
 Körperschaften des öffentlichen Rechts anerkennen.
 3 Die anderen religiösen Gemeinschaften unterstehen dem Privatrecht.
-
-26
-
-131.235
-
-Jura
 
 Art. 131
 
@@ -1841,7 +1890,7 @@ Zuschlägen auf den vom Gesetz näher bestimmten Steuern erheben.
 Kirchensteuern mit.
 3 Entscheide der anerkannten Kirchen oder deren Kirchgemeinden in Steuersachen
 
-unterliegen der Beschwerde gemäss dem anwendbaren Recht.25
+unterliegen der Beschwerde gemäss dem anwendbaren Recht.27
 4 Das Gesetz bestimmt, in welchen Fällen der Staat den Kirchen Beiträge leistet.
 
 VIII. Revision der Verfassung
@@ -1851,24 +1900,22 @@ Grundsatz
 
 1 Die Verfassung kann ganz oder teilweise geändert werden.
 2 Jede Revision muss der Volksabstimmung unterbreitet werden.
+27
+
+28
+
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+
+131.235
+
+Jura
 
 Art. 136
 
 Teilrevision
 
 1 Die Teilrevision wird nach dem Gesetzgebungsverfahren durchgeführt.
-
-25
-
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-
-27
-
-131.235
-
-Kantonsverfassungen
-
 2 Sie kann einen oder mehrere Artikel umfassen.
 3 Sie darf nur einen Gegenstand betreffen.
 
@@ -1883,7 +1930,7 @@ das Parlament beantragt.
 3 Wird der Verfassungszusatz abgelehnt, so unterbreitet das Parlament dem Volk
 
 innert eines Jahres einen neuen Entwurf.
-Art. 13826
+Art. 13828
 
 Gebietsveränderungen
 
@@ -1901,12 +1948,6 @@ nicht aufgrund eines vom Verfassungsrat ausgearbeiteten und von den Stimmberecht
 2 Die Gesetzgebung wird zur Gesetzgebung der Republik und des Kantons Jura und
 
 bleibt es, solange sie nicht in der von der Verfassung vorgeschriebenen Form geändert wird.
-Art. 4
-1 Der Verfassungsrat ist als Parlament tätig bis zu dem Tag, an dem sich das jurassi-
-
-sche Parlament konstituiert.
-
-26
 
 28
 
@@ -1915,10 +1956,16 @@ Volksabstimmung vom 23. Juni 1974 unmittelbar betroffenen jurassischen Gebiets a
 Kantons ordnungsgemäss getrennt hat.» hat die Gewährleistung des Bundes nicht erhalten
 (Art. 1 des BB vom 28. Sept. 1977 – BBl 1977 III 256).
 
-Jura
+29
 
 131.235
 
+Kantonsverfassungen
+
+Art. 4
+1 Der Verfassungsrat ist als Parlament tätig bis zu dem Tag, an dem sich das jurassi-
+
+sche Parlament konstituiert.
 2 Er nimmt dessen Befugnisse wahr, ausgenommen jene nach Artikel 84 Buchstabe b
 
 der Verfassung.
@@ -1956,18 +2003,19 @@ Art. 10
 
 Geschäfte gehen auf die zuständigen Behörden der Republik und des Kantons Jura
 über, sobald diese sich konstituiert haben.
+30
+
+131.235
+
+Jura
+
 2 Das
 
 Büro des Verfassungsrates beziehungsweise die Regierung kann mit dem
 Kanton Bern vereinbaren, dass bestimmte hängige Geschäfte von den Berner Behörden erledigt werden, sofern die betroffenen Personen damit einverstanden sind.
-29
+Art. 1129
 
-131.235
-
-Kantonsverfassungen
-
-Art. 1127
-1 Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung28.
+1 Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung30.
 2 Durch Gesetz kann eine Übergangsfrist für die Einführung der neuen Gerichtsorga-
 
 nisation vorgesehen werden.
@@ -1979,23 +2027,21 @@ Parlament gewählt.
 
 Gerichtsorganisation die notwendigen Bestimmungen auf dem Verordnungsweg
 erlassen.
-Art. 1229
-Die Regierung bestimmt das Inkrafttreten dieser Änderung30.
-Art. 1331
+Art. 1231
 Die Regierung bestimmt das Inkrafttreten dieser Änderung32.
-Art. 1433
+Art. 1333
 Die Regierung bestimmt das Inkrafttreten dieser Änderung34.
+Art. 1435
+Die Regierung bestimmt das Inkrafttreten dieser Änderung36.
 
-27
-28
 29
 30
 31
 32
 33
 34
-
-30
+35
+36
 
 Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
 der BVers vom 14 Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
@@ -2011,9 +2057,11 @@ vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
 Es handelt sich um die Aufhebung von Art. 10 und die Änderungen der Art. 102 Abs. 1,
 103, 104 Abs. 1, 106, 107 und 134 Abs. 3.
 
+31
+
 131.235
 
-Jura
+Kantonsverfassungen
 
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -2058,11 +2106,13 @@ Ausgaben
 – Finanzierung 125
 – Kompetenz des Parlamentes 84 g
 – Kompetenz der Regierung 921b
-– obligatorisches Referendum 77 d, e, f
+– obligatorisches Referendum 77 d, e, f, g
 Auskunft, Rechts– Rechtsauskunftsdienst 611
 Ausländer
 – politische Rechte 73
 – Wanderbevölkerung 183
+
+32
 
 Bauwesen
 – Bau- und das Strassenwesen 48
@@ -2108,11 +2158,10 @@ Bezirke
 Behörden 651
 – Anzahl und Grenzen 109
 – Rechtsstellung 108
+
+Jura
+
 – unvereinbare Ämter 622, 3
-
-31
-
-131.235
 – Wiederwahl der Mitglieder der
 Behörden 664
 Bildung
@@ -2160,9 +2209,7 @@ Eigentum Garantie 12
 Enteignung 122
 Entzug der politischen Rechte 704
 
-32
-
-Kantonsverfassungen
+131.235
 
 Erwachsene Kultur und Bildung 42, 43
 Familie
@@ -2181,6 +2228,7 @@ durch das Parlament 84 e
 – Steuerpflicht 122
 – Verwaltung der öffentlichen Finanzen
 – Allgemeine Bestimmungen 123
+– Schuldenbremse 123a
 – Öffentlichkeit von Rechnung und
 Voranschlag 124
 – Finanzierung 125
@@ -2214,11 +2262,12 @@ Gedanken Freiheit 8 e
 – in der Schule 344
 Gemeinden
 – Allgemeine Bestimmungen 110–113
+
+33
+
+131.235
 – Einwohnergemeinden
 – Aufgaben 114
-
-Jura
-
 – Generalrat 118
 – Gemeinderat 119
 – Organisation 115
@@ -2272,7 +2321,9 @@ s. Behörden, richterliche
 Gerichtsurteile
 – Vollzug 922h
 
-131.235
+34
+
+Kantonsverfassungen
 
 Geschäftsberichte
 – der Regierung, der Gerichte Gerichte und
@@ -2324,12 +2375,11 @@ Beteiligungen an Wirtschaftsunternehmen
 – Kompetenz des Parlamentes 84 h
 – Kompetenz der Regierung 921 c
 – fakultatives Referendum 78 d
+
+Jura
+
 Information der Öffentlichkeit
 – über die Tätigkeit der Behörden 681
-
-33
-
-131.235
 – über wichtige Vorhaben 682
 Initiative
 – des Staates in Bundesangelegenheiten 752, 78 f
@@ -2376,14 +2426,11 @@ Kirchen
 – Finanzen 134
 – Kirchgemeinden 133
 – Kirchenverfassung 1312, 3, 1331
+
+131.235
 – Mitgliedschaft in einer anerkannten
 Kirche 132
 – Streitigkeiten über die Autonomie 1042b
-
-34
-
-Kantonsverfassungen
-
 Klagen und Beschwerden 92 l
 Kollegialität 95
 Kompetenzdelegation 59, 60
@@ -2430,11 +2477,13 @@ Mediation
 – Schlichtungsstelle für Verwaltungsangelegenheiten 612
 Meinung Freiheit 8 f
 Menschenwürde Grundrecht 7
+
+35
+
+131.235
+
 Mieter Schutz gegen Missbräuche 223
 Migranten s. Wanderbevölkerung
-
-Jura
-
 Militär
 – Verfügbarkeit von kantonalen Truppen
 922g
@@ -2486,11 +2535,14 @@ Parlament 82–88
 – Wahlen
 – der Abgeordneten 741a
 – Verhältniswahlverfahren 745
+
+36
+
+Kantonsverfassungen
+
 – Wiederwahl
 – der Abgeordneten 661
 – Präsident, Vizepräsident 663
-
-131.235
 – unvereinbare Ämter 621, 4
 Parlamentarier s. Abgeordnete
 Parteien, politische 81
@@ -2534,6 +2586,7 @@ durch das Parlament 84 d
 Rechnung und Voranschlag
 – Kompetenz des Parlamentes 84 f
 – Kompetenz der Regierung 922e
+– Schuldenbremse 123a
 – Öffentlichkeit 124
 Rechte
 – bei den ersten Wahlen
@@ -2542,13 +2595,12 @@ UeB 63
 – Grundrechte 6–16
 – politische Rechte 70–81
 – Rechtsgleichheit 61
+
+Jura
+
 – Streitigkeiten über die Ausübung der
 politischen Rechte 1042c
 – Wirkungen der Grundrechte 14
-
-35
-
-131.235
 – Rechte
 – auf Leben und auf körperliche und
 geistige Unversehrtheit 8 a
@@ -2601,15 +2653,13 @@ Richter
 – Amtsdauer 651
 – Recht auf den verfassungsmässigen
 Richter 91
+
+131.235
 – Rechtsschutz
 – im Allgemeinen 9
 – unvereinbare Ämter 621, 3, 4, 6
 Rückwirkung von Gesetzen 58
-
-36
-
-Kantonsverfassungen
-
+Schuldenbremse 123a
 Schule 32–41
 Schulrat 41
 Schutz
@@ -2658,14 +2708,16 @@ Ständerat
 – Verhältniswahlverfahren 745
 – Volkswahl 741 c, UeB 7
 – Wiederwahl der Abgeordneten 661
+
+37
+
+131.235
+
 Steuern
 – und Abgaben 121, 122
 – Kirchensteuer 134
 Strafuntersuchung 106
 Strassen s. Bau- und Strassenwesen
-
-Jura
-
 Streik Recht 20 g
 Teilnahme
 – Mitbestimmung in den Unternehmen 20 d
@@ -2713,15 +2765,18 @@ Verfassung
 – des Kantons Bern UeB 2
 – des Kantons Jura
 – Inkrafttreten UeB 1
+
+38
+
+Kantonsverfassungen
+
 – Kantonale Volksinitiative für Verfassungsänderungen
 – Voraussetzungen 75
 – Verfahren 76
 – Revision
 – Derogation, Notrecht 60
-
-131.235
 – Kompetenz des Parlamentes 831a
-– Obligatorisches Referendum 77 a, b
+– obligatorisches Referendum 77 a, b
 – Prinzip 135
 – Teilrevision 136, 77 b, 831 a, 3
 – Totalrevision 137
@@ -2764,16 +2819,15 @@ Verwaltung
 – ausserordentliche Verwaltung 1114, 5
 – Kirchensteuer 1342
 – Leitung der Verwaltung 892
+
+Jura
+
 – Oberaufsicht 824
 – Organisation 922i
 – Regierung s. Regierung
 – richterlichen Behörden
 s. Behörden, richterliche
 – Sitz der kantonalen Verwaltung 693
-
-37
-
-131.235
 – unabhängige Schlichtungsstelle für
 Verwaltungsangelegenheiten 612
 – unvereinbare Ämter 62–64
@@ -2809,13 +2863,10 @@ Wahlen, Ernennungen
 – die Mitglieder des Kantonsgerichts, den
 Staatsanwalt und die Mitglieder der anderen vom Gesetz bezeichneten Behörden 84 a
 – durch die Regierung
+
+131.235
 – Beamte 921 a
 – erste Wahl und Konstitution von Parlament und Regierung UeB 6
-
-38
-
-Kantonsverfassungen
-
 – Streitigkeiten über deren Rechtmässigkeit
 1042c
 – Volkswahlen
@@ -2855,3 +2906,11 @@ Zusammenarbeit
 den um Solidarität bemühten Völkern 4
 – Entwicklungszusammenarbeit mit den
 benachteiligten Völkern 53
+
+39
+
+131.235
+
+40
+
+Kantonsverfassungen
