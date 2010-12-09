@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101201-it-pdf-a.pdf"
+version: "2010-12-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101210-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° dicembre 2010)
+del 16 maggio 2007 (Stato 10 dicembre 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -250,8 +250,8 @@ trattati destinati al consumo umano e abroga la decisione
 4
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dal n. I dell’O del UFV del 25 nov. 2010, in vigore dal 1° dic. 2010
-(RU 2010 5541).
+Aggiornato dal n. I dell’O del UFV del 25 nov. 2010 (RU 2010 5541) e del 6 dic. 2010,
+in vigore dal 10 dic. 2010 (RU 2010 6289).
 
 916.443.106
 
@@ -589,11 +589,13 @@ Decisione 2006/766/CE della Commissione, del 6 novembre
 cui sono autorizzate le importazioni di molluschi bivalvi,
 echinodermi, tunicati, gasteropodi marini e prodotti della
 pesca, GU L 320 del 18.11.2006, pag. 53;
-modificata in ultimo dalla decisione 2010/602/UE della Commissione, del 6 ottobre 2010, che modifica l’allegato II della
-decisione 2006/766/CE per quanto concerne la voce relativa
-alla Serbia nell’elenco dei paesi terzi e dei territori da cui sono
-autorizzate le importazioni di prodotti della pesca destinati al
-consumo umano, GU L 264 del 7.10.2010, pag. 17.
+modificata in ultimo dalla decisione 2010/725/UE della Commissione, del 26 novembre 2010, recante modifica all’allegato
+I della decisione 2006/766/CE per quanto riguarda il titolo e la
+voce relativa al Cile nell’elenco dei paesi terzi da cui sono
+autorizzate le importazioni di molluschi bivalvi, echinodermi,
+tunicati e gasteropodi marini vivi, congelati o trasformati
+destinati al consumo umano, GU L 312 del 27.11.2010,
+pag. 45.
 
 2. Aziende di Paesi terzi autorizzate
 Categoria
