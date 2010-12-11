@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/58129/fr"
+version: "2010-12-12"
+source: "https://www.lexfind.ch/tolv/58130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 de la filière du certificat de culture générale de
 l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget
 
-Etat en
-août 2009
+Etat au
+12 décembre 2010
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -42,51 +42,117 @@ lois ou règlements.
 II. Admissions
 Elèves régulierère-s
 
-Art. 2 1Sont admis-e-s en filière de certificat de culture générale les élèves
-promu-e-s du degré 9 de la section maturité ou de la section moderne de
-l'école secondaire ou d'une classe de raccordement reconnue du canton de
-Neuchâtel.
+Art. 21)
+
+1
+
+Sont admis-e-s en filière de certificat de culture générale les élèves:
+
+– de la section de maturités qui remplissent les conditions de promotion;
+– de la section moderne qui remplissent les conditions de promotion au terme
+des premier et second semestres de 9e année et ont un total de 18 points
+au moins dans le groupe I (français, allemand, anglais ou italien et
+mathématiques);
+– de la section moderne qui ont réussi l'examen d'admission et sont promu-es en fin de 9e année avec un total de 18 points au moins dans le groupe I;
+– de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
+promu-e-s en fin de 9e année avec un total de 15 points en français,
+allemand et mathématiques;
+– d'une classe de raccordement reconnue du canton de Neuchâtel et qui sont
+promu-e-s au terme du premier et du second semestres de raccordement
+avec un total de 18 points au moins dans les disciplines suivantes: français,
+allemand, anglais et mathématiques;
+– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
+promu-e-s en fin d'année avec un total de 18 points en français, allemand,
+anglais et mathématiques.
+o
+
+FO 2006 N 6
+1)
+Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010
+
+1
+
+411.122.10
 2
 
 Les élèves qui ont suivi une école officielle dans un autre canton sont admise-s en qualité d'élèves régulier-ère-s s'ils-elles satisfont aux conditions
 d'admission dans une école de culture générale du canton concerné.
-Elèves admis-e-s
-provisoirement et
-examen
+Examen
 d'admission
 
-Art. 3 1Les candidat-e-s qui viennent de l'enseignement privé ou qui ont
-accompli leur scolarité à l'étranger sont astreint-e-s à un examen d'admission
-qui porte sur le français, l'allemand et les mathématiques.
+Art. 32) 1Peuvent se présenter à un examen d'admission qui porte sur le
+français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
+provenant:
+– de la section moderne qui au terme du premier semestre de 9e année ne
+remplissent pas les conditions énumérées à l'article 2;
+– de la section préprofessionnelle qui au terme du premier semestre de 9e
+année ont un total de 15 points en français, allemand et mathématiques, et
+pour autant qu'ils-elles remplissent les conditions de promotion. Ces élèves
+sont exempté-e-s de l'examen d'anglais;
+– d'une classe de raccordement qui au terme du premier semestre sont
+promus mais ne remplissent pas les conditions énumérées à l'article 2.
 2
 
-Un examen peut également être exigé des candidat-e-s qui désirent entrer
-dans une classe autre que la première année.
-
+Les élèves qui viennent de l'enseignement privé ou qui ont accompli leur
+scolarité à l'étranger, ainsi que ceux-celles qui souhaitent entrer dans une
+classe autre que la première année, sont astreints à un examen d'admission.
+Dans ce cas, l'admission est conditionnelle. Les élèves justifiant d'une
+préparation antérieure suffisante peuvent être dispensé-e-s de l'examen
+d'admission.
 3
 
 Les élèves qui justifient d'une préparation antérieure suffisante peuvent être
 dispensé-e-s de cet examen.
-
 4
 
 Les élèves venant de la section de préapprentissage du Centre professionnel
 du Littoral neuchâtelois (CPLN) ou du Centre interrégional de formation des
 Montagnes neuchâteloises (CIFOM) peuvent être admis-e-s sur dossier.
-o
-
-FO 2006 N 6
-
-1
-
-411.122.10
 5
 
 Les admissions régies par les alinéas 1 et 4 de l'article 3 sont provisoires pour
 un semestre. Si les résultats des candidat-e-s sont insuffisants ou si leur
 comportement ne donne pas satisfaction, leur admission peut être refusée à la
 fin de la période probatoire et les élèves doivent quitter le lycée.
+Admission
+conditionnelle
 
+Art. 3a3)
+
+1
+
+Sont admis conditionnellement:
+
+– les élèves provenant de la section moderne qui remplissent les conditions
+énumérées à l'article 2 au terme du premier semestre de 9e année ou qui
+ont réussi l'examen d'admission, mais sont promu-e-s en fin de 9e année
+avec un total de moins de 18 points dans le groupe I;
+– les élèves provenant de la section préprofessionnelle qui ont réussi
+l'examen d'admission, mais sont promus en fin de 9e année avec un total de
+moins de 15 points en français, allemand et mathématiques;
+– les élèves provenant de la classe de raccordement qui remplissent les
+conditions énumérées à l'article 2 au terme du premier semestre ou qui ont
+réussi l'examen d'admission, mais sont promu-e-s en fin d'année avec un
+total de moins de 18 points dans les disciplines suivantes: français,
+allemand, anglais, mathématiques.
+2
+
+Les élèves admis-e-s et provenant de section préprofessionnelle doivent
+rattraper l'apprentissage de l'anglais avant la rentrée scolaire.
+2)
+3)
+
+2
+
+Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010
+Introduit par A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010
+
+411.122.10
+3
+
+En cas d'admission conditionnelle, les élèves doivent être promu-e-s au terme
+du premier semestre d'enseignement. En cas de non-promotion, l'admission
+régulière peut être refusée et l'élève doit quitter l'école
 En particulier
 
 Art. 4 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
@@ -101,7 +167,6 @@ d'auditeur-trice-s (échanges scolaires, admissions futures).
 Les auditeur-trice-s sont astreint-e-s aux mêmes obligations que les élèves
 régulier-ère-s. La direction peut les exclure du lycée si leur comportement ne
 donne pas satisfaction.
-
 Clause d'âge
 
 Art. 6 En règle générale, les élèves et auditeur-trice-s dont l'âge dépasse de
@@ -111,7 +176,7 @@ peuvent être admis-e-s. La direction étudie et juge chaque cas pour lui-même.
 III. Durée des études et fréquentation des cours
 Durée
 
-Art. 71)
+Art. 74)
 
 1
 
@@ -133,18 +198,15 @@ Des manifestations scolaires telles que journées hors-cadre, conférences,
 récitals, spectacles, concerts, visites, séminaires, cérémonies, peuvent être
 déclarées obligatoires par la direction, même si elles sortent de l'horaire de la
 classe.
-
 3
 
 En cas d'absences non justifiées, l'élève encourt les sanctions prévues par le
 présent règlement.
-
 4
 
 Une trop grande irrégularité sans motif valable peut entraîner des sanctions
 allant jusqu'à l'interdiction de se présenter aux examens, voire à l'exclusion du
 lycée.
-
 Elèves mineur-e-s
 
 Art. 9 1Pour les élèves mineur-e-s, toute absence due à la maladie doit être
@@ -158,19 +220,17 @@ représentantes légaux-ales en aient fourni l'autorisation, les élèves mineur
 sont habilité-e-s à rédiger et signer eux-elles-mêmes les excuses justifiant
 leurs absences. La direction peut retirer ce droit à un élève lorsque les
 circonstances l'exigent.
-
-1)
-
-2
-
-Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-
-411.122.10
 3
 
 En cas d'absences répétées ou de longue durée, un certificat médical peut
 être exigé.
+4)
 
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+3
+
+411.122.10
 Demandes de
 congé
 
@@ -199,7 +259,6 @@ majeur-e est habilité-e à signer lui-elle-même ses excuses et requêtes.
 
 En cas d'abus avéré, l'élève encourt les sanctions prévues par le présent
 règlement.
-
 Comportement
 des élèves
 
@@ -232,13 +291,14 @@ semaines et interdiction de se présenter aux examens;
 – exclusion de l'élève, sur préavis de la conférence de classe et du Conseil
 de direction.
 
-3
-
-411.122.10
 Dispenses
+
+4
 
 Art. 15 1La direction peut dispenser de certains cours les candidat-e-s qui
 sont en mesure de justifier d'une formation de base étendue dans les
+
+411.122.10
 disciplines inscrites au plan d'études. Les élèves au bénéfice d'une telle
 dispense doivent néanmoins subir les épreuves d'évaluation.
 2
@@ -261,7 +321,6 @@ et/ou des interrogations orales.
 Chaque discipline d'enseignement du cursus obligatoire fait l'objet d'une note
 annuelle, à l'exception de l'éducation physique et de l'expression qui font l'objet
 d'une appréciation.
-
 3
 
 Pour les disciplines faisant l'objet d'une note, les résultats figurant dans le
@@ -272,7 +331,6 @@ satisfaisant aux exigences minimales.
 
 Pour les disciplines faisant l'objet d'une mention, les résultats sont appréciés
 avec les mentions suivantes: "très bien", "bien", "suffisant", "insuffisant".
-
 Moyenne
 semestrielle
 
@@ -292,7 +350,6 @@ exprimée en points et demi-points.
 Quand la note annuelle ou de certificat est la combinaison des moyennes
 annuelles de plusieurs disciplines, la pondération de la moyenne des
 disciplines se fait au prorata du nombre d'heures enseignées.
-
 3
 
 Toutefois, en établissant cette note, le-la maître-sse tient compte de
@@ -313,14 +370,14 @@ et n'influencent pas la promotion.
 La moyenne générale de toutes les moyennes annuelles se calcule au
 centième et est arrondie au dixième supérieur à partir de cinq centièmes.
 
-4
+5
 
 411.122.10
 V. Conditions de promotion de première et de deuxième années
 Conditions de
 promotion
 
-Art. 202) 1Pour être promu-e de première en deuxième année ou de deuxième
+Art. 205) 1Pour être promu-e de première en deuxième année ou de deuxième
 en troisième année, un-e élève doit satisfaire aux conditions cumulatives
 suivantes:
 – une moyenne générale de 4,0 au moins;
@@ -332,7 +389,6 @@ inférieure à 2 points.
 
 L'appréciation "insuffisant" des disciplines non notées est comptée comme
 une insuffisance intervenant dans les conditions de promotion.
-
 Promotion
 conditionnelle
 
@@ -345,7 +401,6 @@ ou l'autre des conditions de promotion.
 L'élève au bénéfice d'une promotion conditionnelle doit, au terme du premier
 semestre de l'année scolaire suivante, remplir les conditions de promotion.
 Dans le cas contraire, il-elle reprend sa formation dans le degré inférieur.
-
 Pouvoir de
 décision
 
@@ -365,7 +420,6 @@ La répétition d'une classe peut être refusée lorsque l'échec est dû à des
 absences fréquentes et injustifiées ou à des résultats très nettement
 insuffisants. Le Conseil de direction, sur préavis de la conférence de classe, se
 prononce sur chaque cas.
-
 3
 
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
@@ -373,14 +427,12 @@ comme un échec. Dans la mesure où cette interruption intervient après cette
 date, qu'elle est due à des circonstances indépendantes de la volonté de
 l'élève (maladie, accident, etc.) et qu'elle est attestée médicalement, la
 direction peut déroger à la règle ci-devant.
-
 4
 
 Au cours du cursus, une seule interruption des études avant le 31 décembre
 est possible. Dans la mesure où cette interruption est due à des circonstances
 indépendantes de la volonté de l'élève (maladie, accident, etc.) et qu'elle est
 attestée médicalement, la direction peut déroger à la règle ci-devant.
-
 Promotion en cas
 de répétition
 
@@ -388,11 +440,11 @@ Art. 24 En première et en deuxième années, un-e élève qui répète l'année
 doit satisfaire aux conditions de promotion dès la fin du premier semestre de
 l'année de répétition. Dans le cas contraire, il-elle doit quitter l'école.
 
-2)
+5)
+
+6
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-
-5
 
 411.122.10
 VI. Conditions d'obtention du certificat de culture générale
@@ -482,15 +534,15 @@ expression;
 éducation physique et sportive;
 travail personnel.
 
-Art. 283) 1Les matières suivantes font l'objet d'un examen de certificat de
+Art. 286) 1Les matières suivantes font l'objet d'un examen de certificat de
 culture générale, option santé:
 – français;
 – langue 2;
-3)
-
-6
+6)
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+7
 
 411.122.10
 – langue 3;
@@ -504,7 +556,7 @@ candidat-e).
 L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
 
 Disciplines
-Art. 294) 1Les matières suivantes font l'objet d'un examen de certificat de
+Art. 297) 1Les matières suivantes font l'objet d'un examen de certificat de
 d'examen option
 culture générale, option socio-pédagogique:
 socio-pédagogique
@@ -529,14 +581,12 @@ Art. 30 1Seul-e-s les élèves régulier-ère-s de la troisième année sont adm
 
 Tout retrait avant ou pendant la session d'examen est considéré comme un
 échec.
-
 3
 
 Si un-e candidat-e est empêché-e par la maladie de se présenter aux
 examens de la session ordinaire, la direction peut l'autoriser à les passer lors
 d'une session spéciale. Un certificat médical est exigé. D'autres cas de force
 majeure peuvent être pris en considération.
-
 Jury
 
 Art. 31 1Tous les examens sont appréciés et notés par un jury qui comprend
@@ -562,11 +612,11 @@ Art. 34 1Les épreuves écrites ont une durée de deux heures au minimum et
 de quatre heures au maximum, excepté l'épreuve pratique des activités
 créatrices qui a une durée plus longue selon la nature de l'examen.
 
-4)
+7)
+
+8
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-
-7
 
 411.122.10
 2
@@ -588,10 +638,9 @@ enseignée.
 Pour les disciplines qui font l'objet d'un examen, la note finale de certificat est
 calculée sur la base des résultats de la dernière année enseignée et des
 résultats obtenus à l'examen. Ces deux éléments ont le même poids.
-
 Calcul des notes
 
-Art. 365) 1Quand l'examen est composé d'un écrit et d'un oral, la note
+Art. 368) 1Quand l'examen est composé d'un écrit et d'un oral, la note
 d'examen est la moyenne arithmétique des deux examens arrondie à la demie
 ou à l'entier supérieur. Quand l'examen est composé d'un écrit ou d'un oral, le
 résultat de cette unique épreuve constitue la note d'examen.
@@ -618,12 +667,10 @@ Moyenne générale Art. 37
 La moyenne générale est calculée sur l'ensemble des notes finales
 figurant sur le certificat, qu'elles fassent ou non l'objet d'un examen, y compris
 la note sanctionnant le résultat du travail personnel.
-
 2
 
 L'éducation physique et l'expression, qui font l'objet d'une appréciation, ne
 sont pas prises en compte dans la moyenne générale.
-
 3
 
 La moyenne est arrondie au dixième supérieur à partir de cinq centièmes.
@@ -642,17 +689,17 @@ inférieure à 2 points.
 L'appréciation "insuffisant" des disciplines non notées est comptée comme
 une insuffisance intervenant dans les conditions de réussite.
 
-5)
-
-8
+8)
 
 Teneur selon A du 14 juillet 2009 (FO 2009 N° 33)
+
+9
 
 411.122.10
 Répétition de
 l'examen
 
-Art. 396) 1L'examen final ne peut être répété qu'une seule fois et pour autant
+Art. 399) 1L'examen final ne peut être répété qu'une seule fois et pour autant
 que l'année terminale soit elle aussi répétée.
 2
 
@@ -661,7 +708,6 @@ réserve de l'aval du Conseil de classe, à être dispensé-e des disciplines da
 lesquelles il-elle a acquis une moyenne de 5 au moins, pour autant que ces
 dernières ne fassent pas l'objet d'un examen. L'éducation physique et sportive
 ne peut faire l'objet d'une telle dispense.
-
 Mention
 
 Art. 40 La mention "très bien" est décernée aux candidat-e-s obtenant le
@@ -688,7 +734,6 @@ qui obtiennent des résultats très insuffisants peuvent être transféré-e-s e
 classe de raccordement du lycée à la fin du premier semestre (pour autant que
 des places soient disponibles dans cette classe). Ce transfert est considéré
 comme un échec de la première année.
-
 Passage entre les
 filières du diplôme
 de commerce et
@@ -698,9 +743,6 @@ culture générale
 Art. 43 1Le passage entre les classes de filières du diplôme de commerce et
 du certificat de culture générale est possible jusqu'à la fin du premier semestre
 de la première année.
-2
-
-Le Conseil de direction du lycée statue sur les demandes de passage.
 
 Autres passerelles
 
@@ -713,25 +755,29 @@ Cas particuliers
 
 Art. 45 Le Conseil de direction du lycée examine chaque cas pour lui-même.
 
+2
+
+Le Conseil de direction du lycée statue sur les demandes de passage.
+
 VIII. Dispositions finales
 Recours
 
 Art. 46 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19797).
+(LPJA), du 27 juin 197910).
 
-6)
-7)
+Entrée en vigueur
+
+9)
+10)
+
+10
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 RSN 152.130
 
-9
-
 411.122.10
-Entrée en vigueur
-
 Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
 2005-2006.
 2
@@ -739,4 +785,4 @@ Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-10
+11
