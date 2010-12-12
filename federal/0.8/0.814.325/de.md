@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend persistente organische Schadstoffe (mit Anhängen)"
 lang: "de"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20070910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20070910-de-pdf-a.pdf"
+version: "2010-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20101213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20101213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 5. Dezember 2007)
+(Stand am 13. Dezember 2010)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen vom 13. November 19793 über weiträumige
@@ -38,8 +38,7 @@ Ebenen durch Biomagnifikation Konzentrationen erreichen können, die die Gesundh
 in der Erkenntnis, dass die Ökosysteme und speziell die eingeborenen Völker der
 Arktis, die sich von Fischen und Säugern der Arktis ernähren, auf Grund der Biomagnifikation persistenter organischer Schadstoffe besonders gefährdet sind,
 im Bewusstsein, dass Massnahmen zur Bekämpfung der Emissionen persistenter
-organischer Schadstoffe auch zum Schutz der Umwelt und der menschlichen
-Gesundheit in Gebieten ausserhalb des Zuständigkeitsbereichs der Wirtschaftskommission der Vereinten Nationen für Europa einschliesslich der Arktis und internationaler Gewässer beitragen würden,
+organischer Schadstoffe auch zum Schutz der Umwelt und der menschlichen Gesundheit in Gebieten ausserhalb des Zuständigkeitsbereichs der Wirtschaftskommission der Vereinten Nationen für Europa einschliesslich der Arktis und internationaler Gewässer beitragen würden,
 entschlossen, Massnahmen zur Vorbeugung, Verhinderung oder Minimierung der
 Emissionen persistenter organischer Schadstoffe unter Berücksichtigung des Vorsorgegrundsatzes gemäss Grundsatz 15 der Erklärung von Rio zu Umwelt und
 Entwicklung zu treffen,
@@ -99,7 +98,7 @@ ihre Minderung und in der Erkenntnis der Notwendigkeit der Fortsetzung der wis-
 SR 0.120
 SR 0.814.05
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 
@@ -185,8 +184,7 @@ oder einer diffusen Quelle in die Atmosphäre;
 10. bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste
 Einrichtung, Anlage oder Ausrüstung, das bzw. die einen persistenten organischen Schadstoff direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
 11. bedeutet «Kategorie grösserer ortsfester Quellen» jede in Anhang VIII aufgeführte Kategorie ortsfester Quellen;
-12. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder
-wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten
+12. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten
 i) dieses Protokolls oder
 ii) einer Änderung von Anhang III oder VIII begonnen wurde, wobei die
 ortsfeste Quelle erst auf Grund dieser Änderung unter dieses Protokoll
@@ -217,27 +215,19 @@ b)
 i)
 
 um zu gewährleisten, dass eine Vernichtung oder Entsorgung der in
-Anhang I aufgeführten Stoffe auf umweltgerechte Weise unter Berücksichtigung einschlägiger subregionaler, regionaler und globaler
-Bestimmungen für die Behandlung gefährlicher Abfälle und ihre Entsorgung, insbesondere des Basler Übereinkommens über die Kontrolle
-der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer
-Entsorgung, erfolgt;
+Anhang I aufgeführten Stoffe auf umweltgerechte Weise unter Berücksichtigung einschlägiger subregionaler, regionaler und globaler Bestimmungen für die Behandlung gefährlicher Abfälle und ihre Entsorgung, insbesondere des Basler Übereinkommens über die Kontrolle der
+grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung, erfolgt;
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 
 ii)
 
-in dem Bestreben zu gewährleisten, dass die Entsorgung der in
-Anhang I aufgeführten Stoffe im Inland unter Beachtung relevanter
-Umweltaspekte erfolgt;
+in dem Bestreben zu gewährleisten, dass die Entsorgung der in Anhang I aufgeführten Stoffe im Inland unter Beachtung relevanter Umweltaspekte erfolgt;
 iii) um zu gewährleisten, dass die grenzüberschreitende Verbringung der in
-Anhang I aufgeführten Abfälle auf umweltgerechte Weise unter
-Berücksichtigung geltender subregionaler, regionaler und globaler
-Bestimmungen für die grenzüberschreitende Verbringung gefährlicher
-Abfälle, insbesondere des Basler Übereinkommens über die Kontrolle
-der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer
-Entsorgung, erfolgt;
+Anhang I aufgeführten Abfälle auf umweltgerechte Weise unter Berücksichtigung geltender subregionaler, regionaler und globaler Bestimmungen für die grenzüberschreitende Verbringung gefährlicher Abfälle, insbesondere des Basler Übereinkommens über die Kontrolle der
+grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung, erfolgt;
 c)
 
 zur Beschränkung der in Anhang II aufgeführten Stoffe auf die beschriebenen Verwendungen gemäss den darin festgelegten Durchführungsbestimmungen.
@@ -262,9 +252,8 @@ Gegebenheiten angemessen sind,
 b)
 
 wendet spätestens nach Ablauf der in Anhang VI angegebenen Fristen folgendes an:
-i) die besten verfügbaren Techniken unter Berücksichtigung von
-Anhang V für jede neue ortsfeste Quelle innerhalb einer Kategorie
-grösserer ortsfester Quellen, für die Anhang V beste verfügbare Techniken ausweist;
+i) die besten verfügbaren Techniken unter Berücksichtigung von Anhang V für jede neue ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen, für die Anhang V beste verfügbare Techniken
+ausweist;
 ii) Grenzwerte, die mindestens ebenso streng wie die in Anhang IV festgelegten sind, für jede neue ortsfeste Quelle innerhalb einer in jenem
 Anhang aufgeführten Kategorie unter Berücksichtigung von Anhang V.
 Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionen führen;
@@ -276,43 +265,37 @@ Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderun
 Schutz des ökologischen Gleichgewichts
 
 iii) die unter Berücksichtigung von Anhang V besten verfügbaren Techniken für jede bestehende ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen, für die Anhang V beste verfügbare Techniken
-ausweist, sofern dies technisch und wirtschaftlich machbar ist. Als
-Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen;
+ausweist, sofern dies technisch und wirtschaftlich machbar ist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen
+führen;
 iv) Grenzwerte, die mindestens ebenso streng wie die in Anhang IV festgelegten sind, für jede bestehende ortsfeste Quelle innerhalb einer in
-jenem Anhang aufgeführten Kategorie, sofern dies technisch und wirtschaftlich machbar ist, unter Berücksichtigung von Anhang V. Als
-Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen;
+jenem Anhang aufgeführten Kategorie, sofern dies technisch und wirtschaftlich machbar ist, unter Berücksichtigung von Anhang V. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen
+führen;
 v) wirksame Massnahmen zur Begrenzung der Emissionen von beweglichen Quellen unter Beachtung von Anhang VII.
 6. Bei Kleinfeuerungsanlagen beziehen sich die in Absatz 5 Buchstabe b Ziffer i
 und iii festgelegten Verpflichtungen auf alle ortsfesten Quellen in der Kategorie
 zusammen.
-7. Kann eine Vertragspartei nach Anwendung von Absatz 5 Buchstabe b den
-Anforderungen von Absatz 5 Buchstabe a für einen in Anhang III angegebenen Stoff
+7. Kann eine Vertragspartei nach Anwendung von Absatz 5 Buchstabe b den Anforderungen von Absatz 5 Buchstabe a für einen in Anhang III angegebenen Stoff
 nicht entsprechen, wird sie für diesen Stoff von ihren Verpflichtungen in Absatz 5
 Buchstabe a befreit.
-8. Jede Vertragspartei erstellt und unterhält Emissionsverzeichnisse für die in
-Anhang III aufgeführten Stoffe und sammelt verfügbare Informationen über die
-Produktion und den Verkauf der in Anhang I und II aufgeführten Stoffe, wobei für
-die Vertragsparteien im geografischen Anwendungsbereich des EMEP als Minimum
-die vom Lenkungsorgan des EMEP festgelegten Methoden und die räumliche und
+8. Jede Vertragspartei erstellt und unterhält Emissionsverzeichnisse für die in Anhang III aufgeführten Stoffe und sammelt verfügbare Informationen über die Produktion und den Verkauf der in Anhang I und II aufgeführten Stoffe, wobei für die
+Vertragsparteien im geografischen Anwendungsbereich des EMEP als Minimum die
+vom Lenkungsorgan des EMEP festgelegten Methoden und die räumliche und
 zeitliche Auflösung zur Anwendung kommen und für die Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP als Richtschnur die im
-Arbeitsplan des Exekutivorgans entwickelten Methoden dienen. Sie legt diese
-Informationen entsprechend den in Artikel 9 enthaltenen Verpflichtungen zur
-Berichterstattung vor.
+Arbeitsplan des Exekutivorgans entwickelten Methoden dienen. Sie legt diese Informationen entsprechend den in Artikel 9 enthaltenen Verpflichtungen zur Berichterstattung vor.
 Art. 4
 
 Ausnahmen
 
 1. Artikel 3 Absatz 1 gilt nicht für Mengen eines Stoffes, deren Einsatz für die
 Forschung im Labormassstab oder als Referenzstandard vorgesehen ist.
-2. Vorausgesetzt, die Gewährung oder Anwendung der Ausnahmeregelung
-geschieht nicht in einer Weise, die den Zielen dieses Protokolls zuwiderliefen, kann
+2. Vorausgesetzt, die Gewährung oder Anwendung der Ausnahmeregelung geschieht nicht in einer Weise, die den Zielen dieses Protokolls zuwiderliefen, kann
 eine Vertragspartei eine Ausnahme von Artikel 3 Absatz 1 Buchstabe a und c in
 Bezug auf einen bestimmten Stoff gewähren, und zwar nur zu folgenden Zwecken
 und unter folgenden Bedingungen:
 
 6
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 
@@ -332,8 +315,7 @@ b)
 
 zur eventuell notwendigen Bewältigung eines Notfalls, der die Gesundheit
 der Bevölkerung bedroht, wenn
-i) der Vertragspartei zur Bewältigung der Situation keine geeigneten
-alternativen Massnahmen zur Verfügung stehen;
+i) der Vertragspartei zur Bewältigung der Situation keine geeigneten alternativen Massnahmen zur Verfügung stehen;
 ii) die ergriffenen Massnahmen dem Umfang und Schweregrad des Notfalls entsprechen;
 iii) geeignete Vorkehrungen zum Schutz der menschlichen Gesundheit und
 der Umwelt sowie im Hinblick darauf ergriffen werden, dass der Stoff
@@ -341,18 +323,15 @@ nicht ausserhalb des geografischen Gebiets verwendet wird, in dem der
 Notfall aufgetreten ist;
 iv) die Ausnahme für einen Zeitraum gewährt wird, der nicht länger ist als
 die Dauer des Notfalls; und
-v) nach Ende des Notfalls alle verbleibenden Bestände des Stoffes den
-Bestimmungen von Artikel 3 Absatz 1 Buchstabe b unterliegen;
+v) nach Ende des Notfalls alle verbleibenden Bestände des Stoffes den Bestimmungen von Artikel 3 Absatz 1 Buchstabe b unterliegen;
 
 c)
 
 für eine geringfügige Anwendung, die von der Vertragspartei als unbedingt
 notwendig eingeschätzt wird, wenn
 i) die Ausnahme für höchstens fünf Jahre gewährt wird;
-ii) sie die Ausnahme nicht bereits vorher im Rahmen dieses Artikels
-gewährt hat;
-iii) für die vorgeschlagene Verwendung keine geeigneten Alternativen
-bestehen;
+ii) sie die Ausnahme nicht bereits vorher im Rahmen dieses Artikels gewährt hat;
+iii) für die vorgeschlagene Verwendung keine geeigneten Alternativen bestehen;
 iv) die Vertragspartei die sich aus der Ausnahmeregelung ergebenden
 Emissionen des Stoffes und ihren Beitrag zu den Gesamtemissionen des
 Stoffes durch die Vertragsparteien geschätzt hat;
@@ -367,8 +346,7 @@ Stoffes den Bestimmungen von Artikel 3 Absatz 1 Buchstabe b unterworfen werden.
 
 Schutz des ökologischen Gleichgewichts
 
-3. Jede Vertragspartei legt dem Sekretariat spätestens neunzig Tage nach der
-Gewährung einer Ausnahme nach Absatz 2 mindestens folgende Informationen vor:
+3. Jede Vertragspartei legt dem Sekretariat spätestens neunzig Tage nach der Gewährung einer Ausnahme nach Absatz 2 mindestens folgende Informationen vor:
 a)
 
 die chemische Bezeichnung des Stoffes, für die die Ausnahme gilt;
@@ -391,8 +369,7 @@ für wen oder für welche Organisation die Ausnahme gilt; und
 
 f)
 
-bei einer nach Absatz 2 Buchstabe a und c gewährten Ausnahme die
-geschätzten Emissionen des Stoffes als Ergebnis der Ausnahmeregelung und
+bei einer nach Absatz 2 Buchstabe a und c gewährten Ausnahme die geschätzten Emissionen des Stoffes als Ergebnis der Ausnahmeregelung und
 eine Beurteilung ihres Beitrags zu den Gesamtemissionen des Stoffes durch
 die Vertragsparteien.
 
@@ -416,10 +393,8 @@ Lage sind, Technologien, Konstruktions- und Ingenieurleistungen, Ausrüstungen o
 b)
 
 den Austausch von und den Zugang zu Informationen über die Entwicklung
-und Nutzung von Alternativen zu persistenten organischen Schadstoffen
-sowie über die Bewertung der Risiken, die solche Alternativen für die
-menschliche Gesundheit und die Umwelt bedeuten, und von Informationen
-über die wirtschaftlichen und sozialen Kosten solcher Alternativen;
+und Nutzung von Alternativen zu persistenten organischen Schadstoffen sowie über die Bewertung der Risiken, die solche Alternativen für die menschliche Gesundheit und die Umwelt bedeuten, und von Informationen über die
+wirtschaftlichen und sozialen Kosten solcher Alternativen;
 
 c)
 
@@ -440,7 +415,7 @@ die breite Öffentlichkeit einschliesslich Einzelpersonen, die direkte Anwender 
 
 8
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 
@@ -475,8 +450,7 @@ dem dieses Protokoll für sie in Kraft getreten ist, Strategien, Politiken und P
 2. Jede Vertragspartei
 a)
 
-fördert die Anwendung wirtschaftlich durchführbarer, umweltgerechter
-Betriebstechniken, darunter beste Umweltschutzpraktiken, in Bezug auf alle
+fördert die Anwendung wirtschaftlich durchführbarer, umweltgerechter Betriebstechniken, darunter beste Umweltschutzpraktiken, in Bezug auf alle
 Aspekte der Verwendung, Produktion, Freisetzung, Verarbeitung, Verteilung, Handhabung, Beförderung und Wiederverwertung von Stoffen, die
 diesem Protokoll unterliegen, und von hergestellten Artikeln, Gemischen
 oder Lösungen, die diese Stoffe enthalten;
@@ -499,8 +473,7 @@ hergestellten Artikeln enthalten sind, sobald die Relevanz der Quelle festgestel
 
 e)
 
-berücksichtigt in ihrem Programm zur Bewertung von Stoffen die Merkmale, die in Absatz 1 des Beschlusses des Exekutivorgans 1998/2 über vorzulegende Informationen und Verfahren zur Aufnahme von Stoffen in
-Anhang I, II oder III, einschliesslich seiner Änderungen, festgelegt sind.
+berücksichtigt in ihrem Programm zur Bewertung von Stoffen die Merkmale, die in Absatz 1 des Beschlusses des Exekutivorgans 1998/2 über vorzulegende Informationen und Verfahren zur Aufnahme von Stoffen in Anhang I, II oder III, einschliesslich seiner Änderungen, festgelegt sind.
 
 9
 
@@ -543,12 +516,8 @@ Bewertung alternativer Begrenzungsstrategien gestatten;
 
 f)
 
-ein von den Auswirkungen ausgehendes Konzept, das zweckdienliche
-Informationen einschliesslich der unter den Buchstaben a–e gewonnenen
-Informationen über gemessene oder modellierte Umweltkonzentrationen,
-Ausbreitungspfade und Auswirkungen auf die menschliche Gesundheit und
-die Umwelt integriert, zum Zwecke der Formulierung künftiger Begrenzungsstrategien, die auch wirtschaftliche und technologische Faktoren
-berücksichtigen;
+ein von den Auswirkungen ausgehendes Konzept, das zweckdienliche Informationen einschliesslich der unter den Buchstaben a–e gewonnenen Informationen über gemessene oder modellierte Umweltkonzentrationen, Ausbreitungspfade und Auswirkungen auf die menschliche Gesundheit und die
+Umwelt integriert, zum Zwecke der Formulierung künftiger Begrenzungsstrategien, die auch wirtschaftliche und technologische Faktoren berücksichtigen;
 
 g)
 
@@ -557,17 +526,15 @@ Emissionen einzelner persistenter organischer Schadstoffe sowie zur Bewertung, w
 
 h)
 
-Konzentration der diesem Protokoll unterliegenden Stoffe als Verunreinigungen in anderen Stoffen, chemischen Erzeugnissen oder hergestellten
-Artikeln und Bedeutung dieser Konzentrationen für den weiträumigen
-Transport sowie Verfahren zur Reduzierung des Gehalts an diesen Verunreinigungen und – darüber hinaus – im Laufe des Lebenszyklus von Holz bei
-Behandlung mit Pentachlorphenol erzeugte Konzentrationen persistenter
-organischer Schadstoffe.
+Konzentration der diesem Protokoll unterliegenden Stoffe als Verunreinigungen in anderen Stoffen, chemischen Erzeugnissen oder hergestellten Artikeln und Bedeutung dieser Konzentrationen für den weiträumigen Transport sowie Verfahren zur Reduzierung des Gehalts an diesen
+Verunreinigungen und – darüber hinaus – im Laufe des Lebenszyklus von
+Holz bei Behandlung mit Pentachlorphenol erzeugte Konzentrationen persistenter organischer Schadstoffe.
 
 Vorrang sollte dabei der Forschung zu Stoffen gegeben werden, bei denen die Wahrscheinlichkeit, dass sie den in Artikel 14 Absatz 6 festgelegten Verfahren unterzogen werden müssen, am grössten ist.
 
 10
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 Art. 9
 
@@ -575,8 +542,7 @@ Art. 9
 
 Berichterstattung
 
-1. In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit
-gewerblicher Informationen
+1. In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit gewerblicher Informationen
 a)
 
 übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen
@@ -595,8 +561,7 @@ das Niveau der Emissionen der in Anhang III aufgeführten Stoffe für das in
 diesem Anhang festgelegte Bezugsjahr zur Verfügung.
 
 2. Form und Inhalt der gemäss Absatz 1 Buchstabe a vorzulegenden Informationen
-werden in einem Beschluss festgelegt, der von den Vertragsparteien auf einer
-Tagung des Exekutivorgans angenommen wird. Bei Ergänzungen bezüglich Format
+werden in einem Beschluss festgelegt, der von den Vertragsparteien auf einer Tagung des Exekutivorgans angenommen wird. Bei Ergänzungen bezüglich Format
 oder Inhalt der Informationen, die in die Berichte aufzunehmen sind, wird dieser
 Beschluss erforderlichenfalls überarbeitet.
 3. Rechtzeitig vor jeder Jahrestagung des Exekutivorgans legt das EMEP Informationen über den weiträumigen Transport und die Deposition persistenter organischer
@@ -655,8 +620,7 @@ Vorlage der Streitigkeit an den Internationalen Gerichtshof;
 b)
 
 ein Schiedsverfahren gemäss Verfahren, die von den Vertragsparteien so
-bald wie möglich in einem Anhang über ein Schiedsverfahren auf einer
-Tagung des Exekutivorgans beschlossen werden.
+bald wie möglich in einem Anhang über ein Schiedsverfahren auf einer Tagung des Exekutivorgans beschlossen werden.
 
 Eine Vertragspartei, die eine Organisation der regionalen Wirtschaftsintegration ist,
 kann in Bezug auf ein Schiedsverfahren nach dem unter Buchstabe b vorgesehenen
@@ -671,7 +635,7 @@ gemäss Absatz 2 wird die Streitigkeit auf Ersuchen einer der Streitparteien ein
 Vergleichsverfahren unterworfen, wenn nach Ablauf von zwölf Monaten, nachdem
 12
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 
@@ -695,7 +659,9 @@ Art. 14
 Änderungen
 
 1. Jede Vertragspartei kann Änderungen dieses Protokolls vorschlagen.
-2. Vorgeschlagene Änderungen werden schriftlich beim Exekutivsekretär der Kommission eingereicht, der sie allen Vertragsparteien übermittelt. Die im Exekutivorgan zusammenkommenden Vertragsparteien erörtern die vorgeschlagenen Änderungen auf ihrer folgenden Tagung, vorausgesetzt, die Vorschläge wurden vom
+2. Vorgeschlagene Änderungen werden schriftlich beim Exekutivsekretär der
+Kommission eingereicht, der sie allen Vertragsparteien übermittelt. Die im Exekutivorgan zusammenkommenden Vertragsparteien erörtern die vorgeschlagenen
+Änderungen auf ihrer folgenden Tagung, vorausgesetzt, die Vorschläge wurden vom
 Exekutivsekretär mindestens neunzig Tage vorher an die Vertragsparteien weitergeleitet.
 3. Änderungen des Protokolls und der Anhänge I bis IV, VI und VIII bedürfen der
 einvernehmlichen Annahme durch die auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien und treten für die Vertragsparteien, die sie angenommen
@@ -768,7 +734,7 @@ erfüllt.
 
 14
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 Art. 18
 
@@ -887,7 +853,7 @@ Verwendung
 Herstellung
 Verwendung
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 Stoff
 
@@ -1039,7 +1005,7 @@ Insektizid im öffentlichen
 Gesundheitswesen und im
 Veterinärwesen.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 Stoff
 
@@ -1138,7 +1104,7 @@ polychlorierte Dibenzofurane (PCDF) sind tricyclische, aromatische Verbindungen,
 durch zwei Benzolringe gebildet werden, welche bei PCDD durch zwei Sauerstoffatome
 und bei PCDF durch ein Sauerstoffatom verbunden sind und bei denen die Wasserstoffatome durch bis zu acht Chloratome ersetzt werden können.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 Anhang IV
@@ -1149,9 +1115,7 @@ I. Einleitung
 1. Eine Definition für Dioxine und Furane (PCDD/F) ist in Anhang III dieses Protokolls enthalten.
 2. Grenzwerte werden als ng/m3 oder mg/m3 unter Standardbedingungen (273,15 K,
 101,3 kPa und Trockengas) ausgedrückt.
-3. Grenzwerte beziehen sich auf die normale Betriebssituation einschliesslich
-Anfahr- und Abschaltvorgänge, sofern für diese Situationen keine speziellen
-Grenzwerte festgelegt wurden.
+3. Grenzwerte beziehen sich auf die normale Betriebssituation einschliesslich Anfahr- und Abschaltvorgänge, sofern für diese Situationen keine speziellen Grenzwerte festgelegt wurden.
 4. Probenahme und Analyse sämtlicher Schadstoffe erfolgen nach den vom Europäischen Komitee für Normung (Comité européen de normalisation, CEN) und der
 Internationalen Organisation für Normung (ISO) festgelegten Normen oder nach den
 entsprechenden Referenzmethoden der USA bzw. Kanadas. Nationale Normen
@@ -1177,14 +1141,18 @@ Gefährliche Abfälle (Verbrennung von mehr als 1 Tonne je Stunde)
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang V
+Anhang V7
 
 Beste verfügbare Techniken zur Begrenzung der Emissionen
 persistenter organischer Schadstoffe aus grösseren
 ortsfesten Quellen
 I. Einleitung
 1. Mit diesem Anhang sollen den Vertragsparteien des Übereinkommens Leitlinien
-zur Ermittlung bester verfügbarer Techniken gegeben werden, die es ihnen ermöglichen, die Verpflichtungen aus Artikel 3 Absatz 5 des Protokolls zu erfüllen.
+zur Ermittlung bester verfügbarer Techniken gegeben werden, die es ihnen ermöglichen, die Verpflichtungen aus Artikel 3 Absatz 5 des Protokolls zu erfüllen. Eine
+vollständigere Beschreibung dieser besten verfügbaren Techniken und eine Wegleitung dazu wird in dem Leitfaden bereitgestellt, der durch die Parteien an einer
+Sitzung des Exekutivorgans verabschiedet wurde und nach Bedarf im Konsens der
+Parteien, die sich innerhalb des Exekutivorgans versammeln, nachgeführt werden
+kann.
 2. Der Begriff «Beste verfügbare Technik» (Best available technique – BAT) steht
 für die effektivste und am weitesten fortgeschrittene Stufe der Entwicklung von
 Tätigkeiten und entsprechenden Verfahren und verweist darauf, dass bestimmte
@@ -1192,6 +1160,11 @@ Techniken praktisch dazu geeignet sind, die Grundlage für Emissionsgrenzwerte z
 liefern, die so beschaffen sind, dass Emissionen und ihre Auswirkungen auf die
 Umwelt als Ganzes verhindert und, wo dies nicht praktikabel ist, generell verringert
 werden:
+
+7
+
+22
+
 –
 
 Der Begriff «Techniken» betrifft sowohl die eingesetzte Technologie als
@@ -1207,14 +1180,18 @@ von dort stammen, solange sie für den Betreiber auf vernünftigem Wege zugängl
 
 –
 
-«beste» bedeutet am effektivsten im Hinblick auf die Erreichung eines
-hohen allgemeinen Schutzniveaus der Umwelt als Ganzes.
+«beste» bedeutet am effektivsten im Hinblick auf die Erreichung eines hohen allgemeinen Schutzniveaus der Umwelt als Ganzes.
+
+Bereinigt gemäss Beschluss 2009/3 vom 18. Dez. 2010, in Kraft seit 13. Dez. 2010 ausser
+für Kanada und die Tschechische Republik (AS 2011 623). Für diese Staaten blebit die
+ursprüngliche Fassung in AS 2003 4425 anwendbar.
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
+
+0.814.325
 
 Bei der Ermittlung der besten verfügbaren Techniken sollte generell bzw. in spezifischen Fällen den nachstehenden Faktoren besondere Beachtung geschenkt und
 sollten die voraussichtlichen Kosten und Nutzen einer Massnahme sowie das Vorsorge- und Vermeidungsprinzip berücksichtigt werden:
-
-22
-
 –
 
 Einsatz abfallarmer Technologien;
@@ -1230,15 +1207,12 @@ Prozess gebildet und verwendet worden sind, sowie von Abfällen;
 
 –
 
-Vergleichbare Betriebsprozesse, -einrichtungen oder -methoden, die im
-industriellen Massstab erfolgreich erprobt worden sind;
+Vergleichbare Betriebsprozesse, -einrichtungen oder -methoden, die im industriellen Massstab erfolgreich erprobt worden sind;
 
 –
 
 Technologische Fortschritte und Veränderungen bei den wissenschaftlichen
 Kenntnissen und Erkenntnissen;
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
 
 –
 
@@ -1247,8 +1221,6 @@ Art, Auswirkungen und Umfang der betreffenden Emissionen;
 –
 
 Inbetriebnahmetermine für neue oder bestehende Anlagen;
-
-0.814.325
 
 –
 
@@ -1273,12 +1245,22 @@ Technik oder Technologie vorzuschreiben; es müssen auch die technischen Merkmal
 nicht anders angegeben, werden die auf Betriebserfahrungen basierenden aufgeführten Techniken als gut eingeführt angesehen.
 4. Die Erfahrungen aus neuen Anlagen, die mit emissionsarmen Techniken arbeiten,
 sowie der Nachrüstung vorhandener Anlagen wachsen ständig. Daher sind eine
-regelmässige Überarbeitung und Änderung dieses Anhangs erforderlich. Für Neuanlagen ermittelte beste verfügbare Techniken (BAT) können gewöhnlich für bestehende Anlagen eingesetzt werden, sofern eine angemessene Übergangszeit eingeräumt wird und die Techniken angepasst werden.
-5. In diesem Anhang ist eine Reihe von Kontrollmassnahmen mit verschiedenen
-Kosten- und Effizienzmerkmalen aufgeführt. Welche Massnahmen für einen
-bestimmten Fall ausgewählt werden, ist von einer Reihe von Faktoren abhängig, zu
-denen wirtschaftliche Gegebenheiten, die technologische Infrastruktur und Kapazität
-sowie bestehende Massnahmen zur Begrenzung der Luftverunreinigung zählen.
+regelmässige Überarbeitung und Änderung des in Paragraf 1 weiter oben erwähnten
+Leitfadens erforderlich. Für Neuanlagen ermittelte beste verfügbare Techniken
+(BAT) können gewöhnlich für bestehende Anlagen eingesetzt werden, sofern eine
+angemessene Übergangszeit eingeräumt wird und die Techniken angepasst werden.
+5. In dem in Absatz 1 weiter oben erwähnten Leitfaden ist eine Reihe von Kontrollmassnahmen mit verschiedenen Kosten- und Effizienzmerkmalen aufgeführt.
+Welche Massnahmen für einen bestimmten Fall ausgewählt werden, ist von einer
+Reihe von Faktoren abhängig, zu denen wirtschaftliche Gegebenheiten, die techno-
+
+23
+
+0.814.325
+
+Schutz des ökologischen Gleichgewichts
+
+logische Infrastruktur und Kapazität sowie bestehende Massnahmen zur Begrenzung
+der Luftverunreinigung zählen.
 6. Die wichtigsten POP, die von ortsfesten Quellen emittiert werden, sind:
 a)
 
@@ -1299,12 +1281,6 @@ II. Grössere ortsfeste Quellen von POP-Emissionen
 Chlor eine Rolle spielen, als Ergebnis einer unvollständigen Verbrennung oder
 chemischen Reaktion emittiert. Grössere ortsfeste Quellen von PCDD/F können
 unter anderem sein
-23
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
 a)
 
 Abfallverbrennung einschliesslich Abfallmitverbrennung;
@@ -1353,6 +1329,9 @@ Kategorie bei einer Vertragspartei nicht signifikant zu den PAK-Gesamtemissionen
 9. HCB-Emissionen resultieren aus der gleichen Art thermischer und chemischer
 Prozesse wie die PCDD/F-Emissionen, und HCB wird auch durch einen ähnlichen
 Mechanismus gebildet. Grössere Quellen von HCB-Emissionen können unter anderen sein:
+
+24
+
 a)
 
 Abfallverbrennungsanlagen einschliesslich Anlagen zur Abfallmitverbrennung;
@@ -1365,1636 +1344,7 @@ c)
 
 die Verwendung chlorierter Brennstoffe in Ofenanlagen.
 
-III. Allgemeine Konzepte für die Begrenzung der POP-Emissionen
-10. Für die Begrenzung bzw. Verhinderung von POP-Emissionen aus ortsfesten
-Quellen gibt es mehrere Konzepte. Dazu zählen der Ersatz relevanter Einsatzstoffe,
-Prozessmodifikationen (einschliesslich Wartung und Betriebskontrolle) sowie die
-Nachrüstung bestehender Anlagen. Im Folgenden wird allgemein auf verfügbare
-Massnahmen verwiesen, die getrennt oder kombiniert angewandt werden können:
-
-24
-
-a)
-
-Ersatz von Einsatzmaterialien, bei denen es sich um POP handelt oder bei
-denen eine direkte Verbindung zwischen den Materialien und POPEmissionen aus der Quelle besteht;
-
-b)
-
-Beste Umweltschutzpraktiken wie gute Betriebspraxis, Programme zur vorbeugenden Instandhaltung oder Prozessveränderungen wie geschlossene
-Systeme (beispielsweise in Kokereien oder Verwendung inerter Elektroden
-bei der Elektrolyse);
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.325
-
-c)
-
-Modifikation der Prozessgestaltung zur Sicherstellung einer vollständigen
-Verbrennung und damit Verhinderung der Bildung organischer Schadstoffe
-durch die Steuerung von Parametern wie Verbrennungstemperatur und Verweilzeit;
-
-d)
-
-Verfahren zur Abgasreinigung wie thermische oder katalytische Verbrennung bzw. Oxidation, Staubabscheidung, Adsorption;
-
-e)
-
-Behandlung von Rückständen, Abfällen und Klärschlamm beispielsweise
-auf thermischem Wege oder durch Inertisierung.
-
-11. Die in den Tabellen 1, 2, 4, 5, 6, 8 und 9 angegebenen Emissionsniveaus sind im
-allgemeinen fallspezifisch. Die Zahlen bzw. Bereiche geben die Emissionsniveaus
-als Prozentsatz der Emissionsgrenzwerte bei Anwendung herkömmlicher Techniken
-an.
-12. Betrachtungen zur Kosteneffizienz können auf der Basis der Gesamtkosten pro
-Jahr pro Einheit Verringerung (einschliesslich Kapital- und Betriebskosten) erfolgen. Die Kosten für die Senkung der POP-Emissionen sollten auch unter Berücksichtigung der ökonomischen Aspekte des Gesamtprozesses, beispielsweise Auswirkungen von Begrenzungsmassnahmen und Produktionskosten, gesehen werden.
-Angesichts der zahlreichen Einflussfaktoren sind die Investitions- und Betriebskosten in hohem Masse vom jeweiligen Einzelfall abhängig.
-
-IV. Techniken für die Verringerung der PCDD/F-Emissionen
-A. Abfallverbrennung
-13. Unter Abfallverbrennung wird das Verbrennen von Siedlungsabfällen, gefährlichen Abfällen, Abfällen aus dem medizinischen Bereich und von Klärschlamm
-verstanden.
-14. Die wichtigsten Massnahmen zur Begrenzung von PCDD/F-Emissionen aus
-Abfallverbrennungsanlagen sind:
-a)
-
-Primärmassnahmen bei der Verbrennung von Abfällen;
-
-b)
-
-Primärmassnahmen bei Prozesstechniken;
-
-c)
-
-Massnahmen zur Steuerung physikalischer Parameter des Verbrennungsprozesses und der Abgase (z. B. Temperaturstufen, Abkühlungsgeschwindigkeit, O2-Gehalt usw.);
-
-d)
-
-Abgasreinigung; und
-
-e)
-
-Behandlung von Rückständen aus dem Reinigungsprozess.
-
-15. Die Primärmassnahmen bezüglich der zur Verbrennung gelangenden Abfälle,
-zu denen das Management des Einsatzmaterials durch die verringerte Verwendung
-halogenierter Stoffe und ihr Ersatz durch nichthalogenierte Alternativen gehören,
-sind für die Verbrennung von Siedlungsmüll und gefährlichen Abfällen nicht geeignet. Effektiver ist es, den Verbrennungsprozess zu modifizieren und Sekundärmassnahmen für die Abgasreinigung zu ergreifen. Das Management des Einsatzmaterials
-ist eine nützliche Primärmassnahme zur Abfallverringerung und wirkt sich mög25
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-licherweise darüber hinaus vorteilhaft auf die Verwertung aus. Durch Verringerung
-des zu verbrennenden Abfallaufkommens kann sich hieraus eine indirekte PCDD/FReduktion ergeben.
-16. Die Modifizierung der Prozesstechniken zur optimaleren Gestaltung der
-Verbrennungsbedingungen ist eine wichtige und effektive Massnahme für die
-Reduktion von PCDD/F-Emissionen (gewöhnlich 850 °C oder höher, Einstellung
-der Sauerstoffzufuhr je nach Heizwert und Konsistenz der Abfälle, ausreichende
-Verweilzeit – ca. 2 s bei 850 °C – und Durchwirbelung des Gases, Vermeidung von
-Kaltgasregionen im Verbrennungsofen usw.). Wirbelschichtöfen arbeiten bei einer
-Temperatur unter 850 °C mit angemessenen Emissionsergebnissen. Für die bestehenden Müllverbrennungsanlagen würde dies normalerweise eine Nachrüstung
-und/oder den Austausch der Anlage bedeuten – eine Möglichkeit, die nicht in allen
-Ländern wirtschaftlich tragfähig sein mag. Der Kohlenstoffgehalt der Aschen sollte
-minimiert werden.
-17. Abgasbehandlung. Bei den folgenden Massnahmen handelt es sich um Möglichkeiten für eine hinreichend effektive Minderung des PCDD/F-Gehalts im Abgas.
-Bei etwa 250 bis 450 °C erfolgt die De-novo-Synthese. Die Massnahmen sind eine
-Voraussetzung für weitere Reduktionen durch Sekundärmassnahmen, mit denen die
-gewünschten Emissionswerte erreicht werden können:
-a)
-
-Abgaskühlung (sehr effektiv und verhältnismässig preiswert);
-
-b)
-
-Zusatz von Inhibitoren wie Triethanolamin oder Triethylamin (kann auch
-Stickstoffoxide reduzieren), aus Sicherheitsgründen müssen aber Nebenreaktionen bedacht werden;
-
-c)
-
-Einsatz von Staubabscheidern, die für Temperaturen zwischen 800 und
-1000 °C ausgelegt sind, z. B. Keramikfilter und Zyklone;
-
-d)
-
-Einsatz von Systemen mit elektrischer Tieftemperatur-Entladung; und
-
-e)
-
-Vermeidung von Flugascheablagerungen im Abgassystem.
-
-18. Abgasreinigungsverfahren:
-
-26
-
-a)
-
-Herkömmliche Staubabscheider zur Verringerung der partikelgebundenen
-PCDD/F;
-
-b)
-
-Selektive katalytische Reduktion (Selective Catalytic Reduction – SCR)
-oder selektive nichtkatalytische Reduktion (Selective Non-catalytic Reduction – SNCR);
-
-c)
-
-Adsorption mit Aktivkohle oder -koks in Festbett- oder Wirbelschichtsystemen;
-
-d)
-
-Verschiedene Adsorptionsmethoden und optimierte Nassstaubabscheidesysteme mit Aktivkohle, Herdofenkoks, Kalk und Kalksteinlösungen in Festbett-, Fliessbett- und Wirbelschichtreaktoren. Durch Verwendung einer
-geeigneten Aktivkoks-Filterhilfsschicht auf der Oberfläche eines Schlauchfilters lässt sich der Abscheidegrad von gasförmigen PCDD/F verbessern;
-
-e)
-
-H2O2-Oxidation; und
-
-0.814.325
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-f)
-
-Katalytische Verbrennungsverfahren unter Verwendung verschiedener Katalysatorarten (d.h. Pt/Al2O3 oder Kupfer-Chromit-Katalysatoren mit unterschiedlichen Aktivatoren zur Stabilisierung der Oberfläche und Verlangsamung des Alterungsprozesses der Katalysatoren).
-
-19. Mit den genannten Verfahren können Emissionsniveaus von 0,1 ng TEQ/m3
-PCDD/F im Abgas erreicht werden. Bei Systemen mit Aktivkohle- oder Aktivkoksadsorbern/-filtern muss jedoch sichergestellt werden, dass sich die PCDD/FEmissionen nicht im Nachhinein durch entweichenden Kohlestaub erhöhen. Ausserdem ist zu beachten, dass Absorber und Entstaubungsanlagen, welche vor dem Katalysator (SCR-Technik) angeordnet sind, zu PCDD/F-belasteten Rückständen führen,
-die nachbehandelt bzw. ordnungsgemäss entsorgt werden müssen.
-20. Ein Vergleich zwischen den verschiedenen Massnahmen zur Verringerung der
-PCDD/F-Konzentration im Abgas ist sehr kompliziert. Die entstehende Matrix zeigt
-einen breiten Bereich von Industrieanlagen mit unterschiedlicher Kapazität und
-Konfiguration. Bei den Kostenparametern sind auch die Massnahmen zur Minimierung anderer Schadstoffe wie Schwermetalle (mit und ohne Partikelbindung) enthalten. In den meisten Fällen lässt sich daher keine direkte Relation für die Minderung
-der PCDD/F-Emissionen allein angeben. Eine Zusammenfassung der für die verschiedenen Begrenzungsmassnahmen verfügbaren Daten ist in Tabelle 1 enthalten.
-Vergleich verschiedener Massnahmen zur Abgasreinigung und
-Prozessmodifikationen bei Abfallverbrennungsanlagen zur Verringerung
-der PCDD/F-Emissionen
-Tabelle 1
-Mögliche Massnahmen
-
-Emissionsniveau (%)a Geschätzte Kosten Risiken
-
-Primärmassnahmen durch
-Modifikation der Einsatzmaterialien:
-– Beseitigung von VorResultierendes
-läufern und chlorhaltigem Emissionsniveau
-Einsatzmaterial; und
-nicht quantifiziert;
-offensichtlich
-keine lineare
-Abhängigkeit von
-der Menge des
-Einsatzmaterials.
-– Management der Abfall- –
-ströme.
-
-Vorsortierung des Einsatzmaterials nicht effektiv; Sammlung nur teilweise möglich;
-anderes chlorhaltiges Material
-wie Speisesalz, Papier usw.
-lässt sich nicht vermeiden.
-Für gefährliche chemische
-Abfälle ist dies nicht
-angbracht.
-Nützliche und in speziellen
-Fällen (z. B. Bei Altölen,
-elektrischen Bauteilen usw.)
-durchführbare Primärmassnahme mit dem möglichen
-zusätzlichen Vorteil der
-Verwertung der Materialien.
-
-27
-
-0.814.325
-
-Mögliche Massnahmen
-
-Schutz des ökologischen Gleichgewichts
-
-Emissionsniveau (%)a Geschätzte Kosten Risiken
-
-Modifikation der
-Prozesstechnologie:
-– Optimierte Bedingungen
-bei der Verbrennung;
-– Vermeidung von Temperaturen unter 850 °C und
-von kalten Zonen im
-Abgas;
-– Ausreichender Sauerstoffgehalt; Regelung der
-Sauerstoffzufuhr je nach
-Heizwert und Konsistenz
-des Einsatzmaterials; und
-– Ausreichende Verweilzeit
-und Durchwirbelung.
-
-Umgestaltung des gesamten
-Prozesses notwendig.
-
-Abgasbehandlung:
-Vermeidung der Ablagerung
-von Partikeln durch:
-– Russreiniger, mechanische
-Klopfvorrichtungen,
-Schalltechnik, Dampfgebläse.
-Entstaubung, generell in
-< 10
-Müllverbrennungsanlagen:
-
-Durch Dampfblasen können
-sich die PCDD/F-Bildungsraten erhöhen.
-
-Mittel
-
-– Gewebefilter;
-
-1–0,1
-
-– Keramikfilter;
-
-Geringe Effizienz
-
-– Zyklone; und
-– Elektrostatische
-Abscheidung.
-
-Geringe Effizienz Mittel
-Mittlere Effizienz
-
-Katalytische Oxidation
-
-Gaskühlung
-Hochleistungs-Adsorptionsanlage mit Aktivkohlepartikeln (elektrodynamische
-Venturi).
-
-28
-
-Höher
-
-Beseitigung von an Partikeln
-angelagerten PCDD/F.
-Verfahren zur Entfernung von
-Partikeln aus heissen Abgasströmen nur in Pilotanlagen.
-Einsatz bei Temperaturen
-< 150 °C.
-Einsatz bei Temperaturen von
-800–1000 °C.
-Einsatz bei einer Temperatur
-von 450 °C; Förderung der
-De-novo-Synthese von
-PCDD/F möglich, höhere
-NOx-Emissionen, Verringerung der Wärmerückgewinnung.
-Einsatz bei Temperaturen von
-800–1000 °C. Separate
-Gasphasenreinigung notwendig.
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Mögliche Massnahmen
-
-SCR (Selektive Katalytische
-Reduktion)
-
-0.814.325
-
-Emissionsniveau (%)a Geschätzte Kosten Risiken
-
-Hohe Investi- NOx Eindämmung, wenn
-tions- und
-NH3 zugesetzt wird; hoher
-niedrige
-Raumbedarf, verbrauchte
-Betriebskosten Katalysatoren und Rückstände von Aktivkohle (AC)
-oder Aktivkoks aus Braunkohle (ALC) können entsorgt
-werden; Katalysatoren lassen
-sich in den meisten Fällen
-von den Herstellern stofflich
-verwerten; AC und ALC
-können unter streng kontrollierten Bedingungen verbrannt werden.
-
-Verschiedene Arten von
-Nass- und Trockenadsorptions-Verfahren mit
-Gemischen aus Aktivkohle,
-Herdofenkoks, Kalk und
-Kalksteinlösungen in Festbett-, Fliessbett- und Wirbelschichtreaktoren:
-Hohe Investi- Entfernung von Rückständen;
-– Festbettreaktor, Adsorp- < 2
-tion mit Aktivkohle oder (0,1 ng TEQ/m3) tions-, mittlere hoher Raumbedarf.
-Betriebskosten
-Herdofenkoks; und
-Niedrige Inves- Entfernung von Rückständen.
-– Flugstrom- oder zirkulie- < 10
-render Wirbelschicht(0,1 ng TEQ/m3) titions-, mittlere
-Betriebskosten
-reaktor mit Zusatz von
-Aktivkoks/ Kalk oder
-Kalksteinlösungen und
-darauffolgendem Gewebefilter.
-Niedrige
-Zusatz von H2O2.
-2–5
-(0,1 ng TEQ/m3) Investitions-,
-niedrige
-Betriebskosten
-a
-
-Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
-
-21. In vielen Ländern können Anlagen zur Verbrennung medizinischer Abfälle eine
-grosse Quelle von PCDD/F-Emissionen darstellen. Bestimmte Abfälle aus dem
-Medizinbereich wie menschliches anatomisches Material, infektiöser Abfall,
-Nadeln, Blut, Plasma und Zytostatika werden als Sonderform gefährlicher Abfälle
-behandelt, während andere medizinische Abfälle häufig vor Ort im Chargenbetrieb
-verbrannt werden. Verbrennungsöfen mit diskontinuierlicher Arbeitsweise können
-den gleichen Anforderungen hinsichtlich der PCDD/F-Reduktion gerecht werden
-wie andere Abfallverbrennungsanlagen.
-22. Die Vertragsparteien mögen in Erwägung ziehen, die Verbrennung kommunaler
-und medizinischer Abfälle in grossen regionalen Anlagen statt in kleineren durchzuführen. Dadurch kann sich die Anwendung bester verfügbarer Technologien kostengünstiger gestalten.
-
-29
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-23. Behandlung von Rückständen aus der Abgasreinigung. Anders als Aschen aus
-Verbrennungsöfen enthalten diese Rückstände verhältnismässig hohe Konzentrationen an Schwermetallen, organischen Schadstoffen (einschliesslich PCDD/F), Chloriden und Sulphiden. Ihre Entsorgung muss daher gut kontrolliert werden. Insbesondere in Nassabscheidesystemen entstehen grosse Mengen saurer, kontaminierter
-flüssiger Abfälle. Zu den vorhandenen Spezialbehandlungsverfahren zählen unter
-anderem:
-a)
-
-katalytische Behandlung von Gewebefilterstäuben bei niedrigen Temperaturen und Sauerstoffknappheit;
-
-b)
-
-Wäsche von Gewebefilterstäuben nach dem «3-R-Prozess»
-(Extraktion von Schwermetallen durch Säuren und Zerstörung organischer
-Bestandteile durch Verbrennung);
-
-c)
-
-Verglasung von Gewebefilterstäuben;
-
-d)
-
-Weitere Immobilisierungsverfahren; und
-
-e)
-
-Anwendung der Plasmatechnologie.
-
-B. Thermische Prozesse in der metallurgischen Industrie
-24. Bestimmte Verfahren der metallurgischen Industrie können wichtige verbleibende Quellen von PCDD/F-Emissionen sein, und zwar:
-a)
-
-Primärbereich der Eisen- und Stahlindustrie (z. B. Hochöfen, Sinteranlagen,
-Pelletieranlagen in der Eisenhüttenindustrie);
-
-b)
-
-Sekundärbereich der Eisen- und Stahlindustrie; und
-
-c)
-
-Primär- und Sekundärbereich der Nichteisenmetall-Industrie (Kupferproduktion).
-
-PCDD/F-Emissionsbegrenzungsmassnahmen für die metallurgische Industrie sind in
-Tabelle 2 zusammenfassend aufgeführt.
-
-30
-
-0.814.325
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Verringerung der Emission von PCDD/F in der metallurgischen Industrie
-Tabelle 2
-Mögliche Massnahmen
-
-Emissionsniveau
-(%)a
-
-Geschätzte Kosten Risiken
-
-Sinteranlagen
-Primärmassnahmen:
-– Optimierung/Kapselung von
-Niedrig
-Sinterbändern;
-Niedrig
-– Abgasrückführung, z. B. emis- 40
-sionsoptimiertes Sintern (EOS),
-wodurch der Abgasstrom um
-ca. 35% verringert wird
-(reduzierte Kosten weiterer
-Sekundärmassnahmen durch
-verminderten Abgasstrom),
-Kapazität 1 Mio. Nm3/h;
-Sekundärmassnahmen:
-– Elektrostatische Abscheidung Mittlere
-Mittel
-+ Molekularsieb;
-Effizienz
-– Zusatz von Kalkstein-AktivHohe Effizienz Mittel
-kohle-Gemischen;
-(0,1 ng TEQ/m3)
-– Hochleistungs-Wäscher –
-Hohe Effizienz, Mittel
-vorhandene Anlage: AIRFINE Verringerung
-(Voest Alpine Stahl Linz)
-der Emissionen
-seit 1993 für 600 000 Nm3/h; auf 0,2–0,4 ng
-zweite Anlage für 1998 in den TEQ/m3
-Niederlanden (Hoogoven)
-geplant.
-
-Nicht 100%ig erreichbar
-
-0,1 ng TEQ/m3 könnten
-bei höherem Einsatz von
-Energie erreicht werden;
-keine Anlage vorhanden.
-
-Nicht Eisen-Metallproduktion
-(z. B. Kupfer)
-Primärmassnahmen:
-– Schrottvorsortierung, VermeiNiedrig
-dung von Einsatzmaterial wie
-Schrott mit Kunststoff- und
-PVC-Anteil, Ablösen von
-Überzügen und Verwendung
-chlorfreier Isoliermaterialien;
-Sekundärmassnahmen:
-– Kühlen der heissen Abgase;
-Hohe Effizienz Niedrig
-Hoch
-– Zufuhr von Sauerstoff oder
-5–7
-sauerstoffangereicherter Luft (1,5–2ng
-zum Brenner, SauerstoffeinTEQ/m3)
-düsung in den Schachtofen
-(zur vollständigen Verbrennung
-und Minimierung des Abgasvolumens);
-– Festbettreaktor oder Wirbel(0,1 ng TEQ/m3) Hoch
-strahlstrom-Reaktor (Fluidized
-Jet Stream Reactor) mit
-Adsorption an Aktivkohle oder
-Herdofenkoksstaub;
-
-31
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-Mögliche Massnahmen
-
-Emissionsniveau
-(%)a
-
-– Katalytische Oxidation; und
-– Verringerung der Verweilzeit
-im kritischen Temperaturbereich der Abgasanlage.
-
-(0,1 ng TEQ/m3) Hoch
-
-Eisen- und Stahlerzeugung
-Primärmassnahmen:
-– Befreiung des Schrotts von Öl
-vor dem Eintrag in die Ofengefässe;
-– Entfernung organischer Begleitstoffe wie Öle, Emulsionen,
-Fette, Farben und Kunststoffe
-vom Beschickungsgut;
-– Senkung der hohen spezifischen
-Abgasvolumen;
-– Getrenntes Sammeln und
-Behandeln von Emissionen vom
-Ein- und Austrag;
-Sekundärmassnahmen:
-– Getrenntes Sammeln und
-Behandeln von Emissionen
-beim Ein- und Austrag; und
-– Gewebefilter kombiniert mit
-<1
-Kokseindüsung.
-
-Geschätzte Kosten Risiken
-
-Niedrig
-Niedrig
-
-Mittel
-Niedrig
-
-Niedrig
-Mittel
-
-Umschmelzaluminiumerzeugung
-Primärmassnahmen:
-– Vermeidung der Verwendung
-Niedrig
-halogenierten Materials (Hexachlorethan);
-– Vermeidung der Verwendung
-Niedrig
-chlorhaltiger Schmiermittel
-(z. B. chlorierte Paraffine); und
-– Säuberung und Sortierung
-verschmutzter Schrottchargen,
-z. B. durch Reinigung von ölbehafteten Spänen und Trocknung, Schwimm-Sink- und
-Wirbelstrom-Trennung;
-Sekundärmassnahmen:
-Mittel/hoch
-– Ein- und mehrstufige Gewebe- < 1
-filter mit zusätzlicher Aktivie- (0,1 ng TEQ/m3)
-rung mittels Kalkstein-/Aktivkohle-Eindüsung vor dem
-Filter;
-– Minimierung und getrennte
-Mittel/hoch
-Entfernung und Reinigung von
-Abgasströmen, die mit unterschiedlichen Schadstoffen
-belastet sind;
-
-32
-
-Zur Reinigung müssen
-Lösungsmittel verwendet
-werden.
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Mögliche Massnahmen
-
-– Vermeidung des Absetzens von
-Partikeln aus dem Abgas und
-Förderung des raschen Passierens des kritischen Temperaturbereichs; und
-– Verbesserte Vorbehandlung
-von Aluminiumschredderschrott
-durch Schwimm-Sink- und
-Wirbelstrom-Trennverfahren.
-a
-
-Emissionsniveau
-(%)a
-
-0.814.325
-
-Geschätzte Kosten Risiken
-
-Mittel/hoch
-
-Mittel/hoch
-
-Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
-
-25. Beim Einsatz von Begrenzungsmassnahmen können in Metallerzeugungs- und
--behandlungsanlagen Emissionshöchstwerte von 0,1 ng TEQ/m3 erreicht werden
-(wenn der Abgasvolumenstrom > 5000 m3/h) beträgt.
-Sinteranlagen
-26. In Sinteranlagen der Eisen- und Stahlindustrie wurden im Allgemeinen
-PCDD/F-Emissionen im Bereich von 0,4 bis 4 ng TEQ/m3 gemessen. Eine Einzelmessung in einer Anlage ohne jegliche Begrenzungsmassnahme ergab eine Emissionskonzentration von 43 ng TEQ/m3.
-27. Halogenverbindungen können die Bildung von PCDD/F verursachen, wenn sie
-im Beschickungsmaterial (Koksgrus, Salzgehalt im Erz) und zugesetztem verwertetem Material (z. B. Walzzunder, Gichtgasstaub aus Hochöfen, Filterstäube und
-Schlamm aus der Abwasserbehandlung) in Sinteranlagen gelangen. Ähnlich wie bei
-der Müllverbrennung besteht jedoch kein eindeutiger Zusammenhang zwischen dem
-Chlorgehalt des Beschickungsmaterials und PCDD/F-Emissionen. Eine geeignete
-Massnahme kann darin bestehen, die Verwendung kontaminierter Rückstände zu
-vermeiden und Walzzunder vor dem Einsatz in die Sinteranlage zu entölen oder zu
-entfetten.
-28. Die effektivste Verringerung von PCDD/F-Emissionen lässt sich durch eine
-Kombination verschiedener Sekundärmassnahmen wie folgt erzielen:
-a)
-
-Eine beträchtliche Verringerung von PCDD/F-Emissionen wird durch die
-Rückführung von Abgas in den Kreislauf erreicht. Ausserdem wird der
-Abgasstrom erheblich reduziert, wodurch die Kosten für die Installation
-zusätzlicher Abluftreinigungsanlagen sinken;
-
-b)
-
-die Installation von Gewebefiltern (in einigen Fällen kombiniert mit elektrostatischen Abscheidern) oder elektrostatischen Abscheidern bei der Eindüsung von Aktivkohle-Herdofenkoks-Kalkstein-Gemischen in das Abgas;
-
-c)
-
-Es sind Waschverfahren entwickelt worden, die eine Kühlung des Abgases,
-Auswaschung durch Hochleistungswäsche und Trennung durch Tropfenabscheidung beinhalten. Emissionswerte von 0,2 bis 0,4 ng TEQ/m3 können
-erzielt werden. Durch den Zusatz geeigneter Adsorptionsmittel wie Braunkohlenkoks/Kohlengrus lässt sich eine Emissionskonzentration von 0,1 ng
-TEQ/m3 erreichen.
-33
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-Primär- und Sekundärbereich der Kupferproduktion
-29. In vorhandenen Anlagen der primären und sekundären Kupferproduktion kann
-nach der Abgasreinigung ein PCDD/F-Emissionsgrad von einigen wenigen Pikogramm bis zu 2 ng TEQ/m3 erreicht werden. Vor der Optimierung der Aggregate
-emittierte ein einzelner Kupferschachtofen bis zu 29 ng TEQ/m3 PCDD/F. Im Allgemeinen variieren die PCDD/F-Emissionswerte dieser Anlagen sehr stark, was auf
-die grossen Unterschiede zwischen den Rohstoffen zurückzuführen ist, die bei den
-verschiedenen Aggregaten und Verfahren zum Einsatz kommen.
-30. Im Allgemeinen eignen sich für eine Reduzierung der PCDD/F-Emissionen
-folgende Massnahmen:
-a)
-
-Vorsortierung von Schrott;
-
-b)
-
-Vorbehandlung von Schrott, z. B. Ablösen von Kunststoff oder PVC-Überzügen, Vorbehandlung von Kabelschrott nur unter Einsatz kalter/mechanischer Verfahren;
-
-c)
-
-rasche Kühlung heisser Abgase (und dabei Ausnutzung der Wärme), zur
-Absenkung der Verweilzeit im kritischen Temperaturbereich des Abgassystems;
-
-d)
-
-Verwendung von Sauerstoff oder sauerstoffangereicherter Luft bei der Feuerung, oder Sauerstoffeindüsung im Schachtofen (dadurch vollständige
-Verbrennung und Minimierung des Abgasvolumens);
-
-e)
-
-Adsorption in einem Festbettreaktor oder Wirbelstrahlstrom-Reaktor mit
-Aktivkohle oder Herdofenkoks; und
-
-f)
-
-Katalytische Oxidation.
-
-Stahlerzeugung
-31. Die PCDD/F-Emissionen von Konverterstahlwerken zur Stahlerzeugung und
-von Heisswindkupolöfen, Elektroöfen und Elektrolichtbogenöfen zum Schmelzen
-von Gusseisen liegen weit unter 0,1 ng TEQ/m3. Bei Kaltwindöfen und Drehrohröfen (Schmelzen von Gusseisen) sind die PCDD/F-Emissionen höher.
-32. Bei Elektrolichtbogenöfen der Sekundärstahlerzeugung kann ein Emissionskonzentrationswert von 0,1 ng TEQ/m3 erreicht werden, wenn folgende Massnahmen
-zur Anwendung kommen:
-a)
-
-Getrenntes Sammeln von Emissionen vom Ein- und Austrag; und
-
-b)
-
-Verwendung eines Gewebefilters oder eines elektrostatischen Abscheiders in
-Verbindung mit Kokseindüsung.
-
-33. Das Einsatzgut von Elektrolichtbogenöfen enthält oft Öle, Emulsionen oder
-Fette. Allgemeine Primärmassnahmen für die Verringerung der PCDD/F-Emissionen können in der Sortierung und der Entfernung von Öl und Überzügen vom
-Schrott bestehen, die Kunststoffe, Gummi, Farben, Pigmente und Vulkanisationshilfsstoffe enthalten können.
-
-34
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.325
-
-Schmelzanlagen der Sekundäraluminiumindustrie
-34. Die PCDD/F-Emissionen von Umschmelzanlagen in der Sekundäraluminiumindustrie liegen im Bereich von ungefähr 0,1 bis 14 ng TEQ/m3. Diese Werte sind
-von der Bauart der Schmelzaggregate, den zum Einsatz kommenden Materialien und
-den Abgasreinigungsverfahren abhängig.
-35. Zusammenfassend ist festzustellen, dass ein- und mehrstufige Gewebefilter mit
-dem zusätzlichen Einsatz von Kalkstein/Aktivkohle/Herdofenkoks vor dem Filter
-eine Emissionskonzentration von 0,1 ng TEQ/m3 bei einer 99%igen Reduktionseffizienz erreichen.
-36. Folgende Massnahmen können ebenfalls in Erwägung gezogen werden:
-a)
-
-Minimierung und getrennte Entfernung und Reinigung von Abgasströmen,
-die unterschiedlich mit Schadstoffen belastet sind;
-
-b)
-
-Vermeidung des Absetzens von Partikeln aus dem Abgas;
-
-c)
-
-Rasches Passieren des kritischen Temperaturbereichs;
-
-d)
-
-Verbesserte Vorsortierung von Aluminiumschredderschrott
-Schwimm-Sink- und Wirbelstrom-Trennung; und
-
-e)
-
-Verbesserung der vorhergehenden Säuberung von Aluminiumschrott durch
-Reinigung von ölbehafteten Spänen und Trocknung.
-
-durch
-
-37. Die unter d) und e) angegebenen Möglichkeiten sind insofern von Bedeutung,
-als moderne flussfreie Schmelzverfahren (bei denen kein Halogenidsalzfluss auftritt)
-höchstwahrscheinlich nicht in der Lage sind, den geringwertigen Abfall zu verarbeiten, der in Drehrohröfen eingesetzt werden kann.
-38. Im Rahmen des Übereinkommens vom 22. September 19927 zum Schutz der
-Meeresumwelt des Nordostatlantiks gehen die Gespräche bezüglich der Überprüfung einer früheren Empfehlung über die schrittweise Einstellung der Verwendung
-von Hexachlorethan in der Aluminiumindustrie weiter.
-39. Die Schmelze kann unter Einsatz von Technologien behandelt werden, die dem
-Stand der Technik entsprechen, beispielsweise mit Stickstoff-Chlor-Gemischen im
-Verhältnis von 9:1 bis 8:2, Ausrüstungen zur Gaseindüsung zur Feinverteilung
-sowie Vor- und Nachspülen mit Stickstoff und Vakuumentfettung. Bei StickstoffChlor-Gemischen wurde eine Konzentration von PCDD/F-Emissionen in der Höhe
-von etwa 0,03 ng TEQ/m3 gemessen (gegenüber Werten von > 1 ng TEQ/m3 bei
-alleiniger Behandlung mit Chlor). Chlor ist zur Entfernung von Magnesium und
-anderen unerwünschten Bestandteilen erforderlich.
-
-7
-
-SR 0.814.293
-
-35
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-C. Verbrennung fossiler Brennstoffe in Kesseln von Versorgungs- und
-Industrieunternehmen
-40. Bei der Verbrennung fossiler Brennstoffe in Kesseln von Versorgungs- und
-Industrieunternehmen (Wärmekapazität > 50 MW) wird die auf Grund des reduzierten Brennstoffbedarfs verbesserte Energieeffizienz und -einsparung bei sämtlichen
-Schadstoffen zu einem Rückgang der Emissionen führen. Auch die PCDD/FEmissionen werden dadurch sinken. Chlor aus Kohle oder Öl zu entfernen wäre
-hinsichtlich der Kosten keine günstige Massnahme, doch abgesehen davon wird
-auch der zunehmende Einsatz von Gaskraftwerken zur Verminderung der PCDD/FEmissionen in diesem Sektor beitragen.
-41. Es sei darauf hingewiesen, dass ein Zusetzen von Abfall (Klärschlamm, Altöl,
-Gummiabfälle usw.) zum Brennstoff einen spürbaren Anstieg der PCDD/F-Emissionen zur Folge haben könnte. Die Verbrennung von Abfällen zur Energiegewinnung sollte nur in Anlagen erfolgen, die über Abgasreinigungssysteme mit hocheffizienter PCDD/F-Reduktion verfügen (siehe Beschreibung in Abschnitt A).
-42. Die Anwendung von Verfahren zur Verringerung der Emission von Stickstoffoxiden, Schwefeldioxid und Partikeln aus dem Abgas kann auch die PCDD/FEmissionen mindern. Der Einsatz dieser Techniken zur PCDD/F-Entfernung wird je
-von Anlage zu Anlage unterschiedlich effizient erfolgen. Die Forschungen zur
-Entwicklung von Verfahren für die PCDD/F-Beseitigung gehen weiter, aber solange
-derartige Verfahren im industriellen Massstab nicht zur Verfügung stehen, sind
-Angaben zur besten verfügbaren Technik für den spezifischen Zweck der PCDD/FBeseitigung nicht möglich.
-
-D. Kleinfeuerungsanlagen
-43. Bei ordnungsgemässem Einsatz genehmigter Brennstoffe tragen Kleinfeuerungsanlagen weniger stark zu den PCDD/F-Gesamtemissionen bei. Ausserdem
-können je nach Art und Qualität der Brennstoffe, Anzahl und Nutzung der Anlagen
-in einem Gebiet grosse regionale Unterschiede auftreten.
-44. Bei offenen Feuerstellen in privaten Haushalten ist die Ausbrandrate für Kohlenwasserstoffe in Brennstoffen und Abgasen schlechter als bei grossen Verbrennungsanlagen. Dies gilt insbesondere für den Einsatz fester Brennstoffe wie Holz
-und Kohle mit PCDD/F-Emissionskonzentrationen im Bereich von 0,1 bis 0,7 ng
-TEQ/m3.
-45. Das Verbrennen von Verpackungsmaterial zusammen mit festen Brennstoffen
-bewirkt eine Erhöhung der PCDD/F-Emissionen. Obwohl die Verbrennung von
-Abfall und Verpackungsmaterial in einigen Ländern verboten ist, kann sie in privaten Haushalten gelegentlich praktiziert werden. Auf Grund steigender Entsorgungsgebühren ist davon auszugehen, dass Abfälle in Feuerungsanlagen in privaten Haushalten verbrannt werden. Die Verwendung von Holz zusammen mit Verpackungsmüll kann zu einem Anstieg der PCDD/F-Emissionen von 0,06 ng TEQ/m3
-(ausschliesslich Holz) auf 8 ng TEQ/m3 (bezogen auf 11 Vol.% O2) führen. Diese
-Resultate wurden anhand von Untersuchungen in verschiedenen Ländern bestätigt;
-36
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.325
-
-in Abgasen von Kleinfeuerungsanlagen, in denen Abfallstoffe verbrannt wurden,
-wurden Werte bis zu 114 ng TEQ/m3 (bezogen auf 13 Vol.% Sauerstoff) gemessen.
-46. Die Emissionen von Kleinfeuerungsanlagen lassen sich verringern, wenn der
-Brennstoff von guter Qualität ist und keine Abfälle, halogenierte Kunststoffe und
-andere Materialien verbrannt werden. Zur Erreichung dieses Ziels können sich
-öffentliche Informationsprogramme für die Käufer/Betreiber von Kleinfeuerungsanlagen als nützlich erweisen.
-
-E. Holzbefeuerte Anlagen (Kapazität < 50 MW)
-47. Messergebnisse für holzbefeuerte Anlagen zeigen, dass in Abgasen insbesondere bei ungünstigen Ausbrandbedingungen und/oder wenn die verbrannten Stoffe
-einen höheren Gehalt an Chlorverbindungen aufweisen als normales unbehandeltes
-Holz, PCDD/F-Emissionen über 0,1 ng TEQ/m3 auftreten. Einen Hinweis auf eine
-mangelhafte Verbrennung liefert der Gesamtkohlenstoffgehalt im Abgas. Es ist
-festgestellt worden, dass zwischen CO-Emissionen, Ausbrandqualität und PCDD/FEmissionen direkte Zusammenhänge bestehen. In Tabelle 3 sind einige Emissionskonzentrationen und -faktoren für holzbefeuerte Anlagen zusammengefasst dargestellt.
-Quantitätsbezogene Emissionskonzentrationen und -faktoren für
-holzbefeuerte Anlagen
-Tabelle 3
-Brennstoff
-
-Emissionskonzentration
-(ng TEQ/m3)
-
-Emissionsfaktor
-(ng TEQ/kg)
-
-Emissionsfaktor
-(ng/GJ)
-
-Naturholz (Buche)
-Naturholzspäne aus Wäldern
-Spanplatte
-Abbruchholz
-Siedlungsabfälle
-Holzkohle
-
-0,02–0,10
-0,07–0,21
-0,02–0,08
-2,7–14,4
-114
-0,03
-
-0,23–1,3
-0,79–2,6
-0,29–0,9
-26–173
-3230
-
-12–70
-43–140
-16–50
-1400–9400
-
-48. Im Vergleich zu Holz, bei dem es sich nicht um Abfall handelt, führt die
-Verbrennung von Abbruchholz auf Wanderrosten zu verhältnismässig hohen
-PCDD/F-Emissionen. Eine Primärmassnahme zur Emissionsreduktion besteht darin,
-den Einsatz behandelter Holzabfälle in holzbefeuerten Anlagen zu vermeiden. Die
-Verbrennung von behandeltem Holz sollte nur in Anlagen erfolgen, die über die zur
-Minimierung der PCDD/F-Emissionen geeignete Abgasreinigung verfügen.
-
-37
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-V. Techniken für die Verringerung von PAK-Emissionen
-A. Koksproduktion
-49. Während der Produktion von Koks werden PAK vor allem dann in die Umgebungsluft freigesetzt, wenn
-a)
-
-der Ofen über die Füllöcher beschickt wird;
-
-b)
-
-an der Ofentür, den Steigerohren und den Fülllochdeckeln Undichtigkeiten
-auftreten; und
-
-c)
-
-das Ausdrücken und Kühlen des Kokses ablaufen.
-
-50. Die Konzentration von Benzo(a)pyren (BaP) variiert je nach den einzelnen
-Emissionsstellen einer Koksofenbatterie sehr stark. Die höchsten BaP-Konzentrationen treten am oberen Ende der Batterie und in der Nähe der Türen auf.
-51. Die bei der Verkokung auftretenden PAK-Emissionen lassen sich durch technische Verbesserungen an den bestehenden integrierten Eisen- und Stahlwerken reduzieren. Eine Folge davon könnte sein, dass alte Koksofenbatterien stillgelegt und
-ersetzt werden bzw. die Kokserzeugung generell eingeschränkt wird, indem beispielsweise bei der Stahlerzeugung hochwertige Kohle verwendet wird.
-52. Ein Konzept zur PAK-Reduktion für Koksofenbatterien sollte folgende technische Massnahmen umfassen:
-
-38
-
-a)
-
-Beschickung der Koksöfen:
-– Verringerung der Emission von Partikeln beim Beladen der Füllwagen
-mit Einsatzkohle aus dem Bunker;
-– Geschlossene Systeme für die Kohlezufuhr, wenn Kohlevorwärmung
-erfolgt;
-– Absaugen von Füllgasen und anschliessende Behandlung durch Einleiten entweder in den benachbarten Ofen oder über eine Sammelleitung
-in einen Verbrennungsofen und eine nachgeschaltete Entstaubungsanlage. In einigen Fällen können die abgesaugten Gase auf den Füllwagen
-verbrannt werden, doch arbeiten diese Systeme hinsichtlich Umweltschutz und Sicherheit weniger zufrieden stellend. Durch Einspritzung
-von Dampf oder Wasser in die Steigrohre sollte für eine ausreichende
-Saugwirkung gesorgt werden;
-
-b)
-
-Die an den Füllochdeckeln während der Verkokung auftretenden Emissionen sollten vermieden werden durch:
-– Verwendung hocheffizienter Abdichtungen an den Füllochdeckeln;
-– Verschmieren der Fülllochdeckel nach jedem Füllvorgang mit Ton
-(oder einem gleichermassen wirksamen Material);
-– Säuberung der Fülllochdeckel und -rahmen vor dem Verschliessen der
-Fülllöcher;
-– Freihalten der Ofendecken von Kohlerückständen;
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.325
-
-c)
-
-Zur Vermeidung von Gas- und Teeremissionen sollten die Steigrohrdeckel
-mit Wasserverschlüssen ausgestattet sein, und ihre ordnungsgemässe Funktion sollte durch regelmässige Säuberung aufrechterhalten werden.
-
-d)
-
-Die maschinelle Ausrüstung zum Betrieb der Koksofentüren sollte mit Systemen zur Reinigung der Dichtungsflächen an den Ofentürrahmen und Ofentüren ausgerüstet sein.
-
-e)
-
-Koksofentüren:
-– Verwendung hochwirksamer Abdichtungen (z. B. federbelastete Membrantüren);
-– Die Abdichtungen an den Ofentüren und Türrahmen sollten nach jeder
-Betätigung gründlich gereinigt werden;
-– Die Türen sollten so ausgeführt sein, dass darin Partikelabsaugsysteme
-mit Anschluss an eine Entstaubungsanlage (über eine Sammelleitung)
-während des Koksausdrückvorgangs installiert werden können;
-
-f)
-
-Die Koksüberleitmaschine sollte mit einem integrierten Abdeckungs-, Festkanal- und ortsfesten Gasreinigungssystem (beispielsweise einem Gewebefilter) ausgestattet sein.
-
-g)
-
-Zur Kühlung des Kokses sollten emissionsarme Verfahren angewendet werden, z. B. trockene Kokskühlung. Dem Nasslöschverfahren ist eine trockene
-Kokskühlung vorzuziehen, wenn dabei durch Einsatz eines geschlossenen
-Kreislaufsystems kein Abwasser entsteht. Die Bildung von Stäuben beim
-Umsetzen von trockengelöschtem Koks sollte verringert werden.
-
-53. Ein Verkokungsverfahren, bei dem keine Rückgewinnung erfolgt, emittiert
-deutlich weniger PAK als das herkömmlichere Verfahren, bei dem Nebenprodukte
-rückgewonnen werden. Dies ist darauf zurückzuführen, dass die Öfen mit Unterdruck arbeiten und dadurch an den Koksofentüren keine undichten Stellen gegenüber der Umgebung auftreten können. Während des Verkokungsvorgangs wird Rohgas aus den Koksöfen durch natürlichen Zug entfernt, sodass in den Öfen ein
-Unterdruck bestehen bleibt. Diese Öfen sind nicht für eine Rückgewinnung der
-chemischen Nebenprodukte aus dem Koksofenrohgas ausgelegt. Vielmehr werden
-die Abgase aus dem Verkokungsverfahren (einschliesslich PAK) bei hohen Temperaturen und langer Verweilzeit effizient verbrannt. Die Abwärme aus diesem
-Verbrennungsprozess wird als Energie für die Verkokung genutzt, und die überschüssige Wärme kann zur Dampferzeugung eingesetzt werden. Aus wirtschaftlichen Gründen kann bei dieser Verkokungsart eine Anlage zur Kraft-WärmeKopplung erforderlich sein, um aus dem Dampfüberschuss Strom zu erzeugen.
-Derzeit ist lediglich in den Vereinigten Staaten und in Australien jeweils eine derartige Verkokungsanlage ohne Rückgewinnung in Betrieb. Im Grunde genommen
-handelt es bei diesem Verfahren um einen rückgewinnungsfrei arbeitenden Horizontal-Sohlkanal-Koksofen mit einer Verbrennungskammer für zwei Öfen. Der Füllund Verkokungsvorgang erfolgt abwechselnd zwischen den beiden Öfen. Dadurch
-versorgt immer ein Ofen die Verbrennungskammer mit Koksgasen. Die Koksgasverbrennung in der Verbrennungskammer stellt die notwendige Wärmequelle dar.
-Die Verbrennungskammer ist für die notwendige Verweilzeit (etwa 1 Sekunde) und
-hohe Temperaturen (mindestens 900 °C) ausgelegt.
-39
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-54. Es sollte ein wirksames Überwachungsprogramm für Undichtigkeiten an den
-Koksofentürabdichtungen, Steigerohren und Fülllochabdichtungen aufgestellt werden. Dazu gehören die Überwachung und Aufzeichnung von Lecks und die sofortige
-Reparatur bzw. Wartung. Auf diese Weise kann eine signifikante Verringerung
-diffuser Emissionen erreicht werden.
-55. Die Nachrüstung bestehender Koksofenbatterien zwecks Erleichterung der
-Kondensation von Abgasen aus allen Quellen (mit Wärmerückgewinnung) resultiert
-in einer PAK-Reduktion von 86 % bis über 90 % in Luft (ohne Berücksichtigung der
-Abwasserbehandlung). Stellt man die rückgewonnene Energie, das heisse Wasser,
-das Gas für die Synthese und eingespartes Kühlwasser in Rechnung, so kann man
-von einer Amortisation der Investitionskosten nach fünf Jahren ausgehen.
-56. Ist das Koksofenvolumen grösser, verringern sich die Gesamtzahl der Öfen, der
-Ofentüröffnungen (Anzahl der pro Tag erfolgenden Koksausdrückvorgänge) und der
-Abdichtungen in einer Koksofenbatterie und demzufolge auch die PAK-Emissionen.
-Gleichzeitig kommt es auf Grund sinkender Betriebs- und Personalkosten auch zu
-einer Produktivitätssteigerung.
-57. Bei trockenen Kokskühlverfahren sind die erforderlichen Investitionskosten
-höher als bei Nasssystemen. Die höheren Betriebskosten lassen sich durch Wärmerückgewinnung in einem Kohle-Vorwärmprozess ausgleichen. Ein kombiniertes
-System trockene Kokskühlung/Kohlevorwärmung ermöglicht eine Verbesserung der
-Energieeffizienz von 38 auf 65%. Durch die Kohlevorwärmung erhöht sich die
-Produktivität um 30%, die noch auf 40% gesteigert werden kann, weil der Verkokungsprozess homogener abläuft.
-58. Alle Behälter und Anlagen für die Speicherung und Behandlung von Kohlenteer
-und -teerprodukten müssen mit einem effizienten System zur Rückführung und/oder
-zum Abbau von Dämpfen ausgestattet sein. Ist die Konzentration der Kohlenstoffverbindungen im Abgas hoch genug, können die Betriebskosten der Abgasreinigungsanlage durch den Einsatz einer autothermen Nachverbrennung verringert
-werden.
-59. In Tabelle 4 sind die Massnahmen zur Verringerung der PAK-Emissionen in
-Kokereianlagen zusammengefasst.
-
-40
-
-0.814.325
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Begrenzung der PAK-Emissionen bei der Kokserzeugung
-Tabelle 4
-Mögliche Massnahmen
-
-Emissionsniveau
-(%)a
-
-Die Nachrüstung alter Anlagen auf die
-Gesamt < 10
-Kondensation emittierter Abgase aus allen (ohne
-Quellen umfasst folgende Massnahmen:
-Abwasser)
-– Absaugen und Nachverbrennen der
-5
-Füllgase während des Füllens des Ofens
-oder – so weit wie möglich – Leiten der
-Gase in den benachbarten Ofen;
-– Emissionen an den Fülllochdeckeln
-<5
-sollten möglichst vermieden werden,
-z. B. durch Spezial-Deckelkonstruktionen und hochwirksame Abdichtungsmethoden. Es sollten Koksofentüren
-mit hochwirksamen Abdichtungen eingesetzt werden. Säuberung der Fülllochdeckel und -rahmen vor dem Schliessen
-der Fülllöcher;
-– Abgase von den Koks-Ausdrückvor<5
-gängen sollten gesammelt und einem
-Entstauber zugeführt werden;
-– Anwendung von Nasslöschmethoden
-während der Kokskühlung nur dann,
-wenn sie ordnungsgemäss ohne
-Abwasseranfall erfolgen.
-Emissionsarme Verfahren zur KoksKeine
-kühlung, z. B. trockene Kokskühlung.
-Emissionen
-gelangen in
-das Wasser.
-
-Verstärkung des Einsatzes grossvolumiger Erheblich
-Öfen zur Verringerung der Anzahl der
-Öffnungen und der Gesamtgrösse der
-Abdichtungsflächen.
-
-a
-
-Geschätzte Kosten
-
-Risiken
-
-Hoch
-
-Durch das
-Nasslöschen
-gelangen sehr
-(Die Investihohe Emissionen
-tionskosten
-in das Abwasser.
-können sich bei Dieses Verfahren
-Berücksichtisollte nur zum
-gung der Rück- Einsatz kommen,
-gewinnung von wenn das Wasser
-Energie, von
-in einem geheissem Wasser, schlossenen
-Gas für die
-Kreislauf
-Synthese und
-wiederverwendet
-von eingespar- wird.
-tem Kühlwasser
-innerhalb von
-5 Jahren amortisieren.)
-
-Höhere Investitionskosten als
-bei der Nasskühlung (aber
-niedrigere
-Kosten durch
-Vorwärmen von
-Kohle und
-Abwärmenutzung).
-Investitionen
-In den meisten
-etwa 10 %
-Fällen macht sich
-höher als bei
-eine vollkomherkömmlichen mene NachAnlagen.
-rüstung oder der
-Bau einer neuen
-Kokerei erforderlich.
-
-Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
-
-41
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-B. Anodenproduktion
-60. Die bei der Anodenherstellung entstehenden PAK-Emissionen erfordern eine
-ähnliche Vorgehensweise wie bei der Koksproduktion.
-61. Für die Reduktion der Emission von PAK-belastetem Staub kommen folgende
-Sekundärmassnahmen zur Anwendung:
-a)
-
-Elektrostatische Teerabscheidung;
-
-b)
-
-Kombination eines herkömmlichen elektrostatischen Teerfilters mit einem
-elektrostatischen Nassabscheider als effizientere technische Massnahme;
-
-c)
-
-Thermische Nachverbrennung der Abgase; und
-
-d)
-
-Trockenwäsche mit Kalkstein/Petrolkoks oder Aluminiumoxid (Al2O3).
-
-62. Die Betriebskosten der thermischen Nachverbrennung lassen sich durch eine
-autotherme Verfahrensweise verringern, wenn die Konzentration der Kohlenstoffverbindungen im Abgas hoch genug ist. Tabelle 5 ist eine Zusammenfassung der
-Massnahmen zur Begrenzung der PAK-Emissionen bei der Anodenherstellung.
-Begrenzung der PAK-Emissionen bei der Anodenproduktion
-Tabelle 5
-Mögliche Massnahmen
-
-Emissionsniveau
-(%)a
-
-Modernisierung von Altanlagen 3–10
-durch Minderung diffuser Emissionen mittels folgender Massnahmen:
-– Verringerung von Undichtigkeiten;
-– Installation flexibler Abdichtungen an den Ofentüren;
-– Absaugung von Füllgasen und
-anschliessende Behandlung,
-indem sie entweder in den
-benachbarten Ofen oder über
-eine Sammelleitung in einen
-Verbrennungsofen und eine
-nachgeschaltete Entstaubungsanlage (auf dem Boden) geleitet
-werden;
-– Kühlsysteme Betrieb/Koksofen;
-und
-– Absaugung und Reinigung von
-Partikel-Emissionen aus dem
-Koks.
-Eingeführte Technologien für die 40–50
-Anodenproduktion in den Niederlanden:
-– Neuer Ofen mit Trockenwäscher (mit Kalkstein/ Petrolkoks oder mit Aluminium);
-– Abwasserverwertung bei der
-Pastenanlage.
-
-42
-
-Geschätzte Kosten
-
-Risiken
-
-Hoch
-
-1990 in den Niederlanden
-realisiert. Waschen mit
-Kalkstein oder Petrolkoks
-ist eine wirksame
-Methode zur PAKVerringerung; keine
-Erfahrungen mit
-Aluminium.
-
-0.814.325
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Mögliche Massnahmen
-
-Emissionsniveau
-(%)a
-
-Beste verfügbare Techniken
-(BAT):
-– Elektrostatische Staubabschei- 2–5
-dung; und
-– Thermische Nachverbrennung. 15
-
-a
-
-Geschätzte Kosten
-
-Risiken
-
-Regelmässige Reinigung
-von Teer erforderlich.
-Niedrigere
-Anwendung der autotherBetriebskosten men Betriebsweise nur
-bei der autother- bei hoher PAK-Konzenmen Methode. tration im Abgas.
-
-Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
-
-C. Aluminiumindustrie
-63. Aluminium wird aus Aluminiumoxid (Al2O3) durch Schmelzflusselektrolyse in
-elektrisch in Reihe geschaltete Wannen (Zellen) gewonnen. Bei den Anlagen wird je
-nach Anodenart zwischen vorgebrannten und Söderberg-Elektroden unterschieden.
-64. Bei den Bädern mit vorgebrannter Elektrode bestehen die Anoden aus gebrannten Kohleblöcken, die nach teilweisem Abbrand ausgetauscht werden. Die Söderberg-Anoden, die aus einem Gemisch aus Petrolkoks und Steinkohlenteerpech, der
-als Bindemittel fungiert, bestehen, werden in der Zelle gebrannt.
-65. Beim Söderberg-Verfahren werden sehr hohe PAK-Emissionen freigesetzt. Zu
-deren Eindämmung werden als Primärmassnahmen u. a. bestehende Anlagen
-modernisiert und Prozesse optimiert. Auf diese Weise könnten die PAK-Emissionen
-um 70–90 % gesenkt werden. Ein Emissionsgrad von 0,015 kg B(a)P/t Al wäre
-erreichbar. Ein Austausch der vorhandenen Wannen mit Söderberg-Elektroden
-durch Wannen mit vorgebrannten Elektroden wäre nur nach einer umfassenden
-Neugestaltung der bestehenden Verfahren möglich, hätte jedoch eine fast vollständige Beseitigung der PAK-Emissionen zur Folge. Diese Austauschmassnahmen sind
-mit sehr hohen Investitionskosten verbunden.
-66. Tabelle 6 ist eine Zusammenfassung der Massnahmen zur Begrenzung der
-PAK-Emissionen bei der Aluminiumproduktion.
-
-43
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-Begrenzung der PAK-Emissionen bei der Aluminiumgewinnung nach dem
-Söderberg-Verfahren
-Tabelle 6
-Mögliche Massnahmen
-
-Emissionsniveau
-(%)a
-
-Austausch von Söderberg-Elektro- 3–30
-den durch:
-– Vorgebrannte Elektroden
-(Vermeidung von Pechbindemitteln);
-– Inerte Anoden.
-Geschlossene Vorbrennsysteme, 1–5
-punktuelle Tonerdezuführung
-und effiziente Prozesssteuerung,
-Abdeckungen für die gesamte
-Wanne mit der Möglichkeit, Luftschadstoffe auf rationelle Weise
-zu sammeln.
-
-Beim Söderberg-Verfahren Aus- > 10
-stattung der Wanne mit vertikalen
-Kontaktbolzen und Abgassammelsystemen.
-
-Sumitomo-Technologie
-(Anodenbriketts für das VSS-Verfahren).
-Gasreinigung:
-– Elektrostatische Teerfilter;
-– Kombination herkömmlicher 2–5
-elektrostatischer Teerfilter mit > 1
-elektrostatischer Nassgasreinigung;
-– Thermische Nachverbrennung.
-Verwendung von Teerpech mit
-Hoch
-höherem Schmelzpunkt
-(HSS+VSS).
-Anwendung der Trockenwäsche
-bei bestehenden HSS-+VSS-Anlagen.
-a
-
-44
-
-Geschätzte Kosten
-
-Risiken
-
-Mehrkosten für Söderberg-Elektroden
-Elektroden etwa sind preisgünstiger als
-800 Mio. USD vorgebrannte Elektroden,
-weil keine Anodenbrennanlage benötigt wird.
-Forschungen sind im
-Gange, jedoch mit
-geringen Erwartungen.
-Effizienter Betrieb und
-Überwachung der Emissionen sind grundlegende
-Elemente der Emissionsbegrenzung. Durch
-mangelhafte Arbeitsweise
-könnten signifikante
-diffuse Emissionen
-entstehen.
-Nachrüstung
-Diffuse Emissionen treten
-der Söderberg- auf während der ZuTechnologie
-führung, beim Krustendurch Kapselung brechen und beim Heben
-und
-der Eisenkontaktbolzen in
-Modifikation
-eine höhere Position.
-der Zuführung:
-10 000–50 000
-USD je Ofen.
-Niedrig–mittel
-
-Niedrig
-Mittel
-
-Hoher Funken- und Lichtbogenbildungsgrad;
-Abwasseranfall bei
-Nassreinigung.
-
-Niedrig–mittel
-Mittel–hoch
-
-Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.325
-
-D. Kleinfeuerungsanlagen
-67. Insbesondere bei der Verbrennung von Holz oder Kohle lassen sich PAKEmissionen bei Öfen oder offenen Feuerstellen feststellen. Private Haushalte sind
-vermutlich eine signifikante Quelle von PAK-Emissionen. Zurückzuführen ist dies
-auf Feuerstellen und Kleinfeuerungsanlagen in Haushalten, in denen feste Brennstoffe verbrannt werden. In einigen Ländern ist Kohle der übliche Brennstoff für
-Öfen. Auf Grund der höheren Verbrennungstemperaturen und der einheitlicheren
-Brennstoffqualität von Kohle setzen Kohleöfen weniger PAK frei als Öfen mit
-Holzfeuerung.
-68. Ausserdem ist festzustellen, dass PAK-Emissionen aus Kleinfeuerungsanlagen
-durch Systeme mit optimierten Betriebsmerkmalen (z. B. Ausbrandgüte) wirksam
-begrenzt werden können. Gute Verbrennungsbedingungen erhält man bei Optimierung der Ausführung der Brennkammer und der Luftzufuhr. Es gibt verschiedene
-Techniken zur Optimierung der Verbrennungsbedingungen und zur Minderung der
-Emissionen. Verschiedene Techniken wirken sich in höchst unterschiedlichem
-Masse auf die Emissionen aus. So reduziert ein moderner holzbefeuerter Kessel mit
-Wasserspeicher entsprechend dem Stand der Technik die Emissionen im Vergleich
-zu einem veralteten Kessel ohne einen solchen Behälter um mehr als 90 %. Ein
-moderner Kessel weist drei verschiedene Verbrennungszonen auf: eine Zone zur
-Holzvergasung, eine Gasverbrennungszone aus Keramik oder einem anderen für
-Temperaturen von etwa 1000 °C geeigneten Material und eine Konvektionszone.
-Der Konvektionsteil, in dem das Wasser die Wärme absorbiert, sollte ausreichend
-dimensioniert sein, damit die Gastemperatur von 1000 °C auf 250 °C oder darunter
-gesenkt werden kann. Es gibt auch verschiedene Techniken, mit denen veraltete
-Kessel mit Wasserspeichern, Keramikeinsätzen und Pelletbrennern nachgerüstet
-werden können.
-69. Mit einer optimierten Ausbrandgüte lassen sich niedrige Emissionen von Kohlenmonoxid (CO), Gesamtkohlenwasserstoffen (THC) und PAK erreichen. Die Festlegung von Grenzwerten (Bauartzulassungsvorschriften) für die Emission von CO
-und THC wirkt sich auch auf die PAK-Emissionen aus. Bei niedrigen CO- und
-THC-Emissionen gehen auch die PAK-Emissionen zurück. Da die PAK-Messung
-wesentlich teurer ist als die Messung von CO, ist es kostengünstiger, einen Grenzwert für CO und THC festzulegen. Derzeit wird an einem Vorschlag für eine CENNorm für kohle- und holzbefeuerte Kessel bis zu 300 kW gearbeitet (siehe Tabelle 7).
-
-45
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-Entwurf für CEN-Normen 1997
-Tabelle 7
-Klasse
-
-3
-
-2
-
-1
-
-Leistung CO
-(kW)
-
-Manuelle
-Beschickung
-
-< 50
-
-3
-
-2
-
-1
-
-THC
-
-3
-
-2
-
-1
-
-180/
-150
-180/
-150
-180/
-150
-180/
-150
-180/
-150
-180/
-150
-
-200/
-180
-200/
-180
-200/
-180
-200/
-180
-200/
-180
-200/
-180
-
-Partikel
-
-5000
-
-8000
-
-25 000
-
-150
-
-300
-
-2000
-
-> 50– 2500
-150
-> 150– 1200
-300
-Automatische < 50
-3000
-Beschickung
-> 50– 2500
-150
-> 150– 1200
-300
-
-5000
-
-12 500
-
-100
-
-200
-
-1500
-
-2000
-
-12 500
-
-100
-
-200
-
-1500
-
-5000
-
-15 000
-
-100
-
-200
-
-1750
-
-4500
-
-12 500
-
-80
-
-150
-
-1250
-
-2000
-
-12 500
-
-80
-
-150
-
-1250
-
-150/
-125
-150/
-125
-150/
-125
-150/
-125
-150/
-125
-150/
-125
-
-Anmerkung: Emissionskonzentration in mg/m3 bezogen auf 10% O2.
-
-70. Die Emissionen von Kleinfeuerungsanlagen lassen sich wie folgt reduzieren:
-a)
-
-bei bestehenden Feuerungsanlagen durch öffentliche Informations- und Aufklärungsprogramme über einen ordnungsgemässen Ofenbetrieb, den ausschliesslichen Einsatz von unbehandeltem Holz, die Brennstoffaufbereitung
-und die richtige Trocknung von Holz wegen des Feuchtigkeitsgehalts; und
-
-b)
-
-bei neuen Feuerungsanlagen durch die Anwendung von Produktnormen
-gemäss CEN-Normenentwurf (und gleichwertigen Produktnormen der Vereinigten Staaten und Kanadas).
-
-71. Zu den allgemeineren Massnahmen für die Senkung der PAK-Emissionen
-gehören auch solche im Zusammenhang mit der Entwicklung zentraler Systeme für
-Haushalte und der Energieeinsparung, beispielsweise durch verbesserte Wärmedämmung zur Senkung des Energieverbrauchs.
-72. Tabelle 8 enthält zusammenfassende Angaben hierzu.
-Begrenzung der PAK-Emissionen bei Kleinfeuerungsanlagen
-Tabelle 8
-Mögliche Massnahmen
-
-Emissionsniveau (%)a
-
-Verwendung von Kohle und Holz Hohe
-in getrocknetem Zustand (unter
-Wirksamgetrocknetem Holz ist mindestens keit
-18–24 Monate abgelagertes Holz
-zu verstehen).
-Verwendung von getrockneter
-Hohe
-Kohle.
-Wirksamkeit
-
-46
-
-Geschätzte
-Kosten
-
-Risiken
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Mögliche Massnahmen
-
-Emissionsniveau (%)a
-
-Auslegung von Heizsystemen für 55
-feste Brennstoffe zur Schaffung
-optimierter Bedingungen für die
-vollständige Verbrennung:
-– Vergasungszone;
-– Verbrennung in Keramikumgebung;
-– Wirksame Konvektionszone.
-Wasserspeicher.
-Technische Anleitungen für
-30–40
-einen effizienten Betrieb.
-
-0.814.325
-
-Geschätzte
-Kosten
-
-Risiken
-
-Mittel
-
-Es müssen Verhandlungen mit den
-Ofenherstellern über die Einführung eines Zulassungsverfahren für
-Öfen geführt werden.
-
-Niedrig
-
-Ist eventuell auch durch intensive
-Aufklärungskampagnen kombiniert mit praktischen Instruktionen
-und Bestimmungen zur Bauartzulassung erreichbar.
-
-Öffentliches Informationsprogramm über den Einsatz von
-Holzöfen.
-a
-
-Verbleibende Emissionen im Vergleich zum Betrieb ohne Reduktion.
-
-E. Anlagen zur Holzkonservierung
-73. Die Konservierung von Holz mit PAK-haltigen Kohleteerprodukten zählt zu
-den grossen Quellen von PAK-Emissionen in die Luft. Die Emissionen können
-während der Imprägnierung des Holzes an sich, aber auch während der Lagerung,
-des Transports und der Verwendung des imprägnierten Holzes in die Luft freigesetzt
-werden.
-74. Die PAK-haltigen Kohleteerprodukte mit der breitesten Verwendung sind
-Carbolineum und Creosot. Bei beiden handelt es sich um Kohleteerdestillate zum
-Schutz von Holz (Schnittholz) gegen den Befall durch biologische Schädlinge.
-75. Für die Verringerung der PAK-Emissionen aus Anlagen zur Holzkonservierung
-und Holzlager gibt es verschiedene Möglichkeiten, die einzeln oder kombiniert
-eingesetzt werden können:
-a)
-
-Anforderungen an die Lagerungsbedingungen zur Verhinderung der Verschmutzung des Bodens und der Oberflächengewässer durch ausgewaschene
-PAK und kontaminiertes Regenwasser (z. B. regenwasserundurchlässige
-Lagerplätze, Überdachung, Wiederverwendung von kontaminiertem Wasser
-für den Imprägnierungsprozess, Qualitätsauflagen für das hergestellte Material);
-
-b)
-
-Massnahmen zur Minderung atmosphärischer Emissionen von Anlagen zur
-Holzimprägnierung (beispielsweise sollte erhitztes Holz vor dem Transport
-zum Lagerplatz von 90°C auf mindestens 30°C abgekühlt werden. Als beste
-verfügbare Technik (BAT) sollte jedoch ein alternatives Verfahren, bei dem
-
-47
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-unter Druck stehender Dampf unter Vakuumbedingungen zur Imprägnierung
-von Holz mit Creosot verwendet wird, besonders erwähnt werden.);
-c)
-
-Die optimale Aufbringung von Holzschutzmittel, das für das behandelte
-Holzprodukt vor Ort einen angemessenen Schutz gewährleistet, kann als
-beste verfügbare Technik (BAT) gewertet werden, weil dadurch das Produkt
-weniger häufig ersetzt werden muss und somit die Emissionen aus Anlagen
-zur Holzimprägnierung verringert werden;
-
-d)
-
-Verwendung von Holzschutzprodukten mit einem geringeren Gehalt an
-PAK, bei denen es sich um POP handelt:
-– Eventuelle Verwendung von modifiziertem Creosot, einer zwischen
-270 und 355 °C siedenden Fraktion der Destillation, die sowohl die
-Emission der stärker flüchtigen PAK als auch die Emission der schwerer flüchtigen, stärker toxischen PAK verringert;
-– die Vermeidung des Einsatzes von Carbolineum würde ebenfalls die
-PAK-Emissionen reduzieren;
-
-e)
-
-Bewertung und danach gegebenenfalls Verwendung von Alternativen, wie
-diejenigen in Tabelle 9, sodass der Einsatz von PAK-basierten Produkten auf
-ein Mindestmass beschränkt werden kann.
-
-76. Die Verbrennung von imprägniertem Holz setzt PAK und andere schädliche
-Stoffe frei. Erfolgt dennoch eine Verbrennung, sollte dies in Anlagen geschehen, die
-mit geeigneten Techniken zur Emissionsminderung ausgestattet sind.
-Mögliche Alternativen zum Holzschutz mit Produkten auf PAK-Basis
-Tabelle 9
-Mögliche Massnahmen
-
-Risiken
-
-Verwendung alternativer Materialien
-im Bauwesen:
-– auf nachhaltige Weise produziertes
-Hartholz (Flussufer, Zäune, Tore);
-– Kunststoffe (Pfähle im Gartenbau);
-– Beton (Eisenbahnschwellen);
-– Ersatz künstlicher Konstruktionen durch
-natürliche (Flussufer, Zäune usw.);
-– Verwendung von unbehandeltem Holz.
-Verschiedene alternative Holzschutzverfahren, bei denen keine Imprägnierung mit
-Produkten auf PAK-Basis erfolgt, befinden
-sich in der Entwicklung.
-
-Es sind andere Umweltschutzprobleme
-zu bewerten wie:
-– Verfügbarkeit von auf geeignetem
-Wege produziertem Holz;
-– durch die Herstellung und Entsorgung von Kunststoffen,
-insbesondere PVC, verursachte
-Emissionen.
-
-48
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
 Anhang VI
@@ -3010,346 +1360,26 @@ dieses Protokolls;
 
 b)
 
-Bestehende ortsfeste Quellen: acht Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen
-Abschreibungsfristen verlängert werden.
+Bestehende ortsfeste Quellen: acht Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen Abschreibungsfristen verlängert werden.
 
-49
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang VII
-
-Empfohlene Massnahmen zur Verringerung der Emissionen
-persistenter organischer Schadstoffe aus beweglichen Quellen
-1. Einschlägige Definitionen befinden sich im Anhang III dieses Protokolls.
-
-I. Erreichbare Emissionswerte für neue Fahrzeuge und
-Kraftstoffparamter
-A. Erreichbare Emissionswerte für neue Fahrzeuge
-2. Mit Diesel betriebene Personenkraftwagen
-Jahre
-
-Bezugsmasse
-
-Grenzwerte
-Summe der Kohlenwasser- Partikel
-stoffe und NOx
-
-1.1.2000
-1.1.2005
-(Richtwerte)
-
-Alle
-Alle
-
-0,56 g/km
-0,3 g/km
-
-0,05 g/km
-0,025 g/km
-
-3. Schwere Nutzfahrzeuge
-Jahr/Prüfzyklus
-
-1.1.2000/ESC-Zyklus
-1.1.2000/ETC-Zyklus
-
-Grenzwerte
-Kohlenwasserstoff
-
-Partikel
-
-0,66 g/kWh
-0,85 g/kWh
-
-0,1 g/kWh
-0,16 g/kWh
-
-4. Verbrennungsmotoren für mobile Maschinen und Geräte
-Stufe 1 (Bezug: ECE-Regelung Nr. 96)*
-Nettoleistung (P) (kW)
-
-Kohlenwasserstoff
-
-Partikel
-
-P ≥ 130
-75 ≤ P < 30
-37 ≤ P < 75
-
-1,3 g/kWh
-1,3 g/kWh
-1,3 g/kWh
-
-0,54 g/kWh
-0,70 g/kWh
-0,85 g/kWh
-
-*
-
-50
-
-Einheitliche Bestimmungen für die Genehmigung der Motoren mit Selbstzündung für
-land- und forstwirtschaftliche Zugmaschinen hinsichtlich der Emissionen von
-Schadstoffen aus dem Motor. Die ECE-Regelung trat am 15. Dezember 1995 und ihre
-Änderung am 5. März 1997 in Kraft.
-
-0.814.325
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Stufe 2
-Nettoleistung (P) (kW)
-
-Kohlenwasserstoff
-
-Partikel
-
-0 ≤ P < 18
-18 ≤ P < 37
-37 ≤ P < 75
-75 ≤ P < 130
-130 ≤ P < 560
-
-1,5 g/kWh
-1,3 g/kWh
-1,0 g/kWh
-1,0 g/kWh
-
-0,8 g/kWh
-0,4 g/kWh
-0,3 g/kWh
-0,2 g/kWh
-
-B. Kraftstoffparameter
-5. Dieselkraftstoff
-Parameter
-
-Cetanzahl
-Dichte bei 15 °C
-Verdampfung 95%
-PAK
-Schwefel
-
-Einheit
-
-kg/m3
-°C
-Masse-%
-ppm
-
-Grenzen
-
-Prüfverfahren
-
-Mindestwert
-(2000/2005)*
-
-Höchstwert
-(2000/2005)*
-
-51/N.A.
-–
-–
-–
-–
-
-–
-845/N.A.
-360/N.A.
-11/N.A.
-350/50**
-
-ISO 5165
-ISO 3675
-ISO 3405
-prIP 391
-ISO 14956
-
-N.A.: Nicht angegeben.
-*
-1. Januar des betreffenden Jahres
-**
-Richtwert
-
-II. Beschränkung von halogenierten Scavangern, Kraftstoffadditiven
-und Schmierstoffen
-6. In einigen Ländern wird 1,2-Dibrommethan in Kombination mit 1,2-Dichlormethan als Scavanger in verbleitem Ottokraftstoff verwendet. Darüber hinaus entstehen während des Verbrennungsprozesses im Motor PCDD/F. Für den Einsatz von
-Drei-Wege-Katalysatoren in Kraftfahrzeugen ist die Verwendung von unverbleitem
-Kraftstoff erforderlich. Der Zusatz von Scavangern und anderen Halogenverbindungen zu Ottokraftstoff und anderen Kraftstoffen und zu Schmierstoffen sollte möglichst vermieden werden.
-7. In Tabelle 1 sind die Massnahmen zur Begrenzung der in den Kraftfahrzeugabgasen enthaltenen PCDD/F-Emissionen zusammenfassend dargestellt.
-
-51
+25
 
 0.814.325
 
 Schutz des ökologischen Gleichgewichts
 
-Begrenzung der in den Kraftfahrzeugabgasen enthaltenen PCDD/F-Emissionen
-Tabelle 1
-Mögliche Massnahmen
+Anhang VII8
 
-Risiken
+8
 
-Vermeidung des Zusatzes von Halogenver- Die Verwendung halogenierter
-Scavanger läuft in dem Masse aus, wie
-bindungen zu Kraftstoffen
-der Markt für verbleiten Ottokraftstoff
-– 1,2-Dichlormethan
-auf Grund des zunehmenden Einsatzes
-– 1,2-Dichlormethan und entsprechende
-von mit Lambdasonde geregelten DreiBromverbindungen als Scavanger für
-den Bleizusatz in verbleiten Kraftstoffen Wege-Katalysatoren bei Ottomotoren
-kleiner wird.
-für Ottomotoren
-(Bromverbindungen können zur Bildung
-bromierter Dioxine oder Furane führen.)
-Vermeidung halogenierter Additive in Kraftund Schmierstoffen.
+26
 
-III. Massnahmen zur Begrenzung von POP-Emissionen aus
-beweglichen Quellen
-A. POP-Emissionen von Kraftfahrzeugen
-8. POP-Emissionen von Kraftfahrzeugen treten als partikelgebundene PAK auf, die
-von mit Diesel betriebenen Fahrzeugen emittiert werden. In geringerem Masse
-werden PAK auch von mit Ottokraftstoff betriebenen Fahrzeugen ausgestossen.
-9. Schmier- und Kraftstoffe können auf Grund von Additiven oder als Ergebnis des
-Herstellungsprozesses Halogenverbindungen enthalten. Diese Verbindungen können
-während der Verbrennung in PCDD/F umgewandelt und anschliessend mit den
-Abgasen ausgestossen werden.
+Aufgehoben gemäss Beschluss 2009/3 vom 18. Dez. 2010, mit Wirkung seit
+13. Dez. 2010 ausser für Kanada und die Tschechische Republik (AS 2011 623). Für diese Staaten blebit der Anhang anwendbar (seihe AS 2003 4425).
 
-B. Überprüfung und Wartung
-10. Bei mit Diesel betriebenen beweglichen Quellen kann die Wirksamkeit der
-Begrenzung von PAK-Emissionen durch Programme zur regelmässigen Überprüfung der beweglichen Quellen auf die Emission von Partikeln, Opazität während der
-freien Beschleunigung oder auf eine äquivalente Weise gewährleistet werden.
-11. Bei mit Ottokraftstoff betriebenen beweglichen Quellen kann die Wirksamkeit
-der Begrenzung der Emission von PAK (neben anderen Abgaskomponenten) durch
-Programme zur regelmässigen Prüfung der Kraftstoffdosierung und des Wirkungsgrads des Katalysators sichergestellt werden.
-
-52
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.325
-
-C. Verfahren zur Begrenzung der PAK-Emissionen von mit Diesel oder
-Ottokraftstoff betriebenen Kraftfahrzeugen
-1. Allgemeine Aspekte von Begrenzungstechnologien
-12. Es ist wichtig sicherzustellen, dass Fahrzeuge so ausgelegt werden, dass die
-Abgasnormen während des Betriebs eingehalten werden. Dies kann durch Sicherstellung einer einheitlichen Fertigungsqualität, eine lebenslange Haltbarkeit, eine
-Garantie für emissionbegrenzende Komponenten und den Rückruf defekter Fahrzeuge geschehen. Für in Betrieb befindliche Fahrzeuge kann ein effektives Prüf- und
-Wartungsprogramm die Beibehaltung einer wirksamen Emissionsbegrenzung
-sichern.
-2. Technische Massnahmen zur Emissionsbegrenzung
-13. Folgende Massnahmen sind für die Begrenzung von PAK-Emissionen von
-Bedeutung:
-a)
-
-Spezifikationen zur Kraftstoffqualität und Motormodifikationen mit dem
-Ziel, Emissionen zu begrenzen, bevor sie entstehen (Primärmassnahmen);
-und
-
-b)
-
-Nachrüstung mit Abgasbehandlungssystemen, z. B. Oxidationskatalysatoren
-oder Partikelfilter (Sekundärmassnahmen).
-
-a) Dieselmotoren
-14. Die Modifikation des Dieselkraftstoffs kann zwei Vorteile mit sich bringen: Ein
-niedrigerer Schwefelgehalt reduziert die Partikelemissionen und verbessert die
-Umwandlungseffizienz von Oxidationskatalysatoren; die Verringerung von di- und
-tri-aromatischen Verbindungen mindert die Bildung und Emission von PAK.
-15. Eine Primärmassnahme zur Reduzierung von Emissionen besteht darin, den
-Motor so zu modifizieren, dass eine vollständigere Verbrennung erreicht wird. Es
-befinden sich bereits viele verschiedene Varianten in Gebrauch. Im Allgemeinen
-wird die Abgaszusammensetzung beim Fahrzeug durch Veränderungen in der
-Brennraumgestaltung und Erhöhung des Kraftstoffeinspritzdrucks beeinflusst.
-Derzeit basiert die Motorenregelung der meisten Dieselmotoren auf mechanischen
-Systemen. Bei neueren Motoren kommen verstärkt rechnergestützte elektronische
-Regelungen mit grösserer Flexibilität zur Schadstoffbegrenzung zur Anwendung.
-Eine weitere Technologie zur Schadstoffbegrenzung ist die kombinierte Technologie
-aus Turboaufladung und Ladeluftkühlung. Dieses System bewirkt eine NOxReduktion, geringeren Kraftstoffverbrauch und eine höhere Leistung. Bei leistungsstarken und -schwächeren Motoren bietet sich auch die Möglichkeit einer Ansaugkrümmeroptimierung.
-16. Ein wichtiger Faktor zur Verringerung von Partikelemissionen ist die Begrenzung des Schmieröleinsatzes, da 10 bis 50% der Partikel aus dem Motorenöl stammen. Der Ölverbrauch lässt sich durch verbesserte Spezifikationen für die Motorherstellung und entsprechende Motorabdichtungen reduzieren.
-17. Als Sekundärmassnahmen zur Emissionsbegrenzung sind Nachrüstungen an den
-Abgasbehandlungssystemen zu nennen. Bei Dieselmotoren hat sich allgemein die
-Verwendung eines Oxidationskatalysators in Verbindung mit einem Partikelfilter als
-53
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
-effektive Massnahme zur Reduzierung der PAK-Emissionen erwiesen. Eine Partikel-Abbrenneinrichtung wird derzeit bewertet. Sie befindet sich zur Abscheidung
-von Partikeln im Abgassystem und kann bis zu einem gewissen Grade eine Regenerierung des Filters ermöglichen, und zwar durch Verbrennung der abgeschiedenen
-Partikel, durch elektrische Erwärmung des Systems oder eine andere Art der Regenerierung. Zur ausreichenden Regenerierung von Passivsystemabscheidern während
-des normalen Betriebs bedarf es eines brennergestützten Regenerierungssystems
-oder der Verwendung von Additiven.
-b) Ottomotoren
-18. Massnahmen zur PAK-Reduktion bei Ottomotoren stützen sich in erster Linie
-auf den Einsatz eines mit Lambdasonde geregelten Drei-Wege-Katalysators, der im
-Rahmen der Verringerung der Kohlenwasserstoffemissionen auch die PAK-Freisetzung eindämmt.
-19. Durch verbessertes Kaltstartverhalten verringern sich organische Emissionen im
-Allgemeinen und PAK im Besonderen (z.B. Kaltstartkatalysatoren, verbesserte
-Kraftstoffverdampfung/-zerstäubung, beheizte Katalysatoren).
-20. Tabelle 2 zeigt eine Zusammenfassung der Massnahmen zur Begrenzung der
-PAK-Emissionen aus Abgasen von Kraftfahrzeugen im Strassenverkehr
-
-54
-
-0.814.325
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-Begrenzung der in den Abgasen von Strassenkraftfahrzeugen enthaltenen
-PAK-Emissionen
-Tabelle 2
-Mögliche Massnahmen
-
-Emissionsniveau (%) Risiken
-
-Motoren mit Fremdzündung:
-– mit Lamdasonde geregelter Drei-WegeKatalysator,
-
-10–20
-
-– Katalysatoren zur Verringerung der Kalt- 5–15
-startemissionen.
-Kraftstoff für Motoren mit Fremdzündung:
-– Reduktion von Aromaten,
-– Reduktion von Schwefel.
-Dieselmotoren:
-– Oxidationskatalysator,
-20–70
-– Abbrenneinrichtung/Partikelfilter.
-Dieselkraftstoff-Modifikation:
-– Reduktion von Schwefel zur Minderung
-der Partikelemissionen.
-Verbesserung der Dieselmotor-Spezifikationen:
-– Elektronische Regelung, Einstellung des
-Einspritzverlaufs und Hochdruck-Kraftstoffeinspritzung,
-– Turboaufladung und Ladeluftkühlung,
-– Abgasrückführung.
-
-Verfügbarkeit von
-unverbleitem Ottokraftstoff.
-In einigen Ländern
-handelsüblich.
-Verfügbarkeit von
-Raffineriekapazität.
-
-Verfügbarkeit von
-Raffineriekapazität.
-
-Vorhandene
-Technologien.
-
-55
-
-0.814.325
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang VIII
 
 Kategorien grösserer ortsfester Quellen
@@ -3415,13 +1445,13 @@ Aluminiumproduktion nach dem Söderberg-Verfahren
 Anlagen zur Holzkonservierung, ausgenommen den Fall, dass diese
 Kategorie bei einer Vertragspartei nicht signifikant zu den PAK-Gesamtemissionen beiträgt (gemäss Anhang III)
 
-56
+27
 
 0.814.325
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 5. Dezember 20078
+Geltungsbereich am 5. Dezember 20079
 Vertragsstaaten
 
 Ratifikation
@@ -3434,8 +1464,7 @@ Bulgarien
 Dänemark
 Deutschland
 Estland*
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Finnland*
 Frankreich
 Island
@@ -3469,13 +1498,6 @@ Zypern
 2002
 11. Mai
 2005 B
-
-23. August
-23. Oktober
-23. Oktober
-23. Oktober
-9. August
-
 30. April
 2004
 3. September 2002
@@ -3514,6 +1536,16 @@ Zypern
 2. September 2005
 2. September 2004
 
+23. August
+2006
+23. Oktober
+2003
+23. Oktober
+2003
+23. Oktober
+2003
+9. August
+2005
 29. Juli
 2004
 23. Oktober
@@ -3558,29 +1590,17 @@ Zypern
 1. Dezember 2005
 1. Dezember 2004
 
-2006
-2003
-2003
-2003
-2005
-
 *
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Staatsverträge, 3003 Bern, bezogen werden.
 
-8
+9
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/vertraege).
+AS 2003 4481 und 2005 4445. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/eda/vertraege).
 
-57
-
-0.814.325
-
-58
-
-Schutz des ökologischen Gleichgewichts
+28
