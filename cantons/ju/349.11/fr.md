@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.11"
 title: "Arrêté approuvant le règlement du 25 septembre 2008 concernant l'octroi d'autorisation de sortie aux personnes condamnées adultes et jeunes adultes"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/50865/fr"
+version: "2010-12-14"
+source: "https://www.lexfind.ch/tolv/50867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9616"
 format: "pdf"
 ---
@@ -45,6 +45,44 @@ Le chancelier : Sigismond Jacquod
 
 349.11
 
+Arrêté
+approuvant la modification du règlement du 25 septembre
+2008 concernant l'octroi d'autorisation de sortie aux
+personnes condamnées adultes et jeunes adultes
+du 14 décembre 2010
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat sur l'exécution des peines privatives de liberté et
+des mesures concernant les adultes et les jeunes adultes dans les cantons
+latins,
+vu l'article 57 de la loi d'introduction du Code de procédure pénale suisse
+LiCPP)5),
+arrête :
+
+Article premier La modification du 29 octobre 2010 du règlement du
+25 septembre 2008 concernant l'octroi d'autorisations de sortie aux personnes
+condamnées adultes et jeunes adultes, adoptée par la Conférence latine des
+autorités cantonales compétentes en matière d'exécution des peines et des
+mesures, est approuvée.
+2
+
+Elle est intégrée dans le texte du règlement publié en annexe.
+
+Art. 2 Le présent arrêté entre en vigueur le 1er janvier 2011.
+Delémont, le 14 décembre 2010
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Charles Juillard
+Le chancelier : Sigismond Jacquod
+2
+
+349.11
+
 Annexe
 Règlement concernant l'octroi d'autorisation de sortie aux
 personnes condamnées adultes et jeunes adultes
@@ -56,6 +94,8 @@ vu les articles 74 et 75, 75a, 84, alinéa 6, 90, alinéas 4 et 4bis, et 372, al
 3, du Code pénal suisse du 21 décembre 1937 (CPS)3),
 vu l'ordonnance du 19 septembre 2006 relative au code pénal suisse et au
 code pénal militaire (O-CP-CPM)4),
+vu les articles 234 à 237 du Code de procédure pénale suisse du 5 octobre
+20076),7)
 vu l'article 4, lettre b, du concordat du 10 avril 2006 sur l'exécution des peines
 privatives de liberté et des mesures concernant les adultes et les jeunes
 adultes dans les cantons latins (Concordat latin sur la détention pénale des
@@ -82,7 +122,7 @@ L'autorisation de sortie ne doit enlever à la condamnation ni ses caractères
 de prévention, ni nuire à la sécurité ou mettre en danger la collectivité, en
 particulier pour les cas d'internement.
 
-2
+3
 
 349.11
 
@@ -101,11 +141,13 @@ et l'exécution de la peine qui précède l'internement.
 Pour les personnes détenues en exécution anticipée de peine ou de la
 mesure, seules une conduite ou une permission peuvent être accordées.
 L'autorité judiciaire doit donner un avis positif.
+
 4
 
 Pour l'exécution du régime de la sécurité renforcée et de l'internement à vie
 des délinquants extrêmement dangereux, la Conférence édictera, si
 nécessaire, des dispositions particulières.
+
 5
 
 Autorités
@@ -130,6 +172,7 @@ c) sont réservées les dispositions des articles 75a et 90, alinéa 4bis, du CP
 En fixant les conditions d'autorisation de sortie, les autorités compétentes
 tiennent compte en particulier des intérêts des victimes et des circonstances
 de l'infraction commise.
+
 Préavis et avis
 
 Art. 4 1 La direction de l'établissement préavise toute demande d'autorisation
@@ -144,7 +187,7 @@ Si la personne détenue souhaite se rendre dans sa famille ou chez des tiers,
 les autorités compétentes peuvent préalablement demander l'accord des
 personnes intéressées.
 
-3
+4
 
 349.11
 
@@ -201,7 +244,7 @@ Art. 6 1 La personne détenue peut obtenir au plus un congé tous les 2 mois.
 Pour des raisons particulières, l'autorité compétente peut déroger à la
 cadence par l'octroi de congés fractionnés.
 
-4
+5
 
 349.11
 
@@ -234,6 +277,7 @@ durée des trajets comprise. Dans tous les cas elle ne peut excéder 16 heures.
 
 La durée d'une conduite est en règle générale de 4 heures. Elle ne peut
 excéder 8 heures, durée des trajets comprise.
+
 Congés spéciaux
 à Noël
 
@@ -255,7 +299,7 @@ c) il n'est pas possible d'obtenir un second congé pendant le mois de
 décembre;
 d) le congé suivant ne pourra être pris qu'à partir du 25 février.
 
-5
+6
 
 349.11
 
@@ -284,7 +328,6 @@ c) cas échéant, au tuteur ou à la tutrice;
 d) au service de probation ou au service social de l'établissement;
 e) le cas échéant, à la famille ou au tiers chez qui la personne détenue se
 rend (art. 4, al. 3, du présent règlement).
-
 Personne
 détenue en
 régime de travail
@@ -321,7 +364,7 @@ Article 12 1 Le présent règlement abroge la recommandation n° 6 du
 27 octobre 2006 concernant les conditions d'octroi d'autorisations de sortie
 aux personnes condamnées adultes et jeunes adultes.
 
-6
+7
 
 349.11
 
@@ -344,10 +387,18 @@ Suivent les signatures
 2)
 3)
 4)
+5)
+6)
+7)
 
 RSJU 349.1
 RSJU 311
 RS 311.0
 RS 311.01
+RSJU 321.1
+RS 312.0
+Introduit par la modification du 29 octobre 2010 adoptée par la conférence latine des
+autorités cantonales compétentes en matière d'exécution des peines et des mesures,
+approuvée par le Gouvernement le 14 décembre 2010
 
-7
+8
