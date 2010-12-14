@@ -4,8 +4,8 @@ sr: "0.672.936.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465"
 title: "Abkommen vom 8. Dezember 1977 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Zusatzprotokoll und Briefwechsel)"
 lang: "de"
-version: "2008-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20081222/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20081222-de-pdf-a.pdf"
+version: "2010-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20101215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20101215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19782
 Ratifikationsurkunden ausgetauscht am 6. September 1978
 In Kraft getreten am 7. Oktober 1978
 
-(Stand am 22. Dezember 2008)
+(Stand am 15. Dezember 2010)
 
 Der Schweizerische Bundesrat
 und
@@ -43,13 +43,13 @@ Unter das Abkommen fallende Steuern
 1. Die Steuern, welche Gegenstand dieses Abkommens bilden, sind:
 a)
 
-im Vereinigten Königreich von Grossbritannien und Nordirland: die Einkommenssteuer, die Körperschaftssteuer, die Kapitalgewinnsteuer, die Landerschliessungssteuer («development land tax») und die Erdölertragssteuer
+im Vereinigten Königreich von Grossbritannien und Nordirland: die Einkommenssteuer, die Körperschaftssteuer, die Kapitalgewinnsteuer, die
+Landerschliessungssteuer («development land tax») und die Erdölertragssteuer
+(im folgenden als «Steuer des Vereinigten Königreichs» bezeichnet);
 
 b)
 
 in der Schweiz:
-
-(im folgenden als «Steuer des Vereinigten Königreichs» bezeichnet);
 die von Bund, Kantonen und Gemeinden erhobenen Steuern vom Einkommen (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinnen und anderen Einkünften)
 (im folgenden als «schweizerische Steuer» bezeichnet).
 
@@ -121,7 +121,7 @@ und die juristischen Personen, Personengesellschaften, Vereinigungen
 oder anderen Rechtsträger, die nach dem im Vereinigten Königreich
 geltenden Recht errichtet worden sind;
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 0.672.936.712
 
@@ -161,16 +161,17 @@ Art. 4
 
 Wohnsitz
 
-1.4 Im Sinne dieses Abkommens bedeutet der Ausdruck «eine in einem Vertragsstaat ansässige Person» eine Person, die nach dem Recht dieses Staates dort auf
-Grund ihres Wohnsitzes, ihres ständigen Aufenthalts, des Ortes ihrer Geschäftsleitung oder eines anderen ähnlichen Merkmals steuerpflichtig ist. Der Ausdruck
-umfasst jedoch nicht eine Person, die in diesem Staat nur mit Einkünften aus Quellen in diesem Staat steuerpflichtig ist. In der Schweiz umfasst der Ausdruck eine
-nach schweizerischem Recht errichtete oder organisierte Personengesellschaft.
+1. Im Sinne dieses Abkommens bedeutet der Ausdruck «eine in einem Vertragsstaat
+ansässige Person» eine Person, die nach dem Recht dieses Staates dort auf Grund
+ihres Wohnsitzes, ihres ständigen Aufenthalts, des Ortes ihrer Geschäftsleitung oder
+eines anderen ähnlichen Merkmals steuerpflichtig ist. Der Ausdruck umfasst jedoch
+nicht eine Person, die in diesem Staat nur mit Einkünften aus Quellen in diesem
+Staat steuerpflichtig ist. In der Schweiz umfasst der Ausdruck eine nach schweizerischem Recht errichtete oder organisierte Personengesellschaft.
+
 3
-4
 
 Eingefügt durch Art. I des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
-Siehe auch den Anhang zum Notenwechsel vom 26. Juni 2007 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 
 3
 
@@ -201,7 +202,7 @@ d)
 ist die Person Staatsangehöriger beider Staaten oder keines der Staaten, so
 regeln die zuständigen Behörden der Vertragsstaaten die Frage in gegenseitigem Einvernehmen.
 
-3.5 Ist nach Absatz 1 eine andere als eine natürliche Person in beiden Vertragsstaaten ansässig, so gilt sie als in dem Staat ansässig, in dem sich der Ort ihrer tatsächlichen Geschäftsleitung befindet. In Zweifelsfällen bemühen sich die zuständigen
+3.4 Ist nach Absatz 1 eine andere als eine natürliche Person in beiden Vertragsstaaten ansässig, so gilt sie als in dem Staat ansässig, in dem sich der Ort ihrer tatsächlichen Geschäftsleitung befindet. In Zweifelsfällen bemühen sich die zuständigen
 Behörden beider Vertragsstaaten, durch Verständigung unter Berücksichtigung aller
 relevanten Gesichtspunkte den Ort zu bestimmen, an dem die tatsächliche Geschäftsleitung ausgeübt wird. Bleibt eine Einigung aus, so ist die Person nicht berechtigt, Vorteile nach diesem Abkommen zu beanspruchen, mit Ausnahme derjenigen nach Artikel 22 Absatz 1 (Vermeidung der Doppelbesteuerung), Artikel 23
 (Gleichbehandlung) und Artikel 24 (Verständigungsverfahren).
@@ -213,7 +214,7 @@ Betriebsstätte
 Geschäftseinrichtung, durch die die Tätigkeit eines Unternehmens ganz oder teilweise ausgeübt wird.
 2. Der Ausdruck «Betriebsstätte» umfasst insbesondere:
 
-5
+4
 
 4
 
@@ -241,9 +242,9 @@ f)
 
 ein Bergwerk, ein Öl- oder Gasvorkommen, einen Steinbruch oder eine andere Stätte der Ausbeutung von Bodenschätzen.
 Fassung gemäss Art. II des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 0.672.936.712
 
@@ -343,7 +344,7 @@ behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmunge
 
 6
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 Art. 8
 
@@ -396,10 +397,10 @@ Doppelbesteuerung
 
 Dividenden
 
-1.6 Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine im
+1.5 Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine im
 anderen Vertragsstaat ansässige Person zahlt, können im anderen Staat besteuert
 werden.
-2.7 Diese Dividenden:
+2.6 Diese Dividenden:
 a)
 
 sind in dem Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft
@@ -407,7 +408,7 @@ ansässig ist, steuerbefreit, wenn der Nutzungsberechtigte der Dividenden:
 i) eine im anderen Vertragsstaat ansässige Gesellschaft ist, die unmittelbar
 oder mittelbar über mindestens 10 Prozent am Gesellschaftskapital der
 dividendenzahlenden Gesellschaft hält, oder
-ii)8 eine Vorsorgeeinrichtung ist;
+ii) eine Vorsorgeeinrichtung ist;
 
 b)
 
@@ -419,43 +420,42 @@ Bruttobetrags der Dividenden nicht übersteigen, wenn der Nutzungsberechtigte im
 Dieser Absatz berührt nicht die Besteuerung der Gesellschaft mit Bezug auf die
 Gewinne, aus denen die Dividenden bezahlt werden.
 Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmungen durchzuführen sind.
-3.9 Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
+3.7 Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
 aus Aktien, Genussaktien oder Genussscheinen, Gründeranteilen oder anderen
 Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen
 Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des Staates,
 in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien
 gleichgestellt sind; er umfasst auf Seiten des Vereinigten Königreichs alle Einkünfte,
 die nach dem Recht des Vereinigten Königreichs als Ausschüttung einer Gesellschaft behandelt werden.
-4.10 Die Absätze 1, 2 …11 sind nicht anzuwenden, wenn der in einem Vertragsstaat
+4.8 Die Absätze 1, 2 …9 sind nicht anzuwenden, wenn der in einem Vertragsstaat
 ansässige nutzungsberechtigte Empfänger der Dividenden im anderen Vertragsstaat,
 in dem die die Dividenden zahlende Gesellschaft ansässig ist, eine gewerbliche
 Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch
 eine dort gelegene feste Einrichtung ausübt, und die Beteiligung, für die die Dividenden gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung
 gehört. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
+5
 6
 7
 8
 9
-10
-11
 
 8
 
 Fassung gemäss Art. III Bst. A des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Fassung gemäss Art. III Bst. B des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
-Siehe auch den Anhang zum Notenwechsel vom 26. Juni 2007 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Vormals Abs. 4.
 Vormals Abs. 5.
 Verweis aufgehoben gemäss Art. III Bst. C des Prot. vom 26. Juni 2007, von der BVers
-genehmigt am 16. Dez. 2008 und mit Wirkung seit 22. Dez. 2008 (SR 0.672.936.712.1).
+genehmigt am 16. Dez. 2008 und mit Wirkung seit 22. Dez. 2008 (AS 2009 843 841;
+BBl 2008 7655).
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 0.672.936.712
 
-5.12 Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
+5.10 Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
 Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
 eine im anderen Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
 die die Dividenden gezahlt werden, tatsächlich zu einer im anderen Staat gelegenen
@@ -463,13 +463,13 @@ Betriebsstätte oder festen Einrichtung gehört, noch Gewinne der Gesellschaft e
 Steuer für nichtausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
 Dividenden oder die nichtausgeschütteten Gewinne ganz oder teilweise aus im
 anderen Staat erzielten Gewinnen oder Einkünften bestehen.
-6.13 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Dividenden, die
+6.11 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Dividenden, die
 auf der Grundlage einer Gewinndurchlaufregelung oder als Teil einer solchen bezahlt werden.
 Art. 11
 
 Zinsen
 
-1.14 Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, können, wenn diese Person der Nutzungsberechtigte ist, nur im anderen Staat besteuert werden.
+1.12 Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, können, wenn diese Person der Nutzungsberechtigte ist, nur im anderen Staat besteuert werden.
 2. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus
 Forderungen jeder Art, auch wenn die Forderungen durch Pfandrechte an Grundstücken gesichert oder mit einer Beteiligung am Gewinn des Schuldners ausgestattet
 sind, und insbesondere Einkünfte aus öffentlichen Anleihen und aus Obligationen
@@ -486,15 +486,15 @@ den letzteren Betrag angewendet. In diesem Fall ist der übersteigende Betrag de
 Zahlungen, wenn er als Dividende oder Ausschüttung einer Gesellschaft behandelt
 wird, nach Artikel 10 zu besteuern.
 5. Zinsen, die nach diesem Artikel von der Steuer befreit sind, sind nicht als Ausschüttung der die Zinsen zahlenden Gesellschaft zu behandeln, wenn die dahingehenden Vorschriften eines Vertragsstaates sich, mit oder ohne weitere Bedingungen,
+10
+11
 12
-13
-14
 
 Vormals Abs. 6.
 Eingefügt durch Art. III Bst. D des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Fassung gemäss dem Prot. vom 17. Dez. 1993, von der BVers genehmigt am
-21. Sept. 1994 und in Kraft seit 19. Dez. 1994 (AS 1995 3149 3148; BBl 1994 II 457).
+21. Sept. 1994 und in Kraft seit 19. Dez. 1994 (AS 1995 3149; BBl 1994 II 457).
 
 9
 
@@ -518,15 +518,15 @@ eine oder mehrere im anderen Vertragsstaat ansässige Personen in der die
 Zinsen empfangenden Gesellschaft unmittelbar oder mittelbar über mehr als
 50 vom Hundert der Stimmrechte verfügen.
 
-7.15 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Zinsen, die auf der
+7.13 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Zinsen, die auf der
 Grundlage einer Gewinndurchlaufregelung oder als Teil einer solchen bezahlt werden.
 Art. 12
 
 Lizenzgebühren
 
-1.16 Lizenzgebühren, die aus einem Vertragsstaat stammen und an eine im anderen
+1.14 Lizenzgebühren, die aus einem Vertragsstaat stammen und an eine im anderen
 Vertragsstaat ansässige Person gezahlt werden, können, wenn diese Person der Nutzungsberechtigte ist, nur im anderen Staat besteuert werden.
-2.17 Der in diesem Artikel verwendete Ausdruck ‹Lizenzgebühren› bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken (einschliesslich kinematografischer Filme und Filme oder Bandaufzeichnungen für
+2.15 Der in diesem Artikel verwendete Ausdruck ‹Lizenzgebühren› bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken (einschliesslich kinematografischer Filme und Filme oder Bandaufzeichnungen für
 Rundfunk und Fernsehen), von Patenten, Marken, Mustern oder Modellen, Plänen,
 geheimen Formeln oder Verfahren oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
 3. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige nutzungsberechtigte Empfänger im anderen Vertragsstaat, aus dem die Lizenzgebühren
@@ -534,31 +534,31 @@ stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte od
 eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die
 Rechte oder Vermögenswerte, für die die Lizenzgebühren gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehören. In diesem Fall ist
 Artikel 7 beziehungsweise Artikel 14 anzuwenden.
-4.18 Bestehen zwischen dem Schuldner und dem Nutzungsberechtigten oder zwischen jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen
+4.16 Bestehen zwischen dem Schuldner und dem Nutzungsberechtigten oder zwischen jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen
 deshalb die Lizenzgebühren den Betrag, den Schuldner und Nutzungsberechtigter
-ohne diese Beziehungen vereinbart hätten, so wird dieser Artikel nur auf den letzte15
+ohne diese Beziehungen vereinbart hätten, so wird dieser Artikel nur auf den letzte13
+14
+15
 16
-17
-18
 
 10
 
 Eingefügt durch Art. IV des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Fassung gemäss dem Prot. vom 17. Dez. 1993, von der BVers genehmigt am
-21. Sept. 1994 und in Kraft seit 19. Dez. 1994 (AS 1995 3149 3148; BBl 1994 II 457).
+21. Sept. 1994 und in Kraft seit 19. Dez. 1994 (AS 1995 3149; BBl 1994 II 457).
 Fassung gemäss Art. V Bst. A des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Fassung gemäss dem Prot. vom 17. Dez. 1993, von der BVers genehmigt am
-21. Sept. 1994 und in Kraft seit 19. Dez. 1994 (AS 1995 3149 3148; BBl 1994 II 457).
+21. Sept. 1994 und in Kraft seit 19. Dez. 1994 (AS 1995 3149; BBl 1994 II 457).
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 0.672.936.712
 
 ren Betrag angewendet. In diesem Fall kann der übersteigende Betrag nach dem
 Recht eines jeden Vertragsstaats und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
-5.19 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Lizenzgebühren,
+5.17 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Lizenzgebühren,
 die auf der Grundlage einer Gewinndurchlaufregelung oder als Teil einer solchen
 bezahlt werden.
 Art. 13
@@ -581,19 +581,19 @@ hauptsächlich aus in einem Vertragsstaat gelegenem unbeweglichem Vermögen
 besteht, können in diesem Staat besteuert werden.
 5. Gewinne aus der Veräusserung des in den Absätzen 1, 2, 3 und 4 nicht genannten
 Vermögens können nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer ansässig ist.
-6.20 Der Absatz 5 berührt nicht das Recht des Vereinigten Königreichs, in Übereinstimmung mit seinem Recht eine Steuer auf Gewinnen aus der Veräusserung von
+6.18 Der Absatz 5 berührt nicht das Recht des Vereinigten Königreichs, in Übereinstimmung mit seinem Recht eine Steuer auf Gewinnen aus der Veräusserung von
 Vermögen von einer Personen zu erheben, die im Vereinigten Königreich ansässig
 ist und dort zu irgendeinem Zeitpunkt in den vorausgegangenen sechs Steuerjahren
 ansässig war, oder die im Vereinigten Königreich zu irgendeinem Zeitpunkt im
 Steuerjahr ansässig ist, in dem das Vermögen veräussert wird.
 
-19
-20
+17
+18
 
 Eingefügt durch Art. V Bst. B des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Eingefügt durch Art. VI des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 
 11
 
@@ -614,7 +614,7 @@ anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser festen Einri
 wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende
 Tätigkeit sowie die selbständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure,
 Architekten, Zahnärzte und Buchsachverständigen.
-Art. 1521
+Art. 15
 
 Unselbständige Arbeit
 
@@ -626,7 +626,7 @@ bezogenen Vergütungen im anderen Staat besteuert werden.
 2. Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat
 ansässige Person für eine im anderen Vertragsstaat ausgeübte unselbständige Arbeit
 bezieht, nur im erstgenannten Staat besteuert werden, wenn
-a)22 der Empfänger sich im anderen Staat insgesamt nicht länger als 183 Tage
+a)19 der Empfänger sich im anderen Staat insgesamt nicht länger als 183 Tage
 während des betreffenden Steuerjahres dieses Staates aufhält, und
 b)
 
@@ -649,16 +649,15 @@ Aufsichtsrats- und Verwaltungsratsvergütungen
 Aufsichtsrats- oder Verwaltungsratsvergütungen und ähnliche Zahlungen, die eine in
 einem Vertragsstaat ansässige Person in ihrer Eigenschaft als Mitglied des Aufsichts- oder Verwaltungsrats einer Gesellschaft bezieht, die im anderen Vertragsstaat
 ansässig ist, können im anderen Staat besteuert werden.
-21
-22
+
+19
 
 12
 
-Siehe auch den Anhang zum Notenwechsel vom 26. Juni 2007 (SR 0.672.936.712.1).
 Fassung gemäss Art. VII des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 Art. 17
 
@@ -673,7 +672,7 @@ seine Tätigkeit ausübt.
 3. Die Absätze 1 und 2 gelten nicht für Vergütungen oder Gewinne, Gehälter,
 Löhne und ähnliche Einkünfte aus von Künstlern in einem Vertragsstaat ausgeübten
 Tätigkeiten, wenn der Besuch in diesem Staat in erheblichem Umfang aus öffentlichen Mitteln des andern Vertragsstaats oder einer seiner politischen Unterabteilungen oder lokalen Körperschaften unterstützt wird.
-Art. 1823
+Art. 1820
 
 Ruhegehälter
 
@@ -699,15 +698,15 @@ solche Behandlung erfahren.
 4. Absatz 3 findet nur unter den folgenden Voraussetzungen Anwendung:
 a)
 
-23
-24
+20
+21
 
-die natürliche Person untersteht der Gesetzgebung des Ursprungsstaates gemäss dem Abkommen vom 21. Juni 199924 zwischen der Schweiz einerseits
+die natürliche Person untersteht der Gesetzgebung des Ursprungsstaates gemäss dem Abkommen vom 21. Juni 199921 zwischen der Schweiz einerseits
 und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits
 über die Freizügigkeit; und
 
 Fassung gemäss Art. VIII des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 SR 0.142.112.681
 
 13
@@ -775,7 +774,7 @@ mit einer gewerblichen Tätigkeit eines Vertragsstaats, einer seiner politischen
 Artikel 15, 16 und 18 anzuwenden.
 14
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 Art. 20
 
@@ -799,12 +798,12 @@ Sinne des Artikels 6 Absatz 2 nicht anzuwenden, wenn der in einem Vertragsstaat
 ansässige Empfänger im anderen Vertragsstaat eine gewerbliche Tätigkeit durch
 eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die
 Einkünfte gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehören. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
-3.25 Bestehen zwischen der in Absatz 1 genannten ansässigen Person und einer
+3.22 Bestehen zwischen der in Absatz 1 genannten ansässigen Person und einer
 anderen Person oder zwischen jeder von ihnen und einem Dritten besondere Beziehungen und übersteigen deshalb die in diesem Absatz genannten Einkünfte das, was
 sie ohne diese Beziehungen vereinbart hätten (wenn überhaupt), so wird dieser
 Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der übersteigende Betrag nach dem Recht jedes Vertragsstaates und unter Berücksichtigung
 anderer anwendbarer Bestimmungen dieses Abkommens besteuert werden.
-4.26 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Einkünfte gemäss
+4.23 Die Bestimmungen dieses Artikels sind nicht anwendbar auf Einkünfte gemäss
 Absatz 1, die auf der Grundlage einer Gewinndurchlaufregelung oder als Teil einer
 solchen bezahlt werden.
 Art. 22
@@ -814,31 +813,30 @@ Vermeidung der Doppelbesteuerung
 1. Nach Massgabe der Gesetzgebung des Vereinigten Königreichs über die Anrechnung der in einem Land ausserhalb des Vereinigten Königreichs zu zahlenden Steuer
 auf die Steuer des Vereinigten Königreichs (die die nachstehenden allgemeinen
 Grundsätze nicht beeinträchtigen sollen)
-a)
 
-25
-26
-
-wird die nach dem schweizerischen Recht und nach diesem Abkommen auf
-Gewinnen, Einkünften oder steuerbaren Kapitalgewinnen aus schweizerischen Quellen unmittelbar oder im Abzugsweg zu zahlende schweizerische
-Steuer (unter Ausschluss, im Falle einer Dividende, der Steuer auf dem Ge-
+22
+23
 
 Eingefügt durch Art. IX Bst. A des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Eingefügt durch Art. IX Bst. B des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 
 15
 
 0.672.936.712
+a)
 
 Doppelbesteuerung
 
-winn, aus dem die Dividende gezahlt wird) auf jene Steuer des Vereinigten
+wird die nach dem schweizerischen Recht und nach diesem Abkommen auf
+Gewinnen, Einkünften oder steuerbaren Kapitalgewinnen aus schweizerischen Quellen unmittelbar oder im Abzugsweg zu zahlende schweizerische
+Steuer (unter Ausschluss, im Falle einer Dividende, der Steuer auf dem Gewinn, aus dem die Dividende gezahlt wird) auf jene Steuer des Vereinigten
 Königreichs angerechnet, die auf den gleichen Gewinnen, Einkünften oder
 steuerbaren Kapitalgewinnen erhoben wird, auf denen die schweizerische
 Steuer berechnet worden ist;
-b)27 wird im Fall der Zahlung einer Dividende von einer in der Schweiz ansässigen Gesellschaft an eine im Vereinigten Königreich ansässige Gesellschaft,
+
+b)24 wird im Fall der Zahlung einer Dividende von einer in der Schweiz ansässigen Gesellschaft an eine im Vereinigten Königreich ansässige Gesellschaft,
 die unmittelbar oder mittelbar über mindestens 10 Prozent des Kapitals oder
 der Stimmrechte der schweizerischen Gesellschaft verfügt, bei der Anrechnung (zusätzlich zu der nach Buchstabe a anrechenbaren schweizerischen
 Steuer) auch die von der Gesellschaft auf ihrem Gewinn, aus dem die Dividende gezahlt wird, zu entrichtende schweizerische Steuer in Rechnung gestellt.
@@ -848,7 +846,7 @@ besteuert werden können, so nimmt die Schweiz, vorbehaltlich der Absätze 3, 4 
 6 diese Einkünfte von der schweizerischen Steuer aus; diese Befreiung gilt jedoch
 für Gewinne, mit denen sich Artikel 13 Absatz 4 befasst, nur dann, wenn die tatsächliche Besteuerung dieser Gewinne im Vereinigten Königreich nachgewiesen
 wird.
-3.28 Bezieht eine in der Schweiz ansässige Person Dividenden, die nach Artikel 10
+3.25 Bezieht eine in der Schweiz ansässige Person Dividenden, die nach Artikel 10
 Absatz 2 im Vereinigten Königreich besteuert werden können, so gewährt die
 Schweiz dieser Person auf Antrag eine Entlastung. Diese Entlastung besteht:
 a)
@@ -870,24 +868,25 @@ erhobenen Steuer vom Bruttobetrag der Dividenden.
 
 Die Schweiz bestimmt die Art der Entlastung gemäss den schweizerischen Vorschriften über die Durchführung von zwischenstaatlichen Abkommen des Bundes
 zur Vermeidung der Doppelbesteuerung und ordnet das Verfahren entsprechend.
-4. Eine in der Schweiz ansässige Gesellschaft, die Dividenden aus einer im Vereinigten Königreich ansässigen Gesellschaft bezieht, geniesst bei der Festsetzung der
-schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, wie
-sie der Gesellschaft zustehen würden, wenn die dividendenzahlende Gesellschaft in
-der Schweiz ansässig wäre.
-27
-28
+
+24
+25
 
 16
 
 Fassung gemäss Art. X Bst. A des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 Fassung gemäss Art. X Bst. B des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
 
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
 
 0.672.936.712
 
+4. Eine in der Schweiz ansässige Gesellschaft, die Dividenden aus einer im Vereinigten Königreich ansässigen Gesellschaft bezieht, geniesst bei der Festsetzung der
+schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, wie
+sie der Gesellschaft zustehen würden, wenn die dividendenzahlende Gesellschaft in
+der Schweiz ansässig wäre.
 5. Bei Anwendung der vorstehenden Absätze gelten Gewinne, Einkünfte und Kapitalgewinne, die eine in einem Vertragsstaat ansässige Person bezieht und die nach
 dem Abkommen im anderen Vertragsstaat besteuert werden können, als aus diesem
 anderen Staat stammend.
@@ -907,7 +906,7 @@ Besteuerung von Unternehmen des anderen Staates, die die gleiche Tätigkeit aus�
 3. Dieser Artikel ist nicht so auszulegen, als verpflichte er einen Vertragsstaat, den
 in diesem Staat nicht ansässigen natürlichen Personen die persönlichen Abzüge und
 Entlastungen zu gewähren, die er den dort ansässigen natürlichen Personen gewährt.
-4.29 Sofern nicht Artikel 9 Absatz 1, 11 Absatz 4 oder 7, 12 Absatz 4 oder 5 oder 21
+4.26 Sofern nicht Artikel 9 Absatz 1, 11 Absatz 4 oder 7, 12 Absatz 4 oder 5 oder 21
 Absatz 3 oder 4 anzuwenden ist, sind Zinsen, Lizenzgebühren und andere Entgelte,
 die ein Unternehmen eines Vertragsstaats an eine im anderen Vertragsstaat ansässige
 Person zahlt, bei der Ermittlung der steuerpflichtigen Gewinne dieses Unternehmens
@@ -918,91 +917,134 @@ oder mittelbar einer im anderen Vertragsstaat ansässigen Person oder mehreren s
 keiner Besteuerung oder damit zusammenhängenden Verpflichtung unterworfen
 werden, die anders oder belastender ist als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen andere ähnliche Unternehmen des erstgenannten Staates unterworfen sind oder unterworfen werden können.
 6. Dieser Artikel gilt für Steuern jeder Art und Bezeichnung.
-Art. 24
+
+26
+
+Fassung gemäss Art. XI des Prot. vom 26. Juni 2007, von der BVers genehmigt am
+16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (AS 2009 843 841; BBl 2008 7655).
+
+17
+
+0.672.936.712
+Art. 2427
+
+Doppelbesteuerung
 
 Verständigungsverfahren
 
-1. ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaat29
+1. Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder
+beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die
+diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats unterbreiten, in dem sie ansässig ist, oder, sofern ihr
+Fall von Artikel 23 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats, dessen Staatsangehöriger sie ist. Der Fall muss innerhalb von drei Jahren nach
+der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+2. Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst
+nicht in der Lage, eine befriedigende Lösung herbeizuführen, so bemüht sie sich,
+den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung
+vermieden wird.
+3. Die zuständigen Behörden der Vertragstaaten bemühen sich, Schwierigkeiten
+oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens entstehen, in
+gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam darüber
+beraten, wie eine Doppelbesteuerung in Fällen vermieden werden kann, die im
+Abkommen nicht behandelt sind.
+4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer
+Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
+5. Wenn:
+a)
 
-Fassung gemäss Art. XI des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1).
+eine Person der zuständigen Behörde eines Vertragsstaates nach Absatz 1
+einen Fall mit der Begründung unterbreitet hat, dass die Massnahmen eines
+Vertragsstaates oder beider Vertragsstaaten für sie zu einer Besteuerung geführt haben, die diesem Abkommen nicht entspricht; und
 
-17
+b)
+
+die zuständigen Behörden nicht in der Lage sind, innerhalb von drei Jahren
+ab der Vorlage des Falls an die zuständige Behörde des anderen Vertragsstaates eine einvernehmliche Lösung im Sinne von Absatz 2 herbeizuführen;
+
+so sind alle ungelösten Streitpunkte dieses Falls auf Ersuchen dieser Person einem
+Schiedsverfahren zuzuleiten. Die ungelösten Streitpunkte dürfen jedoch dann nicht
+einem Schiedsverfahren zugeleitet werden, wenn in dieser Angelegenheit bereits
+eine Entscheidung durch ein Gericht oder ein Verwaltungsgericht eines der beiden
+Staaten ergangen ist. Sofern nicht eine von diesem Fall unmittelbar betroffene Person die den Schiedsspruch umsetzende Verständigungsregelung ablehnt, ist dieser
+Schiedsspruch für beide Vertragsstaaten bindend und ungeachtet der Fristen des
+innerstaatlichen Rechts der Vertragsstaaten umzusetzen. Die zuständigen Behörden
+der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie das Verfahren nach
+diesem Absatz durchzuführen ist.
+27
+
+18
+
+Fassung gemäss Art. I des Prot. vom 7. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 15. Dez. 2010 (AS 2011 51; BBl 2010 259). Siehe auch
+Art. IV Ziff. 2 dieses Prot. am Schluss dieses Textes.
+
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
+
+Art. 2528
+
+0.672.936.712
+
+Informationsaustausch
+
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts betreffend Steuern jeder Art und Bezeichnung, die für
+Rechnung der Vertragstaaten oder ihrer politischen Unterabteilungen oder lokalen
+Körperschaften erhoben werden, voraussichtlich erheblich sind, soweit die diesem
+Recht entsprechende Besteuerung nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1 und 2 nicht eingeschränkt.
+2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich
+der Gerichte und der Verwaltungsbehörden) zugänglich gemacht werden, die mit der
+Veranlagung oder der Erhebung, mit der Vollstreckung oder der Strafverfolgung
+oder mit der Entscheidung von Rechtsmitteln hinsichtlich der Steuern im Sinne von
+Absatz 1 oder mit der Aufsicht darüber befasst sind. Diese Personen oder Behörden
+dürfen die Informationen nur für diese Zwecke verwenden. Sie dürfen die Informationen in einem öffentlichen Gerichtsverfahren oder in einer Gerichtsentscheidung
+offenlegen. Ungeachtet der vorstehenden Bestimmungen kann ein Vertragsstaat die
+erhaltenen Informationen für andere Zwecke verwenden, wenn solche Informationen
+nach dem Recht beider Staaten für solche andere Zwecke verwendet werden dürfen
+und die zuständige Behörde desjenigen Staates, der die Informationen erteilt hat,
+dieser anderen Verwendung zustimmt.
+3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichten sie einen Vertragsstaat:
+a)
+
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der
+Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder auf dem üblichen
+Verwaltungsverfahren dieses oder des anderen Vertragsstaats nicht beschafft
+werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+4. Ersucht ein Vertragsstaat gemäss diesem Artikel um Informationen, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn dieser andere Staat diese Informationen für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden
+Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei
+diese jedoch nicht so auszulegen sind, dass ein Vertragsstaat die Erteilung von
+Informationen nur deshalb ablehnen kann, weil er kein innerstaatliches steuerliches
+Interesse an solchen Informationen hat.
+
+28
+
+Fassung gemäss Art. II des Prot. vom 7. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 15. Dez. 2010 (AS 2011 51; BBl 2010 259).
+
+19
 
 0.672.936.712
 
 Doppelbesteuerung
 
-lichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen
-Behörde des Vertragsstaats unterbreiten, in dem sie ansässig ist.
-2. Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst
-nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung
-vermieden wird.
-3. Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens entstehen, in gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam
-darüber beraten, welche Massnahmen zur Verhinderung der ungerechtfertigten
-Inanspruchnahme des Abkommens zu erwägen sind.
-4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer
-Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
-Art. 2530
-
-Informationsaustausch
-
-1. In Bezug auf die Steuern, die Gegenstand dieses Abkommens bilden, tauschen
-die zuständigen Behörden der Vertragsstaaten auf Ersuchen hin die Informationen
-aus, die voraussichtlich erheblich sind:
-a)
-
-zur Durchführung der Vorschriften dieses Abkommens;
-
-b)
-
-zur Verwaltung oder Anwendung von innerstaatlichem Recht jedes Vertragsstaats im Falle von Holdinggesellschaften;
-
-c)
-
-zur Verwaltung oder Anwendung von innerstaatlichem Recht jedes Vertragsstaats in Fällen von Steuerbetrug oder dergleichen.
-
-2. Alle Informationen, die ein Vertragsstaat gemäss Absatz 1 erhalten hat, sind
-ebenso geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates
-beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich der Gerichte und Verwaltungsbehörden) zugänglich gemacht werden, die mit
-der Veranlagung oder Erhebung, der Vollstreckung oder Strafverfolgung oder mit
-der Entscheidung von Rechtsmitteln hinsichtlich der durch dieses Abkommen erfassten Steuern oder mit der Aufsicht über diese Personen oder Behörden befasst
-sind. Diese Personen oder Behörden dürfen die Informationen nur für diese Zwecke
-verwenden. Sie dürfen die Informationen in einem öffentlichen Gerichtsverfahren
-oder in einen Gerichtsentscheidung offen legen.
-3. In keinem Fall sind die Absätze 1 und 2 so auszulegen, als verpflichteten sie
-einen Vertragsstaat:
-a)
-
-30
-
-18
-
-Verwaltungsmassnahmen durchzuführen, die von den Gesetzen oder der
-Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
-
-Fassung gemäss Art. XII des Prot. vom 26. Juni 2007, von der BVers genehmigt am
-16. Dez. 2008 und in Kraft seit 22. Dez. 2008 (SR 0.672.936.712.1). Siehe auch den Anhang zum Notenwechsel vom 26. Juni 2007 (SR 0.672.936.712.1).
-
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
-
-0.672.936.712
-
-b)
-
-Informationen zu erteilen, die nach den Gesetzen oder im üblichen Verwaltungsverfahren dieses oder des anderen Vertragsstaates nicht beschafft werden können;
-
-c)
-
-Informationen zu erteilen, die ein Handels-, Industrie-, Gewerbe- oder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder deren
-Erteilung der öffentlichen Ordnung widerspräche.
-
-4. Ersucht ein Vertragsstaat um Informationen gemäss diesem Artikel, so tauscht
-der andere Vertragsstaat die verlangten Informationen auch dann aus, wenn er sie
-nicht für seine eigenen Steuerzwecke benötigt.
-5. In Fällen von Steuerbetrug oder dergleichen stehen das Bankgeheimnis und
-andere Berufsgeheimnisse der Abgabe von Informationen an die zuständige Behörde
-des ersuchenden Staates nicht entgegen.
+5. Absatz 3 ist in keinem Fall so auszulegen, als erlaube er einem Vertragsstaat die
+Erteilung von Informationen nur deshalb abzulehnen, weil sich die Informationen
+bei einer Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder Treuhänder befinden oder weil sie sich auf Beteiligungen an einer Person
+beziehen. Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des
+innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats
+über die Befugnis, die Offenlegung der in diesem Absatz genannten Informationen
+durchzusetzen.
 Art. 26
 
 Diplomaten und Konsularbeamte
@@ -1039,19 +1081,18 @@ nach dem Vereinigten Königreich überwiesen oder dort bezogen wird, so finden d
 nach dem Abkommen in der Schweiz zu gewährende Steuerentlastung nur auf den
 Teil der Einkünfte Anwendung, der nach dem Vereinigten Königreich überwiesen
 oder dort bezogen wird.
-
-19
-
-0.672.936.712
-
-Doppelbesteuerung
-
 2. ist nach einer Bestimmung des Abkommens eine Personengesellschaft als in der
 Schweiz ansässige Person für Einkünfte von der Steuer des Vereinigten Königreichs
 befreit, so schränkt diese Bestimmung die Befugnis des Vereinigten Königreichs
 nicht ein, jeden Teilhaber der Personengesellschaft, der im Vereinigten Königreich
 ansässig ist, für seinen Anteil an den Einkünften der Personengesellschaft zu besteuern; indessen gelten derartige Einkünfte für die Anwendung von Artikel 22 als
 Einkünfte aus schweizerischen Quellen.
+20
+
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
+
+0.672.936.712
+
 3. ist nach einer Bestimmung des Abkommens der Nachlass eines Erblassers als in
 der Schweiz ansässige Person für Einkünfte von der Steuer des Vereinigten Königreichs befreit, so verpflichtet diese Bestimmung das Vereinigte Königreich nicht,
 den Teil der Einkünfte von der Steuer des Vereinigten Königreichs zu befreien, der
@@ -1074,27 +1115,31 @@ abgezogen werden darf. ist von diesen Einkünften eine Steuer an der Quelle einb
 zu gewähren hat, für eine entsprechende Rückzahlung der Steuer, wenn ihnen der
 nutzungsberechtigte Empfänger der Einkünfte innert der in diesem Staat geltenden
 Fristen zufriedenstellend nachweist, dass er auf die Entlastung Anspruch hat.
-8. Für die Feststellung, welche Entlastungen …31 nach Artikel 10 oder den Absätzen 4 und 5 dieses Artikels zu gewähren sind, gelten die Einkünfte einer Personengesellschaft als Einkünfte ihrer einzelnen Teilhaber.
-9. …32
-31
-32
-
-20
-
-Ausdruck aufgehoben durch Art. XIII Bst. A des Prot. vom 26. Juni 2007, von der BVers
-genehmigt am 16. Dez. 2008 und mit Wirkung seit 22. Dez. 2008 (SR 0.672.936.712.1).
-Aufgehoben durch Art. XIII Bst. B des Prot. vom 26. Juni 2007, von der BVers genehmigt am 16. Dez. 2008 und mit Wirkung seit 22. Dez. 2008 (SR 0.672.936.712.1).
-
-Steuern vom Einkommen - Abk. von 1977 mit Grossbritannien
-
-Art. 2833
-
-0.672.936.712
+8. Für die Feststellung, welche Entlastungen …29 nach Artikel 10 oder den Absätzen 4 und 5 dieses Artikels zu gewähren sind, gelten die Einkünfte einer Personengesellschaft als Einkünfte ihrer einzelnen Teilhaber.
+9. …30
+Art. 28
 
 Inkrafttreten
 
 1. Dieses Abkommen bedarf der Ratifikation; die Ratifikationsurkunden werden so
 bald wie möglich in Bern ausgetauscht.
+
+29
+
+30
+
+Ausdruck aufgehoben durch Art. XIII Bst. A des Prot. vom 26. Juni 2007, von der BVers
+genehmigt am 16. Dez. 2008 und mit Wirkung seit 22. Dez. 2008 (AS 2009 843 841;
+BBl 2008 7655).
+Aufgehoben durch Art. XIII Bst. B des Prot. vom 26. Juni 2007, von der BVers genehmigt am 16. Dez. 2008 und mit Wirkung seit 22. Dez. 2008 (AS 2009 843 841;
+BBl 2008 7655).
+
+21
+
+0.672.936.712
+
+Doppelbesteuerung
+
 2. Das Abkommen tritt unmittelbar nach Ablauf einer Frist von dreissig Tagen nach
 dem Austausch der Ratifikationsurkunden in Kraft und findet Anwendung
 a)
@@ -1117,7 +1162,7 @@ für die Steuerjahre, die am oder nach dem 1. Januar 1978 beginnen.
 3. Ungeachtet des Absatzes 2 findet das Abkommen auf die am oder nach dem
 6. April 1975 gezahlten Dividenden Anwendung, für die Artikel 10 Absatz 3 gilt.
 4. Vorbehaltlich des Absatzes 5 tritt mit dem Inkrafttreten dieses Abkommens das
-am 30. September 195434 in London unterzeichnete Abkommen zwischen der
+am 30. September 195431 in London unterzeichnete Abkommen zwischen der
 Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen, in der Fassung des am 14. Juni 1966 in London unterzeichneten Protokolls und des am 2. August 1974 in London unterzeichneten Zusatzprotokolls ausser Kraft (im folgenden als «Abkommen von 1954» bezeichnet)
 und findet nicht mehr Anwendung auf Steuern, auf die dieses Abkommen nach
@@ -1135,25 +1180,22 @@ die, in jedem Fall, vor dem 1. Januar 1979 beginnen.
 6. Dieses Abkommen hat keine Auswirkung auf in Kraft stehende Vereinbarungen,
 die den Geltungsbereich des Abkommens von 1954 nach dessen Artikel XXI ausdehnen.
 7. Mit dem Inkrafttreten dieses Abkommens tritt das Abkommen vom 17. Oktober
-193135 zwischen dem Schweizerischen Bundesrat und der Regierung des Vereinig-
+193132 zwischen dem Schweizerischen Bundesrat und der Regierung des Vereinigten Königreichs betreffend die gegenseitige Steuerbefreiung der durch Agenturen
+erzielten Erträge und Gewinne ausser Kraft.
 
-33
-34
-35
+31
+32
 
-Siehe auch Art. XIV des Prot. vom 26. Juni 2007 (SR 0.672.936.712.1).
+22
+
 SR 0.672.936.711
 [BS 12 640]
 
-21
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
+
+Art. 29
 
 0.672.936.712
-
-Doppelbesteuerung
-
-ten Königreichs betreffend die gegenseitige Steuerbefreiung der durch Agenturen
-erzielten Erträge und Gewinne ausser Kraft.
-Art. 29
 
 Kündigung
 
@@ -1196,4 +1238,147 @@ Thalmann
 
 Judd
 
-22
+23
+
+0.672.936.712
+
+Doppelbesteuerung
+
+Zusatzprotokoll33
+
+Bei der Unterzeichnung des Protokolls zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur
+Änderung des Abkommens zur Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen, unterzeichnet in London am 8. Dezember 1977, in der
+Fassung gemäss den am 5. März 1981 in London, am 17. Dezember 1993 in Bern
+und am 26. Juni 2007 in London unterzeichneten Protokollen, haben sich die hierzu
+bevollmächtigten Unterzeichneten auf die folgenden Bestimmungen geeinigt, die
+einen integrierenden Bestandteil des Abkommens bilden:
+
+1. Betreffend Art. 4 Abs. 1 (Wohnsitz)
+Es besteht Einvernehmen darüber und wird bestätigt, dass der Ausdruck «eine in
+einem Vertragsstaat ansässige Person» einschliesst:
+a)
+
+Vorsorgeeinrichtungen dieses Staates; und
+
+b)
+
+Organisationen, die ausschliesslich religiöse, gemeinnützige, wissenschaftliche, kulturelle oder pädagogische Zwecke (oder mehrere dieser Zwecke)
+verfolgen und in diesem Staat nach anwendbarem Recht ihren steuerlichen
+Sitz haben, auch wenn deren Einkünfte oder Gewinne gemäss dem innerstaatlichen Recht dieses Staates ganz oder teilweise steuerbefreit sind.
+
+2. Betreffend Art. 10 Abs. 2 Bst. a ii) (Dividenden)
+Es besteht Einvernehmen darüber und wird bestätigt, dass der Ausdruck «Vorsorgeeinrichtung» Pläne, Systeme, Fonds, Trusts oder andere Einrichtungen in einem
+Vertragsstaat umfasst, die:
+a)
+
+von der Einkommensbesteuerung in diesem Staat allgemein befreit sind; und
+
+b)
+
+vornehmlich der Verwaltung und Ausrichtung von Pensionen oder Ruhegehältern oder der Erzielung von Einkünften für eine oder mehrere solcher
+Einrichtungen dienen.
+
+3. Betreffend Art. 15 (Unselbständige Arbeit)
+Es besteht Einvernehmen darüber, dass Artikel 15 auf Einkünfte, die mittels Aktienoptionen im Zusammenhang mit einem Arbeitsverhältnis erzielt werden, anwendbar
+ist, ungeachtet des Zeitpunkts, in dem diese Einkünfte zur Besteuerung gelangen.
+
+33
+
+24
+
+Eingefügt durch Art. III des Prot. vom 7. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 15. Dez. 2010 (AS 2011 53; BBl 2010 259).
+
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
+
+0.672.936.712
+
+4. Betreffend Art. 25 (Informationsaustausch)
+a)
+
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er die in seinem innerstaatlichen Recht üblichen Verfahren zur Beschaffung der Informationen ausgeschöpft hat.
+
+b)
+
+Es besteht Einvernehmen darüber, dass die Norm der «voraussichtlichen Erheblichkeit» einen möglichst weitgehenden Informationsaustausch in Steuersachen gewährleisten soll und gleichzeitig verdeutlichen soll, dass es den
+Vertragsstaaten nicht gestattet ist, «fishing expeditions» zu betreiben oder
+um Informationen zu ersuchen, die für die Steuerangelegenheiten der steuerpflichtigen Person wahrscheinlich unerheblich sind.
+
+c)
+
+Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
+Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 25 des Abkommens den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+i) den Namen und die Adresse der in eine Überprüfung oder Untersuchung einbezogenen Person(en) und, sofern verfügbar, weitere Angaben, welche die Identifikation dieser Person(en) erleichtern, wie das
+Geburtsdatum, den Zivilstand oder die Steuernummer;
+ii) die Zeitperiode, für welche die Informationen verlangt werden;
+iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+iv) den Steuerzweck, für den die Informationen verlangt werden;
+v) den Namen und die Adresse des mutmasslichen Inhabers der verlangten
+Informationen.
+
+d)
+
+Es besteht Einvernehmen darüber, dass Artikel 25 des Abkommens die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder
+spontaner Basis auszutauschen.
+
+e)
+
+Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben,
+bevor die Informationen an den ersuchenden Staat übermittelt werden. Es
+besteht im Weiteren Einvernehmen darüber, dass diese Bestimmung dazu
+dient, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezweckt, den wirksamen Informationsaustausch zu verhindern oder übermässig zu verzögern.
+
+25
+
+0.672.936.712
+
+Doppelbesteuerung
+
+Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig bevollmächtigten
+Unterzeichneten dieses Zusatzprotokoll unterschrieben.
+Geschehen zu London, am 7. September 2009, im Doppel in englischer und französischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist.
+
+Für den
+Schweizerischen Bundesrat:
+
+Für die
+Regierung des Vereinigten Königreichs
+von Grossbritannien und Nordirland:
+
+Alexis Lautenberg
+
+Stephen Timms
+
+26
+
+Steuern vom Einkommen. Abk. von 1977 mit dem Vereinigten Königreich
+
+0.672.936.712
+
+Artikel IV Ziffer 2 des Protokolls vom 7. September 200934
+2. Das Protokoll tritt am Tag des Erhalts der letzten dieser Notifikationen in Kraft
+und findet Anwendung:
+
+34
+
+a)
+
+in Bezug auf Artikel 24 Absatz 5 des Abkommens drei Jahre nach diesem
+Tag;
+
+b)
+
+in allen anderen Fällen auf Steuerjahre, die am oder nach dem 1. Januar des
+auf das Inkrafttreten dieses Protokolls folgenden Jahres beginnen.
+
+AS 2011 53 51; BBl 2010 259
+
+27
+
+0.672.936.712
+
+28
+
+Doppelbesteuerung
