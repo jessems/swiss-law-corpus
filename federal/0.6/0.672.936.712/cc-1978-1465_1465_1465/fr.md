@@ -4,8 +4,8 @@ sr: "0.672.936.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465"
 title: "Convention du 8 décembre 1977 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot. add. et échange de lettres)"
 lang: "fr"
-version: "2008-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20081222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20081222-fr-pdf-a.pdf"
+version: "2010-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20101215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20101215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19781
 Instruments de ratification échangés le 6 septembre 1978
 Entrée en vigueur le 7 octobre 1978
 
-(Etat le 22 décembre 2008)
+(Etat le 15 décembre 2010)
 
 Le Conseil fédéral suisse
 et
@@ -56,7 +56,7 @@ les impôts fédéraux, cantonaux et communaux sur le revenu (revenu total,
 produit du travail, rendement de la fortune, bénéfices industriels et commerciaux, gains en capital et autres revenus)
 ci-après désignés «impôt suisse»).
 
-RO 1978 1465 FF 1978 I 193
+RO 1978 1465; FF 1978 I 193
 1
 RO 1978 1464
 
@@ -112,7 +112,8 @@ avec ou sans personnalité juridique;
 
 f)
 
-le terme «société» désigne toute personne morale ou toute entité qui est considérée comme une personne morale aux fins d’imposition;
+le terme «société» désigne toute personne morale ou toute entité qui est
+considérée comme une personne morale aux fins d’imposition;
 
 g)
 
@@ -129,10 +130,9 @@ des Colonies ou tout sujet britannique ne possédant pas cette citoyenneté ou l
 pourvu que dans l’un et l’autre cas il ait le droit de séjourner dans le
 Royaume-Uni, et toute personne morale, société de personnes, association ou autre entité constituées conformément au droit en vigueur dans
 le Royaume-Uni;
-(ii) en ce qui concerne la Suisse, tout citoyen suisse et toute personne morale, société de personnes, association ou autre entité constituées
-conformément au droit en vigueur en Suisse;
+(ii) en ce qui concerne la Suisse, tout citoyen suisse et toute personne morale, société de personnes, association ou autre entité constituées conformément au droit en vigueur en Suisse;
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 0.672.936.712
 
@@ -174,7 +174,7 @@ Art. 4
 
 Résidence
 
-1.3 Au sens de la présente Convention, l’expression «résident d’un Etat contractant»
+1. Au sens de la présente Convention, l’expression «résident d’un Etat contractant»
 désigne toute personne qui, en vertu de la législation de cet Etat, est assujettie à
 l’impôt dans cet Etat, en raison de son domicile, de sa résidence, de son siège de
 direction ou de tout autre critère de nature analogue. Toutefois, cette expression ne
@@ -185,11 +185,9 @@ Suisse, une société de personnes constituée ou organisée d’après le droit
 des deux Etats contractants, sa situation est réglée de la manière suivante:
 
 2
-3
 
 Introduite par l’art. I du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16 déc. 2008 et
-en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
-Voir aussi l'échange de notes du 26 juin 2007 (RS 0.672.936.712.1).
+en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
 3
 
@@ -222,7 +220,7 @@ si cette personne possède la nationalité des deux Etats ou si elle ne possède
 la nationalité d’aucun d’eux, les autorités compétentes des Etats contractants
 tranchent la question d’un commun accord.
 
-3.4 Lorsque, selon les dispositions du par. 1, une personne autre qu’une personne
+3.3 Lorsque, selon les dispositions du par. 1, une personne autre qu’une personne
 physique est un résident des deux Etats contractants, elle est considérée comme un
 résident de l’Etat où son siège de direction effective est situé. En cas de doute quant
 au lieu du siège de direction effective, les autorités compétentes des deux Etats
@@ -264,14 +262,14 @@ une mine, un puits de pétrole ou de gaz, une carrière ou tout autre lieu d’e
 
 3. Un chantier de construction ou de montage ne constitue un établissement stable
 que si sa durée dépasse douze mois.
-4
+3
 
 4
 
 Nouvelle teneur selon l’art. II du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 0.672.936.712
 
@@ -374,7 +372,7 @@ effective de l’entreprise est situé.
 
 6
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 0.672.936.712
 
@@ -393,7 +391,8 @@ Entreprises associées
 a)
 
 une entreprise d’un Etat contractant participe directement ou indirectement à
-la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant, ou que
+la direction, au contrôle ou au capital d’une entreprise de l’autre Etat
+contractant, ou que
 
 b)
 
@@ -414,12 +413,12 @@ Art. 10
 
 Dividendes
 
-1.5 Les dividendes payés par une société qui est un résident d’un Etat contractant à
+1.4 Les dividendes payés par une société qui est un résident d’un Etat contractant à
 un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
-5
+4
 
 Nouvelle teneur selon l’art. III let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
 7
 
@@ -427,13 +426,13 @@ Nouvelle teneur selon l’art. III let. A du prot. du 26 juin 2007, approuvé pa
 
 Double imposition
 
-2.6 Toutefois, ces dividendes
+2.5 Toutefois, ces dividendes
 a)
 
 sont exonérés d’impôt dans l’Etat contractant dont la société qui paie les dividendes est un résident, si le bénéficiaire effectif des dividendes
 i) est une société résidente de l’autre Etat contractant qui détient directement ou indirectement au moins 10 % du capital de la société qui paie
 les dividendes, ou s’il
-ii)7 est une institution de prévoyance;
+ii) est une institution de prévoyance;
 
 b)
 
@@ -447,57 +446,53 @@ Le présent paragraphe n’affecte pas l’imposition de la société au titre d
 qui servent au paiement des dividendes.
 Les autorités compétentes des Etats contractants règlent d’un commun accord les
 modalités d’application de ces limitations.
-3.8 Le terme «dividendes» employé dans le présent article désigne les revenus
+3.6 Le terme «dividendes» employé dans le présent article désigne les revenus
 provenant d’actions, actions ou bons de jouissance, parts de fondateur ou autres parts
 bénéficiaires à l’exception des créances, ainsi que les revenus d’autres parts sociales
 assimilés aux revenus d’actions par la législation fiscale de l’Etat dont la société
 distributrice est un résident, et comprend, s’agissant du Royaume-Uni, tout revenu
 qui, suivant la législation du Royaume-Uni, est traité comme une distribution d’une
 société.
-4.9 Les dispositions des par. 1, 2 ...10 ne s’appliquent pas lorsque le bénéficiaire
+4.7 Les dispositions des par. 1, 2 ...8 ne s’appliquent pas lorsque le bénéficiaire
 effectif des dividendes, résident d’un Etat contractant, exerce dans l’autre Etat
 contractant dont la société qui paie les dividendes est un résident, soit une activité
 industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est
 situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et
 que la participation génératrice des dividendes s’y rattache effectivement. Dans ce
 cas, les dispositions de l’art. 7 ou de l’art. 14, suivant le cas, sont applicables.
-5.11 Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices
-ou des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun
-impôt sur les dividendes payés par la société, sauf dans la mesure où ces dividendes
-sont payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice des dividendes se rattache effectivement à un établissement stable ou à une
-base fixe situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’imposition
-des bénéfices non distribués, sur les bénéfices non distribués de la société, même si
+5.9 Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
+des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
+sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
+payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice
+des dividendes se rattache effectivement à un établissement stable ou à une base fixe
+situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’imposition des bénéfices non distribués, sur les bénéfices non distribués de la société, même si les divi5
 6
 7
 8
 9
-10
-11
 
 8
 
 Nouvelle teneur selon l’art. III let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
-Voir aussi l'échange de notes du 26 juin 2007 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Anciennement par. 4.
 Anciennement par. 5.
 Référence supprimée par l’art. III let. C du prot. du 26 juin 2007, approuvé par l’Ass. féd.
-le 16 déc. 2008 et avec effet au 22 déc. 2008 (RS 0.672.936.712.1).
+le 16 déc. 2008 et avec effet au 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Anciennement par. 6.
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 0.672.936.712
 
-les dividendes payés ou les bénéfices non distribués consistent en tout ou en partie
-en bénéfices ou revenus provenant de cet autre Etat.
-6.12 Les dispositions du présent article ne s’appliquent pas aux dividendes qui sont
+dendes payés ou les bénéfices non distribués consistent en tout ou en partie en bénéfices ou revenus provenant de cet autre Etat.
+6.10 Les dispositions du présent article ne s’appliquent pas aux dividendes qui sont
 payés sur la base ou dans le cadre d’un système de relais.
 Art. 11
 
 Intérêts
 
-1.13 Les intérêts provenant d’un Etat contractant et payés à un résident de l’autre
+1.11 Les intérêts provenant d’un Etat contractant et payés à un résident de l’autre
 Etat contractant ne sont imposables que dans cet autre Etat, si ce résident en est le
 bénéficiaire effectif.
 2. Le terme «intérêts» employé dans le présent article désigne les revenus des
@@ -522,15 +517,15 @@ que ces dispositions contiennent ou non d’autres conditions.
 à une société qui est un résident d’un Etat contractant lorsque:
 a)
 
-12
-13
+10
+11
 
 les mêmes personnes participent directement ou indirectement à la direction
 ou au contrôle de la société qui paie les intérêts et de la société qui les reçoit;
 et
 
 Introduit par l’art. III let. D du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16 déc.
-2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Nouvelle teneur selon l’art. I du Prot. du 17 déc. 1993, approuvé par l’Ass. féd. le
 21 sept. 1994 et en vigueur depuis le 19 déc. 1994 (RO 1995 3149 3148; FF 1994 II 449).
 
@@ -545,16 +540,16 @@ plus de 50 % des voix dans la société qui reçoit les intérêts sont contrôl
 directement ou indirectement par une personne ou des personnes résidant
 dans l’autre Etat contractant.
 
-7.14 Les dispositions du présent article ne s’appliquent pas aux intérêts qui sont
+7.12 Les dispositions du présent article ne s’appliquent pas aux intérêts qui sont
 payés sur la base ou dans le cadre d’un système de relais.
 Art. 12
 
 Redevances
 
-1.15 Les redevances provenant d’un Etat contractant et payées à un résident de
+1.13 Les redevances provenant d’un Etat contractant et payées à un résident de
 l’autre Etat contractant ne sont imposables que dans cet autre Etat, si ce résident en
 est le bénéficiaire effectif.
-2.16 Le terme «redevances» employé dans le présent article désigne les rémunérations de toute nature payées pour l’usage ou la concession de l’usage d’un droit
+2.14 Le terme «redevances» employé dans le présent article désigne les rémunérations de toute nature payées pour l’usage ou la concession de l’usage d’un droit
 d’auteur sur une oeuvre littéraire, artistique ou scientifique (y compris les films
 cinématographiques et les films ou enregistrements sur bande magnétique pour la
 radiodiffusion et la télévision), d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un modèle, d’un plan, d’une formule ou d’un procédé
@@ -564,34 +559,34 @@ industriel, commercial ou scientifique.
 effectif des redevances, résident d’un Etat contractant, exerce dans l’autre Etat
 contractant d’où proviennent les redevances, soit une activité industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que le droit ou le
 bien générateur des redevances s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
-4.17 Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des redevances payées excède celui dont seraient convenus le débiteur et le
+4.15 Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des redevances payées excède celui dont seraient convenus le débiteur et le
 bénéficiaire effectif en l’absence de pareilles relations, les dispositions du présent
 article ne s’appliquent qu’à ce dernier montant. Dans ce cas, la partie excédentaire
 des paiements reste imposable selon la législation de chaque Etat contractant et
 compte tenu des autres dispositions de la Convention.
-5.18 Les dispositions du présent article ne s’appliquent pas aux redevances qui sont
+5.16 Les dispositions du présent article ne s’appliquent pas aux redevances qui sont
 payées sur la base ou dans le cadre d’un système de relais.
 
+12
+13
 14
 15
 16
-17
-18
 
 10
 
 Introduit par l’art. IV du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16 déc. 2008 et
-en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Nouvelle teneur selon l’art. II du Prot. du 17 déc. 1993, approuvé par l’Ass. féd. le
 21 sept. 1994 et en vigueur depuis le 19 déc. 1994 (RO 1995 3149 3148; FF 1994 II 449).
 Nouvelle teneur selon l’art. V let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Nouvelle teneur selon l’art. II du Prot. du 17 déc. 1993, approuvé par l’Ass. féd. le
 21 sept. 1994 et en vigueur depuis le 19 déc. 1994 (RO 1995 3149 3148; FF 1994 II 449).
 Introduit par l’art. V let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16 déc.
-2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 Art. 13
 
@@ -615,7 +610,7 @@ constitués principalement de biens immobiliers situés dans un Etat contractant
 imposables dans cet Etat.
 5. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1,
 2, 3 et 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
-6.19 Les dispositions du par. 5 n’affectent pas le droit du Royaume-Uni de percevoir
+6.17 Les dispositions du par. 5 n’affectent pas le droit du Royaume-Uni de percevoir
 un impôt conformément à son droit interne sur les gains provenant de l’aliénation de
 biens d’une personne qui est un résident du Royaume-Uni et qui l’a été à un moment
 quelconque au cours des six dernières années fiscales ou qui est un résident du
@@ -635,15 +630,15 @@ sont imputables à cette base fixe.
 les activités indépendantes des médecins, avocats, ingénieurs, architectes, dentistes
 et comptables.
 
-19
+17
 
 Introduit par l’art. VI du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16 déc. 2008 et
-en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
 11
 
 0.672.936.712
-Art. 1520
+Art. 15
 
 Double imposition
 
@@ -657,7 +652,7 @@ reçues à ce titre sont imposables dans cet autre Etat.
 2. Nonobstant les dispositions du par. 1, les rémunérations qu’un résident d’un Etat
 contractant reçoit au titre d’un emploi salarié exercé dans l’autre Etat contractant ne
 sont imposables que dans le premier Etat si:
-a)21 le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée
+a)18 le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée
 de cet Etat, et
 b)
 
@@ -691,16 +686,15 @@ autre Etat.
 2. Lorsque les revenus d’activités qu’un artiste du spectacle ou un sportif exerce
 personnellement et en cette qualité sont attribués non pas à l’artiste ou au sportif luimême mais à une autre personne, ces revenus sont imposables, nonobstant les dispositions des art. 7, 14 et 15, dans l’Etat contractant où les activités de l’artiste ou du
 sportif sont exercées.
-20
-21
+
+18
 
 12
 
-Voir aussi l'échange de notes du 26 juin 2007 (RS 0.672.936.712.1).
 Nouvelle teneur selon l’art. VII du prot. du 26 juin 2007, approuvé par l’Ass. féd. le 16
-déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 0.672.936.712
 
@@ -708,7 +702,7 @@ Impôts sur le revenu. Conv. avec la Grande-Bretagne
 dans un Etat contractant par des artistes lorsque la visite dans cet Etat est soutenue
 dans une large mesure par des allocations provenant de fonds publics de l’autre Etat
 contractant, ou d’une de ses subdivisions politiques ou collectivités locales.
-Art. 1822
+Art. 1819
 
 Pensions
 
@@ -737,15 +731,15 @@ l’imposition dans cet Etat, pour autant que ces cotisations ne fassent pas l�
 tel traitement dans l’Etat d’origine.
 4. Le par. 3 n’est applicable que si les conditions suivantes sont réunies:
 
-22
-23
+19
+20
 
 a)
 
 la personne physique est soumise au droit de l’Etat d’origine conformément
 à l’accord sur la libre circulation des personnes conclu le 21 juin 1999 entre
 la Suisse, d’un côté, et la Communauté européenne et ses Etats membres, de
-l’autre23, et
+l’autre20, et
 
 b)
 
@@ -760,7 +754,7 @@ d’accueil comme correspondant de façon générale à une institution de prév
 d’accueil.
 
 Nouvelle teneur selon l’art. VIII du prot. du 26 juin 2007, approuvé par l’Ass. féd.
-le 16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+le 16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 RS 0.142.112.681
 
 13
@@ -790,13 +784,13 @@ Fonctions publiques
 1. a)
 
 Les rémunérations, autres que les pensions, payées par un Etat contractant
-ou l’une de ses subdivisions politiques ou collectivités locales à une personne physique, au titre de services rendus à cet Etat ou à cette subdivision
-ou collectivité, ne sont imposables que dans cet Etat.
+ou l’une de ses subdivisions politiques ou collectivités locales à une personne physique, au titre de services rendus à cet Etat ou à cette subdivision ou
+collectivité, ne sont imposables que dans cet Etat.
 
 b)
 
-Toutefois, ces rémunérations ne sont imposables que dans l’autre Etat contractant si les services sont rendus dans cet Etat et si la personne physique est
-un résident de cet Etat qui:
+Toutefois, ces rémunérations ne sont imposables que dans l’autre Etat
+contractant si les services sont rendus dans cet Etat et si la personne physique est un résident de cet Etat qui:
 (i) possède la nationalité de cet Etat, ou
 (ii) n’est pas devenu un résident de cet Etat à seule fin de rendre les services.
 
@@ -828,7 +822,7 @@ cet Etat.
 
 14
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 Art. 21
 
@@ -845,12 +839,12 @@ contractant, soit une activité industrielle ou commerciale par l’intermédiai
 établissement stable qui y est situé, soit une profession indépendante au moyen
 d’une base fixe qui y est située, et que le droit ou le bien générateur des revenus s’y
 rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
-3.24 Lorsque, en raison de relations spéciales existant entre la personne visée au
+3.21 Lorsque, en raison de relations spéciales existant entre la personne visée au
 par. 1 et une autre personne ou que l’une et l’autre entretiennent avec une tierce
 personne, le montant du revenu visé au même paragraphe excède le montant (éventuel) dont elles seraient convenues en l’absence de pareilles relations, les dispositions du présent article ne s’appliquent qu’à ce dernier montant. Dans ce cas, la
 partie excédentaire du revenu est imposable selon la législation de chaque Etat
 contractant et compte tenu des autres dispositions applicables de la présente convention.
-4.25 Les dispositions du présent article ne s’appliquent pas aux revenus définis au
+4.22 Les dispositions du présent article ne s’appliquent pas aux revenus définis au
 par. 1 qui sont payés sur la base ou dans le cadre d’un système de relais.
 Art. 22
 
@@ -866,18 +860,18 @@ dispositions de la présente Convention, directement ou par voie de retenue,
 sur les bénéfices, revenus ou gains imposables de source suisse (à l’exception, dans le cas d’un dividende, de l’impôt payable sur les bénéfices qui
 servent au paiement du dividende) est imputé sur tout impôt du RoyaumeUni qui est calculé sur les bénéfices, revenus ou gains imposables sur lesquels est calculé l’impôt suisse;
 
-b)26 dans le cas d’un dividende versé par une société qui est un résident de Suisse
+b)23 dans le cas d’un dividende versé par une société qui est un résident de Suisse
 à une société résidente au Royaume-Uni et qui contrôle directement ou indirectement au moins 10 % du capital ou des voix dans la société suisse,
-24
-25
-26
+21
+22
+23
 
 Introduit par l’art. IX let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Introduit par l’art. IX let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 Nouvelle teneur selon l’art. X let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
 15
 
@@ -894,7 +888,7 @@ au Royaume-Uni, la Suisse exempte, sous réserve des dispositions des par. 3, 4 
 ces revenus de l’impôt suisse; toutefois, cette exemption ne s’applique aux gains
 visés au par. 4 de l’art. 13 qu’après justification de l’imposition de ces gains dans le
 Royaume-Uni.
-3.27 Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux
+3.24 Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux
 dispositions du par. 2 de l’art. 10, sont imposables au Royaume-Uni, la Suisse accorde un dégrèvement à ce résident, à sa demande. Ce dégrèvement consiste
 a)
 
@@ -924,14 +918,14 @@ comme ayant leur source dans cet autre Etat.
 6. Lorsque des revenus sont exonérés de l’impôt par une disposition quelconque de
 la Convention, ils peuvent néanmoins être pris en considération pour calculer l’impôt sur d’autres revenus ou pour fixer le taux de cet impôt.
 
-27
+24
 
 16
 
 Nouvelle teneur selon l’art. X let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
 
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
+Impôts sur le revenu. Conv. avec le Royaume-Uni
 
 Art. 23
 
@@ -953,7 +947,7 @@ comme imposant à un Etat contractant l’obligation d’accorder aux personnes 
 par. 4 ou 5 de l’art. 12 ou des par. 3 ou 4 de l’art. 21 ne soient applicables, les intérêts, redevances et autres dépenses payés par une entreprise d’un Etat contractant à
 un résident de l’autre Etat contractant sont déductibles, pour la détermination des
 bénéfices imposables de cette entreprise, dans les mêmes conditions que s’ils avaient
-été payés à un résident du premier Etat. 28
+été payés à un résident du premier Etat. 25
 5. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
 directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
 l’autre Etat contractant, ne sont soumises dans le premier Etat à aucune imposition
@@ -961,7 +955,7 @@ ou obligation y relative, qui est autre ou plus lourde que celles auxquelles son
 pourront être assujetties les autres entreprises similaires du premier Etat.
 6. Les dispositions du présent article s’appliquent aux impôts de toute nature ou
 dénomination.
-Art. 24
+Art. 2426
 
 Procédure amiable
 
@@ -969,16 +963,20 @@ Procédure amiable
 les deux Etats contractants entraînent ou entraîneront pour elle une imposition non
 conforme aux dispositions de la présente Convention, elle peut, indépendamment
 des recours prévus par le droit interne de ces Etats, soumettre son cas à l’autorité
-compétente de l’Etat contractant dont elle est un résident.
+compétente de l’Etat contractant dont elle est un résident ou, si son cas relève du
+par. 1 de l’art. 23, à celle de l’Etat contractant dont elle possède la nationalité. Le cas
+doit être soumis dans les trois ans qui suivent la première notification de la mesure
+qui entraîne une imposition non conforme aux dispositions de la Convention.
 2. L’autorité compétente s’efforce, si la réclamation lui paraît fondée et si elle n’est
 pas elle-même en mesure d’y apporter une solution satisfaisante, de résoudre le cas
-par voie d’accord amiable avec l’autorité compétente de l’autre Etat contractant, en
-vue d’éviter une imposition non conforme à la Convention.
-
-28
+25
+26
 
 Nouvelle teneur selon l’art. XI du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1).
+16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
+Nouvelle teneur selon l’art. I du prot. du 7 sept. 2009, approuvé par l’Ass. féd. le
+18 juin 2010 et en vigueur depuis le 15 déc. 2010 (RO 2011 53 51; FF 2010 241).
+S'agissant du par. 5, voir aussi l'art. IV ch. 2 dudit protocole, à la fin du présent texte.
 
 17
 
@@ -986,76 +984,93 @@ Nouvelle teneur selon l’art. XI du prot. du 26 juin 2007, approuvé par l’As
 
 Double imposition
 
-3. Les autorités compétentes des Etats contractants s’efforcent par voie d’accord
+par voie d’accord amiable avec l’autorité compétente de l’autre Etat contractant, en
+vue d’éviter une imposition non conforme à la Convention.
+3. Les autorités compétentes des Etats contractants s’efforcent, par voie d’accord
 amiable, de résoudre les difficultés ou de dissiper les doutes auxquels peuvent donner lieu l’interprétation ou l’application de la Convention. Elles peuvent aussi se
-concerter pour envisager des mesures pour faire échec à un usage incorrect de la
+concerter en vue d’éliminer la double imposition dans les cas non prévus par la
 Convention.
 4. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents.
-Art. 2529
-
-Echange de renseignements
-
-1. S’agissant des impôts qui font l’objet de la présente convention, les autorités
-compétentes des Etats contractants échangent, sur demande, les renseignements
-vraisemblablement pertinents
+5. Lorsque:
 a)
 
-pour appliquer les dispositions de la présente convention;
+en vertu du par. 1, une personne a soumis un cas à l’autorité compétente
+d’un Etat contractant en se fondant sur le fait que les mesures prises par un
+Etat contractant ou par les deux Etats contractants ont entraîné pour cette
+personne une imposition non conforme aux dispositions de cette Convention; et que
 
 b)
 
-pour l’administration ou l’application de la législation interne de chaque Etat
-contractant dans le cas des sociétés holding;
+les autorités compétentes ne parviennent pas à un accord permettant de
+résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
+présentation du cas à l’autorité compétente de l’autre Etat contractant,
 
-c)
+les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si la
+personne en fait la demande. Ces questions non résolues ne doivent toutefois pas être
+soumises à arbitrage si une décision sur ces questions a déjà été rendue par un tribunal judiciaire ou administratif de l’un des Etats. A moins qu’une personne directement concernée par le cas n’accepte pas l’accord amiable par lequel la décision
+d’arbitrage est appliquée, cette décision lie les deux Etats contractants et doit être
+appliquée quels que soient les délais prévus par le droit interne de ces Etats. Les
+autorités compétentes des Etats contractants règlent par accord amiable les modalités
+d’application de ce paragraphe.
+Art. 2527
 
-pour l’administration ou l’application de la législation interne de chaque Etat
-contractant dans les cas de fraude fiscale ou d’infraction équivalente.
+Echange de renseignements
 
+1. Les autorités compétentes des Etats contractants échangent les renseignements
+vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
+impôts de toute nature ou dénomination perçus pour le compte des Etats contractants, de leurs subdivisions politiques ou de leurs collectivités locales dans la mesure
+où l’imposition qu’elle prévoit n’est pas contraire à la Convention. L’échange de
+renseignements n’est pas restreint par les art. 1 et 2.
 2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
 secrets de la même manière que les renseignements obtenus en application de la
 législation interne de cet Etat et ne sont communiqués qu’aux personnes ou autorités
 (y compris les tribunaux et organes administratifs) concernées par l’établissement ou
-le recouvrement des impôts visés par la présente convention, par les procédures ou
-les poursuites pénales concernant ces impôts, par les décisions sur les recours relatifs
-à ces impôts, ou par la surveillance de ce qui précède. Ces personnes ou autorités
-n’utilisent ces renseignements qu’à ces fins. Elles peuvent révéler ces renseignements au cours d’audiences publiques de tribunaux ou dans des jugements.
-3. Les dispositions des par. 1 et 2 ne peuvent en aucun cas être interprétées comme
-imposant à un Etat contractant l’obligation
-
-29
+27
 
 18
 
+Nouvelle teneur selon l’art. II du prot. du 7 sept. 2009, approuvé par l’Ass. féd. le
+18 juin 2010 et en vigueur depuis le 15 déc. 2010 (RO 2011 53 51; FF 2010 241).
+
+Impôts sur le revenu. Conv. avec le Royaume-Uni
+
+0.672.936.712
+
+le recouvrement des impôts mentionnés au par. 1, par les procédures ou poursuites
+concernant ces impôts, par les décisions sur les recours relatifs à ces impôts, ou par
+le contrôle de ce qui précède. Ces personnes ou autorités n’utilisent ces renseignements qu’à ces fins. Elles peuvent révéler ces renseignements au cours d’audiences
+publiques de tribunaux ou dans des jugements. Nonobstant ce qui précède, les renseignements reçus par un Etat contractant peuvent être utilisés à d’autres fins lorsque
+cette possibilité résulte des lois des deux Etats et lorsque l’autorité compétente de
+l’Etat qui fournit les renseignements autorise cette utilisation.
+3. Les dispositions des par. 1 et 2 ne peuvent en aucun cas être interprétées comme
+imposant à un Etat contractant l’obligation:
 a)
 
 de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celles de l’autre Etat contractant;
 
 b)
 
-de fournir des renseignements qui ne pourraient pas être obtenus sur la base
-de sa législation ou dans le cadre de sa pratique administrative normale ou
-de celles de l’autre Etat contractant;
+de fournir des renseignements qui ne pourraient être obtenus sur la base de
+sa législation ou dans le cadre de sa pratique administrative normale ou de
+celles de l’autre Etat contractant;
 
 c)
 
-de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou des renseignements dont la
-communication serait contraire à l’ordre public.
+de fournir des renseignements qui révéleraient un secret commercial,
+industriel, professionnel ou un procédé commercial ou des renseignements
+dont la communication serait contraire à l’ordre public.
 
-Nouvelle teneur selon l’art. XII du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et en vigueur depuis le 22 déc. 2008 (RS 0.672.936.712.1). Voir aussi
-l'échange de notes du 26 juin 2007, annexé audit protocole.
-
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
-
-0.672.936.712
-
-4. Si des renseignements sont demandés par un Etat contractant conformément au
-présent article, l’autre Etat contractant échange les renseignements demandés, même
-s’il n’en a pas besoin à ses propres fins fiscales.
-5. En cas de fraude fiscale ou d’infraction équivalente, le secret bancaire et d’autres
-secrets professionnels ne font pas obstacle à la communication de renseignements à
-l’autorité compétente de l’Etat requérant.
+4. Si des renseignements sont demandés par un Etat contractant conformément à cet
+article, l’autre Etat contractant utilise les pouvoirs dont il dispose pour obtenir les
+renseignements demandés, même s’il n’en a pas besoin à ses propres fins fiscales.
+L’obligation qui figure dans la phrase précédente est soumise aux limitations prévues au par. 3 sauf si ces limitations sont susceptibles d’empêcher un Etat contractant de communiquer des renseignements uniquement parce que ceux-ci ne présentent pas d’intérêt pour lui dans le cadre national.
+5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme permettant à un Etat contractant de refuser de communiquer des renseignements uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
+financier, un mandataire ou une personne agissant en tant qu’agent ou fiduciaire ou
+parce que ces renseignements se rattachent aux droits de propriété d’une personne.
+Aux fins de l’obtention des renseignements mentionnés dans le présent paragraphe,
+nonobstant le par. 3 ou toute disposition contraire du droit interne, les autorités
+fiscales de l’Etat contractant requis disposent ainsi des pouvoirs de procédure qui
+leur permettent d’obtenir les renseignements visés par le présent paragraphe.
 Art. 26
 
 Agents diplomatiques et fonctionnaires consulaires
@@ -1067,6 +1082,13 @@ particuliers.
 2. Nonobstant les dispositions de l’art. 4, toute personne physique qui est membre
 d’une mission diplomatique, d’un poste consulaire ou d’une délégation permanente
 d’un Etat contractant qui est situé dans l’autre Etat contractant ou dans un Etat tiers
+
+19
+
+0.672.936.712
+
+Double imposition
+
 peut être considérée, aux fins de la Convention, comme un résident de l’Etat accréditant, à condition:
 a)
 
@@ -1097,13 +1119,6 @@ touchée dans le Royaume-Uni.
 exonérée de l’impôt du Royaume-Uni pour un revenu quelconque, en tant que résident de Suisse, cette disposition ne restreint pas le droit du Royaume-Uni de soumettre tout membre de la société de personnes qui est un résident du Royaume-Uni à
 l’impôt sur sa part au revenu de la société; toutefois, pour l’application de l’art. 22,
 ce revenu est traité comme un revenu de source suisse.
-
-19
-
-0.672.936.712
-
-Double imposition
-
 3. Lorsqu’une disposition de la Convention prévoit que la succession d’un défunt
 est exonérée de l’impôt du Royaume-Uni pour un revenu quelconque, en tant que
 résident de Suisse, cette disposition n’oblige pas le Royaume-Uni à accorder
@@ -1116,7 +1131,15 @@ mêmes allégements personnels, dégrèvements et réductions que les sujets bri
 5. Sous réserve des dispositions du par. 6, les personnes physiques qui sont des
 résidents du Royaume-Uni ont droit, pour l’application de l’impôt suisse, aux mêmes allégements personnels, dégrèvements et réductions que les ressortissants suisses qui résident dans le Royaume-Uni.
 6. Aucune disposition de la Convention ne donne à une personne physique qui est
-un résident d’un Etat contractant et dont les revenus provenant de l’autre Etat contractant sont constitués uniquement de dividendes, intérêts ou redevances (ou de
+un résident d’un Etat contractant et dont les revenus provenant de l’autre Etat con-
+
+20
+
+Impôts sur le revenu. Conv. avec le Royaume-Uni
+
+0.672.936.712
+
+tractant sont constitués uniquement de dividendes, intérêts ou redevances (ou de
 plusieurs de ces revenus) le droit de prétendre aux allégements personnels, dégrèvements et réductions de la nature mentionnée aux par. 4 et 5 pour l’application des
 impôts dans cet autre Etat.
 7. Lorsque la Convention prévoit que des dégrèvements d’impôt sont accordés pour
@@ -1127,11 +1150,11 @@ fiscales de l’Etat dans lequel les dégrèvements doivent être accordés pren
 mesures nécessaires pour un remboursement approprié, si le bénéficiaire du revenu
 établit à leur satisfaction, en observant les délais fixés dans cet Etat, qu’il a droit aux
 dégrèvements en question.
-8. Pour déterminer quels dégrèvements ... 30 peuvent être accordés en vertu de l’art.
+8. Pour déterminer quels dégrèvements ... 28 peuvent être accordés en vertu de l’art.
 10 ou des par. 4 et 5 du présent article, les revenus d’une société de personnes sont
 considérés comme revenus de ses différents membres.
-9. ... 31
-Art. 2832
+9. ... 29
+Art. 28
 
 Entrée en vigueur
 
@@ -1139,23 +1162,9 @@ Entrée en vigueur
 échangés à Berne aussitôt que possible.
 2. La Convention entrera en vigueur immédiatement après l’expiration d’un délai de
 trente jours suivant la date d’échange des instruments de ratification et sera applicable:
-30
-31
-32
-
-20
-
-Termes supprimés par l’art. XIII let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd.
-le 16 déc. 2008 et avec effet au 22 déc. 2008 (RS 0.672.936.712.1).
-Abrogé par l’art. XIII let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
-16 déc. 2008 et avec effet au 22 déc. 2008 (RS 0.672.936.712.1).
-Voir aussi l'art. XIV du prot. du 26 juin 2007 (RS 0.672.936.712.1).
-
-Impôts sur le revenu. Conv. avec la Grande-Bretagne
-
-0.672.936.712
-
 a)
+
+b)
 
 dans le Royaume-Uni:
 (i) à l’impôt sur le revenu et les gains en capital, pour les années de taxation commençant le 6 avril 1978 ou après cette date;
@@ -1165,18 +1174,30 @@ dans le Royaume-Uni:
 1er avril 1978 ou après cette date; et
 (iv) à l’impôt sur les bénéfices du pétrole, pour les exercices formant une
 période fiscale commençant le 1er janvier 1978 ou après cette date;
-
-b)
-
 en Suisse:
 pour les années fiscales commençant le 1er janvier 1978 ou après cette date.
 
 3. Nonobstant les dispositions du par. 2, la Convention sera applicable aux dividendes payés le 6 avril 1975 ou après cette date auxquels le par. 3 de l’art. 10
 s’applique.
+
+28
+29
+
+Termes supprimés par l’art. XIII let. A du prot. du 26 juin 2007, approuvé par l’Ass. féd.
+le 16 déc. 2008 et avec effet au 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
+Abrogé par l’art. XIII let. B du prot. du 26 juin 2007, approuvé par l’Ass. féd. le
+16 déc. 2008 et avec effet au 22 déc. 2008 (RO 2009 843 841; FF 2008 6973).
+
+21
+
+0.672.936.712
+
+Double imposition
+
 4. Sous réserve des dispositions du par. 5, la Convention entre la Confédération
 suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord en vue d’éviter
 les doubles impositions en matière d’impôt sur le revenu signée à Londres le
-30 septembre 195433, modifiée par le Protocole signé à Londres le 14 juin 1966 et le
+30 septembre 195430, modifiée par le Protocole signé à Londres le 14 juin 1966 et le
 Protocole additionnel signé à Londres le 2 août 1974 (ci-après désignée «la Convention de 1954») est abrogée à la date de l’entrée en vigueur de la présente Convention et cessera d’être applicable aux impôts auxquels la présente Convention
 s’applique conformément aux dispositions du par. 2.
 5. Les dispositions de la Convention de 1954 qui accorderaient un dégrèvement
@@ -1192,7 +1213,7 @@ en Suisse, pour les années fiscales
 commençant, dans chaque cas, avant le 1er janvier 1979.
 6. La présente Convention demeure sans effet sur les accords en vigueur étendant la
 Convention de 1954 conformément à son art. XXI.
-7. La Convention du 17 octobre 193134 entre le Conseil fédéral suisse et le Gouvernement du Royaume-Uni en vue d’exempter réciproquement de l’imposition les
+7. La Convention du 17 octobre 193131 entre le Conseil fédéral suisse et le Gouvernement du Royaume-Uni en vue d’exempter réciproquement de l’imposition les
 revenus ou bénéfices réalisés par des agences est abrogée à la date de l’entrée en
 vigueur de la présente Convention.
 Art. 29
@@ -1201,19 +1222,6 @@ Dénonciation
 
 1. La présente Convention demeurera en vigueur tant qu’elle n’aura pas été dénoncée par un Etat contractant. Chaque Etat contractant peut dénoncer la Convention
 par voie diplomatique avec un préavis minimum de six mois avant la fin de chaque
-
-33
-34
-
-RS 0.672.936.711
-[RS 12 596]
-
-21
-
-0.672.936.712
-
-Double imposition
-
 année civile postérieure à l’année 1983. Dans ce cas, la Convention cessera d’être
 applicable:
 a)
@@ -1232,6 +1240,18 @@ b)
 en Suisse:
 pour les années fiscales commençant le 1er janvier de l’année civile suivant
 celle de la dénonciation, ou après cette date.
+
+30
+31
+
+22
+
+RS 0.672.936.711
+[RS 12 596]
+
+Impôts sur le revenu. Conv. avec le Royaume-Uni
+
+0.672.936.712
 
 2. La dénonciation de la présente Convention ne pourra pas avoir pour effet de
 remettre en vigueur les traités ou accords abrogés par la présente Convention ou par
@@ -1252,4 +1272,140 @@ Thalmann
 
 Judd
 
-22
+23
+
+0.672.936.712
+
+Double imposition
+
+Protocole additionnel32
+
+A l’occasion de la signature du protocole modifiant la convention en vue d’éviter les
+doubles impositions en matière d’impôts sur le revenu signée à Londres le
+8 décembre 1977, dans sa version conforme au protocole signé à Londres le 5 mars
+1981, au protocole signé à Berne le 17 décembre 1993 et au protocole signé à Londres le 26 juin 2007, les soussignés dûment autorisés sont convenus des dispositions
+suivantes qui font partie intégrante de la convention:
+1. Concernant l’art. 4, par. 1 (Résidence)
+Il est entendu et confirmé que l’expression «résident d’un Etat contractant» englobe:
+a)
+
+les institutions de prévoyance de cet Etat; et
+
+b)
+
+les organisations qui poursuivent exclusivement un but religieux, d’utilité
+publique, scientifique, culturel ou pédagogique (ou plusieurs de ces buts) et
+qui ont, conformément au droit applicable, leur siège au sens fiscal dans cet
+Etat, et ce, même si leurs revenus ou leurs bénéfices sont partiellement ou
+complètement exonérés selon le droit interne de cet Etat.
+
+2. Concernant l’art. 10, par. 2, al. a) ii) (Dividendes)
+Il est entendu et confirmé que l’expression «institution de prévoyance» englobe les
+plans, les systèmes, les fonds, les trusts et autres régimes d’un Etat contractant, qui:
+a)
+
+sont exonérés de l’impôt sur le revenu dans cet Etat; et
+
+b)
+
+servent essentiellement à administrer et à verser des pensions ou des retraites
+ou à réaliser des revenus pour un ou plusieurs régimes de ce type.
+
+3. Concernant l’art. 15 (Professions dépendantes)
+Il est entendu que l’art. 15 s’applique aux revenus provenant d’options d’achat
+d’actions fondées sur un rapport de travail, et ce, indépendamment du moment
+auquel ces revenus sont imposés.
+4. Concernant l’art. 25 (Echange de renseignements)
+a)
+
+32
+
+24
+
+Il est entendu que l’Etat requérant formule ses demandes de renseignements
+uniquement après avoir utilisé les procédures habituelles prévues par son
+droit interne aux fins d’obtenir ces renseignements.
+
+Introduit par l’art. III du prot. du 7 sept. 2009, approuvé par l’Ass. féd. le
+18 juin 2010 et en vigueur depuis le 15 déc. 2010 (RO 2011 53 51; FF 2010 241).
+
+Impôts sur le revenu. Conv. avec le Royaume-Uni
+
+0.672.936.712
+
+b)
+
+Il est entendu que le standard de «pertinence vraisemblable» a pour but
+d’assurer un échange de renseignements en matière fiscale qui soit le plus
+large possible tout en indiquant clairement qu’il n’est pas loisible aux Etats
+contractants «d’aller à la pêche aux renseignements» ou de demander des
+renseignements dont il est peu probable qu’ils soient pertinents pour élucider
+les affaires fiscales d’un contribuable déterminé.
+
+c)
+
+Il est entendu que les autorités fiscales de l’Etat requérant fournissent les
+informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles
+formulent une demande de renseignements fondée sur l’art. 25 de la convention:
+i) les nom et adresse de la ou des personnes faisant l’objet du contrôle ou
+de l’enquête et, si disponibles, les autres éléments de nature à faciliter
+l’identification de cette ou de ces personnes, tels que la date de naissance, l’état-civil, le numéro d’identification fiscale;
+ii) la période visée par la demande;
+iii) une description des renseignements recherchés, y compris leur nature et
+la forme sous laquelle l’Etat requérant souhaite recevoir les renseignements de l’Etat requis;
+iv) le but fiscal dans lequel les renseignements sont demandés;
+v) les nom et adresse de toute personne dont il y a lieu de penser qu’elle
+est en possession des renseignements demandés.
+
+d)
+
+Il est entendu que les Etats contractants ne sont pas tenus, sur la base de
+l’art. 25 de la convention, de procéder à un échange de renseignements
+automatique ou spontané.
+
+e)
+
+Il est entendu qu’en cas d’échange de renseignements, les règles de procédure administrative relatives aux droits du contribuable prévues dans l’Etat
+contractant requis sont applicables avant que les renseignements soient
+transmis à l’Etat contractant requérant. Il est en outre entendu que cette disposition vise à garantir une procédure équitable au contribuable et non à empêcher ou retarder indûment le processus d’échange de renseignements.
+
+En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole
+additionnel et y ont apposé leurs sceaux.
+Fait à Londres, le 7 septembre 2009 en deux exemplaires, en langues française et
+anglaise, chaque texte faisant également foi.
+Pour le
+Conseil fédéral suisse:
+
+Pour le Gouvernement
+du Royaume-Uni de Grande-Bretagne et
+d’Irlande du Nord:
+
+Alexis Lautenberg
+
+Stephen Timms
+
+25
+
+0.672.936.712
+
+Double imposition
+
+Art. IV ch. 2 du protocole du 7 septembre 200933
+2. Le présent protocole entrera en vigueur le jour de la réception de la dernière des
+notifications concernées et sera applicable
+
+33
+
+26
+
+a)
+
+s’agissant du par. 5 de l’art. 24 de la convention, trois ans après cette date;
+
+b)
+
+s’agissant de tous les autres sujets, pour les années fiscales commençant le
+1er janvier de l’année civile suivant celle de l’entrée en vigueur du présent
+protocole, ou après cette date.
+
+RO 2011 53 51; FF 2010 241
