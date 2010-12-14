@@ -4,8 +4,8 @@ sr: "0.672.936.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465"
 title: "Convenzione dell'8 dicembre 1977 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord per evitare le doppie imposizioni in materia di imposte sul reddito (con Prot. add. e scambio di lettere)"
 lang: "it"
-version: "2008-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20081222/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20081222-it-pdf-a.pdf"
+version: "2010-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1465_1465_1465/20101215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1465_1465_1465-20101215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 giugno 19782
 Istrumenti di ratificazione scambiati il 6 settembre 1978
 Entrata in vigore il 7 ottobre 1978
 
-(Stato 22 dicembre 2008)
+(Stato 15 dicembre 2010)
 
 Il Consiglio federale Svizzero
 e
@@ -132,7 +132,7 @@ Regno Unito;
 (ii) per quanto concerne la Svizzera, ogni cittadino svizzero e ogni persona
 giuridica, società di persone, associazione o altro ente costituiti in conformità del diritto vigente in Svizzera;
 
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1977 il Regno Unito
 
 0.672.936.712
 
@@ -172,7 +172,7 @@ Art. 4
 
 Residenza
 
-1.4 Ai fini della Convenzione, l’espressione «residente di uno Stato contraente»
+1. Ai fini della Convenzione, l’espressione «residente di uno Stato contraente»
 designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettata ad
 imposta nello stesso Stato, a motivo del suo domicilio, della sua residenza, della
 sede della sua direzione o di ogni altro criterio di natura analoga. Tuttavia, questa
@@ -180,13 +180,13 @@ espressione non comprende le persone che sono imponibili in questo Stato soltant
 per il reddito che esse ricavano da fonti situate in detto Stato. Per quanto riguarda la
 Svizzera, essa comprende una società di persone costituita o organizzata secondo il
 diritto svizzero.
-
+2. Quando, in base alle disposizioni del paragrafo 1, una persona fisica è considerata
+residente di entrambi gli Stati contraenti, la sua situazione è determinata nel modo
+seguente:
 3
-4
 
-Introdotta dall’art. I del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 e in
-vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Vedi anche lo Scambio di note del 26 giu. 2007 (RS 0.672.936.712.1).
+Introdotta dall’art. I del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 ed in
+vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
 
 3
 
@@ -194,9 +194,6 @@ Vedi anche lo Scambio di note del 26 giu. 2007 (RS 0.672.936.712.1).
 
 Doppia imposizione
 
-2. Quando, in base alle disposizioni del paragrafo 1, una persona fisica è considerata
-residente di entrambi gli Stati contraenti, la sua situazione è determinata nel modo
-seguente:
 a.
 
 detta persona è considerata residente dello Stato nel quale ha un’abitazione
@@ -222,7 +219,7 @@ d.
 se detta persona ha la nazionalità di entrambi gli Stati o se non ha la nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti risolvono la
 questione di comune accordo.
 
-3.5 Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una
+3.4 Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una
 persona fisica è considerata residente di entrambi gli Stati contraenti, si ritiene che
 essa sia residente dello Stato in cui si trova la sede della sua direzione effettiva. In
 caso di dubbio le autorità competenti di entrambi gli Stati contraenti si impegnano a
@@ -239,11 +236,6 @@ Stabile organizzazione
 designa una sede fissa di affari in cui l’impresa esercita in tutto o in parte la sua
 attività.
 2. L’espressione «stabile organizzazione» comprende in particolare:
-
-5
-
-4
-
 a.
 
 una sede di direzione,
@@ -264,19 +256,23 @@ e.
 
 un laboratorio, e
 
-Nuovo testo giusta l’art. II del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 e
-in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
 f.
-
-0.672.936.712
 
 una miniera, un pozzo di petrolio o di gas, una cava o qualsiasi altro luogo di
 estrazione di risorse naturali.
 
 3. Un cantiere di costruzione o di montaggio costituisce una «stabile organizzazione» soltanto se la sua durata eccede dodici mesi.
+4
+
+4
+
+Nuovo testo giusta l’art. II del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 ed
+in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+0.672.936.712
+
 4. Nonostante le precedenti disposizioni del presente articolo non si considera che vi
 sia «stabile organizzazione» se:
 a.
@@ -325,13 +321,7 @@ da una società residente dell’altro Stato contraente oppure svolga la sua att
 questo altro Stato (sia per mezzo di una stabile organizzazione oppure no) non
 costituisce di per sé motivo sufficiente per fare considerare una qualsiasi delle dette
 società una stabile organizzazione dell’altra.
-
-5
-
-0.672.936.712
 Art. 6
-
-Doppia imposizione
 
 Redditi di beni immobili
 
@@ -341,6 +331,12 @@ imponibili in detto altro Stato.
 2. L’espressione «beni immobili» è definita in conformità al diritto dello Stato
 contraente in cui i beni stessi sono situati. L’espressione comprende in ogni caso gli
 accessori, le scorte morte o vive delle imprese agricole e forestali, i diritti ai quali si
+5
+
+0.672.936.712
+
+Doppia imposizione
+
 applicano le disposizioni di diritto privato riguardanti la proprietà fondiaria,
 l’usufrutto dei beni immobili e i diritti relativi a canoni variabili o fissi per lo sfruttamento o la concessione dello sfruttamento di giacimenti minerari, sorgenti e altre
 risorse naturali; le navi, i battelli e gli aeromobili non sono considerati beni immobili.
@@ -370,14 +366,7 @@ Stato dove è situata detta stabile organizzazione, sia altrove.
 che essa ha acquistato merci per l’impresa.
 5. Quando gli utili comprendono elementi di reddito considerati separatamente in
 altri articoli della presente Convenzione, le disposizioni di questi articoli non vengono modificate da quelle del presente articolo.
-
-6
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
 Art. 8
-
-0.672.936.712
 
 Navigazione marittima, interna e aerea
 
@@ -386,6 +375,12 @@ Navigazione marittima, interna e aerea
 sono imponibili soltanto nello Stato contraente in cui si trova la sede della direzione
 effettiva dell’impresa.
 3. Se la sede della direzione effettiva dell’impresa di navigazione marittima o interna è situata a bordo di una nave o di un battello, detta sede si considera situata nello
+6
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+0.672.936.712
+
 Stato contraente in cui si trova il porto d’immatricolazione della nave o del battello,
 oppure, in mancanza di un porto d’immatricolazione, nello Stato contraente di cui è
 residente l’esercente la nave o il battello.
@@ -419,27 +414,37 @@ redditi, delle deduzioni, delle entrate e delle uscite che sarebbero stati attri
 all’impresa del primo Stato se le condizioni convenute tra le due imprese fossero
 state quelle che sarebbero state convenute tra imprese indipendenti, le autorità competenti degli Stati contraenti possono consultarsi in vista di raggiungere un accordo
 sugli adeguamenti da portare agli utili o alle perdite nei due Stati contraenti.
+Art. 10
+
+Dividendi
+
+1.5 I dividendi pagati da una società residente di uno Stato contraente a un residente
+dell’altro Stato contraente sono imponibili in detto altro Stato.
+2.6 Questi dividendi
+a.
+
+5
+6
+
+sono esenti da imposta nello Stato contraente di cui è residente la società che
+paga i dividendi, a patto che il beneficiario effettivo dei dividendi:
+
+Nuovo testo giusta l’art. III lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il
+16 dic. 2008 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Nuovo testo giusta l’art. III lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il
+16 dic. 2008 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
 
 7
 
 0.672.936.712
-Art. 10
 
 Doppia imposizione
 
-Dividendi
+(i)
 
-1.6 I dividendi pagati da una società residente di uno Stato contraente a un residente
-dell’altro Stato contraente sono imponibili in detto altro Stato.
-2.7 Questi dividendi
-a.
-
-sono esenti da imposta nello Stato contraente di cui è residente la società che
-paga i dividendi, a patto che il beneficiario effettivo dei dividendi:
-(i) sia una società residente dell’altro Stato contraente che controlla direttamente o indirettamente almeno il 10 per cento del capitale sociale
+sia una società residente dell’altro Stato contraente che controlla direttamente o indirettamente almeno il 10 per cento del capitale sociale
 della società che paga i dividendi, oppure
-(ii)8 sia un istituto di previdenza;
-
+(ii) sia un istituto di previdenza;
 b.
 
 ad eccezione dei casi di cui alla lettera a, possono essere tassati anche nello
@@ -451,58 +456,53 @@ Le disposizioni del presente paragrafo non pregiudicano l’imposizione della so
 per quanto attiene agli utili con i quali sono pagati i dividendi.
 Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità
 d’applicazione di dette limitazioni.
-3.9 Il termine «dividendi» di cui al presente articolo designa i redditi provenienti da
+3.7 Il termine «dividendi» di cui al presente articolo designa i redditi provenienti da
 azioni o buoni di godimento, quote di fondatore o altre quote di partecipazione agli
 utili ad eccezione dei crediti, come anche i redditi di altre quote sociali assimilati ai
 redditi di azioni dalla legislazione fiscale dello Stato di residenza della società distributrice, e comprende, per quanto riguarda il Regno Unito, ogni reddito che secondo
 la legislazione del Regno Unito, è considerato distribuzione di una società.
-4.10 Le disposizioni dei paragrafi 1, 2 ...11 non si applicano nel caso in cui il beneficiario effettivo dei dividendi, residente in uno Stato contraente, svolge nell’altro
-Stato contraente di cui è residente la società che paga i dividendi sia un’attività
-industriale o commerciale per mezzo di una stabile organizzazione ivi situata, sia
-una libera professione mediante una base fissa ivi situata, e che la partecipazione
-generatrice dei dividendi vi sia effettivamente connessa. In tal caso, sono applicabili
-a seconda dei casi le disposizioni dell’articolo 7 o dell’articolo 14.
-5.12 Qualora una società residente di uno Stato contraente ricava utili o redditi
+4.8 Le disposizioni dei paragrafi 1, 2 ...9 non si applicano nel caso in cui il beneficiario effettivo dei dividendi, residente in uno Stato contraente, svolge nell’altro Stato
+contraente di cui è residente la società che paga i dividendi sia un’attività industriale
+o commerciale per mezzo di una stabile organizzazione ivi situata, sia una libera
+professione mediante una base fissa ivi situata, e che la partecipazione generatrice
+dei dividendi vi sia effettivamente connessa. In tal caso, sono applicabili a seconda
+dei casi le disposizioni dell’articolo 7 o dell’articolo 14.
+5.10 Qualora una società residente di uno Stato contraente ricava utili o redditi
 dall’altro Stato contraente, detto altro Stato non può applicare alcuna imposta sui
-6
-7
-8
-9
-10
-11
-12
-
-8
-
-Nuovo testo giusta l’art. III lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Nuovo testo giusta l’art. III lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Vedi anche lo Scambio di note del 26 giu. 2007 (RS 0.672.936.712.1).
-Originario paragrafo 4.
-Originario paragrafo 5.
-Rimando abrogato dall’art. III lett. C. del Prot. del 26 giu. 2007, approvato dall’AF il 16
-dic. 2008 e con effetto dal 22 dic. 2008 (RS 0.672.936.712.1).
-Originario paragrafo 6.
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
-0.672.936.712
-
 dividendi pagati dalla società, salvo nella misura in cui questi dividendi sono pagati
 a un residente di questo altro Stato o nella misura in cui la partecipazione generatrice
 dei dividendi è effettivamente connessa ad una stabile organizzazione o ad una base
 fissa situate in questo altro Stato, né prelevare alcuna imposta, a titolo di imposizione degli utili non distribuiti, sugli utili non distribuiti della società, anche se i dividendi pagati o gli utili non distribuiti costituiscono in tutto o in parte utili o redditi
 realizzati in detto altro Stato.
-6.13 Le disposizioni del presente articolo non sono applicabili ai dividendi pagati in
+6.11 Le disposizioni del presente articolo non sono applicabili ai dividendi pagati in
 base a un sistema di fruizione abusiva dei benefici o nel quadro di un siffatto sistema
+7
+8
+9
+10
+11
+
+8
+
+Originario par. 4.
+Originario par. 5.
+Rimando abrogato dall’art. III lett. C. del Prot. del 26 giu. 2007, approvato dall’AF
+il 16 dic. 2008 e con effetto dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Originario par. 6.
+Nuovo testo giusta l’art. III lett. D. del Prot. del 26 giu. 2007, approvato dall’AF il
+16 dic. 2008 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
 Art. 11
+
+0.672.936.712
 
 Interessi
 
 1. Gli interessi provenienti da uno Stato contraente e pagati a un residente dell’altro
 Stato contraente sono imponibili soltanto in detto altro Stato se il residente ne è il
-beneficiario effettivo.14
+beneficiario effettivo.12
 2. Il termine «interessi» di cui al presente articolo designa i redditi provenienti da
 crediti di ogni natura, garantiti o no da ipoteca ovvero portanti o no un diritto di
 partecipazione agli utili del debitore, e segnatamente, i redditi provenienti da prestiti
@@ -521,21 +521,6 @@ devono essere considerati come una distribuzione della società che li paga, non
 gli interessi pagati a dei non residenti o gli interessi pagati tra società collegate,
 sebbene queste disposizioni contengano o no delle altre condizioni.
 6. Le disposizioni del paragrafo 5 del presente articolo non si applicano agli interessi pagati ad una società che è residente di uno Stato contraente quando:
-
-13
-14
-
-Nuovo testo giusta l’art. III lett. D. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Nuovo testo giusta l’art. I del Prot. del 17 dic. 1993, approvato dall’AF il 21 set. 1994 e in
-vigore dal 19 dic. 1994 (RU 1995 3149 3148; FF 1994 II 421).
-
-9
-
-0.672.936.712
-
-Doppia imposizione
-
 a.
 
 le medesime persone partecipano direttamente o Indirettamente alla direzione o al controllo della società che paga gli interessi e della società che li
@@ -546,17 +531,31 @@ b.
 più del 50 per cento dei voti della società che riceve gli interessi è controllato direttamente o indirettamente da una persona o da più persone residenti
 nell’altro Stato contraente.
 
-7.15 Le disposizioni del presente articolo non sono applicabili agli interessi pagati
+7.13 Le disposizioni del presente articolo non sono applicabili agli interessi pagati
 in base a un sistema di fruizione abusiva dei benefici o nel quadro di un siffatto
 sistema.
+
+12
+13
+
+Nuovo testo giusta l’art. I del Prot. del 17 dic. 1993, approvato dall’AF il 21 set. 1994 ed
+in vigore dal 19 dic. 1994 (RU 1995 3149 3148; FF 1994 II 421).
+Introdotto dall’art. IV del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 ed in
+vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+9
+
+0.672.936.712
 Art. 12
+
+Doppia imposizione
 
 Canoni
 
-1.16 I canoni provenienti da uno Stato contraente e pagati a un residente dell’altro
+1.14 I canoni provenienti da uno Stato contraente e pagati a un residente dell’altro
 Stato contraente sono imponibili soltanto in detto altro Stato se il residente ne è il
 beneficiario effettivo.
-2.17 Il termine «canoni» di cui al presente articolo designa i compensi di qualsiasi
+2.15 Il termine «canoni» di cui al presente articolo designa i compensi di qualsiasi
 natura pagati per l’uso o la concessione in uso di un diritto d’autore su un’opera
 letteraria, artistica o scientifica (inclusi le pellicole cinematografiche e le pellicole o
 le registrazioni su nastro per trasmissioni radiofoniche e televisive), di brevetti,
@@ -567,33 +566,12 @@ effettivo dei canoni, residente di uno Stato contraente, svolge nell’altro Sta
 mezzo di una stabile organizzazione ivi situata, sia una libera professione mediante
 una base fissa ivi situata, e che il diritto o il bene generatore dei canoni vi sia effettivamente connesso. In tal caso, sono applicabili a seconda dei casi le disposizioni
 dell’articolo 7 o dell’articolo 14.
-4.18 Se, in conseguenza di particolari relazioni esistenti tra il debitore ed il beneficiario effettivo o che ambedue hanno con terze persone, l’ammontare dei canoni
+4.16 Se, in conseguenza di particolari relazioni esistenti tra il debitore ed il beneficiario effettivo o che ambedue hanno con terze persone, l’ammontare dei canoni
 pagati eccede quello che sarebbe stato convenuto tra il debitore e il beneficiario
 effettivo in assenza di dette relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è
 imponibile conformemente alla legislazione di ciascuno Stato contraente e tenuto
 conto delle altre disposizioni della Convenzione.
-
-15
-16
-17
-18
-
-10
-
-Introdotto dall’art. IV del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 e in
-vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Nuovo testo giusta l’art. II del Prot. del 17 dic. 1993, approvato dall’AF il 21 set. 1994 e
-in vigore dal 19 dic. 1994 (RU 1995 3149 3148; FF 1994 II 421).
-Nuovo testo giusta l’art. V lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Nuovo testo giusta l’art. II del Prot. del 17 dic. 1993, approvato dall’AF il 21 set. 1994 e
-in vigore dal 19 dic. 1994 (RU 1995 3149 3148; FF 1994 II 421).
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
-0.672.936.712
-
-5.19 Le disposizioni del presente articolo non sono applicabili ai canoni pagati
+5.17 Le disposizioni del presente articolo non sono applicabili ai canoni pagati
 in base a un sistema di fruizione abusiva dei benefici o nel quadro di un siffatto
 sistema
 Art. 13
@@ -606,6 +584,26 @@ immobili menzionati all’articolo 6 e situati nell’altro Stato contraente son
 una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato
 contraente o di beni mobili appartenenti ad una base fissa di cui un residente di uno
 Stato contraente dispone nell’altro Stato contraente per l’esercizio di una libera
+14
+15
+16
+17
+
+10
+
+Nuovo testo giusta l’art. II del Prot. del 17 dic. 1993, approvato dall’AF il 21 set. 1994 ed
+in vigore dal 19 dic. 1994 (RU 1995 3149 3148; FF 1994 II 421).
+Nuovo testo giusta l’art. V lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il
+16 dic. 2008 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Nuovo testo giusta l’art. II del Prot. del 17 dic. 1993, approvato dall’AF il 21 set. 1994 ed
+in vigore dal 19 dic. 1994 (RU 1995 3149 3148; FF 1994 II 421).
+Introdotto dall’art. V lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
+ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+0.672.936.712
+
 professione, compresi guadagni similari provenienti dall’alienazione di questa
 stabile organizzazione (da sola od in uno con l’intera impresa) o di questa base fissa,
 sono imponibili in detto altro Stato.
@@ -616,7 +614,7 @@ Stato contraente in cui si trova la sede della direzione effettiva dell’impres
 costituiti principalmente da beni immobili situati in uno Stato contraente sono imponibili in questo Stato.
 5. I guadagni provenienti dall’alienazione di ogni altro bene diverso da quelli menzionati ai paragrafi 1, 2, 3 e 4 sono imponibili soltanto nello Stato contraente di cui
 l’alienante è residente.
-6.20 Il paragrafo 5 non pregiudica il diritto del Regno Unito di riscuotere, conformemente al proprio diritto, un’imposta sui guadagni da capitali realizzati da un
+6.18 Il paragrafo 5 non pregiudica il diritto del Regno Unito di riscuotere, conformemente al proprio diritto, un’imposta sui guadagni da capitali realizzati da un
 residente del Regno Unito o da una persona che in un momento qualsiasi nel corso
 degli ultimi sei anni fiscali era residente del Regno Unito o che in un momento
 qualsiasi nel corso dell’anno fiscale durante il quale i capitali sono stati alienati era
@@ -631,23 +629,9 @@ detto Stato, a meno che detto residente non disponga abitualmente di una base fi
 per l’esercizio delle sue attività nell’altro Stato contraente. Se dispone di una tale
 base fissa, i redditi sono imponibili nell’altro Stato contraente, ma limitatamente alla
 parte attribuibile a detta base fissa.
-19
-20
-
-Introdotto dall’art. V lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
-e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Introdotto dall’art. VI del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 e in
-vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-
-11
-
-0.672.936.712
-
-Doppia imposizione
-
 2. L’espressione «libera professione» comprende in particolare le attività indipendenti di carattere scientifico, letterario, artistico, educativo o pedagogico, nonché le
 attività indipendenti dei medici, avvocati, ingegneri, architetti, dentisti e ragionieri.
-Art. 1521
+Art. 15
 
 Professioni dipendenti
 
@@ -658,7 +642,18 @@ rimunerazioni percepite a tale titolo sono imponibili in questo altro Stato.
 2. Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di
 uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro
 Stato contraente sono imponibili soltanto nel primo Stato se:
-a.22 il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non
+18
+
+Introdotto dall’art. VI del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 ed in
+vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+11
+
+0.672.936.712
+
+Doppia imposizione
+
+a.19 il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non
 oltrepassano in totale 183 giorni nel corso dell’anno fiscale considerato di
 detto Stato; e
 b.
@@ -691,20 +686,6 @@ Stato contraente trae da un’attività personale svolta nell’altro Stato cont
 qualità di artista dello spettacolo, quale artista di teatro, del cinema, della radio o
 della televisione, o di musicista, nonché di sportivo, sono imponibili in detto altro
 Stato.
-
-21
-22
-
-12
-
-Vedi anche lo Scambio di note del 26 giu. 2007 (RS 0.672.936.712.1).
-Nuovo testo giusta l’art. VII del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
-e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
-0.672.936.712
-
 2. Quando il reddito proveniente da prestazioni personali di un artista dello spettacolo o di uno sportivo, in tale qualità, è attribuito a un’altra persona che non sia
 l’artista o lo sportivo medesimo, detto reddito è imponibile nello Stato contraente nel
 quale le prestazioni dell’artista o dello sportivo sono svolte, nonostante le disposizioni degli articoli 7, 14 e 15.
@@ -713,7 +694,19 @@ salari, agli stipendi e ad altri redditi analoghi provenienti da attività svolt
 artista in uno Stato contraente se la visita in detto Stato contraente è sorretta in modo
 importante da sussidi provenienti da fondi pubblici dell’altro Stato contraente, o di
 una sua suddivisione politica o collettività locale.
-Art. 1823
+
+19
+
+12
+
+Nuovo testo giusta l’art. VII del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
+ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+Art. 1820
+
+0.672.936.712
 
 Pensioni
 
@@ -741,14 +734,10 @@ allo stesso modo e secondo le stesse condizioni e limitazioni dei contributi ver
 un istituto di previdenza riconosciuto fiscalmente nello Stato ospite, purché questi
 contributi non soggiacciano a siffatto trattamento nello Stato d’origine.
 4. Il paragrafo 3 si applica soltanto alle seguenti condizioni:
-
-23
-24
-
 a.
 
 la persona fisica è assoggettata alla legislazione dello Stato ospite secondo
-l’Accordo del 21 giugno 199924 tra la Svizzera, da un lato, e la Comunità
+l’Accordo del 21 giugno 199921 tra la Svizzera, da un lato, e la Comunità
 europea e i suoi Stati membri, dall’altro, sulla libera circolazione; e
 
 b.
@@ -762,17 +751,12 @@ c.
 
 l’istituto di previdenza è equiparato dall’autorità competente dello Stato
 ospite a un istituto di previdenza riconosciuto fiscalmente nello Stato ospite.
-Nuovo testo giusta l’art. VIII del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
-e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-RS 0.142.112.681
-
-13
-
-0.672.936.712
-
-Doppia imposizione
 
 5. Per l’applicazione dei paragrafi 2, 3 e 4:
+
+20
+21
+
 a.
 
 l’espressione «istituto di previdenza» designa un istituto presso cui una persona fisica è affiliata al fine di beneficiare delle prestazioni di previdenza in
@@ -786,7 +770,16 @@ se i contributi di previdenza sono deducibili fiscalmente in questo Stato e i
 contributi del datore di lavoro in questo Stato non sono sommati al reddito
 imponibile della persona.
 
+Nuovo testo giusta l’art. VIII del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
+ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+RS 0.142.112.681
+
+13
+
+0.672.936.712
 Art. 19
+
+Doppia imposizione
 
 Funzioni pubbliche
 
@@ -827,14 +820,7 @@ venire in uno Stato contraente, un residente dell’altro Stato contraente e che
 riceve per sopperire alle spese di mantenimento, di studio o di formazione sono
 imponibili soltanto in detto Stato, a condizione che provengano da fonti situate fuori
 di detto Stato.
-
-14
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
 Art. 21
-
-0.672.936.712
 
 Altri redditi
 
@@ -846,13 +832,19 @@ Stato contraente, sia un’attività industriale o commerciale per mezzo di una 
 organizzazione ivi situata, sia una libera professione mediante una base fissa ivi
 situata, e che il diritto o il bene generatore dei redditi vi siano effettivamente connessi. In tal caso, sono applicabili a seconda dei casi le disposizioni dell’articolo 7 o
 dell’articolo 14.
-3.25 Se, in conseguenza di particolari relazioni esistenti tra il residente di cui al
+14
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+0.672.936.712
+
+3.22 Se, in conseguenza di particolari relazioni esistenti tra il residente di cui al
 paragrafo 1 e un’altra persona o tra di esse e una terza persona, i redditi menzionati
 in questo paragrafo eccedono quelli che sarebbero stati (eventualmente) conseguiti
 senza queste relazioni, il presente articolo si applica soltanto a quest’ultimo ammontare. In tal caso, l’importo eccedente è imponibile conformemente alla legislazione
 di ciascuno Stato contraente e tenuto conto delle altre disposizioni applicabili della
 presente Convenzione.
-4.26 Le disposizioni del presente articolo non sono applicabili ai redditi secondo il
+4.23 Le disposizioni del presente articolo non sono applicabili ai redditi secondo il
 paragrafo 1 pagati in base a un sistema di fruizione abusiva dei benefici o nel quadro
 di un siffatto sistema.
 Art. 22
@@ -870,25 +862,8 @@ fonte svizzera (ad eccezione, quando trattasi di dividendi, dell’imposta dovut
 imposta del Regno Unito che è calcolata sugli utili, reddito o guadagni da
 capitali sui quali è calcolata l’imposta svizzera;
 
-b.27 quando un dividendo è pagato da una società residente della Svizzera a una
+b.24 quando un dividendo è pagato da una società residente della Svizzera a una
 Società residente del Regno Unito che controlla, direttamente o indirettamente, almeno il 10 per cento del capitale o dei diritti di voto della società
-25
-26
-27
-
-Introdotto dall’art. IX lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
-e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Introdotto dall’art. IX lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
-e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-Nuovo testo giusta l’art. X lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-
-15
-
-0.672.936.712
-
-Doppia imposizione
-
 svizzera, nel computo si terrà conto (oltre a ogni imposta svizzera computabile giusta la lettera a) dell’imposta svizzera che la società deve pagare sugli
 utili che servono al pagamento di tale dividendo.
 2. Se un residente della Svizzera riceve dei redditi che, in virtù della legislazione del
@@ -897,7 +872,25 @@ nel Regno Unito, la Svizzera esenta, salvo le disposizioni dei paragrafi 3, 4 e 
 redditi dall’imposta svizzera; tuttavia, questa esenzione non si applica ai guadagni
 trattati al paragrafo 4 dell’articolo 13 che previa giustificazione dell’imposizione di
 questi guadagni nel Regno Unito.
-3.28 Se un residente della Svizzera riceve dividendi che, conformemente alle disposizioni dell’articolo 10 paragrafo 2, sono imponibili nel Regno Unito, la Svizzera
+
+22
+23
+24
+
+Introdotto dall’art. IX lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
+ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Introdotto dall’art. IX lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
+ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Nuovo testo giusta l’art. X lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il
+16 dic. 2008 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+15
+
+0.672.936.712
+
+Doppia imposizione
+
+3.25 Se un residente della Svizzera riceve dividendi che, conformemente alle disposizioni dell’articolo 10 paragrafo 2, sono imponibili nel Regno Unito, la Svizzera
 concede, a richiesta, uno sgravio a detto residente. Questo sgravio consiste:
 a.
 
@@ -933,18 +926,6 @@ Art. 23
 Parità di trattamento
 
 1. I nazionali di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione o obbligo ad essa relativo, diversi o più onerosi di quelli
-
-28
-
-16
-
-Nuovo testo giusta l’art. X lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
-0.672.936.712
-
 cui sono o potrebbero essere assoggettati i nazionali di questo altro Stato che si
 trovano nella medesima situazione.
 2. L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in questo altro Stato meno favorevole dell’imposizione a carico delle imprese di questo altro Stato che svolgono la
@@ -953,7 +934,18 @@ medesima attività.
 nel senso che facciano obbligo ad uno Stato contraente di accordare alle persone
 fisiche che non sono residenti di detto altro Stato le deduzioni personali e gli sgravi
 accordati alle persone fisiche ivi residenti.
-4.29 Fatta salva l’applicazione dell’articolo 9 paragrafo 1, dell’articolo 11 paragrafo 4 o 7, dell’articolo 12 paragrafo 4 o 5 o dell’articolo 21 paragrafo 3 o 4, gli
+25
+
+16
+
+Nuovo testo giusta l’art. X lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il
+16 dic. 2008 ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+0.672.936.712
+
+4.26 Fatta salva l’applicazione dell’articolo 9 paragrafo 1, dell’articolo 11 paragrafo 4 o 7, dell’articolo 12 paragrafo 4 o 5 o dell’articolo 21 paragrafo 3 o 4, gli
 interessi, i canoni e le altre spese pagati da un’impresa di uno Stato contraente a un
 residente dell’altro Stato contraente sono deducibili, ai fini della determinazione
 degli utili imponibili di detta impresa, alle stesse condizioni di quelli pagati a un
@@ -964,80 +956,121 @@ od obbligo ad essa relativo, diversi o più onerosi di quelli cui sono o potrebb
 essere assoggettate le altre imprese analoghe del primo Stato.
 6. Le disposizioni del presente articolo si applicano alle imposte di ogni natura o
 denominazione.
-Art. 24
+Art. 2427
 
 Procedura amichevole
 
-1. Quando una persona ritiene che le misure adottate da uno Stato contraente o da
-ambedue gli Stati contraenti comportano o comporteranno per lei un’imposizione
-non conforme alle disposizioni della presente Convenzione, essa può, indipendentemente dai ricorsi previsti dal diritto interno di detti Stati, sottoporre il proprio caso
-all’autorità competente dello Stato contraente di cui è residente.
+1. Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti
+comportano o comporteranno per lei un’imposizione non conforme alla presente
+Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla
+legislazione nazionale di tali Stati, sottoporre il suo caso all’autorità competente
+dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione paragrafo 1 dell’articolo 23, a quella dello Stato contraente di cui possiede la
+cittadinanza. Il caso deve essere sottoposto entro i tre anni che seguono la prima
+notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
 2. Se il reclamo le appare fondato e se non è in grado di giungere ad una soluzione
 soddisfacente, l’autorità competente fa del suo meglio per regolare il caso per via di
 amichevole composizione con l’autorità competente dell’altro Stato contraente, al
 fine di evitare un’imposizione non conforme alla Convenzione.
-3. Le autorità competenti degli Stati contraenti fanno del loro meglio per risolvere
-per via di amichevole composizione le difficoltà o i dubbi inerenti all’interpretazione
-o all’applicazione della Convenzione. Esse possono altresì consultarsi per adottare
-delle misure tendenti ad evitare degli abusi della Convenzione.
+3. Le autorità competenti degli Stati contraenti si adoperano per risolvere in via
+di amichevole composizione le difficoltà o i dubbi inerenti all’interpretazione o
+all’applicazione della Convenzione. Esse potranno altresì consultarsi al fine di
+eliminare la doppia imposizione nei casi non previsti dalla Convenzione.
 4. Le autorità competenti degli Stati contraenti possono comunicare direttamente tra
 di loro per giungere ad una composizione, quale indicata ai paragrafi precedenti.
-29
+5.28 Se:
+a)
 
-Nuovo testo giusta l’art. XI del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008 e
-in vigore dal 22 dic. 2008 (RS 0.672.936.712.1).
+26
+27
+28
+
+ai sensi del paragrafo 1, una persona ha sottoposto un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da
+entrambi gli Stati contraenti hanno comportato per lei un’imposizione non
+conforme alla presente Convenzione; e
+
+Nuovo testo giusta l’art. XI del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
+ed in vigore dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Nuovo testo giusta l’art. I del Prot. del 7 set. 2009, approvato dall'AF il 18 giu. 2010 ed in
+vigore dal 15 dic. 2010 (RU 2011 53 51; FF 2010 239).
+Vedi anche l'art. IV n. 2 del Prot. alla fine del presente testo.
 
 17
 
 0.672.936.712
-Art. 2530
+b)
 
 Doppia imposizione
 
+le autorità competenti non sono in grado di risolvere il caso in via di amichevole composizione ai sensi del paragrafo 2 entro tre anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente,
+
+le controversie irrisolte di questo caso devono essere sottoposte a un arbitrato se la
+persona lo richiede. Queste controversie irrisolte non possono tuttavia essere sottoposte a una procedura d’arbitrato se una decisione giurisdizionale è già stata emessa
+da uno dei due Stati. A meno che una persona direttamente interessata da questo
+caso rifiuti l’accordo amichevole che dà attuazione al lodo arbitrale, tale lodo è
+vincolante per entrambi gli Stati contraenti ed è da attuare indipendentemente dai
+termini previsti dalle legislazioni nazionali degli Stati contraenti. Le autorità competenti degli Stati contraenti disciplinano, di comune intesa, le modalità di applicazione di questo paragrafo.
+Art. 2529
+
 Scambio di informazioni
 
-1. In relazione alle imposte oggetto della presente Convenzione, le autorità competenti degli Stati contraenti si scambiano su richiesta le informazioni che sono verosimilmente rilevanti per:
-a.
+1. Le autorità competenti degli Stati contraenti si scambiano le informazioni che
+sono verosimilmente pertinenti per l’applicazione delle disposizioni della presente
+Convenzione oppure per l’applicazione o l’esecuzione del diritto interno in materia
+d’imposte di ogni natura e denominazione riscosse per conto degli Stati contraenti,
+delle loro suddivisioni politiche o dei loro enti locali nella misura in cui l’imposizione prevista non è contraria alla Convenzione. Lo scambio di informazioni non è
+limitato dagli articoli 1 e 2.
+2. Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono
+tenute segrete allo stesso modo di quelle ottenute in applicazione del diritto interno
+di detto Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali
+e le autorità amministrative) che si occupano dell’accertamento o della riscossione
+delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale
+oppure della decisione di ricorrere a rimedi giuridici inerenti a queste imposte, o
+della vigilanza. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Esse possono rivelare le informazioni nell’ambito di una
+procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può utilizzare le informazioni ricevute ad altri
+fini, se tali informazioni possono essere impiegate per tali altri fini secondo la legislazione di entrambi gli Stati e se le autorità competenti dello Stato richiesto ne
+hanno approvato l’impiego.
+3. I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
+uno Stato contraente:
 
-l’applicazione delle disposizioni della presente Convenzione;
+29
 
-b.
+18
 
-l’amministrazione o l’applicazione del diritto interno di ogni Stato contraente in caso di società holding;
+a)
 
-c.
+di eseguire misure amministrative in deroga alla sua legislazione e alla sua
+prassi amministrativa o a quelle dell’altro Stato contraente;
 
-l’amministrazione o l’applicazione del diritto interno di ogni Stato contraente in caso di frode fiscale o violazioni analoghe.
+b)
 
-2. Tutte le informazioni ottenute da uno Stato contraente in base al paragrafo 1
-devono essere tenute segrete come pure le informazioni ottenute secondo il diritto
-interno di questo Stato e rese accessibili soltanto alle persone o autorità (compresi i
-tribunali e gli organi amministrativi) che si occupano della tassazione, della riscossione, della messa in esecuzione o del perseguimento penale oppure della decisione
-sui ricorsi relativi alle imposte oggetto della presente Convenzione o della vigilanza
-di tali persone o autorità. Queste persone o autorità possono utilizzare le informazioni unicamente per questi scopi. Possono rivelarle nell’ambito di una procedura
-giudiziaria pubblica o in una decisione giudiziaria.
-3. Le disposizioni dei paragrafi 1 e 2 non possono in nessun caso essere interpretate
-nel senso di imporre a uno degli Stati contraenti l’obbligo di:
-a.
+di fornire informazioni che non potrebbero essere ottenute in virtù della sua
+legislazione o nell’ambito della sua prassi amministrativa normale o di quelle dell’altro Stato contraente;
 
-adottare misure amministrative in deroga alla propria legislazione o alla propria prassi amministrativa o a quelle dell’altro Stato contraente;
+Nuovo testo giusta l’art. II del Prot. del 7 set. 2009, approvato dall'AF il 18 giu. 2010 ed
+in vigore dal 15 dic. 2010 (RU 2011 53 51; FF 2010 239).
 
-b.
+Imposte sul reddito. Conv. del 1977 il Regno Unito
 
-fornire informazioni che non possono essere ottenute in base alla propria
-legislazione o secondo la propria procedura amministrativa ordinaria o in base a quelle dell’altro Stato contraente;
+c)
 
-c.
+0.672.936.712
 
-fornire informazioni suscettibili di rivelare segreti commerciali, industriali,
-artigianali o professionali o informazioni la cui comunicazione sarebbe contraria all’ordine pubblico.
+di fornire informazioni che potrebbero rivelare segreti commerciali o d’affari, industriali o professionali oppure metodi commerciali o informazioni la
+cui comunicazione sarebbe contraria all’ordine pubblico.
 
-4. Quando uno Stato contraente chiede informazioni conformemente al presente
-articolo, l’altro Stato contraente fornisce le informazioni richieste anche nel caso in
-cui non sono utili ai propri fini fiscali.
-5. In caso di frode fiscale o violazioni analoghe, il segreto bancario e altri segreti
-professionali non ostano alla trasmissione di informazioni alle autorità competenti
-dello Stato richiedente.
+4. Qualora, ai sensi del presente articolo, uno Stato contraente chieda informazioni,
+l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le
+informazioni richieste, anche qualora queste informazioni non gli siano utili a fini
+fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto che
+queste ultime non presentano per lui alcun interesse per la sua legislazione fiscale
+nazionale.
+5. In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel
+senso che permettono a uno Stato contraente di rifiutare la notifica di informazioni
+unicamente perché queste sono detenute da una banca, un altro istituto finanziario,
+un mandatario o una persona operante come agente o fiduciario oppure perché dette
+informazioni si rifanno ai diritti di proprietà di una persona. Nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto interno, le autorità fiscali
+dello Stato richiesto sono autorizzate a divulgare le informazioni menzionate in
+questo paragrafo.
 Art. 26
 
 Agenti diplomatici e funzionari consolari
@@ -1045,18 +1078,6 @@ Agenti diplomatici e funzionari consolari
 1. Le disposizioni della presente Convenzione non pregiudicano i privilegi fiscali di
 cui godono gli agenti diplomatici ed i funzionari consolari in virtù delle regole
 generali del diritto internazionale o di accordi particolari.
-30
-
-18
-
-Nuovo testo giusta l’art. XII del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic. 2008
-e in vigore dal 22 dic. 2008 (RS 0.672.936.712.1). Vedi anche lo Scambio di note del 26
-giu. 2007 (RS 0.672.936.712.1).
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
-0.672.936.712
-
 2. Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro di
 una missione diplomatica, di un posto consolare o di una delegazione permanente di
 uno Stato contraente che è situata nell’altro Stato contraente o in uno Stato terzo,
@@ -1083,6 +1104,13 @@ Disposizioni diverse
 
 1. Qualora, in virtù delle disposizioni della presente Convenzione, uno sgravio
 dell’imposta svizzera è consentito su di un reddito proveniente dalla Svizzera, e che,
+
+19
+
+0.672.936.712
+
+Doppia imposizione
+
 secondo la legislazione in vigore nel Regno Unito, una persona fisica è assoggettata
 all’imposta su detto reddito solo per la parte trasferita o riscossa nel Regno Unito e
 non per l’ammontare complessivo, lo sgravio da concedersi in Svizzera giusta la
@@ -1107,12 +1135,6 @@ i soggetti britannici che non risiedono nel Regno Unito.
 5. Salvo le disposizioni del paragrafo 6, le persone fisiche, che sono residenti dei
 Regno Unito hanno diritto, per quanto riguarda l’applicazione dell’imposta svizzera,
 ai medesimi alleviamenti personali, agli sgravi e alle riduzioni di cui godono i cittadini svizzeri che risiedono nel Regno Unito.
-19
-
-0.672.936.712
-
-Doppia imposizione
-
 6. Nessuna disposizione della Convenzione conferisce ad una persona fisica che è
 residente dì uno Stato contraente e i cui redditi provenienti dall’altro Stato contraente sono costituiti unicamente da dividendi, interessi o canoni (o da più di detti diritti), il diritto di pretendere gli alleviamenti personali, gli sgravi e le riduzioni menzionati ai paragrafi 4 e 5 ai fini dell’applicazione delle imposte in detto altro Stato.
 7. Qualora la Convenzione preveda la concessione di alleviamenti fiscali per un
@@ -1122,11 +1144,18 @@ fatta all’aliquota intera. Qualora l’imposta alla fonte sia stata dedotta da
 i provvedimenti necessari ai fini di un rimborso adeguato, se il beneficiario del
 reddito prova in modo soddisfacente, entro i termini stabiliti in detto Stato, di avere
 diritto a detti sgravi.
-8. Nello stabilire quali sgravi ...31 possono essere concessi in virtù dell’articolo 10 e
+
+20
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+0.672.936.712
+
+8. Nello stabilire quali sgravi ...30 possono essere concessi in virtù dell’articolo 10 e
 dei paragrafi 4 e 5 del presente articolo, i redditi di una società di persone sono
 considerati redditi dei suoi diversi membri.
-9. ... 32
-Art. 2833
+9. ... 31
+Art. 28
 
 Entrata in vigore
 
@@ -1152,31 +1181,31 @@ per gli anni fiscali che s’iniziano il 1° gennaio 1978 o dopo questa data.
 3. Nonostante le disposizioni del paragrafo 2, la Convenzione sarà applicabile ai
 dividendi pagati il 6 aprile 1975 o dopo questa data ed ai quali si applica il paragrafo
 3 dell’articolo 10.
-
-31
-32
-33
-
-20
-
-Espressione abrogata dall’art. XIII lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il
-16 dic. 2008 e con effetto dal 22 dic. 2008 (RS 0.672.936.712.1).
-Abrogato dall’art. XIII lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
-2008 e con effetto dal 22 dic. 2008 (RS 0.672.936.712.1).
-Vedi anche l’art. XIV del Prot. del 26 giu. 2007 (RS 0.672.936.712.1).
-
-Imposte sul reddito. Conv. del 1977 con la Gran Bretagna
-
-0.672.936.712
-
 4. Salvo le disposizioni del paragrafo 5, la Convenzione tra la Confederazione
 Svizzera e il Regno Unito della Gran Bretagna e dell’Irlanda del Nord intesa a
 evitare i casi di doppia imposizione in materia d’imposte sul reddito, firmata a
-Londra il 30 settembre 195434, modificata dal Protocollo firmato a Londra il
+Londra il 30 settembre 195432, modificata dal Protocollo firmato a Londra il
 14 giugno 1966 e dal Protocollo addizionale firmato a Londra il 2 agosto 1974 (qui
 di seguito indicata quale «Convenzione del 1954»), è abrogata alla data d’entrata in
 vigore della presente Convenzione e cesserà dì produrre i suoi effetti per le imposte
 cui si applica la presente Convenzione conformemente alle disposizioni del paragrafo 2.
+
+30
+31
+32
+
+Espr. abrogata dall’art. XIII lett. A. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
+2008 e con effetto dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+Abrogato dall’art. XIII lett. B. del Prot. del 26 giu. 2007, approvato dall’AF il 16 dic.
+2008 e con effetto dal 22 dic. 2008 (RU 2009 843 841; FF 2008 6707).
+RS 0.672.936.711
+
+21
+
+0.672.936.712
+
+Doppia imposizione
+
 5. Le disposizioni della Convenzione del 1954 che procurerebbero uno sgravio
 d’imposta più importante continuano ad essere applicabili:
 a.
@@ -1189,7 +1218,7 @@ in Svizzera, per gli anni fiscali che s’iniziano, in ogni caso, prima del 1° 
 
 6. La presente Convenzione non produce alcun effetto sugli accordi in vigore che
 estendono la Convenzione del 1954 conformemente al suo articolo XXI.
-7. La Convenzione del 17 ottobre 193135 tra il Consiglio federale svizzero ed il
+7. La Convenzione del 17 ottobre 193133 tra il Consiglio federale svizzero ed il
 Governo del Regno Unito allo scopo di esentare reciprocamente da imposizione i
 redditi o i benefici realizzati da agenzie è abrogata alla data di entrata in vigore della
 presente Convenzione.
@@ -1201,10 +1230,6 @@ Denunzia
 per via diplomatica con un preavviso minimo di sei mesi prima della fine di ogni
 anno civile posteriore all’anno 1983. In tal caso, la Convenzione cesserà di essere
 applicabile:
-
-34
-35
-
 a.
 
 nel Regno Unito:
@@ -1221,17 +1246,19 @@ in Svizzera:
 per gli anni fiscali che s’iniziano il 1° gennaio dell’anno civile successivo a
 quello della denunzia, o dopo questa data.
 
-RS 0.672.936.711
-[CS 12 616]
+2. La denunzia della presente Convenzione non potrà avere per effetto di ripristinare
+i trattati o accordi abrogati dalla presente Convenzione o da trattati conclusi precedentemente dagli Stati contraenti.
 
-21
+33
+
+22
+
+[CS 12 616]
 
 0.672.936.712
 
-Doppia imposizione
+Imposte sul reddito. Conv. del 1977 il Regno Unito
 
-2. La denunzia della presente Convenzione non potrà avere per effetto di ripristinare
-i trattati o accordi abrogati dalla presente Convenzione o da trattati conclusi precedentemente dagli Stati contraenti.
 In fede di che, i sottoscritti, debitamente autorizzati dai loro Governi rispettivi,
 hanno firmato la presente Convenzione.
 Fatto a Londra, l’8 dicembre 1977, in due esemplari in lingua francese ed inglese, i
@@ -1248,4 +1275,139 @@ Thalmann
 
 Judd
 
-22
+23
+
+0.672.936.712
+
+Doppia imposizione
+
+Protocollo addizionale34
+
+All’atto della firma del Protocollo che modifica la Convenzione tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell’Irlanda del Nord per
+evitare le doppie imposizioni in materia di imposte sul reddito firmata a Londra
+l’8 dicembre 1977, nella versione conforme ai protocolli firmati a Londra il 5 marzo
+1981, a Berna il 17 dicembre 1993 e a Londra il 26 giugno 2007, i sottoscritti debitamente autorizzati hanno convenuto le seguenti disposizioni che sono parte integrante della Convenzione:
+1. Ad articolo 4 paragrafo 1 (Residenza)
+Resta inteso e confermato che l’espressione «residente di uno Stato contraente»
+include:
+a)
+
+gli istituti di previdenza di questo Stato; e
+
+b)
+
+le organizzazioni che perseguono esclusivamente scopi religiosi, d’interesse
+pubblico, scientifico, culturale o educativo (o diversi di questi scopi) e che
+hanno, conformemente al diritto applicabile, la loro sede fiscale in questo
+Stato, anche se i loro redditi o utili sono in tutto o in parte esonerati secondo
+il diritto interno di questo Stato.
+
+2. Ad articolo 10 paragrafo 2 lettera a) ii) (Dividendi)
+Resta inteso e confermato che l’espressione «istituto di previdenza» comprende i
+piani, i sistemi, i fondi, i trust e gli altri regimi di uno Stato contraente che:
+a)
+
+sono esonerati dall’imposta sul reddito in questo Stato; e
+
+b)
+
+servono essenzialmente ad amministrare e a pagare pensioni o a realizzare
+redditi per uno o più regimi di questo tipo.
+
+3. Ad articolo 15 (Professioni dipendenti)
+Resta inteso che l’articolo 15 si applica ai redditi da opzioni di acquisto fondate su
+un rapporto di lavoro e a prescindere dal momento in cui questi redditi sono tassati.
+4. Ad articolo 25 (Scambio di informazioni)
+
+34
+
+24
+
+a)
+
+Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dal sua procedura fiscale interna prima di richiedere informazioni.
+
+b)
+
+Resta inteso che l’espressione «verosimilmente pertinenti» mira a uno scambio di informazioni fiscali il più ampio possibile senza che sia consentita la
+ricerca generalizzata e indiscriminata di informazioni («fishing expedition»)
+
+Introdotto dall'art. III del Prot. del 7 set. 2009, approvato dall'AF il 18 giu. 2010 ed in
+vigore dal 15 dic. 2010 (RU 2011 53 51; FF 2010 239).
+
+0.672.936.712
+
+Imposte sul reddito. Conv. del 1977 il Regno Unito
+
+o la richiesta di informazioni probabilmente poco pertinenti per risolvere
+affari fiscali di un determinato contribuente.
+c)
+
+Resta inteso che nella richiesta di assistenza amministrativa ai sensi dell’articolo 25 della Convenzione la competente autorità fiscale dello Stato richiedente fornisce le seguenti informazioni alla competente autorità fiscale dello
+Stato richiesto:
+i) il nome e l’indirizzo della persona o delle persone oggetto del controllo
+o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti
+l’identificazione di tali persone (data di nascita, stato civile o codice
+fiscale);
+ii) il periodo oggetto della domanda;
+iii) una descrizione delle informazioni ricercate, inclusa la loro natura e la
+forma in cui lo Stato richiedente desidera ricevere le informazioni dallo
+Stato richiesto;
+iv) lo scopo fiscale per cui le informazioni sono state richieste;
+v) il nome e l’indirizzo della persona per cui vi è motivo di ritenere che sia
+in possesso delle informazioni richieste.
+
+d)
+
+Resta inoltre inteso che, sulla base dell’articolo 25 della Convenzione, gli
+Stati contraenti non sono tenuti a procedere a uno scambio di informazioni
+spontaneo o automatico.
+
+e)
+
+Resta inteso che, prima della trasmissione delle informazioni allo Stato
+richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
+richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al
+contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
+
+In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai loro Governi,
+hanno firmato il presente Protocollo e vi hanno apposto i loro sigilli.
+Fatto a Londra, il 7 settembre 2009, in due esemplari in lingua inglese e francese,
+tutti i testi facenti egualmente fede.
+
+Per il
+Consiglio federale svizzero:
+
+Per il
+Governo del Regno Unito della
+Gran Bretagna e dell’Irlanda del Nord:
+
+Alexis Lautenberg
+
+Stephen Timms
+
+25
+
+0.672.936.712
+
+Doppia imposizione
+
+Art. IV n. 2 del Protocollo del 7 settembre 200935
+2. Il presente Protocollo entra in vigore al momento in cui perverrà l’ultima delle
+relative notificazioni e si applica:
+
+35
+
+26
+
+a)
+
+per quanto riguarda il paragrafo 5 dell’articolo 24 della Convenzione, tre
+anni dopo questa data;
+
+b)
+
+per quanto concerne tutte le altre disposizioni, per gli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore
+del presente Protocollo, o dopo tale data.
+
+RU 2011 53 51; FF 2010 239
