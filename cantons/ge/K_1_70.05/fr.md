@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.05"
 title: "Règlement d’application de l’ordonnance fédérale relative à l’étude de l’impact sur l’environnement"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177606/fr"
+version: "2010-12-16"
+source: "https://www.lexfind.ch/tolv/177607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31618"
 format: "pdf"
 ---
@@ -193,32 +193,30 @@ approbation (art. 7, loi sur les routes)
 concernant l’utilisation du produit des droits d’entrée
 sur les carburants)
 
-DCTI, office du génie civil (4)
-(1re étape), office des
+DCTI, office du génie
+civil (4) (1 re étape),
 
 11.3 Autres route à grand débit et autres routes principales
 
-DCTI, office du génie civil (4)
-(1re étape), office des
+DCTI, office du génie
+civil (4) (1 re étape),
 
 Procédure en deux étapes : plan d’aménagement routier (art. 8, loi sur les routes), puis
 approbation (art. 7, loi sur les routes)
 
+DCTI, office des
 autorisations de
 construire(4) (2 e étape)
 
+DCTI, office des
 autorisations de
 construire(4) (2 e étape)
 
-11.4 Parcs de stationnement (terrain ou bâtiment) pour plus Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones
+11.4 Parcs de stationnement (terrain ou bâtiment) pour plus Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones Conseil d'Etat, DCTI(5),
 de 300 voitures.
-de développement, art. 3, loi sur l’extension des voies de communications) puis
-autorisation de construire, soit demande préalable puis demande définitive en autorisation
-de construire (art. 5 et 3 LCI)
-
-Conseil d'Etat, DCTI(5),
-direction générale de
-l’aménagement du
+de développement, art. 3, loi sur l’extension des voies de communications) puis autorisation direction générale de
+de construire, soit demande préalable puis demande définitive en autorisation de construire l’aménagement du
+(art. 5 et 3 LCI)
 territoire (4) (1 re étape),
 DCTI, office des
 autorisations de
@@ -227,7 +225,6 @@ DCTI, office des
 autorisations de
 construire(4) (1 re et 2 e
 étapes)
-
 12
 
 Trafic ferroviaire
@@ -354,55 +351,61 @@ Procédure décisive
 
 Autorité compétente
 
-21.1 Installations destinées à la production d’énergie nucléaire et Fédérale
+21.1 Installations destinées à la production d’énergie nucléaire et
 installations destinées à la production de combustibles
 
-Contact avec l’autorité fédérale : Conseil d’Etat
+Fédérale
 
-21.2 * Installations thermiques destinées à la production
-d’énergie, d’une puissance supérieure à 100 MWth
+Contact avec l’autorité fédérale :
+Conseil d’Etat
+
+21.2 * Installations thermiques destinées à la production d’énergie, d’une
+puissance supérieure à 100 MWth
 
 Autorisation de construire
 
-DCTI, office des autorisations de construire (4)
+DCTI, office des autorisations de
+construire(4)
 
-21.3 * Centrales à accumulation et centrales au fil de l’eau ainsi
-que centrales à pompage-turbinage d’une puissance à 3
-MW
+21.3 * Centrales à accumulation et centrales au fil de l’eau ainsi que
+centrales à pompage-turbinage d’une puissance à 3 MW
 
-Procédure en deux étapes : concession (art. 31, loi sur les
-Conseil d'Etat, DIM(5), direction générale de l'eau (4),
-eaux, art. 16, loi sur le domaine public), puis autorisation de
-puis DCTI, office des autorisations de construire(4)
-construire
-(2e étape)
+Procédure en deux étapes : concession (art. 31, loi sur les eaux, art.
+16, loi sur le domaine public), puis autorisation de construire
 
-21.4 Installation géothermique (y compris celles qui exploitent la Permission (art. 46, loi sur les eaux)
-chaleur des eaux souterraines) d’une puissance supérieure
-à 5 MW
+Conseil d'Etat, DIM(5), direction
+générale de l'eau(4) (1 re étape),
+DCTI, office des autorisations de
+construire(4) (2 e étape)
+
+21.4 Installation géothermique (y compris celles qui exploitent la chaleur
+des eaux souterraines) d’une puissance supérieure à 5 MW
+
+Permission (art. 46, loi sur les eaux)
 
 Conseil d’Etat
 
-21.5 Usine à gaz, cokeries, installations de liquéfaction du
-charbon
+21.5 Usine à gaz, cokeries, installations de liquéfaction du charbon
 
 Autorisation de construire
 
-DCTI, office des autorisations de construire (4)
+DCTI, office des autorisations de
+construire(4)
 
 21.6 * Raffineries de pétrole
 
 Autorisation de construire
 
-DCTI, office des autorisations de construire (4)
+DCTI, office des autorisations de
+construire(4)
 
-21.7 Installations destinées à l’extraction de pétrole, du gaz
-naturel ou du charbon
+21.7 Installations destinées à l’extraction de pétrole, du gaz naturel ou du
+charbon
 
 Concession (art. 3, loi sur les mines)
 
-Conseil d’Etat, DSPE(5), service de géologie, sols et
-déchets(3)
+Conseil d’Etat, DSPE(5), service
+de géologie, sols et déchets (3)
 
 22
 
@@ -924,14 +927,11 @@ DCTI, office des
 autorisations de
 construire(4)
 
-80.8 Entreprises dans lesquelles une activité impliquant des organismes génétiquement modifiés Approbation des plans (art. 3, loi d’application de la loi fédérale DSE, office
-ou pathogènes des classes 3 ou 4 au sens de l’ordonnance fédérale du 25 août 1999 sur
-sur le travail)
-cantonal de
-l’utilisation confinées doit être réalisée
-l’inspection et des
-relations du
-travail (2)
+80.8 Entreprises dans lesquelles une activité impliquant des organismes génétiquement modifiés Approbation du dossier d'aménagement (art. 8 à 10, règlement DSPE, service de
+ou pathogènes des classes 3 ou 4 au sens de l'ordonnance sur l'utilisation des organismes sur la protection de l'environnement des entreprises)
+l'environnement
+en milieu confiné, du 25 août 1999, doit être réalisée
+des entreprises(6)
 
 RSG
 
@@ -956,6 +956,7 @@ Entrée en vigueur
 16.01.2008
 11.11.2008
 18.05.2010
+07.12.2010
 
 —
 01.01.2002
@@ -964,6 +965,7 @@ Entrée en vigueur
 01.01.2008
 11.11.2008
 18.05.2010
+16.12.2010
 
 Modifications et commentaires :
 a. approbation par le Conseil fédéral
@@ -973,3 +975,4 @@ b. ad 1/c, 3 : (entrée en vigueur différée)
 3. n.t. : annexe : chiffres 21.7, 40.3, 40.4, 40.5, 40.6, 40.7, 40.8, 80.3
 4. n.t. : rectification selon 7C/1, B 2 05 (9/1, annexe)
 5. n.t. : rectification selon 7C/1, B 2 05 (annexe)
+6. n.t. : annexe : chiffre 80.8
