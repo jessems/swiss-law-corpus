@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/173460/fr"
+version: "2010-12-16"
+source: "https://www.lexfind.ch/tolv/173462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ b) d'une commission de la protection de la population composée :
 5° du commandant du service d'incendie et de secours de la Ville de Genève (ci-après : service d'incendie et de secours),
 6° du commandant du service de sécurité de l'aéroport,
 7° du chef de la brigade sanitaire cantonale,
-8° du directeur du service d'intervention environnementale (5),
+8° du directeur du service de l'environnement des entreprises, (10)
 9° d'un représentant de l'Association des communes genevoises,
 10° d'un officier de liaison de la Région territoriale 1.
 Le président de la commission de la protection de la population peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent règlement. (2)
@@ -185,9 +185,9 @@ Art. 20 Cellule nucléaire-radiologique-biologique-chimique (4)
 1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
 
 lutter et se protéger contre une contamination radiologique-biologique-chimique.(4)
-2 Le responsable de cette cellule est le directeur du service d'intervention environnementale ou son remplaçant. (4)
-3 Les membres de cette cellule sont recrutés, notamment, parmi le personnel des départements chargés de la protection de l'environnement, de la santé, de l'office cantonal de
-l'inspection des relations du travail, de l'enseignement universitaire, des Services industriels de Genève et des Hôpitaux universitaires de Genève.(2)
+2 Le responsable de cette cellule est le directeur du service de l'environnement des entreprises ou son remplaçant. (10)
+3 Les membres de cette cellule sont recrutés, notamment, parmi le personnel des départements chargés de la protection de l'environnement, de la santé, de l'enseignement
+universitaire, des Services industriels de Genève et des Hôpitaux universitaires de Genève.(10)
 Art. 21 Cellule transports
 1 Elle est chargée d’analyser la situation du point de vue des transports et de mettre les moyens à disposition.
 2 Le responsable de cette cellule est le directeur général de l’entreprise des Transports publics genevois ou son remplaçant.
@@ -271,10 +271,11 @@ La commission exécutive, sous le contrôle de la délégation, est chargée de 
 
 Chapitre IV Dispositions finales et transitoires
 Art. 37 Clause abrogatoire
-1 Le règlement concernant l’intervention, les secours et l’information lors de sinistre, du 13 avril 1988, est abrogé.
-2 Le règlement concernant la protection atomique et chimique coordonnée, du 5 mai 1982, est abrogé.
-3 Le règlement relatif à l’état-major cantonal de crise, du 11 août 1993, est abrogé.
-4 Le règlement d’application de la loi sur le service sanitaire coordonné, du 30 septembre 1981, est abrogé.
+Sont abrogés :
+a) le règlement concernant l’intervention, les secours et l’information lors de sinistre, du 13 avril 1988;
+b) le règlement concernant la protection atomique et chimique coordonnée, du 5 mai 1982;
+c) le règlement relatif à l’état-major cantonal de crise, du 11 août 1993;
+d) le règlement d’application de la loi sur le service sanitaire coordonné, du 30 septembre 1981.
 Art. 37A(3) Tâches de la commission
 Jusqu'à l'entrée en vigueur de la loi d’application des dispositions fédérales en matière de protection de la population, actuellement en projet devant le Grand Conseil, les tâches de la
 commission de la protection de la population sont notamment les suivantes :
@@ -313,6 +314,7 @@ Entrée en vigueur
 26.08.2009
 18.05.2010
 31.08.2010
+07.12.2010
 
 07.06.2007
 04.09.2008
@@ -321,6 +323,7 @@ Entrée en vigueur
 03.09.2009
 18.05.2010
 31.08.2010
+16.12.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -334,3 +337,4 @@ a. : 32, 35
 7. n.t. : 19/1a; a. : 19/1b (d. : 19/1c >> 19/1b)
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1a 1°, 2/1a 2°, 2/1a 3°, 34/3)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/3, 14/1, 17/3, 19/2, 29/4)
+10. n.t. : 2/1b 8°, 20/2, 20/3
