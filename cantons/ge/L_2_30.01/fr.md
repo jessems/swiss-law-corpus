@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/178029/fr"
+version: "2010-12-16"
+source: "https://www.lexfind.ch/tolv/178030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -252,9 +252,9 @@ permettre une valorisation maximale des rejets de chaleur et à limiter au maxim
 9 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
 technique. En cas de dérogation, les installations sont néanmoins équipées d'un dispositif permettant la valorisation ultérieure des rejets de chaleur sur place ou par des preneurs de
 chaleur de l'environnement bâti à proximité desdites installations, sous réserve de l'application du principe de proportionnalité.
-10 Sont réservées notamment les dispositions de l'ordonnance sur la réduction des risques liés à l’utilisation de substances, de préparations et d’objets particulièrement dangereux, du
-18 mai 2005, celles de la loi sur l'inspection et les relations du travail, du 12 mars 2004, celles du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003, et celles
-du règlement sur la protection de l'air, du 19 juin 2002.
+10 Sont réservées notamment les dispositions de l'ordonnance sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux, du
+18 mai 2005, celles du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003, celles du règlement sur la protection de l'air, du 19 juin 2002, et celles du
+règlement sur la protection de l'environnement des entreprises, du 7 décembre 2010. (20)
 11 Le propriétaire d'une installation de climatisation non soumise à autorisation remet au département au minimum 30 jours avant le début des travaux une déclaration telle que prévue
 par l'article 22B, alinéa 5, de la loi.
 Art. 12K(19) Prescriptions en matière de contrôle des consommations d'énergie
@@ -273,7 +273,6 @@ ledit standard. Il est remis au département par le requérant en autorisation d
 Dépassement des indices
 
 6 Lorsque le département constate que la moyenne des 3 dernières années de l'indice de dépense de chaleur pour le chauffage et l'eau chaude d'un bâtiment neuf ou d'un bâtiment
-
 ayant fait l'objet d'une extension dépasse de 50% l'indice de dépense de chaleur admissible au sens du présent article, il peut ordonner que le bâtiment fasse l'objet d'un audit de
 conformité aux prescriptions énergétiques et d'optimisation. Sur la base de l'audit, le département peut ordonner la réalisation dans un délai de 2 ans de toutes les mesures
 d'optimisation de la gestion énergétique du bâtiment concerné identifiées par l'audit et rentables, individuellement ou conjointement, en 3 ans.
@@ -373,7 +372,6 @@ régissent les contrats à la performance.
 Directive d’application
 
 16 Le service édicte une directive d'application relative au régime applicable aux grands consommateurs.
-
 Art. 12P (19) Exceptions aux prescriptions relatives aux capteurs solaires thermiques
 Toitures neuves
 
@@ -466,8 +464,8 @@ f) 1 représentant des Services industriels de Genève. (19)
 Art. 13B(19) Bâtiments d'importance
 1 Sont d’importance les bâtiments dont la surface de référence énergétique est supérieure à :
 a) 3 000 m 2 pour les bâtiments destinés au logement;
-b) 2 000 m 2 pour les bâtiments destinés à d'autres affectations.
 
+b) 2 000 m 2 pour les bâtiments destinés à d'autres affectations.
 2 Sont également d'importance :
 a) les bâtiments qui font l'objet d'une même requête en autorisation de construire et dont la surface de référence énergétique totale est supérieure au seuil de l'alinéa 1;
 b) les extensions de bâtiments, lorsque la surface de référence énergétique des bâtiments existants et de leurs extensions dépasse le seuil de l'alinéa 1.
@@ -556,9 +554,9 @@ disproportionné.
 6 Lorsqu'une installation productrice de chaleur alimentée en combustibles fossiles est soumise à autorisation, le requérant remet au département un justificatif selon lequel l'installation
 s'intègre dans une vision globale du ou des bâtiments qu'elle alimente et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de manière à limiter
 au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
+
 7 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
 contrôles spécifiques des émanations de fumée, du 24 mars 1982.
-
 Art. 13J (19) Installations productrices de chaleur alimentées en combustibles d'origine renouvelable
 1 La mise en place, le renouvellement ou la transformation d'installations productrices de chaleur alimentées en combustibles d'origine renouvelable est soumise à autorisation délivrée
 par le département, sur préavis du service de protection de l'air :
@@ -586,7 +584,7 @@ préavisée par la commission du standard énergétique, qui tient compte de la 
 commission du standard énergétique examine si la demande est fondée et, si tel est le cas, fixe le montant de la baisse prévisible des charges énergétiques à appliquer dans le cas
 d'espèce.
 4 Le prix moyen du kilojoule par agent énergétique est fixé chaque année par le Conseil d'Etat selon une méthode préavisée par la commission du standard énergétique dans un arrêté
-publié au recueil systématique de la législation genevoise.
+publié au Recueil systématique de la législation genevoise.
 Art. 13L(19) Bonus conjoncturel à l'énergie
 1 Une demande de subvention peut être déposée tant dans le cadre d'une démolition que d'une transformation ou d'une rénovation au sens de la loi sur les démolitions, transformations
 et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi), du 25 janvier 1996 (ci-après : la loi sur les démolitions, transformations et
@@ -650,9 +648,9 @@ Dérogations
 a) des considérations techniques particulières l’exigent;
 b) l’installation des dispositifs de saisie engendre des coûts disproportionnés;
 c) l’installation heurte des objectifs de protection du patrimoine;
+
 d) ou l’immeuble est voué à une démolition ou transformation lourde prochaine.
 Le département tient compte, dans son appréciation, de l’année de construction du bâtiment.
-
 Transformations lourdes
 
 5 Par transformations lourdes au sens de l’article 22G de la loi, on entend celles qui affectent notamment le système de distribution de chauffage.
@@ -753,8 +751,8 @@ pour leur perception.
 Art. 20 Montant de l’aide financière
 1 Le montant de l’aide financière de l’Etat est déterminé en fonction notamment de l’efficacité du projet sur le plan énergétique et de son intérêt sur le plan économique. Il est tenu
 compte également de son utilité pour la collectivité publique.
-2 Le montant de la subvention accordée en application de l’article 16A est déterminé sur la base de directives établies par le département qui tiennent compte notamment de l’efficacité
 
+2 Le montant de la subvention accordée en application de l’article 16A est déterminé sur la base de directives établies par le département qui tiennent compte notamment de l’efficacité
 économique et énergétique de l’installation en accord avec les objectifs de la loi.(8)
 Art. 21(2) Requête
 Généralités
@@ -836,11 +834,13 @@ a) Chauffage électrique
 b) Installation de production d’électricité à partir d’énergie
 fossile
 c) Chauffage d’endroit ouvert
-d) Climatisation
 
 100 F / kW puissance permanente maximale de chauffage
 10 F/ kVA
 200 F
+
+d) Climatisation
+
 10 F /kW frigorifique
 
 e) Concept énergétique, y compris contrôle après réalisation
@@ -894,7 +894,6 @@ Jusqu'à 400
 160 mm
 
 120 mm
-
 λ : conductivité thermique du matériau isolant en W/mK
 
 2. Isolation des canaux d'aération, des tuyaux ainsi que des appareils de ventilation et de climatisation
@@ -926,33 +925,25 @@ si
 
 10 - 15
 
-3/8" - 1/2"
-
-40 mm
+3/8" - 1/2" 40 mm
 
 30 mm
 
 20 - 32
 
-3/4" - 11/4"
-
-50 mm
+3/4" - 11/4" 50 mm
 
 40 mm
 
 40 - 50
 
-11/2" - 2"
-
-60 mm
+11/2" - 2" 60 mm
 
 50 mm
 
 65 - 80
 
-21/2" - 3"
-
-80 mm
+21/2" - 3" 80 mm
 
 60 mm
 
@@ -1009,7 +1000,9 @@ DN 20
 80 100 125 150 175 200
 
 Uc 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
+
 Tableau de correspondance des diamètres en DN et en pouce
+
 DN
 
 20 25 32
@@ -1097,6 +1090,7 @@ a. : 8
 section 4 du chap. IV) section 3 du chap. IV, 13K, 13L, (d. : 14A-14F >> 14B-14G) 14A, section 5 du chap. IV, section 6 du chap. IV, annexe;
 n.t. : 1/1, section 2 du chap. III, 10 (note), 11 (note), 12 (note), section 1 du chap. IV, 13, 13A/1, 13B, 13E, 13F, 13H, section 4 du chap. IV, 14, 14B/2, 16A/2, 18;
 a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1 de la section 4 du chap. IV, 14G, section 5 du chap. IV, 26A
+20. n.t. : 12J/10
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1118,3 +1112,5 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 10.03.2010 01.06.2010
 18.05.2010 18.05.2010
 28.07.2010 05.08.2010
+
+07.12.2010 16.12.2010
