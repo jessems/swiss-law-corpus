@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2010-08-15"
-source: "https://www.lexfind.ch/tolv/19218/de"
+version: "2010-12-16"
+source: "https://www.lexfind.ch/tolv/19220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ II. Anzahl Gesuchsunterlagen . . . . . . . . . . . . . . . . . . . . . . . . . .
 12
 
 1
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -292,7 +292,7 @@ Delegation der Kompetenz zur Bewilligung von Ausnahmen und zu weiteren Entscheid
 26
 
 3
-1. 10. 2010 85
+1. 1. 2011 86
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
@@ -337,7 +337,7 @@ Vom Bau- und Verkehrsdepartement genehmigt am 15. 1. 2009.
 SG 730.110.
 
 5
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -418,14 +418,14 @@ Eine Abnahme wird nur dann vorgenommen, wenn das Bauinspektorat dies im Bauentsc
 (wirksam seit 15. 8. 2010).
 
 7
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
 Hochbauten
 
 2. Bauvorhaben im vereinfachten Bewilligungsverfahren
-§ 12. Im vereinfachten Bewilligungsverfahren werden Vorhaben
+§ 12.4) Im vereinfachten Bewilligungsverfahren werden Vorhaben
 ohne wesentliche Aussenwirkungen, somit insbesondere die folgenden
 Vorhaben geprüft:
 a) Bauten, Anlagen und Veränderungen innerhalb bestehender oder
@@ -436,7 +436,7 @@ vereinzelte Vordächer, Balkone, Nischen, Vor- und Rücksprünge,
 Aussenkamine, Lukarnen, Gauben, Dacheinschnitte und kleine
 technische Dachaufbauten;
 c) Veränderung oder Erstellung einzelner Fenster und Türen in der
-Fassade oder im Dach;
+Fassade;
 d) wärmetechnische Gebäudesanierungen;
 e) Zweckentfremdung einzelner Wohnungen;
 f) freistehende Reklamen bis zu 1 m2 und an Gebäuden angebrachte
@@ -445,12 +445,12 @@ g) offene, nicht gewerbliche Schwimmbäder;
 h) Stützmauern und Einfriedungsmauern über 1,20 m Höhe;
 i) Velounterstände und Kleinbauten in Vorgärten und innerhalb des
 Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit sie nicht gemäss § 14 dieser Bestimmungen bewilligungsfrei
-erstellt werden können;4)
+erstellt werden können;
 k) Aushub und Terrainveränderungen bis 100 m2 und 1,00 m Höhe in
 Bereichen ohne geschützte Bäume.
 
 iv. meldeverfahren (§ 27 BPV)
-§ 13. Für folgende Vorhaben genügt eine Meldung an das Bauinspektorat:
+§ 13.5) Für folgende Vorhaben genügt eine Meldung an das Bauinspektorat:
 a) Beseitigung von Bauten und Anlagen, die nicht Gebäude oder Gebäudeteile sind;
 b) geringfügige bauliche Änderungen im Gebäudeinneren, welche
 nicht zu einer Gefährdung der Brandsicherung führen;
@@ -461,26 +461,29 @@ d) Stützmauern und Einfriedungsmauern bis 1,20 m Höhe, die innerhalb des Bauge
 in Baumschutzgebieten liegen;
 e) Einfriedungen und Zäune innerhalb des Baugebiets, sofern nicht
 mehr als 40 cm hohe Mauern erstellt werden;
-f) Gartenhäuser und Geräteschuppen bis zu einer Grundfläche von
-10 m2 innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;5)
+
 4)
 
+§ 12: lit. c in der Fassung des Beschlusses des Bauinspektorates vom 30. 11. 2010
+(wirksam seit 16. 12. 2010); lit. i in der Fassung des Beschlusses des Bauinspektorates vom 23. 4. 2009 (wirksam seit 1. 5. 2009).
 5)
+§ 13 Abs. 1: lit. f in der Fassung des Beschlusses des Bauinspektorates vom 23. 4.
+2009 (wirksam seit 1. 5. 2009); lit. i eingefügt durch Beschluss des Bauinspektorates vom 30. 11. 2010 (wirksam seit 16. 12. 2010).
 
 8
-
-§ 12 lit. i in der Fassung des Beschlusses des Bauinspektorates vom 23. 4. 2009
-(wirksam seit 1. 5. 2009).
-§ 13 Abs. 1 lit. f in der Fassung des Beschlusses des Bauinspektorates vom 23. 4.
-2009 (wirksam seit 1. 5. 2009).
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
 730.115
 
+f) Gartenhäuser und Geräteschuppen bis zu einer Grundfläche von
+10 m2 innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;
 g) die einmalige Errichtung von Provisorien von weniger als 6 Monaten Dauer innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;
 h) das einmalige Erstellen von freistehenden Reklamen bis zu 1 m2
-und an Gebäuden angebrachten Reklamen bis zu 12 m2 für die maximale Dauer von 6 Monaten.
+und an Gebäuden angebrachten Reklamen bis zu 12 m2 für die maximale Dauer von 6 Monaten;
+i) liegende Dachflächenfenster (max. 10% der entsprechenden
+Dachfläche) in den mit Ziffern bezeichneten Zonen und in der
+Zone für Nutzungen im öffentlichen Interesse.
 2
 Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bauinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen.
 Das Meldeverfahren wird abgeschlossen mit:
@@ -506,12 +509,6 @@ c) Von den IWB auszuführende oder genehmigte Hausinstallationen
 sowie der Einbau von Haushaltapparaten und Inneneinrichtungen
 nicht gewerblicher Art;
 d) Aufzüge und Hebezeuge im Innern von Gebäuden;
-e) Empfangsantennen;
-f) Baubaracken, Bauplatzinstallationen, Baureklametafeln und Reklamen an Baugerüsten für die Dauer der Bauausführung;
-g) nach aussen nicht in Erscheinung tretende Leitungen für Wasser
-und Energie und zur fernmeldetechnischen Übertragung von Information und von Radio- und Fernsehprogrammen;
-h) Beläge, Entwässerungen und Beleuchtungsanlagen von Strassen,
-Wegen und Plätzen;
 
 6)
 
@@ -519,12 +516,18 @@ Wegen und Plätzen;
 23. 4. 2009 (wirksam seit 1. 5. 2009).
 
 9
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
 Hochbauten
 
+e) Empfangsantennen;
+f) Baubaracken, Bauplatzinstallationen, Baureklametafeln und Reklamen an Baugerüsten für die Dauer der Bauausführung;
+g) nach aussen nicht in Erscheinung tretende Leitungen für Wasser
+und Energie und zur fernmeldetechnischen Übertragung von Information und von Radio- und Fernsehprogrammen;
+h) Beläge, Entwässerungen und Beleuchtungsanlagen von Strassen,
+Wegen und Plätzen;
 i) kleinere Einbauten auf Strassen wie Schutzinseln und Verkehrsteiler, die den Strassenverkehr und den Zugang zu angrenzenden
 Liegenschaften nicht wesentlich erschweren;
 k) Trottoirabsenkungen und Trottoirüberfahrten;
@@ -552,18 +555,18 @@ i. bauherrschaft
 2
 Ein Wechsel der Bauherrschaft während des Baubewilligungsverfahrens ist dem Bauinspektorat sofort schriftlich mitzuteilen. Für das Bauinspektorat gilt der Wechsel mit dem Eingang der Mitteilung als erfolgt. Die neue Bauherrschaft tritt in das Verfahren in dem Stadium
 ein, in dem es sich befindet.
-3
-Die Bauherrschaft wird für die Dauer des Baubewilligungsverfahrens bis zum Entscheid von der oder dem im Baubegehrensformular
-genannten Projektverfasserin oder Projektverfasser vertreten. Bei der
-Bauausführung wird die Bauherrschaft durch die verantwortliche
-Fachperson vertreten. Die Bauherrschaft hat einen Wechsel der sie vertretenden Personen dem Bauinspektorat sofort schriftlich mitzuteilen.
-
 10
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
 730.115
 
+3
+
+Die Bauherrschaft wird für die Dauer des Baubewilligungsverfahrens bis zum Entscheid von der oder dem im Baubegehrensformular
+genannten Projektverfasserin oder Projektverfasser vertreten. Bei der
+Bauausführung wird die Bauherrschaft durch die verantwortliche
+Fachperson vertreten. Die Bauherrschaft hat einen Wechsel der sie vertretenden Personen dem Bauinspektorat sofort schriftlich mitzuteilen.
 Für das Bauinspektorat gilt der Wechsel mit dem Eingang der Mitteilung als erfolgt.
 
 ii. projektverfasserin und projektverfasser
@@ -598,9 +601,8 @@ Baubegehrensformular, dass sie mit der Einreichung des Baubegehrens einverstande
 2
 Die Grundeigentümerschaft bleibt auch dann für den Zustand ihrer
 Liegenschaft verantwortlich, wenn sie nicht die Bauherrschaft ist.
-
 11
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -690,7 +692,7 @@ allfällige Zweckänderungen, die Umgebungsgestaltung, Baumfällungen und Neubep
 Beurteilung erforderliche Masse ersichtlich sein.
 
 13
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -776,7 +778,7 @@ Eingabeplänen mit blauer Farbe hervorzuheben.
 2
 
 15
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -865,7 +867,7 @@ Andere Personen haben anhand eines Gesuches ihr Interesse an der
 Akteneinsicht detailliert darzulegen. Über die Gesuche entscheidet
 das Bauinspektorat im Einzelfall.
 17
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -953,7 +955,7 @@ eine Einsprache. Die Einsprachebeantwortung erfolgt nur an die Erstunterzeichner
 (wirksam seit 15. 8. 2010).
 
 19
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -1027,7 +1029,7 @@ b) Absteckungen
 abzuleiten ist.
 
 21
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -1101,7 +1103,7 @@ planen, auszuführen und zu unterhalten. Als fachgerecht gilt dabei, was
 nach dem jeweiligen Stand der Technik möglich ist und aufgrund ausreichender Erfahrungen oder Untersuchungen als geeignet und wirtschaftlich anerkannt wird.
 
 23
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
@@ -1162,7 +1164,7 @@ Abweichung von Vorschriften über die Lüftung
 § 83 Abs. 2 Mehrwertabgabe bis zur Höhe von CHF 50'000.00
 
 25
-1. 10. 2010 85
+1. 1. 2011 86
 
 730.115
 
