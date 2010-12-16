@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101210-fr-pdf-a.pdf"
+version: "2010-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 10 décembre 2010)
+du 16 mai 2007 (Etat le 17 décembre 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -219,16 +219,17 @@ modifié en dernier lieu par le règlement (UE) no 810/2010 de la
 Commission du 15 septembre 2010 portant modification du
 règlement (UE) no 206/2010 établissant des listes des pays
 tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
-certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification vétérinaire, JO L 243 du 16.9.2010, p. 16.
+certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
+vétérinaire, JO L 243 du 16.9.2010, p. 16.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision 2009/830/CE de la
-Commission du 11 novembre 2009 portant modification de
-l’annexe de la décision 2007/453/CE de la Commission en ce
-qui concerne le statut du Chili, de la Colombie et du Japon à
-l’égard de l’ESB, JO L 295 du 12.11.2009, p. 11.
+modifiée en dernier lieu par la décision 2010/749/UE de la
+Commission du 2 décembre 2010 modifiant la décision
+2007/453/CE en ce qui concerne le statut au regard de l’ESB
+de l’Inde, du Pérou, du Panama et de la Corée du Sud, JO L
+318 du 4.12.2010, p. 47.
 Décision 2004/432/CE de la Commission du 29 avril 2004
 concernant l’approbation des plans de surveillance des résidus
 présentés par les pays tiers conformément à la directive
@@ -242,9 +243,9 @@ directive 96/23/CE du Conseil, JO L 147 du 12.6.2010, p. 5.
 
 4
 
-Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
-à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541) et du 6 déc. 2010,
-en vigueur depuis le 10 déc. 2010 (RO 2010 6289).
+Nouvelle teneur selon le ch. I al. 1 de l’O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
+à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 6 déc. 2010
+(RO 2010 6289) et du 15 déc. 2010, en vigueur depuis le 17 déc. 2010 (RO 2010 6397).
 
 Ordonnance sur les contrôles OITE
 
@@ -275,11 +276,11 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision 2009/830/CE de la
-Commission du 11 novembre 2009 portant modification de
-l’annexe de la décision 2007/453/CE de la Commission en ce
-qui concerne le statut du Chili, de la Colombie et du Japon à
-l’égard de l’ESB, JO L 295 du 12.11.2009, p. 11.
+modifiée en dernier lieu par la décision 2010/749/UE de la
+Commission du 2 décembre 2010 modifiant la décision
+2007/453/CE en ce qui concerne le statut au regard de l’ESB
+de l’Inde, du Pérou, du Panama et de la Corée du Sud,
+JO L 318 du 4.12.2010, p. 47.
 Décision 2004/432/CE de la Commission du 29 avril 2004
 concernant l’approbation des plans de surveillance des résidus
 présentés par les pays tiers conformément à la directive
@@ -502,7 +503,7 @@ directive 96/23/CE du Conseil, JO L 147 du 12.6.2010, p. 5.
 
 13. sous-produits animaux
 
-Règlement (CE) no 1774/2002 du Parlement Européen et
+Règlement (CE) no 1774/2002 du Parlement européen et
 du Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine, JO L 273 du 10.10.2002, p. 1;
@@ -515,11 +516,11 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision 2009/830/CE de la
-Commission du 11 novembre 2009 portant modification de
-l’annexe de la décision 2007/453/CE de la Commission en ce
-qui concerne le statut du Chili, de la Colombie et du Japon à
-l’égard de l’ESB, JO L 295 du 12.11.2009, p. 11.
+modifiée en dernier lieu par la décision 2010/749/UE de la
+Commission du 2 décembre 2010 modifiant la décision
+2007/453/CE en ce qui concerne le statut au regard de l’ESB
+de l’Inde, du Pérou, du Panama et de la Corée du Sud,
+JO L 318 du 4.12.2010, p. 47.
 
 14. lait
 
@@ -560,13 +561,13 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 346/2010 de la
-Commission du 15 avril 2010 modifiant le règlement (CE)
-no 1251/2008 en ce qui concerne les exigences applicables à la
-mise sur le marché et à l’importation de lots d’animaux
-d’aquaculture destinés à des États membres ou parties d’États
-membres faisant l’objet de mesures nationales approuvées par
-la décision 2010/221/UE, JO L 104 du 24.04.2010, p. 1.
+modifié en dernier lieu par le règlement (UE) no 1143/2010 de
+la Commission du 7 décembre 2010 modifiant le règlement
+(CE) no 1251/2008 en ce qui concerne la durée de la période
+d’application des dispositions transitoires relatives à certains
+animaux aquatiques ornementaux destinés à des installations
+fermées détenant des espèces d’ornement, JO L 322 du
+8.12.2010, p. 22.
 Décision 2008/946/CE de la Commission du 12 décembre 2008
 portant application de la directive 2006/88/CE du Conseil en ce
 qui concerne les exigences liées à la mise en quarantaine des
@@ -649,8 +650,7 @@ personnes, de la politique de la concurrence, de l’agriculture
 politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
-de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
-p. 1.
+de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006, p. 1.
 
 4. boyaux d’animaux
 
@@ -668,8 +668,7 @@ personnes, de la politique de la concurrence, de l’agriculture
 politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
-de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
-p. 1.
+de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006, p. 1.
 
 10
 
@@ -831,8 +830,7 @@ personnes, de la politique de la concurrence, de l’agriculture
 politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
-de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
-p. 1.
+de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006, p. 1.
 12. sperme d’animaux
 domestiques de l’espèce
 bovine
@@ -1285,7 +1283,7 @@ JO L 151 du 30.4.2004, p. 65, rectifiée au JO 208 du
 
 21. sous-produits animaux
 
-Règlement (CE) no 1774/2002 du Parlement Européen et du
+Règlement (CE) no 1774/2002 du Parlement européen et du
 Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine, JO L 273 du 10.10.2002, p. 1;
@@ -1293,17 +1291,16 @@ modifié en dernier lieu par le règlement (UE) no 790/2010 de la
 Commission du 7 septembre 2010 modifiant les annexes VII, X
 et XI du règlement (CE) no 1774/2002 du Parlement européen
 et du Conseil établissant des règles sanitaires applicables aux
-sous-produits animaux non destinés à la consommation
-humaine, JO L 237 du 8.9.2010, p. 1.
+sous-produits animaux non destinés à la consommation humaine, JO L 237 du 8.9.2010, p. 1.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision 2009/830/CE de la
-Commission du 11 novembre 2009 portant modification de
-l’annexe de la décision 2007/453/CE de la Commission en ce
-qui concerne le statut du Chili, de la Colombie et du Japon à
-l’égard de l’ESB, JO L 295 du 12.11.2009, p. 11.
+modifiée en dernier lieu par la décision 2010/749/UE de la
+Commission du 2 décembre 2010 modifiant la décision
+2007/453/CE en ce qui concerne le statut au regard de l’ESB
+de l’Inde, du Pérou, du Panama et de la Corée du Sud,
+JO L 318 du 4.12.2010, p. 47.
 
 22. poissons, mollusques
 crustacés d’aquaculture et
@@ -1317,13 +1314,13 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 346/2010 de la
-Commission du 15 avril 2010 modifiant le règlement (CE)
-no 1251/2008 en ce qui concerne les exigences applicables à la
-mise sur le marché et à l’importation de lots d’animaux
-d’aquaculture destinés à des États membres ou parties d’États
-membres faisant l’objet de mesures nationales approuvées par
-la décision 2010/221/UE, JO L 104 du 24.4.2010, p. 1.
+modifié en dernier lieu par le règlement (UE) no 1143/2010 de
+la Commission du 7 décembre 2010 modifiant le règlement
+(CE) no 1251/2008 en ce qui concerne la durée de la période
+d’application des dispositions transitoires relatives à certains
+animaux aquatiques ornementaux destinés à des installations
+fermées détenant des espèces d’ornement, JO L 322 du
+8.12.2010, p. 22.
 Décision 2008/946/CE de la Commission du 12 décembre 2008
 portant application de la directive 2006/88/CE du Conseil en ce
 qui concerne les exigences liées à la mise en quarantaine des
@@ -1401,22 +1398,21 @@ desquels les importations de sperme, d’ovules et d’embryons
 des espèces ovine et caprine dans la Communauté sont autorisées, ainsi que les conditions de certification applicables à ces
 importations, version du JO L 206 du 2.8.2008, p. 17.
 
+20
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 26. miel et autres produits
 de l’apiculture
 
 Règlement (CE) no 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à
 certains produits régis par le règlement (CE) no 853/2004 du
-
-20
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 Parlement européen et du Conseil et à l’organisation des
 contrôles officiels prévus par les règlements (CE) no 854/2004
 du Parlement européen et du Conseil et (CE) no 882/2004 du
@@ -1656,8 +1652,7 @@ le ch. I des O de l’OVF du 13 janv. 2009 (RO 2009 161), du 20 juillet 2010 (RO
 (RO 2010 5097).
 Règlement (CE) no 1774/2002 du Parlement européen et du Conseil du 3 oct. 2002
 établissant des règles sanitaires applicables aux sous-produits animaux non destinés à la
-consommation humaine, JO L 273 du 10.10.2002, p. 1, modifié en dernier lieu par le
-règlement (UE) no 595/2010, JO L 173 du 8.7.2010, p. 1.
+consommation humaine, JO L 273 du 10.10.2002, p. 1, modifié en dernier lieu par le règlement (UE) no 595/2010, JO L 173 du 8.7.2010, p. 1.
 
 25
 
@@ -1945,8 +1940,7 @@ Ordonnance sur les contrôles OITE
 
 g.
 
-compléments alimentaires conditionnés pour la vente au consommateur
-final, contenant de petites quantités de produits animaux ou de la glucosamine, de la chondroïtine ou du chitosane;
+compléments alimentaires conditionnés pour la vente au consommateur final, contenant de petites quantités de produits animaux ou de la glucosamine, de la chondroïtine ou du chitosane;
 
 h.
 
@@ -1990,9 +1984,7 @@ Origine
 
 Conditions
 
-a. Lait en poudre pour nourrissons,
-aliments pour nourrissons et denrées
-alimentaires spéciales requises pour
+a. Lait en poudre pour nourrissons, aliments pour nourrissons et denrées alimentaires spéciales requises pour
 des raisons médicales pour l’homme
 et l’animal, à condition:
 1. que ces produits se conservent
@@ -2043,15 +2035,13 @@ c. Denrées alimentaires non mentionnées Croatie, îles Féroé,
 sous les ch. I, II ou III, let. a et b, telles Groenland, Islande
 que œufs et miel
 autres pays tiers
+Croatie, îles Féroé,
 d. Denrées alimentaires mentionnées
-sous le ch. I, let. b. et sous-produits
-animaux destinés à l’alimentation
+sous le ch. I, let. b. et sous-produits ani- Groenland, Islande
+maux destinés à l’alimentation
 des animaux de compagnie
 
 30
-
-Croatie, îles Féroé,
-Groenland, Islande
 
 Conditions
 

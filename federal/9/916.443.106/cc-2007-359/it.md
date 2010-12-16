@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2010-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101210-it-pdf-a.pdf"
+version: "2010-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 10 dicembre 2010)
+del 16 maggio 2007 (Stato 17 dicembre 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -220,10 +220,10 @@ Decisione 2007/453/CE della Commissione, del 29 giugno
 uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
-modificata in ultimo dalla decisione 2009/830/CE della Commissione, dell’11 novembre 2009, recante modifica
-dell’allegato della decisione 2007/453/CE per quanto concerne
-la qualifica sanitaria del Cile, della Colombia e del Giappone
-con riguardo alla BSE, GU L 295 del 12.11.2009, pag. 11.
+modificata in ultimo dalla decisione 2010/749/UE della Comissione, del 2 dicembre 2010, che modifica la decisione
+2007/453/CE per quanto riguarda la qualifica sanitaria relativa
+alla BSE di India, Perú, Panama e Corea del Sud, GU L 318 del
+4.12.2010, pag. 47.
 Decisione 2004/432/CE della Commissione, del 29 aprile
 2004, relativa all’approvazione dei piani di sorveglianza dei
 residui presentati da paesi terzi conformemente alla direttiva
@@ -232,6 +232,22 @@ modificata in ultimo dalla decisione 2010/327/UE della Commissione, dell’11 gi
 decisione 2004/432/CE relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi conformemente alla direttiva 96/23/CE del Consiglio, GU L 147 del
 12.6.2010, pag. 5.
+
+15
+
+4
+
+Nuovo testo giusta il n. I cpv. 1 dell’O del UFV del 9 nov. 2010 (RU 2010 5097).
+Aggiornato dal n. I dell’O del UFV del 25 nov. 2010 (RU 2010 5541), del 6 dic. 2010
+(RU 2010 6289) e del 15 dic. 2010, in vigore dal 17 dic. 2010 (RU 2010 6397).
+
+916.443.106
+
+Ordinanza sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
 
 2. prodotti a base di carne;
 stomaci, vesciche e intestini
@@ -244,23 +260,6 @@ nonché i modelli dei certificati per le importazioni da Paesi
 terzi di prodotti a base di carne e stomaci, vesciche e intestini
 trattati destinati al consumo umano e abroga la decisione
 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
-
-15
-
-4
-
-Nuovo testo giusta il n. I cpv. 1 dell’O del UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dal n. I dell’O del UFV del 25 nov. 2010 (RU 2010 5541) e del 6 dic. 2010,
-in vigore dal 10 dic. 2010 (RU 2010 6289).
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
 modificata in ultimo dal regolamento (UE) n. 925/2010 della
 Commissione, del 15 ottobre 2010, che modifica la decisione
 2007/777/CE e il regolamento (CE) n. 798/2008 relativamente
@@ -272,10 +271,10 @@ Decisione 2007/453/CE della Commissione, del 29 giugno
 uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
-modificata in ultimo dalla decisione 2009/830/CE della Commissione, dell’11 novembre 2009, recante modifica
-dell’allegato della decisione 2007/453/CE per quanto concerne
-la qualifica sanitaria del Cile, della Colombia e del Giappone
-con riguardo alla BSE, GU L 295 del 12.11.2009, pag. 11.
+modificata in ultimo dalla decisione 2010/749/UE della Comissione , del 2 dicembre 2010, che modifica la decisione
+2007/453/CE per quanto riguarda la qualifica sanitaria relativa
+alla BSE di India, Perú, Panama e Corea del Sud, GU L 318 del
+4.12.2010, pag. 47.
 Decisione 2004/432/CE della Commissione, del 29 aprile
 2004, relativa all’approvazione dei piani di sorveglianza dei
 residui presentati da paesi terzi conformemente alla direttiva
@@ -284,6 +283,7 @@ modificata in ultimo dalla decisione 2010/327/UE della Commissione, dell’11 gi
 decisione 2004/432/CE relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi conformemente alla direttiva 96/23/CE del Consiglio, GU L 147 del
 12.6.2010, pag. 5.
+
 3. equidi; sperma, ovuli ed
 embrioni della specie equina
 
@@ -507,10 +507,10 @@ Decisione 2007/453/CE della Commissione, del 29 giugno
 uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
-modificata in ultimo dalla decisione 2009/830/CE della Commissione, dell’11 novembre 2009, recante modifica
-dell’allegato della decisione 2007/453/CE per quanto concerne
-la qualifica sanitaria del Cile, della Colombia e del Giappone
-con riguardo alla BSE, GU L 295 del 12.11.2009, pag. 11.
+modificata in ultimo dalla decisione 2010/749/UE della Comissione, del 2 dicembre 2010, che modifica la decisione
+2007/453/CE per quanto riguarda la qualifica sanitaria relativa
+alla BSE di India, Perú, Panama e Corea del Sud, GU L 318 del
+4.12.2010, pag. 47.
 
 8
 
@@ -539,22 +539,20 @@ decisione 2004/432/CE relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi conformemente alla direttiva 96/23/CE del Consiglio, GU L 147 del
 12.6.2010, pag. 5.
 
-15. pesci, molluschi, crostacei d’acquacoltura e loro
-prodotti nonché animali
+15. pesci, molluschi, crostacei d’acquacoltura, prodotti
+di questi animali e animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE del Consiglio per quanto riguarda le condizioni
+e le certificazioni necessarie per l’immissione sul mercato e
 l’importazione nella Comunità di animali d’acquacoltura e i
 relativi prodotti e che stabilisce un elenco di specie vettrici,
 GU L 337 del 16.12.2008, pag. 41;
-modificato in ultimo dal regolamento (UE) n. 346/2010 della
-Commissione, del 15 aprile 2010, che modifica il regolamento
-(CE) n. 1251/2008 per quanto riguarda le prescrizioni relative
-all’immissione sul mercato e all’importazione di partite di
-animali di acquacoltura destinati agli Stati membri, o parti
-degli stessi, che applicano misure nazionali approvate dalla
-decisione 2010/221/UE, GU L 104 del 24.4.2010, pag. 1.
+modificato in ultimo dal regolamento (UE) n. 1143/2010 della
+Commissione, del 7 dicembre 2010, che modifica il regolamento (CE) n. 1251/2008 per quanto riguarda il periodo di applicazione delle disposizioni transitorie relativamente ad alcuni
+animali acquatici ornamentali destinati a impianti ornamentali
+chiusi, GU L 322 dell’8.12.2010, pag. 22.
 Decisione 2008/946/CE della Commissione, del 12 dicembre
 2008, recante modalità di applicazione della direttiva
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
@@ -563,7 +561,7 @@ della GU L 337 del 16.12.2008, pag. 94.
 Decisione 2004/432/CE della Commissione, del 29 aprile
 2004, relativa all’approvazione dei piani di sorveglianza dei
 residui presentati da paesi terzi conformemente alla direttiva
-96/23/CE del Consiglio, GU L 154 del 30.4.2004, pag. 42;
+96/23/CE del Consiglio, GU L 154 del 30.4.2004, pag. 43;
 modificata in ultimo dalla decisione 2010/327/UE della Commissione, dell’11 giugno 2010, che modifica l’allegato della
 decisione 2004/432/CE relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi conformemente alla direttiva 96/23/CE del Consiglio, GU L 147 del
@@ -1223,6 +1221,8 @@ Regolamento (CE) n. 1774/2002 del Parlamento europeo e del
 Consiglio, del 3 ottobre 2002, recante norme sanitarie relative
 ai sottoprodotti di origine animale non destinati al consumo
 umano, GU L 273 del 10.10.2002, pag. 1;
+modificato in ultimo dal regolamento (UE) n. 790/2010 della
+Commissione, del 7 settembre 2010, che modifica gli allegati
 
 18
 
@@ -1234,8 +1234,6 @@ Categoria
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento (UE) n. 790/2010 della
-Commissione, del 7 settembre 2010, che modifica gli allegati
 VII, X e XI del regolamento (CE) n. 1774/2002 del Parlamento
 europeo e del Consiglio recante norme sanitarie relative ai
 sottoprodotti di origine animale non destinati al consumo
@@ -1245,26 +1243,24 @@ Decisione 2007/453/CE della Commissione, del 29 giugno
 uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
-modificata in ultimo dalla decisione 2009/830/CE della Commissione, dell’11 novembre 2009, recante modifica
-dell’allegato della decisione 2007/453/CE per quanto concerne
-la qualifica sanitaria del Cile, della Colombia e del Giappone
-con riguardo alla BSE, GU L 295 del 12.11.2009, pag. 11.
-22. pesci, molluschi, crostacei d’acquacoltura e loro
-prodotti nonché animali
+modificata in ultimo dalla decisione 2010/749/UE della Comissione , del 2 dicembre 2010, che modifica la decisione
+2007/453/CE per quanto riguarda la qualifica sanitaria relativa
+alla BSE di India, Perú, Panama e Corea del Sud, GU L 318 del
+4.12.2010, pag. 47.
+22. pesci, molluschi, crostacei d’acquacoltura e prodotti
+di questi animali e animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione
-nella Comunità di animali d’acquacoltura e i relativi prodotti e
-che stabilisce un elenco di specie vettrici, GU L 337 del
-16.12.2008, pag. 41;
-modificato in ultimo dal regolamento (UE) n. 346/2010 della
-Commissione, del 15 aprile 2010, che modifica il regolamento
-(CE) n. 1251/2008 per quanto riguarda le prescrizioni relative
-all’immissione sul mercato e all’importazione di partite di
-animali di acquacoltura destinati agli Stati membri, o parti
-degli stessi, che applicano misure nazionali approvate dalla
-decisione 2010/221/UE, GU L 104 del 24.4.2010, pag. 1.
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE del Consiglio per quanto riguarda le condizioni
+e le certificazioni necessarie per l’immissione sul mercato e
+l’importazione nella Comunità di animali d’acquacoltura e i
+relativi prodotti e che stabilisce un elenco di specie vettrici, GU
+L 337 del 16.12.2008, pag. 41;
+modificato in ultimo dal regolamento (UE) n. 1143/2010 della
+Commissione, del 7 dicembre 2010, che modifica il regolamento (CE) n. 1251/2008 per quanto riguarda il periodo di applicazione delle disposizioni transitorie relativamente ad alcuni
+animali acquatici ornamentali destinati a impianti ornamentali
+chiusi, GU L 322 dell’8.12.2010, pag. 22.
 Decisione 2008/946/CE della Commissione, del 12 dicembre
 2008, recante modalità di applicazione della direttiva
 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in
@@ -1293,21 +1289,21 @@ certificazione per le importazioni di prodotti della pesca,
 molluschi bivalvi, echinodermi, tunicati e gasteropodi marini
 vivi destinati al consumo umano, GU L 337 del 16.12.2008,
 pag. 31.
+Decisione 2006/199/CE della Commissione, del 22 febbraio
+2006, che stabilisce condizioni particolari d’importazione dei
+prodotti della pesca originari degli Stati Uniti d’America,
+versione della GU L 71 del 10.3.2006, pag. 17.
 
 19
 
 916.443.106
 
-Categoria
-
 Agricoltura
+
+Categoria
 
 Testo normativo dell’UE
 
-Decisione 2006/199/CE della Commissione, del 22 febbraio
-2006, che stabilisce condizioni particolari d’importazione dei
-prodotti della pesca originari degli Stati Uniti d’America,
-versione della GU L 71 del 10.3.2006, pag. 17.
 24. cosce di rana e lumache
 
 Regolamento (CE) n. 2074/2005 della Commissione, del
