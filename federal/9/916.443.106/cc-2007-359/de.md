@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2010-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101210-de-pdf-a.pdf"
+version: "2010-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101217-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 10. Dezember 2010)
+vom 16. Mai 2007 (Stand am 17. Dezember 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -196,7 +196,8 @@ Kategorie
 
 EU-Erlass
 
-1. lebende Paarhufer, Unpaarhufer (ohne Equiden)
+1. lebende Paarhufer,
+Unpaarhufer (ohne Equiden)
 und Rüsseltiere; frisches
 Fleisch von Paarhufern,
 Unpaarhufern, Equiden und
@@ -209,18 +210,16 @@ Teile davon, aus denen das Verbringen bestimmter Tiere und
 bestimmten frischen Fleisches in die Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 810/2010 der
 Kommission vom 15. September 2010 zur Änderung der Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der
-Drittländer, Gebiete und Teile davon, aus denen das Verbringen
-bestimmter Tiere und bestimmten frischen Fleisches in die
+Drittländer, Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die
 Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 243 vom
 16.9.2010, S. 16.
 Entscheidung 2007/453/EG der Kommission vom 29. Juni
 2007 zur Festlegung des BSE-Status von Mitgliedstaaten,
 Drittländern oder Gebieten davon nach ihrem BSE-Risiko,
 ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Entscheidung 2009/830/EG der Kommission vom 11. November 2009 zur Änderung des Anhangs
-der Entscheidung 2007/453/EG hinsichtlich des BSE-Status
-von Chile, Kolumbien und Japan, ABl. L 295 vom 12.11.2009,
-S. 11.
+zuletzt geändert durch Beschluss 2010/749/EU der Kommission vom 2. Dezember 2010 zur Änderung der Entscheidung
+2007/453/EG hinsichtlich des BSE-Status von Indien, Peru,
+Panama und Südkorea, ABl. L 318 vom 4.12.2010, S. 47.
 Entscheidung 2004/432/EG der Kommission vom 29. April
 2004 zur Genehmigung der von Drittländern gemäss der
 Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 154 vom 30.4.2004, S. 43;
@@ -232,8 +231,9 @@ gemäss der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspl
 4
 
 Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097).
-Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541) und vom
-6. Dez 2010, in Kraft seit 10. Dez. 2010 (AS 2010 6289).
+Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
+6. Dez 2010 (AS 2010 6289) und vom 15. Dez 2010, in Kraft seit 17. Dez. 2010
+(AS 2010 6397).
 
 916.443.106
 
@@ -248,9 +248,9 @@ behandelte Mägen, Blasen
 und Därme für den menschlichen Verzehr
 
 Entscheidung 2007/777/EG der Kommission vom 29. November 2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
-Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den menschlichen Verzehr aus
-Drittländern sowie zur Aufhebung der Entscheidung
-2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
+Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen,
+Blasen und Därme für den menschlichen Verzehr aus Drittländern sowie zur Aufhebung der Entscheidung 2005/432/EG,
+ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Verordnung (EU) Nr. 925/2010 der
 Kommission vom 15. Oktober 2010 zur Änderung der Entscheidung 2007/777/EG und der Verordnung (EG)
 Nr. 798/2008 hinsichtlich der Durchfuhr durch die Union von
@@ -260,16 +260,14 @@ Entscheidung 2007/453/EG der Kommission vom 29. Juni
 2007 zur Festlegung des BSE-Status von Mitgliedstaaten,
 Drittländern oder Gebieten davon nach ihrem BSE Risiko,
 ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Entscheidung 2009/830/EG der Kommission vom 11. November 2009 zur Änderung des Anhangs
-der Entscheidung 2007/453/EG hinsichtlich des BSE-Status
-von Chile, Kolumbien und Japan, ABl. L 295 vom 12.11.2009,
-S. 11.
+zuletzt geändert durch Beschluss 2010/749/EU der Kommission vom 2. Dezember 2010 zur Änderung der Entscheidung
+2007/453/EG hinsichtlich des BSE-Status von Indien, Peru,
+Panama und Südkorea, ABl. L 318 vom 4.12.2010, S. 47.
 Entscheidung 2004/432/EG der Kommission vom 29. April
 2004 zur Genehmigung der von Drittländern gemäss der
 Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 154 vom 30.4.2004, S. 43;
-zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
-Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010,
-S. 5.
+zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern
+gemäss der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010, S. 5.
 
 3. Equiden; Equidensperma,
 -eizellen und -embryonen
@@ -292,20 +290,20 @@ Beschluss 2010/613/EU der Kommission vom 8. Oktober 2010
 und 2004/211/EG hinsichtlich der zeitweiligen Zulassung
 bestimmter männlicher registrierter Pferde, die an Pferdesportveranstaltungen der vorolympischen Probeveranstaltung im
 Jahr 2011, der Olympischen Sommerspiele 2012 und/oder der
+Paralympischen Sommerspiele im Jahr 2012 im Vereinigten
+Königreich teilnehmen, Fassung gemäss ABl. L 268 vom
+12.10.2010, S. 40.
 
 5
 
 916.443.106
 
-Kategorie
-
 Landwirtschaft
+
+Kategorie
 
 EU-Erlass
 
-Paralympischen Sommerspiele im Jahr 2012 im Vereinigten
-Königreich teilnehmen, Fassung gemäss ABl. L 268 vom
-12.10.2010, S. 40.
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel, einschliesslich Laufvögeln und
 Wildgeflügel; Eier und
@@ -433,9 +431,8 @@ Landwirtschaft
 
 EU-Erlass
 
-zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
-Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010,
-S. 5.
+zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern
+gemäss der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010, S. 5.
 12. Landschnecken, Froschschenkel, Gelatine, Honig
 und Gelee Royal zum
 menschlichen Verzehr
@@ -454,9 +451,8 @@ ABl. L 295 vom 25.10.2006, S. 1.
 Entscheidung 2004/432/EG der Kommission vom 29. April
 2004 zur Genehmigung der von Drittländern gemäss der
 Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 154 vom 30.4.2004, S. 43;
-zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
-Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010,
-S. 5.
+zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern
+gemäss der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010, S. 5.
 
 13. tierische Nebenprodukte
 
@@ -472,10 +468,9 @@ tierische Nebenprodukte, ABl. L 237 vom 8.9.2010, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Entscheidung 2009/830/EG der Kommission vom 11. November 2009 zur Änderung des Anhangs
-der Entscheidung 2007/453/EG hinsichtlich des BSE-Status
-von Chile, Kolumbien und Japan, ABl. L 295 vom 12.11.2009,
-S. 11.
+zuletzt geändert durch Beschluss 2010/749/EU der Kommission vom 2. Dezember 2010 zur Änderung der Entscheidung
+2007/453/EG hinsichtlich des BSE-Status von Indien, Peru,
+Panama und Südkorea, ABl. L 318 vom 4.12.2010, S. 47.
 
 8
 
@@ -497,9 +492,8 @@ Europäische Union, Fassung gemäss ABl. L 175 vom
 Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 154 vom 30.4.2004, S. 43;
-zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
-Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010,
-S. 5.
+zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern
+gemäss der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010, S. 5.
 
 15. Fische, Weichtiere und
 Krebstiere der Aquakultur
@@ -513,20 +507,17 @@ Bescheinigungsvorschriften für das Inverkehrbringen und die
 Einfuhr in die Gemeinschaft von Tieren in Aquakultur und
 Aquakulturerzeugnissen sowie zur Festlegung einer Liste von
 Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41;
-zuletzt geändert durch Verordnung (EU) Nr. 346/2010 der
-Kommission vom 15. April 2010 zur Änderung der Verordnung (EG) Nr. 1251/2008 hinsichtlich der Vorschriften für das
-Inverkehrbringen und die Einfuhr von Sendungen mit Tieren in
-Aquakultur, die für Mitgliedstaaten oder Teile von Mitgliedstaaten bestimmt sind, in denen mit dem Beschluss
-2010/221/EU genehmigte nationale Massnahmen gelten,
-ABl. L 104 vom 24.4.2010, S. 1.
+zuletzt geändert durch Verordnung (EU) Nr. 1143/2010 der
+Kommission vom 7. Dezember 2010 zur Änderung der Verordnung (EG) Nr. 1251/2008 hinsichtlich der Anwendungsdauer der Übergangsbestimmungen für bestimmte Wassertiere zu
+Zierzwecken, die für geschlossene Einrichtungen für Ziertiere
+bestimmt sind, ABl. L 322 vom 8.12.2010, S. 22.
 Entscheidung 2008/946/EG der Kommission vom 12. Dezember 2008 zur Durchführung der Richtlinie 2006/88/EG des
 Rates in Bezug auf Quarantänevorschriften für Tiere in Aquakultur, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 94.
 Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 154 vom 30.4.2004, S. 43;
-zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
-Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010,
-S. 5.
+zuletzt geändert durch Beschluss 2010/327/EU der Kommission vom 11. Juni 2010 zur Änderung des Anhangs der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern
+gemäss der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne, ABl. L 147 vom 12.6.2010, S. 5.
 
 16. Fischereierzeugnisse,
 Muscheln, Stachelhäuter,
@@ -856,14 +847,14 @@ im Hinblick auf die zeitweilige Zulassung, die Wiedereinfuhr
 nach vorübergehender Ausfuhr und die Einfuhr registrierter
 Pferde sowie die Einfuhr von Equidensperma aus bestimmten
 Teilen Ägyptens, ABl. L 220 vom 21.8.2010, S. 74.
-Beschluss 2010/613/EU der Kommission vom 8. Oktober 2010
-über eine Abweichung von den Entscheidungen 92/260/EWG
-und 2004/211/EG hinsichtlich der zeitweiligen Zulassung
-bestimmter männlicher registrierter Pferde, die an Pferdesportveranstaltungen der vorolympischen Probeveranstaltung im
-Jahr 2011, der Olympischen Sommerspiele 2012 und/oder der
-Paralympischen Sommerspiele im Jahr 2012 im Vereinigten
-Königreich teilnehmen, gemäss Fassung ABl. L 268 vom
-12.10.2010, S. 40.
+Beschluss 2010/613/EU der Kommission vom 8. Oktober
+2010 über eine Abweichung von den Entscheidungen
+92/260/EWG und 2004/211/EG hinsichtlich der zeitweiligen
+Zulassung bestimmter männlicher registrierter Pferde, die an
+Pferdesportveranstaltungen der vorolympischen Probeveranstaltung im Jahr 2011, der Olympischen Sommerspiele 2012
+und/oder der Paralympischen Sommerspiele im Jahr 2012 im
+Vereinigten Königreich teilnehmen, gemäss Fassung ABl. L
+268 vom 12.10.2010, S. 40.
 Entscheidung 2008/698/EG der Kommission vom
 8. August 2008 über die vorübergehende Zulassung und die
 Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft,
@@ -970,7 +961,8 @@ Einfuhren von Rinderembryonen in die Gemeinschaft zugelassen sind, ABl. L 315 vo
 
 9. Rindersperma
 
-Entscheidung 2004/639/EG der Kommission vom 6. September 2004 über die Einfuhrbedingungen für Rindersperma,
+Entscheidung 2004/639/EG der Kommission vom 6. September
+2004 über die Einfuhrbedingungen für Rindersperma,
 ABl. L 292 vom 15.9.2004, S. 21;
 zuletzt geändert durch Entscheidung 2008/120/EG der
 Kommission vom 7. Februar 2008 zur Änderung von Anhang
@@ -1000,10 +992,11 @@ Samen, Eizellen und
 Embryonen
 
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die
-tierseuchenrechtlichen Bedingungen für den Handel mit
-Tieren, Samen, Eizellen und Embryonen in der Gemeinschaft
-sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen Gemeinschaftsregelungen nach
-Anhang A Abschnitt 1 der Richtlinie 90/425/EWG unterliegen,
+tierseuchenrechtlichen Bedingungen für den Handel mit Tieren,
+Samen, Eizellen und Embryonen in der Gemeinschaft sowie für
+ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich
+nicht den spezifischen Gemeinschaftsregelungen nach Anhang
+A Abschnitt 1 der Richtlinie 90/425/EWG unterliegen,
 ABl. L 268 vom 14.9.1992, S. 54;
 zuletzt geändert durch Beschluss 2010/270/EU der Kommission vom 6. Mai 2010 zur Änderung von Anhang E Teile 1 und
 2 der Richtlinie 92/65/EWG des Rates hinsichtlich der MusterVeterinärbescheinigungen für Tiere aus Betrieben bzw. für
@@ -1155,16 +1148,17 @@ Kategorie
 EU-Erlass
 
 zuletzt geändert durch Verordnung (EU) Nr. 790/2010 der
-Kommission vom 7. September 2010 zur Änderung der Anhänge VII, X und XI der Verordnung (EG) Nr. 1774/2002 des
-Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische
-Nebenprodukte, ABl. L 237 vom 8.9.2010, S. 1.
+Kommission vom 7. September 2010 zur Änderung der
+Anhänge VII, X und XI der Verordnung (EG) Nr. 1774/2002
+des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
+tierische Nebenprodukte, ABl. L 237 vom 8.9.2010, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Entscheidung 2009/830/EG der Kommission vom 11. November 2009 zur Änderung des Anhangs
-der Entscheidung 2007/453/EG hinsichtlich des BSE-Status
-von Chile, Kolumbien und Japan, ABl. L 295 vom 12.11.2009,
-S. 11.
+zuletzt geändert durch Beschluss 2010/749/EU der Kommission
+vom 2. Dezember 2010 zur Änderung der Entscheidung
+2007/453/EG hinsichtlich des BSE-Status von Indien, Peru,
+Panama und Südkorea, ABl. L 318 vom 4.12.2010, S. 47.
 22. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -1177,12 +1171,9 @@ Bescheinigungsvorschriften für das Inverkehrbringen und die
 Einfuhr in die Gemeinschaft von Tieren in Aquakultur und
 Aquakulturerzeugnissen sowie zur Festlegung einer Liste von
 Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41;
-zuletzt geändert durch Verordnung (EU) Nr. 346/2010 der
-Kommission vom 15. April 2010 zur Änderung der Verordnung (EG) Nr. 1251/2008 hinsichtlich der Vorschriften für das
-Inverkehrbringen und die Einfuhr von Sendungen mit Tieren in
-Aquakultur, die für Mitgliedstaaten oder Teile von Mitgliedstaaten bestimmt sind, in denen mit dem Beschluss
-2010/221/EU genehmigte nationale Massnahmen gelten,
-ABl. L 104 vom 24.4.2010, S. 1.
+zuletzt geändert durch Verordnung (EU) Nr. 1143/2010 der
+Kommission vom 7. Dezember 2010 zur Änderung der Verordnung (EG) Nr. 1251/2008 hinsichtlich der Anwendungsdauer der Übergangsbestimmungen für bestimmte Wassertiere
+zu Zierzwecken, die für geschlossene Einrichtungen für Ziertiere bestimmt sind, ABl. L 322 vom 8.12.2010, S. 22.
 Entscheidung 2008/946/EG der Kommission vom
 12. Dezember 2008 zur Durchführung der Richtlinie
 2006/88/EG des Rates in Bezug auf Quarantänevorschriften
