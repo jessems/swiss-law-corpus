@@ -4,8 +4,8 @@ sr: "0.672.934.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/234_234_234"
 title: "Convention du 16 décembre 1991 entre la Confédération suisse et la République de Finlande en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.)"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/234_234_234/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-234_234_234-20061201-fr-pdf-a.pdf"
+version: "2010-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/234_234_234/20101219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-234_234_234-20101219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Conclue le 16 décembre 1991
 Approuvée par l’Assemblée fédérale le 30 septembre 19922
 Entrée en vigueur par échange de notes le 26 décembre 1993
 
-(Etat le 1er décembre 2006)
+(Etat le 19
+
+décembre 2010)
 
 Le Conseil fédéral suisse
 et
@@ -47,19 +49,19 @@ sur le revenu total, sur la fortune totale, ou sur des éléments du revenu ou d
 fortune, y compris les impôts sur les gains provenant de l’aliénation de biens mobiliers ou immobiliers, les impôts sur le montant global des salaires payés par les
 entreprises, ainsi que les impôts sur les plus-values.
 3. Les impôts actuels auxquels s’applique la Convention sont:
-a)
-
-en Finlande:
-(i) l’impôt d’Etat sur le revenu et sur la fortune;
-(ii) l’impôt communal;
-(iii) l’impôt ecclésiastique; et
-
+a)3 en Finlande:
+(i) l’impôt d’Etat sur le revenu,
+(ii) l’impôt sur les sociétés,
+(iii) l’impôt communal,
 RO 1994 234; FF 1992 II 1489
 1
 Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
 recueil.
 2
 RO 1994 233
+3
+Nouvelle teneur selon l'art. I du prot. du 22 sept. 2009, approuvé par l'Ass. féd. le 18 juin
+2010 et en vigueur depuis le 19 déc. 2010 (RO 2010 5951 5949; FF 2010 1063).
 
 1
 
@@ -67,17 +69,19 @@ RO 1994 233
 
 Doubles impositions
 
-(iv) l’impôt à la source sur le revenu des non-résidents;
-(ci-après désignés par «impôt finlandais»);
+(iv) l’impôt ecclésiastique,
+(v) l’impôt perçu par voie de retenue à la source sur les intérêts, et
+(vi) l’impôt perçu par voie de retenue à la source sur les revenus de nonrésidents,
+(ci-après «impôt finlandais»);
 b)
 
 en Suisse:
 les impôts fédéraux, cantonaux et communaux
 (i) sur le revenu (revenu total, produit du travail, rendement de la fortune,
-bénéfices industriels et commerciaux, gains en capital et autres revenus); et
+bénéfices industriels et commerciaux, gains en capital et autres revenus), et
 (ii) sur la fortune (fortune totale, fortune mobilière et immobilière, fortune
 industrielle et commerciale, capital et réserves et autres éléments de la
-fortune);
+fortune),
 (ci-après désignés par «impôt suisse»).
 
 4. La Convention s’applique aussi aux impôts de nature identique ou analogue qui
@@ -111,7 +115,8 @@ autres groupements de personnes;
 
 d)
 
-le terme «société» désigne toute personne morale ou toute entité qui est considérée comme une personne morale aux fins d’imposition;
+le terme «société» désigne toute personne morale ou toute entité qui est
+considérée comme une personne morale aux fins d’imposition;
 
 e)
 
@@ -120,18 +125,19 @@ Etat contractant» désignent respectivement une entreprise exploitée par un
 résident d’un Etat contractant et une entreprise exploitée par un résident de
 l’autre Etat contractant;
 
-f)
-
-le terme «nationaux» désigne:
-(i) toutes les personnes physiques qui possèdent la nationalité d’un Etat
-contractant;
-
 Impôts sur le revenu et sur la fortune – conv. avec la Finlande
 
 0.672.934.51
 
+f)
+
+le terme «nationaux» désigne:
+(i) toutes les personnes physiques qui possèdent la nationalité d’un Etat
+contractant,
 (ii) toutes les personnes morales, sociétés de personnes et associations
-constituées conformément à la législation en vigueur dans un Etat contractant;
+constituées conformément à la législation en vigueur dans un Etat
+contractant;
+
 g)
 
 l’expression «trafic international» désigne tout transport effectué par un navire ou un aéronef exploité par une entreprise d’un Etat contractant, sauf
@@ -141,7 +147,7 @@ l’autre Etat contractant;
 h)
 
 l’expression «autorité compétente» désigne:
-(i) en Finlande, le Ministère des Finances ou son représentant autorisé;
+(i) en Finlande, le Ministère des Finances ou son représentant autorisé,
 (ii) en Suisse, le Directeur de l’Administration fédérale des contributions
 ou son représentant autorisé.
 
@@ -181,17 +187,16 @@ c)
 si cette personne séjourne de façon habituelle dans les deux Etats ou si elle
 ne séjourne de façon habituelle dans aucun d’eux, elle est considérée comme
 un résident de l’Etat dont elle possède la nationalité;
+3
 
+0.672.934.51
 d)
+
+Doubles impositions
 
 si cette personne possède la nationalité des deux Etats ou si elle ne possède
 la nationalité d’aucun d’eux, les autorités compétentes des Etats contractants
 tranchent la question d’un commun accord.
-3
-
-0.672.934.51
-
-Doubles impositions
 
 3. Lorsque, en vertu des dispositions du par. 1, une personne autre qu’une personne
 physique est un résident des deux Etats contractants, les autorités compétentes des
@@ -206,23 +211,23 @@ tout ou partie de son activité.
 2. L’expression «établissement stable» comprend notamment:
 a)
 
-un siège de direction,
+un siège de direction;
 
 b)
 
-une succursale,
+une succursale;
 
 c)
 
-un bureau,
+un bureau;
 
 d)
 
-une usine,
+une usine;
 
 e)
 
-un atelier et
+un atelier; et
 
 f)
 
@@ -232,6 +237,9 @@ une mine, une carrière ou tout autre lieu d’extraction de ressources naturell
 que si sa durée dépasse douze mois.
 4. Nonobstant les dispositions précédentes du présent article, on considère qu’il n’y
 a pas «établissement stable» si:
+
+4
+
 a)
 
 il est fait usage d’installations aux seules fins de stockage, d’exposition ou
@@ -260,18 +268,16 @@ f)
 
 une installation fixe d’affaires est utilisée aux seules fins de l’exercice cumulé d’activités mentionnées aux al. a) à e), à condition que l’activité d’ensemble de l’installation fixe d’affaires résultant de ce cumul garde un caractère préparatoire ou auxiliaire.
 
+Impôts sur le revenu et sur la fortune – conv. avec la Finlande
+
+0.672.934.51
+
 5. Nonobstant les dispositions des par. 1 et 2, lorsqu’une personne – autre qu’un
 agent jouissant d’un statut indépendant auquel s’applique le par. 6 – agit pour le
 compte d’une entreprise et dispose dans un Etat contractant de pouvoirs qu’elle y
 exerce habituellement lui permettant de conclure des contrats au nom de l’entreprise,
 cette entreprise est considérée comme ayant un établissement stable dans cet Etat
 pour toutes les activités que cette personne exerce pour l’entreprise, à moins que les
-4
-
-Impôts sur le revenu et sur la fortune – conv. avec la Finlande
-
-0.672.934.51
-
 activités de cette personne ne soient limitées à celles qui sont mentionnées au par. 4
 et qui, si elles étaient exercées par l’intermédiaire d’une installation fixe d’affaires,
 ne permettraient pas de considérer cette installation comme un établissement stable
@@ -315,16 +321,16 @@ sur des biens immobiliers appartenant à la société, les revenus provenant de
 l’exploitation ou de la jouissance directe de la location ou de l’affermage ainsi que
 de toute autre forme d’exploitation de ce droit de jouissance sont imposables dans
 l’Etat contractant où ces biens immobiliers sont situés.
-5. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
-biens immobiliers d’une entreprise ainsi qu’aux revenus des biens immobiliers
-servant à l’exercice d’une profession indépendante.
-
 5
 
 0.672.934.51
-Art. 7
 
 Doubles impositions
+
+5. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
+biens immobiliers d’une entreprise ainsi qu’aux revenus des biens immobiliers
+servant à l’exercice d’une profession indépendante.
+Art. 7
 
 Bénéfices des entreprises
 
@@ -360,7 +366,6 @@ Navigation maritime et aérienne
 trafic international, de navires ou d’aéronefs ne sont imposables que dans cet Etat.
 2. Les dispositions du par. 1 s’appliquent aussi aux bénéfices provenant de la participation à un pool, une exploitation en commun ou un organisme international
 d’exploitation.
-
 6
 
 Impôts sur le revenu et sur la fortune – conv. avec la Finlande
@@ -375,7 +380,8 @@ Entreprises associées
 a)
 
 une entreprise d’un Etat contractant participe directement ou indirectement à
-la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant, ou que
+la direction, au contrôle ou au capital d’une entreprise de l’autre Etat
+contractant, ou que
 
 b)
 
@@ -398,25 +404,25 @@ et, en tout cas, après l’expiration de six ans à dater de la fin de l’ann�
 laquelle les bénéfices qui feraient l’objet d’une telle rectification auraient été réalisés
 par une entreprise de cet Etat. Le présent paragraphe ne s’applique pas en cas de
 fraude ou d’omission volontaire.
-Art. 10
+Art. 104
 
 Dividendes
 
 1. Les dividendes payés par une société qui est un résident d’un Etat contractant à
 un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
-2.3 Toutefois, ces dividendes sont aussi imposables dans l’Etat contractant dont la
-société qui paie les dividendes est un résident, et selon la législation de cet Etat, mais
-si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant,
-l’impôt ainsi établi ne peut excéder 10 pour cent du montant brut des dividendes.
-Ces dividendes sont toutefois exonérés de l’impôt dans le premier Etat contractant si
-le bénéficiaire effectif est une société (autre qu’une société de personnes) qui détient
-directement au moins 20 pour cent du capital de la société qui paie les dividendes.
-Les autorités compétentes des Etats contractants règlent d’un commun accord les
-modalités d’application de ces limitations.
-3
+2.5 Toutefois, ces dividendes sont aussi imposables dans l’Etat contractant dont la
+société qui verse les dividendes est un résident, et selon la législation de cet Etat,
+mais si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut excéder 10 % du montant brut des dividendes. Ces
+dividendes sont néanmoins exonérés de l’impôt dans le premier Etat contractant si le
+bénéficiaire effectif est une société (autre qu’une société de personnes) qui détient
+directement au moins 10 % du capital de la société qui paie les dividendes.
+4
+5
 
-Nouvelle teneur selon l’art. 1 ch. 1 du prot. du 19 avril 2006, approuvé par l’Ass. féd. le
-5 oct. 2006 et en vigueur depuis le 1er déc. 2006 (RS 0.672.934.511).
+Les anciens ch. 5 à 7 deviennent les ch. 3 à 5 selon l’art. 1 du prot. du 19 avril 2006,
+approuvé par l’Ass. féd. le 5 oct. 2006 (RO 2007 1261 1259; FF 2006 4541).
+Nouvelle teneur selon l'art. II du prot. du 22 sept. 2009, approuvé par l'Ass. féd. le 18 juin
+2010 et en vigueur depuis le 19 déc. 2010 (RO 2010 5951 5949; FF 2010 1063).
 
 7
 
@@ -424,19 +430,21 @@ Nouvelle teneur selon l’art. 1 ch. 1 du prot. du 19 avril 2006, approuvé par 
 
 Doubles impositions
 
-Le présent paragraphe n’affecte pas l’imposition de la société au titre des bénéfices
-qui servent au paiement des dividendes.
-3.4 Le terme «dividendes» employé dans le présent article désigne les revenus
-provenant d’actions ou autres parts bénéficiaires à l’exception des créances, ainsi
-que les revenus d’autres parts sociales soumis au même régime fiscal que les revenus d’actions par la législation de l’Etat dont la société distributrice est un résident.
-4.5 Les dispositions des par. 1, 2 et 3 ne s’appliquent pas lorsque le bénéficiaire
+Les autorités compétentes des Etats contractants règlent d’un commun accord les
+modalités d’application de ces limitations.
+Le présent paragraphe n’a pas d’effet sur l’imposition de la société au titre des
+bénéfices qui servent au versement des dividendes.
+3. Le terme «dividendes» employé dans le présent article désigne les revenus provenant d’actions ou autres parts bénéficiaires à l’exception des créances, ainsi que
+les revenus d’autres parts sociales soumis au même régime fiscal que les revenus
+d’actions par la législation de l’Etat dont la société distributrice est un résident.
+4. Les dispositions des par. 1, 2 et 3 ne s’appliquent pas lorsque le bénéficiaire
 effectif des dividendes, résident d’un Etat contractant, exerce dans l’autre Etat
 contractant dont la société qui paie les dividendes est un résident, soit une activité
 industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est
 situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et
 que la participation génératrice des dividendes s’y rattache effectivement. Dans ce
 cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
-5.6 Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
+5. Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
 des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
 sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
 payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice
@@ -461,22 +469,15 @@ au moyen d’une base fixe qui y est située, et que la créance génératrice d
 s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14,
 suivant les cas, sont applicables.
 
-4
-5
-6
-
 8
-
-Anciennement ch. 5.
-Anciennement ch. 6.
-Anciennement ch. 7.
 
 Impôts sur le revenu et sur la fortune – conv. avec la Finlande
 
 0.672.934.51
 
-4. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des intérêts, compte tenu de la créance pour laquelle ils sont payés, excède celui
-dont seraient convenus le débiteur et le bénéficiaire effectif en l’absence de pareilles
+4. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant
+des intérêts, compte tenu de la créance pour laquelle ils sont payés, excède celui dont
+seraient convenus le débiteur et le bénéficiaire effectif en l’absence de pareilles
 relations, les dispositions du présent article ne s’appliquent qu’à ce dernier montant.
 Dans ce cas, la partie excédentaire des paiements reste imposable selon la législation
 de chaque Etat contractant et compte tenu des autres dispositions de la présente
@@ -500,12 +501,13 @@ proviennent les redevances, soit une activité industrielle ou commerciale par
 l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen dl une base fixe qui y est située, et que le droit ou le bien générateur
 des redevances s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou
 de l’art. 14, suivant les cas, sont applicables.
-4. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des redevances, compte tenu de la prestation pour laquelle elles sont payées,
-excède celui dont seraient convenus le débiteur et le bénéficiaire effectif en
-l’absence de pareilles relations, les dispositions du présent article ne s’appliquent
-qu’à ce dernier montant. Dans ce cas, la partie excédentaire des paiements reste
-imposable selon la législation de chaque Etat contractant et compte tenu des autres
-dispositions de la présente Convention.
+4. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant
+des redevances, compte tenu de la prestation pour laquelle elles sont payées, excède
+celui dont seraient convenus le débiteur et le bénéficiaire effectif en l’absence de
+pareilles relations, les dispositions du présent article ne s’appliquent qu’à ce dernier
+montant. Dans ce cas, la partie excédentaire des paiements reste imposable selon la
+législation de chaque Etat contractant et compte tenu des autres dispositions de la
+présente Convention.
 Art. 13
 
 Gains en capital
@@ -566,7 +568,7 @@ a)
 
 10
 
-le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année civile considérée,
+le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année civile considérée;
 et
 
 Impôts sur le revenu et sur la fortune – conv. avec la Finlande
@@ -575,7 +577,7 @@ Impôts sur le revenu et sur la fortune – conv. avec la Finlande
 
 b)
 
-les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat, et
+les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat; et
 
 c)
 
@@ -645,7 +647,7 @@ b)
 Toutefois, ces rémunérations ne sont imposables que dans l’Etat contractant
 dont la personne physique est un résident si les services sont rendus dans cet
 Etat et si la personne physique:
-(i) possède la nationalité de cet Etat, ou
+(i) possède la nationalité de cet Etat; ou
 (ii) n’est pas devenue un résident de cet Etat à seule fin de rendre les services.
 
 2. a)
@@ -738,8 +740,8 @@ finlandais.
 
 Doubles impositions
 
-...7
-c)8 Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui,
+...6
+c)7 Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui,
 conformément aux dispositions du par. 4 de l’art. 6 ou du par. 2 de l’art. 18,
 ou du par. 2 de l’art. 22, sont imposables en Finlande, la Finlande déduit
 (i) de l’impôt dû sur les revenus de cette personne, un montant égal aux
@@ -761,15 +763,15 @@ dispositions de l’art. 10, sont imposables en Finlande, la Suisse accorde un
 dégrèvement à ce résident à sa demande; ce dégrèvement consiste:
 (i) en l’imputation de l’impôt payé en Finlande conformément aux dispositions de l’art. 10 sur l’impôt qui frappe les revenus de ce résident; la
 somme ainsi imputée ne peut toutefois excéder la fraction de l’impôt
-suisse, calculé avant l’imputation, correspondant à ces dividendes, ou
-(ii) en une réduction forfaitaire de l’impôt suisse, ou
+suisse, calculé avant l’imputation, correspondant à ces dividendes; ou
+(ii) en une réduction forfaitaire de l’impôt suisse; ou
 (iii) en une exemption partielle des dividendes en question de l’impôt suisse,
 mais au moins en une déduction de l’impôt payé en Finlande du montant brut des dividendes.
 La Suisse déterminera le genre de dégrèvement et réglera la procédure selon
 les prescriptions suisses concernant l’exécution des conventions internationales conclues par la Suisse en vue d’éviter les doubles impositions.
 
+6
 7
-8
 
 14
 
@@ -786,7 +788,7 @@ Une société qui est un résident de Suisse et reçoit des dividendes d’une s
 suisse frappant ces dividendes, des mêmes avantages que ceux dont elle bénéficierait si la société qui paie les dividendes était un résident de Suisse.
 
 Abrogée par l’art. 2 ch. 1 du prot. du 19 avril 2006, approuvé par l’Ass. féd. le
-5 oct. 2006 et avec effet au 1er déc. 2006 (RS 0.672.934.511).
+5 oct. 2006 et avec effet au 1er déc. 2006 (RO 2007 1261 1259; FF 2006 4541).
 Anciennement let. d.
 
 Impôts sur le revenu et sur la fortune – conv. avec la Finlande
@@ -858,51 +860,66 @@ Convention.
 4. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents. Si des échanges de vues oraux semblent devoir faciliter cet accord,
 ces échanges de vues peuvent avoir lieu au sein d’une Commission composée de
 représentants des autorités compétentes des Etats contractants.
-Art. 26
+Art. 268
 
 Echange de renseignements
 
-1.9 Les autorités compétentes des Etats contractants échangent les renseignements
-nécessaires:
-a)
+1. Les autorités compétentes des Etats contractants échangent les renseignements
+vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
+impôts visés par la Convention, dans la mesure où l’imposition qu’elle prévoit n’est
+pas contraire à la Convention. L’échange de renseignements n’est pas restreint par
+l’art. 1.
+2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
+secrets de la même manière que les renseignements obtenus en application de la
+législation interne de cet Etat et ne sont communiqués qu’aux personnes ou autorités
+(y compris les tribunaux et organes administratifs) concernées par l’établissement ou
+le recouvrement des impôts mentionnés au par. 1, par les procédures ou poursuites
+concernant ces impôts, ou par les décisions sur les recours relatifs à ces impôts. Ces
+personnes ou autorités n’utilisent ces renseignements qu’à ces fins. Elles peuvent
+révéler ces renseignements au cours d’audiences publiques de tribunaux ou dans des
+jugements. Nonobstant ce qui précède, les renseignements reçus par un Etat contractant peuvent être utilisés à d’autres fins, lorsque cette possibilité résulte des lois des
+deux Etats et que l’autorité compétente de l’Etat qui fournit les renseignements
+autorise cette utilisation.
 
-pour appliquer les dispositions de la présente Convention;
-
-b)
-
-à l’administration et à l’application du droit interne en ce qui concerne les
-impôts visés par la Convention dans les cas impliquant des sociétés holding,
-mais seulement sur demande;
-
-c)
-
-à l’application du droit interne en ce qui concerne les impôts visés par la
-Convention dans les cas de fraude fiscale, mais seulement sur demande.
-
-Les renseignements échangés de cette manière sont tenus secrets et ne sont communiqués qu’aux personnes ou autorités (y compris les tribunaux et organes administratifs) concernées par l’établissement, le recouvrement ou l’administration des impôts
-visés par la présente Convention, par les procédures ou poursuites concernant ces
-impôts ou par les décisions sur les recours relatifs à ces impôts. Ces personnes ou
-autorités n’utilisent ces renseignements qu’à ces fins. Aucun renseignement ne sera
-fourni qui révélerait un secret commercial, industriel, professionnel ou un procédé
-commercial. Elles peuvent révéler ces renseignements au cours d’audiences publiques ou dans des jugements.
-
-9
+8
 
 16
 
-Nouvelle teneur selon l’art. 3 du prot. du 19 avril 2006, approuvé par l’Ass. féd. le
-5 oct. 2006 et en vigueur depuis le 1er déc. 2006 (RS 0.672.934.511).
+Nouvelle teneur selon l'art. III du prot. du 22 sept. 2009, approuvé par l'Ass. féd. le 18
+juin 2010 et en vigueur depuis le 19 déc. 2010 (RO 2010 5951 5949; FF 2010 1063).
 
 Impôts sur le revenu et sur la fortune – conv. avec la Finlande
 
 0.672.934.51
 
-2. Les dispositions du présent article ne peuvent en aucun cas être interprétées
-comme imposant à l’un des Etats contractants l’obligation de prendre des mesures
-administratives dérogeant à sa propre réglementation ou à sa pratique administrative,
-ou contraires à sa souveraineté, à sa sécurité ou à l’ordre public, ou de transmettre
-des indications qui ne peuvent être obtenues sur la base de sa propre législation et de
-celle de l’Etat qui les demande.
+3. Les dispositions des par. 1 et 2 ne peuvent en aucun cas être interprétées comme
+imposant à un Etat contractant l’obligation:
+a)
+
+de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celles de l’autre Etat contractant;
+
+b)
+
+de fournir des renseignements qui ne pourraient être obtenus sur la base de
+sa législation ou dans le cadre de sa pratique administrative normale ou de
+celles de l’autre Etat contractant;
+
+c)
+
+de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou des renseignements dont la
+communication serait contraire à l’ordre public.
+
+4. Si des renseignements sont demandés par un Etat contractant conformément à cet
+article, l’autre Etat contractant utilise les pouvoirs dont il dispose pour obtenir les
+renseignements demandés, même s’il n’en a pas besoin à ses propres fins fiscales.
+L’obligation qui figure dans la phrase précédente est soumise aux limitations prévues au par. 3 sauf si ces limitations sont susceptibles d’empêcher un Etat contractant de communiquer des renseignements uniquement parce que ceux-ci ne présentent pas d’intérêt pour lui dans le cadre national.
+5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme
+permettant à un Etat contractant de refuser de communiquer des renseignements
+uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
+financier, un mandataire ou une personne agissant en tant qu’agent ou fiduciaire ou
+parce que ces renseignements se rattachent aux droits de propriété dans une personne. Nonobstant le par. 3 ou toute disposition contraire du droit interne, les autorités
+fiscales de l’Etat contractant requis disposent des pouvoirs de procédure qui leur
+permettent d’obtenir les renseignements visés par le présent paragraphe.
 Art. 27
 
 Membres de missions diplomatiques et de postes consulaires
@@ -923,6 +940,13 @@ Entrée en vigueur
 
 1. Les Gouvernements des Etats contractants se notifieront l’un à l’autre
 l’accomplissement des procédures constitutionnelles requises pour l’entrée en vigueur de la présente Convention.
+
+17
+
+0.672.934.51
+
+Doubles impositions
+
 2. La Convention entrera en vigueur le trentième jour suivant celui de la dernière
 notification visée au par. 1 et ses dispositions s’appliqueront dans les deux Etats:
 a)
@@ -942,18 +966,8 @@ société qui procède à la distribution se terminant le 1er janvier 1990 ou ap
 date.
 4. La Convention entre la Confédération suisse et la République de Finlande en vue
 d’éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la
-fortune, signée à Berne le 27 décembre 195610 (ci-après désignée «la Convention de
+fortune, signée à Berne le 27 décembre 19569 (ci-après désignée «la Convention de
 1956»), cesse de déployer ses effets en ce qui concerne les impôts auxquels cette
-10
-
-[RO 1957 738]
-
-17
-
-0.672.934.51
-
-Doubles impositions
-
 convention s’applique conformément aux dispositions du par. 2. La Convention de
 1956 ne sera plus en vigueur dès le jour qui suivra immédiatement la date à laquelle
 elle sera applicable pour la dernière fois conformément aux dispositions précédentes
@@ -978,6 +992,17 @@ en ce qui concerne les autres impôts sur le revenu et les impôts sur la fortun
 l’année civile suivant immédiatement celle au cours de laquelle la dénonciation aura été notifiée ou après cette date.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
+
+9
+
+18
+
+[RO 1957 738]
+
+Impôts sur le revenu et sur la fortune – conv. avec la Finlande
+
+0.672.934.51
+
 Fait en deux exemplaires à Helsinki, le 16 décembre 1991, en langues allemande,
 finlandaise et anglaise, chaque texte faisant également foi; en cas d’interprétation
 différente des textes, le texte anglais sera déterminant.
@@ -992,13 +1017,13 @@ Othmar Uhl
 
 Iiro Viinanen
 
-18
-
-Impôts sur le revenu et sur la fortune – conv. avec la Finlande
+19
 
 0.672.934.51
 
-Protocole
+Doubles impositions
+
+Protocole10
 
 Le Conseil fédéral suisse
 et
@@ -1009,11 +1034,11 @@ soussignés sont convenus des dispositions suivantes qui font partie intégrante
 Convention:
 1. Ad art. 4, par. 3
 Pour déterminer lors de la procédure amiable le statut d’une personne autre qu’une
-personne physique qui est un résident des deux Etats contractants, il sera tenu
-compte, entre autres, de la règle contenue au par. 3 de l’art. 4 du Modèle de Convention de double imposition de l’OCDE concernant le revenu et la fortune adopté en
-1977.
-...11
-2.12 Ad art. 22
+personne physique qui est un résident des deux Etats contractants, il sera tenu compte, entre autres, de la règle contenue au par. 3 de l’art. 4 du Modèle de Convention
+de double imposition de l’OCDE concernant le revenu et la fortune adopté en 1977.
+2. Ad art. 18 et 19
+Il est entendu que le terme «pensions» utilisé aux art. 18 et 19 ne désigne pas seulement les versements périodiques, mais également les prestations en capital.
+3. Ad art. 22
 Lorsqu’une personne physique n’est un résident d’un Etat contractant que pour une
 partie de l’année, et est un résident de l’autre Etat contractant pour le restant de
 l’année, l’impôt sur la fortune pour cette année peut, conformément aux dispositions
@@ -1022,41 +1047,58 @@ physique, mais l’impôt ainsi établi dans chaque Etat ne peut excéder un mon
 à la fraction de l’impôt sur la fortune pour l’année entière, équivalent à la période
 (précisée en mois civils pleins) durant laquelle la personne physique était un résident
 de l’Etat qui lève l’impôt, par rapport à une période de douze mois.
-3.13 Ad art. 26
-3.1 Eu égard aux dispositions de l’art. 26, par. 1, let. b, il est entendu que les autorités fiscales ne peuvent échanger que les informations dont elles disposent ou qui
-doivent ordinairement leur être transmises, et qu’elles obtiennent au cours de la
-procédure ordinaire sans qu’il soit nécessaire de prendre des mesures spécifiques.
+3. Ad art. 26
 
-11
-12
-13
+10
 
-Abrogé par l’art. 4 let. A du prot. du 19 avril 2006, approuvé par l’Ass. féd. le
-5 oct. 2006 et avec effet au 1er déc. 2006 (RS 0.672.934.511).
-Anciennement ch. 3.
-Introduit par l’art. 4 let. C du prot. du 19 avril 2006, approuvé par l’Ass. féd. le
-5 oct. 2006 et en vigueur depuis le 1er déc. 2006 (RS 0.672.934.511).
+20
 
-19
+a)
+
+Il est entendu que l’Etat requérant aura épuisé au préalable toutes les sources
+habituelles de renseignements prévues par sa procédure fiscale interne avant
+de présenter la demande de renseignements.
+
+b)
+
+Il est entendu que la demande d’assistance administrative prévue à l’art. 26
+ne comprend pas les mesures visant à la simple obtention de preuves («pêche
+aux renseignements»).
+
+Mis à jour selon l’art. 4 du prot. du 19 avril 2006, approuvé par l’Ass. féd. le 5 oct. 2006
+(RO 2007 1261 1259; FF 2006 4541) et l'art. IV du prot. du 22 sept. 2009, approuvé par
+l'Ass. féd. le 18 juin 2010 et en vigueur depuis le 19 déc. 2010 (RO 2010 5951 5949;
+FF 2010 1063).
+
+Impôts sur le revenu et sur la fortune – conv. avec la Finlande
 
 0.672.934.51
 
-Doubles impositions
+c)
 
-3.2 Il est entendu que sont considérées comme des sociétés holding au sens de
-l’art. 26, par. 1, let. b, les sociétés suisses au sens de l’art. 28, al. 2 de la loi du
-14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes14 et les sociétés finlandaises qui correspondent à ces sociétés suisses.
-3.3 Il est entendu que le terme «fraude fiscale» désigne un comportement frauduleux qui, selon le droit des deux Etats, constitue un délit fiscal et est passible d’une
-peine privative de liberté.
-3.4 Il est entendu que, en cas de fraude fiscale, le secret bancaire ne fait pas obstacle
-à l’obtention de moyens de preuves sous forme de documents auprès des banques
-ni à leur transmission à l’autorité compétente de l’Etat requérant. Un échange de
-renseignements implique toutefois l’existence d’un lien direct entre la mesure
-d’entraide administrative requise et le comportement frauduleux.
-3.5 Les deux Etats contractants sont convenus que l’application des dispositions de
-l’art. 26, par. 1, let. c, ainsi que de celles du présent protocole, présuppose la réciprocité en fait et en droit. Il est en outre entendu que l’entraide administrative au
-sens du présent paragraphe ne comprend pas les mesures servant uniquement à la
-recherche de preuves (‹fishing expeditions›).
+Il est entendu que les autorités fiscales de l’Etat requérant fournissent les
+informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles
+présentent une demande de renseignements selon l’art. 26:
+(i) le nom et l’adresse de la ou des personnes visées par le contrôle ou
+l’enquête et, si disponibles, les autres éléments qui facilitent l’identification de cette ou de ces personnes tels que la date de naissance, l’étatcivil ou le numéro d’identification fiscale;
+(ii) la période visée par la demande;
+(iii) une description des renseignements demandés, y compris de leur nature
+et de la forme selon laquelle l’Etat requérant désire recevoir les renseignements de l’Etat requis;
+(iv) l’objectif fiscal qui fonde la demande;
+(v) le nom et l’adresse de toute personne présumée être en possession des
+renseignements requis.
+
+d)
+
+Il est en outre entendu qu’aucune obligation n’incombe à l’un des Etats
+contractants, sur la base de l’art. 26, de procéder à un échange de renseignements spontané ou automatique.
+
+e)
+
+Il est entendu qu’en cas d’échange de renseignements, les règles de procédure administrative relative aux droits du contribuable prévues dans l’Etat
+contractant requis demeurent applicables avant que l’information ne soit
+transmise à l’Etat contractant requérant. Il est en outre entendu que cette disposition vise à garantir une procédure équitable au contribuable et non pas à
+éviter ou retarder sans motif le processus d’échange de renseignements.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé le présent protocole.
 Fait en deux exemplaires à Helsinki, le 16 décembre 1991, en langues allemande,
@@ -1073,8 +1115,67 @@ Othmar Uhl
 
 Iiro Viinanen
 
-14
+21
 
-20
+0.672.934.51
 
-RS 642.14
+Doubles impositions
+
+Art. 5, ch. 2, du protocole du 19 avril 200611
+Le présent Protocole, qui fait partie intégrante de la Convention et du protocole qui
+s’y rapporte, entrera en vigueur trente jours après la date de la dernière des notifications mentionnées au par. 1:
+a)
+
+ses dispositions seront applicables dans les deux Etats, sous réserve de la lettre b, aux impôts retenus à la source sur les dividendes échéant le premier
+jour de l’année suivant celle au cours de laquelle le présent Protocole est
+entré en vigueur, ou après cette date;
+
+b)
+
+ses dispositions seront applicables dans les deux Etats aux impôts retenus à
+la source sur les dividendes échus au 1er janvier 2006, ou après cette date,
+qui sont réalisés par une société (autre qu’une société de personnes) qui
+détient directement au moins 20 pour cent du capital de la société qui verse
+les dividendes, à condition que le présent Protocole entre en vigueur en
+2006;
+
+c)
+
+conformément à l’art. 26, par. 1, let. a, portant sur l’échange de renseignements, des renseignements seront échangés à partir du 1er janvier de l’année
+suivant l’entrée en vigueur du présent Protocole;
+
+d)
+
+conformément à l’art. 26, par. 1, let. b, portant sur les demandes d’échange
+de renseignements, des renseignements seront échangés concernant toute année fiscale débutant le 1er janvier de l’année suivant l’entrée en vigueur du
+présent Protocole, ou après cette date;
+
+e)
+
+conformément à l’art. 26, par. 1, let. c, portant sur les demandes d’échange
+de renseignements, des renseignements concernant des infractions commises
+après le 1er janvier de l’année suivant l’entrée en vigueur du présent Protocole pourront être échangés.
+
+Art. V, ch. 2, du protocole du 22 septembre 200912
+Le présent Protocole, qui fait partie intégrante de la Convention, entrera en vigueur
+trente jours après la date de la dernière des notifications mentionnées au par. 1, et ses
+dispositions seront applicables dans les deux Etats contractants:
+
+11
+12
+
+22
+
+a)
+
+pour ce qui est du par. 2 de l’art. 10 de la Convention, aux dividendes échus
+le 1er janvier de l’année suivant l’entrée en vigueur du présent Protocole, ou
+après cette date;
+
+b)
+
+pour ce qui est de l’art. 26 de la Convention, aux demandes de renseignements relatives aux années fiscales débutant le 1er janvier de l’année suivant
+l’entrée en vigueur du présent Protocole, ou après cette date.
+
+RO 2007 12611259; FF 2006 4541
+RO 2010 5951; FF 2010 1063
