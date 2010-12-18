@@ -4,13 +4,12 @@ sr: "0.672.934.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/234_234_234"
 title: "Convenzione del 16 dicembre 1991 tra la Confederazione Svizzera e la Repubblica di Finlandia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo)"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/234_234_234/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-234_234_234-20061201-it-pdf-a.pdf"
+version: "2010-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/234_234_234/20101219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-234_234_234-20101219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.934.51
-
 Traduzione1
 
 Convenzione
@@ -21,7 +20,7 @@ Conclusa il 16 dicembre 1991
 Approvata dall’Assemblea federale il 30 settembre 19922
 Entrata in vigore con scambio di note il 26 dicembre 1993
 
-(Stato 1° dicembre 2006)
+(Stato 19 dicembre 2010)
 
 Il Consiglio federale svizzero
 e
@@ -33,7 +32,7 @@ Art. 1
 Soggetti
 
 La presente Convenzione si applica alle persone che sono residenti di uno o di
-entrambi gli Stati con-traenti.
+entrambi gli Stati contraenti.
 Art. 2
 
 Imposte considerate
@@ -44,21 +43,20 @@ o amministrative o dei suoi enti locali, qualunque sia il sistema di prelevament
 2. Sono considerate imposte sul reddito e sul patrimonio le imposte prelevate sul
 reddito complessivo, sul patrimonio complessivo o su elementi del reddito o del
 patrimonio comprese le imposte sugli utili derivanti dall’alienazione di beni mobili o
-immobilli, le imposte sull’ammontare complessivo degli stipendi e dei salari corrisposti. dalle imprese, nonché le imposte sui plusvalori.
+immobili, le imposte sull’ammontare complessivo degli stipendi e dei salari corrisposti. dalle imprese, nonché le imposte sui plusvalori.
 3. Le imposte attuali cui si applica la Convenzione sono:
-a)
-
-per quanto concerne la Finlandia:
-(i) l’imposta nazionale sul reddito e l’imposta nazionale sul patrimonio;
-(ii) l’imposta comunale;
-(iii) l’imposta di culto; e
-
+a)3 per quanto concerne la Finlandia:
+(i) l’imposta nazionale sul reddito,
+(ii) l’imposta sulle società,
 RU 1994 234; FF 1992 II 1272
 1
 Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
 Raccolta.
 2
 RU 1994 233
+3
+Nuovo testo giusta l’art. I del Prot. del 22 set. 2009, approvato dall’AF il 18 giu. 2010 e in
+vigore dal 19 dic. 2010 (RU 2010 5951 5949; FF 2010 1033).
 
 1
 
@@ -66,17 +64,18 @@ RU 1994 233
 
 Doppia imposizione
 
-(iv) l’imposta prelevata alla fonte mediante deduzioni sui redditi di non
-residenti;
+(iii) l’imposta comunale,
+(iv) l’imposta di culto,
+(v) l’imposta prelevata alla fonte mediante deduzioni sugli interessi,
+(vi) l’imposta prelevata alla fonte mediante deduzioni sui redditi di non residenti,
 (qui di seguito indicate quali «imposta finlandese»);
 b)
 
 per quanto concerne la Svizzera:
 le imposte federali, cantonali e, comunali
-(i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, guadagni di capitale e altri redditi); e
-(ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed
-immobiliare, patrimonio industriale e commerciale, capitale e riserve ed
-altri elementi del patrimonio);
+(i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, guadagni di capitale e altri redditi), e
+(ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed immobiliare, patrimonio industriale e commerciale, capitale e riserve ed
+altri elementi del patrimonio),
 (qui di seguito indicate quali «imposta svizzera»).
 
 4. La Convenzione si applicherà anche alle imposte di natura identica o analoga che
@@ -107,8 +106,7 @@ il termine «Svizzera» designa la Confederazione svizzera;
 
 c)
 
-il termine «persona» comprende le persone fisiche, le società e ogni altra
-associazione di persone;
+il termine «persona» comprende le persone fisiche, le società e ogni altra associazione di persone;
 
 d)
 
@@ -121,16 +119,16 @@ le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stat
 contraente» designano rispettivamente un’impresa esercitata da un residente
 di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 
-f)
-
-il termine «nazionale» designa:
-(i) ogni persona fisica che hai la nazionalità di uno Stato contraente; e
-(ii) ogni persona giuridica, società di persone ed associazione costituita in
-conformità della legislazione in vigore in uno Stato contraente;
-
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
 0.672.934.51
+
+f)
+
+il termine «nazionale» designa:
+(i) ogni persona fisica che hai la nazionalità di uno Stato contraente, e
+(ii) ogni persona giuridica, società di persone ed associazione costituita in
+conformità della legislazione in vigore in uno Stato contraente;
 
 g)
 
@@ -141,7 +139,7 @@ h)
 
 l’espressione «autorità competente» designa:
 (i) per quanto concerne la Finlandia: il ministero delle finanze o un suo
-rappresentante autorizzato;
+rappresentante autorizzato,
 (ii) per quanto concerne la Svizzera: il direttore dell’Amministrazione federale delle contribuzioni o un suo rappresentante autorizzato.
 
 2. Per l’applicazione della Convenzione da parte di uno Stato contraente, le espressioni non diversamente definite hanno il significato che ad esse è attribuito dalla
@@ -178,16 +176,15 @@ se detta persona soggiorna abitualmente in entrambi gli Stati ovvero non
 soggiorna abitualmente in alcuno di essi, essa è considerata residente dello
 Stato del quale ha, la nazionalità;
 
-d)
-
-se detta persona ha la nazionalità di entrambi gli Stati, o se non ha la nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti risolvono
-la questione di comune accordo.
-
 3
 
 0.672.934.51
+d)
 
 Doppia imposizione
+
+se detta persona ha la nazionalità di entrambi gli Stati, o se non ha la nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti risolvono
+la questione di comune accordo.
 
 3. Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una
 persona fisica è considerata residente di entrambi gli Stati contraenti, le autorità
@@ -200,30 +197,30 @@ Stabile organizzazione
 2. L’espressione «stabile organizzazione» comprende in particolare:
 a)
 
-una sede di direzione,
+una sede di direzione;
 
 b)
 
-una succursale,
+una succursale;
 
 c)
 
-un ufficio,
+un ufficio;
 
 d)
 
-un’officina,
+un’officina;
 
 e)
 
-un laboratorio e
+un laboratorio; e
 
 f)
 
 una miniera, una cava, o un altro luogo di estrazione di risorse naturali.
 
 3. Un cantiere di costruzione o una catena di montaggio costituisce una stabile
-organizzazione soltanto se la sua durata oltrepassa i dodici mesi.
+organizzazione soltanto se la sua durata oltrepassa i 12 mesi.
 4. Nonostante le precedenti disposizioni del presente articolo non si considera che vi
 sia «stabile organizzazione» se:
 a)
@@ -246,8 +243,7 @@ una sede fissa di affari è utilizzata ai soli fini di acquistare merci o di rac
 
 e)
 
-una sede fissa di affari è utilizzata, per l’impresa, ai soli fini di esercitare
-altre attività di carattere preparatorio o ausiliario;
+una sede fissa di affari è utilizzata, per l’impresa, ai soli fini di esercitare altre attività di carattere preparatorio o ausiliario;
 
 f)
 
@@ -261,15 +257,14 @@ agente che goda di uno status indipendente, di cui al paragrafo 6 – agisce per
 di un’impresa e dispone in uno Stato contraente di poteri che esercita abitualmente e
 che le permettono di concludere contratti a nome dell’impresa, si considera che
 questa impresa abbia in questo Stato una stabile organizzazione per tutte le attività
-che questa persona esercita a suo nome, a meno che le attività di questa persona non
-si limitino a quelle menzionate al paragrafo 4 e che, se fossero esercitate tramite una
-
 4
 
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
 0.672.934.51
 
+che questa persona esercita a suo nome, a meno che le attività di questa persona non
+si limitino a quelle menzionate al paragrafo 4 e che, se fossero esercitate tramite una
 sede fissa di affari, non permetterebbero di considerare tale sede come una stabile
 organizzazione giusta le disposizioni di tale paragrafo.
 6. Non si considera che un’impresa ha una stabile organizzazione in uno Stato
@@ -310,25 +305,22 @@ Le navi e gli aeromobili non sono considerati beni immobili.
 diretta, dalla locazione o dall’affitto, nonché da ogni altra forma di utilizzazione di
 beni immobili.
 4. Se la proprietà di azioni o di altre quote sociali conferisce ai proprietari di queste
-azioni o quote sociali un diritto di usufrutto indisturbato e permanente di beni
-immobili appartenenti alla società, i redditi derivanti dall’esercizio diretto, dalla
-locazione o dall’affitto nonché da ogni altra forma di esercizio di questo diritto di
-usufrutto sono imponibili nello Stato contraente in cui sono situati detti beni immobili.
-5. Le disposizioni dei Paragrafi 1 e 3 si applicano anche ai redditi derivanti da beni
+azioni o quote sociali un diritto di usufrutto indisturbato e permanente di beni immobili appartenenti alla società, i redditi derivanti dall’esercizio diretto, dalla locazione o dall’affitto nonché da ogni altra forma di esercizio di questo diritto di usufrutto sono imponibili nello Stato contraente in cui sono situati detti beni immobili.
+5. Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi derivanti da beni
 immobili di un’impresa nonché ai redditi dei beni immobili utilizzati per l’esercizio
 di una libera professione.
+
+5
+
+0.672.934.51
 Art. 7
+
+Doppia imposizione
 
 Utili delle imprese
 
 1. Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto
 Stato, a meno che l’impresa non svolga la sua attività nell’altro Stato contraente per
-5
-
-0.672.934.51
-
-Doppia imposizione
-
 mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la
 sua attività, gli utili dell’impresa sono imponibili nell’altro Stato ma soltanto nella
 misura in cui detti utili sono attribuibili alla stabile organizzazione.
@@ -362,23 +354,24 @@ Navigazione marittima ed aerea
 internazionale, di navi o di aeromobili sono imponibili soltanto in questo Stato.
 2. Le disposizioni del paragrafo 1 si applicano parimenti agli utili derivanti dalla
 partecipazione a un fondo comune («pool»), a un esercizio in comune o a un organismo internazionale di esercizio.
+
+6
+
+Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
+
 Art. 9
+
+0.672.934.51
 
 Imprese associate
 
 1. Allorché
 a)
 
-6
-
 un’impresa di uno Stato contraente partecipa, direttamente o indirettamente,
-alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente, o
-
-Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
+alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente; o
 
 b)
-
-0.672.934.51
 
 le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di
 un’impresa dell’altro Stato contraente,
@@ -400,32 +393,28 @@ paragrafo 1 dopo lo spirare dei termini previsti dalla sua legislazione nazional
 ogni caso, dopo lo spirare di sei anni a partire dalla fine dell’anno in cui gli utili
 oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il
 presente paragrafo non è applicabile in caso di frode od omissione volontaria.
-Art. 10
+Art. 104
 
 Dividendi
 
 1. I dividendi pagati da una società residente di uno Stato contraente ad un residente
 dell’altro Stato contraente sono imponibili in detto altro Stato.
-2.3 Tuttavia, tali dividendi sono anche imponibili nello Stato contraente di cui la
-società che paga i dividendi è residente e in conformità della legislazione di detto
-Stato ma, se il beneficiario effettivo dei dividendi è residente nell’altro Stato contraente, l’imposta così applicata non può eccedere il 10 per cento dell’ammontare lordo
-dei dividendi. Questi dividendi sono tuttavia esenti da imposta nel primo Stato
+2.5 Tuttavia, tali dividendi sono anche imponibili nello Stato contraente di cui la
+società che paga i dividendi è residente e in conformità alla legislazione di detto
+Stato, ma, se il beneficiario effettivo dei dividendi è un residente dell’altro Stato
+contraente, l’imposta così applicata non può eccedere il 10 per cento dell’ammontare
+lordo dei dividendi. Questi dividendi sono tuttavia esenti da imposta nel primo Stato
 contraente se il beneficiario è una società (diversa da una società di persone), che
-detiene direttamente almeno il 20 per cento del capitale della società che paga i
+detiene direttamente almeno il 10 per cento del capitale della società che paga i
 dividendi.
-Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità
-di applicazione di dette limitazioni.
-Le disposizioni del presente paragrafo non riguardano l’imposizione della società
-per gli utili con i quali sono pagati i dividendi.
-3.4 Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
-azioni o da altre quote di partecipazione agli utili – ad eccezione dei crediti – nonché
-i redditi di altre quote sociali assoggettati al medesimo regime fiscale dei redditi
-3
-4
 
-Nuovo testo giusta l’art. 1 n. 1 del Prot. del 19 apr. 2006, approvato dall’Ass. fed. il 5 ott.
-2006 e in vigore dal 1° dic. 2006 (RS 0.672.934.511).
-Originario par. 5.
+4
+5
+
+I par. 5 - 7 diventano par. 3 -5 giusta il Prot. del 19 apr. 2006, approvato dall’AF il 5 ott.
+2006 e in vigore dal 1° dic. 2006 (RU 2007 1261 1259; FF 2006 4359).
+Nuovo testo giusta l’art. II del Prot. del 22 set. 2009, approvato dall’AF il 18 giu. 2010 e
+in vigore dal 19 dic. 2010 (RU 2010 5951 5949; FF 2010 1033).
 
 7
 
@@ -433,15 +422,19 @@ Originario par. 5.
 
 Doppia imposizione
 
+Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità
+d’applicazione di queste limitazioni.
+Il presente paragrafo non concerne l’imposizione della società per gli utili destinati
+al pagamento dei dividendi.
+3. Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
+azioni o da altre quote di partecipazione agli utili – ad eccezione dei crediti – nonché
+i redditi di altre quote sociali assoggettati al medesimo regime fiscale dei redditi
 delle azioni secondo la legislazione dello Stato di cui è residente la società distributrice.
-4.5 Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario effettivo dei dividendi, residente di uno Stato contraente, eserciti nell’altro
-Stato contraente di cui la società che paga i dividendi è residente, sia un’attività
-commerciale o industriale per mezzo di una stabile organizzazione ivi situata, sia
-una professione indipendente mediante una base fissa ivi situata, e la partecipazione
-generatrice dei dividendi si ricolleghi effettivamente a detta stabile organizzazione o
-base fissa. In tal caso, trovano applicazione le disposizioni dell’articolo 7 o
-dell’articolo 14, a seconda dei casi.
-5.6 Qualora una società residente di uno Stato contraente ricavi utili o redditi
+4. Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario effettivo dei dividendi, residente di uno Stato contraente, eserciti nell’altro Stato
+contraente di cui la società che paga i dividendi è residente, sia un’attività commerciale o industriale per mezzo di una stabile organizzazione ivi situata, sia una professione indipendente mediante una base fissa ivi situata, e la partecipazione generatrice dei dividendi si ricolleghi effettivamente a detta stabile organizzazione o base
+fissa. In tal caso, trovano applicazione le disposizioni dell’articolo 7 o dell’articolo
+14, a seconda dei casi.
+5. Qualora una società residente di uno Stato contraente ricavi utili o redditi
 dall’altro Stato contraente, detto altro Stato non può applicare alcuna imposta sui
 dividendi pagati dalla società, a meno che tali dividendi siano pagati ad un residente
 di detto altro Stato o che la partecipazione generatrice dei dividendi si ricolleghi
@@ -467,23 +460,18 @@ effettivo degli interessi, residente di uno Stato contraente, eserciti nell’al
 contraente dal quale provengono gli interessi, sia un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi situata, sia una libera professione
 mediante una base fissa ivi situata, ed il credito generatore degli interessi si ricolleghi effettivamente a detta stabile organizzazione o base fissa. In tal caso, trovano
 applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
-4. Se, in conseguenza dì particolari relazioni esistenti tra debitore e beneficiario
-effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati,
-tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato
-convenuto tra debitore e beneficiario effettivo in assenza di dette relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal
-caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione
-5
-6
 
 8
-
-Originario par. 6.
-Originario par. 7.
 
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
 0.672.934.51
 
+4. Se, in conseguenza dì particolari relazioni esistenti tra debitore e beneficiario
+effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati,
+tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato
+convenuto tra debitore e beneficiario effettivo in assenza di dette relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal
+caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione
 di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente
 Convenzione.
 Art. 12
@@ -498,7 +486,7 @@ natura corrisposti per l’uso o la concessione in uso di un diritto d’autore 
 letterarie, artistiche o scientifiche, ivi comprese le pellicole cinematografiche e i film
 o registrazioni su nastri destinati alla televisione o alla radio, di brevetti, marchi di
 fabbrica o di commercio, disegni o modelli, progetti, formule o procedimenti segreti
-o per ìnformazioni concernenti esperienze di carattere industriale, commerciale o
+o per informazioni concernenti esperienze di carattere industriale, commerciale o
 scientifico.
 3. Le disposizioni del. paragrafo 1 non si applicano nel caso in cui il beneficiario dei
 canoni, residente di uno Stato contraente, eserciti nell’altro Stato contraente dal
@@ -523,10 +511,6 @@ nello Stato contraente in cui detti beni sono situati.
 2. Gli utili che un residente della Finlandia ritrae dall’alienazione di azioni d’una
 società che è residente della Svizzera e i cui beni sono principalmente costituiti da
 beni immobili situati nella Svizzera, sono imponibili in Svizzera.
-3. Gli utili che un residente della Svizzera ritrae dall’alienazione di azioni o di altre
-quote sociali di una società residente della Finlandia, sono imponibili in Finlandia a
-condizione che la proprietà di queste azioni o altre quote sociali conferisca al proprietario il diritto di usufrutto indisturbato e permanente dei beni immobili (situati in
-Finlandia) che appartengono alla società.
 
 9
 
@@ -534,6 +518,10 @@ Finlandia) che appartengono alla società.
 
 Doppia imposizione
 
+3. Gli utili che un residente della Svizzera ritrae dall’alienazione di azioni o di altre
+quote sociali di una società residente della Finlandia, sono imponibili in Finlandia a
+condizione che la proprietà di queste azioni o altre quote sociali conferisca al proprietario il diritto di usufrutto indisturbato e permanente dei beni immobili (situati in
+Finlandia) che appartengono alla società.
 4. Gli utili derivanti dall’alienazione di beni mobili facenti parte della proprietà
 aziendale di una stabile organizzazione che un’impresa di uno Stato contraente ha
 nell’altro Stato contraente, ovvero di beni mobili appartenenti ad una base fissa di
@@ -569,17 +557,24 @@ remunerazioni percepite a tal titolo sono imponibili in questo altro Stato.
 2. Nonostante le disposizioni del paragrafo 1, le remunerazioni che un residente di
 uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro
 Stato contraente sono imponibili soltanto nel primo Stato se:
+
+10
+
 a)
 
 il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non
-oltrepassano in totale i 183 giorni nel corso dell’anno civile considerato, e
+oltrepassano in totale i 183 giorni nel corso dell’anno civile considerato; e
 
 b)
 
 le remunerazioni sono pagate da, o per conto di, un datore di lavoro che non
-è residente dell’altro Stato, e
+è residente dell’altro Stato; e
+
+Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
 c)
+
+0.672.934.51
 
 l’onere delle remunerazioni non è sostenuto da una stabile organizzazione o
 da una base fissa che il datore di lavoro ha nell’altro Stato.
@@ -587,12 +582,6 @@ da una base fissa che il datore di lavoro ha nell’altro Stato.
 Tuttavia le disposizioni del paragrafo 1 sono applicabili se non è provato che le
 remunerazioni sono state effettivamente imposte nello Stato di cui l’impiegato è
 residente.
-10
-
-Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
-
-0.672.934.51
-
 3. Nonostante le precedenti disposizioni del presente articolo, le remunerazioni
 percepite da un residente di uno Stato contraente in corrispettivo di un lavoro subordinato svolto a bordo di navi o aeromobili esercitati in traffico internazionale sono
 imponibili in detto Stato.
@@ -629,28 +618,26 @@ ad un cessato impiego, sono imponibili soltanto in detto Stato.
 2. Nonostante il paragrafo 1 e salvo le disposizioni del paragrafo 2 dell’articolo 19,
 le pensioni e gli altri versamenti prestati in virtù della legislazione finlandese concernente l’assicurazione sociale, sono imponibili in Finlandia.
 Art. 19
-
-Funzioni pubbliche
-
 1. a)
 
+Funzioni pubbliche
 Le remunerazioni, diverse dalle pensioni, pagate da uno Stato contraente, da
 una sua suddivisione politica o da un suo ente locale o persona giuridica di
-diritto pubblico a una persona fisica in corrispettivo di servizi resi a tale Stato, suddivisione, ente locale o persona giuridica, sono imponibili soltanto in
-questo Stato.
-
-b)
-
-Tuttavia, tali remunerazioni sono imponibili soltanto nell’altro Stato contraente, di cui la persona fisica è residente, qualora i servizi siano resi in detto
-Stato e la persona fisica
 11
 
 0.672.934.51
 
 Doppia imposizione
 
-(i) abbia la nazionalità di detto Stato, o
+diritto pubblico a una persona fisica in corrispettivo di servizi resi a tale Stato, suddivisione, ente locale o persona giuridica, sono imponibili soltanto in
+questo Stato.
+b)
+
+Tuttavia, tali remunerazioni sono imponibili soltanto nell’altro Stato contraente, di cui la persona fisica è residente, qualora i servizi siano resi in detto
+Stato e la persona fisica
+(i) abbia la nazionalità di detto Stato; o
 (ii) non sia divenuto residente di detto Stato al solo scopo di rendervi i servizi.
+
 2. a)
 
 Le pensioni corrisposte da uno Stato contraente, da una sua suddivisione
@@ -687,19 +674,19 @@ contraente sia un’attività industriale o commerciale per mezzo di una stabile
 ivi situata, cui si ricollega effettivamente il diritto o il bene generatore dei redditi. In
 tale ipotesi trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a
 seconda dei casi.
-Art. 22
-
-Patrimonio
-
-1. Il patrimonio costituito da beni immobili, considerati al paragrafo 2 dell’articolo
-6, posseduto dai un residente di uno Stato contraente e situato nell’altro Stato contraente è imponibile in detto altro Stato.
 
 12
 
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
+Art. 22
+
 0.672.934.51
 
+Patrimonio
+
+1. Il patrimonio costituito da beni immobili, considerati al paragrafo 2 dell’articolo
+6, posseduto dai un residente di uno Stato contraente e situato nell’altro Stato contraente è imponibile in detto altro Stato.
 2. Il patrimonio costituito da azioni o da altre quote sociali ai sensi del paragrafo 4
 dell’articolo 6, posseduto da un residente di uno Stato contraente è imponibile nello
 Stato contraente in cui sono situati i beni immobili che appartengono alla società.
@@ -722,9 +709,9 @@ Eliminazione della doppia imposizione
 seguente:
 a)
 
-Se un residente di Finlandia ritrae redditi o possiede un patrimonio che giusta la presente Convenzione sono imponibili in Svizzera, la Finlandia concede, salve le; disposizioni della lettera b,
+Se un residente di Finlandia ritrae redditi o possiede un patrimonio che giusta la presente Convenzione sono imponibili in Svizzera, la Finlandia concede, salve le disposizioni della lettera b:
 (i) il computo pari all’imposta pagata sul reddito in Svizzera nell’imposta
-dovuta sul reddito di tale residente,
+dovuta sul reddito di tale residente;
 (ii) il computo pari all’imposta pagata sul patrimonio in Svizzera nell’imposta dovuta sul patrimonio di tale residente.
 
 In ambedue i casi l’ammontare computato non può tuttavia eccedere la frazione
@@ -735,17 +722,12 @@ I dividendi pagati da una società residente di Svizzera a una società resident
 di Finlandia sono esentati dall’imposta finlandese se detta società controlla
 direttamente almeno il 10 per cento dei voti della società che paga i dividendi.
 
-...7
-c)8 Quando un residente di Svizzera ritrae redditi o possiede un patrimonio che
-giusta le disposizioni dell’articolo 6 paragrafo 4, dell’articolo 18 paragrafo 2
-o dell’articolo 22 paragrafo 2 sono imponibili in Finlandia, la Finlandia concede
+...6
 
-7
-8
+6
 
-Abrogata dall’art. 2 n. 1 del Prot. del 19 apr. 2006, approvato dall’Ass. fed. il 5 ott. 2006 e
-con effetto dal 1° dic. 2006 (RS 0.672.934.511).
-Originaria lett. d).
+Abrogata dall’art. 2 n. 1 del Prot. del 19 apr. 2006, approvato dall’AF il 5 ott. 2006 e con
+effetto dal 1° dic. 2006 (RU 2007 1261 1259; FF 2006 4359).
 
 13
 
@@ -753,10 +735,10 @@ Originaria lett. d).
 
 Doppia imposizione
 
-(i)
-
-il computo dell’imposta pagata sul reddito in Svizzera nell’imposta
-dovuta sul reddito di tale residente;
+c)7 Quando un residente di Svizzera ritrae redditi o possiede un patrimonio che
+giusta le disposizioni dell’articolo 6 paragrafo 4, dell’articolo 18 paragrafo 2
+o dell’articolo 22 paragrafo 2 sono imponibili in Finlandia, la Finlandia concede
+(i) il computo dell’imposta pagata sul reddito in Svizzera nell’imposta dovuta sul reddito di tale residente;
 (ii) il computo dell’imposta pagata sul patrimonio in Svizzera nell’imposta
 dovuta sul patrimonio di tale residente.
 In ambedue i casi l’ammontare computato non può tuttavia eccedere la frazione
@@ -776,12 +758,16 @@ dell’articolo 10 sono imponibili in Finlandia, la Svizzera accorda, su domanda
 (i) computo dell’imposta pagata in Finlandia, giusta le disposizioni
 dell’articolo 10, sull’imposta svizzera sul reddito di suddetto residente;
 l’ammontare computato non può tuttavia eccedere la frazione dell’imposta svizzera, calcolata prima del computo, che corrisponde a questi
-dividendi, o
-(ii) riduzione forfettaria dell’imposta svizzera, oppure
+dividendi; o
+(ii) riduzione forfettaria dell’imposta svizzera; oppure
 (iii) esenzione parziale dall’imposta svizzera dei dividendi di cui si tratta, di
 almeno l’imposta prelevata in Finlandia sull’ammontare lordo dei dividendi.
 La Svizzera determina il tipo di sgravio applicabile e regola la procedura
 giusta le prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione svizzera per evitare le doppie imposizioni.
+
+7
+
+14
 
 c)
 
@@ -795,25 +781,23 @@ Se una società residente di Svizzera riceve dividendi da una società residente
 di Finlandia, essa fruisce, per quanto riguarda la riscossione dell’imposta
 svizzera afferente a detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse un residente di Svizzera.
 
-3. Se, conformemente a una disposizione della Convenzione, i redditi che un residente di uno Stato contraente riceve o il patrimonio che possiede sono esenti da
-imposta in tale Stato, quest’ultimo può nondimeno prenderli in considerazione per il
-calcolo dell’imposta, sugli altri redditi o sull’altro patrimonio di tale residente.
-
-14
+Originaria lett. d).
 
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
-Art. 24
-
 0.672.934.51
+
+3. Se, conformemente a una disposizione della Convenzione, i redditi che un residente di uno Stato contraente riceve o il patrimonio che possiede sono esenti da
+imposta in tale Stato, quest’ultimo può nondimeno prenderli in considerazione per il
+calcolo dell’imposta, sugli altri redditi o sull’altro patrimonio di tale residente.
+Art. 24
 
 Non discriminazione
 
 1. I nazionali di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione od obbligo ad essa relativo, diversi o più onerosi di
 quelli cui sono o potranno essere assoggettati i nazionali di detto altro Stato che si
 trovino nella stessa situazione. La presente disposizione si applica altresì, nonostante
-le disposizioni dell’articolo 1, alle persone che non sono residenti di uno o di
-entrambi gli Stati contraenti.
+le disposizioni dell’articolo 1, alle persone che non sono residenti di uno o di entrambi gli Stati contraenti.
 2. L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in questo altro Stato meno favorevole dell’imposizione a carico delle imprese di detto altro Stato che svolgono la
 medesima attività. La presente disposizione non può essere interpretata nel senso che
 faccia obbligo a uno Stato contraente di accordare ai residenti dell’altro Stato contraente le deduzioni personali, le esenzioni e le deduzioni d’imposta che esso accorda ai propri residenti in relazione alla loro situazione o ai loro oneri familiari.
@@ -842,16 +826,15 @@ Procedura amichevole
 contraenti comportano o comporteranno per lei un’imposizione non conforme alla
 presente Convenzione, ella può, indipendentemente dai mezzi giuridici previsti dalla
 legislazione nazionale di detti Stati, sottoporre il suo caso all’autorità competente
-dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione del paragrafo 1 dell’articolo 24, a quella dello Stato contraente di cui possiede la nazionalità. Il caso dovrà essere sottoposto entro i tre anni che seguono la
-prima notificazione della misura che comporta un’imposizione non conforme alle
-disposizioni della presente Convenzione.
-
-15
+dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di appli15
 
 0.672.934.51
 
 Doppia imposizione
 
+cazione del paragrafo 1 dell’articolo 24, a quella dello Stato contraente di cui possiede la nazionalità. Il caso dovrà essere sottoposto entro i tre anni che seguono la
+prima notificazione della misura che comporta un’imposizione non conforme alle
+disposizioni della presente Convenzione.
 2. L’autorità competente, se il reclamo le appare fondato e se essa non è in grado di
 giungere ad una soddisfacente soluzione, farà del suo meglio per regolare il caso per
 via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare una tassazione non conforme alla Convenzione. Se le autorità
@@ -864,47 +847,67 @@ eliminare la doppia imposizione nei casi non previsti dalla Convenzione.
 fra di loro al fine di pervenire ad un accordo ai sensi dei paragrafi precedenti. Qualora uno scambio orale di opinioni possa facilitare tale accordo, è possibile ricorrere a
 un colloquio nell’ambito di una commissione composta di rappresentanti delle
 autorità competenti degli Stati contraenti.
-Art. 26
+Art. 268
 
 Scambio di informazioni
 
-1.9 Le autorità competenti degli Stati contraenti si scambiano le informazioni che
-sono verosimilmente rilevanti per:
-a)
-
-l’applicazione delle disposizioni della presente Convenzione;
-
-b)
-
-l’amministrazione o l’osservanza del diritto interno in relazione alle imposte
-contemplate dalla Convenzione in caso di società holding, tuttavia solo su richiesta;
-
-c)
-
-l’applicazione del diritto interno in caso di frode fiscale in relazione alle
-imposte contemplate dalla Convenzione, tuttavia solo su richiesta.
-
-Le informazioni così scambiate devono essere tenute segrete e rivelate solo a persone o autorità (inclusi i tribunali e gli organi amministrativi) che si occupano della
-tassazione, della riscossione o dell’amministrazione, della messa in esecuzione e del
-perseguimento penale oppure della decisione di ricorrere a rimedi giuridici in relazione alle imposte oggetto della presente Convenzione. Queste persone o autorità
-possono utilizzare le informazioni unicamente per questi scopi. Non potranno essere
-scambiate informazioni suscettibili di rivelare segreti commerciali o d’affari, industriali o professionali oppure metodi commerciali. Possono rivelarle nell’ambito di
-una procedura giudiziaria pubblica o in una decisione giudiziaria.
-2. Le disposizioni del presente articolo non possono in nessun caso essere interpretate nel senso di imporre ad uno Stato contraente l’obbligo di adottare misure amministrative in deroga alla propria regolamentazione e alla sua prassi amministrativa, o
-contrarie alla sua sovranità, alla sua sicurezza o all’ordine pubblico, oppure di fornire delle informazioni che non possano essere ottenute in base alla sua propria legislazione o a quella dello Stato che le chiede.
-
-9
+1. Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti in relazione alle imposte considerate nella Convenzione, per
+l’esecuzione della presente Convenzione o per l’applicazione della legislazione
+interna, nella misura in cui l’imposizione relativa a questa legislazione non sia
+contraria alla Convenzione. Lo scambio di informazioni non è limitato dall’articolo 1.
+2. Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono
+tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione
+fiscale di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i
+tribunali e le autorità amministrative) che si occupano dell’accertamento, della
+riscossione delle imposte di cui al paragrafo 1, della messa in esecuzione e del
+perseguimento penale di queste imposte oppure della decisione di ricorrere a rimedi
+giuridici relativi a queste imposte. Queste persone o autorità possono utilizzare le
+informazioni unicamente per questi scopi. Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni
+precedenti, uno Stato contraente può utilizzare le informazioni ricevute ad altri fini,
+se tali informazioni possono essere impiegate per altri scopi secondo la legislazione
+di entrambi gli Stati e se le autorità competenti dello Stato che ha fornito le informazioni ne hanno approvato l’impiego.
+3. I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
+uno Stato contraente:
+8
 
 16
 
-Nuovo testo giusta l’art. 3 del Prot. del 19 apr. 2006, approvato dall’Ass. fed. il 5 ott.
-2006 e in vigore dal 1° dic. 2006 (RS 0.672.934.511).
+Nuovo testo giusta l’art. III del Prot. del 22 set. 2009, approvato dall’AF il 18 giu. 2010 e
+in vigore dal 19 dic. 2010 (RU 2010 5951 5949; FF 2010 1033).
 
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
-Art. 27
-
 0.672.934.51
+
+a)
+
+di eseguire misure amministrative in deroga alle norme legali e alla prassi
+amministrativa di uno o dell’altro Stato contraente;
+
+b)
+
+di fornire informazioni che non possono essere ottenute in virtù della sua legislazione o di quella dello Stato che le chiede;
+
+c)
+
+di fornire informazioni che potrebbero rivelare segreti commerciali o
+d’affari, industriali o professionali oppure metodi commerciali o informazioni la cui comunicazione sarebbe contraria all’ordine pubblico.
+
+4. Qualora, ai sensi del presente articolo, uno Stato contraente chiede informazioni,
+l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le
+informazioni richieste, anche qualora queste informazioni non gli siano utili a fini
+fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni
+previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di
+comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto
+che queste ultime non presentano per lui alcun interesse per la sua legislazione
+fiscale nazionale.
+5. In nessun caso il paragrafo 3 è da interpretare come il rifiuto di comunicare
+informazioni a uno Stato unicamente perché queste sono detenute da una banca, un
+altro istituto finanziario, un mandatario o una persona operante come agente o fiduciario o perché dette informazioni si rifanno ai diritti di proprietà di una persona.
+Nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto
+interno, le autorità fiscali dello Stato richiesto sono autorizzate pertanto a divulgare
+le informazioni menzionate in questo paragrafo.
+Art. 27
 
 Membri di missioni diplomatiche e di rappresentanze consolari
 
@@ -928,15 +931,19 @@ a)
 per quanto concerne le imposte trattenute alla fonte, i redditi percepiti il, o
 dopo il, 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore
 della presente Convenzione;
+17
 
+0.672.934.51
 b)
+
+Doppia imposizione
 
 per quanto concerne le altre imposte sul reddito e sul patrimonio, le imposte
 prelevate per l’anno fiscale che inizia il, o dopo il, 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della presente Convenzione.
 
 3. Nonostante le disposizioni del paragrafo 2, per quanto concerne l’imposta finlandese trattenuta alla fonte conformemente al paragrafo 3 dell’articolo 10, la Convenzione si applicherà ai dividendi pagati per un esercizio della società che procede alla
 distribuzione, che termina il, o dopo il, 1° gennaio 1990.
-4. La Convenzione firmata a Berna il 27 dicembre 195610 tra la Confederazione
+4. La Convenzione firmata a Berna il 27 dicembre 19569 tra la Confederazione
 Svizzera e la Repubblica di Finlandia intesa ad evitare i casi dì doppia imposizione
 in materia di imposte sul reddito e sulla sostanza (qui di seguito indicata quale
 «Convenzione del 1956») non è più applicabile alle imposte cui è applicabile la
@@ -951,17 +958,6 @@ La presente Convenzione rimarrà in vigore sino alla denuncia da parte di uno de
 Stati contraenti. Ciascuno Stato contraente può denunciare la Convenzione per via
 diplomatica con un preavviso di almeno sei mesi per la fine di qualsiasi anno civile.
 In tal caso la Convenzione cesserà di essere applicabile in entrambi gli Stati:
-
-10
-
-[RU 1957 758 733]
-
-17
-
-0.672.934.51
-
-Doppia imposizione
-
 a)
 
 per quanto concerne le imposte trattenute alla fonte, i redditi percepiti il, o
@@ -989,13 +985,17 @@ Othmar Uhl
 
 Iiro Viinanen
 
+9
+
 18
+
+[RU 1957 758 733]
 
 Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
 
 0.672.934.51
 
-Protocollo
+Protocollo10
 
 Il Consiglio federale svizzero
 e
@@ -1009,8 +1009,10 @@ diversa da una persona fisica che è residente di entrambi gli Stati contraenti 
 conto, tra l’altro, della disposizione contenuta nel paragrafo 3 dell’articolo 4 del
 Modello di Convenzione di doppia imposizione dell’OCSE del 1977 in materia di
 imposte sul reddito e sul patrimonio.
-...11
-2.12 Ad articolo 22
+2. Agli articoli 18 e 19
+Resta inteso che il termine «pensioni» di cui agli articoli 18 e 19 non comprende
+soltanto pagamenti ricorrenti, ma anche prestazioni in capitale.
+3. Ad articolo 22
 Se una persona fisica è residente di uno Stato contraente soltanto per una parte
 dell’anno, ed è residente dell’altro Stato contraente per il resto dell’anno, l’imposta
 sul patrimonio per questo anno può, conformemente alle disposizioni dell’articolo
@@ -1018,21 +1020,24 @@ sul patrimonio per questo anno può, conformemente alle disposizioni dell’arti
 fisica; tuttavia, l’imposta così prelevata in ciascuno Stato non può eccedere un
 ammontare pari alla frazione dell’imposta sul patrimonio per l’intero anno, equivalente al periodo (precisato in mesi civili interi) durante il quale la persona fisica era
 residente dello Stato che preleva l’imposta, in rapporto ad un periodo di 12 mesi.
-3.13 Ad articolo 26
-3.1 Con riferimento all’articolo 26 paragrafo 1 lettera b resta inteso che sono scambiate solo le informazioni in possesso delle autorità fiscali o che devono essere
-trasmesse in via ordinaria e che possono essere ottenute dalle stesse autorità fiscali
-in una procedura ordinaria, senza ricorrere a misure specifiche.
-3.2 Resta inteso che, ai sensi dell’articolo 26 paragrafo 1 lettera b, per società
-holding si intendono le società svizzere secondo l’articolo 28 capoverso 2 della
-11
-12
-13
+4. Ad articolo 26
 
-Abrogata dall’art. 4 lett. A del Prot. del 19 apr. 2006, approvato dall’Ass. fed. il 5 ott.
-2006 e con effetto dal 1° dic. 2006 (RS 0.672.934.511).
-Originario n. 3.
-Introdotto dall’art. 3 lett. C del Prot. del 19 apr. 2006, approvato dall’Ass. fed. il 5 ott.
-2006 e in vigore dal 1° dic. 2006 (RS 0.672.934.511).
+10
+
+a)
+
+Resta inteso che lo Stato richiedente domanda uno scambio di informazioni
+solo dopo aver esaurito le fonti abituali di informazioni previste nella sua
+procedura fiscale interna.
+
+b)
+
+Resta inteso che l’assistenza amministrativa prevista all’articolo 26 non
+comprende alcun provvedimento finalizzato alla mera raccolta di prove («fishing expedition»).
+
+Aggiornato dall’art. 4 del Prot. del 19 apr. 2006, approvato dall’AF il 5 ott. 2006
+(RU 2007 1261 1259; FF 2006 4359) e dall’art. IV del Prot. del 22 set. 2009, approvato
+dall’AF il 18 giu. 2010 e in vigore dal 19 dic. 2010 (RU 2010 5951 5949; FF 2010 1033).
 
 19
 
@@ -1040,20 +1045,33 @@ Introdotto dall’art. 3 lett. C del Prot. del 19 apr. 2006, approvato dall’As
 
 Doppia imposizione
 
-legge federale del 14 dicembre 199014 sull’armonizzazione delle imposte federali
-dirette e le società finlandesi equiparabili a queste società svizzere.
-3.3 Resta inteso che l’espressione «frode fiscale» designa un comportamento fraudolento che rappresenta in entrambi gli Stati contraenti un delitto fiscale punibile
-con la pena privativa della libertà.
-3.4 Resta inteso che in caso di frode fiscale il segreto bancario non impedisce di
-reperire presso le banche prove documentali e di trasmetterle all’autorità competente
-dello Stato richiedente. Una comunicazione di informazioni presuppone tuttavia una
-relazione diretta tra il comportamento fraudolento e il provvedimento di assistenza
-amministrativa richiesto.
-3.5 I due Stati contraenti convengono che l’applicazione dell’articolo 26 paragrafo 1
-lettera c nonché delle disposizioni del presente Protocollo presuppone la reciprocità
-giuridica ed effettiva. È inoltre convenuto che l’assistenza amministrativa ai sensi di
-detta lettera non comprende alcun provvedimento finalizzato alla mera raccolta di
-prove (‹fishing expeditions›).
+c)
+
+Resta inteso che nella richiesta di assistenza amministrativa ai sensi
+dell’articolo 26 della Convenzione la competente autorità fiscale dello Stato
+richiedente fornisce le seguenti informazioni alla competente autorità fiscale
+dello Stato richiesto:
+(i) il nome e l’indirizzo della persona o delle persone oggetto del controllo
+o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti
+l’identificazione della persona o delle persone (data di nascita, stato civile o codice fiscale);
+(ii) il periodo oggetto della domanda;
+(iii) una descrizione delle informazioni ricercate, in particolare la forma in
+cui lo Stato richiedente desidera ricevere le informazioni dallo Stato richiesto;
+(iv) lo scopo fiscale per cui le informazioni sono state richieste;
+(v) il nome e l’indirizzo della persona per cui vi è motivo di ritenere che sia
+in possesso delle informazioni richieste.
+
+d)
+
+Resta inoltre inteso che, sulla base dell’articolo 26 della Convenzione, gli
+Stati contraenti non sono tenuti a procedere a uno scambio di informazioni
+spontaneo o automatico.
+
+e)
+
+Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
+richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
+
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato il
 presente Protocollo.
 Fatto in duplice esemplare a Helsinki, il 16 dicembre 1991, nelle lingue tedesca,
@@ -1070,8 +1088,69 @@ Othmar Uhl
 
 Iiro Viinanen
 
-14
-
 20
 
-RS 642.14
+Imposte sul reddito e sul patrimonio – Conv. con la Finlandia
+
+0.672.934.51
+
+Articolo 5 paragrafo 2 del Protocollo del 19 aprile 200611
+2. Il presente Protocollo, che costituisce parte integrante della Convenzione e del
+Protocollo, entra in vigore trenta giorno dopo la data dell’ultima notificazione di cui
+al paragrafo 1 e le sue disposizioni sono applicabili in entrambi gli Stati contraenti:
+a)
+
+fatta salva la lettera b, alle imposte trattenute alla fonte sui dividendi, che
+scadono il, o dopo il, primo giorno dell’anno successivo all’entrata in vigore
+del presente Protocollo;
+
+b)
+
+alle imposte sui dividendi trattenute alla fonte scaduti il, o dopo il, 1° gennaio 2006 realizzati da una società (diversa da una società di persone) che detiene direttamente almeno il 20 per cento del capitale della società che paga i
+dividendi, a condizione che il presente Protocollo entri in vigore nel 2006;
+
+c)
+
+con riferimento alle richieste di scambio di informazioni secondo l’articolo
+26 paragrafo 1 lettera a, le informazioni sono scambiate il, o dopo il, 1° gennaio dell’anno successivo all’entrata in vigore del presente Protocollo;
+
+d)
+
+con riferimento alle richieste di scambio di informazioni secondo l’articolo 26 paragrafo 1 lettera b, le informazioni sono scambiate per ogni anno
+fiscale che inizia il, o dopo il, 1° gennaio dell’anno successivo all’entrata in
+vigore del presente Protocollo;
+
+e)
+
+con riferimento alle richieste di scambio di informazioni secondo l’articolo 26 paragrafo 1 lettera c, le informazioni sono scambiate per quanto concerne i delitti commessi il, o dopo il, 1° gennaio dell’anno successivo
+all’entrata in vigore del presente Protocollo.
+
+Articolo V paragrafo 2 del Protocollo del 22 settembre 200912
+2. Il presente Protocollo, che costituisce parte integrante della Convenzione e del
+Protocollo, entra in vigore 30 giorni dopo la data dell’ultima notificazione di cui al
+paragrafo 1 e le sue disposizioni sono applicabili in entrambi gli Stati contraenti:
+
+11
+12
+
+a)
+
+con riferimento al paragrafo 2 dell’articolo 10 della Convenzione, a dividendi esigibili il 1° gennaio dell’anno civile successivo a quello dell’entrata
+in vigore del presente Protocollo, o dopo tale data;
+
+b)
+
+con riferimento all’articolo 26 della Convenzione, alle richieste di scambio
+di informazioni relative all’anno fiscale che inizia il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del presente Protocollo, o dopo
+tale data.
+
+RU 2007 1261 1259; FF 2006 4359
+RU 2010 5951 5949; FF 2010 1033
+
+21
+
+0.672.934.51
+
+22
+
+Doppia imposizione

@@ -4,8 +4,8 @@ sr: "0.672.934.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/234_234_234"
 title: "Abkommen vom 16. Dezember 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/234_234_234/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-234_234_234-20061201-de-pdf-a.pdf"
+version: "2010-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/234_234_234/20101219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-234_234_234-20101219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen am 16. Dezember 1991
 Von der Bundesversammlung genehmigt am 30. September 19921
 In Kraft getreten durch Notenaustausch am 26. Dezember 1993
 
-(Stand am 1. Dezember 2006)
+(Stand am 19. Dezember 2010)
 
 Der Schweizerische Bundesrat
 und
@@ -48,16 +48,16 @@ Gesamteinkommen, vom Gesamtvermögen oder von Teilen des Einkommens oder
 des Vermögens erhoben werden, einschliesslich der Steuern vom Gewinn aus der
 Veräusserung beweglichen oder unbeweglichen Vermögens, der Lohnsummensteuern sowie der Steuern vom Vermögenszuwachs.
 3. Zu den bestehenden Steuern, für die das Abkommen gilt, gehören
-a)
-
-in Finnland:
-(i) die staatliche Einkommen- und Vermögensteuer;
-(ii) die Gemeindesteuer;
-(iii) die Kirchensteuer, und
+a)2 in Finnland:
+(i) die staatliche Einkommenssteuer,
+(ii) die Körperschaftssteuer,
 
 AS 1994 234; BBl 1992 II 1510
 1
 AS 1994 233
+2
+Fassung gemäss Art. I des Prot. vom 22. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 19. Dez. 2010 (AS 2010 5951 5949; BBl 2010 1171).
 
 1
 
@@ -65,9 +65,12 @@ AS 1994 233
 
 Doppelbesteuerung
 
-(iv) die im Abzugswege an der Quelle erhobene Steuer von Einkünften
-nichtansässiger Personen;
-(im folgenden als «finnische Steuer» bezeichnet);
+(iii) die Gemeindesteuer,
+(iv) die Kirchensteuer,
+(v) die im Abzugswege an der Quelle erhobene Steuer von Zinsen, und
+(vi) die im Abzugswege an der Quelle erhobene Steuer von Einkünften
+nicht ansässiger Personen,
+(im Folgenden als «finnische Steuer» bezeichnet);
 b)
 
 in der Schweiz:
@@ -115,18 +118,18 @@ e)
 bedeuten die Ausdrücke «Unternehmen eines Vertragsstaats» und «Unternehmen des anderen Vertragsstaats», je nachdem, ein Unternehmen, das von
 einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein Unternehmen, das von einer im anderen Vertragsstaat ansässigen Person betrieben wird,
 
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
+
+0.672.934.51
+
 f)
 
 bedeutet der Ausdruck «Staatsangehöriger»:
 (i) eine natürliche Person, die die Staatsangehörigkeit eines Vertragsstaats
 besitzt; und
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
-
-0.672.934.51
-
 (ii) eine juristische Person, Personengesellschaft oder andere Personenvereinigung, die nach dem in einem Vertragsstaat geltenden Recht errichtet
 worden ist;
+
 g)
 
 bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Seeschiff oder Luftfahrzeug, das von einem Unternehmen eines Vertragsstaats betrieben wird, es sei denn, das Seeschiff oder Luftfahrzeug wird
@@ -136,7 +139,8 @@ h)
 
 bedeutet der Ausdruck «zuständige Behörde»:
 (i) in Finnland das Finanzministerium oder dessen bevollmächtigten Vertreter;
-(ii) in der Schweiz den Direktor der Eidgenössischen Steuerverwaltung oder seinen bevollmächtigten Vertreter.
+(ii) in der Schweiz den Direktor der Eidgenössischen Steuerverwaltung
+oder seinen bevollmächtigten Vertreter.
 
 2. Bei der Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der
 Zusammenhang nichts anderes erfordert, jeder im Abkommen nicht definierte Ausdruck die Bedeutung, die ihm nach dem Recht dieses Staates über die Steuern zukommt, für die das Abkommen gilt.
@@ -166,16 +170,17 @@ ihrer Lebensinteressen hat, oder verfügt sie in keinem der Staaten über eine
 ständige Wohnstätte, so gilt sie als in dem Staat ansässig, in dem sie ihren
 gewöhnlichen Aufenthalt hat;
 
+3
+
+0.672.934.51
+
+Doppelbesteuerung
+
 c)
 
 hat die Person ihren gewöhnlichen Aufenthalt in beiden Staaten oder in keinem der Staaten, so gilt sie als in dem Staat ansässig, dessen Staatsangehöriger sie ist;
 
-3
-
-0.672.934.51
 d)
-
-Doppelbesteuerung
 
 ist die Person Staatsangehöriger beider Staaten oder keines der Staaten, so
 regeln die zuständigen Behörden der Vertragsstaaten die Frage in gegenseitigem Einvernehmen.
@@ -244,7 +249,7 @@ e)
 
 eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten wird, für das Unternehmen andere Tätigkeiten auszuüben, die vorbereitender Art sind oder eine Hilfstätigkeit darstellen;
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 f)
 
@@ -336,7 +341,7 @@ behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmunge
 
 6
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 Art. 8
 
@@ -382,7 +387,7 @@ Berichtigung wären, erzielt hätte, mehr als sechs Jahre verflossen sind. Diese
 7
 
 0.672.934.51
-Art. 10
+Art. 103
 
 Doppelbesteuerung
 
@@ -391,25 +396,25 @@ Dividenden
 1. Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine im
 anderen Vertragsstaat ansässige Person zahlt, können im anderen Staat besteuert
 werden.
-2.2 Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die
-Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates
-besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Dividenden im anderen Vertragsstaat ansässig ist, 10 Prozent des Bruttobetrags der Dividenden nicht übersteigen. Diese Dividenden sind jedoch von der Steuer im erstgenannten Staat befreit, wenn der Nutzungsberechtigte eine Gesellschaft (jedoch
-keine Personengesellschaft) ist, die unmittelbar über mindestens 20 Prozent des
-Kapitals der die Dividenden zahlenden Gesellschaft verfügt.
+2.4 Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die
+Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Dividenden
+im anderen Vertragsstaat ansässig ist, 10 Prozent des Bruttobetrags der Dividenden
+nicht übersteigen. Diese Dividenden sind jedoch von der Steuer im erstgenannten
+Staat befreit, wenn der Nutzungsberechtigte eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar über mindestens 10 Prozent des Kapitals der die
+Dividenden zahlenden Gesellschaft verfügt.
 Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmungen durchzuführen sind.
 Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die
 Gewinne, aus denen die Dividenden gezahlt werden.
-3.3 Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
-aus Aktien oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach
-dem Recht des Staates, in dem die ausschüttende Gesellschaft ansässig ist, den
-Einkünften aus Aktien steuerlich gleichgestellt sind.
-4.4 Die Absätze 1, 2 und 3 sind nicht anzuwenden, wenn der in einem Vertragsstaat
+3. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte aus
+Aktien oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem
+Recht des Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien steuerlich gleichgestellt sind.
+4. Die Absätze 1, 2 und 3 sind nicht anzuwenden, wenn der in einem Vertragsstaat
 ansässige Nutzungsberechtigte im anderen Vertragsstaat, in dem die die Dividenden
 zahlende Gesellschaft ansässig ist, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebstätte oder eine selbständige Arbeit durch eine dort gelegene feste
 Einrichtung ausübt und die Beteiligung, für die die Dividenden gezahlt werden,
 tatsächlich zu dieser Betriebstätte oder festen Einrichtung gehört. In diesem Fall ist
 Artikel 7 beziehungsweise Artikel 14 anzuwenden.
-5.5 Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
+5. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
 Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
 eine im anderen Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
 die die Dividenden gezahlt werden, tatsächlich zu einer im anderen Staat gelegenen
@@ -418,20 +423,19 @@ Steuer für nichtausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
 Dividenden oder die nichtausgeschütteten Gewinne ganz oder teilweise aus im
 anderen Staat erzielten Gewinnen oder Einkünften bestehen.
 
-2
 3
+
 4
-5
 
 8
 
-Fassung gemäss Art. 1 Ziff. 1 des Prot. vom 19. April 2006, von der BVers genehmigt am
-5. Okt. 2006 und in Kraft seit 1. Dez. 2006 (SR 0.672.934.511).
-Ursprünglich Ziff. 5
-Ursprünglich Ziff. 6
-Ursprünglich Ziff. 7
+Gemäss Art. 1 des Prot. vom 19. April 2006, von der BVers genehmigt am 5. Okt. 2006
+und in Kraft seit 1. Dez. 2006 wurden die ursprünglichen Ziff. 5–7 zu Ziff. 3–5
+(AS 2007 1261 1259; BBl 2006 4771).
+Fassung gemäss Art. II des Prot. vom 22. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 19. Dez. 2010 (AS 2010 5951 5949; BBl 2010 1171).
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 Art. 11
 
@@ -451,8 +455,9 @@ Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Forderung, fü
 die Zinsen gezahlt werden, tatsächlich zu dieser Betriebstätte oder festen Einrichtung gehört. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
 4. Bestehen zwischen dem Schuldner und dem Nutzungsberechtigten oder zwischen
 jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen deshalb
-die Zinsen, gemessen an der zugrunde liegenden Forderung, den Betrag, den Schuldner und Nutzungsberechtigter ohne diese Beziehungen vereinbart hätten, so wird
-dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der
+die Zinsen, gemessen an der zugrunde liegenden Forderung, den Betrag, den
+Schuldner und Nutzungsberechtigter ohne diese Beziehungen vereinbart hätten, so
+wird dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der
 übersteigende Betrag nach dem Recht eines jeden Vertragsstaats und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
 Art. 12
 
@@ -519,7 +524,7 @@ Ausübung ihrer Tätigkeit gewöhnlich eine feste Einrichtung zur Verfügung ste
 Steht ihr eine solche feste Einrichtung zur Verfügung, so können die Einkünfte im
 10
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 0.672.934.51
 
@@ -628,7 +633,7 @@ natürliche Person ansässig ist, besteuert werden, wenn sie ein Staatsangehöri
 
 12
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 0.672.934.51
 
@@ -712,8 +717,8 @@ Dividenden, die eine in der Schweiz ansässige Gesellschaft an eine in Finnland 
 wenn diese unmittelbar über mindestens 10 vom Hundert der Stimmrechte
 der die Dividenden zahlenden Gesellschaft verfügt.
 
-...6
-c)7 Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen und können diese Einkünfte oder dieses Vermögen nach Artikel 6 Absatz 4, Artikel 18 Absatz 2 oder Artikel 22 Absatz 2 in Finnland besteuert
+…5
+c)6 Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen und können diese Einkünfte oder dieses Vermögen nach Artikel 6 Absatz 4, Artikel 18 Absatz 2 oder Artikel 22 Absatz 2 in Finnland besteuert
 werden, rechnet Finnland
 (i) auf die vom Einkommen dieser Person zu erhebende Steuer den Betrag
 an, der der in der Schweiz gezahlten Steuer vom Einkommen entspricht;
@@ -722,18 +727,18 @@ an, der der in der Schweiz gezahlten Steuer vom Vermögen entspricht.
 Der anzurechnende Betrag darf jedoch in beiden Fällen den Teil der vor der
 Anrechnung ermittelten Steuer vom Einkommen oder vom Vermögen nicht
 übersteigen, der auf die Einkünfte, die in der Schweiz besteuert werden können oder auf das Vermögen, das dort besteuert werden kann, entfällt.
-6
+5
 
-7
+6
 
 14
 
-Aufgehoben durch Art. 2 Ziff. 1des Prot. vom 19. April 2006, von der BVers genehmigt
-am
-5. Okt. 2006 und mit Wirkung seit 1. Dez. 2006 (SR 0.672.934.511).
+Aufgehoben durch Art. 2 Ziff. 1 des Prot. vom 19. April 2006, von der BVers genehmigt
+am 5. Okt. 2006 und mit Wirkung seit 1. Dez. 2006 (AS 2007 1261 1259;
+BBl 2006 4771).
 Ursprünglich Bst. d
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 0.672.934.51
 
@@ -781,7 +786,9 @@ Gleichbehandlung
 1. Staatsangehörige eines Vertragsstaats dürfen im anderen Vertragsstaat keiner
 Besteuerung oder damit zusammenhängenden Verpflichtung unterworfen werden,
 die anders oder belastender ist als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen Staatsangehörige des anderen Staates unter gleichen
-Verhältnissen unterworfen sind oder unterworfen werden können. Diese Bestim15
+Verhältnissen unterworfen sind oder unterworfen werden können. Diese Bestim-
+
+15
 
 0.672.934.51
 
@@ -821,7 +828,7 @@ vermieden wird. Falls die zuständigen Behörden eine Einigung herbeiführen, we
 
 16
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 0.672.934.51
 
@@ -834,48 +841,67 @@ Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
 Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
 zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
-Art. 26
+Art. 267
 
 Informationsaustausch
 
-1.8 Die zuständigen Behörden der Vertragstaaten tauschen die Informationen aus,
-die voraussichtlich erheblich sind:
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern
+voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung
+nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1
+nicht eingeschränkt.
+2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich
+der Gerichte und der Verwaltungsbehörden) zugänglich gemacht werden, die mit der
+Veranlagung oder der Erhebung, mit der Vollstreckung oder der Strafverfolgung
+oder mit der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten
+Steuern befasst sind. Diese Personen oder Behörden dürfen die Informationen nur
+für diese Zwecke verwenden. Sie dürfen die Informationen in einem öffentlichen
+Gerichtsverfahren oder in einer Gerichtsentscheidung offenlegen. Ungeachtet der
+vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen
+für andere Zwecke verwenden, wenn solche Informationen nach dem Recht beider
+Staaten für solche andere Zwecke verwendet werden dürfen und die zuständige
+Behörde desjenigen Staates, der die Informationen erteilt hat, dieser anderen Verwendung zustimmt.
+3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
 a)
 
-zur Durchführung der Vorschriften dieses Abkommens;
+7
 
-b)
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der
+Verwaltungspraxis dieses oder des andern Vertragsstaats abweichen;
 
-zur Verwaltung oder Durchsetzung von innerstaatlichem Recht in Bezug auf
-die unter das Abkommen fallenden Steuern im Falle von Holdinggesellschaften, jedoch nur auf Verlangen;
-
-c)
-
-zur Durchführung von innerstaatlichem Recht bei Steuerbetrug in Bezug auf
-die unter das Abkommen fallenden Steuern, jedoch nur auf Verlangen.
-
-Jede auf diese Weise ausgetauschte Auskunft soll geheim gehalten und nur Personen
-und Behörden (einschliesslich der Gerichte und Verwaltungsbehörden) zugänglich
-gemacht werden, die mit der Veranlagung, Erhebung oder Verwaltung, der Vollstreckung oder Strafverfolgung oder mit der Entscheidung von Rechtsmitteln hinsichtlich der unter dieses Abkommen fallenden Steuern befasst sind. Diese Personen
-oder Behörden dürfen die Informationen nur für diese Zwecke verwenden. Auskünfte, die irgendein Handels-, Geschäfts-, gewerbliches oder Berufsgeheimnis oder
-ein Geschäftsverfahren offenbaren würden, dürfen nicht ausgetauscht werden. Sie
-dürfen die Informationen in einem öffentlichen Gerichtsverfahren oder in einer
-Gerichtsentscheidung offen legen.
-2. Die Bestimmungen dieses Artikels dürfen auf keinen Fall dahin ausgelegt werden, dass sie einem der Vertragsstaaten die Verpflichtung auferlegen, Verwaltungsmassnahmen durchzuführen, die von seinen Vorschriften und seiner Verwaltungspraxis abweichen oder die seiner Souveränität, Sicherheit oder dem Ordre public
-widersprechen, oder Angaben zu vermitteln, die nicht auf Grund seiner eigenen oder
-auf Grund der Gesetze des ersuchenden Staates beschafft werden können.
-
-8
-
-Fassung gemäss Art. 3 des Prot. vom 19. April 2006, von der BVers genehmigt am
-5. Okt. 2006 und in Kraft seit 1. Dez. 2006 (SR 0.672.934.511).
+Fassung gemäss Art. III des Prot. vom 22. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 19. Dez. 2010 (AS 2010 5951 5949; BBl 2010 1171).
 
 17
 
 0.672.934.51
-Art. 27
 
 Doppelbesteuerung
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder auf dem üblichen
+Verwaltungsweg dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+4. Ersucht ein Vertragsstaat gemäss diesem Artikel um Informationen, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn dieser andere Staat diese Informationen für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden
+Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei
+diese jedoch nicht so auszulegen sind, dass ein Vertragsstaat die Erteilung von
+Informationen nur deshalb ablehnen kann, weil er sie für innerstaatliche Zwecke
+nicht benötigt.
+5. Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer
+Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder
+Treuhänder befinden oder weil sie sich auf Beteiligungen an einer Person beziehen.
+Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats über die
+Befugnis, die Offenlegung der in diesem Absatz genannten Informationen durchzusetzen.
+Art. 27
 
 Mitglieder diplomatischer Missionen und konsularischer
 Vertretungen
@@ -896,6 +922,13 @@ Inkrafttreten
 2. Das Abkommen tritt am dreissigsten Tag nach dem Tag der letzten der in Absatz
 1 erwähnten Notifikationen in Kraft, und seine Bestimmungen finden in beiden
 Staaten Anwendung
+
+18
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
+
+0.672.934.51
+
 a)
 
 hinsichtlich der an der Quelle erhobenen Steuern auf die Einkünfte, die am
@@ -912,28 +945,20 @@ werden.
 3. Ungeachtet des Absatzes 2 findet das Abkommen hinsichtlich der an der Quelle
 erhobenen finnischen Steuer im Sinne des Artikels 10 Absatz 3 Anwendung auf
 Dividenden, die für ein Geschäftsjahr der die Ausschüttung vornehmenden Gesellschaft gezahlt werden, das am oder nach dem 1. Januar 1990 endet.
-4. Das am 27. Dezember 19569 in Bern unterzeichnete Abkommen zwischen der
+4. Das am 27. Dezember 19568 in Bern unterzeichnete Abkommen zwischen der
 Schweizerischen Eidgenossenschaft und der Republik Finnland zur Vermeidung der
 Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (im folgenden als «Abkommen von 1956» bezeichnet) findet nicht mehr Anwendung auf Steuern, auf die dieses Abkommen nach Absatz 2 anzuwenden ist. Das
 Abkommen von 1956 tritt ausser Kraft nach dem Tag, an dem es nach dem vorstehenden Absatz letztmals Anwendung findet.
-
-9
-
-18
-
-[AS 1957 733]
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
-
 Art. 29
-
-0.672.934.51
 
 Kündigung
 
 Dieses Abkommen bleibt in Kraft, solange es nicht von einem Vertragsstaat gekündigt wird. Jeder Vertragsstaat kann das Abkommen auf diplomatischem Weg unter
 Einhaltung einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. In diesem Fall findet das Abkommen in beiden Staaten nicht mehr
 Anwendung
+
+8
+
 a)
 
 hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am oder
@@ -945,6 +970,14 @@ hinsichtlich der übrigen Steuern vom Einkommen und vom Vermögen auf
 die Steuern, die für Steuerjahre erhoben werden, die am oder nach dem
 1. Januar des Kalenderjahres beginnen, das auf das Kalenderjahr folgt, in
 dem die Kündigung ausgesprochen ist.
+
+[AS 1957 733]
+
+19
+
+0.672.934.51
+
+Doppelbesteuerung
 
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Abkommen unterschrieben.
@@ -962,13 +995,13 @@ Othmar Uhl
 
 Iiro Viinanen
 
-19
+20
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
 
 0.672.934.51
 
-Doppelbesteuerung
-
-Protokoll
+Protokoll9
 
 Der Schweizerische Bundesrat
 und
@@ -976,13 +1009,17 @@ die Regierung der Republik Finnland
 haben anlässlich der heutigen Unterzeichnung des Abkommens zwischen der
 Schweizerischen Eidgenossenschaft und der Republik Finnland zur Vermeidung der
 Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (nachstehend «Abkommen» genannt) die nachstehenden Bestimmungen vereinbart, die Bestandteil des Abkommens sind:
+
 1. Zu Artikel 4 Absatz 3
 Ist eine andere als eine natürliche Person in beiden Vertragsstaaten ansässig, so wird
 bei der Bestimmung des Vorrangs im Verständigungsverfahren, inter alia, die in
 Artikel 4 Absatz 3 des OECD-Musterabkommens von 1977 zur Vermeidung der
 Doppelbesteuerung des Einkommens und des Vermögens enthaltene Regel herangezogen.
-...10
-2.11 Zu Artikel 22
+2. Zu den Art. 18 und 19
+Es besteht Einvernehmen darüber, dass der in den Artikeln 18 und 19 verwendete
+Ausdruck «Ruhegehälter» nicht nur wiederkehrende Zahlungen, sondern auch
+Kapitalleistungen umfasst.
+3. Zu Artikel 22
 Ist eine natürliche Person nur während eines Teils des Jahres in einem Vertragsstaat
 ansässig und ist sie während des übrigen Teils des Jahres im anderen Vertragsstaat
 ansässig, kann die Steuer vom Vermögen für dieses Jahr nach Artikel 22 von jedem
@@ -990,44 +1027,59 @@ Staat nach Massgabe der Ansässigkeit der betreffenden natürlichen Person erhob
 werden; die in jedem Staat erhobene Steuer darf aber jenen Teilbetrag der auf ein
 ganzes Jahr entfallenden Steuer vom Vermögen nicht übersteigen, der dem Verhältnis des Zeitraumes (in ganzen Kalendermonaten), während dem die natürliche
 Person im Staat, der die Steuer erhebt, ansässig war, zum Zeitraum von zwölf Monaten entspricht.
-3.12 Zu Artikel 26
-3.1 Mit Bezug auf Artikel 26 Absatz 1 Buchstabe b besteht Einvernehmen darüber,
-dass einzig Informationen ausgetauscht werden können, die sich im Besitz der
-Steuerbehörden befinden oder ordentlicherweise einzureichen sind und von den
-Steuerbehörden in ordentlichen Verfahren beschafft werden können, ohne dass
-spezifische Massnahmen notwendig sind.
 
-10
-11
-12
+9
 
-20
+Bereinigt gemäss Art. 4 des Prot. vom 19. April 2006, von der BVers genehmigt am
+5. Okt. 2006 (AS 2007 1261 1259; BBl 2006 4771) und IV des Prot. vom 22. Sept. 2009,
+von der BVers genehmigt am 18. Juni 2010 und in Kraft seit 19. Dez. 2010
+(AS 2010 5951 5949; BBl 2010 1171).
 
-Aufgehoben durch Art. 4 Bst. A des Prot. vom 19. April 2006, von der BVers genehmigt
-am 5. Okt. 2006 und mit Wirkung seit 1. Dez. 2006 (SR 0.672.934.511).
-Ursprünglich Ziff. 3
-Eingefügt durch Art. 4 Bst. C des Prot. vom 19. April 2006, von der BVers genehmigt am
-5. Okt. 2006 und in Kraft seit 1. Dez. 2006 (SR 0.672.934.511).
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Finnland
+21
 
 0.672.934.51
 
-3.2 Es besteht Einvernehmen, dass im Sinne von Artikel 26 Absatz 1 Buchstabe b
-als Holdinggesellschaften Schweizer Gesellschaften nach Artikel 28 Absatz 2 des
-Steuerharmonisierungsgesetzes vom 14. Dezember 199013 und finnische Gesellschaften, die diesen schweizerischen Gesellschaften entsprechen, gelten.
-3.3 Es besteht Einvernehmen, dass der Ausdruck ‹Steuerbetrug› ein betrügerisches
-Verhalten bedeutet, welches nach dem Recht beider Staaten als Steuervergehen gilt
-und mit Freiheitsstrafe bedroht ist.
-3.4 Es besteht Einvernehmen, dass das Bankgeheimnis der Beschaffung von
-Urkundenbeweisen bei Banken und der Weiterleitung dieser Beweise an die zuständige Behörde des ersuchenden Staates in Fällen von Steuerbetrug nicht entgegensteht. Eine Auskunftserteilung setzt aber voraus, dass zwischen dem betrügerischen
-Verhalten und der gewünschten Amtshilfemassnahme ein direkter Zusammenhang
-besteht.
-3.5 Beide Vertragsstaaten stimmen überein, dass die Anwendung von Artikel 26
-Absatz 1 Buchstabe c und der Bestimmungen des Protokolls die rechtliche und
-tatsächliche Reziprozität voraussetzt. Es besteht ferner Einigkeit, dass die Amtshilfe
-im Sinne dieses Buchstabens keine Massnahmen einschliesst, die der blossen
-Beweisausforschung dienen (‹fishing expeditions›).
+Doppelbesteuerung
+
+4. Zu Artikel 26
+
+22
+
+a)
+
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
+
+b)
+
+Es besteht Einvernehmen darüber, dass die in Artikel 26 vorgesehene Amtshilfe nicht Massnahmen einschliesst, die lediglich der Beweisausforschung
+dienen («fishing expeditions»).
+
+c)
+
+Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
+Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 26 des Abkommens den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+(i) den Namen und die Adresse der in eine Überprüfung oder Untersuchung einbezogenen Person(en) und, sofern verfügbar, weitere Angaben welche die Identifikation dieser Person(en) erleichtern, wie das Geburtsdatum, den Zivilstand oder die Steuernummer;
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) den Namen und die Adresse des mutmasslichen Inhabers der verlangten
+Informationen.
+
+d)
+
+Es besteht im Weiteren Einvernehmen darüber, dass Artikel 26 des Abkommens die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder spontaner Basis auszutauschen.
+
+e)
+
+Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben,
+bevor die Informationen an den ersuchenden Staat übermittelt werden. Es
+besteht im Weiteren Einvernehmen darüber, dass diese Bestimmung dazu
+dient, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezweckt, den wirksamen Informationsaustausch zu verhindern oder übermässig zu verzögern.»
+
+Steuern vom Einkommen und vom Vermögen. Abk. mit Finnland
+
+0.672.934.51
 
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Protokoll unterschrieben.
@@ -1045,14 +1097,65 @@ Othmar Uhl
 
 Iiro Viinanen
 
-13
-
-SR 642.14
-
-21
+23
 
 0.672.934.51
 
-22
-
 Doppelbesteuerung
+
+Artikel 5 Absatz 2 des Protokolls vom 19. April 200610
+2. Dieses Protokoll, das integrierender Bestandteil des Abkommens und des Protokolls ist, tritt dreissig Tage nach dem Datum der späteren der in Absatz 1 erwähnten
+Notifikationen in Kraft, und seine Bestimmungen finden in beiden Staaten Anwendung:
+a)
+
+vorbehaltlich des Buchstabens b hinsichtlich der an der Quelle erhobenen
+Steuern auf Dividenden, die am oder nach dem ersten Tag des auf das Inkrafttreten dieses Protokolls folgenden Jahres fällig werden;
+
+b)
+
+hinsichtlich der an der Quelle erhobenen Steuern auf Dividenden, die von
+einer Gesellschaft (jedoch keiner Personengesellschaft) erzielt werden, die
+unmittelbar über mindestens 20 Prozent des Kapitals der die Dividenden
+zahlenden Gesellschaft verfügt, auf Dividenden, die am oder nach dem 1.
+Januar 2006 fällig werden, vorausgesetzt, dass dieses Protokoll im Jahr 2006
+in Kraft tritt;
+
+c)
+
+hinsichtlich der Ersuchen um Informationsaustausch nach Artikel 26 Absatz
+1 Buchstabe a werden Informationen am oder nach dem 1. Januar des auf
+das Inkrafttreten dieses Protokoll folgenden Jahres ausgetauscht;
+
+d)
+
+hinsichtlich der Ersuchen um Informationsaustausch nach Artikel 26 Absatz
+1 Buchstabe b werden Informationen für jedes Steuerjahr ausgetauscht, das
+am oder nach dem 1. Januar des auf das Inkrafttreten dieses Protokoll folgenden Jahres beginnt;
+
+e)
+
+hinsichtlich der Ersuchen um Informationsaustausch nach Artikel 26 Absatz
+1 Buchstabe c werden Informationen betreffend Vergehen ausgetauscht, die
+nach dem 1. Januar des auf das Inkrafttreten dieses Protokoll folgenden Jahres begangen wurden.
+
+Artikel V Absatz 2 des Protokolls vom 22. September 200911
+2. Dieses Protokoll, das integrierender Bestandteil des Abkommens und des Protokolls ist, tritt dreissig Tage nach dem Datum der späteren der in Absatz 1 erwähnten
+Notifikationen in Kraft, und seine Bestimmungen finden in beiden Staaten Anwendung:
+
+10
+11
+
+24
+
+a)
+
+in Bezug auf Artikel 10 Absatz 2 des Abkommens für Dividenden, die am
+oder nach dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Jahres fällig werden;
+
+b)
+
+in Bezug auf Artikel 26 des Abkommens auf Ersuchen um Informationsaustausch betreffend Steuerjahre, die am oder nach dem 1. Januar des auf das
+Inkrafttreten dieses Protokolls folgenden Jahres beginnen.
+
+Art. 5 Ziff. 2 des Prot. vom 19. April 2006 (AS 2007 1261 1259; BBl 2006 4771)
+Art. V Ziff. 2 des Prot. vom 22. Sept. 2009 (AS 2010 5951 5949; BBl 2010 1171)
