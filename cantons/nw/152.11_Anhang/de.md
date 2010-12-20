@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2010-09-07"
-source: "https://www.lexfind.ch/tolv/68043/de"
+version: "2010-12-21"
+source: "https://www.lexfind.ch/tolv/68044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -137,8 +137,6 @@ Voranschlag, Staatsrechnung, Finanzplanung
 
 Verwaltung des Finanzvermögens und der Fonds
 
-c.
-
 4.
 
 Staatsanleihen, Darlehen
@@ -170,6 +168,11 @@ Telefon-, Drucksachen- und Materialzentrale
 11.
 
 Mobiliar, Maschinen und Geräte
+
+12. 6
+c.
+
+Pflegefinanzierung (Beitragsleistungen)
 
 Steueramt
 
@@ -408,10 +411,6 @@ Aufsicht über Gemeinden und Gemeindeverbände (ohne Rechnungswesen)
 
 Aufsicht über die Ausübung der Volksrechte und über den gesetzmässigen Bestand der Behörden
 
-9.
-
-Rechtshilfe
-
 b.
 
 c.
@@ -419,6 +418,10 @@ c.
 d.
 
 e.
+
+9.
+
+Rechtshilfe
 
 10.
 
@@ -471,7 +474,7 @@ Migration
 
 7.
 
-Zuständigkeit im Bereich des EG zum ZGB
+Zuständigkeit im Bereich des EG ZGB
 
 8.
 
@@ -685,12 +688,13 @@ Heilpädagogische Früherziehung
 
 Schulpsychologischer Dienst
 
+c.
+
 5.
 
 Weiterbildung von Lehrpersonen
 
 6.
-c.
 
 Sport
 
@@ -720,7 +724,7 @@ Berufsorientierte Weiterbildung
 
 6.
 
-Qualifikationsverfahren, Ausweise, Titel
+Qualifikati onsverfahren, Ausweise, Titel
 
 7.
 
@@ -821,11 +825,13 @@ Direktzahlungen und Sömmerungsbeiträge
 
 Strukturverbesserungen (Hoch- und Tiefbau)
 
+c.
+
+d.
+
 4.
 
 Bäuerliches Bodenrecht und Pachtrecht
-
-c.
 
 5.
 
@@ -848,9 +854,6 @@ Soziale Begleitmassnahmen
 Beratung und Weiterbildung
 
 Amt für Wald und Energie
-
-d.
-
 1.
 
 Waldwirtschaft
@@ -1036,6 +1039,10 @@ Spitalversorgung (inner- und ausserkantonale)
 
 Krankenversicherung (KVG)
 
+9a. 6
+
+Pflegefinanzierung (Information der Bevölkerung, Pflegetaxe und Controlling)
+
 10.
 
 Spitalexterne Krankenpflege, Hauspflege sowie Haushilfe (Koordinationsaufgaben)
@@ -1094,14 +1101,13 @@ Suchtberatung
 9.
 
 Kleinsteinrichtungen und Wohngemeinschaften für Kinder und Jugendliche, erwachsene Behinderte und
-Suchtmittelabhängige
 
+Suchtmittelabhängige
 10.
+d.
 
 Koordination der Zusammenarbeit der mit Gewalt, Drohung und Nachstellung befassten Instanzen und
 Beratungsstellen
-
-d.
 
 Amt für Asyl und Flüchtlinge
 1.
@@ -1152,8 +1158,6 @@ Volkswirtschaftsdirektion
 
 a.
 
-b.
-
 Direktionssekretariat
 1.
 
@@ -1175,111 +1179,91 @@ Kommunikation und Öffentlichkeitsarbeit
 
 Controlling
 
-Amt für Wirtschaft und Standortentwicklung
-1.
-
-Industrie, Gewerbe und Arbeit
-–
-
-Arbeitsvermittlung
-
-–
-
-KAST (Kantonale Amtsstelle AVIG)
-
-–
-
-LAM (Logistik arbeitsmarktliche Massnahmen)
-
-–
-
-Arbeitsrecht
-
-–
-
-Arbeitsinspektorat, Arbeitssicherheit
-
-–
-
-Sonntagsruhe
-
-–
-
-Eich- und Messwesen
-
-–
-
-Preisbekanntgabe
-
-–
-
-Gastgewerbe, Handel mit alkoholischen Getränken
-
-–
-
-Reisendengewerbe, Markt
-
-–
-
-Heimarbeit
-
-–
-
-Spielbanken, Spiellokale, Spielautomaten
-
-–
-
-Lotterien, Wetten
-
-–
-
-transnationale Ehe- und Partnerschaftsvermittlung
-
-2.
-
-d.
-
-Konsumkredit
-
-–
-
-Schutz vor Passivrauchen 2
-
-Standortentwicklung
-
-3. 4
-
-c.
-
-–
-
-–
-
-Wirtschaftsförderung
-
-–
-
-Regionale Entwicklung
-
-–
-
-Tourismus
-
-…
-
-4.
+6. 5
 
 Wohnbauförderung
 
-5.
+7. 5
 
 Statistik
 
+b. 5
+
+Arbeitsamt
+1.
+
+Arbeitsvermittlung
+
+2.
+
+KAST (Kantonale Amtsstelle AVIG)
+
+3.
+
+LAM (Logistik arbeitsmarktliche Massnahmen)
+
+4.
+
+Arbeitsrecht
+
+5.
+
+Arbeitsinspektorat, Arbeitssicherheit
+
 6.
+
+Sonntagsruhe
+
+7.
+
+Eich- und Messwesen
+
+8.
+
+Preisbekanntgabe
+
+9.
+
+Gastgewerbe, Handel mit alkoholischen Getränken
+
+10.
+
+Schutz vor Passivrauchen
+
+c.
+
+11.
+
+Reisendengewerbe, Markt
+
+12.
+
+Heimarbeit
+
+13.
+
+Spielbanken, Spiellokale, Spielautomaten
+
+14.
+
+Lotterien, Wetten
+
+15.
+
+transnationale Ehe- und Partnerschaftsvermittlung
+
+16.
+
+Konsumkredit
+
+17.
 
 Wirtschaftliche Landesversorgung
 
 Betreibungs- und Konkursamt
+
+d.
+
 1.
 
 Betreibungen
@@ -1293,6 +1277,22 @@ Konkurse
 öffentliche Inventarisation
 
 Handelsregisteramt
+
+e. 5
+
+Wirtschaftsförderung
+1.
+
+Standortpromotion
+
+2.
+
+Regionalpolitik
+
+3.
+
+Tourismus
+
 2 Der Volkswirtschaftsdirektion sind zugewiesen:
 
 a.
@@ -1319,3 +1319,11 @@ Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253
 4
 
 Fassung gemäss Regierungsratsbeschluss vom 7. September 2010, A 2010, 1679
+
+5
+
+Fassung gemäss Regierungsratsbeschluss vom 9. November 2010, A 2010, 1971
+
+6
+
+Fassung gemäss Regierungsratsbeschluss vom 21. Dezember 2010, A 2011, 18
