@@ -4,8 +4,8 @@ sr: "0.672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356"
 title: "Convenzione del 7 settembre 1987 tra la Confederazione Svizzera e il Regno di Norvegia intesa a evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo e scambi di lettere)"
 lang: "it"
-version: "2005-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20051220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20051220-it-pdf-a.pdf"
+version: "2010-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20101222/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20101222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 settembre 19882
 Istrumenti di ratificazione scambiati il 2 maggio 1989
 Entrata in vigore il 2 maggio 1989
 
-(Stato 7 febbraio 2006)
+(Stato 22 dicembre 2010)
 
 Il Consiglio federale svizzero
 e
@@ -118,16 +118,16 @@ il termine «cittadini» designa:
 (i) ogni persona fisica che ha la cittadinanza di uno Stato Contraente;
 (ii) ogni persona giuridica, società di persone e associazione costituite conformemente alla legislazione vigente di uno Stato Contraente;
 
-Abrogato dall'art. 1 n. 1 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il 14 dic. 2005,
-con effetto dal 20 dic. 2005 (RS 0.672.959.811).
+Abrogato dall'art. 1 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario n. v.
 Originario n. vi.
 Originario n. vii. Nuovo testo giusta l'art. 1 n. 3 del Prot. del 12 apr. 2005, approvato
-dall'Ass. fed. il 14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-Abrogato dall'art. 1 n. 4 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il 14 dic. 2005,
-con effetto dal 20 dic. 2005 (RS 0.672.959.811).
+dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Abrogato dall'art. 1 n. 4 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 0.672.959.81
 
@@ -152,8 +152,7 @@ Stato Contraente;
 
 h)8 l’espressione «traffico internazionale» designa qualsiasi trasporto effettuato
 per mezzo di una nave o di un aeromobile esercitato da un’impresa di uno
-Stato Contraente, ad eccezione del caso in cui la nave o l’aeromobile sia
-esercitato esclusivamente tra località situate nell’altro Stato Contraente;
+Stato Contraente, ad eccezione del caso in cui la nave o l’aeromobile sia esercitato esclusivamente tra località situate nell’altro Stato Contraente;
 i)9
 
 i) l’espressione «autorità competente» designa:
@@ -170,7 +169,7 @@ Residenze
 1. Ai sensi della presente Convenzione, l’espressione «residente di uno Stato Contraente» designa ogni persona che, in virtù della legislazione di tale Stato, è assoggettata ad imposta nello stesso Stato, a motivo del suo domicilio, della sua residenza,
 della sede della sua direzione o di ogni altro criterio di natura analoga. Tuttavia, tale
 espressione non comprende le persone che sono assoggettate a imposta in questo
-Stato soltarito per i redditi che esse traggono da fonti situate in tale Stato o per il
+Stato soltanto per i redditi che esse traggono da fonti situate in tale Stato o per il
 patrimonio ivi situato.
 2. Quando, in base alle disposizioni del paragrafo 1, una persona fisica è residente
 di entrambi gli Stati Contraenti, la sua situazione è determinata nel seguente modo:
@@ -183,10 +182,10 @@ essa è considerata residente dello Stato nel quale dispone di un’abitazione
 permanente; se dispone- di un’abitazione permanente in entrambi gli Stati, è
 considerata residente dello Stato nel quale le sue relazioni personali ed economiche sono più strette (centro degli interessi vitali);
 
-Nuovo testo giusta l'art. 2 n. 1 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-Nuovo testo giusta l'art. 2 n. 2 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Nuovo testo giusta l'art. 2 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Nuovo testo giusta l'art. 2 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 3
 
@@ -258,7 +257,7 @@ dodici mesi.
 
 4
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 0.672.959.81
 
@@ -326,7 +325,7 @@ Doppia imposizione
 applicano le disposizioni di diritto privato riguardanti la proprietà fondiaria,
 l’usufrutto dei beni immobili e i diritti relativi a canoni variabili o fissi per lo sfruttamento o la concessione dello sfruttamento di giacimenti minerari, sorgenti e altre
 risorse naturali; le navi e gli aeromobili non sono considerati beni immobili.
-3. Le disposizioni del paragrafo 1 si applicano ai redditi derivanti dall’ufflizzazione
+3. Le disposizioni del paragrafo 1 si applicano ai redditi derivanti dall’utilizzazione
 diretta, dalla locazione o dall’affitto nonché da ogni altra forma di utilizzazione di
 beni immobili.
 4. Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi provenienti da
@@ -366,7 +365,7 @@ modificate da quelle del presente articolo.
 
 6
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 Art. 8
 
@@ -419,15 +418,15 @@ Stato, ma se il beneficiario effettivo dei dividendi è residente nell’altro S
 13
 14
 
-Nuovo testo giusta l'art. 3 n. 1 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-Abrogato dall'art. 3 n. 2 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, con effetto dal 20 dic. 2005 (RS 0.672.959.811).
+Nuovo testo giusta l'art. 3 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Abrogato dall'art. 3 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario n. 3.
-Introdotto dall'art. 3 n. 4 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-Nuovo testo giusta l'art. 4 n. 1 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Introdotto dall'art. 3 n. 4 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Nuovo testo giusta l'art. I del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
 
 7
 
@@ -436,7 +435,7 @@ Nuovo testo giusta l'art. 4 n. 1 del Prot. del 12 apr. 2005, approvato dall'Ass.
 Doppia imposizione
 
 dei dividendi. Questi dividendi sono tuttavia esonerati dall’imposta nel primo Stato
-Contraente, se il beneficiario effettivo è una società (diversa da una società di persone) che detiene direttamente almeno il 20 per cento del capitale della società che
+Contraente, se il beneficiario effettivo è una società (diversa da una società di persone) che detiene direttamente almeno il 10 per cento del capitale della società che
 paga i dividendi.
 3.15 Qualora il Governo di uno Stato Contraente riceva dividendi quale beneficiario
 effettivo, questi dividendi possono essere imposti solo in detto Stato. Ai fini del
@@ -483,10 +482,10 @@ questo altro Stato.
 
 8
 
-Nuovo testo giusta l'art. 4 n. 2 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Nuovo testo giusta l'art. 4 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 Art. 11
 
@@ -578,10 +577,10 @@ l’alienante è residente.
 
 10
 
-Nuovo testo giusta l'art. 5 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Nuovo testo giusta l'art. 5 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 Art. 14
 
@@ -636,10 +635,10 @@ internazionale dal Consorzio Scadinavian Airlines System (SAS), dette rimunerazi
 17
 18
 
-Nuovo testo giusta l'art. 6 n. 1 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-Introdotto dall'art. 6 n. 2 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Nuovo testo giusta l'art. 6 n. 1 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Introdotto dall'art. 6 n. 2 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 11
 
@@ -665,19 +664,14 @@ musicista o come sportivo sono imponibili in questo altro Stato.
 2. I redditi provenienti da prestazioni personali di un artista dello spettacolo o di uno
 sportivo, se attribuiti a una persona che non sia l’artista o lo sportivo medesimo,
 sono imponibili nello Stato Contraente nel quale le attività dell’artista e dello sportivo sono esercitate, nonostante le disposizioni degli articoli 7, 14 e 15.
-Art. 18
+Art. 1819
 
-Pensioni e rendite
+Pensioni
 
-1. Le pensioni (comprese le pensioni di diritto pubblico) a titolo di impiego anteriore e le rendite pagate a una persona residente di uno Stato Contraente sono imponibili soltanto in tale Stato.
-2. Nonostante il paragrafo 1, le pensioni pagate dalla Svizzera o da una sua suddivisione politica o da un suo ente locale, sia direttamente sia mediante prelevamento da
-fondi che la Svizzera o una sua suddivisione politica o un suo ente locale hanno
-costituito, a una persona fisica per servizi prestati nell’esercizio di una funzione
-pubblica per conto della Svizzera, o di una sua suddivisione politica o di un suo ente
-locale, sono imponibili soltanto in Svizzera.
-3. Il termine «rendite» designa una somma determinata, pagabile periodicamente a
-termine fisso, per la vita intera o durante un periodo determinato o determinabile, in
-corrispettivo di un adeguato e completo compenso pecuniario o valutabile in denaro.
+Le pensioni (comprese le pensioni di diritto pubblico) a titolo di impiego anteriore
+provenienti da uno Stato Contraente e pagate a una persona residente di un’altro
+Stato Contraente sono imponibili nel primo Stato. L’imposta così riscossa non deve
+eccedere il 15 per cento.
 Art. 19
 
 Funzioni pubbliche
@@ -697,17 +691,23 @@ di questo Stato e;
 (ii) non è divenuta residente di tale Stato unicamente al fine di rendere i
 servizi.
 
-12
-
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
-
-0.672.959.81
-
 2. Le disposizioni degli articoli 15 e 16 si applicano alle rimunerazioni, diverse
 dalle pensioni, per servizi resi nell’ambito di un’attività industriale o commerciale
 esercitata da uno Stato Contraente, da una sua suddivisione politica o da un suo ente
 locale.
+
+19
+
+12
+
+Nuovo testo giusta l'art. II del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
+
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
+
 Art. 20
+
+0.672.959.81
 
 Studenti
 
@@ -736,14 +736,15 @@ in questo altro Stato.
 organizzazione che un’impresa di uno Stato Contraente ha nell’altro Stato Contraente o da beni mobili appartenenti a una base fissa di cui un residente di uno Stato
 Contraente dispone nell’altro Stato Contraente per l’esercizio di una professione
 indipendente è imponibile in questo altro Stato.
-3.19 Il patrimonio costituito da navi e da aeromobili esercitati nel traffico internazionale da un’impresa di uno Stato Contraente nonché dai beni mobili destinati al
+3.20 Il patrimonio costituito da navi e da aeromobili esercitati nel traffico internazionale da un’impresa di uno Stato Contraente nonché dai beni mobili destinati al
 loro esercizio, è imponibile soltanto in detto Stato Contraente.
 4. Ogni altro elemento del patrimonio di un residente dì uno Stato Contraente è
 imponibile soltanto in tale Stato.
-19
 
-Nuovo testo giusta l'art. 7 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+20
+
+Nuovo testo giusta l'art. 7 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
 13
 
@@ -754,13 +755,12 @@ Doppia imposizione
 
 Eliminazione della doppia imposizione
 
-1.20 Riservate le disposizioni del diritto norvegese sulla concessione di un computo
+1.21 Riservate le disposizioni del diritto norvegese sulla concessione di un computo
 sull’imposta norvegese dell’imposta pagata al di fuori della Norvegia (che non
 devono pregiudicare il principio generale menzionato di seguito) vale quanto segue:
 a)
 
-Se un residente della Norvegia riceve elementi di reddito o possiede patrimonio che, conformemente alla presente Convenzione, possono essere
-imponibili in Svizzera, la Norvegia concede:
+Se un residente della Norvegia riceve elementi di reddito o possiede patrimonio che, conformemente alla presente Convenzione, possono essere imponibili in Svizzera, la Norvegia concede:
 (i) sull’imposta applicabile ai redditi di tale residente, una deduzione equivalente all’ammontare dell’imposta sul reddito pagata in Svizzera;
 (ii) sull’imposta applicabile al patrimonio di tale residente, una deduzione
 equivalente all’ammontare dell’imposta sul patrimonio pagata in Svizzera.
@@ -773,11 +773,11 @@ I redditi o il patrimonio di una persona residente della Norvegia, che secondo l
 Norvegia computa tuttavia sulle imposte norvegesi sul reddito e sul patrimonio la frazione dell’imposta sul reddito e sul patrimonio imputabile al reddito
 conseguito o al patrimonio conservato nell’altro Stato Contraente.
 
-2.21 Per quanto concerne la Svizzera, la doppia imposizione è evitata nel modo
+2.22 Per quanto concerne la Svizzera, la doppia imposizione è evitata nel modo
 seguente:
 
-20
 21
+22
 
 14
 
@@ -802,11 +802,11 @@ dell’imposta svizzera, calcolata prima del computo, corrispondente al
 reddito imponibile in Norvegia; o
 
 Originari par. 1-2. Nuovo testo giusta l'art. 8 n. 1 del Prot. del 12 apr. 2005, approvato
-dall'Ass. fed. il 14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originari par. 3-6. Nuovo testo giusta l'art. 8 n. 2 del Prot. del 12 apr. 2005, approvato
-dall'Ass. fed. il 14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 0.672.959.81
 
@@ -820,11 +820,18 @@ internazionali stipulate dalla Confederazione Svizzera per evitare le doppie
 imposizioni.
 c)
 
-Art. 24
-
 Qualora riceva dividendi da una società residente della Norvegia, una società
 residente di Svizzera fruisce, per quanto concerne la riscossione dell’imposta
-svizzera inerente a detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse residente di Svizzera.
+svizzera inerente a detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse residente di Svizzera;
+
+d)23 Qualora un residente della Svizzera ritragga redditi giusta l’articolo 18, la
+Svizzera accorda, su richiesta, un computo dell’imposta pagata in Norvegia
+conformemente all’articolo 18 sull’imposta svizzera dovuta su questi redditi;
+tuttavia la somma così computata non può eccedere la frazione dell’imposta
+svizzera calcolata prima del computo, corrispondente ai redditi imponibili in
+Norvegia.
+Art. 24
+
 Parità di trattamento
 
 1. I cittadini di uno Stato Contraente non sono assoggettati nell’altro Stato Contraente ad alcuna imposizione od obbligo ad essa relativo, diversi o più onerosi di
@@ -841,19 +848,24 @@ sono deducibili, ai fini della determinazione degli utili imponibili di tale imp
 alle stesse condizioni come se fossero pagati a un residente del primo Stato. Parimenti, i debiti di un’impresa di uno Stato Contraente nei confronti di un residente
 dell’altro Stato Contraente sono deducibili, ai fini della determinazione del patrimonio imponibile di tale impresa, alle stesse condizioni come se fossero contratti nei
 confronti di un residente del primo Stato.
+23
+
+Introdotta dall'art. III del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
+
+15
+
+0.672.959.81
+
+Doppia imposizione
+
 4. Le imprese di uno Stato Contraente il cui capitale è, in tutto od in parte, direttamente o indirettamente, detenuto o controllato da uno o più residenti dell’altro Stato
 Contraente, non sono assoggettate nel primo Stato Contraente ad alcuna imposizione
 od obbligo ad essa relativo, diverso o più oneroso di quelli cui sono o potranno
 essere assoggettate le altre imprese analoghe del primo Stato.
 5. Le disposizioni del presente articolo si applicano, nonostante le disposizioni
 dell’articolo 2, alle imposte di qualsiasi genere o denominazione.
-
-15
-
-0.672.959.81
-Art. 25
-
-Doppia imposizione
+Art. 2524
 
 Procedura amichevole
 
@@ -864,7 +876,7 @@ previsti dal diritto interno di tali Stati, sottoporre il caso all’autorità c
 Stato Contraente di cui è residente o, se il caso rientra nell’articolo 24 paragrafo 1, a
 quella dello Stato Contraente di cui ha la cittadinanza. Il caso deve essere sottoposto
 entro i tre anni che seguono la prima notificazione della misura che comporta
-un’imposizione non conforme alle disposizioni della Convenzione.22
+un’imposizione non conforme alle disposizioni della Convenzione.25
 2. L’autorità competente, se il reclamo le appare fondato e se essa non è in grado di
 giungere a una soluzione soddisfacente, fa del suo meglio per regolare il caso per via
 di amichevole composizione con l’autorità competente dell’altro Stato Contraente, al
@@ -878,54 +890,85 @@ fra di loro per giungere a un accordo ai sensi dei paragrafi precedenti. Qualora
 scambio orale di opinioni possa facilitare tale accordo, è possibile ricorrere a un
 colloquio nell’ambito di una commissione composta da rappresentanti delle autorità
 competenti degli Stati Contraenti.
-Art. 26
+Art. 2626
 
-Scambio d’informazioni
+Scambio di informazioni
 
-1.23 a)
+1. Le autorità competenti degli Stati Contraenti si scambiano le informazioni verosimilmente pertinenti per l’esecuzione della presente Convenzione oppure per
+24
 
-Le autorità competenti degli Stati Contraenti possono scambiarsi le informazioni (che le legislazioni fiscali degli Stati Contraenti permettono d’ottenere
-nel quadro della prassi amministrativa normale) necessarie per l’applicazione della presente Convenzione in riferimento alle imposte oggetto della
-stessa.
-
-b)
-
-Inoltre possono scambiarsi su richiesta le informazioni necessarie all’amministrazione o all’applicazione del diritto interno nel caso di società holding
-in relazione alle imposte contemplate dalla Convenzione.
-
-c)
-
-Inoltre possono scambiarsi su richiesta informazioni indispensabili all’esecuzione del diritto interno in materia di frode fiscale in relazione alle imposte
-contemplate dalla Convenzione.
-
-Le informazioni così scambiate devono essere tenute segrete e rivelate solo alle
-persone o autorità (compresi i tribunali e gli organi amministrativi) che si occupano
-della tassazione, della riscossione o dell’amministrazione, della messa in esecuzione
-e del perseguimento penale oppure della decisione di ricorrere a rimedi giuridici in
-22
-23
+25
+26
 
 16
 
-Nuovo testo del per. giusta l'art. 9 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-Nuovo testo giusta l'art. 10 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Se, dopo la firma del Prot., la Norvegia conviene una clausola arbitrale in una delle sue
+convenzioni per evitare le doppie imposizioni, il Governo norvegese informa per scritto
+quello svizzero e avvia negoziati con il Governo della Confederazione Svizzera per
+introdurre una clausola arbitrale nella presente Conv. per evitare le doppie imposizioni in
+materia di imposte sul reddito e sul patrimonio (vedi art. IV del Prot. del 12 apr. 2005,
+approvato dall'AF il 14 dic. 2005, in vigore dal 20 dic. 2005 RU 2011 197 195; FF 2010
+1013).
+Nuovo testo del per. giusta l'art. 9 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic.
+2005, in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Nuovo testo giusta l'art. V del Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010,
+in vigore dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 0.672.959.81
 
-relazione alle imposte oggetto della presente Convenzione. Queste persone o autorità
-possono utilizzare le informazioni solo per gli scopi summenzionati. Non potranno
-essere scambiate informazioni suscettibili di rivelare segreti commerciali o d’affari,
-industriali o professionali o metodi commerciali. Possono rivelarle nell’ambito di
-una procedura giudiziaria pubblica o in una decisione giudiziaria.
-2. Le disposizioni del presente articolo non potranno in nessun caso essere interpretate nel senso di imporre ad uno degli Stati Contraenti di adottare misure amministrative in deroga alla sua regolamentazione o alla sua prassi amministrativa ovvero
-contrarie alla sua sovranità, alla sua sicurezza o all’ordine pubblico, oppure fornire
-informazioni che non possono essere ottenute in base alla sua propria legislazione o
-a quella dello Stato che le chiede.
+l’applicazione o l’esecuzione del diritto interno relativo alle imposte considerate
+dalla Convenzione nella misura in cui l’imposizione prevista non sia contraria alla
+Convenzione. Lo scambio di informazioni non è limitato dall’articolo 1.
+2. Le informazioni ottenute in virtù del paragrafo 1 da uno Stato Contraente sono
+tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione
+di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale
+oppure della decisione di ricorrere a rimedi giuridici inerenti a queste imposte o
+della vigilanza. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura giudiziaria
+pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno
+Stato Contraente può utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere impiegate per tali altri fini secondo la legislazione di entrambi
+gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato
+l’impiego.
+3. I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
+uno Stato Contraente:
+a)
+
+di eseguire misure amministrative in deroga alle norme legali e alla prassi
+amministrativa di uno o dell’altro Stato Contraente;
+
+b)
+
+di fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua prassi amministrativa normale oppure di
+quelle dell’altro Stato Contraente;
+
+c)
+
+di fornire informazioni che potrebbero rivelare segreti commerciali o
+d’affari, industriali o professionali oppure metodi commerciali o informazioni la cui comunicazione sarebbe contraria all’ordine pubblico.
+
+4. Qualora, ai sensi del presente articolo, uno Stato Contraente chieda informazioni,
+l’altro Stato Contraente usa le possibilità a sua disposizione al fine di ottenere le
+informazioni richieste, anche qualora queste informazioni non gli siano utili a fini
+fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni
+previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di
+comunicare informazioni a uno Stato Contraente unicamente poggiandosi sul fatto
+che queste ultime non presentano per lui alcun interesse per la sua legislazione
+fiscale nazionale.
+5. In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel
+senso che permettono a uno Stato Contraente di rifiutare di comunicare informazioni
+unicamente perché queste sono detenute da una banca, un altro istituto finanziario,
+un mandatario o una persona operante come agente o fiduciario oppure perché dette
+informazioni si rifanno ai diritti di proprietà di una persona. Nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto interno, le autorità fiscali
+dello Stato richiesto sono autorizzate a divulgare le informazioni menzionate in
+questo paragrafo.
+
+17
+
+0.672.959.81
 Art. 27
+
+Doppia imposizione
 
 Agenti diplomatici e funzionari consolari
 
@@ -937,7 +980,7 @@ ai loro funzionari, né alle persone che sono membri di una missione diplomatica
 un posto consolare o di una delegazione permanente di uno Stato terzo, quando si
 trovino sul territorio di uno Stato Contraente e non sono trattate come residenti
 dell’uno o dell’altro Stato Contraente in materia di imposte sul reddito o sul patrimonio.
-Art. 2824
+Art. 2827
 
 Rimborso di imposte alla fonte
 
@@ -951,18 +994,7 @@ la procedura per l’esecuzione delle agevolazioni d’imposta previste nella Co
 5. Nonostante il paragrafo 4 lo Stato Contraente da cui provengono i redditi può
 esigere una procedura amministrativa ai fini dell’accertamento della residenza della
 persona che ha presentato l’istanza di rimborso.
-
-24
-
-Introdotto dall'art. 11 del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
-
-17
-
-0.672.959.81
-Art. 2925
-
-Doppia imposizione
+Art. 2928
 
 Entrata in vigore
 
@@ -970,6 +1002,12 @@ Entrata in vigore
 scambiati a Oslo appena possibile.
 2. La Convenzione entrerà in vigore alla data dello scambio degli strumenti di
 ratifica e le sue disposizioni saranno applicabili:
+
+27
+28
+
+18
+
 a)
 
 per quanto concerne le imposte riscosse alla fonte, agli ammontari pagati o
@@ -982,10 +1020,18 @@ per quanto concerne le altre imposte sul reddito e sul patrimonio, per gli anni
 civili (compresi gli esercizi chiusi nel corso di questi anni) che seguono
 l’entrata in vigore della Convenzione.
 
-3. La Convenzione firmata il 7 dicembre 195626 tra la Confederazione Svizzera e il
+Introdotto dall'art. 11 del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+in vigore dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
+Originario art. 28.
+
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
+
+0.672.959.81
+
+3. La Convenzione firmata il 7 dicembre 195629 tra la Confederazione Svizzera e il
 Regno di Norvegia intesa a evitare i casi di doppia imposizione in materia di imposte
 sul reddito e sul patrimonio è abrogata e con l’entrata in vigore della presente Convenzione, conformemente al paragrafo 2, cesserà d’essere applicabile.
-Art. 3027
+Art. 3030
 
 Denuncia
 
@@ -1010,20 +1056,6 @@ Governi, hanno firmato la presente Convenzione.
 Fatto a Berna il 7 settembre 1987, in due esemplari in lingua tedesca, norvegese e
 inglese. In caso di interpretazione divergente farà stato il testo inglese.
 
-25
-26
-27
-
-18
-
-Originario art. 28.
-[RU 1957 735]
-Originario art. 29.
-
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
-
-0.672.959.81
-
 Per il
 Il Consiglio federale svizzero
 
@@ -1033,6 +1065,18 @@ Il Governo del Regno di Norvegia:
 Pierre Aubert
 
 Ketil Børde
+
+29
+30
+
+[RU 1957 735]
+Originario art. 29.
+
+19
+
+0.672.959.81
+
+Doppia imposizione
 
 Protocollo
 
@@ -1047,41 +1091,42 @@ seguenti disposizioni che formano parte integrante della Convenzione:
 potrà essere designato dalla legislazione della Norvegia come territorio sul quale la
 Norvegia può esercitare diritti sovrani per quanto concerne il fondo ed il sottosuolo
 marini, così come le loro risorse naturali.
-...28
-2.29 Per quanto concerne gli articoli 10, 11 e 12, resta inteso che i provvedimenti
-presi dalla Svizzera col decreto del Consiglio federale del 14 dicembre 196230 contro
+...31
+2.32 Per quanto concerne gli articoli 10, 11 e 12, resta inteso che i provvedimenti
+presi dalla Svizzera col decreto del Consiglio federale del 14 dicembre 196233 contro
 l’uso senza causa legittima delle convenzioni concluse dalla Confederazione per
 evitare le doppie imposizioni sono parimenti applicabili alla presente Convenzione.
 Inoltre, nell’ambito dello sgravio delle imposte sui redditi riscosse alla fonte da altri
 Stati Contraenti, il decreto non accorda questo sgravio ad agenti, mandatari ed altre
 persone che non sono i beneficiari effettivi dei redditi e prescrive condizioni
 sull’utilizzazione dei redditi sgravati d’imposta e sulla distribuzione degli utili.
-3.31 Nonostante le disposizioni dell’articolo 14 paragrafo 1, i redditi che un residente della Svizzera trae da una libera professione o da altre attività di carattere indipendente esercitate in Norvegia in relazione alla prospezione o allo sfruttamento
+3.34 Nonostante le disposizioni dell’articolo 14 paragrafo 1, i redditi che un residente della Svizzera trae da una libera professione o da altre attività di carattere indipendente esercitate in Norvegia in relazione alla prospezione o allo sfruttamento
 delle risorse naturali del fondo marino e del sottosuolo dello zoccolo continentale
 norvegese sono imponibili soltanto in Svizzera, salvo che:
 a)
 
-28
-29
-30
 31
+32
+33
+34
+
+20
 
 questo residente disponga in Norvegia di una base fissa per l’esercizio della
 sua attività; ove disponga di una tale base fissa, i redditi sono imponibili in
 Norvegia ma limitatamente alla parte attribuibile alla base fissa, o
 
-Abrogato dall'art. 13 let. A del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il 14 dic.
-2005, con effetto dal 20 dic. 2005 (RS 0.672.959.811).
+Abrogato dall'art. 13 let. A del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 Originario n. 3.
 RS 672.202
 Originario n. 4.
 
-19
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
-0.672.959.81
 b)
 
-Doppia imposizione
+0.672.959.81
 
 questo residente dimori in Norvegia al fine di esercitare le sue attività per
 oltre 183 giorni nel corso di 12 mesi; in questo caso i redditi sono imponibili
@@ -1089,7 +1134,7 @@ in Norvegia.
 
 Tuttavia, se non sono imposte in Norvegia, dette rimunerazioni possono esserlo in
 Svizzera.
-4.32 Nonostante le disposizioni dell’articolo 15 paragrafo 2, le rimunerazioni che un
+4.35 Nonostante le disposizioni dell’articolo 15 paragrafo 2, le rimunerazioni che un
 residente della Svizzera riceve da un’attività dipendente esercitata in Norvegia in
 relazione alla prospezione o allo sfruttamento delle risorse naturali del fondo marino
 e del sottosuolo dello zoccolo continentale norvegese sono imponibili in Norvegia se
@@ -1097,13 +1142,10 @@ il beneficiario di dette rimunerazioni dimora in Norvegia per oltre 183 giorni n
 corso di 12 mesi.
 Tuttavia, se non sono imposte in Norvegia, dette rimunerazioni possono esserlo in
 Svizzera.
-5.33 Con riferimento all’articolo 26 paragrafo 1 lettera b resta inteso che possono
-essere scambiate solo le informazioni in possesso delle autorità fiscali o che devono
-essere trasmesse in via ordinaria e che possono essere ottenute dalle autorità fiscali
-in una procedura ordinaria senza ricorrere a misure specifiche.
+5. ... 36
 Resta inteso che ai sensi dell’articolo 26 paragrafo 1 lettera b sono società holding le
 società svizzere conformemente all’articolo 28 capoverso 2 della legge federale del
-14 dicembre 199034 sull’armonizzazione delle imposte dirette dei Cantoni e dei
+14 dicembre 199037 sull’armonizzazione delle imposte dirette dei Cantoni e dei
 Comuni nonché le società norvegesi che equiparabili a queste società svizzere.
 Resta inteso che l’espressione «frode fiscale» designa un comportamento fraudolento, che rappresenta in entrambi gli Stati Contraenti un delitto fiscale punibile con la
 pena privativa della libertà.
@@ -1115,25 +1157,28 @@ I due Stati Contraenti convengono che l’applicazione delle disposizioni dell�
 presuppone la reciprocità giuridica ed effettiva.
 È inoltre inteso che l’assistenza amministrativa ai sensi del presente paragrafo non
 comprende nessun provvedimento finalizzato alla mera raccolta di prove.
-...35
+...38
 
-32
-33
-34
 35
+36
 
-20
+37
+38
 
 Originario n. 5.
-Introdotto dall'art. 13 let. C del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il
-14 dic. 2005, in vigore dal 20 dic. 2005 (RS 0.672.959.811).
+Introdotto dall'art. 13 let. C del Prot. del 12 apr. 2005 approvato dall'AF il 14 dic. 2005
+(RU 2006 237 235; FF 2005 3615). Abrogato dall'art. VI del Prot. del 31 ago. 2009,
+approvato dall'AF il 18 giu. 2010, con effetto dal 22 dic. 2010 (RU 2011 197 195;
+FF 2010 1013).
 RS 642.14
-Abrogato dall'art. 13 let. A del Prot. del 12 apr. 2005, approvato dall'Ass. fed. il 14 dic.
-2005, con effetto dal 20 dic. 2005 (RS 0.672.959.811).
+Abrogato dall'art. 13 let. A del Prot. del 12 apr. 2005, approvato dall'AF il 14 dic. 2005,
+con effetto dal 20 dic. 2005 (RU 2006 237 235; FF 2005 3615).
 
-Imposte sul reddito e sul patrimonio – Conv. con la Norvegia
+21
 
 0.672.959.81
+
+Doppia imposizione
 
 Fatto a Berna il 7 settembre 1987 in due esemplari in lingua tedesca, norvegese e
 inglese. In caso di interpretazione divergente farà stato il testo inglese.
@@ -1148,10 +1193,147 @@ Pierre Aubert
 
 Ketil Børde
 
-21
+22
+
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
 
 0.672.959.81
 
-22
+Articolo 14 numero 2 del Protocollo del 12 aprile 200539
+2. Il presente Protocollo, che è parte integrante della Convenzione e del relativo
+Protocollo, entra in vigore alla data dell’ultima notificazione di cui al paragrafo 1 e
+le sue disposizioni sono applicabili:
+a)
+
+nonostante la lettera b, alle imposte trattenute alla fonte sui redditi pagati a
+non residenti o loro accreditati il o dopo il primo giorno dell’anno civile successivo all’entrata in vigore del presente Protocollo;
+
+b)
+
+alle imposte sui dividendi trattenute alla fonte scaduti il o dopo il 1° gennaio
+2005 realizzati da una società (diversa da una società di persone), che detiene direttamente almeno il 20 per cento del capitale della società che paga i
+dividendi, a condizione che il presente Protocollo entri in vigore nel 2005.
+
+c)
+
+alle altre imposte sul reddito e sul patrimonio per l’anno civile successivo
+all’entrata in vigore del presente Protocollo (compresi gli esercizi chiusi in
+tale anno).
+
+Articolo VII numero 2 del Protocollo del 31 agosto 200940
+2. Il presente Protocollo entra in vigore alla data dell’ultima notificazione di cui al
+paragrafo 1 e le sue disposizioni sono applicabili:
+
+39
+40
+
+a)
+
+con riferimento al paragrafo 2 dell’articolo 10 della Convenzione, a dividendi esigibili il 1° gennaio dell’anno successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data;
+
+b)
+
+con riferimento all’articolo 18 della Convenzione, a pensioni pagate il
+1° gennaio dell’anno successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data;
+
+c)
+
+con riferimento all’articolo 26 della Convenzione, agli anni fiscali che iniziano il 1° gennaio dell’anno successivo a quello dell’entrata in vigore del
+Protocollo, o dopo tale data. L’articolo 26 della Convenzione e il paragrafo 5
+del Protocollo nella sua versione del 12 aprile 2005 continuano a essere applicabili agli anni fiscali che iniziano il 1° gennaio del 2006 o dopo tale data
+e finiscono l’ultimo giorno di dicembre dell’anno dell’entrata in vigore del
+presente Protocollo.
+
+RU 2006 237; FF 2005 3615
+RU 2011 197; FF 2010 1013
+
+23
+
+0.672.959.81
+
+Doppia imposizione
+
+Traduzione41
+
+Scambio di lettere42
+tra il Consiglio federale svizzero e il Governo del Regno di Norvegia
+concernente la Convenzione tra la Confederazione Svizzera
+e il Regno di Norvegia per evitare le doppie imposizioni in materia
+di imposte sul reddito e sul patrimonio e il relativo Protocollo firmati
+il 7 settembre 1987 a Berna, modificati dal Protocollo firmato
+il 12 aprile 2005 a Oslo e dal Protocollo firmato in data odierna
+Eccellenza,
+ho l’onore di dichiarare ricevuta la Sua nota del 31 agosto 2009 del seguente tenore:
+«Ho l’onore, in riferimento alla Convenzione tra la Confederazione Svizzera e il
+Regno di Norvegia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio e il relativo Protocollo firmati il 7 settembre 1987 a Berna, modificati dal Protocollo firmato il 12 aprile 2005 a Oslo e dal Protocollo firmato in data
+odierna (di seguito «la Convenzione» risp. «i Protocolli»), di sottoporle a nome del
+Consiglio federale svizzero le seguenti proposte per accordo:
+Ad. all'art. 26:
+1. Resta inteso che lo Stato richiedente domanda uno scambio di informazioni solo
+dopo aver esaurito le fonti abituali di informazioni previste nella sua procedura
+fiscale interna.
+2. Resta inteso che l’assistenza amministrativa prevista all’articolo 26 non comprende alcun provvedimento finalizzato alla mera raccolta di prove («fishing expedition»).
+3. Resta inteso che nella richiesta di assistenza amministrativa ai sensi dell’articolo 26 della Convenzione la competente autorità fiscale dello Stato richiedente
+fornisce le seguenti informazioni alla competente autorità fiscale dello Stato richiesto:
+
+41
+42
+
+24
+
+a)
+
+il nome e l’indirizzo della persona o delle persone oggetto del controllo o
+dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti l’identificazione della persona o delle persone (data di nascita, stato civile o codice
+fiscale);
+
+b)
+
+il periodo oggetto della domanda;
+
+c)
+
+una descrizione delle informazioni ricercate, in particolare la forma in cui lo
+Stato richiedente desidera ricevere le informazioni dallo Stato richiesto;
+
+d)
+
+lo scopo fiscale per cui le informazioni sono state richieste;
+
+Dal testo originale inglese.
+Introdotto dall'all. al Prot. del 31 ago. 2009, approvato dall'AF il 18 giu. 2010, in vigore
+dal 22 dic. 2010 (RU 2011 197 195; FF 2010 1013).
+
+Imposte sul reddito e sul patrimonio. Conv. con la Norvegia
+
+e)
+
+0.672.959.81
+
+il nome e l’indirizzo della persona per cui vi è motivo di ritenere che sia in
+possesso delle informazioni richieste.
+
+4. Resta inoltre inteso che, sulla base dell’articolo 26 della Convenzione, gli Stati
+Contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o
+automatico.
+5. Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato richiesto le
+norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre
+inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
+Nel caso in cui il Governo del Regno di Norvegia accetti le proposte succitate, ho
+inoltre l’onore di proporre che la presente nota e la risposta di Sua Eccellenza siano
+considerate come un accordo tra i due Governi, che diventerà parte integrante della
+Convenzione e dei Protocolli, il giorno dell’entrata in vigore del presente Protocollo.»
+Ho l’onore di confermare che il Governo del Regno di Norvegia ha accettato il
+contenuto della Sua nota. La nota di Sua Eccellenza e la presente risposta sono
+considerate quindi come un accordo tra i due Governi, che diventerà parte integrante
+della Convenzione e dei Protocolli, il giorno dell’entrata in vigore del presente
+Protocollo.
+Gradisca, Eccellenza, l’espressione della mia più alta considerazione.
+
+25
+
+0.672.959.81
+
+26
 
 Doppia imposizione
