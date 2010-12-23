@@ -1,115 +1,186 @@
 ---
 jurisdiction: "TI"
 number: "312.410"
-title: "Regolamento di esecuzione della Legge di applicazione e complemento della Legge federale concernente l’ aiuto alle vittime di reati dell’ 8 marzo 1995"
+title: "Regolamento della Legge di applicazione e complemento della Legge federale concernente l’aiuto alle vittime di reati"
 lang: "it"
-version: "2002-03-15"
-source: "https://www.lexfind.ch/tolv/103889/it"
+version: "2010-12-24"
+source: "https://www.lexfind.ch/tolv/103904/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19982"
 format: "pdf"
 ---
 
-3.3.3.5.1: R di esecuzione della L di applicazione e complemento della LF conc. l’ aiuto alle vittime di reati
-dell’ 8 marzo 1995 - 26 giugno 1996
-
 3.3.3.5.1
 Regolamento
-di esecuzione della Legge di applicazione e complemento
-della Legge federale concernente l’ aiuto alle vittime di reati
-dell’ 8 marzo 1995
-(del 26 giugno 1996)
+della Legge di applicazione e complemento della Legge federale
+concernente l’aiuto alle vittime di reati1
+(RLACLAV)
+(del 21 dicembre 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata:
-la Legge di applicazione e complemento della Legge federale concernente l’ aiuto alle vittime di reati,
-dell’ 8 marzo 1995, in particolare gli artt. 2 cpv. 1 e 3, art. 4 cpv. 1;
-d e c r e t a :
-CAPITOLO I
-Consulenza
+richiamata
+la Legge di applicazione e complemento della Legge federale concernente l’aiuto alle vittime
+di reati;
+ritenuto che i termini utilizzati in tutto il regolamento sono da intendere sia al maschile che al
+2
+femminile;
+decreta:
+Capitolo primo
+Competenze
 Dipartimento competente
+1Il Dipartimento della sanità e della socialità (in seguito: Dipartimento) applica la Legge
 Art. 1
-Il Dipartimento competente per l’ applicazione della Legge federale concernente l’ aiuto alle
-[1]
-vittime di reati è il Dipartimento delle opere sociali .
-Organi competenti
+federale concernente l’aiuto alle vittime di reati (in seguito: LAV) e la Legge cantonale di
+applicazione e complemento (in seguito LACLAV).
+2Il Dipartimento è in particolare competente a:
+a) decidere il contributo alle spese per l’aiuto a più lungo termine fornito da terzi ai sensi dell’art.
+16 LAV;
+b) decidere sulle richieste d’indennizzo e riparazione morale presentate ai sensi dell’art. 5
+LACLAV;
+c) stabilire l’acconto ai sensi dell’art. 21 LAV e deciderne il rimborso ai sensi dell’art. 7 OAVI;
+d) emanare le direttive relative all’entità delle prestazioni riconosciute di aiuto immediato, di aiuto
+a più lungo termine e di contributo alle spese per l’aiuto a più lungo termine fornito da terzi.
+Commissione di coordinamento per
+l’aiuto alle vittime (Commissione)
+1La Commissione di coordinamento per l’aiuto alle vittime svolge i seguenti compiti:
 Art. 2
-La consulenza prevista dalla Legge federale concernente l’ aiuto alle vittime di reati, del 4 ottobre
-1991 (di seguito LAV), è assicurata:
-a) dalla Commissione permanente di coordinamento (di seguito Commissione);
-b) dal Delegato per i problemi delle vittime e per la prevenzione dei maltrattamenti (di seguito Delegato);
-c) da 4 Unità di Intervento Regionali (di seguito UIR).
-Commissione
-1La Commissione si compone di 7 membri ed è nominata dal Consiglio di Stato il quale ne
+a) valuta l’efficacia e la pertinenza delle misure di aiuto alle vittime;
+b) preavvisa le proposte di modifiche legislative, il piano d’intervento sulle tematiche emergenti
+inerenti all’aiuto alle vittime nonché le istanze di sussidio ai sensi dell’art. 5a LACLAV;
+c) propone misure e progetti di sensibilizzazione, prevenzione, informazione e formazione sui
+problemi legati alla violenza e ai maltrattamenti.
+2La Commissione è nominata dal Consiglio di Stato che ne designa il Presidente e il
+Vicepresidente.
+3Per quanto non disciplinato diversamente dal presente regolamento valgono le norme del
+Regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di
+nomina del Consiglio di Stato del 6.5.2008.
+Ufficio delle famiglie e dei minorenni (UFaM)
+1L’Ufficio delle famiglie e dei minorenni assicura le prestazioni di consulenza, di aiuto
 Art. 3
-designa il Presidente.
-2Il periodo di nomina è di 4 anni ed è rinnovabile.
-3Essa svolge i seguenti compiti:
-a) vigila sulla corretta e uniforme applicazione della legislazione federale e cantonale in materia;
-b) allestisce annualmente un rendiconto sulla propria attività all’ indirizzo del Consiglio di Stato;
-c) propone l’ organizzazione, d’ intesa con la Confederazione e con gli enti pubblici e privati competenti,
-della formazione specifica delle persone incaricate dell’ aiuto alle vittime;
-d) promuove, direttamente o d’ intesa con altri enti pubblici o privati, la prevenzione, la sensibilizzazione e
-l’ informazione sui problemi della violenza e dei maltrattamenti in generale e sui minori in particolare;
-e) esamina le linee generali d’ intervento, si esprime sul preventivo annuale di spesa e formula il proprio
-preavviso su eventuali istanze di sussidio e su proposte di modifiche della legislazione in materia.
-4Le funzioni di segretariato della Commissione sono assunte dal Delegato.
-Delegato
-1Il Delegato è designato dal Consiglio di Stato.
-Art. 4
-2Esso svolge, in particolare, i seguenti compiti:
-a) assicura direttamente e vigila aﬃnché alle vittime sia garantito in ogni momento l’ aiuto immediato, la
-consulenza e, se del caso, una presa a carico a lungo termine attraverso un’ azione coordinata dei
-servizi coinvolti;
+immediato e di aiuto a più lungo termine ai sensi degli art. 12 e segg. LAV ad eccezione delle
+decisioni di contributo alle spese per l’aiuto a più lungo termine ai sensi dell’art. 16 LAV. L’UFaM,
+e per esso il suo Delegato, si avvale al suo interno del servizio per l’aiuto alle vittime di reati.
+2L’UFaM può avvalersi di terzi per l’erogazione delle prestazioni di cui agli art. 12 e segg. LAV.
+3In particolare l’UFaM:
+a) decide sulle richieste di sussidio per le attività di sensibilizzazione, prevenzione, informazione
+e formazione sui problemi legati alla violenza e ai maltrattamenti ai sensi dell’art. 5a LACLAV;
+1
+2
+
+Titolo modificato dal R 21.12.2010; in vigore dal 24.12.2010 - BU 2011, 343.
+Ingresso modificato dal R 21.12.2010; in vigore dal 24.12.2010 - BU 2011, 343.
+
+1
+
 b)
-allestisce le linee generali di intervento e il preventivo annuale di spesa, preavvisa le istanze di
-indennizzo e riparazione morale e gestisce il fondo per le necessità immediate delle vittime;
-c) organizza, su proposta della Commissione, la formazione speciﬁca (art. 3 cpv. 3 lett. c) e l’ attività di
-prevenzione, sensibilizzazione e informazione (art. 3 cpv. 3 lett. d) in questo campo;
-d) funge da punto di riferimento e mantiene regolari contatti con le autorità e gli altri enti pubblici e privati
-che si occupano delle vittime;
-e) rappresenta il Cantone nei consessi federali e intercantonali preposti all’ aiuto alle vittime.
 
-Unità di intervento Regionali
-1La presa a carico delle vittime è assicurata sul territorio cantonale da 4 UIR composte da
+stipula gli accordi di collaborazione ai sensi dell’art. 4 LACLAV con gli enti o i consulenti
+privati che assicurano le prestazioni di cui all’art. 1 cpv. 1 lett. e LACLAV.
+
+Delegato per l’aiuto alle vittime di reati
+1Il Delegato per l’aiuto alle vittime di reati (Delegato):
+Art. 4
+a) coordina l’insieme delle prestazioni della LAV e della LACLAV, in particolare quelle previste
+all’art. 1 cpv. 2, art. 3 cpv. 2, 3, art. 5, 6 e 7 del presente regolamento;
+b) assicura la consulenza, l’aiuto immediato e l’aiuto a più lungo termine ai sensi degli art. 12 e
+13 LAV;
+c) decide sulle richieste concernenti l’aiuto immediato;
+d) organizza la formazione continua degli operatori preposti alla consulenza;
+e) in accordo con la Polizia elabora le modalità di informazione e di annuncio dei casi al
+consultorio ai sensi dell’art. 8 LAV;
+f) promuove direttamente o in collaborazione con enti pubblici o privati, attività di
+sensibilizzazione, di prevenzione, d’informazione e di formazione sui problemi legati alla
+violenza e ai maltrattamenti;
+g) assicura contatti regolari con le autorità federali e cantonali e gli altri enti pubblici e privati che
+si occupano delle vittime;
+h) assume la funzione di segretario della Commissione.
+2Il Delegato adempie i propri compiti legali in modo autonomo; soggiace alla vigilanza del
+Dipartimento della sanità e della socialità ed è attribuito amministrativamente all’Ufficio delle
+famiglie e dei minorenni.
+Organizzazione sociopsichiatrica cantonale (OSC)
 Art. 5
-operatori designati fra specialisti dei servizi amministrativi o di altri enti pubblici o privati.
-2Gli operatori delle UIR sono designati dal Consiglio di Stato, su proposta del Delegato.
-3Il Delegato e le UIR svolgono le funzioni dei consultori ai sensi della LAV, prestando consulenza
-immediata, gratuita e in ogni momento alle vittime.
-4Per gli interventi specialistici, a lungo termine, di natura medica, psichiatrica, psicologica, sociale, materiale
-o giuridica, gli operatori possono avvalersi della collaborazione di professionisti o di altri enti pubblici e
-privati.
-CAPITOLO II
-Indennizzo e riparazione morale
-Indennizzo e riparazione morale
-1Il Dipartimento delle opere sociali[2] decide sulle domande di indennizzo e riparazione morale ai
+L’Organizzazione sociopsichiatrica cantonale assicura direttamente le prestazioni
+medico-psicologiche di consulenza, aiuto immediato e aiuto a più lungo termine ai sensi degli art.
+12 e segg. LAV.
+Istituto delle assicurazioni sociali (IAS)
 Art. 6
-sensi della LAV.
-2Per il calcolo esso fa capo all’ Istituto delle assicurazione sociali.
-
-Procedura
-1La domanda di indennizzo o di riparazione morale deve essere inoltrata dalla vittima, o dal suo
+L’Istituto delle assicurazioni sociali stabilisce il reddito determinante ai sensi dell’art. 6
+LAV per il calcolo del contributo alle spese per l’aiuto a più lungo termine fornito da terzi e per
+l’indennizzo.
+Ufficio del sostegno sociale e dell’inserimento (USSI)
+1L’Ufficio del sostegno sociale e dell’inserimento esercita il diritto di regresso contro
 Art. 7
-rappresentante, per il tramite del Delegato che la trasmette con il suo preavviso, al Dipartimento delle opere
-[3]
-sociali .
-2Quest’ ultimo può acquisire liberamente tutte le informazioni che ritiene necessarie.
-CAPITOLO III
-Disposizioni finali
-Entrata in vigore
+terzi fino a concorrenza dell’importo versato ai sensi dell’art. 7 LAV; esso può rinunciare alle
+pretese dello Stato nei confronti dell’autore del reato in applicazione dell’art. 7 cpv. 3 LAV.
+2L’USSI promuove l’incasso e la procedura esecutiva relativa al rimborso dell’acconto.
+3L’USSI, e per esso il Servizio ricuperi e contabilità, rappresenta lo Stato nelle relative cause
+giudiziarie.
+Capitolo secondo
+Procedure
+Aiuto a più lungo termine fornito da terzi,
+indennizzo e torto morale
+1Le istanze motivate concernenti il contributo alle spese per l’aiuto a più lungo termine
 Art. 8
-Il presente regolamento è pubblicato sul Bollettino uﬃciale delle leggi e degli atti esecutivi del
-Cantone Ticino ed entra in vigore il 1° agosto 1996.
+fornito da terzi, l’indennizzo e/o la riparazione morale devono essere inoltrate al Dipartimento e
+contenere tutte le informazioni necessarie per determinare le pretese.
+2Il Dipartimento stabilisce le modalità di presentazione delle istanze e la documentazione
+necessaria.
+3Le spese di avvocato sono riconosciute secondo la tariffa sull’assistenza giudiziaria.
+Sussidio per le attività di sensibilizzazione,
+prevenzione, informazione e formazione
+1L’istanza di sussidio va inoltrata all’UFaM e deve contenere:
+Art. 9
+a) statuto, composizione degli organi e presentazione dell’ente promotore;
+b) descrizione del progetto;
+c) indicazione degli obiettivi;
+d) eventuali collaborazioni con terzi;
+e) mezzi e metodi necessari per raggiungere gli obiettivi;
+f) eventuale quantificazione delle prestazioni;
 
-Pubblicato nel BU 1996, 216.
+2
 
-[1]
+g) preventivo di spesa e piano di finanziamento del progetto;
+h) modalità di valutazione dell’esito.
+2L’UFaM determina le modalità di presentazione dell’istanza e la documentazione necessaria.
+Sostegno immediato dei congiunti ai sensi
+dell’art. 1 cpv. 2 LAV di persone decedute
+a causa di morte violenta
+1L’ente che, previo consenso delle persone interessate, assicura il sostegno immediato
+Art. 10
+ai sensi dell’art. 1 cpv. 1 lett. e LACLAV comunica al Delegato entro 24 ore e al termine
+dell’intervento le informazioni necessarie riferite alla persona deceduta e ai destinatari del
+sostegno immediato per l’adempimento dei suoi compiti legali, in particolare:
+a) l’identità e l’indirizzo delle persone ai sensi dell’art. 1 cpv. 2 LAV per l’aiuto immediato, se
+queste ultime vi acconsentono;
+b) i casi oggetto di sostegno immediato, comprensivi segnatamente delle seguenti indicazioni:
+anno di nascita, sesso, luogo di domicilio e nazionalità della persona deceduta e dei
+destinatari del sostegno immediato;
+presunta causa del decesso;
+data, luogo, durata e tipo d’intervento;
+ente segnalante;
+operatore di riferimento dell’ente che assicura il sostegno;
+2L’intervento di sostegno immediato è assicurato per un massimo di 20 ore.
+3Se necessario per l’adempimento dei suoi compiti, il Delegato può esigere dagli enti che
+assicurano il sostegno l’accesso alla documentazione relativa a singoli interventi.
+Capitolo terzo
+Disposizioni transitorie e finali
+Norma transitoria
+Art. 11
+Le domande pendenti di contributo alle spese per l’aiuto a più lungo termine fornito da
+terzi sono rette dal diritto cantonale previgente.
+Norma abrogativa
+Art. 12
+Il Regolamento di esecuzione della Legge di applicazione e complemento della Legge
+federale concernente l’aiuto alle vittime di reati dell’8 marzo 1995 (del 26 giugno 1996) è abrogato.
+Entrata in vigore
+Art. 13
+Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
+3
+esecutivi ed entra immediatamente in vigore.
 
-Denominazione modiﬁcata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
-[2]
-Denominazione modiﬁcata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
-[3]
-Denominazione modiﬁcata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
+Pubblicato nel BU 2010, 558.
+
+3
+
+Entrata in vigore: 24 dicembre 2010 - BU 2010, 558.
+
+3
