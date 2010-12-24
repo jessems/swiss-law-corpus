@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2010-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20101129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20101129-it-pdf-a.pdf"
+version: "2010-12-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20101225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20101225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 29 novembre 2010)
+del 2 ottobre 2000 (Stato 25 dicembre 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -132,8 +132,8 @@ Introdotti dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogati dal n.
 1° mag. 2002 (RU 2002 1646).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato
-tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
@@ -290,7 +290,8 @@ http://www.un.org/sc/committees/1267/removed.shtml
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 17 nov. 2010, in vigore dal 29 nov. 2010
-(RU 2010 5255).
+(RU 2010 5255). Vedi anche la mod. del 21 dic. 2010, in vigore dal 25 dic. 2010
+(RU 2011 49).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare anche
