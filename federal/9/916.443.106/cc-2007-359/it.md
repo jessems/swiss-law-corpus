@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2010-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101217-it-pdf-a.pdf"
+version: "2010-12-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 17 dicembre 2010)
+del 16 maggio 2007 (Stato 25 dicembre 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -238,8 +238,9 @@ sorveglianza dei residui presentati da paesi terzi conformemente alla direttiva 
 4
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dal n. I dell’O del UFV del 25 nov. 2010 (RU 2010 5541), del 6 dic. 2010
-(RU 2010 6289) e del 15 dic. 2010, in vigore dal 17 dic. 2010 (RU 2010 6397).
+Aggiornato dai n. I delle O del UFV del 25 nov. 2010 (RU 2010 5541), del 6 dic. 2010
+(RU 2010 6289), del 15 dic. 2010 (RU 2010 6397) e del 23 dic. 2010, in vigore dal 25
+dic. 2010 (RU 2011 47).
 
 916.443.106
 
@@ -289,22 +290,25 @@ embrioni della specie equina
 
 Decisione 2004/211/CE della Commissione, del 6 gennaio
 2004, che stabilisce l’elenco dei paesi terzi e delle parti di
-territorio dei paesi terzi da cui gli Stati membri autorizzano le
-importazioni di equidi vivi nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 930/195/CEE
-e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
-modificata in ultimo dalla decisione 2010/463/UE della Commissione, del 20 agosto 2010, recante modifica delle decisioni
-92/260/CEE, 93/195/CEE, 93/197/CEE e 2004/211/CE per
-quanto riguarda l’ammissione temporanea, la reintroduzione
-dopo un’esportazione temporanea e le importazioni di cavalli
-registrati nonché le importazioni di sperma della specie equina
-da alcune parti dell’Egitto, GU L 220 del 21.8.2010, pag. 74.
+territorio dei paesi terzi da cui gli Stati membri autorizzano
+le importazioni di equidi vivi nonché di sperma, ovuli ed
+embrioni della specie equina e che modifica le decisioni
+930/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
+modificata in ultimo dalla decisione 2010/776/UE della
+Commissione, del 15 dicembre 2010, che modifica la decisione
+2004/211/CE per quanto concerne le voci relative al Brasile,
+al Kuwait e alla Siria figuranti nell’elenco dei paesi terzi e
+delle parti di paesi terzi da cui sono autorizzate le importazioni
+nell’Unione europea di equidi vivi nonché di sperma, ovuli ed
+embrioni della specie equina, GU L 332 del 16.12.2010,
+pag. 38.
 Decisione 2010/613/UE della Commissione, dell’8 ottobre
-2010, che deroga alle decisioni 92/260/CEE e 2004/211/CE per
-quanto riguarda l’ammissione temporanea di determinati
+2010, che deroga alle decisioni 92/260/CEE e 2004/211/CE
+per quanto riguarda l’ammissione temporanea di determinati
 cavalli maschi registrati che partecipano alle manifestazioni
 equestri delle prove preolimpiche del 2011, dei Giochi olimpici
-o paraolimpici del 2012 nel Regno Unito, versione della GU
-L 268 del 12.10.2010, pag. 40.
+o paraolimpici del 2012 nel Regno Unito, versione della
+GU L 268 del 12.10.2010, pag. 40.
 
 5
 
