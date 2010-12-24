@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101217-fr-pdf-a.pdf"
+version: "2010-12-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20101225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20101225-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 17 décembre 2010)
+du 16 mai 2007 (Etat le 25 décembre 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -245,7 +245,8 @@ directive 96/23/CE du Conseil, JO L 147 du 12.6.2010, p. 5.
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 6 déc. 2010
-(RO 2010 6289) et du 15 déc. 2010, en vigueur depuis le 17 déc. 2010 (RO 2010 6397).
+(RO 2010 6289), du 15 déc. 2010 (RO 2010 6397) et du 23 déc. 2010, en vigueur depuis
+le 25 déc. 2010 (RO 2011 47).
 
 Ordonnance sur les contrôles OITE
 
@@ -299,13 +300,13 @@ ces pays en provenance desquels les Etats membres autorisent
 les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
-modifiée en dernier lieu par la décision 2010/463/UE de la
-Commission du 20 août 2010 modifiant les décisions
-92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
-qui concerne l’admission temporaire, la réadmission après
-exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte, JO L 220 du 21.8.2010,
-p. 74.
+modifiée en dernier lieu par la décision 2010/776/UE de la
+Commission du 15 décembre 2010 modifiant la décision
+2004/211/CE en ce qui concerne les mentions relatives au
+Brésil, au Koweït et à la Syrie figurant sur la liste des pays tiers
+et des parties de pays tiers en provenance desquels
+l’introduction dans l’Union européenne d’équidés vivants et de
+sperme, d’ovules et d’embryons de l’espèce équine est autorisée, JO L 332 du 16.12.2010, p. 38.
 Décision 2010/613/UE de la Commission du 8 octobre 2010
 portant dérogation aux décisions 92/260/CEE et 2004/211/CE
 en ce qui concerne l’admission temporaire de certains chevaux
