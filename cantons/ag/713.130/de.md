@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.130"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2010-08-16"
-source: "https://www.lexfind.ch/tolv/2020/de"
+version: "2010-12-27"
+source: "https://www.lexfind.ch/tolv/2022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/733"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.130
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 17. Dezember 1996 (Stand 16. August 2010)
+Vom 17. Dezember 1996 (Stand 27. Dezember 2010)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über
@@ -114,6 +114,7 @@ AGS 2007 S. 15, 112, 218, 224
 AGS 2008 S. 11, 16, 40, 41, 301, 497, 512
 AGS 2009 S. 34, 36, 97, 98, 171
 AGS 2010 S. 74, 79, 80, 88, 206
+AGS 2010 2010/5-15, 2010/5-19
 
 1
 
