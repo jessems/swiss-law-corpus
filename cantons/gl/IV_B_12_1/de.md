@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/12/1"
 title: "Verordnung über familienergänzende Betreuungsangebote"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33478/de"
+version: "2010-12-31"
+source: "https://www.lexfind.ch/tolv/33479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6822"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ IV B/12/1
 
 Verordnung über familienergänzende
 Betreuungsangebote
-(Erlassen vom Regierungsrat am 14. Mai 2002)
+(Vom 14. Mai 2002; in Kraft bis 31. Juli 2011)
 
 Der Regierungsrat,
 gestützt auf Artikel 54 des Gesetzes vom 6. Mai 2001 über Schule und
@@ -31,9 +31,7 @@ Lernenden des Kindergartens und der Volksschule in der unterrichtsfreien
 Zeit.
 Art. 2
 Angebote von Betreuungsstätten
-1 Die
-
-Schulgemeinden können familienergänzende Betreuungsangebote
+1 Die Schulgemeinden können familienergänzende Betreuungsangebote
 führen wie:
 a. Schülerhorte,
 b. Schülerklubs,
@@ -43,6 +41,7 @@ e. weitere Angebote.
 2
 Sie haben das Konzept ihres Angebotes dem Departement für Bildung und
 Kultur (Departement) zur Bewilligung vorzulegen.
+
 Art. 3
 Zuständige Behörde
 Zuständige Behörde im Sinne dieser Verordnung ist die örtliche Schulbehörde oder eine spezielle Kommission, der mindestens ein Mitglied der
@@ -50,7 +49,7 @@ Zuständige Behörde im Sinne dieser Verordnung ist die örtliche Schulbehörde 
 
 1) GS IV B/1/3
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 1
 
@@ -62,12 +61,13 @@ II. Organisation
 Art. 4
 Unterstellung; Aufsicht
 1
+
 Die familienergänzenden Betreuungsangebote sind der zuständigen Behörde unterstellt, die für die Organisation und Verwaltung der Betreuungsangebote verantwortlich ist.
 2
 Die zuständige Behörde stellt das Betreuungspersonal ein und erlässt dessen Pflichtenheft.
-3 Die familienergänzenden Betreuungsangebote unterstehen der Aufsicht
+3
+Die familienergänzenden Betreuungsangebote unterstehen der Aufsicht
 des Departements.
-
 Art. 5
 Zusammenarbeit mehrerer Schulgemeinden
 1
@@ -79,29 +79,27 @@ geregelt.
 
 Art. 6
 Übertragung auf private Organisationen
-1 Die Schulgemeinde kann den Betrieb des Betreuungsangebotes einer pri-
-
-vaten Organisation übertragen.
+1
+Die Schulgemeinde kann den Betrieb des Betreuungsangebotes einer privaten Organisation übertragen.
 2
 In diesem Fall werden die mit der Betriebsführung verbundenen Aufgaben
 der zuständigen Behörde nach Massgabe eines Leistungsauftrages von den
 Organen der privaten Organisation wahrgenommen.
-3
-Die Schulgemeinde bleibt dem Kanton für die Einhaltung der kantonalen
+3 Die Schulgemeinde bleibt dem Kanton für die Einhaltung der kantonalen
 Vorschriften verantwortlich, solange sie Beiträge nach Artikel 10 erhält. Aufsichtsrechtliche Anordnungen des Departements ergehen an die zuständige
 Behörde.
-4
-Bei Streitigkeiten betreffend der Benutzung des Betreuungsangebotes
+4 Bei Streitigkeiten betreffend der Benutzung des Betreuungsangebotes
 können die Erziehungsberechtigten die zuständige Behörde anrufen, welche
 darüber entscheidet.
+
 Art. 7
 Anmeldung und Abmeldung
 1
+
 Die Erziehungsberechtigten stellen der zuständigen Behörde mit dem entsprechenden Anmeldeformular ein Gesuch zur Aufnahme ihres Kindes.
 2
 Über die Aufnahme der angemeldeten Kinder entscheidet die zuständige
 Behörde.
-
 2
 
 Familienergänzende Betreuungsangebote – V
@@ -134,16 +132,16 @@ Beiträge der Erziehungsberechtigten
 ergänzenden Betreuungsangebotes legt die zuständige Behörde fest.
 2 Es sind Abstufungen nach Einkommen oder Sozialtarife für einkommensschwache Erziehungsberechtigte vorzusehen.
 3 Allfällige Transporte sind Sache der Erziehungsberechtigten.
-Art. 10
-Beiträge des Kantons
-Der Kanton leistet Beiträge von 50 Prozent an die Besoldungskosten des
-diplomierten Fachpersonals gemäss Artikel 13 Absatz 1, inklusive Beiträge
-an die Sozialversicherungen.
+Art. 10 **
+......
 Art. 11
 Kostentragung
 Die nach Abzug allfälliger Beiträge des Kantons verbleibenden Kosten sind
 durch die Erziehungsberechtigten, allfällige Beiträge Dritter und die Schulgemeinde oder – bei Übertragung des Betriebes – durch die private Organisation zu tragen. Der Kanton übernimmt keine Defizitgarantie.
-7. 5. 2006 – 30/31
+
+** Aufgehoben RR 15. Juni 2010 per 31. Dezember 2010
+
+1. 7. 2010 – 35
 
 3
 
@@ -158,26 +156,27 @@ Als Betreuungspersonal können ausgebildete Personen im Sinne von Artikel 13 ode
 mit Kindern beigezogen werden.
 Art. 13
 Ausbildung
-1 Als
-
-ausgebildetes Personal für familienergänzende Betreuungsangebote
+1
+Als ausgebildetes Personal für familienergänzende Betreuungsangebote
 gelten Personen, die das Diplom einer staatlich anerkannten, pädagogischen Ausbildungsstätte mit Diplomabschluss (Kindergarten-, Hortseminar,
 Hochschule für Soziale Arbeit usw.) oder einer anderen gleichwertigen Ausbildungsstätte besitzen.
-2 Das Diplom kann auch berufsbegleitend erworben werden.
+2
+Das Diplom kann auch berufsbegleitend erworben werden.
+
 Art. 14
 Weiterbildung
 Für die Weiterbildung gilt das vom Departement erlassene Reglement über
 die Weiterbildung der Lehrpersonen1).
 Art. 15
 Zusammenarbeit
-1 Sind mehrere Personen zur Betreuung der Lernenden eingestellt, so arbei-
+1
+Sind mehrere Personen zur Betreuung der Lernenden eingestellt, so arbeiten diese zusammen.
+2 Die Zusammenarbeit mit der Schule ist anzustreben.
 
-ten diese zusammen.
-2
-Die Zusammenarbeit mit der Schule ist anzustreben.
 Art.16
 Anstellungsbedingungen
-1 Die Anstellung des ausgebildeten Personals ist öffentlich-rechtlich und
+1
+Die Anstellung des ausgebildeten Personals ist öffentlich-rechtlich und
 richtet sich nach den Bestimmungen des Bildungsgesetzes.
 2
 Wird die Betriebsführung des Angebotes von einer privaten Organisation
@@ -220,12 +219,14 @@ IV. Schlussbestimmung
 Art. 20
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
-Änderung der Verordnung:
+Änderungen der Verordnung:
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 2 Abs. 2, 4 Abs. 3, 6 Abs. 3, 14 in Kraft ab LG 2006
+RR 15. Juni 2010 (SBE 11. Bd. Heft 6 S. 438)
+Art. 10 (+) in Kraft ab 31. Dezember 2010 (Rest der Verordnung aufgehoben per 31. Juli 2011)
 
 1) GS II C/4/1
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 5
