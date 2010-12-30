@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/8"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35493/de"
+version: "2010-12-31"
+source: "https://www.lexfind.ch/tolv/35494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7127"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Glarus
 IV B/31/8
 
 Verordnung über die Sonderschulung
-(Vom 25. Juni 2003)
+(Vom 25. Juni 2003; in Kraft bis 31. Juli 2011)
 
 Der Landrat,
 gestützt auf die Artikel 8, 12, 25, 36 und 115 Absatz 2 des Gesetzes vom
@@ -51,7 +51,7 @@ b. Störung des Sozialverhaltens;
 
 GS IV B/1/3
 
-1. 7. 2003 – 28
+1. 7. 2010 – 35
 
 1
 
@@ -225,12 +225,12 @@ Art. 17
 Interkantonale Vereinbarungen
 Der Regierungsrat ist ermächtigt, mit andern Kantonen oder mit ausserkantonalen Einrichtungen Vereinbarungen betreffend Benutzung von Sonderschulen und deren finanzielle Abgeltung abzuschliessen.
 
-IV. Zugang, Begleitung und Änderung
-Art. 18
-Anmeldung beim Schulpsychologischen Dienst
-1
-Die Lehrpersonen sind verpflichtet, Kinder, bei denen eine Sonderschulmassnahme in Betracht fällt, nach Rücksprache mit den Erziehungsberechtigten beim Schulpsychologischen Dienst zur Abklärung anzumelden.
-7. 5. 2006 – 30/31
+Titel IV., Art. 18 – 22**
+......
+
+** Aufgehoben RR 15. Juni 2010 per 31. Juli 2010
+
+1. 7. 2010 – 35
 
 5
 
@@ -238,93 +238,40 @@ IV B/31/8
 
 Sonderschulung – V
 
-2 Bei Kindern, die bereits vor Beginn der Kindergarten-, bzw. Schulpflicht
-
-eine Sonderschule besuchen, erfolgt die Anmeldung durch die betreffende
-Sonderschule.
-3 Vorbehalten bleibt das Anmeldeverfahren gemäss Artikel 4 Absatz 2.
-Art. 19
-Vorbereitung des Entscheides
-1 Nach erfolgter schulpsychologischer Untersuchung orientiert die Schulbehörde die Erziehungsberechtigten über den Befund und die geeigneten
-Massnahmen.
-2 Besondere Kostengutsprache des Kantons ist beim Departement für Bildung und Kultur (Departement) einzuholen für:
-a. externe Betreuung des Besuches einer Klasse des ordentlichen Volksschulangebotes in besonderen Fällen (Art. 5 Bst. c) und
-b. besondere heilpädagogische bzw. pädagogisch-therapeutische Massnahmen (Art. 5 Bst. d).
-3 Das Departement entscheidet über Kostengutsprachen gemäss Absatz 2
-auf Antrag des Schulpsychologischen Dienstes.
-
-Art. 20
-Zuweisung; Information
-1 Die Schulbehörde weist die Lernenden auf Antrag des Schulpsychologi-
-
-schen Dienstes mit klarem Auftrag und klarer Zielformulierung der Sonderschulmassnahme zu.
-2
-Die abgebenden und die aufnehmenden Lehrpersonen haben sich gegenseitig zu informieren.
-3 Vorbehalten bleiben Zuweisungen gemäss Artikel 4 Absatz 2.
-Art. 21
-Begleitung der Sonderschulung
-1 Die administrative Zuständigkeit für Lernende, die in Sonderschulen unterrichtet werden, bleibt bei der Schulbehörde des Wohnortes. Sie entscheidet
-über die Änderung der Sonderschulung und deren Verlängerung über die
-Schulpflicht hinaus (Art. 6 Abs. 2) sowie über die Versetzung in die Regelklasse.
-2 Der Schulpsychologische Dienst begleitet nach Bedarf und im Rahmen
-seiner personellen Möglichkeiten den Prozess der Sonderschulung.
-3
-Er orientiert die Erziehungsberechtigten, die Lehrpersonen, die Schulleitung und die Schulbehörde über den Befund von Zwischenuntersuchungen.
-
-6
-
-Sonderschulung – V
-
-IV B/31/8
-
-Art. 22
-Änderung der Sonderschulung, Verlängerung und Versetzung
-Für das Entscheidverfahren betreffend Überweisung in eine andere Sonderschule, Wechsel der Sonderschulmassnahme, Verlängerung der Sonderschulung über die Schulpflicht hinaus oder Versetzung in eine Klasse des
-ordentlichen Volksschulangebotes gelten die Artikel 18 – 20 sinngemäss.
-
-V. Finanzielle Bestimmungen
-Art. 23
-1 Kanton und Schulgemeinden leisten je zur Hälfte einen vom Regierungsrat
-
-festzulegenden pauschalen Schulgeldbeitrag pro Aufenthaltstag des oder
-der Lernenden.
-2 Der Regierungsrat regelt den von den Erziehungsberechtigten zu tragenden Betreuungskostenanteil pro Aufenthaltstag.
-3
-Der Regierungsrat regelt die Tragung der restlichen Schulungskosten durch
-den Ausgleichsfonds für Schulgemeinden und/oder die Laufende Rechnung. Die Berechnung der Restkosten richtet sich nach dem betreffenden
-Leistungsauftrag (Art. 13), der betreffenden Einzelvereinbarung (Art. 14) oder
-der betreffenden interkantonalen Vereinbarung (Art. 17).
+Titel V. und Art. 23 **
+......
 
 VI. Rechtsschutz- und Schlussbestimmungen
 Art. 24
 Rechtsschutz
-1 Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
+1
 
+Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
 öffentlichem Auftrag (Art. 13 Abs. 3 Bst. a) beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
-2 Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft (Art. 13 Abs. 3 Bst. a) beteiligt sind, entscheidet die oberste Schulinstanz als kantonale Schulbehörde im Sinne von
+2
+Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft (Art. 13 Abs. 3 Bst. a) beteiligt sind, entscheidet die oberste Schulinstanz als kantonale Schulbehörde im Sinne von
 Artikel 114 Absatz 3 des Bildungsgesetzes.
-3 Im Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
+3
+Im Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
 diese Verordnung nach Artikel 114 des Bildungsgesetzes.
 Art. 25
 Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieser Verordnung wird die Verordnung vom 11. Februar
 1987 über die Sonderschulen aufgehoben.
-7. 5. 2006 – 30/31
-
-7
-
-IV B/31/8
-
-Sonderschulung – V
-
 Art. 26
 Vollzug
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 Art. 27
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2003 in Kraft.
-Änderung der Verordnung:
+Änderungen der Verordnung:
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 19 Abs. 2 und 3, 24 Abs. 1 in Kraft ab LG 2006
+RR 15. Juni 2010 (SBE 11. Bd. Heft 6 S. 438)
+Titel IV. (+), Art. 18 – 22 (+) in Kraft ab 31. Juli 2010; Titel V. (+),
+Art. 23 (+) in Kraft ab 31. Dezember 2010. – Verordnung aufgehoben
+per 31. Juli 2011
 
-8
+** Aufgehoben RR 15. Juni 2010 per 31. Dezember 2010
+
+6
