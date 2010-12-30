@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Ordonnance du 26 novembre 2008 concernant les examens fédéraux des professions médicales universitaires (Ordonnance concernant les examens LPMéd)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-832-20090101-fr-pdf-a.pdf"
+version: "2010-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20101231/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-832-20101231-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des professions médicales universitaires
 811.113.3
 
 (Ordonnance concernant les examens LPMéd)
-du 26 novembre 2008 (Etat le 1er janvier 2009)
+du 26 novembre 2008 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 12, al. 3, 13 et 60 de la loi fédérale du 23 juin 2006
@@ -110,11 +110,9 @@ Structure et évaluation
 1 L’examen fédéral peut se composer d’une ou plusieurs épreuves. Les épreuves
 
 peuvent contenir des épreuves partielles.
-2 Les
+2 Les mentions «réussie» ou «non réussie» sont utilisées pour évaluer chaque épreu-
 
-mentions «réussie» ou «non réussie» sont utilisées pour évaluer chaque
-épreuve.
-
+ve.
 3 L’examen fédéral est réputé réussi lorsque chaque épreuve porte la mention «réus-
 
 sie».
@@ -125,8 +123,8 @@ définit les modalités de compensation.
 5 La MEBEKO, section «formation universitaire» définit, pour chaque épreuve et
 
 sur proposition de la commission d’examen, les conditions que les candidats doivent
-remplir pour que les épreuves soient réputées réussies. Pour ce faire, elle tient
-compte des objectifs et des contenus de la formation. Les conditions seront maintenues constantes au moyen d’une procédure adéquate.
+remplir pour que les épreuves soient réputées réussies. Pour ce faire, elle tient compte des objectifs et des contenus de la formation. Les conditions seront maintenues
+constantes au moyen d’une procédure adéquate.
 
 2
 
@@ -197,10 +195,10 @@ b.
 
 préparer l’examen fédéral en collaboration avec la section «formation universitaire» de la MEBEKO;
 
-c.
-
-désigner les membres qui garantiront la réalisation de l’examen fédéral sur
+c. 3 désigner les personnes qui garantiront la réalisation de l’examen fédéral sur
 les sites des examens (responsables de site);
+
+3
 
 d.
 
@@ -216,18 +214,20 @@ f.
 soumettre à la section «formation universitaire» de la MEBEKO le nom
 d’examinateurs pour nomination;
 
-g.
-
-élaborer des principes en matière de conseils à dispenser aux candidats à
-l’examen fédéral.
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
 
 3
 
 811.113.3
+g.
+
 Art. 8
 
 Professions sanitaires
 
+élaborer des principes en matière de conseils à dispenser aux candidats à
+l’examen fédéral.
 Présidents des commissions d’examen
 
 1 Les présidents des commissions d’examen accomplissent les tâches suivantes:
@@ -386,6 +386,10 @@ Professions sanitaires
 3 La section «formation universitaire» de la MEBEKO décide si un candidat est
 
 admis ou non à se présenter à l’examen fédéral.
+4 En cas d’inscription postérieure à la date officielle de clôture des inscriptions, le
+
+candidat n’est pas admis à l’examen fédéral, à moins qu’il ne puisse faire valoir de
+justes motifs, tels que la maladie ou un accident. 4
 Art. 14
 
 Liste des candidats admis à se présenter
@@ -420,17 +424,29 @@ l’examen ou qu’il interrompt l’épreuve. Il doit présenter ou envoyer spo
 les justificatifs, tels qu’un certificat médical.
 3 Le responsable de site décide si les motifs invoqués sont valables et informe le
 secrétariat de la section «formation universitaire» de la MEBEKO.
-4 Si les motifs invoqués sont valables, le candidat peut s’inscrire à la session sui-
+4 Si les motifs invoqués sont valables, le candidat peut s’inscrire à la session suivan-
 
-vante. Si l’épreuve se compose de plusieurs épreuves partielles que le candidat n’a
-pas toutes pu passer en raison d’une interruption de l’examen pour raisons valables,
-le candidat doit repasser l’épreuve dans son intégralité, y compris toutes les épreuves
+te. Si l’épreuve se compose de plusieurs épreuves partielles que le candidat n’a pas
+toutes pu passer en raison d’une interruption de l’examen pour raisons valables, le
+candidat doit repasser l’épreuve dans son intégralité, y compris toutes les épreuves
 partielles correspondantes, lors de la session suivante.
 5 La taxe d’inscription est due dans tous les cas. Si un candidat renonce à passer
 
 l’examen, il doit s’acquitter de la taxe d’examen, à moins qu’il ne puisse faire valoir
 de justes motifs. En cas d’interruption, la taxe d’examen est due.
+
+4
+
+6
+
+Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
+
+Ordonnance concernant les examens LPMéd
+
 Art. 17
+
+811.113.3
 
 Publicité
 
@@ -441,14 +457,7 @@ risation du président de la commission d’examen.
 3 Les membres de la section «formation universitaire» de la MEBEKO et de la
 
 commission d’examen ont accès d’office aux examens.
-
-6
-
-Ordonnance concernant les examens LPMéd
-
 Art. 18
-
-811.113.3
 
 Répétition d’un examen fédéral non réussi
 
@@ -503,6 +512,12 @@ fédéral réussi s’il s’avère après coup que le candidat, par des déclar
 incomplètes, a obtenu indûment le droit de s’y présenter. Elle peut déclarer que
 l’examen fédéral n’a pas été réussi si le candidat a influé sur le résultat par des
 moyens illicites.
+7
+
+811.113.3
+
+Professions sanitaires
+
 2 Les responsables de site peuvent exclure de l’examen fédéral un candidat qui se
 
 conduit de manière inconvenante durant une épreuve ou tente d’influer sur son
@@ -510,12 +525,6 @@ résultat en recourant à des moyens illicites; ils en informent le président d
 3 Selon la gravité de la faute, la section «formation universitaire» de la MEBEKO
 
 déclare l’examen fédéral comme «non réussi».
-
-7
-
-811.113.3
-
-Professions sanitaires
 
 Chapitre 3
 
@@ -550,7 +559,7 @@ numéro AVS;
 
 f.
 
-numéro d’identification pour les personnes relevant des professions médicales (GLN3);
+numéro d’identification pour les personnes relevant des professions médicales (GLN5);
 
 g.
 
@@ -588,12 +597,7 @@ registre des professions médicales.
 
 sanitaire coordonné les nom, prénom, adresse et date de naissance des candidats
 ayant réussi l’examen fédéral de médecine humaine, de médecine dentaire, de chiropratique ou de pharmacie.
-3 Elle communique à l’Office vétérinaire fédéral, à l’attention du Service vétérinaire
-
-coordonné, les nom, prénom, adresse et date de naissance des candidats ayant réussi
-l’examen fédéral de médecine vétérinaire.
-
-3
+5
 
 8
 
@@ -601,9 +605,13 @@ GLN est l’abréviation de «Global Location Number».
 
 Ordonnance concernant les examens LPMéd
 
-Art. 26
-
 811.113.3
+
+3 Elle communique à l’Office vétérinaire fédéral, à l’attention du Service vétérinaire
+
+coordonné, les nom, prénom, adresse et date de naissance des candidats ayant réussi
+l’examen fédéral de médecine vétérinaire.
+Art. 26
 
 Droit à l’information
 
@@ -627,31 +635,31 @@ a.
 
 examen fédéral de médecine humaine:
 
-2500 francs
+1500 francs
 
 b.
 
 examen fédéral de médecine dentaire:
 
-1500 francs
+1000 francs
 
 c.
 
 examen fédéral de chiropratique:
 
-2500 francs
+1300 francs
 
 d.
 
 examen fédéral de pharmacie:
 
-2000 francs
+1300 francs
 
 e.
 
 examen fédéral de médecine vétérinaire:
 
-1500 francs
+1000 francs. 6
 
 3 Si le candidat ne doit passer ou répéter que des parties de l’examen fédéral, les
 
@@ -659,13 +667,8 @@ taxes sont calculées proportionnellement.
 4 Les taxes liées à la délivrance du diplôme se trouvent à l’annexe 5 de l’ordonnance
 
 du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation
-postgrade et l’exercice des professions médicales universitaires4.
-Art. 28
-
-Indemnité des présidents des commissions d’examen
-
-Les présidents des commissions d’examen reçoivent un forfait annuel de 6000 francs
-pour l’exécution des tâches mentionnées à l’art. 8.
+postgrade et l’exercice des professions médicales universitaires7.
+Art. 288
 Art. 29
 
 Indemnité des responsables de site
@@ -677,28 +680,27 @@ la MEBEKO leur aura communiqué pour l’année concernée.
 2 Le taux pour l’indemnité selon le nombre de candidats est de 30 francs par candi-
 
 dat.
+6
+7
+8
 
-4
-
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
 RS 811.112.0
+Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5425).
 
 9
 
 811.113.3
-Art. 30
 
 Professions sanitaires
 
-Indemnités pour les membres des commissions d’examen
-
-Les membres des commissions d’examen sont indemnisés pour leur participation
-aux séances conformément à l’ordonnance du Département fédéral des finances du
-12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires5.
+Art. 309
 Art. 31
 
 Indemnités pour les examinateurs
 
-Les examinateurs reçoivent les indemnités suivantes:
+Les taux applicables aux indemnités pour les examinateurs sont les suivants: 10
 a.
 
 préparation des épreuves de l’examen fédéral, participation à l’examen, corrections et évaluation: 150 francs de l’heure;
@@ -718,12 +720,28 @@ d.
 
 indemnité pour chacun des repas principaux, pour l’hébergement et le petitdéjeuner, calculée selon les modalités applicables pour le personnel fédéral.
 
-Art. 32
+Art. 31a11
+
+Indemnités pour les patients standardisés
+
+1 Quiconque prend part à un examen en tant que patient spécifiquement formé
+
+(patient standardisé) reçoit 50 francs de l’heure pour la préparation des examens
+fédéraux et la participation auxdits examens.
+2 Le remboursement des frais liés à la préparation des examens fédéraux et à la
+participation auxdits examens est régi par les dispositions applicables au personnel
+de la Confédération.
+
+Art. 3212
 
 Autres indemnités
 
-Les auxiliaires qui mettent en place des locaux ou du matériel pour l’examen fédéral
-reçoivent une indemnité de 25 francs de l’heure.
+1 Le taux de l’indemnité pour les auxiliaires qui préparent des locaux ou du matériel
+
+pour l’examen fédéral est fixé à 25 francs de l’heure.
+2 Le taux de l’indemnité pour les personnes chargées de surveiller le déroulement
+
+des examens fédéraux est fixé à 30 francs de l’heure.
 Art. 33
 
 Coûts
@@ -736,20 +754,31 @@ MEBEKO et avec l’OFSP.
 2 Après entente avec l’OFSP, les imprimés sont commandés à la Chancellerie fédé-
 
 rale et payés par l’OFSP.
-3 L’OFSP prend à sa charge les coûts de l’impression et de la traduction des ques-
-
-tions pour les épreuves écrites de l’examen fédéral.
-4 La Confédération prend à sa charge le coût du matériel d’aide remis aux candidats
-
-si ce matériel provient de la Confédération.
-
-5
+9
+10
+11
+12
 
 10
 
-RS 172.311
+Abrogé par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5425).
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
+Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
 
 Ordonnance concernant les examens LPMéd
+
+811.113.3
+
+3 La Confédération prend à sa charge les coûts de l’impression et de la traduction
+
+des questions pour toutes les épreuves de l’examen fédéral. 13
+4 La Confédération prend à sa charge le coût du matériel d’aide remis aux candidats
+
+si ce matériel provient de la Confédération.
 
 Chapitre 5
 
@@ -758,8 +787,6 @@ Dispositions finales
 Art. 34
 
 Abrogation du droit en vigueur
-
-811.113.3
 
 L’abrogation du droit en vigueur est réglée en annexe 1.
 Art. 35
@@ -783,7 +810,56 @@ b.
 d’imputer tout ou partie des examens selon le droit en vigueur à l’examen
 fédéral selon le nouveau droit.
 
+Art. 36a14
+
+Dispositions transitoires relatives à la modification
+du 17 novembre 2010
+
+1 Les taxes d’examen ci-après sont dues pour les deux premières sessions d’épreuves
+
+de l’examen fédéral au sens de la LPMéd après l’entrée en vigueur de la modification du 17 novembre 2010 de la présente ordonnance:
+a.
+
+examen fédéral de médecine humaine:
+
+1000 francs
+
+b.
+
+examen fédéral de médecine dentaire:
+
+850 francs
+
+c.
+
+examen fédéral de pharmacie:
+
+850 francs
+
+d.
+
+examen fédéral de médecine vétérinaire:
+
+850 francs
+
+2 A partir de la troisième session de l’examen fédéral au sens de la LPMéd après
+
+l’entrée en vigueur de la modification du 17 novembre 2010 de la présente ordonnance, les taxes mentionnées à l’art. 27, al. 2, sont dues dans leur intégralité.
+
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
+Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5425).
+
+11
+
+811.113.3
 Art. 37
+
+Professions sanitaires
 
 Entrée en vigueur
 
@@ -792,12 +868,11 @@ Entrée en vigueur
 réservé.
 2 L’art. 34 entre en vigueur le 31 décembre 2010.
 
-11
+12
+
+Ordonnance concernant les examens LPMéd
 
 811.113.3
-
-Professions sanitaires
-
 Annexe 1
 (art. 34)
 
@@ -806,65 +881,63 @@ Les textes de loi suivants sont abrogés:
 1.
 
 ordonnance générale du 19 novembre 1980 concernant les examens fédéraux
-des professions médicales6;
+des professions médicales15;
 
 2.
 
 ordonnance du 19 décembre 1975 concernant des dérogations apportées à
 titre expérimental au règlement des examens fédéraux pour les professions
-médicales7;
+médicales16;
 
 3.
 
 ordonnance du 12 novembre 1984 fixant les taxes et indemnités relatives aux
-examens fédéraux des professions médicales8;
+examens fédéraux des professions médicales17;
 
 4.
 
-ordonnance du DFI du 15 juillet 1970 fixant les indemnités pour les examens écrits qui remplacent des examens oraux selon le règlement des examens fédéraux pour les professions médicales9;
+ordonnance du DFI du 15 juillet 1970 fixant les indemnités pour les examens écrits qui remplacent des examens oraux selon le règlement des examens fédéraux pour les professions médicales18;
 
 5.
 
 ordonnance du 29 avril 1943 concernant les examens fédéraux de médecine
-ouverts à des Suisses porteurs de diplômes italiens10;
+ouverts à des Suisses porteurs de diplômes italiens19;
 
 6.
 
 arrêté du Conseil fédéral du 28 septembre 1945 autorisant la délivrance du
-diplôme fédéral aux médecins, pharmaciens et médecins-vétérinaires tessinois qui ont fait leurs études dans les universités italiennes11;
+diplôme fédéral aux médecins, pharmaciens et médecins-vétérinaires tessinois qui ont fait leurs études dans les universités italiennes20;
 
 7.
 
 ordonnance du 18 novembre 1975 concernant les examens professionnels
-particuliers pour Suisses de l’étranger et Suisses naturalisés12;
+particuliers pour Suisses de l’étranger et Suisses naturalisés21;
 
 8.
 
-arrêté du Conseil fédéral du 28 janvier 1944 concernant l’admission des ressortissants du Liechtenstein aux examens fédéraux de médecine13;
+arrêté du Conseil fédéral du 28 janvier 1944 concernant l’admission des ressortissants du Liechtenstein aux examens fédéraux de médecine22;
 
 9.
 
 ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens
-fédéraux des professions médicales14;
+fédéraux des professions médicales23;
 
 10. ordonnance du 30 juin 1983 réglant les modalités du procédé des examens
-fédéraux des professions médicales15;
+fédéraux des professions médicales24;
 11. règlement du 16 octobre 1984 du Comité directeur, des commissions
 d’examen, des présidents locaux et des examinateurs des examens fédéraux
-des professions médicales16;
-6
-7
-8
-9
-10
-11
-12
-13
-14
+des professions médicales25;
 15
 16
-
-12
+17
+18
+19
+20
+21
+22
+23
+24
+25
 
 [RO 1982 563, 1995 4367, 1999 2643]
 [RO 1976 51]
@@ -878,47 +951,51 @@ des professions médicales16;
 [RO 1983 1313]
 [RO 1984 1302]
 
-Ordonnance concernant les examens LPMéd
+13
 
 811.113.3
 
-12. ordonnance du 19 novembre 1980 concernant les examens de médecin17;
-13. ordonnance du 18 février 1983 concernant les dispositions transitoires relatives aux examens de médecin18;
-14. ordonnance du 29 mai 1985 sur le contrôle des techniques médicales19;
+Professions sanitaires
+
+12. ordonnance du 19 novembre 1980 concernant les examens de médecin26;
+13. ordonnance du 18 février 1983 concernant les dispositions transitoires relatives aux examens de médecin27;
+14. ordonnance du 29 mai 1985 sur le contrôle des techniques médicales28;
 15. ordonnance du 1er novembre 1999 concernant l’expérimentation d’un
 modèle spécial d’enseignement et d’examens à la Faculté de médecine de
-l’Université de Berne20;
+l’Université de Berne29;
 16. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens pour les quatre premières années d’études
-à la Faculté de biologie et de médecine de l’Université de Lausanne21;
+à la Faculté de biologie et de médecine de l’Université de Lausanne30;
 17. ordonnance du DFI du 17 octobre 2005 sur l’expérimentation d’un modèle
 spécial d’enseignement et d’examens pour les quatre premières années
-d’études à la Faculté de médecine de l’Université de Zurich22;
+d’études à la Faculté de médecine de l’Université de Zurich31;
 18. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle
-spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Genève23;
+spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Genève32;
 19. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle
 spécial d’enseignement et d’examens pour les deux premières années
-d’études au Département de médecine de la Faculté des sciences de l’Université de Fribourg24;
+d’études au Département de médecine de la Faculté des sciences de l’Université de Fribourg33;
 20. ordonnance du DFI du 17 octobre 2005 concernant l’expérimentation d’un
 modèle spécial d’enseignement et d’examens pour les quatre premières
-années d’études à la Faculté de médecine de l’Université de Bâle25;
-21. ordonnance du 19 novembre 1980 concernant les examens de médecindentiste26;
-22. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en médecine dentaire27;
-23. ordonnance du 19 novembre 1980 concernant les examens de médecinvétérinaire28;
+années d’études à la Faculté de médecine de l’Université de Bâle34;
+21. ordonnance du 19 novembre 1980 concernant les examens de médecindentiste35;
+22. ordonnance du DFI du 30 août 2007 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en médecine dentaire36;
+23. ordonnance du 19 novembre 1980 concernant les examens de médecinvétérinaire37;
 24. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle
-spécial d’enseignement et d’examens en médecine vétérinaire29;
-17
-18
-19
-20
-21
-22
-23
-24
-25
+spécial d’enseignement et d’examens en médecine vétérinaire38;
 26
 27
 28
 29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+
+14
 
 [RO 1982 575, 1999 2643 ch. II]
 [RO 1983 228]
@@ -934,44 +1011,40 @@ spécial d’enseignement et d’examens en médecine vétérinaire29;
 [RO 1982 591]
 [RO 2004 4505, 2007 4337]
 
-13
+Ordonnance concernant les examens LPMéd
 
 811.113.3
 
-Professions sanitaires
-
-25. ordonnance du 16 avril 1980 concernant les examens de pharmacien30;
+25. ordonnance du 16 avril 1980 concernant les examens de pharmacien39;
 26. ordonnance du 4 mars 1982 concernant les dispositions transitoires relatives
-aux examens de pharmacien31;
+aux examens de pharmacien40;
 27. ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle
 spécial d’enseignement et d’examens applicable au diplôme fédéral de
-pharmacien à l’Université de Bâle, à l’Ecole de pharmacie de GenèveLausanne et à l’Ecole polytechnique fédérale de Zurich32;
+pharmacien à l’Université de Bâle, à l’Ecole de pharmacie de GenèveLausanne et à l’Ecole polytechnique fédérale de Zurich41;
 28. ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle
 spécial d’enseignement et d’examens applicable au premier cycle du cursus
 en sciences pharmaceutiques de la Faculté de biologie et médecine de
-l’Université de Lausanne33;
+l’Université de Lausanne42;
 29. ordonnance du 4 octobre 2001 sur l’expérimentation d’un modèle spécial
 d’enseignement et d’examens pour le premier cycle d’études en sciences
-pharmaceutiques à l’Université de Berne34;
+pharmaceutiques à l’Université de Berne43;
 30. ordonnance du 4 octobre 2001 sur l’expérimentation d’un modèle spécial
 d’enseignement et d’examens pour le premier cycle d’études en sciences
-pharmaceutiques à l’Université de Fribourg35;
+pharmaceutiques à l’Université de Fribourg44;
 31. ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle
 spécial d’enseignement et d’examens applicable au premier cycle du cursus
-en sciences pharmaceutiques de l’Université de Neuchâtel36;
+en sciences pharmaceutiques de l’Université de Neuchâtel45;
 32. règlement du 26 mars 2002 du Comité de la formation postgrade pour les
-professions médicales37.
+professions médicales46.
 
-30
-31
-32
-33
-34
-35
-36
-37
-
-14
+39
+40
+41
+42
+43
+44
+45
+46
 
 [RO 1980 781]
 [RO 1982 321]
@@ -982,37 +1055,21 @@ professions médicales37.
 [RO 2003 3413]
 [RO 2002 3892, 2003 4791]
 
-Ordonnance concernant les examens LPMéd
+15
 
 811.113.3
+
+Professions sanitaires
+
 Annexe 2
 (art. 35)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+...47
 
-1. Ordonnance du 14 février 2007 sur l’analyse génétique humaine38
-Art. 7, al. 1, let. e
-…
-
-2. Ordonnance du 27 juin 2007 concernant les diplômes, la formation
-universitaire, la formation postgrade et l’exercice des professions
-médicales universitaires39
-Art. 5
-…
-Annexe 5
-…
-
-38
-39
-
-RS 810.122.1
-RS 811.112.0
-
-15
-
-811.113.3
+47
 
 16
 
-Professions sanitaires
+Les modifications peuvent être consultées au RO 2008 6007.
