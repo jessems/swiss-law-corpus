@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "166.100"
 title: "Gesetz betreffend die Pensionskasse Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/15517/de"
+version: "2010-12-31"
+source: "https://www.lexfind.ch/tolv/15518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3637"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ angeschlossenen Institution. Der Verwaltungsrat erlässt hierzu die erforderlich
 Die Institutionen tragen die Kosten während der Dauer des Anschlusses.
 
 1
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -124,7 +124,7 @@ Der aus regelmässiger Schichtarbeit zusätzlich erzielte Lohn wird im
 Rahmen der Sparkasse (vgl. § 41) beitragspflichtig.
 
 3
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -205,7 +205,7 @@ Neueintritt verfahren. Teuerungsbedingte Lohnerhöhungen werden
 hierfür nicht berücksichtigt.
 
 5
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -299,7 +299,7 @@ Die Beiträge richten sich nach § 18 Abs. 51) und § 22.
 § 25 Abs. 2: Redaktionell berichtigt.
 
 7
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -393,7 +393,7 @@ rentenberechtigte Kind Anspruch auf eine Pensioniertenkinderrente.
 Höhe und Anspruchsberechtigung richten sich nach den Bestimmungen des BVG.
 
 9
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -490,7 +490,7 @@ Die eingetragene Partnerin bzw. der eingetragene Partner hat die
 gleiche Rechtsstellung wie die Ehegattin bzw. wie der Ehegatte.
 
 11
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -577,7 +577,7 @@ Auszahlung des Sparkassenkapitals bei Tod
 Das Reglement enthält die Begünstigtenordnung.
 
 13
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -599,9 +599,8 @@ Austrittsleistung
 § 46. Scheidet eine Magistratsperson vor Erreichen des 63. Altersjahres durch Rücktritt oder Nichtwiederwahl aus dem Amt, so besteht Anspruch auf die Austrittsleistung.
 Erhöhung der Austrittsleistung
 § 47. Zum Zeitpunkt des Ausscheidens aus dem Amt wird die Differenz zwischen der vorhandenen Austrittsleistung und dem Barwert der
-künftigen, ab Alter 63 fälligen Altersrente (inkl. anwartschaftliche
-Leistungen; ohne künftige Teuerungsanpassung) als Einmaleinlage
-vom Staat übernommen. Die Austrittsleistung wird entsprechend erhöht.
+künftigen, ab Alter 63 fälligen Altersrente (inkl. anwartschaftliche Leistungen; ohne künftige Teuerungsanpassung) als Einmaleinlage vom
+Staat übernommen. Die Austrittsleistung wird entsprechend erhöht.
 Beitragsfreie Weiterführung in der Pensionskasse
 § 48. Die ausscheidende Magistratsperson kann denjenigen Teil der
 Austrittsleistung, der nicht zum Einkauf in eine andere Vorsorgeeinrichtung benötigt wird, der Pensionskasse zukommen lassen bzw. in
@@ -662,7 +661,7 @@ g) Genehmigung von Anschlussverträgen mit Institutionen.
 h) Festlegung der versicherungstechnischen Grundlagen (Tarif; technischer Zinssatz).
 
 15
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -752,7 +751,7 @@ Der Fonds wird durch die Aufnahme der notwendigen Mittel am Kapitalmarkt vorfina
 Fonds belastet.
 
 17
-1. 1. 2008 78
+1. 1. 2011 86
 
 166.100
 
@@ -768,6 +767,73 @@ einem Betrag von 4% der versicherten Lohnsumme (Bereich Staat).
 Die Positionen in der Bestandesrechnung im Zusammenhang mit
 diesem Fonds und die Fondsrechnung werden im Anhang zur Staatsrechnung separat ausgewiesen. Sobald der Fonds ausgeglichen ist, wird
 er aufgelöst. Gleichzeitig wird Abs. 3 hinfällig.
+Im Jahre 2010 beschlossene Erhöhung des Deckungsgrades der
+Pensionskasse zu Sanierungszwecken gemäss § 23 Abs. 1
+§ 56a.2) Zur Erhöhung des Deckungsgrades leistet der Kanton BaselStadt eine Einmaleinlage in der Höhe des per 30. September 2009 im
+Bereich Staat bestehenden, mindestens aber in Höhe des zum Zeitpunkt der Wirksamkeit dieses Gesetzes bestehenden und nach anerkannten Grundsätzen berechneten Fehlbetrages.
+2
+Die Mittel zur Erhöhung des Deckungsgrades werden zu 50% aus
+vorhandenen Rückstellungen entnommen bzw. soweit diese nicht ausreichen der Staatsrechnung belastet (Teil Arbeitgeber). Die restlichen
+50% werden einem zu diesem Zweck zu bildenden Fonds gemäss § 13
+Abs. 3 des Finanzhaushaltgesetzes entnommen.
+3
+Der Fonds wird durch die Aufnahme der notwendigen Mittel am Kapitalmarkt vorfinanziert. Zinsen und Amortisation werden dem Fonds
+belastet.
+4
+Dem Fonds gemäss Abs. 2 werden jährlich Mittel von insgesamt 4%
+der versicherten Lohnsumme (Bereich Staat) zu Lasten der allgemeinen Staatsrechnung zugewiesen. Diese Mittel bestehen aus den gemäss
+Abs. 6 und 7 eingesparten Mitteln.
+5
+Für die Dauer von längstens 30 Jahren wird der ordentliche Beitrag
+der Versicherten gemäss § 18 Abs. 2 um 1,6% auf 10,1% des versicherten Lohnes erhöht.
+6
+Für die Dauer von längstens 30 Jahren werden die ordentlichen Beiträge des Staates an den Teuerungsfonds Staat gemäss § 20 um 2,4%
+der Summe der versicherten Löhne gesenkt.
+7
+Für die Dauer von längstens 30 Jahren wird der pauschale wiederkehrende Beitrag des Staates gemäss § 20 um 1,6% auf 18,4% der Summe
+der versicherten Löhne gesenkt.
+8
+Für die Dauer von längstens 30 Jahren und für den Fall, dass der
+Deckungsgrad im Bereich Staat per Ende Jahr mehr als 110% beträgt,
+gilt ab 1. April des Folgejahres jeweils Folgendes:
+a) Der PK-Beitrag der Versicherten gemäss Abs. 5 wird in Abhängigkeit vom Deckungsgrad wie folgt reduziert:
+zwischen 110,1% und 112,0% um 0,5% des versicherten Lohnes
+zwischen 112,1% und 114,0% um 1,0% des versicherten Lohnes
+zwischen 114,1% und 116,0% um 1,5% des versicherten Lohnes
+ab 116,1% um 2,0% des versicherten Lohnes
+2)
+
+§ 56a eingefügt durch GRB vom 10. 3. 2010 (wirksam seit 31. 12. 2010; Ratschlag Nr. 09.0858.01, Kommissionsbericht Nr. 09.0858.02).
+
+18
+
+Pensionskassengesetz
+
+166.100
+
+b) aus dem PK-Beitrag des Arbeitgebers werden in Abhängigkeit
+vom Deckungsgrad Mittel wie folgt dem Teuerungsfonds Staat zugewiesen:
+zwischen 110,1% und 112,0% 0,75% der versicherten Lohnsumme
+zwischen 112,1% und 114,0% 1,5% der versicherten Lohnsumme
+zwischen 114,1% und 116,0% 2,25% der versicherten Lohnsumme
+ab 116,1% 3,0% der versicherten Lohnsumme
+c) der PK-Beitrag des Arbeitgebers gemäss Abs. 7 wird in Abhängigkeit vom Deckungsgrad wie folgt reduziert:
+zwischen 110,1% und 112,0% um 1,25% der versicherten Lohnsumme
+zwischen 112,1% und 114,0% um 2,5% der versicherten Lohnsumme
+zwischen 114,1% und 116,0% um 3,75% der versicherten Lohnsumme
+ab 116,1% um 5,0% der versicherten Lohnsumme
+9
+Die Positionen in der Bestandesrechnung im Zusammenhang mit
+diesem Fonds und die Fondsrechnung werden im Anhang zur Staatsrechnung separat ausgewiesen. Sobald der Fonds ausgeglichen ist, wird
+er aufgelöst. Gleichzeitig werden die Absätze 4 bis 8 hinfällig.
+
+19
+1. 1. 2011 86
+
+166.100
+
+Pensionsversicherung
+
 Überführung; Allgemeines
 § 57. Die unter dem bisherigen Gesetz entstandenen Rentenansprüche werden in unveränderter Höhe weiter ausgerichtet. Vorbehalten
 bleibt Abs. 2.
@@ -792,7 +858,7 @@ Kosten werden vom Arbeitgeber übernommen.
 9
 Näheres bestimmt das Reglement.
 
-18
+20
 
 Pensionskassengesetz
 
@@ -810,7 +876,7 @@ wird die Differenz dem Sparkapital gemäss § 41 zugewiesen.
 4
 Für alle versicherten Personen, die im Zeitpunkt des Wirksamwerdens dieses Gesetzes 5 Jahre oder weniger vor dem bisherigen ordentlichen Rücktrittsalter stehen, erfolgt eine Garantie der im bisherigen ordentlichen Rücktrittsalter versicherten Altersrente. Diese Garantie besteht aus einer einmaligen Erhöhung der versicherten Altersrente. Bei
 versicherten Personen, welche mehr als 5 Jahre vor dem bisherigen ordentlichen Rücktrittsalter stehen, wird diese Garantie um 20% pro fehlendes Jahr gekürzt, sodass sie ab 10 Jahren wegfällt. Für versicherte
-Personen, deren bisheriges Rücktrittsalter gemäss § 64b Abs. 22) des
+Personen, deren bisheriges Rücktrittsalter gemäss § 64b Abs. 23) des
 bisherigen Gesetzes über 63 Jahren liegt, wird ihre Altersrente zur Bestimmung der Garantie gemäss bisherigem Gesetz auf Alter 63 umgerechnet. Das bei Wirksamwerden dieses Gesetzes aufgrund von Abs. 3
 neu gebildete Sparkapital wird, unter Anrechnung eines Zinssatzes
 von 2,50% p.a., an die Garantie angerechnet. Ein vor Wirksamwerden
@@ -831,12 +897,12 @@ Bei Erhöhungen des versicherten Lohnes, die ausschliesslich aufgrund der Erhöh
 des Wirksamwerdens dieses Gesetzes erfolgen, wird wie bei einem
 Neueintritt verfahren.
 
-2)
+3)
 
 § 58 Abs. 4: Redaktionell berichtigt.
 
-19
-1. 1. 2008 78
+21
+1. 1. 2011 86
 
 166.100
 
@@ -872,34 +938,34 @@ Aufhebung und Änderung bisherigen Rechts
 2. Übergangsordnung zum Gesetz betreffend die Pensionskasse BaselStadt (Übergangsordnung Pensionskassengesetz, UePKG) vom
 20. November 1984.
 
-20
+22
 
 Pensionskassengesetz
 2
 
 166.100
 
-Durch dieses Gesetz werden folgende Gesetze geändert:3)
+Durch dieses Gesetz werden folgende Gesetze geändert:4)
 
-1. Das Personalgesetz vom 17. November 19994) wird wie folgt geändert:
+1. Das Personalgesetz vom 17. November 19995) wird wie folgt geändert:
 2. Das Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom
-18. Januar 19955) wird wie folgt geändert:
+18. Januar 19956) wird wie folgt geändert:
 Schlussbestimmung
 § 62. Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
-Zeitpunkt der Wirksamkeit.6)
+Zeitpunkt der Wirksamkeit.7)
 
-3)
+4)
 
 Diese Änderungen werden hier nicht abgedruckt.
 SG 162.100.
-5)
-SG 164.100.
 6)
+SG 164.100.
+7)
 Wirksam seit 1. 1. 2008
-4)
+5)
 
-21
-1. 1. 2008 78
+23
+1. 1. 2011 86
 
 166.100
 
@@ -914,7 +980,7 @@ Amtsjahre
 Alter beim
 Austritt
 
-22
+24
 
 12
 und
@@ -1671,8 +1737,8 @@ Pensionskassengesetz
 
 65.000
 
-23
-1. 1. 2008 78
+25
+1. 1. 2011 86
 
 166.100
 
@@ -1710,6 +1776,10 @@ mehr
 
 %
 
+47.387
+
+46.595
+
 35
 36
 37
@@ -1726,19 +1796,15 @@ mehr
 43.679
 
 48
-47.387
+49
+50
+55.593
 
-46.595
-
-51.350
+51
 
 50.522
 
 49.692
-
-55.593
-
-54.726
 
 53.859
 
@@ -1753,13 +1819,6 @@ mehr
 57.410
 
 56.501
-
-49
-50
-51
-52
-
-24
 
 53
 
@@ -1915,6 +1974,13 @@ mehr
 
 65.000
 
+52
+
+26
+
+51.350
+54.726
+
 166.100
 
 Pensionskassengesetz
@@ -1948,9 +2014,10 @@ Pensionskassengesetz
 %
 
 23.522
-25.881
 
-31.067
+40.212
+
+25.881
 
 25.295
 
@@ -1959,6 +2026,8 @@ Pensionskassengesetz
 27.781
 
 27.167
+
+31.067
 
 30.430
 
@@ -1987,8 +2056,6 @@ Pensionskassengesetz
 34.172
 
 33.466
-
-40.212
 
 39.487
 
@@ -2226,8 +2293,8 @@ Pensionskassengesetz
 
 65.000
 
-25
-1. 1. 2008 78
+27
+1. 1. 2011 86
 
 166.100
 
@@ -2313,7 +2380,7 @@ Austritt
 38
 39
 
-26
+28
 
 40
 
@@ -3199,5 +3266,5 @@ Pensionskassengesetz
 
 65.000
 
-27
-1. 1. 2008 78
+29
+1. 1. 2011 86
