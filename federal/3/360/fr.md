@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20081205-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ criminelle de la Confédération
 360
 
 (LOC1)
-du 7 octobre 1994 (Etat le 5 décembre 2008)
+du 7 octobre 1994 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64bis et 85, ch. 7, de la constitution2,3
@@ -61,14 +61,14 @@ autorités de poursuite pénale;
 RO 1995 875
 1
 Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le
-15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149).
+15 juin 2000 (RO 2000 1367; FF 1997 IV 1149).
 2
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 123 et 173
 al. 1 let. b de la constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de
 procédure en faveur de la Confédération dans les domaines du crime organisé et de la
-criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076;
+criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071;
 FF 1998 1253).
 4
 FF 1994 I 1125
@@ -165,7 +165,7 @@ entre autorités de la Confédération et autorités des cantons.5
 2
 
 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+fédéral, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000).
 
 Offices centraux de police criminelle
 
@@ -214,31 +214,22 @@ Tâches
 
 quer les organisations criminelles telles qu’elles sont définies à l’art. 260ter du code
 pénal6 et de lutter contre les infractions commises par ces organisations.
-2 Il a également pour tâche de découvrir et de combattre les infractions économiques
-
-sur lesquelles le procureur général peut enquêter en vertu de l’art. 340bis 7 du code
-pénal.8
-3 Dans
-
-le cadre de l’exécution de demandes d’entraide judiciaire impliquant la
-recherche de preuves, il peut être chargé de l’administration des preuves, conformément à la loi fédérale du 15 juin 1934 sur la procédure pénale9.10
+2 Il a également pour tâche de découvrir et de combattre les infractions relevant de la
+criminalité économique sur lesquelles le Ministère public de la Confédération peut
+ouvrir une procédure préliminaire (art. 24 du code de procédure pénale du 5 oct.
+2007, CPP7).8
 
 6
 7
 8
 
-9
-10
-
 RS 311.0
-Actuellement «art. 337»
-Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en
-faveur de la Confédération dans les domaines du crime organisé et de la criminalité
-économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
 RS 312.0
-Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en
-faveur de la Confédération dans les domaines du crime organisé et de la criminalité
-économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
+Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure
+en faveur de la Confédération dans les domaines du crime organisé et de la criminalité
+économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de
+l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011
+(RO 2010 1881; FF 2006 1057).
 
 3
 
@@ -246,18 +237,22 @@ faveur de la Confédération dans les domaines du crime organisé et de la crimi
 
 Coordination et prestation de service de la police
 
+3 Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer
+
+des preuves conformément au CPP.9
 Art. 8
 
 Obligation d’informer
 
 1 Les autorités de poursuite pénale de la Confédération et des cantons communiquent
 
-à l’office central les informations permettant d’induire l’existence d’une organisation au sens de l’art. 260ter, ch. 1, al. 1, du code pénal11 ou la commission d’une
-des infractions visées à l’art. 340bis du code pénal, pour lesquelles le procureur général de la Confédération peut ouvrir une enquête. Elles annoncent en particulier les
+à l’office central les informations permettant d’inférer l’existence d’une organisation
+au sens de l’art. 260ter, ch. 1, al. 1, du code pénal10 ou la commission d’une des
+infractions visées à l’art. 24 CPP11, pour lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire.12 Elles annoncent en particulier les
 soupçons précis, ainsi que l’ouverture et le classement d’enquêtes relatives à des
 affaires qui impliquent des organisations criminelles ou à l’une des infractions visées
 à l’art. 340bis du code pénal, pour lesquelles le procureur général de la Confédération
-peut ouvrir une enquête.12
+peut ouvrir une enquête.13
 2 L’office central informe les autorités de poursuite pénale de la Confédération et
 
 des cantons de tous les faits relatifs aux enquêtes annoncées.
@@ -272,48 +267,58 @@ Tâches
 
 de la Confédération, des cantons et des autres Etats dans la prévention et la lutte
 contre le trafic illicite des stupéfiants.
-2 Il peut être chargé dans le cadre de l’exécution de demandes d’entraide judiciaire
+2 Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer
 
-avec recherche de preuves conformément aux dispositions de la loi fédérale du
-15 juin 1934 sur la procédure pénale13.
-3 …14
+des preuves conformément au CPP14.15
+3 …16
 
-Art. 10
+9
 
-Obligation d’informer
-
-Les cantons doivent signaler à temps à l’office central toute poursuite pénale engagée pour réprimer une infraction à la loi du 3 octobre 195115 sur les stupéfiants.
-
+10
 11
 12
-
 13
-14
 
+14
 15
+16
 
 4
 
+Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en
+faveur de la Confédération dans les domaines du crime organisé et de la criminalité
+économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011
+(RO 2010 1881; FF 2006 1057).
 RS 311.0
+RS 312.0
+Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du
+5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de
 procédure en faveur de la Confédération dans les domaines du crime organisé et de la
 criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076;
 FF 1998 1253).
 RS 312.0
+Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du
+5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en
 faveur de la Confédération dans les domaines du crime organisé et de la criminalité
 économique) (RO 2001 3071; FF 1998 1253).
-RS 812.121
 
 Offices centraux de police criminelle
 
-Section 4
+Art. 10
 
 360
 
+Obligation d’informer
+
+Les cantons doivent signaler à temps à l’office central toute poursuite pénale engagée pour réprimer une infraction à la loi du 3 octobre 195117 sur les stupéfiants.
+
+Section 4
+
 Traitement de données personnelles
 
-Art. 11 et 1216
+Art. 11 et 1218
 Art. 13
 
 Communication de données personnelles
@@ -336,11 +341,10 @@ qu’une demande suisse de renseignements doit être motivée;
 
 c.
 
-que la communication est dans l’intérêt de la personne concernée et que
-celle-ci y a consenti ou que les circonstances permettent de présumer son
+que la communication est dans l’intérêt de la personne concernée et que celle-ci y a consenti ou que les circonstances permettent de présumer son
 accord.
 
-Art. 1417
+Art. 1419
 
 Section 5
 
@@ -352,8 +356,9 @@ Dispositions d’exécution
 
 Le Conseil fédéral règle par voie d’ordonnance:
 
-16
 17
+18
+19
 
 a.
 
@@ -368,11 +373,11 @@ limites de cet accès;
 c.
 
 la durée de l’archivage des données, le contrôle et les modalités de la protection des données.
-
+RS 812.121
 Abrogés par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
-de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
+de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 Abrogé par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
-de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
+de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
 5
 
@@ -387,10 +392,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199518
+Date de l’entrée en vigueur: 15 mars 199520
 
-18
+20
 
 6
 
-ACF du 22 fév. 1995 (RO 1995 880)
+ACF du 22 fév. 1995
