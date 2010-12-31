@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10"
 title: "Loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178425/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31704"
 format: "pdf"
 ---
@@ -281,25 +281,24 @@ garantis par une hypothèque légale (art. 836 du code civil suisse); il en est 
 public et prime tout autre gage immobilier.
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
-5 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département, accompagné de la décision ou du bordereau dûment visé par le Conseiller d’Etat
+5 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département, accompagné de la décision ou du bordereau dûment visé par le conseiller d’Etat
 chargé de ce département.
 
 Chapitre VII Voies de recours
 Art. 35 Recours(4)
-1 Toute décision ou sanction prise par le département en application de la présente loi et du règlement qu’elle prévoit doit être portée devant la commission cantonale de recours en
-matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(4)
+1 Toute décision ou sanction prise par le département en application de la présente loi et du règlement qu’elle prévoit doit être portée devant le Tribunal administratif de première
+instance(7), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (4)
 2 Le recours dirigé contre une autorisation d’exploiter selon l’article 9, alinéa 6, précédée d’un plan d’extraction en force, n’a pas d’effet suspensif à moins qu’il ne soit restitué sur
 requête du recourant.
 3 La commune du lieu de situation et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de
 questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites, ont qualité pour recourir.
 Art. 36 Publication des recours
-1 La commission de recours publie, à deux reprises, dans la Feuille d’avis officielle, les recours dont elle est saisie contre les décisions du département.
-2 Les avis publiés par la commission de recours mentionnent que les tiers disposent d’un délai de 30 jours, dès la deuxième parution, pour intervenir dans la procédure et que, s’ils
-s’abstiennent de cette démarche, ils n’auront plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
-Art. 37 Tribunal administratif
-1 Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
-administrative, du 12 septembre 1985.
-2 Le Tribunal administratif connaît également des recours interjetés à l’encontre des plans d’extraction, conformément à l’article 35 de la loi d’application de la loi fédérale sur
+1 Le Tribunal administratif de première instance (7) publie, à deux reprises, dans la Feuille d’avis officielle, les recours dont il est saisi contre les décisions du département.
+2 Les avis publiés par le Tribunal administratif de première instance (7) mentionnent que les tiers disposent d’un délai de 30 jours, dès la deuxième parution, pour intervenir dans la
+procédure et que, s’ils s’abstiennent de cette démarche, ils n’auront plus la possibilité de recourir contre la décision du Tribunal administratif de première instance (7), ni de participer
+aux procédures ultérieures.
+Art. 37(6) Chambre administrative de la Cour de justice
+La chambre administrative de la Cour de justice connaît des recours interjetés à l’encontre des plans d’extraction, conformément à l’article 35 de la loi d’application de la loi fédérale sur
 l’aménagement du territoire, du 4 juin 1987.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -347,12 +346,16 @@ Entrée en vigueur
 17.11.2006
 18.09.2008
 18.05.2010
+26.09.2010
+01.01.2011
 
 01.01.2005
 28.02.2006
 27.01.2007
 01.01.2009
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 20, 42/3
@@ -360,3 +363,5 @@ Modifications :
 3. n.t. : 30/5; a. : 30/2-3
 4. n.t. : 12/2, 35 (note), 35/1
 5. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+6. n.t. : 37
+7. n.t. : rectification selon 7C/1, B 2 05 (35/1, 36/1, 36/2)
