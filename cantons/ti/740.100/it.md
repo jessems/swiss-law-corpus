@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "740.100"
 title: "Legge cantonale sull’energia"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109383/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109388/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20546"
 format: "pdf"
 ---
@@ -164,13 +164,12 @@ Disposizioni penali
 1
 Art. 20
 I reati puniti dalla legislazione federale sull’energia sono perseguiti dall’autorità giudiziaria.
-[5]
-2
-Per la denuncia all’autorità giudiziaria fa stato l’art. 181 del Codice di procedura penale.
+2 [5]
+…
 3
 Le infrazioni alla presente legge sono perseguite dal Dipartimento competente con la multa ﬁno al
 [6]
-massimo di fr. 10’000.--, è applicabile la Legge di procedura per le contravvenzioni.
+massimo di fr. 10'000.--, è applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.
 TITOLO VI
 Disposizioni transitorie e finali
 Diritto transitorio
@@ -263,6 +262,6 @@ RS 730.0
 Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedente modifica: BU 2009, 54.
 Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 27; precedente modifica: BU 2009, 54.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39; precedente modifica: BU 1997, 218.
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
-Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 390.
+Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259; precedente modifica: BU 2009, 39.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2004, 390.
 Entrata in vigore: 1° aprile 1994 - BU 1994, 105.
