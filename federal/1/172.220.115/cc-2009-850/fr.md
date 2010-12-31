@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Règlement de la Commission de la caisse PUBLICA du 6 novembre 2009 relatif au personnel de la Caisse fédérale de pensions PUBLICA (Règlement sur le personnel de PUBLICA)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la Commission de la caisse PUBLICA
 relatif au personnel de la Caisse fédérale de pensions
 PUBLICA
 (Règlement sur le personnel de PUBLICA)
-du 6 novembre 2009 (Etat le 1er janvier 2010)
+du 6 novembre 2009 (Etat le 1er janvier 2011)
 approuvé par le Conseil fédéral le 16 décembre 2009
 
 La Commission de la caisse PUBLICA,
@@ -1144,13 +1144,14 @@ médecin-conseil désigné par le collaborateur.
 
 des Ressources humaines. Le contenu du dossier médical n’est communiqué au
 service des Ressources humaines ou à des tiers que si la personne concernée a donné
-préalablement son consentement écrit. Si la personne concernée n’a pas donné son
+
 16
 
 Règlement sur le personnel de PUBLICA
 
 172.220.115
 
+préalablement son consentement écrit. Si la personne concernée n’a pas donné son
 consentement, la Direction peut autoriser la communication de données relatives à
 sa santé (art. 28, al. 3 et 4, LPers).
 
@@ -1285,9 +1286,25 @@ de travail.
 
 Règlement sur le personnel de PUBLICA
 
-Art. 51
+Art. 50a16
 
 172.220.115
+
+Indépendance
+
+Les employés se récusent lorsqu’ils doivent prendre une décision ou participer en
+tant que décideurs à une décision qui concerne:
+a.
+
+le statut juridique d’un employeur dont ils ont reçu ou accepté une offre
+d’emploi actuelle; ou
+
+b.
+
+une partie représentée par une personne ayant travaillé pour PUBLICA au
+cours des deux années précédentes.
+
+Art. 51
 
 Sécurité informatique
 
@@ -1331,9 +1348,20 @@ l’art. 12 LPers, le service compétent peut, sur la base des résultats de l�
 ordonner les mesures disciplinaires suivantes:
 a.
 
+16
+
 avertissement ou blâme, lorsque l’employé a manqué à ses obligations professionnelles par négligence;
 
+Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 26 août 2010,
+approuvé par le CF le 24 nov. 2010 et en vigueur depuis le 1er janv. 2011
+(RO 2010 5987).
+
+19
+
+172.220.115
 b.
+
+Personnel fédéral
 
 réduction du salaire de 10 % pendant un an au maximum, en plus des mesures prévues à la let. a, lorsque l’employé a manqué à ses obligations professionnelles intentionnellement ou par suite d’une négligence grave.
 
@@ -1351,18 +1379,13 @@ procédure disciplinaire.
 6 Une mesure disciplinaire ne préjuge ni de la responsabilité découlant d’un dom-
 
 mage, ni de la responsabilité pénale.
-19
-
-172.220.115
 Art. 54
-
-Personnel fédéral
 
 Responsabilité financière
 
 La responsabilité financière de PUBLICA et de ses employés pour les dommages
-causés est régie par la loi fédérale du 14 mars 1958 sur la responsabilité16 et par
-l’art. 52 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité17.
+causés est régie par la loi fédérale du 14 mars 1958 sur la responsabilité17 et par
+l’art. 52 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité18.
 Art. 55
 
 Responsabilité pénale
@@ -1392,8 +1415,18 @@ nel et renforce les droits de participation des employées.
 4 La Commission du personnel rend des avis à l’attention du Comité directeur sur:
 
 a.
+17
+18
+
+20
 
 des questions générales relatives au personnel;
+RS 170.32
+RS 831.40
+
+Règlement sur le personnel de PUBLICA
+
+172.220.115
 
 b.
 
@@ -1419,16 +1452,6 @@ présent règlement.
 
 ration au moins une fois par an pour un échange d’informations.
 
-16
-17
-
-20
-
-RS 170.32
-RS 831.40
-
-Règlement sur le personnel de PUBLICA
-
 Section 13
 
 Contentieux
@@ -1437,13 +1460,11 @@ Art. 58
 
 Protection juridique et procédure
 
-172.220.115
-
 1 Un recours peut être formé contre les décisions de PUBLICA relevant du droit du
 
 travail auprès de l’organe interne de recours désigné par la Commission de la caisse
 conformément à l’art. 11, al. 2, let. h, de la loi du 20 décembre 2006 relative à
-PUBLICA18.
+PUBLICA19.
 2 Les décisions sur recours rendues par l’organe interne de recours sont susceptibles
 
 de recours auprès du Tribunal fédéral administratif.
@@ -1476,6 +1497,16 @@ nouveau droit dès que le présent règlement entre en vigueur.
 2 Les employés dont le salaire déterminant au moment de l’entrée en vigueur du
 
 présent règlement dépasse la limite supérieure de la fourchette établie à l’annexe 1
+19
+
+RS 172.222.1
+
+21
+
+172.220.115
+
+Personnel fédéral
+
 ont droit, pendant un an à compter de l’entrée en vigueur de ce règlement, au salaire
 qu’ils percevaient jusqu’alors.
 3 La Direction peut prolonger ce délai:
@@ -1493,16 +1524,7 @@ pour éviter les cas de rigueur.
 sont repris.
 5 Toutes les années de service acquises en vertu de l’ancien droit sont reprises.
 
-18
-
-RS 172.222.1
-
-21
-
-172.220.115
 Art. 61
-
-Personnel fédéral
 
 Entrée en vigueur
 
