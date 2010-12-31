@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
 title: "Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ sur l’approvisionnement économique du pays
 
 531
 
-(Loi sur l’approvisionnement du pays [LAP])
-du 8 octobre 1982 (Etat le 13 juin 2006)
+(Loi sur l’approvisionnement du pays, LAP)
+du 8 octobre 1982 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 3, let. e, et 32, de la constitution1,2
@@ -62,7 +62,7 @@ RO 1983 931
 [RS 1 3; RO 1980 380, 1996 2502]. Aux dispositions mentionnées correspondent actuellement les art. 45, 46, al. 1, 102 et 147 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 3
 FF 1981 III 377
 
@@ -131,7 +131,7 @@ selon leur capacité.
 2
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
 RO 1974 1051].
 Abrogé par le ch. I de la LF du 24 mars 2000 (RO 2001 1439; FF 1999 8599).
@@ -261,19 +261,19 @@ de la réserve obligatoire.
 4
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 
 Approvisionnement économique du pays – LF
 
@@ -308,8 +308,7 @@ Respect d’obligations internationales
 crire aux fonds de garantie et institutions analogues le niveau maximum des contributions. Il peut déléguer cette compétence au DFE17.
 2 Si le niveau maximum des contributions aux fonds de garantie est abaissé en raison
 
-d’accords internationaux, il le sera dans la même proportion que les droits de
-douane. S’il y a lieu, des dérogations à cette règle sont autorisées.
+d’accords internationaux, il le sera dans la même proportion que les droits de douane. S’il y a lieu, des dérogations à cette règle sont autorisées.
 Art. 11
 
 Financement. Couverture des risques non assurables
@@ -325,9 +324,9 @@ crédits à un faible taux d’intérêt.
 17
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
-(RO 1995 1794 1795; FF 1994 IV 995).
+(RO 1995 1794; FF 1994 IV 995).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
@@ -391,7 +390,7 @@ contre le débiteur, une créance productive d’intérêts et imprescriptible.
 6
 
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 Actuellement «art. 725a».
 RS 220
 Actuellement «art. 725a».
@@ -638,7 +637,7 @@ al. 1, let. a).
 10
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 Approvisionnement économique du pays – LF
 
@@ -709,11 +708,11 @@ des fluctuations de prix.
 27
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 
 11
 
@@ -793,7 +792,7 @@ g.
 la consommation;
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 Approvisionnement économique du pays – LF
 
@@ -862,7 +861,8 @@ al. 4, se prescrivent par un an à compter du jour où ces personnes ont eu conn
 29
 
 Nouvelle teneur de la phrase selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197;
+FF 2001 4000).
 
 13
 
@@ -932,13 +932,13 @@ c.
 la Confédération et des organisations de propriétaires de réserves obligatoires.
 
 Introduit par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Approvisionnement économique du pays – LF
 
@@ -997,12 +997,12 @@ sera puni des arrêts ou de l’amende.
 36
 
 Abrogé par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 15
 
@@ -1071,9 +1071,9 @@ RS 311.0
 RS 321.0
 RS 313.0
 Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
+(RO 1995 1018; FF 1991 II 933).
 Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
+(RO 1995 1018; FF 1991 II 933).
 
 Approvisionnement économique du pays – LF
 
@@ -1144,7 +1144,7 @@ lorsque la décision ou le contrat se fondent sur les art. 23 à 25 ou sur une d
 42
 
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
+(RO 1995 1018; FF 1991 II 933).
 
 17
 
@@ -1215,12 +1215,12 @@ générale.47
 18
 
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
-(RO 1995 1018 1019; FF 1991 II 933).
+(RO 1995 1018; FF 1991 II 933).
 RS 311.0
 RS 313.0
 RS 631.0
 Nouvelle teneur de phrase selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 Approvisionnement économique du pays – LF
 
@@ -1285,15 +1285,15 @@ entretenir un secrétariat permanent.
 52
 
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1439 1442; FF 1999 8599).
+(RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 19
 
@@ -1341,29 +1341,33 @@ Obligation de fournir des renseignements
 ques qui leur ont été déléguées, aux organisations de l’économie privée, tous les renseignements nécessaires à l’exécution de la présente loi, mettre à la disposition de
 ces autorités et organisations tous les documents requis, en particulier les livres, la
 correspondance et les factures, et leur donner libre accès aux locaux.
-2 L’art. 79 de la loi fédérale du 15 juin 1934 sur la procédure pénale54 s’applique par
-analogie.
+2 L’art. 169 du code de procédure pénale du 5 octobre 200754 est applicable par
+
+analogie.55
 3 Nonobstant le secret de fonction, l’administration des douanes met les pièces et les
 
 données à la disposition de l’office fédéral et des organisations de l’économie privée
 appelées à coopérer lorsque cela s’avère indispensable à l’exécution de la présente
-loi.55
+loi.56
 
 53
 54
 55
+56
 
 20
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 RS 312.0
+Nouvelle teneur selon le ch. II 18 de l'annexe 1 au code de procédure pénale
+du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Nouvelle teneur selon le ch. 1 de l’annexe 2 de la loi du 21 juin 1996 sur l’imposition des
-huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61).
+huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 
 Approvisionnement économique du pays – LF
 
-Art. 5856
+Art. 5857
 
 531
 
@@ -1381,13 +1385,7 @@ Art. 59
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 1er octobre 1925 sur les douanes57 est modifiée comme il suit:
-Art. 42, al. 3
-...
-2. La loi du 19 septembre 1978 sur l’organisation de l’administration58 est modifiée
-comme il suit:
-Art. 58, al. 1, let. C
-...
+...58
 Art. 60
 
 Abrogation du droit en vigueur
@@ -1398,32 +1396,6 @@ Abrogation du droit en vigueur
 loi par étapes.60
 2 L’arrêté fédéral du 19 juin 198161 sur l’approvisionnement en énergie électrique
 est abrogé dès l’entrée en vigueur de la présente loi.
-
-56
-57
-58
-
-59
-60
-61
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-RS 631.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1979 114, 1983 170, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288
-annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362
-art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1.
-RO 1997 2022 art. 63].
-[RO 1956 89. RO 1983 949 art. 1, 1986 811 art. 1 al. 2]
-Voir RS 531.02 et 531.03
-[RO 1981 1801]
-
-21
-
-531
-
-Défense économique
 
 Art. 61
 
@@ -1442,14 +1414,31 @@ Référendum et entrée en vigueur
 Date de l’entrée en vigueur: 1er septembre 198364
 Art. 22, al. 2: 1er juin 198665
 
+57
+58
+59
+60
+61
 62
 63
 64
 65
 
-22
-
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis
+le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+Les modifications peuvent être consultées au RO 1983 931.
+[RO 1956 89. RO 1983 949 art. 1, 1986 811 art. 1 al. 2]
+Voir RS 531.02 et 531.03
+[RO 1981 1801]
 RS 531.54
 RS 531.55
-Art. 2 de l’O du 6 juillet 1983 (RS 531.02).
-O du 7 mai 1986 (RS 531.03 art. 1 al. 1).
+Art. 2 de l’O du 6 juillet 1983 (RO 1983 949).
+O du 7 mai 1986 (RO 1986 811 art. 1 al. 1).
+
+21
+
+531
+
+22
+
+Défense économique
