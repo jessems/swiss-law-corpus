@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51968/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/51972/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Ordinanza
 2) CSC 110.100
 3) pagina 27
 
-1.1.2010
+1.1.2011
 
 1
 
@@ -117,10 +117,6 @@ Se al posto di una pena pecuniaria o di una multa è subentrata la pena
 detentiva sostitutiva o il lavoro di pubblica utilità, in caso di successivo
 pagamento la pena pecuniaria o la multa spetta all'Ufficio per l'esecuzione
 giudiziaria.
-3
-La competente autorità giudiziaria o cantonale, su proposta dell'autorità
-esecutiva, decide la commutazione di multe inflitte da un'autorità
-amministrativa in lavoro di pubblica utilità o in una pena sostitutiva.
 
 1) RS 311.0
 2) RS 311.0
@@ -128,11 +124,19 @@ amministrativa in lavoro di pubblica utilità o in una pena sostitutiva.
 
 2
 
-1.1.2010
+1.1.2011
 
 Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 
 350.500
+
+3 1)
+La procura pubblica, su proposta dell'Ufficio, decide la commutazione
+di multe inflitte da un'autorità amministrativa in lavoro di pubblica utilità
+o in una pena sostitutiva.
+4 2)
+La commutazione è esclusa per multe inflitte da autorità comunali in
+virtù di disposizioni penali del Cantone o del comune.
 
 Art. 6
 Se il tribunale non decide altrimenti, la Procura pubblica stabilisce cosa si Competenza sugli
@@ -145,17 +149,18 @@ Stato
 
 SPESE DI ESECUZIONE
 
-Art. 7
+Art. 7 3)
 1
-Le spese dell'esecuzione delle pene detentive e delle misure penali Assunzione delle
-stazionarie sono a carico del Cantone, per quanto non siano a carico degli spese
-interessati o di terzi.
+Le spese dell'esecuzione delle pene detentive sono a carico del Cantone. Assunzione delle
+spese
 2
-I condannati in buone condizioni finanziarie possono essere obbligati a
-partecipare alle spese d'esecuzione dal tribunale giudicante dall'autorità
-esecutiva.
+Le spese d'esecuzione di misure sono a carico del comune nel quale gli
+interessati avevano l'ultimo domicilio o l'ultima dimora, per quanto non
+siano terzi ad assumersi le spese.
+3
+Il tribunale giudicante o l'Ufficio possono obbligare i condannati in
+buone condizioni finanziarie a partecipare alle spese d'esecuzione.
 Art. 8
-1
 Le prestazioni assicurative per trattamenti, nonché le prestazioni sociali Partecipazione
 alle spese
 spettanti al condannato vengono impiegate per coprire le spese.
@@ -172,30 +177,31 @@ all'assicurazione malattia, nonché le franchigie e le aliquote
 percentuali;
 d) si assume le spese per particolari misure di perfezionamento e di
 rimpatrio, per quanto possibile ed esigibile;
-e) si assume le spese di trattamenti ambulatoriali ordinati dal tribunale o
-dall'autorità, qualora non se ne facciano carico terzi o il comune nel
-quale la persona interessata aveva l'ultimo domicilio o l'ultima
-dimora.
-3.
+1
 
-FORME DI ESECUZIONE PARTICOLARI
+1) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
 
-Art. 9
-Forme di esecuzioni particolari possono essere svolte nei limiti delle Forme di
-esecuzione
-autorizzazioni rilasciate dalla Confederazione.
-particolari
+vigore il 1° gennaio 2011
+2) Introduzione giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462;
 
-1.1.2010
+entrata in vigore il 1 gennaio 2011
+3) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+1.1.2011
 
 3
 
 350.500
 
 Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-4.
+e)
 
-Minori
+3.
+
+Forme di
+esecuzione
+particolari
 
 Disposizioni
 generali
@@ -228,8 +234,19 @@ Istituzioni per
 l'esecuzione di
 pene e misure
 
-Penitenziari e
-altre istituzioni
+FORME DI ESECUZIONE PARTICOLARI
+
+Art. 9
+Forme di esecuzioni particolari possono essere svolte nei limiti delle
+autorizzazioni rilasciate dalla Confederazione.
+4.
+
+Minori
+
+si assume le spese di trattamenti ambulatoriali ordinati dal tribunale o
+dall'autorità, qualora non se ne facciano carico terzi o il comune nel
+quale la persona interessata aveva l'ultimo domicilio o l'ultima
+dimora.
 
 Istituzioni d'esecuzione
 
@@ -237,43 +254,38 @@ Art. 12
 1
 Il Cantone gestisce le istituzioni necessarie per l'esecuzione di pene
 detentive e di misure. Il Gran Consiglio cura la costruzione e la manutenzione di questi stabilimenti secondo le norme del codice penale svizzero e delle convenzioni internazionali.
-2
-Il Governo stipula gli accordi necessari con altri Cantoni, nell'ambito
-della pianificazione intercantonale dei penitenziari, circa l'accoglimento di
-persone di altri Cantoni nei propri stabilimenti e l'esecuzione di proprie
-sentenze in stabilimenti fuori Cantone.
-Art. 13
-I penitenziari cantonali, nonché le altre istituzioni servono all'esecuzione:
-a) di pene e misure privative della libertà;
-b) della detenzione preventiva, di sicurezza e in vista d'estradizione;
-c) di pene detentive in regime di semiprigionia, sotto forma di
-esecuzione per giorni;
-d) di misure coercitive nel diritto degli stranieri;
-1) Il Consiglio federale non ha ancora posto in vigore la legge federale di diritto
 
-processuale minorile (PPMin) del 20 marzo 2009 (FF_2009, 1653).
+1) RS 312.1
 2) RS 311.1
 
 4
 
-1.1.2010
+1.1.2011
 
 Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-e)
-f)
-g)
-h)
-i)
 
 350.500
 
-di misure protettive applicate e pene inflitte a minori;
-di pene e misure che per motivi di sicurezza, disciplinari o di spazio
-non possono temporaneamente essere eseguite altrove;
-della detenzione di persone che vengono trasferite;
-del fermo di polizia;
-della privazione della libertà a fini assistenziali.
+Il Governo stipula gli accordi necessari con altri Cantoni, nell'ambito
+della pianificazione intercantonale dei penitenziari, circa l'accoglimento di
+persone di altri Cantoni nei propri stabilimenti e l'esecuzione di proprie
+sentenze in stabilimenti fuori Cantone.
+2
 
+Art. 13
+I penitenziari cantonali, nonché le altre istituzioni servono all'esecuzione: Penitenziari e
+altre istituzioni
+a) di pene e misure privative della libertà;
+b) della detenzione preventiva, di sicurezza e in vista d'estradizione;
+c) 1)di pene detentive in regime di semiprigionia, sotto forma di
+esecuzione per giorni e di lavoro in esternato;
+d) di misure coercitive nel diritto degli stranieri;
+e) di misure protettive applicate e pene inflitte a minori;
+f) di pene e misure che per motivi di sicurezza, disciplinari o di spazio
+non possono temporaneamente essere eseguite altrove;
+g) della detenzione di persone che vengono trasferite;
+h) del fermo di polizia;
+i) della privazione della libertà a fini assistenziali.
 IV.
 
 Esecuzione di sanzioni penali
@@ -302,7 +314,17 @@ Art. 15
 Al fine di accertare eventuali pregiudizi alla salute, i nuovi collocati Obblighi dei
 devono sottoporsi a una visita personale effettuata da personale medico collocati
 specializzato.
-2
+
+1) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+1.1.2011
+
+5
+
+350.500
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 I collocati sono tenuti a sottoporsi a una perizia psichiatrica, se l'autorità
 di collocamento e d'esecuzione lo ritiene necessario per la pianificazione
 dell'esecuzione.
@@ -314,56 +336,63 @@ collocamento e d'esecuzione. Essi si astengono da qualsiasi azione che
 comprometta lo svolgimento ordinato dell'esecuzione, il raggiungimento
 degli obiettivi dell'esecuzione, nonché il mantenimento della sicurezza e
 dell'ordine.
+2
+
 2.
 
-COLLOCAMENTO, TRASFERIMENTO E INTERRUZIONE
-
-Art. 16
-Non vi è alcun diritto al collocamento in un determinato penitenziario.
-
-1.1.2010
-
 Principio
-
-5
-
-350.500
 
 Idoneità alla
 detenzione
 
-Trasferimento
+COLLOCAMENTO, TRASFERIMENTO E INTERRUZIONE
 
-Interruzione della
-pena
-
-Misure di
-sicurezza
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
+Art. 16 1)
+Non vi è alcun diritto al collocamento in una determinata istituzione
+d'esecuzione.
 Art. 17
 1
 In caso di inidoneità alla detenzione l'esecuzione viene sospesa.
-2
-In merito all'idoneità decide l'autorità d'esecuzione. L'inidoneità alla
-detenzione può essere attestata soltanto tramite un certificato medico. Se
-questo manca rispettivamente se sussistono dubbi sull'idoneità alla
-detenzione, essa sarà verificata dal medico o dallo psichiatra
-dell'istituzione d'esecuzione.
-3
-L'autorità esecutiva può in ogni caso disporre una visita speciale. La
-stessa competenza spetta alla procura pubblica per quanto riguarda le
-persone in carcere preventivo.
-4
-All'autorità esecutiva spetta la competenza di disporre misure
-provvisionali necessarie per motivi di sicurezza pubblica. In caso di
-necessità, essa informa la competente autorità tutoria. Entrambe decidono
-di comune accordo le misure necessarie.
-Art. 18
+2 2)
+In merito all'idoneità decide l'Ufficio. L'inidoneità alla detenzione può
+essere attestata soltanto tramite un certificato medico. Se questo manca
+rispettivamente se sussistono dubbi sull'idoneità alla detenzione, essa sarà
+verificata dal medico o dallo psichiatra dell'istituzione d'esecuzione.
+3 3)
+L'Ufficio può in ogni caso disporre una visita speciale. La stessa
+competenza spetta alla procura pubblica per quanto riguarda le persone in
+carcere preventivo.
+4 4)
+All'Ufficio spetta la competenza di disporre misure provvisionali
+necessarie per motivi di sicurezza pubblica. In caso di necessità, esso
+informa la competente autorità tutoria. Entrambi decidono di comune
+accordo le misure necessarie.
+
+1) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+2) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+3) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+4) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+
+6
+
+1.1.2011
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
+350.500
+
+Art. 18 1)
 1
-L'autorità esecutiva può trasferire i collocati in un'altra istituzione
-d'esecuzione per la continuazione dell'esecuzione se
+L'Ufficio può trasferire i collocati in un'altra istituzione d'esecuzione per Trasferimento
+la continuazione dell'esecuzione se
 a) il loro stato, il loro comportamento o la sicurezza lo rendono
 necessario;
 b) lo richiede il loro trattamento;
@@ -372,38 +401,25 @@ d) vi sono problemi di occupazione.
 2
 Il trasferimento in una clinica psichiatrica o in un ospedale può anche
 avvenire su ordine medico. La direzione dell'istituzione d'esecuzione è
-autorizzata a disporre il trasferimento in casi urgenti. L'autorità esecutiva
-viene informata senza indugio del trasferimento.
+autorizzata a disporre il trasferimento in casi urgenti. L'Ufficio viene
+informato senza indugio del trasferimento.
 Art. 19
-L'autorizzazione dell'interruzione della pena secondo l'articolo 92 CP 1)
-può essere legata a condizioni sul comportamento, sull'occupazione, sul
+L'autorizzazione dell'interruzione della pena secondo l'articolo 92 CP 2) Interruzione della
+può essere legata a condizioni sul comportamento, sull'occupazione, sul pena
 luogo di dimora, sull'obbligo di notifica, nonché alla disposizione di una
 sorveglianza o assistenza.
 Art. 20
 1
-Se una misura stazionaria deve essere annullata o modificata, il collocato
-sarà trasferito in un'istituzione d'esecuzione adatta fino a quando il
+Se una misura stazionaria deve essere annullata o modificata, il collocato Misure di
+sarà trasferito in un'istituzione d'esecuzione adatta fino a quando il sicurezza
 tribunale non avrà deciso se e in che misura la pena sospesa vada ancora
 eseguita oppure se debba essere disposta un'altra misura.
-
-1) RS 311.0
-
-6
-
-1.1.2010
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
-350.500
-
-Nei casi di cui all'art. 95 capoverso 5 CP 1), l'autorità esecutiva dispone il
+2 3)
+Nei casi di cui all'articolo 95 capoverso 5 CP 4), l'Ufficio dispone il
 carcere di sicurezza, se vi è il serio pericolo che la persona scarcerata
 commetta reati contro la vita e l'integrità della persona. Il giudice
-competente per la carcerazione decide in merito alla durata della
+cantonale dei provvedimenti coercitivi decide in merito alla durata della
 carcerazione di sicurezza entro 48 ore dalla disposizione.
-
-2
-
 3.
 
 SICUREZZA E ORDINE
@@ -411,25 +427,53 @@ SICUREZZA E ORDINE
 Art. 21
 Il collocato è corresponsabile della convivenza ordinata all'interno del Principio
 penitenziario.
-2
-I dettagli vengono disciplinati nel regolamento interno e nelle rispettive
-istruzioni.
 1
 
-Art. 22
-1
-Per garantire l'esecuzione, quale misura di identificazione è permesso in Misure di
+1) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+2) RS 311.0
+3) Testo giusta numero 4 dell'appendice alla LACPP, FUC 2010, 2462; entrato in
+
+vigore il 1° gennaio 2011
+4) RS 311.0
+
+1.1.2011
+
+7
+
+350.500
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+I dettagli vengono disciplinati nel regolamento interno e nelle rispettive
+istruzioni.
+
+2
+
+Misure di
 identificazione
+
+Controlli,
+perquisizioni
+
+Speciali misure di
+sicurezza
+
+Art. 22
+Per garantire l'esecuzione, quale misura di identificazione è permesso in
 particolare:
 a) scattare fotografie;
 b) effettuare misurazioni e determinare segni fisici particolari;
 c) rilevare impronte digitali;
 d) prelevare un campione di saliva o uno striscio della mucosa orale.
 2
-Sono fatte salve le disposizioni della legge sui profili del DNA. 2)
+Sono fatte salve le disposizioni della legge sui profili del DNA. 1)
+1
+
 Art. 23
-La direzione dell'istituzione d'esecuzione può ordinare la perquisizione Controlli,
-dei collocati, dei loro effetti personali e della loro cella, nonché disporre perquisizioni
+1
+La direzione dell'istituzione d'esecuzione può ordinare la perquisizione
+dei collocati, dei loro effetti personali e della loro cella, nonché disporre
 prove delle urine, prove dell'alito, prelievi di sangue, prelievi di un
 campione di capelli o il controllo esterno di aperture del corpo (esame
 corporale superficiale).
@@ -442,22 +486,9 @@ Gli esami corporali superficiali devono essere effettuati da persone dello
 stesso sesso.
 4
 Gli esami corporali intimi devono essere affidati a un medico.
-1
-
 Art. 24
-1
-La direzione dell'istituzione d'esecuzione può disporre speciali misure di Speciali misure di
-sicurezza contro un collocato, se a causa del suo comportamento oppure sicurezza
-1) RS 311.0
-2) RS 363
-
-1.1.2010
-
-7
-
-350.500
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+La direzione dell'istituzione d'esecuzione può disporre speciali misure di
+sicurezza contro un collocato, se a causa del suo comportamento oppure
 per via del suo stato psichico sussiste un elevato pericolo di fuga, di
 minaccia contro se stesso o contro terzi o il pericolo di danneggiamenti.
 2
@@ -473,7 +504,18 @@ f) ammanettarlo.
 Le misure di cui al capoverso 1 lettere a, c ed e sono consentite anche se
 il pericolo di fuga o un notevole turbamento dell'ordine dell'istituzione
 d'esecuzione non possono essere evitati in altro modo.
-4
+1
+
+1) RS 363
+
+8
+
+1.1.2011
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
+350.500
+
 È consentito ammanettare un collocato su ordine della direzione
 dell'istituzione d'esecuzione per farlo uscire, accompagnarlo o
 trasportarlo, anche se l'elevato pericolo di fuga sussiste per motivi diversi
@@ -481,29 +523,21 @@ da quelli del capoverso 1.
 5
 Le speciali misure di sicurezza possono essere mantenute soltanto fino a
 quando il loro scopo lo richiede e tanto a lungo quanto necessario.
-
-Arresti
+4
 
 Art. 25
-Se un collocato è fuggito oppure si trattiene fuori dell'istituzione
+Se un collocato è fuggito oppure si trattiene fuori dell'istituzione Arresti
 d'esecuzione senza essere autorizzato, si ordina immediatamente che
 venga arrestato e ricondotto. L'autorità di collocamento deve esserne
 informata. Il personale dell'istituzione d'esecuzione può arrestarlo oppure
 ricondurlo nello stabilimento.
 4.
 
-Principio
-
-Alimentazione
-forzata
-
-8
-
 COERCIZIONE DIRETTA
 
 Art. 26
 1
-L'applicazione della coercizione diretta è possibile nei confronti di
+L'applicazione della coercizione diretta è possibile nei confronti di Principio
 collocati renitenti o violenti, al fine di evitare la loro fuga o per il loro
 nuovo arresto.
 2
@@ -512,23 +546,14 @@ d'esecuzione, che cercano di penetrarvi o di liberare dei collocati,
 l'applicazione della coercizione diretta è permessa se lo scopo prefissato
 non può essere raggiunto in alcun altro modo.
 Art. 27
-Nel caso di uno sciopero della fame, la direzione dell'istituzione
-d'esecuzione può ordinare un'alimentazione forzata, che deve essere
+1
+Nel caso di uno sciopero della fame, la direzione dell'istituzione Alimentazione
+d'esecuzione può ordinare un'alimentazione forzata, che deve essere forzata
 effettuata sotto direzione e partecipazione medica, qualora sussista un
 pericolo di vita o un grave pericolo per la persona interessata.
-
-1
-
-1.1.2010
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
-350.500
-
 2
 Fintanto che è data una libera volontà della persona interessata,
 l'istituzione d'esecuzione non interviene.
-
 Art. 28
 1
 Le seguenti disposizioni relative alla medicazione forzata si applicano a Medicazione
@@ -544,12 +569,32 @@ Una medicazione forzata ai sensi della presente legge è una misura che
 può essere attuata anche senza l'autorizzazione della persona interessata
 con l'obiettivo di mantenere o migliorare il suo stato di salute, oppure di
 proteggere terzi.
-3
+1.1.2011
+
+9
+
+350.500
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 I diritti e i doveri generali dei collocati si applicano anche in caso di
 ordine di medicazione forzata, per quanto di seguito non venga
 disciplinato nulla di diverso.
+
+3
+
+2. Presupposti
+
+3. Disposizioni
+generali
+
+4. Informazione
+
+5. Ricorso
+
+10
+
 Art. 29
-Le medicazioni forzate sono autorizzate soltanto se hanno fallito o non 2. Presupposti
+Le medicazioni forzate sono autorizzate soltanto se hanno fallito o non
 sono disponibili misure volontarie e se:
 a) il comportamento della persona interessata mette in serio pericolo la
 propria sicurezza o salute;
@@ -560,8 +605,8 @@ forti anomalie sociali o di un notevole potenziale distruttivo della
 persona interessata.
 Art. 30
 1
-Sull'ordine, lo svolgimento e la conclusione di una medicazione forzata 3. Disposizioni
-decide esclusivamente la direzione dopo avere sentito il competente generali
+Sull'ordine, lo svolgimento e la conclusione di una medicazione forzata
+decide esclusivamente la direzione dopo avere sentito il competente
 medico dell'istituzione d'esecuzione.
 2
 Si devono adottare tutti i provvedimenti necessari per evitare una
@@ -573,16 +618,9 @@ Deve essere scelta in ogni caso la misura coercitiva più lieve. Essa può
 durare solo fino a quando sono dati i presupposti che la giustificano.
 Art. 31
 1
-Qualora non esista un pericolo imminente, prima di una decisione a 4. Informazione
+Qualora non esista un pericolo imminente, prima di una decisione a
 favore di una medicazione forzata la persona interessata deve essere
 informata sulla misura ordinata e sul diritto di ricorso. Su richiesta della
-1.1.2010
-
-9
-
-350.500
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 persona interessata, vanno informati immediatamente nella forma
 adeguata i familiari o una persona vicina designata.
 2
@@ -592,37 +630,33 @@ comunicazione orale.
 3
 L'istituzione d'esecuzione deve informare immediatamente l'autorità
 collocante, nonché il medico cantonale sull'ordine di medicazione forzata.
-
-5. Ricorso
-
 Art. 32
 Contro l'ordine di medicazione forzata, la persona interessata dalla stessa,
 i familiari o la persona vicina possono presentare ricorso scritto all'Ufficio
 competente entro dieci giorni dalla comunicazione scritta.
+
+1.1.2011
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 5.
 
-Medicamenti e
-generi voluttuari
-
-Spese di
-trattamento
-
-10
+350.500
 
 SALUTE E ASSISTENZA
 
 Art. 33
 1
-Sono vietati il consumo e il possesso di alcol, medicamenti non prescritti
-e di stupefacenti o sostanze dagli effetti simili, nonché il loro commercio.
+Sono vietati il consumo e il possesso di alcol, medicamenti non prescritti Medicamenti e
+e di stupefacenti o sostanze dagli effetti simili, nonché il loro commercio. generi voluttuari
 2
 L'istituzione d'esecuzione provvede ai controlli necessari (quali analisi
 delle urine, del sangue, della saliva, dei capelli, striscio della mucosa
 orale, test del palloncino). In caso di risultato positivo le spese per il test
 sono a carico del collocato.
 Art. 34
-Qualora le spese per trattamenti medici non siano coperte dalle spese di
-esecuzione, dalle casse malati o dalle assicurazioni, esse sono a carico del
+1
+Qualora le spese per trattamenti medici non siano coperte dalle spese di Spese di
+esecuzione, dalle casse malati o dalle assicurazioni, esse sono a carico del trattamento
 Cantone collocante.
 2
 Le spese per la permanenza in ospedale o il trattamento in relazione a
@@ -639,14 +673,7 @@ non è garantita, il collocato deve lasciare un deposito.
 Le spese per il trattamento di ferite o malattie che il collocato subisce
 durante la permanenza non autorizzata al di fuori dell'istituzione
 d'esecuzione devono essere assunte dal collocato stesso.
-1
-
-1.1.2010
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 6.
-
-350.500
 
 CONTATTI ALL'INTERNO DELLE ISTITUZIONI
 D'ESECUZIONE E CON L'ESTERNO
@@ -658,14 +685,30 @@ Art. 36
 In caso di indizi di abuso o in caso di abuso effettivo è possibile limitare o Contatti con
 sorvegliare anche gli invii postali, le telefonate oppure le visite di l'esterno
 avvocati, assistenti spirituali e medici.
+
+1.1.2011
+
+11
+
+350.500
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 7.
+
+Infrazioni
+disciplinari
+
+Sanzioni
+disciplinari
+
+12
 
 REGIME DISCIPLINARE
 
 Art. 37
 1
-Infrazioni contro la presente legge, l'ordinanza sull'esecuzione Infrazioni
-giudiziaria, il regolamento interno e altre regolamentazioni delle disciplinari
+Infrazioni contro la presente legge, l'ordinanza sull'esecuzione
+giudiziaria, il regolamento interno e altre regolamentazioni delle
 istituzioni d'esecuzione, nonché contravvenzioni contro il piano
 d'esecuzione sono punite quali infrazioni disciplinari.
 2
@@ -692,27 +735,6 @@ d'esecuzione;
 j) gravi disturbi dell'ordine e della sicurezza;
 k) delitti perseguibili solo su querela, per quanto si rinunci a una
 querela.
-
-1.1.2010
-
-11
-
-350.500
-
-Sanzioni
-disciplinari
-
-Confisca e
-sequestro
-
-Restrizioni per
-particolari tipi di
-detenzione
-
-12
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
 Art. 38
 1
 Sono consentite le seguenti sanzioni disciplinari:
@@ -728,6 +750,12 @@ mesi, in caso di recidiva fino a sei mesi;
 e) limitazione o revoca del diritto di visita e di corrispondenza fino a tre
 mesi;
 f) sospensione delle uscite e dei congedi fino a sei mesi;
+1.1.2011
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
+350.500
+
 g) multa fino a 200 franchi;
 h) isolamento in cella o in camera fino a 14 giorni;
 i) arresto fino a 20 giorni.
@@ -745,35 +773,28 @@ rappresentanti legali e gli assistenti spirituali.
 L'arresto è consentito soltanto in caso di infrazioni disciplinari gravi o
 ripetute.
 Art. 39
-Gli oggetti utilizzati per commettere infrazioni disciplinari vengono
-confiscati. Essi vengono messi tra gli effetti personali se può esserne
+1
+Gli oggetti utilizzati per commettere infrazioni disciplinari vengono Confisca e
+confiscati. Essi vengono messi tra gli effetti personali se può esserne sequestro
 accertata la proprietà.
 2
 Se ciò non è possibile o se gli oggetti sono adatti unicamente a un uso
 illegale, essi vengono venduti a favore di un fondo a sostegno di detenuti
 o ex detenuti oppure vengono distrutti, se la vendita non è possibile.
-1
-
 Art. 40
 1
-In caso di esecuzione in regime aperto, di semiprigionia e di lavoro in
-esternato, le sanzioni disciplinari conformemente all'articolo 38 lettere c,
+In caso di esecuzione in regime aperto, di semiprigionia e di lavoro in Restrizioni per
+tipi di
+esternato, le sanzioni disciplinari conformemente all'articolo 38 lettere c, particolari
+detenzione
 d ed e possono essere comminate per al massimo un mese.
 2
 In caso di semiprigionia e di lavoro in esternato, la sospensione delle
 uscite o dei congedi può essere comminata per al massimo un mese.
-
-1.1.2010
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
-350.500
-
 3
 Per la detenzione amministrativa in materia di diritto degli stranieri
 valgono le relative disposizioni della legislazione d'applicazione
 cantonale.
-
 Art. 41
 In caso di infrazioni disciplinari gravi o ripetute, insieme alla decisione Trasferimento
 disciplinare può essere disposto un trasferimento cautelativo fino alla cautelativo
@@ -783,12 +804,26 @@ b) dalla semiprigionia o dal lavoro in esternato all'esecuzione in regime
 aperto o chiuso;
 c) dall'alloggio in esternato al lavoro in esternato o all'esecuzione in
 regime aperto o chiuso.
+
+1.1.2011
+
+13
+
+350.500
+
+Competenza per
+decisioni
+disciplinari
+
+Diritto
+applicabile
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
 Art. 42
 1
-Le sanzioni disciplinari vengono disposte dalla direzione o Competenza per
-decisioni
+Le sanzioni disciplinari vengono disposte dalla direzione o
 dall'amministstrazione dell'istituzione d'esecuzione.
-disciplinari
 2
 Se l'infrazione è indirizzata contro il direttore decide l'Ufficio
 competente.
@@ -800,8 +835,7 @@ Le sanzioni disciplinari disposte a carico di un collocato di un'altra
 istituzione d'esecuzione o durante la detenzione preventiva vengono
 eseguite a seconda delle possibilità e su richiesta.
 Art. 43
-Per valutare infrazioni disciplinari si applicano per analogia le Diritto
-applicabile
+Per valutare infrazioni disciplinari si applicano per analogia le
 disposizioni della parte generale del Codice penale 1).
 2
 Per il resto trovano applicazione le direttive della Commissione della
@@ -811,26 +845,19 @@ disciplinare negli stabilimenti concordatari.
 
 V.
 
+Servizi e
+interessati
+
 Comunicazione di dati personali
 
 Art. 44
-1
-Dopo il passaggio in giudicato della condanna di una persona, le autorità Servizi e
-d'azione penale e i tribunali inviano, su richiesta, in forma cartacea o interessati
+Dopo il passaggio in giudicato della condanna di una persona, le autorità
+d'azione penale e i tribunali inviano, su richiesta, in forma cartacea o
 elettronica tutti gli atti necessari per l'esecuzione ai Servizi competenti per
 l'esecuzione della pena.
 2
 I collaboratori attivi nell'esecuzione sono autorizzati, nel quadro delle
 loro attività di servizio, a prendere visione di tutti gli atti dell'istruttoria,
-1) RS 311.0
-
-1.1.2010
-
-13
-
-350.500
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
 del tribunale, d'esecuzione e di terapia esistenti su di una persona, se ciò è
 adeguato e necessario per l'adempimento concreto dei loro compiti.
 3
@@ -841,11 +868,23 @@ principali rapporti, verbali e decisioni necessari per la procedura
 d'esecuzione. In caso di interessi pubblici preponderanti o interessi
 preponderanti di terzi la presa in visione degli atti o le informazioni
 possono essere differite, limitate o rifiutate.
+1
+
 Art.
 
 45
 
 Terzi1 Su domanda scritta, il Servizio competente informa sull'esecuzione
+
+1) RS 311.0
+
+14
+
+1.1.2011
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
+350.500
 
 della pena e della misura di un condannato, sul suo congedo, trasferimento
 o liberazione le seguenti persone:
@@ -858,21 +897,14 @@ La Polizia cantonale viene informata in ogni caso riguardo a collocati per
 i quali esistono particolari problemi di sicurezza.
 VI.
 
-Ricorso
-1. Interno al
-penitenziario
-
-2. All'Ufficio e al
-Dipartimento
-
-14
-
 Rimedi giuridici
 
 Art. 46
 1
-In rapporti giuridici particolari può essere deciso oralmente. Gli
+In rapporti giuridici particolari può essere deciso oralmente. Gli Ricorso
+1. Interno al
 interessati possono richiedere una decisione scritta.
+penitenziario
 2
 Il collocato può presentare ricorso scritto entro dieci giorni al direttore o
 al responsabile della relativa istituzione d'esecuzione contro disposizioni e
@@ -881,8 +913,9 @@ comportamento del personale del penitenziario.
 3
 Il ricorso non ha effetto sospensivo.
 Art. 47
-Le decisioni e le disposizioni della direzione possono essere impugnate
-mediante ricorso amministrativo all'Ufficio, entro dieci giorni dalla
+1
+Le decisioni e le disposizioni della direzione possono essere impugnate 2. All'Ufficio e al
+mediante ricorso amministrativo all'Ufficio, entro dieci giorni dalla Dipartimento
 comunicazione.
 2
 L'interessato o la procura pubblica possono impugnare per iscritto entro
@@ -890,14 +923,6 @@ L'interessato o la procura pubblica possono impugnare per iscritto entro
 ricorso dell'Ufficio competente .
 3
 L'autorità di ricorso può attribuire effetto sospensivo al ricorso.
-1
-
-1.1.2010
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
-350.500
-
 Art. 48
 Le persone interessate e la procura pubblica possono interporre appello in Appello
 materia penale al Tribunale cantonale contro le decisioni esecutive o le
@@ -910,6 +935,15 @@ Art. 49
 Con l'entrata in vigore della presente legge, gli atti normativi seguenti Modifica del
 diritto previgente
 sono modificati come segue:
+
+1.1.2011
+
+15
+
+350.500
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
 1.
 
 Legge d'introduzione al codice civile svizzero del 12 giugno
@@ -926,8 +960,12 @@ Il presidente del Tribunale distrettuale giudica le impugnazioni contro
 l'allontanamento immediato conformemente all'articolo 28b cpv. 4. La
 procedura si conforma per analogia agli articoli da 61 a 63 della presente
 legge.
+
+4. L'Amministrazione cantonale
+
 Art. 15a
-Per l'allontanamento immediato secondo l'articolo 28b capoverso 4 è 4. L'Amministracompetente la Polizia cantonale. La procedura si conforma alla legge sulla zione cantonale
+Per l'allontanamento immediato secondo l'articolo 28b capoverso 4 è
+competente la Polizia cantonale. La procedura si conforma alla legge sulla
 polizia.
 2
 Il Governo può creare un ufficio di consulenza per le persone che
@@ -940,32 +978,36 @@ Legge sulla giustizia penale (LGP) dell'8 giugno 1958 2)
 
 Art. da 181 a 192
 Abrogati
-
-1) CSC 210.100
-2) CSC 350.000
-
-1.1.2010
-
-15
-
-350.500
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
 Art. da 224 a 226
 Abrogati
 3.
 
 Legge sulla polizia del Cantone dei Grigioni (LPol) del 20
-ottobre 2004 1)
+ottobre 2004 3)
 
 Art. 16
-1
 La Polizia cantonale può decidere l'allontanamento immediato
 conformemente all'art. 28b capoverso 4 CC, per al massimo dieci
-giorni 2). La decisione va accompagnata da un'indicazione dei rimedi
+giorni 4). La decisione va accompagnata da un'indicazione dei rimedi
 giuridici e:
-a) va consegnata in forma scritta alla persona allontanata e alla vittima,
+1
+
+1) CSC 210.100
+2) CSC 350.000
+3) CSC 613.000
+4) RS 210
+
+16
+
+1.1.2011
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+
+350.500
+
+a)
+
+va consegnata in forma scritta alla persona allontanata e alla vittima,
 al più tardi dopo l'intervento;
 b) va trasmessa al presidente del Tribunale distrettuale e, nel caso
 entrino in considerazione provvedimenti tutori, all'autorità tutoria,
@@ -974,7 +1016,7 @@ c) va trasmessa all'ufficio di consulenza per le persone che esercitano
 violenza insieme all'eventuale ulteriore documentazione necessaria.
 2
 L'impugnazione della decisione della Polizia cantonale durante
-l'allontanamento si conforma alla legge d'introduzione al Codice civile 3).
+l'allontanamento si conforma alla legge d'introduzione al Codice civile 1).
 3
 La Polizia cantonale informa:
 a) la vittima sugli ulteriori passi procedurali possibili;
@@ -986,11 +1028,9 @@ che esercitano violenza, nei casi di allontanamento di persone secondo
 l'articolo 28b capoverso 4 CC. Se una persona non desidera una
 consulenza, i dati e la documentazione trasmessi dalla polizia vengono
 immediatamente distrutti dall'Ufficio di consulenza.
-
-Diritto transitorio
-
 Art. 50
-Fino all'entrata in vigore del Codice di diritto processuale penale
+1
+Fino all'entrata in vigore del Codice di diritto processuale penale Diritto transitorio
 svizzero del 5 ottobre 2007, il presidente di circolo competente nel luogo
 decide la conversione di multe conformemente all'articolo 5 capoverso 3
 della presente legge.
@@ -998,25 +1038,11 @@ della presente legge.
 Fino all'entrata in vigore della nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Cantone e comuni (NPC
 grigionese) le spese relative all'esecuzione di misure ai sensi dell'articolo
-1
-
-1) CSC 613.000
-2) RS 210
-3) CSC 210.100
-
-16
-
-1.1.2010
-
-Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
-
-350.500
-
 7 della presente legge vanno a carico del Comune nel quale gli interessati
 avevano l'ultimo domicilio o l'ultima dimora.
 Art. 51
 1
-Se disposizioni della legge sulla giustizia penale dell'8 giugno 1958 1) Coordinamento
+Se disposizioni della legge sulla giustizia penale dell'8 giugno 1958 2) Coordinamento
 la NPC
 vengono modificate dalla nuova impostazione della perequazione con
 grigionese
@@ -1026,28 +1052,43 @@ contemporaneamente alla presente legge o dopo di essa, il testo di queste
 disposizioni si conforma all'articolo 49 numero 2 della presente legge.
 Se la NPC grigionese viene respinta, le disposizioni seguenti ricevono
 questo testo:
-a) articolo 7 capoverso 1: Le spese dell'esecuzione delle pene detentive
-sono a carico del Cantone. I condannati in buone condizioni
-finanziarie devono essere obbligati nella sentenza a versare contributi
-alle spese d'esecuzione.
-b) articolo 7 capoverso 2: Le spese d'esecuzione di misure sono a carico
-del comune nel quale gli interessati avevano l'ultimo domicilio o
-l'ultima dimora, per quanto non siano terzi ad assumersi le spese.
-Nella sentenza, i condannati in buone condizioni finanziarie possono
-venire obbligati a partecipare alle spese d'esecuzione.
-Art. 52
-1
-La presente legge è soggetta a referendum facoltativo 2).
-2
-Il Governo stabilisce la data dell'entrata in vigore 3).
+
+1) CSC 210.100
+2) CSC 350.000
+
+1.1.2011
+
+17
+
+350.500
+
+Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni (LEG)
+a)
+
+b)
 
 Referendum,
 entrata in vigore
 
-1) CSC 350.000
-2) Il termine di referendum è scaduto inutilizzato il 9 dicembre 2009
-3) Posta in vigore il 1° gennaio 2010 con DG del 22 dicembre 2009
+articolo 7 capoverso 1: Le spese dell'esecuzione delle pene detentive
+sono a carico del Cantone. I condannati in buone condizioni
+finanziarie devono essere obbligati nella sentenza a versare contributi
+alle spese d'esecuzione.
+articolo 7 capoverso 2: Le spese d'esecuzione di misure sono a carico
+del comune nel quale gli interessati avevano l'ultimo domicilio o
+l'ultima dimora, per quanto non siano terzi ad assumersi le spese.
+Nella sentenza, i condannati in buone condizioni finanziarie possono
+venire obbligati a partecipare alle spese d'esecuzione.
 
-1.1.2010
+Art. 52
+1
+La presente legge è soggetta a referendum facoltativo 1).
+2
+Il Governo stabilisce la data dell'entrata in vigore 2).
 
-17
+1) Il termine di referendum è scaduto inutilizzato il 9 dicembre 2009
+2) Posta in vigore il 1° gennaio 2010 con DG del 22 dicembre 2009
+
+18
+
+1.1.2011
