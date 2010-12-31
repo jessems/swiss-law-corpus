@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84938/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ die Aufsicht über den Schutz der Umwelt und die Tätigkeit der damit beauftragt
 
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -196,7 +196,7 @@ a) Kataster
 Die kantonale Umweltschutzfachstelle erstellt den öffentlich zugänglichen
 Kataster der belasteten Standorte (Art. 32c Abs. 2 USG) und führt diesen nach.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
@@ -314,7 +314,7 @@ so leistet der Kanton Beiträge von mindestens 50 Prozent an die Restkosten
 nach Abzug allfälliger Abgeltungen des Bundes. Der Regierungsrat legt die Höhe
 der Beiträge im Einzelfall abschliessend fest.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
@@ -445,7 +445,7 @@ Enteignungs- und Schätzungsverfahren.
 2
 Der Regierungsrat kann Zweckverbänden und anderen öffentlich- oder privatrechtlichen Körperschaften für Massnahmen des Umweltschutzes das Enteignungsrecht erteilen.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 7
 
@@ -528,9 +528,21 @@ widersprechen, vor.
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
 zum Bundesgesetz über den Umweltschutz vom 18. September 19858 aufgehoben.
-§ 40
+§ 39a 9
 
-4. Inkrafttreten
+4. Übergangsbestimmung
+
+1
+Der Kanton leistet in Abweichung von § 23 Abs. 3 Abgeltungen an die Untersuchung, Überwachung und Sanierung von belasteten Standorten bei Schiessanlagen, sofern der Bund seinerseits Abgeltungen gewährt.
+2
+Die Abgeltungen betragen 30% der anrechenbaren Kosten gemäss Bundesrecht.
+3
+Die Abgeltungen werden längstens für bis am 31. Dezember 2025 abgeschlossene Massnahmen gewährt. Sie werden rückwirkend für alle Schiessanlagen
+geleistet, die nach dem 1. Januar 2001 saniert worden sind.
+
+§ 40 10
+
+5. Inkrafttreten
 
 1
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
@@ -538,12 +550,12 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund9 den
-Zeitpunkt des Inkrafttretens.10
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund11 den
+Zeitpunkt des Inkrafttretens.12
 
 1
-GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b) und vom 24.
-Oktober 2007 (VRP, GS 21-148h).
+GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober
+2007 (VRP, GS 21-148h) und vom 15. September 2010 (GS 22-114).
 2
 SR 814.01.
 3
@@ -559,13 +571,21 @@ Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
 8
 GS 17-707.
 9
+Neu eingefügt am 15. September 2010.
+10
+Überschrift in der Fassung vom 15. September 2010.
+11
 Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September
 2000 genehmigt
-10
-1. Januar 2001 (Abl 2000 1900). Inkrafttreten der Änderungen: vom 19. September 2007
-am 1. Juli 2008 (Abl 2008 1314) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008
-2697).
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 9
+
+711.110
+12
+1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 sind am 1. Juli
+2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom
+15. September 2010 am 1. Januar 2011 (Abl 2010 2705) in Kraft getreten.
+
+10
