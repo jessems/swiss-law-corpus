@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/125146/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/125148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Notariatsgesetz (NotG)
 
 242
 
-Notariatsgesetz (NotG)15
+Notariatsgesetz (NotG)14
 (vom 9. Juni 1985)1
 I. Amt, Aufgaben und Zuständigkeit
 § 1. 1 Dem Notariat obliegen:
@@ -40,7 +40,7 @@ Diesen Kreisen können auch andere Gemeinden zugewiesen werden.
 § 3. 1 Das Obergericht bezeichnet für jedes Notariat ein benach- Stellvertretung
 bartes Notariat als stellvertretendes Amt.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 1
 
@@ -114,11 +114,11 @@ gegenüber den vorgesetzten Behörden und nach aussen.
 3. Mitarbeiter
 § 12. 1 Das Obergericht bewilligt den Notariaten die erforder- NotarStellvertreter
 lichen Notar-Stellvertreter.
-2 Als Notar-Stellvertreter kann angestellt werden, wer das Wahlfähigkeitszeugnis besitzt oder einen Fähigkeitsausweis, der zur Ausübung dieser Funktion berechtigt.14
+2 Als Notar-Stellvertreter kann angestellt werden, wer das Wahlfähigkeitszeugnis besitzt oder einen Fähigkeitsausweis, der zur Ausübung dieser Funktion berechtigt.13
 3 Der Notar-Stellvertreter ist befugt, alle einem Notar obliegenden
 Amtshandlungen vorzunehmen. Seine Verfügungen sind solchen des
 Notars gleichgestellt.
-§ 13. Das Obergericht kann Angestellte14 ermächtigen
+§ 13. Das Obergericht kann Angestellte13 ermächtigen
 Beamte und
 Angestellte mit
 a. zur Aufnahme von Wechselprotesten;
@@ -128,7 +128,7 @@ a. Im Beurkunmerkbare Rechte an Grundstücken;
 dungswesen
 c. zu Beglaubigungen.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 3
 
@@ -138,14 +138,14 @@ Notariatsgesetz (NotG)
 
 b. Im Grundbuchwesen
 
-§ 14. 1 Das Obergericht kann Angestellte14 zur Anlegung und
+§ 14. 1 Das Obergericht kann Angestellte13 zur Anlegung und
 Führung des Grundbuchs sowie der kantonalen übergangsrechtlichen
 Grundbucheinrichtungen und des Verzeichnisses über die Korporationsteilrechte ermächtigen.
 2 Die Abweisung von Grundbuchanmeldungen und die Unterzeichnung von Schuldbriefen sind den Notaren und den Notar-Stellvertretern vorbehalten.
 
 c. Im Konkurswesen
 
-§ 15. 1 Das Obergericht kann Angestellte14 ermächtigen, Konkursinventare aufzunehmen und Zwangsversteigerungen durchzuführen.
+§ 15. 1 Das Obergericht kann Angestellte13 ermächtigen, Konkursinventare aufzunehmen und Zwangsversteigerungen durchzuführen.
 2 Die Zwangsversteigerung von Grundstücken bleibt den Notaren
 und Notar-Stellvertretern vorbehalten.
 
@@ -168,7 +168,7 @@ Recht
 
 Anstellungsbehörde
 
-§ 19.14 Die Anstellung der Notar-Stellvertreter und der übrigen
+§ 19.13 Die Anstellung der Notar-Stellvertreter und der übrigen
 Mitarbeiter erfolgt auf Antrag des Notars durch das Obergericht.
 
 Ausstand
@@ -176,7 +176,7 @@ Ausstand
 § 20. 1 Der Notar darf keine Amtshandlung vornehmen, wenn
 von der Sache betroffen sind:
 a. er selbst;
-b.15 Ehegatte; Verlobte; eingetragener Partner; eine Person, mit der
+b.14 Ehegatte; Verlobte; eingetragener Partner; eine Person, mit der
 er in faktischer Lebensgemeinschaft lebt; bis zum dritten Grad
 Verwandte und Verschwägerte;
 c. mit ihm im gemeinsamen Haushalt lebende Personen;
@@ -200,16 +200,16 @@ seine Mitarbeiter nicht tätig sein.
 § 21. Dem Notar und seinen Mitarbeitern sind der Handel mit Unerlaubte
 Grundstücken und Schuldbriefen sowie die Vermittlung von Grund- Tätigkeiten
 stücken verboten.
-§ 22.14 Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG9 und OrdnungsArt. 957 Abs. 2 ZGB8, die über Rüge, Verweis und Busse hinausgehen, strafen
+§ 22.13 Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG8 und OrdnungsArt. 957 Abs. 2 ZGB7, die über Rüge, Verweis und Busse hinausgehen, strafen
 können nur durch das Obergericht angeordnet werden.
 
 III. Haftung
-§ 23.13
+§ 23.12
 
 IV. Gebühren
 § 24. 1 Die Notariate erheben für ihre Amtshandlungen Gebühren. Grundsatz
 2 Die Gebühren fallen in die Staatskasse.
-§ 25.16 1 Die Gebühr für die öffentliche Beurkundung beträgt
+§ 25.15 1 Die Gebühr für die öffentliche Beurkundung beträgt
 Handänderungen und Pfanda. bei Eigentumsänderungen 1‰ des Verkehrswertes,
 rechte
 b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der
@@ -227,10 +227,10 @@ wird die Promillegebühr gemäss Abs. 1 und 2 erhoben.
 § 26. 1 Die Gebühr für die öffentliche Beurkundung der Gründung Gründung
 einer Handelsgesellschaft oder der Erhöhung ihres Kapitals durch und Kapitalim
 Beschluss der General- oder Gesellschafterversammlung beträgt 1‰ erhöhung
-Gesellschaftsdes Gründungs- oder Erhöhungsbetrages.16
+Gesellschaftsdes Gründungs- oder Erhöhungsbetrages.15
 recht
 2 Der Kantonsrat setzt Mindest- und Höchstansätze fest.
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 5
 
@@ -285,7 +285,7 @@ Notariatsverwaltung
 Aufsicht
 a. Bezirksgericht
 
-§ 33. 1 Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO6.
+§ 33.16 1 Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 139 GOG3.
 
 6
 
@@ -295,18 +295,18 @@ Notariatsgesetz (NotG)
 
 2 Gegen Verfügungen der Notariate, die sich nicht auf die Notariatsund Grundbuchgebühren beziehen, sowie wegen Verweigerung oder
 Verzögerung einer Amtshandlung oder wegen anderen Verletzungen
-von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben
-werden. §§ 108 und 109 GVG3 sind sinngemäss anwendbar.
+von Amtspflichten kann beim Bezirksgericht Aufsichtsbeschwerde erhoben werden. §§ 82 und 83 GOG3 sind sinngemäss anwendbar.
 
 § 34. 1 Obere Aufsichtsbehörde ist das Obergericht.
 b. Obergericht
-2 Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG3 ist anwendbar.
+2 Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim
+Obergericht Beschwerde erhoben werden. § 84 GOG3 ist anwendbar.16
 § 35. 1 Dem Obergericht ist das Notariatsinspektorat angegliedert. Notariats2 Das Notariatsinspektorat übt die unmittelbare Aufsicht über die inspektorat
 Amtsführung der Notariate aus, insbesondere durch regelmässige
 Besuche, und kontrolliert das Rechnungswesen.
 3 Das Obergericht kann dem Notariatsinspektorat weitere Aufgaben übertragen.
 4 Das Obergericht stellt die Notariatsinspektoren und ihre Adjunkte
-an.14 § 21 ist auch auf sie anwendbar.
+an.13 § 21 ist auch auf sie anwendbar.
 
 VI. Schlussbestimmungen
 § 36. 1 Der Kantonsrat erlässt eine Verordnung über die Nota- Erlasse des
@@ -320,7 +320,7 @@ a. die Ausbildung und Wahlfähigkeit der Notare gemäss §§ 6–9 dieses des
 Obergerichtes
 Gesetzes;
 b. die Voraussetzungen der Erteilung der erweiterten Befugnisse an
-Angestellte14 sowie die Durchführung der Fachprüfung;
+Angestellte13 sowie die Durchführung der Fachprüfung;
 c. die Amtsführung der Notariate;
 d. die Notariatsverwaltung.
 § 38. Die nachstehenden Gesetze werden aufgehoben:
@@ -332,7 +332,7 @@ vom 14. Dezember 1873;
 b. das Gesetz betreffend die Organisation der Notariatskanzleien
 vom 28. Juli 1907.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 7
 
@@ -344,13 +344,13 @@ Rechts
 Notariatsgesetz (NotG)
 
 § 39. Die nachstehenden Gesetze werden wie folgt geändert:
-a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .10
+a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .9
 b. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG
-zum ZGB) vom 2. April 1911: . . .10
+zum ZGB) vom 2. April 1911: . . .9
 c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung
-und Konkurs vom 27. Mai 1913: . . .11
+und Konkurs vom 27. Mai 1913: . . .10
 § 40. 1 Dieses Gesetz untersteht der Volksabstimmung.
-2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens12.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens11.
 
 Inkrafttreten
 
@@ -361,21 +361,23 @@ LS 175.2.
 3 LS 211.1.
 4 LS 242.5.
 5 LS 243.
-6 LS 271.
-7 LS 312.
-8 SR 210.0.
-9 SR 281.1.
-10 Text siehe OS 49, 430.
-11 Text siehe OS 49, 431.
-12 In Kraft seit 1. Januar 1989 (OS 50, 530).
-13 Aufgehoben durch Haftungsgesetz (Änderung vom 2. Dezember 1990; OS 51,
+6 LS 312.
+7 SR 210.
+8 SR 281.1.
+9 Text siehe OS 49, 430.
+10 Text siehe OS 49, 431.
+11 In Kraft seit 1. Januar 1989 (OS 50, 530).
+12 Aufgehoben durch Haftungsgesetz (Änderung vom 2. Dezember 1990; OS 51,
 355). In Kraft seit 1. Juli 1991 (OS 51, 358).
-14 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
+13 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
 1999 (OS 55, 62).
-15 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+14 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
-16 Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft
+15 Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft
 seit 1. Juli 2009.
+16 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 8
