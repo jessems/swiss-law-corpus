@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/210"
 title: "Ordinanza del 28 febbraio 2007 concernente la protezione del pubblico delle manifestazioni dagli effetti nocivi degli stimoli sonori e dei raggi laser (Ordinanza sugli stimoli sonori e i raggi laser, OSLa)"
 short: "OSLa"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/210/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-210-20070501-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/210/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-210-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ degli stimoli sonori e dei raggi laser
 814.49
 
 (Ordinanza sugli stimoli sonori e i raggi laser, OSLa)
-del 28 febbraio 2007 (Stato 1° maggio 2007)
+del 28 febbraio 2007 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13 capoverso 1 e 39 capoverso 1 della legge federale
@@ -436,7 +436,7 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 Stimoli sonori e i raggi laser
 
-Allegato
+Allegato9
 (art. 6 lett. e, 7 cpv. 2, art. 9, 14 cpv. 2)
 
 Metodi di misurazione e di calcolo e requisiti per i dispositivi
@@ -480,6 +480,9 @@ Registrazione del livello sonoro
 
 La registrazione del livello sonoro secondo l’articolo 7 capoverso 2 lettera b deve
 rispondere ai seguenti requisiti:
+
+9
+
 a.
 
 durante la manifestazione, il Leq deve essere registrato almeno ogni cinque
@@ -488,6 +491,10 @@ minuti;
 b.
 
 i dati del controllo del livello sonoro devono essere registrati in forma elettronica.
+
+Aggiornato dal n. I 2 dell'O dell'8 set. 2010 concernente la modifica di determinate
+disposizioni riguardanti gli strumenti di misurazione delle immissioni sonore, in vigore
+dal 1° gen. 2011 (RU 2010 4489).
 
 7
 
@@ -520,7 +527,7 @@ missaggio ad altezza d’orecchio;
 d.
 
 la differenza di livello sonoro tra il banco di missaggio (luogo di misurazione) e il luogo di determinazione ai sensi del numero 1.1 capoverso 1 è stabilita mediante un segnale a banda larga ben definito (rumore rosa/rumore
-simulato da un programma conforme alla norma IEC-60268-19) o un altro
+simulato da un programma conforme alla norma IEC-60268-110) o un altro
 metodo equivalente;
 
 e.
@@ -547,7 +554,7 @@ Dispositivi di misurazione degli organizzatori
 
 I dispositivi di misurazione degli organizzatori devono rispondere ai seguenti requisiti:
 
-9
+10
 
 8
 
@@ -574,12 +581,11 @@ Stimoli sonori e i raggi laser
 
 Dispositivi di misurazione delle autorità esecutive
 
-1 Per misurare le immissioni sonore (art. 14 cpv. 2), le autorità esecutive devono
+1 Gli strumenti di misurazione utilizzati dalle autorità esecutive per misurare le
 
-utilizzare strumenti di misurazione e di taratura ammessi dall’Ufficio federale di
-metrologia (METAS) conformemente all’allegato 5 numero 1 dell’ordinanza del
-15 febbraio 200610 sugli strumenti di misurazione e tarati da un ente riconosciuto da
-tale Ufficio.
+immissioni sonore (art. 14 cpv. 2) sottostanno alle disposizioni dell’ordinanza del
+15 febbraio 200611 sugli strumenti di misurazione e alle prescrizioni esecutive
+corrispondenti del Dipartimento federale di giustizia e polizia.
 2 Gli strumenti di misurazione sono ammessi se:
 
 a.
@@ -595,7 +601,7 @@ c.
 
 la loro struttura e le loro caratteristiche metrologiche sono conformi allo
 stato della tecnica, segnatamente a quello indicato nelle raccomandazioni
-della Commissione elettrotecnica internazionale (CEI, in inglese IEC)11 per
+della Commissione elettrotecnica internazionale (CEI, in inglese IEC)12 per
 gli apparecchi della classe 1.
 
 3 Gli strumenti di taratura sono ammessi se la loro struttura e le loro caratteristiche
@@ -611,8 +617,8 @@ almeno una volta ogni 2 anni.
 
 zioni.
 
-10
 11
+12
 
 RS 941.210
 IEC 61672-1, edizione 2002, Electroacoustique – Sonomètres. Partie 1: Spécifications
