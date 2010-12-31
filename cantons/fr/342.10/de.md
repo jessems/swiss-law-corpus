@@ -1,22 +1,22 @@
 ---
 jurisdiction: "FR"
 number: "342.10"
-title: "Reglement über die Liste der Anstalten für den ordentlichen oder vorzeitigen Vollzug der freiheitsentziehenden Strafen und Massnahmen"
+title: "Reglement über die Liste der Anstalten für den Vollzug der strafrechtlichen Freiheitsentzüge (Untersuchungshaft, Strafen und Massnahmen bzw. ordentlicher oder vorzeitiger Vollzug von Strafen und Massnahmen)"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/29860/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6243"
 format: "pdf"
 ---
 
 342.10
 Reglement
-vom 25. September 2008
+vom 29. Oktober 2010
 
-über die Liste der Anstalten für den ordentlichen oder
-vorzeitigen Vollzug der freiheitsentziehenden Strafen und
-Massnahmen
-
+über die Liste der Anstalten für den Vollzug der
+strafrechtlichen Freiheitsentzüge (Untersuchungshaft,
+Strafen und Massnahmen bzw. ordentlicher oder
+vorzeitiger Vollzug von Strafen und Massnahmen)
 Die
 lateinische
 Konferenz
@@ -26,254 +26,292 @@ StrafMassnahmenvollzugsfragen zuständigen Behörden
 
 und
 
-gestützt auf die Artikel 40, 41, 58–61, 64, 74, 75–77, 77a und b, 80, 372
-Abs. 3 und 377–379 des Schweizerischen Strafgesetzbuchs vom 21.
+gestützt auf die Artikel 40, 41, 57–61, 64, 74, 75–77, 77a und b, 79, 80, 90,
+372 Abs. 3 und 377–379 des Schweizerischen Strafgesetzbuches vom 21.
 Dezember 1937 (StGB);
+gestützt auf die Artikel 212–236 der Schweizerischen Strafprozessordnung
+vom 5. Oktober 2007 (StPO);
 gestützt auf die Verordnung vom 19. September 2006 zum Strafgesetzbuch
 und zum Militärstrafgesetz (V-StGB-MStG);
 gestützt auf Artikel 4 Bst. k des Konkordats vom 10. April 2006 über den
 Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen
 Erwachsenen in den Kantonen der lateinischen Schweiz (Konkordat über
 den strafrechtlichen Freiheitsentzug an Erwachsenen);
+gestützt auf das Reglement der Konferenz vom 10. Oktober 1988 (R-1/1)
+über die Vorgehensweise der Konferenz,
 in Erwägung:
-Das neue Sanktionsrecht wurde im Jahre 2006 revidiert und ist am 1.
-Januar 2007 in Kraft getreten. Es enthält verschiedene Grundsätze für den
-Vollzug von freiheitsentziehenden Strafen und Massnahmen (vgl.
-insbesondere den 3. Titel des StGB), namentlich:
-– einheitliche Freiheitsstrafe (an Stelle von Haft-, Gefängnis- und
-Zuchthausstrafe, Art. 40 StGB);
-– grundsätzliche Trennung der therapeutischen Einrichtungen von den
-Strafanstalten (Art. 58–61 StGB), unter Vorbehalt der nötigen
-therapeutischen Behandlung in einer geschlossenen Strafanstalt gemäss
-Art. 76 Abs. 2 StGB (Art. 59 Abs. 3 StGB);
-– geschlossene Einrichtungen für den Vollzug der lebenslänglichen
-Verwahrung von extrem gefährlichen Straftätern, gemäss Bundesgesetz
-vom 21. Dezember 2007 zur Änderung des StGB, in Kraft seit dem 1.
-August 2008 (AS 2008, S. 2961);
-– geschlossene oder offene Anstalten, bzw. auch geschlossene Anstalten
-mit offenen Abteilungen oder offene Anstalten mit geschlossenen
+Das neue, 2002 verabschiedete Sanktionenrecht ist bereits vor seinem
+Inkrafttreten am 1. Januar 2007 geändert worden. Es hat verschiedene
+Grundsätze für den Vollzug von freiheitsentziehenden Sanktionen
+aufgestellt (vgl. insbesondere den dritten Titel des StGB), die z.B. folgende
+Auswirkungen
+auf
+den
+Vollzug
+der
+Freiheitsstrafen
+und
+freiheitsentziehenden Massnahmen haben:
+–
+–
+
+einheitliche Freiheitsstrafe (Art. 40 StGB);
+grundsätzliche Trennung der stationären therapeutischen Einrichtungen
+(Art. 59–61 StGB) von Strafanstalten (Art. 58 Abs. 2 StGB). Die
 1
 
 Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
 342.10
 
-Abteilungen (Art. 76 StGB), für den Vollzug der verschiedenen Arten
+Behandlung erfolgt in einer geeigneten psychiatrischen Einrichtung
+oder einer Massnahmenvollzugseinrichtung; vorbehalten bleibt die
+nötige therapeutische Behandlung durch Fachpersonal in einer
+geschlossenen Anstalt gemäss Art. 76 Abs. 2 StGB (Art. 59 Abs. 3
+StGB);
+– geschlossene oder offene Anstalten bzw. auch geschlossene Anstalten
+mit offenen Abteilungen oder offene Anstalten mit geschlossenen
+Abteilungen (Art. 76 StGB) für den Vollzug der verschiedenen Arten
 des Freiheitsentzugs;
-– keine Unterscheidung mehr zwischen Erst- und Wiederholungstätern;
-– keine zwingende Trennung mehr zwischen den Geschlechtern (vgl.
-Botschaft 98.038 vom 21. September 1998, Ziff. 214.21, ad Art. 75
-StGB); die Kantone können allerdings für bestimmte Fälle weiterhin
-eine solche Trennung vorschreiben. Für die Freiheitsstrafen wird die
-Trennung der Geschlechter beibehalten, indem in einer Anstalt separate
-Abteilungen geführt werden. Hingegen können gemäss Beschluss der
-Konferenz (vgl. Kommentar zum Konkordat, S. 19 ad Art. 13 Abs. 2)
-beim Vollzug von bestimmten Massnahmen (z.B. gemäss Art. 60 StGB)
-und für alternative Vollzugsformen Ausnahmen vorgesehen werden.
-Die Kantone der lateinischen Schweiz haben das Konkordat über den
-Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen
-Erwachsenen am 10. April 2006 verabschiedet. Am 24. September 2007
-haben sie beschlossen, dieses Konkordat per 1. November 2007 in Kraft zu
-setzen. Um die Konformität mit dem Bundesrecht zu gewährleisten, hatte
-das oberste Organ des Konkordats Empfehlungen erlassen, die die
-Bestimmungen des Konkordates von 1984 ersetzen sollten und die per 1.
-Januar 2007 in Kraft traten. Diese Empfehlungen werden nun aufgrund der
-bisherigen Erfahrungen sowie der einschlägigen Vorschriften und
-Empfehlungen des internationalen Rechts bzw. des europäischen Rechts
-angepasst.
-Unter Konkordatisierung versteht man die einheitliche Anwendung von
-Grundsätzen zum Strafvollzug und zum Haftregime in den
-Partnerkantonen, nicht jedoch den gemeinsamen Betrieb oder die
-gemeinsame Leitung von Anstalten, wie dies etwa im Bereich der
-Ausländerhaft (Konkordat vom 4. Juli 1996 über die Administrativhaft an
-Ausländern) der Fall ist. Während bei der Ausländerhaft die Partnerkantone
-direkt für die Führung und Verwaltung der Anstalten und des Personals
-zuständig sind, stellen die Kantone im Bereich des Strafvollzugs eigene
-Anstalten für den ordentlichen und vorzeitigen Vollzug von Strafen und
-Massnahmen zur Verfügung. Zudem sind die Kantone verpflichtet,
-Anstalten für den Vollzug der Untersuchungshaft zu unterhalten.
-Schliesslich will das Konkordat mit dem Erlass von Empfehlungen die
-jeweiligen Regeln harmonisieren und damit Minimalstandards schaffen.
-Auf Antrag der Konkordatskommission vom 20. Juni 2008,
-
-beschliesst:
-
+– keine zwingende Trennung mehr zwischen den Geschlechtern
+(Botschaft 98.038 vom 21. September 1998, Ziff. 214.21, ad Art. 75
+StGB); die Kantone können dennoch für bestimmte Fälle weiterhin eine
+solche Trennung vorschreiben, wie dies bereits in der lateinischen
+Schweiz geschieht;
+– geschlossene Einrichtungen für den Vollzug der lebenslänglichen
+Verwahrung von extrem gefährlichen Straftätern, gemäss Bundesgesetz
+vom 21. Dezember 2007 zur Änderung des StGB, in Kraft seit dem 1.
+August 2008; das neue Sanktionenrecht verweigert – mit Ausnahmen –
+die Möglichkeit, Lockerungen des Haftregimes zu gewähren (Art. 64
+Abs. 1bis StGB).
+Als Folge der neuen Bestimmungen des Bundesrechts, der geltenden Praxis
+und der Erfahrungen der letzten Jahre hat die Konferenz somit einige
+Ausführungsbestimmungen erlassen (27. Oktober 2006, 24. September
+2007 und 25. September 2008).
+In Anbetracht der Änderungen, die am 1. Januar 2011 in Kraft treten
+werden (insbesondere die neue Schweizerische Strafprozessordnung) und
+der Entwicklung der Komponenten der Strafanstaltsinsassen bzw. auch der
+Zunahme der Hafttage in den letzten Jahren haben die Partnerkantone des
+lateinischen Konkordats beschlossen, mehrere Vollzugseinrichtungen zu
+bauen, zu vergrössern oder umzugestalten; ein grosser Teil der Letzteren ist
+bereits verwirklicht worden. Der übrige Teil ist in der
+konkordatsrechtlichen Planung vorgesehen.
+Mit der Konkordatisierung haben die Kantone bzw. die Konkordate nach
+Artikel 372 Abs. 3 StGB zumindest die einheitliche Anwendung von
+Grundsätzen zum Vollzug strafrechtlicher Sanktionen und zum Haftregime
+in den Partnerkantonen zu gewährleisten (Beschlüsse und Reglemente). Die
+Kantone sind verpflichtet, Anstalten zur Verfügung zu stellen, in denen
+Freiheitsstrafen und freiheitsentziehende Massnahmen, einschliesslich der
+vorzeitige Vollzug, unter Einhaltung der sowohl durch internationales
+Recht wie durch die Gesetzgebung des Bundes und die interkantonale
+Gesetzgebung sowie die Doktrin und die Rechtsprechung festgelegten
 2
 
 Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
 342.10
 
-I. Grundsätze
+Standards vollzogen werden können. Zudem sind die Kantone verpflichtet,
+Anstalten für den Vollzug der Untersuchungshaft bzw. der Sicherheitshaft
+(Art. 110 Abs. 7 StGB und Art. 234 StPO) zu unterhalten. In den Anstalten
+werden somit verschiedene Arten von Freiheitsentzügen vollzogen, sodass
+diese Einrichtungen für sehr verschiedene Haftregime konzipiert und
+betrieben werden müssen. Schliesslich erlässt das Konkordat
+Empfehlungen bzw. Beschlüsse oder Reglemente, um Minimalstandards
+anzuwenden. Dies geschieht bereits in verschiedenen Bereichen (Planung
+und Vollzugsplan für den ordentlichen oder den vorzeitigen Vollzug der
+Strafen
+und
+Massnahmen,
+Vergütung,
+Arbeit,
+Ausbildung,
+Ausgangsbewilligung, Arbeitsexternat und Halbgefangenschaft usw.). Es
+sind weitere Überlegungen für die Ausarbeitung von bedürfnis- und
+entwicklungsbezogener Standards im Gange.
+Auf Antrag der Konkordatskommission vom 10. September 2010,
+
+beschliesst:
+I. GRUNDSÄTZE
 Art. 1
+
 Anstalten für den Vollzug von Strafen und Massnahmen
-1 Die Partnerkantone stellen für den ordentlichen und vorzeitigen Vollzug
-von Strafen und Massnahmen geschlossene oder offene Anstalten zur
-Verfügung. Diese Anstalten können eine oder mehrere offene oder
-geschlossene Abteilungen umfassen.
-2 Die Anstalten sorgen für die Förderung des Sozialverhaltens der
-gefangenen Person, der dabei eine aktive Rolle zukommt. Sie bieten zudem
-spezifische Massnahmen zur Sozialisierung an und berücksichtigen dabei
-die Bedürfnisse der gefangenen Person und den Schutz der Allgemeinheit,
-des Personals und der Mitgefangenen.
+
+1 Die Partnerkantone stellen für den Vollzug der Strafen und Massnahmen
+
+wie auch für den vorzeitigen Vollzug einer Strafe oder Massnahme
+geschlossene oder offene Anstalten zur Verfügung. Diese Anstalten können
+auch eine oder mehrere offene oder geschlossene bzw. stark gesicherte
+(Hochsicherheit) Abteilungen umfassen.
+2 In diesen Anstalten gilt der Grundsatz der Weiterentwicklung; es wird
+gesorgt für die Förderung des Sozialverhaltens der gefangenen Person, der
+dabei eine aktive Rolle zukommt. Zudem werden spezifische Massnahmen
+zur Sozialisierung angeboten (Planung und Vollzugsplan für den
+ordentlichen oder den vorzeitigen Vollzug der Strafe oder Massnahme),
+wobei den Bedürfnissen der gefangenen Person, gleichzeitig aber auch dem
+Schutz der Allgemeinheit, des Personals und der Mitgefangenen Rechnung
+getragen wird.
 3 Die Anstalten sind unterschiedlich konzipiert und organisiert und
-orientieren sich dabei an der Flucht- und Wiederholungsgefahr der
+orientieren sich dabei an der Fluchtgefahr und der Wiederholungsgefahr der
 Insassen. Diese Evaluation wird aufgrund der gesamten Umstände sowie
 bestimmter Aspekte vorgenommen (namentlich Haftdauer, Art der
 Delinquenz und Umstände der Tat, persönliche Situation der gefangenen
 Person, Verbindung zur Schweiz und verwaltungsrechtlicher Status).
 4 Für abweichende Vollzugsformen zugunsten der Gefangenen sind
 Anstalten oder Anstaltsabteilungen vorzusehen.
-5 Die Anstaltsstrukturen sollten so weit als möglich angepasst werden
-können, wenn es die Umstände erfordern.
-Art. 2
-
-Offene Anstalten oder geschlossene Anstalten mit einer offenen
-Abteilung für den Strafvollzug
-1 In diesen Anstalten oder Abteilungen werden bei der Organisation, beim
-Personal und bei den baulichen Aspekten grundsätzlich geringe
-Sicherheitsmassnahmen getroffen.
-2 In diesen Anstalten oder Abteilungen werden folgende Strafen vollzogen:
-– Kurzstrafen im ordentlichen Haftregime (Art. 41 und 77 StGB);
-– tageweiser Vollzug für Strafen bis zu 4 Wochen (Art. 79 Abs. 2 StGB);
-– Halbgefangenschaft (Art. 77b und 79 StGB);
-– die Haft, die je nach Umständen im Anschluss an das geschlossene
-Regime gemäss Artikel 3 angeordnet wird;
-– das Arbeitsexternat, das nach Vollzug eines Teils der Freiheitsstrafe, in
-der Regel nach mindestens der Hälfte der Strafdauer, angeordnet wird
-(Art. 77a StGB);
-– die abweichenden Vollzugsformen (Art. 80 StGB);
-
 3
 
 Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
-–
-
 342.10
 
-gegebenenfalls der vorzeitige Vollzug der Strafe oder Massnahme
-(Art.75 Abs. 2 und 58 Abs. 1 StGB).
+Die Anstaltsstrukturen werden je nach Ausmass der Entwicklung der
+Situation, der Kapazitäten der Kantone und der zugesprochenen
+Subventionen des Bundes etappenweise angepasst.
+5
 
-Art. 3
+Art. 2
 
-Geschlossene Anstalten oder offene Anstalten mit einer
-geschlossenen Abteilung für den Strafvollzug
+Offene Anstalten oder geschlossene Anstalten mit einer offenen
+Abteilung für den Strafvollzug oder den vorzeitigen Vollzug
+der Strafe oder Massnahme sowie für die Untersuchungshaft
 1 In diesen Anstalten oder Abteilungen werden bei der Organisation, beim
-Personal und bei den baulichen Aspekten erhebliche oder sehr aufwändige
-Sicherheitsmassnahmen getroffen, um den Schutz der Allgemeinheit, des
-Personals und der Mitgefangenen zu gewährleisten.
-2 In diesen Anstalten oder Abteilungen werden folgende Strafen vollzogen:
-– in der Regel vorzeitig vollzogene Strafen oder Massnahmen;
-– Freiheitsstrafen in der geschlossenen Vollzugsstufe, die der offeneren
-Vollzugsstufe vorangeht;
-– Freiheitsstrafen mit erhöhtem Sicherheitsregime, unter anderem für sehr
-hohe Strafen und Massnahmen (z.B. Art. 123a der Bundesverfassung
-sowie die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007
-zur Änderung des StGB [lebenslängliche Verwahrung extrem
-gefährlicher Straftäter], solange in der Schweiz für diese Kategorie von
-Insassen noch keine besondere Anstalt verfügbar ist);
-– stationäre therapeutische Massnahmen für die Behandlung von
-psychischen Störungen (Art. 59 Abs. 3 StGB);
-– Freiheitsstrafen gegen verurteilte Personen, die aufgrund einer
-schweren psychischen Störung als gefährlich zu qualifizieren sind und
-die nach Verbüssung der Strafe verwahrt werden (Art. 64 Abs. 1 Bst. a
-und b StGB).
-3 In diese Anstalten oder (nicht konkordatäre) Abteilungen werden auch
-Personen eingewiesen, die sich in Untersuchungshaft befinden. Dieses
-Haftregime fällt nicht in den Geltungsbereich des Konkordats.
-Art. 4
-
-Offene oder geschlossene Anstalten mit einer offenen oder
-geschlossenen Abteilung für den Massnahmenvollzug
-Massnahmen können in offenen oder geschlossenen Anstalten, die je
-nachdem über offene oder geschlossene Abteilungen verfügen, vollzogen
-werden. Diese Anstalten oder Abteilungen verfügen über entsprechend
-ausgebildetes Personal für die Umsetzung der stationären therapeutischen
-Massnahmen, die mit Ausnahme der Verwahrung (Art. 64 Abs. 4 StGB)
-und der lebenslänglichen Verwahrung (Art. 64 Abs. 1bis StGB) an die Stelle
-der Freiheitsstrafe treten (Art. 59–61 StGB). Es werden in diesen Anstalten
-und Abteilungen namentlich folgende Massnahmen vollzogen:
-
+Personal, bei den baulichen Aspekten und bei der technischen Ausrüstung
+grundsätzlich geringe Sicherheitsmassnahmen getroffen.
+2 In diesen Anstalten oder Abteilungen werden folgende Hafttypen und
+Haftregime vollzogen:
+1) Hafttypen
+a) Untersuchungshaft (UH) im Sinne von Art. 110 Abs. 7 StGB, der
+die Begriffe der Untersuchungshaft und der Sicherheitshaft gemäss
+den Artikeln 220 und 234 StPO abdeckt;
+b) vorzeitiger Vollzug von Strafen und Massnahmen im Sinne von Art.
+236 StPO;
+c) Vollzug von Strafen und Massnahmen;
+2) Haftregime
+a) Einzelhaft bzw. in gewissen Fällen Normalvollzug in der
+geschlossenen Anstalt im Sinne der Art. 77, 78 und 76 Abs. 2
+StGB;
+b) gelockerte Haftregime (Halbgefangenschaft und tageweiser
+Vollzug) im Sinne der Art. 77b und 79 StGB;
+c) kurze Freiheitsstrafen;
+d) lange Freiheitsstrafen;
+e) stationäre therapeutische Massnahmen und Verwahrung in
+geschlossener Einrichtung;
+f) stationäre therapeutische Massnahmen und Verwahrung in offener
+Einrichtung;
+g) Arbeitsexternat bei Strafen und Massnahmen;
+h) Arbeits- und Wohnexternat;
+i) abweichende Vollzugsformen im Sinne von Art. 80 StGB;
+j) Inhaftierung von Personen, die mangels verfügbaren Plätzen warten
+müssen, bis sie in die vorgesehene Anstalt eingewiesen werden
+können;
 4
 
 Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
-–
-–
-–
-–
-–
-
 342.10
 
-die stationären therapeutischen Massnahmen zur Behandlung von
-psychischen Störungen (Art. 59 StGB);
-die Suchtbehandlung (Art. 60 StGB);
-die Massnahmen für junge Erwachsene (Art. 61 StGB);
-die Verwahrung (Art. 64 Abs. 1 Bst. a und b StGB);
-die lebenslängliche Verwahrung (Art. 64 Abs. 1bis StGB).
+k) Hausarreste (für Kantone, die über eine entsprechende Bewilligung
+verfügen).
+Art. 3
 
-II. Liste der verfügbaren Anstalten
-Art. 5
+Geschlossene Anstalten oder offene Anstalten mit einer
+geschlossenen Abteilung für den Strafvollzug oder den
+vorzeitigen Vollzug der Strafe oder Massnahme sowie für die
+Untersuchungshaft
+1 In diesen Anstalten oder Abteilungen werden bei der Organisation, beim
+Personal, bei den baulichen Aspekten und bei der technischen Ausrüstung
+erhebliche oder sehr aufwändige Sicherheitsmassnahmen getroffen, um den
+Schutz der Allgemeinheit, des Personals und der Mitgefangenen zu
+gewährleisten.
+2 In diesen Anstalten oder Abteilungen werden folgende Freiheitsentzüge
+vollzogen:
+–
+–
 
-Offene Anstalten, allenfalls mit einer geschlossenen Abteilung
-für den Strafvollzug
-Die gegenwärtig zur Verfügung stehenden offenen Anstalten, allenfalls mit
-einer geschlossenen Abteilung, sind im 1. Abschnitt des Anhangs
-aufgeführt.
-Art. 6
+in der Regel vorzeitig vollzogene Strafen oder Massnahmen;
+Freiheitsstrafen in der geschlossenen Vollzugsstufe, die der offeneren
+Vollzugsstufe vorangeht;
+– Freiheitsstrafen mit erhöhter Sicherheitsstufe, unter anderem für
+langjährige Strafen und Massnahmen (z.B. Art. 123a der
+Bundesverfassung sowie die Bestimmungen des Bundesgesetzes vom
+21. Dezember 2007 zur Änderung des StGB [lebenslängliche
+Verwahrung extrem gefährlicher Straftäter], solange in der Schweiz für
+diese Kategorie von Insassen noch keine besondere Anstalt verfügbar
+ist);
+– stationäre therapeutische Massnahmen für die Behandlung von
+psychischen Störungen der eingewiesenen Person (Art. 59 Abs. 3
+StGB), die noch nicht in eine offene Abteilung einer offenen Anstalt
+verlegt werden kann;
+– Freiheitsstrafen gegen verurteilte Personen, die aufgrund einer
+schweren psychischen Störung als gefährlich zu qualifizieren sind, und
+die nach Verbüssung der Strafe verwahrt werden (Art. 64 Abs. 1 Bst. a
+und b StGB).
+3 In diese Anstalten oder (nicht konkordatäre) Abteilungen können auch
+Personen eingewiesen werden, die sich in Untersuchungshaft befinden.
+Art. 4
 
-Geschlossene Anstalten, allenfalls mit einer offenen Abteilung
-für den Strafvollzug
-1 Die gegenwärtig zur Verfügung stehenden geschlossenen Anstalten,
-allenfalls mit einer offenen Abteilung, sind im 2. Abschnitt des Anhangs
-aufgeführt.
-2 Die gegenwärtig zur Verfügung stehenden Anstalten für abweichende
-Vollzugsformen (Art. 80 StGB) sind im 3. Abschnitt des Anhangs
-aufgeführt.
-Art. 7
-
-Offene oder geschlossene Anstalten für den
-Massnahmenvollzug
-Die Bestimmungen über die offenen oder geschlossenen Anstalten für den
-Massnahmenvollzug sind im 4. Abschnitt des Anhangs geregelt.
-Art. 8
-
-Zuständiges Organ
-
-Die Konferenz ist zuständig für allfällige Änderungen der Liste der in den
-Artikeln 5–7 erwähnten und im Anhang aufgeführten Anstalten.
-III. Allgemeine Bestimmungen, Schlussbestimmungen
-Art. 9
-Interkonkordatäre Zusammenarbeit
-Unter besonderen Umständen (namentlich aus Gründen der Betreuung, der
-Sicherheit, der Disziplin, der Nähe zum Wohnort oder zum Arbeitsplatz
-oder der Überbelegung der Anstalt) kann eine gefangene Person auch in
-eine Anstalt eines Kantons eingewiesen werden, der dem Konkordat nicht
+Offene oder geschlossene Anstalten mit einer geschlossenen
+oder offenen Abteilung für den Massnahmenvollzug
+Massnahmen können in offenen oder geschlossenen Anstalten, die je
+nachdem über geschlossene oder offene Abteilungen verfügen, vollzogen
+werden. Diese Anstalten oder Abteilungen verfügen über entsprechend
 5
 
 Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
 342.10
 
-angehört, sofern diese konkordatsexterne Einweisung weder gegen das
-Konkordat verstösst noch den Interessen eines Kantons oder einer Anstalt
-zuwiderläuft.
-Art. 10
+ausgebildetes Personal für die Umsetzung der stationären therapeutischen
+Massnahmen (Art. 59–61 StGB), die, mit Ausnahme der Verwahrung (Art.
+64 Abs. 2 StGB) und der lebenslänglichen Verwahrung (Art. 64 Abs. 1bis
+StGB), dem Vollzug einer Freiheitsstrafe vorausgehen (Art. 57 Abs. 2
+StGB). Es werden in diesen Anstalten und Abteilungen namentlich
+folgende Massnahmen vollzogen:
+– die stationären therapeutischen Massnahmen zur Behandlung von
+psychischen Störungen (Art. 59 StGB);
+–
 
-Schlussbestimmungen
+die Suchtbehandlung (Art. 60 StGB);
 
-1 Die Empfehlung Nr. 1 vom 27. Oktober 2006 über die Liste der Anstalten
+–
 
-für den ordentlichen oder vorzeitigen Vollzug der freiheitsentziehenden
-Strafen und Massnahmen wird aufgehoben.
-2 Die Konferenz lädt die Kantonsregierungen der lateinischen Schweiz ein,
-ihre Bestimmungen über die Haft- und Strafanstalten im gegebenen
-Zeitpunkt entsprechend anzupassen.
-3 Dieses Reglement tritt am 1. November 2008 in Kraft.
-4 Es wird auf der Internetseite der Konferenz sowie in jedem Kanton nach
-dem einschlägigen Verfahren veröffentlicht.
+die Massnahmen für junge Erwachsene (Art. 61 StGB);
+
+–
+
+die Verwahrung (Art. 64 Abs. 1 Bst. a und b StGB);
+
+–
+
+die lebenslängliche Verwahrung (Art. 64 Abs. 1bis StGB).
+
+II. LISTE DER VERFÜGBAREN ANSTALTEN
+Art. 5
+Anstalten für den Strafvollzug
+Die Partnerkantone stellen für den Strafvollzug die im Anhang
+aufgeführten Anstalten zur Verfügung.
+Art. 6
+Anstalten für den Massnahmenvollzug
+1 In den Partnerkantonen finden sich für die Behandlung von psychischen
+Störungen (Art. 59 StGB) zurzeit zwar geeignete psychiatrische
+Einrichtungen (öffentliche oder private psychiatrische Kliniken), die aber
+nicht immer bereit oder in der Lage sind, wenig kooperative Patienten
+aufzunehmen. Da es in der lateinischen Schweiz noch keine geeigneten
+Einrichtungen für den Vollzug von Massnahmen in der geschlossenen
+Vollzugsform gibt, erfolgt der Vollzug dieser Massnahmen in den
+Strafanstalten, sofern diese über Fachpersonal verfügen (Art. 59 Abs. 3
+StGB), oder je nach allfälligen Abkommen mit geeigneten Anstalten der
+beiden anderen Strafvollzugskonkordate. Mit der Inbetriebnahme der
+Einrichtung «Curabilis» (GE) ab 2013 wird diese Lücke geschlossen und
+der Bestand der Anstalten des lateinischen Konkordats vervollständigt
+werden.
+3 Für die Suchtbehandlung (Art. 60 StGB) verfügt jeder Kanton bis zu
+einem gewissen Masse über Einrichtungen oder offene oder geschlossene
+Plätze in Spitälern oder spitalähnlichen Einrichtungen, einschliesslich für
+Frauen. Die Vollzugsbehörden für Strafen und Massnahmen begegnen
+dennoch häufig etlichen Schwierigkeiten bei der Vornahme solcher
+Einweisungen.
 
 6
 
@@ -281,52 +319,53 @@ Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
 342.10
 
-ANHANG
-1. Offene Anstalten, allenfalls mit geschlossener Abteilung, zum
-Vollzug von Freiheitsstrafen
-a)
+4 Für Massnahmen für junge Erwachsene (Art. 61 StGB) stellt der Kanton
 
-Kanton Freiburg
-– Anstalten von Bellechasse, Bas-Vully
-– Heim Tannenhof, Galmiz
+Wallis eine eigene Abteilung des Centre éducatif von Pramont zur
+Verfügung.
+Art. 7
 
-b)
+Anstalten für den Vollzug von Freiheitsstrafen von gefangenen
+Frauen
+1
+Die Partnerkantone des lateinischen Konkordats stellen den
+Gerichtsbehörden Abteilungen oder Anstalten für den Vollzug der
+Untersuchungshaft von Frauen zur Verfügung. Diese Abteilungen oder
+Anstalten sind im Anhang aufgeführt.
+2 Die verurteilten Frauen vollziehen die Strafsanktionen in der Regel im
+Gefängnis La Tuillière und in Riant Parc, die über Fachpersonal verfügen
+(Art. 59 Abs. 3 StGB), oder in anderen Abteilungen oder Anstalten des
+lateinischen Konkordats (Anhang).
+3 Es können auch Einweisungen in andere Strafanstalten der beiden anderen
+Strafvollzugskonkordate (z.B.: Hindelbank) oder in andere Einrichtungen
+(Spitäler, Kliniken, usw.) erfolgen.
 
-Kanton Waadt
-– Anstalt Le Tulipier in Morges
-– Salles d’arrêts in Lausanne
-Diese beiden Anstalten werden demnächst durch eine Einrichtung
-in der Stadt Lausanne ersetzt.
+Art. 8
+Anstalten für abweichende Vollzugsformen
+1 Die abweichenden Vollzugsformen (Art. 80 StGB) werden in
+verschiedenen, grundsätzlich im Anhang aufgeführten Anstalten der
+Partnerkantone vollzogen.
+2 Zudem stellt jeder Kanton eine geeignete Einrichtung oder Plätze für den
+Vollzug der Strafen oder Massnahmen durch behinderte oder ältere
+verurteilte Personen zur Verfügung, die nicht in eine für den Vollzug der
+Strafen und Massnahmen bestimmte Anstalt eingewiesen werden können.
+Art. 9
 
-c)
+Zuständiges Organ
 
-Kanton Wallis
-– Kolonie von Crêtelongue, Granges
+Auf Antrag der lateinischen Konkordatskommission ist die Konferenz
+zuständig, die Liste der im Anhang aufgeführten Anstalten zu ändern.
+Art. 10
 
-d)
+Interkonkordatäre Zusammenarbeit
 
-Kanton Neuenburg
-– EEP La Ronde, La Chaux-de-Fonds (inkl. Abteilung für Frauen)
-
-e)
-
-Kanton Genf
-– La Pâquerette des champs, Genf
-– Le Vallon, Vandœuvres
-– Montfleury, Carouge
-– Riant-Parc, Genf
-– Villars, Genf
-
-f)
-
-Kanton Jura
-– L’Orangerie, Pruntrut
-
-g)
-
-Kanton Tessin
-– La Stampa (offene Abteilung: Stampino), Lugano
-– Torricella, Taverne.
+Unter besonderen Umständen (namentlich aus Gründen der Betreuung, der
+Sicherheit, der Disziplin, der Nähe zum Wohnort oder zum Arbeitsplatz
+oder der Überbelegung der Anstalt) kann eine gefangene Person auch in
+eine Anstalt eines Kantons eingewiesen werden, der dem lateinischen
+Konkordat nicht angehört, sofern diese konkordatsexterne Einweisung
+weder gegen das Konkordat verstösst noch den Interessen eines Kantons
+oder einer Anstalt zuwiderläuft.
 
 7
 
@@ -334,107 +373,647 @@ Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
 342.10
 
-2. Geschlossene Anstalten, allenfalls mit offener Abteilung, zum
-Vollzug von Freiheitsstrafen
-a)
+III. SCHLUSSBESTIMMUNGEN
+Art. 11
+1 Dieses Reglement hebt das Reglement vom 25. September 2008 über die
+Liste der Anstalten für den ordentlichen oder vorzeitigen Vollzug der
+Freiheitsstrafen und freiheitsentziehenden Massnahmen auf.
+2 Die Konferenz lädt die Kantonsregierungen der lateinischen Schweiz ein,
+ihre Bestimmungen über die Haft- und Strafanstalten im gegebenen
+Zeitpunkt entsprechend anzupassen.
+3 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+4 Es wird auf der Website der Konferenz und in jedem Kanton gemäss dem
+jeweiligen Verfahren veröffentlicht.
 
-Kanton Freiburg
-– Zentralgefängnis Freiburg (mit Ausnahme des nicht
-konkordatären Bereichs)
-– Bezirksgefängnis Bulle (mit Ausnahme des nicht konkordatären
-Bereichs; dieses Gefängnis wird demnächst geschlossen
-werden)
-
-b)
-
-Kanton Waadt
-– Etablissements
-de
-la
-plaine
-de
-l’Orbe
-(inkl.
-Hochsicherheitsabteilung)
-– Gefängnis la Tuilière, Lonay (mit Ausnahme des nicht
-konkordatären Bereichs)
-– Gefängnis la Croisée (mit Ausnahme des nicht konkordatären
-Bereichs)
-
-c)
-
-Kanton Wallis
-– Prison des Iles, Sitten (mit Ausnahme des nicht konkordatären
-Bereichs)
-– Gefängnisse Brig und Martigny (mit Ausnahme des nicht
-konkordatären Bereichs)
-
-d)
-
-Kanton Neuenburg
-– EEP Bellevue, Gorgier
-– Gefängnis La Chaux-de-Fonds (mit Ausnahme des nicht
-konkordatären Bereichs), inkl. einer Abteilung für Frauen
-
-e)
-
-Kanton Genf
-– La Pâquerette, Genf
-– Favra, Thônex
-– La Brénaz, Puplinge
-
-f)
-
-Kanton Tessin
-– La Stampa, Lugano (mit Ausnahme des nicht konkordatären
-Bereichs)
-– La Farera, Lugano (mit Ausnahme des nicht konkordatären
-Bereichs); diese Anstalt verfügt über eine Abteilung mit
 8
 
 Straf- und Massnahmenvollzug, Liste der Anstalten – R
 
 342.10
 
-erhöhter Sicherheit (noch nicht in Betrieb) sowie über eine
-Frauenabteilung.
-3. Anstalten für abweichende Vollzugsformen (Art. 80 StGB)
-a)
+ANHANG
+zum Reglement vom 29. Oktober 2010 über die Liste der Anstalten für den
+Vollzug der strafrechtlichen Freiheitsentzüge (Untersuchungshaft, Strafen
+und Massnahmen bzw. ordentlicher oder vorzeitiger Vollzug von Strafen
+und Massnahmen)
+Kanton Freiburg
+Anstalten
 
-Kanton Waadt
-– Psychiatrische Abteilung der Etablissements de la Plaine de
-l’Orbe, in Orbe, grundsätzlich den Insassen dieser Anstalten
-vorbehalten
+Hafttypen und Haftregime
 
-b)
+Bellechasse, Sugiez
 
-Kanton Genf
-– UCH (Kantonsspital), Abteilung des Gefängnisses von ChampDollon (mit Ausnahme des nicht konkordatären Bereichs)
-– UCP (Psychiatrische Klinik Belle Idée), Genf, Abteilung des
-Gefängnisses von Champ-Dollon
+Vollzug einer Strafsanktion 1) in der geschlossenen
+Abteilung einer offenen Anstalt (normale Sicherheitsstufe)
+Vollzug einer Strafsanktion 1) in der offenen Abteilung einer
+offenen Anstalt (niedrige Sicherheitsstufe)
+Vorzeitiger Vollzug 2) einer Strafsanktion (VVS)
+VVS 2) oder ausnahmsweise Vollzug einer Strafsanktion 1)
+in der geschlossenen Abteilung (hohe Sicherheitsstufe) einer
+offenen Anstalt
 
-c)
+Heim Tannenhof 3)
 
-Jeder Kanton
-Jeder Kanton verfügt zudem über eine geeignete Anstalt oder über
-einen Sektor für den Straf- oder Massnahmenvollzug an behinderten
-oder älteren Verurteilten, die nicht in einer anderen Anstalt für
-Straf- oder Massnahmenvollzug untergebracht werden können.
+Vollzug einer Strafsanktion 1) in der offenen Abteilung einer
+offenen Anstalt (niedrige Sicherheitsstufe)
 
-4. Offene oder geschlossene Anstalten für den Massnahmenvollzug
-1 Für die Behandlung von psychischen Störungen (Art. 59 StGB) verfügen
+Zentralgefängnis,
+Freiburg
 
-die Kantone derzeit nicht über geeignete psychiatrische Anstalten oder über
-Massnahmenvollzugsanstalten. Der Vollzug dieser Massnahmen erfolgt
-demnach, bis die Anstalt Curabilis (GE) erstellt ist, in Strafanstalten, sofern
-diese über qualifiziertes Personal verfügen (Art. 59 Abs. 3 StGB) oder,
-gestützt auf besondere Vereinbarungen, in Anstalten der beiden anderen
-Konkordate.
-2 Für die Behandlung von Suchtkrankheiten verfügt jeder Kanton bis zu
-einem gewissen Masse über Anstalten oder über Plätze in offenen oder
-halboffenen Spitälern oder ähnlichen Einrichtungen.
-3 Für die Massnahmen an jungen Erwachsenen (Art. 61 StGB) stellt der
-Kanton Wallis eine besondere Abteilung der Anstalt Pramont zur
-Verfügung.
+Untersuchungshaft (UH) 4) oder VVS 2), ohne Arbeits- oder
+Beschäftigungsmöglichkeit
+UH 4) oder VVS 2) mit regelmässiger Beschäftigung und
+Betreuung der gefangenen Person durch das Personal
+Vollzug von kurzen Freiheitsstrafen 5)
+Vollzug einer Strafsanktion 1) in einer geschlossenen Anstalt
+(geschlossene Abteilung) ohne spezifische Betreuung 6)
+Vollzug einer Strafsanktion 1) in der geschlossenen
+Abteilung einer geschlossenen Anstalt (hohe
+Sicherheitsstufe) ohne spezifische Betreuung 7)
+
+Les Falaises
+
+Vollzug einer Strafsanktion 1) in der offenen Abteilung einer
+offenen Anstalt (niedrige Sicherheitsstufe)
+Tageweiser Vollzug
+Halbgefangenschaft
+Arbeitsexternat
+
+1)
+
+Unter Strafsanktion versteht sich eine Strafe oder Massnahme (stationäre therapeutische
+Massnahmen [Art. 59 und 60 StGB sowie 61 StGB für junge Erwachsene] sowie Verwahrung
+[Art. 64 Abs. 1 und 1bis StGB]).
 
 9
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+342.10
+
+2)
+
+Der vorzeitige Vollzug einer Strafe oder Massnahme ist in Art. 236 StPO, in Kraft seit 1. Januar
+2011, geregelt.
+
+3)
+
+In diesem Heim werden ebenfalls Personen, gegen die eine fürsorgerische Freiheitsentziehung
+angeordnet wurde, aufgenommen (Art. 397a ff. ZGB).
+
+4)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+5)
+
+Zu vollziehende Strafe(n) oder Reststrafe(n), die weniger als sechs Monate dauert.
+
+6)
+
+Lange Strafen und stationäre therapeutische Massnahmen sowie Verwahrung.
+
+7)
+
+Lange Strafen und stationäre therapeutische Massnahmen sowie Verwahrung, bei Flucht- oder
+Kollusionsgefahr oder Gewaltbereitschaft.
+
+Kanton Waadt
+Anstalten
+
+Hafttypen und Haftregime
+
+EPO, Orbe
+
+Einzelhaft aus Sicherheitsgründen – verstärkte
+Sicherheitsstufe
+Vorzeitiger Vollzug 1) einer Strafsanktion 2) oder Vollzug
+einer Strafsanktion 2) in der geschlossenen Abteilung einer
+geschlossenen Anstalt (hohe Sicherheitsstufe) – Gefängnis
+Vorzeitiger Vollzug 1) einer Strafsanktion 2) oder Vollzug
+einer Strafsanktion 2) in der geschlossenen Abteilung einer
+geschlossenen Anstalt (hohe Sicherheitsstufe) –
+psychiatrische Abteilung (Art. 80 StGB)
+Vollzug einer Strafsanktion 2) in der geschlossenen
+Abteilung einer offenen Anstalt (normale Sicherheitsstufe) –
+Gebäude La Colonie: geschlossene Abteilung
+Vollzug einer Strafsanktion 2) in der offenen Abteilung einer
+geschlossenen Anstalt (niedrige Sicherheitsstufe) – Gebäude
+La Colonie: offene Abteilung
+
+La Tuilière, Lonay
+
+Untersuchungshaft (UH) 3)
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion 2)
+Vollzug kurzer Freiheitsstrafen 4)
+Halbgefangenschaft
+Tageweiser Vollzug
+Arbeitsexternat
+Vollzug einer Strafsanktion 2) durch Frauen in der
+geschlossenen Abteilung einer geschlossenen Anstalt
+Vollzug einer Strafsanktion 2) (Mutter und Kind): Tarif für
+die Mutter
+
+10
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+Anstalten
+
+342.10
+
+Hafttypen und Haftregime
+Vollzug einer Strafsanktion 2) (Mutter und Kind): Zuschlag
+pro Kind
+UH 3) (Mutter und Kind): Tarif für die Mutter
+UH 3) (Mutter und Kind): Zuschlag pro Kind
+Psychiatrische Abteilung (Art. 80 StGB) – UH Männer
+
+Le Tulipier, Morges
+(bis zur neuen
+Zweckbestimmung)
+
+Halbgefangenschaft
+
+Salles d’arrêts,
+Lausanne
+(bis zur neuen
+Zweckbestimmung)
+
+Halbgefangenschaft
+
+«Simplon», Lausanne
+(voraussichtliche
+Inbetriebnahme 2012)
+
+Arbeitsexternat
+Halbgefangenschaft
+
+La Croisée, Orbe
+
+UH 3)
+
+Arbeitsexternat
+
+Tageweiser Vollzug
+
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion 2)
+Inhaftierung in einer Anstalt für UH mit regelmässiger
+Beschäftigung und Betreuung der gefangenen Person durch
+das Personal
+Vollzug kurzer Freiheitsstrafen 4)
+Bois-Mermet, Lausanne
+
+UH 3)
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion 2)
+Inhaftierung in einer Anstalt für UH mit regelmässiger
+Beschäftigung und Betreuung der gefangenen Person durch
+das Personal
+Vollzug kurzer Freiheitsstrafen 4)
+Tageweiser Vollzug
+Arbeits- und Wohnexternat
+
+HA
+
+Hausarrest
+1)
+
+Der vorzeitige Vollzug einer Strafe oder Massnahme ist in Art. 236 StPO, in Kraft seit 1. Januar
+2011, geregelt.
+
+11
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+342.10
+
+2)
+
+Unter Strafsanktion versteht sich eine Strafe oder Massnahme (stationäre therapeutische
+Massnahmen [Art. 59 und 60 StGB sowie 61 StGB für junge Erwachsene] sowie Verwahrung
+[Art. 64 Abs. 1 und 1bis StGB]).
+
+3)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+4)
+
+Zu vollziehende Strafe(n) oder Reststrafe(n), die weniger als sechs Monate dauert.
+
+Kanton Wallis
+Anstalten
+
+Hafttypen und Haftregime
+
+Crêtelongue, Granges
+
+Vollzug einer Strafsanktion 1) in der geschlossenen Abteilung
+einer offenen Anstalt
+Vollzug einer Strafsanktion 1) in der offenen Abteilung einer
+offenen Anstalt (niedrige Sicherheitsstufe)
+Vorzeitiger Vollzug 2) einer Strafsanktion 3)
+
+Les Iles, Sitten
+
+Untersuchungshaft (UH) 4)
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion 3)
+Inhaftierung in einer Anstalt für UH mit regelmässiger
+Beschäftigung und Betreuung der gefangenen Person durch
+das Personal
+Vollzug einer Strafsanktion 1) in der geschlossenen Abteilung
+einer geschlossenen Anstalt (hohe Sicherheitsstufe) 3)
+Tageweiser Vollzug
+Vollzug kurzer Freiheitsstrafen 5)
+Halbgefangenschaft
+Arbeitsexternat
+Arbeits- und Wohnexternat
+
+Brig
+
+UH 4)
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion
+Tageweiser Vollzug
+Vollzug kurzer Freiheitsstrafen 5)
+Halbgefangenschaft
+Arbeitsexternat
+Arbeits- und Wohnexternat
+
+Martigny
+
+UH 4)
+
+12
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+Anstalten
+
+342.10
+
+Hafttypen und Haftregime
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion 1)
+Tageweiser Vollzug
+Vollzug kurzer Freiheitsstrafen 5)
+Halbgefangenschaft
+Arbeitsexternat
+Arbeits- und Wohnexternat
+
+Pramont, Granges
+
+Junge Erwachsene (Art. 61 StGB)
+Junge Erwachsene (Art. 61 StGB) – Arbeitsexternat
+
+1)
+
+Unter Strafsanktion versteht sich eine Strafe oder Massnahme (stationäre therapeutische
+Massnahmen [Art. 59 und 60 StGB sowie 61 StGB für junge Erwachsene] sowie Verwahrung
+[Art. 64 Abs. 1 und 1bis StGB]).
+
+2)
+
+Der vorzeitige Vollzug einer Strafe oder Massnahme ist in Art. 236 StPO, in Kraft seit 1. Januar
+2011, geregelt.
+
+3)
+
+In Planung: neue Zweckbestimmung für einige Gebäude oder einen Teil eines Gebäudes (Projekt
+von der LKJPD angenommen).
+
+4)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+5)
+
+Zu vollziehende Strafe(n) oder Reststrafe(n), die weniger als sechs Monate dauert.
+
+Kanton Neuenburg
+Anstalten
+
+Hafttypen und Haftregime
+
+EEP «Bellevue»,
+Gorgier
+
+Vorzeitiger Vollzug einer Strafsanktion 1) (VVS) oder Vollzug
+einer Strafsanktion 2) in der geschlossenen Abteilung einer
+geschlossenen Anstalt (hohe Sicherheitsstufe) – Gefängnis
+Vollzug einer Strafsanktion 2) in der geschlossenen Abteilung
+einer geschlossenen Anstalt (hohe Sicherheitsstufe)
+Arbeitsexternat
+
+ED La Promenade,
+La Chaux-de-Fonds
+
+Untersuchungshaft (UH) 3) ohne Arbeits- oder
+Beschäftigungsmöglichkeit
+UH mit regelmässiger Beschäftigung und Betreuung der
+gefangenen Person durch das Personal
+Vollzug kurzer Freiheitsstrafen 4)
+VVS 1) oder Vollzug einer Strafsanktion 2) in einer
+geschlossenen Anstalt (geschlossene Abteilung) ohne
+spezifische Betreuung 5)
+
+13
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+Anstalten
+
+342.10
+
+Hafttypen und Haftregime
+Vollzug einer Strafsanktion 2) in der geschlossenen Abteilung
+einer geschlossenen Anstalt (hohe Sicherheitsstufe) ohne
+spezifische Betreuung 6)
+
+Sektor La Ronde,
+La Chaux-de-Fonds
+
+Vollzug einer Strafsanktion 2) in der offenen Abteilung einer
+geschlossenen Anstalt (niedrige Sicherheitsstufe)
+Tageweiser Vollzug
+Halbgefangenschaft
+Arbeitsexternat
+
+2)
+
+Der vorzeitige Vollzug einer Strafe oder Massnahme ist in Art. 236 StPO, in Kraft seit 1. Januar
+2011, geregelt.
+
+2)
+
+Unter Strafsanktion versteht sich eine Strafe oder Massnahme (stationäre therapeutische
+Massnahmen [Art. 59 und 60 StGB sowie 61 StGB für junge Erwachsene] sowie Verwahrung
+[Art. 64 Abs. 1 und 1bis StGB]).
+
+3)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+4)
+
+Zu vollziehende Strafe(n) oder Reststrafe(n), die weniger als sechs Monate dauert.
+
+5)
+
+Lange Strafen und stationäre therapeutische Massnahmen sowie Verwahrung.
+
+6)
+
+Lange Strafen und stationäre therapeutische Massnahmen sowie Verwahrung, bei Flucht- oder
+Kollusionsgefahr oder Gewaltbereitschaft.
+
+Kanton Genf
+Anstalten
+
+Hafttypen und Haftregime
+
+Champ-Dollon, Thônex
+
+Untersuchungshaft (UH) 1)
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion
+Inhaftierung in einer Anstalt für UH mit regelmässiger
+Beschäftigung und Betreuung der gefangenen Person durch
+das Personal
+Vollzug kurzer Freiheitsstrafen 2)
+
+Zellentrakt innerhalb
+des Spitals, Genf
+
+Einzig Sicherheitsleistungen (Art. 80 StGB)
+
+Zellentrakt innerhalb
+der psychiatrischen
+Einrichtung (UCP),
+Genf
+
+Einzig Sicherheitsleistungen (Art. 80 StGB)
+
+14
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+342.10
+
+Anstalten
+
+Hafttypen und Haftregime
+
+La Pâquerette,
+Champ-Dollon
+
+Vollzug einer Strafsanktion 3) in La Pâquerette
+
+La Pâquerette
+des Champs, Genf
+
+Arbeitsexternat mit sozialberuflicher Betreuung innerhalb der
+Einrichtung
+Arbeits- und Wohnexternat
+
+Le Vallon, Vandœuvres
+
+Arbeitsexternat mit sozialberuflicher Betreuung innerhalb der
+Einrichtung
+Arbeitsexternat
+Halbgefangenschaft
+Arbeits- und Wohnexternat
+
+Montfleury, Carouge
+
+Arbeitsexternat mit sozialberuflicher Betreuung innerhalb der
+Einrichtung
+Arbeitsexternat
+Halbgefangenschaft
+Arbeits- und Wohnexternat
+
+15
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+342.10
+
+Anstalten
+
+Hafttypen und Haftregime
+
+Villars, Genf
+
+Vollzug einer Strafsanktion 3) in der offenen Abteilung einer
+geschlossenen Anstalt (niedrige Sicherheitsstufe)
+Tageweiser Vollzug
+Vollzug kurzer Freiheitsstrafen 2)
+Halbgefangenschaft
+Arbeitsexternat
+Arbeits- und Wohnexternat
+
+Favra, Thônex
+
+Vollzug einer Strafsanktion 3) in einer geschlossenen Anstalt
+(geschlossene Abteilung)
+Vollzug kurzer Freiheitsstrafen 2)
+
+La Brenaz 1, Thônex,
+und in der Folge
+La Brenaz 2 (ab 2012)
+
+Vollzug einer Strafsanktion 3) in einer geschlossenen Anstalt
+(geschlossene Abteilung)
+
+Riant-Parc, Genf
+
+Untersuchungshaft (UH) 1)
+
+Vollzug kurzer Freiheitsstrafen 2)
+UH (Mutter und Kind): Tarif für die Mutter
+UH (Mutter und Kind): Zuschlag pro Kind
+Normalvollzug
+Strafvollzug (Mutter und Kind): Tarif für die Mutter
+Strafvollzug (Mutter und Kind): Zuschlag pro Kind
+Vollzug kurzer Freiheitsstrafen 2)
+Tageweiser Vollzug
+Halbgefangenschaft
+Arbeitsexternat
+Arbeits- und Wohnexternat
+
+HA
+
+Hausarrest
+
+Curabilis, Thônex
+(voraussichtliche
+Inbetriebnahme ab 2013)
+
+Stationäre therapeutische Massnahmen und Verwahrung nach
+den Artikeln 59, 60 und 64 StGB in einer
+Massnahmenvollzugsanstalt
+
+1)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+2)
+
+Zu vollziehende Strafe(n) oder Reststrafe(n), die weniger als sechs Monate dauert.
+
+3)
+
+Unter Strafsanktion versteht sich eine Strafe oder Massnahme (stationäre therapeutische
+Massnahmen [Art. 59 und 60 StGB sowie 61 StGB für junge Erwachsene] sowie Verwahrung
+[Art. 64 Abs. 1 und 1bis StGB]).
+
+16
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+342.10
+
+Kanton Jura
+Anstalten
+
+Hafttypen und Haftregime
+
+Pruntrut
+
+Untersuchungshaft (UH) 1)
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion
+Inhaftierung in einer Anstalt für UH mit regelmässiger
+Beschäftigung und Betreuung der gefangenen Person durch
+das Personal
+Vollzug kurzer Freiheitsstrafen 2)
+
+L’Orangerie, Pruntrut
+
+Arbeitsexternat
+Halbgefangenschaft
+Tageweiser Vollzug
+Arbeits- und Wohnexternat
+
+1)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+2)
+
+Zu vollziehende Strafe(n) oder Reststrafe(n), die weniger als sechs Monate dauert.
+
+Kanton Tessin
+Anstalten
+
+Hafttypen und Haftregime
+
+La Stampa, Lugano
+
+Vorzeitiger Vollzug 1) einer Strafsanktion (VVS) oder Vollzug
+einer Strafsanktion 2) in der geschlossenen Abteilung einer
+geschlossenen Anstalt (hohe Sicherheitsstufe)
+Vollzug einer Strafsanktion 2) in der geschlossenen Abteilung
+einer geschlossenen Anstalt (hohe Sicherheitsstufe)
+
+Le Stampino, Lugano
+
+Vollzug einer Strafsanktion 2) in der offenen Abteilung einer
+offenen Anstalt (niedrige Sicherheitsstufe)
+Halbgefangenschaft
+Arbeitsexternat
+Arbeitsexternat mit sozialberuflicher Betreuung innerhalb der
+Einrichtung
+
+17
+
+Straf- und Massnahmenvollzug, Liste der Anstalten – R
+
+342.10
+
+Anstalten
+
+Hafttypen und Haftregime
+
+Torricella
+
+Vollzug einer Strafsanktion 2) in der offenen Abteilung einer
+offenen Anstalt (niedrige Sicherheitsstufe)
+Halbgefangenschaft
+Arbeitsexternat
+Arbeitsexternat mit sozialberuflicher Betreuung innerhalb der
+Einrichtung
+
+La Farera, Lugano
+
+UH 3)
+Tageweiser Vollzug
+Inhaftierung in einer Anstalt für UH bis zur Einweisung für
+den Vollzug einer Strafsanktion
+Inhaftierung in einer Anstalt für UH mit regelmässiger
+Beschäftigung und Betreuung der gefangenen Person durch das
+Personal
+
+HA
+
+Hausarrest
+1)
+
+Der vorzeitige Vollzug einer Strafe oder Massnahme ist in Art. 236 StPO, in Kraft seit 1. Januar
+2011, geregelt.
+
+2)
+
+Unter Strafsanktion versteht sich eine Strafe oder Massnahme (stationäre therapeutische
+Massnahmen [Art. 59 und 60 StGB sowie 61 StGB für junge Erwachsene] sowie Verwahrung
+[Art. 64 Abs. 1 und 1bis StGB]).
+
+3)
+
+Die Untersuchungshaft ist in Art. 110 Abs. 7 StGB geregelt (vgl. Art. 4 des Beschlusses B-2/15).
+
+18
