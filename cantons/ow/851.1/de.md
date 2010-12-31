@@ -3,183 +3,153 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65234/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.1/versions/110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
-format: "pdf"
+format: "lexwork"
 ---
 
 851.1
-Einführungsgesetz
-zum Krankenversicherungsgesetz
-vom 28. Januar 19991
+
+Einführungsgesetz<br>zum Krankenversicherungsgesetz
+
+vom 28.01.1999 (Stand 01.01.2011)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über die Krankenversicherung (KVG)
-vom 18. März 19942,
-gestützt auf Artikel 34 und 44 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1],
+
+gestützt auf Artikel 34 und 44 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Organisation und Zuständigkeit
+###### Art. 1 Organisation und Zuständigkeit
 
-1
+<sup>1</sup> Kanton und Einwohnergemeinden arbeiten beim Vollzug der Aufgaben aus dem KVG zusammen.
 
-Kanton und Einwohnergemeinden arbeiten beim Vollzug der Aufgaben aus
-dem KVG zusammen.
-2
+<sup>2</sup> Soweit eine Aufgabe in diesem Gesetz nicht ausdrücklich den Einwohnergemeinden zugewiesen wird, erfüllt sie der Kanton.
 
-Soweit eine Aufgabe in diesem Gesetz nicht ausdrücklich
-Einwohnergemeinden zugewiesen wird, erfüllt sie der Kanton.
+<sup>3</sup> Die Einwohnergemeinden sind für den Vollzug der Versicherungspflicht zuständig. Sie unterstützen den Kanton beim Vollzug der Prämienverbilligung in der Krankenversicherung.
 
-den
+###### Art. 2 \* Anspruch und Finanzierung der Prämienverbilligung \*
 
-3
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen Durchschnittsprämien der obligatorischen Krankenpflegegrundversicherung den Selbstbehalt gemäss Absatz 2 übersteigen. \*
 
-Die Einwohnergemeinden sind für den Vollzug der Versicherungspflicht
-zuständig. Sie unterstützen den Kanton beim Vollzug der Prämienverbilligung in der Krankenversicherung.
-Art. 24
+<sup>2</sup> Der Selbstbehalt entspricht einem bestimmten Prozentsatz des anrechenbaren Einkommens. Der Prozentsatz verläuft linear und steigt ab einer bestimmten Grenze des anrechenbaren Einkommens an (linear-progressives System). Er wird vom Kantonsrat jährlich durch Kantonsratsbeschluss abschliessend festgelegt. \*
 
-Anspruch und Finanzierung der Prämienverbilligung 5
+<sup>3</sup> Bei Kindern und jungen Erwachsenen in Ausbildung mit einem anrechenbaren Einkommen bis Fr. 50 000.– darf die Prämienverbilligung 50 Prozent der kantonalen Durchschnittsprämie nicht unterschreiten (Mindestanspruch).
 
-1
+<sup>4</sup> Der in das Budget aufzunehmende Kantonsbeitrag entspricht mindestens 8,5 Prozent der Prämienkosten der obligatorischen Krankenpflegeversicherung des Kantons Obwalden. \*
 
-Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen
-Durchschnittsprämien der obligatorischen Krankenpflegegrundversicherung
-den Selbstbehalt gemäss Absatz 2 übersteigen.
-2
-Der Selbstbehalt entspricht einem bestimmten Prozentsatz des
-anrechenbaren Einkommens. Der Prozentsatz verläuft linear und steigt ab
-einer bestimmten Grenze des anrechenbaren Einkommens an (linearprogressives System). Er wird vom Kantonsrat jährlich durch
-Kantonsratsbeschluss abschliessend festgelegt.6
-3
-Bei Kindern und jungen Erwachsenen in Ausbildung mit einem
-anrechenbaren Einkommen bis Fr. 50 000.– darf die Prämienverbilligung
-50 Prozent der kantonalen Durchschnittsprämie nicht unterschreiten
-(Mindestanspruch).
-4
+# 2. Versicherungspflicht
 
-Die Leistung nach Art. 66 Abs. 4 KVG7 wird vom Kanton getragen.
+###### Art. 3 Auskunftspflicht der Versicherungspflichtigen
 
-II. Versicherungspflicht
-Art. 3
+<sup>1</sup> Versicherungspflichtige Personen haben der Einwohnergemeinde ihres Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie versichert sind.
 
-Auskunftspflicht der Versicherungspflichtigen
+<sup>2</sup> Diese Auskunftspflicht gilt auch für die gesetzlichen Vertreter und bei quellenbesteuerten Versicherten für deren Arbeitgeber.
 
-1
-Versicherungspflichtige Personen haben der Einwohnergemeinde ihres
-Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie
-versichert sind.
-2
+###### Art. 4 Zuweisung
 
-Diese Auskunftspflicht gilt auch für die gesetzlichen Vertreter und bei
-quellenbesteuerten Versicherten für deren Arbeitgeber.
+<sup>1</sup> Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen, werden von der Einwohnergemeinde unverzüglich einem Versicherer zugewiesen.
 
-Einführungsgesetz zum Krankenversicherungsgesetz
+# 3. Rechtsschutz
 
-Art. 4
+###### Art. 5 Zuständige Gerichtsbehörden
 
-851.1
+<sup>1</sup> Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das Verwaltungsgericht.
 
-Zuweisung
+<sup>2</sup> Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2 KVG[^3] sind die Zivilgerichte zuständig. Das Verfahren bestimmt sich nach der Zivilprozessordnung. \*
 
-Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen,
-werden von der Einwohnergemeinde unverzüglich einem Versicherer
-zugewiesen.
+<sup>3</sup> Das Schiedsgericht ist gemäss Art. 67a des Gesetzes über die Gerichtsorganisation[^4] und Art. 89 Abs. 4 KVG[^5] zusammenzusetzen. \*
 
-III. Rechtsschutz
-Art. 5
+<sup>4</sup> Der Rechtsschutz bei der Prämienverbilligung richtet sich nach kantonalem Recht.
 
-Zuständige Gerichtsbehörden
+# 4. Strafbestimmungen
 
-1
+###### Art. 6 Strafen
 
-Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen
-Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das
-Verwaltungsgericht.
-2
+<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes oder der Vollzugsverordnung sowie darauf abgestützte Verfügungen werden mit Busse bestraft. Strafbar macht sich insbesondere, wer: \*
 
-Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2 KVG8
-sind die Zivilgerichte zuständig. Es kommt das beschleunigte Verfahren zur
-Anwendung.
-3
+- a. Auskunfts-, Mitwirkungs- und Meldepflichten verletzt;
+- b. Leistungen durch unwahre oder unrichtige Angaben erwirkt.
 
-Das Schiedsgericht ist gemäss Art. 64 Abs. 3 des Gesetzes über die
-Gerichtsorganisation9 und Art. 89 Abs. 4 KVG10 zusammenzusetzen.
-4
+# 5. Schlussbestimmungen
 
-Der Rechtsschutz bei der Prämienverbilligung richtet sich nach kantonalem
-Recht.
+###### Art. 7 Vollzug
 
-IV. Strafbestimmungen
-Art. 6
+<sup>1</sup> Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften durch Verordnung. Insbesondere regelt er Anspruchsberechtigung, Verfahren und Zuständigkeiten der Prämienverbilligung in der Krankenversicherung.
 
-Strafen
+###### Art. 8 Inkrafttreten
 
-Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses
-Gesetzes oder der Vollzugsverordnung sowie darauf abgestützte
-Verfügungen werden mit Busse bestraft. Strafbar macht sich insbesondere,
-wer:11
-a. Auskunfts-, Mitwirkungs- und Meldepflichten verletzt,
-b. Leistungen durch unwahre oder unrichtige Angaben erwirkt.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^6] Es unterliegt dem fakultativen Referendum.
 
-V. Schlussbestimmungen
-Art. 7
+**Informationen zum Erlass**
 
-Vollzug
+Ursprüngliche Fundstelle: OGS 1999, 64
 
-Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Vorschriften durch Verordnung. Insbesondere regelt er Anspruchsberechtigung, Verfahren und Zuständigkeiten der Prämienverbilligung in der
-Krankenversicherung.
-Art. 8
+geändert durch
 
-Inkrafttreten
+- Nachtrag vom 16. Dezember 1999, in Kraft seit1. Januar 2000 (OGS 1999, 124),
+- Nachtrag vom 26. Januar 2001, in Kraft seit 1. Januar2001 (OGS 2001, 7),
+- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
+- Nachtrag vom 21. Februar 2003, in Kraft rückwirkend seit 1. Januar 2003 (OGS 2003, 7),
+- Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar 2004 (OGS 2003, 62),
+- Nachtrag vom 28. Januar 2005, in Kraft rückwirkend seit 1. Januar 2005 (OGS 2005, 11),
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts(Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit1. Januar 2007 (OGS 2005, 61, OGS 2006, 91),
+- Nachtrag vom 26. Januar 2007, in Kraft rückwirkend seit 1. Januar 2007 (OGS 2007, 5),
+- Nachtrag vom 25. Januar 2008,in Kraft rückwirkend seit 1. Januar 2008 (OGS 2008, 12),
+- Nachtrag vom 4. Dezember2008, in Kraft seit 1. Januar 2009 (OGS 2008, 108),
+- das Gesetz über die Justizreformvom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 15. und OGS 2010, 41),
+- Nachtrag vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011(OGS 2011, 10 und 17)
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.12 Es unterliegt
-dem fakultativen Referendum.
+OGS 1999, 64
 
-1
+# Änderungstabelle - Nach Beschluss
 
-LB XXV, 182; geändert durch Nachtrag vom 16. Dezember 1999, in Kraft seit 1. Januar
-2000 (LB XXV, 406), Nachtrag vom 26. Januar 2001, in Kraft seit 1. Januar 2001
-(ABl 2001, 119), das Gesetz über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), Nachtrag
-vom 21. Februar 2003, in Kraft rückwirkend seit 1. Januar 2003 (ABl 2003, 219),
-Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1523),
-Nachtrag vom 28. Januar 2005, in Kraft rückwirkend seit 1. Januar 2005 (ABl 2005,
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.01.1999 | 01.01.1999 | Erlass | Erstfassung | OGS 1999, 64 |
+| 16.12.1999 | 01.01.2000 | Art. 2 | totalrevidiert | OGS 1999, 124 |
+| 26.01.2001 | 01.01.2001 | Art. 2 Abs. 1 | geändert | OGS 2001, 7 |
+| 20.09.2001 | 01.01.2002 | Art. 2 Abs. 2 | geändert | OGS 2001, 83 |
+| 21.02.2003 | 01.01.2003 | Art. 2 Abs. 1 | geändert | OGS 2003, 7 |
+| 18.12.2003 | 01.01.2004 | Art. 2 Abs. 1 | geändert | OGS 2003, 62 |
+| 28.01.2005 | 01.01.2005 | Art. 2 Abs. 1 | geändert | OGS 2005, 11 |
+| 14.10.2005 | 01.01.2007 | Art. 6 Abs. 1 | geändert | OGS 2005, 61 |
+| 26.01.2007 | 01.01.2007 | Art. 2 | totalrevidiert | OGS 2007, 5 |
+| 25.01.2008 | 01.01.2008 | Art. 2 | totalrevidiert | OGS 2008, 12 |
+| 04.12.2008 | 01.01.2009 | Art. 2 | Titel geändert | OGS 2008, 108 |
+| 04.12.2008 | 01.01.2009 | Art. 2 Abs. 2 | geändert | OGS 2008, 108 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 3 | geändert | OGS 2010, 33 |
+| 27.01.2011 | 01.01.2011 | Art. 2 Abs. 4 | geändert | OGS 2011, 10 |
 
-Einführungsgesetz zum Krankenversicherungsgesetz
+# Änderungstabelle - Nach Artikel
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.01.1999 | 01.01.1999 | Erstfassung | OGS 1999, 64 |
+| Art. 2 | 16.12.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 124 |
+| Art. 2 | 26.01.2007 | 01.01.2007 | totalrevidiert | OGS 2007, 5 |
+| Art. 2 | 25.01.2008 | 01.01.2008 | totalrevidiert | OGS 2008, 12 |
+| Art. 2 | 04.12.2008 | 01.01.2009 | Titel geändert | OGS 2008, 108 |
+| Art. 2 Abs. 1 | 26.01.2001 | 01.01.2001 | geändert | OGS 2001, 7 |
+| Art. 2 Abs. 1 | 21.02.2003 | 01.01.2003 | geändert | OGS 2003, 7 |
+| Art. 2 Abs. 1 | 18.12.2003 | 01.01.2004 | geändert | OGS 2003, 62 |
+| Art. 2 Abs. 1 | 28.01.2005 | 01.01.2005 | geändert | OGS 2005, 11 |
+| Art. 2 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
+| Art. 2 Abs. 2 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 108 |
+| Art. 2 Abs. 4 | 27.01.2011 | 01.01.2011 | geändert | OGS 2011, 10 |
+| Art. 5 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 5 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 6 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 
-851.1
-
-162), das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit
-1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), Nachtrag vom 26. Januar 2007, in
-Kraft rückwirkend seit 1. Januar 2007 (ABl 2007, 137), Nachtrag vom 25. Januar 2008,
-in Kraft rückwirkend seit 1. Januar 2008 (ABl 2008, 144), und Nachtrag vom
-4. Dezember 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 2082)
-SR 832.10
-GDB 101
-Fassung gemäss Nachtrag vom 25. Januar 2008
-Geändert durch Nachtrag vom 4. Dezember 2008
-Geändert durch Nachtrag vom 4. Dezember 2008
-SR 832.10
-SR 832.10
-GDB 134.1
-SR 832.10
-Einleitungssatz geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 15.)
-Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
+[^1]: SR 832.10
+[^2]: GDB 101.0
+[^3]: SR 832.10
+[^4]: GDB 134.1
+[^5]: SR 832.10
+[^6]: Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
