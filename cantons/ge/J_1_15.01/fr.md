@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/173666/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Sont notamment considérées comme parties et ayant qualité pour requérir la r
 a) les parties aux conventions collectives;
 b) les organisations professionnelles ayant qualité pour agir selon le droit fédéral.
 Art. 8 Mesures provisionnelles
-1 Les dispositions de la loi de procédure civile, du 10 avril 1987, relatives aux mesures provisionnelles sont applicables par analogie.
+1 Les dispositions du code de procédure civile, du 19 décembre 2008 (4), relatives aux mesures provisionnelles sont applicables par analogie.
 2 L’ordonnance de la chambre ne peut faire l’objet d’un recours sur le plan cantonal.
 3 Tout tiers intéressé n’ayant pas comparu peut former opposition dans les 10 jours dès la connaissance de la mesure ordonnée. L’opposition n’a pas d’effet suspensif.
 Art. 9 Frais et débours
@@ -82,7 +82,7 @@ particulier les questions qui les divisent et, s’il y a lieu, les nom, qualit�
 2 En l’absence d’un compromis écrit, les parties peuvent déclarer conjointement et oralement, lors d’une audience de la chambre fonctionnant en qualité de chambre de conciliation,
 qu’elles se soumettent à son arbitrage. Cette déclaration est portée au procès-verbal.
 Art. 12 Mesures provisionnelles
-1 Les dispositions de la loi de procédure civile, du 10 avril 1987, relatives aux mesures provisionnelles sont applicables par analogie.
+1 Les dispositions du code de procédure civile, du 19 décembre 2008 (4), relatives aux mesures provisionnelles sont applicables par analogie.
 2 L’ordonnance de la chambre ne peut faire l’objet d’un recours sur le plan cantonal.
 3 Tout tiers intéressé n’ayant pas comparu peut former opposition dans les 10 jours dès la connaissance de la mesure ordonnée. L’opposition n’a pas d’effet suspensif.
 Art. 13 Procès-verbal des débats
@@ -113,7 +113,7 @@ droits civils.
 2 Ne peut toutefois être représentant le salarié dont le licenciement par l’entreprise où il était occupé est à l’origine du conflit collectif par-devant la chambre. En cas de désaccord sur la
 qualité d’un représentant, la chambre statue après avoir entendu les parties.
 Art. 18 Mandataires
-1 Les représentants des parties (ci-après : les parties) peuvent être assistés par un avocat inscrit au tableau dressé par le procureur général ou par un autre mandataire
+1 Les représentants des parties (ci-après : parties) peuvent être assistés par un avocat inscrit au tableau dressé par la commission du barreau (4) ou par un autre mandataire
 professionnellement qualifié.
 2 Le mandataire ne peut représenter une partie qu’en cas d’absence justifiée de celle-ci. Sont réservées les règles de la procédure d’arbitrage.
 
@@ -162,12 +162,15 @@ Entrée en vigueur
 23.02.2005
 28.02.2006
 31.08.2010
+01.01.2011
 
 03.03.2005
 28.02.2006
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n. : 20A; n.t. : 20
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
+4. n.t. : rectification selon 7C/1, B 2 05 (8/1, 12/1, 18/1)
