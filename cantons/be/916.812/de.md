@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Kantonale Tierschutzverordnung"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/100702/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/100706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -42,6 +42,27 @@ Art. 4
 Koordination zwischen dem Veterinärdienst und der Kantonspolizei
 Die Tätigkeiten des Veterinärdienstes und der Kantonspolizei sind so zu koordinieren, dass der Schutz
 der Tiere und optimale Voraussetzungen für die strafrechtlichen Ermittlungen gewährleistet sind.
+Art. 4a [Eingefügt am 27. 10. 2010]
+Behörde in Strafverfahren
+1. Bezeichnung
+1 Als kantonale Behörde, der in Strafverfahren betreffend Tierschutzdelikte Parteirechte zukommen, wird
+
+der Dachverband Berner Tierschutzorganisationen (DBT) bezeichnet.
+2 Der DBT steht in diesem Bereich unter der Aufsicht der Volkswirtschaftsdirektion und erstattet dieser
+
+jährlich Bericht über seine Tätigkeit.
+3 Einzelheiten der Aufgabenerfüllung und der Aufsicht regelt eine Vereinbarung zwischen dem DBT und
+
+der Volkswirtschaftsdirektion.
+Art. 4b [Eingefügt am 27. 10. 2010]
+2. Parteirechte
+1 Der DBT hat im Rahmen von tierschutzrechtlichen Strafverfahren sämtliche Rechte einer Partei gemäss
+
+der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) [SR 312.0].
+Ausgeschlossen ist die Anfechtung eines Entscheids hinsichtlich der ausgesprochenen Sanktion.
+2 Der DBT kann jederzeit schriftlich oder mündlich zu Protokoll erklären, er verzichte auf die ihm
+
+zustehenden Parteirechte. Der Verzicht ist endgültig.
 3. Zusammenarbeit mit Dritten
 Art. 5
 Beizug weiterer Behörden durch den Veterinärdienst
@@ -75,7 +96,6 @@ g
 das Naturschutzinspektorat.
 
 Art. 6
-
 Beizug Privater
 1 Die Volkswirtschaftsdirektion kann für Teilaufgaben im Rahmen des Vollzugs der
 
@@ -130,6 +150,7 @@ Tierversuche durchführende Wissenschafterinnen und Wissenschafter aus Hochschul
 Industrie.
 
 Art. 10
+
 Wahl
 Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die weiteren Mitglieder
 der Kommission werden vom Regierungsrat auf Antrag der Volkswirtschaftsdirektion für eine Amtsdauer
@@ -259,7 +280,6 @@ Entschädigung
 Die Kommissionsmitglieder werden gemäss der Verordnung über die Taggelder und
 Reiseentschädigungen der Mitglieder staatlicher Kommissionen entschädigt.
 4.3 Gemeinsame Bestimmungen
-
 Art. 16
 Sekretariat
 Der Veterinärdienst führt die Sekretariate der Kommissionen.
@@ -295,6 +315,7 @@ Beschlüsse und die wichtigsten Erwägungen.
 5.1 Zutrittsrecht
 Art. 21
 Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die beigezogenen Privaten, sofern sie
+
 gemeinsam mit der Behörde auftreten.
 5.2 Meldepflichten
 Art. 22
@@ -315,7 +336,6 @@ Beigezogene Dritte
 1 Beigezogene Behörden und Private melden dem Veterinärdienst Verstösse gegen die
 
 Tierschutzgesetzgebung, die sie im Rahmen der ihnen übertragenen Aufgaben wahrnehmen.
-
 2 Für mittels Leistungsvereinbarung beigezogene Personen und Organisationen kann eine
 
 eingeschränkte Meldepflicht in der Leistungsvereinbarung festgelegt werden.
@@ -352,6 +372,7 @@ Melde- und Informationspflicht
 1 Die Meldepflicht gemäss Artikel 78 Absatz 1 der eidgenössischen Tierschutzverordnung vom 23. April
 
 2008 (TSchV [SR 455.1]) gilt auch für die Kantonspolizei und für die Polizeiorgane der Gemeinden.
+
 2 Der Veterinärdienst und die Gemeinden informieren sich gegenseitig über getroffene Einzelverfügungen
 
 betreffend gefährliche Hunde.
@@ -437,6 +458,7 @@ Hundehalterinnen und -halter
 Hundehalterinnen und -halter haben auf Verlangen nachzuweisen, dass sie die erforderlichen
 Sachkundenachweise erbringen oder von diesen befreit sind.
 Art. 33
+
 Jagdhunde
 Der Veterinärdienst bewilligt Kunstbaue zur Abrichtung und Prüfung von Bodenhunden im Einvernehmen
 mit dem Jagdinspektorat.
@@ -494,6 +516,7 @@ Art. 39
 Fischereiberufe
 Das Fischereiinspektorat entscheidet, welche Ausbildungen und welche praktische Erfahrung den
 Ausbildungen mit eidgenössischem Fachausweis gleichwertig sind.
+
 9. Rechtspflege
 Art. 40
 1 Verfügungen, die gestützt auf diese Verordnung erlassen werden, unterliegen der Beschwerde an die
@@ -509,7 +532,6 @@ GebV [BSG 154.21]) wird wie folgt geändert:
 Art. 42
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-
 1. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung (EV
 TSchG) (BSG 916.812),
 2. Verordnung vom 25. September 1985 über die Kommission für Tierversuche (BSG 916.813),
@@ -524,3 +546,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 21.1.2009 V
 BAG 09–19, in Kraft am 1. 4. 2009
+Änderungen
+27.10.2010 V
+BAG 10–102, in Kraft am 1. 1. 2011
