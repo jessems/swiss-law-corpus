@@ -3,247 +3,178 @@ jurisdiction: "NW"
 number: "161.2"
 title: "Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/67936/de"
+version: "2011-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/161.2/versions/616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13242"
-format: "pdf"
+format: "lexwork"
 ---
 
-161.2 Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre
+161.2
+
+Gesetz<br>über die Haftung des Gemeinwesens und seiner Funktionäre
+
 (Haftungsgesetz)
-vom 25. April 1971 1
+
+vom 25.04.1971 (Stand 01.01.2011)
+
 Die Landsgemeinde,
+
 gestützt auf Art. 6 und Art. 52 der Kantonsverfassung,
+
 beschliesst:
-I.
 
-GELTUNGSBEREICH
+# 1 Geltungsbereich
 
-Art. 1
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Als Gemeinwesen sind diesem Gesetz der Kanton, die Gemeinden, die Korporationen und die übrigen juristischen Personen des kantonalen öffentlichen Rechtes unterstellt.
 
-1 Als Gemeinwesen sind diesem Gesetz der Kanton, die Gemeinden, die Korporationen und die übrigen juristischen
-Personen des kantonalen öffentlichen Rechtes unterstellt.
-2
+<sup>2</sup> Als Funktionäre des Gemeinwesens sind diesem Gesetz unterstellt:
 
-Als Funktionäre des Gemeinwesens sind diesem Gesetz unterstellt:
+- 1. die Mitglieder der Behörden und Kommissionen;
+- 2. die Beamten und Angestellten, die in einem öffentlichrechtlichen oder privatrechtlichen Verhältnis zum Gemeinwesen stehen;
+- 3. die anderen Personen, die mit einer öffentlichen Aufgabe betraut sind.
 
-1.
+###### Art. 2 Ausnahmen
 
-die Mitglieder der Behörden und Kommissionen;
+<sup>1</sup> Dieses Gesetz findet keine Anwendung:
 
-2.
+- 1. soweit die Haftung des Gemeinwesens und seiner Funktionäre durch Bundesrecht geregelt ist;
+- 2. soweit abweichende kantonale Haftungsvorschriften[^1] bestehen.
 
-die Beamten und Angestellten, die in einem öffentlichrechtlichen oder privatrechtlichen Verhältnis zum
-Gemeinwesen stehen;
+# 2 Haftung des Gemeinwesens
 
-3.
+###### Art. 3 Widerrechtliches Verhalten
 
-die anderen Personen, die mit einer öffentlichen Aufgabe betraut sind.
+<sup>1</sup> Das Gemeinwesen hat den Schaden zu ersetzen, den sein Funktionär in Ausübung einer nichtgewerblichen dienstlichen Verrichtung einem Dritten widerrechtlich zufügt.
 
-Art. 2
+<sup>2</sup> Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren abgeändert, besteht eine Haftung nur, soweit ein Funktionär der Vorinstanz vorsätzlich oder grobfahrlässig gehandelt hat.
 
-Ausnahmen
+<sup>3</sup> Für Schaden aus unrichtiger Auskunft seines Funktionärs haftet das Gemeinwesen nur, soweit sein Funktionär vorsätzlich oder grobfahrlässig gehandelt hat.
 
-Dieses Gesetz findet keine Anwendung:
-1.
+<sup>4</sup> Dem Dritten steht gegenüber dem Funktionär kein Anspruch auf Schadenersatz zu.
 
-soweit die Haftung des Gemeinwesens und seiner Funktionäre durch Bundesrecht geregelt ist;
+###### Art. 4 \* Rechtmässiges Verhalten
 
-2.
+<sup>1</sup> Wird durch rechtmässiges Verhalten einem Dritten Schaden zugefügt, haftet das Gemeinwesen nur, wenn die Gesetzgebung[^2] dies vorsieht.
 
-soweit abweichende kantonale Haftungsvorschriften 2 bestehen.
+<sup>2</sup> Das Gemeinwesen haftet für den durch rechtmässige Massnahmen der Polizei verursachten Personenschaden, den Unbeteiligte oder von der Polizei in Anspruch genommene Personen, die nicht Störer im Sinne des Polizeigesetzes sind, erlitten haben.
 
-II.
+<sup>3</sup> Für andere Schäden, die den in Absatz 2 genannten Personen durch rechtmässige Massnahmen der Polizei entstanden sind, haftet das Gemeinwesen, wenn dem Geschädigten nicht zugemutet werden kann, den Schaden selbst zu tragen und wenn die polizeiliche Massnahme nicht zu seinem Schutz oder zum Schutz seiner Sachen notwendig gewesen ist.
 
-HAFTUNG DES GEMEINWESENS
+<sup>4</sup> Im gleichen Umfang haftet das Gemeinwesen, wenn durch rechtmässige Tätigkeit des Gemeinwesens, die der Abwehr eines Notstandes, insbesondere einer Katastrophe, dient, Schaden entsteht.
 
-Art. 3
+<sup>5</sup> Diese Verpflichtungen entfallen, wenn den Geschädigten ein grobes Verschulden an der Entstehung des Schadens trifft.
 
-Widerrechtliches Verhalten
+###### Art. 5 Mehrere Gemeinwesen
 
-1 Das Gemeinwesen hat den Schaden zu ersetzen, den sein Funktionär in Ausübung einer nichtgewerblichen
-dienstlichen Verrichtung einem Dritten widerrechtlich zufügt.
-2 Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren abgeändert, besteht eine Haftung nur, soweit ein
-Funktionär der Vorinstanz vorsätzlich oder grobfahrlässig gehandelt hat.
-3 Für Schaden aus unrichtiger Auskunft seines Funktionärs haftet das Gemeinwesen nur, soweit sein Funktionär
-vorsätzlich oder grobfahrlässig gehandelt hat.
-4
+<sup>1</sup> Wenn der Schaden durch die Funktionäre mehrerer Gemeinwesen verursacht wird, haften die Gemeinwesen dem Dritten gegenüber solidarisch.
 
-Dem Dritten steht gegenüber dem Funktionär kein Anspruch auf Schadenersatz zu.
+<sup>2</sup> Ob und in welchem Umfange unter den beteiligten Gemeinwesen Rückgriff genommen werden kann, wird auf Klage des Gemeinwesens bestimmt, das dem Dritten Ersatz leisten muss; die Rückgriffsklage ist innerhalb eines Jahres seit der Anerkennung oder der gerichtlichen Feststellung der Schadenersatzpflicht beim Verwaltungsgericht zu erheben. \*
 
-Art. 4
+###### Art. 6 Versicherung
 
-Rechtmässiges Verhalten 3
+<sup>1</sup> Der Landrat kann Vorschriften erlassen, durch welche alle oder einzelne Gemeinwesen verpflichtet werden, sich gegen die Haftungsfolgen zu versichern.
 
-1 Wird durch rechtmässiges Verhalten einem Dritten Schaden zugefügt, haftet das Gemeinwesen nur, wenn die
-Gesetzgebung 4 dies vorsieht.
-2 Das Gemeinwesen haftet für den durch rechtmässige Massnahmen der Polizei verursachten Personenschaden,
-den Unbeteiligte oder von der Polizei in Anspruch genommene Personen, die nicht Störer im Sinne des Polizeigesetzes
-sind, erlitten haben.
-3 Für andere Schäden, die den in Absatz 2 genannten Personen durch rechtmässige Massnahmen der Polizei
-entstanden sind, haftet das Gemeinwesen, wenn dem Geschädigten nicht zugemutet werden kann, den Schaden selbst
-zu tragen und wenn die polizeiliche Massnahme nicht zu seinem Schutz oder zum Schutz seiner Sachen notwendig
-gewesen ist.
-4 Im gleichen Umfang haftet das Gemeinwesen, wenn durch rechtmäs-sige Tätigkeit des Gemeinwesens, die der
-Abwehr eines Notstandes, insbesondere einer Katastrophe, dient, Schaden entsteht.
-5
+# 3 Haftung des Funktionärs
 
-trifft.
+###### Art. 7 Grundsatz
 
-Diese Verpflichtungen entfallen, wenn den Geschädigten ein grobes Verschulden an der Entstehung des Schadens
+<sup>1</sup> Der Funktionär ist für den Schaden haftbar, den er dem Gemeinwesen durch vorsätzliche oder grobfahrlässige Verletzung seiner Pflichten zufügt.
 
-Art. 5
+###### Art. 8 Rückgriff
 
-Mehrere Gemeinwesen
+<sup>1</sup> Hat das Gemeinwesen dem Dritten den Schaden ersetzt, kann es auf den Funktionär Rückgriff nehmen, wenn dieser den Schaden durch vorsätzliche oder grobfahrlässige Verletzung seiner Pflichten verursacht hat.
 
-1 Wenn der Schaden durch die Funktionäre mehrerer Gemeinwesen verursacht wird, haften die Gemeinwesen dem
-Dritten gegenüber solidarisch.
-2 Ob und in welchem Umfange unter den beteiligten Gemeinwesen Rückgriff genommen werden kann, wird auf
-Klage des Gemeinwesens bestimmt, das dem Dritten Ersatz leisten muss; die Rückgriffsklage ist innerhalb eines Jahres
-seit der Anerkennung oder der gerichtlichen Feststellung der Schadenersatzpflicht beim Verwaltungsgericht gemäss Art.
-28 Abs. 1 des Gerichtsgesetzes 5 zu erheben.
+<sup>2</sup> Das Gemeinwesen hat dem Funktionär, der von einem Rückgriff bedroht ist, von einem gegen das Gemeinwesen geltend gemachten Schadenersatzanspruch unverzüglich Kenntnis zu geben.
 
-Art. 6
+###### Art. 9 Mehrere Funktionäre
 
-Versicherung
+<sup>1</sup> Haben mehrere Funktionäre den Schaden gemeinsam verursacht, haften sie gegenüber dem Gemeinwesen bei Vorsatz solidarisch, bei grober Fahrlässigkeit anteilmässig nach der Grösse ihres Verschuldens.
 
-Der Landrat kann Vorschriften erlassen, durch welche alle oder einzelne Gemeinwesen verpflichtet werden, sich gegen
-die Haftungsfolgen zu versichern.
-III.
+<sup>2</sup> Sofern sie nicht das Gegenteil beweisen, wird von den Mitgliedern einer Behörde vermutet, dass sie an deren Handlungen teilgenommen haben.
 
-HAFTUNG DES FUNKTIONÄRS
+###### Art. 10 Geltendmachung
 
-Art. 7
+<sup>1</sup> Die Haftung des Funktionärs wird geltend gemacht:
 
-Grundsatz
+- 1. durch den Landrat gegen Mitglieder des Landrates und der von ihm gewählten Kommissionen, gegen Mitglieder des Regierungsrates, der Gerichtsbehörden sowie der Verwaltungsbehörden der selbständigen kantonalen Anstalten;
+- 2. durch den Regierungsrat gegen Mitglieder der administrativen Räte der Gemeinden und der Korporationen sowie der Verwaltungsbehörden der Gemeindeverbände;
+- 3. durch die Verwaltungsbehörde des betreffenden Gemeinwesens gegen andere Funktionäre.
 
-Der Funktionär ist für den Schaden haftbar, den er dem Gemeinwesen durch vorsätzliche oder grobfahrlässige
-Verletzung seiner Pflichten zufügt.
-Art. 8
+###### Art. 11 Ausnahmen
 
-Rückgriff
+<sup>1</sup> Privatrechtlich angestellte oder beauftragte Personen haften gegenüber dem Gemeinwesen nach den Vorschriften des Privatrechts.
 
-1 Hat das Gemeinwesen dem Dritten den Schaden ersetzt, kann es auf den Funktionär Rückgriff nehmen, wenn
-dieser den Schaden durch vorsätzliche oder grobfahrlässige Verletzung seiner Pflichten verursacht hat.
-2 Das Gemeinwesen hat dem Funktionär, der von einem Rückgriff bedroht ist, von einem gegen das Gemeinwesen
-geltend gemachten Schadenersatzanspruch unverzüglich Kenntnis zu geben.
+# 4 Beurteilung der Haftung
 
-Art. 9
+###### Art. 12 \* Zuständigkeit
 
-Mehrere Funktionäre
+<sup>1</sup> Für die Beurteilung der Haftung des Gemeinwesens sind im Rahmen von Art. 15 die Behörden der Zivilgerichtsbarkeit zuständig.
 
-1 Haben mehrere Funktionäre den Schaden gemeinsam verursacht, haften sie gegenüber dem Gemeinwesen bei
-Vorsatz solidarisch, bei grober Fahrlässigkeit anteilmässig nach der Grösse ihres Verschuldens.
-2 Sofern sie nicht das Gegenteil beweisen, wird von den Mitgliedern einer Behörde vermutet, dass sie an deren
-Handlungen teilgenommen haben.
+<sup>2</sup> Für die Beurteilung der Haftung des Funktionärs ist das Verwaltungsgericht zuständig; wenn Mitglieder des Verwaltungsgerichts haftbar gemacht werden sollen, tritt anstelle des Verwaltungsgerichts die Zivilabteilung des Obergerichts.
 
-Art. 10
+###### Art. 13 Anwendbares Recht
 
-Geltendmachung
+<sup>1</sup> Soweit dieses Gesetz keine eigene Regelung trifft, werden die Vorschriften des Obligationenrechtes als ergänzendes Recht entsprechend angewandt.
 
-Die Haftung des Funktionärs wird geltend gemacht:
-1.
+<sup>2</sup> Anwendbar sind insbesondere die Vorschriften des Obligationenrechtes über die Festsetzung des Schadens, den Ausschluss der Haftung bei Selbstverschulden des Geschädigten und die Bemessung des Schadenersatzes sowie über die Leistung von Genugtuung.
 
-durch den Landrat gegen Mitglieder des Landrates und der von ihm gewählten Kommissionen, gegen Mitglieder
-des Regierungsrates, der Gerichtsbehörden sowie der Verwaltungsbehörden der selbständigen kantonalen
-Anstalten;
+###### Art. 14 Prüfungsbefugnis
 
-2.
+<sup>1</sup> Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf nicht überprüft werden.
 
-durch den Regierungsrat gegen Mitglieder der administrativen Räte der Gemeinden und der Korporationen sowie
-der Verwaltungsbehörden der Gemeindeverbände;
+<sup>2</sup> Bei der Beurteilung von Rückgriffsansprüchen des Gemeinwesens gegen den Funktionär ist der Richter an das Urteil über die Haftung des Gemeinwesens nicht gebunden.
 
-3.
+###### Art. 15 Verjährung 1. Haftung des Gemeinwesens
 
-durch die Verwaltungsbehörde des betreffenden Gemeinwesens gegen andere Funktionäre.
+<sup>1</sup> Die Haftung des Gemeinwesens gegenüber dem Dritten erlischt, wenn dieser den Schadenersatzanspruch nicht innerhalb eines Jahres seit Kenntnis des Schadens, auf jeden Fall innerhalb von zehn Jahren vom Tage des schädigenden Verhaltens an, bei der Verwaltungsbehörde des betreffenden Gemeinwesens schriftlich geltend macht.
 
-Art. 11
+<sup>2</sup> Bestreitet die Verwaltungsbehörde den Anspruch, hat der Dritte innerhalb von sechs Monaten, vom Empfang der Mitteilung an gerechnet, gemäss den Vorschriften der Zivilprozessordnung beim zuständigen Gericht Klage zu erheben; die Klage kann auch erhoben werden, wenn innerhalb von sechs Monaten seit Geltendmachung des Schadens gemäss Abs. 1 keine Einigung zustande kommt.
 
-Ausnahmen
+###### Art. 16 2. Haftung des Funktionärs
 
-Privatrechtlich angestellte oder beauftragte Personen haften gegenüber dem Gemeinwesen nach den Vorschriften des
-Privatrechts.
-IV.
+<sup>1</sup> Die Haftung des Funktionärs gegenüber dem Gemeinwesen erlischt, wenn dieses den Schadenersatzanspruch nicht innerhalb eines Jahres seit Kenntnis des Schadens oder den Rückgriffsanspruch nicht inner-halb eines Jahres seit der Anerkennung oder gerichtlichen Feststellung seiner Schadenersatzpflicht, auf jeden Fall innerhalb von zehn Jahren vom Tage des schädigenden Verhaltens an, beim Verwaltungsgericht geltend macht.
 
-BEURTEILUNG DER HAFTUNG
+###### Art. 17 3. Straf- und Disziplinarverfahren
 
-Art. 12
+<sup>1</sup> Die Fristen gemäss Art. 15 Abs. 1 und Art. 16 ruhen, solange wegen des nämlichen Tatbestandes ein Straf- oder ein Disziplinarverfahren durchgeführt wird.
 
-Zuständigkeit
+# 5 Übergangs- und Schlussbestimmungen
 
-1 Für die Beurteilung der Haftung des Gemeinwesens sind im Rahmen von Art. 15 die Behörden der
-Zivilgerichtsbarkeit gemäss Gerichtsgesetz zuständig.
-2 Für die Beurteilung der Haftung des Funktionärs ist das Verwaltungsgericht gemäss Art. 28 Abs. 1 des
-Gerichtsgesetzes zuständig; wenn Mitglieder des Verwaltungsgerichtes haftbar gemacht werden sollen, tritt anstelle des
-Verwaltungsgerichts die Zivilabteilung des Obergerichts.
+###### Art. 18 Gerichtsgesetz
 
-Art. 13
+<sup>1</sup> …[^3]
 
-Anwendbares Recht
+###### Art. 19 Altes Recht
 
-1 Soweit dieses Gesetz keine eigene Regelung trifft, werden die Vorschriften des Obligationenrechtes als
-ergänzendes Recht entsprechend angewandt.
+<sup>1</sup> Dieses Gesetz findet keine Anwendung auf Schadenersatzansprüche, die vor dem Inkrafttreten geltend gemacht worden sind.
 
-2 Anwendbar sind insbesondere die Vorschriften des Obligationenrechtes über die Festsetzung des Schadens, den
-Ausschluss der Haftung bei Selbstverschulden des Geschädigten und die Bemessung des Schadenersatzes sowie über
-die Leistung von Genugtuung.
+###### Art. 20 Rechtskraft
 
-Art. 14
-1
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft; die Weiterzugsmöglichkeit an das Bundesgericht gemäss Art. 18 Ziff. 2 tritt nach der Genehmigung durch die Bundesversammlung in Kraft[^4].
 
-Prüfungsbefugnis
+A 1971, 717
 
-Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf nicht überprüft werden.
+# Änderungstabelle - Nach Beschluss
 
-2 Bei der Beurteilung von Rückgriffsansprüchen des Gemeinwesens gegen den Funktionär ist der Richter an das
-Urteil über die Haftung des Gemeinwesens nicht gebunden.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.04.1971 | 25.04.1971 | Erlass | Erstfassung | A 1971, 717 |
+| 26.04.1987 | 01.01.1988 | Art. 4 | totalrevidiert | A 1987, 672 |
+| 09.06.2010 | 01.01.2011 | Art. 5 Abs. 2 | geändert | A 2010, 1031, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 12 | totalrevidiert | A 2010, 1031, 1575 |
 
-Art. 15
+# Änderungstabelle - Nach Artikel
 
-Verjährung
-1. Haftung des Gemeinwesens
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.04.1971 | 25.04.1971 | Erstfassung | A 1971, 717 |
+| Art. 4 | 26.04.1987 | 01.01.1988 | totalrevidiert | A 1987, 672 |
+| Art. 5 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 12 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 
-1 Die Haftung des Gemeinwesens gegenüber dem Dritten erlischt, wenn dieser den Schadenersatzanspruch nicht
-innerhalb eines Jahres seit Kenntnis des Schadens, auf jeden Fall innerhalb von zehn Jahren vom Tage des
-schädigenden Verhaltens an, bei der Verwaltungsbehörde des betreffenden Gemeinwesens schriftlich geltend macht.
-2 Bestreitet die Verwaltungsbehörde den Anspruch, hat der Dritte innerhalb von sechs Monaten, vom Empfang der
-Mitteilung an gerechnet, gemäss den Vorschriften der Zivilprozessordnung beim zuständigen Gericht Klage zu erheben;
-die Klage kann auch erhoben werden, wenn innerhalb von sechs Monaten seit Geltendmachung des Schadens gemäss
-Abs. 1 keine Einigung zustande kommt.
-
-Art. 16
-
-2. Haftung des Funktionärs
-
-Die Haftung des Funktionärs gegenüber dem Gemeinwesen erlischt, wenn dieses den Schadenersatzanspruch nicht
-innerhalb eines Jahres seit Kenntnis des Schadens oder den Rückgriffsanspruch nicht innerhalb eines Jahres seit der
-Anerkennung oder gerichtlichen Feststellung seiner Schadenersatzpflicht, auf jeden Fall innerhalb von zehn Jahren vom
-Tage des schädigenden Verhaltens an, beim Verwaltungsgericht geltend macht.
-Art. 17
-
-3. Straf- und Disziplinarverfahren
-
-Die Fristen gemäss Art. 15 Abs. 1 und Art. 16 ruhen, solange wegen des nämlichen Tatbestandes ein Straf- oder ein
-Disziplinarverfahren durchgeführt wird.
-V.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 18
-
-Gerichtsgesetz 6
-
-Art. 19
-
-Altes Recht
-
-Dieses Gesetz findet keine Anwendung auf Schadenersatzansprüche, die vor dem Inkrafttreten geltend gemacht worden
-sind.
-Art. 20
-
-Rechtskraft
-
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft; die Weiterzugsmöglichkeit an das Bundesgericht
-gemäss Art. 18 Ziff. 2 tritt nach der Genehmigung durch die Bundesversammlung in Kraft 7 .
+[^1]: NG 841.115
+[^2]: NG 266.1
+[^3]: NG 261.1
+[^4]: In Kraft seit 14. März 1972; SR 173.114.13
