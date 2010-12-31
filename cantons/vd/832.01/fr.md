@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131522/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "pdf"
 ---
 
-Adopté le 25.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2009 (en vigueur)
+Adopté le 25.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 d'application vaudoise de la loi fédérale sur l'assurance-maladie
@@ -347,10 +347,11 @@ Couverture financière
 1
 Les charges financières qui incombent à l'Etat en vertu de la présente loi sont inscrites à son budget.
 Art. 25
-Participation des communes 2, 3
+Participation des communes 2, 3, 8
 1
-La répartition des dépenses et revenus entre Etat et communes, engagés en vertu de la présente loi, s'effectue selon les
-principes établis dans la loi sur l'organisation et le financement de la politique sociale A.
+La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la présente loi, à l'exception
+des subsides aux primes de l'assurance obligatoire des soins pour les bénéficiaires des prestations complémentaires de
+l'AVS et de l'AI, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale.
 2
 
 …
@@ -440,7 +441,7 @@ Tableau des modifications ( LVLAMal )
 832.01
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2011
 
 Loi d'application vaudoise de la loi fédérale sur l'assurancemaladie (LVLAMal)
 du 25.06.1996
