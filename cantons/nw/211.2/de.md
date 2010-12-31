@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "211.2"
 title: "Gesetz zum Schutz der Persönlichkeit"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/68769/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13428"
 format: "pdf"
 ---
 
-211.2 Gesetz zum Schutz der Persönlichkeit (Persönlichkeitsschutzgesetz)
+211.2 Gesetz zum Schutz der Persönlichkeit (Persönlichkeitsschutzgesetz, PSchG) 7
 vom 25. Juni 2008 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 28 ff. des Schweizerischen Zivilgesetzbuches vom
@@ -35,31 +35,28 @@ ZUSTÄNDIGKEIT
 Art. 2
 
 Kantonsgericht
+1. Kollegialgericht 7
 
-Das Kantonsgericht ist zuständig für die Beurteilung von Klagen zum Schutz der Persönlichkeit gemäss Art. 28a und 28b
-ZGB.
+Das Kantonsgericht als Kollegialgericht ist zuständig für die Beurteilung von Klagen zum Schutz der Persönlichkeit
+gemäss Art. 28a und 28b ZGB 2 .
 Art. 3
 
-Kantonsgerichtspräsidium
+2. Einzelgericht 7
 
-Das Kantonsgerichtspräsidium ist zuständig für:
+Das Kantonsgericht als Einzelgericht ist zuständig für:
 1.
 
 die gerichtliche Beurteilung einer nach Art. 8 angeordneten sofortigen Ausweisung;
 
 2.
 
-die Anordnung vorsorglicher Massnahmen gemäss Art. 28c ZGB;
-
-3.
-
-die Beurteilung von Klagen betreffend das Recht auf Gegendarstellung gemäss Art. 28g ff. ZGB.
+die Beurteilung von Klagen betreffend das Recht auf Gegendarstellung gemäss Art. 28l ZGB 2 .
 
 Art. 4
 
 Kantonspolizei
 
-Die Kantonspolizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB.
+Die Kantonspolizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB 2 .
 III.
 
 VERFAHREN
@@ -70,21 +67,21 @@ Gerichtsverfahren
 
 Art. 5
 
-Grundsatz
+Grundsatz 7
 
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den zivilgerichtlichen Behörden nach der
-Zivilprozessordnung (ZPO) 3 .
+Schweizerischen Zivilprozessordnung (ZPO) 8 .
 Art. 6
 
-Recht auf Gegendarstellung
+… 7
 
-Klagen betreffend das Recht auf Gegendarstellung werden im Befehlsverfahren durchgeführt.
 Art. 7
 
-Anordnung einer Pflichtberatung
+Anordnung einer Pflichtberatung 7
 
-Mit der Anordnung von Massnahmen gemäss Art. 28b oder 28c ZGB kann die verletzende Person richterlich verpflichtet
-werden, sich einer Beratung von bestimmter Dauer über den Umgang mit Gewalt zu unterziehen.
+Mit der Anordnung von vorsorglichen Massnahmen wegen widerrechtlicher Verletzung der Persönlichkeit oder von
+Massnahmen gemäss Art. 28b ZGB 2 kann die verletzende Person richterlich verpflichtet werden, sich einer Beratung
+von bestimmter Dauer über den Umgang mit Gewalt zu unterziehen.
 B.
 
 Sofortige Ausweisung (Art. 28b Abs. 4 ZGB)
@@ -147,25 +144,26 @@ hinterlegt werden und gelten als zugestellt.
 
 Art. 10
 
-Gerichtliche Beurteilung
+Gerichtliche Beurteilung 7
 
-1 Die ausgewiesene Person kann binnen fünf Tagen seit Eröffnung der Ausweisungsverfügung diese beim
-Kantonsgerichtspräsidium auf ihre Rechtmässigkeit überprüfen lassen. Das Gesuch um gerichtliche Beurteilung der
-polizeilichen Ausweisung ist, unter Beilage der Verfügung, schriftlich und begründet einzureichen. Dem Gesuch kommt
-keine aufschiebende Wirkung zu.
-2 Der Entscheid erfolgt aufgrund der Akten und der Vorbringen; die erforderlichen Massnahmen zur Feststellung des
+1 Die ausgewiesene Person kann binnen 5 Tagen seit Eröffnung der Ausweisungsverfügung diese beim
+Kantonsgericht als Einzelgericht auf ihre Rechtmässigkeit überprüfen lassen. Das Gesuch um gerichtliche Beurteilung
+der polizeilichen Ausweisung ist, unter Beilage der Verfügung, schriftlich und begründet einzureichen. Dem Gesuch
+kommt keine aufschiebende Wirkung zu.
+2 Der Entscheid erfolgt aufgrund der Akten und der Vorbringen. Die erforderlichen Massnahmen zur Feststellung des
 Sachverhaltes sind von Amtes wegen zu treffen. Es kann eine mündliche Verhandlung durchgeführt werden. Das
-Kantonsgerichtspräsidium erlässt seinen Entscheid innert vier Arbeitstagen seit Eingang des Gesuches. Der Entscheid
-ist endgültig.
+Kantonsgericht als Einzelgericht erlässt seinen Entscheid binnen 4 Arbeitstagen seit Eingang des Gesuches. Der
+Entscheid ist endgültig.
 
 Art. 11
 
-Verlängerung
+Verlängerung 7
 
-1 Hat die verletzte Person binnen zehn Tagen seit Eröffnung der Ausweisungsverfügung um Anordnung einer
-Massnahme nach Art. 28b ff., Art. 137 oder Art. 175 ff. ZGB ersucht oder ist ein solches Verfahren bereits hängig,
-verlängert sich die Ausweisung bis zum Entscheid des Gerichts, jedoch längstens um 14 Tage.
-2 Das Kantonsgerichtspräsidium informiert die Polizei und die Betroffenen über die Verlängerung der Ausweisung.
+1 Hat die verletzte Person binnen 10 Tagen seit Eröffnung der Ausweisungsverfügung um Anordnung einer
+vorsorglichen Massnahme wegen widerrechtlicher Verletzung der Persönlichkeit beziehungsweise während des
+Scheidungsverfahrens, einer Massnahme nach Art. 28b oder Art. 175 ff. ZGB ersucht oder ist ein solches Verfahren
+bereits hängig, verlängert sich die Ausweisung bis zum Entscheid des Gerichts, jedoch längstens um 14 Tage.
+2 Das Kantonsgericht informiert die Polizei und die Betroffenen über die Verlängerung der Ausweisung.
 
 Art. 12
 
@@ -188,21 +186,20 @@ Leben Unmündige im Haushalt der betroffenen Personen, teilt die Polizei die ang
 Vormundschaftsbehörde unverzüglich mit.
 Art. 14
 
-Kantonsgericht
+Kantonsgericht 7
 
-1 Die Polizei übermittelt die Ausweisungsverfügung unverzüglich dem Kantonsgerichtspräsidium.
-
-2 Wird kein Gesuch nach Art. 10 oder 11 beim Kantonsgerichtspräsidium eingereicht, werden die übermittelten
-Unterlagen vernichtet.
+1 Die Polizei übermittelt die Ausweisungsverfügung unverzüglich dem Kantonsgericht.
+2 Wird kein Gesuch nach Art. 10 oder 11 beim Kantonsgericht eingereicht, werden die übermittelten Unterlagen
+vernichtet.
 
 Art. 15
 
 Beratungsstelle für verletzende Personen
 
 1 Die Polizei übermittelt die Ausweisungsverfügung der zuständigen Beratungsstelle.
-2 Das Kantonsgerichtspräsidium informiert die Beratungsstelle über getroffene Massnahmen, sofern nicht vorgängig
-eine polizeiliche Ausweisung gemäss Art. 8 erfolgt ist.
-3 Nach Eingang der Mitteilung kontaktieren die Beratungsstelle umgehend je die betroffenen Personen. Lehnen die
+2 Das Kantonsgericht informiert die Beratungsstelle über getroffene Massnahmen, sofern nicht vorgängig eine
+polizeiliche Ausweisung gemäss Art. 8 erfolgt ist. 7
+3 Nach Eingang der Mitteilung kontaktiert die Beratungsstelle umgehend je die betroffenen Personen. Lehnen die
 kontaktierten Personen eine Beratung ab, werden die übermittelten Unterlagen vernichtet.
 
 IV.
@@ -245,9 +242,9 @@ Art. 20
 
 Gerichtsverfahren
 
-1 Die Verlegung und Bemessung der Prozesskosten richten sich nach Massgabe der ZPO 3 und der
+1 Die Verlegung und Bemessung der Prozesskosten richten sich nach Massgabe der ZPO 8 und dem
 
-Prozesskostenverordnung 5 .
+Prozesskostengesetz 9 . 7
 2 Das Verfahren nach Art. 10 ist kostenpflichtig. Es besteht keine Kostenvorschusspflicht.
 
 Art. 21
@@ -299,3 +296,15 @@ NG 261.11
 6
 
 A 1985,1291
+
+7
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+8
+
+SR 272
+
+9
+
+NG 261.11
