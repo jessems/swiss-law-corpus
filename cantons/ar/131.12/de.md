@@ -3,1229 +3,747 @@ jurisdiction: "AR"
 number: "131.12"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/8522/de"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/131.12/versions/589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2342"
-format: "pdf"
+format: "lexwork"
 ---
 
-861
-
-Ausserrhodische Gesetzessammlung
-
 131.12
 
-Gesetz
-über die politischen Rechte
-vom 24. April 19881)
+Gesetz<br>über die politischen Rechte
+
+vom 24.04.1988 (Stand 01.01.2011)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
-gestützt auf Art. 22 Abs. 6 der Kantonsverfassung sowie auf das Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte2),
+
+gestützt auf Art. 22 Abs. 6 der Kantonsverfassung vom 26. April 1908[^1] sowie auf das Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte[^2],
+
 beschliesst:
-I. Allgemeine Bestimmungen
-Art. 13)
-
-Geltungsbereich
-
-1
-
-Dieses Gesetz ist, soweit nicht Bundesrecht gilt, anwendbar auf
-a) die eidgenössischen Abstimmungen und die Nationalratswahlen,
-b) …
-c) …
-d) die Wahlen und Abstimmungen im Kanton und in den Gemeinden,
-e) die Ausübung der Volksinitiative im Kanton und in den Gemeinden.
-2
-…
-Art. 2
-
-Stimmrecht4)
-
-Das Stimmrecht ist das Recht, an Wahlen und Abstimmungen teilzunehmen
-sowie Volksinitiativen und Referenden zu unterzeichnen.
-Art. 3
-
-Stimmrechtsbescheinigung
-
-Zuständig für die Ausstellung der Stimmrechtsbescheinigung sind die Gemeindekanzleien.
-Bereinigte Fassung: Stand 1. Januar 2004
-Vom Bundesrat genehmigt am 24. Mai 1988
-SR 161.1
-3)
-Abs. 1 lit. c aufgehoben am 28. April 1996 (lf. Nr. 588); Abs. 1 lit. d geändert und
-Abs. 2 aufgehoben am 28. September 1997 (lf. Nr. 657); lit. b aufgehoben am 12. Mai
-2003 (lf. Nr. 841)
-4)
-vgl. Art. 50 KV
-1)
-2)
-
-1
-
-131.12
-Art. 4
-
-Politische Rechte
-
-861
-
-Politischer Wohnsitz
-
-1
-
-Das Stimmrecht wird am politischen Wohnsitz ausgeübt.
-2
-Als politischer Wohnsitz gilt die Gemeinde, in welcher der Stimmberechtigte wohnt und angemeldet ist.
-3
-Wer statt des Heimatscheines einen anderen Ausweis (Heimatausweis, Interimsschein usw.) hinterlegt, erwirbt nur politischen Wohnsitz, wenn er nachweist, dass er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
-4
-Personen mit unselbständigem zivilrechtlichem Wohnsitz können einen
-eigenen politischen Wohnsitz begründen.
-Art. 5
 
-Stimmregister
+# (1.) 1. Abschnitt: Allgemeine Bestimmungen
 
-1
+###### Art. 1 Geltungsbereich
 
-Die Stimmberechtigten sind am politischen Wohnsitz in das Stimmregister
-einzutragen. Eintragungen und Streichungen sind von Amtes wegen vorzunehmen.
-2
-Vor einer Wahl oder Abstimmung sind Eintragungen bis zum fünften Vortag
-des Wahl- oder Abstimmungstages vorzunehmen, wenn feststeht, dass die
-Voraussetzungen zur Teilnahme am Abstimmungstag erfüllt sind.
-3
-Das Stimmregister steht den Stimmberechtigten zur Einsicht offen.
-Art. 6
+<sup>1</sup> Dieses Gesetz ist, soweit nicht Bundesrecht gilt, anwendbar auf
 
-Stimmausweis
+- a) die eidgenössischen Abstimmungen und die Nationalratswahlen,
+- b)–c) \* …
+- d) \* die Wahlen und Abstimmungen im Kanton und in den Gemeinden,
+- e) die Ausübung der Volksinitiative im Kanton und in den Gemeinden.
 
-1
+<sup>2</sup> … \*
 
-Die Gemeinden erstellen die Stimmausweise aufgrund des Stimmregisters.
-2
-Es steht den Gemeinden frei, für jeden Urnengang neue Stimmausweise
-oder mehrfach verwendbare Stimmkarten abzugeben. Nicht zurückgegebene Mehrfach-Stimmkarten müssen möglichst rasch wieder eingezogen werden.
-Art. 7
-1
+###### Art. 2 Stimmrecht[^3]
 
-Zählbüro
+<sup>1</sup> Das Stimmrecht ist das Recht, an Wahlen und Abstimmungen teilzunehmen sowie Volksinitiativen und Referenden zu unterzeichnen.
 
-In jeder Gemeinde wählt der Gemeinderat ein Zählbüro von mindestens fünf
-Mitgliedern und bestimmt den Präsidenten und den Aktuar.
-2
-Bei umfangreichen und komplizierten Urnengängen ist die Mitgliederzahl
-des Zählbüros angemessen zu erhöhen.
-3
-Das Zählbüro darf nicht mehrheitlich aus Gemeinderäten bestehen.
-4
-Steht ein Mitglied des Zählbüros selber in der Wahl, darf es bei der Auszählung der betreffenden Wahlzettel nicht mitwirken.
-2
+###### Art. 3 Stimmrechtsbescheinigung
 
-861
-Art. 81)
+<sup>1</sup> Zuständig für die Ausstellung der Stimmrechtsbescheinigung sind die Gemeindekanzleien.
 
-Politische Rechte
+###### Art. 4 Politischer Wohnsitz
 
-131.12
+<sup>1</sup> Das Stimmrecht wird am politischen Wohnsitz ausgeübt.
 
-Standort und Öffnung der Urnen
+<sup>2</sup> Als politischer Wohnsitz gilt die Gemeinde, in welcher der Stimmberechtigte wohnt und angemeldet ist.
 
-1
+<sup>3</sup> Wer statt des Heimatscheines einen anderen Ausweis (Heimatausweis, Interimsschein usw.) hinterlegt, erwirbt nur politischen Wohnsitz, wenn er nachweist, dass er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
 
-Die Gemeinderäte bestimmen, wo und zu welchen Zeiten die Urnen aufgestellt werden. Standort und Öffnungszeiten sind rechtzeitig bekanntzumachen.
-2
-Pro Abstimmungstag sind die Urnen je während mindestens einer Stunde
-offenzuhalten.
-3
-Am Abstimmungssonntag sind die Urnen spätestens um 11 Uhr zu schIiessen.
-4
-Nach Ablauf jeder Urnenöffnungszeit sind die Urnen so zu schliessen, dass
-sie weder geöffnet noch weiter benützt werden können. Die Urnen sind, solange sie nicht benützt werden, an einem sicheren Ort aufzubewahren.
-Art. 9
+<sup>4</sup> Personen mit unselbständigem zivilrechtlichem Wohnsitz können einen eigenen politischen Wohnsitz begründen.
 
-Überwachung der Stimmabgabe
+###### Art. 5 Stimmregister
 
-Bei jeder Urne ist die Stimmabgabe durch wenigstens zwei Mitglieder des
-Zählbüros zu überwachen. Steht die Urne für die vorzeitige oder briefliche
-Stimmabgabe auf der Gemeindekanzlei, genügt die Anwesenheit des Gemeindeschreibers oder einer anderen vom Gemeinderat bezeichneten verantwortlichen Person.
-Art. 10
+<sup>1</sup> Die Stimmberechtigten sind am politischen Wohnsitz in das Stimmregister einzutragen. Eintragungen und Streichungen sind von Amtes wegen vorzunehmen.
 
-Ermittlung der Ergebnisse
+<sup>2</sup> Vor einer Wahl oder Abstimmung sind Eintragungen bis zum fünften Vortag des Wahl- oder Abstimmungstages vorzunehmen, wenn feststeht, dass die Voraussetzungen zur Teilnahme am Abstimmungstag erfüllt sind.
 
-1
+<sup>3</sup> Das Stimmregister steht den Stimmberechtigten zur Einsicht offen.
 
-Mit der Auszählung der Resultate darf erst am Abstimmungssonntag begonnen werden.
-2
-In besonderen Fällen kann der Regierungsrat Ausnahmen bewilligen, wenn
-die Gemeinde nachweist, dass sie alle erforderlichen Vorkehrungen für eine
-korrekte Durchführung der Auszählung und zur Wahrung des Stimmgeheimnisses getroffen hat.
-3
-Ist ein Unterbruch der Auszählung unvermeidlich, so ist das Zählbüro derart abzuschliessen, dass kein Unbefugter es betreten kann.
-Art. 11
+###### Art. 6 Stimmausweis
 
-Stimmgeheimnis
+<sup>1</sup> Die Gemeinden erstellen die Stimmausweise aufgrund des Stimmregisters.
 
-Die Gemeinderäte haben dafür zu sorgen, dass das Stimmgeheimnis gewahrt
-bleibt.
-Art. 12
-Elektronische Datenverarbeitung
-1
-Die Gemeinden sind ermächtigt, Bestimmungen über den Einsatz der elektronischen Datenverarbeitung bei der Ermittlung der Wahl- und Abstimmungsergebnisse zu erlassen.
-1)
+<sup>2</sup> Es steht den Gemeinden frei, für jeden Urnengang neue Stimmausweise oder mehrfach verwendbare Stimmkarten abzugeben. Nicht zurückgegebene Mehrfach-Stimmkarten müssen möglichst rasch wieder eingezogen werden.
 
-Abs. 1 geändert am 27. September 1998 (lf. Nr. 696)
+###### Art. 7 Zählbüro
 
-3
+<sup>1</sup> In jeder Gemeinde wählt der Gemeinderat ein Zählbüro von mindestens fünf Mitgliedern und bestimmt den Präsidenten und den Aktuar.
 
-131.12
+<sup>2</sup> Bei umfangreichen und komplizierten Urnengängen ist die Mitgliederzahl des Zählbüros angemessen zu erhöhen.
 
-Politische Rechte
+<sup>3</sup> Das Zählbüro darf nicht mehrheitlich aus Gemeinderäten bestehen.
 
-861
+<sup>4</sup> Steht ein Mitglied des Zählbüros selber in der Wahl, darf es bei der Auszählung der betreffenden Wahlzettel nicht mitwirken.
 
-2
-Diese Vorschriften bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
-3
-Vorbehalten bleibt Art. 84 des Bundesgesetzes.1)
+###### Art. 8 Standort und Öffnung der Urnen
 
-Art. 132)
+<sup>1</sup> Die Gemeinderäte bestimmen, wo und zu welchen Zeiten die Urnen aufgestellt werden. Standort und Öffnungszeiten sind rechtzeitig bekanntzumachen. \*
 
-Briefliche Stimmabgabe
-a) Grundsatz
+<sup>2</sup> Pro Abstimmungstag sind die Urnen je während mindestens einer Stunde offenzuhalten.
 
-Jeder Stimmberechtigte kann seine Stimme statt persönlich an der Urne auch
-brieflich abgeben. Die briefliche Stimmabgabe ist ab Erhalt des Abstimmungsmaterials (Art. 32) zulässig.
-Art. 14
+<sup>3</sup> Am Abstimmungssonntag sind die Urnen spätestens um 11 Uhr zu schIiessen.
 
-b) Verfahren
+<sup>4</sup> Nach Ablauf jeder Urnenöffnungszeit sind die Urnen so zu schliessen, dass sie weder geöffnet noch weiter benützt werden können. Die Urnen sind, solange sie nicht benützt werden, an einem sicheren Ort aufzubewahren.
 
-1
+###### Art. 9 Überwachung der Stimmabgabe
 
-Wer brieflich stimmen will, verschliesst die Stimmzettel im Stimmkuvert.
-Stimmkuvert und Stimmausweis werden in ein Zustellkuvert gelegt.
-3
-Das Zustellkuvert wird mit dem Vermerk «Briefliche Stimmabgabe» versehen und an die Gemeindekanzlei des politischen Wohnsitzes adressiert. Es
-kann frankiert der Post übergeben oder in den Briefkasten der Gemeindekanzlei eingeworfen werden.
-2
+<sup>1</sup> Bei jeder Urne ist die Stimmabgabe durch wenigstens zwei Mitglieder des Zählbüros zu überwachen. Steht die Urne für die vorzeitige oder briefliche Stimmabgabe auf der Gemeindekanzlei, genügt die Anwesenheit des Gemeindeschreibers oder einer anderen vom Gemeinderat bezeichneten verantwortlichen Person.
 
-Art. 153)
+###### Art. 10 Ermittlung der Ergebnisse
 
-c) Prüfung und Aufbewahrung des Stimmaterials
+<sup>1</sup> Mit der Auszählung der Resultate darf erst am Abstimmungssonntag begonnen werden.
 
-1
+<sup>2</sup> In besonderen Fällen kann der Regierungsrat Ausnahmen bewilligen, wenn die Gemeinde nachweist, dass sie alle erforderlichen Vorkehrungen für eine korrekte Durchführung der Auszählung und zur Wahrung des Stimmgeheimnisses getroffen hat.
 
-Die briefliche Stimmabgabe ist gültig, wenn
-a) sich im Zustellkuvert der Stimmausweis und das Stimmkuvert befinden,
-b) die Stimme vor Urnenschluss auf der Gemeindekanzlei eingetroffen ist.
-2
-Die brieflich abgegebenen Stimmen sind in einer verschlossenen Urne aufzubewahren. Sie werden zu Beginn der Auszählung mit dem Inhalt der übrigen Urnen vermischt.
-3
-Die Stimmausweise der brieflich Stimmenden sind bis zum Ablauf der Beschwerdefrist gesondert aufzubewahren.
-Art. 16
+<sup>3</sup> Ist ein Unterbruch der Auszählung unvermeidlich, so ist das Zählbüro derart abzuschliessen, dass kein Unbefugter es betreten kann.
 
-Vorzeitige Stimmabgabe
+###### Art. 11 Stimmgeheimnis
 
-1
+<sup>1</sup> Die Gemeinderäte haben dafür zu sorgen, dass das Stimmgeheimnis gewahrt bleibt.
 
-Jedermann ist berechtigt, seine Stimme an den vier dem Abstimmungssonntag vorangehenden Tagen abzugeben.
-2
-In jeder Gemeinde ist zu diesem Zweck mindestens eine Urne aufzustellen.
-1)
-2)
-3)
+###### Art. 12 Elektronische Datenverarbeitung
 
-4
+<sup>1</sup> Die Gemeinden sind ermächtigt, Bestimmungen über den Einsatz der elektronischen Datenverarbeitung bei der Ermittlung der Wahl- und Abstimmungsergebnisse zu erlassen.
 
-SR 161.1
-Geändert am 28. April 1996 (lf. Nr. 588)
-Abs. 1 lit. b geändert am 28. April 1996 (lf. Nr. 588)
+<sup>2</sup> Diese Vorschriften bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
 
-861
-Art. 17
+<sup>3</sup> Vorbehalten bleibt Art. 84 des Bundesgesetzes.
 
-Politische Rechte
+###### Art. 13 \* Briefliche Stimmabgabe a) Grundsatz
 
-131.12
+<sup>1</sup> Jeder Stimmberechtigte kann seine Stimme statt persönlich an der Urne auch brieflich abgeben. Die briefliche Stimmabgabe ist ab Erhalt des Abstimmungsmaterials (Art. 32) zulässig.
 
-Stimmabgabe Invalider
+###### Art. 14 b) Verfahren
 
-1
+<sup>1</sup> Wer brieflich stimmen will, verschliesst die Stimmzettel im Stimmkuvert.
 
-Invalide oder andere Personen, die zur persönlichen und zur brieflichen
-Stimmabgabe dauernd unfähig sind, können ihr Stimmrecht mit Hilfe des Gemeindeschreibers ausüben. Sie setzen sich zu diesem Zweck spätestens bis
-zum drittletzten Tag vor dem Abstimmungssonntag mit der Gemeindekanzlei
-ihrer Aufenthaltsgemeinde in Verbindung.
-2
-Der Gemeindeschreiber ist dem Invaliden bei der Stimmabgabe, nötigenfalls auch beim Ausfüllen der Stimmzettel, behilflich. Er hat jegliche Beeinflussung des Invaliden zu unterlassen und ist zur völligen Verschwiegenheit
-über seine Wahrnehmungen verpflichtet.
-Art. 18
+<sup>2</sup> Stimmkuvert und Stimmausweis werden in ein Zustellkuvert gelegt.
 
-Stellvertretung
+<sup>3</sup> Das Zustellkuvert wird mit dem Vermerk «Briefliche Stimmabgabe» versehen und an die Gemeindekanzlei des politischen Wohnsitzes adressiert. Es kann frankiert der Post übergeben oder in den Briefkasten der Gemeindekanzlei eingeworfen werden.
 
-1
+###### Art. 15 c) Prüfung und Aufbewahrung des Stimmaterials
 
-Jeder Stimmberechtigte darf sich durch eine am gleichen politischen Wohnsitz stimmberechtigte Person bei der Stimmabgabe vertreten lassen.
-2
-Der Vertreter weist sich an der Urne durch den Stimmausweis des Vertretenen und durch seinen eigenen aus.
-3
-Niemand darf mehr als eine Stellvertretung übernehmen.
-Art. 19
+<sup>1</sup> Die briefliche Stimmabgabe ist gültig, wenn
 
-Propaganda
+- a) sich im Zustellkuvert der Stimmausweis und das Stimmkuvert befinden,
+- b) \* die Stimme vor Urnenschluss auf der Gemeindekanzlei eingetroffen ist.
 
-Propaganda und andere Aktionen in und vor den Abstimmungsräumen, durch
-welche der Urnengang gestört wird, sind verboten.
+<sup>2</sup> Die brieflich abgegebenen Stimmen sind in einer verschlossenen Urne aufzubewahren. Sie werden zu Beginn der Auszählung mit dem Inhalt der übrigen Urnen vermischt.
 
-II. Eidgenössische Abstimmungen und Nationalratswahlen
-1. Allgemeine Bestimmungen
-Art. 20
+<sup>3</sup> Die Stimmausweise der brieflich Stimmenden sind bis zum Ablauf der Beschwerdefrist gesondert aufzubewahren.
 
-Kantonales Wahlbüro
+###### Art. 16 Vorzeitige Stimmabgabe
 
-1
+<sup>1</sup> Jedermann ist berechtigt, seine Stimme an den vier dem Abstimmungssonntag vorangehenden Tagen abzugeben.
 
-Der Regierungsrat wählt ein kantonales Wahlbüro, dem zwei Mitglieder des
-Regierungsrates sowie der Ratschreiber angehören.
-2
-Das Wahlbüro beaufsichtigt die Durchführung der eidgenössischen Abstimmungen und der Nationalratswahlen und trifft die von Bundesrechts
-wegen erforderlichen Massnahmen.
-Art. 21
+<sup>2</sup> In jeder Gemeinde ist zu diesem Zweck mindestens eine Urne aufzustellen.
 
-Übermittlung der Resultate
+###### Art. 17 Stimmabgabe Invalider
 
-1
+<sup>1</sup> Invalide oder andere Personen, die zur persönlichen und zur brieflichen Stimmabgabe dauernd unfähig sind, können ihr Stimmrecht mit Hilfe des Gemeindeschreibers ausüben. Sie setzen sich zu diesem Zweck spätestens bis zum drittletzten Tag vor dem Abstimmungssonntag mit der Gemeindekanzlei ihrer Aufenthaltsgemeinde in Verbindung.
 
-Die Resultate der eidgenössischen Abstimmungen sowie der Nationalratswahlen sind so rasch wie möglich der Kantonskanzlei zu melden.
-5
+<sup>2</sup> Der Gemeindeschreiber ist dem Invaliden bei der Stimmabgabe, nötigenfalls auch beim Ausfüllen der Stimmzettel, behilflich. Er hat jegliche Beeinflussung des Invaliden zu unterlassen und ist zur völligen Verschwiegenheit über seine Wahrnehmungen verpflichtet.
 
-131.12
+###### Art. 18 Stellvertretung
 
-Politische Rechte
+<sup>1</sup> Jeder Stimmberechtigte darf sich durch eine am gleichen politischen Wohnsitz stimmberechtigte Person bei der Stimmabgabe vertreten lassen.
 
-861
+<sup>2</sup> Der Vertreter weist sich an der Urne durch den Stimmausweis des Vertretenen und durch seinen eigenen aus.
 
-2
-Die Gemeinden erstatten ihre Meldungen aufgrund des Kreisschreibens,
-das ihnen vor jeder Abstimmung durch die Kantonskanzlei zugestellt wird.
-3
-Die Protokolle mit den vollständigen Resultaten sind unverzüglich an die
-Kantonskanzlei zu senden. Die Stimmzettel sind zu versiegeln und mit besonderer Post ebenfalls der Kantonskanzlei zuzustellen.
+<sup>3</sup> Niemand darf mehr als eine Stellvertretung übernehmen.
 
-Art. 22
+###### Art. 19 Propaganda
 
-Kantonskanzlei
+<sup>1</sup> Propaganda und andere Aktionen in und vor den Abstimmungsräumen, durch welche der Urnengang gestört wird, sind verboten.
 
-Die Kantonskanzlei ist verantwortlich für die Zusammenstellung der Ergebnisse aus den Gemeinden, für die Mitteilung des Gesamtresultates an die
-Bundeskanzlei, die Veröffentlichung im Amtsblatt und in den Medien sowie
-die Benachrichtigung der Gewählten.
-Art. 23
+# (2.) 2. Abschnitt: Eidgenössische Abstimmungen und Nationalratswahlen
 
-Ungültige Stimm- und Wahlzettel
+## (2.1.) I. Allgemeine Bestimmungen
 
-1
+###### Art. 20 Kantonales Wahlbüro
 
-Die Ungültigkeit von Stimm- und Wahlzetteln bei eidgenössischen Abstimmungen und bei den Nationalratswahlen bestimmt sich nach Bundesrecht1).
-2
-Zusätzlich anwendbar sind die Ungültigkeitsgründe gemäss Art. 35 Abs. 1
-lit. d sowie Art. 35 Abs. 2 dieses Gesetzes.
-2. Nationalratswahlen
-Art. 242)
+<sup>1</sup> Der Regierungsrat wählt ein kantonales Wahlbüro, dem zwei Mitglieder des Regierungsrates sowie der Ratschreiber angehören.
 
-Grundsatz
+<sup>2</sup> Das Wahlbüro beaufsichtigt die Durchführung der eidgenössischen Abstimmungen und der Nationalratswahlen und trifft die von Bundesrechts wegen erforderlichen Massnahmen.
 
-Für die Nationalratswahl gelten die Bestimmungen des Bundesgesetzes3). Ergänzend finden die Vorschriften dieses Gesetzes über die eidgenössischen
-Abstimmungen und Nationalratswahlen (Art. 20–23) sowie sinngemäss die
-Vorschriften über die kantonalen Wahlen (Art. 29–30) und die Wahlen in den
-Gemeinden (Art. 32 ff.) Anwendung.
-Art. 254)
-Art. 26
+###### Art. 21 Übermittlung der Resultate
 
-Zustellung der Wahlzettel5)
+<sup>1</sup> Die Resultate der eidgenössischen Abstimmungen sowie der Nationalratswahlen sind so rasch wie möglich der Kantonskanzlei zu melden.
 
-1
-Die Kantonskanzlei sorgt für die rechtzeitige Zustellung der Wahlzettel und
-der von der Bundeskanzlei abgegebenen Wahlanleitung an die Gemeinden.
-1)
+<sup>2</sup> Die Gemeinden erstatten ihre Meldungen aufgrund des Kreisschreibens, das ihnen vor jeder Abstimmung durch die Kantonskanzlei zugestellt wird.
 
-Art. 12 und 49 BG über die polit. Rechte (SR 161.1) (Geändert am 12. Mai 2003; lf. Nr.
-841)
-2)
-Geändert am 12. Mai 2003 (lf. Nr. 841)
-3)
-Art. 16ff., Art. 47ff. BG über die politischen Rechte (SR 161.1)
-4)
-Aufgehoben am 12. Mai 2003 (lf. Nr. 841)
-5)
-Vgl. Art. 48 BG über die politischen Rechte (SR 161.1) (Geändert am 12. Mai 2003; lf.
-Nr. 841)
+<sup>3</sup> Die Protokolle mit den vollständigen Resultaten sind unverzüglich an die Kantonskanzlei zu senden. Die Stimmzettel sind zu versiegeln und mit besonderer Post ebenfalls der Kantonskanzlei zuzustellen.
 
-6
+###### Art. 22 Kantonskanzlei
 
-861
+<sup>1</sup> Die Kantonskanzlei ist verantwortlich für die Zusammenstellung der Ergebnisse aus den Gemeinden, für die Mitteilung des Gesamtresultates an die Bundeskanzlei, die Veröffentlichung im Amtsblatt und in den Medien sowie die Benachrichtigung der Gewählten.
 
-Politische Rechte
+###### Art. 23 Ungültige Stimm- und Wahlzettel
 
-131.12
+<sup>1</sup> Die Ungültigkeit von Stimm- und Wahlzetteln bei eidgenössischen Abstimmungen und bei den Nationalratswahlen bestimmt sich nach Bundesrecht[^4]. \*
 
-2
-Die Gemeinden sind dafür verantwortlich, dass das Wahlmaterial und die
-Wahlanleitung spätestens zehn Tage vor dem Wahlsonntag im Besitz der
-Stimmberechtigten sind.
+<sup>2</sup> Zusätzlich anwendbar sind die Ungültigkeitsgründe gemäss Art. 35 Abs. 1 lit. d sowie Art. 35 Abs. 2 dieses Gesetzes.
 
-Art. 271)
+## (2.2.) II. Nationalratswahlen
 
-III.1)
-Art. 281)
+###### Art. 24 \* Grundsatz
 
-IV. Kantonale Wahlen und Abstimmungen2)
-Art. 292)
+<sup>1</sup> Für die Nationalratswahl gelten die Bestimmungen des Bundesgesetzes[^5]. Ergänzend finden die Vorschriften dieses Gesetzes über die eidgenössischen Abstimmungen und Nationalratswahlen (Art. 20–23) sowie sinngemäss die Vorschriften über die kantonalen Wahlen (Art. 29–30) und die Wahlen in den Gemeinden (Art. 32 ff.) Anwendung.
 
-Grundsatz
+###### Art. 25 \* …
 
-1
+###### Art. 26 \* Zustellung der Wahlzettel[^6]
 
-Kantonale Wahlen und Abstimmungen werden in den Gemeinden an der
-Urne durchgeführt.
-2
-Sinngemäss gelten die Vorschriften dieses Gesetzes über die Wahlen und
-Abstimmungen in den Gemeinden (Art. 31–48) sowie über das kantonale
-Wahlbüro (Art. 20).
-Art. 302)
+<sup>1</sup> Die Kantonskanzlei sorgt für die rechtzeitige Zustellung der Wahlzettel und der von der Bundeskanzlei abgegebenen Wahlanleitung an die Gemeinden.
 
-Besondere Bestimmungen
+<sup>2</sup> Die Gemeinden sind dafür verantwortlich, dass das Wahlmaterial und die Wahlanleitung spätestens zehn Tage vor dem Wahlsonntag im Besitz der Stimmberechtigten sind.
 
-1
+###### Art. 27 \* …
 
-Der Kanton stellt den Gemeinden das Wahl- und Abstimmungsmaterial zur
-Verfügung.
-2
-Die Gemeinden übermitteln die Wahl- und Abstimmungsergebnisse so
-rasch wie möglich der Kantonskanzlei; diese sorgt für die Zusammenstellung
-der Gesamtresultate, für die Veröffentlichung im Amtsblatt und für die Benachrichtigung der Gewählten.
-3
-Die Gemeinden erstatten ihre Mitteilung aufgrund des Kreisschreibens, das
-ihnen vor jeder Abstimmung oder Wahl durch die Kantonskanzlei zugestellt
-wird.
+# (3.) … \*
 
-1)
+###### Art. 28 \* …
 
-2)
+# (4.) 4. Abschnitt: Kantonale Wahlen und Abstimmungen \*
 
-Aufgehoben am 12. Mai 2003 (lf. Nr. 841)
-Geändert am 28. September 1997 (lf. Nr. 657)
+###### Art. 29 \* Grundsatz
 
-7
+<sup>1</sup> Kantonale Wahlen und Abstimmungen werden in den Gemeinden an der Urne durchgeführt.
 
-131.12
-Art. 30 bis 1)
+<sup>2</sup> Sinngemäss gelten die Vorschriften dieses Gesetzes über die Wahlen und Abstimmungen in den Gemeinden (Art. 31–48) sowie über das kantonale Wahlbüro (Art. 20).
 
-Politische Rechte
+###### Art. 30 \* Besondere Bestimmungen
 
-861
+<sup>1</sup> Der Kanton stellt den Gemeinden das Wahl- und Abstimmungsmaterial zur Verfügung.
 
-Wahltermin
+<sup>2</sup> Die Gemeinden übermitteln die Wahl- und Abstimmungsergebnisse so rasch wie möglich der Kantonskanzlei; diese sorgt für die Zusammenstellung der Gesamtresultate, für die Veröffentlichung im Amtsblatt und für die Benachrichtigung der Gewählten.
 
-1
+<sup>3</sup> Die Gemeinden erstatten ihre Mitteilung aufgrund des Kreisschreibens, das ihnen vor jeder Abstimmung oder Wahl durch die Kantonskanzlei zugestellt wird.
 
-Die Wahlen für den Regierungsrat, das Landammannamt sowie das Obergericht und das Verwaltungsgericht finden gleichzeitig statt. Der Regierungsrat legt den Wahltermin fest.
-2
-Die Wahlen in den Ständerat und in den Nationalrat finden zur gleichen Zeit
-statt.
+###### Art. 30<sup>bis</sup> \* Wahltermin
 
-V. Wahlen und Abstimmungen in den Gemeinden
-Art. 312)
+<sup>1</sup> Die Wahlen für den Regierungsrat und das Landammannamt sowie für das Obergericht finden gleichzeitig statt. Der Regierungsrat legt den Wahltermin fest. \*
 
-Verfahren
+<sup>2</sup> Die Wahlen in den Ständerat und in den Nationalrat finden zur gleichen Zeit statt. \*
 
-1
+# (5.) 5. Abschnitt: Wahlen und Abstimmungen in den Gemeinden
 
-Die Gemeinden können die Wahlen und Abstimmungen an der Urne oder in
-der Gemeindeversammlung durchführen.
-2
-Für die Gemeindeversammlung sind die Vorschriften dieses Gesetzes sinngemäss anwendbar.
-Art. 322)
+###### Art. 31 Verfahren
 
-Zustellung des Abstimmungsmaterials
+<sup>1</sup> Die Gemeinden können die Wahlen und Abstimmungen an der Urne oder in der Gemeindeversammlung durchführen. \*
 
-1
+<sup>2</sup> Für die Gemeindeversammlung sind die Vorschriften dieses Gesetzes sinngemäss anwendbar.
 
-Das amtliche Abstimmungsmaterial (Abstimmungsvorlage mit Erläuterungen, Stimmzettel und Stimmausweis sowie Stimmkuvert) ist den Stimmberechtigten mit Ausnahme dringender Fälle mindestens drei Wochen vor dem
-Abstimmungssonntag zuzustellen. Findet ein zweiter Wahlgang statt, kann
-die Zustellfrist wenn nötig bis auf 10 Tage verkürzt werden.
-2
-Das Abstimmungsmaterial ist allen Stimmberechtigten zuzustellen. Die Gemeinderäte können beschliessen, dass das Budget und die Jahresrechnung
-nur an jede Haushaltung versandt werden. Sie haben aber dafür zu sorgen,
-dass Interessenten diese Unterlagen auf der Gemeindekanzlei abholen können.
-Art. 33
+###### Art. 32 Zustellung des Abstimmungsmaterials
 
-Stimm- und Wahlzettel
+<sup>1</sup> Das amtliche Abstimmungsmaterial (Abstimmungsvorlage mit Erläuterungen, Stimmzettel und Stimmausweis sowie Stimmkuvert) ist den Stimmberechtigten mit Ausnahme dringender Fälle mindestens drei Wochen vor dem Abstimmungssonntag zuzustellen. Findet ein zweiter Wahlgang statt, kann die Zustellfrist wenn nötig bis auf 10 Tage verkürzt werden. \*
 
-1
+<sup>2</sup> Das Abstimmungsmaterial ist allen Stimmberechtigten zuzustellen. Die Gemeinderäte können beschliessen, dass das Budget und die Jahresrechnung nur an jede Haushaltung versandt werden. Sie haben aber dafür zu sorgen, dass Interessenten diese Unterlagen auf der Gemeindekanzlei abholen können.
 
-Bei allen Wahlen und Abstimmungen werden den Stimmberechtigten amtliche, nicht ausgefüllte Stimm- und Wahlzettel zur Verfügung gestellt.
-2
-Die Verwendung nicht amtlicher Stimm- und Wahlzettel ist gestattet. Diese
-sind jedoch nur gültig, wenn sie hinsichtlich Farbe und Format mit den amtlichen übereinstimmen und im amtlich zugestellten Kuvert eingelegt werden.
-1)
+###### Art. 33 Stimm- und Wahlzettel
 
-2)
+<sup>1</sup> Bei allen Wahlen und Abstimmungen werden den Stimmberechtigten amtliche, nicht ausgefüllte Stimm- und Wahlzettel zur Verfügung gestellt.
 
-8
+<sup>2</sup> Die Verwendung nicht amtlicher Stimm- und Wahlzettel ist gestattet. Diese sind jedoch nur gültig, wenn sie hinsichtlich Farbe und Format mit den amtlichen übereinstimmen und im amtlich zugestellten Kuvert eingelegt werden.
 
-Eingefügt am 27. September 1998 (lf. Nr. 696) und Abs. 2 geändert am 12. Mai 2003
-(lf. Nr. 841)
-Abs. 1 geändert am 28. April 1996 (lf. Nr. 588)
+###### Art. 34 Versand nicht amtlicher Wahlzettel
 
-861
-Art. 34
+<sup>1</sup> Nicht amtliche Wahlzettel, z.B. von Parteien oder anderen Organisationen, werden durch die Gemeindekanzleien allen Wahlberechtigten zugestellt, sofern sie so rechtzeitig und in genügender Anzahl eingereicht werden, dass sie zusammen mit dem amtlichen Abstimmungsmaterial versandt werden können.
 
-Politische Rechte
+###### Art. 35 Ungültige Stimm- und Wahlzettel
 
-131.12
+<sup>1</sup> Stimm- und Wahlzettel sind ungültig, wenn
 
-Versand nicht amtlicher Wahlzettel
+- a) sie den Willen des Stimmenden nicht eindeutig erkennen lassen,
+- b) sie ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten,
+- c) sie anders als handschriftlich ausgefüllt oder (bei gedruckten Zetteln) anders als handschriftlich abgeändert sind,
+- d) sie nicht im amtlichen Kuvert eingelegt werden,
+- e) sie hinsichtlich Farbe und Format nicht mit den amtlichen übereinstimmen.
 
-Nicht amtliche Wahlzettel, z.B. von Parteien oder anderen Organisationen,
-werden durch die Gemeindekanzleien allen Wahlberechtigten zugestellt, sofern sie so rechtzeitig und in genügender Anzahl eingereicht werden, dass
-sie zusammen mit dem amtlichen Abstimmungsmaterial versandt werden
-können.
-Art. 35 1)
+<sup>2</sup> Die briefliche Stimmabgabe ist ausserdem ungültig, wenn
 
-Ungültige Stimm- und Wahlzettel
+- a) \* …
+- b) die Unterlagen gemäss Art. 14 Abs. 2 nicht vollständig eingereicht werden,
+- c) die Stimme nach Urnenschluss auf der Gemeindekanzlei eintrifft.
 
-1
+<sup>3</sup> Ungültig sind ferner Wahlzettel, die nur Namen von nicht wählbaren Kandidaten enthalten, sowie Wahlzettel, die Namen verschiedener Personen enthalten, obwohl nur ein Kandidat zu wählen ist.
 
-Stimm- und Wahlzettel sind ungültig, wenn
-a) sie den Willen des Stimmenden nicht eindeutig erkennen lassen,
-b) sie ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen
-enthalten,
-c) sie anders als handschriftlich ausgefüllt oder (bei gedruckten Zetteln) anders als handschriftlich abgeändert sind,
-d) sie nicht im amtlichen Kuvert eingelegt werden,
-e) sie hinsichtlich Farbe und Format nicht mit den amtlichen übereinstimmen.
-2
-Die briefliche Stimmabgabe ist ausserdem ungültig, wenn
-a) …
-b) die Unterlagen gemäss Art.14 Abs. 2 nicht vollständig eingereicht werden,
-c) die Stimme nach Urnenschluss auf der Gemeindekanzlei eintrifft.
-3
-Ungültig sind ferner Wahlzettel, die nur Namen von nicht wählbaren Kandidaten enthalten, sowie Wahlzettel, die Namen verschiedener Personen enthalten, obwohl nur ein Kandidat zu wählen ist.
-Art. 36
+###### Art. 36 Ermittlung der Abstimmungsergebnisse
 
-Ermittlung der Abstimmungsergebnisse
+<sup>1</sup> Für die Ermittlung der Wahl- und Abstimmungsergebnisse fallen die leeren und ungültigen Stimmzettel ausser Betracht.
 
-Für die Ermittlung der Wahl- und Abstimmungsergebnisse fallen die leeren
-und ungültigen Stimmzettel ausser Betracht.
-Art. 37
+###### Art. 37 ProtokolI
 
-ProtokolI
+<sup>1</sup> Über das Ergebnis jeder Wahl und Abstimmung erstellt das Zählbüro ein Protokoll, das die Zahl der Stimmberechtigten, der Stimmenden, der leeren, ungültigen und gültigen Stimmzettel sowie die Ja- und Nein-Stimmen (bei Initiativen mit Gegenvorschlag auch die Zahl der Stimmen ohne Antwort) bzw. bei Wahlen die Namen der Vorgeschlagenen mit den auf sie entfallenden Stimmenzahlen angibt. Ausserdem sind die genauen Urnenöffnungszeiten zu vermerken.
 
-1
+<sup>2</sup> Das Protokoll ist vom Präsidenten und vom Aktuar des Zählbüros zu unterzeichnen und unverzüglich der Kantonskanzlei zuzustellen. Die Stimmzettel sind – gültige sowie ungültige und leere je für sich – zu versiegeln und mit besonderer Post ebenfalls an die Kantonskanzlei zu senden, die sie bis zum Ablauf der Beschwerdefrist bzw. bis zur rechtskräftigen Erledigung einer Beschwerde aufbewahrt.
 
-Über das Ergebnis jeder Wahl und Abstimmung erstellt das Zählbüro ein
-Protokoll, das die Zahl der Stimmberechtigten, der Stimmenden, der leeren,
-ungültigen und gültigen Stimmzettel sowie die Ja- und Nein-Stimmen (bei
-Initiativen mit Gegenvorschlag auch die Zahl der Stimmen ohne Antwort) bzw.
-bei Wahlen die Namen der Vorgeschlagenen mit den auf sie entfallenden
-Stimmenzahlen angibt. Ausserdem sind die genauen Urnenöffnungszeiten zu
-vermerken.
-1)
+<sup>3</sup> Die Protokollformulare werden den Gemeinden durch die Kantonskanzlei abgegeben.
 
-Abs. 2 lit. a aufgehoben am 28. April 1996 (lf. Nr. 588)
+###### Art. 38 Veröffentlichung der Ergebnisse
 
-9
+<sup>1</sup> Die Ergebnisse der Wahlen und Abstimmungen sind so rasch wie möglich durch Anschlag zu veröffentlichen.
 
-131.12
+<sup>2</sup> Diese Publikation muss einen Hinweis auf die Beschwerdefrist und die Beschwerdeinstanz (Art. 62) enthalten.
 
-Politische Rechte
+###### Art. 39 \* Besondere Bestimmungen über die Wahlen a) erforderliches Mehr
 
-861
+<sup>1</sup> Gewählt ist, wer das absolute Mehr der gültigen Stimmen erreicht. Dabei wird die Gesamtzahl der gültigen Kandidatenstimmen durch die Zahl der zu wählenden Behördenmitglieder geteilt und das Ergebnis halbiert; die nächsthöhere ganze Zahl bildet das absolute Mehr. Haben mehr Kandidaten oder Kandidatinnen, als Behördenmitglieder zu wählen sind, das absolute Mehr erreicht, so ist gewählt, wer die meisten Stimmen erhalten hat. Wird das absolute Mehr nicht erreicht, so findet ein zweiter Wahlgang statt, bei welchem das relative Mehr entscheidet; neue Wahlvorschläge sind zulässig. Bei Stimmengleichheit ist ein weiterer Wahlgang durchzuführen.
 
-2
-Das Protokoll ist vom Präsidenten und vom Aktuar des Zählbüros zu unterzeichnen und unverzüglich der Kantonskanzlei zuzustellen. Die Stimmzettel
-sind – gültige sowie ungültige und leere je für sich – zu versiegeln und mit besonderer Post ebenfalls an die Kantonskanzlei zu senden, die sie bis zum
-Ablauf der Beschwerdefrist bzw. bis zur rechtskräftigen Erledigung einer Beschwerde aufbewahrt.
-3
-Die Protokollformulare werden den Gemeinden durch die Kantonskanzlei
-abgegeben.
+<sup>2</sup> Wer am zweiten Wahlgang teilnehmen will, hat dies bis spätestens am Mittwoch nach dem ersten Wahlgang der Gemeindekanzlei mitzuteilen.
 
-Art. 38
+<sup>3</sup> Stehen im zweiten Wahlgang gleich viele Kandidaten oder Kandidatinnen zur Wahl, wie Behördenmitglieder zu wählen sind, so gelten die zur Wahl stehenden Personen ohne Wahlakt als gewählt.
 
-Veröffentlichung der Ergebnisse
+###### Art. 40 b) Bereinigung der Wahlzettel
 
-1
+<sup>1</sup> Enthält ein Wahlzettel mehr Namen als Sitze zu vergeben sind, so werden die letzten Namen gestrichen, sofern der Wahlzettel nicht im Sinne von Art. 35 Abs. 3 ungültig ist.
 
-Die Ergebnisse der Wahlen und Abstimmungen sind so rasch wie möglich
-durch Anschlag zu veröffentlichen.
-2
-Diese Publikation muss einen Hinweis auf die Beschwerdefrist und die Beschwerdeinstanz (Art. 62) enthalten.
-Art. 391)
+<sup>2</sup> Steht der Name eines Kandidaten mehr als einmal auf einem Wahlzettel, so werden die Wiederholungen gestrichen.
 
-Besondere Bestimmungen über die Wahlen
-a) erforderliches Mehr
+###### Art. 41 c) Wahltermin
 
-1
-Gewählt ist, wer das absolute Mehr der gültigen Stimmen erreicht. Dabei
-wird die Gesamtzahl der gültigen Kandidatenstimmen durch die Zahl der zu
-wählenden Behördenmitglieder geteilt und das Ergebnis halbiert; die nächsthöhere ganze Zahl bildet das absolute Mehr. Haben mehr Kandidaten oder
-Kandidatinnen, als Behördenmitglieder zu wählen sind, das absolute Mehr
-erreicht, so ist gewählt, wer die meisten Stimmen erhalten hat. Wird das
-absolute Mehr nicht erreicht, so findet ein zweiter Wahlgang statt, bei welchem das relative Mehr entscheidet; neue Wahlvorschläge sind zulässig. Bei
-Stimmengleichheit ist ein weiterer Wahlgang durchzuführen.
-2
-Wer am zweiten Wahlgang teilnehmen will, hat dies bis spätestens am Mittwoch nach dem ersten Wahlgang der Gemeindekanzlei mitzuteilen.
-3
-Stehen im zweiten Wahlgang gleich viele Kandidaten oder Kandidatinnen
-zur Wahl, wie Behördenmitglieder zu wählen sind, so gelten die zur Wahl stehenden Personen ohne Wahlakt als gewählt.
+<sup>1</sup> … \*
 
-Art. 40
+<sup>2</sup> Tritt im Verlauf des Amtsjahres eine Vakanz ein, so entscheidet der Gemeinderat, ob eine vorzeitige Ergänzungswahl durchzuführen ist.
 
-b) Bereinigung der Wahlzettel
+###### Art. 41<sup>bis</sup> \* c<sup>bis</sup>) Amtsantritt
 
-1
+<sup>1</sup> Neugewählte Mitglieder kantonaler Behörden treten ihr Amt wie folgt an:
 
-Enthält ein Wahlzettel mehr Namen als Sitze zu vergeben sind, so werden
-die letzten Namen gestrichen, sofern der Wahlzettel nicht im Sinne von Art. 35
-Abs. 3 ungültig ist.
+- a) \* Mitglieder des Regierungsrates und des Obergerichtes am 1. Juni;
+- b) Vertretung im Ständerat: Auf den Termin, an welchem das bisherige Mitglied aus dem Rat ausscheidet.
 
-1)
+###### Art. 42 d) Ämterkonkurrenz
 
-Geändert am 27. September 1998 (lf. Nr. 696)
+<sup>1</sup> Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, so hat er sich innert drei Tagen für das eine oder das andere Amt zu entscheiden.
 
-10
+<sup>2</sup> Werden verwandte Personen in eine Behörde gewählt, der sie nicht gleichzeitig angehören dürfen (Art. 63 KV), so ist die Wahl für jene gültig, die bereits im Amte war. Bei gleichzeitiger Neuwahl gilt als gewählt, wer mehr Stimmen erzielt hat. Bei Stimmengleichheit entscheidet das Los. \*
 
-861
+###### Art. 42<sup>bis</sup> \* e) Wahlablehnung; Rücktritt
 
-Politische Rechte
+<sup>1</sup> Wer für ein Amt vorgeschlagen wird, eine Wahl aber nicht annehmen will, hat die Wahlablehnung vor Ende der Wahl bekanntzugeben; andernfalls ist das Amt mindestens während einer Amtsdauer zu versehen.
 
-131.12
+<sup>2</sup> Der Rücktritt aus kantonalen Behörden ist spätestens bis Ende November, der Rücktritt aus dem Kantonsrat und aus kommunalen Behörden ist spätestens bis Ende Januar schriftlich zu erklären.
 
-2
-Steht der Name eines Kandidaten mehr als einmal auf einem Wahlzettel, so
-werden die Wiederholungen gestrichen.
+<sup>3</sup> Zurücktretende bleiben bis zum Amtsantritt der Neugewählten im Amt.
 
-Art. 411)
+###### Art. 43 \* …
 
-c) Wahltermin
+###### Art. 44 Wahlbericht; Vereidigung
 
-1
+<sup>1</sup> Der Regierungsrat erstattet dem Kantonsrat alljährlich Bericht über die Wahlen in den Gemeinden. Der Kantonsrat anerkennt die Wahlen, wenn keine gesetzlichen Hindernisse bestehen.
 
-…
-Tritt im Verlauf des Amtsjahres eine Vakanz ein, so entscheidet der Gemeinderat, ob eine vorzeitige Ergänzungswahl durchzuführen ist.
-2
+<sup>2</sup> Der Regierungsrat bestimmt den Kreis der eidpflichtigen Behördemitglieder und Beamten der Gemeinden.
 
-Art. 41bis 2)
+###### Art. 45 \* Proporz
 
-c bis ) Amtsantritt
+<sup>1</sup> Gemeinden, die im Sinne von Art. 102 Abs. 3 der Kantonsverfassung ein Gemeindeparlament eingeführt haben und für dessen Wahl das Verhältniswahlverfahren (Proporz) vorsehen, erlassen die erforderlichen Wahlbestimmungen selbst. Das gleiche gilt für die Gemeinden, die für die Kantonsratswahl das Verhältnisverfahren vorsehen (Art. 71 Abs. 4 KV).
 
-Neugewählte Mitglieder kantonaler Behörden treten ihr Amt wie folgt an:
-a) Mitglieder des Regierungsrates, des Obergerichts und des Verwaltungsgerichts am 1. Juni,
-b) Vertretung im Ständerat: Auf den Termin, an welchem das bisherige Mitglied aus dem Rat ausscheidet.
-Art. 423)
+<sup>2</sup> Gemeinden mit einem Gemeindeparlament bestimmen den Wahltermin selbst.
 
-d) Ämterkonkurrenz
+###### Art. 46 \* Verteilung der Kantonsratssitze auf die Gemeinden
 
-1
+<sup>1</sup> Die 65 Kantonsratssitze werden wie folgt auf die Gemeinden verteilt:
 
-Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, so hat er sich innert drei Tagen für das eine oder das andere Amt
-zu entscheiden.
-2
-Werden verwandte Personen in eine Behörde gewählt, der sie nicht gleichzeitig angehören dürfen (Art. 63 KV), so ist die Wahl für jene gültig, die bereits
-im Amte war. Bei gleichzeitiger Neuwahl gilt als gewählt, wer mehr Stimmen
-erzielt hat. Bei Stimmengleichheit entscheidet das Los.
-Art. 42 bis 4)
-e) Wahlablehnung; Rücktritt
-1
-Wer für ein Amt vorgeschlagen wird, eine Wahl aber nicht annehmen will,
-hat die Wahlablehnung vor Ende der Wahl bekanntzugeben; andernfalls ist
-das Amt mindestens während einer Amtsdauer zu versehen.
-2
-Der Rücktritt aus kantonalen Behörden ist spätestens bis Ende November,
-der Rücktritt aus dem Kantonsrat und aus kommunalen Behörden ist spätestens bis Ende Januar schriftlich zu erklären.
-3
-Zurücktretende bleiben bis zum Amtsantritt der Neugewählten im Amt.
+- 1. Jede Gemeinde erhält vorab einen Sitz.
+- 2. Die restlichen 45 Sitze werden wie folgt verteilt:
+  -  Die Zahl der Kantonseinwohner wird durch 45 geteilt (= Verhältniszahl). Anschliessend wird die Einwohnerzahl jeder Gemeinde durch die Verhältniszahl geteilt. Jeder Gemeinde werden soviele zusätzliche Sitze zugewiesen, als die Verhältniszahl in ihrer Einwohnerzahl enthalten ist.
+  -  Die verbleibenden Sitze werden der Reihe nach auf jene Gemeinden verteilt, die nach der Teilung ihrer Einwohnerzahl durch die Verhältniszahl die grössten Restzahlen aufweisen.
 
-Abs. 1 aufgehoben am 7. Juni 1998 (lf. Nr. 673)
-Eingefügt am 28. September 1997 (lf. Nr. 657)
-3)
-Abs. 2 geändert am 28. April 1996 (lf. Nr. 588)
-4)
-Eingefügt am 28. April 1996 (lf. Nr. 588); geändert am 28. September 1997 (lf. Nr. 657)
-und am 27. September 1998 (lf. Nr. 696)
-1)
-2)
+<sup>2</sup> Für die Verteilung der Kantonsratssitze auf die Gemeinden ist das amtlich veröffentlichte Ergebnis der letzten eidgenössischen Zählung der Wohnbevölkerung massgebend.
 
-11
+<sup>3</sup> Der Regierungsrat stellt nach jeder Volkszählung fest, wie viele Sitze den einzelnen Gemeinden zukommen.
 
-131.12
+<sup>4</sup> Die neue Sitzverteilung wird mit der auf die Volkszählung folgenden Gesamterneuerungswahl wirksam.
 
-Politische Rechte
+###### Art. 47 Fakultatives Referendum
 
-861
+<sup>1</sup> Die Gemeinden können das fakultative Referendum einführen. Das Gemeindereglement legt die erforderliche Unterschriftenzahl fest; im Übrigen gelten die Bestimmungen dieses Gesetzes über das fakultative Referendum (Art. 61<sup>bis</sup>–61<sup>novies</sup>) sinngemäss. \*
 
-Art. 43 1)
-Art. 44
+<sup>2–3</sup> … \*
 
-Wahlbericht; Vereidigung
+###### Art. 48 Konsultativabstimmungen
 
-1
+<sup>1</sup> Die Gemeinden sind befugt, zur Abklärung grundsätzlicher Fragen unter der Bevölkerung Konsultativabstimmungen durchzuführen.
 
-Der Regierungsrat erstattet dem Kantonsrat alljährlich Bericht über die
-Wahlen in den Gemeinden. Der Kantonsrat anerkennt die Wahlen, wenn keine gesetzlichen Hindernisse bestehen.
-2
-Der Regierungsrat bestimmt den Kreis der eidpflichtigen Behördemitglieder
-und Beamten der Gemeinden.
-Art. 45 2)
+<sup>2</sup> Den Ergebnissen dieser Abstimmungen kommt keinerlei Rechtswirksamkeit zu. Der Beschwerdeweg ist ausgeschlossen.
 
-Proporz
+<sup>3</sup> Der Regierungsrat kann anordnen, dass eine Konsultativabstimmung über eine bestimmte Frage in allen Gemeinden gleichzeitig durchgeführt wird. Der Kanton stellt in diesen Fällen das Abstimmungsmaterial zur Verfügung.
 
-1
+# (6.) 6. Abschnitt: Volksinitiative
 
-Gemeinden, die im Sinne von Art. 102 Abs. 3 der Kantonsverfassung ein
-Gemeindeparlament eingeführt haben und für dessen Wahl das Verhältniswahlverfahren (Proporz) vorsehen, erlassen die erforderlichen Wahlbestimmungen selbst. Das gleiche gilt für die Gemeinden, die für die Kantonsratswahl das Verhältnisverfahren vorsehen (Art. 71 Abs. 4 KV).
-2
-Gemeinden mit einem Gemeindeparlament bestimmen den Wahltermin
-selbst.
-Art. 46 3)
+###### Art. 49 Gegenstand der Initiative
 
-Verteilung der Kantonsratssitze auf die Gemeinden
+<sup>1</sup> Mit einer Volksinitiative kann verlangt werden
 
-1
+- a) im Kanton:
+  -  die Totalrevision oder eine Teilrevision der Verfassung;
+  -  der Erlass, die Aufhebung oder Änderung von Gesetzen und von Beschlüssen, die der Volksabstimmung unterstehen (Art. 51 Abs. 1 lit. b KV).
+- b) in der Gemeinde: der Erlass, die Änderung oder die Aufhebung von Reglementen oder Beschlüssen, die dem obligatorischen oder fakultativen Referendum unterliegen (Art. 106 Abs. 1 KV).
 
-Die 65 Kantonsratssitze werden wie folgt auf die Gemeinden verteilt:
-1. Jede Gemeinde erhält vorab einen Sitz.
-2. Die restlichen 45 Sitze werden wie folgt verteilt:
-2.1. Die Zahl der Kantonseinwohner wird durch 45 geteilt (= Verhältniszahl).
-Anschliessend wird die Einwohnerzahl jeder Gemeinde durch die Verhältniszahl geteilt. Jeder Gemeinde werden soviele zusätzliche Sitze zugewiesen, als die Verhältniszahl in ihrer Einwohnerzahl enthalten ist.
-2.2. Die verbleibenden Sitze werden der Reihe nach auf jene Gemeinden verteilt, die nach der Teilung ihrer Einwohnerzahl durch die Verhältniszahl
-die grössten Restzahlen aufweisen.
-2
-Für die Verteilung der Kantonsratssitze auf die Gemeinden ist das amtlich
-veröffentlichte Ergebnis der letzten eidgenössischen Zählung der Wohnbevölkerung massgebend.
-3
-Der Regierungsrat stellt nach jeder Volkszählung fest, wie viele Sitze den
-einzelnen Gemeinden zukommen.
-4
-Die neue Sitzverteilung wird mit der auf die Volkszählung folgenden Gesamterneuerungswahl wirksam.
-1)
-2)
+###### Art. 49<sup>bis</sup> \* Unterschriftenzahl
 
-3)
+<sup>1</sup> Eine kantonale Volksinitiative muss von wenigstens 300 Stimmberechtigten unterzeichnet sein (Art. 51 Abs. 2 KV).
 
-Aufgehoben am 28. April 1996 (lf. Nr. 588)
-Geändert am 28. April 1996 (lf. Nr. 588) und am 27. September 1998 (lf. Nr. 696)
-Geändert am 28. April 1996 (lf. Nr. 588)
+<sup>2</sup> Die für kommunale Initiativen erforderliche Unterschriftenzahl wird durch das Gemeindereglement festgelegt.
 
-12
+###### Art. 50 \* Form
 
-861
-Art. 471)
+<sup>1</sup> Volksinitiativen können als allgemeine Anregung oder, sofern sie nicht die Totalrevision der Kantonsverfassung verlangen, als ausgearbeitete Vorlage eingereicht werden (Art. 52 Abs. 1 KV).
 
-Politische Rechte
+<sup>2</sup> Wird mit einer Initiative der Erlass oder die Änderung von Plänen oder Vorschriften verlangt, für die ein Einspracheverfahren vorgeschrieben ist, so ist sie nur als allgemeine Anregung zulässig (Art. 106 Abs. 3 KV).
 
-131.12
+###### Art. 51 Einheit der Materie und der Form
 
-Fakultatives Referendum
+<sup>1</sup> Eine Volksinitiative ist nur gültig, wenn die Einheit der Materie und der Form gewahrt ist.
 
-1
+<sup>2</sup> Die Einheit der Materie ist gewahrt, wenn zwischen den einzelnen Teilen der Initiative ein sachlicher Zusammenhang besteht.
 
-Die Gemeinden können das fakultative Referendum einführen. Das Gemeindereglement legt die erforderliche Unterschriftenzahl fest; im Übrigen
-gelten die Bestimmungen dieses Gesetzes über das fakultative Referendum
-(Art. 61bis – 61nonies) sinngemäss.
-2
-…
-3
-…
-Art. 48
+<sup>3</sup> Die Einheit der Form ist gewahrt, wenn die Initiative ausschliesslich in Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs eingereicht wird.
 
-Konsultativabstimmungen
+###### Art. 52 Unterschriftenlisten
 
-1
+<sup>1</sup> Die Unterschriftenlisten für Initiativen dürfen in Form und Inhalt nicht voneinander abweichen. Sie haben zu enthalten:
 
-Die Gemeinden sind befugt, zur Abklärung grundsätzlicher Fragen unter der
-Bevölkerung Konsultativabstimmungen durchzuführen.
-2
-Den Ergebnissen dieser Abstimmungen kommt keinerlei Rechtswirksamkeit zu. Der Beschwerdeweg ist ausgeschlossen.
-3
-Der Regierungsrat kann anordnen, dass eine Konsultativabstimmung über
-eine bestimmte Frage in allen Gemeinden gleichzeitig durchgeführt wird. Der
-Kanton stellt in diesen Fällen das Abstimmungsmaterial zur Verfügung.
-Vl. Volksinitiative
-Art. 49
+- a) die Gemeinde, in welcher die Unterzeichner politischen Wohnsitz haben;
+- b) den Wortlaut der Initiative;
+- c) die Namen und Adressen von mindestens fünf Urhebern der Initiative (Initiativkomitee) sowie die Rückzugsberechtigten;
+- d) eine vorbehaltlose Rückzugsklausel;
+- e) den Hinweis, dass sich strafbar macht, wer das Ergebnis der Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB).[^7]
 
-Gegenstand der Initiative
+###### Art. 53 Vorprüfung
 
-Mit einer Volksinitiative kann verlangt werden
-a) im Kanton:
-1. die Totalrevision oder eine Teilrevision der Verfassung
-2. der Erlass, die Aufhebung oder Änderung von Gesetzen und von Beschlüssen, die der Volksabstimmung unterstehen (Art. 51 Abs. 1 lit. b
-KV).
-b) in der Gemeinde:
-der Erlass, die Änderung oder die Aufhebung von Reglementen oder Beschlüssen, die dem obligatorischen oder fakultativen Referendum unterliegen (Art. 106 Abs. 1 KV)
-Art. 49 bis 2)
+<sup>1</sup> Sowohl bei kantonalen als auch bei kommunalen Volksinitiativen muss das Initiativkomitee vor Beginn der Unterschriftensammlung durch die Kantonskanzlei prüfen lassen, ob die Unterschriftenlisten den gesetzlichen Erfordernissen entsprechen.
 
-Unterschriftenzahl
+<sup>2</sup> Die Kantonskanzlei teilt dem Initiativkomitee das Ergebnis der Vorprüfung innert Monatsfrist mit.
 
-1
+###### Art. 54 Unterzeichnung der Liste
 
-Eine kantonale Volksinitiative muss von wenigstens 300 Stimmberechtigten
-unterzeichnet sein (Art. 51 Abs. 2 KV).
-2
-Die für kommunale Initiativen erforderliche Unterschriftenzahl wird durch
-das Gemeindereglement festgelegt.
-1)
-2)
+<sup>1</sup> Wer eine Volksinitiative unterzeichnen will, muss auf der Unterschriftenliste handschriftlich eintragen: Namen, Vornamen, Geburtsjahr und Adresse.
 
-Abs. 1 geändert und Abs. 2 und 3 aufgehoben am 12. Mai 2003 (lf. Nr. 841)
-Eingefügt am 28. April 1996 (lf. Nr. 588)
+<sup>2</sup> Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
 
-13
+###### Art. 55 Einreichung; Stimmrechtsbescheinigung
 
-131.12
-Art. 501)
+<sup>1</sup> Die Unterschriftenlisten sind gesamthaft der Gemeindekanzlei – bei kantonalen Initiativen der Kantonskanzlei – einzureichen.
 
-Politische Rechte
+<sup>2</sup> Die Kantonskanzlei lässt die Stimmberechtigung der Unterzeichner durch die Gemeindekanzlei bescheinigen. Die Verweigerung einer Stimmrechtsbescheinigung ist kurz zu begründen.
 
-861
+<sup>3</sup> Die Unterschriftenlisten sind vertraulich zu behandeln.
 
-Form
+###### Art. 56 \* Zustandekommen; Gültigkeit a) im Kanton
 
-1
+<sup>1</sup> Die Kantonskanzlei prüft, ob die Unterschriftenlisten den Formvorschriften entsprechen und ermittelt die Gesamtzahl der gültigen Unterschriften. Der Regierungsrat entscheidet über das Zustandekommen der Initiative (Art. 55 Abs. 1 KV).
 
-Volksinitiativen können als allgemeine Anregung oder, sofern sie nicht die
-Totalrevision der Kantonsverfassung verlangen, als ausgearbeitete Vorlage
-eingereicht werden (Art. 52 Abs. 1 KV).
-2
-Wird mit einer Initiative der Erlass oder die Änderung von Plänen oder Vorschriften verlangt, für die ein Einspracheverfahren vorgeschrieben ist, so ist
-sie nur als allgemeine Anregung zulässig (Art. 106 Abs. 3 KV).
-Art. 51
+<sup>2</sup> Über die Gültigkeit entscheidet der Kantonsrat (Art. 55 Abs. 1 und 2 KV).
 
-Einheit der Materie und der Form
+###### Art. 57 \* b) in den Gemeinden
 
-1
+<sup>1</sup> Bei kommunalen Initiativen obliegt die Prüfung im Sinne von Art. 56 Abs. 1 der Gemeindekanzlei. Über das Zustandekommen entscheidet der Gemeinderat.
 
-Eine Volksinitiative ist nur gültig, wenn die Einheit der Materie und der Form
-gewahrt ist.
-2
-Die Einheit der Materie ist gewahrt, wenn zwischen den einzelnen Teilen der
-Initiative ein sachlicher Zusammenhang besteht.
-3
-Die Einheit der Form ist gewahrt, wenn die Initiative ausschliesslich in Form
-der allgemeinen Anregung oder des ausgearbeiteten Entwurfs eingereicht
-wird.
-Art. 52
+<sup>2</sup> Über die Gültigkeit entscheidet der Gemeinderat; in Gemeinden mit Gemeindeparlament liegt der Entscheid beim Parlament.
 
-Unterschriftenlisten
+###### Art. 58 Rückzug
 
-Die Unterschriftenlisten für Initiativen dürfen in Form und Inhalt nicht voneinander abweichen. Sie haben zu enthalten:
-a) die Gemeinde, in welcher die Unterzeichner politischen Wohnsitz haben;
-b) den Wortlaut der Initiative;
-c) die Namen und Adressen von mindestens fünf Urhebern der Initiative
-(Initiativkomitee) sowie die Rückzugsberechtigten;
-d) eine vorbehaltlose Rückzugsklausel;
-e) den Hinweis, dass sich strafbar macht, wer das Ergebnis der Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB).2)
-Art. 53
+<sup>1</sup> Eine Initiative in Form der allgemeinen Anregung kann zurückgezogen werden, solange die zuständige Behörde ihr nicht von sich aus entsprochen hat.
 
-Vorprüfung
+<sup>2</sup> Bei einem ausgearbeiteten Entwurf ist der Rückzug zulässig
 
-1
+- a) im Kanton: bis am 3. Tag nach der zweiten Lesung im Kantonsrat;
+- b) in der Gemeinde: bis am 5. Tag seit der Veröffentlichung des Datums der Volksabstimmung.
 
-Sowohl bei kantonalen als auch bei kommunalen Volksinitiativen muss das
-Initiativkomitee vor Beginn der Unterschriftensammlung durch die Kantonskanzlei prüfen lassen, ob die Unterschriftenlisten den gesetzlichen Erfordernissen entsprechen.
-2
-Die Kantonskanzlei teilt dem Initiativkomitee das Ergebnis der Vorprüfung
-innert Monatsfrist mit.
-1)
-2)
+<sup>3</sup> Der Rückzug ist gültig, wenn er von der Mehrheit der Rückzugsberechtigten beschlossen wurde; er ist zu veröffentlichen.
 
-Eingefügt am 28. April 1996 (lf. Nr. 588)
-Vgl. auch Art. 282bis StGB (SR 311.0)
+###### Art. 59 \* Abstimmungsempfehlung; Gegenentwurf
 
-14
+<sup>1</sup> Die Initiative kann den Stimmberechtigten mit oder ohne Empfehlung auf Annahme oder Ablehnung oder mit einem Gegenentwurf unterbreitet werden.
 
-861
-Art. 54
+<sup>2</sup> Eine Abstimmung unterbleibt, wenn die zuständige Behörde einer Initiative in Form der allgemeinen Anregung von sich aus entspricht, es sei denn, die Initiative verlange die Totalrevision der Kantonsverfassung.
 
-Politische Rechte
+<sup>3</sup> …
 
-131.12
+###### Art. 60 \* Abstimmung über Initiative und Gegenentwurf
 
-Unterzeichnung der Liste
+<sup>1</sup> Steht einer Initiative ein Gegenentwurf gegenüber, so wird wie folgt abgestimmt:
 
-1
+- 1. Wird der Volksabstimmung ein Gegenentwurf gegenübergestellt, so werden den Stimmberechtigten auf dem gleichen Stimmzettei drei Fragen vorgelegt. Jeder Stimmberechtigte kann erklären,
+  -  ob er die Volksinitiative dem geltenden Recht vorzieht;
+  -  ob er den Gegenentwurf dem geltenden Recht vorzieht;
+  -  welche der beiden Vorlagen in Kraft treten soll, wenn sowohl die Volksinitiative als auch der Gegenentwurf dem geltenden Recht vorgezogen werden sollten.
+- 2. Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
+- 3. Werden beide Vorlagen angenommen, so entscheidet das Ergebnis der dritten Frage.
 
-Wer eine Volksinitiative unterzeichnen will, muss auf der Unterschriftenliste
-handschriftlich eintragen: Namen, Vornamen, Geburtsjahr und Adresse.
-2
-Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
-Art. 55
+###### Art. 61 \* …
 
-Einreichung; Stimmrechtsbescheinigung
+# (6<sup>bis</sup>.) 6. Abschnitt<sup>bis</sup>: Fakultatives Referendum \*
 
-1
+###### Art. 61<sup>bis</sup> \* Grundsatz
 
-Die Unterschriftenlisten sind gesamthaft der Gemeindekanzlei – bei kantonalen Initiativen der Kantonskanzlei – einzureichen.
-2
-Die Kantonskanzlei lässt die Stimmberechtigung der Unterzeichner durch
-die Gemeindekanzlei bescheinigen. Die Verweigerung einer Stimmrechtsbescheinigung ist kurz zu begründen.
-3
-Die Unterschriftenlisten sind vertraulich zu behandeln.
-Art. 56 1)
+<sup>1</sup> Das Referendum kann nach Massgabe der Kantonsverfassung[^8] ergriffen werden.
 
-Zustandekommen; Gültigkeit
-a) im Kanton
+###### Art. 61<sup>ter</sup> \* Publikation
 
-1
-Die Kantonskanzlei prüft, ob die Unterschriftenlisten den Formvorschriften
-entsprechen und ermittelt die Gesamtzahl der gültigen Unterschriften. Der
-Regierungsrat entscheidet über das Zustandekommen der Initiative (Art. 55
-Abs. 1 KV).
-2
-Über die Gültigkeit entscheidet der Kantonsrat (Art. 55 Abs. 1 und 2 KV).
+<sup>1</sup> Die Kantonskanzlei publiziert die Beschlüsse des Kantonsrates, die dem fakultativen Referendum unterliegen, im vollen Wortlaut im Amtsblatt. Die Publikation weist auf das fakultative Referendum und den Ablauf der Referendumsfrist hin.
 
-Art. 57 1)
+<sup>2</sup> Die Beschlüsse können zudem auf den Gemeindekanzleien eingesehen und dort bezogen werden.
 
-b) in den Gemeinden
+###### Art. 61<sup>quater</sup> \* Unterschriftenlisten
 
-1
+<sup>1</sup> Die Unterschriftenlisten haben folgende Angaben zu enthalten:
 
-Bei kommunalen Initiativen obliegt die Prüfung im Sinne von Art. 56 Abs. 1
-der Gemeindekanzlei. Über das Zustandekommen entscheidet der Gemeinderat.
-2
-Über die Gültigkeit entscheidet der Gemeinderat; in Gemeinden mit Gemeindeparlament liegt der Entscheid beim Parlament.
-Art. 58
+- a) die Gemeinde, in der die Unterzeichnenden politischen Wohnsitz[^9] haben;
+- b) die Bezeichnung des Beschlusses, über den die Volksabstimmung verlangt wird mit dem Datum der Beschlussfassung durch den Kantonsrat;
+- c) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB[^10]).
 
-Rückzug
+<sup>2</sup> Werden mehrere Referendumsvorlagen zur Unterzeichnung aufgelegt, bildet jede Gegenstand einer eigenen Unterschriftenliste.
 
-1
+<sup>3</sup> Die Unterschriftenlisten dürfen sachliche Informationen zum Referendum enthalten.
 
-Eine Initiative in Form der allgemeinen Anregung kann zurückgezogen werden, solange die zuständige Behörde ihr nicht von sich aus entsprochen hat.
-2
-Bei einem ausgearbeiteten Entwurf ist der Rückzug zulässig
-a) im Kanton: bis am 3. Tag nach der zweiten Lesung im Kantonsrat;
-b) in der Gemeinde: bis am 5. Tag seit der Veröffentlichung des Datums der
-Volksabstimmung.
-1)
+<sup>4</sup> Bei der Kantonskanzlei können Muster einer leeren Unterschriftenliste unentgeltlich bezogen werden.
 
-Geändert am 28. April 1996 (lf. Nr. 588)
+###### Art. 61<sup>quinquies</sup> \* Unterschrift
 
-15
+<sup>1</sup> Es können nur Personen unterzeichnen, die in kantonalen Angelegenheiten stimmberechtigt sind[^11].
 
-131.12
+<sup>2</sup> Wer ein Referendumsbegehren unterzeichnen will, muss auf der Unterschriftenliste handschriftlich eintragen: Namen, Vornamen, Geburtsjahr und Adresse.
 
-Politische Rechte
+<sup>3</sup> Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
 
-861
+###### Art. 61<sup>sexies</sup> \* Einreichung
 
-3
-Der Rückzug ist gültig, wenn er von der Mehrheit der Rückzugsberechtigten beschlossen wurde; er ist zu veröffentlichen.
+<sup>1</sup> Die Unterschriftenlisten sind vor Ablauf der Referendumsfrist bei der Kantonskanzlei einzureichen. Die Kantonskanzlei vermerkt auf den Unterschriftenlisten den Eingang.
 
-Art. 591)
+<sup>2</sup> Ein eingereichtes Referendumsbegehren kann nicht zurückgezogen werden.
 
-Abstimmungsempfehlung; Gegenentwurf
+<sup>3</sup> Die Unterschriftenlisten sind vertraulich zu behandeln. Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden.
 
-1
+###### Art. 61<sup>septies</sup> \* Stimmrechtsbescheinigung
 
-Die Initiative kann den Stimmberechtigten mit oder ohne Empfehlung auf
-Annahme oder Ablehnung oder mit einem Gegenentwurf unterbreitet werden.
-2
-Eine Abstimmung unterbleibt, wenn die zuständige Behörde einer Initiative
-in Form der allgemeinen Anregung von sich aus entspricht, es sei denn, die
-Initiative verlange die Totalrevision der Kantonsverfassung.
-3
-…
-Art. 60 2)
+<sup>1</sup> Die Kantonskanzlei lässt die Stimmberechtigung der Unterzeichnenden durch die Gemeindekanzlei bescheinigen.
 
-Abstimmung über Initiative und Gegenentwurf
+<sup>2</sup> Die Stimmrechtsbescheinigung wird erteilt, wenn die unterzeichnende Person am Tag, an dem die Unterschriftenliste bei der Gemeindekanzlei zur Bescheinigung eingereicht wird, im Stimmregister eingetragen ist.
 
-Steht einer Initiative ein Gegenentwurf gegenüber, so wird wie folgt abgestimmt:
-1. Wird der Volksabstimmung ein Gegenentwurf gegenübergestellt, so werden den Stimmberechtigten auf dem gleichen Stimmzettei drei Fragen vorgelegt. Jeder Stimmberechtigte kann erklären,
-– ob er die Volksinitiative dem geltenden Recht vorzieht;
-– ob er den Gegenentwurf dem geltenden Recht vorzieht;
-– welche der beiden Vorlagen in Kraft treten soll, wenn sowohl die Volksinitiative als auch der Gegenentwurf dem geltenden Recht vorgezogen
-werden sollten.
-2. Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete
-Fragen fallen ausser Betracht.
-3. Werden beide Vorlagen angenommen, so entscheidet das Ergebnis der
-dritten Frage.
-Art. 613)
-VIbis.4)
+###### Art. 61<sup>octies</sup> \* Verweigerung der Stimmrechtsbescheinigung
 
-Fakultatives Referendum
+<sup>1</sup> Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen von Art. 61<sup>quinquies</sup> nicht erfüllt sind.
 
-Art. 61bis
+<sup>2</sup> Hat eine stimmberechtigte Person mehrmals unterschrieben, wird nur eine Unterschrift bescheinigt.
 
-Grundsatz
+<sup>3</sup> Die Verweigerung einer Stimmrechtsbescheinigung ist kurz zu begründen.
 
-Das Referendum kann nach Massgabe der Kantonsverfassung5) ergriffen werden.
-Geändert am 28. April 1996 (lf. Nr. 588)
-Geändert am 28. September 1997 (lf. Nr. 657)
-3)
-Aufgehoben am 28. September 1997 (lf. Nr. 657)
-4)
-Abschnitt (Art. 61bis – 61nonies) eingefügt am 12. Mai 2003 (lf. Nr. 841)
-5)
-Art. 60bis der Kantonsverfassung (bGS 111.1)
-1)
-2)
+###### Art. 61<sup>novies</sup> \* Zustandekommen
 
-16
+<sup>1</sup> Die Kantonskanzlei prüft, ob das Referendumsbegehren den rechtlichen Anforderungen entspricht und ermittelt die Gesamtzahl der gültigen Unterschriften.
 
-861
-Art. 61ter
+<sup>2</sup> Der Regierungsrat entscheidet über das Zustandekommen des Referendums, ordnet gegebenenfalls die Volksabstimmung an und veröffentlicht seinen Beschluss im Amtsblatt.
 
-Politische Rechte
+<sup>3</sup> Ungültig sind:
 
-131.12
+- a) Unterschriften auf Listen, welche die Erfordernisse nach Art. 61<sup>quater</sup> nicht erfüllen;
+- b) Unterschriften von Unterzeichnenden, die nicht oder zu Unrecht bescheinigt worden sind;
+- c) Unterschriften auf Listen, die nach Ablauf der Referendumsfrist eingereicht worden sind.
 
-Publikation
+<sup>4</sup> Ist innerhalb der Frist kein Referendumsbegehren eingereicht worden oder wird festgestellt, dass ein Referendum nicht zustandegekommen ist, oder wird der Beschluss in der Volksabstimmung angenommen, so setzt der Regierungsrat den betreffenden Beschluss in Kraft.
 
-Die Kantonskanzlei publiziert die Beschlüsse des Kantonsrates, die dem fakultativen Referendum unterliegen, im vollen Wortlaut im Amtsblatt. Die Publikation weist auf das fakultative Referendum und den Ablauf der Referendumsfrist hin.
+# (7.) 7. Abschnitt: Rechtsmittel
 
-1
+###### Art. 62 Beschwerde
 
-Die Beschlüsse können zudem auf den Gemeindekanzleien eingesehen und
-dort bezogen werden.
-2
+<sup>1</sup> Wegen Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen kann beim Regierungsrat Beschwerde geführt werden.
 
-Art. 61quater
-1
+<sup>2</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tage nach der amtlichen Veröffentlichung der Ergebnisse einzureichen.
 
-Unterschriftenlisten
+###### Art. 63 \* …
 
-Die Unterschriftenlisten haben folgende Angaben zu enthalten:
+###### Art. 64 Beschwerdeschrift
 
-a) die Gemeinde, in der die Unterzeichnenden politischen Wohnsitz1) haben;
-b) die Bezeichnung des Beschlusses, über den die Volksabstimmung verlangt wird mit dem Datum der Beschlussfassung durch den Kantonsrat;
-c) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB2)).
-Werden mehrere Referendumsvorlagen zur Unterzeichnung aufgelegt, bildet
-jede Gegenstand einer eigenen Unterschriftenliste.
-2
+<sup>1</sup> Die Beschwerdeschrift muss zur Begründung eine kurze Darstellung des Sachverhaltes enthalten.
 
-Die Unterschriftenlisten dürfen sachliche Informationen zum Referendum
-enthalten.
+<sup>2</sup> … \*
 
-3
+###### Art. 65 \* Beschwerdeentscheid
 
-Bei der Kantonskanzlei können Muster einer leeren Unterschriftenliste unentgeltlich bezogen werden.
+<sup>1</sup> Der Regierungsrat entscheidet innert zehn Tagen nach Eingang der Beschwerde.
 
-4
+<sup>2</sup> Stellt er auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Wahl- oder Abstimmungsverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.
 
-Art. 61quinquies
+<sup>3</sup> Der Regierungsrat weist Beschwerden ohne nähere Prüfung ab, wenn die gerügten Unregelmässigkeiten weder nach ihrer Art noch nach ihrem Umfang dazu geeignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu beeinflussen.
 
-Unterschrift
+###### Art. 65<sup>bis</sup> \* Verwaltungsgerichtsbeschwerde
 
-Es können nur Personen unterzeichnen, die in kantonalen Angelegenheiten
-stimmberechtigt sind3).
-1
+<sup>1</sup> Beschwerdeentscheide des Regierungsrates können innert 30 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 
-Wer ein Referendumsbegehren unterzeichnen will, muss auf der Unterschriftenliste handschriftlich eintragen: Namen, Vornamen, Geburtsjahr und
-Adresse.
+<sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist ferner zulässig gegen Entscheide des Regierungsrates über das Zustandekommen einer Volksinitiative oder eines Referendums.
 
-2
+# (8.) 8. Abschnitt: Schluss- und Übergangsbestimmungen
 
-Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
+###### Art. 66 Anpassung an neues Bundesrecht
 
-3
+<sup>1</sup> Der Kantonsrat ist ermächtigt, dieses Gesetz neuem Bundesrecht anzupassen.
 
-1)
-2)
-3)
+###### Art. 67 Vollzug
 
-Art. 4
-Schweizerisches Strafgesetzbuch (SR 311.0)
-Vgl. Art. 50 Kantonsverfassung (bGS 111.1) und Art. 2
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften und Weisungen.
 
-17
+###### Art. 67<sup>bis</sup> \* Neuwahlen
 
-131.12
-Art. 61sexies
+<sup>1</sup> Nach der Einführung der vierjährigen Amtsdauer[^12] finden für die kantonalen Behörden Neuwahlen statt, soweit dies nicht schon wegen des Ablaufs der bisherigen Amtsperiode der Fall ist.
 
-Politische Rechte
+###### Art. 68 Vorschriften der Gemeinden
 
-861
+<sup>1</sup> Soweit eidgenössisches und kantonales Recht nicht besteht, sind die Gemeinden zum Erlass eigener Vorschriften befugt. Diese bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
 
-Einreichung
+###### Art. 69 Inkrafttreten; aufgehobenes Recht
 
-Die Unterschriftenlisten sind vor Ablauf der Referendumsfrist bei der Kantonskanzlei einzureichen. Die Kantonskanzlei vermerkt auf den Unterschriftenlisten den Eingang.
-1
+<sup>1</sup> Dieses Gesetz tritt mit seiner Genehmigung durch den Bundesrat[^13] in Kraft.
 
-2
+<sup>2</sup> Mit seinem Inkrafttreten sind die Verordnung vom 6. November 1978 über die politischen Rechte[^14] sowie das Gesetz vom 29. April 1894 über die Ausübung der Volksinitiative[^15] aufgehoben.
 
-Ein eingereichtes Referendumsbegehren kann nicht zurückgezogen werden.
+Lf. Nr. / Abl. 861
 
-Die Unterschriftenlisten sind vertraulich zu behandeln. Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen
-werden.
-3
+# Änderungstabelle - Nach Beschluss
 
-Art. 61septies
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 24.04.1988 | 24.05.1988 | Erlass | Erstfassung | 861 |
+| 28.04.1996 | 01.05.1996 | Art. 1 Abs. 1, c) | aufgehoben | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 13 | totalrevidiert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 15 Abs. 1, b) | geändert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 31 Abs. 1 | geändert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 32 Abs. 1 | geändert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 35 Abs. 2, a) | aufgehoben | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 42 Abs. 2 | geändert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 42<sup>bis</sup> | eingefügt | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 43 | aufgehoben | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 45 | totalrevidiert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 46 | totalrevidiert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 49<sup>bis</sup> | eingefügt | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 50 | eingefügt | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 56 | totalrevidiert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 57 | totalrevidiert | 588 / 1995, S. 889 |
+| 28.04.1996 | 01.05.1996 | Art. 59 | totalrevidiert | 588 / 1995, S. 889 |
+| 28.09.1997 | 28.09.1997 | Art. 1 Abs. 1, d) | geändert | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 1 Abs. 2 | aufgehoben | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Titel 4. | geändert | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 29 | totalrevidiert | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 30 | totalrevidiert | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 41<sup>bis</sup> | eingefügt | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 42<sup>bis</sup> | totalrevidiert | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 60 | totalrevidiert | 657 / 1997, S. 779 |
+| 28.09.1997 | 28.09.1997 | Art. 61 | aufgehoben | 657 / 1997, S. 779 |
+| 07.06.1998 | 07.06.1998 | Art. 41 Abs. 1 | aufgehoben | 673 / 1997, S. 855 |
+| 27.09.1998 | 01.11.1998 | Art. 8 Abs. 1 | geändert | 696 / 1998, S. 677 |
+| 27.09.1998 | 01.11.1998 | Art. 30<sup>bis</sup> | eingefügt | 696 / 1998, S. 677 |
+| 27.09.1998 | 01.11.1998 | Art. 39 | totalrevidiert | 696 / 1998, S. 677 |
+| 27.09.1998 | 01.11.1998 | Art. 42<sup>bis</sup> | totalrevidiert | 696 / 1998, S. 677 |
+| 27.09.1998 | 01.11.1998 | Art. 45 | totalrevidiert | 696 / 1998, S. 677 |
+| 27.09.1998 | 01.11.1998 | Art. 67<sup>bis</sup> | eingefügt | 696 / 1998, S. 677 |
+| 09.09.2002 | 01.01.2003 | Art. 63 | aufgehoben | 785 / 2002, S. 840 |
+| 09.09.2002 | 01.01.2003 | Art. 64 Abs. 2 | aufgehoben | 785 / 2002, S. 840 |
+| 09.09.2002 | 01.01.2003 | Art. 65 | totalrevidiert | 785 / 2002, S. 840 |
+| 09.09.2002 | 01.01.2003 | Art. 65<sup>bis</sup> | eingefügt | 785 / 2002, S. 840 |
+| 12.05.2003 | 01.09.2003 | Art. 1 Abs. 1, b) | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 23 Abs. 1 | geändert | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 24 | totalrevidiert | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 25 | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 26 | totalrevidiert | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 27 | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Titel 3. | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 28 | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 30<sup>bis</sup> Abs. 2 | geändert | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 47 Abs. 1 | geändert | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 47 Abs. 2 | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 47 Abs. 3 | aufgehoben | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Titel 6<sup>bis</sup>. | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 61<sup>bis</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.09.2003 | Art. 61<sup>ter</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.01.2004 | Art. 61<sup>quater</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.01.2004 | Art. 61<sup>quinquies</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.01.2004 | Art. 61<sup>sexies</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.01.2004 | Art. 61<sup>septies</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.01.2004 | Art. 61<sup>octies</sup> | eingefügt | 841 / 2003, S. 578 |
+| 12.05.2003 | 01.01.2004 | Art. 61<sup>novies</sup> | eingefügt | 841 / 2003, S. 578 |
+| 13.09.2010 | 01.01.2011 | Art. 30<sup>bis</sup> Abs. 1 | geändert | 1173 / 2010, S. 1124 |
+| 13.09.2010 | 01.01.2011 | Art. 41<sup>bis</sup> Abs. 1, a) | geändert | 1173 / 2010, S. 1124 |
 
-Stimmrechtsbescheinigung
+# Änderungstabelle - Nach Artikel
 
-Die Kantonskanzlei lässt die Stimmberechtigung der Unterzeichnenden
-durch die Gemeindekanzlei bescheinigen.
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 24.04.1988 | 24.05.1988 | Erstfassung | 861 |
+| Art. 1 Abs. 1, b) | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Art. 1 Abs. 1, c) | 28.04.1996 | 01.05.1996 | aufgehoben | 588 / 1995, S. 889 |
+| Art. 1 Abs. 1, d) | 28.09.1997 | 28.09.1997 | geändert | 657 / 1997, S. 779 |
+| Art. 1 Abs. 2 | 28.09.1997 | 28.09.1997 | aufgehoben | 657 / 1997, S. 779 |
+| Art. 8 Abs. 1 | 27.09.1998 | 01.11.1998 | geändert | 696 / 1998, S. 677 |
+| Art. 13 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 15 Abs. 1, b) | 28.04.1996 | 01.05.1996 | geändert | 588 / 1995, S. 889 |
+| Art. 23 Abs. 1 | 12.05.2003 | 01.09.2003 | geändert | 841 / 2003, S. 578 |
+| Art. 24 | 12.05.2003 | 01.09.2003 | totalrevidiert | 841 / 2003, S. 578 |
+| Art. 25 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Art. 26 | 12.05.2003 | 01.09.2003 | totalrevidiert | 841 / 2003, S. 578 |
+| Art. 27 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Titel 3. | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Art. 28 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Titel 4. | 28.09.1997 | 28.09.1997 | geändert | 657 / 1997, S. 779 |
+| Art. 29 | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
+| Art. 30 | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
+| Art. 30<sup>bis</sup> | 27.09.1998 | 01.11.1998 | eingefügt | 696 / 1998, S. 677 |
+| Art. 30<sup>bis</sup> Abs. 1 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 30<sup>bis</sup> Abs. 2 | 12.05.2003 | 01.09.2003 | geändert | 841 / 2003, S. 578 |
+| Art. 31 Abs. 1 | 28.04.1996 | 01.05.1996 | geändert | 588 / 1995, S. 889 |
+| Art. 32 Abs. 1 | 28.04.1996 | 01.05.1996 | geändert | 588 / 1995, S. 889 |
+| Art. 35 Abs. 2, a) | 28.04.1996 | 01.05.1996 | aufgehoben | 588 / 1995, S. 889 |
+| Art. 39 | 27.09.1998 | 01.11.1998 | totalrevidiert | 696 / 1998, S. 677 |
+| Art. 41 Abs. 1 | 07.06.1998 | 07.06.1998 | aufgehoben | 673 / 1997, S. 855 |
+| Art. 41<sup>bis</sup> | 28.09.1997 | 28.09.1997 | eingefügt | 657 / 1997, S. 779 |
+| Art. 41<sup>bis</sup> Abs. 1, a) | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 42 Abs. 2 | 28.04.1996 | 01.05.1996 | geändert | 588 / 1995, S. 889 |
+| Art. 42<sup>bis</sup> | 28.04.1996 | 01.05.1996 | eingefügt | 588 / 1995, S. 889 |
+| Art. 42<sup>bis</sup> | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
+| Art. 42<sup>bis</sup> | 27.09.1998 | 01.11.1998 | totalrevidiert | 696 / 1998, S. 677 |
+| Art. 43 | 28.04.1996 | 01.05.1996 | aufgehoben | 588 / 1995, S. 889 |
+| Art. 45 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 45 | 27.09.1998 | 01.11.1998 | totalrevidiert | 696 / 1998, S. 677 |
+| Art. 46 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 47 Abs. 1 | 12.05.2003 | 01.09.2003 | geändert | 841 / 2003, S. 578 |
+| Art. 47 Abs. 2 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Art. 47 Abs. 3 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
+| Art. 49<sup>bis</sup> | 28.04.1996 | 01.05.1996 | eingefügt | 588 / 1995, S. 889 |
+| Art. 50 | 28.04.1996 | 01.05.1996 | eingefügt | 588 / 1995, S. 889 |
+| Art. 56 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 57 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 59 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 60 | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
+| Art. 61 | 28.09.1997 | 28.09.1997 | aufgehoben | 657 / 1997, S. 779 |
+| Titel 6<sup>bis</sup>. | 12.05.2003 | 01.09.2003 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>bis</sup> | 12.05.2003 | 01.09.2003 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>ter</sup> | 12.05.2003 | 01.09.2003 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>quater</sup> | 12.05.2003 | 01.01.2004 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>quinquies</sup> | 12.05.2003 | 01.01.2004 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>sexies</sup> | 12.05.2003 | 01.01.2004 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>septies</sup> | 12.05.2003 | 01.01.2004 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>octies</sup> | 12.05.2003 | 01.01.2004 | eingefügt | 841 / 2003, S. 578 |
+| Art. 61<sup>novies</sup> | 12.05.2003 | 01.01.2004 | eingefügt | 841 / 2003, S. 578 |
+| Art. 63 | 09.09.2002 | 01.01.2003 | aufgehoben | 785 / 2002, S. 840 |
+| Art. 64 Abs. 2 | 09.09.2002 | 01.01.2003 | aufgehoben | 785 / 2002, S. 840 |
+| Art. 65 | 09.09.2002 | 01.01.2003 | totalrevidiert | 785 / 2002, S. 840 |
+| Art. 65<sup>bis</sup> | 09.09.2002 | 01.01.2003 | eingefügt | 785 / 2002, S. 840 |
+| Art. 67<sup>bis</sup> | 27.09.1998 | 01.11.1998 | eingefügt | 696 / 1998, S. 677 |
 
-1
-
-Die Stimmrechtsbescheinigung wird erteilt, wenn die unterzeichnende Person am Tag, an dem die Unterschriftenliste bei der Gemeindekanzlei zur Bescheinigung eingereicht wird, im Stimmregister eingetragen ist.
-
-2
-
-Art. 61octies
-
-Verweigerung der Stimmrechtsbescheinigung
-
-Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen
-von Art. 61quinquies nicht erfüllt sind.
-1
-
-Hat eine stimmberechtigte Person mehrmals unterschrieben, wird nur eine
-Unterschrift bescheinigt.
-
-2
-
-3
-
-Die Verweigerung einer Stimmrechtsbescheinigung ist kurz zu begründen.
-
-Art. 61nonies
-
-Zustandekommen
-
-Die Kantonskanzlei prüft, ob das Referendumsbegehren den rechtlichen Anforderungen entspricht und ermittelt die Gesamtzahl der gültigen Unterschriften.
-
-1
-
-Der Regierungsrat entscheidet über das Zustandekommen des Referendums, ordnet gegebenenfalls die Volksabstimmung an und veröffentlicht seinen Beschluss im Amtsblatt.
-
-2
-
-3
-
-Ungültig sind:
-
-a) Unterschriften auf Listen, welche die Erfordernisse nach Art. 61quater nicht
-erfüllen;
-b) Unterschriften von Unterzeichnenden, die nicht oder zu Unrecht bescheinigt worden sind;
-c) Unterschriften auf Listen, die nach Ablauf der Referendumsfrist eingereicht
-worden sind.
-18
-
-861
-
-Politische Rechte
-
-131.12
-
-4
-Ist innerhalb der Frist kein Referendumsbegehren eingereicht worden oder
-wird festgestellt, dass ein Referendum nicht zustandegekommen ist, oder
-wird der Beschluss in der Volksabstimmung angenommen, so setzt der Regierungsrat den betreffenden Beschluss in Kraft.
-
-Vll. Rechtsmittel
-Art. 62
-
-Beschwerde
-
-1
-
-Wegen Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei
-der Vorbereitung und Durchführung von Wahlen und Abstimmungen kann
-beim Regierungsrat Beschwerde geführt werden.
-2
-Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tage nach der amtlichen Veröffentlichung der Ergebnisse einzureichen.
-Art. 631)
-Art. 642)
-
-Beschwerdeschrift
-
-1
-
-Die Beschwerdeschrift muss zur Begründung eine kurze Darstellung des
-Sachverhaltes enthalten.
-2
-…
-Art. 653)
-
-Beschwerdeentscheid
-
-1
-
-Der Regierungsrat entscheidet innert zehn Tagen nach Eingang der Beschwerde.
-2
-Stellt er auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten
-fest, so trifft er, wenn möglich vor Schluss des Wahl- oder Abstimmungsverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.
-3
-Der Regierungsrat weist Beschwerden ohne nähere Prüfung ab, wenn die
-gerügten Unregelmässigkeiten weder nach ihrer Art noch nach ihrem Umfang
-dazu geeignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu
-beeinflussen.
-1)
-2)
-3)
-
-Aufgehoben am 9. September 2002 (lf. Nr. 785)
-Abs. 2 aufgehoben am 9. September 2002 (lf. Nr. 785)
-Geändert am 9. September 2002 (lf. Nr. 785)
-
-19
-
-131.12
-
-Politische Rechte
-
-861
-
-Art. 65bis1) Verwaltungsgerichtsbeschwerde
-1
-Beschwerdeentscheide des Regierungsrates können innert 30 Tagen mit
-Beschwerde an das Verwaltungsgericht weitergezogen werden.
-2
-Die Verwaltungsgerichtsbeschwerde ist ferner zulässig gegen Entscheide
-des Regierungsrates über das Zustandekommen einer Volksinitiative oder eines Referendums.
-
-Vlll. Schluss- und Übergangsbestimmungen
-Art. 66
-
-Anpassung an neues Bundesrecht
-
-Der Kantonsrat ist ermächtigt, dieses Gesetz neuem Bundesrecht anzupassen.
-Art. 67
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften und Weisungen.
-Art. 67 bis 2)
-Neuwahlen
-Nach der Einführung der vierjährigen Amtsdauer3) finden für die kantonalen
-Behörden Neuwahlen statt, soweit dies nicht schon wegen des Ablaufs der
-bisherigen Amtsperiode der Fall ist.
-Art. 68
-
-Vorschriften der Gemeinden
-
-Soweit eidgenössisches und kantonales Recht nicht besteht, sind die Gemeinden zum Erlass eigener Vorschriften befugt. Diese bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
-Art. 69
-
-Inkrafttreten; aufgehobenes Recht
-
-1
-
-Dieses Gesetz tritt mit seiner Genehmigung durch den Bundesrat4) in Kraft.
-Mit seinem Inkrafttreten sind die Verordnung vom 6. November 1978 über
-die politischen Rechte5) sowie das Gesetz vom 29. April 1894 über die Ausübung der Volksinitiative6) aufgehoben.
-2
-
-Eingefügt am 9. September 2002 (lf. Nr. 785)
-Eingefügt am 27. September 1998 (lf. Nr. 696)
-3)
-Vgl. Art. 65 KV
-4)
-24. Mai 1988
-5)
-bGS 131.12 (aGS V/760)
-6)
-bGS 132.1 (aGS I/10)
-1)
-2)
-
-20
+[^1]: aGS I/1 (heute: KV; bGS 111.1)
+[^2]: BPR (SR 161.1)
+[^3]: vgl. Art. 50 KV (bGS 111.1)
+[^4]: Art. 12 und 49 BPR
+[^5]: Art. 16 ff., Art. 47 ff. BPR
+[^6]: Vgl. Art. 48 BPR
+[^7]: Vgl. auch Art. 282<sup>bis</sup> StGB (SR 311.0)
+[^8]: Art. 60<sup>bis</sup> KV
+[^9]: Art. 4
+[^10]: SR 311.0
+[^11]: Vgl. Art. 50 KV und Art. 2 dieses Gesetzes
+[^12]: Vgl. Art. 65 KV
+[^13]: 24. Mai 1988
+[^14]: bGS 131.12 (aGS V/760)
+[^15]: bGS 132.1 (aGS I/10)
