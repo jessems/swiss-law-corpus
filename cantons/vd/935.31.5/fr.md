@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31.5"
 title: "RÈGLEMENT sur la taxe, les émoluments et les contributions à percevoir en application de la loi du 26 mars 2002 sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f2baf151-06e7-4d03-bc24-8799d738bf83/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1511cc62-ad7c-44e6-b799-7536a9b93fbe/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19144"
 format: "portal-html"
 ---
@@ -85,7 +85,7 @@ arrête
 
 ###### Art. 7 Procédure de taxation[^6]
 
-<sup>1</sup> En vue de la taxation, le département transmet chaque année aux titulaires d'autorisations simples de débits de boissons alcooliques à l'emporter une formule de déclaration du chiffre d'affaires réalisé sur les boissons alcooliques.
+<sup>1</sup> En vue de la taxation, le département transmet chaque année aux titulaires d'autorisations simples de débits de boissons alcooliques à l'emporter une formule de déclaration du chiffre d'affaires réalisé sur les boissons alcooliques, sans la taxe sur la valeur ajoutée (TVA).
 
 <sup>2</sup> Cette formule doit être remplie et renvoyée dans les trente jours au département.
 
