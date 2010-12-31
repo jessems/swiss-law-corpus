@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordonnance du 8 juin 2007 sur la taxe sur le CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100401-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la taxe sur le CO2
 641.712
 
 (Ordonnance sur le CO2)
-du 8 juin 2007 (Etat le 1er avril 2010)
+du 8 juin 2007 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 6, 7, al. 3, 10, 11 15 et 15bis, al. 1, de la loi fédérale du 8 octobre 1999 sur
@@ -1023,8 +1023,8 @@ par 1000 kg
 114.20
 
 Nouvelle teneur selon le ch. I de l'O du DETEC du 19 nov. 2009 (RO 2009 5945). Mise à
-jour selon le ch. II de l'O du 12 mai 2010, en vigueur depuis le 1er avril 2010
-(RO 2010 2167).
+jour selon le ch. II de l'O du 12 mai 2010 (RO 2010 2167) et l'art. 6 de l'O du 24 nov.
+2010 sur la compensation du CO2, en vigueur depuis le 1er janv. 2011 (RO 2011 17).
 RS 632.10 annexe
 
 Ordonnance sur le CO2
@@ -1046,18 +1046,8 @@ par 1000 l
 95.50
 par 1000 kg
 
-9100
-9900
-
 – – – – autres
-– déchets d’huile:
-– – contenant des diphényles polychlorés (PCB),
-des terphényles polychlorés (PCT) ou des diphényles
-polybromés (PBB)
-– – autres
 
-114.20
-114.20
 114.20
 par 1000 l
 à 15 °C

@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordinanza dell' 8 giugno 2007 relativa alla tassa sul CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100401-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla tassa sul CO2
 641.712
 
 (Ordinanza sul CO2)
-dell’8 giugno 2007 (Stato 1° aprile 2010)
+dell’8 giugno 2007 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6, 7 capoverso 3, 10, 11, 15 e 15bis capoverso 1 della legge
@@ -1029,12 +1029,14 @@ ogni 1000 kg
 – medio e pesante
 
 24
+
 25
 
 114.20
 
 Nuovo testo giusta il n. I dell'O del DATEC del 19 nov. 2009 (RU 2009 5945).
-Aggiornato dal n. II dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010 (RU 2010 2167).
+Aggiornato dal n. II dell'O del 12 mag. 2010 (RU 2010 2167) e dall'art. 6 dell'O del
+24 nov. 2010 sulla compensazione del CO2, in vigore dal 1° gen. 2011 (RU 2011 17).
 RS 632.10 allegato
 
 15
@@ -1058,25 +1060,10 @@ tassa in fr.
 ogni 1000 l
 a 15°C
 
-– – – – – gasolio
+– – – – gasolio
 
 95.50
 ogni 1000 kg
-
-9100
-9900
-
-– – – – altri
-– residui di oli:
-– – contenenti difenili policlorurati (PCB), trifenili
-policlorurati (PCT) o difenili polibromati (PBB)
-– – altri
-
-114.20
-114.20
-114.20
-ogni 1000 l
-a 15°C
 
 2711.
 1190
@@ -1085,6 +1072,7 @@ a 15°C
 1490
 1990
 
+– – – – altri
 Gas di petrolio e altri idrocarburi gassosi:
 – liquefatti:
 – – gas naturale:
@@ -1097,6 +1085,8 @@ Gas di petrolio e altri idrocarburi gassosi:
 – – – altri
 – – altri:
 – – – altri
+
+114.20
 
 41.50
 54.60
