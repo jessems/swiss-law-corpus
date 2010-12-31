@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176088/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
@@ -62,8 +62,8 @@ Art. 6 Sanctions disciplinaires
 Celui qui, étant inscrit au tableau officiel d’une profession d’agents intermédiaires, se rend coupable d’un manquement à ses devoirs professionnels, est passible des sanctions
 disciplinaires prévues par la présente loi, sans préjudice des peines qu’il peut encourir en raison d’infractions à la présente loi et à son règlement d’application.
 Art. 6A (11) Commission de taxation
-Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal de première instance qui la préside, d'un représentant du département et d'un
-représentant de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
+Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal civil (13) qui la préside, d'un représentant du département et d'un représentant
+de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
 
 Chapitre II Profession d’agent en fonds de commerce
 Art. 7 Définition
@@ -84,7 +84,7 @@ Art. 10 Commission de surveillance
 Composition
 
 a) le conseiller d’Etat chargé du département ou son délégué, qui la préside;
-b) 1 juge au Tribunal de première instance, désigné par le tribunal;
+b) 1 juge au Tribunal civil (13), désigné par le tribunal;
 c) 3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des
 agents en fonds de commerce.
 2 Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des
@@ -92,11 +92,9 @@ agents en fonds de commerce et des agents d’affaires.
 3 Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre suppléant par l'ensemble des agents en fonds de commerce et des agents
 d'affaires.(11)
 Art. 11 Séances
-1 La commission de surveillance ne peut siéger valablement que lorsque trois de ses membres au moins sont présents.
-2 La commission est convoquée dans le plus bref délai par le conseiller d’Etat chargé du département toutes les fois qu’il le juge nécessaire, ou lorsqu’il est saisi d’une plainte écrite et
-motivée, ou encore à la demande d’un membre de la commission.(11)
-
+La commission de surveillance ne peut siéger valablement que lorsque 3 de ses membres au moins sont présents.
 Art. 12 Compétences
+
 1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent leur profession dans le respect des lois, règlements, us et coutumes en
 vigueur dans le canton.
 2 Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer les sanctions suivantes :
@@ -115,8 +113,8 @@ Art. 13 Définition
 3 Les dispositions prévues aux articles 14 et 16 s’appliquent aussi bien aux agents de renseignements commerciaux qu’aux détectives privés.
 Art. 14 Dénomination
 Il est interdit à un agent de renseignements de se donner un titre qui puisse faire naître l’idée qu’il représenterait l’autorité publique, en particulier les organes de la police officielle.
-Art. 15 Obligation d’aviser le procureur général
-Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ le procureur général.
+Art. 15(12) Obligation d’aviser le Ministère public
+Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ le Ministère public.
 Art. 16 Surveillance
 1 Les agents de renseignements sont soumis à la surveillance du département.
 2 Lorsque l’agent de renseignements est fautif, le département peut, suivant la gravité du cas, prononcer les sanctions suivantes :
@@ -130,8 +128,8 @@ d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
 Chapitre IV Dispositions finales et transitoires
 Art. 17 Délégation de pouvoirs
 1 Le Conseil d’Etat peut déléguer tout ou partie des attributions qui lui sont conférées par la présente loi à un ou plusieurs de ses départements.
-2 Dans ce cas, la voie du recours hiérarchique au Conseil d’Etat contre les décisions de l’autorité inférieure est ouverte, préalablement au recours au Tribunal administratif, si le
-règlement le prévoit.(6)
+2 Dans ce cas, la voie du recours hiérarchique au Conseil d’Etat contre les décisions de l’autorité inférieure est ouverte, préalablement au recours à la chambre administrative de la
+Cour de justice (13), si le règlement le prévoit. (6)
 Art. 18 Règlement d’application
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 
@@ -143,13 +141,29 @@ I 2 12
 
 L sur les agents intermédiaires
 
+20.05.1950
+
 Date d'adoption
+
+28.06.1950
 
 Entrée en vigueur
 
-20.05.1950
-
-28.06.1950
+1. d.t. : 19 devenu sans objet
+2. n.t. : 10/3 phr. 1
+3. n.t. : 17/3; a. : 17/2 phr. 2
+4. n. : 12A, 16A
+5. n.t. : dénomination du département (1/2, 16A)
+6. n.t. : 17/2; a. : 12A, 16A, 17/3
+7. n.t. : rectification selon 7C/1, B 2 05 (1)
+8. n.t. : 5/1
+9. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+10. n.t. : 1/2, 2/1, 4/1, 8/1, 9, 12/4, 16/4
+11. n. : 6A;
+n.t. : 10/3;
+a. : 11/2 (d. : 11/3 >> 11/2)
+12. n.t. : 15; a. : 11/2
+13. n.t. : rectification selon 7C/1, B 2 05 (6A, 10/1b, 17/2)
 
 —
 16.05.1958
@@ -175,17 +189,10 @@ Entrée en vigueur
 31.08.2010
 31.08.2010
 
+26.09.2010
+01.01.2011
+
+01.01.2011
+01.01.2011
+
 Modifications :
-1. d.t. : 19 devenu sans objet
-2. n.t. : 10/3 phr. 1
-3. n.t. : 17/3; a. : 17/2 phr. 2
-4. n. : 12A, 16A
-5. n.t. : dénomination du département (1/2, 16A)
-6. n.t. : 17/2; a. : 12A, 16A, 17/3
-7. n.t. : rectification selon 7C/1, B 2 05 (1)
-8. n.t. : 5/1
-9. n.t. : rectification selon 7C/1, B 2 05 (1/2)
-10. n.t. : 1/2, 2/1, 4/1, 8/1, 9, 12/4, 16/4
-11. n. : 6A;
-n.t. : 10/3;
-a. : 11/2 (d. : 11/3 >> 11/2)
