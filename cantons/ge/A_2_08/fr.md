@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/175045/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -625,14 +625,14 @@ e) de prendre position sur le rapport annuel du préposé cantonal.
 Titre V(2) Voies de droit et sanctions
 
 Chapitre I(2) Voies de droit
-Art. 60(2) Objet du recours
-1 Les décisions prises en application de la présente loi ou de ses dispositions d’application sont sujettes à recours, conformément aux articles 56A et suivants de la loi sur l’organisation
-judiciaire, du 22 novembre 1941, et à la loi sur la procédure administrative, du 12 septembre 1985.
-2 Toutefois, en matière d’accès aux documents, seule est sujette à recours la décision que l’institution concernée prend à la suite de la recommandation formulée par le préposé
-cantonal en cas d’échec de la médiation. Les déterminations et autres mesures émanant des institutions en cette matière sont réputées ne pas constituer des décisions.
+Art. 60(4) Objet du recours
+1 En matière d’accès aux documents, seule est sujette à recours la décision que l’institution concernée prend à la suite de la recommandation formulée par le préposé cantonal en cas
+d’échec de la médiation. Les déterminations et autres mesures émanant des institutions en cette matière sont réputées ne pas constituer des décisions.
+2 Le recours contre les décisions que la Cour de justice prend en matière d’accès à ses propres documents à la suite de la recommandation du préposé cantonal est du ressort de la
+Cour d’appel du pouvoir judiciaire.
 Art. 61(2) Action en matière de droit de rectification
-1 Les contestations relatives au droit de rectification sont du ressort du Tribunal administratif ou, si le droit de rectification est exercé pour le compte de cette juridiction, de la Cour de
-justice.
+1 Les contestations relatives au droit de rectification sont du ressort de la chambre administrative de la Cour de justice ou, si le droit de rectification est exercé pour le compte de cette
+juridiction, de la Cour d’appel du pouvoir judiciaire.(4)
 2 L’action doit être introduite dans les 10 jours à compter de la communication prévue à l’article 34, alinéa 2, ou de toute autre circonstance fondant un intérêt digne de protection du
 demandeur. Elle doit être écrite, motivée en fait et en droit, et comporter des conclusions.
 3 La juridiction compétente instruit la cause et statue en appliquant par analogie la loi sur la procédure administrative, du 12 septembre 1985. Elle peut entendre le préposé cantonal.
@@ -684,6 +684,60 @@ Modifications du 9 octobre 2008
 
 5 Les institutions publiques disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la loi 9870, du 9 octobre 2008, pour répertorier leurs fichiers et en communiquer la liste au
 préposé cantonal avec les mentions requises par l’article 43, alinéa 1.(2)
+Art. 69(3) Disposition expérimentale relative à l’administration en ligne
+Dérogations
+
+1 Les institutions publiques sont autorisées à déroger à titre exceptionnel aux articles 35, 36, 38, 39, 40 et 41, dans les limites des alinéas 2 et 3 et dans la mesure nécessaire à la mise
+en œuvre, à l’exploitation et au développement des 10 prestations d’impulsion prioritaires du programme d’administration en ligne ayant fait l’objet de la loi ouvrant un crédit
+d'investissement de 26 350 000 F pour le développement de l'administration en ligne, du 26 juin 2008.
+2 La dérogation visée à l’alinéa 1 concerne :
+a) l’exigence de tâches « légales », en application de l’article 35, alinéa 1 in fine;
+b) le caractère « nécessaire » du traitement en vue de l’accomplissement des tâches légales, au sens des articles 35, alinéas 1 et 2, 36, alinéa 1, lettre a, et 41, alinéa 1, lettre a;
+c) le caractère « absolument indispensable » du traitement pour l’accomplissement de la tâche légale, en application de l’article 35, alinéa 2;
+d) l’exigence d’un « lien matériel étroit » entre différentes tâches prévues par des législations différentes en vue de permettre l’utilisation du numéro AVS, au sens de l’article 35,
+alinéa 4, 2e phrase;
+e) le caractère « reconnaissable » de la collecte prévue par l’article 38, alinéa 1;
+f) la démonstration par l’institution requérante d’un traitement conforme aux articles 35 à 38 entre institutions publiques soumises à la loi, en application de l’article 39, alinéa 1,
+lettre a, et sa vérification par l’autorité requise, en application de l’article 39, alinéa 2 ab initio;
+g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
+h) l’obligation de consultation préalable des personnes concernées, au sens de l’article 39, alinéa 10.
+3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la
+présente loi qu’à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, sont également autorisées :
+a) à se prévaloir de l’article 2A, alinéa 1, de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, même lorsque les informations ou les
+documents sollicités contiennent des données personnelles;
+b) à ne pas appliquer la procédure prévue aux articles 39, alinéas 1, 2, 3, 10 et 11.
+4 Les compétences du préposé cantonal selon l’article 56 sont réservées.
+But
+
+5 La présente disposition a un caractère expérimental, au sens de la loi concernant la législation expérimentale, du 14 décembre 1995. Elle a pour but d’évaluer la pertinence des
+options retenues en matière de traitement et de communication des données personnelles par les institutions publiques en charge de la mise en œuvre du programme d’administration
+
+en ligne, ainsi que la justification des dérogations consenties aux alinéas 2 et 3, compte tenu notamment :
+a) des contraintes techniques et opérationnelles de l’administration;
+b) des buts de la présente loi;
+c) des besoins des utilisateurs, de l’utilité et de la fréquence du recours aux solutions offertes au public.
+Information
+
+6 Les utilisateurs sont informés de la présente dérogation.
+Durée de validité
+
+7 La présente disposition est valable pour toute la période postérieure à la loi ouvrant un crédit d'investissement de 26 350 000 F pour le développement de l'administration en ligne, du
+26 juin 2008, jusqu’au 31 décembre 2015.
+Rapports d’évaluation
+
+8 Un an au plus tard avant l’expiration de la validité de la présente disposition, doivent être remis au bureau du Grand Conseil :
+a) un rapport du Conseil d’Etat détaillant pour chacune des 10 prestations visées à l’alinéa 1, si, dans quelle mesure et pourquoi leur développement, leur exploitation ou leur
+évolution ont impliqué un recours à la présente disposition dérogatoire, ainsi qu’une évaluation des effets de l’expérience conduite en considération des critères visés à l’alinéa 5,
+accompagné cas échéant d’un projet de loi visant à ancrer durablement dans la législation tout ou partie des éventuelles dérogations qui s’imposent;
+b) un rapport du préposé cantonal évaluant l’impact des prestations en ligne offertes sous l’angle des prescriptions exigées à la présente loi, avec des recommandations quant à
+l’opportunité de modifier ou non la législation pour permettre d’autoriser de manière durable les éventuelles dérogations expérimentées dans le cadre du programme
+d’administration en ligne;
+c) un rapport de la commission consultative en matière de protection des données, de transparence et d’archives publiques prenant position, sous l’angle tant de la présente loi
+que de la loi sur les archives publiques, du 1er décembre 2000, sur l’expérience conduite en considération des critères visés à l’alinéa 5.
+Décision du Grand Conseil
+
+9 Après réception des rapports prévus à l’alinéa 8, mais avant l’expiration de la validité de la présente disposition, le Grand Conseil vote sur le ou les éventuels projets de loi qui lui
+sont soumis parallèlement en application de l’alinéa 8, lettre a.
 
 RSG
 
@@ -714,3 +768,7 @@ Renumérotation des articles :
 (d. : 17 >> 50),
 (d. : 18-19 >> 19-19A)
 a. : chap. I (d. : chap. II-VI >> chap. I-V du titre II), 30-31 ( d. : 32-36 >> 30-34), chap. VII, chap. VIII
+3. n. : 69
+24.09.2010 23.11.2010
+4. n.t. : 60, 61/1
+26.09.2010 01.01.2011
