@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.300"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45510/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45513/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8485"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ a) bloccar la retratga da narcotics (art. 15a al. 4 LN);
 2) CS 812.121
 3) CS 812.121
 
-1-7-2005
+1-1-2011
 
 1
 
@@ -69,20 +69,28 @@ c)
 d)
 e)
 
-Medi chantunal
+survegliar il transferiment u la destrucziun da narcotics scumandads
+(art. 8 al. 4 LN);
+controllar ils narcotics (art. 16–18 LN);
+ordinar in'utilisaziun, in deposit u ina destrucziun da narcotics (art. 33
+LN);
+ordinar in tractament ambulant posteriur u ina controlla posteriura da
+persunas ch'èn dependentas da narcotics (art. 15a al. 2 LN).
 
-Organs
-d'inquisiziun
+Medi chantunal
 
 Art. 3
 Il medi chantunal prenda en consegna las annunzias da cas d'abus da
 narcotics (art. 15 al. 1 LN 1)) e cusseglia il departament da sanitad en cas
 da l'ordinaziun da mesiras.
-Art. 4
-Per confiscar, sequestrar e depositar narcotics en il rom d'ina persecuziun
-penala en il senn dals artitgels 66 ss. da la procedura penala 2) èn
-cumpetents las inquisituras u ils inquisiturs resp. ils organs da la polizia
-chantunala.
+
+Organs
+d'inquisiziun
+
+Art. 4 2)
+La cumpetenza per confiscar, per sequestrar e per depositar narcotics en il
+rom d'ina persecuziun penala sa drizza tenor las disposiziuns dal cudesch
+da procedura penala 3) e da la legislaziun introductiva chantunala.
 
 II.
 Liberaziun da
@@ -92,14 +100,6 @@ permissiun
 
 Formulars da
 recept
-
-survegliar il transferiment u la destrucziun da narcotics scumandads
-(art. 8 al. 4 LN);
-controllar ils narcotics (art. 16–18 LN);
-ordinar in'utilisaziun, in deposit u ina destrucziun da narcotics (art. 33
-LN);
-ordinar in tractament ambulant posteriur u ina controlla posteriura da
-persunas ch'èn dependentas da narcotics (art. 15a al. 2 LN).
 
 Permissiun e controlla
 
@@ -124,11 +124,16 @@ immediatamain al departament da sanitad inditgond il numer dal recept.
 Recepts da narcotics ston vegnir tegnids en salv 10 onns.
 
 1) CS 812.121
-2) DG 350.000
+2) versiun tenor l'art. 2 cifra 5 da l'ordinaziun davart l'aboliziun e l'adattaziun
+
+d'ordinaziuns dal cussegl grond en connex cun l'entrada en vigur dal cudesch da
+procedura penala e da la lescha introductiva chantunala, CUL 2010, FUC 4805;
+entrà en vigur il 1. da schaner 2011
+3) CS 312.0
 
 2
 
-1-7-2005
+1-1-2011
 
 Ordinaziun executiva tar la lescha federala da narcotics
 
@@ -178,7 +183,7 @@ spezial al departament da sanitad entaifer in mais.
 2) CS 210
 3) DG 210.100, art. 85a ss.
 
-1-7-2005
+1-1-2011
 
 3
 
@@ -200,34 +205,22 @@ Taxas
 Disposiziuns
 penalas
 
-Permissiuns
-existentas
-
 Taxas, chastis 2)
 
 Art. 12
 Per la permissiun, per disposiziuns spezialas e per controllas ston vegnir
 incassadas taxas tenor l'ordinaziun davart las taxas dal departament da
 sanitad. 3)
-Art. 13
+Art. 13 4)
 1
-Surpassaments dals artitgels 6, 7, 9 e 10 vegnan chastiads cun arrest u
-cun multa 4).
+Surpassaments dals artitgels 6, 7, 9 e 10 vegnan chastiads da l'uffizi cun
+multa. La procedura sa drizza tenor las disposiziuns davart la procedura
+penala davant autoritads administrativas.
 2
-La cumpetenza e la procedura en cas da cuntravenziuns cunter la LN 5) e
-cunter l'ordinaziun executiva dal cussegl federal u dal cussegl grond sa
-drizzan tenor las disposiziuns da la lescha davart la procedura penala. 6)
-Art.
-
-14 7)
-
-IV.
-
-Disposiziuns finalas
-
-Art. 15
-Las permissiuns ch'èn avant maun il termin da l'entrada en vigur da questa
-lescha pon vegnir renovadas ed adattadas a la LN. 8)
+La cumpetenza e la procedura en cas da cuntravenziuns cunter la LN 5) u
+cunter l'ordinaziun executiva dal cussegl federal 6) sa drizzan tenor las
+disposiziuns dal cudesch da procedura penala 7) e da la lescha introductiva
+introductiva chantunala 8).
 
 1) CS 812.121
 2) versiun
@@ -237,32 +230,50 @@ cussegl grond en connex cun il relasch da la lescha davart la giurisdicziun
 administrativa; CUL 2006, FUC 2006_5017; entrà en vigur il 1. da schaner
 2007
 3) DG 500.100
-4) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
+4) versiun tenor l'art. 2 cifra 5 da l'ordinaziun davart l'aboliziun e l'adattaziun
+d'ordinaziuns dal cussegl grond en connex cun l'entrada en vigur dal cudesch da
+procedura penala e da la lescha introductiva chantunala, CUL 2010, FUC 4805;
+entrà en vigur il 1. da schaner 2011
 5) CS 812.121
-6) DG 350.000
-7) abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl
-grond en connex cun il relasch da la lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5017; entrà en vigur il 1. da schaner 2007
-8) CS 812.121
+6) CS 812.121.1
+7) CS 312.0
+8) DG 350.100
 
 4
 
-1-7-2005
+1-1-2011
 
 Ordinaziun executiva tar la lescha federala da narcotics
 
+Art.
+
+14 1)
+
+IV.
+
+Disposiziuns finalas
+
 504.300
 
+Art. 15
+Las permissiuns ch'èn avant maun il termin da l'entrada en vigur da questa Permissiuns
+existentas
+lescha pon vegnir renovadas ed adattadas a la LN. 2)
 Art. 16
-Questa ordinaziun executiva vegn messa en vigur 1) da la regenza suenter Entrada en vigur,
-l'approvaziun dal cussegl federal. 2) Per quest termin vegn abolida aboliziun
+Questa ordinaziun executiva vegn messa en vigur 3) da la regenza suenter Entrada en vigur,
+l'approvaziun dal cussegl federal. 4) Per quest termin vegn abolida aboliziun
 d'ordinaziuns
 l'ordinaziun executiva dal cussegl grond davart la LN dals 24 da no- vertentas
-vember 1952. 3)
+vember 1952. 5)
 
-1) messa en vigur cun CR dals 29 da december 1980 per il 1. da favrer 1981
-2) approvada dal cussegl federal ils 27 da november 1980
-3) vDG 862
+1)
 
-1-7-2005
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl
+grond en connex cun il relasch da la lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5017; entrà en vigur il 1. da schaner 2007
+2) CS 812.121
+3) messa en vigur cun CR dals 29 da december 1980 per il 1. da favrer 1981
+4) approvada dal cussegl federal ils 27 da november 1980
+5) vDG 862
+1-1-2011
 
 5

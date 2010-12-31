@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.300"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45510/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45513/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8485"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ d) dell'autorizzazione al trattamento dei tossicomani mediante stupefacenti (art
 3) RS 812.121
 4) RS 812.121
 
-1.7.2007
+1.1.2011
 
 1
 
@@ -80,12 +80,12 @@ d'igiene circa le misure da adottare.
 Organi di
 istruttoria
 
-Art. 4
-Per il sequestro, la garanzia e la detenzione di stupefacenti nell'ambito di
-un'azione penale ai sensi degli articoli 66 sgg. LGP 1) sono competenti i
-giudici istruttori e gli organi della Polizia cantonale.
-
+Art. 4 1)
+La competenza per il sequestro, la garanzia e la detenzione di stupefacenti
+nell'ambito di un'azione penale si conforma alle disposizioni del Codice di
+procedura penale 2) e della legislazione cantonale d'applicazione.
 II.
+
 Esonero
 dall'obbligo di
 autorizzazione
@@ -110,11 +110,16 @@ La perdita o la sottrazione di moduli di ricette vanno notificate immediatamente
 Le ricette per stupefacenti vanno conservate per 10 anni.
 1
 
-1) CSC 350.000
+1) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
+
+Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
+della legge cantonale d'applicazione articolo 2 numero 5, AGS 2010, FUC
+4805; entrato in vigore il 1° gennaio 2011
+2) RS 312.0
 
 2
 
-1.7.2007
+1.1.2011
 
 OE della LF sugli stupefacenti
 
@@ -131,11 +136,9 @@ d'igiene.
 2
 Il Dipartimento d'igiene tiene un elenco delle autorizzazioni rilasciate e
 delle notifiche che gli sono pervenute ai sensi del capoverso 1. Il medico
-cantonale è autorizzato a dare informazioni in merito ad altri medici
-qualora lo richiedano motivi d'ordine medico.
+cantonale è autorizzato a dare informazioni in merito ad altri medici qualora lo richiedano motivi d'ordine medico.
 3
-In casi d'emergenza i medici possono prescrivere, consegnare e somministrare stupefacenti a tossicomani. Il paziente va assegnato immediatamente ad un medico in possesso di un'autorizzazione ai sensi del
-capoverso 1.
+In casi d'emergenza i medici possono prescrivere, consegnare e somministrare stupefacenti a tossicomani. Il paziente va assegnato immediatamente ad un medico in possesso di un'autorizzazione ai sensi del capoverso 1.
 Art. 8
 Per la competenza e la procedura di collocamento o trattenimento dei tos- Tossiconmani
 o
@@ -144,14 +147,14 @@ collocati
 relative disposizioni del codice civile svizzero e della legge d'introduzione
 al codice civile svizzero 2) sulla sottrazione della libertà a scopo di assistenza. 3)
 Art. 9
-Per qualsiasi fornitura di stupefacenti a medici, dentisti, veterinari e Bollettini di
-ospedali i farmacisti compilano tre bollettini di consegna. Un esemplare consegna
-va al destinatario; gli altri due vanno spediti di volta in volta per ogni
-primo del mese all'Ufficio federale della sanità pubblica.
+Per qualsiasi fornitura di stupefacenti a medici, dentisti, veterinari e ospe- Bollettini di
+dali i farmacisti compilano tre bollettini di consegna. Un esemplare va al consegna
+destinatario; gli altri due vanno spediti di volta in volta per ogni primo del
+mese all'Ufficio federale della sanità pubblica.
 Art. 10
-I medici, dentisti e veterinari che dispensano essi stessi stupefacenti, i Controllo dei
-farmacisti responsabili di farmacie pubbliche e i dirigenti responsabili di depositi
-farmacie private presso ospedali, cliniche, sanatori e case di cura devono
+I medici, dentisti e veterinari che dispensano essi stessi stupefacenti, i far- Controllo dei
+macisti responsabili di farmacie pubbliche e i dirigenti responsabili di far- depositi
+macie private presso ospedali, cliniche, sanatori e case di cura devono
 tenere un controllo aggiornato dei depositi. La consistenza degli stupefacenti, verificata il 1o luglio di ogni anno, va notificata entro un mese al
 Dipartimento d'igiene su un modulo speciale.
 
@@ -159,7 +162,7 @@ Dipartimento d'igiene su un modulo speciale.
 2) RS 210
 3) CSC 210.100, art. 85a sgg.
 
-1.7.2007
+1.1.2011
 
 3
 
@@ -180,65 +183,68 @@ Tasse
 Disposizioni
 penali
 
-Autorizzazioni
-vigenti
-
 Tasse, pene 1)
 
 Art. 12
 Per l'autorizzazione e per speciali provvedimenti e controlli vengono
 riscosse delle tasse secondo la tariffa del Dipartimento d'igiene. 2)
-Art. 13
+Art. 13 3)
 1
-Le contravvenzioni agli articoli 6, 7, 9 e 10 vengono punite con l'arresto
-o la multa. 3)
+Le contravvenzioni agli articoli 6, 7, 9 e 10 vengono punite dall'Ufficio
+con la multa. La procedura si conforma alle disposizioni concernenti la
+procedura penale dinanzi ad autorità amministrative.
 2
-Per la competenza e la procedura in caso di contravvenzioni alla LF sugli
-stupefacenti, all'ordinanza d'esecuzione del Consiglio federale e a quella
-del Gran Consiglio fanno stato le disposizioni della legge sulla giustizia
-penale. 4)
+Per la competenza e la procedura in caso di contravvenzioni alla LStup 4)
+oppure all'ordinanza d'esecuzione del Consiglio federale 5) fanno stato le
+disposizioni del Codice di procedura penale 6) e della legge cantonale
+d'applicazione 7).
 Art.
 
-14 5)
-
-IV.
-
-Disposizioni finali
-
-Art. 15
-Le autorizzazioni vigenti all'entrata in vigore della presente ordinanza
-possono essere rinnovate e adattate alla LF sugli stupefacenti. 6)
+14 8)
 
 1) Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del
 
 Gran Consiglio in relazione all'emanazione della legge sulla giustizia
 amministrativa; AGS 2006, FUC 2006_5017; entrato in vigore il 1° gen. 2007
 2) CSC 500.100
-3) La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto
-multa)
-4) CSC 350.000
-5) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
+3) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
+Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
+della legge cantonale d'applicazione articolo 2 numero 5, AGS 2010, FUC
+4805; entrato in vigore il 1° gennaio 2011
+4) RS 812.121
+5) RS 812.121.1
+6) RS 312.0
+7) CSC 350.100
+8) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
 del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
 amministrativa; AGS 2006, FUC 2006_5017; entrata in vigore il 1° gen. 2007
-6) RS 812.121
 
 4
 
-1.7.2007
+1.1.2011
 
 OE della LF sugli stupefacenti
 
+IV.
+
 504.300
 
+Disposizioni finali
+
+Art. 15
+Le autorizzazioni vigenti all'entrata in vigore della presente ordinanza Autorizzazioni
+vigenti
+possono essere rinnovate e adattate alla LF sugli stupefacenti. 1)
 Art. 16
 La presente ordinanza d'esecuzione viene dichiarata in vigore dal Entrata in vigore,
-Governo 1) dopo l'approvazione da parte del Consiglio federale. 2) A tal abrogazione
-data viene abrogata l'ordinanza d'esecuzione della LF sui prodotti stupefacenti, emanata dal Gran Consiglio il 24 novembre 1952. 3)
+Governo 2) dopo l'approvazione da parte del Consiglio federale. 3) A tal abrogazione
+data viene abrogata l'ordinanza d'esecuzione della LF sui prodotti stupefacenti, emanata dal Gran Consiglio il 24 novembre 1952. 4)
 
-1) DG 29 dic. 1980, dichiarato in vigore il 1o feb. 1981
-2) Approvata dal Consiglio federale il 27 nov. 1980
-3) PDG, 291
+1) RS 812.121
+2) DG 29 dic. 1980, dichiarato in vigore il 1o feb. 1981
+3) Approvata dal Consiglio federale il 27 nov. 1980
+4) PDG, 291
 
-1.7.2007
+1.1.2011
 
 5
