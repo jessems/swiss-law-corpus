@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2009-09-30"
-source: "https://www.lexfind.ch/tolv/132732/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -26,9 +26,8 @@ beschliesst:
 Art und Weise ihrer Erfüllung.
 § 2. 1 Dieses Gesetz gilt für die Kantonspolizei und die kommu- Geltungsbereich
 nalen Polizeien (Stadt- und Gemeindepolizeien).
-2 Für die polizeiliche Tätigkeit im Rahmen der Strafverfolgung
-gelten nur die Bestimmungen des 3., 5. und 8. Abschnitts. Im Übrigen
-richtet sich diese polizeiliche Tätigkeit namentlich nach den Bestimmungen des Gerichtsverfassungsgesetzes7 und der Strafprozessordnung8.
+2 Für die polizeiliche Tätgkeit im Rahmen der Strafverfolgung gelten nur die Bestimmungen des 3., 5. und 8. Abschnitts. Im Übrigen
+richtet sich diese polizeiliche Tätigkeit namentlich nach den Bestimmungen der Strafprozessordnung12 und des GOG7.14
 3 Für Private, die Sicherheitsaufgaben wahrnehmen, gelten nur die
 Bestimmungen des 6. Abschnitts dieses Gesetzes.
 
@@ -45,7 +44,7 @@ Umwelt und Gegenstände sowie zur Beseitigung entsprechender
 Störungen.
 § 4. Die Polizei stellt Straftaten fest und wirkt bei ihrer Auf- Strafverfolgung
 klärung mit.
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 1
 
@@ -142,7 +141,7 @@ einer Sicherstellung entziehen,
 b. fliehen, andere befreien oder selbst befreit werden,
 c. sich töten oder verletzen.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 3
 
@@ -155,8 +154,7 @@ Polizeigesetz (PolG)
 Schusswaffengebrauch
 
 § 17. 1 Wenn andere verfügbare Mittel nicht ausreichen, darf die
-Polizei in einer den Umständen angemessenen Weise von der
-Schusswaffe Gebrauch machen.
+Polizei in einer den Umständen angemessenen Weise von der Schusswaffe Gebrauch machen.
 2 Der Gebrauch der Schusswaffe kann insbesondere gerechtfertigt
 sein,
 a. wenn Angehörige der Polizei oder andere Personen in gefährlicher
@@ -217,9 +215,9 @@ die Abklärungen gemäss Abs. 1 vor Ort nicht eindeutig oder nur mit
 erheblichen Schwierigkeiten vorgenommen werden können oder
 wenn zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und
 Bewilligungspapiere echt sind.
-§ 22. 1 Die Polizei darf erkennungsdienstliche Massnahmen im ErkennungsSinne der Strafprozessordnung vornehmen, wenn die Feststellung der dienstliche
+§ 22. 1 Die Polizei darf erkennungsdienstliche Massnahmen im ErkennungsSinne der Strafprozessordnung12 vornehmen, wenn die Feststellung dienstliche
 Massnahmen
-Identität einer Person
+der Identität einer Person
 a. zur Erfüllung polizeilicher Aufgaben notwendig ist und
 b. mit anderen auf Polizeidienststellen vorhandenen Mitteln nicht
 oder nur mit erheblichen Schwierigkeiten erfolgen kann.
@@ -227,7 +225,7 @@ oder nur mit erheblichen Schwierigkeiten erfolgen kann.
 der Person festgestellt wurde oder der Grund für die Erhebung der
 Daten weggefallen ist.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 5
 
@@ -247,7 +245,7 @@ Befragung
 § 24. 1 Die Polizei darf eine Person ohne die Beachtung besonderer Formvorschriften zu Sachverhalten befragen, wenn dies für die
 Erfüllung polizeilicher Aufgaben notwendig ist.
 2 Sobald ein Verdacht auf eine strafbare Handlung besteht, gelten
-für die Befragung die Regeln der Strafprozessordnung8.
+für die Befragung die Regeln der Strafprozessordnung12.
 
 D. Polizeilicher Gewahrsam
 Voraussetzungen
@@ -284,11 +282,15 @@ Polizeigesetz (PolG)
 
 550.1
 
-§ 27. 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes, Dauer
-längstens jedoch 24 Stunden.
-2 Ist im Hinblick auf die Zuführung an eine für weitere Massnahmen zuständige Stelle ein Gewahrsam von mehr als 24 Stunden
-notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des
-Gewahrsams der Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen des Gerichtsverfassungsgesetzes7 und der Strafprozessordnung8 über die Haftanordnung sinngemäss anwendbar.
+§ 27.14 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes, Dauer,
+längstens jedoch 24 Stunden. Die Rechtmässigkeit des Gewahrsams gerichtliche
+wird auf Gesuch der betroffenen Person durch die Haftrichterin oder Überprüfung
+den Haftrichter überprüft. Dem Begehren kommt keine aufschiebende
+Wirkung zu.
+2 Ist im Hinblick auf die Zuführung an eine für weitere Massnahmen
+zuständige Stelle ein Gewahrsam von mehr als 24 Stunden notwendig,
+so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams der
+Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen der Strafprozessordnung12 sinngemäss anwendbar.
 
 E. Vor-, Zu- und Rückführung
 § 28. Auf Ersuchen der zuständigen Stelle führt die Polizei eine Vorführung
@@ -316,7 +318,7 @@ Personen
 2 Soweit es das Bundesrecht zulässt, können Rückführungen durch
 spezialisierte private Organisationen erfolgen.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 7
 
@@ -408,7 +410,7 @@ Person, welche die Herrschaft ausübt.
 3 Erfolgt sie in Abwesenheit dieser Person, wird die Durchsuchung
 eingehend dokumentiert.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 9
 
@@ -499,7 +501,7 @@ Grundlage und die benötigten Informationen.
 4 Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und
 Meinungsäusserungen.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 11
 
@@ -590,7 +592,7 @@ verbieten, im privaten Sicherheitsgewerbe tätig zu sein, wenn
 a. sie wegen eines Verbrechens oder Vergehens verurteilt worden
 sind,
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 13
 
@@ -679,7 +681,7 @@ Interesse liegen oder einem ideellen Zweck dienen, kann der Kostenersatz herabge
 3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts dienen, werden den
 Veranstaltern keine Kosten auferlegt, sofern sie nicht grobfahrlässig
 gegen Auflagen der Bewilligung verstossen haben.
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 15
 
@@ -707,9 +709,9 @@ Kantonsrates.
 
 § 61. Die nachstehenden Gesetze werden wie folgt geändert:
 a. Das Gesetz über die Haftung des Staates und der Gemeinden
-sowie ihrer Behörden und Beamten vom 14. September 19694: . . .12
-b. Das Polizeiorganisationsgesetz vom 29. November 200410: . . .12
-c. Die Strafprozessordnung vom 4. Mai 19198: . . .12
+sowie ihrer Behörden und Beamten vom 14. September 19694: . . .13
+b. Das Polizeiorganisationsgesetz vom 29. November 200410: . . .13
+c. Die Strafprozessordnung vom 4. Mai 19198: . . .13
 
 1
 
@@ -720,11 +722,15 @@ Inkrafttreten: 1. Juli 2009.
 5 LS 170.4.
 6 LS 177.10.
 7 LS 211.1.
-8 LS 321.
+8 Aufgehoben.
 9 LS 351.
 10 LS 551.1.
 11 SR 311.0.
-12 Text siehe OS 64, 324.
+12 SR 312.0.
+13 Text siehe OS 64, 324.
+14 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 16
