@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.162"
 title: "Regierungsratsbeschluss über die Vereinbarung mit der Kantonsspital Aarau AG"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/68020/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13261"
 format: "pdf"
 ---
@@ -24,10 +24,17 @@ Art. 1
 
 Zustimmung zur Vereinbarung
 
+1
+
 Der erneuerten Vereinbarung zwischen dem Kanton Obwalden und der
 Kantonsspital Aarau AG über die Zusammenarbeit im Bereich der
 Neurochirurgie und die Abgeltung der Leistungen mit den Anhängen 1 und 2
 vom 24. Februar 20063 wird zugestimmt.
+
+2
+Dem zwischen den Parteien erneuerten Anhang 1 vom 30. November 2010
+wird zugestimmt.4
+
 Art. 2
 
 Einsichtnahme
@@ -38,20 +45,41 @@ Art. 3
 
 Aufhebung bisherigen Rechts
 
+1
+
 Die erneuerte Vereinbarung vom 24. Februar 2006 ersetzt das Spitalabkommen mit dem Kanton Aargau über die Zusammenarbeit im Bereich
-der Neurochirurgie vom 18. Februar 19974.
+der Neurochirurgie vom 18. Februar 19975.
+
+2
+
+Der erneuerte Anhang 1 vom 30. November 2010 ersetzt den Anhang 1
+vom 24. Februar 2006.6
 Art. 4
+
+1
 
 Inkrafttreten
 
 Dieser Beschluss tritt rückwirkend auf den 1. Januar 2006 in Kraft.
 
+2
+
+Der erneuerte Anhang 1 vom 30. November 2010 tritt am 1. Januar 2011 in
+Kraft.7
+
 1
 2
 3
 4
+5
+6
+7
 
-ABl 2006, 450
+ABl 2006, 450, geändert durch Nachtrag vom 14. Dezember 2010, in Kraft seit
+1. Januar 2010 (ABl 2010, 2448)
 GDB 832.161
 GDB 832.16
+Eingefügt durch Nachtrag vom 14. Dezember 2010
 LB XXIV, 270
+Eingefügt durch Nachtrag vom 14. Dezember 2010
+Eingefügt durch Nachtrag vom 14. Dezember 2010
