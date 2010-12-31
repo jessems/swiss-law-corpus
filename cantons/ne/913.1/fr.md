@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "913.1"
 title: "Loi sur les améliorations structurelles dans l'agriculture"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/53154/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53156/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9998"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ novembre
 Loi
 sur les améliorations structurelles
 dans l'agriculture (LASA)
-§
 
 Etat au
 er
-1 juillet 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 702 du code civil suisse1);
@@ -34,7 +33,9 @@ CHAPITRE PREMIER
 Généralités
 But
 
-Article premier 1La présente loi a pour but de favoriser et d'encourager les
+1
+
+Article premier La présente loi a pour but de favoriser et d'encourager les
 entreprises collectives et individuelles agricoles visant à:
 a) améliorer les conditions de vie et les conditions économiques du monde
 rural, notamment en région de montagne, et maintenir l'occupation
@@ -67,7 +68,7 @@ Il arrête les dispositions d'exécution nécessaires.
 
 o
 
-§FO 1999 N 89
+FO 1999 N 89
 1)
 RS 210
 2)
@@ -78,7 +79,12 @@ RS 910.1
 913.1
 Définitions
 
-Art. 33) 1Les améliorations structurelles dans l'agriculture sont d'une part les
+3)
+
+1
+
+Art. 3
+Les améliorations structurelles dans l'agriculture sont d'une part les
 améliorations foncières et d'autre part les constructions rurales, y compris les
 logements et les structures destinées au tourisme rural.
 2
@@ -95,9 +101,7 @@ Etendue des
 entreprises
 collectives
 
-1
-
-Art. 4 L'entreprise collective d'améliorations foncières s'étend à une région
+Art. 4 1L'entreprise collective d'améliorations foncières s'étend à une région
 aussi vaste que possible, pourvue de limites naturelles ou formant un
 ensemble économique et pouvant intéresser le territoire de plusieurs
 communes. Elle comprend les travaux destinés à procurer à cette région les
@@ -136,13 +140,10 @@ Les entreprises d'améliorations foncières qui ne sont pas soumises à une
 qui comprend une description de l'état initial, une évaluation des effets du
 projet sur l'environnement et l'énumération des mesures de compensation
 nécessaires.
-
 Dispositions
 réservées
 
-1
-
-Art. 7 Les procédures prévues par la présente loi s'appliquent aussi aux
+Art. 7 1Les procédures prévues par la présente loi s'appliquent aussi aux
 remaniements parcellaires nécessaires à l'exécution d'un plan d'affectation, au
 sens de la loi cantonale sur l'aménagement du territoire, du 2 octobre 19915).
 2
@@ -165,9 +166,7 @@ CHAPITRE 2
 Subventions
 Principe
 
-1
-
-Art. 8 L'Etat subventionne les améliorations structurelles qui répondent aux
+Art. 8 1L'Etat subventionne les améliorations structurelles qui répondent aux
 conditions de la présente loi et des autres lois applicables et qu'il a
 approuvées, quel que soit le domicile des propriétaires.
 2
@@ -179,9 +178,7 @@ d'améliorations
 structurelles
 subventionnées
 
-6)
-
-Art. 9
+Art. 96)
 
 1
 
@@ -240,13 +237,10 @@ er
 Ces taux ne peuvent pas dépasser 50% des frais pris en considération. Les
 taux les plus élevés s'appliquent en principe aux régions de montagne
 délimitées par le cadastre fédéral de la production agricole.
-
 Autorité
 compétente
 
-1
-
-Art. 11 Le département approuve le projet conformément à l'article 97,
+Art. 11 1Le département approuve le projet conformément à l'article 97,
 alinéa 1, de la loi fédérale sur l'agriculture, du 29 avril 1998.
 2
 
@@ -260,9 +254,7 @@ Subventions et
 contributions des
 communes
 
-1
-
-Art. 12 Les communes sur le territoire desquelles des améliorations
+Art. 12 1Les communes sur le territoire desquelles des améliorations
 foncières sont entreprises par un syndicat de propriétaires sont tenues
 d'allouer à celui-ci une subvention correspondant au moins aux 5% du montant
 des frais arrêtés par le Conseil d'Etat.
@@ -272,7 +264,6 @@ Si une commune retire un avantage direct des travaux, elle est en outre tenue
 de fournir une contribution équitable, sans préjudice de l'obligation de verser
 sa part de propriétaire. En cas de désaccord entre la commune et le syndicat
 sur le principe ou le montant de cette contribution, le département décide.
-
 Acceptation des
 subventions
 
@@ -283,14 +274,15 @@ les sommes attribuées et se soumet aux charges et conditions posées.
 Cette acceptation comporte l'engagement de faire exécuter les travaux
 conformément aux règles de l'art et d'entretenir les ouvrages
 consciencieusement, dans la mesure prévue par la présente loi.
-
 Interdiction de
 désaffecter et de
 morceler,
 remboursement
 des subventions
 
-Art. 14 1Les terrains, les ouvrages, les installations et les constructions
+1
+
+Art. 14 Les terrains, les ouvrages, les installations et les constructions
 rurales ayant bénéficié d'une subvention ne peuvent être ni morcelés, ni
 soustraits à leur affectation.
 2
@@ -303,7 +295,6 @@ réparation des dommages causés par la désaffectation ou le morcellement.
 L'interdiction de désaffecter et le droit de réclamer la restitution des
 contributions prennent fin 20 ans après le versement du solde de la
 contribution fédérale.
-
 4
 
 Le Conseil d'Etat arrête les motifs d'exception.
@@ -347,7 +338,6 @@ La décision est prise à la majorité des propriétaires possédant plus de la
 moitié des terrains. Les propriétaires qui ne prennent pas part à la décision
 sont réputés y adhérer. Les copropriétaires et les propriétaires en commun ne
 comptent que pour une voix, leur désaccord équivalant à un vote négatif.
-
 Règlement du
 syndicat
 
@@ -427,12 +417,10 @@ Le comité se compose de trois membres au moins.
 
 Il assume la direction administrative et financière de l'entreprise et exécute les
 tâches qui lui sont attribuées par la présente loi et le règlement du syndicat.
-
 3
 
 L'Etat et les communes ont le droit de déléguer au comité un représentant
 avec voix consultative.
-
 Vérificateurs de
 comptes
 
@@ -451,7 +439,6 @@ Dans les autres syndicats, une commission de taxation ou de répartition des
 frais peut être nommée. Elle comprend trois à cinq membres et deux
 suppléants qui peuvent être choisis parmi les membres du syndicat. Ses
 pouvoirs sont déterminés dans le règlement du syndicat.
-
 Extension ou
 réduction du
 périmètre de peu
@@ -464,27 +451,28 @@ même du syndicat et si elle est conforme à l'intérêt de ce dernier.
 
 Le propriétaire et la commune sont entendus dans tous les cas et le comité
 peut, s'il l'estime utile, consulter les membres du syndicat.
-
 3
 
 La décision du comité est notifiée au propriétaire intéressé et aux membres
 du syndicat.
-
 4
 
 En cas de remaniement parcellaire, la décision d'extension ou de réduction du
 périmètre appartient à la commission d'experts.
-
 Restriction légale
 de la propriété
 
-Art. 267) 1Les fonds compris dans le périmètre général sont grevés d'une
+7)
+
+1
+
+Art. 26
+Les fonds compris dans le périmètre général sont grevés d'une
 restriction légale de la propriété au sens des articles 702 et 703 CC.
 2
 
 Cette restriction fait l'objet d'une mention au registre foncier au sens de
 l'article 962 CC. La mention est requise par le service compétent.
-
 3
 
 Les fonds grevés de la mention ne peuvent être ni aliénés, ni subir de
@@ -501,18 +489,15 @@ indemnité.
 
 6
 
-Teneur selon L du 28 janvier 2009 (RSN 910.1; FO 2009 N°5) avec effet au 1
-
 er
 
-juillet 2009
+Teneur selon L du 28 janvier 2009 (RSN 910.1; FO 2009 N°5) avec effet au 1 juillet 2009
 
 913.1
 2
 
 En cas de litige, l'indemnité est arrêtée conformément à la loi cantonale sur
-8)
-l'expropriation pour cause d'utilité publique, du 26 janvier 1987 .
+l'expropriation pour cause d'utilité publique, du 26 janvier 19878).
 Elaboration des
 Art. 28 1Le comité fait élaborer les plans et devis de l'entreprise.
 plans et des devis,
@@ -529,9 +514,7 @@ Ces travaux peuvent être confiés au service compétent.
 
 Enquêtes
 
-1
-
-Art. 29 Il met à l'enquête pendant vingt jours ouvrables au moins les
+Art. 29 1Il met à l'enquête pendant vingt jours ouvrables au moins les
 documents relatifs à chaque phase principale, à savoir:
 a) le plan du périmètre général de l'entreprise et les sous-périmètres
 éventuels;
@@ -542,7 +525,6 @@ d) le tableau des sommes dues par les propriétaires.
 
 Les opérations de chaque phase deviennent définitives au moment où les
 voies de recours sont épuisées.
-
 3
 
 Les documents mis à l'enquête publique, une fois approuvés par le
@@ -573,7 +555,6 @@ par secteurs successifs.
 
 Dès que les ouvrages ont été reconnus, la commune a l'obligation de pourvoir
 à leur entretien.
-
 3
 
 La commune peut exiger des propriétaires intéressés le remboursement de
@@ -583,15 +564,15 @@ intéressés ou d'un règlement adopté par le Conseil général.
 
 La reconnaissance définitive intervient dans les six mois précédant l'échéance
 du délai de garantie prévu par le droit civil.
-
 5
 
 Pour les compensations écologiques, le département fixe les modalités
 d'entretien.
-
 Coût des travaux
 
-Art. 32 1Le coût des travaux ordonnés ou exécutés par les organes et les
+1
+
+Art. 32 Le coût des travaux ordonnés ou exécutés par les organes et les
 diverses commissions, le géomètre adjudicataire, le service compétent et le
 service du registre foncier, ainsi que par toutes personnes mandatées à cet
 effet par les organes du syndicat, est à la charge de celui-ci.
@@ -655,19 +636,16 @@ Les avances ou les frais dus par les propriétaires au syndicat
 d'améliorations foncières sont garantis par une hypothèque légale, valable
 sans inscription, conformément aux articles 836 du code civil suisse et 99 de
 la loi concernant l'introduction du code civil suisse, du 22 mars 19109).
-
 2
 
 Le comité peut requérir en tout temps la mention de l'hypothèque au registre
 foncier.
-
 3
 
 Si la dissolution du syndicat intervient avant que tous les propriétaires aient
 acquitté leur part de frais, les créances garanties par l'hypothèque légale sont
 cédées à un établissement bancaire ou transférées à celui qui a fourni les
 avances de fonds au syndicat.
-
 Dissolution du
 syndicat
 
@@ -677,7 +655,6 @@ assemblée générale à laquelle il soumet une proposition de dissolution.
 
 La dissolution ne devient effective qu'au moment où elle est approuvée par
 arrêté du Conseil d'Etat.
-
 3
 
 Le Conseil d'Etat peut dissoudre d'office un syndicat, lorsque son but est
@@ -689,7 +666,8 @@ Notion
 Art. 39 1Le remaniement parcellaire consiste en la mise en commun des
 biens-fonds d'un secteur délimité par un périmètre et en la redistribution du sol
 et des affermages entre les intéressés afin d'assurer une meilleure exploitation
-
+des terres. Les bâtiments inclus dans le périmètre ne participent pas à la mise
+en commun.
 9)
 
 8
@@ -697,14 +675,11 @@ et des affermages entre les intéressés afin d'assurer une meilleure exploitati
 RSN 211.1
 
 913.1
-des terres. Les bâtiments inclus dans le périmètre ne participent pas à la mise
-en commun.
 2
 
 Toute entreprise de remaniement parcellaire comprend les travaux d'intérêt
 commun nécessaires à sa réalisation, tels que la construction ou l'adaptation
 d'un réseau de chemins et le drainage.
-
 Plan
 d'aménagement
 cantonal ou
@@ -734,7 +709,9 @@ Tâches de la
 commission
 d'experts
 
-Art. 42 1La commission d'experts assiste techniquement le comité. Ses
+1
+
+Art. 42 La commission d'experts assiste techniquement le comité. Ses
 tâches consistent notamment à estimer les terres, à procéder à la répartition
 des nouvelles parcelles, à proposer une clé de répartition des frais et à
 dresser le tableau des sommes dues par les propriétaires.
@@ -742,7 +719,6 @@ dresser le tableau des sommes dues par les propriétaires.
 
 Elle examine à bref délai, puis statue sur les réclamations issues des
 enquêtes prévues aux articles 29 et 41.
-
 Nouvelle
 répartition
 
@@ -755,20 +731,17 @@ agricoles, de même valeur.
 Si l'opération ne permet pas d'attribuer en terrains à un propriétaire
 l'équivalent des parcelles qu'il abandonne, l'inégalité en plus ou en moins est
 compensée en argent, à sa charge ou à son profit.
-
 3
 
 Si la valeur des parcelles d'un propriétaire est très faible, la commission
 d'experts peut renoncer à une attribution en terrain au nouvel état et
 dédommager le propriétaire par le versement d'une somme d'argent.
-
 4
 
 Les terrains nécessaires à la réalisation des travaux d'intérêt commun
 (emprise des chemins, des compensations écologiques et des canaux, etc.)
 sont prélevés sur les propriétés comprises dans le périmètre sous forme d'un
 certain pour-cent calculé sur la surface et la valeur de l'ancien état.
-
 Entrée en
 jouissance des
 nouvelles
@@ -780,10 +753,12 @@ secteur, et en fixe les conditions.
 2
 
 Le comité peut aussi décider l'entrée en jouissance:
+
+a) des seules parcelles dont l'attribution ne donne pas lieu à contestation;
+
 9
 
 913.1
-a) des seules parcelles dont l'attribution ne donne pas lieu à contestation;
 b) de toutes les parcelles lorsque les contestations ne portent que sur le
 montant d'une indemnité.
 3
@@ -791,7 +766,6 @@ montant d'une indemnité.
 Dès la date de l'entrée en jouissance, les propriétaires ne peuvent plus
 émettre une quelconque prétention liée à leurs anciennes parcelles en
 particulier en ce qui concerne la valeur des terres.
-
 Mensuration
 
 Art. 45 L'abornement du nouvel état est suivi par une mensuration officielle.
@@ -799,9 +773,7 @@ Art. 45 L'abornement du nouvel état est suivi par une mensuration officielle.
 Section 3: Dispositions propres aux réunions parcellaires
 Notion
 
-1
-
-Art. 46 La réunion parcellaire consiste exclusivement à grouper les parcelles
+Art. 46 1La réunion parcellaire consiste exclusivement à grouper les parcelles
 cadastrales et les affermages en vue d'en faciliter la culture sans réaliser
 d'ouvrage collectif.
 2
@@ -846,7 +818,6 @@ concerné.
 
 Cette décision fait l'objet de deux publications dans la Feuille officielle. Elle
 est en outre notifiée aux propriétaires intéressés dont l'adresse est connue.
-
 3
 
 Elle supprime l'exigence de la majorité des propriétaires.
@@ -873,10 +844,10 @@ département
 
 Art. 52 Si les propriétaires se refusent ou tardent à organiser le syndicat, ou
 faute par les organes d'assurer la bonne marche de celui-ci, le département
-
-913.1
 ordonne toutes les mesures nécessaires pour que l'entreprise puisse atteindre
 son but.
+
+913.1
 Frais
 
 Art. 53 1Les frais découlant de l'entreprise déclarée obligatoire sont en
@@ -886,10 +857,7 @@ principe à la charge de l'Etat.
 Ils peuvent être mis à la charge des propriétaires dans la mesure où
 l'entreprise leur apporte, à leur demande, des avantages particuliers.
 
-Section 5: Dispositions propres aux vignes
-
-10)
-
+Section 5: Dispositions propres aux vignes10)
 Art. 53a11) 1Les dispositions qui précèdent sont applicables aux immeubles
 faisant partie du cadastre viticole cantonal, sous réserve des dérogations
 suivantes:
@@ -932,6 +900,14 @@ Examen du projet
 Art. 55 Le département étudie le projet. Il s'assure notamment qu'il ne
 compromet pas une éventuelle entreprise d'ensemble.
 
+Remaniements
+parcellaires
+contractuels
+
+Art. 56 1Des propriétaires fonciers peuvent convenir de procéder à un
+remaniement parcellaire sans constituer de syndicat si tous les intéressés, y
+compris les titulaires de droits réels restreints ou de droits personnels annotés
+ont donné leur accord.
 10)
 11)
 
@@ -944,14 +920,6 @@ Introduit par L du 28 janvier 2009 (RSN 910.1; FO 2009 N°5) avec effet au 1 jui
 11
 
 913.1
-Remaniements
-parcellaires
-contractuels
-
-Art. 56 1Des propriétaires fonciers peuvent convenir de procéder à un
-remaniement parcellaire sans constituer de syndicat si tous les intéressés, y
-compris les titulaires de droits réels restreints ou de droits personnels annotés
-ont donné leur accord.
 2
 
 Cette transaction doit faire l'objet d'un contrat écrit indiquant les immeubles
@@ -966,7 +934,6 @@ Les plans nécessaires sont annexés au contrat.
 
 L'approbation du dossier par le département tient lieu d'authentification du
 contrat.
-
 Autres règles
 applicables
 
@@ -993,7 +960,6 @@ b) au comité dans les autres cas.
 
 L'auteur de la réclamation peut être invité à préciser verbalement ou par écrit
 ses conclusions.
-
 Motifs
 d'irrecevabilité
 
@@ -1010,13 +976,10 @@ b) les réclamations collectives.
 
 Les contestations relatives à l'existence ou à la titularité d'un droit réel doivent
 être portées devant les tribunaux ordinaires.
-
 Suite à donner à
 une réclamation
 
-1
-
-Art. 60 L'organe compétent recherche les bases d'un accord avec le
+Art. 60 1L'organe compétent recherche les bases d'un accord avec le
 réclamant.
 2
 
@@ -1026,22 +989,30 @@ S'il rejette la réclamation en tout ou partie, il doit motiver sa décision.
 
 Celle-ci est notifiée au réclamant. Elle l'est aussi au comité si elle émane de
 la commission d'experts.
-
 Forme et délai de
 recours
 
-12
-
-Art. 61 1Les décisions du comité du syndicat et de la commission d'experts
+Art. 6112) 1Les décisions du comité du syndicat et de la commission d'experts
 peuvent faire l'objet d'un recours par le propriétaire au département, puis au
-Tribunal administratif. La loi sur la procédure et la juridiction administratives
-est applicable.
-
-913.1
+Tribunal cantonal. La loi sur la procédure et la juridiction administratives
+13)
+(LPJA), du 27 juin 1979 , est applicable.
 2
 
 Si l'intérêt général du syndicat le justifie, le comité peut aussi recourir contre
 une décision de la commission d'experts.
+12)
+13)
+
+12
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RSN 152.130
+
+913.1
+
 Voies de droit des
 associations
 
@@ -1056,9 +1027,7 @@ Registre foncier
 Réquisition
 d'inscription
 
-1
-
-Art. 63 Le service compétent constate la conformité de toutes les opérations
+Art. 63 1Le service compétent constate la conformité de toutes les opérations
 du syndicat avec les dispositions légales et réglementaires et remet au service
 du registre foncier le plan du nouvel état et une liste des nouvelles attributions.
 2
@@ -1066,43 +1035,34 @@ du registre foncier le plan du nouvel état et une liste des nouvelles attributi
 Sur la base de ces documents, le service du registre foncier requiert en la
 forme écrite les transferts de propriété, ainsi que la constitution, la modification
 et l'extinction d'autres droits. Ces opérations sont exonérées des lods.
-
 3
 
 La réquisition d'inscription peut être déposée au registre foncier malgré
 l'existence de recours, à la condition que ceux-ci n'aient pas pour effet de
 remettre en cause le nouvel état.
-
-Immatriculation du Art. 64
+Immatriculation du
 nouvel état
 
-1
-
-Le conservateur du registre foncier procède à l'immatriculation du
+Art. 64 1Le conservateur du registre foncier procède à l'immatriculation du
 nouvel état de propriété sur la base des documents qui lui sont remis par le
 service du registre foncier. Cette immatriculation peut se faire par secteur.
-
 2
 
 Le Conseil d'Etat fixe les règles concernant l'établissement des plans
 cadastraux, les mensurations et les rectifications de limites.
-
 3
 
 En règle générale, une nouvelle mensuration précède l'immatriculation au
 registre foncier.
-
 4
 
 Si l'immatriculation a eu lieu sur la base de données provisoires, les
 rectifications du registre foncier interviennent selon la procédure de la
 mensuration officielle.
-
 5
 
 Les recours pendants font l'objet d'une mention au registre foncier. Elle est
 radiée d'office aussitôt que la décision sur recours est entrée en force.
-
 Report des
 servitudes et des
 droits personnels
@@ -1115,18 +1075,17 @@ Lorsqu'ils ne subissent pas de modification, les droits personnels annotés
 sont transcrits d'office sur les nouvelles parcelles. S'ils sont modifiés, les
 dispositions relatives au report des gages immobiliers sont applicables par
 analogie.
-
 3
 
 Les immeubles non compris dans le périmètre du syndicat mais concernés
 par des servitudes soumises à l'enquête sur les servitudes font l'objet d'une
 mention au registre foncier.
-
 Report des gages
 
 Art. 66 1Le service du registre foncier sollicite l'accord écrit des créanciers
 pour le report des gages immobiliers. Les articles 802 à 804 CC sont
 applicables.
+
 13
 
 913.1
@@ -1135,14 +1094,11 @@ applicables.
 Si un créancier s'oppose au report de son gage, ou à la manière dont ce
 report est proposé, il doit saisir le juge compétent dans un délai de vingt jours.
 A défaut, le report a lieu d'office.
-
 Production des
 titres
 hypothécaires
 
-1
-
-Art. 67 La production des cédules hypothécaires, des lettres de rente et des
+Art. 67 1La production des cédules hypothécaires, des lettres de rente et des
 obligations hypothécaires au porteur est obligatoire. Toutefois, le conservateur
 du registre foncier procède à l'immatriculation du nouvel état même si les titres
 ne sont pas produits.
@@ -1179,54 +1135,12 @@ restent toutefois en vigueur.
 
 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les règlements
 des syndicats constitués avant son entrée en vigueur restent applicables.
-
 Dispositions
 abrogées
 
-Art. 70 La loi sur les améliorations foncières, du 17 décembre 198012), est
+Art. 70 La loi sur les améliorations foncières, du 17 décembre 198014), est
 abrogée.
-
-Dispositions
-modifiées
-1. Loi sur
-l'aménagement
-du territoire
-
-Art. 71 L'article 31a de la loi cantonale sur l'aménagement du territoire, du 2
-octobre 199113), est abrogé et remplacé par la disposition suivante:
-
-2. Loi sur les
-constructions
-
-Art. 72 L'article 3 de la loi sur les constructions, du 25 mars 199615), est
-complété par la disposition suivante:
-
-Art. 31a14)
-
-Art. 316)...
-
-12)
-
-RLN VII 943
-RSN 701.0
-14)
-Texte inséré dans ladite L
-15)
-RSN 720.0
-16)
-Texte inséré dans ladite L
-13)
-
-14
-
-913.1
-3. Loi sur la
-protection de la
-nature
-
-Art. 73 La loi sur la protection de la nature, du 22 juin 199417), est complétée
-par la disposition suivante:
-Art. 34a18)
+Art. 71 à 7315)
 
 Référendum et
 promulgation
@@ -1243,17 +1157,16 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 19 janvier 2000.
+L'entrée en vigueur est fixée avec effet au 1er février 2000.
+
+14)
+15)
+
+14
+
+RLN VII 943
 er
-
-L'entrée en vigueur est fixée avec effet au 1 février 2000.
-
-17)
-18)
-
-RSN 461.10
-Texte inséré dans ladite L
-
-15
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 913.1
 TABLE DES MATIERES
@@ -1327,7 +1240,6 @@ Principes de la répartition des frais .........................................
 Participation aux frais des propriétaires d'immeubles
 hors
 périmètre ........................................................................................
-16
 
 15
 16
@@ -1349,6 +1261,7 @@ périmètre ....................................................................
 32
 33
 34
+15
 
 913.1
 Avances sur participation des frais .................................................
@@ -1441,13 +1354,13 @@ Immatriculation du nouvel état ................................................
 Report des servitudes et des droits personnels ..............................
 Report des gages ..........................................................................
 Production des titres hypothécaires ...............................................
+16
 
 63
 64
 65
 66
 67
-17
 
 913.1
 Transfert avant l'immatriculation du nouvel état .............................
@@ -1456,22 +1369,17 @@ Transfert avant l'immatriculation du nouvel état .............................
 
 CHAPITRE 7
 Dispositions transitoires et finales
-
-18
-
 Dispositions transitoires .................................................................
 
 69
 
 Dispositions abrogées ...................................................................
 Dispositions modifiées
-1. Loi sur l'aménagement du territoire ...........................................
-2. Loi sur les constructions ............................................................
-3. Loi sur la protection de la nature ...............................................
+Abrogés .........................................................................................
 Référendum et promulgation ..........................................................
 
 70
-71
-72
-73
+71-73
 74
+
+17
