@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.31"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/129721/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23081"
 format: "pdf"
 ---
@@ -23,10 +23,9 @@ nach Einsichtnahme in die Anträge des Regierungsrates vom 30. August
 beschliesst:
 
 1. Abschnitt: Grundlagen
-§ 1.15 In Ergänzung zum Bundesgesetz über die Berufsbildung Gegenstand
-vom 13. Dezember 2002 (Berufsbildungsgesetz, BBG)10 regelt dieses
-Gesetz die berufliche Grundbildung, die höhere Berufsbildung, die
-Weiterbildung sowie die Berufs-, Studien- und Laufbahnberatung.
+§ 1.15 In Ergänzung zum Bundesgesetz über die Berufsbildung vom Gegenstand
+13. Dezember 2002 (Berufsbildungsgesetz, BBG)10 regelt dieses Gesetz
+die berufliche Grundbildung, die höhere Berufsbildung, die Weiterbildung sowie die Berufs-, Studien- und Laufbahnberatung.
 § 2.15 Der Kanton arbeitet im Bereich der Berufsbildung mit den ZusammenOrganisationen der Arbeitswelt (OdA) und den anderen Kantonen arbeit
 zusammen.
 a.
@@ -52,7 +51,7 @@ a. die Aufsicht über die berufliche Grundbildung einschliesslich der
 Berufsvorbereitungsjahre und über die höheren Fachschulen, soweit
 diese eidgenössisch anerkannte Bildungsgänge anbieten,
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 1
 
@@ -134,7 +133,7 @@ C. Berufsfachschulunterricht
 Allgemeines
 2 Über die Errichtung oder Aufhebung kantonaler Schulen entscheidet der Kantonsrat.
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 3
 
@@ -177,7 +176,7 @@ k. überprüft die Umsetzung der Jahresziele und die Einhaltung des
 Budgets,
 l. nimmt zu neuen Erlassen im Bereich der Berufsbildung Stellung.
 
-Schulleitung
+b. Schulleitung
 
 § 12.15 1 Die Schulleitung ist für die pädagogische, personelle,
 finanzielle und administrative Führung der Schule verantwortlich und
@@ -211,7 +210,7 @@ g. stellt der Schulkommission Antrag in Geschäften nach § 11 Abs. 5
 lit. a, b, c, d, g, i und j,
 h. erfüllt weitere der Schule zugewiesene Aufgaben.
 
-§ 13.15 1 Dem Gesamtkonvent gehören die Lehrpersonen in befris- Konvente der
+§ 13.15 1 Dem Gesamtkonvent gehören die Lehrpersonen in befris- c. Konvente der
 teter oder unbefristeter Anstellung sowie eine Vertretung der Lernen- Lehrpersonen
 den an. Die Schulordnung kann weitere Konvente vorsehen.
 2 Die Schulordnung regelt die Zusammensetzung, die Aufgaben
@@ -226,7 +225,7 @@ dass sie ihre Ausbildung abgeschlossen hat und dass bei der Anstellung
 das Ende des Arbeitsverhältnisses nicht bereits feststeht.
 2 Die befristete Anstellung ist längstens für sechs Jahre zulässig.
 3 Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts.
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 5
 
@@ -267,8 +266,7 @@ Sitz der Leitorganisation.
 
 c. Umteilung
 
-§ 19.15 1 Berufsfachschulen, die überbelegt sind bzw. freie Ausbildungsplätze haben, gleichen die Belegung durch Umteilung von
-Lernenden aus. Können sich die Schulen nicht einigen, entscheidet die
+§ 19.15 1 Berufsfachschulen, die überbelegt sind bzw. freie Ausbildungsplätze haben, gleichen die Belegung durch Umteilung von Lernenden aus. Können sich die Schulen nicht einigen, entscheidet die
 Direktion.
 2 Die Direktion entscheidet über Umteilungsgesuche von Lernenden und Lehrbetrieben.
 3 Die Verordnung regelt das Umteilungsverfahren.
@@ -296,8 +294,7 @@ EG BBG
 2 Die Aufgaben und Befugnisse der Schulorgane sowie der Schulbetrieb werden in einer Schulordnung festgelegt. Diese bedarf der
 Genehmigung durch die Direktion.
 3 Das Personal der nichtkantonalen Berufsfachschulen untersteht
-dem kantonalen Personalrecht, sofern der Kanton die Kosten des
-Personalaufwandes trägt.
+dem kantonalen Personalrecht, sofern der Kanton die Kosten des Personalaufwandes trägt.
 4 Das für die kantonalen Berufsfachschulen geltende Disziplinarrecht ist anwendbar.
 
 D. Weitere Formen der beruflichen Grundbildung und Berufsmaturität
@@ -328,7 +325,7 @@ im Qualifikationsverfahren zur Verfügung zu stellen. Kommen Anbietende dem nich
 den anderthalbfachen Kosten für die Anstellung von Expertinnen und
 Experten entsprechen.
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 7
 
@@ -365,7 +362,7 @@ F. Berufsbildungsfonds
 Grundsatz
 und Ziele
 
-§ 26 a.16 1 Der Kanton führt in Ergänzung zu Art. 60 BBG einen
+§ 26 a.17 1 Der Kanton führt in Ergänzung zu Art. 60 BBG einen
 branchenübergreifenden Berufsbildungsfonds.
 2 Der Fonds bezweckt:
 a. die den einzelnen Ausbildungsbetrieben entstehenden Kosten der
@@ -383,7 +380,7 @@ EG BBG
 
 413.31
 
-§ 26 b.16 1 Aus dem Fonds werden Beiträge geleistet an:
+§ 26 b.17 1 Aus dem Fonds werden Beiträge geleistet an:
 Leistungen
 a. Massnahmen zur Erhaltung und Förderung der Ausbildungsbereitschaft von Betrieben und Branchen,
 b. Aufwendungen der Lehrbetriebe für das Qualifikationsverfahren
@@ -391,9 +388,9 @@ nach Art. 33 ff. BBG,
 c. überbetriebliche Kurse und vergleichbare dritte Lernorte gemäss
 § 24 für Teilnehmende mit Lehrvertrag,
 d. andere Massnahmen im Bereich der beruflichen Grundbildung.
-2 Die Beiträge werden ausgerichtet, soweit die Aufwendungen
-nicht durch Beiträge des Bundes oder des Kantons gedeckt sind.
-§ 26 c.16 1 Der Fonds wird bis zum Höchstbetrag von 20 Mio. Fran- Finanzierung
+2 Die Beiträge werden ausgerichtet, soweit die Aufwendungen nicht
+durch Beiträge des Bundes oder des Kantons gedeckt sind.
+§ 26 c.17 1 Der Fonds wird bis zum Höchstbetrag von 20 Mio. Fran- Finanzierung
 ken geäufnet durch jährliche Beiträge der Arbeitgeber, die dem Kinderzulagengesetz vom 8. Juni 19588 unterstehen, sowie der Landwirtinnen
 und Landwirte, die landwirtschaftliche Angestellte beschäftigen.
 2 Der Beitrag eines Arbeitgebers oder einer Landwirtin oder eines
@@ -402,21 +399,21 @@ den Beitragssatz fest.
 3 Betriebe, die Lernende nach diesem Gesetz ausbilden oder Beiträge an einen branchenbezogenen Fonds gemäss Art. 60 BBG leisten,
 sind von der Beitragspflicht befreit.
 4 Die Beiträge werden durch die vom Kanton anerkannten Familienkassen und von der kantonalen Familienausgleichskasse eingezogen.
-§ 26 d.16 1 Der Regierungsrat wählt eine Berufsbildungskommis- Berufsbildungssion von neun Mitgliedern auf eine Amtsdauer von vier Jahren. Wie- kommission
-derwahl ist zweimal möglich. Die Wahl bedarf der Genehmigung
-durch den Kantonsrat.
+§ 26 d.17 1 Der Regierungsrat wählt eine Berufsbildungskommis- Berufsbildungssion von neun Mitgliedern auf eine Amtsdauer von vier Jahren. Wieder- kommission
+wahl ist zweimal möglich. Die Wahl bedarf der Genehmigung durch
+den Kantonsrat.
 2 Der Berufsbildungskommission gehören Vertretungen der Organisationen der Arbeitswelt und je eine Vertretung des Bildungsrates
 und der Direktion an.
 3 Die Berufsbildungskommission entscheidet über die Verwendung
 der Mittel.
-§ 26 e.16 1 Die beitragspflichtigen Arbeitgeber gemäss § 26 c er- Auskunftsteilen der Vollzugsbehörde die notwendigen Auskünfte. Sie geben ins- pflicht und
-Strafbestimbesondere bekannt:
+§ 26 e.17 1 Die beitragspflichtigen Arbeitgeber gemäss § 26 c ertei- Auskunftslen der Vollzugsbehörde die notwendigen Auskünfte. Sie geben insbe- pflicht und
+Strafbestimsondere bekannt:
 mungen
 a. die erforderlichen Angaben über ihre Familienausgleichskasse,
 b. die Höhe der AHV-pflichtigen Löhne,
 c. die Beiträge, die an einen branchenbezogenen Fonds gemäss Art. 60
 BBG geleistet werden.
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 9
 
@@ -504,7 +501,7 @@ erheblicher gesellschaftlicher Bedeutung sind.
 denen kein besonderes öffentliches Interesse gemäss Abs. 3 besteht,
 müssen durch die Kursgelder vollständig gedeckt werden.
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 11
 
@@ -540,8 +537,7 @@ f. die Aufsicht durch den Kanton.
 2 Die Verordnung regelt das Verfahren.
 
 B. Kostenübernahme, Kostenanteile und Subventionen
-Kosten
-übernahme
+Kostenübernahme
 und -anteile
 
 § 36.15 1 Der Kanton trägt die ungedeckten anrechenbaren Aufwendungen des in seinem Auftrag durchgeführten Berufsfachschulund Berufsmaturitätsunterrichts.
@@ -591,7 +587,7 @@ angebote
 a. für die schulisch organisierte Grundbildung, wenn die Lernenden
 stipendienrechtlichen Wohnsitz im Kanton haben,
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 13
 
@@ -669,7 +665,7 @@ Besuch eines Berufsvorbereitungsjahres erfüllen, wird kein Schulgeld
 erhoben.
 3 Der Regierungsrat erlässt eine Gebührenordnung.
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 15
 
@@ -707,17 +703,17 @@ c. nichtkantonalen Schulen, soweit es um die Anwendung öffentlichen Rechts geht
 
 Strafurteile
 
-§ 48.15 Spricht eine Behörde gestützt auf Art. 62 oder 63 BBG
-eine Strafe aus, meldet sie das der Direktion.
+§ 48.15 Spricht eine Behörde gestützt auf Art. 62 oder 63 BBG eine
+Strafe aus, meldet sie das der Direktion.
 
 8. Abschnitt: Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 § 49. Folgende Gesetze werden aufgehoben:
-a.15 Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
-21. Juni 1987,
-b.14 Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember
-1984.
+Einführungsgesetz zum Bundesgesetz über die Berufsbildung
+vom 21. Juni 1987,
+b.14, 16 Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
+a.15
 
 16
 
@@ -761,9 +757,10 @@ ABl 2006, 1153.
 14 Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie
 8–15.
 15 Inkrafttreten: 17. August 2009 (OS 64, 389).
-16 Noch nicht in Kraft.
+16 Inkrafttreten: 1. Januar 2011 (OS 65, 912).
+17 Inkrafttreten: 1. Januar 2011 (OS 66, 1).
 2
 
-1. 10. 09 - 66
+1. 4. 11 - 72
 
 17
