@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/174868/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -594,9 +594,9 @@ un délai de 10 jours dès réception du recours.
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
 4 Les notes scolaires, ainsi que l'évaluation chiffrée ou non d'un travail, ne peuvent être revues par l'autorité de recours. Elles ne peuvent pas faire l'objet d'un recours sauf pour motif
 d'illégalité ou d'arbitraire en cas de non-promotion ou de changement d'orientation scolaire exclusivement.
-Art. 59B(18) Recours au Tribunal administratif
+Art. 59B(18) Recours à la chambre administrative de la Cour de justice (20)
 1 Les décisions de la direction générale relatives aux articles 20A et 38A à 38C ainsi que celles relatives à l'orientation scolaire ou à la promotion au degré supérieur peuvent faire l'objet
-d'un recours au Tribunal administratif. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
+d'un recours à la chambre administrative de la Cour de justice(20). Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 2 L’article 59A, alinéa 4, est applicable.
 
 Chapitre VIII(18) Prestations des services de l’office de la jeunesse
@@ -620,8 +620,8 @@ Art. 63(10) Service des loisirs
 scolaire ou de l'inspectrice ou de l'inspecteur spécialisé.(12)
 2 Il organise en outre des activités sportives, artistiques, culturelles et de loisirs lors du congé hebdomadaire ainsi que des camps et autres activités durant les vacances scolaires.
 3 Il informe sur les diverses activités périscolaires organisées à l’intention des jeunes.
-Art. 64(10) Service médico-pédagogique
 
+Art. 64(10) Service médico-pédagogique
 1 Le service médico-pédagogique, compétent pour toutes les questions relatives à l'hygiène et à la santé mentale des mineurs, intervient sur demande des parents, de la directrice ou
 du directeur d'établissement scolaire, de l'inspectrice ou de l'inspecteur spécialisé, du corps enseignant ou d'autres instances, en faveur des enfants qui présentent des difficultés
 particulières de comportement, de relation, de compréhension, d'acquisition ou tout autre problème de développement psychosensoriel.(12)
@@ -771,6 +771,8 @@ n.t. : section 8 du chap. V, 38, section 7 du chap. VI, 73 (note), 73/1;
 a. : 58
 19. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 31.08.2010
+20. n.t. : rectification selon 7C/1, B 2 05 (59B (note), 59B/1)
+01.01.2011
 
 14.09.1995
 23.03.1996
@@ -795,3 +797,4 @@ a. : 58
 30.08.2010
 
 31.08.2010
+01.01.2011
