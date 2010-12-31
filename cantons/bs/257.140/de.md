@@ -3,266 +3,204 @@ jurisdiction: "BS"
 number: "257.140"
 title: "Verordnung über das Informatiksystem der Staatsanwaltschaft"
 lang: "de"
-version: "2006-12-10"
-source: "https://www.lexfind.ch/tolv/19833/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.140/versions/2908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4582"
-format: "pdf"
+format: "lexwork"
 ---
 
-Informatiksystem der Staatsanwaltschaft.V
-
 257.140
 
-Verordnung über das Informatiksystem
-der Staatsanwaltschaft
-Vom 13. Dezember 2005
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf §§ 76 und
-96 Abs. 1 der Strafprozessordnung des Kantons Basel-Stadt vom 8. Januar 19971) sowie auf § 57 Abs. 4 des Polizeigesetzes vom 13. November
-19962), beschliesst:
+Verordnung über das Informatiksystem der Staatsanwaltschaft
 
-i. allgemeine bestimmungen
-Geltungsbereich
-§ 1. Diese Verordnung regelt den Aufbau und die Benutzung des
-Informatiksystems der Staatsanwaltschaft.
-2
-Sie gilt für die Mitarbeitenden der Staatsanwaltschaft und der Kantonspolizei, die ermächtigt sind, auf das Informatiksystem der Staatsanwaltschaft zuzugreifen.
-Zweck des Informatiksystems
-§ 2. Das Informatiksystem der Staatsanwaltschaft dient der Unterstützung der Staatsanwaltschaft und der zuständigen Dienste der Kantonspolizei bei der Erfüllung folgender Aufgaben:
-a) Verhütung und Verfolgung von Straftaten
-b) Statistische Erhebungen und wissenschaftliche Untersuchungen
-c) Auskunftserteilung.
+Vom 2. November 2010 (Stand 1. Januar 2011)
 
-ii. gespeicherte daten
-Grundsatz
-§ 3. Im Informatiksystem der Staatsanwaltschaft werden Grund-,
-Fall- und Verfahrensdaten aufbewahrt.
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1)
-2)
+gestützt auf Art. 6, 95 bis 99, 306f und 308 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^1] sowie auf § 57 Abs. 4 des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetzes, PolG) vom 13. November 1996[^2],
 
-SG 257.100.
-SG 510.100.
+beschliesst:
 
-1
-1. 1. 2007 75
+# I. Allgemeine Bestimmungen
 
-257.140
+###### § 1 Geltungsbereich
 
-Strafprozess · Rechtshilfe · Opferhilfe
+<sup>1</sup> Diese Verordnung regelt den Aufbau und die Benutzung des Informatiksystems der Staatsanwaltschaft.
 
-Grunddaten
-§ 4. Grunddaten sind vollständige Angaben zu natürlichen und
-juristischen Personen.
-2
-Grunddaten werden in Zusammenhang mit Fall- oder Verfahrensdaten gespeichert.
-3
-Es können insbesondere folgende Grunddaten über natürliche Personen gespeichert werden:
-a) Name, Rufname, Vornamen, Geburtsname
-b) Aliasname
-c) Geburtsdatum und Geburtsort
-d) Heimatort(e) und Staatsangehörigkeit(en), Ausländerstatus
-e) Geschlecht
-f) Ausweis und Sprache
-g)2a) Zivilstand und Namen, Vornamen, Ledigennamen und Sprache
-der Ehegattin oder eingetragenen Partnerin oder des Ehegatten
-oder eingetragenen Partners
-h) Wohn- oder Aufenthaltsort, Privat- und Geschäftsadresse
-i) Angaben der Kommunikationsmittel wie Telefon, Fax, E-Mail und
-Pager
-j) Namen, Vornamen, Ledigennamen und Sprache der Eltern
-k) Beruf, Arbeitgeberin oder Arbeitgeber, Inhaberverhältnisse von
-Firmen
-l) Namen, Vornamen und Sprache von Bezugspersonen
-m) gesetzliche Vertretung
-n) Haft- und Festnahmedaten
-o) Alarmhinweise
-p) Personenverbindungen
-q) Personenfahndung
-r) erkennungsdienstliche Daten.
-4
-Es können insbesondere folgende Grunddaten über juristische Personen gespeichert werden:
-a) Name, Sitz, Verwaltungsdomizil und Form
-b) Adressen, Angaben der Kommunikationsmittel
-c) Daten über Inhaberin oder Inhaber, Vertreterin oder Vertreter
-und verantwortliche Personen
-d) Angaben aus dem Handelsregister
-e) Personenverbindungen
-f) Personenfahndung.
+<sup>2</sup> Sie gilt für die Mitarbeitenden der Staatsanwaltschaft, der Kantonspolizei und der Kanzlei des Strafgerichts, die ermächtigt sind, auf das Informatiksystem der Staatsanwaltschaft zuzugreifen.
 
-2a)
+<sup>3</sup> Die Staatsanwaltschaft kann im Rahmen des Bundesgesetzes über die polizeilichen Informationssysteme (Nationaler Polizeiindex) dem Bund und den angeschlossenen Kantonen elektronischen Zugriff auf das Informatiksystem gewähren.
 
-2
+###### § 2 Zweck des Informatiksystems
 
-§ 4 Abs. 3 lit. g in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12.
-2006).
+<sup>1</sup> Das Informatiksystem der Staatsanwaltschaft dient den Zugriffsberechtigten bei der Erfüllung folgender Aufgaben:
 
-Informatiksystem der Staatsanwaltschaft.V
+- a) Verhütung und Verfolgung von Straftaten
+- b) Statistische Erhebungen und wissenschaftliche Untersuchungen
+- c) Auskunftserteilung.
 
-257.140
+# II. Gespeicherte Daten
 
-Falldaten
-§ 5. Falldaten sind Angaben über eine versuchte oder begangene
-Straftat oder über strafbare Vorbereitungshandlungen gemäss
-Art. 260bis StGB und weitere Angaben aus Strafanzeigen, Rapporten
-der Polizei und Meldungen Dritter.
-2
-Es können insbesondere folgende Falldaten gespeichert werden:
-a) Ereignis, Ereignisart, Ereignisdatum, Ereignisort
-b) Behörde, bei der die Anzeige eingereicht wurde, und Anzeigedatum
-c) Tatvorgehen
-d) Personenbeschreibung
-e) Beteiligte
-f) Spuren
-g) Sachschaden
-h) getroffene oder zu treffende Massnahmen
-i) Verbindung zu gleichen Ereignissen
-j) Fahndungshinweise
-k) Verbindung zu Verfahren.
-Verfahrensdaten
-§ 6. Verfahrensdaten sind Daten über angeschuldigte Personen und
-die ihnen vorgeworfenen Straftaten.
-2
-Es können insbesondere folgende Verfahrensdaten gespeichert werden:
-a) Eröffnungs- und Abschlussdatum
-b) Verfahrensstand
-c) angeschuldigte Person und Rechtsvertretung
-d) Verfahrensleitung und Aktenstandort
-e) Verbindung zu Akten, Grund- und Falldaten
-f) Erledigungsart und Erledigungsgrund.
+###### § 3 Grundsatz
 
-3
-1. 1. 2007 75
+<sup>1</sup> Im Informatiksystem der Staatsanwaltschaft werden Grund-, Fall- und Verfahrensdaten aufbewahrt.
 
-257.140
+###### § 4 Grunddaten
 
-Strafprozess · Rechtshilfe · Opferhilfe
+<sup>1</sup> Grunddaten sind vollständige Angaben zu natürlichen und juristischen Personen.
 
-iii. datensicherheit und zugriffsberechtigung
-Datensicherheit
-§ 7. Hinsichtlich der Datensicherheit gilt die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002.
-Zugriffsberechtigung
-§ 8. Die Zugriffsberechtigung unterteilt sich in eine Abfrage- und
-eine Bearbeitungsberechtigung (Erfassungs-, Mutations- und Löschungsberechtigung).
-2
-Sie ist personenbezogen denjenigen Mitarbeitenden der Staatsanwaltschaft und der Kantonspolizei zu erteilen, die sie zur Erfüllung
-ihres Auftrages benötigen.
-3
-Die erste Staatsanwältin oder der erste Staatsanwalt entscheidet
-über Erteilung, Veränderung und Rückzug der Zugriffsberechtigung
-für die einzelne Benutzerin oder den einzelnen Benutzer und erlässt
-die nötigen Weisungen für den Datenzugriff sowie die Datensicherung.
+<sup>2</sup> Grunddaten werden im Zusammenhang mit Fall- oder Verfahrensdaten gespeichert.
 
-iv. rechte der betroffenen personen
-Auskunfts-, Einsichts- und Berichtigungsrecht
-§ 9. Die Rechte der betroffenen Personen richten sich nach dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom
-18. März 1992 oder in hängigen Verfahren nach den entsprechenden
-Verfahrensordnungen.
-Zuständigkeit
-§ 10. Die Staatsanwaltschaft entscheidet über Auskunfts-, Einsichts-,
-Berichtigungs- und Löschungsbegehren.
+<sup>3</sup> Es können insbesondere folgende Grunddaten über natürliche Personen gespeichert werden:
 
-4
+- a) Name, Rufname, Vornamen, Geburtsname
+- b) Aliasname
+- c) Geburtsdatum und Geburtsort
+- d) Heimatort(e) und Staatsangehörigkeit(en), Ausländerstatus
+- e) Geschlecht
+- f) Ausweis und Sprache
+- g) Zivilstand und Namen, Vornamen, Ledignamen und Sprache der Ehegattin oder eingetragenen Partnerin oder des Ehegatten oder eingetragenen Partners
+- h) Wohn- oder Aufenthaltsort, Privat- und Geschäftsadresse
+- i) Angaben der Kommunikationsmittel wie Telefon, Fax, E-Mail und Pager
+- j) Namen, Vornamen, Ledignamen und Sprache der Eltern
+- k) Beruf, Arbeitgeberin oder Arbeitgeber, Inhaberverhältnisse von Firmen
+- l) Namen, Vornamen und Sprache von Bezugspersonen
+- m) gesetzliche Vertretung
+- n) Haft- und Festnahmedaten
+- o) Alarmhinweise
+- p) Personenverbindungen
+- q) Personenfahndung
+- r) erkennungsdienstliche Daten.
 
-Informatiksystem der Staatsanwaltschaft.V
+<sup>4</sup> Es können insbesondere folgende Grunddaten über juristische Personen gespeichert werden:
 
-257.140
+- a) Name, Sitz, Verwaltungsdomizil und Form
+- b) Adressen, Angaben der Kommunikationsmittel
+- c) Daten über Inhaberin oder Inhaber, Vertreterin oder Vertreter und verantwortliche Personen
+- d) Angaben aus dem Handelsregister
+- e) Personenverbindungen
+- f) Personenfahndung.
 
-v. aufbewahrung und löschung von daten
-Aufbewahrung
-§ 11. Die Daten bleiben bis zum Ablauf der für die einzelnen Personenkategorien festgelegten Löschfristen im Informatiksystem der
-Staatsanwaltschaft.
-Löschung
-§ 12. Jeder Vorgang ist bereits bei der Erfassung mit der für die betreffende Personenkategorie festgelegten Löschfrist zu versehen.
-2
-Nach Ablauf der Löschfrist werden die Daten vom System automatisch gelöscht.
-Personen mit laufenden Verfahren
-§ 13. Personen mit laufenden Verfahren sind Angeschuldigte sowie
-Beteiligte (Mittäterin/Mittäter, Gehilfen und Anstiftende).
-2
-Für Personen mit laufenden Verfahren entspricht die Löschfrist der
-Verfolgungsverjährungsfrist des Deliktes.
-3
-Bei rechtskräftiger Verfahrenserledigung durch Einstellung, Freispruch oder Verurteilung sind die in der Kategorie Personen mit laufenden Verfahren gespeicherten Daten mit den gemäss § 15 lit. c–e für
-diese Personenkategorien geltenden Löschfristen zu versehen.
-Personen mit erkennungsdienstlicher Behandlung
-§ 14. Für Personen mit erkennungsdienstlicher Behandlung gelten
-für die automatische Löschung die in § 15 lit. c–e festgelegten Fristen.
-2
-Auf Gesuch der betroffenen Person werden ihre erkennungsdienstlichen Daten nach § 8 Abs. 3 der Verordnung über die erkennungsdienstliche Behandlung gemäss § 76 der Strafprozessordnung vom 2. Dezember 1997 vorzeitig gelöscht.
-3
-In Bezug auf die im Rahmen erkennungsdienstlicher Massnahmen
-erstellten DNA-Profile gelten die Löschfristen des eidgenössischen
-DNA-Profil-Gesetzes vom 20. Juni 2003.
+###### § 5 Falldaten
 
-5
-1. 1. 2007 75
+<sup>1</sup> Falldaten sind Angaben über eine versuchte oder begangene Straftat oder über strafbare Vorbereitungshandlungen gemäss Art. 260<sup>bis</sup> StGB und weitere Angaben aus Strafanzeigen, Rapporten der Polizei und Meldungen Dritter.
 
-257.140
+<sup>2</sup> Es können insbesondere folgende Falldaten gespeichert werden:
 
-Strafprozess · Rechtshilfe · Opferhilfe
+- a) Ereignis, Ereignisart, Ereignisdatum, Ereignisort
+- b) Behörde, bei der die Anzeige eingereicht wurde, und Anzeigedatum
+- c) Tatvorgehen
+- d) Personenbeschreibung
+- e) Beteiligte
+- f) Spuren
+- g) Sachschaden
+- h) getroffene oder zu treffende Massnahmen
+- i) Verbindung zu gleichen Ereignissen
+- j) Fahndungshinweise
+- k) Verbindung zu Verfahren.
 
-Weitere Personenkategorien
-§ 15. Für die folgenden Personenkategorien gelten die nachfolgenden Löschfristen:
-a) Personen mit Haft- oder Straf- 5 Jahre ab Entlassung bzw.
-vollzugsdaten
-Durch- oder Zuführung
-b) Anzeigestellende, Geschädigte, Verfolgungsverjährungsfrist
-Opfer nach OHG sowie deren des Deliktes
-Vertretung
-c) Personen mit Einstellungen bzw.
-Freisprüchen
-– bei Einstellung wegen erwie- 5 Jahre ab dem Datum des Entsener Unschuld, Fehlen des scheids
-Tatbestandes oder Rückzug
-des Strafantrags oder Verzicht
-auf einen Strafantrag
-– bei Einstellung wegen sach- 10 Jahre ab dem Datum des
-licher und/oder örtlicher Un- Entscheids
-zuständigkeit
-– bei Einstellung aus anderen 15 Jahre ab dem Datum des
-Gründen
-Entscheids
-d) Verurteilte
-– bei schweren Delikten (vor- 30 Jahre ab dem Urteilsdatum
-sätzliche Tötung, qualifizierter Raub, Geiselnahme, strafbare Handlungen gegen die
-sexuelle Integrität, Brandstiftung, Beteiligung an einer kriminellen Organisation, qualifizierte Betäubungsmitteldelikte)
-– bei anderen Urteilen des 15 Jahre ab dem Urteilsdatum
-Strafgerichts
-– bei Urteilen des Strafbefehls- 10 Jahre ab dem Urteilsdatum
-richters
-e) Kinder und Jugendliche
-– bei Entscheiden des Jugend- 10 Jahre ab dem Datum des
-strafgerichts und der Jugend- Entscheids
-anwaltschaft
-– bei Strafbefehlen
-5 Jahre ab dem Datum des Entscheids
-– bei Einstellung und Abtretung 5 Jahre ab dem Datum des Entscheids
-f) Brandentdeckende
-Verfolgungsverjährungsfrist
-des Delikts
-g) Tatzeugen
-Verfolgungsverjährungsfrist
-des Delikts
-h) gesetzliche Vertretung
-Verfolgungsverjährungsfrist
-des Delikts
+###### § 6 Verfahrensdaten
 
-6
+<sup>1</sup> Verfahrensdaten sind Daten über beschuldigte Personen und die ihnen vorgeworfenen Straftaten.
 
-Informatiksystem der Staatsanwaltschaft.V
+<sup>2</sup> Es können insbesondere folgende Verfahrensdaten gespeichert werden:
 
-257.140
+- a) Eröffnungs- und Abschlussdatum
+- b) Verfahrensstand
+- c) beschuldigte Person und Rechtsbeistand
+- d) Verfahrensleitung und Aktenstandort
+- e) Verbindung zu Akten, Grund- und Falldaten
+- f) Erledigungsart und Erledigungsgrund.
 
-i) Verdächtige
+# III. Datensicherheits und Zugriffsberechtigung
 
-5 Jahre ab Abbruch der Ermittlungen
-j) Finderin/Finder, Geschäftsinha- 5 Jahre ab dem rechtskräftigen
-bende, Meldeerstattende, Hal- Verfahrensabschluss
-terin/Halter, Verletzte, Verstorbene
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
+###### § 7 Datensicherheit
 
-3)
+<sup>1</sup> Hinsichtlich der Datensicherheit gilt die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002.
 
-Wirksam seit 22. 12. 2005.
+###### § 8 Zugriffsberechtigung
 
-7
-1. 1. 2007 75
+<sup>1</sup> Die Zugriffsberechtigung unterteilt sich in eine Abfrage- und eine Bearbeitungsberechtigung (Erfassungs-, Mutations- und Löschungsberechtigung).
+
+<sup>2</sup> Sie ist personenbezogen denjenigen Mitarbeitenden der Staatsanwaltschaft, der Kantonspolizei und der Kanzlei des Strafgerichts zu erteilen, die sie zur Erfüllung ihres Auftrages benötigen. Der Zugriff über den nationalen Polizeiindex gemäss § 1 Abs. 3 bleibt vorbehalten.
+
+<sup>3</sup> Die erste Staatsanwältin oder der erste Staatsanwalt entscheidet über Erteilung, Veränderung und Rückzug der Zugriffsberechtigungen und erlässt die nötigen Weisungen für den Datenzugriff sowie die Datensicherung.
+
+# IV. Rechte der betroffenen Personen
+
+###### § 9 Auskunfts-, Einsichts- und Berichtigungsrecht
+
+<sup>1</sup> Die Rechte der betroffenen Personen richten sich nach dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 18. März 1992 oder in hängigen Verfahren nach denentsprechenden Verfahrensordnungen.
+
+###### § 10 Zuständigkeit
+
+<sup>1</sup> Die Staatsanwaltschaft entscheidet über Auskunfts-, Einsichts-, Berichtigungs- und Löschungsbegehren.
+
+# V. Aufbewahrung und Löschung von Daten
+
+###### § 11 Aufbewahrung
+
+<sup>1</sup> Die Daten bleiben bis zum Ablauf der für die einzelnen Personenkategorien festgelegten Löschfristen im Informatiksystem der Staatsanwaltschaft.
+
+###### § 12 Löschung
+
+<sup>1</sup> Jeder Vorgang ist bereits bei der Erfassung mit der für die betreffende Personenkategorie festgelegten Löschfristen zu versehen.
+
+<sup>2</sup> Nach Ablauf der Löschfrist werden die Daten vom System automatisch gelöscht.
+
+###### § 13 Personen mit laufenden Verfahren
+
+<sup>1</sup> Personen mit laufenden Verfahren sind beschuldigte Personen sowie Beteiligte (Mittäterin/Mittäter, Gehilfen und Anstiftende).
+
+<sup>2</sup> Für Personen mit laufenden Verfahren entspricht die Löschfrist der Verfolgungsverjährungsfrist des Deliktes.
+
+<sup>3</sup> Bei rechtskräftiger Verfahrenserledigung durch Nichtanhandnahme, Einstellung, Freispruch oder Verurteilung sind die in der Kategorie Personen mit laufenden Verfahren gespeicherten Daten mit den gemäss § 15 lit. c-e für diese Personenkategorien geltenden Löschfristen zu versehen.
+
+###### § 14 Personen mit erkennungsdienstlicher Behandlung
+
+<sup>1</sup> Für Personen mit erkennungsdienstlicher Behandlung gelten für die automatische Löschung die in Art. 261 StPO festgelegten Fristen.
+
+<sup>2</sup> In Bezug auf die im Rahmen erkennungsdienstlicher Massnahmen erstellten DNA-Profile gelten die Löschfristen des eidgenössischen DNA-Profil-Gesetzes vom 20. Juni 2003. Diese gelten auch für die erkennungsdienstlichen Daten.
+
+###### § 15 Weitere Personenkategorien
+
+<sup>1</sup> Für die folgenden Personenkategorien gelten die nachfolgenden Löschfristen:
+
+- a) Personen mit Haft- oder Strafvollzugs-Daten: 5 Jahre ab Entlassung bzw. Durch- oder Zuführung
+- b) Anzeigestellende, Geschädigte, Opfer nach OHG sowie deren Vertretung: Verfolgungsverjährungsfrist des Deliktes
+- c) Personen mit Nichtanhandnahme, Einstellungen bzw. Freisprüchen: Verfolgungsverjährungsfrist des Deliktes
+- d) Verurteilte
+  -  bei schweren Delikten (vorsätzlilcher Tötung, qualifizierter Raub, Geiselnahme, strafbare Handlungen gegen die sexuelle Integrität, Brandstiftung, Beteiligung an einer kriminellen Organisation, qualifizierte Betäubungsmitteldelikte): 30 Jahre ab dem Urteilsdatum
+  -  bei anderen Urteilen des Strafgerichts: 15 Jahre ab dem Urteilsdatum
+  -  bei Strafbefehlen: 10 Jahren ab dem Urteilsdatum
+- e) Kinder und Jugendliche
+  -  bei verurteilenden Entscheiden des Jugendstrafgerichts: 10 Jahre ab dem Datum des Entscheids
+  -  [^3]
+  -  bei Strafbefehlen bei Verbrechen und Vergehen: 10 Jahre ab dem Datum des Entscheids
+  -  bei Übertretungen: 5 Jahre ab dem Datum des Entscheids
+  -  bei Freispruch, Einstellung oder Abtretung: 5 Jahre ab dem Datum des Entscheids
+- f) Brandentdeckende: Verfolgungsverjährungsfrist des Deliktes
+- g) Tatzeuginnen und Tatzeugen: Verfolgungsverjährungsfrist des Deliktes
+- h) gesetzliche Vertretung: Verfolgungsverjährungsfrist des Deliktes
+- i) Verdächtige: 5 Jahre ab Abbruch der Ermittlungen
+- j) Finderin und Finder, Geschäftsinhabende, Meldeerstattende, Halterin und Halter, Verletzte, Verstorbene: 5 Jahre ab dem rechtskräftigen Verfahrensabschluss
+
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über das Informatiksystem der Staatsanwaltschaft vom 13. Dezember 2005 aufgehoben.
+
+KB 06.11.2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.11.2010 | 01.01.2011 | Erlass | Erstfassung | KB 06.11.2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.11.2010 | 01.01.2011 | Erstfassung | KB 06.11.2010 |
+
+[^1]: SR 312.0.
+[^2]: SG 510.100.
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
