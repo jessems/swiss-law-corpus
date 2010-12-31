@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.16"
 title: "Vertrag zwischen dem Kanton Obwalden und der Kantonsspital Aarau AG über die Zusammenarbeit im Bereich der Neurochirurgie und die Abgeltung der Leistungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/67675/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13193"
 format: "pdf"
 ---
@@ -64,11 +64,19 @@ Luzern) dafür besorgt, dass der Eingriff bzw. die Behandlung in einem
 anderen Spital vorgenommen wird. Dabei sind in erster Linie die
 Vertragsspitäler des Kantons Obwalden – die Klinik St. Anna Luzern und
 das Universitätsspital Bern – zu berücksichtigen.
+1
+
+2
+
+Nicht im ABl, geändert durch Nachtrag zum RRB über die Vereinbarung mit der
+Kantonsspital Aarau AG vom 14. Dezember 2010 (Änderung vom 30. November
+2010), in Kraft seit 1. Januar 2011 (ABl 2010, 2448)
+Seit 1. Juli 2008 in Zuständigkeit des Finanzdepartements
 
 Vertrag zwischen dem Kt. Obwalden und der Kantonsspital Aarau AG
-über die Zusammenarbeit im Bereich der Neurochirurgie
+über die Zusammenarbeit im Bereich der Neurochirurgie und die
+Abgeltung der Leistungen
 832.16
-
 Art. 4
 
 Notfälle und Beratung
@@ -128,12 +136,13 @@ Transportes zuständig.
 Rückverlegung des Patienten wird Ende Mai des Folgejahres für diese
 Fälle eine pauschale Rückvergütung vorgenommen. Diese berechnet
 sich aus der Differenz zwischen der kalkulierten (Soll) und effektiv
-
-Vertrag zwischen dem Kt. Obwalden und der Kantonsspital Aarau AG
-über die Zusammenarbeit im Bereich der Neurochirurgie
-832.16
 erreichten (Ist) Aufenthaltsdauer, multipliziert mit der Tagespauschale
 von CHF 400.–.
+
+Vertrag zwischen dem Kt. Obwalden und der Kantonsspital Aarau AG
+über die Zusammenarbeit im Bereich der Neurochirurgie und die
+Abgeltung der Leistungen
+832.16
 Art. 8
 
 Qualitätssicherung und Wirtschaftlichkeit
@@ -179,115 +188,168 @@ Die beigefügten Anhänge sind integrierender Bestandteil dieses Vertrages:
 Anhang 1: Tarife Wohnkanton und Regeln für die Abrechnung,
 Anhang 2: In der Pauschale inbegriffene Leistungen.
 
-Vertrag zwischen dem Kt. Obwalden und der Kantonsspital Aarau AG
-über die Zusammenarbeit im Bereich der Neurochirurgie
-832.16
-
 Anhang 1 / Tarife Wohnkanton und Regeln für die Abrechnung
-A. Tarife im Bereich Neurochirurgie, gültig ab 1. Januar 2006
-Die Abrechnung erfolgt grundsätzlich mittels «mipp»-Fallpauschalen. Für die
-nicht mit «mipp» abrechenbaren Fälle (kein «mipp»-Pfad, Vorliegen von
+A
+
+Tarife im Bereich Neurochirurgie, gültig ab 01.01.20113
+
+Die Abrechnung erfolgt grundsätzlich mittels »mipp>-Fallpauschalen. Für die
+nicht mit »mipp> abrechenbaren Fälle (kein »mipp>-Pfad, Vorliegen von
 Ausschlusskriterien gemäss Pfadbeschrieb) kommen die allgemeinen
 Klinikpfade zur Anwendung.
-Die neuen Pfade sowie angepassten Preise werden jeweils vom
-Departement für Gesundheit und Soziales des Kantons Aargau per Ende
-Jahr bzw. zu Beginn des neuen Jahres kommuniziert.
-Lfd. Pfad-IdenNr.
-tifikation
-103
-104
-105
-106
+Die neuen Pfade sowie angepassten Preise werden jeweils auch vom
+Departement für Gesundheit und Soziales des Kt. Aargau per Ende Jahr
+bzw. zu Beginn des neuen Jahres kommuniziert.
 
-KSA601
-KSA602
-KSA603
-KSA604
+3
 
-107
+Fassung von Anhang 1 Bst. A gemäss Nachtrag vom 14. Dezember 2010 (erneuerter
+Anhang vom 30. November 2010)
 
-KSA605
+Vertrag zwischen dem Kt. Obwalden und der Kantonsspital Aarau AG
+über die Zusammenarbeit im Bereich der Neurochirurgie und die
+Abgeltung der Leistungen
+832.16
 
-108
-109
-110
-
-KSA606
-KSA607
-KSA608
-
-111
-112
-113
-114
-115
-116
-117
-118
-119
-120
-
-KSA609
-KSA610
-KSA611
-KSA612
-KSA613
-KSA614
-KSA615
-KSA616
-KSA641
-KSA642
+PfadIdentifikation
 
 Pfad-Bezeichnung
 
 Betrag
 in CHF
 
-LDH bei stabiler LWS mit Operation
+KSA601
+
+LDH mit Operation
+
+7'418
+
+KSA602
+
 Hypophysentumor mit Operation
-SAB (Clipping, Coiling oder konservative Th.)
-Intracerebrales Hämatom (spontan), kons. Th.,
-max. ICP-Sonde
-Intracerebrales Hämatom (spontan) mit
-Operation
+
+15'578
+
+KSA603
+
+SAB / AVM: Clipping (immer), Coiling od. konservative
+Th. mit Hosp. ≥ 5 Tg.
+47'590
+
+KSA604
+
+Spontane intrazerebrale Blutung, kons. Th., max. ICPSonde
+19'942
+
+KSA605
+
+Spontane intrazerebrale Blutung mit Kraniotomie
+
+35'664
+
+KSA606
+
 Intracranieller Tumor, Hirnabszess m./o. Op.
-Instab. LWS od. lumb. Stenose mit Operation
-Hydrocephalus m. Operation (Shunt- und
-Shunt-Revision)
+
+20'562
+
+KSA607
+
+Lumb. Stenose / instabile WS mit Operation
+
+11'011
+
+KSA608
+
+Hydrocephalus
+Revision)
+
+m.
+
+Operation
+
+(Shunt-
+
+od.
+
+Shunt14'683
+
+KSA609
+
 ZDH od. zerv. Stenose mit Operation
-Stationäre Abklärung ≤ 5 Tage
+
+10'717
+
+KSA610
+
+Stat. Myelografie; CAG od. lumb. Infusionstest, Hosp. ≤
+4 Tg.
+
+3'358
+
+KSA611
+
 SHT leicht (GCS 14-15)
+
+4'334
+
+KSA612
+
 SHT mittelschwer (GCS 9-13) m./o. Op.
+
+15'176
+
+KSA613
+
 SHT schwer (GCS 3-8) m./o. Op.
+
+32'739
+
+KSA614
+
 Chron. Subduralhämat./ Hygrom mit Operation
-Spinaler Tumor mit Operation
+
+10'126
+
+KSA615
+
+Spinaler Tumor (WK-Tumor, RK-Tumor epi- oder
+intradural) mit Operation
+16'494
+
+KSA616
+
 Schädeldachdefekt mit Operation
+
+KSA617
+
+SAB/AVM: kons.Th. od. Coiling mit Hosp.≤ 4 Tg., ICP Sonde in 70%
+12'984
+
+KSA641
+
 Allg. Klinikpfad ohne IPS: Neurochirurgie
+
+4'762
+
+KSA642
+
 Allg. Klinikpfad mit IPS: Neurochirurgie
 
-6 937
-12 810
-58 705
-16 233
-29 294
-18 276
-10 038
-13 421
-10 455
-2 040
-2 685
-23 405
-42 738
-8 567
-21 506
-8 463
-7 302
-21 439
+18'766
+
+KSA643
+
+Allg. Klinikpfad VKL: Neurochirurgie
+
+2'157
+
+10'715
 
 In den Pauschalen nicht enthalten sind alle zwischen H+ Die Spitäler der
 Schweiz und dem Schweizerischen Verband für Gemeinschaftsaufgaben
 der Krankenversicherer (SVK) tarifierten Leistungen wie Dialysen,
-Transplantationen usw., welche gemäss den dort vereinbarten Taxen
+Transplantationen usw., welche gemäss den vereinbarten Taxen separat
 verrechnet werden sowie Rettungs- und Transportkosten.
 B. Regeln für die Abrechnung
 Für die Abrechnung gelten die folgenden Regeln:
@@ -302,7 +364,8 @@ c. Durch Urlaub unterbrochene Aufenthalte werden als ein Fall
 abgerechnet.
 
 Vertrag zwischen dem Kt. Obwalden und der Kantonsspital Aarau AG
-über die Zusammenarbeit im Bereich der Neurochirurgie
+über die Zusammenarbeit im Bereich der Neurochirurgie und die
+Abgeltung der Leistungen
 832.16
 d. Pro Fall (Austritt) kann eine Pauschale verrechnet werden. Interne
 Verlegungen gelten nicht als neue Fälle. Werden Patientinnen und
@@ -339,9 +402,3 @@ Rahmen dieses Vertrages dienen.
 d. Die Kosten für verwendete Implantate.
 e. Grund- und Behandlungspflege.
 f. Hotellerie.
-
-1
-2
-
-Nicht im ABl
-Seit 1. Juli 2008 in Zuständigkeit des Finanzdepartements
