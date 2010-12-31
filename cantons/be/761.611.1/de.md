@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/106386/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -197,29 +197,54 @@ Fahrzeugausweisen und Kontrollschildern zugelassen werden, die Steuern im Verhä
 erbrachten Wettbewerbsdiensten. Das Strassenverkehrs- und Schifffahrtsamt schliesst für den
 vereinfachten Bezug der Steuern ein entsprechendes Abkommen ab. Die zu entrichtende Steuer ist
 periodisch zu überprüfen. [Fassung vom 28. 2. 2007]
-Art. 15
+Art. 15 [Fassung vom 28. 4. 2010]
 Invalidität
-1 Auf Gesuch hin werden Fahrzeughalterinnen und Fahrzeughalter, welche Leistungen nach Ziffer 10 des
+1 Die Voraussetzungen für eine Ausnahme von der Steuerpflicht nach Artikel 3 Absatz 2 Buchstabe d des
 
-Anhangs zur Verordnung vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die
-Invalidenversicherung [SR 831.232.51] (HVI) oder einer Hilflosenentschädigung der AHV, IV oder nach
-UVG [SR 832.20] erhalten, von der Steuerpflicht für ein Motorfahrzeug ausgenommen.
-2 Ist eine Person zufolge Invalidität auf ein Motorfahrzeug angewiesen, ohne selbst Fahrzeughalterin oder
+Gesetzes vom 12. März 1998 über die Besteuerung der Strassenfahrzeuge (BSFG [BSG 761.611]) gelten
+als erfüllt, wenn eine Behinderung der Fortbewegungsfähigkeit in dem Sinne vorliegt, dass
+a
 
-Fahrzeughalter zu sein, so wird unter den Voraussetzungen gemäss Absatz 1 auf Gesuch hin ein
-Motorfahrzeug des gleichen Haushalts von der Steuerpflicht ausgenommen.
-3 Die Gesuchstellerin oder der Gesuchsteller belegt durch Verfügungen der zuständigen Behörde das
+die normale Fortbewegung ohne Hilfsmittel oder Hilfsperson praktisch verunmöglicht ist oder
 
-Vorhandensein der Voraussetzungen nach Absätzen 1 und 2.
-4 Bringt die Gesuchstellerin oder der Gesuchsteller ein ärztliches Zeugnis bei, das eine schwere
+b
 
-Behinderung der Fortbewegungsfähigkeit attestiert, d. h. bestätigt, dass die normale Fortbewegung ohne
-Hilfsmittel praktisch verunmöglicht ist, gelten die Voraussetzungen für eine Ausnahme von der
-Steuerpflicht als erfüllt.
-5 Bestehen Zweifel über die Erfüllung der Voraussetzungen für die Ausnahme von der
+die Person aufgrund der Art ihrer Behinderung zur Teilnahme am täglichen gesellschaftlichen
+Leben und zur Pflege regelmässiger sozialer Kontakte auf die Verwendung eines Motorfahrzeugs
+zwingend angewiesen ist.
+
+2 Die Ausnahme von der Steuerpflicht wird durch die Bezugsbehörde auf Gesuch hin festgestellt. Die
+
+Gesuchstellerin oder der Gesuchsteller belegt das Vorliegen der Voraussetzungen durch ein qualifiziertes
+ärztliches Zeugnis, das eine Behinderung der Fortbewegungsfähigkeit im Sinne von Absatz 1 bestätigt,
+oder die Verfügung einer Behörde über die Ausrichtung von Hilflosenentschädigung aufgrund einer
+Behinderung in der Fähigkeit zur Fortbewegung und Kontaktaufnahme.
+3 Bestehen Zweifel über das Vorliegen der Voraussetzungen für die Ausnahme von der
 
 Motorfahrzeugsteuerpflicht, kann die Bestätigung durch eine vertrauensärztliche Untersuchung verlangt
-werden. [Eingefügt am 20. 10. 2004]
+werden.
+Art. 15a [Eingefügt am 28. 4. 2010]
+Gemeinsamer Haushalt
+1 ist eine Person infolge Invalidität auf ein Motorfahrzeug angewiesen, ohne selbst Fahrzeughalterin oder
+
+Fahrzeughalter zu sein, so wird unter den Voraussetzungen von Artikel 15 auf Gesuch hin ein Fahrzeug
+des gleichen Haushalts von der Steuerpflicht ausgenommen.
+2 Der gemeinsame Haushalt mit der von der Motorfahrzeugsteuerpflicht ausgenommenen Person besteht
+
+bei
+a
+
+gemeinsamer Wohnung,
+
+b
+
+einer anderen Wohnung im gleichen Gebäude,
+
+c
+
+einer Wohnung in einem anderen Gebäude auf demselben oder einem benachbarten
+Grundstück.
+
 Art. 16
 Linienverkehr
 1 Auf Gesuch hin werden Fahrzeughalterinnen oder Fahrzeughalter nach Artikel 3 Absatz 2 Buchstabe c
@@ -250,6 +275,7 @@ Strassenverkehrs- und Schifffahrtsamt periodisch überprüft. Eine umfassende Ko
 der periodischen Überprüfung namentlich auch im Rahmen der Erbringung von Dienstleistungen im
 Zusammenhang mit der Zulassung von Fahrzeugen zum Strassenverkehr erfolgen.
 Art. 19
+
 Gesuche
 1 Gesuche nach Artikel 3 Absatz 2 Buchstabe c des Gesetzes über die Besteuerung der
 
@@ -263,7 +289,6 @@ gesuchstellende Person sowie das betreffende Fahrzeug zu enthalten. Die Gesuche 
 sind anlässlich der Immatrikulation eines Fahrzeuges schriftlich einzureichen. Innerhalb der verfügten
 Befreiungsdauer gilt die Befreiung jeweils für ein Fahrzeug.
 Art. 20
-
 Zusätzliche Beweismittel
 Das Strassenverkehrs- und Schifffahrtsamt ist befugt, im Rahmen des Prüfungs- und Kontrollverfahrens
 weitere Auskünfte bei der Gesuchstellerin oder beim Gesuchsteller einzuholen und Unterlagen
@@ -305,6 +330,7 @@ Art. 25
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21], Anhang
 VB «Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes (SVSA)», wird wie folgt geändert:
 Art. 26
+
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft.
 Bern, 28. Oktober 1998
@@ -315,7 +341,6 @@ Anhang
 28.10.1999 V
 BAG 98–77, in Kraft am 1. 1. 1999
 Änderungen
-
 20.10.2004 V
 Strassenverkehrsverordnung, BAG 04–84 (Art. 71), in Kraft am 1. 1. 2005
 28.2.2007 V
@@ -324,3 +349,9 @@ BAG 07–37, in Kraft am 1. 6. 2007
 BAG 10–9, aufgehoben durch BAG 10–82
 20.10.2010 V
 BAG 10–82, in Kraft am 1. 12. 2010
+28.4.2010 V
+BAG 10–38, in Kraft am 1. 1. 2011
+Übergangsbestimmung
+Bestehende Ausnahmen von der Motorfahrzeugsteuerpflicht, welche den Voraussetzungen nach den
+Artikeln 15 und 15a nicht mehr entsprechen, bleiben bis zum Ablauf der in der Verfügung festgehaltenen
+Geltungsdauer bestehen.

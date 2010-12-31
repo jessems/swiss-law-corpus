@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/106386/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -189,28 +189,50 @@ conducteurs (OVCC) [RS 514.31] désigne les véhicules automobiles de la Conféd
 bernois, la Poste Suisse, en sa qualité d’établissement de la Confédération, verse la taxe en proportion
 des services soumis à concurrence qu’elle a fournis. L’OCRN conclut à cet égard un accord pour une
 perception simplifiée. La taxe est revue périodiquement. [Teneur du 28. 2. 2007]
-Art. 15
+Art. 15 [Teneur du 28. 4. 2010]
 Invalidité
-1 Sur demande, les détenteurs et détentrices de véhicules qui reçoivent des prestations au sens du chiffre
+1 Les conditions d'une exonération des taxes sur la circulation routière selon l'article 3, alinéa 2, lettre d de
 
-10 de l'annexe à l'ordonnance du 29 novembre 1976 concernant la remise de moyens auxiliaires par
-l'assurance-invalidité (OMAI) [RS 831.232.51] ou touchant une allocation pour impotence de l'AVS, de l'AI
-ou relevant de la LAA [RS 832.20], sont exonérés de la taxe pour un véhicule à moteur.
-2 Si, en raison d'invalidité, une personne est tributaire d'un véhicule à moteur sans en être elle-même
+la loi du 12 mars 1998 sur l'imposition des véhicules routiers (LIV) [RSB 761.611] sont considérées comme
+remplies en présence d'une déficience motrice, dans le sens où
+a
 
-détentrice, un véhicule à moteur du même ménage sera, sur demande, exonéré de la taxe si les conditions
-figurant au 1er alinéa sont remplies.
+une motilité normale est pratiquement impossible sans recours à des moyens auxiliaires ou sans
+l'aide d'une autre personne; ou que
 
-3 Le requérant ou la requérante prouve au moyen de décisions de l'autorité compétente que les
+b
 
-conditions figurant aux 1er ou 2e alinéas sont remplies.
-4 Les conditions requises pour l'exonération de la taxe sont considérées comme remplies si le requérant
+la personne concernée est, en raison de son type de handicap, tributaire d'un véhicule à moteur
+pour mener une vie sociale au quotidien et entretenir des contacts sociaux réguliers.
 
-ou la requérante présente un certificat médical attestant une grave déficience motrice, c'est-à-dire
-confirmant qu'une motilité normale est pratiquement impossible sans recours à des moyens auxiliaires.
-5 Si des doutes subsistent quant aux conditions requises pour l’exonération de la taxe sur la circulation
+2 L'autorité de perception constate sur demande l'exonération. Le requérant ou la requérante prouve que
 
-routière, une attestation peut être exigée de la part d’un médecin-conseil. [Introduit le 20. 10. 2004]
+les conditions requises sont remplies par un certificat médical qualifié attestant une déficience motrice au
+sens de l'alinéa 1 ou par une décision d'une autorité concernant l'octroi d'une allocation pour impotent
+fondée sur un handicap dans la capacité de se déplacer ou d'établir des contacts.
+3 En cas de doute quant aux conditions requises pour l'exonération des taxes sur la circulation routière,
+
+une attestation peut être exigée de la part d'un médecin-conseil.
+Art. 15a [Introduit le 28. 4. 2010]
+Ménage commun
+1 Si, pour cause d'invalidité, une personne est tributaire d'un véhicule à moteur sans en être elle-même
+
+détentrice, un véhicule à moteur du même ménage sera, sur demande, exonéré des taxes si les conditions
+prévues à l'article 15 sont remplies.
+2 Il y a ménage commun avec la personne exonérée des taxes sur la circulation routière en cas de
+
+a
+
+logement commun,
+
+b
+
+logement séparé dans un même bâtiment,
+
+c
+
+logement dans un autre bâtiment sis sur le même immeuble ou sur un immeuble voisin.
+
 Art. 16
 Trafic de ligne
 1 Sur demande, les détenteurs et détentrices de véhicules mentionnés à l'article 3, 2e alinéa, lettre c de la
@@ -253,6 +275,7 @@ contenir les données complètes du détenteur ou de la détentrice du véhicule
 et du véhicule concerné. Les demandes et attestations sont présentées par écrit lors de l'immatriculation
 du véhicule. L'exonération de la taxe est accordée pour un seul véhicule pour la période d'exonération
 fixée.
+
 Art. 20
 Moyens de preuve complémentaires
 L'Office de la circulation routière et de la navigation est habilité, dans le cadre de la procédure d'examen
@@ -305,6 +328,7 @@ le président: Annoni
 le chancelier: Nuspliger
 Appendice
 28.10.1998 O
+
 ROB 98–77; en vigueur dès le 1. 1. 1999
 Modifications
 20.10.2004 O
@@ -313,6 +337,10 @@ ROB 04–84 ( art. 71); O cantonale sur la circulation routière (OCCR); en vigu
 ROB 07–37; en vigueur dès le 1. 6. 2007
 16.12.2009 O
 ROB 10–9; abrogé par ROB 10–82
-
+28.4.2010 O
+ROB 10–38; en vigueur dès le 1. 1. 2011
+Disposition transitoire
+Les exonérations qui ne remplissent plus les conditions prévues aux articles 15 et 15a sont maintenues
+jusqu'à l'échéance fixée dans la décision.
 20.10.2010 O
 ROB 10–82; en vigueur dès le 1. 12. 2010
