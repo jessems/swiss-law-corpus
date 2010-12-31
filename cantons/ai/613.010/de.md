@@ -3,24 +3,26 @@ jurisdiction: "AI"
 number: "613.010"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187691/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1066"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
-603
+613.010
 
 Finanzausgleichsverordnung
 (FAV)
 vom 7. Oktober 20021
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
 Art. 9 des Finanzausgleichsgesetzes vom 28. April 2002 (FAG),2
 beschliesst:
+
 I. Allgemeine Bestimmungen
 
 Art. 1
@@ -35,7 +37,8 @@ Gesamtsteuerbelastung
 Die tiefste Gesamtsteuerbelastung soll nicht mehr als 20 % davon abweichen.
 Art. 2
 
-Aktive Schulgemeinden im Sinne der Finanzausgleichsgesetzgebung sind Schulgemeinden, die unter Vorbehalt von Art. 3 dieser Verordnung eine eigene Schule führen.
+Aktive Schulgemeinden im Sinne der Finanzausgleichsgesetzgebung sind Schulgemeinden, die unter Vorbehalt von Art. 3 dieser Verordnung eine eigene Schule
+führen.
 
 Aktive Schulgemeinden
 
@@ -49,21 +52,20 @@ Art. 4
 
 Die Steuerkraft im Sinne dieser Verordnung ergibt sich aus der Einkommens- und
 Vermögenssteuer für natürliche Personen sowie der Gewinn- und Kapitalsteuer für
-juristische Personen (Steuer-Soll), umgerechnet auf 100 Steuerpunkte. Der jeweilige
-Stichtag ist der 31. Dezember vor dem Auszahlungsjahr.
+juristische Personen (Steuer-Soll), umgerechnet auf 100 Steuerpunkte. Der jeweilige Stichtag ist der 31. Dezember vor dem Auszahlungsjahr.
 2
 
-Als Auszahlungsjahr im Sinne dieser Verordnung gilt dasjenige Jahr, in welchem die
-Finanzausgleichszahlungen auf der Basis der Vorjahre vorgenommen werden.
+Als Auszahlungsjahr im Sinne dieser Verordnung gilt dasjenige Jahr, in welchem
+die Finanzausgleichszahlungen auf der Basis der Vorjahre vorgenommen werden.
 
-1 Mit Revision vom 25. Oktober 2004.
+1 Mit Revisionen vom 25. Oktober 2004 und 8. Februar 2010.
 2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
 
 Berechnungsgrundlagen
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-603
+613.010
 
 2
 
@@ -74,6 +76,7 @@ Bezirke
 
 Die massgebende Steuerkraft pro Einwohner* ergibt sich aus dem einfachen arithmetischen Mittelwert der Steuerkraft pro Einwohner. Die Bezirke, die unterhalb der
 massgebenden Steuerkraft liegen, werden auf diese angehoben.
+
 1
 
 2
@@ -96,8 +99,9 @@ Schulgemeinden
 1
 
 Die Steuerkraft pro Person der finanzschwachen Schulgemeinden wird bis maximal
-auf den gewogenen arithmetischen Mittelwert der fünf finanzstärksten Schulgemeinden (Gesamtsteuerkraft geteilt durch die Gesamteinwohnerzahl) angehoben. Für
-den Steuerkraftausgleich wird pro Jahr die Gesamtsumme von Fr. 2'400'000.— aufgewendet.
+auf den gewogenen arithmetischen Mittelwert der fünf finanzstärksten Schulgemeinden (Gesamtsteuerkraft geteilt durch die Gesamteinwohnerzahl) angehoben.
+Für den Steuerkraftausgleich wird pro Jahr die Gesamtsumme von Fr. 2'400'000.—
+aufgewendet.
 1. Schritt:
 Berechnung der Steuerkraft pro Einwohner der Schulgemeinden im
 Sinne von Art. 3 Abs. 2 des Finanzausgleichsgesetzes.
@@ -116,18 +120,17 @@ Schritt ermittelten Resultat multipliziert.
 Das im vierten Schritt ermittelte Resultat geteilt durch 100 und multipliziert mit dem einfachen arithmetischen Mittelwert aller Steuerpunkte
 vor dem Auszahlungsjahr (Ein Promille Liegenschaftssteuer = 10
 Steuerpunkte) ergibt den Finanzausgleichsbetrag in Franken.
-
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Ge schlechter.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
-
-603
-
 2
 
 Aktive Schulgemeinden erhalten unabhängig ihrer Steuerkraft für jeden Schüler
-(Kindergarten, Primarschule, Kleinklassen, Realschule, Sekundarschule, Gymnasium 1. - 3. Klasse) einen Betrag von Fr. 200.— pro Jahr. Massgebend ist die Anzahl
+(Kindergarten, Primarschule, Kleinklassen, Realschule, Sekundarschule, Gymnasi* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+3
+
+613.010
+
+um 1. - 3. Klasse) einen Betrag von Fr. 200.— pro Jahr. Massgebend ist die Anzahl
 Schüler gemäss Schülerstatistik des betreffenden Jahres, welches dem Auszahlungsjahr vorangeht.
 3
 
@@ -141,8 +144,7 @@ Aktive Schulgemeinden erhalten pro anzahlmässig überdurchschnittlichen Schüle
 Gesamtbevölkerung) einen Betrag von Fr. 3'000.— pro Jahr. Diese Beträge werden
 prozentual gekürzt, sofern deren Gesamtsumme den Betrag von Fr. 300'000.— pro
 Jahr übersteigt. Massgebend ist die Anzahl Schüler gemäss Schülerstatistik des
-betreffenden Jahres und die Einwohnerzahl vom 31. Dezember des Jahres, welches
-dem Auszahlungsjahr vorangeht.
+betreffenden Jahres und die Einwohnerzahl vom 31. Dezember des Jahres, welches dem Auszahlungsjahr vorangeht.
 5
 
 Die Finanzausgleichszahlungen werden über den Aufwand der laufenden Rechnung des Erziehungsdepartementes finanziert.
@@ -172,9 +174,9 @@ Gesamtsumme von Fr. 100'000.— nicht überschreiten.
 
 Härtefälle Schulgemeinden
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-603
+613.010
 
 4
 
@@ -199,6 +201,21 @@ Aufwendungen gemäss Anhang I zur Schulverordnung vom 19. November 1984
 gelten bis zum Inkrafttreten der neuen Schulverordnung die Subventionssätze des
 Jahres 2002.
 Art. 121
+
+Übergang nach
+Einführung der
+Entflechtung
+
+1
+
+Die Übergangsbeiträge nach Art. 10 des Finanzausgleichsgesetzes (FAG) vom
+28. April 2002 richten sich nach dem Verlust an Finanzausgleichsleistungen, unter
+Berücksichtigung der Entlastungen und Belastungen, die mit der Aufgaben- und
+Finanzentflechtung kommen. Der ermittelte Verlust wird im ersten Jahr zu 100 %, im
+zweiten Jahr zu 70 %, im dritten Jahr zu 30 % und im vierten Jahr zu 20 % ausgeglichen.
+2
+
+Die Standeskommission legt den Ausgleichsbeitrag fest.
 Art. 13
 
 Inkrafttreten
@@ -206,4 +223,4 @@ Inkrafttreten
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 2003 in
 Kraft.
 
-1 Aufgehoben durch GrRB vom 25. Oktober 2004.
+1 Aufgehoben durch GrRB vom 25. Oktober 2004. Eingefügt durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
