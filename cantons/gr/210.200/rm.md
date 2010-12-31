@@ -3,341 +3,499 @@ jurisdiction: "GR"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49241/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49250/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9292"
 format: "pdf"
 ---
 
 210.200
 
-Lescha introductiva tar il dretg d'obligaziuns
-svizzer 1)
-dals 20 d'october 2004
+Lescha introductiva tar il dretg d'obligaziuns svizzer 1)
+dals 20-10-2004 (versiun dals 01-01-2011)
+
 Il cussegl grond dal chantun Grischun,
-sa basond sin l'art. 31 da la constituziun chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 29 da zercladur
-2004 3),
+sa basond sin l'art. 31 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 29 da zercladur 2004 3),
 concluda:
 
-I.
-
-Disposiziuns generalas
-
-Art. 1
-La presidenta u il president da la dretgira districtuala decida en la proce- Giurisdicziun
-dura da la giurisdicziun voluntara davart ils suandants cas dal dretg d'obli- voluntara
-1. cumpetenzas
-gaziuns 4):
-1. art. 83 al. 2, fixaziun d'in termin per la prestaziun da garanzia;
-2. art. 92, fixaziun dal lieu da deposit da la chaussa debitada;
-3. art. 93, permissiun da vender la chaussa debitada e da deponer il retgav;
-4. art. 98 al. 3, autorisaziun a la creditura u al creditur concernent l'execuziun d'uffizi;
-5. art. 107 al. 1, fixaziun d'in termin en cas da retard da la debitura u dal
-debitur;
-6. art. 168, deposit en cas da cessiun;
-7. art. 175 al. 3, prestaziun da garanzia en cas da la surpigliada dal debit;
-8. art. 202 al. 1, procedura preliminara en cas d'ina garanzia tar il commerzi da muvel;
-9. art. 204 al. 2 e 3, constataziun dal causal ed ordinaziun da la vendita
-en cas da reclamaziuns concernent chaussas furnidas;
-
-1) CS 220
-2) DG 110.100
-3) pagina 1027
-4) CS 220
-
-1-1-2011
-
+1. Disposiziuns generalas
+Art. 1 *
+Object
 1
-
-210.200
-
-Lescha introductiva tar il dretg d'obligaziuns svizzer
-10. art. 226k, art. 228, prolungaziun dal termin en cas d'in contract da
-cumpra cun pajament en ratas u d'in contract cun pajament en ratas
-anticipadas;
-11. art. 322a al. 2, art. 322c al. 2, designaziun da l'experta u da l'expert
-per la controlla dal resultat da la gestiun u dal rendaquint da las
-provisiuns;
-12. art. 330 al. 3, deposit da la cauziun;
-13. art. 337a, prestaziun da garanzia en cas d'insolvenza da la patruna u
-dal patrun;
-14. art. 366 al. 2, fixaziun d'in termin per far remedura concernent il
-contract d'execuziun da lavurs;
-15. art. 367 al. 2, nominaziun d'expertas e d'experts e documentaziun da
-las constataziuns davart l'ovra furnida;
-16. art. 383 al. 3, fixaziun d'in termin per far ina nova ediziun;
-17. art. 392 al. 2, permissiun per cuntinuar cun la relaziun contractuala;
-18. art. 427 al. 1 e 3, constataziun dal causal ed ordinaziun da la vendita
-da la rauba en cumissiun;
-19. art. 435, ordinaziun da l'ingiant da la rauba en cumissiun;
-20. art. 444 al. 2, art. 445, art. 451 ed art. 453, constataziun dal causal,
-ordinaziun da la vendita da vitgiras, deposit uffizial;
-21. art. 496 al. 2, atgisa da la garanta solidara u dal garant solidar en cas
-che la garanzia manca;
-22. art. 501 al. 2, suspensiun da la scussiun cunter la garanta u cunter il
-garant;
-23. 1)art. 565 al. 2, art. 603, art. 767, art. 815 al. 2, retratga provisorica
-dal dretg da represchentanza;
-24. 2)art. 583 al. 2, art. 619 al. 1, art. 741 al. 2, art. 770, art. 826 al. 2, art.
-913, nominaziun e revocaziun da las liquidaturas e dals liquidaturs;
-25. art. 585 al. 3, art. 619 al. 1, decisiun en cas d'opposiziun d'ina associada u d'in associà;
-26. art. 600 al. 3, nominaziun da l'experta u da l'expert;
-27. 3)art. 697 al. 4, art. 802 al. 4, art. 857 al. 3, ordinaziun d'infurmaziun
-e d'invista;
-28. art. 697a fin g, examinaziun speziala;
-29. art. 697h, publicaziun;
-
-1) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-2) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-3) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-
+Questa lescha cuntegna il dretg civil chantunal e regla las cumpetenzas civilas da
+las autoritads administrativas sin il champ dal dretg d'obligaziuns.
 2
+La cumpetenza da las autoritads da mediaziun e da las dretgiras sco er la procedura
+sin il champ da la giurisdicziun civila sa drizzan tenor il cudesch da procedura
+civila4) e tenor la legislaziun introductiva chantunala5).
+Art. 2 *
 
-1-1-2011
+…
 
-Lescha introductiva tar il dretg d'obligaziuns svizzer
+Art. 3 *
 
-210.200
+…
 
-1)art. 699 al. 4, art. 805 al. 5, art. 881 al. 3, convocaziun da la radunanza generala respectivamain da la radunanza da las associadas e
-dals associads;
-31. 2)art. 706a al. 2, art. 808c, art. 891 al. 1, nominaziun d'ina represchentanta u d'in represchentant en cas che l'administraziun contesta
-ils conclus da la radunanza generala;
-32. 3)art. 731b, art. 819, art. 908, mesiras en cas da mancanzas en l'organisaziun che vegn prescritta stringentamain;
-33. 4)art. 744, art. 770, art. 826 al. 2, art. 913, deposit d'imports da pretensiun en cas da la liquidaziun;
-34. 5)art. 890 al. 2, revocaziun e nova elecziun da l'administraziun e dal
-post da revisiun;
-35. 6)art. 938a al. 2, mantegniment da l'inscripziun;
-36. art. 971, art. 977, art. 981 fin 987; art. 1072 fin 1080, art. 1098, art.
-1143 cifra 19; art. 13 da la lescha federala davart il contract d'assicuranza 7), annullaziun da vaglias;
-37. art. 1032, deposit da la summa da la cambiala;
-38. art. 1162 al. 3 e 4, annullaziun da la plenipotenza e relasch da las mesiras necessarias;
-39. art. 1165 al. 3, autorisaziun per convocar ina radunanza da las credituras e dals crediturs.
-
-30.
-
-Art. 2
-Per la giurisdicziun voluntara valan las prescripziuns da la procedura sum- 2. procedura
-marica (art. 137 ss. PC 8)) confurm al senn. En quest connex po la
-1) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-2) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-3) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-4) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-5) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-6) versiun tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-7) CS 221.229.1
-8) DG 320.000
-1-1-2011
-
-3
-
-210.200
-
-Lescha introductiva tar il dretg d'obligaziuns svizzer
-derschadra u il derschader ordinar ina tractativa principala e che las
-partidas cumparian persunalmain.
-
-3. meds legals
-
-Publicaziuns
-
-Art. 3
-Las decisiuns da la presidenta u dal president da la dretgira districtuala
-pon vegnir contestadas cun recurs tenor l'artitgel 12 da la lescha introductiva tar il cudesch civil svizzer (LItCCS) 1).
 Art. 4
+Publicaziuns
 1
-Las publicaziuns, las communicaziuns publicas, ils appels ed ils cloms
-publics ch'èn previs en il dretg d'obligaziuns 2) succedan – premess che
-quai na saja betg prescrit autramain tras la lescha u tras in'ordinaziun dal
-cussegl grond – en il fegl uffizial dal chantun Grischun.
-2
-Resalvadas restan l'autorisaziun da l'autoritad cumpetenta per autras publicaziuns adattadas sco er las publicaziuns en il fegl uffizial svizzer da
-commerzi ch'èn prescrittas en il dretg d'obligaziuns.
+Las publicaziuns, las communicaziuns publicas, ils appels ed ils cloms publics
+ch'èn previs en il dretg d'obligaziuns succedan – premess che quai na saja betg
+prescrit autramain tras la lescha u tras in'ordinaziun dal cussegl grond – en il fegl
+uffizial dal chantun Grischun.
+1)
+2)
+3)
+4)
+5)
 
-II.
-Garanzia tar il
-commerzi da
-muvel
+CS 220
+DG 110.100
+pagina 1027
+CS 272
+DG 320.100
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+210.200
+2
+
+Resalvadas restan l'autorisaziun da l'autoritad cumpetenta per autras publicaziuns
+adattadas sco er las publicaziuns en il fegl uffizial svizzer da commerzi ch'èn
+prescrittas en il dretg d'obligaziuns.
+
+2. Disposiziuns spezialas
+Art. 5
+Garanzia tar il commerzi da muvel
+1
+La cumpetenza per manar la procedura preliminara ha la presidenta u il president
+da la dretgira districtuala, en il circul d'uffizi da la quala u dal qual sa chatta l'animal.
+2
+Dal rest sa drizza la procedura tenor las prescripziuns da la confederaziun, tenor il
+cudesch da procedura civila1) e tenor la legislaziun introductiva chantunala2). *
+Art. 6 *
 
 Ingiant public
-
-Disposiziuns spezialas
-
-Art. 5
+1. direcziun uffiziala
 1
-La cumpetenza per manar la procedura preliminara ha la presidenta u il
-president da la dretgira districtuala, en il circul d'uffizi da la quala u dal
-qual sa chatta l'animal.
+L'ingiant public sto vegnir manà da la presidenta cirquitala u dal president cirquital
+ubain d'ina emploiada cirquitala u d'in emploià cirquital ch'è vegnì designà dad ella
+u dad el.
 2
-Dal rest sa drizza la procedura tenor las prescripziuns da la confederaziun e da la procedura civila dal chantun Grischun 3).
-Art. 6
-Per la procedura tar l'ingiant public èn decisivas las disposiziuns dals artitgels 144 ss. LItCCS 4).
-2 5)
-L'ingiant po vegnir contestà en il senn da l'artitgel 230 alinea 1 tar la
-derschadra singula u tar il derschader singul a la dretgira chantunala entaifer 10 dis. La procedura sa drizza tenor l'artitgel 12 LItCCS.
+La manadra u il manader da l'ingiant designescha ina persuna adattada per far il
+protocol.
+Art. 6a *
+2. publicaziun
+1
+Cun resalva da cas urgents sto in ingiant public vegnir publitgà en moda adequata
+almain 8 dis avant ch'el haja lieu.
+Art. 6b *
+3. ingiant da bains immobigliars
+1
+Sch'i vegnan ingiantads bains immobigliars, ston las cundiziuns d'ingiant vegnir
+fixadas en scrit, sch'i fa da basegn cun la cooperaziun da la manadra u dal manader
+da l'ingiant. Quellas duain cuntegnair ina descripziun exacta da l'immobiglia ed in
+register cumplet da las grevezzas. La manadra u il manader sto preleger las
+cundiziuns d'ingiant, avant che cumenzar l'ingiant.
+2
+Durant l'ingiant duai mintgina e mintgin pudair prender invista da las cundiziuns
+d'ingiant.
 3
 En cas d'in ingiant d'in bain immobigliar è l'uffizi cirquital cumpetent per
-communitgar l'agiudicaziun a l'administratura u a l'administratur dal register funsil (art. 235 al. 2).
-1
+communitgar l'agiudicaziun a l'administratura u a l'administratur dal register funsil
+(art. 235 al. 2).
 
-1) DG 210.100
-2) CS 220
-3) DG 320.000
-4) DG 320.000
-5) versiun tenor la cifra 4 da l'agiunta tar la lescha davart l'organisaziun giudiziala,
+1)
+2)
 
-CUL 2006, FUC 4572; entrà en vigur il 1. da schaner 2008
+2
 
-4
-
-1-1-2011
-
-Lescha introductiva tar il dretg d'obligaziuns svizzer
+CS 272
+DG 320.100
 
 210.200
-
-Art. 7
-L'autoritad cumpetenta per il plant sin l'execuziun d'ina grevezza ch'è en Donaziun
-l'interess public en cas d'ina donaziun suenter la mort da la donatura u dal
-donatur (art. 246 al. 2) è:
-1. la suprastanza communala, sche la grevezza è en l'interess public da
-la vischnanca;
-2. il cussegl cirquital, sche la grevezza è en l'interess public dal circul;
-3. la regenza, sche la grevezza è en l'interess da pliras vischnancas, da
-plirs circuls u dal chantun.
-Art. 8
-La cumpetenza e la procedura sa drizzan tenor las prescripziuns da la con- Locaziun e
-fittanza
-federaziun e tenor las disposiziuns spezialas dal dretg chantunal.
-Art. 9
-Cun resalva dal dretg federal è la regenza cumpetenta per declerar impe- Contract collectiv
-da lavur
-gnativs ils contracts collectivs da lavur e per abolir tals.
-Art. 10
-L'autoritad cumpetenta en il senn dals artitgels 359 ss. è la regenza.
-
-Contract normal
-da lavur
-
-Art. 11
-L'uffizi ch'è cumpetent per natiralisaziuns conceda la permissiun per l'in- Intermediaziun da
-u da
-termediaziun professiunala da maridaglias u da partenarias e da partenaris maridaglias
-partenarias e da
-en il senn da l'artitgel 406c e fa la surveglianza.
-partenaris
-Art. 12
+Art. 6c *
+4. protocol
 1
-La regenza conceda la permissiun per emetter attests da rauba en il senn Magasin da
-deposit
-da l'artitgel 482 alinea 1.
+Davart l'ingiant sto vegnir fatg in protocol. En quel sto vegnir inditgà:
+1.
+l'adempliment da las formalitads legalas;
+2.
+l'object da vendita;
+3.
+il num da la vendidra u dal vendider;
+4.
+las cundiziuns d'ingiant;
+5.
+il pretsch da cumpra per mintga object che vegn ingiantà;
+6.
+il num da la cumpradra u dal cumprader.
+2
+En cas d'ingiants da bains immobigliars ston las cumpradras ed ils cumpraders
+agiuntar lur num cun agen maun.
+3
+Il protocol da l'ingiant sto vegnir suttascrit da la manadra u dal manader da l'ingiant
+e da la protocollista u dal protocollist e vegnir deponì tar l'uffizi cirquital.
+Art. 6d *
+5. ulteriuras disposiziuns
+1
+La regenza po relaschar ina tariffa da custs per ordinar e per realisar ils ingiants
+publics.
+2
+Las disposiziuns spezialas dal dretg federal davart il commerzi ambulant 1) restan
+resalvadas.
+Art. 7
+Donaziun
+1
+L'autoritad cumpetenta per il plant sin l'execuziun d'ina grevezza ch'è en l'interess
+public en cas d'ina donaziun suenter la mort da la donatura u dal donatur
+(art. 246 al. 2) è:
+1.
+la suprastanza communala, sche la grevezza è en l'interess public da la
+vischnanca;
+2.
+il cussegl cirquital, sche la grevezza è en l'interess public dal circul;
+3.
+la regenza, sche la grevezza è en l'interess da pliras vischnancas, da plirs
+circuls u dal chantun.
+Art. 8 *
+Locaziun e fittanza
+1
+L'autoritad da mediaziun è il post da deposit per tschains da locaziun en il senn dal
+dretg federal.
+2
+Il departament approvescha ils formulars per la desditga da locals d'abitar e da
+fatschenta sco er per augments dal tschains da locaziun e per autras midadas
+unilateralas dal contract tras la locatura u tras il locatur. El metta a disposiziun ils
+formulars correspundents en ina furma adattada.
+3
+Per augmentar il tschains da locaziun sin basa da la graduaziun concludida vala la
+copia da la cunvegna dal tschains da locaziun sco formular giuridicamain suffizient.
+
+1)
+
+CS 943.1
+
+3
+
+210.200
+4
+
+A norma dal dretg federal communitgeschan las dretgiras a la confederaziun
+sentenzias davart tschains da locaziun contestads e davart autras pretensiuns da la
+locatura u dal locatur.
+Art. 9
+Contract collectiv da lavur
+1
+Cun resalva dal dretg federal è la regenza cumpetenta per declerar impegnativs ils
+contracts collectivs da lavur e per abolir tals.
+Art. 10
+Contract normal da lavur
+1
+L'autoritad cumpetenta en il senn dals artitgels 359 ss. è la regenza.
+Art. 11
+Intermediaziun da maridaglias u da partenarias e da partenaris
+1
+L'uffizi ch'è cumpetent per natiralisaziuns conceda la permissiun per
+l'intermediaziun professiunala da maridaglias u da partenarias e da partenaris en il
+senn da l'artitgel 406c e fa la surveglianza.
+Art. 12
+Magasin da deposit
+1
+La regenza conceda la permissiun per emetter attests da rauba en il senn da
+l'artitgel 482 alinea 1.
 2
 Ella è er cumpetenta per pronunziar multas reglamentaras en il senn da
 l'artitgel 1155 alinea 2.
 Art. 13
-Per lottarias u per trair la sort (art. 515) èn cumpetentas las autoritads Gieu e scumessa
-ch'èn designadas en las disposiziuns spezialas dal dretg chantunal.
+Gieu e scumessa
+1
+Per lottarias u per trair la sort (art. 515) èn cumpetentas las autoritads ch'èn
+designadas en las disposiziuns spezialas dal dretg chantunal.
 Art. 14
-La regenza è cumpetenta per renconuscher in institut da vitalizi sco er per Vitalizi
-approvar las cundiziuns ch'èn vegnidas formuladas per il contract da vitalizi ed il reglament da chasa da l'institut da vitalizi en il senn dals artitgels
-522 e 524.
+Vitalizi
+1
+La regenza è cumpetenta per renconuscher in institut da vitalizi sco er per approvar
+las cundiziuns ch'èn vegnidas formuladas per il contract da vitalizi ed il reglament
+da chasa da l'institut da vitalizi en il senn dals artitgels 522 e 524.
+Art. 14a *
 
-1-1-2011
+Register da commerzi
+1. organisaziun
+1
+Per il chantun Grischun vegn manà in register da commerzi.
+Art. 14b *
+2. surveglianza e meds legals
+1
+Il departament è l'instanza da surveglianza.
+
+4
+
+210.200
+2
+
+Cunter las decisiuns da l'uffizi ch'è incumbensà cun l'administraziun dal register da
+commerzi poi vegnir fatg appellaziun tar la dretgira chantunala en il senn dal
+cudesch da procedura civila1). *
+Art. 14c *
+3. publicaziuns
+1
+Las inscripziuns en il register da commerzi vegnan publitgadas en il fegl uffizial
+svizzer da commerzi sco er en il fegl uffizial dal chantun Grischun.
+Art. 14d *
+4. obligaziun d'annunzia
+1
+Las funcziunarias ed ils funcziunaris da concurs e da scussiun sco er las
+suprastanzas communalas èn obligads da communitgar immediatamain a
+l'administratura u a l'administratur dal register da commerzi tut ils fatgs che ston
+vegnir inscrits, sco er da dar ad ella u ad el gratuitamain tut las infurmaziuns
+necessarias.
+Art. 14e *
+5. reinscripziun
+1
+La presidenta u il president da la dretgira districtuala decida en la procedura da la
+giurisdicziun voluntara, sch'ina unitad giuridica extinguida duai vegnir reinscritta en
+il register da commerzi.
+2
+…*
+Art. 14f *
+Concurrenza illoiala
+1
+Il post chantunal per la controlla dals pretschs ch'è vegnì designà da la regenza
+surveglia ch'ils pretschs da detagl, ch'ils pretschs da basa da rauba mesirabla e ch'ils
+pretschs da prestaziuns da servetsch e da reclamas vegnian inditgads tenor las
+prescripziuns sco er che las disposiziuns cunter indicaziuns da pretschs che mainan
+en errur vegnian observadas. El è obligà d'annunziar las cuntravenziuns cunter
+l'obligaziun d'inditgar il pretsch a las consumentas ed als consuments a las autoritads
+da persecuziun penala.
+2
+Las vischnancas designeschan in post ch'è cumpetent per far questa surveglianza
+sin lur territori. Quel denunzia al post chantunal per la controlla dals pretschs
+cuntravenziuns cunter las prescripziuns davart l'indicaziun da pretschs.
+
+3. Disposiziuns finalas
+Art. 15
+Referendum, entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ.
+2
+La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+1)
+2)
+
+CS 272
+Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
 
 5
 
 210.200
 
-Register da
-commerzi
-1. organisaziun
-2. surveglianza
-e meds legals
+Tabella da las modificaziuns - tenor conclus
+Conclus
+20-10-2004
+16-02-2010
+16-02-2010
+16-02-2010
+16-02-2010
+16-02-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
 
-3. Publicaziuns
+Entrada en vigur
+01-01-2005
+01-09-2010
+01-09-2010
+01-09-2010
+01-09-2010
+01-09-2010
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
 
-4. Obligaziun
-d'annunzia
+Element
+relasch
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 14e
+Art. 1
+Art. 2
+Art. 3
+Art. 5 al. 2
+Art. 6
+Art. 6a
+Art. 6b
+Art. 6c
+Art. 6d
+Art. 8
+Art. 14b al. 2
+Art. 14e al. 2
+Art. 14f
 
-5. reinscripziun
+Modificaziun
+emprima versiun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+revisiun totala
+aboliziun
+aboliziun
+midada
+revisiun totala
+integraziun
+integraziun
+integraziun
+integraziun
+revisiun totala
+midada
+aboliziun
+integraziun
 
-Lescha introductiva tar il dretg d'obligaziuns svizzer
+Publicaziun en la CUL
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
 
-Art. 14a 1)
-Per il chantun Grischun vegn manà in register da commerzi.
-Art. 14b 2)
-1
-Il departament è l'instanza da surveglianza.
-2
-Cunter las decisiuns da l'uffizi ch'è incumbensà cun l'administraziun dal
-register da commerzi poi vegnir fatg appellaziun tar la dretgira chantunala
-en il senn da l'artitgel 64 LItCCS 3).
-Art. 14c 4)
-Las inscripziuns en il register da commerzi vegnan publitgadas en il fegl
-uffizial svizzer da commerzi sco er en il fegl uffizial dal chantun Grischun.
-Art. 14d 5)
-Las funcziunarias ed ils funcziunaris da concurs e da scussiun sco er las
-suprastanzas communalas èn obligads da communitgar immediatamain a
-l'administratura u a l'administratur dal register da commerzi tut ils fatgs
-che ston vegnir inscrits, sco er da dar ad ella u ad el gratuitamain tut las
-infurmaziuns necessarias.
-Art. 14e 6)
-1
-La presidenta u il president da la dretgira districtuala decida en la procedura da la giurisdicziun voluntara, sch'ina unitad giuridica extinguida duai
-vegnir reinscritta en il register da commerzi.
-2
-Per la procedura valan ils artitgels 2 s. da questa lescha confurm al senn.
-
-1) integrà tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-2) integrà tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-3) DG 210.100
-4) integrà tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-5) integrà tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
-6) integrà tenor CCG dals 16 da favrer 2010; M dals 27 d'october 2009, 251; PCG
-2009/2010, 413; mess en vigur cun CR dals 10 d'avust 2010 per il 1. da settember 2010
+inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
+per il 1. da schaner 2005.
 
 6
 
-1-1-2011
-
-Lescha introductiva tar il dretg d'obligaziuns svizzer
-
-III.
-
 210.200
 
-Disposiziuns finalas
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+Art. 1
+Art. 2
+Art. 3
+Art. 5 al. 2
+Art. 6
+Art. 6a
+Art. 6b
+Art. 6c
+Art. 6d
+Art. 8
+Art. 14a
+Art. 14b
+Art. 14b al. 2
+Art. 14c
+Art. 14d
+Art. 14e
+Art. 14e al. 2
+Art. 14f
 
-Art. 15
-1
-Questa lescha è suttamessa al referendum facultativ.
-2
-La regenza fixescha il termin da l'entrada en vigur 1) da questa lescha.
+Conclus
+20-10-2004
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-06-2010
+16-02-2010
+16-02-2010
+16-06-2010
+16-02-2010
+16-02-2010
+16-02-2010
+16-06-2010
+16-06-2010
 
-Referendum,
-entrada en vigur
+Entrada en vigur
+01-01-2005
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-09-2010
+01-09-2010
+01-01-2011
+01-09-2010
+01-09-2010
+01-09-2010
+01-01-2011
+01-01-2011
 
-1) il termin da referendum è scadì ils 26 da schaner 2005, entaifer quest termin
+Modificaziun
+emprima versiun
+revisiun totala
+aboliziun
+aboliziun
+midada
+revisiun totala
+integraziun
+integraziun
+integraziun
+integraziun
+revisiun totala
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+aboliziun
+integraziun
 
-n'èn vegnids inoltrads nagins referendums; mess en vigur retroactivamain cun
-CR dal 1. da favrer 2005 per il 1. da schaner 2005
-1-1-2011
+Publicaziun en la CUL
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
+2010, 2488
 
 7
