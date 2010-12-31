@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "752.461"
 title: "Décret sur les redevances et les émoluments dus pour l’utilisation des eaux"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/48415/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9129"
 format: "pdf"
 ---
@@ -116,17 +116,17 @@ brute intégrale concédée.
 Pour ce faire, on convertira les chevaux de force nets établis suivant
 l'ancienne législation en chevaux de force bruts en multipliant les
 premiers par le facteur 1,33.
+
+2
+
+752.461
+
 c) petites usines
 
 Art. 8 1 Pour les usines ayant une puissance inférieure ou égale à
 100 CV, la puissance concédée est déterminée d'après la quantité d'eau
 utilisable en moyenne par an, la chute brute y relative et la capacité
 d'absorption des moteurs hydrauliques.
-
-2
-
-752.461
-
 2
 
 Si une courbe de durée des débits fait défaut, la quantité d'eau est
@@ -181,16 +181,17 @@ par CV brut.
 Si la puissance moyenne du semestre d'été est inférieure à celle du
 semestre d'hiver, c'est la puissance moyenne de toute l'année qui est
 taxée à raison de 20 francs par CV brut.
+
+3
+
+752.461
+
 Réduction
 
 Art. 11 Si, pendant un laps de temps assez long et sans qu'il y ait faute
 de sa part, le concessionnaire ne peut utiliser la force hydraulique, le
 Département peut temporairement réduire la taxe d'eau, mais au
 maximum de moitié.
-
-3
-
-752.461
 
 Impôts spéciaux
 
@@ -202,7 +203,6 @@ fédérale, elle entre en ligne de compte pour la taxe d'eau.
 
 Le Département peut, d'office ou à la demande du concessionnaire,
 convenir d'un autre mode de compensation avec les communes.
-
 Début de l'assujettissement à la
 taxe
 
@@ -215,7 +215,6 @@ l'expiration du délai de construction.
 Si l'installation de force motrice hydraulique n'est mise en service que
 de façon partielle, la taxe d'eau est perçue à raison de l'utilisation
 effective.
-
 3
 
 Au surplus sont applicables les dispositions légales de la Confédération
@@ -245,6 +244,10 @@ Art. 16 En cas d'extension de la concession, la redevance pour le
 supplément d'énergie concédé est calculée d'après le taux applicable au
 total de la puissance concédée.
 
+4
+
+752.461
+
 Renouvellement
 
 Art. 17 1 La redevance pour le renouvellement s'élève à la moitié de la
@@ -255,10 +258,6 @@ mais elle est de 20 francs au minimum.
 Si la concession est renouvelée pour une période inférieure à quarante
 ans, le taux est diminué en conséquence.
 
-4
-
-752.461
-
 Transfert
 
 Art. 18 1 La redevance pour le transfert s'élève au quart de la redevance
@@ -268,6 +267,7 @@ prévue à l'article 15 ci-dessus pour l'octroi de la concession, mais à
 
 En cas de transfert par voie de succession, il n'est pas perçu de
 redevance.
+
 CHAPITRE III : Redevances pour droits d'eau d'usage
 SECTION 1 : Taxe d'eau
 Principe
@@ -305,11 +305,14 @@ pour des établissements de pisciculture, l'irrigation, etc.
 
 La taxe d'eau annuelle pour le soutirage de chaleur dans les eaux
 publiques est de 4 francs pour 1000 Kcal/h.
-
 3
 
 La moitié du rendement prévu aux alinéas 1 et 2 sera en premier lieu
 utilisée aux fins d'établissement de la carte hydrogéologique.
+
+5
+
+752.461
 
 Réduction
 
@@ -323,11 +326,6 @@ frais de traitement très élevés en raison de la mauvaise qualité de l'eau.
 L'autorité compétente peut réduire jusqu'au quart du montant prévu le
 taux pour les prises d'eau réfrigérante là où les circonstances spéciales
 le justifient.
-
-5
-
-752.461
-
 Augmentation
 
 Art. 22 1 Lorsque l'Etat a engagé des dépenses particulières pour la
@@ -377,11 +375,9 @@ eau de secours
 Art. 25 1 Il n'est pas perçu de taxe pour les prises d'eau de surface
 destinées à enrichir les eaux souterraines.
 
-Début de
-l'assujettissement
+6
 
-Art. 26 L'assujettissement à la taxe d'eau commence avec la mise en
-service totale ou partielle de l'installation d'eau d'usage.
+752.461
 
 2
 
@@ -389,16 +385,18 @@ Pour les prises d'eau effectuées uniquement en cas de nécessité, par
 exemple pour combattre un incendie ou pour les besoins de la protection
 civile, il n'est pas perçu de taxe.
 
+Début de
+l'assujettissement
+
+Art. 26 L'assujettissement à la taxe d'eau commence avec la mise en
+service totale ou partielle de l'installation d'eau d'usage.
 SECTION 2 : Redevances pour la concession
+
 Octroi
 
 Art. 27 Lorsqu'une concession pour un droit d'eau d'usage est octroyée
 la première fois, la redevance s'élève au double de la taxe d'eau fixée
 aux articles 19 et suivants ci-dessus.
-
-6
-
-752.461
 
 Extension,
 renouvellement
@@ -418,133 +416,11 @@ CHAPITRE IV : Emoluments et débours de l'administration
 
 Principe
 
-Art. 30 1 Pour les émoluments et débours administratifs sont applicables
-les dispositions du décret du 6 décembre 1978 fixant les émoluments de
-l'administration cantonale4).
-2
-
-Les dispositions sur les émoluments et débours sont applicables par
-analogie aux travaux effectués par le Département et ayant pour objet
-l'utilisation de la force hydraulique et d'eau d'usage.
-
-Barèmes
-a) utilisation de
-la force
-hydraulique
-
-Art. 31 Le barème suivant est applicable aux travaux ayant pour objet
-l'utilisation de la force hydraulique :
-Fr.
-octroi ou renouvellement d'une autorisation d'établir
-un projet
-50.-- à
-octroi d'une concession
-
-500.--
-
-50.-- à 2 000.--
-
-octroi d'une autorisation d'utiliser la force hydraulique
-d'eaux privées
-20.-- à
-
-200.--
-
-renouvellement, transfert ou
-concession ou d'une autorisation
-
-20.-- à
-
-500.--
-
-mise au point d'une concession ou d'une autorisation
-(art. 117, al. 2, LUE)
-50.-- à
-
-500.--
-
-nouveau calcul de la taxe d'eau, par suite d'une
-modification de la situation
-25.-- à
-
-500.--
-
-extinction d'une concession (art. 27 ss LUE)
-
-20.-- à
-
-300.--
-
-procès-verbal de remise
-
-50.-- à
-
-500.--
-
-extension
-
-d'une
-
-7
-
-752.461
-
-b) utilisation
-d'eau d'usage
-
-Art. 32 Le barème suivant est applicable aux travaux ayant pour objet
-l'utilisation d'eau d'usage
-Fr.
-octroi ou renouvellement d'une autorisation d'établir
-un projet
-20.-- à
-
-200.--
-
-octroi d'une concession
-
-20.-- à 1 000.--
-
-octroi d'une autorisation
-
-20.-- à
-
-200.--
-
-20.-- à
-
-250.--
-
-mise au point d'une concession ou d'une autorisation
-(art. 117, al. 2, LUE)
-20.-- à
-
-500.--
-
-nouveau calcul de la taxe d'eau, par suite d'une
-modification de la situation
-20.-- à
-
-100.--
-
-extinction d'une concession (art. 86, 28 ss LUE)
-
-100.--
-
-renouvellement,
-concession
-
-transfert
-
-ou
-
-extension
-
-d'une
-
-20.-- à
-
+Art. 306) Les émoluments perçus en application du présent décret sont
+fixés par la législation sur les émoluments.
+Art. 31 et 327)
 CHAPITRE V : Dispositions finales
+
 Disposition
 transitoire pour
 les taxes d'eau
@@ -554,6 +430,10 @@ taxes d'eau pour les installations existantes d'utilisation de la force
 hydraulique et d'eau d'usage seront adaptées aux nouveaux barèmes en
 trois étapes annuelles égales, à dater de l'entrée en vigueur du présent
 décret.
+
+7
+
+752.461
 
 Entrée en
 vigueur
@@ -573,13 +453,21 @@ Le secrétaire général : Joseph Boinay
 3)
 4)
 5)
+6)
+
+7)
 
 Décret du 2 septembre 1968 sur les redevances et les émoluments dus pour
 l'utilisation des eaux (RSB 752.461 )
 RSJU 752.41
 RSJU 211.1
 RSJU 176.21
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon l'article 30, alinéa 2, lettre l, du décret du 24 mars 2010 fixant
+les émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le 1er
+janvier 2011
+Abrogé par l'article 30, alinéa 2, lettre l, du décret du 24 mars 2010 fixant les
+émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le 1er
+janvier 2011
 
 8
