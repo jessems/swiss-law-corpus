@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.2"
 title: "Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/64833/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12504"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Betriebsmittel
 
 1 Die Vereinbarungskantone stellen dem VSZ für die Betriebsaufnahme ein Dotationskapital von je Fr. 500 000.– zur
 Verfügung, das vom VSZ mit 5.5 Prozent zu verzinsen ist.
-2 ... 4
+2… 4
 3 Die Vereinbarungskantone können dem VSZ Darlehen gewähren, die zu marktüblichen Konditionen zu verzinsen
 sind.
 
@@ -261,27 +261,30 @@ Revisionsgrundsätzen sowie die Ordnungsmässigkeit der Leistungs- und Wirkungsd
 
 Art. 12
 
-Verwaltungsverfahren und Rechtsmittel
+Verwaltungsverfahren und Rechtsmittel 5
 
-1 Das Verwaltungsverfahren und das Einspracheverfahren beim VSZ richten sich nach den Vorschriften des
-Verwaltungsverfahrensrechts des Kantons Nidwalden.
-2 Gegen Verfügungen und Entscheide des VSZ kann binnen 20 Tagen nach erfolgter Zustellung schriftlich und
-begründet beim VSZ Einsprache erhoben werden.
-3 Einspracheentscheide des VSZ können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet mit
-Beschwerde angefochten werden beim Verwaltungsgericht:
+1 Das Verwaltungsverfahren und das Einspracheverfahren beim VSZ wie auch die Zuständigkeit des
+Verwaltungsgerichts richten sich nach den Vorschriften des Rechts:
 
-a)
+a.
 
-des Standortkantons bei Entscheiden betreffend das Fahrzeug, einschliesslich der Steuern;
+des Standortkantons bei Entscheiden betreffend und im Zusammenhang mit einem Fahrzeug oder Schiff,
+einschliesslich der Steuern;
 
-b)
+b.
 
 des Wohnsitzkantons bei Entscheiden betreffend Administrativmassnahmen sowie die Zulassung von Personen
 zum Strassenverkehr und zur Schifffahrt, einschliesslich Fahrlehrerbewilligungen;
 
-c)
+c.
 
-des Kantons Nidwalden bei Entscheiden betreffend Fahrzeuge mit einer Zulassung ausserhalb der Kantone Obund Nidwalden sowie bei allen übrigen Entscheiden.
+des Kantons in welchem ein Sachverhalt gemeldet oder festgestellt wird, bei Entscheiden betreffend Fahrzeuge mit
+einer Zulassung ausserhalb der Kantone Obwalden und Nidwalden sowie bei allen übrigen Entscheiden.
+
+2 Gegen Verfügungen und Entscheide des VSZ kann binnen 20 Tagen nach erfolgter Zustellung schriftlich und
+begründet beim VSZ Einsprache erhoben werden.
+3 Einspracheentscheide des VSZ können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet mit
+Beschwerde beim jeweiligen Verwaltungsgericht angefochten werden.
 4 Vorbehalten bleibt der Weiterzug an bundesrechtliche Instanzen.
 
 IV.
@@ -432,7 +435,7 @@ Staatsrechtlichen Kammer des Bundesgerichts das Präsidium des Schiedsgerichts. 
 Zivilprozessrecht des Kantons Nidwalden 3 .
 Art. 27
 
-... 4
+… 4
 
 Art. 28
 
@@ -455,3 +458,7 @@ NG 262
 4
 
 Fassung gemäss Vereinbarung vom 27. November 2007, A 2007, 2004; in Kraft seit 1. Januar 2007
+
+5
+
+Fassung gemäss Vereinbarung vom 8. Februar 2011, A 2011, 287; in Kraft seit 1. Januar 2011
