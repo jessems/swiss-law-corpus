@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "161.1"
 title: "Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten"
 lang: "de"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/74620/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/74621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14786"
 format: "pdf"
 ---
@@ -46,22 +46,17 @@ Einschränkung
 Art. 3.
 1 Rechtskräftige Urteile, Entscheide und Verfügungen können nicht auf ihre
 Rechtmässigkeit überprüft werden.
-Schadenersatzbegehren
+Verjährung
 Art. 4.7
 1 Der Schadenersatzanspruch verjährt, wenn der Geschädigte nicht innert
 zwei Jahren, nachdem er von der Schädigung Kenntnis erhalten hat,
-spätestens aber zehn Jahre nach der schädigenden Handlung, Klage beim
-Vermittler erhebt. Vorbehalten bleibt Art. 136 lit. a des Zivilprozessgesetzes
-vom 20. Dezember 19908.
-2 Der Vermittler gibt der beklagten Körperschaft oder Anstalt vor dem
-Vermittlungsvorstand Gelegenheit zur schriftlichen Stellungnahme innert
-zwei Monaten.
-3 Im übrigen werden die Bestimmungen des Zivilprozessgesetzes vom
-20. Dezember 19909 über das Vermittlungsverfahren sachgemäss
-angewendet.
-Art. 5.10
+spätestens aber zehn Jahre nach der schädigenden Handlung, das
+Schlichtungsgesuch8 einreicht.
+2 Die Körperschaft oder Anstalt kann auf die Erhebung der
+Verjährungseinrede verzichten.
+Art. 5.9
 Versicherungspflicht
-Art. 6.11
+Art. 6.10
 1 Die Regierung kann die öffentlich-rechtlichen Körperschaften und Anstalten
 verpflichten, sich gegen die Haftungsfolgen zu versichern.
 2 Die Regierung ist befugt, eine eigene öffentliche Versicherungskasse zu
@@ -71,36 +66,39 @@ II. Verantwortlichkeit der Behörden, Beamten und öffentlichen
 Angestellten
 Grundsatz
 Art. 7.
+
 1 Behördemitglieder, Beamte und Angestellte sind für den Schaden
+
 verantwortlich, den sie der öffentlich-rechtlichen Körperschaft oder Anstalt
 durch vorsätzliche oder grobfahrlässige Verletzung der Dienstpflicht zufügen.
-2 Als Beamte oder Angestellte gelten die Personen, die in einem öffentlichrechtlichen Dienstverhältnis stehen, auch wenn sie nebenamtlich oder
+2
+Als Beamte oder Angestellte gelten die Personen, die in einem öffentlichrechtlichen Dienstverhältnis stehen, auch wenn sie nebenamtlich oder
 provisorisch angestellt sind.
+
 Rückgriff
-Art. 8.
-1
-Hat eine öffentlich-rechtliche Körperschaft oder Anstalt nach diesem Gesetz
+Art. 8.11
+1 Hat eine öffentlich-rechtliche Körperschaft oder Anstalt nach diesem Gesetz
 oder nach andern Vorschriften Ersatz geleistet, so steht ihr der Rückgriff auf
 die Behördemitglieder, Beamten und Angestellten zu, die den Schaden
 vorsätzlich oder grobfahrlässig verursacht haben.
 2 Die Körperschaft oder Anstalt hat den Behördemitgliedern, Beamten und
 Angestellten, die von einer Rückgriffsklage bedroht sind, von einem
 Schadenersatzbegehren unverzüglich Kenntnis zu geben. Sie kann ihnen im
-Sinn des Zivilprozessgesetzes12 den Streit verkünden. 13
+Sinn der Schweizerischen Zivilprozessordnung vom 19. Dezember 200812
+den Streit verkünden.
 Verantwortlichkeit mehrerer
 Art. 9.
-1
-Haben mehrere Behördemitglieder, Beamte oder Angestellte einen Schaden
+1 Haben mehrere Behördemitglieder, Beamte oder Angestellte einen Schaden
 gemeinsam verschuldet, so haben sie anteilsmässig, je nach der Grösse des
 Verschuldens, dafür aufzukommen.
 2
 Von den Mitgliedern einer Behörde wird vermutet, dass sie an deren
 Handlungen teilgenommen haben, sofern sie nicht das Gegenteil beweisen.
 3 Soweit Behördemitglieder, Beamte und Angestellte einen Schaden
-vorsätzlich verursacht haben, kann auf solidarische14 Verantwortlichkeit
+vorsätzlich verursacht haben, kann auf solidarische13 Verantwortlichkeit
 erkannt werden.
 Geltendmachung
-Art. 10.15
+Art. 10.14
 1
 Schadenersatz- oder Rückgriffsansprüche des Staates werden von der
 Regierung erhoben.
@@ -112,8 +110,9 @@ dem Grossen Rat vorbehalten.
 Für die Gemeinden sind die Vorschriften des Gemeindegesetzes
 massgebend.
 Verjährung
-Art. 11.16
-1 Der Schadenersatzanspruch verjährt innert zwei Jahren, nachdem das
+Art. 11.15
+1
+Der Schadenersatzanspruch verjährt innert zwei Jahren, nachdem das
 klageberechtigte Organ von der Schädigung Kenntnis erhalten hat, spätestens
 aber zehn Jahre nach der schädigenden Handlung.
 2
@@ -124,65 +123,64 @@ Anstalt anerkannt oder gerichtlich festgestellt worden sind.
 III. Gemeinsame Vorschriften
 Ergänzendes Recht
 Art. 12.
-1
-Soweit dieses Gesetz keine eigene Regelung trifft, werden die Vorschriften
-des Obligationenrechtes17 als ergänzendes Recht entsprechend angewendet.
+1 Soweit dieses Gesetz keine eigene Regelung trifft, werden die Vorschriften
+des Obligationenrechtes16 als ergänzendes Recht entsprechend angewendet.
 2
-Anwendbar sind insbesondere die Grundsätze des Obligationenrechtes 18
+Anwendbar sind insbesondere die Grundsätze des Obligationenrechtes 17
 über den Ausschluss der Haftung bei Selbstverschulden des Geschädigten, die
 Festsetzung des Schadens und die Bemessung des Schadenersatzes sowie
 über die Leistung von Genugtuung.
 Vorbehalt abweichender Vorschriften
-Art. 13.19
+Art. 13.18
 1 Dieses Gesetz findet keine Anwendung, wenn Bundesrecht anzuwenden ist
 und soweit abweichende kantonale Haftungs- und
 Verantwortlichkeitsvorschriften bestehen.
-
-2 Der Staat oder die Gemeinde haftet jedoch nach den Vorschriften dieses
-
+2
+Der Staat oder die Gemeinde haftet jedoch nach den Vorschriften dieses
 Gesetzes auch für Schäden, die Dritten zugefügt werden, durch:
 a) ...
+
 b) die Mitglieder der vormundschaftlichen Behörden,
 c) den Handelsregisterführer und seine Aufsichtsbehörden,
 d) ...
-3
+3 Der katholische und der evangelische Konfessionsteil können im Rahmen
 
-Der katholische und der evangelische Konfessionsteil können im Rahmen
 ihrer Autonomie abweichende Vorschriften erlassen.
 
 Klage
-Art. 13bis.20
+Art. 13bis.19
 1
 Der Zivilrichter beurteilt die öffentlich-rechtliche Klage.
 Unentgeltliche Rechtspflege
 Art. 14.
-1 21
+1 20
 
 IIIbis. Sicherung von Schadenersatz- und Rückgriffsansprüchen
-gegen Behördemitglieder, Beamte und Angestellte22
+gegen Behördemitglieder, Beamte und Angestellte21
 Sicherheitsleistung
 a) Grundsatz
-Art. 14bis.23
-1 Behördemitglieder, Beamte und Angestellte, die Geld oder Geldeswert
+Art. 14bis.22
+1
+Behördemitglieder, Beamte und Angestellte, die Geld oder Geldeswert
 verwahren oder verwalten, haben zur Deckung von Schadenersatz- und
 Rückgriffsansprüchen aus diesem Gesetz angemessene Sicherheit zu
-leisten.24
+leisten.23
 2
 Diese Verpflichtung beginnt bei Amtsantritt.
-3 Sie erlischt zwei Jahre nach dem Ausscheiden aus dem Amt, wenn keine
+3
+Sie erlischt zwei Jahre nach dem Ausscheiden aus dem Amt, wenn keine
 Schadenersatz- oder Rückgriffsklage hängig oder kein
 Schadenersatzbegehren eingereicht ist.
 b) Übernahme
-Art. 14ter.25
-1
-Die öffentlich-rechtliche Körperschaft oder Anstalt kann die
+Art. 14ter.24
+1 Die öffentlich-rechtliche Körperschaft oder Anstalt kann die
 Sicherheitsleistung übernehmen durch:
 a) Beitritt zu einer Selbsthilfeorganisation öffentlich-rechtlicher
 Körperschaften und Anstalten, die vom zuständigen Departement
 anerkannt ist und seiner Aufsicht untersteht,
 b) Abschluss einer Versicherung.
 Ergänzende Vorschriften
-Art. 14quater.26
+Art. 14quater.25
 1
 Die Regierung regelt durch Verordnung:
 a) die Ausgestaltung der Sicherheitsleistung,
@@ -190,39 +188,39 @@ b) die Voraussetzungen für die Anerkennung von Selbsthilfeorganisationen.
 
 IV. Schlussbestimmungen
 Abänderung bisherigen Rechtes
-Art. 15. 27
+Art. 15. 26
 Aufhebung bisherigen Rechtes
 Art. 16.
 1
 
 1. das Gesetz über Verantwortlichkeit der Mitglieder des Regierungsrates
-vom 24. Mai 183328,
+vom 24. Mai 183327,
 2. das Gesetz über die Verantwortlichkeit der Behörden, Beamten und
-öffentlichen Angestellten vom 4. Januar 188629,
+öffentlichen Angestellten vom 4. Januar 188628,
 3. Art. 170 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911/22. Juni 194230.
+vom 3. Juli 1911/22. Juni 194229.
 
 Vollzugsbeginn
 Art. 17.
-1
-Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 31
+1 Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 30
 2
 Es findet keine Anwendung auf Schäden, die vor dem Vollzugsbeginn
 verursacht worden sind.
 
-Schlussbestimmungen des NG vom 4. Dezember 198032
+Schlussbestimmungen des NG vom 4. Dezember 198031
 II.
+
 1. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194233 wird wie folgt geändert:
+1911/22. Juni 194232 wird wie folgt geändert:
 
 In Art. 74 werden die Worte «oder Mitglieder
 vormundschaftlicher Behörden» gestrichen.
 Art. 180 wird aufgehoben.
 2. Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs vom 10. April 198034 wird wie folgt geändert:
+Konkurs vom 10. April 198033 wird wie folgt geändert:
 
 Art. 32 wird aufgehoben.
-3. Das Gesetz betreffend die Amtskautionen vom 19. Juni 1899 35 wird
+3. Das Gesetz betreffend die Amtskautionen vom 19. Juni 1899 34 wird
 aufgehoben.
 III.
 Dieses Nachtragsgesetz wird ab Beginn der Rechtsgültigkeit angewendet. Art.
@@ -230,10 +228,10 @@ Dieses Nachtragsgesetz wird ab Beginn der Rechtsgültigkeit angewendet. Art.
 verursacht worden sind, wenn die schädigende Handlung bei Vollzugsbeginn
 noch andauert.
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 26. Mai 200036
+Schlussbestimmungen des II. Nachtragsgesetzes vom 26. Mai 200035
 II.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194237 wird wie folgt geändert:
+1911/22. Juni 194236 wird wie folgt geändert:
 III. Zivilstandswesen
 I. Verordnung
 (ZGB 40, 119)
@@ -246,7 +244,7 @@ ihrer Stellvertreter, die Ordnung der Aufsicht über das
 Zivilstandswesen und die Regelung der im Umfange der
 kantonalen Zuständigkeit liegenden Vorschriften betreffend die
 Verkündigung, die Trauung und die Führung der
-Zivilstandsregister erfolgen auf dem Verordnungswege.38
+Zivilstandsregister erfolgen auf dem Verordnungswege.37
 2. Haftung
 (ZGB 46)
 
@@ -259,19 +257,17 @@ betreffende politische Gemeinde und im Fall der Vereinigung
 mehrerer politischer Gemeinden zu einem Zivilstandskreis auf
 diese im Verhältnis ihrer Bevölkerungszahl.
 III.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 39 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 38 wird wie
 folgt geändert:
 
 Überschrift vor Art. 72. Klage vor dem Zivilrichter
 Klagefälle
 
 Art. 72.
-1
-Der Zivilrichter beurteilt:
+1 Der Zivilrichter beurteilt:
 a)öffentlich-rechtliche Entschädigungsansprüche gegenüber
 Staat, öffentlich-rechtlichen Körperschaften oder Anstalten;
 b)...
-
 c)andere öffentlich-rechtliche Streitigkeiten, die durch
 besondere Gesetzesbestimmung dem Zivilrichter zugewiesen
 sind.
@@ -283,7 +279,7 @@ Art. 74.
 1
 Die öffentlich-rechtliche Klage vor dem Zivilrichter richtet
 sich nach den Vorschriften des Zivilprozessgesetzes vom
-20. Dezember 199040.
+20. Dezember 199039.
 2
 Richtet sich der Anspruch gegen ein Gemeinwesen, so kann
 die Klage erst erhoben werden, wenn die oberste in der Sache
@@ -297,7 +293,7 @@ Art. 87.
 Im Verfahren der öffentlich-rechtlichen Klage vor dem
 Zivilrichter richtet sich die Wiederaufnahme des Verfahrens
 nach den Vorschriften des Zivilprozessgesetzes betreffend die
-Revision41.
+Revision40.
 IV.
 1. Dieses Nachtragsgesetz wird nicht angewendet auf Schäden, die vor dem
 Vollzugsbeginn dieses Nachtragsgesetzes verursacht worden sind.
@@ -306,7 +302,7 @@ Vollzugsbeginn dieses Nachtragsgesetzes bei ihr hängig sind, nach
 bisherigem Recht ab. Vor dem Bezirksammann hängige Verfahren werden
 dem Vermittler überwiesen.
 3. Das Bezirksgericht schliesst Verfahren nach dem Zivilprozessgesetz vom
-20. Dezember 199042, die am 1. Juli 1999 hängig waren und im Zeitpunkt
+20. Dezember 199041, die am 1. Juli 1999 hängig waren und im Zeitpunkt
 des Vollzugsbeginns dieses Nachtragsgesetzes noch nicht abgeschlossen
 sind, in der Besetzung von drei Mitgliedern ab.
 4. Die nach Vollzugsbeginn dieses Nachtragsgesetzes gefällten Entscheide
@@ -321,49 +317,50 @@ Art. 250 GG vom 23. August 1979, nGS 15-59 (sGS 151.2); Art. 53 PG vom
 StVG vom 16. Juni 1994, nGS 29-68 (sGS 140.1); Abschnitt II Ziff. 1 des
 NG zum EG zum BG über Schuldbetreibung und Konkurs vom 7. November
 1996, nGS 31-140 (sGS 971.1); Abschnitt II Ziff. 2 des NG zum StVG vom
-1. Juli 1999, nGS 35-15 (sGS 140.1); Art. 342 StP vom 1. Juli 1999, nGS 3534 (sGS 962.1); II. NG zum VG vom 26. Mai 2000, nGS 35-35.
+1. Juli 1999, nGS 35-15 (sGS 140.1); Art. 342 StP vom 1. Juli 1999, nGS 3534 (sGS 962.1); II. NG zum VG vom 26. Mai 2000, nGS 35-35; Art. 21. des
+EG-ZPO vom 15. Juni 2010, nGS 45-99 (sGS 961.2).
 2 sGS 111.1.
 3 SR 220.
 4 Fassung gemäss II. NG.
 5 Art. 43 des EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 6 Fassung gemäss II. NG.
-7 Geändert durch NG zum StVG; Fassung gemäss II. NG.
-8 sGS 961.2.
-9 sGS 961.2.
-10 Abs. 1 aufgehoben durch NG zum StVG; Abs. 2 aufgehoben durch ZPG.
-11 Fassung gemäss II. NG.
-12 sGS 961.2.
-13 Zweiter Satz geändert durch ZPG.
-14 Art. 143 ff. des BG betreffend die Ergänzung des Schweizerischen
+7 Geändert durch EG-ZPO, sGS 961.2.
+8 Art. 202 der Schweizerischen Zivilprozessordnung vom 19. Dezember
+2008, SR 272.
+9 Abs. 1 aufgehoben durch NG zum StVG; Abs. 2 aufgehoben durch ZPG.
+10 Fassung gemäss II. NG.
+11 Geändert durch EG-ZPO, sGS 961.2.
+12 SR 272.
+13 Art. 143 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
+14 Fassung gemäss II. NG.
 15 Fassung gemäss II. NG.
+16 Fassung des Ingresses gemäss NG.
+17 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 
-16 Fassung gemäss II. NG.
-17 Fassung des Ingresses gemäss NG.
-18 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-19 Fassung gemäss II. NG.
-20 Eingefügt durch II. NG.
-21 Aufgehoben durch ZPG.
+18 Fassung gemäss II. NG.
+19 Eingefügt durch II. NG.
+20 Aufgehoben durch ZPG.
+21 Eingefügt durch NG.
 22 Eingefügt durch NG.
-23 Eingefügt durch NG.
-24 Art. 109 Abs. 1 KV, sGS 111.1.
+23 Art. 109 Abs. 1 KV, sGS 111.1.
+24 Fassung gemäss II. NG.
 25 Fassung gemäss II. NG.
-26 Fassung gemäss II. NG.
-27 Überholt durch Art. 249 GG.
-28 bGS 1, 239.
-29 bGS 1, 243.
-30 bGS 5, 3 (sGS 911.1).
-31 In Vollzug ab 1. Juli 1960, ABl 1959, 1119.
-32 nGS 15-60.
-33 sGS 911.1.
-34 sGS 971.1.
-35 bGS 1, 247 (sGS 161.13).
-36 nGS 35-35.
-37 sGS 911.1.
-38 ZStV, sGS 912.1.
-39 sGS 951.1.
-40 sGS 961.2.
-41 Art. 245 ff. ZPG, sGS 961.2.
-42 sGS 961.2.
+26 Überholt durch Art. 249 GG.
+27 bGS 1, 239.
+28 bGS 1, 243.
+29 bGS 5, 3 (sGS 911.1).
+30 In Vollzug ab 1. Juli 1960, ABl 1959, 1119.
+31 nGS 15-60.
+32 sGS 911.1.
+33 sGS 971.1.
+34 bGS 1, 247 (sGS 161.13).
+35 nGS 35-35.
+36 sGS 911.1.
+37 ZStV, sGS 912.1.
+38 sGS 951.1.
+39 sGS 961.2.
+40 Art. 245 ff. ZPG, sGS 961.2.
+41 sGS 961.2.
