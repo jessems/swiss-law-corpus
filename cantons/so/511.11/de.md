@@ -3,894 +3,610 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/77276/de"
+version: "2011-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/3911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
-format: "pdf"
+format: "lexwork"
 ---
 
 511.11
+
 Gesetz über die Kantonspolizei
-Vom 23. September 1990 (Stand 1. April 2008)
+
+Vom 23.09.1990 (Stand 01.01.2011)
 
 Der Kantonsrat von Solothurn
+
 gestützt auf Artikel 19, 21, 71, 86 litera b, 92 und 93 der Kantonsverfassung vom 8. Juni 1986
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-1
-18. September 1989 )
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 18. September 1989[^1]
+
 beschliesst:
 
-I. Aufgaben der Kantonspolizei
-§ 1.
-I. Allgemein
-1
-Die Kantonspolizei übt die Funktionen der Sicherheits-, der Kriminal- und
-der Verkehrspolizei aus.
-2
-Im Rahmen ihrer Aufgaben leistet sie der Bevölkerung Hilfe. Sie verhütet
-Unfälle und Straftaten durch Information und andere geeignete Massnahmen.
-3
-Sie unterstützt die Behörden bei der Durchsetzung der Rechtsordnung im
-Rahmen dieses Gesetzes und der Spezialgesetzgebung.
-§ 2.
-1. Sicherheitspolizei
-Die Kantonspolizei hält die öffentliche Sicherheit und Ordnung aufrecht;
-sie wehrt Gefahren ab und beseitigt Störungen.
-§ 3.
-2. Kriminalpolizei
-1
-Die Kantonspolizei verfolgt Straftaten und wirkt bei deren Verhütung
-mit.
-2
-Sie verhütet im Rahmen des Bundesrechts Handlungen, die gegen die
-Sicherheit des Staates gerichtet sind.
-§ 4.
-3. Verkehrspolizei
-Die Kantonspolizei sorgt für Sicherheit und Ordnung im Verkehr auf öffentlichen Strassen und Gewässern. Sie verfolgt Widerhandlungen gegen
-das Strassenverkehrs- und Schiffahrtsrecht.
-§ 5.
-II. Erste Massnahmen bei Katastrophen
-Im Falle einer Katastrophe trifft die Kantonspolizei die erforderlichen
-ersten Massnahmen und koordiniert die eingesetzten Kräfte, bis die nach
-Katastrophengesetz zuständigen Führungsstäbe einsatzbereit sind.
-________________
-1
-
-)
-
-KRV 1990 S. 29 und 140 sowie Beilage nach S.180.
-
-1
-
-511.11
-II. Organisation und Dienstrecht der
-Kantonspolizei
-§ 6.
-
-1. Organisation:
-1. Unterstellung
-1
-Die Kantonspolizei untersteht der Aufsicht des Regierungsrates. Er regelt
-1
-die Unterstellung unter ein Departement. )
-2
-Sie wird vom Polizeikommandanten geführt.
-§ 7.
-2. Dienstreglement
-Der Regierungsrat legt die Organisation im Dienstreglement fest.
-2
-
-§ 8. ) 3. Personalbestand
-1
-Der Regierungsrat bestimmt die Zahl der Korpsangehörigen und die Zahl
-der Offizierspensen.
-2
-Polizisten und Polizeiliche Sicherheitsassistenten (PSA) bilden das Polizeikorps. Die Tätigkeit als Polizist setzt den eidgenössischen Fachausweis
-voraus, die Tätigkeit als Polizeilicher Sicherheitsassistent das entsprechen3
-de Zertifikat. )
-4
-
-§ 9. )
-
-II. Dienstrecht
-1. Geltung der Gesetzgebung über das Staatspersonal
-Für die Angehörigen des Polizeikorps gilt die Gesetzgebung über das
-Staatspersonal, soweit die Gesetzgebung über die Kantonspolizei keine
-abweichenden Bestimmungen enthält.
-5
-
-§ 10. ) 2. Polizeischule
-a) Allgemein
-1
-Das Kommando nimmt Schweizer Bürger und Schweizer Bürgerinnen,
-welche die erforderlichen charakterlichen, geistigen und körperlichen
-Voraussetzungen erfüllen, als Polizeianwärter oder Polizeianwärterinnen
-im Anstellungsverhältnis nach der Gesetzgebung über das Staatspersonal
-in die Polizeischule auf.
-2
-Unter denselben Voraussetzungen nimmt das Kommando Personen als
-Polizeiliche Sicherheitsassistenten (PSA) im Anstellungsverhältnis nach der
-Gesetzgebung über das Staatspersonal in das Polizeikorps auf. Die Para6
-graphen 11-13 sowie 15-18 gelten sinngemäss. )
-bis 7
-
-§ 10 . ) Auslagerung der Aus- und Weiterbildung der Angehörigen der
-Kantonspolizei und Beitritt zum Konkordat
-1
-Die Ausbildung der Polizeianwärterinnen und –anwärter sowie die Weiterbildung der Polizeiangehörigen erfolgt an der Interkantonalen Poli________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
-
-2
-
-§ 6 Absatz 1 Fassung vom 8. November 2000.
-§ 8 Fassung vom 8. November 2000.
-§ 8 Absatz 2 angefügt am 15. Mai 2007.
-§ 9 Fassung vom 8. November 2000.
-§ 10 Fassung vom 8. November 2000.
-§ 10 Absatz 2 angefügt am 15. Mai 2007.
-bis
-§ 10 eingefügt am 11. Mai 2004.
-
-511.11
-zeischule Hitzkirch. Die Ausbildung zum Polizeilichen Sicherheitsassisten1
-ten (PSA) erfolgt an der Interkantonalen Polizeischule Hitzkirch. )
-Zu diesem Zweck tritt der Kanton Solothurn dem Konkordat vom 25. Juni
-2003 über Errichtung und Betrieb einer Interkantonalen Polizeischule
-Hitzkirch bei.
-3
-Der Regierungsrat ist befugt, den Beitritt zu erklären und Änderungen
-des Konkordats zuzustimmen, soweit es sich um geringfügige Änderungen
-des Verfahrens oder der Organisation handelt.
-4
-Der Kantonsrat bewilligt die zum Vollzug des Konkordats notwendigen
-finanziellen Mittel.
-5
-Bei Bedarf können spezialisierte Weiterbildungskurse am Schweizerischen Polizeiinstitut in Neuenburg (SPIN) oder an anderen Fachinstitutionen besucht werden.
-2
-
-2
-
-§ 11. ) Kündigung und Austritt
-1
-Das Kommando kann das Dienstverhältnis bei Pflichtverletzung und bei
-ungenügenden Leistungen auf Ende eines Monats kündigen. Die Kündigungsfrist beträgt einen Monat.
-2
-Der Polizeianwärter kann jederzeit aus der Schule austreten.
-§ 12. c) Beitrag an die Ausbildungskosten
-1
-Der Regierungsrat kann die Bezahlung eines Teils der Ausbildungskosten
-fordern, wenn
-a) der Polizeianwärter aus der Polizeischule austritt oder entlassen wird,
-b) der Polizeibeamte den Dienst bei der Kantonspolizei innerhalb von
-5 Jahren nach Abschluss der Polizeischule beendet.
-2
-Einzelheiten bestimmt das Dienstreglement.
-3
-
-§ 13. ) 3. Polizeikorps
-a) Anstellung von Korpsangehörigen
-1
-Die Anstellung von Korpsangehörigen richtet sich nach der Gesetzgebung über das Staatspersonal. Korpsangehörige müssen Schweizer Bürger
-oder Schweizer Bürgerinnen sein und eine Polizeischule erfolgreich abgeschlossen haben.
-2
-Für die Anstellung von Offizieren ist der Regierungsrat zuständig. Er
-kann vom Anstellungserfordernis einer abgeschlossenen Polizeirekrutenschule absehen.
-4
-
-§ 14. ) b) Beförderungen
-Das zuständige Departement beschliesst auf Antrag des Kommandos Beförderungen im Rahmen der vom Regierungsrat beschlossenen Beföderungsrichtlinien. Das Personalamt setzt die Löhne fest.
-
-________________
-1
-
-)
-)
-3
-)
-4
-)
-2
-
-bis
-
-§ 10 Absatz 1 Satz 2 angefügt am 15. Mai 2007.
-§ 11 Absatz 1 Fassung vom 8. November 2000.
-§ 13 Fassung vom 8. November 2000.
-§ 14 Fassung vom 8. November 2000.
-
-3
-
-511.11
-§ 15. c) Stellenbesetzung
-1
-Das Kommando besetzt freie Stellen auf Ausschreibung hin.
-2
-Soweit es die Umstände erfordern, kann das Kommando Versetzungen
-anordnen. Auf die persönlichen Verhältnisse des Korpsangehörigen ist
-nach Möglichkeit Rücksicht zu nehmen.
-§ 16. d) Wohnsitz
-1
-1
-... )
-2
-Aus dienstlichen Gründen kann das Kommando die Wohnsitznahme am
-Dienstort oder in der Nähe des Dienstortes vorschreiben. Einzelheiten
-regelt ein Dienstbefehl.
-§ 17. e) andere Pflichten
-Der Korpsangehörige ist verpflichtet, in seiner Wohnung einen privaten
-Telefonanschluss installieren zu lassen. Er muss Zusatzeinrichtungen dulden, deren Kosten der Staat übernimmt.
-§ 18. f) Uniform / Legitimation
-1
-Der Polizeidienst wird unter Vorbehalt der Spezialgesetzgebung grundsätzlich in Uniform ausgeübt. Das Kommando kann weitere Ausnahmen
-vorsehen.
-2
-Bei Amtshandlungen gilt die Uniform als Ausweis. Korpsangehörige in
-Zivil haben sich auf Verlangen auszuweisen.
-bis 2
-
-§ 18 . ) 4. Sonderregelung / Mitarbeitende für den Polizeidienst
-Das Kommando kann Mitarbeitende der Kantonspolizei, die nicht dem
-Polizeikorps angehören, aufgrund ihrer wissenschaftlichen oder fachspezifischen Ausbildung mit der Erledigung von Polizeiaufgaben in ihrem Spezialgebiet betrauen. Für solche Personen gilt § 9.
-ter 3
-
-§ 18 . ) 5. Polizeiliche Sicherheitsassistenten (PSA)
-Polizeiliche Sicherheitsassistenten haben folgende Befugnisse:
-a) Kontrolle des ruhenden Verkehrs inklusive Ahndung von Übertretungen gemäss Ordnungsbussengesetz sowie Verkehrsregelung des rollenden Verkehrs;
-b) Tätigkeit als Radaroperator;
-c) Ausführung verschiedener Transportdienste;
-d) Sichern von Unfallstellen und Absperren von Tatorten;
-e) Überwachungs- und Kontrolltätigkeit;
-f) Vermisstensuche;
-g) Sicherheitsaufgaben anlässlich von Veranstaltungen;
-h) Objektschutz;
-i) Begleiten von Ausnahmetransporten.
-1
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-4
-
-§ 16 Absatz 1 aufgehoben am 8. November 2001.
-bis
-§ 18 eingefügt am 5. November 2003 Reform der Strafverfolgung.
-ter
-§ 18 eingefügt am 15. Mai 2007.
-
-511.11
-2
-
-Das Kommando kann die Polizeilichen Sicherheitsassistenten im Einzelfall
-für weitere Hilfsdienste einsetzen. Diese Einsätze dürfen ausschliesslich
-unter der Kontrolle und Verantwortung eines Polizisten erfolgen.
-3
-Die Polizeilichen Sicherheitsassistenten sind zur Ausübung derjenigen
-polizeilichen Zwangsbefugnisse gemäss Gesetz über die Kantonspolizei
-und Kantonaler Strafprozessordnung befugt, derer sie zur Erfüllung ihrer
-Aufgaben bedürfen. Sie leisten ihren Dienst unbewaffnet.
-
-III. Zusammenarbeit mit Bund, Kantonen
-und
-Gemeinden sowie dem Ausland1)
-2
-
-§ 19. ) I. Grundsatz
-Die Kantonspolizei arbeitet mit der Polizei anderer Kantone, des Bundes
-und im Rahmen des Bundesrechts mit Stellen des Auslandes sowie den
-Polizeiorganen der Einwohnergemeinden zusammen.
-§ 20. 1. Vereinbarungen
-Der Regierungsrat kann mit andern Kantonen und mit dem Bund Vereinbarungen über die polizeiliche Zusammenarbeit abschliessen oder Konkordaten beitreten.
-2
-Soweit kein interkantonales Recht besteht, gelten für grenzüberschreitende Einsätze die §§ 21 und 22.
-1
-
-§ 21. 2. grenzüberschreitender Polizeieinsatz
-1
-Der Regierungsrat kann unter Vorbehalt von Artikel 16 der Bundesverfassung andere Kantone um den Einsatz von Polizeikräften im Kanton Solothurn ersuchen oder auf Gesuch hin den Einsatz der Kantonspolizei
-ausserhalb des Kantons anordnen.
-2
-In dringenden Fällen ist im Zusammenhang mit schweren Verbrechen
-oder mit Katastrophen das Kommando zuständig.
-§ 22. 3. Anwendbares Recht
-1
-Die Rechtsstellung der Polizeibeamten richtet sich bei interkantonalen
-Einsätzen grundsätzlich nach der Gesetzgebung des Einsatzkantons.
-2
-Disziplinarisch und in bezug auf die Versicherungsdeckung unterstehen
-die Polizeibeamten dem Recht ihres Kantons.
-§ 23. II. Gemeindepolizei
-1
-Die Einwohnergemeinden können eigene Polizeiorgane schaffen.
-2
-Der Regierungsrat regelt Zusammenarbeit, Kompetenzabgrenzung und
-eine angemessene Abgeltung in einer Vereinbarung.
-
-________________
-1
-
-)
-)
-
-2
-
-Titel Abschnitt III. Fassung vom 15. Mai 2007.
-§ 19 Fassung vom 15. Mai 2007.
-
-5
-
-511.11
-IV. Grundsätze polizeilichen Handelns
-§ 24.
-
-I. Anwendbarkeit für Gemeindepolizeien und das
-1
-Grenzwachtkorps )
-1
-Die Bestimmungen in den §§ 25-39 gelten auch für die Tätigkeit von
-Polizeiorganen der Einwohnergemeinden.
-2
-Angehörige des Grenzwachtkorps sind auf gemeinsamen Patrouillen im
-grenznahen Gebiet zu denselben sicherheitspolizeilichen Amtshandlungen
-gemäss §§ 2 und 4 ermächtigt und verpflichtet wie Polizisten. Die Bestimmungen in den §§ 25-39 gelten sinngemäss. Vorbehalten bleiben das Bun2 3
-desrecht und die Vereinbarung ). )
-§ 25. II. Gesetzmässigkeit und Verhältnismässigkeit
-Die Kantonspolizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkeit und der Verhältnismässigkeit.
-§ 26. III. Allgemeine Ermächtigung zur Gefahrenabwehr
-Fehlen besondere Bestimmungen, trifft die Kantonspolizei jene Massnahmen, die zur Abwehr einer unmittelbaren Störung oder Gefährdung der
-öffentlichen Sicherheit und Ordnung notwendig sind.
-§ 27.
-
-IV. Adressat polizeilicher Massnahmen
-1. Grundsatz
-1
-Polizeiliche Massnahmen richten sich gegen die Person, welche die öffentliche Sicherheit und Ordnung unmittelbar stört oder gefährdet, oder
-die für ein solches Verhalten eines Dritten verantwortlich ist.
-2
-Geht eine solche Störung oder Gefährdung unmittelbar von einer Sache
-aus, richten sich die Massnahmen gegen jenen, der die tatsächliche Herrschaft über die Sache ausübt.
-§ 28. 2. Ausnahme
-Polizeiliche Massnahmen dürfen sich gegen andere Personen richten,
-wenn ein Vorgehen nach § 27 unverhältnismässige Mittel erfordern oder
-unverhältnismässige Folgen haben würde.
-§ 29. V. Information der Bevölkerung
-1
-Die Kantonspolizei informiert im Rahmen ihrer Zuständigkeit die Bevölkerung, wenn öffentliche Interessen dies gebieten und nicht schützenswerte private Interessen entgegenstehen.
-2
-Die Information über Strafverfahren richtet sich nach der Strafprozessordnung.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-6
-
-§ 24 Sachüberschrift Fassung vom 15. Mai 2007.
-BGS 511.513.
-§ 24 Absatz 2 angefügt am 15. Mai 2007.
-
-511.11
-V. Polizeiliche Massnahmen
-§ 30. I. Beizug Polizeibeamtin oder Arzt
-Bei polizeilichen Massnahmen und bei Zwangsmassnahmen nach der
-Strafprozessordnung gegenüber weiblichen Personen oder gegenüber
-Knaben unter 7 Jahren ist grundsätzlich eine Polizeibeamtin oder ein Arzt
-beizuziehen.
-§ 31.
-
-II. Einzelne Massnahmen
-1. Polizeigewahrsam
-1
-Die Kantonspolizei kann vorübergehend in Gewahrsam nehmen:
-a) Personen, die sich oder andere ernsthaft gefährden;
-b) Personen, die wegen ihres Zustandes oder Verhaltens öffentlich Ärgernis erregen oder die öffentliche Sicherheit und Ordnung stören ;
-c) Personen, die aus einer Anstalt entwichen sind, in der sie sich aus strafrechtlichen oder fürsorgerischen Gründen aufzuhalten haben.
-d) Personen, von denen ernsthaft zu befürchten ist, dass sie ein ange1
-drohtes schweres Verbrechen ausführen. )
-2
-Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams
-anzugeben. Nach Wegfall dieses Grundes, spätestens nach 24 Stunden, ist
-die Person zu entlassen oder der erforderlichen Obhut zuzuführen. Ist bei
-Fremdgefährdung (Abs. 1 lit. a) und bei Ausführungsgefahr (Abs. 1 lit. d)
-anzunehmen, dass der Gewahrsam für die Sicherheit Dritter länger als 24
-Stunden notwendig ist, beantragt die Polizei dem Haftrichter spätestens
-innert 24 Stunden nach dem Freiheitsentzug die Verlängerung des Ge2
-wahrsams. )
-3
-Der Haftrichter entscheidet so bald als möglich, spätestens innert 72
-Stunden nach dem Freiheitsentzug in sinngemässer Anwendung von §§ 45
-und 46 Strafprozessordnung über den Antrag auf Verlängerung des Gewahrsams. Er kann den Gewahrsam auf längstens zehn Tage verlängern.
-Die Polizei entlässt die Person nach Wegfall der Gefährdung oder mit dem
-Ablauf der vom Haftrichter angesetzten Dauer. Vorbehalten bleiben vor3
-mundschaftliche Massnahmen. )
-4
-Für die Benachrichtigung der Angehörigen der in Gewahrsam genommequater
-nen Person sowie der Sozialbehörden ist § 41
-Absatz 2 Strafprozess4
-ordnung sinngemäss anzuwenden. )
-bis 5
-
-§ 31 . ) Massnahmen gemäss Bundesgesetz zur Wahrung der inneren
-Sicherheit
-1
-Die Kantonspolizei ist zur Sicherstellung von Propagandamaterial gemäss
-Artikel 13a des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 (BWIS) befugt und zur Allgemeinen
-Information der zuständigen Bundesbehörde gemäss Artikel 8 lit. f der
-Verordnung über Massnahmen zur Wahrung der inneren Sicherheit vom
-________________
-1
-
-)
-
-2
-
-)
-)
-)
-5
-)
-3
-4
-
-§ 31 Absatz 1 Buchstabe d angefügt am 5. November 2003 Reform der Strafverfolgung.
-§ 31 Absatz 2 Fassung vom 5. November 2003 Reform der Strafverfolgung.
-§ 31 Absatz 3 Fassung vom 5. November 2003 Reform der Strafverfolgung.
-§ 31 Absatz 4 angefügt am 5. November 2003 Reform der Strafverfolgung.
-bis
-§ 31 eingefügt am 15. Mai 2007.
-
-7
-
-511.11
-27. Juni 2001 (VWIS) verpflichtet. Die Kantonspolizei kann Polizeigewahrsam, Rayonverbote sowie Meldeauflagen gemäss den Artikels 24b, 24d
-und 24e BWIS anordnen.
-2
-Der Haftrichter ist die zur Prüfung des angeordneten Polizeigewahrsams
-zuständige Instanz.
-§ 32. 2. Zuführung Unmündiger und Entmündigter
-Die Kantonspolizei führt Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entziehen, oder von einem ihnen
-zugewiesenen Pflegeplatz entweichen, auf Begehren Berechtigter dem
-Inhaber der elterlichen Gewalt oder der zuständigen Behörde zu.
-§ 33. 3. Erkennungsdienstliche Behandlung
-1
-Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme
-daktyloskopischer Abdrucke, fotografische Aufnahmen, die Feststellung
-körperlicher Merkmale sowie Messungen und Handschriftproben.
-2
-Die Kantonspolizei kann solche Massnahmen vornehmen:
-a) an Personen, deren Identität anders nicht festgestellt werden kann;
-b) an Personen, die zu einer unbedingten Freiheitsstrafe von mehr als 12
-Monaten oder einer sichernden Massnahme verurteilt sind;
-c) an Personen, die des Landes verwiesen werden oder gegen die eine
-Einreisesperre besteht;
-d) auf Anordnung eines Polizeioffiziers an Personen, die eines Verbrechens oder Vergehens dringend verdächtigt sind.
-3
-Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese zu vernichten. Der Betroffene kann beim
-Kommando die Vernichtung beantragen. Der Vollzug ist dem Betroffenen
-schriftlich zu bestätigen.
-bis 1
-
-§ 33 . ) DNA-Profil
-1
-Die Kantonspolizei kann als erkennungsdienstliche Massnahme einen
-Abstrich der Wangenschleimhaut vornehmen und ein DNA-Profil erstellen
-lassen, in den Fällen von § 33 Absatz 2 litera b – d aber nur im Zusammenhang mit den Straftaten, die in der Bundesgesetzgebung über das DNAProfil-Informationssystem genannt sind. Im Weigerungsfall entscheidet der
-Untersuchungsrichter oder das zuständige Gericht. Der Untersuchungsrichter oder das Gericht können Massenuntersuchungen anordnen.
-2
-Durch die DNA-Analyse dürfen nur Feststellungen zur PersonenIdentifizierung aufgrund der nicht codierenden Abschnitte der Erbsubstanz DNA getroffen werden, wenn nicht der Untersuchungsrichter oder
-das zuständige Gericht etwas anderes anordnet. Jede andere Auswertung,
-insbesondere jene zu Forschungszwecken, ist unzulässig.
-3
-Die Ergebnisse der DNA-Analyse sowie die Gewebeproben dürfen aufbewahrt werden; sie sind nach der Bundesgesetzgebung über das DNAProfil-Informationssystem zu vernichten.
-
-________________
-1
-
-)
-
-8
-
-bis
-
-§ 33 eingefügt am 21. Februar 2001 Informations- und Datenschutzgesetz.
-
-511.11
-§ 34. 4. Anhaltung und Identitätsfeststellung
-Zur Erfüllung ihrer Aufgaben kann die Kantonspolizei eine Person anhalten, ihre Identität feststellen und abklären, ob nach ihr, nach Fahrzeugen
-oder nach andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird.
-2
-Der Angehaltene muss auf Verlangen seine Personalien angeben, Ausweispapiere vorlegen, Sachen in seinem Gewahrsam vorzeigen und zu
-diesem Zweck Fahrzeuge und andere Behältnisse öffnen.
-3
-Der Angehaltene kann zu einem Polizeiposten gebracht werden, wenn
-seine Identität an Ort und Stelle nicht sicher oder nur mit erheblichen
-Schwierigkeiten festgestellt werden kann, oder wenn erhebliche Zweifel
-an der Richtigkeit seiner Angaben, an der Echtheit seiner Ausweispapiere
-oder am rechtmässigen Besitz von Fahrzeugen oder andern Sachen bestehen. Der Grund ist dem Angehaltenen anzugeben. Der Angehaltene ist
-nach der Identitätsfeststellung unverzüglich zu entlassen.
-1
-
-§ 35. 5. Befragung
-1
-Die Kantonspolizei kann eine Person über Sachverhalte befragen, deren
-Kenntnis zur Erfüllung einer polizeilichen Aufgabe von Bedeutung ist. Sie
-hat den Befragten auf das Recht hinzuweisen, die Aussage zu verweigern.
-2
-Die Bestimmungen der Strafprozessordnung über das Zeugnisverweigerungsrecht sind anwendbar.
-§ 36. 6. Ausschreibung
-1
-Die Kantonspolizei schreibt im Schweizerischen Polizeianzeiger eine
-Person aus, deren Aufenthaltsort unbekannt ist, wenn
-a) die Spezialgesetzgebung dies vorsieht;
-b) ihr Verhalten den ernstlichen Verdacht begründet, sie werde ein
-schweres Verbrechen begehen oder bereite ein solches vor;
-c) ihr eine amtliche Verfügung oder ein amtlicher Entscheid zugestellt
-werden muss;
-d) die Voraussetzungen von § 32 vorliegen;
-e) sie vermisst wird.
-2
-Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
-bis 1
-
-§ 36 . ) Überwachung des Fernmeldeverkehrs
-Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss
-2
-der Bundesgesetzgebung ) zuständig.
-§ 37. 7. Wegweisung und Fernhaltung
-Die Kantonspolizei kann eine Person von einem Ort vorübergehend
-wegweisen oder fernhalten, wenn diese
-a) ernsthaft und unmittelbar gefährdet ist;
-b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung behindert;
-1
-
-________________
-1
-
-)
-)
-
-2
-
-bis
-
-§ 36 eingefügt am 7. November 2007.
-Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs
-vom 6. Oktober 2000 (BÜPF; SR 780.1).
-
-9
-
-511.11
-c) die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen
-hindert;
-d) Dritte (z.B. Passanten, Anwohner oder Geschäftsinhaber) belästigt,
-gefährdet oder unberechtigterweise an der bestimmungsmässigen
-1
-Nutzung des öffentlichen Raumes hindert. )
-2
-Die Wegweisung erfolgt formlos. In den Fällen von Buchstabe d) kann die
-Polizei die Fernhaltung bis längstens einen Monat schriftlich verfügen. §
-ter
-37 Absatz 1, Absatz 2 Buchstabe a und Absatz 4 gelten sinngemäss. Be2
-züglich Rechtsweg gilt § 50. )
-3
-Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fern3
-haltung von Tieren und Gegenständen. )
-bis
-
-§ 37 . 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b
-Abs. 4 ZGB)
-4
-a) Grundsatz )
-1
-Die Kantonspolizei kann eine Person, die Familiengenossen ernsthaft
-gefährdet oder mit Gewalt bedroht, aus der gemeinsamen Wohnung und
-deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr für längstens 10 Tage verbieten.
-2
-Die Wegweisung und das Rückkehrverbot können sich auf weitere klar
-bezeichnete Orte beziehen, insbesondere auf den Arbeitsort oder den
-Schulort der gefährdeten Personen.
-ter 5
-
-§ 37 . ) b) Verfügung
-1
-Der weggewiesenen Person ist die Massnahme mit schriftlicher Verfügung zu eröffnen. Sie hat das Recht, sich vorher mündlich zur Sache zu
-äussern. Die Verfügung tritt sofort in Kraft und bestimmt:
-a) auf welche Orte sich Wegweisung und Rückkehrverbot beziehen;
-b) bis wann das Rückkehrverbot gilt.
-2
-Die Verfügung weist darauf hin,
-a) welches die Folgen der Missachtung der Verfügung sind;
-b) dass das Rückkehrverbot während seiner Dauer beim Haftrichter
-schriftlich angefochten werden kann und einer Anfechtung keine aufschiebende Wirkung zukommt;
-sexies
-c) dass sich das Rückkehrverbot nach § 37
-verlängern kann;
-d) welche Beratungs- und Therapieangebote zur Verfügung stehen.
-3
-Die Kantonspolizei teilt den gefährdeten Personen schriftlich mit:
-a) auf welche Orte sich Wegweisung und Rückkehrverbot beziehen;
-b) welche Beratungs- und Opferhilfestellen zur Verfügung stehen;
-c) dass sie den Zivilrichter anrufen können;
-d) dass sie Strafantrag stellen können.
-4
-Die Kantonspolizei kann Wegweisung und Rückkehrverbot der Vormundschaftsbehörde des Wohnorts und des Aufenthaltsortes der weggewiese________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-10
-
-§ 37 Absatz 1 Fassung vom 15. Mai 2007.
-§ 37 Absatz 2 angefügt am 15. Mai 2007.
-§ 37 Absatz 3 angefügt am 15. Mai 2007.
-bis
-§ 37 Sachüberschrift Fassung vom 15. Mai 2007.
-ter
-§ 37 eingefügt am 5. November 2003 Reform der Strafverfolgung.
-
-511.11
-nen Person melden. Die Vormundschaftsbehörde prüft vormundschaftliche
-Massnahmen.
-quater 1
-
-§ 37
-. ) c) Vollzug
-1
-Die Kantonspolizei nimmt der weggewiesenen Person sämtliche Schlüssel
-bis
-zur Wohnung und zu andern Räumen nach § 37 ab.
-2
-Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände
-des persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
-quinquies 2
-
-§ 37
-. ) d) Rechtsmittel
-1
-Während der Dauer des Rückkehrverbots kann die weggewiesene Person
-die Verfügung beim Haftrichter schriftlich anfechten.
-2
-Der Haftrichter prüft die Verfügung aufgrund der Akten. Er kann eine
-mündliche Verhandlung anordnen.
-3
-Er begründet seinen Entscheid summarisch und eröffnet ihn den betroffenen Personen und der Kantonspolizei spätestens 72 Stunden nach Beschwerdeeingang. Gegen den Entscheid ist kein kantonales Rechtsmittel
-gegeben.
-4
-Die Anfechtung hat keine aufschiebende Wirkung.
-sexies 3
-
-§ 37 . ) e) Verlängerung
-1
-Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim
-Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich
-das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um zehn
-Tage.
-2
-Der Zivilrichter informiert den Haftrichter und die Kantonspolizei unverzüglich über den Eingang des Gesuchs.
-3
-Er teilt den Zeitpunkt seines Entscheids den betroffenen Personen, dem
-Haftrichter und der Kantonspolizei unverzüglich schriftlich mit.
-§ 38. 8. Betreten privater Grundstücke
-Die Kantonspolizei darf private Grundstücke betreten, wenn dies zur Erfüllung ihrer Aufgaben notwendig ist.
-§ 39. 9. Gebrauch der Schusswaffe
-1
-Die Kantonspolizei übt ihren Dienst grundsätzlich bewaffnet aus. Das
-Kommando regelt die Ausnahmen.
-2
-Der Polizeibeamte darf, wenn andere verfügbare Mittel nicht ausreichen,
-in einer den Umständen angemessenen Weise von der Waffe Gebrauch
-machen:
-a) in Notwehr;
-b) zur Leistung von Notwehrhilfe;
-c) wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch erfüllt werden können.
-3
-Einzelheiten, insbesondere über den Warnruf und den Warnschuss, regelt
-das Dienstreglement.
-________________
-1
-
-)
-)
-3
-)
-2
-
-quater
-
-§ 37
-eingefügt am 5. November 2003 Reform der Strafverfolgung.
-quinquies
-§ 37
-eingefügt am 5. November 2003 Reform der Strafverfolgung.
-sexies
-§ 37
-eingefügt am 5. November 2003 Reform der Strafverfolgung.
-
-11
-
-511.11
-4
-
-Die Kantonspolizei hat dem durch Waffengebrauch Verletzten den nötigen Beistand zu leisten.
-
-VI. Polizeiliche Daten
-§ 40. I. Grundsatz
-Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer
-Aufgaben notwendigen Registraturen.
-1
-
-§ 41. ) II. Datenschutz
-1
-Für Daten und Akten der Kantonspolizei gelten die allgemeinen Bestimmungen über das Amtsgeheimnis und den Datenschutz.
-2
-Die Kantonspolizei darf besonders schützenswerte Personendaten und
-Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung ihrer Aufgaben,
-insbesondere zur Verfolgung von Straftaten, erforderlich ist.
-3
-Sie darf Personendaten auch anders als bei der betroffenen Person erheben, wenn die Verfolgung von Straftaten es erfordert. Ist die Kantonspolizei so vorgegangen, so muss die betroffene Person nachträglich informiert
-werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen
-Aufwand verbunden wäre.
-§ 42. III. Amtshilfe
-Andern Amtsstellen, Behörden und Gemeinden dürfen Informationen nur
-übermittelt werden, wenn dies zur Erfüllung der Aufgaben des Informationsempfängers erforderlich ist.
-§ 43.
-
-IV. Rechte Betroffener
-1. Einsichtsrecht
-Jedermann kann in die Aufzeichnungen über seine Person Einsicht nehmen. Ausgenommen sind die Akten in hängigen Verfahren.
-§ 44. 2. Berichtigung
-1
-Fehlerhafte Aufzeichnungen sind von Amtes wegen zu berichtigen.
-2
-Der Betroffene kann beim Kommando die Berichtigung unrichtiger Aufzeichnungen beantragen.
-
-________________
-1
-
-)
-
-12
-
-§ 41 Fassung vom 21. Februar 2001 Informations- und Datenschutzgesetz.
-
-511.11
-VII. Privatdetektive und private
-Sicherheitsunternehmen
-§ 45. Bewilligungspflicht
-1
-Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewil1
-ligung des Departementes des Innern ):
-a) der Schutz und die Überwachung von Personen;
-b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern,
-Werttransporten und dergleichen;
-c) Kontroll- und Verkehrsdienste;
-d) Betrieb von Alarmempfangszentralen;
-e) die Tätigkeit als Privatdetektiv.
-2
-Die Bewilligung verleiht keine hoheitlichen Befugnisse.
-§ 46. Voraussetzungen der Erteilung
-1
-Die Bewilligung wird auf Gesuch Schweizern und niedergelassenen Ausländern erteilt, die handlungsfähig und gut beleumdet sind.
-2
-Wird die Bewilligung juristischen Personen mit Sitz in der Schweiz erteilt,
-gilt diese für alle nach § 45 tätigen Mitarbeiter.
-§ 47. Zusammenarbeit mit der Polizei
-1
-Überschneidet sich die Tätigkeit mit Aufgaben der Kantonspolizei, sind
-die Bewilligungsinhaber verpflichtet,
-a) der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und besondere Vorkommnisse zu melden;
-b) alles zu unterlassen, was die Erfüllung der Aufgaben der Kantonspolizei beeinträchtigen könnte.
-2
-2
-Das Departement des Innern) kann einem Privaten untersagen, seine
-Tätigkeit weiterzuführen, wenn die öffentliche Sicherheit und Ordnung
-dies erfordert.
-3
-Der Bewilligungsinhaber hat alles zu unterlassen, was zu Verwechslungen
-mit Polizeiorganen führen könnte.
-§ 48. Entzug der Bewilligung
-3
-Das Departement des Innern ) kann die Bewilligung entziehen, wenn
-a) die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder
-nachträglich ein Verweigerungsgrund bekannt wird;
-b) der Inhaber bei der Ausübung seiner Tätigkeit zu Klagen Anlass gibt.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-Infolge der Departementszusammenlegung von 1995 anderes Departement.
-Infolge der Departementszusammenlegung von 1995 anderes Departement.
-Infolge der Departementszusammenlegung von 1995 anderes Departement.
-
-13
-
-511.11
-VIII. Straf-, Übergangs- und Schlussbestimmungen
-§ 49. Strafbestimmung
-Wer eine Tätigkeit nach § 45 ohne Bewilligung ausübt oder einer Verpflichtung nach § 46 Absatz 2 oder nach § 47 nicht nachkommt, wird mit
-Haft oder Busse bestraft.
-§ 50. Rechtsmittel
-1
-Verfügungen des Kommandos können innert 10 Tagen an das Departe1
-ment des Innern ) weitergezogen werden.
-2
-2
-Gegen Verfügungen des Departementes des Innern ) kann innert 10
-Tagen beim Verwaltungsgericht schriftlich Beschwerde eingereicht werden.
-§ 51. Übergangsbestimmung
-Wer eine Tätigkeit nach § 45 ausübt, hat innert einem Jahr nach Inkrafttreten dieses Gesetzes die erforderliche Bewilligung einzuholen.
-§ 52. Aufhebung bisherigen Rechts
-3
-Das Gesetz über die Kantonspolizei vom 26. März 1961 ) ist aufgehoben.
-§ 53. Inkrafttreten
-Dieses Gesetz unterliegt dem obligatorischen Referendum.
-Der Regierungsrat bestimmt das Inkrafttreten.
-4
-
-Inkrafttreten am 1. Januar 1991. )
+# 1. Aufgaben der Kantonspolizei
+
+###### § 1 I. Allgemein
+
+<sup>1</sup> Die Kantonspolizei übt die Funktionen der Sicherheits-, der Kriminal- und der Verkehrspolizei aus.
+
+<sup>2</sup> Im Rahmen ihrer Aufgaben leistet sie der Bevölkerung Hilfe. Sie verhütet Unfälle und Straftaten durch Information und andere geeignete Massnahmen.
+
+<sup>3</sup> Sie unterstützt die Behörden bei der Durchsetzung der Rechtsordnung im Rahmen dieses Gesetzes und der Spezialgesetzgebung.
+
+###### § 2 1. Sicherheitspolizei
+
+<sup>1</sup> Die Kantonspolizei hält die öffentliche Sicherheit und Ordnung aufrecht; sie wehrt Gefahren ab und beseitigt Störungen.
+
+###### § 3 2. Kriminalpolizei
+
+<sup>1</sup> Die Kantonspolizei verfolgt Straftaten und wirkt bei deren Verhütung mit.
+
+<sup>2</sup> Sie verhütet im Rahmen des Bundesrechts Handlungen, die gegen die Sicherheit des Staates gerichtet sind.
+
+###### § 4 3. Verkehrspolizei
+
+<sup>1</sup> Die Kantonspolizei sorgt für Sicherheit und Ordnung im Verkehr auf öffentlichen Strassen und Gewässern. Sie verfolgt Widerhandlungen gegen das Strassenverkehrs- und Schiffahrtsrecht.
+
+###### § 5 II. Erste Massnahmen bei Katastrophen
+
+<sup>1</sup> Im Falle einer Katastrophe trifft die Kantonspolizei die erforderlichen ersten Massnahmen und koordiniert die eingesetzten Kräfte, bis die nach Katastrophengesetz zuständigen Führungsstäbe einsatzbereit sind.
+
+# 2. Organisation und Dienstrecht der Kantonspolizei
+
+###### § 6 1. Organisation: 1. Unterstellung
+
+<sup>1</sup> Die Kantonspolizei untersteht der Aufsicht des Regierungsrates. Er regelt die Unterstellung unter ein Departement.\*
+
+<sup>2</sup> Sie wird vom Polizeikommandanten geführt.
+
+###### § 7 2. Dienstreglement
+
+<sup>1</sup> Der Regierungsrat legt die Organisation im Dienstreglement fest.
+
+###### § 8\* 3. Personalbestand
+
+<sup>1</sup> Der Regierungsrat bestimmt die Zahl der Korpsangehörigen und die Zahl der Offizierspensen.
+
+<sup>2</sup> Polizisten und Polizeiliche Sicherheitsassistenten (PSA) bilden das Polizeikorps. Die Tätigkeit als Polizist setzt den eidgenössischen Fachausweis voraus, die Tätigkeit als Polizeilicher Sicherheitsassistent das entsprechende Zertifikat.\*
+
+###### § 9\* II. Dienstrecht 1. Geltung der Gesetzgebung über das Staatspersonal
+
+<sup>1</sup> Für die Angehörigen des Polizeikorps gilt die Gesetzgebung über das Staatspersonal, soweit die Gesetzgebung über die Kantonspolizei keine abweichenden Bestimmungen enthält.
+
+###### § 10\* 2. Polizeischule a) Allgemein
+
+<sup>1</sup> Das Kommando nimmt Schweizer Bürger und Schweizer Bürgerinnen, welche die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen erfüllen, als Polizeianwärter oder Polizeianwärterinnen im Anstellungsverhältnis nach der Gesetzgebung über das Staatspersonal in die Polizeischule auf.
+
+<sup>2</sup> Unter denselben Voraussetzungen nimmt das Kommando Personen als Polizeiliche Sicherheitsassistenten (PSA) im Anstellungsverhältnis nach der Gesetzgebung über das Staatspersonal in das Polizeikorps auf. Die Paragraphen 11-13 sowie 15-18 gelten sinngemäss.\*
+
+###### § 10<sup>bis</sup>\* Auslagerung der Aus- und Weiterbildung der Angehörigen der Kantonspolizei und Beitritt zum Konkordat
+
+<sup>1</sup> Die Ausbildung der Polizeianwärterinnen und -anwärter sowie die Weiterbildung der Polizeiangehörigen erfolgt an der Interkantonalen Polizeischule Hitzkirch. Die Ausbildung zum Polizeilichen Sicherheitsassistenten (PSA) erfolgt an der Interkantonalen Polizeischule Hitzkirch.\*
+
+<sup>2</sup> Zu diesem Zweck tritt der Kanton Solothurn dem Konkordat vom 25. Juni 2003 über Errichtung und Betrieb einer Interkantonalen Polizeischule Hitzkirch bei.
+
+<sup>3</sup> Der Regierungsrat ist befugt, den Beitritt zu erklären und Änderungen des Konkordats zuzustimmen, soweit es sich um geringfügige Änderungen des Verfahrens oder der Organisation handelt.
+
+<sup>4</sup> Der Kantonsrat bewilligt die zum Vollzug des Konkordats notwendigen finanziellen Mittel.
+
+<sup>5</sup> Bei Bedarf können spezialisierte Weiterbildungskurse am Schweizerischen Polizeiinstitut in Neuenburg (SPIN) oder an anderen Fachinstitutionen besucht werden.
+
+###### § 11 Kündigung und Austritt
+
+<sup>1</sup> Das Kommando kann das Dienstverhältnis bei Pflichtverletzung und bei ungenügenden Leistungen auf Ende eines Monats kündigen. Die Kündigungsfrist beträgt einen Monat.\*
+
+<sup>2</sup> Der Polizeianwärter kann jederzeit aus der Schule austreten.
+
+###### § 12 c) Beitrag an die Ausbildungskosten
+
+<sup>1</sup> Der Regierungsrat kann die Bezahlung eines Teils der Ausbildungskosten fordern, wenn
+
+- a) der Polizeianwärter aus der Polizeischule austritt oder entlassen wird;
+- b) der Polizeibeamte den Dienst bei der Kantonspolizei innerhalb von 5 Jahren nach Abschluss der Polizeischule beendet.
+
+<sup>2</sup> Einzelheiten bestimmt das Dienstreglement.
+
+###### § 13\* 3. Polizeikorps a) Anstellung von Korpsangehörigen
+
+<sup>1</sup> Die Anstellung von Korpsangehörigen richtet sich nach der Gesetzgebung über das Staatspersonal. Korpsangehörige müssen Schweizer Bürger oder Schweizer Bürgerinnen sein und eine Polizeischule erfolgreich abgeschlossen haben.
+
+<sup>2</sup> Für die Anstellung von Offizieren ist der Regierungsrat zuständig. Er kann vom Anstellungserfordernis einer abgeschlossenen Polizeirekrutenschule absehen.
+
+###### § 14\* b) Beförderungen
+
+<sup>1</sup> Das zuständige Departement beschliesst auf Antrag des Kommandos Beförderungen im Rahmen der vom Regierungsrat beschlossenen Beförderungsrichtlinien. Das Personalamt setzt die Löhne fest.
+
+###### § 15 c) Stellenbesetzung
+
+<sup>1</sup> Das Kommando besetzt freie Stellen auf Ausschreibung hin.
+
+<sup>2</sup> Soweit es die Umstände erfordern, kann das Kommando Versetzungen anordnen. Auf die persönlichen Verhältnisse des Korpsangehörigen ist nach Möglichkeit Rücksicht zu nehmen.
+
+###### § 16 d) Wohnsitz
+
+<sup>1</sup> …\*
+
+<sup>2</sup> Aus dienstlichen Gründen kann das Kommando die Wohnsitznahme am Dienstort oder in der Nähe des Dienstortes vorschreiben. Einzelheiten regelt ein Dienstbefehl.
+
+###### § 17 e) andere Pflichten
+
+<sup>1</sup> Der Korpsangehörige ist verpflichtet, in seiner Wohnung einen privaten Telefonanschluss installieren zu lassen. Er muss Zusatzeinrichtungen dulden, deren Kosten der Staat übernimmt.
+
+###### § 18 f) Uniform / Legitimation
+
+<sup>1</sup> Der Polizeidienst wird unter Vorbehalt der Spezialgesetzgebung grundsätzlich in Uniform ausgeübt. Das Kommando kann weitere Ausnahmen vorsehen.
+
+<sup>2</sup> Bei Amtshandlungen gilt die Uniform als Ausweis. Korpsangehörige in Zivil haben sich auf Verlangen auszuweisen.
+
+###### § 18<sup>bis</sup>\* 4. Sonderregelung / Mitarbeitende für den Polizeidienst
+
+<sup>1</sup> Das Kommando kann Mitarbeitende der Kantonspolizei, die nicht dem Polizeikorps angehören, aufgrund ihrer wissenschaftlichen oder fachspezifischen Ausbildung mit der Erledigung von Polizeiaufgaben in ihrem Spezialgebiet betrauen. Für solche Personen gilt § 9.
+
+###### § 18<sup>ter</sup>\* 5. Polizeiliche Sicherheitsassistenten (PSA)
+
+<sup>1</sup> Polizeiliche Sicherheitsassistenten haben folgende Befugnisse:
+
+- a) Kontrolle des ruhenden Verkehrs inklusive Ahndung von Übertretungen gemäss Ordnungsbussengesetz sowie Verkehrsregelung des rollenden Verkehrs;
+- b) Tätigkeit als Radaroperator;
+- c) Ausführung verschiedener Transportdienste;
+- d) Sichern von Unfallstellen und Absperren von Tatorten;
+- e) Überwachungs- und Kontrolltätigkeit;
+- f) Vermisstensuche;
+- g) Sicherheitsaufgaben anlässlich von Veranstaltungen;
+- h) Objektschutz;
+- i) Begleiten von Ausnahmetransporten.
+
+<sup>2</sup> Das Kommando kann die Polizeilichen Sicherheitsassistenten im Einzelfall für weitere Hilfsdienste einsetzen. Diese Einsätze dürfen ausschliesslich unter der Kontrolle und Verantwortung eines Polizisten erfolgen.
+
+<sup>3</sup> Die Polizeilichen Sicherheitsassistenten sind zur Ausübung derjenigen polizeilichen Zwangsbefugnisse gemäss dem Gesetz über die Kantonspolizei und der Schweizerischen Strafprozessordnung[^2] befugt, derer sie zur Erfüllung ihrer Aufgaben bedürfen. Sie leisten ihren Dienst unbewaffnet.\*
+
+# 3. Zusammenarbeit mit Bund, Kantonen und Gemeinden sowie dem Ausland\*
+
+###### § 19\* I. Grundsatz
+
+<sup>1</sup> Die Kantonspolizei arbeitet mit der Polizei anderer Kantone, des Bundes und im Rahmen des Bundesrechts mit Stellen des Auslandes sowie den Polizeiorganen der Einwohnergemeinden zusammen.
+
+###### § 20 1. Vereinbarungen
+
+<sup>1</sup> Der Regierungsrat kann mit andern Kantonen und mit dem Bund Vereinbarungen über die polizeiliche Zusammenarbeit abschliessen oder Konkordaten beitreten.
+
+<sup>2</sup> Soweit kein interkantonales Recht besteht, gelten für grenzüberschreitende Einsätze die §§ 21 und 22.
+
+###### § 21 2. grenzüberschreitender Polizeieinsatz
+
+<sup>1</sup> Der Regierungsrat kann unter Vorbehalt von Artikel 16 der Bundesverfassung andere Kantone um den Einsatz von Polizeikräften im Kanton Solothurn ersuchen oder auf Gesuch hin den Einsatz der Kantonspolizei ausserhalb des Kantons anordnen.
+
+<sup>2</sup> In dringenden Fällen ist im Zusammenhang mit schweren Verbrechen oder mit Katastrophen das Kommando zuständig.
+
+###### § 22 3. Anwendbares Recht
+
+<sup>1</sup> Die Rechtsstellung der Polizeibeamten richtet sich bei interkantonalen Einsätzen grundsätzlich nach der Gesetzgebung des Einsatzkantons.
+
+<sup>2</sup> Disziplinarisch und in bezug auf die Versicherungsdeckung unterstehen die Polizeibeamten dem Recht ihres Kantons.
+
+###### § 23 II. Gemeindepolizei
+
+<sup>1</sup> Die Einwohnergemeinden können eigene Polizeiorgane schaffen.
+
+<sup>2</sup> Der Regierungsrat regelt Zusammenarbeit, Kompetenzabgrenzung und eine angemessene Abgeltung in einer Vereinbarung.
+
+# 4. Grundsätze polizeilichen Handelns
+
+###### § 24 I. Anwendbarkeit für Gemeindepolizeien und das Grenzwachtkorps\*
+
+<sup>1</sup> Die Bestimmungen in den §§ 25-39 gelten auch für die Tätigkeit von Polizeiorganen der Einwohnergemeinden.
+
+<sup>2</sup> Angehörige des Grenzwachtkorps sind auf gemeinsamen Patrouillen im grenznahen Gebiet zu denselben sicherheitspolizeilichen Amtshandlungen gemäss §§ 2 und 4 ermächtigt und verpflichtet wie Polizisten. Die Bestimmungen in den §§ 25-39 gelten sinngemäss. Vorbehalten bleiben das Bundesrecht und die Vereinbarung[^3].\*
+
+###### § 25 II. Gesetzmässigkeit und Verhältnismässigkeit
+
+<sup>1</sup> Die Kantonspolizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkeit und der Verhältnismässigkeit.
+
+###### § 26 III. Allgemeine Ermächtigung zur Gefahrenabwehr
+
+<sup>1</sup> Fehlen besondere Bestimmungen, trifft die Kantonspolizei jene Massnahmen, die zur Abwehr einer unmittelbaren Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung notwendig sind.
+
+###### § 27 IV. Adressat polizeilicher Massnahmen 1. Grundsatz
+
+<sup>1</sup> Polizeiliche Massnahmen richten sich gegen die Person, welche die öffentliche Sicherheit und Ordnung unmittelbar stört oder gefährdet, oder die für ein solches Verhalten eines Dritten verantwortlich ist.
+
+<sup>2</sup> Geht eine solche Störung oder Gefährdung unmittelbar von einer Sache aus, richten sich die Massnahmen gegen jenen, der die tatsächliche Herrschaft über die Sache ausübt.
+
+###### § 28 2. Ausnahme
+
+<sup>1</sup> Polizeiliche Massnahmen dürfen sich gegen andere Personen richten, wenn ein Vorgehen nach § 27 unverhältnismässige Mittel erfordern oder unverhältnismässige Folgen haben würde.
+
+###### § 29 V. Information der Bevölkerung
+
+<sup>1</sup> Die Kantonspolizei informiert im Rahmen ihrer Zuständigkeit die Bevölkerung, wenn öffentliche Interessen dies gebieten und nicht schützenswerte private Interessen entgegenstehen.
+
+<sup>2</sup> Die Information über Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung.\*
+
+# 5. Polizeiliche Massnahmen
+
+###### § 30 I. Beizug Polizeibeamtin oder Arzt
+
+<sup>1</sup> Bei polizeilichen Massnahmen und bei Zwangsmassnahmen nach der Strafprozessordnung gegenüber weiblichen Personen oder gegenüber Knaben unter 7 Jahren ist grundsätzlich eine Polizeibeamtin oder ein Arzt beizuziehen.
+
+###### § 31 II. Einzelne Massnahmen 1. Polizeigewahrsam
+
+<sup>1</sup> Die Kantonspolizei kann vorübergehend in Gewahrsam nehmen:
+
+- a) Personen, die sich oder andere ernsthaft gefährden;
+- b) Personen, die wegen ihres Zustandes oder Verhaltens öffentlich Ärgernis erregen oder die öffentliche Sicherheit und Ordnung stören;
+- c) Personen, die aus einer Anstalt entwichen sind, in der sie sich aus strafrechtlichen oder fürsorgerischen Gründen aufzuhalten haben.
+- d)\* …
+
+<sup>2</sup> Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams anzugeben. Nach Wegfall dieses Grundes, spätestens nach 24 Stunden, ist die Person zu entlassen oder der erforderlichen Obhut zuzuführen. Ist bei Fremdgefährdung (Abs. 1 lit. a) anzunehmen, dass der Gewahrsam für die Sicherheit Dritter länger als 24 Stunden notwendig ist, beantragt die Polizei dem Haftrichter spätestens innert 24 Stunden nach dem Freiheitsentzug die Verlängerung des Gewahrsams.\*
+
+<sup>3</sup> Der Haftrichter entscheidet so bald als möglich, spätestens innert 72 Stunden nach dem Freiheitsentzug in sinngemässer Anwendung von Artikel 225 und 226 der Schweizerischen Strafprozessordnung über den Antrag auf Verlängerung des Gewahrsams. Er kann den Gewahrsam auf längstens zehn Tage verlängern. Die Polizei entlässt die Person nach Wegfall der Gefährdung oder mit dem Ablauf der vom Haftrichter angesetzten Dauer. Vorbehalten bleiben vormundschaftliche Massnahmen.\*
+
+<sup>4</sup> Für die Benachrichtigung der Angehörigen der in Gewahrsam genommenen Person sowie der Sozialbehörden ist Artikel 214 der Schweizerischen Strafprozessordnung sinngemäss anzuwenden.\*
+
+###### § 31<sup>bis</sup>\* Massnahmen gemäss Bundesgesetz zur Wahrung der inneren Sicherheit
+
+<sup>1</sup> Die Kantonspolizei ist zur Sicherstellung von Propagandamaterial gemäss Artikel 13a des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 (BWIS) befugt und zur Allgemeinen Information der zuständigen Bundesbehörde gemäss Artikel 8 lit. f der Verordnung über Massnahmen zur Wahrung der inneren Sicherheit vom 27. Juni 2001 (VWIS) verpflichtet. Die Kantonspolizei kann Polizeigewahrsam, Rayonverbote sowie Meldeauflagen gemäss den Artikels 24b, 24d und 24e BWIS anordnen.
+
+<sup>2</sup> Der Haftrichter ist die zur Prüfung des angeordneten Polizeigewahrsams zuständige Instanz.
+
+###### § 31<sup>ter</sup>\* Fesselung
+
+<sup>1</sup> Die Polizei darf eine Person mit Fesseln sichern, wenn der begründete Verdacht besteht, sie werde
+
+- a) Menschen angreifen, Widerstand gegen polizeiliche Anordnungen leisten, Tiere verletzen, Gegenstände beschädigen oder solche der Sicherstellung entziehen,
+- b) fliehen, andere Personen befreien oder selbst befreit werden,
+- c) sich töten oder verletzen.
+
+<sup>2</sup> Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt werden.
+
+<sup>3</sup> Fesselungen im Rahmen von Verfahrenshandlungen von Strafbehörden erfolgen in Absprache mit der zuständigen Verfahrensleitung.
+
+###### § 32 2. Zuführung Unmündiger und Entmündigter
+
+<sup>1</sup> Die Kantonspolizei führt Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entziehen, oder von einem ihnen zugewiesenen Pflegeplatz entweichen, auf Begehren Berechtigter dem Inhaber der elterlichen Gewalt oder der zuständigen Behörde zu.
+
+###### § 33 3. Erkennungsdienstliche Behandlung
+
+<sup>1</sup> Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme daktyloskopischer Abdrucke, fotografische Aufnahmen, die Feststellung körperlicher Merkmale sowie Messungen und Handschriftproben.
+
+<sup>1<sup>bis</sup></sup> Die erkennungsdienstliche Erfassung im Rahmen von Strafverfahren richtet sich nach Artikel 260-262 der Schweizerischen Strafprozessordnung.\*
+
+<sup>2</sup> Die Kantonspolizei kann sodann solche Massnahmen vornehmen:\*
+
+- a) an Personen, deren Identität nicht festgestellt werden kann;
+- b) an Personen, die des Landes weg- oder ausgewiesen werden oder gegen die eine Einreisesperre besteht.
+
+<sup>3</sup> Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese zu vernichten. Der Betroffene kann beim Kommando die Vernichtung beantragen. Der Vollzug ist dem Betroffenen schriftlich zu bestätigen.
+
+###### § 33<sup>bis</sup>\* DNA-Profil
+
+<sup>1</sup> Die Kantonspolizei kann zur Abklärung von Verbrechen oder Vergehen nach Artikel 255 Absatz 2 der Schweizerischen Strafprozessordnung sowie in Fällen von § 33 Absatz 2 nicht invasive DNA-Proben abnehmen und von tatrelevantem biologischem Material DNA-Profile erstellen lassen.
+
+<sup>2</sup> Im Übrigen richten sich DNA-Probeabnahmen und -Analysen sowie deren Aufbewahrung und Vernichtung nach Artikel 255-259 der Schweizerischen Strafprozessordnung.
+
+###### § 34 4. Anhaltung und Identitätsfeststellung
+
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben kann die Kantonspolizei eine Person anhalten, ihre Identität feststellen und abklären, ob nach ihr, nach Fahrzeugen oder nach andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird. Die polizeiliche Anhaltung im Interesse der Aufklärung einer Straftat richtet sich nach Artikel 215 der Schweizerischen Strafprozessordnung.\*
+
+<sup>2</sup> Der Angehaltene muss auf Verlangen seine Personalien angeben, Ausweispapiere vorlegen, Sachen in seinem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und andere Behältnisse öffnen.
+
+<sup>3</sup> Der Angehaltene kann zu einem Polizeiposten gebracht werden, wenn seine Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwierigkeiten festgestellt werden kann, oder wenn erhebliche Zweifel an der Richtigkeit seiner Angaben, an der Echtheit seiner Ausweispapiere oder am rechtmässigen Besitz von Fahrzeugen oder andern Sachen bestehen. Der Grund ist dem Angehaltenen anzugeben. Der Angehaltene ist nach der Identitätsfeststellung unverzüglich zu entlassen.
+
+###### § 34<sup>bis</sup>\* 4<sup>bis</sup>. Durchsuchungen
+
+<sup>1</sup> Die Kantonspolizei kann Personen und Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um eine gegenwärtige und erhebliche Gefahr für Leib und Leben oder die Freiheit einer Person abzuwehren.
+
+<sup>2</sup> Die Kantonspolizei kann Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um eine Person zur Vor-, Zu- oder Rückführung in Gewahrsam zu nehmen und die begründete Annahme besteht, dass sie sich in den zu durchsuchenden Räumen befindet.
+
+<sup>3</sup> Durchsuchungen und Untersuchungen im Strafverfahren richten sich nach der Schweizerischen Strafprozessordnung.
+
+###### § 35 5. Befragung
+
+<sup>1</sup> Die Kantonspolizei kann eine Person über Sachverhalte befragen, deren Kenntnis zur Erfüllung einer polizeilichen Aufgabe von Bedeutung ist. Sie hat den Befragten auf das Recht hinzuweisen, die Aussage zu verweigern.
+
+<sup>2</sup> Die Zeugnisverweigerungsrechte nach Artikel 168-176 der Schweizerischen Strafprozessordnung sind anwendbar.\*
+
+###### § 36 6. Ausschreibung
+
+<sup>1</sup> Die Kantonspolizei schreibt im Schweizerischen Polizeianzeiger eine Person aus, deren Aufenthaltsort unbekannt ist, wenn
+
+- a) die Spezialgesetzgebung dies vorsieht;
+- b) ihr Verhalten den ernstlichen Verdacht begründet, sie werde ein schweres Verbrechen begehen oder bereite ein solches vor;
+- c) ihr eine amtliche Verfügung oder ein amtlicher Entscheid zugestellt werden muss;
+- d) die Voraussetzungen von § 32 vorliegen;
+- e) sie vermisst wird.
+
+<sup>2</sup> Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
+
+###### § 36<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
+
+<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^4] zuständig.
+
+###### § 37 7. Wegweisung und Fernhaltung
+
+<sup>1</sup> Die Kantonspolizei kann eine Person von einem Ort vorübergehend wegweisen oder fernhalten, wenn diese\*
+
+- a) ernsthaft und unmittelbar gefährdet ist;
+- b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung behindert;
+- c) die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen hindert;
+- d) Dritte (z.B. Passanten, Anwohner oder Geschäftsinhaber) belästigt, gefährdet oder unberechtigterweise an der bestimmungsmässigen Nutzung des öffentlichen Raumes hindert.
+
+<sup>2</sup> Die Wegweisung erfolgt formlos. In den Fällen von Buchstabe d) kann die Polizei die Fernhaltung bis längstens einen Monat schriftlich verfügen. § 37<sup>ter</sup> Absatz 1, Absatz 2 Buchstabe a und Absatz 4 gelten sinngemäss. Bezüglich Rechtsweg gilt § 50.\*
+
+<sup>3</sup> Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fernhaltung von Tieren und Gegenständen.\*
+
+###### § 37<sup>bis</sup> 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b Abs. 4 ZGB) a) Grundsatz\*
+
+<sup>1</sup> Die Kantonspolizei kann eine Person, die Familiengenossen ernsthaft gefährdet oder mit Gewalt bedroht, aus der gemeinsamen Wohnung und deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr für längstens 10 Tage verbieten.
+
+<sup>2</sup> Die Wegweisung und das Rückkehrverbot können sich auf weitere klar bezeichnete Orte beziehen, insbesondere auf den Arbeitsort oder den Schulort der gefährdeten Personen.
+
+###### § 37<sup>ter</sup>\* b) Verfügung
+
+<sup>1</sup> Der weggewiesenen Person ist die Massnahme mit schriftlicher Verfügung zu eröffnen. Sie hat das Recht, sich vorher mündlich zur Sache zu äussern. Die Verfügung tritt sofort in Kraft und bestimmt:
+
+- a) auf welche Orte sich Wegweisung und Rückkehrverbot beziehen;
+- b) bis wann das Rückkehrverbot gilt.
+
+<sup>2</sup> Die Verfügung weist darauf hin,
+
+- a) welches die Folgen der Missachtung der Verfügung sind;
+- b) dass das Rückkehrverbot während seiner Dauer beim Haftrichter schriftlich angefochten werden kann und einer Anfechtung keine aufschiebende Wirkung zukommt;
+- c) dass sich das Rückkehrverbot nach § 37<sup>sexies</sup> verlängern kann;
+- d) welche Beratungs- und Therapieangebote zur Verfügung stehen.
+
+<sup>3</sup> Die Kantonspolizei teilt den gefährdeten Personen schriftlich mit:
+
+- a) auf welche Orte sich Wegweisung und Rückkehrverbot beziehen;
+- b) welche Beratungs- und Opferhilfestellen zur Verfügung stehen;
+- c) dass sie den Zivilrichter anrufen können;
+- d) dass sie Strafantrag stellen können.
+
+<sup>4</sup> Die Kantonspolizei kann Wegweisung und Rückkehrverbot der Vormundschaftsbehörde des Wohnorts und des Aufenthaltsortes der weggewiesenen Person melden. Die Vormundschaftsbehörde prüft vormundschaftliche Massnahmen.
+
+###### § 37<sup>quater</sup>\* c) Vollzug
+
+<sup>1</sup> Die Kantonspolizei nimmt der weggewiesenen Person sämtliche Schlüssel zur Wohnung und zu andern Räumen nach § 37<sup>bis</sup> ab.
+
+<sup>2</sup> Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
+
+###### § 37<sup>quinquies</sup>\* d) Rechtsmittel
+
+<sup>1</sup> Während der Dauer des Rückkehrverbots kann die weggewiesene Person die Verfügung beim Haftrichter schriftlich anfechten.
+
+<sup>2</sup> Der Haftrichter prüft die Verfügung aufgrund der Akten. Er kann eine mündliche Verhandlung anordnen.
+
+<sup>3</sup> Er begründet seinen Entscheid summarisch und eröffnet ihn den betroffenen Personen und der Kantonspolizei spätestens 72 Stunden nach Beschwerdeeingang. Gegen den Entscheid ist kein kantonales Rechtsmittel gegeben.
+
+<sup>4</sup> Die Anfechtung hat keine aufschiebende Wirkung.
+
+###### § 37<sup>sexies</sup>\* e) Verlängerung
+
+<sup>1</sup> Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um zehn Tage.
+
+<sup>2</sup> Der Zivilrichter informiert den Haftrichter und die Kantonspolizei unverzüglich über den Eingang des Gesuchs.
+
+<sup>3</sup> Er teilt den Zeitpunkt seines Entscheids den betroffenen Personen, dem Haftrichter und der Kantonspolizei unverzüglich schriftlich mit.
+
+###### § 38 8. Betreten privater Grundstücke
+
+<sup>1</sup> Die Kantonspolizei darf private Grundstücke betreten, wenn dies zur Erfüllung ihrer Aufgaben notwendig ist.
+
+###### § 39 9. Gebrauch der Schusswaffe
+
+<sup>1</sup> Die Kantonspolizei übt ihren Dienst grundsätzlich bewaffnet aus. Das Kommando regelt die Ausnahmen.
+
+<sup>2</sup> Der Polizeibeamte darf, wenn andere verfügbare Mittel nicht ausreichen, in einer den Umständen angemessenen Weise von der Waffe Gebrauch machen:
+
+- a) in Notwehr;
+- b) zur Leistung von Notwehrhilfe;
+- c) wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch erfüllt werden können.
+
+<sup>3</sup> Einzelheiten, insbesondere über den Warnruf und den Warnschuss, regelt das Dienstreglement.
+
+<sup>4</sup> Die Kantonspolizei hat dem durch Waffengebrauch Verletzten den nötigen Beistand zu leisten.
+
+# 6. Polizeiliche Daten
+
+###### § 40 I. Grundsatz
+
+<sup>1</sup> Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Registraturen.
+
+<sup>2</sup> Für die Datenbearbeitung im Strafverfahren gelten Artikel 95-99 der Schweizerischen Strafprozessordnung.\*
+
+###### § 41\* II. Datenschutz
+
+<sup>1</sup> Für Daten und Akten der Kantonspolizei gelten die allgemeinen Bestimmungen über das Amtsgeheimnis und den Datenschutz.
+
+<sup>2</sup> Die Kantonspolizei darf besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung ihrer Aufgaben, insbesondere zur Verfolgung von Straftaten, erforderlich ist.
+
+<sup>3</sup> Sie darf Personendaten auch anders als bei der betroffenen Person erheben, wenn die Verfolgung von Straftaten es erfordert. Ist die Kantonspolizei so vorgegangen, so muss die betroffene Person nachträglich informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
+
+###### § 42 III. Amtshilfe
+
+<sup>1</sup> Andern Amtsstellen, Behörden und Gemeinden dürfen Informationen nur übermittelt werden, wenn dies zur Erfüllung der Aufgaben des Informationsempfängers erforderlich ist.
+
+###### § 43 IV. Rechte Betroffener 1. Einsichtsrecht
+
+<sup>1</sup> Jedermann kann in die Aufzeichnungen über seine Person Einsicht nehmen. Ausgenommen sind die Akten in hängigen Verfahren.
+
+###### § 44 2. Berichtigung
+
+<sup>1</sup> Fehlerhafte Aufzeichnungen sind von Amtes wegen zu berichtigen.
+
+<sup>2</sup> Der Betroffene kann beim Kommando die Berichtigung unrichtiger Aufzeichnungen beantragen.
+
+# 7. Privatdetektive und private Sicherheitsunternehmen
+
+###### § 45 Bewilligungspflicht
+
+<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^5]:
+
+- a) der Schutz und die Überwachung von Personen;
+- b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
+- c) Kontroll- und Verkehrsdienste;
+- d) Betrieb von Alarmempfangszentralen;
+- e) die Tätigkeit als Privatdetektiv.
+
+<sup>2</sup> Die Bewilligung verleiht keine hoheitlichen Befugnisse.
+
+###### § 46 Voraussetzungen der Erteilung
+
+<sup>1</sup> Die Bewilligung wird auf Gesuch Schweizern und niedergelassenen Ausländern erteilt, die handlungsfähig und gut beleumdet sind.
+
+<sup>2</sup> Wird die Bewilligung juristischen Personen mit Sitz in der Schweiz erteilt, gilt diese für alle nach § 45 tätigen Mitarbeiter.
+
+###### § 47 Zusammenarbeit mit der Polizei
+
+<sup>1</sup> Überschneidet sich die Tätigkeit mit Aufgaben der Kantonspolizei, sind die Bewilligungsinhaber verpflichtet,
+
+- a) der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und besondere Vorkommnisse zu melden;
+- b) alles zu unterlassen, was die Erfüllung der Aufgaben der Kantonspolizei beeinträchtigen könnte.
+
+<sup>2</sup> Das Departement des Innern kann einem Privaten untersagen, seine Tätigkeit weiterzuführen, wenn die öffentliche Sicherheit und Ordnung dies erfordert.
+
+<sup>3</sup> Der Bewilligungsinhaber hat alles zu unterlassen, was zu Verwechslungen mit Polizeiorganen führen könnte.
+
+###### § 48 Entzug der Bewilligung
+
+<sup>1</sup> Das Departement des Innern kann die Bewilligung entziehen, wenn
+
+- a) die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder nachträglich ein Verweigerungsgrund bekannt wird;
+- b) der Inhaber bei der Ausübung seiner Tätigkeit zu Klagen Anlass gibt.
+
+# 8 Straf-, Übergangs- und Schlussbestimmungen
+
+###### § 49\* Strafbestimmung
+
+<sup>1</sup> Wer eine Tätigkeit nach § 45 ohne Bewilligung ausübt oder einer Verpflichtung nach § 46 Absatz 2 oder nach § 47 nicht nachkommt, wird mit Busse bestraft.
+
+###### § 50 Rechtsmittel
+
+<sup>1</sup> Verfügungen des Kommandos können innert 10 Tagen an das Departement des Innern weitergezogen werden.
+
+<sup>2</sup> Gegen Verfügungen des Departementes des Innern kann innert 10 Tagen beim Verwaltungsgericht schriftlich Beschwerde eingereicht werden.
+
+###### § 51 Übergangsbestimmung
+
+<sup>1</sup> Wer eine Tätigkeit nach § 45 ausübt, hat innert einem Jahr nach Inkrafttreten dieses Gesetzes die erforderliche Bewilligung einzuholen.
+
+###### § 52 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^6] ist aufgehoben.
+
+###### § 53 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Regierungsrat bestimmt das Inkrafttreten.
+
+Inkrafttreten am 1. Januar 1991.
+
 Publiziert im Amtsblatt vom 6. Dezember 1990.
 
-________________
-1
+GS 91, 746
 
-)
-)
-)
-4
-)
-2
-3
+# \* Änderungstabelle - Nach Beschluss
 
-14
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 23.09.1990 | 01.01.1991 | Erlass | Erstfassung | GS 91, 746 |
+| 08.11.2000 | 01.08.2001 | § 6 Abs. 1 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 8 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 9 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 10 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 11 Abs. 1 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 13 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 14 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 16 Abs. 1 | aufgehoben | - |
+| 21.02.2001 | 01.01.2003 | § 41 | totalrevidiert | - |
+| 05.11.2003 | 01.09.2005 | § 18<sup>bis</sup> | eingefügt | - |
+| 05.11.2003 | 01.08.2005 | § 37<sup>ter</sup> | eingefügt | - |
+| 05.11.2003 | 01.08.2005 | § 37<sup>quater</sup> | eingefügt | - |
+| 05.11.2003 | 01.08.2005 | § 37<sup>quinquies</sup> | eingefügt | - |
+| 05.11.2003 | 01.08.2005 | § 37<sup>sexies</sup> | eingefügt | - |
+| 11.05.2004 | 01.09.2004 | § 10<sup>bis</sup> | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 8 Abs. 2 | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 10 Abs. 2 | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 10<sup>bis</sup> Abs. 1 | geändert | - |
+| 15.05.2007 | 01.10.2007 | § 18<sup>ter</sup> | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | Titel 3. | geändert | - |
+| 15.05.2007 | 01.10.2007 | § 19 | totalrevidiert | - |
+| 15.05.2007 | 01.10.2007 | § 24 | Sachüberschrift geändert | - |
+| 15.05.2007 | 01.10.2007 | § 24 Abs. 2 | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 31<sup>bis</sup> | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 31<sup>ter</sup> | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 37 Abs. 1 | geändert | - |
+| 15.05.2007 | 01.10.2007 | § 37 Abs. 2 | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 37 Abs. 3 | eingefügt | - |
+| 15.05.2007 | 01.10.2007 | § 37<sup>bis</sup> | Sachüberschrift geändert | - |
+| 07.11.2007 | 01.04.2008 | § 36<sup>bis</sup> | eingefügt | - |
+| 10.03.2010 | 01.01.2011 | § 18<sup>ter</sup> Abs. 3 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 29 Abs. 2 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 31 Abs. 1, d) | aufgehoben | - |
+| 10.03.2010 | 01.01.2011 | § 31 Abs. 2 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 31 Abs. 3 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 31 Abs. 4 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 33 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 10.03.2010 | 01.01.2011 | § 33 Abs. 2 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 33<sup>bis</sup> | totalrevidiert | - |
+| 10.03.2010 | 01.01.2011 | § 34 Abs. 1 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 34<sup>bis</sup> | eingefügt | - |
+| 10.03.2010 | 01.01.2011 | § 35 Abs. 2 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 40 Abs. 2 | eingefügt | - |
+| 10.03.2010 | 01.01.2011 | § 49 | totalrevidiert | - |
 
-Infolge der Departementszusammenlegung von 1995 anderes Departement.
-Infolge der Departementszusammenlegung von 1995 anderes Departement.
-GS 82, 52.
-Inkrafttreten der Änderungen vom
-- 8. November 2000 am 1. August 2001;
-- 21. Februar 2001 am 1. Januar 2003;
-- 11. Mai 2004 am 1. September 2004;
-- 5. November 2003 am 1. August 2005;
-- 15. Mai 2007 am 1. Oktober 2007;
-- 7. November 2007 am 1. April 2008.
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.09.1990 | 01.01.1991 | Erstfassung | GS 91, 746 |
+| § 6 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 8 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 8 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 9 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 10 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 10 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 10<sup>bis</sup> | 11.05.2004 | 01.09.2004 | eingefügt | - |
+| § 10<sup>bis</sup> Abs. 1 | 15.05.2007 | 01.10.2007 | geändert | - |
+| § 11 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 13 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 14 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 16 Abs. 1 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 18<sup>bis</sup> | 05.11.2003 | 01.09.2005 | eingefügt | - |
+| § 18<sup>ter</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 18<sup>ter</sup> Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
+| Titel 3. | 15.05.2007 | 01.10.2007 | geändert | - |
+| § 19 | 15.05.2007 | 01.10.2007 | totalrevidiert | - |
+| § 24 | 15.05.2007 | 01.10.2007 | Sachüberschrift geändert | - |
+| § 24 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 29 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 31 Abs. 1, d) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 31 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 31 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 31 Abs. 4 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 31<sup>bis</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 31<sup>ter</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 33 Abs. 1<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 33 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 33<sup>bis</sup> | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+| § 34 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 34<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 35 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 36<sup>bis</sup> | 07.11.2007 | 01.04.2008 | eingefügt | - |
+| § 37 Abs. 1 | 15.05.2007 | 01.10.2007 | geändert | - |
+| § 37 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 37 Abs. 3 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 37<sup>bis</sup> | 15.05.2007 | 01.10.2007 | Sachüberschrift geändert | - |
+| § 37<sup>ter</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>quater</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>quinquies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>sexies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 40 Abs. 2 | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 41 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 49 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+
+[^1]: KRV 1990 S. 29 und 140 sowie Beilage nach S.180.
+[^2]: SR 312.0.
+[^3]: BGS 511.513.
+[^4]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
+[^5]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
+[^6]: GS 82, 52.
