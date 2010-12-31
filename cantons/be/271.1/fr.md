@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120296/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -25,15 +25,15 @@ arrête:
 1. Dispositions générales
 Art. 1
 Objet
-1 La présente loi contient les dispositions d’exécution du code de procédure civile suisse, du code de
+1 La présente loi contient les dispositions d'exécution du code de procédure civile suisse, du code de
 
 procédure pénale suisse ainsi que de la procédure pénale applicable aux mineurs.
 2 Elle fixe les compétences des autorités judiciaires et du Ministère public, et énonce des dispositions
 
-d’application relatives aux procédures, aux frais et aux indemnités ainsi qu’à l’exécution des jugements.
-3 L’organisation et la conduite des autorités judiciaires et du Ministère public sont régies par la loi du 11
+d'application relatives aux procédures, aux frais et aux indemnités ainsi qu'à l'exécution des jugements.
+3 L'organisation et la conduite des autorités judiciaires et du Ministère public sont régies par la loi du 11
 
-juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1].
+juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1].
 Art. 2
 Champ d’application
 Les dispositions du code de procédure civile suisse, du code de procédure pénale suisse, de la procédure
@@ -469,7 +469,7 @@ Art. 32
 Notification par publication (art. 88 CPP)
 La notification par publication a lieu dans les feuilles officielles cantonales conformément à la loi du 18
 janvier 1993 sur les publications officielles (LPO) [RSB 103.1].
-3.2 Litispendance de l’action civile
+3.2 Litispendance de l'action civile
 Art. 33
 Si la partie plaignante est renvoyée à agir entièrement ou partiellement par la voie civile (art. 126 CPP),
 l’article 62, alinéa 1 CPC s’applique à la litispendance.
@@ -548,15 +548,15 @@ mesures ordonnées par ces ministères publics ou de demandes émanant du Tribun
 b
 
 par les tribunaux régionaux des mesures de contrainte lors de demandes des ministères publics
-régionaux du Jura bernois-Seeland, de l’Emmental-Haute-Argovie et de l’Oberland, de
-demandes dirigées contre des mesures ordonnées par ces ministères publics ou de demandes
-émanant des tribunaux des régions éponymes.
+régionaux du Jura bernois-Seeland, de l'Emmental-Haute-Argovie et de l'Oberland, de demandes
+dirigées contre des mesures ordonnées par ces ministères publics ou de demandes émanant des
+tribunaux des régions éponymes.
 
 2 Sont réputées décisions de mise en détention les décisions concernant
 
 a
 
-l’hospitalisation en vue de l’établissement d’une expertise médicale (art. 186, al. 2 CPP),
+l'hospitalisation en vue de l'établissement d'une expertise médicale (art. 186, al. 2 CPP),
 
 b
 
@@ -599,11 +599,11 @@ la mise en détention pendant la procédure distincte concernant le cautionnemen
 
 l
 
-la poursuite de la détention imposée pour garantir l’exécution d’une ordonnance pénale (art. 440,
-al. 2, lit. b CPP).
+la poursuite de la détention imposée pour garantir l'exécution d'une ordonnance pénale (art. 440,
+al. 2, lit. b CPP),
 
-3
-
+m la mise en détention pour des motifs de sûreté imposée pour garantir l'exécution d'une
+réintégration ou d'une décision judiciaire ultérieure (art. 38a LEPM). [Introduite le 15. 3. 2010]
 Art. 39
 2. Décisions concernant la levée des scellés
 L’article 38, alinéa 1 s’applique par analogie à la compétence de traiter les demandes de levée des
@@ -655,6 +655,7 @@ Main-forte prêtée à la police lors d’une appréhension (art. 215 CPP)
 1 Si un particulier auquel la police a enjoint de lui prêter main-forte lors d’une appréhension subit des
 
 dommages à cette occasion, le canton en est responsable.
+
 2 Au surplus, les dispositions de la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01]
 
 relatives à la responsabilité sont applicables.
@@ -710,6 +711,7 @@ Art. 51
 1 L’instruction d’affaires importantes relevant de la criminalité économique incombe au Ministère public
 
 cantonal chargé de la poursuite des infractions économiques.
+
 2 Il instruit en particulier les affaires présentant au moins deux des caractéristiques suivantes:
 
 a
@@ -1445,7 +1447,7 @@ la présidente: Bornoz Flück
 le vice-chancelier: Krähenbühl
 ACE no 1885 du 28 octobre 2009:
 Les dispositions ci-dessous entrent en vigueur le 1er janvier 2010: [Correction ROB 10–5]
-Article 97, chiffre 2 (modifications de la loi du 28 mai 1911 sur l’introduction du Code civil suisse [LiCCS;
+Article 97, chiffre 2 (modifications de la loi du 28 mai 1911 sur l'introduction du Code civil suisse [LiCCS;
 RSB 211.1])
 –
 
@@ -1479,6 +1481,24 @@ et la faillite [LiLP; RSB 281.1])
 
 Articles 16 et 17
 
-Annexe
+ACE no 591 du 21 avril 2010 (ROB 10–44)
+2. Loi du 11 juin 2009 portant introduction du code de procédure civile, du code de
+procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)
+2.1 La loi du 11 juin 2009 portant introduction du code de procédure civile, du code de procédure
+pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) entre en vigueur le
+1er janvier 2011, sous réserve des dispositions ci-après.
+2.2 L'article 97, chiffre 2 LiCPM (modification de la loi du 28 mai 1911 sur l'introduction du Code civil
+suisse [LiCCS; RSB 211.1]) est entré en vigueur de manière anticipée le 1er janvier 2010 sur la
+base de l'arrêté du Conseil-exécutif no 2110 du 9 décembre 2009 s'agissant des articles 83 à
+101, 122 à 125, 132, 139, 140 et 158.
+2.3 L'article 97, chiffre 3 LiCPM (modification de la loi du 16 mars 1995 portant introduction de la loi
+fédérale sur la poursuite pour dettes et la faillite [LiLP; RSB 281.1]) est entré en vigueur de
+manière anticipée le 1er janvier 2010 sur la base de l'arrêté du Conseil-exécutif no 2110 du 9
+décembre 2009 s'agissant des articles 3 à 11 ainsi que 16 et 17.
+Appendice
 11.6.2009 L
-ROB 09–148; en vigueur dès le 1. 1. 2010
+ROB 09–148; en vigueur dès le 1. 1. 2010 et le 1. 1. 2011
+Modification
+
+15.3.2010 L
+ROB 10–74 (II.); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 1. 2011
