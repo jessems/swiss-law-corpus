@@ -1,237 +1,238 @@
 ---
 jurisdiction: "FR"
 number: "121.4"
-title: "Vereinbarung über die Aushandlung, Ratifikation, Ausführung und Änderung der interkantonalen Verträge und der Vereinbarungen der Kantone mit dem Ausland"
+title: "Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland"
 lang: "de"
-version: "2002-04-23"
-source: "https://www.lexfind.ch/tolv/25374/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/25380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5623"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-121.4
-Vereinbarung
-vom 9. März 2001
+Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland (Vertrag über die Mitwirkung der Parlamente, ParlVer)
 
-über die Aushandlung, Ratifikation, Ausführung und
-Änderung der interkantonalen Verträge und der
-Vereinbarungen der Kantone mit dem Ausland
+vom 05.03.2010 (Fassung in Kraft getreten am 01.01.2011)
 
-Der Kanton Freiburg, der Kanton Waadt, der Kanton Wallis,
-die Republik und Kanton Neuenburg, die Republik und Kanton
-Genf und die Republik und Kanton Jura
-gestützt auf die Artikel 48 der Bundesverfassung, 45 der Staatsverfassung
-des Kantons Freiburg, 52 der Verfassung des Kantons Waadt, 38 der
-Verfassung des Kantons Wallis, 39 der Verfassung der Republik und
-Kanton Neuenburg, 99 der Verfassung der Republik und Kanton Genf und
-84 der Verfassung der Republik und Kanton Jura,
-vom Wunsche geleitet, dass die Parlamente bei der Verhandlung von
-interkantonalen Verträgen und von Verträgen zwischen Kantonen und dem
-Ausland mitwirken können, und gewillt, gemeinsame Bestimmungen über
-die Ratifikation, Änderung und Ausführung zu erlassen,
+Der Kanton Freiburg, der Kanton Waadt, der Kanton Wallis, der Kanton Neuenburg, der Kanton Genf und der Kanton Jura (die Vertragskantone)
+
+gestützt auf die Artikel 48 der Bundesverfassung, 100 der Verfassung des Kantons Freiburg, 103 der Verfassung des Kantons Waadt, 38 der Verfassung des Kantons Wallis, 56 der Verfassung des Kantons Neuenburg, 99 der Verfassung des Kantons Genf und 84 der Verfassung des Kantons Jura,
+
+im Bestreben, die Parlamente ihrer Kantone beim Verfahren zur Ausarbeitung und beim Vollzug von interkantonalen Verträgen und von Verträgen mit dem Ausland mitwirken zu lassen und gemeinsame Regeln über die Ausarbeitung, die Ratifizierung, den Vollzug und die Änderung dieser Verträge zu erlassen;
 
 haben Folgendes vereinbart:
-Art. 1
-Zweck
-Diese Vereinbarung regelt die Intervention der kantonalen Parlamente bei
-der Aushandlung, Ratifikation, Ausführung und Änderung interkantonaler
-Verträge und Vereinbarungen der Kantone mit dem Ausland.
-Art. 2
 
-Kommission für Vereinbarungen über auswärtige
-Angelegenheiten
-Die Parlamente aller vertragschliessenden Kantone setzen eine ständige
-Kommission für Vereinbarungen über auswärtige Angelegenheiten ein und
-ernennen deren Mitglieder nach ihren eigenen Regeln.
+# 1. KAPITEL Gegenstand und institutioneller Rahmen
 
-1
+###### Art. 1 Gegenstand des Vertrags
 
-Interkantonale Verträge – Vereinbarung
+Dieser Vertrag regelt die Mitwirkung der Parlamente der Vertragskantone bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland (interkantonale Verträge).
 
-121.4
+###### Art. 2 Kommission für auswärtige Angelegenheiten
 
-Art. 3
-Beziehungen zwischen Parlament und Regierung
-1 Die Regierung jedes vertragschliessenden Kantons erstattet dem
-Parlament über seine Aussenpolitik regelmässig Bericht.
-2 Dieser Bericht wird der Kommission für Vereinbarungen über auswärtige
-Angelegenheiten zur Prüfung unterbreitet. Sobald die Kommission die
-Regierung angehört und die nötigen Informationen gesammelt hat,
-unterbreitet sie den Bericht dem Parlament zur Kenntnisnahme.
-3 Ein Parlament, das der Regierung einen Antrag stellen möchte, geht nach
-seinen eigenen Regeln vor.
-Art. 4
+Das Parlament jedes Vertragskantons bezeichnet nach seinen eigenen Regeln eine Kommission, die mit der Behandlung der auswärtigen Angelegenheiten beauftragt ist (Kommission für auswärtige Angelegenheiten).
 
-Aushandlung von interkantonalen Verträgen und
-Vereinbarungen mit dem Ausland
-1 Im Hinblick auf die Aushandlung von interkantonalen Verträgen und
-Vereinbarungen zwischen dem Kanton und dem Ausland, die dem
-obligatorischen oder fakultativen Referendum unterstehen, konsultiert die
-Regierung die Kommission für Vereinbarungen über auswärtige
-Angelegenheiten
-zu
-den
-Richtund
-Leitlinien
-für
-das
-Verhandlungsmandat, bevor sie diese festlegt oder ändert.
-2 Die Kommission tagt unter Ausschluss der Öffentlichkeit; ihre Mitglieder
-sind an das Amtsgeheimnis gebunden.
-3 Die Kommission bringt der Regierung ihre Stellungnahme zu den Richtund Leitlinien des Verhandlungsmandats zur Kenntnis. Die Regierung
-informiert die Kommission über den Fortgang der Verhandlungen.
+###### Art. 3 Beziehungen zwischen Parlament und Regierung
 
-Art. 5
-Interparlamentarische Kommission
-1 Bevor die vertragschliessenden Kantone einen interkantonalen Vertrag
-oder eine Vereinbarung mit dem Ausland abschliessen oder ändern, der in
-jedem Kanton dem obligatorischen oder fakultativen Referendum
-untersteht, setzen sie eine interparlamentarische Kommission ein, die sich
-aus je sieben Vertretern pro betroffenen Kanton zusammensetzt. Diese
-werden vom jeweiligen Parlament gemäss den eigenen Bestimmungen über
-die Ernennung seiner Kommissionen bezeichnet.
-2 Bevor der interkantonale Vertrag oder die Vereinbarung mit dem Ausland
-unterzeichnet wird, kann die interparlamentarische Kommission zum
-Ergebnis der Verhandlungen innerhalb einer von den Regierungen
-angesetzten ausreichenden Frist Stellung nehmen.
-3 Die interparlamentarische Kommission tagt unter Ausschluss der
-Öffentlichkeit; ihre Mitglieder sind an das Amtsgeheimnis gebunden.
+1 Die Regierung jedes Vertragskantons erstattet dem Parlament regelmässig, jedoch mindestens einmal im Jahr Bericht über ihre Tätigkeit im Bereich der Aussenpolitik.
 
-2
+2 Der Bericht der Regierung wird der Kommission für auswärtige Angelegenheiten zur Prüfung unterbreitet. Sobald die Kommission die Regierung angehört und die nötigen Informationen gesammelt hat, unterbreitet sie den Bericht dem Parlament zur Kenntnisnahme.
 
-Interkantonale Verträge – Vereinbarung
+3 Das Parlament stellt der Regierung allfällige Anträge nach seinen eigenen Regeln.
 
-121.4
+###### Art. 4 Interparlamentarische Koordinationsstelle 1. Zusammensetzung und Organisation
 
-4
+1 Der Interparlamentarischen Koordinationsstelle gehören aus jedem Vertragskanton ein Parlamentarier oder eine Parlamentarierin und ein Stellvertreter oder eine Stellvertreterin an; diese werden nach der jedem Kanton eigenen Gesetzgebung ernannt.
 
-Die Regierungen informieren spätestens bei der Unterzeichnung die
-interparlamentarische
-Kommission,
-wieweit
-ihre
-Bemerkungen
-berücksichtigt wurden. Die interparlamentarische Kommission kann in
-jedem Fall gegenüber den Regierungen darauf bestehen, dass ihr diese
-Information vor Abschluss der Arbeiten übermittelt wird. Sie kann
-gegebenenfalls neue Vorschläge unterbreiten.
-5 Die Kommission für Vereinbarungen über auswärtige Angelegenheiten
-erhält in jedem betroffenen Kanton die gleiche Information.
-Art. 6
-Vorsitz und Beratung
-1 Bei der ersten Sitzung, die vom Büro des Parlaments (Grossratsbüro) der
-betroffenen Kantone in gegenseitiger Absprache einberufen wird, wählt die
-interparlamentarische Kommission aus zwei verschiedenen kantonalen
-Delegationen eine Präsidentin oder einen Präsidenten und eine
-Vizepräsidentin oder einen Vizepräsidenten.
-2 Das Sekretariat der interparlamentarischen Kommission und die
-Aufbewahrung der Akten übernimmt auf eigene Kosten das Sekretariat des
-Parlaments des Kantons, der die Präsidentschaft inne hat.
-3 Die interparlamentarische Kommission fasst ihre Beschlüsse mit der
-Mehrheit der anwesenden Mitglieder. Bei Wahlen entscheidet im ersten
-Wahlgang das absolute Mehr und im zweiten Wahlgang das relative Mehr.
-4 Nimmt die Kommission zu einem Entwurf eines interkantonalen Vertrags
-oder einer Vereinbarung zwischen Kantonen und dem Ausland Stellung, so
-wird das Abstimmungsresultat für jede kantonale Delegation getrennt im
-Protokoll festgehalten. Dieses Resultat wird mit der Stellungnahme der
-Kommission den beteiligten Regierungen zur Kenntnis gebracht.
-5 Die an der Verhandlung beteiligten Kantonsregierungen können sich an
-den Sitzungen der Kommission vertreten lassen. Sie nehmen jedoch nicht
-an den Abstimmungen teil.
-6 Die interparlamentarische Kommission kann ein eigenes Reglement
-erlassen.
-Art. 7
-Ratifikation der interkantonalen Verträge und Vereinbarungen
-1 Die interkantonalen Verträge und die Vereinbarungen der Kantone mit
-dem Ausland unterliegen nach ihrer Unterzeichnung durch die
-vertragschliessenden Kantonsregierungen entsprechend der Verfassung
-jedes Kantons der Ratifikation des Parlaments.
-2 Die Stellungnahme der interparlamentarischen Kommission gemäss
-vorangehendem Artikel ist der Botschaft an die Parlamente beizulegen.
+2 Die Koordinationsstelle bezeichnet ihren Präsidenten oder ihre Präsidentin turnusgemäss unter den Mitgliedern und für eine Dauer von zwei Jahren.
 
-3
+3 Die Koordinationsstelle kann ein ständiges Sekretariat einrichten; die Kosten dafür werden unter den Vertragskantonen nach der Einwohnerzahl aufgeteilt.
 
-Interkantonale Verträge – Vereinbarung
+4 Im Übrigen organisiert sie sich selbst und gibt sich eine Geschäftsordnung.
 
-121.4
+###### Art. 5 2. Aufgaben und Zuständigkeiten
 
-Art. 8
-Ausführung der interkantonalen Verträge
-1 Die vertragschliessenden Kantone vereinbaren in allen Verträgen, mit
-denen eine Institution oder ein Netzwerk von interkantonalen Institutionen
-geschaffen wird und deren Genehmigung dem fakultativen oder
-obligatorischen
-Referendum
-unterstellt
-ist,
-eine
-koordinierte
-parlamentarische Kontrolle über diese Institution oder dieses Netzwerk in
-dem Rahmen, als der durch jeden Kanton zu übernehmende Anteil im
-Jahresbudget jedes Kantons 1 000 000 Franken im Durchschnitt übersteigt.
-2 Diese koordinierte Kontrolle wird durch eine interparlamentarische
-Kommission ausgeübt und umfasst mindestens:
-a) die strategischen Zielsetzungen der Institution oder des interkantonalen
-Netzwerkes und ihre Umsetzung, ob das nun in einem Leistungsauftrag
-definiert ist oder nicht;
+1 Die Interparlamentarische Koordinationsstelle stellt bei interkantonalen und internationalen Angelegenheiten, die die Vertragskantone betreffen, den Informationsaustausch und die parlamentarische Koordination sicher.
+
+2 Sie erstellt und aktualisiert die Dokumentation über die interkantonale Zusammenarbeit und die interkantonalen Verträge, zu denen sich die Vertragskantone verpflichten.
+
+3 Sie ist interparlamentarischer Ansprechpartner für die Westschweizer Regierungskonferenz (WRK) und für die regionalen Fachkonferenzen der Departementsvorsteherinnen und -vorsteher.
+
+4 Das Protokoll der Sitzungen der Koordinationsstelle wird den Mitgliedern der Kommissionen für auswärtige Angelegenheiten der Vertragskantone zugestellt.
+
+###### Art. 6 3. Information der Koordinationsstelle
+
+1 Die WRK und die regionalen Fachkonferenzen der Departementsvorsteherinnen und -vorsteher informieren die Interparlamentarische Koordinationsstelle über die interkantonalen Verträge, die unter ihrer Leitung ausgearbeitet werden.
+
+2 Die Regierungen der Vertragskantone informieren die Koordinationsstelle über die weiteren Verträge, die in Bearbeitung sind.
+
+# 2. KAPITEL Erlass- und Beitrittsverfahren bei interkantonalen Verträgen
+
+###### Art. 7 Geltungsbereich
+
+1 Die Bestimmungen dieses Kapitels werden angewendet, wenn in mindestens zwei Vertragskantonen der Abschluss oder die Ratifizierung eines interkantonalen Vertrags dem jeweiligen Parlament zur Genehmigung unterbreitet werden muss.
+
+2 Diese Bestimmungen gelten nur für die Vertragskantone, in denen der Abschluss oder die Ratifizierung des interkantonalen Vertrags dem Parlament zur Genehmigung unterbreitet werden muss (die betreffenden Kantone), selbst wenn andere Vertragskantone am interkantonalen Vertrag mitwirken.
+
+3 Jeder Vertragskanton, der am interkantonalen Vertrag mitwirkt, bestimmt in Anwendung seiner Gesetzgebung, ob der Abschluss oder die Ratifizierung des fraglichen interkantonalen Vertrags dem Parlament zur Genehmigung unterbreitet werden muss.
+
+###### Art. 8 Überweisung an die Parlamente
+
+1 Sind die Verhandlungen abgeschlossen, so überweist die Regierung jedes betreffenden Kantons dem Parlament den Entwurf für einen interkantonalen Vertrag in Anwendung der eigenen Gesetzgebung.
+
+2 Die Regierungen der betreffenden Kantone können vereinbaren, dass eine regionale Fachkonferenz der Departementsvorsteherinnen und -vorsteher oder die WRK den Entwurf überweist.
+
+###### Art. 9 Interparlamentarische Kommission 1. Einsetzung und Befugnisse
+
+1 Die Parlamente der betreffenden Kantone setzen eine Interparlamentarische Kommission ein; dieser gehören aus jedem betreffenden Kanton 7 Vertreterinnen und Vertreter an; diese werden von jedem Parlament gemäss dem geltenden Verfahren für die Bestellung der Kommission bezeichnet. Die Interparlamentarische Koordinationsstelle informiert die Regierungen der betreffenden Kantone oder die Konferenz.
+
+2 Die Koordinationsstelle lädt die Parlamentsbüros der Kantone, die am Vertrag nicht mitwirken, in denen aber der Abschluss und die Ratifizierung eines bestimmten interkantonalen Vertrags dem Parlament zur Genehmigung unterbreitet werden müssen, ein, je 7 Vertreterinnen und Vertreter in die Interparlamentarische Kommission zu entsenden. Diese Vertreterinnen und Vertreter haben beratende Stimme.
+
+3 Die Interparlamentarische Kommission kann zu den Entwürfen der interkantonalen Verträge Stellung nehmen; die Regierungen der betreffenden Kantone setzen ihr eine angemessene Frist.
+
+###### Art. 10 2. Arbeitsweise
+
+1 Die Interparlamentarische Kommission wird vom Sekretariat der Interparlamentarischen Koordinationsstelle einberufen.
+
+2 Die Kommissionssitzungen sind nicht öffentlich. Ihre Mitglieder sind an das Amtsgeheimnis gebunden.
+
+3 An der konstituierenden Sitzung wählt die Interparlamentarische Kommission eine Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten; diese müssen aus den Vertretungen von zwei verschiedenen Kantonen stammen. Bei der Wahl entscheidet im ersten Wahlgang das absolute Mehr und im zweiten Wahlgang das relative Mehr.
+
+4 Die Sekretariatsarbeiten der Interparlamentarischen Kommission und die Aufbewahrung der Akten werden vom Sekretariat der Interparlamentarischen Koordinationsstelle wahrgenommen.
+
+5 Die Interparlamentarische Kommission trifft ihre Entscheidungen mit der Mehrheit der anwesenden Parlamentsmitglieder aus den betreffenden Kantonen.
+
+6 Die Stellungnahme der Interparlamentarischen Kommission wird den Regierungen der betreffenden Kantone oder der von ihnen bezeichneten Konferenz mitgeteilt. Das Ergebnis der Abstimmung in jeder kantonalen Vertretung wird darin erwähnt.
+
+7 Die Vertreterinnen und Vertreter der betreffenden Kantonsregierungen oder der Konferenz nehmen mit beratender Stimme an den Sitzungen der Interparlamentarischen Kommission teil. Das Sekretariat der Interparlamentarischen Koordinationsstelle informiert die Organe über die Sitzungen der Interparlamentarischen Kommission und stellt ihnen mindestens einen Monat vorher die Änderungsanträge zu.
+
+8 Die Interparlamentarische Kommission kann ein eigenes Reglement erlassen.
+
+###### Art. 11 3. Rückmeldung und neue Anträge
+
+1 Die Regierungen der betreffenden Kantone oder die von ihnen bezeichnete Konferenz teilen der Interparlamentarischen Kommission vor der Unterzeichnung des interkantonalen Vertrags mit, welche Folge ihrer Stellungnahme gegeben wurde.
+
+2 Die Interparlamentarische Kommission kann allenfalls neue Anträge zu den Änderungsanträgen, die im Rahmen ihrer Stellungnahme eingereicht wurden, stellen.
+
+###### Art. 12 Weitere Arten der Mitwirkung
+
+1 Die Parlamentsbüros der betreffenden Kantone können nach Stellungnahme ihrer Kommissionen für auswärtige Angelegenheiten darauf verzichten, eine Interparlamentarische Kommission einzusetzen, wenn in gegenseitiger Absprache festgestellt wird, dass Einstimmigkeit herrscht. Die Regierungen der betreffenden Kantone oder die von ihnen bezeichnete Konferenz werden darüber informiert.
+
+2 In diesem Fall können die Parlamente und die zuständigen Kommissionen zum Entwurf des betreffenden interkantonalen Vertrags Stellung nehmen; die Regierungen setzen ihnen eine angemessene Frist.
+
+3 Die Regierungen der betreffenden Kantone oder die von ihnen bezeichnete Konferenz teilen den Parlamentsmitgliedern oder der zuständigen Kommission vor der Unterzeichnung des interkantonalen Vertrags mit, welche Folge ihrer Stellungnahme gegeben wurde.
+
+###### Art. 13 Genehmigung
+
+1 Nach der Unterzeichnung durch die Regierungen der betreffenden Kantone werden die interkantonalen Verträge dem Parlament nach der jedem Kanton eigenen Gesetzgebung zur Genehmigung unterbreitet.
+
+2 Der Botschaft an die Parlamente werden die Stellungnahme der Interparlamentarischen Kommission oder der Parlamente bzw. der zuständigen Kommissionen sowie die Information der Regierungen über die Folge, die sie dieser Stellungnahme gegeben haben, beigelegt.
+
+# 3. KAPITEL
+
+# Von einer schweizerischen Konferenz ausgearbeitete interkantonale Verträge mit landesweiter Geltung
+
+###### Art. 14
+
+Wenn die Konferenz der Kantonsregierungen oder eine schweizerische Konferenz kantonaler Departementsvorsteherinnen und -vorsteher einen Entwurf für einen interkantonalen Vertrag von landesweiter Geltung in die Vernehmlassung gibt, gilt das Verfahren nach Kapitel 2 dieses Vertrags sinngemäss.
+
+# 4. KAPITEL Interparlamentarische Geschäftsprüfung
+
+###### Art. 15 Grundsätze
+
+1 Wird mit einem Vertrag eine interkantonale Institution oder eine gemeinsame Organisation geschaffen, so vereinbaren die betreffenden Vertragskantone, im Rahmen der parlamentarischen Oberaufsicht eine interparlamentarische Geschäftsprüfung für diese interkantonale Institution oder diese gemeinsame Organisation einzusetzen.
+
+2 Die interparlamentarische Geschäftsprüfung wird von einer interparlamentarischen Aufsichtskommission ausgeübt, die sich aus Parlamentarierinnen und Parlamentariern aus jedem betreffenden Kanton zusammensetzt.
+
+3 Die Zusammensetzung und die besonderen Befugnisse der interparlamentarischen Aufsichtskommission werden im Vertrag, mit dem die interkantonale Institution oder die gemeinsame Organisation geschaffen wird, festgelegt.
+
+4 Die interparlamentarische Geschäftsprüfung umfasst in jedem Fall die folgenden Punkte:
+
+a) die strategischen Ziele der interkantonalen Institution oder der gemeinsamen Organisation und ihre Umsetzung;
+
 b) die mehrjährige Finanzplanung;
-c) das Jahresbudget der Institution oder des Netzwerkes;
-d) die Jahresrechnung;
-e) die Evaluation des Geschäftsergebnisses der Institution oder des
-Netzwerkes.
-3 Die Zusammensetzung und die Kompetenzen der interparlamentarischen
-Kommission sind wie die Modalitäten der Kontrolle im Vertrag geregelt,
-mit dem die Institution oder das interkantonale Netzwerk geschaffen wird.
-4 Die interparlamentarische Kommission erstellt mindestens einmal im Jahr
-einen schriftlichen Bericht zuhanden des betreffenden Parlaments.
-5 Die Kompetenzen bezüglich Budget und kantonaler parlamentarischer
-Kontrollen bleiben vorbehalten.
-Art. 9
-Inkrafttreten
-1 Diese Vereinbarung tritt in Kraft, sobald sie von mindestens zwei
-Kantonen unterzeichnet und in der Amtlichen Sammlung des Bundesrechts
-veröffentlicht wurde. Für die Kantone, die sie später genehmigen, tritt die
-Vereinbarung mit der Veröffentlichung ihres Beitritts in der genannten
-Rechtssammlung in Kraft.
-2 Die Vereinbarung steht allen Kantonen zum Beitritt offen; ihre
-Beitrittserklärung wird dem Bundesrat mitgeteilt.
-Art. 10
-Dauer, Verlängerung, Änderung
-1 Diese Vereinbarung wird vorerst für eine Dauer von vier Jahren
-abgeschlossen. Er verlängert sich stillschweigend auf unbegrenzte Zeit,
-4
 
-Interkantonale Verträge – Vereinbarung
+c) das Budget und die Jahresrechnungen der interkantonalen Institution oder der gemeinsamen Organisation;
 
-121.4
+d) die Bewertung der Ergebnisse der interkantonalen Institution oder der gemeinsamen Organisation.
 
-wenn keiner der Vertragskantone mindestens ein Jahr vor dem Auslaufen
-eine Änderung verlangt.
-2 Wenn einer oder mehrere Kantone Vertragsänderungen beantragen,
-werden diese einer nach Artikel 5 eingesetzten interparlamentarischen
-Kommission unterbreitet.
-3 Die interparlamentarische Kommission berät gemäss Artikel 6 und nimmt
-zu den Änderungsanträgen Stellung.
-4 Wenn sich die vertragschliessenden Kantone über eine Änderung der
-Vereinbarung einigen, unterbreiten sie diese ihren Parlamenten zur
-Genehmigung.
-5 Bei fehlender Zustimmung zu einer Vertragsänderung oder wenn die
-Änderung nicht durch die Mehrheit der vertragschliessenden Kantone vor
-Vertragsauslauf genehmigt wird, verlängert sich die Vereinbarung
-stillschweigend auf unbegrenzte Zeit, ausgenommen für jene Parteien, die
-sie fristgerecht nach Artikel 11 gekündigt haben.
-Art. 11
-Kündigung
-1 Diese Vereinbarung kann erstmals unter Beachtung einer Kündigungsfrist
-von sechs Monaten auf Ende des vierten Kalenderjahres nach ihrem
-Inkrafttreten und später mit der gleichen Kündigungsfrist auf Ende jedes
-Kalenderjahres gekündigt werden; das Kündigungsschreiben des
-zurücktretenden Kantons ist an den Bundesrat zu richten.
-2 Soweit die Vereinbarung auf unbestimmte Zeit verlängert wurde, bleibt
-sie zwischen den Kantonen, die sie nicht gekündigt haben, so lange in
-Kraft, als mindestens zwei Kantone als Vertragsparteien bestehen.
+5 Die interparlamentarische Aufsichtskommission erstellt mindestens einmal im Jahr einen schriftlichen Bericht zuhanden der Parlamente der betreffenden Kantone.
 
-Beitritt durch Dekret vom 10.5.2001
-Inkrafttreten für den Kanton Freiburg: 23.4.2002
+6 Die Zuständigkeiten der Parlamente in Zusammenhang mit dem Budget und der Aufsicht bleiben vorbehalten.
 
-5
+7 Die Sekretariatsarbeiten der interparlamentarischen Aufsichtskommission und die Aufbewahrung der Akten werden vom Parlamentssekretariat des Kantons, in dem die Kommission tagt, wahrgenommen.
+
+8 Die interparlamentarische Aufsichtskommission kann über ihre Arbeitsweise ein eigenes Reglement erlassen.
+
+###### Art. 16 Allgemeine Zuständigkeiten der interparlamentarischen Aufsichtskommission
+
+1 Die interparlamentarische Aufsichtskommission kann über das Exekutivorgan der interkantonalen Institution oder der gemeinsamen Organisation Interpellationen, Resolutionen und Postulate an die betreffenden Regierungen oder an die Konferenz, die sie bezeichnet haben, richten.
+
+2 Jedes Mitglied kann schriftlich beantragen, dass eine Interpellation, eine Resolution oder ein Postulat verabschiedet wird.
+
+3 Jeder Antrag wird zur Diskussion auf die Tagesordnung gesetzt.
+
+4 Der Antrag wird mit der Mehrheit der Stimmenden angenommen.
+
+###### Art. 17 Interpellation
+
+Die Interpellation ist ein Begehren um eine begründete Erklärung zu allen Geschäften, für die das Exekutivorgan zuständig ist.
+
+###### Art. 18 Resolution
+
+Die Resolution ist eine Erklärung oder eine Bitte an das Exekutivorgan oder, durch seine Vermittlung, an eine andere Instanz zu allen Geschäften, für die das Exekutivorgan zuständig ist.
+
+###### Art. 19 Postulat
+
+1 Das Postulat verpflichtet die betreffenden Regierungen oder die Konferenz, die sie bezeichnet haben, zu prüfen, ob zu einem Geschäft, für das das Exekutivorgan zuständig ist, ein Erlass verabschiedet oder eine Massnahme getroffen werden soll.
+
+2 Das Exekutivorgan erstattet der interparlamentarischen Aufsichtskommission innerhalb von sechs Monaten Bericht über die Folge, die die betreffenden Regierungen oder die Konferenz, die sie beauftragt haben, dem Postulat gegeben haben, oder über die Gründe, weshalb sie nicht darauf eingetreten sind.
+
+# 5. KAPITEL Schlussbestimmungen
+
+###### Art. 20 Beitritt
+
+1 Alle Kantone können diesem Vertrag beitreten.
+
+2 Ein Beitritt zu diesem Vertrag hat die Kündigung der Vereinbarung vom 9. März 2001 über die Aushandlung, Ratifikation, Ausführung und Änderung der interkantonalen Verträge und der Vereinbarungen der Kantone mit dem Ausland zur Folge; die Kündigung wird bei Inkrafttreten dieses Vertrags wirksam.
+
+###### Art. 21 Inkrafttreten
+
+1 Dieser Vertrag tritt am 1. Januar, der auf den Beitritt von fünf Vertragskantonen der oben genannten Vereinbarung vom 9. März 2001 folgt, in Kraft.
+
+2 Für die Kantone, die dem Vertrag später beitreten, tritt er am ersten Tag des zweiten Monats, der auf ihre Beitrittserklärung folgt, in Kraft.
+
+3 Dieser Vertrag wird beim Inkrafttreten dem Bundesrat zur Kenntnis gebracht. Dasselbe gilt für spätere Beitritte.
+
+###### Art. 22 Dauer, Änderung
+
+1 Dieser Vertrag wird für unbestimmte Zeit abgeschlossen.
+
+2 Wenn einer oder mehrere Kantone Vertragsänderungen beantragen, werden diese einer interparlamentarischen Kommission nach Artikel 9 unterbreitet.
+
+3 Die interparlamentarische Kommission berät gemäss Artikel 10 und nimmt zu den Änderungsanträgen Stellung.
+
+4 Wenn sich die Vertragskantone über eine Änderung dieses Vertrags einigen, unterbreiten sie diese ihren Parlamenten zur Genehmigung.
+
+###### Art. 23 Kündigung
+
+1 Dieser Vertrag kann jederzeit mit einer Kündigungsfrist von zwölf Monaten gekündigt werden.
+
+2 Der Kanton, der diesen Vertrag kündigt, informiert den Bundesrat darüber.
+
+3 Der Vertrag bleibt zwischen den Kantonen, die ihn nicht gekündigt haben, so lange in Kraft, als mindestens zwei Kantone als Vertragsparteien weiter bestehen.
+
+Beitritt durch Gesetz vom 8.10.2010
+
+Inkrafttreten für den Kanton Freiburg: 1.1.2011
+
+Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 05.03.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_111 |
+
+Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 05.03.2010 | 01.01.2011 | 2010_111 |
