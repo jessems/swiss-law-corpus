@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "574.110"
 title: "Spitalverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/85481/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17381"
 format: "pdf-layout"
 ---
@@ -227,9 +227,19 @@ Der Regierungsrat regelt die Voraussetzungen und das Verfahren der Kostenüberna
 
 <sup>2</sup> Das zuständige Departement überprüft die Ordnungsmässigkeit von Wirtschaftlichkeits-, Zweckmässigkeits- und Wirksamkeitsdaten.
 
-# VI. Schlussbestimmungen
+# VI. Akut- und Übergangspflege[^3]
 
-###### § 29 1. Finanzierungsausgleich
+###### § 29[^4] Leistungserbringer und Finanzierung
+
+<sup>1</sup> Der Regierungsrat kann für die stationäre und ambulante Akut- und Übergangspflege mit einzelnen Leistungserbringern Leistungsvereinbarungen abschliessen und ihnen Investitionsbeiträge oder -zuschläge ausrichten.
+
+<sup>2</sup> Die Kosten dieser Pflege werden für längstens zwei Wochen vom Kanton übernommen, soweit sie nicht durch gesetzliche Verpflichtungen Dritter gedeckt werden.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere das Durchführungs- und Abrechnungsverfahren.
+
+# VII. Schlussbestimmungen[^5]
+
+###### § 30[^6] 1. Finanzierungsausgleich
 
 <sup>1</sup> Der Regierungsrat nimmt auf den Zeitpunkt des Inkrafttretens dieser Verordnung einen einmaligen Finanzierungssausgleich unter den drei bestehenden Regionalspitälern vor.
 
@@ -237,23 +247,29 @@ Der Regierungsrat regelt die Voraussetzungen und das Verfahren der Kostenüberna
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten und legt die Ausgleichszahlungen abschliessend fest.
 
-###### § 30 2. Aufhebung bisherigen Rechts
+###### § 31[^7] 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) die Spitalverordnung vom 24. Juni 1993;[^3]
-- b) die Verordnung über die Spitalfinanzierung 2000-2003 vom 18. Dezember 2002.[^4]
+- a) die Spitalverordnung vom 24. Juni 1993;[^8]
+- b) die Verordnung über die Spitalfinanzierung 2000-2003 vom 18. Dezember 2002.[^9]
 
-###### § 31 3. Referendum, Inkrafttreten
+###### § 32[^10] 3. Referendum, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^5] und wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11] und wird mit dem Vollzug beauftragt.
 
-[^1]: Abl 2003 1698.
+[^1]: GS 20-428 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102d).
 [^2]: SRSZ 100.000.
-[^3]: GS 18-347.
-[^4]: Abl 2003 2.
-[^5]: Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094).
+[^3]: Fassung vom 20. Mai 2010.
+[^4]: Fassung vom 20. Mai 2010.
+[^5]: Fassung vom 20. Mai 2010.
+[^6]: Umnummeriert am 20. Mai 2010.
+[^7]: Umnummeriert am 20. Mai 2010.
+[^8]: GS 18-347.
+[^9]: Abl 2003 2.
+[^10]: Umnummeriert am 20. Mai 2010.
+[^11]: Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094); Änderung vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418).
