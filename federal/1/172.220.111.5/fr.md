@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Ordonnance du 10 juin 2004 sur la gestion des postes de travail et du personnel dans le cadre de programmes d'allégement budgétaire et de réorganisations"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20090201-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’allégement budgétaire et de réorganisations
 
 172.220.111.5
 
-du 10 juin 2004 (Etat le 1er février 2009)
+du 10 juin 2004 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 5 à 8, 31, al. 3 à 5, et 37 de la loi du 24 mars 2000 sur le personnel
@@ -191,10 +191,6 @@ Retraites anticipées selon le plan social
 retraites anticipées selon le plan social sont octroyées en accord avec
 l’OFPER.
 
-2 L’OFPER demande les moyens financiers destinés à ces pensions par le biais du
-
-second supplément au budget.
-3 Les al. 1 et 2 ne s’appliquent pas au DDPS.
 7
 8
 9
@@ -211,9 +207,15 @@ Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 
 3
 
 172.220.111.5
-Art. 8
 
 Personnel fédéral
+
+2 L’OFPER demande les moyens financiers destinés à ces pensions par le biais du
+
+budget. 11
+3 Les al. 1 et 2 ne s’appliquent pas au DDPS.
+
+Art. 8
 
 Suivi et rapports
 
@@ -231,7 +233,7 @@ Financement
 
 1 Les mesures découlant de la présente ordonnance sont financées par les départe-
 
-ments et la Chancellerie fédérale.11
+ments et la Chancellerie fédérale.12
 2 Les unités administratives réservent les montants nécessaires dans leur crédit de
 
 formation pour financer des recyclages professionnels et des mesures de perfectionnement ciblées. L’OFPER et la CRH veillent à une répartition de ces ressources en
@@ -242,8 +244,8 @@ Dispositions d’exécution
 
 Après avoir consulté les autres départements et la Chancellerie fédérale, le DFF peut
 édicter les dispositions nécessaires à l’exécution de la présente ordonnance.
-Art. 10a12
-Art. 1113
+Art. 10a13
+Art. 1114
 
 Entrée en vigueur et durée de validité
 
@@ -251,16 +253,23 @@ Entrée en vigueur et durée de validité
 
 31 décembre 2008.
 2 Elle est prolongée jusqu’au 31 décembre 2010.
+3 Elle est prolongée jusqu’au 31 décembre 2014. 15
 
 11
 12
 13
+14
+15
 
 4
 
+Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5799).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
 le 1er janv. 2008 (RO 2007 6635).
 Introduit par le ch. 2 de l’annexe à l’O du 7 sept. 2005 (RO 2005 4595). Abrogé par le
 ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6635).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
 le 1er janv. 2008 (RO 2007 6635).
+Introduit par le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5799).
