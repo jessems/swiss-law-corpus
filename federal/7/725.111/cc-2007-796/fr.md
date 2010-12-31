@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordonnance du 7 novembre 2007 sur les routes nationales (ORN)"
 short: "ORN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20080101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les routes nationales
 725.111
 
 (ORN)
-du 7 novembre 2007 (Etat le 1er janvier 2008)
+du 7 novembre 2007 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 7, al. 2, 21, al. 3, 41, al. 2, 44, al. 2, 49a, al. 3, 60 et 62a, al. 3, 5 et 7,
@@ -51,9 +51,9 @@ par la construction, exception faite des conduites et autres installations simil
 
 c.
 
-les jonctions, y compris les tronçons de raccordement rejoignant la prochaine route cantonale, régionale ou locale importante, pour autant que
-ceux-ci servent principalement au trafic à destination de la route nationale,
-ainsi que les intersections et giratoires;
+les jonctions, y compris les tronçons de raccordement rejoignant la prochaine route cantonale, régionale ou locale importante, pour autant que ceux-ci
+servent principalement au trafic à destination de la route nationale, ainsi que
+les intersections et giratoires;
 
 d.
 
@@ -119,8 +119,10 @@ sortie, ainsi que les ouvrages et les équipements techniques nécessaires tels
 que les balances ou laboratoires;
 n.
 
-les voies et les aires de stationnement situées dans la zone des routes nationales, y compris les rampes d’accès et de sortie.
+les voies et les aires de stationnement situées dans la zone des routes nationales, y compris les rampes d’accès et de sortie;
 
+o.3 les installations douanières, à l’exception des infrastructures utilisées pour le
+dédouanement.
 Art. 3
 
 Inscription au registre foncier
@@ -132,24 +134,26 @@ Programme de construction annuel
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC) fixe le programme de construction annuel.
-Art. 5
 
-Mesures préparatoires
-
-Dans les limites de l’art. 15 de la loi fédérale du 20 juin 1930 sur l’expropriation
-(LEx)3, les organes compétents pour établir les plans et les projets des routes nationales, de même que pour construire, aménager, entretenir et exploiter ces dernières,
-sont autorisés à visiter les lieux et à effectuer les relevés, les sondages, les piquetages et les mesurages du terrain nécessaires.
 3
 
 2
 
-RS 711
+Introduite par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
 
-Routes nationales - O
+Routes nationales. O
 
-Art. 6
+Art. 5
 
 725.111
+
+Mesures préparatoires
+
+Dans les limites de l’art. 15 de la loi fédérale du 20 juin 1930 sur l’expropriation
+(LEx)4, les organes compétents pour établir les plans et les projets des routes nationales, de même que pour construire, aménager, entretenir et exploiter ces dernières,
+sont autorisés à visiter les lieux et à effectuer les relevés, les sondages, les piquetages et les mesurages du terrain nécessaires.
+Art. 6
 
 Installations annexes
 
@@ -195,6 +199,16 @@ véhicules des marchands ambulants ou stands de vente. Les autorisations sont d�
 
 canton où se trouve l’aire de repos et le canton voisin si ce dernier abrite une aire de
 ravitaillement située à 10 km au plus, avant ou après, de ladite aire de repos.
+4
+
+RS 711
+
+3
+
+725.111
+
+Travaux publics
+
 4 De
 
 par leur aménagement et les prestations offertes, les installations doivent
@@ -208,12 +222,6 @@ motivés.
 6 Le long de la voie de transit, il est interdit de poser des panneaux signalant les
 
 possibilités de restauration.
-
-3
-
-725.111
-
-Travaux publics
 
 Chapitre 2
 Construction, aménagement et utilisation des routes nationales
@@ -272,6 +280,12 @@ Projet général
 
 souterrains et à ciel ouvert, les jonctions, y compris leurs entrées et leurs sorties, les
 ouvrages de croisement et le nombre de voies.
+4
+
+Routes nationales. O
+
+725.111
+
 2 Il doit être élaboré et mis au point de façon à éviter tout report ou correction nota-
 
 bles. Il doit être harmonisé avec le plan directeur cantonal.
@@ -280,8 +294,6 @@ Art. 11
 Mise au point et approbation du projet général
 
 1 Les documents du projet général doivent comprendre les éléments suivants:
-
-4
 
 a.
 
@@ -294,10 +306,6 @@ profil en long à l’échelle 1:5000 pour les longueurs et 1:500 pour les haute
 c.
 
 rapport technique, y compris les mesures d’accompagnement;
-
-Routes nationales - O
-
-725.111
 
 d.
 
@@ -368,6 +376,12 @@ g.
 
 rapport technique, y compris les mesures d’accompagnement;
 
+5
+
+725.111
+
+Travaux publics
+
 h.
 
 concept d’évacuation des eaux;
@@ -393,16 +407,10 @@ Confédération.
 2 Le DETEC vérifie dans un délai de dix jours si le dossier est complet, puis le
 
 transmet au canton pour avis et mise à l’enquête publique.
-5
-
-725.111
-
-Travaux publics
-
 3 Le DETEC approuve le projet définitif dans les six mois qui suivent la clôture de la
+
 procédure d’instruction. Il informe les parties de la clôture de cette procédure
 d’instruction.
-
 Art. 13
 
 Distances entre les alignements
@@ -413,14 +421,14 @@ a.
 
 routes nationales de première classe
 
-25 m
-
 b.
 
 routes nationales de deuxième classe,
 – qu’il est prévu de transformer en routes de première classe
 – qu’il n’est pas prévu de transformer en routes de première
 classe, selon le profil
+
+25 m
 
 20 à 25 m
 
@@ -449,6 +457,9 @@ Art. 14
 Piquetage
 
 Les prescriptions suivantes s’appliquent au piquetage visé à l’art. 27a LRN:
+
+6
+
 a.
 
 le périmètre du terrain à acquérir doit être marqué ainsi que toutes les surfaces rattachées à ce terrain qui sont nécessaires aux mesures de compensation écologiques;
@@ -463,9 +474,13 @@ c.
 si un défrichement s’impose, les surfaces à défricher ou les arbres à enlever
 doivent être indiqués.
 
+Routes nationales. O
+
 Art. 15
 
-Manière de procédé en cas de modification substantielle du projet
+725.111
+
+Manière de procéder en cas de modification substantielle du projet
 
 Si le projet initial subit des changements importants pendant la procédure d’approbation des plans, le projet modifié doit être à nouveau soumis aux intéressés pour
 avis et, le cas échéant, mis à l’enquête publique.
@@ -475,18 +490,7 @@ Etude de l’impact sur l’environnement et réception écologique
 des ouvrages
 
 1 Au cours de la planification et de l’établissement des projets, l’impact sur l’environnement doit être examiné en plusieurs étapes selon le ch. 11.1 de l’annexe de
-l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement4.
-
-4
-
-6
-
-RS 814.011
-
-Routes nationales - O
-
-725.111
-
+l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement5.
 2 A chaque étape du projet, il convient de vérifier les bases techniques et l’impact
 
 sur l’environnement dans la mesure où ces éléments sont indispensables pour statuer
@@ -527,6 +531,15 @@ officielle
 Les autorités compétentes informent dans un délai de 30 jours le service cantonal
 responsable de la surveillance de la mensuration officielle s’il y a des changements
 qui nécessitent une mise à jour de la mensuration officielle.
+5
+
+RS 814.011
+
+7
+
+725.111
+
+Travaux publics
 
 Section 2
 
@@ -539,13 +552,7 @@ Acquisition de gré à gré
 L’acquisition de gré à gré est autorisée si le terrain peut être acquis à un prix correspondant au plus à sa valeur vénale. Pour établir cette dernière, il y a lieu de tenir
 dûment compte des prix qui sont pratiqués dans la région, ainsi que de la situation et
 des possibilités d’utilisation du terrain.
-
-7
-
-725.111
 Art. 21
-
-Travaux publics
 
 Acquisition par remembrement
 
@@ -566,7 +573,7 @@ Art. 23
 Estimation de la valeur vénale et indemnités
 
 Dans leurs dispositions d’exécution, les cantons peuvent prescrire l’application de la
-LEx5 pour estimer la valeur vénale du terrain à céder par remembrement ainsi que
+LEx6 pour estimer la valeur vénale du terrain à céder par remembrement ainsi que
 pour estimer les inconvénients qui ne peuvent être compensés par l’attribution de
 nouveaux terrains.
 Art. 24
@@ -574,7 +581,7 @@ Art. 24
 Exceptions à l’interdiction de désaffecter et à l’obligation
 de rembourser
 
-Les art. 36, let. d, et 37, al. 3, de l’ordonnance du 7 décembre 1998 sur les améliorations structurelles6 s’appliquent aux exceptions à l’interdiction de désaffecter et de
+Les art. 36, let. d, et 37, al. 3, de l’ordonnance du 7 décembre 1998 sur les améliorations structurelles7 s’appliquent aux exceptions à l’interdiction de désaffecter et de
 morceler ainsi qu’à l’obligation de rembourser.
 Art. 25
 
@@ -583,20 +590,7 @@ Exceptions à la procédure de remembrement
 Si la procédure de remembrement ne permet manifestement pas de contenter le
 propriétaire foncier qui réclame à juste titre le remplacement d’un bien-fonds déterminé, la procédure d’expropriation doit être ouverte d’office ou à la demande du
 propriétaire concerné.
-Art. 26
 
-Expropriation
-
-1 Si le terrain est acquis par voie d’expropriation, le DETEC transmet les plans
-
-approuvés au président de la commission d’estimation compétente. Ils ont valeur de
-plans d’ouvrage au sens de l’art. 27, al. 1, LEx7. En outre, le plan d’expropriation et
-le tableau des droits expropriés prévus à l’art. 27, al. 2, LEx doivent être remis au
-président.
-2 Le dépôt des plans prévu par la LEx a pour seul but de permettre aux expropriés de
-
-faire valoir leurs prétentions à une indemnité.
-5
 6
 7
 
@@ -604,12 +598,24 @@ faire valoir leurs prétentions à une indemnité.
 
 RS 711
 RS 913.1
-RS 711
 
-Routes nationales - O
+Routes nationales. O
+
+Art. 26
 
 725.111
 
+Expropriation
+
+1 Si le terrain est acquis par voie d’expropriation, le DETEC transmet les plans
+
+approuvés au président de la commission d’estimation compétente. Ils ont valeur de
+plans d’ouvrage au sens de l’art. 27, al. 1, LEx8. En outre, le plan d’expropriation et
+le tableau des droits expropriés prévus à l’art. 27, al. 2, LEx doivent être remis au
+président.
+2 Le dépôt des plans prévu par la LEx a pour seul but de permettre aux expropriés de
+
+faire valoir leurs prétentions à une indemnité.
 3 Si, après le dépôt des plans prévu par la LEx, il est nécessaire de disposer, à titre
 
 définitif ou temporaire, de terrains ou de parcelles supplémentaires pour la construction des routes et pour des installations, des décharges de matériaux ou des travaux
@@ -624,7 +630,7 @@ Emoluments
 
 peuvent être prélevés pour la constitution des droits réels nécessités par les remembrements dans le périmètre des routes nationales. Par contre, des émoluments ne
 peuvent être prélevés pour les inscriptions au registre foncier (art. 954 du code
-civil8), à moins que celles-ci résultent de la construction routière ou concernent des
+civil9), à moins que celles-ci résultent de la construction routière ou concernent des
 exploitations non agricoles.
 2 Les dispositions du droit fédéral sur les émoluments et les indemnités dans la
 
@@ -648,9 +654,22 @@ Art. 29
 Utilisation par des tiers du domaine appartenant
 aux routes nationales
 
-1 L’utilisation par des tiers du domaine appartenant aux routes nationales est sou-
+1 L’utilisation par des tiers du domaine appartenant aux routes nationales est soumi-
 
-mise à l’autorisation de l’OFROU.
+se à l’autorisation de l’OFROU.
+
+8
+9
+
+RS 711
+RS 210
+
+9
+
+725.111
+
+Travaux publics
+
 2 L’utilisation est soumise à rémunération. Elle doit correspondre en règle générale
 
 au prix du marché. L’utilisation par un canton pour ses propres besoins est gratuite.
@@ -664,17 +683,6 @@ Projets de construction de tiers sis dans la zone des routes nationales
 1 L’OFROU délivre les autorisations pour les projets de construction fondés sur
 
 l’art. 44 LRN lorsque les biens-fonds concernés se situent entre les alignements.
-
-8
-
-RS 210
-
-9
-
-725.111
-
-Travaux publics
-
 2 Les projets de construction ne doivent pas porter atteinte à la sécurité du trafic, à
 
 l’affectation de l’ouvrage et à un éventuel élargissement futur de la route. C’est
@@ -720,7 +728,14 @@ nationales tel qu’il a été décidé
 
 Le DETEC règle les détails de l’acquisition de terrain lors de l’achèvement du
 réseau des routes nationales tel qu’il a été décidé.
+
+10
+
+Routes nationales. O
+
 Art. 34
+
+725.111
 
 Etablissement des projets et construction en zone urbaine
 
@@ -730,10 +745,6 @@ urbaine. En pareil cas, ces communes exécutent les tâches assignées au canton
 vertu de la LRN et de la présente ordonnance; elles sont tenues de collaborer étroitement avec le canton et, par son intermédiaire, avec l’OFROU et les autres services
 fédéraux concernés.
 
-10
-
-Routes nationales - O
-
 Section 2
 
 Planification et établissement des projets
@@ -741,8 +752,6 @@ Planification et établissement des projets
 Art. 35
 
 Projet général
-
-725.111
 
 1 L’OFROU peut charger les cantons d’élaborer des projets généraux. En pareil cas,
 
@@ -790,12 +799,14 @@ a.
 
 marchés de construction d’une valeur égale ou supérieure à 2 millions de
 francs;
+11
 
-b.
+725.111
 
-marchés de fournitures et de services d’une valeur égale ou supérieure à
-383 000 francs.
+Travaux publics
 
+b.10 marchés de fournitures et de services d’une valeur égale ou supérieure à
+350 000 francs.
 2 L’adjudication sur invitation est autorisée, à condition que le nombre des offres
 
 soit au moins de trois, pour les marchés suivants:
@@ -803,21 +814,16 @@ a.
 
 marchés de construction d’une valeur égale ou supérieure à 500 000 francs;
 
-b.
-
-marchés de fournitures et de services d’une valeur égale ou supérieure à
-248 950 francs.
-
-11
-
-725.111
-
-Travaux publics
-
+b.11 marchés de fournitures et de services d’une valeur égale ou supérieure à
+230 000 francs.
 3 Les autres marchés peuvent faire l’objet d’une adjudication de gré à gré.
 4 Le marché est adjugé au soumissionnaire ayant présenté l’offre la plus avantageuse
 
 économiquement.
+5 Le DETEC adapte les valeurs seuils aux dispositions de l’Accord du 15 avril 1994
+
+sur les marchés publics (Accord GATT)12 en accord avec le Département fédéral de
+l’économie et le Département fédéral des finances. 13
 Art. 39
 
 Droit applicable
@@ -835,15 +841,41 @@ a.
 marchés de construction d’une valeur égale ou supérieure à 2 millions de
 francs;
 
-b.
-
-marchés de fournitures et de services d’une valeur égale ou supérieure à
-248 950 francs.
-
+b.14 marchés de fournitures et de services d’une valeur égale ou supérieure à
+230 000 francs.
 2 L’OFROU dispose d’un délai d’un mois pour prendre une décision.
 3 L’OFROU doit être informé de tous les autres marchés avant le début des travaux,
 
 avant la livraison des matériaux ou avant que la prestation n’ait été fournie.
+4 Le
+
+DETEC adapte les valeurs visées à l’al. 1 aux dispositions de l’Accord
+GATT15.16
+
+10
+11
+12
+13
+14
+15
+16
+
+12
+
+Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
+Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
+RS 0.632.231.422
+Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
+Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
+RS 0.632.231.422
+Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
+
+Routes nationales. O
 
 Section 4
 
@@ -852,6 +884,8 @@ Réalisation
 Art. 41
 
 Début et avancement des travaux de construction
+
+725.111
 
 1 Les travaux de construction ne peuvent débuter que lorsque l’OFROU a donné les
 
@@ -879,14 +913,7 @@ début des travaux.
 3 En cas de modification de plans ou d’excédent de coûts, il y a lieu d’informer
 
 l’OFROU avant le début des travaux.
-
-12
-
-Routes nationales - O
-
 Art. 43
-
-725.111
 
 Décompte final et plans conformes aux travaux exécutés
 
@@ -912,6 +939,13 @@ Art. 45
 tions de droit public, les obligations contractuelles et les décisions qui sont transférés
 à la Confédération. L’OFROU peut rectifier, par voie de décision, cette répartition
 dans un délai de quinze ans à compter de la mise en service du tronçon concerné.
+
+13
+
+725.111
+
+Travaux publics
+
 2 Les cantons demeurent compétents, après la mise en service du tronçon, pour le
 
 règlement des opérations d’acquisition foncière.
@@ -935,12 +969,6 @@ avantageux financièrement et contrôle régulièrement l’état de la route.
 assurer la capacité des routes nationales et à maintenir au minimum le nombre de
 chantiers par section.
 
-13
-
-725.111
-
-Travaux publics
-
 Chapitre 5 Exploitation des routes nationales
 Section 1
 Exécution de l’entretien courant et des travaux d’entretien ne faisant
@@ -957,19 +985,25 @@ Accords sur les prestations
 
 1 L’OFROU conclut avec les exploitants, au nom de la Confédération, les accords
 
-sur les prestations relatifs à l’exécution de l’entretien courant et des travaux d’entretien ne faisant pas l’objet d’un projet et veille à les faire respecter.
+sur les prestations relatifs à l’exécution de l’entretien courant et des travaux
+d’entretien ne faisant pas l’objet d’un projet et veille à les faire respecter.
 2 Dans les accords sur les prestations, l’OFROU peut s’écarter légèrement des limi-
 
 tes des unités territoriales selon l’annexe 2 pour des raisons économiques ou liées au
 trafic.
 Art. 49
+1 Si
 
 Attribution des unités territoriales
 
-1 Si
-
 un seul canton ou organisme responsable convoite une unité territoriale,
 l’OFROU peut le désigner comme exploitant.
+
+14
+
+Routes nationales. O
+
+725.111
 
 2 Si aucun canton ou organisme responsable n’est disposé à assumer l’entretien
 
@@ -988,16 +1022,8 @@ Sécurité dans les tunnels
 Art. 50
 Le DETEC édicte des instructions concernant la sécurité dans les tunnels. Pour ce
 faire, il se conforme aux dispositions de la directive 2004/54/CE du Parlement
-européen et du Conseil, du 29 avril 20049, concernant les exigences de sécurité
+européen et du Conseil, du 29 avril 200417, concernant les exigences de sécurité
 minimales applicables aux tunnels du réseau routier transeuropéen ou à une réglementation ultérieure.
-
-9
-
-14
-
-JO L167 du 30.4.2004, p. 39.
-
-Routes nationales - O
 
 Section 3
 
@@ -1006,8 +1032,6 @@ Gestion du trafic
 Art. 51
 
 Compétence de l’OFROU
-
-725.111
 
 1 L’OFROU est compétent en matière de gestion du trafic sur les routes nationales.
 
@@ -1038,6 +1062,16 @@ sont énumérées dans l’annexe 3.
 cantons dressent les plans de gestion du trafic selon les instructions de
 l’OFROU et les lui soumettent pour approbation.
 
+17
+
+JO L167 du 30.4.2004, p. 39.
+
+15
+
+725.111
+
+Travaux publics
+
 4 Les cantons mettent en œuvre les mesures prévues dans les plans de gestion du
 
 trafic approuvés par l’OFROU.
@@ -1056,20 +1090,32 @@ Art. 54
 
 Exécution
 
-Dans la mesure où l’exécution de la présente ordonnance n’est pas confiée au
+1 Dans la mesure où l’exécution de la présente ordonnance n’est pas confiée au
+
 DETEC, il incombe à l’OFROU de l’assurer et d’édicter des instructions à cet effet.
+2 L’OFROU est responsable en particulier des mesures ci-après, relatives aux biens-
+
+fonds des routes nationales:
+a.
+
+achat et vente, ainsi que constitution, modification, exercice et radiation de
+droits de préemption, d’emption et de rachat;
+
+b.
+
+constitution, modification et radiation de droits de superficie et d’autres
+droits réels limités;
+
+c.
+
+location et affermage. 18
+
 Art. 55
 
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées à l’annexe 4.
-
-15
-
-725.111
 Art. 56
-
-Travaux publics
 
 Dispositions transitoires
 
@@ -1085,6 +1131,18 @@ nationales achevées (art. 62a, al. 7, LRN), l’OFROU détermine les travaux qu
 cantons doivent exécuter selon l’ancienne procédure. Dans ces cas, la Confédération
 n’assume les engagements liés aux travaux d’aménagement et d’entretien qu’après
 leur achèvement.
+
+18
+
+16
+
+Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4281).
+
+Routes nationales. O
+
+725.111
+
 3 Les
 
 biens-fonds et les ouvrages tels que les surfaces restantes et les centres
@@ -1111,11 +1169,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-16
+17
 
 725.111
 
-Routes nationales - O
+Travaux publics
 
 Annexe 1
 (art. 32)
@@ -1149,13 +1207,6 @@ Cl. Sct.
 
 Désignation
 
-Nombre de
-voies
-
-Longueur
-(km) en
-chantier
-
 N04
 N04
 N04
@@ -1180,18 +1231,6 @@ Uetliberg Ost–Fildern
 Fildern–Knonau
 Knonau–Kantonsgrenze ZG
 Bergermoos–Fildern N1c
-
-2+2
-2+2
-2+2
-2+2
-2+2
-
-0.6
-4.6
-13.4
-2.8
-5.2
 
 N01
 N05
@@ -1218,36 +1257,11 @@ Frontière JU–Moutier Est
 Moutier Est–Court
 Court–Tavannes
 
-SN 2 (+1)
-2+2
-2/2+2
-2
-2/2+2
-
-1.2
-7.1
-4.1
-7.8
-10.2
-
 N08
 
 9
 
 58
-
-Obwalden
-Loppertunnel/
-Verbindungstunnel N8 an N2
-Giswil Grossmatt–Ewil
-Umfahrung Lungern
-
-2+2
-2
-2
-2
-
-1.1
 
 N08
 N08
@@ -1264,6 +1278,59 @@ N02
 
 02
 
+N04
+
+1
+
+N02
+N20
+
+18
+
+Nombre de
+voies
+
+Longueur
+(km) en
+chantier
+
+2+2
+2+2
+2+2
+2+2
+2+2
+
+0.6
+4.6
+13.4
+2.8
+5.2
+
+SN 2 (+1)
+2+2
+2/2+2
+2
+2/2+2
+
+1.2
+7.1
+4.1
+7.8
+10.2
+
+Obwalden
+Loppertunnel/
+Verbindungstunnel N8 an N2
+Giswil Grossmatt–Ewil
+Umfahrung Lungern
+
+2+2
+2
+2
+2
+
+1.1
+
 Nidwalden
 Loppertunnel/Kirchenwaldtunnel
 Verbindungstunnel N8 an N2
@@ -1273,10 +1340,6 @@ Verbindungstunnel N8 an N2
 
 1.8
 
-N04
-
-1
-
 02
 
 Zug
@@ -1285,8 +1348,6 @@ Kantonsgrenze ZH–Verzweigung Blegi
 2+2
 
 2.4
-
-N02
 
 4
 
@@ -1298,8 +1359,6 @@ Wiese–Landesgrenze F
 SN 2 + 2
 
 1.1
-
-N20
 
 9
 
@@ -1313,11 +1372,9 @@ Flankierende Massnahmen
 1.0
 3.5
 
-17
-
 725.111
 
-Travaux publics
+Routes nationales. O
 
 N
 
@@ -1537,17 +1594,17 @@ Areuse–Frontière VD
 
 13.3
 
-18
-
 Obwalden
 Umfahrung Giswil
 Fribourg
 Cheyres-Cugy, y compris Domdidier,
 (archéologie)
 
+19
+
 725.111
 
-Routes nationales - O
+Travaux publics
 
 N
 
@@ -1606,9 +1663,6 @@ N
 Cl. Sct.
 
 Désignation
-
-Nombre de
-voies
 
 N01
 N01
@@ -1728,6 +1782,11 @@ N28
 
 6.6
 
+20
+
+Nombre de
+voies
+
 SN 3 + 3
 SN 3 + 3
 SN 3 + 3
@@ -1765,17 +1824,21 @@ Longueur
 5.9
 –
 
-19
-
 725.111
 
-Travaux publics
+Routes nationales. O
 
 N
 
 Cl. Sct.
 
 Désignation
+
+Nombre de
+voies
+
+Longueur
+(km)
 
 N09
 N09
@@ -1786,20 +1849,6 @@ N09
 03
 09
 
-N05
-
-2
-
-04
-
-20
-
-Nombre de
-voies
-
-Longueur
-(km)
-
 Vaud
 Perraudette-Paudèze (Corsy)
 Paudèze-Lutrive
@@ -1809,6 +1858,12 @@ Paudèze-Lutrive
 –
 1.8
 
+N05
+
+2
+
+04
+
 Neuchâtel
 Serrières–Areuse (Contournement de Serrières)
 
@@ -1816,9 +1871,11 @@ Serrières–Areuse (Contournement de Serrières)
 
 1.9
 
+21
+
 725.111
 
-Routes nationales - O
+Travaux publics
 
 Annexe 2
 (art. 47)
@@ -1926,11 +1983,11 @@ N2: Portale sud della galleria San Gottardo
 N2: Anschluss Beckenried
 N4: Anschluss Küssnacht
 
-21
+22
 
 725.111
 
-Travaux publics
+Routes nationales. O
 
 Annexe 3
 (art. 52)
@@ -2103,8 +2160,6 @@ BE
 1
 6
 
-22
-
 Dietikon
 Geroldswil
 Uetikon-Waldegg
@@ -2143,9 +2198,11 @@ Kantonsgrenze Freiburg
 Kantonsgrenze Freiburg
 Limite cantonale Jura
 
+23
+
 725.111
 
-Routes nationales - O
+Travaux publics
 
 Canton
 
@@ -2284,22 +2341,15 @@ Anschluss Cham
 Kantonsgrenze Luzern
 Kantonsgrenze Schwyz
 
-4
-4
-
 FR
 FR
 
 22
 10
 
-FR
+Galmiz, Kerzers
+Kerzers
 
-1
-
-FR
-FR
-FR
 FR
 
 1
@@ -2308,11 +2358,19 @@ Anschluss Murten
 Kantonsgrenze Bern (Müntschemier)
 Kantonsgrenze Bern
 
+FR
+FR
+FR
+FR
+
+1
+
+4
+4
+
 Friesencham
 Rotkreuz
 Risch
-Galmiz, Kerzers
-Kerzers
 
 12
 
@@ -2365,6 +2423,8 @@ Derendingen
 Solothurn, Grenchen
 Lüsslingen
 
+24
+
 5
 22
 
@@ -2388,11 +2448,9 @@ Solothurn
 Kantonsgrenze Bern
 Kantonsgrenze Bern
 
-23
-
 725.111
 
-Travaux publics
+Routes nationales. O
 
 Canton
 
@@ -2532,8 +2590,6 @@ TG
 TG
 TG
 
-24
-
 7
 1
 14
@@ -2563,6 +2619,8 @@ Zizers
 Maienfeld
 Anschluss Chur-Süd
 Kantonsgrenze St. Gallen
+Kantonsgrenze Zürich
+Kantonsgrenze Bern
 
 Brugg
 Anschluss Baden
@@ -2578,15 +2636,6 @@ Spreitenbach, Brugg,
 Frick
 Othmarsingen
 Mellingen
-
-Kantonsgrenze Solothurn
-Kantonsgrenze Solothurn
-Kantonsgrenze Luzern
-Kantonsgrenze Zürich
-Kantonsgrenze Basel
-Land
-Anschluss Lenzburg
-Anschluss Mägenwil
 
 Autobahnende Arbon-West
 Kantonsgrenze St. Gallen
@@ -2615,12 +2664,20 @@ Anschluss Aarau-West
 Anschluss Baden
 Kantonsgrenze Zürich
 
+Kantonsgrenze Solothurn
+Kantonsgrenze Solothurn
+Kantonsgrenze Luzern
 Kantonsgrenze Zürich
-Kantonsgrenze Bern
+Kantonsgrenze Basel
+Land
+Anschluss Lenzburg
+Anschluss Mägenwil
+
+25
 
 725.111
 
-Routes nationales - O
+Travaux publics
 
 Canton
 
@@ -2683,6 +2740,9 @@ VD
 1
 9
 
+Rolle
+Montreux
+
 12
 
 Jonction Lausanne-Malley
@@ -2693,8 +2753,6 @@ Jonction Rolle
 Jonction Cossonay
 Bussy-Chardonney
 Vevey
-
-Le Chaux
 
 VD
 
@@ -2737,11 +2795,10 @@ Chavornay
 Bussigny
 Savigny
 
-Rolle
-Montreux
 Crassier
 Vinzel
 Bussy-Chardonney
+Le Chaux
 
 Limite cantonale Genève
 Limite cantonale Valais
@@ -2840,14 +2897,13 @@ Delémont
 
 Limite cantonale Berne
 
+26
+
 Sembrancher
 
-25
+Routes nationales. O
 
 725.111
-
-Travaux publics
-
 Annexe 4
 (art. 55)
 
@@ -2856,108 +2912,29 @@ I
 Sont abrogés:
 1.
 
-l’ordonnance du 18 décembre 1995 sur les routes nationales10;
+l’ordonnance du 18 décembre 1995 sur les routes nationales19;
 
 2.
 
 l’arrêté du Conseil fédéral du 18 septembre 1961 concernant les frais de
-l’adaptation d’ouvrages militaires à la construction des routes nationales11.
+l’adaptation d’ouvrages militaires à la construction des routes nationales20.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+...21
 
-1. Ordonnance du 14 décembre 1998 concernant la gestion
-de l’immobilier et la logistique de la Confédération12
-Art. 6, al. 1, let. a, et al. 4
-...
-Art. 8, al. 1, 1re phrase
-…
-
-2. Ordonnance du 6 décembre 1999
-sur l’organisation du Département fédéral de l’environnement,
-des transports, de l’énergie et de la communication13
-Art. 10, al. 3, let. b, et 4, 3e phrase
-...
-
-10
-11
-12
-13
-
-26
+19
+20
+21
 
 [RO 1996 250, 1997 557, 2000 345 703 ch. II 3, 2002 1177, 2004 5051]
 [RO 1961 810, 2000 762]
-RS 172.010.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 172.217.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Routes nationales - O
-
-725.111
-
-3. Ordonnance du 11 février 2004 sur la circulation militaire14
-Art. 8
-...
-
-4. Ordonnance du 6 octobre 1986
-sur l’entretien des routes pendant le service actif15
-Art. 2, al. 1
-...
-
-5. Ordonnance du 13 novembre 1962
-sur les règles de la circulation routière16
-Art. 76, al. 1
-...
-Art. 79, al. 1, 2, phrase introductive, 4 et 5
-...
-
-6. Ordonnance du 5 septembre 1979 sur la signalisation routière17
-Art. 1, al. 2, let. i
-...
-Art. 81, al. 1, 2 et 3
-...
-Art. 98, al. 3
-...
-
-14
-15
-16
-17
-
-RS 510.710. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 510.725. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 741.11. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 741.21. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2007 5957.
 
 27
 
 725.111
 
-Travaux publics
-
-Art. 99, al. 1, 2e phrase
-...
-Art. 101, al. 1 et 2
-...
-Art. 104, al. 3 et 4
-...
-Art. 105, al. 3
-...
-Art. 110, al. 2
-...
-Art. 111, titre et al. 2, 1re phrase
-…
-Art. 117c
-...
-
-7. Ordonnance du 29 novembre 2002
-relative au transport des marchandises dangereuses par route18
-Art. 13, al. 2
-...
-
-18
-
 28
 
-RS 741.621. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Travaux publics
