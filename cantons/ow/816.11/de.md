@@ -3,242 +3,136 @@ jurisdiction: "OW"
 number: "816.11"
 title: "Vollziehungsverordnung zum Lebensmittelgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68729/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/816.11/versions/586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13419"
-format: "pdf"
+format: "lexwork"
 ---
 
 816.11
-Vollziehungsverordnung
-zum Lebensmittelgesetz
-vom 24. April 19971
+
+Vollziehungsverordnung<br>zum Lebensmittelgesetz
+
+vom 02.12.2010 (Stand 01.01.2011)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände, insbesondere des Lebensmittelgesetzes (LMG) vom 9. Oktober 19922 und des Konkordats betreffend das Laboratorium der Urkantone
-(Konkordat) vom 14. September 19993 sowie der Fleischhygieneverordnung
-(FHyV) vom 1. März 19954,
-gestützt auf Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 19685, 6
+
+in Ausführung der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände, insbesondere des Lebensmittelgesetzes (LMG) vom 9. Oktober 1992[^1] und des Konkordats betreffend das Laboratorium der Urkantone (Konkordat) vom 14. September 1999[^2],
+
+gestützt auf Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^3],
+
 beschliesst:
 
-I. Organisation
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Regierungsrat
+###### Art. 1 Geltungsbereich
 
-1
-Der Regierungsrat übt die Oberaufsicht über den Vollzug der Lebensmittelgesetzgebung aus.
-2
-Er regelt Zuständigkeit und Verfahren, soweit diese Verordnung und das
-Konkordat keine Vorschriften enthalten.
-3
+<sup>1</sup> Diese Verordnung regelt den Vollzug der eidgenössischen Lebensmittelgesetzgebung.
 
-Er ist ferner zuständig, Aufgaben an das Laboratorium der Urkantone zu
-übertragen.7
-Art. 2
+<sup>2</sup> Besondere Vorschriften des eidgenössischen, interkantonalen und kantonalen Rechts bleiben vorbehalten, insbesondere das Konkordat und das Tierseuchen- und Tierschutzgesetz[^4].
 
-Zuständiges Departement
+# 2. Organisation und Zuständigkeit
 
-1
-Das jeweils zuständige Departement übt die Aufsicht über den Vollzug der
-Lebensmittelgesetzgebung aus.
-2
+###### Art. 2 Regierungsrat und Aufsichtskommission
 
-Ihm obliegt überdies:
-a. die Aus- und Weiterbildung der mit Kontrollen beauftragten Personen
-(Art. 41 LMG) zu überwachen;
-b. die Fachkräfte der Fleischinspektion, der Fleischkontrolle sowie deren
-Stellvertretung zu bestimmen; sie sind dem Kantonstierarzt bzw. der
-Kantonstierärztin unterstellt;
-c. die Pläne für Schlachtanlagen zu genehmigen und auf Antrag des
-Kantonstierarztes oder der Kantonstierärztin die Betriebsbewilligung für
-Schlachtanlagen (Art. 17 Abs. 3 und 4 LMG) zu erteilen;
-d. Notschlachtanlagen (Art. 19 Abs. 3 FHyV) zu bezeichnen.8
-Art. 39
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der Lebensmittelgesetzgebung aus.
 
-Laboratorium der Urkantone
-a. Allgemeines
+<sup>2</sup> Er regelt die Zuständigkeit und das Verfahren, soweit diese Verordnung und das Konkordat keine Vorschriften enthalten; er kann ferner Aufgaben an das Laboratorium der Urkantone oder an Dritte übertragen.
 
-1
+<sup>3</sup> Die Aufsichtskommission des Laboratoriums der Urkantone führt die direkte Aufsicht.
 
-Das Laboratorium der Urkantone vollzieht die eidgenössische Lebensmittelgesetzgebung im Rahmen des Konkordates.
-2
+###### Art. 3 Laboratorium der Urkantone
 
-Das Laboratorium der Urkantone nimmt diese Aufgaben mit folgenden
-Vollzugsorganen wahr:
-a. Kantonschemiker oder Kantonschemikerin,
-b. Lebensmittelinspektoren oder Lebensmittelinspektorinnen,
-c. Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen,
-d. Kantonstierarzt oder Kantonstierärztin,
-e. leitender Tierarzt oder leitende Tierärztin gemäss Art. 40 Abs. 5 LMG,
+<sup>1</sup> Das Laboratorium der Urkantone vollzieht die Lebensmittelgesetzgebung, soweit der Kanton zuständig ist und das Konkordat und diese Verordnung nichts anderes bestimmen.
 
-Vollziehungsverordnung zum Lebensmittelgesetz
+<sup>2</sup> Vollzugs- und Kontrollorgane des Laboratoriums der Urkantone sind:
 
-816.11
+- a. Kantonschemiker oder Kantonschemikerin;
+- b. Lebensmittelinspektoren oder Lebensmittelinspektorinnen;
+- c. Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen;
+- d. Kantonstierarzt oder Kantonstierärztin;
+- e. amtlicher Tierarzt oder amtliche Tierärztin sowie amtlicher Fachassistent oder amtliche Fachassistentin;
+- f. weitere für den Vollzug erforderliche Fachpersonen.
 
-f. Fleischinspektoren oder Fleischinspektorinnen,
-g. Fleischkontrolleure oder Fleischkontrolleurinnen.
-3
-Die Kontrollorgane des Laboratoriums der Urkantone haben folgende
-polizeiliche Befugnisse:
-a. Personalien festzustellen;
-b. Behältnisse, Räume und Fahrzeuge zu kontrollieren;
-c. Gegenstände sicherzustellen und zu beschlagnahmen.
+###### Art. 4 Kantonschemiker oder Kantonschemikerin / Kantonstierarzt oder Kantonstierärztin
 
-Sie weisen sich bei Amtshandlungen aus und können die Mithilfe der Polizei
-verlangen, wenn dies für den Vollzug unerlässlich ist.
-Art. 410
+<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet den Vollzug der Lebensmittelgesetzgebung, soweit nicht der Kantonstierarzt oder die Kantonstierärztin zuständig ist, und erfüllt die anderen ihm oder ihr durch die Gesetzgebung übertragenen Aufgaben.
 
-b. Aufgaben im Einzelnen
+<sup>2</sup> Der Kantonschemiker oder die Kantonschemikerin und der Kantonstierarzt oder die Kantonstierärztin koordinieren den Vollzug.
 
-1
+<sup>3</sup> Bei Kompetenzstreitigkeiten entscheidet die Aufsichtskommission des Laboratoriums der Urkantone.
 
-Die Vollzugsorgane sind in ihren Bereichen zuständig:
-a. die Kontrollen gemäss Art. 24 ff. LMG durchzuführen;
-b. Massnahmen anzuordnen und Verfügungen zu erlassen (Art. 28 bis 31
-LMG);
-c. Bewilligungen und deren Entzug, soweit sie in ihren Befugnisbereich
-fallen, zu verfügen;
-d. die Öffentlichkeit über allfällige Gesundheitsgefährdungen zu informieren
-(Art. 43 Abs. 1 LMG);
-e. Bescheinigungen und Zertifikate für Produkte, die der Lebensmittelkontrolle unterstehen, auszustellen (Art. 6 und 27 Abs. 4 LMG).
-2
-Dem Laboratorium der Urkantone können durch Vertrag weitere Aufgaben
-übertragen werden. Ist die Aufgabenübertragung an das Laboratorium der
-Urkantone nicht möglich, vollzieht der Kanton diese Aufgaben.
-3
+###### Art. 5 Lebensmittelkontrollen
 
-Es kann ihm unterstellte Personen mit Kontrollaufgaben betrauen.
+<sup>1</sup> Die Kontrollorgane führen in ihrem Zuständigkeitsbereich Lebensmittelkontrollen durch. Dabei haben sie namentlich die damit verbundenen Massnahmen und Verfügungen zu treffen, Bescheinigungen und Zertifikate für Produkte auszustellen, die der Lebensmittelkontrolle unterstehen, und die Öffentlichkeit über allfällige Gesundheitsgefährdungen zu informieren.
 
-Art. 511
-Art. 612
+<sup>2</sup> Sie sind insbesondere befugt:
 
-II. Gebühren und Vergütungen
-Art. 7
+- a. Personalien festzustellen;
+- b. Behältnisse, Räume und Fahrzeuge und dergleichen zu kontrollieren;
+- c. Lebensmittel und Gebrauchsgegenstände sicherzustellen und zu beschlagnahmen.
 
-Gebühren
+<sup>3</sup> Sie weisen sich bei Amtshandlungen aus und können polizeiliche Hilfe beanspruchen, wenn ihnen bei einer Amtshandlung Widerstand geleistet wird oder solcher zu erwarten ist.
 
-1
+# 3. Verfahren
 
-Die Vollzugsorgane erheben für ihre Tätigkeit im Rahmen der Lebensmittelgesetzgebung Gebühren.
-2
+###### Art. 6 Vergütung
 
-Die vom Laboratorium der Urkantone zu erhebenden Gebühren werden
-von der Aufsichtskommission festgelegt13. 14
-3
+<sup>1</sup> Vergütungsansprüche für nicht beanstandete Proben sind innert 30 Tagen seit der Zustellung des Untersuchungsberichts beim Laboratorium der Urkantone geltend zu machen.
 
-Ergänzend sind die Allgemeine Gebührengesetzgebung15 sowie die
-Verwaltungsverfahrensverordnung16 anwendbar.17
-Art. 8
+###### Art. 7 Meldepflichten der Bewilligungsbehörden
 
-Vergütung nicht beanstandeter Proben
+<sup>1</sup> Die zuständigen Behörden melden dem Laboratorium der Urkantone:
 
-1
+- a. Bewilligungen nach dem Gastgewerbegesetz[^5];
+- b. Bewilligungen für Neu- und Umbauten von Betrieben, deren Tätigkeiten dem Lebensmittelrecht unterstehen.
 
-Das Laboratorium der Urkantone vergütet auf Verlangen nicht
-beanstandete Proben zum Ankaufswert, sofern sie den vom Bundesrat
-festgelegten Mindestwert erreichen (Art. 25 Abs. 4 LMG).18
-2
+<sup>2</sup> Zu Baugesuchen für Betriebe, deren Tätigkeit dem Lebensmittelrecht untersteht, nimmt das Laboratorium der Urkantone im Rahmen des Baubewilligungsverfahrens Stellung. Davon ausgenommen sind Betriebe der Primärproduktion.
 
-Der Anspruch auf Vergütung erlischt ein Jahr nach Erhalt des
-Untersuchungsberichts.
+###### Art. 8 Rechtsschutz
 
-Vollziehungsverordnung zum Lebensmittelgesetz
+<sup>1</sup> Gegen Verfügungen über Massnahmen gemäss Art. 24 und Art. 28 bis 30 LMG kann innert fünf Tagen seit Eröffnung schriftlich und begründet bei der verfügenden Behörde Einsprache erhoben werden (Art. 55 Abs. 1 LMG).
 
-816.11
+<sup>2</sup> Gegen Einspracheentscheide kann innert zehn Tagen seit Eröffnung schriftlich und begründet beim zuständigen Departement Beschwerde erhoben werden (Art. 55 Abs. 2 LMG). Im Bereich der Schlachttier- und Fleischuntersuchung (Art. 26, 28 und 30 LMG) beträgt die Beschwerdefrist fünf Tage (Art. 55 Abs. 3 LMG).
 
-III. Rechtsschutz
-Art. 9
+###### Art. 9 Gebühren
 
-Rechtsschutz
+<sup>1</sup> Die Gebühren für die Lebensmittelkontrolle richten sich nach den Bestimmungen, welche die Aufsichtskommission des Laboratoriums der Urkantone im Rahmen des Konkordats erlässt.
 
-1
+<sup>2</sup> Im Übrigen richten sich die Gebühren nach der kantonalen Gebührengesetzgebung[^6].
 
-Gegen Verfügungen über Massnahmen gemäss Art. 24 und Art. 28 bis 30
-LMG kann innert fünf Tagen seit Eröffnung schriftlich und begründet bei der
-verfügenden Behörde Einsprache erhoben werden (Art. 55 Abs. 1 LMG).
-2
+# 4. Schlussbestimmungen
 
-Gegen Einspracheentscheide kann innert zehn Tagen seit Eröffnung
-schriftlich und begründet beim zuständigen Departement, oder, soweit das
-Departement Einsprachebehörde ist, beim Regierungsrat Beschwerde
-erhoben werden (Art. 55 Abs. 2 LMG). Im Bereich der Schlachttier- und
-Fleischuntersuchung (Art. 26, 28 und 30 LMG) beträgt die Beschwerdefrist
-fünf Tage (Art. 55 Abs. 3 LMG).
+###### Art. 10 Aufhebung bisherigen Rechts
 
-IV. Schlussbestimmungen
-Art. 10
+<sup>1</sup> Es werden aufgehoben:
 
-Aufhebung bisherigen Rechts
+- a. die Vollziehungsverordnung zum Lebensmittelgesetz vom 24. April 1997[^7];
+- b. im Einvernehmen mit der Aufsichtskommission des Laboratoriums der Urkantone: die Vereinbarung über den Vollzug der Lebensmittelkontrolle vom 26. April 1997[^8].
 
-Es werden aufgehoben:
-a. die Vollziehungsverordnung zur Bundesgesetzgebung über den Verkehr
-mit Lebensmitteln und Gebrauchsgegenständen vom 25. Oktober 193019;
-b. die Vollzugsverordnung zur eidgenössischen Fleischschauverordnung
-vom 17. November 196220;
-c. Art. 1 bis 7 sowie Art. 12 der Pilzverordnung vom 13. Juni 197221.
-Art. 11
+###### Art. 11 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.22
+OGS 2010, 76
 
-1
+# Änderungstabelle - Nach Beschluss
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.12.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 76 |
 
-LB XXIV, 290; geändert durch Anhang zum Kantonsratsbeschluss über einen Nachtrag
-zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) vom
-27. November 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1421), und das Gesetz
-über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
-SR 817.0
-GDB 816.2
-SR 817.190
-GDB 101
-Ingress geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat
-betreffend das Laboratorium der Urkantone vom 27. November 2003
-Geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend das
-Laboratorium der Urkantone vom 27. November 2003
-Fassung von Abs. 2 gemäss Anhang zum KRB über einen Nachtrag zum Konkordat
-betreffend das Laboratorium der Urkantone vom 27. November 2003
-Fassung gemäss Anhang zum KRB über einen Nachtrag zum Konkordat betreffend
-das Laboratorium der Urkantone vom 27. November 2003
-Fassung gemäss Anhang zum KRB über einen Nachtrag zum Konkordat betreffend
-das Laboratorium der Urkantone vom 27. November 2003
-Aufgehoben durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend
-das Laboratorium der Urkantone vom 27. November 2003
-Aufgehoben durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend
-das Laboratorium der Urkantone vom 27. November 2003
-Art. 5 des Konkordats, GDB 816.2
-Geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend das
-Laboratorium der Urkantone vom 27. November 2003
-GDB 643
-GDB 133.21
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 38.)
-Geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend das
-Laboratorium der Urkantone vom 27. November 2003
-LB VI, 298, und X, 452
-LB X, 452
-LB XIV, 79
-Vom Regierungsrat auf 1. Juli 1997 in Kraft gesetzt
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.12.2010 | 01.01.2011 | Erstfassung | OGS 2010, 76 |
+
+[^1]: SR 817.0
+[^2]: GDB 816.2
+[^3]: GDB 101.0
+[^4]: SR 916.40 und SR 455
+[^5]: GDB 971.1
+[^6]: GDB 643.1, 643.11, 643.111
+[^7]: OGS 1997, 72, OGS 2003, 50, OGS 2007, 13
+[^8]: OGS 1997, 91
