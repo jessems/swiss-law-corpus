@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.115"
 title: "Verordnung zur geleiteten Schule"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/606/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/136"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zur geleiteten Schule
-Vom 23. November 2005 (Stand 1. Januar 2007)
+Vom 23. November 2005 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 71 Abs. 3 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1)
@@ -34,37 +34,33 @@ verbundene Weiterentwicklung der Schulqualität in den Bereichen Organisation,
 Unterricht und Personal.
 § 2
 Merkmale der geleiteten Schule
-Mit der geleiteten Schule wird die Umsetzung folgender Qualitätsansprüche
-angestrebt:
-a)
-Effiziente Organisationsstruktur,
-b)
-Wertschätzende Schulkultur mit transparenten Prozessen,
-c)
-Gemeinsam getragene Führungskultur,
-d)
-Wirksame Schul- und Unterrichtsentwicklung,
-e)
-Hohe Verbindlichkeit.
-
+Mit der geleiteten Schule werden für die Umsetzung Qualitätsansprüche definiert,
+namentlich zur Schulführung und zum schulinternen Qualitätsmanagement. 3)
+a) 4) …
+b) 4) …
+c) 4) …
 1
 
 1)
 2)
+3)
+4)
 
 SAR 401.100
 SAR 411.250
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+Aufgehoben am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
 
 AGS 2005 S. 726
 
 1
 
 401.115
+d) 1) …
+e) 1) …
 2
-
 Das Departement Bildung, Kultur und Sport formuliert dazu Standards und
 überprüft deren Einhaltung.
-
 § 3
 Leistungsvereinbarungen
 Das Departement Bildung, Kultur und Sport kann zur Unterstützung der
@@ -106,18 +102,22 @@ Sitzungen
 1
 In Bezug auf die Organisation und Ablauf der Sitzungen sowie die
 Beschlussfassung sind die für den Gemeinderat geltenden Regelungen anwendbar.
+
+1)
+
 2
+
+Aufgehoben am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+
+401.115
+2
+
 An den Sitzungen der Schulpflege übernimmt ein Schulleitungsmitglied in der
 Regel die Vertretung der Lehrerschaft, die im Voraus und in angemessener Form
 über die Traktanden zu informieren ist. Bei Meinungsdifferenzen zwischen
 Schulleitung und der Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen
 direkt in der Sitzung der Schulpflege einbringen zu lassen.
-
-2
-
-401.115
 3
-
 Die Schulpflege kann bei Traktanden, bei denen die Gefahr von Interessenskonflikten besteht oder Persönlichkeitsrechte Dritter tangiert sind, die
 Vertretung der Schulleitung und/oder der Konferenz der Lehrpersonen
 ausschliessen.
@@ -159,13 +159,6 @@ Für die Schulen und Kindergärten einer Gemeinde oder eines Gemeindeverbands
 bestellt die Schulpflege beziehungsweise Kreisschulpflege eine Schulleitung.
 2
 Die Schulleitung kann hierarchisch in eine Gesamtleitung und Schulhaus-, Stufenoder Fachleitungen gegliedert werden.
-§ 10
-Ressourcenzuteilung
-Die Zuteilung der Ressourcen für die Schulleitungen durch das Departement
-Bildung, Kultur und Sport an die Gemeinden beziehungsweise Gemeindeverbände
-basiert auf der im Anhang I dieser Verordnung aufgeführten Pensentabelle für die
-Schulleitung.
-1
 
 1)
 
@@ -174,12 +167,17 @@ SAR 411.211
 3
 
 401.115
+§ 10
+Ressourcenzuteilung
+1
+Die Zuteilung der Ressourcen für die Schulleitungen durch das Departement
+Bildung, Kultur und Sport an die Gemeinden beziehungsweise Gemeindeverbände
+basiert auf der im Anhang I dieser Verordnung aufgeführten Pensentabelle für die
+Schulleitung.
 2
-
 Stichtag für die Berechnung ist der 1. November. Die zugeteilten Ressourcen
 gelten alsdann für die Dauer von drei Jahren, soweit die bestehende
 Schulorganisation in diesem Zeitraum keine substanziellen Veränderungen erfährt.
-
 § 11
 Einreihung in Lohnstufen
 Die Schulpflege legt vor Erlass der Lohnverfügungen die Einreihung ihrer
@@ -211,14 +209,6 @@ Organisation
 1
 Das Inspektorat steht unter der Leitung des Departements Bildung, Kultur und
 Sport und ist in regionale, geleitete Inspektoratsgruppen gegliedert.
-2
-Es teilt den einzelnen öffentlichen und privaten Schulen, bei privater Schulung den
-Eltern oder Lehrpersonen, die für sie zuständigen Inspektorinnen und Inspektoren
-zu.
-3
-Es ist bezüglich der Ausbildung und Erfahrung seiner Inspektorinnen und
-Inspektoren im Schuldienst sowie der Vertretung von Frau und Mann ausgewogen
-zusammengesetzt.
 
 1)
 
@@ -227,14 +217,21 @@ zusammengesetzt.
 SAR 411.210
 
 401.115
-4
+2
 
+Es teilt den einzelnen öffentlichen und privaten Schulen, bei privater Schulung den
+Eltern oder Lehrpersonen, die für sie zuständigen Inspektorinnen und Inspektoren
+zu.
+3
+Es ist bezüglich der Ausbildung und Erfahrung seiner Inspektorinnen und
+Inspektoren im Schuldienst sowie der Vertretung von Frau und Mann ausgewogen
+zusammengesetzt.
+4
 Das Inspektorat für die Sonderschulung und die besonderen Förder- und
 Stützmassnahmen (Inspektorat Sonderschulung) ist in der Verordnung über die
 integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die
-Sonderschulung sowie die besonderen Förder- und Stützmassnahmen
-(V Sonderschulung) vom 8. November 2006 1) geregelt. 2)
-
+Sonderschulung sowie die besonderen Förder- und Stützmassnahmen (V
+Sonderschulung) vom 8. November 2006 1) geregelt. 2)
 § 14
 Rechte der Inspektorinnen und Inspektoren
 1
@@ -265,13 +262,6 @@ die aus den Empfehlungen der externen Schulevaluationsteams abgeleitet und von
 der Schulpflege beschlossen worden sind.
 1
 
-§ 17
-Aufsicht aufgrund eines departementalen Auftrags
-1
-Die Inspektorinnen und Inspektoren beaufsichtigen in Einzelfällen Lehrpersonen
-und Schulen, wenn ein entsprechender Auftrag des Departements Bildung, Kultur
-und Sport vorliegt.
-
 1)
 2)
 
@@ -284,9 +274,14 @@ Stützmassnahmen (V Sonderschulung) vom 8. November 2006, in Kraft seit 1. Janua
 5
 
 401.115
+§ 17
+Aufsicht aufgrund eines departementalen Auftrags
+1
+Die Inspektorinnen und Inspektoren beaufsichtigen in Einzelfällen Lehrpersonen
+und Schulen, wenn ein entsprechender Auftrag des Departements Bildung, Kultur
+und Sport vorliegt.
 § 18
 Massnahmen
-1
 Die Inspektorinnen und Inspektoren können in begründeten Fällen
 a)
 der zuständigen Schulleitung, Schulpflege und dem Departement Bildung,
@@ -307,6 +302,7 @@ Anstellungsverhältnissen empfehlen.
 2
 Berichte an die Schulleitung und die Behörden sind der betroffenen Lehrperson
 vorgängig zu erläutern.
+1
 
 5.3. Beratung
 § 19
@@ -338,33 +334,38 @@ dafür zulasten der Gemeinde einen kürzeren Rhythmus vorsehen.
 2
 Die zu evaluierenden Schulen werden jährlich vom Departement Bildung, Kultur
 und Sport bestimmt.
+
+6
+
+401.115
 3
+
 Grundlagen der externen Schulevaluation sind die in der Leistungsvereinbarung
 gemäss § 3 Abs. 2 festzuhaltenden Vorgaben des Departements Bildung, Kultur und
 Sport sowie die von der Schule vorgenommenen Standortbestimmungen und/oder
 schulinternen Evaluationen.
 
-6
-
-401.115
 § 22
 Organisation
-1
 Die Stelle für externe Schulevaluation setzt Evaluationsteams ein, die sich
 zusammensetzen aus
 a)
 Personen der Stelle für externe Schulevaluation,
-b)
-Personen des Inspektorats,
+b) 1) …
 c)
 Personen aus dem Kreis der Lehrerschaft, der Schulleitung und der
 Schulpflege anderer Schulen, wobei nicht jede dieser Funktionen vertreten
 sein muss.
 2
+Sie kann bei Bedarf das Inspektorat oder weitere Personen zuziehen. 2)
+3
 Es dürfen keine personellen und funktionellen Verflechtungen der Mitglieder mit
-den Personen der zu evaluierenden Schule vorhanden sein.
+den Personen der zu evaluierenden Schule vorhanden sein. 3)
+1
+
 § 23
 Rechte der Evaluationsteams
+1
 Die Mitglieder des Evaluationsteams haben das Recht, unmittelbar von
 Schulpflegen, Schulleitungen und vom Lehrerkollegium die für ihre Tätigkeit
 erforderlichen Auskünfte zu verlangen sowie Einblick in die einschlägigen
@@ -373,25 +374,50 @@ Unterlagen zu nehmen.
 Die Evaluationsteams können im Rahmen der externen Schulevaluation
 vergleichende Leistungstests durchführen oder Ergebnisse aus vergleichenden
 Leistungstests beiziehen.
-1
-
 § 24
 Berichterstattung
 1
-Die Evaluationsteams informieren über die Evaluationsergebnisse in Anwesenheit
-der zuständigen Inspektoratsperson Schulpflege, Schulleitung und Lehrpersonen
-einer evaluierten Schule vorab mündlich und erstatten anschliessend einen
-detaillierten schriftlichen Bericht.
+Die Berichterstattung erfolgt in einem rechenschaftsorientierten und in einem
+entwicklungsorientierten Teil. Der rechenschaftsorientierte Teil kann drei
+verschiedene Zustände ausweisen: 2)
+a) 3) Funktionsfähigkeit,
+b) 3) Gefährdung der Funktionsfähigkeit,
+c) 3) Funktionsstörung.
+
+1)
+2)
+3)
+
+Aufgehoben am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+Eingefügt am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+
+7
+
+401.115
 2
-Schulpflege und Schulleitung setzen die zuständige Inspektoratsperson in Kenntnis
-über die von ihnen geplanten und beschlossenen Massnahmen.
+
+Die Evaluationsteams informieren Schulpflege und Schulleitung sowie
+die zuständige Inspektoratsperson über die Evaluationsergebnisse vorab mündlich
+und erstatten anschliessend einen detaillierten schriftlichen Bericht. Bei
+Funktionsstörungen informieren die Evaluationsteams auch die Lehrpersonen direkt.
+Der Anspruch auf Zugang zum gesamten Evaluationsbericht ist für die vorgenannten
+Personen gewährleistet. 1)
 3
-Bei gravierenden Qualitätsdefiziten ist der Bericht mit dringenden Empfehlungen
-versehen an das Departement Bildung, Kultur und Sport weiterzuleiten.
+Schulpflege und Schulleitung setzen die zuständige Inspektoratsperson im
+Standortgespräch in Kenntnis über die von ihnen geplanten und beschlossenen
+Massnahmen samt deren Umsetzung. 1)
 4
-Die Stelle für externe Schulevaluation erstattet ihrerseits dem Departement
-Bildung, Kultur und Sport jeweils am Ende des Schuljahrs einen umfassenden
-Bericht mit Empfehlungen.
+… 2)
+§ 24a 3) Information des Departements
+1
+Die Stelle für externe Schulevaluation erstattet dem Departement Bildung, Kultur
+und Sport regelmässig einen zusammenfassenden Bericht mit Empfehlungen.
+2
+Sie informiert das Departement Bildung, Kultur und Sport in der Regel nach
+erfolgter Evaluation über die Ergebnisse des rechenschaftsorientierten Teils der
+jeweiligen Schule. Bei Funktionsstörungen ist der Bericht mit dringenden
+Empfehlungen zu versehen.
 § 25
 Schulevaluationskommission
 Die Schulevaluationskommission setzt sich zusammen aus:
@@ -406,26 +432,33 @@ einem Mitglied des Verbands Schulleiterinnen und Schuleiter Kanton Aargau
 (VSLAG),
 e)
 einem Mitglied des aargauischen Lehrerinnen- und Lehrer-Verbands (alv),
-
-1
-
-7
-
-401.115
 f)
-
 der Leiterin beziehungsweise des Leiters der Stelle für externe
 Schulevaluation mit beratender Stimme.
 2
 Die Schulevaluationskommission behandelt Einwendungen der Schulen, die sich
 gegen die im Bericht dargelegten Evaluationsergebnisse richten, und gibt
 Empfehlungen ab.
+1
+
+1)
+2)
+3)
+
+8
+
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+Aufgehoben am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+Eingefügt am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+
+401.115
 § 26
 Massnahmen; ausserordentliche Schulevaluation
 1
-Werden gravierende Qualitätsmängel festgestellt, legen Schulpflege und
-Schulleitung ihre aufgrund des detaillierten Evaluationsberichts geplanten
-Massnahmen dem Inspektorat zur Genehmigung vor.
+Werden Funktionsstörungen festgestellt, legen Schulpflege und Schulleitung ihre
+aufgrund des detaillierten Evaluationsberichts geplanten Massnahmen dem
+Inspektorat zur Genehmigung vor. In der Regel findet innerhalb von zwei Jahren
+eine Nachevaluation statt. 1)
 2
 Das Inspektorat kann zusätzliche Massnahmen anordnen, wenn Schulpflege und
 Schulleitung die festgestellten Qualitätsmängel nicht von sich aus zu beheben
@@ -436,9 +469,13 @@ eine ausserordentliche Schulevaluation zur Überprüfung der Massnahmenumsetzung
 anordnen.
 § 27
 Weitergabe und Veröffentlichung von Berichten
-Berichte über die Ergebnisse einer externen Schulevaluation dürfen nur auf
-entsprechenden Beschluss der Schulpflege hin an Dritte weitergegeben oder
-veröffentlicht werden.
+Die Schulpflege hat als öffentliches Organ die Verfügungsmacht über die
+Evaluationsberichte und ist verantwortliche Behörde im Sinne des Gesetzes über die
+Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
+24. Oktober 2006 2). 1)
+2
+Sie informiert die Öffentlichkeit in geeigneter Weise über die Ergebnisse des
+rechenschaftsorientierten Teils der Evaluation. 3)
 1
 
 7. Schluss- und Übergangsbestimmungen
@@ -459,7 +496,15 @@ der darin festgelegten Pensen.
 Ab 1. August 2007 sind die Vorgaben gemäss § 8 dieser Verordnung zu erfüllen
 und die Pensen gemäss Anhang I dieser Verordnung auszuschöpfen.
 
-8
+1)
+2)
+3)
+
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+SAR 150.700
+Eingefügt am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-33)
+
+9
 
 401.115
 § 29
@@ -494,8 +539,26 @@ an
 die
 Mittelschulen
 (Verordnung
-Bezirksschulabschlussprüfung, V BAP) vom 13. November 1972 3) wird wie folgt geändert:
+Bezirksschulabschlussprüfung, V BAP) vom 13. November 1972 3) wird wie folgt
+geändert:
 Text im betreffenden Erlass eingefügt.
+
+1)
+2)
+
+3)
+
+10
+
+SAR 411.250
+AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119;
+1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68, 260, 306; 2005 S. 270
+(SAR 421.311)
+AGS Bd. 8. S. 341; Bd. 9 S. 197; Bd. 10 S. 153, 687; Bd. 11 S. 169; Bd. 12 S. 253; Bd. 14
+S. 467; 1998 S. 185; 1999 S. 127 (SAR 421.751)
+
+401.115
+
 § 31
 Inkrafttreten
 1
@@ -510,118 +573,14 @@ HUBER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-2)
+11
 
-3)
-
-SAR 411.250
-AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119;
-1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68, 260, 306; 2005 S. 270
-(SAR 421.311)
-AGS Bd. 8. S. 341; Bd. 9 S. 197; Bd. 10 S. 153, 687; Bd. 11 S. 169; Bd. 12 S. 253; Bd. 14
-S. 467; 1998 S. 185; 1999 S. 127 (SAR 421.751)
-
-9
-
-401.115
-
-Anhang
-
-Anhang
+Anhang 1) (Stand 1. Januar 2011)
 Pensentabelle Schulleitung
-Sockel 10 % / Pensum pro Kind: 0.25 %
-Berechnung: Anzahl Kinder x 0.25 + 10 : Stellenprozent (auf 5% runden)
-Pensum
-Pensum
-Pensum
-Kinder
-Kinder
-Kinder
-Kinder
+Sockel 12 % 2) / Pensum pro Kind: 0.30 %
+Berechnung: Anzahl Kinder x 0.3 + 12 = Stellenprozent (auf 5% runden)
 
-Pensum
-
-25 %
-25 %
-25 %
-25 %
-30 %
-30 %
-30 %
-30 %
-35 %
-35 %
-35 %
-35 %
-40 %
-40 %
-40 %
-40 %
-45 %
-45 %
-45 %
-45 %
-50 %
-50 %
-50 %
-50 %
-55 %
-55 %
-55 %
-55 %
-60 %
-60 %
-60 %
-60 %
-65 %
-65 %
-65 %
-65 %
-70 %
-70 %
-70 %
-
-170 %
-175 %
-185 %
-200 %
-210 %
-225 %
-235 %
-250 %
-260 %
-275 %
-285 %
-300 %
-310 %
-325 %
-335 %
-350 %
-360 %
-375 %
-385 %
-400 %
-410 %
-425 %
-435 %
-450 %
-460 %
-475 %
-485 %
-500 %
-510 %
-525 %
-535 %
-550 %
-560 %
-575 %
-585 %
-600 %
-610 %
-625 %
-635 %
-
+Kinder
 12
 13
 14
@@ -654,51 +613,56 @@ Pensum
 41
 42
 43
-44
-45
-46
-47
-48
-49
+1)
 
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-15 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
+2)
+
+Pensum
+
+Kinder
+
+Pensum
+
+Kinder
+
+Pensum
+
+Kinder
+
+Pensum
+
+15%
+15%
+15%
+15%
+15%
+15%
+15%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+25%
+25%
+25%
+25%
+25%
+25%
+25%
+25%
+25%
 
 50
 55
@@ -733,12 +697,40 @@ Pensum
 200
 205
 210
-215
-220
-225
-230
-235
-240
+
+25%
+30%
+30%
+30%
+35%
+35%
+35%
+40%
+40%
+40%
+40%
+45%
+45%
+45%
+50%
+50%
+50%
+55%
+55%
+55%
+55%
+60%
+60%
+60%
+65%
+65%
+65%
+70%
+70%
+70%
+70%
+75%
+75%
 
 250
 260
@@ -773,52 +765,40 @@ Pensum
 550
 560
 570
-580
-590
-600
-610
-620
-630
 
-75 %
-75 %
-80 %
-80 %
-85 %
-85 %
-90 %
-90 %
-95 %
-95 %
-100 %
-100 %
-105 %
-105 %
-110 %
-110 %
-115 %
-115 %
-120 %
-120 %
-125 %
-125 %
-130 %
-130 %
-135 %
-135 %
-140 %
-140 %
-145 %
-145 %
-150%
+85%
+90%
+95%
+95%
+100%
+100%
+105%
+110%
+110%
+115%
+115%
+120%
+125%
+125%
+130%
+130%
+135%
+140%
+140%
+145%
+145%
 150%
 155%
 155%
 160%
 160%
-165%
 165%
 170%
+170%
+175%
+175%
+180%
+185%
 
 640
 650
@@ -853,6 +833,92 @@ Pensum
 2'100
 2'150
 2'200
+
+205%
+205%
+220%
+235%
+250%
+265%
+280%
+295%
+310%
+325%
+340%
+355%
+370%
+385%
+400%
+415%
+430%
+445%
+460%
+475%
+490%
+505%
+520%
+535%
+550%
+565%
+580%
+595%
+610%
+625%
+640%
+655%
+670%
+
+Anhang zur Verordnung zur geleiteten Schule vom 23. November 2005 (SAR 401.115)
+Bei Zusammenschlüssen mehrerer Schulen mittels Gemeindevertrag oder Satzungen
+können die bisherigen Sockelbeiträge zusammen gerechnet für maximal zwei weitere Jahre
+ausgerichtet werden.
+
+1
+
+44
+45
+46
+47
+48
+49
+
+2
+
+25%
+25%
+25%
+25%
+25%
+25%
+
+215
+220
+225
+230
+235
+240
+
+75%
+80%
+80%
+80%
+85%
+85%
+
+580
+590
+600
+610
+620
+630
+
+185%
+190%
+190%
+195%
+200%
+200%
+
 2'250
 2'300
 2'350
@@ -860,10 +926,9 @@ Pensum
 2'450
 2'500
 
-1
-
-401.115
-
-2
-
-Anhang
+685%
+700%
+715%
+730%
+745%
+760%
