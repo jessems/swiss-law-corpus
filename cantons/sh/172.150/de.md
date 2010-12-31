@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.150"
 title: "Beschluss betreffend die definitive Überführung von Dienststellen in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung von Dienststellen in das konventionelle System"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/70660/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/70662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13997"
 format: "pdf"
 ---
@@ -39,6 +39,8 @@ gemäss Art. 31a des Finanzhaushaltsgesetzes bewilligt:
 – Steuerverwaltung
 – Feuerpolizei
 – Finanzkontrolle
+5)
+– Interkantonales Labor
 
 Amtsblatt 2010, S. 465
 Schaffhauser Rechtsbuch 1997
@@ -59,32 +61,30 @@ dem konventionellen System in der Staatsrechnung geführt:
 – Drucksachen- und Materialzentrale/Lehrmittelverlag
 
 III.
-4)
 
-Das Interkantonale Labor
-wird bis auf weiteres als WoVVersuchsbetrieb weitergeführt und als Spezialverwaltung in der
-Staatsrechnung aufgeführt.
+6)
 
 IV.
-1 Dieser Beschluss ersetzt die Beschlüsse des Grossen Rates vom
+Dieser Beschluss ersetzt die Beschlüsse des Grossen Rates vom
 2. Dezember 1996 und 8. Dezember 1997 betreffend Globalbudgets und tritt zusammen mit der Änderung des Finanzhaushaltsge2)
 setzes vom 17. August 2009 in Kraft .
-3)
-2
-Er ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Er ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
 Fussnoten:
 1)
 2)
 3)
-4)
-
-2
+5)
 
 SHR 611.100.
 In Kraft getreten am 1. April 2010 (Amtsblatt 2010, S. 462).
 Amtsblatt 2010, S. 465.
-Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
-2010 (Amtsblatt 2010, S. 726).
+Eingefügt durch KRB vom 22. November 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1686).
+6) Aufgehoben durch KRB vom 22. November 2010, in Kraft getreten
+am 1. Januar 2011 (Amtsblatt 2010, S. 1686).
+
+2
 
 Schaffhauser Rechtsbuch 1997
