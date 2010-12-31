@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2009-02-12"
-source: "https://www.lexfind.ch/tolv/172140/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -221,9 +221,9 @@ signée par les deux parties avant le début de la collaboration.
 les modalités de résiliation ou de modification de la collaboration et la procédure à suivre en cas de litige.
 Art. 43 Salaires
 1 Le salaire mensuel brut de l'emploi de solidarité est de :
-a) 3 000 F pour une fonction ne requérant aucune formation spécifique;
-b) 3 500 F pour une fonction conforme à la lettre a, mais occupée par un titulaire du certificat fédéral de capacité ou d'un diplôme professionnel équivalent;
-c) 4 000 F pour une fonction spécialisée ou à responsabilités, dont l'exercice requiert impérativement un certificat fédéral de capacité ou un diplôme professionnel équivalent.
+a) 3 225 F pour une fonction ne requérant aucune formation spécifique;
+b) 3 725 F pour une fonction conforme à la lettre a, mais occupée par un titulaire du certificat fédéral de capacité ou d'un diplôme professionnel équivalent;
+c) 4 225 F pour une fonction spécialisée ou à responsabilités, dont l'exercice requiert impérativement un certificat fédéral de capacité ou un diplôme professionnel équivalent. (4)
 2 Ces montants correspondent à un taux d'activité à plein temps sur la base de 40 heures hebdomadaires et 12 versements par an.
 3 L'office détermine le salaire adéquat après examen de l'emploi de solidarité concerné, ainsi que du dossier de son bénéficiaire potentiel.
 Art. 44 Allocation complémentaire
@@ -254,6 +254,7 @@ alinéa 1, de la loi fédérale.
 2 L'allocation de naissance ou d'accueil prévue par la loi sur les allocations familiales, du 1 er mars 1996, est versée par la caisse d'allocations familiales pour personnes sans activité
 (CAFNA) aux chômeurs visés par l'alinéa 1.(1)
 3 Sur demande des intéressés et sur présentation de la carte de contrôle cantonale établie par l'office, la caisse d'allocations familiales pour personnes sans activité (CAFNA) verse les
+
 allocations aux conditions prévues par la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale.(1)
 
 Titre V Dispositions finales et transitoires
@@ -283,12 +284,15 @@ Entrée en vigueur
 19.11.2008
 08.12.2008
 04.02.2009
+24.11.2010
 
 01.01.2009
 01.01.2009
 12.02.2009
+01.01.2011
 
 Modifications :
 1. n.t. : 48/2, 48/3
 2. n.t. : 11/2
 3. n. : 44A
+4. n.t. : 43/1
