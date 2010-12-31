@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/37229/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/37230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7379"
 format: "pdf"
 ---
@@ -198,7 +198,7 @@ IX D/1/1
 3 Vorbehalten bleiben vor 1912 bestandene Rechte, welche im Grundbuch-
 
 bereinigungsverfahren geltend gemacht werden können.
-Art. 18 *
+Art. 18*
 Kantonale Alpkommission
 1 Der Regierungsrat wählt eine Kantonale Alpkommission. Die Kommission
 
@@ -213,7 +213,7 @@ Der Regierungsrat erlässt Bestimmungen2) namentlich über die nachhaltige
 Bewirtschaftung und die Bestossung der Alpen, die Alpauf- und Alpabfahrt,
 die Alpordnung, das Verfahren zur Durchsetzung des Vorrechtes zur Sömmerung und über die Alpinspektionen.
 C. Qualität
-Art. 20 *
+Art. 20*
 1
 
 Der Kanton unterstützt im Rahmen der Bundesvorgaben die Qualitätsförderung. Der Regierungsrat wird ermächtigt, Vereinbarungen über gemeinsame Qualitätssicherungsdienste abzuschliessen.
@@ -230,11 +230,9 @@ Art. 21*
 
 Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund
 eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
-1)
+1) GS IX D/1/2
 
-GS IX D/1/2
-
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 5
 
@@ -260,23 +258,21 @@ Für die Zusicherung, den Widerruf und die Rückforderung von Betriebshilfedarle
 (Art. 30) zuständig.
 
 IV. Strukturverbesserungen
-Art. 24 *
+Art. 24*
 Grundsatz
-1 Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des ein-
-
-schlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt
+1 Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt
 und hiefür eine kantonale Leistung voraussetzt.
 2 Er erbringt im Rahmen des Budgets Leistungen auf der Grundlage von
 Programmvereinbarungen mit dem Bund.
-Art. 25 *
-Bemessung der kantonalen Leistung; nicht verwirklichte Projekte
-1 Bei der Bemessung der kantonalen Leistung ist insbesondere das öffent-
 
-liche Interesse an der Durchführung der Massnahme und die wirtschaftliche
-Situation der Bauherrschaft zu berücksichtigen.
-2 Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
-3
-Für Projekte, die nicht zur Ausführung gelangen, werden keine Investitionshilfen gewährt.
+Art. 25*
+Bemessung der kantonalen Leistung; nicht verwirklichte Projekte
+1
+
+Bei der Bemessung der kantonalen Leistung sind insbesondere das öffentliche Interesse an der Durchführung der Massnahme sowie die wirtschaftliche Situation privater Bauherrschaften und privater Mitglieder von Strukturverbesserungskorporationen zu berücksichtigen.
+2
+Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
+3 Für Projekte, die nicht zur Ausführung gelangen, werden keine Investitionshilfen gewährt.
 6
 
 Kant. Landwirtschaftsgesetz
@@ -297,7 +293,7 @@ d. sich die Bauherrschaft angemessen an den Kosten beteiligt.
 2 Die Höhe der kantonalen Leistung beträgt im Maximum 110 Prozent der
 Bundesleistung.
 
-Art. 26 *
+Art. 26*
 Fonds für Strukturverbesserungen
 1 Der Kanton errichtet zur Förderung von Strukturverbesserungen einen
 Fonds. Er wird gespiesen durch:
@@ -309,8 +305,7 @@ b. die Gebühren für besondere technische Abklärungen und Beratungen im
 Zusammenhang mit Strukturverbesserungen (Art. 36);
 c. die Zinsen dieses Fonds;
 d. allfällige Zuschüsse Dritter und des Kantons.
-2
-Beiträge können gewährt werden für:
+2 Beiträge können gewährt werden für:
 a. Massnahmen, die trotz Beanspruchung einer erhöhten Beitragsleistung
 nach Artikel 25 a nicht finanzierbar sind;
 b. Massnahmen zur Behebung von nicht versicherbaren Elementarschäden
@@ -319,12 +314,13 @@ an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen d
 
 Art. 27*
 Öffentliche Auflage von Projekten
-1 Projekte, die mit Beiträgen unterstützt werden, sind im kantonalen Amts-
+1
 
-blatt im Rahmen des baurechtlichen Verfahrens gemäss kantonalem Raumplanungs- und Baugesetz1) zu publizieren.
-1) GS VII B/1/1
+Projekte, die mit Beiträgen unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens bzw. des Leitverfahrens
+gemäss der Raumentwicklungs- und Baugesetzgebung1) zu publizieren.
+1) GS VII B/1
 
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 7
 
@@ -353,7 +349,7 @@ Der Regierungsrat erlässt die erforderlichen Bestimmungen namentlich
 von Investitionshilfen, über die Sicherung der Strukturverbesserungen sowie
 über das Verfahren zur Durchführung von vertraglichen Landumlegungen
 nach Artikel 101 LwG.
-Art. 30 *
+Art. 30*
 Kommission für Strukturverbesserungen und Betriebshilfe
 1 Für die Projektgenehmigung und die Zusicherung von Investitionshilfen,
 die Genehmigung von Neuzuteilungen, die Bewilligung von Ausnahmen vom
@@ -385,6 +381,7 @@ Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungs
 Art. 33 *
 Beratung
 1
+
 Das zuständige Departement sorgt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung:
 a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen
 und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft;
@@ -413,7 +410,7 @@ Zusammenhang mit Strukturverbesserungen nach den Artikeln 24 ff. Gebühren verla
 
 GS IX D/7/1
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 9
 
@@ -424,14 +421,16 @@ Kant. Landwirtschaftsgesetz
 2 Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen
 
 festgelegt.
-Art. 37 *
+Art. 37*
 Rechtsschutz
-1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Abwei-
-
-chung nach dem Verwaltungsrechtspflegegesetz1).
+1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Absätze
+nach dem Verwaltungsrechtspflegegesetz 1).
 2
 Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
-Art. 38 *
+3 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in
+koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz 2).
+
+Art. 38*
 Strafbestimmungen
 1 Mit Haft oder Busse wird bestraft, wer vorsätzlich
 
@@ -456,11 +455,8 @@ b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März
 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft;
 c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen;
 d. das Gesetz von 1865 über den Wildheuet;
-e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom
-Wildheuet;
-f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung;
-g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 1) GS III G/1
+2) GS VII B/1/1
 
 10
 
@@ -468,6 +464,10 @@ Kant. Landwirtschaftsgesetz
 
 IX D/1/1
 
+e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom
+Wildheuet;
+f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung;
+g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 Art. 40
 Übergangsbestimmung
 Solange die landwirtschaftliche Grundausbildung und Weiterbildung im
@@ -498,17 +498,28 @@ Art. 2, 3 Sachüberschrift, 4 Abs. 3 (n), 5 Abs. 2, (6 Abs. 3 [n]), 10 Abs.1,
 (RVO)
 LG 6. Mai 2007
 (SBE 10. Bd. Heft 5 S. 326)
-Art. 6, 24, 25, 25a (n), 26 Abs. 2 Bst. a, 27 Abs. 1 in Kraft ab 1. Januar
-2008 (NFA)
-LG 4. Mai 2008
-(SBE 10. Bd. Heft 7 S. 521)
-Art. 37 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
-Ziff. III
-
+Art. 6, 24, (25), 25a (n), 26 Abs. 2 Bst. a, (27 Abs. 1) in Kraft ab 1. Januar 2008 (NFA)
 1)
 
 B des RR vom 12. September 2000
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 11
+
+IX D/1/1
+LG 4. Mai 2008
+
+LG 2. Mai 2010
+LG 2. Mai 2010
+
+12
+
+Kant. Landwirtschaftsgesetz
+(SBE 10. Bd. Heft 7 S. 521)
+(Art. 37) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Ziff. III
+(SBE 11. Bd. Heft 5 S. 341)
+Art. 25 in Kraft ab 1. Januar 2011
+(SBE 11. Bd. Heft 5. S. 382)
+Art. 27 Abs. 1, 37 Abs. 1 und 3 (n) in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
