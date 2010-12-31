@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131194/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "pdf"
 ---
@@ -25,24 +25,20 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
-Art. 1
-1
 
 Dispositions générales
+
+Art. 1
 Buts
-
-La présente loi a pour buts :
- de fixer les principes de la politique et de la gestion du personnel de l'Etat de Vaud (ci-après : Etat);
- de déterminer les droits et les obligations du personnel de l'Etat;
- de créer les conditions nécessaires afin de disposer d'un personnel compétent, motivé et efficace pour
-l'accomplissement des tâches de l'Etat, dans une optique de qualité des services à la population.
-
-Art. 2
-
-Champ d'application
-
 1
-
+La présente loi a pour buts :
+a. de fixer les principes de la politique et de la gestion du personnel de l'Etat de Vaud (ci-après : Etat);
+b. de déterminer les droits et les obligations du personnel de l'Etat;
+c. de créer les conditions nécessaires afin de disposer d'un personnel compétent, motivé et efficace pour
+l'accomplissement des tâches de l'Etat, dans une optique de qualité des services à la population.
+Art. 2
+Champ d'application
+1
 La présente loi s'applique à toute personne qui exerce une activité régulière, dans une fonction non éligible, pour laquelle
 elle perçoit de l'Etat un salaire.
 2
@@ -54,30 +50,24 @@ indemnités ou émoluments, qui exercent une activité régulière à titre prin
 Sont réservées les dispositions particulières des lois spéciales ainsi que des conventions collectives.
 
 Art. 3
-1
-
 Terminologie
-
+1
 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
 Chapitre II
-Art. 4
-1
-
-Organes et autorités compétents
-
-Sous réserve des compétences du Grand Conseil, sont chargés de l'application de la présente loi :
-
-
-
-
-
-
-
-Art. 5
-1
 
 Application de la loi
+
+Art. 4
+Organes et autorités compétents
+1
+Sous réserve des compétences du Grand Conseil, sont chargés de l'application de la présente loi :
+a.
+b.
+c.
+d.
+e.
+f.
 
 le Conseil d'Etat et, pour les fonctions judiciaires le Tribunal cantonal et le Tribunal administratif ;
 le Service du personnel ;
@@ -85,11 +75,13 @@ la Commission paritaire ;
 les Commissions du personnel ;
 le Tribunal de prud'hommes de l'Administration cantonale ;
 l'Organe de conciliation et d'arbitrage.
+
+Art. 5
+
 Conseil d'Etat
 a) Politique du personnel
-
+1
 Le Conseil d'Etat définit la politique du personnel.
-
 2
 
 Celle-ci a notamment pour but de créer des conditions de travail adéquates pour favoriser l'engagement de collaborateurs
@@ -98,31 +90,25 @@ mobilité professionnelle dans l'optique d'assurer des prestations efficaces et 
 3
 
 Le Conseil d'Etat prend les mesures nécessaires à la protection de la santé et de la personnalité des collaborateurs, en
-A
-particulier par des dispositions de lutte contre le harcèlement et le mobbing. Il définit les mesures propres à garantir
+particulier par des dispositions de lutte contre le harcèlement Aet le mobbing. Il définit les mesures propres à garantir
 l'égalité de traitement et l'égalité des chances entre femmes et hommes.
-
-172.31
-Art. 6
-
-L. personnel de l'Etat
-
 b) Compétence résiduelle
-
+Art. 6
 1
-
 En plus de celles qui lui sont expressément attribuées par la présente loi, le Conseil d'Etat exerce toutes les compétences
 qui ne relèvent pas formellement d'une autre autorité.
 2
 
 Sur des objets particuliers, il peut déléguer sa compétence aux chefs de département, aux chefs de service ou au Service
 du personnel.
+
+172.31
+
+L. personnel de l'Etat
+
 Art. 7
-
 Tribunal cantonal et Tribunal administratif
-
 1
-
 Lorsque le Conseil d'Etat use de son pouvoir normatif, il consulte préalablement, pour les fonctions judiciaires, le
 Tribunal cantonal et le Tribunal administratif.
 2
@@ -131,34 +117,30 @@ En matière de gestion du personnel, les compétences du Conseil d'Etat, des che
 sont exercées, pour les fonctions judiciaires, par le Tribunal cantonal et le Tribunal administratif. Ceux-ci peuvent les
 déléguer dans le cadre de leurs dispositions d'organisation.
 Art. 8
-1
-
-2
-
 Service du personnel
-
+1
 En sa qualité de service général, le Service du personnel (ci-après : SPEV) :
- édicte les instructions techniques nécessaires à l'application de la présente loi et de ses règlements et s'assure de
+a. édicte les instructions techniques nécessaires à l'application de la présente loi et de ses règlements et s'assure de
 l'application des normes, notamment aux plans de l'équité et de l'égalité de traitement. Il peut intervenir
 directement auprès du Conseil d'Etat, des départements et des services;
- met en oeuvre la politique des ressources humaines, notamment sous l'angle de la formation des apprentis, du
+b. met en oeuvre la politique des ressources humaines, notamment sous l'angle de la formation des apprentis, du
 recrutement, de la mobilité professionnelle, de l'organisation des postes, de la politique salariale, de l'évaluation
 des fonctions, de la gestion de la relève et du développement;
- recueille toutes les données relatives au personnel notamment afin de permettre aux départements et aux
+c. recueille toutes les données relatives au personnel notamment afin de permettre aux départements et aux
 services de mettre en oeuvre et de respecter la politique fixée par le Conseil d'Etat. Il fournit les outils de
 gestion prévisionnelle du personnel. Il s'assure que toutes les personnes appelées à diriger du personnel sont au
 bénéfice d'une formation adéquate;
- observe les conditions de travail et aide les collaborateurs qui rencontrent des difficultés professionnelles
+d. observe les conditions de travail et aide les collaborateurs qui rencontrent des difficultés professionnelles
 momentanées par la mise à disposition d'une structure d'encadrement.
+2
+
 Le SPEV peut s'appuyer sur des répondants au niveau des départements ou des services
 
 Art. 9
 
 Commission paritaire
 a) Composition
-
 1
-
 La Commission paritaire (ci-après : COPAR) comprend treize membres, dont douze sont nommés dès le début et pour la
 durée de la législature par le Conseil d'Etat après son renouvellement. Les membres peuvent être reconduits.
 2
@@ -168,26 +150,19 @@ suppléants ; les associations du personnel reconnues désignent six membres et 
 élisent un président hors de leur sein.
 3
 
-A
-
-Les modalités de fonctionnement, ainsi que la procédure devant la COPAR, sont précisées par voie de règlement .
-
-Art. 10
-1
+Les modalités de fonctionnement, ainsi que la procédure devant la COPAR, sont précisées par voie de règlement A.
 
 b) Compétences
-
+Art. 10
+1
 La COPAR :
- rend une décision sur recours lorsque la présente loi lui attribue cette compétence;
- se prononce sur tout objet que le Conseil d'Etat ou les associations du personnel lui soumettent pour avis.
-
+a. rend une décision sur recours lorsque la présente loi lui attribue cette compétence;
+b. se prononce sur tout objet que le Conseil d'Etat ou les associations du personnel lui soumettent pour avis.
 Art. 11
 
 Commissions du personnel
 a) Principe
-
 1
-
 Dans chaque département, grand service ou entité administrative, les collaborateurs peuvent constituer une commission du
 personnel.
 2
@@ -196,34 +171,21 @@ Les commissions du personnel fonctionnent indépendamment des organisations poli
 ainsi que de la hiérarchie.
 3
 
-A
-
-Un règlement définit le mode de désignation des membres des commissions du personnel, leur composition et leur
+Un règlement Adéfinit le mode de désignation des membres des commissions du personnel, leur composition et leur
 fonctionnement. Il précise les moyens matériels dont elles disposent et les décharges qui sont accordées à leurs membres.
-
-172.31
-
-Engagement, statut, rapports de service personnel de l'Etat
-
+b) Compétences
 Art. 12
 1
-
-b) Compétences
-
 La commission du personnel a notamment pour tâches de :
- se prononcer spontanément ou sur demande sur tout objet qui concerne le personnel ou la marche du
+a. se prononcer spontanément ou sur demande sur tout objet qui concerne le personnel ou la marche du
 département, du grand service ou de l'entité administrative;
- assister le collaborateur auprès de l'autorité compétente;
- soumettre à l'autorité compétente des propositions d'amélioration des conditions de travail.
-
+b. assister le collaborateur auprès de l'autorité compétente;
+c. soumettre à l'autorité compétente des propositions d'amélioration des conditions de travail.
 Art. 13
-
 Les associations du personnel
-
 1
-
-Le Conseil d'Etat reconnaît les syndicats et les associations faîtières du personnel (ci-après : associations du personnel) qui
-représentent les collaborateurs de l'Etat.
+Le Conseil d'Etat reconnaît les syndicats et les associations faîtières du personnel (ci-après : associations du personnel)
+qui représentent les collaborateurs de l'Etat.
 2
 
 Il négocie avec ces représentants sur les projets de modification de la présente loi et ses règlements d'application, sauf
@@ -232,33 +194,28 @@ dispositions différentes.
 
 Il leur octroie des moyens, notamment sous forme de décharges, qu'il détermine après discussion avec elles.
 
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
+
 Art. 14
 
 Tribunal de prud'hommes de l'Administration cantonale
 a) Compétences
-
 1
-
 Sauf dispositions contraires de la présente loi ou des lois spéciales, le Tribunal de prud'hommes de l'Administration
-A
-cantonale (ci-après : le Tribunal ) connaît, à l'exclusion de toute autre juridiction, de toute contestation relative à
-B
-l'application de la présente loi, ainsi que de la loi fédérale sur l'égalité entre femmes et hommes (Leg ).
+cantonale (ci-après : le Tribunal A) connaît, à l'exclusion de toute autre juridiction, de toute contestation relative à
+l'application de la présente loi, ainsi que de la loi fédérale sur l'égalité entre femmes et hommes (Leg B).
+b) Composition et organisation 2
 Art. 15
 1
-
-b) Composition et organisation
-
-2
-
 Le Tribunal a son siège à Lausanne.
-
 2
 
 Il est formé :
- d'un président et d'un ou de plusieurs vice-présidents;
- d'assesseurs, qui ne peuvent être membres de la COPAR;
- du greffier, des greffiers-substituts et des collaborateurs du greffe.
+a. d'un président et d'un ou de plusieurs vice-présidents;
+b. d'assesseurs, qui ne peuvent être membres de la COPAR;
+c. du greffier, des greffiers-substituts et des collaborateurs du greffe.
 
 3
 
@@ -284,27 +241,25 @@ procédure de nomination.
 Pour chaque cause, le Tribunal est constitué par le président ou un vice-président, ainsi que par deux ou quatre assesseurs,
 dont un ou deux représentent le Conseil d'Etat et un ou deux les associations du personnel.
 8
-9
 
 Le vice-président remplace le président dans l'instruction et le jugement des causes.
+
+9
+
 Les magistrats et les collaborateurs du greffe sont rémunérés par indemnités, selon décision du Conseil d'Etat.
 
 10
-11
 
 La loi d'organisation judiciaire est applicable.
-B
 
-Un règlement précise les modalités de fonctionnement et d'organisation.
+11
 
+Un règlement Bprécise les modalités de fonctionnement et d'organisation.
+
+c) Procédure 4
 Art. 16
-
-c) Procédure
-
 1
-
-Les dispositions de procédure fixées au titre II, chapitre II de la loi du 17 mai 1999 sur la juridiction du travail s'appliquent
-par analogie.
+La procédure est régie par les articles 103 et suivants du code de droit privé judiciaire vaudois A.
 2
 
 Le for de l'action est à Lausanne.
@@ -316,30 +271,27 @@ résiliation du contrat (art. 58 à 61) et par soixante jours dans les autres ca
 devenue exigible ou dès la communication de la décision contestée.
 4
 
-B
+La loi fédérale sur l'égalité entre femmes et hommes Best réservée.
 
-La loi fédérale sur l'égalité entre femmes et hommes est réservée.
-
-172.31
 5
-
-L. personnel de l'Etat
 
 Il n'y a pas de féries annuelles dans les contestations prévues à l'article 14.
 
 6
 
-La procédure est gratuite lorsque la valeur litigieuse est inférieure à Fr. 30'000.-. L'article 42 de la loi sur la juridiction du
-travail est réservé.
+La procédure est gratuite lorsque la valeur litigieuse est inférieure à Fr. 30'000.–. L'article 108 du Code de procédure
+civile suisse (CPC) Cest applicable.
 7
 
-Lorsque la valeur litigieuse excède Fr. 30'000.--, les parties avancent les frais effectifs et la moitié des émoluments
-ordinaires.
+Lorsque la valeur litigieuse excède Fr. 30'000.–, les parties avancent la totalité des frais d'administration des preuves et de
+traduction et la moitié des émoluments forfaitaires.
 8
-9
 
 La partie téméraire peut être astreinte au paiement intégral des émoluments ordinaires.
-La valeur litigieuse se détermine conformément à l'article 116 OJV.
+
+9
+
+La valeur litigieuse se détermine conformément aux articles 91 à 94 du CPC.
 
 10
 
@@ -354,47 +306,42 @@ SECTION I
 ENGAGEMENTS
 
 Art. 17
-
 Accès aux fonctions publiques
-
 1
+Le Conseil d'Etat détermine les conditions d'accès aux fonctions publiques et les modalités d'engagement.
 2
+
+Il veille à ce que chaque poste soit décrit par un cahier des charges.
+
 3
 
-Le Conseil d'Etat détermine les conditions d'accès aux fonctions publiques et les modalités d'engagement.
-Il veille à ce que chaque poste soit décrit par un cahier des charges.
 Il peut soumettre certaines fonctions à une promesse solennelle.
 
 Art. 18
-
 Autorités d'engagement
-
 1
-
 Le Conseil d'Etat engage les chefs de service, ainsi que les personnes appelées à occuper des fonctions dirigeantes ou
 exposées dont il arrête la liste.
+
+172.31
 2
+
+L. personnel de l'Etat
 
 Les services sont compétents pour les autres fonctions. Un règlement fixe le détail.
 
 Art. 19
-1
-
 Forme d'engagement
-
+1
 Sauf dispositions contraires, les rapports de travail entre les collaborateurs et l'Etat sont régis par le droit public.
-
 2
 
 L'engagement et la désignation ont lieu sous la forme d'un contrat écrit conclu pour une durée indéterminée. Dans des cas
 exceptionnels, lorsque l'activité est limitée dans le temps ou que l'organisation du travail l'exige, le contrat peut être conclu
 pour une durée déterminée.
 Art. 20
-
 Temps d'essai
-
 1
-
 Le collaborateur est soumis à un temps d'essai de trois mois. Exceptionnellement, notamment en cas de doute sur les
 aptitudes ou le comportement du collaborateur, l'autorité d'engagement peut décider de prolonger au maximum de trois
 mois le temps d'essai.
@@ -403,40 +350,33 @@ mois le temps d'essai.
 Un entretien d'appréciation a lieu au cours de cette période.
 
 SECTION II
-Art. 21
 
 TRANSFERTS
+
+Art. 21
+
 Transferts
 a) Principes
-
 1
-
 L'autorité d'engagement peut charger le collaborateur d'autres tâches répondant à ses aptitudes ou convenir avec lui d'un
 transfert ou le transférer :
- par entente réciproque, notamment lorsque le collaborateur le demande ou que le transfert s'inscrit dans un plan
+a. par entente réciproque, notamment lorsque le collaborateur le demande ou que le transfert s'inscrit dans un plan
 de relève;
- lorsqu'une réorganisation entraîne une modification profonde du cahier des charges ou une suppression du
+b. lorsqu'une réorganisation entraîne une modification profonde du cahier des charges ou une suppression du
 poste (art. 62);
- lorsque l'organisation du travail et les besoins du service l'exigent.
+c. lorsque l'organisation du travail et les besoins du service l'exigent.
 2
 
 En principe, les transferts dans le cadre de l'application des lettres b et c n'entraînent pas de diminution de salaire.
 
-Art. 22
-
 b) Procédures
-
+Art. 22
 1
-
 En cas de transfert au sens de l'article 21, lettre a, un nouveau contrat est conclu. En règle générale, le collaborateur n'est
 pas soumis à un nouveau temps d'essai.
 2
 
 Le transfert au sens de l'article 21, lettres b et c fait l'objet d'une décision.
-
-172.31
-
-Engagement, statut, rapports de service personnel de l'Etat
 
 Chapitre IV
 
@@ -447,33 +387,26 @@ SECTION I
 SALAIRE ET PRIMES
 
 Art. 23
-1
-
 Rémunération
-
-Les collaborateurs ont droit à une rémunération sous la forme :
- d'un salaire correspondant à la fonction qu'ils occupent en proportion de leur taux d'activité;
- d'une indemnité ou d'un émolument.
-
-Art. 24
 1
+Les collaborateurs ont droit à une rémunération sous la forme :
+a. d'un salaire correspondant à la fonction qu'ils occupent en proportion de leur taux d'activité;
+b. d'une indemnité ou d'un émolument.
+Art. 24
+Echelle des salaires et fonctions
+1
+Le Conseil d'Etat arrête l'échelle des salaires. Il fixe le nombre de classes et leur amplitude.
 2
+
+Il détermine les modalités de progression du salaire (augmentation annuelle) à l'intérieur de chaque classe A.
+
 3
 
-Echelle des salaires et fonctions
-
-Le Conseil d'Etat arrête l'échelle des salaires. Il fixe le nombre de classes et leur amplitude.
-A
-
-Il détermine les modalités de progression du salaire (augmentation annuelle) à l'intérieur de chaque classe .
 Le Conseil d'Etat définit les fonctions et les évalue.
 
 Art. 25
-
 Adaptation de l'échelle
-
 1
-
 Le Conseil d'Etat adapte l'échelle des salaires au coût de la vie le 1er janvier de chaque année sur la base de l'indice des
 prix à la consommation du mois d'octobre de l'année écoulée.
 2
@@ -489,14 +422,15 @@ associations du personnel.
 4
 
 Lorsque le marché du travail l'exige, le Conseil d'Etat peut décider, pour certaines catégories de fonction et à titre
-A
-temporaire, d'augmenter le montant maximum d'une classe. Un règlement précise les modalités .
+temporaire, d'augmenter le montant maximum d'une classe. Un règlement précise les modalités A.
 Art. 26
-1
-
 Salaire initial et augmentation annuelle
-
+1
 Le Conseil d'Etat détermine les critères qui président à la fixation du salaire initial.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
 
 2
 
@@ -506,74 +440,54 @@ jusqu'au maximum de la classe de la fonction qu'il occupe.
 
 En cas de prestations particulièrement élevées, l'autorité d'engagement peut octroyer des augmentations de salaire plus
 importantes. Elle peut également décider d'octroyer au collaborateur un salaire supérieur au maximum de la classe de la
-A
-fonction occupée. Un règlement précise les modalités .
+fonction occupée. Un règlement précise les modalités A.
 4
 
 Si les prestations du collaborateur sont insuffisantes, elle peut bloquer le salaire, au maximum deux fois consécutivement,
 sous réserve des cas de transfert ou de résiliation.
-Art. 27
-Art. 28
-1
-
-2
+Art. 27 1
 
 …
+
+Art. 28
 Prestations en nature et indemnités
-
+1
 Le Conseil d'Etat définit les prestations en nature et fixe leur valeur, ainsi que les différentes indemnités.
-
 Art. 29
-1
-
-1
-
 Fonctions rétribuées par indemnités ou émoluments
-
+1
 Le Conseil d'Etat détermine les fonctions ou les tâches qui donnent lieu à rétribution par indemnités ou émoluments.
+2
+
 Il arrête leur montant ou les critères qui président à leur fixation.
 
 Art. 30
-
 Compensation et cession
-
 1
-
 Le salaire peut être compensé avec toutes les sommes dues par le collaborateur à l'Etat. Celui-ci retient sur le salaire les
 contributions dues au titre des assurances sociales. Le Code des obligations est applicable pour le surplus.
 2
 
 Le salaire ne peut faire l'objet d'une cession que dans la mesure où il est saisissable en vertu de la loi fédérale sur la
-A
-poursuite pour dettes et faillites .
+poursuite pour dettes et faillites A.
 
-172.31
 SECTION II
-Art. 31
-
-L. personnel de l'Etat
 
 PROTECTION SOCIALE, VACANCES ET CONGÉ
+
+Art. 31
 Assurances sociales
-
 1
-
 Les assurances du personnel contre les risques de la vieillesse, du décès, de l'invalidité, de la maladie et de l'accident sont
 régies par les lois et règlements spéciaux en la matière.
 Art. 32
-1
-
-Les collaborateurs ont droit à des allocations familiales, dont les montants et les modalités sont fixés par le Conseil d'Etat.
-
-Art. 33
-1
-
 Allocations familiales
-
+1
+Les collaborateurs ont droit à des allocations familiales, dont les montants et les modalités sont fixés par le Conseil d'Etat.
+Art. 33
 Paiement du salaire en cas d'incapacité de travail et de service militaire
-
+1
 Le Conseil d'Etat arrête le droit au paiement du salaire en cas d'incapacité de travail et de service militaire ou civil.
-
 2
 
 Il peut conclure une assurance perte de gain collective, dont tout ou partie des primes peut être mis à la charge du
@@ -587,45 +501,46 @@ Le Conseil d'Etat peut réduire ou supprimer les prestations lorsque l'incapacit
 Il prend les mesures nécessaires pour éviter tout cumul abusif entre les prestations versées par l'employeur et celles
 versées par un tiers. L'Etat est subrogé dans les droits du collaborateur ou de ses ayants droit vis-à-vis du tiers responsable.
 Art. 34
-
 Vacances
-
 1
-
 Le Conseil d'Etat fixe le nombre de semaines de vacances des collaborateurs. Il peut prévoir un nombre de semaines
 progressif selon l'âge.
 Art. 35
+Congés divers
 1
-
+Le service accorde aux collaborateurs :
+a. un congé de maternité de quatre mois;
+b. un congé d'allaitement d'un mois qui suit le congé de maternité;
+c. un congé de paternité de cinq jours ouvrables;
+d. un congé pour enfant malade de cinq jours par an;
+e. un congé d'adoption de deux mois;
+f. un congé parental d'une année au maximum.
 2
+
+Les congés sous lettres a à e sont rétribués et comptent comme temps de service.
+
 3
+
+Le Conseil d'Etat fixe les modalités d'octroi des congés; il peut les assortir de conditions ou de charges.
+
 4
+
+Les services sont compétents pour accorder un congé de courte durée, notamment pour certaines circonstances familiales.
+
 5
 
-Congés divers
+Le Conseil d'Etat peut instaurer des congés prolongés. Un règlement Adétermine les conditions et les modalités d'octroi.
 
-Le service accorde aux collaborateurs :
- un congé de maternité de quatre mois;
- un congé d'allaitement d'un mois qui suit le congé de maternité;
- un congé de paternité de cinq jours ouvrables;
- un congé pour enfant malade de cinq jours par an;
- un congé d'adoption de deux mois;
- un congé parental d'une année au maximum.
-Les congés sous lettres a à e sont rétribués et comptent comme temps de service.
-Le Conseil d'Etat fixe les modalités d'octroi des congés; il peut les assortir de conditions ou de charges.
-Les services sont compétents pour accorder un congé de courte durée, notamment pour certaines circonstances familiales.
-A
-
-Le Conseil d'Etat peut instaurer des congés prolongés. Un règlement détermine les conditions et les modalités d'octroi.
-
+172.31
 SECTION III
-Art. 36
+
+L. personnel de l'Etat
 
 ENTRETIEN D'APPRÉCIATION ET FORMATION
+
+Art. 36
 Entretien d'appréciation
-
 1
-
 En principe une fois dans l'année, le travail du collaborateur fait l'objet d'un entretien d'appréciation. L'entretien a pour but
 de procéder à une évaluation de la qualité du travail du collaborateur. Il peut déboucher sur un complément de formation.
 Les constatations sont consignées par écrit.
@@ -639,29 +554,21 @@ En cas de désaccord sur le constat ou la procédure, le collaborateur évalué 
 l'évaluation. Si le désaccord persiste, il peut saisir le Tribunal, dont l'examen est limité à la légalité et à l'arbitraire s'agissant
 de l'appréciation.
 Art. 37
-1
-
 Formation générale
-
+1
 L'Etat et les collaborateurs partagent la responsabilité du maintien d'une formation suffisante.
-
-Engagement, statut, rapports de service personnel de l'Etat
-
-Art. 37a
-
-172.31
-
-3
-
+Art. 37a 3
 1
 
 L'Etat confie à la "Fondation pour un Centre d'éducation permanente (CEP)" la conception, le développement et la mise
 en œuvre de la formation continue destinée aux collaborateurs et aux apprentis de l'Administration cantonale ainsi qu'aux
 membres des autorités cantonales.
 2
-3
 
 La collaboration entre l'Etat et le CEP fait l'objet d'une convention de subventionnement.
+
+3
+
 Le Conseil d'Etat est compétent pour adopter la convention.
 
 4
@@ -669,17 +576,13 @@ Le Conseil d'Etat est compétent pour adopter la convention.
 La convention mentionne l'autorité qui assure le suivi et le contrôle des subventions et définit notamment le mandat du
 CEP, les modalités de facturation des cours et les conditions d'engagement du personnel du CEP. Elle est conclue pour une
 durée minimale de deux ans, mais au maximum pour cinq ans.
-Art. 37b
+Art. 37b 3
 1
 
 L'organe suprême du CEP est composé majoritairement de représentants de l'Etat.
 
-Art. 37c
+Art. 37c 3
 1
-
-3
-
-3
 
 L'Etat de Vaud accorde au CEP une subvention pour l'accomplissement de son mandat.
 
@@ -691,10 +594,8 @@ fonctionnement de la fondation qui en découlent.
 
 La subvention est intégrée au budget du Service du personnel qui en assure l'administration.
 
-Art. 37d
+Art. 37d 3
 1
-
-3
 
 La subvention consiste en une prestation pécuniaire annuelle.
 
@@ -706,10 +607,7 @@ personnel.
 
 Lorsque au terme de l'exercice comptable, le montant de la subvention dépasse le montant des dépenses effectives
 occasionnées pour la mise en oeuvre des formations, le CEP rembourse l'excédent à l'Etat.
-Art. 37e
-
-3
-
+Art. 37e 3
 1
 
 Le CEP établit chaque année un rapport de gestion portant notamment sur l'activité de la fondation et sur l'utilisation de la
@@ -719,65 +617,53 @@ subvention. Il le remet au Conseil d'Etat avec le compte de résultats, le bilan
 Le CEP est en outre tenu de fournir à l'autorité chargée du suivi et du contrôle de la subvention tout renseignement
 nécessaire à l'exécution de ses tâches.
 Art. 38
-
 Formation imposée
-
 1
-
 L'autorité d'engagement peut imposer une formation qu'elle juge nécessaire au maintien du niveau des prestations du
 collaborateur. Le Conseil d'Etat détermine dans quelle mesure elle met à disposition le temps et les moyens nécessaires.
 Art. 39
-
 Congé de formation
-
 1
-
 Chaque année, le collaborateur a droit à un congé de formation de trois jours, sur le temps de travail, aux fins de
 perfectionnement professionnel. Le choix de la formation est agréé par le chef de service ou la personne qu'il aura désignée.
 2
-3
 
 Le Conseil d'Etat peut instaurer d'autres congés formation de durée plus importante, rétribués ou non.
-A
 
-Un règlement définit les modalités et précise l'étendue de ces droits.
+3
+
+Un règlement Adéfinit les modalités et précise l'étendue de ces droits.
+
+Engagement, statut, rapports de service personnel de l'Etat
 
 SECTION IV
-Art. 40
+
+172.31
 
 RESPONSABILITÉS CIVILE ET PÉNALE
+
+Art. 40
 Responsabilité civile
-
 1
-
 La responsabilité des collaborateurs pour le dommage causé aux tiers dans l'exercice de leurs tâches est réglée par la loi
-A
-cantonale sur la responsabilité de l'Etat, des communes et de leurs agents ou par les dispositions du droit fédéral.
+cantonale sur la responsabilité de l'Etat, des communes et de leurs agents Aou par les dispositions du droit fédéral.
 2
 
 Le Conseil d'Etat détermine l'aide financière qu'il apporte aux collaborateurs dont la responsabilité est régie par le droit
 fédéral.
-
-172.31
 Art. 41
-
-L. personnel de l'Etat
-
 Responsabilité pénale
-
 1
-
 Le collaborateur poursuivi pénalement pour un acte commis dans l'exercice de son activité professionnelle en informe
 immédiatement l'autorité d'engagement qui décide dans quelle mesure il y a lieu de l'assister pour sa défense.
 
 SECTION V
-Art. 42
 
 AUTRES DROITS
+
+Art. 42
 Droit d'association
-
 1
-
 Le droit d'association est garanti aux collaborateurs de l'Etat, sous réserve des obligations que la présente loi impose et
 dans les limites du droit fédéral et cantonal.
 2
@@ -785,63 +671,45 @@ dans les limites du droit fédéral et cantonal.
 Dans des cas exceptionnels, notamment en cas de menace sur l'ordre public ou d'autres dangers imminents et graves, le
 Conseil d'Etat peut décider de limiter ce droit.
 Art. 43
-1
-
-Le collaborateur peut en tout temps solliciter de son supérieur un entretien de service.
-
-Art. 44
-1
-
 Entretien de service
-
+1
+Le collaborateur peut en tout temps solliciter de son supérieur un entretien de service.
+Art. 44
 Liberté de domicile
-
+1
 Les collaborateurs de l'Etat sont libres d'élire domicile à l'endroit de leur convenance.
-
 2
 
 L'autorité d'engagement peut imposer au collaborateur un lieu de domicile si les nécessités de l'accomplissement de
 l'activité professionnelle l'exigent.
 Art. 45
+Accès aux dossiers personnels
 1
+Les collaborateurs disposent du droit de consulter leurs dossiers personnels.
 2
 
-Accès aux dossiers personnels
-
-Les collaborateurs disposent du droit de consulter leurs dossiers personnels.
-A
-
-Un règlement définit les modalités de la consultation.
+Un règlement Adéfinit les modalités de la consultation.
 
 Art. 46
-
 Information
-
 1
-
 Les collaborateurs sont informés sur l'activité de l'Etat et plus particulièrement des décisions prises dans le domaine du
 personnel. Dans la mesure du possible, ils reçoivent l'information directement ou par les instances représentatives avant que
 la décision n'entre en force.
 Art. 47
-
 Application du Code des obligations
-
 1
-
-A
-
-Le Code des obligations s'applique à titre de droit cantonal supplétif pour ce qui concerne le certificat de travail et les
+Le Code des obligations As'applique à titre de droit cantonal supplétif pour ce qui concerne le certificat de travail et les
 inventions.
 
 Chapitre V
-Art. 48
-1
 
 Devoirs
+
+Art. 48
 Temps de travail
-
+1
 Le Conseil d'Etat fixe la durée hebdomadaire du travail.
-
 2
 
 Les éventuelles heures supplémentaires, ordonnées par le chef de service ou la personne qu'il aura désignée, sont
@@ -852,29 +720,27 @@ elles peuvent être rétribuées selon un taux fixé par le Conseil d'Etat.
 Les week-end et les jours fériés donnent lieu à une rétribution spéciale, ainsi que les heures de nuit, au surplus
 compensées de manière particulière.
 Art. 49
+Aménagement du temps de travail
 1
+Le Conseil d'Etat peut instaurer des modèles d'aménagement du temps de travail.
 2
+
+Un règlement Adétermine les conditions selon lesquelles un modèle est choisi.
+
 3
 
-Le Conseil d'Etat peut instaurer des modèles d'aménagement du temps de travail.
-A
-
-Un règlement détermine les conditions selon lesquelles un modèle est choisi.
 Une éventuelle contestation est soumise à la COPAR qui tranche définitivement.
 
 Art. 50
-1
-
-Aménagement du temps de travail
-
 Engagements et devoirs du collaborateur
-
+1
 Le collaborateur s'engage à fournir des prestations de qualité. Il accomplit ses tâches dans un souci d'efficacité et de
 conscience professionnelle. Il travaille dans un esprit d'entraide et de collaboration.
 
 172.31
 
-Engagement, statut, rapports de service personnel de l'Etat
+L. personnel de l'Etat
+
 2
 
 Le collaborateur doit agir, en toutes circonstances, de manière professionnelle et conformément aux intérêts de l'Etat et du
@@ -885,12 +751,9 @@ Le collaborateur qui a du personnel sous ses ordres veille à confier les tâche
 cahier des charges, du volume du travail et des compétences de chacun. Il définit clairement ses attentes en termes de
 missions, de tâches et d'objectifs. Il met à disposition les moyens nécessaires et assure un contrôle suffisant de l'activité.
 Art. 51
-1
-
 Activité accessoire et charge publique
-
+1
 Les collaborateurs informent l'autorité d'engagement des activités accessoires qu'ils exercent ou souhaitent exercer.
-
 2
 
 Le Conseil d'Etat peut interdire aux collaborateurs l'exercice d'une activité accessoire incompatible avec leur fonction à
@@ -901,21 +764,23 @@ Le Conseil d'Etat détermine à quelles conditions les collaborateurs peuvent ac
 des activités incompatibles avec l'exercice d'une charge publique. Il fixe la durée du congé octroyé pour l'exercice d'une
 charge publique autorisée.
 Art. 52
+Paix du travail et recours à la grève
 1
+Les collaborateurs et l'Etat respectent la paix du travail.
 2
 
+La grève est licite aux conditions cumulatives suivantes :
+a. elle se rapporte aux relations du travail;
+b. elle concerne un conflit collectif;
+c. l'organe de conciliation a été saisi et a délivré un acte de non-conciliation;
+d. elle est proportionnée au but poursuivi et n'est utilisée qu'en dernier ressort.
+
 3
+
+Les collaborateurs qui s'abstiennent de travailler, dans le respect de l'alinéa 2, ne sont en principe pas rétribués.
+
 4
 
-Paix du travail et recours à la grève
-
-Les collaborateurs et l'Etat respectent la paix du travail.
-La grève est licite aux conditions cumulatives suivantes :
- elle se rapporte aux relations du travail;
- elle concerne un conflit collectif;
- l'organe de conciliation a été saisi et a délivré un acte de non-conciliation;
- elle est proportionnée au but poursuivi et n'est utilisée qu'en dernier ressort.
-Les collaborateurs qui s'abstiennent de travailler, dans le respect de l'alinéa 2, ne sont en principe pas rétribués.
 En cas d'irrespect des conditions fixées à l'alinéa 2, le Conseil d'Etat prend les mesures appropriées.
 
 5
@@ -923,11 +788,8 @@ En cas d'irrespect des conditions fixées à l'alinéa 2, le Conseil d'Etat pren
 Un service minimum est assuré dans les secteurs où un arrêt de travail mettrait en péril les prestations indispensables à la
 population. Le Conseil d'Etat détermine les secteurs d'activité et prévoit les modalités du service minimum.
 Art. 53
-
 Organe de conciliation et d'arbitrage
-
 1
-
 L'organe de conciliation est composé de trois personnes désignées pour quatre ans par le Tribunal cantonal au début de
 chaque législature.
 2
@@ -942,74 +804,59 @@ non-conciliation, de soumettre le différend à l'arbitrage des personnes désig
 définitive et obligatoire pour les parties.
 4
 
-A
-
-Un règlement précise les modalités.
+Un règlement Aprécise les modalités.
 
 Chapitre VI
-Art. 54
-1
-
-Causes
-
-Les rapports de travail prennent fin par :
- le décès;
- la retraite;
- l'invalidité;
- la démission;
- la résiliation du contrat;
- la suppression du poste.
-
-Art. 55
-1
 
 Fin des rapports de travail
 
-Mise à la retraite
-A
-
-Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions , le contrat de travail entre l'Etat et le collaborateur
-prend fin automatiquement.
-
-172.31
-Art. 56
+Art. 54
+Causes
 1
+Les rapports de travail prennent fin par :
+a. le décès;
+b. la retraite;
+c. l'invalidité;
+d. la démission;
+e. la résiliation du contrat;
+f. la suppression du poste.
+Art. 55
+Mise à la retraite
+1
+Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions A, le contrat de travail entre l'Etat et le collaborateur
+prend fin automatiquement.
+Art. 56
+Retraite anticipée
+1
+Le Conseil d'Etat peut instaurer des programmes d'encouragement à la retraite.
 2
 
-L. personnel de l'Etat
-
-Retraite anticipée
-
-Le Conseil d'Etat peut instaurer des programmes d'encouragement à la retraite.
 Un règlement définit les modalités de ces programmes et leur financement.
 
 Art. 57
-
 Invalidité
-
 1
-
 Le contrat de travail prend automatiquement fin dès le jour précédant le droit à une prestation d'invalidité totale et
 définitive.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
+
 2
 
 En cas d'invalidité partielle, l'autorité d'engagement adapte le contrat de travail. Si le collaborateur n'est plus à même
 d'exercer son activité antérieure, un autre poste correspondant à ses capacités lui est proposé. En cas d'impossibilité, le
 contrat est résilié moyennant le préavis prévu à l'article 59, alinéa 1.
 Art. 58
-1
 
 Résiliation
 a) Pendant le temps d'essai
-
-Pendant le temps d'essai, chaque partie peut résilier librement le contrat moyennant un préavis de sept jours.
-
-Art. 59
-
-b) Après le temps d'essai
-
 1
-
+Pendant le temps d'essai, chaque partie peut résilier librement le contrat moyennant un préavis de sept jours.
+b) Après le temps d'essai
+Art. 59
+1
 Sauf accord différent, le collaborateur ou l'autorité d'engagement peut résilier le contrat moyennant un préavis d'un mois
 pour la fin d'un mois la première année et de trois mois pour la fin d'un mois dès la deuxième année.
 2
@@ -1020,24 +867,21 @@ fonction.
 
 Sous réserve des cas d'application des articles 61 et 63, l'autorité d'engagement ne peut résilier le contrat qu'après avoir
 notifié un avertissement par écrit. Un règlement précise la procédure. L'autorité d'engagement motive la résiliation par :
- la violation des devoirs légaux ou contractuels;
- l'inaptitude avérée;
- la disparition durable des conditions d'engagement fixées dans un texte normatif ou dans le contrat de travail.
+a. la violation des devoirs légaux ou contractuels;
+b. l'inaptitude avérée;
+c. la disparition durable des conditions d'engagement fixées dans un texte normatif ou dans le contrat de travail.
 Art. 60
-
 Résiliation abusive et résiliation en temps inopportun
-
 1
-
 La partie qui résilie abusivement, ou dont la résiliation n'est pas fondée sur un des motifs de l'article 59, doit verser à
 l'autre une indemnité.
 2
 
 L'indemnité est calculée selon le nombre d'années de service, savoir :
- de 1 à 5 ans, 3 mois de salaire;
- de 6 à 10 ans, 6 mois de salaire;
- de 11 à 15 ans, 9 mois de salaire;
- dès 16 ans, 12 mois de salaire.
+a. de 1 à 5 ans, 3 mois de salaire;
+b. de 6 à 10 ans, 6 mois de salaire;
+c. de 11 à 15 ans, 9 mois de salaire;
+d. dès 16 ans, 12 mois de salaire.
 
 3
 
@@ -1047,39 +891,25 @@ poste équivalent soit disponible. Dans ce cas, si le collaborateur accepte, l'E
 perte de gain subie.
 4
 
-A
-
-Lorsque la résiliation est abusive, au sens de l'article 336, alinéa 2, lettre a CO , le collaborateur dispose du choix entre
+Lorsque la résiliation est abusive, au sens de l'article 336, alinéa 2, lettre a CO A, le collaborateur dispose du choix entre
 une réintégration à l'Etat à un poste équivalent ou le paiement de l'indemnité.
 5
 
 Les articles 336c et 336d CO s'appliquent à titre de droit cantonal supplétif.
 
 Art. 61
-
 Résiliation immédiate pour de justes motifs
-
 1
-
 L'autorité d'engagement ou le collaborateur peut résilier immédiatement le contrat en tout temps pour de justes motifs.
 Sont notamment considérées comme tels, toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas
 d'exiger de celui qui a donné le congé la continuation des rapports de travail.
 2
 
-A
-
-Les articles 337b et 337c CO s'appliquent à titre de droit cantonal supplétif.
-
-Engagement, statut, rapports de service personnel de l'Etat
+Les articles 337b et 337c CO As'appliquent à titre de droit cantonal supplétif.
 
 Art. 62
-
-172.31
-
 Suppression de poste
-
 1
-
 Lorsqu'un poste est supprimé ou qu'une modification structurelle est intervenue au point que le collaborateur ne peut plus
 remplir son cahier des charges, il est transféré dans la mesure des places disponibles dans une fonction correspondant à sa
 formation et à ses capacités. Si nécessaire, une formation est organisée aux frais de l'Etat.
@@ -1089,11 +919,8 @@ Si les mesures prévues à l'alinéa premier ne sont pas réalisables, le chef d
 préavis de six mois. L'article 60, alinéa 2 est applicable, à moins que le collaborateur ait refusé le transfert à un poste
 convenable, selon la définition de la loi sur le chômage.
 Art. 63
-
 Suppression de plusieurs postes
-
 1
-
 Si un nombre important de postes, dans un même secteur, est appelé à disparaître, le Conseil d'Etat, après négociation
 avec les associations du personnel, met sur pied un plan social.
 2
@@ -1102,39 +929,33 @@ Avant de procéder au licenciement collectif, le Conseil d'Etat donne l'occasion
 d'autres solutions.
 
 Chapitre VII
-Art. 64
 
 Dispositions transitoires et finales
 
+Art. 64
 Transformation de la nomination en contrat de droit administratif
-
 1
-
 Dès l'entrée en vigueur de la présente loi, les personnes nommées en application de la loi du 9 juin 1947 sur le statut
 général des fonctions publiques cantonales, ainsi que celles qui le sont en vertu d'autres dispositions de la législation
 vaudoise, sont engagées par contrat de droit administratif.
+
+172.31
+
+L. personnel de l'Etat
+
 Art. 65
-
 Modifications législatives ultérieures
-
 1
-
 Le Conseil d'Etat soumettra au Grand Conseil, dans un délai d'une année dès l'entrée en vigueur de la présente loi, les
 modifications législatives nécessaires pour adapter les autres dispositions légales relatives au personnel.
 Art. 66
-
 Les procédures statutaires en cours
-
 1
-
 Les procédures statutaires de renvoi pour de justes motifs ou d'avertissement, engagées avant l'entrée en vigueur de la
 présente loi, sont traitées conformément à la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales.
 Art. 67
-
 Nomination des membres de la COPAR, de l'organe de conciliation et d'arbitrage
-
 1
-
 Dès l'entrée en vigueur de la présente loi et des dispositions d'application relatives à la COPAR, le Conseil d'Etat procède
 à la nomination des membres de celle-ci jusqu'à la fin de la période législative en cours.
 2
@@ -1142,49 +963,38 @@ Dès l'entrée en vigueur de la présente loi et des dispositions d'application 
 Dès l'entrée en vigueur de la présente loi, le Tribunal cantonal procède jusqu'à la fin de la législature à la nomination des
 membres de l'organe de conciliation et d'arbitrage.
 Art. 68
-
 Abrogation
-
 1
-
 A l'exception des articles 49, 51, 51bis, 52 et 53, alinéa 1, la loi du 9 juin 1947 sur le statut général des fonctions
 publiques cantonales est abrogée.
 2
 
 Le Conseil d'Etat est habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de
-A
-l'adoption et de l'entrée en vigueur des normes réglementaires portant sur ces objets .
+l'adoption et de l'entrée en vigueur des normes réglementaires portant sur ces objets A.
 3
 
 Par voie d'arrêté, le Conseil d'Etat peut modifier l'article 53, alinéa 1 de la loi du 9 juin 1947 sur le statut général des
 fonctions publiques cantonales pour fixer le montant des augmentations annuelles.
 Art. 69
-1
-
 Politique d'information
-
+1
 Jusqu'à l'entrée en vigueur d'une loi sur l'information, la politique d'information est réglée comme suit.
-
 2
 
 Le principe de la transparence s'applique aux informations dont les collaborateurs ont connaissance dans l'exercice de leur
 activité professionnelle. Sont réservés les intérêts publics et privés prépondérants et tous les secrets protégés par d'autres
 lois.
 3
-4
 
 Le Conseil d'Etat détermine quelles informations sont soumises à autorisation avant leur transmission.
+
+4
+
 Un règlement fixe les modalités et la procédure.
 
-172.31
 Art. 70
-
-L. personnel de l'Etat
-
 Mise en vigueur
-
 1
-
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et, sous réserve de l'alinéa 2, en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 2
