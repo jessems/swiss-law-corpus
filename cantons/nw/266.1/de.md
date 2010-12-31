@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "266.1"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "1976-01-01"
-source: "https://www.lexfind.ch/tolv/66868/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13002"
 format: "pdf"
 ---
@@ -56,34 +56,25 @@ Art. 4
 
 Legitimation
 
-1
-
-Das Enteignungsrecht steht dem Kanton sowie den Gemeinden und den Gemeindeverbänden zu.
-
-2
-
-Der Kanton kann das Enteignungsrecht durch Gesetz oder durch Regierungsratsbeschluss an Dritte erteilen.
+1 Das Enteignungsrecht steht dem Kanton sowie den Gemeinden und den Gemeindeverbänden zu.
+2 Der Kanton kann das Enteignungsrecht durch Gesetz oder durch Regierungsratsbeschluss an Dritte erteilen.
 
 Art. 5
 
 Zulässigkeit und Umfang der Enteignung
 
-1 Die Enteignung ist zulässig für Werke, die im öffentlichen Interesse liegen und einen Zweck verfolgen, der durch
-ein kantonales Gesetz anerkannt wird, sowie für die Inanspruchnahme von Land während der Bauarbeiten; sie kann nur
+1 Die Enteignung ist zulässig für Werke, die im öffentlichen Interesse liegen und einen Zweck verfolgen, der durch ein
+kantonales Gesetz anerkannt wird, sowie für die Inanspruchnahme von Land während der Bauarbeiten; sie kann nur
 geltend gemacht werden, soweit sie zur Erreichung des Zweckes nötig ist.
-2
-
-Die Enteignung ist auch zulässig für die künftige Erweiterung eines Werkes.
+2 Die Enteignung ist auch zulässig für die künftige Erweiterung eines Werkes.
 
 Art. 6
 
 Enteignung öffentlicher Grundstücke
 
-1 Grundstücke, die öffentlichen Zwecken dienen, können enteignet werden, wenn es sich bei Abwägung der
-Interessen rechtfertigt.
-2
-
-Die Enteignung kann vom Ersatz der beeinträchtigten öffentlichen Einrichtungen abhängig gemacht werden.
+1 Grundstücke, die öffentlichen Zwecken dienen, können enteignet werden, wenn es sich bei Abwägung der Interessen
+rechtfertigt.
+2 Die Enteignung kann vom Ersatz der beeinträchtigten öffentlichen Einrichtungen abhängig gemacht werden.
 
 Art. 7
 
@@ -91,28 +82,26 @@ Vorübergehende Enteignung
 
 1 Vorübergehend enteignetes Land darf höchstens während fünf Jahren beansprucht werden; die Frist kann durch
 Vereinbarung oder, beim Vorliegen wichtiger Gründe, durch Verfügung der Enteignungskommission verlängert werden.
-2
-
-Die Rechte des Enteigners erlöschen drei Monate nach Vollendung des Werkes.
+2 Die Rechte des Enteigners erlöschen drei Monate nach Vollendung des Werkes.
 
 Art. 8
 
 Bestandteile und Zugehör
 
-1 Der Enteigner kann verlangen, dass Bestandteile und Zugehör von der Enteignung ausgenommen werden, wenn
-sie dem Enteigneten auch ohne die Hauptsache nützlich sind.
-2 Der Enteignete hat das gleiche Recht, wenn Bestandteile und Zugehör ohne unverhältnismässige Kosten
-abtrennbar und für das Werk des Enteigners entbehrlich sind.
+1 Der Enteigner kann verlangen, dass Bestandteile und Zugehör von der Enteignung ausgenommen werden, wenn sie
+dem Enteigneten auch ohne die Hauptsache nützlich sind.
+2 Der Enteignete hat das gleiche Recht, wenn Bestandteile und Zugehör ohne unverhältnismässige Kosten abtrennbar
+und für das Werk des Enteigners entbehrlich sind.
 
 Art. 9
 
 Ausdehnung der Enteignung
 
-1 Verliert ein Grundstück oder das Recht an einem solchen durch Teil-enteignung, durch vorübergehende
-Enteignung oder durch die Errichtung einer Dienstbarkeit seinen hauptsächlichen Wert oder wird dadurch die bisherige
-Verwendung wesentlich beeinträchtigt, kann der Enteignete die Enteignung des ganzen Grundstückes verlangen.
-2 Der Enteigner hat das gleiche Recht, wenn bei einer Teilenteignung die Entschädigung für die Wertverminderung
-des Restes mehr als die Hälfte seines Wertes beträgt.
+1 Verliert ein Grundstück oder das Recht an einem solchen durch Teilenteignung, durch vorübergehende Enteignung
+oder durch die Errichtung einer Dienstbarkeit seinen hauptsächlichen Wert oder wird dadurch die bisherige Verwendung
+wesentlich beeinträchtigt, kann der Enteignete die Enteignung des ganzen Grundstückes verlangen.
+2 Der Enteigner hat das gleiche Recht, wenn bei einer Teilenteignung die Entschädigung für die Wertverminderung des
+Restes mehr als die Hälfte seines Wertes beträgt.
 3 Wird die Ausdehnung verlangt, setzt die Enteignungskommission die Entschädigung sowohl für den Fall der
 Teilenteignung als auch für die vollständige Enteignung fest.
 4 Die Parteien können binnen 30 Tagen nach Rechtskraft des Entschädigungsurteils auf die Ausdehnung verzichten;
@@ -123,30 +112,24 @@ Art. 10
 
 Verzicht
 
-1 Der Enteigner kann, wenn er sich nicht vorzeitig in den Besitz hat einweisen lassen oder bereits
-Abschlagszahlungen geleistet hat, binnen 30 Tagen seit der Rechtskraft des Entschädigungsurteils auf die Enteignung
-verzichten; er hat dem Enteigneten den hieraus entstehenden Schaden zu ersetzen.
-2 Der Enteigner hat den Verzicht gegenüber der Behörde, die als letzte entschieden hat, durch eingeschriebenen
-Brief schriftlich zu erklären.
-3 Der Präsident dieser Behörde kann die Frist aus wichtigen Gründen um höchstens ein Jahr verlängern; der
-Enteigner hat dem Enteigneten den hieraus entstehenden Schaden zu ersetzen.
-4 Der Enteignete hat Schadenersatzansprüche binnen Jahresfrist seit der Verzichterklärung beziehungsweise seit
-der Bezahlung der Enteignungsentschädigung bei der Enteignungskommission geltend zu machen.
+1 Der Enteigner kann, wenn er sich nicht vorzeitig in den Besitz hat einweisen lassen oder bereits Abschlagszahlungen
+geleistet hat, binnen 30 Tagen seit der Rechtskraft des Entschädigungsurteils auf die Enteignung verzichten; er hat dem
+Enteigneten den hieraus entstehenden Schaden zu ersetzen.
+2 Der Enteigner hat den Verzicht gegenüber der Behörde, die als letzte entschieden hat, durch eingeschriebenen Brief
+schriftlich zu erklären.
+3 Der Präsident dieser Behörde kann die Frist aus wichtigen Gründen um höchstens ein Jahr verlängern; der Enteigner
+hat dem Enteigneten den hieraus entstehenden Schaden zu ersetzen.
+4 Der Enteignete hat Schadenersatzansprüche binnen Jahresfrist seit der Verzichterklärung beziehungsweise seit der
+Bezahlung der Enteignungsentschädigung bei der Enteignungskommission geltend zu machen.
 
 Art. 11
 
 Materielle Enteignung
 
-Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist volle Entschädigung zu leisten.
-
-1
-
+1 Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist volle Entschädigung zu leisten.
 2 Entschädigungsforderungen sind, soweit keine besondere gesetzliche Regelung besteht, durch Klage bei der
 Enteignungskommission geltend zu machen.
-
-Der Anspruch des Grundeigentümers verjährt nach zehn Jahren seit dem Erlass der Eigentumsbeschränkung.
-
-3
+3 Der Anspruch des Grundeigentümers verjährt nach zehn Jahren seit dem Erlass der Eigentumsbeschränkung.
 
 III.
 
@@ -161,23 +144,17 @@ Art. 13
 
 Entschädigung durch Sachleistung
 
-Dem Enteigneten ist, soweit möglich, Realersatz anzubieten, ein Rechtsanspruch auf Realersatz besteht jedoch
-
-1
-
+1 Dem Enteigneten ist, soweit möglich, Realersatz anzubieten, ein Rechtsanspruch auf Realersatz besteht jedoch
 nicht.
-2 Lehnt der Enteignete einen zumutbaren schriftlich angebotenen Realersatz wider Treu und Glauben ab, schuldet
-der Enteigner als Geldentschädigung nur soviel, wie er bei Leistung des Realersatzes aufwenden müsste.
-3
-
-Einer Entschädigung in Form von Sachleistungen müssen die betroffenen Pfandberechtigten zugestimmt haben.
+2 Lehnt der Enteignete einen zumutbaren schriftlich angebotenen Realersatz wider Treu und Glauben ab, schuldet der
+Enteigner als Geldentschädigung nur soviel, wie er bei Leistung des Realersatzes aufwenden müsste.
+3 Einer Entschädigung in Form von Sachleistungen müssen die betroffenen Pfandberechtigten zugestimmt haben.
 
 Art. 14
-1
 
 Bestandteile der Entschädigung
 
-Der Enteigner entschädigt:
+1 Der Enteigner entschädigt:
 
 1.
 
@@ -190,9 +167,7 @@ bei Teilenteignung die Differenz der Verkehrswerte des Besitzstandes vor und nac
 3.
 
 die weiteren Nachteile, die sich als Folge der Enteignung voraussehen lassen.
-2
-
-Für selbstverschuldete Nachteile gibt es keinen Ersatz.
+2 Für selbstverschuldete Nachteile gibt es keinen Ersatz.
 
 Art. 15
 
@@ -202,57 +177,53 @@ Berechnung des Verkehrswertes
 Massgebend ist der Verkehrswert im Zeitpunkt der Einigungsverhandlung.
 
 Art. 16
-1
 
 2. enteignungsbedingte Wertänderungen, Berücksichtigung besonderer Vorteile bei Teilenteignung
 
-Wertänderungen, die wegen der bevorstehenden Enteignung eingetreten sind, fallen ausser Betracht.
-
-2 Bei Teilenteignung vermindert sich die Entschädigung um den Wert der besondern Vorteile, die dem Restbesitz
-aus dem Vorhaben des Enteigners zugute kommen; die geleisteten oder geschuldeten Grundeigentümerbeiträge sind
-bei der Schätzung des Restbesitzes zu berücksichtigen.
+1 Wertänderungen, die wegen der bevorstehenden Enteignung eingetreten sind, fallen ausser Betracht.
+2 Bei Teilenteignung vermindert sich die Entschädigung um den Wert der besondern Vorteile, die dem Restbesitz aus
+dem Vorhaben des Enteigners zugute kommen; die geleisteten oder geschuldeten Grundeigentümerbeiträge sind bei der
+Schätzung des Restbesitzes zu berück-sichtigen.
 
 Art. 17
 
 3. Minderwert wegen Belastungen
 
 Ein Minderwert des Grundstücks wegen Dienstbarkeiten, ausgenommen die Nutzniessung, sowie wegen Miet- und
-Pachtrechten ist zu berücksichtigen.
+Pachtrechten ist zu berück-sichtigen.
 Art. 18
 
 Entschädigung von Berechtigten aus beschränkten dinglichen oder persönlichen Rechten
 1. Dienstbarkeiten und persönliche Rechte
 
-1 Dienstbarkeitsberechtigte, Mieter und Pächter sind für den Verlust oder die vorzeitige Aufhebung ihrer Rechte voll
-zu entschädigen.
+1 Dienstbarkeitsberechtigte, Mieter und Pächter sind für den Verlust oder die vorzeitige Aufhebung ihrer Rechte voll zu
+entschädigen.
 2 Andere persönlich Berechtigte werden entschädigt, wenn ihre Rechte im Grundbuch vorgemerkt sind; was ihnen
 zufällt, wird von der Entschädigung des Eigentümers abgezogen.
 3 Die Rechte des Nutzniessers bestehen an der Entschädigungssumme des Eigentümers weiter; Nachteile, die aus
 dem Wechsel des Nutzniessungsgegenstandes entstehen, sind zu entschädigen.
 
 Art. 19
-1
 
 2. Grundpfand- und Grundlastberechtigte
 
-Den Grundpfand- und Grundlastberechtigten haftet die Entschädigung anstelle der enteigneten Sache.
-
+1 Den Grundpfand- und Grundlastberechtigten haftet die Entschädigung anstelle der enteigneten Sache.
 2 Die Entschädigung für aufgehobene Dienstbarkeiten steht den Grundpfand- und Grundlastberechtigten des
 herrschenden Grundstücks zu.
 
 Art. 20
 
-3. Gefährdung von Grundpfand- und Grundlastrechten
-durch anderweitige Überlastung des Grundstücks
+3. Gefährdung von Grundpfand- und Grundlastrechten durch anderweitige Überlastung des
+Grundstücks
 
 1 Sind Dienstbarkeiten und persönliche Rechte ohne Zustimmung der Gläubiger vorgehender Grundpfandrechte und
 Grundlasten begründet worden und deckt die Entschädigung des Eigentümers die Ansprüche nicht, können die
 Vorranggläubiger verlangen, dass die nachgehenden Rechte nicht berücksichtigt werden.
-2 Sie haben das Begehren spätestens bei der Schätzungsverhandlung zu stellen; die Enteignungskommission
-schätzt den Grundstückwert alsdann mit der angefochtenen Belastung und ohne sie.
-3 Den betreffenden Dienstbarkeitsberechtigten und persönlich Berechtigten kann gleichwohl eine Entschädigung
-nach billigem Ermessen zugesprochen werden, sofern ihre Rechte ohne die Enteignung in absehbarer Zeit nicht
-gefährdet gewesen wären.
+2 Sie haben das Begehren spätestens bei der Schätzungsverhandlung zu stellen; die Enteignungskommission schätzt
+den Grundstückwert alsdann mit der angefochtenen Belastung und ohne sie.
+3 Den betreffenden Dienstbarkeitsberechtigten und persönlich Berechtigten kann gleichwohl eine Entschädigung nach
+billigem Ermessen zugesprochen werden, sofern ihre Rechte ohne die Enteignung in absehbarer Zeit nicht gefährdet
+gewesen wären.
 
 IV.
 
@@ -263,11 +234,12 @@ Art. 21
 Vorbereitende Handlungen
 
 1 Der Zutritt zu fremdem Besitz für Begehungen, Vermessungen, Aussteckungen, Bohrungen und dergleichen bedarf
-der Ermächtigung durch das zuständige Departement, wenn der Eigentümer nicht zustimmt; der Zutritt kann schon vor
+der Ermächtigung durch die zuständige Direktion 5 , wenn der Eigentümer nicht zustimmt; der Zutritt kann schon vor
 Beginn des Enteignungsverfahrens gewährt werden.
-2 Das zuständige Departement benachrichtigt den Eigentümer rechtzeitig; es teilt ihm zugleich mit, dass seine
+2 Die zuständige Direktion 5 benachrichtigt den Eigentümer rechtzeitig; es teilt ihm zugleich mit, dass seine
+
 Schadenersatzansprüche verjähren, wenn er sie nicht binnen einem Jahr, seitdem er den Schaden kennt, spätestens
-jedoch fünf Jahre nach der Schädigung beim zuständigen Departement geltend macht.
+jedoch fünf Jahre nach der Schädigung bei der zuständigen Direktion 5 geltend macht.
 3 Über streitige Schadenersatzansprüche urteilt der Präsident der Enteignungskommission; sein Entscheid ist beim
 Verwaltungsgericht anfechtbar.
 
@@ -276,14 +248,14 @@ Art. 22
 Einleitung des Verfahrens
 1. Gesuch um Erlass des Enteignungsbeschlusses
 
-1 Das Gesuch um Erlass des Enteignungsbeschlusses ist vom Enteigner beim zuständigen Departement zuhanden
-des Regierungsrates einzureichen; vertritt das zuständige Departement den Enteigner, stellt es selber das Begehren
-beim Regierungsrat.
-2
+1 Das Gesuch um Erlass des Enteignungsbeschlusses ist vom Enteigner bei der zuständigen Direktion 5 zuhanden
+
+des Regierungsrates einzureichen; vertritt die zuständige Direktion 5 den Enteigner, stellt es selber das Begehren beim
+Regierungsrat.
+2 Dem Gesuch sind beizulegen:
 
 1.
 
-Dem Gesuch sind beizulegen:
 der Enteignungsplan;
 
 2.
@@ -306,30 +278,29 @@ Art. 23
 
 1 Der Enteigner hat bis spätestens zum Beginn der Planauflage das Werk so darzustellen, dass für die Betroffenen
 ersichtlich wird, ob und wie sie beeinträchtigt werden.
-2
-
-Das zuständige Departement entscheidet über die nötigen Vorkehren (Aussteckungen, Modelle, Profile usw.).
+2 Die zuständige Direktion 5 entscheidet über die nötigen Vorkehren (Aussteckungen, Modelle, Profile usw.).
 
 Art. 24
 
 Planauflage
 1. Auflage und Publikation
 
-1 Das zuständige Departement legt das Gesuch und die Beilagen, sobald sie vollständig und in Ordnung sind,
-während mindestens 30 Tagen öffentlich auf und unterrichtet die Abtretungspflichtigen hierüber mit öffentlicher und mit
+1 Die zuständige Direktion 5 legt das Gesuch und die Beilagen, sobald sie vollständig und in Ordnung sind, während
+
+mindestens 30 Tagen öffentlich auf und unterrichtet die Abtretungspflichtigen hierüber mit öffentlicher und mit
 persönlicher Anzeige.
 2 Die in der Enteignungstabelle aufgeführten Personen erhalten zudem die gemäss Art. 22 Abs. 2 Ziff. 3 erstellten
 Auszüge.
-3 Das zuständige Departement macht die Abtretungspflichtigen auf ihre Obliegenheiten und Rechte im
-Planauflageverfahren sowie auf den Enteignungsbann aufmerksam.
+3 Die zuständige Direktion 5 macht die Abtretungspflichtigen auf ihre Obliegenheiten und Rechte im
 
+Planauflageverfahren sowie auf den Enteignungsbann aufmerksam.
 Art. 25
 
 2. Obliegenheiten der Abtretungspflichtigen
 
-1 Die Abtretungspflichtigen haben binnen der Auflagefrist beim zuständigen Departement zuhanden des
-Regierungsrates einzureichen:
+1 Die Abtretungspflichtigen haben binnen der Auflagefrist bei der zuständigen Direktion 5 zuhanden des
 
+Regierungsrates einzureichen:
 1.
 
 Einsprachen gegen die Enteignung und ihren Umfang;
@@ -345,9 +316,7 @@ Begehren aus Rechten, die in der Enteignungstabelle fehlen;
 4.
 
 Begehren um Ersatz öffentlicher Einrichtungen (Art. 6 Abs. 2).
-2
-
-Binnen der gleichen Frist sind beim zuständigen Departement zuhanden der Enteignungskommission einzureichen:
+2 Binnen der gleichen Frist sind bei der zuständigen Direktion 5 zuhanden der Enteignungskommission einzureichen:
 
 1.
 
@@ -357,9 +326,9 @@ die Entschädigungsbegehren;
 
 Begehren um Ausdehnung der Enteignung.
 
-3 Die Grundeigentümer haben die Mieter und Pächter, deren Rechte im Grundbuch nicht vorgemerkt sind,
-unverzüglich von der Planauflage und der Eingabefrist zu unterrichten; sie sind auf diese Pflicht und auf die
-zivilrechtlichen Unterlassungsfolgen hinzuweisen.
+3 Die Grundeigentümer haben die Mieter und Pächter, deren Rechte im Grundbuch nicht vorgemerkt sind, unverzüglich
+von der Planauflage und der Eingabefrist zu unterrichten; sie sind auf diese Pflicht und auf die zivilrechtlichen
+Unterlassungsfolgen hinzuweisen.
 
 Art. 26
 
@@ -385,7 +354,6 @@ Enteignungsbann
 
 1 Vom Beginn der Eingabefrist an dürfen die Abtretungspflichtigen ohne Zustimmung des Enteigners nichts mehr tun,
 was die Enteignung verteuert; bei Streitigkeiten entscheidet der Präsident der Enteignungskommission endgültig.
-
 2 Der Enteigner kann den Enteignungsbann im Grundbuch anmerken lassen; der Landrat legt das Verfahren in einer
 Verordnung fest.
 3 Der aus dem Enteignungsbann entstandene Schaden wird zusammen mit der Entschädigung für die Enteignung
@@ -397,7 +365,8 @@ Art. 29
 
 Vernehmlassungen, Überweisung der Akten
 
-1 Das zuständige Departement lässt den Enteigner zu den gemäss Art. 25 Abs. 1 eingegangenen Einsprachen und
+1 Die zuständige Direktion 5 lässt den Enteigner zu den gemäss Art. 25 Abs. 1 eingegangenen Einsprachen und
+
 Begehren Stellung nehmen oder nimmt selber dazu Stellung.
 2 Dagegen sind Entschädigungs- und Ausdehnungsbegehren gemäss Art. 25 Abs. 2, soweit sie nicht schon gütlich
 erledigt wurden, an den Präsidenten der Enteignungskommission zur Durchführung des Schätzungsverfahrens
@@ -405,11 +374,11 @@ weiterzuleiten.
 
 Art. 30
 
-Einspracheentscheid und Enteignungsbeschluss,
-Rekurs
+Einspracheentscheid und Enteignungsbeschluss, Rekurs
 
-1 Über die unerledigten Einsprachen und Begehren gemäss Art. 25 Abs. 1 entscheidet auf Antrag des zuständigen
-Departements der Regierungsrat; dieser fasst zugleich den Enteignungsbeschluss.
+1 Über die unerledigten Einsprachen und Begehren gemäss Art. 25 Abs. 1 entscheidet auf Antrag der zuständigen
+
+Direktion 5 der Regierungsrat; dieser fasst zugleich den Enteignungsbeschluss.
 2 Wer mit seinem Begehren vom Regierungsrat abgewiesen wird, kann nach den Vorschriften über die
 Verwaltungsrechtspflege an das Verwaltungsgericht rekurrieren.
 
@@ -419,11 +388,8 @@ Nachträgliche Enteignung
 
 1 Wer von einem öffentlichen Werk in seinen Nachbarrechten verletzt wird, kann, sofern der Verursacher eine
 zivilrechtliche Unterlassungs- oder Beseitigungspflicht bestreitet, die Einleitung des Enteignungsverfahrens verlangen;
-das Begehren ist beim zuständigen Departement zuhanden des Regierungsrates zu stellen.
-2
-
-Das zuständige Departement untersucht Ursache und Umfang der Schädigung und hört die Parteien an.
-
+das Begehren ist bei der zuständigen Direktion 5 zuhanden des Regierungsrates zu stellen.
+2 Die zuständige Direktion 5 untersucht Ursache und Umfang der Schädigung und hört die Parteien an.
 3 Der Regierungsrat entscheidet alsdann, ob und wie der störende Betrieb verändert werden muss; zugleich fasst er
 Beschlüsse darüber, welche Rechte des Gesuchstellers zu enteignen sind.
 4 Können sich die Parteien über die abzutretenden Rechte einigen, oder ist aus andern Gründen nur über die
@@ -434,8 +400,8 @@ Art. 32
 Enteignung durch Gemeinden
 
 Bei der Enteignung durch eine Gemeinde oder einen Gemeindeverband obliegen dem administrativen Rat
-beziehungsweise dem Vorstand jene Aufgaben, die bei der Enteignung durch den Kanton dem zuständigen
-Departement zukommen.
+beziehungsweise dem Vorstand jene Aufgaben, die bei der Enteignung durch den Kanton der zuständigen Direktion 5
+zukommen.
 V.
 
 DAS SCHÄTZUNGSVERFAHREN
@@ -445,30 +411,23 @@ Art. 33
 Enteignungskommission
 
 1 Der Landrat wählt auf die verfassungsmässige Amtsdauer eine Enteignungskommission von fünf Mitgliedern; er
-bezeichnet den Präsidenten.
-2
-
-Das Sekretariat wird durch den Gerichtsschreiber des Kantonsgerichts besorgt.
+bezeichnet den Präsiden-ten.
+2 Das Sekretariat wird durch den Gerichtsschreiber des Kantonsgerichts besorgt.
 
 Art. 34
 
 Grundsätze des Schätzungsverfahrens
 
-1 Die Enteignungskommission ist an die Anträge der Parteien nicht gebunden; offenkundige Rechte werden auch
-ohne Parteiantrag eingeschätzt.
-2 Die Enteignungskommission ermittelt den Sachverhalt von Amtes wegen und kann den Parteien Beweise
-auferlegen, Sachverständige beiziehen, die öffentlichen Bücher einsehen und Zeugen einvernehmen; nötigenfalls stellt
-sie das Verfahren bis zur Klärung des Sachverhalts ein.
-3
+1 Die Enteignungskommission ist an die Anträge der Parteien nicht gebunden; offenkundige Rechte werden auch ohne
+Parteiantrag eingeschätzt.
+2 Die Enteignungskommission ermittelt den Sachverhalt von Amtes wegen und kann den Parteien Beweise auferlegen,
+Sachverständige beiziehen, die öffentlichen Bücher einsehen und Zeugen einvernehmen; nötigenfalls stellt sie das
+Verfahren bis zur Klärung des Sachverhalts ein.
+3 Die Abwesenheit ordnungsgemäss vorgeladener Parteien hindert die Durchführung der Hauptverhandlung nicht.
+4 Die Entscheide und die im Schätzungsverfahren abgeschlossenen oder genehmigten Vergleiche haben die Wirkung
 
-Die Abwesenheit ordnungsgemäss vorgeladener Parteien hindert die Durchführung der Hauptverhandlung nicht.
-
-4 Die Entscheide und die im Schätzungsverfahren abgeschlossenen oder genehmigten Vergleiche haben die
-Wirkung von Gerichtsurteilen.
-
-5
-
-Im übrigen gelten die Bestimmungen der Zivilprozessordnung 2 .
+von Gerichtsurteilen.
+5 Im übrigen gelten die Bestimmungen der Schweizerischen Zivilprozessordnung (ZPO 3 ). 4
 
 Art. 35
 
@@ -476,7 +435,7 @@ Einigungsverhandlung
 
 1 Der Präsident der Enteignungskommission lädt die Abtretungspflichtigen, deren Enteignung feststeht, sowie den
 Enteigner zur Einigungsverhandlung vor; er bemüht sich um die gütliche Erledigung der noch streitigen Begehren.
-2 Für seinen Entscheid über Abschlagszahlungen und vorzeitige Be-sitzeinweisung zieht er die übrigen Mitglieder der
+2 Für seinen Entscheid über Abschlagszahlungen und vorzeitige Besitzeinweisung zieht er die übrigen Mitglieder der
 Kommission bei, sofern dies von einer Partei verlangt wird oder sonst als nötig erscheint.
 3 Den Grundpfand-, Grundlast- und Nutzniessungsberechtigten wird das Erscheinen freigestellt; bleiben sie aus, wird
 die Vereinbarung zwischen Eigentümer und Enteigner auch für sie verbindlich.
@@ -491,29 +450,22 @@ Abschlagszahlungen
 der Präsident der Enteignungskommission setzt ihre Höhe fest.
 2 Die Abschlagszahlung ist binnen 20 Tagen an das Grundbuchamt zu überweisen; sie wird gemäss den Vorschriften
 von Art. 42 und folgende verteilt.
-3 Mit der Abschlagszahlung erwirbt der Enteigner das Eigentum; der Besitz geht, wenn der Enteignete es nicht
-anders verlangt, bei Rechtskraft des endgültigen Schätzungsentscheides oder bei der vorzeitigen Besitzeinweisung
-über.
-4 Der Präsident der Enteignungskommission setzt zugleich das Entgelt fest, das der Enteignete dem Enteigner für
-den weitern Gebrauch der Sache schuldet.
-5 Der Entscheid über die Abschlagszahlung und über das Entgelt für weiteren Sachgebrauch ist als
-Zwischenentscheid unanfechtbar; er wird bei der endgültigen Schätzung von Amtes wegen überprüft.
-6
-
-War die Abschlagszahlung zu gering, ist die Differenz zum üblichen Zinsfuss zu verzinsen.
+3 Mit der Abschlagszahlung erwirbt der Enteigner das Eigentum; der Besitz geht, wenn der Enteignete es nicht anders
+verlangt, bei Rechtskraft des endgültigen Schätzungsentscheides oder bei der vorzeitigen Besitzeinweisung über.
+4 Der Präsident der Enteignungskommission setzt zugleich das Entgelt fest, das der Enteignete dem Enteigner für den
+weitern Gebrauch der Sache schuldet.
+5 Der Entscheid über die Abschlagszahlung und über das Entgelt für weiteren Sachgebrauch ist als Zwischenentscheid
+unanfechtbar; er wird bei der endgültigen Schätzung von Amtes wegen überprüft.
+6 War die Abschlagszahlung zu gering, ist die Differenz zum üblichen Zinsfuss zu verzinsen.
 
 Art. 37
-1
 
 Bestrittene Rechte
 
-Bestreitet der Eigentümer den Bestand von angemeldeten Rechten, hat er auf dem Zivilrechtsweg zu klagen.
-
-2 Der Präsident der Enteignungskommission setzt ihm hiezu eine Frist; nach deren unbenütztem Ablauf gilt das
-Recht als bestehend.
-3
-
-Im Einverständnis der Parteien kann der Streit im Schätzungsverfahren zum Entscheid gebracht werden.
+1 Bestreitet der Eigentümer den Bestand von angemeldeten Rechten, hat er auf dem Zivilrechtsweg zu klagen.
+2 Der Präsident der Enteignungskommission setzt ihm hiezu eine Frist; nach deren unbenütztem Ablauf gilt das Recht
+als bestehend.
+3 Im Einverständnis der Parteien kann der Streit im Schätzungsverfahren zum Entscheid gebracht werden.
 
 Art. 38
 
@@ -532,9 +484,7 @@ Entscheid
 
 1 Kommt keine Verständigung zustande, ordnet der Präsident der Enteignungskommission einen ersten und
 nötigenfalls einen zweiten Schriftenwechsel an; alsdann entscheidet die Enteignungskommission.
-2
-
-Auf Antrag der Parteien kann der Präsident als Einzelrichter entscheiden.
+2 Auf Antrag der Parteien kann der Präsident als Einzelrichter entscheiden.
 
 Art. 40
 
@@ -542,9 +492,7 @@ Rekurs
 
 1 Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht; die Gegenpartei kann binnen sieben Tagen den
 Anschluss erklären.
-2
-
-Das Verwaltungsgericht überprüft auch die Angemessenheit des Entscheides.
+2 Das Verwaltungsgericht überprüft auch die Angemessenheit des Entscheides.
 
 Art. 41
 
@@ -564,8 +512,8 @@ Art. 42
 
 Fälligkeit der Entschädigung, Verzug
 
-1 Die Entschädigung ist binnen 20 Tagen seit der Rechtskraft des Entscheides oder Vergleiches zu bezahlen;
-nachher ist sie zum üblichen Zinsfuss zu verzinsen.
+1 Die Entschädigung ist binnen 20 Tagen seit der Rechtskraft des Entscheides oder Vergleiches zu bezahlen; nachher
+ist sie zum üblichen Zinsfuss zu verzinsen.
 2 Bei Säumnis des Enteigners mit andern als Geldleistungen ordnet der Präsident der Enteignungskommission das
 Nötige an.
 
@@ -576,9 +524,7 @@ Zahlung
 1 Die Entschädigung für weitere Nachteile (Art. 14 Abs. 1 Ziff. 3), Enteignungsbann (Art. 28) und vorbereitende
 Handlungen (Art. 21) sowie diejenige an Mieter und Pächter (Art. 18 Abs. 1) wird den Berechtigten unmittelbar
 ausbezahlt.
-2
-
-Im übrigen ist die Entschädigung dem Grundbuchamt zur Verteilung zu überweisen.
+2 Im übrigen ist die Entschädigung dem Grundbuchamt zur Verteilung zu überweisen.
 
 Art. 44
 
@@ -595,9 +541,9 @@ Aufstellen des Verteilungsplanes
 
 1 Können sich die Anspruchsberechtigten über die Auszahlung der Entschädigung nicht einigen, entwirft der
 Grundbuchverwalter einen Verteilungsplan in sinngemässer Anwendung der Vorschriften über die Zwangsverwertung
-von Grundstücken 3 .
-2 Er legt den Verteilungsplan während 30 Tagen auf und stellt den Ansprechern, die ihm bekannt sind, je einen
-Auszug und die nötige Rechtsmittelbelehrung zu.
+von Grundstücken 2 .
+2 Er legt den Verteilungsplan während 30 Tagen auf und stellt den Ansprechern, die ihm bekannt sind, je einen Auszug
+und die nötige Rechtsmittelbelehrung zu.
 
 Art. 46
 
@@ -605,11 +551,9 @@ Anfechtung des Verteilungsplanes
 
 1 Der Verteilungsplan kann binnen der Auflagefrist beim Kantonsgerichtspräsidenten angefochten werden; bei
 wichtigen Gründen ist die Frist zu verlängern.
-2 Behauptet der Kläger, sein Anspruch sei zu Unrecht abgewiesen oder herabgesetzt worden, ist die Klage gegen
-die übrigen Beteiligten zu richten; diese werden durch den Grundbuchverwalter vertreten.
-3
-
-Bestreitet der Kläger die Zulassung eines andern Beteiligten, hat er gegen ihn allein zu klagen.
+2 Behauptet der Kläger, sein Anspruch sei zu Unrecht abgewiesen oder herabgesetzt worden, ist die Klage gegen die
+übrigen Beteiligten zu richten; diese werden durch den Grundbuchverwalter vertreten.
+3 Bestreitet der Kläger die Zulassung eines andern Beteiligten, hat er gegen ihn allein zu klagen.
 
 Art. 47
 
@@ -617,23 +561,18 @@ Auszahlung
 
 1 Die Grundpfand- und Grundlastberechtigten erhalten ihre Anteile, sobald diese rechtskräftig festgestellt und die
 Pfandtitel im Besitze des Grundbuchverwalters sind; der Rest fällt an die übrigen Beteiligten.
-2
-
-Soweit durch Abzahlungen vorgehende Pfandrechte dahinfallen, rücken die nachfolgenden in die Lücke nach.
-
-3 Verluste von Pfandgläubigern aus Schuldbriefen und Grundpfandverschreibungen werden vom
-Grundbuchverwalter beurkundet; die Urkunde hat die Wirkung einer gerichtlichen Schuldanerkennung.
+2 Soweit durch Abzahlungen vorgehende Pfandrechte dahinfallen, rücken die nachfolgenden in die Lücke nach.
+3 Verluste von Pfandgläubigern aus Schuldbriefen und Grundpfandverschreibungen werden vom Grundbuchverwalter
+beurkundet; die Urkunde hat die Wirkung einer gerichtlichen Schuldanerkennung.
 
 Art. 48
-1
 
 Grundbuch- und Titelbereinigung
 
-Der Grundbuchverwalter veranlasst die nötigen Änderungen von Grundbuch und Pfandtiteln.
-
+1 Der Grundbuchverwalter veranlasst die nötigen Änderungen von Grundbuch und Pfandtiteln.
 2 Solange ein Pfandtitel aussteht, wird der darauf entfallende Betrag bei der Kasse des Grundbuchamtes hinterlegt;
 der Grundbuchverwalter veranlasst die Änderungen im Grundbuch gleichwohl und macht den Inhaber in angemessener
-Weise darauf aufmerksam, dass die Veräus-serung oder Verpfändung des Titels ohne Berücksichtigung des Ausfalls
+Weise darauf aufmerksam, dass die Veräusserung oder Verpfändung des Titels ohne Berücksichtigung des Ausfalls
 strafbar ist.
 
 VII.
@@ -641,11 +580,10 @@ VII.
 RÜCKFORDERUNG
 
 Art. 49
-1
 
 Voraussetzungen
 
-Enteignete Rechte können durch Mitteilung an den Enteigner zurückgefordert werden:
+1 Enteignete Rechte können durch Mitteilung an den Enteigner zurück-gefordert werden:
 
 1.
 
@@ -663,8 +601,8 @@ verwendet wurden;
 bei Zweckentfremdung binnen 25 Jahren seit der Enteignung, das heisst, wenn sie veräussert oder einem andern
 als jenem Zweck zugeführt werden sollen, zu dem sie enteignet wurden.
 
-2 Das Rückforderungsrecht ist im Grundbuch anzumerken, wenn der Abtretungspflichtige auf die Rückforderung
-nicht ausdrücklich verzichtet hat.
+2 Das Rückforderungsrecht ist im Grundbuch anzumerken, wenn der Abtretungspflichtige auf die Rückforderung nicht
+ausdrücklich verzichtet hat.
 
 Art. 50
 
@@ -679,9 +617,7 @@ Anzeige der Zweckentfremdung an die Berechtigten
 
 1 Der Enteigner muss den Rückforderungsberechtigten benachrichtigen, wenn er das enteignete Recht veräussern
 oder einem Zweck zuführen will, für den das Enteignungsrecht nicht bewilligt ist.
-2
-
-Unterlässt er dies und geht das Rückforderungsrecht deshalb verloren, wird er schadenersatzpflichtig.
+2 Unterlässt er dies und geht das Rückforderungsrecht deshalb verloren, wird er schadenersatzpflichtig.
 
 Art. 52
 
@@ -724,19 +660,16 @@ Art. 56
 
 Verlegung der Kosten
 
-1 Der Enteigner trägt die Verfahrenskosten aller Instanzen sowie die mit dem Vollzug der Enteignung fällig
-werdenden Gebühren; für die notwendigen Parteikosten leistet er dem Abtretungspflichtigen eine angemessene
-Entschädigung.
-2
-
-Die Parteientschädigung kann dem Abtretungspflichtigen versagt werden, wenn er ganz oder zum grösseren Teil
-
+1 Der Enteigner trägt die Verfahrenskosten aller Instanzen sowie die mit dem Vollzug der Enteignung fällig werdenden
+Gebühren; für die notwendigen Parteikosten leistet er dem Abtretungspflichtigen eine angemessene Entschädigung.
+2 Die Parteientschädigung kann dem Abtretungspflichtigen versagt werden, wenn er ganz oder zum grösseren Teil
 unterliegt.
+
 3 Bei offensichtlich missbräuchlichen Begehren oder offensichtlich übersetzten Forderungen können dem
 Abtretungspflichtigen ein Teil der Verfahrenskosten und eine Parteientschädigung an den Enteigner auferlegt werden.
-4 Der Kostenentscheid im Rückforderungsverfahren folgt dem Entscheid in der Hauptsache; von dieser Regel kann
-bei Unterliegen des Rückfordernden abgewichen werden, wenn ihm der Enteigner begründeten Anlass zur
-Rückforderung gegeben hat.
+4 Der Kostenentscheid im Rückforderungsverfahren folgt dem Entscheid in der Hauptsache; von dieser Regel kann bei
+Unterliegen des Rückfordernden abgewichen werden, wenn ihm der Enteigner begründeten Anlass zur Rückforderung
+gegeben hat.
 
 Art. 57
 
@@ -759,11 +692,30 @@ Vollzug
 
 Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 Art. 60
-1
 
 Rechtskraft
 
-Dieses Gesetz tritt auf den 1. Januar 1976 in Kraft.
+1 Dieses Gesetz tritt auf den 1. Januar 1976 in Kraft.
+2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere § 135 bis § 145 des Gesetzes
+vom 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches.
 
-2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere § 135 bis § 145 des
-Gesetzes vom 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches.
+Endnoten
+1
+
+A 1975, 620
+
+2
+
+SR 281.1
+
+3
+
+SR 272
+
+4
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft seit 1. Januar 2011
+
+5
+
+Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
