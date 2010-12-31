@@ -3,19 +3,19 @@ jurisdiction: "SZ"
 number: "111.211"
 title: "Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82436/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16720"
 format: "pdf"
 ---
 
 111.211
-Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigG-VV) 1
+Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigV) 1
 (Vom 2. Dezember 2008)
 
 Der Regierungsrat des Kantons Schwyz
 gestützt auf §§ 2 Abs. 2, 5, 12 Abs. 2, 13 Abs. 3, 20 Abs. 2, 21 Abs. 2, 24
-Abs. 3, 25 Abs. 2 sowie 28 Abs. 2 und 3 des Kantonalen Gesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz, MigG) vom 21. Mai 2008,2
+Abs. 3, 25 Abs. 2 sowie 28 Abs. 2 und 3 des Kantonalen Gesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz, MigG) vom 21. Mai 2008, 2
 
 beschliesst:
 I. Allgemeines
@@ -41,13 +41,13 @@ Regierungsrat
 
 Der Regierungsrat ist zuständig für:
 a) den Abschluss von Vereinbarungen über Integrationsmassnahmen mit dem
-Bund (Art. 55 AuG3);
-b) den Abschluss von Vereinbarungen zur Errichtung von interkantonalen Stellen für die Erfüllung von Aufgaben nach dem Asylgesetz (Art. 15 AsylG4);
+Bund (Art. 55 AuG 3);
+b) den Abschluss von Vereinbarungen zur Errichtung von interkantonalen Stellen für die Erfüllung von Aufgaben nach dem Asylgesetz (Art. 15 AsylG 4);
 c) die interkantonale Verständigung über die Verteilung von Asylsuchenden und
 grösseren Flüchtlingsgruppen auf die Kantone (Art. 27 und 57 AsylG);
 d) die Festsetzung des innerkantonalen Verteilschlüssels für die Zuteilung von
 Asylsuchenden, vorläufig Aufgenommenen und Flüchtlingen auf die Gemeinden (§ 12 Abs. 2 MigG).
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -56,7 +56,6 @@ SRSZ 1.2.2009
 
 Volkswirtschaftsdepartement
 
-1
 Das Volkswirtschaftsdepartement ist das zuständige Departement gemäss § 3
 MigG.
 2
@@ -66,6 +65,7 @@ Bst. b und Art. 84 Abs. 5 AuG; Art. 14 Abs. 2 und 3 AsylG);
 b) die Anordnung der Ersatzvornahme gemäss § 13 MigG;
 c) die Bezeichnung einer Rückkehrberatungsstelle (Art. 93 AsylG);
 d) den Erlass von Weisungen für den Vollzug.
+1
 
 §5
 
@@ -143,8 +143,8 @@ Aufgenommenen.
 
 Ansprechstelle für Integrationsfragen
 
-Die Ansprechstelle für Integrationsfragen (§ 5 MigG) ist dem Departementssekretariat des Volkswirtschaftsdepartementes angegliedert. Sie wird von der
-oder dem Beauftragten für Integrationsfragen geleitet.
+Die Ansprechstelle für Integrationsfragen (§ 5 MigG) ist dem Departementssekretariat des Volkswirtschaftsdepartementes angegliedert. Sie wird von der oder
+dem Beauftragten für Integrationsfragen geleitet.
 2
 Sie:
 a) ist Ansprechstelle für den Bund und die Gemeinden sowie alle Organisationen, die sich mit Integrationsfragen befassen;
@@ -153,7 +153,7 @@ c) unterstützt die Gemeinden bei den Bemühungen zur Integration der ausländis
 d) organisiert die Integrationsmassnahmen auf kantonaler Ebene.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
 
@@ -195,12 +195,12 @@ Die oder der Beauftragte für Integrationsfragen leitet die Arbeitsgruppe.
 Kantonspolizei
 
 Die Kantonspolizei ist die zuständige kantonale Behörde nach Art. 16 AuG.
-§ 11
+§ 11 5
 
 Richterliche Behörde
 
-Die Einzelrichterin oder der Einzelrichter am Verwaltungsgericht ist zuständig
-für:
+Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist
+zuständig für:
 a) die nachträgliche Beurteilung der kurzfristigen Festhaltung auf Gesuch hin
 (Art. 73 Abs. 5 AuG);
 b) die Beurteilung einer angeordneten Ein- oder Ausgrenzung auf Beschwerde
@@ -216,9 +216,10 @@ III. Zuweisung von Asylsuchenden und Flüchtlingen an die Gemeinden
 
 Kantonale Durchgangszentren
 
-1
 Asylsuchende und Flüchtlinge, die dem Kanton Schwyz zugewiesen worden
 sind, haben sich beim Amt für Migration zu melden.
+
+1
 
 4
 
@@ -278,17 +279,37 @@ Ersatzvornahme
 
 Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen,
 erhebt er eine Ersatzabgabe (§ 13 MigG) wie folgt:
-(AS = Asylsuchender; T = Tag)
+(AS = Asylsuchende; T = Tag)
 Anzahl
 Asylsuchende
+
+Ersatzabgabe je
+AS/T im 1. Mt.
+
+Ersatzabgabe je
+AS/T im 2. Mt.
+
+Ersatzabgabe je
+AS/T im 3. Mt.
+
+Ersatzabgabe je
+AS/T ab 4. Mt.
+
 1 bis 5
 6 bis 10
 11 und mehr
-SRSZ 1.2.2009
 
-Ersatzabgabe je Ersatzabgabe je Ersatzabgabe je Ersatzabgabe je
-AS/T im 1. Mt. AS/T im 2. Mt. AS/T im 3. Mt. AS/T ab 4. Mt.
-Fr. 25.-Fr. 30.-Fr. 35.-Fr. 40.-Fr. 30.-Fr. 35.-Fr. 40.-Fr. 45.-Fr. 35.-Fr. 40.-Fr. 45.-Fr. 50.-5
+Fr. 25.-Fr. 30.-Fr. 35.--
+
+Fr. 30.-Fr. 35.-Fr. 40.--
+
+Fr. 35.-Fr. 40.-Fr. 45.--
+
+Fr. 40.-Fr. 45.-Fr. 50.--
+
+SRSZ 1.1.2015
+
+5
 
 111.211
 IV. Integration
@@ -296,18 +317,17 @@ IV. Integration
 
 Grundsatz
 
+1
 Die Förderung der Integration von Ausländerinnen und Ausländern erfolgt primär über die Regelstrukturen, insbesondere über Schulen, Berufsbildung, Arbeitswelt, Gesundheitsförderung und öffentliche Stellenvermittlung. Spezifische
 Massnahmen für Ausländerinnen und Ausländer sind nur ergänzend und subsidiär zu ergreifen.
 2
 Asylsuchende sind hiervon ausgenommen. Vorbehalten bleibt § 17 Abs. 1
 MigG.
-1
 
 § 17
 
 Gemeinden
 
-1
 Die Gemeinden fördern die Integration der ausländischen Einwohnerinnen und
 Einwohner.
 2
@@ -316,6 +336,7 @@ a) Informationsveranstaltungen;
 b) Deutsch- und Integrationskurse;
 c) Informationen über lokale Integrationsmöglichkeiten;
 d) Begegnungsmöglichkeiten.
+1
 
 § 18
 
@@ -334,7 +355,6 @@ Zuführung an die entsprechenden kommunalen oder kantonalen Massnahmen.
 
 Finanzierung
 
-1
 Die Gemeinden tragen die Kosten für kommunale Integrationsmassnahmen.
 Vorbehalten bleiben Bundesbeiträge (Art. 55 AuG).
 2
@@ -343,6 +363,7 @@ Projekte mit Beiträgen unterstützen.
 3
 Wer an einem Integrationsprojekt teilnimmt, hat sich unter Berücksichtigung
 der wirtschaftlichen Verhältnisse angemessen an den Kosten zu beteiligen.
+1
 
 6
 
@@ -356,8 +377,8 @@ a) Geltungsbereich
 Diese Verordnung regelt die Sozialhilfe für Asylsuchende, vorläufig aufgenommene Asylsuchende sowie Schutzbedürftige ohne Aufenthaltsbewilligung.
 2
 Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über
-die Sozialhilfe (ShG) vom 18. Mai 1983 5 und der Vollziehungsverordnung zum
-Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.6
+die Sozialhilfe (ShG) vom 18. Mai 1983 6 und der Vollziehungsverordnung zum
+Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984. 7
 1
 
 § 21
@@ -408,7 +429,7 @@ Grundversorgung (Krankenkassenprämien, Selbstbehalte und Franchisen, Zahnbehand
 
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 7
 
@@ -444,7 +465,7 @@ Die Auszahlung der Leistungen kann täglich, wöchentlich oder monatlich erfolge
 d) AHV-Minimalbeiträge
 
 Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab
-Datum der Einreise der betroffenen Person (Art. 14 Abs. 2bis AHVG7).
+Datum der Einreise der betroffenen Person (Art. 14 Abs. 2bis AHVG 8).
 § 26
 
 e) Einschränkungen der Sozialhilfe
@@ -470,7 +491,6 @@ Asylsuchende haben Anspruch auf persönliche Hilfe.
 Diese umfasst insbesondere die Beratung und Betreuung, die Vermittlung von
 ärztlicher, pflegerischer oder psychologischer Behandlung, von Heimplätzen und
 von wirtschaftlicher Hilfe.
-
 1
 2
 
@@ -492,7 +512,7 @@ Beiträge pro Tag und unterstützte Person (§ 24 MigG).
 2
 Für erwerbstätige Personen werden keine Beiträge entrichtet.
 3
-Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 28).
+Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2 9).
 1
 
 § 29
@@ -532,7 +552,7 @@ der Basis eines Vierpersonenhaushaltes gemäss den Richtlinien für die Ausgesta
 für Sozialhilfe (SKOS Richtlinien) geteilt durch 30;
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 9
 
@@ -544,18 +564,18 @@ c) dem Anteil für die Mindestfranchise und die Selbstbehalte der Globalpauschal
 
 Auszahlung der Beiträge
 
-1
 Die Gemeinden stellen für die entsprechenden Tagespauschalen (Art. 88 AsylG
 und 87 AuG) jeweils spätestens 30 Tage nach Quartalsende Rechnung.
 2
 Das Amt für Migration prüft die Abrechnungen und überweist die Beträge spätestens 90 Tage nach Quartalsende.
+1
 
 VII. Nothilfe
 § 32
 
 Grundsatz
 
-Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV9) zu wahren.
+Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV 10) zu wahren.
 2
 Nothilfe erhalten bei Bedarf:
 a) Ausländerinnen und Ausländer mit rechtskräftigem Nichteintretensentscheid;
@@ -569,7 +589,6 @@ Nothilfe wird in der Regel in Form von Sachleistungen ausgerichtet.
 
 Umfang
 
-1
 Nothilfe umfasst:
 a) Unterkunft mit minimalem Standard;
 b) Verpflegung;
@@ -578,6 +597,7 @@ d) Pflichtleistungen nach KVG sowie zahnärztliche Notfallbehandlungen nach
 vorgängiger Kostengutsprache.
 2
 Das Amt für Migration legt Art und Mass der Nothilfe im Einzelfall fest.
+1
 
 § 34
 
@@ -586,6 +606,7 @@ Finanzierung
 Der Kanton finanziert die Nothilfe (§ 23 Abs. 1 MigG).
 Gemeinden, die im Auftrag des Amtes für Migration Aufgaben im Bereich der
 Nothilfe übernehmen, erhalten die Tagespauschalen gemäss § 29.
+
 1
 2
 
@@ -594,9 +615,9 @@ VIII. Zwangsmassnahmen
 
 Haftanordnung
 
-1
 Hält das Amt für Migration eine Person zwecks Anordnung einer ausländerrechtlichen Zwangsmassnahme (Art. 73 ff. AuG) fest, hört sie diese umgehend
 zum Grund der Festnahme an und befragt sie zu den persönlichen und familiären Verhältnissen sowie zum Gesundheitszustand.
+1
 
 10
 
@@ -659,7 +680,7 @@ und inhaftierter Person und
 d) eröffnet der inhaftierten Person Entscheide und Mitteilungen der Einzelrichterin oder des Einzelrichters.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 11
 
@@ -668,7 +689,6 @@ SRSZ 1.2.2009
 
 Richterliche Haftüberprüfung
 
-1
 Das Amt für Migration teilt der Einzelrichterin oder dem Einzelrichter die Festhaltung und die Haftanordnung, die voraussichtlich länger als 96 Stunden ab
 der ausländerrechtlich begründeten Festhaltung dauert, sofort mit. Es stellt ihr
 oder ihm die Akten sowie ein allfälliges schriftliches Einverständnis der inhaftierten Person zum Verzicht auf eine mündliche Verhandlung zu.
@@ -678,8 +698,8 @@ Verhandlung fest, sofern nicht das schriftliche Verfahren durchzuführen ist
 (Art. 80 Abs. 2 Satz 2 i.V.m. Art. 77 AuG) oder die inhaftierte Person auf eine
 mündliche Verhandlung verzichtet hat (Art. 80 Abs. 3 AuG).
 3
-An der mündlichen Verhandlung haben die inhaftierte Person sowie eine
-Vertreterin oder ein Vertreter des Amtes für Migration teilzunehmen. Im Bedarfsfall ist eine Dolmetscherin oder ein Dolmetscher beizuziehen.
+An der mündlichen Verhandlung haben die inhaftierte Person sowie eine Vertreterin oder ein Vertreter des Amtes für Migration teilzunehmen. Im Bedarfsfall
+ist eine Dolmetscherin oder ein Dolmetscher beizuziehen.
 4
 Bestätigt die Einzelrichterin oder der Einzelrichter die angeordnete Haft, hat
 sie oder er die inhaftierte Person auf die Möglichkeit eines Haftentlassungsgesuches hinzuweisen.
@@ -694,6 +714,7 @@ Erfolgte die Haftüberprüfung im Einverständnis mit der inhaftierten Person
 ohne mündliche Verhandlung, ist die Einzelrichterin oder der Einzelrichter umgehend in Kenntnis zu setzen, wenn die Ausschaffung nicht innerhalb von acht
 Tagen durchgeführt wird. Die Einzelrichterin oder der Einzelrichter setzt sodann
 Ort und Zeit der mündlichen Verhandlung fest.
+1
 
 § 39
 
@@ -774,14 +795,14 @@ Die Einzelrichterin oder der Einzelrichter prüft die Haftbedingungen im Rahmen 
 
 Haftbeendigung
 
-1
 Das Amt für Migration überprüft fortlaufend, ob der Haftgrund entfallen oder
 der Vollzug der Weg- oder Ausweisung aus rechtlichen oder tatsächlichen Gründen undurchführbar geworden ist (Art. 80 Abs. 6 Bst. a AuG). Trifft dies zu, ist
 die Haft sofort aufzuheben.
 2
 Die Haft ist auch aufzuheben, wenn sie unverhältnismässig geworden ist.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 13
 
@@ -792,65 +813,69 @@ IX. Gebühren
 Höhe
 
 Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die
-Ausländerinnen und Ausländer (GebV-AuG10) bezeichneten ausländerrechtlichen
+Ausländerinnen und Ausländer (GebV-AuG 11) bezeichneten ausländerrechtlichen
 Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze
 erhoben.
 2
 Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AuG) richten sich
 nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-Schwyz.11
+Schwyz. 12
 1
 
 § 46
 
 Gebühreneinzug und -anteil
 
+1
 Ein Fünftel der vom zuständigen Einwohneramt nach Art. 8 GebV-AuG erhobenen Gebühren fallen der Wohnsitzgemeinde der ausländischen Person zu.
 2
 Die Gebühren gemäss Art. 9 GebV-AuG stehen der einziehenden Instanz zu.
-1
 
 X. Schlussbestimmungen
 § 47
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz12 wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
+Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz 13 wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
 § 48
 
 Inkraftsetzung
 
-Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.13
+Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft. 14
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 1
 
-GS 22-47.
+GS 22-47 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131e).
 SRSZ 111.210.
 3
 SR 142.20.
 4
 SR 142.31.
 5
-SRSZ 380.100.
+Fassung vom 7. Dezember 2010.
 6
-SRSZ 380.111.
+SRSZ 380.100.
 7
-SR 831.10.
+SRSZ 380.111.
 8
-SR 142.312.
+SR 831.10.
 9
-SR 101.
+SR 142.312.
 10
-SR 142.209.
+SR 101.
 11
-SRSZ 173.111.
+SR 142.209.
 12
-GS 18-70.
+SRSZ 173.111.
 13
-Abl 2008 2517.
+GS 18-70.
+14
+Abl 2008 2517. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in
+Kraft getreten.
 2
 
 14
