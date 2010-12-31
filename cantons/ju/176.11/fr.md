@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.11"
 title: "Loi sur les émoluments"
 lang: "fr"
-version: "1987-03-01"
-source: "https://www.lexfind.ch/tolv/50187/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9481"
 format: "pdf"
 ---
@@ -37,15 +37,19 @@ Article premier
 La présente loi s'applique à la perception des
 émoluments, des taxes d'utilisation et des débours.
 
+Terminologie
+
+Art. 1a5) Les termes utilisés dans la présente loi pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
+
 Principe de la
 perception
 
 Art. 2 1 Les autorités communales, intercommunales et cantonales
 peuvent percevoir des émoluments et des taxes d'utilisation en contrepartie de leurs prestations et interventions. Elles ont droit, en outre, au
 remboursement de leurs débours.
-2
+2 La prestation ou l'intervention de l'autorité peut notamment consister
 
-La prestation ou l'intervention de l'autorité peut notamment consister
 dans l'édiction d'un acte administratif, l'octroi d'un avantage ou dans le
 prononcé d'un jugement.
 Assujettissement
@@ -60,9 +64,8 @@ la Confédération et du canton, ni non plus des organismes publics qui en
 dépendent, à moins que des circonstances particulières ne le justifient.
 2
 
-L'article 36 de la loi sur les finances est réservé, de même que les
-dispositions spéciales des codes de procédure et autres lois relatives
-aux frais et dépens.
+Les dispositions des lois spéciales, en particulier des codes de
+procédure, relatives aux frais sont réservées.6)
 
 1
 
@@ -87,7 +90,7 @@ de sa part un examen ou un contrôle particulier.
 2
 
 Le montant de l'émolument de chancellerie ne doit pas excéder
-50 francs.
+100 points.6)
 Emolument
 judiciaire
 
@@ -104,9 +107,8 @@ Débours
 
 Art. 9 1 Les débours sont les frais occasionnés à l'autorité par
 l'accomplissement de sa prestation.
-2
+2 Font notamment partie des débours, les indemnités de déplacement et
 
-Font notamment partie des débours, les indemnités de déplacement et
 de subsistance, les indemnités de témoins, les honoraires d'experts, les
 frais de traduction et de publication, les taxes postales, télégraphiques et
 téléphoniques.
@@ -156,14 +158,26 @@ d'utilisation
 
 Art. 13 1 Le montant de la taxe d'utilisation doit correspondre à la valeur
 économique de l'avantage procuré par le service public.
-2
+2 Le montant de la taxe d'utilisation peut être majoré à charge de l'usager
 
-Le montant de la taxe d'utilisation peut être majoré à charge de l'usager
 domicilié hors du canton ou de la commune :
 a) lorsqu'il en résulte un surcroît de frais;
 b) ou que cet usager recourt à un service public institué grâce au produit
 des impôts généraux perçus par la collectivité dont ce service
 dépend.
+Majoration et
+diminution des
+émoluments
+
+Art. 13a5) 1 L'autorité peut majorer jusqu'au quart le montant des
+émoluments administratifs et judiciaires fixés par la législation cantonale
+pour les affaires nécessitant un travail d'une importance particulière,
+notamment lorsqu'elles prennent beaucoup de temps ou sont complexes,
+ainsi que dans les cas où l'intéressé viole des règles de procédure ou
+agit de manière téméraire ou abusive.
+2 La législation spéciale peut exceptionnellement prévoir une majoration
+
+supérieure ou une diminution.
 CHAPITRE IV : Perception
 Autorités de
 perception
@@ -171,6 +185,11 @@ perception
 Art. 14 1 La Chancellerie d'Etat perçoit les émoluments et taxes
 d'utilisation correspondant aux prestations et interventions du Parlement,
 du Gouvernement et de la Chancellerie.
+
+3
+
+176.11
+
 2
 
 Dans les autres cas, les autorités cantonales, communales et
@@ -185,33 +204,26 @@ ceux-ci sont additionnés et perçus en une seule fois.
 Exigibilité et
 avance
 
-Art. 16 1 L'émolument, la taxe d'utilisation et les débours sont exigibles
+Art. 166) 1 L'émolument, la taxe d'utilisation et les débours sont exigibles
 dès l'accomplissement de la prestation ou de l'intervention de l'autorité.
+Ils portent intérêts à 5 % par an dès sommation.
+2 Tout redevable peut cependant être tenu de verser une avance ou de
 
-3
-
-176.11
-
-2
-
-Tout redevable peut cependant être tenu de verser une avance ou de
 fournir des sûretés sur l'émolument, la taxe d'utilisation et les débours.
-Sont réservées les dispositions plus restrictives du Code de procédure
-administrative et d'autres lois.
+3 Les dispositions légales spéciales sont réservées.
+
 Répartition et
 solidarité
 
-1
+1 Lorsque plusieurs personnes sollicitent ou provoquent
 Art. 17
-Lorsque plusieurs personnes sollicitent ou provoquent
 ensemble une prestation ou une intervention de l'autorité, l'émolument, la
 taxe d'utilisation et les débours qui en résultent sont équitablement
 répartis entre elles; sauf prescription légale ou décision contraire, elles
 en répondent solidairement, si elles sont liées entre elles par un rapport
 de droits ou d'obligations communs.
-2
+2 Les dispositions des codes de procédure et autres lois relatives aux
 
-Les dispositions des codes de procédure et autres lois relatives aux
 frais et dépens sont réservées.
 Remise
 
@@ -222,11 +234,20 @@ a) si elle donne lieu à une rigueur excessive;
 b) si la prestation ou l'intervention est accomplie en faveur de
 collectivités publiques, non exemptées par l'article 4, ainsi que
 d'organismes d'utilité publique ou de bienfaisance.
-2
+2 L'autorité peut, d'office ou sur demande, accorder une remise dans la
 
-L'autorité peut, d'office ou sur demande, accorder une remise dans la
 mesure où sa prestation ou son intervention est principalement destinée
-à satisfaire un intérêt public.
+à satisfaire :
+a) un intérêt public;
+b) l'intérêt d'une personne ou d'un groupement de personnes qui n'a pas
+de but lucratif et qui organise une manifestation publique.6)
+
+4
+
+176.11
+
+3 Les dispositions spéciales sont réservées. 5)
+
 Réduction
 
 Art. 19 1 Lorsque la procédure devient sans objet par suite notamment
@@ -239,38 +260,31 @@ coup à la prestation obtenue.
 Restitution de
 l'indu
 
-1
+1 L'autorité restitue spontanément l'émolument, la taxe
 Art. 20
-L'autorité restitue spontanément l'émolument, la taxe
 d'utilisation et les débours qui n'étaient pas dus ou qui ont été versés en
 trop.
-2
+2 La demande de restitution et les
 
-La demande de restitution et les contestation qui en résultent sont
+contestations qui en résultent sont
 réglées conformément aux dispositions du Code de procédure
 administrative1) et aux autres prescriptions y relatives.
-
-4
-
-176.11
-
 Prescription
 
-Art. 21 L'émolument, la taxe d'utilisation et les débours se prescrivent
-en règle générale dans le délai de cinq ans à compter de l'exigibilité.
+Art. 216) Sous réserve de dispositions spéciales, l'émolument, la taxe
+d'utilisation et les débours se prescrivent dans le délai de cinq ans à
+compter de leur exigibilité.
 
 Dispositions
 complémentaires
 
-1
+1 Le Parlement peut arrêter des dispositions légales
 Art. 22
-Le Parlement peut arrêter des dispositions légales
 complémentaires concernant notamment l'assujettissement, la garantie,
 la restitution, la perception, la mise en compte et la remise des
 émoluments, taxes d'utilisation et débours.
-2
+2 Dans les limites des lois et décrets, le Gouvernement peut, au besoin,
 
-Dans les limites des lois et décrets, le Gouvernement peut, au besoin,
 arrêter d'autres prescriptions complémentaires.
 CHAPITRE V : Délégation de compétences
 Tarif des
@@ -282,39 +296,48 @@ Parlement arrête, par voie de décret, le montant maximal des
 émoluments du Gouvernement, des départements, de la Chancellerie et
 des instances auxquelles la loi confère des attributions judiciaires. Il
 édicte en outre ses propres tarifs.
-2
+1bis
 
-Dans les limites des décrets du Parlement, le Gouvernement édicte ses
-propres tarifs d'émoluments et débours ainsi que ceux des autorités
-citées à l'alinéa 1.
-3
-
-Le Gouvernement est habilité à indexer le montant des émoluments
-arrêté par le Parlement, chaque fois que l'indice des prix à la
-consommation a varié de plus de 5 %. (Base 100 = 1er janvier 1987)2)
-Tarif des taxes
-d'utilisation
-
-Art. 24 1 Les tarifs des taxes d'utilisation sont édictés dans les limites de
-la présente loi, par les autorités désignées par la législation spéciale.
-2
-
-Les tarifs édictés par les autorités communales et intercommunales,
-ainsi que par les organes des établissements publics, sont soumis à
-l'approbation du Gouvernement.
-Adaptation
-législative
-
-Art. 25 Lorsque les circonstances le justifient, et dans les limites des
-principes énoncés aux articles 10 et 11, le Parlement peut procéder, par
-voie de décret, à l'augmentation jusqu'à 50 % du montant des
-émoluments fixés dans les lois.
+Il arrête également, par voie de décret, un émolument relatif aux
+opérations ou décisions pour lesquelles un émolument n'est pas
+expressément prévu par la législation.5)
 
 5
 
 176.11
 
+2 Dans les limites des décrets du Parlement, le Gouvernement édicte ses
+
+propres tarifs d'émoluments et débours ainsi que ceux des autorités
+citées à l'alinéa 1.
+3 …7)
+
+Valeur du point;
+indexation
+
+Art. 23a5) 1 Le tarif indique le montant des émoluments en points.
+2 Le Parlement fixe, par voie de décret, la valeur initiale du point.
+3 Le Gouvernement indexe annuellement, par voie d'arrêté, la valeur du
+
+point en fonction de l'indice suisse des prix à la consommation.
+Tarif des taxes
+d'utilisation
+
+Art. 24 1 Les tarifs des taxes d'utilisation sont édictés dans les limites de
+la présente loi, par les autorités désignées par la législation spéciale.
+2 Les tarifs édictés par les autorités communales et intercommunales,
+
+ainsi que par les organes des établissements publics, sont soumis à
+l'approbation du Gouvernement.
+Art. 257)
+Dispositions
+d'exécution
+
+Art. 25a5) Le Gouvernement peut régler, par voie d'ordonnance, les
+dispositions d'exécution, notamment celles relatives à la perception des
+émoluments.
 CHAPITRE VI : Voies de droit
+
 Autorités
 administratives
 et de juridiction
@@ -332,25 +355,32 @@ Art. 27 1 Lorsque la décision est prise par une instance judiciaire autre
 qu'administrative, elle peut être attaquée selon la voie de droit prévue
 pour recourir contre le jugement ayant donné lieu aux émoluments et
 débours.
-2
+2 Les dispositions spéciales des codes de procédure sont réservées.
 
-Les dispositions spéciales des codes de procédure sont réservées.
+6
 
-CHAPITRE VII : Dispositions transitoires et finales
+176.11
+
+Jugement
+exécutoire
+
+Art. 27a5) Les décisions fixant un émolument ou une sûreté sont
+assimilées à un jugement exécutoire au sens de l'article 80 de la loi sur
+la poursuite pour dettes et la faillite8).
+CHAPITRE VII : Dispositions finales6)
+
 Adaptation
 législative
 
-Art. 28 1 Durant une période transitoire de huit ans3), le Parlement et le
-Gouvernement adaptent la législation sur les émoluments et les taxes
-d'utilisation conformément aux règles sur la délégation de compétences
-prescrites par la présente loi et indépendamment de la limitation posée à
-l'article 25. Les principes énoncés par la présente loi sont réservés.
-2
+Art. 286) 1 Pour l'indexation (art. 23a, al. 3), les émoluments dont la
+législation cantonale fixe le montant en francs sont réputés fixés en un
+nombre de points équivalant à leur valeur au moment de l'entrée en
+vigueur de la présente disposition.
+2 L'alinéa 1 s'applique en particulier aux émolument communaux fixés en
 
+francs par la législation cantonale.
 Entrée en
 vigueur
-
-Dès la fin de la période transitoire, l'article 25 s'appliquera.
 
 Art. 29 Le Gouvernement fixe la date de l'entrée en vigueur4) de la
 présente loi.
@@ -361,20 +391,36 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-6
-
-176.11
-
 1)
 2)
 3)
 
 4)
+5)
+
+6)
 
 RSJU 175.1
-Introduit par le ch. l de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987
+Introduit par le ch. l de la loi du 4 décembre 1986, en vigueur depuis le 1 er mars 1987
 Nouvelle teneur selon le ch. l de la loi du 4 décembre 1986, en vigueur depuis le
 1er mars 1987
 1er janvier 1979
+Introduit par le ch. I de la loi du 24 mars 2010 modifiant des actes législatifs liés à la
+révision de la législation sur les émoluments, en vigueur depuis le 1 er janvier 2011
+Nouvelle teneur selon le ch. I de la loi du 24 mars 2010 modifiant des actes législatifs
+liés à la révision de la législation sur les émoluments, en vigueur depuis le 1 er janvier
+2011
 
 7
+
+176.11
+
+7)
+
+8)
+
+Abrogé par le ch. I de la loi du 24 mars 2010 modifiant des actes législatifs liés à la
+révision de la législation sur les émoluments, en vigueur depuis le 1 er janvier 2011
+RS 281.1
+
+8
