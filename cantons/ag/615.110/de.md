@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/175/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "pdf"
 ---
@@ -13,17 +13,17 @@ format: "pdf"
 
 Dekret
 über den Finanz- und Lastenausgleich 1) (FLAD)
-Vom 29. Mai 1984 (Stand 1. Januar 2008)
+Vom 29. Mai 1984 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 7 Abs. 2 lit. c, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2
-des Gesetzes über den Finanz- und Lastenausgleich vom 29. Juni 1983 2), 3)
+des Gesetzes über den Finanz- und Lastenausgleich vom 29. Juni 1983 2), 1)
 beschliesst:
 § 1
 Grundbedarf
 1
 Der Anteil des Grundbedarfs beträgt 4 % des Finanzbedarfs aller Gemeinden.
-§ 2 4) Zusätzliche Finanzbedarfsgrössen
+§ 2 1) Zusätzliche Finanzbedarfsgrössen
 Zusätzliche Finanzbedarfsgrössen sind:
 a)
 Gemeindebeteiligung am Personalaufwand der Volksschulen und
@@ -35,34 +35,29 @@ c)
 Gemeindebeiträge an Berufsschulen.
 1
 
+§ 2a 3) Ausgleichsabgaben
+1
+Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds
+massgebende Prozentsatz beträgt 8 %.
+
 1)
 
 2)
 3)
 
-4)
-
 Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
 Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 586).
 SAR 615.100
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 586).
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 586).
+Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. Januar 2008 (AGS 2007
+S. 542).
 
 AGS Bd. 11 S. 218
 
 1
 
 615.110
-§ 2a 1) Ausgleichsabgaben
-1
-Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds
-massgebende Prozentsatz beträgt 8 %.
-§ 2b 2) Ertragskraft
+§ 2b 1) Ertragskraft
 1
 Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf
 einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
@@ -88,7 +83,7 @@ Fläche des Gemeindegebietes 7 %
 
 1
 
-§ 4 3) Zusätzliche Beiträge; Voraussetzungen
+§ 4 2) Zusätzliche Beiträge; Voraussetzungen
 Zusätzliche Beiträge werden Gemeinden gewährt, deren Steuerfuss im
 Zahlungsjahr und im vorausgehenden Jahr mindestens 5 Prozentpunkte über dem
 Kantonsmittel des Basisjahres liegt.
@@ -102,18 +97,19 @@ gelten die gleichen Voraussetzungen.
 4
 Der Regierungsrat legt die Kriterien zur Ermittlung der massgebenden
 Verschuldung sowie der anrechenbaren Investitionen und Aufgaben fest.
+5
+Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im Einzelfall
+an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung
+an die Mindestfinanzierung, die Festlegung des Steuerfusses und die
+Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
 1
 
 1)
 
 2)
 
-3)
-
 2
 
-Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 542).
 Eingefügt durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
 Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 587).
@@ -122,14 +118,8 @@ Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 587).
 
 615.110
-5
-
-Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im Einzelfall
-an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung
-an die Mindestfinanzierung, die Festlegung des Steuerfusses und die
-Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
-
 § 4a 1) Beiträge zur Senkung der Verschuldung bei Gemeindezusammenschlüssen
+1
 Bei einem Zusammenschluss von Gemeinden senkt der Regierungsrat die
 Nettoschuld je Einwohnerin oder Einwohner der höher verschuldeten Gemeinden
 mittels Beiträgen auf das Niveau der am geringsten verschuldeten Gemeinde.
@@ -145,13 +135,9 @@ jeder Gemeinde,
 b)
 sofern die Gemeinden auf Grund ihrer finanziellen Perspektiven darauf
 angewiesen sind und
-c)
-soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge,
-der Übergangsbeiträge und der zusätzlichen Beiträge über die notwendigen
-Mittel verfügt.
-1
-
-§ 5 2)
+c) 2) soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge
+und der zusätzlichen Beiträge über die notwendigen Mittel verfügt.
+§ 5 3)
 
 ...
 
@@ -159,42 +145,17 @@ Mittel verfügt.
 
 ...
 
-§ 7 4)
+§ 7 3)
 
 ...
-
-1)
-
-2)
-
-3)
-
-4)
-
-Eingefügt durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 587).
-Aufgehoben durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
-Aufgehoben durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
-Aufgehoben durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
-
-3
-
-615.110
 
 § 8
 Vollzug
 1
 Der Regierungsrat erlässt die zum Vollzug von Gesetz und Dekret erforderlichen
 Ausführungsvorschriften, insbesondere über
-a) 1) die Erfassung der Finanzbedarfsgrössen,
-b) 2) die Berechnung zusätzlicher Beiträge und der Beiträge zur Angleichung der
+a) 4) die Erfassung der Finanzbedarfsgrössen,
+b) 4) die Berechnung zusätzlicher Beiträge und der Beiträge zur Angleichung der
 Verschuldung,
 c) 3) ...
 d)
@@ -202,11 +163,37 @@ Ausgaben und Einnahmen, die dem laufenden Rechnungsverkehr oder dem
 Investitionsbereich zuzuordnen sind (Investitionsbegriff),
 e)
 die zusätzlichen Abschreibungen und die Reservebildung.
+
+1)
+
+2)
+3)
+
+4)
+
+Eingefügt durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
+Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 587).
+Fassung vom 21. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-21)
+Aufgehoben durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
+Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 588).
+Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
+Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 588).
+
+3
+
+615.110
 § 9
-Inkrafttreten
+Inkrafttreten und befristete Regelung 1)
+1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 1984 in Kraft.
-1
+2
+Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag gemäss
+§ 2b wird für die Zahlungsjahre 2011 und 2012 auf einen Steuerfuss umgerechnet,
+der 5 Prozentpunkte über dem Kantonsmittel liegt. 2)
 
 Aarau, den 29. Mai 1984
 
@@ -216,19 +203,9 @@ Staatsschreiber
 i.V. SALM
 
 1)
-
 2)
-
-3)
 
 4
 
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
-Aufgehoben durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
+Fassung vom 21. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-21)
+Eingefügt am 21. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-21)
