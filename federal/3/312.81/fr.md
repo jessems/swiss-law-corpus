@@ -5,272 +5,147 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/702"
 title: "Ordonnance du 10 novembre 2004 sur l'investigation secrète (OISec)"
 short: "OISec"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/702/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-702-20050101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/702/20110101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-702-20110101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’investigation secrète
-
 312.81
 
-(OIS)
-du 10 novembre 2004 (Etat le 23 novembre 2004)
+Ordonnance <br>sur l’investigation secrète
+
+(OISec)[^1]
+
+du 10 novembre 2004 (État le 1<sup>er</sup> janvier 2011)
 
 Le Conseil fédéral suisse,
-vu l’art. 9, al. 3, de la loi fédérale du 20 juin 2003 sur l’investigation secrète (loi)1,
+
+vu l’art. 445 du code de procédure pénale (CPP)[^2],[^3]
+
 arrête:
 
-Section 1
+# Section 1[^4] Objet et champ d’application
 
-Champ d’application
+###### Art. 1
 
-Art. 1
-1 La présente ordonnance s’applique dans les procédures pénales fédérales et canto-
+<sup>1</sup> La présente ordonnance contient les dispositions d’exécution relatives à l’investigation secrète en vertu des art. 286 à 298 CPP.
 
-nales.
-2 Les dispositions des sections 4 et 5, qui ne s’appliquent qu’aux procédures pénales
+<sup>2</sup> Les dispositions des sections 4 et 5 ne s’appliquent qu’aux procédures pénales fédérales.
 
-fédérales, sont réservées.
+# Section 2[^5] Dossier
 
-Section 2
+###### Art. 2
 
-Dossier relatif à la mission
+<sup>1</sup> Le dossier relatif à la mission au sens de l’art. 291, al. 2, let. c, CPP, est tenu séparément du dossier relatif à la procédure, de manière à donner à tout moment une vue d’ensemble complète et précise de l’activité de l’agent infiltré. Il est conservé par la police.
 
-Art. 2
-1 Le dossier relatif à la mission au sens de l’art. 9, al. 2, de la loi doit être tenu de
+<sup>2</sup> Si l’agent infiltré est doté d’une identité d’emprunt ou si l’anonymat lui a été garanti, les dossiers pouvant donner des informations sur son identité d’emprunt ou sur sa véritable identité doivent être conservés séparément de ceux concernant la procédure.
 
-telle manière qu’il permette d’avoir à tout moment une vue d’ensemble complète et
-précise de l’activité de l’agent infiltré.
-2 Le dossier contient notamment:
+<sup>3</sup> Les rapports contenant les informations visées à l’art. 291, al. 2, let. d, CPP, et les instructions visées à l’art. 290 CPP font partie du dossier relatif à la procédure.
 
-a.
+# Section 3 Montants nécessaires à la conclusion d’un marché fictif
 
-les pièces relatives à la désignation de l’agent infiltré, à l’identité d’emprunt
-et à l’autorisation d’un juge;
+###### Art. 3 Demandes du ministère public[^6]
 
-b.
+Les demandes que le ministère public adresse à l’Office fédéral de la police en vertu de l’art. 295, al. 1 et 2, CPP, doivent notamment contenir les éléments suivants:[^7]
 
-les instructions de la personne de contact;
+- a. une description du cas;
+- b. le montant souhaité et les coupures requises;
+- c. le nom du collaborateur responsable du dossier;
+- d. la signature de la personne autorisée à signer.
 
-c.
+###### Art. 4[^8] Droits de signature
 
-les rapports de mission de l’agent infiltré;
+<sup>1</sup> Le ministère public communique à l’Office fédéral de la police les noms des personnes autorisées à signer.
 
-d.
+<sup>2</sup> Si cette communication n’a pas été préalablement faite, la demande doit être signée par le procureur.
 
-les procès-verbaux de séances concernant la mission de l’agent infiltré et les
-notes prises à l’occasion de ces séances;
+###### Art. 5 Devise et montant
 
-e.
+<sup>1</sup> La Banque nationale ne fournit que des montants en francs suisses. Le même montant que celui fourni doit être restitué dans la même devise.
 
-le journal de la mission en cours (compte rendu des constatations et des
-informations récoltées, interprétations de l’agent infiltré, contacts).
+<sup>2</sup> Si le ministère public perçoit le montant requis par l’intermédiaire de l’Office fédéral de la police, il doit le restituer, dans sa totalité et en francs suisses, à cet office ou à la Banque nationale.[^9]
 
-RO 2004 4589
-1
-RS 312.8
+<sup>3</sup> Il se charge lui-même de changer le montant dans la devise requise.[^10]
 
-1
+###### Art. 6[^11] Frais
 
-312.81
+Le ministère public requérant supporte les frais de préparation des coupures, ainsi que les autres dépenses liées à leur obtention.
 
-Procédure pénale fédérale
+# Section 4 Dispositions relevant du droit du travail
 
-Section 3
+###### Art. 7 Objet et champ d’application
 
-Montants nécessaires à la conclusion d’un marché fictif
+Les rapports de travail des agents infiltrés et des personnes de contact engagés auprès de la Confédération sont soumis au droit applicable au personnel fédéral. Les dispositions de la présente section sont réservées.
 
-Art. 3
+###### Art. 8 Remboursement des frais supplémentaires
 
-Demandes des cantons
+<sup>1</sup> Les frais des agents infiltrés et des personnes de contact qui ne sont pas couverts par les indemnités prévues dans le droit applicable au personnel fédéral sont remboursés dans la mesure où ils sont indispensables à la conduite des agents infiltrés ou au rôle qu’ils doivent jouer.
 
-Les demandes que les cantons adressent à l’Office fédéral de la police en vertu de
-l’art. 20, al. 2, de la loi doivent notamment contenir les éléments suivants:
-a.
+<sup>2</sup> Les frais supplémentaires doivent être motivés et, dans la mesure du possible, prouvés par des justificatifs.
 
-une description du cas;
+###### Art. 9 Indemnisation des dommages matériels
 
-b.
+La Confédération indemnise les dommages matériels subis par un agent infiltré ou une personne de contact dans l’exercice de ses fonctions, sans faute de leur part.
 
-le montant souhaité et les coupures requises;
+###### Art. 10 Accidents professionnels
 
-c.
+Sont également considérés comme accidents professionnels des agents infiltrés et des personnes de contact les accidents qui surviennent en raison d’une action dirigée contre eux en relation avec leur fonction.
 
-le nom du collaborateur responsable du dossier;
+###### Art. 11 Protection de l’identité véritable
 
-d.
+Lorsque l’employeur, suite à une prestation fournie, représente les droits de l’agent infiltré ou de ses survivants vis-à-vis de tiers, il doit renoncer à faire valoir un dommage:
 
-la signature de la personne autorisée à signer.
+- a. s’il n’est pas possible de garder secrète l’identité véritable de l’agent infiltré, et
+- b. si cette démarche est de nature à mettre sérieusement en danger la vie ou l’intégrité corporelle de l’agent infiltré ou de membres de sa famille.
 
-Art. 4
+###### Art. 12[^12] Autres prestations
 
-Droits de signature
+<sup>1</sup> S’il s’avère indispensable de prendre des mesures visant à protéger la vie et l’intégrité corporelle de l’agent infiltré, de la personne de contact ou d’un membre de leur famille pendant ou après la mission, l’Office fédéral de la police fournit les prestations appropriées ou supporte tout ou partie des coûts.
 
-1 Le commandement de police communique à l’Office fédéral de la police les noms
+<sup>2</sup> Si l’ayant droit cause ou aggrave la mise en danger de la vie ou de l’intégrité corporelle par un comportement fautif intentionnel ou résultant d’une négligence grave, l’Office fédéral de la police peut réduire ses prestations en conséquence ou refuser toute prestation.
 
-des personnes autorisées à signer.
-2 Si cette communication n’a pas été préalablement faite, la demande doit être signée
+<sup>3</sup> La prise en charge des frais n’est possible que pour les mesures pour lesquelles l’Office fédéral de la police a donné préalablement son accord. En cas d’urgence, il est possible de renoncer à un accord préalable.
 
-par le commandant.
-Art. 5
+# Section 5 Employés d’un autre corps de police suisse ou étranger
 
-Devise et montant
+###### Art. 13 Conclusion d’un contrat
 
-1 La Banque nationale ne fournit que des montants en francs suisses. Le même
+<sup>1</sup> Lorsqu’une mission d’un agent infiltré d’un autre corps de police, suisse ou étranger, est prévue conformément à l’art. 287 CPP, l’Office fédéral de la police conclut un contrat de droit public avec le service compétent suisse ou étranger.[^13]
 
-montant que celui fourni doit être restitué dans la même devise.
-2 Si les cantons perçoivent le montant requis par l’intermédiaire de l’Office fédéral
+<sup>2</sup> Ce contrat est soumis au droit suisse. Les accords conclus avec un corps de police étranger sur la base d’un traité international sont réservés.
 
-de la police, ils doivent le restituer, dans sa totalité et en francs suisses, à cet office
-ou à la Banque nationale.
-3 Les corps de police se chargent eux-mêmes de changer le montant dans la devise
+<sup>3</sup> …[^14]
 
-requise.
-Art. 6
+###### Art. 14 Employés d’un corps de police étranger
 
-Frais
+<sup>1</sup>
 
-Les corps de police requérants supportent les frais de préparation des coupures, ainsi
-que les autres dépenses liées à leur obtention.
+Dans le cadre de la politique de la Confédération en matière d’assurance, l’Office fédéral de la police peut, au cas par cas, souscrire au bénéfice des agents infiltrés d’un corps de police étranger en particulier les assurances suivantes:[^15]
 
-Section 4
+- a. pour le risque accident, si l’agent infiltré n’est pas assuré, ou ne l’est pas suffisamment, en vertu du droit applicable;
+- b. pour le risque de dommages causés par l’agent infiltré dans le cadre de l’exécution de sa mission.
 
-Dispositions relevant du droit du travail
-
-Art. 7
-
-Objet et champ d’application
-
-Les rapports de travail des agents infiltrés et des personnes de contact engagés
-auprès de la Confédération sont soumis au droit applicable au personnel fédéral. Les
-dispositions de la présente section sont réservées.
-
-2
-
-Investigation secrète - O
-
-Art. 8
-
-312.81
-
-Remboursement des frais supplémentaires
-
-1 Les frais des agents infiltrés et des personnes de contact qui ne sont pas couverts
-
-par les indemnités prévues dans le droit applicable au personnel fédéral sont remboursés dans la mesure où ils sont indispensables à la conduite des agents infiltrés
-ou au rôle qu’ils doivent jouer.
-2 Les frais supplémentaires doivent être motivés et, dans la mesure du possible,
-
-prouvés par des justificatifs.
-Art. 9
-
-Indemnisation des dommages matériels
-
-La Confédération indemnise les dommages matériels subis par un agent infiltré ou
-une personne de contact dans l’exercice de ses fonctions, sans faute de leur part.
-Art. 10
-
-Accidents professionnels
-
-Sont également considérés comme accidents professionnels des agents infiltrés et
-des personnes de contact les accidents qui surviennent en raison d’une action dirigée
-contre eux en relation avec leur fonction.
-Art. 11
-
-Protection de l’identité véritable
-
-Lorsque l’employeur, suite à une prestation fournie, représente les droits de l’agent
-infiltré ou de ses survivants vis-à-vis de tiers, il doit renoncer à faire valoir un dommage:
-a.
-
-s’il n’est pas possible de garder secrète l’identité véritable de l’agent infiltré,
-et
-
-b.
-
-si cette démarche est de nature à mettre sérieusement en danger la vie ou
-l’intégrité corporelle de l’agent infiltré ou de membres de sa famille.
-
-Art. 12
-
-Autres prestations
-
-1 S’il
-
-s’avère indispensable de prendre des mesures visant à protéger la vie et
-l’intégrité corporelle de l’agent infiltré, de la personne de contact ou d’un membre
-de leur famille pendant ou après la mission, l’autorité de police compétente fournit
-les prestations appropriées ou supporte tout ou partie des coûts.
-
-2 Si la mise en danger de la vie ou de l’intégrité corporelle est causée ou aggravée
-
-par le comportement fautif intentionnel ou résultant d’une négligence grave de
-l’ayant droit, l’autorité de police compétente peut réduire ses prestations en conséquence ou refuser toute prestation.
-3 La prise en charge des frais n’est possible que pour les mesures pour lesquelles
-
-l’autorité de police compétente a donné préalablement son accord. En cas d’urgence,
-il est possible de renoncer à un accord préalable.
-
-3
-
-312.81
-
-Procédure pénale fédérale
-
-Section 5
-
-Employés d’un autre corps de police suisse ou étranger
-
-Art. 13
-
-Conclusion d’un contrat
-
-1 Lorsqu’une intervention d’un agent infiltré d’un autre corps de police, suisse ou
-
-étranger, est prévue conformément à l’art. 15 de la loi, un contrat de droit public est
-conclu avec le service compétent suisse ou étranger.
-2 Ce contrat est soumis au droit suisse. Les accords conclus avec un corps de police
-
-étranger sur la base d’un traité international sont réservés.
-3 Sont habilités à conclure le contrat:
-
-a.
-
-l’Office fédéral de la police;
-
-b.
-
-dans les procédures pénales militaires: l’Office de l’auditeur en chef.
-
-Art. 14
-
-Employés d’un corps de police étranger
-
-1 Dans le cadre de la politique de la Confédération en matière d’assurance, l’autorité
-
-de police compétente peut, au cas par cas, souscrire au bénéfice des agents infiltrés
-d’un corps de police étranger en particulier les assurances suivantes:
-a.
-
-pour le risque accident, si l’agent infiltré n’est pas assuré, ou ne l’est pas suffisamment, en vertu du droit applicable;
-
-b.
-
-pour le risque de dommages causés par l’agent infiltré dans le cadre de
-l’exécution de sa mission.
-
-2 L’autorité de police compétente peut prendre en charge les frais inhérents à la
-
-conclusion d’une assurance-maladie si, en vertu du droit applicable, l’agent infiltré
-est soumis à l’obligation de s’assurer en Suisse.
-
-Section 6
-
-Entrée en vigueur
-
-Art. 15
-La présente ordonnance entre en vigueur le 1er janvier 2005.
-
-4
+<sup>2</sup> L’Office fédéral de la police peut prendre en charge les frais inhérents à la conclusion d’une assurance-maladie si, en vertu du droit applicable, l’agent infiltré est soumis à l’obligation de s’assurer en Suisse.[^16]
+
+# Section 6 Entrée en vigueur
+
+###### Art. 15
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
+
+[^1]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^2]: RS 312.0
+[^3]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^4]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^5]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^6]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^7]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^8]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^9]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^10]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^11]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^12]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^13]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^14]: Abrogé par le ch. II 2 de l'O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5999).
+[^15]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
+[^16]: Nouvelle teneur selon le ch. II 2 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5999).
