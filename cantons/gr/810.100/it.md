@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/41697/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41701/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ proprietà privata, sono destinate all'uso comune.
 
 1) M 13 giu. 1994, 193. PGC 1994/95, 334 (1a lettura), 697 (2a lettura)
 
-1.1.2010
+1.1.2011
 
 1
 
@@ -102,7 +102,7 @@ Cantone dei Grigioni, CSC 812.100; entrata in vigore il 1° settembre 2009
 
 2
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -160,7 +160,7 @@ delle sue acque necessita dell'approvazione del Governo.
 2) CSC 110.100
 3) Abrogazione giusta decreto popolare del 7 febbraio 1999; vedi nota art. 11 cpv. 1
 
-1.1.2010
+1.1.2011
 
 3
 
@@ -239,7 +239,7 @@ cfr. le spiegazioni contenute nel messaggio del Governo del 2 marzo 2004, 144
 
 4
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -293,7 +293,7 @@ Tra più concorrenti per lo sfruttamento della forza idrica dello stesso In caso
 corso d'acqua, il comune deve, all'atto del rilascio come pure del concorrenti
 trasferimento di una concessione, dare la preferenza a quel concorrente
 
-1.1.2010
+1.1.2011
 
 5
 
@@ -363,7 +363,7 @@ Il concessionario deve presentare all'attenzione dei comuni concedenti e
 del Cantone un inventario delle parti d'impianto gravate da riversione
 giusta l'articolo 42 capoverso 1 e 2. In caso di modifiche di fatto o di
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -417,7 +417,7 @@ b) disporre le misure necessarie alla costituzione e al mantenimento
 dello stato prescritto al capoverso 1 ed eventualmente anche a
 decretare esecuzioni d'ufficio a spese del concessionario.
 
-1.1.2010
+1.1.2011
 
 7
 
@@ -484,7 +484,7 @@ calcolano conformemente alla durata di validità derogatoria.
 
 8
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -542,7 +542,7 @@ per stazioni con 50 e più Megawatt (MW) di potenza installata delle
 2) Testo giusta decreto popolare del 7 feb. 1999; vedi nota art. 11 cpv. 1
 3) Introduzione giusta decreto popolare del 7 feb. 1999; vedi nota art. 11 cpv. 1
 
-1.1.2010
+1.1.2011
 
 9
 
@@ -606,7 +606,7 @@ Il Governo regolamenta i particolari.
 
 10
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -661,7 +661,7 @@ Le quote di più comuni si determinano secondo le loro aliquote nella
 forza idrica concessa. L'aliquota del Cantone corrisponde alla metà della
 comproprietà.
 
-1.1.2010
+1.1.2011
 
 11
 
@@ -727,7 +727,7 @@ del Cantone e del concessionario. Questa deve essere eseguita secondo i
 criteri generali di valutazione aziendale riconosciuti al momento.
 2
 Su richiesta del Cantone e dei comuni il concessionario deve in qualsiasi
-momento mettere a disposizione tutta la documentazione e le informa1.1.2010
+momento mettere a disposizione tutta la documentazione e le informa1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -783,7 +783,7 @@ dieci anni prima della scadenza della concessione, i comuni concedenti
 sono tenuti a decidere entro due anni se sono disposti ad esaminare una
 domanda di rinnovo. Se non rispettano questo termine, la durata della
 concessione esistente viene prolungata del periodo che ha superato il termine.
-1.1.2010
+1.1.2011
 
 13
 
@@ -869,7 +869,7 @@ Foglio Ufficiale Cantonale e dai comuni interessati nel modo usuale per il
 luogo.
 1
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -926,7 +926,7 @@ presso il Dipartimento competente. Rimangono riservati gli obblighi legali mezzi
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3417; entrato in vigore il 1° gennaio 2007
-1.1.2010
+1.1.2011
 
 15
 
@@ -995,7 +995,7 @@ sulla espropriazione. 2)
 
 16
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
@@ -1013,27 +1013,26 @@ Disposizioni penali 2)
 
 Art.
 
-72 3)
-
-Art.
-
-73 4)
-
-Art.
-
-74 5)
+72 3) -74 4)
 
 810.100
 
 Art. 75
-Le contravvenzioni alla presente legge, alle sue disposizioni di 6)1. Disposizioni
-esecuzione, alle disposizioni e alle decisioni emanate sulla base di queste, penali
+6)Le contravvenzioni alla presente legge, alle sue disposizioni di esecu- 5)1. Disposizioni
+zione, alle disposizioni e alle decisioni emanate sulla base di queste, sono penali
 a) Multa
-sono punite dal Governo con multa fino a 100 000 franchi.
+punite dal dipartimento competente per lo sfruttamento della forza idrica
+con multa fino a 100 000 franchi.
 2
 Sono punibili le contravvenzioni per negligenza, tentativo e complicità.
-3
-Rimane riservato il diritto del Governo di dichiarare decaduta la concessione nonché il diritto all'esecuzione d'ufficio.
+3 7)
+Nei casi di lieve entità si può prescindere da ogni pena.
+4 8)
+La procedura si conforma alle disposizioni della legge sulla giustizia
+amministrativa.
+5 9)
+Rimane riservato il diritto del Governo di dichiarare decaduta la
+concessione nonché il diritto all'esecuzione d'ufficio.
 1
 
 Art. 76
@@ -1043,9 +1042,7 @@ giuridiche
 giuridica, è multata la persona giuridica.
 2
 Rimane riservata la punizione degli organi agenti o dei rappresentanti.
-Art. 77
-Il Governo può rimuovere a spese dell'autore impianti che sono stati 7)2. Esecuzione
-costruiti in violazione della legge, delle sue disposizioni di esecuzione, d'ufficio
+
 1) Abrogazione giusta art. 19 della legge sull'approvvigionamento elettrico del
 
 Cantone dei Grigioni, CSC 812.100; entrata in vigore il 1° settembre 2009
@@ -1058,22 +1055,36 @@ AGS 2006, FUC 3417; entrata in vigore il 1° gennaio 2007
 4) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3417; entrata in vigore il 1° gennaio 2007
-5) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-
-AGS 2006, FUC 3417; entrata in vigore il 1° gennaio 2007
-6) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+5) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3417; entrato in vigore il 1° gennaio 2007
-7) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+6) Testo giusta numero 22 dell'appendice alla LACPP, FUC 2010, 2471; entrato in
 
-2006, FUC 3417; entrato in vigore il 1° gennaio 2007
-1.1.2010
+vigore il 1° gennaio 2011
+7) Introduzione giusta numero 22 dell'appendice alla LACPP, FUC 2010, 2471;
+
+entrata in vigore il 1° gennaio 2011
+8) Introduzione giusta numero 22 dell'appendice alla LACPP, FUC 2010, 2471;
+
+entrata in vigore il 1° gennaio 2011
+9) Nuova numerazione del capoverso a seguito dell'introduzione dei capoversi 3 e
+
+4
+1.1.2011
 
 17
 
 810.100
 
+1)2. Esecuzione
+
+d'ufficio
+
 Legge sui diritti d'acqua
+
+Art. 77
+Il Governo può rimuovere a spese dell'autore impianti che sono stati
+costruiti in violazione della legge, delle sue disposizioni di esecuzione,
 delle disposizioni e delle decisioni emanate sulla base di queste nonché
 può far ristabilire lo stato originale.
 
@@ -1086,18 +1097,26 @@ esecuzione
 
 Art. 78
 Il Gran Consiglio emana le necessarie disposizioni di esecuzione della
-presente legge. 1) Queste entrano in vigore contemporaneamente alla
+presente legge. 2) Queste entrano in vigore contemporaneamente alla
 legge.
 
 2. Abrogazioni
 
 Art. 79
 La legge sull'utilizzazione delle acque pubbliche del Cantone dei Grigioni
-per l'erezione di impianti idraulici del 18 marzo 1906 2) viene abrogata.
+per l'erezione di impianti idraulici del 18 marzo 1906 3) viene abrogata.
+
+3. Modifica di atti
+legislativi
+
+4. Disposizioni
+transitorie
+a) Concessioni
+non ancora
+rilasciate
 
 Art. 80
-3. Modifica di atti La legge sui comuni del 28 aprile 1974 3) viene modificata come segue:
-legislativi
+La legge sui comuni del 28 aprile 1974 4) viene modificata come segue:
 Art. 9 lett. f.:
 f) il rilascio e la modifica sostanziale di concessioni di sfruttamento
 idrico, la costituzione di altri speciali diritti di congodimento e
@@ -1108,42 +1127,34 @@ d) il rilascio e la modifica sostanziale di concessioni di sfruttamento
 idrico, la costituzione di altri speciali diritti di congodimento con una
 durata di oltre 30 anni nonché l'esercizio del diritto di riversione nel
 quadro della legislazione sul diritto delle acque.
-
-4. Disposizioni
-transitorie
-a) Concessioni
-non ancora
-rilasciate
-
-b) Concessioni
-esistenti
-
-c) Disposizioni
-sulla riversione
-
 Art. 81
 Con l'entrata in vigore della presente legge tutti i progetti per i quali
 occorre una concessione e sui quali le autorità di concessione non si sono
 ancora pronunciate devono essere giudicati secondo le nuove disposizioni.
-Art. 82
-La presente legge viene applicata alle concessioni esistenti per quanto in
-tal modo non vengano lesi diritti acquisiti.
-Art. 83
-1
-Per le concessioni rilasciate prima della revisione parziale del 9 maggio
-1954, restano applicabili le disposizioni sulla riversione di quelle
-1) CSC 810.110
-2) PDG, 348
-3) CSC 175.050
+
+1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3417; entrato in vigore il 1° gennaio 2007
+2) CSC 810.110
+3) PDG, 348
+4) CSC 175.050
 
 18
 
-1.1.2010
+1.1.2011
 
 Legge sui diritti d'acqua
 
 810.100
 
+Art. 82
+La presente legge viene applicata alle concessioni esistenti per quanto in b) Concessioni
+esistenti
+tal modo non vengano lesi diritti acquisiti.
+Art. 83
+1
+Per le concessioni rilasciate prima della revisione parziale del 9 maggio c) Disposizioni
+1954, restano applicabili le disposizioni sulla riversione di quelle sulla riversione
 concessioni. Se tali concessioni prevedono un diritto di riversione, il Cantone partecipa alla riversione, tuttavia solo in ragione della metà, non ancora scaduta, della durata complessiva della concessione. L'articolo 43
 capoverso 2 è applicabile a tali concessioni.
 2
@@ -1166,6 +1177,6 @@ l'accettazione da parte del Popolo.
 
 1) Dichiarata in vigore per il 1o luglio 1995 con DG 20 giugno 1995
 
-1.1.2010
+1.1.2011
 
 19
