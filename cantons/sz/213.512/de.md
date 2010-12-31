@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.512"
 title: "Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/81645/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16564"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 150 Abs. 3 der Gerichtsordnung vom 10. Mai 1974,[^3]
+gestützt auf § 81 Abs. 1 der Justizverordnung vom 18. November 2009,[^3]
 
 beschliesst:
 
@@ -104,9 +104,9 @@ Die Verordnung über die Veröffentlichung von Eigentumsübertragungen von Grund
 
 <sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^12]
 
-[^1]: GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66), vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember 2005 (GS 21-52) und vom 23. Juni 2009 (GS 22-68).
+[^1]: GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66), vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember 2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68) und vom 7. Dezember 2010 (Umsetzung JV, GS 22-129d).
 [^2]: Titel in der Fassung vom 1. Juni 1999.
-[^3]: SRSZ 231.110; in der Fassung gemäss § 240 ZPO (GS 16-563).
+[^3]: Ingress in der Fassung vom 7. Dezember 2010.
 [^4]: Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 1. Juni 1999.
 [^5]: SRSZ 173.111.
 [^6]: Abs. 1 in der Fassung vom 1. Juni 1999. Abs. 2 neu eingefügt am 20. Dezember 2005; bisheriger Abs. 2 wird zu Abs. 3.
@@ -115,4 +115,4 @@ Die Verordnung über die Veröffentlichung von Eigentumsübertragungen von Grund
 [^9]: Neu eingefügt am 1. Juni 1999.
 [^10]: SRSZ 213.211.
 [^11]: In der Fassung vom 1. Juni 1999 wird der bisherige § 6 zu § 7.
-[^12]: 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085) und vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1466) in Kraft gesetzt.
+[^12]: 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1466) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) in Kraft gesetzt.
