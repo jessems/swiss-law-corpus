@@ -1,161 +1,172 @@
 ---
 jurisdiction: "VS"
 number: "177.7"
-title: "Gesetz über den gerichtlichen und administrativen Rechtsbeistand"
+title: "Gesetz über die unentgeltliche Rechtspflege"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/95312/de"
+version: "2011-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.7/versions/1672/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18861"
-format: "pdf"
+format: "lexwork"
 ---
 
 177.7
-- 1-
 
-Gesetz
-über den gerichtlichen und administrativen
-Rechtsbeistand
-vom 29. Januar 1988
+Gesetz<br>über die unentgeltliche Rechtspflege
+
+(GUR)
+
+vom 11.02.2009 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 29 Absatz 3 der Bundesverfassung;
-eingesehen die Artikel 3, 31 Absatz 1 Ziffer 3 und 42 Absatz 1 der Kantonsverfassung;
+
+eingesehen den Artikel 29 Absatz 3 der Bundesverfassung;
+
+eingesehen die Schweizerische Zivilprozessordnung (ZPO);
+
+eingesehen die Schweizerische Strafprozessordnung (StPO);
+
+eingesehen die Artikel 3, 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
-beschliesst:
-Art. 1
-Delegationskompetenz
-Der Staatsrat erlässt mittels Verordnung und indem er den in den Artikeln 2
-und folgende aufgestellten Prinzipien Rechnung trägt, Bestimmungen über
-den Rechtsbeistand in Zivil-, Straf- und Verwaltungssachen, die von Gerichtsund Verwaltungsbehörden behandelt werden.
-Art. 2
-Anspruch auf Rechtsbeistand
-1
-Anspruch auf Rechtsbeistand hat jedermann, dessen Einkommen und Vermögen es ihm nach Deckung der Kosten für seinen Unterhalt und den seiner
-Familie nicht erlauben, die für die Verteidigung seines Falles notwendigen
-Kosten zu garantieren, vorzuschiessen oder zu übernehmen.
-2
-In zivil- und verwaltungsrechtlichen Angelegenheiten darf der Fall der betroffenen Personen nicht zum voraus ohne Aussicht auf Erfolg sein. Im weiteren wird der Vorteil eines Offizialanwalts nur gewährt, wenn die Verteidigung
-der Interessen des Gesuchstellers es notwendig macht.
-3
-In Straffällen hat der Angeschuldigte vor dem Polizeigericht und dem Strafuntersuchungsrichter nur dann Anspruch auf einen Offizial-anwalt, wenn die
-Tat mit einer Freiheitsstrafe bedroht ist oder wenn der Handel besondere
-Schwierigkeiten aufweist. Die sich mit dem Fall befassende Behörde informiert den Angeschuldigten über seinen Anspruch auf einen Offizialanwalt
-und über die Bedingungen, unter denen er gewährt werden kann. Die Zivilpartei hat nur dann Anrecht auf einen Offizialanwalt, wenn der Fall nicht schon
-zum voraus als aussichtslos erscheint.
-Art. 3
-Geltungsbereich des Rechtsbeistandes
-1
-Der vollständige Rechtsbeistand:
-a) befreit den Verbeiständeten von allen Kosten und Gebührenvorschüssen;
 
-177.7
--2b) befreit von der Sicherheitsleistung für Parteientschädigungen;
-c) gewährt dem Verbeiständeten das Recht auf die Dienste eines Offizialanwaltes, welcher vom Staat entschädigt wird:
-– wenn der Verbeiständete unterliegt;
-– wenn die Gegenpartei, welche die Gerichtskosten zu tragen hat, zahlungsunfähig ist.
-2
-Der teilweise Rechtsbeistand gewährt dem Verbeiständeten ganz oder teilweise die eine oder andere dieser Leistungen.
-3
-Der Verbeiständete ist verpflichtet die Kosten und Entschädigung zu denen
-er verurteilt wurde, und welche nicht dem Staat obliegen, zu bezahlen. Der
-Staat zahlt jedoch der Gegenpartei, welche die Sicherheitsleistung nicht verlangen konnte, zum reduzierten Tarif des Rechtsbeistandes, die Parteientschädigung, zu welcher der Verbeiständete verurteilt wurde, und welche dieser
-nicht bezahlen kann.
-Art. 4
-Finanzierung
-1
-Der Rechtsbeistand obliegt dem Staat. Ausgenommen sind jene Fälle, wo
-sich das Verwaltungsverfahren vor der Gemeindebehörde abspielt und Gemeinderecht zur Anwendung gelangt.
-2
-Das Vollzugsorgan der zur Finanzierung verpflichteten Körperschaft kann
-vom Verbeiständeten die Rückerstattung der von ihr erbrachten Leistungen
-verlangen:
-a) wenn sich die wirtschaftliche Situation des Verbeiständeten, welche die
-Gewährung des Rechtsbeistandes ermöglichte, verbessert hat, namentlich
-wenn er am Ende des Prozesses genügende Mittel erhält;
-b) wenn ihm der Rechtsbeistand zu Unrecht gewährt wurde.
-3
-Wenn der Verbeiständete beim Prozessausgang genügende Mittel erhält,
-informiert der Richter das zuständige Organ der zur Finanzierung verpflichteten Körperschaft gleichzeitig mit dem an diese gerichteten Entscheid über die
-Kosten.
-4
-Der Rückerstattungsanspruch verjährt nach Ablauf von zehn Jahren seit Eintritt der Rechtskraft des handelbeendenden Urteils.
-Art. 5
-Verantwortlichkeit
-Der Staat trägt für die vom Offizialanwalt in Ausübung seines Mandates begangenen rechtswidrigen Handlungen eine primäre Verantwortung und verfügt über ein Regressrecht auf ihn.
-Art. 6
-Kostenverzeichnis
-Die Entschädigung des Offizialanwaltes wird durch die Bestimmungen des
-Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichtsoder Verwaltungsbehörden geregelt.
-Art. 7
-Abänderung des geltenden Rechts
-Der Artikel 49 Ziffer 6 der Strafprozessordnung vom 22. Februar 1962 wird
-wie folgt geändert:
+verordnet:
 
-177.7
-- 3Art. 49 Ziff. 6 neu
-Die Staatskasse übernimmt die Kosten und Honorare des amtlichen Verteidigers, soweit dieser sie von seinem Klienten nicht einbringen kann. Diese kann
-ihrerseits vom letzteren die Rückerstattung der von ihr erbrachten Leistungen
-während einer Frist von zehn Jahren verlangen.
-Art. 8
-Inkrafttreten
-Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes und erlässt
-die erforderlichen Ausführungsbestimmungen.
-Art. 9
-Volksabstimmung
-Das vorliegende Gesetz ist der Volksabstimmung unterworfen.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 29. Januar
-1988.
-Der Präsident des Grossen Rates: Edouard Delalay
-Die Schriftführer: Antoine Burrin, Peter Amherd
+# 1 Unentgeltliche Rechtspflege in Zivil- und Strafsachen
 
-Titel und Änderungen
-G über den Anwaltsberuf und den gerichtlichen
-und administrativen Rechtsbeistand vom 29.
-Januar 1988
-1
-G zur Abänderung des VVRG vom 16. Mai 1991:
-n.W .: Art. 30
-2
-Änderung vom 13. November 1995: n.W. Art. 7
-3
-Zivilprozessordnung vom 24. März 1998: n.: Art.
-18bis
-4
-Änderung vom 14. Mai 1998: n.W. Art. 27 bis
-30, 32
-5
-G betreffend den Tarif der Kosten und Entschädigungen vom 14. Mai 1998: a.: Art. 21
-6
-G über den Anwaltsberuf vom 6. Februar 2001:
-neuer Titel und neue Nummerierung
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
+###### Art. 1 \*
 
-Publikation
+<sup>1</sup> Die Bedingungen für die Gewährung der unentgeltlichen Rechtspflege, ihr Geltungsbereich und das anwendbare Verfahren sind enthalten:
 
-In Kraft
+- a) in Zivilsachen in der Schweizerischen Zivilprozessordnung;
+- b) in Strafsachen bei Zuwiderhandlungen gegen das Bundesrecht in der Schweizerischen Strafprozessordnung und in der Schweizerischen Jugendstrafprozessordnung;
+- c) in Strafsachen bei Zuwiderhandlungen gegen das kantonale Recht in der Schweizerischen Strafprozessordnung und in der Schweizerischen Jugendstrafprozessordnung, analog anwendbar.
 
-GS/VS 1989, 12
+# 2 Unentgeltliche Rechtspflege in Verwaltungssachen und auf dem Gebiet der Sozialversicherungen
 
-1.9.1989
+###### Art. 2 Anspruch
 
-GS/VS 1992, 17
-GS/VS 1996, 50
+<sup>1</sup> Eine Person hat Anspruch auf unentgeltliche Rechtspflege, wenn:
 
-1.1.1993
-15.3.1996
+- a) sie nicht über die erforderlichen Mittel verfügt; und
+- b) ihr Rechtsbegehren nicht aussichtslos erscheint.
 
-GS/VS 1998, 92
+<sup>2</sup> Der Vorteil eines unentgeltlichen Rechtsbeistandes wird im Weiteren nur gewährt, wenn es die Verteidigung der Interessen des Gesuchstellers notwendig macht.
 
-1.1.1999
+###### Art. 3 Geltungsbereich
 
-GS/VS 1998, 174
+<sup>1</sup> Die unentgeltliche Rechtspflege umfasst:
 
-1.1.1999
+- a) die Befreiung von Kostenvorschüssen und Vorschüssen als Sicherheitsleistungen;
+- b) die Befreiung von Verfahrenskosten;
+- c) die Bezeichnung eines amtlichen Rechtsbeistandes.
 
-GS/VS 1998, 161
+<sup>2</sup> Sie kann vollständig oder teilweise erteilt werden.
 
-1.1.1999
+###### Art. 4 Gesuch
 
-Abl. Nr. 11/2001
+<sup>1</sup> Die unentgeltliche Rechtspflege kann jederzeit beantragt werden, vor oder nach der Streithängigkeit.
 
-1.6.2002
+###### Art. 5 Dauer
+
+<sup>1</sup> Der Beschluss der Gewährung der unentgeltlichen Rechtspflege wirkt ab dem Tag der Hinterlegung des Gesuches.
+
+<sup>2</sup> Im Beschwerdeverfahren muss ein neues Gesuch um unentgeltliche Rechtspflege gestellt werden.
+
+<sup>3</sup> War der Gesuchsteller ohne sein Verschulden verhindert, seinen Anspruch auf unentgeltliche Rechtspflege rechtzeitig geltend zu machen, muss die zuständige Behörde ihrem Entscheid rückwirkende Geltung verleihen.
+
+###### Art. 6 Entzug
+
+<sup>1</sup> Die angerufene Behörde hat sich während der ganzen Dauer des Verfahrens zu vergewissern, ob die Voraussetzungen des Anspruchs auf unentgeltliche Rechtspflege fortbestehen. Der Verbeiständete hat ihr unverzüglich alle neuen Tatsachen mitzuteilen, die den Anspruch beeinflussen können.
+
+<sup>2</sup> Die unentgeltliche Rechtspflege ist von Amtes wegen oder auf Begehren der Gegenpartei zu entziehen, wenn der Anspruch der unentgeltlich prozessführenden Partei dahinfällt.
+
+<sup>3</sup> Der Entzug ist nur dann rückwirkend, wenn die unentgeltlich prozessführende Partei die zuständige Behörde irregeführt oder es unterlassen hat, ihr rechtzeitig jene Änderungen mitzuteilen, die ihren Anspruch auf unentgeltliche Rechtspflege beeinflussen können.
+
+###### Art. 7 Verfahren
+
+<sup>1</sup> Das Verfahren um Gewährung und Entzug der unentgeltlichen Rechtspflege vor den Verwaltungsbehörden, der öffentlichrechtlichen Abteilung des Kantonsgerichts und der Sozialversicherungsabteilung des Kantonsgerichts richtet sich nach den Regeln des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) und subsidiär nach der Verordnung des Staatsrates.
+
+###### Art. 8 Kostenaufteilung
+
+<sup>1</sup> Unterliegt die unentgeltlich prozessführende Partei, werden die Prozesskosten wie folgt aufgeteilt:
+
+- a) der unentgeltliche Rechtsbeistand wird vom Gemeinwesen entschädigt;
+- b) die Verfahrenskosten gehen zu Lasten des Gemeinwesens;
+- c) die von der Gegenpartei geleisteten Vorschüsse werden ihr zurückerstattet;
+- d) die unentgeltlich prozessführende Partei hat der Gegenpartei die Parteientschädigung zu bezahlen.
+
+<sup>2</sup> Wenn die unentgeltlich prozessführende Partei obsiegt, wird der unentgeltliche Rechtsbeistand durch das Gemeinwesen entschädigt, sofern sich die zur Parteientschädigung verpflichtete Gegenpartei als zahlungsunfähig erweist.
+
+###### Art. 9 Entschädigung
+
+<sup>1</sup> Die Entschädigung des unentgeltlichen Rechtsbeistands wird durch die Bestimmungen des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden geregelt.
+
+###### Art. 10 Rückerstattung
+
+<sup>1</sup> Unter Vorbehalt des Bundesrechts verlangt das zahlungspflichtige Gemeinwesen von der unentgeltlich prozessführenden Partei die Rückerstattung seiner Leistungen:
+
+- a) wenn sich ihre wirtschaftliche Lage, welche die Gewährung der unentgeltlichen Rechtspflege erlaubte, verbessert hat, insbesondere wenn sie durch den Verfahrensausgang genügend Mittel erworben hat;
+- b) wenn ihr zu Unrecht die unentgeltliche Rechtspflege gewährt wurde.
+
+<sup>2</sup> Der Rückerstattungsanspruch verjährt nach Ablauf von zehn Jahren nach Eintritt der Rechtskraft des Urteils.
+
+# 3 Zahlungspflichtiges Gemeinwesen, Vollzugsorgan und Verantwortlichkeit
+
+###### Art. 11 Zahlungspflichtiges Gemeinwesen
+
+<sup>1</sup> In zivil- und strafrechtlichen Angelegenheiten obliegen die unentgeltlichen Rechtspflegeleistungen dem Staat.
+
+<sup>2</sup> In verwaltungsrechtlichen Angelegenheiten obliegen die unentgeltlichen Rechtspflegeleistungen:
+
+- a) dem Staat, oder
+- b) der Munizipalgemeinde für die Fälle, in denen sich das Verfahren unter Anwendung des Gemeinderechts vor einer Gemeindebehörde abwickelt.
+
+###### Art. 12 Vollzugsorgan
+
+<sup>1</sup> Das Vollzugsorgan des zahlungspflichtigen Gemeinwesens ist das mit den Finanzen betraute Departement, wenn die unentgeltliche Rechtspflege dem Staat obliegt, und die Gemeindeverwaltung in den übrigen Fällen.
+
+<sup>2</sup> Das Vollzugsorgan spricht die aus der unentgeltlichen Rechtspflege entstandenen Kosten zu und wacht gemäss der Bundes- und kantonalen Gesetzgebung über die Rückerstattungen. Zu diesem Zweck führt das Vollzugsorgan ein Verzeichnis und ein Fälligkeitsregister.
+
+###### Art. 13 Verantwortlichkeit
+
+<sup>1</sup> Das zahlungspflichtige Gemeinwesen trägt für die vom amtlichen Rechtsbeistand in Ausübung seines Mandates begangenen rechtswidrigen Handlungen eine primäre Verantwortung und verfügt über ein Regressrecht.
+
+# 4 Schlussbestimmungen
+
+###### Art. 14 Vollzug
+
+<sup>1</sup> Der Staatsrat erlässt auf dem Verordnungsweg die Bestimmungen für den Vollzug des vorliegenden Gesetzes.
+
+###### Art. 15 Änderung und Aufhebung des geltenden Rechts
+
+<sup>1</sup> Das Einführungsgesetz zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom 15. November 1996 wird abgeändert.
+
+<sup>2</sup> Das Gesetz über den gerichtlichen und administrativen Rechtsbeistand vom 29. Januar 1988 wird aufgehoben.
+
+###### Art. 16 Übergangsrecht
+
+<sup>1</sup> Die Übergangsbestimmungen der Schweizerischen Zivilprozessordnung und der Schweizerischen Strafprozessordnung gelten für die in Zivil- und Strafsachen hängigen Verfahren der unentgeltlichen Rechtspflege.
+
+<sup>2</sup> Für die beim Inkrafttreten des vorliegenden Gesetzes laufenden Verfahren der unentgeltlichen Rechtspflege in Verwaltungssachen und auf dem Gebiet der Sozialversicherungen ist das alte Recht massgebend.
+
+###### Art. 17 Referendum und Inkrafttreten
+
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+
+<sup>2</sup> Der Staatsrat setzt das Datum seines Inkrafttretens fest.
+
+CSW BO/Abl. 13/2009, 26/2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 11.02.2009 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 13/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Art. 1 | totalrevidiert | BO/Abl. 49/2009, 26/2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 11.02.2009 | 01.01.2011 | Erstfassung | BO/Abl. 13/2009, 26/2010 |
+| Art. 1 | 12.11.2009 | 01.01.2011 | totalrevidiert | BO/Abl. 49/2009, 26/2010 |
