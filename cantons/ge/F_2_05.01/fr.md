@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05.01"
 title: "Règlement d’application de la loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171771/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31069"
 format: "pdf"
 ---
@@ -84,8 +84,8 @@ Chapitre IV Procédure
 Art. 11 Réclamation et recours
 1 Les décisions des communes sont sujettes à réclamation auprès de l'office.
 2 Les réclamations doivent être motivées et adressées par écrit à l'office, dans un délai de 30 jours à compter de la notification de la décision de la commune.
-3 Les décisions de l'office peuvent faire l'objet d'un recours auprès du Tribunal administratif, conformément aux dispositions de la loi sur la procédure administrative, du 12 septembre
-1985, et de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+3 Les décisions de l'office peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (2), conformément aux dispositions de la loi sur la procédure
+administrative, du 12 septembre 1985, et de la loi sur l'organisation judiciaire, du 26 septembre 2010(2).
 Art. 12 Arbitrage
 1 L'office assume l'arbitrage en cas de différends entre communes.
 2 Il rend sa décision après avoir entendu les communes en litige.
@@ -119,8 +119,11 @@ Entrée en vigueur
 01.09.2009
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (11/3)
