@@ -3,552 +3,794 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/186894/de"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
-format: "pdf"
+format: "lexwork"
 ---
 
-1065
-
-Ausserrhodische Gesetzessammlung
-
 142.121
 
-Verordnung
-zum Regierungs- und Verwaltungsorganisationsgesetz (Organisationsverordnung; OrV)
-Änderung vom 11. Dezember 2007
-Der Regierungsrat von Appenzell Ausserrhoden
-beschliesst:
-I.
-Die Verordnung vom 31. Mai 2005 zum Regierungs- und Verwaltungsorganisationsgesetz wird wie folgt geändert:
+Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
-Art. 8
-(Abs. 1 und 3 unverändert)
-2
+(Organisationsverordnung, OrV)
 
-Die Anträge haben sich auf das Wesentliche zu beschränken. Sie beinhalten:
-a) eine Darlegung der Ausgangslage;
-b) die sachbezogenen und rechtlichen Überlegungen;
-c) die finanziellen, personellen und organisatorischen Auswirkungen und die
-Finanzierung;
-d) die Ergebnisse der Mitberichte;
-e) den Beschluss.
+vom 31.05.2005 (Stand 01.01.2011)
 
-Art. 14a
+Der Regierungsrat des Kantons Appenzell A.Rh.,
 
-Beizug von Fachpersonen
+gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom 29. November 2004[^1],
 
-Soweit der Beizug von Fachpersonen (Art. 50 OrG) im Rahmen des Budgets
-erfolgt, bedarf es keiner Einverständniserklärung des Regierungsrates. Davon
-ausgenommen sind Geschäfte von politischer Bedeutung.
+verordnet:
 
-Art. 16
-1
+# (1.) 1. Abschnitt: Regierungsrat
 
-Anträge sind spätestens bis Donnerstagmittag vollständig einzureichen,
-damit sie an der nächsten Sitzung behandelt werden. Davon ausgenommen
-sind Anträge, die neue, totalrevidierte oder wesentlich geänderte kantonale
-1
+## (1.1.) I. Planung
 
-142.121
+###### Art. 1 Geschäftsplanung und Geschäftskontrolle
 
-Organisationsverordnung
+<sup>1</sup> Die Kantonskanzlei erstellt für alle Geschäfte, welche dem Regierungsrat oder dem Kantonsrat vorgelegt werden, aufgrund der Mitteilungen aus den Departementen eine Planung, und sie führt eine Eingangs- und eine Überweisungskontrolle (Geschäftskontrolle). Sie erstellt periodisch Pendenzenlisten.
 
-1065
+<sup>2</sup> Die Departementssekretariate, die Stabsstellen des Regierungsrates sowie die Organisationseinheiten führen eine Geschäftskontrolle für ihre Geschäfte.
 
-Erlasse oder Geschäfte von grundsätzlicher Bedeutung zum Inhalt haben und
-dem Regierungsrat erstmals unterbreitet werden; diese Anträge sind spätestens 7 Tage vor dem beabsichtigten Behandlungstermin einzureichen.
-(Abs. 2 unverändert)
+###### Art. 2 Ereignisse und Absichten
 
-Art. 19
-1
+<sup>1</sup> Die Kantonskanzlei lädt die Departemente und die Stabsstellen des Regierungsrates vierteljährlich ein, über die seit der letzten Berichterstattung erledigten und über neu anstehende Geschäfte zu informieren.
 
-Der Landammann legt zusammen mit der Kantonskanzlei den Ablauf der
-Sitzung (Traktandenliste) fest. Er orientiert sich an folgender Reihenfolge:
-a) Einzeln zu traktandierende Anträge. Darunter fallen:
-– Entscheide in Grundsatz- und Strategiefragen;
-– grundlegende Planungen und Konzepte;
-– Vorlagen an den Kantonsrat;
-– Ausgabenbeschlüsse und Verordnungen im Kompetenzbereich des Regierungsrates;
-– Durchführung von kantonalen Vernehmlassungsverfahren;
-– Verträge;
-– Wahlen und Ernennungen.
-b) Zusammenfassung von Anträgen als Blockgeschäfte. Darunter fallen:
-– Vernehmlassungsverfahren des Bundes;
-– Genehmigungen von Plänen, Erlassen, Gründungen von Körperschaften
-usw.;
-– Feststellungsbeschlüsse;
-– Rekurs-, Beschwerde- und Einspracheentscheide;
-– Vernehmlassungen an Rechtsmittelinstanzen oder Gerichte;
-– Inspektionsberichte;
-– Geschäftsberichte;
-– Einbürgerungen, Adoptionen.
-(lit. c, d und e unverändert)
-(Abs. 2 unverändert)
+<sup>2</sup> Die Kantonskanzlei informiert den Regierungsrat.
 
-2
-
-1065
-
-Art. 27a
-
-Organisationsverordnung
-
-142.121
-
-Entbindung von der Vertretungspflicht
-
-Der Regierungsrat kann auf Antrag eines Mitglieds beschliessen, dieses von
-der Vertretung eines Beschlusses zu entbinden. Die Entbindung ist im Sitzungsjournal zu vermerken. Das entbundene Mitglied hat sich jeder Äusserung über den Beschluss zu enthalten.
+###### Art. 3 Terminplan
 
-Art. 39
-1
+<sup>1</sup> Die Kantonskanzlei führt den Terminplan des Regierungsrates.
 
-Das zuständige Departement oder die zuständige Stabsstelle des Regierungsrates wertet die Stellungnahmen aus und erstellt zuhanden des Regierungsrates einen Auswertungsbericht.
+## (1.2.) II. Sitzungen
 
-2
+###### Art. 4 Sitzungsort
 
-Die Ergebnisse des Vernehmlassungsverfahrens werden in geeigneter Weise
-bekannt gegeben.
+<sup>1</sup> Die Sitzungen des Regierungsrates finden in der Regel im Regierungsgebäude in Herisau statt.
 
-Art. 41
-
-Zusammensetzung
-
-(Abs. unverändert)
-
-Art. 41a
-
-Taggelder und Spesen
-
-1
-
-Mitglieder von ständigen beratenden und von besonderen Kommissionen
-haben Anspruch auf Taggelder und Spesen. Davon ausgenommen sind die
-Mitglieder des Regierungsrates sowie kantonale Angestellte, letztere, soweit
-die Mitgliedschaft im Rahmen der amtlichen Tätigkeit erfolgt; vorbehalten
-bleibt das REIS (Reglement über die Entschädigung von Inkonvenienzen,
-Spesen, Pikettdienst und ausserordentliche Arbeitszeit).
-
-2
-
-Die Taggelder richten sich nach Art. 25c Abs. 2 der Geschäftsordnung des
-Kantonsrates und die Spesen nach Art. 25d – 25f der Geschäftsordnung des
-Kantonsrates.
-
-3
-
-Wer ein Präsidium bekleidet und Anspruch auf Taggelder hat, erhält pro
-Sitzung eine Zulage von Fr. 50.–.
-
-3
-
-142.121
-
-Organisationsverordnung
-
-1065
-
-Art. 42
-1
-
-Den Stabsstellen des Regierungsrates sind folgende Aufgaben zugeteilt:
-a) Kantonskanzlei:
-– Sekretariat von Regierungsrat und Kantonsrat
-– Planung für Regierungsrat und Kantonsrat
-– Verbindung und Koordination zwischen Regierungsrat und Kantonsrat
-– Information und Kommunikation
-– Amtliche Publikationen
-– Wahlen und Abstimmungen
-– Rechtsberatung von Regierungsrat und Kantonsrat
-– Sicherung der dokumentarischen Überlieferung des Kantons
-– Parlamentsdienst inkl. Weibeldienst
-– Sicherstellung von Telefonvermittlungs- und Postdienst
-– Betrieb einer Dienstleistungs- und Materialzentrale
-(lit. b unverändert)
-
-2
-
-Dem Departement Finanzen sind folgende Aufgaben zugeteilt:
-– Führung der Staatsrechnung und Finanzdienste
-– Sicherstellung der Liquidität
-– Verwaltung der Vermögenswerte
-– Erstellung von Budget, Finanzplan und Stellenplan
-– Bewirtschaftung von Verlustscheinen
-– Administrative Leitung der Pensionskasse AR
-– Führung der Pensionskassen-Rechnung
-– Sicherstellung eines einheitlichen Personalwesens
-– Personalrekrutierung
-– Betreuung des Lehrlingswesens
-– Führung eines Case- und Absenzen-Managements
-– Koordination der Aus- und Weiterbildung
-– Personenversicherungen
-– Beschaffung und Betrieb der Informatik
-– Sicherstellung des Telefondienstes (Technik)
-– Veranlagung und Bezug von Steuern
-– Abrechnung mit den Körperschaften
-– Grundstückschätzungen zu Steuerzwecken
-– Finanzaufsicht über die Gemeinden
-– Finanzausgleich Kanton – Gemeinden
-– Verwaltung des Lotteriefonds
-– Erstellung finanzieller Mitberichte
-– Koordination NFA Bund – Kanton
-
-4
-
-1065
-
-Organisationsverordnung
-
-142.121
-
-3
-
-Dem Departement Bildung sind folgende Aufgaben zugeteilt:
-– Planung der Rahmenbedingungen und Wahrnehmung der zugewiesenen
-Aufgaben im Bereich der Volksschule (inklusive Sonderschule)
-– Förderung von Turnen und Sport
-– Administration der Sport-Toto-Beiträge
-– Führung eines Zentrums für Schulpsychologie und therapeutische Dienste
-– Gewährleistung des Zugangs zur tertiären Bildung im Rahmen der gesetzlichen Vorgaben
-– Aufsicht über die Berufsbildung
-– Führung einer Berufs- und Laufbahnberatung
-– Administration der Ausbildungs- und Studienbeiträge
-– Führung einer Mittelschule und Planung der Rahmenbedingungen
-– Führung einer Berufsfachschule und Planung der Rahmenbedingungen
-
-4
-
-Dem Departement Gesundheit sind folgende Aufgaben zugeteilt:
-– Gesundheitsplanung
-– Planung und Sicherstellung der ambulanten und stationären Gesundheitsversorgung
-– Planung der Alters- und Pflegeheimplätze
-– Führung des Spitalverbundes Appenzell Ausserrhoden und Planung der
-Rahmenbedingungen
-– Bewilligung der ausserkantonalen Hospitalisation
-– Bewilligungen für und Aufsicht über die Institutionen des Gesundheitswesens
-– Bewilligungen für und Aufsicht über die Gesundheitsfachpersonen
-– Durchführung der kantonalen Prüfung für Heilpraktikerinnen und Heilpraktiker
-– Aufsicht über den schulärztlichen Dienst
-– Aufsicht über den schulzahnärztlichen Dienst
-– Gesundheitsförderung und Prävention
-– Führung einer Beratungsstelle für Suchtfragen
-– Heilmittelkontrolle
-– Lebensmittelkontrolle
-– Kontrolle der Leichenschauen
-– Sicherstellung des Rettungswesens
-– Sicherstellung des Notfalldienstes
-– Vollzug Epidemiegesetz
-– Vollzug Prämienverbilligung
-– Sozialmedizinische Statistik
-– Bewilligungen, Aufsicht und finanzielles Controlling der sozialen Einrichtungen
-– Führung der IVSE-Verbindungsstelle
-
-5
-
-142.121
-
-Organisationsverordnung
-
-1065
-
-5
-
-Dem Departement Bau und Umwelt sind folgende Aufgaben zugeteilt:
-– Planung, Bau und Unterhalt der Staatsstrassen
-– Wasserbau, Wasserwirtschaft und Hochwasserschutz
-– Amtliche Vermessung und Geoinformation
-– Seilbahnen und Skilifte
-– Enteignungswesen
-– Flurgenossenschaften
-– Planung, Bau, Unterhalt und Verwaltung der kantonalen Liegenschaften,
-Anlagen und Gebäude
-– Wohnbau- und Eigentumsförderung
-– Baulicher Zivilschutz
-– Raumplanung, Natur- und Landschaftsschutz
-– Fuss- und Wanderwege
-– Koordination Baubewilligungsverfahren
-– Umwelt- und Gewässerschutz
-– Energie und Elektrizität
-– Chemikalienrecht
-– Bio- und Gentechnologie
-– Rohrleitungsrecht
-
-7
-
-Dem Departement Sicherheit und Justiz sind folgende Aufgaben zugeteilt:
-– Ausländerfragen, Niederlassung und Aufenthalt
-– Bevölkerungs- und Zivilschutz
-– Datenschutz
-– Eichwesen
-– Fischerei
-– Gastgewerbe, Handel mit alkoholischen Getränken und Handelsgewerbe
-– Gefängnisse
-– Gerichtskasse (Buchhaltung)
-– Hundewesen
-– Jagd
-– Kantonaler Führungsstab
-– Kantonspolizei (öffentliche Ordnung und Sicherheit)
-– Kleinkreditwesen
-– Lotterie, Spiel, Wetten
-– Miete und Pacht
-– Militär
-– Organisation der Strafuntersuchungs- und Anklagebehörden (Staatsanwaltschaft, Verhöramt)
-– Pässe
-– Pilze
-– Preisbekanntgabe
-– Rassismus (Ombudsstelle)
-
-6
-
-1065
-
-Organisationsverordnung
-
-142.121
-
-– Rechtshilfe in Zivil- und Strafsachen
-– Reisendengewerbe
-– Straf- und Massnahmenvollzug
-– Strafverfahren: Amtliche Verteidigung, unentgeltliche Rechtspflege
-– Strafregister: kantonale Koordinationsstelle
-– Strassenverkehr/ Fahrzeugabgaben
-– Schutzaufsicht und Bewährungshilfe
-– Waffen und Munition
-– Wehrpflichtersatzabgabe
-– Wirtschaftliche Landesversorgung
-8
-
-Dem Departement Inneres und Kultur sind folgende Aufgaben zugeteilt:
-– Aufsicht über Gemeinden und Körperschaften des öffentlichen Rechts
-– Aufsicht über das Grundbuch (ohne Vermessung)
-– Stiftungsaufsicht
-– Erbwesen
-– Zivilrechtspflege (Namensänderungen, Adoptionen, Vormundschaft, Zivilstandsdienst)
-– Bürgerrecht
-– Sozialhilfe
-– Sozialversicherung
-– Opferhilfe
-– Statistik
-– Allgemeine Kulturpflege
-– Kantonsbibliothek
-– Denkmalpflege
-– Gleichstellung
-– Familienfragen
-(Abs. 6 unverändert)
-
-Art. 43
-Der Regierungsrat überprüft die Aufgaben des Kantons und ihre Erfüllung
-sowie die Organisation der kantonalen Verwaltung regelmässig auf ihre Notwendigkeit und ihre Übereinstimmung mit den Zielen, die sich aus Verfassung
-und Gesetz ergeben.
-
-7
-
-142.121
-
-Organisationsverordnung
-
-1065
-
-Art. 44
-1
-
-Die Stabsstellen des Regierungsrates sind wie folgt gegliedert:
-
-a) Kantonskanzlei
-Info und Kommunikation
-Staatsarchiv
-Dienstleistungs- und Materialzentrale
-Parlamentsdienste / Kanzleidienste
-(lit. b unverändert)
-6
-
-Departement Volks- und Landwirtschaft
-a) Das Departement Volks- und Landwirtschaft ist wie folgt gegliedert:
-Departementssekretariat
-Amt für Wirtschaft
-Arbeitsamt/Arbeitslosenkasse
-Regionales Arbeitsvermittlungszentrum
-Arbeitsinspektorat
-Handelsregisteramt
-Landwirtschaftsamt
-Bildung und Beratung
-Direktzahlungen und Tierzucht
-Kreditkasse / Strukturbeiträge
-Zentralstelle Pflanzenschutz
-Veterinäramt
-Oberforstamt
-(lit. b unverändert)
-
-8
-
-1065
-
-Organisationsverordnung
-
-142.121
-
-7
-
-Departement Sicherheit und Justiz
-a) Das Departement Sicherheit und Justiz ist wie folgt gegliedert:
-Departementssekretariat
-Amt für Militär und Bevölkerungsschutz
-Militärverwaltung
-Wehrpflichtersatz
-Zivilschutzverwaltung
-Kantonspolizei
-Kommandodienste
-Kriminalpolizei
-Regional-/Verkehrspolizei
-Sicherheitspolizei
-Strafanstalt Gmünden
-Verwaltungspolizei
-Amt für Ausländerfragen
-Markt und Gewerbe
-Strassenverkehrsamt
-Jagdverwaltung
-Justizsekretariat
-b) Dem Departement Sicherheit und Justiz ist zugeordnet:
-Assekuranz
-Feuerschutzamt
-Schlichtungsstelle für Mietsachen
-Staatsanwaltschaft
-Jugendanwaltschaft
-Verhöramt
-
-8
-
-Departement Inneres und Kultur
-a) Das Departement Inneres und Kultur ist wie folgt gegliedert:
-Departementssekretariat
-Zivilstands- und Bürgerrechtsdienst
-Betreuungsdienst
-DGZ Alpenblick
-Grundbuchinspektorat
-Amt für Kultur
-Kantonsbibliothek
-Denkmalpflege
-Kulturförderung
-Fachstelle für Familien und Gleichstellung
-Fachstelle für Sozialhilfe und Sozialarbeit
-Stiftungsaufsicht
-(lit. b unverändert)
-(Abs. 2, 3, 4 und 5 unverändert)
-9
-
-142.121
-
-Organisationsverordnung
-
-1065
-
-Abschnitt 4a: Administrativuntersuchung
-
-Art. 45a
-
-Zweck
-
-1
-
-Die Administrativuntersuchung ist ein spezielles Verfahren der Kontrolle, mit
-dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse
-ein Einschreiten von Amtes wegen erfordert.
-
-2
-
-Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung aufgrund des Personalgesetzes sowie
-strafrechtliche Verfahren bleiben vorbehalten.
-
-3
-
-Eine Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der parlamentarischen Aufsichtsorgane behindern.
-Art. 45b
-
-Anordnung
-
-1
-
-Administrativuntersuchungen werden vom Regierungsrat angeordnet. Er
-erteilt dem Untersuchungsorgan einen schriftlichen Untersuchungsauftrag
-und gibt den betroffenen Organisationseinheiten die Eröffnung der Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
-
-2
-
-Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und
-Einsichtsrechte der Untersuchungsorgane sowie über die Auskunftspflicht
-der betroffenen Angestellten. Die in die Administrativuntersuchung einbezogene Angestellten des Kantons sind verpflichtet, an der Feststellung des
-Sachverhaltes mitzuwirken.
-
-3
-
-Mit der Untersuchung können Personen ausserhalb der kantonalen Verwaltung beauftragt werden.
-
-Art. 45c
-1
-
-Durchführung
-
-Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan
-der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege1). Ausgenommen ist die Zeugeneinvernahme.
-
-1)
-
-bGS 143.1
-
-10
-
-1065
-
-Organisationsverordnung
-
-142.121
-
-2
-
-Das Untersuchungsorgan weist die Personen, die befragt werden sollen,
-darauf hin, dass sie die Aussage verweigern können, wenn sie sich mit dieser
-im Hinblick auf ein Disziplinar- oder Strafverfahren selbst belasten würden. Es
-weist Personen ausserhalb der kantonalen Verwaltung, die befragt werden
-sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
-
-3
-
-Die in die Administrativuntersuchung einbezogenen Personen haben Gelegenheit, alle Akten, die sie betreffen, einzusehen und dazu Stellung zu nehmen. Sie haben Anspruch auf rechtliches Gehör und können sich vertreten
-und verbeiständen lassen.
-
-4
-
-Zeigt sich im Verlauf der Administrativuntersuchung, dass Informationen, die
-unter die Schweigepflicht fallen, aus anderen Departementen oder den Stabsstellen des Regierungsrates notwendig sind, so hat das Untersuchungsorgan
-vorgängig das Einverständnis der Vorsteherin oder des Vorstehers des Departements oder des Landammanns einzuholen.
-
-Art. 45d
-
-Ergebnisse
-
-1
-
-Das Untersuchungsorgan liefert der anordnenden Stelle sämtliche Untersuchungsakten sowie einen Bericht ab.
-
-2
-
-Es stellt im Bericht den Ablauf sowie die Ergebnisse der Untersuchung dar
-und präsentiert Vorschläge für das weitere Vorgehen.
-
-3
-
-Der Regierungsrat informiert die in eine Administrativuntersuchung einbezogenen Behörden und Personen über das Ergebnis und entscheidet über die
-Folgen der Administrativuntersuchung.
-
-4
-
-Die Ergebnisse einer Administrativuntersuchung können zum Anlass für die
-Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen
-werden.
-
-II.
-Die Änderung tritt am 1. Januar 2008 in Kraft.
-
-11
+<sup>2</sup> Die Sitzungen sind nicht öffentlich.
+
+###### Art. 5 Sitzungstag
+
+<sup>1</sup> Der Regierungsrat tritt in der Regel am Dienstag zu seiner wöchentlichen Sitzung zusammen.
+
+<sup>2</sup> Er legt jeweils für ein Kalenderjahr die Daten der ordentlichen Sitzungen fest.
+
+###### Art. 6 Weibeldienst
+
+<sup>1</sup> Die Kantonskanzlei besorgt den Weibeldienst.
+
+## (1.3.) III. Vorbereitung der Geschäfte
+
+###### Art. 7 Zuweisung
+
+<sup>1</sup> Eingaben an den Regierungsrat werden durch die Kantonskanzlei dem zuständigen Departement zur Berichterstattung und Antragstellung an den Regierungsrat oder zur selbständigen Erledigung überwiesen. Ausgenommen sind Geschäfte, die
+
+- a) ohne weiteres durch die Kantonskanzlei erledigt werden können, oder
+- b) keiner weiteren Abklärung bedürfen und dem Regierungsrat direkt zur Behandlung unterbreitet werden können.
+
+<sup>2</sup> Befindet sich das zuständige Mitglied des Regierungsrates im Ausstand, wird das Geschäft der Stellvertretung überwiesen.
+
+<sup>3</sup> Eingaben, die den Regierungsrat betreffen und bei den Departementen eingehen, sind der Kantonskanzlei zu überweisen.
+
+###### Art. 8 Anträge
+
+<sup>1</sup> Die Berichterstattung und Antragstellung an den Regierungsrat (Antrag) erfolgt in Form eines Beschlussentwurfs. Antragsberechtigt sind die Mitglieder des Regierungsrates sowie die Ratschreiberin oder der Ratschreiber.
+
+<sup>2</sup> Die Anträge haben sich auf das Wesentliche zu beschränken. Sie beinhalten:
+
+- a) eine Darlegung der Ausgangslage;
+- b) die sachbezogenen und rechtlichen Überlegungen;
+- c) \* die finanziellen, personellen und organisatorischen Auswirkungen und die Finanzierung;
+- d) die Ergebnisse der Mitberichte;
+- e) den Beschluss.
+
+<sup>3</sup> Die Kantonskanzlei kann Weisungen erlassen und elektronische Vorlagen als verbindlich erklären.
+
+###### Art. 9 Mitberichtsverfahren a) Zweck
+
+<sup>1</sup> Das Mitberichtsverfahren bezweckt, die Vorbereitung von Regierungsratsgeschäften auf Stufe Departement und Stabsstellen des Regierungsrates zu koordinieren sowie die Meinungsbildung und Beschlussfassung durch den Regierungsrat zu erleichtern.
+
+###### Art. 10 b) Vorgehen
+
+<sup>1</sup> Verantwortlich für die Durchführung des Verfahrens ist die antragstellende Stelle.
+
+<sup>2</sup> Die mitinteressierten Departemente oder Stabsstellen des Regierungsrates werden unter Ansetzung einer angemessenen Frist zur Stellungnahme eingeladen.
+
+<sup>3</sup> Als mitinteressiert gilt, wer einen fachlichen Bezug zum Geschäft hat.
+
+###### Art. 11 c) Mitbericht
+
+<sup>1</sup> Der Mitbericht ist kurz und klar zu fassen. Er hat einen Antrag zu enthalten.
+
+<sup>2</sup> Allfällige Differenzen werden so weit wie möglich in einer Konsultation bereinigt.
+
+<sup>3</sup> Anstelle des schriftlichen Mitberichts können Arbeitsgruppen eingesetzt werden. Das Protokoll ersetzt den Mitbericht.
+
+###### Art. 12 d) Finanzieller Mitbericht
+
+<sup>1</sup> Für Geschäfte mit einmaligen Netto-Ausgaben über Fr. 100 000.– und solchen mit wiederkehrenden Netto-Ausgaben über Fr. 50 000.– ist ein finanzieller Mitbericht des Departements Finanzen einzuholen. Bei Geschäften des Departements Finanzen ist der finanzielle Mitbericht durch die Stellvertretung zu erstellen.
+
+<sup>2</sup> Für die Beurteilung der finanziellen Auswirkungen eines Geschäftes sind insbesondere folgende Angaben aufzuzeigen:
+
+- a) das Netto-Ergebnis;
+- b) der Finanzierungsnachweis;
+- c) Budgetfreigabe oder Nachtragskredit;
+- d) die Auswirkungen auf die laufende Rechnung, den Finanzplan und die Investitionsrechnung.
+
+<sup>3</sup> Bei Investitionen sind zudem die wiederkehrenden Kosten wie Betriebs- und Unterhaltskosten sowie die Abschreibungen darzustellen.
+
+<sup>4</sup> Bei Geschäften, die zusätzlich organisatorische Veränderungen bedingen, sind die Auswirkungen auf die Ablauforganisation, die Aufgabenerfüllung und die Stellenbesetzung zu beschreiben.
+
+<sup>5</sup> Der Antrag ist dem Departement Finanzen mindestens zwei Wochen vor dem Abgabetermin zuzustellen.
+
+###### Art. 13 e) Ergebnis
+
+<sup>1</sup> Die Ergebnisse des Mitberichtsverfahrens sind in den Anträgen zu erwähnen.
+
+<sup>2</sup> Die Mitberichte oder das Protokoll sind den Unterlagen beizulegen.
+
+###### Art. 14 Vorprüfung von Erlassen und Änderungen von Erlassen
+
+<sup>1</sup> Neue Erlasse oder Änderungen von Erlassen sind der Kantonskanzlei mindestens zwei Wochen vor dem Abgabetermin zur formellen und materiellen Vorprüfung einzureichen.
+
+<sup>2</sup> Differenzen werden so weit wie möglich in einer Konsultation bereinigt.
+
+###### Art. 14a \* Beizug von Fachpersonen
+
+<sup>1</sup> Soweit der Beizug von Fachpersonen (Art. 50 OrG) im Rahmen des Budgets erfolgt, bedarf es keiner Einverständniserklärung des Regierungsrates. Davon ausgenommen sind Geschäfte von politischer Bedeutung.
+
+## (1.4.) IV. Einreichung und Zustellung der Geschäfte
+
+###### Art. 15 Einreichung a) Allgemein
+
+<sup>1</sup> Die unterzeichneten Anträge samt Beilagen sind der Kantonskanzlei einzureichen. \*
+
+<sup>2</sup> Anträgen, die zuhanden des Kantonsrates verabschiedet werden, ist zudem der Entwurf eines Berichts und Antrags an den Kantonsrat beizulegen.
+
+<sup>3</sup> Die Anträge sowie jene Beilagen, die den Mitgliedern des Regierungsrates zugestellt werden, sind der Kantonskanzlei gleichzeitig in elektronischer Form zu übermitteln. \*
+
+###### Art. 16 b) Abgabetermin
+
+<sup>1</sup> Anträge sind spätestens bis Donnerstagmittag vollständig einzureichen, damit sie an der nächsten Sitzung behandelt werden. Davon ausgenommen sind Anträge, die neue, totalrevidierte oder wesentlich geänderte kantonale Erlasse oder Geschäfte von grundsätzlicher Bedeutung zum Inhalt haben und dem Regierungsrat erstmals unterbreitet werden; diese Anträge sind spätestens 7 Tage vor dem beabsichtigten Behandlungstermin einzureichen. \*
+
+<sup>2</sup> Verspätet eingereichte Anträge werden erst an der darauffolgenden Sitzung behandelt; der Landammann kann Ausnahmen zulassen.
+
+###### Art. 17 c) Tischmappe
+
+<sup>1</sup> Anträge, welche nicht von wesentlicher Bedeutung oder politischer Tragweite sind, aber eine ausgewiesene zeitliche Dringlichkeit aufweisen, können bis spätestens Montag-Mittag der Kantonskanzlei zur Behandlung an der nächsten Sitzung eingereicht werden. Gleiches gilt für die Bestimmung von Delegationen oder Terminen.
+
+<sup>2</sup> Traktandenlisten von Fach- bzw. Direktorenkonferenzen sowie weiteren Vertretungen des Regierungsrates sind in der Tischmappe aufzulegen.
+
+<sup>3</sup> Die Anträge sowie alle Beilagen sind in einfacher Ausfertigung einzureichen.
+
+###### Art. 18 Zurückweisung
+
+<sup>1</sup> Anträge, die formale Mängel aufweisen, kann die Ratschreiberin oder der Ratschreiber an die Antragstellerin oder den Antragsteller zurückweisen.
+
+###### Art. 19 Traktandenliste
+
+<sup>1</sup> Der Landammann legt zusammen mit der Kantonskanzlei den Ablauf der Sitzung (Traktandenliste) fest. Er orientiert sich an folgender Reihenfolge:
+
+- a) \* Einzeln zu traktandierende Anträge. Darunter fallen:
+  -  Entscheide in Grundsatz- und Strategiefragen;
+  -  grundlegende Planungen und Konzepte;
+  -  Vorlagen an den Kantonsrat;
+  -  Ausgabenbeschlüsse und Verordnungen im Kompetenzbereich des Regierungsrates;
+  -  Durchführung von kantonalen Vernehmlassungsverfahren;
+  -  Verträge;
+  -  Wahlen und Ernennungen.
+- b) \* Zusammenfassung von Anträgen als Blockgeschäfte. Darunter fallen:
+  -  Vernehmlassungsverfahren des Bundes;
+  -  Genehmigungen von Plänen, Erlassen, Gründungen von Körperschaften, usw.;
+  -  Feststellungsbeschlüsse;
+  -  Rekurs-, Beschwerde- und Einspracheentscheide;
+  -  Vernehmlassungen an Rechtsmittelinstanzen oder Gerichte;
+  -  Inspektionsberichte;
+  -  Geschäftsberichte;
+  -  Einbürgerungen, Adoptionen.
+- c) Tischmappe;
+- d) Mitteilungen aus den Departementen und den Stabsstellen des Regierungsrates;
+- e) Allgemeine Umfrage.
+
+<sup>2</sup> Andere Traktanden bettet er nach freiem Ermessen in den Ablauf ein.
+
+###### Art. 20 Zustellung der Anträge
+
+<sup>1</sup> Die Zustellung der Anträge, bei Blockgeschäften mit den wichtigsten Beilagen, und der Traktandenliste an die Mitglieder des Regierungsrates erfolgt durch die Kantonskanzlei bis Donnerstag-Abend.
+
+###### Art. 21 Weitere Unterlagen
+
+<sup>1</sup> Unterlagen von allgemeinem Interesse können der Kantonskanzlei eingereicht werden. Sie werden je nach Anfall in einer Lesemappe zusammengefasst und bei den Mitgliedern des Regierungsrates in Zirkulation gesetzt.
+
+## (1.5.) V. Durchführung der Sitzung
+
+###### Art. 22 Teilnahme
+
+<sup>1</sup> Die Mitglieder des Regierungsrates und der Ratschreiber oder die Ratschreiberin sind zur Teilnahme an den Sitzungen des Regierungsrates verpflichtet. Im Verhinderungsfall ist der Landammann zu informieren.
+
+###### Art. 23 Behandlung der Geschäfte
+
+<sup>1</sup> Ordnungsgemäss eingereichte Anträge werden durch den Landammann aufgerufen, behandelt und durch Beschluss erledigt. Dabei werden
+
+- a) die einzeln traktandierten Geschäfte sowie die Anträge in der Tischmappe einzeln beraten und beschlossen und
+- b) die Anträge der Blockgeschäfte nur einzeln beraten und beschlossen, wenn ein entsprechender Antrag gestellt wird. Ansonsten gelten sie als beschlossen.
+
+<sup>2</sup> Anträge einer abwesenden Antragstellerin oder eines abwesenden Antragstellers werden nur behandelt, sofern sie oder er zustimmt.
+
+###### Art. 24 Eintreten und Detailberatung a) Allgemein
+
+<sup>1</sup> Eintreten gilt als beschlossen, wenn kein Antrag auf Nichteintreten gestellt wird. Eintreten ist in den Fällen von Art. 39 der Geschäftordnung des Kantonsrates[^2] obligatorisch.
+
+<sup>2</sup> Ein Antrag kann artikelweise, abschnittsweise oder gesamthaft beraten werden.
+
+<sup>3</sup> Das Wort erhält – soweit es zur Ergänzung des schriftlichen Antrages notwendig ist – vorab die Antragstellerin oder der Antragsteller. Anschliessend erteilt der Landammann das Wort nach der Reihenfolge der Anmeldungen.
+
+###### Art. 25 b) Rückzug und Rückweisung
+
+<sup>1</sup> Die Antragstellerin oder der Antragsteller ist berechtigt, den eingereichten Antrag zurückzuziehen, solange der Regierungsrat noch keinen Beschluss gefasst hat.
+
+<sup>2</sup> Der Regierungsrat kann Anträge an die antragstellende Stelle zurückweisen und allenfalls Handlungsanweisungen erteilen.
+
+###### Art. 26 c) Abstimmungen
+
+<sup>1</sup> Ist ein Geschäft unbestritten, gilt der Antrag ohne Abstimmung als angenommen.
+
+<sup>2</sup> Bestrittene Geschäfte werden zur Abstimmung gebracht. Die Abstimmungen erfolgen offen und durch Handzeichen. Die Reihenfolge richtet sich sinngemäss nach den entsprechenden Bestimmungen der Geschäftsordnung des Kantonsrates[^3].
+
+###### Art. 27 d) Wahlen
+
+<sup>1</sup> Die Wahlen erfolgen offen und durch Handzeichen.
+
+<sup>2</sup> Soweit kein Mitglied des Regierungsrates etwas anderes verlangt, ist die gesamthafte Bestätigung von bisherigen Mitgliedern zulässig. Die Präsidentin oder der Präsident wird in jedem Fall einzeln gewählt.
+
+###### Art. 27a \* Entbindung von der Vertretungspflicht
+
+<sup>1</sup> Der Regierungsrat kann auf Antrag eines Mitglieds beschliessen, dieses von der Vertretung eines Beschlusses zu entbinden. Die Entbindung ist im Sitzungsjournal zu vermerken. Das entbundene Mitglied hat sich jeder Äusserung über den Beschluss zu enthalten.
+
+###### Art. 28 Sitzungsjournal
+
+<sup>1</sup> Die Ratschreiberin oder der Ratschreiber führt während den Verhandlungen ein Sitzungsjournal, welches die Namen der Anwesenden, die Titel der Geschäfte, die Beschlüsse sowie allfällige Bemerkungen zu den Verhandlungen enthält. Das Sitzungsjournal ist nur den Mitgliedern des Regierungsrates zugänglich.
+
+<sup>2</sup> Nichteintretensentscheide, der Rückzug von Geschäften und Rückweisungen einschliesslich allfälliger Handlungsanweisungen werden im Sitzungsjournal vermerkt.
+
+## (1.6.) VI. Nachbereitung der Sitzung
+
+###### Art. 29 Protokoll
+
+<sup>1</sup> Die Kantonskanzlei bereinigt die Beschlussentwürfe. Die Sammlung der bereinigten Beschlussentwürfe (Beschlüsse) gilt als Protokoll.
+
+<sup>2</sup> Die Protokolle werden jahrgangsweise mit einer fortlaufenden Nummer versehen und registriert. Sie werden in der Kantonskanzlei einschliesslich der zugehörigen Akten aufbewahrt.
+
+<sup>3</sup> Sie werden zudem in elektronischer Form archiviert.
+
+###### Art. 30 Eröffnung
+
+<sup>1</sup> Die Kantonskanzlei eröffnet die Beschlüsse spätestens eine Woche nach der Sitzung mittels Protokollauszug oder ausnahmsweise durch besondere Mitteilung.
+
+<sup>2</sup> Eine nach Art. 15 Abs. 3 OrG zu Protokoll gegebene abweichende Meinung wird nicht eröffnet.
+
+###### Art. 31 Information
+
+<sup>1</sup> Der Regierungsrat orientiert die Öffentlichkeit über Beschlüsse von allgemeinem Interesse durch Medienmitteilungen, Medienkonferenzen oder mittels elektronischer Hilfsmittel.
+
+<sup>2</sup> Die Departemente sind befugt, aus ihrem Zuständigkeitsbereich Medienmitteilungen zu erlassen und Medienkonferenzen durchzuführen oder die Öffentlichkeit mittels elektronischer Hilfsmittel zu orientieren. Die Kantonskanzlei ist vorgängig zu informieren.
+
+<sup>3</sup> Der Regierungsrat kann für die Information des Kantonsrates spezielle Anlässe durchführen. Bei Geschäften im Kompetenzbereich des Kantonsrates ist Rücksprache mit dem Büro des Kantonsrates zu halten.
+
+###### Art. 32 Verwahrung
+
+<sup>1</sup> Hat ein Mitglied des Regierungsrates die Verwahrung gegen einen Beschluss erklärt, hat es das Recht, die Verwahrung einschliesslich einer kurzen Begründung gegen aussen zu erklären.
+
+# (2.) 2. Abschnitt: Kantonale Vernehmlassungsverfahren
+
+###### Art. 33 Grundsatz
+
+<sup>1</sup> Im Vernehmlassungsverfahren werden kantonale Behörden, die Gemeinden, politische Parteien und weitere interessierte Kreise zu politisch bedeutsamen Vorlagen angehört.
+
+###### Art. 34 Planung
+
+<sup>1</sup> Die Kantonskanzlei erstellt in Absprache mit den Departementen halbjährlich die Liste der geplanten Vernehmlassungsverfahren und gibt sie den Gemeinden, den politischen Parteien, der Vertretung der parteiunabhängigen Mitglieder des Kantonsrates sowie den Medien ab.
+
+###### Art. 35 Einleitung
+
+<sup>1</sup> Der Regierungsrat beschliesst über die Durchführung.
+
+<sup>2</sup> Er bestimmt insbesondere:
+
+- a) den Kreis der Einzuladenden;
+- b) die Frist, die zwei Monate nur in Ausnahmefällen unterschreiten soll;
+- c) die abzugebenden Unterlagen.
+
+###### Art. 36 Durchführung
+
+<sup>1</sup> Die Durchführung ist Sache des zuständigen Departements oder der zuständigen Stabsstelle des Regierungsrates.
+
+<sup>2</sup> Die Einleitung eines Vernehmlassungsverfahrens ist im Amtsblatt zu publizieren.
+
+###### Art. 37 Stellungnahmen
+
+<sup>1</sup> Die Stellungnahmen sind schriftlich einzureichen.
+
+<sup>2</sup> Der Regierungsrat kann anstelle des schriftlichen Verfahrens zu einer konferenziellen Anhörung einladen. Über die Anhörung wird ein Protokoll geführt.
+
+###### Art. 38 Abgabe von Unterlagen
+
+<sup>1</sup> Organisationen und Einzelpersonen, die nicht zum Kreis der Eingeladenen gehören, werden auf Verlangen im Einzelfall mit den Vernehmlassungsunterlagen bedient. Sie können ebenfalls eine schriftliche Stellungnahme einreichen.
+
+<sup>2</sup> Die Einreichung einer Stellungnahme begründet keinen Anspruch auf eine Antwort oder zusätzliche Anhörung.
+
+###### Art. 39 Auswertung
+
+<sup>1</sup> Das zuständige Departement oder die zuständige Stabsstelle des Regierungsrates wertet die Stellungnahmen aus und erstellt zu Handen des Regierungsrates einen Auswertungsbericht.
+
+<sup>2</sup> Die Ergebnisse des Vernehmlassungsverfahrens werden in geeigneter Weise bekannt gegeben. \*
+
+###### Art. 40 Andere Formen der Konsultation
+
+<sup>1</sup> Im Vorverfahren können die Departemente und die Stabsstellen des Regierungsrates interessierte Kreise auch ausserhalb eines Vernehmlassungsverfahrens konsultieren.
+
+<sup>2</sup> Im Antrag an den Regierungsrat ist das Ergebnis der Konsultation in geeigneter Form darzustellen.
+
+# (3.) 3. Abschnitt: Kommissionen
+
+###### Art. 41 Zusammensetzung \*
+
+<sup>1</sup> Bei der Besetzung der ständigen beratenden Kommissionen und der besonderen Kommissionen ist auf eine angemessene Berücksichtigung der Interessengruppen, Altersgruppen und Geschlechter zu achten.
+
+###### Art. 41a \* Taggelder und Spesen
+
+<sup>1</sup> Mitglieder von ständigen beratenden und von besonderen Kommissionen haben Anspruch auf Taggelder und Spesen. Davon ausgenommen sind die Mitglieder des Regierungsrates sowie kantonale Angestellte, letztere, soweit die Mitgliedschaft im Rahmen der amtlichen Tätigkeit erfolgt; vorbehalten bleibt das REIS (Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit).
+
+<sup>2</sup> Die Taggelder richten sich nach Art. 25c Abs. 2 der Geschäftsordnung des Kantonsrates und die Spesen nach Art. 25d–25f der Geschäftsordnung des Kantonsrates.
+
+<sup>3</sup> Wer ein Präsidium bekleidet und Anspruch auf Taggelder hat, erhält pro Sitzung eine Zulage von Fr. 50.–.
+
+# (4.) 4. Abschnitt: Kantonale Verwaltung und Konferenz der Departementssekretärinnen und Departementssekretäre
+
+###### Art. 42 Staatsaufgaben
+
+<sup>1</sup> Den Stabsstellen des Regierungsrates sind folgende Aufgaben zugeteilt:
+
+- a) \* Kantonskanzlei:
+  -  Sekretariat von Regierungsrat und Kantonsrat
+  -  Planung für Regierungsrat und Kantonsrat
+  -  Verbindung und Koordination zwischen Regierungsrat und Kantonsrat
+  -  Information und Kommunikation
+  -  Amtliche Publikationen
+  -  Wahlen und Abstimmungen
+  -  Rechtsberatung von Regierungsrat und Kantonsrat
+  -  Begleitende Rechtsetzung
+  -  Sicherung der dokumentarischen Überlieferung des Kantons
+  -  Parlamentsdienst inkl. Weibeldienst
+  -  Sicherstellung von Telefonvermittlungs- und Postdienst
+  -  Betrieb einer Dienstleistungs- und Materialzentrale
+  -  Ausweise
+- b) \* Stabsstelle Controlling:
+  -  Prüfungen nach Art. 42 Finanzhaushaltsgesetz
+  -  Vollzug von Art. 38 Abs. 4 lit. a und b OrG im Auftrag des Departements Finanzen
+  -  Vollzug von Art. 38 Abs. 4 lit. c OrG im Auftrag des Departements Inneres und Kultur
+  -  Revisions- und Kontrollstellenmandate, für welche der Regierungsrat einen Auftrag erteilt hat
+  -  Vollzug von Art. 38 Abs. 4 lit. e OrG im Auftrag des Regierungsrates
+  -  Koordination des Risiko- und Versicherungsmanagements
+
+<sup>2</sup> Dem Departement Finanzen sind folgende Aufgaben zugeteilt: \*
+
+- a) Führung der Staatsrechnung und Finanzdienste
+- b) Sicherstellung der Liquidität
+- c) Verwaltung der Vermögenswerte
+- d) Verwaltung der Haftpflichtversicherungen
+- e) Erstellung von Budget, Finanzplan und Stellenplan
+- f) Bewirtschaftung von Verlustscheinen
+- g) Administrative Leitung der Pensionskasse AR
+- h) Führung der Pensionskassen-Rechnung
+- i) Sicherstellung eines einheitlichen Personalwesens
+- j) Personalrekrutierung
+- k) Betreuung des Lehrlingswesens
+- l) Führung eines Case- und Absenzen-Managements
+- m) Koordination der Aus- und Weiterbildung
+- n) Personenversicherungen
+- o) Beschaffung und Betrieb der Informatik
+- p) Sicherstellung des Telefondienstes (Technik)
+- q) Veranlagung und Bezug von Steuern
+- r) Abrechnung mit den Körperschaften
+- s) Grundstückschätzungen zu Steuerzwecken
+- t) Finanzaufsicht über die Gemeinden
+- u) Finanzausgleich Kanton – Gemeinden
+- v) Verwaltung des Lotteriefonds
+- w) Erstellung finanzieller Mitberichte
+- x) Koordination NFA Bund – Kanton
+
+<sup>3</sup> Dem Departement Bildung sind folgende Aufgaben zugeteilt: \*
+
+- a) Planung der Rahmenbedingungen und Wahrnehmung der zugewiesenen Aufgaben im Bereich der Volksschule (inklusive Sonderschule)
+- b) Förderung von Turnen und Sport
+- c) Administration der Sport-Toto-Beiträge
+- d) Führung eines Zentrums für Schulpsychologie und therapeutische Dienste
+- e) Gewährleistung des Zugangs zur tertiären Bildung im Rahmen der gesetzlichen Vorgaben
+- f) Aufsicht über die Berufsbildung
+- g) Führung einer Berufs- und Laufbahnberatung
+- h) Administration der Ausbildungs- und Studienbeiträge
+- i) Führung einer Mittelschule und Planung der Rahmenbedingungen
+- j) Führung einer Berufsfachschule und Planung der Rahmenbedingungen
+
+<sup>4</sup> Dem Departement Gesundheit sind folgende Aufgaben zugeteilt: \*
+
+- a) Gesundheitsplanung
+- b) Planung und Sicherstellung der ambulanten und stationären Gesundheitsversorgung
+- c) Planung der Alters- und Pflegeheimplätze
+- d) Führung des Spitalverbundes Appenzell Ausserrhoden und Planung der Rahmenbedingungen
+- e) Bewilligung der ausserkantonalen Hospitalisation
+- f) Bewilligungen für und Aufsicht über die Institutionen des Gesundheitswesens
+- g) Bewilligungen für und Aufsicht über die Gesundheitsfachpersonen
+- h) Durchführung der kantonalen Prüfung für Heilpraktikerinnen und Heilpraktiker
+- i) Aufsicht über den schulärztlichen Dienst
+- j) Aufsicht über den schulzahnärztlichen Dienst
+- k) Gesundheitsförderung und Prävention
+- l) Führung einer Beratungsstelle für Suchtfragen
+- m) Heilmittelkontrolle
+- n) Lebensmittelkontrolle
+- o) Kontrolle der Leichenschauen
+- p) Sicherstellung des Rettungswesens
+- q) Sicherstellung des Notfalldienstes
+- r) Vollzug Epidemiegesetz
+- s) Vollzug Prämienverbilligung
+- t) Sozialmedizinische Statistik
+- u) Bewilligungen, Aufsicht und finanzielles Controlling der sozialen Einrichtungen
+- v) Führung der IVSE-Verbindungsstelle
+
+<sup>5</sup> Dem Departement Bau und Umwelt sind folgende Aufgaben zugeteilt: \*
+
+- a) Planung, Bau und Unterhalt der Kantonsstrassen
+- b) Wasserbau, Hochwasserschutz, Gewässernutzung und Wasserwirtschaft
+- c) Amtliche Vermessung und Geoinformation
+- d) Seilbahnen und Skilifte
+- e) Enteignungswesen
+- f) Flurgenossenschaften
+- g) Planung, Bau, Unterhalt und Verwaltung der kantonalen Liegenschaften, Anlagen und Gebäude
+- h) Verwaltung der Sachversicherungen
+- i) Wohnbau- und Eigentumsförderung
+- j) Baulicher Zivilschutz
+- k) Raumplanung, Bauen ausserhalb der Bauzone, Natur- und Landschaftsschutz
+- l) Fuss- und Wanderwege, Langsamverkehr
+- m) Koordination der Baubewilligungsverfahren
+- n) Umwelt- und Gewässerschutz
+- o) Überwachung der Radon-Vorkommen
+- p) Energie und Elektrizität
+- q) Chemikalienrecht
+- r) Bio- und Gentechnologie
+- s) Rohrleitungsrecht
+
+<sup>6</sup> Dem Departement Volks- und Landwirtschaft sind folgende Aufgaben zugeteilt:
+
+- a) Arbeitslosenversicherung und Arbeitsvermittlung
+- b) Arbeitsrecht und Arbeitnehmerschutz
+- c) Ausländische Arbeitskräfte und freier Personenverkehr
+- d) Grundstückerwerb durch Personen im Ausland
+- e) Handelsregister
+- f) Öffentlicher Verkehr
+- g) Regionalpolitik
+- h) Tourismusförderung
+- i) Wirtschaftsförderung
+- j) Landwirtschaftliche Ausbildung und Beratung
+- k) Administration der Direktzahlungen des Bundes an die Landwirtschaft
+- l) Tierzuchtmassnahmen
+- m) Strukturverbesserungen
+- n) Landwirtschaftliche Kreditkasse
+- o) Bäuerliches Bodenrecht und Pachtrecht
+- p) Pflanzenschutz
+- q) Tiergesundheit und Tierschutz
+- r) Forstpolizei und Waldplanung
+- s) Staatswaldungen und Staatsalpen
+
+<sup>7</sup> Dem Departement Sicherheit und Justiz sind folgende Aufgaben zugeteilt: \*
+
+- a) Migration, Niederlassung und Aufenthalt
+- b) Bevölkerungs- und Zivilschutz
+- c) Datenschutz
+- d) Eichwesen
+- e) Fischerei
+- f) Gastgewerbe, Handel mit alkoholischen Getränken und Handelsgewerbe
+- g) Gefängnisse
+- h) Gerichtskasse (Buchhaltung)
+- i) Hundewesen
+- j) Jagd
+- k) Kantonaler Führungsstab
+- l) Kantonspolizei (öffentliche Ordnung und Sicherheit)
+- m) Kleinkreditwesen
+- n) Lotterie, Spiel, Wetten
+- o) Miete und Pacht
+- p) Militär
+- q) Organisation der Strafuntersuchungs- und Anklagebehörden (Staatsanwaltschaft, Verhöramt)
+- r) Pilze
+- s) Preisbekanntgabe
+- t) Rassismus (Ombudsstelle)
+- u) Rechtshilfe in Zivil- und Strafsachen
+- v) Konkurswesen
+- w) Reisendengewerbe
+- x) Straf- und Massnahmenvollzug
+- y) Strafverfahren: Amtliche Verteidigung, unentgeltliche Rechtspflege
+- z) Strafregister: kantonale Koordinationsstelle
+- aa) Strassenverkehr/ Fahrzeugabgaben
+- ab) Schutzaufsicht und Bewährungshilfe
+- ac) Waffen und Munition
+- ad) Wehrpflichtersatzabgabe
+- ae) wirtschaftliche Landesversorgung
+
+<sup>8</sup> Dem Departement Inneres und Kultur sind folgende Aufgaben zugeteilt: \*
+
+- a) Aufsicht über Gemeinden und Körperschaften des öffentlichen Rechts
+- b) Aufsicht über das Grundbuch (ohne Vermessung)
+- c) Aufsicht über das Beurkundungswesen
+- d) Stiftungsaufsicht
+- e) Erbwesen
+- f) Zivilrechtspflege (Namensänderungen, Adoptionen, Vormundschaft, Zivilstandsdienst)
+- g) Bürgerrecht
+- h) Sozialhilfe
+- i) Integration im Migrationsbereich
+- j) Sozialversicherung
+- k) Opferhilfe
+- l) Statistik
+- m) Allgemeine Kulturpflege
+- n) Kantonsbibliothek
+- o) Denkmalpflege
+- p) Kunst- und Gemäldesammlung
+- q) Gleichstellung
+- r) Familienfragen
+
+###### Art. 43 Überprüfung der Staatsaufgaben
+
+<sup>1</sup> Der Regierungsrat überprüft die Aufgaben des Kantons und ihre Erfüllung sowie die Organisation der kantonalen Verwaltung regelmässig auf ihre Notwendigkeit und ihre Übereinstimmung mit den Zielen, die sich aus Verfassung und Gesetz ergeben. \*
+
+###### Art. 44 Gliederung
+
+<sup>1</sup> Die Stabsstellen des Regierungsrates sind wie folgt gegliedert:
+
+- a) \* Kantonskanzlei
+  -  Kanzleidienste: Passbüro
+  -  Rechtsdienst
+  -  Info und Kommunikation
+  -  Staatsarchiv
+- b) Stabsstelle Controlling
+
+<sup>2</sup> Departement Finanzen
+
+- a) \* Das Departement Finanzen ist wie folgt gegliedert:
+  -  Departementssekretariat und Lotteriefondsverwaltung
+  -  Personalamt
+  -  Informatikamt: IT-Support; Projekte
+  -  Kantonale Steuerverwaltung: Veranlagung USE und NE; Veranlagung SE und JP; Steuer-Bezug; Rechnungswesen; Rechtsdienst/Spezialsteuern
+  -  Finanzamt
+  -  Grundstückschätzungsbehörde
+- b) Dem Departement Finanzen ist zugeordnet:
+  -  Pensionskasse
+
+<sup>3</sup> Departement Bildung
+
+- a) \* Das Departement Bildung ist wie folgt gegliedert:
+  -  Departementssekretariat
+  -  Amt für Volksschule und Sport: Pädagogische Fachstellen; Fachstelle Sport; Zentrum für Schulpsychologie und therapeutische Dienste
+  -  Amt für Mittel- und Hochschulen und Berufsbildung: Fachstelle Mittel- und Hochschulen; Fachstelle Berufsbildung; Fachstelle Berufs-, Studien- und Laufbahnberatung; Fachstelle für Ausbildungs- und Studienbeiträge
+- b) Dem Departement Bildung sind zugeordnet:
+  -  Kantonsschule Trogen
+  -  Berufsbildungszentrum Herisau
+
+<sup>4</sup> Departement Gesundheit
+
+- a) \* Das Departement Gesundheit ist wie folgt gegliedert:
+  -  Departementssekretariat
+  -  Spitalamt
+  -  Amt für Gesundheit: Kantonsärztlicher Dienst; Kantonszahnärztlicher Dienst; Veterinärdienst; Beratungsstelle für Suchtfragen; Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle
+  -  Amt für Lebensmittelkontrolle: Kantonales Lebensmittelinspektorat beider Appenzell
+  -  Amt für Soziale Einrichtungen: Heimaufsicht und -beratung; Spitexaufsicht und -beratung
+- b) Dem Departement Gesundheit ist zugeordnet:
+  -  Spitalverbund
+
+<sup>5</sup> Departement Bau und Umwelt
+
+- a) \* Das Departement Bau und Umwelt ist wie folgt gegliedert:
+  -  Departementssekretariat, Baukoordinationsdienst und Rechtsdienst: Rechnungswesen
+  -  Tiefbauamt: Strassenbau; Strassenunterhalt; Wasserbau
+  -  Hochbauamt: Neu- und Umbauten; Liegenschaftenverwaltung; Gutachten / Beratung
+  -  Amt für Umwelt: Wasser und Stoffe; Lärm und Energie; Luft und Boden
+  -  Planungsamt
+- b) Dem Departement Bau und Umwelt ist zugeordnet:
+  -  ---
+
+<sup>6</sup> Departement Volks- und Landwirtschaft \*
+
+- a) \* Das Departement Volks- und Landwirtschaft ist wie folgt gegliedert:
+  -  Departementssekretariat, öffentlicher Verkehr und Tourismus
+  -  Amt für Wirtschaft, Wirtschaftsförderung: Arbeitsinspektorat; Handelsregisteramt
+  -  Landwirtschaftsamt und Kreditkasse / Strukturbeiträge: Direktzahlungen und Tierzucht
+  -  Veterinäramt
+  -  Oberforstamt
+- b) Dem Departement Volks- und Landwirtschaft ist zugeordnet:
+  -  Arbeitsamt/Arbeitslosenkasse
+  -  Regionales Arbeitsvermittlungszentrum
+
+<sup>7</sup> Departement Sicherheit und Justiz \*
+
+- a) Das Departement Sicherheit und Justiz ist wie folgt gegliedert:
+  -  Departementssekretariat
+  -  Amt für Militär und Bevölkerungsschutz: Militärverwaltung; Zivilschutzverwaltung
+  -  Kantonspolizei: Kommandodienste; Kriminalpolizei; Regional-/Verkehrspolizei; Sicherheitspolizei; Support und Personelles
+  -  Gefängnisse Gmünden
+  -  Verwaltungspolizei
+  -  Migrationsamt
+  -  Strassenverkehrsamt
+  -  Staatsanwaltschaft: Erwachsenenstrafrecht; Jugendstrafrecht
+- b) Dem Departement Sicherheit und Justiz ist zugeordnet:
+  -  Assekuranz und Feuerschutzamt
+
+<sup>8</sup> Departement Inneres und Kultur \*
+
+- a) \* Das Departement Inneres und Kultur ist wie folgt gegliedert:
+  -  Departementssekretariat: Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsicht
+  -  Amt für Gesellschaft: Fachstelle Bürgerrecht und Zivilstand; Fachstelle Asyl und Integration; Fachstelle Familien und Gleichstellung
+  -  Amt für Kultur: Kantonsbibliothek; Fachstelle Denkmalpflege; Fachstelle Kulturförderung
+  -  Fachstelle für Sozialhilfe und Sozialarbeit
+- b) Dem Departement Inneres und Kultur sind zugeordnet:
+  -  Beratungsstelle für Flüchtlinge (Fachstelle Asyl und Integration)
+  -  Ausgleichskasse und IV-Stelle Appenzell Ausserrhoden
+
+###### Art. 45 Konferenz der Departementssekretärinnen und Departementssekretäre (DSK)
+
+<sup>1</sup> An der DSK informieren die Departementssekretärinnen und Departementssekretäre über Arbeiten und Projekte, von denen andere Departemente direkt oder indirekt betroffen sind.
+
+# (4a.) Abschnitt 4a: Administrativuntersuchung \*
+
+###### Art. 45a \* Zweck
+
+<sup>1</sup> Die Administrativuntersuchung ist ein spezielles Verfahren der Kontrolle, mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert.
+
+<sup>2</sup> Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung aufgrund des Personalgesetzes sowie strafrechtliche Verfahren bleiben vorbehalten.
+
+<sup>3</sup> Eine Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der parlamentarischen Aufsichtsorgane behindern.
+
+###### Art. 45b \* Anordnung
+
+<sup>1</sup> Administrativuntersuchungen werden vom Regierungsrat angeordnet. Er erteilt dem Untersuchungsorgan einen schriftlichen Untersuchungsauftrag und gibt den betroffenen Organisationseinheiten die Eröffnung der Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
+
+<sup>2</sup> Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und Einsichtsrechte der Untersuchungsorgane sowie über die Auskunftspflicht der betroffenen Angestellten. Die in die Administrativuntersuchung einbezogene Angestellten des Kantons sind verpflichtet, an der Feststellung des Sachverhaltes mitzuwirken.
+
+<sup>3</sup> Mit der Untersuchung können Personen ausserhalb der kantonalen Verwaltung beauftragt werden.
+
+###### Art. 45c \* Durchführung
+
+<sup>1</sup> Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege[^4]. Ausgenommen ist die Zeugeneinvernahme.
+
+<sup>2</sup> Das Untersuchungsorgan weist die Personen, die befragt werden sollen, darauf hin, dass sie die Aussage verweigern können, wenn sie sich mit dieser im Hinblick auf ein Disziplinar- oder Strafverfahren selbst belasten würden. Es weist Personen ausserhalb der kantonalen Verwaltung, die befragt werden sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
+
+<sup>3</sup> Die in die Administrativuntersuchung einbezogenen Personen haben Gelegenheit, alle Akten, die sie betreffen, einzusehen und dazu Stellung zu nehmen. Sie haben Anspruch auf rechtliches Gehör und können sich vertreten und verbeiständen lassen.
+
+<sup>4</sup> Zeigt sich im Verlauf der Administrativuntersuchung, dass Informationen, die unter die Schweigepflicht fallen, aus anderen Departementen oder den Stabsstellen des Regierungsrates notwendig sind, so hat das Untersuchungsorgan vorgängig das Einverständnis der Vorsteherin oder des Vorstehers des Departements oder des Landammanns einzuholen.
+
+###### Art. 45d \* Ergebnisse
+
+<sup>1</sup> Das Untersuchungsorgan liefert der anordnenden Stelle sämtliche Untersuchungsakten sowie einen Bericht ab.
+
+<sup>2</sup> Es stellt im Bericht den Ablauf sowie die Ergebnisse der Untersuchung dar und präsentiert Vorschläge für das weitere Vorgehen.
+
+<sup>3</sup> Der Regierungsrat informiert die in eine Administrativuntersuchung einbezogenen Behörden und Personen über das Ergebnis und entscheidet über die Folgen der Administrativuntersuchung.
+
+<sup>4</sup> Die Ergebnisse einer Administrativuntersuchung können zum Anlass für die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
+
+# (5.) 5. Abschnitt: Schlussbestimmung
+
+###### Art. 46 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt mit dem Regierungs- und Verwaltungsorganisationsgesetzin Kraft[^5].
+
+Lf. Nr. / Abl. 904
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 31.05.2005 | 01.06.2005 | Erlass | Erstfassung | 904 |
+| 24.04.2007 | 01.05.2007 | Art. 44 Abs. 4, a) | geändert | 983 |
+| 01.05.2007 | 01.05.2007 | Art. 44 Abs. 1, a) | geändert | 984 |
+| 01.05.2007 | 01.05.2007 | Art. 44 Abs. 2, a) | geändert | 984 |
+| 11.12.2007 | 01.01.2008 | Art. 8 Abs. 2, c) | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 14a | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 16 Abs. 1 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 19 Abs. 1, a) | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 19 Abs. 1, b) | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 27a | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 39 Abs. 2 | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 41 | Titel geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 41a | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 1, a) | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 2 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 3 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 4 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 5 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 7 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 8 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 43 Abs. 1 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 1, a) | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 6, a) | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 7 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 8 | geändert | 1065 |
+| 11.12.2007 | 01.01.2008 | Titel 4a. | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 45a | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 45b | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 45c | eingefügt | 1065 |
+| 11.12.2007 | 01.01.2008 | Art. 45d | eingefügt | 1065 |
+| 26.05.2010 | 01.01.2011 | Art. 44 Abs. 2, a), 6. | eingefügt | 1158 / 2010, 628 |
+| 31.08.2010 | 01.01.2011 | Art. 44 Abs. 8 | geändert | 2009, S. 1060 |
+| 07.12.2010 | 01.01.2011 | Art. 15 Abs. 1 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 15 Abs. 3 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 42 Abs. 1, a), 13. | eingefügt | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 42 Abs. 1, b) | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 42 Abs. 2 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 42 Abs. 5 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 42 Abs. 7 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 42 Abs. 8 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 1, a) | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 3, a) | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 4, a) | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 5, a) | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 6 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 7 | geändert | 1181 / 2010, S. 1507 |
+| 07.12.2010 | 01.01.2011 | Art. 44 Abs. 8, a) | geändert | 1181 / 2010, S. 1507 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 31.05.2005 | 01.06.2005 | Erstfassung | 904 |
+| Art. 8 Abs. 2, c) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 14a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 15 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 15 Abs. 3 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 16 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 19 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 19 Abs. 1, b) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 27a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 39 Abs. 2 | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 41 | 11.12.2007 | 01.01.2008 | Titel geändert | 1065 |
+| Art. 41a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 42 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 1, a), 13. | 07.12.2010 | 01.01.2011 | eingefügt | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 1, b) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 5 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 7 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 8 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 43 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 44 Abs. 1, a) | 01.05.2007 | 01.05.2007 | geändert | 984 |
+| Art. 44 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 44 Abs. 1, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 2, a) | 01.05.2007 | 01.05.2007 | geändert | 984 |
+| Art. 44 Abs. 2, a), 6. | 26.05.2010 | 01.01.2011 | eingefügt | 1158 / 2010, 628 |
+| Art. 44 Abs. 3, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 4, a) | 24.04.2007 | 01.05.2007 | geändert | 983 |
+| Art. 44 Abs. 4, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 5, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 6 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 6, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 44 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 44 Abs. 7 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 44 Abs. 8 | 31.08.2010 | 01.01.2011 | geändert | 2009, S. 1060 |
+| Art. 44 Abs. 8, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Titel 4a. | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 45a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 45b | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 45c | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 45d | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+
+[^1]: OrG (bGS 142.12)
+[^2]: bGS 141.2
+[^3]: bGS 141.2
+[^4]: bGS 143.1
+[^5]: 1. Juni 2005 (RRB vom 31. Mai 2005)
