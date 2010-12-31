@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/126965/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ tersteht der Genehmigung durch den Kantonsrat.
 
 a. Zuständigkeit
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 1
 
@@ -79,8 +79,9 @@ c. Inhalt
 des künftigen Bedarfs und Angebots an Energie im Kanton. Sie legt
 die anzustrebende Entwicklung der Energieversorgung und -nutzung
 fest und bezeichnet die dazu notwendigen kantonalen15 Mittel und
-Massnahmen. Sie bestimmt, welcher Anteil der Abwärme insbesondere aus Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu
-nutzen ist.7
+Massnahmen. Sie bestimmt, welcher Anteil der Abwärme insbesondere
+aus Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu nutzen
+ist.7
 2 Die Energieplanung berücksichtigt Energiekonzepte und Sachpläne des Bundes, der Nachbarkantone und der Gemeinden.
 3 Die Energieplanung wird periodisch überprüft und nötigenfalls
 den veränderten Verhältnissen angepasst.
@@ -110,8 +111,8 @@ Energiegesetz (EnerG)
 
 III. Besondere Massnahmen
 1. Energiesparmassnahmen
-§ 9.10 Neue, zentral beheizte Gebäude mit mindestens fünf InstallationsWärmebezügern sind mit Geräten zur Erfassung und Regulierung des pflicht
-individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+§ 9.10 Neue, zentral beheizte Gebäude mit mindestens fünf Wärme- Installationsbezügern sind mit Geräten zur Erfassung und Regulierung des indivi- pflicht
+duellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 § 10.8
 § 10 a.9 Neubauten müssen so ausgerüstet werden, dass höchs- Höchstanteil
 tens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser an nichterneuerbaren Energien
@@ -137,7 +138,7 @@ dies technisch möglich und wirtschaftlich ist.
 Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
 anlagen
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 3
 
@@ -165,7 +166,7 @@ Rechtsschutz
 
 § 14. Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13
 werden gemäss § 329 des Planungs- und Baugesetzes2 in erster Instanz
-durch die Baurekurskommission, in zweiter Instanz durch das Verwaltungsgericht entschieden.
+durch das Baurekursgericht17, in zweiter Instanz durch das Verwaltungsgericht entschieden.
 
 2. Förderung6
 Gemeinden8
@@ -214,7 +215,7 @@ geändert: . . .4
 § 20. 1 Dieses Gesetz untersteht der Volksabstimmung.
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens5.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 Inkrafttreten
 
@@ -230,8 +231,7 @@ Energiegesetz (EnerG)
 14. Dezember 19903 finden die §§ 12 Abs. 2 und 13 Abs. 2 des
 Energiegesetzes keine Anwendung.
 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre
-nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall
-wirtschaftlich ist.
+nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 1
 
@@ -263,6 +263,8 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 2010.
 16 Fassung gemäss G vom 31. August 2009 (OS 65, 460; ABl 2008, 758). In Kraft
 seit 1. September 2010.
+17 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
+der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 2
 
 6
