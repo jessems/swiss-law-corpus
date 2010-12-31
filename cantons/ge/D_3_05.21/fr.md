@@ -1,154 +1,153 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.21"
-title: "Arrêté déterminant l’indice général de capacité financière des communes et leur classement pour l’année 2010"
+title: "Arrêté déterminant l'indice général de capacité financière des communes et leur classement pour l'année 2011"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176878/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31549"
 format: "pdf"
 ---
 
 Arrêté déterminant l’indice général de capacité
 financière des communes et leur classement
-pour l’année 2010
-(ArICF-2010)
+pour l’année 2011
+(ArICF-2011)
 
 D 3 05.21
 
 Tableau historique
-du 11 novembre 2009
-(Entrée en vigueur : 1 er janvier 2010)
+du 20 octobre 2010
+(Entrée en vigueur : 1 er janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 en application du règlement concernant le calcul de la capacité financière des communes, du 3 avril 1974;
-se fondant sur le calcul basé sur les résultats des exercices 2006, 2007 et 2008, établi par le département des finances;
-en liaison avec le département de l’intérieur et de la mobilité (1),
+se fondant sur le calcul basé sur les résultats des exercices 2007, 2008 et 2009, établi par le département des finances;
+en liaison avec le département de l’intérieur et de la mobilité,
 arrête :
-L’indice général de capacité financière des communes et leur classement pour l’année 2010 sont les suivants :
+L’indice général de capacité financière des communes et leur classement pour l’année 2011 sont les suivants :
 1. Cologny
 
-420.17 24. Meinier
+338.87 24. Thônex
 
-70.46
+71.42
 
 2. Genthod
 
-261.91 25. Perly-Certoux 67.53
+251.28 25. Lancy
 
-3. Anières
+69.35
 
-212.23 26. Lancy
+3. Vandœuvres
 
-67.26
+204.93 26. Perly-Certoux 69.10
 
-4. Vandoeuvres
+4. Anières
 
-193.69 27. Bellevue
+199.14 27. Bellevue
 
-64.79
+68.16
 
-5. Collonge-Bellerive 179.91 28. Jussy
+5. Collonge-Bellerive 169.92 28. Dardagny
 
-62.80
+60.05
 
-6. Céligny
+6. Pregny-Chambésy 158.15 29. Laconnex
 
-150.65 29. Puplinge
+59.70
 
-58.28
+7. Céligny
 
-7. Pregny-Chambésy 150.37 30. Dardagny
+154.54 30. Gy
 
-57.77
+57.29
 
-8. Corsier
+8. Satigny
 
-139.26 31. Laconnex
+136.68 31. Bardonnex
 
-57.77
+56.34
 
-9. Satigny
+9. Chêne-Bougeries 135.60 32. Chêne-Bourg 56.07
+10. Carouge
 
-137.24 32. Chêne-Bourg 56.33
+134.40 33. Puplinge
 
-10. Chêne-Bougeries 132.69 33. Bardonnex
-
-55.16
+55.50
 
 11. Genève
 
-129.60 34. Soral
+129.23 34. Soral
 
-52.55
+51.38
 
-12. Carouge
+12. Corsier
 
-124.20 35. Bernex
+121.44 35. Confignon
 
-50.94
+50.40
 
-13. Presinge
+13. Plan-les-Ouates
 
-112.05 36. Confignon
+111.94 36. Bernex
 
-50.13
+50.11
 
-14. Plan-les-Ouates
+14. Hermance
 
-108.89 37. Collex-Bossy 49.90
+109.06 37. Russin
 
-15. Hermance
+49.06
 
-103.09 38. Russin
+15. Troinex
 
-47.13
+96.83 38. Collex-Bossy 47.42
 
-16. Troinex
+16. Meyrin
 
-93.60 39. Versoix
+89.12 39. Avusy
 
-45.77
+45.69
 
-17. Meyrin
+17. Veyrier
 
-89.47 40. Vernier
+88.35 40. Versoix
 
-45.48
+44.14
 
-18. Grand-Saconnex
+18. Presinge
 
-87.00 41. Avusy
+87.48 41. Vernier
 
-44.53
+43.73
 
-19. Veyrier
+19. Grand-Saconnex
 
-80.66 42. Onex
+86.80 42. Onex
 
-43.60
+43.02
 
-20. Cartigny
+20. Choulex
 
-77.27 43. Aire-la-Ville
+78.22 43. Aire-la-Ville
 
-41.96
+42.21
 
-21. Choulex
+21. Cartigny
 
-76.17 44. Avully
+73.66 44. Avully
 
-38.86
+39.12
 
-22. Gy
+22. Jussy
 
-73.82 45. Chancy
+73.25 45. Chancy
 
-37.78
+36.92
 
-23. Thônex
+23. Meinier
 
-72.70
+72.96
 
 RSG
 
@@ -159,17 +158,11 @@ Date d'adoption
 D 3 05.21
 
 ACE déterminant l’indice général de capacité financière des communes et leur classement pour
-l’année 2010
+l’année 2011
 
-11.11.2009
+20.10.2010
 
-01.01.2010
+Modification : néant
 
 Entrée en vigueur
-
-18.05.2010
-
-18.05.2010
-
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (3°cons.)
+01.01.2011
