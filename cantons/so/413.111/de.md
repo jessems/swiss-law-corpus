@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/3557/show_as_json"
+version: "2011-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/3777/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.01.2009)
+Vom 14.09.1969 (Stand 01.01.2011)
 
 Der Kantonsrat von Solothurn
 
@@ -83,6 +83,16 @@ beschliesst:
 <sup>2</sup> Die kommunale Aufsichtsbehörde erteilt den Leistungsauftrag dem zuständigen Schulleiter.
 
 <sup>3</sup> Die kommunale Aufsichtsbehörde stellt das Controlling des Leistungsauftrags sicher.
+
+###### § 5<sup>quater</sup>\* Bildungsstatistik
+
+<sup>1</sup> Das Departement für Bildung und Kultur führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik. Es bestimmt die zu erhebenden Informationen und Daten in den Bereichen Schüler, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben.
+
+<sup>2</sup> Die kantonale Aufsichtsbehörde bearbeitet die Informationen und Daten.
+
+<sup>3</sup> Die öffentlichen und privaten Schulträger liefern die notwendigen Informationen und Daten.
+
+<sup>4</sup> Der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
 
 ###### § 6 Begriffsbezeichnungen
 
@@ -656,17 +666,19 @@ beschliesst:
 
 ## 6.1. Behörden der Gemeinden\*
 
-### 6.1.1. Gemeinderat\*
+### 6.1.1. Kommunale Aufsichtsbehörde\*
 
-###### § 70\* Zuständigkeit
+###### § 70\* Kommunale Aufsichtsbehörde
 
-<sup>1</sup> Der Gemeinderat einer Einwohnergemeinde beziehungsweise der Vorstand oder Verwaltungsrat eines Schulkreises ist für die kommunale Aufsicht zuständig. In der Gemeindeordnung, in den Statuten oder in einem Vertrag kann die Aufsicht einer Fachkommission (Schulkommission) bzw. einer Schuldirektion (Rektorat) übertragen werden.
+<sup>1</sup> Der Gemeinderat einer Einwohnergemeinde beziehungsweise der Vorstand eines Schulkreises ist die kommunale Aufsichtsbehörde in Schulfragen.
 
-###### § 71\* Aufgaben a) im Allgemeinen
+###### § 71\* Zuständigkeit\*
 
 <sup>1</sup> Die kommunale Aufsichtsbehörde ist für die strategischen Entscheide der Schulgemeinde zuständig.
 
-###### § 72\* b) im Besonderen
+<sup>2</sup> Sie erlässt, unter Vorbehalt der gesetzlichen Kompetenzen der übrigen Gemeindeorgane, eine Schulordnung, die von der kantonalen Aufsichtsbehörde namens des Departements für Bildung und Kultur zu genehmigen ist.\*
+
+###### § 72\* Aufgaben\*
 
 <sup>1</sup> Die kommunale Aufsichtsbehörde hat insbesondere folgende Aufgaben:
 
@@ -679,12 +691,21 @@ beschliesst:
 - g) sie prüft die Einhaltung des Voranschlages für Volksschule und Kindergarten im Sinne der Rechtskontrolle;
 - h) sie genehmigt das Leitbild und das Schulprogramm;
 - i) sie stellt die Schulleitung an;
-- j) sie trifft auf Antrag des Schulleiters die übrigen personalrechtlichen Entscheide;
+- j)\* …
 - k) sie überprüft die Tätigkeit des Schulleiters und die Qualität der Aufgabenerfüllung;
 - l) sie sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen;
-- m) sie kann, unter Vorbehalt der gesetzlichen Kompetenzen der übrigen Gemeindeorgane (z.B. Gemeindeversammlung), eine Schulordnung erlassen, die vom Departement für Bildung und Kultur zu genehmigen ist.
+- m)\* …
 
-<sup>2</sup> Der Schulleiter ist beratendes Mitglied der kommunalen Aufsichtsbehörde in Schulfragen. Er hat kein Stimmrecht.
+<sup>2</sup> …\*
+
+###### § 72<sup>bis</sup>\* Aufgabenübertragung
+
+<sup>1</sup> Die Gemeinden können Aufgaben der kommunalen Aufsichtsbehörde wie folgt übertragen:
+
+- a) Aufgaben nach den §§ 8 Absatz 3, 10<sup>bis</sup> Absatz 2, 19 Absätze 3 und 4 sowie 37<sup>ter</sup> Absatz 3 auf eine Gemeinderatskommission, eine andere in der Gemeindeordnung beziehungsweise in den Statuten oder dem Vertrag des Schulkreises bezeichnete Behörde oder den Schulleiter;
+- b) Aufgaben nach § 72 Buchstaben f, g, k und l auf eine Gemeinderatskommission oder eine andere in der Gemeindeordnung beziehungsweise in den Statuten oder dem Vertrag des Schulkreises bezeichnete Behörde.
+
+<sup>2</sup> Die Übertragung ist in der Schulordnung festzuhalten.
 
 ###### § 73\* …
 
@@ -738,7 +759,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat ist die oberste kantonale Führungs- und Aufsichtsbehörde, soweit nicht der Kantonsrat zuständig ist.
 
-<sup>2</sup> Er delegiert die kantonale Führungs- und Aufsichtsfunktion dem Departement für Bildung und Kultur. Vorbehalten bleiben die §§ 9, 14-16, 18, 34, 40-42, 45, 47, 62, 67 und 79<sup>ter</sup> sowie die Spezialgesetzgebung.
+<sup>2</sup> …\*
 
 <sup>3</sup> Der Regierungsrat ist befugt, bei wiederholtem Nichterreichen der Wirkungsziele die Staatsbeiträge an die Gemeinden zu kürzen.
 
@@ -1076,6 +1097,17 @@ GS 84, 361
 | 29.10.2008 | 01.01.2009 | § 87<sup>ter</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 87<sup>quater</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 87<sup>quinquies</sup> | eingefügt | - |
+| 03.11.2010 | 01.01.2011 | § 5<sup>quater</sup> | eingefügt | GS 105 |
+| 03.11.2010 | 01.01.2011 | Titel 6.1.1. | geändert | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 70 | totalrevidiert | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 71 | Sachüberschrift geändert | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 71 Abs. 2 | eingefügt | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 72 | Sachüberschrift geändert | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 72 Abs. 1, j) | aufgehoben | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 72 Abs. 1, m) | aufgehoben | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 72 Abs. 2 | aufgehoben | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 72<sup>bis</sup> | eingefügt | GS 105 |
+| 03.11.2010 | 01.01.2011 | § 79 Abs. 2 | aufgehoben | GS 105 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1090,6 +1122,7 @@ GS 84, 361
 | § 5 Abs. 1 | 16.05.2007 | 01.01.2008 | geändert | - |
 | § 5<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 5<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
+| § 5<sup>quater</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
 | § 6 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 7 Abs. 2 | 07.12.1986 | 16.04.1988 | geändert | - |
 | § 7 Abs. 3 | 16.05.2007 | 01.01.2008 | geändert | - |
@@ -1196,9 +1229,18 @@ GS 84, 361
 | Titel 6. | 29.10.2008 | 01.01.2009 | geändert | - |
 | Titel 6.1. | 24.04.2005 | 01.08.2006 | geändert | - |
 | Titel 6.1.1. | 24.04.2005 | 01.08.2006 | geändert | - |
+| Titel 6.1.1. | 03.11.2010 | 01.01.2011 | geändert | GS 105 |
 | § 70 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 70 | 03.11.2010 | 01.01.2011 | totalrevidiert | GS 105 |
 | § 71 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 71 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105 |
+| § 71 Abs. 2 | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
 | § 72 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 72 | 03.11.2010 | 01.01.2011 | Sachüberschrift geändert | GS 105 |
+| § 72 Abs. 1, j) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
+| § 72 Abs. 1, m) | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
+| § 72 Abs. 2 | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
+| § 72<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
 | § 73 | 29.10.2008 | 01.01.2009 | aufgehoben | - |
 | Titel 6.1.2. | 24.04.2005 | 01.08.2006 | aufgehoben | - |
 | § 74 | 24.04.2005 | 01.08.2006 | aufgehoben | - |
@@ -1215,6 +1257,7 @@ GS 84, 361
 | Titel 6.2. | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | Titel 6.2.1. | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 79 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 79 Abs. 2 | 03.11.2010 | 01.01.2011 | aufgehoben | GS 105 |
 | § 79<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 79<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | Titel 6.2.3. | 24.04.2005 | 01.08.2006 | geändert | - |
