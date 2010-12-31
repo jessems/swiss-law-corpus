@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/49953/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Die Mitarbeitenden der Graubündner Kantonalbank sind vom Geltungsbereich dieses
 2) BR 110.100
 3) Seite 1989
 
-1.07.2009
+1.01.2011
 
 1
 
@@ -59,6 +59,7 @@ Die Mitarbeitenden der Graubündner Kantonalbank sind vom Geltungsbereich dieses
 
 Personalgesetz
 Nebenamtliche Mitarbeitende sind ausserhalb der engeren Verwaltungsorganisation tätig. Sie werden vom Gesetz oder von der Regierung als solche bezeichnet.
+
 4
 
 Subsidiäres und
@@ -66,11 +67,11 @@ abweichendes
 Recht
 
 Art. 4
-1
 Kann diesem Gesetz oder seinen Ausführungserlassen keine Vorschrift
 entnommen werden, gelten ergänzend die Bestimmungen des Obligationenrechts.
 2
 ... 1)
+1
 
 II.
 Öffentliche
@@ -119,18 +120,18 @@ gesetzt.
 
 2
 
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
 170.400
 
-3
 Bei Kaderpositionen oder bei Arbeitsverhältnissen, die nicht auf Dauer
 ausgerichtet sind oder einen kleinen Arbeitsumfang aufweisen, können andere Kündigungsfristen festgelegt werden.
 4
 Von der vertraglich festgelegten Kündigungsfrist kann in beidseitigem
 Einvernehmen abgewichen werden.
+3
 
 Art. 9
 1
@@ -155,12 +156,12 @@ die kündigende Vertragspartei unzumutbar macht.
 Art. 11
 Akzeptiert eine Vertragspartei eine von der Gegenpartei offerierte zumut- Umgestaltung des
 bare und sachlich gerechtfertigte Umgestaltung der Anstellungsbedingun- Arbeitsverhältnisses
-gen nicht, kann die Gegenpartei das Arbeitsverhältnis unter Einhaltung der
-Fristen und Termine kündigen. Bis zur Beendigung des Arbeitsverhältnisses gelten in diesem Falle die bisherigen Anstellungsbedingungen.
+gen nicht, kann die Gegenpartei das Arbeitsverhältnis unter Einhaltung
+der Fristen und Termine kündigen. Bis zur Beendigung des Arbeitsverhältnisses gelten in diesem Falle die bisherigen Anstellungsbedingungen.
 Art. 12
-Bei missbräuchlicher oder ungerechtfertigter Kündigung im Sinne des Ob- Folgen bei
-ligationenrechts 1) oder von Artikel 9 Absatz 2 beträgt die Entschädigung missbräuchlicher
-oder ungerechtmaximal zwölf Monatslöhne.
+Bei missbräuchlicher oder ungerechtfertigter Kündigung im Sinne des Folgen bei
+Obligationenrechts 1) oder von Artikel 9 Absatz 2 beträgt die Entschädi- missbräuchlicher
+oder ungerechtgung maximal zwölf Monatslöhne.
 fertigter Kündigung
 
 Art. 13
@@ -169,7 +170,7 @@ ständnis jederzeit aufheben.
 
 1) SR 220
 
-1.07.2009
+1.01.2011
 
 3
 
@@ -235,7 +236,7 @@ Die Regierung regelt die Höhe der Abfindung.
 Die Abfindung beträgt in der Regel höchstens zwölf Monatslöhne einschliesslich der Funktionszulagen gemäss Artikel 26. Bei Mitarbeitenden
 mit wechselndem Pensum ist der durchschnittliche Lohn der letzten fünf
 Jahre massgebend.
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
@@ -288,7 +289,7 @@ Kraft gesetzt.
 Seite A 95; GRP 2008/2009, 400; die Referendumsfrist ist am 18. März 2009
 unbenutzt abgelaufen; Mit RB vom 24. März 2009 auf den 1. April 2009 in
 Kraft gesetzt.
-1.07.2009
+1.01.2011
 
 5
 
@@ -297,6 +298,7 @@ Kraft gesetzt.
 Personalgesetz
 Für die individuellen Lohnentwicklungen wird die Ist-Lohnsumme, welche als Basislohnsumme für das Budget massgebend ist, jährlich um mindestens ein Prozent erhöht. Dazu kommt der Teuerungsausgleich gemäss
 Artikel 20.
+
 3
 
 Teuerungsausgleich
@@ -312,20 +314,26 @@ Lohnfestlegung
 6
 
 Art. 20
-1
 Die Regierung gleicht die Teuerung jeweils Ende Jahr für das folgende
 Kalenderjahr aus. Der Stand des Landesindexes der Konsumentenpreise
-per Ende November ist dabei richtungsweisend. In Zeiten schwacher Wirtschaftslage und angespannter Kantonsfinanzen kann vom vollen Teuerungsausgleich abgewichen werden. Bei veränderten Verhältnissen kann
-die Regierung die nicht ausgeglichene Teuerung zu einem späteren Zeitpunkt ganz oder teilweise wieder in den Grundlohn einbauen.
+per Ende November ist dabei richtungsweisend. In Zeiten schwacher
+Wirtschaftslage und angespannter Kantonsfinanzen kann vom vollen
+Teuerungsausgleich abgewichen werden. Bei veränderten Verhältnissen
+kann die Regierung die nicht ausgeglichene Teuerung zu einem späteren
+Zeitpunkt ganz oder teilweise wieder in den Grundlohn einbauen.
 2
 Die Regierung legt jährlich das Minimum und das Maximum jeder Gehaltsklasse fest. Diese bestehen aus den Lohnansätzen gemäss den Bestimmungen von Artikel 18 und 19 sowie dem eingebauten Teuerungsausgleich.
+1
+
 Art. 21
 1
-Die Regierung legt den Einreihungsplan fest. Dieser enthält nach Funktionsbereichen und Gehaltsklassen geordnete Richtpositionen, die auch für
-die selbstständigen kantonalen Anstalten und die kantonalen Gerichte gelten.
+Die Regierung legt den Einreihungsplan fest. Dieser enthält nach Funktionsbereichen und Gehaltsklassen geordnete Richtpositionen, die auch
+für die selbstständigen kantonalen Anstalten und die kantonalen Gerichte
+gelten.
 2
 Für die Arbeitsplatzbewertung werden insbesondere die Grundanforderungen, die geistigen, charakterlichen und körperlichen Anforderungen sowie die Beanspruchungen und Arbeitsbedingungen berücksichtigt.
 Art. 22
+1
 Die Dienststellen legen in der Regel jeweils auf den 1. Januar den Lohn
 ihrer Mitarbeitenden neu fest. Dieser richtet sich nach
 a) einem allfälligen Teuerungsausgleich;
@@ -336,9 +344,8 @@ e) den finanziellen Vorgaben.
 2
 Zum Grundlohn des Vorjahres wird zuerst ein allfälliger Teuerungsausgleich dazugeschlagen. Danach kann der Lohn unter Berücksichtigung der
 Kriterien gemäss Absatz 1 Litera b bis e um höchstens zehn Prozent innerhalb der Gehaltsklassenbreite erhöht werden.
-1
 
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
@@ -365,17 +372,17 @@ Kredit.
 4
 Die Spontanprämie kann auch für die Finanzierung gemeinsamer Veranstaltungen oder Anlässe verwendet werden.
 Art. 25
+1
 Sofern das Arbeitsverhältnis mehr als sechs Monate gedauert hat oder für 13. Monatslohn
 mehr als sechs Monate eingegangen worden ist, wird den im Monatslohn
 angestellten Mitarbeitenden im November, den übrigen Mitarbeitenden in
 der Regel im Dezember ein 13. Monatslohn ausgerichtet.
 2
-Der 13. Monatslohn beträgt 1/12 des gemäss Artikel 22 bezogenen Lohnes im betreffenden Kalenderjahr einschliesslich der Funktionszulagen gemäss Artikel 26.
+Der 13. Monatslohn beträgt 1/12 des gemäss Artikel 22 bezogenen Lohnes im betreffenden Kalenderjahr einschliesslich der Funktionszulagen
+gemäss Artikel 26.
 3
 Die Regierung kann den 13. Monatslohn kürzen, streichen oder sistieren,
 wenn die Leistungen ungenügend sind oder wenn das Verhalten nicht befriedigt.
-1
-
 Art. 26
 1
 Werden die Aufgaben einer Mitarbeiterin oder eines Mitarbeiters qualita- Funktionszulagen
@@ -385,7 +392,7 @@ von höchstens zehn Prozent des monatlichen Grundlohnes gewähren.
 In ausserordentlichen Fällen kann die Anstellungsinstanz zur Gewinnung
 oder Erhaltung besonders tüchtiger Mitarbeitenden den Grundlohn überschreiten.
 
-1.07.2009
+1.01.2011
 
 7
 
@@ -399,7 +406,8 @@ Personalgesetz
 Art. 27
 1
 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird der Grundlohn
-einschliesslich der Funktions- und Sozialzulagen für den Sterbemonat ausbezahlt.
+einschliesslich der Funktions- und Sozialzulagen für den Sterbemonat
+ausbezahlt.
 2
 Hinterbliebene, deren finanzielle Unterstützung der verstorbenen Person
 oblag, erhalten diese Leistungen für weitere drei Monate.
@@ -452,7 +460,7 @@ Art. 32
 Für die aus der Arbeitserfüllung sich ergebenden besonderen Aufgaben,
 Pflichten und Kosten, wie Versetzung an einen anderen oder abgelegenen
 Arbeitsort, höhere Lebenshaltungskosten am neuen Arbeitsort oder Inkonvenienzen und Auftragserfüllung in der Freizeit, werden Zulagen ausgerichtet.
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
@@ -493,6 +501,7 @@ an der Arbeitsleistung verhindert, entfällt die Lohnzahlung für diese Zeit.
 Die Regierung regelt die Lohnzahlung während freiwilliger Dienste und
 den Anspruch auf die Erwerbsausfall-Entschädigung.
 Art. 36
+1
 Während nachgewiesener Arbeitsunfähigkeit zufolge Krankheit wird der Lohnzahlung
 Lohn in der Regel bis 24 Monate ausgerichtet, wenn das Arbeitsverhältnis während
 Krankheit
@@ -505,15 +514,15 @@ einer externen Krankentaggeld-Versicherung und über die Aufteilung
 der Prämien;
 c) regelt die Lohnzahlung während Erholungsurlauben;
 d) regelt die Lohnzahlung während selbstverschuldeter Arbeitsunfähigkeit.
-3
-Der Beitritt zur Krankentaggeld-Versicherung ist obligatorisch.
-1
-
-1.07.2009
+1.01.2011
 
 9
 
 170.400
+
+Personalgesetz
+
+3
 
 Lohnzahlung
 während
@@ -531,7 +540,7 @@ Vorsorge
 
 Abgangsentschädigung
 
-Personalgesetz
+Der Beitritt zur Krankentaggeld-Versicherung ist obligatorisch.
 
 Art. 37
 1
@@ -547,7 +556,8 @@ Art. 38
 Während der Zeit, für die der Kanton eine Mutterschaftsentschädigung
 gemäss Bundesgesetz erhält, beträgt die Lohnzahlung 90 Prozent.
 2
-Die zwei Wochen vor dem prognostizierten Geburtstermin können als bezahlter Schwangerschaftsurlaub bezogen werden.
+Die zwei Wochen vor dem prognostizierten Geburtstermin können als
+bezahlter Schwangerschaftsurlaub bezogen werden.
 Art. 39
 1
 Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität
@@ -570,9 +580,9 @@ WEITERE RECHTE
 Art. 41
 1
 Der Ferienanspruch beträgt jährlich
-a)
 bis zum 49. Altersjahr
 vier Wochen
+a)
 b)
 vom 50. bis zum 59. Altersjahr
 fünf Wochen
@@ -581,22 +591,22 @@ ab dem 60. Altersjahr
 sechs Wochen
 2
 Massgebend ist das Kalenderjahr, in dem das Altersjahr erfüllt wird.
-3
-Der Ferienanspruch der Lehrpersonen an den Schulen, welche diesem
-Recht unterstellt sind, richtet sich nach der Schulzeit und den betrieblichen Bedürfnissen.
 
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
 170.400
 
+3
+Der Ferienanspruch der Lehrpersonen an den Schulen, welche diesem
+Recht unterstellt sind, richtet sich nach der Schulzeit und den betrieblichen Bedürfnissen.
+4
 Die jugendlichen Mitarbeitenden haben einen jährlichen Ferienanspruch
 von fünf Wochen bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr vollendet wird.
 5
 Das Lernpersonal hat einen jährlichen Ferienanspruch von fünf Wochen
 bis zur Beendigung der Ausbildungszeit.
-4
 
 Art. 42
 1
@@ -630,8 +640,7 @@ Art. 45
 Das Streikrecht ist aufgehoben, wenn durch die Arbeitsniederlegung die Schranken des
 für Leben, Gesundheit und Sicherheit der Bevölkerung unerlässlichen Streikrechts
 Dienstleistungen gefährdet sind oder wenn grundlegende Sicherheitsaufgaben nicht oder nicht rechtzeitig erfüllt werden.
-
-1.07.2009
+1.01.2011
 
 11
 
@@ -695,16 +704,16 @@ entsprechenden Erlassen festgelegt.
 Die Regierung regelt die Formen der Arbeitszeit und setzt die Feiertage
 sowie die arbeitsfreien Tage fest.
 
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
 170.400
 
 Art. 50
-Die Mitarbeitenden sind gegenüber Dritten zur Verschwiegenheit über Geheimhaltungsdienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss pflicht,
+Die Mitarbeitenden sind gegenüber Dritten zur Verschwiegenheit über Geheimhaltungsdienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder pflicht,
 Aktenedition,
-besonderer Vorschrift geheim zu halten sind.
+gemäss besonderer Vorschrift geheim zu halten sind.
 Zeugnis vor
 2
 Die Geheimhaltungspflicht gilt auch nach der Beendigung des Arbeits- Gericht,
@@ -730,6 +739,9 @@ ein unmittelbares persönliches Interesse an einer Sache haben.
 2
 Die Anstellungsinstanz kann die Ausstandspflicht in begründeten Fällen
 erweitern.
+3 1)
+Im Bereich der Rechtspflege richtet sich der Ausstand im Übrigen
+nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 2).
 Art. 52
 1
 Die Mitarbeitenden dürfen keine Geschenke oder andere Vorteile für sich Verbot der
@@ -742,6 +754,7 @@ Vorzugsbedingungen, welche Berufsorganisationen für ihre Mitglieder
 vereinbaren, gelten nicht als Geschenke oder andere Vorteile im Sinne von
 Absatz 1.
 Art. 53
+1
 Wohnsitz,
 Die Mitarbeitenden können ihren Wohnsitz frei wählen.
 Dienstwohnung
@@ -749,26 +762,30 @@ Dienstwohnung
 Wenn die dienstlichen Aufgaben es erfordern, kann die Anstellungsinstanz Mitarbeitende verpflichten,
 a) an einem bestimmten Ort oder in einem bestimmten Gebiet Wohnsitz
 zu nehmen;
-b) eine Dienstwohnung zu beziehen.
-1
+1) Einfügung gemäss Anhang Ziffer 2 GOG, KA 2010, S. 2550; am 1. Januar 2011
 
-Art. 54
-Die Departemente regeln das Tragen und die unentgeltliche Abgabe von Dienst- und
-Schutzkleider
-Dienst- und Schutzkleidern.
+in Kraft getreten
+2) BR 370.100
 
-1.07.2009
+1.01.2011
 
 13
 
 170.400
 
 Personalgesetz
+b)
+
+Dienst- und
+Schutzkleider
 
 Private
 Motorfahrzeuge
 für Dienstfahrten
 
+Art. 54
+Die Departemente regeln das Tragen und die unentgeltliche Abgabe von
+Dienst- und Schutzkleidern.
 Art. 55
 Die Mitarbeitenden können verpflichtet werden, ihre privaten Motorfahrzeuge gegen Entschädigung für Dienstfahrten einzusetzen.
 
@@ -786,6 +803,8 @@ Fach- und
 Beratungsstelle
 
 14
+
+eine Dienstwohnung zu beziehen.
 
 Verschiedene Bestimmungen
 
@@ -810,28 +829,29 @@ oder des Bankrates sein. Davon ausgenommen sind Mitarbeitende mit einem gesamten
 Wird eine Mitarbeiterin oder ein Mitarbeiter mit einem höheren Arbeitsumfang in eine dieser Behörden gewählt, ist der Arbeitsumfang entsprechend herabzusetzen. Ist dies aus betrieblichen Gründen nicht möglich, ist
 das Arbeitsverhältnis innert sechs Monaten nach der Wahl zu beenden.
 Art. 59
-1
 Das Personal- und Organisationsamt ist Fach- und Beratungsstelle für
 Personal- und Organisationsfragen. Es unterstützt die Regierung und die
 Verwaltung in der Umsetzung der Personalpolitik und in der einheitlichen
 Anwendung des Personalrechts.
-2
-Das Personal- und Organisationsamt arbeitet mit allen Verwaltungszweigen direkt zusammen. Es bereitet die Verträge, Verfügungen und Beschlüsse personalrechtlicher Natur vor, sofern die Regierung nichts anderes bestimmt. Es prüft, ob die beabsichtigten Entscheide den personalrechtlichen Erlassen und der Praxis entsprechen, und kann in seinem Aufgabengebiet fachtechnische Weisungen erlassen.
+1
 
-1.07.2009
+1.01.2011
 
 Personalgesetz
 
 170.400
 
+2
+Das Personal- und Organisationsamt arbeitet mit allen Verwaltungszweigen direkt zusammen. Es bereitet die Verträge, Verfügungen und Beschlüsse personalrechtlicher Natur vor, sofern die Regierung nichts anderes bestimmt. Es prüft, ob die beabsichtigten Entscheide den personalrechtlichen Erlassen und der Praxis entsprechen, und kann in seinem Aufgabengebiet fachtechnische Weisungen erlassen.
+
 Art. 60
+1
 Die mit dem Vollzug des Gesetzes beauftragten Stellen sind berechtigt, Datenbearbeitung
-Personendaten zu bearbeiten, die für das Arbeitsverhältnis notwendig sind.
+Personendaten zu bearbeiten, die für das Arbeitsverhältnis notwendig
+sind.
 2
 Die zuständigen Stellen dürfen Personendaten an Dritte nur weitergeben,
 wenn dafür eine gesetzliche Grundlage besteht oder die betroffenen Personen der Datenweitergabe schriftlich zugestimmt haben.
-1
-
 Art. 61
 1
 Die Personalkommission ist Gesprächspartnerin und beratendes Organ Personalkommission
@@ -863,10 +883,19 @@ ZUSTÄNDIGKEITEN
 
 Art. 63
 1
-Unter Vorbehalt anderer Bestimmungen sind für die Anstellungen und die Anstellungs- und
-KündigungsKündigungen zuständig
+Unter Vorbehalt anderer Bestimmungen sind für die Anstellungen und Anstellungs- und
+Kündigungsdie Kündigungen zuständig
 kompetenzen
-a) die Regierung für die Dienststellenleitenden, deren Stellvertretende
+1.01.2011
+
+15
+
+170.400
+
+Personalgesetz
+a)
+
+die Regierung für die Dienststellenleitenden, deren Stellvertretende
 und die Departementssekretärinnen und -sekretäre;
 b) die Departemente und die Standeskanzlei für die übrigen Mitarbeitenden ab der Gehaltsklasse 16;
 c) die Dienststellen für ihre Mitarbeitenden in den Gehaltsklassen
@@ -874,11 +903,6 @@ c) die Dienststellen für ihre Mitarbeitenden in den Gehaltsklassen
 2
 Die selbstständigen kantonalen Anstalten können die Anstellungs- und
 Kündigungskompetenzen nach anderen Kriterien festlegen.
-1.07.2009
-
-15
-
-170.400
 
 Übrige
 Kompetenzen
@@ -889,7 +913,7 @@ Verwaltung
 und kantonalen
 Gerichte
 
-Personalgesetz
+16
 
 Art. 64
 1
@@ -920,31 +944,28 @@ b) bei den kantonalen Gerichten die vom Grossen Rat bezeichnete Kommission.
 Die selbstständigen kantonalen Anstalten können für ihre Mitarbeitenden
 die Ausführungsbestimmungen zu diesem Gesetz erlassen.
 
-2.
-Anfechtbarkeit
-personalrechtlicher
-Entscheide
+1.01.2011
 
-16
+Personalgesetz
+
+2.
+
+170.400
 
 RECHTSSCHUTZ UND VERFAHREN
 
 Art. 66
 1
-Personalrechtliche Entscheide der Departemente, der Standeskanzlei und
-der Dienststellen können mit Verwaltungsbeschwerde angefochten werden.
+Personalrechtliche Entscheide der Departemente, der Standeskanzlei und Anfechtbarkeit
+der Dienststellen können mit Verwaltungsbeschwerde angefochten wer- personalrechtlicher
+den.
+Entscheide
 2
 Personalrechtliche Entscheide der Dienststellen sind an die Departemente, personalrechtliche Entscheide der Departemente und der Standeskanzlei an die Regierung weiterziehbar.
 3
 Gegen Beschwerdeentscheide der Departemente ist die Beschwerde an
 die Regierung nur zulässig, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist.
-
-1.07.2009
-
-Personalgesetz
-
-170.400
-
+4
 Mit Beschwerde an das Verwaltungsgericht können innert 30 Tagen seit
 der schriftlichen Mitteilung weitergezogen werden
 a) Kündigungen des Arbeitsverhältnisses nach der Probezeit;
@@ -957,8 +978,6 @@ Für die selbstständigen kantonalen Anstalten gilt, unter Vorbehalt besonderer 
 Personalrechtliche Entscheide eines kantonalen Gerichts können innert
 30 Tagen seit der schriftlichen Mitteilung an das andere kantonale Gericht
 weitergezogen werden, soweit das kantonale Personalrecht die Anfechtbarkeit vorsieht.
-4
-
 Art. 67
 Hält das Verwaltungsgericht einen personalrechtlichen Entscheid gemäss GerichtsArtikel 66 Absatz 4 Litera a und b für ungerechtfertigt, erlässt es einen entscheide
 entsprechenden Feststellungsentscheid.
@@ -968,13 +987,25 @@ vorläufig gefällt werden. Die Gewährung des rechtlichen Gehörs ist so- sofor
 Entscheid
 bald wie möglich nachzuholen.
 
+1.01.2011
+
+17
+
+170.400
+
+Personalgesetz
+
 VII.
+
+Geltungsbereich
+
+Arbeitsentschädigung
 
 Rechte und Pflichten der nebenamtlichen Mitarbeitenden
 
 Art. 69
 1
-Für die nebenamtlichen Mitarbeitenden gelten die Bestimmungen dieses Geltungsbereich
+Für die nebenamtlichen Mitarbeitenden gelten die Bestimmungen dieses
 Abschnitts, wenn das Gesetz oder die Ausführungserlasse nichts anderes
 vorsehen und die Regierung nichts anderes bestimmt.
 2
@@ -982,25 +1013,14 @@ Die Regierung erlässt eine Verordnung für die nebenamtlichen Mitarbeitenden.
 3
 Die Verordnung
 a) regelt den Geltungsbereich und die Rechtsnatur der Amtsverhältnisse;
-b) bestimmt die Wahlinstanz, wenn diese nicht von Gesetzes wegen feststeht;
+b) bestimmt die Wahlinstanz, wenn diese nicht von Gesetzes wegen
+feststeht;
 c) regelt die Dauer und Auflösung der Amtsverhältnisse;
 d) legt die Arbeitsentschädigung gestützt auf Artikel 70 fest;
 e) regelt die Spesenentschädigung;
 f) bestimmt das Nähere über Pauschalentschädigungen, Fixa und Gebührenanteile;
-1.07.2009
-
-17
-
-170.400
-
-Personalgesetz
-g)
-
-Arbeitsentschädigung
-
-enthält weitere Bestimmungen, wie über die Geheimhaltungspflicht,
+g) enthält weitere Bestimmungen, wie über die Geheimhaltungspflicht,
 die Aktenedition, das Zeugnis vor Gericht, die Information der Medien, den Rechtsbeistand, den Datenschutz und den Ausstand.
-
 Art. 70
 1
 Die Arbeitsentschädigungen pro Tag betragen:
@@ -1018,19 +1038,13 @@ Franken
 160
 2
 In begründeten Fällen kann die Regierung die Entschädigungen gemäss
-Absatz 1 um höchstens 50 Prozent erhöhen oder Zwischenstufen einfügen.
-In besonderen Ausnahmesituationen kann die Regierung von diesen Ansätzen abweichen.
+Absatz 1 um höchstens 50 Prozent erhöhen oder Zwischenstufen einfügen. In besonderen Ausnahmesituationen kann die Regierung von diesen Ansätzen abweichen.
 3
 Die Regierung kann diese Ansätze periodisch der Teuerung anpassen.
 
 VIII. Schlussbestimmungen
 Änderung
 bisherigen Rechts
-
-Personal
-1. Im Allgemeinen
-
-2. Anfechtbarkeit personalrechtlicher Entscheide
 
 18
 
@@ -1039,6 +1053,12 @@ Mit In-Kraft-Treten dieses Gesetzes werden nachstehende Erlasse wie
 folgt geändert:
 1. Das Gesetz über die Organisation der Kantonalen Psychiatrischen
 Dienste und Wohnheime für psychisch behinderte Menschen des
+1.01.2011
+
+Personalgesetz
+
+170.400
+
 Kantons Graubünden (Psychiatrie-Organisationsgesetz) vom 10. Juni
 2001 (BR 500.900)
 Art. 12
@@ -1046,19 +1066,13 @@ Die Arbeitsverhältnisse sind öffentlich-rechtlich und richten sich nach
 dem Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz, PG).
 Art. 12a
 1
-Bei der Verwaltungskommission können mit Verwaltungsbeschwerde angefochten werden
+Bei der Verwaltungskommission können mit Verwaltungsbeschwerde
+angefochten werden
 a) personalrechtliche Entscheide des Präsidiums der Verwal-tungskommission und der Direktion;
 b) personalrechtliche Entscheide, bei denen der Weiterzug an das
 Verwaltungsgericht zulässig ist.
 2
 Personalrechtliche Entscheide der oder des Vorsitzenden der Direktion, gegen welche ein Weiterzug an die Verwaltungskommission
-
-1.07.2009
-
-Personalgesetz
-
-170.400
-
 ausgeschlossen ist, sind an das Präsidium der Verwaltungskommission
 weiterziehbar.
 3
@@ -1066,8 +1080,13 @@ Personalrechtliche Entscheide der übrigen Mitarbeitenden, gegen
 welche ein Weiterzug an die Verwaltungskommission ausgeschlossen
 ist, sind erstinstanzlich bei der oder dem Vorsitzenden der Direktion
 und zweitinstanzlich beim Präsidium der Verwaltungskommission anfechtbar.
-2. Das Gesetz über den Finanzhaushalt des Kantons Graubünden
-(Finanzhaushaltsgesetz) vom 18. Juni 2004 (BR 710.100)
+
+Personal
+1. Im Allgemeinen
+
+2. Anfechtbarkeit personalrechtlicher Entscheide
+
+2. Das Gesetz über den Finanzhaushalt des Kantons Graubünden (Finanzhaushaltsgesetz) vom 18. Juni 2004 (BR 710.100)
 Art. 20 Abs. 2 lit. h)
 Für Kreditumlagerungen im Bereich der Personalaufwendungen der
 kantonalen Verwaltung sowie jeweils innerhalb der Sachaufwandkredite einer Dienststelle und der Ausbaukredite der einzelnen Strassenkategorien;
@@ -1079,6 +1098,13 @@ Aufgehoben
 Art. 4
 Aufgehoben
 
+1.01.2011
+
+19
+
+170.400
+
+Personalgesetz
 4.
 
 Das Gesetz über die Kantonale Pensionskasse Graubünden (PKG)
@@ -1086,36 +1112,28 @@ vom 16. Juni 2005 (BR 170.450)
 Art. 30
 Aufgehoben
 
-Art. 72
-1
-Dieses Gesetz gilt auch für hängige Verfahren. Soweit die Behörde oder ÜbergangsDienststelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zustän- bestimmungen
-digkeit bestehen.
-2
-Für die Feststellung der individuellen Entlöhnung für das Jahr 2007 gelten die Bestimmungen der mit diesem Gesetz aufgehobenen Personalverordnung, insbesondere Artikel 14 Absätze 3 bis 5.
-3
-Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Behörde gewählt worden sind, deren Mandat mit der Anstellung beim Kan-
-
-1.07.2009
-
-19
-
-170.400
-
-Personalgesetz
-ton gemäss Artikel 58 unvereinbar ist, dürfen das Mandat bis zum Ablauf
-der Amtsperiode ausüben.
+Übergangsbestimmungen
 
 Referendum und
 In-Kraft-Treten
 
+Art. 72
+1
+Dieses Gesetz gilt auch für hängige Verfahren. Soweit die Behörde oder
+Dienststelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zuständigkeit bestehen.
+2
+Für die Feststellung der individuellen Entlöhnung für das Jahr 2007 gelten die Bestimmungen der mit diesem Gesetz aufgehobenen Personalverordnung, insbesondere Artikel 14 Absätze 3 bis 5.
+3
+Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Behörde gewählt worden sind, deren Mandat mit der Anstellung beim Kanton gemäss Artikel 58 unvereinbar ist, dürfen das Mandat bis zum Ablauf
+der Amtsperiode ausüben.
 Art. 73
+1
 Dieses Gesetz untersteht dem fakultativen Referendum 1).
 2
 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 2) dieses Gesetzes.
 3
 Artikel 65 Absatz 5 tritt nur in Kraft, wenn die Teilrevision von Artikel
 50 der Kantonsverfassung angenommen wird 3).
-1
 
 1) Die Referendumsfrist ist am 27. Dezember 2006 unbenutzt abgelaufen.
 2) Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
@@ -1123,4 +1141,4 @@ Artikel 65 Absatz 5 tritt nur in Kraft, wenn die Teilrevision von Artikel
 
 20
 
-1.07.2009
+1.01.2011
