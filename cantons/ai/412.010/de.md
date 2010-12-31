@@ -3,16 +3,16 @@ jurisdiction: "AI"
 number: "412.010"
 title: "Gymnasialverordnung"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187580/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1071"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
-460
+412.010
 
 Gymnasialverordnung (GymV)
 vom 30. November 19981
@@ -37,7 +37,7 @@ Träger
 
 II. Behörden und ihre Zuständigkeit
 
-Art. 33
+Art. 3
 Die Standeskommission wählt den Rektor* sowie den Prorektor auf eine Dauer von
 zwei Jahren.
 
@@ -61,25 +61,23 @@ Art. 4
 1
 
 Die Landesschulkommission ist die Aufsichtsbehörde des Gymnasiums in schulischen Belangen.
-
-1 Mit Revisionen vom 21. Juni 2004 und 23. Oktober 2006.
-2 Ingress abgeändert durch GrRB vom 21. Juni 2004. Titel und Ingress abgeändert durch GrRB vom
-23. Oktober 2006.
-3 Abs. 1 mit Fussnote ergänzt durch GrRB vom 23. Oktober 2006.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Die Landesschulkommission
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-460
-
-2
-
 2
 
 Sie schlägt der Standeskommission die Wahl des Rektors und des Prorektors vor;
 für den übrigen Lehrkörper ist sie Anstellungsbehörde.
+
+1 Mit Revisionen vom 21. Juni 2004, 23. Oktober 2006 und 14. Juni 2010.
+2 Titel und Ingress abgeändert durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Die Landesschulkommission
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+
+412.010
+
+2
+
 3
 
 Sie erlässt die erforderlichen Reglemente, sofern nicht eine andere Instanz zuständig ist.
@@ -131,13 +129,13 @@ Dem Rektor obliegt die Leitung der Schule, soweit sie nicht der Schulleitung aus
 Er kann die Ausübung eigener Kompetenzen dem Prorektor oder dem Verwalter
 übertragen.
 
-1 Abs. 1 lit. e ergänzt und lit. f abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
-460
+412.010
 
 Art. 81
 1
@@ -200,16 +198,16 @@ elterlichen Sorge zusammen und tragen zu einem guten Schulklima bei.
 Sie erteilen die aufgrund des Anstellungsvertrages von der Schulleitung zugewiesenen Stunden nach den Vorschriften dieser Verordnung, des Lehrplanes und den
 einschlägigen Weisungen.
 
-1 Abs. 3 abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abs. 3 abgeändert durch GrRB vom 23. Oktober 2006.
-3 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 
 Aufgaben der
 Lehrer
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-460
+412.010
 
 4
 
@@ -290,13 +288,13 @@ teilnahmeberechtigt. Die Einberufung kann auch von fünf stimmberechtigten Lehre
 Die Lehrerkonferenz nimmt Stellung zu Schulangelegenheiten, zu Lehrplänen, zu
 Reglementen und zur Schulordnung und wählt vier Vertreter in die Rektoratskommission.
 
-1 Abs. 2 und 4 abgeändert r
+1 Abgeändert (Abs. 2 und 4) durch GrRB vom 23. Oktober 2006.
 2 Abgeändert durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
-460
+412.010
 
 3
 
@@ -359,13 +357,13 @@ Disziplinarstrafen sind:
 a) der Verweis;
 b) die Busse bis zu einem Betrag von Fr. 500.—;
 c) der Arbeitseinsatz;
-1 Abgeändert (Abs. 3) durch GrRB vom 21. Juni 2004. Abs. 3 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 3) durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
 
 Disziplinarordnung
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-460
+412.010
 
 d)
 e)
@@ -441,12 +439,12 @@ Abweichungen vom Lehrplan können von der Landesschulkommission im Sinne von
 zeitlich befristeten Schulversuchen bewilligt werden, wenn sie das Erreichen der
 Lehrziele nicht gefährden.
 
-1 Abs. 3 ergänzt durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
-460
+412.010
 
 Art. 27
 1
@@ -506,14 +504,14 @@ Der Kanton ermöglicht den Schülern die Inanspruchnahme der akademischen Berufs
 Die Landesschulkommission regelt das Nähere.
 
 1 Abgeändert (Abs. 2) durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
-2 ABs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 
 Akademische
 Berufsberatung
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-460
+412.010
 
 8
 
@@ -556,7 +554,7 @@ Das Tagesinternat untersteht - soweit nicht eine private Trägerschaft die Führ
 welche Kosten des Tagesinternates von den Schülern zu übernehmen sind.
 IX. Finanzierung
 
-Art. 36
+Art. 362
 Kostentragung
 
 1
@@ -567,10 +565,6 @@ Der Kanton trägt die finanziellen Lasten des Gymnasiums.
 
 Die Schulgemeinden zahlen ein Schulgeld für die in ihrem Gebiete wohnhaften
 Schüler der ersten drei Gymnasialklassen.
-3
-
-Die Bezirke zahlen die Hälfte des Schulgeldes für die in ihrem Gebiet wohnhaften
-Schüler ab der 4. Gymnasialklasse.
 Art. 37
 Schulgeld
 
@@ -581,12 +575,14 @@ Das Departement legt das Schulgeld fest.
 2
 
 Das Schulgeld für ausserkantonale Schüler ist grundsätzlich kostendeckend anzusetzen.
-1 Abs. 2 ergänzt durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
+2 Abs. 3 aufgehoben durch GrRB vom 14. Juni 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
-460
+412.010
 
 3
 
@@ -599,7 +595,7 @@ X. Rechtsschutz
 
 Art. 381
 
-XI. Schlussbestimmungen
+XI. Schlussbestimmung
 
 Art. 392
 Art. 40
