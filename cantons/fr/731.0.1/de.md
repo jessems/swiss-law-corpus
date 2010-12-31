@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18337/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -218,8 +218,11 @@ Verwendung von gefährlichen Materialien und Apparaten
 Jedermann hat im Umgang mit gefährlichen Materialien, Apparaten und
 Einrichtungen die nötige Vorsicht walten zu lassen.
 Art. 23
+
 Gebäudeunterhalt
+
 1 Jeder Eigentümer wie auch seine Mieter sind verpflichtet die Gebäude in
+
 gutem Zustand und in Ordnung zu erhalten, um die Gefahr von Bränden
 und Elementarschäden auf ein Minimum herabzusetzen.
 2
@@ -245,7 +248,7 @@ Behörde es nicht anders bestimmt.
 Feuerungsverbot.
 Art. 25
 Verbesserungs- und Sicherungsarbeiten an Gebäuden
-1 Auf Antrag der Gemeinde und der Gebäudeversicherung kann der
+Auf Antrag der Gemeinde und der Gebäudeversicherung kann der
 Oberamtmann einen Gebäudeeigentümer veranlassen, an seinem Gebäude
 die nötigen Verbesserungs- und Sicherungsarbeiten zum Schutze gegen
 Brand- und Elementarschäden auszuführen.
@@ -254,6 +257,8 @@ festgesetzten Frist nicht nach, so kann die Gemeinde die Arbeiten auf
 Kosten des Eigentümers ausführen lassen; die Bezahlung wird durch ein
 gesetzliches Grundpfandrecht, ohne Grundbucheintrag, im Vorrang
 gegenüber allen eingetragenen Grundpfandverpflichtungen sichergestellt.
+1
+
 Art. 26
 Allgemeine Schutzvorrichtungen
 Der Staatsrat kann einer Gemeinde oder andern öffentlich-rechtlichen
@@ -267,9 +272,11 @@ Elementarschäden vorschreiben.
 Reinigung der Kamine
 Art. 27
 Grundsätze
-1 Die periodische Reinigung der Feuerstellen, Herde, Rohre, Kamine,
+Die periodische Reinigung der Feuerstellen, Herde, Rohre, Kamine,
 Rauchkammern sowie aller Feuereinrichtungen ist obligatorisch. Sie wird
 von einem konzessionierten Kaminfeger vorgenommen.
+
+1
 
 6
 
@@ -281,10 +288,12 @@ Feuerpolizei – G
 
 ihres Hauses oder ihrer Wohnung reinigen zu lassen, selbst wenn sie
 behaupten, die Reinigung persönlich vorgenommen zu haben.
-
 Art. 28
+
 Kaminfegerkreise
+
 1 Das Kantonsgebiet wird für die Erteilung der Kaminfegerkonzessionen in
+
 Kaminfegerkreise eingeteilt, deren Anzahl und Ausdehnung vom Staatsrat
 auf Antrag der Gebäudeversicherung festgelegt werden. Bei den
 betroffenen Oberamtmännern und Kaminfegermeistern wird eine
@@ -332,13 +341,19 @@ erteilt.
 3 Das Verfahren für die Erteilung der Konzession wird von der
 Gebäudeversicherung auf der Grundlage einer öffentlichen Ausschreibung
 gemäss den Bestimmungen der Ausführungsverordnung durchgeführt.
-Art. 29a b) Dauer
+Art. 29a
+
+b) Dauer
+
 1 Die Konzession ist unbefristet.
-2 Ihre Wirkung erlischt vollständig am Ende des Monats, in dem der
+2
+
+Ihre Wirkung erlischt vollständig am Ende des Monats, in dem der
 Inhaber Anspruch auf eine Altersrente gemäss dem Bundesgesetz über die
 Alters- und Hinterlassenenversicherung erhält.
+
 Art. 29b c) Entzug
-1 Vernachlässigt ein Kaminfegermeister seine Pflichten absichtlich oder
+Vernachlässigt ein Kaminfegermeister seine Pflichten absichtlich oder
 fahrlässig, so kann die Konzession auf Antrag der Gebäudeversicherung
 entzogen werden. Ausser in schwerwiegenden Fällen muss der
 administrativen Sanktion eine formelle Verwarnung vorangehen.
@@ -347,8 +362,14 @@ a) die für die Erteilung der Konzession vorgesehenen Bedingungen nicht
 mehr erfüllt.
 b) seine Pflichten grob oder wiederholt verletzt.
 3 Die strafrechtlichen Sanktionen bleiben vorbehalten.
-Art. 29c Personal
+1
+
+Art. 29c
+
+Personal
+
 1 Die Kaminreinigungsarbeiten müssen von Personen verrichtet werden,
+
 die im Besitz eines eidgenössischen Fähigkeitsausweises sind oder die über
 eine Berufserfahrung oder einen Befähigungsausweis verfügen, die von
 der zuständigen Behörde als gleichwertig anerkannt werden. Der
@@ -380,19 +401,13 @@ b) den zuständigen Feuerinspektor.
 4 Er muss dem zuständigen Feuerinspektor jede Person anzeigen, die sich
 weigert, die obligatorischen Kaminreinigungsarbeiten verrichten zu lassen.
 Art. 31
-
 Haftpflichtversicherung
-
 1 Der Kaminfegermeister muss sich und sein Personal gegen alle Folgen
-
 der Haftpflicht aus der Ausführung ihrer Arbeit versichern.
-
 2 Die Höhe der Versicherungssumme wird in der Ausführungsverordnung
-
 festgelegt.
 3 Der Kaminfegermeister händigt der Gebäudeversicherung eine Kopie des
 Versicherungsvertrages aus.
-
 Art. 32
 Kaminfegertarif
 1 Der Staatsrat legt den Kaminfegertarif nach Einsicht in die
@@ -403,12 +418,14 @@ Tagen beim Kaminfegermeister Einsprache erhoben werden. Der
 Entscheid des Kaminfegermeisters kann mit Beschwerde an den
 Oberamtmann angefochten werden.
 Art. 32a Aufsicht über die Kaminfeger und Administrativmassnahmen
-1 Die Gebäudeversicherung übt die Aufsicht über die Tätigkeit der
+Die Gebäudeversicherung übt die Aufsicht über die Tätigkeit der
 Kaminfeger aus.
 2 Verletzt der Kaminfeger seine Pflichten hinsichtlich der Häufigkeit der
 Reinigungen und der Ausführung seiner Arbeit, so muss der Eigentümer
 oder der Mieter unverzüglich die Gebäudeversicherung davon in Kenntnis
 setzen.
+1
+
 9
 
 Feuerpolizei – G
@@ -426,7 +443,6 @@ Arbeit auf Kosten des Kaminfegers von einem Dritten ausführen lassen.
 auszusprechen oder die Konzession zu entziehen.
 5. KAPITEL
 Feuerbekämpfungsdienst
-
 Art. 33
 Organisation
 Jede Gemeinde hat auf ihre Kosten einen Feuerbekämpfungsdienst
@@ -454,7 +470,6 @@ Ausführungsbestimmungen und bestimmt die Beteiligung der bezeichneten
 Gemeinden an den Ausstattungs- und Betriebskosten.
 Art. 36
 Gemeindereglement
-1
 Die
 Gemeinden
 erlassen
@@ -465,9 +480,14 @@ den
 Feuerbekämpfungsdienst.
 2 Dieses Reglement wird dem Oberamtmann zur Genehmigung
 unterbreitet, der die Stellungnahme der Gebäudeversicherung einholt.
+1
+
 Art. 37
+
 Ausrüstung - Material - Wasserreserven
+
 1 Die Gemeinden besorgen die Ausrüstungen der Feuerwehrmänner, das
+
 Material, die Geräte und die nötigen Räumlichkeiten.
 10
 
@@ -481,7 +501,6 @@ Sie beschaffen und unterhalten ihre Wasserreserven und
 Wasserbezugsstellen entsprechend den zu schützenden Objekten. Zudem
 sind von den Gemeinden die erforderlichen Massnahmen zu ergreifen, um
 den Feuerlöschdienst auf dem ganzen Gemeindegebiet sicherzustellen.
-
 Art. 38
 
 Spezialmassnahmen in Risikobetrieben
@@ -510,7 +529,6 @@ einem
 Brandverhütungsdienst anzuschliessen.
 Art. 39
 Wachtdienst
-1
 Der Gemeinderat kann Wachtdienste organisieren, namentlich
 Pikettdienste bei Sturmwetter, grossen Trockenheiten, öffentlichen
 Veranstaltungen oder wenn besondere Umstände es erfordern.
@@ -528,6 +546,8 @@ bei
 oder anderen Katastrophen.
 4 Der Gemeinderat und der Oberamtmann sind ausserdem befugt,
 Zivilpersonen zur Unterstützung der Feuerwehrmänner aufzubieten.
+1
+
 Art. 40
 Ausbildung der Feuerwehrmänner
 Der Staatsrat kann die Feuerwehrausbildung dem kantonalen
@@ -554,16 +574,21 @@ die Kosten zu tragen.
 3 Vereinbarungen unter den Gemeinden bleiben vorbehalten.
 Art. 43
 Dienstpflicht
-1 Die in der Gemeinde ansässigen Männer und Frauen, gleich welcher
+in der Gemeinde ansässigen Männer und Frauen, gleich welcher
 Nationalität, können durch Einteilung in das Feuerwehrkorps verpflichtet
 werden, Feuerwehrdienst zu leisten.
 2 Diese Verpflichtung kann allen Männern oder allen Frauen auferlegt
 werden, die das 20. Altersjahr vollendet haben und noch nicht 52 Jahre alt
 sind. Im Bedarfsfall können die Altersgrenzen auf 18 und 60 Jahre
 festgesetzt werden.
+1 Die
+
 Art. 44
+
 Einteilung
+
 1 Die Gemeinden setzen nach ihren Bedürfnissen die Altersklassen fest, die
+
 zum Feuerwehrdienst eingezogen werden können.
 2 Zur Erhaltung des notwendigen Personenbestandes teilen sie in das Korps
 regelmässig genügend Männer und Frauen ein.
@@ -619,10 +644,12 @@ Gemeinde nicht oder nur ungenügend gedeckt ist.
 5bis. KAPITEL
 Rechtsmittel
 Art. 49a
-1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
+Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 2 Die Artikel 24 Abs. 2 und 32 Abs. 2 bleiben vorbehalten.
+
+1
 
 13
 
@@ -649,8 +676,7 @@ Franken bestraft.
 4…
 Art. 51
 Verfahren
-Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
-ausgesprochen.
+Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 Art. 52
 …
 
@@ -675,6 +701,7 @@ Art. 54a b) Kaminfegerkreise
 Bereich der Feuerpolizei (Kaminfegerdienst) und der Gebäudeversicherung
 bereits Inhaber eines Patentes sind oder denen ein Kreis zugeteilt ist,
 werden als Konzessionsinhaber im Sinne von Artikel 29 betrachtet.
+
 14
 
 Feuerpolizei – G
@@ -688,7 +715,6 @@ Gesetzes vom 2. Dezember 2003 zur Änderung von verschiedenen
 Bestimmungen im Bereich der Feuerpolizei (Kaminfegerdienst) und der
 Gebäudeversicherung die Anzahl und die Ausdehnung der
 Kaminfegerkreise nach Artikel 28 fest.
-
 Art. 55
 Inkrafttreten
 Der Staatsrat ist mit der Ausführung dieses Gesetzes beauftragt; er setzt es
