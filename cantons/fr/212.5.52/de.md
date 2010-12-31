@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.52"
 title: "Beschluss über die unentgeltliche Rechtspflege bei der fürsorgerischen Freiheitsentziehung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25063/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/25067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5577"
 format: "pdf"
 ---
@@ -27,11 +27,14 @@ Art. 1
 Wirkungen der unentgeltlichen Rechtspflege
 Die unentgeltliche Rechtspflege im Bereich der fürsorgerischen
 Freiheitsentziehung umfasst die Übernahme der Verfahrenskosten durch
-den Staat sowie, falls die betroffene Person von einen Anwalt
-verbeiständet wird, die Ausrichtung einer Entschädigung an den Anwalt.
+den Staat sowie, falls die betroffene Person von einen Anwalt verbeiständet
+wird, die Ausrichtung einer Entschädigung an den Anwalt.
 Art. 2
+
 Verfahren
+
 1 Das Gesuch wird an die mit der Angelegenheit befasste Behörde bzw. an
+
 deren Präsidenten, wenn es sich um eine Kollegialbehörde handelt,
 gerichtet.
 2 Das Verfahren für die unentgeltliche Rechtspflege ist summarisch und
@@ -40,32 +43,42 @@ Art. 3
 
 Instruktion
 
-1 Die Behörde, die für die Gewährung der unentgeltlichen Rechtspflege
+1 Die Behörde, die für die Gewährung der unentgeltlichen
 
-zuständig ist, holt von Amtes wegen die erforderlichen Erkundigungen
-über die Bedürftigkeit der betroffenen Person ein.
-2 Sie hört in der Regel diese Person an und verlangt von ihr, dass sie
-Belege vorlegt.
+Rechtspflege
+zuständig ist, holt von Amtes wegen die erforderlichen Erkundigungen über
+die Bedürftigkeit der betroffenen Person ein.
+2 Sie hört in der Regel diese Person an und verlangt von ihr, dass sie Belege
+vorlegt.
+
 1
 
 Fürsorgerische Freiheitsentziehung, unentgeltliche Rechtspflege – B
 
+Art. 4
+
 212.5.52
 
-Art. 4
 Entscheid
-1 Sobald sie glaubt, über die nötigen Auskünfte zu verfügen, trifft die
+
+1 Sobald
+
+sie glaubt, über die nötigen Auskünfte zu verfügen, trifft die
 Behörde ihren Entscheid.
 2 Dieser Entscheid, der zu begründen ist und im Falle der Verweigerung
 oder des Entzugs der unentgeltlichen Rechtspflege auf das
 Beschwerderecht hinweisen muss, wird der betroffenen Person und
 nötigenfalls einer ihr nahe stehenden Person mitgeteilt.
 Art. 5
+
 Beschwerde
-1 Gegen den Entscheid, mit welchem die unentgeltliche Rechtspflege
-verweigert oder entzogen wird, kann innert zehn Tagen nach der
-Mitteilung bei der Vormundschaftskammer des Kantonsgerichts
-Beschwerde geführt werden.
+
+1
+
+Gegen den Entscheid, mit welchem die unentgeltliche Rechtspflege
+verweigert oder entzogen wird, kann innert zehn Tagen nach der Mitteilung
+bei der Vormundschaftskammer des Kantonsgerichts Beschwerde geführt
+werden.
 2 Die Vormundschaftskammer entscheidet innert kurzer Frist.
 Art. 6
 Entzug der unentgeltlichen Rechtspflege
@@ -73,41 +86,41 @@ Die unentgeltliche Rechtspflege wird entzogen, sobald sie nicht mehr
 gerechtfertigt ist.
 Art. 7
 Mitteilung
-Die Behörde, welche die unentgeltliche Rechtspflege gewährt oder
-entzieht, übermittelt unverzüglich dem Amt für Justiz eine Kopie ihres
-Entscheides.
+Die Behörde, welche die unentgeltliche Rechtspflege gewährt oder entzieht,
+übermittelt unverzüglich dem Amt für Justiz eine Kopie ihres Entscheides.
 2. Entschädigung des Rechtsanwalts
 Art. 8
-Angemessenen Entschädigung
-1 Der Staat richtet dem Anwalt eine angemessene Pauschalentschädigung
-aus und erstattet ihm die Auslagen gestützt auf den Tarif über die
-Entschädigungen der Rechtsbeistände bei der unentgeltlichen Rechtspflege
-in Zivil- und Strafsachen und bei der Hilfe an Opfer von Straftaten.
-2 Die Reiseentschädigung berechnet sich gemäss dem Beschluss betreffend
-die Festsetzung der Reiseentschädigung der Rechtsanwälte.
+Angemessene Entschädigung
+Der Staat richtet dem Anwalt eine angemessene Pauschalentschädigung aus
+und erstattet ihm die Auslagen nach dem Justizreglement.
 Art. 9
+
 Entschädigung im Rechtsmittelverfahren
+
 1 Die zuletzt befasste Behörde setzt die Entschädigung des Anwalts für
+
 sämtliche Instanzen fest.
 2 Sie entscheidet auf Grund der vorgelegten Kostenliste und der Akten.
+Art. 10
+Zustellung des Entscheids
+Der Entscheid wird in die Akten aufgenommen, dem Anwalt zugestellt
+sowie dem Amt für Justiz mitgeteilt.
+
 2
 
 212.5.52
 
 Fürsorgerische Freiheitsentziehung, unentgeltliche Rechtspflege – B
 
-Art. 10
-Mitteilung des Entscheids
-Der Entscheid wird ins Aktenheft aufgenommen und dem Anwalt sowie
-dem Amt für Justiz mitgeteilt.
 3. Ergänzendes Recht und Schlussbestimmung
 Art. 11
 Ergänzendes Recht
-Für die in diesem Beschluss nicht geregelten Sachverhalte gelten die
-Bestimmungen der Kapitel I und II des Gesetzes vom 4. Oktober 1999
-über die unentgeltliche Rechtspflege.
+Für Sachverhalte, die in diesem Beschluss nicht geregelt sind, gelten die
+Bestimmungen der Zivilprozessordnung und des Justizgesetzes.
 Art. 12
+
 Aufhebung
+
 Der Beschluss vom 30. Dezember 1980 betreffend die unentgeltliche
 Rechtspflege im Bereich der fürsorgerischen Freiheitsentziehung (SGF
 212.5.52) wird aufgehoben.
