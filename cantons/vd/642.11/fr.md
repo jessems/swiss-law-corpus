@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/113296/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/113334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "pdf"
 ---
 
-Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2010 (en vigueur)
+Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur les impôts directs cantonaux
@@ -1037,7 +1037,7 @@ L. impôts directs cantonaux
 DÉDUCTIONS GÉNÉRALES
 Déductions générales
 
-4, 8, 15
+4, 8, 15, 21
 
 Sont déduits du revenu :
 a.
@@ -1080,14 +1080,14 @@ d'assurances-maladie et d'assurances-accidents qui ne tombent pas sous le
 coup de la lettre f, ainsi que les intérêts sur capitaux d'épargne du
 contribuable et des personnes à l'entretien desquelles il pourvoit, jusqu'à
 concurrence d'un montant total maximal de :
-- 3'200 francs par année pour le contribuable célibataire, veuf, divorcé ou
-imposé séparément selon l'article 10 ;
+- 3'200 francs par année pour le contribuable célibataire, veuf, divorcé
+ou imposé séparément selon l'article 10 ;
 - 6'400 francs par année pour les époux vivant en ménage commun.
 Les versements, cotisations et primes d'assurances-vie,
 d'assurances-maladie et ceux d'assurances-accidents ne sont déductibles à
 l'intérieur de la limite maximale que jusqu'à concurrence de :
-- 1'800 francs par année pour le contribuable célibataire, veuf, divorcé ou
-imposé séparément selon l'article 10 ;
+- 1'800 francs par année pour le contribuable célibataire, veuf, divorcé
+ou imposé séparément selon l'article 10 ;
 - 3'600 francs par année pour les époux vivant en ménage commun.
 La déduction est augmentée de 1'200 francs pour chaque enfant ou
 personne nécessiteuse pour lesquels le contribuable a droit à une part
@@ -1095,8 +1095,8 @@ de 0,5 (art. 43, al. 2, let. d) ou à une déduction pour personne à charge
 (art. 40). L'article 45 est réservé.
 Les intérêts de capitaux d'épargne ne sont déductibles à l'intérieur de la
 limite maximale que jusqu'à concurrence de :
-- 1'400 francs par année pour le contribuable célibataire, veuf, divorcé ou
-imposé séparément selon l'article 10 ;
+- 1'400 francs par année pour le contribuable célibataire, veuf, divorcé
+ou imposé séparément selon l'article 10 ;
 - 2'800 francs par année pour les époux vivant en ménage commun.
 La déduction est augmentée de 300 francs pour chaque enfant à charge du
 contribuable dont il assure l'entretien complet.
@@ -1111,21 +1111,37 @@ supporte lui-même ces frais et que ceux-ci excèdent 5% du revenu net
 
 Impôts cantonaux sur le revenu et la fortune
 
-diminué des déductions prévues aux articles 39, 40, 41 et 42 ;
+diminué des déductions prévues aux articles 37, alinéa 1, lettre k, 39,
+40 et 42 ;
 hbis. les frais liés au handicap du contribuable ou d'une personne à l'entretien
 de laquelle il subvient lorsque le contribuable ou cette personne est
 handicapée au sens de la Loi fédérale du 13 décembre 2002 sur l'égalité
 pour les handicapés et que le contribuable supporte lui-même les frais ;
 i.
-les dons en espèces et sous forme d'autres valeurs patrimoniales à des
+les dons en espèce et sous forme d'autres valeurs patrimoniales à des
 personnes morales qui ont leur siège en Suisse et sont exonérées de
 l'impôt en raison de leur but de service public ou de pure utilité publique
 (art. 90, al. 1, let. g), jusqu'à concurrence de 20% du revenu net diminué
-des déductions prévues aux articles 39, 40, 41 et 42 à condition que ces
-dons s'élèvent au moins à 100 francs par année fiscale. Les dons en faveur
-de la Confédération, des cantons, des communes et de leurs
-établissements (art. 90, al. 1, let. a) à c) sont déductibles dans la
-même mesure.
+des déductions prévues aux articles 37, alinéa 1, lettre k, 39, 40 et 42 à
+condition que ces dons s'élèvent au moins à 100 francs par année fiscale.
+Les dons en faveur de la Confédération, des cantons, des communes et de
+leurs établissements (art. 90, al. 1, let. a à c) sont déductibles dans la
+même mesure ;
+j.
+les cotisations et les versements à concurrence d'un montant
+de 10'000 francs en faveur d'un parti politique, à l'une des conditions
+suivantes :
+1. être inscrit au registre des partis conformément à l'article 76a de la loi
+fédérale du 17 décembre 1976 sur les droits politiques,
+2. être représenté dans un parlement cantonal,
+3. avoir obtenu au moins 3% des voix lors des dernières élections au
+parlement d'un canton ;
+k.
+un montant de 7'000 francs au maximum pour chaque enfant dont la garde
+est assurée par un tiers, si l'enfant a moins de 14 ans et vit dans le
+même ménage que le contribuable assurant son entretien et si les frais de
+garde, documentés, ont un lien de causalité direct avec l'activité lucrative,
+la formation ou l'incapacité de gain du contribuable.
 2
 
 Lorsque les époux vivent en ménage commun, un montant de 1'500 francs est déduit du produit du travail qu'obtient l'un
@@ -1168,8 +1184,12 @@ excéder 9'360 francs pour le contribuable célibataire, veuf, divorcé ou impos
 pour les époux vivant en ménage commun (art. 9) et pour le contribuable célibataire, veuf, divorcé ou imposé séparément,
 selon l'article 10, pour autant qu'il tienne un ménage indépendant seul avec un enfant mineur, en apprentissage ou aux
 études, dont il assure l'entretien complet. Ces montants sont augmentés de 3'120 francs pour chaque enfant mineur, en
-apprentissage ou aux études, ou encore pour chaque personne nécessiteuse, dont le contribuable assume l'entretien complet.
+apprentissage ou aux études, dont le contribuable assume l'entretien complet.
+
+642.11
 Art. 40
+
+L. impôts directs cantonaux
 
 Déduction pour personne à charge
 
@@ -1180,48 +1200,24 @@ seule à ses besoins, pour autant que l'aide atteigne au moins ce montant et qu'
 application des articles 37, alinéa 1, lettre c et 43.
 Art. 41
 
-Déduction pour frais de garde
-
-15
-
-1
-
-Une déduction de 3'500 francs au maximum est octroyée pour chaque enfant à charge au sens de l'article 43 et qui, au
-début de la période fiscale, est âgé de moins de douze ans révolus, lorsque des frais de garde sont supportés parce que :
-
-
-2
-
-les parents mariés vivant en ménage commun exercent en principe tous deux une activité lucrative ;
-le parent célibataire, veuf, divorcé ou imposé séparément, désigné à l'article 43, alinéa 2, lettre c, exerce en
-principe une activité lucrative.
-
-L'abattement au sens de l'alinéa 1 n'est accordé que pour autant que les frais consentis atteignent au moins 600 francs.
-Sont réservés les cas où la garde débute ou se termine en cours d'année.
-
-642.11
-3
-
-L. impôts directs cantonaux
-A
-
-Le Conseil d'Etat arrête les dispositions d'application relatives à cette disposition .
+15, 21
 
 Art. 42
 
+…
 Déduction pour contribuable modeste
 
-7
+7, 21
 
 1
 
 Une déduction supplémentaire de 14'300 francs est accordée au contribuable dont le revenu net, diminué des éventuelles
-déductions prévues aux articles 39, 40 et 41, n'excède pas 14'399 francs.
+déductions prévues aux articles 37, alinéa 1, lettre k, 39 et 40, n'excède pas 14'399 francs.
 2
 
-La déduction et la limite de revenu sont augmentées de 3'000 francs pour les époux vivant en ménage commun et pour le
-contribuable désigné à l'article 43, alinéa 2, lettre c, ainsi que pour chaque enfant à charge pour lequel le contribuable a
-droit à une part de 0,5 (art. 43, al. 2, let. d). L'article 45 est réservé.
+La déduction et la limite de revenu sont augmentées de 3'000 francs pour les époux vivant en ménage commun,
+de 2'000 francs pour le contribuable désigné à l'article 43, alinéa 2, lettre c, ainsi que de 3'000 francs pour chaque enfant à
+charge pour lequel le contribuable a droit à une part de 0,5 (art. 43, al. 2, let. d). L'article 45 est réservé.
 3
 
 La déduction est réduite de 100 francs pour chaque tranche de revenu de 200 francs dépassant les limites de revenu fixées
@@ -1230,7 +1226,7 @@ Art. 42a
 
 Déduction supplémentaire pour couples mariés et familles monoparentales
 
-15
+15, 21
 
 1
 
@@ -1238,10 +1234,14 @@ Une déduction supplémentaire est accordée aux époux vivant en ménage commun
 alinéa 2, lettre c.
 2
 
-La déduction supplémentaire pour couples mariés et familles monoparentales est portée à Fr. 1'300.- pour les revenus nets
-ne dépassant pas Fr. 116'000.- à laquelle s'ajoute une déduction de Fr. 1'000.- pour chaque enfant mineur, en apprentissage
-ou aux études, dont les époux ou le parent assurent l'entretien complet. Pour chaque tranche de revenu net de Fr. 2'000.dépassant Fr. 116'000.- et jusqu'à Fr. 150'000.- la déduction diminue de Fr. 100.-. Au delà de Fr. 150'000.-, la déduction
-diminue de Fr. 100.- pour chaque tranche de revenu net de Fr. 1'000.-.
+Pour les revenus nets ne dépassant pas 116'000 francs, la déduction supplémentaire se monte à :
+- 1'300 francs pour les couples mariés
+- 2'700 francs pour les famille monoparentales (art. 43, al. 2, let. c)
+- 1'000 francs pour chaque enfant mineur, en apprentissage ou aux études, dont les époux ou le parent assurent l'entretien
+complet.
+Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et jusqu'à 150'000 francs le montant total de la
+déduction diminue de 100 francs. Au delà de 150'000 francs, la diminution est de 100 francs pour chaque tranche de revenu
+net de 1'000 francs.
 3
 
 Le revenu net au sens de l'alinéa 2 correspond à celui déterminé à l'article 29, augmenté des déductions prévues à
@@ -1273,12 +1273,14 @@ Les parts sont les suivantes :
 
 
 
+3
+
 1 pour le contribuable célibataire, veuf, divorcé ou imposé séparément selon l'article 10 ;
 1,8 pour les époux vivant en ménage commun (art. 9) ;
-1,8 pour le contribuable célibataire, veuf, divorcé ou imposé séparément, selon l'article 10, qui vit en ménage
-commun avec un enfant mineur, en apprentissage ou aux études, ou encore avec une personne nécessiteuse,
-dont il assure l'entretien complet. Le maintien de l'exercice conjoint de l'autorité parentale ne doit pas conduire
-à l'octroi de plusieurs parts de 1,8. Le Conseil d'Etat édicte les règles d'application de cette disposition.
+1,3 pour le contribuable célibataire, veuf, divorcé ou imposé séparément, selon l'article 10, pour autant qu'il
+tienne un ménage indépendant seul avec un enfant mineur, en apprentissage ou aux études, dont il assure
+l'entretien complet. Le maintien de l'exercice conjoint de l'autorité parentale ne doit pas conduire à l'octroi de
+plusieurs parts de 1,3. Le Conseil d'Etat édicte les règles d'application de cette disposition.
 0,5 pour chaque enfant mineur, en apprentissage ou aux études, dont le contribuable assure l'entretien complet.
 Si les père et mère sont imposés séparément, celui qui peut déduire les contributions versées pour l'entretien de
 son enfant n'a pas droit à une part de quotient pour ce même enfant. On ne peut pas accorder plus d'une part
@@ -1286,11 +1288,14 @@ de 0,5 au total par enfant. Le Conseil d'Etat arrête les dispositions réglant 
 A
 des père et mère imposés séparément, lorsqu'aucune contribution pour l'entretien de l'enfant n'est déductible .
 
-3
-
 La réduction du revenu déterminant pour le taux, octroyée selon l'alinéa 2, lettre d est plafonnée. La réduction ne peut
 excéder celle obtenue pour un enfant au niveau de 180'000 francs de revenu imposable; ce montant est augmenté de 20'000
 francs par enfant supplémentaire.
+
+642.11
+
+Impôts cantonaux sur le revenu et la fortune
+
 Art. 44
 
 Situation de famille déterminante
@@ -1305,11 +1310,6 @@ cesse l'assujettissement.
 
 En cas d'assujettissement partiel, les déductions sociales et abattements ne sont accordés qu'en proportion du revenu
 imposable dans le canton.
-
-642.11
-
-Impôts cantonaux sur le revenu et la fortune
-
 Art. 45
 
 Dispositions d'application
@@ -1383,12 +1383,17 @@ lieu et place de la prestation unique.
 
 Sont notamment considérés comme des versements de capitaux remplaçant des prestations périodiques, au sens de l'alinéa
 1, le rachat des assurances de rentes viagères qui est imposable à raison de 40%.
+
+642.11
 Art. 48a
-1
+
+L. impôts directs cantonaux
 
 Bénéfices de liquidation
 
 15
+
+1
 
 Le total des réserves latentes réalisées au cours des deux derniers exercices commerciaux est imposable séparément des
 autres revenus si le contribuable âgé de 55 ans révolus cesse définitivement d'exercer son activité lucrative indépendante ou
@@ -1398,11 +1403,6 @@ issues de la prévoyance (art. 49 LI), sur la part des réserves latentes réali
 prouve l'admissibilité comme rachat au sens de l'article 37, alinéa 1, lettre d. Le solde des réserves latentes réalisées est
 également imposé distinctement des autres revenus, au taux déterminé par un quinzième du bénéfice de liquidation total,
 mais d'au moins 3% ; l'article 49, alinéas 3 à 5 est applicable par analogie.
-
-642.11
-
-L. impôts directs cantonaux
-
 2
 
 L'alinéa 1 s'applique également au conjoint survivant, aux autres héritiers et aux légataires, pour autant qu'ils ne
@@ -1412,25 +1412,22 @@ Art. 49
 
 Prestations en capital provenant de la prévoyance
 
-7
+7, 21
 
 1
 
 Les prestations en capital selon les articles 20, alinéa 2 et 26, ainsi que les sommes versées à la suite de décès, de
 dommages corporels permanents ou d'atteinte durable à la santé sont imposées séparément.
 2
-
-L'impôt est calculé sur la base de taux représentant le tiers des taux d'imposition inscrits à l'article 47.
-
 3
 
-Les déductions sociales prévues aux articles 39 à 42 ne sont pas autorisées.
+L'impôt est calculé sur la base de taux représentant le tiers des taux d'imposition inscrits à l'article 47.
+Les déductions prévues aux articles 37, alinéa 1, lettre k, 39, 40 et 42 ne sont pas autorisées.
 
 4
 
 Les prestations touchées par les époux vivant en ménage commun s'additionnent pour la détermination du taux
-d'imposition. Le quotient familial des époux sans enfant (art. 43) est applicable aux époux vivant en ménage commun et au
-contribuable désigné à l'article 43, alinéa 2, lettre c.
+d'imposition. Le quotient familial des époux sans enfant (art. 43) leur est applicable.
 5
 
 Les époux qui vivent en ménage commun répondent solidairement du montant global de l'impôt (art. 14, al. 1).
@@ -1438,23 +1435,19 @@ Les époux qui vivent en ménage commun répondent solidairement du montant glob
 TITRE III
 Art. 50
 1
-
-IMPÔT SUR LA FORTUNE
-Objet
-
-1
-
-L'impôt sur la fortune est perçu sur la fortune nette.
-
 2
-
-La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
-
 3
 
+Objet
+
+L'impôt sur la fortune est perçu sur la fortune nette.
+La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
 Le mobilier de ménage et les objets personnels d'usage courant ne sont pas imposés.
 
 Art. 51
+1
+
+IMPÔT SUR LA FORTUNE
 1
 
 Dettes
@@ -1489,16 +1482,20 @@ Les immeubles sis hors du canton, qui entrent en ligne de compte pour détermine
 les règles valables pour l'estimation fiscale des immeubles vaudois.
 Art. 54
 1
+2
 
 Objets mobiliers
 
 Les objets mobiliers imposables sont estimés, en règle générale, au 50% de la valeur totale de l'assurance incendie.
 
-2
-
 De ce montant réduit, une déduction de 50'000 francs est accordée pour les contribuables imposés séparément, au titre de
 valeur de mobilier de ménage et des objets personnels d'usage courant; cette déduction est doublée pour les époux vivant en
 ménage commun.
+
+642.11
+
+Impôts cantonaux sur le revenu et la fortune
+
 Art. 55
 
 Fortune commerciale
@@ -1523,9 +1520,6 @@ Titres, droits, créances
 
 Les créances douteuses et les droits litigieux sont estimés en tenant compte de la probabilité de leur recouvrement.
 
-642.11
-
-Impôts cantonaux sur le revenu et la fortune
 3
 
 Les parts de placements collectifs qui possèdent des immeubles en propriété directe sont imposables pour la différence
@@ -1575,15 +1569,15 @@ Art. 60
 COMPENSATION DES EFFETS DE LA PROGRESSION À FROID
 Compensation des effets de la progression à froid
 
-1
+1, 21
 
 1
 
 Les effets de la progression à froid sur l'impôt frappant le revenu et la fortune des personnes physiques sont compensés
 intégralement et à chaque période fiscale par l'adaptation égale des barèmes des articles 47 et 59, et des sommes en francs
-mentionnées aux articles 37, alinéa 1, lettre g, 37, alinéa 2, 39, 40, 41, 42, alinéas 1 et 2, 43, alinéa 3, 54, alinéa 2 et 58; les
-montants sont arrondis aux cent francs supérieurs ou inférieurs pour l'impôt sur le revenu et aux mille francs supérieurs ou
-inférieurs pour l'impôt sur la fortune.
+mentionnées aux articles 37, alinéa 1, lettres g et k, 37, alinéa 2, 39, 40, 42, alinéas 1 et 2, 43, alinéa 3, 54, alinéa 2 et 58 ;
+les montants sont arrondis aux cent francs supérieurs ou inférieurs pour l'impôt sur le revenu et aux mille francs supérieurs
+ou inférieurs pour l'impôt sur la fortune.
 2
 
 L'adaptation correspond à l'augmentation de l'indice suisse annuel moyen des prix à la consommation depuis la dernière
@@ -1591,13 +1585,12 @@ compensation jusqu'au 1er janvier de l'année précédant la période fiscale.
 
 TITRE V
 Art. 61
+1
 
 IMPÔT SUR LES GAINS IMMOBILIERS
 Objet de l'impôt
 
 1, 3
-
-1
 
 L'impôt sur les gains immobiliers a pour objet les gains réalisés lors de l'aliénation de tout ou partie d'un immeuble, situé
 dans le canton,
@@ -1605,6 +1598,11 @@ dans le canton,
  qui est destiné à l'exploitation agricole ou sylvicole du contribuable;
  qui appartient à un contribuable exonéré de l'impôt sur le revenu ou sur le bénéfice;
  ...
+
+642.11
+
+L. impôts directs cantonaux
+
 2
 
 Le bénéfice en capital réalisé lors de l'aliénation d'une participation à une société immobilière qui bénéficie de la
@@ -1616,29 +1614,22 @@ contribuable. L'article 62 est réservé.
 Art. 62
 1
 
-Exemptions
-
 6
 
 L'impôt sur les gains immobiliers n'est pas perçu :
 
-
-lorsque l'aliénateur est le canton, une commune, une association de communes, une fédération de communes ou
-
-642.11
-
-L. impôts directs cantonaux
-
 
-
-une agglomération vaudoises, un de leurs établissements sans personnalité juridique ou la Confédération, dans
-A
-les limites de la législation fédérale ;
-lorsque le total des gains réalisés au cours d'une année fiscale est inférieur à 5'000 francs.
 
 Art. 63
 1
 
+Exemptions
+
+lorsque l'aliénateur est le canton, une commune, une association de communes, une fédération de communes ou
+une agglomération vaudoises, un de leurs établissements sans personnalité juridique ou la Confédération, dans
+A
+les limites de la législation fédérale ;
+lorsque le total des gains réalisés au cours d'une année fiscale est inférieur à 5'000 francs.
 Contribuable
 
 L'impôt est dû par l'aliénateur.
@@ -1662,6 +1653,8 @@ Constitue une aliénation imposable tout acte qui transfère la propriété d'un
 la cession d'une part de propriété commune.
 2
 
+3
+
 Sont assimilés à l'aliénation de tout ou partie de l'immeuble :
  son transfert de la fortune privée du contribuable dans sa fortune commerciale, ainsi que son apport à une
 société de personnes;
@@ -1676,10 +1669,13 @@ l'abandon ou la cession de ces servitudes contre une indemnité;
  tout acte qui a pour effet de transférer à un tiers le pouvoir de disposition réel et économique de tout ou partie
 de l'immeuble.
 
-3
-
 Sont considérées comme sociétés immobilières les personnes morales qui ont pour activité principale la construction,
 l'exploitation, l'achat ou la vente d'immeubles.
+
+642.11
+
+Impôts cantonaux sur le revenu et la fortune
+
 Art. 65
 1
 
@@ -1714,11 +1710,6 @@ dans la mesure où ils représentent un gain.
 
 Lorsque l'immeuble acquis en remploi (al. 1, let. e et f) est sis à l'extérieur du canton et qu'il est aliéné ultérieurement, les
 gains qui ont fait l'objet d'une imposition différée dans le canton sont soumis à l'impôt.
-
-642.11
-
-Impôts cantonaux sur le revenu et la fortune
-
 Art. 66
 
 Base de calcul, principe
@@ -1781,6 +1772,11 @@ lettres d à f, le prix d'acquisition de l'immeuble cédé lors de l'opération 
 l'immeuble aliéné. Pour le gain dont l'imposition a été différée, la durée de possession se calcule à partir de la dernière
 aliénation imposée. Le gain réalisé sur l'immeuble acquis en remplacement est imposé selon la durée de possession de cet
 immeuble.
+
+642.11
+
+L. impôts directs cantonaux
+
 3
 
 Lorsque le contribuable invoque comme prix d'acquisition l'estimation fiscale en vertu de l'article 67, alinéa 2, LI, le gain
@@ -1799,11 +1795,7 @@ de l'immeuble.
 
 En cas de report partiel d'imposition, le gain imposable est déterminé en fonction de l'importance de la part donnant lieu à
 imposition par rapport à la valeur globale de l'immeuble.
-
-642.11
 Art. 70
-
-L. impôts directs cantonaux
 
 Impenses
 
@@ -1811,16 +1803,26 @@ Impenses
 
 Seules les dépenses établies par le contribuable qui sont inséparablement liées à l'acquisition ou à l'aliénation, ou qui
 contribuent à l'augmentation de la valeur de l'immeuble peuvent être déduites. Elles comprennent :
- les droits de mutation sur les transferts à titre onéreux, les frais d'actes et d'enchères;
- les commissions et frais de courtage effectivement payés pour l'achat et la vente;
- les dépenses donnant une plus-value à l'immeuble;
- le coût de travaux d'utilité publique mis à la charge du propriétaire;
- l'acquisition et le rachat de servitudes;
- les frais des emprunts hypothécaires contractés au moment de l'achat, de même que les frais des emprunts
-contractés pour des transformations et réparations;
- l'investissement supplémentaire fait par le contribuable à l'occasion d'une opération donnant lieu à une
-imposition différée selon l'article 65, alinéa 1, lettres d à f;
- les frais consacrés à un projet non exécuté spécifiquement conçu pour l'immeuble et irréalisable ailleurs.
+
+
+
+
+
+
+
+
+
+les droits de mutation sur les transferts à titre onéreux, les frais d'actes et d'enchères ;
+les commissions et frais de courtage effectivement payés pour l'achat et la vente ;
+les dépenses donnant une plus-value à l'immeuble ;
+le coût de travaux d'utilité publique mis à la charge du propriétaire ;
+l'acquisition et le rachat de servitudes ;
+les frais des emprunts hypothécaires contractés au moment de l'achat, de même que les frais des emprunts
+contractés pour des transformations et réparations ;
+l'investissement supplémentaire fait par le contribuable à l'occasion d'une opération donnant lieu à une
+imposition différée selon l'article 65, alinéa 1, lettres d à f ;
+les frais consacrés à un projet non exécuté spécifiquement conçu pour l'immeuble et irréalisable ailleurs.
+
 2
 
 Les dépenses qui donnent lieu à une déduction du revenu et la valeur du travail du contribuable qui n'a pas été imposée
@@ -2310,7 +2312,7 @@ Art. 90
 Exonérations
 Personnes morales
 
-6, 9, 12
+6, 9, 12, 21
 
 Seuls sont exonérés de l'impôt :
 
@@ -2355,20 +2357,21 @@ d’assurance sociale et de compensation au sens de la lettre f, exonérées de 
 
 2
 
-Sont exonérées de l'impôt les entreprises de transport concessionnaires, dans la mesure où elles revêtent de l'importance
-du point de vue de la politique des transports et à condition qu'elles n'aient réalisé aucun bénéfice net pendant la période
-fiscale ou que, pendant celle-ci et les deux périodes précédentes, elles n'aient distribué aucun dividende ni aucune part au
-bénéfice similaire.
+Sont exonérées de l'impôt les entreprises de transport et d'infrastructure titulaires d'une concession de la Confédération qui
+reçoivent des indemnités pour cette activité ou qui doivent, du fait de leur concession, maintenir toute l'année un service
+d'importance nationale ; les gains qui sont issus d'une activité soumise à concession et sont disponibles librement sont
+également exonérés de l'impôt ; les exploitations annexes et les biens fonciers qui n'ont pas de relation nécessaire avec
+l'activité soumise à concession sont cependant exclus de cette exonération.
 3
 
-Les personnes morales et autres personnes morales mentionnées à l'alinéa 1, lettres e à h et j, ainsi qu'à l'alinéa 2 sont
-toutefois soumises dans tous les cas :
+Les personnes morales et autres personnes morales mentionnées à l'alinéa 1, lettres e à h et j sont toutefois soumises dans
+tous les cas :
 
 
 Art. 91
 1
 
-à l'impôt sur les gains immobiliers les dispositions relatives aux biens acquis en remploi, aux amortissements,
+à l'impôt sur les gains immobiliers ; les dispositions relatives aux biens acquis en remploi, aux amortissements,
 aux provisions et à la déduction des pertes s'appliquent par analogie ;
 à l'impôt complémentaire sur les immeubles.
 Exonérations temporaires des personnes morales
@@ -2898,9 +2901,9 @@ Art. 118
 
 Taux
 
-3, 9, 12
+3, 9, 12, 20
 
-L'impôt sur le capital est de 1,2°/oo du capital propre imposable.
+L'impôt sur le capital est de 0.6°/oo du capital propre imposable.
 Toutefois, l'impôt sur le capital des personnes morales définies à l'article 108 est de 0,75°/oo du capital propre imposable.
 
 3
@@ -3173,6 +3176,8 @@ L. impôts directs cantonaux
 
 Structure du barème
 
+21
+
 1
 
 Le barème tient compte de manière forfaitaire des frais professionnels (art. 30), des primes et cotisations d'assurance (art.
@@ -3184,12 +3189,12 @@ calculées selon des barèmes qui tiennent compte du cumul des revenus des conjo
 premier alinéa et de la déduction accordée en cas d'activité lucrative des deux conjoints (art. 37, al. 2).
 3
 
-La personne assujettie à l'impôt à la source peut, dans le premier trimestre suivant la fin de l'année civile au cours de
+La personne assujetie à l'impôt à la source peut, dans le premier trimestre suivant la fin de l'année civile au cours de
 laquelle les retenues à la source ont été opérées, demander à l'autorité fiscale qu'elle rectifie ces retenues en prenant en
-considération les déductions prévues au premier alinéa, aux articles 37, alinéa 1, lettres b, c et e ainsi qu'aux articles 40 et
-41, ou le coefficient de sa commune de résidence ou de domicile, lorsqu'il s'écarte de manière significative du coefficient
-moyen au sens de l'article 132, alinéa 2. Si le débiteur de la prestation a déjà effectué le décompte avec l'autorité fiscale
-compétente, celle-ci peut restituer le surplus directement au contribuable.
+considération les déductions prévues au premier alinéa, à l'article 37, alinéa 1, lettres b, c, e et k ainsi qu'à l'article 40, ou le
+coefficient de sa commune de résidence ou de domicile, lorsqu'il s'écarte de manière significative du coefficient moyen au
+sens de l'article 132, alinéa 2. Si le débiteur de la prestation a déjà effectué le décompte avec l'autorité fiscale compétente,
+celle-ci peut restituer le surplus directement au contribuable.
 Art. 134
 
 Impôts pris en considération
@@ -3268,7 +3273,7 @@ Art. 137b
 
 Obligations en procédure simplifiée
 
-12
+12, 21
 
 Dans la procédure simplifiée selon l'article 137a, l'employeur est tenu :
 
@@ -3295,7 +3300,7 @@ La caisse de compensation AVS remet au contribuable un relevé ou une attestatio
 Elle verse les impôts encaissés à l'autorité fiscale compétente.
 5
 
-Le droit à une commission de perception selon l’article 135, alinéa 5, est transféré à la caisse de compensation AVS
+Le droit à une commission de perception selon l'article 135, alinéa 4, est transféré à la caisse de compensation AVS
 compétente.
 
 TITRE II
@@ -3542,14 +3547,13 @@ Art. 155
 
 Autorités de perception
 
-1
+1, 21
 
 1
 
 L'Administration cantonale des impôts, les Offices d'impôt de district et l'Office d'impôt des personnes morales sont
-chargés de percevoir les impôts. Ils ont qualité de mandataire légal du canton ainsi que des communes qui ont chargé
-l'Administration cantonale des impôts du recouvrement de leurs contributions tant dans les procédures de recouvrement que
-dans les procédures associées.
+chargés de percevoir les impôts. Ils ont qualité de mandataire légal du canton tant dans les procédures de recouvrement que
+dans les procédures associées, y compris lorsque l'Etat perçoit les impôts communaux.
 
 TITRE II
 
@@ -3883,7 +3887,7 @@ Art. 173
 COLLABORATION DU CONTRIBUABLE
 Forme, contenu et envoi des formules de déclaration d'impôt
 
-1
+1, 21
 
 1
 
@@ -3897,7 +3901,7 @@ Le Conseil d'Etat arrête les dispositions permettant au contribuable de dépose
 
 Les formules de déclaration sont remises au début de l'année qui suit chaque période fiscale ou à la fin de
 l'assujettissement aux personnes physiques inscrites au rôle des contribuables. L'article 8, alinéas 3 et 6 est réservé. Les
-personnes qui n'en ont pas reçu doivent en demander au greffe municipal dans un délai raisonnable.
+personnes qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans un délai raisonnable.
 4
 
 Les formules de déclaration des personnes morales sont remises après la clôture de l'exercice commercial. Les personnes
@@ -4621,7 +4625,7 @@ Autorités
 
 Autorités
 
-2, 4
+2, 4, 19
 
 L'inventaire est établi par l'Administration cantonale des impôts.
 
@@ -4629,18 +4633,21 @@ L'inventaire est établi par l'Administration cantonale des impôts.
 
 L'Administration cantonale des impôts commet un notaire avec mission de dresser l'inventaire des actifs et passifs du
 défunt et de son conjoint, comprenant les dettes mentionnées à l'article 28 de la loi du 27 février 1963 concernant le droit de
-mutation sur les transferts immobiliers et l'impôt sur les successions et donations et les biens inventoriés qui sont
-revendiqués par le conjoint survivant, les héritiers, les parents du défunt ou des tiers. Les règles du code de procédure civile
-du Canton de Vaud sur l'expertise et de la loi sur le notariat concernant la récusation s'appliquent par analogie.
+A
+mutation sur les transferts immobiliers et l'impôt sur les successions et donations , et les biens inventoriés qui sont
+revendiqués par le conjoint survivant, les héritiers, les parents du défunt ou des tiers. Les règles de la loi sur le notariat
+B
+concernant la récusation s'appliquent par analogie.
 3
 
-Lorsque l'inventaire est ordonné par l'autorité tutélaire ou par le juge, une copie doit en être communiquée à l'autorité
-compétente. Celle-ci peut reprendre cet inventaire tel quel ou, s'il y a lieu, le compléter.
+Lorsque l'inventaire est dressé par une autorité de protection de l'adulte ou par le juge, une copie doit être communiquée à
+l'autorité compétente. Celle-ci peut reprendre l'inventaire tel quel ou, s'il y a lieu, le compléter.
 4
 
-L'Administration cantonale des impôts peut requérir du juge de paix des mesures de sûreté, notamment l'apposition de
+L'Administration cantonale des impôts peut requérir du juge de paix des mesures de sûreté notamment l'apposition de
 scellés, lorsque ces mesures se justifient pour l'application de la loi fiscale. Le juge de paix se conforme pour ce faire aux
-règles du code de procédure civile du Canton de Vaud.
+C
+règles du code de droit privé judiciaire vaudois .
 5
 
 Les offices d'état civil signalent sans retard tout décès à l'autorité fiscale compétente du lieu où, au regard du droit fiscal,
@@ -4828,7 +4835,7 @@ Art. 221
 
 Echéances
 
-1, 18
+1, 18, 21
 
 1
 
@@ -4846,8 +4853,10 @@ celle-ci est postérieure au terme général d'échéance.
 3
 
 Les impôts et amendes taxés selon les articles 61, alinéa 1, 207 et 241 et suivants échoient au moment de la notification du
-bordereau provisoire ou définitif. L'impôt à la source échoit lors du paiement, du virement, de l'inscription au crédit ou de
-l'imputation de la prestation imposable.
+bordereau provisoire ou définitif. Des intérêts compensatoires en faveur de la collectivité créancière sont calculés depuis
+le 60ème jour suivant l'aliénation de l'immeuble (art. 198, al. 1 et 64), jusqu'à la notification du bordereau définitif, sans
+sommation préalable. L'impôt à la source échoit lors du paiement, du virement, de l'inscription au crédit ou de l'imputation
+de la prestation imposable.
 4
 
 L'impôt est échu dans tous les cas :
@@ -5119,11 +5128,14 @@ L. impôts directs cantonaux
 
 Hypothèque légale privilégiée
 
+19
+
 1
 
 La part d'impôt sur le revenu et la fortune, sur le bénéfice et le capital, qui se rapporte à des immeubles, ainsi que l'impôt
-complémentaire sur les immeubles sont garantis par une hypothèque légale privilégiée, conformément aux
-articles 188 à 190 de la loi du 30 novembre 1910 d'introduction dans le Canton de Vaud du Code civil suisse (LVCC).
+complémentaire sur les immeubles, sont garantis par une hypothèque légale privilégiée, conformément à la loi au code de
+A
+droit privé judiciaire vaudois .
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de l'autorité fiscale
@@ -5143,6 +5155,8 @@ Art. 237
 
 Consignation et réalisation forcée
 
+19
+
 1
 
 En cas d'aliénation d'un immeuble donnant lieu à perception d'un impôt sur le revenu ou sur le bénéfice ou d'un impôt sur
@@ -5155,10 +5169,11 @@ garantie par une hypothèque légale privilégiée, conformément à l'article 2
 3
 
 Les aliénations effectuées en application des dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
-la faillite (LP) ne sont pas soumises à consignation. Dans ces cas, l'impôt sur le revenu ou sur le bénéfice ou l'impôt sur les
-gains immobiliers, est, le cas échéant, garanti par une hypothèque légale privilégiée, conformément aux
-articles 188 à 190 de la loi du 30 novembre 1910 d'introduction dans le Canton de Vaud du Code civil suisse (LVCC) et à
-l'article 236.
+A
+la faillite (LP) ne sont pas soumises à la consignation. Dans ces cas, l'impôt sur le revenu ou sur le bénéfice ou l'impôt sur
+les gains immobiliers est, le cas échéant, garanti par une hypothèque légale privilégiée, conformément aux dispositions de
+B
+l'article 836 CC .
 
 Chapitre VI
 Art. 238
@@ -5920,14 +5935,18 @@ Art. 277a
 
 Principes régissant l'établissement des barèmes de l'impôt à la source
 
-3
+3, 21
 
 1
 
 Pour la période fiscale 2004, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont
 déterminés par le décret du 2 juillet 2003 réglant les détails suite à la suppression du compte de régulation et de l'aide
-A
-scolaire aux communes dans le cadre du projet EtaCom (bascule) .
+scolaire aux communes dans le cadre du projet EtaCom (bascule).
+2
+
+Pour la période fiscale 2011, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont
+ceux fixés par l'article 9 du décret du 15 juin 2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi
+sur les péréquations intercommunales.
 Art. 277b
 1
 
@@ -5970,7 +5989,7 @@ Tableau des modifications ( LI )
 642.11
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.01.2011
 
 Loi sur les impôts directs cantonaux (LI)
 du 04.07.2000
@@ -6543,12 +6562,12 @@ bloc le 14.12.2005
 Il s'agit d'une modiﬁcation provisoire, échéant le 31 décembre 2006, adoptée par arrêté du Conseil d'Etat, suite à un arrêt du Tribunal fédéral en
 application de la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes. Par arrêté du 8 novembre 2006 (FAO 28.11.2006),
 cet arrêté a été prorogé jusqu'au 31 décembre 2007. Par arrêté du 21 novembre 2007 (FAO 30.11.2007), cette modiﬁcation a été prolongée
-jusqu'au 31.12.2008. Par arrêté du 25.02.2009 (FAO 06.03.2009), cette modification a été prolongée jusqu'au 31.12.2010
+jusqu'au 31.12.2008. Par arrêté du 25.02.2009 (FAO 06.03.2009), cette modification a été prolongée jusqu'au 31.12.2010.
 Art.
 Alinéa(s)
 En vigueur le
 Etat
-1
+2
 Modification
 historique
 39
@@ -6633,7 +6652,7 @@ pm 6442,
 12.12.2006 am 6508,
 pm 6568
 
-Cette loi a fait l'objet d'un erratum, publié dans la FAO du 12.01.2006, l'abrogation de l'article 246 avait été omise lors de la publication.
+Cette loi a fait l'objet d'un erratum, publié dans la FAO du 12.01.2007, l'abrogation de l'article 246 avait été omise lors de la publication.
 Art.
 Alinéa(s)
 En vigueur le
@@ -7287,19 +7306,121 @@ Actes liés
 Art.
 118
 
+642.11-21
+
 Alinéa(s)
 1
 
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
 historique
 
-Tableau des commentaires (LI)
+(RA/FAO 24/28/31.12.2010) ev le 01.01.2011
+
+(RA/FAO 18.02.2011)
+
+bloc le 14.12.2010
+Actes liés
+L'arrêté du 14 décembre 2005 suspendant provisoirement l'application de la loi du 4 juillet 2000 sur les impôts directs cantonaux (imposition de la
+famille) étant devenu caduc le 31 décembre 2010, les articles 39, alinéa 2, 42, alinéa 2, 43, alinéea 2, lettre c et 49, alinéa 4 ont retrouvé leur teneur
+au 1er jullet 2005 (version no 6).
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+1 h,i
+Modification
+historique
+37
+1 j,k
+Introduction
+historique
+37
+Abrogation
+historique
+41
+1,2
+Modification
+historique
+42
+2
+Modification
+historique
+42a
+3
+Modification
+historique
+49
+1
+Modification
+historique
+60
+2,3
+Modification
+historique
+90
+3
+Modification
+historique
+133
+5
+Modification
+historique
+137b
+1
+Abrogation
+historique
+155
+3
+Modification
+historique
+173
+3
+Modification
+historique
+221
+
+277a
+
+2
+
+642.11-22
+
+Modification
+
+modif. en
+
+(RA/FAO 25.01.2011)
+
+historique
+
+ev le 01.04.2011
+
+(RA/FAO 22.03.2011)
+
+bloc le 11.01.2011
+Actes liés
+Art.
+70
+
+Alinéa(s)
+1i
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
 
 642.11
+
+Tableau des commentaires (LI)
 
 en vigueur
 
@@ -7323,72 +7444,45 @@ Art. 9
 
 lien vers article
 
-Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de
-la famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
+Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de la
+famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
 
-Art. 13
-
-lien vers article
-
+Art. 13 lien vers article
 Comm. A : Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
 211.231)
 
-Art. 15
-
-lien vers article
-
+Art. 15 lien vers article
 Comm. A : Voir règlement du 08.01.2001 relatif à l’imposition d’après la dépense prévue par l'article 15 de la
 loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11.1)
 
-Art. 18
-
-lien vers article
-
+Art. 18 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
-Art. 23
-
-lien vers article
-
+Art. 23 lien vers article
 Comm. A : Loi fédérale du 13.10.1965 sur l'impôt anticipé (RS 642.21)
 
-Art. 25
-
-lien vers article
-
+Art. 25 lien vers article
 Comm. A : Loi fédérale du 04.10.1985 sur le bail à ferme agricole (RS 221.213.2)
 Comm. B : Voir règlement du 11.12.2000 sur la détermination de la valeur locative ( RSV 642.11.9.1)
 
-Art. 26
-
-lien vers article
-
+Art. 26 lien vers article
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
 
-Art. 28
-
-lien vers article
-
+Art. 28 lien vers article
 Comm. A : Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse,
 survivants et invalidité (RS 831.30)
 Comm. B : Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
 
-Art. 36
-
-lien vers article
-
+Art. 36 lien vers article
 Comm. A : Voir règlement du 08.01.2001 sur la déduction des frais relatifs aux immeubles privés ( RSV
 642.11.2)
-Comm. B : Voir loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
-et son règlement d’application du 22.03.1989 ( RSV 450.11.1)
+Comm. B : Voir loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11) et
+son règlement d’application du 22.03.1989 ( RSV 450.11.1)
 Comm. C : Voir règlement du 08.01.2001 sur la déduction des frais relatifs aux immeubles privés ( RSV
 642.11.2)
 
-Art. 37
-
-lien vers article
-
+Art. 37 lien vers article
 Comm. A : Voir art. 133 du Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
@@ -7397,75 +7491,38 @@ Comm. D : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et
 d’insolvabilité (RS 837.0)
 Comm. E : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
-Art. 41
+Art. 43 lien vers article
+Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de la
+famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
 
-lien vers article
+Art. 45 lien vers article
+Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de la
+famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
 
-Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de
-la famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
-
-Art. 43
-
-lien vers article
-
-Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de
-la famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
-
-Art. 45
-
-lien vers article
-
-Comm. A : Voir règlement du 11.01.2006 remplacant provisoirement celui du 11.12.2000 sur l’imposition de
-la famille, en vigueur jusqu'au 31.12.2006 ( RSV 642.11.3)
-
-Art. 53
-
-lien vers article
-
+Art. 53 lien vers article
 Comm. A : Loi du 18.11.1935 sur l'estimation fiscale des immeubles ( RSV 642.21)
 
-Art. 57
-
-lien vers article
-
+Art. 57 lien vers article
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
 
-Art. 62
-
-lien vers article
-
+Art. 62 lien vers article
 Comm. A : Voir art. 56 de la loi fédérale du 14.12.1990 sur l’impôt fédéral direct (RS 642.11)
 
-Art. 65
-
-lien vers article
-
+Art. 65 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Art. 84
-
-lien vers article
-
+Art. 84 lien vers article
 Comm. A : Actuellement loi fédérale du 23.06.2006 sur les placements collectifs de capitaux (RS 951.31)
 
-Art. 87
-
-lien vers article
-
+Art. 87 lien vers article
 Comm. A : Voir RS 671 (Interdiction des arrangements fiscaux) et RS 672 (Double imposition)
 
-Art. 88
-
-lien vers article
-
+Art. 88 lien vers article
 Comm. A : Voir RS 671.1
 Comm. B : Loi fédérale du 08.10.1982 sur l’approvisionnement économique du pays (RS 531)
 
-Art. 90
-
-lien vers article
-
+Art. 90 lien vers article
 Comm. A : Voir art. 56 de la loi fédérale du 14.12.1990 sur l’impôt fédéral direct (RS 642.11)
 
 Art. 128 lien vers article
@@ -7499,7 +7556,6 @@ Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 157 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-
 Comm. B : Loi du 24.09.2002 sur l'information ( RSV 170.21)
 Comm. C : Code pénal suisse du 21.12.1937 (RS 311.0)
 
@@ -7547,6 +7603,7 @@ Art. 234 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 236 lien vers article
+
 Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 237 lien vers article
@@ -7558,7 +7615,7 @@ Comm. A : Règlement du 16.03.2005 concernant la perception des contributions ( 
 
 Art. 258 lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
 
 Art. 262 lien vers article
 Comm. A : RA 1956 359
@@ -7574,7 +7631,3 @@ Comm. A : RA 1956 359
 
 Art. 269 lien vers article
 Comm. A : Voir règlement du 08.01.2001 relatif à la liquidation des sociétés immobilières ( RSV 642.11.9.6)
-
-Art. 277a lien vers article
-Comm. A : Décret du 02.07.2003 réglant les détails suite à la suppression du compte de régulation et de
-l'aide scolaire aux communes dans le cadre du projet EtaCom (RA 2003 491)
