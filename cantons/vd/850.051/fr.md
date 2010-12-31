@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/114279/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/114285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Les dispositions de la présente loi s'appliquent aux personnes domiciliées ou 
 2
 
 La présente loi ne s'applique pas aux personnes visées par la loi sur l'aide aux requérants d'asile et à certaines catégories
-d'étrangers A et aux ressortissants communautaires à la recherche d'un emploi et titulaires d'une autorisation de séjour de
+d'étrangers Aet aux ressortissants communautaires à la recherche d'un emploi et titulaires d'une autorisation de séjour de
 courte durée, à l'exception des dispositions relatives à l'aide d'urgence.
 Art. 4a
 Aide d'urgence 2
@@ -831,27 +831,30 @@ Participation des communes
 La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les
 principes établis dans la LOF A.
 Art. 72
-Charges non admises
+Charges non admises 8
 1
 Ne font pas l'objet de cette répartition :
 a.
 b.
-
-2
+c.
 
 les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et aux
 directives cantonales ;
 le préjudice financier pouvant résulter du non respect des normes légales et réglementaires et de directives
-cantonales.
+cantonales ;
+les charges de l'aide d'urgence accordée en vertu de la loi sur l'aide aux requérants d'asile et à certaines
+catégories d'étrangers (LARA), à l'exception des frais d'hospitalisation.
+
+850.051
+
+L. action sociale vaudoise
+
+2
 
 Les montants issus des lettres a et b seront déterminés par le département, cas échéant à l'issue d'une procédure judiciaire
 et en principe mis à la charge des autorités d'application concernées, sous réserve du remboursement des prestations indues
 par le bénéficiaire.
-
-850.051
 3
-
-L. action sociale vaudoise
 
 En cas de désaccord le Conseil de politique sociale tranchera.
 
@@ -937,7 +940,12 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+
+Aide sociale
+
 Entrée en vigueur : 01.01.2006
+
+850.051
 
 Tableau des modifications ( LASV )
 
@@ -1276,11 +1284,47 @@ Art.
 Alinéa(s)
 1c
 
+850.051-09
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
 
+(RA/FAO 21.12.2010)
+
+historique
+
+ev le 01.10.2011
+
+(RA/FAO 21.06.2011)
+
+bloc le 23.11.2010
+Actes liés
+Art.
+31
+31
+43a
+46
+
+Alinéa(s)
+1bis
+2bis-2ter
+1
+
+En vigueur le
+
+Etat
+Abrogation
+Introduction
+Introduction
+Modification
+
+historique
+historique
+historique
 historique
 
 Tableau des commentaires (LASV)
@@ -1344,8 +1388,7 @@ Art. 15
 
 lien vers article
 
-Comm. A : Loi du 11.12.1991 d'aide aux personnes recourant à l'hébergement médico-social ( RSV
-850.11)
+Comm. A : Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( RSV 850.11)
 
 Art. 17
 
@@ -1393,13 +1436,13 @@ Art. 74
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 75
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 76
 
