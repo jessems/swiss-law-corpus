@@ -1,263 +1,230 @@
 ---
 jurisdiction: "ZH"
 number: "211.11"
-title: "Verordnung des Obergerichts über die Gerichtsgebühren"
+title: "Gebührenverordnung des Obergerichts"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119755/de"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/211.11-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21701"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung des Obergerichts über die Gerichtsgebühren
+Gebührenverordnung des Obergerichts (GebV OG)
 
-211.11
+(vom 8. September 2010)[^1][^2]
 
-Verordnung des Obergerichts
-über die Gerichtsgebühren
-(vom 4. April 2007)1
 Das Obergericht,
-in Anwendung des § 202 des Gerichtsverfassungsgesetzes vom 13. Juni
-19762,
-verordnet:
-§ 1. 1 Die Verordnung regelt die von den Justizbehörden festzu- Geltungsbereich
-setzenden Gerichts- und Staatsgebühren sowie die weiteren Gebühren
-und Auslagen gemäss § 201 Ziff. 1, 3 und 4 GVG2.
-2 Sie ist auf die Verfahren vor Schiedsgerichten nicht anwendbar.
-§ 2. 1 Grundlage für die Festsetzung der Gebühren bilden der Bemessung im
-Streitwert bzw. das tatsächliche Streitinteresse, der Zeitaufwand des Allgemeinen
-Gerichts und die Schwierigkeit des Falls.
-2 Bei offensichtlichem Missverhältnis zwischen Streitwert und tatsächlichem Streitinteresse bemisst sich die Gebühr nach dem höheren
-der beiden Werte.
-3 In den Gerichts- und Staatsgebühren sind die Schreib- und
-Zustellgebühren, die Gebühren für die Vorladungen und die Kosten
-für Telekommunikation enthalten.
-§ 3. 1 Im Sühnverfahren und im Erkenntnisverfahren vor Frie- Verfahren vor
-Friedensrichter
-densrichter beträgt die Gebühr:
-Streitwert
-in Franken
-bis
-1 000
-bis
-10 000
-bis 100 000
-ab 100 000
 
-Gebühr
-in Franken
-65– 250
-250– 420
-420– 615
-615–1240
+gestützt auf § 199 Abs. 1 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010[^3], Art. 96 der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008[^4]
 
-2
+und Art. 424 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^5],
 
-In nicht vermögensrechtlichen Verfahren beträgt die Gebühr
-Fr. 100 bis Fr. 850.
-3 Im Erkenntnisverfahren kann die Gebühr um höchstens die
-Hälfte erhöht werden.
+beschliesst:
 
-1. 1. 08 - 59
+# A. Allgemein
 
-1
+###### § 1 Gegenstand
 
-211.11
-Zivilprozess
-a. Grundsatz
+Diese Verordnung regelt folgende Kosten eines Zivil- oder Strafverfahrens:
 
-§ 4.
+- a. Gebühren für das Schlichtungsverfahren (Art. 95 Abs. 2 lit. a ZPO),
+- b. Entscheidgebühren der Zivilgerichte (Art. 95 Abs. 2 lit. b ZPO),
+- c. Entscheidgebühren der Strafgerichte (Art. 422 Abs. 1 StPO).
 
-Verordnung des Obergerichts über die Gerichtsgebühren
-1
+###### § 2 Bemessungsgrundlagen im Allgemeinen
 
-Die Gebühren betragen:
+<sup>1</sup> Grundlage für die Festsetzung der Gebühren bilden:
 
-Streitwert
-(in Franken)
-bis
-1 000
-ab
-1 000
-ab
-5 000
-ab
-20 000
-ab
-80 000
-ab 300 000
-ab
-1 Mio.
-ab 10 Mio.
+- a. im Zivilprozess: Streitwert bzw. tatsächliches Streitinteresse,
+- b. im Strafprozess: Bedeutung des Falls,
+- c. Zeitaufwand des Gerichts,
+- d. Schwierigkeit des Falls.
 
-Gebühr
-(in Franken)
-25% des Streitwertes, mind. Fr. 150
-001 250 zuzügl. ,20% des Fr. 1 000 übersteigenden Streitwertes
-001 050 zuzügl. ,14% des Fr. 5 000 übersteigenden Streitwertes
-003 150 zuzügl. 0,8% des Fr. 20 000 übersteigenden Streitwertes
-007 950 zuzügl. 0,4% des Fr. 80 000 übersteigenden Streitwertes
-016 750 zuzügl. 0,2% des Fr. 300 000 übersteigenden Streitwertes
-030 750 zuzügl. 0,1% des Fr. 01 Mio. übersteigenden Streitwertes
-120 750 zuzügl. 0,5% des Fr. 10 Mio. übersteigenden Streitwertes
+<sup>2</sup> Die Kosten für Vorladungen, die Telekommunikation sowie die Ausfertigung und die Zustellung von Entscheiden sind in den Gebühren enthalten.
 
-2 Die gemäss Abs. 1 berechnete Gebühr kann um bis zu einem
-Drittel, in Ausnahmefällen auch um mehr, erhöht oder insbesondere
-bei periodisch wiederkehrenden Leistungen ermässigt werden.
-3 Stehen keine vermögensrechtlichen Interessen im Streit, wird die
-Gebühr auf Grund des tatsächlichen Streitinteresses, des Zeitaufwands des Gerichts und der Schwierigkeit des Falls festgesetzt. Sie
-beträgt in der Regel Fr. 300 bis Fr. 13 000.
-4 Sind neben den nicht vermögensrechtlichen Interessen Forderungen streitig, welche das Verfahren aufwendig gestalten, kann die
-Gebühr gemäss Abs. 3 unter Anwendung von Abs. 1 massvoll überschritten werden.
+# B. Schlichtungsverfahren
 
-b. Eheprozesse
-und Eingetragene Partnerschaft
+###### § 3
 
-§ 5. 1 Die Gebühr wird in Ehescheidungs-, Ehetrennungs- und
-Abänderungsprozessen gemäss § 4 Abs. 3 und 4 festgesetzt.
-2 Sie kann bis auf die Hälfte herabgesetzt werden, wenn dem
-Gericht lediglich die Genehmigung einer Scheidungs- oder Trennungskonvention obliegt.
-3 In Eheschutzsachen wird die gemäss Abs. 1 festgesetzte Gebühr
-in der Regel auf zwei Drittel bis auf die Hälfte herabgesetzt.
-4 Die Abs. 1–3 sind auf Prozesse über die Eingetragene Partnerschaft analog anwendbar.
+<sup>1</sup> Bei vermögensrechtlichen Streitigkeiten beträgt die Gebühr für das Schlichtungsverfahren:
 
-c. Mietstreitigkeiten
+| Streitwert (in Franken) |  |  |  | Gebühr (in Franken) |
+|---|---|---|---|---|
+|  |  | bis | 1 000 | 65– 250 |
+| über | 1 000 | bis | 10 000 | 250– 420 |
+| über | 10 000 | bis | 100 000 | 420– 615 |
+| über | 100 000 |  | 615–1240 |  |
 
-§ 6. In Verfahren über die Anfechtung der Kündigung und über
-die Erstreckung von Miet- und Pachtverhältnissen für Wohn- und
-Geschäftsräume sowie aus landwirtschaftlicher Pacht kann die gemäss
-§ 4 Abs. 1 und 2 berechnete Gebühr bis auf zwei Drittel ermässigt
-werden.
+<sup>2</sup> Bei nicht vermögensrechtlichen Streitigkeiten beträgt die Gebühr Fr. 100 bis Fr. 850.
 
-d. Summarisches
-Verfahren und
-prozessleitende
-Entscheide
+<sup>3</sup> Entscheidet die Schlichtungsbehörde die Streitigkeit oder unterbreitet sie den Parteien einen Urteilsvorschlag, kann sie die Gebühr bis um die Hälfte erhöhen.
 
-§ 7. Im summarischen Verfahren sowie für prozessleitende Entscheide im Sinne von § 71 ZPO3 beträgt die Gebühr zwei Drittel bis
-drei Viertel des Betrags, der sich in Anwendung von § 4 ergibt.
+# C. Zivilprozess
 
-2
+*Ordentliche Gebühr a. Vermögensrechtliche Streitigkeiten*
 
-Verordnung des Obergerichts über die Gerichtsgebühren
+| § 4. <sup>1</sup>Die Gebühren betragen: Streitwert Grundgebühr (in Franken) (in Franken) |  |  |  |  |  |
+|---|---|---|---|---|---|
+| bis |  | 1 000 | 25% des Streitwertes, mind. Fr. 150 |  |  |
+| über | 1 000 bis | 5 000 | 250 zuzügl. 20% | des Fr. 1 000 | übersteigenden Streitwertes |
+| über | 5 000 bis | 20 000 | 1 050 zuzügl. 14% | des Fr. 5 000 | übersteigenden Streitwertes |
+| über | 20 000 bis | 80 000 | 3 150 zuzügl. 8% | des Fr. 20 000 | übersteigenden Streitwertes |
+| über | 80 000 bis | 300 000 | 7 950 zuzügl. 4% | des Fr. 80 000 | übersteigenden Streitwertes |
+| über | 300 000 bis | 1 Mio. | 16 750 zuzügl. 2% | des Fr. 300 000 | übersteigenden Streitwertes |
+| über | 1 Mio. bis | 10 Mio. | 30 750 zuzügl. 1% | des Fr. 1 Mio. | übersteigenden Streitwertes |
+| über |  | 10 Mio. | 120 750 zuzügl. 0,5% | des Fr. 10 Mio. | übersteigenden Streitwertes |
 
-211.11
+<sup>2</sup> Die Grundgebühr kann unter Berücksichtigung des Zeitaufwandes des Gerichts und der Schwierigkeit des Falls ermässigt oder um bis zu einem Drittel, in Ausnahmefällen bis auf das Doppelte, erhöht werden.
 
-§ 8. 1 In Gerichtsverfahren, bei denen der staatliche Richter um e. GerichtsMitwirkung in einer Schiedssache ersucht wird, beträgt die Gebühr in verfahren im
-Zusammenhang
-der Regel Fr. 1000 bis Fr. 20 000.
-mit Schieds2 In Rechtsmittelverfahren gegen Schiedsurteile richtet sich die sachen
-Gebühr nach § 4.
-3 Bei vorsorglichen und sichernden Massnahmen nach Art. 183
-Abs. 2 IPRG4 sowie für Anerkennungs- und Vollstreckungsverfahren
-nach dem Übereinkommen vom 10. Juni 1958 über die Anerkennung
-und Vollstreckung ausländischer Schiedssprüche (New Yorker Abkommen)5 berechnet sich die Gebühr analog § 7.
-§ 9. Die gemäss §§ 4–7 bemessene Gebühr kann bis auf das Dop- f. Verfahren mit
-besonderem
-pelte erhöht werden:
-Kostenaufwand
-1. In besonders aufwendigen Verfahren,
-2. in Streitigkeiten zwischen Parteien, von denen keine in der Schweiz
-ihren Sitz oder Wohnsitz hat und Streitgegenstand nicht ein in der
-Schweiz gelegenes Grundstück bildet.
-§ 10. 1 Für die Erledigung eines Zivilprozesses ohne Anspruchs- g. Abgekürzte
-prüfung oder durch Säumnisurteil kann die gemäss § 4 berechnete Verfahren
-Gebühr bis auf die Hälfte herabgesetzt werden.
-2 Verzichten die Parteien auf die Begründung des Entscheids, so
-ermässigt sich die Gebühr auf zwei Drittel.
-§ 11. 1 Fehlt nach der Natur des Verfahrens eine beklagte Partei h. Einparteienoder ist sie nicht anzuhören, so beträgt die Gebühr Fr. 100 bis Fr. 7000. verfahren
-2 Für nicht streitige Erbschaftssachen bemisst sich die Gebühr nach
-dem Interessewert und dem Aufwand; sie beträgt in der Regel Fr. 100
-bis Fr. 7000.
-§ 12. 1 Die Gebühren für die Urteile betragen in der Regel in den Strafprozess
-Verfahren vor
-1. den Bezirksgerichten und deren Einzelrichtern und Einzelrichterinnen wegen Übertretungen: Fr. 150 bis Fr. 1800,
-2. den Einzelrichtern und Einzelrichterinnen wegen Verbrechen und
-Vergehen: Fr. 300 bis Fr. 4500,
-3. den Bezirksgerichten wegen Verbrechen und Vergehen: Fr. 750 bis
-Fr. 25 000,
-4. dem Obergericht als erster Instanz: Fr. 1500 bis Fr. 35 000,
-5. dem Geschworenengericht als erster Instanz: Fr. 3000 bis Fr. 45 000.
-2 Die gemäss Abs. 1 bemessene Gebühr kann um bis zu einem
-Drittel, in Ausnahmefällen auch um mehr, erhöht oder ermässigt werden.
+<sup>3</sup> Bei Streitigkeiten über wiederkehrende Nutzungen oder Leistungen gemäss Art. 92 ZPO wird die Grundgebühr in der Regel ermässigt.
 
-1. 1. 08 - 59
+###### § 5 b. Nicht vermögensrechtliche Streitigkeiten
 
-3
+<sup>1</sup> Bei nicht vermögensrechtlichen Streitigkeiten wird die Gebühr nach dem tatsächlichen Streitinteresse, dem Zeitaufwand des Gerichts und der Schwierigkeit des Falles bemessen. Sie beträgt in der Regel Fr. 300 bis Fr. 13 000.
 
-211.11
+<sup>2</sup> Ist im Rahmen von nicht vermögensrechtlichen Streitigkeiten auch über vermögensrechtliche Rechtsbegehren zu entscheiden, die das Verfahren aufwendig gestalten, kann die Gebühr bis zum Betrag erhöht werden, der für den Entscheid über die vermögensrechtlichen Rechtsbegehren allein zu erheben wäre.
 
-Verordnung des Obergerichts über die Gerichtsgebühren
+###### § 6 Besondere Verfahren – a. Ehe und eingetragene Partnerschaft
 
-3 Für Erledigungsbeschlüsse kann die Gebühr bis auf zwei Drittel
-der Ansätze gemäss Abs. 1 Ziff. 1–5 ermässigt werden.
-4 Bei abgetrennten Adhäsionsverfahren bemisst sich die Gebühr
-nach § 4.
+<sup>1</sup> In Scheidungsverfahren nach Art. 274–294 ZPO wird die Gebühr gemäss § 5 festgesetzt.
 
-Rechtsmittelverfahren
+<sup>2</sup> Die Gebühr kann bis zur Hälfte der ordentlichen Gebühr ermässigt werden:
 
-§ 13. 1 In Rechtsmittelverfahren wird die Gebühr grundsätzlich
-nach den für die Vorinstanz geltenden Regeln bemessen.
-2 In Zivilprozessen bemisst sich die Gebühr nach dem Streitwert
-bzw. dem tatsächlichen Streitinteresse vor der Rechtsmittelinstanz.
-3 In Strafprozessen gilt die Regel von Abs. 2 sinngemäss.
+- a. bei einer Ehescheidung oder -trennung auf gemeinsames Begehren, wenn sich die Parteien umfassend geeinigt haben,
+- b. in Eheschutzsachen.
 
-Verwaltungstätigkeit
-a. Grundsatz
+<sup>3</sup> Abs. 1 und 2 gelten sinngemäss für Prozesse über eingetragene Partnerschaften.
 
-§ 14. Die Staatsgebühren für die in dieser Verordnung nicht geregelte Amtstätigkeit der gerichtlichen Instanzen und die Justizverwaltung betragen in der Regel Fr. 500 bis Fr. 8000.
+###### § 7 b. Miet- und Pachtstreitigkeiten
 
-b. Vollzug
-des Notariatsgesetzes
+Die Gebühr kann bis auf zwei Drittel der ordentlichen Gebühr ermässigt werden
 
-§ 15. 1 Die Staatsgebühr für die Notariatsprüfung und die Erteilung des Ausweises für Notarstellvertreter beträgt Fr. 2500 bis Fr. 4000.
-2 Bei der Bemessung der Staatsgebühr ist den entstandenen Prüfungskosten Rechnung zu tragen.
-3 Bei Wiederholung eines Teils der Prüfung kann die Staatsgebühr
-bis auf das Doppelte des Höchstbetrags gemäss Abs. 1 erhöht werden.
-4 Bei Widerruf der Prüfungszulassung kann die Staatsgebühr bis
-auf einen Zehntel ermässigt werden.
-5 Bei Rückzug oder Abweisung eines Gesuchs kann die Staatsgebühr bis auf einen Zehntel herabgesetzt werden.
-6 Die Staatsgebühr für die Erteilung des Wahlfähigkeitszeugnisses
-für Notare beträgt Fr. 250 bis Fr. 500.
+- a. in Verfahren über die Anfechtung der Kündigung und über die Erstreckung von Miet- und Pachtverhältnissen für Wohn- und Geschäftsräume,
+- b. bei Streitigkeiten aus landwirtschaftlicher Pacht.
 
-Vorlegung und
-Zustellung von
-Akten an Dritte
+###### § 8 Summarisches Verfahren
 
-§ 16. 1 Für die Vorlegung oder Zustellung von Akten an private
-Dritte ist je nach den damit verbundenen Bemühungen in der Regel
-eine Gebühr von bis maximal Fr. 500 zu erheben.
-2 Die Vorlegung oder Zustellung an Amtsstellen erfolgt kostenlos.
+<sup>1</sup> Im summarischen Verfahren beträgt die Gebühr die Hälfte bis drei Viertel der ordentlichen Gebühr.
 
-Inkrafttreten
+<sup>2</sup> Für die Entgegennahme einer Schutzschrift beträgt die Gebühr Fr. 500 bis Fr. 2000.
 
-§ 17. Diese Verordnung wird nach Genehmigung durch den Kantonsrat von der Verwaltungskommission des Obergerichts in Kraft
-gesetzt.
+<sup>3</sup> Bei nicht streitigen Erbschaftsangelegenheiten bemisst sich die Gebühr nach dem Interessewert und dem Zeitaufwand des Gerichts. Sie beträgt in der Regel Fr. 100 bis Fr. 7000.
 
-Aufhebung bisherigen Rechts
+<sup>4</sup> Bei anderen Angelegenheiten der freiwilligen Gerichtsbarkeit beträgt die Gebühr Fr. 100 bis Fr. 7000.
 
-§ 18. Mit dem Inkrafttreten dieser Verordnung werden die Verordnung des Obergerichts über die Gerichtsgebühren vom 30. Juni
-1993 sowie die Verordnung des Obergerichts betreffend Vorladungs-,
-Zustellungs- und Schreibgebühren vom 21. April 1993 aufgehoben.
+###### § 9 Besondere Entscheide im laufenden Verfahren
 
-4
+<sup>1</sup> Für Entscheide über Ausstandsgesuche nach Art. 50 ZPO und für prozessleitende Verfügungen mit Kostenauflage beträgt die Gebühr Fr. 100 bis Fr. 7000.
 
-Verordnung des Obergerichts über die Gerichtsgebühren
+<sup>2</sup> Für Zwischenentscheide nach Art. 237 ZPO beträgt die Gebühr die Hälfte bis drei Viertel der ordentlichen Gebühr.
 
-211.11
+###### § 10 Besonderheiten bei der Verfahrenserledigung
 
-§ 19. Das neue Recht findet auf alle Verfahren Anwendung, die Übergangsbestimmungen
-im Zeitpunkt des Inkrafttretens rechtshängig sind.
+<sup>1</sup> Wird das Verfahren ohne Anspruchsprüfung oder nach Säumnis erledigt, kann die gemäss §§ 4–8 bestimmte Gebühr bis auf die Hälfte herabgesetzt werden.
 
-1
+<sup>2</sup> Verzichten die Parteien auf die Begründung des Entscheids, wird die Gebühr auf zwei Drittel ermässigt.
 
-OS 62, 535. Inkrafttreten: 1. Januar 2008.
-LS 211.1.
-3 LS 271.
-4 SR 291.
-5 SR 0.277.12.
-2
+###### § 11 Verfahren ohne Inlandbezug
 
-1. 1. 08 - 59
+Die Gebühr kann bis auf das Doppelte erhöht werden, wenn keine der Parteien Sitz oder Wohnsitz in der Schweiz hat und es sich beim Streitgegenstand nicht um ein in der Schweiz gelegenes Grundstück handelt.
 
-5
+###### § 12 Rechtsmittelverfahren
+
+<sup>1</sup> Im Berufungs- und Beschwerdeverfahren wird die Gebühr grundsätzlich nach den für die Vorinstanz geltenden Bestimmungen bemessen.
+
+<sup>2</sup> Die Gebühr bemisst sich dabei nach Massgabe dessen, was vor der Rechtsmittelinstanz noch im Streit liegt.
+
+<sup>3</sup> Entscheidet die Revisionsinstanz in der Sache neu, gelten die Ansätze des ursprünglichen Verfahrens.
+
+<sup>4</sup> Wird ein Revisionsbegehren abgewiesen, kann die Gebühr bis auf einen Drittel reduziert werden.
+
+###### § 13 Schiedsgerichtsbarkeit
+
+<sup>1</sup> Für Vorkehrungen und Entscheidungen staatlicher Gerichte im Bereich der Schiedsgerichtsbarkeit betragen die Gebühren in der Regel Fr. 1000 bis Fr. 20 000.
+
+<sup>2</sup> § 8 Abs. 1 gilt sinngemäss
+
+- a. bei vorsorglichen und sichernden Massnahmen nach Art. 374 ZPO und Art. 183 Abs. 2 des Bundesgesetzes vom 17. September 1987 über das Internationale Privatrecht[^6],
+- b. für Anerkennungs- und Vollstreckungsverfahren nach dem Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (New Yorker Abkommen)[^7].
+
+<sup>3</sup> In Rechtsmittelverfahren gegen Schiedsurteile vor staatlichen Gerichten richtet sich die Gebühr nach § 12.
+
+# D. Strafprozess
+
+###### § 14 Erstinstanzliches Verfahren – a. Im Allgemeinen
+
+<sup>1</sup> Entscheidet das Gericht materiell über die Anklage, beträgt die Gebühr
+
+- a. vor den Einzelgerichten: Fr. 150 bis Fr. 12 000,
+- b. vor den Bezirksgerichten: Fr. 750 bis Fr. 45 000.
+
+<sup>2</sup> In Ausnahmefällen kann die Gebühr um bis zu einem Drittel erhöht oder ermässigt werden.
+
+<sup>3</sup> Wird das Verfahren ohne materielle Prüfung der Anklage erledigt, kann die Gebühr bis auf zwei Drittel der Ansätze gemäss Abs. 1 ermässigt werden. Die Minimalgebühr nach Abs. 1 ist einzuhalten.
+
+<sup>4</sup> Wird über eine Zivilklage erst anschliessend an die Beurteilung von Schuld und Strafpunkt entschieden (Art. 126 Abs. 4 StPO[^5]), bemisst sich die Gebühr nach Abs. 1 und 2.
+
+<sup>5</sup> Muss ein Entscheid nicht schriftlich begründet werden, ermässigt sich die Gebühr auf zwei Drittel der Ansätze gemäss Abs. 1. Die Minimalgebühr nach Abs. 1 ist einzuhalten.
+
+###### § 15 b. Besondere Verfahren; Ausstandsverfahren
+
+Die Gebühr beträgt Fr. 150 bis Fr. 4500
+
+- a. bei selbstständigen nachträglichen Entscheiden nach Art. 363–365 StPO[^5],
+- b. bei der Anordnung einer Friedensbürgschaft in einem selbständigen Verfahren nach Art. 372 und 373 StPO[^5],
+- c. in selbstständigen Einziehungsverfahren nach Art. 376–378 StPO[^5],
+- d. in Ausstandsverfahren (Art. 56–59 StPO[^5]).
+
+###### § 16 Rechtsmittelverfahren – a. Berufung
+
+<sup>1</sup> Im Berufungsverfahren wird die Gebühr grundsätzlich nach den für die Vorinstanz geltenden Regeln bemessen. Dabei wird auch berücksichtigt, ob das Urteil vollumfänglich oder nur teilweise angefochten worden ist.
+
+<sup>2</sup> Erklärt einzig die geschädigte Person Berufung und beschränkt sich diese auf die Zivilansprüche, richtet sich die Gebühr nach § 12 Abs. 1 und 2.
+
+###### § 17 b. Beschwerde
+
+<sup>1</sup> Im Beschwerdeverfahren beträgt die Gebühr Fr. 300 bis Fr. 12 000. In Ausnahmefällen kann sie um bis zu einem Drittel erhöht werden.
+
+<sup>2</sup> Sind Kostenauflage, Entschädigungsansprüche oder die Einziehung verwertbarer Sach- oder Barwerte Gegenstand der Beschwerde, richtet sich die Gebühr nach § 8.
+
+###### § 18 c. Revision
+
+<sup>1</sup> Wird ein Revisionsbegehren abgewiesen, beträgt die Gebühr Fr. 300 bis Fr. 3000.
+
+<sup>2</sup> Entscheidet die Revisionsinstanz in der Sache neu, wird die Gebühr nach den Bestimmungen festgelegt, die im Verfahren des revidierten Entscheids massgeblich waren.
+
+###### § 19 Weitere Verfahren vor Beschwerdeinstanz
+
+Für kostenpflichtige Entscheide ausserhalb des Beschwerdeverfahrens erhebt die Beschwerdeinstanz eine Gebühr von Fr. 150 bis Fr. 4500.
+
+# E. Verwaltungstätigkeit; weitere Kosten
+
+###### § 20 Verwaltungstätigkeit
+
+Die Gebühren für weitere Amtshandlungen der Gerichte, insbesondere solche im Bereich der Justizverwaltung, betragen zwischen Fr. 500 bis Fr. 12 000. In Ausnahmefällen kann die Gebühr um bis zu einem Drittel erhöht werden.
+
+###### § 21 Erstellung von Kopien, Vorlegung und Zustellung von Akten
+
+<sup>1</sup> Für die Erstellung von Kopien oder die Zustellung von Akten an Verfahrensbeteiligte gelten die Tarife gemäss § 35 der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^8] sinngemäss. Abweichend von Abs. 3 Satz 2 dieser Bestimmung werden auch Kosten unter Fr. 50 in Rechnung gestellt.
+
+<sup>2</sup> Die Erstellung von Kopien, Vorlegung oder Zustellung von Akten an Amtsstellen erfolgt kostenlos.
+
+# F. Schlussbestimmungen
+
+###### § 22 Aufhebung bisherigen Rechts
+
+Die Verordnung des Obergerichts über die Gerichtsgebühren vom 4. April 2007 wird unter Vorbehalt von § 23 aufgehoben.
+
+###### § 23 Übergangsbestimmung
+
+Finden auf ein Verfahren weiterhin die Bestimmungen des kantonalen Prozessrechts Anwendung, gilt die bisherige Gebührenverordnung.
+
+[^1]: OS 65, 891; Begründung siehe ABl 2010, 1994.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: LS 211.1.
+[^4]: SR 272.
+[^5]: SR 312.0.
+[^6]: SR 291.
+[^7]: SR 0.277.12.
+[^8]: LS 170.41.
