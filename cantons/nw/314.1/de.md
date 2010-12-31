@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "314.1"
 title: "Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66189/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12842"
 format: "pdf"
 ---
@@ -547,8 +547,9 @@ Strafbestimmung
 
 1 Wer innerhalb der obligatorischen Schulzeit vorsätzlich gegen Art. 22 dieses Gesetzes oder dessen
 Ausführungsbestimmungen verstösst, wird mit Busse bis zu Fr. 5'000.– bestraft.
-2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 4 und der Strafprozessordnung 5 .
+2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 4 und der Schweizerischen Strafprozessordnung
 
+(StPO) 9 . 10
 VI.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -580,14 +581,13 @@ Art. 32
 Aufhebung bisherigen Rechts
 
 1 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom
-
 26. April 1987 über die kantonale Mittelschule (Mittelschulgesetz) 6 , die Vollziehungsverordnung zum Gesetz über die
 kantonale Mittelschule vom 28. Oktober 1987 (Mittelschulverordnung) 7 und der Landratsbeschluss vom 6. Juli 1988
 über die Führung einer Mensa an der kantonalen Mittelschule 8 .
 2 Alle gestützt auf das bisherige Mittelschulgesetz 6 und die bisherige Mittelschulverordnung 7 von der
+
 Mittelschulkommission, der Lehrerkonferenz, der Rektoratskommission sowie der Schulleitung erlassenen Reglemente,
 Beschlüsse, Regelungen und weiteren Ausführungsbestimmungen bleiben bis zum Erlass neuer Bestimmungen in Kraft.
-
 Art. 33
 
 Inkrafttreten
@@ -602,7 +602,7 @@ A 2007, 263, 595
 
 2
 
-NG 314.21
+www.edk.ch/dyn/11670.php
 
 3
 
@@ -627,3 +627,11 @@ A 1987, 1367
 8
 
 A 1988, 1365; NG 314.113
+
+9
+
+SR 312.0
+
+10
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
