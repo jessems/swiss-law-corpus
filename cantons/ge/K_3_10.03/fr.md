@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10.03"
 title: "Règlement sur les activités pouvant mettre en danger la santé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179081/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31764"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ c) les produits utilisés;
 d) les appareils en service.
 Art. 5 Mesures administratives, sanctions et voies de droit
 1 La direction générale de la santé peut prendre les mesures et sanctions visées aux articles 126 et 127, alinéa 1, lettre c, de la loi sur la santé, du 7 avril 2006.
-2 Les décisions administratives prises dans le cadre du présent règlement peuvent faire l'objet d'un recours au Tribunal administratif, conformément aux articles 56A et suivants de la loi
-sur l'organisation judiciaire, du 22 novembre 1941, et de la loi sur la procédure administrative, du 12 septembre 1985, dans un délai de trente jours dès leur notification.
+2 Les décisions administratives prises dans le cadre du présent règlement peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (2), conformément à l’article
+132 de la loi sur l'organisation judiciaire, du 26 septembre 2010(2), et de la loi sur la procédure administrative, du 12 septembre 1985, dans un délai de 30 jours dès leur notification.
 Art. 6 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 7 Dispositions transitoires
@@ -76,8 +76,11 @@ Entrée en vigueur
 05.07.2007
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (5/2)
