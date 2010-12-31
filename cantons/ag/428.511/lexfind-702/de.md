@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/502/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2008)
+Vom 08.11.2006 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 3 Stationäre Kinder- und Jugendeinrichtungen
 
-<sup>1</sup> Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen, die aufgrund familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären Betreuung bedürfen, Unterkunft, Verpflegung und sozialpädagogische Betreuung anbieten. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden.
+<sup>1</sup> Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen, die aufgrund familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären Betreuung bedürfen, Unterkunft, Verpflegung und Betreuung anbieten. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. \*
 
 <sup>2</sup> Zu diesen Einrichtungen gehören namentlich auch die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^7].
 
@@ -57,9 +57,9 @@ beschliesst:
 
 ###### § 4 Stationäre Einrichtungen
 
-<sup>1</sup> Stationäre Einrichtungen für erwachsene Menschen mit Behinderungen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung, sozialpädagogische Betreuung und Pflege anbieten.
+<sup>1</sup> Stationäre Einrichtungen für erwachsene Menschen mit Behinderungen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. \*
 
-<sup>2</sup> Stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen sind Einrichtungen, die vier oder mehr erwachsenen Menschen Unterkunft, Verpflegung und sozialpädagogische Betreuung anbieten.
+<sup>2</sup> Stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten. \*
 
 ###### § 5 Werkstätten
 
@@ -127,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Die Einrichtungen erstellen ein Leitbild, ein Leistungs- und ein Strukturkonzept. Sie bilden integraler Bestandteil des Rahmenvertrags.
 
-<sup>2</sup> Die Einrichtungen mit privater Trägerschaft sind im Handelsregister einzutragen. \*
+<sup>2</sup> Die privatrechtlichen Trägerschaften von Einrichtungen sind im Handelsregister einzutragen. \*
 
 ###### § 15 Leitbild
 
@@ -159,7 +159,7 @@ beschliesst:
 
 ###### § 18 Entwicklung und Sicherung der Qualität
 
-<sup>1</sup> Zur Entwicklung und Sicherung der Qualität definieren die Einrichtungen zu den Wirkungszielen gemäss Leistungskonzept sowie zu den Entwicklungsschwerpunkten gemäss Rahmenvertrag überprüfbare Qualitätsziele mit entsprechenden Standards.
+<sup>1</sup> Zur Entwicklung und Sicherung der Qualität definieren die Einrichtungen zu den Wirkungszielen gemäss Leistungskonzept sowie zu den Entwicklungsschwerpunkten gemäss Leistungsvertrag überprüfbare Qualitätsziele mit entsprechenden Standards. \*
 
 ###### § 19 Bau und Räumlichkeiten
 
@@ -192,9 +192,9 @@ beschliesst:
 
 - a)
   -  bei Betriebsbewilligungsgesuchen: Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
-  -  bei Anerkennungsgesuchen: Leitbild, Leistungs- und Strukturkonzept sowie Handelsregisterauszug,
+  -  bei Anerkennungsgesuchen: Leitbild, Leistungs- und Strukturkonzept sowie den Handelsregisterauszug bei privatrechtlichen Trägerschaften,
 - b) Statuten oder Stiftungsurkunde der Trägerschaft und Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
-- c) Personalien, Qualifikation und Strafregisterauszug der Leiterin oder des Leiters der Einrichtung,
+- c) \* Personalien und Qualifikation der Leiterin oder des Leiters der Einrichtung und bei Betriebsbewilligungsgesuchen einen Strafregisterauszug,
 - d) Stellenplan,
 - e) Musterarbeitsvertrag für Mitarbeitende,
 - f) Mustervertrag eines Betreuungs- und Pensionsvertrags bei stationären Einrichtungen beziehungsweise eines Arbeitsvertrags bei Werkstätten,
@@ -316,7 +316,7 @@ beschliesst:
 
 <sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sind zu aktivieren.
 
-<sup>4</sup> Für die Verzinsung von Eigenkapital kann maximal der Zinssatz für öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als Trägerschaften von Tagessonderschulen und Ambulatorien werden nach dem durchschnittlichen Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet. Massgebend ist der Zinssatz am 1. Januar desjenigen Kalenderjahres, welches dem Kalenderjahr bei Beginn des Leistungsvertrags vorangeht.
+<sup>4</sup> Für die Verzinsung von Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs. 1, das für den Betrieb der Einrichtung eingesetzt wird, kann maximal der Zinssatz für öffentlichrechtliche Kredite der Aargauischen Kantonalbank angerechnet werden. Zinsen für Darlehen der Gemeinden und Gemeindeverbände als Trägerschaften von Tagessonderschulen und Ambulatorien werden nach dem durchschnittlichen Zinssatz aller langfristigen Schulden der betreffenden Körperschaft angerechnet. Massgebend ist der Zinssatz am 1. Januar desjenigen Kalenderjahres, welches dem Kalenderjahr bei Beginn des Leistungsvertrags vorangeht. \*
 
 <sup>5</sup> Nicht als anrechenbare Aufwendungen gelten
 
@@ -442,7 +442,7 @@ beschliesst:
 
 <sup>1</sup> Leistungen, die ausserkantonale Sonderschulen und stationäre Kinder- und Jugendeinrichtungen für Kinder, Jugendliche und junge Erwachsene mit Wohnsitz und bei Tagessonderschulen mit Aufenthalt im Kanton Aargau erbringen, werden vorbehältlich Absatz 3 bewilligt, wenn
 
-- a) \* ein entsprechender Antrag der zuständigen Zuweisungs- oder Unter-bringungsbehörde inklusive Zuweisungsbeschluss sowie Abklärungsbericht der zuständigen Fachstelle gemäss § 17 V Sonderschulung beziehungsweise des zuständigen Sozialdiensts vorliegt,
+- a) \* ein entsprechender Antrag der zuständigen Zuweisungs- oder Unterbringungsbehörde und der Abklärungsbericht der zuständigen Fachstelle gemäss § 17 V Sonderschulung beziehungsweise des zuständigen Sozialdiensts vorliegt,
 - b) im Kanton Aargau kein geeigneter Platz in einer anerkannten Einrichtung zur Verfügung steht und
 - c) \* die ausserkantonale Einrichtung vom Standortkanton der IVSE unterstellt worden ist.
 
@@ -463,7 +463,7 @@ beschliesst:
 <sup>1</sup> Leistungen, die ausserkantonale Einrichtungen im Sinne des § 4 Abs. 1 und der §§ 5–7 für erwachsene Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau erbringen, werden vorbehältlich Absatz 2 bewilligt, wenn
 
 - a) ein begründetes Gesuch der betroffenen Person beziehungsweise ihrer gesetzlichen Vertretung und bei fürsorgerischem Freiheitsentzug ein Antrag der zuständigen Behörde vorliegt,
-- b) eine Kopie des Antrags um Berechnung der individuellen Beiträge an die Sozialversicherung Aargau (SVA) vorliegt und
+- b) \* eine Kopie der Anmeldung bei der Sozialversicherung Aargau (SVA) um Berechnung der individuellen Beiträge oder eine schriftliche Bestätigung der Person mit Behinderung beziehungsweise deren gesetzlichen Vertretung, dass die Beiträge gemäss § 56 Abs. 1 selber bezahlt werden, vorliegt und
 - c) \* die ausserkantonale Einrichtung vom Standortkanton der IVSE unterstellt worden ist.
 
 <sup>2</sup> Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine andere der IVSE unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist. \*
@@ -504,25 +504,28 @@ beschliesst:
 
 <sup>1</sup> Die Elternbeiträge betragen für Tagessonderschulen Fr. 10.– pro Kind und Mittag, für stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrichtungen Fr. 25.– pro Kind und Übernachtung.
 
-<sup>2</sup> Die stationären Einrichtungen stellen den Eltern die Hilflosenentschädigungen der IV pro Kind und Übernachtung in Rechnung.
+<sup>2</sup> Die stationären Einrichtungen stellen den Eltern beziehungsweise bei Vorliegen eines Abtretungsvertrags der zuständigen IV-Stelle die Hilflosenentschädigungen der IV pro Kind und Übernachtung in Rechnung. \*
 
 ###### § 55 Beiträge bei Tagesaufenthalt in stationären Jugendeinrichtungen
 
 <sup>1</sup> Für Jugendliche und junge Erwachsene in sozialen Problemsituationen, die sich zur Absolvierung einer beruflichen Grundbildung tagsüber in einer stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 600.– pro Person und Monat und die Eltern einen Beitrag von Fr. 10.– pro Mittag.
 
-###### § 56 Beiträge der erwachsenen Menschen mit Behinderungen; Berechnung durch die SVA
+###### § 56 Beiträge der erwachsenen Menschen mit Behinderungen; Maximum und Berechnung \*
 
-<sup>1</sup> Die individuelle Leistungskraft der erwachsenen Menschen mit Behinderungen in stationären Einrichtungen wird durch die SVA nach den Vorgaben in § 29 Abs. 2 des Betreuungsgesetzes berechnet. Das Berechnungsergebnis umgerechnet auf 365 Tage ergibt den individuellen Beitrag pro Aufenthaltstag.
+<sup>1</sup> Die Beiträge der erwachsenen Menschen mit Behinderungen in stationären Einrichtungen dürfen zusammen mit allfälligen Hilflosenentschädigungen höchstens kostendeckend sein. Sie betragen pro Kalendertag maximal \*
 
-<sup>2</sup> Der individuelle Beitrag pro Kalendertag reduziert sich um Fr. 20.–, wenn die Person an diesem Tag in der Einrichtung nicht übernachtet. Hilflosenentschädigungen werden nicht verrechnet. \*
+- a) \* Fr. 120.– für Personen ohne oder mit einer leichten Hilflosenentschädigung,
+- b) \* Fr. 150.– für Personen mit einer mittleren oder schweren Hilflosenentschädigung.
 
-<sup>3</sup> Die individuellen Beiträge dürfen zusammen mit den Hilflosenentschädigungen und nach Abzug der Reduktionen gemäss Absatz 2 höchstens kostendeckend sein.
+<sup>2</sup> Der individuelle Beitrag wird nach Massgabe der finanziellen Leistungskraft durch die SVA nach den Vorgaben in § 29 Abs. 2 des Betreuungsgesetzes berechnet. Das Berechnungsergebnis umgerechnet auf 365 Tage ergibt innerhalb des Rahmens von Absatz 1 den individuellen Beitrag pro Kalendertag. \*
+
+<sup>3</sup> Der individuelle Beitrag pro Kalendertag reduziert sich um Fr. 20.–, wenn die Person an diesem Tag in der Einrichtung nicht übernachtet. Hilflosenentschädigungen werden für diesen Tag nicht verrechnet. \*
 
 <sup>4</sup> Betreffend Meldepflicht und Änderung des individuellen Beitrags gelten sinngemäss die Art. 24 und 25 der bundesrätlichen Verordnung über die Ergänzungsleistungen zur Alters- Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 1971[^14].
 
 ###### § 57 Anmeldung bei der SVA
 
-<sup>1</sup> Vor dem Eintritt in die Einrichtung oder, wenn es sich um eine Notplatzierung handelt, bis spätestens 30 Tage nach dem Eintritt, muss die behinderte Person sich bei der SVA für die Berechung des individuellen Beitrags anmelden beziehungsweise von ihrer gesetzlichen Vertretung angemeldet werden. Keine Anmeldung ist erforderlich, wenn der Aufenthalt in der Einrichtung vollständig aus eigenen Mitteln bezahlt wird.
+<sup>1</sup> Für die Anmeldung bei der SVA zur Berechnung des individuellen Beitrags ist die Person mit Behinderung beziehungsweise ihre gesetzliche Vertretung verantwortlich. Eine Anmeldung hat vor dem Eintritt in die Einrichtung oder, wenn es sich um eine Notplatzierung handelt, bis spätestens 30 Tage nach dem Eintritt zu erfolgen. Keine Anmeldung ist erforderlich, wenn die Person mit Behinderung der Einrichtung die Beiträge gemäss § 56 Abs. 1 selber entrichtet. Bei nicht rechtzeitiger Anmeldung sind bis zur Anmeldung ebenfalls die Beiträge gemäss § 56 Abs. 1 zu entrichten. \*
 
 <sup>2</sup> Die SVA teilt der behinderten Person beziehungsweise ihrer gesetzlichen Vertretung den individuellen Beitrag mit den Detailangaben zur Berechnung schriftlich mit. Sie stellt dem Departement Bildung, Kultur und Sport eine Kopie dieses Schreibens zu.
 
@@ -553,21 +556,16 @@ beschliesst:
 
 ###### § 61 Beiträge an Organisationen
 
-<sup>1</sup> Der Kanton unterstützt mit Beiträgen gemeinnützige Organisationen, die kantonsweit Entlastung oder Sozialberatung für im Kanton wohnhafte Menschen mit Behinderungen anbieten.
+<sup>1</sup> Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton mit Beiträgen unterstützt werden: \*
+
+- a) \* kantonsweite Entlastung und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
+- b) \* das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
 
 # 7. Schluss- und Übergangsbestimmungen
 
-###### § 62 Übergangsrecht NFA
+###### § 62 \* …
 
-<sup>1</sup> Bis zum Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gelten für anerkannte Einrichtungen
-
-- a) die Qualitätsvorgaben der IV bei den Einrichtungen für Menschen mit Behinderungen gemäss § 4 Abs. 1 und den §§ 5–7,
-- b) die Abschreibungssätze des BSV bei den gemäss IV-Gesetzgebung beitragsberechtigten Einrichtungen,
-- c) das Richtraumprogramm des Bundes für Bauten der IV als Grundlage für die Bauvorhaben.
-
-###### § 63 Beiträge der Menschen mit Behinderungen; Frist für Anmeldung bei der SVA
-
-<sup>1</sup> Menschen mit Behinderungen, die sich zum Zeitpunkt des Inkrafttretens des Betreuungsgesetzes und dieser Verordnung in stationären Einrichtungen für erwachsene Menschen mit Behinderungen aufhalten und den Aufenthalt nicht vollständig aus eigenen Mitteln bezahlen, müssen sich für die Berechnung ihres individuellen Beitrags bis Ende Februar 2007 bei der SVA anmelden.
+###### § 63 \* …
 
 ###### § 64 Publikation und Inkrafttreten
 
@@ -633,17 +631,47 @@ Dr. Grünenfelder
 | 07.11.2007 | 01.01.2008 | § 53 Abs. 5 | geändert | 2007 S. 519 |
 | 07.11.2007 | 01.01.2008 | § 56 Abs. 2 | geändert | 2007 S. 519 |
 | 07.11.2007 | 01.01.2008 | § 59 | totalrevidiert | 2007 S. 519 |
+| 15.09.2010 | 01.01.2011 | § 3 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 4 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 14 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 18 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 21 Abs. 1, lit. a), 2. | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 21 Abs. 1, lit. c) | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 35 Abs. 4 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 49 Abs. 1, lit. a) | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 50 Abs. 1, lit. b) | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 54 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 | Titel geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 1, lit. a) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 1, lit. b) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 3 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 57 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 61 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 61 Abs. 1, lit. a) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 61 Abs. 1, lit. b) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 62 | aufgehoben | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 63 | aufgehoben | 2010/5-18 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 193 |
+| § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 3 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 14 Abs. 2 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 14 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 18 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 21 Abs. 1, lit. a), 2. | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 21 Abs. 1, lit. c) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 33 Abs. 2, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 33 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 33 Abs. 2, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
@@ -651,6 +679,7 @@ Dr. Grünenfelder
 | § 33 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 34 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
 | § 35 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 35 Abs. 4 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 35 Abs. 5, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 35 Abs. 5, lit. c) | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 36 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
@@ -671,15 +700,30 @@ Dr. Grünenfelder
 | § 47 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
 | § 48 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
 | § 49 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 49 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 49 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 50 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 50 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 50 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 53 Abs. 4<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 53 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 54 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 56 | 15.09.2010 | 01.01.2011 | Titel geändert | 2010/5-18 |
+| § 56 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 56 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 56 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
 | § 56 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 56 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 56 Abs. 3 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 57 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 59 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
+| § 61 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 61 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 61 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 62 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
+| § 63 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
 
 [^1]: SAR 428.500
 [^2]: SAR 210.100
