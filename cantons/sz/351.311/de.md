@@ -3,35 +3,30 @@ jurisdiction: "SZ"
 number: "351.311"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Heimarbeit (Heimarbeitsgesetz)"
 lang: "de"
-version: "1992-06-16"
-source: "https://www.lexfind.ch/tolv/83581/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16922"
 format: "pdf"
 ---
 
 351.311
-Kantonale Vollzugsverordnung zum Bundesgesetz über die Heimarbeit (Heim1
-arbeitsgesetz)
+Kantonale Vollzugsverordnung zum Bundesgesetz über die Heimarbeit (Heimarbeitsgesetz) 1
 (Vom 13. September 1983)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf Art. 15 des Bundesgesetzes vom 20. März 1981 über die Heimar2
-beit (Heimarbeitsgesetz) und Art. 11 der bundesrätlichen Verordnung vom 20.
-3
-Dezember 1982 über die Heimarbeit (Heimarbeitsverordnung),
+gestützt auf Art. 15 des Bundesgesetzes vom 20. März 1981 über die Heimarbeit (Heimarbeitsgesetz) 2 und Art. 11 der bundesrätlichen Verordnung vom 20.
+Dezember 1982 über die Heimarbeit (Heimarbeitsverordnung), 3
 
 beschliesst.
-§1
-
-4
+§14
 
 Vollzugs- und Aufsichtsbehörden
-
-1
 
 Zuständig für den Vollzug des Heimarbeitsgesetzes ist das kantonale Arbeitsinspektorat.
 2
 Die Aufsicht über den Vollzug des Heimarbeitsgesetzes übt das Volkswirtschaftsdepartement, die Oberaufsicht der Regierungsrat aus.
+1
+
 §2
 
 Vollzugsmassnahmen
@@ -61,33 +56,36 @@ werden.
 Gebühren
 
 Für Bewilligungen nach Art. 7 Abs. 1 des Heimarbeitsgesetzes wird vom Arbeitgeber eine Gebühr von Fr. 20.- bis Fr. 200.- erhoben.
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 1
 
 351.311
-§5
+§55
 
 Strafverfolgung
 
 Widerhandlungen im Sinne der Strafbestimmungen des Heimarbeitsgesetzes
-werden nach den Vorschriften der Strafprozessordnung verfolgt.
+werden nach den Vorschriften der Schweizerischen Strafprozessordnung verfolgt.
 §6
 1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Oktober 1983 in Kraft.
+Sie tritt am 1. Oktober 1983 in Kraft.6
 
 1
-
-GS 17-432 mit Änderung vom 16. Juni 1992 (GS 18-242).
+GS 17-432 mit Änderungen vom 16. Juni 1992 (GS 18-242) und vom 7. Dezember 2010
+(Anpassung StPO und JV, GS 22-131q).
+2
 SR 822.31.
 3
 SR 822.311.
 4
 Abs. 2 in der Fassung vom 16. Juni 1992.
-2
+5
+Fassung vom 7. Dezember 2010.
+6
+Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
 
 2
