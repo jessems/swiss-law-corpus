@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/85651/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "pdf"
 ---
@@ -54,8 +54,6 @@ Rückwirkung
 
 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
 
-2/2009
-
 1
 
 101
@@ -103,8 +101,6 @@ werden, als es der besondere Zweck des Abhängigkeitsverhältnisses erfordert.
 § 9
 Die Grundrechte gelten sinngemäss auch unter Privaten.
 
-2/2009
-
 Kantonsverfassung
 
 101
@@ -146,8 +142,6 @@ gebunden.
 § 16
 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine
 Organe verursacht wird.
-
-2/2009
 
 Rechtsschutz
 
@@ -192,7 +186,7 @@ Das Volk wählt:
 2. die Mitglieder des Regierungsrates;
 3. die Ständeräte;
 4. die Präsidenten, Mitglieder und Ersatzmitglieder der Bezirksgerichte;
-5. die Bezirksstatthalter und Vizestatthalter;
+5. 2) ...
 6. die Friedensrichter, Grundbuchverwalter und Notare.
 2
 Das Gesetz kann weitere Wahlen durch das Volk vorsehen.
@@ -209,10 +203,10 @@ anderen Wahlen gilt das Mehrheitsverfahren.
 
 gemäss G vom 7. März 1991; gewährleistet durch BB am
 26. November 1992, in Kraft gesetzt auf den 1. August 1991.
+2) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
+2010, in Kraft gesetzt auf den 1. Januar 2011.
 
 4
-
-2/2009
 
 Kantonsverfassung
 
@@ -255,8 +249,6 @@ unterbreiten.
 Entscheidet sich das Volk für die Abberufung, finden innert drei
 Monaten Neuwahlen statt.
 
-2/2009
-
 101
 
 Mehrheitsprinzip
@@ -290,6 +282,7 @@ an den Bund
 Kantonsverfassung
 
 § 26
+1
 4000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.
 2
 Die Frist zum Sammeln der Unterschriften beträgt sechs Monate.
@@ -300,8 +293,6 @@ Entwurf eingereicht werden.
 Eine Volksinitiative kann bis zur Ansetzung der Volksabstimmung
 zurückgezogen werden. Jede Volksinitiative ist mit einer Rückzugsklausel
 zu versehen.
-1
-
 § 27
 1
 Der Regierungsrat stellt fest, ob eine Volksinitiative zustande gekommen
@@ -324,8 +315,6 @@ unterbreiten.
 Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die
 Bundesversammlung ausgeübt werden.
 
-2/2009
-
 101
 
 Kantonsverfassung
@@ -336,10 +325,11 @@ A. Organisatorische Grundsätze
 1
 Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören.
 1)2 Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder
-und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, der
-Anklagekammer und der Rekurskommissionen sowie die nicht vom Volk
-gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner öffentlich-rechtlichen Anstalten dürfen
-nicht dem Grossen Rat angehören.
+und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des
+Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die
+nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der
+Gerichte und Verwaltungen des Kantons und seiner öffentlich-rechtlichen
+Anstalten dürfen nicht dem Grossen Rat angehören.
 3
 Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dürfen nicht dem Regierungsrat angehören.
 4
@@ -369,13 +359,13 @@ Verwandtenausschluss
 
 Ausstand
 
-1) Fassung
+1) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
 
-gemäss G vom 9. Juni 1999; gewährleistet durch BB am
-27. September 2000, in Kraft gesetzt auf den 1. November 2000.
-2) Fassung gemäss G vom 13. August 2008, in Kraft gesetzt auf den 1. Juni 2009.
+2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-2/2009
+2) Fassung gemäss G vom 13. August 2008, gewährleistet durch BB am 18. Januar
+
+2010, in Kraft gesetzt auf den 1. Juni 2009.
 
 7
 
@@ -443,8 +433,6 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 8
 
-2/2009
-
 101
 
 Kantonsverfassung
@@ -461,8 +449,7 @@ Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den
 Vizepräsidenten des Regierungsrates. Der Präsident ist für das folgende
 Jahr nicht wiederwählbar.
 1)2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die
-Ersatzmitglieder der kantonalen Gerichte und der Anklagekammer sowie
-die Jugendanwälte.
+Ersatzmitglieder der kantonalen Gerichte sowie den Generalstaatsanwalt.
 § 39
 1
 Der Grosse Rat beschliesst über Voranschlag und Staatsrechnung. Er
@@ -500,12 +487,9 @@ Finanzbefugnisse
 Weitere
 Befugnisse
 
-1) Fassung
+1) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
 
-gemäss G vom 9. Juni 1999; gewährleistet durch BB am
-27. September 2000, in Kraft gesetzt auf den 1. November 2000.
-
-2/2009
+2010, in Kraft gesetzt auf den 1. Januar 2011.
 
 9
 
@@ -571,8 +555,6 @@ Spätestens nach einem Jahr treten sie ausser Kraft.
 1
 Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
 
-2/2009
-
 101
 
 Kantonsverfassung
@@ -634,8 +616,6 @@ Personal
 gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2009
-
 11
 
 101
@@ -645,13 +625,13 @@ Kommissionen
 Kantonsverfassung
 
 § 50
+1
 Durch Gesetz, Verordnung oder durch Beschluss des Regierungsrates
 können Kommissionen eingesetzt werden, die den Regierungsrat oder
 einzelne Departemente in besonderen Fragen beraten.
 2
 Diese Kommissionen haben keine Entscheidungsbefugnisse.
 1)3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden.
-1
 
 D. Richterliche Behörden
 Unabhängigkeit
@@ -670,17 +650,17 @@ Anstellungs- und Rechtssetzungsbefugnisse der Gerichte fest.
 1
 Die Zivilrechtspflege üben aus:
 1. 2) das Obergericht;
-2. die Bezirksgerichte, die Bezirksgerichtlichen Kommissionen und die
-Bezirksgerichtspräsidenten;
+2. 3) die Bezirksgerichte;
 3. die Friedensrichter.
-2
-Das Gesetz kann besondere Gerichte vorsehen und die Schiedsgerichtsbarkeit anerkennen.
-§ 53
-3)1 Die Strafgerichtsbarkeit üben aus:
-1. 2) das Obergericht;
-2. die Bezirksgerichte und die Bezirksgerichtlichen Kommissionen;
-3. die Jugendanwaltschaft;
-4. die Bezirksämter.
+3)2 Das Gesetz kann besondere Gerichte vorsehen.
+§ 53 3)
+1
+Gerichtliche Befugnisse im Strafverfahren haben:
+1. das Obergericht;
+2. die Bezirksgerichte;
+3. das Zwangsmassnahmengericht;
+4. die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
+5. die Jugendanwaltschaft.
 
 1) Fassung
 
@@ -688,23 +668,20 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 2) Fassung gemäss G vom 9. Juni 1999; gewährleistet durch BB am
 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
-3) Fassung gemäss G vom 5. November 1991; gewährleistet durch BB am
-22. Dezember 1992, in Kraft gesetzt auf den 1. September 1994.
+3) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
+2010, in Kraft gesetzt auf den 1. Januar 2011.
 
 12
-
-2/2009
 
 101
 
 Kantonsverfassung
 
-2
 Die Strafverfolgung üben aus:
-1. die Anklagekammer;
-2. die Staatsanwaltschaft;
-3. die Jugendanwaltschaft;
-4. die Untersuchungsrichter.
+1. die Polizei;
+2. die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
+3. die Jugendanwaltschaft.
+2
 
 § 54
 Das Verwaltungsgericht übt letztinstanzlich die Verwaltungsrechtspflege
@@ -715,24 +692,20 @@ einer anderen Behörde legt.
 1
 Das Obergericht übt die Aufsicht über die Zivilrechtspflege und die
 Strafgerichtsbarkeit aus, das Verwaltungsgericht diejenige über die Verwaltungsrechtspflege ausserhalb der Verwaltung.
-2
-Die Anklagekammer übt die Aufsicht über die Strafverfolgung aus.
+1)2 ...
 
 Verwaltungsrechtspflege
 
 Aufsicht
 
 V. Kantonsgebiet
-A. Bezirke und Kreise
-§ 56
-1
-Das Kantonsgebiet ist in acht Bezirke eingeteilt. Das Gesetz bestimmt
+A. Bezirke 1)
+§ 56 1)
+Das Kantonsgebiet ist in fünf Bezirke eingeteilt. Das Gesetz bestimmt
 deren Umfang und die Aufgaben der Behörden.
-2
-Das Gesetz sieht für bestimmte Aufgaben die Einteilung in Kreise vor.
 
-Einteilung
-des Kantons
+Einteilung des
+Kantons
 
 B. Gemeinden
 § 57
@@ -744,10 +717,12 @@ Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht
 das Gesetz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind
 Träger des Bürgerrechtes.
 
-2/2009
-
 Stellung, Arten,
 Aufgaben
+
+1) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
+
+2010, in Kraft gesetzt auf den 1. Januar 2011.
 
 13
 
@@ -811,8 +786,6 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 14
 
-2/2009
-
 101
 
 Kantonsverfassung
@@ -851,8 +824,6 @@ Vorsorge-, Fürsorge- oder Nachsorgeeinrichtungen führen.
 Kanton und Gemeinden können innerhalb und ausserhalb des Kantons
 humanitäre Hilfe leisten.
 
-2/2009
-
 Soziale
 Sicherheit
 
@@ -874,6 +845,7 @@ Eingliederung
 Kantonsverfassung
 
 § 67
+1
 Der Kanton trifft Vorkehren zur Vermeidung von Arbeitslosigkeit und
 sorgt für die Linderung ihrer Folgen.
 2
@@ -881,8 +853,6 @@ Er sorgt für die Berufsberatung und Arbeitsvermittlung. Er fördert die
 berufliche Weiterbildung und hilft bei der Umschulung mit.
 3
 Er kann zwischen den Sozialpartnern vermitteln.
-1
-
 § 68
 1
 Kanton und Gemeinden fördern die Gesundheit der Bevölkerung.
@@ -923,8 +893,6 @@ Der Besuch öffentlicher Schulen ist für Kantonseinwohner unentgeltlich.
 3
 Der Kanton kann Privatschulen oder Erziehungsheime unterstützen.
 Grundsatz und Bestand der öffentlichen Schule müssen gewahrt bleiben.
-
-2/2009
 
 101
 
@@ -985,8 +953,6 @@ Bauwesen
 
 2000, in Kraft gesetzt auf den 1. Oktober 2001.
 
-2/2009
-
 17
 
 101
@@ -1003,12 +969,12 @@ Sachen, Unterhalt und Korrektion der Gewässer sowie das Strassenwesen.
 Verkehr
 
 § 79
+1
 Kanton und Gemeinden sorgen für die verkehrsmässige Erschliessung
 ihres Gebietes.
 2
 Sie fördern den öffentlichen Verkehr und können Verkehrsunternehmen
 führen.
-1
 
 5. Wirtschaft
 
@@ -1045,8 +1011,6 @@ Energie. Sie fördern Massnahmen zur sparsamen Verwendung.
 Sie können Versorgungs- oder Kraftwerke führen.
 § 83
 Der Kanton unterhält eine Kantonalbank und eine Anstalt zur obligatorischen Versicherung der Gebäude.
-
-2/2009
 
 101
 
@@ -1093,8 +1057,6 @@ Kanton und Gemeinden haben ihren Haushalt sparsam, wirtschaftlich
 und mittelfristig ausgeglichen zu führen. Die Wirtschaftslage ist angemessen zu berücksichtigen.
 2
 Für Voranschlag und Rechnung gilt der Grundsatz der Öffentlichkeit.
-
-2/2009
 
 Steuerhoheit
 
@@ -1158,8 +1120,6 @@ werden.
 2
 Eine Teilrevision kann eine einzelne Bestimmung oder mehrere zusammenhängende Bestimmungen betreffen.
 
-2/2009
-
 101
 
 Kantonsverfassung
@@ -1213,25 +1173,24 @@ Vorlagen
 Bezirke,
 Gemeinden
 
-§ 99 1)
-
-1) Fassung
-
-gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
-23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
-
-2/2009
-
 21
 
 101
 
-Inkrafttreten
+Ende der
+laufenden
+Amtsdauern
 
-22
+Inkrafttreten
 
 Kantonsverfassung
 
+§ 99 1)
+Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden
+Amtsdauern der Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter, der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der
+Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit
+dem Inkrafttreten der Schweizerischen Zivilprozessordnung 2), der
+Schweizerischen Strafprozessordnung 3) und der Schweizerischen Jugendstrafprozessordnung 4).
 § 100
 Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes
 Thurgau vom 28. Februar 1869.
@@ -1241,4 +1200,12 @@ die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft.
 1
 
-2/2009
+1) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
+
+2010, in Kraft gesetzt auf den 1. Januar 2011.
+
+2) SR 272
+3) SR 312.0
+4) SR 312.1
+
+22
