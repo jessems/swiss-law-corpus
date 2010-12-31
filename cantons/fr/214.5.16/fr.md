@@ -1,279 +1,249 @@
 ---
 jurisdiction: "FR"
 number: "214.5.16"
-title: "Verordnung über die Grundbuchgebühren"
+title: "Tarif der festen Grundbuchgebühren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18151/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4245"
 format: "pdf"
 ---
 
 214.5.16
-Ordonnance
-du 29 avril 2002
+Tarif
+du 26 octobre 2010
 
-fixant les émoluments du registre foncier
+des émoluments fixes du registre foncier
 
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 28 février 1986 sur le registre foncier (LRF) ;
+Vu la loi du 28 février 1986 sur le registre foncier, notamment son article
+78 ;
 Sur la proposition de la Direction des finances,
 
 Arrête :
 Art. 1
-Contenu et débours spéciaux
-1 Les montants des émoluments comprennent notamment les frais
-d’inscriptions au journal et sur la fiche, les frais d’envoi, les attestations
-d’inscriptions, les avis, le microfilmage ainsi que les autres débours
-ordinaires. Les radiations sont comprises dans les émoluments
-d’inscriptions.
-2 Les débours spéciaux sont comptés séparément ; ils concernent
-notamment :
-a) les frais d’envoi à l’étranger ;
-b) les frais de téléphone à l’étranger.
-3 Le tarif des débours spéciaux est arrêté par la Direction des finances.
+Principe
+1 Les Registres fonciers prélèvent les émoluments fixes arrêtés dans le
+présent tarif.
+2 Les émoluments sont dus par la personne qui bénéficie du service ou de
+l’opération au registre foncier.
 Art. 2
+
 Emoluments fixes
+
 Les émoluments fixes sont les suivants :
-1. Pour tout renseignement ou toute recherche nécessitant
-le concours d’employé
 Fr.
-a) par quart d’heure
-5.–
-b) minimum
-5.–
-2. Par lettre, déclaration certifiée conforme, établissement
-d’une réquisition d’inscription
-a) pour la première page, selon le temps consacré à
-l'affaire
-de 15.– à 100.–
-1
-
-Registre foncier, émoluments – O
-
-3.
-
-4.
-5.
-
-6.
-7.
-
-8.
-
-9.
-
-b) par page en plus
-Etablissement d’un extrait du registre foncier
+1. Renseignement, recherche, pré-étude de dossier,
+d’une durée supérieure à quinze minutes
+– par quart d’heure
+10.–
+2. Etablissement d’une réquisition d’inscription, avis
+– selon le temps consacré
+de 20.– à 100.–
+3. Etablissement d’un extrait du registre foncier
 a) pour un seul immeuble (fiche, registre foncier
 informatique, cadastre cantonal)
+20.–
 b) pour plusieurs immeubles en relation avec la même
 propriété, à partir du deuxième immeuble et par
 immeuble
-Confirmation d’extrait dactylographié (cadastre
-cantonal) : la moitié des montants prévus au chiffre 3
-Transfert de propriété ou inscription du propriétaire
+10.–
+4. Confirmation d’extrait dactylographié
+(cadastre cantonal)
+la moitié des montants
+prévus au chiffre 3
+1
+
+Registre foncier, émoluments – T
+
+5. Transfert de propriété ou inscription du propriétaire
 conformément à l’article 76 de la loi
-a) d’un à dix immeubles
-b) par tranche de dix immeubles supplémentaires
-c) pour chaque commune en plus de la première
-Changement de nom ou de raison sociale sans transfert
-de propriété : la moitié des montants prévus au chiffre 5
-En matière de propriété par étages et de copropriété
-immatriculée
+6. Changement de nom ou de raison sociale
+sans transfert de propriété
+7. Avis aux créanciers hypothécaires
+– par avis
+8. Propriété par étages et copropriété immatriculée
 a) pour le bien-fonds
 b) pour l’immatriculation de chaque part
 c) pour chaque mention (règlement, etc.), par unité
 d) pour chaque annotation (droit de préemption, etc.),
 par unité
-En matière de servitudes ou de charges foncières
+9. Servitudes ou charges foncières
 a) pour l’inscription à titre d’émolument fixe
-b) pour l’inscription par immeuble concerné (fonds
-servant ou fonds dominant)
-En matière de droits de gage
+b) pour l’inscription par immeuble concerné
+(fonds servant ou fonds dominant)
+c) pour l’inscription d’une postposition
+10. Droits de gage
 a) pour l’inscription, l’extension, la division et la
-réunion (délivrance du titre, déclaration de rang et
-annotation du droit de profiter des cases libres) :
-– d’un à dix immeubles
-– par tranche de dix immeubles supplémentaires
-– par commune en plus de la première
-b) pour l’inscription d’une case réservée :
+réunion (déclaration de rang et annotation du droit
+de profiter des cases libres), par gage
+b) pour l’inscription d’une case réservée
+c) pour une modification d’inscription (cession de
+créance, nantissement, transformation de gage,
+augmentation ou réduction de capital, modification
+du taux d’intérêt, postposition de rang et autres
+opérations analogues), par gage
+d) pour un dégrèvement, y compris l’inscription du
+dégrèvement sur le titre, par gage
+e) pour la confection d’une cédule hypothécaire ou
+d’une hypothèque ou pour la modification de la
+désignation de l’objet du gage sur le titre
+f) pour l’inscription d’un nouveau propriétaire sur le
+titre, dans le cas de l’article 76 al. 2 de la loi, par
+titre
+11. Annotations et mentions
 
 214.5.16
-10.–
 
-20.–
-
-10.–
-
-100.–
-10.–
-10.–
-
+120.–
+60.–
+30.–
 100.–
 30.–
 10.–
 10.–
 50.–
 5.–
+50.–
 
-130.–
-10.–
-10.–
+100.–
+100.–
+
+50.–
+50.–
+
+30.–
+
+30.–
 
 2
 
-Registre foncier, émoluments – O
+Registre foncier, émoluments – T
 
 214.5.16
 
-– d’un à dix immeubles
-100.–
-– par tranche de dix immeubles supplémentaires
-10.–
-– par commune en plus de la première
-10.–
-c) pour une modification d’inscription (cession de
-créance, nantissement, conversion de titre,
-inscription du nouveau propriétaire, augmentation
-ou réduction de capital, modification du taux
-d’intérêt, postposition de rang et autres opérations
-analogues) :
-– par gage pour la première commune
-30.–
-– par tranche de dix immeubles supplémentaires
-10.–
-– par commune supplémentaire
-10.–
-d) pour un dégrèvement, y compris l’inscription du
-dégrèvement sur le titre :
-– par gage d’un à dix immeubles
-30.–
-– par tranche de dix immeubles supplémentaires
-10.–
-– par commune supplémentaire
-10.–
-e) pour la confection d’une cédule hypothécaire par le
-conservateur
-30.–
-f) pour la modification de la désignation de l’objet du
-gage sur le titre
-20.–
-g) pour l’inscription d’un nouveau propriétaire sur le
-titre, dans le cas de l’article 76 al. 2 de la loi, par
-titre
-30.–
-10. Annotations et mentions
 a) au titre d’émolument fixe
 50.–
 b) par immeuble concerné
 5.–
-11. Verbaux
-a) de routes, par immeuble touché ou radié
+c) pour une postposition d’une annotation
+50.–
+12. Verbaux
+a) de routes, de division ou de modification,
+par immeuble touché ou radié
+30.–
+b) par demande de consentement à dégrèvement
 20.–
-b) de division ou de modification :
-– par immeuble nouveau ou modifié
-20.–
-– pour chaque report de servitude, gage,
-annotation ou mention
+c) pour chaque report de servitude, gage, annotation ou
+mention
 10.–
-12. Par rejet, selon la difficulté de l’affaire
+13. Décisions de rejet
+– par décision
 de 30.– à 100.–
+14. Pièces justificatives établies par le conservateur
+– par pièce, selon le temps consacré
+de 30.– à 500.–
+15. Acquisitions de propriété immobilière
+– par publication
+30.–
+16. Photocopies
+a) jusqu’à 20 pages, par page
+2.–
+e
+1.–
+b) dès la 21 page, par page
+c) photocopie du plan cadastral, par page
+5.–
+17. Consultation de la banque de données Intercapi
+a) connexion à la banque de données, par entreprise
+– pour le premier utilisateur, par année
+100.–
+– pour les utilisateurs suivants,
+par utilisateur et par année
+30.–
 
 3
 
-Registre foncier, émoluments – O
+Registre foncier, émoluments – T
 
 214.5.16
 
-13. Par pièce justificative établie par le conservateur, selon
-le temps consacré à l’affaire
-de 30.– à 500.–
-14. Par publication de transfert de propriété
-30.–
-15. Photocopies, par page
-a) jusqu’à vingt pages
-2.–
-b) dès la vingt et unième page
-1.–
-c) photocopie du plan cadastral
-5.–
-16. Consultation de la banque de données Intercapi
-a) par utilisateur connecté au système, par année
-100.–
-b) par extrait de la base de données Intercapi
+b) extrait de la base de données
 – en cas d’accès complet aux données, en fonction
 du nombre d’extraits délivrés par mois :
-• jusqu’à 100 extraits
+• jusqu’à 100 extraits, par extrait
 2.50
-• de 101 à 400 extraits
+• de 101 à 400 extraits, par extrait
 1.85
-• à partir de 401 extraits
+• à partir de 401 extraits, par extrait
 1.25
 – en cas d’accès partiel aux données, en fonction
 du nombre d’extraits délivrés par mois :
-• jusqu’à 100 extraits
+• jusqu’à 100 extraits, par extrait
 1.30
-• de 101 à 400 extraits
+• de 101 à 400 extraits, par extrait
 0.95
-• à partir de 401 extraits
+• à partir de 401 extraits, par extrait
 0.65
 – en cas d’accès limité à la propriété et au
 descriptif cadastral, en fonction du nombre
 d’extraits délivrés par mois :
-• jusqu’à 100 extraits
+• jusqu’à 100 extraits, par extrait
 0.80
-• de 101 à 400 extraits
+• de 101 à 400 extraits, par extrait
 0.60
-• à partir de 401 extraits
+• à partir de 401 extraits, par extrait
 0.40
-– en cas d’accès limité au territoire d’une
-commune dont les données ne sont pas ou ne
-sont que partiellement informatisées, selon le
-tarif du 2e tiret de la lettre b ci-dessus, diminué
-de 50 %
-17. En matière d’extraction de données, en fonction de la
+– en cas d’accès limité au territoire
+d’une commune dont les données
+ne sont pas ou ne sont que
+partiellement informatisées
+50 % du tarif du 2e tiret
+de la lettre b ci-dessus
+18. Extraction et livraison de données, en fonction de la
 taille des fichiers (unité de mesure : mégaoctet)
-a) pour une extraction unique :
-
-4
-
-Registre foncier, émoluments – O
-
+a) pour une extraction et livraison unique ou pour une
+extraction et livraison périodique effectuée à
+intervalle semestriel ou annuel
 – par mégaoctet
-– mais au minimum
-b) pour chaque extraction périodique effectuée à
-intervalle inférieur ou égal à trois mois :
-– par mégaoctet
-– mais au minimum
-
-214.5.16
 60.–
+– mais au minimum
 120.–
-
+b) pour une extraction et livraison périodique effectuée
+à intervalle inférieur ou égal à trois mois :
+– par mégaoctet
 30.–
+– mais au minimum
 60.–
-
 Art. 3
 Cas non expressément prévus
 L’article 2 est applicable par analogie aux cas non expressément prévus.
+4
+
+Registre foncier, émoluments – T
+
+214.5.16
+
 Art. 4
 
-Facturation pour les opérations des immeubles situés
-dans plusieurs arrondissements
-1 Lorsque des opérations sont relatives à des immeubles situés dans
-plusieurs arrondissements, chaque Registre foncier perçoit l’émolument
-fixe.
+Facturation pour les opérations des immeubles situés dans
+plusieurs arrondissements
+1 Lorsque des opérations concernent des immeubles situés dans plusieurs
+arrondissements, chaque Registre foncier perçoit l’émolument fixe.
 2 L’émolument proportionnel est perçu en totalité par le Registre foncier de
 l’arrondissement où la valeur des immeubles est la plus élevée.
 3 L’article 68 du règlement du 9 décembre 1986 d’exécution de la loi sur le
 registre foncier est réservé.
 Art. 5
+
 Abrogation
-Le tarif du 9 décembre 1986 des émoluments du registre foncier (RSF
-214.5.16) est abrogé.
+
+L’ordonnance du 29 avril 2002 fixant les émoluments du registre foncier
+(RSF 214.5.16) est abrogée.
 Art. 6
+
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er juin 2002.
+
+Le présent tarif entre en vigueur le 1er janvier 2011.
 
 5
