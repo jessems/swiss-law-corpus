@@ -3,13 +3,12 @@ jurisdiction: "BL"
 number: "930.11"
 title: "Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/13751/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/13752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3322"
 format: "pdf"
 ---
 
-1
 Erlasstitel
 
 Verordnung
@@ -34,7 +33,11 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2010
+1. Januar 2011
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 930.11
 
@@ -45,7 +48,6 @@ Vom 14. Dezember 2004
 GS 35.0393
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Spitalgesetzes vom 24. Juni 1976 1 , beschliesst:
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 A.
 
 Allgem eines
@@ -83,7 +85,7 @@ SR 832.10
 SR 832.20
 Die Verträge und Abkommen liegen - soweit sie in der Gesetzessammlung nicht publiziert sind - bei der Volkswirtschaftsund Sanitätsdirektion zur Einsicht auf.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 2
 
@@ -204,7 +206,7 @@ MTK; Medizinaltarif-Kommission UVG
 BAMV; Bundesamt für Militärversicherung
 BSV; Bundesamt für Sozialversicherung
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 4
 
@@ -303,7 +305,7 @@ Taxpunktwerte für stationäre und ambulante Einzelleistungen
 Die Taxpunktwerte für stationäre und ambulante Einzelleistungen sind in Anhang
 4 festgehalten.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 6
 F.
@@ -335,15 +337,15 @@ Kantonsspitäler Liestal und Bruderholz (KSL und KSB)
 1.1.11 In der Allgemeinen Abteilung des KSL und KSB beträgt die Tagesvollpauschale für:
 a. Personen mit W ohnsitz im Kanton
 aa. als Selbstzahlerinnen oder Selbstzahler sowie als Versicherte
-850 Fr.
+875 Fr.
 der Privatassekuranz
 ab. als Berechtigte der öffentlichen Fürsorge und als Schützlinge
 anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der
 KVG-Versicherten
 b. Personen mit W ohnsitz in anderen Kantonen (inkl. KVG-41 Absatz 3-Fällen), im EG/EFTA-Ausland gemäss § 7 Buchstabe i
-dieser Verordnung sowie Auslandschweizerinnen und Ausland- 1100 Fr.
+dieser Verordnung sowie Auslandschweizerinnen und Ausland- 1150 Fr.
 schweizer
-c. Personen mit W ohnsitz im Ausland (ausserhalb EG/EFTA-Raum) 1140 Fr.
+c. Personen mit W ohnsitz im Ausland (ausserhalb EG/EFTA-Raum) 1190 Fr.
 d. gesunde Säuglinge (nicht bei KVG-Versicherten)
 70 Fr.
 1.1.2
@@ -355,10 +357,10 @@ Rechnung gestellt.
 1.1.3
 
 Bei der Abrechnung von KVG 41 Absatz 3-Fällen gemäss vorstehender
-Ziffer 1.1.1 lit. b ist der Wohnkanton des Patienten gemäss KVG differenzzahlungspflichtig, wobei zusätzlich zur Pauschale die in nachstehender Ziffer 4.2 aufgeführten Leistungen (sofern KVG-Pflichtleistungen)
-gegenüber dem zahlungspflichtigen Kanton in Rechnung gestellt werden.
+Ziffer 1.1.1 lit. b ist der W ohnkanton des Patienten gemäss KVG differenzzahlungspflichtig, wobei zusätzlich zur Pauschale die in nachstehender
+Ziffer 4.2 aufgeführten Leistungen (sofern KVG-Pflichtleistungen) gegenüber dem zahlungspflichtigen Kanton in Rechnung gestellt werden.
 
-1.2.1 2 In den Privatabteilungen des KSL und KSB beträgt die Tagestaxe (Tagesteilpauschale ohne Nebenleistungen):
+1.2.12 In den Privatabteilungen des KSL und KSB beträgt die Tagestaxe (Tagesteilpauschale ohne Nebenleistungen):
 a.
 
 1
@@ -378,22 +380,21 @@ in der 2. Pflegeklasse für:
 1. Personen mit W ohnsitz im Kanton
 2. Personen mit W ohnsitz in anderen Kantonen
 3. Personen mit W ohnsitz im Ausland
+4. gesunde Säuglinge
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
 
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
+86 - 1.1.2011
 
-84 - 1.1.2010
-
-640 Fr.
-770 Fr.
-930 Fr.
+680 Fr.
+780 Fr.
+950 Fr.
+110 Fr.
 
 8
-
 b.
 
 930.11
-4. gesunde Säuglinge
 in der 1. Pflegeklasse für:
 1. Personen mit W ohnsitz im Kanton
 2. Personen mit W ohnsitz in anderen Kantonen
@@ -404,20 +405,13 @@ in der 1. Pflegeklasse für:
 
 2.
 
-110 Fr.
-780 Fr.
-880 Fr.
-1050 Fr.
-120 Fr.
+2.1.3
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
 Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
 Spitalverwaltung festgelegt oder mit den Versicherern vereinbart. W ird ein
 Zimmer in einer Abteilung gewünscht und belegt, in der zusätzlich Leistungen zum Zimmerkomfort erbracht werden, so kann der Komfortzuschlag erhöht werden.
 
-a. Personen mit W ohnsitz im Kanton
-aa. als Selbstzahlerinnen oder Selbstzahler sowie als Versicherte
-der Privatassekuranz
 ab. als Berechtigte der öffentlichen Fürsorge und als Schützlinge
 anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der
 KVG-Versicherten
@@ -426,9 +420,6 @@ dieser Verordnung sowie Auslandschweizerinnen und Auslandschweizer
 c. Personen mit W ohnsitz im Ausland (ausserhalb EG/EFTARaum)
 d. gesunde Säuglinge (nicht bei KVG-Versicherten)
 2.1.2
-
-995 Fr.
-70 Fr.
 
 a.
 
@@ -447,15 +438,15 @@ in der 1. Pflegeklasse für:
 
 2.2.2
 
-3.
+825 Fr.
 
-590 Fr.
-710 Fr.
-880 Fr.
+595 Fr.
+715 Fr.
+890 Fr.
 110 Fr.
-700 Fr.
-815 Fr.
-985 Fr.
+705 Fr.
+820 Fr.
+995 Fr.
 120 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
@@ -463,7 +454,13 @@ Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
 Spitalverwaltung festgelegt oder mit den Versicherern vereinbart. W ird ein
 Zimmer in einer Abteilung gewünscht und belegt, in der zusätzlich Leistungen zum Zimmerkomfort erbracht werden, so kann der Komfortzuschlag erhöht werden.
 
+995 Fr.
+3.
+
 Kantonale Psychiatrische Klinik (KPK)
+
+1020 Fr.
+70 Fr.
 
 3.1.1 2 In der Allgemeinen Abteilung der KPK beträgt die Tagesvollpauschale für:
 a.
@@ -472,23 +469,26 @@ Die Spitalverwaltung darf Selbstzahlertaxen für Personen in bescheidenen wirtsc
 kosmetische Eingriffe gemäss nachstehender Ziffer 4.3) die KVG-Taxe in
 Rechnung gestellt.
 
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
 
 Bei der Abrechnung von KVG 41 Absatz 3-Fällen gemäss vorstehender
-Ziffer 2.1.1 lit. b ist der Wohnkanton des Patienten gemäss KVG differenzzahlungspflichtig, wobei zusätzlich zur Pauschale die in nachstehender Ziffer 4.2 aufgeführten Leistungen (sofern KVG-Pflichtleistungen)
-gegenüber dem zahlungspflichtigen Kanton in Rechnung gestellt werden.
+Ziffer 2.1.1 lit. b ist der Wohnkanton des Patienten gemäss KVG differenzzahlungspflichtig, wobei zusätzlich zur Pauschale die in nachstehender
+Ziffer 4.2 aufgeführten Leistungen (sofern KVG-Pflichtleistungen) gegenüber dem zahlungspflichtigen Kanton in Rechnung gestellt werden.
 
-2.2.1 1 In den Privatabteilungen des KSLa beträgt die Tagestaxe (Tagesteilpauschale ohne Nebenleistungen):
+2.2.11 In den Privatabteilungen des KSLa beträgt die Tagestaxe (Tagesteilpauschale ohne Nebenleistungen):
 
-790 Fr.
+Kantonsspital Laufen (KSLa)
 
-965 Fr.
+a. Personen mit W ohnsitz im Kanton
+aa. als Selbstzahlerinnen oder Selbstzahler sowie als Versicherte
+der Privatassekuranz
 
 930.11
 
-2.1.3
-
-Kantonsspital Laufen (KSLa)
+800 Fr.
+900 Fr.
+1070 Fr.
+120 Fr.
 
 2.1.11 In der Allgemeinen Abteilung des KSLa beträgt die Tagesvollpauschale
 für:
@@ -501,13 +501,13 @@ für:
 2
 
 Personen mit W ohnsitz im Kanton
-1. als Selbstzahler oder Selbstzahlerinnen sowie Versicher- 640 / 495 Fr.
+1. als Selbstzahler oder Selbstzahlerinnen sowie Versicher- 665 / 515 Fr.
 te der Privatassekuranz
 2. als Berechtigte der öffentlichen Fürsorge und als Schützlinge anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der KVG-Versicherten
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 10
 b.
@@ -527,11 +527,11 @@ Tages-/Nachtpatienten und -patientinnen
 
 11
 
-720 / 555 Fr.
+745 / 575 Fr.
 
 b.
 
-740 / 575 Fr.
+765 / 595 Fr.
 200 Fr.
 
 3.1.3.2 Ein W iedereintritt in die Klinik nach einem Unterbruch von 90 Tagen gilt
@@ -561,9 +561,9 @@ in der 2. Pflegeklasse für:
 2. Personen mit W ohnsitz in anderen Kantonen
 3. Personen mit W ohnsitz im Ausland
 
-635 Fr.
-735 Fr.
-810 Fr.
+660 Fr.
+760 Fr.
+840 Fr.
 
 in der 1. Pflegeklasse für:
 1. Personen mit W ohnsitz im Kanton
@@ -584,9 +584,9 @@ Tagen.
 
 4.1
 
-750 Fr.
-795 Fr.
-920 Fr.
+775 Fr.
+825 Fr.
+950 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
 Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
@@ -624,9 +624,9 @@ o. Medikamente, Verband, Verbrauchsmaterial;
 p. Verbandsmaterialien und Arzneien, die beim Austritt mitgegeben werden
 (Tagesportion).
 
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 12
 
@@ -714,7 +714,7 @@ bis 415
 Bei längerem Spitalaufenthalt nach der Operation auf der gleichen Klinik / Abteilung kann ab dem 21. Tag zusätzlich das Arzthonorar gemäss Ziffer 4.5.3
 Buchstabe b verrechnet werden. Operationssaal- und Anästhesietaxen richten
 sich nach den Ziffern 5.2/5.3 nachstehend.
-4.5.2 2 Das geburtshilfliche Arzthonorar für die 2. Pflegeklasse richtet sich nach
+4.5.22 Das geburtshilfliche Arzthonorar für die 2. Pflegeklasse richtet sich nach
 der jeweiligen Geburtskategorie und beträgt:
 Geburtskategorie
 einfache Geburt
@@ -751,7 +751,7 @@ Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
 Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
 Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 14
 
@@ -888,72 +888,127 @@ Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
 Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
 Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 16
 
 930.11
 
+17
+
+930.11
+
+31
+
+- Stufe 7
+pro Tag 160 Fr.
+- Stufe 8
+pro Tag 170 Fr.
+- Stufe 9
+pro Tag 175 Fr.
+- Stufe 10
+pro Tag 180 Fr.
+- Stufe 11
+pro Tag 185 Fr.
+- Stufe 12
+pro Tag 190 Fr.
+- Reservationstaxe 1er-Zimmer
+pro Tag Fr. 115 Fr.
+- Reservationstaxe 2er-Zimmer
+pro Tag Fr. 115 Fr.
+Die Arztkosten und die von Ärztinnen und Ärzten veranlassten Kosten (Medikamente, Analysen, Hilfsmittel, Therapien, etc.) werden - wie in den Altersund Pflegeheimen - als ambulante Leistungen zusätzlich zu den vorstehenden Pauschalen verrechnet. Die Verrechnung erfolgt nach den Tarifen und
+Preisen gemäss jeweils geltender Verträge bzw. gestützt auf diese Spitaltaxund Tarifverordnung.
+
 Anhang 2
 Taxen und Tarife für nicht akutspitalbedürftige Pflegepatientinnen
 und -patienten
 Für nicht akutspitalbedürftige Pflegepatientinnen und -patienten in den Kantonsspitälern Liestal, Bruderholz und Laufen sowie in den Kantonalen Psychiatrischen
-Diensten (Kantonale Psychiatrische Klinik und Kantonales Altersheim Liestal,
-KAL) gelten folgende Tagestaxen:
-11
+Diensten gelten folgende Tagestaxen:1
+12
 
 Ordentliche Pensionspreise der Pflegeabteilung pro Person
-
-2.1 2
-
-2.2 3
-34
-4.
-
+- Kantonseinwohner/-einwohnerin 1er-Zimmer
+pro Tag Fr. 135.00
+- Kantonseinwohner/-einwohnerin 2er-Zimmer
+pro Tag Fr. 125.00
+- Kantonseinwohner/-einwohnerin Mehrbettzimmer
+pro Tag Fr. 115.00
+(> 2)
+- Einwohnerinnen und Einwohner anderer Kantone gemäss separater Vereinbarung
+2.1 3 Pflegetaxen (Pflegestufen gemäss Art. 7a Abs. 3 KLV 4 ):
+- Stufe 1
+pro Tag 13 Fr.
+- Stufe 2
+pro Tag 19 Fr.
+- Stufe 3
+pro Tag 32 Fr.
+- Stufe 4
+pro Tag 45 Fr.
+- Stufe 5
+pro Tag 58 Fr.
+- Stufe 6
+pro Tag 70 Fr.
+- Stufe 7
+pro Tag 83 Fr.
+- Stufe 8
+pro Tag 96 Fr.
+- Stufe 9
+pro Tag 109 Fr.
+- Stufe 10
+pro Tag 122 Fr.
+- Stufe 11
+pro Tag 134 Fr.
+- Stufe 12
+pro Tag 147 Fr.
+2.2 5 Betreuungstaxen (Pflegestufen gemäss Art. 7a Abs. 3 KLV 6 ):
+- Stufe 1
+pro Tag 80 Fr.
+- Stufe 2
+pro Tag 95 Fr.
+- Stufe 3
+pro Tag 110 Fr.
+- Stufe 4
+pro Tag 125 Fr.
+- Stufe 5
+pro Tag 140 Fr.
+- Stufe 6
+pro Tag 150 Fr.
 1
 2
 3
 4
+5
+6
 
-- Kantonseinwohner/-einwohnerin 1er-Zimmer
-pro Tag Fr. 130.00
-- Kantonseinwohner/-einwohnerin 2er-Zimmer
-pro Tag Fr. 120.00
-- Kantonseinwohner/-einwohnerin Mehrbettzimmer
-pro Tag Fr. 110.00
-(> 2)
-- Einwohnerinnen und Einwohner anderer Kantone gemäss separater
-Vereinbarung
-Pflegekosten- und Betreuungskostenzuschlag (BESA-Punkte gemäss
-geltendem Heimvertrag)
-- Stufe 1
-pro Tag 70 Fr.
-- Stufe 2
-pro Tag 130 Fr.
-- Stufe 3
-pro Tag 220 Fr.
-- Stufe 4
-pro Tag 265 Fr.
-...
-- Stufe 4
-pro Tag 257 Fr.
-- Reservationstaxe 1er-Zimmer
-pro Tag Fr. 110 Fr.
-- Reservationstaxe 2er-Zimmer
-pro Tag Fr. 100 Fr.
-Die Arztkosten und die von Ärztinnen und Ärzten veranlassten Kosten
-(Medikamente, Analysen, Hilfsmittel, Therapien, etc.) werden - wie in den
-Alters- und Pflegeheimen - als ambulante Leistungen zusätzlich zu den
-vorstehenden Pauschalen verrechnet. Die Verrechnung erfolgt nach den
-Tarifen und Preisen gemäss jeweils geltender Verträge bzw. gestützt auf
-diese Spitaltax- und Tarifverordnung.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+SR 832.112.31
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+SR 832.112.31
 
-17
+4.
+
+1
+
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+
+86 - 1.1.2011
+
+18
+
+930.11
+
+19
 
 930.11
 
 Anhang 3
 Verrechenbare nichtmedizinische Leistungen
+
+Anhang 4 1
+Taxpunktw erte für stationäre und ambulante Einzelleistungen
+
 Die nachstehend beispielhaft aufgeführten Leistungen werden stets dem Patienten bzw. der Patientin belastet, ausser es liege für Krankentransport und Reisespesen die Garantie eines anderen Kostenträgers vor:
 - Extraleistungen der Küche (Speisen, Getränke etc.)
 - Coiffeur
@@ -966,28 +1021,17 @@ Die nachstehend beispielhaft aufgeführten Leistungen werden stets dem Patienten
 - Kleiderreinigung, Kleideranschaffung
 - Telefon, Radio, Fernsehen (Miete und Taxen)
 - Persönliche Bedürfnisse
+
+Es gelten - unter Vorbehalt der in § 2 genannten Verträge - folgende Taxpunktwerte:2
+
 Die Spitäler sind zudem ermächtigt, das unentschuldigte Nichterscheinen von
 Patientinnen und Patienten zu einer vereinbarten Konsultation diesen in Form
 einer Umtriebspauschale in Rechnung zu stellen.
 
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-Aufgehoben am 9. Dezember 2008 (GS 36.861), mit Wirkung ab 1. Januar 2009.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-
-84 - 1.1.2010
-
-18
-
-930.11
-
-Anhang 4 1
-Taxpunktw erte für stationäre und ambulante Einzelleistungen
-Es gelten - unter Vorbehalt der in § 2 genannten Verträge - folgende Taxpunktwerte:2
 1.3 Leistungen des SLK-Tarifs:
 a. 4.95 Fr. für alle ambulanten grenzsanitarischen Untersuchungen,
 b. 7.30 Fr. für alle stationären Patientinnen und Patienten der 2. Pflegeklasse
-c. 8.30 Fr. für alle stationären Patientinnen und Patienten der 1. Pflegeklasse
+c. 8.50 Fr. für alle stationären Patientinnen und Patienten der 1. Pflegeklasse
 2 . TARMED-Leistungen:
 1.00 Fr. für alle ambulanten Patientinnen und -Patienten,
 3.4 Laborleistungen:
@@ -1015,7 +1059,14 @@ a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
 3
 4
 
-19
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
+Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
+Fassung vom 14. Dezember 2010 (GS 37.334), in Kraft seit 1. Januar 2011.
+Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
+
+86 - 1.1.2011
+
+20
 
 930.11
 
@@ -1029,10 +1080,3 @@ b. 1.00 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegekl
 11. Zahnärztliche Leistungen:
 a. 3.10 Fr. für alle ambulanten Patientinnen und Patienten,
 b. 4.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
-
-Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-Fassung vom 1. Dezember 2009 (GS 36.1270), in Kraft seit 1. Januar 2010.
-
-84 - 1.1.2010
