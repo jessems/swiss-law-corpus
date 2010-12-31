@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "728.1"
 title: "Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/107626/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/107630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20358"
 format: "pdf"
 ---
@@ -156,9 +156,9 @@ cas échéant, lui être annexé.
 3 Les documents de base seront déposés publiquement dans les bureaux de l'administration de chaque
 
 commune concernée pendant trente jours. Le dépôt doit être publié dans la Feuille officielle cantonale et
-dans la Feuille officielle d'avis ou, à défaut, selon les usages locaux, avec mention de la possibilité
-d'émettre, durant le délai de dépôt, des objections et des propositions. Les propriétaires fonciers ayant un
-domicile connu doivent être informés par écrit.
+dans la Feuille officielle d'avis [Teneur du 26. 1. 2010] , avec mention de la possibilité d'émettre, durant le
+délai de dépôt, des objections et des propositions. Les propriétaires fonciers ayant un domicile connu
+doivent être informés par écrit.
 4 Le dépôt public doit être approuvé par le service compétent de la Direction des travaux publics, des
 
 transports et de l'énergie [Teneur du 29. 10. 1997] . Au demeurant, l'article 58 de la loi sur les constructions
@@ -1009,3 +1009,5 @@ ROB 08–132 (II.); D concernant la procédure d'octroi du permis de construire 
 29.10.2008 O
 ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+26.1.2010 D
+ROB 10–84 (II.); D sur les droits politiques (DDP); en vigueur dès le 1. 1. 2011

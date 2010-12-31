@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "728.1"
 title: "Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/107626/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/107630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20358"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Ablösung oder Verlegung von Dienstbarkeiten
 (Baulandumlegungsdekret / BUD)
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 143 Absatz 1 Buchstabe d des Baugesetzes [BSG 721.0] vom 9. Juni 1985 (BauG) und
-Artikel 20 des Artikel 19 bis 21 des Strassengesetzes vom 4. Juni 2008 (SG [BSG 732.11]), [Ingress
-Fassung vom 4. 6. 2008]
+Artikel 19 bis 21 des Strassengesetzes vom 4. Juni 2008 (SG [BSG 732.11]), [Ingress Fassung vom 4. 6.
+2008]
 
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -152,8 +152,8 @@ voraussichtlichen Kosten und die ungefähre Belastung der Beteiligten anzugeben.
 gegebenenfalls der Statutenentwurf beigefügt werden.
 3 Die Grundlagen werden während dreissig Tagen auf der Gemeindeverwaltung jeder berührten
 
-Gemeinde öffentlich aufgelegt. Die Auflage ist im kantonalen Amtsblatt und im Amtsanzeiger oder, wo kein
-solcher besteht, auf ortsübliche Weise bekanntzumachen mit dem Hinweis, dass während der Auflagefrist
+Gemeinde öffentlich aufgelegt. Die Auflage ist im kantonalen Amtsblatt und im amtlichen Anzeiger
+[Fassung vom 26. 1. 2010] bekanntzumachen mit dem Hinweis, dass während der Auflagefrist
 Einwendungen erhoben und Anregungen unterbreitet werden können. Die Grundeigentümer mit bekannter
 Adresse sind schriftlich zu benachrichtigen.
 4 Die Auflage bedarf der Zustimmung der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion
@@ -987,3 +987,5 @@ BAG 08–46, in Kraft am 1. 1. 2009
 BAG 08–123, in Kraft am 1. 1. 2009
 4.6.2008 D
 über das Baubewilligungsverfahren, BAG 08–132 (II.), in Kraft am 1. 1. 2009
+26.1.2010 D
+über die politischen Rechte, BAG 10–84 (II.), in Kraft am 1. 1. 2011
