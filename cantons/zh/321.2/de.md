@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/124276/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "pdf"
 ---
@@ -20,10 +20,7 @@ Ordnungsbussenverfahren
 § 1. Folgende Übertretungen des kantonalen Rechts können mit
 Ordnungsbussen bestraft werden:
 
-1. Zivilprozessordnung vom 13. Juni 19763:
-Missachten von allgemeinen Verboten gemäss § 225
-
-Fr. 50
+1.20
 
 2. Straf- und Justizvollzugsgesetz vom 19. Juni 20064:
 a.16 Ruhestörung (§ 7)
@@ -35,18 +32,29 @@ Fr. 80
 3.14
 
 4.18 Hundegesetz vom 14. April 20085:
-a. Haltung des Hundes ausserhalb Sichtweite auf kurze
+a.
+
+b.
+
+c.
+
+d.
+
+Haltung des Hundes ausserhalb Sichtweite auf kurze
 Distanz in Wäldern und an Waldrändern sowie bei
 Dunkelheit im Freien (§ 9 Abs. 2)
-b. Mitführen oder Freilassen von Hunden in Friedhöfen,
-in Badeanstalten, auf Pausenplätzen von Schulhausanlagen, auf Spiel- oder Sportfeldern und an Orten,
-die von zuständigen Behörden entsprechend signalisiert wurden (§ 10)
-c. Unterlassen des Anleinens in öffentlich zugänglichen
-Gebäuden, an verkehrsreichen Strassen, in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen sowie an Orten, die von zuständigen Behörden
-entsprechend signalisiert wurden (§ 11 Abs. 1)
-d. Unterlassen des Anleinens von läufigen Hunden im
+Mitführen oder Freilassen von Hunden in Friedhöfen, in Badeanstalten, auf Pausenplätzen von Schulhausanlagen, auf Spiel- oder Sportfeldern und an
+Orten, die von zuständigen Behörden entsprechend
+signalisiert wurden (§ 10)
+Unterlassen des Anleinens in öffentlich zugänglichen Gebäuden, an verkehrsreichen Strassen, in
+öffentlichen Verkehrsmitteln, an Bahnhöfen und an
+Haltestellen sowie an Orten, die von zuständigen
+Behörden entsprechend signalisiert wurden (§ 11
+Abs. 1)
+Unterlassen des Anleinens von läufigen Hunden im
 öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a)
-1. 4. 10 - 68
+
+1. 1. 11 - 71
 
 Fr. 60
 
@@ -57,24 +65,30 @@ Fr. 60
 1
 
 321.2
+e.
+
+f.
+g.
 
 Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
 
-e. Verschmutzung von Kulturland und Freizeitflächen
+Verschmutzung von Kulturland und Freizeitflächen
 durch Kot sowie unkorrektes Beseitigen von Kot in
-Siedlungs- und Landwirtschaftsgebieten, auf Strassen
-und Wegen (§ 13)
-f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14)
-g. Missachten der Meldepflichten gegenüber den Gemeinden (§ 21)
+Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13)
+Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14)
+Missachten der Meldepflichten gegenüber den Gemeinden (§ 21)
 
 Fr. 60
 Fr. 60
 Fr. 100
 
 4a.17 Hundeverordnung vom 25. November 20096:
-a. Nichtvorweisen der verlangten Bestätigungen (§ 13
+a.
+b.
+
+Nichtvorweisen der verlangten Bestätigungen (§ 13
 Abs. 4)
-b. Missachten der Ausweispflicht beim Führen des Hundes im öffentlich zugänglichen Raum (§ 27 Abs. 2)
+Missachten der Ausweispflicht beim Führen des Hundes im öffentlich zugänglichen Raum (§ 27 Abs. 2)
 
 Fr. 30
 Fr. 30
@@ -86,8 +100,11 @@ zwischen 19.00 und 07.00 Uhr (§ 4 a Abs. 1)
 Fr. 50
 
 6. Fischereigesetz vom 5. Dezember 19768:
-a. Nichtmitführen der Fischereiberechtigung (§ 5)
-b. Nichtüberwachen der Angelgeräte (§ 24)
+a.
+b.
+
+Nichtmitführen der Fischereiberechtigung (§ 5)
+Nichtüberwachen der Angelgeräte (§ 24)
 
 Fr. 20
 Fr. 20
@@ -124,10 +141,13 @@ Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
 321.2
 
 8.13 Gastgewerbeverordnung vom 16. Juli 199710:
-a. Nichtbefolgen der Schliessungsvorschriften durch den
-Wirt (§ 8 Abs. 1)
-b. Nichtbefolgen der Schliessungsvorschriften durch den
-Gast (§ 8 Abs. 2)
+a.
+b.
+
+Nichtbefolgen der Schliessungsvorschriften durch
+den Wirt (§ 8 Abs. 1)
+Nichtbefolgen der Schliessungsvorschriften durch
+den Gast (§ 8 Abs. 2)
 
 Fr. 80
 Fr. 20
@@ -156,11 +176,11 @@ legitimieren.
 
 OS 52, 245.
 LS 131.1.
-3 LS 271.
+3 Obsolet.
 4 LS 331.
 2
 
-1. 4. 10 - 68
+1. 1. 11 - 71
 
 3
 
@@ -194,6 +214,8 @@ In Kraft seit 1. Januar 2010.
 In Kraft seit 1. Januar 2010.
 19 Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 21; ABl 2010, 1). In
 Kraft seit 1. Mai 2010.
+20 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 778; ABl 2010, 2429).
+In Kraft seit 1. Januar 2011.
 6
 
 4
