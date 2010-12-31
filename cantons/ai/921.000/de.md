@@ -3,25 +3,27 @@ jurisdiction: "AI"
 number: "921.000"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2005-04-24"
-source: "https://www.lexfind.ch/tolv/187867/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1423"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
-1091
+921.000
 
 Einführungsgesetz
 zum Bundesgesetz über den Wald (EG WaG)
 vom 26. April 19981
+
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 gestützt auf Art. 50 des Bundesgesetzes über den Wald vom 4. Oktober 1991
 (Waldgesetz, WaG) sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom
 24. Wintermonat 1872,2
 beschliesst:
+
 I. Allgemeine Bestimmungen
 
 Art. 1
@@ -40,27 +42,29 @@ Zuständigkeiten
 
 Art. 3
 Damit eine Bestockung als Wald gilt, müssen folgende Mindestkriterien erfüllt sein:
-a. eine Flächenausdehnung mit Einschluss eines zweckmässigen Waldsaumes
+a) eine Flächenausdehnung mit Einschluss eines zweckmässigen Waldsaumes
 von
-– 800 m2 innerhalb der Bauzone;
-– 500 m2 ausserhalb der Bauzone;
-b.
+2
+– 800 m innerhalb der Bauzone;
+2
+– 500 m ausserhalb der Bauzone;
+b)
 
 eine Mindestbreite mit Einschluss eines zweckmässigen Waldsaumes von
 12 m;
 
-c.
+c)
 
 das Alter der Bestockung für einwachsende Flächen von 20 Jahren.
 
-1 Mit Revisionen vom 30. April 2000 und 24. April 2005.
+1 Mit Revisionen vom 30. April 2000, 24. April 2005, 26. April 2009 und 25. April 2010.
 2 Titel und Ingress abgeändert durch LdsgB vom 24. April 2005.
 
 Begriff des Waldes
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-1091
+921.000
 
 2
 
@@ -80,7 +84,7 @@ Zuständigkeit
 1
 
 Der kantonale Entscheid über Ausnahmen vom Rodungsverbot ist Sache des
-Land- und Forstwirtschaftsdepartementes (nachstehend Departement genannt).
+Land- und Forstwirtschaftsdepartementes (nachfolgend Departement genannt).
 2
 
 Rodungsgesuche sind schriftlich und begründet beim Oberforstamt einzureichen.
@@ -92,19 +96,23 @@ Art. 6
 
 Ersatzabgabe
 
-Ersatzabgaben im Zusammenhang mit Rodungen werden dem kantonalen Fonds für
-Walderhaltung zugewiesen.
-Art. 7
+Ersatzabgaben im Zusammenhang mit Rodungen werden dem kantonalen Fonds
+für Walderhaltung zugewiesen.
 
 Ausgleich von
 erheblichen Vorteilen
 
 1
 
-Für die durch Rodungsbewilligungen entstehenden erheblichen Vorteile ist ein Ausgleichsbeitrag zu entrichten, der je zur Hälfte dem kantonalen Fonds für Walderhaltung und dem Standortsbezirk zuzuweisen ist. Er entspricht der Hälfte des Mehrwerts.
+Art. 7
+Für die durch Rodungsbewilligungen entstehenden erheblichen Vorteile ist ein
+Ausgleichsbeitrag zu entrichten, der je zur Hälfte dem kantonalen Fonds für Walderhaltung und dem Standortsbezirk zuzuweisen ist. Er entspricht der Hälfte des
+Mehrwerts.
 2
 
-Das Departement setzt den Ausgleichsbeitrag nach Anhören des Standortsbezirkes in der Rodungsbewilligung oder durch eine selbständige Verfügung fest und regelt die Fälligkeiten und Zahlungsfristen.
+Das Departement setzt den Ausgleichsbeitrag nach Anhören des Standortsbezirkes
+in der Rodungsbewilligung oder durch eine selbständige Verfügung fest und regelt
+die Fälligkeiten und Zahlungsfristen.
 3
 
 Für Vorhaben von besonderem öffentlichen Interesse kann ausnahmsweise auf die
@@ -123,15 +131,15 @@ Baugesetzgebung.
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
-1091
+921.000
 
 2. Wald und Raumplanung
 Art. 9
-Für die Erteilung der Baubewilligung für forstliche Bauten und Anlagen, bei der keine
-Rodungsbewilligung notwendig ist, ist die Zustimmung des Departementes im Rahmen des Baubewilligungsverfahrens erforderlich.
+Für die Erteilung der Baubewilligung für forstliche Bauten und Anlagen, bei der keine Rodungsbewilligung notwendig ist, ist die Zustimmung des Departementes im
+Rahmen des Baubewilligungsverfahrens erforderlich.
 
 Forstliche Bauten und Anlagen
 
@@ -139,55 +147,55 @@ Forstliche Bauten und Anlagen
 Art. 10
 1
 
-Sowohl kurz- als auch langfristige Vorrichtungen, die die Zugänglichkeit des Waldes
-einschränken, sind verboten. Ausgenommen sind Vorrichtungen, die im Interesse
-der Walderhaltung erstellt werden.
+Sowohl kurz- als auch langfristige Vorrichtungen, die die Zugänglichkeit des Waldes einschränken, sind verboten. Ausgenommen sind Vorrichtungen, die im Interesse der Walderhaltung erstellt werden.
 
 Zugänglichkeit
 
 2
 
 Veranstaltungen im Wald, die insbesondere durch ihre Art und Grösse sowie den
-Zeitpunkt ihrer Durchführung den Lebensraum Wald wesentlich beeinträchtigen, bedürfen einer Bewilligung.
+Zeitpunkt ihrer Durchführung den Lebensraum Wald wesentlich beeinträchtigen,
+bedürfen einer Bewilligung.
 Art. 11
-1
-
-Das Departement bezeichnet im Einvernehmen mit den Waldeigentümern, nach
+Das Departement bezeichnet im Einvernehmen mit den Waldeigentümern*, nach
 Anhören des zuständigen Bezirksrates, der Eigentümer der Strassen und des Bodens jene Verkehrswege, die als Waldstrassen gelten. Dabei sind namentlich der
 tatsächliche Gebrauch, die Eignung der Strasse sowie die Herkunft der ausgerichteten Förderungsbeiträge zu berücksichtigen.
+1
 
 Verkehr
 
 2
 
-Das Jusitz-, Polizei- und Militärdepartement kann, im Einvernehmen mit dem Departement und dem zuständigen Bezirksrat sowie nach Anhören der Eigentümer der
+Das Justiz-, Polizei- und Militärdepartement kann, im Einvernehmen mit dem Departement und dem zuständigen Bezirksrat sowie nach Anhören der Eigentümer der
 Strassen und des Bodens, die Benützung von Waldstrassen zu folgenden Zwecken
 gestatten, sofern die Strassenträgerschaft die Fahrbewilligungspraxis geregelt hat:
-a. Land- und Alpwirtschaft;
-b. Unterhalt von Werken des öffentlichen Interesses;
-c. Wildhege.
+a) Land- und Alpwirtschaft;
+b) Unterhalt von Werken des öffentlichen Interesses;
+c) Wildhege.
 3
 
 Das Reiten, das Fahren und der Viehtrieb sind nur auf bewilligten und befestigten
-oder besonders signalisierten Wegen gestattet; vorbehalten bleiben Fahrten zur Bewirtschaftung des Waldes sowie bestehende Senntumrechte.
+oder besonders signalisierten Wegen gestattet; vorbehalten bleiben Fahrten zur
+Bewirtschaftung des Waldes sowie bestehende Senntumrechte.
 4. Schutz vor anderen Beeinträchtigungen
 Art. 12
 Nachteilige Nutzungen, insbesondere Weidgang, Trattrechte, Streuenutzung, Niederhaltung oder andere schädliche Einwirkungen, sind dann unzulässig, wenn sie
-die Funktionen oder die Bewirtschaftung des Waldes gefährden oder beeinträchtigen.
+
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Nachteilige Nutzungen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-1091
+921.000
 
 4
 
+die Funktionen oder die Bewirtschaftung des Waldes gefährden oder beeinträchtigen.
 Art. 131
 Waldabstand
 
-Der Mindestabstand von Bauten und Anlagen zum Waldrand beträgt 20 m. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel 61 Absatz 2 des Baugesetzes
-vom 28. April 1985.
+Der Mindestabstand von Bauten und Anlagen zum Waldrand beträgt 20 m. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel 61 Absatz 2 des Baugesetzes vom 28. April 1985.
 III. Schutz vor Naturereignissen
 
 Art. 14
@@ -214,32 +222,32 @@ Pflanzungen notwendig und sinnvoll sind, müssen sie mit standortgerechten Baumu
 2
 
 Wer durch Vernachlässigung des Waldes dessen Schutzfunktion beeinträchtigt
-oder Gefahren für benachbarte Wälder schafft, kann durch den Forstdienst verpflichtet werden, die angemessenen Massnahmen zu treffen. Die Ersatzvornahme bleibt
-vorbehalten.
+oder Gefahren für benachbarte Wälder schafft, kann durch den Forstdienst verpflichtet werden, die angemessenen Massnahmen zu treffen. Die Ersatzvornahme
+bleibt vorbehalten.
 Art. 163
 Kantonale Waldplanung
 
 1
 
-Die kantonale Waldplanung legt die langfristigen Ziele der Waldentwicklung fest und
-äussert sich über allgemeine Ziele und Massnahmen der Waldbewirtschaftung.
+Die kantonale Waldplanung legt die langfristigen Ziele der Waldentwicklung fest
+und äussert sich über allgemeine Ziele und Massnahmen der Waldbewirtschaftung.
 2
 
 Sie wird unter Mitwirkung der Waldeigentümer, der Bezirke sowie der interessierten
 Amtsstellen und Verbände erarbeitet und vor ihrem Erlass öffentlich bekannt gemacht.
-3
-
-Sie wird durch die Standeskommission genehmigt und ist für die Behörden verbindlich.
 
 1 Abgeändert durch LdsgB vom 24. April 2005.
 2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
 3 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
-1091
+921.000
 
+3
+
+Sie wird durch die Standeskommission genehmigt und ist für die Behörden verbindlich.
 4
 
 Sie ist periodisch zu überprüfen.
@@ -261,8 +269,8 @@ Er ist für die Waldeigentümer verbindlich.
 
 4
 
-Er wird unter Mitwirkung der Waldeigentümer durch das Oberforstamt erarbeitet und
-muss durch das Departement genehmigt werden.
+Er wird unter Mitwirkung der Waldeigentümer durch das Oberforstamt erarbeitet
+und muss durch das Departement genehmigt werden.
 Art. 18
 1
 
@@ -301,9 +309,7 @@ Behebung von Waldschäden.
 2
 
 Der Wildbestand ist den örtlichen Gegebenheiten entsprechend so zu regulieren,
-dass die nachhaltige Erfüllung der Waldfunktionen gewährleistet bleibt. Insbesondere
-muss die Verjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen
-sichergestellt sein.
+dass die nachhaltige Erfüllung der Waldfunktionen gewährleistet bleibt. Insbesondere muss die Verjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen sichergestellt sein.
 
 1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 24. April 2005.
 2 Abgeändert durch LdsgB vom 24. April 2005.
@@ -311,9 +317,9 @@ sichergestellt sein.
 Massnahmen
 des Kantons
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-1091
+921.000
 
 6
 
@@ -330,8 +336,7 @@ Beratung
 
 1
 
-Der Kanton fördert und beaufsichtigt die Aus- und Weiterbildung des Forstpersonals
-und anderer Personen, die Waldarbeit verrichten.
+Der Kanton fördert und beaufsichtigt die Aus- und Weiterbildung des Forstpersonals und anderer Personen, die Waldarbeit verrichten.
 2
 
 Er kann sich an vom Bund anerkannten Försterschulen beteiligen.
@@ -352,11 +357,11 @@ und für die Ausbildung.
 2
 
 Der Kanton kann seine finanziellen Leistungen davon abhängig machen, dass
-a. sich die Empfänger angemessen an den Kosten beteiligen;
-b. Dritte, insbesondere Nutzniesser und Schadenverursacher, zur Mitfinanzierung
+a) sich die Empfänger angemessen an den Kosten beteiligen;
+b) Dritte, insbesondere Nutzniesser und Schadenverursacher, zur Mitfinanzierung
 herangezogen werden;
-c. die Massnahmen wirtschaftlich und fachkundig durchgeführt werden;
-d. eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird.
+c) die Massnahmen wirtschaftlich und fachkundig durchgeführt werden;
+d) eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird.
 3
 
 Die Kantonsbeiträge werden unter Berücksichtigung der zu erwartenden Bundesbeiträge, der wirtschaftlichen Leistungsfähigkeit der Gesuchsteller, der Bedeutung
@@ -372,30 +377,26 @@ Beiträge
 Der Kanton leistet im Rahmen der bewilligten Budgetkredite Beiträge von 5 - 40
 Prozent an die vom Bund unterstützten Massnahmen.
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
+1 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005. Abs. 3 aufgehoben durch LdsgB vom 25. April
+2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
-1091
+921.000
 
 2
 
 An diese Beiträge kann in Härtefällen oder beim Vorliegen besonders schwieriger
 Verhältnisse ein Zusatzbeitrag von bis zu zehn Prozent gewährt werden.
-3
-
-Die Zusprechung eines Beitrages für Finanzhilfen wird davon abhängig gemacht,
-dass der Bezirk der gelegenen Sache die Hälfte desselben zu seinen Lasten übernimmt.
 3. Fonds für Walderhaltung
 Art. 25
 Der Kanton führt einen Fonds für Walderhaltung. Er ist bestimmt für Massnahmen,
-für die keine oder nur eine ungenügende Subventionierung möglich ist, insbesondere
-für:
-a. Neubegründung von Wald;
-b. Ertragsausfall bei Nutzungsbeschränkungen;
-c. Ablösung von nachteiligen Nutzungen;
-d. Massnahmen zugunsten des Natur- und Landschaftschutzes im Wald und am
+für die keine oder nur eine ungenügende Subventionierung möglich ist, insbesondere für:
+a) Neubegründung von Wald;
+b) Ertragsausfall bei Nutzungsbeschränkungen;
+c) Ablösung von nachteiligen Nutzungen;
+d) Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald und am
 Waldrand.
 
 Zweckbestimmung
@@ -416,18 +417,16 @@ Wer Vorschriften dieses Gesetzes und der darauf abgestützten Verordnung verletz
 2
 
 Wird die Widerhandlung von einer juristischen Person, einer Kollektiv- bzw. Kommanditgesellschaft oder von einer öffentlich-rechtlichen Körperschaft begangen, so
-sind die Strafbestimmungen auf die Mitglieder der Organe, der Gesellschaft oder der
-öffentlich-rechtlichen Körperschaft, die für sie gehandelt haben oder hätten handeln
-sollen, anwendbar. Dabei haften jedoch die juristische Person, die Kollektiv- bzw.
-Kommanditgesellschaft oder die öffentlich-rechtliche Körperschaft für die ausgefällten Bussen und die Kosten solidarisch.
+sind die Strafbestimmungen auf die Mitglieder der Organe, der Gesellschaft oder
+der öffentlich-rechtlichen Körperschaft, die für sie gehandelt haben oder hätten handeln sollen, anwendbar. Dabei haften jedoch die juristische Person, die Kollektivbzw. Kommanditgesellschaft oder die öffentlich-rechtliche Körperschaft für die ausgefällten Bussen und die Kosten solidarisch.
 
 1 Abschnittstitel abgeändert durch LdsgB vom 24. April 2005.
 
 Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-1091
+921.000
 
 8
 
@@ -446,12 +445,12 @@ durch das Departement beurteilt.
 3
 
 Vergehen sind der Staatsanwaltschaft, Übertretungen dem Oberforstamt zu verzeigen.
-Art. 29
+Art. 292
 
 Verfahren
 
-Das Verfahren richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
-VII. Vollzug2
+Das Verfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
+VII. Vollzug
 
 Art. 303
 Art. 314
@@ -479,31 +478,28 @@ Gebühren
 1
 
 Es werden folgende Gebühren erhoben:
-a. Schlaganzeichnung Fr. 1.— bis Fr. 10.— pro Festmeter;
-b. Holzeinmessung Fr. 1.— bis Fr. 10.— pro Kubikmeter;
-c. Rodungsbewilligung Fr. 1.— bis Fr. 100.— pro Quadratmeter;
-d. Erstellung forstlicher Betriebspläne Fr. 500.— bis Fr. 5000.— pro Plan;
-e. Aufsicht über forstliche Projekte 2 bis 20 ‰ der Gesamtkosten;
+a) Schlaganzeichnung Fr. 1.— bis Fr. 10.— pro Festmeter;
+b) Holzeinmessung Fr. 1.— bis Fr. 10.— pro Kubikmeter;
+c) Rodungsbewilligung Fr. 1.— bis Fr. 100.— pro Quadratmeter;
+d) Erstellung forstlicher Betriebspläne Fr. 500.— bis Fr. 5000.— pro Plan;
+e) Aufsicht über forstliche Projekte 2 bis 20 ‰ der Gesamtkosten;
+f) Verfügungen bis Fr. 1000.—.
+
 1 Abgeändert (Abs. 1 und 3) durch LdsgB vom 24. April 2005.
-2 Abschnittstitel abgeändert, bisherige Untertitel Ziff. 1. und 2. des Abschnittes aufgehoben durch
-LdsgB vom 24. April 2005.
+2 Abgeändert durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
 3 Aufgehoben durch VerwVG vom 30. April 2000.
 4 Abgeändert durch LdsgB vom 24. April 2005.
 5 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
-f.
-
-1091
-
-Verfügungen bis Fr. 1000.—.
+921.000
 
 2
 
 Die nähere Ausgestaltung der Gebühren erfolgt durch den Grossen Rat.
-VIII. Schlussbestimmungen
+VIII. Schlussbestimmung
 
 Art. 341
 Art. 35
