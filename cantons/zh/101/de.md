@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/101-063.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/101-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -603,11 +603,11 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>3</sup> Unter der Leitung der obersten kantonalen Gerichte verwalten die Gerichte sich selbst. Das Gesetz sieht hierzu gemeinsame Organe der obersten kantonalen Gerichte vor.
 
-###### Art. 74 Grundsätze der Gerichtsorganisation
+###### Art. 74[^4] Grundsätze der Gerichtsorganisation
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
-<sup>2</sup> Die obersten kantonalen Gerichte sind das Kassationsgericht, das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
+<sup>2</sup> Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
 
 ###### Art. 75 Wahl
 
@@ -615,13 +615,13 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>2</sup> Die Mitglieder der übrigen Gerichte werden vom Volk, die Ersatzmitglieder von der übergeordneten Gerichtsinstanz gewählt.
 
-###### Art. 76 Zivil- und Strafrechtspflege
+###### Art. 76[^4] Zivil- und Strafrechtspflege
 
-<sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor.
+<sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.
 
 <sup>2</sup> Die zweite Instanz prüft umfassend, ob die Vorinstanz das Recht richtig angewandt hat. Sie muss bezüglich der Feststellung des Sachverhaltes mindestens offensichtliche Fehler richtig stellen können.
 
-<sup>3</sup> Ist der Weiterzug an ein eidgenössisches Gericht nicht möglich, so kann das Gesetz eine dritte Instanz vorsehen. Diese überprüft die Entscheide auf Willkür und schwere Verfahrensmängel.
+<sup>3</sup> ...
 
 ###### Art. 77 Verwaltungsrechtspflege
 
@@ -1160,9 +1160,10 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^4].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^5].
 
 [^1]: OS 60, 185.
 [^2]: Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005 (BBl 2006, 341; OS 61, 11).
 [^3]: SR 101.
-[^4]: LS 131.1.
+[^4]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
+[^5]: LS 131.1.
