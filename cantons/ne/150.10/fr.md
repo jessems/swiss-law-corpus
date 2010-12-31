@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.10"
 title: "Loi sur la responsabilité des collectivités publiques et de leurs agents"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/53769/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10111"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ des collectivités publiques et de leurs agents
 (loi sur la responsabilité) (LResp)
 
 Etat au
-31 mai 2005
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1989,
@@ -30,7 +31,7 @@ CHAPITRE PREMIER
 Généralités
 Objet
 
-Article premier
+Article premier1)
 
 1
 
@@ -42,12 +43,14 @@ b) la responsabilité des agents envers la collectivité publique pour les
 dommages qu'ils lui causent dans l'exercice de leurs fonctions.
 2
 
-Par "collectivité publique", on entend l'Etat, les communes, les autres
-collectivité de droit public cantonal, communal ou intercommunal.
+Par "collectivité publique", on entend l'Etat, le Grand Conseil, le Conseil
+d'Etat, les autorités judiciaires ainsi que les communes et les autres
+collectivités de droit public cantonal, communal ou intercommunal.
 3
 
-Par "agent", on entend toute personne chargée de l'accomplissement
-d'une tâche de droit public.
+Par "agent", on entend tout membre des collectivités publiques au sens de
+l'alinéa précédent ainsi que toute autre personne chargée de
+l'accomplissement d'une tâche de droit public.
 Débats
 parlementaires
 
@@ -66,6 +69,9 @@ Art. 4 Le droit fédéral est réservé, ainsi que les dispositions spéciales d
 droit cantonal en la matière.
 
 RLN XV 232
+1)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 
 1
 
@@ -76,8 +82,8 @@ Section 1: Responsabilité pour acte illicite
 Principe
 
 Art. 5 1La collectivité publique répond du dommage causé sans droit à un
-tiers par ses agents dans l'exercice de leurs fonctions, sans égard à la faute
-de ces derniers.
+tiers par ses agents dans l'exercice de leurs fonctions, sans égard à la
+faute de ces derniers.
 2
 
 Elle ne répond pas des dommages résultant de décisions ou de jugements
@@ -127,17 +133,18 @@ dès le jour où le fait dommageable s'est produit.
 Demande
 d'indemnisation
 
-Art. 111) 1Les prétentions de tiers contre la collectivité publique doivent
+Art. 112) 1Les prétentions de tiers contre la collectivité publique doivent
 être adressées par écrit:
-a) au Département de la justice, de la sécurité et des finances, s'il s'agit de
-dommages résultant de l'activité d'agents de l'Etat;
-1)
+
+2)
 
 2
 
 Teneur selon A du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 
 150.10
+a) au Département de la justice, de la sécurité et des finances, s'il s'agit de
+dommages résultant de l'activité d'agents de l'Etat;
 b) à l'organe exécutif des autres collectivités publiques, s'il s'agit de
 dommages résultant de l'activité d'agents rattachés à l'une d'elles.
 2
@@ -176,7 +183,9 @@ Responsabilité de l'agent envers la collectivité publique
 Responsabilité de
 l'agent
 
-Art. 15 1L'agent répond du dommage qu'il cause à la collectivité publique
+1
+
+Art. 15 L'agent répond du dommage qu'il cause à la collectivité publique
 dans l'exercice de ses fonctions, en raison d'une faute intentionnelle ou
 d'une négligence grave.
 2
@@ -185,13 +194,18 @@ Lorsque plusieurs agents ont causé ensemble le dommage, ils sont tenus
 de le réparer proportionnellement à leur fautes.
 Action
 
-Art. 16 1L'action est exercée par l'organe exécutif de la collectivité
+1
+
+Art. 16 L'action est exercée par l'organe exécutif de la collectivité
 publique concernée.
 2
 
 Elle se prescrit et ses modalités sont réglées selon les dispositions du droit
 des obligations en matière d'actes illicites.
 
+3
+
+150.10
 CHAPITRE 5
 Responsabilité primaire de l'agent en vertu du droit fédéral
 Action du lésé
@@ -203,10 +217,6 @@ Art. 17 Lorsque l'agent assume en vertu du droit fédéral une
 responsabilité primaire pour les dommages causés à un tiers, le lésé peut
 agir contre la collectivité publique.
 
-3
-
-150.10
-
 Action récursoire
 de la collectivité
 publique
@@ -217,10 +227,10 @@ responsable est régie par les articles 12 à 14.
 Action récursoire
 de l'agent
 
-Art. 19 Lorsque l'agent qui assume une responsabilité primaire en vertu du
-droit fédéral à réparé le dommage causé à un tiers, il dispose d'une action
-récursoire contre la collectivité publique même après la résiliation des
-rapports de service, à moins que le dommage ne résulte d'une faute
+Art. 19 Lorsque l'agent qui assume une responsabilité primaire en vertu
+du droit fédéral à réparé le dommage causé à un tiers, il dispose d'une
+action récursoire contre la collectivité publique même après la résiliation
+des rapports de service, à moins que le dommage ne résulte d'une faute
 intentionnelle ou d'une négligence grave.
 
 Péremption
@@ -235,14 +245,17 @@ CHAPITRE 6
 Compétence et procédure
 Compétence
 
-Art. 21 1Les actions fondées sur la présente loi sont de la compétence du
-Tribunal administratif.
+3)
+
+1
+
+Art. 21
+Les actions fondées sur la présente loi sont de la compétence
+du Tribunal cantonal.
 2
 
-Toutefois, les prétentions de tiers contre l'Etat fondées sur un
-comportement du Conseil d'Etat ou du Tribunal cantonal ou de leurs
-membres, ainsi que les prétentions de l'Etat contre ces autorités, sont de la
-compétence du Tribunal fédéral par la voie du procès direct.
+Abrogé
+
 Information et
 intervention de
 l'agent
@@ -260,8 +273,8 @@ collectivité
 publique
 
 Art. 23 1La collectivité publique contre laquelle peut être envisagée une
-action récursoire d'un agent personnellement mis en cause en vertu du droit
-fédéral par un tiers lésé est avisée aussitôt que le tiers a émis une
+action récursoire d'un agent personnellement mis en cause en vertu du
+droit fédéral par un tiers lésé est avisée aussitôt que le tiers a émis une
 prétention contre lui.
 2
 
@@ -272,6 +285,15 @@ diligence
 
 Art. 24 La collectivité publique et l'agent mis en cause sont responsables
 des conséquences dommageables de toute information tardive.
+3)
+
+4
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+
+150.10
 
 Frais
 
@@ -279,10 +301,6 @@ Art. 25 Lorsqu'un agent est personnellement mis en cause en vertu du
 droit fédéral par un tiers lésé, les frais entraînés par sa défense sont à la
 charge de la collectivité publique dont il relève, à moins qu'il ne réponde
 d'une faute intentionnelle ou d'une négligence grave.
-
-4
-
-150.10
 
 CHAPITRE 7
 Dispositions finales
@@ -295,50 +313,37 @@ cantonale du 22
 mars 1983
 
 Art. 26 La loi sur l'organisation du Conseil d'Etat et de l'administration
-cantonale, du 22 mars 19832), est modifiée comme il suit:
-
-Loi sur le notariat
-du 27 février 1973
-
-Art. 27 La loi sur le notariat, du 27 février 19734), est modifiée comme il
-suit:
-
-Art. 463)
-
-Art. 67, al. 25)
-Loi sur l'assistance Art. 28 La loi sur l'assistance judiciaire
-judiciaire et
-19806), est modifiée comme il suit:
-administrative, du
-24 mars 1980
-
-et administrative, du 24 mars
-
-Art 15, al. 37)
+4)
+cantonale, du 22 mars 1983 , est modifiée comme il suit:
+Art. 465)
+Art. 276)
+Art. 287)
 
 Section 2: Abrogation du droit antérieur
 Art. 29 Sont abrogés:
 a) la loi sur la responsabilité civile de l'Etat et des communes, du 2
 décembre 19038);
 b) l'article 34 de la loi concernant le statut général du personnel relevant du
-budget de l'Etat, du 4 février 19819);
+9)
+budget de l'Etat, du 4 février 1981 ;
 c) l'article 35 de la loi d'organisation judiciaire neuchâteloise, du 27 juin
-197910);
-d) l'article 67, alinéa 2, de la loi sur les communes, du 21 décembre 196411);
+10)
+1979 ;
+d) l'article 67, alinéa 2, de la loi sur les communes, du 21 décembre
+11)
+1964 ;
 e) l'article 62 de la loi sur l'assurance des bâtiments, du 19 mai 193012).
 
-2)
+4)
 
 RSN 152.100
 Texte inséré dans ladite loi
-4)
-RLN V 303; actuellement L du 26 août 1996 (RSN 166.10)
-5)
-Texte inséré dans ladite loi
 6)
-RLN VII 581; actuellement L du 27 juin 2006 (RSN 161.3)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 7)
-Texte inséré dans ladite loi
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 8)
 RLN I 106
 9)
@@ -349,7 +354,7 @@ RSN 161.1
 RSN 171.1
 12)
 RLN I 596; actuellement L du 29 avril 2003 (RSN 863.10)
-3)
+5)
 
 5
 
