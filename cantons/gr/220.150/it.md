@@ -3,103 +3,196 @@ jurisdiction: "GR"
 number: "220.150"
 title: "Ausführungsbestimmungen über die Haftpflichtversicherung für die Haftung des Kantons nach dem Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48646/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48655/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9182"
 format: "pdf"
 ---
 
 220.150
 
-Disposizioni di attuazione concernenti l'assicurazione contro la responsabilità civile per la responsabilità del Cantone giusta la legge federale sull'esecuzione e sul fallimento
-emanate dal Governo il 19 dicembre 1996
-ai sensi dell'art. 10 cpv. 2 dell'ordinanza d'esecuzione della legge federale
-sull'esecuzione e sul fallimento (OE della LEF) 1)
-Art. 1 2)
+Disposizioni di attuazione concernenti l'assicurazione
+contro la responsabilità civile per la responsabilità del
+Cantone giusta la legge federale sull'esecuzione e sul
+fallimento
+del 9 dicembre 1996 (stato 1 gennaio 2011)
+
+emanate dal Governo il 9 dicembre 1996
+ai sensi dell'art. 10 cpv. 2 dell'ordinanza d'esecuzione della legge federale sull'esecuzione e sul fallimento (OE della LEF) 1)
+Art. 1 *
+Somma assicurata
 1
-La somma assicurata in caso di danni alle persone, alle cose e Somma assicurata
-patrimoniali, nonché per spese per la prevenzione di danni, ammonta a 5
-milioni di franchi per evento dannoso.
+La somma assicurata in caso di danni alle persone, alle cose e patrimoniali, nonché
+per spese per la prevenzione di danni, ammonta a 5 milioni di franchi per evento
+dannoso.
 2
-… 3)
-3 4)
-La somma assicurata in caso di danni da appropriazione indebita
-ammonta a mezzo milione di franchi per evento dannoso.
+…*
+3
+La somma assicurata in caso di danni da appropriazione indebita ammonta a mezzo
+milione di franchi per evento dannoso. *
 Art. 2
-5)In caso di danni puramente patrimoniali e di spese per la prevenzione Franchigia
-di danni la franchigia ammonta al 10 percento del danno, al massimo a
-1 000 franchi per evento. In caso di danni alle persone non vi è franchigia.
-In caso di danni alle cose la franchigia ammonta a 100 franchi per evento.
-In caso di danni da appropriazione indebita la franchigia ammonta al 5
-percento del danno. Si fanno carico della franchigia il Cantone,
-rispettivamente gli organi esecutivi.
+Franchigia
+1
+In caso di danni puramente patrimoniali e di spese per la prevenzione di danni la
+franchigia ammonta al 10 percento del danno, al massimo a 1000 franchi per evento.
+In caso di danni alle persone non vi è franchigia. In caso di danni alle cose la fran chigia ammonta a 200 franchi per evento. In caso di danni da appropriazione indebita la franchigia ammonta al 10 percento del danno, al massimo a 5000 franchi. Si
+fanno carico della franchigia il Cantone, rispettivamente gli organi esecutivi. *
 2
-Il Cantone può esercitare il regresso contro le persone che hanno causato
-il danno.
+Il Cantone può esercitare il regresso contro le persone che hanno causato il danno.
+Art. 3 *
+Premi
 1
+Il Cantone paga il 10 percento del premio annuale. Il resto del premio viene ripartito metà ciascuno sui circoli e sui distretti in base al numero di abitanti.
 
-Art. 3 6)
-1
-Il Cantone paga il 10 percento del premio annuale. Il resto del premio Premi
-viene ripartito metà ciascuno sui circoli e sui distretti in base al numero di
-abitanti.
-1) CSC 220.100
-2) Testo giusta DG del 23 ott. 2001
-3) Abrogazione giusta DG del 21 dic. 2004; entra in vigore il 1° gen. 2005
-4) Testo giusta DG del 21 dic. 2004; entra in vigore il 1° gen. 2005
-5) Testo giusta DG del 21 dic. 2004; entra in vigore il 1° gen. 2005
-6) Testo giusta DG del 23 ott. 2001
+1)
 
-1.1.2007
+CSC 220.100
+
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 220.150
+2
 
-DA concernenti l'assicurazione contro la responsabilità civile
 A tal fine vengono applicate le seguenti categorie:
-1. Circoli con
+1.
+Circoli con
 a)
-0 2 000 abitanti
+0 - 2000 abitanti
 b)
-2 001 5 000 abitanti
+2001 - 5000 abitanti
 c)
-5 001 - 10 000 abitanti
-d) 10 001 - 15 000 abitanti
-e) 15 001 - 20 000 abitanti
-f) 20 001 - 50 000 abitanti
-2. Distretti con
+5001 - 10 000 abitanti
+d)
+10 001 - 15 000 abitanti
+e)
+15 001 - 20 000 abitanti
+f)
+20 001 - 50 000 abitanti
+2.
+Distretti con
 a)
 0 - 10 000 abitanti
-b) 10 001 - 20 000 abitanti
-c) 20 001 - 30 000 abitanti
-d) 30 001 - 50 000 abitanti
-3 1)
-I contratti d'assicurazione possono prevedere una partecipazione
-all'eccedenza. Un'eventuale eccedenza va al Cantone.
+b)
+10 001 - 20 000 abitanti
+c)
+20 001 - 30 000 abitanti
+d)
+30 001 - 50 000 abitanti
 3
-Il contratto d'assicurazione può prevedere una partecipazione all'eccedenza. Un'eventuale eccedenza va al Cantone.
+I contratti d'assicurazione possono prevedere una partecipazione all'eccedenza.
+Un'eventuale eccedenza va al Cantone. *
+Art. 4 *
+Obbligo di notifica in caso di danno
+1
+Qualora si verifichi un caso di danno, gli assicurati giusta l'articolo 10 capoverso 1
+OE della LEF 1) devono informare immediatamente il Dipartimento delle finanze e
+dei comuni.
+Art. 5
+Entrata in vigore
+1
+L'ordinanza entra in vigore il 1° gennaio 1997.
+
+1)
+
 2
 
-Obbligo di
-notifica in caso di
-danno
+CSC 220.100
+
+220.150
+
+Tabella modifiche - Secondo decisione
+Decisione
+09.12.1996
+23.10.2001
+23.10.2001
+21.12.2004
+21.12.2004
+21.12.2004
+24.10.2006
+02.11.2010
 
 Entrata in vigore
+01.01.1997
+01.01.2002
+01.01.2002
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2011
 
-Art. 4 2)
-Qualora si verifichi un caso di danno, gli assicurati giusta l'articolo 10
-capoverso 1 OE della LEF 3) devono informare immediatamente il
-Dipartimento delle finanze e dei comuni.
-Art. 5
-L'ordinanza entra in vigore il 1o gennaio 1997.
+Elemento
+atto normativo
+Art. 1
+Art. 3
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 3 cpv. 3
+Art. 4
+Art. 2 cpv. 1
 
-1) Testo giusta DG del 21 dic. 2004; entra in vigore il 1° gen. 2005
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4283; entrato in vigore il
+Cambiamento
+prima versione
+revisione totale
+revisione totale
+abrogazione
+modifica
+modifica
+revisione totale
+modifica
 
-1° gen. 2007
-3) CSC 220.100
+Rimando AGS
+2006, 4283
+-
 
-2
+3
 
-1.1.2007
+220.150
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+Art. 1
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 2 cpv. 1
+Art. 3
+Art. 3 cpv. 3
+Art. 4
+
+4
+
+Decisione
+09.12.1996
+23.10.2001
+21.12.2004
+21.12.2004
+02.11.2010
+23.10.2001
+21.12.2004
+24.10.2006
+
+Entrata in vigore
+01.01.1997
+01.01.2002
+01.01.2005
+01.01.2005
+01.01.2011
+01.01.2002
+01.01.2005
+01.01.2007
+
+Cambiamento
+prima versione
+revisione totale
+abrogazione
+modifica
+modifica
+revisione totale
+modifica
+revisione totale
+
+Rimando AGS
+2006, 4283
