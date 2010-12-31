@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50089/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -473,8 +473,9 @@ réquisition les fonds ou autres valeurs de la commune à eux confiés ou qu'ils
 ne justifient pas immédiatement de leur utilisation conforme au mandat reçu.
 3
 
-S'il y a soupçon qu'un acte punissable a été commis, le juge d'instruction
-doit également être informé.
+S'il y a soupçon qu'un acte punissable a été commis, le Ministère public doit
+également être informé.30)
+
 M. Procès-verbal
 
 Art. 32 1 Les délibérations des organes communaux sont consignées dans
@@ -1467,7 +1468,7 @@ membres permanents ou de membres non permanents.
 D. Durée des
 fonctions
 
-Art. 93 La durée des fonctions est de quatre ans.
+Art. 93 La durée des fonctions est de cinq ans.29)
 
 E. Décisions
 
@@ -1619,6 +1620,7 @@ A. Formation
 
 Art. 107 1 La commune mixte naît de la fusion de la commune municipale
 avec une ou plusieurs communes bourgeoises existant sur son territoire.
+
 26
 
 190.11
@@ -2354,6 +2356,12 @@ Nouvelle teneur selon le ch. l de la loi du 23 septembre 2009, en vigueur depuis
 1er janvier 2010
 28)
 RSJU 701.1
+29)
+Nouvelle teneur selon le ch. XIV de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+30)
+Nouvelle teneur selon l'art. 74a, chiffre 6, de la loi d'organisation judiciaire (RSJU 181.1),
+en vigueur depuis le 1er janvier 2011
 2)
 
 38
