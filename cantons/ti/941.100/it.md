@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2010-03-23"
-source: "https://www.lexfind.ch/tolv/111106/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111117/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -121,7 +121,8 @@ d) curare la rete dei sentieri come previsto dalla Legge sui percorsi pedonali e
 e) curare i rapporti istituzionali con i comuni e rafforzare gli interessi del turismo nel loro comprensorio;
 f)
 incassare la tassa di soggiorno, la tassa di promozione sull’alloggio ed il contributo comunale ed
-assicurare il versamento all’ETT della sua quota parte come ad art. 11;
+[4]
+assicurare il versamento all’ETT della tassa di promozione sull’alloggio;
 g) istituire e/o partecipare come soci a società private o pubbliche di vendita o aventi altri scopi turistici.
 Capitolo secondo
 Enti turistici
@@ -184,18 +185,18 @@ Capitolo primo
 Finanziamento
 A. Enti turistici
 ETT
-[4]
+[5]
 Art. 11
 L’ETT è finanziato:
 a) con il contributo ricorrente dello Stato;
-b) con il 70% della tassa di promozione incassata presso i datori di alloggio;
-c)
-con la tassa di promozione incassata presso gli esercizi pubblici senza alloggio ed i beneﬁciari di
-sussidi cantonali;
+[6]
+b) con la tassa di promozione;
+[7]
+c) ...
 d) con la quota parte della tassa cantonale prelevata secondo gli art. 43 della Legge federale sul gioco
 d’azzardo e sulle case da gioco del 18 dicembre 1998 e art. 12 della Legge di applicazione della Legge
 federale sul commercio ambulante e della Legge federale sul gioco d’azzardo e sulle case da gioco.
-[5]
+[8]
 L’importo è pari allo 0,9% del prodotto lordo dei giochi.
 e) con le quote dei soci e gli eventuali contributi volontari;
 f) con i proventi delle partecipazioni a società commerciali aventi scopi turistici;
@@ -204,7 +205,8 @@ ETL
 Art. 12
 Gli ETL sono finanziati:
 a) con la tassa di soggiorno;
-b) con il 20% della tassa di promozione incassata presso i datori di alloggio;
+[9]
+b) ...
 c) con i contributi comunali per il turismo;
 d) con le quote dei soci e gli eventuali contributi volontari;
 e)
@@ -213,19 +215,22 @@ escursionistici;
 f) con i proventi delle partecipazioni a società commerciali aventi scopi turistici;
 g) con la fatturazione a terzi di prestazioni che esulano da quelle ordinarie.
 Fondo di funzionamento
+[10]
 1
 Art. 13
-L’ETT costituisce e gestisce un fondo di funzionamento a cui possono attingere gli ETL che non
-dispongono dei mezzi finanziari sufficienti per svolgere i compiti previsti dall’art. 5.
+L’ETT e gli ETL costituiscono e gestiscono un fondo di funzionamento a cui possono
+attingere gli ETL che non dispongono dei mezzi finanziari sufficienti per svolgere i compiti previsti dall’art. 5.
 2
-Questo fondo è alimentato da un prelevamento pari al 10% della tassa di promozione incassata presso i
-datori di alloggio.
+Questo fondo è alimentato da un prelevamento del 5% massimo della tassa di soggiorno riversata agli ETL
+dai datori di alloggio e dai proprietari di appartamenti e case di vacanza.
 3
+L’ETT e gli ETL stabiliscono annualmente la percentuale di prelevamento, tenendo conto del fabbisogno
+del fondo.
+4
 Gli ETL possono ricorrere al fondo soltanto per far fronte a bisogni reali corrispondenti agli obiettivi della
 politica turistica cantonale e debitamente comprovati.
-4
-L’eventuale saldo del fondo è destinato al ﬁnanziamento di attività promozionali a favore del turismo in
-Ticino.
+5
+L’eventuale saldo del fondo è ripartito annualmente fra gli ETL, in funzione del loro contributo al fondo.
 B. Tasse per il turismo
 In generale
 1
@@ -235,9 +240,11 @@ a) la tassa di soggiorno;
 b) la tassa di promozione;
 c) il contributo comunale per il turismo.
 2
+
+2
+
 Le modalità di addebitamento e di riscossione delle tasse, l’elenco delle diverse categorie di alloggio che vi
 sono assoggettate e gli importi fissi per categoria sono stabiliti dal regolamento.
-
 Tassa di soggiorno
 a. destinazione
 1
@@ -255,8 +262,9 @@ c. incasso
 dell’incasso della tassa di soggiorno e del suo riversamento all’ETL.
 d. aliquote per pernottamento
 4
-L’importo della tassa di soggiorno, diﬀerenziato in funzione delle categorie di alloggio, è di fr. 0.25 al
-minimo e di fr. 2.50 al massimo per pernottamento.
+L’importo della tassa di soggiorno, diﬀerenziato in funzione delle categorie di alloggio, è di fr. 0.50 al
+[11]
+minimo e di fr. 4.50 al massimo per pernottamento.
 e. esenzioni
 1
 Art. 16
@@ -297,7 +305,7 @@ La tassa di promozione è destinata al finanziamento delle attività di promozio
 b. assoggettamento
 2
 Sono soggetti al pagamento della tassa tutti i datori di alloggio, gli esercizi pubblici senza alloggio ed i
-[6]
+[12]
 beneficiari di sussidi cantonali giusta la presente legge.
 c. aliquote per pernottamento
 1
@@ -308,15 +316,17 @@ d. aliquote per gli esercizi pubblici
 2
 Il 45% dell’importo annuo della patente o del permesso pagato dagli esercizi pubblici senza alloggio, dai
 grotti e dai canvetti, giusta la legislazione cantonale sugli esercizi pubblici, è destinato alla promozione
-[7]
+[13]
 turistica.
 e. aliquote per i beneficiari di sussidi
 3
+
+3
+
 I beneﬁciari di sussidi cantonali possono essere assoggettati ad una tassa annuale di fr. 300.-- al minimo e
 di fr. 3’000.-- al massimo, per una durata non superiore a 30 anni, calcolata in funzione del tipo di attività
-
 sussidiata. I parametri dell’assoggettamento, la durata e le relative tasse sono stabilite dal regolamento.
-4 [8]
+4 [14]
 ...
 Contributo comunale
 a. destinazione
@@ -356,12 +366,12 @@ degli investimenti.
 I sussidi per le attività di cui al cpv. 1, il contributo ricorrente dello Stato per l’ETT di cui all’art. 11 e gli
 incentivi ﬁnanziari per agevolare le fusioni tra ETL di cui all’art. 36 sono determinati annualmente in sede di
 preventivo.
-[9]
+[15]
 5
 Il Consiglio di Stato determina la data entro la quale sono da inoltrare le richieste di sussidio.
 6
 Le richieste di sussidio sono valutate singolarmente ed in seguito complessivamente in base ad un ordine
-[10]
+[16]
 di priorità.
 Forma del sussidio
 Art. 23
@@ -384,12 +394,13 @@ Per il calcolo dei sussidi sono computate le spese indispensabili alla realizzaz
 razionale del progetto, sulla base dei preventivi accertati e approvati dai servizi competenti.
 Prestazioni pecuniarie non rimborsabili
 a. contributo a fondo perso
-[11] 1
+1
+
+[17] 1
 Art. 26
 Il contributo a fondo perso non può superare il 30% del costo preventivato del progetto.
 2
 Per studi di fattibilità, ricerche e iniziative speciali può essere accordato un importo ﬁsso pari al massimo al
-
 90% dell’importo computabile.
 b. contributo ai costi d’interesse
 1
@@ -426,7 +437,7 @@ Cumulo dei sussidi
 1
 Art. 31
 I sussidi di cui all’art. 26 cpv. 1, art. 27 e 28 possono essere cumulati, senza superare in totale il
-[12]
+[18]
 30% del costo preventivato del progetto.
 2
 Le ﬁdeiussioni possono essere cumulate con gli altri sussidi, senza superare il 60% del costo preventivato
@@ -459,13 +470,14 @@ Art. 36
 Lo Stato può agevolare la fusione tra ETL attraverso la concessione di incentivi ﬁnanziari
 secondo le modalità stabilite dal regolamento.
 TITOLO V
+
 Capitolo primo
 Disposizioni penali, esecutive e rimedi di diritto
-
 Contravvenzioni
+[19]
 Art. 37
 Le contravvenzioni alle disposizioni della presente legge sono punibili con una multa ﬁno a fr.
-10’000.--, giusta la Legge di procedura per le contravvenzioni.
+10’000.--, giusta la legge del 20 aprile 2010 di procedura per le contravvenzioni.
 Esecuzione forzata
 Art. 38
 La decisione di tassazione cresciuta in giudicato costituisce titolo di riconoscimento di debito ai
@@ -491,7 +503,7 @@ Entrata in vigore
 Art. 41
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-[13]
+[20]
 2
 Il Consiglio di Stato ne fissa la data di entrata in vigore.
 
@@ -510,17 +522,33 @@ Pubblicata nel BU 1999, 323.
 [11]
 [12]
 [13]
+[14]
+[15]
+[16]
+[17]
 
 Lett. modificata dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
 Lett. abrogata dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
 Lett. abrogata dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
+Lett. modificata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 Art. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
+Lett. modificata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
+Lett. abrogata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 Lett. modificata dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66; precedente modifica: BU 2003, 140.
+Lett. abrogata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
+Art. modificato dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
+Cpv. modificato dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 Cpv. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
 Cpv. modificato dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66.
 Cpv. abrogato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
 Art. modificato dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
+
+[18]
+[19]
+[20]
+
 Cpv. modificato dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
+Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 Entrata in vigore: 1° gennaio 2000 - BU 1999, 330.
