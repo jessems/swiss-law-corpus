@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/3"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/37130/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/37131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7368"
 format: "pdf"
 ---
@@ -467,33 +467,29 @@ entsprechende Anlagen erstellen und nötigenfalls selbst betreiben.
 C. Schlussbestimmungen
 Art. 37 *
 Rechtsschutz
-1
-Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen
-Bestimmungen nach dem Verwaltungsrechtspflegegesetz1).
-2 Gegen Entscheide betreffend Kantonsbeiträge gemäss Artikel 36 ist die
-Beschwerde an das Verwaltungsgericht ausgeschlossen.
-3 Ist bei einem erstinstanzlichen umweltrechtlichen Entscheid die direkte
-Information der Betroffenen mit einem unverhältnismässigen Aufwand verbunden oder können die Betroffenen nicht abschliessend bezeichnet
-werden, so wird der Entscheid im Amtsblatt publiziert und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben spezielle
-Verfahrensregelungen.
+1 Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen
+Bestimmungen sowie der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz1).
+2 Ist bei einem erstinstanzlichen umweltrechtlichen Entscheid die direkte
+Information der Betroffenen mit einem unverhältnismässigen Aufwand
+verbunden oder können die Betroffenen nicht abschliessend bezeichnet
+werden, so wird der Entscheid im Amtsblatt ausgeschrieben und mit einer
+Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben
+spezielle Verfahrensregelungen.
+3
+Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten
+Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungsund Baugesetz 2).
+4 Gegen Entscheide betreffend Kantonsbeiträge gemäss Artikel 36 ist die
+Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten
+bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des
+Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame
+Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Beiträge.
 
-Art. 38
-Verfahrenskoordination
-1 Umweltschutzrechtliche Bewilligungen sollen soweit möglich mit anderen
-
-notwendigen Bewilligungen koordiniert werden.
-2
-Bedarf es in Zusammenhang mit einem Bauvorhaben einer umweltschutzrechtlichen Bewilligung, so übermittelt die dafür zuständige Behörde ihren
-Entscheid samt allfälligen Auflagen im Rahmen des Vorprüfungsverfahrens
-gemäss Artikel 37 Absatz 3 des Raumplanungs- und Baugesetzes2) der
-Bewilligungsbehörde. Diese eröffnet mit ihrem Bewilligungsentscheid auch
-den umweltschutzrechtlichen Entscheid.
 1) GS III G/1
 2)
 
 GS VII B/1/1
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 11
 
@@ -501,20 +497,19 @@ VIII B/1/3
 
 Kantonales Umweltschutzgesetz
 
-3 Der Regierungsrat ist befugt, weitere für die Koordination der Verfahren
-
-notwendige Bestimmungen zu erlassen.
+Art. 38*
+Verfahrenskoordination
+Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung.
 Art. 39 *
 Gebühren
 1 Für Kontrollen und besondere Dienstleistungen nach diesem Gesetz und
 
 den zugehörigen Ausführungsvorschriften werden Gebühren erhoben.
-2
-Der Regierungsrat erlässt eine Gebührenverordnung.
+2 Der Regierungsrat erlässt eine Gebührenverordnung.
 Art. 40 *
 Strafbestimmungen
-1 Wer vorsätzlich
-
+1
+Wer vorsätzlich
 a. Kontrollen durch die zuständigen Organe erschwert oder verunmöglicht;
 b. Verfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht
 befolgt;
@@ -522,20 +517,18 @@ c. unbefugterweise Abfälle verbrennt (Art. 16 Abs. 1) oder im Freien gewerblich
 d. Sonderabfälle nicht vorschriftsgemäss entsorgt (Art. 33),
 wird mit Haft oder Busse bis 50 000 Franken, bei Gewinnsucht mit Busse in
 unbeschränkter Höhe bestraft.
-2 Versuch und Gehilfenschaft sind strafbar.
-3 Vorbehalten bleiben die Strafbestimmungen des Bundes.
+2
+Versuch und Gehilfenschaft sind strafbar.
+3
+Vorbehalten bleiben die Strafbestimmungen des Bundes.
 4 Entscheide in Strafsachen in Anwendung des Bundesgesetzes sowie
 dieses Gesetzes sind der zuständigen kantonalen Verwaltungsbehörde mitzuteilen.
+
 Art. 41
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen aufgehoben, insbesondere die Artikel 18a, 18b und 18c des
 Brandschutzgesetzes sowie Artikel 13 Absätze 1, 2, 3 und 4 des Einführungsgesetzes zum Gewässerschutzgesetz.
-Art. 42
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
-Datum des Inkrafttretens: 1. Januar 19901)
-1) B des RR vom 19. Dezember 1989
 
 12
 
@@ -543,6 +536,10 @@ Kantonales Umweltschutzgesetz
 
 VIII B/1/3
 
+Art. 42
+Inkrafttreten
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
+Datum des Inkrafttretens: 1. Januar 19901)
 Änderungen des Gesetzes:
 LG 3. Mai 1998
 (SBE 7. Bd. Heft 1 S. 33)
@@ -573,9 +570,14 @@ Abs. 1 Bst. b und c, 19b, 20 Abs. 1, 26 Abs. 2 und 3, 30 Abs. 2, 31,
 32, 34 Abs. 1, 2 und 5 genehm. Bundeskanzlei 3. November 2006)
 LG 4. Mai 2008
 (SBE 10. Bd. Heft 7 S. 519)
-Art. 37 Abs. 2 (n), Abs. 2 bisher zu Abs. 3 in Kraft ab 1. Januar 2009
+(Art. 37 Abs. 2 [n], Abs. 2 bisher zu Abs. 3) in Kraft ab 1. Januar 2009
 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 380)
+Art. 37, 38 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
 
-1. 7. 2008 – 33
+1) B des RR vom 19. Dezember 1989
+
+1. 7. 2010 – 35
 
 13
