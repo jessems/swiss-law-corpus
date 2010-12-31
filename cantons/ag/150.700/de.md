@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2008-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/305/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/1410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information der Öffentlichkeit, den Datenschutz und das Arc
 
 (IDAG)
 
-Vom 24.10.2006 (Stand 01.07.2008)
+Vom 24.10.2006 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -416,7 +416,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>4</sup> Im Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und Datenschutz werden keine Verfahrenskosten erhoben und keine Parteikosten ersetzt.
 
-<sup>5</sup> Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^6].
+<sup>5</sup> Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^6]. \*
 
 ## 4.3. Strafbestimmungen
 
@@ -432,7 +432,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 ###### § 42 Strafverfahren
 
-<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen richten sich nach den Vorschriften des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^8].
+<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen richten sich nach den Vorschriften des Strafprozessrechts. \*
 
 # 5. Archivwesen
 
@@ -450,11 +450,13 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 ###### § 45 Anbietepflicht
 
-<sup>1</sup> Dem Staatsarchiv sind folgende Dokumente, sobald sie nicht mehr dauernd benötigt werden, geordnet und mit einer Ablieferungsliste versehen zur Übernahme anzubieten: Sämtliche Dokumente
+<sup>1</sup>
+
+Dem Staatsarchiv sind folgende Dokumente, sobald sie nicht mehr dauernd benötigt werden, geordnet und mit einer Ablieferungsliste versehen zur Übernahme anzubieten: Sämtliche Dokumente \*
 
 - a) des Grossen Rats und des Regierungsrats in der Regel 10 Jahre nach ihrer Anlage,
 - b) der kantonalen Verwaltungsstellen, unter Einschluss der unselbstständigen öffentlich-rechtlichen Anstalten, in der Regel 10 Jahre nach ihrer Anlage,
-- c) der Bezirksämter, der Gerichte und des Untersuchungsamts in der Regel 30 Jahre nach ihrer Anlage.
+- c) \* der Bezirksämter, der Gerichte und des Untersuchungsamts in der Regel 30 Jahre nach ihrer Anlage.
 
 <sup>2</sup> Soll Archivgut aus kommunalen Archiven vernichtet werden, ist es zuvor dem Staatsarchiv anzubieten. Dieses entscheidet über die Notwendigkeit der Übernahme.
 
@@ -508,7 +510,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 26. Februar 2007*
 
-*Inkrafttreten: 1. Juli 2008*[^9]
+*Inkrafttreten: 1. Juli 2008*[^8]
 
 2008 S. 47
 
@@ -517,19 +519,26 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.10.2006 | 01.07.2008 | Erlass | Erstfassung | 2008 S. 47 |
+| 16.03.2010 | 01.01.2011 | § 40 Abs. 5 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 42 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 45 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 45 Abs. 1, lit. c) | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.10.2006 | 01.07.2008 | Erstfassung | 2008 S. 47 |
+| § 40 Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 42 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 45 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 45 Abs. 1, lit. c) | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 
 [^1]: SR 235.1
 [^2]: SAR 165.100
 [^3]: SAR 612.100
 [^4]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtfpflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
 [^5]: SAR 661.110
-[^6]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtfpflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
+[^6]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
 [^7]: SR 311.0
-[^8]: SAR 251.100
-[^9]: RRB vom 26. September 2007
+[^8]: RRB vom 26. September 2007
