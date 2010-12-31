@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/107707/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/107709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -686,10 +686,11 @@ Veröffentlichung
 1 Die Baubewilligungsbehörde macht das Gesuch durch Veröffentlichung bekannt. Artikel 27 bleibt
 
 vorbehalten.
-2 Die Veröffentlichung erfolgt in zwei aufeinanderfolgenden Nummern des Amtsanzeigers oder, wo kein
+2 Die Veröffentlichung erfolgt in zwei aufeinanderfolgenden Nummern des amtlichen Anzeigers. [Fassung
 
-solcher besteht, in ortsüblicher Weise. Vorbehalten bleibt die Veröffentlichung im Amtsblatt, wenn die
-Gesetzgebung dies vorsieht.
+vom 26. 1. 2010] Vorbehalten bleibt die Veröffentlichung im Amtsblatt, wenn die Gesetzgebung dies
+
+vorsieht.
 3 Die Veröffentlichung enthält
 
 a
@@ -732,9 +733,10 @@ vertreten, [Eingefügt am 28. 1. 2009]
 
 i
 
-den Hinweis, dass Verfügungen und Entscheide im Amtsanzeiger oder im Amtsblatt veröffentlicht
-werden können, wenn die Postzustellung wegen der grossen Zahl der Einsprachen mit
-unverhältnismässigem Aufwand verbunden wäre. [Eingefügt am 28. 1. 2009]
+den Hinweis, dass Verfügungen und Entscheide im amtlichen Anzeiger [Fassung vom 26. 1. 2010]
+oder im Amtsblatt veröffentlicht werden können, wenn die Postzustellung wegen der grossen
+Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden wäre. [Eingefügt am 28. 1.
+2009]
 
 Art. 27 [Fassung vom 28. 1. 2009]
 Kleine Baubewilligung ohne Veröffentlichung
@@ -778,8 +780,8 @@ kantonale Fachstelle erfolgt mit gewöhnlicher Post und unter Beilage einer Kopi
 4 Die Mitteilung kann unterbleiben, wenn die betroffenen Nachbarinnen und Nachbarn, die privaten
 
 Organisationen sowie die kantonale Fachstelle dem Bauvorhaben schriftlich zugestimmt haben. In diesem
-Fall entscheidet die Baubewilligungsbehörde innert 30 Tagen nach Erhalt der nötigen Unterlagen und nach
 
+Fall entscheidet die Baubewilligungsbehörde innert 30 Tagen nach Erhalt der nötigen Unterlagen und nach
 Eingang der weiteren Verfügungen, Amts- und Fachberichte. Vorbehalten bleibt Artikel 2a Absatz 2
 Buchstabe b des Baugesetzes.
 5 Die Erteilung der Baubewilligung als kleine Baubewilligung ist nicht möglich, wenn
@@ -842,6 +844,7 @@ Einigungsverhandlung, wenn eine solche durchgeführt wird.
 darauf verzichten, Stellungnahmen einzuholen.
 Art. 34
 2. Einigungsverhandlung
+
 1 Die Baubewilligungsbehörde kann eine Einigungsverhandlung durchführen, sofern die Beteiligten nicht
 
 darauf verzichten.
@@ -1320,3 +1323,5 @@ BAG 08–135, in Kraft am 1. 1. 2010
 BAG 08–132, in Kraft am 1. 1. 2009
 28.1.2009 D
 BAG 09–65, in Kraft am 1. 9. 2009
+26.1.2010 D
+über die politischen Rechte, BAG 10–84 (II.), in Kraft am 1. 1. 2011
