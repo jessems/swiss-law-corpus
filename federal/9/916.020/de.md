@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Januar 2009)
+vom 23. November 2005 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -220,12 +220,12 @@ können zur Kontrolle Stellen beiziehen, die nach der europäischen Norm
 ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von
 Stellen, die Inspektionen durchführen»7 oder gemäss einer anderen Norm mit einem
 engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
+für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
 
 7
 
-Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
-Fax: 052 224 54 74, Email: verkauf@snv.ch, bezogen werden.
+Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
+technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.
 
 3
 
@@ -233,7 +233,6 @@ Fax: 052 224 54 74, Email: verkauf@snv.ch, bezogen werden.
 
 Landwirtschaft
 
-für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
 4 Die
 
 Kantone veranlassen Audits oder Inspektionen dieser Stellen. Ergibt eine
@@ -268,14 +267,13 @@ Art. 9
 
 Zuständigkeit der Bundesämter
 
-1 Das
+1 Das Bundesamt für Landwirtschaft beaufsichtigt in Zusammenarbeit mit dem Bun-
 
-Bundesamt für Landwirtschaft beaufsichtigt in Zusammenarbeit mit dem
-Bundesamt für Veterinärwesen und dem Bundesamt für Gesundheit den Vollzug der
+desamt für Veterinärwesen und dem Bundesamt für Gesundheit den Vollzug der
 Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhören der
-der zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
-Vorbehalten bleibt Artikel 16 der Milchqualitätsverordnung vom 23. November 20059.
-
+zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
+Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
+20109.10
 2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit den Bundesämtern für
 
 Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonalen
@@ -292,8 +290,18 @@ Diese enthalten insbesondere Informationen über:
 
 8
 9
+10
 
 4
+
+SR 172.021
+SR 916.351.0
+Fassung gemäss Art. 18 Ziff. 1 der Milchprüfungsverordnung vom 20. Okt. 2010, in Kraft
+seit 1. Jan. 2011 (AS 2010 5019).
+
+Primärproduktion
+
+916.020
 
 a.
 
@@ -303,14 +311,7 @@ b.
 
 ihre Aufgaben im Krisenfall;
 
-SR 172.021
-SR 916.351.0
-
-Primärproduktion
-
 c.
-
-916.020
 
 die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen und Organisationen.
 
@@ -318,14 +319,14 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die
 unter anderem aus Übungen für den Krisenfall gewonnen werden.
-Art. 1110
+Art. 1111
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-10
+11
 
 Aufgehoben durch Ziff. IV 63 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
