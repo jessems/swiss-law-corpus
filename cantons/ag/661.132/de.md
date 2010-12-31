@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.132"
 title: "Verordnung über die Gebühren der Bezirksämter"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/278/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/52"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Bezirksämter
-Vom 19. März 1984 (Stand 1. Januar 1999)
+Vom 19. März 1984 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 1 Abs. 1 lit. a, b, d und § 2 Abs. 1 des Dekretes über die durch den
@@ -23,24 +23,23 @@ Zeugen und Sachverständigen vom 9. Januar 1968/19. Dezember 1973 2),
 beschliesst:
 § 1
 Die Bezirksämter erheben folgende Gebühren:
-a) 3) ...
-b) 4) ...
+a) 3) …
+b) 3) …
 c)
 Ausstellung eines Leichenpasses
-Fr. 20.–
 d)
 Mündigerklärung
-Fr. 40.–
-e)
-Akteneinsichtnahme
-in
-Strafsachen
-durch
-private Versicherungsgesellschaften und andere
-nichtbeteiligte Dritte, soweit das Bundesrecht
-keine Unentgeltlichkeit vorschreibt 5)
-Fr. 20.– bis Fr. 300.–
-
+e) 4) …
+f)
+Ausstellung eines Hausausweisungsbefehles,
+je nach Aufwand
+g)
+andere Vollstreckungsentscheide,
+je nach Aufwand
+h)
+Inpflichtnahmen in Fällen, die nicht von Amtes wegen
+vorzunehmen sind (z.B. Waagmeister, Jagdaufseher,
+private Fischereiaufseher)
 1
 
 1)
@@ -50,7 +49,11 @@ Fr. 20.– bis Fr. 300.–
 
 4)
 
-5)
+Fr. 20.–
+Fr. 40.–
+Fr. 60.– bis Fr. 300.–
+Fr. 50.– bis Fr. 500.–
+Fr. 15.–
 
 SAR 661.110
 AGS Bd. 6 S. 721; der genannten Bestimmung entspricht heute § 15 des Dekretes über die
@@ -59,32 +62,17 @@ Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987
 Aufgehoben durch § 20 lit. b der Vollziehungsverordnung zur Bundesgesetzgebung über
 Waffen, Waffenzubehör und Munition vom 25. November 1998, in Kraft seit 1. Januar
 1999 (AGS 1998 S. 337).
-Aufgehoben durch § 20 lit. b der Vollziehungsverordnung zur Bundesgesetzgebung über
-Waffen, Waffenzubehör und Munition vom 25. November 1998, in Kraft seit 1. Januar
-1999 (AGS 1998 S. 337).
-Art. 101 UVG (SR 832.20) und Art. 54 UVV (SR 832.202).
+Aufgehoben am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
 AGS Bd. 11 S. 170
 
 1
 
 661.132
-f)
-
-Ausstellung eines Hausausweisungsbefehles,
-je nach Aufwand
-Fr. 60.– bis Fr. 300.–
-g)
-andere Vollstreckungsentscheide, je nach Aufwand
-Fr. 50.– bis Fr. 500.–
-h)
-Inpflichtnahmen in Fällen, die nicht von Amtes wegen
-vorzunehmen sind (z.B. Waagmeister, Jagdaufseher,
-private Fischereiaufseher)
-Fr. 15.–
 i)
-Passationen der Stiftungsrechnungen, je nach Aufwand Fr. 20.– bis Fr. 500.–
 k)
+
+Passationen der Stiftungsrechnungen, je nach Aufwand Fr. 20.– bis Fr. 500.–
 alle übrigen Amtshandlungen gemäss § 1 Abs. 1 des
 Dekretes über die durch den Staat zu beziehenden
 Gebühren vom 23. November 1977 1), soweit nicht
