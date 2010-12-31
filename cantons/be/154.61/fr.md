@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "154.61"
-title: "Vollziehungsverordnung über den Bezug und die Verrechnung von Gebühren, Geldstrafen, Bussen und Kosten durch die Verwaltungs- und Gerichtsbehörden und über die Auszahlung und Verrechnung von Kostenvorschüssen des Kantons in Polizei- und Strafsachen"
+title: "Verordnung über den Bezug und die Verrechnung von Gebühren und Kosten durch die Verwaltungsbehörden"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124294/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22326"
 format: "pdf"
 ---
@@ -13,16 +13,16 @@ format: "pdf"
 25 février 1942
 
 Ordonnance
-d’exécution concernant la perception et la mise en compte
-d’émoluments, de peines pécuniaires, d’amendes et de frais par les
-autorités administratives et judiciaires ainsi que le versement et la
-mise en compte d’avances de frais du canton dans les affaires de
-police et les affaires pénales [Teneur du 26. 4. 2006]
+concernant la perception et la mise en compte d'émoluments et de
+frais par les autorités administratives (OPEA) [Teneur du 27. 10. 2010]
 Le Conseil-exécutif du canton de Berne,
 vu les articles 18, 20 et 21 de la loi du 3 juillet 1938 sur l'administration des finances de l'Etat [Abrogée,
 actuellement L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0], les articles 361,
-361a et 363 du Code de procédure pénale du 20 mai 1928 [Abrogé par Code du 15. 3. 1995 de procédure
-pénale; RSB 321.1], l'article 49 du Code pénal suisse du 21 décembre 1937 [RS 311.0],
+361a et 363 du Code de procédure pénale du 20 mai 1928 [Abrogé, actuellement L du 11. 6. 2009 portant
+introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale
+applicable aux mineurs (LiCPM); RSB 271.1], l'article 49 du Code pénal suisse du 21 décembre 1937 [RS
+311.0],
+
 sur proposition des Directions des finances, de la justice et de la police,
 arrête:
 I. Perception et mise en compte des émoluments des autorités administratives
@@ -58,187 +58,31 @@ Avec les émoluments, l'autorité perceptrice recouvre les frais d'administratio
 Caisse de l'Etat. Ces frais seront indiqués à part dans les actes et états de frais.
 Art. 6
 1 Pour les émoluments et frais dus, l'Etat a droit de rétention sur les actes à délivrer.
-
 2 Le recouvrement juridique de pareilles créances est effectué par la recette de district, sauf autre
 
 réglementation légale. Cet office a qualité pour représenter l'Etat en procédure de poursuite et faillite et en
+
 procédures intermédiaires y relatives.
-II. Perception et mise en compte des émoluments et frais en matière civile ainsi qu'en matière de
-poursuite et faillite
+II. ... [Abrogé le 27. 10. 2010]
 Art. 7
-1 Les articles 1 à 6 de la présente ordonnance font règle pour la perception et mise en compte des
-
-émoluments et frais en matière civile, de même qu'en matière de poursuite et faillite, par les autorités et
-offices compétents.
-2 Demeurent réservées, les dispositions du Code de procédure civile [RSB 271.1] relatives aux frais de
-
-procès.
-III. Perception et mise en compte d'amendes, frais et prestations compensatoires en affaires
-pénales
-Art. 8
-En tant qu'il s'agit de la perception d'amendes, frais et prestations compensatoires fiscales, l'exécution
-des jugements pénaux incombe aux recettes de district.
-Art. 9
-1 A cet effet, les autorités de justice répressive dressent pour chaque jugement exécutoire un extrait,
-
-qu'elles envoient dans un délai convenable au receveur de district ou préfet compétent, conformément aux
-articles 361 et 361a du Code de procédure pénale.
-2 Les préfectures transmettent les extraits qui leur parviennent à la recette de district, pour recouvrement
-
-des amendes et frais.
-Art. 10
-1 L'extrait de jugement doit contenir les indications suivantes:
-
-1. numéro et année de délivrance de l'extrait;
-2. numéro de l'affaire selon le registre de procédure pénale;
-3. état civil et domicile exacts du débiteur;
-4. tribunal ayant statué;
-5. date du jugement;
-6. délit;
-7. jugement, savoir:
-a
-
-peines principales ou mesures de sûreté,
-
-b
-
-peines accessoires,
-
-c
-
-frais de justice,
-
-d
-
-frais de détention,
-
-e
-
-prestations compensatoires fiscales.
-
-2 Chaque extrait doit, en outre, porter la date de sa délivrance et la signature du fonctionnaire ou de
-
-l'employé dont il émane.
-Art. 11
-1 Les extraits de jugement dressés au cours d'une année sont numérotés en série continue et portés sur
-
-une liste avant d'être envoyés aux autorités préposées à l'exécution.
-2 Ladite liste énoncera:
-
-1. le numéro de l'extrait;
-
-2. le tribunal ayant statué;
-3. les nom et prénom du condamné;
-4. le montant de l'amende;
-5. le total des frais, y compris ceux de détention;
-6. le montant de la compensation à recouvrer.
-3 Le numéro de l'extrait de jugement sera mentionné dans le contrôle de procédure pénale pour chaque
-
-affaire.
-Art. 12
-1 L'état des jugements est dressé en trois doubles. L'un sert à l'autorité judiciaire de justification
-
-concernant l'envoi des extraits aux autorités exécutives, tandis que les deux autres doubles, pourvus de la
-signature du greffier, sont remis chaque trimestre à l'Inspectorat cantonal des finances.
-2 Pour les arrêts pénaux de la Cour suprême, l'état des jugements est remis en une seule expédition.
-
-Art. 13
-1 L'Inspectorat des finances reporte les jugements pénaux de la Cour suprême sur la liste du district
-
-d'exécution, puis délivre sur la recette de ce district les mandats de perception pour le montant total des
-amendes, frais et prestations compensatoires, un double de l'état des jugements étant envoyé en même
-temps à la recette.
-2 Cette délivrance des mandats de perception est attestée par l'inspectorat sur les états des jugements.
-
-Art. 14
-Les recettes de district confrontent l'état des jugements avec les extraits reçus de la préfecture et des
-autorités judiciaires à fin d'encaissement. Les divergences dont la rectification impliquerait une
-modification des écritures à charge seront signalées à l'Inspectorat des finances.
-Art. 15
-1 La perception des amendes, des peines pécuniaires, des frais et des prestations compensatoires
-
-s’effectue conformément aux dispositions en matière d’exécution des peines (art. 35 et 106, al. 5 CP, art.
-429 ss CPP) et de poursuite pour dettes. [Teneur du 26. 4. 2006]
-2 Toute mesure de recouvrement judiciaire sera en règle générale précédée d'une sommation de payer.
-3 ... [Abrogé le 26. 4. 2006]
-
-Art. 16
-Les écritures à la charge de la recette de district ne coïncidant pas quant au temps avec l'envoi des
-extraits de jugements, cet office doit, pour simplifier les choses, imputer les rentrées en matière
-d'exécution des peines, chaque mois, sur les mandats de perception les plus anciens en date.
-Art. 17
-Les amendes irrécouvrables devront être portées à la connaissance de l'autorité compétente, pour
-conversion selon les dispositions pénales.
-Art. 18 [Teneur du 26. 4. 2006]
-Les amendes converties ou prescrites et les peines pécuniaires de même que les frais et les prestations
-compensatoires irrécouvrables sont radiés par l’organe qui est investi de la compétence ad hoc en matière
-d’autorisation de dépenses.
-Art. 19
-1 L'Inspectorat des finances examine les pièces remises avec l'état des éliminations. Si elles justifient
-
-effectivement une élimination, l'Inspectorat décharge les recettes pour les sommes éliminées, par la voie
-de mandats de paiement. Il atteste ces éliminations sur les extraits de jugements au moyen d'un timbre et
-les mentionne dans ses états. Les justifications et attestations demeurent entre ses mains, à l'appui de
-l'état des éliminations, tandis que les extraits de jugements sont retournés aux recettes de district.
-
-2 Les cas, dans lesquels les conditions d'une élimination ne sont pas remplies, sont rayés par l'Inspectorat
-
-sur ses états et renvoyés aux recettes de district avec indication du motif.
-Art. 20
-En même temps que les éliminations, les recetttes de district communiquent à l'Inspectorat des finances
-les émoluments d'encaissement pour amendes payés aux gendarmes (circulaire du Conseil-exécutif du 28
-septembre 1934 [BL IV/655]), ainsi que les frais de poursuites irrécouvrables. L'Inspectorat vérifie ces
-indications et dresse les mandats de paiement.
+... [Abrogé le 27. 10. 2010]
+III. ... [Abrogé le 27. 10. 2010]
+Art. 8 à 20
+... [Abrogés le 27. 10. 2010]
 IV. Perception et mise en compte d'amendes administratives
 Art. 21
 Relativement aux rentrées d'amendes prononcées administrativement, les préfectures tiennent un état
 spécial, qui est envoyé trimestriellement en double expédition à l'Inspectorat des finances. Celui-ci
 transmet un des doubles à la Direction de la police à fin d'établissement du mandat de perception.
-IVa. Perception et mise en compte des amendes d'ordre [Titre introduit le 14. 10. 1949]
-Art. 21a [Introduit le 14. 10. 1949]
-1 Les recettes de district sont chargées de la perception des amendes d'ordre infligées en vertu des
-
-articles 19, 42, 43, 249, 269 et 285, 2e alinéa, du Code de procédure civile, de l'article 46 [Teneur du 2. 12.
-1992] de la loi sur la procédure et la juridiction administratives [RSB 155.21], de l'article 7 de la loi sur
-l'organisation judiciaire. Elles perçoivent de même celles qui sont infligées dans tous les autres cas, non
-énumérés ici, en vertu des dispositions légales en vigueur.
-2 Les chancelleries des tribunaux signalent à l'Inspectorat des finances les amendes d'ordre infligées;
-
-l'Inspectorat établit les mandats de perception à l'intention des recettes de district.
-V. Versement et mise en compte des avances de frais de l'Etat en affaires de police et pénales
-Art. 22
-Les présidents de la Chambre criminelle et des Chambres pénales de la Cour suprême, les présidents
-des tribunaux, juges d'instruction et préfets sont autorisés, dans les limites des dispositions légales et des
-tarifs, à ordonner le paiement, par leur caisse de bureau, d'avances de frais de tout genre au compte de la
-Caisse de l'Etat.
-Art. 23
-Pour les frais qui ne sont fixés dans aucun des tarifs applicables, ou qui dépassent la limite prévue, on
-requerra l'autorisation de la Direction de la justice avant le versement, lorsqu'il s'agit d'une somme
-supérieure à 500 francs.
-Art. 24
-Les offices de paiement tiennent au sujet desdits frais un état, indiquant le numéro de l'affaire, le nom de
-l'ayant-droit, celui du prévenu, soit des parties, la cause du versement et la somme payée.
-Art. 25
-1 Cet état est clos en règle générale chaque mois et doit être visé par le président de tribunal, juge
-
-d'instruction ou préfet. Il vaut alors comme mandat de paiement intérimaire et, comme tel, doit être porté
-dans le registre des mandats.
-2 Contre remise de l'état de frais visé, avec les reçus s'y rapportant, la recette de district compétente
-
-rembourse le montant qu'énonce l'état.
-Art. 26
-Les états de frais transmis par les recettes de district avec les décomptes mensuels sont vérifiés par la
-Direction de la justice. Après avoir constaté que les versements étaient justifiés en soi et quant au montant
-– au besoin en compulsant les pièces –, cette Direction délivre les mandats de paiement définitifs.
+IVa. ... [Abrogé le 27. 10. 2010]
+Art. 21a
+... [Abrogé le 27. 10. 2010]
+V. ... [Abrogé le 27. 10. 2010]
+Art. 22 à 26
+... [Abrogés le 27. 10. 2010]
 VI. Dispositions finales
 Art. 27
-
-La présente ordonnance ne porte pas atteinte au droit des fonctionnaires mentionnés à l'article 22 de
-délivrer des mandats intérimaires (art. 4 de l'ordonnance d'exécution du 28 mars 1939 [Abrogée,
-actuellement O du 3. 12. 2003 sur le pilotage des finances et des prestations (OFP); RSB 621.1] concernant la loi
-sur l'administration des finances), sous réserve des dispositions de l'article 23 ci-dessus. Lesdits mandats
-seront portés dans un registre des assignations et remplacés en règle générale chaque mois par des
-mandats définitifs.
+... [Abrogé le 27. 10. 2010]
 Art. 28
 La présente ordonnance entre immédiatement en vigueur et abroge tous actes législatifs contraires, en
 particulier:
@@ -267,3 +111,6 @@ BL 1949/146; en vigueur dès le 8. 11. 1949
 BL 1992/461; en vigueur dès le 31. 12. 1992
 26.4.2006 O
 ROB 06–50; en vigueur dès le 1. 1. 2007
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
