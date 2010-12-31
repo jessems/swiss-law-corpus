@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2010)
+(Stand am 1. Januar 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -569,7 +569,7 @@ und ausserhalb von Wettkämpfen)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen
-erhältlich (siehe AS 2010 1447).
+erhältlich (siehe 2011 339).
 
 0.812.122.1
 
