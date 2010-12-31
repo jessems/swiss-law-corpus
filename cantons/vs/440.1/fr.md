@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "1997-07-01"
-source: "https://www.lexfind.ch/tolv/97616/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/97619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 Loi
 sur la promotion de la culture
 du 15 novembre 1996
-
 Le Grand Conseil du canton du Valais
-vu les articles 31 et 42 de la Constitution cantonale,
-ordonne:
-
-Article premier But et objet de la loi
+vu les articles 31 et 42 de la Constitution cantonale;
+sur la proposition du Conseil d'Etat,
+ordonne: 1
+Article premier
+But et objet de la loi
 1
 La présente loi a pour but de promouvoir une culture vivante et diversifiée,
 facteur de développement individuel et collectif.
@@ -33,13 +33,13 @@ communes.
 Chapitre 1: Dispositions générales
 Art. 2
 Principe
-L’Etat et les communes soutiennent les activités de personnes et d'institutions
+L'Etat et les communes soutiennent les activités de personnes et d'institutions
 privées; ils prennent des initiatives conformément à la mission que la loi leur
 confie, dans le respect de la liberté de création et d'expression.
 Art. 3
 Mission de l'Etat: a) En général
 1
-L’Etat contribue à la promotion de la culture, particulièrement dans le
+L'Etat contribue à la promotion de la culture, particulièrement dans le
 domaine de la création.
 2
 Il contribue également à la protection du patrimoine culturel et à la
@@ -56,13 +56,16 @@ d) favorise les échanges à l'intérieur du canton et avec l'extérieur.
 Art. 5
 c) Moyens
 Dans l'exercice de sa mission, l'Etat:
-
-440.1
--2a) attribue des aides financières et met en œuvre tout autre moyen approprié
+a) attribue des aides financières et met en oeuvre tout autre moyen approprié
 de promotion;
 b) crée et gère des institutions publiques telles qu'archives, bibliothèques ou
 musées;
-c) veille à ce que l'instruction et l'éducation dans les écoles à tous les niveaux
+1
+
+RO/VS 1997, 43
+
+440.1
+-2c) veille à ce que l'instruction et l'éducation dans les écoles à tous les niveaux
 favorisent la vie culturelle;
 d) soutient la formation dans le domaine culturel;
 e) peut accorder des aides financières pour des investissements à caractère
@@ -82,7 +85,7 @@ particulier le rôle que leur confie la législation spéciale.
 Art. 7
 Manifestations culturelles ayant un impact touristique notoire
 1
-L’Etat crée un fonds spécial pour la promotion de manifestations culturelles
+L'Etat crée un fonds spécial pour la promotion de manifestations culturelles
 ayant un impact touristique notoire.
 2
 Ce fonds peut être alimenté notamment par les recettes prévues par la loi sur
@@ -93,14 +96,18 @@ notoire, il peut être fait appel aux aides publiques prévues à l'article 32, 
 2 de la loi sur le tourisme.
 
 Chapitre 2: Promotion des activités culturelles par l'Etat
-Section 1: Moyens
+Section 1:
+
+Moyens
+
 Art. 8
 1
 L'Etat contribue à la promotion des activités culturelles par des subventions
 périodiques ou uniques, bourses, achats, commandes, concours ou tout autre
 moyen approprié, ainsi que par les activités de ses institutions.
 2
-Il peut aussi participer à l'organisation de manifestations et en organiser luimême.
+Il peut aussi participer à l'organisation de manifestations et en organiser
+lui-même.
 3
 La présente loi ne confère pas de droit à l'obtention d'une aide de l'Etat.
 Art. 9
@@ -113,13 +120,12 @@ Conditions et charges
 La décision de subvention peut être assortie de conditions telles que la
 présentation d'un budget ou la participation financière de communes ou de
 tiers.
-
-440.1
--32
-
+2
 Elle peut aussi être assortie de charges telles que la présentation de comptes
 et de rapports d'activité ou la réalisation d'une prestation.
-Art. 11
+
+440.1
+-3Art. 11
 Révocation de la subvention
 La subvention est révoquée, en tout ou en partie, lorsque le projet pour lequel
 elle a été attribuée n'est pas réalisé ou ne l'est que partiellement, lorsqu'elle a
@@ -142,7 +148,7 @@ a) les montants prévus chaque année dans ces buts au budget de l'Etat;
 b) le Fonds cantonal de la culture.
 Art. 14
 Fonds cantonal de la culture
-L’Etat crée un fonds cantonal de la culture qui est alimenté par:
+L'Etat crée un fonds cantonal de la culture qui est alimenté par:
 a) les legs, les dons et toutes les autres ressources qui peuvent lui être
 affectées;
 b) le produit de la fortune du fonds.
@@ -163,7 +169,10 @@ dépenses relatives à l'animation artistique sont subventionnées dans la même
 proportion que les autres dépenses et ce conformément aux dispositions de
 l'alinéa 2.
 
-Section 2: Organisation
+Section 2:
+
+Organisation
+
 Art. 16
 Le Conseil d'Etat
 Le Conseil d'Etat exerce les attributions suivantes:
@@ -171,10 +180,10 @@ a) il définit les lignes directrices en matière de promotion des activités
 culturelles en conformité avec la présente loi;
 b) il arrête l'organisation et le fonctionnement du Conseil de la culture dont il
 nomme le président, le vice-président et les autres membres;
+c) il arrête les conditions d'octroi des subventions;
 
 440.1
--4c) il arrête les conditions d'octroi des subventions;
-d) il veille à la coordination des autres instances cantonales distributives de
+-4d) il veille à la coordination des autres instances cantonales distributives de
 subventions touchant la culture;
 e) il exerce les autres attributions relatives à des prestations culturelles
 extraordinaires de l'Etat.
@@ -185,9 +194,10 @@ Le Département chargé des affaires culturelles (ci-après: le département)
 exerce les attributions suivantes:
 a) il traite, au sein de l'Etat, l'ensemble des questions qui relèvent de la
 promotion des activités culturelles;
-b) il met en œuvre la politique générale de promotion des activités culturelles;
-c) il décide, dans le cadre de ses compétences financières, sur les propositions
-du Conseil de la culture;
+b) il met en oeuvre la politique générale de promotion des activités
+culturelles;
+c) il décide, dans le cadre de ses compétences financières, sur les
+propositions du Conseil de la culture;
 d) il peut en tout temps instituer des jurys ou faire appel à des spécialistes
 pour apprécier des cas particuliers;
 e) il exerce les attributions relatives à la promotion des activités culturelles
@@ -232,7 +242,10 @@ mise en valeur des biens culturels dignes de protection.
 -5-
 
 Chapitre 4: Institutions culturelles de l'Etat
-Section 1: Dispositions générales
+Section 1:
+
+Dispositions générales
+
 Art. 21
 Désignation
 Les institutions culturelles de l'Etat, au sens de la présente loi, sont:
@@ -243,7 +256,7 @@ d) toute autre institution à laquelle le Conseil d'Etat confère le statut
 d'institution d'Etat.
 Art. 22
 Institutions de formation culturelle
-L’Etat participe au financement et à la gestion des institutions de formation
+L'Etat participe au financement et à la gestion des institutions de formation
 culturelle reconnues par le Conseil d'Etat. Cette participation est réglée par
 voie de convention.
 Art. 23
@@ -273,7 +286,10 @@ Elles offrent au public toutes les informations en leur possession en utilisant
 les moyens de communication les mieux adaptés et les plus modernes à leur
 disposition.
 
-Section 2: Organisation
+Section 2:
+
+Organisation
+
 Art. 25
 Le Conseil d'Etat
 Le Conseil d'Etat:
@@ -281,19 +297,19 @@ a) édicte la réglementation d'exécution, en particulier il arrête l'organisa
 des institutions;
 b) assure la surveillance sur les institutions;
 c) accomplit les autres tâches que lui attribuent les lois et règlements.
-Art. 26
+
+440.1
+-6Art. 26
 Le Département chargé des affaires culturelles
 Le Département:
 a) veille à ce que les activités des institutions soient conformes aux buts fixés
 par la loi;
-
-440.1
--6b) assure la coordination et encourage toute forme de collaboration entre les
+b) assure la coordination et encourage toute forme de collaboration entre les
 institutions;
 c) peut leur confier des tâches particulières en relation avec leurs buts
 spécifiques;
-d) peut autoriser l'utilisation de locaux et de terrains par des tiers lorsqu'il n'en
-résulte aucun préjudice pour l'institution;
+d) peut autoriser l'utilisation de locaux et de terrains par des tiers lorsqu'il
+n'en résulte aucun préjudice pour l'institution;
 e) accomplit les autres tâches que lui attribuent les lois et les règlements.
 Art. 27
 Consultation, prêts, dépôts, échanges et aliénations
@@ -316,7 +332,10 @@ extraordinaire.
 3
 Le Conseil d'Etat règle l'utilisation de ces fonds.
 
-Section 3: Mission et buts spécifiques des institutions
+Section 3:
+
+Mission et buts spécifiques des institutions
+
 Art. 29
 Archives cantonales: a) Mission
 1
@@ -339,29 +358,20 @@ services de l'administration;
 c) conseiller les communes, les bourgeoisies, les paroisses, les autres
 personnes morales de droit public et les institutions reconnues d'utilité
 publique en matière d'archivage;
-d) exercer la surveillance des archives des communes et des bourgeoisies;
+
+440.1
+-7d) exercer la surveillance des archives des communes et des bourgeoisies;
 e) prendre en charge des archives et documents provenant de personnes de
 droit privé ou public et qui revêtent une importance régionale ou cantonale
 et conclure des contrats réglant la reprise de tels fonds d'archives;
-
-440.1
--7f) acquérir des documents d'archives importants pour l'histoire valaisanne et
+f) acquérir des documents d'archives importants pour l'histoire valaisanne et
 qui sont en possession de tiers;
 g) mettre en valeur leurs fonds par des publications ou par tout autre moyen.
 Art. 31
+...2
+
 c) Accessibilité
-1
-Les Archives sont accessibles au public après l'expiration d'un délai de
-protection de 30 ans. Le délai de protection court à partir de la date du dernier
-document d'une affaire ou d'un dossier. Toutefois ce délai de protection peut
-être levé à l'endroit de chercheurs où lorsque l'intérêt public l'exige.
-2
-Si un intérêt public ou privé prépondérant digne de protection s'oppose à la
-consultation de certaines catégories d'archives par des tiers, le service qui les a
-versées et les Archives peuvent en restreindre ou en interdire la consultation
-pour une durée limitée après expiration du délai de protection.
-3
-En outre les dispositions prévues par d'autres législations sont réservées.
+
 Art. 32
 Bibliothèque cantonale: a) Mission
 La Bibliothèque cantonale (ci-après: la Bibliothèque):
@@ -380,8 +390,8 @@ Valais;
 b) rendre accessibles au public des collections de documents, d'autres sources
 d'information et un service de référence nécessaires à la formation et à la
 culture générale;
-c) mettre en valeur ses collections par des publications, des expositions ou par
-tout autre moyen;
+c) mettre en valeur ses collections par des publications, des expositions ou
+par tout autre moyen;
 d) contribuer à la promotion des productions littéraires et audiovisuelles du
 Valais;
 e) donner accès et participer aux réseaux d'échanges d'information et de
@@ -398,14 +408,18 @@ linguistiques.
 2
 Les modalités de décentralisation préservent l'unité de ses collections et de
 ses services.
-
-440.1
--8Art. 35
+Art. 35
 Musées cantonaux: a) Mission et organisation
 1
 Les Musées cantonaux conservent, gèrent et mettent en valeur les collections
 de biens culturels meubles appartenant ou confiés à l'Etat, notamment dans les
-domaines de l'archéologie, des arts, de l'ethnographie, de l'histoire, de la
+2
+
+Abrogé par l'art. 57 let. b de la loi sur l'information du public, la protection des données et l'archivage (LIPDA) du 9
+oct. 2008. En vigueur depuis le 1er janv. 2011 (BO No 51/2010)
+
+440.1
+-8domaines de l'archéologie, des arts, de l'ethnographie, de l'histoire, de la
 numismatique et des sciences naturelles.
 2
 Le Conseil d'Etat règle l'organisation et le fonctionnement de chaque musée
@@ -436,13 +450,16 @@ Art. 38
 Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la loi et édictera à cet effet les
-dispositions nécessaires; il fixe la date de son entrée en vigueur1.
+dispositions nécessaires; il fixe la date de son entrée en vigueur.3
 2
 La présente loi est soumise au référendum facultatif.
-Ainsi adopté en deuxièmes débats en séance du Grand Conseil, à Sion, le
-15 novembre 1996.
+Ainsi adopté en deuxièmes débats en séance du Grand Conseil, à Sion, le 15
+novembre 1996.
 Le président du Grand Conseil: Hermann Fux
 Les secrétaires: Florian Boisset, Herbert Marty
-1
 
-Entrée en vigueur le 1er juillet 1997.
+3
+
+Powered by TCPDF (www.tcpdf.org)
+
+Entrée en vigueur le 1er juil. 1997 selon l'arrêté du 18 juin 1997 (RO/VS 1997, 336)
