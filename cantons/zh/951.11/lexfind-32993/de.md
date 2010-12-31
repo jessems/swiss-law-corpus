@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.11"
 title: "Organisationsreglement der Zürcher Kantonalbank"
 lang: "de"
-version: "2009-06-08"
-source: "https://www.lexfind.ch/tolv/191378/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/191379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32993"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ schäftstätigkeit und die Organisation der Bank.
 § 2. Die Firma lautet «Zürcher Kantonalbank», in französischer Firma
 Sprache «Banque Cantonale de Zurich», in italienischer Sprache «Banca
 Cantonale di Zurigo» und in englischer Sprache «Zurich Cantonalbank».
-§ 3. Die im Organisationsreglement festgelegten Zuständigkei- Kompetenzten und Kompetenzen dürfen nur delegiert werden, sofern und soweit delegation
-dies im Organisationsreglement ausdrücklich vorgesehen ist, oder – im
+§ 3. Die im Organisationsreglement festgelegten Zuständigkeiten Kompetenzund Kompetenzen dürfen nur delegiert werden, sofern und soweit dies delegation
+im Organisationsreglement ausdrücklich vorgesehen ist, oder – im
 Rahmen des Gesetzes – nach ausdrücklicher Bewilligung des Bankrates.
 
 B. Geschäftskreis
@@ -41,7 +41,7 @@ Grundsätze über die Bewirtschaftung, Begrenzung und Überwachung
 von Risiken wie im Wirtschaftsraum Zürich.
 4 Für das Geschäft im Ausland legt der Bankrat besondere Parameter fest.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 1
 
@@ -117,10 +117,10 @@ Darlehen zu ermässigtem Zinssatz gewähren. Der Zinsertrag soll min- Zinssatz
 destens die Selbstkosten der Bank decken.
 § 10. Mitglieder der Bankorgane und Mitarbeitende der Bank Bürgschaften
 werden als Bürgen nicht angenommen.
-§ 11. Der Betrieb der Pfandleihkasse wird durch ein Spezialregle- Pfandleihkasse
-ment des Bankrates geordnet.
+§ 11. Der Betrieb der Pfandleihkasse wird durch ein Spezialreg- Pfandleihkasse
+lement des Bankrates geordnet.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 3
 
@@ -146,28 +146,29 @@ Besonderen
 
 § 13. 1 Ausser den im Gesetz über die Zürcher Kantonalbank2
 erwähnten Aufgaben und Befugnissen steht dem Bankrat zu:
-1. die Genehmigung der Unternehmenspolitik, des Leitbildes und der
-Geschäftsstrategie,
+1. die Genehmigung der Unternehmenspolitik, des Leitbildes und
+der Geschäftsstrategie,
 2. die Einrichtung eines internen Kontrollsystems,
 3. die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie
 der Finanzplanung,
-4. der Erlass von Reglementen, wo das Gesetz über die Zürcher Kantonalbank2 und dieses Organisationsreglement es vorsehen,
+4. der Erlass von Reglementen, wo das Gesetz über die Zürcher
+Kantonalbank2 und dieses Organisationsreglement es vorsehen,
 5. die Genehmigung von Spezialreglementen, welche die Generaldirektion erlässt,
 6. die Abfassung des jährlichen Geschäftsberichts,
 7. . . .6
 8. der Erlass von Bestimmungen über die Ausgabe von Partizipationsscheinen und die Rechtsstellung der Partizipanten,
-9. der Erlass von Richtlinien zur Personalpolitik im Rahmen der
-Gesamtbankstrategie,
-10. der Erlass der Dienst- und Gehaltsordnung,
-11. die Behandlung und Kenntnisnahme von den Berichten des Inspektorates, der bankengesetzlichen Revisionsstelle sowie der Compliance,
+9. . . .8
+10.7 der Erlass des Reglementes über das Personal und die Vergütungen der Zürcher Kantonalbank,
+11. die Behandlung und Kenntnisnahme von den Berichten des Inspektorates, der bankengesetzlichen Revisionsstelle sowie der
+Compliance,
 12. der Erlass einer Kompetenzordnung für
 a. die Genehmigung von Darlehen und Krediten, die Übernahme
-von Emissionen und Privatplatzierungen sowie die Mitwirkung
-bei Syndikaten,
+von Emissionen und Privatplatzierungen sowie die Mitwirkung bei Syndikaten,
 b. die Anlage von Geldern bei in- und ausländischen Banken,
 c. den Kauf und Verkauf von Grundstücken sowie für Um- und
 Neubauten,
-d. die Abschreibung von Forderungen und Verlusten sowie die Anhebung und vergleichsweise Erledigung von Zivilprozessen,
+d. die Abschreibung von Forderungen und Verlusten sowie die
+Anhebung und vergleichsweise Erledigung von Zivilprozessen,
 
 4
 
@@ -183,9 +184,7 @@ zugeteilt sind.
 bestimmt, delegiert der Bankrat die operative Geschäftstätigkeit der
 Bank an die Generaldirektion.
 § 15. 1 Der Bankrat versammelt sich auf Einladung des Präsiden- Sitzungen
-ten, so oft es die Geschäfte erfordern, sowie auf Antrag von zwei
-Mitgliedern oder aufgrund eines Beschlusses der Generaldirektion,
-mindestens jedoch sechs Mal jährlich.
+ten, so oft es die Geschäfte erfordern, sowie auf Antrag von zwei Mitgliedern oder aufgrund eines Beschlusses der Generaldirektion, mindestens jedoch sechs Mal jährlich.
 2 Der Vorsitzende entscheidet über die Teilnahme der Mitglieder
 der Generaldirektion sowie in Absprache mit dem Vorsitzenden der
 Generaldirektion über die Teilnahme weiterer Personen.
@@ -204,7 +203,7 @@ geführt, woraus die Meinungsbildung ersichtlich wird. In Ausnahmefällen kann e
 Bankrat damit nicht eine andere Person betraut, die nicht Mitglied des
 Bankrates zu sein braucht.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 5
 
@@ -277,23 +276,22 @@ sowie die Anhebung und vergleichsweise Erledigung von Zivilprozessen im Rahmen d
 erfordern auf Einladung des Präsidenten. Es tagt zudem auf begründeten Antrag eines Mitgliedes des Bankpräsidiums oder der Generaldirektion. Der Präsident regelt mit dem Vorsitzenden der Generaldirektion die Teilnahme weiterer Mitglieder der Generaldirektion
 sowie anderer Personen.
 § 23. 1 Das Bankpräsidium ist beschlussfähig, wenn alle drei Mit- Beschlussglieder oder deren Ersatzleute anwesend sind. Die Teilnahme über fassung
-Telefon, Videokonferenz oder gleichwertige Kommunikationsmittel
-ist in Ausnahmefällen zulässig.
+Telefon, Videokonferenz oder gleichwertige Kommunikationsmittel ist
+in Ausnahmefällen zulässig.
 2 Die Beschlussfassung auf dem Zirkulationsweg ist zulässig, sofern
 nicht ein Mitglied des Bankpräsidiums die mündliche Beratung verlangt.
-3 Beschlüsse des Bankpräsidiums werden mit der absoluten Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit zählt
-die Stimme des Präsidenten doppelt.
+3 Beschlüsse des Bankpräsidiums werden mit der absoluten Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit zählt die
+Stimme des Präsidenten doppelt.
 § 24. In dringenden Fällen können ausnahmsweise zwei Mitglie- Beschlussder des Bankpräsidiums bei Abwesenheit des dritten Mitgliedes Ent- fassung
 dringenden
 scheidungen treffen, die in die Kompetenz des Bankpräsidiums fallen. in
 Fällen
-Diese Entscheidungen sind dem Bankpräsidium nachträglich zur
-Kenntnis zu bringen.
-§ 25. Über die Verhandlungen des Bankpräsidiums wird ein Pro- Protokoll
-tokoll geführt, woraus die Meinungsbildung ersichtlich wird. In Ausnahmefällen kann ein Bankpräsidiumsmitglied die wörtliche Protokollierung verlangen. Das Bankpräsidium bezeichnet den Protokollführer.
+Diese Entscheidungen sind dem Bankpräsidium nachträglich zur Kenntnis zu bringen.
+§ 25. Über die Verhandlungen des Bankpräsidiums wird ein Proto- Protokoll
+koll geführt, woraus die Meinungsbildung ersichtlich wird. In Ausnahmefällen kann ein Bankpräsidiumsmitglied die wörtliche Protokollierung verlangen. Das Bankpräsidium bezeichnet den Protokollführer.
 Dieser braucht nicht Mitglied des Bankpräsidiums zu sein.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 7
 
@@ -331,8 +329,9 @@ Rahmen des bankrätlichen Richtsatzes,
 15. der Erlass von allgemeinen Geschäftsbedingungen und Weisungen über die Abwicklung der Geschäfte,
 16. der Erlass eines Spezialreglementes über die Funktion Compliance, das der Genehmigung durch den Bankrat bedarf,
 17. der Erlass einer Compliance-Politik und die jährliche Berichterstattung über die Einhaltung der Compliance-Grundsätze innerhalb der Bank an das Bankpräsidium,
-18. die Abordnung von Vertretern der Bank in Organisationen, denen die Bank als Mitglied angehört, die nicht unter § 21 Ziff. 6
-dieses Reglementes fallen.
+18. die Abordnung von Vertretern der Bank in Organisationen, denen
+die Bank als Mitglied angehört, die nicht unter § 21 Ziff. 6 dieses
+Reglementes fallen.
 8
 
 Organisationsreglement ZKB
@@ -356,15 +355,14 @@ Verordnungen, Reglementen und Weisungen. Es koordiniert seine Befugnisse
 Tätigkeit mit der Revisionsstelle.
 2 Einzelheiten über Aufgaben und Kompetenzen sind in einem
 vom Bankrat zu erlassenden Spezialreglement geordnet.
-§ 30. Soweit es nach Gesetz und Reglement in seine Zuständig- Chefinspektor
-keit fällt, ernennt und entlässt der Chefinspektor das Personal des
-Inspektorates und legt dessen Entschädigung fest.
+§ 30. Soweit es nach Gesetz und Reglement in seine Zuständigkeit Chefinspektor
+fällt, ernennt und entlässt der Chefinspektor das Personal des Inspektorates und legt dessen Entschädigung fest.
 
 D. Verschiedenes
 § 31. Die Zeichnung für die Bank erfolgt kollektiv zu zweien. Die ZeichnungsGeneraldirektion regelt in einem Reglement die Abweichungen von berechtigung
 dieser Vorschrift. Dieses Reglement ist vom Bankrat und der Eidgenössischen Bankenkommission zu genehmigen.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 9
 
@@ -377,11 +375,10 @@ Geschäfte
 
 § 32. Sofern rasches Handeln im Interesse der Bank geboten ist
 und mit der Zustimmung der zuständigen Instanz gerechnet werden
-kann und ein Geschäft, ein Projekt oder eine Massnahme keine überdurchschnittliche Risiken enthält und marktkonform ist, darf vorbehältlich anders lautender Gesetzesbestimmungen oder anderer
-zwingender Vorschriften ein Geschäft, ein Projekt oder eine Massnahme von der nächst niedrigeren Instanz verbindlich abgeschlossen
-bzw. getroffen werden. Das Geschäft, Projekt bzw. die Massnahme
-sind bei der nächsten Gelegenheit der dafür formell zuständigen
-Instanz zur Kenntnis zu bringen.
+kann und ein Geschäft, ein Projekt oder eine Massnahme keine überdurchschnittliche Risiken enthält und marktkonform ist, darf vorbehältlich anders lautender Gesetzesbestimmungen oder anderer zwingender Vorschriften ein Geschäft, ein Projekt oder eine Massnahme
+von der nächst niedrigeren Instanz verbindlich abgeschlossen bzw. getroffen werden. Das Geschäft, Projekt bzw. die Massnahme sind bei
+der nächsten Gelegenheit der dafür formell zuständigen Instanz zur
+Kenntnis zu bringen.
 
 Ausstand
 
@@ -402,8 +399,9 @@ Gewinnablieferung
 
 § 35. 1 Die Bank übernimmt Zinsen und Kosten für die vom Kanton zur Beschaffung des Dotationskapitals begebenen Anleihen.
 2 Die Verzinsung des Dotationskapitals, das nicht durch Staatsanleihen beschafft wird, erfolgt gemäss Verständigung mit der Finanzdirektion und orientiert sich an den Konditionen des Kapitalmarktes.
-3 Der Anteil am jährlichen Reingewinn nach § 26 des Gesetzes
-über die Zürcher Kantonalbank2 wird nach Feststellung des Rechnungsergebnisses durch den Bankrat dem Kanton sowie den Gemeinden überwiesen.
+3 Der Anteil am jährlichen Reingewinn nach § 26 des Gesetzes über
+die Zürcher Kantonalbank2 wird nach Feststellung des Rechnungsergebnisses durch den Bankrat dem Kanton sowie den Gemeinden
+überwiesen.
 4 Für die Ausschüttung einer Dividende an die Partizipanten gilt
 der gleiche Zeitpunkt.
 
@@ -414,8 +412,8 @@ Aufhebung bisherigen Rechts
 Inkrafttreten/
 Ausführungsbestimmungen
 
-§ 37. 1 Dieses Organisationsreglement tritt nach der Genehmigung4 durch die Eidgenössische Bankenkommission am 1. Januar 2005
-in Kraft.
+§ 37. 1 Dieses Organisationsreglement tritt nach der Genehmigung4
+durch die Eidgenössische Bankenkommission am 1. Januar 2005 in Kraft.
 2 Der Bankrat, das Bankpräsidium und die Generaldirektion erlassen die für den Vollzug dieses Organisationsreglementes notwendigen
 Ausführungsbestimmungen.
 
@@ -441,8 +439,12 @@ LS 951.1.
 seit 8. Juni 2009.
 6 Aufgehoben durch B des Bankrates vom 28. August 2008 (OS 65, 160). In
 Kraft seit 8. Juni 2009.
+7 Fassung gemäss B des Bankrates vom 25. November 2010 (OS 66, 58). In Kraft
+seit 1. Januar 2011.
+8 Aufgehoben durch B des Bankrates vom 25. November 2010 (OS 66, 58). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 11
