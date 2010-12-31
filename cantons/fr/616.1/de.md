@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20093/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4623"
 format: "pdf"
 ---
@@ -39,31 +39,37 @@ Eine Subvention im Sinne dieses Gesetzes ist ein Beitrag, der einer
 Empfängerin oder einem Empfänger ausserhalb der Kantonsverwaltung
 gewährt wird, ohne dass der Staat eine direkte Gegenleistung erhält. Sie
 wird als Finanzhilfe, Abgeltung oder Individualbeitrag geleistet.
-
-1
-
-Subventionsgesetz
-
-616.1
-
 Art. 3
 b) Finanzhilfe
 Eine Finanzhilfe ist eine Subvention, die die Erfüllung von Aufgaben des
 öffentlichen Interesses gewährleisten oder fördern soll, welche die
 Empfängerin oder der Empfänger freiwillig übernimmt.
+
+1
+
+Subventionsgesetz
+
 Art. 4
+
+616.1
+
 c) Abgeltung
+
 Eine Abgeltung ist eine Subvention, die die finanziellen Lasten mildern
-oder ausgleichen soll, die sich aus der Erfüllung von Aufgaben ergeben,
-die das kantonale Recht vorschreibt oder überträgt.
+oder ausgleichen soll, die sich aus der Erfüllung von Aufgaben ergeben, die
+das kantonale Recht vorschreibt oder überträgt.
 Art. 5
+
 d) Individualbeitrag
+
 Ein Individualbeitrag ist eine Subvention, die der Staat zu einem sozialen
 oder kulturellen Zweck an Einzelpersonen ausrichtet, ohne dass
 vorausgesetzt wird, dass diese eine Aufgabe im öffentlichen Interesse
 erfüllen.
 Art. 6
+
 e) Ausnahmen
+
 Nicht als Subventionen im Sinne dieses Gesetzes gelten:
 a) Beiträge, die ausschliesslich von Dritten finanziert werden;
 b) Beteiligungen, die das Bundesrecht vorschreibt oder die im Rahmen
@@ -82,12 +88,7 @@ Bauwerken, die anhand eines Wettbewerbs ausgewählt wurden.
 Art. 7
 Verzeichnis der Subventionen
 Das Ausführungsreglement enthält ein Verzeichnis der Subventionen, das
-zwischen
-Finanzhilfen,
-Abgeltungen
-und
-Individualbeiträgen
-unterscheidet.
+zwischen Finanzhilfen, Abgeltungen und Individualbeiträgen unterscheidet.
 
 2
 
@@ -105,58 +106,58 @@ Kapitels.
 Art. 9
 Gesetzmässigkeit
 1 Subventionen müssen auf einem Gesetz beruhen.
-2 Einmalige Finanzhilfen von weniger als 100 000 Franken oder
-periodische Finanzhilfen von weniger als 20 000 Franken pro Jahr können
-jedoch auf Reglementsstufe vorgesehen werden.
+2 Einmalige Finanzhilfen von weniger als 100 000 Franken oder periodische
+Finanzhilfen von weniger als 20 000 Franken pro Jahr können jedoch auf
+Reglementsstufe vorgesehen werden.
 3 Gesetzliche Bestimmungen, mit denen Subventionen eingeführt werden,
 dürfen nur dann erlassen werden, wenn die Subventionen den Grundsätzen
 der Zweckmässigkeit und der Subsidiarität entsprechen.
 Art. 10
-
 Zweckmässigkeit
-
 1 Eine Subvention ist zweckmässig, wenn die folgenden Voraussetzungen
-
 erfüllt sind:
-a) Die Aufgabe, für die sie vorgesehen ist, entspricht einem
-ausreichenden öffentlichen Interesse.
+a) Die Aufgabe, für die sie vorgesehen ist, entspricht einem ausreichenden
+öffentlichen Interesse.
 b) Sie fügt sich in die Finanzpolitik des Staates ein.
 2 Eine Abgeltung ist zudem nur zweckmässig, wenn bei der Empfängerin
 oder dem Empfänger kein überwiegendes Eigeninteresse an der Erfüllung
 der Aufgabe besteht.
 Art. 11
 Subsidiarität
-1 Eine Subvention entspricht dem Subsidiaritätsprinzip, wenn die
-folgenden Voraussetzungen erfüllt sind:
+1 Eine Subvention entspricht dem Subsidiaritätsprinzip, wenn die folgenden
+Voraussetzungen erfüllt sind:
 a) Es können keine geeigneteren Formen staatlichen Handelns in Betracht
 gezogen werden.
 b) Die Subvention entspricht einer sinnvollen Aufgaben- und
 Lastenteilung zwischen Staat und Gemeinden.
 c) Es ist nicht zumutbar, dass die Aufgabe ohne finanzielle Beteiligung
 des Staates erfüllt wird.
-
+2 Eine Finanzhilfe entspricht dem Subsidiaritätsprinzip, wenn zudem die
+Aufgabe nicht auf andere Weise einfacher, wirksamer oder rationeller
+erfüllt werden kann.
 3
 
 616.1
 
 Subventionsgesetz
 
-2 Eine Finanzhilfe entspricht dem Subsidiaritätsprinzip, wenn zudem die
-
-Aufgabe nicht auf andere Weise einfacher, wirksamer oder rationeller
-erfüllt werden kann.
 Art. 12
+
 Anspruch auf Finanzhilfen
+
 Es besteht kein Anspruch auf Finanzhilfen.
 Gesetzesbestimmungen bleiben vorbehalten.
+Art. 13
 
 Anders
 
 lautende
 
-Art. 13
 Inhalt der Rechtsgrundlagen
-1 Die gesetzlichen Bestimmungen über die Subventionen müssen
+
+1
+
+Die gesetzlichen Bestimmungen über die Subventionen müssen
 insbesondere Folgendes festlegen:
 a) die Zielsetzungen;
 b) die Aufgaben und Leistungen, für die die Subventionen vorgesehen
@@ -169,8 +170,8 @@ g) die Grundlagen und Modalitäten für die Berechnung der Subventionen
 nach den in den Artikeln 16 und 17 festgelegten Grundsätzen;
 h) wenn dies möglich ist, den Mindestbetrag der Subvention oder der
 anrechenbaren Ausgaben;
-i) die für den Entscheid über die Gewährung der Subventionen und für
-die Nachkontrolle zuständige Behörde.
+i) die für den Entscheid über die Gewährung der Subventionen und für die
+Nachkontrolle zuständige Behörde.
 2 Unter Vorbehalt von Artikel 9 Abs. 2 sind die in den Buchstaben a–e
 bezeichneten Punkte in Gesetzen zu regeln.
 Art. 14
@@ -180,35 +181,49 @@ festgelegt ist und die vom Kanton und den Gemeinden gemeinsam
 finanziert werden, können nur durch eine Revision des betreffenden
 Gesetzes geändert werden.
 Art. 15
-Formen der Subventionen
-1 Subventionen können als nicht rückzahlbare Beiträge, als Darlehen zu
-Vorzugsbedingungen oder als Bürgschaften gewährt werden.
 
+Formen der Subventionen
+
+1 Subventionen können als nicht rückzahlbare Beiträge, als Darlehen zu
+
+Vorzugsbedingungen oder als Bürgschaften gewährt werden.
+2 Nicht rückzahlbare Beiträge dürfen nur in Betracht gezogen werden, wenn
+
+die andern Formen der Hilfen ungeeignet oder ungenügend sind.
+Art. 16
+
+Festsetzung der Subventionen
+
+1 In der Regel ist bei der Festsetzung der Subventionen insbesondere auf
+
+die Finanzkraft der Empfängerin oder des Empfängers abzustellen. Für
 4
 
 Subventionsgesetz
 
 616.1
 
-2
-
-Nicht rückzahlbare Beiträge dürfen nur in Betracht gezogen werden,
-wenn die andern Formen der Hilfen ungeeignet oder ungenügend sind.
-Art. 16
-Festsetzung der Subventionen
-1 In der Regel ist bei der Festsetzung der Subventionen insbesondere auf
-die Finanzkraft der Empfängerin oder des Empfängers abzustellen.
+Subventionen, die Gemeinden oder Gemeindeverbindungen gewährt
+werden, bleibt die Gesetzgebung über den interkommunalen
+Finanzausgleich vorbehalten.
 2 Finanzhilfen müssen zudem nach ihrem Förderungscharakter und nach
 dem Interesse des Staates an der Sicherstellung oder Förderung einer
 Aufgabenerfüllung festgesetzt werden.
 Art. 17
+
 Berechnungsart der Subventionen
+
 1 Die Subventionen müssen insbesondere durch Pauschalen, Globalbeträge,
+
 Höchstbeträge oder ausnahmsweise Höchstsätze begrenzt werden.
 2 Wird die Subvention prozentual festgelegt, so muss der Höchstbetrag der
 anrechenbaren Ausgaben in der Regel im Voraus bestimmt werden.
 Art. 18
+
 Subventionen nach erbrachten Leistungen
+
+1
+
 Wenn immer möglich, muss die Gewährung von Pauschal- oder
 Globalbeträgen, die sich auf die erbrachte Leistung beziehen, vorgezogen
 werden, wenn diese Form einen besseren Zielerreichungsgrad bewirkt.
@@ -216,21 +231,27 @@ werden, wenn diese Form einen besseren Zielerreichungsgrad bewirkt.
 gewährt, der die qualitativen und quantitativen Anforderungen an die zu
 erbringenden Leistungen festlegt. Dieses Gesetz ist auf solche
 Subventionierungen anwendbar.
-1
-
 Art. 19
 Zeitliche Beschränkung der Gewährung
 Die Subventionen müssen in der Regel für eine beschränkte Dauer gewährt
 werden.
 Art. 20
+
 Nichtindexierung
+
 1 Unter Vorbehalt anders lautender, ausdrücklicher Gesetzesbestimmungen
+
 werden die Subventionen nicht indexiert.
 2 Sie können hingegen periodisch der Preisentwicklung angepasst werden.
 Art. 21
 Anpassung an die finanziellen Möglichkeiten des Staates
 1 Das Gesamtvolumen der Subventionen für Funktionsausgaben muss den
 finanziellen Möglichkeiten des Staates entsprechen.
+2 Sollte das Gesamtvolumen der veranschlagten Nettosubventionen für
+Funktionsausgaben 41 % des gesamten kantonalen Steueraufkommens
+erreichen, so beantragt der Staatsrat dem Grossen Rat Änderungen von
+gesetzlichen Bestimmungen über Subventionen. Der Staatsrat regelt den
+Vollzug dieser Bestimmung im Einzelnen.
 
 5
 
@@ -238,13 +259,6 @@ Subventionsgesetz
 
 616.1
 
-2
-
-Sollte das Gesamtvolumen der veranschlagten Nettosubventionen für
-Funktionsausgaben 41 % des gesamten kantonalen Steueraufkommens
-erreichen, so beantragt der Staatsrat dem Grossen Rat Änderungen von
-gesetzlichen Bestimmungen über Subventionen. Der Staatsrat regelt den
-Vollzug dieser Bestimmung im Einzelnen.
 3. KAPITEL
 Unmittelbar auf die Subventionen anwendbare Bestimmungen
 1. Allgemeine Grundsätze
@@ -253,17 +267,20 @@ Anrechenbare Ausgaben
 1 Anrechenbar sind nur Ausgaben, die tatsächlich entstanden sind und die
 für die wirtschaftliche und rationelle Erfüllung der Aufgabe erforderlich
 sind.
-2 Ausgaben, die die vom Staat angewandten Normen übersteigen, sind
-nicht anrechenbar.
-3 Mehrkosten aus nachträglichen Änderungen des bewilligten Projektes
-sind nicht anrechenbar. Dies gilt nicht für Kosten, die Gegenstand eines
+2 Ausgaben, die die vom Staat angewandten Normen übersteigen, sind nicht
+anrechenbar.
+3 Mehrkosten aus nachträglichen Änderungen des bewilligten Projektes sind
+nicht anrechenbar. Dies gilt nicht für Kosten, die Gegenstand eines
 besonderen Entscheids waren.
 4
 Kapitalzinsen werden bei Subventionen für Bauwerke nicht
 berücksichtigt.
 Art. 23
+
 Höchstsatz
+
 1 Der Gesamtbetrag der von der öffentlichen Hand gewährten Finanzhilfen
+
 und Abgeltungen für ein bestimmtes Objekt darf 80 % der anrechenbaren
 Ausgaben nicht übersteigen. Der Absatz 2 und die Spezialgesetzgebung
 sind vorbehalten.
@@ -276,21 +293,21 @@ getätigte Anschaffungen geleistet.
 Vorbereitung einer Anschaffung bewilligen, wenn das Abwarten der
 Prüfung des Dossiers schwerwiegende Nachteile bewirken würde. Diese
 Bewilligung verleiht keinen Anspruch auf eine Subvention.
-
-6
-
-Subventionsgesetz
-
-616.1
-
 Art. 25
 Mehrfache Subventionen
 1 Wer für das gleiche Vorhaben um mehrere kantonale Subventionen
 nachsucht, teilt dies den betroffenen Behörden mit. Wird dies unterlassen,
 so können die Subventionen zurückgefordert werden.
-2 Die Koordination des Verfahrens obliegt in der Regel derjenigen
-Behörde, die voraussichtlich die grösste Subvention gewährt.
+2 Die Koordination des Verfahrens obliegt in der Regel derjenigen Behörde,
+die voraussichtlich die grösste Subvention gewährt.
+
+6
+
+Subventionsgesetz
+
 Art. 26
+
+616.1
 
 Rechtsform
 
@@ -317,23 +334,21 @@ gegebenenfalls die Dauer der Hilfe.
 2
 
 Art. 27
+
 Anwendbares Recht
+
 Gesuche um Subventionen sind nach dem Recht zu beurteilen, das im
 Zeitpunkt gilt, in dem das Gesuch eingereicht wird.
 2. Voraussetzungen für die Gewährung
 Art. 28
+
 Allgemeine Voraussetzungen
+
+1
+
 Für die Gewährung von Subventionen müssen folgende allgemeine
 Voraussetzungen erfüllt sein:
 a) Es besteht eine genügende Rechtsgrundlage.
-1
-
-7
-
-Subventionsgesetz
-
-616.1
-
 b) Die Gesuchstellerin oder der Gesuchsteller reicht bei der zuständigen
 Behörde ein schriftliches Gesuch ein.
 c) Sie oder er garantiert eine sachgerechte Aufgabenerfüllung und ist in
@@ -341,6 +356,12 @@ der Lage, die entsprechenden Bedingungen und Auflagen zu erfüllen.
 d) Sie oder er weist nach, dass eigene Finanzierungsmöglichkeiten
 vollumfänglich genutzt werden.
 2 Finanzhilfen können nur gewährt werden, wenn zusätzlich:
+7
+
+Subventionsgesetz
+
+616.1
+
 a) die Aufgabe ohne die Finanzhilfe nicht hinreichend erfüllt werden
 kann;
 b) die Gesuchstellerin oder der Gesuchsteller eine Eigenleistung erbringt,
@@ -376,26 +397,27 @@ Jahresrechnungen, Bilanzen und Budgets, ihr Organigramm sowie die
 Besoldungsordnung für ihr Personal offen zu legen. Die Bestimmungen
 über die Auskunftspflicht im Gesetz über die Gemeinden bleiben
 vorbehalten.
+3 Diese Pflichten bestehen auch nach Gewährung der Subvention weiter,
+sofern Kontrollen nötig sind.
+3. Verwaltung der Subventionen und periodische Kontrollen
+Art. 32
 
+Bindung der Verpflichtungen an die verfügbaren Kredite
+
+1
+
+Mit Ausnahme von Fällen, in denen die Gesuchstellerin oder der
+Gesuchsteller einen Anspruch auf einen Individualbeitrag geltend machen
+kann, können Subventionen grundsätzlich nur im Rahmen der vom Grossen
+Rat bewilligten Verpflichtungs- oder Voranschlagskredite gewährt werden.
 8
 
 Subventionsgesetz
 
 616.1
 
-3 Diese Pflichten bestehen auch nach Gewährung der Subvention weiter,
-
-sofern Kontrollen nötig sind.
-
-3. Verwaltung der Subventionen und periodische Kontrollen
-Art. 32
-Bindung der Verpflichtungen an die verfügbaren Kredite
-1 Mit Ausnahme von Fällen, in denen die Gesuchstellerin oder der
-Gesuchsteller einen Anspruch auf einen Individualbeitrag geltend machen
-kann, können Subventionen grundsätzlich nur im Rahmen der vom
-Grossen Rat bewilligten Verpflichtungs- oder Voranschlagskredite
-gewährt werden. Wenn nötig werden auch die im Finanzplan vorgesehenen
-Beträge berücksichtigt.
+Wenn nötig werden auch die im Finanzplan vorgesehenen Beträge
+berücksichtigt.
 2 Übersteigen die eingereichten Gesuche das Kreditvolumen, so erstellt die
 zuständige Direktion eine Prioritätenordnung für die hängigen und die
 später eingereichten Gesuche.
@@ -405,8 +427,12 @@ a) bleiben hängig bis zur Eröffnung eines neuen Verpflichtungskredites
 oder bis ein neuer Voranschlagskredit zur Verfügung steht, oder
 b) werden abgewiesen.
 Art. 33
+
 Zahlung der Subventionen
-1 Der Zahlungstermin der Subventionen muss den Verpflichtungen
+
+1
+
+Der Zahlungstermin der Subventionen muss den Verpflichtungen
 entsprechen, die gegenüber der Empfängerin oder dem Empfänger
 eingegangen wurden.
 2 Der Staatsrat kann die Zahlungen ausnahmsweise zeitlich staffeln.
@@ -414,21 +440,19 @@ eingegangen wurden.
 geleisteten Abgeltungen um einen vom Staatsrat festgelegten Verzugszins
 erhöht.
 Art. 34
+
 Teilzahlungen
+
 Im Rahmen der Voranschlagskredite können je nach Stand der
 Aufgabenerfüllung Teilzahlungen von bis zu 80 % der zugesicherten
 Subvention geleistet werden. Der Restbetrag wird nach Vorlegen der
 Schlussabrechnung und gemäss den tatsächlichen Ausgaben ausbezahlt.
-
-9
-
-Subventionsgesetz
-
-616.1
-
 Art. 35
+
 Periodische Überprüfung der Subventionen
+
 1 Die Subventionen werden periodisch, mindestens alle sechs Jahre, auf
+
 ihre Notwendigkeit, ihren Nutzen, ihre Wirksamkeit und ihre
 Wirtschaftlichkeit hin geprüft. Dabei muss auch geprüft werden, ob die
 gesetzlichen Bestimmungen über die Subventionen mit den in diesem
@@ -437,6 +461,13 @@ Vollzugsmodalitäten dieser Bestimmung fest.
 2 Der Staatsrat trifft die in seiner Kompetenz stehenden Massnahmen und
 beantragt dem Grossen Rat gegebenenfalls die Anpassung oder Aufhebung
 von Subventionen, die den Anforderungen nach Absatz 1 nicht genügen.
+
+9
+
+Subventionsgesetz
+
+616.1
+
 4. Nachkontrolle
 Art. 36
 
@@ -467,26 +498,27 @@ zurückfordern, wenn eine subventionierte bewegliche oder unbewegliche
 Sache ihrem Zweck entfremdet oder veräussert wurde. Die Rückforderung
 wird im Verhältnis zur Dauer, während der die Sache zweckentsprechend
 verwendet wurde, ermässigt.
+3 Hat die Empfängerin oder der Empfänger schuldhaft gehandelt oder
+rechtfertigen es andere Umstände, so erhebt die zuständige Behörde zudem
+einen vom Staatsrat festgesetzten Zins.
+Art. 38
+
+b) Ausnahmen
+
+1 Die zuständige Behörde verzichtet auf den Widerruf ihres Entscheids oder
+
+auf die Kündigung des Subventionsvertrags für eine von ihr unrechtmässig
+zugesicherte oder ausgerichtete Subvention, wenn:
+a) die Empfängerin oder der Empfänger auf Grund des Entscheids
+Massnahmen getroffen hat, die nicht ohne kaum zumutbare finanzielle
+Einbussen rückgängig gemacht werden können;
+
 10
 
 Subventionsgesetz
 
 616.1
 
-3
-
-Hat die Empfängerin oder der Empfänger schuldhaft gehandelt oder
-rechtfertigen es andere Umstände, so erhebt die zuständige Behörde zudem
-einen vom Staatsrat festgesetzten Zins.
-
-Art. 38
-b) Ausnahmen
-1 Die zuständige Behörde verzichtet auf den Widerruf ihres Entscheids
-oder auf die Kündigung des Subventionsvertrags für eine von ihr
-unrechtmässig zugesicherte oder ausgerichtete Subvention, wenn:
-a) die Empfängerin oder der Empfänger auf Grund des Entscheids
-Massnahmen getroffen hat, die nicht ohne kaum zumutbare finanzielle
-Einbussen rückgängig gemacht werden können;
 b) die Rechtsverletzung für die Empfängerin oder den Empfänger schwer
 erkennbar war, oder wenn
 c) die unrichtige oder unvollständige Feststellung des Sachverhalts nicht
@@ -502,7 +534,7 @@ Verpflichtungen der früheren Empfängerin oder des früheren Empfängers
 5. Verjährung, Rechtsmittel und Strafbestimmungen
 Art. 39
 Verjährung
-1 Forderungen aus Subventionen verjähren fünf Jahre nach ihrer
+Forderungen aus Subventionen verjähren fünf Jahre nach ihrer
 Entstehung.
 2 Der Anspruch auf Rückerstattung einer Subvention verjährt ein Jahr
 nachdem die zuständige Behörde vom Rechtsgrund des Anspruchs
@@ -510,12 +542,7 @@ Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach seiner
 Entstehung.
 3 Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das
 Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese Frist.
-
-11
-
-Subventionsgesetz
-
-616.1
+1
 
 Art. 40
 Rechtsmittel
@@ -523,42 +550,48 @@ Entscheide, die in Anwendung dieses Gesetzes getroffen werden, können
 mit Beschwerde nach dem Gesetz über die Verwaltungsrechtspflege
 angefochten werden.
 Art. 41
+
 Strafbestimmungen
-1 Wer zur Erlangung einer Subvention über erhebliche Tatsachen
+
+1
+
+Wer zur Erlangung einer Subvention über erhebliche Tatsachen
 vorsätzlich oder grobfahrlässig unrichtige oder unvollständige Angaben
 macht oder solche Tatsachen verschweigt, wird mit einer Busse bis zu
 20 000 Franken bestraft.
 2 Wer aus Eigennutz handelt, wird mit einer Busse bis zu 50 000 Franken
 bestraft.
-3 Zuwiderhandlungen werden nach der Strafprozessordnung verfolgt und
-beurteilt.
+3 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
+11
+
+Subventionsgesetz
+
+616.1
+
 4. KAPITEL
 Schlussbestimmungen
 Art. 42
 Übergangsbestimmungen
-Dieses Gesetz gilt für alle Subventionsgesuche, die nach seinem
+1 Dieses Gesetz gilt für alle Subventionsgesuche, die nach seinem
 Inkrafttreten eingereicht werden.
 2 Nach Ablauf einer Frist von drei Jahren seit dem Inkrafttreten dieses
 Gesetzes können Subventionen ohne genügende Rechtsgrundlage nicht
 mehr ausgerichtet werden.
 3 Öffentlich-rechtliche Verträge, die diesem Gesetz widersprechen, müssen
 angepasst werden, sofern und sobald es die Vertragsbedingungen erlauben.
-1
-
 Art. 43
+
 Anpassung der Spezialgesetzgebung
+
 Die Spezialgesetzgebung wird im Rahmen der in Artikel 35 festgelegten
 periodischen Überprüfungen der Subventionen angepasst.
 Art. 44
+
 Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt
-das Datum des Inkrafttretens fest. 1)
+
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
+Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.3.2000).
 
 12
-
-Subventionsgesetz
-
-616.1
-
-13
