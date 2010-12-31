@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20090901-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ Testo originale
 0.740.72
 
 Accordo
-fra la Confederazione Svizzera e la Comunità europea
+fra la Confederazione Svizzera e la Comunità europea1
 sul trasporto di merci e di passeggeri su strada
 e per ferrovia
 Concluso il 21 giugno 1999
-Approvato dall’Assemblea federale l’8 ottobre 19991
+Approvato dall’Assemblea federale l’8 ottobre 19992
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° settembre 2009)
+(Stato 1° gennaio 2011)
 
 La Confederazione Svizzera,
 in appresso denominata «la Svizzera»,
@@ -31,7 +31,7 @@ in appresso denominata «la Comunità»,
 entrambe denominate in appresso «le parti contraenti»,
 consapevoli del reciproco interesse delle parti contraenti nel promuovere la cooperazione e gli scambi, in particolare attraverso la reciproca concessione dell’accesso ai
 rispettivi mercati dei trasporti, come previsto dall’articolo 13 dell’Accordo del
-2 maggio 19922 fra la Comunità economica europea e la Confederazione Svizzera
+2 maggio 19923 fra la Comunità economica europea e la Confederazione Svizzera
 sul trasporto di merci su strada e per ferrovia, in appresso denominato «l’Accordo
 del 1992»,
 desiderose di sviluppare una politica dei trasporti coordinata allo scopo di incoraggiare l’uso di mezzi di trasporto di merci e passeggeri più rispettosi dell’ambiente,
@@ -44,9 +44,11 @@ convengono quanto segue:
 
 RU 2002 1649; FF 1999 5092
 1
-Art. 1 cpv. 1 lett. f del DC dell’8 ott. 1999 (RU 2002 1527).
+Attualmente Unione europea.
 2
-RS 0.740.71
+Art. 1 cpv. 1 lett. f del DC dell’8 ott. 1999 (RU 2002 1527).
+3
+[RU 1993 1198]
 
 1
 
@@ -331,7 +333,7 @@ Trasporti di merci fra i territori delle parti contraenti
 1. I trasporti internazionali di merci su strada eseguiti per conto terzi e i viaggi dei
 veicoli a vuoto fra i territori delle parti contraenti sono effettuati dietro rilascio della
 licenza comunitaria per i trasportatori comunitari istituita dal regolamento (CEE)
-n. 881/923, il cui modello figura all’allegato 3, e dietro rilascio, per i trasportatori
+n. 881/924, il cui modello figura all’allegato 3, e dietro rilascio, per i trasportatori
 svizzeri, di un’autorizzazione svizzera analoga.
 2. Le licenze così rilasciate sostituiscono, per i trasporti che rientrano nel campo
 d’applicazione del presente Accordo, le autorizzazioni bilaterali scambiate fra gli
@@ -342,7 +344,7 @@ da ogni autorizzazione di trasporto.
 4. Le procedure in materia di rilascio, uso, rinnovo e ritiro delle licenze e le procedure relative all’assistenza reciproca sono disciplinate dalle disposizioni del regolamento (CEE) n. 881/92 per i trasportatori comunitari e da equivalenti disposizioni
 svizzere.
 
-3
+4
 
 6
 
@@ -897,7 +899,7 @@ pesi e dimensioni massimi;
 –
 
 riduzione dei controlli alle frontiere per i trasporti ferroviari e trasferimento
-di tali controlli al luogo di imbarco o di sbarco, conformemente alla Convenzione, del 20 maggio 19874 tra la Comunità economica europea e la
+di tali controlli al luogo di imbarco o di sbarco, conformemente alla Convenzione, del 20 maggio 19875 tra la Comunità economica europea e la
 Svizzera nonché tra i paesi dell’AELS, relativa ad un regime comune di
 transito;
 
@@ -932,7 +934,7 @@ Art. 38
 Principi
 
 1. I sistemi di tariffazione si basano sui principi enunciati nell’articolo 32, in particolare la non discriminazione, la proporzionalità e la trasparenza.
-4
+5
 
 RS 0.631.242.04
 
@@ -1069,8 +1071,8 @@ Art. 43
 Agevolazione dei controlli alle frontiere
 
 1. Le parti contraenti si impegnano a snellire e a semplificare le formalità che gravano sul trasporto, in particolare in campo doganale.
-2. L’Accordo del 21 novembre 19905 tra la Comunità economica europea e la Confederazione Svizzera riguardante l’agevolazione dei controlli e delle formalità nei
-trasporti di merci, la Convenzione del 20 maggio 19876 relativa ad un regime comune di transito e, per il trasporto ferroviario, l’Accordo fra imprese ferroviarie relativo
+2. L’Accordo del 21 novembre 19906 tra la Comunità economica europea e la Confederazione Svizzera riguardante l’agevolazione dei controlli e delle formalità nei
+trasporti di merci, la Convenzione del 20 maggio 19877 relativa ad un regime comune di transito e, per il trasporto ferroviario, l’Accordo fra imprese ferroviarie relativo
 all’ispezione tecnica per la cessione di carri merci nel trasporto internazionale,
 servono come base per le misure adottate dalle parti contraenti in applicazione del
 paragrafo 1.
@@ -1089,8 +1091,8 @@ scadenze regolari.
 verificata a partire dalla data della prima messa in circolazione figurante su detta
 carta oppure, ove del caso, sulla base di un documento aggiuntivo speciale, redatto
 dalle autorità competenti dello Stato di rilascio.
-5
 6
+7
 
 20
 
@@ -1358,27 +1360,27 @@ Accordo sul trasporto di merci e passeggeri su strada e per ferrovia;
 
 –
 
-Accordo sulla libera circolazione delle persone7;
+Accordo sulla libera circolazione delle persone8;
 
 –
 
-Accordo sul trasporto aereo8;
+Accordo sul trasporto aereo9;
 
 –
 
-Accordo sul commercio di prodotti agricoli9;
+Accordo sul commercio di prodotti agricoli10;
 
 –
 
-Accordo sul riconoscimento reciproco in materia di valutazione della conformità10;
+Accordo sul riconoscimento reciproco in materia di valutazione della conformità11;
 
 –
 
-Accordo su alcuni aspetti degli appalti pubblici11;
+Accordo su alcuni aspetti degli appalti pubblici12;
 
 –
 
-Accordo sulla cooperazione scientifica e tecnologica12.
+Accordo sulla cooperazione scientifica e tecnologica13.
 
 2. Il presente Accordo è concluso per un periodo iniziale di sette anni ed è rinnovato
 a tempo indeterminato tranne se la Comunità o la Svizzera notificano all’altra parte
@@ -1402,12 +1404,12 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-7
 8
 9
 10
 11
 12
+13
 
 26
 
@@ -1482,80 +1484,78 @@ Modalità di applicazione delle tariffe di cui all’articolo 40.
 
 Ordinamento generale e trasporto combinato
 
-Allegato 113
+Allegato 114
 
 Disposizioni applicabili
-Conformemente all’articolo 52, paragrafo 6, del presente Accordo la Svizzera
-applica disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
+Conformemente all’articolo 52 paragrafo 6 del presente Accordo la Svizzera applica
+disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
 Disposizioni pertinenti del diritto comunitario
 
 Sezione 1: Accesso alla professione
 Direttiva 96/26/CE del Consiglio, del 29 aprile 1996, riguardante l’accesso alla
-professione di trasportatore su strada di merci e di passeggeri, nonché il riconoscimento reciproco di diplomi, certificati e altri titoli allo scopo di favorire
-l’esercizio effettivo della libertà di stabilimento di detti trasportatori nel settore dei
-trasporti nazionali ed internazionali (GU L 124 del 23.5.1996, pag. 1), modificata da
-ultimo dalla direttiva 98/76/CE del Consiglio del 1° ottobre 1998 (GU L 277 del
+professione di trasportatore su strada di merci e di passeggeri, nonché il riconoscimento reciproco di diplomi, certificati e altri titoli allo scopo di favorire l’esercizio
+effettivo della libertà di stabilimento di detti trasportatori nel settore dei trasporti
+nazionali ed internazionali (GU L 124 del 23.5.1996, pag. 1), modificata da ultimo
+dalla direttiva 98/76/CE del Consiglio del 1° ottobre 1998 (GU L 277 del
 14.10.1998, pag. 17).
 
 Sezione 2: Norme sociali
-Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo
-all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370 del
-31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE) n. 1360/2002 della
-Commissione del 13 giugno 2002 (GU L 207 del 5.8.2002, pag. 1).
-Regolamento (CEE) n. 3820/85 del Consiglio, del 20 dicembre 1985, relativo
-all’armonizzazione di talune disposizioni in materia sociale nel settore dei trasporti
-su strada (GU L 370 del 31.12.1985, pag. 1) o regole equivalenti stabilite
-dall’accordo AETR, ivi compresi i suoi emendamenti.
-Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio, del
-1° marzo 2002, che modifica i regolamenti (CEE) n. 881/92 e (CEE) n. 3118/93 del
-Consiglio al fine di istituire un attestato di conducente (GU L 76 del 19.3.2002,
-pag. 1).
+Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370 del 31.12.1985,
+pag. 8), modificato da ultimo dal regolamento (CE) n. 68/2009 della Commissione
+del 23 gennaio 2009 (GU L 21, 24.1.2009, pag. 3).
+Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio, del 1° marzo 2002, che modifica i regolamenti (CEE) n. 881/92 e (CEE) n. 3118/93 del Consiglio al fine di istituire un attestato di conducente (GU L 76 del 19.3.2002, pag. 1).
 Ai fini del presente Accordo:
-
-13
-
-28
-
 a.
 
 è applicabile solo l’articolo 1 del regolamento (CE) n. 484/2002;
 
 b.
 
-la Comunità europea e la Confederazione elvetica esentano dall’obbligo di
+la Comunità europea e la Confederazione Svizzera esentano dall’obbligo di
 essere muniti dell’attestato di conducente i cittadini della Confederazione
-elvetica, degli Stati membri della Comunità europea e degli Stati membri
+Svizzera, degli Stati membri della Comunità europea e degli Stati membri
 dello Spazio economico europeo;
-
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2009 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 17 giu. 2009, in vigore dal 10 set. 2009 (RU 2009 3157).
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 c.
 
-0.740.72
-
-la Confederazione elvetica potrà esentare cittadini di altri Stati, diversi da
+la Confederazione Svizzera può esentare cittadini di altri Stati, diversi da
 quelli menzionati alla lettera b), dall’obbligo di essere muniti dell’attestato
 di conducente solo previa consultazione e accordo della Comunità europea.
 
+Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003,
+sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli
+stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE)
+14
+
+28
+
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2010 del Comitato dei trasporti terrestri
+Comunità/Svizzera del 22 dic. 2010, in vigore dal 1° gen. 2011(RU 2011 611).
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
+3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
 Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006,
 sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE)
 n. 3821/85 del Consiglio relativi a disposizioni in materia sociale nel settore dei
 trasporti su strada e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102
-dell’11.4.2006, pag. 35)
-Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003,
-sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli
-stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE)
-3820/85 del Consiglio e la direttivia 91/439/CEE del Consiglio e che abroga la
-direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4)
+dell’ 11.4.2006, pag. 35).
+Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del
+15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale
+nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE)
+n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 del 11.4.2006, pag. 1).
+Regolamento (CE) n. 68/2009 della Commissione, del 23 gennaio 2009, che adegua
+per la nona volta al progresso tecnico il regolamento (CEE) n. 3821/85 del Consiglio
+relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 21 del
+24.1.2009, pag. 3).
 
 Sezione 3: Norme tecniche
 Veicoli a motore
 Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo al riconoscimento intracomunitario del segno distintivo dello Stato membro di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del 10.11.1998, pag. 1).
 Direttiva 91/542/CEE del Consiglio, del 1° ottobre 1991, che modifica la direttiva
-88/77/CEE concernente il ravvicinamento delle legislazioni degli Stati Membri
+88/77/CEE concernente il ravvicinamento delle legislazioni degli Stati membri
 relative ai provvedimenti da prendere contro l’emissione di gas inquinanti prodotti
 dai motori ad accensione spontanea destinati alla propulsione di veicoli (GU L 295
 del 25.10.1991, pag. 1).
@@ -1571,61 +1571,186 @@ Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la diretti
 70/157/CEE concernente il ravvicinamento delle legislazioni degli Stati membri
 relative al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a
 motore (GU L 371 del 19.12.1992, pag. 1).
-Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni
-veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel
-traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata da ultimo dalla direttiva
-2002/7/CE del Parlamento europeo e del Consiglio del 18 febbraio 2002 (GU L 67
-del 9.3.2002, pag. 47).
-
-29
+Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel
+traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico interna29
 
 0.740.72
 
 Ordinamento generale e trasporto combinato
 
-Direttiva 96/96/CE del Consiglio, del 20 dicembre 1996, concernente il ravvicinamento delle legislazioni degli Stati membri relative al controllo tecnico dei veicoli a
-motore e dei loro rimorchi (GU L 46 del 17.2.1997, pag. 1), modificata da ultimo
-dalla direttiva 2003/27/CE della Commissione del 13 aprile 2003 (GU L 90
-dell’8.4.2003, pag. 41).
+zionale (GU L 235 del 17.9.1996, pag. 59), modificata da ultimo dalla direttiva
+2002/7/CE del Parlamento europeo e del Consiglio del 18 febbraio 2002 (GU L 67
+del 9.3.2002, pag. 47).
 Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno 2000,
-relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1)
+relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1).
 Direttiva 2003/20/CE del Parlamento europeo e del Consiglio, dell’8 aprile 2003,
 che modifica la direttiva 91/671/CEE del Consiglio per il ravvicinamento delle
 legislazioni degli Stati membri relative all’uso obbligatorio delle cinture di sicurezza
 sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
 Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua al progresso
 tecnico la direttiva 2000/30/CE del Parlamento europeo e del Consiglio relativamente ai limitatori di velocità e alle emissioni di gas di scarico dei veicoli commerciali
-(GU L 90 dell’8.4.2003, pag. 37)
-Trasporto su strada di merci pericolose
-Direttiva 94/55/CE del Consiglio, del 21 novembre 1994, concernente il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci pericolose
-su strada (GU L 319 del 12.12.1994, pag. 7), modificata da ultimo dalla direttiva
-2006/89/CE della Commissione del 3 novembre 2006 (GU L 305 del 4.11.2006,
-pag. 4).
+(GU L 90 dell’8.4.2003, pag. 37).
+Direttiva 2009/40/CE del Parlamento europeo e del Consiglio, del 6 maggio 2009,
+concernente il controllo tecnico dei veicoli a motore e dei loro rimorchi (rifusione;
+GU L 141 del 6.6.2009, pag. 12).
+Trasporto di merci pericolose
 Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure
-uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU
-L 249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2008/54/CE del
+uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L
+249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2008/54/CE del
 Parlamento europeo e del Consiglio del 17 giugno 2008 (GU L 162 del 21.6.2008,
 pag. 11).
-Trasporto per ferrovia di merci pericolose
-Direttiva 96/49/CE del Consiglio, del 23 luglio 1996, per il ravvicinamento delle
-legislazioni degli Stati membri relative al trasporto di merci pericolose per ferrovia
-(GU L 235 del 17.9.1996, pag. 25), modificata da ultimo dalla direttiva 2006/90/CE
-della Commissione del 3 novembre 2006 (GU L 305 del 4.11.2006, pag. 6).
-Consulenti in materia di sicurezza
-Direttiva 96/35/CE del Consiglio, del 3 giugno 1996, relativa alla designazione e
-alla qualificazione professionale dei consulenti per la sicurezza dei trasporti su
-strada, per ferrovia o per via navigabile di merci pericolose (GU L 145 del
-19.6.1996, pag. 10).
-Direttiva 2000/18/CE del Parlamento europeo e del Consiglio, del 17 aprile 2000,
-relativa alle prescrizioni minime applicabili all’esame di consulente per la sicurezza
-dei trasporti su strada, per ferrovia e per via navigabile di merci pericolose (GU
-L 118 del 19.5.2000, pag. 41).
+Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre
+2008, relativa al trasporto interno di merci pericolose (GU L 260, 30.9.2008, pag.
+13).
+Ai fini del presente Accordo le seguenti deroghe alla direttiva 2008/68/CE si applicano in Svizzera:
 
+1. Trasporto su strada
+Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della direttiva
+2008/68/CE del 24 settembre 2008 relativa al trasporto interno di merci pericolose
+RO-a-CH-1
+Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (N° ONU
+1202) in container cisterna.
+Riferimento all’allegato I sezione I.1 della presente direttiva: 1.1.3.6 e 6.8
+Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per
+unità di trasporto, norme relative alla costruzione di cisterne.
+Contenuto della normativa nazionale: container cisterna non costruiti ai sensi del
+punto 6.8 ma secondo la normativa nazionale, con una capacità pari o inferiore a
 30
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
+
+1210 litri e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202 possono beneficiare delle esenzioni di cui al
+n. 1.1.3.6 dell’ADR.
+Riferimento iniziale alla normativa nazionale: appendice 1.1.3.6.3 (b) e 6.14
+dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RO-a-CH-2
+Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6.
+Riferimento all’allegato I sezione I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
+Contenuto dell’allegato della direttiva: obbligo di avere un documento di trasporto.
+Contenuto della normativa nazionale: il trasporto di container vuoti non puliti appartenenti alla categoria di trasporto 4 e di bombole di gas per apparecchi respiratori
+(per interventi di emergenza o come attrezzature per immersioni), in quantità non
+superiori ai limiti di cui al punto 1.1.3.6, non è soggetto all’obbligo di detenere un
+documento di trasporto di cui al punto 5.4.1.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.3 (c)
+dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RO-a-CH-3
+Oggetto: trasporti di cisterne vuote non pulite da parte di aziende che servono strutture di stoccaggio per liquidi pericolosi per l’acqua.
+Riferimento all’allegato I sezione I.1 della presente direttiva: 6.5, 6.8 e 8.2 e 9.
+Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione di
+cisterne e veicoli; formazione dei conducenti.
+Contenuto della normativa nazionale: i veicoli e cisterne/container vuoti non puliti
+utilizzati da imprese che forniscono assistenza a impianti di stoccaggio di liquidi
+pericolosi per l’acqua, utilizzati per contenere liquidi mentre le cisterne fisse sonno
+sottoposte ad interventi di assistenza non sonno soggetti agli obblighi di costruzione,
+equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura
+con pannello arancione previste dall’ADR. Sono soggetti a obblighi speciali in
+materia di etichettatura e identificazione e non è obbligatorio che il conducente
+abbia seguito la formazione di cui al punto 8.2.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.10
+dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera b) punto i) della
+direttiva 2008/68/CE del 24 settembre 2008, relativa al trasporto interno di merci
+pericolose.
+
+31
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
+RO-bi-CH-1
+Oggetto: trasporto di rifiuti domestici contenenti merci pericolose a impianti per lo
+smaltimento dei rifiuti.
+Riferimento all’allegato I sezione I.1. della presente direttiva: punti 2, 4.1.10, 5.2
+e 5.4.
+Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato,
+etichettatura e indicazioni poste sull’imballaggio, documentazione.
+Contenuto della normativa nazionale: le norme contengono disposizioni relative alla
+classificazione semplificata di rifiuti domestici contenenti merci pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono
+essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e unità di trasporto.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.7 dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+Commenti: queste norme si applicano solo al trasporto di rifiuti domestici contenenti
+merci pericolose tra i siti pubblici per il trattamento e gli impianti per lo smaltimento
+dei rifiuti.
+Data di scadenza: 1°gennaio 2017
+RO-bi-CH-2
+Oggetto: trasporto per la restituzione di fuochi d’artificio
+Riferimento all’allegato I sezione I.1 della presente direttiva: 2.1.2, 5.4
+Contenuto dell’allegato della direttiva: classificazione e documentazione.
+Contenuto della normativa nazionale: allo scopo di facilitare il trasporto per la
+restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai dettaglianti
+ai fornitori, sono previste esenzioni relative all’indicazione della massa netta e della
+classificazione del prodotto sul documento di trasporto.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.8 dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+Commenti il controllo dettagliato del contenuto esatto di ogni elemento invenduto in
+ogni confezione è praticamente impossibile per i prodotti destinati alla vendita al
+dettaglio.
+Data di scadenza: 1° gennaio 2017
+RO-bi-CH-3
+Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare
+veicoli guasti, di svolgere riparazioni, di acquisire esperienza nella guida di cisterne/container e per viaggi compiuti su veicoli cisterna da esperti responsabili
+dell’esame dei veicoli in questione.
+Riferimento all’allegato I sezione I.1 della presenta direttiva: 8.2.1.
+32
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
+Contenuto dell’allegato della direttiva: i conducenti dei veicoli devono seguire
+appositi corsi di formazione.
+Contenuto della normativa nazionale: la formazione e i certificati ADR non sono
+richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per eseguire prove
+relative alle riparazioni, viaggi effettuati su veicoli cisterna per acquisire esperienza
+in questo campo e viaggi compiuti da esperti responsabili dell’esame dei veicoli
+cisterna.
+Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre 2008 del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) sul trasporto su strada di merci pericolose.
+Commenti in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli cisterna
+che vengono preparati per un’ispezione tecnica o sottoposti a controlli durante tale
+ispezione contengono ancora merci pericolose.
+Le disposizioni di cui ai punti 1.3 e 8.2.3 rimangono di applicazione.
+Data di scadenza: 1° gennaio 2017.
+
+2. Trasporto per ferrovia
+Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della direttiva
+2008/68/CE del 24 settembre 2008, relativa al trasporto interno di merci pericolose
+RA-a-CH-1
+Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
+1202) in container cisterna.
+Riferimento all’allegato II capo II.1 della presente direttiva: 6.8
+Contenuto dell’allegato della direttiva: norme relative alla costruzione delle cisterne.
+Contenuto della normativa nazionale: sono autorizzati i container cisterna non
+costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con una capacità
+pari o inferiore a 1210 l e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
+Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
+3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
+impianti di trasporto a fune (RSD; RS 742.401.6) e appendice 1 capitolo 6.14
+dell’ordinanza relativa al trasporto di merci pericolose su strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RA-a-CH-2
+Oggetto: obbligo di documento di trasporto
+Riferimento all’allegato II capo II.1 della presente direttiva: 5.4.1.1.1
+Contenuto dell’allegato della direttiva: informazioni di carattere generale richieste
+nel documento di trasporto.
+33
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
+Contenuto della normativa nazionale: uso di un termine collettivo nel documento di
+trasporto e di un elenco allegato contenente le informazioni obbligatorie come
+stabilito sopra.
+Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
+3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
+impianti di trasporto a fune (RSD, RS 742.401.6).
+Data di scadenza: 1° gennaio 2017.
 
 Sezione 4: Diritti di accesso e di transito ferroviario
 Direttiva 95/18/CE del Consiglio, del 19 giugno 1995, relativa alle licenze delle
@@ -1639,13 +1764,14 @@ ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
 Sezione 5: Altri settori
 Direttiva 92/82/CEE del Consiglio, del 19 ottobre 1992, relativa al ravvicinamento
 delle aliquote di accisa sugli oli minerali (GU L 316 del 31.10.1992, pag. 19).
+Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004,
+relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
 
-31
+34
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Allegato 2
 
 Modalità di applicazione delle tariffe di cui all’articolo 8
@@ -1672,11 +1798,11 @@ catena alpina, sarà di 300 CHF per un veicolo che non soddisfa le norme EURO,
 che rispetta almeno la norma EURO II. La tariffa è applicata secondo le modalità di
 cui all’articolo 40.
 
-32
+35
 
 0.740.72
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+Ordinamento generale e trasporto combinato
 
 Allegato 3
 
@@ -1686,14 +1812,14 @@ Comunità europea
 (Prima pagina della licenza)
 (Testo redatto nella/nelle o in una delle lingue ufficiali dello Stato membro che rilascia la licenza)
 Stato che rilascia la licenza
-Sigla distintiva dello Stato14
+Sigla distintiva dello Stato15
 
 Denominazione dell’autorità
 o dell’organismo competente
 
 Licenza n. ......
 per il trasporto internazionale di merci su strada per conto terzi
-La presente licenza autorizza15
+La presente licenza autorizza16
 ......................................................................................
 .......................................................................................................................................
 .......................................................................................................................................
@@ -1707,10 +1833,12 @@ Osservazioni particolari: ......................................................
 .......................................................................................................................................
 La presente licenza è valida dal ................................... al ...........................................
 Rilasciata a: ................................................................., il ...........................................
-...........................................................16
-14
-
+...........................................................17
 15
+
+16
+
+36
 
 Sigla distintiva dello Stato: (A) Austria (dal 1° gennaio 1997), (B) Belgio,
 (DK) Danimarca, (D) Germania, (GR) Grecia, (E) Spagna, (F) Francia, (FIN) Finlandia,
@@ -1718,18 +1846,16 @@ Sigla distintiva dello Stato: (A) Austria (dal 1° gennaio 1997), (B) Belgio,
 (UK) Regno Unito.
 Nome o ragione sociale e indirizzo completo del trasportatore.
 
-33
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
 
 (Seconda pagina della licenza)
 (Testo redatto nella, nelle o in una delle lingue ufficiali dello Stato membro che rilascia l’autorizzazione)
 Disposizioni generali
 La presente licenza è rilasciata a norma del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992, relativo all’accesso al mercato dei trasporti di merci su
 strada nella Comunità effettuati in partenza dal territorio di uno Stato membro o a
-destinazione di questo o in transito sul territorio di uno o più Stati membri17.
+destinazione di questo o in transito sul territorio di uno o più Stati membri18.
 Essa permette di effettuare, su tutte le relazioni di traffico, per i tragitti effettuati sul
 territorio della Comunità e, se del caso, alle condizioni che essa stabilisce, trasporti
 internazionali di merci su strada per conto terzi:
@@ -1765,15 +1891,13 @@ licenza;
 abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo della licenza.
 
 L’originale della licenza deve essere conservato dall’impresa di trasporto.
-Una copia certificata conforme della licenza deve trovarsi a bordo del veicolo18. Nel
+Una copia certificata conforme della licenza deve trovarsi a bordo del veicolo19. Nel
 caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio non
 siano immatricolati o ammessi alla circolazione a nome del titolare della licenza
 stessa o siano immatricolati o ammessi alla circolazione in un altro Stato.
-16
 17
 18
-
-34
+19
 
 Firma e timbro dell’autorità o organismo competente che rilascia la licenza.
 GUCE L 95 del 9.4.1992, pag. 1.
@@ -1781,21 +1905,22 @@ Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membr
 veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato
 membro, adibiti esclusivamente al trasporto merci.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+37
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 La licenza deve essere esibita ogniqualvolta gli agenti preposti al controllo ne facciano richiesta.
 Il titolare è tenuto a rispettare sul territorio di ogni Stato membro le disposizioni
 legislative, regolamentari e amministrative in vigore in tale Stato, in particolare
 quelle in materia di trasporto e di circolazione.
 
-35
+38
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Allegato 4
 
 Trasporti esonerati da ogni regime di licenza
@@ -1837,11 +1962,12 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-36
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+39
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
+
 Allegato 5
 
 Elenco delle disposizioni contenute negli accordi bilaterali
@@ -1859,37 +1985,37 @@ Condizioni:
 
 Germania
 
-17.12.195319
+17.12.195320
 
 1.2.1954
 
 Austria
 
-22.10.195820
+22.10.195821
 
 4.4.1959
 
 Belgio
 
-25.2.197521
+25.2.197522
 
 24.7.1975
 
 Danimarca
 
-27.8.198122
+27.8.198123
 
 25.3.1982
 
 Spagna
 
-23.1.196323
+23.1.196324
 
 21.8.1963
 
 Finlandia
 
-16.1.198024
+16.1.198025
 
 28.5.1981
 
@@ -1931,12 +2057,14 @@ traffico triangolare propriamente detto e
 impropriamente detto consentito previa
 autorizzazione.
 
-19
 20
 21
 22
 23
 24
+25
+
+40
 
 RS 0.741.619.136
 RS 0.741.619.163
@@ -1945,11 +2073,9 @@ RS 0.741.619.314
 RS 0.741.619.332
 RS 0.741.619.345
 
-37
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
 
 Paese:
 
@@ -1963,13 +2089,13 @@ Condizioni:
 
 Francia
 
-20.11.195125
+20.11.195126
 
 1.4.1952
 
 Grecia
 
-8.8.197026
+8.8.197027
 
 6.9.1971
 
@@ -2029,31 +2155,31 @@ triangolare consentito secondo il diritto
 nazionale. (Applicazione del principio della
 reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito.
 
-Lussemburgo 17.5.197227
+Lussemburgo 17.5.197228
 
 1.6.1972
 
-20.5.195228
+20.5.195229
 
 15.6.1952
 
 Paesi Bassi
 
-25
 26
 27
 28
-
-38
+29
 
 RS 0.741.619.349.1
 RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+41
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 Paese:
 
@@ -2067,7 +2193,7 @@ Condizioni:
 
 Portogallo
 
-28.6.197329
+28.6.197330
 
 1.1.1974
 
@@ -2083,11 +2209,11 @@ vietato.
 Articolo 4, paragrafi 1 e 2
 Traffico triangolare consentito con autorizzazioni speciali contingentate.
 
-Regno Unito 20.12.197430
+Regno Unito 20.12.197431
 
 21.11.1975
 
-12.12.197331
+12.12.197332
 
 22.4.1974
 
@@ -2100,31 +2226,30 @@ Traffico triangolare impropriamente detto = quando il veicolo non transita nel p
 immatricolato. Per esempio un veicolo svizzero che effettua un trasporto dalla Germania
 all’Italia passando per l’Austria.
 
-29
 30
 31
+32
+
+42
 
 RS 0.741.619.654
 RS 0.741.619.367
 RS 0.741.619.714
 
-39
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Allegato 6
 
 Esenzioni dal limite di peso e dal divieto di circolare
 la notte e la domenica
 I. Esenzione dal limite di peso per il periodo che scade il 31 dicembre 2004
 Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla
-frontiera32 (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici
+frontiera33 (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici
 doganali applicano pesi inferiori in funzione delle caratteristiche della rete stradale.
 II. Altre esenzioni dal limite di peso
 Per viaggi che hanno origine all’estero e destinati ad una località situata oltre la zona
-svizzera vicina alla frontiera33 (e viceversa) e per il transito attraverso la Svizzera
+svizzera vicina alla frontiera34 (e viceversa) e per il transito attraverso la Svizzera
 può essere autorizzato un peso totale superiore al peso massimo autorizzato in
 Svizzera nel caso di trasporti non contemplati dall’articolo 8.
 a)
@@ -2154,11 +2279,9 @@ III. Esenzione dal divieto di circolare la notte e la domenica
 Sono previste le eccezioni seguenti al divieto di circolare la notte e la domenica:
 a)
 
-32
-
 33
 
-40
+34
 
 senza autorizzazione speciale:
 – i viaggi effettuati per prestare i primi soccorsi in caso di catastrofi;
@@ -2166,20 +2289,17 @@ senza autorizzazione speciale:
 servizio, in particolare nelle imprese di trasporti pubblici e nei trasporti
 aerei;
 
-La zona vicina alla frontiera è definita nell’allegato 4 del verbale della 5a riunione del
-Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il
-2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato
-a partire dall’ufficio doganale.
-La zona vicina alla frontiera è definita nell’allegato 4 del verbale della 5a riunione del
-Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il
-2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato
-a partire dall’ufficio doganale.
+La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio
+doganale.
+La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio
+doganale.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-b)
+43
 
 0.740.72
+b)
+
+Ordinamento generale e trasporto combinato
 
 con autorizzazione speciale:
 Per il trasporto di merci che, per la loro stessa natura, giustificano viaggi di
@@ -2197,12 +2317,11 @@ mandato legale di prestazione di servizi.
 Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizzazioni valide per un periodo massimo di dodici mesi per un numero indeterminato di
 viaggi, a condizione che questi siano della stessa natura.
 
-41
+44
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Allegato 7
 
 Trasporti internazionali di viaggiatori in autobus
@@ -2211,9 +2330,6 @@ Art. 1
 Definizioni
 
 Ai fini del presente Accordo si applicano le definizioni seguenti:
-
-42
-
 1.
 
 Servizi regolari
@@ -2254,9 +2370,11 @@ occasionale per il fatto di essere effettuati con una certa frequenza.
 2.3 I servizi occasionali possono essere offerti da un gruppo di trasportatori
 che agiscono per conto del medesimo committente.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+45
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 I nomi dei trasportatori, nonché, se del caso, i punti in cui si effettuano
 le coincidenze durante il percorso, sono comunicati alle autorità competenti degli Stati membri della Comunità europea interessati e della
@@ -2287,6 +2405,9 @@ il consorzio, con copia alle altre imprese. L’autorizzazione indica i nomi di 
 esercenti.
 2. La validità massima dell’autorizzazione è di cinque anni.
 3. L’autorizzazione definisce quanto segue:
+
+46
+
 a)
 
 il tipo di servizio;
@@ -2304,14 +2425,12 @@ d)
 
 le fermate e gli orari.
 
-43
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
-Ordinamento generale e trasporto combinato
-
 4. L’autorizzazione deve essere conforme al modello fissato dal regolamento
-n. 2121/9834.
+n. 2121/9835.
 5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
 sul territorio delle parti contraenti.
 6. L’impresa che gestisce un servizio regolare può utilizzare veicoli di rinforzo per
@@ -2338,7 +2457,7 @@ Presentazione delle domande di autorizzazione
 1. La presentazione delle domande di autorizzazione da parte degli operatori comunitari è effettuata conformemente alle disposizioni dell’articolo 6 del regolamento
 (CEE) n. 684/92, modificato dal regolamento (CE) n. 11/98 e la presentazione delle
 domande di autorizzazione da parte degli operatori svizzeri conformemente alle
-disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199835 sulle concessioni
+disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199836 sulle concessioni
 per il trasporto di viaggiatori (OCTV). Per i servizi esonerati da autorizzazione in
 Svizzera ma soggetti ad autorizzazione nella Comunità, la presentazione delle
 domande di autorizzazione da parte degli operatori svizzeri sarà effettuata presso le
@@ -2350,24 +2469,24 @@ n. 2121/98.
 nonché una copia della licenza comunitaria per il trasporto internazionale di viaggiatori su strada per conto terzi per i trasportatori comunitari o di un’analoga licenza
 svizzera per i trasportatori svizzeri, rilasciata all’impresa che gestisce il servizio
 regolare.
-
-34
-
 35
 
-44
+36
 
-Regolamento (CE) n. 2121/98 della Commissione, del 2 ottobre 1998, recante modalità di
+Regolamento (CE) n. 2121/98 della Commissione, del 2 ott. 1998, recante modalità di
 esecuzione dei regolamenti del Consiglio (CEE) n. 684/92 e (CE) n. 12/98 del Consiglio,
 con riguardo ai documenti di trasporto dei viaggiatori mediante autobus. GU L 268 del
 3.10.1998, pag. 10.
-RS 744.11
+[RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547.
+RU 2009 6027 art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori
+(RS 745.11).
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-Art. 4
+47
 
 0.740.72
+Art. 4
+
+Ordinamento generale e trasporto combinato
 
 Procedura di autorizzazione
 
@@ -2418,11 +2537,12 @@ servizio ferroviario comparabile sulle tratte dirette interessate. Tutte le deci
 notificate ai trasportatori interessati.
 A decorrere dal 1º gennaio 2000, qualora un servizio internazionale di autobus esistente comprometta gravemente la redditività economica di un servizio ferroviario comparabile sulle tratte dirette interessate, l’autorità competente di una parte contraente può, con l’Accordo del Comitato misto,
 sospendere ovvero ritirare l’autorizzazione ad esercitare un servizio internazionale di autobus dopo un preavviso di 6 mesi al trasportatore.
-45
+
+48
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
 
 Il fatto che un trasportatore offra prezzi inferiori a quelli offerti da altri trasportatori stradali, oppure che il collegamento in questione sia già effettuato
 da altri trasportatori stradali, non può costituire di per sé una giustificazione
@@ -2454,7 +2574,7 @@ Scadenza dell’autorizzazione
 
 La procedura da seguire in materia di scadenza di un’autorizzazione è conforme alle
 disposizioni dell’articolo 9 del regolamento (CEE) n. 648/92 e all’articolo 44
-dell’OCTV36.
+dell’OCTV37.
 Art. 7
 
 Obblighi dei trasportatori
@@ -2464,16 +2584,17 @@ tenuta ad adottare, sino alla scadenza dell’autorizzazione, tutte le misure ne
 per garantire un servizio di trasporto che risponda alle norme di continuità, regolarità
 e capacità, nonché alle altre condizioni fissate dall’autorità competente in conformità
 dell’articolo 2, paragrafo 3 del presente allegato.
+37
 
-36
+[RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547.
+RU 2009 6027 art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori
+(RS 745.11).
 
-46
-
-RS 744.11
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+49
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 2. L’impresa di trasporto è tenuta a pubblicare l’itinerario su cui si effettua il servizio, le fermate, gli orari, le tariffe e le altre condizioni di esercizio, nella misura in
 cui non siano stabilite per legge, in modo da garantire a tutti gli utenti facile accesso
@@ -2511,6 +2632,9 @@ Titoli di trasporto
 1. I viaggiatori che utilizzano un servizio regolare, ad esclusione dei servizi regolari
 specializzati, devono essere muniti, per tutta la durata del viaggio, di un titolo di
 trasporto individuale o collettivo sul quale figurano:
+
+50
+
 –
 
 i punti di partenza e di destinazione nonché, se del caso, il ritorno;
@@ -2523,11 +2647,9 @@ la durata di validità del titolo di trasporto;
 
 il prezzo del trasporto.
 
-47
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
 
 2. Il titolo di trasporto di cui al paragrafo 1 deve essere esibito ogniqualvolta gli
 agenti preposti al controllo ne facciano richiesta.
@@ -2575,11 +2697,11 @@ ha fornito informazioni inesatte sui dati necessari per ottenere il rilascio del
 3. L’autorità di rilascio ritira l’autorizzazione se il titolare non soddisfa più alle condizioni che ne hanno determinato il rilascio in base al presente Accordo e in particolare in seguito a richiesta in tal senso avanzata dalle autorità competenti della
 parte contraente sul territorio della quale è stabilito il trasportatore. Esse ne informano immediatamente le autorità competenti dell’altra parte contraente.
 
-48
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+51
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 4. In caso di infrazione grave, o di ripetute infrazioni minori, alla regolamentazione
 in materia di trasporti e sicurezza stradale, in particolare per quanto riguarda le
@@ -2592,12 +2714,11 @@ Tali sanzioni sono in funzione della gravità dell’infrazione commessa dal tit
 della licenza comunitaria, o dell’analoga licenza svizzera per i trasportatori svizzeri,
 e del numero totale delle copie conformi di cui egli dispone per il suo traffico internazionale.
 
-49
+52
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Allegato 8
 
 Elenco delle disposizioni contenute negli accordi stradali
@@ -2616,49 +2737,49 @@ Condizioni:
 
 Germania
 
-17.12.195337
+17.12.195338
 
 1.2.1954
 
 Austria
 
-22.10.195838
+22.10.195839
 
 4.4.1959
 
 Belgio
 
-25.2.197539
+25.2.197540
 
 24.7.1975
 
 Danimarca
 
-27.8.198140
+27.8.198141
 
 25.3.1982
 
 Spagna
 
-23.1.196341
+23.1.196342
 
 21.8.1963
 
 Finlandia
 
-16.1.198042
+16.1.198043
 
 28.5.1981
 
 Francia
 
-20.11.195143
+20.11.195144
 
 1.4.1952
 
 Grecia
 
-8.8.197044
+8.8.197045
 
 6.9.1971
 
@@ -2704,17 +2825,16 @@ Articolo 3
 Paragrafo 2, punto 2
 – secondo il diritto nazionale
 
-Lussemburgo 17.5.197245
+Lussemburgo 17.5.197246
 
 1.6.1972
 
-20.5.195246
+20.5.195247
 
 15.6.1952
 
 Paesi Bassi
 
-37
 38
 39
 40
@@ -2724,8 +2844,7 @@ Paesi Bassi
 44
 45
 46
-
-50
+47
 
 RS 0.741.619.136
 RS 0.741.619.163
@@ -2738,9 +2857,11 @@ RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+53
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 Paese:
 
@@ -2754,7 +2875,7 @@ Condizioni:
 
 Portogallo
 
-28.6.197347
+28.6.197348
 
 1.1.1974
 
@@ -2767,29 +2888,29 @@ merci)
 Articolo 3
 – secondo il diritto nazionale
 
-Regno Unito 20.12.197448
+Regno Unito 20.12.197449
 
 21.11.1975
 
-12.12.197349
+12.12.197350
 
 22.4.1974
 
 Svezia
 
-47
 48
 49
+50
+
+54
 
 RS 0.741.619.654
 RS 0.741.619.367
 RS 0.741.619.714
 
-51
-
 0.740.72
 
-Ordinamento generale e trasporto combinato
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Allegato 9
 
@@ -2806,8 +2927,6 @@ costi di quello stradale (tariffe stradali e costi variabili).
 merci e del trasporto combinato comprendono almeno:
 –
 
-52
-
 l’adeguamento degli orari e della velocità alle esigenze degli utenti;
 
 –
@@ -2823,9 +2942,12 @@ caso di mancato rispetto di questi impegni da parte degli operatori svizzeri;
 
 le condizioni di prenotazione.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+55
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
+
 Allegato 10
 
 Modalità di applicazione delle tariffe previste all’articolo 40
@@ -2833,11 +2955,11 @@ Fatte salve le disposizioni dell’articolo 40, paragrafi 3b e 5, le tariffe pre
 (a) per i trasporti su un itinerario in Svizzera la cui distanza è inferiore o superiore a 300 km, esse sono modificate in maniera proporzionale per tener conto del rapporto di distanza effettivamente percorsa in Svizzera;
 (b) esse sono proporzionali alla categoria per peso del veicolo.
 
-53
+56
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
 
 Atto finale
 
@@ -2868,11 +2990,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-54
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+57
 
 0.740.72
+
+Ordinamento generale e trasporto combinato
 
 Dichiarazione comune relativa all’articolo 38, paragrafo 6
 Le Parti contraenti dichiarano che le disposizioni dell’articolo 38, paragrafo 6 non
@@ -2881,7 +3003,7 @@ pregiudicano l’applicazione, nel quadro del sistema federale svizzero, degli s
 Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione Svizzera dichiarano che intendono
 avviare negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 250 dell’Accordo di libero scambio del 1972 e la
+l’aggiornamento del protocollo n. 251 dell’Accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
@@ -2910,19 +3032,19 @@ concorrenza nel settore dei trasporti aerei.
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dai presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’Accordo SEE51.
+dell’articolo 100 dell’Accordo SEE52.
 
-50
 51
+52
+
+58
 
 RS 0.632.401.2
 FF 1992 IV 481
 
-55
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
-
-Ordinamento generale e trasporto combinato
 
 Dichiarazione della Svizzera relativa all’utilizzazione dei contingenti
 (40 t)
@@ -2948,9 +3070,6 @@ Per facilitare le operazioni di sdoganamento ai punti di frontiera tra l’Union
 Svizzera, la Svizzera ha accettato le seguenti misure, che saranno approvate su base
 prioritaria nel corso del 1999 nell’ambito del Comitato misto istituito a norma
 dell’Accordo del 1992:
-
-56
-
 –
 
 garantire, in collaborazione con gli uffici doganali dei paesi confinanti, che
@@ -2965,3 +3084,11 @@ realizzare, entro il 1º gennaio 2000, e mantenere in seguito, in collaborazione
 per i veicoli pesanti di 30 minuti per ogni punto di attraversamento tra la
 Svizzera e l’Unione (misurati dall’entrata nel primo ufficio doganale fino
 allo sdoganamento presso il secondo).
+
+59
+
+0.740.72
+
+60
+
+Ordinamento generale e trasporto combinato
