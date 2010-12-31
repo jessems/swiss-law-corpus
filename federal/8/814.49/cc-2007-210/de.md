@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/210"
 title: "Verordnung vom 28. Februar 2007 über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV)"
 short: "SLV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/210/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-210-20070501-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/210/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-210-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ und Laserstrahlen
 814.49
 
 (Schall- und Laserverordnung, SLV)
-vom 28. Februar 2007 (Stand am 1. Mai 2007)
+vom 28. Februar 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13 Absatz 1 und 39 Absatz 1 des Umweltschutzgesetzes
@@ -81,7 +81,6 @@ Begrenzung der Emissionen
 dass die von der Veranstaltung erzeugten Immissionen den Schallpegel von
 93 dB(A) während der gesamten Veranstaltungsdauer nicht übersteigen.
 2 Veranstaltungen mit höheren Immissionen sind zulässig, wenn die Anforderungen
-
 nach Artikel 6 oder 7 erfüllt sind.
 3 Bei Veranstaltungen, welche ausschliesslich für Kinder oder Jugendliche unter
 
@@ -128,10 +127,7 @@ gemäss Anhang Ziffer 2.1 überwacht wird.
 Europäisches Komitee für Normung.
 EN 24869-1, Ausgabe 1992 (ISO 4869-1: 1990), Akustik – Gehörschützer.
 Teil 1: Subjektive Methode zur Messung der Schalldämmung. Diese technische Norm
-kann beim Bundesamt für Gesundheit, 3003 Bern, kostenlos eingesehen oder beim
-Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
-8400 Winterthur oder unter der Internetadresse www.snv.ch gegen Rechnung bezogen
-werden.
+kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder gegen Rechnung bezogen werden beim Schweiz. Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 Schall- und Laserverordnung
 
@@ -161,8 +157,8 @@ die Anforderungen nach Artikel 6 Buchstaben b, c Ziffer 2, d und e erfüllt
 werden.
 
 2 Wer Veranstaltungen mit einer Dauer von mehr als drei Stunden und mit einem
-
 Schallpegel zwischen 96 dB(A) und 100 dB(A) durchführt, muss dafür sorgen, dass:
+
 a.
 
 die Anforderungen nach Absatz 1 erfüllt sind;
@@ -233,8 +229,9 @@ gegebenenfalls die Anwendung des besonderen Mess- und Berechnungsverfahrens gem�
 
 Schutz des ökologischen Gleichgewichts
 
-2 Für Veranstaltungen gemäss Artikel 7 Absatz 2 muss zusätzlich ein Plan des
+2 Für Veranstaltungen gemäss
 
+Artikel 7 Absatz 2 muss zusätzlich ein Plan des
 Veranstaltungsortes eingereicht werden, aus dem die Lage, die Grösse und die
 Kennzeichnung der Ausgleichszone ersichtlich sind.
 Art. 9
@@ -245,7 +242,6 @@ Ermittlung der Immissionen
 
 Anhang geregelt.
 2 Die Messinstrumente der Veranstalter müssen die Anforderungen gemäss Anhang
-
 Ziffer 2.1 erfüllen.
 
 3. Abschnitt: Laserstrahlen
@@ -375,7 +371,6 @@ Die Vollzugsbehörde kontrolliert bei Veranstaltungen stichprobenweise, ob die
 Meldepflicht, die massgeblichen Schallpegel sowie die übrigen Anforderungen nach
 den Artikeln 5, 6, 7 und 10 eingehalten werden.
 2 Die Messinstrumente der Vollzugsbehörden müssen die Anforderungen gemäss
-
 Anhang Ziffer 2.2 erfüllen.
 
 5
@@ -391,11 +386,13 @@ Massnahmen
 
 ordnung offensichtlich nicht erfüllt werden, so verfügt die Vollzugsbehörde die
 nötigen Massnahmen oder untersagt die Durchführung der Veranstaltung.
+
 2 Steht aufgrund der Messungen oder Kontrollen während der Veranstaltung fest,
 
 dass die für die Veranstaltung massgeblichen Schallpegel überschritten oder die
 Pflichten zum Schutz des Publikums nicht erfüllt werden, so fordert die Vollzugsbehörde die für die Veranstaltung verantwortliche Person auf, die notwendigen
 Emissionsbegrenzungen oder Massnahmen zu treffen.
+
 3 Die Vollzugsbehörde kann bei wiederholtem Verstoss gegen diese Verordnung die
 
 Einrichtung einer elektronischen Schallüberwachung oder -begrenzung anordnen.
@@ -434,7 +431,7 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 Schall- und Laserverordnung
 
-Anhang
+Anhang9
 (Art. 6 Bst. e, 7 Abs. 2, Art. 9, 14 Abs. 2)
 
 Mess- und Berechnungsverfahren sowie Anforderungen
@@ -448,6 +445,7 @@ Grundsatz
 1 Die Schallimmissionen werden in Ohrenhöhe an dem Ort ermittelt, an welchem
 
 das Publikum dem Schall am stärksten ausgesetzt ist (Ermittlungsort).
+
 2 Weicht der Messort vom Ermittlungsort ab, so müssen die Immissionen auf diesen
 
 umgerechnet werden. Der Messort, der Ermittlungsort sowie die Schallpegeldifferenz zwischen diesen müssen schriftlich festgehalten werden.
@@ -477,6 +475,9 @@ Schallpegelaufzeichnung
 
 Die Schallpegelaufzeichnung gemäss Artikel 7 Absatz 2 Buchstabe b muss folgende
 Anforderungen erfüllen:
+
+9
+
 a.
 
 Der Leq muss während der Veranstaltung mindestens alle fünf Minuten aufgezeichnet werden.
@@ -484,6 +485,8 @@ Der Leq muss während der Veranstaltung mindestens alle fünf Minuten aufgezeich
 b.
 
 Die Daten der Schallüberwachung sind in elektronischer Form aufzuzeichnen.
+
+Bereinigt gemäss Ziff. I 2 der V vom 8. Sept. 2010 über die Änderung von Bestimmungen über Messmittel für die Schallmessung, in Kraft seit 1. Jan. 2011 (AS 2010 4489).
 
 7
 
@@ -517,7 +520,7 @@ d.
 Die Schallpegeldifferenz zwischen dem Mischpult (Messort) und dem
 Ermittlungsort gemäss Ziffer 1.1 Absatz 1 wird durch ein definiertes
 Breitbandsignal (Rosa Rauschen/Programmsimuliertes Rauschen nach
-IEC-60268-19) oder eine andere gleichwertige Methode bestimmt.
+IEC-60268-110) oder eine andere gleichwertige Methode bestimmt.
 
 e.
 
@@ -542,7 +545,7 @@ Messgeräte der Veranstalter
 
 An die Messgeräte der Veranstalter werden folgende Anforderungen gestellt:
 
-9
+10
 
 8
 
@@ -569,13 +572,10 @@ Schall- und Laserverordnung
 
 Messgeräte der Vollzugsbehörden
 
-1 Für
+1 Für die Messmittel, die zur Messung der Schallimmissionen durch die Vollzugs-
 
-die Messung der Schallimmissionen durch die Vollzugsbehörden (Art. 14
-Abs. 2) müssen Mess- und Kalibriergeräte verwendet werden, die vom Bundesamt
-für Metrologie (METAS) nach Anhang 5 Ziffer 1 der Messmittelverordnung vom
-15. Februar 200610 zugelassen und durch eine von diesem Amt ermächtigte Stelle
-geeicht sind.
+behörden (Art. 14 Abs. 2) verwendet werden, gelten die Messmittelverordnung vom
+15. Februar 200611 und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
 2 Messgeräte werden zugelassen, wenn:
 
 a.
@@ -590,18 +590,17 @@ c.
 
 deren Aufbau und messtechnische Eigenschaften dem Stand der Technik
 entsprechen, wie er insbesondere in den Empfehlungen der Internationalen
-Elektrotechnischen Kommission (IEC)11 für Geräte der Klasse 1 zum Ausdruck kommt.
+Elektrotechnischen Kommission (IEC)12 für Geräte der Klasse 1 zum Ausdruck kommt.
 
-3 Kalibriergeräte werden zugelassen, wenn deren Aufbau und messtechnische Eigen-
-
-schaften dem Stand der Technik, insbesondere den Empfehlungen der IEC, entsprechen.
+3 Kalibriergeräte werden zugelassen, wenn deren Aufbau und messtechnische Eigenschaften dem Stand der Technik, insbesondere den Empfehlungen der IEC,
+entsprechen.
 4 Mess- und Kalibriergeräte müssen vor ihrer ersten Inbetriebnahme und danach
 
 mindestens alle zwei Jahre durch das METAS oder eine von diesem Amt ermächtigte Stelle geeicht werden.
 5 Messgeräte müssen vor jeder Messreihe kalibriert werden.
 
-10
 11
+12
 
 SR 941.210
 IEC 61672-1, Ausgabe 2002, Electroacoustique – Sonomètres. Partie 1: Spécifications
