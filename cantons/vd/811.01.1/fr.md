@@ -1,1026 +1,1467 @@
 ---
 jurisdiction: "VD"
 number: "811.01.1"
-title: "RÈGLEMENT concernant l'exercice des professions de la santé"
+title: "RÈGLEMENT sur l'exercice des professions de la santé"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/103031/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/183805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19904"
 format: "pdf"
 ---
 
-Adopté le 10.09.2003, entrée en vigueur le 01.10.2003 - Etat au 01.04.2008 (en vigueur)
+Entrée en vigueur dès le 01.01.2011 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
-concernant l'exercice des professions de la santé
+sur l'exercice des professions de la santé
 (REPS)
 
 811.01.1
 
-du 10 septembre 2003
-
+du 26 janvier 2011
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu la loi fédérale du 19 décembre 1877 sur l'exercice des professions médicales A
-vu la loi fédérale du 18 mars 1994 sur l'assurance maladie (LAMal) B
-vu la loi du 15 décembre 2000 sur les médicaments et dispositifs médicaux (loi sur les produits thérapeutiques, LPTh) C
-vu la loi du 29 mai 1985 sur la santé publique (LSP) D
+vu la loi fédérale du 23 juin 2006 sur les professions médicales universitaires [A]
+vu la loi fédérale du 18mars 1994 sur l'assurance maladie (LAMal) [B]
+vu la loi fédérale du 15 décembre 2000 sur les médicaments et dispositifs médicaux (loi sur
+les produits thérapeutiques, LPTh) [C]
+vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les
+préparations dangereuses (loi sur les produits chimiques, LChim) [D]
+vu la loi du 29 mai 1985 sur la santé publique (LSP) [E]
 vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
+
 arrête
+[A] Actuellement loi fédérale du 23.06.2006 sur les professions médicales
 
-TITRE I
+universitaires (RS 811.11)
+[B] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+dangereuses (RS 813.1)
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
-DISPOSITIONS GÉNÉRALES
+Titre I
+Art. 1
+
+Champ d'application
+Objet
+
+1 Le présent règlement :
+
+a.
+
+régit les activités des professionnels de la santé ;
+
+b.
+
+précise les conditions et la procédure d'octroi des autorisations cantonales de fabrication, de mise
+sur le marché et de commerce de produits thérapeutiques ;
+
+c.
+
+précise l'organisation du Conseil de santé ;
+
+1
+
+d.
+
+précise la procédure applicable en matière de sanctions et de retraits d'autorisations par le
+département en l'absence d'une procédure spéciale.
+
+Titre II
+
+Professions de la santé
 
 Chapitre I
 
 Régime de l'autorisation
 
-Art. 1
-Assujettissement
-1
-Les professions de la santé relevant du présent règlement sont les suivantes : ambulancier, chiropraticien, diététicien,
-droguiste, ergothérapeute, hygiéniste dentaire, infirmière, infirmière assistante, laborantine médicale,
-logopédiste-orthophoniste, masseur médical, médecin, médecin-dentiste, opticien, ostéopathe, pharmacien,
-physiothérapeute, podologue, psychothérapeute non médecin, sage-femme, technicien en radiologie médicale, technicien de
-salle d'opération, thérapeute de la psychomotricité.
-2
-
-Ces professions sont désignées par leur appellation usuelle sans égard au fait qu'elles sont exercées par des hommes ou
-des femmes.
-3
-
-La profession de médecin-vétérinaire fait l'objet d'une réglementation particulière.
-
-4
-
-Les professions d'infirmière assistante, de laborantine médicale, de masseur médical, de technicien en radiologie médicale
-et technicien de salle d'opération s'exercent uniquement à titre dépendant.
 Art. 2
-Procédure
-1
-Le professionnel de la santé qui veut exercer sa profession adresse une demande écrite au Service de la santé publique
-(ci-après : le service). A cet effet, le service établit un formulaire qui fixe l'ensemble des renseignements professionnels et
-personnels requis ainsi que les documents qui doivent y être joints. Ces documents doivent être produits en original ou en
-photocopie certifiée conforme.
-2
 
-L'article 76 LSP Aest réservé.
+Assujettissement
+
+1 Les professions de la santé relevant du présent règlement sont les suivantes : ambulancier,
+
+assistante en soins et en santé communautaire, chiropraticien, diététicien, droguiste, ergothérapeute,
+hygiéniste dentaire, infirmière, infirmière assistante, logopédiste-orthophoniste, masseur médical,
+médecin, médecin-dentiste, opticien ou optométriste, orthoptiste, ostéopathe, pharmacien,
+physiothérapeute, podologue, psychothérapeute non médecin ou psychologue-psychothérapeute, sagefemme, technicienne en analyses biomédicales, technicien en radiologie médicale, technicien de salle
+d'opération, thérapeute de la psychomotricité.
+2 Ces professions sont désignées par leur appellation usuelle sans égard au fait qu'elles sont exercées
+
+par des hommes ou des femmes.
+
+3 La profession de médecin vétérinaire fait l'objet d'une réglementation particulière.
 
 Art. 3
-1
 
-Le service peut exiger du requérant tout document justificatif utile à la délivrance de l'autorisation. Dans le même but, il
-peut se renseigner auprès de ses employeurs et des autres autorités sanitaires.
-2
+Demande d'autorisation ou annonce
 
-Le service peut en outre exiger du requérant qu'il se soumette à une expertise médicale.
+1 La demande d'autorisation de pratiquer au sens des articles 75 et 76 LSP [E] ou l'annonce au sens de
+
+l'article 75, alinéa 7 LSP est adressée par écrit au service en charge de la santé publique (ci-après : le
+service) [F] . Un formulaire fixe l'ensemble des renseignements professionnels et personnels requis ainsi
+que les documents qui doivent y être joints.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+[F] Actuellement Service de la santé publique
 
 Art. 4
-1
 
-Lorsque les conditions légales sont satisfaites, le département délivre l'autorisation sur préavis du service.
+Instruction
 
-2
+1 Le service peut exiger du requérant tout document justificatif utile à la délivrance de l'autorisation.
 
-Dans le cadre de la procédure ordinaire, des émoluments sont perçus conformément à la réglementation en vigueur.
+Dans le même but, il peut se renseigner auprès de ses employeurs et des autres autorités sanitaires.
+2 Le service peut en outre exiger du requérant qu'il se soumette à un examen médical.
+3 Le service peut vérifier en tout temps que les conditions d'octroi de l'autorisation sont toujours
+
+remplies.
 
 Art. 5
-Equivalence des diplômes
-1
-En matière de qualification professionnelle, l'équivalence des diplômes ou des titres est appréciée par le département en
-fonction du programme et de la durée de la formation suivie.
+
+Délivrance de l'autorisation ou remise d'une attestation
+
+1 Lorsque les conditions légales sont remplies, le département délivre l'autorisation sur préavis du
+
+service.
+
+2 Lorsqu'il s'agit d'une demande fondée sur l'article 75, alinéa 7 LSP [E] , le service délivre une
+
+attestation.
+
 2
 
-L'équivalence est toutefois refusée si le diplôme ou le titre invoqué ne confère pas à son ou sa titulaire le droit de pratiquer
-dans le canton ou le pays qui l'a délivré.
-3
+3 Des émoluments sont perçus conformément à la réglementation en vigueur.
 
-Lorsque la compétence en matière de formation professionnelle appartient à la Confédération, à la Conférence des
-Directeurs cantonaux des affaires sanitaires, à la Croix-Rouge suisse ou à une autre organisation reconnue par le
-département, les diplômes et les titres reconnus par elles sont admis dans le canton.
-
-811.01.1
-
-R. exercice des professions de la santé
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 6
-Expérience pratique
-1
-En règle générale, une expérience pratique de deux ans à temps plein est exigée du candidat à l'autorisation de pratiquer à
-titre indépendant.
-2
 
-Le département peut assouplir cette exigence pour assurer la couverture des besoins de la population en soins de santé.
+Equivalence des titres
 
-Chapitre II
+1 Lorsque la reconnaissance des titres est du ressort d'une autorité ou organisation tierce reconnue par
 
-Droits et devoirs
+le département, les titres reconnus par ces instances sont admis dans le canton.
+
+2 Le département peut soumettre la délivrance d'une autorisation au sens de l'article 93, alinéa 2 LSP [E]
+
+à une période probatoire de 6 mois sous la responsabilité d'un employeur ou d'un professionnel de la
+santé dûment autorisé lorsque l'assistant n'est pas porteur d'un diplôme fédéral ou jugé équivalent ou
+d'un diplôme d'une université suisse. Au terme de la période probatoire, l'employeur et le superviseur
+adressent au service un rapport d'évaluation des compétences professionnelles.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 7
 
-Locaux et installations
-a) Principe
-1
-Les locaux, les installations et les appareils utilisés par les professionnels de la santé doivent être conformes aux
-exigences de la loi et du présent règlement. Ils doivent répondre aux besoins de la pratique et aux exigences d'hygiène, de
-qualité et de sécurité. Ils doivent être régulièrement entretenus et, au besoin, requalifiés.
-b) Contrôles
-Art. 8
-1
-Le service peut procéder aux contrôles nécessaires pour vérifier l'adéquation aux exigences de la santé publique et de la
-sécurité des patients.
-c) Moyens à disposition
-Art. 9
-1
-Il peut s'assurer le concours d'autres organes de l'administration cantonale, ainsi que d'organismes privés.
-Art. 10
-Formation continue
-1
-La formation continue doit permettre la mise à jour des connaissances et des compétences nécessaires au bon exercice de
-la profession.
-2
+Expérience pratique
 
-Elle est en principe assurée par la participation aux programmes mis sur pied par les écoles et les associations
-professionnelles. Elle peut toutefois revêtir d'autres formes.
+1 Une expérience pratique de deux ans à temps plein peut être exigée du candidat à l'autorisation de
+
+pratiquer, au sens des articles 75 et 76, alinéa 3 LSP [E] , notamment si cette durée est requise pour être
+reconnu comme fournisseur de prestations à la charge de l'assurance obligatoire des soins.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+Chapitre II
+Art. 8
+
+Droits et devoirs
+
+Locaux et installations
+
+a) Principe
+
+1 Les locaux, les installations et les appareils utilisés par les professionnels de la santé doivent être
+
+conformes aux exigences de la loi et du présent règlement. Ils doivent répondre aux besoins de la
+pratique et aux exigences d'hygiène, de qualité et de sécurité. Ils doivent être régulièrement entretenus
+et, au besoin, requalifiés.
+
+Art. 9
+
+b) Contrôles
+
+1 Le service peut procéder en tout temps et sans préavis aux contrôles ou expertises nécessaires pour
+
+vérifier l'adéquation aux exigences de la santé publique et de la sécurité des patients.
+
+2 Le département peut déléguer à d'autres organes de l'administration cantonale ou à des
+
+organismes privés la compétence d'effectuer les contrôles et les expertises.
+
+Art. 10
+
+Formation continue
+
+1 La formation continue permet la mise à jour des connaissances et des compétences nécessaires au
+
+bon exercice de la profession. Le minimum exigé est de cinq jours par période de trois ans.
+
+2 Elle est en principe assurée par la participation aux programmes mis sur pied par les écoles et les
+
+associations professionnelles. Elle peut toutefois revêtir d'autres formes.
+
 3
 
-Le service est habilité à prendre toutes les informations nécessaires sur la nature, le contenu et la qualité de la formation
-suivie.
-4
+3 Le service est habilité à prendre toutes les informations nécessaires sur la nature, le contenu, et la
 
-La législation fédérale est réservée.
+qualité de la formation continue suivie.
+4 La législation fédérale est réservée.
 
 Art. 11
-Interruption de la pratique professionnelle
-1
-Lorsqu'une personne a interrompu sa pratique professionnelle pendant dix ans ou plus, le département peut exiger qu'elle
-suive un cours de recyclage ou un stage de réinsertion.
-Art. 12
-Informations subséquentes
-1
-Tout professionnel de la santé autorisé à pratiquer est tenu d'informer le service en cas notamment de :
-– changement de nom;
-– changement d'adresse;
-– ouverture ou fermeture de cabinet;
-– cessation d'activité provisoire ou définitive;
-– reprise d'activité provisoire ou définitive;
-– départ du canton, même si une activité professionnelle y est maintenue;
-– activité en dehors du canton;
-– acquisition de la nationalité suisse ou modification du titre de séjour.
-2
 
-Ces informations doivent être transmises dans un délai de 15 jours.
+Interruption de la pratique professionnelle
+
+1 Lorsqu'une personne a interrompu sa pratique professionnelle pendant 10 ans ou plus, le
+
+département peut exiger qu'elle procède à un bilan de compétences auprès d'une école professionnelle
+ou d'une association professionnelle reconnue. Ce bilan peut aboutir à l'exigence que la personne suive
+un cours de recyclage ou un stage de réinsertion.
+
+Art. 12
+
+Informations subséquentes
+
+1 Tout professionnel de la santé autorisé à pratiquer est tenu d'informer le service en cas notamment
+
+de :
+-
+
+changement de nom ;
+
+-
+
+changement d'adresse ;
+
+-
+
+ouverture ou fermeture de cabinet ;
+
+-
+
+cessation d'activité provisoire ou définitive ;
+
+-
+
+reprise d'activité provisoire ou définitive ;
+
+-
+
+départ du canton, même si une activité professionnelle y est maintenue ;
+
+-
+
+activité en dehors du canton ;
+
+-
+
+acquisition de la nationalité suisse ou modification du titre de séjour.
+
+2 Ces informations doivent être transmises dans un délai de 15 jours. A défaut et si le service doit
+
+procéder à des investigations, il peut facturer des frais jusqu'à cent francs.
 
 Art. 13
 
-Traitement des dossiers
-a) en cas de cessation d'activité
-1
-Le professionnel de la santé qui cesse son activité ou qui l'interrompt durablement en informe ses patients qui peuvent se
-faire remettre leur dossier ou le faire transmettre aux professionnels de la santé qu'ils désignent à cet effet.
-2
+Sort des dossiers en cas de cessation d'activité ou de décès
 
-Il peut procéder à sa destruction lorsque le patient, dûment invité à prendre possession de son dossier ou à désigner une
-personne à cet effet, ne s'est pas manifesté dans les 3 ans.
-b) En cas de décès
+1 Le professionnel de la santé qui cesse son activité ou qui l'interrompt durablement en informe ses
+
+patients qui peuvent se faire remettre leur dossier au sens de l'article 24 LSP [E] ou le faire transmettre
+aux professionnels de la santé qu'ils désignent à cet effet.
+2 Il peut procéder à sa destruction lorsque le patient, dûment invité par des moyens appropriés à
+
+prendre possession de son dossier ou à désigner une personne à cet effet, ne s'est pas manifesté dans
+les 3 ans.
+3 En cas de décès du professionnel de la santé, les héritiers, la justice de paix ou le
+
+successeur procèdent selon les alinéas 1 et 2.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+4
+
 Art. 14
-1
-En cas de décès du professionnel de la santé, les héritiers, la justice de paix ou le successeur peuvent procéder comme
-ci-dessus.
 
-Professions de la santé en général
+Publicité
 
-TITRE II
+1 Les professionnels de la santé, autorisés à pratiquer, peuvent rendre publiques, par voie de presse,
 
-DISPOSITIONS PARTICULIÈRES CONCERNANT CERTAINES PROFESSIONS DE LA
-SANTÉ
+médias électroniques ou autres supports similaires, les informations objectives et véridiques se
+rapportant à leur activité, notamment :
+-
+
+leurs qualifications professionnelles et titres obtenus ;
+
+-
+
+leur parcours professionnel ;
+
+-
+
+les formes de collaboration professionnelles ou les partenaires réguliers ;
+
+-
+
+les horaires d'ouverture ou de consultation ;
+
+-
+
+les prestations spécifiques délivrées, telles que notamment les visites à domicile, les opérations
+effectuées en cabinet médical ou les installations radiologiques. L'article 82, alinéa 4 LSP [E] est
+réservé.
+
+-
+
+les labels de qualité obtenus par la structure au sein de laquelle ils pratiquent.
+
+2 Les indications de l'alinéa 1 peuvent figurer dans les annuaires officiels ou privés, exception faite du
+
+type de prestations délivrées et du parcours professionnel et sous réserve des précisions suivantes en
+ce qui concerne les médecins et les médecins dentistes :
+a.
+
+l'inscription sous la rubrique "médecins" doit se limiter à l'indication du nom ou de la raison sociale
+de l'entreprise sous réserve de l'alinéa 3 ;
+
+b.
+
+le médecin titulaire d'un titre de spécialiste peut être inscrit sous la rubrique spécifique, de
+même que sous la rubrique d'un titre qu'il serait en droit de porter s'il ne faisait pas déjà état d'un
+autre titre de spécialiste ; ces inscriptions supplémentaires ne peuvent excéder le nombre de deux.
+
+c.
+
+le médecin non spécialiste peut figurer sous la rubrique correspondant à son activité, son nom étant
+alors accompagné de la mention "médecin diplômé".
+
+3 La mention d'une raison sociale est subordonnée à l'existence d'un lien objectif entre l'indication et
+
+les prestations offertes. Elle est admise de manière restrictive.
+
+4 La diffusion à large échelle et de façon systématique ou l'envoi indistinct de feuillets publicitaires sur
+
+format papier ou électronique est interdite. Il en va de même des pseudo-reportages (publireportages).
+5 L'exploitation d'une pharmacie, d'une droguerie et d'un commerce d'optique est soumise aux
+
+mêmes règles, à l'exception de l'alinéa 2. Les articles 19, alinéa 1 et 30, alinéa 1 du présent règlement
+concernant la publicité pour les médicaments sont réservés.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+5
+
+Titre III
+
+Dispositions particulières concernant certaines
+professions de la santé
 
 Chapitre I
 
 Ambulancier
 
-811.01.1
-
 Art. 15
+
 Titre requis
-1
-L'octroi d'une autorisation de pratiquer pour l'ambulancier est subordonné à un préavis de la Commission pour les
-mesures sanitaires d'urgence (CMSU).
+
+1 L'octroi d'une autorisation de pratiquer pour l'ambulancier est subordonné à un préavis de la
+
+Commission pour les mesures sanitaires d'urgence (CMSU).
 
 Chapitre II
+Art. 16
 
 Droguiste
 
-Art. 16
 Locaux
-1
-Chaque droguerie doit comprendre des locaux et posséder des équipements adaptés à la vente et à la conservation des
-médicaments et produits proposés dans ces commerces. Elle doit notamment disposer d'une cave ou d'un local frais, d'un
-local pour les produits inflammables ou, lorsque la quantité stockée ne dépasse pas 100 litres, d'une armoire incombustible
-avec bac de rétention.
-2
 
-Le local de vente doit avoir un accès direct sur une voie ouverte au public.
+1 Chaque droguerie doit comprendre des locaux et posséder des équipements adaptés à la vente et à la
 
-3
+conservation des médicaments et produits proposés dans ces commerces. Elle doit notamment
+disposer d'une cave ou d'un local frais, d'un local pour les produits inflammables ou, lorsque la quantité
+stockée ne dépasse pas 100 litres, d'une armoire incombustible avec bac de rétention.
+2 Le local de vente doit avoir un accès direct sur une voie ouverte au public.
+3 Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et
 
-Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et tout accident, en
-respectant notamment les exigences de la LPTh A, de la législation fédérale sur le commerce des substances et produits
-toxiques et chimiques Bet celles de la législation en matière de prévention des incendies et des dangers résultant des
-éléments naturels C.
-4
+tout accident, en respectant notamment les exigences de la LPTh [C] , de la législation fédérale sur les
+produits chimiques [G] et celles de la législation en matière de prévention des incendies et des dangers
+résultant des éléments naturels [H] .
+4 Ils doivent être suffisamment séparés de ceux affectés à d'autres activités.
 
-Ils doivent être suffisamment séparés de ceux affectés à d'autres activités.
+[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+
+[G] Voir Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+
+dangereuses (RS 813.1) et l'ensemble de la section RS 813
+
+[H] Voir section RSV 963
 
 Art. 17
+
 Droguiste responsable
-1
-Le nom du droguiste responsable doit être inscrit lisiblement sur la devanture de la droguerie. Les étiquettes et les factures
-doivent mentionner la raison sociale et le nom du droguiste responsable.
-2
 
-Le droguiste dirige personnellement la droguerie. Il ne peut être responsable que d'une seule droguerie.
+1 Le nom du droguiste responsable doit être inscrit visiblement sur la devanture de la droguerie. Les
 
-3
+étiquettes et les factures doivent mentionner la raison sociale et le nom du droguiste responsable.
+2 Le droguiste dirige personnellement la droguerie. Il ne peut être responsable que d'une seule
 
-Le département doit être immédiatement informé lorsque le droguiste responsable est empêché d'exercer ses fonctions. Ce
-dernier doit être remplacé conformément aux articles 85 et 143 LSP A.
+droguerie.
+
+3 Le département doit être immédiatement informé lorsque le droguiste responsable est empêché
+
+d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP [E] . Le
+remplaçant doit être titulaire d'un diplôme équivalent à celui du droguiste responsable.
+
+4 Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité
+
+du droguiste responsable, par un droguiste titulaire du certificat fédéral de capacité.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+6
+
 Art. 18
+
 Interdiction
-1
-Sont interdits en droguerie :
-– l'exécution des ordonnances des médecins, vétérinaires, médecins-dentistes et sages-femmes;
-– la fabrication de médicaments sous réserve des mélanges de plantes, de mélanges de teintures
-phytothérapeutiques destinés à l'usage interne et externe et de préparations à usage externe;
-– l'emploi de termes pouvant induire le public en erreur.
+
+1 Sont interdits en droguerie :
+
+-
+
+l'exécution des ordonnances de médicaments des médecins, vétérinaires, médecins-dentistes et
+sages-femmes ;
+
+-
+
+la fabrication de préparations magistrales ;
+
 Art. 19
-Surveillance
-1
-Le département ou un autre organe conformément à l'article 9 du présent règlement exerce une surveillance sur les
-drogueries. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la
-profession (notamment la pharmacopée) sont respectés. Il vérifie si les médicaments (matières médicamenteuses, drogues
-médicinales et préparations) sont de bonne qualité et si les préparations sont faites conformément aux dispositions légales
-en vigueur.
-2
 
-Le département peut prélever des échantillons de médicaments et de toxiques, afin de les faire analyser par le Laboratoire
-cantonal ou par un laboratoire officiel de contrôle des médicaments. Ces prélèvements se font en deux exemplaires et sont
-inscrits aux procès-verbaux d'inspection.
-3
+Médicaments et produits chimiques
 
-Les procès-verbaux d'inspection et de prélèvement sont communiqués au droguiste qui peut y inscrire ses observations.
-Un double de ce procès-verbal lui est remis.
-4
+1 La LPTh [C] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché
 
-Les frais des analyses des produits reconnus non conformes sont mis à la charge du droguiste.
+et la remise de médicaments ainsi que pour la publicité.
 
-Chapitre III
+2 La LChim [D] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché
 
-Infirmière
+et la remise des produits chimiques et techniques.
+
+3 Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont
+
+délivrées conformément aux articles 51 et ss du présent règlement.
+
+[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+
+[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+
+dangereuses (RS 813.1)
 
 Art. 20
-1
 
-L'infirmière peut faire état d'une spécialisation lorsqu'elle est titulaire du diplôme correspondant délivré par la
-Croix-Rouge suisse ou par l'Association suisse des infirmières.
+Surveillance
 
-811.01.1
-Chapitre IV
+1 Le département ou un autre organe conformément à l'article 9 du présent règlement exerce une
 
-R. exercice des professions de la santé
+surveillance sur les drogueries. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés,
+règlements et autres textes relatifs à la profession (notamment la pharmacopée) sont respectés. Il
+vérifie si les médicaments (matières médicamenteuses, drogues médicinales et préparations) sont de
+bonne qualité et si les préparations sont faites conformément aux dispositions légales en vigueur.
+2 Le département peut prélever des échantillons de médicaments et de toxiques, afin de les faire
+
+analyser par un laboratoire officiel. Ces prélèvements se font en deux exemplaires et sont inscrits aux
+procès-verbaux d'inspection.
+3 Les procès-verbaux d'inspection et de prélèvement sont communiqués au droguiste qui peut y inscrire
+
+ses observations. Un double de ce procès-verbal lui est remis.
+
+4 Les frais des analyses des produits reconnus non conformes sont mis à la charge du droguiste.
+
+Chapitre III
+Art. 21
 
 Logopédiste-orthophoniste
 
-Art. 21
 Titre requis
-1
-L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est accordée aux personnes en possession d'un titre
-universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent par le département qui consulte le cas
-échéant les associations professionnelles et le Département de la formation et de la jeunesse.
-2
 
-L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
+1 L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est accordée aux personnes en
 
-3
+possession d'un titre universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent
+par le département qui consulte le cas échéant les associations professionnelles et le département en
+charge de la formation.
+2 L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
 
-La procédure d'autorisation est simplifiée pour les logopédistes-orthophonistes qui ont obtenu l'autorisation d'exercer à la
-charge de l'assurance invalidité et qui ont déjà satisfait aux exigences posées par le Département de la formation et de la
-jeunesse.
+7
 
-Chapitre V
+3 La procédure d'autorisation est simplifiée pour les logopédistes-orthophonistes qui ont obtenu
+
+l'autorisation d'exercer à la charge de l'assurance invalidité et qui ont déjà satisfait aux exigences
+posées par le département en charge de la formation.
+
+Chapitre IV
+Art. 22
 
 Opticien
 
-Art. 22
 Obligations professionnelles
-1
-L'opticien n'est pas autorisé à modifier les ordonnances médicales, ni à formuler un diagnostic.
-2
 
-L'emploi et la prescription de médicaments sont interdits à l'opticien, à l'exception des produits usuels servant à
-l'adaptation des verres de contact.
+1 L'opticien titulaire du diplôme fédéral de formation supérieure (optométriste) ou l'opticien titulaire
+
+d'un certificat fédéral de capacités n'est pas autorisé à modifier les ordonnances médicales sans le
+consentement de l'ophtalmologue, ni à formuler un diagnostic.
+2 L'emploi et la prescription de médicaments sont interdits à l'opticien, à l'exception des produits usuels
+
+servant à l'adaptation des verres de contact.
+
 Art. 23
+
 Locaux et équipements
-1
-Le candidat à l'autorisation d'exploiter doit disposer de locaux et d'installations reconnus adéquats, notamment :
-a. un atelier convenablement équipé pour procéder au montage et à la réparation des lunettes;
-b. un magasin pour conseiller la clientèle et fournir les lunettes qui soit séparé et agencé de manière à assurer un
-service de qualité.
-2
 
-Si l'opticien procède à des examens de la vue, il devra disposer d'un local séparé réservé à cet usage et équipé en
-conséquence. Il en va de même pour l'adaptation des verres de contact.
-3
+1 Le candidat à l'autorisation d'exploiter doit disposer de locaux et d'installations reconnus adéquats,
 
-Le département peut établir la liste de l'équipement minimum d'un commerce d'optique.
+notamment :
+a.
 
-4
+un atelier convenablement équipé pour procéder au montage et à la réparation des lunettes ;
 
-Les locaux et installations sont soumis à l'inspection du département.
+b.
+
+un magasin pour conseiller la clientèle et fournir les lunettes qui soit séparé et agencé de manière à
+assurer un service de qualité.
+
+2 Si l'opticien procède à des examens de la vue, il devra disposer d'un local séparé réservé à cet usage
+
+et équipé en conséquence. Il en va de même pour l'adaptation des verres de contact.
+
+3 Le département peut établir la liste de l'équipement minimum d'un commerce d'optique.
 
 Art. 24
+
 Opticien responsable
-1
-Le nom du ou des opticiens responsables d'un commerce d'optique devra être inscrit lisiblement sur la devanture du
-magasin.
-2
 
-Le département doit être immédiatement informé lorsque l'opticien responsable est empêché d'exercer ses fonctions. Ce
-dernier doit être remplacé conformément aux articles 85 et 138 LSP A.
+1 Le nom et le titre du ou des opticiens responsables d'un commerce d'optique doivent être inscrits
+
+lisiblement sur la devanture du magasin.
+
+2 Le département doit être immédiatement informé lorsque l'opticien responsable est empêché
+
+d'exercer ses fonctions. Ce dernier doit être remplacé conformément aux articles 85 et 138 LSP [E] .
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
 Art. 25
-Publicité
-1
-Toute forme de publicité qui peut créer ou entretenir dans l'esprit du public la confusion entre l'activité de l'opticien et
-celle du médecin est interdite.
-2
 
-Le département peut exiger la production des titres ou documents dont l'opticien fait état dans sa publicité.
+Surveillance des commerces d'optique
 
-Chapitre VI
+1 Le département ou un autre organe désigné par lui veille à ce que les exigences liées notamment aux
+
+qualifications professionnelles des opticiens responsables ainsi qu'aux locaux et installations soient
+respectées.
+
+8
+
+Chapitre V
+Art. 26
 
 Ostéopathe
 
-Art. 26
-Formation reconnue 2
-1
-L'autorisation de pratiquer la profession d'ostéopathe est subordonnée à l'obtention du diplôme intercantonal décerné par
-la Conférence des directrices et directeurs cantonaux de la santé.
-2
+Formation reconnue
 
-Le département se prononce sur l'équivalence de titres étrangers. Il peut délivrer des autorisations provisoires de pratiquer
-aux candidats ayant terminé leur formation dans l'attente de leur admission à l'examen intercantonal. Cette autorisation se
-fonde sur le contenu et la durée de la formation.
-3
+1 L'autorisation de pratiquer la profession d'ostéopathe est subordonnée à l'obtention du
 
-Les porteurs du diplôme intercantonal ont seuls le droit d'utiliser la mention "titulaire du diplôme reconnu au niveau
-suisse".
+diplôme intercantonal décerné par la Conférence des directrices et directeurs cantonaux de la santé.
+2 Le département se prononce sur l'équivalence des autres titres. Il peut délivrer des autorisations
 
-Chapitre VII
+provisoires de pratiquer aux candidats ayant terminé leur formation dans l'attente de leur admission à
+l'examen intercantonal. Cette autorisation se fonde sur le contenu et la durée de la formation.
+3 Les porteurs du diplôme intercantonal ont seuls le droit d'utiliser la mention "titulaire du
+
+diplôme reconnu au niveau suisse".
+
+Chapitre VI
+Art. 27
 
 Pharmacien
 
-Art. 27
 Exercice de la profession
-1
-Le pharmacien responsable d'une pharmacie doit en surveiller l'exploitation personnellement et de façon effective. Un
-pharmacien diplômé ou un assistant autorisé à remplacer doit être présent durant les heures d'ouverture.
-2
-3
 
-Le pharmacien ne peut être responsable que d'une pharmacie.
+1 Le pharmacien responsable d'une pharmacie doit en surveiller l'exploitation personnellement et de
 
-Le département doit être immédiatement informé lorsque le pharmacien responsable est empêché d'exercer ses fonctions.
-Ce dernier doit être remplacé conformément à l'article 85 LSP A.
+façon effective. Lui ou son remplaçant doit être présent durant les heures d'ouverture.
+2 Le pharmacien ne peut être responsable que d'une seule pharmacie.
 
-Professions de la santé en général
+3 Le département doit être immédiatement informé lorsque le pharmacien responsable est empêché
 
-811.01.1
+d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP [E] . Le
+remplaçant doit être titulaire d'un diplôme équivalent à celui du pharmacien responsable.
+
+4 Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité
+
+du pharmacien responsable, par un assistant pharmacien titulaire de l'attestation d'examen d'assistant
+pharmacien délivrée par l'Office fédéral de la santé publique.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 28
+
 Installation et tenue des pharmacies
-1
-L'installation d'une pharmacie est subordonnée aux conditions ci-après énumérées :
-1. Toute pharmacie doit comprendre :
-a. une officine destinée à la vente des médicaments avec accès direct sur une voie ouverte au public;
-b. un laboratoire pourvu des équipements et du matériel adéquat pour la préparation des médicaments;
-c. des locaux de stockage d'une surface suffisante;
-d. un local aménagé pour recevoir les produits inflammables respectant la législation en matière de
-prévention des incendies et des dangers résultant des éléments naturels. Lorsque la quantité stockée ne
-dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible avec bac de
-rétention;
-e. un coffre-fort scellé ou muré pour enfermer les médicaments stupéfiants au sens de la loi fédérale sur les
-stupéfiants et les psychotropes A.
-2. Le pharmacien effectuant des préparations homéopathiques doit disposer d'un local réservé et adapté à cet
-usage. Ce local doit être muni de l'appareillage adéquat et de flaconnage neuf réservés uniquement à
-l'homéopathie. Seul le pharmacien satisfaisant à ces conditions est autorisé à faire mention de laboratoire
-homéopathique, sur ou dans son officine, sur les étiquettes, les factures, etc. Le pharmacien dispensant des
-préparations homéopathiques déjà conditionnées conserve ces dernières dans des armoires séparées, réservées à
-cet usage.
-3. Les locaux destinés à la préparation, à la conservation et à la vente des médicaments doivent être aérés, bien
-éclairés et rigoureusement propres. Ils doivent permettre la conservation des médicaments dans les conditions
-de température prescrites par la pharmacopée. Ils ne doivent pas communiquer avec des locaux où s'exerce une
-activité incompatible avec la pharmacie. Si une pharmacie et une droguerie sont exploitées dans des locaux
-adjacents, les surfaces affectées à chacune doivent être délimités de manière à éviter toute confusion pour le
-public et lors de l'exploitation.
+
+1 L'installation d'une pharmacie est subordonnée aux conditions suivantes :
+
+Toute pharmacie doit comprendre :
+a.
+
+une officine destinée à la vente des médicaments avec accès direct sur une voie ouverte au public ;
+
+b.
+
+un laboratoire pourvu des équipements et du matériel adéquat pour la préparation des
+médicaments ;
+
+c.
+
+des locaux de stockage d'une surface suffisante ;
+
+d.
+
+un local aménagé pour recevoir les produits inflammables respectant la législation en matière de
+prévention des incendies et des dangers résultant des éléments naturels. Lorsque la quantité
+stockée ne dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible
+avec bac de rétention ;
+
+e.
+
+un coffre-fort scellé ou muré pour enfermer les médicaments stupéfiants au sens de la loi fédérale
+sur les stupéfiants et les psychotropes.
+
+9
+
+2 Les locaux destinés à la préparation, à la conservation et à la vente des médicaments doivent être
+
+aérés, bien éclairés et rigoureusement propres. Ils doivent permettre la conservation des médicaments
+dans les conditions de température prescrites par la pharmacopée. Ils ne doivent pas communiquer
+avec des locaux où s'exerce une activité incompatible avec la pharmacie. Si une pharmacie et une
+droguerie sont exploitées dans des locaux adjacents, les surfaces affectées à chacune doivent être
+délimités de manière à éviter toute confusion pour le public et lors de l'exploitation.
+3 Dans la pharmacie, les informations de la pharmacopée doivent être accessibles en tout temps.
+4 Le nom du pharmacien doit être inscrit visiblement sur l'officine, les étiquettes et les factures.
+5 L'adjonction du mot "droguerie" n'est admise que s'il existe une droguerie dans des locaux adjacents,
+
+dirigée par un droguiste responsable. Toutefois, les pharmaciens peuvent indiquer qu'ils vendent des
+articles de droguerie. Le mot "articles" doit être inscrit en toutes lettres et avec les mêmes caractères
+que le mot "droguerie".
+
 Art. 29
+
 Pharmacies sans accès direct sur une voie accessible au public
-1
-Les pharmacies qui fournissent des médicaments exclusivement aux établissements sanitaires et aux personnes hébergées
-dans ceux-ci ne sont pas tenues d'avoir un accès direct sur une voie accessible au public.
-2
 
-Dans le cadre des missions confiées à la Policlinique médicale universitaire, sa pharmacie n'est pas tenue d'avoir un accès
-direct sur une voie accessible au public.
+1 Les pharmacies qui fournissent des médicaments exclusivement aux établissements sanitaires et
+
+aux personnes hébergées dans ceux-ci ne sont pas tenues d'avoir un accès direct sur une voie
+accessible au public.
+
+2 Dans le cadre des missions confiées à la Policlinique médicale universitaire, sa pharmacie n'est pas
+
+tenue d'avoir un accès direct sur une voie accessible au public.
+
 Art. 30
-1
 
-La LPTh Aet ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché, l'importation,
-l'exportation, la distribution et la remise des médicaments, ainsi que pour la publicité.
+Médicaments et produits chimiques
+
+1 La LPTh [C] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché,
+
+l'importation, l'exportation, la distribution et la remise des médicaments, ainsi que pour la publicité.
+
+2 La LChim [D] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché
+
+et la remise des produits chimiques et techniques.
+
+3 Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont délivrées
+
+conformément aux articles 51 et ss du présent règlement.
+
+[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+
+[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+
+dangereuses (RS 813.1)
+
 Art. 31
-1
 
-Toute pharmacie doit être pourvue de la pharmacopée et d'un registre pour la copie des ordonnances médicales.
+Ordonnances médicales
+
+1 Lorsqu'une ordonnance n'est pas clairement rédigée, lisible, datée et signée, ou si la dose prescrite
+
+s'écarte de la dose usuelle, ou si elle paraît contenir une erreur, le pharmacien est tenu, avant de
+l'exécuter, d'en avertir l'auteur.
+
+2 Le pharmacien remet au client qui le demande l'ordonnance originale. Il y appose son timbre avec la
+
+date d'exécution.
+
+3 Les ordonnances originales non réclamées par le client doivent être conservées trois ans au moins
+
+par le pharmacien. Celles prescrivant des stupéfiants le sont pendant dix ans conformément à la
+législation fédérale.
+
+10
+
+4 Le pharmacien doit retenir une ordonnance originale présentant un caractère douteux et la faire
+
+parvenir au pharmacien cantonal. Il en délivre au client sur demande une copie timbrée, datée et
+signée.
+5 Les ordonnances magistrales et leur répétition sont enregistrées sous numéro d'ordre dans un
+
+registre ad hoc tenu constamment à jour. Le numéro d'ordre est transcrit sur l'ordonnance.
+6 L'article 33 est réservé.
 
 Art. 32
-1
 
-Le nom du pharmacien doit être inscrit visiblement sur l'officine, les étiquettes et les factures.
+Validation des ordonnances médicales
 
-2
+1 Le pharmacien est tenu de valider les ordonnances. La validation porte à tout le moins sur les
 
-L'adjonction du mot « droguerie » n'est admise que s'il existe une droguerie dans des locaux adjacents, dirigée par un
-droguiste responsable. Toutefois, les pharmaciens peuvent indiquer qu'ils vendent des articles de droguerie. Le mot «
-articles » doit être inscrit en toutes lettres et avec les mêmes caractères que le mot « droguerie ».
+éléments suivants :
+-
+
+l'identification du patient ;
+
+-
+
+la vérification de l'authenticité et de la validité de l'ordonnance ;
+
+-
+
+la vérification du dosage, de la posologie, des limitations éventuelles et des contre-indications ;
+
+-
+
+le contrôle des interactions ;
+
+-
+
+la prise de contact avec l'auteur de l'ordonnance en cas de nécessité.
+
+2 Le pharmacien doit en outre s'assurer que le patient est clairement informé sur les médicaments
+
+prescrits, leur posologie, leur mode d'emploi et leurs conditions de conservation.
+
+3 Il est tenu de viser l'ordonnance après validation et de conserver les données y relatives dans le
+
+dossier patient.
+
 Art. 33
-Ordonnances médicales
-1
-Lorsqu'une ordonnance n'est pas clairement rédigée, lisible, datée et signée, ou si la dose prescrite s'écarte de la dose
-usuelle, ou si elle paraît contenir une erreur, le pharmacien est tenu, avant de l'exécuter, d'en avertir l'auteur.
+
+Ordonnances prescrivant des stupéfiants
+
+1 Toutes les délivrances de stupéfiants prescrites sur les formules d'ordonnances officielles sont
+
+enregistrées sous numéro d'ordre dans un registre ad hoc, tenu constamment à jour. Le numéro d'ordre
+est transcrit sur l'ordonnance.
+2 Le service peut demander l'inscription de stupéfiants partiellement soustraits au contrôle.
+3 Les ordonnances originales sont conservées pendant 10 ans. Des copies datées et timbrées sont
+
+remises aux clients ou aux assureurs-maladie.
+
 Art. 34
-1
 
-Toutes les ordonnances prescrivant des stupéfiants sont inscrites sous numéro d'ordre dans le registre d'ordonnances, tenu
-constamment à jour. Il en est de même pour les ordonnances magistrales et leur répétition. Le numéro d'ordre sera transcrit
-sur l'ordonnance.
-2
+Dispensation de médicaments
 
-Les inscriptions comportant des stupéfiants seront soulignées en rouge de façon bien lisible dans le registre d'ordonnances
-ou seront accompagnées d'une lettre « S » rouge, bien visible.
-3
+1 L'étiquetage des préparations magistrales doit respecter les prescriptions de la pharmacopée.
+2 Les médicaments délivrés sur ordonnance sont munis d'une étiquette portant le nom du patient, le
 
-Si le client désire conserver l'ordonnance qui lui appartient, le pharmacien doit y apposer son timbre avec la date
-d'exécution.
-4
-
-Les ordonnances originales non réclamées par le client doivent être conservées trois ans au moins par le pharmacien.
-Celles prescrivant des stupéfiants le sont pendant dix ans conformément à la législation fédérale.
-5
-
-Le pharmacien doit retenir une ordonnance originale présentant un caractère douteux et la faire parvenir au pharmacien
-cantonal. Il en délivre au client sur demande une copie timbrée, datée et signée.
-
-811.01.1
-
-R. exercice des professions de la santé
+mode d'emploi, la date et le numéro d'ordre pour les stupéfiants et les préparations magistrales.
 
 Art. 35
-Dispensation
-1
-L'étiquetage des préparations magistrales doit respecter les prescriptions de la pharmacopée.
-2
 
-Les médicaments délivrés sur ordonnance sont munis d'une étiquette portant le mode d'emploi, la date et le numéro
-d'ordre pour les stupéfiants et les préparations magistrales.
+Vente en libre service de médicaments
+
+1 Les médicaments dont la vente avec ou sans ordonnance médicale est réservée aux pharmacies
+
+(catégorie de remise A à C) ne sont pas admis à la vente en libre service.
+
+11
+
+2 Les médicaments dont la vente est autorisée en pharmacie et droguerie (catégorie de remise D)
+
+peuvent être vendus en libre service si le conseil par la personne compétente est assuré et s'ils ne font
+pas l'objet de restriction de publicité de l'Institut suisse des produits thérapeutiques en raison d'un
+risque d'accoutumance, de dépendance ou d'usage abusif.
+3 Les médicaments dont la vente est autorisée dans tous les commerces (catégorie de remise E)
+
+peuvent être vendus en libre service.
+
 Art. 36
-Vente en libre service
-1
-Les médicaments dont la vente avec ou sans ordonnance médicale est réservée aux pharmacies (liste A à C) ne sont pas
-admis à la vente en libre service.
-2
 
-Les médicaments dont la vente est autorisée en pharmacie et droguerie (liste D) peuvent être vendus en libre service si le
-conseil par la personne compétente est assuré et s'ils ne font pas l'objet de restriction de publicité de l'Institut suisse des
-produits thérapeutiques en raison d'un risque d'accoutumance, de dépendance ou d'usage abusif.
-3
+Vente par correspondance de médicaments
 
-Les médicaments dont la vente est autorisée dans tous les commerces (liste E) peuvent être vendus en libre service.
+1 Sous réserve de l'alinéa 2 ou d'une autorisation cantonale au sens de l'alinéa 3 ci-après, il est interdit
+
+de prendre commande ou de vendre par téléphone, par courrier postal ou électronique des
+médicaments des catégories de remise A, B, C et D.
+
+2 La livraison à domicile et l'envoi postal occasionnels de médicaments à des patients ne sont pas
+
+considérés comme de la vente par correspondance.
+
+3 La demande d'autorisation de vente par correspondance de médicaments, conformément à la LPTh [C]
+
+et à l'ordonnance sur les médicaments (OMéd) [I] doit être déposée, accompagnée des pièces
+justificatives, auprès du département qui s'assure que les conditions d'octroi sont remplies.
+
+4 L'autorisation est délivrée par le département après inspection. Elle est limitée à la durée de validité
+
+de l'autorisation d'exploiter de la pharmacie qui présente la requête. Elle peut être renouvelée, après
+inspection, sur demande formulée six mois avant l'échéance.
+[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+
+[I] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
 
 Art. 37
 
 Pharmacie d'hospitalisation à domicile
-a) définition
-1
-Une pharmacie d'hospitalisation à domicile est une pharmacie qui a pour mission de fournir les agents thérapeutiques pour
-un traitement de type hospitalier au domicile du patient. Elle fabrique notamment des médicaments et garantit leur
-dispensation pour la durée du traitement.
-2
 
-Une pharmacie d'hospitalisation à domicile ne peut pas être dans le même temps une pharmacie au sens de l'article 28.
+1 Une pharmacie d'hospitalisation à domicile est une pharmacie qui a pour mission de fournir les
 
-b) activité et devoirs
+produits thérapeutiques pour un traitement de type hospitalier au domicile du patient. Elle fabrique
+notamment des médicaments et garantit leur dispensation pour la durée du traitement.
+2 Une pharmacie d'hospitalisation à domicile ne peut pas être dans le même temps une pharmacie au
+
+sens de l'article 28.
+
 Art. 38
-1
-Une pharmacie d'hospitalisation à domicile doit :
-a. assurer une permanence 24 heures par jour et 7 jours par semaine;
-b. fabriquer ses médicaments en respectant les règles de bonnes pratiques de fabrication en vigueur en Suisse et
-applicables aux préparations en petites quantités;
-c. dispenser aux seuls patients au bénéfice d'une prescription d'hospitalisation à domicile, uniquement les
-médicaments prescrits par le médecin et nécessaires au traitement justifiant l'hospitalisation à domicile;
-d. assurer le suivi thérapeutique chez ces patients dans les limites des compétences des pharmaciens telles que
-fixées par la loi A.
-2
 
-Le pharmacien responsable doit être autorisé à pratiquer à titre indépendant et posséder l'expérience appropriée en
+Activité et devoirs
+
+1 Une pharmacie d'hospitalisation à domicile doit :
+
+a.
+
+assurer une permanence 24 heures par jour et 7 jours par semaine ;
+
+b.
+
+fabriquer ses médicaments en respectant les règles de bonnes pratiques de fabrication en vigueur
+en Suisse et applicables aux préparations en petites quantités ;
+
+c.
+
+dispenser aux seuls patients au bénéfice d'une prescription d'hospitalisation à domicile, uniquement
+les produits thérapeutiques prescrits par le médecin et nécessaires au traitement justifiant
+l'hospitalisation à domicile ;
+
+d.
+
+assurer le suivi thérapeutique chez ces patients dans les limites des compétences des pharmaciens
+telles que fixées par la loi.
+
+12
+
+2 Le pharmacien responsable doit être autorisé à pratiquer et posséder l'expérience appropriée en
+
 pharmacie hospitalière.
-3
 
-La permanence et la dispensation des médicaments doivent être assurées par un pharmacien diplômé autorisé à pratiquer.
+3 La permanence et la dispensation des médicaments doivent être assurées par un pharmacien
 
-c) locaux
+autorisé à pratiquer.
+
 Art. 39
-1
-Une pharmacie d'hospitalisation à domicile doit posséder des locaux bien éclairés, ventilés, rigoureusement propres et
-séparés de tout autre local destiné à d'autres activités :
-a. un local de fabrication équipé d'un ou de plusieurs flux laminaires destinés à préparer des produits stériles ou à
-manipuler des substances dangereuses;
-b. un ou plusieurs locaux de stockage pour le matériel, les matières premières et les produits finis;
-c. un ou plusieurs locaux administratifs.
-d) dispositions applicables
+
+Locaux
+
+1 Une pharmacie d'hospitalisation à domicile doit posséder des locaux bien éclairés, ventilés,
+
+rigoureusement propres et séparés de tout autre local destiné à d'autres activités :
+a.
+
+un local de fabrication équipé d'un ou de plusieurs flux laminaires destinés à préparer des produits
+stériles ou à manipuler des substances dangereuses ;
+
+b.
+
+un ou plusieurs locaux de stockage pour le matériel, les matières premières et les produits finis ;
+
+c.
+
+un ou plusieurs locaux administratifs.
+
 Art. 40
-1
-L'ensemble des dispositions prévues pour l'exploitation des pharmacies s'applique à l'exploitation des pharmacies
-d'hospitalisation à domicile, à l'exception des articles 28 et 32.
+
+Renvoi aux règles concernant l'exploitation des pharmacies
+
+1 L'ensemble des dispositions prévues pour l'exploitation des pharmacies s'applique à l'exploitation des
+
+pharmacies d'hospitalisation à domicile, à l'exception de celle exigeant que l'officine dispose d'un
+accès direct à une voie ouverte au public.
+
 Art. 41
-Produits techniques
-1
-Il est interdit de délivrer au public des substances nocives dans des récipients destinés à contenir des denrées alimentaires.
-2
 
-Les acides, les bases fortes, l'extrait de Javel, les poisons violents seront délivrés dans des flacons à poison réservés à cet
-usage, les autres liquides dans des flacons spéciaux carrés ou cannelés ne permettant aucune confusion.
-Art. 42
 Surveillance des pharmacies
-1
-Les pharmacies sont placées sous le contrôle et la surveillance du département. Celui-ci peut les faire inspecter aussi
-souvent qu'il le juge nécessaire.
-2
 
-L'inspecteur vérifie les conditions fixées pour l'exploitation d'une pharmacie. Il s'assure de la bonne tenue des locaux et
-contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession sont respectés. Il vérifie si les médicaments
-(matières médicamenteuses, drogues médicinales et préparations) sont de bonne qualité, si les préparations médicinales
-sont faites conformément à la pharmacopée et si les prescriptions concernant les ordonnances et la vente des médicaments
-sont observées.
+1 Les pharmacies sont placées sous le contrôle et la surveillance du département. Celui-ci peut les faire
 
-Professions de la santé en général
+inspecter aussi souvent qu'il le juge nécessaire.
 
-811.01.1
+2 L'inspecteur vérifie les conditions fixées pour l'exploitation d'une pharmacie. Il s'assure de la bonne
 
-3
+tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession sont
+respectés. Il vérifie si les médicaments, drogues médicinales et préparations sont de bonne qualité, si
+les médicaments sont confectionnés conformément à la pharmacopée et à la LPTh [C] et si les
+prescriptions concernant les ordonnances et la vente des médicaments sont observées.
+3 L'inspecteur peut prélever des échantillons de médicaments et les faire analyser par un laboratoire
 
-L'inspecteur peut prélever des échantillons de médicaments et les faire analyser par le Laboratoire cantonal ou par un
-laboratoire officiel de contrôle des médicaments. Ces prélèvements se font en deux échantillons et sont inscrits au
-procès-verbal d'inspection.
-4
+officiel de contrôle des médicaments. Ces prélèvements se font en deux échantillons et sont inscrits
+au procès-verbal d'inspection.
+4 Le rapport d'inspection est communiqué au pharmacien.
+5 Les frais des analyses des produits reconnus non conformes sont mis à la charge du pharmacien.
 
-Le rapport d'inspection est communiqué au pharmacien.
+[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 
-5
-
-Les frais des analyses des produits reconnus non conformes sont mis à la charge du pharmacien.
-
-Chapitre VIII
+Chapitre VII
+Art. 42
 
 Physiothérapeute
 
-Art. 43
 Soins aux malades
-1
-Le physiothérapeute est seul admis à pratiquer la physiothérapie auprès des malades.
-2
 
-Il n'intervient que sur prescription médicale. Par ses propres évaluations, il détermine lui-même les moyens qu'il juge
-adéquats pour atteindre les objectifs du traitement.
-3
+1 Le physiothérapeute est seul admis à pratiquer la physiothérapie auprès des malades.
 
-Il réfère au médecin prescripteur toute personne pour laquelle il suspecte une atteinte dépassant sa compétence.
+13
+
+2 Dans ce cadre, il n'intervient que sur prescription médicale. Par ses propres évaluations, il détermine
+
+lui-même les moyens qu'il juge adéquats pour atteindre les objectifs du traitement en l'absence
+d'indications du prescripteur.
+
+Art. 43
+
+Prestations aux personnes présumées en bonne santé
+
+1 Le physiothérapeute est autorisé à faire bénéficier de ses compétences toute personne présumée en
+
+bonne santé dans un but préventif, esthétique ou sportif.
+
+2 En cas de doute sur la santé d'une personne faisant directement appel à lui, il l'invite à consulter un
+
+médecin.
 
 Art. 44
-Prestations aux personnes présumées en bonne santé
-1
-Le physiothérapeute est autorisé à faire bénéficier de ses compétences toute personne présumée en bonne santé dans un
-but préventif, esthétique ou sportif.
-2
 
-En cas de doute sur la santé d'une personne faisant directement appel à lui, il l'invite à consulter un médecin.
-
-Art. 45
 Dénomination
-1
-Le département peut autoriser un physiothérapeute à faire publiquement état de compétences thérapeutiques particulières.
-Il peut en déterminer la liste sur proposition des associations professionnelles.
-2
 
-Ces compétences s'inscrivent notamment dans les domaines de l'appareil locomoteur, respiratoire et cardio-vasculaire,
-urogynécologique et coloproctologique, neurologique et neuro-pédiatrique et médico-sportif.
+1 Le département peut autoriser un physiothérapeute à faire publiquement état de compétences
 
-Chapitre IX
+thérapeutiques particulières. Il peut en déterminer la liste sur proposition des associations
+professionnelles.
+
+2 Ces compétences s'inscrivent notamment dans les domaines de l'appareil locomoteur, respiratoire et
+
+cardio-vasculaire, urogynécologique et coloproctologique, neurologique et neuro-pédiatrique et médicosportif.
+
+Chapitre VIII
+Art. 45
 
 Podologue
 
+Publicité
+
+1 Le nom du podologue exerçant dans des instituts, établissements ou commerces doit être inscrit
+
+visiblement sur leur devanture.
+
+2 La personne ne portant que le titre de pédicure doit clairement informer le public que ses
+
+compétences se limitent aux soins esthétiques ou cosmétiques.
+
+Chapitre IX
 Art. 46
-Pratique professionnelle
-1
-Le nom du podologue exerçant dans des instituts, établissements ou commerces doit être inscrit visiblement sur leur
-devanture.
+
+Psychothérapeute non-médecin ou psychologuepsychothérapeute
+
+Titre requis
+
+1 Le candidat à l'autorisation de pratiquer doit produire au département :
+
+-
+
+une licence universitaire en psychologie ou un titre jugé équivalent par le département ;
+
+-
+
+des certificats établissant qu'il a acquis la formation complémentaire en psychothérapie de
+l'article 122b, alinéa 2 LSP [E] .
+
+2 Le département détermine la liste des documents à produire.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+14
+
 Art. 47
-Activité non régie par la LSP
-1
-Le podologue qui déploie une activité non régie par la LSP Aou qui fait de la publicité pour un appareil dont la réclame
-publique est autorisée ne peut faire état, dans cette activité, de son titre de podologue.
+
+Assistants
+
+1 La fonction d'assistant d'un psychothérapeute non médecin a pour but d'assurer la formation
+
+complémentaire en psychothérapie de l'intéressé, conformément aux exigences du département.
+2 L'assistant exerce à titre dépendant sous la responsabilité et sous le contrôle direct d'un
+
+psychothérapeute non médecin.
+
+3 Le psychothérapeute non médecin qui désire s'adjoindre un assistant doit en aviser le département.
+
+Un psychothérapeute non médecin ne peut pas avoir plusieurs assistants simultanément.
+
+4 La fonction d'assistant est limitée dans le temps aux besoins de la formation postuniversitaire.
 
 Chapitre X
-
-Psychothérapeute non-médecin
-
 Art. 48
-Titre requis
-1
-Le candidat à l'autorisation de pratiquer doit produire au département :
-– une licence universitaire en psychologie ou un titre jugé équivalent par le département;
-– des certificats établissant qu'il a acquis la formation complémentaire en psychothérapie de l'articles 122b, alinéa
-2 LSP A.
-2
-
-Le département détermine la liste des documents à produire.
-
-Art. 49
-Assistants
-1
-La fonction d'assistant d'un psychothérapeute non médecin a pour but d'assurer la formation complémentaire en
-psychothérapie de l'intéressé, conformément aux exigences du département.
-2
-
-L'assistant exerce à titre dépendant sous la responsabilité et sous le contrôle direct d'un psychothérapeute non médecin.
-
-3
-
-Le psychothérapeute non médecin qui désire s'adjoindre un assistant doit en aviser le département. Un psychothérapeute
-non médecin ne peut pas avoir plusieurs assistants simultanément.
-4
-
-La fonction d'assistant est limitée dans le temps aux besoins de la formation postuniversitaire.
-
-Chapitre XI
 
 Sage-femme
 
+Avis obligatoires
+
+1 La sage-femme est tenue de déclarer, dans les trois jours, à l'officier de l'état civil de l'arrondissement
+
+où elle a eu lieu, toute naissance, à terme ou prématurée, d'un enfant vivant, lorsque cette déclaration
+n'a pas été faite par les personnes qui y sont légalement tenues.
+2 Lorsqu'elle se trouve en présence d'un enfant mort-né, à terme ou prématurément après le
+
+sixième mois de la grossesse, la sage-femme doit appeler un médecin pour constater le décès.
+
+Art. 49
+
+Suture du périnée et rééducation urogynécologique
+
+1 La sage-femme au bénéfice d'une formation reconnue par l'association faîtière des sages-
+
+femmes peut :
+-
+
+suturer les épisiotomies, les déchirures du périnée de premier et deuxième degré, les déchirures
+vaginales (à l'exception des déchirures hautes) et labiales ;
+
+-
+
+pratiquer la rééducation urogynécologique.
+
+Chapitre XI
 Art. 50
-Appellation pour des personnes de sexe masculin
-1
-Lorsque la profession est exercée par une personne de sexe masculin, ce dernier porte le titre d'accoucheur.
 
-811.01.1
+Utilisation des médicaments
 
-R. exercice des professions de la santé
+Utilisation de médicaments par des professionnels de la santé
+
+1 Les personnes désignées à l'article 27a de l'ordonnance du 17 octobre 2001 sur les médicaments
+
+(OMéd) [I] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui
+entendent utiliser des médicaments dans l'exercice de leurs fonctions doivent se limiter aux listes de
+médicaments ou de catégories de médicaments édictées par le département.
+[I] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
+
+15
+
+Titre IV
 
 Art. 51
-Pratique de la suture du périnée
-1
-La sage-femme qui prouve avoir effectué 15 sutures (5 sur instruction et 10 de manière indépendante) peut recevoir une
-autorisation spéciale d'effectuer ces traitements dans le cadre défini par la Croix-Rouge suisse (épisiotomie, déchirures du
-périnée de premier et deuxième degrés, déchirures vaginales et labiales).
+
+Fabrication et mise sur le marché de produits
+thérapeutiques
+Conditions pour l'autorisation de fabrication
+
+1 Seule une pharmacie ou une droguerie au bénéfice d'une autorisation d'exploiter en cours de validité
+
+peut obtenir une autorisation de fabriquer des médicaments pour sa propre clientèle.
+
+2 La fabrication de préparations magistrales est autorisée sur simple annonce d'une pharmacie au
+
+bénéfice d'une autorisation d'exploiter.
+
+3 Les règles de bonnes pratiques de fabrication édictées par la législation fédérale sont applicables.
+4 Les articles 169 LSP [E] et 18 du présent règlement sont réservés.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
 Art. 52
-Avis obligatoires
-1
-La sage-femme est tenue de déclarer, dans les trois jours, à l'officier de l'état civil de l'arrondissement où elle a eu lieu,
-toute naissance, à terme ou prématurée, d'un enfant vivant, lorsque cette déclaration n'a pas été faite par les personnes qui y
-sont légalement tenues.
-2
 
-Lorsqu'elle se trouve en présence d'un enfant mort-né, à terme ou prématurément après le sixième mois de la grossesse, la
-sage-femme doit appeler un médecin pour constater le décès.
+Demande d'autorisation de fabrication
 
-TITRE III
-
-DISPOSITIONS TRANSITOIRES ET FINALES
+1 La demande d'autorisation est adressée au pharmacien cantonal.
+2 Elle est accompagnée du descriptif des locaux, équipements et médicaments fabriqués.
 
 Art. 53
 
-Dispositions transitoires
-a) Ostéopathes
-1
-Les personnes qui exerçaient à titre indépendant une activité principale en ostéopathie depuis plus de 5 ans, à compter de
-l'entrée en vigueur du présent règlement, et qui désirent continuer à pratiquer ont un délai d'une année, dès cette date, pour
-demander l'autorisation prévue à l'article 122f LSP A.
-2
+Instruction
 
-L'autorisation pourra être délivrée même si le requérant ne peut pas justifier d'une formation conforme aux exigences de la
-LSP et du présent règlement, pour autant que l'exercice de sa profession soit conforme aux pratiques généralement
-reconnues par la profession. Le département décide, sur préavis de la CIREO.
-3
+1 Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
 
-L'autorisation pourra être délivrée au requérant pour autant qu'il puisse justifier d'une formation de base en ostéopathie ou
-d'une formation de physiothérapeute et d'une formation complémentaire en ostéopathie.
-4
-
-Le département peut exiger du requérant qu'il produise tous les documents qui lui permettront de se prononcer
-valablement.
-5
-
-Si le département décide que l'autorisation définitive ne peut pas être accordée, les règles prévues à l'article 54 du présent
-règlement sont applicables par analogie.
 Art. 54
-1
 
-Les personnes qui exerçaient à titre indépendant une activité principale en ostéopathie depuis moins de cinq ans, à
-compter de l'entrée en vigueur du présent règlement, et qui désirent continuer à pratiquer ont un délai d'une année, dès cette
-date, pour demander l'autorisation prévue à l'article 122f LSP A.
-2
+Délivrance de l'autorisation de fabrication
 
-Lorsque le requérant ne remplit pas les conditions de la LSP et du présent règlement mais peut prouver que l'exercice de
-sa profession est conforme aux pratiques généralement reconnues par la profession, le département peut lui accorder une
-autorisation provisoire, valable trois ans.
-3
+1 Le requérant qui remplit les conditions reçoit une autorisation de fabrication de la part du
 
-Pour pouvoir obtenir une autorisation définitive, le requérant devra, dans ce laps de temps, compléter sa formation pour
-répondre aux exigences de la LSP et du présent règlement.
-4
+département, sur préavis du pharmacien cantonal.
 
-L'autorisation pourra être délivrée au requérant pour autant qu'il puisse justifier d'une formation de base en ostéopathie ou
-d'une formation de physiothérapeute et d'une formation complémentaire en ostéopathie.
-5
+2 L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins
 
-Le département consulte la CIREO.
+six mois avant l'échéance.
 
-b) Podologues
-ba) anciens pédicures
-1
-Les titulaires d'une autorisation de pratiquer en qualité de pédicure qui n'ont pas suivi la formation complète actuellement
-réglementée par la Croix-Rouge suisse reçoivent une autorisation de pratiquer en qualité de podologue limitée aux
-disciplines pour lesquelles ils ont été formés. Ils ne sont notamment pas habilités à confectionner des semelles
-orthopédiques.
+3 Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter
+
+l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
+4 L'article 151a LSP [E] , applicable par analogie, est réservé.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
 Art. 55
 
-bb) Titre de pédicure 1
+Conditions d'autorisation de mise sur le marché de médicaments
+
+1 Seule une pharmacie ou une droguerie au bénéfice d'une autorisation d'exploiter en cours de validité
+
+peut obtenir une autorisation de mettre sur le marché des médicaments.
+
+2 Seules les substances actives figurant dans les listes de l'Institut suisse des produits thérapeutiques
+
+ou la pharmacopée peuvent être mises sur le marché.
+
+3 Les formulations doivent être conformes à l'état actuel des sciences pharmaceutiques et médicales.
+
+16
+
 Art. 56
-1
-Le titre de pédicure reste protégé jusqu'au 31 décembre 2008.
-c) Thérapeutes de la psychomotricité
+
+Demande d'autorisation de mise sur le marché
+
+1 La demande d'autorisation est adressée au pharmacien cantonal.
+2 Elle comprend notamment :
+
+-
+
+la dénomination du médicament ;
+
+-
+
+sa composition quantitative ;
+
+-
+
+sa présentation galénique et taille(s) de conditionnement ;
+
+-
+
+un exemple d'étiquette ;
+
+-
+
+toutes autres information nécessaires telles que durée de conservation, conditions de conservation,
+précautions d'emploi, posologie.
+
+3 Il revient au pharmacien ou au droguiste de démontrer l'acceptabilité et le bien-fondé d'un
+
+médicament ou d'une association médicamenteuse.
+
 Art. 57
-1
-Les personnes qui exerçaient à titre indépendant une activité principale en thérapie de la psychomotricité depuis plus de
-cinq ans, à compter de l'entrée en vigueur du présent règlement, et qui désirent continuer à pratiquer ont un délai d'une
-année, dès cette date, pour demander l'autorisation exigée par la LSP A.
 
-Professions de la santé en général
+Instruction
 
-811.01.1
+1 Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
 
-2
-
-L'autorisation pourra être délivrée même si le requérant ne peut pas justifier d'une formation conforme aux exigences de
-l'article 122j LSP , pour autant que l'exercice de sa profession soit conforme aux pratiques généralement reconnues par la
-profession. Le département décide, sur préavis des associations professionnelles et du Département de la formation et de la
-jeunesse.
-3
-
-Le département peut exiger du requérant qu'il produise tous les documents qui lui permettront de se prononcer
-valablement.
-4
-
-Si le département décide que l'autorisation définitive ne peut pas être accordée, les règles prévues à l'article 58 du présent
-règlement sont applicables par analogie.
 Art. 58
-1
 
-Les personnes qui exerçaient à titre indépendant une activité principale en thérapie de la psychomotricité depuis moins de
-cinq ans, à compter de l'entrée en vigueur du présent règlement, et qui désirent continuer à pratiquer ont un délai d'une
-année, dès cette date, pour demander l'autorisation prévue exigée par la LSP A.
-2
+Délivrance de l'autorisation de mise sur le marché
 
-Lorsque le requérant ne remplit pas les conditions de l'article 122j LSP mais peut prouver que l'exercice de sa profession
-est conforme aux pratiques généralement reconnues par la profession, le département peut lui accorder une autorisation
-provisoire, valable trois ans.
-3
+1 Le requérant qui remplit les conditions reçoit une autorisation de mise sur le marché de la part du
 
-Pour pouvoir obtenir une autorisation définitive, le requérant devra, dans ce laps de temps, compléter sa formation pour
-répondre aux exigences de la LSP.
-4
+département, sur préavis du pharmacien cantonal.
 
-Le département consulte les associations professionnelles et le Département de la formation et de la jeunesse.
+2 L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins
+
+six mois avant l'échéance.
+
+3 Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter
+
+l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
+
+4 Les autorisations peuvent être réexaminées en tout temps en fonction de l'état actuel des sciences
+
+pharmaceutiques et médicales Les autorisations des compositions obsolètes ou problématiques d'un
+point de vue de santé publique sont radiées.
+5 L'article 151a LSP [E] , applicable par analogie, est réservé.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 59
-1
 
-Sont abrogés dès l'entrée en vigueur du présent règlement :
-– le règlement du 4 juillet 1960 sur la profession de pharmacien et l'exploitation des pharmacies;
-– le règlement du 22 novembre 1968 concernant les exigences minimales de l'examen de chiropraticien;
-– le règlement du 11 juillet 1969 sur l'exercice de la profession d'infirmière et d'infirmier assistants;
-– le règlement du 2 juillet 1975 sur l'exercice de la physiothérapie;
-– le règlement du 13 mai 1988 sur l'exercice de la profession de psychothérapeute non médecin;
-– le règlement du 16 mars 1962 sur l'exercice de la profession d'assistant technique en radiologie;
-– le règlement du 6 juin 1986 sur l'exercice de la profession d'opticien;
-– le règlement du 12 mars 1986 sur les professions de la santé pour lesquelles il n'est pas exigé d'autorisation de
-pratiquer;
-– le règlement du 5 mars 1986 sur l'exercice de la profession de droguiste et l'exploitation des drogueries;
-– le règlement du 17 novembre 1999 sur l'exercice de la profession de logopédiste-orthophoniste.
+Surveillance
+
+1 Le département vérifie par des inspections, annoncées ou non, si les conditions d'octroi des
+
+autorisations sont remplies.
+
+2 Les pharmaciens et droguistes sont tenus de donner aux inspecteurs l'accès aux locaux et
+
+documents. Les inspecteurs peuvent emporter des documents, copies de documents, photos et
+échantillons.
+
+17
 
 Art. 60
-Exécution
-1
-Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
-octobre 2003.
 
-Tableau des modifications ( REPS )
+Centres de remise de moyens et appareils thérapeutiques et diagnostics
 
-811.01.1
+1 L'autorisation d'exploiter une pharmacie ou une droguerie comprend l'autorisation de faire le
 
-en vigueur
-Etat au 01.04.2008
+commerce de moyens et appareils thérapeutiques figurant sur la liste de l'OPAS, au sens de
+l'article 55 OAMAL [J] .
 
-Règlement concernant l'exercice des professions de la
-santé (REPS)
+2 Au surplus, celui qui souhaite faire un tel commerce doit en demander l'autorisation au pharmacien
 
-811.01.1-01
+cantonal.
 
-du 10.09.2003
+3 La demande d'autorisation doit comprendre :
 
-(RA/FAO 2003 564)
+-
 
-ev le 01.10.2003
+la raison sociale et l'adresse de la société ;
 
-(RA/FAO 2003 564)
+-
 
-modif. en
+un extrait récent du registre du commerce ;
 
-(RA/FAO 20.09.2005)
+-
 
-ev le 01.10.2005
+le nom, le prénom et le curriculum vitae du directeur ;
 
-(RA/FAO 20.09.2005)
+-
 
-bloc le 07.09.2005
-Art.
-56
+la liste des moyens et appareils concernés.
 
-Alinéa(s)
+4 Les articles 57 et 58, à l'exception de l'alinéa 4, s'appliquent par analogie.
 
-811.01.1-02
+[J] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
 
-En vigueur le
+Titre V
 
-modif. en
+Conseil de santé
 
-Etat
-Modification
+Chapitre I
 
-(RA/FAO 11.04.2008)
+Dispositions générales
 
-historique
+Art. 61
 
-ev le 01.04.2008
+Statut
 
-(RA/FAO 11.04.2008)
+1 Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur
 
-bloc le 02.04.2008
-Actes liés
-Art.
-26
-26
+l'organisation du Conseil d'Etat [K] .
 
-Alinéa(s)
-1-2
-3
+[K] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
-En vigueur le
+Art. 62
 
-Etat
-Modification
-Introduction
+Organisation
 
-historique
-historique
+1 Sous réserve des lois et règlements applicables, le Conseil de santé détermine lui-même son
 
-811.01.1
+organisation.
 
-Tableau des commentaires (REPS)
+Art. 63
 
-en vigueur
+Récusation
 
-lien vers acte en vigueur
+1 Lorsque le Conseil de santé intervient en qualité d'autorité de préavis, les demandes de récusation
 
-Règlement concernant l'exercice des professions de la santé (REPS)
-du 10.09.2003
-Préambule
-Comm. A : Actuellement
-loi
-fédérale
-universitaires (RS 811.11)
+sont tranchées :
+a.
 
-du
+par son président, si elles concernent d'autres membres ou des experts ;
 
-23.06.2006
+b.
 
-sur
+par le conseiller d'Etat suppléant du chef du département, si elles concernent le président du Conseil
+de santé ou le Conseil de santé dans son entier.
 
-les
+2 Au surplus, les articles 9, 10 et 12 LPA [L] s'appliquent par analogie.
 
-professions
+18
 
-médicales
+[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
-Comm. B : Loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10)
-Comm. C : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-Comm. D : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Art. 64
 
-Art. 2
+Frais
 
-lien vers article
+1 Les frais de la procédure menée devant le conseil de santé peuvent être mis en tout ou partie à la
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+charge de la personne mise en cause, notamment si cette dernière complique l'instruction.
 
-Art. 16
+Art. 65
 
-lien vers article
+Secret professionnel
 
-Comm. A : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-Comm. B : Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
-dangereuses (RS 813.1)
-Comm. C : Loi du 27.05.1970 sur la prévention des incendies et les dangers résultant des éléments
-naturels ( RSV 963.11), Règlement du 28.09.1990 d'application de la loi du 27 mai 1970 sur la
-prévention des incendies et les dangers résultant des éléments naturels ( RSV 963.11.1) et
-Règlement du 14.09.2005 concernant les prescriptions sur la prévention des incendies ( RSV
-963.11.2)
+1 Les demandes de levée du secret professionnel sont confiées à une délégation du Conseil de santé de
 
-Art. 17
+deux membres composée du médecin cantonal et du procureur général. En cas d'absence ou
+d'empêchement, ils sont remplacés par un autre médecin ou un autre juriste du Conseil de santé.
 
-lien vers article
+Chapitre II
+Art. 66
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Retrait de l'autorisation et sanctions administratives
 
-Art. 24
+Saisine
 
-lien vers article
+1 Lorsque le département apprend des faits de nature à entraîner un retrait de l'autorisation de pratiquer
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+au sens de l'article 79 LSP [E] ou une sanction administrative au sens de l'article 191 LSP, il saisit le
+Conseil de santé.
+2 Toutefois, lorsque les faits incriminés ont trait aux droits des patients et sont susceptibles de
 
-Art. 27
+conduire au prononcé d'une sanction administrative au sens de l'article 191 LSP, il transmet le dossier
+à la commission d'examen des plaintes.
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
-lien vers article
+Art. 67
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Information des parties
 
-Art. 28
+1 Dès l'ouverture du dossier, le conseil de santé informe la personne mise en cause des faits qui lui sont
 
-lien vers article
+reprochés sous réserve d'un intérêt privé ou public prépondérant.
 
-Comm. A : Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+2 La personne mise en cause a le droit de consulter le dossier en tout temps, sous réserve d'un refus
 
-Art. 30
+motivé par un intérêt public ou privé prépondérant. Aussitôt ce motif disparu, le droit de consulter le
+dossier dans son entier renaît, ce dont l'autorité informe la personne mise en cause sans délai.
 
-lien vers article
+3 Le dossier est mis à disposition de la personne mise en cause au siège de l'autorité qui en connaît ; il
 
-Comm. A : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+peut être envoyé pour 48 heures aux mandataires professionnels.
 
-Art. 38
+4 Des copies des pièces figurant au dossier peuvent être remises à la personne mise en cause, cas
 
-lien vers article
+échéant contre émolument.
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Art. 68
 
-Art. 47
+Instruction
 
-lien vers article
+1 L'instruction est menée par une délégation du Conseil de santé composée de 1 à 3 membres.
+2 Le président décide de la composition de la délégation.
+3 La délégation peut confier à un seul de ses membres le soin de procéder à certains actes
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+d'instruction.
 
-Art. 48
+19
 
-lien vers article
+4 La délégation peut notamment au titre de mesures d'instruction :
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+-
 
-Art. 53
+entendre les personnes mises en cause ;
 
-lien vers article
+-
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+ordonner la production de pièces ;
 
-Art. 54
+-
 
-lien vers article
+entendre des témoins ;
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+-
 
-Art. 57
+ordonner une expertise.
 
-lien vers article
+5 La délégation statue sur les réquisitions de la personne mise en cause.
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Art. 69
 
-Art. 58
+Recommandations au conseil de santé
 
-lien vers article
+1 A l'issue de l'instruction, la délégation établit son rapport et le transmet accompagné du dossier au
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+président du Conseil de santé. Une copie du rapport est adressée à la personne mise en cause.
+
+2 La délégation fixe à la personne mise en cause un délai pour prendre connaissance du dossier
+
+complet et faire part de ses déterminations au Conseil de santé.
+
+Art. 70
+
+Audience et délibération
+
+1 Le Conseil de santé délibère valablement si sept de ses membres au moins sont présents.
+2 La personne mise en cause peut être invitée à comparaître personnellement à une audience.
+3 Le Conseil de santé peut, avant de se prononcer, décider de mesures d'instructions complémentaires
+
+à effectuer par la délégation ou par lui-même. La personne mise en cause doit pouvoir se déterminer
+sur ces mesures.
+4 A l'issue de l'audience de délibération, le conseil de santé préavise immédiatement à huis clos.
+
+Titre VI
+
+Art. 71
+
+Procédure applicable en matière de sanctions ou de
+retrait d'autorisation par le département
+Champ d'application
+
+1 En l'absence d'une procédure spéciale, les dispositions du présent titre s'appliquent aux mesures
+
+prises en application des articles 79 et 191 LSP [E] .
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+Art. 72
+
+Mesures provisionnelles
+
+1 En cas d'urgence, le département peut, préalablement à toute mesure d'instruction décider d'une
+
+mesure provisionnelle au sens de l'article 191a LSP [E] .
+
+2 Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
+3 Une procédure ordinaire est introduite sans délai.
+
+20
+
+4 Au surplus, la loi sur la procédure administrative [L] est applicable.
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+
+[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Art. 73
+
+Procédure ordinaire
+
+1 Lorsque le département envisage de prononcer un retrait, une limitation d'autorisation ou une
+
+sanction, la partie concernée est informée de l'ouverture de la procédure.
+
+2 Le département décide après avoir pris l'avis du service de la santé publique et accordé à l'intéressé
+
+un délai pour consulter le dossier et se déterminer.
+
+3 Pour le surplus, la loi sur la procédure administrative [L] est applicable.
+
+[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Titre VII
+Art. 74
+
+Dispositions finales
+Abrogations
+
+1 Le règlement du 10 septembre 2003 concernant l'exercice des professions de la santé et le règlement
+
+du 8 janvier 2001 sur la mise dans le commerce des médicaments destinés à la médecine humaine
+sont abrogés.
+
+Art. 75
+
+Exécution et entrée en vigueur
+
+1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
+
+entre en vigueur le 1er janvier 2011.
+
+21
