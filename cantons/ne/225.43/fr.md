@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "225.43"
 title: "Arrêté concernant le contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60024/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11358"
 format: "pdf"
 ---
@@ -16,13 +16,15 @@ novembre
 
 Arrêté
 concernant le contrat-type de travail pour l'agriculture
+(CTT-Agri)1)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 359 ss du code des obligations (CO)1);
-vu l'article 31 de la loi sur la promotion de l'agriculture, du 23 juin 19972);
+vu les articles 359 ss du code des obligations (CO)2);
+vu l'article 31 de la loi sur la promotion de l'agriculture, du 23 juin 19973);
 vu l'avis des associations professionnelles et des sociétés d'utilité publique
 intéressées (Chambre neuchâteloise d'agriculture et de viticulture et Syndicat
 SIB);
@@ -66,11 +68,16 @@ Résiliation
 
 Art. 4 1Durant le temps d'essai, le contrat de travail peut être résilié à tout
 moment, moyennant un délai de congé de 7 jours.
-
-FO 2002 No 95
 1)
-RS 220
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
+o
+FO 2002 N 95
 2)
+RS 220
+3)
 RS 832.10
 
 1
@@ -246,7 +253,7 @@ V. Salaire
 Genre et montant
 du salaire
 
-Art. 133) 1Le salaire brut mensuel minimum s'élève à 3000 francs pour les
+Art. 134) 1Le salaire brut mensuel minimum s'élève à 3000 francs pour les
 employés non qualifiés et à 3300 francs pour les employés détenteurs d'un
 CFC.
 2
@@ -256,7 +263,6 @@ partenaires sociaux ou, à défaut, selon la directive salariale pour le personn
 extrafamilial travaillant dans l'agriculture suisse éditée par l'Union Suisse des
 Paysans et la Communauté de travail des Associations professionnelles
 d'employés agricoles ou, à défaut, à l'indice des prix à la consommation (IPC).
-
 2bis
 
 Les partenaires sociaux communiquent au Conseil d'Etat le résultat des
@@ -323,7 +329,7 @@ L'employé a droit aux primes d'ancienneté suivantes, après:
 5 années de service
 10 années de service
 15 années de service
-3)
+4)
 
 4
 
@@ -417,6 +423,7 @@ travail
 sécurité du travail et l'hygiène du travail, les accidents et la prévention contre
 les dommages pouvant mettre en danger la santé et la vie des employés.
 L'employé est tenu de respecter ces mesures et de les soutenir.
+
 5
 
 225.43
@@ -459,14 +466,12 @@ Pour les prestations de remplacement, ce sont les dispositions de l'article
 VIII. Procédure civile
 Litiges
 
-Art. 25 1Les litiges résultant des rapports de travail seront portés, à choix,
-devant les tribunaux du domicile du défendeur ou du lieu de l'exploitation ou du
-ménage pour lequel l'employé travaille.
+Art. 255) 1Les litiges résultant des rapports de travail sont portés devant le
+Tribunal civil.
 2
 
-Les litiges résultant des rapports de travail dont la valeur litigieuse ne dépasse
-pas 40.000 francs sont soumis à une procédure simple et rapide. Ils sont de la
-compétence des tribunaux de prud'hommes.
+La procédure est régie par le code de procédure civile (CPC), du 19
+décembre 20086).
 
 IX. Dispositions transitoires et finales
 Salaire versé en
@@ -476,16 +481,18 @@ Art. 26 En 2003, en dérogation de la disposition de l'article 13, alinéa 1, le
 salaire brut mensuel minimum pour un employé non qualifié en première
 année d'emploi se monte à 2925 francs.
 
-Remise du contrat- Art. 27 L'employeur doit remettre à chaque employé un exemplaire du
+Remise du contrat- Art. 27
 type de travail
-contrat-type de travail. Il en va de même lors de chaque modification du
 
+L'employeur doit remettre à chaque employé un exemplaire du
+contrat-type de travail. Il en va de même lors de chaque modification du
 contrat-type de travail ou encore en cas de modification des rapports de travail
 relevant des dispositions du CO.
+
 Entrée en vigueur
 
-Art. 284) 1L'arrêté concernant le contrat-type de travail pour l'agriculture, du
-16 janvier 19855), est abrogé.
+Art. 287) 1L'arrêté concernant le contrat-type de travail pour l'agriculture, du
+16 janvier 19858), est abrogé.
 2
 
 Le Département de l'économie est chargé de l'application du présent arrêté
@@ -495,10 +502,16 @@ neuchâteloise.
 
 L'entrée en vigueur est fixée au 1er janvier 2003.
 
-4)
 5)
+6)
+7)
+8)
 
 6
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+RS 272
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN X 469
