@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/123991/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 11 juin 2009
 
 Loi
-sur l’organisation des autorités judiciaires et du Ministère public
+sur l'organisation des autorités judiciaires et du Ministère public
 (LOJM)
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -21,8 +21,8 @@ arrête:
 1. Dispositions générales
 Art. 1
 Objet
-1 La présente loi règle l’organisation et la conduite des autorités judiciaires et du Ministère public.
-2 Elle crée les conditions nécessaires à une organisation efficace des autorités ainsi qu’au déroulement
+1 La présente loi règle l'organisation et la conduite des autorités judiciaires et du Ministère public.
+2 Elle crée les conditions nécessaires à une organisation efficace des autorités ainsi qu'au déroulement
 
 en temps utile des procédures judiciaires et des poursuites pénales.
 3 Elle détermine les organes qui exercent la surveillance sur les autorités judiciaires et le Ministère public.
@@ -119,7 +119,7 @@ des ministères publics régionaux.
 
 2 Le Ministère public accomplit les tâches que la loi lui attribue en matière de poursuite pénale.
 
-2. Principes d’organisation et de conduite
+2. Principes d'organisation et de conduite
 Art. 4
 Indépendance
 Les autorités judiciaires et le Ministère public sont indépendants dans l’exercice de leurs compétences
@@ -1382,7 +1382,7 @@ se compose du président ou de la présidente, ou du vice-président ou de la vi
 débats, et de deux juges spécialisés.
 2 Lors de litiges d’une importance fondamentale, elle fait appel en sus à deux autres juges spécialisés.
 
-9.6 Commission d’estimation en matière d’expropriation
+9.6 Commission d'estimation en matière d'expropriation
 Art. 76
 Composition
 1 Il existe pour l’ensemble du territoire cantonal une Commission d’estimation en matière d’expropriation
@@ -1759,11 +1759,26 @@ Les dispositions ci-dessous entrent en vigueur le 1er janvier 2010:
 Articles 12, 15, 17, 19, 21, 22, 25, 29, 39, alinéas 1 et 2, lettres e et l, 52, alinéa 1, 60, 62, alinéa 1, 64, 66,
 alinéa 1, 82, alinéa 1, 83, alinéa 1, 86 et 94
 Article 99, chiffre 1 (modifications de la loi du 5 mai 1980 sur les droits politiques [LDP; RSB 141.1])
-Article 99, chiffre 2, Annexe 2 à l’article 39a (modifications de la loi du 20 juin 1995 sur l’organisation du
-Conseil-exécutif et de l’administration [loi d’organisation, LOCA; RSB 152.01])
+Article 99, chiffre 2, Annexe 2 à l'article 39a (modifications de la loi du 20 juin 1995 sur l'organisation du
+Conseil-exécutif et de l'administration [loi d'organisation, LOCA; RSB 152.01])
 Article 99, chiffre 4 (modifications de la loi du 28 mars 2006 sur les préfets et les préfètes [LPr; RSB
 152.321])
+ACE no 591 du 21 avril 2010 (ROB 10–44)
+Entrée en vigueur de la réorganisation de l'administration de la justice et des tribunaux
+
+1. Loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public
+(LOJM)
+1.1 La loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
+entre en vigueur le 1er janvier 2011, sous réserve des dispositions ci-après.
+1.2 L'article 99, chiffre 5 LOJM (loi du 16 septembre 2004 sur le personnel [LPers; RSB 153.01])
+entre en vigueur le 1er juin 2010 s'agissant de l'article 19, alinéa 1 LPers.
+1.3 Les articles 12, 15, 17, 19, 21, 22, 25, 29, 39, alinéas 1 et 2, lettres e et l, 52, alinéa 1, 60, 62,
+alinéa 1, 64, 66, alinéa 1, 82, alinéa 1, 83, alinéa 1, 86, 94 et 99, chiffre 1 (loi du 5 mai 1980 sur
+les droits politiques [LDP; RSB 141.1]), chiffre 2 (loi du 20 juin 1995 sur l'organisation du Conseilexécutif et de l'administration [loi d'organisation, LOCA; RSB 152.01], annexe 2 à l'art. 39a) et
+chiffre 4 (loi du 28 mars 2006 sur les préfets et les préfètes [LPr; RSB 152.321]) LOJM sont
+entrés en vigueur de manière anticipée le 1er janvier 2010 sur la base de l'arrêté du Conseilexécutif no 1885 du 28 octobre 2009.
+1.4 Le Conseil-exécutif arrêtera ultérieurement la date d'entrée en vigueur de l'article 99, chiffre 3
+LOJM (loi du 19 février 1986 sur la protection des données [LCPD; RSB 152.04]).
 Appendice
 11.6.2009 L
-
-ROB 09–147; en vigueur dès le 1. 1. 2010
+ROB 09–147; en vigueur dès le 1. 1. 2010 et le 1. 1. 2011
