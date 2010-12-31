@@ -3,82 +3,104 @@ jurisdiction: "TI"
 number: "312.400"
 title: "Legge di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/115778/it"
+version: "2011-01-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/159"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21181"
-format: "pdf"
+format: "portal-html"
 ---
 
-3.3.3.5: L di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati (LAV) 8 marzo 1995
-
-3.3.3.5
 Legge
-di applicazione e complemento della legge federale
-concernente l’aiuto alle vittime di reati (LAV)
-(dell’8 marzo 1995)
-IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-visti il messaggio 10 novembre 1993 n. 4181 del Consiglio di Stato e il rapporto 22 febbraio 1995 n. 4181 R
-della Commissione speciale per la revisione del Codice di procedura penale;
-richiamata la legge federale concernente l’aiuto alle vittime di reati ( LAV) del 4 ottobre 1991;
-d e c r e t a :
-Scopo
-1La legge ha per scopo:
-Art. 1
-a) di assicurare alle vittime una consulenza autonoma;
-b) di predisporre una procedura semplice, rapida e gratuita per l’indennizzo dei danni materiali o morali
-subiti dalle vittime.
-2La protezione delle vittime e la tutela dei loro diritti nell’ambito del procedimento penale sono salvaguardati
-dalle disposizioni del Codice di procedura penale.
-Autorità competenti
-1Il Consiglio di Stato è l’autorità competente per l’applicazione della LAV e emana le norme
-Art. 2
-necessarie per l’applicazione diretta.
-2Spetta in particolare al Consiglio di Stato:
-a) assecondare la Confederazione nella promozione della formazione speciﬁca delle persone incaricate
-dell’aiuto alle vittime;
-b)
-predisporre delle campagne di prevenzione e di informazione sui problemi della violenza e dei
-maltrattamenti;
-c) coordinare e favorire la collaborazione fra autorità pubbliche e enti privati;
-d) incoraggiare e sostenere l’attività degli enti privati che si occupano dell’aiuto alle vittime di reati;
-e)
-concludere con gli altri Cantoni degli accordi sulla eventuale ripartizione dei compiti derivanti
-dall’applicazione della normativa federale;
-f) rendere conto al Consiglio federale sull’utilizzazione dell’aiuto finanziario federale.
-3Il Consiglio di Stato può istituire una commissione permanente di coordinamento e nominare un delegato
-per i problemi delle vittime e per la prevenzione dei maltrattamenti.
-Polizia cantonale
-Art. 3
-La polizia cantonale esercita i compiti stabiliti dall’art. 6 LAV e provvede all’adeguata formazione
-degli agenti sull’aiuto alle vittime di reati.
-Consulenza
-1Il Consiglio di Stato deﬁnisce per regolamento l’organizzazione, l’attività e le modalità della
-Art. 4
-consulenza prevista dall’art. 3 LAV.
-2Il Consiglio di Stato può avvelersi della collaborazione di enti privati.
-Indennizzo e riparazione morale
-1
-Art. 5
-La domanda di indennizzo per danni materiali o a riparazione del torto morale, va presentata
-dalla vittima al Dipartimento competente nei termini e alle condizioni previste dagli art. 11 e seguenti LAV.
-2
-La relativa decisione è impugnabile con ricorso al Tribunale cantonale delle Assicurazioni.
-3
-Sono applicabili le norme previste dalla legge di procedura per le cause davanti al Tribunale cantonale
-[1]
-delle assicurazioni.
-Entrata in vigore
-1Decorsi i termini per esercizio del diritto di referendum, la presente legge è pubblicata nel
-Art. 6
-Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
 
-2Il Consiglio di Stato fissa la data della sua entrata in vigore. [2]
+di applicazione e complemento della legge federale
+
+concernente l’aiuto alle vittime di reati
+
+(LAV)
+
+(dell’8 marzo 1995)
+
+IL GRAN CONSIGLIO
+
+DELLA REPUBBLICA E CANTONE TICINO
+
+visti il messaggio 10 novembre 1993 n. 4181 del Consiglio di Stato e il rapporto 22 febbraio 1995 n. 4181 R della Commissione speciale per la revisione del Codice di procedura penale;
+
+richiamata la legge federale concernente l’aiuto alle vittime di reati (LAV) del 4 ottobre 1991;
+
+decreta:
+
+###### Art. 1 Scopo
+
+<sup>1</sup> La legge ha per scopo:
+
+- a) di assicurare alle vittime la consulenza, l’aiuto immediato e l’aiuto a più lungo termine;
+- b) di predisporre una procedura per l’indennizzo e/o la riparazione morale a favore delle vittime;
+- c) di garantire l’esenzione delle spese processuali per i procedimenti di cui alla lett. a) e b);
+- d) di promuovere misure di sensibilizzazione, prevenzione, informazione e formazione sui problemi legati alla violenza e ai maltrattamenti;
+- e) di assicurare il sostegno immediato dei congiunti ai sensi dell’art. 1 cpv. 2 LAV di persone decedute a causa di morte violenta e dei minorenni privi dell’adeguata cura dei propri genitori a causa di reati o di eventi traumatici.[^1]
+
+<sup>2</sup> La protezione delle vittime e la tutela dei loro diritti nell’ambito del procedimento penale sono salvaguardati dalle disposizioni del codice di procedura penale del 5 ottobre 2007.[^2]
+
+###### Art. 2[^3] Autorità competenti
+
+<sup>1</sup> Il Consiglio di Stato è l’autorità competente per l’applicazione della LAV e emana le norme necessarie per l’applicazione diretta.
+
+<sup>2</sup> Spetta in particolare al Consiglio di Stato:
+
+- a) promuovere la formazione specifica delle persone incaricate dell’aiuto alle vittime;
+- b) predisporre e sostenere le campagne di sensibilizzazione, di prevenzione e d’informazione;
+- c) coordinare e favorire la collaborazione fra autorità e servizi pubblici e enti privati;
+- d) ...
+- e) concludere con altri Cantoni accordi sull’eventuale ripartizione dei compiti e delle spese derivanti dall’applicazione della normativa federale o chiederne il rimborso ai sensi dell’art. 18 cpv. 2 LAV.
+
+<sup>3</sup> Il Consiglio di Stato istituisce una Commissione di coordinamento per l’aiuto alle vittime quale organo valutativo, consultivo e propositivo e nomina un delegato per l’aiuto alle vittime di reati.
+
+###### Art. 3[^4] Polizia cantonale
+
+La polizia cantonale esercita i compiti stabiliti dall’art. 8 cpv. 1 e 2 LAV e provvede all’adeguata formazione degli agenti sull’aiuto alle vittime di reati.
+
+###### Art. 4[^6] Consulenza, aiuto immediato, – aiuto a più lungo termine e – sostegno immediato[^5]
+
+<sup>1</sup> Il Consiglio di Stato definisce l’organizzazione, l’attività e le modalità della consulenza prevista agli art. 9 e segg. LAV e del sostegno immediato ai congiunti di persone decedute a causa di morte violenta e dei minorenni privi dell’assistenza dei propri genitori a causa di reati o di eventi traumatici.
+
+<sup>2</sup> Il Consiglio di Stato può avvalersi della collaborazione di enti o consulenti privati.
+
+###### Art. 5[^8] Indennizzo e/o – riparazione morale[^7]
+
+<sup>1</sup> La domanda di indennizzo e/o riparazione morale va presentata dalla vittima all’autorità competente nei termini e alle condizioni previsti dagli art. 24 e seguenti LAV.
+
+<sup>2</sup> Il Consiglio di Stato stabilisce una procedura semplice, rapida e gratuita.
+
+###### Art. 5a[^9] Sensibilizzazione, prevenzione, – informazione, formazione e altre – attività a favore dell’aiuto alle vittime
+
+<sup>1</sup> Il Consiglio di Stato può concedere un sussidio per i progetti e le attività ai sensi dell’art. 2 cpv. 2 lett. a) e b) che rientrano negli scopi della LAV e sono organizzati da enti pubblici o privati senza scopo di lucro.
+
+<sup>2</sup> Il sussidio è concesso tramite un contributo fisso stabilito a preventivo fino ad un massimo del 75% delle spese riconosciute.
+
+###### Art. 5b[^10] Rimedi di diritto
+
+<sup>1</sup> La decisione sulla richiesta di aiuto immediato, di aiuto a più lungo termine e la decisione sulla domanda d’indennizzo e/o riparazione morale sono impugnabili tramite ricorso al Tribunale cantonale delle assicurazioni.
+
+<sup>2</sup> Sono applicabili per analogia le norme previste dalla legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni del 23 giugno 2008.
+
+<sup>3</sup> La decisione sul sussidio è impugnabile tramite ricorso al Consiglio di Stato, le cui decisioni sono impugnabili al Tribunale cantonale amministrativo.
+
+###### Art. 6 Entrata in vigore
+
+<sup>1</sup> Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+
+<sup>2</sup> Il Consiglio di Stato fissa la data della sua entrata in vigore.[^11]
 
 Pubblicata nel BU 1996, 215.
 
-[1]
-[2]
-
-Cpv. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 517.
-Entrata in vigore: 1° agosto 1996 - BU 1996, 215.
+[^1]: Cpv. modificato dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^2]: Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+[^3]: Art. modificato dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^4]: Art. modificato dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^5]: Nota marginale modificata dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^6]: Art. modificato dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^7]: Nota marginale modificata dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^8]: Art. modificato dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479; precedente modifica: BU 2008, 517.
+[^9]: Art. introdotto dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^10]: Art. introdotto dalla L 24.3.2010; in vigore dal 1.1.2011 - BU 2010, 479.
+[^11]: Entrata in vigore: 1° agosto 1996 - BU 1996, 215.
