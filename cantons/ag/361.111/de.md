@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "361.111"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/361.111/versions/591/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/361.111/versions/1309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug der Bundesgesetzgebung über Lebensmittel und Ge
 
 (Lebensmittelverordnung)
 
-Vom 21.06.1995 (Stand 01.01.2010)
+Vom 21.06.1995 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>4</sup> Die Kantonschemikerin oder der Kantonschemiker kann weitere unterstellte Personen mit Kontrollaufgaben betrauen. \*
 
-<sup>5</sup> Den Kontrollorganen stehen die Befugnisse gemäss Art. 24 und Art. 30 i.V.m. Art. 50 Abs. 4 LMG zu. Werden Herausgabe, Zutritt oder Einsichtnahme verweigert, so finden die Bestimmungen der Strafprozessordnung vom 11. November 1958[^4] über die Beschlagnahme (§§ 85 ff.), die Hausdurchsuchung (§ 89), die Durchsuchung von Papieren (§ 90) und die körperlichen Untersuchungen und Eingriffe (§§ 91 und 92) Anwendung.
+<sup>5</sup> Den Kontrollorganen stehen die Befugnisse gemäss Art. 24 und 30 i.V.m. Art. 50 Abs. 4 LMG zu. Werden Herausgabe, Zutritt oder Einsichtnahme verweigert, so finden die Bestimmungen der Schweizerischen Strafprozessordnung[^4] über die Beschlagnahme, die Hausdurchsuchung, die Durchsuchung von Aufzeichnungen, und die körperliche Untersuchung und Eingriffe Anwendung. \*
 
 ###### § 5 \* Aus- und Weiterbildung der Lebensmittelkontrolleurinnen und -kontrolleure
 
@@ -179,6 +179,7 @@ Gut
 | 21.05.2008 | 01.01.2009 | § 11 Abs. 4 | geändert | 2008 S. 460 |
 | 21.05.2008 | 01.01.2009 | § 11 Abs. 5 | geändert | 2008 S. 460 |
 | 11.11.2009 | 01.01.2010 | Ingress | geändert | 2009 S. 416 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 5 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -198,6 +199,7 @@ Gut
 | § 4 Abs. 2 | 25.09.2002 | 01.07.2003 | aufgehoben | 2002 S. 415 |
 | § 4 Abs. 3 | 25.09.2002 | 01.07.2003 | aufgehoben | 2002 S. 415 |
 | § 4 Abs. 4 | 25.09.2002 | 01.07.2003 | geändert | 2002 S. 415 |
+| § 4 Abs. 5 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 5 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 751 |
 | § 5<sup>bis</sup> | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 752 |
 | Titel 4. | 25.09.2002 | 01.07.2003 | aufgehoben | 2002 S. 415 |
@@ -216,7 +218,7 @@ Gut
 [^1]: SAR 271.200
 [^2]: SAR 301.100
 [^3]: Datum des Erlasses wurde berichtigt: AGS 1995 S. 166
-[^4]: SAR 251.100
+[^4]: SR 312.0
 [^5]: SAR 301.151
 [^6]: AS 1995 1759; aufgehoben (AS 2005 5451)
 [^7]: SAR 153.111
