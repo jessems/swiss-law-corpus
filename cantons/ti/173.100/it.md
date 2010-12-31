@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.100"
 title: "Legge sull’ordinamento degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2009-05-12"
-source: "https://www.lexfind.ch/tolv/120811/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120814/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21864"
 format: "pdf"
 ---
@@ -268,7 +268,8 @@ d’uﬃcio né deporre in giudizio come parte, teste o perito giudiziario su co
 virtù della sua carica o delle sue funzioni.
 2Il permesso è necessario anche dopo la cessazione del rapporto d’impiego.
 3L’autorizzazione può essere rifiutata soltanto se lo esige un preminente interesse pubblico.
-G. Diritti sulle opere, sulle invenzioni e su altri beni immateriali
+G. Diritti sulle opere, sulle invenzioni e
+su altri beni immateriali
 1Tutti i diritti sulle opere, sulle invenzioni e su altri beni immateriali, ai sensi della legislazione
 Art. 31
 federale in materia di proprietà intellettuale, costituiti nell’esercizio della funzione o in relazione con
@@ -280,6 +281,13 @@ c) quando, in caso di mandati o di attività accessorie, l’autorità se ne sia
 cpv. 1 lett. c), il dipendente ha diritto ad una equa indennità.
 3Nello stabilire l’indennità si deve tener conto se abbiano cooperato altre persone al servizio dello Stato e
 se siano stati impiegati impianti o materiali d’esercizio dello Stato.
+H. Obbligo di denuncia
+[3]
+Art. 31a
+Il dipendente che, nell’esercizio delle sue funzioni, ha notizia di un reato di azione pubblica è
+tenuto a farne immediato rapporto al Consiglio di Stato o al Ministero pubblico, trasmettendogli i verbali e gli
+atti relativi; qualora ne informi il Consiglio di Stato, esso è tenuto a trasmettere immediatamente la
+segnalazione al Ministero pubblico.
 Capitolo VI
 Violazione dei doveri di servizio
 A. Sanzioni disciplinari
@@ -303,6 +311,7 @@ Nello stabilire i provvedimenti disciplinari si tiene conto della colpa, dei mot
 precedente, del grado e della responsabilità del dipendente come pure dell’estensione e dell’importanza
 degli interessi di servizio lesi o compromessi.
 III) Autorità competenti
+
 1L’autorità di nomina è competente a inﬂiggere sanzioni disciplinari agli impiegati e ai docenti
 Art. 34
 cantonali.
@@ -312,12 +321,10 @@ a) e b) dell’art. 32 cpv. 1.
 a)
 al Municipio per le sanzioni di cui alle lettere a) e b) dell’art. 32 cpv. 1, ove non sia stato aperto un
 procedimento dal Consiglio di Stato ed escluse le sanzioni per motivi pedagogici;
+b) al Consiglio di Stato per tutte le altre sanzioni.
 
-b)
-
-al Consiglio di Stato per tutte le altre sanzioni.
-
-IV) Conseguenze sullo stipendio, devoluzione della multa
+IV) Conseguenze sullo stipendio,
+devoluzione della multa
 1Nel caso di assegnazione a una classe inferiore dell’organico, è corrisposto subito lo stipendio
 Art. 35
 della nuova classe.
@@ -366,6 +373,7 @@ vi ostino speciali motivi d’inchiesta.
 Capitolo VII
 Diritti del dipendente
 A. Vacanze
+
 I) Impiegati
 1) in generale
 1Gli impiegati hanno diritto alle seguenti vacanze annue:
@@ -375,7 +383,6 @@ b) 5 settimane sino a 20 anni compiuti e a contare dall’anno in cui compiono 5
 c) 6 settimane a contare dall’anno in cui compiono 60 anni di età.
 2In deroga a quanto stabilito al cpv. 1, il Consiglio di Stato ha la facoltà di determinare con apposito
 regolamento le vacanze di quegli impiegati che svolgono attività di tipo particolare.
-
 2) casi particolari
 1Quando i giorni festivi uﬃciali e i pomeriggi liberi designati dall’art. 73 cpv. 1 cadono in un
 Art. 42
@@ -393,7 +400,7 @@ Art. 43
 Quando le assenze per servizio militare obbligatorio, protezione civile svizzera obbligatoria,
 servizio civile sostitutivo svizzero, malattia o infortunio senza colpa dell’impiegato superano i due mesi nel
 corso dell’anno civile, il periodo delle vacanze è ridotto proporzionalmente a tale eccedenza, fermo
-[3]
+[4]
 restando il diritto alla metà dei giorni di vacanza previsti, se ha lavorato almeno tre mesi.
 2Il diritto alle vacanze non viene ridotto per assenze dovute a congedo pagato di maternità.
 II) Docenti
@@ -403,7 +410,7 @@ secondo il calendario scolastico.
 2Durante la chiusura degli istituti, ai docenti può essere richiesta la presenza in sede o altrove, due
 settimane prima dell’inizio dell’anno scolastico e due settimane dopo la ﬁne per riunioni, organizzazione del
 lavoro, esami, altre necessità dell’istituto, aggiornamento e attività professionali.
-3 [4]
+3 [5]
 ...
 B. Protezione delle donne incinte
 Art. 45
@@ -434,7 +441,10 @@ possono superare, se cumulati, un limite massimo di 12 giorni all’anno.
 3Se per ragioni di servizio il dipendente non gode di una o più feste infrasettimanali, egli ha diritto entro il
 medesimo mese al loro ricupero con altrettanti giorni di congedo e ciò per un massimo di 12 feste
 infrasettimanali all’anno.
-4Ai docenti può essere accordato ﬁno ad un massimo di 3 giorni di congedo per aﬀari personali a
+
+4Ai
+
+docenti può essere accordato ﬁno ad un massimo di 3 giorni di congedo per aﬀari personali a
 condizione che le ore d’insegnamento perse siano ricuperate nel corso dell’anno scolastico.
 D. Congedo maternità, parentale e allattamento
 1In caso di maternità, la dipendente ha diritto a un congedo pagato di 16 settimane.
@@ -442,7 +452,6 @@ Art. 47
 2Il congedo di maternità inizia al più tardi al momento del parto; la dipendente può eﬀettuare al massimo 6
 settimane di congedo immediatamente prima del parto.
 3La dipendente può beneﬁciare in caso di parto di un congedo non pagato, totale o parziale, per un
-
 massimo di 9 mesi, estensibile per le docenti ﬁno al termine dell’anno scolastico; in alternativa, il congedo
 può essere ottenuto interamente o parzialmente dal padre.
 4Le madri allattanti possono usufruire del tempo necessario per allattare. Queste assenze non sono
@@ -490,11 +499,12 @@ disposti dell’art. 38.
 Le controversie relative a discriminazioni ai sensi della Legge federale sulla parità dei sessi del 24 marzo
 1995 sottostanno all’esperimento di conciliazione conformemente alla Legge cantonale di applicazione della
 Legge federale sulla parità dei sessi del 27 giugno 1996. L’avvio di una procedura di conciliazione esclude
-[5]
+[6]
 l’altra.
 Capitolo VIII
 Formazione professionale
 A. Perfezionamento professionale
+
 1Il Consiglio di Stato promuove lo sviluppo delle risorse umane; esso organizza, a tale scopo, la
 Art. 54
 formazione, il perfezionamento e l’aggiornamento professionale dei dipendenti, tenuto conto delle esigenze
@@ -504,9 +514,9 @@ continuazione del rapporto d’impiego per un determinato periodo. Il Regolament
 recupero dei costi in caso di scioglimento del rapporto d’impiego prima della scadenza del periodo, a
 richiesta o per colpa del dipendente.
 3Funzioni che richiedono particolare preparazione possono essere messe a concorso preliminare interno; i
-
 prescelti conservano durante la formazione lo statuto precedente e non hanno diritto alla nomina nella
 nuova funzione.
+
 B. Attività professionale esterna
 1Il Consiglio di Stato favorisce e può prescrivere, sentito il dipendente, attività lavorative presso
 Art. 55
@@ -557,19 +567,19 @@ c)
 qualsiasi circostanza soggettiva o oggettiva, data la quale non si può pretendere in buona fede che
 l’autorità di nomina possa continuare il rapporto di impiego nella stessa funzione o in un’altra funzione
 adeguata e disponibile nell’ambito dei posti vacanti.
+
 4La disdetta per soppressione del posto o della funzione, nel caso di necessità di scelta tra più dipendenti,
+
 viene pronunciata nei confronti di quelli che hanno i requisiti e le qualiﬁche individuali inferiori o il minor
 numero di anni di servizio. Restano riservate eccezioni a dipendenza degli oneri di famiglia o di altre
 fondate ragioni, a definitivo giudizio dell’autorità di nomina.
 5Il dipendente deve essere sentito e può farsi assistere da un procuratore.
 6Le decisioni concernenti i docenti comunali devono essere approvate dal Dipartimento competente.
 II) Prestazioni dello Stato
-
 1Le prestazioni a cui il dipendente ha diritto in caso di disdetta sono stabilite dalla legge sugli
 Art. 61
 stipendi.
 2Sono inoltre applicabili le disposizioni della legge sulla Cassa pensioni e del relativo regolamento.
-
 III) Piano sociale
 1In caso di disdette per soppressione di posti o funzioni, quando le conseguenze legalmente
 Art. 62
@@ -604,15 +614,15 @@ Contestazioni relative al rapporto d’impiego
 A. Ricorso contro le decisioni dei Municipi
 Art. 65
 Contro le decisioni dei Municipi è dato ricorso al Consiglio di Stato.
-[6]
+[7]
 B. Ricorso al Consiglio di Stato
 1
 Art. 66
 Contro le decisioni delle istanze subordinate è dato ricorso al Consiglio di Stato.
-2 [7]
+2 [8]
 …
 C. Ricorso al Tribunale cantonale amministrativo
-[8] 1
+[9] 1
 Art. 67
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 2
@@ -623,17 +633,16 @@ Art. 68
 
 …
 
-[9]
+[10]
+
 TITOLO II
 Disposizioni speciali per gli impiegati
-
 A. Onere di lavoro
 1L’orario normale di lavoro è di 42 ore settimanali; sono riservate le disposizioni dei regolamenti
 Art. 69
 speciali e di azienda per determinate categorie, le disposizioni d’urgenza e quelle decise dal Consiglio di
 Stato per circostanze straordinarie.
 2Il lavoro notturno a turni è compensato nella misura del 10% in tempo libero o in denaro secondo le
-
 modalità stabilite dal regolamento.
 B. Lavoro straordinario
 I) Definizione
@@ -671,7 +680,7 @@ e la sua famiglia.
 3
 Le norme per l’assegnazione ai dipendenti degli alloggi di servizio e per il calcolo dei compensi, da dedurre
 dallo stipendio, come pure le indennità sostitutive in caso di mancata assegnazione degli appartamenti di
-[10]
+[11]
 servizio, sono stabilite dal Consiglio di Stato mediante regolamento.
 4I dipendenti che fruiscono del vitto devono versare, ad eccezione di quelli per i quali lo stesso è legato alla
 funzione ed al conseguente obbligo di presenza, un compenso corrispondente almeno al costo eﬀettivo
@@ -688,6 +697,7 @@ Art. 76
 all’organizzazione razionale del servizio, per decisione dei dipendenti interessati possono essere istituite
 delle Commissioni del personale nei diversi settori dello Stato, nelle sue aziende e nei suoi istituti.
 2Il Consiglio di Stato, sentite le organizzazioni del personale, emana le norme particolari per l’istituzione
+
 delle Commissioni.
 3Le Commissioni rappresentano i dipendenti di fronte agli organi dirigenti del rispettivo servizio.
 4I dipendenti delle unità lavorative interessate eleggono al loro interno i membri delle Commissioni ed i loro
@@ -697,15 +707,10 @@ Art. 77
 L’attività delle Commissioni del personale è di carattere consultivo; esse danno il loro parere in
 particolare per quanto concerne:
 a) i suggerimenti e le proposte che si riferiscono alla semplificazione e al miglioramento del servizio;
-
-b)
-c)
-
-i suggerimenti circa le istituzioni per il benessere del personale, l’istruzione professionale e gli esami;
-le questioni di carattere generale concernenti il personale del servizio rispettivo.
+b) i suggerimenti circa le istituzioni per il benessere del personale, l’istruzione professionale e gli esami;
+c) le questioni di carattere generale concernenti il personale del servizio rispettivo.
 TITOLO III
 Disposizioni speciali per i docenti
-
 A. Onere di servizio
 Art. 78
 L’onere di servizio del docente comprende tutte le attività attinenti all’insegnamento,
@@ -722,13 +727,13 @@ stabiliti da leggi e regolamenti scolastici.
 Nelle scuole medie e postobbligatorie, l’orario settimanale d’insegnamento a tempo pieno di ciascuna
 categoria di docenti è ﬁssato dal Consiglio di Stato da un minimo di 24 a un massimo di 28 ore; esso può
 venire esteso ﬁno a 42 ore per i docenti di lavoro e di laboratorio, o per quelle attività dove la presenza in
-[11]
+[12]
 sede prevale sulla preparazione e lo svolgimento di lezioni.
 Art. 79a
 
 ...
 
-[12]
+[13]
 
 II) Durata dell’ora-lezione
 1La durata di un’ora-lezione, per ogni ordine e grado di scuola, è di 50 minuti.
@@ -757,7 +762,7 @@ Art. 83a
 
 ...
 
-[13]
+[14]
 TITOLO IV
 Commissione paritetica
 
@@ -770,10 +775,8 @@ questioni che attengono all’ordinamento dei rapporti d’impiego in generale.
 nominati dai dipendenti secondo il sistema del voto proporzionale, ritenuta un’equa rappresentanza delle
 diverse categorie di dipendenti. Le nomine avvengono ogni quattro anni, entro il 30 giugno dell’anno
 successivo a quello dell’elezione del Consiglio di Stato e con effetto a contare dal 1° luglio.
-
 4Possono essere nominate anche persone non dipendenti dello Stato.
 5Il Consiglio di Stato, sentiti i rappresentanti dei dipendenti dello Stato, regolamenta l’organizzazione e le
-
 competenze della commissione paritetica e ne precisa le competenze.
 TITOLO V
 Disposizioni transitorie, abrogative e finali
@@ -797,7 +800,7 @@ Art. 87
 Per quanto non previsto dalla presente legge, si applicano le disposizioni del Codice delle
 obbligazioni quale diritto pubblico suppletorio.
 IL CONSIGLIO DI STATO
-[14]
+[15]
 ordina
 La legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e le modiﬁche 15
 marzo 1995 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre 1954 sono
@@ -818,28 +821,30 @@ vigore dal 12.7.2002 - BU 2002, 195.
 [2]
 Entrata in vigore: 1.5.1995 - BU 1995, 225.
 [3]
-Cpv. modificato dalla L 5.12.2000; in vigore dal 9.2.2001 - BU 2001, 31.
+Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 253.
 [4]
-Cpv. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002, 104.
+Cpv. modificato dalla L 5.12.2000; in vigore dal 9.2.2001 - BU 2001, 31.
 [5]
-Cpv. introdotto dalla L 24.11.2003; in vigore dal 1.2.2004 - BU 2004, 32.
+Cpv. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002, 104.
 [6]
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
-[7]
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
-[8]
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
-[9]
-Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
-[10]
-Cpv. modificato dalla L 8.11.2005; in vigore dal 1.2.2006 - BU 2006, 27.
-[11]
-Cpv. modificato dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 245.
+Cpv. introdotto dalla L 24.11.2003; in vigore dal 1.2.2004 - BU 2004, 32.
 
+[7]
+[8]
+[9]
+[10]
+[11]
 [12]
 [13]
 [14]
+[15]
 
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
+Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
+Cpv. modificato dalla L 8.11.2005; in vigore dal 1.2.2006 - BU 2006, 27.
+Cpv. modificato dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 245.
 Art. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002, 104.
 Art. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002, 104.
 Pubblicato nel BU 1995, 297.
