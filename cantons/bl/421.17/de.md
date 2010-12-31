@@ -3,64 +3,236 @@ jurisdiction: "BL"
 number: "421.17"
 title: "Gebührentarif der Schweizerischen Rheinhäfen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/16195/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/16204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3768"
 format: "pdf"
 ---
 
-Erlasstitel
+1
 
-Gebührentarif
-der Schweizerischen Rheinhäfen
+421.17
+
+Gebührentarif der Schweizerischen Rheinhäfen
+Vom 4. Dezember 2008 (Stand 1. Januar 2011)
+
+Die Schweizerischen Rheinhäfen,
+gestützt auf § 33 des Staatsvertrags über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft
+zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter
+dem Namen «Schweizerische Rheinhäfen»1),
+erlassen folgenden Gebührentarif2):3)
+§ 1
+Prüfungen
+1
+1. Anmeldungsgebühren
+a.
+Grosses, Kleines, Sport- und Behördenpatent international und Hochrhein
+130.00
+b.
+Radarpatent
+50.00
+c.
+Streckenzeugnis
+130.00
+d.
+Streckenerweiterung
+130.00
+e.
+Nachprüfung aller Patente
+90.00
+2
+2. Prüfungsgebühren
+a.
+Grosses, Kleines Patent (9 Fächer + ADNR4))
+600.00
+b.
+Grosses Hochrheinpatent als Erstpatent (9 Fächer + ADNR)
+600.00
+c.
+Grosses Hochrheinpatent als zusätzliches Patent
+250.00
+d.
+Sportpatent international oder Hochrhein
+400.00
+e.
+Behördenpatent international oder Hochrhein
+400.00
+f.
+Radarpatent
+450.00
+g.
+Streckenzeugnis
+120.00
+h.
+Streckenerweiterung (2 Fächer)
+120.00
+i.
+ADNR Prüfung
+60.00
+j.
+Nachprüfung pro Fach
+60.00
+k.
+Nachprüfung theoretischer Teil
+90.00
+l.
+Nachprüfung Radarpatent theoretischer Teil
+60.00
+1) SGS 421.1
+2) Die Preise verstehen sich in Schweizer Franken, vorbehalten bleiben Änderungen wegen der MWSt.
+3) Von den Regierungsräten BL und BS am 13. Januar 2009 genehmigt und rückwirkend auf 1. Januar 2009 in Kraft ge setzt.
+4) ADNR: Europäisches Übereinkommen über die Beförderung gefährlicher Güter auf dem Rhein.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
+
+421.17
+
+2
+m.
+
+Nachprüfung Radarpatent praktischer Teil
+
+350.00
+
+§ 2
+Ausweise und Dokumente
+1
+1. Personaldokumente *
+a.
+Patentkarte (erstmalige Ausstellung)
+75.00
+b.
+Patentkarte (Eintragung oder Verlängerung)
+50.00
+*
+c.
+Bescheinigung Hochrhein
+100.00
+d.
+Radarpatent
+75.00
+e.
+Streckenzeugnis
+50.00
+f.
+ADNR-Bescheinigung (Ausfertigung oder Ersatzausfertigung)
+30.00
+g.
+Bestätigung an erstausstellende Behörde
+30.00
+h. * ...
+i. * ...
+j.
+Dienstbuch ausstellen
+50.00
+k.
+Gesuch um Bewilligung zur Beschäftigung einer ausländischen Arbeitskraft
+50.00
+l.
+Bestätigung und Eintrag Qualifikation Besatzungsmitglied
+40.00
+m. Beglaubigung von Fahrten
+1.
+Innerhalb 12 Monate (pro Seite)
+5.00
+2.
+Innerhalb 12 - 15 Monate (pro Seite)
+10.00
+3.
+Grundgebühr für Fahrten 12 - 15 Monate
+30.00
+n.
+Vermerk auf ärztlichem Zeugnis
+20.00
+o.
+Bescheid zur Tauglichkeit
+30.00
+2
+2. Schiffsattest
+a.
+Schiffsattest/Zweitschrift des Schiffsattests (inkl. Formular)
+300.00
+b.
+Vorläufiges Schiffsattest (inkl. Formular)
+150.00
+c.
+Verlängerung Schiffsattest ohne vorhergehende Untersuchung
+150.00
+d.
+Verlängerung Schiffsattest mit vorhergehender Untersuchung
+100.00
+e.
+Einträge im Schiffsattest pro Seite (Minimum Betrag 100.00)
+50.00
+3
+3. Eichschein
+a.
+Überprüfung der Angaben des Eichscheins
+200.00
+b.
+Ausstellen eines Eichscheins, Ersatz- oder Doppeleichschein
+150.00
+c.
+Änderung im Eichschein
+50.00
+d.
+Verlängerung des Eichscheins
+100.00
+e. * ...
+4
+4. Zulassungszeugnis
+a.
+Zulassungszeugnis/vorl. Zulassungszeugnis (inkl. Formular)
+150.00
+b.
+Verlängerung Gültigkeit Zulassungszeugnis
+150.00
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
+
+421.17
+
+3
+
+c.
+Eintrag Zulassungszeugnis
+75.00
+5
+5. Weitere Schiffsdokumente
+a. * Verlustanzeige (ohne Ausstellen Duplikat)
+50.00
+b.
+Bordbuch
+75.00
+c.
+Bordbuch Bescheinigung
+20.00
+d.
+Ölkontrollbuch
+40.00
+e. * Bestätigungen von E-Plan/Dokument
+45.00
+*
+f.
+Duplikat (Patent, Streckenzeugnis, Dienstbuch/Bordbuch Ausstellung)
+100.00
+*
+g.
+Duplikat (ADNR Ausweis, Tauglichkeitsbescheinigung, Ölbuch Ausstellung)
+60.00
+*
+h.
+Duplikat (Bordbuch Bescheinigung, Ärztliches Zeugnis)
+40.00
+§ 3
+
+Bescheinigungen und Bewilligungen
 
 1
 
-SGS-Nr.
-
-421.17
-
-GS-Nr.
-
-37.0213
-
-Gebührentarif
-der Schweizerischen Rheinhäfen
-
-Erlass-Datum
-
-4. Dezember 2008 / 13. Januar 2009
-
-In Kraft seit
-
-1. Januar 2009
-
-Inkrafttreten der
-letzten Änderung
-
---
-
-421.17
-
-Vom 4. Dezember 2008 / 13. Januar 2009 1
-
-GS 37.0213
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Die Schweizerischen Rheinhäfen, gestützt auf § 33 des Staatsvertrags über die
-Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des
-Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener
-Rechtspersönlichkeit unter dem Namen "Schweizerische Rheinhäfen", erlassen
-folgenden Gebührentarif2 :
-§1
-Prüfungen
-1. Anmeldungsgebühren
-a. Grosses, Kleines, Sport- und Behördenpatent international und
-Hochrhein
-b. Radarpatent
-c. Streckenzeugnis
-d. Streckenerweiterung
-e. Nachprüfung aller Patente
-2.
 a.
 b.
 c.
@@ -70,297 +242,145 @@ f.
 g.
 h.
 i.
-j.
+j. *
 k.
+l.
+m.
+n.
+o.
+p.
+q.
+r.
+s.
+t. *
+1)
+2)
+3)
+4)
 
-Prüfungsgebühren
-Grosses, Kleines Patent (9 Fächer + ADNR)
-Grosses Hochrheinpatent als Erstpatent (9 Fächer + ADNR)
-Grosses Hochrheinpatent als zusätzliches Patent
-Sportpatent international oder Hochrhein
-Behördenpatent international oder Hochrhein
-Radarpatent
-Streckenzeugnis
-Streckenerweiterung (2 Fächer)
-ADNR Prüfung
-Nachprüfung pro Fach
-Nachprüfung theoretischer Teil
-
-1
-2
-
-Vom Regierungsrat BL und BS am 13. Januar 2009 genehmigt.
-Die Preise verstehen sich in Schweizer Franken, vorbehalten bleiben Änderungen wegen der MWSt.
-
-86 - 1.1.2011
-
-130.00
-50.00
-130.00
-130.00
-90.00
-
-600.00
-600.00
-250.00
-400.00
-400.00
-450.00
-120.00
-120.00
-60.00
-60.00
-90.00
-
-2
-l. Nachprüfung Radarpatent theoretischer Teil
-m. Nachprüfung Radarpatent praktischer Teil
-§2
-Ausweise und Dokumente
-1. Patente
-a. Patentkarte (Erstmalige Ausstellung)
-b. Patentkarte (Eintragung oder Verlängerung)
-c. Bescheinigung Hochrhein
-d. Radarpatent
-e. Streckenzeugnis
-f. ADNR-Bescheinigung (Ausfertigung oder Ersatzausfertigung)
-g. Bestätigung an Erstausstellende Behörde
-h. Ersatz Patent bei Verlust (inkl. Verlustanzeige)
-i. Verlustanzeige (ohne Ausstellen Duplikat)
-j. Dienstbuch ausstellen
-k. Gesuch um Bewilligung zur Beschäftigung einer ausländischen
-Arbeitskraft
-l. Bestätigung und Eintrag Qualifikation Besatzungsmitglied
-m. Beglaubigung von Fahrten
-i. Innerhalb 12 Monate (pro Seite)
-ii. Innerhalb 12 - 15 Monate (pro Seite)
-iii. Grundgebühr für Fahrten 12 - 15 Monate
-n. Vermerk auf ärztlichem Zeugnis
-o. Bescheid zur Tauglichkeit
-
-421.17
-
-3
-
-60.00
-350.00
-
-4.
-a.
-b.
-c.
-
-Zulassungszeugnis
-Zulassungszeugnis / vorl. Zulassungszeugnis (inkl. Formular)
-Verlängerung Gültigkeit Zulassungszeugnis
-Eintrag Zulassungszeugnis
-
-150.00
-150.00
-75.00
-
-75.00
-50.00
-75.00
-75.00
-50.00
-30.00
-30.00
-150.00
-50.00
-50.00
-50.00
-
-5.
-a.
-b.
-c.
-d.
-
-Weitere Schiffsdokumente
-Bescheinigung Verlust Schiffsdokument
-Bordbuch
-Bordbuch Bescheinigung
-Ölkontrollbuch
-
-150.00
-75.00
-20.00
-40.00
-
-40.00
-5.00
-10.00
-30.00
-20.00
-30.00
-
-2.
-a.
-b.
-c.
-d.
-e.
-
-Schiffsattest
-Schiffsattest / Zweitschrift des Schiffsattests (inkl. Formular)
-Vorläufiges Schiffsattest (inkl. Formular)
-Verlängerung Schiffsattest ohne vorhergehende Untersuchung
-Verlängerung Schiffsattest mit vorhergehender Untersuchung
-Einträge im Schiffsattest pro Seite (Minimum Betrag 100.00)
-
+Bewilligung Kabinenschiffe Saison
 300.00
+Bewilligung Kabinenschiffe Messen
+500.00
+Bescheinigung Einzug Borddokument
+75.00
+Bescheinigung Einbau/Funktion Fahrtenschreiber
+75.00
+Bescheinigung Einbau/Funktion Radaranlage/Wendeanzeiger
+75.00
+Bewilligung Sondertransport (bei Abklärungen)
 150.00
+Bewilligung für Fahrten mit Überlängen/-breiten (Probefahrt)
 150.00
-100.00
-50.00
-
-3.
-a.
-b.
-c.
-d.
-e.
-
-Eichschein
-Überprüfung der Angaben des Eichscheins
-Ausstellen eines Eichscheins, Ersatz- oder Doppeleichschein
-Änderung im Eichschein
-Verlängerung des Eichscheins
-Bestätigungen von E-Plan/Dokument
-
-200.00
+Bescheinigung Anbringen Registerplakette inkl. Meldung an Schiffsregisteramt
 150.00
-50.00
-100.00
-45.00
+1)
+Bewilligung für verschiedene Veranstaltungen im Hafengebiet
+150.00
+Benützungsgebühr für Hafenallmend pro m²/Tag
+1.10
+Bewilligung einmaliger Personentransport
+350.00
+Nachricht für die Binnenschiffahrt
+185.00
+schifffahrtspolizeiliche Anordnung
+85.00
+Info (für Dritte)
+85.00
+Ausnahmebewilligung nach ADNR2) (bei Abklärungen)
+250.00
+Umschlagsbewilligungen nach ADNR3)
+150.00
+4)
+Umpumpbewilligung flüssiger Güter nach ADNR
+gratis
+Parkkartenbewilligung
+120.00
+Parkkartenbewilligung, Zusatz-/Zweitkarte bei Verlust
+60.00
+Bewilligung Entgasen
+150.00
 
-421.17
-
-§3
-Bescheinigungen und Bewilligungen
-a. Bewilligung Kabinenschiffe Saison
-b. Bewilligung Kabinenschiffe Messen
-c. Bescheinigung Einzug Borddokument
-d. Bescheinigung Einbau/ Funktion Fahrtenschreiber
-e. Bescheinigung Einbau/ Funktion Radaranlage/ W endeanzeiger
-f. Bewilligung Sondertransport (bei Abklärungen)
-g. Bewilligung für Fahrten mit Überlängen/-breiten (Probefahrt)
-h. Bescheinigung Anbringen Registerplakette inkl. Meldung an
-Schiffsregisteramt
-i. Bewilligung für verschiedene Veranstaltungen im Hafengebiet1
-j. Sonstige Bewilligungen (bei Abklärungen)
-k. Bewilligung einmaliger Personentransport
-l. Nachricht für die Binnenschiffahrt
-m. Schifffahrtspolizeiliche Anordnung
-n. Info (für Dritte)
-o. Ausnahmebewilligung nach ADNR 2 (bei Abklärungen)
-p. Umschlagsbewilligungen nach ADNR 3
-q. Umpumpbewilligung flüssiger Güter nach ADNR 4
-r. Parkkartenbewilligung
-s. Parkkartenbewilligung, Zusatz-/Zweitkarte bei Verlust
-
-1
-2
-3
-4
-
-Nach §1.23 RheinSchPV zusätzlich Eigen-/Fremdkosten
+Nach § 1.23 Rheinschifffahrtspolizeiverordnung (RheinSchPV) zusätzlich Eigen-/Fremdkosten.
 ADNR Nr.1.5
 ADNR 7.1.4.8
 ADNR 7.2.4.9
 
-86 - 1.1.2011
+* Änderungstabellen am Schluss des Erlasses
 
-300.00
-500.00
-75.00
-75.00
-75.00
-150.00
-150.00
-150.00
-150.00
-150.00
-350.00
-185.00
-85.00
-85.00
-250.00
-150.00
-gratis
-120.00
-60.00
-
-4
+GS 37.0213
 
 421.17
 
-§4
+4
+u. *
+
+Sonderaufwand für Bewilligungen
+
+nach Aufwand
+
+§ 4
 Hafen- und Liegegelder
-1. Allgemein 1
-a. Platzgeld für Überschreiten
-der Liegefrist (pro T oder m3)/ Tag (mind. 100.00)
-b. Platzgeld für Lager-, W erkstattschiffe,
-schwimmende Geräte (pro T oder m3)/ Tag
-c. Platzgeld für Kleinfahrzeuge/ Tag (max. 14 Tage)
-d. Strombezüge ab Land/ kW h
-e. Trinkwasser (Standrohr)/m3
-f. Entsorgung von häuslichem Abwasser
-2. Kabinenschiffe 2
-a. Bis 24 Std. pro Fahrgastbett Ankunftstag (mind.
-193.70)
-b. Ab 24 Std. pro Fahrgastbett Liegetag
-3.
+1
+1. Allgemein1)
 a.
+Platzgeld für Überschreiten der Liegefrist (pro T oder m³)/Tag (mind.
+100.00)
+0.080 exkl.
 b.
+Platzgeld für Lager-, Werkstattschiffe, schwimmende Geräte (pro T
+oder m³)/Tag
+0.011 exkl.
 c.
-
-Tagesausflugsschiffe
+Platzgeld für Kleinfahrzeuge/Tag (max. 14 Tage)
+15.00 exkl.
+d.
+Strombezüge ab Land/kWh
+nach Stromtarif exkl.
+e.
+Trinkwasser (Standrohr)/m³
+nach Trinkwassertarif exkl.
+f.
+Entsorgung von häuslichem Abwasser
+nach Abwassertarif exkl.
+2
+2. Kabinenschiffe2)
+a.
+Bis 24 Std. pro Fahrgastbett Ankunftstag (mind. 193.70)
+3.80 3)
+b.
+Ab 24 Std. pro Fahrgastbett Liegetag
+2.28
+c. * Übernachtungszuschlag Hotelschiff pro Fahrgastbett Ankunfts- und Liegetag bei Messen und Veranstaltungen
+2.00 exkl.
+3
+3. Tagesausflugsschiffe
+a.
 Bis 4 Std. pauschal
-Bis 24 Std. pauschal
-Ab 24 Std./ je Std.
-
-§5
-Schiffsregister
-a. Bescheinigung
-b. Rheinschifffahrtszugehörigkeitsurkunde
-c. Ausrüsterbescheinigung
-d. Rechtsberatung/ Std.
-e. Aufwand für zusätzlich benötigte Abklärungen
-§6
-1.
-a.
+190.00 exkl.
 b.
+Bis 24 Std. pauschal
+360.00 exkl.
 c.
+Ab 24 Std. je Std.
+15.00 exkl.
+§ 5
+
+Schiffsregister
 
 1
-2
-3
-4
 
-421.17
+a.
+b.
+c.
+d.
+e.
 
-d. Entsorgung ölhaltiges Wasser je m3
-e. W aschwasser BIBO- Stundentarif (Leinen fest bis Leinen
-los) plus 80m 3
-
-80.00
-80.00
-
-0.080 exkl.
-0.011 exkl.
-15.00 exkl.
-nach Stromtarif exkl.
-nach Trinkwassertarif exkl.
-nach Abwassertarif exkl.
-
-3.80 3
-2.28
-
-190.00 exkl.
-360.00 exkl.
-15.00 exkl.
+Bescheinigung
+Rheinschifffahrtszugehörigkeitsurkunde
+Ausrüsterbescheinigung
+Rechtsberatung/Std.
+Aufwand für zusätzlich benötigte Abklärungen
 
 500.00
 20.00
@@ -368,208 +388,689 @@ nach Abwassertarif exkl.
 250.00
 nach Aufwand
 
-Bilgenentöler-/Ölwehrboot BIBO REGIO, Mehrzweckboot
-ATTILA und Hafenboot BEIDI BASEL
-BIBO REGIO
-Einsatz BIBO (inkl. 2 Mann Besatzung)4
-588.00
-Beiboot BIBO je Std.
-68.00
-Leihgebühr leeres 200-l-Deckelfass
-100.00
+1) Angebrochene Tage werden ganz berechnet.
+2) Landesindex der Konsumentenpreise LIK vom Dezember 2005 (Anpassungen alle 2 Jahre gemäss Staatsvertrag § 31,
+SGS 421.1).
+3) Bis 2007: 3.20 (mind. 172.15).
 
-Angebrochene Tage werden ganz berechnet.
-LIK vom Dezember 2005 (Anpassungen alle 2 Jahre gemäss Staatsvertrag §31)
-Bis 2007: 3.20 (mind. 172.15)
-Falls ausserhalb Mo - Fr 06:00 - 20:00: 654.00
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
+
+421.17
 
 5
+§ 6
 
-2.
-a.
-b.
-c.
-
-ATTILA
-Einsatz ATTILA (inkl. 1 Mann Besatzung)
-Einsatz mit Sprühanlage zusätzlich
-Einsatz mit Peileinrichtung zusätzlich
-
-300.00
-100.00
-200.00
-
-3. BEIDI BASEL
-a. Einsatz BEIDI BASEL (inkl. 1 Mann Besatzung)
-b. Einsatz mit Sprühanlage zusätzlich
-
-200.00
-100.00
-
-4. Allgemein
-a. Diverses Verbrauchsmaterial
-b. Personaleinsatz/ Std.
-i. Mitarbeiter Mo - Fr, 07:00 - 20:00
-ii. Einsatzleiter Mo - Fr, 07:00 - 20:00
-iii. Mitarbeiter Sa, 07:00 - 20:00
-iv. Einsatzleiter Sa, 07:00 - 20:001
-§7
-Schiffsuntersuchungskommission
-a. Vorbereitungskosten
-i. Pauschal pro Schiffsuntersuchung
-ii. Falls Teiluntersuchung
-b. Grundgebühr
-i. Schiffslänge bis 25m
-ii. Schiffslänge über 25m
-c. Zeitaufwand Sachverständiger2
-d. Sachverständiger Nautik mit Rheinpatent/ Std.
-e. Sachverständiger für Schiffsbau/ Schiffsmaschinenbau
-oder Elektrik
-f. Schlussbericht nach Zeitaufwand (Minimum)
-g. Schlussbericht nach Zeitaufwand, bei Teiluntersuchung
-(Minimum)
-h. W egpauschale Schiffbauingenieur
+Bilgenentöler-/Ölwehrboot BIBO REGIO, Mehrzweckboot ATTILA und Hafenboot BEIDI BASEL
 1
+1. BIBO REGIO
+a.
+Einsatz BIBO (inkl. 2 Mann Besatzung)1)
+588.00
+b.
+Beiboot BIBO je Std.
+68.00
+c.
+Leihgebühr leeres 200-l-Deckelfass
+100.00
+d.
+Entsorgung ölhaltiges Wasser je m³
+80.00
+e.
+Waschwasser BIBO- Stundentarif (Leinen fest bis Leinen los) plus 80m³
+80.00
 2
-
-Alle übrigen Zeiten : Mitarbeiter: 100.50; Einsatzleiter: 150.00
-Zuschläge Ausserhalb reguläre Arbeitszeiten Mo - Fr: 25%;Sa, So, Feiertage: 50%
-
-86 - 1.1.2011
-
+2. ATTILA
+a.
+Einsatz ATTILA (inkl. 1 Mann Besatzung)
+300.00
+b.
+Einsatz mit Sprühanlage zusätzlich
+100.00
+c.
+Einsatz mit Peileinrichtung zusätzlich
+200.00
+3
+3. BEIDI BASEL
+a.
+Einsatz BEIDI BASEL (inkl. 1 Mann Besatzung)
+200.00
+b.
+Einsatz mit Sprühanlage zusätzlich
+100.00
+4
+4. Allgemein
+a.
+Diverses Verbrauchsmaterial2)
 nach Aufwand
+b.
+Personaleinsatz/Std.
+1.
+Mitarbeiter Mo - Fr, 07:00 - 20:00
 67.00 exkl.
+2.
+Einsatzleiter Mo - Fr, 07:00 - 20:00
 100.00 exkl.
+3.
+Mitarbeiter Sa, 07:00 - 20:00
 83.75 exkl.
+4.
+Einsatzleiter Sa, 07:00 - 20:003)
 125.00 exkl.
+§ 7
+
+Schiffsuntersuchungskommission
+
+1
+
+a.
+
+b.
+
+c.
+d.
+e.
+1)
+2)
+3)
+4)
+
+Vorbereitungskosten
+1.
+pauschal pro Schiffsuntersuchung
+2.
+falls Teiluntersuchung
+Grundgebühr
+1.
+Schiffslänge bis 25m
+2.
+Schiffslänge über 25m
+Zeitaufwand Sachverständiger4)
+Sachverständiger Nautik mit Rheinpatent/Std.
+Sachverständiger für Schiffsbau/Schiffsmaschinenbau
 
 150.00
 100.00
+
+oder
+
 75.00
 200.00
 100.00
 150.00
+Elektrik
 190.00
-100.00
-50.00
-40.00
+
+Falls ausserhalb Mo - Fr 06:00 - 20:00: 654.00.
+Gemäss interner Auflistung.
+Alle übrigen Zeiten: Mitarbeiter: 100.50; Einsatzleiter: 150.00.
+Zuschläge: Ausserhalb reguläre Arbeitszeiten Mo - Fr: 25%; Sa, So, Feiertage: 50%.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
 
 6
 
 421.17
 
-§8
+f.
+g.
+h.
 
+Schlussbericht nach Zeitaufwand (Minimum)
+100.00
+Schlussbericht nach Zeitaufwand, bei Teiluntersuchung (Minimum) 50.00
+Wegpauschale Schiffbauingenieur
+40.00
+
+§ 8
 Eichung von Binnenschiffen
-Eichaufnahme
-a. Leer und Volleichung
-i. Mo - Fr, 07:00 - 12:00 und 13:30 - 17:00
-ii. Mo - Fr, 04:30 - 07:00; 12:00 - 13:30 und 17:00 -22:00
-iii. Sa, 04:30 - 22:00
-
+1
+Eichaufnahme:
+a.
+Leer und Volleichung
+1.
+Mo - Fr, 07:00 - 12:00 und 13:30 - 17:00
 45.00 exkl.
-150.00 exkl.
-150.00 exkl.1
+2.
+Mo - Fr, 04:30 - 07:00; 12:00 - 13:30 und 17:00 - 22:00 150.00 exkl.
+3.
+Sa, 04:30 - 22:00
+150.00 exkl.1)
+2
+Eichung:
+a.
+Überprüfung Eichschein
+250.00
+b.
+Neuvereichung nach Art. 4 der Anlage des Übereinkommens 2)
+600.00
+c.
+Neuvereichung nach Art. 5 der Anlage des Übereinkommens
+300.00
+d.
+Erstmaliges Anbringen/Änderung Eichmarke
+150.00
+e.
+Weiteres Anbringen/Änderung Eichmarke
+30.00
+f.
+Mitteilung an «Zentralstelle Eichwesen» BAV
+50.00
+§ 9
+Allgemeine Dienstleistungen und diverse Gebühren
+1
+1. Allgemeine Dienstleistungen
+a.
+Einsatz Dienstauto und Material
+80.00
+1.
+pro km
+1.00
+b.
+Rapportkopien
+nach Zeitaufwand
+c.
+Putztraktor/Std.
+150.00
+d.
+Einsatz Hafenölsperre klein
+80.00 exkl.
+e.
+Einsatz Hafenölsperre gross
+140.00 exkl.
+f.
+Einsatz Ölwehrbalken
+140.00 exkl.
+g.
+Dampfgerät/Std.
+50.00 exkl.
+h. * Grundtaxe Alarmorganisation
+1.
+Kleines Ereignis
+100.00
+2.
+Grosses Ereignis
+250.00
+i.
+Arbeits- und Entgasungsbewilligung für Tanklager
+25.00
+2
+2. Wegentschädigung (Externe und SRH)
+a.
+Wegpauschale innerhalb Hafengebiet und Hafen Weil am Rhein
+20.00
+b.
+Ausserhalb, je km
+1.00
+
+1) Anpassung an Personalrecht BL.
+2) Internationales Übereinkommen über die Eichung von Binnenschiffen (SR 0.747.203).
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
 
 7
-4.
-a.
-b.
-c.
 
 421.17
-Diverse
-Rechnungsstellung (schriftlich)
-Versandkosten und Drucksachen
-Amtlicher Eintrag
 
+3
+
+3. Entsorgungsgebühr Kabinenschiffe gemäss Abfallübereinkommen, Teil
+C1) *
+a.
+Entsorgungsgebühr pro Fahrgastbett Ankunfts- und Liegetag
+2.90 exkl.
+4
+4. Diverse
+a.
+Rechnungsstellung (schriftlich)
+25.00
+b.
+Versandkosten und Drucksachen
+nach Aufwand
+c. * Aufwand für zusätzlich benötigte Abklärungen
+nach Aufwand
+d. * Fotobogen pro Seite
+10.00
 § 10
 Schlussbestimmungen
+1
 Der Beschluss des Regierungsrates des Kantons Basel-Landschaft Nummer
-178 vom 11. Dezember 2007 1 sowie der Beschluss des Regierungsrates des
-Kantons Basel-Stadt Nummer 07/37/17 vom 20. November 2007, Ziffer 4 und 5,
-werden aufgehoben.
+178 vom 11. Dezember 20072) sowie der Beschluss des Regierungsrates des
+Kantons Basel-Stadt Nummer 07/37/17 vom 20. November 2007, Ziffer 4 und
+5, werden aufgehoben.
 2
-Der Anhang II zur Hafenordnung für die Rheinhäfen beider Basel vom 7./14.
-September 1973 2 wird aufgehoben.
+Der Anhang II zur Hafenordnung für die Rheinhäfen beider Basel vom
+7./14. September 19733) wird aufgehoben.
 3
-Die Regierungen der Vertragskantone Basel-Landschaft und Basel-Stadt haben
-diesen Gebührentarif genehmigt. Er ist zu publizieren und wird am 1. Januar
-2009 wirksam.
-1
+Die Regierungen der Vertragskantone Basel-Landschaft und Basel-Stadt haben diesen Gebührentarif genehmigt. Er ist zu publizieren und wird am 1. Januar 2009 wirksam.
 
-a.
-b.
-c.
-d.
-e.
-f.
+1) Übereinkommen über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt vom 9. September 1996 (Ratifikationsurkunde von der Schweiz am 16. Juli 1998 hinterlegt, in Kraft getreten am 1. November 2009).
+2) GS 36.432, SGS 421.17
+3) SGS 421.13
 
-Eichung
-Überprüfung Eichschein
-Neuvereichung nach Art. 4 der Anlage des Übereinkommens2
-Neuvereichung nach Art. 5 der Anlage des Übereinkommens
-Erstmaliges Anbringen/Änderung Eichmarke
-W eiteres Anbringen/Änderung Eichmarke
-Mitteilung an "Zentralstelle Eichwesen" BAV
+* Änderungstabellen am Schluss des Erlasses
 
-250.00
-600.00
-300.00
-150.00
-30.00
-50.00
+GS 37.0213
 
-§9
-Allgemeine Dienstleistungen und diverse Gebühren
-1. Allgemeine Dienstleistungen
-a. Einsatz Dienstauto und Material
-80.00
-i. pro km
-1.00
-nach Zeitaufwand
-b. Rapportkopien
-c. Putztraktor/ Std.
-150.00
-d. Einsatz Hafenölsperre klein
-80.00 exkl.
-e. Einsatz Hafenölsperre gross
-140.00 exkl.
-f. Einsatz Ölwehrbalken
-140.00 exkl.
-g. Dampfgerät/ Std.
-50.00 exkl.
-h. Grundtaxe Alarmorganisation
-250.00
-i. Arbeits- und Entgasungsbewilligung für Tanklager
-25.00
-2. Wegentschädigung (Externe und SRH)
-a. W egpauschale innerhalb Hafengebiet und Hafen W eil am
-Rhein
-b. Ausserhalb, je km
+421.17
 
-20.00
-1.00
+8
 
-3. Abfallentsorgung
-a. Entsorgungsgebühr gemäss Abfallübereinkommen3
-1
-2
-3
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-Anpassung an Personalrecht BL
-Internationales Übereinkommen über die Eichung von Binnenschiffen (SR 0.747.203).
-Übereinkommen über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt vom 9.
-September 1996 (Ratifikationsurkunde von der Schweiz am 16. Juli 1998 hinterlegt).
+Inkraft seit
 
-25.00
-nach Aufwand
-20.00
+Element
 
-1
-2
+Wirkung
 
-GS 36.432, SGS 421.17
-SGS 421.13
+Publiziert mit
 
-86 - 1.1.2011
+04.12.2008
+
+01.01.2009
+
+Erlass
+
+Erstfassung
+
+GS 37.0213
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 1
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 1, lit. c.
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 3, lit. e.
+
+aufgehoben
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 5, lit. a.
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 5, lit. e.
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 5, lit. f.
+
+eingefügt
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 5, lit. g.
+
+eingefügt
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 2 Abs. 5, lit. h.
+
+eingefügt
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 3 Abs. 1, lit. j.
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 3 Abs. 1, lit. t.
+
+eingefügt
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 3 Abs. 1, lit. u.
+
+eingefügt
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 4 Abs. 2, lit. c.
+
+eingefügt
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 9 Abs. 1, lit. h.
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 9 Abs. 3
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 9 Abs. 4, lit. c.
+
+geändert
+
+GS 37.0377
+
+22.09.2010
+
+01.01.2011
+
+§ 9 Abs. 4, lit. d.
+
+eingefügt
+
+GS 37.0377
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
+
+421.17
+
+9
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+04.12.2008
+
+01.01.2009
+
+Erstfassung
+
+GS 37.0213
+
+§ 2 Abs. 1
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 2 Abs. 1, lit. c.
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 2 Abs. 1, lit. h.
+
+22.09.2010
+
+01.01.2011
+
+aufgehoben
+
+GS 37.0377
+
+§ 2 Abs. 1, lit. i.
+
+22.09.2010
+
+01.01.2011
+
+aufgehoben
+
+GS 37.0377
+
+§ 2 Abs. 3, lit. e.
+
+22.09.2010
+
+01.01.2011
+
+aufgehoben
+
+GS 37.0377
+
+§ 2 Abs. 5, lit. a.
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 2 Abs. 5, lit. e.
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 2 Abs. 5, lit. f.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+§ 2 Abs. 5, lit. g.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+§ 2 Abs. 5, lit. h.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+§ 3 Abs. 1, lit. j.
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 3 Abs. 1, lit. t.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+§ 3 Abs. 1, lit. u.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+§ 4 Abs. 2, lit. c.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+§ 9 Abs. 1, lit. h.
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 9 Abs. 3
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 9 Abs. 4, lit. c.
+
+22.09.2010
+
+01.01.2011
+
+geändert
+
+GS 37.0377
+
+§ 9 Abs. 4, lit. d.
+
+22.09.2010
+
+01.01.2011
+
+eingefügt
+
+GS 37.0377
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
