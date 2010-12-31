@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)"
 short: "BetmG"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20101201-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 über die Betäubungsmittel und die psychotropen Stoffe
 (Betäubungsmittelgesetz, BetmG)1
-vom 3. Oktober 1951 (Stand am 1. Dezember 2010)
+vom 3. Oktober 1951 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 118 und 123 der Bundesverfassung2,3
@@ -54,7 +54,7 @@ SR 101
 3
 Fassung gemäss Ziff. 7 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
 und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+(AS 2010 3387; BBl 2009 6749).
 4
 BBl 1951 I 829
 5
@@ -290,7 +290,7 @@ Art. 5
 1 Jede
 
 Ein- und Ausfuhr von Betäubungsmitteln, die der Kontrolle unterliegen,
-bedarf einer besondern Erlaubnis des Instituts. Diese wird nach den internationalen
+bedarf einer besonderen Erlaubnis des Instituts. Diese wird nach den internationalen
 Abkommen erteilt. Eine Ausfuhrbewilligung kann auch erteilt werden, wenn sie
 nach diesem Gesetz und den internationalen Abkommen nicht erforderlich ist, aber
 vom Bestimmungsland verlangt wird.23
@@ -570,13 +570,11 @@ Heilmittel
 2 Das Personal der für die Betreuung zuständigen Behörde und der zugelassenen
 
 Behandlungs- oder Fürsorgestellen untersteht für solche Meldungen dem Amts- und
-Berufsgeheimnis nach den Artikeln 320 und 321 des Strafgesetzbuches43. Es hat
-keine Zeugnis- oder Auskunftspflicht, soweit sich die Aussagen auf die persönlichen
-Verhältnisse des Betreuten oder eine strafbare Handlung nach Artikel 19a beziehen.
+Berufsgeheimnis nach den Artikeln 320 und 321 des Strafgesetzbuches43. …44
 3 Erzieher, Betreuer und ihre Hilfspersonen, die erfahren, dass eine ihnen anvertraute
 Person gegen Artikel 19a dieses Gesetzes verstossen hat, sind nicht zur Anzeige verpflichtet.
 
-Art. 15a44
+Art. 15a45
 1 Zur Verhütung des Betäubungsmittelmissbrauchs fördern die Kantone die Aufklä-
 
 rung und Beratung und schaffen die notwendigen Einrichtungen.
@@ -597,22 +595,25 @@ besonderen Bewilligung.
 6 Befürchtet eine Amtsstelle, dass eine betäubungsmittelabhängige Person den Ver-
 
 kehr gefährdet, so hat sie die zuständige Verkehrsbehörde zu benachrichtigen.
-Art. 15b45
+Art. 15b46
 1 Betäubungsmittelabhängige Personen können nach den Bestimmungen des Zivil-
 
-gesetzbuches46 über die fürsorgerische Freiheitsentziehung in einer geeigneten
+gesetzbuches47 über die fürsorgerische Freiheitsentziehung in einer geeigneten
 Anstalt untergebracht oder zurückbehalten werden.
 2 Die Kantone können die ambulante Nachbehandlung oder Nachkontrolle anordnen.
 
 43
 44
 45
-
 46
+
+47
 
 10
 
 SR 311.0. Heute: den Art. 320, 321 und 321bis.
+Satz aufgehoben durch Anhang 1 Ziff. II 27 der Strafprozessordnung vom 5. Okt. 2007,
+mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
 Eingefügt durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220; BBl 1973 I 1348).
@@ -624,7 +625,7 @@ Betäubungsmittel. BG
 
 812.121
 
-Art. 15c47
+Art. 15c48
 1 Der Bund fördert mit Beiträgen oder andern Massnahmen die wissenschaftliche
 
 Forschung über die Wirkungsweise der Betäubungsmittel sowie die Ursachen, Auswirkungen und Bekämpfungsmöglichkeiten des Betäubungsmittelmissbrauchs.
@@ -646,21 +647,21 @@ Art. 17
 1 Die im Besitze einer Bewilligung gemäss den Artikeln 4 und 14 Absatz 2 befind-
 
 lichen Firmen, Personen und Institute sind verpflichtet, über ihren gesamten Verkehr
-mit Betäubungsmitteln laufend Buch zu führen.48
-2 Die in Artikel 4 erwähnten Firmen und Personen haben dem Institut49 jeweils auf
+mit Betäubungsmitteln laufend Buch zu führen.49
+2 Die in Artikel 4 erwähnten Firmen und Personen haben dem Institut50 jeweils auf
 
-Jahresende über ihren Verkehr mit Betäubungsmitteln und die Vorräte zu berichten.50
+Jahresende über ihren Verkehr mit Betäubungsmitteln und die Vorräte zu berichten.51
 3 Firmen und Personen, welche die Bewilligung zum Anbau von alkaloidhaltigen
 
 Pflanzen oder Hanfkraut zum Zwecke der Gewinnung von Betäubungsmitteln, zur
 Herstellung und zur Verarbeitung von Betäubungsmitteln besitzen, haben ferner dem
 Institut vierteljährlich über den Umfang der Anbaufläche und die Art und Mengen
-der gewonnenen, hergestellten und verarbeiteten Betäubungsmittel zu berichten.51
-47
+der gewonnenen, hergestellten und verarbeiteten Betäubungsmittel zu berichten.52
 48
 49
 50
 51
+52
 
 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
@@ -684,20 +685,20 @@ bungsmitteln berechtigten oder gemäss Artikel 14 Absatz 1 dafür verantwortlich
 Personen haben sich über die Verwendung der bezogenen Betäubungsmittel auszuweisen.
 5 Der Bundesrat erlässt Bestimmungen über die Aufbewahrung, Bezeichnung und
 
-Anpreisung der Betäubungsmittel sowie über die Angaben in Packungsprospekten.52
+Anpreisung der Betäubungsmittel sowie über die Angaben in Packungsprospekten.53
 Art. 18
 1 Die der behördlichen Kontrolle unterstehenden Firmen, Personen, Anstalten und
 
 Institute haben den Kontrollorganen die Anbauflächen, Fabrikations-, Verkaufs- und
 Lagerräume zugänglich zu machen, die Bestände an Betäubungsmitteln und alle
-dazugehörenden Belege vorzuweisen. Sie sind gehalten, jederzeit die von den Behörden verlangten Auskünfte zu erteilen.53
+dazugehörenden Belege vorzuweisen. Sie sind gehalten, jederzeit die von den Behörden verlangten Auskünfte zu erteilen.54
 2 Die Beamten des Bundes und der Kantone, denen die Kontrolle des Verkehrs mit
 
 Betäubungsmitteln übertragen ist, sind zur Geheimhaltung der dabei gewonnenen
 Kenntnisse verpflichtet. Die Geheimhaltungspflicht im Sinne von Artikel 320 des
-Strafgesetzbuches54 ist zeitlich unbeschränkt.
+Strafgesetzbuches55 ist zeitlich unbeschränkt.
 
-3a. Kapitel:55
+3a. Kapitel:56
 Datenschutz im Rahmen der Schengen-Assoziierungsabkommen
 Art. 18a
 
@@ -705,13 +706,13 @@ Bekanntgabe von Personendaten an einen Staat, der durch eines der
 Schengen-Assoziierungsabkommen gebunden ist
 
 Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die
-durch eines der Schengen-Assoziierungsabkommen56 gebunden sind, wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
-52
+durch eines der Schengen-Assoziierungsabkommen57 gebunden sind, wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
 53
 54
 55
-
 56
+
+57
 
 12
 
@@ -724,67 +725,64 @@ Eingefügt durch Art. 3 Ziff. 9 des BB vom 17. Dez. 2004 über die Genehmigung u
 die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
 Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405
 Art. 1 Bst. f; BBl 2004 5965).
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
-Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
-Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.362.33); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
-Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
-Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
-Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
-der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32).
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
+der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31);
+Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.362.33); Übereink. vom
+17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und
+dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des
+Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten
+Asylantrags (SR 0.362.32).
 
 Betäubungsmittel. BG
 
 812.121
 
-Art. 18b57
+Art. 18b58
 Art. 18c
 
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes
-oder der Kantone.58 Der Inhaber der Datensammlung erteilt auch Auskunft über die
+oder der Kantone.59 Der Inhaber der Datensammlung erteilt auch Auskunft über die
 verfügbaren Angaben zur Herkunft der Daten.
-Art. 18d und 18e59
+Art. 18d und 18e60
 
 4. Kapitel: Strafbestimmungen
-Art. 1960
+Art. 1961
 1. Wer unbefugt alkaloidhaltige Pflanzen oder Hanfkraut zur Gewinnung von Betäubungsmitteln anbaut,
 wer unbefugt Betäubungsmittel herstellt, auszieht, umwandelt oder verarbeitet,
 wer sie unbefugt lagert, versendet, befördert, einführt, ausführt oder durchführt,
 wer sie unbefugt anbietet, verteilt, verkauft, vermittelt, verschafft, verordnet, in Verkehr bringt oder abgibt,
 wer sie unbefugt besitzt, aufbewahrt, kauft oder sonst wie erlangt,
-wer hiezu Anstalten trifft,
+wer hierzu Anstalten trifft,
 wer den unerlaubten Verkehr mit Betäubungsmitteln finanziert oder seine Finanzierung vermittelt,
 wer öffentlich zum Betäubungsmittelkonsum auffordert oder öffentlich Gelegenheit
 zum Erwerb oder Konsum von Betäubungsmitteln bekannt gibt,
 wird, wenn er die Tat vorsätzlich begeht, mit Freiheitsstrafe bis zu drei Jahren oder
 Geldstrafe bestraft. In schweren Fällen ist die Strafe Freiheitsstrafe nicht unter einem
-Jahr, womit eine Geldstrafe verbunden werden kann.61
-57
-
+Jahr, womit eine Geldstrafe verbunden werden kann.62
 58
 
 59
 
 60
+
 61
+62
 
 Aufgehoben durch Ziff. 7 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
 und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+(AS 2010 3387; BBl 2009 6749).
 Fassung gemäss Ziff. 7 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
 und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+(AS 2010 3387; BBl 2009 6749).
 Aufgehoben durch Ziff. 7 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
 und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+(AS 2010 3387; BBl 2009 6749).
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1220 ; BBl 1973 I 1348).
+(AS 1975 1220; BBl 1973 I 1348).
 Strafdrohung gemäss Anhang Ziff. 3 des BG vom 13. Dez. 2002, in Kraft seit
-1. Jan. 2007 (AS 2006 3459 ; BBl 1999 1979).
+1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 
 13
 
@@ -808,29 +806,29 @@ c.
 durch gewerbsmässigen Handel einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
 
 3. Werden die Widerhandlungen nach Ziffer 1 fahrlässig begangen, so ist die Strafe
-Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.62
+Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.63
 4. Der Täter ist gemäss den Bestimmungen der Ziffern 1 und 2 auch strafbar, wenn
 er die Tat im Ausland begangen hat, in der Schweiz angehalten und nicht ausgeliefert wird, und wenn die Tat auch am Begehungsort strafbar ist.
-Art. 19a63
+Art. 19a64
 1. Wer unbefugt Betäubungsmittel vorsätzlich konsumiert oder wer zum eigenen
-Konsum eine Widerhandlung im Sinne von Artikel 19 begeht, wird mit Busse64
+Konsum eine Widerhandlung im Sinne von Artikel 19 begeht, wird mit Busse65
 bestraft.
 2. In leichten Fällen kann das Verfahren eingestellt oder von einer Strafe abgesehen
 werden. Es kann eine Verwarnung ausgesprochen werden.
 3. Untersteht oder unterzieht sich der Täter wegen Konsums von Betäubungsmitteln
 einer ärztlich beaufsichtigten Betreuung, so kann von einer Strafverfolgung abgesehen werden. Das Strafverfahren wird durchgeführt, wenn sich der Täter der Betreuung oder der Behandlung entzieht.
 4. Ist der Täter von Betäubungsmitteln abhängig, so kann ihn der Richter in eine
-Heilanstalt einweisen. Artikel 44 des Strafgesetzbuches65 gilt sinngemäss.
-Art. 19b66
+Heilanstalt einweisen. Artikel 44 des Strafgesetzbuches66 gilt sinngemäss.
+Art. 19b67
 Wer nur den eigenen Konsum vorbereitet oder Betäubungsmittel zur Ermöglichung
 des gleichzeitigen und gemeinsamen Konsums unentgeltlich abgibt, ist nicht strafbar,
 wenn es sich um geringfügige Mengen handelt.
 
-62
 63
 64
 65
 66
+67
 
 14
 
@@ -848,20 +846,20 @@ Betäubungsmittel. BG
 
 812.121
 
-Art. 19c67
+Art. 19c68
 Wer jemanden zum unbefugten Betäubungsmittelkonsum vorsätzlich anstiftet oder
 anzustiften versucht, wird mit Busse bestraft.
 Art. 20
-1.68 Wer ein Gesuch mit unwahren Angaben stellt, um sich oder einem andern eine
+1.69 Wer ein Gesuch mit unwahren Angaben stellt, um sich oder einem andern eine
 Einfuhr-, Durchfuhr- oder Ausfuhrerlaubnis zu verschaffen,
 wer ohne Bewilligung Betäubungsmittel oder Stoffe nach Artikel 3 Absatz 1, für die
 er eine schweizerische Ausfuhrerlaubnis besitzt, im In- oder Ausland nach einem
-anderen Bestimmungsort umleitet,69
+anderen Bestimmungsort umleitet,70
 wer als Arzt, Zahnarzt, Tierarzt oder Apotheker Betäubungsmittel anders als nach
 Artikel 11 oder 13 verwendet oder abgibt und wer als Arzt oder Tierarzt Betäubungsmittel anders als nach Artikel 11 verordnet,
 wird, wenn er die Tat vorsätzlich begeht, mit Freiheitsstrafe bis zu drei Jahren oder
 Geldstrafe bestraft. In schweren Fällen ist die Strafe Freiheitsstrafe nicht unter einem
-Jahr, womit eine Geldstrafe verbunden werden kann.70
+Jahr, womit eine Geldstrafe verbunden werden kann.71
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 Art. 21
 1. Wer die in den Artikeln 16 und 17 Absatz 1 vorgeschriebenen Lieferscheine und
@@ -870,17 +868,17 @@ Angaben, die er hätte machen sollen, einzutragen unterlässt, wer von Liefersch
 oder Betäubungsmittelkontrollen, die falsche oder unvollständige Angaben enthalten,
 Gebrauch macht,
 wird, wenn er die Tat vorsätzlich begeht, mit Freiheitsstrafe bis zu zwei Jahren oder
-Geldstrafe bestraft.71
+Geldstrafe bestraft.72
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 Art. 22
 Wer den Vorschriften dieses Gesetzes oder den gestützt darauf erlassenen Ausführungsbestimmungen zuwiderhandelt, wird, sofern nicht eine strafbare Handlung nach
 den Artikeln 19–21 vorliegt, mit Busse bestraft.
 
-67
 68
 69
 70
 71
+72
 
 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
@@ -899,7 +897,7 @@ Strafdrohung gemäss Anhang Ziff. 3 des BG vom 13. Dez. 2002, in Kraft seit
 
 Heilmittel
 
-Art. 2372
+Art. 2373
 1 Begeht ein mit dem Vollzug dieses Gesetzes beauftragter Beamter vorsätzlich eine
 
 Widerhandlung nach den Artikeln 19–22, so wird die Strafe angemessen erhöht.
@@ -907,23 +905,24 @@ Widerhandlung nach den Artikeln 19–22, so wird die Strafe angemessen erhöht.
 
 beauftragt ist und zu Ermittlungszwecken selber ein Angebot von Betäubungsmitteln
 annimmt, bleibt straflos, auch wenn er seine Identität und Funktion nicht bekannt
-gibt.73
-Art. 2474
+gibt.74
+Art. 2475
 In der Schweiz liegende unrechtmässige Vermögensvorteile verfallen dem Staat auch
-dann, wenn die Tat im Ausland begangen worden ist. Wenn kein Gerichtsstand nach
-Artikel 348 des Strafgesetzbuches75 besteht, ist zur Einziehung der Kanton zuständig, in dem die Vermögenswerte liegen.
-Art. 2576
+dann, wenn die Tat im Ausland begangen worden ist. Besteht kein Gerichtsstand
+nach Artikel 32 der Strafprozessordnung vom 5. Oktober 200776 (StPO), so ist zur
+Einziehung der Kanton zuständig, in dem die Vermögenswerte liegen.77
+Art. 2578
 Art. 26
-Die allgemeinen Bestimmungen des Strafgesetzbuches77 finden insoweit Anwendung, als dieses Gesetz nicht selbst Bestimmungen aufstellt.
+Die allgemeinen Bestimmungen des Strafgesetzbuches79 finden insoweit Anwendung, als dieses Gesetz nicht selbst Bestimmungen aufstellt.
 Art. 27
-1 Die besondern Bestimmungen des Strafgesetzbuches78 und die Bestimmungen des
-Bundesgesetzes vom 8. Dezember 190579 betreffend den Verkehr mit Lebensmitteln
+1 Die besonderen Bestimmungen des Strafgesetzbuches80 und die Bestimmungen des
+
+Bundesgesetzes vom 8. Dezember 190581 betreffend den Verkehr mit Lebensmitteln
 und Gebrauchsgegenständen bleiben vorbehalten.
 2 Bei unbefugter Einfuhr, Ausfuhr oder Durchfuhr von Betäubungsmitteln nach Arti-
 
-kel 19 finden die Strafbestimmungen des Zollgesetzes vom 1. Oktober 192580 und
+kel 19 finden die Strafbestimmungen des Zollgesetzes vom 1. Oktober 192582 und
 
-72
 73
 74
 75
@@ -932,6 +931,8 @@ kel 19 finden die Strafbestimmungen des Zollgesetzes vom 1. Oktober 192580 und
 78
 79
 80
+81
+82
 
 16
 
@@ -941,7 +942,9 @@ Fassung gemäss Art. 24 Ziff. 2 des BG vom 20. Juni 2003 über die verdeckte Erm
 in Kraft seit 1. Jan. 2005 (AS 2004 1409; BBl 1998 4241).
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
-SR 311.0. Heute: nach Art. 342.
+SR 312.0
+Fassung zweiter Satz gemäss Anhang 1 Ziff. II 27 der Strafprozessordnung vom 5. Okt.
+2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220; BBl 1973 1348).
 SR 311.0
 SR 311.0
@@ -957,8 +960,8 @@ Betäubungsmittel. BG
 
 812.121
 
-des Bundesratsbeschlusses vom 29. Juli 194181 über die Warenumsatzsteuer keine
-Anwendung.82
+des Bundesratsbeschlusses vom 29. Juli 194183 über die Warenumsatzsteuer keine
+Anwendung.84
 Art. 28
 1 Die Strafverfolgung ist Sache der Kantone.
 2 Sämtliche
@@ -968,31 +971,31 @@ ihrem Erlass in vollständiger Ausfertigung der Bundesanwaltschaft zuhanden des
 Bundesrates mitzuteilen.
 
 5. Kapitel: Zentralstelle
-Art. 2983
-1 Das Bundesamt für Polizei84 ist die schweizerische Zentralstelle für die Bekämp-
+Art. 2985
+1 Das Bundesamt für Polizei86 ist die schweizerische Zentralstelle für die Bekämp-
 
 fung des unerlaubten Betäubungsmittelverkehrs. Es hat bei der Bekämpfung des
 unerlaubten Betäubungsmittelverkehrs durch Behörden anderer Staaten im Rahmen
 der bestehenden Rechtshilfevorschriften und der Rechtsübung mitzuwirken. Es
 sammelt die Unterlagen, die geeignet sind, Widerhandlungen gegen dieses Gesetz zu
-verhindern und die Verfolgung Fehlbarer zu erleichtern. In Erfüllung dieser Aufgaben steht es in Verbindung mit den entsprechenden Dienstzweigen der Bundesverwaltung (Bundesamt für Gesundheit, …85, Oberzolldirektion), der Generaldirektion
+verhindern und die Verfolgung Fehlbarer zu erleichtern. In Erfüllung dieser Aufgaben steht es in Verbindung mit den entsprechenden Dienstzweigen der Bundesverwaltung (Bundesamt für Gesundheit, …87, Oberzolldirektion), der Generaldirektion
 der Schweizerischen Post, der Telekommunikationsunternehmung des Bundes, mit
 den Polizeibehörden der Kantone, mit den Zentralstellen der andern Länder und der
-Internationalen kriminalpolizeilichen Organisation INTERPOL.86
+Internationalen kriminalpolizeilichen Organisation INTERPOL.88
 2 Für die Vornahme von Beweiserhebungen bei der Leistung von internationaler
 
 Rechtshilfe in Betäubungsmittelstrafsachen sind die entsprechenden Bestimmungen
-des Bundesgesetzes vom 15. Juni 193487 über die Bundesstrafrechtspflege über die
-anwendbar.
+der StPO89 anwendbar.90
 
-81
-
-82
 83
+
 84
 85
 86
 87
+88
+89
+90
 
 [BS 6 173; AS 1950 1467 Art. 4, 5, 1954 1316 Art. 2, 1958 471, 1959 1343 Art. 11
 Ziff. IV 1625 Ziff. I Bst. B 1699, 1971 941, 1973 644 Ziff. II 2, 1974 1857
@@ -1009,6 +1012,8 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) gestrichen.
 Fassung gemäss Anhang Ziff. 19 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 27 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 
 17
 
@@ -1019,10 +1024,7 @@ Heilmittel
 3 Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen dieses
 
 Gesetz eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
-4 Die Anordnung von Ermittlungen durch den Bundesanwalt gemäss Artikel 259 des
-
-Bundesgesetzes über die Bundesstrafrechtspflege bleibt vorbehalten. Sie ist auch
-zulässig zur Durchführung von Rechtshilfeersuchen des Auslands.
+4 …91
 
 6. Kapitel: Schlussbestimmungen
 Art. 30
@@ -1033,30 +1035,34 @@ gen und Beschlüsse nach Anhörung der Kantone und einer Eidgenössischen Betäu
 
 wählt deren Mitglieder auf Vorschlag des Eidgenössischen Departements des Innern.
 Art. 31
-1 Der Bundesrat setzt die Gebühren fest, welche das Institut88 für die Ein- und Aus-
+1 Der Bundesrat setzt die Gebühren fest, welche das Institut92 für die Ein- und Aus-
 
-fuhrerlaubnis sowie für die Herstellungsbewilligung erhebt. Er kann ihm diese Befugnis übertragen.89
-2 Für den Bezug, die Verwendung, die Kontrolle und die Lagerung von Betäu-
+fuhrerlaubnis sowie für die Herstellungsbewilligung erhebt. Er kann ihm diese Befugnis übertragen.93
+2 Für den Bezug, die Verwendung, die Kontrolle und die Lagerung von Betäubungs-
 
-bungsmitteln in der Armee erlässt er besondere Bestimmungen.
+mitteln in der Armee erlässt er besondere Bestimmungen.
 3 Der Bundesrat erlässt bei der Erteilung von Bewilligungen an Organisationen im
 
 Sinne von Artikel 14a im Einzelfall die erforderlichen Bestimmungen, welche die
 gewährten Befugnisse, die näheren Voraussetzungen ihrer Ausübung sowie die Art
 und Weise der durchzuführenden Kontrolle regeln. Er kann bei der Regelung der
-Kontrolle nötigenfalls vom Gesetz abweichende Vorschriften erlassen.90
-Art. 3291
+Kontrolle nötigenfalls vom Gesetz abweichende Vorschriften erlassen.94
+Art. 3295
 Das Institut erstattet Bericht nach den internationalen Abkommen.
 Art. 33
 Die zuständigen kantonalen Behörden und das Institut verwahren die ihnen bei der
 Ausführung des Gesetzes zugehenden Betäubungsmittel und sorgen für deren Verwertung oder Vernichtung.
-88
-89
-90
+
 91
+92
+93
+94
+95
 
 18
 
+Aufgehoben durch Anhang 1 Ziff. II 27 der Strafprozessordnung vom 5. Okt. 2007, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
 Fassung gemäss Anhang Ziff. II 3 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
@@ -1092,40 +1098,38 @@ mit Betäubungsmitteln (Art. 12);
 
 e.
 
-die Aufsicht über die unter den Buchstaben a–d erwähnten Behörden und
-Organe sowie über die zugelassenen Behandlungs- und Fürsorgestellen.92
+die Aufsicht über die unter den Buchstaben a–d erwähnten Behörden und Organe sowie über die zugelassenen Behandlungs- und Fürsorgestellen.96
 
 2 Die Kantone bringen die Ausführungsvorschriften dem Eidgenössischen Departe-
 
-ment des Innern zur Kenntnis.93
+ment des Innern zur Kenntnis.97
 3 Die Kantone sind befugt, für die von ihnen zu erteilenden Bewilligungen (Art. 4
 
 und 14) und für besondere Verfügungen und Kontrollen Gebühren zu erheben.
-Art. 3594
+Art. 3598
 Art. 36
 Die Kantonsregierungen berichten dem Bundesrat alljährlich über die Ausführung
 des Gesetzes und die dabei gemachten Beobachtungen.
 Art. 37
 1 Der Bundesrat bestimmt den Beginn der Wirksamkeit dieses Gesetzes.
-2 Auf diesen Zeitpunkt werden das Bundesgesetz vom 2. Oktober 192495 betreffend
+2 Auf diesen Zeitpunkt werden das Bundesgesetz vom 2. Oktober 192499 betreffend
 Betäubungsmittel sowie die mit dem vorliegenden Gesetz in Widerspruch stehenden
 Bestimmungen eidgenössischer und kantonaler Gesetze und Verordnungen aufgehoben.
 
-Datum des Inkrafttretens: 1. Juni 195296
+Datum des Inkrafttretens: 1. Juni 1952100
 
-92
-93
-94
-95
 96
 
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
+97
 Fassung gemäss Ziff. II 401 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+98
 Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220; BBl 1973 I 1348).
+99
 [BS 4 434]
-BRB vom 4. März 1952
+100 BRB vom 4. März 1952
 
 19
 
