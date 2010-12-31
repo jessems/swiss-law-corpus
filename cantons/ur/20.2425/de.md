@@ -1,192 +1,160 @@
 ---
 jurisdiction: "UR"
 number: "20.2425"
-title: "VERORDNUNG über die Ergänzungsleistungen zur AHV/IV"
+title: "Verordnung über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90421/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2425/versions/787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18208"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.2425
-VERORDNUNG
-über die Ergänzungsleistungen zur AHV/IV
-(vom 24. September 2007 1 ; Stand am 1. Januar 2008)
+
+Verordnung<br>über die Ergänzungsleistungen zur AHV/IV
+
+Vom 24.09.2007 (Stand 01.01.2011)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 8 des Gesetzes vom 25. November 2007 über die Ergänzungsleistungen zur AHV/IV 2 ,
+
+gestützt auf Artikel 8 des Gesetzes vom 25. November 2007 über die Ergänzungsleistungen zur AHV/IV (RB 20.2421),
+
 beschliesst:
-1. Abschnitt:
 
-Berechnungsgrundlagen
+# 1 Berechnungsgrundlagen
 
-Artikel 1
+###### Artikel 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Anspruch auf Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung und dem kantonalen Gesetz über die Ergänzungsleistungen zur AHV/IV.
 
-Der Anspruch auf Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung und dem kantonalen Gesetz über die Ergänzungsleistungen zur
-AHV/IV.
-Artikel 2
+###### Artikel 2 Bewertung von Liegenschaften
 
-Bewertung von Liegenschaften
+<sup>1</sup> Sofern das Bundesrecht nichts anderes bestimmt, werden:
 
-Sofern das Bundesrecht nichts anderes bestimmt, werden:
-a) Liegenschaften, in denen EL-berechtigte oder in die EL-Berechnung einbezogene Personen selbst wohnen, nach den Grundsätzen der Gesetzgebung über die direkte kantonale Steuer im Wohnsitzkanton bewertet;
-b) übrige Liegenschaften nach dem für die interkantonale Steuerausscheidung massgebenden Repartitionswert angerechnet.
-Artikel 3
+- a) Liegenschaften, in denen EL-berechtigte oder in die EL-Berechnung einbezogene Personen selbst wohnen, nach den Grundsätzen der Gesetzgebung über die direkte kantonale Steuer im Wohnsitzkanton bewertet
+- b) übrige Liegenschaften nach dem für die interkantonale Steuerausscheidung massgebenden Repartitionswert angerechnet
 
-Vermögensverzehr
+###### Artikel 3 Vermögensverzehr
 
-1 Vermögen von EL-berechtigten oder in die EL-Berechnung einbezogenen
+<sup>1</sup> Vermögen von EL-Berechtigten oder in die EL-Berechtigung einbezogenen Personen wird grundsätzlich nach Artikel 11 Absatz 1 Buchstabe c und Absatz 1<sup>bis</sup> ELG (SR 831.30) angerechnet. \*
 
-Personen wird grundsätzlich nach Artikel 11 Absatz 1 Buchstabe c ELG 3
-angerechnet.
-2 Bei Personen im Rentenalter, die in einem Heim oder Spital leben, wird
-das Vermögen, das den bundesrechtlichen Freibetrag übersteigt, zu einem
-Fünftel angerechnet.
+<sup>2</sup> Bei Personen im Rentenalter, die in einem Heim oder Spital leben, wird das Vermögen, das den bundesrechtlichen Freibetrag übersteigt, zu einem Fünftel angerechnet.
 
-___________
-1
-2
-3
+###### Artikel 4 Begrenzung der anrechenbaren Heim- oder Spitalkosten
 
-AB vom 5. Oktober 2007
-RB 20.2421
-SR 831.30
+<sup>1</sup> Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben, werden folgende Kosten angerechnet: \*
 
-1
+- a) der geschuldete Anteil an den Pflegekosten, höchstens aber die maximale Patientenbeteiligung[^1]
+- b) die geschuldeten Pensionskosten, höchstens aber die Taxe nach Artikel 4a
+- c) die geschuldeten Betreuungskosten, höchstens aber die Taxe nach Artikel 4a
 
-20.2425
-Artikel 4
+<sup>2</sup> Bei an Demenz erkrankten Personen werden zusätzlich die geschuldeten Zuschläge angerechnet. \*
 
-Begrenzung der anrechenbaren Heim- oder Spitalkosten
+<sup>3</sup> Beim Aufenthalt in einem Behindertenwohnheim werden die nach der kantonalen Verordnung über Betriebs- und Investitionsbeiträge an Institutionen der Behindertenhilfe (RB 20.3447) geschuldeten minimalen Pensionspreise angerechnet.
 
-1 Die anrechenbaren Kosten bei Heimaufenthalt werden grundsätzlich auf
+###### Artikel 4a \* Höchsttaxen für die Pension und die Betreuung
 
-höchstens 190 Prozent des Betrags für den allgemeinen Lebensbedarf für
-Alleinstehende (Art. 10 Abs. 1 Bst. a ELG) begrenzt. Vorbehalten bleiben
-die Bestimmungen von Absatz 2 und 3.
-2 Die anrechenbaren Kosten beim Aufenthalt in einem anerkannten Pflegeheim oder Spital werden auf höchstens 450 Prozent des Betrags für den
-allgemeinen Lebensbedarf für Alleinstehende (Art. 10 Abs. 1 Bst. a ELG)
-begrenzt.
-3 Beim Aufenthalt in einem Behindertenwohnheim werden die nach der kantonalen Verordnung über Betriebs- und Investitionsbeiträge an Institutionen
-der Behindertenhilfe 4 geschuldeten minimalen Pensionspreise angerechnet.
-Artikel 5
+<sup>1</sup> Der Regierungsrat legt die anrechenbaren Höchsttaxen für die Pension und die Betreuung nach den Grundsätzen von Absatz 2 und 3 auf Franken gerundet fest. Die Festlegung erfolgt jeweils für zwei Kalenderjahre.
 
-Betrag für persönliche Auslagen bei Heimoder Spitalaufenthalt
+<sup>2</sup> Die anrechenbaren Höchsttaxen für die Pension und die Betreuung ergeben sich aus dem Durchschnitt der vertraglich oder behördlich festgelegten Taxen aller im Kanton zugelassenen Leistungserbringer der stationären Langzeitpflege (Listenpflegeheime), zuzüglich eines Zuschlags von 5 Prozent.
 
-Der Betrag für persönliche Auslagen wird wie folgt festgesetzt:
-a) 20 Prozent des Betrags für den allgemeinen Lebensbedarf für Alleinstehende (Art. 10 Abs. 1 Bst. a ELG) beim Aufenthalt in einem Spital oder
-Pflegeheim;
-b) 32 Prozent des Betrags für den allgemeinen Lebensbedarf für Alleinstehende beim Aufenthalt in einem anderen Heim.
-Artikel 6
+<sup>3</sup> Wird mit dem nach Absatz 2 ermittelten Durchschnittswert für mehr als 5 Prozent der Bezügerinnen und Bezüger von Ergänzungsleistungen keine Kostendeckung erreicht, korrigiert der Regierungsrat die anrechenbare Höchsttaxe nach oben.
 
-Krankheits- und Behinderungskosten
+###### Artikel 4b \* Vermeiden von Sozialhilfe-Abhängigkeit
 
-1 Krankheits- und Behinderungskosten können im Rahmen einer wirtschaft-
+<sup>1</sup> Bei Personen, die in einem anerkannten Pflegeheim leben und trotz Ergänzungsleistungen keine ausreichende Deckung der Heimkosten erreichen, sorgen die Gemeinden durch eigene Beiträge dafür, dass durch den Heimaufenthalt in der Regel keine Sozialhilfe-Abhängigkeit begründet wird.
 
-lichen und zweckmässigen Leistungserbringung vergütet werden (Art. 14
-Abs. 1 und 2 ELG), sofern sie nicht von Versicherungen oder Dritten übernommen werden. Die Kostenvergütung ist auf die bundesrechtlichen Mindestbeträge (Art. 14 Abs. 3 bis 5 ELG) begrenzt.
-2 Die Ausgleichskasse kann im Einzelfall die Wirtschaftlichkeit und Zweckmässigkeit durch Fachstellen abklären lassen. Leistungen, die im Rahmen
-obligatorischer Sozialversicherungen erbracht werden, gelten grundsätzlich
-als wirtschaftlich und zweckmässig.
-3 Die Ausgleichskasse kann noch nicht bezahlte Kosten direkt der Rechnungsstellerin oder dem Rechnungssteller vergüten (Art. 14 Abs. 7 ELG).
-2. Abschnitt:
+<sup>2</sup> Zuständig ist diejenige Gemeinde, die für die betroffene Person nach den Regeln über die Restfinanzierung in der Langzeitpflege kostenübernahmepflichtig ist.
 
-Organisation und Verfahren
+###### Artikel 5 Betrag für persönliche Auslagen bei Heim- oder Spitalaufenthalt
 
-Artikel 7
+<sup>1</sup> Der Betrag für persönliche Auslagen wird wie folgt festgesetzt:
 
-Aufsicht
+- a) 20 Prozent des Betrags für den allgemeinen Lebensbedarf für Alleinstehende (Art. 10 Abs. 1 Bst. a ELG) beim Aufenthalt in einem Spital oder Pflegeheim
+- b) 32 Prozent des Betrags für den allgemeinen Lebensbedarf für Alleinstehende beim Aufenthalt in einem anderen Heim
 
-1 Die
+###### Artikel 6 Krankheits- und Behinderungskosten
 
-Durchführung des ELG erfolgt unter Aufsicht des Bundes (Art. 28
-ELG).
-___________
-4
+<sup>1</sup> Der Regierungsrat bezeichnet die Krankheits- und Behinderungskosten nach Artikel 14 Absatz. 1 ELG in einem Reglement. Sie können nur vergütet werden, wenn sie im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung entstanden sind und nicht von Versicherungen oder Dritten übernommen werden. Die Kostenvergütung ist auf die bundesrechtlichen Mindestbeträge (Art. 14 Abs. 3 bis 5 ELG) begrenzt. \*
 
-RB 20.3447
+<sup>2</sup> Die Ausgleichskasse kann im Einzelfall die Wirtschaftlichkeit und Zweckmässigkeit durch Fachstellen abklären lassen. Leistungen, die im Rahmen obligatorischer Sozialversicherungen erbracht werden, gelten grundsätzlich als wirtschaftlich und zweckmässig.
 
-2
+<sup>3</sup> Die Ausgleichskasse kann noch nicht bezahlte Kosten direkt der Rechnungsstellerin oder dem Rechnungssteller vergüten (Art. 14 Abs. 7 ELG).
 
-20.2425
-2 Für
+###### Artikel 6a \* Ambulante Pflegekosten
 
-die dem Kanton zustehende Aufsicht wählt der Regierungsrat eine
-Aufsichtskommission. Diese stützt sich bei ihrer Aufgabe insbesondere auf
-die Berichte der Revisionsstelle der Ausgleichskasse (Art. 23 ELG).
+<sup>1</sup> Bei Personen, die Pflegeleistungen von zugelassenen Leistungserbringern der ambulanten Langzeitpflege beanspruchen, wird der von ihnen geschuldete Anteil an den Pflegekosten angerechnet, höchstens aber die maximale Patientenbeteiligung[^2].
 
-Artikel 8
+# 2 Organisation und Verfahren
 
-Auszahlung
+###### Artikel 7 Aufsicht
 
-Die Ergänzungsleistungen werden von der Ausgleichskasse in der Regel
-gemeinsam mit der Rente der AHV oder der IV ausbezahlt (Art. 21 Abs. 4
-ELG).
-Artikel 9
+<sup>1</sup> Die Durchführung des ELG erfolgt unter Aufsicht des Bundes (Art. 28 ELG).
 
-Meldepflicht und Rückerstattung
+<sup>2</sup> Für die dem Kanton zustehende Aufsicht wählt der Regierungsrat eine Aufsichtskommission. Diese stützt sich bei ihrer Aufgabe insbesondere auf die Berichte der Revisionsstelle der Ausgleichskasse (Art. 23 ELG).
 
-1 Jede Änderung der persönlichen und wirtschaftlichen Verhältnisse ist der
+###### Artikel 8 Auszahlung
 
-Ausgleichskasse umgehend zu melden, damit die allenfalls nötige Überprüfung des EL-Anspruchs erfolgen kann.
-2 Zu Unrecht bezogene Ergänzungsleistungen sind im Rahmen des Bundesrechts zurückzuerstatten.
-Artikel 10
+<sup>1</sup> Die Ergänzungsleistungen werden von der Ausgleichskasse in der Regel gemeinsam mit der Rente der AHV oder der IV ausbezahlt (Art. 21 Abs. 4 ELG).
 
-Buchführung
+###### Artikel 9 Meldepflicht und Rückerstattung
 
-Die Buchführung erfolgt aufgrund der Vorschriften des Bundes (Art. 22
-ELG).
-Artikel 11
+<sup>1</sup> Jede Änderung der persönlichen und wirtschaftlichen Verhältnisse ist der Ausgleichskasse umgehend zu melden, damit die allenfalls nötige Überprüfung des EL-Anspruchs erfolgen kann.
 
-Informationspflicht
+<sup>2</sup> Zu Unrecht bezogene Ergänzungsleistungen sind im Rahmen des Bundesrechts zurückzuerstatten.
 
-Die Ausgleichskasse informiert die möglichen anspruchsberechtigten Personen in angemessener Weise über ihre Rechte und Pflichten im Zusammenhang mit Ergänzungsleistungen zur AHV/IV.
-3. Abschnitt:
+###### Artikel 10 Buchführung
 
-Schlussbestimmungen
+<sup>1</sup> Die Buchführung erfolgt aufgrund der Vorschriften des Bundes (Art. 22 ELG).
 
-Artikel 12
+###### Artikel 11 Informationspflicht
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Die Ausgleichskasse informiert die möglichen anspruchsberechtigten Personen in angemessener Weise über ihre Rechte und Pflichten im Zusammenhang mit Ergänzungsleistungen zur AHV/IV.
 
-Die Verordnung vom 24. September 1986 über die Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
-Artikel 13
+# 3 Schlussbestimmungen
 
-Übergangsbestimmung
+###### Artikel 12 Aufhebung bisherigen Rechts
 
-Die Artikel 3 bis 18 der Verordnung über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen 5 sind in der Ende des
-Jahres vor Inkrafttreten der NFA gültigen Fassung weiterhin sinngemäss
-anwendbar, soweit das Gesetz oder die Verordnung nichts anderes
-bestimmen.
-___________
-5
+<sup>1</sup> Die Verordnung vom 24. September 1986 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
 
-SR 831.301.1
+###### Artikel 13 Übergangsbestimmung
 
-3
+<sup>1</sup> Die Artikel 3 bis 18 der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (SR 831.301.1) sind in der Ende des Jahres vor Inkrafttreten der NFA gültigen Fassung weiterhin sinngemäss anwendbar, soweit das Gesetz oder die Verordnung nichts anderes bestimmen.
 
-20.2425
-Artikel 14
+###### Artikel 14 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum. Sie ist vom Bund zu genehmigen[^3].
 
-1 Diese Verordnung untersteht dem fakultativen Referendum. Sie ist vom
+<sup>2</sup> Sie tritt am 1. Januar 2008 in Kraft.
 
-Bund zu genehmigen 6 .
-2 Sie tritt am 1. Januar 2008 in Kraft.
+AB 05.10.2007
 
-Im Namen des Landrats
-Der Präsident: Leo Arnold
-Der Kanzleidirektor: Dr. Peter Huber
+# Änderungstabelle - Nach Beschluss
 
-___________
-6
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | AB 05.10.2007 |
+| 16.06.2010 | 01.01.2011 | Artikel 3 Abs. 1 | geändert | AB 02.07.2010 |
+| 16.06.2010 | 01.01.2011 | Artikel 4 Abs. 1 | geändert | AB 02.07.2010 |
+| 16.06.2010 | 01.01.2011 | Artikel 4 Abs. 2 | geändert | AB 02.07.2010 |
+| 16.06.2010 | 01.01.2011 | Artikel 4a | eingefügt | AB 02.07.2010 |
+| 16.06.2010 | 01.01.2011 | Artikel 4b | eingefügt | AB 02.07.2010 |
+| 16.06.2010 | 01.01.2011 | Artikel 6 Abs. 1 | geändert | AB 02.07.2010 |
+| 16.06.2010 | 01.01.2011 | Artikel 6a | eingefügt | AB 02.07.2010 |
 
-Vom Bund genehmigt am 14. November 2007.
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | AB 05.10.2007 |
+| Artikel 3 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | AB 02.07.2010 |
+| Artikel 4 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | AB 02.07.2010 |
+| Artikel 4 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | AB 02.07.2010 |
+| Artikel 4a | 16.06.2010 | 01.01.2011 | eingefügt | AB 02.07.2010 |
+| Artikel 4b | 16.06.2010 | 01.01.2011 | eingefügt | AB 02.07.2010 |
+| Artikel 6 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | AB 02.07.2010 |
+| Artikel 6a | 16.06.2010 | 01.01.2011 | eingefügt | AB 02.07.2010 |
+
+[^1]: Artikel 2 der Verordnung über die Patientenbeteiligung und den Kantonsbeitrag in der Langzeitpflege, RB 20.2332.
+[^2]: Artikel 2 der Verordnung über die Patientenbeteiligung und den Kantonsbeitrag in der Langzeitpflege, RB 20.2332.
+[^3]: Vom Bund genehmigt am 14. November 2007.
