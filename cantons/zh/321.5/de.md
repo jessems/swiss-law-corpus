@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.5"
 title: "DNA-Verordnung"
 lang: "de"
-version: "2005-11-01"
-source: "https://zh.odat.ch/cc/321.5-051.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/321.5-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23248"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,31 +22,25 @@ beschliesst:
 
 ###### § 1 Behandlung von DNA-Profilen und DNA-Proben im Strafverfahren
 
-Hat eine Behörde in einem Strafverfahren das DNA-Profil einer Person erstellen lassen, gibt sie dies bei einer Verfahrensübergabe der übernehmenden Behörde bekannt.
+<sup>1</sup> Hat eine Behörde in einem Strafverfahren das DNA-Profil einer Person erstellen lassen, gibt sie dies bei einer Verfahrensübergabe der übernehmenden Behörde bekannt.
 
-Für die Behandlung von Proben und DNA-Analysedaten, die im Rahmen einer Verfahrensübergabe nicht weitergegeben werden, bleibt die besitzende Behörde verantwortlich.
+<sup>2</sup> Für die Behandlung von Proben und DNA-Analysedaten, die im Rahmen einer Verfahrensübergabe nicht weitergegeben werden, bleibt die besitzende Behörde verantwortlich.
 
 ###### § 2 Anordnung von Probenahmen durch die Polizei
 
-Als Polizei im Sinne von Art. 7 Abs. 1 DNA-Profil-Gesetz[^2] gelten die Kantonspolizei Zürich sowie die Stadtpolizeien Zürich und Winterthur.
+<sup>1</sup> Als Polizei im Sinne von Art. 7 Abs. 1 DNA-Profil-Gesetz[^2] gelten die Kantonspolizei Zürich sowie die Stadtpolizeien Zürich und Winterthur.
 
-Wird eine Probenahme angeordnet, erfolgt die Information der betroffenen Person gemäss Art. 15 Abs. 1 DNA-Profil-Gesetz[^2] im Auftrag der anordnenden Behörde durch die Behörde, welche die Probe nimmt.
+<sup>2</sup> Wird eine Probenahme angeordnet, erfolgt die Information der betroffenen Person gemäss Art. 15 Abs. 1 DNA-Profil-Gesetz[^2] im Auftrag der anordnenden Behörde durch die Behörde, welche die Probe nimmt.
 
-###### § 3[^4] Richterliche Behörde
-
-Richterliche Behörde im Sinne von Art. 7 Abs. 3 DNA-Profil-Gesetz[^2] ist die Präsidentin oder der Präsident der Anklagekammer.
-
-###### § 4 Zuständige Behörde bei Straf- und Massnahmenvollzug
-
-Die Oberstaatsanwaltschaft entscheidet über die Probenahme und die Erstellung eines DNA-Profils gemäss Art. 23 Abs. 3 DNA-Profil-Gesetz[^2].
+§§ 3 und 4.[^4]
 
 ###### § 5 Profile von Tatortberechtigten
 
 Als tatortberechtigte Mitarbeiterinnen und Mitarbeiter im Sinne von Art. 11 Abs. 1 DNA-Profil-Verordnung[^3] gelten
 
-- a) die von der Leitung des Instituts für Rechtsmedizin der Universität Zürich bezeichneten Personen,
-- b) die von den jeweiligen Kommandos bezeichneten Angehörigen der Kantonspolizei sowie der Stadtpolizeien Zürich und Winterthur,
-- c) die von der Oberstaatsanwaltschaft und der Jugendstaatsanwaltschaft bezeichneten Angehörigen der Strafuntersuchungsbehörden.
+- a. die von der Leitung des Instituts für Rechtsmedizin der Universität Zürich bezeichneten Personen,
+- b. die von den jeweiligen Kommandos bezeichneten Angehörigen der Kantonspolizei sowie der Stadtpolizeien Zürich und Winterthur,
+- c. die von der Oberstaatsanwaltschaft und der Oberjugendanwaltschaft[^5] bezeichneten Angehörigen der Strafuntersuchungsbehörden.
 
 ###### § 6 Löschung von Daten ausserhalb des DNA-Profil-Informationssystems
 
@@ -58,9 +52,9 @@ Die kantonale Koordinationsstelle für das automatisierte Strafregister ist die 
 
 ###### § 8 Meldung von Löschungsereignissen
 
-Die im Anhang zu dieser Verordnung genannten Behörden melden Löschungsereignisse mit dem Löschungsdatum und die Annullierung von Löschungsterminen innert 20 Tagen nach Eintritt des für die Löschung oder Annullierung massgeblichen Ereignisses an die in § 7 bezeichnete Stelle.
+<sup>1</sup> Die im Anhang zu dieser Verordnung genannten Behörden melden Löschungsereignisse mit dem Löschungsdatum und die Annullierung von Löschungsterminen innert 20 Tagen nach Eintritt des für die Löschung oder Annullierung massgeblichen Ereignisses an die in § 7 bezeichnete Stelle.
 
-Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai 2000 die Erstellung von im Informationssystem aufgenommenen DNA-Profilen angeordnet haben, melden der in § 7 bezeichneten Stelle bis 31. Juli 2009 die entsprechenden Löschungsdaten.
+<sup>2</sup> Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai 2000 die Erstellung von im Informationssystem aufgenommenen DNA-Profilen angeordnet haben, melden der in § 7 bezeichneten Stelle bis 31. Juli 2009 die entsprechenden Löschungsdaten.
 
 ###### § 9 Vernichtung von Proben
 
@@ -90,4 +84,6 @@ Diese Verordnung tritt mit Ausnahme von § 3 am 1. Juli 2005 in Kraft. Die Veror
 [^1]: OS 60, 229.
 [^2]: SR 363.
 [^3]: SR 363.1.
-[^4]: In Kraft seit 1. November 2005 (OS 60, 329).
+[^4]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 779; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 779; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: In Kraft seit 1. November 2005 (OS 60, 329).
