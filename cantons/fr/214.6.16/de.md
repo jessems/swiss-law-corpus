@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.16"
 title: "Tarif der Kosten für die Katastererstellung der Gebäude"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/28234/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6014"
 format: "pdf"
 ---
@@ -63,11 +63,11 @@ Fr.
 Löschung
 
 Kosten inklusive
-MWSt (7,6 %)
+MWSt (7,6 %) 1)
 
 200.–
 
-215.20
+216.00
 
 0
 
@@ -77,7 +77,7 @@ MWSt (7,6 %)
 
 240.–
 
-258.25
+259.20
 
 101 000
 
@@ -87,7 +87,7 @@ MWSt (7,6 %)
 
 480.–
 
-516.50
+518.40
 
 201 000
 
@@ -97,7 +97,7 @@ MWSt (7,6 %)
 
 720.–
 
-774.70
+777.60
 
 301 000
 
@@ -107,7 +107,7 @@ MWSt (7,6 %)
 
 960.–
 
-1 032.95
+1 036.80
 
 401 000
 
@@ -117,7 +117,7 @@ MWSt (7,6 %)
 
 1 200.–
 
-1 291.20
+1 296.00
 
 501 000
 
@@ -127,7 +127,7 @@ MWSt (7,6 %)
 
 1 440.–
 
-1 549.45
+1 555.20
 
 601 000
 
@@ -137,7 +137,7 @@ MWSt (7,6 %)
 
 1 680.–
 
-1 807.70
+1 814.40
 
 701 000
 
@@ -147,7 +147,7 @@ MWSt (7,6 %)
 
 1 920.–
 
-2 065.90
+2 073.60
 
 801 000
 
@@ -157,7 +157,7 @@ MWSt (7,6 %)
 
 2 160.–
 
-2 324.15
+2 332.80
 
 901 000
 
@@ -167,7 +167,7 @@ MWSt (7,6 %)
 
 2 400.–
 
-2 582.40
+2 592.00
 
 1 001 000
 
@@ -177,7 +177,7 @@ MWSt (7,6 %)
 
 2 640.–
 
-2 840.65
+2 851.20
 
 1 101 000
 
@@ -187,7 +187,7 @@ MWSt (7,6 %)
 
 2 880.–
 
-3 098.90
+3 110.40
 
 1 201 000
 
@@ -197,7 +197,7 @@ MWSt (7,6 %)
 
 3 120.–
 
-3 357.10
+3 369.60
 
 1 301 000
 
@@ -207,7 +207,7 @@ MWSt (7,6 %)
 
 3 360.–
 
-3 615.35
+3 628.80
 
 1 401 000
 
@@ -217,7 +217,7 @@ MWSt (7,6 %)
 
 3 600.–
 
-3 873.60
+3 888.00
 
 1 501 000
 
@@ -227,7 +227,7 @@ MWSt (7,6 %)
 
 3 840.–
 
-4 131.85
+4 147.20
 
 1 601 000
 
@@ -237,7 +237,7 @@ MWSt (7,6 %)
 
 4 080.–
 
-4 390.10
+4 406.40
 
 1 701 000
 
@@ -247,7 +247,7 @@ MWSt (7,6 %)
 
 4 320.–
 
-4 648.30
+4 665.60
 
 1 801 000
 
@@ -257,7 +257,7 @@ MWSt (7,6 %)
 
 4 560.–
 
-4 906.55
+4 924.80
 
 1 901 000
 
@@ -267,7 +267,7 @@ MWSt (7,6 %)
 
 4 800.–
 
-5 164.80
+5 184.00
 
 2 001 000
 
@@ -277,7 +277,7 @@ MWSt (7,6 %)
 
 5 040.–
 
-5 423.05
+5 443.20
 2
 
 214.6.16
@@ -291,7 +291,7 @@ Kosten
 Fr.
 
 Kosten inklusive
-MWSt (7,6 %)
+MWSt (7,6 %) 1)
 
 2 101 000
 
@@ -301,7 +301,7 @@ MWSt (7,6 %)
 
 5 280.–
 
-5 681.30
+5 702.40
 
 2 201 000
 
@@ -311,7 +311,7 @@ MWSt (7,6 %)
 
 5 520.–
 
-5 939.50
+5 961.60
 
 2 301 000
 
@@ -321,7 +321,7 @@ MWSt (7,6 %)
 
 5 760.–
 
-6 197.75
+6 220.80
 
 2 401 000
 
@@ -331,7 +331,7 @@ MWSt (7,6 %)
 
 6 000.–
 
-6 456.00
+6 480.00
 
 2 501 000
 
@@ -341,7 +341,7 @@ MWSt (7,6 %)
 
 6 240.–
 
-6 714.25
+6 739.20
 
 2 601 000
 
@@ -351,7 +351,7 @@ MWSt (7,6 %)
 
 6 480.–
 
-6 972.50
+6 998.40
 
 2 701 000
 
@@ -361,7 +361,7 @@ MWSt (7,6 %)
 
 6 720.–
 
-7 230.70
+7 257.60
 
 2 801 000
 
@@ -371,7 +371,7 @@ MWSt (7,6 %)
 
 6 960.–
 
-7 488.95
+7 516.80
 
 2 901 000
 
@@ -381,7 +381,7 @@ MWSt (7,6 %)
 
 7 200.–
 
-7 747.20
+7 776.00
 
 3 001 000
 
@@ -391,7 +391,7 @@ MWSt (7,6 %)
 
 7 440.–
 
-8 005.45
+8 035.20
 
 3 101 000
 
@@ -401,7 +401,7 @@ MWSt (7,6 %)
 
 7 680.–
 
-8 263.70
+8 294.40
 
 3 201 000
 
@@ -411,13 +411,17 @@ MWSt (7,6 %)
 
 7 920.–
 
-8 521.90
+8 553.60
 
 10 000.–
 
-10 760.00
+10 800.00
 
 Über 5 Millionen
+
+1) Beträge an die befristete Anhebung des Normalsatzes der Mehrwertsteuer auf
+
+8 % angepasst (AS 2010 2055).
 
 2 Massgebend für die zu berücksichtigende Tranche ist der Wert, den die
 
@@ -434,13 +438,6 @@ ohne die Kantonale Gebäudeversicherung beizuziehen.
 5 Die Kosten für Änderungen in der Datenbank oder auf den Plänen infolge
 Aufhebung, Änderung oder Hinzufügung von Adressnummern betragen
 100 Franken pro aufgehobene, geänderte oder neue Nummer.
-Art. 2
-1
-
-Der Tarif vom 13. Dezember 1988 der Gebühren für
-Katasteraufnahme der Gebäude (SGF 214.6.16) wird aufgehoben.
-
-die
 
 3
 
@@ -448,9 +445,12 @@ Katastererstellung der Gebäude, Kosten – T
 
 214.6.16
 
+Art. 2
+1 Der Tarif vom 13. Dezember 1988 der Gebühren für die
+Katasteraufnahme der Gebäude (SGF 214.6.16) wird aufgehoben.
 2 Er bleibt jedoch anwendbar für Katastererstellungen von Gebäuden, die
-
 vor dem 1. Mai 2005 angeordnet worden sind.
+
 Art. 3
 Dieser Tarif tritt am 1. Mai 2005 in Kraft.
 
