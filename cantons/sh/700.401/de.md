@@ -3,13 +3,14 @@ jurisdiction: "SH"
 number: "700.401"
 title: "Verordnung über den Energiehaushalt in Gebäuden und Anlagen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73895/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14624"
 format: "pdf"
 ---
 
 700.401
+
 Verordnung
 über den Energiehaushalt in Gebäuden und
 Anlagen (Energiehaushaltverordnung, EHV)
@@ -28,99 +29,98 @@ Allgemeine Bestimmungen
 Bauten und Anlagen, welche geheizt oder gekühlt werden, sind so Grundsatz
 zu planen, auszuführen und zu betreiben, dass die Energie rationell
 und haushälterisch genutzt wird.
+3)
+
 § 2
+1
 Geltungsbereich
 Die nachfolgenden Anforderungen gelten bei:
-a) Neubauten, welche geheizt oder gekühlt werden;
-b) Umbauten und Umnutzungen von bestehenden Bauten und Anlagen, welche geheizt, gekühlt oder befeuchtet werden;
+a) Neubauten, welche geheizt, belüftet, gekühlt oder befeuchtet
+werden;
+b) Umbauten und Umnutzungen von bestehenden Bauten und Anlagen, welche geheizt, belüftet, gekühlt oder befeuchtet werden;
 c) Neuinstallationen haustechnischer Anlagen zur Aufbereitung
 und Verteilung von Wärme, Kälte, Warmwasser und Raumluft;
 d) Erneuerung oder Änderung haustechnischer Anlagen, soweit
 dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
-2
-Beim Ersatz einzelner Bauteile oder bei nicht bewilligungspflichtigen Umbauten müssen die vom Ersatz oder vom Umbau betroffenen Bauteile den nachfolgenden Anforderungen entsprechen, so1
-
+2 Die Anforderungen sind auch einzuhalten, wenn Massnahmen
+nach Abs. 1 nicht baubewilligungspflichtig sind.
 Amtsblatt 2005, S. 261.
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 1
 
 700.401
 
 Energiehaushaltverordnung, EHV
-weit dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
-3
-Nachfolgende Anforderungen gelten nicht für Fahrnisbauten (Hütten, Buden, Baracken).
 
+3 Anbauten und neubauartige Umbauten, wie Auskernungen und
+dergleichen, gelten als Neubauten und haben die Anforderungen
+für Neubauten zu erfüllen.
+4 Beim Ersatz einzelner Bauteile oder bei nicht bewilligungspflichtigen Umbauten müssen die vom Ersatz oder vom Umbau betroffenen Bauteile den nachfolgenden Anforderungen entsprechen, soweit dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
+
+§ 3
 Stand der
 Technik
 
-Definitionen
+1 Die gemäss dieser Verordnung notwendigen energetischen und
+raumlufthygienischen Massnahmen sind nach dem Stand der
+Technik auszuführen.
+2 Als Stand der Technik gelten die Anforderungen und Rechenmethoden der gültigen Normen und Empfehlungen der Fachverbände
+(Anhang 6), insbesondere des Schweizerischen Ingenieur- und Architektenvereins (SIA).
 
-§ 3
-1
-Die gemäss dieser Verordnung notwendigen Massnahmen sind
-nach dem Stand der Technik auszuführen.
-2
-Als Stand der Technik gelten die Anforderungen und Rechenmethoden der gültigen Normen und Empfehlungen der Fachverbände
-(vgl. Anhang 4), insbesondere des Schweizerischen Ingenieur- und
-Architektenvereins (SIA).
 § 4
-1
-Als Neubauten gelten Bauvorhaben, für die vor In-Kraft-Treten
-dieser Verordnung noch keine rechtskräftige Baubewilligung erteilt
-worden ist.
-2
-Anbauten und neubauartige Umbauten wie Auskernungen gelten
-als Neubauten und haben die Anforderungen für Neubauten zu erfüllen.
-3
-Ein Bauteil gilt als von der Umnutzung betroffen, wenn daran
+Begriffe 3)
+
+3)
+
+3)
+
+1 Die Begriffsdefinitionen von Art. 1 der Energieverordnung (EnV)
+des Bundes sowie von Ziff. 1 der SIA-Norm 380/1, Ausgabe 2009,
+gelten analog, soweit sie in dieser Verordnung vorkommen.
+2 Ein Bauteil gilt als von der Umnutzung betroffen, wenn daran
 durch die Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
-4
-Ein Bauteil gilt als vom Umbau betroffen, wenn an ihm mehr als
-blosse Oberflächenauffrischungs- oder Reparaturarbeiten vorgenommen werden.
+3 Ein Bauteil gilt als vom Umbau betroffen, wenn an ihm mehr als
+blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden.
 
 II.
 
+Förderprogramm
+
+§ 5
 Projekte und
 Anlagen
 
 2
 
-Förderprogramm
-
-§ 5
-1
-Projekte und Anlagen, mit welchen Energie sparsam und rationell
+1 Projekte und Anlagen, mit welchen Energie sparsam und rationell
 genutzt oder erneuerbare und umweltverträglich produzierte Energie oder Abwärme genutzt wird, können mit Kantonsbeiträgen bis
 maximal der Höhe der ausgewiesenen Mehrkosten gefördert werden.
 2
 Beiträge an Vorhaben öffentlichrechtlicher Körperschaften oder
 Anstalten setzen voraus, dass sich die Beitragsempfänger mindestens zur Hälfte an den ausgewiesenen Mehrkosten beteiligen.
-3
-Für Vorhaben des Kantons werden keine Förderbeiträge ausgerichtet.
 
 Schaffhauser Rechtsbuch 1997
 
-700.401
-
 Energiehaushaltverordnung, EHV
 
+700.401
+
+3 Für Vorhaben des Kantons werden keine Förderbeiträge ausgerichtet.
+
 § 6
-1
-Im Rahmen des bewilligten Budgetkredites für Fördermassnah- Beiträge
+1 Im Rahmen des bewilligten Budgetkredites für Fördermassnah- Beiträge
 men im Energienutzungsbereich kann die Energiefachstelle pro
-Einzelfall über einen Beitrag von maximal Fr. 20 000.-- verfügen.
-Über höhere Beiträge und zinslosen Darlehen bestimmt das Departement.
-2
-Die Beitragsauszahlung erfolgt in der Regel in Form von Investitionsbeiträgen, in besonderen Fällen in Form von Risikogarantien.
-3
-Die Höhe von Darlehen richtet sich nach der Grösse und dem
+Einzelfall über einen Beitrag von maximal Fr. 30'000.-- verfügen.
+Über höhere Beiträge und zinslose Darlehen bestimmt das Depar3)
+tement.
+2 Die Beitragsauszahlung erfolgt in der Regel in Form von Investitionsbeiträgen, in besonderen Fällen in Form von Risikogarantien.
+3 Die Höhe von Darlehen richtet sich nach der Grösse und dem
 Auslastungsgrad der Energieerzeugungsanlage.
-4
-Die Energiefachstelle kann weitere Voraussetzungen für die Ausrichtung von Förderbeiträgen und Darlehen festlegen, insbesondere über Qualitätsanforderungen, Bestimmungen über Beitragskumulationen und über den Auszahlungszeitpunkt und Akontozahlungen.
+4 Die Energiefachstelle kann weitere Voraussetzungen für die Ausrichtung von Förderbeiträgen und Darlehen festlegen, insbesondere über Qualitätsanforderungen, Bestimmungen über Beitragskumulationen und über den Auszahlungszeitpunkt und Akontozahlungen.
+
 § 7
 Beitragsgesuche sind zusammen mit den notwendigen Unterlagen Verfahren
 bei der Energiefachstelle einzureichen, bevor mit dem Bau oder der
@@ -139,7 +139,7 @@ wenn:
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 3
 
@@ -149,60 +149,71 @@ Energiehaushaltverordnung, EHV
 
 III.
 
-Nachweis des
-Wärmeschutzes
-
-Berechnungsregel für
-Neubauten
-
-Nachweis
-mittels
-Standardlösung
-
-4
-
 Anforderungen an den Wärmeschutz von
 Gebäuden
 
 § 10
-1
-Die Anforderungen an den Wärmeschutz von Gebäuden mit Ausnahme von Kühlräumen und Gewächshäusern richten sich nach
-der SIA 380/1, Ausgabe 2007. Massgebend sind die Grenzwerte. 2)
-2
-Bei Umbauten und Umnutzungen gelten die Einzelanforderungen
+Nachweis des
+Wärmeschutzes
+
+Die Anforderungen an den Wärmeschutz von Gebäuden, mit
+Ausnahme von Kühlräumen, Gewächshäusern und Traglufthallen,
+richten sich nach der SIA-Norm 380/1, Ausgabe 2009. Massge3)
+bend sind die Grenzwerte.
+2 Bei Umbauten und Umnutzungen gelten die Einzelanforderungen
 für alle vom Umbau oder von der Umnutzung betroffenen Bauteile.
-3
-Der Systemnachweis für Umbauten und Umnutzungen hat alle
+3 Der Systemnachweis für Umbauten und Umnutzungen hat alle
 Räume zu umfassen, die vom Umbau oder von der Umnutzung betroffen werden. Die nicht betroffenen Räume können ebenfalls in
 den Systemnachweis einbezogen werden. Der Heizwärmebedarf
 darf den in früher erteilten Baubewilligungen direkt oder indirekt
 über Einzelanforderungen geforderten Grenzwert nicht überschreiten.
-4
-Für den Systemnachweis sind im Berechnungsprogramm die Daten der Klimastation Schaffhausen zu verwenden.
-§ 11
+4 Für den Systemnachweis sind im Berechnungsprogramm die Daten der Klimastation Schaffhausen zu verwenden.
 1
+
+4)
+
+Sommerlicher
+Wärmeschutz
+
+§ 10a
+1 Der sommerliche Wärmeschutz ist nachzuweisen.
+2
+Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den
+g Wert, die Steuerung und die Windfestigkeit des Sonnenschutzes
+nach dem Stand der Technik einzuhalten.
+3 Bei den anderen Räumen sind die Anforderungen an den g Wert
+des Sonnenschutzes nach dem Stand der Technik einzuhalten.
+§ 11
+
+Berechnungsregel für
+Neubauten
+
+4
+
 Der Standard-Wärmebedarf für Neubauten und Erweiterungen
 von bestehenden Bauten ergibt sich aus dem Grenzwert für den
-Heizwärmebedarf und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss SIA-Norm 380/1, Ausgabe 2007. 2)
-2
-Die zu Heizzwecken benötigte Elektrizität wird mit dem Faktor 2
-gewichtet. Die für die Aufbereitung des Warmwassers benötigte Elektrizität wird nicht gewichtet und damit gleich berücksichtigt wie
-fossile Brennstoffe.
-3
-Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung des Heizwärmebedarfs der effektive Energiebedarf für
+Heizwärmebedarf und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss SIA-Norm 380/1, Ausga3)
+be 2009.
+2 Elektrizität wird mit dem Faktor 2 gewichtet. 3)
+3 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung des Heizwärmebedarfs der effektive Energiebedarf für
 Lüftung inklusive Luftförderung eingesetzt werden. Der mittlere
 Luftwechsel muss mindestens dem Luftwechsel der Standardnutzung entsprechen.
-§ 12
-Die erweiterten Anforderungen für Neubauten und Erweiterungen
-von bestehenden Bauten gemäss Art. 42a des Baugesetzes gelten
-als erbracht, wenn eine der in Anhang 3 genannten Standardlösungen fachgerecht ausgeführt wird.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-700.401
-
 Energiehaushaltverordnung, EHV
 
+§ 12
+
+700.401
+
+3)
+
+Die erweiterten Anforderungen für Neubauten und Erweiterungen Nachweis
+von bestehenden Bauten gemäss Art. 42a des Baugesetzes gelten mittels
+Standardlösung
+als erbracht, wenn eine der in Anhang 5 genannten Standardlösungen fachgerecht ausgeführt wird.
 § 13
 Neubauten und Erweiterungen von bestehenden Bauten sind von Befreiung für
 den erweiterten Anforderungen gemäss Art. 42a des Baugesetzes Neubauten
@@ -211,98 +222,173 @@ befreit, wenn die neu geschaffene Energiebezugsfläche:
 2. maximal 20 Prozent der gesamten bisherigen Energiebezugsfläche des bestehenden Gebäudeteiles und nicht mehr als
 1’000 m2 beträgt.
 § 14
-1
-Von den Anforderungen an den Wärmeschutz sind insbesondere Erleichterungen
-befreit:
-a) Bauten, die auf weniger als 10° C aktiv beheizt werden, ausgenommen Kühlräume;
-b) Kühlräume, die nicht auf unter 8° C aktiv gekühlt werden;
-c) Bauten, deren Baubewilligung auf maximal drei Jahre befristet
-ist (provisorische Bauten);
-d) Umnutzungen, wenn damit keine Erhöhung oder Absenkung
-der Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz am Wärmedämmperimeter entsteht.
+
+3)
+
+1 Von den Anforderungen an den winterlichen Wärmeschutz sind Erleichterungen
+Umnutzungen befreit, wenn damit keine Erhöhung oder Absenkung
+der Raumlufttemperaturen verbunden ist und somit keine höhere
+Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
 2
-Erleichterungen für den geforderten Wärmeschutz können unter
-anderem zugelassen werden bei:
-a) denkmalpflegerisch schützenswerten Gebäuden, falls das Erscheinungsbild beeinträchtigt würde;
-b) Umbauten, wenn zwingende bauphysikalische Gründe vorliegen;
-c) Gebäuden oder Räumen, in welchen beträchtliche, anderweitig
-nicht nutzbare Abwärmemengen anfallen und die Einhaltung
-der Anforderungen zu einem sinnwidrigen Ergebnis führt.
-3
-Gesuche für Erleichterungen haben einen bauteilbezogenen
+Erleichterungen für den geforderten winterlichen Wärmeschutz
+können unter anderem zugelassen werden bei:
+a) Bauten, die auf weniger als 10°C aktiv beheizt werden, ausgenommen Kühlräume;
+b) Kühlräume, die nicht auf unter 8°C aktiv gekühlt werden;
+c) Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist
+(provisorische Bauten);
+d) denkmalpflegerisch schützenswerten Gebäuden, falls das Erscheinungsbild beeinträchtigt würde.
+3 Von den Anforderungen an den sommerlichen Wärmeschutz der
+Gebäudehülle gemäss § 10a sind befreit:
+a) Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist
+(provisorische Bauten);
+b) Umnutzungen, wenn damit keine Räume neu unter § 10a fallen;
+c) Vorhaben, für die mit einem anerkannten Rechenverfahren
+nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird.
+4 Gesuche für Erleichterungen haben einen bauteilbezogenen
 Nachweis der Problemlage sowie einen objektbezogenen Vorschlag für kompensatorische Massnahmen zu enthalten.
-§ 15
-1
-Bei Kühl- und Tiefkühlräumen, die auf eine Temperatur unter 8° C Kühlräume
-gekühlt werden, darf der mittlere Wärmezufluss durch die umschliessenden Bauteile 5 W/m² nicht überschreiten. Für die Berechnung ist von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits
-auszugehen:
-a) in beheizten Räumen: Auslegungstemperatur für die Beheizung;
+
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 5
 
 700.401
 
 Energiehaushaltverordnung, EHV
+
+Kühlräume
+
+Bei Kühl- und Tiefkühlräumen, die auf eine Temperatur unter 8° C
+gekühlt werden, darf der mittlere Wärmezufluss durch die umschliessenden Bauteile 5 W/m² nicht überschreiten. Für die Berechnung ist von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits
+auszugehen:
+a) in beheizten Räumen: Auslegungstemperatur für die Beheizung;
 b) gegen Aussenklima: 20° C;
 c) gegen Erdreich oder unbeheizte Räume: 10° C.
-2
-Die Anforderungen gemäss Abs. 1 gelten nicht für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von U £ 0,15 W/m²K einhalten.
-3
-Innere Trennwände und Zwischendecken bei ganzjährig gekühlten Räumen sind von den Wärmeschutzanforderungen befreit.
+2 Die Anforderungen gemäss Absatz 1 gelten nicht für Kühl- und
+Tiefkühlräume mit weniger als 30m³ Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von U ≤ 0,15 W/m²K
+3)
+einhalten.
+3 Innere Trennwände und Zwischendecken bei ganzjährig gekühlten Räumen sind von den Wärmeschutzanforderungen befreit.
 
-Gewächshäuser
+§ 15
+1
 
 § 16
-Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen
-für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die An-forderungen gemäss Empfehlung Nr. 5 „Gewächshäuser“, Ausgabe 2003, der Energiefachstellenkonferenz.
+Gewächshäuser, Trag3)
+lufthallen
 
-IV.
+1 Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen
+vorgegebene Wachstumsbedingungen aufrecht erhalten werden
+müssen, gelten die Anforderungen gemäss Empfehlung Nr. EN-7
+«Beheizte Gewächshäuser», Ausgabe 2003, der Energiefachstellenkonferenz.
+2
+Für beheizte Traglufthallen gelten die Anforderungen gemäss
+Empfehlung Nr. EN-8 «Beheizte Traglufthallen», Ausgabe 2007,
+der Energiefachstellenkonferenz.
 
-Wärmeerzeuger,
-Wassererwärmer
-und Wärmespeicher
-
-Wärmeverteilung und
-Wärmedämmung
+§ 16a
+Vorbildfunktion
+öffentliche Hand
 
 6
 
-Anforderungen an haustechnische Anlagen
+3)
 
-§ 17
-1
-Wärmeerzeuger, Wassererwärmer sowie Warmwasser- und
-Wärmespeicher, für die nach Bundesrecht keine Anforderungen
-bestehen, müssen die in Anhang 1 angegebenen Anforderungen
-erfüllen.
-2
-Wassererwärmer sind für eine Betriebstemperatur von max. 60° C
-auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein
-muss.
+4)
+
+Treten der Kanton, die Gemeinden oder andere Körperschaften
+und Anstalten des öffentlichen Rechts als Bauherrschaft auf, haben
+sie bei Neubauten und neubauartigen Umbauten den MinergieBaustandard zu erfüllen.
+2 Ausnahmen können gewährt werden aus denkmalpflegerischen
+oder zwingenden technischen Gründen sowie bei unverhältnismässigen Kosten.
 3
-In Neubauten müssen Gas- und Ölfeuerungen für Raumwärme
-und Warmwasser mit einer Absicherungstemperatur bis maximal
-110° C die Kondensationswärme ausnützen können, soweit dies
-technisch möglich und wirtschaftlich zumutbar ist.
-§ 18
+Werden nur einzelne Bauteile saniert, sind für diese die Zielwerte
+«Umbauten» gemäss SIA-Norm 380/1, Ausgabe 2009, einzuhalten.
 1
-Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme dürfen bei der massgebenden Auslegetemperatur höchstens 50° C betragen. Ausgenommen sind Hallenheizungen mittels
-Bandstrahler sowie Heizungssysteme für Gewächshäuser und ähnliches, sofern diese nach dem Stand der Technik eine höhere Vorlauftemperatur benötigen.
-2
-Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive Armaturen und Pumpen sind durchgehend
 
 Schaffhauser Rechtsbuch 1997
+
+Energiehaushaltverordnung, EHV
+
+IV.
+§ 17
+
+700.401
+
+Anforderungen an haustechnische Anlagen
+3)
+
+1
+Wärmeerzeuger, für die nach Bundesrecht keine Anforderungen Wärme- 3)
+bestehen, müssen die in Anhang 1 angegebenen Anforderungen erzeuger
+erfüllen.
+2 Bei Neubauten, Umbauten und beim Kesselersatz müssen Gasund Ölfeuerungen mit einer Absicherungstemperatur von weniger
+als 110°C die Kondensationswärme ausnützen können.
+
+§ 17a
+
+4)
+
+1 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für Wassererund
+die nach Bundesrecht keine Anforderungen bestehen, müssen die wärmer
+Wärmespeicher
+in Anhang 1 angegebenen Anforderungen erfüllen.
+2 Wassererwärmer sind für eine Betriebstemperatur von maximal
+60°C auszulegen. Ausgenommen sind Wassererwärmer, deren
+Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss.
+3
+Der Neueinbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers ist in Wohnbauten nur erlaubt, wenn
+a) das Brauchwarmwasser während der Heizperiode mit dem
+Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt
+wird oder
+b) das Brauchwarmwasser primär mittels erneuerbarer Energie
+oder nicht anders nutzbarer Abwärme erwärmt wird.
+
+§ 17b
+
+4)
+
+1 Ortsfeste elektrische Widerstandsheizungen sind als Notheizun- Ortsfeste
+elektrische
+gen zulässig, wenn sie:
+Widerstandshei1. bei Wärmepumpen unter der Auslegetemperatur eingesetzt zungen
+werden oder
+2. bei handbeschickten Holzheizungen maximal 50 Prozent des
+Leistungsbedarfs decken.
+2 Sie dürfen nicht als Zusatzheizungen eingesetzt werden. Eine
+Heizung gilt als Zusatzheizung, wenn die Hauptheizung nicht den
+ganzen Leistungsbedarf decken kann.
+
+§ 18
+1
+Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabe- Wärmeund
+systeme dürfen bei der massgebenden Auslegetemperatur höchs- verteilung
+Wärmetens 50°C und bei Fussbodenheizungen höchstens 35°C betragen. dämmung
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+7
 
 700.401
 
 Energiehaushaltverordnung, EHV
+
+Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie
+Heizungssysteme für Gewächshäuser und ähnliches, sofern diese
+nach dem Stand der Technik eine höhere Vorlauftemperatur benö3)
+tigen.
+2
+Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive Armaturen und Pumpen sind durchgehend
 mindestens mit den Dämmstärken gemäss Anhang 2 gegen Wärmeverluste zu dämmen:
-1. Verteilleitungen der Heizung in unbeheizten Räumen;
-2. Warmwasserleitungen in unbeheizten Räumen, ausgenommen
-Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
+1. Verteilleitungen der Heizung in unbeheizten Räumen und im
+3)
+Freien;
+2. Warmwasserleitungen in unbeheizten Räumen und im Freien,
+ausgenommen Stichleitungen ohne Begleitheizungen zu ein3)
+zelnen Zapfstellen;
 3. Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
 4. Warmwasserleitungen vom Speicher bis zum Verteiler (inklusive Verteiler).
 3
@@ -318,80 +404,98 @@ Die Dämmstärken gemäss Anhang 2 gelten für Betriebstemperaturen bis 90° C. 
 In begründeten Fällen wie bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30° C und
 bei Armaturen und Pumpen können die Dämmstärken reduziert
 werden.
-
 § 19
+Steuerung und
+Regelung
+
+8
+
 1
-In beheizten Räumen sind Einrichtungen zu installieren, die es Steuerung und
-ermöglichen, die Raumlufttemperatur einzeln einzustellen und Regelung
+In beheizten Räumen sind Einrichtungen zu installieren, die es
+ermöglichen, die Raumlufttemperatur einzeln einzustellen und
 selbsttätig zu regeln.
 2
 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30° C
 beheizt werden.
+3 Die Absätze 1 und 2 gelten auch beim Ersatz des Wärmeerzeu4)
+gers.
+
+Schaffhauser Rechtsbuch 1997
+
+Energiehaushaltverordnung, EHV
+
+700.401
+
 § 20
 Abwärme im Gebäude, die z.B. durch die Erzeugung von Kälte o- Abwärmeder aus gewerblichen und industriellen Prozessen anfällt, ist zu nutzung
 nutzen, soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 § 21
-1
-Die Abwärmenutzung von Elektrizitätserzeugungsanlagen, welche Abwärmebei
+
+3)
+
+1 Die Abwärmenutzung von Elektrizitätserzeugungsanlagen, welche Abwärmebei
 mit fossilen Brennstoffen betrieben werden, ist dann fachgerecht nutzung
-Elektrizitätsund überwiegend, wenn der Gesamtwirkungsgrad bei Dieselmoto- erzeugungsren und Mikroturbinen über 80 Prozent und bei Gasmotoren, Kom- anlagen
-bikraftwerken und Brennstoffzellen über 85 Prozent liegt.
+Elektrizitätsund möglichst vollständig, wenn der Gesamtwirkungsgrad bei Die- erzeugungsselmotoren und Mikroturbinen über 80 Prozent und bei Gasmoto- anlagen
+ren, Kombikraftwerken und Brennstoffzellen über 85 Prozent liegt.
+2 Bei mit erneuerbaren Brennstoffen betriebenen Anlagen ist die
+Nutzung der Abwärme dann fachgerecht und weitgehend, wenn
+der Gesamtwirkungsgrad bei mindestens 70 Prozent liegt.
+3 Für Anlagen mit einer elektrischen Leistung von mehr als 300 kW
+obliegt der Vollzug dieser Bestimmung der Energiefachstelle.
+
+§ 22
+
+3)
+
+1 Für die Abrechnungen dürfen nur Geräte verwendet werden, de- Geltungsbereich
+ren Konformität durch das Bundesamt für Metrologie anerkannt und
+Abrechnung
+3)
+wird.
+VHKA
+2 Die Abrechnungen sind nach den Grundsätzen des Abrechnungsmodells des Bundesamtes für Energie vorzunehmen.
+3 Bei Flächenheizungen ist für den beheizten Bauteil zwischen der
+Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von
+2
+maximal 0,7 W/m K einzuhalten.
+4 Als ausrüstungspflichtige Neubauten und neue Gebäudegruppen
+im Sinne von Art. 42b des Baugesetzes gelten alle Bauten und Gebäudegruppen, für welche die Baubewilligung nach dem 1. April
+2005 erteilt worden ist.
+
+§ 23
+
+3)
+
+Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten Befreiung VHKA
+und Gebäudegruppen:
+a) deren installierte Wärmeerzeugerleistung (inkl. Warmwasser)
+2
+weniger als 20 W/m Energiebezugsfläche beträgt oder
+b) die den Minergie-Standard einhalten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
-7
+9
 
 700.401
 
 Energiehaushaltverordnung, EHV
-Für Anlagen mit einer elektrischen Leistung von mehr als 300 kW
-obliegt der Vollzug dieser Bestimmung der Energiefachstelle.
-2
-
-Abrechnung
-VHKA
-
-Befreiung VHKA
 
 Lüftungstechnische
 Anlagen
 
-8
-
-§ 22
-1
-Für die Abrechnungen dürfen nur Geräte verwendet werden, die
-vom Eidgenössischen Amt für Messwesen zugelassen sind.
-2
-Die Abrechnungen sind nach den Grundsätzen des Abrechnungsmodells des Bundesamtes für Energie vorzunehmen.
-3
-Bei Flächenheizungen ist für den beheizten Bauteil zwischen der
-Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von
-maximal 0,8 W/m2K einzuhalten.
-§ 23
-Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten
-und Gebäudegruppen:
-1. deren installierte Wärmeerzeugerleistung (inklusive Warmwasser) weniger als 30 W/m² Energiebezugsfläche beträgt;
-2. mit einem Anteil von mindestens 50 Prozent erneuerbarer Energie am Energiebedarf für Heizung und Warmwasser;
-3. die den Minergie-Standard einhalten;
-4. die zum überwiegenden Teil nicht dauernd bewohnt sind (Zweitund Ferienwohnungen).
-§ 24
-1
 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit
-einer Wärmerückgewinnung auszurüsten.
+einer Wärmerückgewinnung auszurüsten, welche einen Tempera3)
+tur-Änderungsgrad nach dem Stand der Technik aufweist.
 2
 Mechanische Abluftanlagen von beheizten Räumen sind mit einer
-kontrollierten Zuführung der Ersatzluft und einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr
-als 2500 m³/h beträgt und die Betriebsdauer mehr als 500 h/a beträgt.
-
-Schaffhauser Rechtsbuch 1997
-
-700.401
-
-Energiehaushaltverordnung, EHV
-Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die
+kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern
+3
+der Abluftvolumenstrom mehr als 1'000 m /h beträgt und die Betriebsdauer mehr als 500 h/a beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anla3)
+ge.
+3 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die
 Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
 bis
 1'000 m3/h
@@ -413,107 +517,188 @@ fachgerechten Energieverbrauchsrechnung nachgewiesen wird,
 dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger
 als 1'000 Jahresbetriebsstunden und wenn sie wegen einzelner
 räumlicher Hindernisse nicht vermeidbar sind.
-4
-Für Räume mit lüftungstechnischen Anlagen, die eine unterschiedliche Nutzung oder verschiedene Betriebszeiten aufweisen,
+4 Für Räume mit lüftungstechnischen Anlagen, die eine unterschiedliche Nutzung oder verschiedene Betriebszeiten aufweisen,
 sind Einrichtungen zu installieren, die einen individuellen Betrieb
 ermöglichen.
-3
+
+§ 24
+1
+
+§ 24a
+Wärmedämmung von
+lüftungstechnischen
+Anlagen
+
+1 Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen
+sind gemäss Anhang 3 gegen Wärmeübertragung zu schützen.
+2 In begründeten Fällen wie bei Kreuzungen, Wand- und Deckendurchbrüchen sowie bei Platzproblemen bei Erneuerungen und
+Sanierungen können die Dämmstärken reduziert werden.
 
 § 25
-1
-Der Bedarf für lüftungstechnische Anlagen mit Kühlung oder Be- Bedarfsnachweis für
-feuchtung ist nachzuweisen.
 Kühlung und
-2
-Der Bedarf für eine Kühlung oder Befeuchtung bestimmter Räume Befeuchtung
-ist gegeben, wenn trotz baulicher Massnahmen angemessene
-Komfortbedingungen oder die einem allfälligen speziellen Verwendungszeck entsprechenden Raumklimabedingungen nicht sichergestellt werden können.
-3
-Die baulichen Massnahmen richten sich nach Ziffer 5.1. der SIANorm 180, Ausgabe 1999. Bei bestehenden Gebäuden sind sie zu
-realisieren, soweit sie technisch möglich sind, der Aufwand wirtschaftlich tragbar ist und keine überwiegenden Interessen des
-Denkmalschutzes entgegenstehen.
-§ 26
-Für lüftungstechnische Anlagen mit Kühlung oder Befeuchtung ist Befreiung vom
-Bedarfskein Bedarfsnachweis erforderlich für:
-nachweis
-1. die Kühlung, wenn die gesamte Kälteleistung eines Gebäudes
-weniger als 20 kW beträgt;
-2. die Kühlung, wenn die Kälteleistung mit erneuerbaren Energien
-bereitgestellt wird;
-3. die Kühlung, wenn die spezifische elektrische Leistung für Kälteerzeugung und Medienförderung zusammen fünf Watt pro
-Quadratmeter gekühlter Nutzfläche nicht übersteigt;
+3)
+Befeuchtung
+
+10
+
+4)
+
+3)
+
+Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für Kühlung, Be- und Entfeuchtung ist zulässig, wenn der elektrische Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusive allfälliger Kühlung, Befeuchtung, Ent1
 
 Schaffhauser Rechtsbuch 1997
-
-1/2006
-
-9
 
 700.401
 
 Energiehaushaltverordnung, EHV
-4. die Befeuchtung, wenn die dafür notwendige gesamte Heizleistung weniger als 20 kW beträgt;
-5. Bauten, die den Minergie-Standard erfüllen.
+2
+
+feuchtung und Wasseraufbereitung 7 W/m in Neubauten und 12
+2
+W/m in bestehenden Bauten nicht überschreitet.
+§ 26
+
+5)
+
+§ 26a
+
+4)
+
+1 Bei Neubauten und Umnutzungen gemäss Art. 42h des Bauge- Elektrizitätssetzes ist die Einhaltung der Grenzwerte gemäss SIA-Norm 380/4 bedarf
+«Elektrische Energie im Hochbau», Ausgabe 2006, für Beleuchtung, Lüftung und Klimatisierung nachzuweisen.
+2 Beleuchtung und Lüftung: Wird der Nachweis erbracht, dass der
+Zielwert der spezifischen Leistung für die Beleuchtung beziehungsweise Lüftung eingehalten wird, kann auf den Nachweis der
+Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf
+Beleuchtung beziehungsweise Lüftung verzichtet werden. Auf den
+Nachweis Lüftung kann verzichtet werden, wenn die mechanisch
+2
+belüftete Nettofläche weniger als 500m beträgt.
+3 Lüftung und Klimatisierung: Wird der elektrische Leistungsbedarf
+gemäss § 25 eingehalten, kann auf den Nachweis der Einhaltung
+des Grenzwertes für den jährlichen Elektrizitätsbedarf Lüftung und
+Klimatisierung verzichtet werden.
+
+§ 26b
+
+4)
+
+Als Freiluftbäder gemäss Art. 42i des Baugesetzes gelten Wasser- Beheizte
+Freiluftbäder
+becken mit einem Inhalt von mehr als 8m³.
+§ 26c
+
+4)
+
+1 Heizungen im Freien umfassen insbesondere fest installierte Ter- Heizungen im
+Freien
+rassen-, Rampen-, Rinnen- und Sitzplatzheizungen.
+
+§ 26d
+
+4)
+
+1 Eigentümer von fossilen Feuerungsanlagen mit mehr als 500 kW Reduktion CO2
+fossilen
+Leistung und mehr als 15 Betriebsjahren haben bei Ersatz der An- bei
+Feuerungen bei
+lage nachzuweisen, wie der CO2–Ausstoss innerhalb von 5 Jahren Ersatz
+um 40 Prozent reduziert werden kann.
+2 Von dieser Vorschrift ausgenommen sind:
+1. Unternehmen mit einer vom Kanton anerkannten Zielvereinbarung gemäss Art. 42k des Baugesetzes (Grossverbraucher);
+2. Anlagen, die ausschliesslich Gebäude der Energieeffizienzklasse A oder B gemäss Gebäudeenergieausweis der Kantone
+(GEAK) beheizen;
+3. Anlagen mit weniger als 400 Betriebsstunden pro Jahr.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011 11
+
+700.401
+
+Energiehaushaltverordnung, EHV
+
+3 Können die Emissionen mit wirtschaftlich zumutbaren Massnahmen nicht um 40 Prozent reduziert werden, können Erleichterungen gewährt werden.
 
 V.
-Nachweis,
-Deklaration
-
-Zuständige
-Behörde und
-Ausführungsbestätigung
 
 Vollzug
 
 § 27
-1
+Nachweis,
+Deklaration
+
 Die Einhaltung der energierechtlichen Vorschriften ist vom Bauherrn und vom Projektverfasser mit amtlichem Formular nachzuweisen:
 1. bei Neubauten sowie An- und Umbauten von Gebäuden mit
 Baukosten von mehr als Fr. 200'000.--;
 2. beim Ersatz oder Umbau wesentlicher Teile von haustechnischen Anlagen.
-2
-Der Nachweis für den Wärmeschutz ist zusammen mit dem Baugesuch einzureichen. Der Nachweis für haustechnische Anlagen
+2 Der Nachweis für den Wärmeschutz ist zusammen mit dem Baugesuch einzureichen. Der Nachweis für haustechnische Anlagen
 kann nachträglich, bei Neubauten spätestens aber vor Abnahme
 des Schnurgerüstes ein-gereicht werden. Die Fristen können auf
 Gesuch hin verlängert werden, falls die Art des Bauvorhabens dies
 erfordert.
 3
 Ein Minergie-Label gilt als Nachweis.
-§ 28
 1
+
+§ 27a
+Zertifizierungsst
+elle Minergie
+
+4)
+
+Das Baudepartement ist Zertifizierungsstelle für den MinergieBaustandard.
+3)
+
+Zuständige
+Behörde und
+Ausführungsbestätigung
+
+12
+
+§ 28
 Bewilligungsinstanz ist die nach Baugesetz zuständige Behörde.
-2
-Sie überprüft die Nachweise gemäss § 27 und kontrolliert stichprobeweise die Ausführung am Bau.
-3
-Die Bewilligungsinstanz kann kommunale Werke oder private
-Fachleute beauftragen, die Überprüfung und Kontrollen durchzuführen.
-4
-Die Energiefachstelle erlässt Richtlinien über die Qualifikation von
-Fachleuten, die mit dem Vollzug beauftragt sind, und entscheidet
-über deren Zulassung.
-5
-Nach Abschluss der Arbeiten und vor Bezug beziehungsweise der
+2 Sie überprüft stichprobenweise mindestens 10 Prozent der Nachweise gemäss § 27 und kontrolliert stichprobenweise die Ausführung am Bau.
+3 Das Baudepartement erlässt Richtlinien für die Durchführung von
+Kontrollen durch Private oder private Organisationen und regelt
+darin insbesondere die Voraussetzungen für die Anerkennung als
+Fachperson. An Stelle eigener Richtlinien kann es entsprechende
+Regelungen anderer Kantone ganz oder teilweise übernehmen und
+deren Geltung und Anwendung in einer interkantonalen Leistungsvereinbarung festlegen.
+4 Nach Abschluss der Arbeiten und vor Bezug beziehungsweise der
 Inbetriebnahme des Objektes haben Bauherr und Projektverfasser
 schriftlich zu bestätigen, dass gemäss dem bewilligten Nachweis
 gebaut wurde.
-
-Kosten
-
-§ 29
-Die Kosten von Prüfungen und Kontrollen können der Bauherrschaft überbunden werden.
-
-10
+1
 
 Schaffhauser Rechtsbuch 1997
 
-700.401
-
 Energiehaushaltverordnung, EHV
 
+700.401
+
+§ 29
+Die Kosten von Prüfungen und Kontrollen können der Bauherr- Kosten
+schaft überbunden werden.
 § 30
-Die Zuständigkeiten zur Feuerungskontrolle gemäss Vollziehungs- Vorbehalt
-verordnung zur eidgenössischen Luftreinhalte-Verordnung (LRVV)
-werden durch diese Verordnung nicht berührt.
+
+3)
+
+1 Grossverbraucher gemäss Art. 42k des Baugesetzes müssen die Gross3)
+verbraucher
+energetische Optimierung ihres Energieverbrauchs nachweisen.
+2 Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Grossverbraucher zumutbar, wenn sie dem Stand
+der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen
+Nachteilen verbunden sind.
+3 Die zuständige Behörde kann im Rahmen der vorgegebenen Ziele gemäss Art. 42k Abs. 2 des Baugesetzes mit einzelnen oder mit
+Gruppen von Grossverbrauchern mittel- und langfristige
+Verbrauchsziele vereinbaren. Dabei werden die Effizienz des Energieeinsatzes zum Zeitpunkt der Zielfestlegung und die absehbare technische und wirtschaftliche Entwicklung der Verbraucher mitberücksichtigt. Für die Dauer der Vereinbarung sind diese Grossverbraucher von der Einhaltung der Art. 42a, 42f bis j, 42m (Baugesetz) und §§ 11 (Abs. 2 und 3), 12, 17a, 17b, 18 bis 20, 24, 24a,
+25, 26a bis 26d (EHV) entbunden. Die zuständige Behörde kann
+die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+4 Grossverbraucher können sich zu Gruppen zusammenschliessen.
+Sie organisieren sich selbst und regeln die Aufnahme und den
+Ausschluss von Mitgliedern.
+5 Der Vollzug des Grossverbrauchermodells obliegt dem Baudepartement. Dieses kann den Vollzug Dritten übertragen.
 
 VI.
 
@@ -525,32 +710,45 @@ mungen des Baugesetzes bestraft.
 § 32
 Unabhängig von einer Bestrafung kann die zuständige Bewilli- Durchsetzung
 gungsinstanz die nachträgliche Befolgung der Bestimmungen dieser Verordnung verlangen.
-§ 33
-Die Verordnung über den Energiehaushalt in Gebäuden und Anla- Aufhebung
-gen (Energiehaushaltverordnung) vom 17. November 1998 wird bisherigen
-Rechts
-aufgehoben.
-§ 34
-Bewilligungspflichtige Vorhaben, für welche das Gesuch vor InKraft-Treten des Gesetzes und der Verordnung eingereicht worden
-ist, werden nach bisherigem Recht beurteilt.
-§ 35
-1
-In-Kraft-Treten
-Diese Verordnung tritt am 1. April 2005 in Kraft.
-1)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-
-Fussnoten:
-1) Amtsblatt 2005, S. 261.
-2) Fassung gemäss RRB vom 16. Oktober 2007, in Kraft getreten am
-1. Januar 2008 (Amtsblatt 2007, S.1521).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011 13
 
-11
+700.401
+
+Energiehaushaltverordnung, EHV
+
+§ 33
+Aufhebung
+bisherigen
+Rechts
+
+Die Verordnung über den Energiehaushalt in Gebäuden und Anlagen (Energiehaushaltverordnung) vom 17. November 1998 wird
+aufgehoben.
+§ 34
+
+In-Kraft-Treten
+
+5)
+
+§ 35
+Diese Verordnung tritt am 1. April 2005 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+
+Fussnoten:
+1) Amtsblatt 2005, S. 261.
+3) Fassung gemäss RRB vom 14. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1837).
+4) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1837).
+5) Aufgehoben durch RRB vom 14. Dezember 2010, in Kraft getreten
+am 1. Januar 2011 (Amtsblatt 2010, S. 1837).
+
+14
+
+Schaffhauser Rechtsbuch 1997
 
 700.401
 
@@ -563,13 +761,14 @@ Wärmespeicher
 Anhang 1
 
 Anforderungen an Anlagen mit einer Absicherungstemperatur
-wärmeträgerseitig von 110°C:
+3)
+von über 110°C:
 Bei neuen Heizkesseln mit Gebläsebrennern und einer Absicherungstemperatur wärmeträgerseitig von über 110°C sind die Anforderungen der Luftreinhalteverordnung einzuhalten. Ist dies aus
 technischen oder betrieblichen Gründen nicht möglich oder wirtschaftlich nicht tragbar, dürfen die im Diagramm A 1.1 festgelegten
 Abgasverluste nicht überschritten werden.
 Abgasverluste in %
 
-Feuerungswärmeleistung d 70 KW
+Feuerungswärmeleistung  70 KW
 
 26
 
@@ -614,17 +813,15 @@ Prozesstemperatur in °C
 
 Diagramm A 1.1: Maximal zulässige Abgasverluste in % von Anlagen mit einer Absicherungstemperatur von über
 110°C
-
-12
-
 Schaffhauser Rechtsbuch 1997
+
+1/2011 15
 
 700.401
 
 Energiehaushaltverordnung, EHV
 
 Minimale Dämmstärken bei Wassererwärmern sowie Warmwasser- und Wärmespeichern:
-
 Speicherinhalt in
 Litern
 bis 400
@@ -632,28 +829,18 @@ bis 400
 > 2000
 
 Dämmstärke
-bei O > 0,03 W/mK bis O d 0,05 W/mK
+bei  > 0,03 W/mK bis   0,05 W/mK
 110 mm
 130 mm
 160 mm
 
 Dämmstärke
-bei O d 0,03 W/mK
+bei   0,03 W/mK
 90 mm
 100 mm
 120 mm
 
 Tabelle A 1.2
-
-Schaffhauser Rechtsbuch 1997
-
-1/2006
-
-13
-
-700.401
-
-Energiehaushaltverordnung, EHV
 
 Minimale Dämmstärken bei
 Verteilleitungen der Heizung sowie bei
@@ -671,21 +858,16 @@ Zoll
 
 3
 
-1
-
-/8" - /2"
-1
-/4" - 1 /4"
-1
-1 /2" - 2"
-1
-2 /2" - 3"
+/8" - 1/2"
+/4" - 11/4"
+11/2" - 2"
+21/2" - 3"
 4" - 6"
 7" - 8"
 3
 
-bei O ! 0,03 W/mK
-bis O d 0,05 W/mK
+bei   0,03 W/mK
+bis   0,05 W/mK
 40 mm
 50 mm
 60 mm
@@ -695,7 +877,7 @@ bis O d 0,05 W/mK
 
 Anhang 2
 
-bei O d 0,03 W/mK
+bei   0,03 W/mK
 30 mm
 40 mm
 50 mm
@@ -748,8 +930,7 @@ Für flexible Rohre sowie Doppelrohre [W/mK]
 5
 
 40
-1
-1 /2"
+11/2"
 
 50
 2"
@@ -758,8 +939,7 @@ Für starre Rohre [W/mK]
 0,14 0,17 0,18 0,21 0,22
 
 65
-1
-2 /2"
+21/2"
 
 80
 3"
@@ -772,248 +952,645 @@ Für starre Rohre [W/mK]
 
 Tabelle A 2.2
 
-14
+16
 
 Schaffhauser Rechtsbuch 1997
+
+700.401
+
+Energiehaushaltverordnung, EHV
+3)
+Minimale Dämmstärken bei
+Anhang 3
+Luftkanälen, Rohren und Geräten von Lüftungsund Klimaanlagen
+
+Temperaturdifferenz
+in K im Auslegungsfall
+
+5
+
+10
+
+15 oder mehr
+
+Dämmstärke in mm
+bei λ > 0,03 W/mK
+bis λ ≤ 0,05 W/mK
+
+30
+
+60
+
+100
+
+Tabelle A 3.1
+
+U-Wert-Grenzwerte bei Neubauten
+(SIA 380/1, Ausgabe 2009)
+
+Anhang 4a 4)
+
+Grenzwerte Uli in
+W/(m2K)
+mit Wärmebrückennachweis
+
+Grenzwerte Uli in
+W/(m2K)
+ohne Wärmebrückennachweis
+
+Aussenklima oder
+weniger als
+2 m im Erdreich
+
+unbeheizte
+Räume oder mehr
+als 2 m im
+Erdreich
+
+Aussenkli- unbeheizma oder
+te Räume
+weniger als oder mehr
+2 m im Erd- als 2 m im
+reich
+Erdreich
+
+0.20
+
+0.25
+0.28
+
+0.17
+
+0.25
+
+0.20
+
+0.25
+
+0.17
+
+0.25
+
+1.3
+
+1.6
+
+1.3
+
+1.6
+
+1.0
+
+1.3
+
+1.0
+
+1.3
+
+1.7
+
+2.0
+
+1.7
+
+2.0
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+Bauteil gegen Bauteil
+
+opake Bauteile
+Dach, Decke,
+Wand, Boden
+opake Bauteile mit
+Flächenheizungen
+Fenster, Fenstertüren
+und Türen
+Fenster mit vorgelagerten Heizkörpern
+Tore (Türen grösser
+als 6 m2)
+Storenkasten
+
+Tabelle A 4.1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011 17
+
+700.401
+
+Energiehaushaltverordnung, EHV
+
+Grenzwert
+W/(m·K)
+0.30
+
+Längenbezogener Wärmedurchgangskoeffizient 
+Typ 1: Auskragungen in Form von Platten
+oder Riegeln
+Typ 2: Unterbrechung der Wärmedämmschicht durch
+Wände, Böden oder Decken
+Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten
+Typ 5: Fensteranschlag
+Tabelle A 4.2
+
+0.20
+0.20
+0.10
+
+Grenzwert
+W/K
+0.30
+
+Punktbezogener Wärmedurchgangskoef-fizient 
+Punktuelle Durchdringungen der Wärmedämmung
+
+Tabelle A 4.3
+
+4)
+U-Wert-Grenzwerte bei Umbauten
+Anhang 4b
+und Umnutzungen (SIA 380/1, Ausgabe 2009)
+
+Grenzwerte Uli in W/(m2K)
+Bauteil gegen Bauteil
+
+opake Bauteile
+Dach, Decke,
+Wand, Boden
+opake Bauteile mit
+Flächenheizungen
+Fenster, Fenstertüren
+Fenster mit vorgelagerten Heizkörpern
+Türen
+Tore (Türen grösser
+als 6 m2)
+Storenkasten
+
+Zielwerte Uli in W/(m2K)
+
+Aussenkliunbeheizte Aussenkliunbeheizte
+ma oder
+Räume oder
+ma oder
+Räume oder
+weniger als mehr als 2 weniger als mehr als 2
+2 m im Erd- m im Erd- 2 m im Erdm im Erdreich
+reich
+reich
+reich
+0.25
+0.25
+
+0.28
+0.30
+
+0.15
+0.15
+
+0.20
+0.20
+
+0.25
+
+0.28
+
+0.15
+
+0.20
+
+1.3
+
+1.6
+
+0.90
+
+1.1
+
+1.0
+
+1.3
+
+0.80
+
+1.0
+
+1.3
+
+1.6
+
+1.1
+
+1.3
+
+1.7
+
+2.0
+
+1.2
+
+1.4
+
+0.50
+
+0.50
+
+0.30
+
+0.30
+
+Tabelle 4.4
+
+18
+
+Schaffhauser Rechtsbuch 1997
+
+700.401
+
+Energiehaushaltverordnung, EHV
+4)
+Grenzwerte für den Heizwärmebedarf
+Anhang 4c
+pro Jahr von Neubauten, Umbauten und
+Umnutzungen (SIA 380/1, Ausgabe 2009)
+
+Grenzwerte für den Heizwärmebedarf pro Jahr(bei 8,5°C Jahresmitteltemperatur)
+Gebäudekategorie
+
+Grenzwerte für
+Neubauten
+Qh,li0
+Qh,li
+MJ/m2
+MJ/m2
+55
+65
+
+I
+
+Wohnen MFH
+
+II
+
+Wohnen EFH
+
+65
+
+65
+
+III
+
+Verwaltung
+
+65
+
+85
+
+IV
+
+Schulen
+
+70
+
+70
+
+V
+
+Verkauf
+
+50
+
+65
+
+VI
+
+Restaurants
+
+95
+
+75
+
+VII
+
+95
+
+75
+
+VIII
+
+Versammlungslokale
+Spitäler
+
+80
+
+80
+
+IX
+
+Industrie
+
+60
+
+70
+
+X
+
+Lager
+
+60
+
+70
+
+XI
+
+Sportbauten
+
+75
+
+70
+
+XII
+
+Hallenbäder
+
+70
+
+90
+
+Grenzwerte für Umbauten
+und Umnutzungen
+Qh,li_Umbauten/Umnutzungen
+MJ/m2
+
+1,25 * Qh,li_Neubauten
+
+Tabelle 4.5
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011 19
 
 700.401
 
 Energiehaushaltverordnung, EHV
 
 Standardlösungen für den Nachweis
-des Wärmeschutzes bei Neubauten 2)
+des Wärmeschutzes bei Neubauten
 
-Anhang 3
+Anhang 5
 
-a) Verbesserte Wärmedämmung der Gebäudehülle
-y U-Werte der Einzelbauteile gegen unbeheizt und gegen
-Erdreich um 0,05 W/m2K besser als § 10 Abs. 1
-y U-Werte Fenster um 0,5 W/m2K besser als § 10 Abs. 1
-b) Verbesserte Wärmedämmung der Gebäudehülle und erneuerbare Energien für Warmwasser bei Wohnbauten:
-y U-Werte der Einzelbauteile gegen unbeheizt und gegen
-Erdreich um 0,05 W/m2K besser als § 10 Abs. 1
-y U-Werte Fenster um 0,3 W/m2K besser als § 10 Abs. 1
-y Wahlweise Sonnenkollektoranlage mit einer verglasten Absorberfläche von min. 2 % der Energiebezugsfläche oder
-Wassererwärmung mit Wärmepumpe
-c) Verbesserte Wärmedämmung der Gebäudehülle und mechanische Lüftung:
-y U-Werte der Einzelbauteile gegen unbeheizt und gegen
-Erdreich um 0,05 W/m2K besser als § 10 Abs. 1
-y U-Werte Fenster um 0,3 W/m2K besser als § 10 Abs. 1
-y Mechanische Lüftung mit Wärmerückgewinnung. Der hygienisch notwendige Aussenluftvolumenstrom ist zu gewährleisten.
-d) Wärmepumpe:
-y Elektro-Wärmepumpe für mindestens 50 % des zulässigen
-Wärmebedarfes für Heizung und Warmwasser
-e) Holzfeuerung:
-y Einzelholzfeuerung für 100 % des Heizwärmebedarfes oder
-Holzheizkessel mit dazugehöriger Infrastruktur für min. 20 %
-des zulässigen Wärmebedarfes für Heizung und Warmwasser
-f) Sonnenkollektoren für Wohnbauten:
-y Sonnenkollektoranlagen mit einer verglasten Absorberfläche
-von mindestens 7 % der Energiebezugsfläche für Warmwasser und Heizungsunterstützung
-g) Abwärmenutzung:
-y Direkte Nutzung von Abwärme aus Kälteanlagen, industriellen oder gewerblichen Prozessen für min. 30 % des zulässigen Wärmebedarfes für Heizung und Warmwasser
+4)
+
+Die Anforderung gemäss Art. 42a (Baugesetz) gilt als erbracht,
+wenn eine der folgenden Standardlösungen fachgerecht ausgeführt
+wird:
+1) Verbesserte Wärmedämmung:
+ U-Wert opake Bauteile gegen aussen  0,12 W/m2K und UWert Fenster  1,0 W/m2K
+2) Verbesserte Wärmedämmung, Komfortlüftung:
+ U-Wert opake Bauteile gegen aussen  0,15 W/m2K und UWert Fenster  1,0 W/m2K
+ Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung
+3) Verbesserte Wärmedämmung, Solaranlage:
+ U-Wert opake Bauteile gegen aussen  0,15 W/m2K und UWert Fenster  1,0 W/m2K
+ Sonnenkollektoren für Wassererwärmung mindestens 2 %
+der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche
+von verglasten, selektiv beschichteten Absorbern.
+4) Holzfeuerung, Solaranlage:
+ Holzfeuerung für Heizung
+ Sonnenkollektoren für Wassererwärmung mindestens 2 %
+der EBF. Als Mass der Sonnenkollektorfläche gilt die Fläche
+von verglasten, selektiv beschichteten Absorbern.
+5) Automatische Holzfeuerung:
+ Automatische Holzfeuerung für Heizung und Wassererwärmung ganzjährig (z.B. Pelletheizung)
+6) Wärmepumpe mit Erdsonde oder Wasser:
+ Elektrisch angetriebene Sole-Wasser-Wärmepumpe mit
+Erdwärmesonde oder Wasser-Wasser-Wärmepumpe mit
+Grund- oder Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung ganzjährig.
+7) Wärmepumpe mit Aussenluft:
+ Elektrisch angetriebene Aussenluft-Wasser-Wärmepumpe
+für Heizung und Wassererwärmung ganzjährig. Die LuftWasser-Wärmepumpe ist so auszulegen, dass der Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung ohne zusätzliche elektrische Nachwärmung erbracht werden kann. Maximale Vorlauftemperatur von 35°C
+für die Heizung.
+20
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+Energiehaushaltverordnung, EHV
 
-15
+700.401
+
+8) Komfortlüftung und Solaranlage:
+ Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung
+ Sonnenkollektoren für Heizung und Wassererwärmung mindestens 5 % der EBF; als Mass der Sonnenkollektorfläche
+gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
+9) Solaranlage:
+ Sonnenkollektoren für Heizung und Wassererwärmung mindestens 7 % der EBF; als Mass der Sonnenkollektorfläche
+gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
+10) Abwärme:
+ Nutzung von Abwärme, z.B. Fernwärme aus KVA, warme
+Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung und Wassererwärmung ganzjährig
+11) Wärmekraftkopplung:
+ Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad von mindestens 30 % und für mindestens 70 %
+des Wärmebedarfs für Heizung und Warmwasser.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011 21
 
 700.401
 
 Energiehaushaltverordnung, EHV
-h) Fernwärme mit KVA- respektive ARA- Abwärme:
-y Anschluss an ein Fernwärmenetz mit Nutzung von Abwärme aus Kehrichtverbrennungs-, respektive Abwasserreinigungsanlagen
 
 Anforderung
 
 SIA 380/1
-Standardlösung. 4-8
+Standardlsg.
+4-11
 
 Separater Nachweis
-Wärmebrücken ?
+Wärmebrücken
 
 kein
+Nachw.
+
 mit
+Nachw.
+
+kein
+Nachw.
+
+mit
+kein
 Nachw. Nachw.
+
+mit
+Nachw.
+
+Dach, Decke
+Wand, Boden
+gegen Aussen
+
+0.17
+
+0.20
+
+0.12
+
+0.12
+
+0.15
+
+0.15
+
+Fenster, Türen
+gegen Aussen
+
+1.30
+
+1.30
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+0.25
+
+0.25
+0.28
+
+0.25
+
+0.25
+0.28
+
+0.25
+
+0.25
+0.28
+
+Wand, Dach, Boden
+gegen unbeheizt/Erdreich mit Flächenheizung
+
+0.25
+
+0.25
+
+0.25
+
+0.25
+
+0.25
+
+0.25
+
+Fenster, Türen
+gegen unbeheizt
+
+1.60
+
+1.60
+
+1.60
+
+1.60
+
+1.60
+
+1.60
+
+Fenster mit Heizkörper
+gegen Aussen
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+Fenster mit Heizkörper
+gegen unbeheizt
+
+1.30
+
+1.30
+
+1.30
+
+1.30
+
+1.30
+
+1.30
+
+Tore (> 6 m2) geg. Aussen
+
+1.70
+
+1.70
+
+1.70
+
+1.70
+
+1.70
+
+1.70
+
+Tore (> 6 m ) geg. unbeh.
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+2.00
+
+Storenkasten
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+0.50
+
+Dach, Decke
+Wand, Boden
+gegen unbeheizt/Erdreich
 
 Standardlösung 1
 
 Standardlösung 2/3
 
-kein
-Nachw.
-
-mit
-Nachw.
-
-kein
-Nachw.
-
-mit
-Nachw.
-
-Wand, Dach, Boden
-gegen Aussen
-
-0,20
-
-0,25
-
-0,20
-
-0,20
-
-0,20
-
-0,20
-
-Fenster gegen Aussen
-(entspricht Glas)
-
-1,50
-(1,20)
-
-1,50
-(1,20)
-
-1,00
-(0,70)
-(N-0,5)
-
-1,00
-(0,70)
-(N-0,5)
-
-1,20
-(0,90)
-(N-0,3)
-
-1,20
-(0,90)
-(N-0,3)
-
-Wand, Dach, Boden
-gegen
-unbeheizt/Erdreich
-
-0,30
-
-0,35
-
-0,25
-(N-0,05)
-
-0,30
-0,25
-0,30
-(N-0,05) (N-0,05) (N-0,05)
-
-Wand, Dach, Boden
-gegen
-unbeheizt/Erdreich
-mit Flächenheizung
-
-0,25
-
-0,30
-
-0,20
-(N-0,05)
-
-0,25
-0,20
-0,25
-(N-0,05) (N-0,05) (N-0,05)
-
-Fenster gegen unbeheizt
-(entspricht Glas)
-
-1,70
-(1,40)
-
-1,70
-(1,40)
-
-1,20
-(0,90)
-(N-0,5)
-
-1,20
-(0,90)
-(N-0,5)
-
-1,40
-(1,10)
-(N-0,3)
-
-1,40
-(1,10)
-(N-0,3)
-
-Fenster mit Heizkörper
-(entspricht Glas)
-
-1,20
-(0,90)
-
-1,20
-(0,90)
-
-0,70
-(0,50)
-(N-0,5)
-
-0,70
-(0,50)
-(N-0,5)
-
-0,90
-(0,60)
-(N-0,3)
-
-0,90
-(0,60)
-(N-0,3)
-
-Tore (> 6 m2)
-
-1,55
-
-1,70
-
-1,55
-
-1,70
-
-1,55
-
-1,70
-
-Storenkasten
-
-0,50
-
-0,60
-
-0,50
-
-0,60
-
-0,50
-
-0,60
-
 2
 
-Tabelle: Anforderungen an die U-Werte [W/m K)] der einzelnen
-Bauteile
+Tabelle A 5.1: Anforderungen an die U-Werte [W/m2K)] der einzelnen Bauteile
 
-Vorbehalt:
-Werden elektrische Widerstandsraumheizungen eingesetzt, sind
-diese Standardlösungen nicht anwendbar.
-
-16
+22
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1022,33 +1599,40 @@ Schaffhauser Rechtsbuch 1997
 Energiehaushaltverordnung, EHV
 
 Zusammenstellung der geltenden
-Normen und Richtlinien 2)
+Normen und Richtlinien
 -
 
-Anhang 4
+-
+
+Anhang 6
+
+4)
 
 SIA-Norm 180 „Wärme- und Feuchteschutz im Hochbau“, Ausgabe 1999;
 SIA-Norm 380/1 „Thermische Energie im Hochbau“, Ausgabe
-2007;
+2009;
 SIA-Norm 380/4 „Elektrische Energie im Hochbau“, Ausgabe
-1995;
-SIA-Empfehlung V382/1 „Technische Anforderungen an lüftungstechnische Anlagen“, Ausgabe 1992;
-SIA-Empfehlung V382/3 „Bedarfsermittlung für lüftungstechnische Anlagen“, Ausgabe 1992;
-SIA-Norm 384/1 „Zentralheizungen“, Ausgabe 1991;
-SIA-Norm 384.201 „Heizungsanlagen in Gebäuden - verfahren
-zur Berechnung der Normheizlast“ (SN EN 12831);
+2006;
+SIA-Norm V382/1 „Lüftungs- und Klimaanlagen – Allgemeine
+Grundlagen und Anforderungen“, Ausgabe 2007; (sommerlicher
+Wärmeschutz)
+SIA-Empfehlung V382/3 „Bedarfsermittlung für Lüftungstechnische Anlagen“, Ausgabe 1992;
+SIA-Norm 384/1 „Heizungsanlagen in Gebäuden - Technische
+Anforderungen“, Ausgabe 2008;
+SIA-Norm 384.201 „Heizungsanlagen in Gebäuden - Verfahren
+zur Berechnung der Normheizlast“;
 SIA-Merkblatt 2024 „Standard-Nutzungsbedingungen für die
-Energie- und Gebäudetechnik“, Ausgabe 2006
+Energie- und Gebäudetechnik“, Ausgabe 2007
+SIA-Merkblatt 2028 „Klimadaten für Bauphysik, Energie- und
+Gebäudetechnik“, Ausgabe 2008
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-17
+1/2011 23
 
 700.401
 
-18
+24
 
 Energiehaushaltverordnung, EHV
 
