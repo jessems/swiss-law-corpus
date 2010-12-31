@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/724.11-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/724.11-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -211,9 +211,9 @@ Dem Staat und den Gemeinden steht für Forderungen aus dem Hochwasserschutz und 
 
 ###### § 23 Rechtsschutz
 
-Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Abs. 4 werden in erster Instanz durch die Baurekurskommission entschieden.
+Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Abs. 4 werden in erster Instanz durch das Baurekursgericht[^8] entschieden.
 
-###### § 24[^8] Rechtsmittellegitimation
+###### § 24[^9] Rechtsmittellegitimation
 
 <sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^7].
 
@@ -255,7 +255,7 @@ Trinkwasser ist haushälterisch zu verwenden. Es ist in der Regel nur über Mess
 
 <sup>3</sup> Es können anstelle von Erschliessungsbeiträgen auch nur Anschluss- und Benützungsgebühren oder Benützungsgebühren allein erhoben werden.
 
-<sup>4</sup> Im Übrigen finden die Bestimmungen des Einführungsgesetzes zum Gewässerschutzgesetz[^9] über die Beiträge und Gebühren Anwendung.
+<sup>4</sup> Im Übrigen finden die Bestimmungen des Einführungsgesetzes zum Gewässerschutzgesetz[^10] über die Beiträge und Gebühren Anwendung.
 
 ###### § 30 Aufgaben des Staates
 
@@ -451,7 +451,7 @@ Nutzungsrechte können zur Wahrung wichtiger öffentlicher Interessen eingeschr�
 
 <sup>1</sup> Ein Konzessionär kann bei Vorliegen wichtiger Bedürfnisse eines anderen Berechtigten in der Ausübung seines Rechts eingeschränkt werden, wenn dies gesamthaft im öffentlichen Interesse liegt.
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> ...[^11]
 
 ###### § 61 c. Arbeiten im öffentlichen Interesse
 
@@ -467,11 +467,11 @@ Das Recht der Fischerei in den Wasserkraft- und Speicheranlagen steht dem Staate
 
 ## 3. Rechtsschutz
 
-###### § 64[^8] Legitimation
+###### § 64[^9] Legitimation
 
 <sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^7].
 
-<sup>2</sup> Nicht legitimiert sind Personen, die keine Einsprache erhoben haben.[^11]
+<sup>2</sup> Nicht legitimiert sind Personen, die keine Einsprache erhoben haben.[^12]
 
 # V. Nutzung der Gewässer im einzelnen
 
@@ -567,7 +567,7 @@ Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Daz
 
 ###### § 79
 
-<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, bestraft.[^12]
+<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, bestraft.[^13]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu Fr. 5000.
 
@@ -581,10 +581,10 @@ Das Gesetz über die Gewässer (Wassergesetz) vom 15. Dezember 1901 wird aufgeho
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Planungs- und Baugesetz vom 7. September 1975: . . .[^13]
-- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^13]
-- c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .[^13]
-- d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^13]
+- a. Das Planungs- und Baugesetz vom 7. September 1975: . . .[^14]
+- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^14]
+- c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .[^14]
+- d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^14]
 
 ###### § 82 Übergangsbestimmungen – a. Verordnungen
 
@@ -602,7 +602,7 @@ Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen Anwendung, s
 
 ###### § 85 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^14].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 51, 719.
@@ -611,10 +611,11 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 [^5]: SR 711.
 [^6]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^7]: LS 175.2.
-[^8]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^9]: LS 711.1.
-[^10]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^11]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^12]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^13]: Text siehe OS 51, 719.
-[^14]: In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^8]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^9]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^10]: LS 711.1.
+[^11]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^12]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^13]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^14]: Text siehe OS 51, 719.
+[^15]: In Kraft seit 1. Januar 1993 (OS 52, 255).
