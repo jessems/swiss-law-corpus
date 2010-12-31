@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulla parte generale del diritto delle assicurazioni sociali
 (LPGA)
-del 6 ottobre 2000 (Stato 1° agosto 2008)
+del 6 ottobre 2000 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112 capoverso 1, 114 capoverso 1 e 117 capoverso 1
@@ -69,7 +69,7 @@ FF 1991 II 766
 4
 FF 1994 V 897
 5
-Non pubblicato nel Foglio federale; cfr. Boll. Uff. 1999 N 1241 e 1244.
+Non pubblicato nel FF; cfr. Boll. Uff. 1999 N 1241 e 1244.
 6
 FF 1999 3896
 
@@ -131,15 +131,15 @@ mente le conseguenze del danno alla salute. Inoltre, sussiste un’incapacità a
 2
 
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -201,11 +201,11 @@ Domicilio e dimora abituale
 15
 
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Frase introdotta dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
-dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 RS 210
 
 3
@@ -257,10 +257,10 @@ avrebbe potuto ottenere se non fosse diventato invalido.
 
 4
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 Introdotto dal n. 28 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -359,6 +359,9 @@ ai sensi del capoverso 3.
 
 Sezione 4: Disposizioni speciali
 Art. 22
+
+Garanzia delle prestazioni
+
 1 Il diritto alle prestazioni non può essere ceduto né costituito in pegno. Qualsiasi
 
 cessione o costituzione in pegno è nulla.
@@ -380,10 +383,10 @@ b.
 
 a un’assicurazione che fornisce prestazioni anticipate.
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -405,6 +408,9 @@ eludere le prescrizioni legali.
 
 Nella conferma occorre stabilire l’oggetto, l’ampiezza e le conseguenze della rinuncia e della revoca.
 Art. 24
+
+Estinzione del diritto
+
 1 Il diritto a prestazioni o contributi arretrati si estingue cinque anni dopo la fine del
 
 mese per cui era dovuta la prestazione e cinque anni dopo lo scadere dell’anno civile
@@ -510,11 +516,11 @@ fornire nel singolo caso tutte le informazioni, sempre che siano necessarie per 
 8
 
 Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -712,11 +718,11 @@ sufficienti, se la parte ne fa richiesta prima della scadenza.
 25
 
 Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 11
 
@@ -781,9 +787,9 @@ impedito in modo ingiustificato l’inchiesta oppure l’ha ostacolata.
 12
 
 Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -854,8 +860,8 @@ l’interessato.
 
 28
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 
 13
 
@@ -923,8 +929,8 @@ ricorso.
 14
 
 RU 2005 1935
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -962,10 +968,11 @@ Regole particolari di procedura
 modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 196833 sulla procedura amministrativa.
 1bis Il Consiglio federale può prevedere che le disposizioni della legge federale del
 20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.34
-2 La procedura dinanzi a un’autorità federale è retta dalla legge federale del 20 di-
+2 La
 
-cembre 1968 sulla procedura amministrativa, salvo se si tratta di prestazioni, crediti
-e disposizioni concernenti il diritto delle assicurazioni sociali.
+procedura dinanzi a un’autorità federale è retta dalla legge federale del
+20 dicembre 1968 sulla procedura amministrativa, salvo se si tratta di prestazioni,
+crediti e disposizioni concernenti il diritto delle assicurazioni sociali.
 
 Sezione 3: Contenzioso
 Art. 56
@@ -989,12 +996,12 @@ unica i ricorsi in materia di assicurazioni sociali.
 33
 34
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 RS 281.1
 RS 172.021
 Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 15
 
@@ -1133,10 +1140,10 @@ sono considerate insieme come un’unica assicurazione sociale.
 37
 38
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 RS 173.110
 
 17
@@ -1294,7 +1301,7 @@ della corrispondente rendita.
 
 RS 831.40
 Nuovo testo giusta il n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
-dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 
 19
 
@@ -1364,8 +1371,8 @@ responsabili.
 20
 
 RS 831.40
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC;
+RU 1974 1051).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -1504,7 +1511,7 @@ d’esecuzione o dei loro funzionari.
 22
 
 Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -1529,10 +1536,9 @@ Art. 79
 
 Disposizioni penali
 
-1 Sono applicabili le disposizioni generali del Codice penale46 nonché l’articolo 6
+1 Sono applicabili la parte generale del Codice penale46, nonché l’articolo 6 della
 
-della legge del 22 marzo 197447 sul diritto penale amministrativo e l’articolo 258
-della legge federale del 15 giugno 193448 sulla procedura penale federale.
+legge del 22 marzo 197447 sul diritto penale amministrativo.48
 2 L’azione penale spetta ai Cantoni.
 
 Art. 80
@@ -1567,7 +1573,8 @@ RS 170.32
 RS 311.0
 RS 311.0
 RS 313.0
-RS 312.0
+Nuovo testo giusta il n. II 28 dell'all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 23
 
@@ -1583,7 +1590,7 @@ Disposizioni transitorie
 correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta le
 rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo
 l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
-2 ...49
+2 …49
 
 Art. 83
 
@@ -1613,1117 +1620,29 @@ art. 83 cpv. 2: 1° marzo 2001
 24
 
 Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-DCF dell’11 set. 2002 (RU 2002 3393)
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+DCF dell’11 set. 2002
+
+830.1
 
 Parte generale del diritto delle assicurazioni sociali
 
-830.1
 Allegato51
 
 Modifica del diritto vigente
-Gli atti legislativi seguenti sono modificati come segue:
-
-1. Legge del 23 marzo 196252 sui rapporti fra i Consigli (LRC)
-Ingresso
-...
-Art. 43 cpv. 3 lett. g
-...
-
-2. Legge federale del 20 dicembre 196853 sulla procedura
-amministrativa (PA)
-Ingresso
-...
-Art. 1 cpv. 3 secondo periodo
-...
-Art. 3 lett. dbis
-...
+…52
 
 51
 52
 
-53
-
 Aggiornato giusta il n. I delle O dell’Ass. fed. del 21 giu. 2002 e della LF del
 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453 3472 3475; FF 2002 715).
-[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
-1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
-1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2003 2119.
-RU 2003 3543 all. n. I 3].
-RS 172.021. Le modifiche qui appresso sono state inserite nella LF menzionata.
+Le modifiche possono essere consultate alla RU 2002 3371.
 
 25
 
 830.1
 
-Assicurazione sociale
-
-3. Legge del 18 marzo 198354 sulla responsabilità civile in materia
-nucleare (LRCN)
-Ingresso
-Art. 9 cpv. 1
-...
-
-4. Legge federale del 19 dicembre 195855 sulla circolazione stradale
-(LCStr)
-Ingresso
-...
-Art. 80
-...
-
-5. Legge federale del 21 dicembre 194856 sulla navigazione aerea (LNA)
-Ingresso
-...
-Art. 77 cpv. 1
-...
-
-6. Legge del 6 ottobre 199557 sul servizio civile (LSC)
-Ingresso
-...
-Art. 53 cpv. 2 lett. b
-Abrogata
-
-54
-55
-56
-57
-
 26
-
-RS 732.44. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 741.01. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 748.0. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 824.0. La modifica qui appresso é stata inserita nella L menzionata.
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-7. Legge federale del 20 dicembre 194658 sull’assicurazione per la
-vecchiaia e per i superstiti (LAVS)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-Originario art. 1
-Art. 14 cpv. 3 e 4 lett. c–e
-3 ...
-4
-
-c.
-
-...
-
-d.
-
-...
-
-e.
-
-abrogata
-
-Art. 16 cpv. 1 secondo periodo e 3 secondo periodo
-...
-Art. 18 cpv. 1 secondo periodo e 2 primo periodo
-1 abrogato
-2 ...
-
-Art. 20 rubrica e cpv. 1
-...
-
-58
-
-RS 831.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-27
-
-830.1
-Art. 22bis cpv. 2 e 3
-...
-Art. 22ter cpv. 2 secondo e terzo periodo
-...
-Art. 41 cpv. 1
-...
-Art. 42 cpv. 1 primo periodo
-...
-Art. 43 cpv. 3
-...
-Art. 43bis cpv. 1 primo periodo e 5 primo periodo
-...
-Art. 43ter cpv. 1
-...
-Art. 44
-...
-Art. 45
-Abrogato
-Art. 46
-...
-Art. 47–48sexies
-Abrogati
-Art. 49
-...
-
-28
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 49b
-Abrogato
-Art. 50
-Abrogato
-Art. 50a cpv. 1–3, 4 frase introduttiva
-1 ...
-2 abrogato
-3 ...
-4 ...
-
-Art. 52
-...
-Art. 55 cpv. 1
-...
-Art. 57 cpv. 2 lett. h
-...
-Art. 62 cpv. 2 secondo periodo
-...
-Art. 63 cpv. 5
-...
-Art. 64 cpv. 3bis e 6
-...
-Art. 66 cpv. 1
-Abrogato
-Art. 70
-...
-
-29
-
-830.1
-Art. 71a
-...
-Art. 72 cpv. 1
-...
-Art. 84
-...
-Art. 85
-Abrogato
-Art. 85bis cpv. 1 e 2
-1 ...
-2 abrogato
-
-Art. 86
-...
-Art. 90
-...
-Art. 93, 94, 95a e 96
-Abrogati
-Art. 97
-...
-Art. 101ter
-...
-Art. 107 cpv. 1
-...
-Art. 110
-...
-
-30
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
-lett. e
-...
-
-8. Legge federale del 19 giugno 195959 sull’assicurazione per l’invalidità
-(LAI)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-...
-Art. 3 cpv. 2
-...
-Art. 4 cpv. 1
-...
-Art. 5
-...
-Art. 6 cpv. 2
-...
-
-59
-
-RS 831.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-31
-
-830.1
-Art. 7
-...
-Art. 8 cpv. 4
-...
-Art. 9 cpv. 3
-...
-Art. 10 rubrica e cpv. 2
-...
-2 abrogato
-
-Art. 13 cpv. 1
-...
-Art. 20 cpv. 1 primo periodo
-...
-Art. 22 cpv. 1 primo periodo
-...
-Art. 28 cpv. 1 secondo periodo, 1ter primo periodo, 2 e 3
-1 ... Concerne soltanto il testo francese
-1ter ...
-2 abrogato
-3 ...
-
-Art. 29 cpv. 1
-...
-Art. 30
-...
-Art. 31
-Abrogato
-
-32
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 34 cpv. 1 primo periodo e lettera b, 4 e 5
-...
-Art. 35 cpv. 4
-...
-Art. 38bis cpv. 1
-...
-Art. 40 cpv. 2
-...
-Art. 41
-Abrogato
-Art. 42 cpv. 1 e 2
-1 ...
-2 abrogato
-
-Art. 44
-...
-Art. 45bis e 46
-Abrogati
-Art. 47
-...
-Art. 48
-...
-Art. 49
-Abrogato
-Art. 50
-...
-
-33
-
-830.1
-Art. 51 cpv. 1
-...
-Art. 52
-...
-Art. 53
-...
-Art. 55 cpv. 2
-...
-Art. 58
-...
-Art. 59a
-...
-Art. 60 cpv. 3
-...
-Art. 64 cpv. 1
-...
-Art. 66
-...
-Art. 66a
-...
-Art. 69
-...
-Art. 75bis
-...
-
-34
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 79 cpv. 1
-...
-Art. 81
-Abrogato
-Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
-lett. e
-...
-
-9. Legge federale del 19 marzo 1965 sulle prestazioni complementari
-all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-...
-Art. 2 cpv. 1, 2 frase introduttiva e 4
-...
-Art. 3 cpv. 2
-...
-Art. 3a cpv. 7 lett. f
-...
-35
-
-830.1
-Art. 3d cpv. 5
-...
-Art. 6 cpv. 2 e 3
-...
-Art. 6a
-...
-Art. 7, 8 e 9a
-Abrogati
-Art. 9b
-...
-Art. 12
-...
-Art. 12a
-Abrogato
-Art. 13
-...
-Art. 14 cpv. 1
-...
-Art. 15a
-...
-
-36
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-10. Legge federale del 25 giugno 198260 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità (LPP)
-Ingresso
-...
-Art. 34 cpv. 2
-Abrogato
-Art. 34a
-...
-
-11. Legge federale del 18 marzo 199461 sull’assicurazione malattie
-(LAMal)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-...
-Art. 2
-Abrogato
-Art. 3 cpv. 3 e lett. a
-...
-60
-61
-
-RS 831.40. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 832.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-37
-
-830.1
-Art. 16 e 17
-Abrogati
-Art. 18 cpv. 7 secondo periodo
-...
-Art. 21
-...
-Art. 27
-...
-Art. 41 cpv. 3 secondo periodo
-...
-Art. 42 cpv. 1 terzo periodo e 6
-...
-Art. 52 cpv. 2
-...
-Art. 57 cpv. 6 ultimo periodo
-...
-Art. 63 cpv. 1
-...
-Art. 68 cpv. 3
-...
-Art. 72 cpv. 2 primo periodo, 3, 5 primo periodo e 6
-...
-Art. 73 cpv. 1
-...
-
-38
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Titolo prima dell’art. 78
-...
-Art. 78
-...
-Art. 78a
-...
-Titolo prima dell’art. 79
-Abrogato
-Art. 79
-...
-Titolo prima dell’art. 80
-...
-Art. 80 rubrica e cpv. 1 e 2
-...
-1 ...
-2 abrogato
-
-Art. 81
-Abrogato
-Art. 82
-Art. 83
-Abrogato
-Art. 84a cpv. 1 - 4 e 5 frase introduttiva
-1 ...
-2 abrogato
-3–5 ...
-
-39
-
-830.1
-Titolo prima dell’art. 85
-Abrogato
-Art. 85
-...
-Art. 86
-...
-Art. 87
-...
-Art. 88
-Abrogato
-Art. 90a
-...
-Art. 91
-...
-Art. 93 lett. b
-...
-Art. 93a cpv. 2
-...
-Art. 95
-Abrogato
-
-40
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-12. Legge federale del 20 marzo 198162 sull’assicurazione contro gli
-infortuni (LAINF)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-Originario art. 1
-Art. 7 cpv. 1 frase introduttiva
-...
-Art. 8 cpv. 1
-...
-Art. 9 cpv. 1 primo periodo e 3 secondo periodo
-...
-Art. 15 cpv. 3 primo periodo
-...
-Art. 16 cpv. 1
-...
-Art. 17 cpv. 1 primo periodo e 2
-1 ...
-2 abrogato
-
-62
-
-RS 832.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-41
-
-830.1
-Art. 18
-...
-Art. 19 cpv. 1 terzo periodo e cpv. 2 secondo periodo
-Abrogati
-Art. 20 cpv. 2 primo periodo
-...
-Art. 21 cpv. 2 secondo periodo
-Abrogato
-Art. 22
-...
-Art. 26 cpv. 1 e 2
-1 ...
-2 abrogato
-
-Art. 27 terzo periodo
-...
-Art. 29 cpv. 5 e 6 terzo periodo
-5 ...
-6 ... Abrogato
-
-Art. 30 cpv. 3 quarto periodo
-Abrogato
-Art. 31 cpv. 4 primo periodo
-...
-Titolo prima dell’art. 36
-...
-Art. 36 rubrica
-...
-42
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Titolo prima dell’art. 37
-Abrogato
-Art. 37 cpv. 2 e 3
-...
-Art. 38
-Abrogato
-Titolo prima dell’art. 39
-Abrogato
-Art. 39
-...
-Titolo prima dell’art. 40
-Abrogato
-Art. 40
-Abrogato
-Titolo prima dell’art. 41
-Abrogato
-Art. 41
-Abrogato
-Art. 42
-...
-Art. 43 e 44
-Abrogati
-Titolo prima dell’art. 45
-...
-
-43
-
-830.1
-Art. 45 cpv. 2
-...
-Art. 47
-...
-Art. 48 cpv. 2
-Abrogato
-Art. 49
-...
-Art. 50
-...
-Titolo prima dell’art. 51
-Abrogato
-Art. 51 e 52
-Abrogati
-Art. 61 cpv. 3 primo periodo
-...
-Art. 67
-Abrogato
-Art. 71
-...
-Art. 74 e 78
-Abrogati
-Art. 79 cpv. 1
-...
-
-44
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 85 cpv. 5
-...
-Art. 94
-Abrogato
-Titolo prima dell’art. 96
-...
-Art. 96
-Originario Art. 97a
-Art. 97
-...
-Art. 97a
-Abrogato
-Art. 98
-...
-Titolo prima dell’art. 99
-...
-Art. 99
-...
-Art. 100
-...
-Art. 101
-Abrogato
-Art. 102
-Abrogato
-
-45
-
-830.1
-Art. 102a
-Abrogato
-Titolo prima dell’art. 103
-...
-Art. 103
-...
-Art. 104
-...
-Titolo prima dell’art. 105
-...
-Art. 105
-...
-Art. 105a
-...
-Art. 106
-...
-Art. 107 e 108
-Abrogati
-Art. 109 cpv. 1 lett. c e cpv. 2
-...
-Art. 110
-...
-Art. 114 e 115
-Abrogati
-
-46
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-13. Legge federale del 19 giugno 199263 sull’assicurazione militare
-(LAM)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-Originario Art. 1
-Art. 2 cpv. 1 primo periodo e cpv. 2
-...
-Art. 3 cpv. 1 e 2
-...
-Art. 9 cpv. 2
-...
-Art. 10 cpv. 2
-...
-Art. 11 rubrica, cpv. 1 e 3
-...
-1 Abrogato
-3 ...
-
-63
-
-RS 833.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-47
-
-830.1
-Art. 12 cpv. 1–3
-1 Abrogato
-2 ...
-3 Abrogato
-
-Art. 13
-...
-Art. 14 e 15
-Abrogati
-Art. 18 cpv. 1, 2 e 5
-1 Abrogato
-2 ...
-5 Abrogato
-
-Art. 20 cpv. 1
-...
-Art. 28 cpv. 3 primo periodo e 4
-...
-Art. 29 cpv. 2 primo periodo
-...
-Art. 31
-...
-Art. 33 cpv. 1 primo periodo e 3
-1 ...
-3 Abrogato
-
-Art. 40 cpv. 1, 3 e 4
-1 e 3 ...
-4 Abrogato
-
-48
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 41 cpv. 4 secondo periodo
-...
-Art. 44 e 45
-Abrogati
-Art. 47 cpv. 2
-...
-Art. 65 rubrica e cpv. 1 e 2
-...
-1 ...
-2 Abrogato
-
-Art. 66 frase introduttiva
-...
-Art. 67
-...
-Art. 68 e 69
-Abrogati
-Art. 70 secondo periodo
-...
-Art. 71
-...
-Art. 72–74
-Abrogati
-Art. 75
-...
-Art. 76
-...
-49
-
-830.1
-Art. 77
-...
-Art. 79
-...
-Titolo prima dell’art. 81
-...
-Art. 82a
-...
-Titolo prima dell’art. 83
-...
-Art. 83 cpv. 3 e 4
-3 Abrogato
-4 ...
-
-Titolo prima dell’art. 85
-...
-Art. 85–87
-Abrogati
-Art. 88
-...
-Art. 89–92
-Abrogati
-Art. 93
-...
-Art. 94b
-Abrogato
-
-50
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 95
-Abrogato
-Art. 95a cpv. 1–5 e 6 frase introduttiva
-1 ...
-2 abrogato
-3 - 6 ...
-
-Art. 96–103
-Abrogati
-Titolo prima dell’art. 104
-...
-Art. 104
-...
-Art. 105
-...
-Art. 106
-Abrogato
-Titolo prima dell’art. 107
-Abrogato
-Art. 107
-...
-Art. 112 cpv. 1
-...
-
-51
-
-830.1
-
-Assicurazione sociale
-
-14. Legge federale del 25 settembre 195264 sulle indennità di perdita
-di guadagno in caso di servizio militare, servizio civile o servizio
-di protezione civile (LIPG)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-...
-Art. 2
-...
-Art. 3
-...
-Art. 17 cpv. 2 secondo periodo
-...
-Art. 18 cpv. 2
-...
-
-64
-
-52
-
-RS 834.1. Ora: LF del 25 set. 1952 sulle indennità di perdita di guadagno per chi presta
-servizio e in caso di maternità. Le modifiche qui appresso sono state inserite nella
-LF menzionata.
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 19 cpv. 1 e 2 lett. b e c
-1 Abrogato
-2
-
-b.
-
-...
-
-c.
-
-abrogata
-
-Art. 20
-Abrogato
-Art. 21 cpv. 2 e 3
-...
-Art. 23 rubrica e cpv. 1
-...
-Art. 24
-...
-Art. 27 cpv. 3 secondo periodo
-...
-Art. 29
-...
-Art. 29a
-...
-
-15. Legge federale del 20 giugno 195265 sugli assegni familiari
-nell’agricoltura (LAF)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-
-65
-
-RS 836.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-53
-
-830.1
-
-Assicurazione sociale
-
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-...
-Art. 11 e 12
-Abrogati
-Art. 14 cpv. 2 e 3
-...
-Art. 17
-Abrogato
-Art. 18 cpv. 3
-...
-Art. 22
-...
-Art. 25
-...
-
-16. Legge del 25 giugno 198266 sull’assicurazione contro la
-disoccupazione (LADI)
-Ingresso
-...
-Titolo prima dell’art. 1
-...
-
-66
-
-54
-
-RS 837.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 1
-...
-Titolo prima dell’art. 1a
-...
-Art. 1a
-Originario Art. 1
-Art. 2 cpv. 1 e cpv. 2 lett. b
-...
-Art. 6
-Art. 12
-...
-Art. 13 cpv. 2 lett. c, d
-...
-Art. 14 cpv. 1 e 2 primo periodo
-...
-Art. 20 cpv. 4
-Abrogato
-Art. 22 cpv. 2 lett. c
-...
-Art. 23 cpv. 1 secondo periodo
-...
-Art. 28 cpv. 1 primo periodo
-...
-Art. 55 cpv. 2
-...
-
-55
-
-830.1
-Art. 82 rubrica e cpv. 6
-...
-Art. 82a
-...
-Art. 83 cpv. 1 lettere f e r
-...
-Art. 85 cpv. 1 lett. e
-...
-Art. 85a
-Abrogato
-Art. 85d
-...
-Art. 85e
-...
-Art. 88 cpv. 1 lett. d nonché cpv. 3–5
-...
-Art. 89a
-...
-Art. 92 cpv. 7 terzo periodo
-...
-Art. 94
-...
-Art. 95
-...
-
-56
-
-Assicurazione sociale
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
-Art. 96
-Abrogato
-Art. 96a
-Abrogato
-Art. 96d
-Abrogato
-Art. 97
-Abrogato
-Art. 97a cpv. 1–3 e 4 frase introduttiva
-1 ...
-2 Abrogato
-3 e 4 ...
-
-Art. 98 e 99
-Abrogati
-Titolo prima dell’art. 100
-...
-Art. 100
-...
-Art. 101
-...
-Art. 102
-...
-Art. 103, 104 e 108
-Abrogati
-Art. 110
-...
-57
-
-830.1
-Art. 111 cpv. 2
-...
-
-58
 
 Assicurazione sociale
