@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/124209/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -161,12 +161,18 @@ entscheidet das Obergericht. Im Falle des Ausstandes so vieler Mitglieder des Ve
 unter Einschluss der Ersatzleute die Spruchbehörde nicht mehr ordnungsgemäss besetzt werden kann,
 entscheidet ein vom Grossen Rat gewähltes ausserordentliches Gericht von fünf Mitgliedern, welche die
 Wählbarkeitsvoraussetzungen erfüllen müssen. [Eingefügt am 14. 3. 1995]
+5 Über Ablehnung oder Ausstand kann ohne Anhörung der Gegenpartei entschieden werden. Im Übrigen
+
+gelten für das Gesuch und die Folgen der Verletzung der Ausstandsvorschriften die Vorschriften der
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO [SR 272]) sinngemäss. [Eingefügt am
+11. 6. 2009]
+
 2.5 Rechtshilfe
 Art. 10
 1 Verwaltungs- und Verwaltungsjustizbehörden sind gegenseitig zur Rechtshilfe verpflichtet.
 2 Zur Behandlung ausserkantonaler oder ausländischer Rechtshilfegesuche sind die Vorschriften der
 
-Zivilprozessordnung [BSG 271.1]sinngemäss anwendbar.
+Schweizerischen Zivilprozessordnung [Fassung vom 11. 6. 2009] sinngemäss anwendbar.
 3 Vorbehalten bleiben die Vorschriften über die Auskunfts- und Anzeigepflicht sowie über die Aussage vor
 
 Gericht, den Datenschutz und das Steuergeheimnis.
@@ -204,21 +210,21 @@ Art. 13
 Streitgenossenschaft und Rechtsnachfolge
 1 Die Befugnis oder die Pflicht mehrerer Personen, in einem Verfahren Rechte gemeinsam geltend zu
 
-machen oder zu verteidigen, richtet sich sinngemäss nach den Vorschriften der Zivilprozessordnung [BSG
-271.1].
+machen oder zu verteidigen, richtet sich sinngemäss nach den Vorschriften der Schweizerischen
+Zivilprozessordnung [Fassung vom 11. 6. 2009] .
 2 Gleiches gilt für die Rechtsnachfolge im Verfahren.
 
 Art. 14
+
 Beiladung und Intervention
 1 Die instruierende Behörde lädt Dritte von Amtes wegen oder auf Antrag zum Verfahren bei, wenn deren
 
 schutzwürdige Interessen durch die Verfügung oder den Entscheid betroffen werden; dadurch wird die
-
 Verfügung oder der Entscheid auch für die Beigeladenen verbindlich.
 2 Beigeladene haben im Verfahren Parteistellung.
 3 Die Intervention Dritter ist nur im Klageverfahren zulässig; sie richtet sich nach den Vorschriften der
 
-Zivilprozessordnung [BSG 271.1].
+Schweizerischen Zivilprozessordnung [Fassung vom 11. 6. 2009] .
 Art. 15
 Vertretung
 1 Die Parteien können sich verbeiständen und, soweit nicht persönliches Handeln oder Erscheinen nötig
@@ -272,10 +278,10 @@ Pflichten und Befugnisse der Behörden
 2 Sie bestimmen Art und Umfang der Ermittlungen, ohne an die Beweisanträge der Parteien gebunden zu
 
 sein.
+
 3 Sie sind zur vorsorglichen Beweisführung befugt.
 
 Art. 19
-
 Beweismittel
 1 Die Behörden können insbesondere folgende Beweismittel heranziehen:
 
@@ -313,8 +319,8 @@ technische Mittel mit Urkundencharakter.
 
 2 Die Ermittlung des Sachverhalts und die Beschaffung der Beweismittel erfolgen grundsätzlich nach den
 
-Vorschriften der Zivilprozessordnung [BSG 271.1]; vorbehalten bleiben abweichende Bestimmungen des
-Steuerrechts.
+Vorschriften der Schweizerischen Zivilprozessordnung [Fassung vom 11. 6. 2009] ; vorbehalten bleiben
+abweichende Bestimmungen des Steuerrechts.
 3 Ausser der zuständigen Behörde selber ist zur förmlichen Einvernahme (Art. 19 Abs. 1 Buchst. d und e)
 
 nur befugt, wer über eine abgeschlossene juristische Ausbildung verfügt.
@@ -364,10 +370,10 @@ e
 bei Vollstreckungsverfügungen.
 
 Art. 22
+
 Mitwirkungsrechte
 Die Parteien sind berechtigt, an Instruktionsverhandlungen und amtlichen Augenscheinen teilzunehmen,
 Personenbefragungen beizuwohnen und um Beantwortung von Ergänzungsfragen zu ersuchen.
-
 Art. 23
 Akteneinsicht
 1 Die Parteien haben Anspruch auf Einsicht in die Verfahrensakten, soweit nicht überwiegende öffentliche
@@ -393,8 +399,8 @@ verfügt noch entschieden noch mit prozessleitender Verfügung das Beweisverfahr
 worden ist.
 Art. 26
 Änderung von Rechtsbegehren oder Klagegrund
-Für die Änderung des Rechtsbegehrens oder des Klagegrunds sind die Vorschriften der
-Zivilprozessordnung [BSG 271.1]über die Klageänderung sinngemäss anwendbar.
+Für die Änderung des Rechtsbegehrens oder des Klagegrunds sind die Vorschriften der Schweizerischen
+Zivilprozessordnung [Fassung vom 11. 6. 2009] über die Klageänderung sinngemäss anwendbar.
 6. Vorsorgliche Massnahmen
 Art. 27
 Voraussetzungen
@@ -426,11 +432,11 @@ Verhältnis zur Hauptsache
 1 Zusammen mit der Anordnung der vorsorglichen Massnahme ist Frist zur Einreichung der Klage oder
 
 des Gesuchs [Fassung vom 10. 4. 2008] in der Hauptsache anzusetzen, wenn diese noch nicht hängig ist.
+
 2 Mit dem rechtskräftigen Abschluss des Verfahrens in der Hauptsache fällt die vorsorgliche Massnahme
 
 dahin.
 Art. 29 [Fassung vom 10. 4. 2008]
-
 Rechtsschutz
 Die Anordnung einer vorsorglichen Massnahme im Sinne dieses Gesetzes unterliegt dem gleichen
 Rechtsmittel wie die Hauptsache. [Fassung vom 10. 4. 2008; durch die Redaktionskommission am 8. August
@@ -488,6 +494,7 @@ wenn sie nicht innert der Frist wieder eingereicht wird.
 
 Art. 34
 Sprache der Instruktion
+
 1 Gemeindebehörden und Regierungsstatthalterin oder Regierungsstatthalter instruieren in der für ihren
 
 Verwaltungskreis [Fassung vom 28. 3. 2006] geltenden Amtssprache.
@@ -496,7 +503,6 @@ Verwaltungskreis [Fassung vom 28. 3. 2006] geltenden Amtssprache.
 [Fassung vom 28. 3. 2006] . Ansonsten richtet sich die Sprache der Instruktion nach der in der Eingabe
 
 gewählten Amtssprache.
-
 3 Im Einverständnis mit den Parteien können die für den ganzen Kanton zuständigen
 
 verwaltungsunabhängigen Justizbehörden in der andern Landessprache instruieren.
@@ -558,11 +564,11 @@ Abschreibung
 einem Entscheid in der Sache weg, insbesondere zufolge Rückzugs der Begehren, Rücknahme der
 angefochtenen Verfügung oder Einigung unter den Parteien, so schreibt die instruierende Behörde das
 Verfahren als erledigt vom Geschäftsverzeichnis ab.
+
 2 Gegen die Abschreibungsverfügung steht das gleiche Rechtsmittel wie gegen den Sachentscheid offen.
 
 Art. 40
 Aufhebung von Amtes wegen
-
 1 Die Verwaltungsjustizbehörden sind befugt, ein bei ihnen hängiges Verwaltungs- und
 
 Verwaltungsjustizverfahren von Amtes wegen aufzuheben, wenn wesentliche Verfahrensgrundsätze derart
@@ -610,20 +616,21 @@ Hindernisses darum ersucht und die versäumte Rechtshandlung nachholt. [Fassung 
 11. Zustellung und Eröffnung
 Art. 44
 1 Verfügungen und Entscheide werden grundsätzlich durch die Post zugestellt.
-2 Ausser bei Massenverfügungen und vorbehältlich anderslautender Gesetzgebung werden Verfügungen
+2 Ausser bei Massenverfügungen und vorbehältlich anders lautender Gesetzgebung werden Verfügungen
 
-und Entscheide entweder mit eingeschriebener Post oder mit gerichtlicher Urkunde zugestellt. Kopien zur
-Kenntnisnahme können mit gewöhnlicher Post zugestellt werden.
+und Entscheide entweder mit eingeschriebener Post oder mit gerichtlicher Urkunde eröffnet. Die
+Zustellung kann auch mit gewöhnlicher Post erfolgen, soweit kein Zustellungsnachweis erforderlich ist.
+[Fassung vom 11. 6. 2009]
 3 Eine Mitteilung, die nur gegen Unterschrift der Adressatin oder des Adressaten oder einer anderen
 
 berechtigten Person überbracht wird, gilt spätestens am siebenten Tag nach dem ersten erfolglosen
 Zustellungsversuch als erfolgt. [Fassung vom 10. 4. 2008]
-4 Im übrigen gelten für die Zustellung die Vorschriften der Zivilprozessordnung [BSG 271.1] sinngemäss.
+4 Im Übrigen gelten für die Zustellung und die Vorladung die Vorschriften der Schweizerischen
 
-[Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5]
-5 Die Behörde kann Verfügungen und Entscheide ohne Begründung im Amtsblatt eröffnen [Absätze 4 bis
+Zivilprozessordnung sinngemäss. [Fassung vom 11. 6. 2009]
+5 Die Behörde kann Verfügungen und Entscheide ohne Begründung im Amtsblatt eröffnen [Absätze 5 und
 
-6 entsprechen den bisherigen Absätzen 3 bis 5]
+6 entsprechen den bisherigen Absätzen 4 und 5]
 
 a
 
@@ -635,9 +642,9 @@ b
 an eine Vielzahl von Beteiligten, die sich ohne unverhältnismässigen Aufwand nicht vollzählig
 bestimmen lassen.
 
-6 Aus mangelhafter Eröffnung darf niemandem ein Rechtsnachteil erwachsen. [Absätze 4 bis 6
+6 Aus mangelhafter Eröffnung darf niemandem ein Rechtsnachteil erwachsen. [Absätze 5 und 6
 
-entsprechen den bisherigen Absätzen 3 bis 5]
+entsprechen den bisherigen Absätzen 4 und 5]
 
 12. Verfahrensdisziplin
 Art. 45
@@ -926,6 +933,7 @@ Der Regierungsrat beurteilt Beschwerden gegen Verfügungen oder Beschwerdeentsch
 Direktionen und der Regierungsstatthalterinnen und Regierungsstatthalter, und, wenn es die
 Gesetzgebung vorsieht, gegen Verfügungen von Verwaltungseinheiten der Direktionen oder von
 Gemeinden, sofern nicht [Einleitungssatz Fassung vom 10. 4. 2008]
+
 a
 
 ein Rechtsmittel unmittelbar an eine verwaltungsunabhängige kantonale Justizbehörde
@@ -1009,11 +1017,11 @@ Unangemessenheit, ausser
 2. die Gesetzgebung sehe etwas anderes vor.
 
 Art. 67 [Fassung vom 10. 4. 2008]
+
 Form und Frist
 1. Im Allgemeinen
 Die Beschwerde ist innert 30 Tagen seit der Eröffnung oder Veröffentlichung des angefochtenen Akts und
 unter Beachtung der Formvorschriften von Artikel 32 zu erheben.
-
 Art. 67a [Eingefügt am 10. 4. 2008]
 2. Kommunale Wahl- und Abstimmungssachen
 1 In Wahlsachen ist die Beschwerde innert zehn Tagen nach der Wahl zu erheben. [Fassung vom 24. 3.
@@ -1158,6 +1166,7 @@ kommunale Beschlüsse im Sinne von Artikel 60 Absatz 1 Buchstabe b Ziffer 3.
 [Entspricht dem bisherigen Absatz 2]
 
 Art. 75
+
 2. Unzulässigkeit der Verwaltungsgerichtsbeschwerde
 2.1 nach dem verfahrensrechtlichen Inhalt
 Ist die Verwaltungsgerichtsbeschwerde in der Hauptsache unzulässig, so ist sie es auch gegen
@@ -1203,7 +1212,7 @@ der Rekurskommission für fürsorgerische Freiheitsentziehungen,
 
 e
 
-des Haftgerichts nach der Ausländergesetzgebung.
+... [Aufgehoben am 11. 6. 2009]
 
 2 Gegen Verfügungen und Entscheide anderer Behörden ist die Verwaltungsgerichtsbeschwerde
 
@@ -1337,9 +1346,9 @@ Entscheiden betreffend Vorbereitungshandlungen in kommunalen Abstimmungssachen.
 
 Art. 82
 Aufschiebende Wirkung
+
 Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung; Artikel 68 ist sinngemäss anwendbar.
 Art. 83
-
 Instruktion
 Die Instruktion des Beschwerdeverfahrens richtet sich sinngemäss nach Artikel 69 und 71.
 Art. 84
@@ -1407,7 +1416,6 @@ e
 Art. 88
 Regierungsstatthalterinnen und Regierungsstatthalter
 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage hin
-
 a
 
 ... [Aufgehoben am 10. 4. 2008]
@@ -1440,7 +1448,9 @@ Subsidiarität, Widerklage
 1 Die verwaltungsrechtliche Klage ist unzulässig, wenn der behauptete Anspruch auf dem
 
 Beschwerdeweg geltend gemacht werden kann.
-2 Die Zulässigkeit der Widerklage richtet sich nach den Vorschriften der Zivilprozessordnung [BSG 271.1]
+2 Die Zulässigkeit der Widerklage richtet sich nach den Vorschriften der Schweizerischen
+
+Zivilprozessordnung [Fassung vom 11. 6. 2009] .
 3 Im Verfahren vor dem Verwaltungsgericht als Schiedsgericht in Sozialversicherungsstreitigkeiten ist die
 
 Widerklage nur zulässig, wenn sie auch als selbstständige Klage vom Schiedsgericht zu beurteilen wäre.
@@ -1480,7 +1490,6 @@ Verfahren
 1 Die Appellation ist innert 30 Tagen seit Eröffnung des Urteils schriftlich und unter Beachtung der
 
 Formvorschriften von Artikel 32 beim Verwaltungsgericht einzulegen.
-
 2 ... [Aufgehoben am 10. 4. 2008]
 3 Im Übrigen gelten die Artikel 84a, 91 und 92 sinngemäss. [Fassung vom 10. 4. 2008]
 
@@ -1537,13 +1546,13 @@ Entscheid auf und befindet neu.
 
 Anlass zum Revisionsgesuch gegeben hat.
 2. Erläuterung und Berichtigung
+
 Art. 100
 1 Ist ein Entscheid unvollständig oder unklar oder stehen seine Bestimmungen untereinander oder mit den
 
 Entscheidgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die
 Verwaltungsjustizbehörde von Amtes wegen oder auf schriftliches Gesuch hin die nötige Erläuterung oder
 Berichtigung vor.
-
 2 Das Gesuch um Erläuterung oder Berichtigung ist binnen 30 Tagen seit der Eröffnung des Entscheids
 
 zu stellen; zu seiner Erledigung brauchen die andern Parteien nicht angehört zu werden.
@@ -1597,6 +1606,7 @@ Beschwerdeverfahren keinen Anspruch auf Parteikostenersatz.
 Regel keinen Anspruch auf Parteikostenersatz. [Eingefügt am 10. 4. 2008]
 3. Kostenvorschuss, Kostensicherstellung, Kostenbefreiung
 Art. 105 [Fassung vom 24. 3. 1994]
+
 1 Im Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren besteht grundsätzlich keine
 
 Pflicht, die Verfahrenskosten vorzuschiessen. Hat jedoch die gesuchstellende Partei keinen Wohnsitz in
@@ -1605,7 +1615,6 @@ angemessenen Kostenvorschuss verlangen.
 2 Im Beschwerdeverfahren vor verwaltungsunabhängigen Verwaltungsjustizbehörden sowie im
 
 Klageverfahren hat die beschwerdeführende bzw. klagende oder appellierende Partei einen
-
 angemessenen Kostenvorschuss zu leisten. In besonderen Fällen kann die instruierende Behörde von
 dieser Pflicht entbinden.
 3 Hat die gesuchstellende, klagende, appellierende oder beschwerdeführende Partei keinen Wohnsitz in
@@ -1659,26 +1668,35 @@ Weise dafür sorgt, dass das Verfahren gegenstandslos wird, gilt als unterliegen
 
 nach den abgeschätzten Prozessaussichten zu verlegen. Die Verfahrens- und Parteikosten können aus
 Billigkeitsgründen dem Gemeinwesen auferlegt werden.
+
 3 Mit Zustimmung der instruierenden Behörde können die Parteien Abweichendes vereinbaren.
 
 5. Unentgeltliche Prozessführung
 Art. 111
 Voraussetzungen und Umfang
+1 Auf Gesuch hin befreit die Verwaltungsbehörde oder die Verwaltungsjustizbehörde eine Partei von den
 
-1 Auf Gesuch hin befreit die Verwaltungs- oder die Verwaltungsjustizbehörde [Fassung vom 10. 4. 2008]
+Kosten- und allfälligen Vorschuss- sowie Sicherstellungspflichten, wenn die Partei [Absatz 1 Fassung vom
+11. 6. 2009]
 
-eine Partei von den Kosten- und allfälligen Vorschuss- sowie Sicherstellungspflichten, wenn die Partei ihre
-Prozessbedürftigkeit nach den Vorschriften der Zivilprozessordnung [BSG 271.1]nachweist und das
-Verfahren nicht von vornherein aussichtslos ist.
+a
+
+nicht über die erforderlichen Mittel verfügt und
+
+b
+
+ihr Rechtsbegehren nicht aussichtslos erscheint.
+
 2 Unter den gleichen Voraussetzungen kann überdies einer Partei eine Anwältin oder ein Anwalt
 
 beigeordnet werden, wenn die tatsächlichen und rechtlichen Verhältnisse es rechtfertigen.
-3 Das Recht zur unentgeltlichen Prozessführung kann rückwirkend auf den Beginn des Verfahrens vor der
+3 Die unentgeltliche Prozessführung kann ganz oder teilweise rückwirkend auf den Beginn des Verfahrens
 
-jeweils mit der Sache befassten Behörde bewilligt werden.
-4 Die instruierende Behörde kann das Recht auf unentgeltliche Prozessführung entziehen, wenn die
+vor der jeweils mit der Sache befassten Behörde bewilligt werden. Sie befreit nicht von der Bezahlung der
+Parteikosten oder einer Parteientschädigung an die Gegenpartei. [Fassung vom 11. 6. 2009]
+4 Die instruierende Behörde entzieht die unentgeltliche Prozessführung, wenn der Anspruch darauf nicht
 
-Voraussetzungen zu dessen Gewährung während des Verfahrens dahinfallen.
+mehr besteht oder nie bestanden hat. [Fassung vom 11. 6. 2009]
 Art. 112
 Verfahren und Rechtsmittel
 1 Für den Entscheid über das Gesuch um unentgeltliche Prozessführung werden keine Verfahrenskosten
@@ -1686,16 +1704,20 @@ Verfahren und Rechtsmittel
 erhoben; die Anwältin oder der Anwalt wird bei amtlicher Beiordnung nach den besonderen Bestimmungen
 der Anwaltsgesetzgebung [Fassung vom 28. 3. 2006] entschädigt. Der obsiegenden Gegenpartei im
 Gesuchsverfahren steht kein Parteikostenersatz zu.
-2 Wird das Recht zur unentgeltlichen Prozessführung verweigert oder entzogen, so unterliegt dieser
+2 Gesuch und Verfahren richten sich im Übrigen nach den Vorschriften der Schweizerischen
 
-Entscheid dem gleichen Rechtsmittel wie die Sache selber. Absatz 1 ist sinngemäss anwendbar.
-3 Der Entscheid über die Höhe der Entschädigung unterliegt der Beschwerde nach den Vorschriften der
+Zivilprozessordnung. [Fassung vom 11. 6. 2009]
+3 Wird das Recht zur unentgeltlichen Prozessführung verweigert oder entzogen, so unterliegt dieser
 
-Anwaltsgesetzgebung. [Eingefügt am 28. 3. 2006]
+Entscheid dem gleichen Rechtsmittel wie die Sache selber. Absatz 1 ist sinngemäss anwendbar. [Absatz 3
+entspricht dem bisherigen Absatz 2 ]
+4 Die Anwältin oder der Anwalt sowie die vertretene Partei können den Entscheid über die Höhe der
+
+Entschädigung mit dem gleichen Rechtsmittel wie die Sache selber anfechten. [Fassung vom 9. 6. 2010]
 Art. 113
 Kostenbezug und Nachzahlung
 Der Kostenbezug und die Pflicht zur Nachzahlung durch die Partei richten sich nach den Vorschriften der
-Zivilprozessordnung [BSG 271.1].
+Schweizerischen Zivilprozessordnung und der Anwaltsgesetzgebung [Fassung vom 11. 6. 2009] .
 IX. Vollstreckung
 Art. 114
 Rechtskraft als Voraussetzung
@@ -1714,6 +1736,7 @@ Art. 115
 Zuständigkeit
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist für die Vollstreckung zuständig, soweit
 diese nicht durch die verfügende Behörde durchgeführt wird oder die Gesetzgebung nicht etwas anderes
+
 vorsieht.
 Art. 116
 Vorgehen
@@ -1753,321 +1776,28 @@ Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffe
 
 Säumnis aufsichtsrechtliche Massnahmen.
 X. Wahl und Organisation des Verwaltungsgerichts
-1. Gerichtsverfassung
-Art. 119 [Fassung vom 6. 6. 2000]
+1. ... [Titel aufgehoben am 11. 6. 2009]
+Art. 119 [Fassung vom 11. 6. 2009]
 Verwaltungsgericht, Gliederung und Bestand
-1 Für den ganzen Kanton wird ein Verwaltungsgericht mit Sitz in Bern eingesetzt.
-2 Das Gericht gliedert sich in
-
-a
-
-die verwaltungsrechtliche Abteilung,
-
-b
-
-die sozialversicherungsrechtliche Abteilung,
-
-c
-
-die Abteilung für französischsprachige Geschäfte.
-
-3 Das Gericht verfügt über mindestens zwölf und höchstens zweiundzwanzig [Fassung vom 10. 4. 2008]
-
-Richterstellen. Zusätzlich gehören dem Gericht zwei Ersatzrichterinnen oder Ersatzrichter sowie
-Vertreterinnen und Vertreter der durch das Bundesrecht vorgegebenen Versicherer und
-Leistungserbringer im Schiedsgericht in Sozialversicherungsstreitigkeiten an.
-4 Auf die verwaltungsrechtliche Abteilung entfallen fünf bis neun Richterstellen [Fassung vom 10. 4. 2008] ,
-
-auf die sozialversicherungsrechtliche Abteilung sechs bis zehn Richterstellen und auf die Abteilung für
-französischsprachige Geschäfte höchstens drei Richterstellen [Fassung vom 10. 4. 2008] und zwei
-Ersatzrichterinnen oder Ersatzrichter.
-Art. 120 [Fassung vom 14. 3. 1995]
-Wahlen
-1 Der Grosse Rat wählt für eine Amtsdauer von sechs Jahren
-
-a
-
-die Richterinnen und Richter in die einzelnen Abteilungen, [Fassung vom 6. 6. 2000]
-
-b
-
-in das Schiedsgericht in Sozialversicherungsstreitigkeiten je zwei bis fünf Vertreterinnen oder
-Vertreter der Versicherer und der Leistungserbringer gemäss den Bundesgesetzen über die
-Krankenversicherung, die Unfallversicherung, die Invalidenversicherung und die
-Militärversicherung. Die beiden Landessprachen müssen angemessen vertreten sein. Den
-kantonalen Verbänden der Versicherer und der Leistungserbringer steht ein Vorschlagsrecht zu.
-[Fassung vom 6. 6. 2000]
-
-2 Er kann freie Stellen in Teilzeitstellen mit einem Beschäftigungsgrad von mindestens 50 Prozent
-
-aufteilen. Mit der Wahl der teilzeitlich tätigen Richterinnen und Richter legt er deren Beschäftigungsgrad
-
-fest. [Fassung vom 6. 6. 2000]
-3 Er wählt für eine Amtsdauer von drei Jahren die Präsidentin oder den Präsidenten des
-
-Verwaltungsgerichts; Wiederwahl nach einer vollen Amtsdauer ist nicht zulässig. [Absatz 3 entspricht dem
-bisheigen Absatz 2]
-4 Das Plenum des Verwaltungsgerichts bezeichnet aus den Richterinnen und Richtern die neutralen
-
-Vorsitzenden des Schiedsgerichts in Sozialversicherungsstreitigkeiten. [Eingefügt am 6. 6. 2000]
-5 Ersatzwahlen werden für den Rest der Amtsdauer vorgenommen. [Absatz 5 entspricht dem bisherigen
-
-Absatz 3]
-6 Die Justizkommission des Grossen Rates kann auf Antrag des Verwaltungsgerichts als Richterin oder
-
-Richter wählbare Personen für eine befristete Zeit als ausserordentliche Mitglieder ernennen, sofern dies
-aus gerichtsbetrieblichen Gründen nötig ist. Die Befugnis steht der Präsidentin oder dem Präsidenten des
-Verwaltungsgerichts zu, wenn die Vertretung nur für ein einzelnes Geschäft nötig ist. [Fassung vom 10. 4.
-2008]
-
-Art. 121
-Wählbarkeit
-1 Die Mitglieder des Verwaltungsgerichts müssen über eine abgeschlossene juristische Ausbildung
-
-verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister des Kantons
-Bern berechtigt, und beide Landessprachen kennen. Die Mitglieder der Abteilung für französischsprachige
-Geschäfte müssen französischer Muttersprache sein. [Fassung vom 28. 3. 2006]
-2 Die Vertreterinnen und Vertreter der Versicherer und Leistungserbringer im Schiedsgericht in
-
-Sozialversicherungsstreitigkeiten müssen beide Landessprachen kennen, jedoch nicht über eine
-abgeschlossene juristische Ausbildung verfügen. [Fassung vom 6. 6. 2000]
-3 Sie dürfen nicht dem Grossen Rat angehören. [ Absatz 3 entspricht dem bisherigen Absatz 2]
-4 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grad in der Seitenlinie,
-
-durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbundene Personen dürfen
-nicht gleichzeitig Mitglieder beziehungsweise Protokollführerin oder Protokollführer des
-Verwaltungsgerichts sein. [Fassung vom 8. 9. 2005]
-Art. 122
-Vertretung
-1 Die Richterinnen und Richter vertreten einander innerhalb der Abteilung gegenseitig.
-2 Bei Bedarf [Fassung vom 17. 9. 2003] sowie zur Bildung der Spruchbehörde in der Abteilung für
-
-französischsprachige Geschäfte können sie auch in einer anderen Abteilung und im Schiedsgericht in
-Sozialversicherungsstreitigkeiten mitwirken. [Fassung vom 6. 6. 2000]
-Art. 123
-Gerichts- und Kammerschreiber
-1 Zur rechtsgültigen Besetzung der Spruchbehörden gehört die Anwesenheit einer Protokollführerin oder
-
-eines Protokollführers; diese Aufgabe obliegt der Gerichtsschreiberin oder dem Gerichtsschreiber
-beziehungsweise den Kammerschreiberinnen oder Kammerschreibern.
-2 Dem Verwaltungsgericht steht eine Gerichtsschreiberinnen- oder Gerichtsschreiberstelle zur Verfügung.
-
-Die Anzahl der Kammerschreiberinnen- und Kammerschreiberstellen wird durch ein Dekret des Grossen
-Rates bestimmt. [Fassung vom 6. 6. 2000]
-3 Die Protokollführerinnen und Protokollführer sollen in der Regel über eine abgeschlossene juristische
-
-Ausbildung verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister
-des Kantons Bern berechtigt. [Fassung vom 28. 3. 2006]
-2. Spruchbehörden und Spruchkompetenzen
-Art. 124 [Fassung vom 16. 9. 2004]
-Zuständigkeit des Plenums
-Das Plenum des Verwaltungsgerichts urteilt über Begehren betreffend Abberufung von hauptamtlichen
-Behördenmitgliedern, soweit nicht das Obergericht nach dem Personalgesetz vom 16. September 2004
-(PG [BSG 153.01]) Abberufungsgericht ist.
-Art. 125
-
-Zuständigkeit der Abteilungen
-1 Die sozialversicherungsrechtliche Abteilung beurteilt alle Streitigkeiten aus dem Bereich des
-
-Sozialversicherungsrechts und handelt als Schiedsgericht in Sozialversicherungsstreitigkeiten; der Absatz
-3 bleibt vorbehalten. [Fassung vom 6. 6. 2000]
-2 Alle übrigen vom Verwaltungsgericht in deutscher Sprache zu beurteilenden Streitigkeiten fallen in die
-
-Zuständigkeit der verwaltungsrechtlichen Abteilung.
-3 Die Abteilung für französischsprachige Geschäfte entscheidet alle vor Verwaltungsgericht in
-
-französischer Sprache zu behandelnden Streitigkeiten.
-4 Das Verwaltungsgericht kann durch Reglement die Beurteilung von Streitigkeiten aus einzelnen
-
-Sachgebieten einer andern Abteilung zur Behandlung zuweisen. [Eingefügt am 17. 9. 2003]
-Art. 126 [Fassung vom 17. 9. 2003]
-Spruchbehörde und Urteil
-1 Die Abteilungen urteilen gewöhnlich in einer Kammer bestehend aus drei Richterinnen oder Richtern.
-2 Sie urteilen in Fünferbesetzung
-
-a
-
-über Streitigkeiten von grundsätzlicher Bedeutung,
-
-b
-
-bei Kompetenzkonflikten.
-
-3 Sie beurteilen offensichtlich begründete oder offensichtlich unbegründete Fälle in Zweierbesetzung.
-4 Sie urteilen auf dem Zirkulationsweg bei Einstimmigkeit. In Streitigkeiten, die weder von grundsätzlicher
-
-Bedeutung noch von grosser Tragweite sind, können sie auf dem Zirkulationsweg auch
-Mehrheitsbeschlüsse fassen. In den übrigen Fällen führen sie eine Urteilsberatung durch.
-5 Das Schiedsgericht urteilt in Dreierbesetzung. Es besteht aus einem Mitglied einer Abteilung als
-
-neutralem Vorsitzenden und je einer Vertreterin oder einem Vertreter der betroffenen Versicherer oder
-Leistungserbringer. Absatz 4 ist anwendbar.
-6 Jedes Mitglied der Kammer oder des Schiedsgerichts kann die Durchführung einer Urteilsberatung
-
-verlangen.
-7 Kein Kammermitglied und kein Mitglied des Schiedsgerichts darf sich der Stimme enthalten.
-
-Art. 127
-Abteilungspräsidium [Fassung vom 17. 9. 2003]
-1 Die Abteilungen wählen für die Dauer von drei Jahren je eine Abteilungspräsidentin oder einen
-
-Abteilungspräsidenten. [Fassung vom 17. 9. 2003]
-2 Die Abteilungspräsidentin oder der Abteilungspräsident bezeichnet die mitwirkenden Richter.
-3 Die Abteilungspräsidentin oder der Abteilungspräsident überwacht die ordnungsgemässe Erledigung der
-
-Geschäfte.
-Art. 128
-Einzelrichterliche Zuständigkeit
-1 Die Mitglieder des Verwaltungsgerichts behandeln als Einzelrichterin oder Einzelrichter Beschwerden
-
-und Klagen, deren Streitwert 20 000 Franken [Fassung vom 17. 9. 2003] nicht erreicht oder die
-zurückgezogen oder gegenstandslos werden oder auf die offensichtlich nicht eingetreten werden kann; die
-Berechnung des Streitwerts richtet sich nach den Vorschriften der Zivilprozessordnung [BSG 271.1].
-2 Sie entscheiden über Beschwerden [Absatz 2 Fassung vom 10. 4. 2008]
-
-a
-
-betreffend Erlass oder Stundung geschuldeter Abgaben sowie Einräumung von
-Abgabeerleichterungen und Abgabevergünstigungen sowie Sicherstellungen,
-
-b
-
-gegen Zwischenverfügungen und Zwischenentscheide, einschliesslich solche betreffend die
-unentgeltliche Prozessführung,
-
-c
-
-gegen Nichteintretensverfügungen oder -entscheide.
-
-3 Sie genehmigen, soweit erforderlich, von den Parteien abgeschlossene Vergleiche. [Absätze 3 bis 7
-
-entsprechen den bisherigen Absätzen 2 bis 6]
-
-4 Sie behandeln ferner all jene Geschäfte, bei denen die Parteien übereinstimmend Gutheissung
-
-beantragen, sowie die Geschäfte, welche die Gesetzgebung in die einzelrichterliche Zuständigkeit legt. [
-Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6]
-5 Wo die Gesetzgebung die einzelrichterliche Zuständigkeit der Präsidentin oder des Präsidenten des
-
-Verwaltungsgerichts vorsieht, geht diese an die Präsidentin oder den Präsidenten der betreffenden
-Abteilung über. Eine in der Gesetzgebung vorgesehene einzelrichterliche Zuständigkeit der Präsidentin
-oder des Präsidenten einer Abteilung des Verwaltungsgerichts kann einem Mitglied der Abteilung
-übertragen werden. [Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6]
-6 Die Einzelrichterin oder der Einzelrichter kann die Streitsache zur Beurteilung der Kammer überweisen,
-
-wenn die rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen. [Absätze 3 bis 7 entsprechen den
-bisherigen Absätzen 2 bis 6]
-7 In Streitigkeiten vor dem Schiedsgericht besteht keine einzelrichterliche Entscheidungsbefugnis. Die
-
-oder der neutrale Vorsitzende kann Vergleiche genehmigen, die von den Parteien abgeschlossen werden.
-Sie oder er kann über Gesuche und Klagen urteilen, die zurückgezogen oder gegenstandslos geworden
-sind, oder auf die offensichtlich nicht eingetreten werden kann. [ Absätze 3 bis 7 entsprechen den bisherigen
-Absätzen 2 bis 6]
-
-3. Gerichtsverwaltung
-Art. 129
-Plenum des Verwaltungsgerichts
-1 Die vollzeitlich und teilzeitlich tätigen Richterinnen und Richter bilden das Plenum. [Fassung vom 6. 6.
-
-2000]
-2 Dem Plenum stehen zu
-
-a
-
-die Wahl der Vizepräsidentin oder des Vizepräsidenten des Verwaltungsgerichts für eine
-Amtsdauer von drei Jahren; [Fassung vom 14. 3. 1995]
-
-b
-
-die Bezeichnung der oder des neutralen Vorsitzenden des Schiedsgerichts in
-Sozialversicherungsstreitigkeiten; [Fassung vom 6. 6. 2000]
-
-c
-
-die Wahl der Gerichtsschreiberin oder des Gerichtsschreibers und, auf Vorschlag der jeweiligen
-Abteilung, der Kammerschreiberinnen oder der Kammerschreiber; [Die Buchstaben c bis f
-entsprechen den bisherigen Buchstaben b bis e.]
-
-d
-
-die Disziplinargewalt über die Beamtinnen und Beamten des Verwaltungsgerichts; [Die
-Buchstaben c bis f entsprechen den bisherigen Buchstaben b bis e.]
-
-e
-
-Entscheide über die Organisation und Verwaltung des Gerichts, soweit sie von grundsätzlicher
-Bedeutung sind und nicht der Verwaltungskommission oder der Präsidentin beziehungsweise
-dem Präsidenten des Verwaltungsgerichts obliegen; [Die Buchstaben c bis f entsprechen den
-bisherigen Buchstaben b bis e.]
-
-f
-
-der Erlass eines Geschäfts- und Organisationsreglements des Verwaltungsgerichts; [Die
-Buchstaben c bis f entsprechen den bisherigen Buchstaben b bis e.]
-
-g
-
-die Anträge an den Grossen Rat zur Wahl der Präsidentin oder des Präsidenten des
-Verwaltungsgerichts und auf Errichtung von Teilzeitstellen; [Fassung vom 6. 6. 2000.]
-
-h
-
-die Verabschiedung des Geschäftsberichts zuhanden des Grossen Rates; [Entspricht dem
-bisherigen Buchstaben g.]
-
-i
-
-der Entscheid über Veränderungen des Beschäftigungsgrades von Richterinnen und Richtern
-während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und Stelleninhaber,
-wenn die Summe der Stellenprozente dadurch nicht erhöht wird. [Eingefügt am 6. 6. 2000.]
-
-3 Damit das Plenum gültig verhandeln und beschliessen kann, müssen wenigstens zwei Drittel der
-
-Mitglieder anwesend sein. Zirkulationsbeschlüsse sind zulässig.
-4 Das Plenum fasst seine Beschlüsse mit der absoluten Mehrheit der gültig abgegebenen Stimmen. Die
-
-teilzeitlich tätigen Richterinnen und Richter haben volles Stimmrecht. Bei Stimmengleichheit gibt die
-Stimme der Präsidentin oder des Präsidenten den Ausschlag. [Fassung vom 6. 6. 2000.]
-Art. 130
-Präsident des Verwaltungsgerichts
-Die Präsidentin oder der Präsident des Verwaltungsgerichts steht dem Plenum vor und vertritt das Gericht
-
-nach aussen.
-Art. 131
-Verwaltungskommission
-1 Die Präsidentinnen und Präsidenten der Abteilungen, die Vizepräsidentin oder der Vizepräsident des
-
-Verwaltungsgerichts und die Gerichtsschreiberin oder der Gerichtsschreiber bilden unter dem Vorsitz der
-Präsidentin oder des Präsidenten des Verwaltungsgerichts die Verwaltungskommission.
-2 Die Verwaltungskommission wählt das Kanzleipersonal und besorgt alle administrativen
-
-Angelegenheiten, soweit diese nicht dem Plenum oder der Präsidentin beziehungsweise dem Präsidenten
-des Verwaltungsgerichts obliegen.
-4. Aufsicht und Geschäftsbericht
+Die Wahl und die Organisation des Verwaltungsgerichts einschliesslich der Spruchbehörden und
+Kompetenzen richten sich nach den Vorschriften des Gesetzes vom 11. 6. 2009 über die Organisation der
+Gerichtsbehörden und der Staatsanwaltschaft (GSOG [BSG 161.1]).
+Art. 120 bis Art. 123
+... [Aufgehoben am 11. 6. 2009]
+2. ... [Aufgehoben am 11. 6. 2009]
+Art. 124 bis Art. 128
+... [Aufgehoben am 11. 6. 2009]
+3. ... [Aufgehoben am 11. 6. 2009]
+Art. 129 bis Art. 131
+... [Aufgehoben am 11. 6. 2009]
+
+4. ... [Aufgehoben am 11. 6. 2009]
 Art. 132
-1 Das Verwaltungsgericht steht unter der Aufsicht des Grossen Rates.
-2 Es erstattet dem Grossen Rat alljährlich einen Geschäftsbericht.
-
-Art. 132a [Eingefügt am 14. 3. 1995]
-Nebenbeschäftigungen und öffentliche Ämter
-1 Die vollzeitlich und teilzeitlich tätigen Mitglieder des Verwaltungsgerichts dürfen Nebenbeschäftigungen
-
-und öffentliche Ämter nur mit Bewilligung der Justizkommission des Grossen Rates ausüben. Für
-Ersatzrichterinnen und Ersatzrichter ist die Ausübung öffentlicher Ämter bewilligungspflichtig. Das
-Verwaltungsgericht stellt Antrag. [Fassung vom 6. 6. 2000]
-2 Untersagt sind Nebenbeschäftigungen und öffentliche Ämter, welche die Amtstätigkeit beeinträchtigen
-
-oder mit der dienstlichen Stellung nicht vereinbar sind oder Unabhängigkeit und Ansehen des Gerichts
-oder des Amtes beeinträchtigen.
-3 Das Amt eines vollzeitlich oder teilzeitlich tätigen Mitglieds des Verwaltungsgerichts ist mit der
-
-berufsmässigen Vertretung Dritter vor den Gerichten oder Verwaltungsbehörden unvereinbar. [Eingefügt
-am 6. 6. 2000]
-
-Art. 132b [Eingefügt am 14. 3. 1995]
-Verantwortlichkeit
-Die strafrechtliche Verfolgung eines Mitglieds des Verwaltungsgerichts wegen Verbrechen oder Vergehen
-im Amt bedarf der Ermächtigung des Grossen Rates.
+... [Aufgehoben am 11. 6. 2009]
+Art. 132a
+... [Aufgehoben am 11. 6. 2009]
+Art. 132b
+... [Aufgehoben am 11. 6. 2009]
 XI. Übergangs- und Schlussbestimmungen
 1. Erstmalige Wahl des Verwaltungsgerichts nach diesem Gesetz
 Art. 133
@@ -2087,7 +1817,6 @@ Art. 135
 1 Unterliegt die Streitsache der Verwaltungsgerichtsbeschwerde und ist die Direktion nach altem Recht
 
 verfügende Behörde, so geht die Befugnis, Verfügungen zu erlassen, an die der Direktion unmittelbar
-
 unterstellte Verwaltungseinheit über, es sei denn, die Direktion habe nach der Gesetzgebung als
 Aufsichtsbehörde zu verfügen.
 2 Vorbehalten bleiben die auf der Finanzkompetenzordnung beruhenden Verfügungsbefugnisse,
@@ -2110,6 +1839,7 @@ Folgende Erlasse werden geändert:
 1. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates und der
 Präsidialabteilung [Aufgehoben durch G vom 20. 6. 1995 über die Organisation des Regierungsrates
 und der Verwaltung; BSG 152.01].
+
 2. Gesetz vom 7. Februar 1954 über das Dienstverhältnis der Behördemitglieder und des Personals
 der bernischen Staatsverwaltung (Beamtengesetz) [Aufgehoben, ,jetzt Personalgesetz vom 16. 9.
 2004; BSG 153.01].
@@ -2119,7 +1849,10 @@ bernischen Staatsverwaltung [Aufgehoben, jetzt Personalgesetz vom 16. 9. 2004; B
 170.11].
 5. Gesetz vom 5. Dezember 1986 über das landwirtschaftliche Bodenrecht [Aufgehoben durch G
 vom 21. 6. 1995 über das bäuerliche Boden- und Pachtrecht, BSG 215.124.1].
-6. Gesetz vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern [BSG 271.1].
+6. Gesetz vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern [Aufgehoben
+durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung; BSG 271.1].
+
 7. Dekret vom 18. September 1972 über die Besoldung der Geistlichen der bernischen
 Landeskirchen [Aufgehoben, jetzt G vom 6. 5. 1945 über die bernischen Landeskirchen; BSG 410.11] .
 8. Gesetz vom 3. Dezember 1950 über die Nutzung des Wassers [Aufgehoben durch
@@ -2149,7 +1882,6 @@ entscheidet, werden aufgehoben, soweit sie in Widerspruch zu diesem Gesetz stehe
 3 Vorschriften des bisherigen Rechts, wonach gegen Verfügungen der Gemeindeorgane nach den
 
 Bestimmungen des Gemeindegesetzes Beschwerde geführt werden kann, werden aufgehoben.
-
 4 Vorschriften des bisherigen Rechts, wonach bei der verfügenden Behörde Einsprache zu erheben ist,
 
 bevor das Beschwerdeverfahren durchgeführt werden kann, werden aufgehoben; beibehalten wird das
@@ -2194,6 +1926,7 @@ im Strassenverkehrsrecht.
 5 Andere Verfahrensvorschriften des bisherigen Rechts, die im Widerspruch zu diesem Gesetz stehen,
 
 sind aufgehoben.
+
 Art. 139
 ... [Aufgehoben am 17. 9. 2003]
 Art. 140
@@ -2232,7 +1965,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 23.5.1989 G
 GS 1989/277, in Kraft am 1. 1. 1990
-
 Änderungen
 5.11.1992 G
 über das öffentliche Dienstrecht, GS 1993/64 (Art. 57), in Kraft am 1. 7. 1993
@@ -2251,6 +1983,7 @@ Feuerschutz- und Wehrdienstgesetz, BAG 94–68 (Art. 52), in Kraft am 1. 1. 1995
 Notariatsgesetz, BAG 98–26 (II.), in Kraft am 1. 7. 1998
 6.6.2000 G
 BAG 00–121, in Kraft am 1. 1. 2001
+
 6.6.2000 G
 betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung,
 BAG 00–135 (Art. 50), in Kraft am 1. 1. 2001
@@ -2284,11 +2017,15 @@ gerichteten Rechtsmittels beurteilen sich nach dem neuen Recht.
 Verwaltungsbehörden und verwaltungsinternen Justizbehörden, die vor dem 1. Januar 2009
 ergangen sind, steht das nach neuem Recht zulässige Rechtsmittel an eine
 verwaltungsunabhängige Justizbehörde nicht offen.
-
 Bereinigung von Gesetzen und Dekreten
 1. Der Grosse Rat kann dieser Änderung widersprechende, aber formell noch nicht geänderte
 Bestimmungen in Gesetzen durch Dekret anpassen.
 2. Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, welche die
 Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011
 24.3.2010 G
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
+9.6.2010 G
+Kantonales Anwaltsgesetz, BAG 10–115 (II.), in Kraft am 1. 1. 2011
