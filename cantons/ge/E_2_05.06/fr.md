@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.06"
 title: "Règlement relatif aux médiateurs pénaux et civils"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/175340/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31411"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 22 décembre 2004
 (Entrée en vigueur : 1 er janvier 2005)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 161K de la loi sur l'organisation judiciaire, du 22 novembre 1941,
+vu l'article 75 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (2),
 arrête :
 
 Chapitre I Commission de préavis
@@ -28,7 +28,7 @@ Art. 2 Organisation
 1 La présidence de la commission de préavis est assurée par le représentant du département chargé de la justice.
 2 Le secrétariat de la commission est assuré par le département chargé de la justice.
 3 La commission siège à huis clos. Elle délibère valablement lorsque quatre au moins de ses membres sont présents.
-4 Pour le surplus, la commission s'organise elle-même et peut édicter un règlement interne (art. 161G, al. 7, de la loi sur l'organisation judiciaire, du 22 novembre 1941) qui doit être
+4 Pour le surplus, la commission s'organise elle-même et peut édicter un règlement interne (art. 68, al. 4, de la loi sur l'organisation judiciaire, du 26 septembre 2010 (2)) qui doit être
 soumis à l’approbation du Conseil d'Etat.
 Art. 3 (1)
 
@@ -47,15 +47,15 @@ psychologiquement fragiles.
 organisationsprofessionnelles intéressées.
 6 Ils sont tenus à la disposition du public auprès des greffes des juridictions.
 Art. 5 Inscription aux tableaux
-1 Le médiateur ou l'institution de médiation qui requiert son inscription aux tableaux des médiateurs (art. 157 et 161B de la loi sur l'organisation judiciaire, du 22 novembre 1941) doit
+1 Le médiateur ou l'institution de médiation qui requiert son inscription aux tableaux des médiateurs (art. 74 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (2)) doit
 présenter une demande écrite au Conseil d'Etat.
-2 A l'appui de sa demande, le requérant doit fournir toutes pièces justificatives utiles démontrant qu'il satisfait aux conditions prévues par les articles 156 et 161A de la loi sur
-l'organisation judiciaire, du 22 novembre 1941.
-3 Les membres d'une institution de médiation satisfaisant aux conditions prévues par l'article 161A, alinéa 3, de la loi sur l'organisation judiciaire, du 22 novembre 1941, sont dispensés
-de remplir une requête individuelle.
+2 A l'appui de sa demande, le requérant doit fournir toutes pièces justificatives utiles démontrant qu'il satisfait aux conditions prévues par l’article 67 de la loi sur l'organisation judiciaire,
+du 26 septembre 2010(2).
+3 Les membres d'une institution de médiation satisfaisant aux conditions prévues par l’article 67 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (2), sont dispensés de
+remplir une requête individuelle.
 Art. 6 Demande d'inscription
 1 Toute demande d'inscription aux tableaux, accompagnée des pièces justificatives, est transmise à la commission de préavis.
-2 La commission examine si le requérant remplit les conditions fixées aux article 156 et 161A de la loi sur l'organisation judiciaire.
+2 La commission examine si le requérant remplit les conditions fixées à l’article 67 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (2).
 3 La commission transmet un préavis motivé au Conseil d'Etat.
 Art. 7 Prestation de serment
 Le Conseil d'Etat reçoit le serment des médiateurs agréés.
@@ -91,17 +91,21 @@ E 2 05.06
 
 R relatif aux médiateurs pénaux et civils
 
-Date d'adoption
-
-Entrée en vigueur
-
 22.12.2004
+
+Date d'adoption
 
 01.01.2005
 
+Entrée en vigueur
+
+1. a. : 1, 3
+2. n.t. : rectification selon 7C/1, B 2 05 (cons., 2/4, 5/1, 5/2, 5/3, 6/2)
+
 10.03.2010
+01.01.2011
 
 01.06.2010
+01.01.2011
 
 Modifications :
-1. a. : 1, 3
