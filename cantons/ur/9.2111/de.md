@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "9.2111"
 title: "GESETZ über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/88336/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/88342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17889"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 GESETZ
 über die Einführung des Schweizerischen Zivilgesetzbuches
 (EG/ZGB)
-(vom 3. März 1989 1 ; Stand am 1. Januar 2007)
+(vom 3. März 1989 1 ; Stand am 1. Januar 2011)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches (ZGB) 2 , auf
@@ -32,7 +32,7 @@ ZWECK UND GELTUNGSBEREICH
 Artikel 1
 1 Dieses Gesetz vollzieht und ergänzt im Rahmen des Bundesrechts das
 
-Zivilgesetzbuch und das Obligationenrecht (OR 4 ).
+Zivilgesetzbuch und das Obligationenrecht (OR) 4 .
 2 Besondere Rechtserlasse des Kantons, die dem Vollzug und der Ergänzung des Bundesprivatrechts dienen, bleiben vorbehalten.
 
 ___________
@@ -70,7 +70,7 @@ Gemeinderat der Wohnsitzgemeinde
 1 Der Gemeinderat der Wohnsitzgemeinde ist zuständig, jene Verfügungen
 
 zu treffen, die das Zivilgesetzbuch, dieses Gesetz oder darauf gestützte
-Erasse ihm oder der Wohnsitzgemeinde ausdrücklich übertragen.
+Erlasse ihm oder der Wohnsitzgemeinde ausdrücklich übertragen.
 2 Im weitern ist er zuständig für folgende im Zivilgesetzbuch vorgesehene
 Fälle:
 1. Art. 109, Einspruch gegen die Eheschliessung,
@@ -92,7 +92,7 @@ Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 6
 RB 2.3221
 7
-RB 9.2211
+SR 272
 8
 RB 2.2345
 9
@@ -150,7 +150,7 @@ ___________
 
 SR 220
 SR 220
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Justizdirektion; siehe Organisationsreglement (RB 2.3322).
 
 3
 
@@ -385,7 +385,7 @@ RB 2.2345
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
 23
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Justizdirektion; siehe Organisationsreglement (RB 2.3322).
 22
 
 7
@@ -439,7 +439,7 @@ ___________
 24
 
 SR 220
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Justizdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 9.3104
 27
 Eingefügt durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
@@ -504,8 +504,8 @@ ___________
 30
 31
 
-Standeskanzlei; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+Standeskanzlei; siehe Organisationsreglement (RB 2.3322).
+Justizdirektion; siehe Organisationsreglement (RB 2.3322).
 SR 211.221.36
 
 9
@@ -561,7 +561,7 @@ RB 2.2345
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
 34
-RB 9.2211
+SR 272
 33
 
 10
@@ -595,12 +595,7 @@ Pflegekinderaufsicht
 des Bundesrechts erteilt der Gemeinderat der Wohnsitzgemeinde die Bewilligung für die Aufnahme eines Pflegekindes (Art. 316).
 2 Soll ein ausländisches Pflegekind, das bisher im Ausland gelebt hat, aufgenommen werden, hat der Gemeinderat vorgängig die Zustimmung der
 zuständigen Direktion 36 einzuholen.
-Artikel 37
-
-Findelkinder
-
-Findelkinder erhalten das Bürgerrecht der Gemeinde, auf deren Gebiet sie
-gefunden worden sind (Art. 330 ZGB).
+Artikel 37 37
 6. Abschnitt:
 
 Vormundschaft
@@ -614,12 +609,15 @@ Gemeinderat
 
 Der Gemeinderat der Wohnsitzgemeinde ist die Vormundschaftsbehörde
 (Art. 361 ZGB).
+
 ___________
 35
 
 RB 20.3421
-Gesundheits-, Sozial- und Umweltdirektion; vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322).
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+37
+Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
 36
 
 11
@@ -643,7 +641,7 @@ c) die Vormundschaft, Beistandschaft und Beiratschaft anzuordnen (Art.
 373 und 396 ZGB) und aufzuheben (Art. 433 und 439 ZGB);
 d) den Vormund, Beistand und Beirat zu bestellen (Art. 379 und 397 ZGB)
 und zu entlassen (Art. 453 ZGB).
-2 Die Vormundschaftsbehörde unterbreitet der zuständigen Direktion 37 jährlich ein Verzeichnis, das alle Vormundschaften und Beiratschaften nennt.
+2 Die Vormundschaftsbehörde unterbreitet der zuständigen Direktion 38 jährlich ein Verzeichnis, das alle Vormundschaften und Beiratschaften nennt.
 Artikel 41
 
 Fürsorgerische Freiheitsentziehung
@@ -668,10 +666,9 @@ nach ihrer vorläufigen Beurteilung eine vormundschaftliche Massnahme
 angezeigt ist. Sie untersucht den Sachverhalt von Amtes wegen.
 
 ___________
-37
+38
 
-Gesundheits-, Sozial- und Umweltdirektion; vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322).
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
 
 12
 
@@ -680,7 +677,7 @@ Gesundheits-, Sozial- und Umweltdirektion; vgl. Art. 1 und 6 Organisationsreglem
 
 cher Massnahmen gelten, soweit das Zivilgesetzbuch und dieses Gesetz
 nicht ausdrücklich etwas anderes vorsehen, sinngemäss die Bestimmungen
-der Verordnung über die Verwaltungsrechtspflege 38 . 39
+der Verordnung über die Verwaltungsrechtspflege 39 . 40
 Artikel 43
 
 b) besondere Aufgaben
@@ -727,12 +724,12 @@ Entschädigung
 
 gemessene Entschädigung zulasten der Einwohnergemeinde auszurichten.
 ___________
-38
+39
 
 RB 2.2345
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-39
+40
 
 13
 
@@ -768,7 +765,7 @@ Artikel 51
 Versteigerung
 
 Für die Versteigerung von beweglichen Sachen (Art. 400 ZGB) und von
-Grundstücken (Art. 404 ZGB) gelten die Bestimmungen des Obligationenrechtes 40 und dieses Gesetzes über die öffentliche Versteigerung.
+Grundstücken (Art. 404 ZGB) gelten die Bestimmungen des Obligationenrechtes 41 und dieses Gesetzes über die öffentliche Versteigerung.
 Artikel 52
 1 Die
 
@@ -779,7 +776,7 @@ Verantwortlichkeit des Vormundes und der Mitglieder der vormundschaftlichen Beh�
 erst nach dieser der Kanton (Art. 427 ZGB).
 
 ___________
-40
+41
 
 SR 220
 
@@ -964,10 +961,10 @@ Mitwirkung des Gemeinderates
 das kantonale Recht nichts anderes bestimmt, besorgt der Gemeinderat alle Aufgaben im Zusammenhang mit der Erbteilung, die das Zivilgesetzbuch der zuständigen Behörde zuweist.
 2 Er hat insbesondere:
 a) auf Begehren eines Miterben zu entscheiden, ob für die Erbengemeinschaft bis zur Teilung ein Vertreter zu bestellen sei (Art. 602 ZGB);
-b) ... 41
+b) ... 42
 c) bei der Erbteilung mitzuwirken, wenn ein Gläubiger das verlangt, wenn
 ein Erbe handlungsunfähig oder ohne Vertretung unbekannten Aufenthaltes ist oder wenn ein Erbe die gemeinderätliche Mitwirkung ausdrücklich verlangt (Art. 609 ZGB);
-d) die Versteigerung anzuordnen, wobei die Bestimmungen des Obligationenrechts 42 und dieses Gesetzes über die öffentliche Versteigerung
+d) die Versteigerung anzuordnen, wobei die Bestimmungen des Obligationenrechts 43 und dieses Gesetzes über die öffentliche Versteigerung
 sinngemäss anzuwenden sind (Art. 612 Abs. 3 ZGB);
 e) über die Veräusserung oder die Zuweisung besonderer Gegenstände zu
 entscheiden (Art. 613 ZGB).
@@ -998,11 +995,11 @@ bleibt vorbehalten (Art. 642 ZGB).
 2 In diesem Sinne gelten als Bestandteil insbesondere:
 a) die im Boden stehenden Mauern und Einfriedungen;
 ___________
-41
+42
 
 Aufgehoben durch LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 15. April 1994).
-42
+43
 SR 220
 
 18
@@ -1043,9 +1040,9 @@ Kanton oder kraft besonderen Nachweises Privaten zusteht.
 3 Das öffentliche Recht des Kantons, der Gemeinden und der Korporationen
 regelt die Hoheit, die Ausbeutung und den Gemeinbrauch hinsichtlich der
 öffentlichen Sachen.
-4 Für das Bergregal und den Untergrund gilt die besondere Gesetzgebung. 43
+4 Für das Bergregal und den Untergrund gilt die besondere Gesetzgebung. 44
 ___________
-43
+44
 
 Fassung gemäss VA vom 26. November 1995, in Kraft gesetzt auf den
 5. Dezember 1995 (AB vom 20. Oktober 1995).
@@ -1104,11 +1101,11 @@ Einspracheverfahren
 1 Privatrechtliche
 
 Einsprachen gegen geplante Bauten oder Anlagen sind
-innert 20 Tagen seit der Veröffentlichung beim zuständigen Landgerichtspräsidenten einzureichen. 44
+innert 20 Tagen seit der Veröffentlichung beim zuständigen Landgerichtspräsidenten einzureichen. 45
 2 Das Auflageverfahren und die Profilierungspflicht richten sich nach den
 Bestimmungen des öffentlichen Rechts.
 ___________
-44
+45
 
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
@@ -1301,7 +1298,7 @@ ZGB).
 2 Der Betrag der Ablösungssumme ist durch die Zivilschätzungskommission
 
 zu ermitteln, wenn sämtliche Gläubiger es verlangen (Art. 830 ZGB).
-Artikel 91 45
+Artikel 91 46
 Artikel 92
 
 Zahlungsort bei Schuldbrief und Gült
@@ -1309,8 +1306,8 @@ Zahlungsort bei Schuldbrief und Gült
 Der Gemeinderat der Wohnsitzgemeinde des Schuldners oder der früheren
 Wohnsitzgemeinde des Gläubigers ist zuständig, Zahlungen mit befreiender
 Wirkung für den Pfandschuldner entgegenzunehmen (Art. 861 ZGB).
-Artikel 93 46
-Artikel 94 47
+Artikel 93 47
+Artikel 94 48
 Artikel 95
 
 Auslosung und Tilgung von Gültanleihen
@@ -1327,14 +1324,14 @@ Bewilligung zum Abschluss von Viehverpfändungen zu erteilen (Art. 885
 ZGB).
 2 Das Betreibungsamt führt das Verschreibungsprotokoll.
 ___________
-45
+46
 
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
-46
+47
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
-47
+48
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
 
@@ -1412,7 +1409,7 @@ für andere mitsteigern.
 Handelsregister
 
 Artikel 103
-1 Die vom Regierungsrat bezeichnete Amtsstelle 48 führt das Handelsregister
+1 Die vom Regierungsrat bezeichnete Amtsstelle 49 führt das Handelsregister
 
 (Art. 927 OR).
 2 Der Regierungsrat übt die Aufsicht aus. Er kann weitere Vorschriften er-
@@ -1437,7 +1434,7 @@ Verfahrensvorschriften
 meinde bei, in der das Grundstück gelegen ist. Der Gemeindevertreter hat
 die gleichen Rechte und Pflichten wie ein Kommissionsmitglied.
 2 Der Entscheid der Zivilschätzungskommission kann mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden. Das Verfahren
-richtet sich nach der Verordnung über die Verwaltungsrechtspflege 49 . 50
+richtet sich nach der Verordnung über die Verwaltungsrechtspflege 50 . 51
 3 Im übrigen regelt der Regierungsrat das Verfahren in einem Reglement.
 4. Titel:
 
@@ -1453,15 +1450,14 @@ Zuständigkeit bei altrechtlichen Güterständen
 
 Bei altrechtlichen Güterständen ist der Landgerichtspräsident zuständig:
 ___________
-48
-
-Abteilung Justiz und Handelsregister; vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322).
 49
+
+Abteilung Justiz und Handelsregister; siehe Organisationsreglement (RB 2.3322).
 RB 2.2345
-50
+51
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
+50
 
 26
 
@@ -1490,14 +1486,14 @@ Artikel 108
 Änderung bisherigen Rechts
 
 Die mit diesem Gesetz vorgenommenen Änderungen bisherigen Rechts
-finden sich im Anhang, der Bestandteil dieses Gesetzes ist. 51
+finden sich im Anhang, der Bestandteil dieses Gesetzes ist. 52
 Artikel 109
 
 Aufhebung bisherigen Rechts
 
 Es werden folgende Erlasse aufgehoben:
 1. Gesetz vom 7. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches 52
+Zivilgesetzbuches 53
 2. Gesetz vom 20. Oktober 1974 über die Mindestdauer der Ferien für jugendliche Arbeitnehmer und Lehrlinge
 3. Verordnung vom 31. Mai 1922 betreffend das Vormundschaftswesen
 4. Verordnung vom 31. Oktober 1949 über das Pflegekindwesen
@@ -1508,8 +1504,8 @@ neuen eidgenössischen Kindschaftsrechts
 8. Provisorische Ausführungsbestimmungen vom 16. Dezember 1980 zu
 den Artikeln 397a ff. ZGB betreffend die fürsorgerische Freiheitsentziehung
 ___________
-51
 52
+53
 
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 RB 9.2111
@@ -1535,19 +1531,19 @@ Inkrafttreten
 
 1 Dieses Gesetz unterliegt der Volksabstimmung. Es bedarf der Genehmi-
 
-gung durch den Bundesrat 53 .
-2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 54 .
+gung durch den Bundesrat 54 .
+2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 55 .
 
 Im Namen des Volkes
 Der Landammann: Carlo Dittli
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-53
+54
 
 Vom Bundesrat genehmigt am 10. November 1989.
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1990
 (AB vom 22. November 1989).
-54
+55
 
 28
