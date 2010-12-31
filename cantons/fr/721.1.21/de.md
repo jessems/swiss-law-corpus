@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/23554/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ die
 Wiederbevölkerung des durch ein immer intensiveres Sammeln bedrohten
 Bestandes.
 Die kantonale Kommission für Natur- und Heimatschutz hat das Ergebnis
-dieses Verbotes abgewogen. Sie kommt aber zum Schluss, dass diese
-Dauer zu kurz ist, um eine genügende Vermehrung sichergestellt zu haben.
+dieses Verbotes abgewogen. Sie kommt aber zum Schluss, dass diese Dauer
+zu kurz ist, um eine genügende Vermehrung sichergestellt zu haben.
 Um eine noch grössere Vermehrung des Weinbergschnecken-Bestandes zu
 ermöglichen und ein Verschwinden der Art zu verhindern, ist es
 gerechtfertigt, das Verbot für eine unbestimmte Dauer zu verlängern.
@@ -48,6 +48,7 @@ beschliesst:
 Art. 1
 Das Sammeln von Weinbergschnecken ist auf dem ganzen Gebiet des
 Kantons untersagt.
+
 1
 
 721.1.21
@@ -55,9 +56,10 @@ Art. 2
 Das Amt für Wald, Wild und Fischerei kann zu wissenschaftlichen oder
 Unterrichtszwecken Ausnahmen von diesem Verbot gestatten.
 Art. 3
-1 Die Wildhüter-Fischereiaufseher sind mit der Aufsicht über dieses
-Verbot beauftragt.
-2 Sie haben die Massnahmen zur Feststellung des Tatbestandes bei
+1 Die Wildhüter-Fischereiaufseher sind mit der Aufsicht über dieses Verbot
+
+beauftragt.
+Sie haben die Massnahmen zur Feststellung des Tatbestandes bei
 Übertretungen und zur Identifizierung der Fehlbaren zu ergreifen; sie
 müssen die Fehlbaren anzeigen.
 3 Sie sind insbesondere berechtigt, jederzeit:
@@ -69,13 +71,15 @@ gesammelten
 Weinbergschnecken
 zu
 beschlagnahmen.
+2
+
 Art. 4
 Wer gegen das Verbot nach Artikel 1 verstösst, wird mit Busse bestraft.
-Die Strafe wird vom Oberamtmann nach der Strafprozessordnung
-ausgesprochen.
+Die Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 Art. 5
 1 Dieser Beschluss tritt am 1. April 1981 in Kraft.
 2
+
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
