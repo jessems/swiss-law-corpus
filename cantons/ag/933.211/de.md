@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5408/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Jagdgesetz des Kantons Aargau (Jagdverordnung des
 Kantons Aargau, AJSV)
-Vom 23. September 2009 (Stand 1. Januar 2010)
+Vom 23. September 2009 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 5, 8 Abs. 3, 10, 11 Abs. 3 und 4, 14 Abs. 2, 16 Abs. 2, 17
@@ -426,76 +426,67 @@ oder abschiessen.
 4. Wildschaden 1)
 § 23
 Verhütungsmassnahmen (§ 21 AJSG)
-1 2)
+1 1)
 Massnahmen zur Verhütung von Wildschäden müssen zweckmässig und einer
 ordnungsgemässen Bewirtschaftung sowie Bejagung angepasst sein. Sie sollen dem
 Lebensraum, den Wechseln und den Fluchtwegen der Wildtiere Rechnung tragen.
 § 24
 Selbsthilfemassnahmen (§ 22 AJSG)
-1 3)
 Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die
 Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt,
 Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen
 Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften
 für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten
 Schaden.
-2 4)
+2 1)
 Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
 a)
 Dachs, Fuchs, Steinmarder, Marderhund und Waschbär (Haarraubwild),
 b)
 Rabenkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte
 Haustaube, Haussperling, Star und Amsel (Vögel).
-3 5)
+3 1)
 In Wohn- und Ökonomiegebäuden und deren nächster Umgebung, nicht aber im
 Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig.
-4 6)
+4 1)
 In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-,
 Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im
 Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
+5 1)
+Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss
+Absatz 4 sind mit der zuständigen Jagdgesellschaft abzusprechen.
+1 1)
+
 1)
-2)
-3)
-4)
-5)
-6)
 
 8
 
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 
 933.211
-5 1)
+6 1)
 
-Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz
-4 sind mit der zuständigen Jagdgesellschaft abzusprechen.
-6 2)
 Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen,
 Munition und sonstigen Hilfsmittel zulässig.
 § 25
 Bagatellschaden (§ 23 AJSG)
-1 3)
+1 1)
 Als Bagatellschaden gilt ein Schaden, der Fr. 100.– im Einzelfall nicht überschreitet.
 § 26
 Abgeltung und Beiträge (§ 25 AJSG)
-1 4)
 Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes
 bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton
 Abgeltungen.
-2 5)
+2 1)
 Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der
 Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des
 Zaunmaterials.
-3 6)
+3 1)
 Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei
 deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden
 berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der
 Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
+1 1)
 
 5. Jagdaufsicht
 § 27
@@ -516,25 +507,7 @@ c)
 Beratung der Grundeigentümerinnen und Grundeigentümer beziehungsweise
 der für die Bewirtschaftung des Grundeigentums zuständigen Personen in der
 Anwendung von Verhütungs- und Selbsthilfemassnahmen,
-1)
-2)
-3)
-4)
-5)
-6)
-
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-
-9
-
-933.211
 d)
-
 Unterstützung der Jagdgesellschaften bei der Kontrolle der Jagdpässe und
 Jagdkarten,
 e)
@@ -543,7 +516,13 @@ mit Wildtieren, insbesondere bei Unfällen mit Wildtieren.
 2
 Jagdaufseherinnen und Jagdaufseher nehmen an den Weiterbildungskursen gemäss
 § 33 Abs. 1 AJSG teil.
+1)
 
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+
+9
+
+933.211
 6. Bildung und Information
 § 28
 
@@ -587,6 +566,7 @@ Anzeige bringen.
 10
 
 933.211
+
 8. Schlussbestimmungen
 § 31
 Publikation, Inkrafttreten
