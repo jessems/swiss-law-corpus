@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "780"
 title: "Loi d'introduction de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/63740/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12170"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ d'introduction de la loi fédérale sur la surveillance
 de la correspondance par poste et télécommunication
 (LI-LSCPT)
 
+Etat au
+er
+1 janvier 2011
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la surveillance de la correspondance par poste et
 télécommunication (LSCPT), du 6 octobre 20001);
@@ -27,35 +31,36 @@ décrète:
 
 But
 
-Article premier 1La présente loi désigne les autorités cantonales
+Article premier2) 1La présente loi désigne les autorités cantonales
 compétentes pour l'application des dispositions de la loi fédérale sur la
 surveillance de la correspondance par poste et télécommunication (LSCPT),
 du 6 octobre 2000.
 2
 
-Elle détermine la procédure applicable.
+Abrogé
 
 Officiers de la
 police cantonale
 
-Art. 2 Les officiers de la police cantonale sont compétents pour ordonner une
-surveillance en dehors d'une procédure pénale, au sens de l'article 3a LSCPT.
+Art. 23) Les officiers de la police cantonale sont compétents pour ordonner
+une surveillance en dehors d'une procédure pénale.
 
-Chambre
-d'accusation
+Tribunal des
+mesures de
+contrainte
 
-Art. 3 Le président de la Chambre d'accusation est l'autorité judiciaire
-compétente pour autoriser la surveillance, au sens de l'article 7 LSCPT.
+Art. 34) Le Tribunal des mesures de contrainte est l'autorité judiciaire
+compétente pour autoriser la surveillance.
 
-Voies de droit
+Autorité de recours Art. 45)
+en matière pénale
 
-Art. 4 1La personne ayant fait l'objet de la surveillance peut, aux conditions
-de l'article 10, alinéa 5, LSCPT, faire recours au département désigné par le
-Conseil d'Etat, puis au Tribunal administratif.
+L'autorité de recours en matière pénale est désignée comme autorité
+de recours.
 2
 
-Pour le surplus, la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19792), est applicable.
+Abrogé
+
 Référendum
 facultatif
 
@@ -77,10 +82,22 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 15 octobre 2008.
 L'entrée en vigueur est fixée avec effet au 1er novembre 2008.
 
-FO 2008 No 43
+o
+
+FO 2008 N 43
 1)
 RS 780.1
 2)
-RSN 152.130
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+3)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+4)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+5)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 1
