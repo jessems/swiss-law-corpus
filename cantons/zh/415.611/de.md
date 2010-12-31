@@ -1,386 +1,381 @@
 ---
 jurisdiction: "ZH"
 number: "415.611"
-title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Angewandter Ethik an der Philosophischen und der Theologischen Fakultät der Universität Zürich"
+title: "Verordnung über die Weiterbildungsstudiengänge CASin Biomedical Ethics sowie DAS und MAS in Applied Ethics an der Philosophischen und der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2007-09-15"
-source: "https://www.lexfind.ch/tolv/121005/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21898"
 format: "pdf"
 ---
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
 415.611
 
 Verordnung
-über die Weiterbildungsstudiengänge CAS, DAS und
-MAS in Angewandter Ethik an der Philosophischen
-und der Theologischen Fakultät der Universität
-Zürich
-(vom 20. August 2007)1
+über die Weiterbildungsstudiengänge CAS
+in Biomedical Ethics sowie DAS und MAS in Applied
+Ethics an der Philosophischen und der Theologischen
+Fakultät der Universität Zürich
+(vom 4. Oktober 2010)1, 2
 Der Universitätsrat beschliesst:
 
 I. Grundlagen
-§ 1. Die Trägerschaft der Weiterbildungsstudiengänge in Ange- Trägerschaft
-wandter Ethik obliegt der Philosophischen und der Theologischen
-Fakultät der Universität Zürich, wobei die Philosophische Fakultät die
-Federführung übernimmt.
-§ 2. Die Philosophische Fakultät der Universität Zürich verleiht Verliehene
-folgende Abschlüsse bzw. Titel als Ausweise über erfolgreich abge- Abschlüsse
-und Titel
-schlossene Weiterbildungsstudiengänge:
-a. Certificate of Advanced Studies der Universität Zürich in Medical
-Ethics (CAS in Medical Ethics),
-b. Diploma of Advanced Studies der Universität Zürich in Law and
-Business Ethics (DAS in Law and Business Ethics),
-c. Master of Advanced Studies der Universität Zürich in Applied
-Ethics (MAS in Applied Ethics).
-§ 3. Die Weiterbildungsstudiengänge in Angewandter Ethik stel- Zielsetzung
-len berufsbegleitende universitäre Weiterbildungen dar mit der
-generellen Zielsetzung, fundierte Kenntnisse der Methoden, Fragestellungen und Positionen Angewandter Ethik zu vermitteln und Kompetenzen zur sorgfältigen Analyse und eigenständigen Beurteilung
-ethischer Probleme einzuüben.
-§ 4. Der Weiterbildungsstudiengang CAS in Medical Ethics rich- CAS in Medical
-tet sich insbesondere an Personen, die im Gesundheitswesen tätig sind. Ethics
-Nach Abschluss des Grundlagensemesters werden im zweiten Semester medizinische Fragestellungen anhand konkreter Fallbeispiele thematisiert. Der Studiengang wird in enger Zusammenarbeit mit dem
-Lehrstuhl für Biomedizinische Ethik der Medizinischen Fakultät der
-Universität Zürich angeboten.
+§ 1. Diese Verordnung regelt die Durchführung und die Orga- Anwendungsnisation der Weiterbildungsstudiengänge CAS in Biomedical Ethics bereich
+sowie DAS und MAS in Applied Ethics an der Philosophischen und
+der Theologischen Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
+§ 2. Die Trägerschaft obliegt der Philosophischen und der Theo- Trägerschaft
+logischen Fakultät der Universität Zürich, wobei die Philosophische
+Fakultät die Federführung übernimmt.
+§ 3. 1 Die Fakultäten verleihen gemeinsam folgende Abschlüsse Verliehene Titel
+bzw. Titel als Ausweise über erfolgreich abgeschlossene Studiengänge: und Abschlüsse
+a. Certificate of Advanced Studies UZH in Biomedical Ethics (CAS,
+15 ECTS Credits),
+b. Diploma of Advanced Studies UZH in Applied Ethics (DAS, 30
+ECTS Credits),
+c. Master of Advanced Studies UZH in Applied Ethics (MAS, 60
+ECTS Credits).
+2 Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben Credits beruhen, ist nicht möglich. Beim Erwerb eines DAS
+oder MAS wird das zuvor ausgestellte Zertifikat oder Diplom aberkannt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 1
 
 415.611
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
-DAS in Law and
-Business Ethics
+Zielsetzung
 
-§ 5. Der Weiterbildungsstudiengang DAS in Law and Business
-Ethics richtet sich insbesondere an Personen, die sich für rechts- und
-wirtschaftsethische Fragestellungen interessieren, und wird in Kooperation mit Juristinnen und Juristen sowie Ökonominnen und Ökonomen angeboten. Nach dem Grundlagensemester werden vornehmlich
-praxisorientierte Problemstellungen aus den Bereichen der Rechtsund Wirtschaftsethik thematisiert.
+§ 4. 1 Die Studiengänge verfolgen das Ziel, im Rahmen einer wissenschaftlich anspruchsvollen Ausbildung in Angewandter Ethik fundierte Kompetenzen zu einer methodisch kontrollierten Analyse und
+Beurteilung ethischer Probleme zu vermitteln. Sie richten sich insbesondere an Personen, die in ihrem beruflichen Alltag mit ethischen
+Problemen konfrontiert sind und eine universitäre Weiterbildung in
+Angewandter Ethik anstreben.
+2 Die Studiengänge verbinden akademische Lehre und Forschung
+mit Praxis und fördern gleichzeitig fachliche, methodische sowie soziale
+Kompetenzen.
 
-MAS in Applied
-Ethics
+Zulassung
+zu den Studiengängen
 
-§ 6. Der Weiterbildungsstudiengang MAS in Applied Ethics bietet eine umfassende Ausbildung in der Methodik der Angewandten
-Ethik und einen breiten Überblick über diverse Bereichsethiken und
-vermittelt Kompetenzen zur sorgfältigen Analyse und eigenständigen
-Beurteilung ethischer Probleme. Er richtet sich an Personen, die in
-ihrem beruflichen Alltag mit ethischen Fragestellungen konfrontiert
-sind und sich eine sachgemässe, professionelle Ethikausbildung wünschen.
+§ 5. 1 Die Teilnehmerinnen und Teilnehmer verfügen über einen
+Hochschulabschluss auf Masterstufe sowie Berufserfahrung. In Ausnahmefällen können Personen mit einem Hochschulbachelor sowie
+spezifischer Berufserfahrung oder mit einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet die
+Studiengangleiterin oder der Studiengangleiter «sur dossier» und abschliessend. Sie oder er kann für Studienbewerberinnen und -bewerber,
+welche ausnahmsweise aufgrund vergleichbarer Qualifikationen zugelassen werden sollen, die Zulassung von einem erfolgreichen Aufnahmegespräch abhängig machen.
+2 Ein Übertritt von einem in den anderen Studiengang ist in begründeten Fällen auf Antrag an den Leitenden Ausschuss möglich. Der
+Leitende Ausschuss kann den Übertritt von der Erfüllung zusätzlicher
+Auflagen oder Bedingungen abhängig machen.
+3 Einzelne Module oder Teile davon können einem weiteren Personenkreis der universitären und ausseruniversitären Öffentlichkeit
+zugänglich gemacht werden. Der Besuch einzelner Module führt nicht
+zu einem Abschluss.
+4 Pro Modul werden in der Regel 50 Weiterbildungsstudierende zugelassen. Diese werden an der Philosophischen Fakultät der Universität Zürich immatrikuliert bzw. registriert.
+5 Die Studiengangleiterin oder der Studiengangleiter erlässt die
+Richtlinien, nach welchen das Aufnahmeverfahren geregelt wird.
+6 Es besteht kein Anspruch auf Zulassung.
 
-Wechsel des
-Studienziels
+II. Organisation
+Fakultäten
 
-§ 7. 1 Die Teilnehmenden legen ihr Ausbildungsziel und den
-angestrebten Abschluss bzw. Titel bei der Anmeldung fest.
-2 Ein Wechsel des Studienziels ist nur in begründeten Fällen auf
-Antrag an die Studienleitung sowie bei Vorliegen sämtlicher für das
-neue Studienziel notwendiger Voraussetzungen möglich. Die Studienleitung kann den Wechsel von der Erfüllung zusätzlicher Auflagen
-oder Bedingungen abhängig machen. Sie erlässt die ausführenden
-Bestimmungen.
-3 Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben Kreditpunkten beruhen, ist nicht möglich. Beim Erwerb eines
-DAS in Law and Business Ethics oder MAS in Applied Ethics wird das
-zuvor ausgestellte Zertifikat oder Diplom aberkannt. Allfällige bereits
-ausgestellte Urkunden werden eingezogen.
-
-Zulassung zum
-Grundlagenstudium
-
-§ 8. 1 Sämtliche Studiengänge beginnen alle zwei Jahre mit einem
-neuen Weiterbildungszyklus. Die Zulassung richtet sich nach dem
-gewählten Studienziel.
-2 Sie bauen auf demselben obligatorischen Grundlagensemester auf,
-in welchem die Studierenden Grundkenntnisse der allgemeinen Ethik,
-einen Überblick über die angewandte Ethik sowie Grundkenntnisse
-der philosophischen Propädeutik erwerben. Insgesamt müssen in diesem
-Grundlagensemester mindestens 9 Kreditpunkte erworben werden.
+§ 6. 1 Die Philosophische und die Theologische Fakultät üben die
+Aufsicht über die Studiengänge aus. Die Studiengänge unterliegen den
+Qualitätsanforderungen der Universität Zürich.
 
 2
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
 415.611
 
-3 Nach erfolgreichem Abschluss des Grundlagensemesters bestehen folgende Möglichkeiten:
-a. Erwerb entweder des CAS in Medical Ethics (insgesamt 15 KP)
-oder
-b. Erwerb des DAS in Law and Business Ethics (insgesamt 30 KP)
-oder
-c. Erwerb des MAS in Applied Ethics (insgesamt 60 KP).
+2 Die beiden Fakultäten verleihen die Abschlüsse «Certificate of
+Advanced Studies UZH in Biomedical Ethics» und «Diploma of Advanced Studies UZH in Applied Ethics» sowie den Titel «Master of
+Advanced Studies UZH in Applied Ethics».
 
-§ 9. 1 Die Zulassung zum Weiterbildungsstudiengang MAS in Zulassung zum
-Applied Ethics erfordert einen international anerkannten Universi- MAS-Studientäts- oder Fachhochschulabschluss auf der Stufe eines Masters sowie gang
-entsprechende Berufspraxis. In Ausnahmefällen können qualifizierte
-Personen mit entsprechender Berufspraxis zugelassen werden.
-2 Die Studienleitung entscheidet über die Aufnahme einer Kandidatin oder eines Kandidaten.
-3 Sie erlässt ausführende Bestimmungen, welche die Zulassung zum
-MAS-Studiengang regeln.
-§ 10. 1 Diplom- sowie Zertifikatsstudiengänge richten sich in der Zulassung zum
-Regel an Personen mit einem universitären Lizentiats- oder Master- Diplom- oder
-abschluss oder einem Fachhochschulmaster sowie mit Berufspraxis. In Zertifikatsstudiengang
-Ausnahmefällen können auch Personen mit vergleichbarer Qualifikation sowie entsprechender Berufspraxis zugelassen werden.
-2 Die Studienleitung der Weiterbildungsstudiengänge entscheidet
-über die Aufnahme einer Kandidatin oder eines Kandidaten.
-3 Sie erlässt ausführende Bestimmungen, welche die Zulassung zu
-den Studiengängen regeln.
-§ 11. 1 Der Besuch einzelner Module ist ausschliesslich bei genü- Besuch einzelgend freien Plätzen und auf Antrag bei der Studienleitung hin möglich. ner Module
-Über die Annahme des Antrags entscheidet die Studienleitung.
-2 Der Besuch einzelner Module ausserhalb eines der drei regulären
-Weiterbildungsstudiengänge kann nicht zum Erwerb von Kreditpunkten für einen späteren Abschluss genutzt werden.
-3 Für den Besuch einzelner Module stellt die Studienleitung entsprechende Bestätigungen aus.
+§ 7. 1 Der Leitende Ausschuss besteht aus den Mitgliedern des Leitender
+Leitungsausschusses des Ethik-Zentrums der Universität Zürich. Die Ausschuss
+Studiengangleiterin bzw. der Studiengangleiter nimmt an den Sitzungen teil.
+2 Der Leitende Ausschuss hat insbesondere folgende Aufgaben:
+a. Strategische Ausrichtung und Weiterentwicklung des Programms,
+b. Entscheid über das Lehrprogramm und die Zuordnung von ECTS
+Credits,
+c. Entscheid über die wissenschaftliche Kooperation mit anderen universitären Ethikinstituten,
+d. Ernennung der Studiengangleiterin oder des Studiengangleiters,
+e. Genehmigung des Budgets, der Studien- und Kursgelder, der Dozierendenhonorare und der Jahresrechnung sowie Bewilligung von
+Ausgaben ausserhalb des Budgets,
+f. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich3,
+g. Entscheid über die Annahme und die Vergabe von privaten Institutionen gestifteter Stipendien unter Berücksichtigung der Leitlinien der Stipendiengeber,
+h. Genehmigung des jährlichen Rechenschaftsberichts,
+i. Antrag an die Philosophische und die Theologische Fakultät zur
+Verleihung der Abschlüsse «Certificate of Advanced Studies UZH
+in Biomedical Ethics» und «Diploma of Advanced Studies UZH in
+Applied Ethics» sowie des Titels «Master of Advanced Studies
+UZH in Applied Ethics»,
+j. Nomination des Beirats.
+3 Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit
+diese nicht in die Zuständigkeit anderer Organe fallen.
+4 Der Leitende Ausschuss kann zur inhaltlichen Unterstützung einen
+Beirat aus Expertinnen oder Experten aus der Angewandten Ethik
+wählen.
+§ 8. 1 Der Beirat besteht aus mindestens drei Expertinnen oder Beirat
+Experten aus der Angewandten Ethik. Die Amtszeit der gewählten
+Mitglieder beträgt vier Jahre. Wiederwahl ist zulässig. Der Beirat konstituiert sich selbst.
 
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 3
 
 415.611
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
-II. Organisation
-Fakultäten
+2 Der Beirat hat beratende Funktion und unterstützt den Leitenden Ausschuss sowie die Studiengangleiterin oder den Studiengangleiter.
 
-§ 12. 1 Die Philosophische Fakultät der Universität Zürich übt in
-Zusammenarbeit mit der Theologischen Fakultät der Universität Zürich
-die Aufsicht über den Studiengang aus.
-2 Die Philosophische Fakultät verleiht das CAS in Medical Ethics,
-das DAS in Law and Business Ethics und den Titel MAS in Applied
-Ethics als Ausweise über erfolgreich abgeschlossene Weiterbildungsstudiengänge.
+Studiengangleiterin oder
+Studiengangleiter
 
-Patronat
-
-§ 13. 1 Das Patronat der Weiterbildungsstudiengänge obliegt dem
-Leitungsausschuss des Ethik-Zentrums der Universität Zürich.
-2 Das Patronat wählt die Studienleiterin oder den Studienleiter der
-Weiterbildungsstudiengänge des Ethik-Zentrums.
-3 Die Studienleitung wird jeweils auf die Dauer eines Weiterbildungszyklus gewählt. Es besteht die Möglichkeit zur mehrmaligen
-Wiederwahl.
-4 Das Patronat hat insbesondere folgende Aufgaben:
-a. Entscheid über den Aufbau der Studiengänge sowie deren Entwicklung,
-b. Entscheid über die wissenschaftliche Kooperation mit anderen universitären Ethikinstituten,
-c. Abnahme des Budgets sowie der Jahresrechnung der einzelnen
-Studiengänge,
-d. Entscheid über das Budget der einzelnen Studiengänge.
-
-Studienleitung
-
-§ 14. 1 Die Organisation und Leitung der einzelnen Studiengänge
-obliegt der Studienleiterin oder dem Studienleiter der Weiterbildungsstudiengänge in Angewandter Ethik.
-2 Die Studienleiterin oder der Studienleiter ist dem Patronat
-Rechenschaft schuldig und nimmt mit beratender Stimme an den
-Patronatssitzungen teil.
-3 Sie oder er hat insbesondere folgende Aufgaben:
-a. operationelle und administrative Führung der Studiengänge,
-b. Entscheid über die Zulassung der Studierenden,
-c. Vertretung der Studiengänge gegen aussen,
-d. Erarbeitung von Vorschlägen zur Entwicklung und Weiterentwicklung der Studiengänge zuhanden des Patronats,
-e. Organisation und Führung des Kreditpunktesystems,
-f. Antragstellung an die Trägerschaft auf die Erteilung der entsprechenden Zertifikate, Diplome und MAS-Titel,
+§ 9. 1 Die Studiengangleiterin oder der Studiengangleiter ist für
+die operationelle Führung der Weiterbildungsstudiengänge verantwortlich. Sie oder er vertritt die Studiengänge nach aussen.
+2 Die Studiengangleiterin oder der Studiengangleiter ist insbesondere verantwortlich für:
+a. Entscheid über die Zulassung von Teilnehmenden,
+b. Entscheid über ein abzulegendes Aufnahmegespräch,
+c. Beratung der Studierenden in Bezug auf den Weiterbildungsstudiengang und die damit verbundenen Studienleistungen,
+d. Abwicklung der Teilnehmendenadministration,
+e. Marktforschung und Ausarbeitung von Vorschlägen für Studienprogramme, Studiengelder und zur Qualitätssicherung,
+f. Entwicklung von Lehrkonzepten,
+g. Organisation und Führung des Kreditpunktesystems (ECTS),
+h. Entscheid über die Anerkennung von erbrachten Prüfungsleistungen,
+i. Entscheid über die Anrechnung von Kreditpunkten aus äquivalenten in- oder ausländischen Programmen,
+j. Wahl der Lehrpersonen und Erteilung der erforderlichen Aufträge,
+k. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozierenden,
+l. Förderung der Zusammenarbeit zwischen den Dozierenden,
+m. Regelung der Qualitätssicherung, insbesondere Bestimmung der
+Evaluationskriterien und der zu erreichenden Leistungsnachweise
+bzw. Festlegung der Kreditpunkte für die einzelnen Module,
+n. Evaluation der einzelnen Module sowie der gesamten Studiengänge,
+o. Erstellung des Budgets und der Rechnungen pro Jahr und Studiengang,
+p. Erstellung eines jährlichen Rechenschaftsberichtes,
+q. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter des
+Studienganges,
+r. Vorbereitung und Leitung der Sitzungen des Leitenden Ausschusses,
+s. Pflege des Kontaktes zu den Ehemaligen der Weiterbildung sowie
+mit der Wirtschaft und den entsprechenden Verbänden.
 
 4
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
 415.611
 
-g. Entscheid über Anerkennung von Vorleistungen der Bewerber
-und Bewerberinnen,
-h. Anstellung und Führung der Dozierenden sowie Tutoren und
-Tutorinnen der einzelnen Kurse sowie der weiteren Beteiligten
-sowie Pflege des Kontakts mit diesen,
-i. Regelung der Qualitätssicherung, insbesondere durch Bezeichnung
-der Supervisorinnen und Supervisoren, Organisation der Einzelund Gruppensupervisionen, Festlegung von Zulassungsprinzipien,
-Aufnahmekriterien, Aufnahmeverfahren, Evaluationskriterien und
-zu erreichende Prüfungsleistungen bzw. Kreditpunkte,
-k. Erstellung und Überwachung des Budgets und der Jahresrechnung
-zuhanden des Patronats, Festlegung der Kursgelder, der Dozierendenhonorare sowie Bewilligung von Ausgaben ausserhalb des
-Budgets.
-l. Erlass sämtlicher ausführender Bestimmungen.
-m. Periodische mündliche oder schriftliche Berichterstattung an das
-wissenschaftliche Patronat der Studiengänge.
-4 Die Studienleitung ist für alle Bereiche zuständig, soweit diese
-nicht in die Zuständigkeit eines anderen Organs fallen.
-§ 15. 1 Der Lehrkörper besteht aus Dozentinnen und Dozenten Lehrkörper
-der Universität Zürich sowie aus beigezogenen Hochschuldozentinnen und -dozenten.
-2 Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
-3 Für die Dozentinnen und Dozenten der Universität Zürich
-besteht weder ein Anspruch noch eine Verpflichtung zur Mitwirkung
-an der Weiterbildung.
-4 Die Mitwirkung der Dozentinnen und Dozenten der Universität
-wird nicht an deren Lehrverpflichtung angerechnet.
+3 Die Studiengangleiterin oder der Studiengangleiter kann einzelne
+Aufgaben an Mitglieder des Leitenden Ausschusses delegieren.
 
-III. Studiengänge
-§ 16. 1 Die Studienleistungen werden gemäss dem europäischen Kreditpunktesystem
+§ 10. 1 Der Lehrkörper besteht aus Dozierenden der Universität Lehrkörper
+Zürich sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und Fachpersonen aus der Angewandten Ethik. Die
+Kernthemen werden vorwiegend von Dozierenden der Universität
+Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet die
+inhaltliche Verbindung der Studiengänge mit der Forschung in Angewandter Ethik an der Universität Zürich.
+2 Der Lehrkörper wird für seine Tätigkeit angemessen entschädigt.
+3 Für die Dozierenden der Universität Zürich besteht weder ein
+Anspruch noch eine Verpflichtung zur Mitwirkung an den Weiterbildungsstudiengängen.
+
+III. Module, Leistungsnachweise und Kreditpunkte
+§ 11. 1 Die Studienleistungen werden gemäss dem Europäischen Kreditpunktesystem
 Kreditpunktesystem (ECTS) bemessen.
-2 Kreditpunkte (KP) werden für bestandene Module, für Lektürearbeit, für die angenommene Diplom- oder Masterarbeit, für Vorträge
-sowie für bestandene Prüfungen vergeben.
-3 Ein Kreditpunkt entspricht einer Arbeitsleistung von 30 Stunden.
-4 In Ausnahmefällen entscheidet die Studienleitung auf Antrag
-über die Anrechnung von maximal 10 Kreditpunkten aus einem äquivalenten in- oder ausländischen Programm.
-1. 10. 07 - 58
+2 Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module.
+Die Ziele und die Inhalte der Module werden in der Kursausschreibung beschrieben. Der Leitende Ausschuss kann Teile der Weiterbildungsstudiengänge an ausländischen Universitäten und Partnerinstitutionen durchführen.
+3 ECTS Credits werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben.
+4 Ein ECTS Credit entspricht einer Arbeitsleistung von etwa 30 Stunden.
+5 Auf Antrag entscheidet die Studiengangleiterin bzw. der Studiengangleiter über die Anrechnung von maximal 10 ECTS Credits aus
+einem äquivalenten in- oder ausländischen Programm an den MASStudiengang.
+§ 12. 1 Ein Modul gilt dann als bestanden, wenn der dazu gehörige LeistungsLeistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnach- nachweise
+weis besteht insbesondere aus:
+a. Mündlichen oder schriftlichen Prüfungen über den Stoff eines Moduls,
+b. Referaten im Rahmen eines Moduls,
+c. Schriftlichen Arbeiten und Übungen im Rahmen eines Moduls,
+d. Nachweisen von im Selbststudium erbrachten Studienleistungen.
+1. 1. 11 - 71
 
 5
 
 415.611
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
-Leistungsnachweise über
-die einzelnen
-Module
-
-§ 17. 1 Ein Modul gilt dann als bestanden, wenn der dazugehörige
-Leistungsnachweis mit Erfolg erbracht worden ist.
-2 Leistungsnachweise bestehen aus einer schriftlichen oder mündlichen Prüfung, aus einer schriftlichen Arbeit oder aus einem Vortrag.
-3 Die jeweilige Form des Leistungsnachweises wird von der
-Geschäftsleitung in Absprache mit den jeweiligen Dozierenden des
-Moduls festgelegt.
-4 Über das Bestehen eines Leistungsnachweises entscheidet die
-jeweilige Dozentin respektive der jeweilige Dozent des entsprechenden Moduls.
-5 Ein ungenügender Leistungsnachweis kann einmal am nächstmöglichen Termin wiederholt werden. Bei erneut ungenügender Leistung gilt er als definitiv nicht bestanden.
+2 Die jeweilige Form des Leistungsnachweises wird von der Studiengangleiterin oder dem Studiengangleiter in Absprache mit der
+zuständigen Dozentin oder dem zuständigen Dozenten festgelegt.
+3 Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechenden Veranstaltungen durchgeführt haben.
+4 Ein ungenügender Leistungsnachweis kann einmal am nächstmöglichen Termin, spätestens nach drei Monaten nach Kenntnis des
+Nichtbestehens, wiederholt werden. Andernfalls gilt er als definitiv
+nicht bestanden.
+5 Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann bezüglich der neu darin aufgeführten Leistungen innert
+einer Frist von 30 Tagen Einsprache beim Leitenden Ausschuss gemacht
+werden. Gegen den Entscheid des Leitenden Ausschusses ist ein Rekurs
+an die Rekurskommission der Zürcher Hochschulen innert 30 Tagen
+möglich.
 
 Abmeldung
-von Leistungsnachweisen
 
-§ 18. 1 Tritt vor Beginn oder während der Durchführung eines
-Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Studienleitung unverzüglich ein
-schriftliches, begründetes und mit einer entsprechenden Bestätigung
-(insbesondere ärztliches Zeugnis) versehenes Abmeldegesuch einzureichen.
-2 Wird das Abmeldegesuch von der Studienleitung nicht bewilligt,
-gilt der Leistungsnachweis als nicht bestanden.
+§ 13. 1 Tritt vor oder während der Erbringung eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer
+Verhinderungsgrund ein, ist der Studiengangleiterin oder dem Studiengangleiter unverzüglich ein schriftliches, begründetes und mit einer
+entsprechenden Bestätigung (insbesondere einem ärztlichem Zeugnis)
+versehenes Abmeldegesuch einzureichen. Im Zweifelsfall kann eine
+vertrauensärztliche Abklärung verlangt werden.
+2 Wird das Abmeldegesuch von der Studiengangleiterin oder vom
+Studiengangleiter abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
 3 Die verspätete Geltendmachung von Abmeldungsgründen, die
 sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
-4 Bleibt eine Weiterbildungsstudierende oder ein Weiterbildungsstudierender einem Leistungsnachweis unabgemeldet fern, gilt dieser
-als nicht bestanden.
+4 Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
 Benotung
 
-§ 19. 1 Die Prüfungsleistungen werden mit den Noten 6–1 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend.
-2 Die Benotung der Diplom- und Masterarbeiten erfolgt auf Grund
-zweier unabhängiger Gutachten von Sachverständigen des entsprechenden Fachgebietes, die als Dozierende im Rahmen des Studienganges tätig sind.
-3 Die Studienleitung entscheidet auf Antrag der oder des Prüfenden über die Bewertung der Prüfungen.
+§ 14. 1 Die Leistungsnachweise sowie die Abschlussarbeit werden
+mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig. Noten unter
+4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit
+«bestanden» oder «nicht bestanden» bewertet.
+2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
+Einzelnoten.
+
+Diploma
+Supplement
+
+§ 15. Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
 6
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
 415.611
 
-§ 20. 1 Bei Betrugshandlungen, insbesondere wenn jemand uner- Betrugslaubte Hilfsmittel verwendet, sich während der Durchführung eines handlungen
-Leistungsnachweises unerlaubterweise unterhält, die Diplom- oder
-Masterarbeit nicht selbstständig verfasst oder die Zulassung gestützt
-auf unrichtige oder unvollständige Angaben erwirkt hat, erklärt das
-Patronat den Leistungsnachweis oder die entsprechende Arbeit als
-nicht bestanden oder einen ausgestellten Ausweis als ungültig.
-2 Wurde auf Grund des ungültig erklärten Leistungsnachweises
-oder der Abschlussarbeit ein Titel gemäss § 1 verliehen, so wird dieser
-auf Grund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
-§ 21. 1 Der Zertifikatsstudiengang baut auf dem Grundlagen- Certificate of
-Advanced
-semester auf und dauert insgesamt 2 Semester.
-Studies in
-2 Das Zertifikat wird verliehen, wenn mindestens 15 Kreditpunkte
-Medical Ethics
-gemäss ECTS erworben sind.
-3 Studierende, denen das Zertifikat nicht verliehen wird, erhalten
-einen Nachweis über die im Grundlagensemester sowie im Zertifikatsstudiengang erbrachten Leistungen.
-§ 22. 1 Der Diplomstudiengang dauert 3–4 Semester.
-Diploma of
-2 Das Diplom wird verliehen, wenn nebst den 9 Kreditpunkten aus Advanced
-Studies in Law
-dem Grundlagensemester mindestens 13 weitere Kreditpunkte gemäss and Business
-ECTS erworben, die Diplomarbeit mit Erfolg angenommen sowie die Ethics
-mündliche Diplomprüfung bestanden worden ist.
-3 Studierende, denen das Diplom nicht verliehen wird, erhalten
-einen Nachweis über die im Grundlagensemester sowie im Diplomstudiengang erbrachten Leistungen.
-§ 23. 1 Die Diplomprüfung besteht aus einer Diplomarbeit (6 KP) Diplomprüfung
-sowie einer mündlichen Prüfung (2 KP).
-2 Zur 30 Minuten dauernden mündlichen Diplomprüfung wird
-zugelassen, wer insgesamt 20 Kreditpunkte erworben hat sowie die
-Diplomarbeit mit Erfolg abgegeben hat.
-3 Die Diplomarbeit wird entweder angenommen oder zur einmaligen Überarbeitung innert einer Frist von maximal zwei Monaten zurückgewiesen. Eine wiederum als ungenügend qualifizierte Diplomarbeit wird definitiv abgelehnt.
-4 Die mündliche Prüfung kann einmal wiederholt werden.
-5 Die Diplomprüfung gilt als bestanden, wenn die Diplomarbeit
-angenommen sowie die mündliche Prüfung bestanden worden ist.
+§ 16. 1 Bei Betrugshandlungen, insbesondere bei der Verwendung Betrugsunerlaubter Hilfsmittel, bei Plagiaten oder bei unrichtigen oder unvoll- handlungen
+ständigen Angaben zur Zulassung, erklärt die Studiengangleitung den
+Leistungsnachweis oder die entsprechende Arbeit als nicht bestanden
+oder einen ausgestellten Ausweis als ungültig.
+2 Wurde aufgrund eines als ungültig erklärten Leistungsnachweises
+oder einer Arbeit ein Titel bzw. ein Abschluss gemäss § 3 verliehen, so
+wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig
+bereits ausgestellte Urkunden werden eingezogen.
 
-1. 10. 07 - 58
+IV. Studienabschluss
+§ 17. 1 Der CAS-Studiengang umfasst 15 bis 30 Tage und dauert Certificate
+2 Semester. Der Leitende Ausschuss legt in den ausführenden Bestim- of Advanced
+Studies UZH
+mungen die möglichen Schwerpunktrichtungen fest.
+in Biomedical
+2 Das Zertifikat wird verliehen, wenn mindestens 15 ECTS Credits Ethics (CAS
+erworben und die Studiengebühren vollumfänglich geleistet wurden. UZH in Biomedical Ethics)
+3 Studierende, denen das Zertifikat nicht verliehen wird, erhalten
+einen Nachweis über die erbrachten Leistungen.
+§ 18. 1 Der DAS-Studiengang umfasst 20 bis 50 Tage und eine Diploma
+DAS-Abschlussarbeit. Er dauert 3 bis 4 Semester. Der Leitende Aus- of Advanced
+UZH
+schuss legt in den ausführenden Bestimmungen die möglichen Schwer- Studies
+in Applied
+punktrichtungen fest.
+Ethics (DAS
+2 Das Diplom wird verliehen, wenn mindestens 30 ECTS Credits UZH in Applied
+Ethics)
+erworben sind, die DAS-Abschlussarbeit mit Erfolg bestanden wurde
+und die Studiengebühren vollumfänglich geleistet wurden.
+3 Studierenden, denen das Diplom nicht verliehen wird, erhalten
+einen Nachweis oder gegebenenfalls ein Zertifikat über die erbrachten
+Leistungen.
+§ 19. 1 Die DAS-Abschlussarbeit besteht aus einer wissenschaft- DAS-Abschlusslichen Abhandlung im Themenbereich der gewählten Schwerpunkt- arbeit
+richtung. Sie ergibt 5 ECTS Credits.
+2 Die DAS-Abschlussarbeit wird entweder angenommen oder, falls
+sie ungenügend ist, zur einmaligen Verbesserung innerhalb von zwei
+Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte
+Arbeit wird definitiv abgelehnt.
+3 Die DAS-Abschlussarbeit wird von einer Dozentin oder einem
+Dozenten betreut.
+
+1. 1. 11 - 71
 
 7
 
 415.611
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
-Master of
-Advanced
-Studies in
-Applied Ethics
+Master
+of Advanced
+Studies UZH
+in Applied
+Ethics (MAS
+UZH in Applied
+Ethics)
 
-§ 24. 1 Der MAS-Studiengang dauert 4–5 Semester.
-2 Für den Titel MAS in Applied Ethics müssen nebst den 9 Kreditpunkten aus dem Grundlagensemester mindestens 37 Kreditpunkte
-gemäss ECTS erworben und muss das MAS-Examen bestanden worden sein.
+§ 20. 1 Der MAS-Studiengang umfasst 40 bis 80 Tage und eine
+MAS-Abschlussarbeit. Er dauert 4 Semester.
+2 Der MAS-Titel wird verliehen, wenn mindestens 60 ECTS Credits
+erworben sind und die MAS-Abschlussarbeit mit Erfolg bestanden
+wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
 3 Studierende, denen der Titel nicht verliehen wird, erhalten einen
-Nachweis über die im Grundlagensemester sowie im Masterstudiengang erbrachten Leistungen.
+Nachweis oder gegebenenfalls ein Diplom oder Zertifikat über die
+erbrachten Leistungen.
 
-MAS-Examen
+MAS-Abschlussarbeit
 
-§ 25. 1 Das MAS-Examen besteht aus einer Master-Arbeit (12 KP)
-sowie einer mündlichen Prüfung (2 KP).
-2 Zum MAS-Examen zugelassen wird, wer insgesamt 46 Kreditpunkte erworben hat.
-3 Die Master-Arbeit wird entweder angenommen oder, falls sie
-ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal
+§ 21. 1 Die MAS-Abschlussarbeit besteht aus einer wissenschaftlichen Abhandlung im Bereich der angewandten Ethik. Sie ergibt
+15 ECTS Credits.
+2 Die MAS-Abschlussarbeit wird entweder angenommen oder,
+falls sie ungenügend ist, zur einmaligen Verbesserung innerhalb von
 drei Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
-4 Zur mündlichen Prüfung (30 Minuten) wird zugelassen, wer eine
-mindestens als genügend bewertete Master-Arbeit eingereicht hat.
-5 Eine ungenügende Prüfung kann innerhalb von maximal drei Monaten einmal wiederholt werden. Wird sie wiederum als ungenügend
-qualifiziert, gilt sie als definitiv nicht bestanden.
-6 Das MAS-Examen gilt als bestanden, wenn die Master-Arbeit
-angenommen sowie die mündliche Prüfung bestanden worden ist.
+3 Die MAS-Abschlussarbeit wird von einer Dozentin oder einem
+Dozenten betreut.
 
-Finanzen
+V. Finanzen
+Studiengebühren
 
-§ 26. 1 Die Studiengänge sind kostendeckend durchzuführen.
-2 Das Studiengeld für den gesamten Studiengang MAS in Applied
-Ethics beträgt zwischen Fr. 12 000 und Fr. 22 000.
-3 Das Studiengeld für das gesamte Programm DAS in Law and
-Business Ethics beträgt zwischen Fr. 9000 und Fr. 18 000.
-4 Das Studiengeld für das gesamte Programm CAS in Medical
-Ethics beträgt zwischen Fr. 6000 und Fr. 12 000.
-5 Das Kursgeld für das Grundlagensemester beträgt zwischen
-Fr. 2000 und Fr. 6000.
-6 Bei einem Wechsel des Studienganges ist das jeweils für den neu
-gewählten Studiengang festgelegte Studiengeld massgebend.
-7 Sämtliche Gebühren sind im Studiengeld eingeschlossen.
-8 Die Rechnungsführung richtet sich nach dem Finanzreglement
-der Universität Zürich2.
+§ 22. 1 Die Studiengänge sind kostendeckend durchzuführen. Der
+Leitende Ausschuss setzt zur Erreichung der Kostendeckung die minimal erforderliche Zahl der Studierenden fest.
+2 Die Kosten werden von den Studierenden und den Teilnehmenden einzelner Module oder Teilen davon sowie von allfälligen Sponsoren getragen.
+3 Die Studiengebühren für den CAS-Studiengang betragen zwischen
+Fr. 8000 und 14 000.
+4 Die Studiengebühren für den DAS-Studiengang betragen zwischen
+Fr. 12 000 und 20 000.
+5 Die Studiengebühren für den MAS-Studiengang betragen zwischen
+Fr. 16 000 und 24 000.
+6 Die Kursgebühren für Besuche einzelner Kurse oder Module werden vom Leitenden Ausschuss festgelegt.
+7 Bei einem Wechsel des Weiterbildungsstudienganges sind die
+jeweils für den neu gewählten Studiengang festgelegten Studiengebühren massgebend.
 
 8
 
-Weiterbildungsstudiengänge in Angewandter Ethik – V
+Biomedical Ethics und Applied Ethics – Verordnung
 
 415.611
 
-§ 27. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von Rücktritt
-30 Tagen vom Programm ohne Kostenfolge zurückgetreten werden.
-2 Danach gilt das gesamte Kursgeld als geschuldet. Bei einem späteren Rücktritt wird das Kursgeld nicht zurückerstattet.
+8 Die Studiengebühren können auf Antrag an den Leitenden Ausschuss ganz oder teilweise erlassen werden. Es besteht kein Anspruch
+auf Reduktion der Studiengebühren bei einer genehmigten Teildispensation aufgrund der Anrechnung von Studienleistungen aus äquivalenten in- oder ausländischen Ausbildungen.
+9 In den Studiengebühren sind mit Ausnahme der nicht während
+des Studiengangs abgegebenen Lehrmittel sämtliche Gebühren eingeschlossen.
+10 Die Rechnungsführung richtet sich nach dem Finanzreglement
+der Universität Zürich3.
 
-IV. Schluss- und Übergangsbestimmungen
-§ 28. Das Reglement über das Nachdiplomstudium in Ange- Aufhebung biswandter Ethik an der Theologischen und der Philosophischen Fakultät herigen Rechts
-der Universität Zürich vom 25. November 2002 wird aufgehoben.
-§ 29. Diese Verordnung tritt am 15. September 2007 in Kraft.
+§ 23. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von Rücktritt
+10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden.
+Danach gelten die gesamten Studiengebühren als geschuldet. Bei
+einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
+2 Kursgebühren für den Besuch von einzelnen Modulen oder Teilen
+davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
+
+VI. Schluss- und Übergangsbestimmungen
+§ 24. 1 Die vorliegende Verordnung gilt für alle Studierenden, die Inkrafttreten
+für die ab 2011 durchgeführten Studiengänge aufgenommen werden.
+2 Für alle übrigen Studierenden gilt die Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Angewandter Ethik
+an der Philosophischen und der Theologischen Fakultät der Universität Zürich vom 20. August 2007. Diese wird aufgehoben, sobald die
+resp. der letzte Studierende gemäss alter Verordnung abgeschlossen
+hat.
 
 1
+
+OS 65, 731; Begründung siehe ABl 2010, 2229.
+Inkrafttreten: 1. Januar 2011.
+3 LS 415.112.
 2
 
-Inkrafttreten
-
-OS 62, 380.
-LS 415.112.
-
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 9
