@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/8"
 title: "Radroutengesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36141/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/36143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7224"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ deren Gebiet sie führt.
 
 1) GS VII C/11/1
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 1
 
@@ -68,16 +68,17 @@ Art. 5
 Radroutenkonzept
 Die Landsgemeinde stimmt dem Radroutenkonzept mit der im Anhang zum
 Gesetz enthaltenen generellen Linienführung zu.
-Art. 6 *
+Art. 6*
 Finanzierung
-1
-Zur Finanzierung der Ausbaukosten stehen die Nettoeinnahmen aus den
+1 Zur Finanzierung der Ausbaukosten stehen die Nettoeinnahmen aus den
+
 Fahrradtaxen zur Verfügung. Reichen sie nicht aus, kann der Landrat weitere Mittel aus der laufenden Rechnung beschliessen.
 2 Die jährlichen Bauprogramme sind dem Landrat zur Genehmigung vorzulegen.
-
-Art. 7 *
+Art. 7*
 Rechtsschutz
-Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.1)
+Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine
+Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz 1) und bei Verfügungen, die in koordinierten Verfahren zu erlassen
+sind, nach dem Raumentwicklungs- und Baugesetz 2).
 Art. 8
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 1984 in Kraft.
@@ -89,10 +90,13 @@ LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 219)
 (Art. 7) in Kraft ab 1. Oktober 1987
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
-Art. 7 in Kraft ab sofort (RVO)
-
+(SBE 10. Bd. Heft 1 S. 58)
+(Art. 7) in Kraft ab sofort (RVO)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 380)
+Art. 7 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
 1) GS III G/1
+2) GS VII B/1/1
 
 2
 
@@ -218,8 +222,9 @@ Gemeindestrasse
 Fussweg
 private Güterstrasse1)
 
-1) Neue Linienführung: ab Alpenbrückli links der Linth bzw. rechtsseitig entlang der
+1)
 
+Neue Linienführung: ab Alpenbrückli links der Linth bzw. rechtsseitig entlang der
 Bahnlinie und durchs Rollengut bis zur Linthbrücke in Netstal (LG 2. 5. 1999)
 
 1. 7. 2000 – 25
