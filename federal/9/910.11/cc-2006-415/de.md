@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20100701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV-BLW)
-vom 16. Juni 2006 (Stand am 1. Juli 2010)
+vom 16. Juni 2006 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -78,10 +78,7 @@ SR 916.01
 
 Landwirtschaft
 
-2 Für Kontrollen im Zusammenhang mit der Ausstellung eines Austauschpflanzen-
-
-passes oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie für Pflanzenschutzkontrollen an der Grenze gilt Artikel 48 der Pflanzenschutzverordnung vom
-28. Februar 20018.
+2 …8
 3 …9
 
 Art. 3a10
@@ -120,7 +117,11 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 18. Oktober 200013 über Gebühren des Bundesamtes für
 Landwirtschaft wird aufgehoben.
+Art. 7
 
+Inkrafttreten
+
+Diese Verordnung tritt am 1. August 2006 in Kraft.
 8
 9
 10
@@ -130,7 +131,8 @@ Landwirtschaft wird aufgehoben.
 
 2
 
-SR 916.20
+Aufgehoben durch Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 6167, 2011 1197).
 Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010
 (AS 2010 2315).
 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
@@ -142,23 +144,11 @@ Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 [AS 2000 2698, 2001 1191 Art. 51 Ziff. 5, 2003 152 Ziff. II 5319,
 2005 3035 Art. 69 Ziff. 1]
 
+910.11
+
 Gebühren des Bundesamtes für Landwirtschaft
 
-Art. 7
-
-910.11
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. August 2006 in Kraft.
-
-3
-
-910.11
-
-Landwirtschaft
-
-Anhang 1
+Anhang 114
 (Art. 4 Abs. 1)
 
 Gebühren für Dienstleistungen und Verfügungen
@@ -167,7 +157,7 @@ Franken
 
 1
 
-Bio-Verordnung vom 22. September 199714:
+Bio-Verordnung vom 22. September 199715:
 
 1.1
 
@@ -197,14 +187,14 @@ Prüfung zur Verlängerung von erteilten Bewilligungen
 
 Ausstellen eines Nachweises gemäss Artikel 16b Absatz 2
 Buchstabe b der Verordnung des EVD vom
-22. September 199715 über die biologische Landwirtschaft
+22. September 199716 über die biologische Landwirtschaft
 
 50
 
 2
 
 Landwirtschaftliche Zonen-Verordnung vom
-7. Dezember 199816:
+7. Dezember 199817:
 
 2.1
 
@@ -227,7 +217,7 @@ der Zonengrenzen (Art. 6); mehrere Gesuchsteller
 2.3
 3
 
-Verordnung des BLW vom 7. Dezember 199817
+Verordnung des BLW vom 7. Dezember 199818
 über die Kontrolle von Traubenmosten, Traubensäften
 und Weinen für die Ausfuhr:
 
@@ -245,6 +235,27 @@ vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b)
 
 250
 
+14
+15
+16
+17
+18
+
+Bereinigt gemäss Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010, in
+Kraft seit 1. Jan. 2011 (AS 2010 6167).
+SR 910.18
+SR 910.181
+SR 912.1
+SR 916.145.211
+
+3
+
+910.11
+
+Landwirtschaft
+
+Franken
+
 3.3
 
 Zusätzliche Analysen (Art. 2 Abs. 2)
@@ -254,27 +265,9 @@ b. Asche allein, Gravimetrie
 150
 80
 
-14
-15
-16
-17
-
 4
 
-SR 910.18
-SR 910.181
-SR 912.1
-SR 916.145.211
-
-Gebühren des Bundesamtes für Landwirtschaft
-
-910.11
-
-Franken
-
-4
-
-Saatgutverordnung vom 7. Dezember 199818:
+Saatgutverordnung vom 7. Dezember 199819:
 
 4.1
 
@@ -302,7 +295,7 @@ b. Klee- und Gräserarten
 5
 
 Saat- und Pflanzgut-Verordnung des EVD vom
-7. Dezember 199819:
+7. Dezember 199820:
 
 5.1
 
@@ -341,7 +334,7 @@ Nachkontrollanbau pro Probe
 
 6
 
-Pflanzenschutzmittelverordnung vom 18. Mai 200520:
+Pflanzenschutzmittelverordnung vom 18. Mai 200521:
 
 6.1
 
@@ -350,40 +343,42 @@ eingereicht werden müssen (Art. 11 Abs. 3 und 4)
 
 2500
 
-6.2
-
 Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das sämtliche Unterlagen nach Anhang 3
 eingereicht werden müssen
 
 1400
+
+6.2
+
+19
+20
+21
+
+4
+
+SR 916.151
+SR 916.151.1
+SR 916.161
+
+Gebühren des Bundesamtes für Landwirtschaft
+
+910.11
+
+Franken
+
+6.3
 
 Behandlung eines Gesuches um Bewilligung eines Pflanzenschutzmittels, für das nur ein Teil der Unterlagen nach
 Anhang 3 eingereicht werden muss
 
 400–1000
 
-6.3
-
-18
-19
-20
-
-SR 916.151
-SR 916.151.1
-SR 916.161
-
-5
-
-910.11
-
-Landwirtschaft
-
-Franken
-
 6.4
 
 Erteilung einer Bewilligung unter Verwendung von Daten
 einer früheren Gesuchstellerin für ein identisches Pflanzenschutzmittel mit Zustimmung der früheren Gesuchstellerin
+
+400
 
 6.5
 
@@ -391,8 +386,6 @@ Versuche im Rahmen der Prüfung eines Gesuchs
 (Art. 13 Abs. 3) und Kontrollanalysen (Art. 64 Abs. 1):
 a. chemische und physikalisch-chemische Analysen
 b. biologische Analysen
-
-400
 
 30–500
 1900–11 000
@@ -411,14 +404,14 @@ Erteilung einer Verkaufserlaubnis (Art. 30)
 
 7
 
-Dünger-Verordnung vom 10. Januar 200121:
+Dünger-Verordnung vom 10. Januar 200122:
 
 7.1
 
 Behandlung eines Antrags um Aufnahme eines Düngertyps
 in die Düngerliste (Art. 7)
 
-200
+7.2
 
 Behandlung eines Gesuchs für die Bewilligung eines Düngers
 (Art. 10)
@@ -442,13 +435,13 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 570
 
-7.2
+200
 
 590
 
 8
 
-Futtermittel-Verordnung vom 26. Mai 199922:
+Futtermittel-Verordnung vom 26. Mai 199923:
 
 8.1
 
@@ -458,15 +451,21 @@ Zusatzstoffe und Diätfuttermittel (Art. 5 und 7)
 
 100
 
+8.2
+
 Behandlung eines Gesuchs um Aufnahme
 in die GVO-Futtermittelliste (Art. 6)
 
 1400
 
+8.3
+
 Behandlung eines Gesuchs für die Bewilligung
 eines Futtermittels (Art. 8)
 
 1400
+
+8.4
 
 Erteilung einer Zweitbewilligung mit Einwilligung der
 Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
@@ -481,36 +480,66 @@ der Erstbewilligung (Art. 9)
 
 1400
 
+22
+23
+
+SR 916.171
+SR 916.307
+
+5
+
+910.11
+
+Landwirtschaft
+
+Franken
+
 8.6
 
 Futtermittelkontrolle (Art. 25), sofern das Produkt in Ordnung
 ist; andernfalls wird die Gebühr nach Artikel 4 Absatz 2
 berechnet
 
-8.2
-8.3
-8.4
+9
 
-21
-22
+Pflanzenschutzverordnung vom 27. Oktober 201024:
+
+70
+
+9.1
+
+Ausstellen eines Pflanzenpasses
+
+50
+
+9.2
+
+Ausstellen eines Pflanzenschutzzeugnisses
+
+50
+
+9.3
+
+Behandlung einer Einfuhrbewilligung
+
+50
+
+24
 
 6
 
-SR 916.171
-SR 916.307
-
-70
+SR 916.20
 
 910.11
 
 Gebühren des Bundesamtes für Landwirtschaft
 
-Anhang 223
+Anhang 225
 (Art. 4 Abs. 1 und Art. 5a)
 
 Gebühren für den Bezug von Milchdaten und Auswertungen
 Franken
-inkl. MWST (7,6 %)
+inkl. MWST
 
 1
 1.1
@@ -521,8 +550,8 @@ inkl. MWST (7,6 %)
 
 2
 
-23
-24
+25
+26
 
 Einzelbetriebliche Milchdaten
 Einzelbetriebliche Daten über die Milchproduktion
@@ -555,7 +584,7 @@ Keine Gebühren werden erhoben
 a. von Meldepflichtigen, die selber gemeldete Milchdaten
 beziehen
 b. beim Bezug von Milchdaten nach den Anhängen 1 und 2
-der Verordnung vom 30. Oktober 200224 über die Branchen- und Produzentenorganisationen
+der Verordnung vom 30. Oktober 200226 über die Branchen- und Produzentenorganisationen
 Standardauswertungen
 Jahresabonnement für den Zugang zur Auswertungsplattform
 des BLW, um Standardauswertungen der folgenden Bereiche
@@ -589,8 +618,8 @@ Firmenabonnement
 Personen) 600 pro
 Jahr
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2315).
+Eingefügt durch Ziff. II Abs. 1 der V vom 12. Mai 2010 (AS 2010 2315). Bereinigt
+gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5853).
 SR 919.117.72
 
 7
@@ -600,7 +629,7 @@ SR 919.117.72
 Landwirtschaft
 
 Franken
-inkl. MWST (7,6 %)
+inkl. MWST
 
 3
 
