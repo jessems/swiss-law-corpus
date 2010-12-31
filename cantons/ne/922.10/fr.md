@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.10"
 title: "Loi sur la faune sauvage"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61764/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11668"
 format: "pdf"
 ---
@@ -19,12 +19,13 @@ sur la faune sauvage (LFS)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
 sauvages, du 20 juin 19861);
-vu la loi sur la protection de la nature, du 22 juin 19942);
+2)
+vu la loi sur la protection de la nature, du 22 juin 1994 ;
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
 spéciale,
 décrète:
@@ -74,16 +75,17 @@ Droit applicable
 Art. 6 La conservation de la faune et la chasse dans le canton sont régies
 par:
 a) la convention relative aux zones humides d'importance internationale
-particulièrement comme habitats des oiseaux d'eau, du 2 février 19714), et
-FO 1995 No 14
+4)
+particulièrement comme habitats des oiseaux d'eau, du 2 février 1971 , et
+o
+
+FO 1995 N 14
 1)
 RS 922.0
 2)
 RSN 461.10
 3)
 RS 922.0
-4)
-RO 1976, 1139
 
 1
 
@@ -93,7 +95,8 @@ naturel de l'Europe, du 19 septembre 19795);
 b) la loi fédérale sur la protection de la nature et du paysage, du
 1er juillet 19666), la loi fédérale sur la chasse et la protection des
 mammifères et oiseaux sauvages, du 20 juin 19867), et la loi fédérale sur la
-pêche, du 21 juin 19918), ainsi que leurs dispositions d'exécution;
+8)
+pêche, du 21 juin 1991 , ainsi que leurs dispositions d'exécution;
 c) le concordat sur l'exercice et la surveillance de la chasse, du 22 mai 19789),
 le concordat concernant la chasse sur le lac de Neuchâtel, du 22 mai
 197810), le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars
@@ -102,7 +105,8 @@ concernant l'exercice de la pêche dans les eaux frontières de la Thielle, du
 3 novembre 198212), et l'accord entre le Conseil fédéral suisse et le
 Gouvernement de la République française concernant l'exercice de la
 pêche et la protection des milieux aquatiques dans la partie du Doubs
-formant frontière entre les deux Etats, du 29 juillet 199113), ainsi que leurs
+13)
+formant frontière entre les deux Etats, du 29 juillet 1991 , ainsi que leurs
 dispositions d'exécution;
 d) la présente loi et ses dispositions d'exécution;
 e) la loi sur la protection de la nature, du 22 juin 199414), et la loi cantonale sur
@@ -139,11 +143,12 @@ Le Conseil d'Etat peut limiter ou réglementer:
 a) l'accès à certaines zones, ou certaines formes d'accès à ces zones;
 b) l'usage d'engins ou d'équipements susceptibles de compromettre
 l'existence de la faune;
-c) les travaux agricoles et sylvicoles, ainsi que certaines activités de loisirs,
-pendant les périodes et dans les régions sensibles pour la faune.
-5)
 
+4)
+
+RO 1976, 1139
 RO 1982, 802
+6)
 RS 451
 7)
 RS 922.0
@@ -163,11 +168,13 @@ RO 1993, 2445
 RSN 461.10
 15)
 RSN 923.10
-6)
+5)
 
 2
 
 922.10
+c) les travaux agricoles et sylvicoles, ainsi que certaines activités de loisirs,
+pendant les périodes et dans les régions sensibles pour la faune.
 2
 
 Il peut aussi exiger l'adaptation de certaines installations.
@@ -183,7 +190,9 @@ Il édicte les dispositions particulières concernant ces périmètres.
 
 Repeuplement
 
-Art. 11 1Le Conseil d'Etat peut renforcer ou recréer, par des mesures de
+1
+
+Art. 11 Le Conseil d'Etat peut renforcer ou recréer, par des mesures de
 repeuplement, les populations animales menacées ou disparues.
 2
 
@@ -203,7 +212,9 @@ Les compétences de la Confédération en la matière demeurent réservées.
 Introduction
 d'espèces
 
-Art. 12 1Aucune espèce animale sauvage ne peut être introduite dans le
+1
+
+Art. 12 Aucune espèce animale sauvage ne peut être introduite dans le
 canton sans l'autorisation du Conseil d'Etat.
 2
 
@@ -222,9 +233,9 @@ d'animaux et
 d'œufs
 
 Art. 13 1La capture, l'accueil en vue de détention, la détention et l'élevage
-des mammifères et des oiseaux mentionnés à l'article 2 de la loi fédérale sur la
-chasse et la protection des mammifères et oiseaux sauvages, de même que le
-ramassage et la détention de leurs oeufs, sont interdits dans le canton sans
+des mammifères et des oiseaux mentionnés à l'article 2 de la loi fédérale sur
+la chasse et la protection des mammifères et oiseaux sauvages, de même que
+le ramassage et la détention de leurs oeufs, sont interdits dans le canton sans
 une autorisation spéciale de l'autorité compétente.
 2
 
@@ -407,7 +418,9 @@ par la chasse des populations de gibier;
 17)
 18)
 
-Abrogés par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1er janvier 1996
+er
+
+Abrogés par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1 janvier 1996
 Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
 
 5
@@ -427,10 +440,12 @@ Art. 29 Nul ne peut exercer la chasse sans être au bénéfice:
 a) d'un permis de chasser dans le canton (ci-après: le permis);
 b) d'une autorisation annuelle de chasse (ci-après: l'autorisation).
 
-Examen d'aptitude
+Examen d'aptitude Art. 30
 à la chasse
 
-Art. 30 1Le permis est délivré aux personnes qui ont passé avec succès
+1
+
+Le permis est délivré aux personnes qui ont passé avec succès
 l'examen d'aptitude à la chasse.
 2
 
@@ -445,7 +460,9 @@ percevoir. Il désigne les experts compétents.
 Admission à
 l'examen
 
-Art. 31 1Sont admises à l'examen les personnes domiciliées dans le canton,
+1
+
+Art. 31 Sont admises à l'examen les personnes domiciliées dans le canton,
 âgées de dix-huit ans révolus et capables de discernement, à condition
 qu'elles ne soient pas privées du droit de chasser par une décision judiciaire
 ou administrative suisse et qu'elles ne se trouvent pas dans un cas de retrait,
@@ -486,11 +503,11 @@ Art. 3419) 1Les titulaires du permis de chasser dans le canton peuvent obtenir
 une autorisation annuelle de chasse.
 2
 
-Cette autorisation est accordée contre paiement d'une contribution de base de
-400 francs et des taxes supplémentaires suivantes, par catégorie de gibier:
+Cette autorisation est accordée contre paiement d'une contribution de base
+de 400 francs et des taxes supplémentaires suivantes, par catégorie de gibier:
 Fr.
 
-– chevreuil et carnassiers ..............................................................
+– chevreuil et carnassiers .............................................................
 19)
 
 6
@@ -507,12 +524,12 @@ Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
 –
 –
 
-sanglier .......................................................................................
-chamois ......................................................................................
-lièvre ...........................................................................................
-gibier à plumes ...........................................................................
-gibier d'eau .................................................................................
-bécasse ......................................................................................
+sanglier ......................................................................................
+chamois .....................................................................................
+lièvre ..........................................................................................
+gibier à plumes ..........................................................................
+gibier d'eau ................................................................................
+bécasse .....................................................................................
 
 150.–
 200.–
@@ -586,7 +603,9 @@ vie d'autrui.
 922.10
 Nouvel examen
 
-Art. 37 1A l'issue de la période de retrait, la délivrance du permis peut être
+1
+
+Art. 37 A l'issue de la période de retrait, la délivrance du permis peut être
 subordonnée à l'obligation de passer avec succès un nouvel examen
 d'aptitude à la chasse, lorsque la personne intéressée ne possède pas ou ne
 possède plus les connaissances nécessaires pour l'exercice de la chasse.
@@ -612,7 +631,9 @@ raisons de sécurité.
 Section 3: Exercice de la chasse
 Définition
 
-Art. 39 1Exerce la chasse, au sens de la présente loi, toute personne qui
+1
+
+Art. 39 Exerce la chasse, au sens de la présente loi, toute personne qui
 participe, avec ou sans arme, à une poursuite ou à une manoeuvre dont le but
 est de saisir ou de tuer un animal appartenant à la faune sauvage.
 2
@@ -626,12 +647,14 @@ autorisations
 
 Art. 40 Toute personne qui exerce la chasse est tenue de porter ses permis
 et autorisation et de les présenter sur réquisition d'un agent de la police de la
-faune, d'un autre chasseur ou du propriétaire ou ayant droit du fonds sur lequel
-elle passe ou chasse.
+faune, d'un autre chasseur ou du propriétaire ou ayant droit du fonds sur
+lequel elle passe ou chasse.
 
-Carnet de contrôle
+Carnet de contrôle Art. 41
 
-Art. 41 1Nul ne peut exercer la chasse sans être porteur de son carnet de
+1
+
+Nul ne peut exercer la chasse sans être porteur de son carnet de
 contrôle officiel.
 2
 
@@ -646,20 +669,22 @@ Interdiction de la
 chasse
 a) dans le temps
 
+Art. 42 Il est interdit d'exercer la chasse:
+
 b) dans l'espace
 
-Art. 42 Il est interdit d'exercer la chasse:
+Art. 43 La chasse est également interdite:
+
+8
+
 a) la nuit;
 b) le dimanche, le jour de Noël et le 1er janvier;
 c) les autres jours de trêve désignés par le Conseil d'Etat;
 d) en dehors des périodes fixées par le Conseil d'Etat.
-Art. 43 La chasse est également interdite:
-a) dans les zones protégées par le droit fédéral et les réserves naturelles du
-canton;
-
-8
 
 922.10
+a) dans les zones protégées par le droit fédéral et les réserves naturelles du
+canton;
 b) là où elle est de nature à mettre en danger les personnes, les animaux
 domestiques ou les choses, en particulier à moins de 100 mètres des
 bâtiments d'habitation;
@@ -730,7 +755,6 @@ animaux domestiques ou des choses, soit directement, soit par ricochet.
 2
 
 En dehors de l'action de chasse, toute arme doit être déchargée.
-
 9
 
 922.10
@@ -806,7 +830,6 @@ b) l'utilisation des produits et des méthodes désignés par le Conseil d'Etat
 pour lutter contre les insectes ou d'autres sortes d'invertébrés, ainsi que les
 petits rongeurs qui causent des dommages importants dans les cultures et
 en forêt.
-
 20)
 
 10
@@ -885,10 +908,11 @@ Légitimation
 
 Art. 59 Les agents de la police de la faune doivent être en mesure de justifier
 leur qualité s'ils en sont requis.
-
 21)
 
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du 7
+er
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 7
 novembre 2007 (FO 2007 N° 86)
 
 11
@@ -932,8 +956,8 @@ Le service de garde-faune auxiliaire est en principe bénévole.
 
 2
 
-Les frais découlant de missions spéciales ordonnées par l'autorité compétente
-sont toutefois remboursés.
+Les frais découlant de missions spéciales ordonnées par l'autorité
+compétente sont toutefois remboursés.
 c) statut
 
 Art. 63 1Les gardes-faune auxiliaires sont assermentés et astreints au secret
@@ -954,9 +978,10 @@ c) de la révocation.
 
 Pour le surplus, leur statut est fixé par le Conseil d'Etat.
 
-Tâches des agents Art. 64 Les agents de la police de la faune ont pour tâches:
-de la police de la
-faune
+Tâches des
+Art. 64 Les agents de la police de la faune ont pour tâches:
+agents de la police
+de la faune
 a) de veiller à l'application de la présente loi et de ses dispositions d'exécution,
 a) en général
 ainsi que des autres dispositions fédérales, cantonales ou intercantonales
@@ -970,10 +995,14 @@ information convenable du public.
 b) tâches
 spéciales
 
-Art. 6523) 1Les gardes-faune permanents et les gardes-faune auxiliaires sont
+23)
+
+1
+
+Art. 65
+Les gardes-faune permanents et les gardes-faune auxiliaires sont
 en outre chargés:
 a) de collaborer à la protection, la surveillance et l'entretien des biotopes;
-
 22)
 23)
 
@@ -1023,19 +1052,20 @@ coffres, sacs et autres articles pouvant servir à transporter ou à dissimuler 
 armes et des munitions, ou des animaux capturés ou abattus.
 c) accès aux
 biens-fonds
-privés
 
-Art. 68 1Dans l'accomplissement de leur service, les agents de la police de la
-faune ont accès aux biens-fonds privés.
+Art. 6824) 1Dans la mesure nécessaire à l'accomplissement de leur service,
+les agents de la police de la faune ont accès à tous biens-fonds.
 2
 
-Ils ne peuvent toutefois procéder à une visite domiciliaire que sur délégation
-d'un officier de la police judiciaire, conformément aux dispositions du code de
-procédure pénale neuchâtelois.
+Ils ne peuvent toutefois procéder à une visite domiciliaire que sur mandat du
+ministère public, conformément au code de procédure pénale suisse (CPP),
+du 5 octobre 2007.
 d) saisie des
 permis
 
-Art. 69 1Les agents de la police de la faune peuvent saisir sur le champ les
+1
+
+Art. 69 Les agents de la police de la faune peuvent saisir sur le champ les
 permis de chasse ou de pêche des personnes:
 a) qui portent atteinte à la vie, à l'intégrité corporelle ou aux biens d'autrui, ou
 les mettent en danger;
@@ -1045,24 +1075,32 @@ l'exercice de la chasse ou de la pêche.
 
 Les permis saisis sont immédiatement transmis à l'autorité compétente pour
 prononcer le retrait.
-e) séquestre
+e) séquestre en
+cas de péril en
+la demeure
 
-Art. 70 1S'il y a péril en la demeure, les agents de la police de la faune
+Art. 7025) 1S'il y a péril en la demeure, les agents de la police de la faune
 peuvent séquestrer provisoirement les objets et valeurs ayant servi ou devant
-servir à commettre une infraction, ou qui en sont le produit. Les animaux tués
-ou capturés de manière illicite sont toujours séquestrés.
-2
 
-Les biens séquestrés sont remis à l'autorité judiciaire compétente.
+24)
+25)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 
 13
 
 922.10
+servir à commettre une infraction, ou qui en sont le produit. Les animaux tués
+ou capturés de manière illicite sont toujours séquestrés.
+2
+
+Les biens séquestrés sont remis à l'autorité pénale compétente.
+
 3
 
-Si un bien séquestré est sujet à une prompte détérioration, il est
-immédiatement réalisé, et le produit de sa réalisation est versé à l'autorité
-judiciaire.
+Si un bien séquestré est sujet à une prompte détérioration, l'autorité pénale
+procède à sa réalisation immédiate.
 Accords
 intercantonaux
 
@@ -1078,39 +1116,38 @@ faune d'un autre canton à exercer leurs fonctions sur territoire neuchâtelois.
 CHAPITRE 7
 Dispositions pénales
 Contraventions
-cantonales
 
-Art. 7224) 1A moins qu'elles ne soient visées par les dispositions pénales de la
-loi fédérale sur la chasse et la protection des mammifères et oiseaux
-sauvages, les infractions à la présente loi et à ses dispositions d'exécution
-sont passibles de l'amende.
+Art. 7226) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
+jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
 Confiscation
 
-Art. 73
+Art. 7327)
 
 1
 
-Le juge ordonne la confiscation:
+La confiscation:
 
 a) des objets et valeurs, notamment des armes, engins et véhicules, ayant
 servi ou devant servir à commettre une infraction, ou qui en sont le produit;
-b) du gibier et des animaux protégés tués ou capturés de manière illicite.
+b) du gibier et des animaux protégés tués ou capturés de manière illicite,
+est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007.
 2
 
-Pour autant qu'ils puissent servir à un usage licite, les biens confisqués sont
-vendus au profit du fonds cantonal de la conservation de la faune.
+En cas de vente, le produit des biens confisqués est versé au fonds cantonal
+de la conservation de la faune.
 3
 
-Sinon, ils sont détruits ou mis hors d'usage.
+Abrogé
 
 Dommagesintérêts
 
-Art. 74 1A la requête de l'autorité désignée par le Conseil d'Etat, le juge fixe le
-montant des dommages-intérêts dus à l'Etat pour le gibier et les animaux
+Art. 74 1A la requête de l'autorité désignée par le Conseil d'Etat, le juge fixe
+le montant des dommages-intérêts dus à l'Etat pour le gibier et les animaux
 protégés tués de manière illicite.
 2
 
@@ -1126,17 +1163,20 @@ Art. 75 1Toute décision prise par une autorité pénale du canton en applicatio
 de la loi fédérale sur la chasse et la protection des mammifères et oiseaux
 sauvages, de la présente loi ou de ses dispositions d'exécution est
 communiquée à l'autorité désignée par le Conseil d'Etat.
+26)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45)
+27)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+
+14
+
+922.10
 2
 
 Si celle-ci en fait la demande, le dossier doit lui être soumis.
 
-24)
-
-14
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-922.10
 CHAPITRE 8
 Exécution
 Dispositions
@@ -1152,14 +1192,18 @@ l'administration cantonale.
 
 Il pourvoit à l'exécution des prescriptions fédérales en matière de statistique.
 
-Procédure et voies Art. 77
+Procédure et voies Art. 7728)
 de droit
 
 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives, du 27 juin 197925), et par
+la loi sur la procédure et la juridiction administratives, du 27 juin 197929), et par
 la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198326).
+mars 198330).
+2
+
+Les décisions du Conseil d'Etat prises en application des articles 31 et 32
+peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 CHAPITRE 9
 Dispositions transitoires et finales
@@ -1192,41 +1236,43 @@ transférés au fonds cantonal pour la conservation de la faune.
 Modification du
 droit antérieur
 
-Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197827), est
+Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197831), est
 abrogé et remplacé par la disposition suivante:
-Art. 4028)
+Art. 4032)
 
 1. Agents
 
-Abrogation du droit Art. 82
-antérieur
+Abrogation du
+droit antérieur
 
-Sont abrogés dès l'entrée en vigueur de la présente loi:
+Art. 82 Sont abrogés dès l'entrée en vigueur de la présente loi:
+33)
 
-a) la loi cantonale sur la chasse, du 9 mars 195429);
-b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197830).
-
-Référendum
-
-Art. 83 La présente loi est soumise au référendum facultatif.
-
-25)
-
-RSN 152.130
-RSN 152.100
-27)
-RSN 923.10
+a) la loi cantonale sur la chasse, du 9 mars 1954 ;
 28)
-Texte inséré dans ladite loi
-29)
-RLN II 520
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+RSN 152.130
 30)
+RSN 152.100
+31)
 RSN 923.10
-26)
+32)
+Texte inséré dans ladite loi
+33)
+RLN II 520
+29)
 
 15
 
 922.10
+34)
+
+b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 1978 .
+Référendum
+
+Art. 83 La présente loi est soumise au référendum facultatif.
+
 Promulgation
 
 Art. 84 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
@@ -1238,7 +1284,11 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 6 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
+34)
+
 16
+
+RSN 923.10
 
 922.10
 TABLE DES MATIERES
@@ -1249,14 +1299,14 @@ CHAPITRE PREMIER
 Article
 
 Dispositions générales
-But ...................................................................................................
-Définition .........................................................................................
-a) biotopes ......................................................................................
-b) faune ...........................................................................................
-c) gibier ...........................................................................................
-d) animaux protégés .......................................................................
-Droit applicable ................................................................................
-Concordats intercantonaux ..............................................................
+But .................................................................................................
+Définition ........................................................................................
+a) biotopes .....................................................................................
+b) faune .........................................................................................
+c) gibier .........................................................................................
+d) animaux protégés ......................................................................
+Droit applicable ..............................................................................
+Concordats intercantonaux ............................................................
 
 1
 2
@@ -1270,12 +1320,12 @@ Concordats intercantonaux ......................................................
 CHAPITRE 2
 Conservation de la faune et de ses biotopes
 Section 1: Faune
-Principe ...........................................................................................
-Mesures de protection .....................................................................
-Périmètres de protection .................................................................
-Repeuplement .................................................................................
-Introduction d'espèces .....................................................................
-Capture et détention d'animaux et d'œufs .......................................
+Principe ..........................................................................................
+Mesures de protection ....................................................................
+Périmètres de protection ................................................................
+Repeuplement ................................................................................
+Introduction d'espèces ...................................................................
+Capture et détention d'animaux et d'œufs ......................................
 
 8
 9
@@ -1285,19 +1335,19 @@ Capture et détention d'animaux et d'œufs .....................................
 13
 
 Section 2: Biotopes
-Mesures conservatoires ..................................................................
-Autres dispositions ..........................................................................
+Mesures conservatoires .................................................................
+Autres dispositions .........................................................................
 
 14
 15
 
 Section 3: Dispositions particulières
-Mesures d'encouragement ..............................................................
+Mesures d'encouragement .............................................................
 Régulation de populations animales ..............................................
-Marquage ........................................................................................
-Avis obligatoire ................................................................................
-Naturalisation d'animaux protégés ..................................................
-Animaux domestiques; chiens .........................................................
+Marquage .......................................................................................
+Avis obligatoire ...............................................................................
+Naturalisation d'animaux protégés .................................................
+Animaux domestiques; chiens ........................................................
 
 16
 17
@@ -1307,14 +1357,14 @@ Animaux domestiques; chiens ....................................................
 21
 
 Section 4: Fonds cantonal pour la conservation de la faune
-Abrogés ...........................................................................................
+Abrogés .........................................................................................
 
 22–24
 
 CHAPITRE 3
 Gestion de la faune et de ses biotopes
-Principe ...........................................................................................
-Compétences du Conseil d'Etat ......................................................
+Principe ..........................................................................................
+Compétences du Conseil d'Etat .....................................................
 
 25
 26
@@ -1322,27 +1372,26 @@ Compétences du Conseil d'Etat .................................................
 CHAPITRE 4
 Chasse
 Section 1: Dispositions générales
-Droit de chasse ...............................................................................
-Commission consultative de la faune ..............................................
+Droit de chasse ..............................................................................
+Commission consultative de la faune .............................................
 
 27
 28
 
-Section 2: Permis de chasse
-
 17
 
 922.10
-Principe ...........................................................................................
-Examen d'aptitude à la chasse ........................................................
-Admission à l'examen ......................................................................
-Dispense .........................................................................................
-Validité du permis ............................................................................
-Autorisation annuelle de chasse .....................................................
-Renouvellement ...............................................................................
-Retrait du permis .............................................................................
-Nouvel examen ................................................................................
-Poursuites pénales ..........................................................................
+Section 2: Permis de chasse
+Principe ..........................................................................................
+Examen d'aptitude à la chasse ......................................................
+Admission à l'examen ....................................................................
+Dispense ........................................................................................
+Validité du permis ..........................................................................
+Autorisation annuelle de chasse ....................................................
+Renouvellement .............................................................................
+Retrait du permis ............................................................................
+Nouvel examen ..............................................................................
+Poursuites pénales ........................................................................
 
 29
 30
@@ -1356,18 +1405,18 @@ Poursuites pénales ............................................................
 38
 
 Section 3: Exercice de la chasse
-Définition .........................................................................................
-Port et présentation des permis et autorisations .............................
-Carnet de contrôle ...........................................................................
-Interdiction de la chasse ..................................................................
-a) dans le temps .............................................................................
-b) dans l'espace ..............................................................................
-Modes de chasse compétences du Conseil d'Etat ..........................
-Responsabilité .................................................................................
-Assurance responsabilité civile .......................................................
-Prévention des accidents ................................................................
-Tir du gibier .....................................................................................
-Gibier tué .........................................................................................
+Définition ........................................................................................
+Port et présentation des permis et autorisations ............................
+Carnet de contrôle .........................................................................
+Interdiction de la chasse ................................................................
+a) dans le temps ............................................................................
+b) dans l'espace ............................................................................
+Modes de chasse compétences du Conseil d'Etat .........................
+Responsabilité ...............................................................................
+Assurance responsabilité civile ......................................................
+Prévention des accidents ...............................................................
+Tir du gibier ....................................................................................
+Gibier tué .......................................................................................
 
 39
 40
@@ -1384,16 +1433,16 @@ Gibier tué ....................................................................
 
 CHAPITRE 5
 Dommages causés par la faune
-Mesures de protection .....................................................................
-Légitime défense .............................................................................
-a) dans les bâtiments ......................................................................
-b) à proximité ..................................................................................
-c) contre les insectes et les petits rongeurs ....................................
-Mesures décidées par l'autorité .......................................................
-Indemnisation ..................................................................................
-a) principe .......................................................................................
-b) calcul de l'indemnité ....................................................................
-c) procédure autorité compétente ...................................................
+Mesures de protection ....................................................................
+Légitime défense ...........................................................................
+a) dans les bâtiments ....................................................................
+b) à proximité .................................................................................
+c) contre les insectes et les petits rongeurs ...................................
+Mesures décidées par l'autorité .....................................................
+Indemnisation ................................................................................
+a) principe ......................................................................................
+b) calcul de l'indemnité ..................................................................
+c) procédure autorité compétente ..................................................
 
 50
 51
@@ -1408,20 +1457,18 @@ c) procédure autorité compétente ............................................
 
 CHAPITRE 6
 Surveillance
-Agents, de la police de la faune ......................................................
-Légitimation .....................................................................................
-Gardes-faune permanents ...............................................................
-Gardes-faune auxiliaires ..................................................................
-a) nomination ..................................................................................
-b) rétribution ....................................................................................
-c) statut ...........................................................................................
-Tâches des agents de la police de la faune ....................................
-a) en général ...................................................................................
-b) tâches spéciales .........................................................................
-Droits et obligations des agents ......................................................
-a) dénonciation ...............................................................................
-b) identification et contrôle ..............................................................
-c) accès aux biens-fonds privés .....................................................
+Agents, de la police de la faune .....................................................
+Légitimation ...................................................................................
+Gardes-faune permanents .............................................................
+Gardes-faune auxiliaires ................................................................
+a) nomination .................................................................................
+b) rétribution ..................................................................................
+c) statut .........................................................................................
+Tâches des agents de la police de la faune ...................................
+a) en général .................................................................................
+b) tâches spéciales ........................................................................
+Droits et obligations des agents .....................................................
+a) dénonciation ..............................................................................
 
 18
 
@@ -1437,24 +1484,26 @@ c) accès aux biens-fonds privés ..............................................
 65
 66
 66
-67
-68
 
 922.10
-d) saisie des permis ........................................................................
-e) séquestre ....................................................................................
-Accords intercantonaux ...................................................................
+b) identification et contrôle .............................................................
+c) accès aux biens-fonds privés ....................................................
+d) saisie des permis .......................................................................
+e) séquestre ..................................................................................
+Accords intercantonaux ..................................................................
 
+67
+68
 69
 70
 71
 
 CHAPITRE 7
 Dispositions pénales
-Contraventions cantonales ..............................................................
-Confiscation .....................................................................................
-Dommages-intérêts .........................................................................
-Communication des décisions .........................................................
+Contraventions cantonales .............................................................
+Confiscation ...................................................................................
+Dommages-intérêts ........................................................................
+Communication des décisions ........................................................
 
 72
 73
@@ -1463,22 +1512,22 @@ Communication des décisions ...................................................
 
 CHAPITRE 8
 Exécution
-Dispositions d'exécution ..................................................................
-Procédure et voies de droit ..............................................................
+Dispositions d'exécution .................................................................
+Procédure et voies de droit ............................................................
 
 76
 77
 
 CHAPITRE 9
 Dispositions transitoires et finales
-Dispositions transitoires ..................................................................
-a) permis de chasse ........................................................................
-b) agents de la police de la faune ...................................................
-c) fonds cantonal de la chasse .......................................................
-Modification du droit antérieur .........................................................
-Abrogation du droit antérieur ...........................................................
-Référendum .....................................................................................
-Promulgation ...................................................................................
+Dispositions transitoires .................................................................
+a) permis de chasse ......................................................................
+b) agents de la police de la faune ..................................................
+c) fonds cantonal de la chasse ......................................................
+Modification du droit antérieur ........................................................
+Abrogation du droit antérieur ..........................................................
+Référendum ...................................................................................
+Promulgation ..................................................................................
 
 78
 78
