@@ -3,1737 +3,3122 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/105725/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
 
+1
+
 811.111
-24. Oktober 2001
 
 Verordnung
 über die beruflichen Tätigkeiten im Gesundheitswesen
 (Gesundheitsverordnung, GesV)
+vom 24.10.2001 (Stand 01.01.2011)
+
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 14 bis 38 des Gesundheitsgesetzes vom 2. Dezember 1984 [BSG 811.01]
-(GesG) und des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 [SR
-812.21] (Heilmittelgesetz, HMG) und
+in Ausführung von Artikel 14 bis 38 des Gesundheitsgesetzes vom 2. Dezember 19841) (GesG) und des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 20002) (Heilmittelgesetz, HMG) und
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-1. Allgemeine Bestimmungen
+
+1 Allgemeine Bestimmungen
 Art. 1
 Gegenstand
+1
 Diese Verordnung regelt die beruflichen Tätigkeiten und Betriebe des Gesundheitswesens gemäss GesG.
+
 1.1 Berufsausübungsbewilligungen
 Art. 2
 Bewilligungspflichtige Tätigkeiten
-Eine Berufsausübungsbewilligung benötigen folgende Gesundheitsfachpersonen (Fachpersonen), die ihre
-Tätigkeit in eigener fachlicher Verantwortung ausüben
+1
+Eine Berufsausübungsbewilligung benötigen folgende Gesundheitsfachpersonen (Fachpersonen), die ihre Tätigkeit in eigener fachlicher Verantwortung ausüben
 a
+b
+c
+d
+e
+f*
+g*
+h
+i
+k
+1)
 
 Ärztinnen und Ärzte,
-
-b
-
 Zahnärztinnen und Zahnärzte,
-
-c
-
 Apothekerinnen und Apotheker,
-
-d
-
 Chiropraktorinnen und Chiropraktoren,
-
-e
-
 Psychotherapeutinnen und Psychotherapeuten,
-
-f
-
 Hebammen und Entbindungspfleger,
-
-g
-
-diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner, [Fassung vom 26. 10. 2005]
-
-h
-
+diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner,
 Physiotherapeutinnen und Physiotherapeuten,
-
-i
-
 Ergotherapeutinnen und Ergotherapeuten,
-
-k
-
 Augenoptikerinnen und Augenoptiker,
 
+BSG 811.01
+SR 812.21
+* Änderungstabellen am Schluss des Erlasses
+01-79
+2)
+
+811.111
 l
-
-Drogistinnen und Drogisten,
-
-m Ernährungsberaterinnen und Ernährungsberater,
+m
 n
-
-Podologinnen und Podologen,
-
 o
-
-Dentalhygienikerinnen und Dentalhygieniker,
-
 p
-
-Rettungssanitäterinnen und Rettungssanitäter,
-
 q
-
-Heilpraktikerinnen und Heilpraktiker,
-
 r
-
-Homöopathinnen und Homöopathen,
-
 s
-
-Akupunkteurinnen und Akupunkteure,
-
 t
-
-Therapeutinnen und Therapeuten der traditionellen chinesischen Medizin (Therapeutinnen und
-Therapeuten der TCM),
-
 u
 
+2
+
+Drogistinnen und Drogisten,
+Ernährungsberaterinnen und Ernährungsberater,
+Podologinnen und Podologen,
+Dentalhygienikerinnen und Dentalhygieniker,
+Rettungssanitäterinnen und Rettungssanitäter,
+Heilpraktikerinnen und Heilpraktiker,
+Homöopathinnen und Homöopathen,
+Akupunkteurinnen und Akupunkteure,
+Therapeutinnen und Therapeuten der traditionellen chinesischen Medizin
+(Therapeutinnen und Therapeuten der TCM),
 Osteopathinnen und Osteopathen.
 
 Art. 3
 Nachweis der Bewilligungsvoraussetzungen
-1 Die Gesuchstellerin oder der Gesuchsteller hat zur Erlangung der Berufsausübungsbewilligung folgende
-
-Unterlagen bei der zuständigen Stelle der Gesundheits- und Fürsorgedirektion (GEF) [im Folgenden
-zuständige Stelle] einzureichen
+1
+Die Gesuchstellerin oder der Gesuchsteller hat zur Erlangung der Berufsausübungsbewilligung folgende Unterlagen bei der zuständigen Stelle der Gesundheits- und Fürsorgedirektion (GEF) (im Folgenden zuständige Stelle) einzureichen
 a
-
-einen anerkannten Fähigkeitsausweis,
-
 b
 
-einen Ausweis über die Absolvierung der verlangten praktischen Tätigkeit nach
-Ausbildungsabschluss,
-
+einen anerkannten Fähigkeitsausweis,
+einen Ausweis über die Absolvierung der verlangten praktischen Tätigkeit
+nach Ausbildungsabschluss,
 c
-
 ein Handlungsfähigkeitszeugnis,
-
 d
-
-ein Arztzeugnis, das sich über den Gesundheitszustand im Hinblick auf die Berufsausübung
-ausspricht,
-
+ein Arztzeugnis, das sich über den Gesundheitszustand im Hinblick auf
+die Berufsausübung ausspricht,
 e
+einen Auszug aus dem Zentralstrafregister.
+f* …
+g* …
+2
+Die zuständige Stelle kann bei Bedarf weitere Unterlagen verlangen.
+3
 
-einen Auszug aus dem Zentralstrafregister,
+Über die Anerkennung von Diplomen, Ausbildungsabschlüssen, Fähigkeitsausweisen und praktischen Tätigkeiten entscheidet die zuständige Stelle.
+4
 
-f
+Ist die Fachperson bereits Inhaberin einer Berufsausübungsbewilligung eines
+anderen Kantons, wird die Bewilligung nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
+BGBM1)) anerkannt. *
 
-einen Nachweis über den Abschluss einer Berufshaftpflichtversicherung, die das spezifische
-Berufsrisiko hinreichend abdeckt,
+1)
 
-g
+SR 943.021
 
-eine Wohnsitzbescheinigung.
+3
 
-2 Die zuständige Stelle kann bei Bedarf weitere Unterlagen verlangen.
-3 Über die Anerkennung von Diplomen, Ausbildungsabschlüssen, Fähigkeitsausweisen und praktischen
+811.111
 
-Tätigkeiten entscheidet die zuständige Stelle.
-4 Ist die Fachperson bereits Inhaberin einer Berufsausübungsbewilligung eines anderen Kantons, wird die
-
-Bewilligung nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt
-(Binnenmarktgesetz, BGBM [SR 943.021]) anerkannt. [Fassung vom 26. 10. 2005]
 Art. 4
 Ausländische Fähigkeitsausweise
-1 Ausländische Fähigkeitsausweise werden anerkannt nach Staatsvertragsrecht [Fassung vom 26. 10.
+1
+Ausländische Fähigkeitsausweise werden anerkannt nach Staatsvertragsrecht oder wenn die Gesuch stellende Person den Nachweis der Gleichwertigkeit erbracht hat. *
+2
 
-2005] oder wenn die Gesuch stellende Person den Nachweis der Gleichwertigkeit erbracht hat.
-2 Für berufliche Tätigkeiten des Gesundheitswesens, für die nach der Bundesgesetzgebung ein
+Für berufliche Tätigkeiten des Gesundheitswesens, für die nach der Bundesgesetzgebung ein eidgenössisches Diplom verlangt wird, werden ausländische
+Fähigkeitsausweise nur nach Massgabe des Bundesrechts und des Staatsvertragsrecht anerkannt. *
+3
 
-eidgenössisches Diplom verlangt wird, werden ausländische Fähigkeitsausweise nur nach Massgabe des
-Bundesrechts und des Staatsvertragsrecht [Fassung vom 26. 10. 2005] anerkannt.
-3 Bei Tätigkeiten, bei denen als Bewilligungsvoraussetzung ein gemäss der Interkantonalen Vereinbarung
+Bei Tätigkeiten, bei denen als Bewilligungsvoraussetzung ein gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von
+Ausbildungsabschlüssen1) anerkannter Fähigkeitsausweis verlangt wird, erfolgt
+die Anerkennung von ausländischen Fähigkeitsausweisen durch die zuständige
+Stelle des Schweizerischen Roten Kreuzes. *
 
-vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen [Aufgehoben durch GRB vom 31.
-1. 2007 betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von
-Ausbildungsabschlüssen, BSG 439.18] anerkannter Fähigkeitsausweis verlangt wird, erfolgt die Anerkennung
-
-von ausländischen Fähigkeitsausweisen durch die zuständige Stelle des Schweizerischen Roten Kreuzes.
 1.2 Betriebsbewilligungen
 Art. 5
 Bewilligungspflichtige Betriebe
+1
 Zur Führung der folgenden Betriebe ist eine Bewilligung erforderlich
 a
+b
+c
+d*
+e*
 
 Apotheken,
-
-b
-
 Drogerien,
+Augenoptikergeschäfte,
+Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
+Betriebe, die Blut oder labile Blutprodukte nur lagern (Art. 34 Abs. 4
+HMG).
 
-c
+Art. 6 *
 
-Augenoptikergeschäfte.
-
-Art. 6
-Bewilligungsvoraussetzungen
-1 Die Gesuchstellerin oder der Gesuchsteller hat zur Erlangung der Betriebsbewilligung folgende
-
-Unterlagen bei der zuständigen Stelle einzureichen
+Bewilligungsvoraussetzungen für Apotheken, Drogerien und Augenoptikergeschäfte *
+1
+Für die Erteilung der Betriebsbewilligung zur Führung einer Apotheke, einer
+Drogerie oder eines Augenoptikergeschäfts hat die Gesuchstellerin oder der
+Gesuchsteller nachzuweisen, dass
 a
-
-die Berufsausübungsbewilligung der Betriebsleiterin oder des Betriebsleiters,
-
 b
-
-Pläne der Räumlichkeiten und Einrichtungen unter Angabe der beabsichtigten Nutzung,
-
 c
+1)
 
-einen Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal,
+die verantwortliche Betriebsleiterin oder der verantwortliche Betriebsleiter
+über eine Berufsausübungsbewilligung verfügt,
+Pläne geeigneter Räumlichkeiten und Einrichtungen unter Angabe der beabsichtigten Nutzung vorhanden sind,
+ein geeignetes Qualitätssicherungssystem betrieben wird,
+Aufgehoben durch GRB vom 31. 1. 2007 betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen, BSG 439.18
 
+811.111
+d
+e
+
+4
+
+der Einsatz fachlich hinreichend ausgebildeten Personals gewährleistet
+ist,
+das spezifische Betriebsrisiko durch eine Betriebshaftpflichtversicherung
+hinreichend abgedeckt ist.
+
+Art. 6a *
+Bewilligungsvoraussetzungen für Spitex-Organisationen
+1
+Für die Erteilung der Betriebsbewilligung zur Führung einer Spitex-Organisation hat die Gesuchstellerin oder der Gesuchsteller nachzuweisen, dass
+a
+b
+c
+d
+e
+
+die für den Bereich Pflege verantwortliche Fachperson über eine Berufsausübungsbewilligung verfügt,
+ein schlüssiges Betriebskonzept vorliegt, welches das Leistungsangebot
+umschreibt,
+ein geeignetes Qualitätssicherungssystem betrieben wird,
+der Einsatz fachlich hinreichend ausgebildeten Personals gewährleistet
+ist,
+das spezifische Betriebsrisiko durch eine Betriebshaftpflichtversicherung
+hinreichend abgedeckt ist.
+
+Art. 6b *
+
+Bewilligungsvoraussetzungen für Betriebe, die Blut oder labile
+Blutprodukte nur lagern
+1
+Für die Erteilung der Betriebsbewilligung zur Führung eines Betriebs, der Blut
+oder labile Blutprodukte nur lagert, hat die Gesuchstellerin oder der Gesuchsteller nachzuweisen, dass
+a
+b
+c
 d
 
-einen Nachweis über den Abschluss einer Betriebshaftpflichtversicherung, die das spezifische
-Betriebsrisiko hinreichend abdeckt.
+dem Betrieb eine verantwortliche leitende Person vorsteht, welche die unmittelbare Aufsicht ausübt und über die erforderliche Sachkenntnis verfügt,
+geeignete Räumlichkeiten und Einrichtungen vorhanden sind,
+ein geeignetes Qualitätssicherungssystem betrieben wird,
+die Sicherheit der Produkte gewährleistet ist.
 
-2 Die zuständige Stelle kann bei Bedarf weitere Unterlagen verlangen.
-
-Art. 7
+Art. 7 *
 Betriebsführung
-1 Die Betriebsleiterin oder der Betriebsleiter hat die fachliche Leitung eines bewilligten Betriebes inne. Sie
+1
+Die Inhaberin oder der Inhaber einer Betriebsbewilligung sorgt dafür, dass der
+Betrieb vorschriftsgemäss geführt wird und die Dienstleistungen ausschliesslich durch Personen angeboten werden, die über die dafür erforderliche fachliche Qualifikation sowie über die gegebenenfalls erforderliche Berufsausübungsbewilligung verfügen.
+2
 
-oder er muss den Betrieb persönlich führen und während der Öffnungszeiten in der Regel anwesend sein.
-2 Auf Geschäftsanschriften und in Ankündigungen ist anzugeben
+Die Betriebsleiterin oder der Betriebsleiter eines Betriebs nach Artikel 5 Buchstaben a bis c muss den Betrieb persönlich führen und während der Öffnungszeiten in der Regel anwesend sein.
 
+5
+
+811.111
+
+3
+
+Auf Geschäftsanschriften und in Ankündigungen eines Betriebs nach Artikel 5
+Buchstaben a bis c sind anzugeben
 a
-
-die Art des bewilligten Betriebes,
-
 b
 
+die Art des bewilligten Betriebs,
 der Name der Betriebsleiterin oder des Betriebsleiters.
 
-3 Die Inhaberin oder der Inhaber der Betriebsbewilligung sorgt dafür, dass der Betrieb vorschriftsgemäss
+Art. 7a *
 
-geführt wird und dass die Dienstleistungen ausschliesslich durch Personen angeboten werden, die über
-die dafür erforderliche fachliche Qualifikation sowie über die gegebenenfalls erforderliche
-Berufsausübungsbewilligung verfügen.
-Art. 7a [Eingefügt am 26. 10. 2005]
-Bewilligung für die Lagerung von Blut und labilen Blutprodukten
-Bewilligung für Betriebe, die Blut oder labile Blutprodukte nur lagern (Art. 34 Abs. 4 HMG), wird erteilt,
-wenn
-a
-
-dem Betrieb eine verantwortliche leitende Person vorsteht, welche die unmittelbare Aufsicht
-ausübt und über die erforderliche Sachkenntnis verfügt,
-
-b
-
-geeignete Räumlichkeiten und Einrichtungen vorhanden sind,
-
-c
-
-die Gesuchstellerin oder der Gesuchsteller nachweist, dass die Sicherheit der Produkte
-gewährleistet ist.
+…
 
 Art. 8
 Inspektionen
-1 Die zuständige Stelle kann Inspektionen der Betriebsräumlichkeiten und -einrichtungen durchführen
+1
+Die zuständige Stelle kann Inspektionen der Betriebsräumlichkeiten und -einrichtungen durchführen oder durchführen lassen, wenn sie dies als geboten erachtet.
+2
 
-oder durchführen lassen, wenn sie dies als geboten erachtet.
-2 Den Inspektorinnen und Inspektoren ist Zugang zu allen Räumlichkeiten und Einrichtungen zu
+Den Inspektorinnen und Inspektoren ist Zugang zu allen Räumlichkeiten und
+Einrichtungen zu gewähren. Die Aufzeichnungen sind auf Verlangen herauszugeben.
 
-gewähren. Die Aufzeichnungen sind auf Verlangen herauszugeben.
-1.3 Beizug von anderen Fachpersonen
-Art. 9
-1 Vermutet die behandelnde Fachperson das Vorliegen einer Krankheit oder Verletzung, zu deren
+1.3 … *
+Art. 9 *
 
-Behandlung sie nicht ausgebildet ist, hält sie die Patientin oder den Patienten dazu an, die Hilfe einer dafür
-zuständigen Fachperson in Anspruch zu nehmen.
-2 Nichtärztliche Fachpersonen müssen bei Vorliegen einer Krankheit oder Verletzung, die in den
+…
 
-Zuständigkeitsbereich von Ärztinnen und Ärzten oder Zahnärztinnen und Zahnärzten fallen, die
-Patientinnen und Patienten dazu anhalten, diese aufzusuchen.
 1.4 Meldung, Registrierung
 Art. 10
-1 Inhaberinnen und Inhaber einer Berufsausübungsbewilligung haben der zuständigen Stelle innert 30
-
-Tagen zu melden
+1
+Inhaberinnen und Inhaber einer Berufsausübungsbewilligung haben der zuständigen Stelle innert 30 Tagen zu melden
 a
+b
 
 das Praxisdomizil sowie dessen Änderung,
-
-b
-
 die definitive Aufgabe der beruflichen Tätigkeit.
-
-2 Inhaberinnen und Inhaber einer Betriebsbewilligung haben der zuständigen Stelle innert 30 Tagen zu
-
-melden
+2
+Inhaberinnen und Inhaber einer Betriebsbewilligung haben der zuständigen
+Stelle innert 30 Tagen zu melden
 a
+b*
 
 wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen,
-
-b
-
-Geschäftsschliessungen, Handänderungen sowie Wechsel der Betriebsleitung. [Fassung vom 26.
-10. 2005]
+Geschäftsschliessungen, Handänderungen sowie Wechsel der Betriebsleitung oder der verantwortlichen Fachperson.
 
 1.5 Zuständigkeiten
 Art. 11
 Kantonsarztamt
-1 Das Kantonsarztamt (KAZA) ist die zuständige Stelle für die Erteilung der
-
-Berufsausübungsbewilligungen für folgende Berufe
+1
+Das Kantonsarztamt (KAZA) ist die zuständige Stelle für die Erteilung der Berufsausübungsbewilligungen für folgende Berufe
 a
+b
 
 Ärztinnen und Ärzte,
-
-b
-
 Zahnärztinnen und Zahnärzte,
 
+811.111
+
+6
+
 c
-
 Chiropraktorinnen und Chiropraktoren,
-
 d
-
 Psychotherapeutinnen und Psychotherapeuten,
-
-e
-
-Hebammen und Entbindungspfleger,
-
+e * Hebammen und Entbindungspfleger,
 f
-
 Physiotherapeutinnen und Physiotherapeuten,
-
 g
-
 Ergotherapeutinnen und Ergotherapeuten,
-
 h
-
 Augenoptikerinnen und Augenoptiker,
-
 i
-
 Ernährungsberaterinnen und Ernährungsberater,
-
 k
-
 Podologinnen und Podologen,
-
 l
-
 Dentalhygienikerinnen und Dentalhygieniker,
-
 m Rettungssanitäterinnen und Rettungssanitäter,
 n
-
 Heilpraktikerinnen und Heilpraktiker,
-
 o
-
 Homöopathinnen und Homöopathen,
-
 p
-
 Akupunkteurinnen und Akupunkteure,
-
 q
-
 Therapeutinnen und Therapeuten der TCM,
-
 r
-
 Osteopathinnen und Osteopathen.
+2
+Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligungen für Augenoptikergeschäfte.
+3
 
-2 Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligungen für Augenoptikergeschäfte.
-3 Es ist in seinem Fachbereich die zuständige Stelle gemäss GesG für
+Es ist in seinem Fachbereich die zuständige Stelle gemäss GesG für
 
 a
-
-die Inspektion der Einrichtungen und Räumlichkeiten,
-
 b
 
-den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des ambulanten
-Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht
-gemäss Artikel 30a GesG,
-
+die Inspektion der Einrichtungen und Räumlichkeiten,
+den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des
+ambulanten Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht gemäss Artikel 30a GesG,
 c
-
-die Beschränkung oder das Verbot der Werbung für bestimmte Heilverfahren zum Schutz der
-Gesundheit und zum Schutz gegen Täuschung und Irreführung der Patientinnen und Patienten
-gemäss Artikel 29 Absatz 3 GesG.
-
-4 Es ist für alle Berufsgruppen gemäss dieser Verordnung die zuständige Stelle für die Entbindung von
-
-der Schweigepflicht gemäss Artikel 8 Absatz 2 [Fassung vom 26. 10. 2005] und Artikel 27 Absatz 2 GesG.
+die Beschränkung oder das Verbot der Werbung für bestimmte Heilverfahren zum Schutz der Gesundheit und zum Schutz gegen Täuschung und
+Irreführung der Patientinnen und Patienten gemäss Artikel 29 Absatz 3
+GesG.
+4
+Es ist für alle Berufsgruppen gemäss dieser Verordnung die zuständige Stelle
+für die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 GesG. *
 Art. 12
 Kantonsapothekeramt
-1 Das Kantonsapothekeramt (KAPA) ist die zuständige Stelle für die Erteilung der
-
-Berufsausübungsbewilligungen für folgende Berufe
+1
+Das Kantonsapothekeramt (KAPA) ist die zuständige Stelle für die Erteilung
+der Berufsausübungsbewilligungen für folgende Berufe
 a
+b
 
 Apothekerinnen und Apotheker,
-
-b
-
 Drogistinnen und Drogisten.
 
-2 Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligungen für folgende Betriebe
+7
 
+811.111
+
+2
+
+Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligungen für folgende Betriebe
 a
+b
 
 Apotheken,
-
-b
-
 Drogerien.
-
-3 Es ist die zuständige Stelle für die Erteilung folgender bundesrechtlicher Bewilligungen: [Fassung vom
-
-26. 10. 2005]
-
+3
+Es ist die zuständige Stelle für die Erteilung folgender bundesrechtlicher Bewilligungen: *
 a
+b
 
 Bewilligung für den Versandhandel mit Arzneimitteln (Art. 27 Abs. 4 HMG),
-
-b
-
-Bewilligung für Betriebe, die Blut oder labile Blutprodukte nur lagern (Art. 34 Abs. 4 HMG),
-
+Bewilligung für Betriebe, die Blut oder labile Blutprodukte nur lagern (Art.
+34 Abs. 4 HMG),
 c
-
-Bewilligung für die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis
-oder nach eigener Formel (Art. 6 der Verordnung des Bundesrates vom 17. Oktober 2001 über
-die Bewilligungen im Arzneimittelbereich [Arzneimittel-Bewilligungsverordnung, AMBV [SR
-812.212.1]]),
-
+Bewilligung für die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener Formel (Art. 6 der Verordnung
+des Bundesrates vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich [Arzneimittel-Bewilligungsverordnung, AMBV 1)]),
 d
-
-Ermächtigung von Beraterinnen und Beratern von Familienplanungsstellen, im Rahmen ihrer
-Tätigkeit die «Pille danach» abzugeben (Art. 25c der Verordnung des Bundesrates vom 17.
-Oktober 2001 über die Arzneimittel [Arzneimittelverordnung, VAM [SR 812.212.21]]).
-
-4 Es ist in seinem Fachbereich die zuständige Stelle gemäss GesG für [Absatz 4 entspricht dem bisherigen
-
-Absatz 3]
-
+Ermächtigung von Beraterinnen und Beratern von Familienplanungsstellen, im Rahmen ihrer Tätigkeit die «Pille danach» abzugeben (Art. 25c der
+Verordnung des Bundesrates vom 17. Oktober 2001 über die Arzneimittel
+[Arzneimittelverordnung, VAM2)]).
+4
+Es ist in seinem Fachbereich die zuständige Stelle gemäss GesG für
 a
+b
+c
 
 die Inspektion der Einrichtungen und Räumlichkeiten,
+den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des
+ambulanten Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht nach Artikel 30a GesG,
+die Beschränkung oder das Verbot der Werbung für bestimmte Heilverfahren zum Schutz der Gesundheit und zum Schutz gegen Täuschung und
+Irreführung der Patientinnen und Patienten nach Artikel 29 Absatz 3
+GesG.
 
+Art. 13 *
+Alters- und Behindertenamt
+1
+Das Alters- und Behindertenamt (ALBA) ist die zuständige Stelle für die Erteilung *
+a
 b
 
-den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des ambulanten
-Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht
-nach Artikel 30a GesG,
+1)
+2)
 
-c
+der Berufsausübungsbewilligungen für diplomierte Pflegefachfrauen und
+diplomierte Pflegefachmänner,
+der Betriebsbewilligungen für Spitex-Organisationen.
 
-die Beschränkung oder das Verbot der Werbung für bestimmte Heilverfahren zum Schutz der
-Gesundheit und zum Schutz gegen Täuschung und Irreführung der Patientinnen und Patienten
-nach Artikel 29 Absatz 3 GesG.
+SR 812.212.1
+SR 812.212.21
 
-Art. 13
-Alters- und Behindertenamt
-Das Alters- und Behindertenamt (ALBA) ist die zuständige Stelle für die Erteilung der
-Berufsausübungsbewilligung für diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner [Fassung
-vom 26. 10. 2005].
+811.111
+
+8
+
 Art. 14
 Weitere Zuständigkeiten
-Die Fachämter gemäss Artikel 11, 12 und 13 sind in ihrem Fachbereich die jeweils zuständige Stelle
-gemäss GesG für
-a
-
-die Durchführung aufsichtsrechtlicher Massnahmen nach Artikel 17, 17a und 19a GesG,
-
+1
+Die Fachämter gemäss Artikel 11, 12 und 13 sind in ihrem Fachbereich die jeweils zuständige Stelle für *
+a*
 b
-
-die Entgegennahme von Mitteilungen und die Führung des Registers nach Artikel 20 GesG,
-
 c
 
+die Anordnung administrativer Massnahmen nach Artikel 17, 17a, 17b und
+19a GesG,
+die Entgegennahme von Mitteilungen und die Führung des Registers
+nach Artikel 20 GesG,
 die Entgegennahme der Informationen nach Artikel 49a GesG.
 
-2. Besondere Bestimmungen
+2 Besondere Bestimmungen
 2.1 Ärztinnen und Ärzte
 Art. 15
 Tätigkeit
-1 Ärztinnen und Ärzte sind auf Grund der durch ihre Aus-, Weiter- und Fortbildung erworbenen
+1
+Ärztinnen und Ärzte sind auf Grund der durch ihre Aus-, Weiter- und Fortbildung erworbenen Kompetenz berechtigt, die erforderlichen Massnahmen zur
+Vorbeugung, Feststellung und Behandlung von Krankheiten und Verletzungen,
+deren Ursachen und Erscheinungsformen zu treffen.
+2
 
-Kompetenz berechtigt, die erforderlichen Massnahmen zur Vorbeugung, Feststellung und Behandlung von
-Krankheiten und Verletzungen, deren Ursachen und Erscheinungsformen zu treffen.
-2 Sie sind allein berechtigt, folgende Verrichtungen auszuüben, soweit die kantonale oder eidgenössische
-
-Gesetzgebung nichts anderes bestimmt
+Sie sind allein berechtigt, folgende Verrichtungen auszuüben, soweit die
+kantonale oder eidgenössische Gesetzgebung nichts anderes bestimmt
 a
-
 Diagnosestellung nach den Regeln der medizinischen Wissenschaft,
-
 b
-
 Behandlung nach den Regeln der medizinischen Wissenschaft,
-
 c
-
 chirurgische Verrichtungen,
-
 d
-
 anästhesiologische Verrichtungen,
-
 e
-
 Behandlung ansteckender Krankheiten gemäss Epidemiengesetzgebung.
-
-f
-
-... [Aufgehoben am 26. 10. 2005]
-
-3 Sie sind allein berechtigt, in ihrer Berufsbezeichnung den Begriff "Ärztin" oder "Arzt" allein oder mit
-
-einem Zusatz zu verwenden. Vorbehalten bleibt Artikel 17.
+f* …
+3
+Sie sind allein berechtigt, in ihrer Berufsbezeichnung den Begriff "Ärztin" oder
+"Arzt" allein oder mit einem Zusatz zu verwenden. Vorbehalten bleibt Artikel 17.
 Art. 16
 Bewilligungsvoraussetzung
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
-Gesuchsteller im Besitz eines eidgenössischen oder eidgenössisch anerkannten Weiterbildungstitels sind.
+1
+Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG1)). *
+
+1)
+
+SR 811.11
+
+9
+
+811.111
+
 2.2 Zahnärztinnen und Zahnärzte
 Art. 17
 Tätigkeit
-1 Zahnärztinnen und Zahnärzte sind auf Grund der durch ihre Aus-, Weiter- und Fortbildung erworbenen
+1
+Zahnärztinnen und Zahnärzte sind auf Grund der durch ihre Aus-, Weiter- und
+Fortbildung erworbenen Kompetenz berechtigt, die erforderlichen Massnahmen
+zur Vorbeugung, Feststellung und Behandlung von Krankheiten, Anomalien
+und Verletzungen der Zähne, des Kiefers und der Mundhöhle zu treffen. Sie
+treffen dazu die erforderlichen Massnahmen in konservierender, chirurgischer,
+prothetischer und orthopädischer Hinsicht.
+2
 
-Kompetenz berechtigt, die erforderlichen Massnahmen zur Vorbeugung, Feststellung und Behandlung von
-Krankheiten, Anomalien und Verletzungen der Zähne, des Kiefers und der Mundhöhle zu treffen. Sie
-treffen dazu die erforderlichen Massnahmen in konservierender, chirurgischer, prothetischer und
-orthopädischer Hinsicht.
-2 Sie sind allein berechtigt, folgende Verrichtungen im Mund der Patientinnen und Patienten auszuüben,
-
-soweit die kantonale oder eidgenössische Gesetzgebung nichts anderes bestimmt
+Sie sind allein berechtigt, folgende Verrichtungen im Mund der Patientinnen
+und Patienten auszuüben, soweit die kantonale oder eidgenössische Gesetzgebung nichts anderes bestimmt
 a
-
-zahnkonservierende,
-
 b
-
-zahnchirurgische,
-
 c
-
-zahnprothetische,
-
 d
 
+zahnkonservierende,
+zahnchirurgische,
+zahnprothetische,
 zahnorthopädische.
 
-Art. 18
+Art. 18 *
 Bewilligungsvoraussetzung
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
-Gesuchsteller im Besitz eines eidgenössischen oder eidgenössisch anerkannten Diploms sind.
+1
+Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 MedBG.
+
 2.3 Apothekerinnen und Apotheker
 Art. 19
 Tätigkeit
+1
 Apothekerinnen und Apotheker sind gemäss den eidgenössischen und kantonalen Vorschriften berechtigt
 a
-
-Heilmittel herzustellen und abzugeben,
-
 b
 
+Heilmittel herzustellen und abzugeben,
 eine Apotheke zu leiten.
 
-Art. 20
+Art. 20 *
 Bewilligungsvoraussetzung
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
-Gesuchsteller im Besitz eines eidgenössischen oder eidgenössisch anerkannten Diploms sind.
+1
+Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 MedBG.
+
 2.4 Chiropraktorinnen und Chiropraktoren
 Art. 21
 Tätigkeit
-Chiropraktorinnen und Chiropraktoren sind aufgrund der durch ihre Ausbildung erworbenen
-therapeutischen Techniken berechtigt
-
+1
+Chiropraktorinnen und Chiropraktoren sind aufgrund der durch ihre Ausbildung erworbenen therapeutischen Techniken berechtigt
 a
-
-nach chiropraktorischem Befund Krankheiten und Funktionsstörungen mit chiropraktorischen
-Techniken zu behandeln,
-
 b
 
+nach chiropraktorischem Befund Krankheiten und Funktionsstörungen mit
+chiropraktorischen Techniken zu behandeln,
 Manipulationen mit Impuls vorzunehmen,
 
+811.111
 c
+d
+e*
+
+10
 
 die für ihre Tätigkeit nötigen Laboruntersuchungen durchzuführen,
+eine Röntgenanlage für diagnostische Zwecke im Rahmen von Buchstabe
+a zu betreiben, sofern sie im Besitz der notwendigen Betriebsbewilligung
+gemäss der eidgenössischen Strahlenschutzgesetzgebung sind.
+…
 
-d
-
-eine Röntgenanlage für diagnostische Zwecke im Rahmen von Buchstabe a zu betreiben, sofern
-sie im Besitz der notwendigen Betriebsbewilligung gemäss der eidgenössischen
-Strahlenschutzgesetzgebung sind.
-
-e
-
-... [Aufgehoben am 26. 10. 2005]
-
-Art. 22
+Art. 22 *
 Bewilligungsvoraussetzung
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Fähigkeitsausweises sind.
+1
+Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 MedBG.
+
 2.5 Psychotherapeutinnen und Psychotherapeuten
 Art. 23
 Tätigkeit
-Psychotherapeutinnen und Psychotherapeuten ohne ärztliche Grundausbildung sind berechtigt,
-psychische Störungen und Krankheiten mit psychologischen Mitteln zu behandeln.
+1
+Psychotherapeutinnen und Psychotherapeuten ohne ärztliche Grundausbildung sind berechtigt, psychische Störungen und Krankheiten mit psychologischen Mitteln zu behandeln.
 Art. 24
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+2
 
-Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-2 Vorausgesetzt wird in der Regel
-
-a
-
-eine Grundausbildung in Psychologie als Hauptfach einschliesslich Psychopathologie oder eine
-andere gleichwertige Fächerverbindung mit Abschluss an einer schweizerischen Hochschule,
-
-b
-
-eine fachliche Weiterbildung nach Studienabschluss von mindestens vier Jahren gemäss Absatz
-3.
-
-3 Die fachliche Weiterbildung muss folgende Elemente enthalten
+Vorausgesetzt wird in der Regel
 
 a
 
-eine Spezialausbildung zur Psychotherapeutin oder zum Psychotherapeuten, die auf einer
-anerkannten, in einem breiten Anwendungsgebiet wirksamen Psychotherapiemethode basiert
-und zudem die Anwendung der gewählten Methode auf die eigene Person sowie auf andere
-Personen unter fachlicher Kontrolle umfasst, [Fassung vom 26. 10. 2005]
+eine Grundausbildung in Psychologie als Hauptfach einschliesslich
+Psychopathologie oder eine andere gleichwertige Fächerverbindung mit
+Abschluss an einer schweizerischen Hochschule,
+b
+eine fachliche Weiterbildung nach Studienabschluss von mindestens vier
+Jahren gemäss Absatz 3.
+3
+Die fachliche Weiterbildung muss folgende Elemente enthalten
+a*
 
 b
 
-eine Praxistätigkeit von mindestens einem Jahr in einer Einrichtung der psychosozialen
-Gesundheitsversorgung, in der Personen mit psychischen Krankheiten und Störungen
-psychotherapeutisch behandelt werden, wie zum Beispiel in psychiatrischen Kliniken oder
-Polikliniken oder in einer anderen psychotherapeutischen Einrichtung.
+eine Spezialausbildung zur Psychotherapeutin oder zum Psychotherapeuten, die auf einer anerkannten, in einem breiten Anwendungsgebiet wirksamen Psychotherapiemethode basiert und zudem die Anwendung der
+gewählten Methode auf die eigene Person sowie auf andere Personen
+unter fachlicher Kontrolle umfasst,
+eine Praxistätigkeit von mindestens einem Jahr in einer Einrichtung der
+psychosozialen Gesundheitsversorgung, in der Personen mit psychischen
+Krankheiten und Störungen psychotherapeutisch behandelt werden, wie
+zum Beispiel in psychiatrischen Kliniken oder Polikliniken oder in einer
+anderen psychotherapeutischen Einrichtung.
 
-4 Das KAZA kann nach Anhören der Fachkommission Psychotherapie andere Grundausbildungen im
+11
 
-Sinne von Absatz 2 Buchstabe a anerkennen, wenn diese mindestens gleichwertig sind.
-5 Die Fachkommission Psychotherapie erarbeitet zuhanden der GEF Richtlinien zur Beurteilung der
+811.111
 
-fachlichen Weiterbildung.
-2.6 Hebammen und Entbindungspfleger
+4
+
+Das KAZA kann nach Anhören der Fachkommission Psychotherapie andere
+Grundausbildungen im Sinne von Absatz 2 Buchstabe a anerkennen, wenn
+diese mindestens gleichwertig sind.
+5
+
+Die Fachkommission Psychotherapie erarbeitet zuhanden der GEF Richtlinien zur Beurteilung der fachlichen Weiterbildung.
+
+2.6 Hebammen und Entbindungspfleger *
 Art. 25
 Tätigkeit
+1
 Hebammen und Entbindungspfleger sind berechtigt,
 a
+b
+c
+d*
 
 Schwangere zu beraten, zu überwachen und sie auf die Geburt vorzubereiten,
-
-b
-
 die Geburt zu leiten,
-
-c
-
 die Wöchnerinnen und die Neugeborenen zu pflegen.
-
-d
-
-... [Aufgehoben am 26. 10. 2005]
+…
 
 Art. 26
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren
+Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
+KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen.
 
-Beruf unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann eine gleichwertige berufliche Tätigkeit im
-Ausland im Umfang von höchstens einem Jahr anerkennen.
-2.7 Diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner [Titel Fassung vom 26. 10. 2005]
+2.7 Diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner *
 Art. 27
 Tätigkeit
-1 Diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner sind berechtigt, [Fassung vom 26. 10.
-
-2005]
-
+1
+Diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner sind berechtigt, *
 a
-
-die Pflege von Patientinnen und Patienten zu planen und auszuführen,
-
 b
 
-Patientinnen und Patienten in ihrem Wohlbefinden und bei Präventionsmassnahmen zu
-unterstützen,
+die Pflege von Patientinnen und Patienten zu planen und auszuführen,
+Patientinnen und Patienten in ihrem Wohlbefinden und bei Präventionsmassnahmen zu unterstützen,
+c* …
+2
+Auf Anordnung und unter Verantwortung von Ärztinnen und Ärzten sind sie
+berechtigt, diagnostische und therapeutische Handlungen vorzunehmen.
 
-c
+811.111
 
-... [Aufgehoben am 26. 10. 2005]
+12
 
-2 Auf Anordnung und unter Verantwortung von Ärztinnen und Ärzten sind sie berechtigt, diagnostische
-
-und therapeutische Handlungen vorzunehmen.
 Art. 28
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Fähigkeitsausweises sind, namentlich eines
+Diploms in allgemeiner oder psychiatrischer Krankenpflege, in Kinder-, Wochenbett- und Säuglingspflege oder in Gemeindekrankenpflege oder eines Diploms in Gesundheits- und Krankenpflege Niveau I und II.
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Fähigkeitsausweises sind, namentlich eines
-Diploms in allgemeiner oder psychiatrischer Krankenpflege, in Kinder-, Wochenbett- und Säuglingspflege
-oder in Gemeindekrankenpflege oder eines Diploms in Gesundheits- und Krankenpflege Niveau I und II.
-2 Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms während mindestens zwei
+Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms
+während mindestens zwei Jahren unter fachlich-pflegerischer Aufsicht ausgeübt haben. Das ALBA kann eine gleichwertige berufliche Tätigkeit im Ausland
+im Umfang von höchstens einem Jahr anerkennen.
 
-Jahren unter fachlich-pflegerischer Aufsicht ausgeübt haben. Das ALBA kann eine gleichwertige berufliche
-Tätigkeit im Ausland im Umfang von höchstens einem Jahr anerkennen.
 2.8 Physiotherapeutinnen und Physiotherapeuten
 Art. 29
 Tätigkeit
-1 Physiotherapeutinnen und Physiotherapeuten sind berechtigt, Patientinnen und Patienten durch
+1
+Physiotherapeutinnen und Physiotherapeuten sind berechtigt, Patientinnen
+und Patienten durch Techniken der aktiven und passiven Physiotherapie und
+durch anerkannte physikalische Behandlungsmethoden zu behandeln und ihre
+Bewegungsfunktion zu erhalten oder zu verbessern.
+2
 
-Techniken der aktiven und passiven Physiotherapie und durch anerkannte physikalische
-Behandlungsmethoden zu behandeln und ihre Bewegungsfunktion zu erhalten oder zu verbessern.
-2 Die ärztlich oder chiropraktorisch verordnete Vornahme von Manipulationen mit Impuls ist nur
-
-Physiotherapeutinnen und Physiotherapeuten gestattet, die über eine hinreichende, vom KAZA anerkannte
-Zusatzausbildung verfügen. [Fassung vom 26. 10. 2005]
+Die ärztlich oder chiropraktorisch verordnete Vornahme von Manipulationen
+mit Impuls ist nur Physiotherapeutinnen und Physiotherapeuten gestattet, die
+über eine hinreichende, vom KAZA anerkannte Zusatzausbildung verfügen. *
 Art. 30
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren
+Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
+KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen.
 
-Beruf unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann eine gleichwertige berufliche Tätigkeit im
+13
 
-Ausland im Umfang von höchstens einem Jahr anerkennen.
+811.111
+
 2.9 Ergotherapeutinnen und Ergotherapeuten
 Art. 31
 Tätigkeit
-Ergotherapeutinnen und Ergotherapeuten sind berechtigt, physisch und psychisch Kranke oder Menschen
-mit Behinderungen zu behandeln, um
+1
+Ergotherapeutinnen und Ergotherapeuten sind berechtigt, physisch und
+psychisch Kranke oder Menschen mit Behinderungen zu behandeln, um
 a
-
-der Krankheit oder Behinderung entgegen zu wirken,
-
 b
 
-den Patientinnen und Patienten zu ermöglichen, die Handlungsfähigkeit in persönlichen, sozialen
-und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
+der Krankheit oder Behinderung entgegen zu wirken,
+den Patientinnen und Patienten zu ermöglichen, die Handlungsfähigkeit in
+persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
 
 Art. 32
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren
+Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
+KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen.
 
-Beruf unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann eine gleichwertige berufliche Tätigkeit im
-Ausland im Umfang von höchstens einem Jahr anerkennen.
 2.10 Augenoptikerinnen und Augenoptiker
 Art. 33
 Tätigkeit
-1 Augenoptikerinnen und Augenoptiker sind berechtigt
-
+1
+Augenoptikerinnen und Augenoptiker sind berechtigt
 a
 
-Brillen, Kontaktlinsen und andere Sehhilfen nach ärztlicher Verordnung oder auf Grund
-optometrischer Messungen, die von einer dazu berechtigten Person vorgenommen worden sind,
-anzufertigen, anzupassen und abzugeben,
-
+Brillen, Kontaktlinsen und andere Sehhilfen nach ärztlicher Verordnung
+oder auf Grund optometrischer Messungen, die von einer dazu berechtigten Person vorgenommen worden sind, anzufertigen, anzupassen und abzugeben,
 b
+die für die Anpassung, das Tragen und das Pflegen von Kontaktlinsen üblichen Heilmittel abzugeben.
+2
+Der Umfang der bewilligten Tätigkeit richtet sich nach der Art des Fähigkeitsausweises. Die Berufsausübungsbewilligung nennt den Umfang der bewilligten
+Tätigkeit.
+3
 
-die für die Anpassung, das Tragen und das Pflegen von Kontaktlinsen üblichen Heilmittel
-abzugeben.
+…*
 
-2 Der Umfang der bewilligten Tätigkeit richtet sich nach der Art des Fähigkeitsausweises. Die
+811.111
 
-Berufsausübungsbewilligung nennt den Umfang der bewilligten Tätigkeit.
-3 Die Publikumsabgabe individuell angefertigter Brillen, Kontaktlinsen oder anderer Sehhilfen darf nur in
+14
 
-bewilligten Augenoptikergeschäften erfolgen.
 Art. 34
-Optometrische Messungen
-1 Refraktionsbestimmungen und Anpassungen von Kontaktlinsen dürfen nur von Augenoptikerinnen und
+Optometrische Messungen und Anpassungen von Kontaktlinsen *
+1
+Optometrische Messungen und Anpassungen von Kontaktlinsen dürfen nur
+von Augenoptikerinnen und Augenoptikern durchgeführt werden, die im Besitz
+der entsprechenden Fähigkeitsausweise gemäss Artikel 36 Absatz 2 Buchstabe b sind. *
+2
 
-Augenoptikern durchgeführt werden, die im Besitz der entsprechenden Fähigkeitsausweise gemäss Artikel
-36 Absatz 2 Buchstabe b sind.
-2 Augenoptikerinnen und Augenoptiker, die sich auf die höhere Fachprüfung vorbereiten, dürfen
+Augenoptikerinnen und Augenoptiker, welche die höhere Fachausbildung absolvieren, dürfen optometrische Messungen und Anpassungen von Kontaktlinsen unter fachlicher Aufsicht und Verantwortung einer Person nach Absatz 1
+vornehmen. *
+3
 
-Refraktionsbestimmungen und Anpassungen von Kontaktlinsen unter fachlicher Aufsicht und
-Verantwortung einer Person nach Absatz 1 vornehmen.
-3 Refraktionsbestimmungen und Anpassungen von Kontaktlinsen sind in einem abgetrennten Raum, der
+Optometrische Messungen und Anpassungen von Kontaktlinsen sind in einem abgetrennten Raum, der die dafür erforderlichen Einrichtungen aufweist,
+durchzuführen. *
+4
 
-die dafür erforderlichen Einrichtungen aufweist, durchzuführen.
-4 Refraktionsbestimmungen dürfen an Kindern unter sechzehn Jahren nur im Einverständnis mit den
+Bei Kindern unter sechzehn Jahren dürfen erstmalige optometrische Messungen und erstmalige Anpassungen von Kontaktlinsen erst nach vorgängiger augenärztlicher Untersuchung durchgeführt werden. *
+5
 
-Erziehungsberechtigten sowie nach erstmaliger Untersuchung durch eine Augenärztin oder einen
-Augenarzt vorgenommen werden.
-5 Kontaktlinsen dürfen bei postoperativen Zuständen, bei krankhaften Veränderungen der brechenden
+…*
 
-Medien, bei hohen Refraktionsanomalien sowie bei Kindern unter sechzehn Jahren nur im Einverständnis
-einer Augenärztin oder einem Augenarzt angepasst werden. Bei Kindern unter 16 Jahren ist zudem die
-Zustimmung der Erziehungsberechtigten einzuholen.
 Art. 35
-
 Aufzeichnungen
-Über die nach ärztlicher Verordnung oder auf Grund einer Refraktionsbestimmung angefertigten Brillen,
-anderen Sehhilfen und angepassten Kontaktlinsen ist eine Dokumentation zu erstellen. In den
-Aufzeichnungen ist namentlich anzugeben, wann und durch wen Refraktionsbestimmungen und
-Anpassungen von Kontaktlinsen vorgenommen wurden.
+1
+Über die nach ärztlicher Verordnung oder auf Grund einer optometrischen
+Messung angefertigten Brillen, anderen Sehhilfen und angepassten Kontaktlinsen ist eine Dokumentation zu erstellen. In den Aufzeichnungen ist namentlich
+anzugeben, wann und durch wen optometrischen Messungen und Anpassungen von Kontaktlinsen vorgenommen wurden. *
 Art. 36
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines vom KAZA anerkannten
+Fähigkeitsausweises sind.
+2
 
-Gesuchsteller im Besitz eines vom KAZA anerkannten Fähigkeitsausweises sind.
-2 Anerkannt werden
+Anerkannt werden
 
 a
+b*
 
-der eidgenössische Fähigkeitsausweis für gelernte Augenoptikerinnen und Augenoptiker, der zur
-Anfertigung und zum Verkauf von Brillen und anderen Sehhilfen berechtigt,
+der eidgenössische Fähigkeitsausweis für gelernte Augenoptikerinnen
+und Augenoptiker, der zur Anfertigung und zum Verkauf von Brillen und
+anderen Sehhilfen berechtigt,
+der Ausweis Bachelor of Science in Optometrie (Optometristin oder Optometrist FH) oder das eidgenössische Diplom über die bestandene höhere
+Fachprüfung für Augenoptikerinnen und Augenoptiker, das
+1. mit Prüfungsdatum vor 1981 zur Durchführung von Refraktionsbestimmungen berechtigt,
 
-b
+15
 
-das eidgenössische Diplom über die bestandene höhere Fachprüfung für Augenoptikerinnen und
-Augenoptiker, das
-1. mit Prüfungsdatum vor 1981 zur Durchführung von Refraktionsbestimmungen
-berechtigt,
-2. mit Prüfungsdatum ab 1981 zur Durchführung von Refraktionsbestimmungen und zur
-Anpassung von Kontaktlinsen berechtigt.
+811.111
+2.
+
+mit Prüfungsdatum ab 1981 zur Durchführung von Refraktionsbestimmungen und zur Anpassung von Kontaktlinsen berechtigt.
 
 2.11 Drogistinnen und Drogisten
 Art. 37
 Tätigkeit
+1
 Drogistinnen und Drogisten sind gemäss den eidgenössischen und kantonalen Vorschriften berechtigt
 a
-
-Heilmittel herzustellen und abzugeben,
-
 b
 
+Heilmittel herzustellen und abzugeben,
 eine Drogerie zu leiten.
 
-Art. 38 [Fassung vom 26. 10. 2005]
+Art. 38
 Bewilligungsvoraussetzungen
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
-Gesuchsteller über ein eidgenössisches Diplom als Drogistin oder Drogist verfügen.
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über ein eidgenössisches Diplom als Drogistin oder Drogist verfügen. *
+
 2.12 Rettungssanitäterinnen und Rettungssanitäter
 Art. 39
 Tätigkeit
-1 Rettungssanitäterinnen und Rettungssanitäter sind berechtigt
-
+1
+Rettungssanitäterinnen und Rettungssanitäter sind berechtigt
 a
 
-selbstständig und in Zusammenarbeit mit anderen Rettungsfachpersonen die präklinische
-Versorgung zu gewährleisten,
-
+selbstständig und in Zusammenarbeit mit anderen Rettungsfachpersonen
+die präklinische Versorgung zu gewährleisten,
 b
-
-im Bereich der lebensrettenden Sofortmassnahmen, des Notrufs, der Bergung und der
-ausserklinischen Pflege und des Transports tätig zu sein,
-
+im Bereich der lebensrettenden Sofortmassnahmen, des Notrufs, der Bergung und der ausserklinischen Pflege und des Transports tätig zu sein,
 c
-
 in der Notfallaufnahme in einem Spital tätig zu sein.
-
-d
-
-... [Aufgehoben am 26. 10. 2005]
-
-2 In medizinischen Belangen und in der Behandlungspflege unterstehen sie der ärztlichen Verantwortung.
-
-Im Bereich der Rettungstechnik und der ausserklinischen Grundpflege handeln sie in eigener
-Verantwortung.
+d* …
+2
+In medizinischen Belangen und in der Behandlungspflege unterstehen sie der
+ärztlichen Verantwortung. Im Bereich der Rettungstechnik und der ausserklinischen Grundpflege handeln sie in eigener Verantwortung.
 Art. 40
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
+Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms
+während mindestens zwei Jahren unter fachlicher Aufsicht ausgeübt haben.
+Das KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang
+von höchstens einem Jahr anerkennen.
 
-Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2 Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms während mindestens zwei
+811.111
 
-Jahren unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann eine gleichwertige berufliche Tätigkeit
-im Ausland im Umfang von höchstens einem Jahr anerkennen.
+16
+
 2.13 Ernährungsberaterinnen und Ernährungsberater
 Art. 41
 Tätigkeit
+1
 Ernährungsberaterinnen und Ernährungsberater sind berechtigt
 a
-
-Ernährungsberatungen im Bereich der Gesundheitsvorsorge und der Gesundheitsförderung
-vorzunehmen,
-
 b
 
-auf ärztliche Verordnung Patientinnen und Patienten zu beraten und Ernährungstherapien zu
-planen, durchzuführen und zu überwachen.
+Ernährungsberatungen im Bereich der Gesundheitsvorsorge und der Gesundheitsförderung vorzunehmen,
+auf ärztliche Verordnung Patientinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
 
 Art. 42
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren
+Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
+KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen.
 
-Beruf unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann eine gleichwertige berufliche Tätigkeit im
-Ausland im Umfang von höchstens einem Jahr anerkennen.
 2.14 Podologinnen und Podologen
 Art. 43
 Tätigkeit
-1 Podologinnen und Podologen sind insbesondere berechtigt, Fussbehandlungen gemäss Absatz 2
-
-vorzunehmen an Personen
+1
+Podologinnen und Podologen sind insbesondere berechtigt, Fussbehandlungen gemäss Absatz 2 vorzunehmen an Personen
 a
+b
+c
 
 die an für die Fussbehandlung relevanten Grundkrankheiten leiden,
-
-b
-
 mit akralen arteriellen oder venösen Durchblutungsstörungen,
-
-c
-
 mit Sensibilitätsstörungen.
-
-2 Als podologische Fussbehandlungen gelten insbesondere:
-
+2
+Als podologische Fussbehandlungen gelten insbesondere:
 a
 
-die manuelle oder maschinelle unblutige Entfernung von Hühneraugen oder Hornhaut an den
-Füssen,
-
+die manuelle oder maschinelle unblutige Entfernung von Hühneraugen
+oder Hornhaut an den Füssen,
 b
-
-die mechanische Behandlung von eingewachsenen Nägeln und krankhaften
-Nagelveränderungen,
-
+die mechanische Behandlung von eingewachsenen Nägeln und krankhaften Nagelveränderungen,
 c
-
 die Nagelprothetik und Spangentechnik,
-
 d
-
 das Anbringen von Entlastungsorthesen und -verbänden,
-
 e
-
 das Anwenden und Abgeben von Fussbandagen, -einlagen, -stützen und
 Kompressionsstrümpfen sowie Wundverbänden,
-
 f
-
 die klassische Fuss- und Unterschenkelmassage.
+3
+…*
 
-3 ... [Aufgehoben am 26. 10. 2005]
+17
+
+811.111
 
 Art. 44
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+2
 
-Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-2 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung, die hinreichende
-
-Kenntnisse in den folgenden Gebieten vermittelt
-
+Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
 a
 
-Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, System und Gesetzgebung des
-Gesundheitswesens,
-
+Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, System und
+Gesetzgebung des Gesundheitswesens,
 b
-
 spezielles Wissen über
 1. Anatomie und Physiologie von Fuss und Bein,
 2. pathologische Zustände und Gebilde der Haut und Nägel,
 3. Deformationen des Fussskeletts und deren Behandlung,
-4. Asepsis, Antisepsis, Sterilisation, Wundinfektion, Desinfektion, Medikamente und
-Fusspflege,
-5. Kenntnis und Handhabung der zur Ausübung der Fusspflege notwendigen
-gebräuchlichen Mittel, Instrumente, Apparate und Einrichtungen.
+4. Asepsis, Antisepsis, Sterilisation, Wundinfektion, Desinfektion, Medikamente und Fusspflege,
+5. Kenntnis und Handhabung der zur Ausübung der Fusspflege notwendigen gebräuchlichen Mittel, Instrumente, Apparate und Einrichtungen.
+3
+Das KAZA erarbeitet Richtlinien zur Beurteilung der Ausbildung.
+4
 
-3 Das KAZA erarbeitet Richtlinien zur Beurteilung der Ausbildung.
-4 ... [Aufgehoben am 13. 6. 2007]
-5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+…*
+
+5
+
+Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
 
 2.15 Dentalhygienikerinnen und Dentalhygieniker
 Art. 45
 Tätigkeit
-1 Dentalhygienikerinnen und Dentalhygieniker sind berechtigt
-
+1
+Dentalhygienikerinnen und Dentalhygieniker sind berechtigt
 a
-
-dentalhygienische Befunde zu erheben, soweit dazu keine zahnärztlichen Fachkennntnisse
-notwendig sind,
-
 b
-
-Zahnreinigungen und Zahnsteinentfernungen vorzunehmen,
-
 c
-
-Patientinnen und Patienten bezüglich Mundhygiene und Prophylaxe zu beraten und anzuleiten,
-
 d
-
-allgemeine Prophylaxe zu betreiben,
-
 e
+f*
 
-auf zahnärztliche Verordnung hin weiter gehende dentalhygienische Leistungen zu erbringen,
-soweit diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
+dentalhygienische Befunde zu erheben, soweit dazu keine zahnärztlichen
+Fachkennntnisse notwendig sind,
+Zahnreinigungen und Zahnsteinentfernungen vorzunehmen,
+Patientinnen und Patienten bezüglich Mundhygiene und Prophylaxe zu
+beraten und anzuleiten,
+allgemeine Prophylaxe zu betreiben,
+auf zahnärztliche Verordnung hin weiter gehende dentalhygienische Leistungen zu erbringen, soweit diese Behandlungen keine zahnärztlichen
+Fachkenntnisse voraussetzen.
+…
 
-f
+811.111
 
-... [Aufgehoben am 26. 10. 2005]
+18
 
-2 Es ist ihnen untersagt, medizinische Risikopatientinnen und -patienten zu behandeln sowie Leitungs-,
+2
 
-Lokal- und Oberflächenanästhesien durchzuführen.
+Es ist ihnen untersagt, medizinische Risikopatientinnen und -patienten zu behandeln sowie Leitungs-, Lokal- und Oberflächenanästhesien durchzuführen.
 Art. 46
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über ein Diplom als diplomierte Dentalhygienikerin HF oder als diplomierter Dentalhygieniker HF oder über ein gemäss
+der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung
+von Ausbildungsabschlüssen anerkanntes Diplom verfügen. *
+2
 
-Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die
-Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren
+Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
+KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen.
 
-Beruf unter fachlicher Aufsicht ausgeübt haben. Das KAZA kann eine gleichwertige berufliche Tätigkeit im
-Ausland im Umfang von höchstens einem Jahr anerkennen.
 2.16 Heilpraktikerinnen und Heilpraktiker
-Art. 47 [Fassung vom 26. 10. 2005]
+Art. 47
 Tätigkeit
-Heilpraktikerinnen und Heilpraktiker sind zur Vorbeugung, Feststellung und Behandlung von Krankheiten,
-Verletzungen und anderen gesundheitlichen Störungen auf der Basis folgender Verfahren berechtigt:
+1
+Heilpraktikerinnen und Heilpraktiker sind zur Vorbeugung, Feststellung und
+Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen auf der Basis folgender Verfahren berechtigt:
 a
-
-Phytotherapie,
-
 b
-
-physikalische Anwendungen der Heilpraktik von Licht, Wasser, Luft, Erde, Wärme, Kälte,
-Bewegung und Ruhe,
-
-c
-
-Homöopathie, beschränkt auf die Anwendung potenzierter Arzneimittel im Bereich der
-funktionellen Tiefpotenztherapie,
-
+c*
 d
-
-manuelle Therapien unter Ausschluss von Manipulationen mit Impuls,
-
 e
 
+Phytotherapie,
+physikalische Anwendungen der Heilpraktik von Licht, Wasser, Luft, Erde,
+Wärme, Kälte, Bewegung und Ruhe,
+Homöopathie, beschränkt auf die Anwendung potenzierter Arzneimittel im
+Bereich der funktionellen Tiefpotenztherapie,
+manuelle Therapien unter Ausschluss von Manipulationen mit Impuls,
 Ableiteverfahren.
 
 Art. 48
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+2
 
-Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-2 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung, die hinreichende
-
-Kenntnisse in den folgenden Gebieten vermittelt
+Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
 a
-
-Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik, Heilkräuterkunde,
-System und Gesetzgebung des Gesundheitswesens,
-
 b
 
+Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik, Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens,
 Anamnese, Gesprächsführung mit der Patientin oder dem Patienten,
+
+19
+
+811.111
 
 c
 
-klinische Untersuchungsmethoden sowie Erkennen und Differentialdiagnose ansteckender
-Krankheiten gemäss Epidemiengesetzgebung,
-
+klinische Untersuchungsmethoden sowie Erkennen und Differentialdiagnose ansteckender Krankheiten gemäss Epidemiengesetzgebung,
 d
-
 Therapieformen der Heilpraktik gemäss Artikel 47 Absatz1.
+3
+Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
+unter fachlicher Aufsicht ausgeübt haben.
+4
 
-3 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der
+Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GEF
+Richtlinien zur Beurteilung der Ausbildung.
+5
 
-Ausbildung während mindestens sechs Monaten unter fachlicher Aufsicht ausgeübt haben.
-4 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GEF Richtlinien zur Beurteilung
-
-der Ausbildung.
-5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
 
 2.17 Homöopathinnen und Homöopathen
-Art. 49 [Fassung vom 26. 10. 2005]
+Art. 49
 Tätigkeit
-Homöopathinnen und Homöopathen sind zur Vorbeugung, Feststellung und Behandlung von Krankheiten,
-Verletzungen und anderen gesundheitlichen Störungen nach den Lehren der Homöopathie berechtigt.
+1
+Homöopathinnen und Homöopathen sind zur Vorbeugung, Feststellung und
+Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen nach den Lehren der Homöopathie berechtigt. *
 Art. 50
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über einen vom KAZA anerkannten Ausbildungsabschluss verfügen.
+2
 
-Gesuchsteller über einen vom KAZA anerkannten Ausbildungsabschluss verfügen.
-2 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung, die hinreichende
-
-Kenntnisse in den folgenden Gebieten vermittelt
+Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
 a
 
-Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und
-Gesetzgebung des Gesundheitswesens,
-
+Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens,
 b
+Anamnese, Symptomatologie, Hierarchisierung und Repertorisation nach
+den Regeln der Homöopathie.
+3
+Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
+unter fachlicher Aufsicht ausgeübt haben.
+4
 
-Anamnese, Symptomatologie, Hierarchisierung und Repertorisation nach den Regeln der
-Homöopathie.
+Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GEF
+Richtlinien zur Beurteilung der Ausbildung.
+5
 
-3 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der
+Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
 
-Ausbildung während mindestens sechs Monaten unter fachlicher Aufsicht ausgeübt haben.
-4 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GEF Richtlinien zur Beurteilung
+811.111
 
-der Ausbildung.
-5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+20
 
 2.18 Akupunkteurinnen und Akupunkteure
 Art. 51
 Tätigkeit
-Akupunkteurinnen und Akupunkteure sind zur Vorbeugung, Feststellung und Behandlung von
-
-Krankheiten, Verletzungen und anderen gesundheitlichen Störungen mittels der Setzung von
-Akupunkturnadeln berechtigt.
+1
+Akupunkteurinnen und Akupunkteure sind zur Vorbeugung, Feststellung und
+Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen mittels der Setzung von Akupunkturnadeln berechtigt.
 Art. 52
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+2
 
-Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-2 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung, die hinreichende
-
-Kenntnisse in den folgenden Gebieten vermittelt
+Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
 a
 
-Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und
-Gesetzgebung des Gesundheitswesens,
-
+Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens,
 b
+Anamnese, Befunderhebung, Meridiansysteme, Elementenlehre, Punktlokalisation und saubere Nadeltechnik nach den Regeln der Akupunktur.
+3
+Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
+unter fachlicher Aufsicht ausgeübt haben.
+4
 
-Anamnese, Befunderhebung, Meridiansysteme, Elementenlehre, Punktlokalisation und saubere
-Nadeltechnik nach den Regeln der Akupunktur.
+Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GEF
+Richtlinien zur Beurteilung der Ausbildung.
+5
 
-3 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der
-
-Ausbildung während mindestens sechs Monaten unter fachlicher Aufsicht ausgeübt haben.
-4 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GEF Richtlinien zur Beurteilung
-
-der Ausbildung.
-5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
 
 2.19 Therapeutinnen und Therapeuten der TCM
 Art. 53
 Tätigkeit
+1
 Therapeutinnen und Therapeuten der TCM sind berechtigt zur
 a
-
-Vorbeugung, Feststellung und Behandlung von Krankheiten, Verletzungen und anderen
-gesundheitlichen Störungen nach den Regeln der TCM,
-
 b
+c*
 
-Ausübung der Akupunktur, wenn die erforderlichen Kenntnisse und Fähigkeiten im Rahmen der
-Ausbildung erworben wurden.
+Vorbeugung, Feststellung und Behandlung von Krankheiten, Verletzungen
+und anderen gesundheitlichen Störungen nach den Regeln der TCM,
+Ausübung der Akupunktur, wenn die erforderlichen Kenntnisse und Fähigkeiten im Rahmen der Ausbildung erworben wurden.
+…
 
-c
+21
 
-... [Aufgehoben am 26. 10. 2005]
+811.111
 
 Art. 54
 Bewilligungsvorraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+2
 
-Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-2 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung, die hinreichende
-
-Kenntnisse in den folgenden Gebieten vermittelt
+Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
 a
 
-Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik und
-Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens,
-
+Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik und Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens,
 b
+Anamnese, Feststellung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen, Meridiansysteme, Elementenlehre und
+Therapieformen nach den Regeln der TCM.
+3
+Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
+unter fachlicher Aufsicht ausgeübt haben.
+4
 
-Anamnese, Feststellung von Krankheiten, Verletzungen und anderen gesundheitlichen
-Störungen, Meridiansysteme, Elementenlehre und Therapieformen nach den Regeln der TCM.
+Die Fachkommission natürliche Heilmethoden erarbeitet zu Handen der GEF
+Richtlinien zur Beurteilung der Ausbildung.
+5
 
-3 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der
-
-Ausbildung während mindestens sechs Monaten unter fachlicher Aufsicht ausgeübt haben.
-4 Die Fachkommission natürliche Heilmethoden erarbeitet zu Handen der GEF Richtlinien zur Beurteilung
-
-der Ausbildung.
-5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
 
 2.20 Osteopathinnen und Osteopathen
 Art. 55
 Tätigkeit
-1 Osteopathinnen und Osteopathen sind zur Vorbeugung, Feststellung und Behandlung von funktionellen
-
-Störungen, die sich auf die strukturelle Körpermechanik auswirken, nach den Regeln der Osteopathie
-
-berechtigt. Sie sind insbesondere berechtigt
+1
+Osteopathinnen und Osteopathen sind zur Vorbeugung, Feststellung und Behandlung von funktionellen Störungen, die sich auf die strukturelle Körpermechanik auswirken, nach den Regeln der Osteopathie berechtigt. Sie sind insbesondere berechtigt
 a
-
-einen osteopathischen Befund zu erheben,
-
 b
 
-Blockierungen und Einschränkungen der Körpersysteme durch manuelle Behandlung des
-Skeletts, der Gefässe, der Muskeln und der inneren Organe zu behandeln.
+einen osteopathischen Befund zu erheben,
+Blockierungen und Einschränkungen der Körpersysteme durch manuelle
+Behandlung des Skeletts, der Gefässe, der Muskeln und der inneren Organe zu behandeln.
+2
+Manipulationen mit Impuls sind ihnen untersagt.
 
-2 Manipulationen mit Impuls sind ihnen untersagt.
+811.111
+
+22
 
 Art. 56
 Bewilligungsvoraussetzungen
-1 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über ein interkantonales Diplom nach Artikel 2 des Reglements der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) vom 23. November 2006 für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz 1) verfügen. *
 
-Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-2 Vorausgesetzt wird in der Regel eine mindestens fünfjährige Fachausbildung, die hinreichende
-
-Kenntnisse in den folgenden Gebieten vermittelt
-a
-
-Anatomie, Biologie, Physiologie, Pathologie und Hygiene, System und Gesetzgebung des
-Gesundheitswesens,
-
-b
-
-Anamnese, Befunderhebung und manuelle Behandlung nach osteopathischer Lehre.
-
-3 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der
-
-Ausbildung während mindestens einem Jahr unter fachlicher Aufsicht und Verantwortung ausgeübt haben.
-4 Die Fachkommission natürliche Heilmethoden erarbeitet zu Handen der GEF Richtlinien zur Beurteilung
-
-der Ausbildung.
-5 Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
-
-3. Heilmittelversorgung
+3 Heilmittelversorgung *
 3.1 Apotheken und Drogerien
 3.1.1 Begriffe
 Art. 57
-1 Als Apotheke gilt jede Einrichtung, welche dem Verkehr mit Heilmitteln zur unmittelbaren, fachgerechten
-
-Versorgung der Bevölkerung, praktizierenden Fachpersonen oder der Spitäler und weiterer Einrichtungen
-des Gesundheitswesens dient. Es werden die folgenden Arten von Apotheken unterschieden
+1
+Als Apotheke gilt jede Einrichtung, welche dem Verkehr mit Heilmitteln zur unmittelbaren, fachgerechten Versorgung der Bevölkerung, praktizierenden Fachpersonen oder der Spitäler und weiterer Einrichtungen des Gesundheitswesens dient. Es werden die folgenden Arten von Apotheken unterschieden
 a
 
-öffentliche Apotheken, die dem Publikum zugänglich sind, insbesondere auch im Notfalldienst,
-
+öffentliche Apotheken, die dem Publikum zugänglich sind, insbesondere
+auch im Notfalldienst,
 b
-
 Spitalapotheken, die dem Publikum nicht zugänglich sind,
-
 c
-
 Privatapotheken nach Artikel 32 GesG, die dem Publikum nicht zugänglich sind.
+2
+Als Drogerie gilt jede Einrichtung, die unter fachlicher Leitung einer Drogistin
+oder eines Drogisten Detailhandel mit Arzneimitteln der Abgabekategorien D
+und E treibt. *
 
-2 Als Drogerie gilt jede Einrichtung, die unter fachlicher Leitung einer Drogistin oder eines Drogisten
-
-Detailhandel mit Arzneimitteln der Abgabekategorien D und E treibt. [Fassung vom 26. 10. 2005]
 3.1.2 Aufgaben
 Art. 58
 Öffentliche Apotheken
-1 Öffentliche Apotheken haben die gebräuchlichen Heilmittel zu führen, insbesondere solche, die bei
+1
+Öffentliche Apotheken haben die gebräuchlichen Heilmittel zu führen, insbesondere solche, die bei Notfällen erforderlich sind. *
+2
 
-Notfällen erforderlich sind.
-2 Sie sind insbesondere berechtigt
+Sie sind insbesondere berechtigt
 
-a
+a*
+b*
+1)
 
-Arzneimittel vorrätig zu halten und an Patientinnen und Patienten oder an Personen, die zur
-Anwendung von Arzneimitteln berechtigt sind, abzugeben, [Fassung vom 26. 10. 2005]
+Arzneimittel vorrätig zu halten und an Patientinnen und Patienten oder an
+Personen, die zur Anwendung von Arzneimitteln berechtigt sind, abzugeben,
+…
 
-b
+BSG 439.182.6
 
-... [Aufgehoben am 26. 10. 2005]
+23
 
-c
+811.111
+
+c*
 
 mit Bewilligung des KAPA Arzneimittel nach Formula magistralis herzustellen und abzugeben,
-[Fassung vom 26. 10. 2005]
+d * mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen
+Mengen herzustellen und an die eigene Kundschaft abzugeben,
+e * mit Bewilligung des KAPA Arzneimittel aus Wirkstoffen der Stofflisten C, D
+und E nach eigener Formel in kleinen Mengen herzustellen und an die
+eigene Kundschaft abzugeben.
+3
+Die nach Absatz 2 Buchstabe e hergestellten Arzneimittel sind dem KAPA unter Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
+4
 
-d
-
-mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen Mengen herzustellen
-und an die eigene Kundschaft abzugeben, [Fassung vom 26. 10. 2005]
-
-e
-
-mit Bewilligung des KAPA Arzneimittel aus Wirkstoffen der Stofflisten C, D und E nach eigener
-Formel in kleinen Mengen herzustellen und an die eigene Kundschaft abzugeben. [Fassung vom
-26. 10. 2005]
-
-3 Die nach Absatz 2 Buchstabe e hergestellten Arzneimittel sind dem KAPA unter Angabe von
-
-Bezeichnung, Zusammensetzung und Beschriftung zu melden. [Fassung vom 26. 10. 2005]
-4 Sie können vom KAPA und KAZA befugt oder beauftragt werden, gesundheitsvorsorgliche Leistungen
-
-zu erbringen. [Entspricht dem bisherigen Absatz 3]
+Sie können vom KAPA und KAZA befugt oder beauftragt werden, gesundheitsvorsorgliche Leistungen zu erbringen.
 Art. 59
 Spitalapotheken
-1 Spitalapotheken dienen zur Versorgung des Spitalbetriebs mit den erforderlichen Heilmitteln.
-2 Sie sind insbesondere berechtigt [Absatz 2 Fassung vom 26. 10. 2005]
+1
+Spitalapotheken dienen zur Versorgung des Spitalbetriebs mit den erforderlichen Heilmitteln.
+2
 
-a
+Sie sind insbesondere berechtigt
+
+a*
 
 Arzneimittel vorrätig zu halten und an Spitalpatientinnen und Spitalpatienten abzugeben,
-
-b
-
-mit Bewilligung des KAPA Arzneimittel nach Formula magistralis herzustellen und an
-Spitalpatientinnen und Spitalpatienten abzugeben,
-
-c
-
-mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen Mengen herzustellen
-und an Spitalpatientinnen und Spitalpatienten abzugeben,
-
-d
-
-mit Bewilligung des KAPA Arzneimittel nach eigener Formel in kleinen Mengen herzustellen und
-an Spitalpatientinnen und Spitalpatienten abzugeben.
-
-3 Die nach Absatz 2 Buchstabe d hergestellten Arzneimittel sind dem KAPA unter Angabe von
-
-Bezeichnung, Zusammensetzung und Beschriftung zu melden. [Fassung vom 26. 10. 2005]
+b * mit Bewilligung des KAPA Arzneimittel nach Formula magistralis herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben,
+c * mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen
+Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben,
+d * mit Bewilligung des KAPA Arzneimittel nach eigener Formel in kleinen
+Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben.
+3
+Die nach Absatz 2 Buchstabe d hergestellten Arzneimittel sind dem KAPA unter Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
 Art. 60
 Privatapotheken
-Die Privatapotheken dienen den Inhaberinnen und Inhabern der Betriebsbewilligung nach Artikel 32 GesG
-zur Versorgung eigener Patientinnen und Patienten mit den erforderlichen Heilmitteln.
+1
+Die Privatapotheken dienen den Inhaberinnen und Inhabern der Betriebsbewilligung nach Artikel 32 GesG zur Versorgung eigener Patientinnen und Patienten mit den erforderlichen Heilmitteln.
+
+811.111
+
+24
+
 Art. 61
 Drogerien
-1 Die Drogerien sind insbesondere berechtigt,
+1
+Die Drogerien sind insbesondere berechtigt,
+a*
 
-a
+Arzneimittel der Abgabekategorien D und E vorrätig zu halten und an das
+Publikum abzugeben,
+b * mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen
+Mengen herzustellen und an die eigene Kundschaft abzugeben,
+c * mit Bewilligung des KAPA Arzneimittel aus Wirkstoffen der Stofflisten D
+und E nach eigener Formel in kleinen Mengen herzustellen und an die
+eigene Kundschaft abzugeben.
+d* …
+2
+Die nach Absatz 1 Buchstabe c hergestellten Arzneimittel sind dem KAPA unter Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
 
-Arzneimittel der Abgabekategorien D und E vorrätig zu halten und an das Publikum abzugeben,
-[ Fassung vom 26. 10. 2005]
-
-b
-
-mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen Mengen herzustellen
-und an die eigene Kundschaft abzugeben, [ Fassung vom 26. 10. 2005]
-
-c
-
-mit Bewilligung des KAPA Arzneimittel aus Wirkstoffen der Stofflisten D und E nach eigener
-Formel in kleinen Mengen herzustellen und an die eigene Kundschaft abzugeben. [ Fassung vom
-26. 10. 2005]
-
-d
-
-... [Aufgehoben am 26. 10. 2005]
-
-2 Die nach Absatz 1 Buchstabe c hergestellten Arzneimittel sind dem KAPA unter Angabe von
-
-Bezeichnung, Zusammensetzung und Beschriftung zu melden. [Fassung vom 26. 10. 2005]
-3.1.3 ... [Aufgehoben am 26. 10. 2005]
+3.1.3 … *
 Art. 62
-... [Aufgehoben am 26. 10. 2005]
+
+…
+
 3.1.4 Räumlichkeiten und Einrichtungen
 Art. 63
-Öffentliche Apotheken, Spitalapotheken und Drogerien [Fassung vom 26. 10. 2005]
-1 Räumlichkeiten und Einrichtungen der öffentlichen Apotheken, der Spitalapotheken und der Drogerien
+Öffentliche Apotheken, Spitalapotheken und Drogerien *
+1
+Räumlichkeiten und Einrichtungen der öffentlichen Apotheken, der Spitalapotheken und der Drogerien müssen so ausgestaltet sein, dass eine fachgerechte
+Beschaffung, Herstellung, Prüfung, Lagerung und Abgabe der Arzneimittel und
+der übrigen Vorräte stattfinden kann. *
+2
 
-müssen so ausgestaltet sein, dass eine fachgerechte Beschaffung, Herstellung, Prüfung, Lagerung und
+…*
 
-Abgabe der Arzneimittel und der übrigen Vorräte stattfinden kann. [Fassung vom 26. 10. 2005]
-2 ... [Aufgehoben am 26. 10. 2005]
-3 Die öffentliche Apotheke muss dem Publikum direkt zugänglich sein, insbesondere auch im
+3
 
-Notfalldienst.
-4 Sämtliche Apothekenräume müssen von apothekenfremden und sämtliche Drogerieräume von
+Die öffentliche Apotheke muss dem Publikum direkt zugänglich sein, insbesondere auch im Notfalldienst.
+4
 
-drogeriefremden Räumen deutlich abgetrennt sein. Sie müssen so zueinander liegen, dass die
-verantwortliche Person ihrer Aufsichtspflicht unmittelbar und ungehindert nachkommen kann. Werden eine
-Apotheke und eine Drogerie in den gleichen Räumlichkeiten geführt, sind die beiden Bereiche klar zu
-trennen.
-5 Das Publikum darf keinen freien Zugriff auf Arzneimittel der Abgabekategorien A bis D haben. [Fassung
+Sämtliche Apothekenräume müssen von apothekenfremden und sämtliche
+Drogerieräume von drogeriefremden Räumen deutlich abgetrennt sein. Sie
+müssen so zueinander liegen, dass die verantwortliche Person ihrer Aufsichtspflicht unmittelbar und ungehindert nachkommen kann. Werden eine Apotheke
+und eine Drogerie in den gleichen Räumlichkeiten geführt, sind die beiden Bereiche klar zu trennen.
+5
 
-vom 26. 10. 2005]
+Das Publikum darf keinen freien Zugriff auf Arzneimittel der Abgabekategorien
+A bis D haben. *
+
+25
+
+811.111
 
 Art. 64
 Privatapotheken
+1
 Die Privatapotheken müssen über folgende Einrichtungen verfügen
-a
-
-geeignete Lagerräume oder Schränke zur Aufbewahrung von Arzneimitteln, zu denen
-Unberechtigte keinen Zugriff haben, [Fassung vom 26. 10. 2005]
-
-b
-
-einen Kühlschrank für Arzneimittel [Fassung vom 26. 10. 2005] , die entsprechend aufbewahrt
-werden müssen,
-
+a*
+b*
 c
 
-gesonderte und verschliessbare Aufbewahrungsmöglichkeit für Betäubungsmittel und
-betäubungsmittelähnliche Heilmittel.
+geeignete Lagerräume oder Schränke zur Aufbewahrung von Arzneimitteln, zu denen Unberechtigte keinen Zugriff haben,
+einen Kühlschrank für Arzneimittel, die entsprechend aufbewahrt werden
+müssen,
+gesonderte und verschliessbare Aufbewahrungsmöglichkeit für Betäubungsmittel und betäubungsmittelähnliche Heilmittel.
 
 3.1.5 Inspektionen
 Art. 65
-1 Das KAPA führt vor der Bewilligungserteilung eine Inspektion durch und überprüft, ob die
+1
+Das KAPA führt vor der Bewilligungserteilung eine Inspektion durch und überprüft, ob die Voraussetzungen für eine Betriebsbewilligung erfüllt sind. Die Inspektionen sind periodisch zu wiederholen (ordentliche Inspektionen).
+2
 
-Voraussetzungen für eine Betriebsbewilligung erfüllt sind. Die Inspektionen sind periodisch zu wiederholen
-(ordentliche Inspektionen).
-2 Bei Handänderung und Wechsel der Betriebsleitung und soweit es verordnungswidrige Zustände oder
+Bei Handänderung und Wechsel der Betriebsleitung und soweit es verordnungswidrige Zustände oder ein entsprechender Verdacht notwendig machen,
+finden ausserordentliche Inspektionen statt. Diese können jederzeit und so oft
+als nötig durchgeführt werden.
+3
 
-ein entsprechender Verdacht notwendig machen, finden ausserordentliche Inspektionen statt. Diese
-können jederzeit und so oft als nötig durchgeführt werden.
-3 Das KAPA kann andere fachkundige Personen mit der Durchführung von Inspektionen beauftragen.
+Das KAPA kann andere fachkundige Personen mit der Durchführung von Inspektionen beauftragen. Diese werden vom Regierungsrat auf Antrag der GEF
+bestimmt. Sie müssen eidgenössisch diplomierte Apothekerinnen oder Apotheker, Drogistinnen oder Drogisten beziehungsweise Ärztinnen oder Ärzte sein.
+Der Regierungsrat legt die Entschädigung der Inspektorinnen und Inspektoren
+fest. *
+4
 
-Diese werden vom Regierungsrat auf Antrag der GEF bestimmt. Sie müssen eidgenössisch diplomierte
-Apothekerinnen oder Apotheker, Drogistinnen oder Drogisten beziehungsweise Ärztinnen oder Ärzte
-[Fassung vom 26. 10. 2005] sein. Der Regierungsrat legt die Entschädigung der Inspektorinnen und
-Inspektoren fest.
-4 Das KAPA kann im Rahmen der Marktüberwachung unentgeltlich die zur Überwachung der Sicherheit
+Das KAPA kann im Rahmen der Marktüberwachung unentgeltlich die zur
+Überwachung der Sicherheit der Heilmittel notwendigen Muster erheben, die
+erforderlichen Auskünfte oder Unterlagen verlangen und jede erforderliche Unterstützung anfordern. *
+5
 
-der Heilmittel notwendigen Muster erheben, die erforderlichen Auskünfte oder Unterlagen verlangen und
-jede erforderliche Unterstützung anfordern. [Fassung vom 26. 10. 2005]
-5 Es erlässt Richtlinien zur Gewährleistung einer einheitlichen Inspektionspraxis. [Eingefügt am 26. 10.
-
-2005]
+Es erlässt Richtlinien zur Gewährleistung einer einheitlichen Inspektionspraxis. *
 
 3.1.6 Persönliche Ausübung oder Überwachung
 Art. 66
-1 Folgende Tätigkeiten sind von der Apothekerin oder vom Apotheker persönlich vorzunehmen oder zu
+1
+Folgende Tätigkeiten sind von der Apothekerin oder vom Apotheker persönlich vorzunehmen oder zu überwachen: *
+a*
 
-überwachen:
-a
+…
 
-... [Aufgehoben am 26. 10. 2005]
+811.111
 
-b
+26
 
-die Beratung des Publikums oder der Ärzteschaft in Arzneimittelfragen, [Fassung vom 26. 10.
-2005]
+b * die Beratung des Publikums oder der Ärzteschaft in Arzneimittelfragen,
+c * die Abgabe von Arzneimitteln der Abgabekategorien A, B und C.
+d* …
+e* …
+f* …
+2
+Von der Drogistin oder vom Drogisten persönlich vorzunehmen oder zu überwachen ist die Abgabe von Arzneimitteln der Abgabekategorie D. *
 
-c
-
-die Abgabe von Arzneimitteln der Abgabekategorien A, B und C. [Fassung vom 26. 10. 2005]
-
-d ... [Aufgehoben am 26. 10. 2005]
-bis
-f
-
-2 Von der Drogistin oder vom Drogisten persönlich vorzunehmen oder zu überwachen ist die Abgabe von
-
-Arzneimitteln der Abgabekategorie D. [Fassung vom 26. 10. 2005]
 3.1.7 Kontrolle
-Art. 67
-1 Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie ist für die Qualität der in den
+Art. 67 *
+1
+Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie ist für
+die Qualität der in den Apotheken- oder Drogerieräumen befindlichen Heilmittel
+verantwortlich.
+2
 
-Apotheken- oder Drogerieräumen befindlichen Heilmittel verantwortlich.
-2 An Heilmitteln festgestellte Mängel, welche die Heilmittelsicherheit beeinträchtigen können, sind sofort
+An Heilmitteln festgestellte Mängel, welche die Heilmittelsicherheit beeinträchtigen können, sind sofort dem Schweizerischen Heilmittelinstitut und dem
+KAPA zu melden.
 
-dem Schweizerischen Heilmittelinstitut und dem KAPA zu melden.
 3.1.8 Heilmittelmissbrauch
 Art. 68
-1 Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie hat einem erkennbaren
+1
+Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie hat einem erkennbaren Arzneimittelmissbrauch entgegenzutreten. *
+2
 
-Arzneimittelmissbrauch [Fassung vom 26. 10. 2005] entgegenzutreten.
-2 Bei begründetem Verdacht auf Missbrauch ist die Arzneimittelabgabe zu verweigern und mit der
+Bei begründetem Verdacht auf Missbrauch ist die Arzneimittelabgabe zu verweigern und mit der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, Rücksprache zu nehmen. *
+3
 
-Fachperson, welche die ärztliche Verschreibung ausgestellt hat, Rücksprache zu nehmen. [Fassung vom
-26. 10. 2005]
-3 Schwer wiegende Fälle sind sofort dem Schweizerischen Heilmittelinstitut und dem KAPA zu melden.
+Schwer wiegende Fälle sind sofort dem Schweizerischen Heilmittelinstitut und
+dem KAPA zu melden.
 
-3.1.9 Ärztliche Verschreibungen [Titel Fassung vom 26. 10. 2005]
+3.1.9 Ärztliche Verschreibungen *
 Art. 69
 Überprüfung
-1 Vor der Ausführung einer ärztlichen Verschreibung [Fassung vom 26. 10. 2005] hat sich die Apothekerin
-
-oder der Apotheker zu überzeugen, dass die ärztliche Verschreibung [Fassung vom 26. 10. 2005]
+1
+Vor der Ausführung einer ärztlichen Verschreibung hat sich die Apothekerin
+oder der Apotheker zu überzeugen, dass die ärztliche Verschreibung *
 a
-
-von einer berechtigten Fachperson ausgestellt wurde und deren Namen und Praxisadresse
-enthält,
-
 b
-
-Art und Menge des abzugebenden Mittels enthält,
-
 c
 
+von einer berechtigten Fachperson ausgestellt wurde und deren Namen
+und Praxisadresse enthält,
+Art und Menge des abzugebenden Mittels enthält,
 datiert und im Original unterschrieben ist,
+
+27
+
+811.111
 
 d
 
 Name und Jahrgang der Patientin oder des Patienten enthält.
+Entdeckt oder vermutet die Apothekerin oder der Apotheker mögliche Wechselwirkungen mit anderen Arzneimitteln, welche die Patientin oder der Patient
+anwendet, oder einen Irrtum seitens der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, so ist mit dieser unverzüglich Rücksprache zu nehmen. *
+2
 
-2 Entdeckt oder vermutet die Apothekerin oder der Apotheker mögliche Wechselwirkungen mit anderen
+3
 
-Arzneimitteln, welche die Patientin oder der Patient anwendet, oder einen Irrtum seitens der Fachperson,
-welche die ärztliche Verschreibung ausgestellt hat, so ist mit dieser unverzüglich Rücksprache zu nehmen.
-[Fassung vom 26. 10. 2005]
-3 Die Apothekerin oder der Apotheker ist verpflichtet, die Patientinnen und Patienten auf den
+Die Apothekerin oder der Apotheker ist verpflichtet, die Patientinnen und Patienten auf den sachgerechten Gebrauch der ärztlich verschriebenen Heilmittel
+hinzuweisen. *
+4
 
-sachgerechten Gebrauch der ärztlich verschriebenen [Fassung vom 26. 10. 2005] Heilmittel hinzuweisen.
-4 Vermutet die Apothekerin oder der Apotheker eine Fälschung oder Verfälschung der ärztlichen
-
-Verschreibung, so hat sie oder er vor deren Ausführung mit der von der vermuteten Fälschung oder
-Verfälschung betroffenen Fachperson Kontakt aufzunehmen. Ist dies nicht möglich, wird im Falle der
-vermuteten Verfälschung die minimale Menge des Arzneimittels abgegeben und die betroffene
-Fachperson nachträglich orientiert. Mutmasslich gefälschte ärztliche Verschreibungen dürfen nicht
-ausgeführt werden. Sie sind zurückzubehalten und dem KAPA zuzustellen. [Fassung vom 26. 10. 2005]
-Art. 70 [Fassung vom 26. 10. 2005]
+Vermutet die Apothekerin oder der Apotheker eine Fälschung oder Verfälschung der ärztlichen Verschreibung, so hat sie oder er vor deren Ausführung
+mit der von der vermuteten Fälschung oder Verfälschung betroffenen Fachperson Kontakt aufzunehmen. Ist dies nicht möglich, wird im Falle der vermuteten
+Verfälschung die minimale Menge des Arzneimittels abgegeben und die betroffene Fachperson nachträglich orientiert. Mutmasslich gefälschte ärztliche Verschreibungen dürfen nicht ausgeführt werden. Sie sind zurückzubehalten und
+dem KAPA zuzustellen. *
+Art. 70 *
 Substituierung
-1 Sofern das ärztlich verschriebene Arzneimittel nicht vorrätig ist, darf die Apothekerin oder der Apotheker
+1
+Sofern das ärztlich verschriebene Arzneimittel nicht vorrätig ist, darf die Apothekerin oder der Apotheker in dringenden Fällen ein analoges Arzneimittel abgeben, namentlich wenn die Fachperson, welche die ärztliche Verschreibung
+ausgestellt hat, nicht erreichbar ist. Die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, ist nachträglich so rasch als möglich zu orientieren.
+2
 
-in dringenden Fällen ein analoges Arzneimittel abgeben, namentlich wenn die Fachperson, welche die
-ärztliche Verschreibung ausgestellt hat, nicht erreichbar ist. Die Fachperson, welche die ärztliche
-Verschreibung ausgestellt hat, ist nachträglich so rasch als möglich zu orientieren.
-2 Das Substitutionsrecht der Apothekerinnen und Apotheker nach Artikel 52a des Bundesgesetzes vom
-
-18. März 1994 über die Krankenversicherung (KVG [SR 832.10]) bleibt vorbehalten.
-Art. 71 [Fassung vom 26. 10. 2005]
-
+Das Substitutionsrecht der Apothekerinnen und Apotheker nach Artikel 52a
+des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG
+1)
+) bleibt vorbehalten.
+Art. 71 *
 Repetition
-1 Eine ärztliche Verschreibung ist grundsätzlich drei Monate ab Ausstellungsdatum gültig.
-2 Ist die ärztliche Verschreibung als «Dauerrezept» gekennzeichnet, so ist sie ein Jahr gültig.
-3 Die Fachperson, welche die ärztliche Verschreibung ausstellt, kann eine andere Gültigkeitsdauer
+1
+Eine ärztliche Verschreibung ist grundsätzlich drei Monate ab Ausstellungsdatum gültig.
+2
 
-festlegen oder die Wiederholung der Abgabe des ärztlich verschriebenen Arzneimittels untersagen.
-Art. 72 [Fassung vom 26. 10. 2005]
+Ist die ärztliche Verschreibung als «Dauerrezept» gekennzeichnet, so ist sie
+ein Jahr gültig.
+3
+
+Die Fachperson, welche die ärztliche Verschreibung ausstellt, kann eine
+andere Gültigkeitsdauer festlegen oder die Wiederholung der Abgabe des ärztlich verschriebenen Arzneimittels untersagen.
+1)
+
+SR 832.10
+
+811.111
+
+28
+
+Art. 72
 Kennzeichnung
-Auf den ärztlichen Verschreibungen ist jede Abgabe durch Anbringen des firmeneigenen
-Apothekenstempels, des Datums, der abgegebenen Menge sowie des Visums der Apothekerin oder des
-Apothekers zu dokumentieren.
+1
+Auf den ärztlichen Verschreibungen ist jede Abgabe durch Anbringen des firmeneigenen Apothekenstempels, des Datums, der abgegebenen Menge sowie
+des Visums der Apothekerin oder des Apothekers zu dokumentieren. *
 Art. 73
-Aufzeichnungen [Fassung vom 26. 10. 2005]
-1 Die Apothekerin oder der Apotheker hat fortlaufend und in übersichtlicher Weise Aufzeichnungen zu
-
-machen über die Abgabe von:
+Aufzeichnungen *
+1
+Die Apothekerin oder der Apotheker hat fortlaufend und in übersichtlicher Weise Aufzeichnungen zu machen über die Abgabe von:
 a
+b*
+c*
+d*
 
 Betäubungsmitteln,
+Arzneimitteln, die nach Formula magistralis hergestellt wurden,
+nicht in der Originalpackung belassenen Arzneimitteln (sine confectione),
+weiteren, vom KAPA bezeichneten Heilmitteln, die ein besonderes Missbrauchspotenzial aufweisen oder bei denen aus anderen Gründen eine
+erhöhte Sorgfalt geboten ist.
+2
+Die Aufzeichnungen müssen enthalten
+a*
 
+die Namen der Patientin oder des Patienten und der Fachperson, welche
+die ärztliche Verschreibung ausgestellt hat
 b
-
-Arzneimitteln, die nach Formula magistralis hergestellt wurden, [Fassung vom 26. 10. 2005]
-
+Art und Menge des abgegebenen Heilmittels (im Falle von Abs. 1 Bst. b
+die genaue und vollständige Zusammensetzung),
 c
-
-nicht in der Originalpackung belassenen Arzneimitteln [Fassung vom 26. 10. 2005] (sine
-confectione),
-
-d
-
-weiteren, vom KAPA bezeichneten Heilmitteln, die ein besonderes Missbrauchspotenzial
-aufweisen oder bei denen aus anderen Gründen eine erhöhte Sorgfalt geboten ist. [Fassung vom
-26. 10. 2005]
-
-2 Die Aufzeichnungen müssen enthalten
-
-a
-
-die Namen der Patientin oder des Patienten und der Fachperson, welche die ärztliche
-Verschreibung ausgestellt hat [Fassung vom 26. 10. 2005] ,
-
-b
-
-Art und Menge des abgegebenen Heilmittels (im Falle von Abs. 1 Bst. b die genaue und
-vollständige Zusammensetzung),
-
-c
-
 das Datum der Abgabe, gegebenenfalls die Identifikationsnummer,
-
 d
-
 die von der rezeptausstellenden Fachperson vorgeschriebene Gebrauchsanweisung.
+3
+Die Aufzeichnungen können chronologisch oder patientenbezogen geordnet
+sein. Sie sind während mindestens zehn Jahren aufzubewahren.
+4
 
-3 Die Aufzeichnungen können chronologisch oder patientenbezogen geordnet sein. Sie sind während
-
-mindestens zehn Jahren aufzubewahren.
-4 Für die Registrierung der Abgabe von Betäubungsmitteln sind zudem die besonderen kantonalen
-
-Bestimmungen zu beachten.
+Für die Registrierung der Abgabe von Betäubungsmitteln sind zudem die besonderen kantonalen Bestimmungen zu beachten.
 Art. 74
-Kennzeichnung ärztlich verschriebener Arzneimittel [Fassung vom 26. 10. 2005]
-1 Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können. Zugelassene Arzneimittel
+Kennzeichnung ärztlich verschriebener Arzneimittel *
+1
+Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können.
+Zugelassene Arzneimittel sind grundsätzlich in der Originalpackung mit der Arzneimittel-Patienteninformation als Packungsbeilage abzugeben, es sei denn,
+die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, verlange
+eine Abgabe «ohne Packung» oder «ohne Prospekt». *
+2
 
-sind grundsätzlich in der Originalpackung mit der Arzneimittel-Patienteninformation als Packungsbeilage
-abzugeben, es sei denn, die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, verlange
-eine Abgabe «ohne Packung» oder «ohne Prospekt». [Fassung vom 26. 10. 2005]
-2 Arzneimittel, die nicht mit einer Arzneimittel-Patienteninformation versehen sind oder bei denen die
+Arzneimittel, die nicht mit einer Arzneimittel-Patienteninformation versehen
+sind oder bei denen die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, eine besondere Gebrauchsanweisung vorsieht, sind entsprechend
+zu beschriften. *
 
-Fachperson, welche die ärztliche Verschreibung ausgestellt hat, eine besondere Gebrauchsanweisung
-vorsieht, sind entsprechend zu beschriften. [Fassung vom 26. 10. 2005]
-3 ... [Aufgehoben am 26. 10. 2005]
+29
+3
+
+811.111
+
+…*
 
 3.2 Andere Fachpersonen
-3.2.1 ... [Titel aufgehoben am 26. 10. 2005]
-Art. 75 [Fassung vom 26. 10. 2005]
-Verschreibung, Abgabe und Anwendung von Heilmitteln
+3.2.1 … *
+Art. 75 *
+Verschreibung, Abgabe und Anwendung von Heilmitteln *
+1
+Die Verschreibung, die Abgabe und die Anwendung von Heilmitteln richten
+sich nach den Artikeln 23 bis 26 und Artikel 48 HMG, den Artikeln 23 bis 27b
+VAM sowie den Artikeln 16 bis 20 der Medizinprodukteverordnung des Bundesrates vom 17. Oktober 2001 (MepV1)).
+2
 
-1 Die Verschreibung, die Abgabe und die Anwendung von Heilmitteln richten sich nach den Artikeln 23 bis
-
-26 und Artikel 48 HMG, den Artikeln 23 bis 27b VAM sowie den Artikeln 16 bis 20 der
-Medizinprodukteverordnung des Bundesrates vom 17. Oktober 2001 (MepV [SR 812.213]).
-2 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger und
-
-verschreibungspflichtiger Arzneimittel (Art. 27a Abs. 1 und 2 VAM) berechtigt:
+Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
+und verschreibungspflichtiger Arzneimittel (Art. 27a Abs. 1 und 2 VAM) berechtigt:
 a
-
-Ärztinnen und Ärzte,
-
 b
-
-Zahnärztinnen und Zahnärzte,
-
 c
-
-Chiropraktorinnen und Chiropraktoren,
-
 d
-
-Hebammen und Entbindungshelfer,
-
 e
-
-Dentalhygienikerinnen und Dentalhygieniker,
-
 f
 
+Ärztinnen und Ärzte,
+Zahnärztinnen und Zahnärzte,
+Chiropraktorinnen und Chiropraktoren,
+Hebammen und Entbindungshelfer,
+Dentalhygienikerinnen und Dentalhygieniker,
 Rettungssanitäterinnen und Rettungssanitäter.
+3
+Das KAPA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch
+die in Absatz 2 Buchstaben c bis f genannten Fachpersonen angewendet werden dürfen (Art. 27a Abs. 3 VAM).
+4
 
-3 Das KAPA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch die in Absatz 2
-
-Buchstaben c bis f genannten Fachpersonen angewendet werden dürfen (Art. 27a Abs. 3 VAM).
-4 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger Arzneimittel, die
-
-üblicherweise zu ihrem Tätigkeitsbereich gehören, berechtigt:
+Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
+Arzneimittel, die üblicherweise zu ihrem Tätigkeitsbereich gehören, berechtigt:
 a
-
-diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner,
-
 b
-
-Podologinnen und Podologen,
-
 c
-
-Heilpraktikerinnen und Heilpraktiker,
-
 d
-
-Homöopathinnen und Homöopathen,
-
 e
 
+diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner,
+Podologinnen und Podologen,
+Heilpraktikerinnen und Heilpraktiker,
+Homöopathinnen und Homöopathen,
 Therapeutinnen und Therapeuten der TCM.
+5
+Inhaberinnen und Inhaber einer Bewilligung zur Führung einer Privatapotheke
+nach Artikel 32 GesG müssen ihre Patientinnen und Patienten darauf hinweisen, dass die Arzneimittel von ihrer Privatapotheke oder von einer öffentlichen
+Apotheke freier Wahl bezogen werden können.
 
-5 Inhaberinnen und Inhaber einer Bewilligung zur Führung einer Privatapotheke nach Artikel 32 GesG
+1)
 
-müssen ihre Patientinnen und Patienten darauf hinweisen, dass die Arzneimittel von ihrer Privatapotheke
-oder von einer öffentlichen Apotheke freier Wahl bezogen werden können.
-3.2.2 ... [Aufgehoben am 26. 10. 2005]
-Art. 76 bis 84
-... [Aufgehoben am 26. 10. 2005]
-4. Gebühren, Aufsicht und Rechtspflege
+SR 812.213
+
+811.111
+
+30
+
+3.2.2 … *
+Art. 76 *
+
+…
+
+Art. 77 *
+
+…
+
+Art. 78 *
+
+…
+
+Art. 79 *
+
+…
+
+Art. 80 *
+
+…
+
+Art. 81 *
+
+…
+
+Art. 82 *
+
+…
+
+Art. 83 *
+
+…
+
+Art. 84 *
+
+…
+
+4 Gebühren, Aufsicht und Rechtspflege
 Art. 85
 Gebühren
-Für die Erteilung von Bewilligungen sowie für Prüfungen, Inspektionen und Kontrollmassnahmen nach
-dem GesG und dieser Verordnung werden Gebühren nach der Verordnung vom 22. Februar 1995 über die
-Gebühren der Kantonsverwaltung [BSG 154.21](Gebührenverordnung, GebV) erhoben.
+1
+Für die Erteilung von Bewilligungen sowie für Prüfungen, Inspektionen und
+Kontrollmassnahmen nach dem GesG und dieser Verordnung werden Gebühren nach der Verordnung vom 22. Februar 1995 über die Gebühren der
+Kantonsverwaltung1)(Gebührenverordnung, GebV) erhoben.
 Art. 86
 Aufsicht
-Die Tätigkeiten und Betriebe des Gesundheitswesens nach dem Gesundheitsgesetz und dieser
-Verordnung unterstehen der Aufsicht der GEF.
+1
+Die Tätigkeiten und Betriebe des Gesundheitswesens nach dem Gesundheitsgesetz und dieser Verordnung unterstehen der Aufsicht der GEF.
 Art. 87
 Rechtspflege
-Verfügungen der zuständigen Stelle können nach den Bestimmungen des Gesetzes vom 23. Mai 1989
-über die Verwaltungsrechtspflege [BSG 155.21] bei der Gesundheits- und Fürsorgedirektorin oder beim
-Gesundheits- und Fürsorgedirektor angefochten werden.
-5. Übergangs- und Schlussbestimmungen
+1
+Verfügungen der zuständigen Stelle können nach den Bestimmungen des
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege 2) bei der Gesundheits- und Fürsorgedirektorin oder beim Gesundheits- und Fürsorgedirektor angefochten werden.
+
+1)
+2)
+
+BSG 154.21
+BSG 155.21
+
+31
+
+811.111
+
+5 Übergangs- und Schlussbestimmungen
 Art. 88
 Bisher bewilligungspflichtige Tätigkeiten
+1
+Vor Inkrafttreten dieser Verordnung ausgestellte Bewilligungen bleiben in
+Kraft, sofern die Tätigkeit des Gesundheitswesens gemäss dieser Verordnung
+bewilligungspflichtig ist.
+2
 
-1 Vor Inkrafttreten dieser Verordnung ausgestellte Bewilligungen bleiben in Kraft, sofern die Tätigkeit des
-
-Gesundheitswesens gemäss dieser Verordnung bewilligungspflichtig ist.
-2 Ist eine Tätigkeit des Bewilligungswesens nach dieser Verordnung neu nicht mehr bewilligungspflichtig,
-
-so erlöscht die auf Grund des früheren Rechts ausgestellte Bewilligung.
+Ist eine Tätigkeit des Bewilligungswesens nach dieser Verordnung neu nicht
+mehr bewilligungspflichtig, so erlöscht die auf Grund des früheren Rechts ausgestellte Bewilligung.
 Art. 89
 Neu bewilligungspflichtige Tätigkeiten
-1 Die Richtlinien nach Artikel 48 Absatz 4, Artikel 50 Absatz 4, Artikel 52 Absatz 4, Artikel 54 Absatz 4 und
+1
+Die Richtlinien nach Artikel 48 Absatz 4, Artikel 50 Absatz 4, Artikel 52 Absatz
+4, Artikel 54 Absatz 4 und Artikel 56 Absatz 4 sind durch die Fachkommission
+natürliche Heilmethoden zu Handen der GEF bis spätestens 1. Juni 2003 zu
+erarbeiten.
+2
 
-Artikel 56 Absatz 4 sind durch die Fachkommission natürliche Heilmethoden zu Handen der GEF bis
-spätestens 1. Juni 2003 zu erarbeiten.
-2 Gesuche für Berufsausübungsbewilligungen gemäss Artikel 2 Buchstaben q bis u werden ab Vorliegen
-
-der einschlägigen Richtlinien in der Reihenfolge des Eingangs bearbeitet. Dem KAZA wird für Gesuche um
-Erteilung einer Bewilligung, die vollständig eingereicht sind, ab Vorliegen der einschlägigen Richtlinien
-eine Übergangsfrist für das Ausstellen der Bewilligung von sieben Monaten gewährt.
+Gesuche für Berufsausübungsbewilligungen gemäss Artikel 2 Buchstaben q
+bis u werden ab Vorliegen der einschlägigen Richtlinien in der Reihenfolge des
+Eingangs bearbeitet. Dem KAZA wird für Gesuche um Erteilung einer Bewilligung, die vollständig eingereicht sind, ab Vorliegen der einschlägigen Richtlinien eine Übergangsfrist für das Ausstellen der Bewilligung von sieben Monaten
+gewährt.
 Art. 90
 Änderung eines Erlasses
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
-(Gebührenverordnung, GebV) wird wie folgt geändert:
+1
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV) wird wie folgt geändert:
 Art. 91
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Verordnung vom 15. August 1911 betreffend die Assistenten und Stellvertreter der Ärzte,
-Zahnärzte und Tierärzte
-2. Verordnung vom 3. Dezember 19965 betreffend die Ausübung der Zahnheilkunde
-3. Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die Zahntechniker
-4. Verordnung vom 15. Januar 1986 über die Vereidigung von Ärzten, Zahnärzten, Apothekern und
-Tierärzten
-5. Verordnung vom 5. September 1990 über die Chiropraktorinnen und die Chiropraktoren
-6. Verordnung vom 25. Mai 1945 über die Ausübung des Krankenpflegeberufes
-7. Verordnung vom 14. September 1988 über die Hebammen
-8. Verordnung vom 4. Mai 1988 über die Physiotherapeutinnen und die Physiotherapeuten
-9. Verordnung vom 12. März 1986 über die Ergotherapeuten und Ergotherapeutinnen
-10. Verordnung vom 27. Oktober 1971 über die Fusspfleger
-11. Verordnung vom 25. September 1985 über die Ernährungsberaterinnen und Ernährungsberater
-12. Verordnung vom 14. September 1988 über die Psychotherapeutinnen und die
-Psychotherapeuten
-13. Verordnung vom 21. März 1990 über die öffentlichen und die privaten Apotheken sowie über die
-Spitalapotheken (Apothekenverordnung)
-14. Drogerieverordnung vom 21. März 1990
+1.
+2.
+3.
+4.
+5.
+
+Verordnung vom 15. August 1911 betreffend die Assistenten und Stellvertreter der Ärzte, Zahnärzte und Tierärzte
+Verordnung vom 3. Dezember 19965 betreffend die Ausübung der Zahnheilkunde
+Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die
+Zahntechniker
+Verordnung vom 15. Januar 1986 über die Vereidigung von Ärzten, Zahnärzten, Apothekern und Tierärzten
+Verordnung vom 5. September 1990 über die Chiropraktorinnen und die
+Chiropraktoren
+
+811.111
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+
+32
+
+Verordnung vom 25. Mai 1945 über die Ausübung des Krankenpflegeberufes
+Verordnung vom 14. September 1988 über die Hebammen
+Verordnung vom 4. Mai 1988 über die Physiotherapeutinnen und die Physiotherapeuten
+Verordnung vom 12. März 1986 über die Ergotherapeuten und Ergotherapeutinnen
+Verordnung vom 27. Oktober 1971 über die Fusspfleger
+Verordnung vom 25. September 1985 über die Ernährungsberaterinnen
+und Ernährungsberater
+Verordnung vom 14. September 1988 über die Psychotherapeutinnen und
+die Psychotherapeuten
+Verordnung vom 21. März 1990 über die öffentlichen und die privaten
+Apotheken sowie über die Spitalapotheken (Apothekenverordnung)
+Drogerieverordnung vom 21. März 1990
+
 Art. 92
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 27.10.2010 *
+Art. T1-1 *
+1
+Spitex-Organisationen, die nach Artikel 5 Buchstabe d neu der Bewilligungspflicht unterstehen, haben bis spätestens 30. Juni 2011 ein Gesuch um Erteilung einer Betriebsbewilligung beim ALBA einzureichen.
+
 Bern, 24. Oktober 2001
+
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang
 
-28.10.2001 V
-BAG 01–79, in Kraft am 1. 1. 2002
-Änderungen
-26.10.2005 V
-BAG 05–124, in Kraft am 1. 1. 2006
-13.6.2007 V
-BAG 07–69, in Kraft am 1. 8. 2007
+33
+
+811.111
+
+Änderungstabelle - nach Beschluss
+Beschluss
+24.10.2001
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Inkrafttreten
+01.01.2002
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Element
+Erlass
+Art. 2 Abs. 1, f
+Art. 2 Abs. 1, g
+Art. 3 Abs. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 7a
+Art. 10 Abs. 2, b
+Art. 11 Abs. 1, e
+Art. 11 Abs. 4
+Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 15 Abs. 2, f
+Art. 21 Abs. 1, e
+Art. 24 Abs. 3, a
+Titel 2.6
+Art. 25 Abs. 1, d
+Titel 2.7
+Art. 27 Abs. 1
+Art. 27 Abs. 1, c
+Art. 29 Abs. 2
+Art. 38 Abs. 1
+Art. 39 Abs. 1, d
+Art. 43 Abs. 3
+Art. 45 Abs. 1, f
+Art. 47 Abs. 1, c
+Art. 49 Abs. 1
+Art. 53 Abs. 1, c
+Titel 3
+Art. 57 Abs. 2
+Art. 58 Abs. 1
+Art. 58 Abs. 2, a
+Art. 58 Abs. 2, b
+Art. 58 Abs. 2, c
+Art. 58 Abs. 2, e
+Art. 58 Abs. 3
+Art. 59 Abs. 2, a
+Art. 59 Abs. 2, b
+Art. 59 Abs. 2, c
+Art. 59 Abs. 2, d
+Art. 59 Abs. 3
+Art. 61 Abs. 1, a
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+01-79
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+811.111
+Beschluss
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+34
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Element
+Art. 61 Abs. 1, b
+Art. 61 Abs. 1, c
+Art. 61 Abs. 1, d
+Art. 61 Abs. 2
+Titel 3.1.3
+Art. 62 Abs. 1
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 5
+Art. 64 Abs. 1, a
+Art. 64 Abs. 1, b
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 5
+Art. 66 Abs. 1
+Art. 66 Abs. 1, a
+Art. 66 Abs. 1, b
+Art. 66 Abs. 1, c
+Art. 66 Abs. 1, d
+Art. 66 Abs. 1, e
+Art. 66 Abs. 1, f
+Art. 66 Abs. 2
+Art. 68 Abs. 1
+Art. 68 Abs. 2
+Titel 3.1.9
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 69 Abs. 3
+Art. 69 Abs. 4
+Art. 70
+Art. 71
+Art. 72 Abs. 1
+Art. 73
+Art. 73 Abs. 1, b
+Art. 73 Abs. 1, c
+Art. 73 Abs. 1, d
+Art. 73 Abs. 2, a
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Titel 3.2.1
+Art. 75
+Art. 75
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+
+BAG-Fundstelle
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+35
+Beschluss
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+26.10.2006
+13.06.2007
+13.06.2007
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+
+811.111
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.08.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Element
+Titel 3.2.2
+Art. 76
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82
+Art. 83
+Art. 84
+Art. 58 Abs. 2, d
+Art. 67
+Art. 4 Abs. 3
+Art. 44 Abs. 4
+Art. 3 Abs. 1, f
+Art. 3 Abs. 1, g
+Art. 5 Abs. 1, d
+Art. 5 Abs. 1, e
+Art. 6
+Art. 6
+Art. 6a
+Art. 6b
+Art. 7
+Art. 7a
+Titel 1.3
+Art. 9
+Art. 10 Abs. 2, b
+Art. 13
+Art. 14 Abs. 1
+Art. 14 Abs. 1, a
+Art. 16 Abs. 1
+Art. 18
+Art. 20
+Art. 22
+Art. 33 Abs. 3
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 35 Abs. 1
+Art. 36 Abs. 2, b
+Art. 46 Abs. 1
+Art. 56 Abs. 1
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+07-69
+07-69
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+
+811.111
+Beschluss
+27.10.2010
+27.10.2010
+
+36
+Inkrafttreten
+01.01.2011
+01.01.2011
+
+Element
+Titel T1
+Art. T1-1
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+10-96
+10-96
+
+37
+
+811.111
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2 Abs. 1, f
+Art. 2 Abs. 1, g
+Art. 3 Abs. 1, f
+Art. 3 Abs. 1, g
+Art. 3 Abs. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1, d
+Art. 5 Abs. 1, e
+Art. 6
+Art. 6
+Art. 6a
+Art. 6b
+Art. 7
+Art. 7a
+Art. 7a
+Titel 1.3
+Art. 9
+Art. 10 Abs. 2, b
+Art. 10 Abs. 2, b
+Art. 11 Abs. 1, e
+Art. 11 Abs. 4
+Art. 12 Abs. 3
+Art. 13
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1, a
+Art. 15 Abs. 2, f
+Art. 16 Abs. 1
+Art. 18
+Art. 20
+Art. 21 Abs. 1, e
+Art. 22
+Art. 24 Abs. 3, a
+Titel 2.6
+Art. 25 Abs. 1, d
+Titel 2.7
+Art. 27 Abs. 1
+Art. 27 Abs. 1, c
+Art. 29 Abs. 2
+
+Beschluss
+24.10.2001
+26.10.2005
+26.10.2005
+27.10.2010
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+13.06.2007
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+27.10.2010
+26.10.2005
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Inkrafttreten
+01.01.2002
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+01-79
+05-124
+05-124
+10-96
+10-96
+05-124
+05-124
+05-124
+07-69
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+05-124
+10-96
+10-96
+10-96
+05-124
+10-96
+05-124
+05-124
+05-124
+10-96
+05-124
+10-96
+10-96
+05-124
+10-96
+10-96
+10-96
+05-124
+10-96
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+811.111
+Element
+Art. 33 Abs. 3
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 35 Abs. 1
+Art. 36 Abs. 2, b
+Art. 38 Abs. 1
+Art. 39 Abs. 1, d
+Art. 43 Abs. 3
+Art. 44 Abs. 4
+Art. 45 Abs. 1, f
+Art. 46 Abs. 1
+Art. 47 Abs. 1, c
+Art. 49 Abs. 1
+Art. 53 Abs. 1, c
+Art. 56 Abs. 1
+Titel 3
+Art. 57 Abs. 2
+Art. 58 Abs. 1
+Art. 58 Abs. 2, a
+Art. 58 Abs. 2, b
+Art. 58 Abs. 2, c
+Art. 58 Abs. 2, d
+Art. 58 Abs. 2, e
+Art. 58 Abs. 3
+Art. 59 Abs. 2, a
+Art. 59 Abs. 2, b
+Art. 59 Abs. 2, c
+Art. 59 Abs. 2, d
+Art. 59 Abs. 3
+Art. 61 Abs. 1, a
+Art. 61 Abs. 1, b
+Art. 61 Abs. 1, c
+Art. 61 Abs. 1, d
+Art. 61 Abs. 2
+Titel 3.1.3
+Art. 62 Abs. 1
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 5
+Art. 64 Abs. 1, a
+
+38
+Beschluss
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+13.06.2007
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Änderung
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+05-124
+05-124
+05-124
+07-69
+05-124
+10-96
+05-124
+05-124
+05-124
+10-96
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+39
+Element
+Art. 64 Abs. 1, b
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 5
+Art. 66 Abs. 1
+Art. 66 Abs. 1, a
+Art. 66 Abs. 1, b
+Art. 66 Abs. 1, c
+Art. 66 Abs. 1, d
+Art. 66 Abs. 1, e
+Art. 66 Abs. 1, f
+Art. 66 Abs. 2
+Art. 67
+Art. 68 Abs. 1
+Art. 68 Abs. 2
+Titel 3.1.9
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 69 Abs. 3
+Art. 69 Abs. 4
+Art. 70
+Art. 71
+Art. 72 Abs. 1
+Art. 73
+Art. 73 Abs. 1, b
+Art. 73 Abs. 1, c
+Art. 73 Abs. 1, d
+Art. 73 Abs. 2, a
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Titel 3.2.1
+Art. 75
+Art. 75
+Titel 3.2.2
+Art. 76
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82
+Art. 83
+Art. 84
+
+811.111
+Beschluss
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+811.111
+Element
+Titel T1
+Art. T1-1
+
+40
+Beschluss
+27.10.2010
+27.10.2010
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+10-96
+10-96
