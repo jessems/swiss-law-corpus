@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO)"
 short: "VBO"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20081201-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 des Umweltschutzes sowie des Natur- und Heimatschutzes
 beschwerdeberechtigten Organisationen
 (VBO)1
-vom 27. Juni 1990 (Stand am 1. Dezember 2008)
+vom 27. Juni 1990 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 55 Absatz 3 und 55f Absatz 2 des Umweltschutzgesetzes
@@ -57,10 +57,10 @@ SR 814.91
 SR 451
 5
 Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 6
 Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 7
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
 8
@@ -142,7 +142,7 @@ sie.
 2
 
 Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4635).
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Juli 2010
@@ -187,42 +187,43 @@ Organisationen
 1. Rheinaubund (Schweizerische Arbeitsgemeinschaft
 für Natur u. Heimat)
 2. Schweizerische Vereinigung für Landesplanung
-(VLP)
+(VLP-ASPAN)
 3. WWF Schweiz
-4. Schweizer Vogelschutz (SVS), Verband für Vogelund Naturschutz
+4. Schweizer Vogelschutz SVS / BirdLife Schweiz
 5. Schweizer Heimatschutz (SHS)
 6. Pro Natura
 7. Schweizer Alpen-Club (SAC)
 8. Equiterre, Partnerin für nachhaltige Entwicklung
 9. Helvetia Nostra
-10. Schweizerische Vereinigung für Gesundheitstechnik
-11. Schweizerische Liga gegen den Lärm
+10. Schweizerische Vereinigung für Gesundheitsschutz
+und Umwelttechnik (SVG)
+11. …
 12. Stiftung PUSCH – Praktischer Umweltschutz Schweiz
 13. Stiftung Landschaftsschutz Schweiz (SL)
 14. Schweizerische Energie-Stiftung (SES)
 15. Naturfreunde Schweiz (NFS)
 16. Verband Schweizer Abwasser- und Gewässerschutzfachleute (VSA)
-17. Aqua Viva (Nationale Aktionsgemeinschaft zum
+17. Aqua Viva (Schweizerische Aktionsgemeinschaft zum
 Schutze der Flüsse und Seen)
 18. Schweizerischer Fischerei-Verband (SFV)
-19. Schweizerische Verkehrs-Stiftung (SVS)
+19. …
 20. Verkehrs-Club der Schweiz (VCS)
 21. Schweizer Wanderwege
-22. Schweizerische Gesellschaft für Ur- und Frühgeschichte (SGUF)
+22. Archäologie Schweiz
 23. Greenpeace Schweiz
-24. Pro Campagna, Schweizerische Organisation zur
-Pflege ländlicher Bau- und Wohnkultur
+24. …
 25. Schweizerische Greina-Stiftung (SGS)
-26. Dachverband Schweizerischer Jagdverbände
-(CHJV)15
+26. JagdSchweiz
 27. Schweizerische Gesellschaft für Höhlenforschung
 28. Gesellschaft für Schweizerische Kunstgeschichte
 (GSK)
 29. Ärztinnen und Ärzte für Umweltschutz
+30. Alpen-Initiative
+31. Mountain Wilderness
+a
+b
 
 14
-
-15
 
 4
 
@@ -238,16 +239,6 @@ x
 
 x
 x
-
-x
-x
-
-x
-x
-x
-x
-x
-x
 x
 x
 x
@@ -260,30 +251,12 @@ x
 x
 x
 x
-
-x
-
-x
-
-x
-x
-x
-
-x
-
-x
-x
 x
 x
 
 x
 x
-
 x
-
-x
-x
-
 x
 x
 
@@ -294,39 +267,37 @@ x
 
 x
 
-Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss
-Ziff. I der V vom 18. Okt. 2000 (AS 2000 2671), vom 16. April 2003 (AS 2003 1142)
-und Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit
-1. Okt. 2008 (SR 814.911).
-Heute: JagdSchweiz.
+x
 
-Bezeichnung der beschwerdeberechtigten Umweltschutzorganisationen
+x
 
-Organisationen
-
-30. Alpen-Initiative
-31. Mountain Wilderness
-a
-b
-
-814.076
-
-beschwerdeberech- beschwerdeberechtigt nach USG/GTGa tigt nach NHGb
+x
 
 x
 x
 
 x
 x
+x
 
-Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55f USG sowie 28
-GTG beschwerdeberechtigt.
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+
+Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55f USG sowie
+28 GTG beschwerdeberechtigt.
 Die mit x bezeichneten Organisationen sind nach Artikel 12 NHG beschwerdeberechtigt.
 
-5
-
-814.076
-
-6
-
-Schutz des ökologischen Gleichgewichts
+Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss Ziff.
+I der V vom 18. Okt. 2000 (AS 2000 2671), vom 16. April 2003 (AS 2003 1142), Anhang
+5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377) und Ziff. I der
+V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5077).

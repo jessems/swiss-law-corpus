@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20081201-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e del paesaggio legittimate a ricorrere
 814.076
 
 (ODO)1
-del 27 giugno 1990 (Stato 1° dicembre 2008)
+del 27 giugno 1990 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3 e 55f capoverso 2 della legge 7 ottobre 19832
@@ -59,10 +59,10 @@ RS 814.91
 RS 451
 5
 Nuovo testo giusta il n. 5 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 6
 Nuovo testo giusta il n. 5 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 7
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
 8
@@ -114,7 +114,8 @@ Rendicontazione
 
 1 Le organizzazioni tengono ogni anno una statistica delle loro attività di ricorso.
 
-Inoltrano tale statistica, insieme al rapporto annuale, all’Ufficio federale dell’ambiente (UFAM) entro la fine di aprile e rendono pubbliche tali informazioni.
+Inoltrano tale statistica, insieme al rapporto annuale, all’Ufficio federale
+dell’ambiente (UFAM) entro la fine di aprile e rendono pubbliche tali informazioni.
 2 L’organizzazione deve mostrare nella sua statistica, indicando l’autorità competen-
 
 te, in quanti casi conclusi nell’anno precedente:
@@ -151,7 +152,7 @@ diritto di ricorso.
 
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
 Nuovo testo giusta il n. 5 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
 Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° lug. 2010 (RU 2008 4635).
 Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
@@ -188,6 +189,50 @@ Elenco delle organizzazioni legittimate a ricorrere ai sensi della
 LPAmb, della LIG o della LPN
 Associazioni
 
+1. Rheinaubund (Comunità svizzera di lavoro
+per la natura e il paesaggio)
+2. Associazione svizzera per il piano di sistemazione
+nazionale (VLP-ASPAN)
+3. WWF Svizzera
+4. Associazione svizzera per la protezione degli uccelli
+ASPU / BirdLife Svizzera
+5. Lega svizzera del patrimonio nazionale (LSP)
+6. Pro Natura
+7. Club alpino svizzero (CAS)
+8. Equiterre, partner per lo sviluppo sostenibile
+9. Helvetia Nostra
+10. Associazione Svizzera per la protezione della salute e di
+tecnica ambientale (ASTA)
+11. …
+12. Fondazione per la pratica della protezione dell’ambiente
+in Svizzera
+13. Fondazione svizzera per la tutela
+del paesaggio (FP)
+14. Fondazione svizzera per l’energia (FSE)
+15. Federazione svizzera degli amici della natura
+(FSAN)
+16. Associazione svizzera dei professionisti della
+protezione delle acque (VSA)
+17. Aqua Viva (Comunità svizzera per la protezione dei
+fiumi e dei laghi)
+18. Federazione svizzera di pesca e piscicoltura (FSPP)
+19. …
+20. Associazione svizzera dei trasporti (AST)
+21. Federazione svizzera per i sentieri (FSS)
+22. Archeologia Svizzera
+23. Greenpeace Svizzera
+24. …
+25. Fondazione svizzera della Greina (FSG)
+26. CacciaSvizzera
+27. Società Svizzera di Speleologia
+28. Società di storia dell’arte in Svizzera (SSAS)
+29. Medici per l’ambiente
+30. Iniziativa delle Alpi
+
+15
+
+4
+
 Legittimate a
 Legittimate a
 ricorrere ai sensi
@@ -195,8 +240,6 @@ ricorrere ai sensi
 a
 della LPAmb/ LIG della LPNb
 
-1.
-
 x
 
 x
@@ -217,8 +260,6 @@ x
 x
 x
 x
-x
-x
 
 x
 x
@@ -231,97 +272,6 @@ x
 x
 
 x
-x
-
-x
-x
-
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
-
-15
-
-16
-
-4
-
-Rheinaubund (Comunità svizzera di lavoro
-per la natura e il paesaggio)
-Associazione svizzera per il piano di sistemazione
-nazionale (ASPAN)
-WWF Svizzera
-Associazione svizzera per la protezione
-degli uccelli (ASPU)
-Lega svizzera del patrimonio nazionale (LSP)
-Pro Natura
-Club alpino svizzero (CAS)
-Equiterre, partner per lo sviluppo sostenibile
-Helvetia Nostra
-Associazione svizzera di tecnica sanitaria (ASTS)
-Lega svizzera contro il rumore
-Fondazione per la pratica della protezione
-dell’ambiente in Svizzera
-Fondazione svizzera per la tutela
-del paesaggio (FP)
-Fondazione svizzera per l’energia (FSE)
-Federazione svizzera degli amici della natura
-(FSAN)
-Associazione svizzera dei professionisti della
-protezione delle acque (VSA)
-Aqua viva (Comunità nazionale per la protezione dei
-fiumi e dei laghi)
-Federazione svizzera di pesca e piscicoltura (FSPP)
-Fondazione svizzera dei trasporti (FST)
-Associazione svizzera dei trasporti (AST)
-Federazione svizzera per i sentieri (FSS)
-Società svizzera di preistoria e d’archeologia
-(SSPA)
-Greenpeace Svizzera
-Pro Campagna, Organizzazione svizzera per la cura
-dell’architettura e della cultura rurali
-Fondazione svizzera della Greina (FSG)
-Federazione delle Associazioni svizzere di caccia
-(FACS)16
-Società Svizzera di Speleologia
-
-x
-
-x
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
 
 x
 
@@ -331,15 +281,35 @@ x
 x
 x
 
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
 x
 x
 x
 
 Nuovo testo giusta il n. II dell’O del 15 giu. 1998 (RU 1998 1570). Aggiornato dal n. I
-delle O del 18 ott. 2000 (RU 2000 2671), del 16 apr. 2003 (RU 2003 1142) e dal n. 5
-dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal
-1° ott. 2008 (RS 814.911).
-Ora: CacciaSvizzera.
+delle O del 18 ott. 2000 (RU 2000 2671), del 16 apr. 2003 (RU 2003 1142), dal n. 5
+dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente (RU 2008 4377) e
+dal n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5077).
 
 814.076
 
@@ -347,38 +317,24 @@ Organizzazioni di protezione dell'ambiente legittimate a ricorrere
 
 Associazioni
 
+31. Mountain Wilderness
+a
+b
+
 Legittimate a
 Legittimate a
 ricorrere ai sensi
 ricorrere ai sensi
 della LPAmb/ LIGa della LPNb
 
-28.
-29.
-30.
-31.
+x
 
-Società di storia dell’arte in Svizzera (SSAS)
-Medici per l’ambiente
-Iniziativa delle Alpi
-Mountain Wilderness
-
-a
+x
 
 Le associazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi degli
 art. 55, 55f LPAmb e 28 LIG.
-Le associazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi
-dell’art. 12 LPN.
-
-b
-
-x
-x
-x
-
-x
-x
-x
+Le associazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi dell’art. 12
+LPN.
 
 5
 
