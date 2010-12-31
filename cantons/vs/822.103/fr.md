@@ -1,71 +1,86 @@
 ---
 jurisdiction: "VS"
 number: "822.103"
-title: "Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes"
+title: "Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/97983/fr"
+version: "2011-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.103/versions/1049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19219"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.103
--1-
 
-Arrêté
-fixant les indemnités dues aux membres du Tribunal du travail
-du 18 février 2009
-______________________________________________________________
+Arrêté<br>fixant les indemnités dues aux membres du Tribunal du travail et de la Commission cantonale de conciliation pour les litiges relevant de la loi fédérale sur l'égalité
+
+du 16.02.2011 (état 01.01.2011)
+
 Le Conseil d'Etat du canton du Valais
-vu l'article 33 de la loi cantonale sur le travail du 16 novembre 1966;
-sur la proposition du Département de la santé, des affaires sociales et de
-l’énergie;
-arrête
-Art. 1
-1
-Les indemnités de présence des membres du Tribunal du travail sont fixées
-comme suit:
-Jour entier (séances
-Demi-jour (4
-Heure
-de 8 heures max.
-heures max.)
-isolée
-a) Présidence
-500.250.100.b) Membres assesseurs
-350.200.50.2
-Les membres du Tribunal du travail perçoivent en sus pour la préparation et
-l’étude des dossiers, ainsi que le Président pour la correction et la signature
-des jugements, une indemnité dont le montant est fixé comme suit:
-Jour entier
-Demi-jour
-a) Présidence
-400.200.b) Membres assesseurs
-150.100.Art. 2
-1
-L'indemnité de repas est fixée à 25 francs.
-2
-En règle générale, les membres ont droit au remboursement des frais de
-transport (CFF deuxième classe ou PTT billet indigène).
-3
-Toutefois, lorsque les circonstances justifient l'utilisation d'un véhicule privé,
-il est alloué une indemnité kilométrique de 0.65 francs.
-4
-Ces indemnités ne peuvent être port ées en compte que s'il y a eu frais effectifs.
-Art. 3
-Les autres frais (ports, télécommunications, copies etc.) sont indemnisés selon
-leur coût effectif.
 
-822.103
--2Art. 4
-Les indemnités sont payées après établissement d'un décompte établi trimestriellement par le Service de protection des travailleurs et des relations du
-travail.
-Art. 5
-L’arrêté fixant les indemnités dues aux membres du Tribunal du travail du
-13 août 1996 est abrogé.
-Art. 6
-Le présent arrêté sera publié au Bulletin officiel pour entrer en vigueur le
-1er janvier 2009.
-Ainsi décidé en Conseil d'Etat, à Sion, le 18 février 2009.
-Le président du Conseil d'Etat: Jean-Michel Cina
-Le chancelier d'Etat: Henri v. Roten
+vu l'article 34 de la loi cantonale sur le travail du 16 novembre 1966;
+
+sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+
+arrête:
+
+###### Art. 1
+
+<sup>1</sup> Les indemnités de présence des membres du Tribunal du travail et de la Commission cantonale de conciliation pour les litiges relevant de la loi fédérale sur l'égalité (ci-après: la Commission) sont fixées comme suit:
+
+- a) présidence:
+  -  jour entier (séances de 8 heures max.)
+  -  demi-jour (4 heures max.)
+  -  heure isolée
+- b) membres assesseurs:
+  -  jour entier (séances de 8 heures max.)
+  -  demi-jour (4 heures max.)
+  -  heure isolée
+
+<sup>2</sup> Les membres du Tribunal du travail et de la Commission perçoivent en sus pour la préparation et l'étude des dossiers, ainsi que le président pour la correction et la signature des jugements, une indemnité dont le montant est fixé comme suit:
+
+- a) présidence:
+  -  jour entier
+  -  demi-jour
+- b) membres assesseurs:
+  -  jour entier
+  -  demi-jour
+
+###### Art. 2
+
+<sup>1</sup> L'indemnité de repas est fixée à 25 francs.
+
+<sup>2</sup> En règle générale, les membres ont droit au remboursement des frais effectifs de transport public (CFF deuxième classe).
+
+<sup>3</sup> Toutefois, lorsque les circonstances justifient l'utilisation d'un véhicule privé, il est alloué une indemnité kilométrique de 70 centimes.
+
+<sup>4</sup> Ces indemnités ne peuvent être portées en compte que s'il y a eu frais effectifs.
+
+###### Art. 3
+
+<sup>1</sup> Les autres frais (ports, télécommunications, copies etc.) sont indemnisés selon leur coût effectif.
+
+###### Art. 4
+
+<sup>1</sup> Les indemnités sont payées après établissement d'un décompte établi trimestriellement par le Service de protection des travailleurs et des relations du travail.
+
+###### Art. 5
+
+<sup>1</sup> L'arrêté fixant les indemnités dues aux membres du Tribunal du travail du 18 février 2009 est abrogé.
+
+###### Art. 6
+
+<sup>1</sup> Le présent arrêté sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2011.
+
+RCV BO/Abl. 13/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 16.02.2011 | 01.01.2011 | Acte législatif | première version | BO/Abl. 13/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 16.02.2011 | 01.01.2011 | première version | BO/Abl. 13/2011 |
