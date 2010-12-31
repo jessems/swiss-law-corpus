@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "it"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/41239/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41241/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,343 +12,2585 @@ format: "pdf"
 820.210
 
 Ordinanza sull'energia del Cantone dei Grigioni
-(Ordinanza grigione sull'energia, OGE) 1)
-emanata dal Gran Consiglio il 1° ottobre 1992 2)
-3)ai sensi dell'art. 4 della legge grigione sull'energia 4)
+(OGE)
+Decretata dal Governo il 12 ottobre 2010
 
-I.
-
-Generalità
-
+I. Disposizioni generali
 Art. 1
-La presente ordinanza stabilisce le misure che vengono adottate per rag- Scopo
-giungere gli obiettivi della legge cantonale sull'energia 5).
-
-II.
-
-Procedimento sul piano cantonale
-
+La presente ordinanza stabilisce le misure che vengono adottate per Scopo
+raggiungere gli obiettivi della legge cantonale sull'energia. 1)
 Art. 2
-L'Ufficio edile fa esaminare periodicamente il consumo di energia negli Edifici esistenti
-edifici del Cantone. Esso sottopone al Governo delle proposte per un ra- del Cantone
-zionale risanamento tecnico-energetico degli edifici e impianti.
+Le definizioni di cui all'articolo 1 OEn 2) nonché al numero 1 Definizioni
+("comprensione") della norma SIA 3) 380/1, edizione 2009, si applicano
+per analogia.
 Art. 3
 1
-Nei concorsi per architetti relativi agli edifici di proprietà del Cantone o Concorsi e sussidi
-sussidiati dallo stesso si deve attirare l'attenzione dei concorrenti sul po- edilizi
-stulato di costruire tenendo conto del basso consumo energetico e dell'ambiente. Nel valutare i progetti presentati la giuria deve esaminare se detti
-criteri sono stati tenuti in debito conto e valutare conformemente l'offerta.
+Le misure energetiche e di igiene dell'aria necessarie conformemente alla Stato della
+norme
+presente ordinanza vanno pianificate ed eseguite secondo lo stato della tecnica,
+specifiche e aiuti
+tecnica. Per quanto la legge e l'ordinanza non dispongano altrimenti, quale per l'esecuzione
+stato della tecnica valgono i requisiti e i metodi di calcolo delle norme,
+delle raccomandazioni e dell'aiuto per l'esecuzione vigenti delle
+organizzazioni professionali, della CDCE 4) e della EnFK 5). Questi
+vengono definiti e pubblicati regolarmente dall'autorità competente.
 2
-... 6)
-3
-... 7)
+Le seguenti norme specifiche definiscono lo stato più recente della
+tecnica:
+a) Norma SIA 180 "Isolamento termico e protezione dall'umidità negli
+edifici", edizione 1999;
+b) Norma SIA 380/1 "Energia termica negli edifici", edizione 2009;
+c) Norma SIA 382/1 "Impianti di aerazione e di climatizzazione - Basi e
+requisiti generali", edizione 2007,
+d) Raccomandazione SIA V382/1 "Requisiti tecnici per impianti di
+tecnica di ventilazione", edizione 1992;
 
-1) Testo giusta DGC del 30 mar. 2000; M del 14 dic. 1999, 793; PGC 1999/2000,
+1) CSC 820.200
+2) Ordinanza sull'energia, RS 730.01
+3) Società svizzera degli ingegneri e degli architetti
+4) Conferenza dei direttori cantonali dell'energia
+5) Conferenza dei servizi cantonali dell'energia
 
-1068
-2) M del 16 giu. 1992, 243; PGC 1999/93, 382
-3) Testo giusta DGC del 30 mar. 2000; vedi nota al titolo
-4) CSC 820.200
-5) CSC 820.200
-6) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-7) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-
-1.7.2007
+1.01.2011
 
 1
 
 820.210
 
-Ordinanza grigione sull’energia
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+e)
 
-Impianti di
-approvvigionamento e di
-smaltimento
+Norma SIA 384/1 "Sistemi di riscaldamento negli edifici - Basi e
+requisiti", edizione 2009;
+f) Norma SIA 384.201 "Sistemi di riscaldamento negli edifici - Metodo
+di calcolo della dispersione calorica di base ", edizione 2003;
+g) Norma SIA 416/1 "Indicatori per le installazioni degli edifici –
+Misurazioni dei locali, unità di riferimento e indicatori per la fisica
+edile", edizione 2007;
+h) Foglio d'istruzione SIA 2024 "Condizioni di utilizzo standard per
+l'energia e le installazioni dell'edificio", edizione 2007;
+i) Foglio d'istruzione SIA 2028 "Dati climatici per la fisica edile,
+l'energia e le installazioni dell'edificio", edizione 2008.
+3
+Gli aiuti per l'esecuzione della CDCE e della EnFK sono elencati
+nell'allegato 1.
+
+II.
+Raggiungimento
+degli obiettivi
+
+Piani energetici
+comunali
+
+Piani energetici
 
 Art. 4
-1)L'Ufficio per l'ambiente esamina e coordina le misure tecnico-energetiche da applicarsi agli impianti che servono all'approvvigionamento idrico,
-alla depurazione delle acque di scarico e allo smaltimento dei rifiuti.
-
-Informazione,
-consulenza e
-formazione
-
-Consulenza dei
-comuni
-
-Art. 5
-L'Ufficio per l'energia provvede a informare l'opinione pubblica sulle
-questioni energetiche e garantisce la consulenza nel campo dell'energia
-come pure la formazione e il perfezionamento degli specialisti di cui all'articolo 9 LGE 2).
-Art. 6
-L'Ufficio per l'energia, su richiesta dei comuni, consiglia gli stessi nell'esecuzione delle disposizioni sull'energia, nell'istituzione e nell'esercizio
-di centri regionali di consulenza energetica nonché in questioni energetiche generali.
-Art.
-
-Sussidi 4)
-a) Presupposti
-
-7 3)
-
-Art. 8
-1 5)
-L'erogazione dei sussidi ai sensi dell'articolo 14 capoverso 1 LGE è
-subordinata ai seguenti presupposti:
-a) 6)per edifici di abitazione, di servizio, scolastici e simili il fabbisogno
-fabbisogno termico da comprovare deve essere inferiore al valore
-limite delle norme specifiche determinanti;
-b) nei processi artigianali e industriali l'indice di utilizzazione deve essere aumentato del 25 percento adottando appositi perfezionamenti
-tecnici.
-2 7)
-Ai sensi dell'articolo 14 capoverso 2 LGE possono essere versati
-sussidi ai seguenti impianti:
-a) impianti solari per la produzione di acqua calda sanitaria con una
-superficie assorbente di almeno 4 m2;
-1) Testo giusta DGC del 30 mar. 2000; vedi nota al titolo
-2) CSC 820.200
-3) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-4) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-5) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-6) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-7) Introduzione giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC
-
-2006/2007, 692; posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-
-2
-
-1.7.2007
-
-Ordinanza grigione sull’energia
-
-820.210
-
-b)
-
-impianti di riscaldamento a legna automatici con una potenza termica
-di 70 kW o superiore, nonché relative reti di teleriscaldamento e
-ampliamenti di rete;
-c) pompe di calore con una potenza termica di 50 kW o superiore,
-nonché relative reti di teleriscaldamento e ampliamenti di rete.
-3 1)
-Il Dipartimento competente definisce i dettagli.
-
-Art. 9 2)
 1
-Ai sensi dell'articolo 14 capoverso 1 LGE per edifici abitativi, di servi- b) Estensione
-zio, scolastici e simili vengono erogati sussidi fino a 100 000 franchi.
+Lo stato del raggiungimento degli obiettivi viene accertato dall'Ufficio
+dell'energia e dei trasporti tramite un monitoraggio energetico. Ciò
+comporta una valutazione annuale delle modifiche energetiche nel settore
+degli edifici abitativi, segnatamente per quanto concerne il consumo di
+energia e i vettori energetici utilizzati.
 2
-Se un progetto secondo l'articolo 14 capoverso 1 LGE prevede misure
-applicate ad impianti tecnico-abitativi che soddisfano al contempo i
-presupposti di cui all'articolo 8 capoverso 2, il limite dei sussidi viene
-aumentato del sussidio massimo previsto per questo impianto.
+La base per il monitoraggio energetico consiste in particolare nei dati
+energetici inoltrati insieme alle domande di costruzione. Vengono
+considerati unicamente progetti edilizi autorizzati.
 3
-Giusta l'articolo 14 capoverso 2 LGE vengono versati i seguenti sussidi:
-a) per impianti solari per la produzione di acqua calda sanitaria fino a
-50 000 franchi;
-b) per impianti di riscaldamento a legna fino a 200 000 franchi;
-c) per pompe di calore fino a 50 000 franchi.
-4
-Il Dipartimento competente stabilisce i dettagli.
-Art.
-
-10 3)
-
-Art. 11 4)
-I sussidi ai sensi dell'articolo 14 LGE non possono superare, sommati ad c) Rapporto con
-altri sussidi dell'ente pubblico o da programmi di promozione nazionali, il altri sussidi
-50 percento dei costi del singolo progetto.
-Art. 12 5)
-In casi oggettivamente motivati il Governo può adeguare i valori limite di e) Adeguamenti
-cui all'articolo 8 capoverso 2 della presente ordinanza.
-
-1) Introduzione giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC
-
-2006/2007, 692; posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-2) Testo dei capoversi 1 - 3 e introduzione del capoverso 4 giusta DGC del 6 dic.
-
-2006; M del 5 set. 2006, 1469; PGC 2006/2007, 692; posto in vigore il 1° lug.
-2007 con DG del 22 mag. 2007
-3) Abrogazione giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC
-2006/2007, 692; posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-4) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-5) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-1.7.2007
-
-3
-
-820.210
-
-Ordinanza grigione sull’energia
+L'Ufficio dell'energia e dei trasporti definisce i dati energetici da
+inoltrare con la domanda di costruzione.
+Art. 5
+Le direttive per i piani energetici comunali vengono stabilite dall'Ufficio
+dell'energia e dei trasporti in un aiuto per l'esecuzione.
 
 III.
-Norme di minima
-per licenze
-edilizie
 
-a) Principio
+Misure cantonali
 
-Procedimento sul piano comunale
+1.
 
+PRESCRIZIONI
+
+Campo d'applicazione
+Requisiti
+
+2
+
+Art. 6
+1
+I requisiti di questa ordinanza valgono per:
+
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+a)
+
+nuovi edifici che vengono riscaldati, ventilati, raffreddati o
+umidificati;
+b) trasformazioni e modifiche d'utilizzazione di edifici esistenti che
+vengono riscaldati, ventilati, raffreddati o umidificati, anche se queste
+misure non sono soggette all'obbligo della licenza edilizia dal punto
+di vista del diritto della costruzione;
+c) installazioni di nuovi impianti tecnici dell'edificio per la produzione e
+la distribuzione di calore, di freddo, di acqua calda e per la
+ventilazione, anche se queste misure non sono soggette all'obbligo
+della licenza edilizia dal punto di vista del diritto della costruzione;
+d) il rinnovo, la ristrutturazione o la modifica di impianti tecnici
+dell'edificio, anche se queste misure non sono soggette all'obbligo
+della licenza edilizia dal punto di vista del diritto della costruzione.
+2
+Ad eccezione dei casi di poca importanza, le costruzioni annesse e le
+ristrutturazioni ex novo, come sostituzioni della sostanza edile e simili,
+valgono come nuove costruzioni e devono soddisfare i requisiti per le
+nuove costruzioni.
+3
+L'autorità competente può ridurre i requisiti nei casi di cui al capoverso 1
+lettera b, se ciò permette di tutelare meglio un interesse pubblico.
+
+B.
+
+Protezione termica degli edifici
+
+Art. 7
+1
+I requisiti posti alla protezione termica di edifici si orientano ai capoversi Requisiti posti
+protezione
+seguenti, fatta eccezione per locali frigoriferi e di congelazione, serre e alla
+termica invernale
+spazi coperti con strutture pressostatiche.
+e relativa
+2
+Per la comprova di una protezione termica sufficiente, nella norma SIA comprova
+380/1 "Energia termica negli edifici", edizione 2009, sono definite due
+procedure. Esse vanno applicate con le limitazioni seguenti:
+a) rispetto di singoli requisiti posti all'isolamento dei singoli elementi
+della superficie di tamponamento dell'edificio:
+– per nuove costruzioni e per nuove componenti edili in caso di
+trasformazioni e modifiche dell'utilizzazione valgono i requisiti
+conformemente all' appendice 2;
+– per tutte le componenti edili interessate dalla ristrutturazione o
+dalla modifica dell'utilizzazione valgono i requisiti
+conformemente all'appendice 3.
+b) rispetto di requisiti di sistema nella forma di un fabbisogno termico
+specifico:
+– il calcolo del requisito avviene tramite i valori conformemente
+all'appendice 4.
+3
+Le stazioni climatologiche alle quali i singoli comuni devono fare
+riferimento per la comprova del sistema sono definite nell'appendice 5.
+
+1.01.2011
+
+3
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+4
+In caso di trasformazioni e modifiche d'utilizzazione, la comprova del
+sistema deve comprendere tutti i locali che presentano componenti edili
+interessate dal progetto. Anche i locali non interessati dalla
+ristrutturazione o dalla modifica d'utilizzazione possono essere considerati
+nella comprova del sistema. Il fabbisogno termico non deve superare il
+limite richiesto direttamente o indirettamente tramite singoli requisiti da
+licenze edilizie rilasciate in precedenza.
+
+Requisiti posti
+alla protezione
+termica estiva e
+comprova
+
+Esenzione e
+agevolazioni
+
+4
+
+Art. 8
+1
+La protezione termica estiva di edifici va comprovata.
+2
+Nel caso di locali che vengono o andrebbero raffreddati, vanno rispettati
+i requisiti posti al coefficiente G, nonché all'automazione e alla resistenza
+al vento della protezione solare secondo lo stato della tecnica.
+3
+Per gli altri locali vanno rispettati solo i requisiti posti al coefficiente G
+della protezione solare secondo lo stato della tecnica.
+Art. 9
+Le agevolazioni relative ai requisiti posti alla protezione termica
+invernale della superficie di tamponamento conformemente all'articolo 7
+sono possibili in caso di:
+a) edifici che vengono riscaldati attivamente a meno di 10 °C, ad
+eccezione dei locali di refrigerazione;
+b) locali di refrigerazione che non vengono raffreddati attivamente al di
+sotto degli 8 °C;
+c) edifici la cui licenza edilizia è limitata ad al massimo 3 anni (edifici
+provvisori).
+2
+Sono esentati dai requisiti posti alla protezione termica invernale della
+superficie di tamponamento conformemente all'articolo 7:
+a) modifiche dell'utilizzazione, se non sono correlati degli aumenti o
+delle riduzioni della temperatura dei locali e quindi non si crea una
+maggiore differenza di temperatura per la superficie di
+tamponamento.
+3
+Sono esentati dai requisiti posti alla protezione termica estiva della
+superficie di tamponamento conformemente all'articolo 8:
+a) edifici la cui licenza edilizia è limitata ad al massimo 3 anni (edifici
+provvisori);
+b) modifiche dell'utilizzazione se a seguito di ciò non vengono creati
+nuovi locali interessati dall'articolo 8;
+c) progetti per i quali può essere dimostrato con una procedura di
+calcolo riconosciuta che non vi saranno aumenti del consumo di
+energia.
+1
+
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+Art. 10
+1
+Per i locali di refrigerazione che vengono raffreddati al di sotto degli 8 Locali di
+°C l'apporto di calore medio dalle componenti edili adiacenti non deve refrigerazione
+superare i 5 W/m2 per zona di temperatura. Per il relativo calcolo bisogna
+basarsi da un lato sulla temperatura prefissata del locale di refrigerazione,
+dall'altro sulle seguenti temperature ambiente:
+a) in locali riscaldati: temperatura di riferimento per il riscaldamento
+b) verso l'esterno:
+20 °C
+c) verso il suolo o verso locali non riscaldati
+10 °C
+2
+Per locali di refrigerazione con un volume utile inferiore ai 30 m3 i
+requisiti sono soddisfatti anche se le componenti edili adiacenti rispettano
+un valore U con U ≤ 0,15 W/m2K.
+Art. 11
+1
+Le serre artigianali e agricole nelle quali la riproduzione, la produzione e Serre e spazi
+la commercializzazione di piante impongono delle condizioni per la riscaldati
+realizzati con
+crescita ben definite, devono soddisfare le esigenze richieste nella strutture
+pressostatiche
+raccomandazione "Serre riscaldate" dell'EnFK.
+2
+Gli spazi realizzati con strutture pressostatiche devono soddisfare le
+esigenze richieste nella raccomandazione "Spazi riscaldati realizzati con
+strutture pressostatiche" dell'EnFK.
+
+C.
+
+Parte massima di energie non rinnovabili
+
+Art. 12
+1
+Gli edifici nuovi e gli ampliamenti di edifici esistenti (sopraelevazioni, Nuovi edifici e
+costruzioni annesse e simili) devono essere costruiti ed equipaggiati in ampliamenti
+modo che l'energia non rinnovabile copra al massimo l'80 percento del
+fabbisogno termico ammissibile per il riscaldamento e l'acqua calda
+sanitaria.
+2
+Gli ampliamenti di edifici esistenti sono esonerati dai requisiti
+conformemente al capoverso 1 se la superficie di riferimento energetico
+creata è minore ai 50 m2, oppure se essa non supera il 20 percento della
+superficie di riferimento energetico della parte di edificio esistente, né
+1000 m2.
 Art. 13
-I comuni nell'evadere domande di costruzione sono tenuti a osservare le
-relative norme federali 1) e cantonali.
-Art. 14
 1
-Le domande di costruzione per nuovi edifici e trasformazioni importanti
-possono essere accolte soltanto se dal profilo energetico corrispondono
-alle più recenti cognizioni della tecnica.
-2
-Le comprove essenziali devono essere presentate all'autorità competente
-insieme con la domanda di costruzione.
-3 2)
-Le misure autorizzate devono essere verificate al più tardi in occasione
-del collaudo definitivo.
+Il fabbisogno di calore ammissibile per i nuovi edifici si ottiene Regole di calcolo
+addizionando al valore limite del fabbisogno termico di riscaldamento
+conformemente all'articolo 7 quello per l'acqua calda sanitaria,
+determinati in funzione delle condizioni normali d'utilizzazione secondo
+la norma SIA 380/1, edizione 2009.
 
-b) Norme
-specifiche
-
-Art. 15
-Le norme specifiche che descrivono le più recenti cognizioni della tecnica
-vengono definite dal Governo e pubblicate sul Foglio ufficiale del Cantone dei Grigioni.
-
-c) Altri requisiti
-
-Art. 16
-Il Governo può dichiarare vincolanti anche requisiti diversi da quelli
-stabiliti dalle organizzazioni specializzate, se essi consentono di raggiungere gli obiettivi della legge sull'energia in modo migliore.
-
-d) Perizia
-
-e) Conteggio
-individuale delle
-spese di riscaldamento e di acqua
-calda
-
-Art. 17
-1
-I comuni possono far verificare le comprove imposte dall'articolo 14
-come pure i propri accertamenti in opera.
-2
-Il richiedente deve assumersi le spese della verifica da lui cagionate.
-3
-Entro un congruo termine il proprietario deve eliminare a proprie spese i
-difetti contestati
-Art. 18 3)
-1
-Le costruzioni nuove con riscaldamento centrale per almeno cinque
-utenti devono essere equipaggiate con gli apparecchi necessari per la
-registrazione del consumo di calore (riscaldamento e acqua calda).
-2
-Il Governo stabilisce i motivi di esonero dall'obbligo di equipaggiamento
-e di conteggio.
-
-1) Art. 1-3, 6 LEn (RS 730.0) nonché art. 1, 12-15 e 26 OEn (RS 730.01)
-2) Testo giusta DGC del 30 mar. 2000; vedi nota al titolo
-3) Testo giusta DGC del 30 mar. 2000; vedi nota al titolo
-
-4
-
-1.7.2007
-
-Ordinanza grigione sull’energia
-
-820.210
-
-3
-In edifici nuovi e nel caso di considerevoli trasformazioni di sistemi già
-esistenti di distribuzione del calore i locali riscaldati devono essere dotati
-di dispositivi che consentano di fissare e di regolare individualmente la
-temperatura dell'aria interna.
-4
-Laddove si devono istallare apparecchi di registrazione, i costi del
-consumo di calore devono essere calcolati di continuo e soprattutto in
-funzione del consumo effettivo. Va tenuto conto dell'ubicazione
-dell'appartamento e del consumo coatto di calore.
-5
-I comuni sono competenti per l'esecuzione delle presenti disposizioni.
-
-Art.
-
-19 1)
-
-Art. 20
-1 2)
-All'atto di installare impianti nuovi o al momento di sostituire o modificare impianti esistenti, i comuni possono prevedere un obbligo di autorizzazione nei seguenti casi:
-a) nel caso di sistemi fissi di riscaldamento elettrico a resistenza;
-b) nel caso di riscaldamenti esterni;
-c) nel caso di cortine ad aria calda e impianti analoghi, di aperture di
-edifici nonché di piscine all‘aperto riscaldabili.
-2
-... 3)
-Art.
-
-21 4)
-
-Art.
-
-22 5)
-
-Art. 23
-Le licenze edilizie ai sensi della presente possono essere rilasciate ordinanza in via eccezionale anche se i requisiti di minima (art. 14, 15 e 16)
-vengono adempiti soltanto in parte, se:
-a) vi sono circostanze particolari a consigliare tale rilascio, come ad
-esempio fondati motivi inerenti alla protezione dei monumenti;
-b) le misure da adottare si rivelano economicamente inopportune.
-
-1) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-2) Testo giusta DGC del 30 mar. 2000; vedi nota al titolo
-3) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-4) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-5) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-
-1.7.2007
+1.01.2011
 
 5
 
 820.210
 
-Ordinanza grigione sull’energia
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+L'elettricità è ponderata con un fattore 2.
+Negli edifici con ventilazione meccanica, è possibile utilizzare nel
+calcolo del fabbisogno termico l'effettivo fabbisogno d'energia per la
+ventilazione, incluso quello per il trasporto dell'aria. ll ricambio d'aria
+necessario dal punto di vista igienico deve essere garantito
 
-Art. 24
-1
-... 1)
 2
-Se il Cantone eroga sussidi promozionali alle istituzioni che mantengono
-edifici, il Governo può esigere il risanamento energetico di questi ultimi.
+3
 
-IV.
-Disposizioni
-transitorie
-
-Entrata in vigore
-
-Disposizioni transitorie e finali
-
-Art. 25 2)
-1
-Per costruzioni nuove ai sensi dell'articolo 18 capoverso 1 si intendono
-progetti edilizi per i quali, prima dell'entrata in vigore della presente ordinanza, non sono ancora state emesse licenze edilizie cresciute in giudicato.
-2
-Le domande, che al momento dell'entrata in vigore della presente ordinanza non sono ancora state decise in via definitiva, devono essere valutate in base al nuovo diritto.
-Art. 26
-La presente ordinanza entra in vigore insieme con la revisione della legge
-cantonale sull'energia 3).
-
-1) Abrogazione giusta DGC del 30 mar. 2000; vedi nota al titolo
-2) Testo giusta DGC del 30 mar. 2000; vedi nota al titolo
-3) L'art. 7, l'art. 9 cpv. 3 lett. a) e l'art. 11 OLEn sono stati dichiarati in vigore per il
-
-1° lug. 1993 con DG dell'8 giu. 1993, le rimanenti disposizioni per il 1° gen.
-1994.
+Comprova
+tramite soluzione
+standard
 
 6
 
-1.7.2007
+Art. 14
+L'esigenza conformemente all'articolo 12 è da considerarsi rispettata
+quando una delle seguenti soluzioni standard è realizzata a regola d'arte:
+a) Isolamento termico maggiorato:
+– valori U degli elementi costruttivi opachi contro l'esterno ≤ 0,12
+W/(m2K) e valori U delle finestre ≤1,0 W/(m2K).
+b) Isolamento termico maggiorato, ventilazione controllata
+– valori U degli elementi costruttivi opachi verso l'esterno ≤ 0,15
+W/(m2 K), valore U delle finestre ≤1,0 W/(m2 K), e ventilazione
+controllata con immissione d'aria, aspirazione d'aria.
+Ventilazione controllata con immissione d'aria, aspirazione d'aria
+e recupero di calore.
+c) Isolamento termico maggiorato, collettori solari:
+– valori U degli elementi costruttivi opachi verso l'esterno ≤ 0,15
+W/(m2 K), valore U delle finestre ≤1,0 W/(m2 K), e ventilazione
+controllata con immissione d'aria, aspirazione d'aria.
+– collettori solari per la produzione di acqua calda sanitaria, la cui
+superficie rappresenta almeno il 2% della superficie di
+riferimento energetico; la superficie dei collettori solari vetrati
+corrisponde alla superficie netta dell'assorbitore vetrato con
+rivestimento selettivo.
+d) Riscaldamento a legna, collettori solari:
+– combustione di legna per il riscaldamento
+– collettori solari per la produzione di acqua calda sanitaria, la cui
+superficie rappresenti almeno il 2% della superficie di
+riferimento energetico. La superficie dei collettori solari vetrati
+corrisponde alla superficie netta dell'assorbitore vetrato con
+rivestimento selettivo.
+e) Riscaldamento automatico a legna:
+– centrale termica automatica a legna per il riscaldamento e la
+produzione di acqua calda sanitaria durante tutto l'anno, in
+particolare caldaia a cippato di legna o a pellet.
+f) Pompa di calore con sonde geotermiche o acqua:
+– pompa di calore salamoia/acqua con sonde geotermiche,
+azionata da elettricità, o pompa di calore acqua/acqua con acque
+sotterranee o superficiali quale fonte di calore, per il
+riscaldamento e l'acqua calda sanitaria durante tutto l'anno.
+
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+g)
+
+h)
+
+i)
+
+j)
+
+k)
+
+D.
+
+820.210
+
+Pompa di calore sull'aria esterna:
+– pompe di calore aria esterna/acqua, azionate dall'elettricità, per il
+riscaldamento e l'acqua calda sanitaria durante tutto l'anno. La
+pompa termica aria/acqua dev'essere dimensionata in modo tale
+che la sua potenza termica possa coprire il fabbisogno di calore
+dell'edificio per il riscaldamento e l'acqua calda sanitaria senza
+appoggio elettrico (resistenza). La temperatura di mandata
+massima per il riscaldamento è di 35 °C.
+Aerazione controllata e impianto solare:
+– aerazione controllata con immissione d'aria, aspirazione dell'aria
+e recupero del calore
+– collettori solari per la produzione di acqua calda sanitaria, la cui
+superficie rappresenta almeno il 5% della superficie di
+riferimento energetico; per la superficie dei collettori solari fa
+stato la superficie netta dell'assorbitore con trattamento selettivo
+e copertura vetrata.
+Impianto solare:
+– collettori solari per la produzione di acqua calda sanitaria, la cui
+superficie rappresenti almeno il 7% della superficie di
+riferimento energetico; per la superficie dei collettori solari fa
+stato la superficie netta dell'assorbitore con trattamento selettivo
+e copertura vetrata.
+Sfruttamento del calore residuo:
+– sfruttamento del calore residuo, segnatamente riscaldamento a
+distanza alimentato da un termovalorizzatore, da un impianto di
+depurazione delle acque o dal calore residuo di un'industria, per
+il riscaldamento e l'acqua calda sanitaria durante tutto l'anno.
+Accoppiamento forza-calore:
+– impianti forza-calore con un rendimento elettrico di almeno il
+30% che copra almeno il 70% del fabbisogno termico per il
+riscaldamento e la produzione di acqua calda sanitaria.
+
+Esigenze poste a installazioni tecniche
+
+Art. 15
+1
+Le caldaie installate nei nuovi edifici e alimentate con combustibili Produzione di
+fossili devono poter utilizzare il calore di condensazione quando la loro calore
+temperatura di sicurezza è inferiore a 110 °C.
+2
+La stessa esigenza si applica alle installazioni di produzione del calore
+che sostituiscono un vecchio impianto, nella misura in cui è tecnicamente
+possibile come pure economicamente ragionevole.
+
+1.01.2011
+
+7
+
+820.210
+
+Scaldaacqua e
+accumulatori
+termici
+
+Distribuzione e
+resa del calore
+
+8
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Art. 16
+1
+L'isolamento termico degli scaldaacqua, come pure quello degli
+accumulatori per l'acqua calda sanitaria e di riscaldamento, per i quali non
+esiste alcuna esigenza legale a livello federale, deve rispettare quanto
+prescritto nell'appendice 6.
+2
+Gli scaldaacqua devono essere regolati su una temperatura non superiore
+a 60 °C. Fanno eccezione gli scaldaacqua che, per ragioni d'esercizio o
+igieniche, devono essere regolati a una temperatura superiore.
+3
+L'installazione di nuovi impianti elettrici diretti per il riscaldamento
+dell'acqua calda sanitaria negli edifici è autorizzata soltanto se:
+a) durante il periodo di riscaldamento l'acqua calda è riscaldata o
+preriscaldata dal generatore di calore utilizzato per il riscaldamento
+oppure
+b) l'acqua calda è prodotta per la maggior parte con energia rinnovabile
+o con del calore residuo altrimenti non sfruttabile.
+Art. 17
+Quando la temperatura esterna raggiunge il valore di dimensionamento,
+nei sistemi di distribuzione del calore nuovi o sostituiti, la temperatura di
+mandata non deve superare i 50 °C, nelle serpentine a pavimento i 35 °C.
+Fanno eccezione il riscaldamento di capannoni tramite pannelli radianti, i
+sistemi di riscaldamento per le serre o costruzioni simili, nella misura in
+cui vi sia l'effettiva necessità di una temperatura di mandata più elevata.
+2
+Le seguenti installazioni nuove o quelle sostituite nell'ambito di
+trasformazioni, comprese le armature e le pompe, devono essere
+completamente isolate contro le perdite termiche conformemente alle
+esigenze fissate nell'allegato 7:
+a) distribuzione di calore nei locali non riscaldati e all'esterno;
+b) condotte dell'acqua calda nei locali non riscaldati e all'esterno,
+eccetto le piccole tratte verso i punti di prelievo che non dispongono
+di un nastro riscaldante;
+c) condotte dell'acqua calda di sistemi di circolazione o condotte
+dell'acqua calda con nastri riscaldanti nei locali riscaldati;
+d) condotte dell'acqua calda tra l'accumulatore e la batteria di
+distribuzione (compresa quest'ultima).
+3
+Si può ammettere uno spessore inferiore dell'isolante termico nei casi
+giustificati, in particolare all'incrocio di tubazioni, nell'attraversamento di
+muri e solette, ma anche con temperature di mandata che non superano i
+30 °C, nonché in caso di armature, pompe e simili. Gli spessori isolanti
+indicati nell'allegato sono validi per delle temperature d'esercizio fino a 90
+°C. Nel caso di temperature d'esercizio più elevate, si aumenterà
+adeguatamente l'isolamento termico.
+4
+Per le condotte interrate, non si devono superare valori U indicati
+nell'allegato 8.
+1
+
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+5
+Nel caso di sostituzione di una caldaia o di uno scaldaacqua, le condotte
+accessibili devono essere adattate alle esigenze indicate nell'allegato 2,
+nella misura concessa dallo spazio disponibile.
+6
+I locali riscaldati devono essere dotati di dispositivi che consentano di
+fissare la temperatura ambiente in modo indipendente e di regolarla
+automaticamente. Fanno eccezione i locali che beneficiano in prevalenza
+di un riscaldamento a superficie radiante con una temperatura di mandata
+inferiore a 30 °C.
+
+Art. 18
+Il calore residuo, in particolare quello proveniente dalla produzione di Sfruttamento del
+freddo e da processi artigianali o industriali, deve sempre essere calore residuo
+recuperato nel limite consentito dalle condizioni d'esercizio, dalla
+fattibilità tecnica ed economica.
+Art. 19
+1
+Le installazioni di ventilazione a doppio flusso, con espulsione e Installazioni di
+immissione d'aria, devono essere dotate di un sistema di recupero del ventilazione
+calore con un grado di rendimento conforme allo stato della tecnica.
+2
+Le installazioni meccaniche semplici d'estrazione dell'aria di locali
+riscaldati devono in ogni caso essere equipaggiate di un dispositivo di
+controllo dell'immissione dell'aria fresca e di un sistema di recupero del
+calore o di un sistema per l'utilizzo del calore espulso qualora il volume
+d'aria estratta supera i 1'000 m3/h e il tempo d'esercizio supera le 500
+h/anno. In questo senso più impianti semplici di estrazione dell'aria nello
+stesso edificio sono da considerare come un unico impianto.
+3
+La velocità dell'aria, rapportata alla sezione netta, deve essere inferiore a
+2 m/s negli apparecchi mentre che nei canali non deve superare le
+seguenti velocità:
+fino a
+1'000 m3/h 3 m/s
+fino a
+2'000 m3/h 4 m/s
+fino a
+4'000 m3/h 5 m/s
+fino a
+10'000 m3/h 6 m/s
+più di
+10'000 m3/h 7 m/s
+Sono ammesse velocità dell'aria superiori, se tramite un calcolo
+specialistico si riesce a comprovare che ciò non causa un consumo
+energetico supplementare, o quando l'installazione funziona meno di
+1 000 ore all'anno e se non è possibile fare altrimenti a causa delle
+condizioni specifiche dei locali.
+4
+Le installazioni di ventilazione che servono locali o gruppi di locali con
+destinazioni o periodi di funzionamento sensibilmente diversi devono
+essere equipaggiate in modo da permettere un esercizio differenziato.
+
+1.01.2011
+
+9
+
+820.210
+
+Isolamento
+termico delle
+installazioni di
+ventilazione
+
+Raffreddamento,
+umidificazione e
+deumidificazione
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Art. 20
+I canali dell'aria, le tubazioni, gli apparecchi di ventilazione e di
+climatizzazione devono essere protetti contro la trasmissione del calore
+(guadagno o cessione di calore) secondo l'allegato 9, in funzione della
+differenza di temperatura in base al valore di dimensionamento e al valore
+λ del materiale isolante. Nei casi giustificati, in particolare nei punti
+d'incrocio di canali, nei passaggi attraverso pareti o solette, in caso di
+condotte poco utilizzate con serrande nei pressi del perimetro termico, o
+in mancanza di spazio sufficiente nei casi di sostituzioni e rinnovamenti,
+lo spessore dell'isolamento termico indicato può essere ridotto.
+Art. 21
+1
+La posa di nuove installazioni o la sostituzione di quelle esistenti per il
+raffreddamento e/o l'umidificazione è di regola sempre ammessa se la
+potenza elettrica necessaria per il trasporto e il trattamento dei fluidi,
+compreso il raffreddamento, l'umidificazione, la deumidificazione e il
+trattamento dell'acqua, non supera 7 W/m2 nei nuovi edifici o 12 W/m2
+negli edifici esistenti.
+2
+Per le installazioni di raffreddamento, che non rientrano sotto il
+capoverso 1, le temperature dell'acqua fredda e i coefficienti di
+rendimento per la produzione di freddo, sono da stabilire e gestire
+secondo lo stato della tecnica.
+3
+Per le installazioni che non rispettano le esigenze del capoverso 1,
+l'eventuale umidificazione deve essere stabilita e gestita secondo lo stato
+della tecnica.
+
+E.
+
+Esigenze
+
+10
+
+Recupero del calore residuo nelle installazioni per la
+produzione di energia elettrica
+
+Art. 22
+1
+L'esercizio di impianti per la produzione di energia elettrica senza
+recupero del calore è ammessa solo per impianti di soccorso o per prove
+tecniche di funzionamento il cui tempo di esercizio è inferiore a 50 ore
+all'anno.
+2
+L'esercizio d'impianti per la produzione di energia elettrica alimentati
+con combustibili fossili è ammesso soltanto a condizione che il calore
+residuo venga completamente utilizzato in maniera conforme allo stato
+della tecnica. Fanno eccezione gli impianti che non possono essere
+allacciati alla rete elettrica pubblica.
+3
+L'esercizio d'impianti per la produzione di energia elettrica alimentati
+con combustibili gassosi rinnovabili è ammesso soltanto a condizione che
+la maggior parte del calore residuo venga utilizzata in maniera conforme
+allo stato della tecnica. Fanno eccezione gli impianti alimentati solo in
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+parte limitata da scarti vegetali non agricoli (compostaggio) che non
+possono essere allacciati alla rete pubblica di distribuzione del gas e dove
+anche i costi di allacciamento risultano sproporzionati.
+4
+L'esercizio di impianti per la produzione di energia elettrica alimentati
+con combustibili rinnovabili solidi o liquidi è autorizzato solo a
+condizione che la maggior parte del calore ivi generato venga utilizzata
+conformemente allo stato della tecnica.
+
+Energia elettrica negli edifici
+Art. 23
+1
+Nei nuovi edifici, nelle trasformazioni e nei cambiamenti di destinazione Valori limite del
+con una superficie di riferimento energetico di oltre 1000 m2, deve essere fabbisogno
+d'elettricità
+verificato il rispetto dei valori limite del fabbisogno di energia elettrica
+annuale secondo la norma SIA 380/4 «L'energia elettrica nella
+costruzione», edizione 2006, per l'illuminazione E'Li, per la ventilazione
+E'V o per la ventilazione/climatizzazione E'VCH. Gli edifici d'abitazione o
+parti degli stessi adibite a questo scopo non sono toccati da queste
+disposizioni.
+2
+Se si dimostra che è rispettato il valore mirato della potenza specifica per
+l'illuminazione pLi, si può rinunciare alla verifica del rispetto del valore
+limite per il consumo annuo di elettricità per l'illuminazione.
+3
+Se si dimostra che è rispettato il valore limite della potenza specifica per
+la ventilazione pV, si può rinunciare alla verifica del rispetto del valore
+limite del consumo annuo di elettricità per la ventilazione. Si può
+rinunciare alla verifica della ventilazione quando la superficie netta è
+inferiore a 500 m2.
+4
+Se si dimostra che la potenza elettrica per la ventilazione e la
+climatizzazione è inferiore a 7 W/m2 per una nuova installazione, o
+inferiore a 12 W/m2 per un'installazione nuova o risanata in un edificio
+esistente, si può rinunciare alla verifica del rispetto del valore limite del
+consumo annuale di elettricità per la ventilazione e la climatizzazione.
+
+Riscaldamenti fissi a resistenza elettrica
+Art. 24
+1
+È considerata quale sistema di appoggio al riscaldamento ai sensi Tipi di
+dell'articolo 10 capoverso 1 lettera b della legge ogni installazione che riscaldamento
+completa un impianto di riscaldamento principale che non è in grado di
+coprire totalmente il fabbisogno di potenza.
+2
+Sono principalmente ammessi i riscaldamenti di soccorso per le pompe
+di calore quando la temperatura esterna è inferiore alla temperatura
+minima di calcolo.
+1.01.2011
+
+11
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+Sono ammessi i riscaldamenti di soccorso in presenza di riscaldamenti a
+legna ad alimentazione manuale con una potenza che copre al massimo il
+50% del fabbisogno.
+4
+Resistenze elettriche antigelo per evitare danni a impianti non
+rappresentano riscaldamenti fissi a resistenza elettrica ai sensi dell'articolo
+10 della legge.
+3
+
+Eccezioni
+
+Art. 25
+Su richiesta motivata può essere autorizzata in via eccezionale
+l'installazione di riscaldamenti fissi a resistenza elettrica nuovi o quale
+sostituzione di impianti esistenti, se l'edificio in questione si trova in una
+zona discosta o di difficile accesso e se l'installazione di un altro sistema
+di riscaldamento non è tecnicamente possibile, non è sostenibile
+economicamente o è sproporzionata in considerazione di tutte le
+circostanze.
+2
+Possono essere concesse eccezioni in particolare per:
+a) stazioni di impianti di risalita;
+b) capanne alpine;
+c) ristoranti di montagna;
+d) opere di protezione;
+e) costruzioni provvisorie.
+1
+
+H.
+Misure
+ragionevolmente
+esigibili
+
+Convenzioni,
+gruppi
+
+12
+
+Grandi consumatori di energia
+
+Art. 26
+Le misure che i grandi consumatori sono chiamati a prendere in funzione
+di un'analisi del loro consumo, sono considerate come ragionevolmente
+esigibili se corrispondono allo stato della tecnica, se possono essere
+ammortizzate sulla durata d'esercizio degli investimenti necessari e se non
+comportano degli inconvenienti rilevanti a livello dell'esercizio.
+Art. 27
+1
+Nel quadro degli obiettivi fissati all'articolo 14 capoverso 2 della legge,
+l'autorità competente può stipulare delle convenzioni individuali o
+collettive nelle quali sono fissati gli obiettivi di consumo a medio e lungo
+termine. A questo scopo si prenderanno in considerazione l'efficienza con
+la quale è impiegata l'energia al momento della stesura degli obiettivi, così
+come l'evoluzione tecnica ed economica probabile di questi consumatori.
+Per la durata della convenzione, questi consumatori sono dispensati
+dall'ottemperare agli articoli da 9 a 12 della legge, come pure agli articoli
+da 12 a 14 e da 16 a 24 della presente ordinanza. L'autorità competente
+può rescindere la convenzione qualora gli obiettivi di consumo non
+fossero raggiunti nei termini stabiliti.
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+I grandi consumatori possono costituirsi in un gruppo. Essi si
+organizzano autonomamente e regolano le condizioni d’ammissione e di
+esclusione dei loro membri.
+2
+
+I.
+
+Conteggio individuale delle spese per il riscaldamento e
+per l'acqua calda nei nuovi edifici
+
+Art. 28
+1
+Qualora in un edificio esistente dotato di una centrale di riscaldamento Obbligo
+per dieci unità d'uso o più, il sistema di riscaldamento e/o per la d'equipaggiamento nelle
+produzione di acqua calda sanitaria è completamente sostituito, vige trasformazioni
+l'obbligo d'equipaggiamento con gli apparecchi per la determinazione sostanziali
+individuale del consumo termico per il riscaldamento e l'acqua calda
+sanitaria.
+2
+Qualora in un gruppo di edifici raccordati a un un'unica centrale di
+produzione termica per in totale dieci unità d'uso o più viene risanato oltre
+il 75% della superficie di tamponamento di uno o più edifici, vige
+l'obbligo di equipaggiare ogni edificio con un apparecchio per la
+determinazione del rispettivo consumo termico.
+Art. 29
+Nel caso di superfici riscaldanti, l'elemento costruttivo che separa il Esigenze edilizie
+sistema di emissione del calore e l'unità d'uso adiacente, deve presentare
+un valore U ≤ 0,7W/m2K.
+Art. 30
+1
+Negli edifici o gruppi d'edifici sottoposti all'obbligo di essere Conteggio
+equipaggiati degli apparecchi per il conteggio individuale, i costi di
+riscaldamento ed eventualmente per l'acqua calda sanitaria devono basarsi
+per la maggior parte sul consumo misurato per ogni unità d'uso.
+2
+Possono essere utilizzati per allestire il conteggio unicamente gli
+apparecchi la cui idoneità sia stata certificata dall'Ufficio federale di
+metrologia METAS.
+3
+La chiave di ripartizione dei costi di riscaldamento e acqua calda
+sanitaria deve essere determinata in base ai principi formulati nel
+"Modello di conteggio" edito dall'Ufficio federale dell'energia.
+Art. 31
+Sono esentati dall'obbligo d'equipaggiamento e di effettuare il conteggio Deroghe per i
+nuovi edifici e
+individuale delle spese di riscaldamento, gli edifici e i gruppi di edifici:
+per le
+a) la cui potenza installata per la produzione di calore (acqua calda trasformazioni
+compresa) è inferiore a 20 W per m² di superficie di riferimento sostanziali
+energetico, oppure
+1.01.2011
+
+13
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+b)
+
+J.
+Eccezioni per
+riscaldamenti
+fissi all'aperto
+
+Riscaldamenti
+mobili all'aperto
+
+Piscine riscaldate
+all'aperto
+
+14
+
+Riscaldamenti all'aperto e di piscine esterne
+
+Art. 32
+Su richiesta motivata possono essere accordate eccezioni all'articolo 11
+della legge per l'installazione e la sostituzione o la modifica di un
+riscaldamento all'aperto se si dimostra che:
+a) la sicurezza di persone, animali e beni o la protezione di
+apparecchiature tecniche lo esige, e
+b) delle misure costruttive (in particolare messa a tetto) o delle misure
+d'esercizio (in particolare sgombero neve) sono impossibili o
+richiedono dei mezzi sproporzionati, e
+c) il riscaldamento all'aperto è dotato di una regolazione termica e
+igrometrica.
+Art. 33
+Per attestare l'ammissibilità dell'esercizio, i riscaldamenti mobili
+all'aperto conformemente all'articolo 11 capoverso 2 della legge devono
+essere provvisti di una vignetta.
+2
+Il gestore può ritirare gratuitamente una vignetta presso il comune, se
+dimostra di compensare le emissioni di CO2 provocate.
+3
+I gestori sprovvisti della comprova secondo l'articolo 11 capoverso 2
+della legge possono acquistare una vignetta presso il comune. Il prezzo
+viene stabilito dal Dipartimento competente e corrisponde ai costi per la
+compensazione delle emissioni di CO2. Con le entrate della vendita delle
+vignette i comuni acquistano i certificati necessari.
+4
+Il Dipartimento competente stabilisce i dettagli.
+1
+
+Art. 34
+Il riscaldamento di piscine all'aperto per mezzo di una pompa di calore è
+ammesso a condizione che il bacino sia equipaggiato con una copertura
+contro le perdite termiche.
+2
+Un bacino con meno di 8 m3 di capienza non è considerato come una
+piscina all'aperto ai sensi del capoverso 1.
+1
+
+K.
+Regolazione a
+distanza
+
+che soddisfano i requisiti dello standard MINERGIE o di uno
+standard comparabile.
+
+Edifici e abitazioni occupati saltuariamente
+
+Art. 35
+1
+Nelle abitazioni unifamiliari nuove che sono occupate in modo
+discontinuo, deve essere possibile una regolazione a distanza (per es.
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+tramite telefono, internet, SMS) su almeno due livelli di temperatura
+ambiente.
+2
+Nelle abitazioni plurifamiliari nuove che sono occupate in modo
+discontinuo, deve essere possibile una regolazione a distanza (per es.
+tramite telefono, internet, SMS) su almeno due livelli di temperatura
+ambiente per ogni appartamento.
+3
+Le stesse prescrizioni sono applicabili alle abitazioni unifamiliari quando
+si cambia il sistema di produzione del calore, o.alle abitazioni
+plurifamiliari in occasione di un risanamento delle installazioni di
+distribuzione del riscaldamento.
+
+L. Edifiici propri del Cantone
+Art. 36
+1
+I nuovi edifici devono raggiungere lo standard MINERGIE P, edizione Funzione di
+2009, oppure uno standard equivalente, nella misura in cui ciò è fattibile modello
+dal punto di vista tecnico e sostenibile economicamente.
+2
+Le modifiche rilevanti e le costruzioni annesse rilevanti devono
+raggiungere lo standard MINERGIE P, edizione 2009, oppure uno
+standard equivalente, nella misura tecnicamente fattibile dal punto di vista
+tecnico e economicamente sostenibile.
+3
+Gli edifici e le installazioni tecniche di proprietà del Cantone vanno
+gestite e mantenute in modo appropriato dal punto di vista energetico. Il
+Dipartimento competente rilascia le relative istruzioni, in particolare per
+gli apparecchi da utilizzare, l'illuminazione e i requisiti energetici al
+momento dell'acquisto.
+Art. 37
+Nel bando dei concorsi d'architettura per edifici cantonali vanno inserite Concorsi
+direttive sulla costruzione che tenga conto del consumo energetico e
+dell'ambiente. Nel valutare i progetti presentati, la giuria deve esaminare
+in che misura si è tenuto conto degli aspetti energetici ed ecologici. La
+giuria deve presentare una relativa graduatoria.
+
+1.01.2011
+
+15
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+2.
+Nuovi edifici con
+carattere
+esemplare
+
+Superficie di
+tamponamento
+
+Installazioni
+tecniche
+
+16
+
+MISURE PROMOZIONALI
+
+Art. 38
+Per nuovi edifici ed edifici sostitutivi con carattere esemplare possono
+essere versati sussidi conformemente all'articolo 18 della legge, se i
+seguenti presupposti sono soddisfatti:
+a) il fabbisogno termico dell'edificio è di almeno il 40 percento inferiore
+al valore limite della norma tecnica determinante per i nuovi edifici;
+b) l'edificio deve essere dotato di un impianto di ventilazione con
+sistema di recupero del calore;
+c) le esigenze delle norme determinanti relative al consumo di energia
+elettrica all'interno dell'edificio sono soddisfatte;
+d) le esigenze delle norme determinanti relative all'ermeticità della
+superficie di tamponamento sono soddisfatte;
+e) per i riscaldamenti ad aria calda il fabbisogno di calore specifico
+ammonta ad al massimo 10 W/m2 di superficie di riferimento
+energetico.
+Art. 39
+I sussidi conformemente all'articolo 19 della legge possono essere versati
+se il risanamento termotecnico della superficie di tamponamento avviene
+nell'ambito di un risanamento totale.
+2
+È dato un risanamento totale quando tutte e tre le superfici principali di
+un edificio (facciata, finestre, tetto/solaio) vengono rinnovate
+contemporaneamente e se soddisfano le esigenze energetiche
+conformemente all'allegato 10.
+1
+
+Art. 40
+1
+Tra le installazioni tecniche per il riscaldamento di locali e per l'acqua
+calda sanitaria aventi diritto a sussidi conformemente agli articoli 20 e 22
+della legge, rientrano in particolare le pompe termiche e i riscaldamenti a
+legna. Gli impianti termo-fotovoltaici e gli scaldaacqua a pompa di calore
+sottostanno a una regolamentazione particolare.
+2
+Nel caso di impianti per la produzione del calore, solo il sistema di
+riscaldamento principale ha diritto a sussidi. La potenza termica va fornita
+con almeno il 75 percento di energia rinnovabile.
+3
+Quali misure per l'incremento dell'efficienza energetica valgono in
+particolare l'installazione o la sostituzione di un impianto di aerazione
+controllata.
+4
+Possono essere versati sussidi a condizione che due delle tre superfici
+principali (facciata, finestre, tetto/solaio) dell'edificio in questione
+raggiungano i requisiti conformemente all'allegato 11.
+
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+Quale condizione per il versamento di sussidi promozionali può essere
+richiesta una comprova della garanzia della qualità. Per impianti con una
+potenza termica superiore ai 70 kW può essere richiesta una gestione della
+qualità supplementare.
+
+5
+
+Art. 41
+Alle condizioni dell'articolo 40 possono esssere versati sussidi anche a Rete di
+una rete di teleriscaldamento e ai relativi allacciamenti, se l'installazione teleriscaldamento
+per la produzione del calore fornisce una potenza termica di almeno 70
+kW, di cui una quota pari ad almeno il 75 percento viene coperta con
+energie rinnovabili.
+2
+Se la rete di teleriscaldamento viene alimentata tramite calore residuo di
+termovalorizzazione, affinché possano essere versati sussidi la potenza
+termica deve essere coperta per almeno il 50 percento con energie
+rinnovabili
+3
+Per il calcolo della potenza termica è determinante unicamente il
+consumo di calore degli edifici esistenti.
+1
+
+Art. 42
+Per quanto riguarda il diritto a sussidi, gli edifici e gli impianti tecnici Edifici e impianti
+tecnici esistenti
+sono considerati esistenti se sono stati realizzati oltre cinque anni prima.
+Art. 43
+1
+Possono essere versati sussidi conformemente all'articolo 20 della legge Impianti termoe
+a impianti termo-fotovoltaici e a scaldaacqua a pompa di calore per la fotovoltaici
+scaldaacqua a
+produzione di acqua calda sanitaria e per supporto al riscaldamento, pompa di calore
+indipendentemente dalla qualità energetica dell'edificio in questione.
+2
+La superficie assorbente di impianti termo-fotovoltaici deve ammontare
+ad almeno 4 m2. Essa non può oltrepassare il 7 percento della superficie di
+riferimento energetico.
+3
+Quale condizione per il versamento di sussidi promozionali può essere
+richiesta una comprova della garanzia della qualità.
+Art. 44
+I sussidi per provvedimenti a impianti in processi artigianali e industriali Miglioramenti
+di
+conformemente all'articolo 21 della legge possono essere versati a dell'indice
+utilizzazione
+condizione che l'indice di utilizzazione venga aumentato del 25 percento
+tramite miglioramenti tecnici.
+Art. 45
+1
+Conformemente all'articolo 18 della legge, ai nuovi edifici con carattere Limiti
+contributivi
+esemplare vengono versati sussidi fino a 100 000 franchi.
+
+1.01.2011
+
+17
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+Conformemente all'articolo 19 della legge, per misure che interessano la
+superficie di tamponamento vengono versati sussidi fino a 100 000
+franchi.
+3
+Conformemente agli articoli 20 e 22 della legge vengono versati i
+seguenti sussidi:
+a) per misure a impianti tecnici, fino a 200 000 franchi;
+b) per impianti termo-fotovoltaici e per scaldaacqua a pompa di calore,
+fino a 50 000 franchi;
+c) per reti di teleriscaldamento, fino a 100 000 franchi.
+4
+Conformemente all'articolo 21 della legge, ai miglioramenti dell'indice
+di utilizzazione vengono versati sussidi fino a 100 000 franchi.
+2
+
+Disposizioni
+esecutive
+
+Art. 46
+Il Dipartimento competente stabilisce i dettagli dei programmi
+promozionali.
+
+3.
+
+Compiti
+dell'UEnTr
+
+Art. 47
+1
+L'Ufficio dell'energia e dei trasporti provvede a informare l'opinione
+pubblica in merito alle questioni energetiche e assicura la consulenza in
+materia energetica, come pure la formazione e il perfezionamento
+professionale degli specialisti conformemente all'articolo 32 della legge.
+2
+Esso su richiesta consiglia i comuni nell'esecuzione delle disposizioni
+sull'energia, nell'istituzione e nella gestione di centri regionali di
+consulenza energetica nonché in questioni energetiche generali.
+
+IV.
+Competenze
+
+Contenuto della
+domanda di
+costruzione
+
+18
+
+INFORMAZIONE, CONSULENZA,
+PERFEZIONAMENTO PROFESSIONALE
+
+Esecuzione
+
+Art. 48
+1
+Il Dipartimento competente decide in merito alla concessione di sussidi
+secondo le disposizioni di promozione della legge.
+2
+La competenza per l'esecuzione di procedure secondo il titolo V. della
+legge, segnatamente per il perseguimento e il giudizio di contravvenzioni,
+spetta in affari cantonali all'Ufficio dell'energia e dei trasporti.
+Art. 49
+1
+Assieme alla domanda di costruzione vanno inoltrati i certificati
+energetici sulla base degli aiuti per l'esecuzione di cui all'appendice 1.
+2
+La domanda di costruzione deve contenere i dati energetici per
+l'accertamento del fabbisogno energetico atteso, rilevanti per oggetto. Per
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+i risanamenti energetici va inoltre indicato il cambiamento atteso del
+fabbisogno energetico.
+2
+Il Dipartimento competente stabilisce i dettagli.
+Art. 50
+1
+Dopo la conclusione dei lavori autorizzati, i comuni procedono a un Compiti esecutivi
+comunali
+collaudo.
+2
+Essi possono far verificare i certificati energetici richiesti dall'articolo
+49, nonché quanto constatato riguardo all'edificio. Il richiedente deve
+assumersi le spese per la verifica da lui provocate.
+3
+Il proprietario deve colmare le lacune contestate a proprie spese entro un
+termine adeguato.
+Art. 51
+1
+Le autorità competenti per il rilascio della licenza edilizia raccolgono i Rilevamento dei
+dati energetici rilevanti del parco immobiliare della propria regione, dati di base
+comunicati dai richiedenti conformemente all'articolo 49 capoverso 2.
+2
+Esse inoltrano periodicamente i dati raccolti all'Ufficio dell'energia e dei
+trasporti.
+3
+Il Dipartimento competente stabilisce i dettagli.
+Art. 52
+Gli incarichi del Cantone a terzi allo scopo di delegare compiti esecutivi, Delega di compiti
+in particolare nei settori del monitoraggio energetico, dell'esame di esecutivi a privati
+domande di promozione, della consulenza energetica, nonché della
+formazione e del perfezionamento professionale, vengono distribuiti
+dall'Ufficio dell'energia e dei trasporti.
+Art. 53
+La presente ordinanza entra in vigore il 1° gennaio 2011.
+
+1.01.2011
+
+Entrata in vigore
+
+19
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 1
+Aiuti per l'esecuzione della CDCE e della EnFK
+(art. 3 e 49 OGE)
+Numero
+
+Titolo dell'aiuto per l'esecuzione
+
+EN-1
+EN-2
+EN-3
+EN-4
+EN-5
+EN-6
+EN-7
+EN-8
+EN-9
+
+Parte massima di energia non rinnovabile per nuovi edifici
+Protezione termica degli edifici
+Riscaldamento e acqua calda sanitaria
+Impianti di ventilazione
+Raffreddamento, umidificazione e deumidificazione
+Locali frigoriferi
+Serre riscaldate
+Coperture pressostatiche
+Recupero del calore residuo nelle installazioni per la produzione di
+energia elettrica
+Riscaldamenti all'aperto
+Piscine esterne riscaldate
+Energia elettrica - Parte illuminazione
+Energia elettrica - Parte ventilazione/climatizzazione
+Conteggio individuale delle spese di riscaldamento e di acqua calda
+Grandi consumatori
+Residenze secondarie / edifici e abitazioni occupati saltuariamente
+
+EN-10
+EN-11
+EN-12
+EN-13
+EN-14
+EN-15
+EN-16
+
+20
+
+1.01.2011
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 2
+Valori limite dei coefficienti di trasmissione termica U per i nuovi
+edifici
+(art. 7 OGE)
+
+Elemento involucro
+contro
+
+Valori limite Uli in W/m2K
+con giustificativo dei ponti
+termici
+
+Valori limite Uli in W/m2K
+senza giustificativo dei ponti
+termici
+
+esterno o
+interrati a
+meno di 2 m
+
+esterno o
+interrati a
+meno di 2 m
+
+locali non
+riscaldati o
+interrati a
+più di 2 m
+
+locali non
+riscaldati o
+interrati a più
+di 2 m
+
+elementi
+Elementi opachi
+0,20
+
+0,25
+0,28
+
+0,17
+
+0,25
+
+Elementi opachi con
+sistema di
+riscaldamento
+integrato
+
+0,20
+
+0,25
+
+0,17
+
+0,25
+
+Finestre, porte vetrate
+e porte
+
+1,30
+
+1,60
+
+1,30
+
+1,60
+
+Finestre con corpi
+riscaldanti anteposti
+
+1,00
+
+1,30
+
+1,00
+
+1,30
+
+Porte oltre i 6 m2
+
+1,70
+
+2,00
+
+1,70
+
+2,00
+
+Cassonetti degli
+avvolgibili
+
+0,50
+
+0,50
+
+0,50
+
+0,50
+
+-
+
+tetto, soffitto
+
+-
+
+muro, pavimento
+
+1.01.2011
+
+21
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Coefficiente di trasmissione termica lineare Ψ
+Tipo 1 parti aggettanti, come balconi o gronde
+Tipo 2 interruzione dell'isolante termico causato da pareti,
+pavimenti o soffitti
+Tipo 3 interruzione dell'isolante termico dovuto a spigoli
+verticali o orizzontali
+Tipo 5 collegamento di finestre
+Coefficiente di trasmissione termica puntuale χ
+Elemento puntuale che attraversa l'isolante termico
+
+22
+
+Valori
+limiteW/m K
+0,30
+0,20
+0,20
+0,10
+Valori
+limiteW/K
+0,30
+
+1.01.2011
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 3
+Valori limite dei coefficienti di trasmissione termica U per le
+trasformazioni e i cambiamenti di destinazione
+(art. 7 OGE)
+Valori limite Uli in W/m2K
+Elemento involucro esterno o interrati a meno di
+contro
+2m
+
+locali non riscaldati o
+interrati a più di 2 m
+
+elementi
+Elementi opachi
+0,25
+0,25
+
+0,28
+0,30
+
+Elementi opachi con
+sistema di
+riscaldamento integrato
+
+0,25
+
+0,28
+
+Finestre, porte vetrate e
+porte
+
+1,30
+
+1,60
+
+Finestre con corpi
+riscaldanti anteposti
+
+1,00
+
+1,30
+
+Porte oltre i 6 m2
+
+1,70
+
+2,00
+
+Cassonetti degli
+avvolgibili
+
+0,50
+
+0,50
+
+1.01.2011
+
+23
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 4
+Valori limite del fabbisogno annuo di calore per il riscaldamento degli
+edifici nuovi, trasformati o con cambiamenti di destinazione
+(art. 7 OGE)
+Valori limite per i fabbisogni annui di calore per il riscaldamento (per una
+temperatura media annuale di 8.5 °C)
+Categoria di edificio
+
+Valori limite per nuovi
+edifici
+
+Valori limite per le
+trasformazioni o i
+cambiamenti di
+destinazione
+
+Qh,li0MJ/m ΔQh,liMJ/m2
+
+Qh,li
+trasformazioni/cambio di
+destinazioneMJ/m2
+
+2
+
+24
+
+I
+
+Abitazioni
+plurifamiliari
+
+55
+
+65
+
+II
+
+Abitazioni
+monofamiliari
+
+65
+
+65
+
+III
+
+Amministrazione
+
+65
+
+85
+
+AI
+
+Scuole
+
+70
+
+70
+
+V
+
+Negozi
+
+50
+
+65
+
+VI
+
+Ristoranti
+
+95
+
+75
+
+VII
+
+Locali di ritrovo
+
+95
+
+75
+
+VIII
+
+Ospedali
+
+80
+
+80
+
+IX
+
+Industrie
+
+60
+
+70
+
+X
+
+Depositi
+
+60
+
+70
+
+XI.
+
+Impianti sportivi
+
+75
+
+70
+
+XII
+
+Piscine coperte
+
+70
+
+90
+
+1,25 * Qh,li edifici nuovi
+
+1.01.2011
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 5
+Stazioni climatologiche alle quali i singoli comuni devono fare
+riferimento per la comprova del sistema
+(art. 7 OGE)
+I comuni del Cantone dei Grigioni sono assegnati a una delle 6 stazioni
+climatologiche (Coira, Davos, Disentis, Samedan, Scuol e Robbia) I dati
+climatici delle singole stazioni sono contenuti nel promemoria SIA 2028
+"Klimadaten für Bauphysik, Energie- und Gebäudetechnik", edizione
+2008.
+
+Comune/Luogo
+
+Stazione
+
+Comune/Luogo
+
+Stazione
+
+Almens
+
+Coira
+
+Brusio
+
+Robbia
+
+Alvaneu
+
+Davos
+
+Buseno
+
+Robbia
+
+Alvaschein
+
+Davos
+
+Calfreisen
+
+Coira
+
+Andeer
+
+Davos
+
+Cama
+
+Robbia
+
+Andiast
+
+Disentis
+
+Castaneda
+
+Robbia
+
+Ardez
+
+Scuol
+
+Casti-Wergenstein
+
+Davos
+
+Arosa
+
+Davos
+
+Castiel
+
+Davos
+
+Arvigo
+
+Robbia
+
+Castrisch
+
+Disentis
+
+Avers
+
+Davos
+
+Cauco
+
+Robbia
+
+Bergün/Bravuogn
+
+Davos
+
+Cazis
+
+Coira
+
+Bever
+
+Samedan
+
+Celerina/Schlarigna
+
+Samedan
+
+Bivio
+
+Davos
+
+Coira
+
+Coira
+
+Bonaduz
+
+Coira
+
+Churwalden
+
+Davos
+
+Braggio
+
+Robbia
+
+Conters i.P.
+
+Davos
+
+Bregaglia
+
+Robbia
+
+Cumbel
+
+Disentis
+
+Breil/Brigels
+
+Disentis
+
+Cunter
+
+Davos
+
+Brienz/Brinzauls
+
+Davos
+
+Davos
+
+Davos
+
+1.01.2011
+
+25
+
+820.210
+
+26
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Comune/Luogo
+
+Stazione
+
+Comune/Luogo
+
+Stazione
+
+Degen
+
+Disentis
+
+Jenaz
+
+Coira
+
+Disentis/Mustér
+
+Disentis
+
+Jenins
+
+Coira
+
+Domat/Ems
+
+Coira
+
+Klosters-Serneus
+
+Davos
+
+Donat
+
+Davos
+
+Küblis
+
+Davos
+
+Duvin
+
+Disentis
+
+Laax
+
+Disentis
+
+Falera
+
+Disentis
+
+Ladir
+
+Disentis
+
+Fanas
+
+Coira
+
+Langwies
+
+Davos
+
+Felsberg
+
+Coira
+
+Lantsch/Lenz
+
+Davos
+
+Ferrera
+
+Davos
+
+Lavin
+
+Scuol
+
+Fideris
+
+Coira
+
+Leggia
+
+Robbia
+
+Filisur
+
+Davos
+
+Stipendio
+
+Davos
+
+Fläsch
+
+Coira
+
+Lostallo
+
+Robbia
+
+Flerden
+
+Coira
+
+Lüen
+
+Davos
+
+Flims
+
+Disentis
+
+Lumbrein
+
+Disentis
+
+Ftan
+
+Scuol
+
+Luven
+
+Disentis
+
+Furna
+
+Coira
+
+Luzein
+
+Coira
+
+Fürstenau
+
+Coira
+
+Madulain
+
+Samedan
+
+Grono
+
+Robbia
+
+Maienfeld
+
+Coira
+
+Grüsch
+
+Coira
+
+Maladers
+
+Coira
+
+Guarda
+
+Scuol
+
+Malans
+
+Coira
+
+Haldenstein
+
+Coira
+
+Marmorera
+
+Davos
+
+Hinterrhein
+
+Davos
+
+Masein
+
+Coira
+
+Igis
+
+Coira
+
+Mastrils
+
+Coira
+
+Ilanz
+
+Disentis
+
+Mathon
+
+Davos
+
+1.01.2011
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Comune/Luogo
+
+Stazione
+
+Comune/Luogo
+
+Stazione
+
+Medel/Lucmagn:
+
+Disentis
+
+Rothenbrunnen
+
+Coira
+
+Mesocco
+
+Robbia
+
+Roveredo
+
+Robbia
+
+Molinis
+
+Davos
+
+Rueun
+
+Disentis
+
+Mon
+
+Davos
+
+Ruschein
+
+Disentis
+
+Morissen
+
+Disentis
+
+San Vittore
+
+Robbia
+
+Mulegns
+
+Davos
+
+St. Antönien
+
+Davos
+
+Mundaun
+
+Disentis
+
+St. Martin
+
+Disentis
+
+Mutten
+
+Davos
+
+St. Moritz
+
+Samedan
+
+Nufenen
+
+Davos
+
+St. Peter-Pagig:
+
+Davos
+
+Obersaxen
+
+Disentis
+
+Sta. Maria i.C.
+
+Robbia
+
+Paspels
+
+Coira
+
+Saas i.P.
+
+Davos
+
+Peist
+
+Davos
+
+Safien
+
+Disentis
+
+Pigniu
+
+Disentis
+
+Sagogn
+
+Disentis
+
+Pitasch
+
+Disentis
+
+Salouf
+
+Davos
+
+Pontresina
+
+Samedan
+
+Samedan
+
+Samedan
+
+Poschiavo
+
+Robbia
+
+Samnaun
+
+Scuol
+
+Pratval
+
+Coira
+
+Savognin
+
+Davos
+
+La Punt Chamues-ch
+
+Samedan
+
+S-chanf
+
+Samedan
+
+Ramosch
+
+Scuol
+
+Scharans
+
+Coira
+
+Rhäzüns
+
+Coira
+
+Schiers
+
+Coira
+
+Riein
+
+Disentis
+
+Schlans
+
+Disentis
+
+Riom-Parsonz
+
+Davos
+
+Schluein
+
+Disentis
+
+Rodels
+
+Coira
+
+Schmitten
+
+Davos
+
+Rongellen
+
+Davos
+
+Schnaus
+
+Disentis
+
+Rossa
+
+Robbia
+
+Scuol
+
+Scuol
+
+1.01.2011
+
+27
+
+820.210
+
+28
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Comune/Luogo
+
+Stazione
+
+Comune/Luogo
+
+Stazione
+
+Seewis i.P.
+
+Coira
+
+Trimmis
+
+Coira
+
+Selma
+
+Robbia
+
+Trin
+
+Disentis
+
+Sent
+
+Scuol
+
+Trun
+
+Disentis
+
+Sevgein
+
+Disentis
+
+Tschappina
+
+Coira
+
+Siat
+
+Disentis
+
+Tschiertschen-Praden Davos
+
+Sils i.D.
+
+Coira
+
+Tschlin
+
+Scuol
+
+Sils i.E./Segl
+
+Samedan
+
+Tujetsch
+
+Disentis
+
+Silvaplana
+
+Samedan
+
+Untervaz
+
+Coira
+
+Soazza
+
+Robbia
+
+Urmein
+
+Coira
+
+Splügen
+
+Davos
+
+Val Monastero
+
+Scuol
+
+Stierva
+
+Davos
+
+Valendas
+
+Disentis
+
+Sufers
+
+Davos
+
+Vals
+
+Disentis
+
+Sumvitg
+
+Disentis
+
+Valzeina
+
+Coira
+
+Sur
+
+Davos
+
+Vaz/Obervaz
+
+Davos
+
+Suraua
+
+Disentis
+
+Vella
+
+Disentis
+
+Surava
+
+Davos
+
+Verdabbio
+
+Robbia
+
+Susch
+
+Scuol
+
+Versam
+
+Disentis
+
+Tamins
+
+Coira
+
+Vignogn
+
+Disentis
+
+Tarasp
+
+Scuol
+
+Vrin
+
+Disentis
+
+Tenna
+
+Disentis
+
+Waltensburg/Vuorz
+
+Disentis
+
+Thusis
+
+Coira
+
+Zernez
+
+Scuol
+
+Tiefencastel
+
+Davos
+
+Zillis-Reischen
+
+Davos
+
+Tinizong-Rona
+
+Davos
+
+Zizers
+
+Coira
+
+Tomils:
+
+Coira
+
+Zuoz
+
+Samedan
+
+1.01.2011
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 6
+Spessore minimo dell'isolamento termico
+accumulatori d'acqua calda o di calore
+(art. 16 OGE)
+Capacità in litri
+
+Spessore dell'isolante
+termico
+
+da λ > 0,03 W/mK
+fino aλ ≤ 0,05
+W/mK
+Fino a 400
+400 – 2000
+> 2000
+
+1.01.2011
+
+110 mm
+130 mm
+160 mm
+
+di
+
+scaldaacqua
+
+e
+
+Spessore dell'isolante
+termico
+con λ ≤ 0,03 W/mK
+
+90 mm
+100 mm
+120 mm
+
+29
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 7
+Spessore minimo dell'isolamento termico
+riscaldamento e dell'acqua calda sanitaria
+(art. 17 OGE)
+
+30
+
+delle
+
+tubazioni
+
+di
+
+Diametro del
+tubo [DN]
+
+Pollici
+
+da λ > 0,03 W/mK
+fino aλ ≤ 0,05
+W/mK
+
+con λ ≤ 0,03 W/mK
+
+10 - 15
+20 - 32
+40 - 50
+65 - 80
+100 - 150
+175 - 200
+
+3/8" - 1/2"
+3/4" - 1/4"
+11/2" - 2"
+21/2" - 3"
+
+40 mm
+50 mm
+60 mm
+80 mm
+100 mm
+120 mm
+
+30 mm
+40 mm
+50 mm
+60 mm
+80 mm
+80 mm
+
+4" - 6"
+7" - 8"
+
+1.01.2011
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+820.210
+
+Appendice 8
+Valori Uc massimi per le tubazioni interrate
+(art. 17 OGE)
+DN
+
+20
+25
+32
+40
+50
+65
+80
+100 125 150 175 200
+3/4"
+1" 5/4" 11/2
+2" 21/2
+3"
+4"
+5"
+6"
+7"
+8"
+"
+"
+
+Tubi rigidi [W/mK]
+0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
+
+Tubi flessibili e doppi tubi [W/mK]
+0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38
+
+1.01.2011
+
+0,40
+
+31
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 9
+Spessori minimi d'isolamento per i canali d'aerazione, condotte e
+apparecchi d'aerazione e di climatizzazione
+(art. 20 OGE)
+
+32
+
+Differenza di temperatura in K rispetto alla
+temperatura di calcolo
+
+5
+
+10
+
+15 o più
+
+Spessore isolante in mm da λ > 0,03 W/mK
+fino a λ ≤ 0,05 W/mK
+
+30
+
+60
+
+100
+
+1.01.2011
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 10
+Valori limite dei coefficienti di trasmissione termica U per sussidi
+promozionali alla superficie di tamponamento
+(art. 39 OGE)
+Valori limite Uli in W/m2K
+Elemento involucro esterno o interrati a meno di
+contro
+2m
+
+locali non riscaldati o
+interrati a più di 2 m
+
+elementi
+Elementi opachi
+
+Finestre, Uvetro
+
+1.01.2011
+
+0,20
+0,20
+
+0,25
+0,25
+
+0,70
+
+0,70
+
+33
+
+820.210
+
+Ordinanza sull'energia del Cantone dei Grigioni (OGE)
+
+Appendice 11
+Valori limite dei coefficienti di trasmissione termica U per sussidi
+promozionali a impianti tecnici
+(art. 40 OGE)
+Valori limite Uli in W/m2K
+Elemento involucro esterno o interrati a meno di
+contro
+2m
+
+locali non riscaldati o
+interrati a più di 2 m
+
+elementi
+Elementi opachi
+
+Finestre, Uvetro
+
+34
+
+0,30
+0,30
+
+0,40
+0,40
+
+1,20
+
+1,20
+
+1.01.2011
