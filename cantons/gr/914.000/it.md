@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.000"
 title: "Veterinärgesetz"
 lang: "it"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/40408/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40411/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7814"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ protezione degli animali, sulle professioni veterinarie, sul commercio del
 2) CSC 110.100
 3) Pagina 81
 
-1.1.2009
+1.1.2011
 
 1
 
@@ -117,7 +117,7 @@ veterinari, nonché delle professioni veterinarie;
 e) il coordinamento dei corsi d'istruzione e complementari per i
 commercianti di bestiame;
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -168,7 +168,7 @@ Art. 9
 I periti di stima fissano di regola le indennità per perdite di animali che Periti di stima
 vengono versate nel quadro della lotta contro le epizoozie.
 
-1.1.2009
+1.1.2011
 
 3
 
@@ -233,7 +233,7 @@ esercitato legalmente la propria attività. Deve fornire in ogni momento
 informazioni all'Ufficio sulla propria attività. Per il resto essa è equiparata
 ai titolari di autorizzazione.
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -291,7 +291,7 @@ terapeutici e sulla protezione degli animali.
 Art. 18
 Ai titolari di un'autorizzazione all'esercizio di altre professioni veterinarie Attività vietate
 è espressamente vietato:
-1.1.2009
+1.1.2011
 
 5
 
@@ -339,12 +339,12 @@ il rilascio dell'autorizzazione. Esso può disciplinare gli ulteriori
 presupposti per il rilascio e la revoca dell'autorizzazione e per l'esercizio
 della professione.
 Art. 20
-L’autorizzazione deve essere revocata se:
+L'autorizzazione deve essere revocata se:
 a) non sussistono più i presupposti di cui all'articolo 19;
 b) sono stati violati in modo grave o ripetutamente il dovere
 professionale e l'obbligo di diligenza o disposizioni legali.
 2
-L’autorizzazione può venire revocata totalmente o parzialmente, nonché
+L'autorizzazione può venire revocata totalmente o parzialmente, nonché
 per un periodo determinato o indeterminato.
 1
 
@@ -361,7 +361,7 @@ comunicare immediatamente al veterinario ufficiale competente tutti i casi
 in cui essi riconoscano i sintomi di una malattia contagiosa soggetta a
 notifica.
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -423,7 +423,7 @@ raccolta
 sotto refrigerazione fino al trasporto. I comuni sono responsabili per il
 trasporto.
 
-1.1.2009
+1.1.2011
 
 7
 
@@ -504,7 +504,7 @@ raccolta.
 
 1
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -564,7 +564,7 @@ Il Governo stabilisce gli importi nei limiti dei contributi stabiliti al
 capoverso 1.
 1
 
-1.1.2009
+1.1.2011
 
 9
 
@@ -639,7 +639,7 @@ gli organi della polizia epizootica del comune.
 2
 In caso di propagazione estesa o di grave pericolo di epizoozia le
 decisioni vengono comunicate al comune responsabile per la rispettiva
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -692,7 +692,7 @@ principio
 valore di stima per gli animali a unghia fessa e i cavalli e il 70 percento
 per gli altri animali.
 
-1.1.2009
+1.1.2011
 
 11
 
@@ -752,7 +752,7 @@ raccolta per l'eliminazione dei sottoprodotti di origine animale o di
 altri impianti che servono alla lotta contro le epizoozie e al
 mantenimento della salute degli animali da reddito.
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -807,7 +807,7 @@ giornaliere e rimborsi spese adeguati.
 
 1) CSC 914.100
 
-1.1.2009
+1.1.2011
 
 13
 
@@ -870,7 +870,7 @@ malattie contagiose l'Ufficio è autorizzato a disporre l'annullamento o la
 sospensione temporanea di mercati di bestiame, di mercati di bestiame da
 macello, di fiere ed esposizioni di bestiame.
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
@@ -932,7 +932,7 @@ Art. 59
 I comuni, i veterinari, i controllori delle carni, la Polizia cantonale, gli 2. Obbligo di
 organi di vigilanza sulla caccia, nonché gli altri organi della polizia sostegno
 
-1.1.2009
+1.1.2011
 
 15
 
@@ -1008,13 +1008,14 @@ Le spese dell'esame comportamentale e di eventuali altri esami vengono
 addebitate al detentore, qualora dall'esame risulti che l'animale è
 pericoloso per la collettività.
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 
 914.000
 
 Art. 66
+1
 L'Ufficio dispone i provvedimenti necessari per rendere sicuri animali 3. Provvedimenti
 pericolosi. Esso può in particolare disporre che:
 a) il detentore frequenti corsi o formazioni;
@@ -1035,8 +1036,6 @@ indennizzo alcuno;
 i) l'animale venga soppresso senza dover indennizzo alcuno.
 2
 Le spese del provvedimento vengono addebitate al detentore.
-1
-
 Art. 67
 1
 Gli organi comunali devono prendere in custodia gli animali senza Animali senza
@@ -1063,7 +1062,7 @@ In tutti i casi in cui i sussidi cantonali costituiscono il presupposto per Suss
 sussidi federali, vale la regola secondo cui il Cantone concede i sussidi cantonali
 dovuti in base alla legislazione federale.
 
-1.1.2009
+1.1.2011
 
 17
 
@@ -1137,7 +1136,7 @@ Art. 75
 Il Governo può delegare i seguenti compiti a terzi o svolgerli in
 collaborazione con altri servizi statali:
 
-1.1.2009
+1.1.2011
 
 Legge sulla veterinaria (LVet)
 a)
@@ -1170,39 +1169,61 @@ franchi.
 2
 Le attrezzature, gli apparecchi e le sostanze che servono ad un esercizio
 illecito della professione vengono sequestrati senza indennizzo.
+Art. 76a 1)
+1
+2. Pericolo per
+È punito con la multa chi:
+causa di animali
+a) non custodisce a dovere un animale selvatico o pericoloso;
+b) crea un pericolo per persone o cose aizzando, spaventando o mettendo in libertà abusivamente degli animali;
+c) aizza un animale contro persone o altri animali;
+d) non trattiene un animale che si trova sotto la sua vigilanza da attacchi
+a persone o altri animali.
+2
+In presenza di un'infrazione contro il capoverso 1, l'Ufficio può disporre
+la soppressione dell'animale.
 Art. 77
-Chi viola intenzionalmente o per negligenza la presente legge o atti 2. Altre infrazioni
-normativi cantonali o comunali basati su di essa, è punito con una multa
+Chi viola intenzionalmente o per negligenza la presente legge o atti 3. Altre 2)
+normativi cantonali o comunali basati su di essa, è punito con una multa infrazioni
 fino a 20 000 franchi.
 Art. 78
-Se l’infrazione è commessa nella gestione degli affari di una persona Persone
+Se l'infrazione è commessa nella gestione degli affari di una persona Persone
 e
 giuridica, di una società in nome collettivo o in accomandita, di una ditta giuridiche
 società
 individuale o di una comunità di persone senza personalità giuridica, o
-altrimenti nell’esercizio di incombenze d’affari o di servizio per terze
-persone, sono applicabili le disposizioni in materia del diritto penale
-amministrativo federale.
-Art. 79
-Le infrazioni alla presente legge o ad atti normativi basati su di essa Prescrizione
-cadono in prescrizione dopo due anni dalla conclusione dell'azione
-passibile di pena. La prescrizione assoluta subentra dopo cinque anni. La
-pena in seguito a infrazione cade in prescrizione dopo cinque anni.
-Art. 80
-Le contravvenzioni alla presente legge, alle sue disposizioni esecutive 1), Competenza e
-nonché alla relativa legislazione federale di rango superiore vengono procedura
-giudicate dall'autorità amministrativa cantonale competente in base alle
-1) CSC 914.100
+1) Introduzione giusta numero 29 dell'appendice LACPP, FUC 2010, 2473; entrata
 
-1.1.2009
+in vigore il 1° gennaio 2011
+2) Testo giusta numero 29 dell'appendice LACPP, FUC 2010, 2473; entrato in
+
+vigore il 1° gennaio 2011
+1.1.2011
 
 19
 
 914.000
 
 Legge sulla veterinaria (LVet)
-disposizioni della legge sulla giustizia penale 1) concernenti la procedura
-penale dinanzi ad autorità amministrative.
+altrimenti nell'esercizio di incombenze d'affari o di servizio per terze
+persone, sono applicabili le disposizioni in materia del diritto penale
+amministrativo federale.
+
+Prescrizione
+
+Competenza e
+procedura
+
+Art. 79
+Le infrazioni alla presente legge o ad atti normativi basati su di essa
+cadono in prescrizione dopo due anni dalla conclusione dell'azione
+passibile di pena. La prescrizione assoluta subentra dopo cinque anni. La
+pena in seguito a infrazione cade in prescrizione dopo cinque anni.
+Art. 80 1)
+Le contravvenzioni alla presente legge, alle sue disposizioni esecutive,
+nonché alla relativa legislazione federale di rango superiore vengono
+giudicate dall'autorità amministrativa cantonale competente in base alle
+disposizioni concernenti la procedura penale dinanzi ad autorità amministrative.
 
 XIII. Disposizioni finali
 Abrogazione del
@@ -1210,9 +1231,6 @@ diritto previgente
 
 Disposizioni
 transitorie
-
-Referendum,
-entrata in vigore
 
 Art. 81
 Con l'entrata in vigore della presente legge viene abrogata la legge sulla
@@ -1232,17 +1250,32 @@ Se una persona sospende l'attività che ha esercitato legalmente senza
 autorizzazione prima dell'entrata in vigore della presente legge, in caso di
 ripresa della propria attività deve richiedere un'autorizzazione
 conformemente agli articoli 13 e segg. della presente legge.
-Art. 83
-La presente legge è soggetta a referendum facoltativo 3).
-2
-Il Governo stabilisce la data dell'entrata in vigore 4) della presente legge.
-1
 
-1) CSC 350.100
+1) Testo giusta numero 29 dell'appendice LACPP, FUC 2010, 2474; entrato in
+
+vigore il 1° gennaio 2011
 2) AGS 1994, 3126
-3) Il termine di referendum è scaduto inutilizzato il 12 dicembre 2007
-4) Posta in vigore il 1° dicembre 2008 con DG dell'11 novembre 2008.
 
 20
 
-1.1.2009
+1.1.2011
+
+Legge sulla veterinaria (LVet)
+
+Art. 83
+1
+La presente legge è soggetta a referendum facoltativo 1).
+2
+Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
+
+914.000
+
+Referendum,
+entrata in vigore
+
+1) Il termine di referendum è scaduto inutilizzato il 12 dicembre 2007
+2) Posta in vigore il 1° dicembre 2008 con DG dell'11 novembre 2008.
+
+1.1.2011
+
+21
