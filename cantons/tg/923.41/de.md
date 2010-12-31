@@ -3,152 +3,101 @@ jurisdiction: "TG"
 number: "923.41"
 title: "Verordnung des Regierungsrates zur Unterseefischereiordnung"
 lang: "de"
-version: "2009-02-28"
-source: "https://www.lexfind.ch/tolv/90521/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.41/versions/739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18225"
-format: "pdf"
+format: "lexwork"
 ---
 
 923.41
 
-Verordnung des Regierungsrates zur
-Unterseefischereiordnung 1)
-vom 11. Januar 1982
+Verordnung des Regierungsrates zur Unterseefischereiordnung[^1]
 
-§ 1 2)
-Die Gebühren für die Erteilung der Fischerkarten für die Fischerei im
-Untersee und Seerhein sowie die Fischereiabgaben werden wie folgt festgesetzt:
-Berufsfischerkarte A
-Berufsfischerkarte B
-Fischer-Gehilfenkarte
-Sportfischer-Jahreskarte
-Sportfischer-Monatskarte
+vom 11.01.1982 (Stand 01.01.2011)
 
-Gebühr Fr.
+###### § 1 \* Patentgebühren und Fischereiabgaben
 
-Fischereiabgabe Fr.
+<sup>1</sup> Die Gebühren für die Erteilung der Fischerkarten für die Fischerei im Untersee und Seerhein sowie die Fischereiabgaben werden wie folgt festgesetzt:
 
-250.–
-0 75.–
-0 20.–
-0 70.–
-030.–
+| Fischerkarte | Gebühr Fr. | Fischereiabgabe Fr. |
+|---|---|---|
+| Berufsfischerkarte A | 250.– | 250.– |
+| Berufsfischerkarte B | 75.– | 75.– |
+| Fischer-Gehilfenkarte | 20.– | –.– |
+| Sportfischer-Jahreskarte | 70.– | 50.– |
+| Sportfischer-Monatskarte | 30.– | 20.– |
 
-250.–
-075.–
-00–.–
-050.–
-020.–
+###### § 1a \* Sportfischerei
 
-§ 1a 2)
-3)1 Das Hältern von gefangenen Felchen, Forellen, Äschen, Barschen und
-Zandern ist untersagt.
-4)2 Es dürfen nicht mehr als 10 Felchen und 50 Barsche pro Patentinhaber
-im Boot mitgeführt werden.
-3
-Das Filetieren von gefangenen Fischen auf dem See ist verboten.
+<sup>1</sup> Das Hältern von gefangenen Felchen, Forellen, Äschen, Barschen und Zandern ist untersagt.[^2]. \*
 
-Patentgebühren
-und Fischereiabgaben
+<sup>2</sup> Es dürfen nicht mehr als 10 Felchen und 50 Barsche pro Patentinhaber im Boot mitgeführt werden[^3].
 
-Sportfischerei
+<sup>3</sup> Das Filetieren von gefangenen Fischen auf dem See ist verboten.
 
-1) SR 0.923.411
-2) Fassung gemäss
+###### § 1b \* Köderfische[^4]
 
-RRV vom 4. Juli 1995, in Kraft gesetzt auf den
-1. Oktober 1995.
-3) Fassung gemäss RRV vom 30. Juni 1998, vom Bund genehmigt am
-18. August 1998.
-4) Vom Bund genehmigt am 21. August 1995.
+<sup>1</sup> Die Verwendung lebender Köderfische ist nur in einem Abstand bis 50 Meter um die Reiser herum und in verkrauteten Bereichen des Untersees und Seerheins gestattet für:
 
-2/2009
+- 1. den Fang von Hechten während des ganzen Jahres;
+- 2. den Fang von Barschen während der Monate Juli bis Oktober.
 
-1
+<sup>2</sup> Lebende Köderfische sind an der Oberlippe zu befestigen und dürfen nicht ausgeworfen werden. Sie sind so zu hältern und zu verwenden, dass Schäden und Leiden möglichst weitgehend vermieden werden.
 
-923.41
+###### § 1c \* Freiangelei[^5]
 
-Köderfische
+<sup>1</sup> Bei der Ausübung der Freiangelei ist die Verwendung von künstlichen Ködern, lebenden Köderfischen und Angelhaken mit Widerhaken untersagt. Zum Verzehr gefangene Fische müssen unverzüglich getötet werden.
 
-Freiangelei
+###### § 1d \* Widerhaken[^6]
 
-Widerhaken
+<sup>1</sup> Angler, welche über einen Sachkundenachweis gemäss Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei[^7] verfügen, dürfen bei der Hegenen- und Schleppangelfischerei Angelhaken mit Widerhaken verwenden.
 
-Fangstatistik
+###### § 2 Fangstatistik
 
-Unterseefischereiordnung - RRV
+<sup>1</sup> Die Berufsfischer führen täglich über ihre Fischfänge, aufgeteilt nach Fischarten, Buch. Die Monatsergebnisse sind auf dem dafür vorgesehenen Formular jeweils bis zum fünften Tag des folgenden Monats dem zuständigen Fischereiaufseher abzuliefern.
 
-§ 1b 1)
-Die Verwendung lebender Köderfische ist nur in einem Abstand bis
-50 Meter um die Reiser herum und in verkrauteten Bereichen des Untersees und Seerheins gestattet für:
-1. den Fang von Hechten während des ganzen Jahres;
-2. den Fang von Barschen während der Monate Juli bis Oktober.
-2
-Lebende Köderfische sind an der Oberlippe zu befestigen und dürfen
-nicht ausgeworfen werden. Sie sind so zu hältern und zu verwenden, dass
-Schäden und Leiden möglichst weitgehend vermieden werden.
-1
+<sup>2</sup> Die Sportfischer führen eine Fangstatistik nach den Weisungen der Jagd- und Fischereiverwaltung.
 
-§ 1c 2)
-Bei der Ausübung der Freiangelei ist die Verwendung von künstlichen
-Ködern, lebenden Köderfischen und Angelhaken mit Widerhaken untersagt. Zum Verzehr gefangene Fische müssen unverzüglich getötet werden.
-§ 1d 2)
-Angler, welche über einen Sachkundenachweis gemäss Artikel 5a der
-Verordnung zum Bundesgesetz über die Fischerei 3) verfügen, dürfen bei
-der Hegenen- und Schleppangelfischerei Angelhaken mit Widerhaken verwenden.
-§ 2
-1
-Die Berufsfischer führen täglich über ihre Fischfänge, aufgeteilt nach
-Fischarten, Buch. Die Monatsergebnisse sind auf dem dafür vorgesehenen
-Formular jeweils bis zum fünften Tag des folgenden Monats dem zuständigen Fischereiaufseher abzuliefern.
-2
-Die Sportfischer führen eine Fangstatistik nach den Weisungen der Jagdund Fischereiverwaltung.
-3
-Wird die Fangstatistik nicht oder nicht weisungsgemäss geführt, kann
-das zuständige Bezirksamt die Fischerkarte für eine bestimmte Zeit verweigern oder entziehen.
+<sup>3</sup> Wird die Fangstatistik nicht oder nicht weisungsgemäss geführt, kann die Jagd- und Fischereiverwaltung die Fischerkarte für eine bestimmte Zeit verweigern oder entziehen. \*
 
-1) Fassung
+###### § 2a \* Seeverbot
 
-gemäss RRV vom 19. November 2002, vom Bund genehmigt am
-23. Dezember 2002.
-2) Fassung gemäss RRV vom 16. Dezember 2008, vom Bund genehmigt am
-18. Februar 2009, in Kraft gesetzt auf den 28. Februar 2009.
-3) SR 923.01
+<sup>1</sup> Bei schweren oder wiederholten Verstössen gegen Fischereivorschriften des Bundes oder des Kantons kann das Departement für Justiz und Sicherheit die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren verbieten.
 
-2
+###### § 3 \* Zuständigkeit zur Strafverfolgung
 
-2/2009
+<sup>1</sup> Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Absatz 1 der Unterseefischereiordnung[^8] für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
 
-Unterseefischereiordnung - RRV
+###### § 4 Aufhebung bisherigen Rechtes
 
-§ 2a 1)
-Bei schweren oder wiederholten Verstössen gegen Fischereivorschriften
-des Bundes oder des Kantons kann das Departement für Justiz und Sicherheit die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren verbieten.
-§ 3
-Das Bezirksamt Steckborn wird als die nach § 35 Absatz 1 der Unterseefischereiordnung 2) für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
+<sup>1</sup> Mit Inkrafttreten dieser Verordnung wird die Verordnung des Regierungsrates zur Unterseefischereiordnung vom 9. Januar 1979 aufgehoben.
 
-923.41
+###### § 5 Inkrafttreten
 
-Seeverbot
+<sup>1</sup> Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
 
-Zuständigkeit zur
-Strafverfolgung
+3/1982
 
-§ 4
-Mit Inkrafttreten dieser Verordnung wird die Verordnung des Regierungsrates zur Unterseefischereiordnung vom 9. Januar 1979 aufgehoben.
+# Änderungstabelle - Nach Paragraph
 
-Aufhebung
-bisherigen
-Rechtes
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 11.01.1982 | 23.01.1982 | Erstfassung | 3/1982 |
+| § 1 | 04.07.1995 | 01.10.1995 | geändert | 36/1995 |
+| § 1a | 04.07.1995 | 01.10.1995 | eingefügt | 36/1995 |
+| § 1a Abs. 1 | 30.06.1998 | 29.08.1998 | eingefügt | 34/1998 |
+| § 1b | 19.11.2002 | 11.01.2003 | geändert | 1/2003 |
+| § 1c | 16.12.2008 | 28.02.2009 | geändert | 9/2009 |
+| § 1d | 16.12.2008 | 28.02.2009 | eingefügt | 9/2009 |
+| § 2 Abs. 3 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 2a | 30.06.1998 | 29.08.1998 | eingefügt | 34/1998 |
+| § 3 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
 
-§ 5
-Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
-
-Inkrafttreten
-
-1) Fassung gemäss RRV vom 30. Juni 1998.
-2) SR 0.923.411
-
-2/2009
-
-3
+[^1]: SR 0.923.411
+[^2]: Vom Bund genehmigt am 18. August 1998.
+[^3]: Vom Bund genehmigt am 21. August 1995.
+[^4]: Vom Bund genehmigt am 23. Dezember 2002.
+[^5]: Vom Bund genehmigt am 18. Februar 2009.
+[^6]: Vom Bund genehmigt am 18. Februar 2009.
+[^7]: SR 923.01
+[^8]: SR 0.923.411
