@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20101201-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Dezember 2010)
+vom 25. November 1998 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -184,7 +184,8 @@ Gesetz geschaffen worden sind und überwiegend Dienstleistungen mit Monopolchara
 unter den Bestand der dezentralen Bundesverwaltung.
 3 Externe Träger von Verwaltungsaufgaben im Sinne von Artikel 2 Absatz 4 RVOG,
 
-die überwiegend Dienstleistungen am Markt erbringen, fallen nicht unter den Bestand der Bundesverwaltung. Dies gilt auch für Organisationen und Personen des
+die überwiegend Dienstleistungen am Markt erbringen, fallen nicht unter den
+Bestand der Bundesverwaltung. Dies gilt auch für Organisationen und Personen des
 6
 7
 8
@@ -779,34 +780,41 @@ Entschädigung der Mitglieder marktorientierter Kommissionen
 1 Die Mitglieder marktorientierter Kommissionen haben für ihre Kommissionstätig-
 
 keit Anspruch auf eine pauschale Entschädigung.
-2 Es gelten die in Anhang 2 Ziffer 2 aufgeführten Ansätze.25
+2 Es gelten die in Anhang 2 Ziffer 2 aufgeführten Ansätze. Im Rahmen dieser Ansät-
+
+ze und der nachfolgenden Bestimmungen dieses Artikels kann das Eidgenössische
+Volkswirtschaftsdepartement für die Kommission für Technologie und Innovation
+eine differenzierte Entschädigungsregelung vorsehen.25
 3 In diesen Ansätzen sind alle Kosten mit Ausnahme des Auslagenersatzes enthalten.
 4 Die Ansätze gelten für ein Vollzeitpensum; als Berechnungsbasis gelten 220 Ar-
 
-beitstage pro Jahr.
+beitstage pro Jahr. Bei Teilzeitpensen wird der Beschäftigungsgrad in der Einsetzungsverfügung oder im Wahlbeschluss festgelegt, soweit er sich nicht aus den
+Vorschriften über die Organisation der betreffenden Kommission ergibt.26
 5 Die Ansätze unterliegen nicht dem Teuerungsausgleich.
 
+24
+25
+26
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+Fassung gemäss Ziff. IV der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+Fassung gemäss Ziff. IV der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+
+11
+
+172.010.1
 Art. 8r
+
+Organisation der Bundesverwaltung
 
 Ersatz von Auslagen
 
 Der Ersatz von Auslagen für die Mitglieder und die Ersatzmitglieder ausserparlamentarischer Kommissionen richtet sich nach den entsprechenden Bestimmungen
 für das Bundespersonal.
-
-24
-25
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-
-11
-
-172.010.1
 Art. 8s
-
-Organisation der Bundesverwaltung
 
 Kommissionsmitglieder im Bundesdienst
 
@@ -832,7 +840,7 @@ Kommission geltenden Ansätze entschädigt werden. Eine zusätzliche Entschädig
 für Tätigkeiten, die im Zusammenhang mit dem Auftrag der Kommission stehen, ist
 ausgeschlossen.
 
-2. Abschnitt:26 Führen mit Leistungsauftrag und Globalbudget (FLAG)
+2. Abschnitt:27 Führen mit Leistungsauftrag und Globalbudget (FLAG)
 Art. 9
 
 Eignung
@@ -843,10 +851,16 @@ daraufhin, ob sie sich für FLAG nach Artikel 44 RVOG eignen.
 2 Eine Verwaltungseinheit eignet sich für FLAG, wenn namentlich die folgenden
 
 Voraussetzungen erfüllt sind:
+
+27
+
+12
+
 a.
 
 Die Aufgabe kann mittelfristig weder durch Auslagerung noch durch eine
-nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser erfüllt werden.
+nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser
+erfüllt werden.
 
 b.
 
@@ -864,24 +878,20 @@ Mit der Umstellung auf FLAG ist ein Mehrwert für den Bund verbunden.
 Die Verwaltungseinheit kann insbesondere ihre Ressourcen wirtschaftlicher
 und wirksamer einsetzen.
 
+Fassung gemäss Ziff. I der V vom 16. Jan. 2008 (AS 2008 191).
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
 Art. 10
+
+172.010.1
 
 Entscheid über die Umstellung auf FLAG
 
 Der Bundesrat entscheidet über die Umstellung einer Verwaltungseinheit auf FLAG
 und erteilt dem zuständigen Departement oder der Bundeskanzlei den Auftrag zur
 Ausarbeitung eines Leistungsauftrags.
-26
-
-12
-
-Fassung gemäss Ziff. I der V vom 16. Jan. 2008 (AS 2008 191).
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
 Art. 10a
-
-172.010.1
 
 Leistungsauftrag
 
@@ -932,18 +942,17 @@ c.
 
 Sie erbringt ihre Leistungen bürgernah, nachhaltig, wirksam und wirtschaftlich.
 
+13
+
+172.010.1
 Art. 12
+
+Organisation der Bundesverwaltung
 
 Grundsätze der Verwaltungsführung
 (Art. 8, 35, 36 RVOG)
 
 1 Die Führungsverantwortlichen aller Stufen handeln nach folgenden Grundsätzen:
-
-13
-
-172.010.1
-
-Organisation der Bundesverwaltung
 
 a.
 
@@ -959,7 +968,8 @@ Sie passen Prozesse und Organisation rechtzeitig neuen Bedürfnissen an.
 
 d.
 
-Sie nutzen ihre Handlungsspielräume und Entscheidkompetenzen und gewähren diese auch ihren Mitarbeitenden.
+Sie nutzen ihre Handlungsspielräume und Entscheidkompetenzen und
+gewähren diese auch ihren Mitarbeitenden.
 
 e.
 
@@ -1002,7 +1012,14 @@ Bundesrates ab.
 3 Sie erteilen anderen Verwaltungseinheiten die Auskünfte, die für deren gesetzliche
 
 Aufgabenerfüllung erforderlich sind.
+
+14
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
 Art. 15
+
+172.010.1
 
 Mitwirkung mitinteressierter Verwaltungseinheiten
 
@@ -1010,13 +1027,6 @@ Mitwirkung mitinteressierter Verwaltungseinheiten
 
 einheiten zur Vorbereitung ihrer Entscheide die Mitwirkung aller mitinteressierten
 Einheiten sicher.
-
-14
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2 Die Mitwirkung erfolgt in Form der Anhörung, wenn nicht eine entsprechende
 
 Rechtsgrundlage die Zustimmung vorsieht. Die Anhörung erfolgt grundsätzlich
@@ -1047,27 +1057,23 @@ Planung
 1 Der Bundesrat legt Schwergewichte, Ziele und Mittel der Planungen fest.
 2 Die Planungen des Bundesrates bestehen aus:
 
+28
+
+29
+
 a.
 
 Gesamtplanungen, die alle Politikbereiche des Bundes umfassen; dazu gehören die Richtlinien der Regierungspolitik nach Artikel 18 und die Jahresziele
-des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198927 und nach Finanzhaushaltsverordnung vom 11. Juni 199028;
+des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198928 und nach Finanzhaushaltsverordnung vom 11. Juni 199029;
 
 b.
 
-Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen davon;
+Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen
+davon;
 
 c.
 
 weiteren Planungen bei Bedarf.
-
-3 Die Sach- und die Finanzplanungen werden zeitlich und inhaltlich so weit als
-
-möglich aufeinander abgestimmt. Die einzelnen Aufgabengebiete werden in Politikbereiche zusammengefasst.
-
-27
-
-28
-
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
@@ -1084,6 +1090,9 @@ vom 5. April 2006 (SR 611.01).
 
 Organisation der Bundesverwaltung
 
+3 Die Sach- und die Finanzplanungen werden zeitlich und inhaltlich so weit als
+
+möglich aufeinander abgestimmt. Die einzelnen Aufgabengebiete werden in Politikbereiche zusammengefasst.
 4 Die Bundeskanzlei bereitet die Sachpläne nach Absatz 2 Buchstabe a vor. Die Eid-
 
 genössische Finanzverwaltung bereitet Budget und Finanzplan vor. Sie arbeiten
@@ -1094,7 +1103,7 @@ der Departemente verbindlich.
 Art. 18
 
 Richtlinien der Regierungspolitik
-(Art. 45bis GVG29)
+(Art. 45bis GVG30)
 
 1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orien-
 
@@ -1115,8 +1124,9 @@ keit für das nächste Jahr, bestimmen Ziele und Massnahmen und bezeichnen die
 zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
 2 Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates
 
-nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
-Geschäftsverkehrsgesetzes vom 23. März 196230 (GVG).
+nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach
+Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
+Geschäftsverkehrsgesetzes vom 23. März 196231 (GVG).
 Art. 20
 
 Jahresziele der Departemente und der Bundeskanzlei
@@ -1127,12 +1137,12 @@ Jahresziele der Departemente und der Bundeskanzlei
 gen des Bundesrates ab und unterbreiten sie dem Bundesrat zur Kenntnisnahme.
 2 Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates
 
-nach Artikel 45 GVG31 Bericht über ihre Tätigkeit.
-
-29
+nach Artikel 45 GVG32 Bericht über ihre Tätigkeit.
 
 30
+
 31
+32
 
 16
 
@@ -1174,14 +1184,14 @@ administrativen und technischen Massnahmen, die für eine ordnungsgemässe Bildu
 2 Das Bundesarchiv koordiniert und kontrolliert die Aktenführung und unterstützt
 
 die Verwaltungseinheiten.
-3 Das Bundesamt für Informatik und Telekommunikation32 koordiniert und unter-
+3 Das Bundesamt für Informatik und Telekommunikation33 koordiniert und unter-
 
 stützt den Einsatz von Informatikmitteln für die Aktenführung, insbesondere auf
 dem Gebiet der Büroautomation.
 4 Im Übrigen gilt die Bundesgesetzgebung über die Archivierung.
 
 4. Abschnitt: Information und Kommunikation
-(Art. 10, 10a, 11, 34, 40 und 54 RVOG)33
+(Art. 10, 10a, 11, 34, 40 und 54 RVOG)34
 
 Art. 23
 1 Die Bundeskanzlei ist, in Zusammenarbeit mit den Departementen, zuständig für
@@ -1197,9 +1207,9 @@ regeln die Informationsaufgaben der ihnen untergeordneten Einheiten.
 
 dienste, für die Koordination der Information und Kommunikation zuständig und
 kann zu diesem Zweck Weisungen erlassen.
-32
-
 33
+
+34
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
@@ -1253,7 +1263,7 @@ der periodischen Überprüfung besonderer Fachbereiche.
 2 Mit Kontrollen sind in der Regel besondere Stellen befasst, die von der kontrol-
 
 lierten Verwaltungseinheit unabhängig sind.
-Art. 2634
+Art. 2635
 
 Kontrolle durch den Bundesrat
 (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
@@ -1263,7 +1273,7 @@ Ausübung der gesetzlichen Kontrollaufgaben von der Bundeskanzlei unterstützt. 
 weitergehende departementsübergreifende Abklärungen können Projektorganisationen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
 eingesetzt werden.
 
-34
+35
 
 18
 
@@ -1272,7 +1282,7 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
-Art. 2735
+Art. 2736
 
 172.010.1
 
@@ -1284,7 +1294,7 @@ Art. 2735
 Organisation periodisch und systematisch auf ihre Notwendigkeit und auf Übereinstimmung mit den Grundsätzen von Artikel 11 und 12; sie veranlassen die entsprechenden Anpassungs- und Verzichtsmassnahmen.
 2 Die Generalsekretärenkonferenz wirkt koordinierend mit.
 
-6. Abschnitt:36 Administrativuntersuchung
+6. Abschnitt:37 Administrativuntersuchung
 Art. 27a
 
 Zweck
@@ -1296,7 +1306,7 @@ Artikeln 25 und 26, mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im
 2 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die
 
 Disziplinaruntersuchung nach Artikel 98 der Bundespersonalverordnung vom 3. Juli
-200137 sowie strafrechtliche Verfahren bleiben vorbehalten.
+200138 sowie strafrechtliche Verfahren bleiben vorbehalten.
 Art. 27b
 
 Parallel laufende Verfahren
@@ -1327,9 +1337,9 @@ Untersuchungsorgane
 
 a.
 
-35
 36
 37
+38
 
 die erforderlichen persönlichen, beruflichen und fachlichen Voraussetzungen
 für eine solche Aufgabe erfüllen;
@@ -1361,7 +1371,7 @@ werden. Eine solche Person handelt als Beauftragte der anordnenden Stelle.
 keine Verfügungen erlassen.
 4 Die Bestimmungen über den Ausstand nach Artikel 10 des Bundesgesetzes vom
 
-20. Dezember 196838 über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
+20. Dezember 196839 über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
 Art. 27e
 
 Untersuchungsauftrag
@@ -1418,16 +1428,16 @@ Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsor
 
 Untersuchungsorgane sowie über die Auskunftspflicht der betroffenen Angestellten.
 Art. 27g
+1 Zur
 
 Durchführung
 
-1 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Be-
+Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der
+Beweismittel nach Artikel 12 VwVG40. In der Administrativuntersuchung findet
+jedoch keine Zeugeneinvernahme statt.
 
-weismittel nach Artikel 12 VwVG39. In der Administrativuntersuchung findet jedoch
-keine Zeugeneinvernahme statt.
-
-38
 39
+40
 
 20
 
@@ -1473,7 +1483,7 @@ Art. 27i
 Schutz von Personendaten
 
 Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten
-aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199240 über den Datenschutz eingehalten
+aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199241 über den Datenschutz eingehalten
 werden.
 Art. 27j
 
@@ -1497,7 +1507,7 @@ Stelle.
 
 leitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
-40
+41
 
 SR 235.1
 
@@ -1507,7 +1517,7 @@ SR 235.1
 
 Organisation der Bundesverwaltung
 
-3a. Kapitel:41 Genehmigung kantonaler Erlasse
+3a. Kapitel:42 Genehmigung kantonaler Erlasse
 Art. 27k
 
 Einreichung
@@ -1542,7 +1552,9 @@ Art. 27m
 Genehmigung in nichtstreitigen Fällen
 (Art. 61b Abs. 2 RVOG)
 
-In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der Bundeskanzlei mit.
+In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei
+Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der
+Bundeskanzlei mit.
 Art. 27n
 
 Genehmigung in streitigen Fällen
@@ -1562,7 +1574,7 @@ zwei Monaten nach Eingang der Stellungnahme des Kantons.
 Monaten mit einem Antrag auf Erteilung der Genehmigung mit Vorbehalt oder auf
 Verweigerung der Genehmigung.
 
-41
+42
 
 22
 
@@ -1573,7 +1585,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-3b. Kapitel:42 Verträge der Kantone unter sich oder mit dem Ausland
+3b. Kapitel:43 Verträge der Kantone unter sich oder mit dem Ausland
 Art. 27o
 
 Information des Bundes
@@ -1628,7 +1640,7 @@ Departement weiter.
 bestimmt die Bundeskanzlei die Federführung und orientiert die mitinteressierten
 Departemente.
 
-42
+43
 
 Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 (AS 2006 1269).
@@ -1682,7 +1694,7 @@ b.
 
 die Ziele, Aufgaben und Zuständigkeiten der Gruppen und Ämter;
 
-c.43
+c.44
 
 die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten
 und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
@@ -1696,7 +1708,7 @@ Geschäftsordnungen der Departemente und der Bundeskanzlei
 
 Darin können insbesondere geregelt werden:
 
-43
+44
 
 24
 
@@ -1719,7 +1731,8 @@ c.
 
 die Delegation von Unterschriften;
 
-d.44 der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+d.45 der Beizug von externen Beraterinnen und Beratern durch Gruppen und
+Ämter.
 2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
 
 bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
@@ -1736,9 +1749,9 @@ Bundeskanzlei sorgen mit Weisungen und Arbeitshilfen für den guten Gang der
 Verwaltung.
 2 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
-44
 45
 46
+47
 
 a.
 
@@ -1746,7 +1759,7 @@ die Vorbereitung von Bundesratsgeschäften;
 
 b.
 
-…45
+…46
 
 c.
 
@@ -1763,7 +1776,7 @@ die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
 f.
 
 das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom
-17. Juni 199146 über das Vernehmlassungsverfahren geregelt ist;
+17. Juni 199147 über das Vernehmlassungsverfahren geregelt ist;
 
 g.
 
@@ -1772,7 +1785,8 @@ Informatik und Logistik;
 
 h.
 
-die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
+die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den
+Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
 
 i.
 
@@ -1799,41 +1813,43 @@ l.
 
 Organisation der Bundesverwaltung
 
-Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in Anwendung von Artikel 26 Absatz 4 RVOG;
+Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in
+Anwendung von Artikel 26 Absatz 4 RVOG;
 
 m. die Koordination der Information und Kommunikation.
 
 2. Abschnitt:
 Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
-und für internationale Gerichte47
+und für internationale Gerichte48
 Art. 31
-1 Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Be-
+1 Die
 
-willigungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches48 zur Vornahme von
+Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
+Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches49 zur Vornahme von
 Handlungen für einen fremden Staat.
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
-199549 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
-von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.50
+199550 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
+von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.51
 2 Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat
 
 zu unterbreiten.
 3 Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departe-
 
-menten zuzustellen.51
+menten zuzustellen.52
 
-3. Abschnitt:52 …
+3. Abschnitt:53 …
 Art. 32
 
-4. Abschnitt:53 …
+4. Abschnitt:54 …
 Art. 33
 
-47
 48
 49
 50
 51
 52
 53
+54
 
 26
 
@@ -1854,7 +1870,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 5. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Der Bundesratsbeschluss vom 7. Juli 197154 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
+Der Bundesratsbeschluss vom 7. Juli 197155 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
 nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
 
 6. Abschnitt: Inkrafttreten
@@ -1862,9 +1878,9 @@ Art. 35
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
 
-Bundeskanzlei vom 5. Mai 199955 in Kraft.
+Bundeskanzlei vom 5. Mai 199956 in Kraft.
 
-Übergangsbestimmung zur Änderung vom 26. November 200856
+Übergangsbestimmung zur Änderung vom 26. November 200857
 1 Ersatzwahlen in ausserparlamentarische Kommissionen, die von den Departemen-
 
 ten vor dem 1. Januar 2009 eingesetzt wurden, werden bis zu den Gesamterneuerungswahlen 2011 weiterhin von den Departementen vorgenommen.
@@ -1872,19 +1888,21 @@ ten vor dem 1. Januar 2009 eingesetzt wurden, werden bis zu den Gesamterneuerung
 
 erneuerungswahlen 2011 nur auf Mitglieder neu eingesetzter ausserparlamentarischer Kommissionen Anwendung.
 
-Übergangsbestimmung zur Änderung vom 27. November 200957
+Übergangsbestimmung zur Änderung vom 27. November 200958
 Die Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen werden
 auf den nächstmöglichen Zeitpunkt, spätestens jedoch auf den Beginn der nächsten
 Wahlperiode den Bestimmungen der Änderung vom 27. November 2009 dieser
 Verordnung angepasst.
 
-Übergangsbestimmung zur Änderung vom 30. Juni 201058
-Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im Anhang 2 aufgenommen sind, werden nach Artikel 57d RVOG im Rahmen der nächsten Gesamterneuerungswahl überprüft und im Anhang 2 aufgenommen.
-54
+Übergangsbestimmung zur Änderung vom 30. Juni 201059
+Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im
+Anhang 2 aufgenommen sind, werden nach Artikel 57d RVOG im Rahmen der
+nächsten Gesamterneuerungswahl überprüft und im Anhang 2 aufgenommen.
 55
 56
 57
 58
+59
 
 [AS 1971 1053]
 [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7. AS 2008 5153
@@ -1899,7 +1917,7 @@ AS 2010 3175
 
 Organisation der Bundesverwaltung
 
-Anhang 159
+Anhang 160
 (Art. 8 Abs. 1)
 
 Liste der Verwaltungseinheiten der Bundesverwaltung
@@ -1934,15 +1952,17 @@ Keine
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 Keine
 
-59
+60
 
 28
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175). Gemäss Ziff. II Abs. 3 dieser Änd. gilt:
+Fassung gemäss Ziff. II Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175).
+Gemäss Ziff. II Abs. 3 dieser Änd. gilt:
 Wirkt sich die Zuordnung einer Verwaltungseinheit nach Anhang 1 zur dezentralen Bundesverwaltung auf das Pensionskassenstatut der Verwaltungseinheit aus, so entfaltet sich
 diese Wirkung erst mit der Änderung der massgebenden Organisationsbestimmungen im
 Spezialgesetz.
+Bereinigt gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5047).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2053,10 +2073,13 @@ Regierungs- und Verwaltungsorganisationsverordnung
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
 ohne Rechtspersönlichkeit:
-2.1.1 ETH-Rat
-Conseil des EPF
-Consiglio dei PF
-Cussegl da las SPF
+2.1.1 Bereich der Eidgenössischen Technischen Hochschulen
+(ETH-Bereich)
+Domaine des écoles polytechniques fédérales
+(domaine des EPF)
+Settore dei politecnici federali (settore dei PF)
+Sectur da las scolas politecnicas federalas
+(sectur da las PF)
 2.2 Rechtlich verselbstständigte Körperschaften, Anstalten und
 Stiftungen:
 2.2.1 Eidgenössische Technische Hochschule Zürich (ETHZ)
@@ -2157,10 +2180,7 @@ Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Rechtspersönlichkeit:
 2.1.1
 
-Bundesanwaltschaft (BA)
-Ministère public de la Confédération (MPC)
-Ministero pubblico della Confederazione (MPC)
-Procura publica federala (PPF)
+…
 
 2.1.2
 
@@ -2203,14 +2223,14 @@ Autorità federale di sorveglianza dei revisori (ASR)
 Autoritad federala da surveglianza en chaussas da revisiun
 (ASR)
 
+2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
+Keine
+
 33
 
 172.010.1
 
 Organisation der Bundesverwaltung
-
-2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
-Keine
 
 IV. Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS)
@@ -2251,6 +2271,10 @@ Stab directiv da l’armada (S dir A)
 Formation supérieure des cadres de l’armée (FSCA)
 Istruzione superiore dei quadri dell’esercito (ISQ)
 Instrucziun superiura dal cader da l’armada (ISCA)
+1.4.4 Heer (HE)
+Forces terrestres (FT)
+Forze terrestri (FT)
+Forzas terrestras (FT)
 
 34
 
@@ -2258,10 +2282,6 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-1.4.4 Heer (HE)
-Forces terrestres (FT)
-Forze terrestri (FT)
-Forzas terrestras (FT)
 1.4.5 Luftwaffe (LW)
 Forces aériennes (FA)
 Forze aeree (FA)
@@ -2549,7 +2569,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-Anhang 260
+Anhang 261
 (Art. 8 Abs. 2, 8n Abs. 2, 8o Abs. 2, 8p Abs. 2 und 8q Abs. 2)
 
 Ausserparlamentarische Kommissionen
@@ -2597,7 +2617,7 @@ Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
 Eidgenössische Natur- und Heimatschutzkommission
 Eidgenössische Kommission für nukleare Sicherheit
 
-60
+61
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II
 Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor.
@@ -2651,8 +2671,7 @@ Edelmetallprüfer
 UVEK
 
 Eidgenössische Nationalparkkommission
-Schweizerischer Fonds für Unfallverhütung im Strassenverkehr
-(Fonds für Verkehrssicherheit)
+Verwaltungskommission des Fonds für Verkehrssicherheit62
 
 VBS
 
@@ -2674,19 +2693,24 @@ EDA
 
 Beratende Kommission für internationale
 Entwicklungszusammenarbeit
-Schweizerische UNESCO-Kommission
+
+62
 
 42
 
-Regierungs- und Verwaltungsorganisationsverordnung
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
-172.010.1
+Regierungs- und Verwaltungsorganisationsverordnung
 
 Zuständiges
 Departement
 
+172.010.1
+
 Ausserparlamentarische Kommission
 
+Schweizerische UNESCO-Kommission
 EDI
 
 Arbeitsgruppe Influenza
@@ -2694,6 +2718,9 @@ Aufsichtskommission für die Sammlung Oskar Reinhart Am Römerholz in Winterthur
 Eidgenössische Arzneimittelkommission
 Eidgenössische Designkommission
 Eidgenössische Ernährungskommission
+
+EDI
+
 Eidgenössische Filmkommission
 Eidgenössische Kommission der Gottfried-Keller-Stiftung
 Eidgenössische Kommission für Aids-Fragen
@@ -2722,14 +2749,10 @@ Kommission für die Förderung der Ausbildung junger Auslandschweizerinnen und A
 Kommission für die Statistik der Unfallversicherung
 Schweizerisches nationales Komitee des Codex Alimentarius
 
-EDI
-
 EFD
 
 Kommission für die Harmonisierung der direkten Steuern des
 Bundes, der Kantone und der Gemeinden
-Schlichtungskommission nach Gleichstellungsgesetz
-
 43
 
 172.010.1
@@ -2741,6 +2764,7 @@ Organisation der Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
+Schlichtungskommission nach Gleichstellungsgesetz
 MWST-Konsultativgremium
 EJPD
 
@@ -2784,7 +2808,6 @@ UVEK
 
 Eidgenössische Arbeitszeitgesetzkommission
 Eidgenössische Kommission für Lufthygiene
-Eidgenössische Kommission für Lärmbekämpfung
 
 44
 
@@ -2797,11 +2820,10 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Eidgenössische Kommission für Lärmbekämpfung
 Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
 Nationale Plattform Naturgefahren
-VBS
-
 VBS
 
 Ausschuss Telematik
@@ -2894,9 +2916,9 @@ UVEK
 
 Organisation der Bundesverwaltung
 
-Anhang 361
+Anhang 363
 
-61
+63
 
 46
 
