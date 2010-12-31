@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.32"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/106943/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20290"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt a
 1)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 215.32
 §3
@@ -135,7 +135,7 @@ Fassung vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1
 2)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 215.32
 c) Angabe des belasteten Grundstücks;
@@ -218,7 +218,7 @@ Heute aufgehoben.
 1)
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 215.32
 3
@@ -317,7 +317,7 @@ Bereinigungsheft entsprechend vorgemerkt.
 Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 215.32
 2
@@ -337,13 +337,13 @@ sondern als ganze oder teilweise Neubegründung des Rechtsbestandes erweisen, ha
 § 23
 Hinsichtlich aller im Hypothekenbuch, Kaufregister oder Servitutenprotokoll oder in Anmeldungen erwähnten Rechte, die der Bereinigungsbeamte
 als nicht eintragsfähig erachtet, ist, sofern eine Verständigung nicht erzielt
-werden kann, den Berechtigten eine Frist von 10 Tagen zur Beschwerdeführung an die Justizkommission des Obergerichts anzusetzen.
+werden kann, den Berechtigten eine Frist von 10 Tagen zur Beschwerdeführung an die Beschwerdeabteilung des Obergerichts anzusetzen.2)
 2
 Diese Vorschrift findet auch Anwendung, wenn Streit darüber besteht,
 ob ein dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbstständiges dauerndes Recht zu behandeln ist, oder ob der Grundbucheintrag
 richtig gefasst wurde.1)
 3
-Der Entscheid der Kommission ist im Bereinigungsheft vorzumerken.
+Der Entscheid der Beschwerdeabteilung ist im Bereinigungsheft vorzumerken.2)
 1
 
 § 24
@@ -358,12 +358,13 @@ Der Bereinigungsbeamte hat in den unausgemittelten Fällen der klägerischen Par
 In dieser Zustellung sind die Parteirollen für den einzuleitenden Rechtsstreit in der Weise zu verteilen, dass dort, wo ein Grundeigentümer ein aus
 1
 
+Fassung gemäss RRB vom 1. Dez. 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1951 (GS 16,
+565).
+2)
+Fassung gemäss V zum GOG vom 14. Dez. 2010 (GS 30, 801); in Kraft am 1. Jan. 1011.
 1)
 
 8
-
-Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dezember
-1951 (GS 16, 565).
 
 215.32
 dem Hypothekenbuch oder Servitutenprotokoll übernommenes Recht bestreitet, dieser Eigentümer als Kläger aufzutreten hat.
@@ -374,37 +375,39 @@ Kläger aufzutreten.
 3
 Bei der Festsetzung des Gesamtwertes einer Grundlast hat der Berechtigte als Kläger aufzutreten.
 4
-Die Klage ist unter Umgehung des Friedensrichters dem Kantonsgerichtspräsidenten einzureichen.
-
+Die Klage ist unter Umgehung des Friedensrichters dem Kantonsgericht
+einzureichen.1)
 § 26
 Der Bereinigungsbeamte führt ein in geeigneter Form angelegtes Verzeichnis der Streitfälle.
 
 III. Anlage des Grundbuches
 § 27
 Die Bereinigungshefte einer Gemeinde werden während 30 Tagen zur
-allgemeinen Einsicht auf dem Grundbuch- und Vermessungsamt aufgelegt.1)
+allgemeinen Einsicht auf dem Grundbuch- und Vermessungsamt aufgelegt.2)
 2
 Die Interessenten werden durch das Amtsblatt aufgefordert, Einsprachen
 gegen Eintragungen oder Nichteintragungen bis zum Ablauf der Frist der Justizkommission des Obergerichts einzureichen.
 3
-…2)
+…3)
 1
 
 § 28
-Nach Ablauf der Einsprachefrist prüft die Justizkommission die Einsprachen und fällt ihren Entscheid. Dieser ist dem Einsprecher und dem
-Grundeigentümer mitzuteilen.
+Nach Ablauf der Einsprachefrist prüft die Beschwerdeabteilung des
+Obergerichts die Einsprachen und fällt ihren Entscheid. Dieser ist dem Einsprecher und dem Grundeigentümer mitzuteilen.1)
 2
 Im Bereinigungsverfahren anerkannte Eintragungen in die Bereinigungshefte können im Auflageverfahren nicht mehr angefochten werden.
 1
 
+Fassung gemäss V zum GOG vom 14. Dez. 2010 (GS 30, 801); in Kraft am 1. Jan. 1011.
 Fassung gemäss Änderung vom 4. Juli 2006 (GS 28, 809; vom Bund genehmigt am 18. Okt. 2006) und vom
 29. Aug. 2006 (GS 28, 771); in Kraft am 11. Nov. 2006 resp. 1. Jan. 2007.
-1)
+3)
 Aufgehoben durch Änderung vom 4. Juli 2006 (GS 28, 809).
 1)
+2)
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 215.32
 § 29
@@ -506,4 +509,4 @@ Vom Bundesrat genehmigt am 22. Aug. 1940 (GS 14, 184).
 2)
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
