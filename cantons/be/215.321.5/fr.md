@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/121037/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -4287,10 +4287,10 @@ canton de Berne
 
 X
 
-[Article 1 de la loi du 1 er
-juin 1971 sur l'assurance
-immobilière (RSB
-873.11)]
+[Abrogée par L du 9. 6.
+2010 sur l'assurance
+immobilière (LAlm); RSB
+873.11]
 
 12. Géomètres
 conservateurs et
@@ -4346,15 +4346,15 @@ améliorations foncières
 
 X
 
-15.7 Arrondissements
-judiciaires
+15.7 Tribunaux
+régionaux [Teneur du
 
 X
 
-15.8 Services de juges
-d'instruction
+27. 10. 2010]
 
-X
+15.8 ... [Abrogé le 27.
+10. 2010]
 
 16. Institutions de
 prévoyance de droit
@@ -4406,8 +4406,8 @@ ROB 07–75; en vigueur dès le 1. 9. 2007 [Approuvée par le Département féd�
 
 Disposition transitoire
 L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est calculé en application de la
-présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
 
+présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
 l'émolument de 2007 est déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
 accordé à la commune avant l'entrée en vigueur de la présente modification.
 29.10.2008 O
@@ -4422,3 +4422,6 @@ ROB 09–118; en vigueur dès le 1. 1. 2010
 
 24.3.2010 O
 ROB 10–31; en vigueur dès le 1. 6. 2010
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
