@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.21"
 title: "Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/211.21-055.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/211.21-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22496"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -14,11 +14,11 @@ Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz[^1]
 
 (vom 26. Oktober 1999)[^2]
 
-Die obersten kantonalen Gerichte,
+Der Plenarausschuss der Gerichte,
 
-gestützt auf § 215 Abs. 1 des Gerichtsverfassungsgesetzes[^3] und § 56 Abs. 3 des Personalgesetzes[^4],
+gestützt auf § 73 Abs. 1 lit. a des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010[^3] und § 56 Abs. 3 des Personalgesetzes vom 27. September 1998[^4][^5]
 
-verordnen:
+beschliesst:
 
 ###### § 1 Zweck und Geltungsbereich
 
@@ -26,15 +26,15 @@ Diese Verordnung regelt für das Personal der Rechtspflege ergänzende und abwei
 
 ###### § 2 Befristete Arbeitsverhältnisse
 
-<sup>1</sup> Die Befristung für länger als ein Jahr und die mehrfache Verlängerung eines Arbeitsverhältnisses über ein Jahr hinaus ist zulässig für die voll- oder teilamtlichen Ersatzrichterinnen und -richter, die Notarstellvertreterinnen und -stellvertreter ohne Wahlfähigkeitszeugnis sowie für juristische Sekretärinnen und Sekretäre für zeitlich befristete Aufgaben oder wenn sie nur vertretungsweise eingesetzt sind.
+<sup>1</sup> Die Befristung für länger als ein Jahr und die mehrfache Verlängerung eines Arbeitsverhältnisses über ein Jahr hinaus ist zulässig für die voll- oder teilamtlichen Ersatzrichterinnen und -richter, die Notarstellvertreterinnen und -stellvertreter ohne Wahlfähigkeitszeugnis sowie für Gerichtsschreiberinnen und Gerichtsschreiber für zeitlich befristete Aufgaben oder wenn sie nur vertretungsweise eingesetzt sind.[^5]
 
-<sup>2</sup> Für die Anstellung der Auditorinnen und Auditoren gilt die Verordnung über die Gerichtsauditoren[^5].
+<sup>2</sup> Für die Anstellung der Auditorinnen und Auditoren gilt die Verordnung über die Gerichtsauditoren[^6].
 
 ###### § 3 Stellenpläne
 
 <sup>1</sup> Die obersten kantonalen Gerichte sind je in ihrem Bereich zuständig zur Festsetzung, Änderung und Bearbeitung der Stellenpläne.
 
-<sup>2</sup> Das Obergericht kann die Bezirksgerichte, das Notariatsinspektorat und die Notariate ermächtigen, den Stellenplan im Rahmen einer vorgegebenen Gesamtpunktzahl ganz oder teilweise selbstständig festzusetzen oder innerhalb desselben Stellen zu verschieben, umzuwandeln oder die organisatorische Gliederung zu ändern. Es kann weitere Vorgaben und Auflagen für den Stellenplan festsetzen. Von dieser Ermächtigung ausgenommen bleiben Stellen mit richterlichen Funktionen sowie die Notarstellen.
+<sup>2</sup> Das Obergericht kann die Bezirksgerichte, das Notariatsinspektorat und die Notariate, das Verwaltungsgericht das Baurekursgericht und das Steuerrekursgericht ermächtigen, den Stellenplan im Rahmen einer vorgegebenen Gesamtpunktzahl ganz oder teilweise selbstständig festzusetzen oder innerhalb desselben Stellen zu verschieben, umzuwandeln oder die organisatorische Gliederung zu ändern. Es kann weitere Vorgaben und Auflagen für den Stellenplan festsetzen. Von dieser Ermächtigung ausgenommen bleiben Stellen mit richterlichen Funktionen sowie die Notarstellen.[^5]
 
 ###### § 4 Einreihungsplan
 
@@ -57,7 +57,7 @@ Die einzelnen obersten kantonalen Gerichte regeln die interne Aufsicht über die
 - a. die Anstellung und die Festsetzung des Lohnes,
 - b. die Änderung des Beschäftigungsgrades,
 - c. die Versetzung innerhalb des Gerichtes oder Notariates,
-- d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27 Personalverordnung[^6],
+- d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27 Personalverordnung[^7],
 - e. den Stufenaufstieg, die Beförderung sowie die Rückstufung,
 - f. die Entlassung aus dem Arbeitsverhältnis.
 
@@ -81,11 +81,11 @@ Die Einsitznahme in Geschäftsleitungen und Verwaltungsräten von Unternehmungen
 - b. die Vollziehungsbestimmungen des Obergerichts zur Beamtenverordnung vom 26. Juni 1991,
 - c. die Verordnung über das Dienstverhältnis der Angestellten der Rechtspflege (Angestelltenverordnung) vom 26. Juni 1991.
 
-<sup>3</sup> Frühere Weisungen, Richtlinien und Beschlüsse der einzelnen obersten Gerichte gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^4], der Personalverordnung[^6] und den Vollzugsverordnungen nicht widersprechen.
+<sup>3</sup> Frühere Weisungen, Richtlinien und Beschlüsse der einzelnen obersten Gerichte gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^4], der Personalverordnung[^7] und den Vollzugsverordnungen nicht widersprechen.
 
-# Anhang[^7]
+# Anhang[^8]
 
-In Anwendung von § 4 werden für das Personal der Rechtspflege folgende Ergänzungen und Abweichungen zum Einreihungsplan des Regierungsrates (Anhang 1 der Vollzugsverordnung zum Personalgesetz[^8]) festgelegt:
+In Anwendung von § 4 werden für das Personal der Rechtspflege folgende Ergänzungen und Abweichungen zum Einreihungsplan des Regierungsrates (Anhang 1 der Vollzugsverordnung zum Personalgesetz[^9]) festgelegt:
 
 # Klasse 24
 
@@ -115,7 +115,8 @@ Verwaltungsangestellte/r im Notariat
 [^2]: OS 55, 497.
 [^3]: LS 211.1.
 [^4]: LS 177.10.
-[^5]: LS 211.23.
-[^6]: LS 177.11.
-[^7]: Eingefügt durch B vom 8. Dezember 2004 (OS 61, 353). In Kraft seit 1. Januar 2005.
-[^8]: LS 177.111.
+[^5]: Fassung gemäss B vom 14. September 2010 (OS 65, 714; ABl 2010, 2135). In Kraft seit 1. Januar 2011.
+[^6]: LS 211.23.
+[^7]: LS 177.11.
+[^8]: Eingefügt durch B vom 8. Dezember 2004 (OS 61, 353). In Kraft seit 1. Januar 2005.
+[^9]: LS 177.111.
