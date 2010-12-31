@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/158"
 title: "Ordinanza del DDPS del 16 aprile 2002 sul reclutamento (OREC-DDPS)"
 short: "OREC-DDPS"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/158/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-158-20020501-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/158/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-158-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,11 @@ sul reclutamento
 511.110
 
 (OREC-DDPS)
-del 16 aprile 2002 (Stato 14 maggio 2002)
+del 16 aprile 2002 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
-sport,
-visti gli articoli 4 capoverso 3, 5 capoverso 2, 7 capoverso 4, 9 capoverso 2,
-11 capoverso 3, 13 capoverso 4, 28 capoverso 2, 29 capoverso 2 e 31 dell’ordinanza
-del 10 aprile 20021 sul reclutamento,
+sport (DDPS),
+visto l’articolo 28 capoverso 1 dell’ordinanza del 10 aprile 20021 sul reclutamento,2
 ordina:
 
 Sezione 1: Ripartizione dei compiti tra Confederazione e Cantoni
@@ -33,11 +31,12 @@ Comando del reclutamento
 1 Nel quadro dei compiti della Confederazione, il Comando del reclutamento è com-
 
 petente per il reclutamento sotto il profilo organizzativo, finanziario e del personale.
-2 Gli incombono tutte le decisioni in relazione con il reclutamento che non sono as-
+2 Gli incombono tutte le decisioni in relazione con il reclutamento che non sono
 
-segnate a un altro organo.
-3 È subordinato al Gruppo del personale dell’esercito dello Stato maggiore generale.
+assegnate a un altro organo.
+3 È subordinato allo Stato maggiore di condotta dell’esercito (SMCOEs)3 dello
 
+Stato maggiore generale.
 Art. 2
 
 Centri di reclutamento
@@ -49,9 +48,9 @@ Art. 3
 
 Gestione della prima istruzione nell’esercito
 
-1 Il Gruppo del personale dell’esercito stabilisce annualmente nel registro dei con-
+1 Lo SMCOEs stabilisce annualmente nel registro dei contingenti il fabbisogno di
 
-tingenti il fabbisogno di reclute da istruire per ciascuna funzione.
+reclute da istruire per ciascuna funzione.
 2 Gli organi responsabili dell’istruzione stabiliscono per tali funzioni la data e il luo-
 
 go dell’istruzione.
@@ -62,11 +61,17 @@ possibilità d’istruzione a disposizione.
 RU 2002 892
 1
 RS 511.11
+2
+Nuovo testo giusta il n. I 2 dell'O del DDPS del 14 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6099).
+3
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell'art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
 
 1
 
 511.110
-
 Art. 4
 
 Obbligo militare
@@ -76,7 +81,9 @@ Cantoni
 1 La competenza cantonale si fonda sul luogo di domicilio delle persone soggette al-
 
 l’obbligo di leva; il Comando del reclutamento può autorizzare eccezioni.
-2 I comandanti di circondario sono gli interlocutori della Confederazione, delle persone soggette all’obbligo di leva e dei militari per quanto riguarda le questioni inerenti al reclutamento che rientrano nella sfera di responsabilità dei Cantoni.
+2 I comandanti di circondario sono gli interlocutori della Confederazione, delle per-
+
+sone soggette all’obbligo di leva e dei militari per quanto riguarda le questioni inerenti al reclutamento che rientrano nella sfera di responsabilità dei Cantoni.
 
 Sezione 2: Informazione preliminare e giornata informativa
 Art. 5
@@ -110,9 +117,10 @@ f.
 gli organi della Confederazione e dei Cantoni in grado di fornire ulteriori
 informazioni.
 
-2 Il Comando del reclutamento stabilisce, in collaborazione con gli organi competenti della Confederazione e dei Cantoni, il contenuto dettagliato dell’informazione
-preliminare.
+2 Il Comando del reclutamento stabilisce, in collaborazione con gli organi compe-
 
+tenti della Confederazione e dei Cantoni, il contenuto dettagliato dell’informazione
+preliminare.
 Art. 6
 
 Chiamata o invito alla giornata informativa
@@ -137,7 +145,7 @@ c.
 
 alle persone soggette all’obbligo di leva: un ordine di marcia per l’utilizzazione gratuita dei mezzi di trasporto pubblici.
 
-Reclutamento – O del DDPS
+Reclutamento. O del DDPS
 
 Art. 7
 
@@ -176,9 +184,10 @@ competente per il loro Cantone di domicilio. In casi giustificati, il Comando de
 
 mare le persone soggette all’obbligo di leva. Al riguardo, presta attenzione affinché i
 periodi siano ripartiti in maniera equilibrata sull’intero anno.
-3 I Cantoni provvedono affinché le persone soggette all’obbligo di leva siano ripar-
+3 I Cantoni provvedono affinché le persone soggette all’obbligo di leva siano riparti-
 
-tite in maniera equilibrata tra i periodi a disposizione. Nel limite del possibile, prestano attenzione affinché le persone soggette all’obbligo di leva assolvano le giornate di reclutamento al più presto dodici mesi e al più tardi tre mesi prima dell’inizio
+te in maniera equilibrata tra i periodi a disposizione. Nel limite del possibile, prestano attenzione affinché le persone soggette all’obbligo di leva assolvano le giornate
+di reclutamento al più presto dodici mesi e al più tardi tre mesi prima dell’inizio
 desiderato della scuola reclute.
 4 La chiamata è inviata alle persone soggette all’obbligo di leva il più presto pos-
 
@@ -193,10 +202,10 @@ Durata
 
 1 L’inizio e la fine delle giornate di reclutamento sono fissati in modo che la mag-
 
-gioranza delle persone soggette all’obbligo di leva possa recarsi con i mezzi di trasporto pubblici rispettivamente dal proprio domicilio al centro di reclutamento o dal
-centro di reclutamento al proprio domicilio il giorno stesso.
+gioranza delle persone soggette all’obbligo di leva possa recarsi con i mezzi di
+trasporto pubblici rispettivamente dal proprio domicilio al centro di reclutamento o
+dal centro di reclutamento al proprio domicilio il giorno stesso.
 2 Le persone soggette all’obbligo di leva che non possono evitare di effettuare il
-
 viaggio di andata alla vigilia delle giornate di reclutamento o il viaggio di ritorno il
 giorno successivo alle giornate di reclutamento hanno diritto alla sussistenza e
 all’alloggio necessari.
@@ -235,8 +244,8 @@ Esame dello stato di salute
 
 persone soggette all’obbligo di leva.
 2 Il Comando del reclutamento stabilisce, d’intesa con il Gruppo della sanità dello
-Stato maggiore generale, gli esami da eseguire.
 
+Stato maggiore generale, gli esami da eseguire.
 Art. 11
 
 Esame delle attitudini fisiche
@@ -246,20 +255,22 @@ Esame delle attitudini fisiche
 rata nelle sue componenti di resistenza, forza, velocità e mobilità, nonché la capacità
 di coordinamento delle persone soggette all’obbligo di leva.
 2 Il Comando del reclutamento stabilisce, d’intesa con l’Ufficio federale dello sport,
-le discipline d’esame e le tabelle di valutazione.
-3 Le persone soggette all’obbligo di leva che ottengono la valutazione “ottimo”
-hanno diritto alla distinzione di sport militare.
 
+le discipline d’esame e le tabelle di valutazione.
+3 Le persone soggette all’obbligo di leva che ottengono la valutazione ”ottimo”
+
+hanno diritto alla distinzione di sport militare.
 Art. 12
 
 Esame delle attitudini intellettuali e della personalità
 
-1 Mediante l’esame delle attitudini intellettuali e della personalità si rilevano le atti-
+1 Mediante l’esame delle attitudini intellettuali e della personalità si rilevano le
 
-tudini intellettuali generali, la capacità di risolvere problemi, la capacità di concentrazione e d’attenzione, la flessibilità, la scrupolosità e l’autoconsapevolezza, nonché gli interessi e gli hobby delle persone soggette all’obbligo di leva.
+attitudini intellettuali generali, la capacità di risolvere problemi, la capacità di concentrazione e d’attenzione, la flessibilità, la scrupolosità e l’autoconsapevolezza,
+nonché gli interessi e gli hobby delle persone soggette all’obbligo di leva.
 2 Il Comando del reclutamento stabilisce, in collaborazione con i pertinenti servizi
-specializzati, gli esami da sostenere e le tabelle di valutazione.
 
+specializzati, gli esami da sostenere e le tabelle di valutazione.
 Art. 13
 
 Esame della psiche
@@ -269,10 +280,9 @@ Esame della psiche
 senza di disturbi ansiosi, di autoconsapevolezza e di resistenza allo stress nonché la
 stabilità emotiva e la capacità di socializzare delle persone soggette all’obbligo di
 leva.
-
 4
 
-Reclutamento – O del DDPS
+Reclutamento. O del DDPS
 
 511.110
 
@@ -288,8 +298,8 @@ Esame della competenza sociale
 sibilità di cui le persone soggette all’obbligo di leva danno prova nella società, nella
 comunità e nel gruppo.
 2 Il Comando del reclutamento stabilisce, in collaborazione con i pertinenti servizi
-specializzati, gli esami da sostenere e le tabelle di valutazione.
 
+specializzati, gli esami da sostenere e le tabelle di valutazione.
 Art. 15
 
 Esami attitudinali
@@ -315,9 +325,9 @@ Art. 16
 
 Esami speciali
 
-1 Mediante gli esami speciali si accerta se le persone esaminate dispongono delle ca-
+1 Mediante gli esami speciali si accerta se le persone esaminate dispongono delle
 
-pacità specifiche necessarie per esercitare determinate funzioni.
+capacità specifiche necessarie per esercitare determinate funzioni.
 2 Gli esami speciali hanno luogo durante le giornate di reclutamento, sempre che le
 
 condizioni locali e il tempo a disposizione lo consentano.
@@ -350,7 +360,8 @@ Obbligo militare
 
 2 Il profilo delle esigenze delle singole funzioni della protezione civile è allestito
 
-dall’Ufficio federale della protezione civile in collaborazione con il Comando del reclutamento e i Cantoni.
+dall’Ufficio federale della protezione della popolazione4 in collaborazione con il
+Comando del reclutamento e i Cantoni.
 3 Per la medesima funzione, agli uomini e alle donne è applicato lo stesso profilo
 
 delle esigenze.
@@ -397,6 +408,7 @@ Inizio della scuola reclute
 
 zia al più presto 3 mesi e al più tardi 12 mesi dopo le giornate di reclutamento.
 2 Nell’interesse delle persone soggette all’obbligo di leva è possibile derogare a tali
+
 termini, sempre che i bisogni dell’esercito lo consentano.
 
 Sezione 6: Reclutamento dei quadri
@@ -408,19 +420,25 @@ Esame del potenziale per la funzione di quadro
 
 a.
 
+4
+
+6
+
 l’idoneità di base delle persone soggette all’obbligo di leva per un impiego
 come sottufficiali;
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell'art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+Reclutamento. O del DDPS
+
+511.110
 
 b. l’idoneità di base delle persone che prestano servizio militare per un impiego
 come sottufficiali superiori o ufficiali;
 c.
-6
 
 l’idoneità di base dei quadri alla funzione di quadro a contratto temporaneo.
-
-Reclutamento – O del DDPS
-
-511.110
 
 2 I contenuti degli esami sono analoghi agli esami del profilo attitudinale delle per-
 
@@ -467,12 +485,15 @@ razione per la pertinente funzione di quadro.
 Sezione 7: Reclutamento per il servizio di promovimento della pace
 Art. 23
 1 I contenuti degli esami del reclutamento per il servizio di promovimento della pace
-
 sono analoghi a quelli degli esami del profilo attitudinale delle persone soggette all’obbligo di leva e tengono conto dei requisiti specifici per l’impiego nel servizio di
 promovimento della pace.
-2 Il Comando del reclutamento, in collaborazione con i pertinenti servizi specializza-
+2 Il Comando del reclutamento, in collaborazione con i pertinenti servizi specializzati, stabilisce gli esami da sostenere e le tabelle di valutazione.
 
-ti, stabilisce gli esami da sostenere e le tabelle di valutazione.
+7
+
+511.110
+
+Obbligo militare
 
 Sezione 8: Disposizioni finali
 Art. 24
@@ -483,40 +504,21 @@ Modifica e abrogazione del diritto vigente
 
 a.
 
-2
-
-l’ordinanza del DDPS del 26 agosto 19942 concernente il reclutamento delle
+l’ordinanza del DDPS del 26 agosto 19945 concernente il reclutamento delle
 persone soggette all’obbligo di leva;
-[RU 1994 2457, 1996 3025]
-
-7
-
-511.110
-
-Obbligo militare
 
 b.
 
-l’ordinanza del DDPS del 10 novembre 19813 concernente l’esame delle attitudini fisiche dei reclutandi;
+l’ordinanza del DDPS del 10 novembre 19816 concernente l’esame delle attitudini fisiche dei reclutandi;
 
 c.
 
-l’ordinanza del DDPS del 26 agosto 19944 concernente gli esami d’attitudine e gli esami speciali delle persone soggette all’obbligo di leva.
+l’ordinanza del DDPS del 26 agosto 19947 concernente gli esami d’attitudine
+e gli esami speciali delle persone soggette all’obbligo di leva.
 
 2 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del DDPS del 12 febbraio 19915 concernente la giustizia penale
-militare
-Art. 1 lett. a e b
-...
-b.
-
-abrogata
-
-2. Ordinanza del DDPS del 19 dicembre 19946 sull’organizzazione dell’esercito
-(OOE-DDPS)
-Art. 24 cpv. 2 frase introduttiva e lett. a
-...
+…8
 Art. 25
 
 Disposizione transitoria
@@ -526,7 +528,7 @@ Disposizione transitoria
 del reclutamento disciplina mediante istruzioni il passaggio dal precedente sistema
 di reclutamento al nuovo iter con informazione preliminare, giornata informativa e
 giornate di reclutamento.
-2 Conformemente all’articolo 148 capoverso 1 dell’ordinanza del 7 dicembre 19987
+2 Conformemente all’articolo 148 capoverso 1 dell’ordinanza del 7 dicembre 19989
 
 sui controlli militari (OCM), gli organi che si occupano del reclutamento ottengono
 tutti gli accessi ai dati necessari per l’introduzione del nuovo diritto in materia di
@@ -538,16 +540,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2002.
 
-3
-4
 5
 6
 7
+8
+9
 
 8
 
+[RU 1994 2457, 1996 3025]
 [RU 1982 64, 1983 1055 art. 15 cpv. 2 lett. g, 1990 264, 1994 2738]
 Non pubblicata nella RU.
-RS 322.21. La modificazione qui appresso è inserita nell’O menzionata.
-RS 513.111. La modificazione qui appresso è inserita nell’O menzionata.
-RS 511.22
+Le modifiche possono essere consultate alla RU 2002 892.
+[RU 1999 941 2903 art. 121 n. 1, 2001 190 n. I 1. RU 2004 5299 art. 43]
