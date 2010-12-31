@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/59610/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -18,12 +18,14 @@ Règlement
 des études des lycées cantonaux
 (admission, promotion et examens)
 
-Etat en
-août 2008
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
-vu le règlement général des lycées cantonaux, du 13 mai 19971);
+1)
+vu le règlement général des lycées cantonaux, du 13 mai 1997 ;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
@@ -45,9 +47,13 @@ ORM).
 
 CHAPITRE 2
 Admission
+3)
+
+e
+
 En général
 
-Art. 23) Les élèves régulièrement promus de 9e année section de maturités
+Art. 2 Les élèves régulièrement promus de 9 année section de maturités
 d'une école secondaire du canton sont admis en qualité d'élèves réguliers en
 classe de première année.
 
@@ -62,7 +68,9 @@ L'admission des élèves provenant d'une école officielle d'un autre canton peu
 être subordonnée aux possibilités d'accueil. Sauf circonstances
 exceptionnelles, l'entrée se fait au début de l'année scolaire.
 
-FO 1997 No 36
+o
+
+FO 1997 N 36
 1)
 RSN 411.11
 2)
@@ -225,16 +233,17 @@ Toutes les disciplines qui figurent au plan d'étude font l'objet d'une évaluat
 notée.
 Note annuelle
 
-Art. 99) 1Dans chaque discipline, la note annuelle est la moyenne établie sur
+9)
+
+1
+
+Art. 9
+Dans chaque discipline, la note annuelle est la moyenne établie sur
 l'ensemble des résultats obtenus par l'élève au cours de l'année. Elle est
 exprimée en points et demi-points.
-
 6)
-
 7)
-
 8)
-
 9)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
@@ -278,11 +287,13 @@ n'est pas supérieur à la somme simple de tous les écarts vers le haut par
 rapport à cette même note;
 b) quatre notes au plus sont inférieures à 4;
 c) aucune note n'est inférieure à 3.
+11)
 
 Pouvoir de
 décision
 
-Art. 1211) La conférence décide de la promotion ou de la non-promotion en se
+Art. 12
+La conférence décide de la promotion ou de la non-promotion en se
 référant au présent règlement.
 
 Exception
@@ -293,9 +304,9 @@ résultats ne répondraient pas aux conditions prévues à l'article 11.
 2
 
 Si les circonstances le justifient, la conférence peut également accorder la
-poursuite des études, pour un semestre, à un élève provisoire ou répétant dont
-les résultats en fin de semestre ne répondraient pas aux conditions prévues à
-l'article 11.
+poursuite des études, pour un semestre, à un élève provisoire ou répétant
+dont les résultats en fin de semestre ne répondraient pas aux conditions
+prévues à l'article 11.
 Répétition d'une
 classe
 
@@ -307,8 +318,8 @@ réservée.
 
 La répétition d'une classe peut être refusée dans les cas de répétition
 successive ou lorsque l'échec est dû à des absences fréquentes et délibérées
-ou à des résultats très nettement insuffisants. La conférence se prononce dans
-chaque cas.
+ou à des résultats très nettement insuffisants. La conférence se prononce
+dans chaque cas.
 3
 
 Tout élève de première ou deuxième année qui quitte l'école avant le
@@ -360,8 +371,8 @@ travail de maturité s’il le désire.
 Changement
 d'orientation
 
-Art. 1716) 1L'élève qui désire changer d'option spécifique, de branche dans les
-disciplines fondamentales ou de niveau de mathématiques ne peut le faire
+Art. 1716) 1L'élève qui désire changer d'option spécifique, de branche dans
+les disciplines fondamentales ou de niveau de mathématiques ne peut le faire
 qu'au terme de la première année. A la fin du premier semestre de cette
 année-là, les changements sont possibles si les effectifs le permettent.
 L'autorisation du directeur est requise dans chaque cas.
@@ -391,7 +402,6 @@ Admission
 
 Art. 1917) 1Seuls les élèves qui ont suivi régulièrement les cours de dernière
 année sont admis aux examens ordinaires de maturité.
-
 14)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
@@ -418,12 +428,16 @@ Si un candidat est empêché par la maladie de se présenter aux examens de
 la session ordinaire, le directeur peut l'autoriser à les passer lors d'une session
 spéciale. Un certificat médical est exigé. D'autres cas de force majeure
 peuvent être pris en considération.
+18)
+
 Jury
 
-Art. 2018) Tous les examens sont appréciés et notés par un jury qui comprend
-deux membres: le maître enseignant et un expert choisi en dehors du lycée.
-Lorsqu'un des membres du jury est victime d'un empêchement, le directeur
-prend les mesures nécessaires pour garantir le nombre requis d'experts.
+Art. 20
+Tous les examens sont appréciés et notés par un jury qui
+comprend deux membres: le maître enseignant et un expert choisi en dehors
+du lycée. Lorsqu'un des membres du jury est victime d'un empêchement, le
+directeur prend les mesures nécessaires pour garantir le nombre requis
+d'experts.
 
 Conformité à
 l'ORM
@@ -447,11 +461,10 @@ Dans le courant des deux années qui précèdent l'examen, chaque
 élève doit effectuer, seul ou en équipe, un travail autonome d'une certaine
 importance. Ce travail fait l'objet d'un texte ou d'un commentaire rédigé et
 d'une présentation orale devant un jury de deux membres.
-
 2
 
-Le travail de maturité fait l’objet d’une note qui entre en considération dans les
-critères d’obtention du certificat de maturité.
+Le travail de maturité fait l’objet d’une note qui entre en considération dans
+les critères d’obtention du certificat de maturité.
 3
 
 Dans le cas d'un travail d'équipe, l'évaluation tient compte de l'apport
@@ -459,7 +472,9 @@ personnel de chacun.
 Nature des
 examens
 
-Art. 2420)
+20)
+
+Art. 24
 
 1
 
@@ -497,7 +512,12 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 Durée des
 examens
 
-Art. 2521) 1Les examens des disciplines énumérées à l'article 24, alinéa 1,
+21)
+
+1
+
+Art. 25
+Les examens des disciplines énumérées à l'article 24, alinéa 1,
 comportent un écrit de quatre heures et un oral de quinze minutes.
 2
 
@@ -509,8 +529,9 @@ Dans les options spécifiques comprenant deux disciplines, l'examen oral peut
 être prolongé jusqu'à vingt minutes.
 Cas particuliers
 
-Art. 26 Les examens des options spécifiques et des options complémentaires
-peuvent prendre des formes adaptées au plan d'étude de ces disciplines.
+Art. 26 Les examens des options spécifiques et des options
+complémentaires peuvent prendre des formes adaptées au plan d'étude de
+ces disciplines.
 
 Notes de maturité
 et d'examen
@@ -537,29 +558,28 @@ et oral arrondie à la demie ou à l'entier supérieurs.
 
 Conformément à l'article 27, la note de maturité est la moyenne arithmétique
 de la note de la dernière année enseignée et de celle de l'examen, arrondie de
-telle façon que, sur l'ensemble des cinq disciplines d'examen, le total des gains
-n'excède pas un quart de point.
+telle façon que, sur l'ensemble des cinq disciplines d'examen, le total des
+gains n'excède pas un quart de point.
 3
 
 L'ordre de traitement des notes pour l'application de l'alinéa 2 est défini
 comme suit:
-a) les notes inférieures à 4 sont arrondies à la demie ou à l'entier de manière à
-minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart de
-point;
+a) les notes inférieures à 4 sont arrondies à la demie ou à l'entier de manière
+à minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart
+de point;
 b) les notes supérieures ou égales à 4 sont ensuite arrondies à la demie ou à
 l'entier, avec un gain total, cumulé à celui de la lettre a, nul ou d'un quart de
 point.
 Critères de
 réussite
 
-Art. 3025) 1Le certificat de maturité est obtenu si pour l'ensemble des quatorze
-notes de maturité:
+Art. 3025) 1Le certificat de maturité est obtenu si pour l'ensemble des
+quatorze notes de maturité:
 
 21)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
-22)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
 23)
@@ -567,9 +587,7 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 2008-2009
 24)
 Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
-25)
-Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
+22)
 
 7
 
@@ -611,9 +629,10 @@ de maturité ne doit pas dépasser cent caractères.
 Réclamation
 
 Art. 3529) Toute décision relative aux admissions, promotions et examens
-peut faire l'objet de recours au département, puis au Tribunal administratif,
+peut faire l'objet de recours au département, puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197930).
+30)
+du 27 juin 1979 .
 
 CHAPITRE 5
 Dispositions transitoires et finales
@@ -626,12 +645,12 @@ Art. 3631) 1Le présent règlement entre en vigueur au début de l'année scolai
 Ce règlement ne s'applique pas aux volées de deuxième et troisième année
 de l'année 2008-2009. Les élèves de ces volées restent soumis au règlement
 du 13 mai 1997 jusqu'à l'obtention de leur certificat de maturité.
-Dernières
-maturités à types
 
-Art. 3732)
+25)
+
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
 26)
-
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
 27)
@@ -641,23 +660,32 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
 29)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
-effet au début de l'année scolaire 2008-2009
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 avril 2008 (FO 2008 N° 21) avec
+effet au début de l'année scolaire 2008-2009 et A du 22 décembre 2010 (FO 2010 N° 51)
+er
+avec effet au 1 janvier 2011
 30)
 RSN 152.130
 31)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
-32)
-Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 8
 
 411.110
+Dernières
+maturités à types
+
+32)
+
+Art. 37
+
 Art. 3833)
+34)
+
 Cas du type E
 
-Art. 3934)
+Art. 39
 
 Redoublements
 dans le nouveau
@@ -680,14 +708,18 @@ A son entrée en vigueur, il abroge les règlements suivants:
 – règlement des examens du Gymnase cantonal de La Chaux-de-Fonds, du
 31 mai 199038);
 – règlement interne de l'Ecole supérieure de commerce de Neuchâtel, du 28
-mars 199639);
-– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 199040);
+39)
+mars 1996 ;
+– règlement interne de l'Ecole supérieure de commerce de La Chaux-de40)
+Fonds, du 2 juillet 1990 ;
 – règlement des examens, section maturité, du Gymnase Numa-Droz de
 Neuchâtel, du 24 février 198941);
 – règlement du Gymnase du Val-de-Travers, du 7 novembre 198942).
 
-33)
+32)
 
+Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+33)
 Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 34)
 Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
