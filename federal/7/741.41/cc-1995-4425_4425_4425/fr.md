@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)"
 short: "OETV"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20100701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les véhicules routiers
 741.41
 
 (OETV)
-du 19 juin 1995 (Etat le 1er juillet 2010)
+du 19 juin 1995 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1 et 3, 18, al. 2, 25, 103, al. 1 et 3 ainsi que 106, al. 1, 6 et 10,
@@ -9694,7 +9694,6 @@ complétée par la décision
 2004/90/CE
 (JO L 31 du 4.2.2004, p. 21)
 rectifiée dans
-(JO L 25 du 1.2.2007, p. 12)
 
 588
 
@@ -9704,7 +9703,8 @@ No du
 règl. ECE
 
 Nouvelle teneur selon le ch. II al. 2 de l'O du 14 oct. 2009, en vigueur depuis le 1er avril
-2010 (RO 2009 5705, 2010 879).
+2010 (RO 2009 5705, 2010 879). Mise à jour selon le ch. I de l'O du 30 juin 2010,
+en vigueur depuis le 1er janv. 2011 (RO 2010 3219).
 
 Véhicules routiers. Exigences techniques
 
@@ -9719,15 +9719,7 @@ et des actes modificateurs
 No du
 règl. ECE
 
-2004/3/CE
-2004/78/CE
-
-74/150/CEE
-
-92/61/CEE
-
-2002/24/CE
-
+(JO L 25 du 1.2.2007, p. 12)
 (JO L 49 du 19.2.2004, p. 36)
 (JO L 153 du 30.4.2004, p. 104)
 rectifiée dans
@@ -9801,8 +9793,14 @@ JO L 49 du 22.2.2003, p. 24, modifiée par les directives
 ou règlement:
 2003/77/CE
 (JO L 211 du 21.8.2003, p. 24)
-2005/30/CE
-(JO L 106 du 27.4.2005, p. 17)
+2004/3/CE
+2004/78/CE
+
+74/150/CEE
+
+92/61/CEE
+
+2002/24/CE
 
 141
 
@@ -9811,24 +9809,27 @@ ou règlement:
 Texte législatif
 de base CE/CEE
 
+Circulation routière
+
+Titre et informations relatives à la publication du texte législatif de base
+et des actes modificateurs
+
+2005/30/CE
+
 2003/37/CE
 
 2007/46/CE
 
 142
 
-Circulation routière
-
-Titre et informations relatives à la publication du texte législatif de base
-et des actes modificateurs
-
+(JO L 106 du 27.4.2005, p. 17)
 rectifiée dans
 (JO L330 du 28.11.2006, p. 16)
 2006/120/CE
 2006/96/CE
 (JO L 363 du 20.12.2006, p. 81)
-2006/120/CE
 (JO L330 du 28.11.2006, p. 16)
+2006/120/CE
 1137/2008/CE (JO L 311 du 21.11.2008, p. 1)
 2009/62/CE
 (JO L 198 du 30.7.2009, p. 20)
@@ -9951,8 +9952,8 @@ de base CE/CEE et des actes modificateurs
 No du
 règl. ECE
 
-ECE-R 51
 Directive 70/157 du Conseil, du 6 février 1970, concernant
+ECE-R 51
 le rapprochement des législations des Etats membres relatives ECE-R 59
 au niveau sonore admissible et au dispositif d’échappement des
 véhicules à moteur;
@@ -9979,8 +9980,8 @@ JO L 42 du 23.2.1970, p. 16, modifiée par les directives:
 1999/101/CE
 2006/96/CE
 (JO L 363 du 20.12.2006, p. 81)
-2007/34/CE
 (JO L 155 du 15.6.2007, p. 49)
+2007/34/CE
 Directive 70/220 du Conseil, du 20 mars 1970, concernant
 ECE-R 83
 le rapprochement des législations des Etats membres relatives
@@ -10012,10 +10013,8 @@ rectifiée dans
 (JO L 242 du 30.8.1991, p. 1)
 93/59/CEE
 (JO L 186 du 28.6.1993, p. 21)
-94/12/CEE
 (JO L 100 du 23.3.1994, p. 42)
-(JO L 210 du 20.8.1996, p. 25)
-96/44/CE
+94/12/CEE
 
 143
 
@@ -10027,6 +10026,7 @@ Texte législatif
 Titre et informations relatives à la publication du texte législatif de base
 de base CE/CEE et des actes modificateurs
 
+96/44/CE
 96/69/CE
 
 98/69/CE
@@ -10046,6 +10046,7 @@ de base CE/CEE et des actes modificateurs
 No du
 règl. ECE
 
+(JO L 210 du 20.8.1996, p. 25)
 (JO L 282 du 1.11.1996, p. 64)
 rectifiée dans
 (JO L 83 du 25.3.1997, p. 23)
@@ -10058,8 +10059,8 @@ rectifiée dans
 ne concerne que le texte français)
 98/77/CE
 (JO L 286 du 23.10.1998, p. 34)
-(JO L 334 du 28.12.1999, p. 43)
 1999/102/CE
+(JO L 334 du 28.12.1999, p. 43)
 2001/1/CE
 (JO L 35 du 6.2.2001, p. 34)
 2001/100/CE
@@ -10071,8 +10072,8 @@ ne concerne que le texte français)
 (JO L 363 du 20.12.2006, p. 81)
 2006/96/CE
 voir également le règlement no 715/2007/CE
-Directive 70/221 du Conseil, du 20 mars 1970, concernant
 ECE-R 58
+Directive 70/221 du Conseil, du 20 mars 1970, concernant
 le rapprochement des législations des Etats membres relatives
 aux réservoirs de carburant liquide et aux dispositifs de
 protection arrière des véhicules à moteur et de leurs remorques;
@@ -10087,8 +10088,8 @@ JO L 76 du 6.4.1970, p. 23, modifiée par les directives:
 (JO L 106 du 3.5.2000, p. 7)
 (JO L 48 du 18.2.2006, p. 16)
 2006/20/CE
-(JO L 363 du 20.12.2006, p. 81)
 2006/96/CE
+(JO L 363 du 20.12.2006, p. 81)
 Directive 70/222 du Conseil, du 20 mars 1970, concernant
 le rapprochement des législations des Etats membres relatives à
 l’emplacement et au montage des plaques d’immatriculation
@@ -10120,7 +10121,6 @@ JO L 176 du 10.8.1970, p. 5, modifiée par les directives:
 ECE-R 28
 Directive 70/388 du Conseil, du 27 juillet 1970, concernant
 le rapprochement des législations des Etats membres relatives à
-l’avertisseur acoustique des véhicules à moteur;
 
 Véhicules routiers. Exigences techniques
 
@@ -10136,12 +10136,13 @@ de base CE/CEE et des actes modificateurs
 
 72/306/CEE
 
+l’avertisseur acoustique des véhicules à moteur;
 JO L 176 du 10.8.1970, p. 12, rectifiée dans JO L 329 du
 25.11.1982, p. 31, modifiée par les directives:
 87/354/CEE
 (JO L 192 du 11.7.1987, p. 43)
-2006/96/CE
 (JO L 363 du 20.12.2006, p. 81)
+2006/96/CE
 Directive 71/127 du Conseil, du 1er mars 1971, concernant le
 rapprochement des législations des Etats membres relatives aux
 rétroviseurs des véhicules à moteur;
@@ -10189,8 +10190,8 @@ produits par les véhicules à moteur;
 JO L 152 du 6.7.1972, p. 15, modifiée par les directives:
 89/491/CEE
 (JO L 238 du 15.8.1989, p. 43)
-95/54/CE
 (JO L 266 du 8.11.1995, p. 1)
+95/54/CE
 2004/104/CE
 (JO L 337 du 13.11.2004, p. 13)
 rectifiée dans
@@ -10215,8 +10216,6 @@ des moteurs diesel destinés à la propulsion des véhicules;
 JO L 190 du 20.8.1972, p. 1, modifiée par les directives:
 89/491/CEE
 (JO L 238 du 15.8.1989, p. 43)
-97/20/CE
-(JO L 125 du 16.5.1997, p. 21)
 
 741.41
 
@@ -10258,11 +10257,13 @@ de base CE/CEE et des actes modificateurs
 No du
 règl. ECE
 
-2005/21/CE
+97/20/CE
+(JO L 125 du 16.5.1997, p. 21)
 (JO L 61 du 8.3.2005, p. 25)
+2005/21/CE
 voir également le règlement no 715/2007/CE
-ECE-R 21
 Directive 74/60 du Conseil, du 17 décembre 1973,
+ECE-R 21
 concernant le rapprochement des législations des Etats
 membres relatives à l’aménagement intérieur des
 véhicules à moteur
@@ -10271,12 +10272,12 @@ JO L 38 du 11.2.1974, p. 2, modifiée par les directives:
 (JO L 206 du 29.7.1978, p. 26)
 2000/4/CE
 (JO L 87 du 8.4.2000, p. 22)
-Directive 74/61 du Conseil, du 17 décembre 1973,
 ECE-R 18
-concernant le rapprochement des législations des Etats
+Directive 74/61 du Conseil, du 17 décembre 1973,
 ECE-R 97
-membres relatives aux dispositifs de protection contre une
+concernant le rapprochement des législations des Etats
 ECE-R 116
+membres relatives aux dispositifs de protection contre une
 utilisation non autorisée des véhicules à moteur;
 JO L 38 du 11.2.1974, p. 22, modifiée par les directives:
 95/56/CE
@@ -10304,8 +10305,8 @@ rectifiée dans
 (JO L 277 du 10.10.1997, p. 24)
 (JO L 170 du 16.6.1998, p. 13)
 98/38/CE
-2006/26/CE
 (JO L 65 du 7.3.2006, p. 22)
+2006/26/CE
 voir également la directive 2009/63/CE
 Directive 74/152 du Conseil, du 4 mars 1974, concernant le
 rapprochement des législations des Etats membres relatives à la
@@ -10318,13 +10319,13 @@ rectifiée dans
 (JO L 118 du 6.5.1988, p. 42)
 88/412/CEE
 (JO L 200 du 26.7.1988, p. 31)
-(JO L 277 du 10.10.1997, p. 24)
 97/54/CE
+(JO L 277 du 10.10.1997, p. 24)
 (JO L 322 du 1.12.1998, p. 40)
 98/89/CE
 voir également la directive 2009/60/CE
-ECE-R 12
 Directive 74/297 du Conseil, du 4 juin 1974, concernant le
+ECE-R 12
 rapprochement des législations des Etats membres relatives à
 l’aménagement intérieur des véhicules à moteur (comportement
 du dispositif de conduite en cas de choc);
@@ -10413,8 +10414,8 @@ JO L 266 du 2.10.1974, p. 4, modifiée par les directives:
 (JO L 192 du 11.7.1987, p. 43)
 2006/96/CE
 (JO L 363 du 20.12.2006, p. 81)
-(JO L 75 du 15.3.2007, p. 21)
 2007/15/CE
+(JO L 75 du 15.3.2007, p. 21)
 Directive 75/321 du Conseil, du 20 mai 1975, concernant le
 rapprochement des législations des Etats membres relatives au
 dispositif de direction des tracteurs agricoles ou forestiers à
@@ -12106,7 +12107,7 @@ et des actes modificateurs
 No du
 règl. ECE
 
-combustion interne destinés aux engins mobiles non routiers
+combustion interne destinés aux engins mobiles non routiers;
 JO L 59 du 27.2.1998, p. 1, modifiée par les directives ou
 règlement:
 2001/63/CE
@@ -12123,8 +12124,10 @@ ne concerne que les textes allemand et italien)
 (JO L 363 du 20.12.2006, p. 368)
 rectifiée dans
 (JO L 80 du 21.3.2007, p. 15)
-(JO L 188 du 18.7.2009, p. 14)
 596/2009/CE
+(JO L 188 du 18.7.2009, p. 14)
+(JO L 86 du 1.4.2010, p. 29)
+2010/26/UE
 2004/108/CE Directive 2004/108 du Parlement européen et du Conseil du
 15 décembre 2004 relative au rapprochement des législations
 des États membres concernant la compatibilité électromagnétique et abrogeant la directive 89/336/CEE;
@@ -12145,9 +12148,9 @@ JO L 370 du 31.12.1985, p. 1
 appliqué par la directive 88/599/CEE
 (JO L 325 du 29.11.1988, p. 55)
 modifiée par:
-Règlement
 no 2135/98/CE
 (JO L 274 du 9.10.1998, p. 1)
+Règlement
 complétée par la décision 93/172/CEE
 (JO L 72 du 25.3.1993, p. 30)
 complétée par la décision 93/173/CEE
@@ -12168,10 +12171,6 @@ voir également le règlement n 561/2006/CE
 3821/85/CEE Règlement no 3821/85 du Conseil, du 20 décembre 1985,
 concernant l’appareil de contrôle dans le domaine des transports par route;
 JO L 370 du 31.12.1985, p. 8, modifié par:
-no 3314/90/CEE (JO L 318 du 17.11.1990, p. 20)
-Règlement
-Règlement
-no 3572/90/CEE (JO L 353 du 17.12.1990, p. 13)
 
 166
 
@@ -12189,12 +12188,18 @@ Règlement
 Règlement
 Règlement
 Règlement
+Règlement
+Règlement
 
+no 3314/90/CEE
+no 3572/90/CEE
 no 3688/92/CEE
 no 2479/95/CE
 no 1056/97/CE
 no 2135/98/CE
 
+(JO L 318 du 17.11.1990, p. 20)
+(JO L 353 du 17.12.1990, p. 13)
 (JO L 374 du 22.12.1992, p. 12)
 (JO L 256 du 26.10.1995, p. 8)
 (JO L 154 du 12.6.1997, p. 21)
@@ -12237,9 +12242,9 @@ l’harmonisation de certaines dispositions en matière sociale dans le domaine
 des transports par route et du règlement no 3821/85 concernant l’appareil de
 contrôle dans le domaine des transports par route;
 JO L 325 du 29.11.1988, p. 55, modifié par:
-Règlement
 no 2135/98/CE
 (JO L 274 du 9.10.1998, p. 1)
+Règlement
 voir également la directive 2006/22/CE
 93/172/CEE Décision 93/172 de la Commission, du 22 février 1993, établissant le
 formulaire normalisé prévu à l’art. 6 de la directive 88/599 du Conseil dans le
@@ -12264,16 +12269,26 @@ Directive
 législation sociale dans le domaine des transports par route, modifiant les
 règlements (CEE) no 3821/85 et (CE) no 2135/98 du Conseil et abrogeant le
 règlement (CEE) no 3820/85 du Conseil;
-JO L 102 du 11.4.2006, p. 1, rectifiée dans
-JO L 70 du 14.3.2009, p. 19/ne concerne que le texte allemand
 
 167
 
 741.41
 
-15
-
 Circulation routière
+
+Texte législatif
+de base CE/CEE
+
+Titre et informations relatives à la publication du texte législatif de base de base
+et des actes modificateurs
+
+JO L 102 du 11.4.2006, p. 1, rectifiée dans
+JO L 70 du 14.3.2009, p. 19 (ne concerne que le texte allemand),
+modifié par:
+Règlement
+no 1073/2009/CE (JO L 300 du 14.11.2009, p. 88)
+
+15
 
 Règlements de l’ECE
 
@@ -12331,8 +12346,7 @@ Amend. 02/Compl. 1
 Amend. 03
 09.03.1986
 (Ce règlement à été remplacé par le
-o
-règlement n 37)
+règlement no 37)
 76/757/CEE
 Règlement ECE no 3, du 1er novembre 1963, sur les
 prescriptions uniformes relatives à l’homologation des dispositifs 79/532/CEE
@@ -12359,30 +12373,10 @@ Amend. 02/Compl. 5
 Amend. 02/Compl. 5/Corr. 1
 11.08.2002
 Amend. 02/Compl. 6
-16.07.2003
-Amend. 02/Compl. 7
-12.11.2003
-Amend. 02/Compl. 6/Corr. 1
-12.08.2004
-Amend. 02/Compl. 8
-13.11.2004
-Amend. 02/Compl. 9
-02.02.2007
-Amend. 02/Compl. 10
-24.10.2009
-Amend. 02/Compl. 11
-76/760/CEE
-Règlement ECE no 4, du 15 avril 1964, sur les prescriptions
-79/532/CEE
-uniformes relatives à l’homologation des dispositifs d’éclairage
-de la plaque arrière d’immatriculation des véhicules à moteur
-(à l’exception des motocycles) et de leurs remorques;
 
 ECE-R 2
 
 ECE-R 3
-
-ECE-R 4
 
 168
 
@@ -12394,19 +12388,32 @@ Véhicules routiers. Exigences techniques
 No du
 règl. ECE
 
+ECE-R 4
+
 ECE-R 5
 
 ECE-R 6
 
 Titres des règlements avec compléments
 
-741.41
-
-Texte législatif
-de base CE/CEE
-
-modifié par:
+Amend. 02/Compl. 7
+16.07.2003
+12.11.2003
+Amend. 02/Compl. 6/Corr. 1
+12.08.2004
+Amend. 02/Compl. 8
+13.11.2004
+Amend. 02/Compl. 9
+02.02.2007
+Amend. 02/Compl. 10
+24.10.2009
+Amend. 02/Compl. 11
+Règlement ECE no 4, du 15 avril 1964, sur les prescriptions
+uniformes relatives à l’homologation des dispositifs d’éclairage
+de la plaque arrière d’immatriculation des véhicules à moteur
+(à l’exception des motocycles) et de leurs remorques;
 en vigueur dès le:
+modifié par:
 06.05.1974
 Amend. 00/Compl. 1
 28.02.1989
@@ -12417,31 +12424,31 @@ Amend. 00/Corr. 1
 Amend. 00/Compl. 3
 30.08.1992
 Amend. 00/Compl. 4
-Amend. 00/Compl. 5
 11.02.1996
-Amend. 00/Compl. 6
+Amend. 00/Compl. 5
 15.01.1997
-Amend. 00/Compl. 7
+Amend. 00/Compl. 6
 18.01.1998
-Amend. 00/Compl. 8
+Amend. 00/Compl. 7
 13.01.2000
-Amend. 00/Compl. 9
+Amend. 00/Compl. 8
 26.08.2002
-26.02.2003
+Amend. 00/Compl. 9
 Amend. 00/Compl. 10
 26.02.2003
 Amend. 00/Compl. 10/Corr. 1
-04.07.2006
+26.02.2003
 Amend. 00/Compl. 11
-02.02.2007
+04.07.2006
 Amend. 00/Compl. 12
-14.11.2007
+02.02.2007
 Amend. 00/Compl. 10/Corr. 2
+14.11.2007
 11.07.2008
 Amend. 00/Compl. 13
 15.10.2008
 Amend. 00/Compl. 14
-Règlement ECE no 5, du 30 septembre 1967, sur les prescriptions 76/761/CEE
+Règlement ECE no 5, du 30 septembre 1967, sur les prescriptions
 uniformes relatives à l’homologation des projecteurs scellés
 «Sealed-Beam» pour véhicules à moteur émettant un faisceaucroisement asymétrique européen ou un faisceau-route ou les
 deux faisceaux;
@@ -12467,12 +12474,11 @@ Amend. 02/Compl. 5
 Amend. 02/Compl. 6
 15.10.2008
 Amend. 02/Compl. 7
-76/759/CEE
 Règlement ECE no 6, du 15 octobre 1967, sur les prescriptions
-uniformes relatives à l’homologation des indicateurs de direction 79/532/CEE
+uniformes relatives à l’homologation des indicateurs de direction
 des véhicules à moteur et de leurs remorques;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Amend. 01
 27.06.1987
 Corr. 1
@@ -12483,30 +12489,23 @@ Amend. 01/Compl. 2
 28.02.1990
 Corr.
 10.04.1990
-05.05.1991
 Amend. 01/Compl. 3
-01.07.1992
+05.05.1991
 Corr. 2
-02.12.1992
-Amend. 01/Compl. 4
-13.01.1993
-Amend. 01/Compl. 5
-11.02.1996
-Amend. 01/Compl. 6
-Amend. 01/Compl. 7
-03.09.1997
-Amend. 01/Compl. 8
-24.07.2000
-Amend. 01/Compl. 9
-26.12.2000
-Amend. 01/Compl. 10
-26.08.2002
-Amend. 01/Compl. 11
-26.02.2004
-12.11.2003
-Amend. 01/Compl. 10/Corr. 1
-26.02.2004
-Amend. 01/Compl. 11/Corr. 1
+01.07.1992
+
+741.41
+
+Texte législatif
+de base CE/CEE
+
+76/760/CEE
+79/532/CEE
+
+76/761/CEE
+
+76/759/CEE
+79/532/CEE
 
 169
 
@@ -12528,28 +12527,48 @@ Titres des règlements avec compléments
 Texte législatif
 de base CE/CEE
 
+02.12.1992
+Amend. 01/Compl. 4
+13.01.1993
+Amend. 01/Compl. 5
+11.02.1996
+Amend. 01/Compl. 6
+Amend. 01/Compl. 7
+03.09.1997
+Amend. 01/Compl. 8
+24.07.2000
+Amend. 01/Compl. 9
+26.12.2000
+Amend. 01/Compl. 10
+26.08.2002
+Amend. 01/Compl. 11
+26.02.2004
+12.11.2003
+Amend. 01/Compl. 10/Corr. 1
+26.02.2004
+Amend. 01/Compl. 11/Corr. 1
 09.11.2005
 Amend. 01/Compl. 12
 09.03.2005
 Amend. 01/Compl. 9/Corr. 1
 04.07.2006
 Amend. 01/Compl. 13
-Amend. 01/Compl. 14
 02.02.2007
-Amend. 01/Compl. 15
+Amend. 01/Compl. 14
 11.06.2007
-Amend. 01/Compl. 16
+Amend. 01/Compl. 15
 11.07.2008
-Amend. 01/Compl. 17
+Amend. 01/Compl. 16
 15.10.2008
-Amend. 01/Compl. 16/Corr. 1
+Amend. 01/Compl. 17
 10.03.2009
-24.10.2009
+Amend. 01/Compl. 16/Corr. 1
 Amend. 01/Compl. 18
+24.10.2009
 76/758/CEE
 Règlement ECE no 7, du 15 octobre 1967, sur les prescriptions
-79/532/CEE
 uniformes relatives à l’homologation des feux-position avant et
+79/532/CEE
 arrière, des feux-stop et des feux-encombrement des véhicules à
 moteur (à l’exception des motocycles) et de leurs remorques;
 en vigueur dès le:
@@ -12574,26 +12593,26 @@ Corr. 3
 Amend. 02/Compl. 2
 10.03.1995
 Amend. 02/Compl. 2/Corr. 1
-Amend. 02/Compl. 3
 11.02.1996
-Amend. 02/Compl. 4
+Amend. 02/Compl. 3
 03.09.1997
-Amend. 02/Compl. 5
+Amend. 02/Compl. 4
 27.12.2000
-Amend. 02/Compl. 6
+Amend. 02/Compl. 5
 26.08.2002
-Amend. 02/Compl. 7
+Amend. 02/Compl. 6
 16.07.2003
-26.02.2004
+Amend. 02/Compl. 7
 Amend. 02/Compl. 8
 26.02.2004
 Amend. 02/Compl. 8/Corr. 1
-09.11.2005
+26.02.2004
 Amend. 02/Compl. 9
-04.07.2006
+09.11.2005
 Amend. 02/Compl. 10
-02.02.2007
+04.07.2006
 Amend. 02/Compl. 11
+02.02.2007
 11.06.2007
 Amend. 02/Compl. 12
 26.06.2007
@@ -12604,33 +12623,13 @@ Amend. 02/Compl. 13
 Amend. 02/Compl. 14
 10.03.2009
 Amend. 02/Compl. 12/Corr. 2
-Amend. 02/Compl. 15
 24.10.2009
+Amend. 02/Compl. 15
 Règlement ECE no 8, du 15 novembre 1967, sur les prescriptions 76/761/CEE
 uniformes relatives à l’homologation des projecteurs pour
 véhicules à moteur émettant un faisceau-croisement asymétrique
 et/ou un faisceau-route, et équipés de lampes à incandescence
 halogènes (H1, H2, H3, HB3, HB4, H7 et/ou H8);
-en vigueur dès le:
-modifié par:
-25.01.1971
-Amend. 01
-06.05.1974
-Amend. 02
-12.03.1978
-Amend. 03
-06.07.1986
-Amend. 04
-24.07.1989
-Amend. 04/Compl. 1
-28.11.1990
-Amend. 04/Compl. 2
-27.10.1992
-Amend. 04/Compl. 3
-13.01.1993
-Amend. 04/Compl. 4
-09.02.1994
-Amend. 04/Compl. 5
 
 Véhicules routiers. Exigences techniques
 
@@ -12643,10 +12642,28 @@ ECE-R 11
 
 ECE-R 12
 
-ECE-R 13
-
 Titres des règlements avec compléments
 
+modifié par:
+en vigueur dès le:
+25.01.1971
+Amend. 01
+06.05.1974
+Amend. 02
+12.03.1978
+Amend. 03
+06.07.1986
+Amend. 04
+24.07.1989
+Amend. 04/Compl. 1
+Amend. 04/Compl. 2
+28.11.1990
+Amend. 04/Compl. 3
+27.10.1992
+Amend. 04/Compl. 4
+13.01.1993
+Amend. 04/Compl. 5
+09.02.1994
 Amend. 04/Compl. 4/Corr. 1
 01.07.1994
 10.03.1995
@@ -12668,8 +12685,8 @@ Rév. 4/Corr. 1
 Règlement ECE no 10, du 1er avril 1969, sur les prescriptions
 uniformes relatives à l’homologation des véhicules en ce qui
 concerne l’antiparasitage;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 01
 19.03.1978
 Amend. 02
@@ -12727,21 +12744,6 @@ Amend. 03/Compl. 2
 Amend. 03/Compl. 2/Corr. 1
 23.03.2000
 Amend. 03/Compl. 3
-Règlement ECE no 13, du 1er juin 1970, sur les prescriptions
-uniformes relatives à l’homologation des véhicules en ce qui
-concerne le freinage;
-modifié par:
-en vigueur dès le:
-Amend. 01
-29.08.1973
-Amend. 02
-11.07.1974
-Amend. 03
-04.01.1979
-Amend. 04
-11.08.1981
-Amend. 05
-26.11.1984
 
 741.41
 
@@ -12757,29 +12759,47 @@ Chapitre 8
 
 74/297/CEE
 
-71/320/CEE
-
 171
 
 741.41
 
+Circulation routière
+
 No du
 règl. ECE
 
-Circulation routière
-
 Titres des règlements avec compléments
 
-Amend. 05/Compl. 1
+Texte législatif
+de base CE/CEE
+
+ECE-R 13
+
+Règlement ECE no 13, du 1er juin 1970, sur les prescriptions
+uniformes relatives à l’homologation des véhicules en ce qui
+concerne le freinage;
+modifié par:
+en vigueur dès le:
+Amend. 01
+29.08.1973
+Amend. 02
+11.07.1974
+Amend. 03
+04.01.1979
+Amend. 04
+11.08.1981
+Amend. 05
+26.11.1984
 01.04.1987
-Amend. 05/Compl. 2
+Amend. 05/Compl. 1
 05.10.1987
-Amend. 05/Compl. 3
+Amend. 05/Compl. 2
 29.07.1988
-Amend. 06
+Amend. 05/Compl. 3
 22.11.1990
-Amend. 06/Compl. 1
+Amend. 06
 15.11.1992
+Amend. 06/Compl. 1
 Amend. 06/Compl. 2
 24.08.1993
 Amend. 07
@@ -12860,6 +12880,18 @@ Rév. 5/Corr. 3
 26.06.2007
 Amend. 11
 11.07.2008
+
+71/320/CEE
+
+172
+
+Véhicules routiers. Exigences techniques
+
+No du
+règl. ECE
+
+Titres des règlements avec compléments
+
 Amend. 10/Compl. 5
 15.10.2008
 Amend. 11/Compl. 1
@@ -12869,35 +12901,11 @@ Rév. 6/Corr. 1
 10.03.2009
 Amend. 11/Corr. 1
 (ne concerne que le texte français)
-24.10.2009
 Amend. 11/Compl. 2
+24.10.2009
 ECE-R 13-H Règlement ECE no 13-H, du 11 mai 1998, sur les prescriptions
 uniformes relatives à l’homologation des voitures particulières
 en ce qui concerne le freinage;
-
-172
-
-Texte législatif
-de base CE/CEE
-
-71/320/CEE
-
-Véhicules routiers. Exigences techniques
-
-No du
-règl. ECE
-
-ECE-R 14
-
-ECE-R 16
-
-Titres des règlements avec compléments
-
-741.41
-
-Texte législatif
-de base CE/CEE
-
 modifié par:
 en vigueur dès le:
 Amend. 00 Corr. 1
@@ -12926,8 +12934,7 @@ Amend. 00/Compl. 6
 Amend. 00/Compl. 7
 24.10.2009
 Amend. 00/Compl. 8
-76/115/CEE
-Règlement ECE no 14, du 1er avril 1970, sur les prescriptions
+ECE-R 14 Règlement ECE no 14, du 1er avril 1970, sur les prescriptions
 uniformes relatives à l’homologation des véhicules à moteur en
 ce qui concerne les ancrages de ceintures de sécurité;
 modifié par:
@@ -12982,12 +12989,40 @@ Rév. 3/Corr. 1
 16.11.2005
 Amend. 06/Corr. 3
 16.11.2005
-Amend. 06/Corr. 4
 15.11.2006
-Amend. 06/Compl. 3
+Amend. 06/Corr. 4
 11.06.2007
-Amend. 06/Compl. 4
+Amend. 06/Compl. 3
 26.02.2009
+Amend. 06/Compl. 4
+
+741.41
+
+Texte législatif
+de base CE/CEE
+
+71/320/CEE
+
+76/115/CEE
+
+173
+
+741.41
+
+No du
+règl. ECE
+
+ECE-R 16
+
+174
+
+Circulation routière
+
+Titres des règlements avec compléments
+
+Texte législatif
+de base CE/CEE
+
 Amend. 06/Compl. 5
 22.07.2009
 Amend. 07
@@ -13001,28 +13036,7 @@ I
 Ceintures de sécurité, systèmes de retenue, dispositifs de
 retenue pour enfants et dispositifs de retenue pour enfants
 isofix pour les occupants des véhicules à moteur;
-
-173
-
-741.41
-
-No du
-règl. ECE
-
-Circulation routière
-
-Titres des règlements avec compléments
-
-II
-
-ECE-R 17
-
-174
-
-Texte législatif
-de base CE/CEE
-
-Véhicules équipés de ceintures de sécurité, témoins de port
+II Véhicules équipés de ceintures de sécurité, témoins de port
 de ceinture, systèmes de retenue, dispositifs de retenue pour
 enfants et dispositifs de retenue pour enfants isofix:
 modifié par:
@@ -13111,12 +13125,26 @@ Amend. 05/Compl. 2
 22.07.2009
 Amend. 06
 22.07.2009
-74/408/CEE
+
+Véhicules routiers. Exigences techniques
+
+741.41
+
+No du
+règl. ECE
+
+Titres des règlements avec compléments
+
+Texte législatif
+de base CE/CEE
+
+ECE-R 17
+
 Règlement ECE no 17, du 1er décembre 1970, sur les
-prescriptions uniformes relatives à l’homologation des véhicules 78/932/CEE
+prescriptions uniformes relatives à l’homologation des véhicules
 en ce qui concerne les sièges, leur ancrage et les appuis-tête;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Amend. 02
 09.03.1981
 Amend. 03
@@ -13127,22 +13155,8 @@ Amend. 04
 28.01.1990
 Rév. 3/Corr. 1
 11.09.1992
-26.01.1994
 Amend. 04/Compl. 1
-
-Véhicules routiers. Exigences techniques
-
-No du
-règl. ECE
-
-ECE-R 18
-
-ECE-R 19
-
-ECE-R 20
-
-Titres des règlements avec compléments
-
+26.01.1994
 Amend. 05
 26.12.1996
 Amend. 06
@@ -13173,16 +13187,16 @@ ce qui concerne leur protection contre une utilisation non
 autorisée;
 modifié par:
 en vigueur dès le:
-24.11.1980
 Amend. 01
-02.05.1986
+24.11.1980
 Corr. 1
-03.09.1997
+02.05.1986
 Amend. 02
-23.06.2005
+03.09.1997
 Amend. 03
-10.11.2007
+23.06.2005
 Amend. 03/Compl. 1
+10.11.2007
 15.10.2008
 Amend. 03/Compl. 2
 Règlement ECE no 19, du 1er mars 1971, sur les prescriptions
@@ -13190,26 +13204,26 @@ uniformes relatives à l’homologation des feux-brouillard avant
 pour véhicules à moteur;
 modifié par:
 en vigueur dès le:
-Amend. 01
 18.12.1974
-Amend. 02
+Amend. 01
 08.05.1988
-Amend. 02/Compl. 1
+Amend. 02
 28.02.1989
-Amend. 02/Compl. 2
+Amend. 02/Compl. 1
 28.02.1990
-Amend. 02/Compl. 3
+Amend. 02/Compl. 2
 28.11.1990
-27.10.1992
+Amend. 02/Compl. 3
 Amend. 02/Compl. 4
-16.06.1995
+27.10.1992
 Amend. 02/Compl. 5
-10.03.1995
+16.06.1995
 Rév. 3/Corr. 1
-15.01.1997
+10.03.1995
 Amend. 02/Compl. 6
-27.04.1998
+15.01.1997
 Amend. 02/Compl. 7
+27.04.1998
 06.02.1999
 Amend. 02/Compl. 8
 23.03.2000
@@ -13220,16 +13234,50 @@ Amend. 02/Compl. 10
 Amend. 02/Compl. 11
 11.06.2007
 Amend. 02/Compl. 12
-Amend. 02/Compl. 11/Corr. 1
 26.06.2007
+Amend. 02/Compl. 11/Corr. 1
 Amend. 02/Compl. 13
 11.07.2008
 Amend. 03
 11.07.2008
-Amend. 03/Corr. 1
+
+74/408/CEE
+78/932/CEE
+
+ECE-R 18
+
+ECE-R 19
+
+74/61/CEE
+
+76/762/CEE
+79/532/CEE
+97/24/CE
+Chapitre 2
+
+175
+
+741.41
+
+No du
+règl. ECE
+
+ECE-R 20
+
+ECE-R 21
+
+ECE-R 22
+
+176
+
+Circulation routière
+
+Titres des règlements avec compléments
+
 11.07.2008
-Amend. 02/Compl. 14
+Amend. 03/Corr. 1
 15.10.2008
+Amend. 02/Compl. 14
 Amend. 03/Compl. 1
 15.10.2008
 Amend. 03/Corr. 2
@@ -13241,44 +13289,8 @@ uniformes relatives à l’homologation des projecteurs pour
 véhicules à moteur émettant un faisceau-croisement asymétrique
 et/ou un faisceau-route, et équipés de lampes halogènes à
 incandescence (lampes H4);
-
-741.41
-
-Texte législatif
-de base CE/CEE
-
-74/61/CEE
-
-76/762/CEE
-79/532/CEE
-97/24/CE
-Chapitre 2
-
-76/761/CEE
-97/24/CE
-Chapitre 2
-
-175
-
-741.41
-
-No du
-règl. ECE
-
-ECE-R 21
-
-ECE-R 22
-
-ECE-R 23
-
-176
-
-Circulation routière
-
-Titres des règlements avec compléments
-
-modifié par:
 en vigueur dès le:
+modifié par:
 15.08.1976
 Amend. 01
 03.07.1986
@@ -13289,23 +13301,23 @@ Amend. 02/Compl. 1
 Amend. 02/Compl. 2
 02.12.1992
 Amend. 02/Compl. 3
-Amend. 02/Compl. 4
 05.03.1994
-Amend. 02/Compl. 3/Corr. 1
+Amend. 02/Compl. 4
 01.07.1994
-Amend. 02/Compl. 5
+Amend. 02/Compl. 3/Corr. 1
 27.11.1994
-Rév. 2/Corr. 1
+Amend. 02/Compl. 5
 10.03.1995
-Amend. 02/Compl. 6
+Rév. 2/Corr. 1
 25.12.1997
+Amend. 02/Compl. 6
 Amend. 03
 09.09.2001
 Règlement ECE no 21, du 1er décembre 1971, sur les
 prescriptions uniformes relatives à l’homologation des véhicules
 en ce qui concerne leur aménagement intérieur;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 01
 08.10.1980
 Amend. 01/Compl. 1
@@ -13360,8 +13372,31 @@ Amend. 05/Corr. 2
 Amend. 05/Corr. 3
 20.02.2002
 Amend. 05/Compl 1
+
+Texte législatif
+de base CE/CEE
+
+76/761/CEE
+97/24/CE
+Chapitre 2
+
+74/60/CEE
+
+Véhicules routiers. Exigences techniques
+
+741.41
+
+No du
+règl. ECE
+
+Titres des règlements avec compléments
+
+ECE-R 23
+
+77/539/CEE
 Règlement ECE no 23, du 1er décembre 1971, sur les
-prescriptions uniformes relatives à l’homologation des feuxmarche arrière pour véhicules à moteur et pour leurs remorques;
+prescriptions uniformes relatives à l’homologation des feux79/532/CEE
+marche arrière pour véhicules à moteur et pour leurs remorques;
 modifié par:
 en vigueur dès le:
 22.03.1977
@@ -13376,41 +13411,14 @@ Corr. 1
 Amend. 00/Compl. 4
 Amend. 00/Compl. 5
 11.02.1996
-
-Texte législatif
-de base CE/CEE
-
-74/60/CEE
-
-77/539/CEE
-79/532/CEE
-
-Véhicules routiers. Exigences techniques
-
-No du
-règl. ECE
-
-ECE-R 24
-
-ECE-R 25
-
-ECE-R 26
-
-Titres des règlements avec compléments
-
-741.41
-
-Texte législatif
-de base CE/CEE
-
-18.01.1998
 Amend. 00/Compl. 6
-28.12.2000
+18.01.1998
 Amend. 00/Compl. 7
-07.03.2001
+28.12.2000
 Amend. 00/Compl. 5/Corr. 1
-26.08.2002
+07.03.2001
 Amend. 00/Compl. 8
+26.08.2002
 16.07.2003
 Amend. 00/Compl. 9
 26.02.2004
@@ -13439,18 +13447,18 @@ III à l’homologation des véhicules à moteur équipés d’un
 moteur APC en ce qui concerne les émissions de polluant
 visibles du moteur;
 IV à la mesure de la puissance des moteurs APC:
-en vigueur dès le:
 modifié par:
-11.09.1973
+en vigueur dès le:
 Amend. 01
-11.02.1980
+11.09.1973
 Amend. 02
-15.02.1984
+11.02.1980
 Amend. 02/Compl. 1
-20.04.1986
+15.02.1984
 Amend. 03
-27.03.2001
+20.04.1986
 Amend. 03/Compl. 1
+27.03.2001
 23.06.2005
 Amend. 03/Compl. 2
 02.02.2007
@@ -13459,8 +13467,8 @@ Amend. 03/Compl. 3
 Règlement ECE no 25, du 1er mars 1972, sur les prescriptions
 uniformes relatives à l’homologation des appuis-tête incorporés
 ou non dans les sièges des véhicules;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 01
 11.08.1981
 Amend. 02
@@ -13481,8 +13489,39 @@ Rév. 1/Corr. 2
 Règlement ECE no 26, du 1er juillet 1972, sur les prescriptions
 uniformes relatives à l’homologation des véhicules en ce qui
 concerne leurs saillies extérieures;
-en vigueur dès le:
+
+ECE-R 24
+
+ECE-R 25
+
+ECE-R 26
+
+Texte législatif
+de base CE/CEE
+
+177
+
+741.41
+
+No du
+règl. ECE
+
+ECE-R 27
+
+ECE-R 28
+
+ECE-R 29
+
+ECE-R 30
+
+178
+
+Circulation routière
+
+Titres des règlements avec compléments
+
 modifié par:
+en vigueur dès le:
 11.09.1973
 Amend. 01
 23.05.1986
@@ -13497,37 +13536,23 @@ Amend. 02/Compl. 1
 Amend. 03
 11.06.2007
 Amend. 03/Compl. 1
-
-177
-
-741.41
-
-Circulation routière
-
-No du
-règl. ECE
-
-Titres des règlements avec compléments
-
-ECE-R 27
-
 Règlement ECE no 27, du 15 septembre 1972, sur les
 prescriptions uniformes relatives à l’homologation des triangles
 de présignalisation;
 modifié par:
 en vigueur dès le:
-11.09.1973
 Amend. 01
-01.07.1977
+11.09.1973
 Amend. 02
-03.03.1985
+01.07.1977
 Amend. 03
-11.09.1992
+03.03.1985
 Amend. 03/Corr. 1
-18.01.1998
+11.09.1992
 Amend. 03/Compl. 1
-Amend. 03/Compl. 2
+18.01.1998
 24.10.2009
+Amend. 03/Compl. 2
 Règlement ECE no 28, du 15 janvier 1973, sur les prescriptions
 uniformes relatives à l’homologation des avertisseurs sonores et
 des véhicules à moteur en ce qui concerne leur signalisation
@@ -13546,8 +13571,8 @@ Règlement ECE no 29, du 15 juin 1974, sur les prescriptions
 uniformes relatives à l’homologation des véhicules en ce qui
 concerne la protection des occupants d’une cabine de véhicule
 utilitaire;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Corr. 1
 15.07.1975
 Amend. 01
@@ -13565,8 +13590,8 @@ Amend. 02/Compl. 1
 Règlement ECE no 30, du 1er avril 1974, sur les prescriptions
 uniformes relatives à l’homologation des pneumatiques pour les
 véhicules à moteur et leurs remorques;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 25.09.1977
 Amend. 01
 15.03.1981
@@ -13577,44 +13602,20 @@ Amend. 02/Compl. 1
 Amend. 02/Compl. 2
 24.09.1992
 Amend. 02/Compl. 3
-23.08.1993
 Amend. 02/Compl. 3/Corr. 1
-01.03.1994
+23.08.1993
 Amend. 02/Compl. 4
-08.01.1995
+01.03.1994
 Amend. 02/Compl. 5
-26.12.1996
+08.01.1995
 Amend. 02/Compl. 6
-05.03.1997
+26.12.1996
 Amend. 02/Compl. 7
-Amend. 02/Compl. 8
+05.03.1997
 14.05.1998
-Amend. 02/Compl. 9
+Amend. 02/Compl. 8
 06.02.1999
-Amend. 02/Compl. 10
-13.01.2000
-Amend. 02/Compl. 11
-28.12.2000
-Amend. 02/Compl. 12
-20.02.2002
-26.06.2002
-Amend. 02/Compl. 12/Corr. 1
-26.02.2004
-Amend. 02/Compl. 13
-10.03.2004
-Amend. 02/Compl. 10/Corr. 1
-18.01.2006
-Amend. 02/Compl. 14
-10.11.2007
-Amend. 02/Compl. 15
-
-ECE-R 28
-
-ECE-R 29
-
-ECE-R 30
-
-178
+Amend. 02/Compl. 9
 
 Texte législatif
 de base CE/CEE
@@ -13628,18 +13629,35 @@ Chapitre 1
 
 Véhicules routiers. Exigences techniques
 
-741.41
-
 No du
 règl. ECE
 
-Titres des règlements avec compléments
-
-Texte législatif
-de base CE/CEE
-
 ECE-R 31
 
+ECE-R 32
+
+ECE-R 33
+
+ECE-R 34
+
+Titres des règlements avec compléments
+
+13.01.2000
+Amend. 02/Compl. 10
+28.12.2000
+Amend. 02/Compl. 11
+20.02.2002
+Amend. 02/Compl. 12
+Amend. 02/Compl. 12/Corr. 1
+26.06.2002
+Amend. 02/Compl. 13
+26.02.2004
+Amend. 02/Compl. 10/Corr. 1
+10.03.2004
+Amend. 02/Compl. 14
+18.01.2006
+Amend. 02/Compl. 15
+10.11.2007
 Règlement ECE no 31, du 1er mai 1975, sur les prescriptions
 uniformes relatives à l’homologation des projecteurs des
 véhicules à moteur constitués pour des blocs optiques halogènes
@@ -13684,18 +13702,18 @@ Règlement ECE no 33, du 1er juillet 1975, sur les prescriptions
 uniformes relatives à l’homologation des véhicules en ce qui
 concerne le comportement de la structure du véhicule heurté
 en cas de collision frontale;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
+25.04.1977
 Corr. 1
 25.04.1977
 Corr. 2
 25.04.1977
 Corr. 3
-25.04.1977
-Rév. 1
 11.09.1992
-Amend. 00/Compl. 1
+Rév. 1
 17.11.1999
+Amend. 00/Compl. 1
 11.06.2007
 Amend. 00/Compl. 2
 Règlement ECE no 34, du 1er juillet 1975, sur les prescriptions
@@ -13703,36 +13721,23 @@ uniformes relatives à l’homologation des véhicules en ce qui
 concerne la prévention des risques d’incendie;
 modifié par:
 en vigueur dès le:
-18.01.1979
 Amend. 01
-16.07.2003
+18.01.1979
 Amend. 02
-12.08.2004
+16.07.2003
 Amend. 02/Compl. 1
-11.06.2007
+12.08.2004
 Amend. 02/Compl. 2
-24.10.2009
+11.06.2007
 Amend. 02/Compl. 3
-Règlement ECE no 35, du 10 novembre 1975, sur les
-prescriptions uniformes relatives à l’homologation des véhicules
-à moteur en ce qui concerne la disposition des pédales de
-commande;
-modifié par:
-en vigueur dès le:
-Rév. 1
-11.09.1992
-Amend. 00/Compl. 1
-10.10.2006
+24.10.2009
+
+741.41
+
+Texte législatif
+de base CE/CEE
 
 76/761/CEE
-
-ECE-R 32
-
-ECE-R 33
-
-ECE-R 34
-
-ECE-R 35
 
 95/28/CE
 
@@ -13747,27 +13752,34 @@ règl. ECE
 
 Titres des règlements avec compléments
 
-Texte législatif
-de base CE/CEE
+ECE-R 35
 
-ECE-R 36
-
+Règlement ECE no 35, du 10 novembre 1975, sur les
+prescriptions uniformes relatives à l’homologation des véhicules
+à moteur en ce qui concerne la disposition des pédales de
+commande;
+modifié par:
+en vigueur dès le:
+Rév. 1
+11.09.1992
+Amend. 00/Compl. 1
+10.10.2006
 Règlement ECE no 36, du 1er mars 1976, sur les prescriptions
 uniformes relatives à l’homologation des véhicules de transport
 en commun de grandes dimensions en ce qui concerne leurs
 caractéristiques générales de construction;
 modifié par:
 en vigueur dès le:
-08.02.1982
 Amend. 01
-07.09.1986
+08.02.1982
 Amend. 02
-14.12.1992
+07.09.1986
 Amend. 03
-10.03.1995
+14.12.1992
 Rév. 1/Corr. 1
-04.05.1998
+10.03.1995
 Amend. 03/Compl. 1
+04.05.1998
 12.11.1998
 Amend. 03/Compl. 1/Corr. 1
 10.03.1999
@@ -13778,16 +13790,16 @@ Amend. 03/Compl. 2
 Amend. 03/Compl. 3
 28.12.2000
 Amend. 03/Compl. 4
-Amend. 03/Compl. 5
 21.02.2002
-Amend. 03/Compl. 6
+Amend. 03/Compl. 5
 20.08.2002
-Amend. 03/Compl. 7
+Amend. 03/Compl. 6
 07.12.2002
-Amend. 03/Compl. 7/Corr. 1
+Amend. 03/Compl. 7
 13.11.2002
-Amend. 03/Compl. 8
+Amend. 03/Compl. 7/Corr. 1
 30.10.2003
+Amend. 03/Compl. 8
 12.08.2004
 Amend. 03/Compl. 9
 13.11.2004
@@ -13800,16 +13812,16 @@ Règlement ECE no 37, du 1er février 1978, sur les prescriptions
 uniformes relatives à l’homologation des lampes à incandescence
 utilisées dans les projecteurs homologués pour les véhicules
 à moteur et leurs remorques;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Amend. 01
 20.10.1981
 Amend. 02
 27.10.1983
 Amend. 03
 01.06.1984
-Corr. 2
 07.04.1986
+Corr. 2
 Amend. 03/Compl. 1
 23.10.1986
 27.10.1987
@@ -13834,32 +13846,23 @@ Corr. 1/Compl. 9
 Amend. 03/Compl. 10
 11.03.1998
 Amend. 03/Compl. 10/Corr. 1
-Amend. 03/Compl. 11
 16.06.1995
-Amend. 03/Compl. 11/Corr. 1
+Amend. 03/Compl. 11
 11.03.1998
-Amend. 03/Compl. 12
+Amend. 03/Compl. 11/Corr. 1
 11.02.1996
-Amend. 03/Compl. 13
-23.01.1997
-03.09.1997
-Amend. 03/Compl. 14
-14.05.1998
-Amend. 03/Compl. 15
-17.05.1999
-Amend. 03/Compl. 16
-Amend. 03/Compl. 17
-17.11.1999
-Amend. 03/Compl. 18
-13.01.2000
-28.12.2000
-Amend. 03/Compl. 19
+Amend. 03/Compl. 12
 
-2001/85/CE
+ECE-R 36
 
 ECE-R 37
 
 180
+
+Texte législatif
+de base CE/CEE
+
+2001/85/CE
 
 76/761/CEE
 97/24/CE
@@ -13874,10 +13877,22 @@ ECE-R 38
 
 ECE-R 39
 
-ECE-R 41
-
 Titres des règlements avec compléments
 
+Amend. 03/Compl. 13
+23.01.1997
+03.09.1997
+Amend. 03/Compl. 14
+14.05.1998
+Amend. 03/Compl. 15
+17.05.1999
+Amend. 03/Compl. 16
+Amend. 03/Compl. 17
+17.11.1999
+Amend. 03/Compl. 18
+13.01.2000
+Amend. 03/Compl. 19
+28.12.2000
 Amend. 03/Compl. 20
 09.09.2001
 Amend. 03/Compl. 21
@@ -13896,16 +13911,16 @@ Amend. 03/Compl. 25
 Amend. 03/Compl. 26
 10.10.2006
 Amend. 03/Compl. 27
-Rév. 4/Corr. 1
 15.11.2006
-Amend. 03/Corr. 28
+Rév. 4/Corr. 1
 11.06.2007
+Amend. 03/Corr. 28
+26.06.2007
 Amend. 03/Compl. 25/Corr. 1
 26.06.2007
 Amend. 03/Compl. 27/Corr. 1
-26.06.2007
-Amend. 03/Compl. 29
 03.02.2008
+Amend. 03/Compl. 29
 11.07.2008
 Amend. 03/Compl. 30
 15.10.2008
@@ -13917,8 +13932,8 @@ Amend. 03/Compl. 33
 Règlement ECE no 38, du 1er août 1978, sur les prescriptions
 uniformes relatives à l’homologation des feux-arrière brouillard
 pour les véhicules à moteur et leurs remorques;
-modifié par:
 en vigueur dès le:
+modifié par:
 14.02.1989
 Amend. 00/Compl. 1
 05.05.1991
@@ -13929,26 +13944,26 @@ Amend. 00/Corr. 1
 Amend. 00/Compl. 3
 11.02.1996
 Amend. 00/Compl. 4
-Amend. 00/Compl. 5
 03.09.1997
-Amend. 00/Compl. 6
+Amend. 00/Compl. 5
 28.12.2000
-Amend. 00/Compl. 7
+Amend. 00/Compl. 6
 20.08.2002
-Amend. 00/Compl. 8
+Amend. 00/Compl. 7
 16.07.2003
+Amend. 00/Compl. 8
+26.02.2004
 Amend. 00/Compl. 9
-26.02.2004
-26.02.2004
 Amend. 00/Compl. 9/Corr. 1
-09.11.2005
+26.02.2004
 Amend. 00/Compl. 10
-04.07.2006
+09.11.2005
 Amend. 00/Compl. 11
-11.06.2007
+04.07.2006
 Amend. 00/Compl. 12
-11.07.2008
+11.06.2007
 Amend. 00/Compl. 13
+11.07.2008
 15.10.2008
 Amend. 00/Compl. 14
 10.03.2009
@@ -13967,13 +13982,6 @@ Amend. 00/Compl. 2
 Amend. 00/Compl. 3
 20.08.2002
 Amend. 00/Compl. 4
-07.12.2002
-Amend. 00/Compl. 5
-Règlement ECE no 41, du 1er juin 1980, sur les prescriptions
-uniformes relatives à l’homologation des motocycles en ce qui
-concerne le bruit;
-en vigueur dès le:
-modifié par:
 
 741.41
 
@@ -13988,15 +13996,14 @@ Chapitre 2
 75/443/CEE
 2000/7/CE
 
-97/24/CE
-Chapitre 9
-
 181
 
 741.41
 
 No du
 règl. ECE
+
+ECE-R 41
 
 ECE-R 42
 
@@ -14010,6 +14017,13 @@ Circulation routière
 
 Titres des règlements avec compléments
 
+Amend. 00/Compl. 5
+07.12.2002
+Règlement ECE no 41, du 1er juin 1980, sur les prescriptions
+uniformes relatives à l’homologation des motocycles en ce qui
+concerne le bruit;
+en vigueur dès le:
+modifié par:
 Rév. 1
 01.04.1994
 Amend. 03
@@ -14024,25 +14038,25 @@ concerne leurs dispositifs de protection (pare-chocs, etc.)
 à l’avant et à l’arrière de ces véhicules;
 modifié par:
 en vigueur dès le:
-09.10.1980
 Corr. 1
-12.06.2007
+09.10.1980
 Amend. 00/Compl. 1
+12.06.2007
 Règlement ECE no 43, du 15 février 1981, sur les prescriptions
 uniformes relatives à l’homologation des vitrages de sécurité et
 des matériaux pour vitrage;
-modifié par:
 en vigueur dès le:
-Amend. 00/Compl. 1
+modifié par:
 14.10.1982
-Amend. 00/Compl. 2
+Amend. 00/Compl. 1
 04.04.1986
-Amend. 00/Compl. 3
+Amend. 00/Compl. 2
 31.03.1987
-Amend. 00/Compl. 4
+Amend. 00/Compl. 3
 13.01.2000
-Amend. 00/Compl. 5
+Amend. 00/Compl. 4
 06.07.2000
+Amend. 00/Compl. 5
 08.03.2000
 Amend. 00/Compl. 4/Corr. 1
 09.09.2001
@@ -14053,16 +14067,16 @@ Amend. 00/Compl. 6/Corr. 1
 Rév. 1/Corr. 1
 13.03.2002
 Amend. 00/Compl. 4/Corr. 2
-16.07.2003
 Amend. 00/Compl. 7
-12.08.2004
+16.07.2003
 Amend. 00/Compl. 8
-12.06.2007
+12.08.2004
 Amend. 00/Compl. 9
-10.11.2007
+12.06.2007
 Amend. 00/Compl. 10
-14.11.2007
+10.11.2007
 Amend. 00/Compl. 10/Corr. 1
+14.11.2007
 22.07.2009
 Amend. 00/Compl. 11
 24.10.2009
@@ -14070,8 +14084,8 @@ Amend. 00/Compl. 12
 Règlement ECE no 44, du 1er février 1981, sur les prescriptions
 uniformes relatives à l’homologation des dispositifs de retenue
 pour enfants à bord des véhicules à moteur;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 03
 12.09.1995
 Amend. 03/Corr. 1
@@ -14100,19 +14114,12 @@ Amend. 03/Compl. 5/Corr. 1
 Amend. 03/Compl. 6
 17.11.2004
 Amend. 03/Compl. 5/Corr. 2
-23.06.2005
-Amend. 03/Compl. 7
-23.06.2005
-Amend. 04
-04.07.2006
-Amend. 04/Compl. 1
-21.06.2006
-Amend. 04/Corr. 1
-02.02.2007
-Amend. 04/Compl. 2
 
 Texte législatif
 de base CE/CEE
+
+97/24/CE
+Chapitre 9
 
 89/173/CEE
 Annexe III
@@ -14140,8 +14147,18 @@ Titres des règlements avec compléments
 Texte législatif
 de base CE/CEE
 
-Amend. 04/Compl. 3
+Amend. 03/Compl. 7
+23.06.2005
+23.06.2005
+Amend. 04
+04.07.2006
+Amend. 04/Compl. 1
+21.06.2006
+Amend. 04/Corr. 1
+02.02.2007
+Amend. 04/Compl. 2
 12.06.2007
+Amend. 04/Compl. 3
 Amend. 04/Compl. 4
 10.11.2007
 Amend. 04/Compl. 4/Corr. 1
@@ -14153,18 +14170,18 @@ Rév. 2/Corr. 2
 Règlement ECE no 45, du 1er juillet 1981, sur les prescriptions
 uniformes relatives à l’homologation des nettoie-projecteurs et
 des véhicules à moteur en ce qui concerne les nettoie-projecteurs;
-modifié par:
 en vigueur dès le:
-Corr. 1
+modifié par:
 10.10.1985
-Amend. 01
+Corr. 1
 09.02.1988
-Amend. 01/Compl. 1
+Amend. 01
 30.12.1990
-Amend. 01/Compl. 2
+Amend. 01/Compl. 1
 05.05.1991
-Compl. 1/Corr.
+Amend. 01/Compl. 2
 20.06.1991
+Compl. 1/Corr.
 30.06.1995
 Amend. 01/Corr. 1
 03.01.1998
@@ -14186,8 +14203,8 @@ Règlement ECE no 46, du 1er septembre 1981, sur les
 prescriptions uniformes relatives à l’homologation des systèmes 2003/97/CE
 de vision indirecte, et des véhicules à moteur en ce qui concerne
 le montage de ces systèmes;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 00/Compl. 1
 21.10.1984
 Amend. 01
@@ -14230,16 +14247,6 @@ Amend. 00/Compl. 2
 08.01.1991
 Amend. 01
 09.02.1994
-Amend. 01/Corr. 1
-25.06.1993
-Amend. 01/Corr. 2
-01.07.1994
-Rév. 1/Corr. 1
-10.03.1995
-Amend. 01/Corr. 3
-10.03.1995
-Amend. 01/Corr. 4
-30.06.1995
 
 183
 
@@ -14256,6 +14263,16 @@ Circulation routière
 
 Titres des règlements avec compléments
 
+Amend. 01/Corr. 1
+25.06.1993
+Amend. 01/Corr. 2
+01.07.1994
+10.03.1995
+Rév. 1/Corr. 1
+10.03.1995
+Amend. 01/Corr. 3
+30.06.1995
+Amend. 01/Corr. 4
 20.12.1995
 Amend. 01/Compl. 1
 03.09.1997
@@ -14270,26 +14287,26 @@ Amend. 02
 Amend. 02/Compl. 1
 06.07.2000
 Amend. 02/Compl. 2
-20.08.2002
 Amend. 02/Compl. 3
-31.01.2003
+20.08.2002
 Amend. 02/Compl. 4
-16.07.2003
+31.01.2003
 Amend. 02/Compl. 5
+16.07.2003
+Amend. 02/Compl. 2/Corr. 1
 12.03.2003
-Amend. 02/Compl. 2/Corr. 1
-30.10.2003
 Amend. 02/Compl. 6
-Amend. 02/Compl. 7
+30.10.2003
 26.02.2004
-Amend. 02/Compl. 8
+Amend. 02/Compl. 7
 12.08.2004
-Amend. 02/Compl. 2/Corr. 1
+Amend. 02/Compl. 8
 10.03.2004
-Amend. 02/Compl. 9
+Amend. 02/Compl. 2/Corr. 1
 13.11.2004
-Amend. 02/Compl. 10
+Amend. 02/Compl. 9
 23.06.2005
+Amend. 02/Compl. 10
 Amend. 02/Compl. 11
 09.11.2005
 Amend. 02/Compl. 8/Corr. 1
@@ -14333,8 +14350,8 @@ Amend. 04/Compl. 3
 Règlement ECE no 49, du 15 avril 1982, sur les prescriptions
 uniformes relatives à l’homologation des moteurs Diesel en ce
 qui concerne les émissions de polluants par le moteur;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Corr. 1
 02.03.1983
 Amend. 01
@@ -14355,6 +14372,26 @@ Amend. 02/Compl. 1/Corr. 1
 Amend. 02/Compl. 1/Corr. 2
 Amend. 02/Compl. 2/Corr. 1
 12.11.1998
+
+Texte législatif
+de base CE/CEE
+
+88/77/CEE
+2005/55/CE
+
+Véhicules routiers. Exigences techniques
+
+No du
+règl. ECE
+
+ECE-R 50
+
+ECE-R 51
+
+ECE-R 52
+
+Titres des règlements avec compléments
+
 Amend. 03
 27.12.2001
 Amend. 04
@@ -14365,54 +14402,33 @@ Amend. 04/Compl. 2
 12.06.2007
 Amend. 05
 03.02.2008
-
-Texte législatif
-de base CE/CEE
-
-88/77/CEE
-2005/55/CE
-
-Véhicules routiers. Exigences techniques
-
-741.41
-
-No du
-règl. ECE
-
-Titres des règlements avec compléments
-
-Texte législatif
-de base CE/CEE
-
-ECE-R 50
-
 Règlement ECE no 50, du 1er juin 1982, concernant les
 prescriptions uniformes relatives à l’homologation des feuxposition, des feux-arrière, des feux-stop, des indicateurs de
 direction et des dispositifs d’éclairage de la plaque
 d’immatriculation arrière pour les cyclomoteurs, les motocycles
 et les véhicules y assimilés;
-en vigueur dès le:
 modifié par:
-22.07.1985
+en vigueur dès le:
 Corr. 1
-05.05.1991
+22.07.1985
 Amend. 00/Compl. 1
-01.07.1992
+05.05.1991
 Corr. 2
-24.09.1992
+01.07.1992
 Amend. 00/Compl. 2
+24.09.1992
 Amend. 00/Compl. 3
 29.12.2000
-Amend. 00/Compl. 4
 04.12.2001
-Amend. 00/Compl. 5
+Amend. 00/Compl. 4
 19.08.2002
-Amend. 00/Compl. 6
+Amend. 00/Compl. 5
 16.07.2003
-Amend. 00/Compl. 7
+Amend. 00/Compl. 6
 26.02.2004
-Amend. 00/Compl. 5/Corr. 1
+Amend. 00/Compl. 7
 12.11.2003
+Amend. 00/Compl. 5/Corr. 1
 26.02.2004
 Amend. 00/Compl. 7/Corr. 1
 09.03.2005
@@ -14472,23 +14488,14 @@ Amend. 01
 Amend. 01/Compl. 1
 29.12.2000
 Amend. 01/Compl. 2
-21.02.2002
-Amend. 01/Compl. 3
-15.08.2002
-Amend. 01/Compl. 4
-07.12.2002
-Amend. 01/Compl. 5
-13.11.2002
-Amend. 01/Compl. 5/Corr. 1
-12.08.2004
-Amend. 01/Compl. 6
+
+741.41
+
+Texte législatif
+de base CE/CEE
 
 97/24/CE
 Chapitre 2
-
-ECE-R 51
-
-ECE-R 52
 
 70/157/CEE
 
@@ -14513,18 +14520,28 @@ Circulation routière
 
 Titres des règlements avec compléments
 
+21.02.2002
+Amend. 01/Compl. 3
+15.08.2002
+Amend. 01/Compl. 4
+07.12.2002
+Amend. 01/Compl. 5
+13.11.2002
+Amend. 01/Compl. 5/Corr. 1
+12.08.2004
+Amend. 01/Compl. 6
 13.11.2004
 Amend. 01/Compl. 7
 09.11.2005
 Amend. 01/Compl. 8
-Amend. 01/Compl. 9
 10.11.2007
+Amend. 01/Compl. 9
 Règlement ECE no 53, du 1er février 1983, concernant les
 prescriptions uniformes relatives à l’homologation des véhicules
 de la catégorie L3 (motocycles) en ce qui concerne l’installation
 des dispositifs d’éclairage et de signalisation lumineuse;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 14.10.1990
 Amend. 00/Compl. 1
 16.06.1995
@@ -14535,16 +14552,16 @@ Amend. 01
 Amend. 01/Compl. 1
 08.11.2000
 Amend. 01/Compl. 1/Corr. 1
-09.09.2001
 Amend. 01/Compl. 2
-05.12.2001
+09.09.2001
 Amend. 01/Compl. 3
-26.02.2004
+05.12.2001
 Amend. 01/Compl. 4
-23.06.2005
+26.02.2004
 Amend. 01/Compl. 5
-04.07.2006
+23.06.2005
 Amend. 01/Compl. 6
+04.07.2006
 02.02.2007
 Amend. 01/Compl. 7
 11.07.2008
@@ -14556,8 +14573,8 @@ Amend. 01/Compl. 10
 Règlement ECE no 54, du 1er mars 1983, sur les prescriptions
 uniformes relatives à l’homologation des pneumatiques pour
 véhicules utilitaires et leurs remorques;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Amend. 00/Compl. 1
 13.03.1988
 Corr. 1
@@ -14578,16 +14595,16 @@ Amend. 00/Compl. 6
 Amend. 00/Compl. 7
 26.12.1996
 Amend. 00/Compl. 8
-Amend. 00/Compl. 9
 22.02.1997
-Rév. 1/Corr. 1
+Amend. 00/Compl. 9
 23.06.1997
-Amend. 00/Compl. 10
+Rév. 1/Corr. 1
 24.05.1998
-Amend. 00/Compl. 11
+Amend. 00/Compl. 10
 07.02.1999
-Amend. 00/Compl. 12
+Amend. 00/Compl. 11
 29.12.2000
+Amend. 00/Compl. 12
 29.03.2001
 Amend. 00/Compl. 13
 21.02.2002
@@ -14603,14 +14620,6 @@ Rév. 2/Corr. 1
 Règlement ECE no 55, du 1er mars 1983, sur les prescriptions
 uniformes relatives à l’homologation des pièces mécaniques
 d’attelage des ensembles de véhicules;
-modifié par:
-en vigueur dès le:
-Amend. 00/Compl. 1
-12.12.1993
-Amend. 01
-16.09.2001
-Amend. 01/Corr. 1
-13.03.2002
 
 Texte législatif
 de base CE/CEE
@@ -14626,22 +14635,43 @@ Chapitre 1
 
 Véhicules routiers. Exigences techniques
 
-741.41
-
 No du
 règl. ECE
 
-Titres des règlements avec compléments
-
 ECE-R 56
 
+ECE-R 57
+
+ECE-R 58
+
+ECE-R 59
+
+ECE-R 60
+
+ECE-R 61
+
+Titres des règlements avec compléments
+
+741.41
+
+Texte législatif
+de base CE/CEE
+
+modifié par:
+en vigueur dès le:
+Amend. 00/Compl. 1
+12.12.1993
+Amend. 01
+16.09.2001
+Amend. 01/Corr. 1
+13.03.2002
 97/24/CE
 Règlement ECE no 56, du 15 juin 1983, concernant les
 prescriptions uniformes relatives à l’homologation des
 Chapitre 2
 projecteurs pour cyclomoteurs et véhicules y assimilés;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 00/Compl. 1
 04.10.1987
 Rév. 1/Corr. 1
@@ -14657,8 +14687,8 @@ Règlement ECE no 57, du 15 juin 1983, concernant les
 prescriptions uniformes relatives à l’homologation des
 Chapitre 2
 projecteurs pour motocycles et véhicules y assimilés;
-modifié par:
 en vigueur dès le:
+modifié par:
 28.02.1989
 Amend. 01
 27.10.1992
@@ -14698,13 +14728,13 @@ Amend. 00/Compl. 1
 Amend. 00/Compl. 2
 10.10.2006
 Amend. 00/Compl. 3
-93/29/CEE
 Règlement ECE no 60, du 1er juillet 1984, concernant les
+93/29/CEE
 prescriptions uniformes relatives à l’homologation des motocycles et des cyclomoteurs (à deux roues) en ce qui concerne les
 commandes actionnées par le conducteur, y compris
 l’identification des commandes, témoins et indicateurs;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 16.06.1995
 Amend. 00/Compl. 1
 12.08.2004
@@ -14716,46 +14746,40 @@ Règlement ECE no 61, du 15 juillet 1984, sur les prescriptions
 uniformes relatives à l’homologation des véhicules utilitaires en
 ce qui concerne leurs saillies extérieures à l’avant de la cloison
 postérieure de la cabine;
-modifié par:
-en vigueur dès le:
-Amend. 00/Compl. 1
-10.10.2006
-
-ECE-R 57
-
-ECE-R 58
-
-ECE-R 59
-
-ECE-R 60
-
-ECE-R 61
-
-Texte législatif
-de base CE/CEE
 
 187
 
 741.41
 
-Circulation routière
-
 No du
 règl. ECE
 
-Titres des règlements avec compléments
-
-Texte législatif
-de base CE/CEE
-
 ECE-R 62
 
+ECE-R 64
+
+ECE-R 65
+
+ECE-R 66
+
+ECE-R 67
+
+188
+
+Circulation routière
+
+Titres des règlements avec compléments
+
+modifié par:
+en vigueur dès le:
+10.10.2006
+Amend. 00/Compl. 1
 Règlement ECE no 62, du 1er septembre 1984, concernant les
 prescriptions uniformes relatives à l’homologation des véhicules
 à moteur à guidon en ce qui concerne leur protection contre une
 utilisation non autorisée;
-modifié par:
 en vigueur dès le:
+modifié par:
 24.01.1988
 Amend. 00/Compl. 1
 08.03.2000
@@ -14765,8 +14789,8 @@ Amend. 00/Compl. 2
 Règlement ECE no 64, du 1er octobre 1985, sur les prescriptions
 uniformes relatives à l’homologation des véhicules munis de
 roues et pneumatiques de secours à usage temporaire;
-modifié par:
 en vigueur dès le:
+modifié par:
 Amend. 00/Compl. 1
 17.09.1989
 Amend. 00/Compl. 2
@@ -14778,8 +14802,8 @@ Amend. 01/Corr. 1
 Règlement ECE no 65, du 15 juin 1986, sur les prescriptions
 uniformes relatives à l’homologation des feux spéciaux
 d’avertissement pour véhicules à moteur;
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 24.08.1993
 Amend. 00/Compl. 1
 23.01.1997
@@ -14803,16 +14827,16 @@ prescriptions uniformes relatives à l’homologation des autocars
 en ce qui concerne la résistance mécanique de leur superstructure;
 en vigueur dès le:
 modifié par:
-03.09.1997
 Amend. 00/Compl. 1
-09.11.2005
+03.09.1997
 Amend. 01
-15.11.2006
+09.11.2005
 Amend. 01/Corr. 1
-14.03.2007
+15.11.2006
 Amend. 01/Corr. 2
-15.10.2008
+14.03.2007
 Amend. 01/Compl. 1
+15.10.2008
 Règlement ECE no 67, du 1er juin 1987, sur les prescriptions
 uniformes relatives à l’homologation:
 I
@@ -14821,8 +14845,8 @@ aux gaz de pétrole liquéfiés sur les véhicules;
 II des véhicules munis d’un équipement spécial pour
 l’alimentation du moteur aux gaz de pétrole liquéfiés en
 ce qui concerne l’installation de cet équipement:
-en vigueur dès le:
 modifié par:
+en vigueur dès le:
 Amend. 01
 13.11.1999
 Corr. 1
@@ -14834,17 +14858,10 @@ Amend. 01/Compl. 1
 Amend. 01/Corr. 2
 27.06.2001
 
+Texte législatif
+de base CE/CEE
+
 93/33/CEE
-
-ECE-R 64
-
-ECE-R 65
-
-ECE-R 66
-
-ECE-R 67
-
-188
 
 92/23/CEE
 97/24/CE
@@ -15026,8 +15043,8 @@ Rév. 1/Corr. 2
 22.06.2005
 03.02.2008
 Amend. 00/Compl. 12
-Amend. 00/Compl. 13
 24.10.2009
+Amend. 00/Compl. 13
 Règlement ECE no 77, du 30 septembre 1988, sur les prescriptions 77/540/CEE
 79/532/CEE
 uniformes relatives à l’homologation des feux de stationnement
@@ -15154,8 +15171,8 @@ Amend. 01/Compl. 2
 29.12.2000
 Amend. 01/Compl. 3
 18.06.2007
-12.11.2008
 Amend. 01/Corr. 1
+12.11.2008
 Règlement ECE no 81, du 1er mars 1989, sur les prescriptions
 uniformes relatives à l’homologation des rétroviseurs et des
 véhicules à moteur à deux roues, avec ou sans side-car, en ce
@@ -16543,8 +16560,8 @@ Règlement ECE no 76, du 1er juillet 1988, sur les prescriptions
 uniformes relatives à l’homologation des projecteurs pour cyclomoteurs émettant un faisceau-croisement et un faisceau-route;
 en vigueur dès le:
 modifié par:
-Corr. 1
 16.06.1992
+Corr. 1
 Amend. 01
 12.09.2001
 Règlement ECE no 82, du 17 mars 1989, concernant les
@@ -16611,23 +16628,24 @@ de base CE/CEE
 Titre et informations relatives à la publication du texte législatif de base de base
 et des actes modificateurs
 
-No du
-règl. ECE
-
 97/68/CE
 
 Directive 97/68/CE du Parlement européen et du Conseil
 du 16 décembre 1997 sur le rapprochement des législations
-des Etats membres relatives aux mesures contre les émissions
+des États membres relatives aux mesures contre les émissions
 de gaz et de particules polluants provenant des moteurs à
 combustion interne destinés aux engins mobiles non routiers;
 JO L 59 du 27.2.1998, p. 1, modifiée par les directives ou
 règlement:
-2001/63/CE (JO L 227 du 23.8.2001, p. 41)
-
-ECE-R 96
+2001/63/CE
+(JO L 227 du 23.8.2001, p. 41)
 
 204
+
+No du
+règl. ECE
+
+ECE-R 96
 
 Véhicules routiers. Exigences techniques
 
@@ -16637,13 +16655,17 @@ de base CE/CEE
 Titre et informations relatives à la publication du texte législatif de base de base
 et des actes modificateurs
 
+2002/88/CE
+2004/26/CE
+
+2006/105/CE
+596/2009/CE
+2010/26/UE
+
 741.41
 
 No du
 règl. ECE
-
-2002/88/CE
-2004/26/CE
 
 (JO L 35 du 11.2.2003, p. 28)
 (JO L 146 du 30.4.2004, p. 1)
@@ -16651,10 +16673,11 @@ rectifiée dans
 (JO L 225 du 25.6.2004, p. 3 et
 JO L 75 du 15.3.2007, p. 27/ne concerne
 que les textes allemand et italien)
-2006/105/CE (JO L 363 du 20.12.2006, p. 368)
+(JO L 363 du 20.12.2006, p. 368)
 rectifiée dans
 (JO L 80 du 21.3.2007, p. 15)
-596/2009/CE (JO L 188 du 18.7.2009, p. 14)
+(JO L 188 du 18.7.2009, p. 14)
+(JO L 86 du 1.4.2010, p. 29)
 
 222 Règlements de l’ECE
 No du
@@ -17305,9 +17328,11 @@ chapitre 9 de la directive no 97/24 du Parlement européen et du Conseil, du
 593
 
 Mise à jour selon le ch. II des O du 2 sept. 1998 (RO 1998 2352), du 21 août 2002
-(RO 2002 3218), le ch. II al. 1 de l’O du 10 juin 2005 (RO 2005 4111), le ch. I de l'O du
-22 oct. 2008 (RO 2008 5567 et le ch. II al. 1 de l'O du 14 oct. 2009, en vigueur depuis le
-1er avril 2010 (RO 2009 5705).
+(RO 2002 3218), le ch. II al. 1 de l’O du 10 juin 2005 (RO 2005 4111), le ch. I de l'O
+du 22 oct. 2008 (RO 2008 5567, le ch. II al. 1 de l'O du 14 oct. 2009 (RO 2009 5705) et
+le ch. I 1 de l'O du 8 sept. 2010 portant modification de certaines dispositions concernant
+les instruments de mesure des émissions sonores, en vigueur depuis le 1er janv. 2011
+(RO 2010 4489).
 
 219
 
@@ -17397,46 +17422,28 @@ présente annexe est effectué en application de l’ORT.
 2
 21
 
-Appareils mesureurs et unités de mesure
-Mesurages acoustiques
-Seuls les sonomètres de précision ou des systèmes de mesure équivalents
-répondant aux recommandations no 61672-1 et 61672-2 de la CEI peuvent
-être utilisés. Le mesurage est fait avec le réseau de pondération conforme à
-la courbe A (LA) et au temps de «réponse rapide»; le résultat est exprimé
-en unités décibels A, abrégé dB(A).
+Appareils mesureurs
+Appareils de mesurage acoustique
+Les instruments de mesurage du niveau sonore sont soumis aux dispositions de l’ordonnance du 15 février 2006 sur les instruments de mesure595
+et aux dispositions d’exécution correspondantes du Département fédéral de
+justice et police.
 
 22
 
-23
-
-Les sonomètres sont utilisés selon les instructions du constructeur
-(notamment en ce qui concerne les gammes de température et la sensibilité
-à l’humidité atmosphérique). Ils doivent être étalonnés avant et après chaque série de mesures.
-Mesurages du régime du moteur
-Pour déterminer le régime du moteur, on utilise un compte-tours de la
-classe 2,5 selon la publication de la CEI no 6005-1, édition de 1997. Le
-compte-tours monté à bord du véhicule ne doit pas être utilisé à cet effet.
-
-24
-
-Appareils mesureurs
-Les sonomètres et les instruments d’étalonnage acoustiques doivent être
-étalonnés avant leur mise en service et par la suite tous les deux ans, par
-un laboratoire de contrôle, selon l’art. 16, al. 2, de la loi fédérale du 9 juin
-1977595 sur la métrologie ou par le METAS. Les compte-tours doivent être
-vérifiés tous les deux ans par le METAS quant à leur bon fonctionnement.
-
-595
-
-RS 941.20
+Compte-tours
 
 221
 
-741.41
+Pour déterminer le régime du moteur, on utilise un compte-tours de la
+classe 2,5 selon la publication de la CEI no 60051-1, édition 1997. Le
+compte-tours monté à bord du véhicule ne doit pas être utilisé à cet effet.
+
+222
+
+Les compte-tours doivent être vérifiés tous les deux ans par METAS quant
+à leur bon fonctionnement.
 
 3
-
-Circulation routière
 
 Mesurage au passage du véhicule
 
@@ -17452,6 +17459,16 @@ lignes AA’ et BB’) un revêtement de béton ou d’asphalte non recouvert de
 neige et qui n’engendre pas un bruit excessif des pneus. La ligne CC’ doit
 être bordée de chaque côté d’un revêtement routier large d’au moins
 10,00 m.
+
+595
+
+RS 941.210
+
+221
+
+741.41
+
+Circulation routière
 
 312
 
@@ -21675,7 +21692,7 @@ compression
 Annexe 6
 Mesurage du niveau sonore
 1 Etendue du mesurage
-2 Appareils mesureurs et unités de mesure
+2 Appareils mesureurs
 3 Mesurage au passage du véhicule
 4 Mesurage effectué à l’arrêt et mesurage du niveau
 sonore de l’air comprimé

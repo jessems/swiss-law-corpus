@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali (OETV)"
 short: "OETV"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20100701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per i veicoli stradali
 741.41
 
 (OETV)
-del 19 giugno 1995 (Stato 1° luglio 2010)
+del 19 giugno 1995 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1, 9 capoversi 1 e 3, 18 capoverso 2, 25, 103
@@ -9150,17 +9150,13 @@ completata mediante la decisione
 (GU L 31 del 4.2.2004, pag. 21)
 corretta da
 (GU L 25 del 1.2.2007, pag. 12)
-2004/3/CE
-(GU L 49 del 19.2.2004, pag. 36)
-2004/78/CE
-(GU L 153 del 30.4.2004, pag. 104)
 
 585
 
 Reg. ECE n.
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del 14 ott. 2009, in vigore dal 1° apr. 2009
-(RU 2009 5705).
+Nuovo testo giusta il n. II cpv. 2 dell’O del 14 ott. 2009 (RU 2009 5705). Aggiornato dal
+n. I dell'O del 30 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3219).
 
 133
 
@@ -9169,19 +9165,22 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 14 ott. 2009, in vigore dal 1° 
 Atto legislativo
 di base CE/CEE
 
-74/150/CEE
-
-92/61/CEE
-
-2002/24/CE
-
-134
-
 Circolazione stradale
 
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
 modificativi con date di pubblicazione
 
+2004/3/CE
+2004/78/CE
+
+74/150/CEE
+
+92/61/CEE
+
+134
+
+(GU L 49 del 19.2.2004, pag. 36)
+(GU L 153 del 30.4.2004, pag. 104)
 corretta da
 (GU L 231 del 30.6.2004, pag. 69)
 2004/104/CE
@@ -9247,14 +9246,6 @@ modificata dalla direttiva:
 Direttiva abrogata dal cap. V articolo 19
 della Direttiva 97/24/CE
 GU L 49 del 22.2.2003, pag. 24
-Direttiva 2002/24 del Parlamento europeo e del Consiglio, del
-18 marzo 2002, relativa all’omologazione dei veicoli a motore
-a due o tre ruote e che abroga la Direttiva 92/61/CEE del
-Consiglio;
-GU L 124 del 9.5.2002, pag. 1,
-corretta da
-GU L 49 del 22.2.2003, pag. 24,
-modificata dalle direttive e regolamento:
 
 Reg. ECE n.
 
@@ -9266,26 +9257,27 @@ di base CE/CEE
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
 modificativi con date di pubblicazione
 
-741.41
+2002/24/CE
 
-Reg. ECE n.
-
+Direttiva 2002/24 del Parlamento europeo e del Consiglio, del
+18 marzo 2002, relativa all’omologazione dei veicoli a motore
+a due o tre ruote e che abroga la Direttiva 92/61/CEE del
+Consiglio;
+GU L 124 del 9.5.2002, pag. 1,
+corretta da
+GU L 49 del 22.2.2003, pag. 24,
+modificata dalle direttive e regolamento:
 2003/77/CE
-2005/30/CE
-
-2003/37/CE
-
-2007/46/CE
-
 (GU L 211 del 21.8.2003, pag. 24)
+2005/30/CE
 (GU L 106 del 27.4.2005, pag. 17)
 corretta da
-2006/120/CE
 (GU L 330 del 28.11.2006, pag. 16)
+2006/120/CE
 2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
-2006/120/CE
 (GU L 330 del 28.11.2006, pag. 16)
+2006/120/CE
 1137/2008/CE (GU L 311 del 21.11.2008, pag. 1)
 2009/62/CE
 (GU L 198 del 30.7.2009, pag. 20)
@@ -9350,8 +9342,29 @@ dalle direttive e regolamento:
 2009/68/CE
 2009/75/CE
 (GU L 261 del 3.10.2009, pag. 40)
-(GU L 201 del 1.8.2009, pag. 18)
 2009/76/CE
+(GU L 201 del 1.8.2009, pag. 18)
+
+2003/37/CE
+
+741.41
+
+Reg. ECE n.
+
+135
+
+741.41
+
+Circolazione stradale
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+2007/46/CE
+
 Direttiva 2007/46/CE del Parlamento europeo e del Consiglio,
 del 5 settembre 2007, che istituisce un quadro per
 l’omologazione dei veicoli a motore e dei loro rimorchi,
@@ -9366,33 +9379,21 @@ dai regolamenti:
 79/2009/CE
 385/2009/CE
 (GU L 118 del 13.5.2009, pag. 13)
-
-135
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-Circolazione stradale
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-595/2009/CE
-661/2009/CE
-
-Reg. ECE n.
-
 corretta da
 (GU L 127 del 26.5.2009, pag. 22/
 concerne soltanto il testo tedesco
 e francese)
+595/2009/CE
 (GU L 188 del 18.7.2009, pag. 1)
 (GU L 200 del 31.7.2009, pag. 1)
+661/2009/CE
+
+Reg. ECE n.
 
 12 Normativa CE inclusa nelle direttive relative all’approvazione
 generale
+Reg. ECE n.
+
 Atto legislativo
 di base CE/CEE
 
@@ -9436,30 +9437,10 @@ nente il ravvicinamento delle legislazioni degli Stati
 membri relative alle misure da adottare contro l’inquinamento atmosferico con i gas prodotti dai motori ad accensione comandata dei veicoli a motore;
 GU L 76 del 6.4.1970, pag. 1, modificata
 dalle direttive:
-74/290/CEE
-(GU L 159 del 15.6.1974, pag. 61)
-77/102/CEE
-(GU L 32 del 3.2.1977, pag. 32)
-78/665/CEE
-(GU L 223 del 14.8.1978, pag. 48)
-83/351/CEE
-(GU L 197 del 20.7.1983, pag. 1)
-(GU L 36 del 9.2.1988, pag. 1)
-88/76/CEE
-88/436/CEE
-(GU L 214 del 6.8.1988, pag. 1)
-corretta da
-(GU L 303 dell’8.11.1988, pag. 36)
-89/458/CEE
-(GU L 226 del 3.8.1989, pag. 1)
-corretta da
-(GU L 270 del 19.9.1989, pag. 16)
 
 70/220/CE
 
 136
-
-Reg. ECE n.
 
 Esigenze tecniche per i veicoli stradali
 
@@ -9473,24 +9454,40 @@ modificativi con date di pubblicazione
 
 Reg. ECE n.
 
-89/491/CEE
-91/441/CEE
-93/59/CEE
-94/12/CEE
-96/44/CE
-96/69/CE
+74/290/CEE
+77/102/CEE
+78/665/CEE
+83/351/CEE
+88/76/CEE
+88/436/CEE
 
 70/221/CEE
 
 70/222/CEE
 
-70/311/CEE
-
+(GU L 159 del 15.6.1974, pag. 61)
+(GU L 32 del 3.2.1977, pag. 32)
+(GU L 223 del 14.8.1978, pag. 48)
+(GU L 197 del 20.7.1983, pag. 1)
+(GU L 36 del 9.2.1988, pag. 1)
+(GU L 214 del 6.8.1988, pag. 1)
+corretta da
+(GU L 303 dell’8.11.1988, pag. 36)
+89/458/CEE
+(GU L 226 del 3.8.1989, pag. 1)
+corretta da
+(GU L 270 del 19.9.1989, pag. 16)
+89/491/CEE
 (GU L 238 del 15.8.1989, pag. 43)
+91/441/CEE
 (GU L 242 del 30.8.1991, pag. 1)
+93/59/CEE
 (GU L 186 del 28.6.1993, pag. 21)
+94/12/CEE
 (GU L 100 del 23.3.1994, pag. 42)
 (GU L 210 del 20.8.1996, pag. 25)
+96/44/CE
+96/69/CE
 (GU L 282 del 1.11.1996, pag. 64)
 corretta da
 (GU L 83 del 25.3.1997, pag. 23)
@@ -9516,8 +9513,7 @@ concerne soltanto il testo francese)
 2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
 confronta anche regolamento n. 715/2007/CE
-Direttiva 70/221 del Consiglio, del 20 marzo 1970, concerECE-R 58
-nente il ravvicinamento delle legislazioni degli Stati
+Direttiva 70/221 del Consiglio, del 20 marzo 1970, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative ai serbatoi di carburante liquido e ai
 dispositivi di protezione posteriori dei veicoli a motore e
 dei loro rimorchi;
@@ -9533,27 +9529,15 @@ dalle direttive:
 (GU L 106 del 3.5.2000, pag. 7)
 (GU L 48 del 18.2.2006, pag. 16)
 2006/20/CE
-(GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
+(GU L 363 del 20.12.2006, pag. 81)
 Direttiva 70/222 del Consiglio, del 20 marzo 1970, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative all’alloggiamento ed al montaggio delle
 targhe posteriori d’immatricolazione dei veicoli a motore e
 dei loro rimorchi;
 GU L 76 del 6.4.1970, pag. 25
-Direttiva 70/311 del Consiglio, dell’8 giugno 1970, conECE-R 79
-cernente il ravvicinamento delle legislazioni degli Stati
-membri relative ai dispositivi di sterzo dei veicoli a motore
-e dei loro rimorchi;
-GU L 133 del 18.6.1970, pag. 10, corretta da
-GU L 196 del 3.9.1970, pag. 14, modificata
-dalle direttive:
-92/62/CEE
-(GU L 199 del 18.7.1992, pag. 33)
-corretta da
-(GU L 14 del 17.1.2008, pag. 28/
-concerne soltanto il testo tedesco e italiano)
-1999/7/CE
-(GU L 40 del 13.2.1999, pag. 36)
+
+ECE-R 58
 
 137
 
@@ -9569,8 +9553,22 @@ di base CE/CEE
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
 modificativi con date di pubblicazione
 
-70/387/CEE
+70/311/CEE
 
+Direttiva 70/311 del Consiglio, dell’8 giugno 1970, conECE-R 79
+cernente il ravvicinamento delle legislazioni degli Stati
+membri relative ai dispositivi di sterzo dei veicoli a motore
+e dei loro rimorchi;
+GU L 133 del 18.6.1970, pag. 10, corretta da
+GU L 196 del 3.9.1970, pag. 14, modificata
+dalle direttive:
+92/62/CEE
+(GU L 199 del 18.7.1992, pag. 33)
+corretta da
+(GU L 14 del 17.1.2008, pag. 28/
+concerne soltanto il testo tedesco e italiano)
+1999/7/CE
+(GU L 40 del 13.2.1999, pag. 36)
 Direttiva 70/387 del Consiglio, del 27 luglio 1970, conECE-R 11
 cernente il ravvicinamento delle legislazioni degli Stati
 membri relative alle porte dei veicoli a motore e dei loro
@@ -9628,27 +9626,14 @@ dalle direttive:
 (GU L 380 del 31.12.1985, pag. 1)
 (GU L 92 del 9.4.1988, pag. 47)
 88/194/CEE
-91/422/CEE
-(GU L 233 del 22.8.1991, pag. 21)
-98/12/CE
-(GU L 81 del 18.3.1998, pag. 1 =
-versione consolidata)
-2002/78/CE
-(GU L 267 del 4.10.2002, pag. 23)
-(GU L 363 del 20.12.2006, pag. 81)
-2006/96/CE
-Direttiva 72/245 del Consiglio, del 20 giugno 1972, relativa ECE-R 10
-alle perturbazioni radioelettriche (compatibilità elettromagnetica) dei veicoli a motore;
-GU L 152 del 6.7.1972, pag. 15, modificata
-dalle direttive:
+
+70/387/CEE
 
 70/388/CEE
 
 71/127/CEE
 
 71/320/CEE
-
-72/245/CEE
 
 138
 
@@ -9660,11 +9645,14 @@ di base CE/CEE
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
 modificativi con date di pubblicazione
 
+741.41
+
 Reg. ECE n.
 
-89/491/CEE
-95/54/CE
-2004/104/CE
+91/422/CEE
+98/12/CE
+
+72/245/CEE
 
 72/306/CEE
 
@@ -9672,10 +9660,22 @@ Reg. ECE n.
 
 74/61/CEE
 
-74/151/CEE
-
+(GU L 233 del 22.8.1991, pag. 21)
+(GU L 81 del 18.3.1998, pag. 1 =
+versione consolidata)
+2002/78/CE
+(GU L 267 del 4.10.2002, pag. 23)
+(GU L 363 del 20.12.2006, pag. 81)
+2006/96/CE
+Direttiva 72/245 del Consiglio, del 20 giugno 1972, relativa
+alle perturbazioni radioelettriche (compatibilità elettromagnetica) dei veicoli a motore;
+GU L 152 del 6.7.1972, pag. 15, modificata
+dalle direttive:
+89/491/CEE
 (GU L 238 del 15.8.1989, pag. 43)
+95/54/CE
 (GU L 266 dell’8.11.1995, pag. 1)
+2004/104/CE
 (GU L 337 del 13.11.2004, pag. 13)
 corretta da
 (GU L 56 del 2.3.2005, pag. 35)
@@ -9728,17 +9728,8 @@ GU L 103 del 3.4.1998, pag. 38/
 concerne soltanto il testo tedesco)
 2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
-Direttiva 74/151 del Consiglio, del 4 marzo 1974, concernente il ravvicinamento delle legislazioni degli Stati
-membri relative a taluni elementi e caratteristiche dei
-trattori agricoli o forestali a ruote;
-GU L 84 del 28.3.1974, pag. 25, modificata
-dalle direttive:
-82/890/CEE
-(GU L 378 del 31.12.1982, pag. 45)
-corretta da
-(GU L 118 del 6.5.1988, pag. 42)
 
-741.41
+ECE-R 10
 
 ECE-R 24
 
@@ -9752,24 +9743,25 @@ ECE-R 116
 
 741.41
 
+Circolazione stradale
+
 Atto legislativo
 di base CE/CEE
-
-74/152/CEE
-
-74/297/CEE
-
-74/346/CEE
-
-74/347/CEE
-
-140
-
-Circolazione stradale
 
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
 modificativi con date di pubblicazione
 
+74/151/CEE
+
+Direttiva 74/151 del Consiglio, del 4 marzo 1974, concernente il ravvicinamento delle legislazioni degli Stati
+membri relative a taluni elementi e caratteristiche dei
+trattori agricoli o forestali a ruote;
+GU L 84 del 28.3.1974, pag. 25, modificata
+dalle direttive:
+82/890/CEE
+(GU L 378 del 31.12.1982, pag. 45)
+corretta da
+(GU L 118 del 6.5.1988, pag. 42)
 88/410/CEE
 (GU L 200 del 26.7.1988, pag. 27)
 97/54/CE
@@ -9824,6 +9816,33 @@ corretta da
 (GU L 351 del 29.12.1998, pag. 42/
 concerne soltanto il testo tedesco)
 confronta anche la direttiva 2009/59/CE
+
+74/152/CEE
+
+74/297/CEE
+
+74/346/CEE
+
+140
+
+Reg. ECE n.
+
+ECE-R 12
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+Reg. ECE n.
+
+74/347/CEE
+
 Direttiva 74/347 del Consiglio, del 25 giugno 1974, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative al campo di visibilità e ai tergicristalli dei
 trattori agricoli o forestali a ruote;
@@ -9837,29 +9856,6 @@ corretta da
 (GU L 118 del 6.5.1988, pag. 42)
 (GU L 277 del 10.10.1997, pag. 24)
 97/54/CE
-
-Reg. ECE n.
-
-ECE-R 12
-
-ECE-R 71
-
-Esigenze tecniche per i veicoli stradali
-
-Atto legislativo
-di base CE/CEE
-
-74/408/CEE
-
-74/483/CEE
-
-75/321/CEE
-
-75/322/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
 confronta anche la direttiva 2008/2/CE
 Direttiva 74/408 del Consiglio, del 22 luglio 1974, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative alle finiture interne dei veicoli a motore
@@ -9875,8 +9871,8 @@ corretta da
 GU L 221 del 31.8.1996, pag. 71)
 2005/39/CE
 (GU L 255 del 30.9.2005, pag. 143)
-(GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
+(GU L 363 del 20.12.2006, pag. 81)
 Direttiva 74/483 del Consiglio, del 17 settembre 1974,
 concernente il ravvicinamento delle legislazioni degli Stati
 membri relative alle sporgenze esterne dei veicoli a motore;
@@ -9904,8 +9900,8 @@ corretta da
 (GU L 200 del 26.7.1988, pag. 30)
 97/54/CE
 (GU L 277 del 10.10.1997, pag. 24)
-(GU L 170 del 16.6.1998, pag. 15)
 98/39/CE
+(GU L 170 del 16.6.1998, pag. 15)
 confronta anche la direttiva 2009/66/CE
 Direttiva 75/322 del Consiglio, del 20 maggio 1975, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative alla soppressione dei disturbi radioelettrici
@@ -9913,7 +9909,47 @@ provocati dai motori ad accensione comandata dei trattori
 agricoli o forestali a ruote;
 GU L 147 del 9.6.1975, pag. 28, modificata
 dalle direttive:
+
+ECE-R 71
+
+74/408/CEE
+
+74/483/CEE
+
+75/321/CEE
+
+75/322/CEE
+
+ECE-R 17
+
+ECE-R 26
+
+ECE-R 10
+
+141
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+Circolazione stradale
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
 82/890/CEE
+
+75/443/CEE
+
+76/114/CEE
+
+76/115/CEE
+
+76/432/CEE
+
+142
+
 (GU L 378 del 31.12.1982, pag. 45)
 corretta da
 (GU L 118 del 6.5.1988, pag. 42)
@@ -9926,33 +9962,6 @@ corretta da
 (GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
 confronta anche la direttiva 2009/64/CE
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 17
-
-ECE-R 26
-
-ECE-R 10
-
-141
-
-741.41
-
-Circolazione stradale
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-75/443/CEE
-
 Direttiva 75/443 del Consiglio, del 26 giugno 1975 concernente il ravvicinamento delle legislazioni degli Stati
 membri relative alla retromarcia e al tachimetro (indicatore
 di velocità) dei veicoli a motore;
@@ -10004,7 +10013,29 @@ corretta da
 (GU L 253 del 5.10.1996, pag. 13)
 97/54/CE
 (GU L 277 del 10.10.1997, pag. 24)
-Direttiva 76/756 del Consiglio, del 27 luglio 1976, concernente il ravvicinamento delle legislazioni degli Stati
+
+Reg. ECE n.
+
+ECE-R 39
+
+ECE-R 14
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Reg. ECE n.
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+76/756/CEE
+
+Direttiva 76/756 del Consiglio, del 27 luglio 1976, conECE-R 48
+cernente il ravvicinamento delle legislazioni degli Stati
 membri relative all’installazione dei dispositivi di illuminazione e di segnalazione luminosa dei veicoli a motore e
 dei loro rimorchi;
 GU L 262 del 27.9.1976, pag. 1, modificata
@@ -10017,43 +10048,7 @@ dalle direttive:
 (GU L 151 del 9.6.1983, pag. 47)
 (GU L 9 del 12.1.1984, pag. 24)
 84/8/CEE
-
-ECE-R 39
-
-76/114/CEE
-
-76/115/CEE
-
-76/432/CEE
-
-76/756/CEE
-
-142
-
-ECE-R 14
-
-ECE-R 48
-
-Esigenze tecniche per i veicoli stradali
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-741.41
-
-Reg. ECE n.
-
 89/278/CEE
-
-76/757/CEE
-
-76/758/CEE
-
-76/759/CEE
-
 (GU L 109 del 20.4.1989, pag. 38)
 corretta da
 (GU L 114 del 27.4.1989, pag. 52)
@@ -10110,22 +10105,10 @@ ECE-R 91
 (GU L 203 del 30.7.1997, pag. 67)
 2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
-Direttiva 76/759 del Consiglio, del 27 luglio 1976, per il
-ECE-R 6
-ravvicinamento delle legislazioni degli Stati membri relative agli indicatori luminosi di direzione dei veicoli a
-motore e dei loro rimorchi;
-GU L 262 del 27.9.1976, pag. 71, modificata
-dalle direttive:
-87/354/CEE
-(GU L 192 dell’11.7.1987, pag. 43)
-89/277/CEE
-(GU L 109 del 20.4.1989, pag. 25)
-corretta da
-(GU L 114 del 27.4.1989, pag. 52)
-1999/15/CE
-(GU L 97 del 12.4.1999, pag. 14)
-2006/96/CE
-(GU L 363 del 20.12.2006, pag. 81)
+
+76/757/CEE
+
+76/758/CEE
 
 143
 
@@ -10141,8 +10124,23 @@ modificativi con date di pubblicazione
 
 Reg. ECE n.
 
-76/760/CEE
+76/759/CEE
 
+Direttiva 76/759 del Consiglio, del 27 luglio 1976, per il
+ravvicinamento delle legislazioni degli Stati membri relative agli indicatori luminosi di direzione dei veicoli a
+motore e dei loro rimorchi;
+GU L 262 del 27.9.1976, pag. 71, modificata
+dalle direttive:
+87/354/CEE
+(GU L 192 dell’11.7.1987, pag. 43)
+89/277/CEE
+(GU L 109 del 20.4.1989, pag. 25)
+corretta da
+(GU L 114 del 27.4.1989, pag. 52)
+1999/15/CE
+(GU L 97 del 12.4.1999, pag. 14)
+2006/96/CE
+(GU L 363 del 20.12.2006, pag. 81)
 Direttiva 76/760 del Consiglio, del 27 luglio 1976, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative ai dispositivi d’illuminazione della targa
 d’immatricolazione posteriore dei veicoli a motore e dei
@@ -10189,22 +10187,10 @@ membri relative ai sedili per accompagnatori dei trattori
 agricoli o forestali a ruote;
 GU L 262 del 27.9.1976, pag. 135, modificata
 dalle direttive:
-82/890/CEE
-(GU L 378 del 31.12.1982, pag. 45)
-corretta da
-(GU L 118 del 6.5.1988, pag. 42)
-(GU L 277 del 10.10.1997, pag. 24)
-97/54/CE
-1999/86/CE
-(GU L 297 del 18.11.1999, pag. 22)
-corretta da
-(GU L 87 dell’8.4.2000, pag. 34)
-Direttiva 77/311 del Consiglio, del 29 marzo 1977, concernente il ravvicinamento delle legislazioni degli Stati
-membri relative al livello sonoro all’orecchio dei conducenti dei trattori agricoli o forestali a ruote;
-GU L 105 del 28.4.1977, pag. 1, modificata
-dalle direttive:
 
-ECE-R 4
+ECE-R 6
+
+76/760/CEE
 
 76/761/CEE
 
@@ -10212,9 +10198,9 @@ ECE-R 4
 
 76/763/CEE
 
-77/311/CEE
-
 144
+
+ECE-R 4
 
 ECE-R 1
 ECE-R 5
@@ -10239,14 +10225,28 @@ Reg. ECE n.
 
 82/890/CEE
 
+77/311/CEE
+
 77/389/CEE
 
 77/536/CEE
 
 77/537/CEE
 
-77/538/CEE
-
+(GU L 378 del 31.12.1982, pag. 45)
+corretta da
+(GU L 118 del 6.5.1988, pag. 42)
+(GU L 277 del 10.10.1997, pag. 24)
+97/54/CE
+1999/86/CE
+(GU L 297 del 18.11.1999, pag. 22)
+corretta da
+(GU L 87 dell’8.4.2000, pag. 34)
+Direttiva 77/311 del Consiglio, del 29 marzo 1977, concernente il ravvicinamento delle legislazioni degli Stati
+membri relative al livello sonoro all’orecchio dei conducenti dei trattori agricoli o forestali a ruote;
+GU L 105 del 28.4.1977, pag. 1, modificata
+dalle direttive:
+82/890/CEE
 (GU L 378 del 31.12.1982, pag. 45)
 corretta da
 (GU L 118 del 6.5.1988, pag. 42)
@@ -10279,8 +10279,8 @@ dalle direttive:
 (GU L 398 del 30.12.1989, pag. 26)
 1999/55/CE
 (GU L 146 dell’11.6.1999, pag. 28)
-(GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
+(GU L 363 del 20.12.2006, pag. 81)
 confronta anche la direttiva 2009/57/CE
 Direttiva 77/537 del Consiglio, del 28 giugno 1977, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative alle misure da adottare contro l’inquinamento prodotto dai motori diesel destinati alla propulsione dei trattori agricoli o forestali a ruote;
@@ -10292,27 +10292,10 @@ corretta da
 (GU L 118 del 6.5.1988, pag. 42)
 97/54/CE
 (GU L 277 del 10.10.1997, pag. 24)
-Direttiva 77/538 del Consiglio, del 28 giugno 1977, per il
-ravvicinamento delle legislazioni degli Stati membri relative ai proiettori fendinebbia posteriori dei veicoli a
-motore e dei loro rimorchi;
-GU L 220 del 29.8.1977, pag. 60,
-corretta da
-GU L 284 del 10.10.1978, pag. 11, modificata
-dalle direttive:
-87/354/CEE
-(GU L 192 dell’11.7.1987, pag. 43)
-89/518/CEE
-(GU L 265 del 12.9.1989, pag. 24)
-1999/14/CE
-(GU L 97 del 12.4.1999, pag. 1)
-(GU L 363 del 20.12.2006, pag. 81)
-2006/96/CE
 
 741.41
 
 ECE-R 24
-
-ECE-R 38
 
 145
 
@@ -10328,8 +10311,23 @@ modificativi con date di pubblicazione
 
 Reg. ECE n.
 
-77/539/CEE
+77/538/CEE
 
+Direttiva 77/538 del Consiglio, del 28 giugno 1977, per il
+ravvicinamento delle legislazioni degli Stati membri relative ai proiettori fendinebbia posteriori dei veicoli a
+motore e dei loro rimorchi;
+GU L 220 del 29.8.1977, pag. 60,
+corretta da
+GU L 284 del 10.10.1978, pag. 11, modificata
+dalle direttive:
+87/354/CEE
+(GU L 192 dell’11.7.1987, pag. 43)
+89/518/CEE
+(GU L 265 del 12.9.1989, pag. 24)
+1999/14/CE
+(GU L 97 del 12.4.1999, pag. 1)
+(GU L 363 del 20.12.2006, pag. 81)
+2006/96/CE
 Direttiva 77/539 del Consiglio, del 28 giugno 1977, per il
 ravvicinamento delle legislazioni degli Stati membri relative ai proiettori di retromarcia dei veicoli a motore e dei
 loro rimorchi;
@@ -10384,6 +10382,34 @@ corretta da
 (GU L 255 del 30.9.2005, pag. 146)
 2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
+
+ECE-R 38
+
+77/539/CEE
+
+77/540/CEE
+
+77/541/CEE
+
+146
+
+ECE-R 23
+
+ECE-R 77
+
+ECE-R 16
+ECE-R 44
+
+Esigenze tecniche per i veicoli stradali
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+77/649/CEE
+
 Direttiva 77/649 del Consiglio, del 27 settembre 1977, per
 il ravvicinamento delle legislazioni degli Stati membri relative al campo di visibilità del conducente dei veicoli a motore;
 GU L 267 del 19.10.1977, pag. 1,
@@ -10397,36 +10423,6 @@ dalle direttive:
 (GU L 181 del 12.7.1988, pag. 40)
 (GU L 341 del 6.12.1990, pag. 20)
 90/630/CEE
-
-ECE-R 23
-
-77/540/CEE
-
-77/541/CEE
-
-77/649/CEE
-
-146
-
-ECE-R 77
-
-ECE-R 16
-ECE-R 44
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-78/316/CEE
-
 Direttiva 78/316 del Consiglio, del 21 dicembre 1977, per
 il ravvicinamento delle legislazioni degli Stati membri relative alla sistemazione interna dei veicoli a motore (identificazione di comandi, spie e indicatori);
 GU L 81 del 28.3.1978, pag. 3, modificata
@@ -10467,6 +10463,37 @@ dalla direttiva:
 corretta da
 (GU L 153 del 4.7.1995, pag. 35/
 concerne soltanto il testo tedesco)
+
+78/316/CEE
+
+78/317/CEE
+
+78/318/CEE
+
+78/548/CEE
+
+78/549/CEE
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 121
+
+147
+
+741.41
+
+Circolazione stradale
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+78/764/CEE
+
 Direttiva 78/764 del Consiglio, del 25 luglio 1978, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative al sedile del conducente dei trattori agricoli
 o forestali a ruote;
@@ -10488,35 +10515,6 @@ corretta da
 1999/57/CE
 2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
-
-ECE-R 121
-
-78/317/CEE
-
-78/318/CEE
-
-78/548/CEE
-
-78/549/CEE
-
-78/764/CEE
-
-147
-
-741.41
-
-Circolazione stradale
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-78/932/CEE
-
 Direttiva 78/932 del Consiglio, del 16 ottobre 1978, per il
 ravvicinamento delle legislazioni degli Stati membri relative ai poggiatesta dei sedili dei veicoli a motore;
 GU L 325 del 20.11.1978, pag. 1,
@@ -10555,6 +10553,36 @@ dalle direttive:
 89/235/CEE
 Direttiva sostituita dall’articolo 9 capoverso 3
 della Direttiva 97/24/CE
+
+78/932/CEE
+
+78/933/CEE
+
+78/1015/CEE
+
+148
+
+Reg. ECE n.
+
+ECE-R 17
+ECE-R 25
+
+ECE-R 86
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+Reg. ECE n.
+
+79/532/CEE
+
 Direttiva 79/532 del Consiglio, del 17 maggio 1979,
 concernente il ravvicinamento delle legislazioni degli Stati
 membri relative all’omologazione dei dispositivi di illuminazione e di segnalazione luminosa dei trattori agricoli o
@@ -10577,51 +10605,6 @@ dalle direttive:
 (GU L 378 del 31.12.1982, pag. 45)
 corretta da
 (GU L 118 del 6.5.1988, pag. 42)
-
-ECE-R 17
-ECE-R 25
-
-78/933/CEE
-
-78/1015/CEE
-
-79/532/CEE
-
-79/533/CEE
-
-148
-
-ECE-R 86
-
-ECE-R 1
-ECE-R 3
-ECE-R 4
-ECE-R 6
-ECE-R 7
-ECE-R 19
-ECE-R 23
-ECE-R 38
-ECE-R 77
-ECE-R 112
-
-Esigenze tecniche per i veicoli stradali
-
-Atto legislativo
-di base CE/CEE
-
-79/622/CEE
-
-80/720/CEE
-
-80/780/CEE
-
-80/1268/CEE
-
-80/1269/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
 97/54/CE
 (GU L 277 del 10.10.1997, pag. 24)
 (GU L 148 del 15.6.1999, pag. 37)
@@ -10661,6 +10644,42 @@ GU L 229 del 30.8.1980, pag. 49, modificata dalla direttiva:
 (GU L 375 del 31.12.1980, pag. 73)
 Direttiva abrogata dall’articolo 9 capoverso 1
 della Direttiva 97/24/CE
+
+ECE-R 1
+ECE-R 3
+ECE-R 4
+ECE-R 6
+ECE-R 7
+ECE-R 19
+ECE-R 23
+ECE-R 38
+ECE-R 77
+ECE-R 112
+
+79/533/CEE
+
+79/622/CEE
+
+80/720/CEE
+
+80/780/CEE
+
+149
+
+741.41
+
+Circolazione stradale
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+Reg. ECE n.
+
+80/1268/CEE
+
 Direttiva 80/1268 del Consiglio, del 16 dicembre 1980, per
 il ravvicinamento delle legislazioni degli Stati membri
 relative al consumo di carburante dei veicoli a motore;
@@ -10689,39 +10708,6 @@ dalle direttive:
 (GU L 125 del 16.5.1997, pag. 31)
 (GU L 334 del 28.12.1999, pag. 32)
 1999/99/CE
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 101
-
-ECE-R 85
-
-149
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-86/297/CEE
-
-86/298/CEE
-
-86/415/CEE
-
-87/402/CEE
-
-88/77/CEE
-
-150
-
-Circolazione stradale
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
 confronta anche regolamento n. 595/2009/CE
 Direttiva 86/297 del Consiglio, del 26 maggio 1986, per il
 ravvicinamento delle legislazioni degli Stati membri relative alle prese di forza dei trattori agricoli o forestali a
@@ -10760,6 +10746,42 @@ trattori agricoli o forestali a ruote a carreggiata stretta,
 montati anteriormente;
 GU L 220 dell’8.8.1987, pag. 1, modificata
 dalle direttive:
+
+ECE-R 101
+
+80/1269/CEE
+
+86/297/CEE
+
+86/298/CEE
+
+86/415/CEE
+
+87/402/CEE
+
+150
+
+ECE-R 85
+
+Esigenze tecniche per i veicoli stradali
+
+Atto legislativo
+di base CE/CEE
+
+88/77/CEE
+
+89/173/CEE
+Allegato III
+
+89/297/CEE
+
+91/226/CEE
+
+92/21/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
 89/681/CEE
 (GU L 398 del 30.12.1989, pag. 27)
 2000/22/CE
@@ -10784,26 +10806,6 @@ dalle direttive:
 corretta da
 (GU L 266 del 6.10.2001, pag. 15)
 confronta anche la direttiva 2005/55/CE
-
-Reg. ECE n.
-
-ECE-R 49
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-89/173/CEE
-Allegato III
-
 Direttiva 89/173 del Consiglio, del 21 dicembre 1989, per
 il ravvicinamento delle legislazioni degli Stati membri
 relative a taluni elementi e caratteristiche dei trattori
@@ -10839,55 +10841,16 @@ dalla direttiva:
 corretta da
 (GU L 252 del 20.10.1995, pag. 27 e
 GU L 304 del 16.12.1995, pag. 60)
-Direttiva 92/22 del Consiglio, del 31 marzo 1992, relativa
-ai vetri di sicurezza e ai materiali per vetri dei veicoli a
-motore e dei loro rimorchi;
-GU L 129 del 14.5.1992, pag. 11, modificata
-dalla direttiva:
-2001/92/CE
-(GU L 291 dell’8.11.2001, pag. 24)
-Direttiva 92/23 del Consiglio, del 31 marzo 1992, relativa
-agli pneumatici dei veicoli a motore e dei loro rimorchi
-nonché al montaggio;
-GU L 129 del 14.5.1992, pag. 95, modificata
-dalle direttive:
-2001/43/CE
-(GU L 211 del 4.8.2001, pag. 25)
-(GU L 46 del 17.2.2005, pag. 42)
-2005/11/CE
-Direttiva 92/24 del Consiglio, del 31 marzo 1992, relativa
-ai dispositivi di limitazione della velocità e dei sistemi di
-limitazione della velocità comparabili, installati su certe
-categorie di veicoli a motore;
-GU L 129 del 14.5.1992, pag. 154, modificata
-dalla direttiva:
-(GU L 44 del 14.2.2004, pag. 19)
-2004/11/CE
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 49
 
 ECE-R 43
-
-89/297/CEE
-
-91/226/CEE
-
-92/21/CEE
-
-92/22/CEE
-
-92/23/CEE
-
-92/24/CEE
 
 ECE-R 73
-
-ECE-R 43
-
-ECE-R 30
-ECE-R 54
-ECE-R 64
-ECE-R 117
-
-ECE-R 89
 
 151
 
@@ -10903,8 +10866,32 @@ modificativi con date di pubblicazione
 
 Reg. ECE n.
 
-92/114/CEE
+92/22/CEE
 
+Direttiva 92/22 del Consiglio, del 31 marzo 1992, relativa
+ai vetri di sicurezza e ai materiali per vetri dei veicoli a
+motore e dei loro rimorchi;
+GU L 129 del 14.5.1992, pag. 11, modificata
+dalla direttiva:
+(GU L 291 dell’8.11.2001, pag. 24)
+2001/92/CE
+Direttiva 92/23 del Consiglio, del 31 marzo 1992, relativa
+agli pneumatici dei veicoli a motore e dei loro rimorchi
+nonché al montaggio;
+GU L 129 del 14.5.1992, pag. 95, modificata
+dalle direttive:
+2001/43/CE
+(GU L 211 del 4.8.2001, pag. 25)
+(GU L 46 del 17.2.2005, pag. 42)
+2005/11/CE
+Direttiva 92/24 del Consiglio, del 31 marzo 1992, relativa
+ai dispositivi di limitazione della velocità e dei sistemi di
+limitazione della velocità comparabili, installati su certe
+categorie di veicoli a motore;
+GU L 129 del 14.5.1992, pag. 154, modificata
+dalla direttiva:
+2004/11/CE
+(GU L 44 del 14.2.2004, pag. 19)
 Direttiva 92/114 del Consiglio, del 17 dicembre 1992,
 relativa alle sporgenze esterne della parete divisoria posteriore della cabina dei veicoli a motore della categoria N;
 GU L 409 del 31.12.1992, pag. 17
@@ -10935,6 +10922,50 @@ GU L 239 del 9.7.2004, pag. 36
 2000/72/CE
 (GU L 300 del 29.11.2000, pag. 18)
 confronta anche la direttiva 2009/78/CE
+
+ECE-R 43
+
+92/23/CEE
+
+92/24/CEE
+
+92/114/CEE
+
+93/14/CEE
+
+93/29/CEE
+
+93/30/CEE
+
+93/31/CEE
+
+152
+
+ECE-R 30
+ECE-R 54
+ECE-R 64
+ECE-R 117
+
+ECE-R 89
+
+ECE-R 61
+
+ECE-R 78
+
+ECE-R 60
+
+ECE-R 28
+
+Esigenze tecniche per i veicoli stradali
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+93/32/CEE
+
 Direttiva 93/32 del Consiglio, del 14 giugno 1993, relativa
 al dispositivo di ritenuta per passeggeri di veicoli a motore
 a due ruote;
@@ -10947,60 +10978,19 @@ Direttiva 93/33 del Consiglio, del 14 giugno 1993, relativa
 al dispositivo di protezione contro un impiego non autorizzato dei veicoli a motore a due o tre ruote;
 GU L 188 del 29.7.1993, pag. 32, modificata
 dalla direttiva:
-1999/23/CE
 (GU L 104 del 21.4.1999, pag. 13)
+1999/23/CE
 Direttiva 93/34 del Consiglio, del 14 giugno 1993, relativa
 alle iscrizioni prescritte dei veicoli a motore a due o tre
 ruote;
 GU L 188 del 29.7.1993, pag. 38, modificata
 dalle direttive:
-1999/25/CE
 (GU L 104 del 21.4.1999, pag. 19)
+1999/25/CE
 2006/27/CE
 (GU L 66 dell’8.3.2006, pag. 7)
 corretta da
 (GU L 288 del 30.10.2008, pag. 12)
-
-ECE-R 61
-
-93/14/CEE
-
-93/29/CEE
-
-93/30/CEE
-
-93/31/CEE
-
-93/32/CEE
-
-93/33/CEE
-
-93/34/CEE
-
-152
-
-ECE-R 78
-
-ECE-R 60
-
-ECE-R 28
-
-ECE-R 62
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-93/92/CEE
-
 Direttiva 93/92 del Consiglio, del 29 ottobre 1993, relativa
 all’installazione dei dispositivi di illuminazione e di segnalazione luminosa sui veicoli a motore a due o tre ruote;
 GU L 311 del 14.12.1993, pag. 1,
@@ -11028,28 +11018,65 @@ dalla direttiva:
 (GU L 118 del 6.5.1999, pag. 32)
 1999/26/CE
 confronta anche la direttiva 2009/62/CE
-Direttiva 94/20 del Parlamento europeo e del Consiglio, del
-30 maggio 1994, relativa ai dispositivi d’agganciamento
-meccanico dei veicoli a motore e dei loro rimorchi, come
-anche al loro fissaggio a detti veicoli;
 
-ECE-R 53
-ECE-R 113
+93/33/CEE
+
+93/34/CEE
+
+93/92/CEE
 
 93/93/CEE
 
 93/94/CEE
 
+741.41
+
+Reg. ECE n.
+
+ECE-R 62
+
+ECE-R 53
+ECE-R 113
+
+153
+
+741.41
+
+Circolazione stradale
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+Reg. ECE n.
+
 94/20/CE
+
+Direttiva 94/20 del Parlamento europeo e del Consiglio, del
+30 maggio 1994, relativa ai dispositivi d’agganciamento
+meccanico dei veicoli a motore e dei loro rimorchi, come
+anche al loro fissaggio a detti veicoli;
+
+ECE-R 55
 
 95/1/CE
 
 95/28/CE
 
+96/27/CE
+
+96/79/CE
+
+97/24/CE
+
+154
+
 GU L 195 del 29.7.1994, pag. 1, modificata
 dalla direttiva:
-2006/96/CE
 (GU L 363 del 20.12.2006, pag. 81)
+2006/96/CE
 Direttiva 95/1 del Parlamento europeo e del Consiglio, del
 2 febbraio 1995, relativa alla velocità massima per costruzione, come anche alla coppia massima e alla potenza massima netta del motore dei veicoli a motore a due o tre ruote;
 GU L 52 dell’8.3.1995, pag. 1, modificata
@@ -11067,28 +11094,6 @@ GU L 281 del 23.11.1995, pag. 1, modificata
 dalla direttiva:
 (GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
-
-ECE-R 55
-
-ECE-R 34
-ECE-R 118
-
-153
-
-741.41
-
-Circolazione stradale
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-96/27/CE
-
 Direttiva 96/27 del Parlamento europeo e del Consiglio, del
 20 maggio 1996, sulla protezione degli occupanti dei
 veicoli a motore in caso di urto laterale e che modifica la
@@ -11120,7 +11125,28 @@ modificata dalle direttive:
 (GU L 252 del 20.9.2002, pag. 20)
 (GU L 211 del 21.8.2003, pag. 24)
 2003/77/CE
+
+ECE-R 34
+ECE-R 118
+
+ECE-R 95
+
+ECE-R 94
+
+Esigenze tecniche per i veicoli stradali
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+Reg. ECE n.
+
 2005/30/CE
+
+Capitolo 1
+
 (GU L 106 del 27.4.2005, pag. 17)
 corretta da
 (GU L 330 del 28.11.2006, pag. 16)
@@ -11138,47 +11164,12 @@ corretta da
 Pneumatici dei veicoli a motore a due o tre ruote e loro
 montaggio;
 
-ECE-R 95
-
-96/79/CE
-
-97/24/CE
-
-Capitolo 1
+741.41
 
 Capitolo 2
 
-154
-
 Dispositivi di illuminazione e di segnalazione luminosa dei
 veicoli a motore a due o tre ruote;
-
-ECE-R 94
-
-ECE-R 30
-ECE-R 54
-ECE-R 64
-ECE-R 75
-ECE-R 3
-ECE-R 19
-ECE-R 20
-ECE-R 37
-ECE-R 38
-ECE-R 50
-ECE-R 56
-ECE-R 57
-ECE-R 72
-ECE-R 82
-ECE-R 112
-ECE-R 113
-
-Esigenze tecniche per i veicoli stradali
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
 
 Capitolo 3
 Capitolo 4
@@ -11202,6 +11193,52 @@ dei ciclomotori a tre ruote, dei tricicli e dei quadricicli carrozzati;
 Vetri, tergicristallo, lavacristallo e dispositivi di sbrinamento
 e di disappannamento dei ciclomotori a tre ruote, dei tricicli
 e dei quadricicli carrozzati,
+
+Capitolo 6
+Capitolo 7
+Capitolo 8
+Capitolo 9
+Capitolo 10
+Capitolo 11
+Capitolo 12
+
+ECE-R 30
+ECE-R 54
+ECE-R 64
+ECE-R 75
+ECE-R 3
+ECE-R 19
+ECE-R 20
+ECE-R 37
+ECE-R 38
+ECE-R 50
+ECE-R 56
+ECE-R 57
+ECE-R 72
+ECE-R 82
+ECE-R 112
+ECE-R 113
+ECE-R 81
+
+ECE-R 10
+ECE-R 41
+
+ECE-R 16
+
+155
+
+741.41
+
+Circolazione stradale
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+97/27/CE
+
 Direttiva 97/27/CE del Parlamento europeo e del Consiglio
 del 22 luglio 1997 concernente le masse e le dimensioni di
 alcune categorie di veicoli a motore e dei loro rimorchi e
@@ -11236,53 +11273,6 @@ dalle direttive:
 (GU L 55 del 1.3.2005, pag. 35)
 (GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
-
-Capitolo 6
-Capitolo 7
-Capitolo 8
-Capitolo 9
-Capitolo 10
-Capitolo 11
-Capitolo 12
-97/27/CE
-
-98/91/CE
-
-2000/7/CE
-
-2000/25/CE
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 81
-
-ECE-R 10
-ECE-R 41
-
-ECE-R 16
-
-ECE-R 39
-
-ECE-R 96
-
-155
-
-741.41
-
-Circolazione stradale
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-Reg. ECE n.
-
-2000/40/CE
-
 Direttiva 2000/40 del Parlamento europeo e del Consiglio,
 del 26 giugno 2000, sul ravvicinamento delle legislazioni
 degli Stati membri relative ai dispositivi di protezione
@@ -11307,6 +11297,43 @@ corretta da
 (GU L 330 del 28.11.2006, pag. 12)
 (GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
+
+98/91/CE
+
+2000/7/CE
+
+2000/25/CE
+
+2000/40/CE
+
+2001/56/CE
+
+156
+
+Reg. ECE n.
+
+ECE-R 39
+
+ECE-R 96
+
+ECE-R 93
+
+ECE-R 122
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+Reg. ECE n.
+
+2001/85/CE
+
 Direttiva 2001/85 del Parlamento europeo e del Consiglio,
 del 20 novembre 2001, relativa alle disposizioni speciali da
 applicare ai veicoli adibiti al trasporto aventi più di otto
@@ -11342,62 +11369,12 @@ urto con un veicolo a motore e che modifica la direttiva
 70/156/CEE del Consiglio;
 GU L 321 del 6.12.2003, pag. 15,
 completata mediante la decisione:
-
-ECE-R 93
-
-2001/56/CE
-
-2001/85/CE
-
-2002/51/CE
-
-2003/97/CE
-
-2003/102/CE
-
-156
-
-ECE-R 122
-
-ECE-R 36
-ECE-R 52
-ECE-R 66
-ECE-R 107
-
-ECE-R 46
-
-Esigenze tecniche per i veicoli stradali
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-741.41
-
-Reg. ECE n.
-
 2004/90/CE
-
-2005/55/CE
-
-2005/64/CE
-
-2005/66/CE
-
-2006/40/CE
-
-2007/38/CE
-
-715/2007/CE
-
 (GU L 31 del 4.2.2004, pag. 21)
 corretta da
 (GU L 25 del 1.2.2007, pag. 12)
 confronta anche regolamento 78/2009/CE
 Direttiva 2005/55/CE del Parlamento europeo e
-ECE-R 49
 del Consiglio, del 28 settembre 2005, relativa all’omologazione dei veicoli commerciali pesanti riguardo alle loro
 emissioni (Euro IV e V);
 GU L 275 del 20.10.2005, pag. 1, modificata
@@ -11411,6 +11388,38 @@ dalle direttive:
 (GU L 192 del 19.7.2008, pag. 51)
 2008/74/CE
 confronta anche regolamento n. 595/2009/CE
+
+ECE-R 36
+ECE-R 52
+ECE-R 66
+ECE-R 107
+
+2002/51/CE
+
+2003/97/CE
+
+2003/102/CE
+
+2005/55/CE
+
+ECE-R 46
+
+ECE-R 49
+
+157
+
+741.41
+
+Circolazione stradale
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+2005/64/CE
+
 Direttiva 2005/64/CE del Parlamento europeo e del Consiglio,
 del 26 ottobre 2005, sull’omologazione dei veicoli a motore
 per quanto riguarda la loro riutilizzabilità, riciclabilità e
@@ -11428,8 +11437,8 @@ GU L 309 del 25.11.2005, pag. 37
 completata mediante la decisione n. 2006/368/CE
 (GU L 140 del 29.5.2006, pag. 33), modificata
 dalla direttiva:
-(GU L 363 del 20.12.2006, pag. 81)
 2006/96/CE
+(GU L 363 del 20.12.2006, pag. 81)
 confronta vedi anche regolamento 78/2009/CE
 Direttiva 2006/40/CE del Parlamento europeo e del Consiglio,
 del 17 maggio 2006 relativa alle emissioni degli impianti di
@@ -11455,23 +11464,6 @@ dai regolamenti:
 (GU L 199 del 28.7.2008, pag. 1)
 (GU L 188 del 18.7.2008, pag. 1)
 595/2009/CE
-
-157
-
-741.41
-
-Circolazione stradale
-
-Reg. ECE n.
-
-Atto legislativo
-di base CE/CEE
-
-Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
-modificativi con date di pubblicazione
-
-595/2009/CE
-
 Regolamento (CE) n. 595/2009 del Parlamento europeo e del
 Consiglio, del 18 giugno 2009, relativo all’omologazione dei
 veicoli a motore e dei motori riguardo alle emissioni dei
@@ -11482,6 +11474,35 @@ modifica il regolamento (CE) n. 715/2007 e la direttiva
 2005/55/CE e 2005/78/CE;
 GU L 188 del 18.7.2009, pag. 1, corretta da
 GU L 200 del 31.7.2009, pag. 52
+
+2005/66/CE
+
+2006/40/CE
+
+2007/38/CE
+
+715/2007/CE
+
+595/2009/CE
+
+158
+
+Reg. ECE n.
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Reg. ECE n.
+
+Atto legislativo
+di base CE/CEE
+
+Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
+modificativi con date di pubblicazione
+
+78/2009/CE
+
 Regolamento (CE) n. 78/2009 del Parlamento europeo e del
 Consiglio, del 14 gennaio 2009, concernente l’omologazione
 dei veicoli a motore in relazione alla protezione dei pedoni e
@@ -11529,8 +11550,16 @@ del 13 luglio 2009 relativa all’alloggiamento per il montaggio
 della targa posteriore d’immatricolazione dei veicoli a motore
 a due o tre ruote;
 GU L 198 del 30.7.2009, pag. 20
-
-78/2009/CE
+Direttiva 2009/63/CE del Parlamento europeo e del
+ECE-R 28
+Consiglio, del 13 luglio 2009 relativa a taluni elementi e
+caratteristiche dei trattori agricoli o forestali a ruote;
+GU L 214 del 19.8.2009, pag. 23
+Direttiva 2009/64/CE del Parlamento europeo e del
+ECE-R 10
+Consiglio, del 13 luglio 2009 relativa alla soppressione dei
+disturbi radioelettrici (compatibilità elettromagnetica) provocati dai trattori agricoli o forestali a ruote;
+GU L 216 del 20.8.2009, pag. 1
 
 79/2009/CE
 
@@ -11548,11 +11577,15 @@ GU L 198 del 30.7.2009, pag. 20
 
 2009/62/CE
 
-158
+2009/63/CE
 
-Esigenze tecniche per i veicoli stradali
+2009/64/CE
+
+159
 
 741.41
+
+Circolazione stradale
 
 Reg. ECE n.
 
@@ -11562,18 +11595,8 @@ di base CE/CEE
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti
 modificativi con date di pubblicazione
 
-2009/63/CE
+2009/66/CE
 
-Direttiva 2009/63/CE del Parlamento europeo e del
-ECE-R 28
-Consiglio, del 13 luglio 2009 relativa a taluni elementi e
-caratteristiche dei trattori agricoli o forestali a ruote;
-GU L 214 del 19.8.2009, pag. 23
-Direttiva 2009/64/CE del Parlamento europeo e del
-ECE-R 10
-Consiglio, del 13 luglio 2009 relativa alla soppressione dei
-disturbi radioelettrici (compatibilità elettromagnetica) provocati dai trattori agricoli o forestali a ruote;
-GU L 216 del 20.8.2009, pag. 1
 Direttiva 2009/66/CE del Parlamento europeo e del
 ECE-R 79
 Consiglio, del 13 luglio 2009 relativa al dispositivo di sterzo
@@ -11622,10 +11645,6 @@ Consiglio, del 13 luglio 2009 sui requisiti dell’omologazione
 per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati;
 GU L 200 del 31.7.2009, pag. 1
 
-2009/64/CE
-
-2009/66/CE
-
 2009/67/CE
 
 2009/68/CE
@@ -11642,11 +11661,11 @@ GU L 200 del 31.7.2009, pag. 1
 
 661/2009/CE
 
-159
+160
+
+Esigenze tecniche per i veicoli stradali
 
 741.41
-
-Circolazione stradale
 
 13 Normativa CE non inclusa nelle direttive relative all’approvazione
 generale
@@ -11680,8 +11699,8 @@ GU L 139 del 23.5.1989, pag. 19, modificata
 dalle direttive:
 92/31/CEE
 (GU L 126 del 12.5.1992, pag. 11)
-93/68/CEE
 (GU L 220 del 30.8.1993, pag. 1)
+93/68/CEE
 corretta da
 (GU L 216 dell’8.8.1997, pag. 99)
 corretta da
@@ -11713,11 +11732,13 @@ concerne soltanto il testo tedesco)
 
 92/6/CEE
 
-160
-
 Reg. ECE n.
 
-Esigenze tecniche per i veicoli stradali
+161
+
+741.41
+
+Circolazione stradale
 
 Atto legislativo
 di base CE/CEE
@@ -11737,16 +11758,15 @@ dalla direttiva:
 2002/7/CE
 Direttiva 97/68/CE del Parlamento Europeo e del
 Consiglio del 16 dicembre 1997 concernente il ravvicinamento delle legislazioni degli Stati membri relative ai
-provvedimenti da adottare contro l’emissione di inquinanti
-gassosi e particolato inquinante prodotti dai motori a
-combustione interna destinati all’installazione su macchine
-mobili non stradali;
+provvedimenti da adottare contro l’emissione di inquinanti gassosi e particolato inquinante prodotti dai motori
+a combustione interna destinati all’installazione su
+macchine mobili non stradali;
 GU L 59 del 27.2.1998, pag. 1, modificata
-dalle direttive e dal regolamento:
+dalle direttive e regolamento:
 2001/63/CE
 (GU L 227 del 23.8.2001, pag. 41)
 2002/88/CE
-(GU L 35 dell’11.2.2003, pag. 28)
+(GU L 35 del 11.2.2003, pag. 28)
 2004/26/CE
 (GU L 146 del 30.4.2004, pag. 1)
 corretta da
@@ -11759,6 +11779,8 @@ corretta da
 (GU L 80 del 21.3.2007, pag. 15)
 596/2009/CE
 (GU L 188 del 18.7.2009, pag. 14)
+(GU L 86 del 1.4.2010, pag. 29)
+2010/26/UE
 Direttiva 2008/104 del Parlamento europeo e del Consiglio,
 del 15 dicembre 2004, concernente il ravvicinamento delle
 legislazioni degli Stati membri relative alla compatibilità
@@ -11768,8 +11790,6 @@ GU L 390 del 31.12.2004, pag. 24
 97/68/CE
 
 2004/108/CE
-
-741.41
 
 Reg. ECE n.
 
@@ -11797,9 +11817,9 @@ Regolamento n. 2135/98/CE
 Completato mediante la decisione 93/172/CEE
 (GU L 72 del 25.3.1993, pag. 30)
 
-161
+162
 
-741.41
+Esigenze tecniche per i veicoli stradali
 
 Atto legislativo
 di base CE/CEE
@@ -11812,9 +11832,7 @@ di base CE/CEE
 
 93/173/CEE
 
-162
-
-Circolazione stradale
+741.41
 
 Titolo e date di pubblicazione dell’atto legislativo di base nonché atti modificativi con date di
 pubblicazione
@@ -11884,9 +11902,11 @@ n. 3820/85 relativo all’armonizzazione di alcune disposizioni in materia
 sociale nel settore dei trasporti su strada;
 GU L 72 del 25.3.1993, pag. 33
 
-Esigenze tecniche per i veicoli stradali
+163
 
 741.41
+
+Circolazione stradale
 
 Atto legislativo
 di base CE/CEE
@@ -11910,8 +11930,10 @@ Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del
 sociale nel settore dei trasporti su strada e che modifica i regolamenti del
 Consiglio (CEE) n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE)
 n. 3820/85 del Consiglio;
-GU L 102 dell’11.4.2006, pag. 1, corretto da
-GU L 70 del 14.3.2009, pag. 19 (concerne soltanto il testo tedesco)
+GU L 102 dell’11.4.2006, pag. 1, corretta da
+GU L 70 del 14.3.2009, pag. 19 (concerne soltanto il testo tedesco),
+modificato da:
+Regolamento n. 1073/2009/CE (GU L 300 del 14.11.2009, pag. 88)
 
 561/2006/CE
 
@@ -11931,26 +11953,26 @@ motore a luce anabbagliante e/o di profondità equipaggiati
 con lampade della categoria R2 e/o S1;
 modificato da:
 in vigore dal:
-18.03.1986
 Emend. 01
-18.03.1988
+18.03.1986
 Emend. 01/Corr. 1
-14.05.1990
+18.03.1988
 Emend. 01/Compl. 1
-27.10.1992
+14.05.1990
 Emend. 01/Compl. 2
-02.12.1992
+27.10.1992
 Emend. 01/Compl. 3
-Emend. 01/Compl. 4
+02.12.1992
 14.02.1994
-Emend. 01/Compl. 3/Corr. 1
+Emend. 01/Compl. 4
 01.07.1994
-Emend. 01/Compl. 5
+Emend. 01/Compl. 3/Corr. 1
 16.06.1995
-Rev. 4/Corr. 1
+Emend. 01/Compl. 5
 10.03.1995
-Emend. 01/Compl. 6
+Rev. 4/Corr. 1
 26.12.1996
+Emend. 01/Compl. 6
 Emend. 01/Compl. 7
 30.12.1997
 Emend. 02
@@ -11969,60 +11991,52 @@ Emend. 03
 09.03.1986
 (Questo regolamento è stato sostituito
 dal Regolamento n. 37)
-Regolamento ECE n. 3 del 1° novembre 1963 sulle condizioni uniformi per l’omologazione dei catadiottri dei veicoli a motore e i loro rimorchi;
-modificato da:
-in vigore dal:
 
 76/761/CEE
 79/532/CEE
 
 ECE-R 2
 
-ECE-R 3
+164
 
 76/761/CEE
 
-76/757/CEE
-79/532/CEE
-97/24/CE
-Capitolo 2
-
-163
+Esigenze tecniche per i veicoli stradali
 
 741.41
 
 Reg. ECE n.
 
-ECE-R 4
-
-ECE-R 5
-
-164
-
-Circolazione stradale
-
 Titolo dei regolamenti con complementi
 
-Emend. 01
+Atto legislativo
+di base CE/CEE
+
+ECE-R 3
+
+Regolamento ECE n. 3 del 1° novembre 1963 sulle condizioni uniformi per l’omologazione dei catadiottri dei veicoli a motore e i loro rimorchi;
+modificato da:
+in vigore dal:
 20.03.1982
-Emend. 02
+Emend. 01
 01.07.1985
-Emend. 02/Compl. 1
+Emend. 02
 04.05.1991
-Emend. 02/Compl. 2
+Emend. 02/Compl. 1
 15.02.1994
-Emend. 02/Compl. 3
+Emend. 02/Compl. 2
 15.02.1996
-18.01.1998
+Emend. 02/Compl. 3
 Emend. 02/Compl. 4
-05.06.1998
+18.01.1998
 Emend. 02/Compl. 5
-08.11.2000
+05.06.1998
 Emend. 02/Compl. 5/Corr. 1
-11.08.2002
+08.11.2000
 Emend. 02/Compl. 6
-16.07.2003
+11.08.2002
 Emend. 02/Compl. 7
+16.07.2003
 12.11.2003
 Emend. 02/Compl. 6/Corr. 1
 12.08.2004
@@ -12038,16 +12052,16 @@ uniformi per l’omologazione dei dispositivi d’illuminazione della targa d’
 a motore e dei loro rimorchi (motoveicoli esclusi);
 modificato da:
 in vigore dal:
-06.05.1974
 Emend. 00/Compl. 1
-28.02.1989
+06.05.1974
 Emend. 00/Compl. 2
-07.08.1989
+28.02.1989
 Emend. 00/Corr. 1
-05.05.1991
+07.08.1989
 Emend. 00/Compl. 3
-30.08.1992
+05.05.1991
 Emend. 00/Compl. 4
+30.08.1992
 11.02.1996
 Emend. 00/Compl. 5
 15.01.1997
@@ -12058,16 +12072,16 @@ Emend. 00/Compl. 7
 Emend. 00/Compl. 8
 26.08.2002
 Emend. 00/Compl. 9
+26.02.2004
 Emend. 00/Compl. 10
 26.02.2004
 Emend. 00/Compl. 10/Corr. 1
-26.02.2004
-Emend. 00/Compl. 11
 04.07.2006
-Emend. 00/Compl. 12
+Emend. 00/Compl. 11
 02.02.2007
-Emend. 00/Compl. 10/Corr. 2
+Emend. 00/Compl. 12
 14.11.2007
+Emend. 00/Compl. 10/Corr. 2
 11.07.2008
 Emend. 00/Compl. 13
 15.10.2008
@@ -12086,38 +12100,47 @@ Emend. 02/Compl. 2
 27.10.1992
 Rev. 3/Corr. 1
 10.03.1995
-15.01.1997
-Emend. 02/Compl. 3
-27.04.1998
-Emend. 02/Compl. 4
-04.07.2006
-Emend. 02/Compl. 5
-02.02.2007
-Emend. 02/Compl. 6
-15.10.2008
-Emend. 02/Compl. 7
 
-Atto legislativo
-di base CE/CEE
+76/757/CEE
+79/532/CEE
+97/24/CE
+Capitolo 2
+
+ECE-R 4
+
+ECE-R 5
 
 76/760/CEE
 79/532/CEE
 
 76/761/CEE
 
-Esigenze tecniche per i veicoli stradali
+165
 
 741.41
 
 Reg. ECE n.
 
-Titolo dei regolamenti con complementi
-
-Atto legislativo
-di base CE/CEE
-
 ECE-R 6
 
+ECE-R 7
+
+166
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
+Emend. 02/Compl. 3
+15.01.1997
+Emend. 02/Compl. 4
+27.04.1998
+Emend. 02/Compl. 5
+04.07.2006
+Emend. 02/Compl. 6
+02.02.2007
+Emend. 02/Compl. 7
+15.10.2008
 Regolamento ECE n. 6 del 15 ottobre 1967 sulle condizioni uniformi per l’omologazione degli indicatori luminosi di direzione dei veicoli a motore e dei loro rimorchi;
 modificato da:
 in vigore dal:
@@ -12151,26 +12174,26 @@ Emend. 01/Compl. 9
 Emend. 01/Compl. 10
 26.02.2004
 Emend. 01/Compl. 11
-12.11.2003
 Emend. 01/Compl. 10/Corr. 1
-26.02.2004
+12.11.2003
 Emend. 01/Compl. 11/Corr. 1
-09.11.2005
+26.02.2004
 Emend. 01/Compl. 12
-09.03.2005
+09.11.2005
 Emend. 01/Compl. 9/Corr. 1
-04.07.2006
+09.03.2005
 Emend. 01/Compl. 13
-Emend. 01/Compl. 14
+04.07.2006
 02.02.2007
-Emend. 01/Compl. 15
+Emend. 01/Compl. 14
 11.06.2007
-Emend. 01/Compl. 16
+Emend. 01/Compl. 15
 11.07.2008
-Emend. 01/Compl. 17
+Emend. 01/Compl. 16
 15.10.2008
-Emend. 01/Compl. 16/Corr. 1
+Emend. 01/Compl. 17
 10.03.2009
+Emend. 01/Compl. 16/Corr. 1
 24.10.2009
 Emend. 01/Compl. 18
 Regolamento ECE n. 7 del 15 ottobre 1967 sulle condizioni uniformi per l’omologazione delle luci d’ingombro, luci
@@ -12199,36 +12222,17 @@ Corr. 3
 Emend. 02/Compl. 2
 10.03.1995
 Emend. 02/Compl. 2/Corr. 1
-11.02.1996
-Emend. 02/Compl. 3
-03.09.1997
-Emend. 02/Compl. 4
-27.12.2000
-Emend. 02/Compl. 5
-26.08.2002
-Emend. 02/Compl. 6
-16.07.2003
-Emend. 02/Compl. 7
-26.02.2004
-Emend. 02/Compl. 8
-26.02.2004
-Emend. 02/Compl. 8/Corr. 1
-09.11.2005
-Emend. 02/Compl. 9
-04.07.2006
-Emend. 02/Compl. 10
+
+Atto legislativo
+di base CE/CEE
 
 76/759/CEE
 79/532/CEE
 
-ECE-R 7
-
 76/758/CEE
 79/532/CEE
 
-165
-
-741.41
+Esigenze tecniche per i veicoli stradali
 
 Reg. ECE n.
 
@@ -12238,14 +12242,28 @@ ECE-R 10
 
 ECE-R 11
 
-166
-
-Circolazione stradale
-
 Titolo dei regolamenti con complementi
 
-Emend. 02/Compl. 11
+Emend. 02/Compl. 3
+11.02.1996
+Emend. 02/Compl. 4
+03.09.1997
+Emend. 02/Compl. 5
+27.12.2000
+Emend. 02/Compl. 6
+26.08.2002
+Emend. 02/Compl. 7
+16.07.2003
+26.02.2004
+Emend. 02/Compl. 8
+26.02.2004
+Emend. 02/Compl. 8/Corr. 1
+09.11.2005
+Emend. 02/Compl. 9
+04.07.2006
+Emend. 02/Compl. 10
 02.02.2007
+Emend. 02/Compl. 11
 11.06.2007
 Emend. 02/Compl. 12
 26.06.2007
@@ -12322,6 +12340,37 @@ Emend. 03
 11.07.2008
 Regolamento ECE n. 11 del 1° giugno 1969 sulle condizioni uniformi per l’omologazione dei veicoli per quanto
 concerne le chiusure e le cerniere delle porte;
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+76/761/CEE
+
+72/245/CEE
+75/322/CEE
+97/24/CE
+Capitolo 8
+
+70/387/CEE
+
+167
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 12
+
+ECE-R 13
+
+168
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 modificato da:
 in vigore dal:
 Emend. 01
@@ -12338,32 +12387,6 @@ Emend. 03
 Emend. 03/Compl. 1
 22.07.2009
 Emend. 03/Compl. 1/Corr. 1
-
-Atto legislativo
-di base CE/CEE
-
-76/761/CEE
-
-72/245/CEE
-75/322/CEE
-97/24/CE
-Capitolo 8
-
-70/387/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-Atto legislativo
-di base CE/CEE
-
-ECE-R 12
-
 Regolamento ECE n. 12 del 1°luglio 1969 sulle condizioni
 uniformi per l’omologazione dei veicoli a motore per
 quanto concerne la protezione del conducente del veicolo
@@ -12450,45 +12473,43 @@ Emend. 09/Compl. 5/Corr. 1
 Emend. 09/Compl. 3/Corr. 1
 13.03.2002
 Emend. 09/Compl. 6/Corr. 1
-30.01.2003
-Emend. 09/Compl. 7
-Emend. 09/Compl. 5/Corr. 2
-26.06.2002
-Emend. 09/Compl. 6/Corr. 2
-12.03.2003
-Emend. 09/Compl. 8
-26.02.2004
-Emend. 09/Compl. 8/Corr. 1
-26.02.2004
-Emend. 09/Compl. 6/Corr. 3
-10.03.2004
-10.03.2004
-Emend. 09/Compl. 7/Corr. 1
-13.11.2004
-Emend. 09/Compl. 9
+
+Atto legislativo
+di base CE/CEE
 
 74/297/CEE
 
-ECE-R 13
-
 71/320/CEE
 
-167
+Esigenze tecniche per i veicoli stradali
 
 741.41
 
 Reg. ECE n.
 
-ECE-R 13-H
-
-ECE-R 14
-
-168
-
-Circolazione stradale
-
 Titolo dei regolamenti con complementi
 
+Atto legislativo
+di base CE/CEE
+
+ECE-R 13-H
+
+Emend. 09/Compl. 7
+30.01.2003
+26.06.2002
+Emend. 09/Compl. 5/Corr. 2
+12.03.2003
+Emend. 09/Compl. 6/Corr. 2
+26.02.2004
+Emend. 09/Compl. 8
+26.02.2004
+Emend. 09/Compl. 8/Corr. 1
+10.03.2004
+Emend. 09/Compl. 6/Corr. 3
+Emend. 09/Compl. 7/Corr. 1
+10.03.2004
+13.11.2004
+Emend. 09/Compl. 9
 04.04.2005
 Emend. 09/Compl. 10
 04.04.2005
@@ -12576,6 +12597,27 @@ Emend. 02/Corr. 2
 1
 Emend. 02/Corr. 3
 12.03.1993
+
+71/320/CEE
+
+ECE-R 14
+
+76/115/CEE
+
+169
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 16
+
+170
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 Emend. 04
 18.01.1998
 Emend. 04/Corr. 1
@@ -12592,22 +12634,6 @@ Emend. 05/Compl. 2/Corr. 1
 Rev. 2/Corr. 1
 31.01.2003
 Emend. 05/Compl. 3
-
-Atto legislativo
-di base CE/CEE
-
-71/320/CEE
-
-76/115/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 16
-
-Titolo dei regolamenti con complementi
-
 Emend. 05/Compl. 4
 16.07.2003
 Emend. 06
@@ -12680,26 +12706,44 @@ Rev. 3/Corr. 1
 Emend. 04/Compl. 6
 18.01.1998
 Emend. 04/Compl. 7
-04.02.1999
 Emend. 04/Compl. 8
-23.03.2000
+04.02.1999
 Emend. 04/Compl. 9
-27.12.2000
+23.03.2000
 Emend. 04/Compl. 10
-08.09.2001
+27.12.2000
 Emend. 04/Compl. 11
-20.02.2002
+08.09.2001
 Emend. 04/Compl. 12
-Emend. 04/Compl. 13
+20.02.2002
 31.01.2003
-Emend. 04/Compl. 14
+Emend. 04/Compl. 13
 16.07.2003
+Emend. 04/Compl. 14
+26.02.2004
 Emend. 04/Compl. 15
+
+Atto legislativo
+di base CE/CEE
+
+77/541/CEE
+97/24/CE
+Capitolo 11
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 17
+
+ECE-R 18
+
+Titolo dei regolamenti con complementi
+
 26.02.2004
 Emend. 04/Compl. 15/Corr. 1
-26.02.2004
-Emend. 04/Compl. 16
 12.08.2004
+Emend. 04/Compl. 16
 12.08.2004
 Emend. 04/Compl. 16/Corr. 1
 17.11.2004
@@ -12710,36 +12754,8 @@ Emend. 04/Compl. 15/Corr. 3
 Emend. 04/Compl. 17
 16.11.2005
 Emend. 04/Compl. 15/Corr. 4
-21.06.2006
 Emend. 04/Compl. 15/Corr. 5
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-77/541/CEE
-97/24/CE
-Capitolo 11
-
-169
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 17
-
-ECE-R 18
-
-ECE-R 19
-
-170
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
+21.06.2006
 Emend. 04/Compl. 16/Corr. 4
 21.06.2006
 Emend. 04/Compl. 18
@@ -12809,18 +12825,44 @@ concerne i loro dispositivi di protezione contro un impiego
 non autorizzato;
 modificato da:
 in vigore dal:
-24.11.1980
 Emend. 01
-02.05.1986
+24.11.1980
 Corr. 1
-03.09.1997
+02.05.1986
 Emend. 02
+03.09.1997
 Emend. 03
 23.06.2005
 Emend. 03/Compl. 1
 10.11.2007
-Emend. 03/Compl. 2
 15.10.2008
+Emend. 03/Compl. 2
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+74/408/CEE
+78/932/CEE
+
+74/61/CEE
+
+171
+
+741.41
+
+Circolazione stradale
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+Atto legislativo
+di base CE/CEE
+
+ECE-R 19
+
 Regolamento ECE n. 19 del 1° marzo 1971 sulle condizioni uniformi per l’omologazione dei proiettori fendinebbia anteriori dei veicoli a motore;
 modificato da:
 in vigore dal:
@@ -12834,32 +12876,6 @@ Emend. 02/Compl. 1
 Emend. 02/Compl. 2
 28.11.1990
 Emend. 02/Compl. 3
-
-Atto legislativo
-di base CE/CEE
-
-74/408/CEE
-78/932/CEE
-
-74/61/CEE
-
-76/762/CEE
-79/532/CEE
-97/24/CE
-Capitolo 2
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 20
-
-ECE-R 21
-
-ECE-R 22
-
-Titolo dei regolamenti con complementi
-
 Emend. 02/Compl. 4
 27.10.1992
 Emend. 02/Compl. 5
@@ -12940,6 +12956,32 @@ Emend. 01/Corr. 1
 08.03.2000
 31.01.2003
 Emend. 01/Compl. 3
+
+76/762/CEE
+79/532/CEE
+97/24/CE
+Capitolo 2
+
+ECE-R 20
+
+ECE-R 21
+
+172
+
+76/761/CEE
+97/24/CE
+Capitolo 2
+
+74/60/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+ECE-R 22
+
 Regolamento ECE n. 22 del 1° giugno 1972 sulle condizioni uniformi per l’omologazione dei caschi di protezione
 e delle loro visiere per conducenti e passeggeri di motocicli
 e ciclomotori;
@@ -12955,34 +12997,6 @@ Corr. 1
 02.08.1983
 Corr. 2
 09.10.1985
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-76/761/CEE
-97/24/CE
-Capitolo 2
-
-74/60/CEE
-
-171
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 23
-
-ECE-R 24
-
-172
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 Corr. 3
 20.08.1986
 Emend. 03
@@ -13012,16 +13026,16 @@ Emend. 05/Compl. 1
 Regolamento ECE n. 23 del 1° dicembre 1971 sulle condizioni uniformi per l’omologazione dei proiettori di retromarcia dei veicoli a motore e dei loro rimorchi;
 modificato da:
 in vigore dal:
-22.03.1977
 Emend. 00/Compl. 1
-28.02.1989
+22.03.1977
 Emend. 00/Compl. 2
-05.05.1991
+28.02.1989
 Emend. 00/Compl. 3
-01.07.1992
+05.05.1991
 Corr. 1
-24.09.1992
+01.07.1992
 Emend. 00/Compl. 4
+24.09.1992
 11.02.1996
 Emend. 00/Compl. 5
 18.01.1998
@@ -13032,16 +13046,16 @@ Emend. 00/Compl. 7
 Emend. 00/Compl. 5/Corr. 1
 26.08.2002
 Emend. 00/Compl. 8
-Emend. 00/Compl. 9
 16.07.2003
+Emend. 00/Compl. 9
+26.02.2004
 Emend. 00/Compl. 10
 26.02.2004
 Emend. 00/Compl. 10/Corr. 1
-26.02.2004
-Emend. 00/Compl. 11
 09.11.2005
-Emend. 00/Compl. 12
+Emend. 00/Compl. 11
 04.07.2006
+Emend. 00/Compl. 12
 02.02.2007
 Emend. 00/Compl. 13
 11.07.2008
@@ -13057,23 +13071,12 @@ l’omologazione dei veicoli a motore per quanto
 concerne il montaggio di un motore ad accensione
 per compressione (motore diesel) di un tipo
 approvato;
-III
-l’omologazione dei veicoli a motore equipaggiati
-con un motore ad accensione per compressione
-(motore diesel) per quanto concerne l’emissione
-dal motore di materie visibilmente inquinanti;
-IV
-la misurazione della potenza di motori ad accensione per compressione (motori diesel):
-modificato da:
-in vigore dal:
-Emend. 01
-11.09.1973
-Emend. 02
-11.02.1980
-Emend. 02/Compl. 1
-15.02.1984
-Emend. 03
-20.04.1986
+
+ECE-R 23
+
+ECE-R 24
+
+741.41
 
 Atto legislativo
 di base CE/CEE
@@ -13084,9 +13087,17 @@ di base CE/CEE
 72/306/CEE
 77/537/CEE
 
-Esigenze tecniche per i veicoli stradali
+173
+
+741.41
 
 Reg. ECE n.
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
+III
 
 ECE-R 25
 
@@ -13096,12 +13107,26 @@ ECE-R 27
 
 ECE-R 28
 
-ECE-R 29
+174
 
-Titolo dei regolamenti con complementi
-
-Emend. 03/Compl. 1
+l’omologazione dei veicoli a motore equipaggiati
+con un motore ad accensione per compressione
+(motore diesel) per quanto concerne l’emissione
+dal motore di materie visibilmente inquinanti;
+IV
+la misurazione della potenza di motori ad accensione per compressione (motori diesel):
+modificato da:
+in vigore dal:
+11.09.1973
+Emend. 01
+11.02.1980
+Emend. 02
+15.02.1984
+Emend. 02/Compl. 1
+20.04.1986
+Emend. 03
 27.03.2001
+Emend. 03/Compl. 1
 23.06.2005
 Emend. 03/Compl. 2
 02.02.2007
@@ -13129,16 +13154,16 @@ Regolamento ECE n. 26 del 1° luglio 1972 sulle condizioni
 uniformi per l’omologazione dei veicoli per quanto concerne le loro sporgenze esterne;
 modificato da:
 in vigore dal:
-11.09.1973
 Emend. 01
-23.05.1986
+11.09.1973
 Corr. 1
-13.12.1996
+23.05.1986
 Emend. 02
 13.12.1996
 Emend. 02/Corr. 1
-06.07.2000
+13.12.1996
 Emend. 02/Compl. 1
+06.07.2000
 23.06.2005
 Emend. 03
 11.06.2007
@@ -13147,16 +13172,16 @@ Regolamento ECE n. 27 del 15 settembre 1972 sulle condizioni uniformi per l’om
 concerne l’omologazione di triangoli d’avvertimento;
 modificato da:
 in vigore dal:
-Emend. 01
 11.09.1973
-Emend. 02
+Emend. 01
 01.07.1977
-Emend. 03
+Emend. 02
 03.03.1985
-Emend. 03/Corr. 1
+Emend. 03
 11.09.1992
-Emend. 03/Compl. 1
+Emend. 03/Corr. 1
 18.01.1998
+Emend. 03/Compl. 1
 24.10.2009
 Emend. 03/Compl. 2
 Regolamento ECE n. 28 del 15 gennaio 1973 sulle condizioni uniformi per l’omologazione dei dispositivi per segnali acustici e dei veicoli a motore per quanto concerne i
@@ -13169,8 +13194,31 @@ Emend. 00/Compl. 1
 Emend. 00/Compl. 2
 16.06.1992
 Compl. 2/Corr. 1
-28.12.2000
+
+Atto legislativo
+di base CE/CEE
+
+78/932/CEE
+
+74/483/CEE
+
+70/388/CEE
+93/30/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 29
+
+ECE-R 30
+
+ECE-R 31
+
+Titolo dei regolamenti con complementi
+
 Emend. 00/Compl. 3
+28.12.2000
 Regolamento ECE n. 29 del 15 giugno 1974 sulle condizioni uniformi per l’omologazione dei veicoli per quanto
 concerne la protezione dei viaggiatori della cabina di guida
 dei veicoli industriali;
@@ -13184,37 +13232,6 @@ Rev. 1
 15.03.1985
 Rev. 1/Corr. 1
 15.03.1985
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-78/932/CEE
-
-74/483/CEE
-
-70/388/CEE
-93/30/CEE
-
-173
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 30
-
-ECE-R 31
-
-ECE-R 32
-
-174
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 Rev. 1/Corr. 2
 11.09.1992
 27.02.1999
@@ -13236,26 +13253,26 @@ Emend. 02/Compl. 1
 Emend. 02/Compl. 2
 24.09.1992
 Emend. 02/Compl. 3
-Emend. 02/Compl. 3/Corr. 1
 23.08.1993
-Emend. 02/Compl. 4
+Emend. 02/Compl. 3/Corr. 1
 01.03.1994
-Emend. 02/Compl. 5
+Emend. 02/Compl. 4
 08.01.1995
-Emend. 02/Compl. 6
+Emend. 02/Compl. 5
 26.12.1996
-Emend. 02/Compl. 7
+Emend. 02/Compl. 6
 05.03.1997
-14.05.1998
+Emend. 02/Compl. 7
 Emend. 02/Compl. 8
-06.02.1999
+14.05.1998
 Emend. 02/Compl. 9
-13.01.2000
+06.02.1999
 Emend. 02/Compl. 10
-28.12.2000
+13.01.2000
 Emend. 02/Compl. 11
-20.02.2002
+28.12.2000
 Emend. 02/Compl. 12
+20.02.2002
 26.06.2002
 Emend. 02/Compl. 12/Corr. 1
 26.02.2004
@@ -13292,6 +13309,30 @@ Emend. 02/Compl. 5
 Emend. 02/Compl. 6
 15.10.2008
 Emend. 02/Compl. 7
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+92/23/CEE
+97/24/CE
+Capitolo 1
+
+76/761/CEE
+
+175
+
+741.41
+
+Circolazione stradale
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+ECE-R 32
+
 Regolamento ECE n. 32 del 1° luglio 1975 sulle condizioni
 uniformi per l’omologazione di veicoli per quanto concerne il comportamento della carrozzeria del veicolo urtato in
 caso di collisione posteriore;
@@ -13305,24 +13346,6 @@ Corr. 2
 Rev. 1
 Emend. 00/Compl. 1
 11.06.2007
-
-Atto legislativo
-di base CE/CEE
-
-92/23/CEE
-97/24/CE
-Capitolo 1
-
-76/761/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-ECE-R 33
-
 Regolamento ECE n. 33 del 1° luglio 1975 sulle condizioni
 uniformi per l’omologazione di veicoli per quanto concerne il comportamento della carrozzeria del veicolo urtato in
 caso di collisione frontale;
@@ -13396,6 +13419,32 @@ Emend. 03/Compl. 7
 Emend. 03/Compl. 7/Corr. 1
 30.10.2003
 Emend. 03/Compl. 8
+
+ECE-R 33
+
+ECE-R 34
+
+ECE-R 35
+
+ECE-R 36
+
+176
+
+Atto legislativo
+di base CE/CEE
+
+95/28/CE
+
+2001/85/CE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 37
+
+Titolo dei regolamenti con complementi
+
 12.08.2004
 Emend. 03/Compl. 9
 13.11.2004
@@ -13409,42 +13458,6 @@ nei proiettori omologati dei veicoli a motore e dei loro
 rimorchi;
 modificato da:
 in vigore dal:
-
-ECE-R 34
-
-ECE-R 35
-
-ECE-R 36
-
-ECE-R 37
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-95/28/CE
-
-2001/85/CE
-
-76/761/CEE
-97/24/CE
-Capitolo 2
-
-175
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 38
-
-176
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 Emend. 01
 20.10.1981
 Emend. 02
@@ -13533,52 +13546,54 @@ Emend. 03/Compl. 31
 Emend. 03/Compl. 32
 24.10.2009
 Emend. 03/Compl. 33
-Regolamento ECE n. 38 del 1° agosto 1978 sulle condizioni uniformi per l’omologazione dei proiettori fendinebbia posteriori per veicoli a motore e loro rimorchi;
-modificato da:
-in vigore dal:
-Emend. 00/Compl. 1
-14.02.1989
-Emend. 00/Compl. 2
-05.05.1991
-Emend. 00/Corr. 1
-01.07.1992
-Emend. 00/Compl. 3
-24.09.1992
-Emend. 00/Compl. 4
-11.02.1996
-03.09.1997
-Emend. 00/Compl. 5
-28.12.2000
-Emend. 00/Compl. 6
-20.08.2002
-Emend. 00/Compl. 7
+
+741.41
 
 Atto legislativo
 di base CE/CEE
 
-77/538/CEE
-79/532/CEE
+76/761/CEE
 97/24/CE
 Capitolo 2
 
-Esigenze tecniche per i veicoli stradali
+177
+
+741.41
+
+Circolazione stradale
 
 Reg. ECE n.
 
-ECE-R 39
-
-ECE-R 41
-
-ECE-R 42
-
-ECE-R 43
-
 Titolo dei regolamenti con complementi
 
-16.07.2003
+Atto legislativo
+di base CE/CEE
+
+ECE-R 38
+
+Regolamento ECE n. 38 del 1° agosto 1978 sulle condizioni uniformi per l’omologazione dei proiettori fendinebbia posteriori per veicoli a motore e loro rimorchi;
+modificato da:
+in vigore dal:
+14.02.1989
+Emend. 00/Compl. 1
+05.05.1991
+Emend. 00/Compl. 2
+01.07.1992
+Emend. 00/Corr. 1
+24.09.1992
+Emend. 00/Compl. 3
+11.02.1996
+Emend. 00/Compl. 4
+Emend. 00/Compl. 5
+03.09.1997
+Emend. 00/Compl. 6
+28.12.2000
+Emend. 00/Compl. 7
+20.08.2002
 Emend. 00/Compl. 8
-26.02.2004
+16.07.2003
 Emend. 00/Compl. 9
+26.02.2004
 26.02.2004
 Emend. 00/Compl. 9/Corr. 1
 09.11.2005
@@ -13641,8 +13656,44 @@ Emend. 00/Compl. 2
 Emend. 00/Compl. 3
 13.01.2000
 Emend. 00/Compl. 4
-06.07.2000
+
+77/538/CEE
+79/532/CEE
+97/24/CE
+Capitolo 2
+
+ECE-R 39
+
+ECE-R 41
+
+ECE-R 42
+
+ECE-R 43
+
+178
+
+75/443/CEE
+2000/7/CE
+
+97/24/CE
+Capitolo 9
+
+89/173/CEE
+Allegato III
+92/22/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 44
+
+ECE-R 45
+
+Titolo dei regolamenti con complementi
+
 Emend. 00/Compl. 5
+06.07.2000
 08.03.2000
 Emend. 00/Compl. 4/Corr. 1
 09.09.2001
@@ -13667,37 +13718,6 @@ Emend. 00/Compl. 10/Corr. 1
 Emend. 00/Compl. 11
 24.10.2009
 Emend. 00/Compl. 12
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-75/443/CEE
-2000/7/CE
-
-97/24/CE
-Capitolo 9
-
-89/173/CEE
-Allegato III
-92/22/CEE
-
-177
-
-741.41
-
-Circolazione stradale
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-Atto legislativo
-di base CE/CEE
-
-ECE-R 44
-
 Regolamento ECE n. 44 del 1° febbraio 1981 sulle condizioni uniformi per l’omologazione dei sistemi di ritenuta
 per fanciulli a bordo dei veicoli a motore;
 modificato da:
@@ -13730,16 +13750,16 @@ Emend. 03/Compl. 5/Corr. 1
 Emend. 03/Compl. 6
 17.11.2004
 Emend. 03/Compl. 5/Corr. 2
+23.06.2005
 Emend. 03/Compl. 7
 23.06.2005
 Emend. 04
-23.06.2005
-Emend. 04/Compl. 1
 04.07.2006
-Emend. 04/Corr. 1
+Emend. 04/Compl. 1
 21.06.2006
-Emend. 04/Compl. 2
+Emend. 04/Corr. 1
 02.02.2007
+Emend. 04/Compl. 2
 Emend. 04/Compl. 3
 12.06.2007
 Emend. 04/Compl. 4
@@ -13755,16 +13775,16 @@ uniformi per l’omologazione degli impianti tergi-proiettori
 e dei veicoli a motore con impianti tergi-proiettori;
 modificato da:
 in vigore dal:
-10.10.1985
 Corr. 1
-09.02.1988
+10.10.1985
 Emend. 01
-30.12.1990
+09.02.1988
 Emend. 01/Compl. 1
-05.05.1991
+30.12.1990
 Emend. 01/Compl. 2
-20.06.1991
+05.05.1991
 Compl. 1/Corr.
+20.06.1991
 30.06.1995
 Emend. 01/Corr. 1
 03.01.1998
@@ -13775,6 +13795,32 @@ Emend. 01/Compl. 4
 Emend. 01/Compl. 4/Corr. 1
 07.03.2001
 Emend. 01/Compl. 4/Corr. 2
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+77/541/CEE
+Alleg. I, XVII
+e XVIII
+
+179
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 46
+
+ECE-R 48
+
+180
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 12.06.2007
 Emend. 01/Compl. 5
 10.03.2009
@@ -13796,28 +13842,6 @@ Corr. 1
 18.07.1988
 Corr. 2
 11.09.1992
-
-77/541/CEE
-Alleg. I, XVII
-e XVIII
-
-ECE-R 45
-
-ECE-R 46
-
-178
-
-71/127/CEE
-2003/97/CE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 48
-
-Titolo dei regolamenti con complementi
-
 Emend. 01/Compl. 2
 12.03.1996
 Emend. 01/Compl. 3
@@ -13873,30 +13897,49 @@ Emend. 02
 Emend. 02/Compl. 1
 06.07.2000
 Emend. 02/Compl. 2
-Emend. 02/Compl. 3
 20.08.2002
-Emend. 02/Compl. 4
+Emend. 02/Compl. 3
 31.01.2003
-Emend. 02/Compl. 5
+Emend. 02/Compl. 4
 16.07.2003
-Emend. 02/Compl. 2/Corr. 1
+Emend. 02/Compl. 5
 12.03.2003
-Emend. 02/Compl. 6
+Emend. 02/Compl. 2/Corr. 1
 30.10.2003
-26.02.2004
+Emend. 02/Compl. 6
 Emend. 02/Compl. 7
-12.08.2004
+26.02.2004
 Emend. 02/Compl. 8
-10.03.2004
+12.08.2004
 Emend. 00/Compl. 2/Corr. 1
-13.11.2004
+10.03.2004
 Emend. 02/Compl. 9
-23.06.2005
+13.11.2004
 Emend. 02/Compl. 10
-Emend. 02/Compl. 11
+23.06.2005
 09.11.2005
-Emend. 02/Compl. 8/Corr. 1
+Emend. 02/Compl. 11
 09.03.2005
+Emend. 02/Compl. 8/Corr. 1
+
+Atto legislativo
+di base CE/CEE
+
+71/127/CEE
+2003/97/CE
+
+76/756/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 49
+
+ECE-R 50
+
+Titolo dei regolamenti con complementi
+
 Emend. 02/Compl. 12
 18.01.2006
 Emend. 02/Compl. 13
@@ -13923,34 +13966,8 @@ Emend. 03/Compl. 4
 11.07.2008
 Emend. 04
 07.08.2008
-Emend. 04/Corr. 1
 07.08.2008
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-76/756/CEE
-
-179
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 49
-
-ECE-R 50
-
-ECE-R 51
-
-180
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
+Emend. 04/Corr. 1
 15.10.2008
 Emend. 04/Compl. 1
 15.10.2008
@@ -13999,36 +14016,66 @@ anteriori, delle luci di posizione posteriori, delle luci di arresto, degli indi
 ciclomotori, i motocicli e i veicoli analoghi;
 modificato da:
 in vigore dal:
-22.07.1985
 Corr. 1
-05.05.1991
+22.07.1985
 Emend. 00/Compl. 1
-01.07.1992
+05.05.1991
 Corr. 2
-24.09.1992
+01.07.1992
 Emend. 00/Compl. 2
-29.12.2000
+24.09.1992
 Emend. 00/Compl. 3
-Emend. 00/Compl. 4
+29.12.2000
 04.12.2001
-Emend. 00/Compl. 5
+Emend. 00/Compl. 4
 19.08.2002
-Emend. 00/Compl. 6
+Emend. 00/Compl. 5
 16.07.2003
+Emend. 00/Compl. 6
+26.02.2004
 Emend. 00/Compl. 7
-26.02.2004
-Emend. 00/Compl. 5/Corr. 1
 12.11.2003
-26.02.2004
+Emend. 00/Compl. 5/Corr. 1
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+88/77/CEE
+2005/55/CE
+
+97/24/CE
+Capitolo 2
+
+181
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 51
+
+ECE-R 52
+
+ECE-R 53
+
+182
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 Emend. 00/Compl. 7/Corr. 1
-09.03.2005
+26.02.2004
 Rev. 1/Corr. 1
-09.11.2005
+09.03.2005
 Emend. 00/Compl. 8
-04.07.2006
+09.11.2005
 Emend. 00/Compl. 9
-02.02.2007
+04.07.2006
 Emend. 00/Compl. 10
+02.02.2007
 11.07.2008
 Emend. 00/Compl. 11
 15.10.2008
@@ -14042,30 +14089,6 @@ Compl. 1
 21.10.1984
 Emend. 01
 27.04.1988
-
-Atto legislativo
-di base CE/CEE
-
-88/77/CEE
-2005/55/CE
-
-97/24/CE
-Capitolo 2
-
-70/157/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 52
-
-ECE-R 53
-
-ECE-R 54
-
-Titolo dei regolamenti con complementi
-
 Corr. 1
 20.06.1988
 Emend. 01/Compl. 1
@@ -14094,16 +14117,16 @@ Regolamento ECE n. 52 del 1° novembre 1982 sulle condizioni uniformi sulle cara
 numero di posti limitato (mass. 23 compreso il conducente);
 modificato da:
 in vigore dal:
-Emend. 01
 12.09.1995
-Emend. 01/Compl. 1
+Emend. 01
 03.01.1998
-Emend. 01/Compl. 2
+Emend. 01/Compl. 1
 29.12.2000
-Emend. 01/Compl. 3
+Emend. 01/Compl. 2
 21.02.2002
-Emend. 01/Compl. 4
+Emend. 01/Compl. 3
 15.08.2002
+Emend. 01/Compl. 4
 07.12.2002
 Emend. 01/Compl. 5
 13.11.2002
@@ -14114,8 +14137,8 @@ Emend. 01/Compl. 6
 Emend. 01/Compl. 7
 09.11.2005
 Emend. 01/Compl. 8
-10.11.2007
 Emend. 01/Compl. 9
+10.11.2007
 Regolamento ECE n. 53 del 1° febbraio 1983 sulle
 condizioni uniformi per l’omologazione dei veicoli
 della categoria L3 (motocicli) per quanto concerne
@@ -14133,8 +14156,33 @@ Emend. 01
 Emend. 01/Compl. 1
 08.11.2000
 Emend. 01/Compl. 1/Corr. 1
-09.09.2001
 Emend. 01/Compl. 2
+09.09.2001
+
+Atto legislativo
+di base CE/CEE
+
+70/157/CEE
+
+2001/85/CE
+
+93/92/CEE
+2009/67/CE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 54
+
+ECE-R 55
+
+ECE-R 56
+
+ECE-R 57
+
+Titolo dei regolamenti con complementi
+
 05.12.2001
 Emend. 01/Compl. 3
 26.02.2004
@@ -14159,44 +14207,6 @@ Emend. 00/Compl. 1
 13.03.1988
 Corr. 1
 28.04.1988
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-2001/85/CE
-
-93/92/CEE
-2009/67/CE
-
-92/23/CEE
-97/24/CE
-Capitolo 1
-
-181
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 55
-
-ECE-R 56
-
-ECE-R 57
-
-ECE-R 58
-
-182
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
-Atto legislativo
-di base CE/CEE
-
 Emend. 00/Compl. 2
 03.09.1989
 Emend. 00/Compl. 3
@@ -14223,19 +14233,18 @@ Emend. 00/Compl. 10
 Emend. 00/Compl. 11
 29.12.2000
 Emend. 00/Compl. 12
-29.03.2001
 Emend. 00/Compl. 13
-21.02.2002
+29.03.2001
 Emend. 00/Compl. 14
-30.10.2003
+21.02.2002
 Emend. 00/Compl. 15
-23.06.2004
+30.10.2003
 Emend. 00/Compl. 15/Corr. 1
-13.11.2004
+23.06.2004
 Emend. 00/Compl. 16
+13.11.2004
 Rev. 2/Corr. 1
 09.03.2005
-94/20/CE
 Regolamento ECE n. 55 del 1° marzo 1983 sulle condizioni uniformi per l’omologazione dei pezzi meccanici
 d’agganciamento delle combinazioni di veicoli;
 modificato da:
@@ -14246,9 +14255,7 @@ Emend. 01
 16.09.2001
 Emend. 01/Corr. 1
 13.03.2002
-Regolamento ECE n. 56 del 15 giugno 1983 sulle condi97/24/CE
-zioni uniformi per l’omologazione dei proiettori per ciCapitolo 2
-clomotori e veicoli assimilabili;
+Regolamento ECE n. 56 del 15 giugno 1983 sulle condizioni uniformi per l’omologazione dei proiettori per ciclomotori e veicoli assimilabili;
 modificato da:
 in vigore dal:
 Emend. 00/Compl. 1
@@ -14261,39 +14268,38 @@ Emend. 00/Compl. 2
 10.03.1995
 Emend. 01
 12.09.2001
-Regolamento ECE n. 57 del 15 giugno 1983 sulle condi97/24/CE
-zioni uniformi per l’omologazione dei proiettori per moto- Capitolo 2
-cicli e veicoli assimilabili;
+Regolamento ECE n. 57 del 15 giugno 1983 sulle condizioni uniformi per l’omologazione dei proiettori per motocicli e veicoli assimilabili;
 modificato da:
 in vigore dal:
 Emend. 01
 28.02.1989
 Emend. 01/Compl. 1
 27.10.1992
-Emend. 01/Compl. 2
-10.03.1995
-Emend. 01/Compl. 2/Corr. 1
-10.03.1995
-Emend. 01/Compl. 3
-27.04.1998
-Emend. 02
-12.09.2001
-70/221/CEE
-Regolamento ECE n. 58 del 1° luglio 1983 sulle condizioni uniformi per l’omologazione:
-I
-delle installazioni di dispositivi antincastro posteriori;
-II
-dei veicoli, per quanto riguarda il montaggio di un
-dispositivo di protezione antincastro posteriore di tipo
-omologato;
-III
-dei veicoli, per quanto riguarda la protezione antincastro anteriore:
-modificato da:
-in vigore dal:
 
-Esigenze tecniche per i veicoli stradali
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+92/23/CEE
+97/24/CE
+Capitolo 1
+
+94/20/CE
+
+97/24/CE
+Capitolo 2
+
+97/24/CE
+Capitolo 2
+
+183
+
+741.41
 
 Reg. ECE n.
+
+ECE-R 58
 
 ECE-R 59
 
@@ -14305,14 +14311,40 @@ ECE-R 62
 
 ECE-R 64
 
-ECE-R 65
+184
+
+Circolazione stradale
 
 Titolo dei regolamenti con complementi
 
+Atto legislativo
+di base CE/CEE
+
+10.03.1995
+Emend. 01/Compl. 2
+10.03.1995
+Emend. 01/Compl. 2/Corr. 1
+27.04.1998
+Emend. 01/Compl. 3
+Emend. 02
+12.09.2001
+70/221/CEE
+Regolamento ECE n. 58 del 1° luglio 1983 sulle condizioni uniformi per l’omologazione:
+I
+delle installazioni di dispositivi antincastro posteriori;
+dei veicoli, per quanto riguarda il montaggio di un
+II
+dispositivo di protezione antincastro posteriore di tipo
+omologato;
+III
+dei veicoli, per quanto riguarda la protezione antincastro anteriore:
+modificato da:
+in vigore dal:
 Emend. 01
 25.03.1989
 Emend. 02
 11.07.2008
+70/157/CEE
 Regolamento ECE n. 59 del 1° ottobre 1983 sulle condizioni uniformi per l’omologazione di silenziatori per veicoli delle classi M1 e N1;
 modificato da:
 in vigore dal:
@@ -14322,6 +14354,7 @@ Emend. 00/Compl. 1
 Emend. 00/Compl. 2
 10.10.2006
 Emend. 00/Compl. 3
+93/29/CEE
 Regolamento ECE n. 60 del 1° luglio 1984 sulle condizioni uniformi per l’omologazione dei motocicli e dei ciclomotori (a due ruote) per quanto concerne i comandi
 azionati dal conducente, compresa l’identificazione dei
 comandi, luci-spia e indicatori;
@@ -14333,12 +14366,14 @@ Emend. 00/Compl. 1
 Emend. 00/Compl. 2
 10.10.2006
 Emend. 00/Compl. 3
+92/114/CEE
 Regolamento ECE n. 61 del 15 luglio 1984 sulle condizioni uniformi per l’omologazione dei veicoli industriali
 per quanto concerne le sporgenze esterne della parete divisoria posteriore della cabina del conducente;
 modificato da:
 in vigore dal:
 Emend. 00/Compl. 1
 10.10.2006
+93/33/CEE
 Regolamento ECE n. 62 del 1° settembre 1984 sulle condizioni uniformi per l’omologazione dei veicoli a motore
 con volante per quanto concerne la loro protezione contro
 un impiego non autorizzato;
@@ -14350,7 +14385,10 @@ Emend. 00/Compl. 1
 Emend. 00/Compl. 1/Corr. 1
 10.10.2006
 Emend. 00/Compl. 2
-Regolamento ECE n. 64 del 1° ottobre 1985 sulle condizioni uniformi per l’omologazione di veicoli equipaggiati
+92/23/CEE
+Regolamento ECE n. 64 del 1° ottobre 1985 sulle condi97/24/CE
+zioni uniformi per l’omologazione di veicoli equipaggiati
+Capitolo 1
 con ruote o pneumatici di scorta per uso temporaneo;
 modificato da:
 in vigore dal:
@@ -14362,6 +14400,17 @@ Emend. 01
 03.02.2008
 Emend. 01/Corr. 1
 03.02.2008
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+ECE-R 65
+
 Regolamento ECE n. 65 del 15 giugno 1986 sulle condizioni uniformi per l’omologazione dei proiettori speciali
 d’avvertimento per automobili;
 modificato da:
@@ -14384,36 +14433,6 @@ Emend. 00/Compl. 5
 Emend. 00/Compl. 6
 15.10.2008
 Emend. 00/Compl. 6/Corr. 1
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-70/157/CEE
-
-93/29/CEE
-
-92/114/CEE
-
-93/33/CEE
-
-92/23/CEE
-97/24/CE
-Capitolo 1
-
-183
-
-741.41
-
-Circolazione stradale
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-ECE-R 66
-
 Regolamento ECE n. 66 del 1° dicembre 1986 sulle condi- 2001/85/CE
 zioni uniformi per l’omologazione di autobus per quanto
 concerne la resistenza meccanica della loro sovrastruttura;
@@ -14481,6 +14500,37 @@ Emend. 01/Compl. 1
 Emend. 01/Compl. 2
 18.06.2007
 Emend. 01/Compl. 3
+
+ECE-R 66
+
+ECE-R 67
+
+ECE-R 69
+
+Atto legislativo
+di base CE/CEE
+
+185
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 70
+
+ECE-R 71
+ECE-R 72
+
+ECE-R 73
+
+ECE-R 75
+
+186
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 15.10.2008
 Emend. 01/Compl. 4
 24.10.2009
@@ -14498,37 +14548,10 @@ Emend. 01/Compl. 2
 07.02.1999
 Emend. 01/Compl. 3
 12.09.2001
-17.11.2004
 Emend. 01/Corr. 2
-22.06.2005
+17.11.2004
 Emend. 01/Compl. 3/Corr. 1
-
-ECE-R 67
-
-ECE-R 69
-
-ECE-R 70
-
-184
-
-Atto legislativo
-di base CE/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 71
-ECE-R 72
-
-ECE-R 73
-
-ECE-R 75
-
-ECE-R 77
-
-Titolo dei regolamenti con complementi
-
+22.06.2005
 Emend. 01/Compl. 4
 10.10.2006
 Emend. 01/Compl. 5
@@ -14591,6 +14614,33 @@ Emend. 00/Compl. 7
 23.02.1997
 Rev. 1/Corr. 1
 23.06.1997
+
+Atto legislativo
+di base CE/CEE
+
+74/347/CEE
+97/24/CE
+Capitolo 2
+
+89/297/CEE
+
+97/24/CE
+Capitolo 1
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 77
+
+ECE-R 78
+
+ECE-R 79
+
+ECE-R 80
+
+Titolo dei regolamenti con complementi
+
 Emend. 00/Compl. 8
 07.05.1998
 Emend. 00/Compl. 9
@@ -14613,60 +14663,22 @@ in vigore dal:
 Emend. 00/Compl. 1
 24.09.1992
 Emend. 00/Compl. 2
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-74/347/CEE
-97/24/CE
-Capitolo 2
-
-89/297/CEE
-
-97/24/CE
-Capitolo 1
-
-77/540/CEE
-79/532/CEE
-
-185
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 78
-
-ECE-R 79
-
-ECE-R 80
-
-ECE-R 81
-
-186
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 01.07.1992
 Corr. 1
 11.02.1996
 Emend. 00/Compl. 3
 27.09.1997
 Emend. 00/Compl. 4
-Emend. 00/Compl. 5
 29.12.2000
-Emend. 00/Compl. 6
+Emend. 00/Compl. 5
 15.08.2002
-Emend. 00/Compl. 7
+Emend. 00/Compl. 6
 16.07.2003
+Emend. 00/Compl. 7
+27.02.2004
 Emend. 00/Compl. 8
 27.02.2004
 Emend. 00/Compl. 8/Corr. 1
-27.02.2004
 04.07.2006
 Emend. 00/Compl. 9
 02.02.2007
@@ -14720,6 +14732,39 @@ Rev. 1/Corr. 1
 22.06.2005
 Regolamento ECE n. 80 del 23 febbraio 1989 sulle condizioni uniformi per l’omologazione dei sedili degli autobus
 come anche di questi veicoli per quanto concerne la resistenza dei sedili e dei loro ancoraggi;
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+77/540/CEE
+79/532/CEE
+
+93/14/CEE
+
+70/311/CEE
+
+187
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 81
+
+ECE-R 82
+
+ECE-R 83
+
+ECE-R 84
+
+188
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 modificato da:
 in vigore dal:
 02.08.1990
@@ -14740,31 +14785,6 @@ laterale, per quanto concerne il montaggio degli specchi
 retrovisori sul manubrio;
 modificato da:
 in vigore dal:
-
-Atto legislativo
-di base CE/CEE
-
-93/14/CEE
-
-70/311/CEE
-
-97/24/CE
-Capitolo 4
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 82
-
-ECE-R 83
-
-ECE-R 84
-
-ECE-R 85
-
-Titolo dei regolamenti con complementi
-
 03.01.1998
 Emend. 00/Compl. 1
 18.06.2007
@@ -14818,19 +14838,44 @@ Emend. 05/Compl. 4
 Emend. 05/Corr. 3
 Emend. 05/Compl. 5
 04.04.2005
-02.02.2007
 Emend. 05/Compl. 6
-14.11.2007
+02.02.2007
 Rev. 3/Corr. 1
-25.06.2008
+14.11.2007
 Emend. 05/Compl. 6/Corr. 1
-26.02.2009
+25.06.2008
 Emend. 05/Compl. 7
-22.07.2009
+26.02.2009
 Emend. 05/Compl. 8
+22.07.2009
 Regolamento ECE n. 84 del 15 luglio 1990 sulle condizioni
 uniformi per l’omologazione di veicoli a motore, equipaggiati di motori a combustione interna, per quanto concerne
 il consumo di carburante
+
+Atto legislativo
+di base CE/CEE
+
+97/24/CE
+Capitolo 4
+
+97/24/CE
+Capitolo 2
+
+70/220/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+Atto legislativo
+di base CE/CEE
+
+ECE-R 85
+
 Regolamento ECE n. 85 del 15 settembre 1990 sulle condizioni uniformi per l’omologazione di motori a combustione
 interna o di sistemi elettrici, destinati alla propulsione di
 veicoli a motore delle classi M e N, per quanto concerne la
@@ -14846,34 +14891,6 @@ Emend. 00/Compl. 2
 Emend. 00/Compl. 3
 23.06.2005
 Emend. 00/Compl. 4
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-97/24/CE
-Capitolo 2
-
-70/220/CEE
-
-80/1269/CEE
-
-187
-
-741.41
-
-Circolazione stradale
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-Atto legislativo
-di base CE/CEE
-
-ECE-R 86
-
 Regolamento ECE n. 86 del 1° agosto 1990 sulle condizioni unitarie per l’omologazione di trattori agricoli o forestali a ruote per quanto concerne l’installazione dei dispositivi di illuminazione e di segnalazione luminosa;
 modificato da:
 in vigore dal:
@@ -14900,26 +14917,26 @@ Emend. 00/Compl. 2
 Emend. 00/Compl. 3
 12.08.2002
 Emend. 00/Compl. 4
-16.07.2003
 Emend. 00/Compl. 5
-27.02.2004
+16.07.2003
 Emend. 00/Compl. 6
 27.02.2004
 Emend. 00/Compl. 6/Corr. 1
-16.11.2005
+27.02.2004
 Rev. 1/Corr. 1
-04.07.2006
+16.11.2005
 Emend. 00/Compl. 7
-Emend. 00/Compl. 8
+04.07.2006
 10.10.2006
-Emend. 00/Compl. 9
+Emend. 00/Compl. 8
 02.02.2007
-Emend. 00/Compl. 10
+Emend. 00/Compl. 9
 18.06.2007
-Emend. 00/Compl. 11
+Emend. 00/Compl. 10
 03.02.2008
-Emend. 00/Compl. 12
+Emend. 00/Compl. 11
 11.07.2008
+Emend. 00/Compl. 12
 15.10.2008
 Emend. 00/Compl. 13
 24.10.2009
@@ -14927,15 +14944,51 @@ Emend. 00/Compl. 14
 Regolamento ECE n. 88 del 10 aprile 1991 sulle condizioni uniformi per l’omologazione degli pneumatici retroriflettenti per veicoli a due ruote;
 modificato da:
 in vigore dal:
-Emend. 00/Corr. 1
 27.08.1993
-Emend. 00/Compl. 1
+Emend. 00/Corr. 1
 18.06.2007
+Emend. 00/Compl. 1
 Regolamento ECE n. 89 del 1° ottobre 1992 sulle condizioni uniformi per l’omologazione di:
 I
 veicoli, per quanto concerne la limitazione della
 loro velocità massima;
+
+80/1269/CEE
+
+ECE-R 86
+
+ECE-R 87
+
+ECE-R 88
+
+ECE-R 89
+
+78/933/CEE
+
+76/758/CEE
+
+92/24/CEE
+
+189
+
+741.41
+
+Reg. ECE n.
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 II
+
+ECE-R 90
+
+ECE-R 91
+
+ECE-R 92
+
+190
+
 veicoli, per quanto concerne l’installazione di un
 dispositivo di limitazione della velocità (DLV)
 di tipo omologato;
@@ -14955,47 +15008,14 @@ modificato da:
 in vigore dal:
 Emend. 01
 18.09.1994
-
-78/933/CEE
-
-ECE-R 87
-
-ECE-R 88
-
-ECE-R 89
-
-ECE-R 90
-
-188
-
-76/758/CEE
-
-92/24/CEE
-
-71/320/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 91
-
-ECE-R 92
-
-ECE-R 93
-
-ECE-R 94
-
-Titolo dei regolamenti con complementi
-
-14.08.1995
 Emend. 01/Compl. 1
-05.03.1997
+14.08.1995
 Emend. 01/Compl. 2
-11.03.1998
+05.03.1997
 Emend. 01/Compl. 2/Corr. 2
-13.11.1999
+11.03.1998
 Emend. 01/Compl. 3
+13.11.1999
 10.03.1999
 Emend. 01/Compl. 2/Corr. 3
 29.12.2000
@@ -15006,18 +15026,18 @@ Emend. 01/Compl. 2/Corr. 4
 Emend. 01/Compl. 5
 09.11.2005
 Emend. 01/Compl. 6
-Emend. 01/Compl. 7
 18.01.2006
-Emend. 01/Compl. 8
+Emend. 01/Compl. 7
 02.02.2007
-Emend. 01/Compl. 9
+Emend. 01/Compl. 8
 10.11.2007
-Rev. 1/Corr. 1
+Emend. 01/Compl. 9
 12.03.2008
-Emend. 01/Compl. 10
+Rev. 1/Corr. 1
 15.10.2008
-24.10.2009
+Emend. 01/Compl. 10
 Emend. 01/Compl. 11
+24.10.2009
 Regolamento ECE n. 91 del 15 ottobre 1993 sulle condizioni uniformi per l’omologazione dei proiettori di posizione laterali per i veicoli a motore e i loro rimorchi;
 modificato da:
 in vigore dal:
@@ -15031,16 +15051,16 @@ Emend. 00/Compl. 3
 Emend. 00/Compl. 4
 16.07.2003
 Emend. 00/Compl. 5
+27.02.2004
 Emend. 00/Compl. 6
-27.02.2004
-Emend. 00/Compl. 4/Corr. 1
 12.11.2003
-Emend. 00/Compl. 6/Corr. 1
+Emend. 00/Compl. 4/Corr. 1
 27.02.2004
-Emend. 00/Compl. 7
+Emend. 00/Compl. 6/Corr. 1
 23.06.2005
-Emend. 00/Compl. 8
+Emend. 00/Compl. 7
 04.07.2006
+Emend. 00/Compl. 8
 02.02.2007
 Emend. 00/Compl. 9
 11.07.2008
@@ -15061,6 +15081,27 @@ Emend. 00/Compl. 2
 Emend. 00/Compl. 2/Corr. 1
 10.10.2006
 Emend. 00/Compl. 3
+
+Atto legislativo
+di base CE/CEE
+
+71/320/CEE
+
+76/758/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+Atto legislativo
+di base CE/CEE
+
+ECE-R 93
+
 Regolamento ECE n. 93 del 27 febbraio 1994 sulle disposizioni uniformi relative all’omologazione:
 I
 dei dispositivi di protezione antincastro anteriore;
@@ -15076,38 +15117,6 @@ Regolamento ECE n. 94 del 1° ottobre 1995 sulle condizioni uniformi per l’omo
 occupanti in caso di collisione frontale;
 modificato da:
 in vigore dal:
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-76/758/CEE
-
-2000/40/CE
-
-96/79/CE
-
-189
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 95
-
-ECE-R 96
-
-ECE-R 97
-
-ECE-R 98
-
-190
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 Emend. 00/Compl. 1
 12.08.1996
 Emend. 01
@@ -15172,35 +15181,20 @@ Regolamento ECE n. 97 del 1° gennaio 1996 sulle disposizioni uniformi per l’o
 per veicoli (SAV) e dei veicoli a motore per quanto concerne i loro sistemi d’allarme (SA);
 modificato da:
 in vigore dal:
+Emend. 00/Compl. 1
 02.10.1997
-Emend. 00/Compl. 1
-05.11.1997
-Emend. 00/Corr. 1
-13.01.2000
-Emend. 01
-12.09.2001
-Emend. 01/Compl. 1
-05.12.2001
-Emend. 01/Compl. 2
-Emend. 01/Compl. 3
-12.08.2002
-Emend. 00/Compl. 1/Corr. 1
-13.03.2002
-Emend. 01/Compl. 2/Corr. 1
-13.03.2002
-Emend. 01/Compl. 4
-10.10.2006
-Emend. 01/Compl. 5
-18.06.2007
-Regolamento ECE n. 98 del 15 aprile 1996 sulle condizioni uniformi per l’omologazione dei proiettori dei veicoli
-a motore muniti di sorgenti luminose a scarica;
-modificato da:
-in vigore dal:
-Emend. 00/Compl. 1
-03.01.1998
 
-Atto legislativo
-di base CE/CEE
+2000/40/CE
+
+ECE-R 94
+
+ECE-R 95
+
+ECE-R 96
+
+ECE-R 97
+
+96/79/CE
 
 96/27/CE
 
@@ -15209,11 +15203,13 @@ di base CE/CEE
 
 74/61/CEE
 
-76/761/CEE
+191
 
-Esigenze tecniche per i veicoli stradali
+741.41
 
 Reg. ECE n.
+
+ECE-R 98
 
 ECE-R 99
 
@@ -15221,10 +15217,36 @@ ECE-R 100
 
 ECE-R 101
 
-ECE-R 102
+192
+
+Circolazione stradale
 
 Titolo dei regolamenti con complementi
 
+05.11.1997
+Emend. 00/Corr. 1
+13.01.2000
+Emend. 01
+12.09.2001
+Emend. 01/Compl. 1
+05.12.2001
+Emend. 01/Compl. 2
+12.08.2002
+Emend. 01/Compl. 3
+13.03.2002
+Emend. 00/Compl. 1/Corr. 1
+13.03.2002
+Emend. 01/Compl. 2/Corr. 1
+10.10.2006
+Emend. 01/Compl. 4
+18.06.2007
+Emend. 01/Compl. 5
+Regolamento ECE n. 98 del 15 aprile 1996 sulle condizioni uniformi per l’omologazione dei proiettori dei veicoli
+a motore muniti di sorgenti luminose a scarica;
+modificato da:
+in vigore dal:
+03.01.1998
+Emend. 00/Compl. 1
 07.11.2001
 Emend. 00/Corr. 1
 10.12.2002
@@ -15233,42 +15255,42 @@ Emend. 00/Compl. 2
 Emend. 00/Compl. 3
 12.08.2004
 Emend. 00/Compl. 4
-13.11.2004
 Emend. 00/Compl. 5
-04.07.2006
+13.11.2004
 Emend. 00/Compl. 6
-10.10.2006
+04.07.2006
 Emend. 00/Compl. 7
-18.06.2007
+10.10.2006
 Emend. 00/Compl. 8
-11.07.2008
+18.06.2007
 Emend. 00/Compl. 9
-Emend. 00/Compl. 9/Corr. 1
 11.07.2008
-Emend. 00/Compl. 5/Corr. 1
+11.07.2008
+Emend. 00/Compl. 9/Corr. 1
 12.03.2008
-Emend. 00/Compl. 10
+Emend. 00/Compl. 5/Corr. 1
 15.10.2008
-Emend. 00/Compl. 11
+Emend. 00/Compl. 10
 22.07.2009
-Emend. 00/Compl. 9/Corr. 2
+Emend. 00/Compl. 11
 10.03.2009
+Emend. 00/Compl. 9/Corr. 2
 24.10.2009
 Emend. 00/Compl. 12
 Regolamento ECE n. 99 del 15 aprile 1996 sulle condizioni uniformi per l’omologazione di sorgenti luminose a
 scarica per proiettori omologati di veicoli a motore;
 modificato da:
 in vigore dal:
-07.05.1998
 Emend. 00/Compl. 1
-27.02.2004
+07.05.1998
 Emend. 00/Compl. 2
-10.03.2004
+27.02.2004
 Emend. 00/Compl. 1/Corr. 1
-16.11.2005
+10.03.2004
 Emend. 00/Compl. 2/Corr. 1
-04.07.2006
+16.11.2005
 Emend. 00/Compl. 3
+04.07.2006
 Emend. 00/Compl. 4
 15.10.2008
 Rev. 1/Corr. 1
@@ -15289,18 +15311,49 @@ consumo di carburante e dei veicoli delle categorie M1 e
 N1 equipaggiati di un dispositivo di trazione elettrica per
 quanto concerne la misura del consumo di energia elettrica
 e dell’autonomia;
+
+Atto legislativo
+di base CE/CEE
+
+76/761/CEE
+
+76/761/CEE
+
+80/1268/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 102
+
+ECE-R 103
+
+ECE-R 104
+
+ECE-R 105
+
+ECE-R 106
+
+Titolo dei regolamenti con complementi
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
 modificato da:
 in vigore dal:
-Emend. 00/Compl. 1
 10.08.1997
-Emend. 00/Compl. 2
+Emend. 00/Compl. 1
 14.05.1998
-Emend. 00/Compl. 3
+Emend. 00/Compl. 2
 05.02.2000
-Emend. 00/Compl. 4
+Emend. 00/Compl. 3
 12.09.2001
-Emend. 00/Compl. 5
+Emend. 00/Compl. 4
 31.01.2003
+Emend. 00/Compl. 5
 04.04.2005
 Emend. 00/Compl. 6
 18.06.2007
@@ -15311,43 +15364,7 @@ Regolamento ECE n. 102 del 13 dicembre 1996 sulle
 disposizioni uniformi per l’omologazione:
 I
 di un dispositivo di traino chiuso (CCD);
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-76/761/CEE
-
-80/1268/CEE
-
-191
-
-741.41
-
-Reg. ECE n.
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 II
-
-ECE-R 103
-
-ECE-R 104
-
-ECE-R 105
-
-ECE-R 106
-
-ECE-R 107
-
-192
-
-Atto legislativo
-di base CE/CEE
-
 di veicoli per quanto riguarda l’installazione di un tipo
 omologato di CCD.
 Regolamento ECE n. 103 del 23 febbraio 1997 sulle condizioni uniformi per l’omologazione di catalizzatori di
@@ -15410,6 +15427,27 @@ Emend. 00/Corr. 1
 Emend. 00/Compl. 2/Corr. 1
 13.11.2004
 Emend. 00/Compl. 3
+
+193
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 107
+
+ECE-R 108
+
+ECE-R 109
+
+ECE-R 110
+
+194
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
 Emend. 00/Compl. 4
 02.02.2007
 Emend. 00/Compl. 5
@@ -15420,7 +15458,6 @@ Emend. 00/Compl. 6
 26.02.2009
 Emend. 00/Compl. 7
 24.10.2009
-2001/85/CE
 Regolamento ECE n. 107 del 18 giugno 1998 sulle condizioni unitarie per l’omologazione dei veicoli delle
 categorie M2 e M3 per quanto concerne le loro caratteristiche generali di costruzione;
 modificato da:
@@ -15429,24 +15466,6 @@ in vigore dal:
 Emend. 00/Corr. 1
 21.02.2002
 Emend. 00/Compl. 1
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-ECE-R 108
-
-ECE-R 109
-
-ECE-R 110
-
-Titolo dei regolamenti con complementi
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
 11.08.2002
 Emend. 00/Compl. 2
 10.12.2002
@@ -15511,23 +15530,45 @@ I
 parti di costruzione speciali per veicoli a motore
 nel cui sistema di propulsione viene impiegato gas
 naturale compresso (GNC);
+
+Atto legislativo
+di base CE/CEE
+
+2001/85/CE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+Atto legislativo
+di base CE/CEE
+
 II
+
+ECE-R 111
+
+ECE-R 112
+
+ECE-R 113
+
 veicoli comprendenti l’installazione di parti di
 costruzione speciali di un tipo omologato per
 l’impiego di gas naturale compresso (GNC) nel
 suo sistema di propulsione:
 modificato da:
 in vigore dal:
-Emend. 00/Corr. 1
 08.11.2000
-Emend. 00/Corr. 2
+Emend. 00/Corr. 1
 27.06.2001
-Emend. 00/Compl. 1
+Emend. 00/Corr. 2
 31.01.2003
-Emend. 00/Compl. 2
+Emend. 00/Compl. 1
 27.02.2004
-Emend. 00/Compl. 3
+Emend. 00/Compl. 2
 12.08.2004
+Emend. 00/Compl. 3
 04.07.2006
 Emend. 00/Compl. 4
 02.02.2007
@@ -15538,19 +15579,6 @@ Emend. 00/Compl. 6
 Emend. 00/Compl. 7
 22.07.2009
 Emend. 00/Compl. 8
-
-193
-
-741.41
-
-Circolazione stradale
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-ECE-R 111
-
 Regolamento ECE n. 111 del 28 dicembre 2000 sulle
 condizioni unitarie per l’omologazione dei veicoli-cisterna
 delle classi N e O per quanto concerne la sicurezza al
@@ -15617,6 +15645,46 @@ Emend. 00/Compl. 2/Corr. 2
 Emend. 00/Compl. 4
 02.02.2007
 Emend. 00/Compl. 5
+
+741.41
+
+76/761/CEE
+79/532/CEE
+97/24/CE
+Capitolo 2
+
+93/92/CEE
+97/24/CE
+Capitolo 2
+2009/67/CE
+
+195
+
+741.41
+
+Reg. ECE n.
+
+ECE-R 114
+
+ECE-R 115
+
+ECE-R 116
+
+ECE-R 117
+
+ECE-R 118
+
+ECE-R 119
+
+196
+
+Circolazione stradale
+
+Titolo dei regolamenti con complementi
+
+Atto legislativo
+di base CE/CEE
+
 11.07.2008
 Emend. 00/Compl. 6
 15.10.2008
@@ -15635,37 +15703,6 @@ III
 di un sistema airbag di ricambio che non è alloggiato
 nel volante di ricambio.
 
-ECE-R 112
-
-ECE-R 113
-
-ECE-R 114
-
-194
-
-Atto legislativo
-di base CE/CEE
-
-76/761/CEE
-79/532/CEE
-97/24/CE
-Capitolo 2
-
-93/92/CEE
-97/24/CE
-Capitolo 2
-2009/67/CE
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-ECE-R 115
-
 Regolamento ECE n. 115 del 30 ottobre 2003 sulle condizioni unitarie per l’omologazione:
 I
 di sistemi speciali di adattamento per gas di petrolio
@@ -15677,16 +15714,16 @@ compresso (GNC) da impiegare nel sistema di
 propulsione dei veicoli a motore:
 modificato da:
 in vigore dal:
-Emend. 00/Compl. 1
 09.11.2005
-Emend. 00/Compl. 2
+Emend. 00/Compl. 1
 18.01.2006
-Emend. 00/Compl. 1/Corr. 1
+Emend. 00/Compl. 2
 16.11.2005
-Emend. 00/Corr. 1
+Emend. 00/Compl. 1/Corr. 1
 21.06.2006
-Emend. 00/Compl. 3
+Emend. 00/Corr. 1
 11.07.2008
+Emend. 00/Compl. 3
 Regolamento ECE n. 116 del 6 aprile 2005 sulle condizio- 74/61/CEE
 ni tecniche unitarie concernenti la protezione dei veicoli a
 motore contro un impiego non autorizzato;
@@ -15724,8 +15761,26 @@ Regolamento ECE n. 119 del 6 aprile 2005 sulle condizioni unitarie per l’omolo
 a motore;
 modificato da:
 in vigore dal:
-02.02.2007
 Emend. 00/Compl. 1
+02.02.2007
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 120
+
+ECE-R 121
+
+ECE-R 122
+
+ECE-R 123
+
+ECE-R 124
+ECE-R 125
+
+Titolo dei regolamenti con complementi
+
 11.07.2008
 Emend. 00/Compl. 2
 15.10.2008
@@ -15740,35 +15795,6 @@ modificato da:
 in vigore dal:
 Emend. 00/Corr. 1
 26.06.2007
-
-ECE-R 116
-
-ECE-R 117
-
-ECE-R 118
-
-ECE-R 119
-
-ECE-R 120
-
-Atto legislativo
-di base CE/CEE
-
-195
-
-741.41
-
-Circolazione stradale
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-Atto legislativo
-di base CE/CEE
-
-ECE-R 121
-
 Regolamento ECE n. 121 del 18 gennaio 2006 sulle
 prescrizioni unitarie relative all’omologazione dei veicoli e
 concernenti la sistemazione e l’identificazione dei comandi manuali, spie e indicatori;
@@ -15804,16 +15830,16 @@ Regolamento ECE n. 123 del 2 febbraio 2007 sulle condizioni uniformi per l’omo
 direzionali anteriori (AFS) per autoveicoli;
 modificato da:
 in vigore dal:
-Emend. 00/Corr.
 02.02.2007
-Emend. 00/Compl. 1
+Emend. 00/Corr.
 11.07.2008
-Emend. 00/Corr. 1
+Emend. 00/Compl. 1
 12.03.2008
-Emend. 00/Compl. 2
+Emend. 00/Corr. 1
 15.10.2008
-Emend. 00/Compl. 3
+Emend. 00/Compl. 2
 26.02.2009
+Emend. 00/Compl. 3
 Emend. 00/Corr. 2
 10.03.2009
 Regolamento ECE n. 124 del 2 febbraio 2007 sulle condizioni uniformi per l’omologazione di ruote per autovetture
@@ -15824,25 +15850,37 @@ motore per quanto concerne il campo visivo anteriore del
 conducente;
 modificato da:
 in vigore dal:
-Emend. 00/ Compl. 1
 03.02.2008
+Emend. 00/ Compl. 1
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
+78/316/CEE
+
+2001/56/CE
+
+197
+
+741.41
+
+Circolazione stradale
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+ECE-R 126
+
 Regolamento ECE n. 126 del 9 novembre 2007 sulle
 condizioni uniformi per l’omologazione di sistemi di
 separazione installabili per la protezione dei passeggeri da
 spostamenti di bagagli
 
-78/316/CEE
-
-ECE-R 122
-
-ECE-R 123
-
-ECE-R 124
-ECE-R 125
-
-ECE-R 126
-
-2001/56/CE
+Atto legislativo
+di base CE/CEE
 
 16 Norme dell’OCSE
 Norma
@@ -15860,20 +15898,6 @@ Punti di ancoraggio delle cinture di sicurezza
 
 2009/57/CE
 76/115/CEE
-
-196
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
-Norma
-OCSE n.
-
-Titolo
-
-Atto legislativo
-di base CE/CEE
 
 IV
 
@@ -15936,6 +15960,27 @@ ECE-R 22
 Regolamento ECE n. 22 del 1° giugno 1972, sulle condizioni uniformi per l’omologazione dei caschi di protezione
 e delle loro visiere per conducenti e passeggeri di motocicli
 e ciclomotori;
+
+198
+
+Atto legislativo
+di base CE/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 50
+
+ECE-R 56
+
+Titolo dei regolamenti con complementi
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
 modificato da:
 in vigore dal:
 Emend. 01
@@ -15966,30 +16011,6 @@ Emend. 04/Corr. 2
 Emend. 04/Compl. 2
 Emend. 05
 30.06.2000
-
-Atto legislativo
-di base CE/CEE
-
-197
-
-741.41
-
-Reg. ECE n.
-
-ECE-R 50
-
-ECE-R 56
-
-ECE-R 60
-
-ECE-R 62
-
-198
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
 Emend. 05/Corr. 1
 08.03.2000
 08.11.2000
@@ -16050,6 +16071,22 @@ Emend. 00/Compl. 2
 10.03.1995
 Emend. 01
 12.09.2001
+
+199
+
+741.41
+
+Circolazione stradale
+
+Reg. ECE n.
+
+Titolo dei regolamenti con complementi
+
+Atto legislativo
+di base CE/CEE
+
+ECE-R 60
+
 Regolamento ECE n. 60 del 1° luglio 1984 sulle condizioni
 unitarie per l’omologazione dei motocicli e dei ciclomotori
 (a due ruote) per quanto concerne i comandi azionati dal
@@ -16073,30 +16110,14 @@ Emend. 00/Compl. 1
 Emend. 00/Compl. 1/Corr. 1
 10.10.2006
 Emend. 00/Compl. 2
-
-Atto legislativo
-di base CE/CEE
-
-93/29/CEE
-
-93/33/CEE
-
-Esigenze tecniche per i veicoli stradali
-
-Reg. ECE n.
-
-Titolo dei regolamenti con complementi
-
-ECE-R 74
-
 Regolamento ECE n. 74 del 15 giugno 1988 sulle condizioni unitarie per l’omologazione dei ciclomotori per
 quanto concerne l’installazione dei dispositivi d’illuminazione e di segnalazione luminosa;
 modificato da:
 in vigore dal:
-Emend. 00/Compl. 1
 17.11.1992
-Emend. 00/Compl. 2
+Emend. 00/Compl. 1
 09.06.1995
+Emend. 00/Compl. 2
 08.03.1999
 Emend. 01, soltanto se sono
 rispettate le prescrizioni dell’OETV
@@ -16134,6 +16155,36 @@ unitarie per l’omologazione degli pneumatici retroriflettenti
 per veicoli a due ruote;
 modificato da:
 in vigore dal:
+
+93/29/CEE
+
+ECE-R 62
+
+ECE-R 74
+
+ECE-R 76
+
+ECE-R 82
+
+ECE-R 88
+
+200
+
+93/33/CEE
+
+Esigenze tecniche per i veicoli stradali
+
+Reg. ECE n.
+
+ECE-R 113
+
+Titolo dei regolamenti con complementi
+
+741.41
+
+Atto legislativo
+di base CE/CEE
+
 27.08.1993
 Emend. 00/Corr. 1
 18.06.2007
@@ -16145,16 +16196,16 @@ entrambi i tipi di fari su veicoli a motore equipaggiati con
 lampade a incandescenza;
 modificato da:
 in vigore dal:
-Emend. 00/Compl. 1
 11.08.2002
-Emend. 00/Corr. 1
+Emend. 00/Compl. 1
 13.11.2002
-Emend. 00/Compl. 2
+Emend. 00/Corr. 1
 27.02.2004
-Emend. 00/Compl. 2/Corr. 1
+Emend. 00/Compl. 2
 10.03.2004
-Emend. 00/Compl. 3
+Emend. 00/Compl. 2/Corr. 1
 23.06.2005
+Emend. 00/Compl. 3
 16.11.2005
 Emend. 00/Compl. 2/Corr. 2
 10.10.2006
@@ -16163,37 +16214,9 @@ Emend. 00/Compl. 4
 Emend. 00/Compl. 5
 11.07.2008
 Emend. 00/Compl. 6
-
-ECE-R 76
-
-ECE-R 82
-
-ECE-R 88
-
-ECE-R 113
-
-741.41
-
-Atto legislativo
-di base CE/CEE
-
-199
-
-741.41
-
-Reg. ECE n.
-
-Circolazione stradale
-
-Titolo dei regolamenti con complementi
-
+15.10.2008
 Emend. 00/Compl. 7
 Emend. 00/Compl. 8
-
-Atto legislativo
-di base CE/CEE
-
-15.10.2008
 22.07.2009
 
 22 Autoveicoli di lavoro e motori di lavoro
@@ -16209,13 +16232,12 @@ Reg. ECE n.
 97/68/CE
 
 Direttiva 97/68/CE del Parlamento Europeo e del
-Consiglio, del 16 dicembre 1997, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai
-provvedimenti da adottare contro l’emissione di inquinanti
-gassosi e particolato inquinante prodotti dai motori a
-combustione interna destinati all’installazione su macchine
-mobili non stradali;
+Consiglio del 16 dicembre 1997 concernente il ravvicinamento delle legislazioni degli Stati membri relative ai
+provvedimenti da adottare contro l’emissione di inquinanti gassosi e particolato inquinante prodotti dai motori
+a combustione interna destinati all’installazione su
+macchine mobili non stradali;
 GU L 59 del 27.2.1998, pag. 1, modificata
-dalle direttive e dal regolamento:
+dalle direttive e regalomento:
 2001/63/CE
 (GU L 227 del 23.8.2001, pag. 41)
 2002/88/CE
@@ -16232,8 +16254,16 @@ corretta da
 (GU L 80 del 21.3.2007, pag. 15)
 596/2009/CE
 (GU L 188 del 18.7.2009, pag. 14)
+(GU L 86 del 1.4.2010, pag. 29)
+2010/26/UE
 
 ECE-R 96
+
+201
+
+741.41
+
+Circolazione stradale
 
 222 Regolamenti ECE
 Reg. ECE n.
@@ -16253,7 +16283,7 @@ in vigore dal:
 Emend. 00/Corr. 1
 26.06.2007
 
-200
+202
 
 Atto legislativo
 di base CE/CEE
@@ -16269,7 +16299,7 @@ Allegato 3586
 Abrogato dal n. II cpv. 2 dell’O del 10 giu. 2005, con effetto dal 1° ott. 2005
 (RU 2005 4111).
 
-201
+203
 
 741.41
 
@@ -16324,7 +16354,7 @@ Cifre
 
 587
 
-202
+204
 
 Aggiornato dal n. II delle O del 2 set. 1998 (RU 1998 2352), del 6 set. 2000
 (RU 2000 2433), dal n. I dell’O del 20 set. 2002 (RU 2002 3176), dal n. II dell’O
@@ -16373,7 +16403,7 @@ Larghezza del tratto
 4 cm
 1 cm
 
-203
+205
 
 741.41
 
@@ -16412,7 +16442,7 @@ Larghezza del tratto
 (art. 90 cpv. 1)
 La paletta reca una freccia bianca su fondo rosso, i due colori devono essere di materia retroriflettente.
 
-204
+206
 
 741.41
 
@@ -16437,7 +16467,7 @@ Disposizione I
 
 Disposizione II
 
-205
+207
 
 741.41
 
@@ -16453,7 +16483,7 @@ Disposizione I
 
 Disposizione II
 
-206
+208
 
 Esigenze tecniche per i veicoli stradali
 
@@ -16463,7 +16493,7 @@ Disposizione III
 
 Disposizione IV
 
-207
+209
 
 741.41
 
@@ -16490,7 +16520,7 @@ Se, per ragioni tecniche o di uso, i cartelli di demarcazione posteriore non pos
 essere applicati all’altezza prescritta su veicoli speciali, segnatamente su veicoli di
 lavoro, i dispositivi devono essere collocati il più vicino possibile ai punti prescritti.
 
-208
+210
 
 741.41
 
@@ -16521,7 +16551,7 @@ Larghezza del tratto:
 
 RS 741.631
 
-209
+211
 
 741.41
 
@@ -16588,7 +16618,7 @@ dal n. II cpv. 1 dell’O del 10 giu. 2005 (RU 2005 4111), dai n. II delle O del
 (RU 2007 2109), del 16 gen. 2008 (RU 2008 355) e dal n. II cpv. 1 del dell'O del 14 ott.
 2009, in vigore dal 1° apr. 2010 (RU 2009 5705).
 
-210
+212
 
 741.41
 
@@ -16670,7 +16700,7 @@ o
 
 regolamento
 
-211
+213
 
 741.41
 
@@ -16754,7 +16784,7 @@ siano conformi ai requisiti della direttiva 97/68/CE. In questo caso essi
 devono essere muniti di un filtro antiparticolato testato da VERT o di un
 sistema equivalente in termini di emissioni.
 
-212
+214
 
 Esigenze tecniche per i veicoli stradali
 
@@ -16828,7 +16858,7 @@ essere convogliati al motore fino alla loro combustione completa.
 In mancanza di altre disposizioni si procede al controllo a vista. Sono esaminati il montaggio e lo stato delle parti e degli impianti, come condotte,
 chiusure a vite, coperchi, ecc., che servono alla combustione dei gas e dei
 vapori riconvogliati dal carter.
-213
+215
 
 741.41
 
@@ -16890,26 +16920,28 @@ condizioni applicabili al veicolo di base.
 
 I trattori agricoli devono adempiere le esigenze dell’allegato VI della direttiva 2009/63/CE.
 
+590
+
+216
+
+Aggiornato dal n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2002
+(RU 2002 3218), dal n. II cpv. 1 dell’O del 10 giu. 2005 (RU 2005 4111), dal n. I
+dell’O del 22 ott. 2008 (RU 2008 5567), dal n. II cpv. 1 dell’O del 14 ott. 2008
+(RU 2009 5705) e dal n. I 1 dell'O dell'8 set. 2010concernente la modifica di determinate
+disposizioni riguardanti gli strumenti di misurazione delle immissioni sonore , in vigore
+dal 1° gen. 2011 (RU 2010 4489).
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 111.3
 
 I motoveicoli, i quadricicli leggeri a motore, i quadricicli a motore e i tricicli a motore devono adempiere le esigenze del capitolo 9 della direttiva
 n. 97/24 del Parlamento europeo e del Consiglio, del 17 giugno 1997, relativa a taluni elementi o caratteristiche dei veicoli a motore a due o tre
 ruote. I valori limite di cui al numero 37 s’applicano ai veicoli con dispositivo a propulsione elettrica.
 
-590
-
-214
-
-Aggiornato dal n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2002
-(RU 2002 3218), dal n. II cpv. 1 dell’O del 10 giu. 2005 (RU 2005 4111), dal n. I
-dell’O del 22 ott. 2008 (RU 2008 5567) e dal n. II cpv. 1 dell’O del 14 ott. 2008, in vigore
-dal 1° apr. 2010 (RU 2009 5705).
-
-Esigenze tecniche per i veicoli stradali
-
 111.4
-
-741.41
 
 Tutti gli altri veicoli devono adempiere le esigenze dei numeri 3, 42 e 44.
 Sono eccettuati:
@@ -16963,57 +16995,53 @@ Esami singoli
 Nel caso di esami singoli (art. 105 cpv. 1 OAC) è eseguita una misurazione a veicolo fermo conformemente al numero 4. I valori iscritti nel
 certificato di approvazione del tipo o nella scheda tecnica oppure nella
 licenza di circolazione possono essere superiori di 5 dB(A) al massimo per
-la misurazione in prossimità dello scappamento e di 2 dB(A) al massimo
-per la «misurazione a 7 metri». Tuttavia, se vi sono dubbi sulla conformità
-del veicolo misurato, può essere ordinata una misurazione con il veicolo in
-marcia.
 
 591
 
 RS 814.412.2
 
-215
+217
 
 741.41
 
-13
-
 Circolazione stradale
+
+la misurazione in prossimità dello scappamento e di 2 dB(A) al massimo
+per la «misurazione a 7 metri». Tuttavia, se vi sono dubbi sulla conformità
+del veicolo misurato, può essere ordinata una misurazione con il veicolo in
+marcia.
+13
 
 Esame di conformità
 La verifica dei veicoli per quanto concerne la loro conformità con le prescrizioni del presente allegato avviene secondo l’OATV.
 
 2
+
+Strumenti di misurazione
+
 21
 
-Apparecchi e unità di misurazione
-Misurazioni acustiche
-Possono essere utilizzati soltanto fonometri o sistemi di misurazione
-equivalenti, conformi alle raccomandazioni n. 61672–1 e n. 61672–2 della
-IEC. La misurazione è eseguita secondo la curva A (LA) e al tempo di
-risposta «rapida»; il risultato è espresso in unità decibel A, abbreviato dB(A).
+Apparecchi di misurazioni acustiche
+Gli strumenti di misurazione del rumore sottostanno alle disposizioni
+dell’ordinanza del 15 febbraio 2006592 sugli strumenti di misurazione e
+alle prescrizioni esecutive corrispondenti del Dipartimento federale di
+giustizia e polizia.
 
 22
 
-Gli apparecchi devono essere utilizzati secondo le istruzioni del costruttore
-(soprattutto per quanto concerne la gamma di temperatura e la sensibilità
-all’umidità atmosferica). Devono essere tarati prima e dopo ogni serie di
-misurazioni.
+Contagiri
 
-23
+221
 
-Misurazioni del regime di rotazione
 Per la determinazione del regime di rotazione è utilizzato un contagiri
-della classe 2,5 secondo la pubblicazione della IEC n. 60051–1, edizione
+della classe 2,5 secondo la pubblicazione della IEC n. 60051-1, edizione
 1997. Non possono essere utilizzati i contagiri montati all’interno del
 veicolo.
 
-24
+222
 
-Apparecchi di misurazione
-I fonometri e gli istrumenti di taratura devono essere verificati prima della
-messa in servizio e successivamente ogni due anni da un ufficio accreditato o incaricato di svolgere determinati compiti giusta l’articolo 16 capoverso 2 della legge federale del 9 giugno 1977592 sulla metrologia. I contagiri devono essere verificati ogni due anni in quanto al corretto
-funzionamento dal METAS.
+Il buon funzionamento dei contagiri dev’essere verificato ogni due anni
+dal METAS.
 
 3
 
@@ -17030,17 +17058,7 @@ BB’) di un rivestimento stradale in cemento o asfalto. Non deve essere
 coperto di neve e non deve cagionare un rumore eccessivo degli pneumatici. I due lati della corsia CC’ devono essere bordati di un rivestimento
 stradale largo almeno 10,00 m.
 
-592
-
-216
-
-RS 941.20
-
-Esigenze tecniche per i veicoli stradali
-
 312
-
-741.41
 
 Nel raggio di 20,00 m attorno ai microfoni non devono esservi oggetti che
 riflettono il rumore e gli ostacoli rilevanti devono distare almeno 50,00 m.
@@ -17053,6 +17071,16 @@ Rumori perturbatori e influsso del vento
 
 Le misurazioni devono essere eseguite il più possibile con tempo calmo.
 Il microfono deve essere protetto dal vento con dispositivo speciale.
+
+592
+
+218
+
+RS 941.210
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
 
 322
 
@@ -17089,7 +17117,7 @@ Nei veicoli con più di due ruote motrici, è utilizzata soltanto la trasmission
 Gli pneumatici devono essere di un tipo normalmente montato dal costruttore sul veicolo; essi devono essere gonfiati alla pressione o alle pressioni
 previste per il veicolo a vuoto.
 
-217
+219
 
 741.41
 
@@ -17098,7 +17126,7 @@ Circolazione stradale
 Figura 1
 Posizione del microfono per la misurazione del rumore con il veicolo in marcia
 
-218
+220
 
 Esigenze tecniche per i veicoli stradali
 
@@ -17168,7 +17196,7 @@ apertura della valvola è del 90 per cento,
 spostamento della cremagliera della pompa a iniezione è limitato a
 90 per cento della sua corsa.
 
-219
+221
 
 741.41
 
@@ -17226,7 +17254,7 @@ Cambio di velocità automatico munito di selettore manuale
 L’esame è effettuato con il selettore nella posizione raccomandata dal
 costruttore per la condotta «normale».
 
-220
+222
 
 741.41
 
@@ -17310,7 +17338,7 @@ Autoveicoli leggeri, eccettuati i veicoli di cui ai numeri
 8–10, con una velocità massima, per la loro costruzione,
 di oltre 25 km/h, cfr. n. 111.1
 
-221
+223
 
 741.41
 
@@ -17402,7 +17430,7 @@ riflettono il rumore. Le installazioni di misurazione che non corrispondono
 a queste esigenze a causa dell’aspetto geometrico, possono essere utilizzate soltanto se il METAS ha rilevato, nel corso di una perizia, che esse
 soddisfano condizioni analoghe.
 
-222
+224
 
 Esigenze tecniche per i veicoli stradali
 
@@ -17478,7 +17506,7 @@ Posizione di misurazione per veicoli giusta i numeri 111.4 e 112
 Il microfono è collocato a 1,2 m sopra il suolo e a una distanza di 7,0 m,
 perpendicolarmente alla sagoma laterale del veicolo, nella mezzeria.
 
-223
+225
 
 741.41
 
@@ -17510,7 +17538,7 @@ Valori limite
 Per la «misurazione 7 metri» a veicolo fermo non possono essere superati i
 seguenti valori limite:
 
-224
+226
 
 741.41
 
@@ -17568,7 +17596,7 @@ motore si fondano sul numero 2.3 dell’allegato IV del capitolo 9
 della direttiva n. 97/24 del Parlamento europeo e del Consiglio, del
 17 giugno 1997, relativa a taluni elementi o caratteristiche dei veicoli a motore a due o tre ruote.
 
-225
+227
 
 741.41
 
@@ -17577,14 +17605,14 @@ Circolazione stradale
 Figura 3
 Disposizione per la misurazione
 
-226
+228
 
 Esigenze tecniche per i veicoli stradali
 
 741.41
 Figura 4
 
-227
+229
 
 741.41
 
@@ -17602,7 +17630,7 @@ Posizione per la misurazione dell’aria compressa
 Il microfono è collocato a 1,20 m sopra il suolo e a una distanza di 7,00 m,
 perpendicolarmente alla sagoma laterale del veicolo, nella mezzeria.
 
-228
+230
 
 741.41
 
@@ -17638,7 +17666,7 @@ Rumori dell’aria compressa
 
 72
 
-229
+231
 
 741.41
 
@@ -17686,7 +17714,7 @@ dell’80 per cento rispetto ai valori prescritti per la frenata a freddo.
 
 593
 
-230
+232
 
 Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 6 set. 2000
 (RU 2000 2433), del 21 ago. 2002 (RU 2002 3218), i n. II cpv. 1 delle O del
@@ -17752,7 +17780,7 @@ I veicoli equipaggiati con freni ad inerzia devono essere oggetto di un
 controllo dinamico e di un controllo del dispositivo ad inerzia. I valori di
 decelerazione si fondano sul numero 22.
 
-231
+233
 
 741.41
 
@@ -17818,7 +17846,7 @@ M1
 M2, M3
 N1, N2, N3
 
-232
+234
 
 2,9
 2,5
@@ -17906,7 +17934,7 @@ Rimorchi ad asse centrale
 Per i rimorchi con freni ad aria compressa la pressione nella condotta dei
 freni durante il controllo non deve superare 6,5 bar e in quella d’alimentazione 7,0 bar.
 
-233
+235
 
 741.41
 
@@ -17967,7 +17995,7 @@ Classi 1 e 2:
 Classe 3:
 Classe 4:
 
-234
+236
 
 2,7 m/s2
 2,9 m/s2
@@ -18052,7 +18080,7 @@ Il freno ausiliario deve consentire di frenare progressivamente, per il
 50 per cento almeno della decelerazione prevista per il freno di servizio,
 sino all’arresto del veicolo.
 
-235
+237
 
 741.41
 
@@ -18107,7 +18135,7 @@ per la loro costruzione, superiore a 30 km/h
 La decelerazione deve ammontare almeno a:
 
 311
-236
+238
 
 per i freni di servizio
 
@@ -18204,7 +18232,7 @@ per un freno
 
 2,0 m/s2
 
-237
+239
 
 741.41
 
@@ -18262,7 +18290,7 @@ scheda tecnica se sono adempiute le esigenze menzionate in seguito. I
 veicoli dispensati dall’approvazione del tipo possono essere ammessi alle
 medesime condizioni.
 
-238
+240
 
 Esigenze tecniche per i veicoli stradali
 
@@ -18324,7 +18352,7 @@ Le prove concernenti il cronometraggio (tempi di risposta e di incremento)
 e le prove dei serbatoi devono essere apportate presentando rapporti peritali (misurazioni sul rispettivo dispositivo di frenatura ad aria compressa
 standard o sul veicolo).
 
-239
+241
 
 741.41
 
@@ -18390,7 +18418,7 @@ Se il veicolo, per la sua costruzione, non può essere controllato su un
 banco di prova dei freni, occorre eseguire un controllo dell’efficacia su
 strada (misurazione della decelerazione).
 
-240
+242
 
 Esigenze tecniche per i veicoli stradali
 
@@ -18448,7 +18476,7 @@ rimorchi o del regolamento ECE n. 13. L’autorità d’immatricolazione in
 siffatto caso effettua un controllo funzionale. Può effettuare altre perizie e
 domandare i documenti.
 
-241
+243
 
 741.41
 
@@ -18461,7 +18489,7 @@ Per i veicoli a motore con rimorchio munito di un dispositivo di frenatura
 del rimorchio e per i rimorchi con impianti di frenatura che non corrispondono alle prescrizioni internazionali, può essere eseguita una perizia sulla
 composizione e annotata nella licenza di circolazione la pertinente iscrizione.
 
-242
+244
 
 Esigenze tecniche per i veicoli stradali
 
@@ -18519,7 +18547,7 @@ muovere sufficientemente sotto una leggera pressione.
 Aggiornato dal n. II dell’O del 28 mar. 2007 (RU 2007 2109) e dal n. II cpv. 1 dell'O
 del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5705).
 
-243
+245
 
 741.41
 
@@ -18566,7 +18594,7 @@ essere protetta con una sfera o un dispositivo analogo.
 Le visiere dei fari non devono sporgere più di 3 cm dalla parte anteriore
 del vetro protettivo né avere angoli vivi. È vietato applicare successivamente visiere di metallo o di altro materiale duro.
 
-244
+246
 
 741.41
 
@@ -18642,7 +18670,7 @@ Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2
 (RU 2002 3218), i n. II cpv. 1 delle O del 10 giu. 2005 (RU 2005 4111) e del 14 ott. 2009,
 in vigore dal 1° apr. 2010 (RU 2009 5705).
 
-245
+247
 
 741.41
 
@@ -18757,7 +18785,7 @@ Se due sedili sono collocati l’uno in faccia all’altro, lo spazio libero tra
 loro schienali deve essere di almeno 1,30 m; sugli autobus per scolari è
 sufficiente 1 m.
 
-246
+248
 
 741.41
 
@@ -18836,7 +18864,7 @@ almeno 0,24 m. Tuttavia i sedili possono essere spostati verso il centro del
 veicolo se possono riprendere facilmente la loro posizione iniziale quando
 non sono occupati.
 
-247
+249
 
 741.41
 
@@ -18971,7 +18999,7 @@ Profondità del cuscino
 
 331.3
 
-248
+250
 
 741.41
 
@@ -19050,7 +19078,7 @@ essere del 12,5 per cento fino a 2 metri davanti e dietro all’asse posteriore.
 le superfici di tutte le parti inaccessibili a passeggeri in piedi quando tutti i
 sedili sono occupati;
 
-249
+251
 
 741.41
 
@@ -19133,7 +19161,7 @@ Q
 Per i veicoli della classe III, il valore S 1 (superficie disponibile per passeggeri in piedi) è uguale a 0, poiché sono autorizzati soltanto passeggeri
 seduti.
 
-250
+252
 
 = numero totale dei posti
 = numero dei posti a sedere
@@ -19224,7 +19252,7 @@ Aggiornato dal n. II delle O del 2 set. 1998 (RU 1998 2352), del 6 set. 2000
 10 giu. 2005 (RU 2005 4111) e dal n. II dell’O del 28 mar. 2007, in vigore
 dal 1° lug. 2007 (RU 2007 2109).
 
-251
+253
 
 741.41
 
@@ -19273,7 +19301,7 @@ limite verso il bianco:
 limite verso il valore spettrale:
 (per i fari fendinebbia limite verso il bianco:
 
-252
+254
 
 x 0,310
 x 0,500
@@ -19381,7 +19409,7 @@ superfici illuminanti per i veicoli con due ruote posteriori deve essere
 almeno di 0,60 m; fino a una larghezza del veicolo di 1,30 m è sufficiente
 una distanza di 0,40 m.
 
-253
+255
 
 741.41
 
@@ -19502,7 +19530,7 @@ classi M1 e N1 con una lunghezza fino a 6 m
 
 1,20 m
 
-254
+256
 
 2,10 m
 
@@ -19604,7 +19632,7 @@ min. 1*
 
 Valore per una luce
 
-255
+257
 
 741.41
 
@@ -19681,7 +19709,7 @@ il dietro
 Luci di parcheggio
 – rivolte verso il davanti
 – rivolte verso il dietro
-256
+258
 
  30 km/h
 
@@ -19806,7 +19834,7 @@ Se luci di coda e luci di fermata del medesimo colore sono riunite nello stesso
 dispositivo, l’intensità luminosa della luce di fermata deve essere cinque volte
 maggiore di quella della luce di coda.
 
-257
+259
 
 741.41
 
@@ -19891,7 +19919,7 @@ Quando l’altezza di montaggio è inferiore a 0,75 m, è sufficiente un angolo 
 2,10 m. Allo schema V del numero 51 per le luci di ingombro che lampeggiano insieme si applicano gli angoli di visibilità giusta i numeri 61 e 62
 del presente allegato.
 
-258
+260
 
 Esigenze tecniche per i veicoli stradali
 
@@ -19919,7 +19947,7 @@ direzione lampeggianti e la
 parte frontale del veicolo:
 1,80 m al massimo
 
-259
+261
 
 741.41
 
@@ -19954,7 +19982,7 @@ Distanza minima tra gli
 indicatori di direzione
 lampeggianti: 56 cm
 
-260
+262
 
 Esigenze tecniche per i veicoli stradali
 
@@ -19970,7 +19998,7 @@ dietro 18 cm
 
 Motoveicoli con carrozzino laterale
 
-261
+263
 
 741.41
 
@@ -20008,7 +20036,7 @@ a 10° se non possono essere
 rispettati i 5°.
 d  2,60 m
 
-262
+264
 
 741.41
 
@@ -20044,7 +20072,7 @@ indicatore di direzione lampeggiante supplementare
 Rimorchi
 .
 
-263
+265
 
 741.41
 
@@ -20086,7 +20114,7 @@ Per i veicoli delle classi M1 e N1 gli angoli di visibilità orizzontali possono
 di almeno 12,5 cm2 . Per i rimorchi l’angolo di visibilità interno deve
 essere pari ad almeno 5°.
 
-264
+266
 
 Esigenze tecniche per i veicoli stradali
 
@@ -20122,7 +20150,7 @@ Per regolare le luci si deve adoperare uno schermo opaco e chiaro, largo
 almeno 1 m, con una linea orizzontale (H) e una linea verticale (V), oppure
 un apparecchio ottico che riproduce l’immagine che si avrebbe su uno
 schermo distante 10 m.
-265
+267
 
 741.41
 
@@ -20147,7 +20175,7 @@ Per i veicoli il cui montaggio dei dispositivi d’illuminazione è approvato
 conformemente alle prescrizioni internazionali riconosciute, la regolazione
 si fonda sulle medesime prescrizioni.
 
-266
+268
 
 741.41
 
@@ -20251,7 +20279,7 @@ schermo; essa non può essere inferiore a 5,00 m. La differenza tra il limite
 di luce e d’ombra e la linea orizzontale deve essere adattata affinché
 l’inclinazione necessaria delle luci sia corretta.
 
-267
+269
 
 741.41
 
@@ -20281,7 +20309,7 @@ Il centro del fascio luminoso deve essere sotto la linea orizzontale, al
 50 per cento dell’altezza del filamento dal suolo, quando lo schermo dista
 m 7,50.
 
-268
+270
 
 741.41
 
@@ -20345,7 +20373,7 @@ Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2
 (RU 2002 3218) e il n. II cpv. 1 dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4111).
 
-269
+271
 
 741.41
 
@@ -20419,7 +20447,7 @@ ambiente anecoico), deve essere di almeno 105 dB(A) senza però superare
 I tre suoni alternati sono: do diesis, mi e la (corrispondenti alle frequenze
 277 Hz, 330 Hz, 466 Hz), con una tolleranza di ±5 per cento.
 
-270
+272
 
 Esigenze tecniche per i veicoli stradali
 
@@ -20471,7 +20499,7 @@ Per determinare la pressione acustica massima (intensità sonora), le disposizio
 (n. 2). Per gli avvisatori acustici che emettono un suono oscillante continuo, l’intensità sonora minima misurata in laboratorio (perizia secondo la
 parte I del regolamento ECE) è di 100 dB(A).
 
-271
+273
 
 741.41
 
@@ -20516,7 +20544,7 @@ previsti nella tabella A e combinati secondo la tabella B.
 
 598
 
-272
+274
 
 Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 6 set. 2000
 (RU 2000 2433) e il n. II cpv. 1 dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
@@ -20587,7 +20615,7 @@ più lontano possibile nella calotta del distributore. Le resistenze montate
 nella calotta sono preferibili. Le guaine antidisturbi nei cavi d’accensione ad
 alta tensione devono essere collocate in modo che la porzione di cavo visibile, sino alla calotta del distributore, non superi 10 mm.
 
-273
+275
 
 741.41
 
@@ -20629,7 +20657,7 @@ C+D
 
 *
 
-274
+276
 
 Le lettere significano «lato candele», i numeri significano «lato distributore» secondo la
 tabella A.
@@ -20677,7 +20705,7 @@ Rimorchi .......................................................................
 Rimorchi di trasporto secondo il diritto svizzero .........................Art. 20
 Classificazione dei rimorchi di trasporto secondo il diritto
 CE. ................................................................................................Art. 21
-275
+277
 
 741.41
 
@@ -20725,7 +20753,7 @@ Pesi ...........................................................................
 Percorso circolare e spostamento laterale dello sbalzo
 superiore ...................................................................................... Art. 40
 Costruttori, garanzie di peso ........................................................ Art. 41
-276
+278
 
 Esigenze tecniche per i veicoli stradali
 
@@ -20775,7 +20803,7 @@ Capitolo 8: Carrozzeria, abitacolo
 Carrozzerie dei veicoli, diversi .....................................................Art. 66
 Costruzione del veicolo, parti pericolose del veicolo,
 copertura di parti rotanti ...............................................................Art. 67
-277
+279
 
 741.41
 
@@ -20822,7 +20850,7 @@ Capitolo 11: Disposizioni speciali
 Veicoli per conducenti disabili .................................................... Art. 92
 Veicoli per il trasporto di animali ................................................ Art. 93
 
-278
+280
 
 Esigenze tecniche per i veicoli stradali
 
@@ -20869,7 +20897,7 @@ Specchi ........................................................................
 ....................................................................................................Art. 113
 Cuneo, estintore ..........................................................................Art. 114
 Dispositivo antifurto ...................................................................Art. 115
-279
+281
 
 741.41
 
@@ -20918,7 +20946,7 @@ Sezione 6: Trattori
 Velocità massima, superficie di carico ...................................... Art. 133
 Carico utile, freni ....................................................................... Art. 134
 
-280
+282
 
 Esigenze tecniche per i veicoli stradali
 
@@ -20965,7 +20993,7 @@ Sistema di ritenuta, poggiapiedi, dispositivo antifurto ...............Art. 150
 Illuminazione, dispositivi di sostegno, dispositivi di
 agganciamento ............................................................................Art. 151
 
-281
+283
 
 741.41
 
@@ -21012,7 +21040,7 @@ Capitolo 2: Carri a mano provvisti di motore
 Dimensioni, peso, contrassegno per velocipedi ......................... Art. 173
 Dispositivo di propulsione, freni, illuminazione ....................... Art. 174
 
-282
+284
 
 Esigenze tecniche per i veicoli stradali
 
@@ -21060,7 +21088,7 @@ Capitolo 7: Altre esigenze e equipaggiamenti
 complementari
 ....................................................................................................Art. 195
 
-283
+285
 
 741.41
 
@@ -21111,7 +21139,7 @@ Veicoli a trazione animale, carri a mano, carriole, slitte a
 mano .......................................................................................... Art. 211
 Carrelli di sostegno .................................................................... Art. 212
 
-284
+286
 
 Esigenze tecniche per i veicoli stradali
 
@@ -21158,7 +21186,7 @@ Disposizioni transitorie concernenti la modifica del
 Disposizioni transitorie relative alla modifica
 del 14 ottobre 2009 ................................................................... Art. 222l
 Entrata in vigore .........................................................................Art. 223
-285
+287
 
 741.41
 
@@ -21194,7 +21222,7 @@ esercitazione
 8 Tavole posteriori di demarcazione per determinati
 autoveicoli
 
-286
+288
 
 Esigenze tecniche per i veicoli stradali
 
@@ -21216,7 +21244,7 @@ compressione
 Allegato 6
 Misurazione del rumore
 1 Portata
-2 Apparecchi e unità di misurazione
+2 Strumenti di misurazione
 3 Misurazione con il veicolo in marcia
 4 Misurazione a veicolo fermo nonché misurazione
 dei rumori dell’aria compressa
@@ -21230,7 +21258,7 @@ l’efficacia
 l’efficacia per veicoli che non sottostanno a
 prescrizioni internazionali
 
-287
+289
 
 741.41
 
@@ -21266,7 +21294,7 @@ direzione lampeggianti
 di coda, delle luci di fermata, delle luci di ingombro e
 di parcheggio e dei fari fendinebbia di coda
 
-288
+290
 
 Esigenze tecniche per i veicoli stradali
 
@@ -21287,10 +21315,10 @@ Deparassitaggio dei veicoli
 1 Deparassitaggio e controllo
 2 Controllo a vista
 
-289
+291
 
 741.41
 
-290
+292
 
 Circolazione stradale
