@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Legge federale del 16 dicembre 1983 sull'acquisto di fondi da parte di persone all'estero (LAFE)"
 short: "LAFE"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20080101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ all’estero
 211.412.41
 
 (LAFE)
-del 16 dicembre 1983 (Stato 1° gennaio 2008)
+del 16 dicembre 1983 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti la competenza della Confederazione in materia di affari esteri1 nonché gli
@@ -64,18 +64,18 @@ Questa attribuzione di competenze corrisponde all’art. 54 cpv. 1 della Cost. f
 del 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. 4 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 4
 FF 1981 III 521
 5
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 
 1
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 3 Con l’acquisto di fondi di cui al capoverso 2 lettera a possono essere acquistate
 
@@ -128,16 +128,16 @@ l’acquisto di altri diritti che procurano all’acquirente una posizione analo
 quella del proprietario di un fondo.
 
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1337 1339; FF 2003 3753).
+(RU 2005 1337; FF 2003 3753).
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -190,23 +190,23 @@ congiuntamente con altre persone all’estero, esercitare un influsso decisivo s
 15
 
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Nuovo testo giusta il n. I 2 della LF del 14 dic. 2001 relativa alle disposizioni concernenti
 la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva
-dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
 Introdotta dal n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 Nuovo testo giusta il n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la
 Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
-circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
 3
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 2 La posizione preponderante di persone all’estero in una persona giuridica è presun-
 
@@ -278,15 +278,15 @@ f.
 l’acquirente di un fondo ottenuto in sostituzione di quello alienato a una corporazione o a un istituto di diritto pubblico;
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1337 1339; FF 2003 3753).
+(RU 2005 1337; FF 2003 3753).
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-RU 2005 1337 1339; FF 2003 3753).
+RU 2005 1337; FF 2003 3753).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 g.
 
@@ -339,17 +339,16 @@ Svizzera, sempreché siano osservati i principi d’investimento generalmente
 riconosciuti e il valore di tutti i fondi dell’acquirente non superi quello delle
 
 Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
-dal 1° gen. 2008 (RS 192.12).
+dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 Introdotta dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Introdotta dal n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092). Nuovo testo
-giusta il n. I 2 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I 2 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera
 circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS,
-in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
 Introdotto n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RS 192.12).
+1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 RS 192.12
 Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
@@ -357,7 +356,7 @@ Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 riserve che l’autorità di sorveglianza sulle assicurazioni considera tecnicamente necessarie per l’attività svolta in Svizzera;
 c.
@@ -414,16 +413,16 @@ come abitazione di vacanza o come unità d’abitazione in un apparthotel.
 6
 
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 Per. introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1337 1339; FF 2003 3753).
-Per. abrogato dal n. I della LF del 22 mar. 2002 (RU 2002 2467 2468; FF 2002 2413).
+(RU 2005 1337; FF 2003 3753).
+Per. abrogato dal n. I della LF del 22 mar. 2002 (RU 2002 2467; FF 2002 2413).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 2002
-(RU 2002 2467 2468; FF 2002 2413).
+(RU 2002 2467; FF 2002 2413).
 Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -491,17 +490,17 @@ straniera sul loro territorio.
 34
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1337 1339; FF 2003 3753).
+(RU 2005 1337; FF 2003 3753).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 2002
-(RU 2002 2467 2468; FF 2002 2413).
+(RU 2002 2467; FF 2002 2413).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 2002
-(RU 2002 2467 2468; FF 2002 2413).
+(RU 2002 2467; FF 2002 2413).
 
 7
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 4 I Cantoni regolano la distribuzione delle autorizzazioni nell’ambito dei loro contin-
 
@@ -583,10 +582,10 @@ del fondo conforme allo scopo fatto valere dall’acquirente.
 
 8
 
-Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -652,14 +651,14 @@ nega l’autorizzazione.
 38
 
 Abrogato dal n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, con effetto dal
-1° gen. 2008 (RS 192.12).
+1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
 9
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 4 Negli altri casi la competenza spetta al Dipartimento federale di giustizia e polizia
 
@@ -721,7 +720,7 @@ dieci giorni per:
 
 Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -793,14 +792,14 @@ parimente interporre ricorso alle autorità federali.
 40
 
 Nuovo testo giusta il n. 17 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2006 (RS 173.32).
+federale, in vigore dal 1° gen. 2006 (RU 2006 2197; FF 2001 3764).
 
 11
 
 211.412.41
 Art. 22
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 Assunzione delle prove
 
@@ -854,9 +853,9 @@ stessa.
 12
 
 Nuovo testo giusta il n. 17 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2006 (RS 173.32).
+federale, in vigore dal 1° gen. 2006 (RU 2006 2197; FF 2001 3764).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -911,15 +910,15 @@ istanza abbia previamente negato l’autorizzazione.
 43
 
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
+(RU 1997 2086; FF 1997 II 1022).
 
 13
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 4 Hanno la conseguenza che:
 
@@ -987,10 +986,10 @@ dei diritti reali acquisiti in buona fede e all’obbligo di risarcimento.
 14
 
 Nuovo testo giusta il n. 4 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 RS 210
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -1050,20 +1049,20 @@ dall’autorità competente con la comminatoria delle pene previste nel presente
 48
 49
 
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 
 15
 
 211.412.41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 lo, è punito con una multa sino a 50 000 franchi.50 È esente da pena se può invocare
 un segreto professionale di cui all’articolo 321 del Codice penale svizzero51.
@@ -1115,8 +1114,7 @@ Procedimento penale
 procedere, i decreti penali e le sentenze penali vanno comunicati, senza indugio e
 gratuitamente, al Ministero pubblico della Confederazione; quest’ultimo può ognora
 chiedere informazioni sullo stato di un procedimento penale pendente.
-3 Sono applicabili gli articoli 258 e 259 della legge federale del 15 giugno 193455
-sulla procedura penale.
+3 ... 55
 
 50
 51
@@ -1127,16 +1125,17 @@ sulla procedura penale.
 
 16
 
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 RS 311.0. Vedi anche l’art. 321bis.
 RS 311.0
-Nuovo testo giusta l'art. 334 del Codice penale (RS 311.0), nella versione della LF
+Nuovo testo giusta l’art. 334 del Codice penale, nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 RS 313.0
-RS 312.0
+Abrogato dal n. II 6 dell’all. 1 al codice di procedura penale del 5 ott. 2007, con effetto dal
+1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
-Acquisto di fondi da parte di persone all'estero – LF
+Acquisto di fondi da parte di persone all’estero – LF
 
 211.412.41
 
@@ -1162,41 +1161,41 @@ Diritto previgente: abrogazione e modificazione
 1 Il decreto federale del 23 marzo 196157 sull’acquisto di fondi da parte di persone
 
 all’estero è abrogato.
-2 La legge federale del 23 giugno 195058 concernente la protezione delle opere mili-
+2 ... 58
 
-tari è modificata come segue:
-Art. 3 cpv. 1bis
-...59
 Art. 38
 
 Disposizione transitoria
 
 La presente legge e le disposizioni esecutive emanate in virtù di essa sono applicabili
 alle autorizzazioni concesse in prima istanza dopo la sua entrata in vigore, in quanto
-non siano fondate su autorizzazioni di massima definitive secondo il diritto previgente60.
+non siano fondate su autorizzazioni di massima definitive secondo il diritto previgente59.
 Art. 39
 
 Contingenti delle autorizzazioni
 
 Per il primo biennio, il Consiglio federale stabilisce il numero massimo, previsto per
-l’insieme del Paese, delle autorizzazioni per l’acquisto di abitazioni di vacanza61 e di
+l’insieme del Paese, delle autorizzazioni per l’acquisto di abitazioni di vacanza60 e di
 unità d’abitazione in apparthotel a due terzi al massimo del numero medio delle
 autorizzazioni concesse nei cinque anni precedenti l’entrata in vigore della presente
 legge per l’acquisto di residenze secondarie a tenore del diritto previgente.
+Art. 40
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
 
 56
 57
 58
 59
+
 60
 
-61
-
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1337 1339; FF 2003 3753).
+(RU 2005 1337; FF 2003 3753).
 [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914]
-RS 510.518
-Testo inserito nella L menzionata.
+La modifica può essere consultata alla RU 1984 1148.
 [RU 1972 1238. RU 1974 95 art. 26] [RU 1974 109, 1975 107 1303, 1976 607.
 RU 1976 2389 art. 5 cpv. 3], [RU 1976 2389, 1979 806, 1980 1875, 1981 2070,
 1982 2235, 1983 1614]
@@ -1205,18 +1204,14 @@ Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 197
 17
 
 211.412.41
-Art. 40
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° gennaio 1985 se, prima di questa data, l’iniziativa popola-
 
-re «contro la svendita del territorio» è ritirata o respinta62. Nel caso contrario, l’entrata in vigore è fissata dal Consiglio federale.
+re «contro la svendita del territorio» è ritirata o respinta61. Nel caso contrario, l’entrata in vigore è fissata dal Consiglio federale.
 
-Disposizioni finali della modifica del 30 aprile 199763
+Disposizioni finali della modifica del 30 aprile 199762
 1 La modifica della presente legge è applicabile ai negozi giuridici conclusi prima
 
 della sua entrata in vigore, ma che non sono stati ancora eseguiti o non sono ancora
@@ -1230,20 +1225,20 @@ cancellazione dal registro fondiario avviene su richiesta dell’acquirente.
 del registro fondiario indirizza i notificanti all’autorità di prima istanza; l’articolo 18
 capoverso 1 è applicabile per analogia.
 
-Disposizioni finali della modifica dell’8 ottobre 199964
-Le disposizioni finali della modifica del 30 aprile 199765 sono applicabili per analogia alla presente modifica.
+Disposizioni finali della modifica dell’8 ottobre 199963
+Le disposizioni finali della modifica del 30 aprile 199764 sono applicabili per analogia alla presente modifica.
 
-Disposizioni finali della modifica del 14 dicembre 2001 66
+Disposizioni finali della modifica del 14 dicembre 2001 65
 La presente modifica è applicabile ai negozi giuridici conclusi prima della sua entrata in vigore, ma che non sono ancora stati eseguiti o non sono ancora stati oggetto di
 una decisione passata in giudicato.
-Data dell’entrata in vigore: 1° gennaio 198567
+Data dell’entrata in vigore: 1° gennaio 198566
 
+61
 62
 63
 64
 65
 66
-67
 
 18
 
@@ -1252,4 +1247,4 @@ RU 1997 2086; FF 1997 II 1022
 RU 2002 702; FF 1999 5092
 RU 1997 2086
 RU 2002 685; FF 2001 4435
-DCF del 27 mar. 1984 (RU 1984 1163).
+DCF del 27 mar. 1984

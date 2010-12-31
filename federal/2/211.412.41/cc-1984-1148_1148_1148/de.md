@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland (BewG)"
 short: "BewG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20080101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.41
 
 (BewG)
-vom 16. Dezember 1983 (Stand am 1. Januar 2008)
+vom 16. Dezember 1983 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes im Bereich der auswärtigen
@@ -58,18 +58,19 @@ eine Ausnahme nach Artikel 7 vorliegt.5
 AS 1984 1148
 1
 Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der BV
-vom 18. April 1999 (SR 101)
+vom 18. April 1999 (SR 101).
 2
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 122 und 123 der BV vom
 18. April 1999 (SR 101).
 3
 Fassung des ersten und zweiten Lemmas gemäss Anhang Ziff. 4 des
-Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355;
+BBl 1999 2829).
 4
 BBl 1981 III 585
 5
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 
 1
 
@@ -110,7 +111,7 @@ Immobilienanlagefonds, dessen Anteilscheine auf dem Markt nicht regelmässig geh
 
 d.
 
-...8
+…8
 
 e.9
 
@@ -121,12 +122,6 @@ in der Schweiz kotiert sind;
 f.10 die Begründung und Ausübung eines Kaufs-, Vorkaufs- oder Rückkaufsrechts an einem Grundstück oder an einem Anteil im Sinne der Buchstaben b, c und e;
 g.
 
-der Erwerb anderer Rechte, die dem Erwerber eine ähnliche Stellung wie
-dem Eigentümer eines Grundstückes verschaffen.
-
-2 Als Erwerb eines Grundstückes gilt auch, wenn eine juristische Person oder eine
-
-vermögensfähige Gesellschaft ohne juristische Persönlichkeit ihren statutarischen
 6
 7
 8
@@ -135,20 +130,26 @@ vermögensfähige Gesellschaft ohne juristische Persönlichkeit ihren statutaris
 
 2
 
+der Erwerb anderer Rechte, die dem Erwerber eine ähnliche Stellung wie
+dem Eigentümer eines Grundstückes verschaffen.
+
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337 1339; BBL 2003 4357).
+(AS 2005 1337; BBl 2003 4357).
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 
 Erwerb von Grundstücken durch Personen im Ausland – BG
 
 211.412.41
 
+2 Als Erwerb eines Grundstückes gilt auch, wenn eine juristische Person oder eine
+
+vermögensfähige Gesellschaft ohne juristische Persönlichkeit ihren statutarischen
 oder tatsächlichen Sitz ins Ausland verlegt und Rechte an einem Grundstück beibehält, das nicht nach Artikel 2 Absatz 2 Buchstabe a bewilligungsfrei erworben
 werden kann.11
 Art. 5
@@ -177,7 +178,7 @@ d.14 natürliche und juristische Personen sowie vermögensfähige Gesellschaften
 ohne juristische Persönlichkeit, die nicht Personen im Ausland nach den
 Buchstaben a, abis und c sind, wenn sie ein Grundstück für Rechnung von
 Personen im Ausland erwerben.
-2 ...15
+2 …15
 
 Art. 6
 
@@ -187,7 +188,6 @@ Beherrschende Stellung
 
 ihrer finanziellen Beteiligung, ihres Stimmrechtes oder aus anderen Gründen allein
 oder gemeinsam mit anderen Personen im Ausland die Verwaltung oder Geschäftsführung entscheidend beeinflussen kann.
-
 11
 12
 
@@ -198,17 +198,17 @@ oder gemeinsam mit anderen Personen im Ausland die Verwaltung oder Geschäftsfü
 15
 
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
 die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
 Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
+andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701;
 BBl 1999 6128).
 Fassung gemäss Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
+andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701;
 BBl 1999 6128).
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 
@@ -285,13 +285,13 @@ der Erwerber, der ein Grundstück als Realersatz bei einer Enteignung, Landumleg
 Kantons erhält;
 
 Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337 1339; BBL 2003 4357).
+(AS 2005 1337; BBL 2003 4357).
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Fassung gemäss Anhang Ziff. 10 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337 1339; BBL 2003 4357).
+(AS 2005 1337; BBl 2003 4357).
 
 Erwerb von Grundstücken durch Personen im Ausland – BG
 
@@ -342,20 +342,20 @@ a.
 24
 25
 
-...25
+…25
 
 Fassung gemäss Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
-1. Jan. 2008 (SR 192.12).
+1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
 Ziff. I 2 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die
 Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft
-seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
 Eingefügt durch Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
-1. Jan. 2008 (SR 192.12).
+1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 SR 192.12
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 
@@ -368,7 +368,8 @@ Ergänzungs- und Ausführungserlasse zum ZGB
 b.
 
 als Kapitalanlage aus der Geschäftstätigkeit ausländischer und ausländisch
-beherrschter, in der Schweiz zum Geschäftsbetrieb zugelassener Versicherungseinrichtungen, sofern die allgemein anerkannten Anlagegrundsätze beachtet werden und der Wert aller Grundstücke des Erwerbers die von der
+beherrschter, in der Schweiz zum Geschäftsbetrieb zugelassener Versicherungseinrichtungen, sofern die allgemein anerkannten Anlagegrundsätze
+beachtet werden und der Wert aller Grundstücke des Erwerbers die von der
 Versicherungsaufsichtsbehörde als technisch notwendig erachteten Rückstellungen für das Schweizer Geschäft nicht übersteigt;
 
 c.
@@ -388,7 +389,7 @@ wohnung oder eine Wohneinheit in einem Apparthotel erwirbt und dafür mangels
 kantonaler Bestimmungen oder infolge einer örtlichen Bewilligungssperre keinen
 Bewilligungsgrund hat, wird die Bewilligung erteilt, wenn ein Härtefall für den Veräusserer vorliegt. Als Härtefall gilt eine nachträglich eingetretene, unvorhersehbare
 Notlage des Veräusserers, die er nur abwenden kann, indem er das Grundstück an
-eine Person im Ausland veräussert. ...28.
+eine Person im Ausland veräussert. …28.
 Art. 9
 
 Kantonale Bewilligungsgründe29
@@ -413,20 +414,20 @@ solche neuerstellten Wohnbauten befinden;
 
 b.
 
-...30
+…30
 
 c.
 
 einer natürlichen Person als Zweitwohnung an einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen unterhält, solange diese
 andauern.
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Satz eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337 1339; BBL 2003 4357).
+(AS 2005 1337; BBl 2003 4357).
 Satz aufgehoben durch Ziff. I des BG vom 22. März 2002 (AS 2002 2467;
 BBl 2002 1052 2748).
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2467 2468; BBl 2002 1052 2748).
+(AS 2002 2467; BBl 2002 1052 2748).
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 
 Erwerb von Grundstücken durch Personen im Ausland – BG
@@ -492,11 +493,11 @@ einer gesamtschweizerischen Höchstzahl; er berücksichtigt dabei die staatspoli
 33
 
 Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337 1339; BBL 2003 4357).
+(AS 2005 1337; BBl 2003 4357).
 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2467 2468; BBl 2002 1052 2748).
+(AS 2002 2467; BBl 2002 1052 2748).
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2467 2468; BBl 2002 1052 2748).
+(AS 2002 2467; BBl 2002 1052 2748).
 
 7
 
@@ -536,7 +537,7 @@ der Schweiz gehört;
 
 e.
 
-...35
+…35
 
 f.
 
@@ -584,7 +585,7 @@ tone regeln das Verfahren.
 8
 
 Fassung gemäss Anhang Ziff. 10 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 
 Erwerb von Grundstücken durch Personen im Ausland – BG
@@ -658,8 +659,8 @@ der Erwerb staatspolitischen Interessen widerspricht; trifft dies zu, so verweig
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-2 ...36
-3 ...37
+2 …36
+3 …37
 4 In den übrigen Fällen sind das Eidgenössische Justiz- und Polizeidepartement und,
 
 soweit dieses Gesetz es vorsieht, das Bundesamt für Justiz zuständig.
@@ -701,7 +702,7 @@ in jedem Falle an die Bewilligungsbehörde.
 abweisende Verfügung des Grundbuchverwalters und des Handelsregisterführers unterliegt der Beschwerde an die nach diesem Gesetz zuständige kantonale
 Beschwerdeinstanz; diese Beschwerde tritt an die Stelle der Beschwerde an die Aufsichtsbehörde für das Grundbuch oder Handelsregister.
 
-4 ...38
+4 …38
 
 Art. 19
 
@@ -719,7 +720,7 @@ Ausland ist, namentlich ob er auf Rechnung einer Person im Ausland handelt; er i
 10
 
 Aufgehoben durch Anhang Ziff. II 3 des Gaststaatgesetzes vom 22. Juni 2007, mit
-Wirkung seit 1. Jan. 2008 (SR 192.12).
+Wirkung seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 Aufgehoben durch Ziff. I des BG vom 30. April 1997 (AS 1997 2086; BBl 1997 II 1221).
 
@@ -858,9 +859,9 @@ Behörde oder dem Bundesamt für Justiz anzuzeigen.
 12
 
 Fassung gemäss Anhang Ziff. 17 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 17 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Erwerb von Grundstücken durch Personen im Ausland – BG
 
@@ -893,11 +894,9 @@ Art. 26
 
 Unwirksamkeit und Nichtigkeit
 
-1 Rechtsgeschäfte
+1 Rechtsgeschäfte über einen Erwerb, für den der Erwerber einer Bewilligung be-
 
-über einen Erwerb, für den der Erwerber einer Bewilligung
-bedarf, bleiben ohne rechtskräftige Bewilligung unwirksam.
-
+darf, bleiben ohne rechtskräftige Bewilligung unwirksam.
 2 Sie werden nichtig, wenn:
 
 a.
@@ -925,9 +924,9 @@ die Steigerungsbehörde den Zuschlag aufhebt, ohne dass die Bewilligungsbehörde
 42
 
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
+(AS 1997 2086; BBl 1997 II 1221).
 
 13
 
@@ -962,7 +961,9 @@ Beseitigung des rechtswidrigen Zustandes
 Bundesamt für Justiz, klagt gegen die Parteien auf:43
 a.
 
-Wiederherstellung des ursprünglichen Zustandes, wenn ein Grundstück aufgrund eines mangels Bewilligung nichtigen Rechtsgeschäftes erworben wurde;
+Wiederherstellung des ursprünglichen Zustandes, wenn ein Grundstück
+aufgrund eines mangels Bewilligung nichtigen Rechtsgeschäftes erworben
+wurde;
 
 b.
 
@@ -1002,7 +1003,7 @@ Artikel 975 Absatz 2 des Schweizerischen Zivilgesetzbuches.
 14
 
 Fassung gemäss Anhang Ziff. 4 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
+seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 SR 210
 
 Erwerb von Grundstücken durch Personen im Ausland – BG
@@ -1017,10 +1018,10 @@ Umgehung der Bewilligungspflicht
 1 Wer vorsätzlich ein mangels Bewilligung nichtiges Rechtsgeschäft vollzieht oder
 
 als Erbe, der für den Erwerb der Bewilligung bedarf, nicht fristgerecht um diese
-nachsucht, wird mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.
-2 Handelt der Täter gewerbsmässig, so ist die Strafe Gefängnis nicht unter sechs
+nachsucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.45
+2 Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren
 
-Monaten.
+oder Geldstrafe nicht unter 180 Tagessätzen.46
 3 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
 4 Stellt der Täter den ursprünglichen Zustand wieder her, so kann der Richter die
 
@@ -1033,8 +1034,8 @@ Unrichtige Angaben
 
 Handelsregisterführer über Tatsachen, die für die Bewilligungspflicht oder für die
 Bewilligung von Bedeutung sind, unrichtige oder unvollständige Angaben macht
-oder einen Irrtum dieser Behörden arglistig benutzt, wird mit Gefängnis oder mit
-Busse bis zu 100 000 Franken bestraft.45
+oder einen Irrtum dieser Behörden arglistig benutzt, wird mit Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe bestraft.47
 2 Wer fahrlässig unrichtige oder unvollständige Angaben macht, wird mit Busse bis
 
 zu 50 000 Franken bestraft.
@@ -1042,9 +1043,9 @@ Art. 30
 
 Missachtung von Auflagen
 
-1 Wer vorsätzlich eine Auflage missachtet, wird mit Gefängnis oder mit Busse bis zu
+1 Wer vorsätzlich eine Auflage missachtet, wird mit Freiheitsstrafe bis zu drei Jahren
 
-100 000 Franken bestraft.
+oder Geldstrafe bestraft.48
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
 3 Wird die Auflage nachträglich widerrufen oder kommt der Täter nachträglich der
 
@@ -1058,23 +1059,30 @@ Verweigerung von Auskunft oder Edition
 
 Wer sich weigert, der Auskunfts- oder Editionspflicht nachzukommen, die ihm die
 zuständige Behörde unter Hinweis auf die Strafandrohung dieses Artikels auferlegt,
-wird mit Haft oder mit Busse bis zu 50 000 Franken bestraft. Er bleibt straflos, wenn
-er sich auf ein Berufsgeheimnis nach Artikel 321 des Strafgesetzbuches46 berufen
-kann.
 
 45
 46
+47
+48
 
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
-(AS 1997 2086 2089; BBl 1997 II 1221).
-SR 311.0. Heute: nach Art. 321 und 321bis.
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 15
 
 211.412.41
-Art. 32
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+wird mit Haft oder wird mit Busse bis zu 50 000 Franken bestraft.49 Er bleibt straflos, wenn er sich auf ein Berufsgeheimnis nach Artikel 321 des Strafgesetzbuches50
+berufen kann.
+Art. 32
 
 Verjährung
 
@@ -1101,14 +1109,14 @@ Einziehung unrechtmässiger Vermögensvorteile
 1 Wer durch eine Widerhandlung einen unrechtmässigen Vorteil erlangt, der nicht
 
 auf Klage hin beseitigt wird, ist bis zur Verjährung der Strafverfolgung ohne Rücksicht auf die Strafbarkeit einer bestimmten Person zu verpflichten, einen entsprechenden Betrag an den Kanton zu zahlen.
-2 Geschenke und andere Zuwendungen verfallen nach Artikel 59 des Strafgesetz-
+2 Geschenke und andere Zuwendungen verfallen nach den Artikeln 70–72 des Straf-
 
-buches47.
+gesetzbuches51.
 Art. 34
 
 Widerhandlungen im Geschäftsbetrieb
 
-Für Widerhandlungen im Geschäftsbetrieb gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197448 über das Verwaltungsstrafrecht sinngemäss.
+Für Widerhandlungen im Geschäftsbetrieb gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197452 über das Verwaltungsstrafrecht sinngemäss.
 Art. 35
 
 Strafverfolgung
@@ -1118,9 +1126,28 @@ Strafverfolgung
 
 und Strafurteile sind ohne Verzug und unentgeltlich der Bundesanwaltschaft mitzuteilen; diese kann jederzeit Auskunft über den Stand eines hängigen Strafverfahrens
 verlangen.
-3 Die Artikel 258 und 259 des Bundesgesetzes vom 15. Juni 193449 über die Bun-
+3 …53
 
-desstrafrechtspflege sind anwendbar.
+49
+50
+51
+52
+53
+
+16
+
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+SR 311.0. Heute: nach Art. 321 und 321bis.
+Fassung gemäss Art. 334 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+SR 313.0
+Aufgehoben durch Anhang 1 Ziff. II 6 der Strafprozessordnung vom 5. Okt. 2007, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+Erwerb von Grundstücken durch Personen im Ausland – BG
+
+211.412.41
 
 6. Kapitel: Schlussbestimmungen
 Art. 36
@@ -1133,37 +1160,20 @@ gen.
 2 Die Kantone können ausser ihren notwendigen Ausführungsbestimmungen auch
 
 ergänzende gesetzliche Bestimmungen, zu deren Erlass dieses Gesetz sie ermächtigt,
-vorläufig durch nicht referendumspflichtige Verordnung erlassen; diese Verord47
-48
-49
-
-16
-
-SR 311.0. Heute: nach Art. 321 und 321bis.
-SR 313.0
-SR 312.0
-
-Erwerb von Grundstücken durch Personen im Ausland – BG
-
-211.412.41
-
-nungen bleiben bis zum Erlass gesetzlicher Bestimmungen in Kraft, längstens
+vorläufig durch nicht referendumspflichtige Verordnung erlassen; diese Verordnungen bleiben bis zum Erlass gesetzlicher Bestimmungen in Kraft, längstens
 jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
 3 Die Bestimmungen, welche die Kantone und die Gemeinden erlassen, sind dem
 
-Bundesamt für Justiz zur Kenntnis zu bringen.50
+Bundesamt für Justiz zur Kenntnis zu bringen.54
 Art. 37
 
 Aufhebung und Änderung anderer Erlasse
 
-1 Der Bundesbeschluss vom 23. März 196151 über den Erwerb von Grundstücken
+1 Der Bundesbeschluss vom 23. März 196155 über den Erwerb von Grundstücken
 
 durch Personen im Ausland wird aufgehoben.
-2 Das Bundesgesetz vom 23. Juni 195052 über den Schutz militärischer Anlagen wird
-wie folgt geändert:
+2 …56
 
-Art. 3 Abs. 1bis53
-...
 Art. 38
 
 Übergangsbestimmung
@@ -1171,7 +1181,7 @@ Art. 38
 Dieses Gesetz und die gestützt darauf erlassenen Ausführungsbestimmungen sind
 auf Bewilligungen anwendbar, die nach dem Inkrafttreten dieses Gesetzes in erster
 Instanz erteilt werden, soweit sie nicht auf rechtskräftigen Grundsatzbewilligungen
-nach dem früheren Recht54 beruhen.
+nach dem früheren Recht57 beruhen.
 Art. 39
 
 Bewilligungskontingente
@@ -1180,41 +1190,36 @@ Der Bundesrat setzt für die erste Periode von zwei Jahren die gesamtschweizeris
 Höchstzahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in
 Apparthotels auf höchstens zwei Drittel der Bewilligungen fest, die im Durchschnitt
 der fünf letzten Jahre vor Inkrafttreten dieses Gesetzes für den Erwerb von Zweitwohnungen im Sinne des früheren Rechts erteilt worden sind.
+
+54
+55
+56
+57
+
+Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
+(AS 2005 1337; BBL 2003 4357).
+[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914]
+Die Änderung kann unter AS 1984 1148 konsultiert werden.
+[AS 1972 1062. AS 1974 94 Art. 26]
+[AS 1974 109, 1975 1303, 1976 607. AS 1976 2389 Art. 5 Abs. 3]
+[AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
+
+17
+
+211.412.41
 Art. 40
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1985 in Kraft, wenn die Volksinitiative «gegen den Ausver-
 
-kauf der Heimat» vor diesem Zeitpunkt zurückgezogen oder verworfen wird.55
+kauf der Heimat» vor diesem Zeitpunkt zurückgezogen oder verworfen wird.58
 Andernfalls bestimmt der Bundesrat das Inkrafttreten.
 
-50
-51
-52
-53
-54
-
-55
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. April 2005
-(AS 2005 1337 1339; BBL 2003 4357).
-[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914]
-SR 510.518
-Dieser Abs. wurde inzwischen wieder aufgehoben.
-[AS 1972 1062. AS 1974 94 Art. 26]
-[AS 1974 109, 1975 1303, 1976 607. AS 1976 2389 Art. 5 Abs. 3]
-[AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
-Die Initiative wurde am 20. Mai 1984 verworfen (BBl 1984 II 989).
-
-17
-
-211.412.41
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Schlussbestimmungen der Änderung vom 30. April 199756
+Schlussbestimmungen der Änderung vom 30. April 199759
 1 Die Änderung dieses Gesetzes ist auf Rechtsgeschäfte anwendbar, die vor dem
 
 Inkrafttreten dieser Änderung abgeschlossen, aber noch nicht vollzogen worden oder
@@ -1226,21 +1231,23 @@ Erwerbers.
 
 Gesetzes wegen dahingefallen ist, verweist er den Anmeldenden an die Bewilligungsbehörde; Artikel 18 Absatz 1 ist sinngemäss anwendbar.
 
-Schlussbestimmungen der Änderung vom 8. Oktober 199957
-Die Schlussbestimmungen der Änderung vom 30. April 199758 gelten für diese
+Schlussbestimmungen der Änderung vom 8. Oktober 199960
+Die Schlussbestimmungen der Änderung vom 30. April 199761 gelten für diese
 Änderung analog.
 
-Schlussbestimmungen der Änderung vom 14. Dezember 200159
+Schlussbestimmungen der Änderung vom 14. Dezember 200162
 Die vorliegende Änderung ist anwendbar auf Rechtsakte, die zwar vor dem Inkrafttreten dieser Änderung abgeschlossen, aber noch nicht ausgeführt oder nicht von
 einer in Kraft getretenen Entscheidung erfasst worden sind.
 
-56
-57
 58
 59
+60
+61
+62
 
 18
 
+Die Initiative wurde am 20. Mai 1984 verworfen (BBl 1984 II 989).
 AS 1997 2086; BBl 1997 II 1221
 AS 2002 701; BBl 1999 6128
 AS 1997 2086
