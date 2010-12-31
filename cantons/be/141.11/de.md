@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.11"
 title: "Dekret über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129016/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22981"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Art. 1 [Fassung vom 28. 3. 2006]
 Geltungsbereich
 Das Dekret über die politischen Rechte regelt das Verfahren für die Wahlen des Grossen Rates, des
 Regierungsrates, des Ständerates und des Bernjurassischen Rates sowie das Verfahren für die Wahlen
-der Regional- und Kreisbehörden.
+der Kreisbehörden [Fassung vom 8. 9. 2009] .
 I. Grossratswahlen
 Art. 2
 Inhalt der Wahlvorschläge [Fassung vom 20. 11. 2001]
@@ -143,7 +143,8 @@ Art. 10 [Fassung vom 24. 8. 1981]
 Veröffentlichung der Listen [Fassung vom 20. 11. 2001]
 1 Das Regierungsstatthalteramt des Wahlkreises bzw. die Zentralstelle veröffentlicht so bald als möglich
 
-die Listen des Wahlkreises in den Amtsanzeigern. [Fassung vom 20. 11. 2001]
+die Listen des Wahlkreises in den amtlichen Anzeigern [Fassung vom 26. 1. 2010] . [Fassung vom 20. 11.
+2001]
 2 Sämtliche Listen- und Unterlistenverbindungen sind bei der Bekanntmachung der Listen zu erwähnen.
 
 Art. 11
@@ -198,8 +199,8 @@ vom 20. 11. 2001]
 2 Namen, die auf keiner Liste des Wahlkreises stehen, werden gestrichen. Die auf sie entfallenden
 
 Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung oder
-Ordnungsnummer trägt. Fehlt eine solche, so zählen diese Stimmen nicht (leere Stimmen).
 
+Ordnungsnummer trägt. Fehlt eine solche, so zählen diese Stimmen nicht (leere Stimmen).
 3 Widersprechen sich Listenbezeichnung und Ordnungsnummer, so gilt die Listenbezeichnung.
 
 Art. 16
@@ -274,6 +275,7 @@ sind, und keinen Namen mehr als einmal.
 2 Der Wahlvorschlag muss Familien- und Vornamen, Geburtsdatum, Beruf, Wohnadresse und Heimatort
 
 der vorgeschlagenen Personen angeben.
+
 3 Dem Wahlvorschlag ist ein aktuelles Passfoto der vorgeschlagenen Person beizulegen. [Eingefügt am
 
 17. 11. 2008]
@@ -311,11 +313,11 @@ angesetzt, innert deren der Mangel behoben werden kann.
 Art. 19e [Eingefügt am 18. 4. 2005]
 5. Bekanntmachung
 Die Staatskanzlei veröffentlicht die Namen der kandidierenden Personen im Amtsblatt und in den
-Amtsanzeigern.
+amtlichen Anzeigern [Fassung vom 26. 1. 2010] .
 Art. 20 [Fassung vom 17. 11. 2008]
 Druck der Wahlzettel [Fassung vom 18. 4. 2005]
 Die Staatskanzlei lässt die amtlichen Wahlzettel (ohne Vordruck) herstellen.
-Art. 20a [Eingefügt am 17. 11. 2009]
+Art. 20a [Eingefügt am 17. 11. 2008]
 Gestaltung der Namenliste
 1 Die zur Wahl vorgeschlagenen Personen werden auf der dem Stimmmaterial beizulegenden Liste in
 
@@ -421,8 +423,8 @@ ermittelt und miteinander multipliziert. Aus dem Ergebnis der Multiplikation wir
 2 Erreicht die Kandidatin oder der Kandidat des Berner Jura mit dem höchsten geometrischen Mittel im
 
 ersten Wahlgang das absolute Mehr nicht, so hat bei der Sitzverteilung der Sitz freizubleiben.
-Art. 25
 
+Art. 25
 Stichwahlen
 1. Grundsätze [Fassung vom 18. 4. 2005]
 1 Haben nicht genügend Kandidaten im ersten Wahlgang das absolute Mehr erreicht, findet ein zweiter
@@ -461,9 +463,9 @@ III. Wahl der Regierungsstatthalter [Fassung vom 16. 3. 1995]
 Art. 26a [Fassung vom 1. 9. 1998]
 Wahlanordnung
 1 Der Regierungsrat legt den Wahltag fest.
-2 Der Wahltag wird zusammen mit den massgebenden Vorschriften im Amtsblatt sowie in den
+2 Der Wahltag wird zusammen mit den massgebenden Vorschriften im Amtsblatt sowie in den amtlichen
 
-Amtsanzeigern bekanntgegeben.
+Anzeigern [Fassung vom 26. 1. 2010] bekanntgegeben.
 Art. 27 [Fassung vom 1. 9. 1998]
 Anmeldung
 1. Einreichungsfrist und -ort; Inhalt [Fassung vom 1. 9. 1998]
@@ -477,9 +479,9 @@ jedoch von mindestens zehn im Verwaltungskreis [Fassung vom 28. 3. 2006] wohnhaf
 Stimmberechtigten unterzeichnet sein.
 Art. 28
 2. Bereinigung [Fassung vom 1. 9. 1998]
+
 Die Staatskanzlei prüft und bereinigt die eingelangten Anmeldungen. Die Absätze 1 und 2 von Artikel 6
 finden sinngemäss Anwendung.
-
 Art. 29 [Fassung vom 16. 3. 1995]
 Stille Wahl
 1 Der Regierungsrat erklärt die angemeldeten Kandidaten als gewählt, wenn für jede zu besetzende Stelle
@@ -509,9 +511,9 @@ Art. 31
 
 wurde. [Fassung vom 16. 3. 1995]
 2 Wählbar sind nur Personen, die gültig angemeldet wurden. [Fassung vom 1. 9. 1998]
-3 Die Staatskanzlei veröffentlicht die Namen der wählbaren Personen im Amtsblatt und in den
+3 Die Staatskanzlei veröffentlicht die Namen der wählbaren Personen im Amtsblatt und in den amtlichen
 
-Amtsanzeigern. [Eingefügt am 1. 9. 1998]
+Anzeigern [Fassung vom 26. 1. 2010] . [Eingefügt am 1. 9. 1998]
 Art. 32 [Fassung vom 17. 11. 2008]
 2. Vorbereitung und Durchführung
 1 Für die Vorbereitung und Durchführung des öffentlichen Wahlganges (Druck, Versand und Ausfüllen der
@@ -546,9 +548,9 @@ Wahlzettel von Anfang an oder infolge von Streichungen weniger Namen, als Behör
 sind, können handschriftlich weitere Namen wählbarer Personen je einmal eingetragen werden.
 Art. 32a [Eingefügt am 1. 9. 1998]
 Stichwahlen
+
 1. Wählbarkeit
 Wählbar sind Personen, welche gültig zum ersten Wahlgang oder zur Sicherheit angemeldet worden sind.
-
 Art. 32b [Eingefügt am 1. 9. 1998]
 2. Rückzug
 Rückzüge müssen spätestens am Dienstag nach dem Wahltag bei der Staatskanzlei eingetroffen sein.
@@ -565,159 +567,21 @@ Art. 32d [Eingefügt am 1. 9. 1998]
 4. Stille Wahl
 Der Regierungsrat erklärt die angemeldeten Kandidierenden als gewählt, wenn für jede zu besetzende
 Stelle nur eine gültige Anmeldung vorliegt.
-III.a Wahl des Gerichtspräsidenten, der Kreisrichter und der Ersatzmitglieder der Kreisgerichte
-[Titel eingefügt am 16. 3. 1995]
-
-Art. 33 [Fassung vom 28. 3. 2006]
-Zuständigkeit
-Zuständig für die Organisation der Wahl der Gerichtspräsidenten, der Kreisrichter und der
-Ersatzmitglieder der Kreisgerichte ist der Regierungsstatthalter des Verwaltungskreises, in dem sich der
-Sitz des Kreisgerichtes befindet.
-Art. 34 [Fassung vom 16. 3. 1995]
-Anordnung des Wahltages
-1 Die Gesamterneuerungswahlen werden durch den Regierungsrat gemäss Artikel 45 des Gesetzes über
-
-die politischen Rechte angeordnet.
-2 Der Regierungsstatthalter ordnet die Ersatzwahlen an.
-3 Der Wahltag wird zusammen mit den massgebenden Vorschriften im Amtsblatt sowie in den
-
-Amtsanzeigern oder auf ortsübliche Weise bekanntgegeben.
-4 Die Wahl der Gerichtspräsidenten ist für Vollzeitstellen und Teilzeitstellen unter Angabe des
-
-Beschäftigungsgrades getrennt anzuordnen. [Eingefügt am 6. 6. 2000]
-Art. 35 [Fassung vom 16. 3. 1995]
-Anmeldung von Kandidaten [Fassung vom 6. 6. 2000]
-1 Die Anmeldungen aller Kandidierenden müssen spätestens am 62. Tage (neuntletzten Montag) vor dem
-
-Wahltag beim Regierungsstatthalteramt des Verwaltungskreises, in dem sich der Gerichtssitz befindet
-eingetroffen sein. [Fassung vom 28. 3. 2006]
-2 Für die Kandidatur als Gerichtspräsident hat die Anmeldung den Vermerk «Vollzeitstelle» oder
-
-«Teilzeitstelle» zusammen mit dem Beschäftigungsgrad zu enthalten. Die gleichzeitige Kandidatur für eine
-Vollzeitstelle und eine Teilzeitstelle oder für mehrere Teilzeitstellen mit unterschiedlichen
-Beschäftigungsgraden ist unzulässig. [Fassung vom 6. 6. 2000]
-3 Die Angemeldeten müssen der Bewerbung schriftlich zustimmen, ausgenommen die Kandidaten, die
-
-sich zur Wiederwahl an eine Vollzeitstelle oder an eine Teilzeitstelle mit unverändertem
-Beschäftigungsgrad stellen. [Fassung vom 6. 6. 2000]
-4 Für die Anmeldung gelten sinngemäss Artikel 2 Absatz 4 und Artikel 3; jeder Wahlvorschlag muss
-
-jedoch von mindestens zehn im Amtsbezirk wohnhaften Stimmberechtigten handschriftlich unterzeichnet
-sein. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5]
-5 Die Kandidaten werden demjenigen Amtsbezirk zugeordnet, aus dem sie vorgeschlagen worden sind.
-
-[Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5.]
-6 Ein Kandidat kann nur von Stimmberechtigten eines einzigen Amtsbezirkes vorgeschlagen werden und
-
-dort nur auf einem einzigen Wahlvorschlag stehen. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen
-
-3 bis 5.]
-
-Art. 36 [Fassung vom 16. 3. 1995]
-Bereinigung und Anmeldung
-1 Der Regierungsstatthalter prüft und bereinigt die eingelangten Anmeldungen. Die Absätze 1 und 2 von
-
-Artikel 6 finden sinngemäss Anwendung.
-2 Kandidaten, die auf mehr als einem Wahlvorschlag eines Amtsbezirks stehen oder in mehr als einem
-
-Amtsbezirk vorgeschlagen werden, fordert der Regierungsstatthalter unverzüglich auf, bis zum 58. Tag
-[Fassung vom 1. 9. 1998] vor dem Wahltag zu erklären, auf welchem der Vorschläge ihr Name stehen soll.
-3 Ist eine Erklärung innert der angesetzten Frist nicht erhältlich, so werden die Namen mehrfach
-
-Vorgeschlagener auf sämtlichen Vorschlägen gestrichen.
-4 Kandidaten, die für die Wahl als Gerichtspräsident gleichzeitig für eine Vollzeitstelle und eine
-
-Teilzeitstelle oder für mehrere Teilzeitstellen mit verschiedenen Beschäftigungsgraden vorgeschlagen
-werden, fordert der Regierungsstatthalter unverzüglich auf, bis zum 58. Tag vor dem Wahltag zu erklären,
-für welche Stelle die Anmeldung gelten soll. Ist eine Erklärung innert der angesetzten Frist nicht erhältlich,
-so sind die Anmeldungen ungültig [Durch die Redaktionskommission am 8. Dezember 2000 in Anwendung von
-Artikel 25 des Publikationsgesetzes berichtigt.]. [Eingefügt am 6. 6. 2000]
-Art. 36a [Eingefügt am 16. 3. 1995]
-Stille Wahlen
-1 Wenn für jede zu besetzende Stelle nur je eine gültige Anmeldung vorliegt, so finden stille Wahlen statt.
-2 Wenn aus einem Amtsbezirk nur eine gültige Anmeldung vorliegt, findet für den garantierten Sitz (Art. 45
-
-a Abs. 1 GPR [BSG 141.1]) eine stille Wahl statt.
-3 Werden für eine Wahl weniger Kandidaten angemeldet, als Stellen zu besetzen sind, so werden die
-
-gültig Angemeldeten als gewählt erklärt; für die Besetzung der restlichen Stellen gilt sinngemäss Artikel
-30.
-Art. 36b [Eingefügt am 16. 3. 1995]
-Rückzug von Anmeldungen
-1 Rückzüge von Anmeldungen müssen spätestens am 58. Tage (neuntletzten Freitag) vor dem Wahltag
-
-beim Regierungsstatthalteramt eingetroffen sein. [Fassung vom 1. 9. 1998]
-2 Der Kandidat muss dem Rückzug schriftlich zustimmen.
-
-Art. 36c [Eingefügt am 16. 3. 1995]
-Öffentlicher Wahlgang
-1. Voraussetzungen
-1 Der öffentliche Wahlgang findet statt, wenn mehr Kandidaten gültig angemeldet wurden, als Stellen zu
-
-besetzen sind.
-2 Die Wahl der Gerichtspräsidenten wird für Vollzeitstellen und Teilzeitstellen sowie für Teilzeitstellen mit
-
-unterschiedlichem Beschäftigungsgrad getrennt durchgeführt. [Fassung vom 6. 6. 2000]
-3 Wählbar sind nur Personen, die gültig angemeldet wurden und die Voraussetzungen der Gesetzgebung
-
-über die Gerichtsorganisation erfüllen. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3.]
-4 Wurde im Anmeldeverfahren gemäss Artikel 35 auf die Mindestgarantie verzichtet, so verfällt diese im
-
-öffentlichen Wahlgang. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3.]
-Art. 36d [Eingefügt am 16. 3. 1995]
-2. Bekanntgabe
-1 Das Regierungsstatthalteramt veröffentlicht die Namen der wählbaren Personen im Amtsblatt und in den
-
-Amtsanzeigern oder auf ortsübliche Weise. [Fassung vom 1. 9. 1998]
-2 Er meldet bis 54 Tage [Fassung vom 1. 9. 1998] vor dem Wahltag der Staatskanzlei und der Justiz-,
-
-Gemeinde- und Kirchendirektion, dass ein öffentlicher Wahlgang stattfindet.
-Art. 36e [Fassung vom 6. 6. 2000]
-3. Druck, Versand und Ausfüllen der Wahlzettel
-
-1 Für den Druck, für den Versand und für das Ausfüllen der Wahlzettel gilt vorbehältlich anderweitiger
-
-Bestimmungen sinngemäss Artikel 32. [Fassung vom 17. 11. 2008]
-2 Bei der Wahl der Gerichtspräsidenten werden für die Vollzeitstellen und die Teilzeitstellen
-
-unterschiedliche amtliche Wahlzettel unter Angabe der Beschäftigungsgrade verwendet. Ausseramtliche
-Wahlzettel mit vorgedruckten Wahlvorschlägen enthalten die Angabe des Beschäftigungsgrades.
-Art. 36f [Eingefügt am 16. 3. 1995]
-4. Wahlergebnisse
-1 Für die Ermittlung der Wahlergebnisse fallen die leeren und die ungültigen Wahlzettel sowie die leeren
-
-Stimmen ausser Betracht. Ihre Zahl ist jedoch festzustellen.
-2 Gewählt sind mit dem einfachen Mehr die Kandidaten mit den höchsten Stimmenzahlen, wobei vorab
-
-die Mindestgarantie (Art. 45 a Abs. 1 GPR) [BSG 141.1] zu erfüllen ist.
-3 Bei Stimmengleichheit entscheidet das Los.
-
-Art. 36g [Eingefügt am 16. 3. 1995]
-5. Wahlbestätigung
-1 Nach der Wahl reicht der Regierungsstatthalter der Justiz-, Gemeinde- und Kirchendirektion die
-
-Wahlergebnisse ein.
-2 Der Regierungsrat erklärt auf Antrag der Justiz-, Gemeinde- und Kirchendirektion die Kandidaten als
-
-gewählt.
-3 Der Regierungsstatthalter eröffnet das Ergebnis den Gewählten.
+III.a ... [Aufgehoben am 9. 6. 2010]
+Art. 33–36g [Aufgehoben am 9. 6. 2010]
 
 IV. Gemeinsame Vorschriften
 Art. 36h [Fassung vom 18. 4. 2005]
 Fristen
 Die in Artikel 4 Absatz 1, Artikel 5, Artikel 6 Absatz 5, Artikel 7 Absatz 1, Artikel 19c Absatz 1, Artikel 25b
-Absatz 1, Artikel 25c Absatz 1, Artikel 27 Absatz 1, Artikel 30a Absatz 1, Artikel 32b Absatz 1, Artikel 32c
-Absatz 1, Artikel 35 Absatz 1, Artikel 36 Absatz 2 und Artikel 36b Absatz 1 angegebenen Fristen sind nur
-dann gewahrt, wenn die schriftliche Eingabe im Original am letzten Tag der Frist bis 16.00 Uhr bei der
-betreffenden Behörde eintrifft. Im Übrigen finden Artikel 80 und 81 GPR [BSG 141.1] Anwendung.
-Art. 37 [Fassung vom 16. 3. 1995]
+Absatz 1, Artikel 25c Absatz 1, Artikel 27 Absatz 1, Artikel 30a Absatz 1, Artikel 32b Absatz 1 und Artikel
+32c Absatz 1 [Fassung vom 9. 6. 2010] angegebenen Fristen sind nur dann gewahrt, wenn die schriftliche
+Eingabe im Original am letzten Tag der Frist bis 16.00 Uhr bei der betreffenden Behörde eintrifft. Im
+Übrigen finden Artikel 80 und 81 GPR [BSG 141.1] Anwendung.
+Art. 37 [Fassung vom 9. 6. 2010]
 Losziehung
-1 Die Losziehung wird bei den Regierungsrats-, Ständerats- und Regierungsstatthalterwahlen (Art. 24
-
-Abs. 3 und Art. 25 Abs. 2) in der Sitzung des Regierungsrates durch dessen Präsidenten vorgenommen.
-2 Bei der Wahl der Gerichtspräsidenten, der Kreisrichter, der Ersatzmitglieder der Kreisgerichte (Art. 36f
-
-Abs. 3) und der Zivilstandsbeamten wird das Los durch den Regierungsstatthalter gezogen.
+Die Losziehung wird bei den Regierungsrats-, Ständerats- und Regierungsstatthalterwahlen (Art. 24 Abs.
+3 und Art. 25 Abs. 2) in der Sitzung des Regierungsrates durch dessen Präsidenten vorgenommen.
 Art. 38
 Eintritt von Unvereinbarkeits- und Ausschlussgründen
 1 Wird die gleiche Person in mehrere sich gegenseitig ausschliessende Ämter gewählt, oder ist die Wahl
@@ -773,3 +637,10 @@ BAG 05–75, in Kraft am 1. 1. 2006
 BAG 08–135, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 17.11.2008 D
 BAG 09–89, in Kraft am 1. 1. 2010
+8.9.2009 D
+über die Besetzung von Richter- und Staatsanwaltsstellen , BAG 10–54 (Art. 17), in Kraft am 1. 1. 2011
+26.1.2010 D
+BAG 10–84, in Kraft am 1. 1. 2011
+9.6.2010 D
+über die Entschädigung der nebenamtlichen Richterinnen und Richter, BAG 10–53 (Art. 15), in Kraft am 1.
+1. 2011
