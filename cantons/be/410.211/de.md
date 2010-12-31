@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118823/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -69,10 +69,10 @@ Anordnung der Wahlen
 wird mindestens sechzig Tage vor dem Wahlgang den Kirchgemeinden und den kirchlichen Bezirken
 eröffnet und durch die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] in den
 kantonalen Amtsblättern veröffentlicht.
-2 Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] stellt die Verordnung gleichzeitig
+2 Die Justiz-, Gemeinde- und Kirchendirektion stellt die Verordnung gleichzeitig den gemäss Anhang II zu
 
-den gemäss Anhang II zu diesem Dekret zuständigen Regierungsstatthalterämtern zu, die für die
-Veröffentlichung der Verordnung in den Amtsanzeigern oder auf ortsübliche Weise sorgen.
+diesem Dekret zuständigen Regierungsstatthalterämtern zu, die für die Veröffentlichung der Verordnung in
+den amtlichen Anzeigern sorgen. [Fassung vom 26. 1. 2010]
 3 Die Verordnung enthält mindestens folgende Angaben:
 
 –
@@ -677,3 +677,6 @@ GS 1993/696, in Kraft am 1. 1. 1994
 BAG 08–135, in Kraft am 1. 1. 2010
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+
+26.1.2010 D
+über die politischen Rechte, BAG 10–84 (II.), in Kraft am 1. 1. 2011

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118823/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -68,9 +68,8 @@ Direction de la justice, des affaires communales et des affaires ecclésiastique
 dans les Feuilles officielles cantonales.
 2 Simultanément, la Direction de la justice, des affaires communales et des affaires ecclésiastiques
 
-[Teneur du 10. 11. 1993] communique l'ordonnance aux préfectures compétentes selon l'appendice II au
-présent décret. Celles-ci en assurent la publication qui est effectuée dans les Feuilles d'avis officielles ou
-selon l'usage local.
+communique l'ordonnance aux préfectures compétentes selon l'appendice II au présent décret. Celles-ci
+en assurent la publication dans les feuilles officielles d'avis. [Teneur du 26. 1. 2010]
 3 L'ordonnance contient au moins les indications suivantes:
 
 –
@@ -680,5 +679,7 @@ BL 1993/714; en vigueur dès le 1. 1. 1994
 ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+26.1.2010 D
+ROB 10–84 (II.); D sur les droits politiques (DDP); en vigueur dès le 1. 1. 2011
