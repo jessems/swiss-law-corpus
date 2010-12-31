@@ -1,143 +1,291 @@
 ---
 jurisdiction: "UR"
 number: "1.4121"
-title: "GESETZ über den Erwerb des Landrechtes des Kantons Uri"
+title: "GESETZ über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/87861/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/87864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17813"
 format: "pdf"
 ---
 
 1.4121
 GESETZ
-über den Erwerb des Landrechtes des Kantons Uri
-(Volksabstimmung vom 5. Mai 1935 1 ; Stand am 1. Januar 2007)
+über das Kantons- und Gemeindebürgerrecht
+(Kantonales Bürgerrechtsgesetz, KBüG)
+(vom 28. November 2010 1 ; Stand am 1. Januar 2011)
 
-Der Landrat des Kantons Uri,
-auf Antrag des Regierungsrates,
-beschliesst und verordnet:
+Das Volk des Kantons Uri,
+gestützt auf Artikel 15a des Bundesgesetzes vom 29. September 1952 über
+den Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz,
+BüG) 2 sowie Artikel 3 Absatz 2 und Artikel 90 Absatz 1 der Verfassung des
+Kantons Uri 3 ,
+beschliesst:
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Artikel 1
-Die Erteilung des Landrechtes (Bürgerrecht) des Kantons Uri ist Sache des
-Landrates (Artikel 59, lit. c, Kantonsverfassung).
+
+Geltungsbereich
+
+Dieses Gesetz regelt im Rahmen des Bundesrechts den Erwerb und Verlust
+des Kantons- und des Gemeindebürgerrechts.
 Artikel 2
-Wer das Urner Landrecht erwerben will, hat ein schriftliches Gesuch nebst
-allen erforderlichen Ausweisen über die Person des Bewerbers (Staatszugehörigkeit, Familie, Leumund, Konfession, Beruf, Vermögensverhältnisse
-usw.) dem Regierungsrate einzureichen.
+
+Kantons- und Gemeindebürgerrecht
+
+Das Kantons- und das Gemeindebürgerrecht sind untrennbar miteinander
+verbunden.
+2. Abschnitt:
+
+Erwerb von Gesetzes wegen
+
 Artikel 3
-Auf das Gesuch wird nur eingetreten, wenn folgende Voraussetzungen erfüllt sind:
-a) für Schweizerbürger mindestens 5jähriger ununterbrochener Wohnsitz
-im Kanton, und für Ausländer 10 Jahre;
-b) das Bürgerrecht in einer Gemeinde der Korporation Uri oder das Korporationsbürgerrecht von Ursern, solange dort die Armengenössigkeit mit
-dem Korporationsbürgerrecht verbunden ist;
-c) der Ausweis, dass der Bewerber im Besitze der bürgerlichen Ehren und
-Rechte ist;
-d) der Ausweis dafür, dass der Bewerber in der ökonomischen Lage ist,
-sich und seine Familie erhalten zu können;
-e) für Ausländer der Nachweis, dass sie im Besitze der eidgenössischen
-Bewilligung zur Erwerbung eines Gemeinde- und Kantonsbürgerrechtes
-sind.
+Das Findelkind erwirbt das Bürgerrecht der Gemeinde, in der es gefunden
+wird.
 
 ___________
 1
-
-AB vom 4. April 1935
-
-1
-
-1.4121
-Artikel 4
-1 Der Regierungsrat hat das Gesuch zu prüfen und dem Landrate Bericht
-
-und Antrag zu stellen. Er kann vom Bewerber die Ergänzung seiner Ausweise verlangen.
-2 Gesuche, die den gesetzlichen Voraussetzungen nicht entsprechen, können vom Regierungsrat abgewiesen werden. 2
-Artikel 5
-Der Bewerber hat auf Verlangen sich persönlich vorzustellen und dabei jede
-gewünschte Auskunft zu erteilen. Es ist bei der Prüfung des Gesuches nicht
-so sehr die finanzielle Leistungsfähigkeit, als vielmehr der moralische und
-physische Wert und die sonstige Tüchtigkeit des Bewerbers, sowie dessen
-Einstellung zu Land und Volk und der demokratischen Staatsform möglichst
-zu berücksichtigen.
-Artikel 6
-1 Bewerbern, denen die Einbürgerung offensichtlich nur Geschäftssache ist,
-
-oder die sich hiesiger Bevölkerung offenbar nicht anzupassen vermögen, ist
-die Erteilung des Urner Landrechtes zu verweigern.
-2 Wer das zwanzigste Altersjahr noch nicht erreicht hat, soll in der Regel
-nicht selbständig eingebürgert werden.
-Artikel 7
-1 Die Erteilung des Landrechtes an Schweizerbürger erfolgt mit einfacher
-
-Mehrheit des Rates und an Ausländer mit ⅔ Mehrheit aller anwesenden
-Landratsmitglieder.
-2 ... 3
-Artikel 8
-Ausländer haben bei der Aufnahme in das Urner Landrecht auf ihr ausländisches Bürgerrecht zu verzichten.
-Artikel 9
-Mit der Erteilung des Landrechtes durch den Landrat und der Aushändigung
-der Ausweispapiere wird der Bewerber in die Rechte und Pflichten der Kantonsbürger eingesetzt. Der Einbürgerungsbeschluss wird jedoch erst nach
-Erledigung der Einkaufstaxe rechtskräftig.
-___________
 2
-
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 16. April 1992).
 3
-Absatz 2 aufgehoben durch Art. 13 des Ausstandsgesetzes vom 25. September 1977
-(RB 2.2321).
 
-2
+AB vom 10. September 2010
+SR 141.0
+RB 1.1101
+
+1
 
 1.4121
-Artikel 10
-Die kantonale Einbürgerungstaxe beträgt mindestens Fr. 500.— für Schweizerbürger und Fr. 1 000.— für Ausländer. Die jeweilige Höhe derselben wird
-durch den Landrat unter Berücksichtigung aller Verhältnisse nach freiem
-Ermessen festgesetzt. Die Taxe verfällt der Staatskasse.
-Artikel 11
-Bei Erteilung von Ehrenbürgerrechten, sowie in Fällen, wo sich der Bewerber um Land und Volk ausserordentlich verdient gemacht hat, können angemessene Erleichterungen oder Schenkung der Einbürgerungstaxe bei der
-Aufnahme in das Landrecht gewährt werden.
-Artikel 12
-Die Abweisung eines Bewerbers steht dem Landrat völlig frei. Sie bedarf
-keiner weitern Begründung.
-Artikel 13
-Mit der Abweisung eines Gesuches fällt auch das bereits erworbene Gemeindebürgerrecht dahin. Die bereits geleisteten Einbürgerungstaxen sind,
-abzüglich der Kanzleigebühren, den Bewerbern unverzüglich wieder zurückzuerstatten.
-Artikel 14
-1 Zur Erteilung des Gemeindebürgerrechtes ist nur die Bürger-Gemeinde-
+3. Abschnitt: Erwerb durch ordentliche Einbürgerung
+Artikel 4
 
-versammlung befugt.
-Bedingungen zur Aufnahme in ein Korporationsbürgerrecht werden
-ausschliesslich von der betreffenden Korporationsgemeinde festgestellt.
+Voraussetzungen
+a) Wohnsitzerfordernis
 
-2 Die
+Wer sich um die Erteilung des Kantons- und Gemeindebürgerrechts bewirbt,
+muss in den letzten fünf Jahren in der betreffenden Gemeinde ununterbrochen Wohnsitz haben.
+Artikel 5
 
-Artikel 15
-1 Ein Verzicht auf das Urner Landrecht ist schriftlich nebst den erforderli-
+b) Eignung
 
-chen Ausweisen dem Regierungsrate einzureichen, der demselben nur
-dann Folge gibt, wenn die bundesrechtlichen Voraussetzungen erfüllt sind
-(Bundesgesetz betr. Erwerbung des Schweizerbürgerrechts und den Verzicht auf dasselbe). 4
-2 Der Verzicht auf das Urner Landrecht zieht ohne weiteres den Verlust des
-Gemeindebürgerrechtes nach sich.
+1 Wer sich um die Erteilung des Kantons- und Gemeindebürgerrechts be-
+
+wirbt, muss hierzu geeignet sein.
+2 Geeignet ist insbesondere, wer:
+
+a) in die kommunalen, kantonalen und schweizerischen Verhältnissen
+eingegliedert ist;
+b) mit den Lebensgewohnheiten, Sitten und Gebräuchen vertraut ist;
+c) einen guten Leumund besitzt, die schweizerische Rechtsordnung
+beachtet und die innere und äussere Sicherheit der Schweiz nicht gefährdet;
+d) die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennt;
+e) ausreichende Kenntnisse der deutschen Sprache zur Verständigung mit
+Behörden, Mitbürgerinnen und Mitbürgern besitzt;
+f) geordnete finanzielle Verhältnisse aufweist.
+3 Der Situation von Personen, welche die Eignungsvoraussetzungen von
+Absatz 2 Buchstabe e und f aus psychischen oder physischen Gründen
+nicht erfüllen können, ist angemessen Rechnung zu tragen.
+4 Der Landrat erlässt durch Verordnung nähere Bestimmungen über die
+Eignungsvoraussetzungen.
+Artikel 6
+
+Gesuch
+
+Das Gesuch um Erteilung des Gemeinde- und Kantonsbürgerrechts ist bei
+der zuständigen kantonalen Amtsstelle 4 einzureichen.
+Artikel 7
+
+Mitwirkungspflicht
+
+Die gesuchstellende Person ist verpflichtet, den zuständigen kantonalen
+und gemeindlichen Behörden über alles, was für den Einbürgerungsentscheid massgebend sein kann, wahrheitsgetreu und vollständig
+Auskunft zu geben.
 
 ___________
 4
 
-Jetzt BG vom 29. September 1952 über Erwerb und Verlust des Schweizerbürgerrechts
+Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
 
-3
+2
 
 1.4121
-Artikel 16
-1 Dieses Gesetz tritt nach Annahme in der Volksabstimmung sofort in Kraft
+Artikel 8
 
-und ist in die Gesetzessammlung aufzunehmen.
+Bearbeitung von Personendaten
 
-2 ... 5
+1 Die zuständigen kantonalen und gemeindlichen Behörden können für die
 
+Erfüllung ihrer Aufgaben nach diesem Gesetz Personendaten bearbeiten,
+einschliesslich der Persönlichkeitsprofile und der besonders geschützten
+Personendaten über:
+a) religiöse Ansichten;
+b) politische Tätigkeiten;
+c) Gesundheit;
+d) Beachtung von familienrechtlichen Unterhaltspflichten;
+e) Massnahmen der sozialen Hilfe;
+f) Betreibungs- und Konkursverfahren;
+g) Steuerakten, insbesondere Steuerrückstände und Steuerstrafen;
+h) administrative oder strafrechtliche Verfolgungen und Sanktionen;
+i) schulisches Verhalten.
+2 Kantonale und gemeindliche Behörden sind ermächtigt und verpflichtet,
+die dafür erforderlichen Auskünfte zu erteilen.
+3 Die kantonalen und gemeindlichen Behörden, die sich mit Bürgerrechtsangelegenheiten befassen, sind ermächtigt, sich gegenseitig und den
+zuständigen Stellen des Bundes alle Personendaten bekannt zu geben, die
+zur Erfüllung dieser Aufgabe notwendig sind.
+4 Im Übrigen gelten die Bestimmungen des Gesetzes über den Schutz von
+Personendaten 5 .
+Artikel 9
+
+Erteilung des Gemeindebürgerrechts
+a) Zuständige Gemeindebehörde
+
+1 Soweit
+
+das Recht der Gemeinde nichts anderes bestimmt, ist die Gemeindeversammlung (offene Dorfgemeinde) für die Erteilung des Gemeindebürgerrechts zuständig.
+2 Das Recht der Gemeinde kann die Zuständigkeit zur Erteilung des Gemeindebürgerrechts dem Gemeinderat oder einer besonderen Bürgerrechtskommission übertragen.
+3 Die Bürgerrechtskommission besteht aus einem Mitglied des Gemeinderats als Präsidentin oder Präsident und mindestens vier weiteren von
+der Gemeindeversammlung gewählten Mitgliedern. Sie handelt nach den
+Regeln der Verordnung über die Verwaltungsrechtspflege 6 .
+Artikel 10
+
+b) Beschlussfassung durch die Gemeindeversammlung
+
+1 Der Antrag des Gemeinderats an die Gemeindeversammlung zum Einbür-
+
+gerungsgesuch gilt als angenommen, wenn aus der Versammlungsmitte
 ___________
 5
+6
 
-Aufhebung alten Rechts
+RB 2.2511
+RB 2.2345
+
+3
+
+1.4121
+kein Gegenantrag gestellt wird, wenn sich der Gegenantrag als unzulässig
+erweist oder wenn er abgelehnt wird.
+2 Gegenanträge sind zulässig und werden zur Abstimmung gebracht, wenn
+sie:
+a) begründet sind und die Begründung sich auf gesetzliche Einbürgerungsvoraussetzungen bezieht, zu deren Beurteilung die Gemeinde zuständig
+ist;
+b) nicht gegen verfassungsmässige Rechte verstossen;
+c) sich auf konkrete Gesuche oder Personen beziehen.
+Artikel 11
+
+Erteilung des Kantonsbürgerrechts
+
+Der Regierungsrat entscheidet über die Erteilung des Kantonsbürgerrechts,
+wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Gemeindebürgerrecht erteilt ist.
+Artikel 12
+
+Ehrenbürgerrecht
+
+1 Personen, die sich um die Öffentlichkeit besonders verdient gemacht ha-
+
+ben, kann das Ehrenbürgerrecht erteilt werden.
+2 Die Gemeindeversammlung erteilt das Ehrenbürgerrecht der Gemeinde,
+
+soweit das Gemeinderecht nichts anderes bestimmt. Der Landrat erteilt das
+Ehrenbürgerrecht des Kantons.
+3 Das Ehrenbürgerrecht hat nicht die Rechtswirkungen einer ordentlichen
+Einbürgerung.
+4. Abschnitt:
+
+Entlassung aus dem Bürgerrecht
+
+Artikel 13
+Der Gemeinderat hat die gesuchstellende Person aus dem Gemeindebürgerrecht zu entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde
+besitzt. Mit diesem Entscheid verliert die gesuchstellende Person auch das
+Kantonsbürgerrecht, soweit sie das Gemeindebürgerrecht in einem anderen
+Kanton besitzt.
 
 4
+
+1.4121
+5. Abschnitt:
+
+Rechtspflege, Gebühren
+
+Artikel 14
+
+Rechtspflege
+
+1 Entscheide
+
+und Verfügungen, die sich auf dieses Gesetz stützen, sind
+nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 7 anfechtbar.
+2 Der Entscheid der Einbürgerungskommission ist direkt beim Regierungsrat
+anfechtbar.
+Artikel 15
+
+Gebühren
+
+Die Gebühren für Entscheidungen und Verfügungen nach diesem Gesetz
+richten sich nach der Gebührenverordnung 8 und dem Gebührenreglement 9 .
+6. Abschnitt:
+
+Schlussbestimmungen
+
+Artikel 16
+
+Vollzug
+
+1 Soweit dieses Gesetz nicht den Landrat beauftragt, nähere Bestimmungen
+
+zu erlassen, vollzieht der Regierungsrat dieses Gesetz. Er erlässt dazu die
+erforderlichen Bestimmungen in einem Reglement.
+2 Er bestimmt das Gemeindebürgerrecht für Personen, die nach Artikel 29
+des Bundesgesetzes über den Erwerb und den Verlust des Schweizer Bürgerrechts 10 erleichtert eingebürgert werden.
+Artikel 17
+
+Aufhebung bisherigen Rechts
+
+Das Gesetz vom 5. Mai 1935 über den Erwerb des Landrechtes des Kantons Uri 11 wird aufgehoben.
+Artikel 18
+
+Änderung bisherigen Rechts
+
+Die Änderungen wurden in den entsprechenden Erlass eingefügt.
+Artikel 19
+
+Übergangsrecht
+
+Die bei Inkrafttreten dieses Gesetzes hängigen Einbürgerungsgesuche werden nach neuem Recht beurteilt.
+___________
+7
+
+RB 2.2345
+RB 3.2512
+9
+RB 3.2521
+10
+SR 141.0
+11
+RB 1.4121
+8
+
+5
+
+1.4121
+Artikel 20
+
+Inkrafttreten
+
+1 Dieses Gesetz unterliegt der Volksabstimmung. Es wird dem Volk gleich-
+
+zeitig mit der entsprechenden Änderung der Verfassung des Kantons Uri
+zur Abstimmung unterbreitet. Wird diese abgelehnt, so fällt es dahin.
+2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 12 .
+Im Namen des Volkes
+Der Landammann: Markus Züst
+Der Kanzleidirektor: Dr. Peter Huber
+
+___________
+12
+
+Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 24. Dezember 2010).
+
+6
