@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "821.01"
 title: "LOI sur la prévention et le règlement des conflits collectifs"
 lang: "fr"
-version: "2004-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c719e47e-e148-4eef-b5a6-c950bb5dac6b/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/821.01?id=61e76fd4-a1e9-438c-bb88-43c163ffdddd"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23743"
 format: "portal-html"
 ---
@@ -39,7 +39,7 @@ décrète
 
 <sup>3</sup> Sont réputés conflits collectifs de travail les différends qui surgissent entre un ou plusieurs employeurs ou leurs associations d'une part et les syndicats ou des groupes de travailleurs d'autre part, notamment sur les conditions de travail, les licenciements collectifs et sur l'interprétation et l'exécution de conventions collectives ou de contrats-types de travail.
 
-<sup>4</sup> Le Département de l'économie (ci-après : le département) peut, dans le même domaine d'activité, charger l'office de remplir d'autres tâches.
+<sup>4</sup> Le Département de l'économie (ci-après : le département)[^1] peut, dans le même domaine d'activité, charger l'office de remplir d'autres tâches.
 
 <sup>5</sup> L'office décline sa compétence lorsque le conflit ressortit à un organe de conciliation ou d'arbitrage institué par la législation fédérale.
 
@@ -130,11 +130,11 @@ décrète
 
 <sup>1</sup> L'office est composé, en principe, du président, d'un assesseur employeur et d'un assesseur travailleur, tous deux désignés par les parties.
 
-###### Art. 16 Instruction[^1]
+###### Art. 16 Instruction[^2]
 
 <sup>1</sup> L'office entend les parties ensemble ou séparément.
 
-<sup>2</sup> Il peut exiger la production de toutes pièces, entendre tous témoins ou experts, procéder à une inspection locale ou ordonner toutes autres mesures d'instruction qu'il juge nécessaires. Le titre VII du livre premier du Code de procédure civile est applicable par analogie.
+<sup>2</sup> Il peut exiger la production de toutes pièces, entendre tous témoins ou experts, procéder à une inspection locale ou ordonner toutes autres mesures d'instruction qu'il juge nécessaires. Les articles 150 à 193 du Code de procédure civile suisse[^3] sont applicables par analogie.
 
 <sup>3</sup> Il décide quelles pièces sont communiquées aux parties en accord avec ces dernières.
 
@@ -163,9 +163,9 @@ décrète
 
 <sup>3</sup> Le président et les assesseurs ne peuvent, pendant toute la durée de leur mandat, représenter ou assister une partie devant l'office.
 
-###### Art. 20 Récusation[^2]
+###### Art. 20 Récusation[^4]
 
-<sup>1</sup> Les motifs de récusation sont ceux prévus par le Code de procédure civile.
+<sup>1</sup> Les motifs de récusation sont ceux prévus par le Code de procédure civile suisse[^3] .
 
 ###### Art. 21 Obligation de comparaître
 
@@ -197,7 +197,7 @@ décrète
 
 <sup>1</sup> Le tribunal arbitral est composé de trois arbitres, soit le président de l'office, ou à son défaut l'un de ses vice-présidents, et deux arbitres choisis parmi les assesseurs par chacune des parties.
 
-<sup>2</sup> Si l'une des parties omet de désigner son arbitre dans le délai imparti, ce dernier est nommé conformément aux dispositions du Concordat intercantonal sur l'arbitrage[^3] .
+<sup>2</sup> Si l'une des parties omet de désigner son arbitre dans le délai imparti, ce dernier est nommé conformément aux dispositions du Concordat intercantonal sur l'arbitrage .
 
 <sup>3</sup> Les parties peuvent demander l'arbitrage du président seul.
 
@@ -225,7 +225,7 @@ décrète
 
 ###### Art. 31 Concordat intercantonal sur l'arbitrage
 
-<sup>1</sup> Pour le surplus, les dispositions du Concordat intercantonal sur l'arbitrage[^3] sont applicables.
+<sup>1</sup> Pour le surplus, les dispositions du Concordat intercantonal sur l'arbitrage[^5] sont applicables.
 
 # Chapitre V Maintien de la paix
 
@@ -251,7 +251,7 @@ décrète
 
 <sup>1</sup> L'amende est prononcée par l'office.
 
-<sup>2</sup> La loi sur les contraventions[^4] est applicable.
+<sup>2</sup> La loi sur les contraventions[^6] est applicable.
 
 # Chapitre VII Dispositions abrogatoire et finale
 
@@ -261,12 +261,12 @@ décrète
 
 ###### Art. 38 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale[^5] et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale[^7] et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^2]: Historique: Modif. 1 du 16.12.2009 (Modification Art. 20; entrée en vigueur au 01.01.2011)
-[^3]: Concordat du 27.08.1969 sur l’arbitrage (BLV 278.91)
-[^4]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^6]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^7]: Voir l'organigramme de l'Etat de Vaud
+[^1]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^3]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^4]: Historique: Modif. 1 du 16.12.2009 (Modification Art. 20; entrée en vigueur au 01.01.2011)
+[^5]: Concordat du 27.08.1969 sur l’arbitrage (BLV 278.91)
+[^6]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^7]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
