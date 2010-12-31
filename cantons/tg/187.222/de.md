@@ -1,185 +1,166 @@
 ---
 jurisdiction: "TG"
 number: "187.222"
-title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Fortbildung und Studienurlaube"
+title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Weiterbildung und Studienurlaube"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/85895/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.222/versions/2424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17471"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.222
 
-Verordnung des Evangelischen Kirchenrates
-des Kantons Thurgau betreffend die Fortbildung
-und Studienurlaube
-vom 4. Oktober 2000
+Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Weiterbildung und Studienurlaube
 
-I. Allgemeines
-§ 1
-Fortbildungskurse und Studienurlaube sollen dazu dienen,
-– die Verbindung zwischen Praxis und Theorie zu erhalten und zu
-fördern,
-– vertiefte Kenntnisse für die Arbeit im entsprechenden kirchlichen
-Amt und für das Leben der Kirche in einer sich wandelnden Gesellschaft zu gewinnen, und
-– die Persönlichkeit der Amtsträgerin oder des Amtsträgers zu bereichern und zu festigen.
+vom 14.07.2010 (Stand 01.01.2011)
 
-Grundsatz
+# 1. Allgemeines
 
-II. Fortbildung
-§ 2
-1 Pfarrer, Pfarrerinnen, Diakone, Diakoninnen und weitere kirchliche
-Mitarbeiter und Mitarbeiterinnen in der Seelsorge oder Katechese sind
-verpflichtet, sich persönlich fortzubilden.
-2 Sie können innert zwei Jahren beitragsberechtigte Kurse von insgesamt
-zwei Wochen Dauer besuchen.
-3 Im Sinn der «Post Graduate-Ausbildung» kann der Kirchenrat im
-Einvernehmen mit dem Arbeitgeber für Pfarrer, Pfarrerinnen, Diakone
-oder Diakoninnen in den ersten fünf Jahren nach der Ordination den
-Besuch von höchstens sechs weiteren Kurstagen pro Jahr bewilligen.
-§ 3
-1 Der Kirchenrat kann landeskirchliche Fortbildungskurse durchführen
-sowie den Besuch bestimmter Kurse vorschreiben.
-2 Der Besuch von Kursen der Landeskirche ist unentgeltlich.
+###### § 1 Grundsatz
 
-1/2001
+<sup>1</sup> Weiterbildungskurse und Studienurlaube sollen dazu dienen,
 
-Fortbildungspflicht,
-Berechtigung
+- 1. die Verbindung zwischen Praxis und Theorie zu erhalten und zu fördern,
+- 2. vertiefte Kenntnisse für die Arbeit im entsprechenden kirchlichen Amt und für das Leben der Kirche in einer sich wandelnden Gesellschaft zu gewinnen und
+- 3. die Persönlichkeit der Amtsträgerin oder des Amtsträgers zu bereichern und zu festigen.
 
-Beitragsberechtigung
+###### § 2 Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt Pflicht und Anspruch auf Weiterbildung und Studienurlaube der ordinierten und von den Gemeinden gewählten oder angestellten Pfarrer, Pfarrerinnen, Diakone, Diakoninnen, der Verweser oder Verweserinnen sowie der vom Kirchenrat angestellten Mitarbeiter oder Mitarbeiterinnen der Landeskirche.
 
-187.222
+# 2. Weiterbildung
 
-Fortbildung und Studienurlaube – V des Evang. Kirchenrates
+###### § 3 Weiterbildungspflicht, Weiterbildungsanspruch
 
-3 Für die Teilnahme an Kursen im Sinne von § 1 können von der Landeskirche oder der Gemeinde Beiträge ausgerichtet werden.
-4 Der Kirchenrat entscheidet über die Gewährung von Beiträgen der
-Landeskirche.
+<sup>1</sup> Pfarrer, Pfarrerinnen, Diakone, Diakoninnen, Verweser, Verweserinnen und die landeskirchlichen Angestellten sind verpflichtet, sich fachlich und persönlich weiterzubilden.
 
-Beitragsgesuch,
-Kursbericht
+<sup>2</sup> Sie können, unabhängig von ihrem Beschäftigungsgrad, innert zwei Jahren beitragsberechtigte Kurse von insgesamt zwei Wochen Dauer besuchen.
 
-Kostenbeiträge
+<sup>3</sup> Im Teilamt Tätige können für die Abwesenheit den Anteil an Arbeitszeit in Anspruch nehmen, der ihrem Beschäftigungsgrad entspricht.
 
-Stellvertretungskosten
+<sup>4</sup> In den ersten Amtsjahren gelten für Pfarrer und Pfarrerinnen die Bestimmungen des Konkordats betreffend Weiterbildung in den ersten Amtsjahren (WEA).
 
-Grundausbildung,
-Weiterbildung
+###### § 4 Kurse der Landeskirche
 
-§ 4
-1 Wer an einem Kurs teilnehmen will, hat dies zuerst mit seiner vorgesetzten Behörde zu vereinbaren und die Stellvertretung zu regeln.
-2 Dem Kirchenrat sind spätestens zwei Monate vor Beginn des Kurses ein
-Gesuch mit Programm und Kostenangaben und innerhalb eines Monates
-nach Kursende die Abrechnung und ein kurzer Kursbericht unter Angabe
-des Veranstalters, des Programmes und der detaillierten Kurskosten einzureichen.
-§ 5
-1 Die Kursteilnehmerin oder der Kursteilnehmer übernimmt die Kosten für
-Reise und Kursmaterial sowie einen Selbstbehalt für Unterkunft und
-Verpflegung.
-2 Die Höhe des Selbstbehaltes sowie die Beitragszumessung für die
-Landeskirche und die Kirchgemeinde oder den Arbeitgeber werden im
-Reglement der Synode über die Taggelder und Entschädigungen in der
-Evangelischen Landeskirche des Kantons Thurgau 1) geregelt.
-§ 6
-Die Kirchgemeinde oder der Arbeitgeber übernimmt die Kosten für unumgängliche Stellvertretungen soweit keine interne Regelung möglich ist.
-§ 7
-1 Kurse im Rahmen der Grundausbildung fallen nicht unter die Bestimmungen dieser Verordnung.
-2 Länger als zwei Wochen dauernde Kurse oder die Grundausbildung für
-ein anderes Amt gelten als Weiterbildungskurse. Diese können vom
-Kirchenrat im Einvernehmen mit dem Arbeitgeber im gleichen Sinn wie
-die Fortbildungskurse bewilligt und unterstützt werden, sofern die Ausbildung dem Grundsatz von § 1 entspricht und im Interesse der Gemeinde
-oder der Landeskirche steht.
+<sup>1</sup> Der Kirchenrat kann Weiterbildungskurse durchführen sowie den Besuch bestimmter Kurse vorschreiben.
 
-1) 187.143
+<sup>2</sup> Der Besuch von landeskirchlichen Kursen, die vom Kirchenrat für obligatorisch erklärt wurden, ist unentgeltlich.
 
-2
+###### § 5 Beiträge
 
-1/2001
+<sup>1</sup> Für die Teilnahme an Kursen im Sinne von § 1 werden von der Landeskirche und der Kirchgemeinde Beiträge ausgerichtet.
 
-Fortbildung und Studienurlaube – V des Evang. Kirchenrates
+<sup>2</sup> Der Kirchenrat entscheidet über die Gewährung von Beiträgen der Landeskirche, die örtliche Aufsichtskommission über jene der Kirchgemeinde gemäss Verordnung der Synode über die Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau[^1].
 
-187.222
+<sup>3</sup> Für im Teilamt Tätige gilt derselbe Anspruch auf Beiträge wie für vollamtlich Tätige.
 
-III. Studienurlaube für Gemeindepfarrer und
-Gemeindepfarrerinnen
-§ 8
-Gemeindepfarrerinnen und Gemeindepfarrer haben für ihre Dienstjahre im
-Kanton Anspruch auf zwei bezahlte Studienurlaube, einen von höchstens
-sechs und einen weiteren von höchstens vier Monaten Dauer. Der erste
-Studienurlaub kann nach zehn Dienstjahren, der zweite nach mindestens
-weiteren zehn Dienstjahren bezogen werden, sofern die Tätigkeit in der
-betroffenen Gemeinde oder im gleichen Amt mindestens drei Jahre
-umfasst hat.
-§ 9
-1 Ein Studienurlaub kann spätestens fünf Jahre vor dem Erreichen des
-Pensionierungsalters angetreten werden.
-2 Der Studienurlaub ist grundsätzlich zusammenhängend zu beziehen. Bei
-einem Teilbezug verfällt der Rest. Über Ausnahmen entscheidet der
-Kirchenrat.
-§ 10
-1 Ein Urlaubsbegehren ist mit der Kirchenvorsteherschaft oder dem
-Arbeitgeber abzusprechen und vor Ende September des dem Urlaub
-vorausgehenden Jahres dem Kirchenrat anzumelden. Drei Monate vor
-Urlaubsbeginn sind dem Kirchenrat ein Plan für die Urlaubsgestaltung
-und eine von der Kirchenvorsteherschaft beziehungsweise vom Arbeitgeber genehmigte Regelung der Stellvertretung zu unterbreiten.
-2 Nach Abschluss des Studienurlaubes ist dem Kirchenrat und der
-Kirchenvorsteherschaft innerhalb von drei Monaten ein Bericht über den
-Verlauf und das Ergebnis des Studienurlaubes zuzustellen.
-§ 11
-1 Während des Studienurlaubes besteht Anrecht auf die volle Besoldung.
-2 Die Stellvertretungskosten und allfällige Kurskosten werden zwischen
-Landeskirche und Kirchgemeinde gemäss dem Reglement der Synode
-über Taggelder und Entschädigungen in der Evangelischen Landeskirche
-des Kantons Thurgau 1) aufgeteilt.
+###### § 6 Beitragsgesuch, Kursbericht
 
-Anspruch
+<sup>1</sup> Wer an einem Kurs teilnehmen will, hat spätestens zwei Monate vor Beginn des Kurses ein entsprechendes Gesuch mit Inhalts- und Kostenangabe an seine Aufsichtsbehörde und an den Kirchenrat einzureichen.
 
-Bezug
+<sup>2</sup> Die örtliche Behörde, bzw. im Fall der landeskirchlichen Angestellten der Kirchenrat, entscheidet über den Anspruch der Gesuchstellenden und über die Regelung der Stellvertretung.
 
-Vorgehen,
-Berichterstattung
+<sup>3</sup> Im Fall von inhaltlichen Mängeln des beantragten Kurses oder von Einseitigkeiten bei der Kursauswahl lehnt der Kirchenrat nach Rücksprache mit der örtlichen Aufsichtsbehörde ein Kursgesuch ab.
 
-Stellvertretungskosten,
-Kurskosten
+<sup>4</sup> Dem Kirchenrat ist innert Monatsfrist nach Kursende die Abrechnung und ein kurzer Kursbericht unter Angabe des Veranstalters, des Programmes und der detaillierten Kurskosten einzureichen. Eine Kopie des Kursberichts ist zur Kenntnis der örtlichen Behörde zuzustellen.
 
-1) 187.143
+###### § 7 Reisekosten, Kursmaterial, Selbstbehalt
 
-1/2001
+<sup>1</sup> Der Kursteilnehmer oder die Kursteilnehmerin übernimmt die Kosten für Reise und Kursmaterial sowie einen Selbstbehalt für Unterkunft und Verpflegung.
 
-3
+###### § 8 Stellvertretungskosten
 
-187.222
+<sup>1</sup> Die Kirchgemeinde, bzw. im Fall von landeskirchlichen Angestellten die Landeskirche, übernimmt die Kosten für Stellvertretungen, soweit keine interne Regelung möglich ist.
 
-Aufschub
+<sup>2</sup> Im Falle einer internen Regelung ist darauf zu achten, dass Mitarbeiter und Mitarbeiterinnen, die im Rahmen der Stellvertretung zusätzliche Aufgaben übernehmen, in andern Arbeitsbereichen entlastet werden.
 
-Übergangsbestimmung
+###### § 9 Langzeitweiterbildung
 
-Inkrafttreten
+<sup>1</sup> Länger als zwei Wochen dauernde Kurse können vom Kirchenrat im Einvernehmen mit dem Arbeitgeber im gleichen Sinn und mit der gleichen Maximaldauer wie die übrigen Weiterbildungskurse bewilligt und unterstützt werden, sofern die Weiterbildung dem Grundsatz von § 1 entspricht und im Interesse der Gemeinde oder der Landeskirche steht und die über die gesetzliche Maximaldauer hinausgehende Zeit im Rahmen der Freizeit oder eines unbezahlten Urlaubs eingesetzt werden kann.
 
-4
+# 3. Studienurlaube für Gemeindepfarrer und Gemeindepfarrerinnen, Diakone und Diakoninnen
 
-Fortbildung und Studienurlaube – V des Evang. Kirchenrates
+###### § 10 Anspruch
 
-§ 12
-1 Der Kirchenrat kann Urlaubsgesuche zurückstellen, wenn eine zu grosse
-Zahl der Begehren in einer Gegend die seelsorgerliche Betreuung gefährdet.
-2 In der Regel werden die Gesuche in der Reihenfolge ihres Eingangs
-genehmigt. Ausnahmen werden gemacht, wenn der Besuch eines Kurses
-für eine Kirchgemeinde oder die Landeskirche als besonders dringlich
-erscheint.
-3 Zurückgestellte Gesuche gelten als Anmeldungen für das folgende Jahr.
-§ 13
-Gesuche für die Gewährung eines Studienurlaubes im Jahre 2001 können
-bis spätestens 31. Dezember 2000 eingereicht werden. Für diese Gesuche
-gilt die alte Regelung.
-§ 14
-Diese Verordnung tritt auf den 1. Januar 2001 in Kraft und ersetzt die
-Verordnung betreffend die Fortbildung der Pfarrer, Diakone und weiterer
-kirchlicher Mitarbeiter und die Studienurlaube für Pfarrer vom 8. August
-1986.
+<sup>1</sup> Gemeindepfarrer und Gemeindepfarrerinnen haben für ihre Dienstjahre im Kanton Anspruch auf zwei bezahlte Studienurlaube, einen von höchstens sechs und einen weiteren von höchstens vier Monaten Dauer. Der erste Studienurlaub kann nach zehn Dienstjahren als gewählter oder angestellter Pfarrer bzw. gewählte oder angestellte Pfarrerin, der zweite nach mindestens weiteren zehn Dienstjahren bezogen werden, sofern die Tätigkeit in der betroffenen Gemeinde mindestens drei Jahre umfasst hat.
 
-1/2001
+<sup>2</sup> Diakone und Diakoninnen haben nach frühestens zehn Jahren Tätigkeit im Kanton als gewählte oder angestellte Diakone oder Diakoninnen Anspruch auf einen einmaligen Studienurlaub von höchstens 6 Monaten Dauer, sofern die Tätigkeit in der betroffenen Gemeinde mindestens drei Jahre umfasst hat.
+
+<sup>3</sup> Die Dauer von allfälligen Dienstjahren, die ein Pfarrer, eine Pfarrerin, ein Diakon oder eine Diakonin vor der Ordination in der Landeskirche tätig war, wird nicht angerechnet.
+
+###### § 11 Bezug
+
+<sup>1</sup> Ein Studienurlaub kann spätestens vor dem 58. Geburtstag angetreten werden.
+
+<sup>2</sup> Der Studienurlaub ist grundsätzlich zusammenhängend zu beziehen. Weiterbildungsangebote, die sich fraktioniert über einen Zeitraum erstrecken, der über die Zeit des Studienurlaubs hinausgeht, können als Teil des Studienurlaubs bewilligt werden, sofern sie im Interesse der Kirchgemeinde bzw. der Landeskirche liegen und die Erfüllung des Auftrags in der Zeit nach dem Studienurlaub nicht über Gebühr beeinträchtigen. Die Zeit des eigentlichen Studienurlaubs verkürzt sich um die Dauer der ausserhalb desselben liegenden Weiterbildungszeit inkl. Vor- und Nacharbeit. In den übrigen Fällen verfällt bei einem Teilbezug des Urlaubs der Rest.
+
+###### § 12 Vorgehen, Berichterstattung
+
+<sup>1</sup> Ein Urlaubsgesuch ist bis Ende August des dem Urlaub vorausgehenden Jahres der Aufsichtskommission und dem Kirchenrat einzureichen und unter Angabe der vorgesehenen Stellvertretungsregelung beim Kirchenrat anzumelden. Drei Monate vor Urlaubsbeginn ist dem Kirchenrat das Studienprogramm zu unterbreiten.
+
+<sup>2</sup> Der Kirchenrat entscheidet über den Anspruch der Gesuchstellenden und über das Studienprogramm.
+
+<sup>3</sup> Die örtliche Behörde regelt die Stellvertretung.
+
+<sup>4</sup> Nach Abschluss des Studienurlaubes ist dem Kirchenrat und der Kirchenvorsteherschaft innerhalb von drei Monaten ein Bericht über den Verlauf und das Ergebnis des Studienurlaubes zuzustellen.
+
+###### § 13 Besoldung, Stellvertretungs- und Kurskosten
+
+<sup>1</sup> Während des Studienurlaubes besteht Anspruch auf die volle Besoldung.
+
+<sup>2</sup> Die Stellvertretungskosten und allfällige Kurskosten werden zwischen Landeskirche und Kirchgemeinde gemäss der Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau[^2] aufgeteilt.
+
+###### § 14 Aufschub
+
+<sup>1</sup> Der Kirchenrat kann Urlaubsgesuche zurückstellen, wenn eine zu grosse Zahl der Begehren in einer Gegend die seelsorgliche oder diakonische Betreuung gefährdet oder wenn eine zu grosse Häufung von Gesuchen im selben Budgetjahr die Landeskirche über Gebühr beansprucht.
+
+<sup>2</sup> In der Regel werden die Gesuche in der Reihenfolge ihres Eingangs genehmigt. Ausnahmen werden gemacht, wenn der Besuch eines Kurses für eine Kirchgemeinde oder die Landeskirche als besonders dringlich erscheint.
+
+<sup>3</sup> Zurückgestellte Gesuche gelten als Anmeldungen für das folgende Jahr.
+
+# 4. Studienurlaube für leitende Angestellte der Landeskirche
+
+###### § 15 Bewilligung
+
+<sup>1</sup> Für leitende Angestellte der Landeskirche kann der Kirchenrat nach mindestens zehn Jahren Dienst in der Landeskirche einen einmaligen bezahlten Studienurlaub von höchstens sechs Monaten gewähren.
+
+<sup>2</sup> Massgebend für die Bewilligung eines solchen Begehrens bzw. für die Reihenfolge der Bewilligungen sind unter anderem die Dringlichkeit der vorgesehenen Studien im Blick auf die Erfüllung des landeskirchlichen Auftrags, die Sicherstellung der Stellvertretungen, die Anzahl Jahre im Dienst der Landeskirche sowie die finanziellen Möglichkeiten der Landeskirche.
+
+###### § 16 Bezug
+
+<sup>1</sup> Ein Studienurlaub kann spätestens vor dem 58. Geburtstag angetreten werden.
+
+<sup>2</sup> Ein Urlaubsgesuch ist vor Ende August des dem Urlaub vorausgehenden Jahres unter Angabe der vorgesehenen Stellvertretungsregelung und des Studienprogramms beim Kirchenrat einzureichen.
+
+<sup>3</sup> Nach Abschluss des Studienurlaubs ist dem Kirchenrat und der zuständigen Kommission innerhalb von drei Monaten ein Bericht über den Verlauf und das Ergebnis des Studienurlaubs zuzustellen.
+
+###### § 17 Splitting
+
+<sup>1</sup> Wo durch einen zusammenhängenden Bezug des Studienurlaubs die Regelung der Stellvertretung schwierig wird und unverantwortliche Lücken in der Wahrnehmung des Auftrags entstehen oder wo das spezifische Studienprogramm es erfordert, kann der Urlaub auf maximal drei nicht zusammenhängende Zeitspannen verteilt werden.
+
+###### § 18 Besoldung, Kurskosten
+
+<sup>1</sup> Während des Studienurlaubs besteht Anspruch auf die volle Besoldung.
+
+<sup>2</sup> Die Kosten für die Kurse, die vom Kirchenrat im Rahmen des eingereichten Plans bewilligt worden sind, werden gemäss der Verordnung der Synode über Entschädigungen von der Landeskirche[^3] vergütet.
+
+<sup>3</sup> Wo ein Gesuchsteller oder eine Gesuchstellerin ein Teilamt in einer Kirchgemeinde und ein zweites in der Landeskirche versieht, werden der Anspruch auf Studienurlaub und die Beteiligung an Kosten für Lohn, Stellvertretungen und Kurse grundsätzlich separat ermittelt.
+
+# 5. Schlussbestimmungen
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2011 in Kraft und ersetzt die Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Fortbildung und die Studienurlaube vom 4. Oktober 2000.
+
+32/2010
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 14.07.2010 | 01.01.2011 | Erstfassung | 32/2010 |
+
+[^1]: RB 187.143
+[^2]: RB 187.143
+[^3]: RB 187.143
