@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177688/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31627"
 format: "pdf"
 ---
@@ -70,11 +70,11 @@ Art. 7 Coordination et répartition des interventions
 1 La centrale coordonne et répartit les interventions des divers moyens, publics et privés, de transports sanitaires urgents :
 a) en veillant à ce que le moyen de transport mobilisé réponde par son équipement à la nature et à la gravité du cas;
 b) en donnant la priorité au véhicule disponible permettant d’assurer la prise en charge la plus rapide possible.
-2 Dans les cas très graves, la centrale met en oeuvre un cardiomobile, une ambulance médicalisée ou un hélicoptère.
+2 Dans les cas très graves, la centrale met en œuvre un cardiomobile, une ambulance médicalisée ou un hélicoptère.
 3 En cas de désincarcération, d’intoxication par matières dangereuses, d’irradiation, de feu, de noyade ou d’explosion, la centrale fait systématiquement appel aux ambulances du
 service d’incendie et de secours de la Ville de Genève. Lors de désincarcération, la présence d’un médecin est obligatoire.
-4 Les ambulances stationnées à l’aéroport de Genève interviennent dans le périmètre de l’aéroport, conformément à l’article 12. En outre, ces ambulances peuvent, le cas échéant, être
-mobilisées par la centrale en dehors du périmètre de l’aéroport en application de l’alinéa 1 du présent article.
+4 Les ambulances stationnées à l’Aéroport international de Genève interviennent dans le périmètre de l’aéroport, conformément à l’article 12. En outre, ces ambulances peuvent, le cas
+échéant, être mobilisées par la centrale en dehors du périmètre de l’aéroport en application de l’alinéa 1 du présent article.
 Art. 8 Responsabilité médicale
 Chaque service d’ambulances est placé sous la responsabilité d’un médecin répondant, titulaire d’un droit de pratique dans le canton et ayant l’expérience de l’urgence.
 Art. 9 Secret professionnel
@@ -94,7 +94,7 @@ c) un forfait par course fixé conformément aux principes posés par la législ
 médecin est facturée en sus.
 4 Chaque intervenant facture directement son intervention accompagnée du bon délivré par la centrale justifiant du caractère d’urgence de la course sanitaire effectuée.
 Art. 12 Aéroport international de Genève
-1 La présente loi ne définit pas l’organisation des transports ambulanciers sur le territoire de l’aéroport international de Genève.
+1 La présente loi ne définit pas l’organisation des transports ambulanciers sur le territoire de l’Aéroport international de Genève.
 
 2 Ceux-ci restent placés, dans le cadre des dispositions internationales et fédérales en la matière, sous la responsabilité de l’aéroport.
 Art. 13 Sanctions pour les agents publics
@@ -111,7 +111,8 @@ c) l’amende jusqu’à 50 000 F.
 d’exploitation.
 Art. 15 Procédure et recours
 1 La loi sur la procédure administrative, du 12 septembre 1985, est applicable.
-2 Le Tribunal administratif est compétent pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions d’exécution.
+2 La chambre administrative de la Cour de justice (7) est compétente pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions
+d’exécution.
 Art. 16(4)
 Art. 17 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
@@ -149,6 +150,7 @@ Entrée en vigueur
 17.11.2006
 18.05.2010
 02.07.2010
+01.01.2011
 
 01.09.2001
 28.02.2006
@@ -156,6 +158,7 @@ Entrée en vigueur
 27.01.2007
 18.05.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 4/a
@@ -164,3 +167,4 @@ Modifications :
 4. a. : 16
 5. n.t. : rectification selon 7C/1, B 2 05 (14/1)
 6. a. : 10/3
+7. n.t. : rectification selon 7C/1, B 2 05 (15/2)
