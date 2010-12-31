@@ -4,22 +4,27 @@ sr: "831.192.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/3442_3442_3442"
 title: "Verordnung vom 2. Dezember 1996 über die Verwaltung der Ausgleichsfonds der Alters- und Hinterlassenenversicherung, der Invalidenversicherung und der Erwerbsersatzordnung (Verordnung über die Verwaltung der Ausgleichsfonds der AHV, IV und EO)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3442_3442_3442/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3442_3442_3442-20080101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3442_3442_3442/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3442_3442_3442-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Verwaltung des Ausgleichsfonds
-der Alters- und Hinterlassenenversicherung
-
 831.192.1
-
-vom 2. Dezember 1996 (Stand am 1. Januar 2008)
+Verordnung
+über die Verwaltung der Ausgleichsfonds
+der Alters- und Hinterlassenenversicherung, der
+Invalidenversicherung und der Erwerbsersatzordnung
+(Verordnung über die Verwaltung der Ausgleichsfonds der AHV, IV
+und EO)1
+vom 2. Dezember 1996 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 109 Absatz 2 des Bundesgesetzes vom 29. Dezember 19461
+gestützt auf Artikel 109 Absatz 2 des Bundesgesetzes vom 20. Dezember 19462
 über die Alters- und Hinterlassenenversicherung (AHVG),
+auf Artikel 79a des Bundesgesetzes vom 19. Juni 19593 über die
+Invalidenversicherung (IVG) und
+auf Artikel 28 Absatz 4 des Bundesgesetzes vom 25. September 19524 über
+den Erwerbsersatz für Dienstleistende und bei Mutterschaft (EOG),5
 verordnet:
 
 1. Kapitel: Organe
@@ -30,15 +35,42 @@ Wahl
 
 1 Der Bundesrat wählt auf Antrag der Eidgenössischen Kommission für die Alters-,
 
-Hinterlassenen- und Invalidenversicherung den Verwaltungsrat des Ausgleichsfonds
-der Alters- und Hinterlassenenversicherung (AHV). Die Amtsdauer beträgt vier
-Jahre.
-2 Der Verwaltungsrat zählt 11 Mitglieder.2 Der Bundesrat bezeichnet den Präsidenten oder die Präsidentin sowie den Vizepräsidenten oder die Vizepräsidentin.
-3 An den Verhandlungen des Verwaltungsrates nehmen je ein Vertreter oder eine
+Hinterlassenen- und Invalidenversicherung den gemeinsamen Verwaltungsrat der
+Ausgleichsfonds der Alters- und Hinterlassenenversicherung, der Invalidenversicherung und der Erwerbsersatzordnung (Verwaltungsrat). Die Amtsdauer beträgt vier
+Jahre.6
+2 Der Verwaltungsrat zählt 11 Mitglieder.7 Der Bundesrat bezeichnet den Präsidenten oder die Präsidentin sowie den Vizepräsidenten oder die Vizepräsidentin.
 
-Vertreterin des Bundesamtes für Sozialversicherung und der Eidgenössischen
-Finanzverwaltung mit beratender Stimme teil.
-Art. 2
+AS 1996 3442
+1
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+2
+SR 831.10
+3
+SR 831.20
+4
+SR 834.1
+5
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+6
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+7
+Fassung gemäss Ziff. II 10 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+
+1
+
+831.192.1
+
+Alters- und Hinterlassenenversicherung
+
+3 An den Sitzungen des Verwaltungsrates nehmen zwei Vertreter oder Vertreterin-
+
+nen des Bundesamtes für Sozialversicherungen (BSV) und ein Vertreter oder eine
+Vertreterin der Eidgenössischen Finanzverwaltung mit beratender Stimme teil.8
+Art. 29
 
 Aufgaben
 
@@ -46,77 +78,68 @@ Aufgaben
 
 a.
 
-den Ausgleichsfonds der Alters- und Hinterlassenenversicherung (Art. 107
-AHVG) mit der Rechnung der Invalidenversicherung (Art. 79 des BG vom
-19. Juni 19593 über die Invalidenversicherung);
+den Ausgleichsfonds der Alters- und Hinterlassenenversicherung (AHVAusgleichsfonds; Art. 107 AHVG);
 
 b.
 
-den Ausgleichsfonds der Erwerbsersatzordnung (Art. 28 des Erwerbsersatzgesetzes vom 25. Sept. 19524);
+den Ausgleichsfonds der Invalidenversicherung (IV-Ausgleichsfonds;
+Art. 79 IVG und Art. 1 des BG vom 13. Juni 200810 über die Sanierung der
+Invalidenversicherung);
 
-AS 1996 3442
-SR 831.10
-1
-2
-Fassung gemäss Ziff. II 10 der V vom 12. Sept. 2007 über die Aufhebung und
-Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-SR 831.20
-3
-4
-SR 834.1
-
-1
-
-831.192.1
 c.
 
-Alters- und Hinterlassenenversicherung
+den Ausgleichsfonds der Erwerbsersatzordnung (EO-Ausgleichsfonds;
+Art. 28 EOG);
 
-die Anlage der von der Aufsichtskommission für den Ausgleichsfonds der
-Arbeitslosenversicherung bestimmten Teile des Fondsvermögens.
-
-2 Der Verwaltungsrat legt die Ziele und Grundsätze, die Durchführung und Über-
-
-wachung der Vermögensanlage so fest, dass er seine Führungsaufgabe vollumfänglich wahrnehmen kann und dass die Anforderungen an Sicherheit, Rentabilität und
-Liquidität der Anlagen erfüllt werden.
-3 Der Verwaltungsrat:
+2 Der Verwaltungsrat hat folgende Aufgaben:
 
 a.
 
-erlässt Richtlinien für die Vermögensanlage;
+Er legt die Gesamtorganisation der Ausgleichsfonds fest.
 
 b.
 
-legt die Gesamtorganisation des Ausgleichsfonds fest;
+Er bewilligt den Personaletat der Geschäftsstelle.
 
-bbis.5bewilligt den Personaletat der Geschäftsstelle;
 c.
 
-stellt die Zahlungsbereitschaft sicher;
+Er bewilligt das Budget für die Verwaltungsausgaben der Ausgleichsfonds.
 
 d.
 
-bezeichnet die Mitglieder des Verwaltungsratsausschusses;
+Er bezeichnet die Mitglieder des Verwaltungsratsausschusses.
 
 e.
 
-erteilt dem Verwaltungsratsausschuss und dem Geschäftsführer oder der
-Geschäftsführerin die erforderlichen Weisungen;
+Er erteilt dem Verwaltungsratsausschuss und der Geschäftsleiterin oder dem
+Geschäftsleiter die erforderlichen Weisungen.
 
 f.
 
-beaufsichtigt die gesamte Anlagetätigkeit;
+Er erlässt die Richtlinien für die Vermögensanlage.
 
-fbis.6 bewilligt das Budget für die Verwaltungsausgaben des Ausgleichsfonds;
 g.
 
-legt die Jahresrechnung vor und erstattet den Jahresbericht;
+Er stellt die Zahlungsbereitschaft sicher.
 
 h.
 
-orientiert gemeinsam mit dem Bundesamt für Sozialversicherung die Öffentlichkeit über die finanzielle Lage der Sozialwerke.
+Er überwacht die gesamte Anlagetätigkeit.
 
+i.
+
+Er erstattet den Jahresbericht und legt die Jahresrechnungen der Ausgleichsfonds vor.
+
+j.
+
+Er orientiert zusammen mit dem BSV die Öffentlichkeit über die finanzielle
+Lage der Ausgleichsfonds.
+
+3 Er legt die Ziele, Grundsätze, Durchführung und Überwachung der Vermögensan-
+
+lage so fest, dass er seine Führungsaufgabe vollumfänglich wahrnehmen kann und
+dass die Anforderungen an Sicherheit, Rentabilität und Liquidität der Anlagen erfüllt
+werden.
 Art. 3
 
 Verfahren
@@ -126,33 +149,31 @@ Verfahren
 Präsident oder die Präsidentin beruft den Verwaltungsrat ein, wenn die
 Geschäfte es erfordern oder mindestens drei Mitglieder es verlangen.
 
+8
+9
+10
+
+2
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+SR 831.27
+
+Verwaltung des Ausgleichsfonds
+
+831.192.1
+
 2 Der Verwaltungsrat ist beschlussfähig, wenn mindestens sieben Mitglieder anwe-
 
-send sind.7 Die Beschlüsse werden mit absoluter Mehrheit gefasst. Der Präsident
+send sind.11 Die Beschlüsse werden mit absoluter Mehrheit gefasst. Der Präsident
 oder die Präsidentin stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
 3 In
 
 dringlichen Fällen kann der Präsident oder die Präsidentin Abstimmungen
 schriftlich oder telefonisch durchführen. Solche Beschlüsse werden in das Protokoll
 der nächsten Sitzung aufgenommen. Absatz 2 gilt sinngemäss.
-
-5
-6
-7
-
-2
-
-Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-Fassung gemäss Ziff. II 10 der V vom 12. Sept. 2007 über die Aufhebung und
-Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-
-Verwaltung des Ausgleichsfonds
-
-831.192.1
 
 2. Abschnitt: Verwaltungsratsausschuss
 Art. 4
@@ -162,10 +183,10 @@ Zusammensetzung
 1 Der Verwaltungsratsausschuss besteht aus dem Präsidenten oder der Präsidentin,
 
 dem Vizepräsidenten oder der Vizepräsidentin sowie mindestens drei weiteren Mitgliedern des Verwaltungsrates.
-2 An den Verhandlungen des Verwaltungsratsausschusses nehmen je ein Vertreter
+2 An den Sitzungen des Verwaltungsratsausschusses nehmen zwei Vertreter oder
 
-des Bundesamtes für Sozialversicherung und der Eidgenössischen Finanzverwaltung
-mit beratender Stimme teil.
+Vertreterinnen des BSV und ein Vertreter oder eine Vertreterin der Eidgenössischen
+Finanzverwaltung mit beratender Stimme teil.12
 Art. 5
 
 Aufgaben
@@ -187,31 +208,14 @@ Verfahren
 der anwesend ist.
 3 Er fasst seine Beschlüsse nach dem gleichen Verfahren wie der Verwaltungsrat.
 
-3. Abschnitt: Geschäftsstelle
-Art. 78
+11
 
-Stellung
+12
 
-Die Geschäftsstelle untersteht dem Verwaltungsrat.
-Art. 7a9
-
-Personal
-
-1 Der Verwaltungsrat bestellt den Geschäftsführer oder die Geschäftsführerin.
-2 Der Geschäftsführer oder die Geschäftsführerin stellt das übrige Personal im Ein-
-
-vernehmen mit dem Verwaltungsratsausschuss an. Er oder sie ist für die Begründung
-und die Auflösung des Dienstverhältnisses des Personals zuständig.
-3 Das Dienstverhältnis des Personals der Geschäftsstelle richtet sich nach der Perso-
-
-nalgesetzgebung des Bundes.
-8
-9
-
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
+Fassung gemäss Ziff. II 10 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
 
 3
 
@@ -219,6 +223,27 @@ Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
 
 Alters- und Hinterlassenenversicherung
 
+3. Abschnitt: Geschäftsstelle
+Art. 713
+
+Stellung
+
+Die Geschäftsstelle untersteht dem Verwaltungsrat.
+Art. 7a14
+
+Personal
+
+1 Der Verwaltungsrat ist für die Begründung, Änderung und Auflösung der Arbeits-
+
+verhältnisse der Geschäftsleiterin oder des Geschäftsleiters und deren Stellvertretung
+und der anderen Mitglieder der Geschäftsleitung zuständig.15
+2 Die Geschäftsleiterin oder der Geschäftsleiter und das im betreffenden Fall ver-
+
+antwortliche Mitglied der Geschäftsleitung sind für die Begründung, Änderung und
+Auflösung der Arbeitsverhältnisse des übrigen Personals zuständig.16
+3 Das Dienstverhältnis des Personals der Geschäftsstelle richtet sich nach der Perso-
+
+nalgesetzgebung des Bundes.
 4 Der Verwaltungsrat kann zwecks Gewinnung und Erhaltung von besonders qualifi-
 
 ziertem Personal mit Einwilligung des Eidgenössischen Finanzdepartementes für
@@ -226,33 +251,58 @@ einzelne Personen von der Klassifizierung einer Stelle abweichen und die Beförd
 dies erfordern.
 Art. 8
 
-Aufgaben des Geschäftsführers oder der Geschäftsführerin10
+Aufgaben des Geschäftsleiters oder der Geschäftsleiterin17
 
-1 Der Geschäftsführer oder die Geschäftsführerin:
+1 Die Geschäftsleiterin oder der Geschäftsleiter:
 
-a.
-
-führt die Geschäftsstelle aufgrund eines vom Verwaltungsrat vorgegebenen
-Pflichtenheftes;
-
+a.18 führt zusammen mit den übrigen Mitgliedern der Geschäftsleitung die
+Geschäftsstelle aufgrund eines vom Verwaltungsrat vorgegebenen Pflichtenheftes;
 b.
 
 bereitet gemeinsam mit dem Präsidenten oder der Präsidentin die Geschäfte
 des Verwaltungsrates und des Verwaltungsratsausschusses vor;
 
-bbis.11 erstellt gemeinsam mit dem Präsidenten oder der Präsidentin das Budget
-für die Verwaltungsausgaben des Ausgleichsfonds;
+bbis.19 erstellt gemeinsam mit dem Präsidenten oder der Präsidentin das Budget
+für die Verwaltungsausgaben der Ausgleichsfonds20;
+13
+14
+15
+16
+17
+18
+19
+20
+
+4
+
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1580).
+Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1580).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Ausdruck gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1580).
+Ausdruck gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Verwaltung des Ausgleichsfonds
+
 c.
+
+831.192.1
 
 ist für den Vollzug der Beschlüsse des Verwaltungsrates und des Verwaltungsratsausschusses verantwortlich;
 
-d.
-
-vertritt in Absprache mit dem Präsidenten oder der Präsidentin den AHVAusgleichsfonds gegen aussen.
-
-1bis Der Geschäftsführer oder die Geschäftsführerin führt die Geschäfte nach den
-Weisungen des Verwaltungsrates und des Verwaltungsratsausschusses.12
-2 Der Geschäftsführer oder die Geschäftsführerin hat an den Sitzungen von Verwal-
+d.21 vertritt in Absprache mit der Präsidentin oder dem Präsidenten des Verwaltungsrates die Ausgleichsfonds gegen aussen.
+1bis Der Geschäftsleiter oder die Geschäftsleiterin führt die Geschäfte nach den Weisungen des Verwaltungsrates und des Verwaltungsratsausschusses.22
+2 Der Geschäftsleiter oder die Geschäftsleiterin hat an den Sitzungen von Verwal-
 
 tungsrat und Verwaltungsratsausschuss beratende Stimme.
 
@@ -265,97 +315,75 @@ Inspektorat der Zentralen Ausgleichsstelle mit der Durchführung einzelner Prüf
 
 2 Sie berichtet dem Bundesrat und dem Verwaltungsrat über die Prüfungsergebnisse.
 
-10
-11
-12
-
-4
-
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-
-Verwaltung des Ausgleichsfonds
-
-831.192.1
-
 5. Abschnitt: Fachausschüsse und aussenstehende Fachleute
 Art. 10
 Der Verwaltungsrat kann Fachausschüsse bestellen und aussenstehende Fachleute
 beiziehen.
 
-2. Kapitel: Rechnungswesen
-Art. 11
+6. Abschnitt:23 Vertretungsbefugnisse gegenüber Dritten
+Art. 10bis
+Die Organe der Ausgleichsfonds handeln und verpflichten sich gegenüber Dritten in
+der Regel für die drei Ausgleichsfonds gemeinsam. Erfordern es die Umstände, so
+können die Organe gegenüber Dritten auch nur für einen einzelnen oder für zwei
+Ausgleichsfonds handeln oder sich verpflichten.
 
-Rechnungsführung
+21
+22
+23
 
-1 Die Ausgleichsfonds werden gemeinsam verwaltet.
-2 Die Rechnung enthält alle erforderlichen Angaben für die Aufsicht des Bundes und
-
-die Tätigkeit der Fondsorgane.
-3 Die Betriebsrechnungen und Kapitalkonten von AHV, IV und EO werden getrennt
-
-geführt. Die Anlagen, Geldmittel, Kontokorrente und Abgrenzungskonten werden
-gemeinsam ausgewiesen.
-4 Die
-
-Beiträge der Versicherten und der Arbeitgeber oder der Arbeitgeberinnen
-sowie der Ertrag der Anlagen werden gesamthaft in der Betriebsrechnung der AHV
-verbucht. Die Anteile der IV und der EO werden monatlich auf die einzelnen
-Betriebsrechnungen übertragen. Der Ertrag der Anlagen wird entsprechend dem
-durchschnittlichen Stand der Kapitalkonten aufgeteilt. Kredite des Ausgleichsfonds
-an einzelne Sozialwerke sind zu Marktbedingungen zu verzinsen.13
-
-5 Der Verwaltungsrat bestimmt im Einvernehmen mit dem Bundesamt für Sozialver-
-
-sicherung und der Zentralen Ausgleichsstelle die Gliederung der Bilanz.
-6 Die Jahresrechnung gibt Auskunft über die Nominal- und Marktwerte der Anlagen.
-7 Der Verwaltungsrat kann eine Bewertungsreserve bilden.
-
-Art. 1214
-
-Zahlungsverkehr
-
-Der Zahlungsverkehr wird über die Schweizerische Nationalbank, die Verarbeitungszentren des Geschäftsbereiches Postfinance der Schweizerischen Post, das Eidgenössische Finanz- und Rechnungswesen sowie über vom Verwaltungsrat
-bestimmte Banken in der Schweiz abgewickelt.
-Art. 13
-
-Monatsausweise
-
-Für AHV, IV und EO werden auf jedes Monatsende die Betriebsrechnung und die
-Bilanz erstellt.
-
-13
-14
-
-Vierter Satz eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1580).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
 
 5
 
 831.192.1
-Art. 14
 
 Alters- und Hinterlassenenversicherung
 
-Jahresrechnung
+2. Kapitel: Rechnungswesen
+Art. 1124
 
-1 Die Jahresrechnung wird auf Jahresende abgeschlossen.
-2 Der Bericht des Verwaltungsrates enthält:
+Rechnungsführung
+
+1 Die Ausgleichsfonds werden gemeinsam verwaltet.
+2 Die
+
+Bilanzen und Betriebsrechnungen der Ausgleichsfonds werden getrennt
+geführt.
+
+3 Die Anlagen und flüssigen Mittel werden gemeinsam bewirtschaftet. Der Anteil
+
+jedes Ausgleichsfonds wird monatlich nach einem von den zuständigen Organen
+festgelegten Verteilschlüssel in den drei Bilanzen und Betriebsrechnungen ausgewiesen. Die Querfinanzierung zwischen den Ausgleichsfonds ist untersagt, ausgenommen sind kurzfristige Geldflüsse in der Tresorerie.
+4 Der Verwaltungsrat kann eine Bewertungsreserve bilden.
+
+Art. 1225
+Art. 1326
+
+Monatsrechnungen
+
+Für die Ausgleichsfonds werden auf jedes Monatsende je eine Betriebsrechnung und
+Bilanz erstellt.
+Art. 1427
+
+Jahresbericht und Jahresrechnungen
+
+1 Der Jahresbericht des Verwaltungsrates wird auf Ende des Kalenderjahres abge-
+
+schlossen.
+2 Er enthält:
 
 a.
 
-die Bilanz und die Betriebsrechnungen;
+die Jahresrechnungen (Bilanzen und Betriebsrechnungen) der Ausgleichsfonds;
 
 b.
 
-den Ausweis über die Kapitalanlagen und den Bericht über die Entwicklung
-der Anlagen;
+Angaben über den Bestand und die Entwicklung der Anlagen;
 
 c.
 
@@ -365,12 +393,41 @@ d.
 
 den Bericht der Revisionsstelle.
 
+e.
+
+alle weiteren für die Aufsicht des Bundes und die Tätigkeit der Organe
+erforderlichen Angaben.
+
+3 Der Verwaltungsrat bestimmt im Einvernehmen mit dem BSV und der Zentralen
+
+Ausgleichsstelle die Gliederung der Jahresrechnungen.
+4 Die Jahresrechnungen geben Auskunft über die Marktwerte der Anlagen.
+24
+25
+26
+27
+
+6
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Aufgehoben durch Ziff. I der V vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5089).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+
+Verwaltung des Ausgleichsfonds
+
+831.192.1
+
 3. Kapitel: Administrative Bestimmungen
 Art. 15
 
 Zentrale Ausgleichsstelle
 
-Die Zentrale Ausgleichsstelle besorgt das Rechnungswesen des Ausgleichsfonds
+Die Zentrale Ausgleichsstelle besorgt das Rechnungswesen der Ausgleichsfonds
 nach Weisungen des Verwaltungsrates.
 Art. 16
 
@@ -378,18 +435,13 @@ Unterschriftsberechtigung
 
 1 Für den Verwaltungsrat und den Verwaltungsratsausschuss zeichnen gemeinsam
 
-der Präsident oder die Präsidentin sowie der Geschäftsführer oder die Geschäftsführerin, bei Verhinderung ihre Stellvertreter oder Stellvertreterinnen.
-2 Der Verwaltungsrat bestimmt, wann der Geschäftsführer oder die Geschäftsführe-
+der Präsident oder die Präsidentin sowie der Geschäftsleiter oder die Geschäftsleiterin, bei Verhinderung ihre Stellvertreter oder Stellvertreterinnen.
+2 Der Verwaltungsrat bestimmt, in welchen Fällen die Unterschriftsberechtigung
 
-rin allein unterzeichnet.
-3 ...15
+delegiert werden kann.28
+3 ...29
 
-Art. 17
-
-Schweizerische Nationalbank
-
-Für die Mitwirkung der Schweizerischen Nationalbank bei der Fondsverwaltung gilt
-die Vereinbarung über den Geschäftsverkehr zwischen dem Bund und der Nationalbank.
+Art. 1730
 Art. 18
 
 Entschädigungen
@@ -401,41 +453,47 @@ Mitglieder des Verwaltungsrates und des Verwaltungsratsausschusses.
 
 2 Der Verwaltungsrat entscheidet über die Entschädigung der Mitglieder der Fach-
 
-ausschüsse und der aussenstehenden Fachleute.16
-
-15
-16
-
-6
-
-Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2001 1580).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1580).
-
-Verwaltung des Ausgleichsfonds
-
-831.192.1
+ausschüsse und der aussenstehenden Fachleute.31
 
 4. Kapitel: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. September 198217 über die Verwaltung des Ausgleichsfonds der Alters- und Hinterlassenenversicherung wird aufgehoben.
+Die Verordnung vom 27. September 198232 über die Verwaltung des Ausgleichsfonds der Alters- und Hinterlassenenversicherung wird aufgehoben.
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-17
+28
+29
+30
+31
+32
 
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5089).
+Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2001 1580).
+Aufgehoben durch Ziff. I der V vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5089).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1580).
 [AS 1982 1888]
 
 7
 
 831.192.1
 
+Alters- und Hinterlassenenversicherung
+
+Übergangsbestimmung zur Änderung vom 27. Oktober 201033
+Der im Zeitpunkt des Inkrafttretens der vorliegenden Änderung bestehende Kredit
+der AHV an die IV wird zu Marktbedingungen verzinst.
+
+33
+
 8
 
-Alters- und Hinterlassenenversicherung
+AS 2010 5089
