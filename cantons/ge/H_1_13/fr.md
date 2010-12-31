@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/171690/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
@@ -125,7 +125,7 @@ précédente.
 Art. 21 Personnel
 1 Les employés sont liés à la fondation par un rapport de droit public.
 2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel.
-3 En cas de litige concernant les relations de travail, l’organe de recours est le Tribunal administratif.
+3 En cas de litige concernant les relations de travail, l’organe de recours est la chambre administrative de la Cour de justice (7).
 4 Le personnel de la fondation est affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève
 (CIA).
 Art. 22 Approbation des statuts
@@ -166,12 +166,14 @@ Entrée en vigueur
 14.03.2008
 18.05.2010
 02.07.2010
+01.01.2011
 
 28.02.2006
 16.05.2006
 15.05.2008
 18.05.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n. : 13A-13B;
@@ -182,3 +184,4 @@ a. : 13/2
 4. n.t. : 19;a. : 18/2 (d. : 18/3-4 >> 18/2-3)
 5. n.t. : rectification selon 7C/1, B 2 05 (13/a)
 6. a. : 14/3 (d. : 14/4 >> 14/3)
+7. n.t. : rectification selon 7C/1, B 2 05 (21/3)
