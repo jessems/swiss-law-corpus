@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.2"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Notariate"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/242.2-055.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/242.2-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21775"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,35 +16,35 @@ Verordnung des Obergerichtes über die Geschäftsführung der Notariate (Notaria
 
 Das Obergericht,
 
-gestützt auf § 130 Abs. 2 des Gerichtsverfassungsgesetzes[^2],
+gestützt auf § 80 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010[^2][^3]
 
-verordnet:
+beschliesst:
 
 # Erster Teil: Allgemeine Vorschriften
 
 ## A. Die Zuständigkeit des Notars
 
-###### § 1[^3] I. Sachliche Zuständigkeit – 1. Beurkundungen
+###### § 1[^4] I. Sachliche Zuständigkeit – 1. Beurkundungen
 
-<sup>1</sup> Dem Notar obliegt, ausser den Aufgaben des Grundbuchamtes (§ 1 Abs. 1 lit. b NotG[^4]) und des Konkursamtes (§ 1 Abs. 1 lit. c NotG[^4]), als Urkundsperson
+<sup>1</sup> Dem Notar obliegt, ausser den Aufgaben des Grundbuchamtes (§ 1 Abs. 1 lit. b NotG[^5]) und des Konkursamtes (§ 1 Abs. 1 lit. c NotG[^5]), als Urkundsperson
 
-- a. die öffentliche Beurkundung aller Willenserklärungen, für welche diese Form vorgeschrieben ist oder von den Beteiligten gewünscht wird (§ 236 EGzZGB[^5], § 1 Abs. 1 lit. a Ziff. 1 NotG[^4]);
-- b. die Errichtung öffentlicher Urkunden über Tatbestände und Vorgänge sowie über rechtliche Verhältnisse (§ 1 Abs. 1 lit. a Ziff. 1 NotG[^4]);
-- c. die Beglaubigungen (§ 246 EGzZGB[^5], § 1 Abs. 1 lit. a Ziff. 2 NotG[^4]).
+- a. die öffentliche Beurkundung aller Willenserklärungen, für welche diese Form vorgeschrieben ist oder von den Beteiligten gewünscht wird (§ 236 EG zum ZGB[^6], § 1 Abs. 1 lit. a Ziff. 1 NotG[^5]),
+- b. die Errichtung öffentlicher Urkunden über Tatbestände und Vorgänge sowie über rechtliche Verhältnisse (§ 1 Abs. 1 lit. a Ziff. 1 NotG[^5]),
+- c. die Beglaubigungen (§ 246 EG zum ZGB[^6], § 1 Abs. 1 lit. a Ziff. 2 NotG[^5]).
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften über die ausschliessliche Zuständigkeit anderer Urkundsbehörden (§ 1 Abs. 1 lit. a Ziff. 1 NotG[^4]).
+<sup>2</sup> Vorbehalten bleiben die Vorschriften über die ausschliessliche Zuständigkeit anderer Urkundsbehörden (§ 1 Abs. 1 lit. a Ziff. 1 NotG[^5]).
 
-###### § 2[^3] 2. Weitere Geschäfte der nichtstreitigen Gerichtsbarkeit
+###### § 2[^4] 2. Weitere Geschäfte der nichtstreitigen Gerichtsbarkeit
 
-Der Notar besorgt ferner die ihm durch Gesetz oder Verordnung oder von einer durch Gesetz oder Verordnung ermächtigten Behörde übertragenen weiteren Geschäfte (§ 1 Abs. 1 lit. a Ziff. 3, 4, lit. d und § 5 NotG[^4]).
+Der Notar besorgt ferner die ihm durch Gesetz oder Verordnung oder von einer durch Gesetz oder Verordnung ermächtigten Behörde übertragenen weiteren Geschäfte (§ 1 Abs. 1 lit. a Ziff. 3, 4, lit. d und § 5 NotG[^5]).
 
-###### § 2a[^6] 3. Aufgabenzuweisung
+###### § 2a[^7] 3. Aufgabenzuweisung
 
-Soweit diese Verordnung Aufgaben dem Notar zuweist, obliegen sie dem Notariat (§ 1 Abs. 2 NotG[^4]).
+Soweit diese Verordnung Aufgaben dem Notar zuweist, obliegen sie dem Notariat (§ 1 Abs. 2 NotG[^5]).
 
 ###### § 3 II. Örtliche Zuständigkeit – 1. Kantonsgebiet
 
-Zuständig zur Vornahme der Amtshandlungen gemäss den §§ 1 und 2 ist unter Vorbehalt der nachfolgenden Einschränkungen jeder Notar des Kantons (§ 237 EGzZGB[^5]).
+Zuständig zur Vornahme der Amtshandlungen gemäss den §§ 1 und 2 ist unter Vorbehalt der nachfolgenden Einschränkungen jeder Notar des Kantons (§ 237 EG zum ZGB[^6]).
 
 ###### § 4 2. Notariatskreis
 
@@ -54,11 +54,11 @@ Zuständig zur Vornahme der Amtshandlungen gemäss den §§ 1 und 2 ist unter Vo
 
 ###### § 5 3. Beurkundung von Grundstückgeschäften – a. Grundstücke im Amtskreis
 
-Zur öffentlichen Beurkundung von Rechtsgeschäften über dingliche Rechte und vormerkbare persönliche Rechte an Grundstücken ist der Notar des Kreises zuständig, in welchem das Grundstück oder ein Teil davon liegt (§ 237 Abs. 2 EGzZGB[^5]).
+Zur öffentlichen Beurkundung von Rechtsgeschäften über dingliche Rechte und vormerkbare persönliche Rechte an Grundstücken ist der Notar des Kreises zuständig, in welchem das Grundstück oder ein Teil davon liegt (§ 237 Abs. 2 EG zum ZGB[^6]).
 
 ###### § 6 b. Grundstücke in mehreren Kreisen
 
-Die Beurkundung von Verträgen über mehrere in verschiedenen Kreisen des Kantons gelegene Grundstücke kann von jedem Notar vorgenommen werden, in dessen Kreis eines der betreffenden Grundstücke liegt (§ 237 Abs. 2 EGzZGB[^5]).
+Die Beurkundung von Verträgen über mehrere in verschiedenen Kreisen des Kantons gelegene Grundstücke kann von jedem Notar vorgenommen werden, in dessen Kreis eines der betreffenden Grundstücke liegt (§ 237 Abs. 2 EG zum ZGB[^6]).
 
 ###### § 7 c. Grundstücke in andern Kantonen
 
@@ -68,7 +68,7 @@ Erfasst ein im Kanton Zürich zu beurkundendes Rechtsgeschäft auch Grundstücke
 
 ###### § 9 III. Ort der Amtshandlungen – 1. Im Amtslokal
 
-Die Beurkundungen sind in der Regel im Amtslokal des Notariates vorzunehmen (§ 241 EGzZGB[^5]).
+Die Beurkundungen sind in der Regel im Amtslokal des Notariates vorzunehmen (§ 241 EG zum ZGB[^6]).
 
 ###### § 10 2. Im Kantonsgebiet
 
@@ -90,31 +90,31 @@ Ausserhalb des Kantons darf der Notar keine Beurkundungen vornehmen, auch nicht 
 
 ###### § 13 2. Prüfung der Identität
 
-<sup>1</sup> Der Notar prüft die Identität der am Rechtsgeschäft beteiligten Personen (§ 239 Abs. 1 EGzZGB[^5]).
+<sup>1</sup> Der Notar prüft die Identität der am Rechtsgeschäft beteiligten Personen (§ 239 Abs. 1 EG zum ZGB[^6]).
 
 <sup>2</sup> Von Personen, die ihm nicht persönlich bekannt sind, verlangt er die Vorlegung amtlicher Identitätsausweise. Dabei muss er Schriftenempfangsscheine, Führerbewilligungen und ähnliche Ausweise nicht als genügend annehmen. Die Verwendung des Dienstbüchleins als Ausweisschrift ist untersagt.
 
-<sup>3</sup> In Zweifelsfällen bringt der Notar auf der Urkunde unter genauer Angabe der erfolgten Legitimation den gebotenen Vorbehalt an (§ 239 Abs. 2 EGzZGB[^5]).
+<sup>3</sup> In Zweifelsfällen bringt der Notar auf der Urkunde unter genauer Angabe der erfolgten Legitimation den gebotenen Vorbehalt an (§ 239 Abs. 2 EG zum ZGB[^6]).
 
 ###### § 14 3. Prüfung der Geschäftsfähigkeit
 
-<sup>1</sup> Der Notar vergewissert sich, dass die beteiligten Personen urteilsfähig sind (§ 239 Abs. 1 EGzZGB[^5]).
+<sup>1</sup> Der Notar vergewissert sich, dass die beteiligten Personen urteilsfähig sind (§ 239 Abs. 1 EG zum ZGB[^6]).
 
-<sup>2</sup> Bedarf es zur verbindlichen Abgabe einer Willenserklärung der Handlungsfähigkeit oder müssen andere Voraussetzungen erfüllt sein (z. B. die Testierfähigkeit gemäss Art. 467 ZGB[^7]), so ist auch das Vorhandensein dieser Erfordernisse zu prüfen und gegebenenfalls § 13 Abs. 2 und 3 sinngemäss anzuwenden.
+<sup>2</sup> Bedarf es zur verbindlichen Abgabe einer Willenserklärung der Handlungsfähigkeit oder müssen andere Voraussetzungen erfüllt sein (z. B. die Testierfähigkeit gemäss Art. 467 ZGB[^8]), so ist auch das Vorhandensein dieser Erfordernisse zu prüfen und gegebenenfalls § 13 Abs. 2 und 3 sinngemäss anzuwenden.
 
 ###### § 15 4. Vertretung und Ermächtigung
 
-<sup>1</sup> Beim Abschluss eines zu beurkundenden Geschäftes durch einen Stellvertreter oder für eine juristische Person oder eine Gesellschaft ist in der Urkunde ausser dem Vertretenen auch der Vertreter genau zu bezeichnen. Es ist der Nachweis der Vertretungsbefugnis zu verlangen und die Art, wie er geleistet worden ist, in der Urkunde zu erwähnen. Entsprechend ist vorzugehen, wenn jemand auf Grund einer gesetzlichen Verfügungsmacht über fremdes Vermögen handelt (z. B. Art. 407 ZGB[^7]).[^3]
+<sup>1</sup> Beim Abschluss eines zu beurkundenden Geschäftes durch einen Stellvertreter oder für eine juristische Person oder eine Gesellschaft ist in der Urkunde ausser dem Vertretenen auch der Vertreter genau zu bezeichnen. Es ist der Nachweis der Vertretungsbefugnis zu verlangen und die Art, wie er geleistet worden ist, in der Urkunde zu erwähnen. Entsprechend ist vorzugehen, wenn jemand aufgrund einer gesetzlichen Verfügungsmacht über fremdes Vermögen handelt (z. B. Art. 407 ZGB[^8]).[^4]
 
 <sup>2</sup> Bedarf es gemäss gesetzlicher Vorschrift zum Abschluss des Geschäftes einer besondern Ermächtigung, so ist auch diese schriftlich vorzulegen.
 
-<sup>3</sup> Diese Ausweise sollen, wenn sie nicht von amtlichen Stellen ausgehen, beglaubigt sein. Sie werden bei den Belegen aufbewahrt.[^3]
+<sup>3</sup> Diese Ausweise sollen, wenn sie nicht von amtlichen Stellen ausgehen, beglaubigt sein. Sie werden bei den Belegen aufbewahrt.[^4]
 
 ###### § 16 5. Vertretungsbefugnis bei juristischen Personen und Personengemeinschaften
 
 <sup>1</sup> Von den durch das Handelsregister ausgewiesenen Organen der Handelsgesellschaften und Genossenschaften soll grundsätzlich auch bei Grundstückgeschäften kein Ausweis über die interne Willensbildung (Auszug aus Verwaltungsrats- oder Generalversammlungsprotokoll usw.) verlangt werden.
 
-<sup>2</sup> Von Prokuristen ist für Beurkundungen über die Veräusserung und Belastung von Grundstücken in allen Fällen (auch bei Immobiliengesellschaften) der Nachweis der besondern Ermächtigung gemäss Art. 459 Abs. 2 OR[^8] zu verlangen.
+<sup>2</sup> Von Prokuristen ist für Beurkundungen über die Veräusserung und Belastung von Grundstücken in allen Fällen (auch bei Immobiliengesellschaften) der Nachweis der besondern Ermächtigung gemäss Art. 459 Abs. 2 OR[^9] zu verlangen.
 
 <sup>3</sup> Vertreter von Vereinen, Stiftungen und öffentlich-rechtlichen Körperschaften haben sich durch Vorlegung der Beschlüsse der zuständigen Organe über ihre Vertretungsbefugnis auszuweisen.
 
@@ -132,27 +132,27 @@ Auf Verlangen der Parteien ist die Beurkundung trotz Fehlens von Ausweisen vorzu
 
 ###### § 19 2. Abfassen der Urkunde
 
-<sup>1</sup> Der Notar sorgt alsdann dafür, dass die Willensmeinungen in der Erklärung klar und vollständig zum Ausdruck gelangen (§ 239 Abs. 3 EGzZGB[^5]), und er veranlasst und überwacht die Abfassung und Reinschrift der Urkunde.
+<sup>1</sup> Der Notar sorgt alsdann dafür, dass die Willensmeinungen in der Erklärung klar und vollständig zum Ausdruck gelangen (§ 239 Abs. 3 EG zum ZGB[^6]), und er veranlasst und überwacht die Abfassung und Reinschrift der Urkunde.
 
-<sup>2</sup> Haben die Parteien eine von ihnen selber verfasste Urkunde vorgelegt (§ 239 Abs. 3 EGzZGB[^5]), so sorgt der Notar in Anwendung von § 18 für die nötigen Klarstellungen und Ergänzungen.
+<sup>2</sup> Haben die Parteien eine von ihnen selber verfasste Urkunde vorgelegt (§ 239 Abs. 3 EG zum ZGB[^6]), so sorgt der Notar in Anwendung von § 18 für die nötigen Klarstellungen und Ergänzungen.
 
 <sup>3</sup> Die Urkunde wird mit «Öffentliche Beurkundung» überschrieben.
 
 ###### § 20 III. Ablehnung und Beurkundung mit Vorbehalten
 
-<sup>1</sup> Der Notar verweigert die Beurkundung, wenn er die Überzeugung gewinnt, dass eine Partei nicht urteilsfähig ist (§ 239 Abs. 2 EGzZGB[^5]).
+<sup>1</sup> Der Notar verweigert die Beurkundung, wenn er die Überzeugung gewinnt, dass eine Partei nicht urteilsfähig ist (§ 239 Abs. 2 EG zum ZGB[^6]).
 
-<sup>2</sup> In Zweifelsfällen nimmt er die Beurkundung vor; doch hält er seine Bedenken in einem Vorbehalt auf der Urkunde fest (§ 239 Abs. 2 EGzZGB[^5]).
+<sup>2</sup> In Zweifelsfällen nimmt er die Beurkundung vor; doch hält er seine Bedenken in einem Vorbehalt auf der Urkunde fest (§ 239 Abs. 2 EG zum ZGB[^6]).
 
-<sup>3</sup> Der Notar geht in gleicher Weise vor, wenn er befürchtet, dass das Geschäft aus einem andern Grunde nichtig oder anfechtbar sei, insbesondere weil eine Partei in ihrer Willensbildung nicht völlig frei erscheint (Art. 21, 23, 28 und 29 OR[^8]), das Geschäft einen unmöglichen oder widerrechtlichen Inhalt hat oder gegen die guten Sitten verstösst (Art. 20 OR[^8]) oder Zweifel darüber bestehen, ob eine Vollmacht gültig oder mit redlichen Mitteln erlangt worden sei.
+<sup>3</sup> Der Notar geht in gleicher Weise vor, wenn er befürchtet, dass das Geschäft aus einem andern Grunde nichtig oder anfechtbar sei, insbesondere weil eine Partei in ihrer Willensbildung nicht völlig frei erscheint (Art. 21, 23, 28 und 29 OR[^9]), das Geschäft einen unmöglichen oder widerrechtlichen Inhalt hat oder gegen die guten Sitten verstösst (Art. 20 OR[^9]) oder Zweifel darüber bestehen, ob eine Vollmacht gültig oder mit redlichen Mitteln erlangt worden sei.
 
 ###### § 21 IV. Hinweise bei der Beurkundung – 1. Hinweis auf Straffolgen
 
-Der Notar macht die Parteien auf die Straffolgen der Erschleichung einer falschen Beurkundung (Art. 253 StGB[^9]) aufmerksam, wenn er den Eindruck gewinnt, dass die von ihnen abgegebenen Willenserklärungen nicht ihrem wahren Willen entsprechen.
+Der Notar macht die Parteien auf die Straffolgen der Erschleichung einer falschen Beurkundung (Art. 253 StGB[^10]) aufmerksam, wenn er den Eindruck gewinnt, dass die von ihnen abgegebenen Willenserklärungen nicht ihrem wahren Willen entsprechen.
 
-###### § 22[^3] 2. Weitere Hinweise
+###### § 22[^4] 2. Weitere Hinweise
 
-Muss ein Rechtsgeschäft zur Verbindlichkeit oder vollen Wirksamkeit noch einer Behörde zur Genehmigung oder Eintragung vorgelegt werden, z. B. vormundschaftlichen Organen (Art. 421 Ziff. 1, Art. 404 Abs. 3 ZGB[^7]) oder dem Handelsregisteramt (z. B. Art. 52 Abs. 1 ZGB[^7]), so unterrichtet der Notar die Parteien darüber und hält dies durch einen Vermerk in der Urkunde fest.
+Muss ein Rechtsgeschäft zur Verbindlichkeit oder vollen Wirksamkeit noch einer Behörde zur Genehmigung oder Eintragung vorgelegt werden, z. B. vormundschaftlichen Organen (Art. 421 Ziff. 1, Art. 404 Abs. 3 ZGB[^8]) oder dem Handelsregisteramt (z. B. Art. 52 Abs. 1 ZGB[^8]), so unterrichtet der Notar die Parteien darüber und hält dies durch einen Vermerk in der Urkunde fest.
 
 ###### § 23 V. Blanko-Urkunden
 
@@ -164,11 +164,11 @@ Eine spätere Änderung oder Ergänzung einer öffentlichen Urkunde darf nicht d
 
 ###### § 25 VII. Beurkundungsakt – 1. Kenntnisnahme durch die Parteien
 
-Der endgültige Text der Urkunde wird den Parteien je nach ihrem Wunsch vom Beamten vorgelesen oder zum Selbstlesen in Gegenwart des Beamten vorgelegt (§ 240 Abs. 1 EGzZGB[^5]).
+Der endgültige Text der Urkunde wird den Parteien je nach ihrem Wunsch vom Beamten vorgelesen oder zum Selbstlesen in Gegenwart des Beamten vorgelegt (§ 240 Abs. 1 EG zum ZGB[^6]).
 
 ###### § 26 2. Willensbekundung
 
-Der Notar ersucht die Parteien, nachdem sie von der Urkunde Kenntnis genommen haben, um eine ausdrückliche Erklärung, ob die Urkunde in allen Teilen ihrem Willen entspreche und richtig abgefasst sei (§ 240 Abs. 1 EGzZGB[^5]).
+Der Notar ersucht die Parteien, nachdem sie von der Urkunde Kenntnis genommen haben, um eine ausdrückliche Erklärung, ob die Urkunde in allen Teilen ihrem Willen entspreche und richtig abgefasst sei (§ 240 Abs. 1 EG zum ZGB[^6]).
 
 ###### § 27 3. Unterzeichnung durch die Parteien
 
@@ -178,37 +178,37 @@ Der Notar ersucht die Parteien, nachdem sie von der Urkunde Kenntnis genommen ha
 
 ###### § 28 4. Ersatz der Unterschrift
 
-<sup>1</sup> Schreibunkundige haben auf der Urkunde anstelle der Unterschrift ein Handzeichen anzubringen, das als solches von der Urkundsperson besonders zu beglaubigen ist (Art. 15 OR[^8]).
+<sup>1</sup> Schreibunkundige haben auf der Urkunde anstelle der Unterschrift ein Handzeichen anzubringen, das als solches von der Urkundsperson besonders zu beglaubigen ist (Art. 15 OR[^9]).
 
 <sup>2</sup> Kann ein Beteiligter aus andern Gründen nicht unterzeichnen, so erwähnt der Notar diesen Umstand in der Urkunde mit Angabe des Grundes.
 
 ###### § 29 VIII. Urkundsformel – 1. Inhalt
 
-<sup>1</sup> Die öffentliche Beurkundung erfolgt in der Weise, dass der Notar auf der Urkunde erklärt, sie enthalte den ihm mitgeteilten Parteiwillen, sei von den Parteien zur Kenntnis genommen, von ihnen als richtig anerkannt und unterzeichnet worden (§ 240 Abs. 1 EGzZGB[^5]).
+<sup>1</sup> Die öffentliche Beurkundung erfolgt in der Weise, dass der Notar auf der Urkunde erklärt, sie enthalte den ihm mitgeteilten Parteiwillen, sei von den Parteien zur Kenntnis genommen, von ihnen als richtig anerkannt und unterzeichnet worden (§ 240 Abs. 1 EG zum ZGB[^6]).
 
 <sup>2</sup> Dabei ist anzugeben, ob die Urkunde den Parteien vorgelesen oder von ihnen selbst gelesen worden ist.
 
 ###### § 30 2. Datierung und Unterzeichnung
 
-<sup>1</sup> Nach Datierung der Urkunde unter Angabe von Ort, Jahr, Monat, Tag und Stunde der Beurkundung unterzeichnet sie der Urkundsbeamte mit Angabe seiner Amtsstellung (Notar, Notar-Stellvertreter, Urkundsbeamter) und des Notariatskreises (§ 240 Abs. 2 EGzZGB[^5]).
+<sup>1</sup> Nach Datierung der Urkunde unter Angabe von Ort, Jahr, Monat, Tag und Stunde der Beurkundung unterzeichnet sie der Urkundsbeamte mit Angabe seiner Amtsstellung (Notar, Notar-Stellvertreter, Urkundsbeamter) und des Notariatskreises (§ 240 Abs. 2 EG zum ZGB[^6]).
 
-<sup>2</sup> Wird die Beurkundung durch das stellvertretende Amt vorgenommen, so ist dies bei der Unterzeichnung zu vermerken.[^3]
+<sup>2</sup> Wird die Beurkundung durch das stellvertretende Amt vorgenommen, so ist dies bei der Unterzeichnung zu vermerken.[^4]
 
 ###### § 31 IX. Anwesenheit der Beteiligten
 
-Beim Beurkundungsakt gemäss den §§ 25–28 müssen alle Beteiligten zugegen sein, und es ist das Verfahren ohne wesentliche Unterbrechung zu Ende zu führen (§ 241 EGzZGB[^5]).
+Beim Beurkundungsakt gemäss den §§ 25–28 müssen alle Beteiligten zugegen sein, und es ist das Verfahren ohne wesentliche Unterbrechung zu Ende zu führen (§ 241 EG zum ZGB[^6]).
 
 ###### § 32 X. Fremdsprachen
 
-<sup>1</sup> Muss die Urkunde in einer fremden Sprache errichtet werden oder versteht ein Mitwirkender die deutsche Sprache nicht, so zieht der Notar einen Übersetzer zu, wenn er der fremden Sprache nicht mächtig ist oder wenn eine Partei es verlangt (§ 242 Abs. 1 EGzZGB[^5]).
+<sup>1</sup> Muss die Urkunde in einer fremden Sprache errichtet werden oder versteht ein Mitwirkender die deutsche Sprache nicht, so zieht der Notar einen Übersetzer zu, wenn er der fremden Sprache nicht mächtig ist oder wenn eine Partei es verlangt (§ 242 Abs. 1 EG zum ZGB[^6]).
 
-<sup>2</sup> Hat ein Übersetzer mitgewirkt, so hat er auf der Urkunde unterschriftlich zu bezeugen, dass die Übersetzung gewissenhaft erfolgt sei (§ 242 Abs. 2 EGzZGB[^5]), und es ist die Urkunde sowohl in deutscher als in der fremden Sprache im Urkundenbuch (§§ 51 und 52) aufzunehmen.
+<sup>2</sup> Hat ein Übersetzer mitgewirkt, so hat er auf der Urkunde unterschriftlich zu bezeugen, dass die Übersetzung gewissenhaft erfolgt sei (§ 242 Abs. 2 EG zum ZGB[^6]), und es ist die Urkunde sowohl in deutscher als in der fremden Sprache im Urkundenbuch (§§ 51 und 52) aufzunehmen.
 
-###### § 33[^3] XI. Vorbehalt besonderer Beurkundungsformen – 1. Besondere gesetzliche Vorschriften
+###### § 33[^4] XI. Vorbehalt besonderer Beurkundungsformen – 1. Besondere gesetzliche Vorschriften
 
 Vorbehalten sind
 
-- a. die bundesrechtlich für bestimmte Beurkundungen vorgeschriebenen besonderen Formen (Art. 184, 499–503 und 512 Abs. 2 ZGB[^7], Art. 631 und 652 g Abs. 2 und 3 OR[^8]);
+- a. die bundesrechtlich für bestimmte Beurkundungen vorgeschriebenen besonderen Formen (Art. 184, 499–503 und 512 Abs. 2 ZGB[^8], Art. 631 und 652 g Abs. 2 und 3 OR[^9]),
 - b. die im 2. Teil dieser Verordnung für bestimmte Rechtsgeschäfte angeordneten Abweichungen und Ergänzungen (z. B. § 159 über die Beurkundung von Pfandrechtsverträgen, § 161 über die Beurkundung von Bürgschaftserklärungen).
 
 ###### § 34 2. Vom Gesetz abweichende Beurkundungsformen
@@ -245,7 +245,7 @@ Wenn Zweifel über die Echtheit der Unterlagen bestehen, sind in der Urkunde die
 
 ###### § 40 III. Urkunden über Rechtsverhältnisse – 1. Über bestimmte Rechtsbeziehungen
 
-<sup>1</sup> Bescheinigungen über das Bestehen oder Nichtbestehen von rechtlichen Verhältnissen, die nicht den Protokollen, Registern und Akten des Amtes selbst entnommen werden können, soll der Notar nur ausstellen, wenn ihm die authentischen Unterlagen (Auszüge aus dem Handelsregister, Zivilstandsregister usw.) vorgelegt werden.[^3]
+<sup>1</sup> Bescheinigungen über das Bestehen oder Nichtbestehen von rechtlichen Verhältnissen, die nicht den Protokollen, Registern und Akten des Amtes selbst entnommen werden können, soll der Notar nur ausstellen, wenn ihm die authentischen Unterlagen (Auszüge aus dem Handelsregister, Zivilstandsregister usw.) vorgelegt werden.[^4]
 
 <sup>2</sup> Dabei ist zu beachten, dass der Beweiswert solcher Auszüge von den Rechtswirkungen des betreffenden Registers abhängt und, wie z. B. beim Handelsregister, gewisse Rechtsverhältnisse trotz Eintragungsbedürftigkeit auch bestehen, wenn sie nicht eingetragen oder nicht bestehen, obwohl sie eingetragen sind.
 
@@ -253,7 +253,7 @@ Wenn Zweifel über die Echtheit der Unterlagen bestehen, sind in der Urkunde die
 
 <sup>1</sup> Zur Verwendung im Ausland bestimmte Bescheinigungen über den Inhalt von Vorschriften der inländischen Gesetzgebung sind ohne Rücksicht auf die im fraglichen andern Staate gestellten Anforderungen so abzufassen, als müssten sie in der Schweiz verwendet werden.
 
-<sup>2</sup> Den Beteiligten ist mitzuteilen, dass allfällig im andern Staate nach besondern Förmlichkeiten zu errichtende Urkunden (z. B. die certificats de coutume in Frankreich) von der zuständigen schweizerischen diplomatischen oder konsularischen Vertretung im andern Staate auf Grund der hier ausgestellten Zeugnisse erlangt werden können.
+<sup>2</sup> Den Beteiligten ist mitzuteilen, dass allfällig im andern Staate nach besondern Förmlichkeiten zu errichtende Urkunden (z. B. die certificats de coutume in Frankreich) von der zuständigen schweizerischen diplomatischen oder konsularischen Vertretung im andern Staate aufgrund der hier ausgestellten Zeugnisse erlangt werden können.
 
 ###### § 42 IV. Urkunden über tatsächliche Verhältnisse und Vorgänge – 1. Zulässiger Inhalt
 
@@ -261,7 +261,7 @@ Begehren um Ausstellung von Urkunden über tatsächliche Verhältnisse oder Vorg
 
 ###### § 43 2. Abzulehnende Begehren
 
-<sup>1</sup> Gesuchsteller mit Begehren um Befundaufnahmen, die ihrer Natur nach der Beweissicherung für einen hängigen oder bevorstehenden Rechtsstreit dienen (z. B. über den Zustand von Mietlokalen, die Beschaffenheit von Warenlieferungen, Mängel eines Werkes, Einwirkungen auf ein Grundstück), sind an die zuständigen Instanzen zu weisen (d. h. gemäss §§ 234 und 231 ZPO[^10] an den Gemeindeammann oder den Einzelrichter im summarischen Verfahren).
+<sup>1</sup> Gesuchsteller mit Begehren um Befundaufnahmen, die ihrer Natur nach der Beweissicherung für einen hängigen oder bevorstehenden Rechtsstreit dienen (z. B. über den Zustand von Mietlokalen, die Beschaffenheit von Warenlieferungen, Mängel eines Werkes, Einwirkungen auf ein Grundstück), sind an die zuständigen Instanzen zu weisen (d. h. gemäss §§ 143 und 142 GOG[^2] an den Gemeindeammann oder das Einzelgericht).[^3]
 
 <sup>2</sup> Der Notar lehnt Begehren ab, die nicht ernsthafter oder nicht schutzwürdiger Art oder der Bedeutung der notariellen Urkunde sonst nicht angemessen sind, ebenso Aufträge, die er unter Verheimlichung seiner Amtsstellung durchführen müsste, wie Kontrollkäufe, Probeentnahmen und ähnliche Akte.
 
@@ -287,9 +287,9 @@ Für handschriftliche Niederschriften und für die Unterzeichnung von Urkunden d
 
 <sup>1</sup> Jede vom Amt auszuliefernde Urkunde wird mit dem Amtssiegel versehen.
 
-<sup>2</sup> Besteht sie aus mehreren Blättern, so sind diese entweder mit dem amtlichen Umschlagbogen oder durch Siegelband, dessen beide Enden unter Amtssiegel zu befestigen sind, zu verbinden.[^3]
+<sup>2</sup> Besteht sie aus mehreren Blättern, so sind diese entweder mit dem amtlichen Umschlagbogen oder durch Siegelband, dessen beide Enden unter Amtssiegel zu befestigen sind, zu verbinden.[^4]
 
-<sup>3</sup> Nicht zu siegeln sind die zum Einbinden im Urkundenbuch bestimmten Exemplare.
+<sup>3</sup> Nicht zu siegeln sind die für das Urkundenbuch bestimmten Exemplare.[^3]
 
 ###### § 48 III. Beilagen zu Urkunden
 
@@ -299,7 +299,7 @@ Beilagen, die Bestandteil einer öffentlichen Urkunde bilden, sind in dieser gen
 
 <sup>1</sup> Parteien, die für das Ausland bestimmte Urkunden (insbesondere Beglaubigungen) erstellen lassen, sind darauf aufmerksam zu machen, dass die ausländische Behörde möglicherweise verlangt, dass auch die Unterschrift des Notars (Notar-Stellvertreters, Beglaubigungsbeamten) und seine Befugnis zur Ausstellung der Urkunde oder zur Erteilung der Beglaubigung amtlich bestätigt sei.
 
-<sup>2</sup> Die Parteien sind darauf hinzuweisen, dass die Bestätigung bei der Staatskanzlei des Kantons Zürich eingeholt werden kann (§ 246 Abs. 3 EGzZGB[^5]) und dass es unter Umständen notwendig ist oder sich empfiehlt, das Aktenstück alsdann noch der zuständigen konsularischen Vertretung vorzulegen.
+<sup>2</sup> Die Parteien sind darauf hinzuweisen, dass die Bestätigung bei der Staatskanzlei des Kantons Zürich eingeholt werden kann (§ 246 Abs. 3 EG zum ZGB[^6]) und dass es unter Umständen notwendig ist oder sich empfiehlt, das Aktenstück alsdann noch der zuständigen konsularischen Vertretung vorzulegen.
 
 <sup>3</sup> Der Notar hat sein Unterschriftsmuster und dasjenige seiner Notar-Stellvertreter und Beglaubigungsbeamten der Staatskanzlei einzureichen.
 
@@ -319,7 +319,7 @@ Von Urkunden, deren Original beim Amte verbleibt (§§ 51, 52), kann jede Partei
 
 <sup>1</sup> Die übrigen öffentlichen Urkunden werden in chronologischer Reihenfolge nummeriert in Ordnern aufbewahrt.
 
-<sup>2</sup> Sie werden in gleichmässigen, handlichen Bänden als Urkundenbuch B eingebunden.
+<sup>2</sup> Sie werden sicher aufbewahrt.[^3]
 
 <sup>3</sup> Von Originalurkunden, die nicht dauernd beim Amte bleiben (§§ 135–138), wird eine vom Notar beglaubigte Fotokopie in Normalformat A 4 oder wortgetreue Abschrift ins Urkundenbuch gelegt.
 
@@ -327,7 +327,7 @@ Von Urkunden, deren Original beim Amte verbleibt (§§ 51, 52), kann jede Partei
 
 ###### § 53[^3] III. Nebenakten
 
-Die mit den Beurkundungen zusammenhängenden wesentlichen Belege (z. B. Vollmachten, Handlungsfähigkeitszeugnisse, Handelsregisterauszüge, Unterlagen gemäss § 37) werden als Nebenakten mit den gleichen Nummern wie die Hauptakten versehen und uneingebunden in Ordnern aufbewahrt.
+Die mit den Beurkundungen zusammenhängenden wesentlichen Belege (z.B. Vollmachten, Handlungsfähigkeitszeugnisse, Handelsregisterauszüge, Unterlagen gemäss § 37) werden als Nebenakten mit den gleichen Nummern wie die Hauptakten versehen und in Ordnern aufbewahrt.
 
 ###### § 54 IV. Verwaltungsgeschäfte – 1. Protokolle
 
@@ -381,7 +381,7 @@ Für die Anlegung und Führung von Kartenregistern ist § 5 der kantonalen Grund
 
 <sup>2</sup> In Büchern und Verzeichnissen dürfen Eintragungen nur mit dokumentenechtem Schreibmaterial vorgenommen werden.
 
-###### § 63[^3] 5. Nummerierung
+###### § 63[^4] 5. Nummerierung
 
 Die Eintragung der Geschäfte in die Verzeichnisse und die Ordnung der Belege in den Urkundenbüchern erfolgt unter fortlaufenden Ordnungsnummern. Deren Zählung beginnt mit jedem Kalenderjahr neu, mit Ausnahme des Depositenverzeichnisses (§ 72), der Testamentskontrolle (§ 119), der Aktenausgangskontrolle und des Archivbuches (§§ 67 und 68).
 
@@ -403,7 +403,7 @@ Urkundenbücher dürfen an Amtsstellen, Gerichte und Strafuntersuchungsbehörden
 
 <sup>2</sup> Über Ausgang und Wiedereingang ist ein Kontrollbuch zu führen (§ 58 Ziff. 10).
 
-###### § 68[^3] 4. Herausgabe von Archivalien
+###### § 68[^4] 4. Herausgabe von Archivalien
 
 Die Auslieferung archivierter Bücher und Akten richtet sich nach den Bestimmungen der Notariatsarchiv-Verordnung[^13].
 
@@ -437,18 +437,18 @@ Das Amt besorgt auf Verlangen des Gläubigers oder Schuldners oder der Parteien 
 
 ###### § 74 I. Auslegung der verwandtschaftlichen Ausstandsbestimmungen – 1. Verwandtschaft und Schwägerschaft – a. Der auf- und absteigenden Linie
 
-Unter die in § 20 Abs. 1 NotG[^4][^3] aufgezählten Verwandten und Verschwägerten, in deren Angelegenheiten der Notar oder NotarStellvertreter und andere Urkundsbeamte keine Amtshandlungen vornehmen dürfen, fallen folgende Verwandte und Verschwägerte der auf- und absteigenden Linie:
+Unter die in § 20 Abs. 1 NotG[^5][^4] aufgezählten Verwandten und Verschwägerten, in deren Angelegenheiten der Notar oder NotarStellvertreter und andere Urkundsbeamte keine Amtshandlungen vornehmen dürfen, fallen folgende Verwandte und Verschwägerte der auf- und absteigenden Linie:
 
-- a. die Verwandten der aufsteigenden Linie, also seine Eltern, Grosseltern, Urgrosseltern;
-- b. die Verschwägerten dieser Linie, d. h. seine Stiefeltern, Stiefgrosseltern und Stiefurgrosseltern, sowie die Eltern, Grosseltern, Urgrosseltern seiner Ehefrau;
-- c. die Verwandten der absteigenden Linie, also seine Kinder, Enkel, Urenkel;
+- a. die Verwandten der aufsteigenden Linie, also seine Eltern, Grosseltern, Urgrosseltern,
+- b. die Verschwägerten dieser Linie, d. h. seine Stiefeltern, Stiefgrosseltern und Stiefurgrosseltern, sowie die Eltern, Grosseltern, Urgrosseltern seiner Ehefrau,
+- c. die Verwandten der absteigenden Linie, also seine Kinder, Enkel, Urenkel,
 - d. die Verschwägerten dieser Linie, d. h. seine Stiefkinder, Stiefenkel und Stiefurenkel, sowie die Ehegatten seiner Kinder und Enkel.
 
 ###### § 75 b. Der Seitenlinie
 
 Der Verwandtschaftsgrad in der Seitenlinie «bis und mit dem dritten Grade» bezieht sich auf die Nähe der Verwandtschaft überhaupt und erfasst somit:
 
-- a. als Verwandte des Beamten: seine Geschwister, Onkel, Tanten, Neffen, Nichten;
+- a. als Verwandte des Beamten: seine Geschwister, Onkel, Tanten, Neffen, Nichten,
 - b. die Verschwägerten dieser Linie, d. h. die Ehegatten der unter lit. a hievor genannten Verwandten, ferner die Geschwister, Onkel, Tanten, Neffen und Nichten der Ehefrau des Beamten.
 
 ###### § 76 c. Abgrenzung
@@ -469,7 +469,7 @@ Die Bestimmungen über die Auslegung der verwandtschaftlichen Ausstandsbestimmun
 
 <sup>2</sup> Dies gilt insbesondere in Sachen einer juristischen Person, deren Mitglied er ist, oder einer Partei, zu der er im Verhältnis besonders enger Freundschaft oder arger Feindschaft steht.
 
-<sup>3</sup> In diesen Fällen ist das stellvertretende Amt beizuziehen.[^3]
+<sup>3</sup> In diesen Fällen ist das stellvertretende Amt beizuziehen.[^4]
 
 ###### § 79 2. Im Hinblick auf Privatgeschäfte
 
@@ -503,7 +503,7 @@ Der Notar erstattet dem Obergericht als Grundlage für die im Rechenschaftsberic
 
 ###### § 85 II. Allgemeine Statistik
 
-Zuhanden des Statistischen Amtes der Stadt Zürich (bezüglich des Grundstückverkehrs im Gebiet der Stadt Zürich) und des Statistischen Amtes des Kantons Zürich (für das übrige Kantonsgebiet) erstellen die Notariate auf Grund der Grundbuchakten statistische Meldungen über die Handänderungen.
+Zuhanden des Statistischen Amtes der Stadt Zürich (bezüglich des Grundstückverkehrs im Gebiet der Stadt Zürich) und des Statistischen Amtes des Kantons Zürich (für das übrige Kantonsgebiet) erstellen die Notariate aufgrund der Grundbuchakten statistische Meldungen über die Handänderungen.
 
 ## K. Amtsübergaben
 
@@ -513,9 +513,9 @@ Zuhanden des Statistischen Amtes der Stadt Zürich (bezüglich des Grundstückve
 
 <sup>2</sup> Dabei ist das Journal-Hauptbuch abzuschliessen, die Rechnungsführung nachzuprüfen und das Vorhandensein der Barschaft, der Kontokorrentguthaben, Depositen, Testamente, der in der Titelkontrolle eingetragenen Pfandtitel, der noch nicht zugestellten neuerrichteten oder erhöhten Pfandtitel und der Schuldbriefformulare festzustellen.
 
-<sup>2</sup> Das Enddatum der Amtstätigkeit des bisherigen und das Anfangsdatum derjenigen des neuen Beamten sind im Journal-Hauptbuch und in den Tagebüchern zu verurkunden.
+<sup>3</sup> Das Enddatum der Amtstätigkeit des bisherigen und das Anfangsdatum derjenigen des neuen Beamten sind im Journal-Hauptbuch und in den Tagebüchern zu verurkunden.
 
-###### § 87[^3] II. Protokoll
+###### § 87[^4] II. Protokoll
 
 Über den Übergabeakt ist ein Protokoll aufzunehmen. Je eine von den Mitwirkenden unterzeichnete Ausfertigung erhalten: der abtretende Beamte oder seine Erben, der neugewählte Beamte, das Notariatsinspektorat und das stellvertretende Amt, falls dieses bei der Übergabe mitgewirkt hat.
 
@@ -529,37 +529,37 @@ Müssen nach dem Ausscheiden eines Amtsvorstehers noch Urkunden mit dem Datum au
 
 ###### § 89 I. Stiftungen – 1. Form der Beurkundung
 
-<sup>1</sup> Die öffentliche Beurkundung der Errichtung einer Stiftung (Art. 81 Abs. 1, 335 Abs. 1 und 493 ZGB[^7]) findet in den Formen des Abschnittes B des ersten Teiles statt (§§ 12–34).
+<sup>1</sup> Die öffentliche Beurkundung der Errichtung einer Stiftung (Art. 81 Abs. 1, 335 Abs. 1 und 493 ZGB[^8]) findet in den Formen des Abschnittes B des ersten Teiles statt (§§ 12–34).
 
-<sup>2</sup> Die Errichtung in Form der letztwilligen Verfügung bleibt vorbehalten (Art. 81 Abs. 1 und Art. 498 ff. ZGB[^7]).
+<sup>2</sup> Die Errichtung in Form der letztwilligen Verfügung bleibt vorbehalten (Art. 81 Abs. 1 und Art. 498 ff. ZGB[^8]).
 
 ###### § 90 2. Inhalt
 
-<sup>1</sup> Wesentlicher Inhalt der Urkunde über die Errichtung einer Stiftung ist die Widmung eines Vermögens für einen besonderen Zweck (Art. 80 ZGB[^7]).
+<sup>1</sup> Wesentlicher Inhalt der Urkunde über die Errichtung einer Stiftung ist die Widmung eines Vermögens für einen besonderen Zweck (Art. 80 ZGB[^8]).
 
 <sup>2</sup> Der Notar wirkt darauf hin, dass die Art und der Umfang dieses Vermögens genau bezeichnet und der Stiftungszweck eindeutig umschrieben werden.
 
 <sup>3</sup> Will der Stifter Bestimmungen aufstellen, die durch Gesetz und Rechtsprechung als unzulässig erklärt oder an bestimmte Voraussetzungen geknüpft sind (Unterhaltsstiftungen, Widerrufsrecht, Änderungsvorbehalte usw.), so unterrichtet ihn der Notar über die Rechtslage. Gegebenenfalls ist § 20 anzuwenden.
 
-<sup>4</sup> Der Notar macht den Stifter gegebenenfalls auch auf die Notwendigkeit der Eintragung der Stiftung im Handelsregister aufmerksam (Art. 52 ZGB[^7]).
+<sup>4</sup> Der Notar macht den Stifter gegebenenfalls auch auf die Notwendigkeit der Eintragung der Stiftung im Handelsregister aufmerksam (Art. 52 ZGB[^8]).
 
 <sup>5</sup> Die Stiftungsurkunde kann den Stifter oder ein Stiftungsorgan für befugt erklären, in einem Reglement Einzelbestimmungen über die Ausgestaltung der Stiftungsorganisation sowie über Rechte und Pflichten der Destinatäre aufzustellen. Die wesentlichen Grundsätze und allfällige Einwirkungsrechte des Stifters, wie die Befugnis zur Wahl von Stiftungsorganen, müssen indessen in der Stiftungsurkunde selber vorgesehen sein.
 
-###### § 91 3. Grundstücke als Stiftungs vermögen
+###### § 91 3. Grundstücke als Stiftungsvermögen
 
-<sup>1</sup> Für Grundstücke, die der Stiftung gewidmet werden, bildet die öffentliche Beurkundung über die Errichtung der Stiftung zugleich die öffentliche Beurkundung im Sinne von Art. 657 ZGB[^7] und § 237 Abs. 2 EGzZGB[^5] und der §§ 12–34 und 154–158 dieser Verordnung hinsichtlich der im Kanton Zürich liegenden Grundstücke, sofern sich wenigstens eines davon im Amtskreis des beurkundenden Notars befindet (§ 6).
+<sup>1</sup> Für Grundstücke, die der Stiftung gewidmet werden, bildet die öffentliche Beurkundung über die Errichtung der Stiftung zugleich die öffentliche Beurkundung im Sinne von Art. 657 ZGB[^8] und § 237 Abs. 2 EG zum ZGB[^6] und der §§ 12–34 und 154–158 dieser Verordnung hinsichtlich der im Kanton Zürich liegenden Grundstücke, sofern sich wenigstens eines davon im Amtskreis des beurkundenden Notars befindet (§ 6).
 
 <sup>2</sup> Liegt keines der zu widmenden Grundstücke im Amtskreis oder befinden sich Grundstücke in andern Kantonen (§ 7), so ist die Beurkundung der Stiftung unter Einbeziehung aller Grundstücke vorzunehmen. Jedoch sind die Parteien auf die Notwendigkeit der Beurkundung der Grundstückabtretungen durch die örtlich zuständigen Urkundspersonen aufmerksam zu machen.
 
-###### § 92[^3] II. Gründung von Gesellschaften – 1. Form der Urkunde
+###### § 92[^4] II. Gründung von Gesellschaften – 1. Form der Urkunde
 
 <sup>1</sup> Die öffentliche Beurkundung der Gründung einer Aktiengesellschaft, einer Kommanditaktiengesellschaft und einer Gesellschaft mit beschränkter Haftung erfolgt in den Formen des Abschnittes B des ersten Teils (§§ 12–34).
 
-<sup>2</sup> Werden der für das Handelsregisteramt bestimmten Ausfertigung der Urkunde weitere als die in Art. 631 Abs. 2 OR[^8] genannten Beilagen beigeheftet, so ist diese Ausfertigung als solche besonders zu bezeichnen.
+<sup>2</sup> Werden der für das Handelsregisteramt bestimmten Ausfertigung der Urkunde weitere als die in Art. 631 Abs. 2 OR[^9] genannten Beilagen beigeheftet, so ist diese Ausfertigung als solche besonders zu bezeichnen.
 
-###### § 93[^3] 2. Prüfung der Belege
+###### § 93[^4] 2. Prüfung der Belege
 
-<sup>1</sup> Hinsichtlich der Bescheinigung der Urkundsperson, dass die Belege den Gründern vorgelegen haben (Art. 631 OR[^8]), wird vom Urkundsbeamten nicht verlangt, dass er das Bestehen der Rechtsverhältnisse bezeuge, die in den Belegen dargestellt werden.
+<sup>1</sup> Hinsichtlich der Bescheinigung der Urkundsperson, dass die Belege den Gründern vorgelegen haben (Art. 631 OR[^9]), wird vom Urkundsbeamten nicht verlangt, dass er das Bestehen der Rechtsverhältnisse bezeuge, die in den Belegen dargestellt werden.
 
 <sup>2</sup> Er hat jedoch zu prüfen, ob die Belege wenigstens ihrem äusseren Aussehen nach formell in Ordnung sind, sie die vom Gesetz verlangten Angaben enthalten und ob ihr Inhalt mit den von ihm zu beurkundenden Feststellungen der Gründer übereinstimmt. Ist das eine oder andere nicht der Fall, so hat er die Beurkundung, wenn es verlangt wird, trotzdem vorzunehmen, aber den von ihm festgestellten Mangel in der Urkunde ausdrücklich anzugeben.
 
@@ -567,57 +567,57 @@ Müssen nach dem Ausscheiden eines Amtsvorstehers noch Urkunden mit dem Datum au
 
 ###### § 95 4. Sacheinlage in Form von Grundstücken
 
-Wenn der beurkundende Notar nicht zugleich für die als Sacheinlagen einzubringenden Grundstücke örtlich zuständig ist (§§ 5–7), nimmt er die Beurkundung der Gründung erst vor, nachdem die von der zuständigen Urkundsperson öffentlich beurkundeten Sacheinlageverträge gemäss Art. 657 ZGB[^7] vorgelegt sind.
+Wenn der beurkundende Notar nicht zugleich für die als Sacheinlagen einzubringenden Grundstücke örtlich zuständig ist (§§ 5–7), nimmt er die Beurkundung der Gründung erst vor, nachdem die von der zuständigen Urkundsperson öffentlich beurkundeten Sacheinlageverträge gemäss Art. 657 ZGB[^8] vorgelegt sind.
 
-###### § 96[^3] III. Gesellschafts-beschlüsse – 1. Form der Urkunde
+###### § 96[^4] III. Gesellschafts-beschlüsse – 1. Form der Urkunde
 
-Bei den der Gründung zeitlich folgenden Veränderungen bei Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit beschränkter Haftung (Statutenänderungen gemäss Art. 647 und 784 OR[^8], Kapitalerhöhung und Durchführung derselben gemäss Art. 650, 652 g und 653 g OR[^8], Auflösungsbeschlüsse gemäss Art. 736 und 820 OR[^8]
+Bei den der Gründung zeitlich folgenden Veränderungen bei Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit beschränkter Haftung (Statutenänderungen gemäss Art. 647 und 784 OR[^9], Kapitalerhöhung und Durchführung derselben gemäss Art. 650, 652 g und 653 g OR[^9], Auflösungsbeschlüsse gemäss Art. 736 und 820 OR[^9]
 
 ) soll die Beurkundung zum Ausdruck bringen, dass die Willensbildung auf Beschlüssen der Generalversammlung bzw. des Verwaltungsrates und nicht auf einzelnen Willenserklärungen der Beteiligten beruht.
 
-###### § 96a[^6] 2. Prüfungspflicht der Urkundsperson
+###### § 96a[^7] 2. Prüfungspflicht der Urkundsperson
 
 <sup>1</sup> Bei der Errichtung einer öffentlichen Urkunde über die Beschlüsse der Generalversammlung oder des Verwaltungsrates einer Aktiengesellschaft oder der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung hat sich die Urkundsperson über die rechtliche Existenz der Gesellschaft zu vergewissern und zu prüfen, ob das Gesuch um Errichtung einer öffentlichen Urkunde von einer dazu ermächtigten Person gestellt wird.
 
 <sup>2</sup> Der Urkundsbeamte hat jedoch keine Pflicht, die Handlungsfähigkeit der an der Versammlung teilnehmenden Personen, die Zeichnungsbefugnis für juristische Personen und die Echtheit der Unterschriften zu prüfen.
 
-###### § 97[^3] IV. Gesellschaftsrechtliche Feststellungen
+###### § 97[^4] IV. Gesellschaftsrechtliche Feststellungen
 
-Feststellungsurkunden über Vorgänge bei den Handelsgesellschaften und Genossenschaften, wie die Kapitalherabsetzung (Art. 734 und 788 OR[^8]) oder die Herabsetzung oder Aufhebung der Anteilscheine der Genossenschaft (Art. 874 OR[^8]) werden in den Formen der §§ 35–50 errichtet.
+Feststellungsurkunden über Vorgänge bei den Handelsgesellschaften und Genossenschaften, wie die Kapitalherabsetzung (Art. 734 und 788 OR[^9]) oder die Herabsetzung oder Aufhebung der Anteilscheine der Genossenschaft (Art. 874 OR[^9]) werden in den Formen der §§ 35–50 errichtet.
 
 ## B. Die familienrechtlichen Notariatsgeschäfte
 
-###### § 98[^3] I. Eheverträge – 1. Form
+###### § 98[^4] I. Eheverträge – 1. Form
 
-Für die Beurkundung der Eheverträge (Art. 182–184 ZGB[^7]) gelten die Vorschriften des Abschnittes B des ersten Teils (§§ 12–34) mit den nachfolgenden Ergänzungen.
+Für die Beurkundung der Eheverträge (Art. 182–184 ZGB[^8]) gelten die Vorschriften des Abschnittes B des ersten Teils (§§ 12–34) mit den nachfolgenden Ergänzungen.
 
 ###### § 99 2. Inhalt
 
 <sup>1</sup> Für die Güterstände sind die gesetzlichen Bezeichnungen zu verwenden, und bei einer allfälligen Umschreibung des Begriffes eines Güterstandes sollen nach Möglichkeit die Ausdrücke des Gesetzgebers benützt werden. . . .[^12]
 
-<sup>2</sup> Wollen die Parteien im Ehevertrag Bestimmungen aufnehmen, die nicht ausschliesslich güterrechtliche Verhältnisse regeln, sondern erbrechtlichen Charakter haben, so ist ihnen der Abschluss eines Ehe- und Erbvertrages in den Formen des Art. 512 ZGB[^7] nahezulegen und, falls sie es ablehnen, in der Ehevertragsurkunde ein entsprechender Vermerk anzubringen (§ 20 Abs. 3).
+<sup>2</sup> Wollen die Parteien im Ehevertrag Bestimmungen aufnehmen, die nicht ausschliesslich güterrechtliche Verhältnisse regeln, sondern erbrechtlichen Charakter haben, so ist ihnen der Abschluss eines Ehe- und Erbvertrages in den Formen des Art. 512 ZGB[^8] nahezulegen und, falls sie es ablehnen, in der Ehevertragsurkunde ein entsprechender Vermerk anzubringen (§ 20 Abs. 3).
 
 <sup>3</sup> ...[^12]
 
-###### § 100[^3] 3. Ausschluss der Stellvertretung
+###### § 100[^4] 3. Ausschluss der Stellvertretung
 
-<sup>1</sup> Die Parteien haben zur Beurkundung persönlich zu erscheinen; sie können sich nicht durch Bevollmächtigte vertreten lassen (Art. 184 ZGB[^7]).
+<sup>1</sup> Die Parteien haben zur Beurkundung persönlich zu erscheinen; sie können sich nicht durch Bevollmächtigte vertreten lassen (Art. 184 ZGB[^8]).
 
-<sup>2</sup> Hat eine Vertragspartei einen gesetzlichen Vertreter (Art. 304, 407, 421 Ziff. 9 ZGB[^7]), so hat dieser bei der Beurkundung neben ihr mitzuwirken und die Urkunde ebenfalls zu unterzeichnen (Art. 183 und 184 ZGB[^7]).
+<sup>2</sup> Hat eine Vertragspartei einen gesetzlichen Vertreter (Art. 304, 407, 421 Ziff. 9 ZGB[^8]), so hat dieser bei der Beurkundung neben ihr mitzuwirken und die Urkunde ebenfalls zu unterzeichnen (Art. 183 und 184 ZGB[^8]).
 
-###### § 101[^3] 4. Hinweise
+###### § 101[^4] 4. Hinweise
 
-Ehegatten, die ihre Ehe vor dem 1. Januar 1988 geschlossen haben, sind auf die übergangsrechtlichen Bestimmungen (Art. 9 ff. SchlTzZGB[^7]) hinzuweisen. Das Ergebnis der Abklärungen über die für die Ehegatten massgebenden Rechtsverhältnisse ist im Ehevertrag festzuhalten.
+Ehegatten, die ihre Ehe vor dem 1. Januar 1988 geschlossen haben, sind auf die übergangsrechtlichen Bestimmungen (Art. 9 ff. SchlTzZGB[^8]) hinzuweisen. Das Ergebnis der Abklärungen über die für die Ehegatten massgebenden Rechtsverhältnisse ist im Ehevertrag festzuhalten.
 
 ###### § 102 II. Inventar über Vermögenswerte der Ehegatten
 
-<sup>1</sup> Die Errichtung der öffentlichen Urkunde über die Vermögenswerte der Ehegatten gemäss Art. 195 a ZGB[^7] erfolgt in den Formen der §§ 12–32, auch wenn der Notar nicht bloss die Erklärungen der Ehegatten zu beurkunden, sondern das Inventar selber aufzunehmen hat.[^3]
+<sup>1</sup> Die Errichtung der öffentlichen Urkunde über die Vermögenswerte der Ehegatten gemäss Art. 195 a ZGB[^8] erfolgt in den Formen der §§ 12–32, auch wenn der Notar nicht bloss die Erklärungen der Ehegatten zu beurkunden, sondern das Inventar selber aufzunehmen hat.[^4]
 
 <sup>2</sup> Im Interesse der Beweiskraft des Inventars wirkt der Notar darauf hin, dass die Inventargegenstände, insbesondere der Hausrat, nicht nur mit Sammelbezeichnungen (Wäsche, Kücheneinrichtung, Möbel usw.), sondern möglichst genau nach Zahl, Art oder Wert der Gegenstände aufgeführt werden.
 
 §§ 103 und 104.[^12]
 
-###### § 105[^3] III. Rechtswahl
+###### § 105[^4] III. Rechtswahl
 
 Wählen Ehegatten mit früherem Wohnsitz im Ausland oder im Hinblick auf die Verlegung ihres Wohnsitzes ins Ausland einen Güterstand im Sinne von Art. 52 IPRG[^16] in der Form eines Ehevertrages, so ist in den Vertrag eine ausdrückliche Vereinbarung aufzunehmen (Art. 53 Abs. 1 IPRG[^16]).
 
@@ -625,13 +625,13 @@ Wählen Ehegatten mit früherem Wohnsitz im Ausland oder im Hinblick auf die Ver
 
 ###### § 109 V. Familienstiftung und Gemeinderschaft
 
-Die Beurkundung der Errichtung einer Familienstiftung (Art. 335 ZGB[^7]) und des Vertrages über die Begründung einer Gemeinderschaft (Art. 336 und 337 ZGB[^7]) erfolgen in den Formen der §§ 12–34 und 89–91.
+Die Beurkundung der Errichtung einer Familienstiftung (Art. 335 ZGB[^8]) und des Vertrages über die Begründung einer Gemeinderschaft (Art. 336 und 337 ZGB[^8]) erfolgen in den Formen der §§ 12–34 und 89–91.
 
 ###### § 110 VI. Vormundschaftliches öffentliches Inventar
 
-<sup>1</sup> Die auf Anordnung des Bezirksrates (§ 100 EGzZGB[^5]) vom Notar durchzuführende Aufnahme des vormundschaftlichen öffentlichen Inventars gemäss Art. 398 Abs. 3 ZGB[^7] erfolgt nach den Vorschriften über das erbrechtliche öffentliche Inventar (§ 145 dieser Verordnung, Art. 580 ff. ZGB[^7], § 130 EGzZGB[^5]).
+<sup>1</sup> Die auf Anordnung des Bezirksrates (§ 100 EG zum ZGB[^6]) vom Notar durchzuführende Aufnahme des vormundschaftlichen öffentlichen Inventars gemäss Art. 398 Abs. 3 ZGB[^8] erfolgt nach den Vorschriften über das erbrechtliche öffentliche Inventar (§ 145 dieser Verordnung, Art. 580 ff. ZGB[^8], § 130 EG zum ZGB[^6]).
 
-<sup>2</sup> Die zur Aufnahme des Inventars zugezogenen Personen sind auf die Bestimmungen der §§ 85–96 EGzZGB[^5] aufmerksam zu machen.
+<sup>2</sup> Die zur Aufnahme des Inventars zugezogenen Personen sind auf die Bestimmungen der §§ 85–96 EG zum ZGB[^6] aufmerksam zu machen.
 
 <sup>3</sup> Das Geschäft ist im Geschäftsverzeichnis (§§ 58 und 139) einzutragen.
 
@@ -645,18 +645,18 @@ Der Notar erteilt Rat in Erbschaftssachen und hilft bei der Abfassung von letztw
 
 ###### § 112 II. Aufbewahrung von letztwilligen Verfügungen und Erbverträgen – 1. Entgegennahme – a. Arten von Verfügungen
 
-Der Notar nimmt zur Aufbewahrung entgegen (§ 1 Abs. 1 lit. a Ziff. 3 NotG[^4]):[^3]
+Der Notar nimmt zur Aufbewahrung entgegen (§ 1 Abs. 1 lit. a Ziff. 3 NotG[^5]):[^4]
 
-- 1. [^3] öffentliche letztwillige Verfügungen (Art. 504 Abs. 2 ZGB[^7]);
-- 2. [^3] eigenhändige letztwillige Verfügungen (Art. 504 Abs. 2 ZGB);
-- 3. von der zuständigen Gerichtsbehörde aufgenommene Protokolle über mündliche Verfügungen gemäss Art. 506–507 ZGB[^7] und § 215 Ziff. 17 ZPO[^10];
+- 1. [^4] öffentliche letztwillige Verfügungen (Art. 504 Abs. 2 ZGB[^8]),
+- 2. [^4] eigenhändige letztwillige Verfügungen (Art. 504 Abs. 2 ZGB[^8]),
+- 3. [^3] von der zuständigen Gerichtsbehörde aufgenommene Protokolle über mündliche Verfügungen gemäss Art. 506–507 ZGB[^8],
 - 4. Erbverträge, welche nach dem Willen der Parteien (§ 132) der zuständigen Behörde zur Eröffnung einzuliefern sind.
 
 ###### § 113 b. Prüfung bei der Entgegennahme
 
 <sup>1</sup> Die eigenhändige Verfügung kann dem Notar offen oder verschlossen übergeben werden.
 
-<sup>2</sup> Wird sie unverschlossen zugesandt oder persönlich überbracht, so soll sich der Notar davon überzeugen, dass die Formvorschriften des Art. 505 ZGB[^7] erfüllt sind.
+<sup>2</sup> Wird sie unverschlossen zugesandt oder persönlich überbracht, so soll sich der Notar davon überzeugen, dass die Formvorschriften des Art. 505 ZGB[^8] erfüllt sind.
 
 ###### § 114[^17] c. Meldungen
 
@@ -676,8 +676,8 @@ Der Notar legt die Verfügung sofort in einen besondern Umschlag, den er mit der
 
 <sup>2</sup> Dieses Zeugnis soll ausser der Nummer und den Daten der Testamentskontrolle (§ 119) die Anweisung an den Testator enthalten:
 
-- a. das Zeugnis so zu verwahren, dass es nach seinem Tode von den Hinterlassenen leicht gefunden und der Notar zur Ablieferung an die zuständige Behörde veranlasst werden kann;
-- b. Wohnortsänderungen dem Notar zur Kenntnis zu bringen, um zu vermeiden, dass wegen Ungewissheit über Aufenthalt oder Tod des Testators seine Verfügung nicht zur Eröffnung gebracht werden kann (§ 125) und unbeachtet bleibt;
+- a. das Zeugnis so zu verwahren, dass es nach seinem Tode von den Hinterlassenen leicht gefunden und der Notar zur Ablieferung an die zuständige Behörde veranlasst werden kann,
+- b. Wohnortsänderungen dem Notar zur Kenntnis zu bringen, um zu vermeiden, dass wegen Ungewissheit über Aufenthalt oder Tod des Testators seine Verfügung nicht zur Eröffnung gebracht werden kann (§ 125) und unbeachtet bleibt,
 - c. die Verfügung zurückzuziehen, sobald sie bedeutungslos geworden ist.
 
 ###### § 117 b. Vorbehalt
@@ -712,9 +712,9 @@ Verlangt der Testator ausdrücklich, dass kein Zeugnis ausgestellt werde, so sin
 
 <sup>1</sup> Verlangt ein Testator nach der Hinterlegung Einsicht in seine Verfügung, so ist sie ihm ohne weiteres zu gewähren.
 
-<sup>2</sup> Drittpersonen, die sich auf die §§ 231 und 232 EGzZGB[^5] berufen, wird die Einsicht nur mit Einwilligung des Testators oder auf gerichtliche Anordnung hin gewährt.
+<sup>2</sup> Drittpersonen, die sich auf die §§ 231 und 232 EG zum ZGB[^6] berufen, wird die Einsicht nur mit Einwilligung des Testators oder auf gerichtliche Anordnung hin gewährt.
 
-###### § 122 6. Herausgabe der Verfügung – a. Empfangsberechtigte
+###### § 122 6. Herausgabe der Verfügung – a. Empfangs-berechtigte
 
 Zu Lebzeiten des Testators darf die Verfügung nur ihm selbst oder einer von ihm mit amtlich beglaubigter Spezialvollmacht versehenen Person herausgegeben werden.
 
@@ -726,7 +726,7 @@ Zu Lebzeiten des Testators darf die Verfügung nur ihm selbst oder einer von ihm
 
 ###### § 124 c. Verweigerung der Rückgabe
 
-<sup>1</sup> Zweifelt der Notar an der Urteilsfähigkeit eines Testators, der seine Verfügung zurückziehen will, so verlangt er von ihm die Vorlegung eines seine Urteilsfähigkeit bezeugenden ärztlichen Zeugnisses. Wird die Einreichung eines solchen Zeugnisses abgelehnt oder vermag es die Zweifel nicht zu beseitigen, so verweigert der Notar die Herausgabe der Verfügung, indem er den Testator auf die Möglichkeit hinweist, die hinterlegte Verfügung durch eine neue Verfügung ausser Kraft zu setzen, zu ändern oder zu ergänzen, ohne sie zurückziehen zu müssen (Art. 509 und 511 ZGB[^7]).
+<sup>1</sup> Zweifelt der Notar an der Urteilsfähigkeit eines Testators, der seine Verfügung zurückziehen will, so verlangt er von ihm die Vorlegung eines seine Urteilsfähigkeit bezeugenden ärztlichen Zeugnisses. Wird die Einreichung eines solchen Zeugnisses abgelehnt oder vermag es die Zweifel nicht zu beseitigen, so verweigert der Notar die Herausgabe der Verfügung, indem er den Testator auf die Möglichkeit hinweist, die hinterlegte Verfügung durch eine neue Verfügung ausser Kraft zu setzen, zu ändern oder zu ergänzen, ohne sie zurückziehen zu müssen (Art. 509 und 511 ZGB[^8]).
 
 <sup>2</sup> Geht der Wille des anscheinend urteilsfähigen Testators auf Widerruf oder Vernichtung der hinterlegten Verfügung, so veranlasst ihn der Notar, eine den Formvorschriften der letztwilligen Verfügung genügende entsprechende Erklärung abzugeben. Der Notar legt diese Erklärung zu dem als aufgehoben erklärten Testament, bringt auf diesem einen entsprechenden Vermerk an und behält beide Verfügungen unter der alten Nummer des Testamentsverzeichnisses weiter in Verwahrung.
 
@@ -734,7 +734,7 @@ Zu Lebzeiten des Testators darf die Verfügung nur ihm selbst oder einer von ihm
 
 ###### § 125 7. Auslieferung zur amtlichen Eröffnung
 
-<sup>1</sup> Sobald der Notar vom Ableben des Testators Kenntnis erhält, hat er dessen letztwillige Verfügung (bzw. den Erbvertrag) durch Boten oder als eingeschriebene Postsendung ungesäumt der zuständigen Amtsstelle zur amtlichen Eröffnung (Art. 556–558 ZGB[^7]) abzuliefern und einen Empfangsschein dafür zu verlangen.
+<sup>1</sup> Sobald der Notar vom Ableben des Testators Kenntnis erhält, hat er dessen letztwillige Verfügung (bzw. den Erbvertrag) durch Boten oder als eingeschriebene Postsendung ungesäumt der zuständigen Amtsstelle zur amtlichen Eröffnung (Art. 556–558 ZGB[^8]) abzuliefern und einen Empfangsschein dafür zu verlangen.
 
 <sup>2</sup> Muss eine letztwillige Verfügung zu diesem Zwecke an eine ausländische Amtsstelle gesandt werden, so stellt sie der Notar dem Obergericht zu. Das Obergericht trifft die zur Sicherstellung des Inhaltes der Verfügung erforderlichen Massnahmen.
 
@@ -764,25 +764,25 @@ Offenbar gegenstandslos gewordene letztwillige Verfügungen sind nach Einholung 
 
 ###### § 131 III. Öffentliche Beurkundungen – 1. Verfügungen von Todes wegen
 
-<sup>1</sup> Der Notar errichtet die öffentlichen Urkunden über die Verfügung von Todes wegen (letztwillige Verfügungen und Erbverträge) unter genauer Beachtung der besondern bundesrechtlich vorgeschriebenen Formen (Art. 499 bis 503 und 512 ZGB[^7]).
+<sup>1</sup> Der Notar errichtet die öffentlichen Urkunden über die Verfügung von Todes wegen (letztwillige Verfügungen und Erbverträge) unter genauer Beachtung der besondern bundesrechtlich vorgeschriebenen Formen (Art. 499 bis 503 und 512 ZGB[^8]).
 
 <sup>2</sup> Stellvertretung für die verfügenden Personen ist nicht zulässig.
 
-<sup>3</sup> Ist eine verfügende Person des Schreibens nicht kundig oder sonst zur Unterzeichnung nicht fähig, so darf (in Abweichung von § 28) die Unterschrift nicht durch Kreuze oder andere Zeichen ersetzt werden, sondern ist die Beurkundungsform des Art. 502 ZGB[^7] zu wählen.
+<sup>3</sup> Ist eine verfügende Person des Schreibens nicht kundig oder sonst zur Unterzeichnung nicht fähig, so darf (in Abweichung von § 28) die Unterschrift nicht durch Kreuze oder andere Zeichen ersetzt werden, sondern ist die Beurkundungsform des Art. 502 ZGB[^8] zu wählen.
 
 ###### § 132 2. Erbverträge
 
-Bei der öffentlichen Beurkundung von Erbverträgen (Verträge z. B. über Erbeinsetzungen, Vermächtnisse, Erbverzicht) gemäss Art. 512 ZGB[^7] sind die Parteien zur Erklärung darüber zu veranlassen, ob der Erbvertrag seinerzeit zur amtlichen Eröffnung gemäss Art. 556– 558 ZGB[^7]
+Bei der öffentlichen Beurkundung von Erbverträgen (Verträge z. B. über Erbeinsetzungen, Vermächtnisse, Erbverzicht) gemäss Art. 512 ZGB[^8] sind die Parteien zur Erklärung darüber zu veranlassen, ob der Erbvertrag seinerzeit zur amtlichen Eröffnung gemäss Art. 556– 558 ZGB[^8]
 
 gelangen soll. Hievon ist am Schluss der Urkunde Vormerk zu nehmen.
 
 ###### § 133 3. Mitwirkung von Zeugen
 
-<sup>1</sup> Es ist möglichst zu vermeiden, als Zeugen bei der öffentlichen Beurkundung gemäss Art. 501–503 ZGB[^7] Personal des Notariates beizuziehen.
+<sup>1</sup> Es ist möglichst zu vermeiden, als Zeugen bei der öffentlichen Beurkundung gemäss Art. 501–503 ZGB[^8] Personal des Notariates beizuziehen.
 
 <sup>2</sup> Bei Zweifeln über die Urteilsfähigkeit des Testators (§§ 14 und 20) ist anzustreben, dass ein Arzt als Beurkundungszeuge beigezogen wird.
 
-<sup>3</sup> In die Zeugenerklärung soll ausser den vom Gesetz verlangten Angaben die Bestätigung aufgenommen werden, dass Art. 503 ZGB[^7] dem Testator und den Zeugen zur Kenntnis gebracht worden sei und dass nach ihrer Erklärung für die Zeugen kein Ausschliessungsgrund vorliege.
+<sup>3</sup> In die Zeugenerklärung soll ausser den vom Gesetz verlangten Angaben die Bestätigung aufgenommen werden, dass Art. 503 ZGB[^8] dem Testator und den Zeugen zur Kenntnis gebracht worden sei und dass nach ihrer Erklärung für die Zeugen kein Ausschliessungsgrund vorliege.
 
 ###### § 134 4. Bezeichnung des Notars als Willensvollstrecker
 
@@ -790,7 +790,7 @@ Bei öffentlichen Testamenten und Erbverträgen darf sich der Notar nicht als Wi
 
 ###### § 135 5. Aufbewahrung oder Herausgabe der Urkunden – a. Aufbewahrung
 
-Die verfügende Person ist darauf aufmerksam zu machen, dass sie das Original der öffentlichen Urkunde gemäss den §§ 112 ff. dem Notar zur Verwahrung übergeben kann (Art. 504 ZGB[^7]).
+Die verfügende Person ist darauf aufmerksam zu machen, dass sie das Original der öffentlichen Urkunde gemäss den §§ 112 ff. dem Notar zur Verwahrung übergeben kann (Art. 504 ZGB[^8]).
 
 ###### § 136 b. Herausgabe von Testamenten
 
@@ -800,32 +800,31 @@ Will die verfügende Person das Original an sich nehmen, so hat sie mit der Empf
 
 <sup>1</sup> Erbverträge dürfen nur mit Zustimmung aller Parteien herausgegeben werden, und es ist von ihnen allen die Erklärung gemäss § 136 zu unterzeichnen.
 
-<sup>2</sup> Erbverträge, die beim Todesfall vom Notariat zur Eröffnung einzureichen sind (§§ 132 und 125), werden wie hinterlegte Testamente aufbewahrt (§§ 112 ff.). Im übrigen werden die Urschriften der Erbverträge zum Urkundenbuch B gelegt.
+<sup>2</sup> Erbverträge, die beim Todesfall vom Notariat zur Eröffnung einzureichen sind (§§ 132 und 125), werden wie hinterlegte Testamente aufbewahrt (§§ 112 ff.). Im Übrigen werden die Urschriften der Erbverträge zum Urkundenbuch B gelegt.
 
 ###### § 138 d. Kopien
 
 Für jede nicht dauernd beim Amt bleibende Originalurkunde ist eine beglaubigte Abschrift oder Fotokopie zum Urkundenbuch B zu legen (§ 52).
 
-###### § 139 IV. Geschäfte der Erbschaftsverwaltung und Erbteilung – 1. Geschäftsarten
+###### § 139[^3] IV. Geschäfte der Erbschaftsverwaltung und Erbteilung – 1. Geschäftsarten
 
-Der Notar besorgt gemäss § 217 ZPO[^10] folgende erbrechtlichen Geschäfte:
+Der Notar besorgt gemäss § 137 GOG[^2] folgende erbrechtlichen Geschäfte:
 
-- 1. die Aufnahme von Inventaren und die Vornahme von Siegelungen (Art. 490, 552 und 553 ZGB[^7]);
-- 2. die Erbschaftsverwaltung (Art. 554 ZGB[^7]);
-- 3. die Aufnahme von öffentlichen Inventaren (Art. 580 ff. ZGB[^7]);
-- 4. die Durchführung des Rechnungsrufes (Art. 592 ZGB[^7] und § 132 EGzZGB[^5]);
-- 5. die amtliche Liquidation von Erbschaften (Art. 595/596 ZGB[^7]);
-- 6. die Vertretung von Erbengemeinschaften (Art. 602 Abs. 3 ZGB[^7]);
-- 7. die Mitwirkung bei der Teilung von Erbschaften für den Gläubiger oder Erwerber eines Erbanspruches (Art. 609 ZGB[^7]);
-- 8. die Mitwirkung bei der Losbildung (Art. 611 ZGB[^7]).
+- 1. Aufnahme des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB[^8]),
+- 2. Sicherung des Erbganges (Art. 551 ZGB[^8]), insbesondere Siegelung und Inventarisation, soweit dies nicht Sache der Vormundschaftsbehörde ist (Art. 552 und 553 ZGB[^8], § 125 EG zum ZGB[^6]), Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB[^8]),
+- 3. Aufnahme von öffentlichen Inventaren (Art. 580, 585 Abs. 2 und 587 ZGB[^8]), Durchführung des Rechnungsrufs, wenn die Erbschaft an das Gemeinwesen fällt (Art. 592 ZGB[^8]),
+- 4. Amtliche Liquidation (Art. 595 ZGB[^8]),
+- 5. Vertretung von Erbengemeinschaften (Art. 602 Abs. 3 ZGB[^8]),
+- 6. Mitwirkung bei der Teilung von Erbschaften und Mitwirkung bei Losbildungen (Art. 609 und 611 ZGB[^8]),
+- 7. Festlegung der Versteigerungs- und Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB[^8]).
 
-###### § 140 2. Zuständigkeit für die Auftragserteilung
+###### § 140[^3] 2. Zuständigkeit für die Auftragserteilung
 
-<sup>1</sup> Geschäfte der in § 139 aufgeführten Art hat der Notar nur aus Auftrag des zuständigen Einzelrichters im summarischen Verfahren entgegenzunehmen (§ 217 ZPO[^10]).
+<sup>1</sup> Geschäfte der in § 139 aufgeführten Art hat der Notar nur aus Auftrag des Einzelgerichts entgegenzunehmen (§ 138 GOG[^2]).
 
-<sup>2</sup> Gesuche anderer Behörden (vorbehältlich § 110) und von Privaten verweist der Notar an den Einzelrichter.
+<sup>2</sup> Gesuche anderer Behörden (vorbehältlich § 110) und von Privaten verweist der Notar an das Einzelgericht.
 
-<sup>3</sup> Die Durchführung von Erbteilungen ist nur im Rahmen von Art. 611 ZGB[^7] und § 217 ZPO[^10] Amtssache.
+<sup>3</sup> Die Durchführung von Erbteilungen ist nur im Rahmen von Art. 611 ZGB[^8] und § 137 GOG[^2] Amtssache.
 
 ###### § 141 3. Rechtshilfe
 
@@ -849,9 +848,9 @@ Bei Beginn jeder Erbschaftsverwaltung und bei Erbenvertretungen, in welchen Akti
 
 ###### § 145 7. Öffentliches Inventar
 
-<sup>1</sup> Bei der Errichtung eines öffentlichen Inventars gemäss Art. 581–584 ZGB[^7] ist ein Einvernahmeprotokoll der Erben über die Vermögensverhältnisse des Erblassers zu erstellen und von den Erben zu unterzeichnen.
+<sup>1</sup> Bei der Errichtung eines öffentlichen Inventars gemäss Art. 581–584 ZGB[^8] ist ein Einvernahmeprotokoll der Erben über die Vermögensverhältnisse des Erblassers zu erstellen und von den Erben zu unterzeichnen.
 
-<sup>2</sup> Die Erben sind hiebei auf ihre Verantwortlichkeit gemäss Art. 581 Abs. 2 und 3 ZGB[^7] und auf die Straffolgen unwahrer Aussagen oder der Beseitigung von Vermögensstücken hinzuweisen (§ 127 EGzZGB[^5], § 1 Abs. 1 und § 2 Ziff. 2 Ordnungsstrafengesetz[^19], Art. 253 StGB[^9]).
+<sup>2</sup> Die Erben sind hiebei auf ihre Verantwortlichkeit gemäss Art. 581 Abs. 2 und 3 ZGB[^8] und auf die Straffolgen unwahrer Aussagen oder der Beseitigung von Vermögensstücken hinzuweisen (§ 127 EG zum ZGB[^6], § 1 Abs. 1 und § 2 Ziff. 2 Ordnungsstrafengesetz[^19], Art. 253 StGB[^10]).
 
 <sup>3</sup> Der Notar legt das abgeschlossene Inventar den Beteiligten zur Einsicht auf und macht dies in geeigneter Weise durch Veröffentlichung oder besondere Anzeigen bekannt.
 
@@ -879,9 +878,9 @@ Die im Zusammenhang mit der Grundbuchführung notwendigen öffentlichen Beurkund
 
 ###### § 153 2. Urkundsbeamter
 
-<sup>1</sup> Wird die Beurkundung durch einen vom Obergericht hiezu ermächtigten Beamten oder Angestellten des Notariats vorgenommen (§ 13 lit. b NotG[^4]), so hat er die Urkunde mit der Formel zu unterzeichnen: «Notariat X, NN, Urkundsbeamter».[^3]
+<sup>1</sup> Wird die Beurkundung durch einen vom Obergericht hiezu ermächtigten Beamten oder Angestellten des Notariats vorgenommen (§ 13 lit. b NotG[^5]), so hat er die Urkunde mit der Formel zu unterzeichnen: «Notariat X, NN, Urkundsbeamter».[^4]
 
-<sup>2</sup> Der Urkundsbeamte darf mit Ermächtigung des Notars Doppel der von ihm errichteten Urkunden selber unterzeichnen. Im übrigen ist er zur Unterzeichnung von Abschriften und Zeugnissen nicht befugt.
+<sup>2</sup> Der Urkundsbeamte darf mit Ermächtigung des Notars Doppel der von ihm errichteten Urkunden selber unterzeichnen. Im Übrigen ist er zur Unterzeichnung von Abschriften und Zeugnissen nicht befugt.
 
 ###### § 154 3. Verträge über Eigentumsübertragungen – a. Bekanntgabe des Grundbuchinhaltes
 
@@ -897,13 +896,13 @@ Bezieht sich ein Rechtsgeschäft auch auf Grundstücke eines andern zürcherisch
 
 ###### § 156 c. Beschreibung der Grundstücke
 
-Mit Zustimmung der Parteien kann die Beschreibung der Grundstücke in der Urkunde auf die wichtigsten Angaben (Grundbuch- bzw. Grundprotokoll- oder Grundregister-Zitat, Kataster- und Assekuranz-Nummern, Grundfläche) beschränkt und im übrigen (insbesondere hinsichtlich der Grenzen, Anmerkungen und Dienstbarkeiten) auf die Bücher verwiesen werden.
+Mit Zustimmung der Parteien kann die Beschreibung der Grundstücke in der Urkunde auf die wichtigsten Angaben (Grundbuch- bzw. Grundprotokoll- oder Grundregister-Zitat, Kataster- und Assekuranz-Nummern, Grundfläche) beschränkt und im Übrigen (insbesondere hinsichtlich der Grenzen, Anmerkungen und Dienstbarkeiten) auf die Bücher verwiesen werden.
 
 ###### § 157 d. Aufklärung der Parteien
 
 <sup>1</sup> Der Urkundsbeamte unterrichtet die Parteien eingehend über die gesetzlichen Bestimmungen betreffend die Gewährleistung für Rechts- und Sachmängel und bemüht sich, die Klauseln über die Wegbedingung der Nachwährschaft eindeutig zu fassen.
 
-<sup>2</sup> Wo das eidgenössische Grundbuch noch nicht eingeführt ist, ist der Erwerber auf die Möglichkeit des Bestehens nicht eingetragener dinglicher Rechte und Lasten hinzuweisen (Art. 48 SchlTzZGB[^7]).
+<sup>2</sup> Wo das eidgenössische Grundbuch noch nicht eingeführt ist, ist der Erwerber auf die Möglichkeit des Bestehens nicht eingetragener dinglicher Rechte und Lasten hinzuweisen (Art. 48 SchlTzZGB[^8]).
 
 <sup>3</sup> Ebenso ist er auf das Bestehen allfälliger gesetzlicher Pfandrechte aufmerksam zu machen.
 
@@ -919,7 +918,7 @@ Werden Rechte und Pflichten aus einem Kaufvertrag auf einen andern Käufer über
 
 ###### § 160 II. Geschäfte ohne öffentliche Beurkundung
 
-Auch bei den mit der Grundbuchführung zusammenhängenden weitern Geschäften, die nicht der öffentlichen Beurkundung bedürfen, z. B. Zuteilung von Grundstücken im Erbteilungsverfahren gemäss Art. 634 Abs. 2 ZGB[^7], Begründung von Eigentümerpfandtiteln (Art. 859 ZGB[^7]), Dienstbarkeiten gemäss Art. 732 ZGB[^7], von vorzumerkenden Rechtsverhältnissen, wie Vorkaufsrechten (Art. 216 Abs. 3 OR[^8]
+Auch bei den mit der Grundbuchführung zusammenhängenden weitern Geschäften, die nicht der öffentlichen Beurkundung bedürfen, z. B. Zuteilung von Grundstücken im Erbteilungsverfahren gemäss Art. 634 Abs. 2 ZGB[^8], Begründung von Eigentümerpfandtiteln (Art. 859 ZGB[^8]), Dienstbarkeiten gemäss Art. 732 ZGB[^8], von vorzumerkenden Rechtsverhältnissen, wie Vorkaufsrechten (Art. 216 Abs. 3 OR[^9]
 
 ), hilft der Notar den Parteien, ihre Erklärungen in die richtige Form zu bringen.
 
@@ -927,25 +926,25 @@ Auch bei den mit der Grundbuchführung zusammenhängenden weitern Geschäften, d
 
 ###### § 161 I. Bürgschaften – 1. Form
 
-<sup>1</sup> Bei der Bestellung einer Bürgschaft (Art. 493 Abs. 2 OR[^8]), der Vollmacht zur Eingehung einer Bürgschaft und des Versprechens zur Leistung einer Bürgschaft (gemäss Art. 493 Abs. 6 OR[^8]) wird die Willenserklärung des Bürgen in den Formen der §§ 12– 32 beurkundet.
+<sup>1</sup> Bei der Bestellung einer Bürgschaft (Art. 493 Abs. 2 OR[^9]), der Vollmacht zur Eingehung einer Bürgschaft und des Versprechens zur Leistung einer Bürgschaft (gemäss Art. 493 Abs. 6 OR[^9]) wird die Willenserklärung des Bürgen in den Formen der §§ 12–32 beurkundet.
 
-<sup>2</sup> Der Notar lehnt die Beurkundung von Bürgschaften ab, die keinen zahlenmässig festgesetzten Höchstbetrag der Haftung des Bürgen enthalten oder sonst offensichtlich den gesetzlichen Vorschriften nicht entsprechen (Art. 492 ff., insbesondere 499 Abs. 1 OR[^8]).
+<sup>2</sup> Der Notar lehnt die Beurkundung von Bürgschaften ab, die keinen zahlenmässig festgesetzten Höchstbetrag der Haftung des Bürgen enthalten oder sonst offensichtlich den gesetzlichen Vorschriften nicht entsprechen (Art. 492 ff., insbesondere 499 Abs. 1 OR[^9]).
 
 ###### § 162[^17] 2. Bürgschaften von Ehegatten und Personen in eingetragener Partnerschaft
 
 <sup>1</sup> Der Bürge ist zu veranlassen, sich über seinen Zivilstand auszusprechen. Wird seine Aussage nicht urkundenmässig nachgewiesen (§§ 36 und 37), so ist in der Beurkundung deutlich darzustellen, dass es sich um eine nicht nachgeprüfte Aussage des Bürgen handelt.
 
-<sup>2</sup> Ist der Bürge verheiratet oder lebt er in eingetragener Partnerschaft, so soll angestrebt werden, dass der Ehegatte bzw. der Partner gleichzeitig am Beurkundungsakt mitwirkt (Art. 494 Abs. 1 OR[^8]). Wenn der Bürge eine schriftliche Zustimmungserklärung vorlegt, ist auch dieser Vorgang in der Urkunde deutlich zu erwähnen und der Eindruck zu vermeiden, dass die nicht überprüfte Zustimmungserklärung einen Bestandteil der notariellen Beurkundung bilde.
+<sup>2</sup> Ist der Bürge verheiratet oder lebt er in eingetragener Partnerschaft, so soll angestrebt werden, dass der Ehegatte bzw. der Partner gleichzeitig am Beurkundungsakt mitwirkt (Art. 494 Abs. 1 OR[^9]). Wenn der Bürge eine schriftliche Zustimmungserklärung vorlegt, ist auch dieser Vorgang in der Urkunde deutlich zu erwähnen und der Eindruck zu vermeiden, dass die nicht überprüfte Zustimmungserklärung einen Bestandteil der notariellen Beurkundung bilde.
 
 ###### § 163 II. Verpfründungsvertrag
 
-<sup>1</sup> Beim Verpfründungsvertrag, der in den Formen des Erbvertrages zu beurkunden ist (Art. 522 OR[^8] und Art. 512 ZGB[^7]), sind die §§ 12–32 und 131 zu befolgen.
+<sup>1</sup> Beim Verpfründungsvertrag, der in den Formen des Erbvertrages zu beurkunden ist (Art. 522 OR[^9] und Art. 512 ZGB[^8]), sind die §§ 12–32 und 131 zu befolgen.
 
 <sup>2</sup> Steht der Verpfründungsvertrag im Zusammenhang mit der Abtretung von Grundstücken, so ist der ganze Vertrag in der für die Verpfründung notwendigen Form zu beurkunden.
 
 ###### § 164 III. Nutzniessungsinventar
 
-Die öffentliche Urkunde über das Nutzniessungsinventar gemäss Art. 763 ZGB[^7] wird in den Formen der §§ 12–32 und 102 aufgenommen.
+Die öffentliche Urkunde über das Nutzniessungsinventar gemäss Art. 763 ZGB[^8] wird in den Formen der §§ 12–32 und 102 aufgenommen.
 
 ###### § 164a[^15] IV. Vermögensvertrag bei eingetragener Partnerschaft
 
@@ -957,23 +956,27 @@ Die öffentliche Urkunde über das Nutzniessungsinventar gemäss Art. 763 ZGB[^7
 
 Für das Inventar von Personen in eingetragener Partnerschaft (Art. 20 PartG[^20]) gilt § 102 sinngemäss.
 
+###### § 164c[^21] VI. Vollstreckbare öffentliche Urkunde
+
+Für die Beurkundung einer vollstreckbaren öffentlichen Urkunde wird die Willenserklärung der verpflichtenden Partei in den Formen der §§ 12–32 beurkundet.
+
 ## F. Wechselproteste
 
 ###### § 165 I. Verzeichnisse und Belege
 
-<sup>1</sup> Die zur Protesterhebung eingehenden Wechsel und andern protestfähigen Papiere sind sofort und mit Angabe des Eingangstages in der Wechselkontrolle (§ 58) einzutragen.
+<sup>1</sup> Die zur Protesterhebung eingehenden Wechsel und andern protestfähigen Papiere sind sofort und mit Angabe des Eingangstages in der Wechselkontrolle ( § 58) einzutragen.
 
 <sup>2</sup> Geht ein Wechsel erst kurz vor Ablauf der Protestierungsfrist oder verspätet ein, so ist auch die Stunde des Einganges zu vermerken und § 57 anzuwenden.
 
-<sup>3</sup> Die Kopien der Wechselprotesturkunden (Art. 1036–1040 OR[^8]) werden mit der Nummer der Wechselkontrolle versehen und in Aktenordnern aufbewahrt.
+<sup>3</sup> Die Kopien der Wechselprotesturkunden (Art. 1036–1040 OR[^9]) werden mit der Nummer der Wechselkontrolle versehen und in Aktenordnern aufbewahrt.
 
 ###### § 166 II. Vorweisung – 1. Art der Aufforderung
 
-Ort, Zeitpunkt und Art der Aufforderung zur wechselrechtlichen Leistung (Art. 1036 Abs. 1 Ziff. 1–3 OR[^8]) sind in der Protesturkunde anzugeben. Machen es besondere Umstände notwendig, die Aufforderung telefonisch vorzunehmen, so sind sie ebenfalls in der Urkunde zu erwähnen.
+Ort, Zeitpunkt und Art der Aufforderung zur wechselrechtlichen Leistung (Art. 1036 Abs. 1 Ziff. 1–3 OR[^9]) sind in der Protesturkunde anzugeben. Machen es besondere Umstände notwendig, die Aufforderung telefonisch vorzunehmen, so sind sie ebenfalls in der Urkunde zu erwähnen.
 
 ###### § 167 2. Verspätete Protestbegehren
 
-Geht ein Wechsel verspätet zur Protestierung ein, so ist die Zahlungsaufforderung noch vorzunehmen, darüber aber (vorbehältlich Art. 1051 OR[^8]) keine Protesturkunde, sondern eine gewöhnliche Bescheinigung auszustellen.
+Geht ein Wechsel verspätet zur Protestierung ein, so ist die Zahlungsaufforderung noch vorzunehmen, darüber aber (vorbehältlich Art. 1051 OR[^9]) keine Protesturkunde, sondern eine gewöhnliche Bescheinigung auszustellen.
 
 ###### § 168 3. Domizil- und Zahlstellenwechsel
 
@@ -991,11 +994,11 @@ Bei Sichtwechseln hat mangels anderer Angabe die Protestaufnahme am Tage des Ein
 
 <sup>1</sup> Teil- oder Vollzahlungen auf Protestwechsel sind, solange die Protesturkunde nicht versandt ist, zuhanden des Wechselinhabers entgegenzunehmen und unverzüglich weiterzuleiten.
 
-<sup>2</sup> Bei Vollzahlung ohne die Verzugszinsen und die Kosten beschränkt sich die Protestaufnahme auf diese Zinsen und Kosten (Art. 1036 Abs. 2 OR[^8]).
+<sup>2</sup> Bei Vollzahlung ohne die Verzugszinsen und die Kosten beschränkt sich die Protestaufnahme auf diese Zinsen und Kosten (Art. 1036 Abs. 2 OR[^9]).
 
-###### § 172[^3] IV. Unterzeichnung der Protesturkunden
+###### § 172[^4] IV. Unterzeichnung der Protesturkunden
 
-Ist der Protest durch einen vom Obergericht hiezu besonders ermächtigten Beamten oder Angestellten des Notariats aufgenommen worden (§ 13 lit. a NotG[^4]), so hat er die Urkunde mit der Formel zu unterzeichnen: «Notariat X, NN Protestbeamter».
+Ist der Protest durch einen vom Obergericht hiezu besonders ermächtigten Beamten oder Angestellten des Notariats aufgenommen worden (§ 13 lit. a NotG[^5]), so hat er die Urkunde mit der Formel zu unterzeichnen: «Notariat X, NN Protestbeamter».
 
 ###### § 173
 
@@ -1007,9 +1010,9 @@ Ist der Protest durch einen vom Obergericht hiezu besonders ermächtigten Beamte
 
 <sup>2</sup> Jeder Beglaubigung ist die Nummer dieses Kontrollbuches beizufügen.
 
-###### § 175 II. Beglaubigung von Unterschriften 1.Verfahren
+###### § 175 II. Beglaubigung von Unterschriften – 1. Verfahren
 
-<sup>1</sup> Voraussetzungen und Durchführung der Beglaubigungen richten sich nach den Vorschriften der §§ 247–250 EGzZGB[^5] und der §§ 45 und 46 dieser Verordnung.
+<sup>1</sup> Voraussetzungen und Durchführung der Beglaubigungen richten sich nach den Vorschriften der §§ 247–250 EG zum ZGB[^6] und der §§ 45 und 46 dieser Verordnung.
 
 <sup>2</sup> Die Beglaubigung von Bleistiftunterschriften ist nicht zulässig.
 
@@ -1023,7 +1026,7 @@ Ist der Protest durch einen vom Obergericht hiezu besonders ermächtigten Beamte
 
 ###### § 177 3. Anerkennung der Unterschrift durch Bevollmächtigte
 
-<sup>1</sup> Wo die besondern Umstände es rechtfertigen, ist der Notar befugt, einer ihm bekannten Person das persönliche Erscheinen zu erlassen und die Anerkennung ihrer Unterschrift und die Unterzeichnung in der Beglaubigungskontrolle durch einen Bevollmächtigten vollziehen zu lassen (§ 247 Abs. 2 EGzZGB[^5]).
+<sup>1</sup> Wo die besondern Umstände es rechtfertigen, ist der Notar befugt, einer ihm bekannten Person das persönliche Erscheinen zu erlassen und die Anerkennung ihrer Unterschrift und die Unterzeichnung in der Beglaubigungskontrolle durch einen Bevollmächtigten vollziehen zu lassen (§ 247 Abs. 2 EG zum ZGB[^6]).
 
 <sup>2</sup> Die Vollmacht muss amtlich beglaubigt sein und die Erklärung enthalten, dass der Aussteller und gegebenenfalls das Unternehmen, als dessen Organ er handelt, alle Folgen einer missbräuchlichen Verwendung derselben selber trage, auf Geltendmachung von Schadenersatzansprüchen gegen den Notar und den Staat verzichte und sich ihnen zur Schadloshaltung gegenüber Ansprüchen Dritter verpflichte. Diese Vollmachten sind bei den Akten zur Beglaubigungskontrolle aufzubewahren.
 
@@ -1043,7 +1046,7 @@ Ist der Protest durch einen vom Obergericht hiezu besonders ermächtigten Beamte
 
 ###### § 180 III. Beglaubigung von Abschriften und Auszügen
 
-<sup>1</sup> Bei der Beglaubigung von Abschriften und Auszügen aus Urkunden und Büchern ist nach den §§ 248 und 249 EGzZGB[^5] zu verfahren.
+<sup>1</sup> Bei der Beglaubigung von Abschriften und Auszügen aus Urkunden und Büchern ist nach den §§ 248 und 249 EG zum ZGB[^6] zu verfahren.
 
 <sup>2</sup> Auch die von den Parteien vorgelegten Fotokopien sind (wegen der Möglichkeit von Fotomontagen) wie Abschriften Wort für Wort mit der Urschrift zu vergleichen.
 
@@ -1053,11 +1056,11 @@ Ist der Protest durch einen vom Obergericht hiezu besonders ermächtigten Beamte
 
 ###### § 181 IV. Sicherung des Datums
 
-Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Notar auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde (§ 250 EGzZGB[^5]).
+Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Notar auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde (§ 250 EG zum ZGB[^6]).
 
-###### § 181a[^3] V. Unterzeichnung der Beglaubigung
+###### § 181a[^4] V. Unterzeichnung der Beglaubigung
 
-Wird die Beglaubigung durch einen vom Obergericht hiezu ermächtigten Beamten oder Angestellten des Notariats unterzeichnet (§ 13 lit. c NotG[^4]), so hat er sich der Formel zu bedienen: «Notariat X, NN, Beglaubigungsbeamter».
+Wird die Beglaubigung durch einen vom Obergericht hiezu ermächtigten Beamten oder Angestellten des Notariats unterzeichnet (§ 13 lit. c NotG[^5]), so hat er sich der Formel zu bedienen: «Notariat X, NN, Beglaubigungsbeamter».
 
 ## H. Weitere allgemeine Notariatsgeschäfte
 
@@ -1073,15 +1076,15 @@ Bei der Ausstellung von Zeugnissen und Bescheinigungen, die nicht mit den Förml
 
 ###### § 184 II. Ursprungszeugnisse
 
-<sup>1</sup> Die Ausstellung von Ursprungszeugnissen zu zollamtlichen Zwecken ist (gemäss Art. 1 der Verordnung über die Ursprungszeugnisse der Handelsabteilung des EVD vom 2. Juni 1976[^21]) Sache der Handelskammer in Zürich, mit Ausnahme des Bezirkes Winterthur, für den die Kaufmännische Gesellschaft – Handelskammer – in Winterthur zuständig ist.
+<sup>1</sup> Die Ausstellung von Ursprungszeugnissen zu zollamtlichen Zwecken ist (gemäss Art. 1 der Verordnung über die Ursprungszeugnisse der Handelsabteilung des EVD vom 2. Juni 1976[^22]) Sache der Handelskammer in Zürich, mit Ausnahme des Bezirkes Winterthur, für den die Kaufmännische Gesellschaft – Handelskammer – in Winterthur zuständig ist.
 
 <sup>2</sup> Wird vom Notar zu andern Zwecken die Ausstellung von Herkunfts- oder Ursprungszeugnissen verlangt, so soll er (im Sinne der §§ 35–38) nur das bezeugen, was er durch eigene Wahrnehmung aus den ihm vorgelegten Büchern und Belegen und nötigenfalls durch Augenschein im Fabrikationsbetrieb hat feststellen können.
 
 ###### § 185 III. Freiwillige öffentliche Versteigerungen
 
-<sup>1</sup> Freiwillige öffentliche Versteigerungen führt der Notar nur durch, wenn er im Rahmen eines ihm erteilten amtlichen Auftrages kraft eigenen Rechtes (z. B. als amtlicher Erbschaftsverwalter, bei der amtlichen Erbschaftsliquidation) oder aus besonderem Auftrag des Einzelrichters im summarischen Verfahren (z. B. bei der Erbenvertretung) Mobilien und Immobilien zu veräussern hat (§ 223 Satz 2 EGzZGB[^5]).
+<sup>1</sup> Freiwillige öffentliche Versteigerungen führt der Notar nur durch, wenn er im Rahmen eines ihm erteilten amtlichen Auftrages kraft eigenen Rechts (z. B. als amtlicher Erbschaftsverwalter, bei der amtlichen Erbschaftsliquidation) oder aus besonderem Auftrag des Einzelgerichts (z. B. bei der Erbenvertretung) Mobilien und Immobilien zu veräussern hat (§ 223 Satz 2 EG zum ZGB[^6]).[^3]
 
-<sup>2</sup> Wollen die Beteiligten (z. B. die Erben) aus eigenem Entschluss dem Notar den Auftrag zur öffentlichen Versteigerung erteilen, so verweist er sie an den gemäss § 223 Satz 1 EGzZGB[^5] zuständigen Gemeindeammann.
+<sup>2</sup> Wollen die Beteiligten (z. B. die Erben) aus eigenem Entschluss dem Notar den Auftrag zur öffentlichen Versteigerung erteilen, so verweist er sie an den gemäss § 223 Satz 1 EG zum ZGB[^6] zuständigen Gemeindeammann.
 
 # Dritter Teil: Schlussbestimmungen
 
@@ -1093,20 +1096,20 @@ Bei der Ausstellung von Zeugnissen und Bescheinigungen, die nicht mit den Förml
 
 <sup>3</sup> Die Verwaltungskommission des Obergerichtes ist ermächtigt, ergänzende Weisungen durch Kreisschreiben zu erlassen.
 
-###### § 187[^6]
+###### § 187[^7]
 
 Die Verwaltungskommission des Obergerichts ist ermächtigt, über die Ausgestaltung und die Führung von Registern und Kontrollen mit Hilfe der EDV von dieser Verordnung abweichende Bestimmungen zu erlassen.
 
 [^1]: OS 40, 1247 und GS II, 332.
-[^2]: Heute § 106, LS 211.1.
-[^3]: Fassung gemäss V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
-[^4]: LS 242.
-[^5]: LS 230.
-[^6]: Eingefügt durch V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
-[^7]: SR 210.
-[^8]: SR 220.
-[^9]: SR 311.0.
-[^10]: LS 271.
+[^2]: LS 211.1.
+[^3]: Fassung gemäss B des Obergerichts vom 3. November 2010 (OS 65, 856; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^4]: Fassung gemäss V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
+[^5]: LS 242.
+[^6]: LS 230.
+[^7]: Eingefügt durch V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
+[^8]: SR 210.
+[^9]: SR 220.
+[^10]: SR 311.0.
 [^11]: LS 252.
 [^12]: Aufgehoben durch V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
 [^13]: LS 244.
@@ -1117,5 +1120,5 @@ Die Verwaltungskommission des Obergerichts ist ermächtigt, über die Ausgestalt
 [^18]: Aufgehoben durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
 [^19]: LS 312.
 [^20]: SR 211.231.
-[^21]: SR 946.311.
-[^22]: SR 221.411.
+[^21]: Eingefügt durch B des Obergerichts vom 3. November 2010 (OS 65, 856; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^22]: SR 946.311.
