@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/170917/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -111,9 +111,9 @@ pour une durée n’excédant pas 6 mois. La décision est publiée dans la Feui
 Art. 7(14) Signalisation pour des tiers
 Le département perçoit un émolument de 400 F pour les frais de procédure relatifs aux décisions prises en
 application de l'article 8 de la loi.
+
 Chapitre IIA(6) Zones de parcage
 Art. 7A(12) Secteurs
-
 1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage
 des véhicules automobiles sur la voie publique, au moins du lundi au vendredi et de 9 h à 17 h, à l'exception
 des voitures automobiles des résidents ou identifiées par un macaron multizones.
@@ -158,14 +158,24 @@ Art. 7F(6) Disposition pénale
 La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement
 ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus remplies sont punissables.
 
-Art. 7G(12) Macaron multizones
-1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) multizones sont disponibles pour toutes
+Art. 7G(18) Macarons multizones
+1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 9 h 00 à 19 h 00)
+multizones « tout public » sont disponibles pour toute personne en faisant la demande.
+2 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 8 h 00 à 19 h 00)
 
-personnes en faisant la demande.
-2 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne
-donnent droit à aucune dérogation aux règles générales de stationnement en zone bleue.
-3 Les macarons multizones peuvent être obtenus contre paiement d'une taxe de 10 F, par macaron.
-4 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
+multizones « plus » sont disponibles pour les personnes usant de camionnettes-outil, de véhicules
+approvisionnant les chantiers, ainsi que de véhicules pour des interventions d'urgence, dans le cadre de leur
+activité professionnelle. Ce type de macaron permet aux bénéficiaires de stationner leur véhicule utilitaire et
+sérigraphié, dans les secteurs délimités par le plan annexé, tant en zone bleue qu'aux endroits où la durée de
+parcage des voitures automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
+3 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne
+
+donnent droit à aucune dérogation aux règles générales de stationnement en zone bleue et aux endroits où la
+durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa
+2.
+4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de
+10 F à la demi-journée, et de 20 F à la journée.
+5 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
 
 Chapitre III Utilisation de la voie publique
 Art. 8 Enlèvement de véhicules
@@ -228,6 +238,7 @@ Art. 11A(10) Nomination et durée du mandat
 Les membres du Conseil des déplacements sont nommés par le Conseil d’Etat pour une durée de 4 ans,
 renouvelable, sur proposition de chacun des milieux concernés.
 Art. 11B(10) Présidence et secrétariat
+
 1 Le Conseil d'Etat désigne le président du Conseil des déplacements.
 
 2 Le secrétariat du Conseil des déplacements est assuré par le département.
@@ -237,12 +248,13 @@ Art. 11C(10) Fonctionnement
 convocation de son président.
 2 Le Conseil des déplacements peut par ailleurs, en fonction des sujets traités, créer des commissions ad hoc.
 
-Chapitre V(9) Recours au Tribunal administratif
+Chapitre V(9) Recours à la chambre administrative de la Cour
+de justice(19)
 Art. 12(9) Décisions sur requête
 Indépendamment des recours dirigés contre des réglementations locales du trafic au sens de l'article 6A de la
-loi, le Tribunal administratif est compétent pour connaître des recours formés contre les décisions prises sur
-requête au sens de l'article 106, alinéa 2, de l'ordonnance fédérale du 5 septembre 1979 sur la signalisation
-routière. La commune de site a qualité pour recourir.
+loi, la chambre administrative de la Cour de justice(19) est compétente pour connaître des recours formés
+contre les décisions prises sur requête au sens de l'article 106, alinéa 2, de l'ordonnance fédérale du 5
+septembre 1979 sur la signalisation routière. La commune de site a qualité pour recourir.
 
 Chapitre VI Disposition pénale
 Art. 13 Disposition pénale
@@ -401,6 +413,18 @@ n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe
 18.05.2010
 
 18.05.2010
+
+18. n.t. : 7G
+
+13.10.2010
+
+01.01.2011
+
+19. n.t. : chap. V, 12
+
+01.01.2011
+
+01.01.2011
 
 RSG
 
