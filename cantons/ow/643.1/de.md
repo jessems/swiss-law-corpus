@@ -3,347 +3,216 @@ jurisdiction: "OW"
 number: "643.1"
 title: "Allgemeines Gebührengesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/69333/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.1/versions/565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13564"
-format: "pdf"
+format: "lexwork"
 ---
 
 643.1
+
 Allgemeines Gebührengesetz
-vom 21. April 20051
+
+vom 21.04.2005 (Stand 01.01.2011)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 39 Absatz 1 und Artikel 60 der Kantonsverfassung vom
-19. Mai 19682,
+
+gestützt auf Artikel 39 Absatz 1 und Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
 
-I. Geltungsbereich und Begriffe
-Art. 1
+# 1. Geltungsbereich und Begriffe
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieses Gesetz regelt die Erhebung von Gebühren und den Ersatz von Auslagen für Amtshandlungen vor den Verwaltungsbehörden des Kantons sowie für die Inanspruchnahme öffentlicher Einrichtungen des Kantons, soweit es sich nicht um Verwaltungssachen handelt, die durch Verfügung gemäss Staatsverwaltungsgesetz[^2] zu erledigen sind.
 
-Dieses Gesetz regelt die Erhebung von Gebühren und den Ersatz von
-Auslagen für Amtshandlungen vor den Verwaltungsbehörden des Kantons
-sowie für die Inanspruchnahme öffentlicher Einrichtungen des Kantons,
-soweit es sich nicht um Verwaltungssachen handelt, die durch Verfügung
-gemäss Staatsverwaltungsgesetz3 zu erledigen sind.
-2
+<sup>2</sup> Das Gesetz wird nur so weit angewendet, als nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
 
-Das Gesetz wird nur so weit angewendet, als nicht besondere
-eidgenössische, interkantonale oder kantonale Vorschriften bestehen.
-Art. 2
+###### Art. 2 Verwaltungsgebühren
 
-Verwaltungsgebühren
+<sup>1</sup> Verwaltungsgebühren sind Gebühren für die Inanspruchnahme von Amtshandlungen der Verwaltungsbehörden. Darunter fallen insbesondere Gebühren für schriftliche Bescheinigungen, Kontrollen, Beratungen und Registerauszüge.
 
-Verwaltungsgebühren sind Gebühren für die Inanspruchnahme von
-Amtshandlungen der Verwaltungsbehörden. Darunter fallen insbesondere
-Gebühren für schriftliche Bescheinigungen, Kontrollen, Beratungen und
-Registerauszüge.
-Art. 3
+###### Art. 3 Kanzleigebühren
 
-Kanzleigebühren
+<sup>1</sup> Kanzleigebühren sind Gebühren für einfache Tätigkeiten der Verwaltung, die keinen besonderen Prüfungs- und Kontrollaufwand erfordern. Darunter fallen insbesondere Gebühren für das Erstellen von Fotokopien und die Zustellung von Urkunden.
 
-Kanzleigebühren sind Gebühren für einfache Tätigkeiten der Verwaltung, die
-keinen besonderen Prüfungs- und Kontrollaufwand erfordern. Darunter fallen
-insbesondere Gebühren für das Erstellen von Fotokopien und die Zustellung
-von Urkunden.
-Art. 4
+###### Art. 4 Benützungsgebühren
 
-Benützungsgebühren
+<sup>1</sup> Benützungsgebühren sind Gebühren, die für die Inanspruchnahme öffentlicher Einrichtungen geschuldet werden, wenn sie den Gemeingebrauch übersteigt. Darunter fallen insbesondere Gebühren für den gesteigerten Gemeingebrauch und für die Sondernutzung an Strassen und Gewässern sowie für die Benützung von Gebäuden und Einrichtungen.
 
-Benützungsgebühren sind Gebühren, die für die Inanspruchnahme
-öffentlicher Einrichtungen geschuldet werden, wenn sie den Gemeingebrauch übersteigt. Darunter fallen insbesondere Gebühren für den
-gesteigerten Gemeingebrauch und für die Sondernutzung an Strassen und
-Gewässern sowie für die Benützung von Gebäuden und Einrichtungen.
-Art. 5
+###### Art. 5 Auslagen
 
-Auslagen
+<sup>1</sup> Auslagen sind Kosten, die der Behörde bei der Erfüllung ihrer Aufgaben erwachsen. Darunter fallen insbesondere die Kosten für Beweiserhebungen (Augenscheine, Gutachten, Zeugengelder), Veröffentlichungen, Übersetzungen, Abklärungen, Porti und Telefongespräche.
 
-1
+<sup>2</sup> Kleine Auslagen sind in den Gebühren inbegriffen.
 
-Auslagen sind Kosten, die der Behörde bei der Erfüllung ihrer Aufgaben
-erwachsen. Darunter fallen insbesondere die Kosten für Beweiserhebungen
-(Augenscheine, Gutachten, Zeugengelder), Veröffentlichungen, Übersetzungen, Abklärungen, Porti und Telefongespräche.
-2
+# 2. Gebührenbemessung
 
-Kleine Auslagen sind in den Gebühren inbegriffen.
+###### Art. 6 Allgemeine Grundsätze
 
-Allgemeines Gebührengesetz
+<sup>1</sup> Die Gebühren bemessen sich nach den Grundsätzen der Rechtsgleichheit und der Äquivalenz.
 
-643.1
+###### Art. 7 Verwaltungs- und Kanzleigebühren
 
-II. Gebührenbemessung
-Art. 6
+<sup>1</sup> Die Verwaltungs- und Kanzleigebühren bemessen sich zusätzlich nach dem massgeblichen Aufwand (Kostendeckungsprinzip).
 
-Allgemeine Grundsätze
+<sup>2</sup> Der massgebliche Aufwand besteht aus der Summe der durch die Amtshandlung entstehenden unmittelbaren und mittelbaren Kosten.
 
-Die Gebühren bemessen sich nach den Grundsätzen der Rechtsgleichheit
-und der Äquivalenz.
-Art. 7
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
 
-Verwaltungs- und Kanzleigebühren
+###### Art. 8 Benützungsgebühren
 
-1
+<sup>1</sup> Die Benützungsgebühren bemessen sich zusätzlich nach dem wirtschaftlichen Vorteil, der sich aus der Benützung der öffentlichen Einrichtung ergibt.
 
-Die Verwaltungs- und Kanzleigebühren bemessen sich zusätzlich nach
-dem massgeblichen Aufwand (Kostendeckungsprinzip).
-2
+<sup>2</sup> Die Benützungsgebühr kann für Personen, die ihren Wohnsitz ausserhalb des Kantons oder der Gemeinde haben, erhöht werden, sofern sich aus diesem Grund höhere Kosten ergeben oder die öffentliche Einrichtung aus allgemeinen Steuermitteln mitfinanziert wird.
 
-Der massgebliche Aufwand besteht aus der Summe der durch die
-Amtshandlung entstehenden unmittelbaren und mittelbaren Kosten.
-3
+###### Art. 9 Bemessung innerhalb eines Gebührenrahmens
 
-Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
+<sup>1</sup> Innerhalb eines Gebührenrahmens bemessen sich die Gebühren nach dem Zeit- und Arbeitsaufwand, der erforderlichen Sachkenntnis und der wirtschaftlichen Bedeutung des Geschäfts für die gebührenpflichtige Person.
 
-Art. 8
+###### Art. 10 Nicht hoheitliche Tätigkeiten
 
-Benützungsgebühren
+<sup>1</sup> Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden.
 
-1
-Die Benützungsgebühren bemessen sich zusätzlich nach dem wirtschaftlichen Vorteil, der sich aus der Benützung der öffentlichen Einrichtung ergibt.
-2
-Die Benützungsgebühr kann für Personen, die ihren Wohnsitz ausserhalb
-des Kantons oder der Gemeinde haben, erhöht werden, sofern sich aus
-diesem Grund höhere Kosten ergeben oder die öffentliche Einrichtung aus
-allgemeinen Steuermitteln mitfinanziert wird.
+# 3. Gebührenordnung
 
-Art. 9
+###### Art. 11 Gebührenrahmen
 
-Bemessung innerhalb eines Gebührenrahmens
+<sup>1</sup> Der Kantonsrat legt den Gebührenrahmen für die Amtshandlungen der Staatsverwaltung durch Verordnung fest.
 
-Innerhalb eines Gebührenrahmens bemessen sich die Gebühren nach dem
-Zeit- und Arbeitsaufwand, der erforderlichen Sachkenntnis und der
-wirtschaftlichen Bedeutung des Geschäfts für die gebührenpflichtige Person.
-Art. 10
+###### Art. 12 Ausführungsbestimmungen
 
-Nicht hoheitliche Tätigkeiten
+<sup>1</sup> Der Regierungsrat legt die Gebühren für die Amtshandlungen der Staatsverwaltung im Einzelnen und für die Benützung öffentlicher Einrichtungen des Kantons in Ausführungsbestimmungen fest.
 
-Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist,
-können die Gebühren nach den Honoraransätzen der Berufsverbände oder
-privater Fachleute bemessen werden.
+<sup>2</sup> Der Regierungsrat kann regeln, dass die Gebühren für einzelne Geschäfte:
 
-III. Gebührenordnung
-Art. 11
+- a. nach dem Zeit- und Arbeitsaufwand zu bemessen sind;
+- b. so abzustufen sind, dass den öffentlichen Interessen und Zielen des Gemeinwesens Rechnung getragen wird, namentlich durch höhere oder niedrigere Ansätze, durch Zuschläge oder Abzüge.
 
-Gebührenrahmen
+# 4. Gebührenerhebung
 
-Der Kantonsrat legt den Gebührenrahmen für die Amtshandlungen der
-Staatsverwaltung durch Verordnung fest.
-Art. 12
+###### Art. 13 Grundsatz der Erhebung
 
-Ausführungsbestimmungen
+<sup>1</sup> Die Staatsverwaltung erhebt für ihre Amtshandlungen sowie für die Inanspruchnahme öffentlicher Einrichtungen Gebühren und stellt ihre Auslagen in Rechnung.
 
-1
+###### Art. 14 Gebührenpflichtige Person
 
-Der Regierungsrat legt die Gebühren für die Amtshandlungen der
-Staatsverwaltung im Einzelnen und für die Benützung öffentlicher
-Einrichtungen des Kantons in Ausführungsbestimmungen fest.
-2
+<sup>1</sup> Zur Zahlung der Gebühren und Auslagen ist verpflichtet, wer eine Amtshandlung veranlasst oder eine öffentliche Einrichtung benützt.
 
-Der Regierungsrat kann regeln, dass die Gebühren für einzelne Geschäfte:
-a. nach dem Zeit- und Arbeitsaufwand zu bemessen sind;
-b. so abzustufen sind, dass den öffentlichen Interessen und Zielen des
-Gemeinwesens Rechnung getragen wird, namentlich durch höhere oder
-niedrigere Ansätze, durch Zuschläge oder Abzüge.
+<sup>2</sup> Handeln mehrere Personen gemeinsam, so haften sie für Gebühren und Auslagen solidarisch, soweit keine andere Regelung besteht.
 
-Allgemeines Gebührengesetz
+###### Art. 15 Kostenbevorschussung
 
-643.1
+<sup>1</sup> Wer eine Amtshandlung veranlassen oder eine öffentliche Einrichtung benützen will, kann zur Leistung eines angemessenen Kostenvorschusses verpflichtet werden, sofern nicht von Amtes wegen gehandelt werden muss.
 
-IV. Gebührenerhebung
-Art. 13
+<sup>2</sup> Der Kostenvorschuss ist innert gesetzter Frist zu leisten. Wird der Kostenvorschuss nicht fristgerecht und trotz Androhung des Rechtsnachteils nicht geleistet, so wird auf das Gesuch oder das Geschäft nicht eingetreten.
 
-Grundsatz der Erhebung
+###### Art. 16 Erhebung periodisch fällig werdender Gebühren
 
-Die Staatsverwaltung erhebt für ihre Amtshandlungen sowie für die
-Inanspruchnahme öffentlicher Einrichtungen Gebühren und stellt ihre
-Auslagen in Rechnung.
-Art. 14
+<sup>1</sup> Periodisch fällig werdende Gebühren können jeweils zu Beginn der Periode für mehrere Jahre gesamthaft als einmalige Gebühr eingefordert werden.
 
-Gebührenpflichtige Person
+###### Art. 17 Bezug
 
-1
-Zur Zahlung der Gebühren und Auslagen ist verpflichtet, wer eine
-Amtshandlung veranlasst oder eine öffentliche Einrichtung benützt.
-2
-Handeln mehrere Personen gemeinsam, so haften sie für Gebühren und
-Auslagen solidarisch, soweit keine andere Regelung besteht.
+<sup>1</sup> Gebühren und Auslagen werden mit der Amtshandlung oder der Zusage der Benützung der öffentlichen Einrichtung fällig. Sie können sogleich gefordert und geleistet werden.
 
-Art. 15
+<sup>2</sup> Wird eine Rechnung ausgestellt, so tritt die Fälligkeit mit der Zustellung der Rechnung ein.
 
-Kostenbevorschussung
+<sup>3</sup> Wird die Rechnung innert 30 Tagen nicht beglichen, so ist die gebührenpflichtige Person zu mahnen. Ab zweiter Mahnung werden Mahnkosten in Rechnung gestellt.
 
-1
+<sup>4</sup> Werden Gebühren und Auslagen nach der zweiten Mahnung nicht bezahlt, so erfolgt die Betreibung der säumigen gebührenpflichtigen Person.
 
-Wer eine Amtshandlung veranlassen oder eine öffentliche Einrichtung
-benützen will, kann zur Leistung eines angemessenen Kostenvorschusses
-verpflichtet werden, sofern nicht von Amtes wegen gehandelt werden muss.
-2
+###### Art. 18 Verzugszins
 
-Der Kostenvorschuss ist innert gesetzter Frist zu leisten. Wird der
-Kostenvorschuss nicht fristgerecht und trotz Androhung des Rechtsnachteils
-nicht geleistet, so wird auf das Gesuch oder das Geschäft nicht eingetreten.
-Art. 16
+<sup>1</sup> Ab Zustellung der ersten Mahnung sind Gebühren und Auslagen zu verzinsen. Wird ein beschwerdefähiger Entscheid verlangt, eine Einsprache oder eine Beschwerde eingelegt, so hemmt dies den Zinsenlauf nicht.
 
-Erhebung periodisch fällig werdender Gebühren
+<sup>2</sup> Bei geringen Beträgen kann auf die Erhebung von Verzugszinsen verzichtet werden.
 
-Periodisch fällig werdende Gebühren können jeweils zu Beginn der Periode
-für mehrere Jahre gesamthaft als einmalige Gebühr eingefordert werden.
-Art. 17
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
 
-Bezug
+###### Art. 19 Ermässigung und Erlass
 
-1
+<sup>1</sup> Die Behörde kann von Amtes wegen oder auf Gesuch hin auf die Erhebung von Gebühren und Auslagen ganz oder teilweise verzichten, wenn:
 
-Gebühren und Auslagen werden mit der Amtshandlung oder der Zusage
-der Benützung der öffentlichen Einrichtung fällig. Sie können sogleich
-gefordert und geleistet werden.
-2
+- a. für die gebührenpflichtige Person ein Härtefall vorliegt;
+- b. die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen verfolgt werden;
+- c. besondere Gründe vorliegen.
 
-Wird eine Rechnung ausgestellt, so tritt die Fälligkeit mit der Zustellung der
-Rechnung ein.
-3
+###### Art. 20 Verjährung
 
-Wird die Rechnung innert 30 Tagen nicht beglichen, so ist die
-gebührenpflichtige Person zu mahnen. Ab zweiter Mahnung werden
-Mahnkosten in Rechnung gestellt.
-4
-Werden Gebühren und Auslagen nach der zweiten Mahnung nicht bezahlt,
-so erfolgt die Betreibung der säumigen gebührenpflichtigen Person.
+<sup>1</sup> Das Recht, Gebühren und Auslagen zu erheben, verjährt fünf Jahre nach Beendigung der Amtshandlung oder der Benützung der öffentlichen Einrichtung, bei Stillstand oder Unterbrechung der Verjährung spätestens nach zehn Jahren.
 
-Art. 18
+<sup>2</sup> Das Recht, rechtskräftig festgesetzte Gebühren und Auslagen einzufordern, verjährt fünf Jahre nach Eintritt der Rechtskraft, bei Stillstand oder Unterbrechung spätestens nach zehn Jahren.
 
-Verzugszins
+<sup>3</sup> Die Verjährung beginnt nicht oder steht still:
 
-1
+- a. wenn ein beschwerdefähiger Entscheid verlangt wird;
+- b. während eines Einsprache- oder Beschwerdeverfahrens;
+- c. solange eine Gebührenforderung gestundet ist.
 
-Ab Zustellung der ersten Mahnung sind Gebühren und Auslagen zu
-verzinsen. Wird ein beschwerdefähiger Entscheid verlangt, eine Einsprache
-oder eine Beschwerde eingelegt, so hemmt dies den Zinsenlauf nicht.
-2
+<sup>4</sup> Die Verjährung beginnt neu mit:
 
-Bei geringen Beträgen kann auf die Erhebung von Verzugszinsen
-verzichtet werden.
-3
+- a. jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird;
+- b. jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person;
+- c. der Einreichung eines Erlassgesuchs.
 
-Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
+###### Art. 21 \* Vollstreckbarkeit
 
-Art. 19
+<sup>1</sup> Die Vollstreckbarkeit rechtskräftiger Verfügungen und Entscheide über Gebühren richtet sich nach Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^3].
 
-Ermässigung und Erlass
+# 5. Rechtsschutz
 
-Die Behörde kann von Amtes wegen oder auf Gesuch hin auf die Erhebung
-von Gebühren und Auslagen ganz oder teilweise verzichten, wenn:
-a. für die gebührenpflichtige Person ein Härtefall vorliegt;
+###### Art. 22 Beschwerdefähiger Entscheid
 
-Allgemeines Gebührengesetz
+<sup>1</sup> Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
 
-643.1
+<sup>2</sup> Wird die Rechnung nach Mahnung nicht beglichen, so erlässt die zuständige Behörde vor einer Betreibung einen kostenpflichtigen, beschwerdefähigen Entscheid.
 
-b. die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im
-öffentlichen Interesse liegt und keine wirtschaftlichen Interessen verfolgt
-werden;
-c. besondere Gründe vorliegen.
-Art. 20
+# 6. Übergangs- und Schlussbestimmungen
 
-Verjährung
+###### Art. 23 Übergangsbestimmung
 
-1
+<sup>1</sup> Das Gesetz wird auf alle Verfahren angewendet, die nach dem Zeitpunkt des Inkrafttretens eingeleitet werden.
 
-Das Recht, Gebühren und Auslagen zu erheben, verjährt fünf Jahre nach
-Beendigung der Amtshandlung oder der Benützung der öffentlichen
-Einrichtung, bei Stillstand oder Unterbrechung der Verjährung spätestens
-nach zehn Jahren.
-2
+###### Art. 24 Änderung bisherigen Rechts
 
-Das Recht, rechtskräftig festgesetzte Gebühren und Auslagen
-einzufordern, verjährt fünf Jahre nach Eintritt der Rechtskraft, bei Stillstand
-oder Unterbrechung spätestens nach zehn Jahren.
-3
+<sup>1</sup> Die Änderung bisherigen Rechts wird im Anhang[^4] geregelt.
 
-Die Verjährung beginnt nicht oder steht still:
-a. wenn ein beschwerdefähiger Entscheid verlangt wird;
-b. während eines Einsprache- oder Beschwerdeverfahrens;
-c. solange eine Gebührenforderung gestundet ist.
-4
+###### Art. 25 Aufhebung bisherigen Rechts
 
-Die Verjährung beginnt neu mit:
-a. jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung,
-die der gebührenpflichtigen Person zur Kenntnis gebracht wird;
-b. jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige
-Person;
-c. der Einreichung eines Erlassgesuchs.
-Art. 21
+<sup>1</sup> Die Gebührenordnung für die Staatsverwaltung vom 26. Januar 1979[^5] wird aufgehoben.
 
-Vollstreckbarkeit
+###### Art. 26 Inkrafttreten
 
-Rechtskräftige Verfügungen und Entscheide
-vollstreckbaren Gerichtsurteilen gleichgestellt.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^6] Es unterliegt dem fakultativen Referendum.
 
-über
+**Informationen zum Erlass**
 
-Gebühren
+Ursprüngliche Fundstelle: OGS 2005, 29
 
-sind
+geändert durch
 
-V. Rechtsschutz
-Art. 22
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 12., OGS 2010, 41)
 
-Beschwerdefähiger Entscheid
+OGS 2005, 29
 
-1
+# Änderungstabelle - Nach Beschluss
 
-Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der
-Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.04.2005 | 01.07.2005 | Erlass | Erstfassung | OGS 2005, 29 |
+| 21.05.2010 | 01.01.2011 | Art. 21 | totalrevidiert | OGS 2010, 33 |
 
-Wird die Rechnung nach Mahnung nicht beglichen, so erlässt die
-zuständige Behörde vor einer Betreibung einen kostenpflichtigen,
-beschwerdefähigen Entscheid.
+# Änderungstabelle - Nach Artikel
 
-VI. Übergangs- und Schlussbestimmungen
-Art. 23
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.04.2005 | 01.07.2005 | Erstfassung | OGS 2005, 29 |
+| Art. 21 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 
-Übergangsbestimmung
-
-Das Gesetz wird auf alle Verfahren angewendet, die nach dem Zeitpunkt
-des Inkrafttretens eingeleitet werden.
-Art. 24
-
-Änderung bisherigen Rechts
-
-Die Änderung bisherigen Rechts wird im Anhang4 geregelt.
-
-Allgemeines Gebührengesetz
-
-Art. 25
-
-643.1
-
-Aufhebung bisherigen Rechts
-
-Die Gebührenordnung für die Staatsverwaltung vom 26. Januar 19795 wird
-aufgehoben.
-Art. 26
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.6 Es unterliegt
-dem fakultativen Referendum.
-
-1
-2
-3
-4
-5
-6
-
-ABl 2005, 553
-GDB 101
-GDB 130.1
-ABl 2005, 553
-LB XVII, 8, XX, 260, XXII, 248
-Vom Regierungsrat auf 1. Juli 2005 in Kraft gesetzt
+[^1]: GDB 101.0
+[^2]: GDB 130.1
+[^3]: SR 281.1
+[^4]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen aufgenommen und können unter OGS 2005, 29 konsultiert werden
+[^5]: OGS 1980, 5, OGS 1980, 62, OGS 1989, 95, OGS 1991, 79, OGS 1993, 94, OGS 2000, 32, OGS 2001, 83
+[^6]: Vom Regierungsrat auf 1. Juli 2005 in Kraft gesetzt
