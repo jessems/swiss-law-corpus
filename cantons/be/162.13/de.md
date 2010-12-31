@@ -1,149 +1,309 @@
 ---
 jurisdiction: "BE"
 number: "162.13"
-title: "Reglement über die Information der Öffentlichkeit durch die Zivil- und Strafgerichte"
+title: "Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden"
 lang: "de"
-version: "1997-02-24"
-source: "https://www.lexfind.ch/tolv/123778/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22264"
 format: "pdf"
 ---
 
 162.13
-9. Dezember 1996
+12. November 2010
 
-Reglement
-über die Information der Öffentlichkeit durch die Zivil- und
-Strafgerichte
+Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden
+(IR ZSJ)
 Das Obergericht des Kantons Bern,
-gestützt auf Artikel 33 und Artikel 36 Absatz 2 des Gesetzes vom 2. November 1993 über die Information
-der Bevölkerung [BSG 107.1] (Informationsgesetz; IG) und Artikel 99 des Gesetzes vom 14. März 1995
-über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen (GOG) [Aufgehoben durch G vom 11.
-6. 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft; BSG 161.1] ,
+gestützt auf Artikel 33 und 36 Absatz 2 des Informationsgesetzes vom 2. November 1993 (IG) [BSG 107.1]
+und Artikel 8, 12 Absatz 2 Buchstabe f, 38 Absatz 2 Buchstabe b des Gesetzes vom 11. Juni 2009 über
+die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) [BSG 161.1],
+auf Antrag der Geschäftsleitung,
 beschliesst:
+1. Allgemeine Bestimmungen
 Art. 1
-Informationsstelle
-1 Alle Zivil- und Strafgerichte verfügen über eine Informationsstelle.
-2 Die Obergerichtsschreiberin oder der Obergerichtsschreiber ist die Informationsstelle des Obergerichts.
-3 Die Kreis- und Untersuchungsrichterämter bestimmen eine Gerichtsschreiberin oder einen
+Gegenstand und Anwendungsbereich
+1 Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit der Zivil-, Straf- und
 
-Gerichtsschreiber oder eine andere geeignete Person als Informationsstelle, regeln deren Stellvertretung
-und melden sie dem Obergericht.
+Jugendgerichtsbehörden.
+2 Es findet Anwendung auf das Obergericht, das kantonale Zwangsmassnahmengericht, das
+
+Wirtschaftsstrafgericht, das Jugendgericht, die Regionalgerichte, die regionalen
+Zwangsmassnahmengerichte sowie die regionalen Schlichtungsbehörden.
 Art. 2
-Information von Amtes wegen
-1 In hängigen Verfahren ist die Verfahrensleitung für die Information der Öffentlichkeit zuständig.
-2 Die Verfahrensleitung entscheidet, ob und in welchem Umfang das Urteil oder der Entscheid in
+Grundsätze
+1 Die Zivil-, Straf- und Jugendgerichtsbehörden informieren in hängigen Verfahren gestützt auf die
 
-juristischen Publikationsorganen zu veröffentlichen ist.
+Prozessgesetzgebung und andere anwendbare gesetzliche Bestimmungen.
+2 Sie nehmen dabei Rücksicht auf die schutzwürdigen Interessen der an den Verfahren Beteiligten,
+
+insbesondere auf deren Privatsphäre.
+3 Gerichtsentscheide werden von den Gerichtsbehörden inhaltlich nicht kommentiert.
+
 Art. 3
-Information auf Anfrage
-1 Über die Einsicht in Akten hängiger Verfahren entscheidet die Verfahrensleitung.
-2 Gesuche um Akteneinsicht in abgeschlossenen Verfahren haben schriftlich und unter Angabe der
+Informationsstellen
+1 Jede Gerichtsbehörde verfügt über eine Informationsstelle. Diese nimmt Anfragen entgegen, vermittelt,
 
-Gründe zu erfolgen. Sie werden durch die Verfahrensleitung entschieden.
-Art. 4
-Akkreditierung
-1 Die Geschäftsleitung des Obergerichts akkreditiert auf schriftliches Gesuch hin vertrauenswürdige
+koordiniert und informiert. Vorbehalten bleiben andere Zuständigkeiten, insbesondere jene der
+Verfahrensleitung gemäss Artikel 14.
+2 Informationsstellen sind
 
-Medienschaffende, die regelmässig an bernischen Zivil- oder Strafgerichten die Aufgaben als
-Gerichtsberichterstatterinnen oder Gerichtsberichterstatter ausüben wollen und von denen eine
-sachgerechte Berichterstattung erwartet werden kann.
-2 Der Nachweis der Voraussetzungen für eine sachgerechte Gerichtsberichterstattung gilt als erbracht,
-
-wenn sich die Gesuchstellerin oder der Gesuchsteller über genügende Fachkenntnisse aufgrund von
-Studien oder der bisherigen Tätigkeit ausweisen kann.
-3 Die durch das Obergericht erteilte Akkreditierung gilt für alle bernischen Zivil- und Strafgerichte. Das
-
-Obergericht stellt den akkreditierten Medienschaffenden einen Ausweis aus.
-4 Die Gerichte sind zudem befugt, im Einzelfall weiteren Medienschaffenden dieselben Rechte und
-
-Pflichten einzuräumen, wie den akkreditierten.
-Art. 5
-Verfahren
-1 Die gesuchstellende Person kann den Erwerb genügender Fachkenntnisse aufgrund der bisherigen
-
-Tätigkeit (Art. 4 Abs. 2) namentlich durch Bestätigung der Chefredaktionen jener Medien erbringen, für
-
-welche sie arbeitet. Dem Gesuch ist ein ausführlicher Lebenslauf mit Foto beizulegen.
-2 Die Akkreditierung wird jeweils für die Dauer von vier Jahren erteilt. Das Gesuch um Erneuerung der
-
-Akkreditierung ist mindestens zwei Monate vor Ablauf einzureichen. Wer die
-Akkreditierungsvoraussetzungen nicht mehr erfüllt, hat dies der Obergerichtskanzlei mitzuteilen. Der
-Ausweis ist zurückzugeben.
-3 Die Akkreditierungsliste wird den Kreis- und Untersuchungsrichterämtern jährlich zugestellt. Im übrigen
-
-gibt die Obergerichtskanzlei Auskunft über den aktuellen Stand der Liste.
-Art. 6
-Orientierung
-Die akkreditierten Medienschaffenden werden auf Anfrage durch die Gerichtskanzleien über Zeit, Ort und
-Gegenstand der Verhandlungen orientiert.
-Art. 7
-Schriftliche Unterlagen
-1 Schriftliche Unterlagen werden nur an Personen abgegeben, die an der öffentlichen Verhandlung
-
-teilnehmen oder teilgenommen haben. In begründeten Fällen sind Ausnahmen möglich.
-2 In Strafsachen erster Instanz ist den akkreditierten Medienschaffenden der Überweisungsbeschluss
-
-auszuhändigen; die Strafanzeige und ein allfälliger Schlussbericht der Untersuchungsbehörde können
-ebenfalls ausgehändigt werden. Vor den Strafkammern wird die erstinstanzliche Urteilsbegründung in der
-Regel ganz oder teilweise ausgehändigt.
-3 In Zivilsachen dürfen den Medienschaffenden Unterlagen wie Rechtsschriften und Gutachten nur im
-
-ausdrücklichen Einverständnis aller beteiligten Prozessparteien ausgehändigt werden. Vor den
-Zivilkammern kann die erstinstanzliche Urteilsbegründung ganz oder teilweise ausgehändigt werden.
-4 Es steht im Ermessen der Verfahrensleitung, Dispositive oder schriftliche Begründungen von Urteilen an
-
-akkreditierte Medienschaffende auszuhändigen. Entscheide in Disziplinar- und Beschwerdesachen werden
-in der Regel nicht ausgehändigt.
-5 Urteile, die nicht in öffentlicher Verhandlung ergangen sind, werden in der Regel in anonymisierter Form
-
-herausgegeben.
-Art. 8
-Persönlichkeitsschutz
-1 Bei der Gerichtsberichterstattung ist auf die Persönlichkeitsrechte der Beteiligten Rücksicht zu nehmen.
-2 Ohne Bewilligung des Gerichts sind Bild- und Tonaufnahmen im Gerichtsgebäude und bei dessen
-
-Zugängen untersagt.
-Art. 9
-Entzug der Akkreditierung
-1 Die Geschäftsleitung des Obergerichts kann die Akkreditierung entziehen, wenn die oder der
-
-Medienschaffende die Voraussetzungen der Akkreditierung nicht mehr erfüllt oder in schwerwiegender
-Weise gegen die für die Berichterstattung aufgestellten Regeln verstossen hat. Ein solcher Verstoss liegt
-insbesondere dann vor, wenn sie oder er
 a
 
-in schwerwiegender Weise wahrheitswidrig berichtet hat;
+die Generalsekretärin oder der Generalsekretär für das Obergericht,
 
 b
 
-konkrete Auflagen der Gerichte oder Sperrfristen missachtet hat;
+die Geschäftsleiterin oder der Geschäftsleiter für das kantonale Zwangsmassnahmengericht, das
+Wirtschaftsstrafgericht sowie die jeweilige regionale Schlichtungsbehörde,
 
 c
 
-Unterlagen an Unbefugte weitergegeben hat;
+die Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten für das Jugendgericht,
 
 d
 
-gegen Artikel 5 Absatz 2 des Bundesgesetzes über die Hilfe an Opfer von Straftaten [SR 312.5]
-(OHG) verstossen hat.
+die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber für das jeweilige
+Regionalgericht.
 
-2 Die Gerichte melden dem Obergericht entsprechende Verstösse.
-3 Medienschaffende, denen die Akkreditierung entzogen worden ist, haben ihren Ausweis umgehend
+3 In der Regel werden mündliche Anfragen mündlich, schriftliche Anfragen schriftlich beantwortet.
+4 Für besonderen Aufwand kann eine Gebühr erhoben werden. Diese richtet sich nach dem Dekret
 
-zurückzugeben.
+betreffend die Verfahrenskosten und die Verwaltungsgebühren der Gerichtsbehörden und der
+Staatsanwaltschaft (Verfahrenskostendekret, VKD [BSG 161.12]).
+Art. 4
+Forschung, Praxisbildung und Statistik
+Die Gerichtsbehörden können auf Anfrage Dritter und unter Beachtung der Datenschutzgesetzgebung,
+Personendaten zur Bearbeitung für nicht personenbezogene, wissenschaftliche Zwecke bekannt geben.
+
+Art. 5
+Gerichtsverwaltung
+1 Die Gerichtsbehörden informieren über wesentliche organisatorische und personelle Veränderungen im
+
+Rahmen der gesetzlichen Bestimmungen offen und transparent.
+2 Der jährliche Geschäftsbericht des Obergerichts wird publiziert. Er gibt Auskunft über den
+
+Geschäftsgang der Zivil-, Straf- und Jugendgerichtsbehörden, deren administrative Tätigkeiten sowie über
+die Aufsichtstätigkeit des Obergerichts.
+Art. 6
+Informationskanäle
+1 Die Gerichtsbehörden informieren auf ihren Webseiten sowie gegenüber den akkreditierten
+
+Medienschaffenden.
+2 Wo es das öffentliche Interesse gebietet, werden die Medien unabhängig von den bestehenden
+
+Akkreditierungen durch das Amt für Kommunikation (KomBE) informiert.
+3 Bei Bedarf können Medienmitteilungen verbreitet oder Medienkonferenzen organisiert werden.
+4 Die Information erfüllt die mit der Zweisprachigkeit des Kantons verbundenen Anforderungen.
+
+2. Information von Amtes wegen
+Art. 7
+Öffentliche Gerichtsverhandlungen
+1 Die Verhandlungen vor den Zivil- und Strafgerichtsbehörden sind öffentlich, soweit die Öffentlichkeit
+
+nicht gestützt auf besondere gesetzliche Vorschriften ausgeschlossen ist oder durch die Verfahrensleitung
+ausgeschlossen wird.
+2 Termine und Gegenstände der bevorstehenden öffentlichen Verhandlungen werden im Internet
+
+publiziert.
+Art. 8
+Orientierung über Verfahren
+Die Öffentlichkeit kann im Rahmen der gesetzlichen Vorgaben über hängige oder abgeschlossene
+Verfahren orientiert werden.
+Art. 9
+Mitteilung an andere Behörden
+Die Verfahrensleitung ist verantwortlich für die gesetzlich vorgesehenen Mitteilungen an andere Gerichte
+oder Behörden.
 Art. 10
-Aufhebung eines Erlasses
+Entscheidpublikation
+1 Das Obergericht veröffentlicht seine Entscheide im Internet, soweit sie von besonderem Interesse sind.
 
-Das Reglement vom 11. September 1995 über die Information der Öffentlichkeit durch die Zivil- und
-Strafgerichte wird aufgehoben.
+Die Abteilungen regeln das Verfahren über die Auswahl der zu veröffentlichenden Entscheide.
+2 Es kann seine Entscheide unter Wahrung des Amtsgeheimnisses Fachzeitschriften und juristischen
+
+Datenbanken zur Verfügung stellen.
+3 Die erstinstanzlichen Gerichtsbehörden entscheiden selbst über die Publikation ihrer in Rechtskraft
+
+erwachsenen Entscheide.
+4 Die Veröffentlichung von Entscheiden erfolgt in anonymisierter Form.
+
 Art. 11
+Bekanntmachung der zivilrechtlichen Entscheide
+1 Rubrum und Dispositiv aller verfahrensabschliessenden Entscheide des Vormonats stehen der
+
+Öffentlichkeit ab dem fünfzehnten Tag eines jeden Monats während 15 Arbeitstagen auf dem jeweiligen
+Gerichtssekretariat zur Einsichtnahme offen, sofern nicht gesetzliche Bestimmungen oder überwiegende
+Interessen entgegenstehen. Die Dokumente können ausnahmsweise anonymisiert werden.
+
+2 Entscheide in Schlichtungsverfahren, schriftlichen Summarverfahren, familienrechtlichen Verfahren
+
+sowie der Rekurskommission für fürsorgerische Freiheitsentziehungen und der Aufsichtsbehörde in
+Betreibungs- und Konkurssachen werden der Öffentlichkeit nicht zugänglich gemacht.
+3 Auf Anfrage und gegen Gebühr werden erstellte Erwägungen in den Verfahren gemäss Absatz 1 in
+
+anonymisierter Form abgegeben.
+Art. 12
+Bekanntmachung der strafrechtlichen Entscheide
+1 Rubrum und Dispositiv aller nicht öffentlich verkündeten, verfahrensabschliessenden Entscheide des
+
+Vormonats stehen der Öffentlichkeit ab dem fünfzehnten Tag eines jeden Monats während 15
+Arbeitstagen auf dem jeweiligen Gerichtssekretariat zur Einsichtnahme offen, sofern dem nicht die
+Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO)
+[SR 312.1; BBl 2009 1993.] , der Opferschutz, andere gesetzliche Bestimmungen oder überwiegende
+Interessen entgegenstehen. Die Dokumente können ausnahmsweise anonymisiert werden.
+2 Auf Anfrage und gegen Gebühr werden erstellte Erwägungen in den Verfahren gemäss Absatz 1 in
+
+anonymisierter Form abgegeben.
+3. Verfahrensbezogene Anfragen
+Art. 13
+Auskünfte zu einzelnen hängigen oder abgeschlossenen Verfahren
+1 Über die verfahrensspezifische Auskunftserteilung an Dritte und über die Einsicht in Akten durch Dritte
+
+entscheidet die Verfahrensleitung.
+2 Als Dritte gelten Personen, die am jeweiligen Verfahren nicht als Partei bzw. Partei- oder
+
+Behördenvertreterinnen beteiligt sind, einschliesslich Medienschaffende, sowie mit der Sache nicht
+befasste Gerichte und Behörden.
+3 Akten sind schriftliche, elektronische oder andere Aufzeichnungen, die in einem Verfahren vor Gericht
+
+entgegengenommen, beigezogen oder erstellt worden sind, sowie Beweisgegenstände.
+4 Gesuche müssen schriftlich und unter Angabe der Gründe eingereicht werden.
+
+Art. 14
+Gesuche schweizerischer Gerichte und Behörden
+Auf begründetes Gesuch hin werden inländischen Gerichten und Behörden Akten zwecks Einsichtnahme
+zur Verfügung gestellt, soweit eine gesetzliche Bestimmung dies vorsieht.
+Art. 15
+Gesuche ausländischer Gerichte und Behörden
+1 Gesuche ausländischer Gerichte und Behörden um Überlassung von Akten, Akteneinsicht oder die
+
+Erteilung von Auskünften betreffend gerichtliche Verfahren sind gemäss den bundesrechtlichen
+Vorschriften oder gemäss den Bestimmungen der anwendbaren Staatsverträge über die internationale
+Rechtshilfe zu behandeln und in dem dafür vorgesehenen Verfahren zu erledigen.
+2 Sofern gemäss den genannten Bestimmungen die Gewährung von Rechtshilfe für den betreffenden Fall
+
+nicht vorgesehen ist, ist jede Auskunft sowie Überlassung von Akten oder Akteneinsicht zu verweigern.
+4. Akkreditierung
+Art. 16
+Voraussetzungen
+1 Medienschaffende, die regelmässig für in der Schweiz erscheinende oder niedergelassene Medien über
+
+die Rechtsprechung der Zivil-, Straf- und Jugendgerichtsbehörden Bericht erstatten wollen, können beim
+Obergericht ein schriftliches Gesuch um Akkreditierung einreichen.
+2 Die Geschäftsleitung erteilt die Akkreditierung, wenn die Gesuchstellerin oder der Gesuchsteller die
+
+Voraussetzungen für die Eintragung in das Berufsregister erfüllt; dem Gesuch sind nebst Lebenslauf, Foto
+und E-Mail-Adresse die entsprechenden Unterlagen wie Presseausweis und Bestätigung der Arbeitgeberin
+oder des Arbeitgebers oder dergleichen beizulegen.
+3 Die Akkreditierung wird verweigert, wenn begründete Zweifel an der Vertrauenswürdigkeit der
+
+Gesuchstellerin oder des Gesuchstellers bestehen.
+Art. 17
+Liste der akkreditierten Medienschaffenden
+1 Das Generalsekretariat des Obergerichts führt eine Liste der akkreditierten Medienschaffenden.
+2 Die aktualisierte Liste wird den erstinstanzlichen Gerichtsbehörden regelmässig zugänglich gemacht.
+
+Art. 18
+Akkreditierungen des Verwaltungsgerichts
+1 Die durch das Verwaltungsgericht des Kantons Bern akkreditierten Medienschaffenden werden auf
+
+Wunsch gleich behandelt wie die gestützt auf dieses Reglement durch das Obergericht akkreditierten.
+2 Die durch das Verwaltungsgericht des Kantons Bern akkreditierten Medienschaffenden können sich auf
+
+Wunsch und unter Angabe der nötigen Daten in die Liste der durch das Obergericht akkreditierten
+Medienschaffenden eintragen lassen.
+Art. 19
+Grundsätze
+1 Wer über die Rechtsprechung der Zivil-, Straf- und Jugendgerichtsbehörden Bericht erstattet, hat auf die
+
+schutzwürdigen Interessen der am Verfahren Beteiligten, insbesondere auf deren Privatsphäre, Rücksicht
+zu nehmen.
+2 Namen dürfen genannt werden, wenn sie von der zuständigen Verfahrensleitung freigegeben worden
+
+sind oder die Betroffenen damit einverstanden sind.
+Art. 20
+Dienstleistungen der Gerichtsbehörden
+1 Die akkreditierten Medienschaffenden erhalten folgende Dienstleistungen:
+
+a
+
+Orientierung über Termine, Gegenstände sowie Verfahrensparteien der öffentlichen
+Verhandlungen per E-Mail (auf bei der betreffenden Gerichtsbehörde zu deponierenden Wunsch
+hin),
+
+b
+
+Abgabe von Unterlagen (Anklage, Sachverhaltsdarstellungen, erstinstanzliches Urteil usw.) in
+öffentlichen Verhandlungen von komplexen Verfahren,
+
+c
+
+auf Einzelanfrage hin Abgabe der nicht anonymisierten Urteilsbegründungen gemäss Artikel 11
+Absatz 1 und Artikel 12 Absatz 1,
+
+d
+
+Zustellung des Geschäftsberichts der Justiz des Kantons Bern,
+
+e
+
+direkte Zustellung der Medienmitteilungen per E-Mail.
+
+2 Die Orientierungen und Zustellungen erfolgen, soweit möglich, elektronisch.
+3 Die Gerichtsbehörden können für die Berichterstattung eine Sperrfrist vorsehen.
+
+Art. 21
+Dauer und Aufhebung der Akkreditierung, Sanktionen
+1 Die Akkreditierung erfolgt für eine Dauer von vier Jahren oder während einer laufenden
+
+Vierjahresperiode für deren Rest. Die Medienschaffenden haben rechtzeitig um Erneuerung der
+Akkreditierung nachzusuchen.
+2 Die Geschäftsleitung hebt die Akkreditierung auf, wenn die Voraussetzungen für deren Erteilung nicht
+
+mehr gegeben sind.
+3 Akkreditierte Medienschaffende, die gegen die Vorschriften dieses Reglements verstossen, können
+
+verwarnt werden. In schweren Fällen wird die Akkreditierung vorübergehend oder dauerhaft entzogen. Die
+Gerichte melden dem Obergericht festgestellte Verstösse.
+4 Akkreditierte Medienschaffende sind für die Einhaltung der Vorschriften dieses Reglements auch dann
+
+verantwortlich, wenn an ihrer Stelle nicht akkreditierte Drittpersonen von den Gerichtsbehörden erhaltene
+Informationen bearbeiten.
+Art. 22
+
+Zulassung im Einzelfall
+1 Die Verfahrensleitung ist befugt, Medienschaffende, die sich mit einem Presseausweis und einer
+
+Redaktionsbestätigung ausweisen, für ein einzelnes Verfahren zuzulassen und diesen für dieses
+Verfahren sinngemäss die Dienstleistungen gemäss Artikel 20 zukommen zu lassen.
+2 Für die Medienschaffenden ohne Akkreditierung gelten die gleichen Pflichten wie für die akkreditierten
+
+Medienschaffenden, insbesondere die Grundsätze gemäss Artikel 19.
+3 Die gemäss Absatz 1 vorgelegten Ausweisdokumente oder Kopien davon werden zu den Akten
+
+genommen.
+Art. 23
+Bild- und Tonaufnahmen
+Bild- und Tonaufnahmen innerhalb des Gerichtsgebäudes sowie Aufnahmen von Verfahrenshandlungen
+ausserhalb des Gerichtsgebäudes sind nicht gestattet.
+5. Übergangs- und Schlussbestimmungen
+Art. 24
+Akkreditierungen nach altem Recht
+Die nach altem Recht vor dem 31. Dezember 2010 akkreditierten Medienschaffenden erhalten nur die
+bisherigen Dienstleistungen.
+Art. 25
+Aufhebung eines Erlasses
+Das Reglement vom 9. Dezember 1996 über die Information der Öffentlichkeit durch die Zivil- und
+Strafgerichte wird aufgehoben (BSG 162.13).
+Art. 26
 Inkrafttreten
-Dieses Reglement tritt fünf Tage nach der Veröffentlichung in Kraft [24. 2. 1997].
-Bern, 9. Dezember 1996
+1 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+2 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+
+Bern, 12. November 2010
 Im Namen des Obergerichts
-Der Obergerichtspräsident: Naegeli
-Der Obergerichtsschreiber: Scheurer
+Der Präsident: Trenkel
+Der Generalsekretär: Kohler
 Anhang
-9.12.1996 R
-BAG 97–13, in Kraft am 24. 2. 1997
+12.11.2010 R
+BAG 11–72, in Kraft am 1. 1. 2011
