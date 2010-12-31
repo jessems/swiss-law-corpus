@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.105"
 title: "Règlement de fonctionnement de la commission de gestion et des finances"
 lang: "fr"
-version: "2010-05-25"
-source: "https://www.lexfind.ch/tolv/59502/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11262"
 format: "pdf"
 ---
@@ -18,12 +18,13 @@ Règlement de fonctionnement
 de la commission de gestion et des finances
 
 Etat au
-25 mai 2010
+er
+1 janvier 2011
 
 La commission de gestion et des finances du Grand Conseil de la République
 et Canton de Neuchâtel,
-vu l'article 21 de la loi d'organisation du Grand Conseil (OGC), du 22 mars
-19931),
+vu les articles 20 et 28 de la loi d'organisation du Grand Conseil (OGC), du 22
+mars 19931),
 après consultation du Conseil d'Etat,
 se donne le règlement de fonctionnement suivant:
 
@@ -68,23 +69,32 @@ que de la gestion d'un département.
 
 Les sous-commissions désignent au début de chaque exercice une
 présidente-rapporteure ou un président-rapporteur rééligible.
-3
 
-Dans la mesure du possible, il est tenu compte, lors de la constitution des
-sous-commissions et de la désignation de la présidence, du parti de la cheffe
 o
 
 FO 1998 N 85
 1)
-RSN 151.10
+er
+RSN 151.10; Teneur selon A du 7 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier
+2011
 2)
 Teneur selon A du 24 juin 2008 (FO 2009 N° 8)
 3)
-Teneur selon A du 24 juin 2008 (FO 2009 N° 8)
+Teneur selon A du 24 juin 2008 (FO 2009 N° 8) et A du 7 décembre 2010 (FO 2010 N° 50)
+er
+avec effet au 1 janvier 2011
 
 1
 
 151.105
+2bis
+
+Les commissaires ne peuvent siéger dans la même sous-commission
+pendant plus de deux législatures consécutives.
+3
+
+Dans la mesure du possible, il est tenu compte, lors de la constitution des
+sous-commissions et de la désignation de la présidence, du parti de la cheffe
 ou du chef du département concerné. On évitera toute surreprésentation
 politique.
 4
@@ -112,7 +122,12 @@ objets ou lorsqu'elle est saisie par le Grand Conseil ou le Conseil d'Etat. Elle
 prend alors l'avis du Conseil d'Etat.
 b) des souscommissions
 
-Art. 44) 1En vue de la session du Grand Conseil réservée à l'examen des
+4)
+
+1
+
+Art. 4
+En vue de la session du Grand Conseil réservée à l'examen des
 comptes et de la gestion, les sous-commissions présentent à la commission
 un rapport écrit sur la gestion du département dont elles assument le contrôle.
 1bis
@@ -128,12 +143,7 @@ Rapports du
 contrôle cantonal
 des finances
 
-5)
-
-1
-
-Art. 5
-Le contrôle cantonal des finances établit à l'intention de la
+Art. 55) 1Le contrôle cantonal des finances établit à l'intention de la
 commission un rapport annuel d'activité. Il informe sans délai la commission
 de la publication de chaque rapport. Les membres de la commission ont accès
 à l'ensemble des rapports.
@@ -149,12 +159,11 @@ Une liste des rapports demandés est établie.
 4
 
 Il n'est fait aucune diffusion de ces documents.
-6)
 
 Mise à disposition
 des documents
 
-Art. 5a Le Conseil d'Etat met les documents nécessaires à la disposition
+Art. 5a6) Le Conseil d'Etat met les documents nécessaires à la disposition
 des membres de la commission et de ses sous-commissions suffisamment tôt
 avant le début de leurs séances.
 
@@ -165,9 +174,6 @@ ses souscommissions
 Art. 6 1La commission et ses sous-commissions peuvent demander dans le
 cadre de leur mandat:
 a) toutes les pièces nécessaires à l'exercice de ce dernier;
-b) des études de la part de l'administration cantonale (y compris le service de
-l'inspection des finances et le service d'organisation), de l'Institut du
-fédéralisme ou de tout autre tiers;
 4)
 5)
 6)
@@ -179,6 +185,9 @@ Teneur selon A du 24 juin 2008 (FO 2009 N° 8) et A du 25 mai 2010 (FO 2010 N° 
 Introduit par A du 24 juin 2008 (FO 2009 N° 8)
 
 151.105
+b) des études de la part de l'administration cantonale (y compris le service de
+l'inspection des finances et le service d'organisation), de l'Institut du
+fédéralisme ou de tout autre tiers;
 c) la participation à leurs réunions des fonctionnaires dont elles estiment la
 présence souhaitable ou nécessaire.
 2
