@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40575/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40579/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ lettura)
 3) Testo giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413; PGC
 
 1999/2000, 939
-1.7.2008
+1.1.2011
 
 1
 
@@ -79,8 +79,7 @@ Non sussiste alcun diritto di prelazione se vengono venduti l'alpe
 quale parte costitutiva di un'azienda agricola o parti sostanziali della
 stessa.
 3. In caso di vendita di diritti parziali il consorzio di alpeggio o l'ente di
-diritto pubblico, al quale appartengono tali diritti parziali, ha un
-diritto di prelazione.
+diritto pubblico, al quale appartengono tali diritti parziali, ha un diritto di prelazione.
 Non sussiste alcun diritto di prelazione se i diritti parziali vengono
 venduti unitamente a un'azienda agricola o a parti sostanziali della
 stessa.
@@ -121,7 +120,7 @@ alpe;
 
 2
 
-1.7.2008
+1.1.2011
 
 Legge sull'agricoltura
 
@@ -184,7 +183,7 @@ nonché rispettosa dell'ambiente.
 Per l'adempimento di questi compiti il Cantone dispone di un servizio di
 consulenza agricolo-aziendale.
 
-1.7.2008
+1.1.2011
 
 3
 
@@ -256,7 +255,7 @@ campicoltura, della coltivazione foraggera, della frutticoltura, orticoltura e
 viticoltura nonché della protezione delle piante. Priorità spetta alle misure
 biologiche di protezione.
 
-1.7.2008
+1.1.2011
 
 Legge sull'agricoltura
 
@@ -304,7 +303,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1657; entrata in vigore il 1° gen. 2008
 3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
 4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
-1.7.2008
+1.1.2011
 
 5
 
@@ -317,33 +316,21 @@ Legge sull'agricoltura
 
 Art.
 
-18 1)
-
-Art.
-
-19 2)
-
-Art.
-
-20 3)
-
-Art.
-
-22 4)
+18 – 22 1)
 
 4.
 
-... 5)
+... 2)
 
 Art.
 
-23 6)
+23 3)
 
 5.
 
 ECONOMIA ALPESTRE
 
-Art. 24 7)
+Art. 24 4)
 Il Cantone sostiene le misure di promozione dell'economia lattiera
 alpestre.
 
@@ -366,36 +353,41 @@ quanto questi non siano già fissati nella legge o in ordinanze.
 Per misure cantonali autonome ai sensi della presente legge viene fissato
 un importo pari al massimo a cinque milioni di franchi. Il Gran Consiglio
 può adeguare detto importo alla mutata situazione economica.
+Art. 26
+Il Governo decreta sussidi e altre misure di promovimento ai sensi della
+presente legge nonché delle ordinanze d'esecuzione del Gran Consiglio e
+nei limiti dei crediti stabiliti da quest'ultimo.
+2
+Esso può vincolare le misure cantonali di promovimento e le prestazioni
+contributive a condizioni e oneri.
+
+2. Prestazioni
+dello Stato
+a) Sussidi
+
+1
+
+b) Rimborso
+
+1
+
+Art. 27
+Le prestazioni dello Stato percepite ingiustamente devono essere
+rimborsate, segnatamente anche se le condizioni e gli oneri vincolati al
 
 1) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
 2) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
 3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
-4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
-5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
-6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
-7) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
+4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 1
 
 6
 
-1.7.2008
+1.1.2011
 
 Legge sull'agricoltura
 
 910.000
 
-Art. 26
-1
-Il Governo decreta sussidi e altre misure di promovimento ai sensi della 2. Prestazioni
-Stato
-presente legge nonché delle ordinanze d'esecuzione del Gran Consiglio e dello
-a) Sussidi
-nei limiti dei crediti stabiliti da quest'ultimo.
-2
-Esso può vincolare le misure cantonali di promovimento e le prestazioni
-contributive a condizioni e oneri.
-Art. 27
-Le prestazioni dello Stato percepite ingiustamente devono essere b) Rimborso
-rimborsate, segnatamente anche se le condizioni e gli oneri vincolati al
 versamento non possono essere rispettati. Misure più incisive possono
 essere fissate nelle ordinanze d'esecuzione.
 2
@@ -403,8 +395,6 @@ La domanda di rimborso è di competenza dell'ufficio la cui sfera d'attività è
 3
 Il diritto al rimborso cade in prescrizione secondo le norme del diritto
 federale.
-1
-
 Art. 28
 1 1)
 La riscossione di spese si conforma alle disposizioni della legge sulla 3. Tasse e
@@ -430,6 +420,13 @@ Art. 29 3)
 Se è competente un ufficio subordinato, una persona giuridica del diritto Mezzo
 pubblico o un'organizzazione privata investita di potere di sovranità, il d'impugnazione
 ricorso amministrativo al dipartimento competente è ammesso.
+2
+Contro le decisioni e i disposti del dipartimento è ammesso il ricorso al
+Tribunale amministrativo.
+3
+Restano riservate le disposizioni del diritto federale e cantonale su
+speciali mezzi d'impugnazione e procedure.
+
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3419; entrato in vigore il 1° gen. 2007
@@ -437,19 +434,13 @@ ricorso amministrativo al dipartimento competente è ammesso.
 3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3419; entrato in vigore il 1° gen. 2007
-1.7.2008
+1.1.2011
 
 7
 
 910.000
 
 Legge sull'agricoltura
-Contro le decisioni e i disposti del dipartimento è ammesso il ricorso al
-Tribunale amministrativo.
-3
-Restano riservate le disposizioni del diritto federale e cantonale su
-speciali mezzi d'impugnazione e procedure.
-2
 
 Sussidi
 
@@ -472,12 +463,14 @@ società
 
 d) Prescrizione
 
+2. Competenza e
+procedura
+
 DISPOSIZIONI PENALI
 
-Art. 30
-Chi viola in modo intenzionale o per negligenza la presente legge o i
-relativi atti legislativi e le relative decisioni del Cantone oppure del
-comune, viene punito con l'arresto o con la multa. 2)
+Art. 30 2)
+Chi viola in modo intenzionale o per negligenza la presente legge o i relativi atti legislativi e le relative decisioni del Cantone oppure del comune,
+viene punito con la multa.
 Art. 31
 Restano riservate le fattispecie legali del reato del diritto federale e
 cantonale.
@@ -494,31 +487,32 @@ Le contravvenzioni alla presente legge o ai relativi atti legislativi e
 decisioni cadono in prescrizione entro due anni dalla conclusione del
 reato. La prescrizione assoluta subentra dopo cinque anni. La pena per una
 contravvenzione cade in prescrizione dopo cinque anni.
+Art. 34
+1
+Le contravvenzioni agli atti legislativi e decisioni del Cantone vengono
+giudicate dall'autorità competente del Cantone, le contravvenzioni a quelli
+del comune da quest'ultimo.
 
 1) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3419; entrata in vigore il 1° gen. 2007
-2) La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto
+2) Testo giusta numero 28 dell'appendice LACPP, FUC 2010, 2473; entrato in
 
-multa)
+vigore il 1° gennaio 2011
 
 8
 
-1.7.2008
+1.1.2011
 
 Legge sull'agricoltura
 
 910.000
 
-Art. 34
-1
-Le contravvenzioni agli atti legislativi e decisioni del Cantone vengono 2. Competenza e
-giudicate dall'autorità competente del Cantone, le contravvenzioni a quelli procedura
-del comune da quest'ultimo.
+1)La competenza e la procedura nel singolo caso si conformano alle
+disposizioni concernenti la procedura penale dinanzi ad autorità
+amministrative.
+
 2
-La competenza e la procedura nel singolo caso si conformano alle
-disposizioni della legge sulla giustizia penale 1) concernenti la procedura
-penale dinanzi ad autorità amministrative.
 
 VII.
 
@@ -553,10 +547,12 @@ Se a organizzazioni private vengono affidati compiti ufficiali, la competenza sp
 applicabile analogamente a queste e alle persone che agiscono in loro
 vece.
 
-1) CSC 350.000
+1) Testo giusta numero 28 dell'appendice LACPP, FUC 2010, 2473; entrato in
+
+vigore il 1° gennaio 2011
 2) CSC 170.050
 
-1.7.2008
+1.1.2011
 
 9
 
@@ -615,7 +611,7 @@ durante la loro durata di validità.
 
 10
 
-1.7.2008
+1.1.2011
 
 Legge sull'agricoltura
 
@@ -627,6 +623,6 @@ accettazione da parte del Popolo.
 
 1) Entrata in vigore il 1o gen. 1995 con DG 6 dic. 1994
 
-1.7.2008
+1.1.2011
 
 11
