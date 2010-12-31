@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/29423/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ Art. 1
 
 Emoluments
 a) Limites
-1 L’émolument de juridiction administrative est compris entre 50 et 10 000
+1 L’émolument de juridiction administrative est compris entre 50 et 20 000
 francs.
 2 Dans les affaires d’une ampleur ou d’une complexité particulière, le
-maximum de l’émolument est de 20 000 francs.
+maximum de l’émolument est de 40 000 francs.
 Art. 2
 b) Fixation du montant
 Le montant de l’émolument est fixé compte tenu du temps et du travail
@@ -44,15 +44,14 @@ a) Contenu
 1 Les débours sont les frais occasionnés à l’autorité pour instruire et statuer
 sur une affaire.
 2 Ils comprennent, notamment :
-
+a) les honoraires des experts, des traducteurs et des interprètes ;
+b) les indemnités de témoins ;
 1
 
 Juridiction administrative, frais de procédure et indemnités – T
 
 150.12
 
-a) les honoraires des experts, des traducteurs et des interprètes ;
-b) les indemnités de témoins ;
 c) les indemnités de déplacement des membres des autorités.
 Art. 4
 b) Honoraires des experts, des traducteurs et des interprètes
@@ -60,45 +59,45 @@ Les honoraires des experts, des traducteurs et des interprètes sont fixés par
 l’autorité, sur la base de la facture présentée et des normes usuellement
 admises pour la profession.
 Art. 5
+
 c) Indemnités de témoins
+
 Les indemnités de témoins sont fixées de manière équitable par l’autorité.
 Elles comprennent notamment les frais de déplacement et la compensation
 d’une éventuelle perte de gain.
 Art. 6
+
 d) Indemnités de déplacement
-1 Les indemnités de déplacement sont calculées conformément aux
-dispositions applicables en la matière aux membres de l’autorité
-concernée.
+
+1
+
+Les indemnités de déplacement sont calculées conformément aux
+dispositions applicables en la matière aux membres de l’autorité concernée.
 2 Pour les membres du Tribunal cantonal, les indemnités de déplacement
-sont calculées à raison de 70 centimes par kilomètre parcouru par le trajet
-le plus direct si l’intéressé utilise sa voiture privée ou selon les frais
-effectifs s’il utilise un autre moyen de transport.
+sont calculées à raison de 74 centimes par kilomètre parcouru par le trajet le
+plus direct si l’intéressé utilise sa voiture privée ou selon les frais effectifs
+s’il utilise un autre moyen de transport.
 Art. 7
+
 Frais de chancellerie
+
 1 L’émolument perçu pour les photocopies est de 1 franc par copie (format
+
 A4). Ce montant peut être réduit si le nombre des photocopies tirées
 simultanément le justifie.
 2 L’émolument pour la consultation du dossier d’une affaire liquidée
-s’élève à 10 francs. Lorsque la consultation du dossier exige des
-recherches particulières, un émolument supérieur peut être demandé.
+s’élève à 10 francs. Lorsque la consultation du dossier exige des recherches
+particulières, un émolument supérieur peut être demandé.
 II. Indemnités de partie
 Art. 8
 
 Frais de représentation ou d’assistance
 a) Honoraires
 1 Les honoraires alloués pour la représentation ou l’assistance de la partie
-sont fixés entre 200 et 5000 francs. Dans les affaires d’une ampleur ou
-d’une complexité particulière, le maximum s’élève à 20 000 francs.
-2
-
-Juridiction administrative, frais de procédure et indemnités – T
-
-150.12
-
-2 En cas d’action, les honoraires sont fixés conformément aux articles 4 et
-
-5 du tarif du 28 juin 1988 des honoraires et débours d’avocats dus à titre
-de dépens en matière civile.
+sont fixés entre 200 et 10 000 francs. Dans les affaires d’une ampleur ou
+d’une complexité particulière, le maximum s’élève à 40 000 francs.
+2 En cas d’action, les honoraires sont fixés conformément aux articles 66 et
+67 du règlement sur la justice.
 Art. 9
 
 b) Débours
@@ -106,18 +105,25 @@ b) Débours
 1 Les débours nécessaires à la conduite de l’affaire sont remboursés au prix
 
 coûtant, sous réserve des alinéas 2 et 3.
-Pour les photocopies effectuées par le mandataire, il est calculé 30
+2
+
+Juridiction administrative, frais de procédure et indemnités – T
+
+150.12
+
+2
+
+Pour les photocopies effectuées par le mandataire, il est calculé 40
 centimes par copie isolée (format A4) ; lorsque de nombreuses photocopies
 pouvaient être réalisées ensemble, l’autorité peut réduire ce montant par
 copie.
 3 Les indemnités de déplacement, englobant tous les frais (transport, repas,
-etc.) ainsi que le temps consacré au déplacement, sont fixées
-conformément à l’arrêté du 4 juin 1974 fixant les indemnités de
-déplacement des avocats.
-2
-
+etc.) ainsi que le temps consacré au déplacement, sont fixées conformément
+aux articles 76 et suivants du règlement sur la justice.
 Art. 10
+
 Autres frais de la partie
+
 L’indemnité pour les autres frais de la partie est fixée de manière équitable
 par l’autorité. Elle comprend notamment les frais de déplacement et la
 compensation d’une éventuelle perte de gain.
@@ -139,7 +145,17 @@ Art. 12
 
 montant qui serait fixé, à titre d’honoraires, en application de l’article 8. Il
 a droit en outre au remboursement de ses débours.
+1bis En cas de fixation sur la base d’une liste de frais détaillée, l’indemnité
+horaire est de 180 francs.
 2 Pour le surplus, les articles 9 et 11 sont applicables.
+IV. Dispositions finales
+Art. 13
+
+Tarifs spéciaux
+
+Sont réservés les tarifs spéciaux, notamment ceux qui sont relatifs à la
+Commission d’expropriation et aux tribunaux arbitraux en matière
+d’assurances sociales.
 
 3
 
@@ -147,12 +163,6 @@ Juridiction administrative, frais de procédure et indemnités – T
 
 150.12
 
-IV. Dispositions finales
-Art. 13
-Tarifs spéciaux
-Sont réservés les tarifs spéciaux, notamment ceux qui sont relatifs à la
-Commission d’expropriation et aux tribunaux arbitraux en matière
-d’assurances sociales.
 Art. 14
 
 Modification
@@ -161,18 +171,23 @@ Le tarif du 9 janvier 1968 des émoluments administratifs est modifié
 comme il suit :
 ...
 Art. 15
+
 b) du tarif des dépens en matière civile
+
 Le tarif du 28 juin 1988 des honoraires et débours d’avocat dus à titre de
 dépens en matière civile est modifié comme il suit :
 ...
 Art. 16
-…
 
 Droit transitoire
 
+…
 Art. 17
+
 Entrée en vigueur
+
 1 Le présent tarif entre en vigueur à la même date que le code du 23 mai
+
 1991 de procédure et de juridiction administrative (CPJA). 1)
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.

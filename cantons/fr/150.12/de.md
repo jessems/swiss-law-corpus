@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/29423/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -28,16 +28,17 @@ Art. 1
 
 Gebühren
 a) Grenzbeträge
-1 Die Verwaltungsjustizgebühr beträgt 50 bis 10 000 Franken.
+1 Die Verwaltungsjustizgebühr beträgt 50 bis 20 000 Franken.
 2
 Bei besonders umfangreichen oder besonders komplizierten
-Angelegenheiten liegt der Höchstbetrag der Gebühr bei 20 000 Franken.
+Angelegenheiten liegt der Höchstbetrag der Gebühr bei 40 000 Franken.
 Art. 2
+
 b) Festsetzung des Betrages
+
 Die Höhe der Gebühr wird nach dem erforderlichen Zeit- und
 Arbeitsaufwand, der Wichtigkeit der Angelegenheit und bei
-vermögensrechtlichen Sachen nach dem betreffenden Streitwert
-festgesetzt.
+vermögensrechtlichen Sachen nach dem betreffenden Streitwert festgesetzt.
 Art. 3
 
 Barauslagen
@@ -45,46 +46,46 @@ a) Gegenstand
 1 Die Barauslagen sind die Kosten, die der Behörde aus der Instruktion und
 der Beurteilung einer Angelegenheit entstehen.
 2 Sie umfassen insbesondere:
-
+a) die Honorare der Sachverständigen, der Übersetzer und der
+Dolmetscher;
+b) die Zeugenentschädigungen;
 1
 
 Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
 
 150.12
 
-a) die Honorare der Sachverständigen, der Übersetzer
-Dolmetscher;
-b) die Zeugenentschädigungen;
 c) die Reiseentschädigungen der Behördemitglieder.
-
-und
-
-der
-
 Art. 4
-
-b) Honorare der Sachverständigen, Übersetzer und
-Dolmetscher
+b) Honorare der Sachverständigen, Übersetzer und Dolmetscher
 Die Honorare der Sachverständigen, der Übersetzer und der Dolmetscher
 werden aufgrund der eingereichten Rechnung und der berufsüblichen
 Normen festgesetzt.
 Art. 5
+
 c) Zeugenentschädigungen
+
 Die Zeugenentschädigungen werden von der Behörde angemessen
 festgesetzt. Sie umfassen insbesondere die Reisekosten und den Ersatz
 eines allfälligen Erwerbsausfalls.
 Art. 6
+
 d) Reiseentschädigungen
-1
-Die Reiseentschädigungen werden nach den einschlägigen
-Bestimmungen für die Mitglieder der betreffenden Behörde berechnet.
+
+1 Die Reiseentschädigungen werden nach den einschlägigen Bestimmungen
+
+für die Mitglieder der betreffenden Behörde berechnet.
 2 Die Reiseentschädigungen der Mitglieder des Kantonsgerichts werden zu
-70 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn der
+
+74 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn der
 Berechtigte sein Privatauto benützt, oder nach den tatsächlichen Kosten,
 wenn er ein anderes Verkehrsmittel benützt.
 Art. 7
+
 Kanzleigebühren
+
 1 Die Gebühr für Fotokopien beträgt 1 Franken pro Kopie (A4-Format).
+
 Dieser Betrag kann herabgesetzt werden, wenn die Zahl der gleichzeitig
 hergestellten Fotokopien es rechtfertigt.
 2 Die Gebühr für die Einsichtnahme in die Akten einer erledigten Sache
@@ -95,44 +96,45 @@ Art. 8
 
 Vertretungs- und Verbeiständungskosten
 a) Honorar
-1 Das Honorar für die Vertretung oder die Verbeiständung einer Partei
-wird zwischen 200 und 5000 Franken festgesetzt. Bei besonders
+1 Das Honorar für die Vertretung oder die Verbeiständung einer Partei wird
+zwischen 200 und 10 000 Franken festgesetzt. Bei besonders
+umfangreichen oder besonders komplizierten Angelegenheiten liegt der
+Höchstbetrag bei 40 000 Franken.
+2 In Klagesachen wird das Honorar nach den Artikeln 66 und 67 des
+Justizregelements festgesetzt.
+
 2
 
 Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
 
-150.12
-
-umfangreichen oder besonders komplizierten Angelegenheiten liegt der
-Höchstbetrag bei 20 000 Franken.
-2 In Klagesachen wird das Honorar nach den Artikeln 4 und 5 des Tarifs
-der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare und
--auslagen vom 28. Juni 1988 festgesetzt.
 Art. 9
+
+150.12
 
 b) Barauslagen
 
-1 Die zur Führung der Angelegenheit notwendigen Barauslagen werden
+1
 
+Die zur Führung der Angelegenheit notwendigen Barauslagen werden
 unter Vorbehalt der Absätze 2 und 3 zu den Selbstkosten zurückerstattet.
-
 2 Für die vom Vertreter oder Beistand angefertigten Fotokopien wird pro
-
-Einzelkopie (A4-Format) 30 Rappen berechnet; konnten zahlreiche
+Einzelkopie (A4-Format) 40 Rappen berechnet; konnten zahlreiche
 Fotokopien zusammen hergestellt werden, so kann die Behörde den pro
 Kopie berechneten Betrag herabsetzen.
 3 Die Reiseentschädigungen, die sämtliche Kosten (Transport, Mahlzeiten
-usw.) sowie die für die Reise aufgewendete Zeit umfassen, werden gemäss
-dem Beschluss vom 4. Juni 1974 betreffend die Festsetzung der
-Reiseentschädigungen der Rechtsanwälte festgesetzt.
+usw.) sowie die für die Reise aufgewendete Zeit umfassen, werden nach
+den Artikeln 76 ff. des Justizreglements festgesetzt.
 Art. 10
 Übrige Auslagen der Partei
 Die Entschädigung für die übrigen Auslagen der Partei wird von der
 Behörde angemessen festgesetzt. Sie umfasst insbesondere die Reisekosten
 und den Ersatz eines allfälligen Erwerbsausfalls.
-
 Art. 11
+
 Festsetzung
+
+1
+
 Wer eine Parteientschädigung verlangt, muss der Behörde eine
 Zusammenstellung der ausgeführten Verrichtungen und wenn nötig die
 Belege für die Barauslagen zukommen lassen. Erhält die Behörde diese
@@ -140,24 +142,24 @@ Zusammenstellung nicht, bevor der Entscheid getroffen wird, so setzt sie
 die Entschädigung von Amtes wegen und nach freiem Ermessen fest.
 2 Die Höhe des Honorars wird nach dem erforderlichen Zeit- und
 Arbeitsaufwand, der Wichtigkeit der Angelegenheit und bei
-vermögensrechtlichen Sachen nach dem betreffenden Streitwert
-festgesetzt.
-1
-
+vermögensrechtlichen Sachen nach dem betreffenden Streitwert festgesetzt.
 III. Entschädigung des zugewiesenen Rechtsbeistands
 Art. 12
 1 Der zugewiesene Rechtsbeistand hat Anspruch auf eine Entschädigung,
 
 die 75 % des Betrages entspricht, der in Anwendung von Artikel 8 als
+Honorar festgesetzt würde. Er hat zudem Anspruch auf die Vergütung
+seiner Barauslagen.
+1bis Wird die Entschädigung auf Grund einer detaillierten Kostenliste
+festgesetzt, so beträgt der Stundenansatz 180 Franken.
+2 Im Übrigen sind die Artikel 9 und 11 anwendbar.
+
 3
 
 Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
 
 150.12
 
-Honorar festgesetzt würde. Er hat zudem Anspruch auf die Vergütung
-seiner Barauslagen.
-2 Im Übrigen sind die Artikel 9 und 11 anwendbar.
 IV. Schlussbestimmungen
 Art. 13
 Spezialtarife
@@ -176,22 +178,20 @@ Der Tarif der Verwaltungsgebühren vom 9. Januar 1968 wird wie folgt
 geändert:
 …
 Art. 15
+
 b) des Tarifs der Parteikosten in Zivilsachen
-Der Tarif der als Parteikosten in Zivilsachen geschuldeten
-Anwaltshonorare und -auslagen vom 28. Juni 1988 wird wie folgt
-geändert:
+
+Der Tarif der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare
+und -auslagen vom 28. Juni 1988 wird wie folgt geändert:
 …
 Art. 16
-…
 
 Übergangsrecht
 
+…
 Art. 17
-
 Inkrafttreten
-
 1 Dieser Tarif tritt gleichzeitig mit dem Gesetz vom 23. Mai 1991 über die
-
 Verwaltungsrechtspflege (VRG) in Kraft. 1)
 2
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
