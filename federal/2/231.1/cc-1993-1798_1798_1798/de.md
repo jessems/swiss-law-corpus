@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG)"
 short: "URG"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20080701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 231.1
 
 (Urheberrechtsgesetz, URG)
-vom 9. Oktober 1992 (Stand am 1. Juli 2008)
+vom 9. Oktober 1992 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 64 und 64bis der Bundesverfassung1,2
@@ -68,7 +68,7 @@ AS 1993 1798
 vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 9 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2000 (SR 272).
+seit 1. Jan. 2000 (AS 2000 2355; BBl 1999 2829).
 3
 BBl 1989 III 477
 
@@ -138,7 +138,8 @@ Nicht geschützte Werke
 
 a.
 
-Gesetze, Verordnungen, völkerrechtliche Verträge und andere amtliche Erlasse;
+Gesetze, Verordnungen, völkerrechtliche Verträge und andere amtliche
+Erlasse;
 
 b.
 
@@ -288,9 +289,9 @@ mit ihnen vergleichbaren Abwandlungen des Werks.
 4
 
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 231.1
 
@@ -355,9 +356,9 @@ wird.
 
 6
 
-Eingefügt durch Art. 36 Ziff. 3 des Filmgesetzes vom 14. Dez. 2001 (SR 443.1). Fassung
-gemäss Ziff. II des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+Eingefügt durch Art. 36 Ziff. 3 des Filmgesetzes vom 14. Dez. 2001 (AS 2002 1904;
+BBl 2000 5429). Fassung gemäss Ziff. II des BG vom 20. Juni 2003, in Kraft seit
+1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
 
 5
 
@@ -459,7 +460,8 @@ die Vervielfältigung von Werken der bildenden Kunst;
 
 c.
 
-die Vervielfältigung von graphischen Aufzeichnungen von Werken der Musik;
+die Vervielfältigung von graphischen Aufzeichnungen von Werken der
+Musik;
 
 d.
 
@@ -483,11 +485,11 @@ ist unter Vorbehalt von Absatz 3 vergütungsfrei.
 9
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 
 7
 
@@ -556,7 +558,7 @@ b.
 das Recht, das Archivwerk unverändert ganz oder als Ausschnitt so zugänglich zu machen, dass Personen an Orten oder zu Zeiten ihrer Wahl dazu Zugang haben;
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 SR 784.40
 
 Gesetz
@@ -572,10 +574,13 @@ die für die Nutzung nach den Buchstaben a und b notwendigen Vervielfältigungsr
 festgelegtes Werk, das vom Sendeunternehmen selbst, unter eigener redaktioneller
 Verantwortung und mit eigenen Mitteln oder aber in dessen alleinigem Auftrag und
 auf dessen Kosten von Dritten hergestellt wurde und dessen erste Sendung mindestens zehn Jahre zurückliegt. Sind in ein Archivwerk andere Werke oder Werkteile
-integriert, so gilt Absatz 1 auch für die Geltendmachung der Rechte an diesen Werken oder Werkteilen, sofern diese nicht in erheblichem Mass die Eigenart des Archivwerks bestimmen.
+integriert, so gilt Absatz 1 auch für die Geltendmachung der Rechte an diesen Werken oder Werkteilen, sofern diese nicht in erheblichem Mass die Eigenart des
+Archivwerks bestimmen.
 3 Wurde über die Rechte nach Absatz 1 und deren Abgeltung vor der ersten Sendung
 
-oder innerhalb von zehn Jahren nach dieser eine vertragliche Vereinbarung geschlossen, so gelten ausschliesslich deren Bestimmungen. Auf die Rechte der Sendeunternehmen nach Artikel 37 findet Absatz 1 keine Anwendung. Die Sendeunternehmen und die Drittberechtigten sind gegenüber der Verwertungsgesellschaft
+oder innerhalb von zehn Jahren nach dieser eine vertragliche Vereinbarung
+geschlossen, so gelten ausschliesslich deren Bestimmungen. Auf die Rechte der
+Sendeunternehmen nach Artikel 37 findet Absatz 1 keine Anwendung. Die Sendeunternehmen und die Drittberechtigten sind gegenüber der Verwertungsgesellschaft
 auf Verlangen zur Auskunft über die vertraglichen Vereinbarungen verpflichtet.
 Art. 22b12
 
@@ -624,9 +629,9 @@ der Musik im Vordergrund stand und vor der Sendung in der üblichen Art
 angekündigt wurde; und
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 
 9
 
@@ -665,7 +670,8 @@ Archivierungs- und Sicherungsexemplare
 
 werden. Ein Exemplar muss in einem der Allgemeinheit nicht zugänglichen Archiv
 aufbewahrt und als Archivexemplar gekennzeichnet werden.
-1bis Öffentlich zugängliche Bibliotheken, Bildungseinrichtungen, Museen und Archive dürfen die zur Sicherung und Erhaltung ihrer Bestände notwendigen Werkexemplare herstellen, sofern mit diesen Kopien kein wirtschaftlicher oder kommerzieller Zweck verfolgt wird.14
+1bis Öffentlich zugängliche Bibliotheken, Bildungseinrichtungen, Museen und
+Archive dürfen die zur Sicherung und Erhaltung ihrer Bestände notwendigen Werkexemplare herstellen, sofern mit diesen Kopien kein wirtschaftlicher oder kommerzieller Zweck verfolgt wird.14
 2 Wer das Recht hat, ein Computerprogramm zu gebrauchen, darf davon eine Siche-
 
 rungskopie herstellen; diese Befugnis kann nicht vertraglich wegbedungen werden.
@@ -698,9 +704,9 @@ d.
 keine eigenständige wirtschaftliche Bedeutung hat.
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 
 231.1
 
@@ -729,9 +735,9 @@ Werk darf in einer für Menschen mit Behinderungen zugänglichen Form
 vervielfältigt werden, soweit diese das Werk in seiner bereits veröffentlichten Form
 nicht oder nur unter erschwerenden Bedingungen sinnlich wahrnehmen können.
 
-2 Solche Werkexemplare dürfen nur für den Gebrauch durch Menschen mit Behinde-
+2 Solche Werkexemplare dürfen nur für den Gebrauch durch Menschen mit Behin-
 
-rungen und ohne Gewinnzweck hergestellt und in Verkehr gebracht werden.
+derungen und ohne Gewinnzweck hergestellt und in Verkehr gebracht werden.
 3 Für die Vervielfältigung und Verbreitung seines oder ihres Werks in einer für
 
 Menschen mit Behinderungen zugänglichen Form hat der Urheber oder die Urheberin Anspruch auf Vergütung, sofern es sich nicht nur um die Herstellung einzelner
@@ -762,10 +768,10 @@ einem von der Verwaltung der Sammlung herausgegebenen Katalog abgebildet werden;
 18
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389)..
+(AS 2008 2421; BBl 2006 3389).
 SR 784.40
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 
 11
 
@@ -843,9 +849,9 @@ b.
 70 Jahre nach dem Tod der zuletzt verstorbenen Person für alle anderen
 Werke21.
 
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 
 231.1
 
@@ -897,8 +903,9 @@ künstlerisch mitwirken.26
 2 Die ausübenden Künstler und Künstlerinnen haben das ausschliessliche Recht, ihre
 
 Darbietung oder deren Festlegung:27
-a.28 direkt oder mit irgendwelchen Mitteln anderswo wahrnehmbar oder so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu
-Zugang haben;
+a.28 direkt oder mit irgendwelchen Mitteln anderswo wahrnehmbar oder so
+zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl
+dazu Zugang haben;
 
 22
 23
@@ -908,16 +915,16 @@ Zugang haben;
 27
 28
 
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 13
 
@@ -982,19 +989,20 @@ d. der Vertretung der Künstlergruppe nach Absatz 2.
 14
 
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 SR 210
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 
 231.1
 
 Gesetz
 
 4 Wer das Recht hat, eine Darbietung auf Tonbildträgern zu verwerten, gilt als
-befugt, Dritten zu erlauben, die aufgenommene Darbietung so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
+befugt, Dritten zu erlauben, die aufgenommene Darbietung so zugänglich zu
+machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
 5 Fehlen entsprechende statutarische oder vertragliche Bestimmungen, so finden auf
 
 das Verhältnis zwischen den nach den Absätzen 2 und 4 befugten Personen und den
@@ -1030,7 +1038,8 @@ zu vervielfältigen und die Vervielfältigungsexemplare anzubieten, zu veräusse
 
 b.
 
-mit irgendwelchen Mitteln so zugänglich zu machen, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
+mit irgendwelchen Mitteln so zugänglich zu machen, dass Personen von
+Orten und zu Zeiten ihrer Wahl dazu Zugang haben.
 
 Art. 37
 
@@ -1054,7 +1063,7 @@ seine Sendung auf Ton-, Tonbild- oder Datenträger aufzunehmen und solche
 Aufnahmen zu vervielfältigen;
 
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 15
 
@@ -1083,7 +1092,9 @@ Schutzdauer
 
 Volkskunst durch die ausübenden Künstler und Künstlerinnen, mit der Veröffentlichung des Ton- oder Tonbildträgers oder mit seiner Herstellung, wenn keine Veröffentlichung erfolgt, sowie mit der Ausstrahlung der Sendung; er erlischt nach
 50 Jahren.35
-1bis Das Recht auf Anerkennung der Interpreteneigenschaft nach Artikel 33a Absatz 1 erlischt mit dem Tod des ausübenden Künstlers oder der ausübenden Künstlerin, jedoch nicht vor dem Ablauf der Schutzfrist nach Absatz 1.36
+1bis Das Recht auf Anerkennung der Interpreteneigenschaft nach Artikel 33a
+Absatz 1 erlischt mit dem Tod des ausübenden Künstlers oder der ausübenden
+Künstlerin, jedoch nicht vor dem Ablauf der Schutzfrist nach Absatz 1.36
 2 Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem
 
 das für die Berechnung massgebende Ereignis eingetreten ist.
@@ -1110,13 +1121,13 @@ sind, unerlaubte Verwendungen von Werken und anderen Schutzobjekten zu verhinder
 16
 
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 231.1
 
@@ -1134,12 +1145,14 @@ Ziel der Umgehung wirksamer technischer Massnahmen sind;
 
 b.
 
-abgesehen von der Umgehung wirksamer technischer Massnahmen nur einen begrenzten wirtschaftlichen Zweck oder Nutzen haben; oder
+abgesehen von der Umgehung wirksamer technischer Massnahmen nur
+einen begrenzten wirtschaftlichen Zweck oder Nutzen haben; oder
 
 c.
 
 hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die
-Umgehung wirksamer technischer Massnahmen zu ermöglichen oder zu erleichtern.
+Umgehung wirksamer technischer Massnahmen zu ermöglichen oder zu
+erleichtern.
 
 4 Das Umgehungsverbot kann gegenüber denjenigen Personen nicht geltend gemacht
 
@@ -1209,7 +1222,7 @@ nichttheatralischer Werke der Musik und zur Herstellung von Tonträgern
 oder Tonbildträgern solcher Werke;
 
 abis.38 das Geltendmachen von ausschliesslichen Rechten nach den Artikeln 22,
-22a−22c und 24b;
+22a22c und 24b;
 b.39 das Geltendmachen der in diesem Gesetz vorgesehenen Vergütungsansprüche nach den Artikeln 13, 20, 24c und 35.
 2 Der Bundesrat kann weitere Verwertungsbereiche der Bundesaufsicht unterstellen,
 
@@ -1251,12 +1264,12 @@ c.
 allen Rechtsinhabern und -inhaberinnen offen stehen;
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
+(AS 2008 2421; BBl 2006 3389).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
-der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-(Diese Anpassung wurde im ganzen Text vorgenommen.)
+(AS 2008 2421; BBl 2006 3389).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Gesetz
 
@@ -1376,18 +1389,18 @@ und alle Unterlagen zur Verfügung stellen, die für die Durchführung der Aufsi
 erforderlich sind, sowie jährlich in einem Geschäftsbericht Rechenschaft über ihre
 Tätigkeit ablegen.
 
-4. Kapitel: Auskunftspflicht gegenüber den Verwertungsgesellschaften
-Art. 51
-1 Soweit es ihnen zuzumuten ist, müssen die Werknutzer und -nutzerinnen den Ver-
-
-wertungsgesellschaften alle Auskünfte erteilen, welche diese für die Gestaltung und
-die Anwendung der Tarife sowie die Verteilung des Erlöses benötigen.
 20
 
 231.1
 
 Gesetz
 
+4. Kapitel: Auskunftspflicht gegenüber den Verwertungsgesellschaften
+Art. 51
+1 Soweit es ihnen zuzumuten ist, müssen die Werknutzer und -nutzerinnen den Ver-
+
+wertungsgesellschaften alle Auskünfte erteilen, welche diese für die Gestaltung und
+die Anwendung der Tarife sowie die Verteilung des Erlöses benötigen.
 2 Die Verwertungsgesellschaften sind verpflichtet, Geschäftsgeheimnisse zu wahren.
 
 5. Kapitel: Aufsicht über die Verwertungsgesellschaften
@@ -1407,7 +1420,8 @@ Umfang der Aufsicht
 
 1 Die
 
-Aufsichtsbehörde überwacht die Geschäftsführung der Verwertungsgesellschaften und sorgt dafür, dass sie ihren Pflichten nachkommen. Sie prüft und genehmigt den Geschäftsbericht.
+Aufsichtsbehörde überwacht die Geschäftsführung der Verwertungsgesellschaften und sorgt dafür, dass sie ihren Pflichten nachkommen. Sie prüft und
+genehmigt den Geschäftsbericht.
 
 2 Sie kann über die Auskunftspflicht (Art. 50) Weisungen erlassen.
 3 Zur Ausübung ihrer Befugnisse kann sie auch nicht zur Bundesverwaltung gehö-
@@ -1428,6 +1442,17 @@ chender Androhung die Bewilligung einschränken oder entziehen.
 
 tungsgesellschaft veröffentlichen.
 
+41
+
+Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Juli 2008
+(AS 2008 2421; BBl 2006 3389).
+
+21
+
+231.1
+
+Urheberrecht
+
 2. Abschnitt: Aufsicht über die Tarife
 Art. 55
 
@@ -1437,18 +1462,6 @@ von Urheberrechten und verwandten Schutzrechten
 1 Die Eidgenössische Schiedskommission für die Verwertung von Urheberrechten
 
 und verwandten Schutzrechten (Schiedskommission) ist zuständig für die Genehmigung der Tarife der Verwertungsgesellschaften (Art. 46).
-
-41
-
-Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Juli 2008
-(AS 2008 2421 2425; BBl 2006 3389).
-
-21
-
-231.1
-
-Urheberrecht
-
 2 Der Bundesrat wählt die Mitglieder. Er regelt Organisation und Verfahren der
 
 Schiedskommission im Rahmen des Verwaltungsverfahrensgesetzes vom 20. Dezember 196842.
@@ -1489,6 +1502,17 @@ behörde der Schiedskommission.
 2 Die Schiedskommission erstattet dem Departement alljährlich Bericht über ihre
 
 Geschäftsführung.
+
+42
+
+22
+
+SR 172.021
+
+231.1
+
+Gesetz
+
 Art. 59
 
 Tarifgenehmigung
@@ -1500,16 +1524,6 @@ Aufbau und in den einzelnen Bestimmungen angemessen ist.
 
 und der Nutzerverbände (Art. 46 Abs. 2) Änderungen vornehmen.
 3 Rechtskräftig genehmigte Tarife sind für die Gerichte verbindlich.
-
-42
-
-22
-
-SR 172.021
-
-231.1
-
-Gesetz
 
 Art. 60
 
@@ -1561,25 +1575,16 @@ b.
 
 eine bestehende Verletzung zu beseitigen;
 
-c.43 die beklagte Partei zu verpflichten, Herkunft und Menge der in ihrem Besitz
-befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
-1bis Eine Gefährdung von Urheber- oder verwandten Schutzrechten liegt insbesondere vor bei Handlungen nach den Artikeln 39a Absätze 1 und 3 sowie 39c
-Absätze 1 und 3.44
-
-43
-44
-
-Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
-Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
-
 23
 
 231.1
 
 Urheberrecht
 
+c.43 die beklagte Partei zu verpflichten, Herkunft und Menge der in ihrem Besitz
+befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
+1bis Eine Gefährdung von Urheber- oder verwandten Schutzrechten liegt insbesondere vor bei Handlungen nach den Artikeln 39a Absätze 1 und 3 sowie 39c
+Absätze 1 und 3.44
 2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht45 auf Schadenersatz,
 auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 3 Wer über eine ausschliessliche Lizenz verfügt, ist selbständig zur Klage berechtigt,
@@ -1596,58 +1601,58 @@ Einziehung im Zivilverfahren
 rechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.47
 2 Ausgenommen sind ausgeführte Werke der Baukunst.
 
-Art. 64
-
-Einzige kantonale Instanz48
-
-1–2 …49
-3 Die Kantone bezeichnen das Gericht, das für das ganze Kantonsgebiet als einzige
-
-kantonale Instanz für Zivilklagen zuständig ist.
-Art. 65
+Art. 6448
+Art. 6549
 
 Vorsorgliche Massnahmen
 
-1 Macht eine Person glaubhaft, dass sie in ihrem Urheber- oder verwandten Schutz-
+Ersucht eine Person um die Anordnung vorsorglicher Massnahmen, so kann sie
+insbesondere verlangen, dass das Gericht Massnahmen anordnet:
 
-recht verletzt wird oder eine solche Verletzung befürchten muss und dass ihr aus der
-Verletzung ein nicht leicht wiedergutzumachender Nachteil droht, so kann sie die
-Anordnung vorsorglicher Massnahmen beantragen.
-2 Sie kann insbesondere verlangen, dass das Gericht Massnahmen zur Beweissiche-
-
-rung, zur Ermittlung der Herkunft widerrechtlich hergestellter oder in Verkehr
-gebrachter Gegenstände, zur Wahrung des bestehenden Zustandes oder zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen anordnet.
-3 …50
-4 Im übrigen sind die Artikel 28c–28f des Zivilgesetzbuchs51 sinngemäss anwendbar.
-
+43
+44
 45
 46
 47
 48
 49
-50
-51
 
 24
 
+a.
+
+zur Beweissicherung;
+
+b.
+
+zur Ermittlung der Herkunft widerrechtlich hergestellter oder in Verkehr
+gebrachter Gegenstände;
+
+Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2497; BBl 2006 3389).
 SR 220
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
-Fassung gemäss Anhang Ziff. 9 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
-Aufgehoben durch Anhang Ziff. 9 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-Aufgehoben durch Anhang Ziff. 9 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-SR 210
+(AS 2008 2551; BBl 2006 1).
+Aufgehoben durch Anhang I Ziff. II 9 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Fassung gemäss Anhang 1 Ziff. II 9 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft
+seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 231.1
 
 Gesetz
 
-5 Artikel 62 Absatz 3 gilt sinngemäss.52
+c.
+
+zur Wahrung des bestehenden Zustandes; oder
+
+d.
+
+zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen.
 
 Art. 66
 
@@ -1656,7 +1661,7 @@ Veröffentlichung des Urteils
 Das Gericht kann auf Antrag der obsiegenden Partei anordnen, dass das Urteil auf
 Kosten der anderen Partei veröffentlicht wird. Es bestimmt Art und Umfang der
 Veröffentlichung.
-Art. 66a53
+Art. 66a50
 
 Mitteilung von Urteilen
 
@@ -1670,7 +1675,7 @@ Urheberrechtsverletzung
 
 1 Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu
 
-einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:54
+einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:51
 a.
 
 ein Werk unter einer falschen oder einer andern als der vom Urheber oder
@@ -1700,26 +1705,23 @@ g.
 
 ein Werk direkt oder mit Hilfe irgendwelcher Mittel vorträgt, aufführt, vorführt oder anderswo wahrnehmbar macht;
 
-gbis.55 ein Werk mit irgendwelchen Mitteln so zugänglich macht, dass Personen
+gbis.52 ein Werk mit irgendwelchen Mitteln so zugänglich macht, dass Personen
 von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
 h.
 
+50
+51
 52
-53
-54
-55
 
 ein Werk durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, sendet oder ein gesendetes Werk mittels technischer Einrichtungen,
 deren Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 25
 
@@ -1727,8 +1729,8 @@ Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
 
 Urheberrecht
 
-i.56 ein zugänglich gemachtes, gesendetes oder weitergesendetes Werk wahrnehmbar macht;
-k.57 sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem
+i.53 ein zugänglich gemachtes, gesendetes oder weitergesendetes Werk wahrnehmbar macht;
+k.54 sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem
 Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer
 Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen;
 l.
@@ -1738,7 +1740,7 @@ ein Computerprogramm vermietet.
 2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
 
 verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der
-Freiheitsstrafe ist eine Geldstrafe zu verbinden.58
+Freiheitsstrafe ist eine Geldstrafe zu verbinden.55
 Art. 68
 
 Unterlassung der Quellenangabe
@@ -1752,7 +1754,7 @@ Verletzung von verwandten Schutzrechten
 
 1 Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu
 
-einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:59
+einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:56
 a.
 
 eine Werkdarbietung durch Radio, Fernsehen oder ähnliche Verfahren, auch
@@ -1772,38 +1774,38 @@ d.
 eine gesendete Werkdarbietung mittels technischer Einrichtungen, deren
 Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
 
-e.60 eine zugänglich gemachte, gesendete oder weitergesendete Werkdarbietung
+e.57 eine zugänglich gemachte, gesendete oder weitergesendete Werkdarbietung
 wahrnehmbar macht;
-ebis.61 eine Werkdarbietung unter einem falschen oder einem anderen als dem
+ebis.58 eine Werkdarbietung unter einem falschen oder einem anderen als dem
 vom ausübenden Künstler oder von der ausübenden Künstlerin bestimmten
 Künstlernamen verwendet;
+53
+54
+55
 56
 57
 58
-59
-60
-61
 
 26
 
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 231.1
 
 Gesetz
 
-eter.62 eine Werkdarbietung, einen Ton- oder Tonbildträger oder eine Sendung
+eter.59 eine Werkdarbietung, einen Ton- oder Tonbildträger oder eine Sendung
 mit irgendwelchen Mitteln so zugänglich macht, dass Personen von Orten
 und zu Zeiten ihrer Wahl dazu Zugang haben;
 f.
@@ -1824,15 +1826,15 @@ i.
 eine auf Ton-, Tonbild- oder Datenträger festgelegte Sendung vervielfältigt
 oder solche Vervielfältigungsexemplare verbreitet;
 
-k.63 sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem
+k.60 sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem
 Besitz befindlichen Träger einer nach Artikel 33, 36 oder 37 geschützten
 Leistung, die widerrechtlich hergestellt oder in Verkehr gebracht worden
 sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
 2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
 
 verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der
-Freiheitsstrafe ist eine Geldstrafe zu verbinden.64
-Art. 69a65
+Freiheitsstrafe ist eine Geldstrafe zu verbinden.61
+Art. 69a62
 
 Verletzung des Schutzes von technischen Massnahmen und
 von Informationen für die Wahrnehmung von Rechten
@@ -1841,10 +1843,10 @@ von Informationen für die Wahrnehmung von Rechten
 
 vorsätzlich und unrechtmässig:
 
+59
+60
+61
 62
-63
-64
-65
 
 a.
 
@@ -1861,13 +1863,13 @@ dem Ziel der Umgehung wirksamer technischer Massnahmen sind,
 einen begrenzten wirtschaftlichen Zweck oder Nutzen haben, oder
 
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2497 2502; BBl 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 
 27
 
@@ -1898,7 +1900,7 @@ verfolgt. Die Strafe ist Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
 einer Person vorgenommen werden, der bekannt ist oder den Umständen nach bekannt sein muss, dass sie damit die Verletzung eines Urheber- oder verwandten
 Schutzrechts veranlasst, ermöglicht, erleichtert oder verschleiert.
-Art. 7066
+Art. 7063
 
 Unerlaubte Geltendmachung von Rechten
 
@@ -1910,12 +1912,13 @@ Art. 71
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197467 anwendbar.
-Art. 7268
+die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197464
+anwendbar.
+Art. 7265
 
 Einziehung im Strafverfahren
 
-Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuches69 eingezogen werden.
+Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuches66 eingezogen werden.
 Art. 73
 
 Strafverfolgung
@@ -1923,21 +1926,21 @@ Strafverfolgung
 1 Die Strafverfolgung ist Sache der Kantone.
 2 Widerhandlungen nach Artikel 70 werden vom Institut für geistiges Eigentum nach
 
-dem Verwaltungsstrafrechtsgesetz vom 22. März 197470 verfolgt und beurteilt.
+dem Verwaltungsstrafrechtsgesetz vom 22. März 197467 verfolgt und beurteilt.
 
+63
+64
+65
 66
 67
-68
-69
-70
 
 28
 
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 SR 313.0
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 SR 311.0
 SR 313.0
 
@@ -1945,18 +1948,18 @@ SR 313.0
 
 Gesetz
 
-3. Kapitel:71 Beschwerde an das Bundesverwaltungsgericht
+3. Kapitel:68 Beschwerde an das Bundesverwaltungsgericht
 Art. 74
 1 Gegen Verfügungen der Aufsichtsbehörde und der Schiedskommission kann beim
 
 Bundesverwaltungsgericht Beschwerde geführt werden.
-2 Beschwerden gegen Verfügungen der Schiedskommission haben nur aufschieben-
+2 Beschwerden
 
-de Wirkung, wenn der Instruktionsrichter des Bundesverwaltungsgerichts dies von
-Amtes wegen oder auf Antrag einer Partei anordnet.
+gegen Verfügungen der Schiedskommission haben nur aufschiebende Wirkung, wenn der Instruktionsrichter des Bundesverwaltungsgerichts dies
+von Amtes wegen oder auf Antrag einer Partei anordnet.
 
 4. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 7572
+Art. 7569
 
 Anzeige verdächtiger Waren
 
@@ -1979,31 +1982,31 @@ eine zugelassene Verwertungsgesellschaft konkrete Anhaltspunkte dafür, dass die
 Ein-, Aus- oder Durchfuhr von Waren bevorsteht, deren Verbreitung gegen die in
 der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten
 Schutzrechte verstösst, so können sie bei der Zollverwaltung schriftlich beantragen,
-die Freigabe der Waren zu verweigern.73
+die Freigabe der Waren zu verweigern.70
 2 Die Antragsteller haben alle ihnen greifbaren zweckdienlichen Angaben zu ma-
 
 chen, welche die Zollverwaltung benötigt, um über den Antrag entscheiden zu können. Sie übergeben ihr namentlich eine genaue Beschreibung der Waren.
 3 Die Zollverwaltung entscheidet endgültig über den Antrag. Sie kann eine Gebühr
 
-zur Deckung der Verwaltungskosten erheben.74
+zur Deckung der Verwaltungskosten erheben.71
+68
+69
+70
 71
-72
-73
-74
 
 Fassung gemäss Anhang Ziff. 19 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 29
 
 231.1
-Art. 7775
+Art. 7772
 
 Urheberrecht
 
@@ -2023,7 +2026,7 @@ der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller oder die Antrag
 3 In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werk-
 
 tagen zurückbehalten.
-Art. 77a76
+Art. 77a73
 
 Proben oder Muster
 
@@ -2039,7 +2042,7 @@ stellerin entnommen und versandt.
 müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden.
 Verbleiben Proben oder Muster beim Antragsteller oder bei der Antragstellerin, so
 unterliegen sie den Bestimmungen der Zollgesetzgebung.
-Art. 77b77
+Art. 77b74
 
 Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
@@ -2060,24 +2063,24 @@ Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwesend zu sein.
 Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin die
 Übergabe von Proben oder Mustern verweigern.
 
-75
-76
-77
+72
+73
+74
 
 30
 
 Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 231.1
 
 Gesetz
 
-Art. 77c78
+Art. 77c75
 
 Antrag auf Vernichtung der Ware
 
@@ -2092,7 +2095,7 @@ mit.
 3 Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 77
 
 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
-Art. 77d79
+Art. 77d76
 
 Zustimmung
 
@@ -2103,13 +2106,13 @@ Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin erfor
 beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin die Vernichtung
 nicht innerhalb der Fristen nach Artikel 77 Absätze 2 und 3 ausdrücklich ablehnt.
 
-Art. 77e80
+Art. 77e77
 
 Beweismittel
 
 Vor der Vernichtung der Ware entnimmt die Zollverwaltung Proben oder Muster
 und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
-Art. 77f81
+Art. 77f78
 
 Schadenersatz
 
@@ -2122,19 +2125,19 @@ Besitzerin oder Eigentümerin der Vernichtung schriftlich zugestimmt, so entsteh
 gegenüber dem Antragsteller oder der Antragstellerin auch dann keine Ansprüche
 auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
+75
+76
+77
 78
-79
-80
-81
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 31
 
@@ -2142,7 +2145,7 @@ Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 
 
 Urheberrecht
 
-Art. 77g82
+Art. 77g79
 
 Kosten
 
@@ -2153,7 +2156,7 @@ stellerin.
 
 nach Artikel 77e entscheidet das Gericht im Zusammenhang mit der Beurteilung der
 Schadenersatzansprüche nach Artikel 77f Absatz 1.
-Art. 77h83
+Art. 77h80
 
 Haftungserklärung und Schadenersatz
 
@@ -2163,10 +2166,11 @@ Zollverwaltung das Zurückbehalten davon abhängig machen, dass der Antragstelle
 oder die Antragstellerin ihr eine Haftungserklärung abgibt. An deren Stelle kann die
 Zollverwaltung vom Antragsteller oder von der Antragstellerin in begründeten
 Fällen eine angemessene Sicherheitsleistung verlangen.
-2 Der Antragsteller oder die Antragstellerin muss den Schaden, der durch das Zu-
+2 Der
 
-rückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist,
-ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als
+Antragsteller oder die Antragstellerin muss den Schaden, der durch das
+Zurückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden
+ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als
 unbegründet erweisen.
 
 6. Titel: Schlussbestimmungen
@@ -2182,27 +2186,27 @@ Aufhebung von Bundesgesetzen
 
 Es werden aufgehoben:
 
+79
+80
+81
 82
-83
-84
-85
 
 32
 
 a.
 
-das Bundesgesetz vom 7. Dezember 192284 betreffend das Urheberrecht an
+das Bundesgesetz vom 7. Dezember 192281 betreffend das Urheberrecht an
 Werken der Literatur und Kunst;
 
 b.
 
-das Bundesgesetz vom 25. September 194085 betreffend die Verwertung von
+das Bundesgesetz vom 25. September 194082 betreffend die Verwertung von
 Urheberrechten.
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 255; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 255; BBl 2006 1).
 [BS 2 817; AS 1955 855]
 [BS 2 834]
 
@@ -2234,7 +2238,7 @@ nach dem bisherigen Recht wirksam.
 
 nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf
 Rechte, die erst durch dieses Gesetz geschaffen werden.
-Art. 81a86
+Art. 81a83
 
 Klagebefugnis von Lizenznehmern
 
@@ -2245,7 +2249,7 @@ Art. 82
 
 Bewilligungen für die Verwertung von Urheberrechten
 
-Die nach dem Bundesgesetz vom 25. September 194087 betreffend die Verwertung
+Die nach dem Bundesgesetz vom 25. September 194084 betreffend die Verwertung
 von Urheberrechten zugelassenen Verwertungsgesellschaften müssen innert sechs
 Monaten nach Inkrafttreten dieses Gesetzes um eine neue Bewilligung (Art. 41)
 nachsuchen.
@@ -2261,11 +2265,11 @@ altem Recht genehmigte Tarife der konzessionierten Verwertungsgesellschaften ble
 
 geschuldet; sie können ab Genehmigung des entsprechenden Tarifes geltend gemacht werden.
 
-86
-87
+83
+84
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 [BS 2 834]
 
 33
@@ -2277,13 +2281,13 @@ Art. 84
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:88 1. Juli 1993
+Datum des Inkrafttretens:85 1. Juli 1993
 Art. 74 Abs. 1: 1. Januar 1994.
 
-88
+85
 
 34
 
-BRB vom 26. April 1993 (AS 1993 1820).
+BRB vom 26. April 1993
 
 Urheberrecht
