@@ -1,1756 +1,1834 @@
 ---
 jurisdiction: "LU"
 number: "260"
-title: "Gesetz über die Gerichtsorganisation"
+title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/55630/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-260
-
-Titel
-
-Gesetz über die Gerichtsorganisation
-
-Abkürzung
-
-GOG
-
-Datum
-
-28. Januar 1913
-
-Inkrafttreten
-
-1. Juli 1913
-
-Fundstelle
-
-G IX 315
-
-Änderungen
-
-Tabelle (65KB)
-
-Rechtstext
-
-HTML
-
-PDF (203KB)
-
-Tabelle der Änderungen des Gesetzes über die Gerichtsorganisation und die Zivilprozessordnung
-vom 28. Januar 1913 (G IX 315), seit dem 27. Juni 1994 ohne ZPO (G 1994 229)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-1.
-
-G betreffend
-11. 5. 32
-K 1932 575
-G XI 383
-GO: §§ 5, 26, 38
-teilweise AbZPO: §§ 3, 5, 6, 7, 13,
-änderung des G
-244, 361
-über die Gerichtsorganisation und die Zivilprozessordnung vom 28. Januar 1913, sowie
-des G betreffend die Kosten bei Zivil- und Strafprozessen vom 17. Juli 1922
-G betreffend
-10. 11. 36
-K 1936 1528
-G XII 47
-GO: §§ 4, 7
-teilweise AbZPO: § 21
-änderung des G
-über die Gerichtsorganisation und die Zivilprozessordnung vom 28. Januar 1913
-(Reorganisation des Obergerichtes)
-G über das Straf- 9. 3. 38
-K 1938 299
-G XII 170
-ZPO: § 41
-verfahren in Ehr§§ 6, 117, 297
-und Kreditstreitsachen
-G betreffend
-11. 5. 38
-K 1938 541
-G XII 180
-ZPO: §§ 304, 306, 307,
-Abänderung des
-308, 309, 310
-G über die Gerichtsorganisation und die Zivilprozessordnung
-vom 28. Januar 1913, des G betreffend die
-Kosten bei Zivil- und Strafprozessen vom 17. Juli
-1922 und des Abänderungsgesetzes zum letztern
-G vom 11. Mai 1932
-G über die Ab12. 5. 48
-K 1948 412
-G XIV 37
-GO: §§ 1, 4, 5, 7–9, 12,
-änderung des G
-13, 20, 21, 23, 25, 26, 35
-über die GerichtsZPO: §§ 70, 75, 76, 143,
-organisation und
-339; Titel vor § 75
-die Zivilprozess§§ 2–7, 11–13, 16, 17, 19, 32, 34, 35, 39, 40, 42, 44–46, 51, 55,
-ordnung vom
-56, 61, 72, 78, 82–84, 92, 96, 102, 103, 114, 115, 117, 120, 126,
-28. Januar 1913
-127, 132, 139, 150, 153, 157, 159, 161–163, 165, 168, 169, 176,
-187, 191, 194, 196, 199, 201, 208, 216, 229–231, 234, 236, 237,
-244–246, 252, 255, 257–259, 263–267, 275, 282, 284, 285, 297,
-298, 302, 307, 309, 310, 321, 327, 331, 338, 342, 343, 345, 346;
-Titel vor § 348; §§ 348, 349, 358, 359, 361, 362; Titel vor § 363;
-§§ 363, 375, 377
-§§ 15bis, 81bis, 121bis, 355bis
-G über die
-13. 3. 57
-K 1957 271
-G XV 185
-GO: Titel vor § 36; § 36
-Arbeitsgerichte
-ZPO: § 61
-G über die Straf3. 6. 57
-K 1957 625
-G XV 224
-GO: §§ 5, 15
-prozessordnung
-§ 18bis
-G betreffend die
-13. 5. 58
-K 1958 496
-G XV 414
-GO: § 30
-Abänderung des
-ZPO: §§ 117, 169, 186,
-G über die Ge187, 191
-richtsorganisation
-§§ 185bis, 185ter
-und die Zivilprozessordnung
-vom 28. Januar
-1913/12. Mai 1948
-G über die Ab26. 1. 65
-K 1965 136
-G XVI 618
-GO: §§ 9, 15, 29
-änderung der Gerichtsorganisation und der Strafprozessordnung
-G über die
-11. 5. 65
-K 1965 552
-G XVI 640
-GO: Titel vor § 35; § 35
-Rechtspflege in
-Titel vor § 35bis; § 35bis
-der Sozialversicherung
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-7.
-8.
-
-9.
-
-10.
-
-11.
-
-G über die Abänderung des G
-über die Gerichtsorganisation und
-
-Datum
-
-15. 4. 69
-
-Kantonsblatt
-Jahrgang
-Seite
-
-K 1969 562
-
-Gesetzessammlung
-Band/Jahrgang
-Seite
-
-G XVII 502
-
-Geänderte Stellen
-
-GO: §§ 33, 35, 35bis, 38
-§ 33bis
-
-Art der
-Änderung
-
-geändert
-geändert
-
-geändert
-geändert
-
-aufgehoben
-geändert
-
-geändert
-
-geändert
-aufgehoben
-geändert
-
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-
-geändert
-
-geändert
-eingefügt
-
-geändert
-eingefügt
-
-12.
-
-13.
-
-14.
-
-15.
-16.
-
-17.
-18.
-
-19.
-
-20.
-21.
-
-22.
-23.
-
-24.
-
-25.
-26.
-27.
-28.
-29.
-30.
-31.
-32.
-33.
-
-die Zivilprozessordnung
-G über die Abänderung des G
-über die Gerichtsorganisation und
-die Zivilprozessordnung
-VRG
-
-26. 1. 70
-
-K 1970 210
-
-G XVII 571
-
-GO: §§ 5, 17, 26, 32, 37
-geändert
-ZPO: §§ 2, 3, 4, 5, 6, 7,
-geändert
-13, 22, 82, 89, 91, 93, 101,
-117, 118, 212, 244, 288,
-377
-
-3. 7. 72
-
-K 1972 1115
-
-G XVIII 193,
-Anhang
-
-GO: Titel vor § 35; § 35;
-Titel vor § 35bis; § 35bis
-ZPO: Titel vor § 378;
-§ 378
-
-aufgehoben
-aufgehoben
-
-14. 5. 74
-
-K 1974 623
-
-G XVIII 406
-
-GO: § 18bis
-§ 18ter
-
-geändert
-eingefügt
-
-8. 3. 77
-
-K 1977 288
-
-G 1977 45
-
-13. 9. 77
-
-K 1977 1034
-
-G 1977 129
-
-GO: Titel vor § 36; § 36
-ZPO: § 61
-ZPO: §§ 2, 4, 6, 43, 82,
-254; Titel vor § 342;
-§§ 346, 347
-
-geändert
-geändert
-geändert
-
-16. 3. 87
-
-K 1987 441
-
-G 1987 121
-
-Änderungen
-14. 9. 87
-betreffend Einführung des neuen
-Eherechts
-
-K 1987 1464
-
-G 1987 265
-
-aufgehoben
-eingefügt
-geändert
-
-Ruhetags- und
-Ladenschlussgesetz
-Änderung
-
-23. 11. 87
-
-K 1987 1863
-K 1987 2077
-
-G 1988 93
-
-§ 95
-§§ 94bis, 94ter
-§§ 4, 6, 42, 43, 93, 255;
-Titel vor § 342; §§ 343,
-345, 347, 362
-§§ 42bis, 254bis, 342bis,
-342ter, 342quater
-§ 78
-
-geändert
-
-22. 11. 93
-
-K 1993 2900
-
-G 1994 136
-
-§§ 17, 31
-
-geändert
-
-G 1994 229
-
-§§ 6–11, 18ter, 19,
-
-aufgehoben
-
-24–26, 28, Hauptteil
-«B. Zivilprozessordnung» (§§ 1–379), § 2
-des Schlusstitels
-§§ 17bis, 17ter, 17quater
-Titel vor § 35, §§ 35, 39
-Haupttitel, §§ 2, 4, 5,
-17, 18, 18bis, 27, 32, 38
-§§ 2, 13
-
-eingefügt
-
-G zur Änderung
-des G über die
-Strafprozessordnung
-G über das
-Arbeitsgericht
-Gesetzesänderungen zum Vollzug
-der Änderung des
-schweizerischen
-Zivilgesetzbuches
-über das Kindesverhältnis
-Änderung
-
-Gesetz über die
-Zivilprozessordnung (ZPO)
-
-27. 6. 94
-
-K 1994 2001
-
-eingefügt
-
-geändert
-
-Organisationsgesetz
-Änderung
-
-13. 3. 95
-
-K 1995 739
-
-G 1995 263
-
-geändert
-
-25. 6. 96
-
-K 1996 1780
-
-G 1996 173
-
-§§ 2, 13, 17
-§ 2bis, Titel nach
-§ 37, § 37bis
-
-geändert
-eingefügt
-
-EG zum BG über
-Schuldbetreibung
-und Konkurs
-Änderung
-Änderung
-Änderung
-EGZGB
-
-22. 10. 96
-
-K 1996 2897
-
-G 1997 12
-
-§ 33bis
-§§ 33, 34
-
-aufgehoben
-geändert
-
-11. 3. 97
-14. 6. 99
-12. 2. 01
-20. 11. 00
-
-K 1997 778
-K 1999 1540
-K 2001 351
-K 2000 2916
-
-G 1997 109
-G 1999 248
-G 2001 99
-G 2001 1
-
-§2
-§§ 17, 22
-§§ 1, 2, 3, 5
-§§ 32, 38
-
-geändert
-geändert
-geändert
-geändert
-
-Organisations26. 3. 01
-K 2001 817
-G 2001 125
-gesetz, Änderung
-Personalgesetz
-26. 6. 01
-K 2001 1707
-G 2002 305
-Anwaltsgesetz
-4. 3. 02
-K 2002 567
-G 2002 129
-Änderung
-20. 1. 03
-K 2003 175
-G 2003 35
-G über die Vereini- 16. 6. 03
-K 2003 1628
-G 2003 267
-gung der Einwohnergemeinden Beromünster und Schwarzenbach
-
-§§ 2bis, 37bis
-
-geändert
-
-§ 14
-§ 15
-§2
-§ 30
-
-geändert
-geändert
-geändert
-geändert
-
-34.
-35.
-36.
-37.
-38.
-39.
-40.
-41.
-42.
-
-43.
-44.
-45.
-46.
-47.
-
-G über die Vereini- 3. 5. 04
-K 2004 1197
-G 2004 341
-gung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
-G über die Vereini- 3. 5. 04
-K 2004 1201
-G 2004 345
-gung der Einwohnergemeinden Herlisberg und Römerswil
-Änderung
-14. 6. 04
-K 2004 1642
-G 2004 365
-Gemeindegesetz
-4. 5. 04
-K 2004 1205
-G 2004 381
-G über die Vereini- 24. 1. 05
-K 2005 200
-G 2005 81
-gung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
-G über die Vereini- 24. 1. 05
-K 2005 203
-G 2005 84
-gung der Einwohnergemeinden Langnau, Reiden und Richenthal
-G über die Vereini- 2. 5. 05
-K 2005 1096
-G 2005 197
-gung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon
-G über die Vereini- 2. 5. 05
-K 2005 1099
-G 2005 200
-gung der Einwohnergemeinden Ettiswil und Kottwil
-Änderung
-2. 5. 05
-K 2005 1104
-G 2005 205
-
-G über die Vereini- 15. 5. 06
-K 2006 1165
-G 2006 225
-gung der Einwohnergemeinden Hohenrain und Lieli
-Änderung
-10. 9. 07
-K 2007 2468
-G 2007 342
-G über die Vereini- 3. 12. 07
-K 2007 3408
-G 2008 101
-gung der Einwohnergemeinden Beromünster und Gunzwil
-Änderung
-3. 12. 07
-K 2007 3413
-G 2008 106
-Änderung
-28. 4. 08
-K 2008 1168
-G 2008 278
-
-§ 30
-
-geändert
-
-§ 30
-
-geändert
-
-§ 27
-§ 20
-§ 30
-
-aufgehoben
-geändert
-geändert
-
-§ 30
-
-geändert
-
-§ 30
-
-geändert
-
-§ 30
-
-geändert
-
-§§ 21, 23
-§§ 2, 13, 17, 18, 22;
-Titel vor § 37bis; § 37bis
-§§ 37ter–37sexies
-§ 30
-
-aufgehoben
-geändert
-eingefügt
-geändert
-
-§ 29
-§ 30
-
-aufgehoben
-geändert
-
-§ 40
-§§ 2, 13, 16, 17, 30, 33,
-34, 37
-
-eingefügt
-geändert
-
-SRL Nr. 260
+Nr. 260
 Gesetz
-über die Gerichtsorganisation
-vom 28. Januar 1913*
+über die Organisation der Gerichte und Behörden
+in Zivil- und Strafverfahren
+vom 10. Mai 2010 * (Stand 1. Januar 2011)
 
-Der Grosse Rat des Kantons Luzern,
-auf den Vorschlag des Regierungsrates1 und das Gutachten einer Kommission,
+Der Kantonsrat des Kantons Luzern,
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009 1,
 beschliesst:
 
-A. Gerichtsorganisation
-Erster Abschnitt: Obergericht
+I. Allgemeine Bestimmungen
+1. Gegenstand und Geltungsbereich
 §1
 
-A. Zuständigkeit im allgemeinen
+Gegenstand
 
 1
 
-Das Obergericht ist die oberste kantonale gerichtliche Behörde für bürgerliche Rechtsstreitigkeiten und für Strafsachen.
+Das Gesetz regelt die Organisation und die Zuständigkeit der Gerichte und Schlichtungsbehörden in Zivil- und Strafverfahren.
+
 2
-Es führt die Oberaufsicht über alle unteren Gerichtsbehörden und Gerichtsbeamten sowie über die Anwälte, die Notare und die Sachwalter.2
+
+Es bestimmt die Strafverfolgungsbehörden und regelt die Organisation der Staatsanwaltschaft.
+
 3
 
-Ihm steht die Aufsicht zu über das Betreibungs-, Konkurs-, Handänderungs-, Hypothekar- beziehungsweise Grundbuchwesen.
+Es enthält die Ausführungsbestimmungen zum Vollzug der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 2 (ZPO), der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 3 (StPO) und der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 4 (JStPO).
+4
+Besondere kantonale Erlasse, die dem Vollzug des Zivilrechts oder der Verfolgung von
+Straftaten dienen und das Verfahren regeln, bleiben vorbehalten.
 
-* G IX 315. Fassung des Titels gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in
-Kraft seit dem 1. Januar 1995 (G 1994 229); Abkürzung GOG.
+* K 2010 1415 und G 2010 129; Abkürzung OGB
 1
-GR 1911 142 und GR 1912 6
+KR 2010 534
 2
-Fassung gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
+SR 272 (BBl 2009 21). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3
+SR 312.0 (BBl 2007 6977). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4
+SR 312.1 (AS 2010 1573). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 2
 
-§ 23
+§2
 
 Nr. 260
-B. Zusammensetzung und Wahl
+Kantonales und kommunales Zivil- und Strafrecht
 
+Die Zivilprozessordnung, die Strafprozessordnung und die Jugendstrafprozessordnung
+sowie dieses Gesetz gelten auch für Verfahren in Anwendung kantonalen und kommunalen Zivil- und Strafrechts.
+
+2. Organisation und Aufgaben der Gerichte und Behörden
+§3
+
+Schlichtungsbehörden und Zivilgerichte
+Schlichtungsbehörden sind
+a. die Friedensrichterinnen und -richter,
+b. die Schlichtungsbehörde Miete und Pacht,
+c. die Schlichtungsbehörde Arbeit,
+d. die Schlichtungsbehörde Gleichstellung.
 1
-
-Der Kantonsrat4 bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des
-Obergerichts durch Kantonsratsbeschluss5.6
 
 2
 
-Der Kantonsrat wählt die Mitglieder und die Ersatzleute des Obergerichts auf eine
-Amtsdauer von vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung7). Aus den
-Mitgliedern wählt er einen Präsidenten und einen Vizepräsidenten auf eine Amtsdauer
-von zwei Jahren.8
-3
-Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates9 statt.
-Die neugewählten Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni
-nach der Wahl an.10
-4
+Die in Zivilverfahren zuständigen Gerichte sind
+a. das Obergericht,
+b. die Bezirksgerichte,
+c. das Arbeitsgericht.
 
-Das Obergericht kann sich vor der Wahl von Ersatzleuten zu seinen Bedürfnissen
-(fachspezifische Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Kantonsrat11 äussern.12
-5
+§4
 
-Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von maximal 20 Stellenprozenten bis höchstens zum Ende der laufenden Amtsperiode ändern. Die Summe der Stellenprozente der Mitglieder des Gerichts
-darf dadurch nicht erhöht werden.13
-
-§ 2bis14
-
-C. Unvereinbarkeit
+Strafbehörden
 
 1
 
-Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und
-weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
+Strafverfolgungsbehörden sind
+a. die Polizei nach dem Gesetz über die Luzerner Polizei vom 27. Januar 1988 5,
+b. die Staatsanwaltschaft.
+2
 
-3
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-4
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
-§§ 2, 2bis, 13, 17, 37, 37bis, 37quinquies und 39 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+Die in Strafverfahren zuständigen Gerichte sind
+a. das Obergericht,
+b. die Bezirksgerichte,
+c. das Kriminalgericht,
+d. das Jugendgericht,
+e. das Zwangsmassnahmengericht.
+
+§5
+
+Sitz der Gerichte und Schlichtungsbehörden
+
+Der Kantonsrat bestimmt durch Kantonsratsbeschluss den Sitz der Gerichte und der
+Schlichtungsbehörden, soweit sich dieser nicht aus dem Gesetz ergibt.
+
+§6
+1
+
+Aufgaben
+
+Die Gerichte und Behörden erfüllen alle Aufgaben, die ihnen nach der ZPO, der StPO
+und der JStPO sowie gemäss anderem Bundes- und kantonalem Recht zukommen.
 5
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
-§§ 2, 13 und 17 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-6
-Gemäss Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173), wurde Absatz
-1 neu gefasst und Absatz 4 eingefügt.
-7
-SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-8
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-9
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
-§§ 2, 2bis, 13, 17, 37, 37bis, 37quinquies und 39 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-10
-Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom
-13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde Absatz 3 eingefügt.
-11
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
-§§ 2, 2bis, 13, 17, 37, 37bis, 37quinquies und 39 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-12
-Gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99), wurde ein
-neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
-13
-Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-14
-Eingefügt durch Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173).
+
+SRL Nr. 350
 
 Nr. 260
 
 3
 
 2
-Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission15 des Kantonsrates durch Zustellung sämtlicher Entscheide.
+Sie beurteilen Verwaltungsstreitsachen, soweit die kantonale Rechtsordnung sie ihnen
+zuweist.
+
+II. Gerichte und Schlichtungsbehörden
+1. Richterinnen und Richter
+§7
+
+Wahl des Obergerichtes
+
+1
+
+Der Kantonsrat wählt die Richterinnen und Richter des Obergerichtes, einschliesslich
+der Ersatzrichterinnen und -richter, jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates. Der Amtsantritt ist am 1. Juni.
+2
+Er wählt aus den Richterinnen und Richtern einen Präsidenten oder eine Präsidentin
+und einen Vizepräsidenten oder eine Vizepräsidentin des Obergerichtes.
 3
-Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die
-Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
-4
 
-Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die
-Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom
-17. November 197016.
-5
-Das Obergericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer Nebenerwerbstätigkeit.
+Vor der Wahl der Ersatzrichterinnen und -richter kann das Obergericht dem Kantonsrat
+seine Bedürfnisse darlegen.
 
-§ 317
+§8
 
-D. Personal
-Das Obergericht wählt das Personal nach den kantonalen Bestimmungen über das Personalrecht.
+Wahl der erstinstanzlichen Gerichte
+Der Kantonsrat wählt die Richterinnen und Richter der erstinstanzlichen Gerichte. Er
+kann sie an eines oder mehrere erstinstanzliche Gerichte sowie als frei einsetzbare Richterinnen und Richter wählen.
 1
 
 2
+Die Neuwahl findet jeweils im dritten Jahr nach der Neuwahl des Kantonsrates mit
+Amtsantritt auf den 1. Januar statt, erstmals auf das Inkrafttreten dieses Gesetzes hin.
+3
 
-Gerichtsschreiber und Kanzleipersonal des Obergerichts können zur Ausgleichung der
-Geschäftslast dem Verwaltungsgericht zur Verfügung gestellt werden.
+Der Kantonsrat wählt aus den Richterinnen und Richtern der erstinstanzlichen Gerichte
+die Abteilungspräsidentinnen und -präsidenten.
+4
+Er wählt aus den Abteilungspräsidentinnen und -präsidenten des Bezirksgerichtes Luzern den Präsidenten oder die Präsidentin des Jugendgerichtes und aus den Abteilungspräsidentinnen und -präsidenten des Bezirksgerichtes Kriens den Präsidenten oder die
+Präsidentin des Zwangsmassnahmengerichtes.
 
-§ 418
+§9
 
-E. Richterliche Zuständigkeit
+Wählbarkeitsvoraussetzungen
 
-Das Obergericht spricht Recht, soweit es nach der Zivil- und der Strafprozessordnung
-und andern kantonalen Erlassen zuständig ist.
-
-§ 519
-
-F. Organisation
-
-1
-
-Das Obergericht bestellt aus seiner Mitte folgende Abteilungen:
-a. die erste Kammer mit fünf Richtern,
-b. die zweite Kammer mit fünf Richtern,
-c. die Justizkommission mit drei Richtern,
-d. die Schuldbetreibungs- und Konkurskommission mit drei Richtern,
-e. die Kriminal- und Anklagekommission mit drei Richtern.
-
-15
-
-Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002
-(G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
-16
-SRL Nr. 50
-17
-Fassung gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
-18
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-19
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
+Als Richter oder Richterin ist wählbar, wer über eine abgeschlossene juristische Ausbildung (Master oder Lizentiat) und das Anwaltspatent oder eine gleichwertige Ausbildung
+verfügt.
 
 4
 
 Nr. 260
 
+§ 10
+
+Unvereinbarkeiten
+
+Richterinnen und Richter dürfen weder dem Kantonsrat noch dem Regierungsrat angehören.
+
+§ 11
+
+Eid und Gelübde
+
+1
+
+Vor Amtsantritt legen den Eid oder das Gelübde ab:
+a. die Richterinnen und Richter des Obergerichtes vor dem Kantonsrat,
+b. die Abteilungspräsidentinnen und -präsidenten der erstinstanzlichen Gerichte, soweit
+sie nicht bereits als Richter oder Richterin vereidigt sind, vor dem Präsidenten oder
+der Präsidentin des Obergerichtes,
+c. die frei einsetzbaren Richterinnen und Richter vor dem Präsidenten oder der Präsidentin der Gruppe erstinstanzliche Gerichte (§ 26),
+d. die übrigen Richterinnen und Richter der erstinstanzlichen Gerichte vor dem jeweiligen Gerichtspräsidenten oder der jeweiligen Gerichtspräsidentin.
+
 2
-In der einen Kammer führt der Präsident des Obergerichts, in der andern der Vizepräsident des Obergerichts den Vorsitz.
-3
 
-Die Zuständigkeit, Besetzung und Konstituierung der Abteilungen und die übrige Organisation der dem Obergericht gesetzlich zugewiesenen Aufgaben werden durch die
-Geschäftsordnung geregelt.
-4
+Nach Wiederwahlen ist kein neuer Eid und kein neues Gelübde abzulegen.
 
-Die Geschäftsordnung kann für genau bezeichnete Streitsachen die Zuständigkeit des
-Einzelrichters vorsehen.20
-
-§§ 6–1121
-
-Zweiter Abschnitt: Kriminalgericht
 § 12
+
+Nebenbeschäftigungen
+
 1
 
-A. Zuständigkeit
-
-Das Kriminalgericht beurteilt erstinstanzlich die ihm zugewiesenen Straffälle.22
-
+Nebenbeschäftigungen von Richterinnen und Richtern sind nicht zulässig, wenn sie die
+uneingeschränkte Erfüllung der Amtspflicht beeinträchtigen oder mit der Unabhängigkeit und dem Ansehen des Gerichtes nicht vereinbar sein könnten.
 2
 
-Die Befugnisse des Kriminalgerichts sind durch die Strafgesetze, und die Art und Weise der Ausübung derselben ist durch die Geschäftsordnung näher bestimmt.
+Will ein Richter oder eine Richterin eine Nebenbeschäftigung ausüben, hat er oder sie
+eine Bewilligung des Obergerichtes einzuholen. Nicht bewilligungspflichtig sind Tätigkeiten in Vereinen, Stiftungen und anderen Organisationen ohne Erwerbszweck.
+3
+
+Die vollamtlichen und die hauptamtlichen Richterinnen und Richter des Obergerichtes
+dürfen keine anwaltlichen, notariellen, sachwalterischen oder treuhänderischen Tätigkeiten ausüben. Eine Anstellung bei der kantonalen Verwaltung ist ausgeschlossen.
+4
+
+Den Richterinnen und Richtern der erstinstanzlichen Gerichte sowie den frei einsetzbaren Richterinnen und Richtern ist die Ausübung des Anwaltsberufs im Zivil- und Strafrechtsbereich vor Gerichten, Schlichtungs- und Strafverfolgungsbehörden des Kantons
+Luzern untersagt.
+
+5
+
+Das Obergericht kann die Ausübung von Nebenbeschäftigungen in einer Verordnung
+näher regeln.
 
 § 13
 
-B. Zusammensetzung und Wahl23
-Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die
-Zahl der Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Kantonsratsbeschluss. Das Kriminalgericht legt den Beschäftigungsgrad der haupt- und der
-nebenamtlichen Mitglieder vor der erstmaligen Wahl fest.24
+Offenlegung von Interessenbindungen
+Beim Amtsantritt unterrichtet jeder Richter und jede Richterin das Obergericht unter
+Vorbehalt des Berufsgeheimnisses schriftlich über
+a. berufliche Haupt- und Nebenbeschäftigungen,
+b. die Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und
+Stiftungen des privaten und öffentlichen Rechts,
 1
-
-2
-
-Der Kantonsrat wählt die Mitglieder und die Ersatzleute des Kriminalgerichts auf eine
-Amtsdauer von vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung). Aus den
-Mitgliedern wählt er einen Präsidenten.25
-3
-
-Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates statt.
-Die neugewählten Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am
-1. Juni nach der Wahl an.26
-20
-
-Eingefügt durch Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
-Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-22
-Fassung gemäss G vom 12. Mai 1948, in Kraft seit dem 1. September 1948 (G XIV 37).
-23
-Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom
-13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurden die Marginalie sowie die Absätze 2
-und 3 neu gefasst und der bisherige Absatz 3 wird zu Absatz 4.
-24
-Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 1
-neu gefasst und Absatz 5 wurde eingefügt.
-25
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-21
 
 Nr. 260
-4
 
 5
 
-Den Mitgliedern ist die Ausübung des Anwaltsberufes vor diesem Gerichte untersagt.27
-
-5
-
-Das Kriminalgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum Ende der laufenden Amtsperiode ändern.28
-
-§ 1429
-
-C. Kanzlei
-
-Zur Besorgung der Kanzleigeschäfte wählt das Kriminalgericht die nötigen Gerichtsschreiber und das erforderliche Personal sowie einen Weibel.
-
-§ 1530
-
-D. Amtliche Verteidiger
-
-1
-
-Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz
-über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 200231
-zur Parteivertretung zugelassenen Anwälten mehrere amtliche Verteidiger.32
+c. dauernde Leitungs- und Beratungsfunktionen von Interessengruppen im In- und
+Ausland,
+d. die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons
+und der Gemeinden.
 2
 
-Die amtlichen Verteidiger besorgen die ihnen von der Strafprozessordnung übertragenen Aufgaben.
+Das Obergericht erstellt ein öffentliches Register mit den Angaben der Richterinnen
+und Richter. Es sorgt für die Einhaltung der Offenlegungspflichten.
+3
 
-Dritter Abschnitt: Amtsgerichte
-§ 16
+Änderungen sind dem Obergericht auf Beginn des Kalenderjahres zu melden.
 
-A. Gerichtsbezirke und Hauptorte
+2. Obergericht
+§ 14
+
+Stellung und Zusammensetzung
 
 1
 
-Der Kanton ist in sechs Gerichtsbezirke eingeteilt, als:
-1. Gerichtsbezirk Luzern-Stadt, bestehend aus der Stadtgemeinde Luzern.
-Hauptort Luzern.
-2. Gerichtsbezirk Luzern-Land, bestehend aus den übrigen Gemeinden des Amtes Luzern.
-Hauptort Kriens.
-3. Gerichtsbezirk Hochdorf, bestehend aus den Gemeinden des Amtes Hochdorf.
-Hauptort Hochdorf.
+Das Obergericht ist die oberste richterliche Behörde des Kantons in Zivil- und Strafsachen.
+2
+Der Kantonsrat bestimmt die Zahl und den Beschäftigungsgrad der Richterinnen und
+Richter sowie die Zahl der Ersatzrichterinnen und -richter durch Kantonsratsbeschluss.
+3
 
-26
+Das Obergericht konstituiert sich selbst.
 
-Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom
-13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurden die Marginalie sowie die Absätze 2
-und 3 neu gefasst und der bisherige Absatz 3 wird zu Absatz 4.
-27
-Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom
-13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurden die Marginalie sowie die Absätze 2
-und 3 neu gefasst und der bisherige Absatz 3 wird zu Absatz 4.
-28
-Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 1
-neu gefasst und Absatz 5 wurde eingefügt.
-29
-Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
-30
-Fassung gemäss G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom
-26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618).
-31
-SRL Nr. 280
-32
-Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+4
+
+Es kann den Beschäftigungsgrad der Richterinnen und Richter mit deren Zustimmung
+im Umfang von maximal 20 Stellenprozenten ändern. Die Änderung gilt bis zum Ende
+der Amtsdauer. Die Summe der Stellenprozente der Richterinnen und Richter des Gerichtes darf dadurch nicht erhöht werden.
+
+§ 15
+
+Zuständigkeit in Zivilsachen
+
+In Zivilsachen ist das Obergericht zuständig
+a. für Verfahren als einzige kantonale Instanz (Art. 5 und 8 ZPO),
+b. für Berufungen und Beschwerden,
+c. für Revisionen in Fällen, in denen es als letzte Instanz in der Sache entschieden hat,
+d. für Rechtshilfegesuche, soweit es aufgrund von Staatsverträgen zuständig ist,
+e. als oberes Gericht in Schiedsgerichtssachen (Art. 356 Abs. 1 ZPO).
+
+§ 16
+
+Zuständigkeit in Strafsachen
+
+In Strafsachen ist das Obergericht zuständig für Berufungen, Beschwerden und Revisionen.
+
+§ 17
+
+Zuständigkeit in Verwaltungssachen
+
+Das Obergericht ist zuständig für die Beurteilung von Verwaltungsgerichtsbeschwerden,
+die ihm das kantonale Recht zuweist.
 
 6
 
 Nr. 260
 
-4. Gerichtsbezirk Sursee, bestehend aus den Gemeinden des Amtes Sursee.
-Hauptort Sursee.
-5. Gerichtsbezirk Willisau, bestehend aus den Gemeinden des Amtes Willisau.
-Hauptort Willisau.
-6. Gerichtsbezirk Entlebuch, bestehend aus den Gemeinden des Amtes Entlebuch.
-Hauptort Entlebuch.
-2
-Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch
-Kantonsratsbeschluss, welchem Gerichtsbezirk diese Gemeinden zuzuteilen sind.33
+§ 18
 
-§ 1734
-
-B. Zusammensetzung
-I. Anzahl und Wahl der Richter
+Zuständigkeit der Abteilungen und des Einzelrichters oder der Einzelrichterin
 1
-In jedem Gerichtsbezirk besteht ein Amtsgericht mit
-a. fünf bis elf Mitgliedern,
-b. einem bis drei Amtsgerichtspräsidenten aus dem Kreis der Mitglieder,
-c. einem bis fünf Ersatzmitgliedern35.
+Entscheide werden von einer Abteilung oder von einem Einzelrichter oder einer Einzelrichterin gefällt. Die Zuständigkeiten der Abteilung und des Einzelrichters oder der
+Einzelrichterin sind genau zu bezeichnen. Das Gesamtgericht hat keine Rechtsprechungsfunktion.
 2
-Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder der Amtsgerichte auf eine Amtsdauer von vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung). Aus
-den Mitgliedern wählt er den oder die Präsidenten.36
+
+Die Abteilungen entscheiden in der Regel in Dreierbesetzung. In besonderen Fällen
+können sie in Fünferbesetzung entscheiden.
 3
 
-Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Kantonsrates statt.37
+Die Geschäftsordnung regelt das Nähere.
 
+§ 19
+
+Wahlen
+Das Obergericht nimmt Wahlen vor, soweit es nach diesem oder einem anderen Gesetz
+dazu befugt ist.
+
+§ 20
+
+Rechtsetzung
+
+1
+
+Das Obergericht gibt sich eine Geschäftsordnung. Darin regelt es insbesondere seine
+Organisation, die Führung, die Wahlkompetenzen, die Besetzung der Abteilungen sowie
+die Zuständigkeiten der Abteilungen und des Einzelrichters oder der Einzelrichterin.
+2
+
+Es regelt das Nähere zur Organisation der Gerichte und Schlichtungsbehörden in einer
+Verordnung.
+3
+
+Es erlässt die weiteren von der Rechtsordnung vorgesehenen Verordnungen.
+
+§ 21
+
+Aufsicht
+
+1
+
+Das Obergericht übt die Aufsicht über die erstinstanzlichen Gerichte und die Schlichtungsbehörden aus. Es ist zudem Aufsichtsbehörde im Grundbuchwesen und obere Aufsichtsbehörde im Schuldbetreibungs- und Konkurswesen.
+2
+
+Es prüft die Organisation und die Geschäftsführung dieser Gerichte und Behörden. Es
+kann aufsichtsrechtliche Weisungen erteilen und Untersuchungen anordnen.
+
+3
+
+Es kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Mitglieder der
+ihm unterstellten Gerichte und Behörden ernennen.
 4
 
-Der Kantonsrat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Amtsgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Kantonsratsbeschluss. Er legt auch den Beginn der ordentlichen Amtsdauer fest. Das Amtsgericht legt den Beschäftigungsgrad der haupt- und der
-nebenamtlichen Mitglieder vor der erstmaligen Wahl fest.38
-5
+Es genehmigt die Beschlüsse der ihm unterstellten Gerichte und Behörden, soweit die
+Rechtsordnung dies vorsieht.
 
-Das Amtsgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum Ende der laufenden Amtsperiode ändern.39
+§ 22
+1
+2
 
-33
+Verwaltung
 
-Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-35
-Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
-36
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde ein
-neuer Absatz 2 eingefügt und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. Der bisherige Absatz 4 wurde aufgehoben.
-37
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde ein
-neuer Absatz 2 eingefügt und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. Der bisherige Absatz 4 wurde aufgehoben.
-38
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde ein
-neuer Absatz 2 eingefügt und die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. Der bisherige Absatz 4 wurde aufgehoben.
-39
-Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 3
-neu gefasst und Absatz 5 wurde eingefügt.
-34
+Das Obergericht verwaltet sich selbst.
+
+Es leitet im Rahmen seiner Aufsicht die Gerichtsverwaltung sowie die Verwaltung der
+ihm unterstellten Behörden.
 
 Nr. 260
 
-§ 17bis40
-
 7
-II. Zuständigkeit
 
-1
+3
+Es vertritt die Gerichte und Behörden gegenüber dem Kantonsrat und dem Regierungsrat.
 
-Die Amtsgerichte und die Amtsgerichtspräsidenten als Einzelrichter sprechen Recht,
-soweit sie nach der Zivil- und der Strafprozessordnung und andern kantonalen Erlassen
-zuständig sind.
-2
+3. Erstinstanzliche Gerichte
+a. Organisation
 
-Die Amtsgerichtspräsidenten beaufsichtigen die Geschäftsführung der Friedensrichter
-und der Konkurs- und Betreibungsbeamten ihres Gerichtsbezirks.
+§ 23
 
-§ 17ter41
+Erstinstanzliche Gerichte
+Die erstinstanzlichen Gerichte sind
+a. die Bezirksgerichte,
+b. das Arbeitsgericht,
+c. das Kriminalgericht,
+d. das Jugendgericht,
+e. das Zwangsmassnahmengericht.
 
-III. Organisation
-a. Konstituierung
-1
-Ein Amtsgericht besteht aus mindestens zwei Abteilungen; diese entscheiden unter der
-Leitung eines Präsidenten in Dreierbesetzung. Als Instruktionsrichter amtet der Präsident oder ein von ihm bezeichnetes Mitglied der Abteilung. Jeder Präsident ist zudem
-Einzelrichter.
-2
+§ 24
 
-Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen Vizepräsidenten. Im übrigen nimmt es alle ihm nach Gesetz zustehenden
-Wahlen vor und erlässt die administrativen Verfügungen, die in seiner Kompetenz liegen.
-
-§ 17quater42b. Vertretung
-1
-Die Präsidenten eines Amtsgerichts vertreten sich gegenseitig. In Gerichtsbezirken mit
-nur einem Präsidenten wird dieser durch den Vizepräsidenten vertreten.
-2
-
-Ist eine Abteilung wegen Ausstands oder aus anderen Gründen nicht beschlussfähig,
-ergänzt der Vorsitzende die Abteilung im Einvernehmen mit dem geschäftsleitenden
-Präsidenten durch ein anderes Mitglied.
-
-§ 1843
-
-c. Interne Zuständigkeitsordnung
-Zu Beginn einer Amtsperiode regelt jedes Amtsgericht die Zuständigkeiten der einzelnen Abteilungen, des oder der Präsidenten und der übrigen Mitglieder. Diese Beschlüsse
-bedürfen der Genehmigung des Obergerichts und sind im Kantonsblatt zu veröffentlichen.
+Gerichtsbezirke
+Der Kanton besteht aus den vier Gerichtsbezirken Luzern, Kriens, Hochdorf und Willisau mit je einem Bezirksgericht.
 1
 
 2
 
-Die Abteilungspräsidenten führen ihre Abteilung in personeller und organisatorischer
-Hinsicht. Sie treffen Massnahmen zur effizienten Geschäftserledigung.44
-40
+Der Kantonsrat bestimmt durch Kantonsratsbeschluss die Zugehörigkeit der Gemeinden zu den Gerichtsbezirken.
 
-Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-41
-Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-42
-Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-43
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
+§ 25
+
+Angegliederte Gerichte
+
+1
+
+Das Jugendgericht ist dem Bezirksgericht Luzern angegliedert, dessen Richterinnen
+und Richter auch als Richterinnen und Richter des Jugendgerichtes gewählt sind.
+2
+
+Das Zwangsmassnahmengericht ist dem Bezirksgericht Kriens angegliedert. Ausser
+den direkt an das Zwangsmassnahmengericht gewählten Richterinnen und Richtern sind
+auch die Richterinnen und Richter des Bezirksgerichtes an das Zwangsmassnahmengericht gewählt.
+3
+Die jeweiligen Bezirksgerichte bestimmen die Richterinnen und Richter, die am Jugendgericht und am Zwangsmassnahmengericht tätig sind.
+
+§ 26
+1
+2
+
+Gruppe erstinstanzliche Gerichte
+Die erstinstanzlichen Gerichte bilden organisatorisch eine Gruppe.
+
+Das Obergericht regelt in einer Verordnung auf Antrag der Gruppe erstinstanzliche Gerichte die Organisation und die Aufgaben der Gruppe, soweit sie sich nicht aus dem Gesetz ergeben. Es wählt den Präsidenten oder die Präsidentin der Gruppe.
 
 8
 
 Nr. 260
 
 3
-Tritt während der Amtsperiode eine wesentliche Mehrbelastung einer Abteilung oder
-eines Präsidenten ein, kann der geschäftsleitende Präsident nach Rücksprache mit den
-anderen Präsidenten einzelne Geschäfte abweichend von der geltenden Zuständigkeitsordnung zuteilen.45
+Die Gruppe erstinstanzliche Gerichte verfügt über eine Anzahl frei einsetzbarer Richterinnen und Richter, die nicht oder nicht ausschliesslich an ein bestimmtes Gericht gewählt sind.
 
-§ 18bis46
+§ 27
 
-d. Jugendgericht
+Zusammensetzung der Gerichte
 
 1
 
-In jedem Gerichtsbezirk besteht ein Jugendgericht. Seine Mitglieder werden vom
-Amtsgericht gewählt.
+Das Obergericht bestimmt in einer Verordnung auf Antrag der Gruppe erstinstanzliche
+Gerichte
+a. für die einzelnen Gerichte die Zahl der Abteilungen,
+b. für jedes Gericht die Zahl der Abteilungspräsidentinnen und -präsidenten,
+c. die Summe der Stellenprozente der Abteilungspräsidentinnen und -präsidenten, der
+Richterinnen und Richter und der frei einsetzbaren Richterinnen und Richter,
+d. die Minimal- und die Maximalzahl der Richterinnen und Richter und der frei einsetzbaren Richterinnen und Richter.
 2
-Das Jugendgericht setzt sich aus drei Mitgliedern des Amtsgerichts und zwei Fachrichtern zusammen. Es entscheidet unter Mitwirkung eines Fachrichters in Dreierbesetzung.
 
-§§ 18ter und 1947
-§ 20
+Vor der Wahl durch den Kantonsrat bestimmt die Gruppe erstinstanzliche Gerichte die
+Zahl und die Beschäftigungsgrade der zu wählenden Richterinnen und Richter für die
+einzelnen Gerichte sowie der frei einsetzbaren Richterinnen und Richter. Das Obergericht genehmigt den Beschluss und übermittelt diesen dem Kantonsrat als Grundlage für
+die Wahl.
 
-IV. Unvereinbarkeit
+§ 28
+
+Einsatz der Richterinnen und Richter
 
 1
 
-Die Stelle eines Gerichtspräsidenten ist mit der Stelle eines Gemeinderatsmitgliedes
-und eines Gemeindeschreibers sowie mit der Ausübung des Berufs eines Sachwalters
-unvereinbar.48
+Die frei einsetzbaren Richterinnen und Richter werden von der Gruppe erstinstanzliche
+Gerichte nach Bedarf an allen Gerichten der Gruppe eingesetzt.
 2
-Die Mitglieder des Amtsgerichts und der Gerichtsschreiber dürfen im eigenen Kreise
-den Beruf eines Anwaltes nicht ausüben.
 
-§ 2149
-§ 22
+Die Gruppe kann die an ein Gericht gewählten Richterinnen und Richter ausnahmsweise für eine bestimmte Zeit auch an einem anderen Gericht einsetzen.
+3
 
-V. Gerichtsschreiber50
+Die Gerichte können Richterinnen und Richter vorübergehend in Abweichung vom
+Konstituierungsbeschluss gemäss § 30 einsetzen.
 
+§ 29
+
+Beschäftigungsgrad
+Der Beschäftigungsgrad der Richterinnen und Richter der erstinstanzlichen Gerichte
+und jener der frei einsetzbaren Richterinnen und Richter beträgt
+a. für Abteilungspräsidentinnen und -präsidenten mindestens 80 Stellenprozente,
+b. für Richterinnen und Richter mindestens 50, ausnahmsweise 40 Stellenprozente.
 1
 
-Für die Wählbarkeit der Gerichtsschreiber wird der Ausweis über die erforderlichen
-Kenntnisse und Fähigkeiten verlangt; dieser Ausweis wird vom Obergericht erteilt.
 2
-
-In der Regel haben die Bewerber um Gerichtsschreiberstellen sich einer Prüfung zu unterziehen; hierüber erlässt das Obergericht ein Reglement.
-
-44
-
-Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
-45
-Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
-46
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-47
-Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-48
-Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
-49
-Aufgehoben durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-50
-Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+Die einzelnen Gerichte können den Beschäftigungsgrad ihrer Richterinnen und Richter
+mit deren Zustimmung ändern. Die Gruppe erstinstanzliche Gerichte kann den Beschäftigungsgrad für die frei einsetzbaren Richterinnen und Richter ändern. Solche Änderungen gelten bis zum Ende der laufenden Amtsperiode.
 
 Nr. 260
 
-9
-
-3
-Das Obergericht wählt für die Amtsdauer von vier Jahren eine Prüfungskommission
-mit drei Mitgliedern, darunter ein Mitglied des Obergerichts, sowie zwei Ersatzmitgliedern.51
-
-§ 2352
-§§ 24–2653
-§ 2754
-§ 2855
-§ 2956
-
-Vierter Abschnitt: Friedensrichter
 § 30
+
+9
+Konstituierungsbeschluss und Geschäftsordnung
+
 1
 
-A. Friedensrichterkreise
+Jedes Gericht konstituiert sich selbst. Die Gerichte mit mehreren Abteilungen bezeichnen einen Abteilungspräsidenten oder eine Abteilungspräsidentin als Gerichtspräsidenten oder -präsidentin. Die Gerichte weisen die Richterinnen und Richter den Abteilungen zu.
+2
+Die Gerichte geben sich Geschäftsordnungen und bestimmen darin die Aufgaben der
+Abteilungen. Die Geschäftsordnungen sind vom Obergericht zu genehmigen.
 
-Der Kanton wird in folgende Friedensrichterkreise eingeteilt:
+b. Besondere Zuständigkeiten einzelner Gerichte
 
-I. Der Gerichtsbezirk Luzern-Stadt bildet einen eigenen Friedensrichterkreis.
-II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
-1. Adligenswil,
-2. Buchrain, bestehend aus den Gemeinden Buchrain und Dierikon,
-3. Ebikon,
-4. Meggen,
-5. Meierskappel,
-6. Root, bestehend aus den Gemeinden Root, Gisikon und Honau,
-7. Udligenswil,
-8. Greppen,
-9. Vitznau,
-10. Weggis,
-51
+§ 31
 
-Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
-Aufgehoben durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-53
-Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-54
-Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 365).
-55
-Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-56
-Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 342).
-52
+Bezirksgerichte
+
+Die Bezirksgerichte sind Vollstreckungsgericht in Zivilsachen und untere Aufsichtsbehörde im Schuldbetreibungs- und Konkurswesen.
+
+§ 32
+Arbeitsgericht
+Das Arbeitsgericht ist zuständig
+a. für Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis, insbesondere gemäss
+Artikel 319 ff. des Schweizerischen Obligationenrechts vom 30. März 1911 6 (OR),
+b. als einzige Instanz in Schiedsgerichtssachen (Art. 356 Abs. 2 ZPO).
+§ 33
+
+Kriminalgericht
+
+1
+
+Das Kriminalgericht ist zuständig für die Beurteilung von Verbrechen im Sinn der Artikel 10 und 11 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 7
+(StGB), soweit die folgenden Absätze nichts anderes vorsehen.
+
+2
+
+Es beurteilt folgende Straftaten:
+Tötung auf Verlangen (Art. 114 StGB), Abtreibung durch die Schwangere (Art. 118
+StGB), vorsätzliche Gefährdung durch Sprengstoffe oder giftige Gase ohne verbrecherische Absicht (Art. 225 Abs. 2 StGB), vorsätzliches Verbreiten von Tierseuchen (Art.
+232 Ziff. 1 Abs. 1 StGB), vorsätzliches Verbreiten von Schädlingen (Art. 233 Ziff. 1
+Abs. 1 StGB), Geldfälschung (Art. 240 Abs. 2 StGB), Geldverfälschung (Art. 241 Abs.
+2 StGB), in Umlaufsetzen falschen Geldes (Art. 242 Abs. 1 StGB), Grenzverrückung
+(Art. 256 StGB), Schreckung der Bevölkerung (Art. 258 StGB), öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit (Art. 259 Abs. 1 StGB), verbotene Handlungen für einen fremden Staat (Art. 271 Ziff. 1 StGB), politischer Nachrichtendienst
+(Art. 272 Ziff. 1 StGB), wirtschaftlicher Nachrichtendienst (Art. 273 StGB), Gewalt und
+Drohung gegen Behörden und Beamte (Art. 285 Ziff. 2 Abs. 2 StGB), falsche Beweis-
+
+6
+7
+
+SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 10
 
 Nr. 260
 
-11. Horw,
-12. Kriens,
-13. Littau,57
-14. Malters,
-15. Schwarzenberg.
-III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
-1. Ballwil,
-2. Hochdorf,
-3. Hohenrain,
-4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil,58,59
-5. Aesch, bestehend aus den Gemeinden Aesch und Mosen,60
-6. Ermensee,61
-7. Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz,62,63
-8. Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen,64
-9. Hitzkirch, bestehend aus den Gemeinden Hitzkirch und Altwis,65
-10. ...66
-11. Schongau,
-12. Emmen,
-13. Eschenbach,
-14. Inwil,
-15. Rain,
-16. Rothenburg.
-IV. Der Gerichtsbezirk Sursee umfasst folgende Friedensrichterkreise:
-1. Geuensee,
-2. Knutwil,
-3. Mauensee,
-4. Oberkirch,
-5. Schenkon,
-6. Sursee,
-57
+aussage der Partei (Art. 306 StGB), falsches Zeugnis, falsches Gutachten, falsche Übersetzung (Art. 307 Abs. 3 StGB), Befreiung von Gefangenen (Art. 310 Ziff. 2 Abs. 2
+StGB), Entweichenlassen von Gefangenen (Art. 319 StGB).
+3
+Wenn ein Schaden von mindestens 30000 Franken entstanden ist oder der Täter oder
+die Täterin einen solchen zufügen wollte, beurteilt es folgende Straftaten:
+Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entziehung
+von Energie (Art. 142 Abs. 2 StGB), unbefugte Datenbeschaffung (Art. 143 StGB),
+Sachbeschädigung (Art. 144 Abs. 3 StGB), Datenbeschädigung (Art. 144bis Ziff. 1 Abs.
+2 und Ziff. 2 Abs. 2 StGB), Betrug (Art. 146 StGB), betrügerischer Missbrauch einer
+Datenverarbeitungsanlage (Art. 147 StGB), Check- und Kreditkartenmissbrauch (Art.
+148 StGB), Wucher (Art. 157 StGB), ungetreue Geschäftsbesorgung (Art. 158 Ziff. 1
+Abs. 3 und Ziff. 2 StGB), Hehlerei (Art. 160 StGB), betrügerischer Konkurs und Pfändungsbetrug (Art. 163 Ziff. 1 StGB), Gläubigerschädigung durch Vermögensminderung
+(Art. 164 Ziff. 1 StGB), Misswirtschaft (Art. 165 Ziff. 1 StGB).
+4
 
-Gehört seit 1. Januar 2010 zum Friedensrichterkreis Luzern-Stadt (G 2009 460).
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom
-3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10
-aufgehoben.
-59
-Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Römerswil (G 2008 121 und 302).
-60
-Besteht seit 1. Juli 2008 ausschliesslich aus der Gemeinde Aesch (G 2008 121 und 302).
-61
-Gehört seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121).
-62
-Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom
-15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
-63
-Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
-64
-Gehören seit 1. Juli 2008 zum Friedensrichterkreis Hitzkirch (G 2008 121 und 302).
-65
-Umfasst seit 1. Juli 2008 die Gemeinden bzw. Ortsteile Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz (G 2008 121 und 302).
-66
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom
-3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10
-aufgehoben.
-58
+Es kann erstinstanzlich alle Verbrechen und Vergehen beurteilen, wenn sie in engem
+Zusammenhang mit Verbrechen oder Vergehen einer anderen Person stehen, die nach
+den Absätzen 1–3 zu beurteilen sind.
+
+c. Zuständigkeiten der Abteilungen und der Einzelrichterinnen
+und -richter
+
+§ 34
+1
+
+Abteilungen der Gerichte
+
+Die Abteilung entscheidet in Dreierbesetzung.
+
+2
+
+Sofern nicht der Einzelrichter oder die Einzelrichterin zuständig ist, ist die Abteilung in
+Zivilverfahren zuständig für
+a. ordentliche Verfahren,
+b. vereinfachte Verfahren nach Artikel 243 Absatz 2a, c, e und f ZPO bei vermögensrechtlichen Streitigkeiten über 30 000 Franken und bei Streitigkeiten, deren Streitwert nach der Natur der Sache nicht geschätzt werden kann,
+c. streitige ehe- und partnerschaftsrechtliche Verfahren.
+3
+In Strafverfahren ist die Abteilung zuständig, sofern das Gesetz nicht den Einzelrichter
+oder die Einzelrichterin vorsieht.
 
 Nr. 260
 
+§ 35
+
 11
+Einzelrichter und -richterin
 
-7. Büron,
-8. ...67
-9. Schlierbach,
-10. Triengen,68,69
-11. Winikon,70
-12. ...71
-13. Beromünster,
-14. Neudorf,
-15. Pfeffikon,
-16. Rickenbach,
-17. ...72
-18. Eich,
-19. Hildisrieden,
-20. Neuenkirch,
-21. Nottwil,
-22. Sempach,
-23. Buttisholz,
-24. Grosswangen,
-25. Ruswil,
-26. Wolhusen.
-V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
-1. Ettiswil,73
-2. Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal,
-3. Hergiswil,
-4. Menznau,
-5. Willisau,74
-6. ...75
+1
 
-67
+Der Einzelrichter oder die Einzelrichterin ist in Zivilverfahren und in Verfahren nach
+dem Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 1889 8 (SchKG)
+zuständig
+a. für ordentliche Verfahren: Abschreibungsentscheide (Art. 241 f. ZPO), Nichteintreten (Art. 59 Abs. 2f ZPO) und bei fehlender Klagebewilligung (Art. 209 Abs. 3
+ZPO),
+b. für vereinfachte Verfahren, sofern nicht die Abteilung zuständig ist,
+c. für summarische Verfahren,
+d. für nichtstreitige ehe- und partnerschaftsrechtliche Verfahren,
+e. für die Genehmigung von Vereinbarungen im Vermittlungs- und Mediationsverfahren,
+f. für die vorsorgliche Beweisabnahme vor Rechtshängigkeit des Hauptverfahrens,
+g. für die Rechtshilfe,
+h. für fürsorgerische Freiheitsentziehungen,
+i. als untere Aufsichtsbehörde nach SchKG,
+j. als einzige Instanz in Schiedsgerichtssachen,
+k. für die Vermittlung in familienrechtlichen Streitigkeiten bei Kinderbelangen und arbeitsrechtlichen Streitigkeiten,
+l. für die Vermittlung, sofern mit dem Begehren um Vermittlung ein Begehren um unentgeltliche Rechtspflege gestellt wird,
+m. für alle übrigen Verfahren, sofern nicht die Abteilung zuständig ist.
+2
 
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
-vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer
-10 neu gefasst.
-68
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
-vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer
-10 neu gefasst.
-69
-Umfasst seit 1. Januar 2009 auch das Gebiet der ehemaligen Gemeinde Winikon (G 2008 303).
-70
-Gehört seit 1. Januar 2009 zum Friedensrichterkreis Triengen (G 2008 303).
-71
-Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Gunzwil
-vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101).
-72
-Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
-73
-Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom
-2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
-74
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
-vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und
-Ziffer 6 aufgehoben.
+Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene zuständig
+a. für das Gerichtsverfahren bei Übertretungen (Art. 19 Abs. 2a StPO),
+b. für das an ein Strafbefehlsverfahren anschliessende Gerichtsverfahren, soweit die
+Kosten und Entschädigungen oder weitere Nebenfolgen strittig sind (Art. 356 Abs. 6
+StPO),
+c. für das Gerichtsverfahren bei den abgekürzten Verfahren (Art. 358 ff. StPO), soweit
+Artikel 19 Absatz 2b StPO dies zulässt,
+d. für die selbständigen nachträglichen Entscheide (Art. 363 ff. StPO), ausser bei der
+Verwahrung und der stationären Behandlung,
+e. in den selbständigen Einziehungsverfahren (Art. 377 Abs. 4 und 378 StPO),
+f. in den vom Gesetz erwähnten Fällen.
+3
+
+Der Präsident oder die Präsidentin des Jugendgerichtes beurteilt in Strafverfahren gegen Jugendliche als Einzelrichter oder Einzelrichterin Einsprachen gegen Strafbefehle,
+die Übertretungen betreffen (Art. 34 Abs. 3 JStPO).
+4
+
+Der Einzelrichter oder die Einzelrichterin entscheidet im gesamten Zuständigkeitsbereich des Zwangsmassnahmengerichtes.
+
+8
+
+SR 281.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 12
 
-Nr. 260
+§ 36
 
-7. Altishofen,
-8. Dagmersellen,
-9. Ebersecken,
-10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil,
-11. Nebikon,
-12. Schötz,
-13. ...76
-14. ...77
-15. Pfaffnau,
-16. Reiden,
-17. ...78
-18. Roggliswil,
-19. Wikon,
-20. Altbüron,
-21. Fischbach,
-22. Grossdietwil,
-23. Luthern,
-24. Ufhusen,
-25. Zell.79
-VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
-1. Doppleschwand,
-2. Entlebuch,
-3. Hasle,
-4. Romoos,
-5. Werthenstein,
-6. Flühli,
-7. Schüpfheim,
-8. Escholzmatt,
-9. Marbach.
+Nr. 260
+Abteilungspräsident und -präsidentin
+
+1
+
+Der Abteilungspräsident oder die Abteilungspräsidentin hat den Vorsitz in der Abteilung und die Verfahrensleitung inne. Er oder sie ist zuständig für die Erläuterung oder
+die Berichtigung eines Entscheids der Abteilung.
 2
 
-Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise
+Die Verfahrensleitung ist insbesondere zuständig für
+a. Interventionen (Art. 73 ff. ZPO),
+b. Streitverkündigungsklagen (Art. 82 ZPO),
+c. Sicherheitsleistungen (Art. 99 ZPO),
+d. die unentgeltliche Rechtspflege (Art. 117 ff. ZPO),
+e. die Wiederherstellung der Fristen (Art. 148 f. ZPO),
+f. die Kostenbefreiung bei Mediationen in kindesrechtlichen Angelegenheiten (Art.
+218 Abs. 2 ZPO),
+g. Protokollberichtigungen (Art. 235 Abs. 3 ZPO).
+3
 
-75
+Die Abteilungspräsidentinnen und -präsidenten können ihre Aufgaben im Einzelfall an
+einen Richter oder eine Richterin als präsidierendes Mitglied übertragen.
 
-Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
-vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und
-Ziffer 6 aufgehoben.
-76
-Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen
-und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197).
-77
-Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und
-Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
-78
-Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und
-Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
-79
-Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem
-1. Juli 1958 (G XV 414).
+§ 37
+
+Instruktionsrichter und -richterin
+
+Der Abteilungspräsident oder die Abteilungspräsidentin oder das präsidierende Mitglied
+kann die Verfahrensleitung oder die Beweisabnahme ganz oder teilweise einem Instruktionsrichter oder einer Instruktionsrichterin übertragen.
+
+4. Schlichtungsbehörden
+a. Allgemeine Bestimmungen
+
+§ 38
+
+Wahl
+
+1
+
+Der Kantonsrat wählt auf eine Amtsdauer von vier Jahren die Friedensrichterinnen und
+Friedensrichter sowie ihre Stellvertretungen, die Präsidentinnen und Präsidenten und die
+übrigen Mitglieder der paritätischen Schlichtungsbehörden.
+2
+
+Die paritätischen Vertreterinnen und Vertreter werden auf Vorschlag von Verbänden
+und anderen Organisationen, die hauptsächlich die Interessen Betroffener wahrnehmen,
+gewählt.
+
+§ 39
+
+Wählbarkeitsvoraussetzungen
+Als Mitglied einer Schlichtungsbehörde ist wählbar, wer das Schweizer Bürgerrecht
+hat.
+1
 
 Nr. 260
 
 13
 
-aufteilen und mehrere Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen.80
+2
+Für den Präsidenten und die Präsidentin sowie die übrigen Mitglieder der paritätischen
+Schlichtungsbehörden mit Ausnahme der paritätischen Vertreterinnen und Vertreter gelten die fachlichen Wählbarkeitsvoraussetzungen für Richterinnen und Richter gemäss
+§ 9.
+
+§ 40
+
+Unvereinbarkeiten
+
+Die Mitglieder der Schlichtungsbehörden dürfen weder dem Regierungsrat noch einem
+Gericht und, mit Ausnahme der paritätischen Vertreterinnen und Vertreter, auch nicht
+dem Kantonsrat angehören. Vorbehalten bleiben die §§ 48 Absatz 2 und 50 Absatz 2.
+
+§ 41
+
+Nebenbeschäftigungen
+
+1
+
+Nebenbeschäftigungen von Mitgliedern der Schlichtungsbehörden sind nicht zulässig,
+wenn sie die uneingeschränkte Erfüllung der Amtspflicht beeinträchtigen oder mit der
+Unabhängigkeit und dem Ansehen der Schlichtungsbehörde nicht vereinbar sein könnten.
+2
+
+Will ein Mitglied einer Schlichtungsbehörde mit Ausnahme der paritätischen Vertreterinnen und Vertreter eine Nebenbeschäftigung ausüben, hat es eine Bewilligung des
+Obergerichtes einzuholen. Nicht bewilligungspflichtig sind Tätigkeiten in Vereinen,
+Stiftungen und anderen Organisationen ohne Erwerbszweck.
 3
 
-Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind.81
+Den Friedensrichterinnen und -richtern ist die Ausübung des Anwaltsberufs im Zivilund Strafrechtsbereich vor den Gerichten und Schlichtungsbehörden des Kantons Luzern untersagt. Den Mitgliedern der paritätischen Schlichtungsbehörden ist die Ausübung des Anwaltsberufs vor der eigenen Schlichtungsbehörde untersagt.
+4
+Das Obergericht kann die Ausübung von Nebenbeschäftigungen in einer Verordnung
+näher regeln.
 
-§ 31
-1
+§ 42
 
-B. Wahl
-
-Jeder Friedensrichterkreis wählt einen Friedensrichter.
-
-2
-
-Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der
-Amtsgerichte statt.82
-
-§ 3283
-
-C. Zuständigkeit
+Zusammensetzung der Schlichtungsbehörden
+Das Obergericht bestimmt in einer Verordnung
+a. die Zahl und die Stellenprozente der Friedensrichterinnen und -richter,
+b. für die paritätischen Schlichtungsbehörden auf deren Antrag die Zahl der Abteilungen, die Zahl der Mitglieder und, soweit nötig, die Stellenprozente.
 
 1
 
-Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die Zivil- und die Strafprozessordnung als zuständig erklären.
 2
 
-...84
-
-Fünfter Abschnitt: Konkursämter
-§ 3385
-1
-
-Konkursämter
-
-Jeder Amtsgerichtskreis bildet einen Konkurskreis.
-
-2
-
-Der Konkursbeamte wird vom Obergericht auf die Dauer von vier Jahren gewählt. Der
-gleiche Konkursbeamte kann für mehrere Kreise gewählt werden.86
-3
-
-Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch
-Kantonsratsbeschluss, welchem Konkurskreis die Gemeinden zuzuteilen sind.87
-
-80
-
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz
-2 neu gefasst und Absatz 3 eingefügt.
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz
-2 neu gefasst und Absatz 3 eingefügt.
-82
-Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
-83
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-84
-Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000,
-in Kraft seit dem 1. Januar 2002 (G 2001 1).
-85
-Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
-86
-Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
-22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
-87
-Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-81
+Vor der Wahl durch den Kantonsrat übermittelt das Obergericht die Beschlüsse über
+die Zahl und die Beschäftigungsgrade der zu wählenden Friedensrichterinnen und
+-richter und die notwendigen Angaben zu den Mitgliedern der anderen Schlichtungsbehörden dem Kantonsrat als Grundlage für die Wahl.
 
 14
 
+§ 43
+
 Nr. 260
-
-§ 33bis88
-
-Sechster Abschnitt: Betreibungsämter
-§ 34
-
-Betreibungsämter
+Besetzung und Vorsitz paritätische Schlichtungsbehörden
 
 1
 
-Jede Einwohnergemeinde bildet einen Betreibungskreis mit einem Betreibungsbeamten
-und einem Stellvertreter.89
+Die Schlichtungsbehörde Miete und Pacht, die Schlichtungsbehörde Arbeit und die
+Schlichtungsbehörde Gleichstellung sind paritätisch zusammengesetzt. Sie führen die
+Verfahren in Dreierbesetzung.
 2
 
-Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem Betreibungskreis vereinigen.90
+Der Präsident oder die Präsidentin führt den Vorsitz und ist zuständig für Nichteintretensentscheide in klaren Fällen und für Abschreibungsentscheide.
 3
-Der Regierungsrat kann bei Vereinigungen oder Aufteilungen von Gemeinden eine
-abweichende Regelung bewilligen.91
-4
 
-…92
+Der Präsident oder die Präsidentin kann diese Aufgaben im Einzelfall an ein präsidierendes Mitglied übertragen.
 
-5
+§ 44
 
-…93
+Geschäftsordnung
 
-88
+1
 
-Aufgehoben durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
-22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
-Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
-1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
-Absätze 3–5 aufgehoben.
-90
-Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
-1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
-Absätze 3–5 aufgehoben.
-91
-Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-92
-Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
-1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
-Absätze 3–5 aufgehoben.
-93
-Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober
-1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die
-Absätze 3–5 aufgehoben.
-89
+Die paritätischen Schlichtungsbehörden geben sich eine Geschäftsordnung.
+
+2
+
+Die Geschäftsordnungen sind vom Obergericht zu genehmigen.
+
+b. Friedensrichterinnen und -richter
+
+§ 45
+
+Friedensrichterkreise
+
+Die Friedensrichterkreise entsprechen den Gerichtsbezirken.
+
+§ 46
+
+Abweichende Zuständigkeit
+Anstelle des Friedensrichters oder der Friedensrichterin sind zuständig
+a. die Bezirksgerichte in familienrechtlichen Streitigkeiten bei Kinderbelangen,
+b. die Schlichtungsbehörde Arbeit in Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis,
+c. die Bezirksgerichte in Vermittlungsverfahren, in denen mit dem Begehren um Vermittlung ein Begehren um unentgeltliche Rechtspflege gestellt wird,
+d. das Obergericht in Vermittlungsverfahren nach Unterabsatz c, sofern es als einzige
+kantonale Instanz zuständig ist (Art. 5 ZPO).
+
+c. Schlichtungsbehörde Miete und Pacht
+
+§ 47
+
+Besondere Zuständigkeiten
+
+Die Schlichtungsbehörde Miete und Pacht ist Hinterlegungsstelle gemäss Artikel 259g
+Absatz 1 OR und genehmigt die Formulare zur Mitteilung von Kündigungen und Mietzinserhöhungen (Art. 266l Abs. 2 und 269d Abs. 1 OR).
 
 Nr. 260
 
 15
 
-Siebenter Abschnitt: Schlichtungsbehörde für Miete
-und Pacht94
-§ 3595
+d. Schlichtungsbehörde Arbeit
+
+§ 48
 1
 
-Vor der Schlichtungsbehörde für Miete und Pacht sind Streitigkeiten aus Miete und
-nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen anhängig zu machen.
+Zuordnung
+
+Die Schlichtungsbehörde Arbeit ist administrativ dem Arbeitsgericht zugeordnet.
+
 2
 
-Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht96.
+Der Präsident oder die Präsidentin und die Mitglieder des Arbeitsgerichtes gehören der
+Schlichtungsbehörde von Amtes wegen an.
 
-...97
-§ 35bis98
+§ 49
 
-Achter Abschnitt: Arbeitsgericht99
-§ 36100
-
-Arbeitsgericht
-
-1
-
-Für die Beurteilung von Streitigkeiten aus dem Arbeitsverhältnis gemäss Artikel 319
-ff. des Obligationenrechts besteht ein Arbeitsgericht.
-2
-
-Wahlart, Organisation, Kompetenzen und Verfahren des Arbeitsgerichts regelt das Gesetz.
-
-94
-
-Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973
-(SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom
-27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
-95
-Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973
-(SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom
-27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
-96
-SRL Nr. 263
-97
-Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-98
-Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-99
-Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977
-(SRL Nr. 275).
-100
-Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977
-(SRL Nr. 275).
-
-16
-
-Nr. 260
-
-Neunter Abschnitt: Beeidigung
-§ 37
-
-Beeidigung
+Besetzung und Zuständigkeit
 
 1
 
-Die Gerichtsbehörden werden beeidigt:
-a. der Obergerichtspräsident vom Kantonsrate;
-b. die Präsidenten der untern Gerichte und die amtlichen Verteidiger vom Obergerichte;101
-c. die Mitglieder, Ersatzmänner, ausserordentlichen Stellvertreter und Gerichtsbeamten
-vom Präsidenten des betreffenden Gerichtes;102
-d. die Friedensrichter, Betreibungsbeamten und Konkursbeamten vom Gerichtspräsidenten ihres Kreises.
+Die Schlichtungsbehörde Arbeit besteht aus einem oder einer Vorsitzenden und einer
+paritätischen Vertretung der Arbeitgeber- und der Arbeitnehmerseite.
 2
 
-Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt.103
+Sie ist zuständig für die Schlichtungsverfahren bei allen Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis.
 
-Zehnter Abschnitt: Führung104
-§ 37bis105
+e. Schlichtungsbehörde Gleichstellung
+
+§ 50
+1
+
+Die Schlichtungsbehörde Gleichstellung ist administrativ dem Arbeitsgericht zugeordnet.
+
+2
+
+Der Präsident oder die Präsidentin und die Mitglieder des Arbeitsgerichtes gehören der
+Schlichtungsbehörde von Amtes wegen an.
+
+5. Steuerung 9
+§ 51
 
 Leistungsauftrag
 
 1
 
-Das Obergericht und die ihm unterstellten Gerichte und Dienststellen, mit Ausnahme
-der Friedensrichter und der Betreibungsämter, geben sich jährlich je einen Leistungsauftrag. Die Leistungsaufträge der unterstellten Gerichte und Dienststellen sind vom Obergericht zu genehmigen.
-2
+Das Obergericht gibt sich jährlich einen Leistungsauftrag. Dieser beruht auf der mehrjährigen Leistungsplanung gemäss § 19 Absatz 1 des Gesetzes über die Steuerung der
+Finanzen und Leistungen vom 13. September 2010 10. 11
 
-Gerichte und Dienststellen können sich gemeinsame Leistungsaufträge geben.
+2
+Einen jährlichen, vom Obergericht zu genehmigenden Leistungsauftrag geben sich:
+a. die Gruppe erstinstanzliche Gerichte in ihrer Gesamtheit,
+b. die weiteren dem Obergericht unterstellten Dienststellen.
+
+9
+Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 252).
+10
+SRL Nr. 600 (G 2010 252)
+11
+Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 252).
+
+16
+
+Nr. 260
 
 3
-
 Die Leistungsaufträge umfassen insbesondere
-a. die zu erbringenden Leistungen;
-b. die bei jeder Leistung zu erreichenden Ziele und Leistungszahlen;
-c. das zur Verfügung stehende Globalbudget;
+a. die zu erbringenden Leistungen,
+b. die zu erreichenden Ziele und Leistungszahlen,
+c. das zur Verfügung stehende Globalbudget,
 d. die allgemeinen Rahmenbedingungen.
 4
-Die Leistungsaufträge haben gegenüber dem Kantonsrat informativen Charakter, ausgenommen die Globalbudgets, die der Kantonsrat beschliesst.
 
-§ 37ter106
+Die Leistungsaufträge dienen gegenüber dem Kantonsrat der Information, ausgenommen die Globalbudgets, die der Kantonsrat beschliesst.
 
-Leistungsgruppen
+§ 52 12
 
-Das Obergericht bestimmt die Zahl und die Zusammensetzung der Leistungsgruppen im
-Gerichtswesen mit Ausnahme der Verwaltungsgerichtsbarkeit.
-101
+Globalbudget
 
-Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
-Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
-Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
-104
-Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-105
-Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-106
-Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-102
-103
+Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden
+des Kantonsrates ein oder mehrere Globalbudgets für sich und für die Gruppe erstinstanzliche Gerichte sowie die ihm unterstellten Dienststellen. Der Regierungsrat übernimmt die Globalbudgets in den Entwurf des Voranschlags des Kantons.
+
+§ 53
+
+Aufteilung des Globalbudgets der Gruppe erstinstanzliche Gerichte
+Die Gruppe erstinstanzliche Gerichte verteilt die Aufträge des Leistungsauftrags auf
+die einzelnen Gerichte.
+1
+
+2
+Sie weist den Gerichten die finanziellen und personellen Mittel aus dem Globalbudget
+zu.
+
+§ 54 13
+
+Berichterstattung
+Das Obergericht erstattet dem Kantonsrat im Rahmen des Jahresberichtes des Regierungsrates Bericht über die Erfüllung der Leistungsaufträge und die Verwendung des
+oder der Globalbudgets.
+
+§ 55
+
+Controlling
+Das Obergericht, die Gruppe erstinstanzliche Gerichte und die dem Obergericht unterstellten Dienststellen nehmen das Controlling je eigenständig wahr.
+
+§ 56
+1
+
+Weitere Gruppen
+
+Das Obergericht kann aus Dienststellen organisatorisch weitere Gruppen bilden.
+
+2
+
+Es regelt deren Organisation und Aufgaben, soweit sie sich nicht aus dem Gesetz ergeben, in einer Verordnung. Es wählt den Leiter oder die Leiterin der Gruppe.
+3
+
+Die Bestimmungen dieses Gesetzes über die Steuerung sind sinngemäss anwendbar. 14
+
+12
+
+Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 252).
+Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 252).
+
+13
 
 Nr. 260
 
 17
 
-§ 37quater107
+III. Staatsanwaltschaft
+1. Staatsanwältinnen und -anwälte und Jugendanwältinnen
+und -anwälte
+§ 57
 
-Organisationsübergreifende Leistungsgruppen
-
-Gerichte und Dienststellen, die Leistungen für eine gemeinsame Leistungsgruppe
-erbringen, regeln das Zusammenwirken selber. Das Obergericht kann entsprechende
-Reglemente oder Weisungen erlassen.
-
-§ 37quinquies108 Globalbudget
-Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden
-des Kantonsrates ein oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
-
-§ 37sexies109
-
-Controlling
-
-Das Obergericht, die ihm unterstellten Dienststellen sowie die Koordinationsorgane der
-Leistungsgruppen nehmen das Controlling eigenständig wahr.
-
-Übergangsbestimmungen
-§ 38110
-
-Vor der Einführung des Grundbuchs111
-
-Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothekarwesen folgende Bestimmungen:
-1. Die in § 150 des Organisationsgesetzes vom 8. März 1899 umschriebenen Bezirksgerichtskreise bleiben bis zur Einführung des Grundbuches als Hypothekarkreise bestehen.
-2. Für jeden Hypothekarkreis wird ein Hypothekarschreiber gewählt. Er ist für mehrere
-Kreise wählbar.
-3. Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von §
-107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch112.113
-4. Der Hypothekarschreiber wird vom Obergericht für die Dauer von vier Jahren gewählt. Die Amtsdauer endigt, sobald das Grundbuch im Hypothekarkreis eingeführt
-ist.
-5. Für die Wahlfähigkeit gelten die gleichen Vorschriften wie für die Gerichtsschreiber.
-107
-
-Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-109
-Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-110
-Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
-111
-Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-112
-SRL Nr. 200
-113
-Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in
-Kraft seit dem 1. Januar 2002 (G 2001 1).
-108
-
-18
-
-§ 39114
-
-Nr. 260
-Amtsdauer 1993–1997
+Wahl
 
 1
 
-Anzahl und Wahl der Mitglieder und Ersatzleute des Obergerichts und der Amtsgerichte richten sich für die Amtsdauer 1993–1997 unter Vorbehalt von Absatz 2 nach bisherigem Recht.
+Der Kantonsrat wählt die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen
+und -anwälte.
 2
 
-Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem
-Amt aus oder ist in dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines
-Amtsgerichts zu erhöhen, fasst der Kantonsrat einen Beschluss gemäss § 17 Absatz 2.
+Er wählt auf Antrag des Regierungsrates aus den Staatsanwältinnen und -anwälten einen Oberstaatsanwalt oder eine Oberstaatsanwältin.
 
-§ 40115
+§ 58
 
-Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009
-Die Mitglieder, Ersatzmitglieder und der Präsident des Kriminalgerichtes, die Mitglieder, Ersatzmitglieder und Präsidenten der Amtsgerichte, die Mitglieder und der Präsident des Arbeitsgerichtes, die Mitglieder und der Präsident der Schlichtungsbehörde für
-Miete und Pacht und die Friedensrichter werden anlässlich der Erneuerungswahlen in
-den Jahren 2008 und 2009 für eine Amtsdauer von vier Jahren gewählt. Vorbehalten
-bleibt eine kürzere Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung der
-neuen schweizerischen Prozessordnungen (Schweizerische Strafprozessordnung,
-Schweizerische Zivilprozessordnung) im Kanton Luzern Funktion oder Stellung der
-Amtsträgerinnen und -träger wesentlich ändert.
+Wählbarkeitsvoraussetzungen
 
-...116
-§§ 1–379117
+1
 
-C. Schlusstitel
-§1
+Wählbar als Staatsanwalt oder Staatsanwältin und als Jugendanwalt oder Jugendanwältin ist, wer das Schweizer Bürgerrecht, eine abgeschlossene juristische Ausbildung
+(Master oder Lizentiat) und das Anwaltspatent oder eine gleichwertige Ausbildung hat.
+2
 
-Inkrafttreten
-I. Zeitpunkt
-Dieses Gesetz findet Anwendung auf die Wahlen der Gerichtsbehörden für die Amtsperiode 1913/1917 und tritt im übrigen in Kraft auf den 1. Juli 1913.
+Wählbar als Oberstaatsanwalt oder -staatsanwältin ist, wer eine mehrjährige Erfahrung
+als Staatsanwalt oder Staatsanwältin hat.
 
-114
-Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-115
-Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008
-(G 2008 106).
-116
-Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
-117
-Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
+§ 59
+
+Unvereinbarkeiten
+
+Staatsanwältinnen und -anwälte und Jugendanwältinnen und -anwälte dürfen weder dem
+Kantonsrat noch einem Gericht angehören.
+
+§ 60
+
+Eid und Gelübde
+
+1
+
+Vor Amtsantritt legen die Staatsanwältinnen und -anwälte und die Jugendanwältinnen
+und -anwälte den Eid oder das Gelübde vor dem Kantonsrat ab.
+2
+
+Wer den Eid oder das Gelübde nicht ablegt, verzichtet auf das Amt.
+
+3
+
+Nach Wiederwahlen ist kein neuer Eid und kein neues Gelübde abzulegen.
+
+4
+
+Ausserordentliche Staatsanwältinnen und -anwälte sowie ausserordentliche Jugendanwältinnen und -anwälte legen den Eid oder das Gelübde vor dem Oberstaatsanwalt oder
+der Oberstaatsanwältin ab.
+
+§ 61
+
+Zusammensetzung
+Der Kantonsrat bestimmt die Zahl und den Beschäftigungsgrad der Staatsanwältinnen
+und -anwälte und der Jugendanwältinnen und -anwälte durch Kantonsratsbeschluss.
+
+1
+
+14
+
+Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 252).
+
+18
+
+Nr. 260
+
+2
+
+Die Staatsanwaltschaft kann den Beschäftigungsgrad der Staatsanwältinnen und
+-anwälte sowie der Jugendanwältinnen und -anwälte mit deren Zustimmung im Umfang
+von maximal 20 Stellenprozenten ändern. Die Änderung gilt bis zum Ende der laufenden Amtsperiode. Die Summe der Stellenprozente darf nicht erhöht werden.
+
+§ 62
+
+Ausserordentliche Ernennungen
+
+1
+
+Der Regierungsrat kann auf bestimmte Zeit ausserordentliche Staatsanwältinnen und
+-anwälte sowie ausserordentliche Jugendanwältinnen und -anwälte ernennen.
+2
+Das Obergericht kann für bestimmte Fälle ausserordentliche Staatsanwältinnen und
+-anwälte sowie ausserordentliche Jugendanwältinnen und -anwälte ernennen.
+
+2. Organisation
+a. Allgemeines
+
+§ 63
+
+Stellung
+
+Die Staatsanwaltschaft gilt als Dienststelle im Sinn des kantonalen Organisations- und
+Personalrechts, soweit dieses Gesetz nichts anderes regelt.
+
+§ 64
+
+Gliederung
+
+1
+
+Die Staatsanwaltschaft gliedert sich in Abteilungen, die für den ganzen Kanton oder
+einen Teil des Kantonsgebietes zuständig sind.
+2
+Für den ganzen Kanton ist insbesondere die Abteilung für die Straftaten von Jugendlichen (Jugendanwaltschaft) zuständig.
+3
+
+Der Regierungsrat regelt die Organisation und die Gebietseinteilung in einer Verordnung.
+
+§ 65
+1
+2
+
+Leitung der Staatsanwaltschaft
+Der Oberstaatsanwalt oder die Oberstaatsanwältin leitet die Staatsanwaltschaft.
+
+Er oder sie wählt
+a. aus den Staatsanwältinnen und -anwälten: einen stellvertretenden Oberstaatsanwalt
+oder eine stellvertretende Oberstaatsanwältin oder mehrere stellvertretende Oberstaatsanwältinnen und -staatsanwälte,
+b. aus den Staatsanwältinnen oder -anwälten: die Staatsanwältinnen und -anwälte für
+die Rechtshilfe und andere besondere Aufgaben der Oberstaatsanwaltschaft,
+c. aus den Staatsanwältinnen und -anwälten und den Jugendanwältinnen und
+-anwälten: die Leiterinnen und Leiter der untersuchungsführenden Abteilungen,
 
 Nr. 260
 
 19
 
-§ 2118
-§3
+d. die Übertretungsstrafrichterinnen und -richter,
+e. die übrigen Mitarbeiterinnen und Mitarbeiter der Staatsanwaltschaft.
+3
 
-B. Aufhebung
+Er oder sie hat ein allgemeines und ein einzelfallbezogenes Weisungsrecht und kann
+bei Bedarf jederzeit Geschäfte zuteilen.
 
-Mit Inkrafttreten dieses Gesetzes sind unter Vorbehalt von § 2 oben aufgehoben und treten ausser Kraft:
-a. die §§ 137 bis und mit 165 des Organisationsgesetzes vom 8. März 1899;119
-b. das Gesetz betreffend Reorganisation des Obergerichtes vom 7. März 1901;120
-c. die §§ 223, 224 und der letzte Absatz des § 259 des Gesetzes über das Strafrechtsverfahren vom 7. Juni 1865;121
-d. der § 98 des Gesetzes über den Gebührentarif vom 4. März 1903, soweit die gerichtlichen Behörden und Beamten betreffend;122
-e. das Gesetz über das Zivilrechtsverfahren vom 5. März 1895;123
-f. das Gesetz über das Verfahren in Injurienstreitsachen vom 23. Mai 1906;124
-g. alle weitern mit diesem Gesetze in Widerspruch stehenden Gesetzesbestimmungen
-und obergerichtlichen Verordnungen.
+b. Oberstaatsanwaltschaft
 
-§4
+§ 66
 
-C. Vollziehung
-Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung125 und – vorbehältlich einer allfälligen Volksabstimmung126 – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
+Aufsicht über Strafuntersuchungen
 
-Luzern, 28. Januar 1913
-Namens des Grossen Rates
-Der Präsident: Dr. J. Schmid
-Die Sekretäre: J. Banz, Andr. Zimmermann
+1
 
-118
-Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem
-1. Januar 1995 (G 1994 229).
-119
+Die Oberstaatsanwaltschaft überwacht die Strafuntersuchungen und sorgt für deren
+fachgerechte und beförderliche Durchführung und eine einheitliche Rechtsanwendung.
+Sie kann Berichte über den Stand der Untersuchungen verlangen.
+2
+
+Sie genehmigt Nichtanhandnahme-, Sistierungs- und Einstellungsverfügungen. Bei
+Verbrechen und Vergehen kann sie im Strafbefehlsverfahren beim zuständigen Staatsanwalt oder bei der zuständigen Staatsanwältin und beim zuständigen Jugendanwalt
+oder bei der zuständigen Jugendanwältin Einsprache erheben.
+
+§ 67
+
+Zuständigkeit
+
+1
+
+Die Oberstaatsanwaltschaft entscheidet
+a. über Ausstandsgründe, wenn die Polizei betroffen ist (Art. 59 Abs. 1a StPO),
+b. über die Zuständigkeit der Abteilungen und insbesondere über die Trennung des
+Verfahrens gegen Jugendliche und Erwachsene, wenn sich die Staatsanwältinnen
+und -anwälte und die Jugendanwältinnen und -anwälte nicht einigen können,
+c. in Rechtshilfesachen insbesondere nach Artikel 52 ff. StPO; Rechtshilfeersuchen an
+ausländische Staaten können an den untersuchungsführenden Staatsanwalt oder die
+untersuchungsführende Staatsanwältin übertragen werden.
+2
+
+Sie ist berechtigt, Urteile und Entscheide an das Obergericht und an eidgenössische
+Rechtsmittelinstanzen weiterzuziehen.
+3
+Sie vertritt die Interessen des Kantons bei Entschädigungsansprüchen aus Strafuntersuchungen. Der Oberstaatsanwalt oder die Oberstaatsanwältin orientiert das Justiz- und Sicherheitsdepartement über den Verlauf und den Ausgang der Verfahren.
+
+20
+
+Nr. 260
+
+3. Strafverfolgung bei Erwachsenen
+§ 68
+
+Staatsanwältinnen und -anwälte
+Die Staatsanwältinnen und -anwälte führen die Strafverfahren bei Erwachsenen nach
+der Strafprozessordnung und anderen strafrechtlichen Erlassen, soweit das Gesetz keine
+andere Zuständigkeit festlegt.
+
+1
+
+2
+Sie können im ganzen Kantonsgebiet Amtshandlungen vornehmen und sind zur gegenseitigen Rechtshilfe verpflichtet.
+3
+
+Die zuständigen Staatsanwältinnen und -anwälte sind berechtigt, Urteile und Entscheide an das Obergericht weiterzuziehen.
+
+§ 69
+
+Leitende Staatsanwältinnen und -anwälte
+Die leitenden Staatsanwältinnen und -anwälte führen die Abteilungen. Sie können insbesondere Geschäfte an sich ziehen, einem anderen Staatsanwalt oder einer anderen
+Staatsanwältin zuteilen und ein Team von Staatsanwältinnen und -anwälten einsetzen.
+
+§ 70
+
+Staatsanwalts-Assistentinnen und -Assistenten
+Die Staatsanwalts-Assistentinnen und -Assistenten unterstützen die Staatsanwältinnen
+und -anwälte.
+1
+
+2
+
+Staatsanwalts-Assistentinnen und -Assistenten sind berechtigt, Einvernahmen im Sinn
+von Artikel 142 Absatz 1 StPO durchzuführen.
+
+3
+
+Der Regierungsrat bezeichnet in der Verordnung die weiteren Untersuchungshandlungen, die den Staatsanwalts-Assistentinnen und -Assistenten übertragen werden können.
+
+4. Strafverfolgung bei Jugendlichen
+§ 71
+
+Jugendanwältinnen und -anwälte
+
+1
+
+Die Jugendanwältinnen und -anwälte führen die Strafverfahren bei Jugendlichen nach
+der Jugendstrafprozessordnung. Vor Gericht erheben sie Anklage und vertreten diese.
+
+2
+
+Die zuständigen Jugendanwältinnen und -anwälte sind berechtigt, Urteile und Entscheide an das Obergericht weiterzuziehen.
+
+§ 72
+
+Mediation
+
+Der Regierungsrat regelt das Mediationsverfahren (Art. 17 JStPO) in einer Verordnung.
+
+Nr. 260
+
+21
+
+5. Koordination und Aufsicht
+§ 73
+
+Koordination
+Das Justiz- und Sicherheitsdepartement sorgt für die Koordination der Strafverfolgungsbehörden.
+
+§ 74
+
+Aufsicht über die Staatsanwaltschaft
+
+1
+
+Das Justiz- und Sicherheitsdepartement übt die Dienstaufsicht, das Obergericht die
+Fachaufsicht über die Staatsanwaltschaft aus. Die Aufsichtsbehörden arbeiten zusammen.
+
+2
+
+Der Oberstaatsanwalt oder die Oberstaatsanwältin orientiert das Justiz- und Sicherheitsdepartement regelmässig über die Geschäftsführung der Staatsanwaltschaft und
+über die Tätigkeit der Strafverfolgungsbehörden. Er oder sie stellt den Jahresbericht
+auch dem Obergericht zu.
+3
+
+Das Departement kann weitere Berichte verlangen und Inspektionen oder Expertisen
+anordnen. Der Regierungsrat ist zur Einleitung einer Administrativuntersuchung im Sinn
+des Personalrechts befugt und ergreift die entsprechenden -vorsorglichen Massnahmen.
+Er kann das Nähere zur Ausübung der Aufsicht in einer Verordnung regeln.
+4
+Aufsichtsrechtliche Weisungen zu einer laufenden Strafuntersuchung sind ausgeschlossen.
+
+IV. Verfahrensbestimmungen
+1. Allgemeines
+§ 75
+
+Verfahrenssprache
+
+Verfahrenssprache ist Deutsch.
+
+§ 76
+
+Kantonale Feiertage
+
+Anerkannte Feiertage im Sinn von Artikel 142 Absatz 3 ZPO und Artikel 90 Absatz 2
+StPO sind Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag,
+Fronleichnam, Bundesfeiertag, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis,
+Weihnachten und Stephanstag.
+
+22
+
+§ 77
+
+Nr. 260
+Beschlussunfähigkeit
+
+1
+
+Ist ein erstinstanzliches Gericht oder eine Schlichtungsbehörde wegen Ausstands oder
+aus anderen Gründen nicht beschlussfähig, kann das Obergericht das Verfahren einem
+anderen erstinstanzlichen Gericht oder einer anderen Schlichtungsbehörde übertragen.
+2
+
+Ist das Obergericht nicht beschlussfähig, bestellt dessen Präsident oder Präsidentin
+durch das Los aus den Abteilungspräsidentinnen und -präsidenten der erstinstanzlichen
+Gerichte so viele ausserordentliche Richterinnen und Richter, wie erforderlich sind.
+3
+
+Unaufschiebbare Massnahmen werden vor dem Entscheid betreffend die Übertragung
+des Verfahrens oder die Bestellung von ausserordentlichen Richterinnen und Richtern
+vom ordentlichen Gericht oder der ordentlichen Schlichtungsbehörde getroffen.
+
+§ 78
+
+Medien
+
+1
+
+Das Obergericht regelt in einer Verordnung die Zulassung sowie die Rechte und
+Pflichten der Gerichtsberichterstatterinnen und -berichterstatter. Es legt Richtlinien über
+die Information der Öffentlichkeit durch die Gerichte und die Schlichtungsbehörden
+fest.
+2
+
+Der Regierungsrat regelt, soweit erforderlich, das Nähere für die Strafverfolgungsbehörden.
+
+2. Zivilverfahren
+§ 79
+
+Ausstand
+Ist streitig, ob ein Ausstandsgrund besteht, entscheidet darüber
+a. bei den Schlichtungsbehörden: das Obergericht,
+b. bei Einzelrichterinnen und -richtern oder Mitgliedern der Abteilungen: der Abteilungspräsident oder die Abteilungspräsidentin oder ein präsidierendes Mitglied,
+c. bei einer ganzen Abteilung: eine andere Abteilung des Gerichts.
+d. bei einem ganzen erstinstanzlichen Gericht: das Obergericht.
+
+§ 80
+Nebenbegehren
+Beim Richter oder bei der Richterin der Hauptsache können auch Nebenbegehren geltend gemacht werden, die mit der Hauptsache eng zusammenhängen, als selbständige
+Klagen aber nicht in deren sachliche Zuständigkeit fallen würden.
+
+Nr. 260
+
+§ 81
+
+23
+Unterstützung durch die Polizei
+
+Die Gerichte und Schlichtungsbehörden können die Polizei beauftragen mit
+a. Zustellungen,
+b. Zuführungen von Parteien und Dritten,
+c. Vollstreckungshilfe,
+d. Wohnungsabnahmen,
+e. Aufenthaltsnachforschungen.
+
+§ 82
+
+Vertretung vor Gericht in SchKG-Sachen
+
+Sachwalterinnen und Sachwalter können in Summarverfahren nach Artikel 251 ZPO
+und im Beschwerdeverfahren nach den Artikeln 17 und 18 SchKG die Parteivertretung
+übernehmen (Art. 68 Abs. 2c ZPO).
+
+§ 83
+
+Vertretung vor Gericht in miet- und arbeitsrechtlichen Streitigkeiten
+
+Zur Parteivertretung sind berechtigt (Art. 68 Abs. 2d ZPO)
+a. in mietrechtlichen Streitigkeiten:
+– Liegenschaftsverwaltungen für Vermieterinnen und Vermieter, sofern sie zum
+Abschluss eines Vergleichs ermächtigt sind,
+– Verbandsvertreterinnen und -vertreter,
+b. in arbeitsrechtlichen Streitigkeiten: Verbandsvertreterinnen und -vertreter.
+
+§ 84
+
+Rechtsauskunft
+
+Rechtsauskünfte erteilen
+a. die Bezirksgerichte in Angelegenheiten des Familienrechts,
+b. das Arbeitsgericht in Angelegenheiten des Arbeitsrechts.
+
+§ 85
+
+Verfahren vor Aufsichtsbehörden
+
+Für Aufsichtsverfahren kommen die Bestimmungen der ZPO sinngemäss zur Anwendung, soweit nicht abweichende gesetzliche Bestimmungen bestehen.
+
+3. Strafverfahren
+a. Allgemeines
+
+§ 86
+1
+
+Belohnungen
+
+Der Staatsanwalt oder die Staatsanwältin kann zur Mithilfe bei der Fahndung Belohnungen nach Artikel 211 StPO aussetzen.
+
+24
+
+Nr. 260
+
+2
+Die Aussetzung von Belohnungen bedarf der Zustimmung des Oberstaatsanwalts oder
+der Oberstaatsanwältin.
+
+§ 87
+
+Mitteilungen an andere Behörden
+Die Staatsanwältinnen und -anwälte und die Jugendanwältinnen und -anwälte informieren die Sozial- und Vormundschaftsbehörden der Gemeinden gemäss Artikel 75 Absatz
+2 StPO.
+1
+
+2
+
+Sie können andere Behörden von Bund, Kantonen und Gemeinden über die eingeleiteten Strafverfahren und die Strafentscheide bei Verbrechen und Vergehen informieren,
+soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen
+sind und das Interesse an der Information die schutzwürdigen Interessen der betroffenen
+Personen überwiegt.
+3
+
+Hat eine Behörde, die dazu berechtigt ist, Strafanzeige eingereicht, ist ihr mitzuteilen,
+wie das Verfahren erledigt wurde, wenn die Behörde zur Erfüllung ihrer gesetzlichen
+Aufgabe darauf angewiesen ist.
+
+4
+Der Regierungsrat regelt das Nähere in einer Verordnung. Vorbehalten bleiben Mitteilungsrechte und -pflichten aufgrund anderer Gesetze.
+
+§ 88
+
+Überweisungen
+Ist eine Strafsache einem erstinstanzlichen Gericht überwiesen worden, findet eine
+Weiterweisung unter Vorbehalt von Artikel 334 Absatz 1 StPO an eine andere Gerichtsinstanz nicht statt.
+1
+
+2
+
+Wird gegen eine angeschuldigte Person beim Kriminalgericht Anklage erhoben, kann
+das Bezirksgericht einen bei ihm hängigen Fall gegen dieselbe Person dem Kriminalgericht zur Mitbeurteilung überweisen.
+
+§ 89
+
+Mitbeurteilung ausserkantonaler Übertretungen
+
+Übertretungen, die in anderen Kantonen begangen wurden, sind mitzubeurteilen, wenn
+sie auch nach Luzerner Recht strafbar sind. Zur Anwendung kommt das mildere Recht.
+
+§ 90
+
+Amtliche Sachverständige
+
+1
+
+Amtliche Sachverständige im Sinn von Artikel 183 Absatz 2 StPO sind die Amtsärztinnen und -ärzte und die forensischen Psychiaterinnen und Psychiater.
+2
+
+Sachverständige Ärztinnen und Ärzte gemäss Artikel 253 Absatz 1 StPO sind die Amtsärztinnen und -ärzte.
+
+Nr. 260
+
+§ 91
+
+25
+Verwertung von beschlagnahmten Gegenständen und Vermögenswerten
+
+1
+
+Die Strafbehörde kann das Konkursamt mit der Verwertung von beschlagnahmten Gegenständen und Vermögenswerten beauftragen, die gemäss Artikel 266 Absatz 5 StPO
+nach den Bestimmungen des SchKG sofort verwertet werden können.
+
+2
+
+Bei komplexen Verhältnissen kann das Konkursamt auch mit der Bewertung und Verwertung von Vermögenswerten sowie der Verteilung des Erlöses beauftragt werden.
+
+b. Besondere Verfahren
+
+§ 92
+
+Übertretungsstrafverfahren
+Die Übertretungsstrafrichterinnen und -richter der Staatsanwaltschaft verfolgen und
+beurteilen nach Artikel 357 StPO die Übertretungen, die der Oberstaatsanwalt oder die
+Oberstaatsanwältin bezeichnet.
+1
+
+2
+
+Sie entscheiden über Einsprachen gegen Strafverfügungen.
+
+3
+
+In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin.
+
+§ 93
+
+Ordnungsbussenverfahren
+
+Die Übertretungsstrafrichterinnen und -richter der Staatsanwaltschaft führen nach Eingang der Anzeige der Polizei die Ordnungsbussenverfahren.
+
+V. Kosten
+§ 94
+
+Kostenverordnung
+
+1
+
+Das Obergericht regelt durch Verordnung
+a. die Kosten im Zivilverfahren (Art. 96 ZPO),
+b. die Berechnung der Verfahrenskosten und die Gebühren in Strafsachen (Art. 424
+StPO),
+c. die Gebühren für Aufsichtsverfahren nach kantonalem Recht,
+d. die Kosten für Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom
+3. Juli 1972 15 vor Zivilgerichten.
+2
+Grundlagen für die Festsetzung der Kosten und Gebühren sind
+a. der Streitwert,
+b. der Zeitaufwand der entscheidenden Instanz,
+15
+
+SRL Nr. 40
+
+26
+
+Nr. 260
+
+c. die Schwierigkeit des Falls,
+d. die Bedeutung der Streitsache für die Parteien.
+
+§ 95
+1
+
+Kosten
+Jede Instanz weist die bei ihr entstandenen Kosten aus.
+
+2
+Mit dem Eingang der Anklageschrift beim zuständigen Gericht vergütet die
+Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahrens.
+Die Staatsanwaltschaft überweist der Gerichtskasse alle beschlagnahmten Vermögenswerte. Eine Rückbelastung erfolgt nur im Fall des Nichteintretens.
+
+§ 96
+
+Inkasso
+Die letzte entscheidende Instanz
+a. zieht die an den Staat fallenden Gebühren und Auslagen ein,
+b. besorgt die Bezahlung der von der unentgeltlichen Rechtspflege erfassten Verfahrenskosten,
+c. regelt die Festlegung und Durchsetzung der Nachzahlung bei der unentgeltlichen
+Rechtspflege und der amtlichen Verteidigung,
+d. nimmt die Abschreibungen vor,
+e. zieht Bussen, Geldstrafen und Ersatzforderungen im Strafverfahren ein.
+1
+
+2
+
+Die Gerichte und Schlichtungsbehörden können mit Ermächtigung des Obergerichtes
+die im Zusammenhang mit der Betreibung einer Kostenforderung erforderlichen Prozesse führen.
+
+§ 97
+1
+
+Stundung und Erlass von Kosten
+
+Die letzte entscheidende Instanz kann Kosten stunden oder erlassen.
+
+2
+Dafür zuständig ist
+a. für das Obergericht der Obergerichtspräsident oder die Obergerichtspräsidentin,
+b. für die erstinstanzlichen Gerichte der Gerichtspräsident oder die Gerichtspräsidentin,
+c. für die Schlichtungsbehörden deren Präsident oder Präsidentin,
+d. für die Staatsanwaltschaft: die vom Oberstaatsanwalt oder von der Oberstaatsanwältin bezeichnete Abteilung.
+
+§ 98
+
+Entschädigung bei unentgeltlicher Rechtspflege und amtlicher Verteidigung
+
+1
+
+Die staatliche Entschädigung bei unentgeltlicher Rechtspflege und amtlicher Verteidigung umfasst 85 Prozent des im Kostenentscheid festgesetzten Honorars sowie die Auslagen des Rechtsbeistands.
+2
+
+Sofern der oder die Angeschuldigte oder Angeklagte im Strafverfahren keine Kosten
+trägt, entspricht die staatliche Entschädigung 100 Prozent des Honorars.
+
+Nr. 260
+
+§ 99
+
+27
+Kosten bei Aufsichtsbeschwerden
+
+1
+
+Die Bestimmungen über die Kostenregelung in der ZPO gelten auch für die Verfahren
+vor dem Obergericht als Aufsichtsinstanz, vor der Aufsichtsbehörde für die Rechtsanwältinnen und -anwälte und vor der Aufsichtsbehörde über die Urkundspersonen.
+
+2
+
+Wer sich mit der blossen Anzeigestellung begnügt, hat keine Kosten zu tragen.
+
+VI. Übergangsbestimmungen
+§ 100
+
+Beginn der Amtsdauer und Ausnahmen von den Wählbarkeitsvoraussetzungen und den Unvereinbarkeiten
+
+1
+Die Amtsdauer für Staatsanwältinnen und -anwälte, Jugendanwältinnen und -anwälte
+sowie die Mitglieder der Schlichtungsbehörden beginnt am 1. Januar 2011.
+2
+
+Für Mandatsträgerinnen und -träger nach bisheriger Ordnung gelten die Wählbarkeitsvoraussetzungen nach den §§ 9 und 58 nicht. Dies gilt auch für die Wiederwahlen.
+3
+Für gewählte Richterinnen und Richter gelten die Unvereinbarkeiten gemäss § 10 ab
+Beginn der Amtsdauer 2011–2015 des Kantonsrates.
+
+§ 101
+
+Verfahren vor der Kriminal- und Anklagekommission
+
+Die bei der Kriminal- und Anklagekommission hängigen Verfahren werden je nach
+Sachgebiet entweder vom zuständigen Bezirksgericht, vom Kriminalgericht, vom
+Zwangsmassnahmengericht oder vom Obergericht weitergeführt.
+
+§ 102
+
+Verfahren vor Friedensrichtern, den Amtsgerichten und den Konkursämtern
+
+1
+
+Die bei einem Friedensrichter oder einer Friedensrichterin nach alter Kreiseinteilung
+hängigen Verfahren gelten als bei dem nach neuem Recht zuständigen Friedensrichter
+oder der zuständigen Friedensrichterin eingereicht.
+2
+
+Die an einem aufgehobenen Amtsgericht hängigen Verfahren gelten als beim nach
+neuem Recht zuständigen Gericht eingereicht. Verschiebt sich lediglich die Einteilung
+des Gerichtskreises, wird das Verfahren am bisher zuständigen Gericht weitergeführt.
+3
+
+Die an einem Amtsgericht hängigen arbeitsrechtlichen Verfahren werden beim bisher
+zuständigen Gericht weitergeführt.
+4
+
+Die Konkursämter führen die bei ihnen hängigen Fälle weiter.
+
+28
+
+§ 103
+
+Nr. 260
+Verfahren vor Jugendgerichten
+
+Die bei den Jugendgerichten im Zeitpunkt des Inkrafttretens der Schweizerischen Jugendstrafprozessordnung hängigen Verfahren werden vom neuen Jugendgericht weitergeführt.
+
+§ 104
+
+Verfahren vor Amtsstatthaltern und kantonalen Untersuchungsrichterinnen
+oder bei der altrechtlichen Staatsanwaltschaft
+1
+Die beim Amtsstatthalter oder bei der Amtsstatthalterin oder beim kantonalen Untersuchungsrichter oder bei der kantonalen Untersuchungsrichterin hängigen Verfahren werden vom Staatsanwalt oder der Staatsanwältin der zuständigen Abteilung weitergeführt.
+Verfahren, welche im Übertretungsstrafverfahren durchzuführen sind, sind von einem
+Übertretungsstrafrichter oder einer Übertretungsstrafrichterin weiterzuführen.
+2
+
+Die bei der bisherigen Staatsanwaltschaft hängigen Verfahren werden durch die Oberstaatsanwaltschaft weitergeführt. Die Oberstaatsanwaltschaft kann die Weiterführung
+eines hängigen Verfahrens auch einem Staatsanwalt oder einer Staatsanwältin übertragen. Dem Oberstaatsanwalt oder der Oberstaatsanwältin oder den stellvertretenden
+Oberstaatsanwältinnen und -staatsanwälten kommen für diese Fälle alle Kompetenzen
+der Anklage- und Rechtsmittelerhebung zu. Ausgenommen sind Rechtsmittelverfahren,
+in denen hängige Fälle der Beschwerdeinstanz zur Beurteilung überwiesen werden.
+3
+
+Gesuche um Kostenerlass sind bei der Oberstaatsanwaltschaft einzureichen, wenn das
+Verfahren von einem Amtsstatthalter oder einer Amtsstatthalterin oder einem Untersuchungsrichter oder einer Untersuchungsrichterin abgeschlossen worden ist.
+
+§ 105
+Miete und Erwerb von Liegenschaften
+Der Regierungsrat wird abschliessend ermächtigt, für die Schlichtungsbehörden und die
+erstinstanzlichen Gerichte Liegenschaften zu erwerben oder für deren Benützung Mietverträge abzuschliessen.
+
+VII.
+
+Schlussbestimmungen
+
+§ 106
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+a. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 16,
+b. Gesetz über die Zivilprozessordnung vom 27. Juni 1994 17,
+c. Gesetz über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 1994 18,
+16
+17
+18
+
+G IX 315 (SRL Nr. 260)
+G 1994 229 (SRL Nr. 260a)
+G 1994 339 (SRL Nr. 263)
+
+Nr. 260
+
+29
+
+d. Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz)
+vom 8. März 1966 19,
+e. Gesetz über das Arbeitsgericht vom 8. März 1977 20,
+f. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz
+vom 29. Juni 1998 21,
+g. Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten vom 27. Juni 1994 22,
+h. Grossratsbeschluss über die Zahl der Kriminalrichterinnen und -richter sowie der
+Ersatzmitglieder des Kriminalgerichts vom 12. September 2005 23,
+i. Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Stadt vom
+22. November 1999 24,
+j. Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Land vom
+22. November 1999 25,
+k. Grossratsbeschluss über die Organisation des Amtsgerichts Hochdorf vom 28. Januar 2002 26,
+l. Grossratsbeschluss über die Organisation des Amtsgerichts Sursee vom 22. November 1999 27,
+m. Grossratsbeschluss über die Organisation des Amtsgerichts Willisau vom 22. November 1999 28,
+n. Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch vom 22. November 1999 29,
+o. Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten vom
+2. Dezember 1996 30,
+p. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und
+Marbach zu einem Friedensrichterkreis vom 22. November 1999 31,
+q. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und
+Roggliswil zu einem Friedensrichterkreis vom 9. Mai 2000 32,
+r. Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach und
+Pfeffikon zu einem Friedensrichterkreis vom 19. Januar 2004 33,
+
+19
+
+G XVII 10 (SRL Nr. 264)
+G 1977 45 (SRL Nr. 275)
+G 1998 293 (SRL Nr. 278)
+22
+G 1994 157 (SRL Nr. 260c)
+23
+G 2005 291 (SRL Nr. 267a)
+24
+G 2000 129 (SRL Nr. 268)
+25
+G 2000 131 (SRL Nr. 268a)
+26
+G 2002 42 (SRL Nr. 268b)
+27
+G 2000 135 (SRL Nr. 268c)
+28
+G 2000 137 (SRL Nr. 268d)
+29
+G 2000 139 (SRL Nr. 268e)
+30
+G 1996 350 (SRL Nr. 268f)
+31
+G 2000 141 (SRL Nr. 270)
+32
+G 2000 201 (SRL Nr. 270a)
+33
+G 2004 26 (SRL Nr. 271a)
+20
+21
+
+30
+
+Nr. 260
+
+s. Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen,
+Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 2008 34,
+t. Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen
+des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter vom 9. März
+2009 35,
+u. Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen vom
+8. Mai 2001 36,
+v. Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes
+vom 23. Juni 1998 37,
+w. Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und richter vom 29. November 2004 38.
+
+§ 107
+
+Änderung von Erlassen
+
+Folgende Erlasse werden gemäss Anhang 39 geändert:
+a. Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer vom
+14. September 2009 40,
+b. Stimmrechtsgesetz vom 25. Oktober 1988 41,
+c. Organisationsgesetz vom 13. März 1995 42,
+d. Kantonsratsgesetz vom 28. Juni 1976 43,
+e. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 44,
+f. Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 1972 45,
+g. Behördengesetz vom 17. November 1970 46,
+h. Personalgesetz vom 26. Juni 2001 47,
+i. Gemeindegesetz vom 4. Mai 2004 48,
+34
+
+G 2008 121 (SRL Nr. 271d)
+G 2009 75 (SRL Nr. 277)
+36
+G 2001 121 (SRL Nr. 309)
+37
+G 1998 181 (SRL Nr. 318)
+38
+G 2004 552 (SRL Nr. 319)
+39
+Die Erlassänderungen, die der Kantonsrat am 10. Mai 2010 zusammen mit dem Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren beschlossen hat, bilden gemäss § 107
+einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Juli 2010 in
+der Gesetzessammlung veröffentlicht wurde (G 2010 161). Bei der vorliegenden Ausgabe wird auf die
+Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+40
+SRL Nr. 7
+41
+SRL Nr. 10
+42
 SRL Nr. 20
-120
-G VIII 257
-121
-G IV 251
-122
-G VIII 302
-123
-G VII 332
-124
-G VIII 543
-125
-Das Gesetz über die Gerichtsorganisation und die Zivilprozessordnung wurde am 14. Februar 1913
-veröffentlicht (K 1913 162).
-126
-Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 27. April 1913
-wurde das Gesetz angenommen; es trat am 1. Juli 1913 in Kraft (K 1913 591).
+43
+SRL Nr. 30
+44
+SRL Nr. 40
+45
+SRL Nr. 41
+46
+SRL Nr. 50
+47
+SRL Nr. 51
+48
+SRL Nr. 150
+35
+
+Nr. 260
+j.
+
+31
+
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November
+2000 49,
+k. Grundbuch-Gesetz vom 14. Juli 1930 50,
+l. Beurkundungsgesetz vom 18. September 1973 51,
+m. Anwaltsgesetz vom 4. März 2002 52,
+n. Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
+22. Oktober 1996 53,
+o. Gesetz über die Strafprozessordnung vom 3. Juni 1957 54,
+p. Gesetz über die Luzerner Polizei vom 27. Januar 1998 55,
+q. Finanzhaushaltgesetz vom 13. September 1977 56,
+r. Finanzkontrollgesetz vom 8. März 2004 57,
+s. Steuergesetz vom 22. November 1999 58,
+t. Fischereigesetz vom 30. Juni 1997 59,
+u. Kantonales Jagdgesetz vom 5. Dezember 1989 60,
+v. Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni
+1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 1926 61,
+w. Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 23. März
+1998 62,
+x. Sozialhilfegesetz vom 24. Oktober 1989 63,
+y. Kantonales Waldgesetz vom 1. Februar 1999 64,
+z. Gewerbepolizeigesetz vom 23. Januar 1995 65.
+
+49
+
+SRL Nr. 200
+SRL Nr. 225
+SRL Nr. 255
+52
+SRL Nr. 280
+53
+SRL Nr. 290
+54
+SRL Nr. 305
+55
+SRL Nr. 350
+56
+SRL Nr. 600
+57
+SRL Nr. 615
+58
+SRL Nr. 620
+59
+SRL Nr. 720
+60
+SRL Nr. 725
+61
+SRL Nr. 851
+62
+SRL Nr. 865
+63
+SRL Nr. 892
+64
+SRL Nr. 945
+65
+SRL Nr. 955
+50
+51
+
+32
+
+§ 108
+
+Nr. 260
+Inkrafttreten
+
+Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum 66.
+
+Luzern, 10. Mai 2010
+Im Namen des Kantonsrates
+Der Präsident: Hans Luternauer
+Der Staatsschreiber: Markus Hodel
+
+66
+
+Die Referendumsfrist lief am 21. Juli 2010 unbenützt ab (K 2010 2109).
