@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.1"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/170.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/170.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22991"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -157,11 +157,11 @@ Hat der Kanton[^3] einem geschädigtem Dritten aufgrund dieses oder eines andere
 
 - a. in der Regel die Zivilgerichte,
 - b. das Obergericht, wenn der Anspruch mit widerrechtlichem Verhalten von Angestellten des Verwaltungsgerichts oder des Sozialversicherungsgerichts begründet wird,
-- c. das Verwaltungsgericht, wenn der Anspruch mit widerrechtlichem Verhalten von Angestellten des Obergerichts oder des Kassationsgerichts begründet wird.
+- c. [^10] das Verwaltungsgericht, wenn der Anspruch mit widerrechtlichem Verhalten von Angestellten des Obergerichts begründet wird,
 
 <sup>2</sup> Über Ansprüche des Kantons gegen Gemeinden entscheidet das Verwaltungsgericht im Klageverfahren.
 
-<sup>3</sup> Über Ansprüche zwischen staatlichen Angestellten und dem Kanton erlässt die Anstellungsbehörde eine Verfügung. Diese kann nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^10] angefochten werden. Als letzte kantonale Instanz entscheidet
+<sup>3</sup> Über Ansprüche zwischen staatlichen Angestellten und dem Kanton erlässt die Anstellungsbehörde eine Verfügung. Diese kann nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^11] angefochten werden. Als letzte kantonale Instanz entscheidet
 
 - a. in der Regel das Verwaltungsgericht,
 - b. das Obergericht, wenn es sich um Angestellte des Verwaltungsgerichts handelt.
@@ -222,33 +222,33 @@ Die Körperschaft, bei welcher der Angestellte[^3] bei der Schadenverursachung t
 
 ###### § 29 C. Ergänzendes Recht
 
-Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^11] ergänzend anzuwenden.
+Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^12] ergänzend anzuwenden.
 
 # Sechster Abschnitt: Übergangs- und Schlussbestimmungen
 
 ###### § 30 A. Änderung früherer Erlasse – 1. Gesetz über die Zürcher Kantonalbank
 
-Das Gesetz über die Zürcher Kantonalbank vom 28. Mai 1967 wird wie folgt geändert: . . .[^12]
+Das Gesetz über die Zürcher Kantonalbank vom 28. Mai 1967 wird wie folgt geändert: . . .[^13]
 
 ###### § 31 2. Gesetz betreffend die Elektrizitätswerke des Kantons Zürich
 
-Das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 wird wie folgt geändert: . . .[^12]
+Das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 wird wie folgt geändert: . . .[^13]
 
 ###### § 32 3. Gesetz über die Organisation und die Geschäfts ordnung des Kantonsrates
 
-Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates vom 20. November 1932 wird wie folgt geändert: . . .[^12]
+Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates vom 20. November 1932 wird wie folgt geändert: . . .[^13]
 
 ###### § 33 4. Zivilprozessordnung
 
-Das Gesetz über den Zivilprozess vom 13. April 1913 wird wie folgt geändert: . . .[^12]
+Das Gesetz über den Zivilprozess vom 13. April 1913 wird wie folgt geändert: . . .[^13]
 
 ###### § 34 B. Aufhebung bisherigen Rechts
 
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben: . . .[^12]
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben: . . .[^13]
 
 ###### § 35 C. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten und nach Erwahrung des Abstimmungsergebnisses durch den Kantonsrat sowie nach Genehmigung von § 19 Abs. 3 durch die Bundesversammlung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13].
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten und nach Erwahrung des Abstimmungsergebnisses durch den Kantonsrat sowie nach Genehmigung von § 19 Abs. 3 durch die Bundesversammlung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
 
 <sup>2</sup> Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt.
 
@@ -267,11 +267,12 @@ Vor dem 1. Januar 2007 verursachte Schäden werden nach bisheriger Regelung beur
 [^7]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 [^8]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
 [^9]: Eingefügt durch G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^10]: LS 175.2.
-[^11]: SR 220.
-[^12]: Text siehe OS 43, 341 f.
-[^13]: In Kraft seit 1. Juli 1970.
-[^14]: Genehmigt durch BB vom 19. März 1970 (SR 173.114.11).
-[^15]: Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^16]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^17]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
+[^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 569; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^11]: LS 175.2.
+[^12]: SR 220.
+[^13]: Text siehe OS 43, 341 f.
+[^14]: In Kraft seit 1. Juli 1970.
+[^15]: Genehmigt durch BB vom 19. März 1970 (SR 173.114.11).
+[^16]: Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
+[^17]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
+[^18]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
