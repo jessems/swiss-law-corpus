@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50673/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50679/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ per mantegnair e per promover la lingua rumantscha e taliana. Els promovan la co
 1) M dals 15 da schaner 2002, 479; PCG 2002/2003, 216 e 346 (emprima lectura)
 
 e 464 e 690 (segunda lectura); garanzia dals 15 da zercladur 2004, fegl uffizial
-federal 2004, 3643
-1-7-2008
+federal 2004 3643
+1-1-2011
 
 1
 
@@ -138,7 +138,7 @@ svizzers che han cumplenì il 18avel onn e ch'abitan en il chantun.
 2
 Persunas avugadadas pervia da flaivlezza u malsogna da spiert n'han
 betg il dretg da votar e d'eleger.
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -166,7 +166,8 @@ Art. 11
 Cumpetenzas
 Las persunas cun dretg da votar elegian:
 electoralas
-1. las commembras ed ils commembers dal cussegl grond sco er lur suppleantas e suppleants;
+1. las commembras ed ils commembers dal cussegl grond sco er lur
+suppleantas e suppleants;
 2. las commembras ed ils commembers da la regenza;
 3. las commembras grischunas ed ils commembers grischuns dal
 cussegl naziunal e dal cussegl dals chantuns;
@@ -184,21 +185,25 @@ INIZIATIVA DAL PIEVEL
 Art. 12
 1
 4 000 persunas cun dretg da votar u in settavel da las vischnancas pon Object
-pretender cun ina iniziativa ina revisiun totala u parziala da la constituziun
-chantunala.
+pretender cun ina iniziativa ina revisiun totala u parziala da la
+constituziun chantunala.
 2
 3 000 persunas cun dretg da votar u in otgavel da las vischnancas pon
 pretender cun ina iniziativa:
 1. da relaschar, da midar u d'abolir ina lescha u in conclus suttamess tenor la constituziun a la votaziun dal pievel;
 2. d'inoltrar ina iniziativa dals chantuns a l'assamblea federala.
 
-1-7-2008
+1-1-2011
 
 3
 
 110.100
 
 Furma
+
+Nunvalaivladad
+
+Procedura
 
 Constituziun chantunala
 
@@ -209,6 +214,7 @@ Ina iniziativa po vegnir inoltrada sco proposta generala u sco sboz elavurà.
 Ina iniziativa per ina revisiun totala da la constituziun chantunala u per
 l'elavuraziun d'in conclus dastga vegnir inoltrada mo sco proposta generala.
 Art. 14
+1
 Ina iniziativa è totalmain u parzialmain nunvalaivla, sch'ella:
 1. na mantegna betg l'unitad da la furma u da la materia;
 2. stat evidentamain en cuntradicziun cun il dretg surordinà;
@@ -222,15 +228,6 @@ sch'ina unitad raschunaivla resorta dal project.
 3
 Davart la nunvalaivladad decida il cussegl grond. Cunter questa decisiun
 po vegnir recurrì tar la dretgira administrativa.
-
-Nunvalaivladad
-
-1
-
-Procedura
-
-1
-
 Art. 15
 Ina iniziativa dal pievel ed in sboz elavurà che sa basa sin ina proposta
 generala ston vegnir suttamess al pievel per la votaziun entaifer dus onns
@@ -241,6 +238,7 @@ Il cussegl grond po confruntar mintga iniziativa cun ina cuntraproposta.
 3
 Las votaziuns davart l'iniziativa e davart la cuntraproposta han lieu il
 medem mument.
+1
 
 3.
 Referendum
@@ -259,7 +257,7 @@ grond u las qualas el confrunta cun ina cuntraproposta;
 4. conclus dal cussegl grond davart novas expensas singulas che surpassan 10 milliuns francs e davart novas expensas regularas annualas
 che surpassan 1 milliun francs;
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 5.
@@ -314,16 +312,16 @@ Art. 20
 1
 Las partidas politicas coopereschan en il process da la furmaziun da Posiziun
 l'opiniun e da la voluntad.
-1-7-2008
+1-1-2011
 
 5
 
 110.100
 
 Constituziun chantunala
+2
 Ellas pon vegnir sustegnidas dal chantun, premess che lur finamiras e
 che lur organisaziun correspundian als princips democratics ed als princips dal stadi da dretg.
-2
 
 Elegibladad
 
@@ -357,7 +355,6 @@ commembers d'autoritads e da dretgiras.
 Incumpatibilitads
 
 Art. 22
-1
 Nagin na po appartegnair a sia autoritad directa da surveglianza.
 2
 Commembras e commembers da la regenza e da las autoritads giudizialas sco er il persunal chantunal en uffizi cumplain e principal na pon betg
@@ -371,6 +368,7 @@ pon betg appartegnair a l'assamblea federala u al tribunal federal.
 5
 La lescha regla ulteriurs cas d'incumpatibilitad d'uffizis e d'incumbensas,
 l'exclusiun da parentas e da parents sco er las excepziuns.
+1
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2006; M dals 30 da
 
@@ -382,7 +380,7 @@ federal 2008 2493
 
 6
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -443,7 +441,7 @@ schan senza instrucziuns.
 dals commembers
 dal cussegl grond
 
-1-7-2008
+1-1-2011
 
 7
 
@@ -499,13 +497,13 @@ ordaifer l'administraziun chantunala.
 La valaivladad da las leschas po vegnir limitada. Avant che prolungar sto
 vegnir examinada l'efficacitad da las leschas.
 Art. 32
+1
 Uschenavant che la furma da la lescha n'è betg prescritta, po il cussegl
 grond relaschar ordinaziuns, sch'el vegn autorisà explicitamain da la lescha da far quai.
 2 El approva ils contracts interchantunals ed internaziunals, uschenavant
 che la regenza n'è betg autorisada suletta da concluder els.
-1
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -541,12 +539,11 @@ Art.
 1)Resguardond il plan da finanzas fixescha il cussegl grond il preventiv Finanzas
 
 ed approva il quint dal stadi. La lescha po prevair excepziuns.
+2
 El fixescha l'autezza da las taglias a norma da la legislaziun fiscala.
 3
 El concluda definitivamain davart novas expensas singulas fin ad 1 milliun francs e davart novas expensas regularas annualas fin a 300 000
 francs.
-2
-
 Art. 36
 elecziuns
 Il cussegl grond elegia:
@@ -560,7 +557,7 @@ dretgira administrativa;
 
 2004, 93; PCG 2004/2005, 137; mess en vigur cun CR dals 14 da december
 2004 per il 1. da schaner 2005; garanzia dals 6 d'october 2005, fegl uffizial federal 2005 5995
-1-7-2008
+1-1-2011
 
 9
 
@@ -574,25 +571,9 @@ Art. 37
 Il cussegl grond decida davart dumondas da grazia. La lescha po delegar a
 la regenza la decisiun davart dumondas da grazia.
 
-3.
-
-LA REGENZA
-
-A.
-
-Organisaziun
-
 Cumposiziun
 
-Art. 38
-1
-La regenza sa cumpona da tschintg commembras e commembers.
-2
-Ella prenda e represchenta ses conclus sco autoritad collegiala.
-
 Elecziun
-
-1
 
 Presidi
 
@@ -601,7 +582,21 @@ accessorica e
 represchentanza
 d'interess
 
+3.
+
+LA REGENZA
+
+A.
+
+Organisaziun
+
+Art. 38
+1
+La regenza sa cumpona da tschintg commembras e commembers.
+2
+Ella prenda e represchenta ses conclus sco autoritad collegiala.
 Art. 39
+1
 L'elecziun da la regenza succeda tenor la procedura electorala da maiorz.
 2
 Il territori dal chantun furma il circul electoral.
@@ -612,8 +607,8 @@ Il cussegl grond elegia or dal ravugl da la regenza la presidenta u il president
 onn.
 Art. 41
 1
-A las commembras ed als commembers da la regenza è scumandada tutta
-occupaziun accessorica.
+A las commembras ed als commembers da la regenza è scumandada
+tutta occupaziun accessorica.
 2
 La represchentanza dal chantun en organs d'interpresas u d'organisaziuns, a las qualas il chantun è participà u las qualas el sustegna, è permessa cun il consentiment da la regenza. La lescha po prevair ulteriuras
 excepziuns.
@@ -637,7 +632,7 @@ Ella fa regularmain in program da la regenza.
 Ella exequescha las leschas e las ordinaziuns sco er ils conclus dal cussegl grond.
 4
 Ella represchenta il chantun vers l'intern e vers l'extern.
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -684,12 +679,12 @@ per mauns dal cussegl grond;
 4. il mantegniment da l'urden public e da la segirezza publica;
 5. la surveglianza da corporaziuns da dretg public sco er d'autras purtadras e d'auters purtaders d'incumbensas publicas dal chantun.
 Art. 48
-1
 La regenza po relaschar ordinaziuns u prender conclus senza ina basa le- Situaziuns
 gala per far frunt a disturbis gravants ch'èn succedids u che smanatschan extraordinarias
 directamain la segirezza publica sco er per far frunt a crisas socialas.
+1
 
-1-7-2008
+1-1-2011
 
 11
 
@@ -698,7 +693,6 @@ directamain la segirezza publica sco er per far frunt a crisas socialas.
 Constituziun chantunala
 Talas ordinaziuns e tals conclus ston vegnir approvads dal cussegl grond
 e scrodan il pli tard in onn suenter l'entrada en vigur.
-
 2
 
 C.
@@ -719,6 +713,7 @@ en in'ordinaziun.
 La chanzlia chantunala è il post general da stab, da coordinaziun e da
 colliaziun dal cussegl grond, da la regenza e da l'administraziun.
 Art. 50
+1
 Il chantun po delegar l'adempliment d'incumbensas publicas a purtadras
 ed a purtaders ordaifer l'administraziun chantunala.
 2
@@ -727,7 +722,6 @@ La surveglianza tras la regenza, ina cooperaziun commensurada dal cussegl grond 
 Uschenavant che la furma da la lescha n'è betg prescritta, pon instituts
 autonoms dal dretg public chantunal relaschar ordinaziuns, sch'els vegnan
 autorisads explicitamain da la lescha da far quai.
-1
 
 4.
 Independenza ed
@@ -742,8 +736,8 @@ Art. 51
 L'independenza e l'imparzialitad da las dretgiras èn garantidas. En lur
 giurisdicziun èn las dretgiras obligadas mo al dretg.
 2
-L'administraziun giudiziala è, cun resalva da las cumpetenzas dal cussegl
-grond, chaussa da las dretgiras.
+L'administraziun giudiziala è, cun resalva da las cumpetenzas dal
+cussegl grond, chaussa da las dretgiras.
 3
 En proceduras dispitaivlas na dastgan derschadras e derschaders betg represchentar partidas davant l'atgna instanza.
 4
@@ -756,7 +750,7 @@ mars 2006, 1989; PCG 2005/2006, 1299; mess en vigur cun CR dals 12 da december 2
 
 12
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -795,49 +789,49 @@ Art. 54
 La giurisdicziun civila e penala vegn exequida da:
 1. la dretgira chantunala;
 2. las dretgiras districtualas;
-3. las presidentas cirquitalas ed ils presidents cirquitals.
+3. ... 2)
 
 Giurisdicziun
 civila e penala
-
-Art. 55
-La dretgira administrativa ha l'incumbensa da giuditgar en ultima instan- Giurisdicziun
-za dispitas da dretg public, uschenavant ch'ina lescha na dispona betg au- constituziunala
-ed administrativa
-tramain.
-1
 
 1) integraziun tenor il conclus dal pievel dals 26 da november 2006; M dals 30 da
 
 matg 2006, 457; PCG 2006/2007, 205; mess en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007; garanzia dals 6 da mars 2008, fegl uffizial
 federal 2008 2493
-1-7-2008
+2) abolì tenor il conclus dal pievel dals 17 da matg 2009; M dals 19 d'avust 2008,
+453; PCG 2008/2009, 547; mess en vigur cun CR dals 21 da december 2010 per
+il 1. da schaner 2011; garanzia dals 8 da zercladur 2010, fegl uffizial federal
+2010 4365
+1-1-2011
 
 13
 
 110.100
 
-Constituziun chantunala
-1)La dretgira administrativa giuditgescha sco dretgira constituziunala:
-
-2
-
-1.
-
-recurs pervia da violaziun da dretgs constituziunals e politics sco er
-dal princip da la precedenza dal dretg surordinà;
-2. recurs pervia da violaziun da l'autonomia da las vischnancas, dals circuls e d'autras corporaziuns da dretg public sco er da las baselgias
-chantunalas.
-3
-En la procedura dal dretg constituziunal pon leschas ed ordinaziuns vegnir contestadas directamain sco er vegnir examinadas en il cas d'applicaziun.
+Giurisdicziun
+constituziunala
+ed administrativa
 
 Ulteriuras autoritads giudizialas
 sco er autoritads
 extragiudizialas
 
+Constituziun chantunala
+
+Art. 55
+1
+La dretgira administrativa ha l'incumbensa da giuditgar en ultima instanza dispitas da dretg public, uschenavant ch'ina lescha na dispona betg autramain.
+2 1)
+La dretgira administrativa giuditgescha sco dretgira constituziunala:
+1. recurs pervia da violaziun da dretgs constituziunals e politics sco er
+dal princip da la precedenza dal dretg surordinà;
+2. recurs pervia da violaziun da l'autonomia da las vischnancas, dals circuls e d'autras corporaziuns da dretg public sco er da las baselgias
+chantunalas.
+3
+En la procedura dal dretg constituziunal pon leschas ed ordinaziuns vegnir contestadas directamain sco er vegnir examinadas en il cas d'applicaziun.
 Art. 56
-Tras la lescha pon vegnir instituidas ulteriuras autoritads giudizialas sco er
-extragiudizialas.
+Tras la lescha pon vegnir instituidas ulteriuras autoritads giudizialas sco
+er extragiudizialas.
 
 5.
 
@@ -865,11 +859,11 @@ Il cussegl grond u la regenza pon pretender, en num dal chantun, che leschas fed
 suttamess al pievel per la votaziun.
 Art. 59
 1
-Il cussegl grond u la regenza pon inoltrar, en num dal chantun, ina iniziativa dals chantuns a l'assamblea federala.
+Il cussegl grond u la regenza pon inoltrar, en num dal chantun, ina
+iniziativa dals chantuns a l'assamblea federala.
 2
 L'inoltraziun d'ina iniziativa dals chantuns po er vegnir pretendida cun
 ina iniziativa dal pievel.
-
 1) versiun tenor il conclus dal pievel dals 26 da november 2006; M dals 30 da
 
 matg 2006, 457; PCG 2006/2007, 205; mess en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007; garanzia dals 6 da mars 2008, fegl uffizial
@@ -877,7 +871,7 @@ federal 2008 2493
 
 14
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -938,7 +932,7 @@ intercommunala
 e da fusiuns
 vegnenta ed economica.
 
-1-7-2008
+1-1-2011
 
 15
 
@@ -977,14 +971,14 @@ cun in parlament communal.
 1
 
 Art. 67
+1
 La regenza ha la surveglianza da las vischnancas sco er da las purtadras
 e dals purtaders da la collavuraziun intercommunala.
 2
-La surveglianza sa restrenscha sin la controlla giuridica, uschenavant che
-la lescha na dispona betg autramain.
+La surveglianza sa restrenscha sin la controlla giuridica, uschenavant
+che la lescha na dispona betg autramain.
 3
 En cas d'abus gravants po ina vischnanca vegnir messa sut curatella.
-1
 
 2.
 
@@ -1006,7 +1000,7 @@ Tusaun);
 6. Landquart (circuls Tschintg Vitgs e Maiavilla);
 7. Malögia (circuls Bergiaglia ed Engiadin'ota);
 8. Moesa (circuls Calanca, Mesauc e Roveredo);
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -1070,18 +1064,19 @@ Ils organs obligatorics dals circuls e da las corporaziuns regiunalas èn:
 dretgs politics a l'urna u a la tschentada da cumin;
 2. il cussegl cirquital respectivamain las delegadas ed ils delegads da la
 corporaziun regiunala;
-1-7-2008
+1-1-2011
 
 17
 
 110.100
 
 Constituziun chantunala
+3.
+
 la presidenta cirquitala u il president cirquital respectivamain la presidenta u il president da la corporaziun regiunala;
 4. ulteriurs organs a norma da la legislaziun.
 2
 La lescha dat la segirezza ch'ils circuls e las corporaziuns regiunalas garanteschan ils dretgs politics.
-3.
 
 Surveglianza
 
@@ -1097,13 +1092,13 @@ incumbensas
 18
 
 Art. 74
+1
 En il rom dal dretg chantunal exequescha la regenza la surveglianza dals
 circuls, dals districts e da las corporaziuns regiunalas. Da questa surveglianza è exceptada la surveglianza da la giustia.
 2
 En il sectur d'incumbensas delegadas da las vischnancas als circuls ed a
 las corporaziuns regiunalas sa restrenscha la surveglianza sin la controlla
 giuridica, uschenavant che la lescha na dispona betg autramain.
-1
 
 VI.
 
@@ -1136,7 +1131,7 @@ Art. 77
 Il chantun ademplescha incumbensas publicas a moda decentrala, oravant
 tut sch'il gener da l'incumbensa, il diever economic dals meds u l'adempliment efficazi da las incumbensas permettan quai.
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -1196,7 +1191,7 @@ regenerablas.
 Els procuran per in urden da traffic confurm al basegn, ecologic ed economic e promovan il traffic public.
 4
 Il chantun promova la collavuraziun intercommunala e regiunala e garantescha la gulivaziun da finanzas.
-1-7-2008
+1-1-2011
 
 19
 
@@ -1260,12 +1255,13 @@ Il chantun e las vischnancas procuran per in'assistenza, per in sustegn e
 per ina integraziun suffizienta da persunas basegnusas.
 2
 Els promovan l'integraziun sociala e professiunala da persunas ch'èn
-dischavantagiadas pervia d'in impediment, pervia d'ina malsogna u per auters motivs.
+dischavantagiadas pervia d'in impediment, pervia d'ina malsogna u per
+auters motivs.
 3
 En il rom da quai ch'è economicamain supportabel s'engaschan els per
 ch'ils impediments vegnian resguardads commensuradamain.
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -1312,7 +1308,7 @@ Il chantun e las vischnancas sustegnan l'organisaziun raschunaivla dal Organisaz
 temp liber e sport
 temp liber, la lavur da giuventetgna ed il sport.
 
-1-7-2008
+1-1-2011
 
 21
 
@@ -1334,6 +1330,18 @@ El sustegna l'agid umanitar per umans e pievels basegnus.
 VII.
 Princips
 
+Cumpetenzas
+fiscalas
+
+Princips da l'imposiziun da taglia
+
+Gulivaziun da
+finanzas
+
+22
+
+COLLAVURAZIUN INTERNAZIUNALA
+
 Urden da finanzas
 
 Art. 93
@@ -1353,41 +1361,27 @@ vegnan fixadas tras la lescha.
 2
 Las cumpetenzas fiscalas da las baselgias chantunalas e dals cumins-baselgia sa drizzan tenor las disposiziuns concernent il stadi e concernent las
 baselgias.
-
-Cumpetenzas
-fiscalas
-
 1
-
-Princips da l'imposiziun da taglia
-
-1
-
-Gulivaziun da
-finanzas
-
-1
-
-22
-
-COLLAVURAZIUN INTERNAZIUNALA
 
 Art. 95
+1
 Uschenavant ch'il gener da la taglia permetta, ston vegnir resguardads ils
 princips da la generalitad, da l'egualitad e da la capacitad economica per
 concepir las taglias.
 2
-Las taglias ston vegnir fixadas uschia, che persunas economicamain flaivlas vegnan schanegiadas, che la voluntad da prestar resta, che l'atgna prevenziun vegn promovida e che la capacitad da concurrer vegn
+Las taglias ston vegnir fixadas uschia, che persunas economicamain flaivlas vegnan schanegiadas, che la voluntad da prestar resta, che l'atgna
+prevenziun vegn promovida e che la capacitad da concurrer vegn
 mantegnida.
 3
 L'imposiziun dubla da taglia intercommunala è scumandada.
 Art. 96
+1
 Il chantun garantescha la gulivaziun da finanzas.
 2
 La finamira da la gulivaziun da finanzas èn relaziuns equilibradas concernent la chargia fiscala e concernent las prestaziuns da las vischnancas e
 da las regiuns.
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -1396,6 +1390,7 @@ Constituziun chantunala
 La lescha po prevair ulteriuras contribuziuns per reducir dischequilibers
 regiunals, per ademplir funcziuns spezialas tras ina vischnanca u tras ina
 regiun sco er per promover tschertas incumbensas.
+
 3
 
 Art. 97
@@ -1415,14 +1410,15 @@ la baselgia chantunala catolic-romana e ses cumins-baselgia èn corporaziuns dal
 Tras la lescha pon ulteriuras cuminanzas religiusas vegnir renconuschidas dal dretg public.
 Art. 99
 1
-Las baselgias chantunalas e lur cumins-baselgia reglan lur fatschentas in- Autonomia
-dependentamain en il rom dal dretg chantunal.
+Las baselgias chantunalas e lur cumins-baselgia reglan lur fatschentas Autonomia
+independentamain en il rom dal dretg chantunal.
 2
 Ellas èn autorisadas d'incassar taglias da lur commembras e da lur commembers tenor ils princips valaivels per las vischnancas.
 3
 Ils cumins-baselgia han il dretg da tscherner e da relaschar lur spirituals.
 4
-Il chantun ha la surveglianza suprema da l'utilisaziun legala dals meds finanzials e da l'observaziun da l'urden giuridic.
+Il chantun ha la surveglianza suprema da l'utilisaziun legala dals meds
+finanzials e da l'observaziun da l'urden giuridic.
 5
 Tras la lescha po el incassar da persunas giuridicas ina taglia da cult.
 Art. 100
@@ -1446,16 +1442,17 @@ Ina revisiun parziala po cumpigliar ina singula disposiziun u pliras disposiziun
 Il pievel decida sin fundament d'ina iniziativa dal pievel u d'in conclus
 dal cussegl grond, sch'i duai vegnir instradada ina revisiun totala da la
 constituziun.
-1-7-2008
+1-1-2011
 
 23
 
 110.100
 
 Constituziun chantunala
-Tar ina revisiun totala po il project constituziunal cuntegnair, empè d'ina
-varianta tenor l'artitgel 19, ina u pliras variantas, davart las qualas i sto vegnir votà separadamain ordavant u il medem mument.
 4
+Tar ina revisiun totala po il project constituziunal cuntegnair, empè d'ina
+varianta tenor l'artitgel 19, ina u pliras variantas, davart las qualas i sto
+vegnir votà separadamain ordavant u il medem mument.
 
 X.
 Entrada en vigur
@@ -1475,6 +1472,7 @@ dals 2 d'october 1892 1).
 Midadas da la constituziun chantunala dals 2 d'october 1892 che succedan tranter il conclus dal cussegl grond davart la constituziun e l'entrada
 en vigur da quella, vegnan integradas dal cussegl grond en la nova constituziun chantunala. Il conclus correspundent n'è betg suttamess al referendum.
 Art. 103
+1
 Decrets ch'èn vegnids concludids d'ina autoritad che n'è betg pli cumpetenta u en ina procedura che n'è betg pli admissibla, restan en vigur.
 2
 La midada da quests decrets sa drizza tenor questa constituziun.
@@ -1495,13 +1493,11 @@ dal circul.
 5
 L'incassament da taglias communalas è admess subsidiarmain tenor
 princips gists e duaivels. L'incassament d'ina taglia a la funtauna e
-1
-
 1) vDG 1 e midadas tenor il register tar la CUL
 
 24
 
-1-7-2008
+1-1-2011
 
 Constituziun chantunala
 
@@ -1544,7 +1540,7 @@ Per novas elecziuns e per elecziuns cumplementaras valan las disposiziuns da que
 3
 Commembras e commembers en uffizi cumplain d'ina autoritad giudiziala basegnan fin al decret da disposiziuns legalas respectivas la permissiun
 da la cumissiun da giustia dal cussegl grond per tut exercizi d'ina occupaziun accessorica. Questas activitads na dastgan betg pregiuditgar l'adempliment illimità da las obligaziuns d'uffizi, l'independenza e la reputaziun
-1-7-2008
+1-1-2011
 
 25
 
@@ -1570,13 +1566,14 @@ Art. 106
 1
 La reussida e la valaivladad d'iniziativas dal pievel e da referendums annunziads a la chanzlia chantunala avant l'acceptaziun da questa constituziun, vegnan giuditgads tenor il dretg vertent.
 2
-Ils projects deliberads dal cussegl grond fin a l'entrada en vigur da questa
-constituziun èn suttamess a la votaziun dal pievel tenor il dretg vertent.
+Ils projects deliberads dal cussegl grond fin a l'entrada en vigur da questa constituziun èn suttamess a la votaziun dal pievel tenor il dretg
+vertent.
 3
 Iniziativas dal pievel per ina revisiun parziala da la constituziun vertenta
 che vegnan inoltradas fin a l'acceptaziun da la nova constituziun, transfurma il cussegl grond en projects per ina revisiun parziala da la nova
 constituziun.
 Art. 107
+1
 Organisaziuns regiunalas da la collavuraziun intercommunala che n'èn
 anc naginas corporaziuns regiunalas il mument da l'entrada en vigur da la
 nova constituziun, vegnan tractadas fin ils 31 da december 2006 sco corporaziuns regiunalas.
@@ -1584,6 +1581,5 @@ nova constituziun, vegnan tractadas fin ils 31 da december 2006 sco corporaziuns
 A la suprastanza da las corporaziuns regiunalas cumpeti da far propostas
 a las vischnancas ed als organs cumpetents fin ils 31 da december 2004
 per la futura concepziun d'ina corporaziun regiunala.
-1
 
-1-7-2008
+1-1-2011
