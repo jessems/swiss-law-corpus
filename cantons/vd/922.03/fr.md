@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2010-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1e95cb4c-74f4-4af8-9630-2ec2408e27f0/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee6e65ed-8527-4b43-a77a-d89210e784a7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "portal-html"
 ---
@@ -542,11 +542,7 @@ décrète
 
 <sup>2</sup> Ils peuvent contrôler les armes et munitions, intercepter et visiter les véhicules, sacs et autres récipients pouvant servir à transporter des armes et munitions, ainsi que des animaux capturés ou abattus.
 
-###### Art. 71[^43] – d) séquestre
-
-<sup>1</sup> En cas de flagrant délit ou s'il y a péril en la demeure, tout agent de la police de la faune peut séquestrer provisoirement les objets provenant d'une infraction ou ayant servi à la commettre, ainsi que ceux qui peuvent être utiles à la découverte de la vérité.
-
-<sup>2</sup> Un reçu est délivré pour les objets séquestrés, qui doivent être remis au préfet ou au juge dans les 24 heures.
+###### Art. 71 …[^43]
 
 ###### Art. 72 e) accès aux fonds privés et visite domiciliaire[^44]
 
@@ -596,7 +592,7 @@ décrète
 
 ###### Art. 78 Interdiction de chasser[^53]
 
-<sup>1</sup> A titre de peine accessoire, le préfet ou le juge peut interdire la chasse, pour une durée d'un an au moins et de cinq ans au plus, à l'auteur d'une infraction grave ou d'infractions répétées à la présente loi.
+<sup>1</sup> A titre de peine accessoire, le préfet ou le Ministère public peut interdire la chasse, pour une durée d'un an au moins et de cinq ans au plus, à l'auteur d'une infraction grave ou d'infractions répétées à la présente loi.
 
 ###### Art. 79 Confiscation
 
