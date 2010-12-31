@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "853.1"
 title: "Gesetz über die Erhaltung von Wohnraum"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/103129/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ sur le maintien de locaux d'habitation
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
-Article premier
+Art. 1
 Champ d'application à raison du lieu
-1 La présente loi est applicable dans les communes qui s'y soumettent.
+1 La présente loi n'est applicable qu'à la commune de Berne. [Teneur du 9. 12. 2009]
 2 La décision d'assujettissement incombe à l'autorité communale habilitée à attribuer des tâches
 
 facultatives à la commune conformément à la réglementation communale. [Teneur du 16. 3. 1998]
@@ -27,9 +27,9 @@ facultatives à la commune conformément à la réglementation communale. [Teneu
 
 Art. 2 [Teneur du 16. 3. 1998]
 Champ d'application quant au temps, procédure
-1 Les communes peuvent s'assujettir pour tout ou partie de leur territoire à la loi lorsque l'offre de
+1 La commune de Berne peut s'assujettir pour tout ou partie de son territoire à la loi lorsque l'offre de
 
-logements n'est pas équilibrée par rapport à la demande et au nombre d'emplois.
+logements n'est pas équilibrée par rapport à la demande et au nombre d'emplois. [Teneur du 9. 12. 2009]
 2 L'assujettissement est valable pour une durée de cinq ans au plus et peut, à chaque fois, être prolongée
 
 de deux ans.
@@ -153,8 +153,9 @@ effectuer la démolition débute dans ce cas dès l'entrée en force du permis d
 4 Demeure réservé le permis de démolir de la police des constructions.
 
 Art. 13
+Entrée en vigueur, exécution, durée de validité limitée [Introduit le 9. 12. 2009]
 1 Le Conseil-exécutif fixe la date de l'entrée en vigueur [1. 1. 1976] de la présente loi.
-2 Il est chargé de son exécution. Il édicte les prescriptions d'exécution nécessaires.
+2 La validité de la présente loi est limitée au 31 décembre 2011. [Teneur du 9. 12. 2009]
 
 Berne, 9 septembre 1975
 Au nom du Grand Conseil,
@@ -169,5 +170,7 @@ ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+9.12.2009 L
+ROB 10–73; en vigueur dès le 1. 1. 2011
