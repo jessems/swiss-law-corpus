@@ -1,139 +1,98 @@
 ---
 jurisdiction: "BE"
 number: "168.461"
-title: "Verordnung über die Gebühren der Anwaltskammer"
+title: "Verordnung über die Gebühren der Anwaltsaufsichtsbehörde"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123193/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/253418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22176"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-168.461
-25 octobre 2006
+Ordonnance sur les émoluments de l'autorité de surveillance des avocats \* (OEmoASA)
 
-Ordonnance
-sur les émoluments de la Chambre des avocats
-(OEmoCA)
+du 25.10.2006 (état au 01.01.2011)
+
 Le Conseil-exécutif du canton de Berne,
-vu l’article 20, alinéa 1 de la loi du 28 mars 2006 sur les avocats et les avocates (LA) [RSB 168.11],
+
+vu l’article 20, alinéa 1 de la loi du 28 mars 2006 sur les avocats et les avocates (LA)[^1],
+
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
 arrête:
 
-Art. 1
-Emoluments forfaitaires
-1 La Chambre des avocats du canton de Berne perçoit des émoluments forfaitaires pour ses activités.
-2 Les émoluments forfaitaires comprennent les charges administratives habituelles, telles que frais de
+###### Art. 1 Emoluments forfaitaires
 
-personnel, de locaux, de matériel, des appareils, ainsi que les frais postaux et téléphoniques.
-3 Des émoluments supplémentaires peuvent être perçus pour des recherches, des avis de droit ou
+<sup>1</sup> L’autorité de surveillance des avocats du canton de Berne perçoit des émoluments forfaitaires pour ses activités. \*
 
-d’autres activités particulières.
-Art. 2
-Système de points
-1 Les émoluments sont exprimés en nombre de points
-2 La valeur du point est établie à l’article 4, alinéa 2 de l’ordonnance du 22 février 1995 fixant les
+<sup>2</sup> Les émoluments forfaitaires comprennent les charges administratives habituelles, telles que frais de personnel, de locaux, de matériel, des appareils, ainsi que les frais postaux et téléphoniques.
 
-émoluments de l’administration cantonale (ordonnance sur les émoluments, OEmo) [RSB 154.21].
-3 Pour obtenir le montant de l’émolument exprimé en francs, le nombre de points est multiplié par la
+<sup>3</sup> Des émoluments supplémentaires peuvent être perçus pour des recherches, des avis de droit ou d’autres activités particulières.
 
-valeur du point.
-Art. 3
-Barème
-Les émoluments pour les différentes opérations sont fixés selon le barème suivant:
-Points
-a
+###### Art. 2 Système de points
 
-Inscription au registre des
-100 à 500
-avocats et des avocates ou au
-tableau des avocats et des
-avocates des Etats membres de
-l’UE ou de l’AELE
+<sup>1</sup> Les émoluments sont exprimés en nombre de points
 
-b
+<sup>2</sup> La valeur du point est établie à l’article 4, alinéa 2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les émoluments, OEmo)[^2].
 
-Radiation de l’inscription au
-registre des avocats et des
-avocates ou au tableau des
-avocats et des avocates des
-Etats membres de l’UE ou de
-l’AELE
-1. dans le cas normal
+<sup>3</sup> Pour obtenir le montant de l’émolument exprimé en francs, le nombre de points est multiplié par la valeur du point.
 
-1000 à 5000
+###### Art. 3 Barème
 
-2. en cas de radiation à la
-demande de l’avocat ou de
-l’avocate
+<sup>1</sup> Les émoluments pour les différentes opérations sont fixés selon le barème suivant:
 
-100 à 200
+- a Inscription au registre des avocats et des avocates ou au tableau des avocats et des avocates des Etats membres de l’UE ou de l’AELE: 100 à 500 points
+- b Radiation de l’inscription au registre des avocats et des avocates ou au tableau des avocats et des avocates des Etats membres de l’UE ou de l’AELE
+  - 1. dans le cas normal: 1000 à 5000 points
+  - 2. en cas de radiation à la demande de l’avocat ou de l’avocate: 100 à 200 points
+  - 3. en cas de radiation pour cause de décès: gratuit
+- c Dans les cas concernés par l’article 35, alinéa 1 LA, ainsi que lors de non-lieu dans le cadre d’une procédure disciplinaire: 500 à 5000 points
+- d Renonciation à ouvrir une procédure disciplinaire: 200 à 1000 points
+- e Procédure de libération du secret professionnel: 500 à 2500 points
+- f Procédure de retrait du droit de représenter des tiers en justice à un ou une stagiaire (art. 8, al. 5 LA): 200 à 1000 points
+- g Etablissement d’un extrait du registre ou d’une attestation (y compris dans une langue étrangère): 50 à 200 points
 
-3. en cas de radiation pour cause gratuit
-de décès
+###### Art. 4 Cas particuliers
 
-c
+<sup>1</sup> Pour les affaires exigeant un nombre considérable d’heures de travail, un émolument forfaitaire pouvant représenter au plus le double du montant maximal peut être perçu.
 
-Dans les cas concernés par
-500 à 5000
-l’article 35, alinéa 1 LA, ainsi que
-lors de non-lieu dans le cadre
-d’une procédure disciplinaire
+<sup>2</sup> Si une procédure s’avère sans objet ou si elle est retirée, il est possible de renoncer à percevoir tout ou partie de l’émolument forfaitaire.
 
-d
+###### Art. 5 Droit subsidiaire
 
-Renonciation à ouvrir une
-procédure disciplinaire
+<sup>1</sup> Si la présente ordonnance ne contient pas de disposition spécifique à une certaine situation, l’ordonnance sur les émoluments est applicable.
 
-e
+###### Art. 6 Disposition transitoire
 
-Procédure de libération du secret 500 à 2500
-professionnel
+<sup>1</sup> La réglementation des émoluments prévue par l’ancien droit s’applique aux procédures en suspens devant l’autorité de surveillance des avocats au moment de l’entrée en vigueur de la présente ordonnance. \*
 
-f
+###### Art. 7 Abrogation d’un acte législatif
 
-Procédure de retrait du droit de 200 à 1000
-représenter des tiers en justice à
-un ou une stagiaire (art. 8, al. 5
-LA)
+<sup>1</sup> L’ordonnance du 8 mai 1996 sur les émoluments de la Chambre des avocats (RSB 168.461) est abrogée.
 
-g
+###### Art. 8 Entrée en vigueur
 
-Etablissement d’un extrait du
-registre ou d’une attestation (y
-compris dans une langue
-étrangère).
+<sup>1</sup> La présente ordonnance entre en vigueur en même temps que la loi sur les avocats et les avocates.
 
-200 à 1000
+Berne, le 25 octobre 2006 Au nom du Conseil-exécutif, le président: Luginbühl le chancelier: Nuspliger
 
-50 à 200
+Tableau des modifications par date de décision
 
-Art. 4
-Cas particuliers
-1 Pour les affaires exigeant un nombre considérable d’heures de travail, un émolument forfaitaire pouvant
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Texte législatif | première version | 06-120 |
+| 20.10.2010 | 01.01.2011 | Titre de l'acte législatif | modifié | 10-81 |
+| 20.10.2010 | 01.01.2011 | Art. 1 al. 1 | modifié | 10-81 |
+| 20.10.2010 | 01.01.2011 | Art. 6 al. 1 | modifié | 10-81 |
 
-représenter au plus le double du montant maximal peut être perçu.
-2 Si une procédure s’avère sans objet ou si elle est retirée, il est possible de renoncer à percevoir tout ou
+Tableau des modifications par disposition
 
-partie de l’émolument forfaitaire.
-Art. 5
-Droit subsidiaire
-Si la présente ordonnance ne contient pas de disposition spécifique à une certaine situation, l’ordonnance
-sur les émoluments est applicable.
-Art. 6
-Disposition transitoire
-La réglementation des émoluments prévue par l’ancien droit s’applique aux procédures en suspens
-devant la Chambre des avocats au moment de l’entrée en vigueur de la présente ordonnance.
-Art. 7
-Abrogation d’un acte législatif
-L’ordonnance du 8 mai 1996 sur les émoluments de la Chambre des avocats (RSB 168.461) est abrogée.
-Art. 8
-Entrée en vigueur
-La présente ordonnance entre en vigueur en même temps que la loi sur les avocats et les avocates.
-Berne, le 25 octobre 2006
-Au nom du Conseil-exécutif,
-le président: Luginbühl
-le chancelier: Nuspliger
-Appendice
-25.10.2006 O
-ROB 06–120; en vigueur dès le 1. 1. 2007
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 25.10.2006 | 01.01.2007 | première version | 06-120 |
+| Titre de l'acte législatif | 20.10.2010 | 01.01.2011 | modifié | 10-81 |
+| Art. 1 al. 1 | 20.10.2010 | 01.01.2011 | modifié | 10-81 |
+| Art. 6 al. 1 | 20.10.2010 | 01.01.2011 | modifié | 10-81 |
+
+[^1]: RSB 168.11
+[^2]: RSB 154.21
