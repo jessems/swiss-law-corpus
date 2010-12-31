@@ -1,288 +1,168 @@
 ---
 jurisdiction: "GL"
 number: "III A/5"
-title: "Verordnung über die amtlichen Kosten im Zivil- und Strafprozess"
+title: "Verordnung zu den Kosten im Zivil- und Strafprozess"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/35043/de"
+version: "2011-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20A/5/versions/709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7057"
-format: "pdf"
+format: "lexwork"
 ---
 
 III A/5
-Verordnung über die amtlichen Kosten im Zivil- und
-Strafprozess
-(Vom 12. Februar 1992)
+
+Verordnung zu den Kosten im Zivil- und Strafprozess
+
+(Zivil- und Strafprozesskostenverordnung)
+
+Vom 22.12.2010 (Stand 01.01.2011)
 
 Der Landrat,
-gestützt auf Artikel 74 Absatz 1 des Gesetzes vom 6. Mai 1990 über die
-Gerichtsorganisation des Kantons Glarus1),
+
+gestützt auf Artikel 424 der Schweizerischen Strafprozessordnung (StPO), Artikel 3 der Schweizerischen Jugendstrafprozessordnung (JStPO), Artikel 95 der Schweizerischen Zivilprozessordnung (ZPO) und Artikel 74 des Gerichtsorganisationsgesetzes des Kantons Glarus (GOG)[^1],
+
 verordnet:
 
-I. Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
-1 Die Vermittler, die Strafuntersuchungs- und die gerichtlichen Behörden
-erheben gemäss den nachfolgenden Bestimmungen Gebühren für die amtlichen Kosten des Verfahrens.
-2 Die vorliegende Verordnung findet auch Anwendung bei Tätigkeiten der
-staatlichen Gerichte im Rahmen des Konkordates vom 27. März 1969 über die
-Schiedsgerichtsbarkeit2).
-3 Vorbehalten bleiben bundesrechtliche Vorschriften, die ein kostenloses Verfahren vorschreiben.
+# 1. Zivilprozess
 
-Art. 2
-Amtliche Kosten
-1 Die amtlichen Kosten umfassen:
-a. eine Spruchgebühr;
-b. die Barauslagen;
-c. die Kanzleigebühren.
-2
-Die Strafuntersuchungs- und die gerichtlichen Behörden sind berechtigt,
-die Kanzleigebühren in pauschalierter Form in die Spruchgebühr einzubeziehen.
+###### Art. 1 Bemessung der Gerichtskosten
 
-Art. 3
-Kostenvorschuss
-Die Erhebung von Kostenvorschüssen und Einschreibgebühren richtet sich
-nach den Verfahrensordnungen.
-1) GS III A/2
-2)
+<sup>1</sup> Die Kosten für das Schlichtungsverfahren und den Entscheid (Entscheidgebühr) bemessen sich nach dem Streitwert oder dem sonstigen Interesse der Parteien an der Beurteilung der Angelegenheit sowie nach dem erforderlichen Zeit- und Verwaltungsaufwand.
 
-GS III C/11
+<sup>2</sup> Sie werden in Form von Pauschalen festgesetzt, mit Ausnahme der Kosten der Beweisführung, der Übersetzung und der Vertretung des Kindes gemäss den Artikeln 299 f. ZPO.
 
-1. 7. 2002 – 27
+###### Art. 2 Pauschale für Schlichtungsverfahren
 
-1
+<sup>1</sup> Im Schlichtungsverfahren beträgt die Pauschalgebühr 100 bis 800 Franken.
 
-III A/5
+###### Art. 3 Pauschale für Gerichtsverfahren
 
-Amtliche Kosten im Zivil- und Strafprozess – V
+<sup>1</sup> Im Gerichtsverfahren beträgt die Pauschalgebühr vor jeder Instanz:
 
-II. Spruchgebühren
-Art. 4 *
-Allgemeines
-1
-Die Spruchgebühr richtet sich nach dem Streitwert oder dem sonstigen
-Interesse der Parteien an der Beurteilung der Angelegenheit.
-2 Innerhalb der Gebührenrahmen richtet sich die Gebühr nach der Zahl der
-Verhandlungen und Beratungen, dem Umfang der Akten und sonstigen
-Beweiserhebungen, der beanspruchten Zeit und der Schwierigkeit der zu
-beurteilenden Sachverhalts- und Rechtsfragen.
-Art. 5 *
-Bekräftigung von Vergleichen
-Im Verfahren betreffend Bekräftigung von aussergerichtlichen Vergleichen
-nach Artikel 162 der Zivilprozessordnung beträgt die Gebühr 100 Franken bis
-maximal 1000 Franken.
-Art. 6 *
-Klageschein/Vermittlungsvergleich
-1
-2
+- a. Streitwert bis 30'000 Franken 200 bis 5000 Franken;
+- b. Streitwert bis 100'000 Franken 500 bis 10'000 Franken;
+- c. Streitwert bis 500'000 Franken 1000 bis 25'000 Franken;
+- d. Streitwert bis 1'000'000 Franken 2000 bis 40'000 Franken;
+- e. Streitwert über 1'000'000 Franken 4000 bis 4% des Streitwertes.
 
-Für die Ausstellung eines Klagescheines beträgt die Gebühr 50 Franken.
-Für einen Vermittlungsvergleich wird eine Gebühr von 50 Franken erhoben.
+<sup>2</sup> Bei nicht vermögensrechtlichen Streitigkeiten beträgt die Gebühr höchstens 20'000 Franken.
 
-Art. 7*
-Spruchgebühr in Zivilsachen
-1 Unabhängig vom Streitwert:
-a. In Verfahren ohne bzw. ohne bestimmbaren Streitwert beträgt die Spruchgebühr für einen schriftlich begründeten Sachentscheid 50 Franken bis
-10 000 Franken.
-b. Bei Verfahren in Erbschaftsangelegenheiten kann die Gebühr bis zu
-1 Prozent des Nettonachlasses vor Abzug der Steuern erhöht werden.
-c. Die Gebühr für ein allgemeines Verbot (Rechtbot) beträgt 100 Franken bis
-250 Franken.
-2 Abhängig vom Streitwert:
-Die Spruchgebühr für einen schriftlich begründeten Sachentscheid beträgt
-bei einem Streitwert oder Interessenwert:
+<sup>3</sup> Im summarischen Verfahren beträgt die Gebühr höchstens die Hälfte des Betrages, der sich in Anwendung von Absatz 1 ergibt.
 
-Fr.:
+<sup>4</sup> Wird das Verfahren ohne Anspruchsprüfung erledigt und ist dem Gericht bis dahin noch kein wesentlicher Aufwand erwachsen, kann die Pauschalgebühr unter den jeweiligen Mindestbetrag herabgesetzt werden.
 
-Fr.
+<sup>5</sup> Wird der Entscheid ohne schriftliche Begründung eröffnet und ist diese in der Folge nicht nachzuliefern, ist die Gebühr angemessen zu ermässigen. Die gleichzeitig festzusetzende volle Gebühr darf höchstens das Doppelte der einfachen Gebühr betragen.
 
-Fr.
+###### Art. 4 Schutzschrift
 
-Fr.
+<sup>1</sup> Für die Einreichung und Hinterlegung einer Schutzschrift beträgt die Pauschalgebühr 100 bis 1000 Franken.
 
-1. Klasse über
-1: bis 20 000:
-100 bis 2 000
-2. Klasse über 20 000: bis 50 000:
-750 bis 3 500
-3. Klasse über 50 000: bis 100 000: 1 500 bis 5 000
-4. Klasse über 100 000: bis 500 000: 3 500 bis 15 000
-5. Klasse über 500 000: bis 1000 000: 5 000 bis 20 000
-6. Klasse über 1000 000:
-10 000 bis 2 % des Streitwertes
-2
+<sup>2</sup> Leitet die Gegenpartei innert sechs Monaten das entsprechende Verfahren ein, wird die Gebühr für die Schutzschrift an die Pauschalgebühr für das Verfahren angerechnet.
 
-Amtliche Kosten im Zivil- und Strafprozess – V
+###### Art. 5 Schiedssachen
 
-III A/5
+<sup>1</sup> Die Gerichtsgebühr für die Mitwirkung in Schiedssachen beträgt pauschal 500 bis 20'000 Franken.
 
-3 Besondere Fälle:
+<sup>2</sup> Im Rechtsmittelverfahren gegen Schiedsurteile, bei vorsorglichen und sichernden Massnahmen nach Artikel 183 Absatz 2 des Bundesgesetzes über das Internationale Privatrecht sowie im Anerkennungs- und Vollstreckungsverfahren nach dem New Yorker Übereinkommen über die Anerkennung und Vollstreckung ausländischer Schiedssprüche gelten die ordentlichen Pauschalgebühren für das gerichtliche Verfahren.
 
-a. Es kann die ordentliche Spruchgebühr bis um die Hälfte unter- oder überschritten werden.
-b. Vaterschaftsprozesse einschliesslich Unterhaltsklagen sind der ersten bis
-dritten Klasse zuzuteilen.
-c. Ehescheidungs- und -trennungsprozesse sind der zweiten oder dritten
-Klasse zuzuordnen. Muss strittig über Güterrechtsforderungen oder Ehegattenrenten mit einem Streitwert von mehr als 250 000 Franken entschieden werden, so kommt die betreffende Streitwertklasse zur Anwendung. Hat der Prozess aus anderen Gründen einen besonders grossen
-Umfang angenommen, so kann die vierte Klasse angewendet werden.
-d. In Kollokationsstreitigkeiten ist bei der Klassierung für die Spruchgebühr
-vom Mittel zwischen der mutmasslichen Konkursdividende und der noch
-umstrittenen Forderung auszugehen. Ist lediglich die Rangordnung der
-Forderung streitig, so ist in der Regel die erste Streitwertklasse anzuwenden.
-e. Bei ausserordentlichen Rechtsmitteln beträgt die Spruchgebühr des
-Obergerichtes 250 Franken bis 8000 Franken.
-4 Soweit in prozessleitenden Entscheiden eine Spruchgebühr festgesetzt
-wird, beträgt diese höchstens 50 Prozent der ordentlichen Spruchgebühr.
-5
-Bei Entscheiden, die nur im Dispositiv versandt werden, wird eine einfache
-Spruchgebühr erhoben, die für den Fall gilt, dass keine schriftliche Begründung des Entscheides verlangt wird. Die gleichzeitig festzusetzende volle
-Spruchgebühr für den schriftlich begründeten Entscheid darf höchstens das
-Doppelte der einfachen Spruchgebühr betragen.
-Art. 8 *
-Entscheide nach Artikel 31 Absatz 2 GOG
-Für Vor-, Teil- und Endentscheide, in denen nicht in der Sache entschieden
-wird, werden 20 bis 70 Prozent der ordentlichen Spruchgebühr berechnet.
-Art. 9 *
-Spruchgebühr in Strafsachen
-1 Vor dem Einzelrichter:
+# 2. Strafprozess
 
-Die Spruchgebühr im Uebertretungsstrafverfahren beträgt 30 Franken bis
-500 Franken, im Beschwerdeverfahren 100 Franken bis 3000 Franken.
-2 Vor einem Plenargericht:
-a. Im Verfahren vor einem Plenargericht beträgt die Spruchgebühr:
-– bei Vergehen und Verbrechen 300 Franken bis 10 000 Franken; weist
-ein Fall einen aussergewöhnlichen Umfang auf, so ist das Gericht an
-diese Bemessungsgrenze nicht gebunden;
-– bei Rekursen 80 Franken bis 800 Franken;
-1. 7. 2002 – 27
+###### Art. 6 Bemessung der Verfahrenskosten
 
-3
+<sup>1</sup> Die Kosten werden unter Berücksichtigung des Zeit- und des Verwaltungsaufwands und der wirtschaftlichen Verhältnisse der kostenpflichtigen Person im Rahmen nachstehender Beträge festgesetzt.
 
-III A/5
+<sup>2</sup> Für einfache Fälle können Pauschalgebühren festgelegt werden, die auch die Auslagen abgelten.
 
-Amtliche Kosten im Zivil- und Strafprozess – V
+###### Art. 7 Gebühren für das Untersuchungsverfahren
 
-– bei Ehrverletzungsprozessen 400 Franken bis 5000 Franken, sofern die
-geltend gemachten Schadenersatz- oder Genugtuungsforderungen
-nicht in eine höhere Klasse (Art. 7 Abs. 2) verweisen.
-b. Bei ausserordentlichen Rechtsmitteln beträgt die Spruchgebühr 250
-Franken bis 8000 Franken.
-3 Vor dem Jugendgericht:
-Im Verfahren vor dem Jugendgericht beträgt die Spruchgebühr, sofern eine
-solche überhaupt erhoben wird, 50 Franken bis 500 Franken.
-4 Bei Fallenlassen des Prozesses:
-Wird Fallenlassen des Prozesses beschlossen, so beträgt der Ansatz 20 bis
-70 Prozent der ordentlichen Spruchgebühr.
-5 Vor Verhöramt:
-Für Einstellungsbeschlüsse und -verfügungen sowie für Strafmandate
-beträgt der Ansatz 20 bis 70 Prozent der ordentlichen Spruchgebühr.
-Art. 10 *
-Gebühren in Schuldbetreibung und Konkurs
-1 Massgebend ist die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs.
-2
-Die Wechselprotestgebühren betragen das Zweifache der Zahlungsbefehlsgebühren, zuzüglich der Wegentschädigung nach Artikel 14 der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs.
-3 Im Uebrigen richten sich die Gebühren der richterlichen Behörden und der
-Aufsichtsbehörde nach Artikel 7 dieser Verordnung.
+<sup>1</sup> Im Strafuntersuchungsverfahren betragen die Gebühren:
 
-III. Barauslagen
-Art. 11
-1
+- a. bei Erledigung ohne Untersuchungsverfahren:
+  -  mit Nichtanhandnahmeverfügung: 50 bis 1000 Franken,
+  -  mit Strafbefehl: 50 bis 1500 Franken;
+- b. bei Durchführung des Untersuchungsverfahrens:
+  -  mit Einstellungsverfügung: 100 bis 40'000 Franken,
+  -  mit Strafbefehl: 100 bis 40'000 Franken,
+  -  mit Anklageerhebung: 100 bis 80'000 Franken.
 
-Die Barauslagen umfassen die Kosten für die Uebersetzung fremdsprachiger Eingaben an die und von den hiesigen Behörden, von Dolmetschern,
-Sachverständigen, Zeugen, auswärtigen Behörden und anderen Baraufwendungen wie Publikationen, Kosten im Zusammenhang mit Verhandlungen,
-Einvernahmen, Augenscheinen oder sonstigen Abklärungen ausser Landes.
-2
-Die einem Zeugen zukommende Entschädigung wird durch ein Reglement
-der Verwaltungskommission der Gerichte festgesetzt. Der Zeuge hat
-Anspruch auf angemessene Entschädigung für einen allfälligen Verdienstausfall sowie auf die Reisespesen, wobei sich letztere in der Regel nach den
-Kosten des öffentlichen Verkehrsmittels zu richten haben.
-3 Die Entschädigung an Sachverständige und Uebersetzer wird von der
-Behörde unter Berücksichtigung der eingereichten Honorarrechnungen nach
-pflichtgemässem Ermessen festgesetzt.
-4
+###### Art. 8 Gebühren für das Gerichtsverfahren
 
-Amtliche Kosten im Zivil- und Strafprozess – V
+<sup>1</sup> Im erstinstanzlichen Gerichtsverfahren und im Berufungsverfahren vor Obergericht betragen die Gebühren:
 
-III A/5
+- a. bei Erledigung ohne Urteil 100 bis 5000 Franken;
+- b. bei Erledigung mit Urteil
+  -  durch das Gerichtspräsidium 100 bis 50'000 Franken,
+  -  in der Besetzung mit mehreren Richtern 300 bis 100'000 Franken.
 
-IV. Kanzleigebühren
-Art. 12 *
-Allgemein
-1
-Die Kanzleigebühren betragen:
-a. für eine Vorladung oder das Absagen einer Vorladung pro Partei, Anwalt
-oder Zeuge: 4 Franken;
-erfolgt die Absage auf Veranlassung einer Partei, so können ihr die
-dadurch entstehenden Kosten direkt auferlegt werden;
-b. für Ausfertigungen und Einvernahmen pro Seite: 5 Franken;
-c. für Briefe pro Seite: 8 Franken;
-d. für Fotokopien pro Kopie: 1 Franken;
-e. für Reinschriften von Protokollen pro Arbeitsstunde: 50 Franken;
-f. für die Einsicht der Parteien oder der Versicherer in die Akten rechtskräftig erledigter Verfahren: 30 Franken bis 100 Franken;
-g. für die Einsicht von Versicherern in die Akten hängiger Verfahren, soweit
-zulässig: 30 Franken bis 100 Franken.
-2
-Zusätzlich verrechnet werden können die effektiven Kosten für alle Porti,
-Telefongespräche und Telegramme.
-Art. 13 *
-Vermittler
-Das Vermittleramt bezieht zusätzlich zu den allgemeinen Kanzleigebühren die
-folgenden:
-a. für die Abhaltung einer Vermittlung im Amtslokal, einschliesslich der
-Wartezeit beim Ausbleiben einer Partei: 50 Franken;
-b. für die Abhaltung einer Vermittlung ausserhalb des Amtslokals, einschliesslich allfälliger Fahrspesen und der Wartezeit beim Ausbleiben
-einer Partei: 85 Franken;
-c. bei prozessualer Erledigung eines Vermittlungsbegehrens: 50 Franken;
-d. in Fällen, in denen ein Vermittler einer anderen Gemeinde amten muss,
-beträgt der Zuschlag zu der Gebühr gemäss Buchstabe a oder b, einschliesslich allfälliger Fahrspesen: 25 Franken;
-e. für Vermittlungsbegehren mit einem bezifferten Streitwert ab 50 000 Franken zusätzlich zu den vorstehenden Gebühren einen pauschalen Zuschlag von 50 Franken, bei beziffertem Streitwert ab 100 000 Franken
-einen solchen von 100 Franken.
-Art. 14 *
-Besondere Bemühungen
-Besondere Bemühungen der Kanzlei werden mit 50 Franken pro Stunde verrechnet.
-1. 7. 2002 – 27
+<sup>2</sup> Im Beschwerde- oder Revisionsverfahren vor Obergericht betragen die Gebühren:
 
-5
+- a. bei Erledigung durch das Gerichtspräsidium 100 bis 5000 Franken;
+- b. bei Erledigung in der Besetzung mit mehreren Richtern 300 bis 100'000 Franken.
 
-III A/5
+<sup>3</sup> Im Verfahren vor dem Zwangsmassnahmegericht beträgt die Gebühr 50 bis 5000 Franken.
 
-Amtliche Kosten im Zivil- und Strafprozess – V
+<sup>4</sup> Im Verfahren in Jugendstrafsachen beträgt die Gebühr 20 bis 3000 Franken.
 
-Art. 15
-Strafverfahren
-Im Strafverfahren werden zusätzlich zu den allgemeinen Kanzleigebühren die
-folgenden erhoben:
-a. für Ausschreibungen: 10 Franken;
-b. für einen Strafregisterauszug: 10 Franken.
+# 3. Weitere Bestimmungen
 
-V. Kostenbezug und Verjährung
-Art. 16
-Vollstreckung
-1
+###### Art. 9 Gebühren für andere Entscheide, Verrichtungen usw.
 
-Die pflichtige Partei hat die Kosten binnen 30 Tagen nach Rechnungsstellung zu bezahlen.
-2 Erfolgt innert dieser Frist keine Zahlung, so setzt die Behörde der säumigen
-Partei eine Nachfrist von 14 Tagen an, nach deren Ablauf ein Verzugszins von
-5 Prozent zu entrichten ist.
-Art. 17
-Verjährung
-Kostenforderungen verjähren nach Ablauf von zehn Jahren seit Rechtskraft
-des Entscheides.
+<sup>1</sup> Für andere Entscheide, insbesondere für nachträgliche richterliche Anordnungen, selbstständige Entscheide über Nebenpunkte, sitzungspolizeiliche Massnahmen sowie für besondere Bemühungen, namentlich die Vorlegung oder Zustellung von Akten an private Dritte, beträgt die Gebühr 50 bis 1000 Franken.
 
-VI. Schlussbestimmungen
-Art. 18
-Aufhebung des bisherigen Rechts
-Diese Verordnung hebt die widersprechenden Bestimmungen früherer
-Erlasse auf.
-Art. 19
-Inkrafttreten; Uebergangsrecht
-1 Diese Verordnung tritt auf den 1. März 1992 in Kraft.
-2 Sie gilt für alle Verfahren, welche zum Zeitpunkt des Inkrafttretens noch
-nicht rechtskräftig erledigt sind.
+###### Art. 10 Parteientschädigung und unentgeltliche Rechtspflege
 
-Aenderung der Verordnung:
-LR 7. Nov. 2001
-(SBE 8. Bd. Heft 3 S. 148)
-Art. 4 Abs. 2, 5, 6, 7, 8, 9 Abs. 1, 10, 12 Abs. 1 Bst. f und g, 13 Bst. a – c
-und e (n), 14 in Kraft ab 1. Januar 2002
+<sup>1</sup> Die Voraussetzungen und die Bemessung der Parteientschädigung sowie der unentgeltlichen Rechtspflege richten sich für das Gerichtsverfahren und das Verfahren der Strafverfolgung nach den Verfahrensordnungen des Bundes und den kantonalen Vollzugsbestimmungen hierzu (Art. 76 f. GOG und Art. 20 EG ZPO[^2]).
 
-6
+###### Art. 11 Entschädigung an Zeugen sowie sonstige Dritte (Sachverständige, Auskunftspersonen, Dolmetscher usw.)
+
+<sup>1</sup> Die Entschädigung von Zeugen sowie sonstigen Dritten im Gerichtsverfahren richtet sich nach Artikel 75 GOG sowie dem von der Verwaltungskommission der Gerichte erlassenen Zeugentarif.
+
+<sup>2</sup> Der Regierungsrat regelt die Entschädigung gemäss Absatz 1 im Verfahren der Strafverfolgung; er kann die Tarife der Verwaltungskommission der Gerichte für anwendbar erklären.
+
+###### Art. 12 Inkasso
+
+<sup>1</sup> Die Gerichtskasse betreut das Rechnungswesen und vollstreckt alle von den Gerichten auferlegten Prozesskosten (Art. 54 Abs. 2 GOG i. V. m. Art. 19 Abs. 1 EG ZPO).
+
+<sup>2</sup> Die Schlichtungsbehörden besorgen das Rechnungswesen und die Vollstreckung der von ihnen auferlegten Prozesskosten selbst (Art. 19 Abs. 2 EG ZPO).
+
+<sup>3</sup> Der Regierungsrat bestimmt die zuständigen Stellen für das Rechnungswesen und für die Vollstreckung der im Zusammenhang mit der Tätigkeit der Strafverfolgungsbehörden stehenden finanziellen Leistungen (Verfahrenskosten, Geldstrafen, Bussen usw.); er kann diese Aufgabe der Gerichtskasse übertragen (Art. 54 Abs. 2 GOG i. V. m. Art. 22 EG StPO[^3]).
+
+<sup>4</sup> Die für die Vollstreckung zuständige Stelle kann der kostenpflichtigen Person die Bezahlung der auferlegten Kosten bei dauernder Mittellosigkeit ganz oder teilweise erlassen bzw. stunden; die Kosten können nachträglich eingefordert werden, wenn der kostenpflichtigen Person später die Zahlung zugemutet werden kann.
+
+###### Art. 13 Zahlungsfrist
+
+<sup>1</sup> Die kostenpflichtige Person hat die ihr auferlegten Kosten innert 30 Tagen nach Erhalt der Rechnung zu bezahlen.
+
+<sup>2</sup> Erfolgt innert dieser Frist keine Zahlung, so setzt die Behörde der säumigen Partei eine Nachfrist von 14 Tagen an, nach deren Ablauf ein Verzugszins von 5 Prozent zu entrichten ist.
+
+# 4. Schlussbestimmungen
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+###### Art. 15 Übergangsbestimmungen
+
+<sup>1</sup> Die Übergangsbestimmungen der Verfahrensordnungen des Bundes (Art. 448 ff. StPO und Art. 404 ff. ZPO) kommen bei der Anwendung dieser Verordnung auf im Zeitpunkt des Inkrafttretens rechtshängige Verfahren sinngemäss zur Anwendung.
+
+###### Art. 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 12. Februar 1992 über die amtlichen Kosten im Zivil- und Strafprozess wird mit dem Inkrafttreten dieser Verordnung aufgehoben.
+
+SBE XI/8 534
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.12.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 534 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.12.2010 | 01.01.2011 | Erstfassung | SBE XI/8 534 |
+
+[^1]: GS III A/2
+[^2]: GS III C/1
+[^3]: GS III F/1
