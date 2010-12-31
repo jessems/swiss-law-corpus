@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2010-05-01"
-source: "https://zh.odat.ch/cc/412.311-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/412.311-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -187,11 +187,11 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 # III. Lohn
 
-###### § 14[^3] Einreihung und Lohnklassen
+###### § 14[^3] Einreihung und Lohnkategorien
 
-<sup>1</sup> Die Lehrpersonen werden auf Grund ihrer Anstellung in folgende Lohnkategorien gemäss Anhang eingereiht:
+<sup>1</sup> Die Lehrpersonen werden aufgrund ihrer Anstellung in folgende Lohnkategorien gemäss Anhang eingereiht:
 
-| Kategorie I: | Lehrpersonen auf der Kindergartenstufe;<sup>[^11]</sup> |
+| Kategorie I: | Lehrpersonen in Regelklassen auf der Kindergartenstufe;<sup>[^17]</sup> |
 |---|---|
 | Kategorie II: | Förderlehrpersonen auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik;<sup>[^11]</sup> |
 | Kategorie III: | a. Lehrpersonen in Regel- und Aufnahmeklassen auf der Primarstufe, b. Fachlehrpersonen auf der Primarstufe, c. Förderlehrpersonen und Lehrpersonen in Einschulungs- und Kleinklassen auf der Primarstufe ohne Lehrdiplom in Schulischer Heilpädagogik, d. Förderlehrpersonen auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik;<sup>[^11]</sup> |
@@ -208,18 +208,27 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 Üben Lehrpersonen Unterrichtstätigkeiten verschiedener Lohnkategorien aus, erhalten sie den Lohn anteilmässig.
 
-###### § 16[^3] Einstufung
+###### § 16[^18] Einstufung
 
 <sup>1</sup> Neu in den Schuldienst eintretende Lehrpersonen werden in Stufe 1 eingestuft, sofern nicht die Anrechnung von Unterrichts- und Berufstätigkeiten zu einer höheren Einstufung führt.
 
-| <sup>2</sup>Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden ab dem 22. (Kindergartenstufe), dem 23. (Primarstufe) oder dem 24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis wie folgt angerechnet:<sup>[^17]</sup> a. zu 100% entsprechend dem tatsächlichen Beschäftigungsgrad: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG<sup>[^18]</sup>, an Sonderschulen oder in Sonderschulheimen; b. zu 75% entsprechend dem tatsächlichen Beschäftigungsgrad: anderweitige Unterrichtstätigkeiten oder schulische Therapietätigkeiten mit Schülerinnen und Schülern der Volksschulstufe oder der Sekundarstufe II sowie die Unterrichtstätigkeit in der Lehrerbildung; c. zu 50%: anderweitige Berufstätigkeit, Aus- und Weiterbildung sowie Haus-, Erziehungs- und Betreuungsarbeit. <sup>3</sup>Bei Fachlehrpersonen beginnt die Anrechnung von Tätigkeiten gemäss Abs. 2 lit. a und b nach Ablauf der ordentlichen Dauer der Ausbildung. <sup>4</sup>Unterrichts- und Berufstätigkeiten müssen vor dem Eintritt in den Schuldienst geltend gemacht werden. Spätere Eingaben werden nicht mehr berücksichtigt. <sup>5</sup>Beim Wechsel der Gemeinde oder beim Wiedereintritt in den Zürcher Schuldienst innert dreier Jahre wird die bisherige Einstufung der kantonalen Anstellung übernommen. Lohnwirksame Beschlüsse auf Grund einer Mitarbeiterbeurteilung bleiben gültig. <sup>6</sup>Eine Anrechnung von Tätigkeiten gemäss Abs. 2 erfolgt höchstens bis zur Stufe, in welche die Lehrperson eingestuft wäre, wenn sie während der anrechenbaren Zeit unterrichtet hätte. Fachlehrpersonen und nicht stufengerecht ausgebildete Lehrpersonen werden tiefer eingestuft. Die Bildungsdirektion legt die Einstufungen in einer Tabelle fest. § 17.<sup>[^3]</sup> <sup>1</sup>Lehrpersonen sowie Schulleiterinnen und Schulleiter, die auf Beginn eines Schuljahres angestellt werden, beziehen den Lohn vom 16. August an. Bei der Beendigung des Arbeitsverhältnisses auf Ende eines Schuljahres wird der Lohn bis 15. August ausgerichtet. |
-|---|
+<sup>2</sup> Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden ab dem 22. (Kindergartenstufe), dem 23. (Primarstufe) oder dem 24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis wie folgt angerechnet:
 
-<sup>2</sup>
+- a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG[^19], an Sonderschulen oder in Sonderschulheimen;
+- b. zu 75%: anderweitige Unterrichtstätigkeiten oder schulische Therapietätigkeiten mit Schülerinnen und Schülern der Volksschulstufe oder der Sekundarstufe II sowie die Unterrichtstätigkeit in der Lehrerbildung;
+- c. zu 50%: anderweitige Berufstätigkeit, Aus- und Weiterbildung sowie Haus-, Erziehungs- und Betreuungsarbeit.
 
-*Lohnzahlung*
+<sup>3</sup> Unterrichts- und Berufstätigkeiten müssen vor dem Eintritt in den Schuldienst geltend gemacht werden. Spätere Eingaben werden nicht mehr berücksichtigt.
 
-Bei Anstellung oder Auflösung des Arbeitsverhältnisses im Verlaufe des Schuljahres beginnt oder endet das Anstellungsverhältnis mit dem ersten oder letzten Schultag. Der Lohn wird unter Anrechnung des Schulferienanteils gemäss § 18 ausgerichtet.
+<sup>4</sup> Beim Wechsel der Gemeinde oder beim Wiedereintritt in den Zürcher Schuldienst innert einer Frist von drei Jahren zuzüglich eines Tages wird die bisherige Einstufung der kantonalen Anstellung übernommen. Lohnwirksame Beschlüsse aufgrund einer Mitarbeiterbeurteilung bleiben gültig. Bei einem späteren Wiedereintritt wird mindestens die bisherige Einstufung der kantonalen Anstellung gewährt.
+
+<sup>5</sup> Eine Anrechnung von Tätigkeiten gemäss Abs. 2 erfolgt höchstens bis zur Stufe, in welche die Lehrperson eingestuft wäre, wenn sie während der anrechenbaren Zeit unterrichtet hätte. Fachlehrpersonen und nicht stufengerecht ausgebildete Lehrpersonen werden tiefer eingestuft. Die Bildungsdirektion legt die Einstufungen in einer Tabelle fest.
+
+###### § 17[^3] Lohnzahlung
+
+<sup>1</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die auf Beginn eines Schuljahres angestellt werden, beziehen den Lohn vom 16. August an. Bei der Beendigung des Arbeitsverhältnisses auf Ende eines Schuljahres wird der Lohn bis 15. August ausgerichtet.
+
+<sup>2</sup> Bei Anstellung oder Auflösung des Arbeitsverhältnisses im Verlaufe des Schuljahres beginnt oder endet das Anstellungsverhältnis mit dem ersten oder letzten Schultag. Der Lohn wird unter Anrechnung des Schulferienanteils gemäss § 18 ausgerichtet.
 
 ###### § 18 Schulferienanteil
 
@@ -229,8 +238,8 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>1</sup> Zulagen werden ausgerichtet an:
 
-- a. Lehrpersonen, die auf der Primarstufe zwei- oder mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^19] unterrichten,
-- b. Lehrpersonen, die auf der Sekundarstufe mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^19] unterrichten,
+- a. Lehrpersonen, die auf der Primarstufe zwei- oder mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^20] unterrichten,
+- b. Lehrpersonen, die auf der Sekundarstufe mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^20] unterrichten,
 - c. Handarbeitslehrpersonen mit Unterricht in zwei- oder mehrklassigen Klassen.
 
 <sup>2</sup> Vikarinnen und Vikare erhalten die Zulagen anteilmässig.
@@ -255,35 +264,35 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>3</sup> Die Gemeinde meldet im Einvernehmen mit der Lehrperson, der Schulleiterin oder dem Schulleiter der Bildungsdirektion bis spätestens einen Monat vor Fälligkeit, in welcher Form das Dienstaltersgeschenk bezogen wird.[^3]
 
-§§ 22 und 22 a.[^20]
+§§ 22 und 22 a.[^21]
 
 # IV. Beurteilungsverfahren
 
 ###### § 23 Mitarbeiterbeurteilung
 
-<sup>1</sup> Die Schulpflege führt die Mitarbeiterbeurteilung für alle Lehrpersonen sowie Schulleiterinnen und Schulleiter mindestens alle vier Jahre durch. Bei der Mitarbeiterbeurteilung der Lehrpersonen wirkt die Schulleitung mit. Die Mitarbeiterbeurteilung findet erstmals im Schuljahr statt, in dem die Lehrperson in der Stufe vier oder höher eingestuft ist. Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson auf die Mitarbeiterbeurteilung verzichten.[^3]
+<sup>1</sup> Die Schulpflege führt die Mitarbeiterbeurteilung für alle Lehrpersonen sowie Schulleiterinnen und Schulleiter mindestens alle vier Jahre durch. Bei der Mitarbeiterbeurteilung der Lehrpersonen wirkt die Schulleitung mit. Die Mitarbeiterbeurteilung findet erstmals im Schuljahr statt, in dem die Lehrperson, die Schulleiterin oder der Schulleiter in der Stufe drei oder höher eingestuft ist. Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson, die Schulleiterin oder der Schulleiter auf die Mitarbeiterbeurteilung verzichten.[^18]
 
 <sup>2</sup> Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend» wird spätestens nach einem Jahr überprüft.
 
 <sup>3</sup> Die Schulpflege[^3] kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
 
-###### § 24[^3] Stufenaufstieg, Beförderung und Rückstufung
+###### § 24[^18] Lohnerhöhung und Rückstufung
 
-<sup>1</sup> In den Anlaufstufen wird der Lohn jeweils auf Beginn des Kalenderjahres um eine Stufe erhöht.
+<sup>1</sup> In den Lohnstufen 1 und 2 (Anlaufstufen) wird der Lohn auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 
-<sup>2</sup> In den Erfahrungsstufen wird der Lohn in der Regel jeweils auf Beginn des Kalenderjahres um eine Stufe erhöht. Voraussetzung bildet eine Mitarbeiterbeurteilung mit der Qualifikation «Gut».
+<sup>2</sup> In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht, sofern die Lehrperson in der Mitarbeiterbeurteilung mit «Gut» qualifiziert worden ist. Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle Lohnerhöhung um eine weitere Stufe gewährt werden.
 
-<sup>3</sup> In den Leistungsstufen kann mit der Qualifikation «Sehr gut» eine Beförderung ausgesprochen werden.
+<sup>3</sup> In den Lohnstufen 4, 6, 8, 10 und 13–22 kann mit der Qualifikation «Gut» eine Individuelle Lohnerhöhung um eine Stufe, mit der Qualifikation «Sehr gut» eine solche um eine oder zwei Stufen gewährt werden.
 
-<sup>4</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit «Ungenügend» qualifiziert werden, können durch die Bildungsdirektion auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese beschränkt sich auf die beanstandeten Tätigkeiten.
+<sup>4</sup> Ab Lohnstufe 23 kann mit der Qualifikation «Sehr gut» eine Individuelle Lohnerhöhung um eine Lohnstufe gewährt werden.
 
-###### § 25[^3] Ergänzende Bestimmungen
+<sup>5</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit «Ungenügend» qualifiziert werden, können durch die Bildungsdirektion auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese beschränkt sich auf die beanstandeten Tätigkeiten.
 
-<sup>1</sup> Stufenaufstiege und Beförderungen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
+###### § 25[^18] Ergänzende Bestimmungen
 
-<sup>2</sup> Die Bildungsdirektion legt die Aufteilung der für Stufenaufstiege und Beförderungen zur Verfügung stehenden Lohnsumme fest. Sie kann dabei insbesondere jene Lehrpersonen berücksichtigen, die gegenüber gleichaltrigen Lehrpersonen wesentlich tiefer eingestuft sind.
+<sup>1</sup> Individuelle Lohnerhöhungen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
 
-<sup>3</sup> Der Regierungsrat kann ausnahmsweise und befristet für alle Lehrpersonen sowie Schulleiterinnen und Schulleiter den Stufenaufstieg und die Beförderungen aufschieben oder ganz aussetzen, wenn der gesetzlich vorgeschriebene mittelfristige Ausgleich der Laufenden Rechnung dies gebietet.
+<sup>2</sup> Die Bildungsdirektion erlässt Weisungen über die Aufteilung der für Individuelle Lohnerhöhungen zur Verfügung stehenden Lohnsumme auf die Personen, welche die Voraussetzung nach § 24 Abs. 2–4 erfüllen.
 
 # V. Weitere Rechte und Pflichten
 
@@ -291,7 +300,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>1</sup> Der Unterricht findet in der Regel gemäss Stundenplan statt. Die Schulpflege entscheidet über Gesuche um Abweichung von den Stundenplanzeiten und um Einstellung des Unterrichts ganzer Schulen, die Schulleitung über solche von einzelnen Lehrpersonen. Die Gesuche sind in der Regel spätestens 14 Tage vor der geplanten Abweichung einzureichen.
 
-<sup>2</sup> Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht. Die Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden, sofern die Betreuungszeiten gemäss § 26 Abs. 3 der Volksschulverordnung[^19] gewährleistet sind. In Ausnahmefällen kann die Schulpflege von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
+<sup>2</sup> Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht. Die Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden, sofern die Betreuungszeiten gemäss § 26 Abs. 3 der Volksschulverordnung[^20] gewährleistet sind. In Ausnahmefällen kann die Schulpflege von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 
 <sup>3</sup> Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
@@ -322,17 +331,17 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>2</sup> Der auf den unbezahlten Urlaub entfallende Schulferienanteil gemäss § 18 wird an die Dauer der Lohnsistierung angerechnet.
 
-###### § 29a[^21] Berufspflichtverletzung
+###### § 29a[^22] Berufspflichtverletzung
 
 Werden im Rahmen einer Fachaufsicht Berufspflichtverletzungen festgestellt, kann die Bildungsdirektion die Erlaubnis zur Fortführung oder Aufnahme der Lehrtätigkeit in einer anderen Gemeinde mit Auflagen versehen.
 
-# VI. Besondere Bestimmungen für Schulleitungen[^21]
+# VI. Besondere Bestimmungen für Schulleitungen[^22]
 
 ###### § 29b[^1] Nicht anwendbare Bestimmungen
 
 Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 dieser Verordnung sowie die §§ 132–134 der Vollzugsverordnung zum Personalgesetz[^14] finden auf die Anstellungen der Schulleiterinnen und Schulleiter keine Anwendung.
 
-###### § 29c[^21] Zusatzausbildung
+###### § 29c[^22] Zusatzausbildung
 
 <sup>1</sup> Schulleiterinnen und Schulleiter ohne Zusatzausbildung können für höchstens drei Jahre eingesetzt werden, wenn sie während dieser Zeit die Zusatzausbildung absolvieren.
 
@@ -340,25 +349,23 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 
 <sup>3</sup> Sie kann im Einzelfall andere gleichwertige Ausbildungen oder die Berufserfahrung einer Schulleiterin oder eines Schulleiters als genügende Ausbildung anerkennen.
 
-###### § 29d[^21] Einreihung und Einstufung der Schulleitung
+###### § 29d[^18] Einreihung und Einstufung der Schulleitung
 
-<sup>1</sup> Die Stellen für die Schulleitungen werden in die Lohnklasse 21 gemäss der Personalverordnung[^22] eingereiht.
+<sup>1</sup> Schulleiterinnen und Schulleiter mit entsprechender Zusatzausbildung werden in der Lohnkategorie V gemäss Teil A des Anhangs eingereiht. Ohne Zusatzausbildung werden sie in der Lohnkategorie IV eingereiht.
 
-<sup>2</sup> Besteht eine Einstufung als Lehrperson, wird die entsprechende Stufe in die Kategorie V und von dort betragsmässig in die Lohnklasse 21 übergeführt. Stimmen die Beträge nicht überein, ist der nächsthöhere Betrag der Lohnklasse 21 massgebend.
+<sup>2</sup> Ist eine Schulleiterin oder ein Schulleiter bisher als Lehrperson angestellt, erfolgt der Wechsel in die Lohnkategorie V bzw. IV unter Beibehaltung der bisherigen Einstufung.
 
-<sup>3</sup> Tritt eine Schulleiterin oder ein Schulleiter neu in den Schuldienst ein, wird sie oder er gemäss § 16 eingestuft und gemäss Abs. 2 dieser Bestimmung in die Lohnklasse 21 übergeführt.
+<sup>3</sup> Tritt eine Schulleiterin oder ein Schulleiter neu in den Schuldienst ein, wird sie oder er gemäss Abs. 1 eingereiht und nach § 16 eingestuft.
 
 <sup>4</sup> Ausserschulische berufliche Führungserfahrung wird bei der Einstufung angerechnet.
 
-<sup>5</sup> Schulleiterinnen und Schulleiter ohne Zusatzausbildung werden in der entsprechenden Stufe der Lohnklasse 20 eingestuft.
-
-###### § 29e[^21] Ferien und unbezahlter Urlaub
+###### § 29e[^22] Ferien und unbezahlter Urlaub
 
 <sup>1</sup> Die Schulleiterinnen und Schulleiter beziehen ihre Ferien während der Schulferien.
 
 <sup>2</sup> Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege zuständig.
 
-###### § 29f[^21] Stellvertretung
+###### § 29f[^22] Stellvertretung
 
 <sup>1</sup> Bei längeren Abwesenheiten kann die Schulpflege die Stellvertretung der Schulleitung einer anderen in der entsprechenden Schule tätigen Lehrperson oder einer anderen Schulleitung wie folgt übertragen:
 
@@ -431,235 +438,104 @@ LS 412.100.2 ) ab dem Schuljahr 2008/09, für die Gemeinden der zweiten und drit
 
 <sup>2</sup> Sind die Voraussetzungen für eine höhere Einstufung erfüllt, wird diese auf Beginn des Monats gewährt, der dem Monat des Gesuchseingangs folgt.
 
-# Anhang zur Lehrpersonalverordnung
+# Übergangsbestimmung zur Änderung vom 5. Mai 2010
 
-## A. Lohnskalen[^3]
+(OS 65, 885)
 
-Kategorie I: Lehrpersonen auf der Kindergartenstufe[^11]
+Die bisherigen Stufen 1–3 werden wie folgt aufgehoben:
 
-| Stufe |  | Franken |
-|---|---|---|
-| Leistungsstufen | 30 | 117 728 |
-| 29 | 115 404 |  |
-| 28 | 113 081 |  |
-| 27 | 112 314 |  |
-| 26 | 111 546 |  |
-| 25 | 110 383 |  |
-| 24 | 109 222 |  |
-| 23 | 108 059 |  |
-| 22 | 106 899 |  |
-| 21 | 105 734 |  |
-| 20 | 104 573 |  |
-| 19 | 103 412 |  |
-| Erfahrungsstufen | 18 | 102 251 |
-| 17 | 99 926 |  |
-| 16 | 97 217 |  |
-| 15 | 95 294 |  |
-| 14 | 92 582 |  |
-| 13 | 91 227 |  |
-| 12 | 89 872 |  |
-| 11 | 87 161 |  |
-| 10 | 84 451 |  |
-| 9 | 81 738 |  |
-| 8 | 79 028 |  |
-| 7 | 77 672 |  |
-| 6 | 76 318 |  |
-| 5 | 74 960 |  |
-| Anlaufstufen | 4 | 73 606 |
-| 3 | 70 897 |  |
-| 2 | 68 188 |  |
-| 1 | 65 476 |  |
+- a. Stufen 1 aller Lohnkategorien per 1. Januar 2011,
+- b. Stufen 2 aller Lohnkategorien per 1. Januar 2012,
+- c. Stufen 3 der Lohnkategorien I, II und III per 1. Januar 2013.
 
-Kategorie II: Förderlehrpersonen auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik[^11]
+# Anhang zur Lehrpersonalverordnung[^26]
 
-|  | Stufe | Franken |
-|---|---|---|
-| Leistungsstufen | 30 | 135 317 |
-| 29 | 132 648 |  |
-| 28 | 129 980 |  |
-| 27 | 128 644 |  |
-| 26 | 127 309 |  |
-| 25 | 125 973 |  |
-| 24 | 124 636 |  |
-| 23 | 123 303 |  |
-| 22 | 121 968 |  |
-| 21 | 120 631 |  |
-| 20 | 119 296 |  |
-| 19 | 117 961 |  |
-| Erfahrungsstufen | 18 | 116 624 |
-| 17 | 113 955 |  |
-| 16 | 111 627 |  |
-| 15 | 108 510 |  |
-| 14 | 105 395 |  |
-| 13 | 103 837 |  |
-| 12 | 102 277 |  |
-| 11 | 99 162 |  |
-| 10 | 96 048 |  |
-| 9 | 93 718 |  |
-| 8 | 90 601 |  |
-| 7 | 89 043 |  |
-| 6 | 87 484 |  |
-| 5 | 85 929 |  |
-| Anlaufstufen | 4 | 84 371 |
-| 3 | 81 256 |  |
-| 2 | 78 143 |  |
-| 1 | 75 029 |  |
+## A. Lohnskala
 
-Kategorie III:
+(§§ 14–29 d)
 
-- a. Lehrpersonen an Regel- und Aufnahmeklassen der Primarstufe,
-- b. Fachlehrpersonen auf der Primarstufe,
-- c. Förderlehrpersonen und Lehrpersonen an Einschulungs- und Kleinklassen auf der Primarstufe ohne Lehrdiplom in Schulischer Heilpädagogik,
-- d. Förderlehrpersonen auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik.[^11]
+|  | Stufe | Kategorie I<br>in Franken | Kategorie II<br>in Franken | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
+|---|---|---|---|---|---|---|
+| 2. Lohnmaximum | 27 | 118 081 | 135 723 | 145 010 | 155 105 | 166 062 |
+|  | 26 | 116 916 | 134 385 | 143 578 | 153 575 | 164 422 |
+|  | 25 | 115 750 | 133 046 | 142 147 | 152 046 | 162 782 |
+|  | 24 | 114 586 | 131 708 | 140 716 | 150 515 | 161 143 |
+| 1. Lohnmaximum | 23 | 113 420 | 130 370 | 139 284 | 148 985 | 159 504 |
+|  | 22 | 112 651 | 129 030 | 137 853 | 147 453 | 157 868 |
+|  | 21 | 111 881 | 127 691 | 136 424 | 145 922 | 156 229 |
+|  | 20 | 110 714 | 126 351 | 134 992 | 144 392 | 154 589 |
+|  | 19 | 109 550 | 125 010 | 133 560 | 142 859 | 152 949 |
+|  | 18 | 108 383 | 123 673 | 132 130 | 141 329 | 151 311 |
+|  | 17 | 107 220 | 122 334 | 130 698 | 139 799 | 149 673 |
+|  | 16 | 106 051 | 120 993 | 129 267 | 138 269 | 148 034 |
+|  | 15 | 104 887 | 119 654 | 127 835 | 136 738 | 146 395 |
+|  | 14 | 103 722 | 118 315 | 126 407 | 135 207 | 144 758 |
+|  | 13 | 102 558 | 116 974 | 124 975 | 133 678 | 143 118 |
+|  | 12 | 101 392 | 115 636 | 123 544 | 132 147 | 141 479 |
+|  | 11 | 100 226 | 114 297 | 122 112 | 130 617 | 139 839 |
+|  | 10 | 97 509 | 111 962 | 118 772 | 127 045 | 136 017 |
+|  | 9 | 95 580 | 108 836 | 115 433 | 123 472 | 132 191 |
+|  | 8 | 92 860 | 105 711 | 112 095 | 119 899 | 128 369 |
+|  | 7 | 90 142 | 102 584 | 109 547 | 116 329 | 124 546 |
+|  | 6 | 87 422 | 99 459 | 106 208 | 112 758 | 120 721 |
+|  | 5 | 84 704 | 96 336 | 102 868 | 109 977 | 116 898 |
+|  | 4 | 81 983 | 93 999 | 99 530 | 106 404 | 113 076 |
+|  | 3 | 79 265 | 90 873 | 96 191 | 102 836 | 110 040 |
+| Anlaufstufen | 2 | 76 547 | 87 746 | 93 641 | 99 262 | 106 218 |
+|  | 1 | 73 828 | 84 624 | 90 302 | 95 690 | 102 393 |
+|  | alt 3<sup>[^27]</sup> | 71 110 | 81 500 | 86 963 |  |  |
+|  | alt 2<sup>[^28]</sup> | 68 393 | 78 377 | 83 627 | 92 116 | 98 570 |
+|  | alt 1<sup>[^29]</sup> | 65 672 | 75 254 | 80 287 | 88 544 | 94 745 |
 
-|  | Stufe | Franken |
-|---|---|---|
-| Leistungsstufen | 30 | 144 576 |
-| 29 | 141 722 |  |
-| 28 | 138 867 |  |
-| 27 | 137 441 |  |
-| 26 | 136 016 |  |
-| 25 | 134 588 |  |
-| 24 | 133 161 |  |
-| 23 | 131 735 |  |
-| 22 | 130 307 |  |
-| 21 | 128 880 |  |
-| 20 | 127 453 |  |
-| 19 | 126 029 |  |
-| Erfahrungsstufen | 18 | 124 601 |
-| 17 | 121 747 |  |
-| 16 | 118 417 |  |
-| 15 | 115 088 |  |
-| 14 | 111 760 |  |
-| 13 | 110 491 |  |
-| 12 | 109 219 |  |
-| 11 | 105 890 |  |
-| 10 | 102 560 |  |
-| 9 | 99 232 |  |
-| 8 | 95 903 |  |
-| 7 | 94 633 |  |
-| 6 | 93 361 |  |
-| 5 | 91 697 |  |
-| Anlaufstufen | 4 | 90 032 |
-| 3 | 86 703 |  |
-| 2 | 83 377 |  |
-| 1 | 80 047 |  |
-
-Kategorie IV:
-
-- a. Lehrpersonen an Regel- und Aufnahmeklassen der Sekundarstufe,
-- b. Fachlehrpersonen auf der Sekundarstufe,
-- c. Förderlehrpersonen und Lehrpersonen an Einschulungs- und Kleinklassen auf der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik,
-- d. Förderlehrpersonen und Lehrpersonen an Kleinklassen auf der Sekundarstufe ohne Lehrdiplom in Schulischer Heilpädagogik.
-
-|  | Stufe | Franken |
-|---|---|---|
-| Leistungsstufen | 29 | 154 641 |
-| 28 | 151 591 |  |
-| 27 | 148 539 |  |
-| 26 | 147 012 |  |
-| 25 | 145 486 |  |
-| 24 | 143 960 |  |
-| 23 | 142 432 |  |
-| 22 | 140 906 |  |
-| 21 | 139 381 |  |
-| 20 | 137 855 |  |
-| 19 | 136 329 |  |
-| Erfahrungsstufen | 18 | 134 803 |
-| 17 | 133 278 |  |
-| 16 | 130 226 |  |
-| 15 | 126 665 |  |
-| 14 | 123 103 |  |
-| 13 | 121 323 |  |
-| 12 | 119 540 |  |
-| 11 | 115 981 |  |
-| 10 | 112 421 |  |
-| 9 | 109 648 |  |
-| 8 | 106 086 |  |
-| 7 | 104 308 |  |
-| 6 | 102 528 |  |
-| 5 | 100 746 |  |
-| Anlaufstufen | 4 | 98 965 |
-| 3 | 95 404 |  |
-| 2 | 91 840 |  |
-| 1 | 88 279 |  |
-
-Kategorie V: Förderlehrpersonen und Lehrpersonen an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik
-
-|  | Stufe | Franken |
-|---|---|---|
-| Leistungsstufen | 29 | 165 565 |
-| 28 | 162 295 |  |
-| 27 | 159 027 |  |
-| 26 | 157 396 |  |
-| 25 | 155 762 |  |
-| 24 | 154 127 |  |
-| 23 | 152 492 |  |
-| 22 | 150 858 |  |
-| 21 | 149 225 |  |
-| 20 | 147 591 |  |
-| 19 | 145 957 |  |
-| Erfahrungsstufen | 18 | 144 325 |
-| 17 | 142 690 |  |
-| 16 | 139 421 |  |
-| 15 | 135 610 |  |
-| 14 | 131 796 |  |
-| 13 | 129 889 |  |
-| 12 | 127 985 |  |
-| 11 | 124 173 |  |
-| 10 | 120 360 |  |
-| 9 | 116 548 |  |
-| 8 | 112 738 |  |
-| 7 | 111 224 |  |
-| 6 | 109 711 |  |
-| 5 | 107 804 |  |
-| Anlaufstufen | 4 | 105 900 |
-| 3 | 102 087 |  |
-| 2 | 98 275 |  |
-| 1 | 94 462 |  |
-
-## B. Zulagen, Ansätze[^3]
+## B. Zulagen, Ansätze[^26]
 
 <sup>1</sup> Es werden folgende Zulagen ausgerichtet:
 
-- a. An Lehrpersonen, die auf der Primarstufe zweiklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^19] unterrichten, und an Lehrpersonen, die auf der Sekundarstufe mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^19] unterrichten, jährlich Fr. 3329,
-- b. an Lehrpersonen, die auf der Primarstufe mindestens dreiklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung[^19] unterrichten, jährlich Fr. 6658,
-- c. an Handarbeitslehrpersonen mit Unterricht an zwei- oder mehrklassigen Klassen, je Jahreslektion Fr. 118.90.
+- a. An Lehrpersonen, die auf der Primarstufe zweiklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung unterrichten, und an Lehrpersonen, die auf der Sekundarstufe mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung unterrichten, jährlich Fr. 3339,
+- b. an Lehrpersonen, die auf der Primarstufe mindestens dreiklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung unterrichten, jährlich Fr. 6678,
+- c. an Handarbeitslehrpersonen mit Unterricht an zwei- oder mehrklassigen Klassen, je Jahreslektion Fr. 119.25.
 
 <sup>2</sup> Vikarinnen und Vikare erhalten die Zulagen anteilmässig.
 
-## C. Vikariate, Lektionenansatz[^3]
+## C. Vikariate, Lektionenansatz[^26]
 
-| <sup>1</sup>Der Lohn der Vikarinnen und Vikare mit Lehrdiplom beträgt pro Unterrichtslektion bei Anstellung als: a.<sup>[^11]</sup> Lehrperson auf der Kindergartenstufe (Betrag pro Stunde) | Fr. 76.63 |
-|---|---|
-| b.<sup>[^11]</sup> Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik (Betrag pro Stunde) | Fr. 72.13 |
-| c.<sup>[^11]</sup> Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik (Betrag pro Stunde) | Fr. 76.95 |
-| d. Lehrperson und Fachlehrperson an 1.–3. Regelklassen der Primarstufe | Fr. 74.30 |
-| e. Lehrperson und Fachlehrperson an 4.–6. Regelklassen der Primarstufe | Fr. 76.95 |
-| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | Fr. 76.95 |
-| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | Fr. 76.95 |
-| h. Förderlehrperson und Lehrperson an Einschulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | Fr. 84.86 |
+<sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten folgenden Lohn:
 
-- i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe Fr. 84.86
-- j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe Fr. 84.86
-- k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe Fr. 84.86
-- l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik Fr. 90.81
+| Anstellung | Lohn pro Unterrichtslektion in Franken |  |  |
+|---|---|---|---|
+| Jahr 2011 | Jahr 2012 | ab Jahr 2013 |  |
+| a. Lehrperson in Regelklassen auf der Kindergartenstufe | 80.08\* | 83.27\* | 86.45\* |
+| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik | 75.39 | 78.39 | 81.39 |
+| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik | 80.44 | 83.64 | 86.86 |
+| d. Lehrperson und Fachlehrperson an 1.–3. Regelklassen der Primarstufe | 77.66 | 80.76 | 83.86 |
+| e. Lehrperson und Fachlehrperson an 4.–6. Regelklassen der Primarstufe | 80.44 | 83.64 | 86.86 |
+| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 80.44 | 83.64 | 86.86 |
+| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 80.44 | 83.64 | 86.86 |
+| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 88.60 | 92.04 | 92.04 |
+| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 88.60 | 92.04 | 92.04 |
+| j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 88.60 | 92.04 | 92.04 |
+| k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 88.60 | 92.04 | 92.04 |
+| l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 94.81 | 98.49 | 98.49 |
+
+\*Lohn pro Unterrichtsstunde
 
 <sup>2</sup> Vikarinnen und Vikare ohne Lehrdiplom erhalten 80% des Lektionenansatzes gemäss Abs. 1
 
 <sup>3</sup> Die Pensenreduktion gemäss § 9 wird anteilmässig berücksichtigt.
 
-## D. Lohnskalen der Studierenden der praxisbegleiteten Studiengänge[^3]
+## D. Lohnskalen der Studierenden der praxisbegleiteten Studiengänge[^26]
 
-| Primarstufe Alter bei Beginn des praxisbegleiteten Studienteils | Jahresgrundlohn (in Franken) |
+Primarstufe
+
+| Alter bei Beginn des praxisbegleiteten Studienteils | Jahresgrundlohn (in Franken) |
 |---|---|
-| 29–35 Jahre | 81 029 |
-| 36–42 Jahre | 84 025 |
-| Ab 43 Jahren | 86 314 |
+| 29–35 Jahre | 89 577 |
+| 36–42 Jahre | 95 587 |
+| Ab 43 Jahren | 100 886 |
 | Sekundarstufe Alter bei Beginn des praxisbegleiteten Studienteils | Jahresgrundlohn (in Franken) |
-| 30–36 Jahre | 89 068 |
-| 37–43 Jahre | 92 273 |
-| Ab 44 Jahren | 95 478 |
+| 30–36 Jahre | 95 763 |
+| 37–43 Jahre | 101 483 |
+| Ab 44 Jahren | 107 909 |
 
 [^1]: Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft seit 1. Mai 2008.
 [^2]: OS 56, 309.
@@ -677,14 +553,20 @@ Kategorie V: Förderlehrpersonen und Lehrpersonen an Kleinklassen der Sekundarst
 [^14]: LS 177.111.
 [^15]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
 [^16]: Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August 2001.
-[^17]: Fassung gemäss RRB vom 24. März 2010 (OS 65, 187; ABl 2010, 489). In Kraft seit 1. Mai 2010.
-[^18]: LS 412.100.
-[^19]: LS 412.101.
-[^20]: Aufgehoben durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 31. Dezember 2007.
-[^21]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 16. August 2007.
-[^22]: LS 177.11.
+[^17]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^18]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 882; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
+[^19]: LS 412.100.
+[^20]: LS 412.101.
+[^21]: Aufgehoben durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 31. Dezember 2007.
+[^22]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 16. August 2007.
 [^23]: Eingefügt durch RRB vom 23. Juli 2003 (OS 58, 184). In Kraft seit 16. August 2004.
 [^24]: LS 414.41.
 [^25]: Vom Kantonsrat genehmigt am 25. September 2000.
-[^26]: Fassung gemäss RRB vom 6. September 2000 (OS 56, 323). In Kraft seit 1. Oktober 2000.
-[^27]: Wortlaut siehe Anhang.
+[^26]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1001; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^27]: Aufgehoben per 1. Januar 2013 durch Übergangsbestimmung vom 5. Mai 2010 (OS 65, 885; ABl 2010, 2623).
+[^28]: Aufgehoben per 1. Januar 2012 durch Übergangsbestimmung vom 5. Mai 2010 (OS 65, 885; ABl 2010, 2623).
+[^29]: Aufgehoben per 1. Januar 2011 durch Übergangsbestimmung vom 5. Mai 2010 (OS 65, 885; ABl 2010, 2623).
+[^30]: LS 177.11.
+[^31]: Fassung gemäss RRB vom 6. September 2000 (OS 56, 323). In Kraft seit 1. Oktober 2000.
+[^32]: Wortlaut siehe Anhang.
+[^33]: Fassung gemäss RRB vom 24. März 2010 (OS 65, 187; ABl 2010, 489). In Kraft seit 1. Mai 2010.
