@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.512"
 title: "Verordnung über das Ordnungsbussenverfahren"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/4966/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1353"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 über das Ordnungsbussenverfahren
 (Ordnungsbussenverfahrenverordnung, OBVV)
-Vom 14. November 2007 (Stand 1. Januar 2010)
+Vom 14. November 2007 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 199 des Gesetzes über die Strafrechtspflege (Strafprozessordnung,
-StPO) vom 11. November 1958 1)
+gestützt auf § 38 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung
+(EG StPO) vom 16. März 2010 1), 2)
 beschliesst:
 § 1
 Grundsatz
@@ -49,8 +49,10 @@ bezahlt werden kann. Mit der Bezahlung wird die Busse rechtskräftig.
 1
 
 1)
+2)
 
-SAR 251.100
+SAR 251.200
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
 AGS 2007 S. 543
 
@@ -139,35 +141,8 @@ Zur Erfassung von Widerhandlungen im ruhenden Verkehr sind die Angehörigen
 der Kantonspolizei und die Polizeikräfte der Gemeinden sowie deren polizeiliche
 Assistentinnen und Assistenten berechtigt, in Zivil Ordnungsbussen zu erheben.
 3
-Bei Nichtbezahlung der Ordnungsbusse ist bei den nachfolgend aufgeführten
-Tatbeständen das im Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom
-19. Dezember 1978 2) geregelte Strafbefehlsverfahren des Gemeinderats als
-ordentliches Verfahren anzuwenden:
-a)
-Übertretungen
-von
-Strassenverkehrsvorschriften
-durch
-Motorfahrradfahrerinnen und Motorfahrradfahrer sowie durch Radfahrerinnen
-und Radfahrer,
-b)
-Übertretungen von Strassenverkehrsvorschriften durch Benützerinnen und
-Benützer von fahrzeugähnlichen Geräten sowie durch Fussgängerinnen und
-Fussgänger,
-c)
-das vorschriftswidrige, jedoch nicht verkehrsgefährdende Parkieren von
-Motorfahrzeugen innerorts.
+… 2)
 1
-
-1)
-2)
-
-SR 311.0
-SAR 171.100
-
-3
-
-991.512
 
 § 10
 Publikation und Inkrafttreten
@@ -183,7 +158,13 @@ HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-4
+1)
+2)
+
+SR 311.0
+Aufgehoben am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
+
+3
 
 Anhang 1
 
