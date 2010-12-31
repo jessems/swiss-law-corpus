@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "900.110"
 title: "Regolamento di applicazione della Legge per l’innovazione economica"
 lang: "it"
-version: "2004-11-19"
-source: "https://www.lexfind.ch/tolv/119769/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119772/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21702"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ richiamata la Legge per l’innovazione economica del 25 giugno 1997
 d e c r e t a :
 CAPITOLO I
 Campo di applicazione
-Iniziative economiche innovative (art. 2, lett. a L-inn)
+Iniziative economiche innovative
+(art. 2, lett. a L-inn)
 1Sono considerate iniziative economiche innovative, la realizzazione di prodotti o servizi che
 Art. 1
 vengono immessi per la prima volta nel mercato con successo di ritorno d’investimento o di ricadute
@@ -42,7 +43,8 @@ realizzazione di un’innovazione ai sensi delle lettere a) e b);
 2Non sono considerate innovazioni le sole modiﬁche estetiche di prodotto, processo o organizzazione,
 nonché le varianti di prodotto, processo o organizzazione che non contengono delle modiﬁche sostanziali
 nel modo di utilizzo o nella concezione tecnica.
-Aziende di terziario avanzato (art. 3, lett. b L-inn)
+Aziende di terziario avanzato
+(art. 3, lett. b L-inn)
 1Sono considerate aziende attive del terziario avanzato le aziende, che in particolare hanno
 Art. 2
 funzioni connesse con l’innovazione nella produzione industriale, e che concepiscono un nuovo servizio
@@ -67,9 +69,9 @@ immobiliari.
 2Sono considerati investimenti immateriali quelli che servono ad acquisire le conoscenze necessarie allo
 sviluppo di nuovi prodotti e al miglioramento qualitativo di prodotti, di processi di produzione e la relativa
 organizzazione aziendale.
+
 Entrano in considerazione segnatamente:
 a) l’acquisto di brevetti e di licenze;
-
 b) le ricerche e lo sviluppo;
 c) gli studi di mercato e di fattibilità tecnica connessi con un progetto di innovazione;
 d) la fabbricazione del prototipo;
@@ -122,7 +124,8 @@ immediata dell’agevolazione fiscale.
 4L’agevolazione ﬁscale può essere concessa cumulativamente con il sussidio previsto dall’art. 5 della
 Legge.
 5La Divisione delle contribuzioni esprime un preavviso per tutte le agevolazioni fiscali cantonali.
-Agevolazioni fiscali comunali (art. 6 cpv. 2 L-inn)
+Agevolazioni fiscali comunali
+(art. 6 cpv. 2 L-inn)
 [1]
 1
 Art. 9
@@ -131,18 +134,21 @@ esoneri totali o parziali dal pagamento delle imposte comunali sul capitale e su
 una decisione di promovimento del Cantone, a condizione che siano rispettate le condizioni di cui all’art. 6
 del presente Regolamento.
 2
+
+2
+
 La proposta del Municipio, prima della presentazione del relativo messaggio al legislativo comunale, deve
 essere sottoposta alla Sezione della promozione economica (in seguito: Sezione) per autorizzazione.
 3
 L’autorizzazione non è necessaria se il Cantone ha concesso un’uguale agevolazione per le imposte
-
 cantonali.
 4
 La Sezione sente il parere della Sezione degli enti locali per veriﬁcare l’incidenza della misura sulle ﬁnanze
 comunali e sul fondo di compensazione.
 CAPITOLO III
 Misure indirette
-Zone industriali (art. 8 e 9 L-inn)
+Zone industriali
+(art. 8 e 9 L-inn)
 [2]
 1
 Art. 10
@@ -154,24 +160,63 @@ dei privati e dalla decisione di realizzazione delle infrastrutture.
 Le richieste sono da completare con eventuali ulteriori informazioni chieste dalla Sezione.
 3
 La Sezione può vincolare il sostegno al tipo di insediamenti previsti.
+Azioni promozionali
+(art. 10 cpv. 1 L-inn)
 [3]
-Azioni promozionali (art. 10 L)
+a) definizione
 [4]
+1
 Art. 11
 Sono considerate azioni promozionali in favore di attività economiche quelle intraprese o
 sostenute dallo Stato al ﬁne di interessare gli investitori al Cantone Ticino come possibile luogo di
 insediamento di attività economiche.
-Art. 12
-
-…
-
+2
+È in particolare considerata azione promozionale la partecipazione di aziende e di associazioni di categoria
+a fiere specialistiche nazionali ed internazionali.
+b) forma e importo del sussidio
 [5]
+Art. 12
+Possono essere sussidiate:
+a)
+la partecipazione a ﬁere specialistiche nazionali ed internazionali nella misura del 50% delle spese
+computabili con un contributo a fondo perso complessivo massimo di fr. 20'000.– per anno civile,
+indipendentemente dal numero di domande;
+b) azioni promozionali di cui all’art. 11 cpv. 1 nella misura stabilita di volta in volta dalla Sezione.
+c) domanda di sussidio
+[6]
+Art. 12a
+Chi intende beneﬁciare del sussidio di cui all’art. 11 cpv. 2 è tenuto a presentare alla Sezione
+una domanda scritta di sussidio per singola partecipazione in un termine da 30 giorni a 1 anno prima
+dell’evento.
+d) costi computabili
+[7]
+Art. 12b
+Per la partecipazione a ﬁere specialistiche nazionali ed internazionali sono considerate spese
+computabili:
+a) la tassa di partecipazione alla fiera;
+b) l’affitto dell’area espositiva;
+c) le spese per la realizzazione o l’affitto dello stand.
+e) ordine di attribuzione
+[8]
+Art. 12c
+Le domande di sussidio sono considerate secondo l’ordine d’entrata sino ad esaurimento del
+credito di finanziamento stanziato per l’anno corrente.
+f) consuntivo e versamento
+[9] 1
+Art. 12d
+Il consuntivo di spesa deve pervenire alla Sezione entro 60 giorni dalla chiusura della ﬁera e
+di regola entro il 30 novembre dello stesso anno. Eventuali eccezioni sono preventivamente concordate con
+la Sezione.
+2
+Il versamento del contributo è esigibile nel momento in cui i consuntivi di spesa sono approvati dalla
+Sezione. Non sono versati acconti.
 
 Riferimento cantonale (art. 10 cpv. 2 L-inn)
-[6] 1
+[10]
+1
 Art. 13
-La Sezione funge da centro di riferimento e di intermediazione tra i promotori esterni e i servizi
-cantonali interessati nelle procedure relative alla realizzazione di progetti innovativi.
+La Sezione funge da centro di riferimento e di intermediazione tra i promotori esterni e i
+servizi cantonali interessati nelle procedure relative alla realizzazione di progetti innovativi.
 2
 La Sezione coordina l’esame delle istanze relative a iniziative economiche e ne promuove un celere
 esame da parte dei servizi cantonali.
@@ -182,7 +227,8 @@ Art. 14
 e sviluppo economico, possono di regola essere sussidiati i costi per progetti innovativi e "non proﬁt"
 tendenti a favorire la collaborazione tra aziende.
 2La percentuale massima del sussidio è fissata al 25%.
-Riqualifica professionale (art. 11 L-inn )
+Riqualifica professionale
+(art. 11 L-inn )
 1Nell’ambito di un progetto di innovazione economica può essere concesso un contributo
 Art. 15
 finanziario (bonus) alla riqualifica professionale dei dipendenti in azienda.
@@ -200,25 +246,27 @@ presentando un piano di formazione dettagliato.
 7Il sussidio viene versato al termine del periodo di formazione su presentazione di un attestato del datore di
 lavoro.
 Autoimprenditorialità
-a) generalità (art. 12, cpv 1 e 3 L-inn)
+a) generalità
+(art. 12, cpv 1 e 3 L-inn)
 1Sono considerate iniziative di autoimprenditorialità che realizzano gli scopi della presente
 Art. 16
 Legge:
 a) i progetti di attività indipendente, di carattere innovativo, presentati da uno o più promotori con sede nel
 Cantone ed affiliati come indipendenti presso una cassa di compensazione AVS;
-
 b) la ripresa da parte di collaboratori del capitale sociale di un’azienda innovativa attiva nel Cantone.
 2Le domande di sussidio devono essere presentate dal richiedente corredate da un piano dell’attività.
-b) fideiussione (art. 12 cpv. 2 L-inn)
+b) fideiussione
+(art. 12 cpv. 2 L-inn)
 1
 Art. 17
 Per i progetti di autoimprenditorialità deﬁniti ai sensi dell’art. 16 del presente regolamento, la
-[7]
+[11]
 Sezione può concedere una fideiussione semplice a garanzia di eventuali perdite.
 2
 La ﬁdeiussione ha una durata massima di 8 anni e riguarda l’eventuale perdita sull’investimento materiale
 e immateriale del progetto.
-c) sussidio oneri sociali (art. 12, cpv 4 L-inn)
+c) sussidio oneri sociali
+(art. 12, cpv 4 L-inn)
 1Per i progetti di autoimprenditorialità deﬁniti ai sensi dell’art. 16 del presente Regolamento
 Art. 18
 possono essere concessi aiuti finanziari a copertura degli oneri sociali obbligatori (AVS/AI/IPG).
@@ -228,19 +276,20 @@ del trimestre che segue la decisione.
 4In caso di cessazione dell’attività, decade immediatamente il diritto al sussidio.
 CAPITOLO IV
 Competenze e norme procedurali
+
 Competenze
 Art. 19
 
 1
 
 La Sezione è l’autorità che applica il presente regolamento e alla quale sono demandate le
-[8]
+[12]
 competenze attribuite dalla legge al Consiglio di Stato.
 2
 Restano riservate le competenze Comunali.
 
 Organi consultivi (art. 23 L-inn)
-[9]
+[13]
 Art. 20
 La Sezione può avvalersi della collaborazione di altri organi del Cantone per l’applicazione
 della legge, nonché di consulenze specifiche esterne.
@@ -253,12 +302,12 @@ richiedenti.
 2
 La Commissione è composta al massimo da 9 membri, specialisti dei vari settori economici, ed è
 presieduta dal direttore del Dipartimento delle finanze e dell’economia.
-[10]
+[14]
 3
 La commissione può avvalersi di esperti esterni, previa autorizzazione della Sezione.
 Modalità di presentazione delle domande
 (art. 25 L-inn)
-[11]
+[15]
 Art. 22
 La Sezione deﬁnisce le modalità di presentazione delle domande per l’ottenimento di aiuti
 finanziari.
@@ -272,10 +321,10 @@ Possono essere considerate tempestive anche le richieste di aiuto se, per loro n
 immateriali hanno dovuto essere eseguiti prima dell’inoltro della domanda.
 3
 In casi particolari la Sezione può autorizzare l’inizio anticipato alla realizzazione degli investimenti
-[12]
+[16]
 impregiudicata la decisione di concedere l’aiuto richiesto o sull’estensione del medesimo.
 Norme particolari (art. 25 L-inn)
-[13]
+[17]
 Art. 24
 Ogni modiﬁca di un progetto approvato o in via di approvazione deve essere notiﬁcata alla
 Sezione; modifiche sostanziali comportano una nuova decisione.
@@ -284,8 +333,7 @@ Ipoteca legale (art. 28 L-inn)
 Art. 25
 Se il tipo di attività può implicare danni ambientali, la Sezione, stanziati i sussidi, fa iscrivere a
 registro fondiario un’ipoteca legale ai sensi dell’art. 836 del CC, con l’indicazione del suo ammontare
-
-[14]
+[18]
 massimo.
 2
 L’ipoteca legale è di grado prevalente rispetto ai diritti di pegno convenzionali. Su richiesta motivata, il
@@ -293,10 +341,10 @@ Consiglio di Stato può concedere la postergazione dell’ipoteca.
 CAPITOLO V
 Norme finali e transitorie
 Norma transitoria
+[19]
 Art. 26
-Le richieste presentate prima dell’entrata in vigore del presente Regolamento vengono
-esaminate sulla base della Legge sul promovimento dell’industria e dell’artigianato industriale, del 27
-maggio 1986 e del relativo Regolamento di applicazione.
+L e domande di sussidio per la partecipazione a ﬁere specialistiche di cui all’art. 11 cpv. 2
+devono essere inoltrate nel corso del 2011 per il programma fieristico del 2012.
 Abrogazione
 Art. 27
 E’abrogato il Regolamento di applicazione della Legge sul promovimento dell’industria e
@@ -311,29 +359,41 @@ Pubblicato nel BU 1998, 19
 [1]
 [2]
 [3]
-[4]
-[5]
-[6]
-[7]
-[8]
-[9]
-[10]
-[11]
-[12]
-[13]
-[14]
 
 Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
 Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
-Nota marginale modificata dal R 6.11.2002; in vigore dall’8.11.2002 - BU 2002, 392.
-Art. modificato dal R 6.11.2002; in vigore dall’8.11.2002 - BU 2002, 392.
-Art. abrogato dal R 6.11.2002; in vigore dall’8.11.2002 - BU 2002, 392.
+
+Nota marginale modiﬁcata dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509; precedente modiﬁca: BU
+2002, 392.
+[4]
+Art. modificato dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509; precedente modifica: BU 2002, 392.
+[5]
+Art. reintrodotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509; precedente modifica: BU 2002, 392.
+[6]
+Art. introdotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
+[7]
+Art. introdotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
+[8]
+Art. introdotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
+[9]
+Art. introdotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
+[10]
 Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[11]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[12]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[13]
 Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[14]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[15]
 Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[16]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[17]
 Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[18]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
+[19]
+Art. modificato dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
