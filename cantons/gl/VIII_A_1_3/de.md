@@ -1,300 +1,227 @@
 ---
 jurisdiction: "GL"
 number: "VIII A/1/3"
-title: "Verordnung über die spitalexterne Kranken- und Gesundheitspflege"
+title: "Verordnung über die ambulante Langzeit- und Gesundheitspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/35559/de"
+version: "2011-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/3/versions/1770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7137"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-1997
-
 VIII A/1/3
 
-Verordnung über die spitalexterne Kranken- und
-Gesundheitspflege
-(Spitex-Verordnung)
-(Vom 23. April 1997)
+Verordnung über die ambulante spitalexterne Kranken- und Gesundheitspflege
+
+Vom 22.12.2010 (Stand 01.01.2011)
 
 Der Landrat des Kantons Glarus,
-gestützt auf die Artikel 3 Absatz 1 und 31a – 31c des Gesetzes vom 5. Mai
-1963 über das Gesundheitswesen1),
+
+gestützt auf die *Artikel 5 Buchstabe c* und 19 des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz)[^1] sowie die Artikel 33a, 33c und 33d des Einführungsgesetzes vom 7. Mai 2006 zum Bundesgesetz über die Krankenversicherung (EG KVG)[^2],
+
 verordnet:
 
-I. Allgemeine Bestimmungen
-Art. 1 *
-Geltungsbereich
-1
-Diese Verordnung regelt die Zusammenarbeit zwischen dem Kanton, den
-Gemeinden und den Spitex-Organisationen im Bereich der spitalexternen
-Kranken- und Gesundheitspflege.
-2
-Sie legt die Unterstützung durch Kanton, Gemeinden und Benutzerinnen
-und Benutzer fest.
+# 1. Allgemeine Bestimmungen
 
-Art. 2 *
-Ziele der Spitex
-1 Die Spitex-Dienstleistungen ermöglichen es den Benutzerinnen und
-Benutzern, in der ihnen vertrauten Umgebung zu verbleiben. Sie unterstützen und entlasten die pflegenden Angehörigen, Freunde, Bekannte, Nachbarn bzw. ersetzen diese, wo sie nicht vorhanden sind und vermeiden und/
-oder verkürzen den Aufenthalt in stationären Einrichtungen.
-2 Das Dienstleistungsangebot richtet sich grundsätzlich nach dem Bedarf
-des kranken und hilfsbedürftigen Menschen zu Hause, der Situation der Angehörigen und der Kapazität der Spitex-Organisationen. Es soll allen Personen zur Verfügung stehen, soweit es sinnvoll und wirtschaftlich vertretbar
-ist.
-3
-Mit einer Abklärung durch Fachpersonal werden die Bedürfnisse und Ressourcen erfasst, Ziele formuliert und Pflege- und Hilfsmassnahmen getroffen. Die Wirksamkeit dieser Massnahmen ist laufend zu überprüfen.
-4
-Die zu erbringenden Leistungen sind zwischen der Spitex-Organisation
-einerseits und der Gemeinde andererseits mittels Leistungsvereinbarung
-festzulegen.
+###### Art. 1 Geltungsbereich
 
-1) GS VIII A/1/1
+<sup>1</sup> Diese Verordnung regelt die ambulanten Leistungen der spitalexternen Grundversorgung, welche von der öffentlichen Hand gewährleistet werden, die Finanzierung, die Beitragsleistungen von Kanton und Gemeinden an ergänzende Dienstleistungen, den Zugang zu den Leistungen der ambulanten spitalexternen Kranken- und Gesundheitspflege, die Zuständigkeit für Tarifverhandlungen und die Abgeltung durch die Leistungsempfangenden.
 
-1. 7. 2008 – 33
+###### Art. 2 Umfang der ambulanten spitalexternen Kranken- und Gesundheitspflege
 
-1
+<sup>1</sup> Die ambulante spitalexterne Kranken- und Gesundheitspflege umfasst insbesondere die Leistungsbereiche:
 
-VIII A/1/3
+- a. spitalexterne Grundversorgung;
+- b. ergänzende Dienstleistungen.
 
-Spitex-Verordnung
+<sup>2</sup> Als Leistungen der spitalexternen Grundversorgung gelten:
 
-Art. 3 *
-Umfang
-1 Zur spitalexternen Kranken- und Gesundheitspflege gehören:
+- a. ambulante pflegerische Leistungen der Langzeitpflege (Art. 5 Bst. c Gesundheitsgesetz) und der Akut- und Übergangspflege (Art. 33d EG KVG);
+- b. Leistungen der Haushilfe (Art. 19 Gesundheitsgesetz);
+- c. gemeinwirtschaftliche Leistungen.
 
-a. spitalexterne Grundversorgung (Gemeindekrankenpflege, Hauspflege und
-Haushilfe);
-b. ergänzende Dienstleistungen.
-2 Die spitalexterne Grundversorgung umfasst:
-a. die Grund- und Behandlungspflege im Sinne der Krankenpflegeleistungsverordnung (KLV Art. 7);
-b. die Beratung, Begleitung und Aktivierung von kranken, betagten und
-behinderten Benutzerinnen und Benutzern;
-c. die Beratung und Anleitung von Angehörigen;
-d. die Gesundheitsvorsorge;
-e. die Haushaltführung bei Krankheit oder Unfall eines Versorgers;
-f. die Betreuung von Kindern bei krankheitsbedingtem Ausfall des verantwortlichen Elternteils.
-3 Die ergänzenden Dienstleistungen, welche von der Verordnung betroffen
-sind, umfassen:
-a. die Transportdienste;
-b. die Hebammendienste.
+<sup>3</sup> Als ergänzende Dienstleistungen gelten insbesondere:
 
-II. Organe und Aufgaben der spitalexternen Grundversorgung
-Art. 4 *
-Gemeinden
-1 Die
+- a. Mahlzeitendienst;
+- b. Transportdienst;
+- c. Hebammenleistungen.
 
-Gemeinden sorgen für die Sicherstellung eines bedarfsgerechten,
-qualitätsorientierten und effizienten Dienstleistungsangebotes der SpitexOrganisationen.
-2
-Sie stellen die Koordination zwischen den verschiedenen Versorgungsbereichen (spitalexterne Grundversorgung, ergänzende Dienstleistungen,
-stationäre Einrichtungen) sicher. Mehrere Gemeinden können sich zur
-Gewährleistung der spitalexternen Grundversorgung zusammenschliessen.
-3 Die Gemeinden können die Aufgaben der spitalexternen Kranken- und
-Gesundheitspflege gemeinnützigen, privaten oder öffentlich-rechtlichen
-Organisationen übertragen. Ziele, Umfang, Qualität und Grenzen der Spitex
-sind in einer Leistungsvereinbarung zwischen Organisation und Gemeinde
-festzulegen.
-4 Die Gemeinden fördern weiter die spitalexterne Nachbarschafts- und
-Angehörigenhilfe und unterstützen die Prävention/Gesundheitsförderung.
-5
-Die Gemeinden gewähren gemeinnützigen, privaten oder öffentlich-rechtlichen Körperschaften Beiträge an die Kosten, die ihnen zur Erfüllung der
-Aufgaben der spitalexternen Haus- und Krankenpflege erwachsen.
-2
+# 2. Spitalexterne Grundversorgung in der Langzeit- und der Akut- und Übergangspflege
 
-Spitex-Verordnung
+###### Art. 3 Zweck
 
-VIII A/1/3
+<sup>1</sup> Die spitalexterne Grundversorgung ermöglicht hilfs- und pflegebedürftigen Menschen trotz persönlicher Einschränkungen das Verbleiben zu Hause oder das frühere Heimkehren von einem stationären Aufenthalt. Ihr Ziel ist, die Selbstständigkeit der Leistungsempfangenden zu erhalten und zu fördern. Dabei ist das private Umfeld nach Möglichkeit in die Hilfe und Pflege miteinzubeziehen.
 
-Art. 5 *
-Organisation
-1 Träger der Spitex-Organisationen sind von der Gemeinde anerkannte,
-gemeinnützige örtliche oder regionale Institutionen, wie beispielsweise
-Haus- und Krankenpflegevereine. Sie gewährleisten auf Gemeindeebene die
-spitalexterne Grundversorgung, wobei sie für bestimmte Aufgaben von
-überregionalen Organisationen unterstützt werden.
-2 Die Aufgaben der Organisationen sind:
-a. die Anstellung von Fach- und Laienpersonal für die Spitex-Basisversorgung (Krankenpflege, Hauspflege, Haushilfe); Begleitung und Förderung
-der Mitarbeiterinnen und Mitarbeiter;
-b. die Gewährleistung von fach- und bedarfsgerechter Hilfe, Pflege und
-Betreuung;
-c. die Ermöglichung von Schulung und Weiterbildung des eigenen Fachund Laienpersonals in Zusammenarbeit mit dem Dachverband sowie
-externen Institutionen;
-d. die Bereitstellung der notwendigen Infrastruktur (Administration, Räumlichkeiten, Rechnungswesen);
-e. die Förderung der Zusammenarbeit mit kommunalen, regionalen und
-überregionalen Spitex-Organisationen, insbesondere den Alters- und
-Pflegeheimen sowie Behinderteneinrichtungen; die Bereitschaft zum
-Austausch von Personal und Material;
-f. die Förderung der Nachbarschafts- und Angehörigenhilfe in der spitalexternen Krankenpflege;
-g. die Bereitstellung eines den Bedürfnissen angepassten Krankenmobilienmagazins;
-h. die Öffentlichkeitsarbeit und die Förderung der Gesundheitsvorsorge in
-der Gemeinde im Rahmen eines Einsatzes (Motivierung und Anleitung
-zu gesundem Verhalten) oder durch Beteiligung an Projekten der Gemeinde.
+<sup>2</sup> Die spitalexterne Grundversorgung wird in der Phase der Akut- und Übergangspflege und der Langzeitpflege ambulant erbracht.
 
-Art. 6 *
-Spitex-Kantonalverband
-Dem Spitex-Kantonalverband obliegen:
-a. die Führung einer Geschäfts- und Beratungsstelle;
-b. die Führung einer mobilen Hauspflege, sofern diese Aufgabe von den örtlichen Organisationen an den Kantonalverband delegiert wird;
-c. die Beratung und Information der Organisationen in betrieblicher, administrativer und personeller Hinsicht;
-d. die Koordination der Aus- und Weiterbildung;
-e. der Erlass von Richtlinien wie Musterarbeitsverträge, Stellenbeschreibungen, Pflichtenhefte sowie Lohn- und Tarifrichtlinien;
-1. 7. 2008 – 33
+###### Art. 4 Leistungen
 
-3
+<sup>1</sup> Pflegerische Leistungen (Art. 2 Abs. 2 Bst. a) sind ambulante Leistungen gemäss Artikel 7 der Verordnung über die Leistungen in der obligatorischen Krankenpflegeversicherung.
 
-VIII A/1/3
+<sup>2</sup> Leistungen der Haushilfe (Art. 2 Abs. 2 Bst. b) sind insbesondere:
 
-Spitex-Verordnung
+- a. Unterstützung in der Haushaltführung, vorübergehend selbstständiges Führen des Haushaltes sowie Entlastung von pflegenden Angehörigen;
+- b. Mithilfe in der Betreuung der Kinder, wenn der betreuende Elternteil wegen Krankheit, Unfall, Wochenbett oder Rekonvaleszenz ausfällt;
+- c. Aktivierung, Anleitung und Begleitung zur Gestaltung des Alltags.
 
-f. der Abschluss eines Vertrages mit den Krankenkassen betr. Beiträge an
-kranke Bezüger von Leistungen der Grund- und Behandlungspflege im
-Sinne der Krankenpflege-Leistungsverordnung (KLV Art. 7);
-g. die Erarbeitung von Grundlagen, Konzepten, Bedarfsabklärungen im
-Auftrag der Organisationen und Gemeinden;
-h. Öffentlichkeitsarbeit;
-i. die Beratung und Unterstützung der Gemeinden und Organisationen in
-Fragen der Koordination sowie bei Änderungen der Dienstleistungen und
-Stellenpläne;
-k. Mitarbeit beim Aufbau von neuen Einrichtungen;
-l. die Förderung regionaler Zusammenschlüsse von Spitex-Organisationen;
-m. die Sammlung, Plausibilisierung und elektronische Weiterleitung der
-Spitex-Statistik aller im Kanton erbrachten Leistungen der spitalexternen
-Grundversorgung an das zuständige Bundesamt;
-n. die überregionale und gesamtschweizerische Zusammenarbeit.
-Art. 7 *
-Departement Finanzen und Gesundheit
-1 Das Departement übt die Aufsicht über die spitalexterne Grundversorgung
-und die ergänzenden Dienstleistungen aus. Es kann im Rahmen der Aufsicht ergänzende Richtlinien erlassen, insbesondere in Lohn- und Tariffragen.
-2 Es sorgt durch die Geschäfts- und Beratungsstelle des Kantonalverbandes
-(Art. 6 Bst. a) für eine fachkundige Beratung und Begleitung der SpitexOrganisationen und der Gemeinden.
+<sup>3</sup> Die zur Gewährleistung der Versorgung erforderlichen gemeinwirtschaftlichen Leistungen (Art. 2 Abs. 2 Bst. c), die einer spezifischen Infrastruktur bedürfen oder fachlichen und zeitlichen Verfügbarkeits- oder Qualitätskriterien zu genügen haben, sind in einer Leistungsvereinbarung zu bestimmen. Als gemeinwirtschaftliche Leistungen gelten insbesondere:
 
-III. Organe und Aufgaben der ergänzenden Dienstleistungen
-Art. 8 *
-Organisation
-1 Träger der ergänzenden Dienstleistungen sind vom Kanton anerkannte
-überregional tätige gemeinnützige Organisationen oder Personen. Sie
-gewährleisten auf Kantonsebene die ergänzenden Dienstleistungen.
-2
-Die Aufgaben der Organisationen sind:
-a. die Erbringung der anerkannten Dienstleistungen mittels Fach- oder
-Laienpersonal auf kantonaler Ebene; Begleitung und Förderung der Mitarbeiterinnen und Mitarbeiter;
-b. die Ermöglichung von Schulung und Weiterbildung des eigenen Fachund Laienpersonals;
-c. die Zusammenarbeit mit den Spitex-Organisationen und den Einrichtungen der stationären und teilstationären Pflege;
-d. die Öffentlichkeitsarbeit und die Förderung der Gesundheitsvorsorge im
-Organisationsgebiet.
+- a. Bereitstellung der Infrastruktur, welche die spitalexterne Grundversorgung im gesamten Versorgungsgebiet ermöglicht;
+- b. Verfügbarkeit;
+- c. Führung, Administration, Aus- und Weiterbildung;
+- d. Gesundheitsvorsorge im Rahmen der individuellen ärztlichen Anordnung.
 
-4
+###### Art. 5 Zugang und Leistungsanspruch
 
-Spitex-Verordnung
+<sup>1</sup> Pflege- und betreuungsbedürftige Personen mit Wohnsitz im Kanton haben in der Wohngemeinde aufgrund ärztlicher Anordnung und nach Massgabe einer Bedarfsabklärung Anspruch auf Leistungen gemäss Artikel 4.
 
-VIII A/1/3
+<sup>2</sup> Personen gemäss Absatz 1 sind:
 
-Art. 9 *
-Kanton
-1 Das Departement schliesst Leistungsvereinbarungen über ergänzende
-Dienstleistungen ab, sofern diese im ganzen Kanton genützt werden können.
-2 Der Regierungsrat kann auch in dieser Verordnung nicht erwähnte Dienstleistungen als beitragsberechtigt anerkennen. Die Bestimmungen in Absatz 1
-gelten sinngemäss.
-3 Das Departement richtet im Rahmen des Budgets finanzielle Beiträge
-namentlich aus für:
-a. Transportdienste;
-b. die Hebammendienste.
+- a. kranke, verunfallte, rekonvaleszente, behinderte, betagte und sterbende Menschen;
+- b. Frauen vor und nach der Geburt;
+- c. pflegende Angehörige im Sinne einer vorübergehenden Entlastung.
 
-IV. Finanzierung
-Art. 10 *
-Spitalexterne Grundversorgung
-1 Die Dienstleistungen werden finanziert durch:
-a. Kostenanteile der Benutzerinnen und Benutzer;
-b. Eigenleistungen der Organisationen unter Berücksichtigung von Vermögenserträgen, Spenden und ähnlichen Erlösen;
-c. Beiträge von Kanton und Gemeinden.
-2 Wenigstens 50 Prozent der Gesamtkosten müssen von den Benutzerinnen
-und Benutzern und durch Eigenleistungen der beauftragten Spitex-Organisation getragen werden.
-3
-Der Kanton deckt den Ausfall der bisherigen Leistungen des Bundes
-gemäss Artikel 101bis des Bundesgesetzes über die Alters- und Hinterlassenenversicherung. Er übernimmt 24 Prozent der AHV-pflichtigen Lohnsumme
-des Vorjahres.
-4
-Die Gemeinden übernehmen das Defizit der Gesamtrechnung.
+<sup>3</sup> Die Organisation der Hilfe und Pflege zu Hause (Leistungserbringende) kann vom behandelnden Arzt oder vom öffentlichen Auftraggeber auf begründetes Gesuch hin von der Leistungspflicht befreit werden:
 
-Art. 11*
-Ergänzende Dienstleistungen
-1 Die ergänzenden Dienstleistungen werden finanziert durch:
-a. Anteile der Benutzerinnen und Benutzer;
-b. Eigenleistungen der Organisationen unter Berücksichtigung von Vermögenserträgen, Spenden und ähnlichen Erlösen;
-c. Kantonsbeiträge.
-2 Die Beiträge des Kantons werden grundsätzlich im Rahmen von Leistungsvereinbarungen als jährliche Globalbeiträge an die Organisationen im
-Rahmen des Budgets festgelegt.
+- a. bei aufwändigen Therapien, welche den Einsatz von ständig zu überwachenden medizinischen Geräten erfordern;
+- b. wenn die Pflege und Betreuung zu Hause aus fachlichen, menschlichen oder wirtschaftlichen Gründen nicht mehr verantwortbar ist.
 
-1. 7. 2008 – 33
+###### Art. 6 Bedarfsabklärung und Leistungsvertrag
 
-5
+<sup>1</sup> Die Bedarfsabklärung ist vor dem ersten Einsatz bei den Leistungsempfangenden in der Regel zu Hause durchzuführen. Über die zu erbringenden Leistungen ist zwischen Leistungserbringenden und Leistungsempfangenden ein schriftlicher Vertrag abzuschliessen.
 
-VIII A/1/3
+<sup>2</sup> Bei sofort notwendigem Einsatz ist die Bedarfsabklärung innerhalb der nächsten fünf Arbeitstage durchzuführen.
 
-Spitex-Verordnung
+<sup>3</sup> Die Leistungen sind regelmässig dem Bedarf anzupassen.
 
-3 Die Beitragsleistungen an Hebammen richten sich nach der Verordnung
+###### Art. 7 Anstellung von pflegenden Angehörigen
 
-über das Hebammenwesen1).
-Art. 12 *
-Spitex-Kantonalverband
-1 Der Spitex-Kantonalverband wird finanziert durch:
+<sup>1</sup> Pflegende Angehörige können durch die Leistungserbringenden angestellt werden, wenn:
 
-a. Mitgliederbeiträge der Spitex-Organisationen;
-b. Kantonsbeiträge;
-c. kostendeckende Beiträge der örtlichen Organisationen für die Inanspruchnahme des vom Kantonalverband angestellten Hauspflege- und
-Vermittlungspersonals.
-2
-Der Kantonsbeitrag entspricht den Beiträgen von Bund und Kanton des
-Geschäftsjahres 2006. Er wird als Globalbeitrag zur Abgeltung des Leistungsauftrages gewährt.
-Art. 13 *
-Kantons- und Gemeindebeiträge
-1
+- a. sie über eine dem Leistungsanspruch entsprechende, ausreichende berufliche Qualifikation verfügen oder eine hohe pflegerische Praxiskompetenz erlangt haben;
+- b. sie noch nicht das gesetzliche Rentenalter erreicht haben und
+- c. ihr Einsatz einer Langzeitpflegesituation entspricht und die Anstellung auf mindestens zwei Monate angelegt ist.
 
-Kantons- und Gemeindebeiträge werden direkt an die Organisationen ausgerichtet.
-2 Sie setzen voraus, dass
-a. die Dienstleistungen allen Einwohnerinnen und Einwohnern des Einzugsgebietes der Organisation zur Verfügung stehen;
-b. die Koordination mit Angeboten anderer Organisationen sichergestellt ist;
-c. die Rechnung ordnungsgemäss geführt, die Richtlinien des Departements eingehalten und die Beiträge ordnungsgemäss geltend gemacht
-werden.
-Art. 14 *
-Verfahren
-1 Die Beitragsgesuche sind mit der Jahresrechnung, dem Revisorenbericht
-und dem Voranschlag für das laufende Jahr bis Anfang Mai des folgenden
-Jahres bei der Gemeinde einzureichen. Die Organisationen der ergänzenden
-Dienstleistungen reichen diese Unterlagen beim Departement ein.
-2 Die Gemeinde prüft die Gesuche und leitet sie an das Departement bis
-Anfang Juni weiter.
+###### Art. 8 Gewährleistung der ambulanten Langzeitpflege und Haushilfe
 
-Titel V., Art. 15 und 16 **
-......
-1)
+<sup>1</sup> Die Gemeinden sorgen für ein bedarfsgerechtes Dienstleistungsangebot der spitalexternen Grundversorgung in den Bereichen ambulante Langzeitpflege und Haushilfe mit guter Qualität. Sie sorgen zudem für die Koordination zwischen ihrem Angebot und den übrigen Versorgungsbereichen des Gesundheitswesens.
 
-GS VIII A/322/1
-** Aufgehoben LR 21. November 2007 per 1. Januar 2008
+<sup>2</sup> Die Gemeinden können die Aufgaben der spitalexternen Grundversorgung privaten oder öffentlich-rechtlichen Organisationen oder Personen übertragen (Leistungsauftrag).
 
-6
+<sup>3</sup> Die Leistungsvereinbarung zwischen Gemeinden und Leistungserbringenden regelt insbesondere Versorgungsumfang, Verfügbarkeits- und Qualitätsziele, Finanzierung der Leistungen der spitalexternen Grundversorgung sowie das Abgeltungsverfahren. Die Gemeinden können den zeitlichen Umfang der abgeltungsberechtigten Leistungen der Haushilfe begrenzen (Art. 4 Abs. 2).
 
-Spitex-Verordnung
+###### Art. 9 Gewährleistung der ambulanten Akut- und Übergangspflege
 
-VIII A/1/3
+<sup>1</sup> Der Kanton ist für die ambulante Akut- und Übergangspflege zuständig und sorgt für ein bedarfsgerechtes Angebot; er schliesst entsprechende Leistungsvereinbarungen ab. Die Finanzierung der Leistungen ist leistungsorientiert und richtet sich nach der Krankenversicherungsgesetzgebung.
 
-VI. Inkrafttreten
-Art. 17
-Diese Verordnung tritt am 1. Januar 1997 in Kraft.
-Änderungen der Verordnung:
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 4 Abs. 3, 7, 8 Abs. 2 Bst. b, 9 Abs. 2– 4, 13 Abs. 2 Bst. c, 14, 15 Abs. 2,
-16 in Kraft ab LG 2006
-LR 21. Nov. 2007 (SBE 10. Bd. Heft 6 S. 398)
-Art. 1, 2 Abs. 2 und 4, 3 Abs. 1 Bst. a, 2 Einleitung und Bst. a,
-3 Bst. a und b, Titel II, Art. 4, 5 Abs. 1 und 2 Bst. e, 6 Bst. f, g, l,
-m (n) und n (n), 7, Titel III, Art. 8 Abs. 1, 2 Bst. b und c, 9, 10, 11,
-12 Abs. 1 Bst. a und b, 2, 13 Abs. 2 Bst. a, 14 Abs. 1, Titel V (+),
-Art. 15 (+), 16 (+) in Kraft ab 1. Januar 2008
+###### Art. 10 Finanzierung der Leistungen
 
-1. 7. 2008 – 33
+<sup>1</sup> Die Abgeltung der pflegerischen Leistungen (Art. 2 Abs. 2 Bst. a) richtet sich nach den Bestimmungen über die Pflegefinanzierung (Art. 33c und 33d EG KVG).
 
-7
+<sup>2</sup> Die Leistungen der Haushilfe (Art. 2 Abs. 2 Bst. b) werden leistungsorientiert finanziert durch:
+
+- a. Kostenanteile der Leistungsempfangenden;
+- b. Eigenleistung der Leistungserbringenden;
+- c. Übernahme allfälliger Restkosten durch die Gemeinde.
+
+<sup>3</sup> Die Kostenanteile der Leistungsempfangenden und die Eigenleistung der Leistungserbringenden müssen zusammen mindestens 50 Prozent der anrechenbaren Haushilfekosten (Haushilfetaxe, Art. 11) decken. Die Gemeinden können tiefere Kostenanteile festlegen.
+
+<sup>4</sup> Die Gemeinden entrichten die gemeinwirtschaftlichen Leistungen (Art. 2 Abs. 2 Bst. c) nach Massgabe der Leistungsvereinbarung.
+
+<sup>5</sup> Die Leistungserbringenden verfügen über eine ausreichende Eigenmittelreserve, um finanzielle Risiken tragen zu können.
+
+###### Art. 11 Haushilfe- und Pflegetaxe
+
+<sup>1</sup> Die Gemeinden können die anrechenbaren Haushilfekosten (Haushilfetaxe) und die anrechenbaren Pflegekosten (Pflegetaxe) festlegen oder vertraglich regeln. Sie hören die betroffenen Leistungserbringenden vorher an.
+
+<sup>2</sup> Basis für die Festlegung der ambulanten Pflegetaxe (Stundentarif; Art. 33a EG KVG) sowie der Haushilfetaxe bilden die Kosten- und Leistungsdaten der entsprechenden Leistungskategorie (Art. 2 Abs. 2 Bst. a oder b) des der Beschlussfassung vorangehenden Jahres.
+
+###### Art. 12 Berichtswesen, Controlling
+
+<sup>1</sup> Die Leistungserbringenden haben ihren Auftraggebenden zur Prüfung der Einhaltung der Leistungsvereinbarungen Bericht zu erstatten.
+
+<sup>2</sup> Leistungserfassung, Kostenrechnung und Finanzbuchhaltung sind auf der Grundlage des geltenden Handbuchs des Spitex Verbandes Schweiz zu führen.
+
+###### Art. 13 Spitex-Kantonalverband
+
+<sup>1</sup> Der Spitex-Kantonalverband erfüllt Aufgaben im Auftrag des Kantons. Dazu gehören namentlich:
+
+- a. Koordinieren der Aus- und Weiterbildung in der spitalexternen Krankenpflege;
+- b. Sammlung, Plausibilisierung und elektronische Weiterleitung der Spitex-Statistik aller im Kanton erbrachten Leistungen der spitalexternen Grundversorgung an das zuständige Bundesamt.
+
+<sup>2</sup> Der Regierungsrat schliesst mit dem Spitex-Kantonalverband eine Leistungsvereinbarung ab.
+
+<sup>3</sup> Der Spitex-Kantonalverband kann Leistungen im Auftrag von Dritten (Gemeinden, Leistungserbringenden) erfüllen. Dazu zählen insbesondere
+
+- a. Abschliessen von Verträgen mit den Krankenkassen nach Vorgaben des KVG im Auftrag von mehreren Leistungserbringenden der spitalexternen Grundversorgung auf dem Kantonsgebiet;
+- b. Erarbeiten von Grundlagen und Konzepten für die spitalexterne Grundversorgung;
+- c. Öffentlichkeitsarbeit.
+
+# 3. Ergänzende Dienstleistungen
+
+###### Art. 14 Förderung ergänzender Dienstleistungen
+
+<sup>1</sup> Bei nachgewiesenem Bedarf können ergänzende Dienstleistungen nach Massgabe dieser Verordnung gefördert werden.
+
+<sup>2</sup> Die Hebammenleistungen gemäss Artikel 2 Absatz 3 Buchstabe c beinhalten den nicht durch die obligatorische Krankenpflegeversicherung gedeckten Bereitschaftsdienst für
+
+- a. im Kanton wohnhafte Schwangere vor der Geburt und
+- b. die Betreuung im Wochenbett von im Kanton wohnhaften Wöchnerinnen.
+
+###### Art. 15 Trägerschaft und Finanzierung
+
+<sup>1</sup> Trägerschaft der ergänzenden Dienstleistungen sind vom Kanton anerkannte Organisationen oder Personen, die solche Angebote im ganzen Kanton gewährleisten.
+
+<sup>2</sup> Für ergänzende Dienstleistungen legt der Kanton Globalbeiträge in der Regel gestützt auf Leistungsvereinbarungen mit dem Budget fest.
+
+<sup>3</sup> Der Bereitschaftsdienst (Art. 14 Abs. 2) wird von der Hebamme mit kantonaler gesundheitspolizeilicher Bewilligung zur selbstständigen Berufsausübung (Art. 25 f. Gesundheitsgesetz) geleistet. Der Regierungsrat regelt die Höhe der Entschädigung und die Vergütungsmodalitäten der Hebammenleistungen gemäss Artikel 14 Absatz 2.
+
+<sup>4</sup> Die Gemeinden können Trägerschaften von ergänzenden Dienstleistungen, die sich auf das Gemeindegebiet beschränken, mit Beiträgen unterstützen.
+
+# 4. Aufsicht und Rechtsschutz
+
+###### Art. 16 Aufsicht
+
+<sup>1</sup> Das für das Gesundheitswesen zuständige Departement übt die Aufsicht über die ambulante spitalexterne Kranken- und Gesundheitspflege aus.
+
+###### Art. 17 Rechtsschutz
+
+<sup>1</sup> Bei Streitigkeiten zwischen Leistungsempfangenden und öffentlich beauftragten privaten Leistungserbringenden betreffend ambulanter Langzeitpflege oder Haushilfe (Art. 8 Abs. 2) kann die in der Gemeinde zuständige Behörde angerufen werden, welche entscheidet.
+
+<sup>2</sup> Bei Streitigkeiten zwischen Leistungsempfangenden und öffentlich beauftragten privaten Leistungserbringenden betreffend ambulanter Akut- und Übergangspflege (Art. 9) kann die mit dem Gesundheitswesen betraute kantonale Verwaltungsbehörde unterhalb der Departementsstufe angerufen werden, welche entscheidet.
+
+<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung nach dem Verwaltungsrechtspflegegesetz[^3].
+
+# 5. Schlussbestimmungen
+
+###### Art. 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnung vom 23. April 1997 über die spitalexterne Kranken- und Gesundheitspflege, die Verordnung vom 29. April 1964 über das Hebammenwesen sowie der Regierungsratsbeschluss vom 22. Oktober 1991 über die Anpassung der Entschädigungen der Hebammen für Hausgeburten sowie ambulante Geburten aufgehoben.
+
+###### Art. 19 Übergangsbestimmung
+
+<sup>1</sup> Der Kanton entrichtet den Gemeinden während längstens drei Jahren den durchschnittlichen Kantonsbeitrag der Jahre 2009 und 2010, den er den bisherigen Spitexorganisationen gemäss Verordnung vom 23. April 1997 über die spitalexterne Kranken- und Gesundheitspflege auszahlte.
+
+<sup>2</sup> Die Auswirkungen der Aufgabenentflechtung betreffend der spitalexternen Grundversorgung sind im Wirksamkeitsbericht zur Einführung des Ressourcen- und Lastenausgleichs zu beurteilen (Art. 13 Abs. 4 Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden).
+
+###### Art. 20 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+SBE XI/8 539
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.12.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 539 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.12.2010 | 01.01.2011 | Erstfassung | SBE XI/8 539 |
+
+[^1]: GS VIII A/1/1
+[^2]: GS VIII D/21/1
+[^3]: GS III G/1
