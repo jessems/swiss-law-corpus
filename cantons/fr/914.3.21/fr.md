@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.3.21"
 title: "Ausführungsbeschluss zum Gesetz über den Viehhandel, teilweise abgeändert durch die Gesetze vom 11. März 1921 und 17. November 1923"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22563/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5146"
 format: "pdf"
 ---
@@ -27,12 +27,13 @@ Sur la proposition de la Direction militaire et des établissements de l’Etat,
 
 Arrête :
 Art. 1
-Le canton de Fribourg adhère à la nouvelle convention intercantonale sur
-le commerce du bétail, du 13 septembre 1943, approuvée par le Conseil
+Le canton de Fribourg adhère à la nouvelle convention intercantonale sur le
+commerce du bétail, du 13 septembre 1943, approuvée par le Conseil
 fédéral le 29 octobre 1943.
 Art. 2
-1 Sont astreints à prendre la patente prévue à l’article premier de la loi et
-du concordat intercantonal :
+1 Sont astreints à prendre la patente prévue à l’article premier de la loi et du
+
+concordat intercantonal :
 a) celui qui achète, vend ou échange du bétail pour en faire le commerce ;
 b) celui qui, sans être courtier et qui sans acheter, vendre ou échanger du
 bétail pour son propre compte, fait professionnellement office
@@ -41,25 +42,24 @@ c) le boucher ou le charcutier pour le bétail étranger qu’ils importent.
 2 Les employés et les membres de la famille, ainsi que le partenaire
 enregistré, d’un marchand travaillant pour son compte doivent être
 titulaires d’une patente de courtier.
+3 N’est pas tenu de prendre la patente, celui qui vend, achète ou échange du
+bétail dans les limites des besoins de son exploitation agricole.
 1
 
 Commerce de bétail – A
 
 914.3.21
 
-3 N’est pas tenu de prendre la patente, celui qui vend, achète ou échange
-
-du bétail dans les limites des besoins de son exploitation agricole.
-
 4 Les acheteurs et les commissions étrangères délégués en Suisse par des
 
 autorités ou des associations d’éleveurs n’ont pas à se pourvoir d’une
 patente pour acheter des sujets d’élevage. L’achat de tels animaux fait par
-des fédérations d’élevage du pays en vue de l’exportation ne tombe pas
-non plus sous le coup des dispositions du présent arrêté.
-
+des fédérations d’élevage du pays en vue de l’exportation ne tombe pas non
+plus sous le coup des dispositions du présent arrêté.
 Art. 3
-1 Quiconque veut obtenir la patente pour le commerce du bétail doit
+1
+
+Quiconque veut obtenir la patente pour le commerce du bétail doit
 s’adresser à la Direction des institutions, de l’agriculture et des forêts (ciaprès : la Direction) et accompagner sa demande écrite sur formulaire
 spécial, d’un extrait de son casier judiciaire et d’un exemplaire non collé
 sur carton de sa photographie.
@@ -67,16 +67,18 @@ sur carton de sa photographie.
 espèces animales qui en feront l’objet (chevaux, bétail bovin, veaux, porcs,
 chèvres, moutons et porcelets).
 Art. 4
-1 La Direction prononce sur la demande, après avoir reçu les préavis
+La Direction prononce sur la demande, après avoir reçu les préavis
 nécessaires.
 2 Les patentes ne peuvent être délivrées qu’à des personnes solvables et
-jouissant d’une bonne réputation. Les marchands de bétail patentés
-doivent, au surplus, disposer d’étables leur appartenant ou louées, qui
-soient conformes aux prescriptions de la police des épizooties. De cette
-obligation ne sont dispensés que ceux qui livrent directement aux abattoirs.
+jouissant d’une bonne réputation. Les marchands de bétail patentés doivent,
+au surplus, disposer d’étables leur appartenant ou louées, qui soient
+conformes aux prescriptions de la police des épizooties. De cette obligation
+ne sont dispensés que ceux qui livrent directement aux abattoirs.
 3 Les articles 117 et 119 de l’ordonnance fédérale du 30 août 1920,
 concernant l’exécution de la loi du 13 juin 1917 sur les mesures à prendre
 pour combattre les épizooties sont applicables à ces étables.
+1
+
 Art. 5
 La patente est personnelle. Le titulaire est tenu de la porter sur lui pendant
 l’exercice de son commerce et de l’exhiber à toute réquisition des organes
@@ -86,6 +88,7 @@ Art. 6
 La patente est valable pour l’année civile dans laquelle elle est délivrée.
 Elle est expédiée directement aux titulaires, accompagnée du registre
 prescrit pour le contrôle des marchés.
+
 2
 
 Commerce de bétail – A
@@ -94,8 +97,10 @@ Commerce de bétail – A
 
 Art. 7
 1 Celui qui veut exercer le commerce du bétail pour son propre compte doit
+
 fournir une caution.
 2 La caution sert à garantir, selon les principes d’un règlement édicté par la
+
 convention intercantonale, les prétentions émises contre le titulaire de la
 patente, ses employés, mandataires et courtiers ; sont notamment garantis :
 a) les taxes, les amendes, les frais judiciaires et administratifs ;
@@ -111,9 +116,8 @@ bétail.
 Art. 9
 ...
 Art. 10
-Le porteur de la patente est obligé à tenir régulièrement le registre
-contrôle, en observant les prescriptions édictées, à cet effet, par la
-Direction.
+Le porteur de la patente est obligé à tenir régulièrement le registre contrôle,
+en observant les prescriptions édictées, à cet effet, par la Direction.
 Art. 11
 Le registre est soumis aux vérifications qui peuvent être ordonnées par la
 Direction.
@@ -123,28 +127,28 @@ l’année pour laquelle la patente a été accordée. La Direction s’entoure 
 tous les renseignements nécessaires avant de fixer le chiffre de la patente.
 2 ...
 3 ...
+Art. 13
+1 Les demandes de renouvellement de patente, accompagnées de l’ancienne
 
+patente et du carnet de contrôle, sont adressées à la Direction, avant le
+31 décembre.
 3
 
 Commerce de bétail – A
 
 914.3.21
 
-Art. 13
-1 Les demandes de renouvellement de patente, accompagnées de l’ancienne
-patente et du carnet de contrôle, sont adressées à la Direction, avant le
-31 décembre.
-2 Les demandes de renouvellement tardives sont passibles d’une pénalité
-de 10 fr.
+2 Les demandes de renouvellement tardives sont passibles d’une pénalité de
+
+10 fr.
 Art. 14
 ...
 Art. 15
 Sont réservées toutes les dispositions d’ordre sanitaire restreignant
 l’exercice des droits attachés à la patente.
 Art. 16
-Au début de l’année, la Direction fait établir par district et adresse au
-préfet l’état des porteurs de la patente pour l’exercice du commerce de
-bestiaux.
+Au début de l’année, la Direction fait établir par district et adresse au préfet
+l’état des porteurs de la patente pour l’exercice du commerce de bestiaux.
 Art. 17
 La Direction pourvoit aux mesures propres à assurer le paiement des
 patentes.
@@ -162,20 +166,22 @@ Art. 20
 La Direction peut également, en tout temps, retirer définitivement ou
 provisoirement la patente de marchand de bétail, ou en restreindre la
 validité, si le titulaire contrevient aux prescriptions de la police des
-4
-
-Commerce de bétail – A
-
-914.3.21
-
 épizooties ou autres mesures ordonnées par les autorités compétentes, ou
 encore s’il ne satisfait plus aux exigences énoncées à l’article 4 ci-dessus.
 Art. 20a
 Les décisions prises en application du concordat et du présent arrêté sont
 sujettes à recours conformément au code de procédure et de juridiction
 administrative.
+
+4
+
+Commerce de bétail – A
+
+914.3.21
+
 Art. 21
 1 Celui qui se livre au commerce de bétail sans avoir obtenu, au préalable,
+
 une patente ou qui exerce une partie de ce commerce autre que celle
 spécifiée dans la patente dont il est muni, est passible d’une amende de 50
 francs à 1000 francs (art. 26 de la convention).
@@ -183,12 +189,13 @@ francs à 1000 francs (art. 26 de la convention).
 décisions rendues en exécution du concordat intercantonal, sont punies
 d’une amende de 10 francs à 100 francs.
 3 ...
-4 La poursuite et le jugement des infractions ont lieu conformément au
-code de procédure pénale.
+4 La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
 5 Une copie des jugements rendus en vertu de ces dispositions est
 communiquée pour information à la Direction.
 Art. 22
 1 Toutes les publications relatives à l’exercice du commerce du bétail sont
+
 faites dans la Feuille officielle et dans le Bulletin de l’Office vétérinaire
 fédéral.
 2 Tout titulaire de patente doit s’abonner au Bulletin de l’Office vétérinaire
@@ -201,15 +208,8 @@ Sont abrogées toutes les prescriptions contraires, notamment les arrêtés des
 3 décembre 1923, concernant l’exécution de la loi sur le commerce du
 bétail et les sûretés exigées pour l’exercice du dit commerce, et 10
 décembre 1932 relatif au même objet.
-
-5
-
-Commerce de bétail – A
-
-914.3.21
-
 Art. 25
 Le présent arrêté sera publié dans la Feuille officielle, inséré au Bulletin
 des lois et imprimé en livrets.
 
-6
+5
