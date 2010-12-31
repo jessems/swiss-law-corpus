@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "427.300"
 title: "Gesetz über die Hochschul- und Innovationsförderung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/427.300/versions/701/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/427.300/versions/3728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Hochschul- und Innovationsförderung
 
 (Hochschul- und Innovationsförderungsgesetz, HIG)
 
-Vom 03.07.2007 (Stand 01.01.2008)
+Vom 03.07.2007 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>3</sup> Wer ohne entsprechendes Abschlussdiplom einen in Absatz 2 genannten Grad oder Titel führt, wird auf Antrag mit Busse bis Fr. 10'000.– bestraft.
 
-<sup>4</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^2] Anwendung. Für die Untersuchung und Beurteilung der Übertretungen dieses Gesetzes sind die strafrichterlichen Behörden gemäss dem Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^3] zuständig.
+<sup>4</sup> Im Übrigen finden die Bestimmungen des Allgemeinen Teils des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^2] Anwendung. \*
 
 ###### § 8 Übergangsbestimmungen
 
@@ -105,7 +105,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 26. November 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^4]
+*Inkrafttreten: 1. Januar 2008*[^3]
 
 2007 S. 358
 
@@ -114,14 +114,15 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 03.07.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 358 |
+| 16.03.2010 | 01.01.2011 | § 7 Abs. 4 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.07.2007 | 01.01.2008 | Erstfassung | 2007 S. 358 |
+| § 7 Abs. 4 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 
 [^1]: Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (SAR 400.700)
 [^2]: SR 311.0
-[^3]: SAR 251.100
-[^4]: RRB vom 21. November 2007 (AGS 2007 S. 362)
+[^3]: RRB vom 21. November 2007 (AGS 2007 S. 362)
