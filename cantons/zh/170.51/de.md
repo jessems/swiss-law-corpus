@@ -3,17 +3,17 @@ jurisdiction: "ZH"
 number: "170.51"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128341/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22886"
 format: "pdf"
 ---
 
-Publikationsverordnung
+Publikationsverordnung (PublV)
 
 170.51
 
-Publikationsverordnung
+Publikationsverordnung (PublV)5
 (vom 2. Dezember 1998)1
 I. Amtliche Publikationsorgane
 § 1. Die Staatskanzlei ist besorgt für die Herausgabe der Offi- Zuständigkeit
@@ -23,10 +23,10 @@ Gesetzesa. die Verfassung2,
 sammlung
 b. die Gesetze,
 c. die rechtsetzenden Abkommen (Konkordate) mit dem Bund, anderen Kantonen oder Staaten,
-d. die rechtsetzenden Erlasse, wie Verordnungen und Reglemente
-des Kantonsrates, des Regierungsrates und seiner Direktionen, des
-Kassationsgerichts, des Obergerichts, des Sozialversicherungsgerichts und des Verwaltungsgerichts sowie die Normalarbeitsverträge, die allgemeinverbindlichen Gesamtarbeitsverträge und
-die allgemeinverbindlichen Mietverträge,
+d.5 die rechtsetzenden Erlasse, wie Verordnungen und Reglemente
+des Kantonsrates, des Regierungsrates und seiner Direktionen, der
+obersten kantonalen Gerichte sowie die Normalarbeitsverträge,
+die allgemeinverbindlichen Gesamtarbeitsverträge und die allgemeinverbindlichen Mietverträge,
 e. die rechtsetzenden Erlasse interkantonaler Kommissionen,
 f. die rechtsetzenden Erlasse des Bildungsrates, des Verkehrsrates,
 der kirchlichen Behörden, der selbständigen öffentlichrechtlichen
@@ -41,19 +41,17 @@ monatlich.
 2 Wird die Entfernung eines Erlasses vom Regierungsrat aus der
 Loseblattsammlung angeordnet, wird der Beschluss in der Offiziellen
 Gesetzessammlung veröffentlicht.
+§ 4.4 Das Register zur Offiziellen Gesetzessammlung wird jähr- Register
+lich auf den Stichtag 1. Januar herausgegeben. Es enthält ein Sachregister, ein systematisches Register und eine Liste der Erlasse, bei denen
+die Rechtskraft festgestellt worden ist, die aber weder ganz noch teilweise in Kraft gesetzt worden sind.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 1
 
 170.51
 
-Publikationsverordnung
-
-Register
-
-§ 4.4 Das Register zur Offiziellen Gesetzessammlung wird jährlich auf den Stichtag 1. Januar herausgegeben. Es enthält ein Sachregister, ein systematisches Register und eine Liste der Erlasse, bei denen
-die Rechtskraft festgestellt worden ist, die aber weder ganz noch teilweise in Kraft gesetzt worden sind.
+Publikationsverordnung (PublV)
 
 Separatdrucke
 
@@ -62,8 +60,8 @@ soweit es die Nachfrage rechtfertigt.
 
 Amtsblatt
 
-§ 6. Das Amtsblatt besteht aus dem Inseratenteil und dem
-Textteil. Der Inseratenteil umfasst die amtlichen und die privaten Inserate. Das Amtsblatt erscheint in der Regel einmal wöchentlich.
+§ 6. Das Amtsblatt besteht aus dem Inseratenteil und dem Textteil. Der Inseratenteil umfasst die amtlichen und die privaten Inserate.
+Das Amtsblatt erscheint in der Regel einmal wöchentlich.
 
 Amtliche
 Inserate
@@ -77,39 +75,32 @@ Private Inserate
 wenn
 a. der Inhalt weder rechts- noch sittenwidrig ist,
 b. sie die politischen Rechte nicht verletzen.
-2 Die Staatskanzlei kann die Aufnahme von privaten Inseraten
-ohne Angabe von Gründen verweigern.
+2 Die Staatskanzlei kann die Aufnahme von privaten Inseraten ohne
+Angabe von Gründen verweigern.
 
 Textteil
 
-a.
-
-b.
-c.
-d.
-
-2
-
 § 9.4 1 Im Textteil des Amtsblattes werden veröffentlicht:
-Anträge an den Kantonsrat mit den begleitenden Weisungen der
+a. Anträge an den Kantonsrat mit den begleitenden Weisungen der
 antragsberechtigten Stellen, mit Ausnahme der Anträge der Kommissionen des Kantonsrates, die nur auf deren besonderen Beschluss hin veröffentlicht werden,
-Beschlüsse des Kantonsrates und der kirchlichen Synoden, die dem
+b. Beschlüsse des Kantonsrates und der kirchlichen Synoden, die dem
 obligatorischen oder fakultativen Referendum unterstehen,
-Beschlüsse, Verfügungen und andere amtliche Texte, deren Veröffentlichung durch das geltende Recht vorgeschrieben ist,
-Beschlüsse und Verfügungen des Kantonsrates, des Regierungsrates, der Direktionen des Regierungsrates, der Staatskanzlei, des
+c. Beschlüsse, Verfügungen und andere amtliche Texte, deren Veröffentlichung durch das geltende Recht vorgeschrieben ist,
+d. Beschlüsse und Verfügungen des Kantonsrates, des Regierungsrates, der Direktionen des Regierungsrates, der Staatskanzlei, des
 Bildungsrates, des Verkehrsrates, der kirchlichen Behörden, der
 obersten kantonalen Gerichte sowie der Organe der öffentlichrechtlichen Körperschaften und Anstalten, soweit die betreffende
 Behörde die Veröffentlichung im Textteil des Amtsblattes beschliesst.
-
-Publikationsverordnung
-
-170.51
-
 2 Anträge und Beschlüsse sowie Teile davon, die sich aus besonderen, namentlich drucktechnischen Gründen nicht für die Publikation
 im Textteil des Amtsblattes eignen, werden separat veröffentlicht.
 Dazu gehören insbesondere die Geschäfts- und Rechenschaftsberichte,
 das Budget, der Konsolidierte Entwicklungs- und Finanzplan und die
 Staatsrechnung.
+
+2
+
+Publikationsverordnung (PublV)
+
+170.51
 
 § 10. 1 Die Offizielle Gesetzessammlung und das Amtsblatt sind Bezug
 im Abonnement erhältlich. Soweit möglich können Einzelexemplare
@@ -151,23 +142,23 @@ Exemplar der Offiziellen Gesetzessammlung ab Band 53, der Loseblattsammlung eins
 Städte Zürich und Winterthur erhalten diese Publikationsorgane für
 jeden Stadtkreis unentgeltlich.
 
-1. 7. 09 - 65
+II. Arten und Zeitpunkt der Veröffentlichung
+§ 13. 1 Erlasse gemäss § 2 Abs. 1 werden in der Offiziellen Geset- Zeitpunkt der
+zessammlung vollständig veröffentlicht, sobald sie rechtskräftig sind Veröffentlichung
+und der Zeitpunkt des gesamten oder teilweisen Inkrafttretens feststeht.5
+
+1. 1. 11 - 71
 
 3
 
 170.51
 
-Publikationsverordnung
+Publikationsverordnung (PublV)
 
-II. Arten und Zeitpunkt der Veröffentlichung
-Zeitpunkt der
-Veröffentlichung
-
-§ 13.4 1 Erlasse gemäss § 2 Abs. 1 werden vollständig veröffentlicht, sobald der Zeitpunkt des gesamten oder teilweisen Inkrafttretens feststeht.
 2 Wird ein Erlass vorerst nur teilweise in Kraft gesetzt, wird in der
-Loseblattsammlung angemerkt, welche Teile noch nicht in Kraft sind.
+Loseblattsammlung angemerkt, welche Teile noch nicht in Kraft sind.4
 3 Erlasse gemäss § 2 Abs. 1 lit. d–g sind unmittelbar nach ihrer
-Verabschiedung der Staatskanzlei zu übermitteln.
+Verabschiedung der Staatskanzlei zu übermitteln.4
 
 Ausserordentliche Bekanntmachung
 
@@ -204,16 +195,16 @@ Abgabe von
 Rechtsdaten
 an Drittanbieter
 
-§ 17. 1 Die Staatskanzlei gibt die Rechtsdaten, die sie elektronisch veröffentlicht, Drittanbietern zu besonderen Konditionen ab.
+§ 17. 1 Die Staatskanzlei gibt die Rechtsdaten, die sie elektronisch
+veröffentlicht, Drittanbietern zu besonderen Konditionen ab.
+2 Auf eine Aufbereitung der Rechtsdaten für besondere Bedürfnisse besteht kein Anspruch.
+3 Drittanbieter müssen ihre Angebote deutlich als inoffizielle Publikation bezeichnen.
 
 4
 
-Publikationsverordnung
+Publikationsverordnung (PublV)
 
 170.51
-
-2 Auf eine Aufbereitung der Rechtsdaten für besondere Bedürfnisse besteht kein Anspruch.
-3 Drittanbieter müssen ihre Angebote deutlich als inoffizielle Publikation bezeichnen.
 
 § 18. 1 Die Staatskanzlei kann bei der Herausgabe der amtlichen VeröffentPublikationsorgane mit Dritten zusammenarbeiten oder Dritte damit lichung
 durch Dritte
@@ -234,8 +225,10 @@ LS 101.
 3 LS 170.5.
 4 Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 508; ABl 2005, 1569). In
 Kraft seit 1. Januar 2006.
+5 Fassung durch RRB vom 3. November 2010 (OS 65, 768; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 5
