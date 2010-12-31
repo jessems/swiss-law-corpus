@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03.01"
 title: "Règlement concernant la constitution et le fonctionnement de la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/178673/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31729"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ Art. 5 (3) Durée du mandat
 Art. 5A (3) Révocation
 1 Le Conseil d’Etat peut en particulier, après avoir respecté son droit d’être entendu, révoquer pour justes motifs un membre de la commission de surveillance ayant violé ses
 obligations.
-2 La révocation peut faire l’objet d’un recours dans les 30 jours auprès du Tribunal administratif.
+2 La révocation peut faire l’objet d’un recours dans les 30 jours auprès de la chambre administrative de la Cour de justice (4).
 Art. 6 Procès-verbaux
 1 Chaque séance de sous-commissions et de délégations fait l’objet d’un procès-verbal. Celui concernant une délégation est signé par le psychiatre chargé de la rédaction de la
 décision.
@@ -114,14 +114,14 @@ c) disposer d’une bonne expérience professionnelle;
 d) avoir des connaissances suffisantes en matière médicale et juridique;
 e) disposer de qualification et d’aptitude particulières en matière de médiation;
 f) n’être l’objet d’aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
-5 Le Conseil d'Etat transmet pour avis la demande d'inscription à la commission de préavis (ci-après : la commission) instituée par l'article 161G de la loi sur l'organisation judiciaire, du
-22 novembre 1941, laquelle vérifie que le médiateur remplit les conditions de l’article 9, alinéa 4 du présent règlement.
-6 Le médiateur prête devant le Conseil d'Etat le serment prévu aux articles 158 et 161C de la loi sur l'organisation judiciaire.
+5 Le Conseil d'Etat transmet pour avis la demande d'inscription à la commission de préavis (ci-après : la commission) instituée par l'article 68 de la loi sur l'organisation judiciaire, du 26
+septembre 2010(4), laquelle vérifie que le médiateur remplit les conditions de l’article 9, alinéa, 4 du présent règlement.
+6 Le médiateur prête devant le Conseil d'Etat le serment prévu à l’article 69 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (4).
 Art. 10 Indépendance et impartialité
 1 Le médiateur exerce ses fonctions en toute indépendance et impartialité sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à une
 entente qui ne serait pas librement consentie.
-2 Le médiateur doit se récuser dès lors que l’une des causes prévues aux articles 84 à 91 de la loi sur l'organisation judiciaire est réalisée, à moins que toutes les parties, dûment
-informées, consentent expressément à ce que la médiation ait lieu.
+2 Le médiateur doit se récuser dès lors que l’une des causes prévues à l’article 70 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (4), est réalisée, à moins que toutes les
+parties, dûment informées, consentent expressément à ce que la médiation ait lieu.
 Art. 11 Confidentialité
 1 Le médiateur est tenu de garder le secret conformément à l’article 16, alinéa 4, de la loi. Cette obligation subsiste après la cessation des fonctions.
 2 Le médiateur ne peut être entendu à quelque titre que ce soit sur les faits dont il a eu connaissance dans l’exercice de ses fonctions.
@@ -230,8 +230,13 @@ la santé et des droits des patients
 18.05.2010
 05.08.2010
 
+01.01.2011
+
+01.01.2011
+
 Modifications :
 1. n.t. : 16/1
 2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 3. n. : 2A, 2B, 2C, 2D, 2E, 2F, 4A, 5A;
 n.t. : 3/1, 3/3, 4, 5, 7
+4. n.t. : rectification selon 7C/1, B 2 05 (5A/2, 9/5, 9/6, 10/2)
