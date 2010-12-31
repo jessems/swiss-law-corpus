@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.151"
 title: "Règlement sur les piscines, les plages et les lieux de baignade publics"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/61462/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11615"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ publics
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
@@ -648,19 +648,19 @@ CHAPITRE 5
 Voies de droit
 Recours
 
-Art. 39 Les décisions prises en vertu du présent règlement peuvent faire
-l'objet d'un recours au département puis au Tribunal administratif
-conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197930).
+Art. 3930) Les décisions prises en vertu du présent règlement peuvent faire
+l'objet d'un recours au département puis au Tribunal cantonal conformément à
+la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+197931).
 
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
 Art. 40 Sont abrogés:
-a) le règlement sur les piscines du 8 juillet 197731), et ses normes techniques,
+a) le règlement sur les piscines du 8 juillet 197732), et ses normes techniques,
 du 15 juillet 1977;
-b) l'arrêté concernant le traitement de l'eau des piscines, du 27 janvier 197732).
+b) l'arrêté concernant le traitement de l'eau des piscines, du 27 janvier 197733).
 
 Entrée en vigueur
 
@@ -670,9 +670,13 @@ neuchâteloise.
 
 30)
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
-RLN VI 703
 32)
+RLN VI 703
+33)
 RLN VI 644
 31)
 
@@ -682,7 +686,7 @@ RLN VI 644
 ANNEXE 1
 Exigences de qualité de l'eau dans le bassin et exigences
 d'hygiène aux alentours du bassin et dans les locaux des piscines
-publiques33)
+publiques34)
 1. Exigences de qualité de l'eau dans le bassin des piscines publiques
 1a) Microbiologie:
 valeurs de tolérance1
@@ -720,7 +724,7 @@ Les méthodes du Manuel suisse des denrées alimentaires font référence
 pour les analyses. Au besoin, le service de la consommation et des affaires
 vétérinaires désigne les méthodes d'analyses à utiliser.
 
-33)
+34)
 
 10
 
@@ -759,7 +763,7 @@ atteinte;
 731.151
 ANNEXE 2
 Exigences de qualité de l'eau dans la zone dévolue à la baignade
-des étangs publics artificiels biologiques34)
+des étangs publics artificiels biologiques35)
 1a)
 
 Microbiologie:
@@ -787,7 +791,7 @@ et les examens spéciaux s’appliquent conformément aux recommandations
 pour l’évaluation hygiénique des étangs de baignade publique aménagés
 artificiellement, du 3 mai 2004, de l’Office fédéral de la santé publique.
 
-34)
+35)
 
 12
 
