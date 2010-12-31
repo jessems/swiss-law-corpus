@@ -1,52 +1,63 @@
 ---
 jurisdiction: "FR"
 number: "115.3"
-title: "Dekret über die Wahlkreise der Grossratswahl für die Legislaturperiode 2007–2011"
+title: "Gesetz über die Wahlkreise der Grossratswahl für die Legislaturperiode 2012-2016"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/29646/fr"
+version: "2011-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.3/versions/4984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6213"
-format: "pdf"
+format: "lexwork"
 ---
 
 115.3
-Décret
-du 16 novembre 2005
 
-définissant les cercles électoraux pour l’élection des
-membres du Grand Conseil pour la législature 2007–2011
+Loi définissant les cercles électoraux pour l'élection des membres du Grand Conseil pour la législature 2012–2016
+
+du 08.09.2010 (version entrée en vigueur le 01.01.2011)
 
 Le Grand Conseil du canton de Fribourg
-Vu l’article 95 al. 3 de la Constitution du canton de Fribourg du 16 mai
-2004 ;
-Vu le message du Conseil d’Etat du 13 septembre 2005 ;
+
+Vu l'article 95 al. 3 de la Constitution du canton de Fribourg du 16 mai 2004;
+
+Vu le message du Conseil d'Etat du 17 mai 2010;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-Définition
-1 Le canton de Fribourg est divisé en huit cercles électoraux pour l’élection
-des membres du Grand Conseil.
-2 Ces cercles électoraux sont :
-– la Ville de Fribourg ;
-– la Sarine-Campagne ;
-– la Singine ;
-– la Gruyère ;
-– le Lac ;
-– la Glâne ;
-– la Broye ;
-– la Veveyse.
-3 Le premier cercle électoral comprend la seule commune de Fribourg, le
-deuxième comprenant toutes les autres communes du district de la Sarine.
-Les six autres cercles électoraux ont la même circonscription que les
-districts administratifs du même nom.
+Décrète:
 
-1
+###### Art. 1
 
-115.3
-Art. 2
-Entrée en vigueur et validité
-Ce décret entre en vigueur le 1er juillet 2006 et expire à la fin de la
-législature 2007–2011.
+<sup>1</sup> Le canton de Fribourg est divisé en huit cercles électoraux pour l'élection des membres du Grand Conseil.
 
-2
+<sup>2</sup> Ces cercles électoraux sont:
+
+- a) la ville de Fribourg;
+- b) la Sarine-Campagne;
+- c) la Singine;
+- d) la Gruyère;
+- e) le Lac;
+- f) la Glâne;
+- g) la Broye;
+- h) la Veveyse.
+
+<sup>3</sup> Le premier cercle électoral comprend la seule commune de Fribourg et le deuxième, toutes les autres communes du district de la Sarine. Les six autres cercles électoraux ont la même circonscription que les districts administratifs du même nom.
+
+###### Art. 2
+
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 2011 et expire à la fin de la législature 2012–2016.
+
+<sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+2010_092
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 08.09.2010 | Acte | acte de base | 01.01.2011 | 2010_092 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 08.09.2010 | 01.01.2011 | 2010_092 |
