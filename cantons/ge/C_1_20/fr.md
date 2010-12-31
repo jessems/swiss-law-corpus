@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171101/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -259,7 +259,7 @@ d) à 20 760 F(3) pour l’étudiant célibataire qui détient l’autorité par
 faire état d’une décision judiciaire exécutoire au sens de l’article 26.
 Charge d’enfant
 
-2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (22), la limite du revenu propre déterminant
+2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (23), la limite du revenu propre déterminant
 est augmentée de 7 460 F par enfant. Cette somme est répartie entre les deux parents lorsque la situation de l’un et de l’autre est régie par le présent article.(11)
 Art. 22 Référence au revenu déterminant du groupe familial
 1 Lorsque le revenu déterminant du groupe familial de son répondant dépasse le double de la limite établie, selon l’article 18, pour l’octroi d’une allocation complète, l’allocation d’un
@@ -272,13 +272,13 @@ Art. 23(17) Revenu déterminant du couple
 1 Le calcul de l’allocation de l’étudiant est fondé sur le revenu déterminant du couple marié ou lié par un partenariat enregistré.
 2 Par revenu déterminant du couple marié ou lié par un partenariat enregistré, il faut entendre le revenu annuel brut, auquel s’ajoute la fortune nette après déduction d’une franchise de
 30 000 F par année prévisible de formation. Le nombre des années prises en compte correspond au temps minimal requis pour l’accomplissement du programme de la formation
-considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22), donne droit à une franchise supplémentaire de 30 000 F à
+considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(23), donne droit à une franchise supplémentaire de 30 000 F à
 déduire de la fortune.
 Art. 24(17) Limite du revenu déterminant
 1 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple d’étudiants mariés ou liés par un partenariat enregistré est fixée à 20 760 F, montant augmenté de
-7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22).
+7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(23).
 2 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple marié ou lié par un partenariat enregistré, dont un seul conjoint ou partenaire enregistré est
-étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22).
+étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(23).
 
 Art. 25 Référence au revenu déterminant du groupe familial
 1 Le droit à toute allocation cesse lorsque le revenu déterminant du groupe familial du répondant d’un étudiant marié ou lié par un partenariat enregistré dépasse le triple de la limite
@@ -316,7 +316,7 @@ Art. 29 Allocation majorée ou prêt complémentaire pour charges de famille
 1 Lorsqu’ils ont une ou plusieurs charges de famille, l’allocataire marié ou lié par un partenariat enregistré et l’allocataire indépendant qui remplit les conditions posées à l’article 21,
 alinéa 1, lettre d, peuvent présenter une demande motivée en vue d’une majoration ou en vue d’un prêt complémentaire à leur allocation. Ces prestations supplémentaires peuvent être
 accordées si les ressources indispensables à l’entretien de leurs enfants ou de tierces personnes à leur charge, au sens de la loi sur l’imposition des personnes physiques, du 27
-septembre 2009(22), sont insuffisantes en raison de circonstances indépendantes de leur volonté. (17)
+septembre 2009(23), sont insuffisantes en raison de circonstances indépendantes de leur volonté. (17)
 2 La majoration de l’allocation et le prêt complémentaire s’élèvent chacun à 50% du montant de l’allocation entière. Ces deux prestations peuvent être cumulées.
 Art. 30 Prêt convertible en allocation
 Lorsque des examens de passage sont prévus au terme d’une période préparatoire, pour les types d’enseignement fixés dans le règlement, seuls des prêts sont accordés. Ils sont
@@ -413,7 +413,7 @@ Art. 41 Compétences et nomination
 3 Le Conseil d’Etat nomme les membres de la commission ainsi qu’un suppléant pour chacun d’eux et veille à une représentation masculine et féminine équitable.
 Art. 42 Composition
 1 Participent à chacune des 3 sous-commissions :
-a) 1 représentant juriste du département de l’instruction publique, de la culture et du sport (23);
+a) 1 représentant juriste du département de l’instruction publique, de la culture et du sport (24);
 b) 1 représentant de l’administration fiscale cantonale;
 c) 1 représentant des associations professionnelles d’employeurs;
 d) 1 représentant des associations professionnelles de travailleurs;
@@ -440,7 +440,7 @@ c) 1 représentant du centre d’enseignement des professions de la santé et de
 d) 1 assistant social;
 e) 1 représentant des étudiants.
 Art. 43 Présidence
-1 Le chef du département de l’instruction publique, de la culture et du sport (23) nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres
+1 Le chef du département de l’instruction publique, de la culture et du sport (24) nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres
 de la commission.
 2 Les 3 présidents veillent à la cohérence de la pratique suivie par la commission.
 Art. 44(10)
@@ -476,8 +476,8 @@ justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’
 Art. 50 Sanctions pénales
 1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins
 d'encourir une peine plus sévère en vertu du code pénal suisse.(15)
-2 Le département de l'instruction publique, de la culture et du sport (23) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
+2 Le département de l'instruction publique, de la culture et du sport (24) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (22)
 Art. 51 Secret fiscal
 Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (21) sont tenus au secret de fonction. Ils
 prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
@@ -562,10 +562,12 @@ Modifications :
 
 a. : 36A
 21. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
-22. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à
+22. n.t. : 50/3
+23. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à
 froid), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 21/2, 23/2, 24, 29/1
-23. n.t. : rectification selon 7C/1, B 2 05 (42/1a, 43/1, 50/2)
+24. n.t. : rectification selon 7C/1, B 2 05 (42/1a, 43/1, 50/2)
 
 11.11.2008 11.11.2008
+27.08.2009 01.01.2011
 27.09.2009 01.01.2010
 18.05.2010 18.05.2010
