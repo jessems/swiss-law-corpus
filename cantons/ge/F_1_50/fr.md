@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/171067/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -25,10 +25,9 @@ Chapitre I Dispositions générales
 Art. 1 Champ d’application
 1 La présente loi détermine l’organisation de la prison, ainsi que les droits et obligations du personnel.
 2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
-établissements publics médicaux(19), du 4 décembre 1997, et à son règlement d’application. (8)
+établissements publics médicaux(20), du 4 décembre 1997, et à son règlement d’application. (8)
 3 Le Conseil d’Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13)
-4 Sont réservées en particulier les dispositions du droit fédéral, des concordats conclus entre l’Etat de Genève et d’autres cantons, ainsi que du code de procédure pénale, du 29
-septembre 1977.
+4 Sont réservées en particulier les dispositions du droit fédéral ainsi que celles des concordats conclus entre l’Etat de Genève et d’autres cantons. (17)
 
 Chapitre II Organisation
 Art. 2 (11) Autorité supérieure
@@ -44,10 +43,10 @@ a) les fonctionnaires de la prison, soit au maximum :
 6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
 b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives.
 2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus.
-3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (18) (ci-après : département), compte tenu des besoins. Il ne peut
+3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (19) (ci-après : département), compte tenu des besoins. Il ne peut
 dépasser le tiers de l’effectif total des fonctionnaires de la prison.
 Art. 4 Attributions du directeur
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (18).(11)
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (19).(11)
 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 Art. 5 Conseil de direction
 1 Le directeur est assisté d’un conseil de direction, composé du directeur adjoint et de 4 autres membres, dont le gardien-chef et les gardiens-chefs adjoints.
@@ -92,13 +91,13 @@ Art. 8A (11) Heures supplémentaires
 l’occasion de services exceptionnels, peuvent être rétribuées en espèces sur décision du chef du département.
 4 Les dispositions prévues aux articles 24 et 25 demeurent applicables.
 Art. 8B (11) Horaire à temps partiel
-
 1 Les fonctionnaires qui ont été confirmés dans leurs fonctions peuvent être autorisés à exercer une activité à temps partiel.
+
 2 Ils doivent accomplir 50% au moins de l’horaire de travail en vigueur dans l’administration cantonale.
 3 Ils ne peuvent exercer une autre activité professionnelle, sauf cas exceptionnel soumis à l’autorisation du Conseil d’Etat.
 Art. 9 (10) Secret de fonction
 1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information
-du public, l’accès aux documents et la protection des données personnelles(19), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
+du public, l’accès aux documents et la protection des données personnelles(20), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du
@@ -125,8 +124,8 @@ Art. 14A(14) Résiliation des rapports de service
 1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de la prison pour motif fondé, notamment en raison de l'inaptitude à remplir les
 exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement de la prison.
 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
-3 Le délai de résiliation des rapports de service est de trois mois pour la fin d'un mois.
-4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (19),
+3 Le délai de résiliation des rapports de service est de 3 mois pour la fin d'un mois.
+4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (20),
 du 4 décembre 1997, s'appliquent par analogie.
 5 L'article 15 de la présente loi demeure réservé.
 Art. 15(14) Mise à la retraite pour cause d’invalidité
@@ -141,13 +140,9 @@ Art. 15A(14)Prestations spéciales
 1 Indépendamment des dispositions de l'article 15, le Conseil d'Etat peut accorder des prestations spéciales au fonctionnaire atteint d'une invalidité permanente, totale ou partielle,
 lorsque celle-ci est la conséquence de lésions subies dans l'accomplissement du service.
 2 Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel de l’Etat.
-Art. 16 Limite d’âge
-1 La limite d’âge est fixée à :
-a) 63 ans révolus pour le directeur, le directeur adjoint et le gardien-chef;
-b) 60 ans révolus pour les gardiens-chefs adjoints;
-c) 57 ans révolus pour tous les autres fonctionnaires.
-2 Lorsqu’ils n’ont pas encore droit au maximum de pension correspondant à leur grade (art. 19 des statuts de la caisse de prévoyance des fonctionnaires de police et de la prison, ciaprès : la caisse de prévoyance) et qu’ils sont capables de remplir leurs fonctions, les membres de la caisse de prévoyance qui atteignent la limite d’âge peuvent être autorisés, sur
-demande, à rester en activité. Toutefois, cette autorisation ne peut se prolonger au-delà du jour où l’intéressé a droit au maximum de pension, ni dépasser de 2 ans la limite d’âge.
+Art. 16(21) Age de la retraite et limite d'âge
+1 L'âge de la retraite des fonctionnaires de la prison est fixé à 58 ans.
+2 La limite d'âge pour les fonctionnaires de la prison est fixée à 65 ans.
 Art. 17 Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées au personnel de la prison sont, suivant la gravité du cas :
 a) le blâme;
@@ -174,29 +169,31 @@ d’un avocat.
 recours.(14)
 7 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
 suspendue, le cas échéant, pendant la durée de l'enquête administrative.(14)
-
 Art. 19 Suspension provisoire
 1 Dans l’attente du résultat de l’enquête préalable ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le
 fonctionnaire auquel est reproché un manquement incompatible avec les devoirs de sa charge ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
+
 4 A l’issue de l’enquête préalable, l’autorité veille à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine disciplinaire.
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 20(15) Recours hiérarchique
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
-Art. 20A(15) Proposition de réintégration par le Tribunal administratif
-1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la
-réintégration.
-2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
-traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois.
-3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service ou de fonction.
+Art. 20A(15) Proposition de réintégration par la chambre administrative de la Cour de justice (22)
+1 La chambre administrative de la Cour de justice (22) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à
+l'autorité compétente la réintégration.
+2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (22) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
+supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure
+à 6 mois.
+3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (22) a constaté l'absence de violation des devoirs
+de service ou de fonction.
 
 Chapitre IV Traitements et autres prestations
-Art. 21(17) Traitements
+Art. 21(18) Traitements
 Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des
-établissements hospitaliers(19), du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
-[Art. 22, 23] (17)
-Art. 24(17) Indemnité pour risques inhérents à la fonction
+établissements hospitaliers(20), du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
+[Art. 22, 23] (18)
+Art. 24(18) Indemnité pour risques inhérents à la fonction
 Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
 Art. 25 Indemnité pour service de nuit et travaux spéciaux
 1 Les fonctionnaires qui effectuent un service de nuit, dirigent des travaux manuels ou d’instruction dans les ateliers reçoivent une indemnité mensuelle dont le montant est fixé par le
@@ -204,7 +201,7 @@ Conseil d’Etat, compte tenu des connaissances des intéressés et de leur resp
 2 Pour chaque journée d’absence, cette indemnité est diminuée de un trentième.
 Art. 26 Habillement
 L’Etat fournit aux fonctionnaires l’habillement nécessaire à l’accomplissement du service.
-Art. 26A(17) Indemnités
+Art. 26A(18) Indemnités
 Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de la prison conformément à la présente loi.
 Art. 27 Interdiction des casuels
 Les fonctionnaires n’ont droit, en dehors du traitement et des indemnités prévus par la présente loi, à aucun casuel de quelque nature que ce soit.
@@ -288,15 +285,21 @@ Entrée en vigueur
 
 18.09.2008
 13.11.2008
+27.08.2009
 17.12.2009
 18.05.2010
 31.08.2010
+03.12.2010
+01.01.2011
 
 01.01.2009
 01.01.2009
+01.01.2011
 16.02.2010
 18.05.2010
 31.08.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 1/2
@@ -317,6 +320,9 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2;
 a. : 30, 31
 15. n.t. : 20, 20A
 16. n.t. : 22/b, 24
-17. n. : 26A; n.t. : 21, 24; a. : 22, 23
-18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1)
-19. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21)
+17. n.t. : 1/4
+18. n. : 26A; n.t. : 21, 24; a. : 22, 23
+19. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1)
+20. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21)
+21. n.t. : 16
+22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3)
