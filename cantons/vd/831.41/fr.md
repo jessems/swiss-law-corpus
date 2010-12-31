@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130738/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "pdf"
 ---
 
-Adopté le 26.09.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2010 (en vigueur)
+Adopté le 26.09.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur les Retraites Populaires
@@ -106,7 +106,7 @@ Chapitre III
 Gestion et contrôle
 
 Art. 11
-Rapport annuel et bilan technique 1, 3
+Rapport annuel et bilan technique 1, 3, 4
 1
 Les RP établissent chaque année le bilan technique de leurs opérations, ainsi qu'un rapport détaillé sur celles-ci, leur
 situation financière et la nature de leurs placements.
@@ -116,14 +116,12 @@ Un expert technique est chargé de contrôler le bilan technique annuel. Il éta
 
 3
 
-En cas de découvert du bilan technique, l'article 12, lettre g) s'applique. Le montant nécessaire est d'abord prélevé sur le
-fonds de compensation. En cas d'insuffisance du fonds, l'Etat supporte l'intérêt du découvert à un taux supérieur de ¼ % au
-taux technique.
+…
+
 4
 
-En contrepartie du risque assumé selon l'alinéa 3 ci-dessus, les RP versent à l'Etat une contribution annuelle correspondant
-à 0.25% de la différence entre le montant de la réserve de fluctuation de valeurs nécessaire et celui de la réserve effective
-au bouclement des comptes de l'exercice précédent. Le Conseil d'Etat règle les modalités, après consultation des RP.
+…
+
 Art. 11a
 Mesures 3
 1
@@ -175,14 +173,14 @@ d'établir le rapport spécifique prévu à l'article11a, lettre d et de procéd
 alinéa1. Cet expert doit être agréé au sens de la LPP A.
 
 Art. 13
-Conseil d'administration
+Conseil d'administration 4
 1
 Les RP sont administrées par un conseil d'administration composé d'un président et de six membres nommés par le
 Conseil d'Etat pour quatre ans et rééligibles.
 2
 
-Leur mandat ne peut être prolongé au-delà de l'année où ils atteignent leur 65e anniversaire; sa durée est limitée à seize
-ans. Les années passées au conseil d'administration par un conseiller d'Etat en exercice ne sont pas prises en compte.
+Leur mandat ne peut être prolongé au-delà de l'année où ils atteignent leur 70e anniversaire ; sa durée est limitée à seize
+ans. Les années passées au conseil d'administration par un Conseiller d'Etat en exercice ne sont pas prises en compte.
 3
 
 Le conseil d'administration s'organise lui-même notamment en désignant son vice-président et son secrétaire. Ce dernier
@@ -303,7 +301,7 @@ Tableau des modifications ( LRP )
 831.41
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.01.2011
 
 Loi sur les Retraites Populaires (LRP)
 du 26.09.1989
@@ -401,9 +399,13 @@ Art.
 Alinéa(s)
 2
 
+En vigueur le
+
 1g
 
-En vigueur le
+831.41-04
+
+modif. en
 
 Etat
 Modification
@@ -413,6 +415,29 @@ Modification
 
 historique
 historique
+historique
+historique
+
+(RA/FAO 24/28/31.12.2010) ev le 01.01.2011
+
+(RA/FAO 18.02.2011)
+
+bloc le 14.12.2010
+Actes liés
+Art.
+11
+13
+
+Alinéa(s)
+3,4
+2
+
+En vigueur le
+
+Etat
+Abrogation
+Modification
+
 historique
 historique
 
@@ -435,7 +460,7 @@ Comm. A : Loi du 12.09.1984 sur la prévoyance professionnelle de certaines cat�
 172.45)
 
 Art. 14 lien vers article
-Comm. A : Règlement du 05.01.1990 d'organisation des Retraites Populaires ( RSV 831.41.2)
+Comm. A : Règlement du 05.01.1990 d'organisation des Retraites Populaires (RSV 831.41.2)
 
 Art. 15 lien vers article
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS
@@ -457,7 +482,7 @@ Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieill
 Art. 19 lien vers article
 Comm. A : Loi fédérale du 02.04.1908 sur le contrat d’assurance (RS 221.229.1)
 Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-Comm. C : Règlement du 05.01.1990 d'organisation des Retraites Populaires ( RSV 831.41.2)
+Comm. C : Règlement du 05.01.1990 d'organisation des Retraites Populaires (RSV 831.41.2)
 
 Art. 20 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
