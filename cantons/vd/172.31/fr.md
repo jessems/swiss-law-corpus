@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e4bec3fb-b953-4a5e-8e80-c3db0ea79e46/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8b1aca05-b05e-4e33-ace1-ff00c54b8dc2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "portal-html"
 ---
@@ -162,7 +162,7 @@ décrète
 
 ###### Art. 16 c) Procédure[^8]
 
-<sup>1</sup> Les dispositions de procédure fixées au titre II, chapitre II de la loi du 17 mai 1999 sur la juridiction du travail s'appliquent par analogie.
+<sup>1</sup> La procédure est régie par les articles 103 et suivants du code de droit privé judiciaire vaudois[^9] .
 
 <sup>2</sup> Le for de l'action est à Lausanne.
 
@@ -172,13 +172,13 @@ décrète
 
 <sup>5</sup> Il n'y a pas de féries annuelles dans les contestations prévues à l'article 14.
 
-<sup>6</sup> La procédure est gratuite lorsque la valeur litigieuse est inférieure à Fr. 30'000.-. L'article 42 de la loi sur la juridiction du travail est réservé.
+<sup>6</sup> La procédure est gratuite lorsque la valeur litigieuse est inférieure à Fr. 30'000.–. L'article 108 du Code de procédure civile suisse (CPC)[^10] est applicable.
 
-<sup>7</sup> Lorsque la valeur litigieuse excède Fr. 30'000.--, les parties avancent les frais effectifs et la moitié des émoluments ordinaires.
+<sup>7</sup> Lorsque la valeur litigieuse excède Fr. 30'000.–, les parties avancent la totalité des frais d'administration des preuves et de traduction et la moitié des émoluments forfaitaires.
 
 <sup>8</sup> La partie téméraire peut être astreinte au paiement intégral des émoluments ordinaires.
 
-<sup>9</sup> La valeur litigieuse se détermine conformément à l'article 116 OJV.
+<sup>9</sup> La valeur litigieuse se détermine conformément aux articles 91 à 94 du CPC.
 
 <sup>10</sup> L'Etat est représenté par l'autorité dont la décision est contestée ou par celle qu'il désigne.
 
@@ -245,7 +245,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat arrête l'échelle des salaires. Il fixe le nombre de classes et leur amplitude.
 
-<sup>2</sup> Il détermine les modalités de progression du salaire (augmentation annuelle) à l'intérieur de chaque classe[^9] .
+<sup>2</sup> Il détermine les modalités de progression du salaire (augmentation annuelle) à l'intérieur de chaque classe[^11] .
 
 <sup>3</sup> Le Conseil d'Etat définit les fonctions et les évalue.
 
@@ -257,7 +257,7 @@ décrète
 
 <sup>3</sup> Pour maintenir ou renforcer l'attractivité de l'Etat ou lorsque la situation financière du canton est difficile, le Conseil d'Etat peut, pour une durée limitée, instaurer des mesures d'exception dans la politique salariale. Ces mesures ne dépasseront pas 30% du budget affecté aux augmentations annuelles. Le choix et le montant total de ces mesures sont négociés avec les associations du personnel.
 
-<sup>4</sup> Lorsque le marché du travail l'exige, le Conseil d'Etat peut décider, pour certaines catégories de fonction et à titre temporaire, d'augmenter le montant maximum d'une classe. Un règlement précise les modalités[^9] .
+<sup>4</sup> Lorsque le marché du travail l'exige, le Conseil d'Etat peut décider, pour certaines catégories de fonction et à titre temporaire, d'augmenter le montant maximum d'une classe. Un règlement précise les modalités[^11] .
 
 ###### Art. 26 Salaire initial et augmentation annuelle
 
@@ -265,11 +265,11 @@ décrète
 
 <sup>2</sup> Au début de chaque année civile et après au moins six mois d'activité, le collaborateur obtient une augmentation annuelle jusqu'au maximum de la classe de la fonction qu'il occupe.
 
-<sup>3</sup> En cas de prestations particulièrement élevées, l'autorité d'engagement peut octroyer des augmentations de salaire plus importantes. Elle peut également décider d'octroyer au collaborateur un salaire supérieur au maximum de la classe de la fonction occupée. Un règlement précise les modalités[^9] .
+<sup>3</sup> En cas de prestations particulièrement élevées, l'autorité d'engagement peut octroyer des augmentations de salaire plus importantes. Elle peut également décider d'octroyer au collaborateur un salaire supérieur au maximum de la classe de la fonction occupée. Un règlement précise les modalités[^11] .
 
 <sup>4</sup> Si les prestations du collaborateur sont insuffisantes, elle peut bloquer le salaire, au maximum deux fois consécutivement, sous réserve des cas de transfert ou de résiliation.
 
-###### Art. 27 …[^10]
+###### Art. 27 …[^12]
 
 ###### Art. 28 Prestations en nature et indemnités
 
@@ -285,7 +285,7 @@ décrète
 
 <sup>1</sup> Le salaire peut être compensé avec toutes les sommes dues par le collaborateur à l'Etat. Celui-ci retient sur le salaire les contributions dues au titre des assurances sociales. Le Code des obligations est applicable pour le surplus.
 
-<sup>2</sup> Le salaire ne peut faire l'objet d'une cession que dans la mesure où il est saisissable en vertu de la loi fédérale sur la poursuite pour dettes et faillites[^11] .
+<sup>2</sup> Le salaire ne peut faire l'objet d'une cession que dans la mesure où il est saisissable en vertu de la loi fédérale sur la poursuite pour dettes et faillites[^13] .
 
 ## Section II Protection sociale, vacances et congé
 
@@ -311,7 +311,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat fixe le nombre de semaines de vacances des collaborateurs. Il peut prévoir un nombre de semaines progressif selon l'âge.
 
-###### Art. 35 Congés divers[^12]
+###### Art. 35 Congés divers[^14]
 
 <sup>1</sup> Le service accorde aux collaborateurs :
 
@@ -328,7 +328,7 @@ décrète
 
 <sup>4</sup> Les services sont compétents pour accorder un congé de courte durée, notamment pour certaines circonstances familiales.
 
-<sup>5</sup> Le Conseil d'Etat peut instaurer des congés prolongés. Un règlement[^13] détermine les conditions et les modalités d'octroi.
+<sup>5</sup> Le Conseil d'Etat peut instaurer des congés prolongés. Un règlement[^15] détermine les conditions et les modalités d'octroi.
 
 ## Section III Entretien d'appréciation et formation
 
@@ -344,7 +344,7 @@ décrète
 
 <sup>1</sup> L'Etat et les collaborateurs partagent la responsabilité du maintien d'une formation suffisante.
 
-###### Art. 37a[^14]
+###### Art. 37a[^16]
 
 <sup>1</sup> L'Etat confie à la "Fondation pour un Centre d'éducation permanente (CEP)" la conception, le développement et la mise en œuvre de la formation continue destinée aux collaborateurs et aux apprentis de l'Administration cantonale ainsi qu'aux membres des autorités cantonales.
 
@@ -354,11 +354,11 @@ décrète
 
 <sup>4</sup> La convention mentionne l'autorité qui assure le suivi et le contrôle des subventions et définit notamment le mandat du CEP, les modalités de facturation des cours et les conditions d'engagement du personnel du CEP. Elle est conclue pour une durée minimale de deux ans, mais au maximum pour cinq ans.
 
-###### Art. 37b[^15]
+###### Art. 37b[^17]
 
 <sup>1</sup> L'organe suprême du CEP est composé majoritairement de représentants de l'Etat.
 
-###### Art. 37c[^16]
+###### Art. 37c[^18]
 
 <sup>1</sup> L'Etat de Vaud accorde au CEP une subvention pour l'accomplissement de son mandat.
 
@@ -366,7 +366,7 @@ décrète
 
 <sup>3</sup> La subvention est intégrée au budget du Service du personnel qui en assure l'administration.
 
-###### Art. 37d[^17]
+###### Art. 37d[^19]
 
 <sup>1</sup> La subvention consiste en une prestation pécuniaire annuelle.
 
@@ -374,7 +374,7 @@ décrète
 
 <sup>3</sup> Lorsque au terme de l'exercice comptable, le montant de la subvention dépasse le montant des dépenses effectives occasionnées pour la mise en oeuvre des formations, le CEP rembourse l'excédent à l'Etat.
 
-###### Art. 37e[^18]
+###### Art. 37e[^20]
 
 <sup>1</sup> Le CEP établit chaque année un rapport de gestion portant notamment sur l'activité de la fondation et sur l'utilisation de la subvention. Il le remet au Conseil d'Etat avec le compte de résultats, le bilan et le rapport du vérificateur des comptes.
 
@@ -390,13 +390,13 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat peut instaurer d'autres congés formation de durée plus importante, rétribués ou non.
 
-<sup>3</sup> Un règlement[^19] définit les modalités et précise l'étendue de ces droits.
+<sup>3</sup> Un règlement[^21] définit les modalités et précise l'étendue de ces droits.
 
 ## Section IV Responsabilités civile et pénale
 
 ###### Art. 40 Responsabilité civile
 
-<sup>1</sup> La responsabilité des collaborateurs pour le dommage causé aux tiers dans l'exercice de leurs tâches est réglée par la loi cantonale sur la responsabilité de l'Etat, des communes et de leurs agents[^20] ou par les dispositions du droit fédéral.
+<sup>1</sup> La responsabilité des collaborateurs pour le dommage causé aux tiers dans l'exercice de leurs tâches est réglée par la loi cantonale sur la responsabilité de l'Etat, des communes et de leurs agents[^22] ou par les dispositions du droit fédéral.
 
 <sup>2</sup> Le Conseil d'Etat détermine l'aide financière qu'il apporte aux collaborateurs dont la responsabilité est régie par le droit fédéral.
 
@@ -426,7 +426,7 @@ décrète
 
 <sup>1</sup> Les collaborateurs disposent du droit de consulter leurs dossiers personnels.
 
-<sup>2</sup> Un règlement[^13] définit les modalités de la consultation.
+<sup>2</sup> Un règlement[^15] définit les modalités de la consultation.
 
 ###### Art. 46 Information
 
@@ -450,7 +450,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat peut instaurer des modèles d'aménagement du temps de travail.
 
-<sup>2</sup> Un règlement[^13] détermine les conditions selon lesquelles un modèle est choisi.
+<sup>2</sup> Un règlement[^15] détermine les conditions selon lesquelles un modèle est choisi.
 
 <sup>3</sup> Une éventuelle contestation est soumise à la COPAR qui tranche définitivement.
 
@@ -487,7 +487,7 @@ décrète
 
 <sup>5</sup> Un service minimum est assuré dans les secteurs où un arrêt de travail mettrait en péril les prestations indispensables à la population. Le Conseil d'Etat détermine les secteurs d'activité et prévoit les modalités du service minimum.
 
-###### Art. 53 Organe de conciliation et d'arbitrage[^21]
+###### Art. 53 Organe de conciliation et d'arbitrage[^23]
 
 <sup>1</sup> L'organe de conciliation est composé de trois personnes désignées pour quatre ans par le Tribunal cantonal au début de chaque législature.
 
@@ -495,7 +495,7 @@ décrète
 
 <sup>3</sup> Après le constat de l'échec de la conciliation, les parties peuvent décider, au plus tard dix jours après réception de l'acte de non-conciliation, de soumettre le différend à l'arbitrage des personnes désignées à l'alinéa premier. La sentence arbitrale est définitive et obligatoire pour les parties.
 
-<sup>4</sup> Un règlement[^22] précise les modalités.
+<sup>4</sup> Un règlement[^24] précise les modalités.
 
 # Chapitre VI Fin des rapports de travail
 
@@ -510,9 +510,9 @@ décrète
 - e. la résiliation du contrat;
 - f. la suppression du poste.
 
-###### Art. 55 Mise à la retraite[^23]
+###### Art. 55 Mise à la retraite[^25]
 
-<sup>1</sup> Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions[^24] , le contrat de travail entre l'Etat et le collaborateur prend fin automatiquement.
+<sup>1</sup> Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions[^26] , le contrat de travail entre l'Etat et le collaborateur prend fin automatiquement.
 
 ###### Art. 56 Retraite anticipée
 
@@ -601,7 +601,7 @@ décrète
 
 <sup>1</sup> A l'exception des articles 49, 51, 51bis, 52 et 53, alinéa 1, la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogée.
 
-<sup>2</sup> Le Conseil d'Etat est habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de l'adoption et de l'entrée en vigueur des normes réglementaires portant sur ces objets[^25] .
+<sup>2</sup> Le Conseil d'Etat est habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de l'adoption et de l'entrée en vigueur des normes réglementaires portant sur ces objets[^27] .
 
 <sup>3</sup> Par voie d'arrêté, le Conseil d'Etat peut modifier l'article 53, alinéa 1 de la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales pour fixer le montant des augmentations annuelles.
 
@@ -629,28 +629,28 @@ décrète
 [^6]: Historique: Modif. 2 du 23.03.2004 (Modification Al. 2,4,6; entrée en vigueur au 01.06.2004)
 [^7]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
 [^8]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1,6,7,9; entrée en vigueur au 01.01.2011) / Modif. 6 du 29.04.2014 (Introduction Al. 11; entrée en vigueur au 01.09.2014)
-[^9]: Par arrêté du 09.12.2002, le Conseil d’Etat a réservé l’entrée en vigueur des articles 24, alinéas 1 et 2, 25, alinéa 4 et 26, alinéa 3, 2ème phrase de la présente loi à une date ultérieure.
-[^10]: Historique: Modif. 1 du 17.12.2003 (Abrogation Art. 27; entrée en vigueur au 01.01.2004)
-[^11]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^12]: Historique: Modif. 7 du 16.06.2015 (Modification Al. 1 e; entrée en vigueur au 01.10.2015) / Modif. 10 du 17.11.2020 (Modification Al. 1, c; entrée en vigueur au 01.02.2021)
-[^13]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^14]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37a; entrée en vigueur au 01.01.2009)
-[^15]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37b; entrée en vigueur au 01.01.2009)
-[^16]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37c; entrée en vigueur au 01.01.2009)
-[^17]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37d; entrée en vigueur au 01.01.2009)
-[^18]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37e; entrée en vigueur au 01.01.2009)
-[^19]: Règlement du 09.12.2002 sur la formation continue (BLV 172.31.2)
-[^20]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-[^21]: Historique: Modif. 5 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
-[^22]: Règlement du 09.12.2002 sur l'organe de conciliation et d'arbitrage (BLV 172.31.5)
-[^23]: Historique: Modif. 8 du 10.05.2016 (Introduction Art. 20a; entrée en vigueur au 01.01.2017; Modification Al. t,1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
-[^24]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
-[^25]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
-[^26]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^27]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^28]: Voir l'organigramme de l'Etat de Vaud
-[^29]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^30]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^9]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^10]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^11]: Par arrêté du 09.12.2002, le Conseil d’Etat a réservé l’entrée en vigueur des articles 24, alinéas 1 et 2, 25, alinéa 4 et 26, alinéa 3, 2ème phrase de la présente loi à une date ultérieure.
+[^12]: Historique: Modif. 1 du 17.12.2003 (Abrogation Art. 27; entrée en vigueur au 01.01.2004)
+[^13]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^14]: Historique: Modif. 7 du 16.06.2015 (Modification Al. 1 e; entrée en vigueur au 01.10.2015) / Modif. 10 du 17.11.2020 (Modification Al. 1, c; entrée en vigueur au 01.02.2021)
+[^15]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^16]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37a; entrée en vigueur au 01.01.2009)
+[^17]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37b; entrée en vigueur au 01.01.2009)
+[^18]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37c; entrée en vigueur au 01.01.2009)
+[^19]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37d; entrée en vigueur au 01.01.2009)
+[^20]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37e; entrée en vigueur au 01.01.2009)
+[^21]: Règlement du 09.12.2002 sur la formation continue (BLV 172.31.2)
+[^22]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^23]: Historique: Modif. 5 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
+[^24]: Règlement du 09.12.2002 sur l'organe de conciliation et d'arbitrage (BLV 172.31.5)
+[^25]: Historique: Modif. 8 du 10.05.2016 (Introduction Art. 20a; entrée en vigueur au 01.01.2017; Modification Al. t,1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
+[^26]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
+[^27]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^28]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^29]: Voir l'organigramme de l'Etat de Vaud
+[^30]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
 [^31]: Code des obligations du 30 mars 1911, RS 220
 [^32]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
 [^33]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
