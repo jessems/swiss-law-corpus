@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/170351/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Art. 2 Pérennité de l'agriculture
 Le canton prend des mesures pour maintenir une population paysanne et une surface agricole utile suffisante en vue de permettre à l'agriculture de répondre aux buts définis à l'article
 1, alinéa 1.
 Art. 3 Mise en œuvre
-Sont, en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement durable de l’agriculture genevoise, ainsi que l’esprit d’entreprise des
+Sont en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement durable de l’agriculture genevoise, ainsi que l’esprit d’entreprise des
 agriculteurs et de leurs organisations professionnelles.
 Art. 4 Champ d’application
 La présente loi s’applique à tous les secteurs de l’agriculture, au sens de la loi fédérale, en tant qu’ils ne sont pas régis par une législation spéciale.
@@ -161,8 +161,8 @@ Art. 32 Commission d'attribution
 3 Cette commission travaille en collaboration avec l'organisme chargé de la promotion des produits agricoles de Genève.
 4 Des sous-commissions peuvent être créées par secteurs de production.
 Art. 33 Fonds de compensation agricole
-1 Les compensations financières, visées à l'article 22 de la présente loi, servent à alimenter, en complément à des contributions de l'Etat inscrites aux budgets, un fonds destiné à
-financer les mesures prévues au chapitre IV de la présente loi.
+1 Les compensations financières, visées à l'article 22 de la présente loi, servent à alimenter, en complément à des contributions de l'Etat inscrites au budget, un fonds destiné à
+financer les mesures prévues au chapitre IV de la présente loi. Ce fonds peut également contribuer au financement d’autres mesures en rapport avec l’agriculture. (2)
 2 Le département institue une commission d'attribution du fonds de compensation agricole, chargée d'en définir l'affectation.
 3 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
 
@@ -209,7 +209,7 @@ La présente loi entre en vigueur le 1 er janvier 2005.
 Art. 43 Dispositions transitoires
 Organismes génétiquement modifiés
 
-1 Seuls ont droit aux prestations cantonales prévues dans la présente loi, les agriculteurs qui n'utilisent pas d'organismes génétiquement modifiés, ni de produits qui en sont issus.
+1 Seuls ont droit aux prestations cantonales prévues dans la présente loi les agriculteurs qui n'utilisent pas d'organismes génétiquement modifiés, ni de produits qui en sont issus.
 2 Le non-usage de tels organismes est attesté par tout document prouvant que les intéressés ont requis les informations nécessaires sur les produits qu'ils utilisent et leur composition.
 3 Le non-respect, par les agriculteurs, de leurs engagements, entraîne la prise des mesures et sanctions prévues dans le chapitre IX de la présente loi.
 4 A intervalles réguliers, le Conseil d'Etat procède à un réexamen de cette problématique, ce en fonction de l'évolution de la recherche et des prescriptions du droit fédéral.
@@ -231,8 +231,11 @@ Entrée en vigueur
 01.01.2005
 
 25.01.2008
+01.07.2010
 
 08.04.2008
+01.01.2011
 
-Modification :
+Modifications :
 1. n. : 34/3
+2. n.t. : 33/1
