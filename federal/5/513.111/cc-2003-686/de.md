@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Verordnung des VBS vom 28. November 2003 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 513.111
 
 (VOA-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2010)
+vom 28. November 2003 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 9 Absatz 2 der Verordnung der Bundesversammlung
@@ -117,10 +117,9 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 2002 892 Art. 24 Abs. 2 Ziff. 2]
 In der AS nicht veröffentlicht.
 
-513.111
-
 Verordnung des VBS
 
+513.111
 Anhänge 1 und 26
 (Art. 1 und 2)
 Anhang 37
@@ -130,7 +129,7 @@ Anhang 37
 7
 
 Diese Anhänge und ihre Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5385, 2005 5445, 2007 81 5255, 2008 6451, 2009 6501).
+(siehe AS 2004 5385, 2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103).
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
 (siehe AS 2004 5385).
 
