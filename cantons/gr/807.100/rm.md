@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/41877/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41884/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ autorisada da far cunvegnas da prestaziun cun la confederaziun.
 
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1629, mess en vigur il 1. da schaner 2008
-1-1-2009
+1-1-2011
 
 1
 
@@ -120,7 +120,7 @@ Las vischnancas procuran ch'ils stabiliments possian vegnir utilisads senza priv
 
 2
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -178,7 +178,7 @@ esser sutpassà durant 3 onns consecutivs.
 La via sto vegnir surpigliada da la vischnanca en il stadi existent. Il
 chantun n'ha nagin dretg d'indemnisaziun.
 
-1-1-2009
+1-1-2011
 
 3
 
@@ -249,7 +249,7 @@ Tgi che creescha in stadi illegal u tolerescha in tal, è responsabel per tut
 ils donns che resultan da tal per il chantun u per terzas persunas.
 1
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -304,7 +304,7 @@ Art. 17
 1
 En il project d'exposiziun pon vegnir fixadas lingias da construcziun. Lingias da
 Quellas servan a tegnair liber spazis sur e sut terra per lung da las vias construcziun
-1-1-2009
+1-1-2011
 
 5
 
@@ -374,7 +374,7 @@ Art. 22
 Tgi ch'è, ultra da la vischnanca, pertutgà dal project d'exposiziun e po far
 valair in interess degn da vegnir protegì, è legitimà da far protesta.
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -425,7 +425,7 @@ Il project u la midada da project sto vegnir communitgà a la vischnanca.
 4
 Per la procedura da protesta e per l'approvaziun dal project valan ils artitgels 22, 23, 24 e 27 confurm al senn.
 
-1-1-2009
+1-1-2011
 
 7
 
@@ -502,7 +502,7 @@ traffic sin quellas.
 2
 Il mantegniment architectonic cumpiglia tut las lavurs che servan a mantegnair la via. Quai èn cunzunt reparaziuns e renovaziuns.
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -558,7 +558,7 @@ servetsch da sterner sin ils trajects entaifer il vitg.
 Igl è chaussa da las vischnancas da tegnair liber las entradas ed ils access
 publics per lung da las vias chantunalas entaifer ed ordaifer il vitg.
 
-1-1-2009
+1-1-2011
 
 9
 
@@ -627,7 +627,7 @@ deflussiun en il sectur dals abitadis è chaussa da las vischnancas e da las
 corporaziuns.
 1
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -685,7 +685,7 @@ sco er per deposits da material e.u.v. dastgan vegnir utilisads temporarmain ils
 Per la projectaziun sco er per la construcziun e per il mantegniment da
 las vias chantunalas ston vegnir toleradas las acziuns preparatoricas neces1
 
-1-1-2009
+1-1-2011
 
 11
 
@@ -747,7 +747,7 @@ Edifizis e stabiliments per lung da las vias chantunalas ston vegnir construids 
 er a la chargia tras il traffic e tras il mantegniment da la via.
 2
 Sch'igl è necessari per motivs da la segirezza dal traffic, po vegnir pretendì da las proprietarias e dals proprietaris dals bains immobigliars cunfinants che edifizis e stabiliments ch'èn vegnids construids respectivamain
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -797,7 +797,7 @@ La permissiun sto vegnir refusada, sche l'access restrenscha considerablamain la
 Art. 53
 Sch'in access existent a la via chantunala survegn ina chargia supplemen- Obligaziun
 tara considerabla tras edifizis novs u tras midadas da l'intent, po il chantun d'adattaziun
-1-1-2009
+1-1-2011
 
 13
 
@@ -850,19 +850,20 @@ Art. 56
 Las expensas per il quint da las vias vegnan finanziadas spezialmain tras:
 a) contribuziuns e parts cun in intent specific or da retgavs da la
 confederaziun;
-b) la taglia da traffic sco er ulteriuras taxas e multas suenter avair deducì
-las expensas per l'uffizi per il traffic sin via e las incumbensas da la
+b) 2)la taglia da traffic sco er ulteriuras taxas suenter avair deducì las
+expensas per l'uffizi per il traffic sin via e las incumbensas da la
 polizia chantunala en connex cun il traffic;
 c) contribuziuns ordinarias ed extraordinarias or da meds publics generals.
-
 1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1629, mess en vigur il 1. da schaner 2008
+2) versiun tenor la cifra 20 da l'agiunta tar la LItCPP, FUC 2010, 2441; entrà en
+vigur il 1. da schaner 2011
 
 14
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -912,8 +913,8 @@ cun autras meglieraziuns fundamentalas cun ils meds da la meglieraziun. megliera
 
 1) abolì tenor l'art. 22 da la lescha introductiva tar la lescha federala davart il
 
-traffic sin via, DG 870.100; entrà en vigur il 1. da schaner 2009
-1-1-2009
+traffic sin via, DG 807.100; entrà en vigur il 1. da schaner 2009
+1-1-2011
 
 15
 
@@ -961,8 +962,9 @@ d'ina firma singula u d'ina collectivitad da persunas senza persunalitad
 giuridica èn chastiablas las persunas natiralas che han agì u che avessan gì
 d'agir per quellas. Per multas e per custs stat buna solidaricamain la
 persuna giuridica, la societad u la collectivitad da persunas.
-4
-La cumpetenza e la procedura sa drizzan tenor l'ordinaziun davart la procedura penala administrativa.
+4 2)
+La cumpetenza e la procedura sa drizzan tenor las disposiziuns davart
+la procedura penala davant autoritads administrativas.
 Art. 63
 En cas da cumportaments u da stadis che cuntrafan a questa lescha u a
 relaschs ed a disposiziuns che sa basan sin quella, pon las chaschunadras
@@ -977,11 +979,14 @@ exequidas immediatamain.
 
 1) abolì tenor l'art. 22 da la lescha introductiva tar la lescha federala davart il
 
-traffic sin via, DG 870.100; entrà en vigur il 1. da schaner 2009
+traffic sin via, DG 807.100; entrà en vigur il 1. da schaner 2009
+2) versiun tenor la cifra 20 da l'agiunta tar la LItCPP, FUC 2010, 2441; entrà en
+
+vigur il 1. da schaner 2011
 
 16
 
-1-1-2009
+1-1-2011
 
 Lescha davart las vias dal chantun Grischun (LVias)
 
@@ -1028,6 +1033,6 @@ CUL 2006, FUC 3324; entrà en vigur il 1. da schaner 2007
 n'èn vegnids inoltrads nagins referendums; mess en vigur cun CR dals 20 da
 december 2005 per il 1. da schaner 2006
 
-1-1-2009
+1-1-2011
 
 17

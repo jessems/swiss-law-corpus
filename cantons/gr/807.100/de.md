@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/41877/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ abzuschliessen.
 
 setzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007_1628;
 am 1. Januar 2008 in Kraft getreten.
-1.01.2009
+1.01.2011
 
 1
 
@@ -118,7 +118,7 @@ Die Gemeinden sorgen dafür, dass die Anlagen möglichst gefahrlos benützt werd
 
 2
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -171,7 +171,7 @@ Die Mindesteinwohnerzahl gemäss Artikel 7 Absatz 2 muss während
 drei aufeinander folgenden Jahren unterschritten sein.
 3
 Die Strasse ist von der Gemeinde im bestehenden Zustand zu übernehmen. Der Kanton hat keinen Entschädigungsanspruch.
-1.01.2009
+1.01.2011
 
 3
 
@@ -238,7 +238,7 @@ Art. 13
 Jedes Verhalten, das den Bestand der Kantonsstrasse oder den Verkehr
 gefährdet, ist untersagt.
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -286,7 +286,7 @@ Die Projektierungszonen fallen mit der Bekanntmachung des Auflageprojektes dahin
 Veröffentlichung. Aus wichtigen Gründen kann diese Frist um höchstens
 zwei Jahre verlängert werden. Die Fristverlängerung ist im Sinne von Absatz 1 öffentlich bekannt zu machen.
 
-1.01.2009
+1.01.2011
 
 5
 
@@ -349,7 +349,7 @@ schriftlich zu melden.
 Art. 22
 Zur Einsprache ist neben der betroffenen Gemeinde legitimiert, wer vom
 Auflageprojekt berührt ist und ein schutzwürdiges Interesse geltend machen kann.
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -398,7 +398,7 @@ Für das Einspracheverfahren und die Projektgenehmigung gelten sinngemäss die A
 5
 Die Projektgenehmigung entfällt, wenn sämtliche Grundeigentümerinnen und Grundeigentümer auf die Einsprache verzichten und schriftlich
 
-1.01.2009
+1.01.2011
 
 7
 
@@ -464,7 +464,7 @@ Zum Unterhalt gehören alle Massnahmen zur Erhaltung der Substanz sowie zur Gew�
 Der bauliche Unterhalt umfasst alle Arbeiten, die der Erhaltung der
 Strasse dienen. Darunter fallen namentlich Instandsetzungen und Erneuerungen.
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -515,7 +515,7 @@ Der Kanton kann für die Gemeinden den Streudienst auf Innerortsstrecken gegen E
 4
 Die Offenhaltung der öffentlichen Zufahrten und Zugänge an Kantonsstrassen obliegt inner- und ausserorts den Gemeinden.
 
-1.01.2009
+1.01.2011
 
 9
 
@@ -589,7 +589,7 @@ das für den betrieblichen Unterhalt der Kantonsstrassen erforderliche
 Wasser unentgeltlich abzugeben.
 1
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -642,7 +642,7 @@ Regel ohne Entschädigung zu dulden.
 Anstossende Grundstücke können für die notwendigen Einrichtungen zur
 Führung und Sicherheit des Verkehrs in Anspruch genommen werden. Berechtigte Interessen Betroffener sind zu berücksichtigen.
 
-1.01.2009
+1.01.2011
 
 11
 
@@ -707,7 +707,7 @@ Werden Kantonsstrassen baulich verändert, hat der Kanton die notwendigen Anpass
 
 1
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -758,7 +758,7 @@ Art. 54
 Das Departement kann Anschlüsse an Kantonsstrassen beschränken oder Beschränkung
 und Aufhebung
 aufheben.
-1.01.2009
+1.01.2011
 
 13
 
@@ -800,18 +800,20 @@ Art. 56
 Die Aufwendungen der Strassenrechnung werden insbesondere finanziert
 durch:
 a) Beiträge und zweckgebundene Anteile aus Bundeserträgnissen;
-b) Verkehrssteuern sowie übrige Abgaben und Bussen, nach Abzug der
-Aufwendungen für das Strassenverkehrsamt und die verkehrsbezogenen Aufgaben der Kantonspolizei;
+b) 2)Verkehrssteuern sowie übrige Abgaben, nach Abzug der Aufwendungen für das Strassenverkehrsamt und die verkehrsbezogenen
+Aufgaben der Kantonspolizei;
 c) ordentliche und ausserordentliche Beiträge aus allgemeinen Staatsmitteln.
 
 1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
 
 zung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007_1628; am 1.
 Januar 2008 in Kraft getreten.
+2) Fassung gemäss Anhang Ziffer 20 EGzStPO, KA 2010, 2411; am 1. Januar
+2011 in Kraft getreten
 
 14
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -862,7 +864,7 @@ Der Bau von Verbindungsstrassen kann im Zusammenhang mit anderen MeliorationsGru
 gemäss Art. 22 EG zum BG über den Strassenverkehr,
 BR 870.100; am 1. Januar 2009 in Kraft getreten.
 
-1.01.2009
+1.01.2011
 
 15
 
@@ -902,9 +904,8 @@ In leichten Fällen kann von einer Strafe abgesehen werden.
 3
 Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft, einer Einzelfirma oder einer Personengesamtheit ohne Rechtspersönlichkeit sind die natürlichen Personen strafbar, die für sie gehandelt
 haben oder hätten handeln sollen. Für Bussen und Kosten haftet die juristische Person, die Gesellschaft oder die Personengesamtheit solidarisch.
-4
-Die Zuständigkeit und das Verfahren richten sich nach der Verordnung
-über das Verwaltungsstrafverfahren.
+4 2)
+Die Zuständigkeit und das Verfahren richten sich nach den Bestimmungen über das Strafverfahren vor Verwaltungsbehörden.
 Art. 63
 Bei Verhaltensweisen oder Zuständen, die gegen dieses Gesetz oder darauf beruhende Erlasse und Verfügungen verstossen, können die Verursacher zur Wiederherstellung des rechtmässigen Zustandes verpflichtet werden.
 2
@@ -916,10 +917,12 @@ durchgesetzt.
 
 gemäss Art. 22 EG zum BG über den Strassenverkehr,
 BR 870.100; am 1. Januar 2009 in Kraft getreten.
+2) Fassung gemäss Anhang Ziffer 20 EGzStPO, KA 2010, 2411; am 1. Januar
+2011 in Kraft getreten
 
 16
 
-1.01.2009
+1.01.2011
 
 Strassengesetz des Kantons Graubünden (StrG)
 
@@ -928,8 +931,7 @@ Strassengesetz des Kantons Graubünden (StrG)
 3
 Verfügungen in Fällen unmittelbar drohender Gefahr für Strasse und Verkehr sind sofort vollstreckbar.
 4 1)
-Im Übrigen richtet sich die Vollstreckung nach dem
-Verwaltungsrechtspflegegesetz 2).
+Im Übrigen richtet sich die Vollstreckung nach dem Verwaltungsrechtspflegegesetz 2).
 
 Art.
 
@@ -967,6 +969,6 @@ AGS 2006, KA 3324, am 1. Januar 2007 in Kraft getreten.
 5) Die Referendumsfrist ist am 7. Dezember 2005 unbenutzt abgelaufen. Mit RB
 vom 20. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.
 
-1.01.2009
+1.01.2011
 
 17

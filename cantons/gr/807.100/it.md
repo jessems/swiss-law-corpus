@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/41877/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41884/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ questo settore.
 
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1655; entrata in vigore il 1° gen. 2008
-1.1.2009
+1.1.2011
 
 1
 
@@ -121,7 +121,7 @@ I comuni provvedono affinché gli impianti possano essere utilizzati possibilmen
 
 2
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -177,7 +177,7 @@ Per tre anni consecutivi il numero di abitanti deve essere inferiore al numero m
 3
 La strada deve essere rilevata dal comune nello stato in cui si trova. Il
 Cantone non ha diritto ad un indennizzo.
-1.1.2009
+1.1.2011
 
 3
 
@@ -246,7 +246,7 @@ strada cantonale o la circolazione.
 Chiunque crea o tollera uno stato illegale, risponde di tutti i danni risultanti al Cantone o a terzi.
 1
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -297,7 +297,7 @@ mento. Esse servono a mantenere liberi spazi in superficie o sottoterra arretram
 lungo le strade cantonali, in particolare per la sicurezza della circolazione,
 1
 
-1.1.2009
+1.1.2011
 
 5
 
@@ -367,7 +367,7 @@ Art. 22
 Oltre al comune interessato è legittimato a presentare opposizione chi è
 interessato dal progetto d'esposizione e chi è in grado di far valere un interesse degno di protezione.
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -422,7 +422,7 @@ Il comune deve essere informato del progetto o della modifica del progetto.
 Per la procedura di opposizione e la procedura di approvazione si applicano per analogia gli articoli 22, 23, 24 e 27.
 1
 
-1.1.2009
+1.1.2011
 
 7
 
@@ -491,7 +491,7 @@ delle strade cantonali.
 2
 La manutenzione edilizia comprende tutti i lavori necessari alla manutenzione della strada tra cui rientrano in particolare ripristini e rinnovi.
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -549,7 +549,7 @@ spargimento sui tratti interni all'abitato.
 4
 Lo sgombero degli accessi carrabili e pedonali pubblici alle strade cantonali all'interno e all'esterno dell'abitato compete ai comuni.
 
-1.1.2009
+1.1.2011
 
 9
 
@@ -616,7 +616,7 @@ La manutenzione d'esercizio delle caditoie e delle condotte di scarico
 nelle zone abitate competono ai comuni e alle corporazioni.
 1
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -675,7 +675,7 @@ Per la realizzazione di percorsi di deviazione, sentieri d'accesso e installazio
 a terzi possono essere utilizzati temporaneamente dietro indennizzo.
 3
 Per la progettazione, nonché per la costruzione e la manutenzione delle
-strade cantonali devono essere tollerate, di regola senza indennizzo, le ne1.1.2009
+strade cantonali devono essere tollerate, di regola senza indennizzo, le ne1.1.2011
 
 11
 
@@ -737,7 +737,7 @@ Le costruzioni e gli impianti lungo le strade cantonali devono essere costruiti 
 2
 Nella misura in cui la sicurezza della circolazione lo richieda, può essere
 pretesa dietro indennizzo dai proprietari dei fondi confinanti l'adeguamento o la rimozione di costruzioni, impianti e piantagioni costruiti rispettivamente realizzati in base al vecchio diritto.
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
@@ -791,7 +791,7 @@ Cantone può pretendere dai proprietari dei fondi interessati che essi adeguino 
 Art. 54
 1
 Il Dipartimento può limitare o sopprimere raccordi alle strade cantonali.
-1.1.2009
+1.1.2011
 
 Limitazione e
 soppressione
@@ -819,6 +819,8 @@ limitazioni
 
 Entrate
 
+Finanziamento
+
 Art. 55
 1
 I costi ed i ricavi del Cantone per il settore stradale vengono contabilizzati nel conto stradale il quale viene tenuto come finanziamento speciale
@@ -834,37 +836,33 @@ Il debito stradale è limitato a 250 milioni di franchi.
 Art. 56
 Le spese del conto stradale vengono finanziate segnatamente mediante:
 a) sussidi e quote vincolate allo scopo provenienti da ricavi della Confederazione;
-b) tasse di circolazione, nonché altri tributi e multe, dedotte le spese per
-l'Ufficio della circolazione e per i compiti della Polizia cantonale legati alla circolazione;
+b) 2)tasse di circolazione, nonché altri tributi, dedotte le spese per l'Ufficio della circolazione e per i compiti della Polizia cantonale legati
+alla circolazione;
 c) sussidi ordinari e straordinari provenienti da fondi pubblici.
-Art.
 
-Sussidi cantonali
-
-Finanziamento
-
-57 2)
-
-Art. 58
-1
-Il Cantone può versare sussidi tra il 5 e il 75 percento alle spese computabili:
 1) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo all'attua-
 
 zione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007, 1655; entrato in vigore il 1° gen. 2008
-2) Abrogazione giusta art. 22 LA della LF sulla circolazione stradale
-CSC 870.100; entrata in vigore il 1° gennaio 2009
+2) Testo giusta numero 20 dell'appendice alla LACPP, FUC 2010, 2470; entrato in
+vigore il 1° gennaio 2011
 
 14
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
+Art.
+
 807.100
 
-a)
+57 1)
 
-per la costruzione e la segnaletica di impianti del traffico non motorizzato (senza marciapiedi), se corrispondono alle direttive del Governo;
+Art. 58
+1
+Il Cantone può versare sussidi tra il 5 e il 75 percento alle spese compu- Sussidi cantonali
+tabili:
+a) per la costruzione e la segnaletica di impianti del traffico non motorizzato (senza marciapiedi), se corrispondono alle direttive del Governo;
 b) per la costruzione e la segnaletica di marciapiedi, qualora si tratti di
 impianti lungo strade cantonali;
 c) per organizzazioni professionali private per l'adempimento dei compiti loro assegnati nell'ambito del traffico non motorizzato;
@@ -895,23 +893,30 @@ bonifica
 collegamento può essere cofinanziata con mezzi dal fondo di bonifica fon- di
 fondiaria
 diaria.
+
+1) Abrogazione
+
+giusta art. 22 LA della LF sulla circolazione stradale
+CSC 870.100; entrata in vigore il 1° gennaio 2009
+
+1.1.2011
+
+15
+
+807.100
+
+Tasse
+
+Legge stradale del Cantone dei Grigioni (LStra)
+
 Art. 61
 1
-Tasse
 Il Cantone riscuote tasse da 50 a 25 000 franchi per:
 a) utilizzazioni della strada cantonale che eccedono l'uso pubblico;
 b) autorizzazioni di costruzioni ed impianti sulla sede stradale, nonché
 all'interno di zone riservate, di linee di arretramento, di aree di progetto e delle distanze dalla strada;
 c) autorizzazioni di accessi pedonali e carrabili;
 d) autorizzazioni di pubblicità stradale;
-
-1.1.2009
-
-15
-
-807.100
-
-Legge stradale del Cantone dei Grigioni (LStra)
 e) ... 1)
 2
 Nel calcolo delle tasse si deve tenere conto del vantaggio economico legato all'autorizzazione, dell'estensione, nonché della durata e dell'intensità
@@ -940,10 +945,9 @@ accomandita, di una ditta individuale o di una collettività senza
 personalità giuridica sono punibili le persone fisiche che hanno agito o
 avrebbero dovuto agire al loro posto. La persona giuridica, la società o la
 collettività risponde solidalmente per le multe e le spese.
-4
-La competenza e la procedura si conformano all'ordinanza sulla procedura penale amministrativa.
+4 2)
+La competenza e la procedura si conformano alle disposizioni concernenti la procedura penale dinanzi ad autorità amministrative.
 Art. 63
-1
 In caso di comportamenti o stati che contravvengono alla presente legge
 o ad atti normativi e decisioni basate su di essa, i responsabili possono essere obbligati a ripristinare lo stato legale.
 2
@@ -952,33 +956,35 @@ dello stato legale viene ordinato ed eseguito a spese di questi ultimi.
 3
 Le decisioni emanate in caso di pericolo incombente per la strada e la
 circolazione diventano subito esecutive.
-4 2)
-Per il resto l'esecuzione si conforma alla legge sulla giustizia amministrativa.
+1
 
 1) Abrogazione
 
 giusta art. 22 LA della LF sulla circolazione stradale
 CSC 870.100; entrata in vigore il 1° gennaio 2009
-2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-2006, FUC 3416; entrato in vigore il 1° gen. 2007
+2) Testo giusta numero 20 dell'appendice alla LACPP, FUC 2010, 2471; entrato in
+vigore il 1° gennaio 2011
 
 16
 
-1.1.2009
+1.1.2011
 
 Legge stradale del Cantone dei Grigioni (LStra)
 
-Art.
-
 807.100
 
-64 1)
+4 1)
+Per il resto l'esecuzione si conforma alla legge sulla giustizia amministrativa.
+
+Art.
+
+64 2)
 
 VIII. Disposizioni finali
 Art. 65
 Con l'emanazione della presente legge viene abrogata la legge stradale del Abrogazione del
 diritto previgente
-Cantone dei Grigioni del 10 marzo 1985 2).
+Cantone dei Grigioni del 10 marzo 1985 3).
 Art. 66
 1
 Per procedure pendenti al momento dall'entrata in vigore della presente Disposizioni
@@ -992,18 +998,21 @@ Art. 67
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce l'entrata in vigore 3) della presente legge.
+Il Governo stabilisce l'entrata in vigore 4) della presente legge.
 
 Entrata in vigore
 
-1) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
-AGS 2006, FUC 3416; entrata in vigore il 1° gen. 2007.
-2) AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
-3) Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per
+2006, FUC 3416; entrato in vigore il 1° gen. 2007
+2) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
-il 1° gen. 2006 con DG del 20 dic. 2005.
+AGS 2006, FUC 3416; entrata in vigore il 1° gen. 2007
+3) AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+4) Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per
 
-1.1.2009
+il 1° gen. 2006 con DG del 20 dic. 2005
+
+1.1.2011
 
 17
