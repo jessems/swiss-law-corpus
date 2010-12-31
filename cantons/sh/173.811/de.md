@@ -1,149 +1,74 @@
 ---
 jurisdiction: "SH"
 number: "173.811"
-title: "Verordnung des Obergerichts über die Bemessung des Honorars der Rechtsanwältinnen und Rechtsanwälte"
+title: "Verordnung des Obergerichts über das Honorar für unentgeltliche Vertretung und amtliche Verteidigung"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/72499/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/173.811/versions/683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14345"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.811
 
-Verordnung des Obergerichts
-über die Bemessung des Honorars
-der Rechtsanwältinnen und Rechtsanwälte
-(Honorarverordnung, HV) 7)
-vom 16. August 2002
+Verordnung des Obergerichts über das Honorar für unentgeltliche Vertretung und amtliche Verteidigung
+
+(Honorarverordnung, HonV)
+
+Vom 10.12.2010 (Stand 01.01.2011)
 
 Das Obergericht des Kantons Schaffhausen,
-gestützt auf Art. 81 Abs. 1 der Kantonsverfassung vom 24. März
-1876 1), Art. 118 Abs. 2 und Art. 131 Abs. 2 der Zivilprozessord2)
-nung vom 3. September 1951 , Art. 24 Abs. 1, Art. 50 und Art. 356
-lit. a der Strafprozessordnung vom 15. Dezember 1986 3) sowie
-Art. 50 des Verwaltungsrechtspflegegesetzes vom 20. September
-4)
-1971 ,
-verordnet:
-§ 1
-Das Honorar der Rechtsanwältinnen und Rechtsanwälte bestimmt Grundsatz
-sich im Verhältnis zur Klientschaft nach der Vereinbarung im konkreten Fall oder nach den üblichen Ansätzen.
-2
-Die Parteientschädigung für die Kosten der anwaltlichen Vertretung im Zivilprozess, im Strafprozess und im verwaltungsgerichtlichen Verfahren sowie das Honorar für die unentgeltliche Vertretung
-und die amtliche Verteidigung werden nach den folgenden Bestimmungen festgesetzt.
-1
 
-§ 2
-1
-Das Gericht setzt die Prozessentschädigung der obsiegenden ProzessentPartei im Rahmen der geltenden Vorschriften nach Ermessen fest. schädigung
-2
-Es geht dabei vom Betrag aus, welcher der entschädigungsberechtigten Partei für die anwaltliche Vertretung in Rechnung gestellt
-wird, soweit 7)
-a) der vereinbarte Ansatz üblich ist und keine Erfolgszuschläge
-enthält,
-b) der geltend gemachte Aufwand angemessen und für die Prozessführung erforderlich ist,
+gestützt auf Art. 93 Abs. 2 des Justizgesetzes[^1] und Art. 50 Abs. 1 des Verwaltungsrechtspflegegesetzes[^2],
 
-Amtsblatt 2002, S. 1299.
-Schaffhauser Rechtsbuch 1997
+beschliesst:
 
-1/2007
+###### § 1 Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung regelt die Honorierung der Rechtsanwältinnen und Rechtsanwälte für die unentgeltliche Vertretung und die amtliche Verteidigung.
 
-173.811
+<sup>2</sup> Spezialgesetzliche Regelungen, insbesondere die Bestimmungen des Bundesrechts über die Liquidation der Prozesskosten bzw. die Entschädigung bei unentgeltlicher Vertretung und amtlicher Verteidigung, bleiben vorbehalten.
 
-Honorar der Rechtsanwältinnen und Rechtsanwälte
+###### § 2 Honoraransätze
 
-c) der Rechnungsbetrag in einem angemessenen Verhältnis zur
-Bedeutung der Sache steht,
-d) die geforderte Entschädigung nicht eine von der Sache beziehungsweise von den legitimen Rechtsschutzbedürfnissen her
-nicht gerechtfertigte Belastung der unterliegenden Partei zur
-Folge hat.
-3
-Die Parteien haben in der Anfangsphase des Verfahrens eine
-vollständige, unterschriebene Honorarvereinbarung einzureichen.
-Unterlassen sie dies, kann das Gericht davon absehen, für die
-Festsetzung der Prozessentschädigung die Anwaltrechnung beizuziehen. 7)
-4
-Änderungen der Honorarvereinbarung werden in der Regel erst
-ab ihrer Einreichung beim Gericht anerkannt, und nur dann, wenn
-sie nicht auf eine Ausnützung der Prozesssituation hinauslaufen. 8)
-5
-Der Abschluss geheimer Honorarabsprachen neben der eingereichten Honorarvereinbarung ist unzulässig. Verstösse sind der
-Aufsichtsbehörde über das Anwaltswesen zu melden (Art. 15
-9) 8)
-BGFA ) .
+<sup>1</sup> Für den berechtigten, für die Prozessführung erforderlichen Aufwand der unentgeltlichen Vertretung und der amtlichen Verteidigung wird dem Rechtsanwalt oder der Rechtsanwältin aus der Staatskasse ein Honorar von Fr. 185.00 pro Stunde zuzüglich notwendiger Barauslagen und Mehrwertsteuer ausgerichtet.
 
-Honorar für
-unentgeltliche
-Vertretung und
-amtliche Verteidigung
+<sup>2</sup> Soweit der Aufwand notwendigerweise zur Unzeit zu leisten ist, beträgt der Honoraransatz Fr. 240.00 pro Stunde.
 
-§ 3
-Für den berechtigten Aufwand der unentgeltlichen Vertretung und
-der amtlichen Verteidigung wird dem Rechtsanwalt oder der
-Rechtsanwältin aus der Staatskasse ein Honorar von Fr. 180.– pro
-Stunde zuzüglich notwendige Barauslagen und Mehrwertsteuer
-ausgerichtet. Für erforderliche Reisezeiten von mindestens einer
-Stunde pro Tag, die nicht zur Fallbearbeitung nutzbar sind, können
-Fr. 100.– pro Stunde vergütet werden. In besonderen Fällen kann
-die zuständige Instanz auf diesen Ansätzen einen Zuschlag von
-höchstens Fr. 20.– pro Stunde gewähren. 10)
-2
-Diese Beträge werden vom Obergericht periodisch der Teuerung
-angepasst.
-3
-Wird die Gegenpartei entschädigungspflichtig, hat sie die Entschädigung an die Staatskasse zu bezahlen.
-1
+<sup>3</sup> In besonderen Fällen kann die zuständige Instanz auf den Ansätzen gemäss den Abs. 1 und 2 einen Zuschlag von höchstens Fr. 20.00 pro Stunde gewähren.
 
-Übergangsbestimmung
+<sup>4</sup> Für erforderliche Reisezeiten von mindestens einer Stunde pro Tag, die nicht zur Fallbearbeitung nutzbar sind, können Fr. 100.00 pro Stunde vergütet werden.
 
-§ 4
-Für ein im Zeitpunkt des Inkrafttretens dieser Verordnung vor einer
-Instanz hängiges Verfahren gilt bis zum Abschluss vor dieser Instanz das bisherige Recht.
+###### § 3 Verfahren
 
-Schlussbestimmung
+<sup>1</sup> Der Rechtsanwalt oder die Rechtsanwältin hat für die Festsetzung des Honorars eine spezifizierte Aufstellung über seine bzw. ihre Tätigkeit und die Barauslagen einzureichen. Wird die Aufstellung nicht rechtzeitig vor der Fällung des Entscheids oder nicht innert angesetzter Frist eingereicht, kann das Honorar nach Ermessen festgesetzt werden.
 
-§ 5
-1
-Diese Verordnung tritt am 1. September 2002 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>2</sup> In begründeten Fällen können Akontozahlungen ausgerichtet werden.
 
-2
+###### § 4 Übergang des Entschädgungsanspruchs
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Wird die Gegenpartei entschädigungspflichtig, hat sie die Entschädigung im Umfang, in welchem dem Rechtsanwalt oder der Rechtsanwältin der entschädigungsberechtigten Partei für die unentgeltliche Vertretung oder amtliche Verteidigung bereits ein Honorar ausgerichtet worden ist, an die Staatskasse zu bezahlen.
 
-173.811
+###### § 5 Inkrafttreten
 
-Honorar der Rechtsanwältinnen und Rechtsanwälte
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-3
-Sie ersetzt die Verordnung des Obergerichts betreffend die Bemessung des Honorars der Rechtsanwälte vom 18. Dezember
-1992.
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
-7)
+Abl. 2010, S. 1941
 
-SHR 101.000
-SHR 273.100
-SHR 320.100
-SHR 172.200
-Amtsblatt 2002, S. 1299.
-Fassung gemäss B des Obergerichts vom 17. Juni 2005, in Kraft getreten am 1. Juli 2005 (Amtsblatt 2005, S. 901).
-8) Eingefügt durch B des Obergerichts vom 17. Juni 2005, in Kraft getreten am 1. Juli 2005 (Amtsblatt 2005, S. 901).
-9) Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte
-vom 23. Juni 2000 (Anwaltsgesetz, BGFA, SR 935.61).
-10) Fassung gemäss B des Obergerichts vom 30. Juni 2006, in Kraft getreten am 1. Juli 2006 (Amtsblatt 2006, S. 964).
+# Änderungstabelle - Nach Beschluss
 
-Schaffhauser Rechtsbuch 1997
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.12.2010 | 01.01.2011 | Erlass | Erstfassung | Abl. 2010, S. 1941 |
 
-1/2007
+# Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.2010 | 01.01.2011 | Erstfassung | Abl. 2010, S. 1941 |
+
+[^1]: SHR 173.200.
+[^2]: SHR 172.200.
+[^3]: Amtsblatt 2010, S. 1941.
