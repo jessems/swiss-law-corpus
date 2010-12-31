@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.102"
 title: "Règlement concernant l'obtention du certificat neuchâtelois de capacité pour chef-fe d'établissement"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/62091/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11733"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ capacité pour chef-fe d'établissement1)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19782);
@@ -405,7 +405,7 @@ Voies de recours
 Art. 21
 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au Département de l'éducation, de la culture et des
-sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+sports, puis auprès du Tribunal cantonal, conformément à la loi sur la
 26)
 procédure et la juridiction administratives (LPJA), du 27 juin 1979 .
 
@@ -436,8 +436,9 @@ Recueil de la législation neuchâteloise.
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
-Teneur selon A du 11 janvier 1999 (FO 1999 N° 4), A du 24 mai 2006 (FO 2006 N° 39) et A
-du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
+er
+du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
 26)
 RSN 152.130
 27)
