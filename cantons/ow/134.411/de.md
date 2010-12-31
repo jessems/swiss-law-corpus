@@ -3,480 +3,273 @@ jurisdiction: "OW"
 number: "134.411"
 title: "Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum"
 lang: "de"
-version: "2002-08-23"
-source: "https://www.lexfind.ch/tolv/65639/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/134.411/versions/173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12713"
-format: "pdf"
+format: "lexwork"
 ---
 
 134.411
-Reglement
-betreffend die Anwaltsprüfung und das
-Rechtspraktikum
-vom 23. August 20021
+
+Reglement<br>betreffend die Anwaltsprüfung und das Rechtspraktikum
+
+vom 23.08.2002 (Stand 01.01.2011)
 
 Die Anwaltskommission des Kantons Obwalden,
-gestützt auf Artikel 25 Absatz 1 des Gesetzes über die Ausübung des
-Anwaltsberufes vom 24. Mai 20022,
+
+gestützt auf Artikel 25 Absatz 1 des Gesetzes über die Ausübung des Anwaltsberufes vom 24. Mai 2002[^1],
+
 beschliesst:
 
-I. Anwaltsprüfung
-Art. 1
+# 1. Anwaltsprüfung
 
-Zulassung
+###### Art. 1 Zulassung
 
-1
+<sup>1</sup> Zur Anwaltsprüfung wird zugelassen, wer sich ausweist über:
 
-Zur Anwaltsprüfung wird zugelassen, wer sich ausweist über:
-a. die Erfüllung der Voraussetzungen gemäss Art. 7 und 8 Abs. 1 Bst. a
-bis c BGFA3;
-b. ein mindestens einjähriges Praktikum in der Rechtspflege oder bei einer
-im Anwaltsregister eingetragenen Person, wovon mindestens sechs
-Monate im Kanton Obwalden absolviert sein müssen.
-2
+- a. die Erfüllung der Voraussetzungen gemäss Art. 7 und 8 Abs. 1 Bst. a bis c BGFA[^2];
+- b. ein mindestens einjähriges Praktikum in der Rechtspflege oder bei einer im Anwaltsregister eingetragenen Person, wovon mindestens sechs Monate im Kanton Obwalden absolviert sein müssen.
 
-Wer in Obwalden oder in einem andern Kanton insgesamt dreimal die
-Anwaltsprüfung nicht bestanden hat, wird nicht mehr zur Prüfung
-zugelassen.
+<sup>2</sup> Wer in Obwalden oder in einem andern Kanton insgesamt dreimal die Anwaltsprüfung nicht bestanden hat, wird nicht mehr zur Prüfung zugelassen.
 
-3
+<sup>3</sup> Über die Zulassung zur Prüfung entscheidet die Anwaltskommission.
 
-Über die Zulassung zur Prüfung entscheidet die Anwaltskommission.
+###### Art. 2 Zweck der Prüfung
 
-Art. 2
+<sup>1</sup> Bei der Anwaltsprüfung haben sich die Kandidatinnen und Kandidaten darüber auszuweisen, dass sie über die zur Ausübung des Anwaltsberufes erforderlichen theoretischen und praktischen juristischen Kenntnisse verfügen. Die Prüfung ist grundsätzlich auf die Tätigkeit der Anwältin oder des Anwaltes ausgerichtet.
 
-Zweck der Prüfung
+<sup>2</sup> Massgebende Gesichtspunkte für die Bewertung der Kenntnisse sind:
 
-1
+- a. das juristische Wissen und Denkvermögen;
+- b. die Qualität der Analyse von Sachverhalten;
+- c. die logische und systematische Bearbeitung der gestellten Aufgaben;
+- d. die sprachlichen Fähigkeiten.
 
-Bei der Anwaltsprüfung haben sich die Kandidatinnen und Kandidaten
-darüber auszuweisen, dass sie über die zur Ausübung des Anwaltsberufes
-erforderlichen theoretischen und praktischen juristischen Kenntnisse
-verfügen. Die Prüfung ist grundsätzlich auf die Tätigkeit der Anwältin oder
-des Anwaltes ausgerichtet.
+###### Art. 3 Prüfungsfächer
 
-2
+<sup>1</sup> Geprüft werden:
 
-Massgebende Gesichtspunkte für die Bewertung der Kenntnisse sind:
-a. das juristische Wissen und Denkvermögen;
-b. die Qualität der Analyse von Sachverhalten;
-c. die logische und systematische Bearbeitung der gestellten Aufgaben;
-d. die sprachlichen Fähigkeiten.
-Art. 3
+- a. eidgenössisches und kantonales Privatrecht;
+- b. eidgenössisches und kantonales Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht;
+- c. eidgenössisches und kantonales Straf- und Strafprozessrecht;
+- d. eidgenössisches und kantonales Staats- und Verwaltungsrecht, einschliesslich Abgabe- und Sozialversicherungsrecht;
+- e. eidgenössisches und kantonales Verwaltungsverfahrensrecht;
+- f. Anwaltsrecht.
 
-Prüfungsfächer
+###### Art. 4 Prüfungstermine und Anmeldung
 
-Geprüft werden:
-a. eidgenössisches und kantonales Privatrecht;
-b. eidgenössisches und kantonales Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht;
-c. eidgenössisches und kantonales Straf- und Strafprozessrecht;
-d. eidgenössisches und kantonales Staats- und Verwaltungsrecht,
-einschliesslich Abgabe- und Sozialversicherungsrecht;
-e. eidgenössisches und kantonales Verwaltungsverfahrensrecht;
-f. Anwaltsrecht.
+<sup>1</sup> Die Prüfungen finden in der Regel einmal bis zweimal im Jahr statt. Die Anwaltskommission legt auf Ersuchen hin den Prüfungstermin fest.
 
-Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum 134.411
+<sup>2</sup> Die Anmeldung ist schriftlich spätestens drei Monate vor dem Prüfungstermin einzureichen. Die Anwaltskommission kann diese Frist ausnahmsweise abkürzen.
 
-Art. 4
+<sup>3</sup> Der Anmeldung sind beizulegen:
 
-Prüfungstermine und Anmeldung
+- a. Strafregisterauszug;
+- b. Betreibungsregisterauszug;
+- c. Handlungsfähigkeitszeugnis der Wohnsitzgemeinde;
+- d. Ausweise über Studienabschluss und Rechtspraktikum;
+- e. eigenhändige Bestätigung, dass die Kandidatin oder der Kandidat nicht im Kanton Obwalden oder in andern Kantonen insgesamt dreimal die Anwaltsprüfung nicht bestanden hat.
 
-1
+###### Art. 5 Abmeldung
 
-Die Prüfungen finden in der Regel einmal bis zweimal im Jahr statt. Die
-Anwaltskommission legt auf Ersuchen hin den Prüfungstermin fest.
+<sup>1</sup> Abmeldungen von der Anwaltsprüfung sind schriftlich an die Anwaltskommission zu richten.
 
-2
+<sup>2</sup> Im Falle einer Abmeldung verfällt ein Drittel der ordentlichen Prüfungsgebühr.
 
-Die Anmeldung ist schriftlich spätestens drei Monate vor dem
-Prüfungstermin einzureichen. Die Anwaltskommission kann diese Frist
-ausnahmsweise abkürzen.
+<sup>3</sup> Wer wegen Krankheit oder aus andern wichtigen Gründen die Prüfung abbricht, hat sofort das Präsidium der Anwaltskommission zu benachrichtigen. Die Anwaltskommission entscheidet, wieweit Prüfungsergebnisse und die Prüfungsgebühr angerechnet werden.
 
-3
+<sup>4</sup> Bei unentschuldigter Abwesenheit oder Abbruch ohne wichtigen Grund gilt die ganze Prüfung als nicht bestanden.
 
-Der Anmeldung sind beizulegen:
-a. Strafregisterauszug;
-b. Betreibungsregisterauszug;
-c. Handlungsfähigkeitszeugnis der Wohnsitzgemeinde;
-d. Ausweise über Studienabschluss und Rechtspraktikum;
-e. eigenhändige Bestätigung, dass die Kandidatin oder der Kandidat nicht
-im Kanton Obwalden oder in andern Kantonen insgesamt dreimal die
-Anwaltsprüfung nicht bestanden hat.
-Art. 5
+###### Art. 6 Art und Dauer der Prüfung
 
-Abmeldung
+<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
 
-1
+<sup>2</sup> Der schriftliche Teil der Anwaltsprüfung dauert dreimal sechs Stunden, der mündliche Teil höchstens zwei Stunden. \*
 
-Abmeldungen von der Anwaltsprüfung
-Anwaltskommission zu richten.
+###### Art. 7 Reihenfolge
 
-sind
+<sup>1</sup> Die schriftliche Prüfung wird vor der mündlichen Prüfung abgelegt.
 
-schriftlich
+<sup>2</sup> Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche bestanden hat.
 
-an
+###### Art. 8 Schriftliche Prüfung
 
-die
+<sup>1</sup> Die schriftliche Prüfung umfasst drei Klausurarbeiten:
 
-2
+- a. eidgenössisches und kantonales Privat- und Zivilprozessrecht sowie Schuldbetreibungs- und Konkursrecht;
+- b. eidgenössisches und kantonales Staats- und Verwaltungsrecht, einschliesslich Abgabe- und Sozialversicherungsrecht, eidgenössisches und kantonales Verwaltungsverfahrensrecht, Anwaltsrecht;
+- c. eidgenössisches und kantonales Straf- und Strafprozessrecht.
 
-Im Falle einer Abmeldung verfällt ein Drittel der ordentlichen Prüfungsgebühr.
+<sup>2</sup> Der Kandidatin oder dem Kandidaten werden pro Prüfungsfach eine oder mehrere Aufgaben zur Bearbeitung vorgelegt. Die Bearbeitung kann namentlich die Ausarbeitung von Urteilen, Gutachten, Rechtsschriften, Verträgen oder Plädoyers beinhalten.
 
-3
+<sup>3</sup> Für die Bearbeitung stehen die einschlägigen Gesetze zur Verfügung. Die Anwaltskommission bestimmt die Hilfsmittel, die der Kandidatin oder dem Kandidaten für die Lösung der Aufgaben allgemein zur Verfügung stehen.
 
-Wer wegen Krankheit oder aus andern wichtigen Gründen die Prüfung
-abbricht, hat sofort das Präsidium der Anwaltskommission zu benachrichtigen. Die Anwaltskommission entscheidet, wieweit Prüfungsergebnisse
-und die Prüfungsgebühr angerechnet werden.
+<sup>4</sup> Die schriftlichen Arbeiten sind mit Personal Computer abzufassen, die vom Kanton zur Verfügung gestellt werden.
 
-4
+###### Art. 9 Mündliche Prüfung
 
-Bei unentschuldigter Abwesenheit oder Abbruch ohne wichtigen Grund gilt
-die ganze Prüfung als nicht bestanden.
-Art. 6
+<sup>1</sup> Die mündliche Prüfung wird vor drei Mitgliedern der Anwaltskommission abgelegt.
 
-1
+###### Art. 10 Bewertung
 
-Art und Dauer der Prüfung
+<sup>1</sup> Das Ergebnis der Prüfung lautet auf bestanden oder nicht bestanden.
 
-Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
+<sup>2</sup> Die Prüfung ist bestanden, wenn sowohl der schriftliche als auch der mündliche Teil bestanden ist.
 
-2
+###### Art. 11 Wiederholung
 
-Der schriftliche Teil der Anwaltsprüfung dauert dreimal zehn Stunden, der
-mündliche Teil höchstens zwei Stunden.
-Art. 7
+<sup>1</sup> Wer die schriftliche oder die mündliche Prüfung nicht bestanden hat, kann sie zweimal wiederholen.
 
-1
+<sup>2</sup> Die Anwaltskommission kann bestimmen, dass die Kandidatin oder der Kandidat nur noch eine oder zwei schriftliche Klausurarbeiten abzulegen hat, wenn die Aufgaben in den andern Fächern gut gelöst wurden.
 
-Reihenfolge
+<sup>3</sup> Die Anrechnung einer ganz oder teilweise bestandenen schriftlichen Prüfung ist nach Ablauf von drei Jahren ausgeschlossen.
 
-Die schriftliche Prüfung wird vor der mündlichen Prüfung abgelegt.
+###### Art. 12 Unlauteres Verhalten
 
-2
+<sup>1</sup> Wurde die Zulassung zur Anwaltsprüfung zu Unrecht durch unrichtige oder unvollständige Angaben erwirkt, oder wurden bei der Anwaltsprüfung unlautere Mittel verwendet, so erklärt die Anwaltskommission die Prüfung als nicht bestanden.
 
-Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche
-bestanden hat.
-Art. 8
+<sup>2</sup> Zudem kann die Anwaltskommission verfügen, dass die betreffende Person während einer Dauer von höchstens drei Jahren von einer weiteren Anwaltsprüfung ausgeschlossen ist.
 
-Schriftliche Prüfung
+# 2. Rechtspraktikum
 
-1
+###### Art. 13 Anrechnung praktischer Tätigkeit
 
-Die schriftliche Prüfung umfasst drei Klausurarbeiten:
-a. eidgenössisches und kantonales Privat- und Zivilprozessrecht sowie
-Schuldbetreibungs- und Konkursrecht;
-b. eidgenössisches und kantonales Staats- und Verwaltungsrecht,
-einschliesslich Abgabe- und Sozialversicherungsrecht, eidgenössisches
-und kantonales Verwaltungsverfahrensrecht, Anwaltsrecht;
-c. eidgenössisches und kantonales Straf- und Strafprozessrecht.
+<sup>1</sup> Die Anwaltskommission kann als Rechtspraktikum ausnahmsweise auch eine längerdauernde Tätigkeit als Juristin oder Jurist in der Rechtspflege oder bei einer Person, die im Anwaltsregister eingetragen ist, anerkennen, wenn diese Gewähr für eine ausreichende theoretische und praktische Ausbildung bietet. In jedem Fall müssen sechs Monate im Kanton Obwalden absolviert worden sein.
 
-2
+###### Art. 14 Vertretungsbefugnis
 
-Der Kandidatin oder dem Kandidaten werden pro Prüfungsfach eine oder
-mehrere Aufgaben zur Bearbeitung vorgelegt. Die Bearbeitung kann
+<sup>1</sup> Die Anwaltskommission kann Anwaltspraktikantinnen und -praktikanten, welche bei einer im kantonalen Anwaltsregister eingetragenen Person zu Ausbildungszwecken tätig sind, das berufsmässige Auftreten vor den obwaldnerischen Gerichts- und Strafuntersuchungsbehörden gestatten, wenn sie die Voraussetzungen nach Art. 7 und 8 Abs. 1 Bst. a bis c BGFA erfüllen.
 
-Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum 134.411
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-namentlich die Ausarbeitung von Urteilen, Gutachten, Rechtsschriften,
-Verträgen oder Plädoyers beinhalten.
-3
+- a. Strafregisterauszug;
+- b. Betreibungsregisterauszug;
+- c. Handlungsfähigkeitszeugnis der Wohnsitzgemeinde;
+- d. Ausweis über Studienabschluss.
 
-Für die Bearbeitung stehen die einschlägigen Gesetze zur Verfügung. Die
-Anwaltskommission bestimmt die Hilfsmittel, die der Kandidatin oder dem
-Kandidaten für die Lösung der Aufgaben allgemein zur Verfügung stehen.
+<sup>3</sup> Die befristete Bewilligung wird auf längstens drei Jahre erteilt.
 
-4
+<sup>4</sup> Die Praktikantin oder der Praktikant steht unter der Leitung und Verantwortung der Anwältin oder des Anwaltes.
 
-Die schriftlichen Arbeiten sind mit Personal Computer abzufassen, die vom
-Kanton zur Verfügung gestellt werden.
-Art. 9
+<sup>5</sup> Die Praktikanten stehen unter der Aufsicht der Anwaltskommission.
 
-Mündliche Prüfung
+<sup>6</sup> Die Anwaltskommission kann die Bewilligung zur Vertretung zurückziehen, wenn das Verhalten der Praktikantin oder des Praktikanten zu begründeter Besorgnis Anlass gibt.
 
-Die mündliche Prüfung wird vor drei Mitgliedern der Anwaltskommission
-abgelegt.
-Art. 10
-1
+# 3. Eignungsprüfung
 
-Bewertung
+###### Art. 15 Verweis auf das BGFA
 
-Das Ergebnis der Prüfung lautet auf bestanden oder nicht bestanden.
+<sup>1</sup> Die Zulassung zur Eignungsprüfung und deren Gegenstand richten sich nach Art. 31 BGFA.
 
-2
+###### Art. 16 Zulassung
 
-Die Prüfung ist bestanden, wenn sowohl der schriftliche als auch der
-mündliche Teil bestanden ist.
-Art. 11
+<sup>1</sup> Wer eine Eignungsprüfung ablegen will, hat der Anwaltskommission ein schriftliches Gesuch einzureichen.
 
-Wiederholung
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-1
+- a. die nach Art. 31 Abs. 1 BGFA erforderlichen Bescheinigungen;
+- b. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse.
 
-Wer die schriftliche oder die mündliche Prüfung nicht bestanden hat, kann
-sie zweimal wiederholen.
+<sup>3</sup> Bestehen Zweifel an der Erfüllung der Zulassungsvoraussetzungen, kann die Anwaltskommission weitere Bescheinigungen einholen und Abklärungen treffen.
 
-2
+###### Art. 17 Prüfungstermine
 
-Die Anwaltskommission kann bestimmen, dass die Kandidatin oder der
-Kandidat nur noch eine oder zwei schriftliche Klausurarbeiten abzulegen hat,
-wenn die Aufgaben in den andern Fächern gut gelöst wurden.
+<sup>1</sup> Das Gesuch um Zulassung zur Eignungsprüfung kann jederzeit eingereicht werden.
 
-3
+<sup>2</sup> Nach Vorliegen des Zulassungsentscheides und Bezahlung der Prüfungsgebühr bestimmt das Präsidium der Anwaltskommission den Prüfungstermin.
 
-Die Anrechnung einer ganz oder teilweise bestandenen schriftlichen
-Prüfung ist nach Ablauf von drei Jahren ausgeschlossen.
-Art. 12
+###### Art. 18 Gegenstand und Durchführung
 
-Unlauteres Verhalten
+<sup>1</sup> Die Eignungsprüfung wird grundsätzlich in Art und Umfang der Anwaltsprüfung abgenommen. Die Bestimmungen gemäss Art. 6 ff. sind sinngemäss anwendbar.
 
-1
+<sup>2</sup> Die Eignungsprüfung kann zweimal wiederholt werden.
 
-Wurde die Zulassung zur Anwaltsprüfung zu Unrecht durch unrichtige oder
-unvollständige Angaben erwirkt, oder wurden bei der Anwaltsprüfung
-unlautere Mittel verwendet, so erklärt die Anwaltskommission die Prüfung
-als nicht bestanden.
+# 4. Prüfungsgespräch
 
-2
+###### Art. 19 Verweis auf das BGFA
 
-Zudem kann die Anwaltskommission verfügen, dass die betreffende
-Person während einer Dauer von höchstens drei Jahren von einer weiteren
-Anwaltsprüfung ausgeschlossen ist.
+<sup>1</sup> Die Zulassung zum Prüfungsgespräch und dessen Gegenstand richten sich nach Art. 30 Abs. 1 Bst. b und Art. 32 BGFA.
 
-II. Rechtspraktikum
-Art. 13
+###### Art. 20 Zulassung
 
-Anrechnung praktischer Tätigkeit
+<sup>1</sup> Bewerberinnen und Bewerber, welche seit mindestens drei Jahren in der öffentlichen Liste aufgeführt sind (Art. 28 BGFA), können bei der Anwaltskommission ein schriftliches Gesuch um Zulassung zum Prüfungsgespräch einreichen.
 
-Die Anwaltskommission kann als Rechtspraktikum ausnahmsweise auch
-eine längerdauernde Tätigkeit als Juristin oder Jurist in der Rechtspflege
-oder bei einer Person, die im Anwaltsregister eingetragen ist, anerkennen,
-wenn diese Gewähr für eine ausreichende theoretische und praktische
-Ausbildung bietet. In jedem Fall müssen sechs Monate im Kanton Obwalden
-absolviert worden sein.
-Art. 14
-1
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-Vertretungsbefugnis
+- a. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse;
+- b. eine Bescheinigung über die Tätigkeit im schweizerischen Recht.
 
-Die Anwaltskommission kann Anwaltspraktikantinnen und -praktikanten,
-welche bei einer im kantonalen Anwaltsregister eingetragenen Person zu
-Ausbildungszwecken tätig sind, das berufsmässige Auftreten vor den
-obwaldnerischen Gerichts- und Strafuntersuchungsbehörden gestatten,
+<sup>3</sup> Art. 16 Abs. 3 findet sinngemäss Anwendung.
 
-Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum 134.411
+###### Art. 21 Prüfungstermine
 
-wenn sie die Voraussetzungen nach Art. 7 und 8 Abs. 1 Bst. a bis c BGFA
-erfüllen.
-2
+<sup>1</sup> Das Gesuch um Zulassung zum Eignungsgespräch kann jederzeit eingereicht werden.
 
-Dem Gesuch sind beizulegen:
-a. Strafregisterauszug;
-b. Betreibungsregisterauszug;
-c. Handlungsfähigkeitszeugnis der Wohnsitzgemeinde;
-d. Ausweis über Studienabschluss.
+<sup>2</sup> Das Prüfungsgespräch findet in der Regel innert zweier Monate nach Vorliegen des Zulassungsentscheides statt. Die Prüfungsgebühr ist im Voraus zu bezahlen.
 
-3
+###### Art. 22 Gegenstand und Durchführung
 
-Die befristete Bewilligung wird auf längstens drei Jahre erteilt.
+<sup>1</sup> Das Prüfungsgespräch erstreckt sich im Wesentlichen auf das kantonale Recht, das Zivilprozessrecht, das Schuldbetreibungs- und Konkursrecht, das Strafprozessrecht und das Staats- und Verwaltungsrecht.
 
-4
+<sup>2</sup> Es dauert in der Regel zwei Stunden und kann einmal wiederholt werden.
 
-Die Praktikantin oder der Praktikant steht unter der Leitung und
-Verantwortung der Anwältin oder des Anwaltes.
+# 5. Prüfungsgebühren
 
-5
+###### Art. 23 Gebühr für die Anwaltsprüfung und die Eignungsprüfung
 
-Die Praktikanten stehen unter der Aufsicht der Anwaltskommission.
+<sup>1</sup> Die Prüfungsgebühr beträgt Fr. 1 000.–.
 
-6
+<sup>2</sup> Die Gebühr für die Wiederholung der mündlichen Prüfung beträgt Fr. 300.–, jene für die Wiederholung der ganzen schriftlichen Prüfung Fr. 700.–.
 
-Die Anwaltskommission kann die Bewilligung zur Vertretung zurückziehen,
-wenn das Verhalten der Praktikantin oder des Praktikanten zu begründeter
-Besorgnis Anlass gibt.
+<sup>3</sup> Bei Erlass einer Klausurarbeit reduziert sich die Gebühr für die Wiederholung der schriftlichen Prüfung um Fr. 200.–, bei Erlass von zwei Klausurarbeiten um Fr. 400.–.
 
-III. Eignungsprüfung
-Art. 15
+<sup>4</sup> Die Prüfungsgebühren müssen spätestens einen Monat vor der Prüfung bezahlt sein, ansonsten die Anmeldung ungültig ist.
 
-Verweis auf das BGFA
+<sup>5</sup> Zu viel bezahlte Gebühren für nicht angetretene Teilprüfungen werden der Kandidatin oder dem Kandidaten gutgeschrieben oder auf Ersuchen zurückerstattet.
 
-Die Zulassung zur Eignungsprüfung und deren Gegenstand richten sich
-nach Art. 31 BGFA.
-Art. 16
+###### Art. 24 Gebühr für das Prüfungsgespräch
 
-Zulassung
+<sup>1</sup> Die Gebühr für das Prüfungsgespräch beträgt Fr. 600.–.
 
-1
+# 6. Rechtsschutz
 
-Wer eine Eignungsprüfung ablegen will, hat der Anwaltskommission ein
-schriftliches Gesuch einzureichen.
+###### Art. 25 Beschwerde
 
-2
+<sup>1</sup> Entscheide der Anwaltskommission können innert 20 Tagen seit Eröffnung mit Beschwerde beim Verwaltungsgericht angefochten werden (Art. 21 AnwG[^3]).
 
-Dem Gesuch sind beizulegen:
-a. die nach Art. 31 Abs. 1 BGFA erforderlichen Bescheinigungen;
-b. eine Darstellung des beruflichen Werdegangs und der erworbenen
-Berufskenntnisse.
+# 7. Schlussbestimmungen
 
-3
+###### Art. 26 Inkrafttreten
 
-Bestehen Zweifel an der Erfüllung der Zulassungsvoraussetzungen, kann
-die Anwaltskommission weitere Bescheinigungen einholen und Abklärungen
-treffen.
-Art. 17
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft. Es ist zu veröffentlichen.
 
-Prüfungstermine
+<sup>2</sup> Das Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum vom 31. August 1999[^4] wird aufgehoben.
 
-1
+**Informationen zum Erlass**
 
-Das Gesuch um Zulassung zur Eignungsprüfung kann jederzeit eingereicht
-werden.
+Ursprüngliche Fundstelle: OGS 2002, 44
 
-2
+geändert durch
 
-Nach Vorliegen des Zulassungsentscheides und Bezahlung der
-Prüfungsgebühr bestimmt das Präsidium der Anwaltskommission den
-Prüfungstermin.
-Art. 18
+- Nachtrag vom 23. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 98)
 
-Gegenstand und Durchführung
+OGS 2002, 44
 
-1
+# Änderungstabelle - Nach Beschluss
 
-Die Eignungsprüfung wird grundsätzlich in Art und Umfang der
-Anwaltsprüfung abgenommen. Die Bestimmungen gemäss Art. 6 ff. sind
-sinngemäss anwendbar.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.08.2002 | 23.08.2002 | Erlass | Erstfassung | OGS 2002, 44 |
+| 23.12.2010 | 01.01.2011 | Art. 6 Abs. 2 | geändert | OGS 2010, 98 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Die Eignungsprüfung kann zweimal wiederholt werden.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.08.2002 | 23.08.2002 | Erstfassung | OGS 2002, 44 |
+| Art. 6 Abs. 2 | 23.12.2010 | 01.01.2011 | geändert | OGS 2010, 98 |
 
-Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum 134.411
-
-IV. Prüfungsgespräch
-Art. 19
-
-Verweis auf das BGFA
-
-Die Zulassung zum Prüfungsgespräch und dessen Gegenstand richten sich
-nach Art. 30 Abs. 1 Bst. b und Art. 32 BGFA.
-Art. 20
-
-Zulassung
-
-1
-
-Bewerberinnen und Bewerber, welche seit mindestens drei Jahren in der
-öffentlichen Liste aufgeführt sind (Art. 28 BGFA), können bei der
-Anwaltskommission ein schriftliches Gesuch um Zulassung zum
-Prüfungsgespräch einreichen.
-
-2
-
-Dem Gesuch sind beizulegen:
-a. eine Darstellung des beruflichen Werdegangs und der erworbenen
-Berufskenntnisse;
-b. eine Bescheinigung über die Tätigkeit im schweizerischen Recht.
-
-3
-
-Art. 16 Abs. 3 findet sinngemäss Anwendung.
-
-Art. 21
-
-Prüfungstermine
-
-1
-
-Das Gesuch um Zulassung zum Eignungsgespräch kann jederzeit
-eingereicht werden.
-
-2
-
-Das Prüfungsgespräch findet in der Regel innert zweier Monate nach
-Vorliegen des Zulassungsentscheides statt. Die Prüfungsgebühr ist im
-Voraus zu bezahlen.
-Art. 22
-
-Gegenstand und Durchführung
-
-1
-
-Das Prüfungsgespräch erstreckt sich im Wesentlichen auf das kantonale
-Recht, das Zivilprozessrecht, das Schuldbetreibungs- und Konkursrecht, das
-Strafprozessrecht und das Staats- und Verwaltungsrecht.
-
-2
-
-Es dauert in der Regel zwei Stunden und kann einmal wiederholt werden.
-
-V. Prüfungsgebühren
-Art. 23
-1
-
-Gebühr für die Anwaltsprüfung und die Eignungsprüfung
-
-Die Prüfungsgebühr beträgt Fr. 1 000.–.
-
-2
-
-Die Gebühr für die Wiederholung der mündlichen Prüfung beträgt Fr. 300.–,
-jene für die Wiederholung der ganzen schriftlichen Prüfung Fr. 700.–.
-
-3
-
-Bei Erlass einer Klausurarbeit reduziert sich die Gebühr für die
-Wiederholung der schriftlichen Prüfung um Fr. 200.–, bei Erlass von zwei
-Klausurarbeiten um Fr. 400.–.
-
-4
-
-Die Prüfungsgebühren müssen spätestens einen Monat vor der Prüfung
-bezahlt sein, ansonsten die Anmeldung ungültig ist.
-
-5
-
-Zu viel bezahlte Gebühren für nicht angetretene Teilprüfungen werden der
-Kandidatin oder dem Kandidaten gutgeschrieben oder auf Ersuchen
-zurückerstattet.
-Art. 24
-
-Gebühr für das Prüfungsgespräch
-
-Die Gebühr für das Prüfungsgespräch beträgt Fr. 600.–.
-
-Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum 134.411
-
-VI. Rechtsschutz
-Art. 25
-
-Beschwerde
-
-Entscheide der Anwaltskommission können innert 20 Tagen seit Eröffnung
-mit Beschwerde beim Verwaltungsgericht angefochten werden (Art. 21
-AnwG4).
-
-VII. Schlussbestimmungen
-Art. 26
-1
-
-Inkrafttreten
-
-Dieses Reglement tritt sofort in Kraft. Es ist zu veröffentlichen.
-
-2
-
-Das Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum
-vom 31. August 19995 wird aufgehoben.
-
-1
-2
-3
-4
-5
-
-ABl 2002, 1089
-GDB 134.4
-SR 935.61
-GDB 134.4
-LB XXV, 316
+[^1]: GDB 134.4
+[^2]: SR 935.61
+[^3]: GDB 134.4
+[^4]: OGS 1999, 94
