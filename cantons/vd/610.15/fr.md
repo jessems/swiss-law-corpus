@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.15"
 title: "LOI sur les subventions"
 lang: "fr"
-version: "2010-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b48b869e-39d7-443d-b681-1646531ba6c7/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f0eb8731-e76f-4b7b-81f8-327b1b48baa6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18761"
 format: "portal-html"
 ---
@@ -265,7 +265,7 @@ décrète
 
 <sup>2</sup> Le bénéficiaire informe sans tarder et par écrit l'autorité compétente de toute désaffectation ou aliénation.
 
-<sup>3</sup> La créance en restitution est garantie par une hypothèque légale privilégiée, conformément aux articles 188 à 190 de la loi du 30 novembre 1910 d'introduction dans le Canton de Vaud du Code civil suisse (LVCC).
+<sup>3</sup> La créance en restitution est garantie par une hypothèque légale privilégiée, conformément code de droit privé judiciaire vaudois[^5] .
 
 ###### Art. 31 Renonciation à la restitution
 
@@ -315,7 +315,7 @@ décrète
 
 # Chapitre V Dispositions transitoires
 
-###### Art. 36 Dispositions transitoires[^5]
+###### Art. 36 Dispositions transitoires[^6]
 
 <sup>1</sup> Dès son entrée en vigueur, la présente loi est applicable à toutes les demandes de subventions, y compris celles qui sont déjà en cours et n'ont pas encore fait l'objet d'une décision ou d'une convention.
 
@@ -331,6 +331,6 @@ décrète
 [^2]: Historique: Modif. 3 du 19.03.2013 (Introduction Al. 1 h; entrée en vigueur au 01.07.2013)
 [^3]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
 [^4]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^5]: Historique: Modif. 2 du 09.03.2010 (Modification Al. 3; entrée en vigueur au 01.06.2010)
-[^6]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^5]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^6]: Historique: Modif. 2 du 09.03.2010 (Modification Al. 3; entrée en vigueur au 01.06.2010)
 [^7]: Loi du 19.03.2013 sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations (BLV 172.56))
