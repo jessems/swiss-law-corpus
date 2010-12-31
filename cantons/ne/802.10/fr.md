@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.10"
 title: "Loi sur l'aide aux institutions de santé"
 lang: "fr"
-version: "2006-10-30"
-source: "https://www.lexfind.ch/tolv/59020/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11177"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'aide aux institutions de santé (LAIS)
 
 Etat au
-30 octobre 2006
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -27,10 +28,12 @@ décrète:
 
 CHAPITRE PREMIER
 Dispositions générales
+1)
+
 But
 a) en général
 
-Article premier1) L'aide aux institutions de santé (ci-après: l'aide) est
+Article premier L'aide aux institutions de santé (ci-après: l'aide) est
 destinée à soutenir financièrement et techniquement, dans l'accomplissement
 des tâches qui leur sont dévolues selon la planification, les services de
 prévention, de conseil, l'établissement de maintien à domicile, les autres
@@ -41,8 +44,8 @@ santé, du 6 février 19952).
 b) cas particulier
 
 Art. 2 L'aide a également pour but la conclusion de conventions tarifaires
-entre les institutions mentionnées à l'article premier, d'une part, et, d'autre part,
-les caisses-maladie et les institutions d'assurance privées autorisées à
+entre les institutions mentionnées à l'article premier, d'une part, et, d'autre
+part, les caisses-maladie et les institutions d'assurance privées autorisées à
 pratiquer l'assurance-maladie sociale au sens de la législation fédérale.
 
 Nature de l'aide
@@ -67,7 +70,9 @@ Bénéficiaires
 Art. 5 Le Conseil d'Etat désigne, parmi les institutions d'utilité publique et les
 établissements de formation, ceux qui bénéficient de l'aide.
 
-FO 1996 No 26
+o
+
+FO 1996 N 26
 1)
 Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
 2)
@@ -108,7 +113,9 @@ Le Conseil d'Etat peut subordonner l'octroi des subsides à d'autres conditions
 ou obligations particulières.
 Compétences
 
-Art. 8 1Le Conseil d'Etat fixe le montant des subsides d'exploitation sur la
+1
+
+Art. 8 Le Conseil d'Etat fixe le montant des subsides d'exploitation sur la
 base des budgets qui lui sont présentés. Il prend en considération les comptes
 annuels contrôlés et les activités prévisibles de l'institution.
 2
@@ -151,7 +158,9 @@ doivent être au préalable soumis au Conseil d'Etat.
 802.10
 Réserves
 
-Art. 13 1L'octroi des subventions peut être subordonné à certaines conditions
+1
+
+Art. 13 L'octroi des subventions peut être subordonné à certaines conditions
 ou obligations particulières.
 2
 
@@ -191,7 +200,8 @@ l'Etat.
 Ils sont payés au cours de l'exercice qui suit celui auquel ils se rapportent.
 
 Subventions de
-construction5)
+5)
+construction
 
 Art. 17 Les subventions de construction accordées aux établissements de
 formation sont couvertes par des crédits d'engagement.
@@ -203,13 +213,6 @@ Art. 186)
 Art. 197)
 Art. 208)
 
-CHAPITRE 6
-Dispositions transitoires et finales
-Disposition
-transitoire
-
-Art. 21 En 1996 et 1997, les subsides d'exploitation mentionnés à l'article 15,
-alinéa 1, lettre b, seront supportés à raison de:
 3)
 4)
 5)
@@ -217,22 +220,57 @@ alinéa 1, lettre b, seront supportés à raison de:
 7)
 8)
 
-Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Abrogé par L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+
+er
+
+Teneur selon L du 1 septembre 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+er
+Teneur selon L du 1 septembre 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+er
+Teneur selon L du 1 septembre 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+er
+Abrogé par L du 1 septembre 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-Abrogé par L du 21 mars 2000 (RSN 631.0) avec effet au 1er janvier 2001
+er
+Abrogé par L du 21 mars 2000 (RSN 631.0) avec effet au 1 janvier 2001
 
 3
 
 802.10
+9)
+
+CHAPITRE 6A
+Procédure – voies de droit
+Art. 20a10) 1La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 197911).
+2
+
+Les décisions prises par le Conseil d'Etat en application de la présente loi
+peuvent faire l'objet d'un recours au Tribunal cantonal, sous réserve de l'alinéa
+3.
+3
+
+Les décisions prises par le Conseil d'Etat en application de l'article 5 sont
+définitives.
+
+CHAPITRE 6
+Dispositions transitoires et finales
+Disposition
+transitoire
+
+Art. 21 En 1996 et 1997, les subsides d'exploitation mentionnés à l'article 15,
+alinéa 1, lettre b, seront supportés à raison de:
 – 65% par l'Etat;
 – 35% par l'ensemble des communes.
-Abrogation du droit Art. 22
-antérieur
 
-La loi sur l'aide hospitalière, du 22 novembre 19679), est abrogée.
+Abrogation du
+droit antérieur
+
+Art. 22 La loi sur l'aide hospitalière, du 22 novembre 196712), est abrogée.
 
 Référendum
 
@@ -251,6 +289,15 @@ L'entrée en vigueur est fixée avec effet au 1er juin 1996.
 
 9)
 
-4
+er
 
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+11)
+RSN 152.130
+12)
 RLN III 869
+10)
+
+4
