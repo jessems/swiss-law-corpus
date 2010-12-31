@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20081205-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von ausländischen Personen
 142.281
 
 (VVWA)
-vom 11. August 1999 (Stand am 5. Dezember 2008)
+vom 11. August 1999 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 124 des Bundesgesetzes vom 16. Dezember 20051
@@ -130,9 +130,8 @@ Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 927).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
-Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im
-Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
-sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 Eingefügt durch Ziff. I der V vom 1. März 2006 (AS 2006 927). Fassung gemäss Ziff. I
 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
 
@@ -404,14 +403,6 @@ Art. 15a29
 Die zuständigen kantonalen Ausländerbehörden übermitteln dem BFM folgende
 Daten über die Anordnung der Haft nach den Artikeln 73, 75–78 AuG im Asyl- und
 Ausländerbereich:
-
-26
-27
-28
-29
-
-6
-
 a.
 
 die Anzahl der Haftanordnungen und die Dauer der Haft im Einzelfall;
@@ -436,6 +427,16 @@ f.
 
 die Haftart.
 
+Art. 15b–15d30
+
+26
+27
+28
+29
+30
+
+6
+
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Siehe auch die SchlB
@@ -444,22 +445,122 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5567).
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
 
-Art. 15b–15d30
 Art. 15e31
 
+1b. Abschnitt:32 Überwachung von Ausschaffungen auf dem Luftweg
+Art. 15f
+
+Umfang der Überwachung
+(Art. 71a Abs. 1 AuG)
+
+1 Die Überwachung von Ausschaffungen auf dem Luftweg umfasst folgende Phasen:
+
+a.
+
+die Zuführung der betroffenen Personen an den Flughafen;
+
+b.
+
+die Bodenorganisation am Flughafen;
+
+c.
+
+den Flug;
+
+d.
+
+die Ankunft am Zielflughafen und die Übergabe der betroffenen Personen an
+die Behörden des Zielstaats.
+
+2 Können die betroffenen Personen im Zielstaat nicht übergeben werden, so umfasst
+
+die Überwachung auch den Rückflug in die Schweiz, den Empfang am Flughafen
+und die Übergabe an die zuständigen kantonalen Behörden.
+Art. 15g
+
+Übertragung von Aufgaben an Dritte
+(Art. 71a Abs. 2 AuG)
+
+1 Das BFM beauftragt Dritte mit Aufgaben im Rahmen der Überwachung von Aus-
+
+schaffungen auf dem Luftweg. Die beauftragten Dritten müssen unabhängig sein
+von allen Stellen, die an ausländerrechtlichen oder asylrechtlichen Verfahren oder
+am Vollzug von Weg- oder Ausweisungen beteiligt sind.
+2 Das BFM schliesst mit den beauftragten Dritten Vereinbarungen ab.
+
+Art. 15h
+
+Aufgaben der beauftragten Dritten
+(Art. 71a Abs. 2 AuG)
+
+1 Die beauftragten Dritten:
+
+31
+
+32
+
+a.
+
+beobachten einzelne oder sämtliche Phasen einer Ausschaffung auf dem
+Luftweg;
+
+b.
+
+erstatten dem BFM Bericht über jede begleitete Ausschaffung;
+
+c.
+
+erstellen einen jährlichen Tätigkeits- und Rechenschaftsbericht zuhanden des
+Eidgenössischen Justiz- und Polizeidepartements und der Konferenz der
+Kantonalen Justiz- und Polizeidirektorinnen und -direktoren.
+
+Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV (AS 2006 4739). Aufgehoben durch Ziff. I der V vom
+24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567, 2008 421).
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5769).
+
+7
+
+142.281
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+2 Sie können:
+
+a.
+
+an Sitzungen zur Vorbereitung einer Ausschaffung auf dem Luftweg teilnehmen;
+
+b.
+
+während der Ausschaffung dem zuständigen Equipenleiter oder der zuständigen Equipenleiterin ihre Beanstandungen oder Bemerkungen mitteilen.
+
+Art. 15i
+
+Kostenabgeltung
+(Art. 71a AuG)
+
+1 Das BFM entschädigt die beauftragten Dritten für ihre Aufgaben bei der Über-
+
+wachung von Ausschaffungen.
+2 Die Entschädigung wird pauschal ausgerichtet.
+
 2. Abschnitt: Vorläufige Aufnahme
-Art. 1632
+Art. 1633
 
 Zuständigkeit
 
 Das BFM ordnet die vorläufige Aufnahme an und vollzieht sie, soweit nach dem
 AuG nicht die Kantone dafür zuständig sind.
-Art. 1733
+Art. 1734
 
 Antrag auf vorläufige Aufnahme
 
@@ -471,7 +572,7 @@ der Wegweisung unmöglich ist.
 
 alle notwendigen Massnahmen für den Vollzug der Wegweisung getroffen hat.
 Verunmöglicht die Person durch ihr eigenes Verhalten den Vollzug der Wegweisung, so wird keine vorläufige Aufnahme verfügt.
-Art. 1834
+Art. 1835
 
 Vorläufig aufgenommene Flüchtlinge
 
@@ -479,19 +580,12 @@ Für die Rechtsstellung und den Sozialhilfestandard von vorläufig aufgenommenen
 Flüchtlingen gelten die gleichen Bestimmungen wie für Flüchtlinge, denen die
 Schweiz Asyl gewährt hat.
 
-30
-31
-
-32
 33
 34
+35
 
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5567).
-Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im
-Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
-sowie des KVG und des BG über die AHV (AS 2006 4739). Aufgehoben durch Ziff. I der
-V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567, 2008 421).
+8
+
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -499,14 +593,12 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 
-7
+Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
 
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Art. 1935
-Art. 2036
+Art. 1936
+Art. 2037
 
 Ausweispapiere
 
@@ -517,7 +609,7 @@ Ausweispapiere beim BFM hinterlegen.
 1bis Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht,
 können diese vom BFM eingezogen werden. Nicht hinterlegte Reisedokumente
 gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL)
-ausgeschrieben.37
+ausgeschrieben.38
 2 Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom
 
 BFM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und
@@ -541,15 +633,15 @@ Art. 21
 
 Verteilung auf die Kantone
 
-Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 138.
+Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 139.
+Art. 22 und 2340
 
-35
 36
 37
-
 38
 
-8
+39
+40
 
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5567).
@@ -559,21 +651,23 @@ Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG
 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
 (AS 2008 4943).
 SR 142.311
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5567).
 
-Vollzug der Weg- und Ausweisung von ausländischen Personen
+9
 
 142.281
+Art. 2441
 
-Art. 22 und 2339
-Art. 2440
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Familienvereinigung
 (Art. 85 Abs. 7 AuG)
 
 Das Verfahren über die Vereinigung von Familienangehörigen von vorläufig aufgenommenen Personen in der Schweiz richtet sich nach Artikel 74 der Verordnung
-vom 24. Oktober 200741 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE).
-Art. 2542
-Art. 2643
+vom 24. Oktober 200742 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE).
+Art. 2543
+Art. 2644
 
 Aufhebung der vorläufigen Aufnahme
 
@@ -590,7 +684,7 @@ die vorläufige Aufnahme beantragt hat, so hört es diese vorher an.
 3 Das BFM setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Voll-
 
 zug der Weg- oder Ausweisung angeordnet wird.
-Art. 26a44
+Art. 26a45
 
 Erlöschen der vorläufigen Aufnahme
 
@@ -598,13 +692,14 @@ Die vorläufige Aufnahme erlischt nach Artikel 84 Absatz 4 AuG mit der definitiv
 Ausreise aus der Schweiz. Als definitiv gilt eine Ausreise insbesondere, wenn die
 vorläufig aufgenommene Person:
 
-39
-40
 41
 42
 43
 44
 45
+46
+
+10
 
 a.
 
@@ -616,15 +711,12 @@ in einem anderen Staat eine Aufenthaltsregelung erhält;
 
 c.
 
-sich ohne ein Rückreisevisum nach Artikel 5 der Verordnung vom 27. Oktober 200445 (RDV) über die Ausstellung von Reisedokumenten für ausländische Personen länger als 30 Tage im Ausland aufhält;
+sich ohne ein Rückreisevisum nach Artikel 5 der Verordnung vom 27. Oktober 200446 (RDV) über die Ausstellung von Reisedokumenten für ausländische Personen länger als 30 Tage im Ausland aufhält;
 
 d.
 
-ohne ein Rückreisevisum nach Artikel 5 RDV in ihren Heimat- oder
-Herkunftsstaat zurückgekehrt ist;
+ohne ein Rückreisevisum nach Artikel 5 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
 
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 SR 142.201
@@ -634,13 +726,12 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
-SR 143.5
+[AS 2004 4577, 2006 3369 4869 Ziff. I 5, 2007 5619, 2008 4943 Ziff. I 8. AS 2010 621
+Art. 24]. Siehe heute: die V vom 20. Jan. 2010 über die Ausstellung von Reisedokumenten für ausländische Personen (SR 143.5).
 
-9
+Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 e.
 
@@ -651,12 +742,80 @@ f.
 
 sich abmeldet und ausreist.
 
+2a. Abschnitt:47 Wegweisungsverfügung
+Art. 26b
+
+Inhalt der Wegweisungsverfügung
+(Art. 64 AuG)
+
+1 Die Wegweisungsverfügung enthält:
+
+a.
+
+die Verpflichtung der ausländischen Person, die Schweiz zu verlassen;
+
+b.
+
+den Zeitpunkt, bis zu dem sie die Schweiz verlassen haben muss;
+
+c.
+
+die Androhung von Zwangsmassnahmen im Unterlassungsfall.
+
+2 Die Wegweisungsverfügung muss begründet und mit einer Rechtsmittelbelehrung
+
+versehen sein.
+Art. 26c
+
+Formlose Aufforderung
+(Art. 64 Abs. 2 AuG)
+
+1 Werden Ausländerinnen und Ausländer mit einem gültigen Aufenthaltstitel eines
+
+Staates, der durch eines der Schengen-Assoziierungsabkommen gebunden ist
+(Schengen-Staat), formlos aufgefordert, sich in diesen Schengen-Staat zu begeben,
+so müssen sie die Schweiz innerhalb eines Tages verlassen. Eine längere Ausreisefrist kann gewährt werden, wenn besondere Umstände wie gesundheitliche Probleme
+oder die familiäre Situation dies erfordern.
+2 Die Schengen-Assoziierungsabkommen sind in Anhang 1 aufgeführt.
+
+Art. 26d
+
+Standardformular
+(Art. 64b AuG)
+
+Das BFM stellt den zuständigen Stellen die notwendigen Standardformulare zur
+Verfügung.
+Art. 26e
+
+Informationsblatt
+(Art. 64f Abs. 2 AuG)
+
+1 Das Informationsblatt wird zusammen mit dem Standardformular ausgehändigt. Es
+
+muss zumindest in den fünf Sprachen vorliegen, die von illegal einreisenden Ausländerinnen und Ausländern am häufigsten verwendet oder verstanden werden.
+
+47
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5769).
+
+11
+
+142.281
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+2 Es muss insbesondere Hinweise auf die rechtlichen Grundlagen der Verfügung, auf
+
+die Möglichkeit der Einreichung eines Rechtsmittels und auf die Folgen der Nichteinhaltung der Ausreisefrist enthalten.
+3 Das BFM stellt den zuständigen Behörden die Informationsblätter zur Verfügung.
+
 3. Abschnitt: Schlussbestimmungen
 Art. 27
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. November 198746 über die vorläufige Aufnahme von
+Die Verordnung vom 25. November 198748 über die vorläufige Aufnahme von
 Ausländern wird aufgehoben.
 Art. 28
 
@@ -665,7 +824,7 @@ Art. 28
 Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren gruppenweise vorläufige Aufnahme bei Inkrafttreten dieser Verordnung aufgehoben
 worden ist, und die zu diesem Zeitpunkt von der zuständigen kantonalen Behörde
 noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das BFM die Ausreisefrist fest.
-Art. 28a47
+Art. 28a49
 
 Übergangsbestimmung zur Änderung vom 16. Dezember 2005
 
@@ -678,44 +837,43 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-46
-47
+48
+49
 
-10
+12
 
 [AS 1987 1669, 1990 1579, 1991 1165, 1995 5041].
-Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im
-Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
-sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
 
-Schlussbestimmungen zur Änderung vom 24. März 200448
+Schlussbestimmungen zur Änderung vom 24. März 200450
 1 Die Nothilfeentschädigung (Art. 15b) und die Vollzugsentschädigung (Art. 15c)
 werden erstmals für das Jahr 2005 angepasst.
 2 Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach
 
 den Artikeln 32–34 und deren Wegweisungsentscheid nach dem Artikel 44 des
-Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15c dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung
-wird ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der
-Vollzugsunterstützung nach Artikel 22a ANAG49 die Abgeltung der Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
+Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15c dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung wird
+ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22a ANAG51 die Abgeltung der Sozialhilfekosten nach
+Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
 
-Schlussbestimmungen zur Änderung vom 1. März 200650
+Schlussbestimmungen zur Änderung vom 1. März 200652
 1 Das BFM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz
 
-zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200451. Die
+zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200453. Die
 Auszahlung erfolgt im 2. Quartal 2006.
 2 Die Nothilfeentschädigung nach Artikel 15b Absatz 5 wird erstmals für das Jahr
 
 2007 an die Teuerung angepasst.
 
-48
-49
-
 50
 51
+
+52
+53
 
 AS 2004 1649
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
@@ -728,10 +886,62 @@ Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2
 AS 2006 927
 AS 2004 1649
 
-11
+13
 
 142.281
 
-12
-
 Bürgerrecht. Niederlassung. Aufenthalt
+
+Anhang 154
+(Art. 26c Abs. 2)
+
+Schengen-Assoziierungsabkommen
+Die Schengen-Assoziierungsabkommen umfassen:
+
+54
+55
+56
+57
+58
+59
+
+14
+
+a.
+
+das Abkommen vom 26. Oktober 200455 zwischen der Schweizerischen
+Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+und Entwicklung des Schengen-Besitzstands (SAA);
+
+b.
+
+das Abkommen vom 26. Oktober 200456 in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der
+Ausübung ihrer Durchführungsbefugnisse unterstützen;
+
+c.
+
+das Übereinkommen vom 17. Dezember 200457 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des
+zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
+Norwegen gestellten Asylantrags;
+
+d.
+
+das Abkommen vom 28. April 200558 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
+Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
+
+e.
+
+das Protokoll vom 28. Februar 200859 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union und der Europäischen Gemeinschaft über die
+Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung,
+Anwendung und Entwicklung des Schengen-Besitzstands.
+
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5769).
+SR 0.362.31
+SR 0.362.1
+SR 0.362.32
+SR 0.362.33
+SR 0.362. 311, in AS noch nicht veröffentlicht.

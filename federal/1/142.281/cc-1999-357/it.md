@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20081205-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 5 dicembre 2008)
+dell’11 agosto 1999 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -63,7 +63,7 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5567).
 8
 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567). Di detta modifica é stato tenuto conto in tutto il presente testo.
+(RU 2007 5567). Di detta mod. é tenuto conto in tutto il presente testo.
 9
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 927).
@@ -405,8 +405,7 @@ retto dal capoverso 1.
 Sezione 1a:27
 Rilevamento di dati nell’ambito delle misure coercitive28
 Art. 15a29
-Le autorità cantonali competenti in materia di stranieri comunicano all’UFM i
-seguenti dati in merito all’ordine di carcerazione secondo gli articoli 73, 75–78 LStr
+Le autorità cantonali competenti in materia di stranieri comunicano all’UFM i seguenti dati in merito all’ordine di carcerazione secondo gli articoli 73, 75–78 LStr
 nei settori dell’asilo e degli stranieri:
 
 26
@@ -443,7 +442,7 @@ il tipo di carcerazione
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Vedi anche la disp. fin. di
-detta modificazione alla fine del presente testo.
+detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -456,14 +455,113 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri
 Art. 15b a 15d30
 Art. 15e31
 
+Sezione 1b:32 Monitoraggio dei rinvii coatti per via aerea
+Art. 15f
+
+Estensione del monitoraggio
+(art. 71a cpv. 1 LStr)
+
+1 Il monitoraggio dei rinvii coatti per via aerea comprende le seguenti fasi:
+
+a.
+
+l’accompagnamento delle persone interessate all’aeroporto;
+
+b.
+
+l’organizzazione a terra in aeroporto;
+
+c.
+
+il volo;
+
+d.
+
+l’arrivo all’aeroporto di destinazione e la consegna delle persone interessate
+alle autorità dello Stato di destinazione.
+
+2 Se le persone interessate non possono essere consegnate nello Stato di destina-
+
+zione, il monitoraggio comprende anche il volo di ritorno in Svizzera, la presa in
+consegna all’aeroporto e la consegna alle competenti autorità cantonali.
+Art. 15g
+
+Conferimento di compiti a terzi
+(art. 71a cpv. 2 LStr)
+
+1 L’UFM incarica terzi di compiti in materia di monitoraggio dei rinvii coatti per via
+
+aerea. I terzi incaricati devono essere indipendenti da tutti i servizi coinvolti in
+procedure del diritto degli stranieri o del diritto d’asilo o nell’esecuzione di allontanamenti o espulsioni.
+2 L’UFM conclude convenzioni con i terzi incaricati.
+
+Art. 15h
+
+Compiti dei terzi incaricati
+(art. 71a cpv. 2 LStr)
+
+1 I terzi incaricati:
+
+30
+31
+
+32
+
+a.
+
+osservano singole o tutte le fasi di un rinvio coatto per via aerea;
+
+b.
+
+presentano all’UFM rapporto su ogni rinvio coatto accompagnato;
+
+Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
+superstiti (RU 2006 4739). Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal
+1° gen. 2008 (RU 2007 5567, 2008 421).
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+
+7
+
+142.281
+c.
+
+Cittadinanza. Domicilio. Dimora
+
+allestiscono un rapporto d’attività e di gestione annuale all’attenzione del
+Dipartimento federale di giustizia e polizia e della Conferenza dei direttori
+cantonali di giustizia e polizia.
+
+2 I terzi incaricati possono:
+
+a.
+
+partecipare alle riunioni di preparazione di un rinvio coatto per via aerea;
+
+b.
+
+comunicare al capogruppo competente, durante il rinvio coatto, i loro reclami o le loro osservazioni.
+
+Art. 15i
+
+Rimborso dei costi
+(art. 71a LStr)
+
+1 L’UFM indennizza i terzi incaricati per i loro compiti inerenti al monitoraggio dei
+
+rinvii coatti.
+2 Le indennità sono versate in modo forfettario.
+
 Sezione 2: Ammissione provvisoria
-Art. 1632
+Art. 1633
 
 Competenza
 
 L’UFM dispone l’ammissione provvisoria e la esegue nella misura in cui la LStr non
 ne attribuisca la competenza ai Cantoni.
-Art. 1733
+Art. 1734
 
 Proposta di ammissione provvisoria
 
@@ -474,7 +572,7 @@ competenti possono proporre l’ammissione provvisoria solo se l’esecuzione de
 
 vamente tutte le misure necessarie per l’esecuzione dell’allontanamento. Se con il
 proprio comportamento lo straniero rende impossibile l’esecuzione dell’allontanamento, non si dispone un’ammissione provvisoria.
-Art. 1834
+Art. 1835
 
 Rifugiati ammessi provvisoriamente
 
@@ -482,19 +580,12 @@ Lo statuto dei rifugiati ammessi provvisoriamente e gli standard dell’aiuto so
 sono retti dalle medesime disposizioni applicabili ai rifugiati cui la Svizzera ha
 concesso asilo.
 
-30
-31
-
-32
 33
 34
+35
 
-Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
-contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
-della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
-superstiti (RU 2006 4739). Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal
-1° gen. 2008 (RU 2007 5567, 2008 421).
+8
+
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -502,21 +593,19 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 
-7
+Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
 142.281
 
-Cittadinanza. Domicilio. Dimora
-
-Art. 1935
-Art. 2036
+Art. 1936
+Art. 2037
 
 Documenti di legittimazione
 
 1 Gli stranieri ai quali è stata concessa l’ammissione provvisoria devono depositare
 
 presso l’UFM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
-1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).37
+1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).38
 2 Conformemente
 
 alla decisione dell’UFM, le autorità cantonali rilasciano allo
@@ -540,40 +629,40 @@ Art. 21
 Ripartizione sui Cantoni
 
 La ripartizione sui Cantoni e il cambiamento di Cantone di persone ammesse provvisoriamente sono retti dagli articoli 21 e 22 dell’ordinanza 1 sull’asilo dell’11 agosto
-199938.
+199939.
+Art. 22 e 2340
 
-35
 36
 37
-
 38
 
-8
+39
+40
 
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008
-(RU 2007 5567).
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 Nuovo testo giusta il n. I 4 dell'O del 15 ott. 2008 sugli adeguamenti alla legge federale
 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
 RS 142.311
+Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
+9
 
 142.281
+Art. 2441
 
-Art. 22 e 2339
-Art. 2440
+Cittadinanza. Domicilio. Dimora
 
 Ricongiungimento familiare
 (art. 85 cpv. 7 LStr)
 
 La procedura concernente il ricongiungimento familiare delle persone ammesse
 provvisoriamente in Svizzera è retta dall’articolo 74 dell’ordinanza del 24 ottobre
-200741 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
-Art. 2542
-Art. 2643
+200742 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
+Art. 2543
+Art. 2644
 
 Revoca dell’ammissione provvisoria
 
@@ -586,24 +675,26 @@ all’UFM le circostanze che possono comportare la revoca dell’ammissione prov
 
 non sono più adempiute le condizioni necessarie per disporla secondo l’articolo 83
 capoversi 2–4 LStr., Essa deve prima consultare l’autorità che aveva proposto
-l’ammissione provvisoria, se la sua decisione non si fonda su una richiesta di quest’ultima.
+l’ammissione provvisoria, se la sua decisione non si fonda su una richiesta di
+quest’ultima.
 3 L’UFM impartisce un termine di partenza adeguato sempreché non si disponga
 
 l’esecuzione immediata dell’allontanamento o dell’espulsione.
-Art. 26a44
+Art. 26a45
 
 Estinzione dell’ammissione provvisoria
 
-L’ammissione provvisoria si estingue giusta l’articolo 84 capoverso 4 LStr, al
-momento della partenza definitiva dalla Svizzera. La partenza è considerata definitiva segnatamente qualora lo straniero ammesso provvisoriamente:
+L’ammissione provvisoria si estingue giusta l’articolo 84 capoverso 4 LStr, al momento della partenza definitiva dalla Svizzera. La partenza è considerata definitiva
+segnatamente qualora lo straniero ammesso provvisoriamente:
 
-39
-40
 41
 42
 43
 44
 45
+46
+
+10
 
 a.
 
@@ -615,26 +706,7 @@ ottenga uno statuto che gli permette di soggiornare in un altro Stato;
 
 c.
 
-soggiorni durante oltre 30 giorni all’estero senza essere in possesso di un
-visto di ritorno giusta l’articolo 5 dell’ordinanza del 27 ottobre 200445 concernente il rilascio di documenti di viaggio per stranieri (ODV);
-
-Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-RS 142.201
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-RS 143.5
-
-9
-
-142.281
-
-Cittadinanza. Domicilio. Dimora
+soggiorni durante oltre 30 giorni all’estero senza essere in possesso di un visto di ritorno giusta l’articolo 5 dell’ordinanza del 27 ottobre 200446 concernente il rilascio di documenti di viaggio per stranieri (ODV);
 
 d.
 
@@ -645,17 +717,98 @@ e.
 
 permanga all’estero oltre la durata di validità del visto di ritorno giusta
 l’articolo 5 ODV;
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+RS 142.201
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[RU 2004 4577, 2006 3369 4869 n. I 5, 2007 5619, 2008 4943 n. I 8. RU 2010 621
+art. 24]. Vedi ora: l’O del 20 gen. 2010 concernente il rilascio di documenti di viaggio per
+stranieri (RS 143.5).
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
 f.
 
+142.281
+
 notifichi la propria partenza e lascia il Paese.
+
+Sezione 2a:47 Decisione di allontanamento
+Art. 26b
+
+Contenuto della decisione di allontanamento
+(art. 64 LStr)
+
+1 La decisione di allontanamento contiene:
+
+a.
+
+l’obbligo dello straniero di lasciare la Svizzera;
+
+b.
+
+la data entro la quale egli deve avere lasciato la Svizzera;
+
+c.
+
+i mezzi coercitivi in caso d’inadempienza.
+
+2 La decisione di allontanamento deve essere motivata e prevedere un rimedio giuri-
+
+dico.
+Art. 26c
+
+Invito senza formalità
+(art. 64 cpv. 2 LStr )
+
+1 Gli stranieri in possesso di un titolo di soggiorno valido rilasciato da uno Stato
+
+vincolato da un accordo di associazione alla normativa di Schengen (Stato Schengen) che sono stati invitati senza formalità a recarsi in tale Stato Schengen sono
+tenuti a lasciare la Svizzera entro 24 ore. Può essere concesso un termine di partenza
+più lungo se lo esigono circostanze speciali quali problemi di salute o la situazione
+familiare.
+2 Gli accordi di associazione alla normativa di Schengen figurano nell’allegato 1.
+
+Art. 26d
+
+Modulo standard
+(art. 64b LStr)
+
+L’UFM mette a disposizione dei servizi competenti i necessari moduli standard.
+Art. 26e
+
+Foglio informativo
+(art. 64f cpv. 2 LStr)
+
+1 Il foglio informativo è consegnato assieme al modulo standard. Deve essere dispo-
+
+nibile in almeno cinque delle lingue utilizzate o comprese più di frequente dagli
+stranieri che entrano illegalmente.
+2 Il foglio informativo deve contenere in particolare indicazioni sulle basi legali su
+
+cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
+conseguenze in caso di inosservanza del termine di partenza.
+3 L’UFM mette i fogli informativi a disposizione delle autorità competenti.
+
+47
+
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+
+11
+
+142.281
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 3: Disposizioni finali
 Art. 27
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 novembre 198746 concernente l’ammissione provvisoria degli
+L’ordinanza del 25 novembre 198748 concernente l’ammissione provvisoria degli
 stranieri è abrogata.
 Art. 28
 
@@ -663,23 +816,22 @@ Disposizione transitoria
 
 L’UFM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione
 provvisoria per gruppi è stata revocata con l’entrata in vigore della presente ordinanza e cui le autorità cantonali non hanno sinora impartito alcun termine di partenza.
-Art. 28a47
+Art. 28a49
 
 Disposizioni transitorie della modifica del 16 dicembre 2005
 
-Le persone che all’entrata in vigore della presente modifica d’ordinanza sono
-ammesse provvisoriamente da tre o più anni possono presentare immediatamente
-una domanda di inclusione dei familiari nell’ammissione provvisoria.
+Le persone che all’entrata in vigore della presente modifica d’ordinanza sono ammesse provvisoriamente da tre o più anni possono presentare immediatamente una
+domanda di inclusione dei familiari nell’ammissione provvisoria.
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-46
-47
+48
+49
 
-10
+12
 
 [RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
 Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
@@ -691,7 +843,7 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
 142.281
 
-Disposizioni finali della modifica del 24 marzo 200448
+Disposizioni finali della modifica del 24 marzo 200450
 1 L’indennità
 
 per l’aiuto immediato (art. 15b) e l’indennità per l’esecuzione
@@ -707,23 +859,23 @@ dall’entrata in vigore della presente ordinanza. Non è versata l’indennità
 l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha
 garantito ai Cantoni il rimborso delle spese d’aiuto sociale secondo l’articolo 88
 capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformemente
-all’articolo 22a LDDS49.
+all’articolo 22a LDDS51.
 
-Disposizioni finali della modifica del 1° marzo 200650
+Disposizioni finali della modifica del 1° marzo 200652
 1 L’UFM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra
 
 l’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 e l’indennità per
 l’aiuto immediato di cui all’articolo 15b capoverso 5 nella versione del 24 marzo
-200451. Il versamento ha luogo nel secondo trimestre del 2006.
+200453. Il versamento ha luogo nel secondo trimestre del 2006.
 2 L’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 è adeguata
 
 per la prima volta al rincaro per il 2007.
 
-48
-49
-
 50
 51
+
+52
+53
 
 RU 2004 1549
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
@@ -735,10 +887,61 @@ all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 
 RU 2006 927
 RU 2004 1649
 
-11
+13
 
 142.281
 
-12
-
 Cittadinanza. Domicilio. Dimora
+
+Allegato 154
+(art. 26c cpv. 2)
+
+Accordi di associazione alla normativa di Schengen
+Gli accordi di associazione alla normativa di Schengen comprendono:
+
+54
+55
+56
+57
+58
+59
+
+14
+
+a.
+
+Accordo del 26 ottobre 200455 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
+(AAS);
+
+b.
+
+Accordo del 26 ottobre 200456 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+
+c.
+
+Accordo del 17 dicembre 200457 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+
+d.
+
+Accordo del 28 aprile 200558 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
+dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
+che istituisce la Comunità europea;
+
+e.
+
+Protocollo del 28 febbraio 200859 tra la Confederazione Svizzera, l’Unione
+europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
+del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
+l’Unione europea e la Comunità europea riguardante l’associazione della
+Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
+dell’acquis di Schengen.
+
+Introdotto dal n. II dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+RS 0.362.31
+RS 0.362.1
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311. Non ancora pubblicato.
