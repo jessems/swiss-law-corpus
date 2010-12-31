@@ -1,283 +1,298 @@
 ---
 jurisdiction: "ZH"
 number: "861.211"
-title: "Vollzugsvorschriften zur Verordnung über die Feuerwehr"
+title: "Vollzugsvorschriften für das Feuerwehrwesen"
 lang: "de"
-version: "1995-01-01"
-source: "https://zh.odat.ch/cc/861.211-009.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/861.211-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22866"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Vollzugsvorschriften zur Verordnung über die Feuerwehr
+Vollzugsvorschriften für das Feuerwehrwesen
 
-(vom 16. Dezember 1994)[^1]
+(vom 14. September 2010)[^1][^2]
 
-Gestützt auf § 36 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 1978[^2] sowie § 19 der Verordnung über die Feuerwehr vom 14. Dezember 1994[^3],
+Die Direktion der Gebäudeversicherungsanstalt (GVZ),
 
-erlässt die Gebäudeversicherung folgende Vollzugsbestimmungen:
+gestützt auf § 36 Abs. 2 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 1978[^3],
 
-# 1. Organisation 1.1 Gliederung der Ortsfeuerwehr
+beschliesst:
 
-Die Ortsfeuerwehr gliedert sich in Stab, Einsatzgruppen und Spezialgruppen wie Elektro-, Sanitäts- und Verkehrsgruppe.
+# A. Organisation
 
-# 1.2 Einsatzbereitschaft der Feuerwehren
+###### § 1 Kategorien der Feuerwehr
 
-Die Feuerwehr stellt den jederzeitigen Einsatz von mindestens zehn Feuerwehrleuten sicher.
+<sup>1</sup> Die Feuerwehren werden in eine der folgenden Kategorien eingeteilt:
 
-Die Feuerwehrleute der Einsatzgruppen sollen grundsätzlich auch unter erschwerten Bedingungen, insbesondere bei nicht atembaren Brandgasen, einsatzfähig sein.
+- a. Ortsfeuerwehr,
+- b. Stützpunktfeuerwehr,
+- c. Berufsfeuerwehr,
+- d. Betriebsfeuerwehr oder Betriebslöschzug.
 
-# 1.3 Einsatzzeiten
+<sup>2</sup> Die Kategorie bestimmt die Anforderungen bezüglich Organisation, Einsatzbereitschaft, Ausbildung und Ausrüstung einer Feuerwehr.
 
-Die Organisation der Feuerwehren muss folgende Einsatzzeiten ab Alarmierung der Feuerwehrleute gewährleisten:
+###### § 2 Gliederung der Feuerwehr
 
-- 1. Ausrücken der ersten Feuerwehrleute ab Feuerwehrgebäude 5 Min.
-- 2. Eintreffen des ersten Feuerwehrfahrzeuges mit Atemschutzgeräten auf dem Schadenplatz 10 Min.
-- 3. Eintreffen des ersten Tanklöschfahrzeuges auf dem Schadenplatz 15 Min.
-- 4. Eintreffen der Stützpunktfeuerwehr auf dem Schadenplatz 30 Min.
+<sup>1</sup> Eine Feuerwehr gliedert sich grundsätzlich in Stab, Einsatzzüge und Spezialdienste wie Sanitäts- und Verkehrsdienst.
 
-# 1.4 Einsatzgebiete
+<sup>2</sup> Die Angehörigen der Spezialdienste können in die Einsatzzüge eingegliedert werden.
 
-Das Einsatzgebiet einer Ortsfeuerwehr umfasst das Gemeindegebiet.
+###### § 3 Mannschaftsbestand
 
-Abgelegene Gemeindegebiete können gegen angemessene Entschädigung dem Einsatzgebiet einer anderen Gemeinde zugeteilt werden, wenn damit ein rascherer und wirkungsvollerer Feuerwehreinsatz gewährleistet wird. Die Zuteilung ist im Einvernehmen mit der Gebäudeversicherung zwischen den beteiligten Gemeinden zu regeln.
+<sup>1</sup> Der minimale Bestand an Angehörigen der Feuerwehr (AdF) beträgt:
 
-Das Einsatzgebiet des Stützpunktes für regionale Hilfeleistung wird durch die Gebäudeversicherung in Absprache mit der Stützpunktgemeinde festgelegt.
+| a. Ortsfeuerwehr: | 60 AdF, |
+|---|---|
+| b. Stützpunktfeuerwehr: | 80 AdF, |
+| c. Zusammenschlüsse: | 80 AdF. |
 
-# 1.5 Dienstgrade
+<sup>2</sup> Die GVZ kann auf Gesuch einer Gemeinde diesen Bestand abweichend festsetzen.
 
-Für die Verleihung von Dienstgraden durch Gemeinden und Betriebe gilt folgende Regelung:
+<sup>3</sup> Die Berufsfeuerwehren legen den minimalen Mannschaftsbestand im Einvernehmen mit der GVZ fest.
+
+<sup>4</sup> Der minimale Mannschaftsbestand kann vorübergehend um höchstens 10% unterschritten werden.
+
+<sup>5</sup> Der maximale Mannschaftsbestand sollte nicht mehr als 15% über dem minimalen Bestand liegen.
+
+###### § 4 Betriebsfeuerwehren und -löschzüge
+
+<sup>1</sup> Die Gründung und Auflösung von Betriebsfeuerwehren und Betriebslöschzügen kann nur im Einvernehmen mit der Standortgemeinde und der GVZ erfolgen.
+
+<sup>2</sup> Die GVZ legt den minimalen Mannschaftsbestand und die Gliederung einer Betriebsfeuerwehr oder eines Betriebslöschzuges im Einvernehmen mit der Standortgemeinde und dem Betrieb schriftlich fest. Diese Vereinbarung ist periodisch zu überprüfen.
+
+###### § 5 Dienstgrade
+
+<sup>1</sup> Die vorgesetzten Angehörigen einer Feuerwehr verfügen über folgende Dienstgrade:
 
 | Funktion | Grad |
 |---|---|
-| Kommandant der Feuerwehr |  |
-| in Zürich und Winterthur | Oberstleutnant |
-| Kommandant Stützpunktfeuerwehr und Kommandant Berufsfeuerwehr |  |
-| Flughafen Zürich | Major |
-| Kommandant Ortsfeuerwehr | Hauptmann |
-| Zugchef | Oberleutnant |
-| Zugchef-Stellvertreter | Leutnant |
-| Materialverwalter | Feldweibel |
-| Rechnungsführer | Fourier |
-| Gruppenchef | Wachtmeister |
-| Gruppenchef-Stellvertreter | Korporal |
-| Soldat mit besonderen Aufgaben | Gefreiter |
+| Kantonale/r Feuerwehrinspektor/in | Oberst |
+| Kantonale/r Feuerwehrinspektor-Stellvertreter/in | Oberstleutnant |
+| Kommandant/in Stützpunktfeuerwehr | Major |
+| Kommandant/in Ortsfeuerwehr | Hauptmann |
+| Kommandant/in Betriebsfeuerwehr, | Hauptmann, Oberleutnant |
+| Chef/in Betriebslöschzug, | oder Leutnant |
+| Stabsoffizier/in |  |
+| Zugchef/in | Oberleutnant |
+| Zugchef-Stellvertreter/in | Leutnant |
+| Materialverwalter/in | Feldweibel |
+| Rechnungsführer/in | Fourier |
+| Gruppenchef/in | Wachtmeister |
+| Gruppenchef-Stellvertreter/in | Korporal |
+| Soldat/in mit besonderen Aufgaben | Gefreiter |
 
-# 1.6 Wahlen und Beförderungen
+<sup>2</sup> Die Gemeinden und Betriebe regeln das Wahl- und Beförderungsverfahren für ihre Feuerwehr. Beförderungen zum Korporal, Leutnant, Hauptmann und Major werden nur vorgenommen, wenn die von der GVZ durchgeführten Beförderungskurse bestanden sind; Ausnahmen sind durch die GVZ zu genehmigen.
 
-Die Gemeinden und Betriebe regeln das Wahl- und Beförderungsverfahren für ihre Feuerwehr. Beförderungen dürfen nur nach bestandenen Beförderungskursen vorgenommen werden.
+<sup>3</sup> Die Berufsfeuerwehren verleihen die Dienstgrade im Einvernehmen mit der GVZ.
 
-# 1.7 Verantwortung
+###### § 6 Verantwortung
 
-Der Kommandant der Feuerwehr ist gegenüber der Gemeindebehörde, der Kommandant der Betriebsfeuerwehr gegenüber der Betriebsleitung für die Erfüllung der Aufgaben verantwortlich.
+Die Kommandantinnen und Kommandanten sind für die Erfüllung der ihnen zugewiesenen Aufgaben gegenüber folgenden Stellen verantwortlich:
 
-Er stellt die Zusammenarbeit mit anderen Organisationen sicher. Er kann bestimmte Aufgaben an geeignete Kaderleute delegieren.
+- a. Kommandant oder Kommandantin einer Orts-, Stützpunkt- oder Berufsfeuerwehr: gegenüber der für das Feuerwehrwesen zuständigen Gemeindebehörde,
+- b. Kommandant oder Kommandantin einer Betriebsfeuerwehr: gegenüber der Betriebsleitung,
+- c. Chef oder Chefin eines Betriebslöschzugs: gegenüber der Betriebsleitung und gegenüber dem Kommandanten oder der Kommandantin der Orts-, Stützpunkt- oder Berufsfeuerwehr.
 
-# 1.8 Kontrolle
+# B. Leistungsvorgaben
 
-Die Gemeinden und Betriebe führen eine Kontrolle über Dienstleistungen und Ausrüstungen der Feuerwehrleute.
+###### § 7 Allgemeines
 
-# 2. Ausbildung 2.1 Verantwortlichkeit
+Die Einsatzzeiten der nachfolgenden Bestimmungen beginnen ab Alarmierung (Pagermeldung) und enden, wenn die Feuerwehr in der vorgeschriebenen Mannschaftsstärke samt persönlicher Schutzausrüstung und Einsatzmaterial am Einsatzort bereit ist.
 
-Für die Ausbildung der Feuerwehrleute ist der Kommandant verantwortlich. Die Ausbildung ist den örtlichen Verhältnissen anzupassen.
+###### § 8 Orts- und Berufsfeuerwehren
 
-# 2.2 Übungen
+<sup>1</sup> Orts- und Berufsfeuerwehren sind zum Einsatz mit ca. 10 AdF bereit:
 
-Die Gemeinden und Betriebe führen jährlich mindestens folgende Übungen durch:
+- a. in 10 Minuten in überwiegend dicht besiedeltem Gebiet,
+- b. in 15 Minuten in überwiegend dünn besiedeltem Gebiet.
 
-| Formationen | Übungen | Gesamtdauer in Std. |
-|---|---|---|
-| Einsatzgruppen | 10 | 30 |
-| Spezialgruppen | 6 | 16 |
-| Zusätzliche Kaderübungen bei allen Formationen | 4 | 12 |
+<sup>2</sup> Spätestens 30 Minuten nach Alarmierung steht die Feuerwehr mit insgesamt ca. 30 AdF im Einsatz.
 
-Feuerwehren mit zusätzlichen Aufgaben oder Gerätschaften haben die Ausbildungsdauer angemessen zu erhöhen.
+###### § 9 Stützpunktfeuerwehr
 
-Die Übungen sind gleichmässig auf das Jahr zu verteilen.
+Die GVZ und die Standortgemeinde vereinbaren schriftlich die Leistungsvorgaben für die regionale Hilfeleistung der Stützpunktfeuerwehr.
 
-# 2.3 Instruktoren
+###### § 10 Betriebsfeuerwehr, Betriebslöschzug
 
-Die Gebäudeversicherung ernennt Personen, welche die vorgeschriebenen Ausbildungskurse bestanden haben, zu Instruktoren im Grad eines Hauptmanns.
+<sup>1</sup> Eine Betriebsfeuerwehr ist zum Einsatz mit mindestens 6 AdF bereit:
 
-# 2.4 Kursleiter
+- a. in 7 Minuten während der Betriebszeit,
+- b. in 15 Minuten ausserhalb der Betriebszeit.
 
-Die Gebäudeversicherung ernennt aus dem Kreis des Instruktionskorps Kursleiter. Kursleiter erhalten den Grad eines Majors.
+<sup>2</sup> Ein Betriebslöschzug ist während der Betriebszeit innerhalb von 7 Minuten ab Alarmierung mit mindestens 6 AdF zum Ersteinsatz bereit.
 
-# 2.5 Kantonaler Feuerwehrinspektor
+<sup>3</sup> Als Betriebszeit gilt die zwischen dem Betrieb, der Gemeinde und der GVZ vereinbarte Zeitdauer.
 
-Die Gebäudeversicherung ernennt einen Kantonalen Feuerwehrinspektor sowie einen oder mehrere Stellvertreter. Sie verleiht ihm den Grad eines Obersten und den Stellvertretern den Grad eines Oberstleutnants.
+###### § 11 Qualitätssicherung
 
-# 2.6 Besondere Dienstgrade im Instruktionswesen
+<sup>1</sup> Die Feuerwehren sind so organisiert, dass die Leistungsvorgaben gemäss §§ 7–10 eingehalten werden können, sofern nicht erschwerte Einsatzbedingungen vorliegen.
 
-Die in den Ziffern 2.3 bis 2.5 aufgeführten Grade gelten nur für die im Auftrag der Gebäudeversicherung auszuführenden Tätigkeiten.
+<sup>2</sup> Die Gemeinden und Betriebe weisen den Erreichungsgrad der Leistungsvorgaben aus. Sie führen zudem eine Kontrolle über die Ausbildung, Ausrüstung, Alarmierung und Einsätze der AdF.
 
-# 3. Ausrüstung 3.1 Grundsätze
+###### § 12 Atemschutztauglichkeit
 
-Jede Feuerwehr hat mindestens die entsprechend ihrer Kategorie erforderliche Grundausrüstung zu beschaffen und zu unterhalten. Die Ausrüstung ist entsprechend den örtlichen Verhältnissen und Bedürfnissen zu ergänzen. Ausrüstung und Fahrzeuge haben den Vorschriften der Gebäudeversicherung zu entsprechen.
+<sup>1</sup> Die AdF der Einsatzzüge sind atemschutztauglich.
 
-# 3.2 Persönliche Ausrüstung
+<sup>2</sup> Die Gemeinden und Betriebe lassen die Atemschutztauglichkeit nach den Vorgaben der GVZ überprüfen. Sie können weiter gehende Untersuchungen durchführen lassen.
 
-Die Feuerwehrleute erhalten von der Gemeinde oder dem Betrieb eine persönliche Ausrüstung.
+<sup>3</sup> Die Gemeinden und Betriebe tragen die Kosten der Überprüfung und weiter gehender Untersuchungen.
 
-# 3.3 Ortsfeuerwehr
+# C. Ausbildung
 
-Die Grundausrüstung einer Ortsfeuerwehr umfasst grundsätzlich ein Tanklösch-, ein Öl-/Chemiewehr-, ein Personentransport- sowie je ein Spezialgruppenfahrzeug mit den dazugehörigen Ausrüstungen wie Rettungs-, Atemschutz-, Lösch-, Öl-/Chemiewehr-, Pionier-, Beleuch-tungs- und Übermittlungsmaterial sowie das für den Einsatz im aktiven Dienst besonders bezeichnete Lösch- und Rettungsmaterial.
+###### § 13 Übungen – a. Grundsatz
 
-# 3.4 Stützpunkte
+<sup>1</sup> Die Feuerwehren führen Übungen während folgender Mindestdauer pro Jahr durch:
 
-Die Stützpunkte werden durch die Gebäudeversicherung mit den zusätzlichen Stützpunktfahrzeugen und -ausrüstungen versehen.
+- a. Einsatzzüge: 30 Stunden,
+- b. Spezialdienste: 10 Stunden,
+- c. Zusätzliche Kaderübungen bei allen Formationen: 12 Stunden.
 
-# 3.5 Betriebsfeuerwehr
+<sup>2</sup> Bei AdF mit zusätzlichen Aufgaben oder Feuerwehren mit Spezialausrüstung wird die Ausbildungsdauer angemessen erhöht.
 
-Die Ausrüstung einer Betriebsfeuerwehr richtet sich nach den betrieblichen Verhältnissen und Bedürfnissen.
+<sup>3</sup> Die Übungen sind gleichmässig über das Jahr zu verteilen.
 
-# 3.6 Speziallöschmittel
+###### § 14 b. Stützpunktfeuerwehr
 
-In Gemeinden mit Betrieben, in denen die Gefahr von Schadenereignissen besteht, die nicht mit Wasser bekämpft werden können, werden die erforderlichen Geräte und Speziallöschmittel bereitgestellt.
+Die GVZ und die Standortgemeinde vereinbaren schriftlich den zusätzlichen Übungsumfang der Stützpunktfeuerwehr.
 
-# 3.7 Spezialgruppen
+###### § 15 c. Betriebsfeuerwehr, Betriebslöschzug
 
-Die Sanitätsgruppe führt die für eine Erstbehandlung notwendigen Materialien mit.
+<sup>1</sup> Die Anzahl Übungen der Betriebsfeuerwehren und -löschzüge wird von der GVZ entsprechend den betrieblichen Verhältnissen und Bedürfnissen im Einvernehmen mit der Standortgemeinde und dem Betrieb festgelegt.
 
-Die Verkehrsgruppe verfügt über die für die Regelung des Verkehrs notwendige Ausrüstung.
+<sup>2</sup> Jährlich wird mindestens eine Übung gemeinsam mit der Ortsfeuerwehr durchgeführt.
 
-# 3.8 Feuerwehrgebäude
+###### § 16 Instruktoren, Kursleiter
 
-Die Gemeinden und Betriebe stellen der Feuerwehr geeignete Räume für die zweckmässige Aufbewahrung und Wartung der Ausrüstungen zur Verfügung, welche die Einhaltung der Einsatzrichtzeiten ermöglichen.
+<sup>1</sup> Die GVZ ernennt Personen, welche die vorgeschriebenen Ausbildungskurse bestanden haben, zu Instruktorinnen und Instruktoren.
 
-# 4. Löschwasserversorgung 4.1 Wasserbezugsorte und Löschwasservorrat
+<sup>2</sup> Für die im Auftrag der GVZ ausgeführten Tätigkeiten tragen die Instruktorinnen und Instruktoren den Grad eines Hauptmanns.
 
-In abgelegenen Ortsteilen, für die weder der Anschluss an eine zentrale Wasserversorgung noch die Erstellung einer eigenen Hydran-tenanlage in Frage kommt, erstellen die Gemeinden zweckdienliche Wasserbezugsorte.
+<sup>3</sup> Sie kann für die Durchführung eines Kurses aus dem Kreis des Instruktionskorps Kursleiterinnen und Kursleiter bestimmen.
 
-Der Löschwasservorrat darf nur für den Ernstfalleinsatz verwendet werden. Der verbrauchte Wasservorrat ist sofort zu ersetzen.
+<sup>4</sup> Der Beizug von Instruktorinnen und Instruktoren für Kurse im Auftrag der Feuerwehrkoordination Schweiz bedarf der Einwilligung der GVZ.
 
-# 4.2 Hydranten
+###### § 17 Fachausbilder
 
-Entsprechend der im Einzelfall benötigten Wassermenge sind in genügender Zahl Überflurhydranten zu errichten.
+Die GVZ ernennt für spezielle Fachgebiete Personen, welche die vorgeschriebenen Ausbildungskurse bestanden haben, zu Fachausbildern. Sie tragen bei ihrer Tätigkeit als Fachausbilder keinen Grad.
 
-Die Hydranten sind so zu setzen, dass jedes Gebäude mit Schlauchmaterial von maximal 100 m Länge erreicht werden kann. Die Standorte der Hydranten sind im Einvernehmen mit dem Kommandanten der Feuerwehr festzulegen. Die Hydranten müssen gut sichtbar, bedienbar und mit einem mobilen Löschgerät jederzeit erreichbar sein. Unterflurhydranten sind deutlich zu markieren.
+###### § 18 Kantonaler Feuerwehrinspektor
 
-Jede Gemeinde erstellt einen Plan der Hydranten und der Gebäude mit Sprinkleranlagen und führt ihn nach. Kopien werden der Feuerwehr in genügender Anzahl zur Verfügung gestellt.
+<sup>1</sup> Die GVZ ernennt eine kantonale Feuerwehrinspektorin oder einen kantonalen Feuerwehrinspektor sowie eine Person oder mehrere Personen als Stellvertretung.
 
-# 4.3 Benützung der Wasserbezugsorte
+<sup>2</sup> Die kantonale Feuerwehrinspektorin oder der kantonale Feuerwehrinspektor sowie deren Stellvertretung nehmen auch die Funktion als kantonale Einsatzleiterinnen und Einsatzleiter wahr.
 
-Die Gemeinden stellen das Wasser für die Schadenbekämpfung durch die Feuerwehr sowie für Sprinkleranlagen und andere Löscheinrichtungen unentgeltlich zur Verfügung.
+<sup>3</sup> Die GVZ regelt die Einzelheiten in einem Pflichtenheft.
 
-Die Wasserentnahme aus öffentlichen Gewässern und dem Grundwasser für Übungen durch die Feuerwehr ist nur an den von der Baudirektion bewilligten Standorten zulässig.
+# D. Ausrüstung
 
-# 4.4 Funktionsbereitschaft
+###### § 19 Allgemeines
 
-Die Gemeinden sind dafür verantwortlich, dass die Funktionsbereitschaft der Löschwasserversorgung, insbesondere der Löschreserve, der Hydranten sowie der Fernsteuerung periodisch kontrolliert wird. Über die Kontrollen wird Buch geführt.
+<sup>1</sup> Jede Feuerwehr beschafft und unterhält mindestens die für ihre Kategorie erforderliche Grundausrüstung.
 
-# 4.5 Genossenschaften, Korporationen und Private
+<sup>2</sup> Die Ausrüstung ist gemäss den örtlichen Verhältnissen und Bedürfnissen zu ergänzen. Die GVZ erlässt Vorschriften für die von ihr subventionierten Ausrüstungen und Fahrzeuge.
 
-Die Ziffern 4.1 bis 4.4 gelten sinngemäss für Genossenschaften, Korporationen und Private mit eigener Wasserversorgung.
+<sup>3</sup> Die Feuerwehr führt die für eine Erstbehandlung von verletzten Personen sowie die für die Regelung des Verkehrs notwendige Ausrüstung mit.
 
-# 5. Alarmierung und Übermittlung 5.1 Stiller Alarm
+<sup>4</sup> Die AdF werden von der Gemeinde oder dem Betrieb ausgerüstet.
 
-Die Feuerwehrleute müssen jederzeit zuverlässig mit stillem Alarm aufgeboten werden können.
+<sup>5</sup> Die Einsatzleitung sorgt dafür, dass die AdF für die zu bewältigenden Aufgaben ausgerüstet sind.
 
-# 5.2 Alarm- und Übermittlungseinrichtungen
+###### § 20 Ortsfeuerwehr
 
-Die Gemeinden erstellen und unterhalten die notwendigen örtlichen Alarm- und Übermittlungseinrichtungen.
+<sup>1</sup> Die Grundausrüstung der Ortsfeuerwehr umfasst ein Tanklösch-, ein Öl-/Wasserwehr-, zwei Personentransport-, ein Verkehrsdienst- und ein Mehrzweckfahrzeug.
 
-Die Alarmierung ist durch eine zweite, vom ersten System unabhängige Einrichtung sicherzustellen.
+<sup>2</sup> Die Ortsfeuerwehr kann bei Bedarf zusätzlich beschaffen:
 
-# 5.3 Regionale Alarmzentralen
+- a. ein Ersteinsatzfahrzeug, wenn die Einwohnerzahl 10000 übersteigt oder die Leistungsvorgaben der GVZ dies bei Verbandsgemeinden erfordern,
+- b. pro Ersteinsatzfahrzeug in Verbandsgemeinden ein weiteres Personentransportfahrzeug.
 
-Für die Alarmierung erstellt die Gebäudeversicherung regionale Alarmzentralen. Weitere Aufgebote sind von den Gemeinden und Betrieben selbständig zu gewährleisten.
+<sup>3</sup> Die zugehörige Ausrüstung wie Rettungs-, Atemschutz-, Lösch-, Öl-/Wasserwehr-, Pionier-, Beleuchtungs-, Sanitäts- und Übermittlungsmaterial wird auf den Fahrzeugen mitgeführt.
 
-# 5.4 Verantwortlichkeit
+###### § 21 Berufsfeuerwehr
 
-Der Kommandant der Feuerwehr ist dafür verantwortlich, dass die Alarmierung der Feuerwehrleute und die Übermittlung bei Einsätzen jederzeit sichergestellt sind.
+Die Grundausrüstung einer Berufsfeuerwehr wird von der Gemeinde oder dem Betrieb im Einvernehmen mit der GVZ festgelegt.
 
-Zur Kontrolle der Verbindungen sind monatliche Probeaufrufe durchzuführen.
+###### § 22 Betriebsfeuerwehr, Betriebslöschzug
 
-# 5.5 Alarmierung für Notfallschutz
+Die Ausrüstung einer Betriebsfeuerwehr oder eines Betriebslöschzuges richtet sich nach den betrieblichen Verhältnissen und Bedürfnissen sowie nach den Vorschriften der GVZ.
 
-Die Feuerwehr gewährleistet die Alarmierung für den Notfallschutz in Friedenszeiten.
+###### § 23 Leistungen der Gemeinden und Betriebe
 
-# 5.6 Notrufnummern
+Die Gemeinden und Betriebe stellen der Feuerwehr geeignete Räume für die zweckmässige Aufbewahrung und Wartung der Ausrüstungen zur Verfügung, welche die Einhaltung der Leistungsvorgaben der GVZ ermöglichen.
 
-Jede Gemeinde lässt die Notrufnummern im amtlichen Telefonverzeichnis aufführen.
+# E. Alarmierung und Löschwasser
 
-# 6. Einsatz 6.1 Einsatzregeln
+###### § 24 Notrufnummern
 
-Die Feuerwehr leistet auf dem Schadenplatz in erster Linie bedrohten Menschen und Tieren Hilfe.
+Jede Gemeinde lässt die Notrufnummer der Feuerwehr im amtlichen Telefonverzeichnis aufführen. Zusätzlich kann die Rufnummer des Feuerwehrdepots publiziert werden.
 
-Sie verhindert eine weitere Ausdehnung des Schadens und beseitigt die Gefahren.
+###### § 25 Löschwasser
 
-# 6.2 Einsatz der Ortsfeuerwehr
+<sup>1</sup> Gemeinden, Genossenschaften, Korporationen und Private mit eigener Wasserversorgung stellen das Wasser für Übungen und die Schadenbekämpfung durch die Feuerwehr sowie für Sprinkleranlagen und andere Löscheinrichtungen unentgeltlich zur Verfügung.
 
-Die Feuerwehr ist jederzeit in der Lage, den Ersteinsatz bei allen üblicherweise zu erwartenden Schadenereignissen zu leisten.
+<sup>2</sup> Vor der Wasserentnahme aus öffentlichen Gewässern und dem Grundwasser für Übungen der Feuerwehr ist die Einwilligung des Amtes für Landschaft und Natur einzuholen.
 
-Kann die zuständige Feuerwehr das Schadenereignis nicht mit den eigenen Mitteln bewältigen, fordert die Einsatzleitung rechtzeitig die Hilfe des regionalen Stützpunkts an.
+<sup>3</sup> Der Löschwasservorrat darf nur für den Ernstfalleinsatz verwendet werden. Der verbrauchte Wasservorrat ist sofort zu ersetzen.
 
-# 6.3 Hilfeleistung bei Grossereignissen
+# F. Einsatz
 
-Zur Unterstützung der Feuerwehren für den Einsatz bei Grossereignissen und Katastrophen stehen ihnen die regionalen Stützpunkte zur Verfügung.
+###### § 26 Unterstützung bei Einsätzen
 
-Allfällig notwendige weitere Mittel wie Nachbarhilfe, Hilfe des Kantonalen Stützpunktes, Chemiefachberatung und Spezialfirmen werden durch den Einsatzleiter des regionalen Stützpunktes aufgeboten.
+<sup>1</sup> Kann die zuständige Feuerwehr das Schadenereignis nicht selbst bewältigen, fordert die Einsatzleitung bei der Einsatzleitzentrale (ELZ) rechtzeitig weitere Mittel wie Nachbarschaftshilfe, Fachberatungsdienste und Spezialfirmen an.
 
-Die auswärtigen Feuerwehren sind zu entlassen, sobald es die Lage auf dem Schadenplatz gestattet.
+<sup>2</sup> Zur Unterstützung der Feuerwehren bei Sonder- oder Grossereignissen stehen Stützpunktfeuerwehren zur Verfügung. Die Einsatzleitung der Stützpunktfeuerwehr fordert bei der ELZ allfällig notwendige weitere Mittel an.
 
-# 6.4 Kommandoverhältnisse
+<sup>3</sup> Feuerwehren oder einzelne AdF werden entlassen, sobald es die Lage auf dem Schadenplatz gestattet.
 
-Bei einem Schadenereignis ist der ranghöchste Feuerwehroffizier Einsatzleiter.
+###### § 27 Kommandoverhältnisse
 
-Bei Schadenereignissen, die den Einsatz eines Stützpunkts erfordern, übernimmt der ranghöchste Feuerwehroffizier eines Stützpunkts die Einsatzleitung.
+Bei einem Schadenereignis liegt die Einsatzleitung bei:
 
-# 6.5 Elektrogruppe
+- a. der ranghöchsten im Einsatz stehenden Feuerwehroffizierin oder dem ranghöchsten im Einsatz stehenden Feuerwehroffizier der für das Einsatzgebiet zuständigen Feuerwehr,
+- b. der für das Einsatzgebiet zuständigen Feuerwehr im Falle der Nachbarschaftshilfe sowie beim automatischen Aufgebot der Autodrehleiter-, Hubretter- oder Strassenrettungsgruppe,
+- c. der von der GVZ als für das Einsatzgebiet zuständig bezeichneten Stützpunktfeuerwehr bei Sonder- oder Grossereignissen,
+- d. der Berufsfeuerwehr in den Städten Winterthur und Zürich.
 
-Die Elektrogruppe trifft insbesondere Massnahmen zur Vermeidung von Unfällen mit Elektrizität. Sie berät die Einsatzleitung fachtechnisch, stellt die Verbindung zur zuständigen Starkstromunterneh-mung her und sorgt für die Stromversorgung auf dem Schadenplatz.
+###### § 28 Sanitäts- und Verkehrsdienste
 
-# 6.6 Sanitätsgruppe
+<sup>1</sup> Der Sanitätsdienst einer Feuerwehr gewährleistet die notwendige Erstbehandlung und die sanitätsdienstliche Betreuung der vom Schadenereignis betroffenen Personen, bis sie von den ordentlichen Rettungsdiensten übernommen werden.
 
-Die Sanitätsgruppe sorgt für die notwendige Erstbehandlung und die sanitätsdienstliche Betreuung der vom Schadenereignis betroffenen Personen bis zur Übernahme durch die zuständigen Rettungsdienste.
+<sup>2</sup> Jede Feuerwehr bildet eine genügende Zahl AdF als Laienhelferinnen und Laienhelfer im Sanitätsdienst aus.
 
-# 6.7 Verkehrsgruppe
+<sup>3</sup> Der Verkehrsdienst sorgt für das Freihalten der Zufahrtsstrassen für die Einsatzkräfte, die Sicherstellung der Anfahrt der Stützpunkt- und Rettungsfahrzeuge sowie das Absperren, Umleiten und die Regelung des Verkehrs.
 
-Die Verkehrsgruppe sorgt für das Freihalten der Zufahrtsstrassen für die Einsatzkräfte, die Sicherstellung der Anfahrt der Stützpunktfahrzeuge sowie das Absperren, Umleiten und die Regelung des Verkehrs. Sie kann auch für Sicherungs- und Bewachungsaufgaben auf dem Schadenplatz eingesetzt werden.
+<sup>4</sup> Er kann auch für Sicherungs- und Überwachungsaufgaben auf dem Schadenplatz eingesetzt werden.
 
-# 6.8 Aufgaben des Stabes
+###### § 29 Aufgaben des Stabes
 
-Das Stabspersonal gewährleistet bei einem Einsatz den Nach- und Rückschub sowie die Journalführung und Verbindung.
+Das Stabspersonal gewährleistet bei einem Einsatz die Journalführung und Verbindung. Es können ihm weitere Aufgaben übertragen werden.
 
-# 6.9 Vermeidung von Schäden
+###### § 30 Vermeidung von Schäden
 
-Die Feuerwehr achtet darauf, dass bei ihren Einsätzen keine unnötigen Schäden entstehen.
+Die Feuerwehr achtet darauf, dass bei ihren Einsätzen keine vermeidbaren Schäden entstehen.
 
-# 6.10 Abklärung der Schadenursache
+###### § 31 Abklärung der Schadenursache
 
-Die Einsatzleitung ist dafür verantwortlich, dass der Schadenfall den Untersuchungsorganen und dem Statthalter umgehend gemeldet wird und die amtlichen Untersuchungsorgane bei der Abklärung der Schadenursache unterstützt werden.
+Die Einsatzleitung sorgt dafür, dass der Schadenfall laut Absprache den Untersuchungsorganen und dem Statthalter gemeldet wird, keine allfälligen Beweismittel zerstört oder entfernt werden und die amtlichen Untersuchungsorgane bei der Abklärung der Schadenursache unterstützt werden.
 
-# 6.11 Aufräumen des Schadenplatzes
+###### § 32 Abschluss eines Einsatzes
 
-Das Aufräumen des Schadenplatzes ist Sache der Feuerwehr, soweit dies für die völlige Löschung des Feuers, für die Beseitigung von weiteren Gefahren und für die öffentliche Sicherheit erforderlich ist.
+<sup>1</sup> Die Feuerwehr räumt den Schadenplatz auf, soweit dies für die vollständige Löschung des Feuers, für die Beseitigung von weiteren Gefahren und für die öffentliche Sicherheit erforderlich ist. Sie nimmt diese Arbeiten im Einvernehmen mit den Untersuchungsorganen und dem Statthalter vor.
 
-Diese Arbeiten sind im Einvernehmen mit den Untersuchungsorganen vorzunehmen.
+<sup>2</sup> Die Feuerwehr sorgt nach jedem Einsatz für eine sofortige Wiederherstellung der Einsatzbereitschaft und meldet diese umgehend der ELZ.
 
-# 6.12 Wiederherstellen der Einsatzbereitschaft
+<sup>3</sup> Die Einsatzleiterin oder der Einsatzleiter erstellt über jeden Einsatz innert zehn Tagen einen schriftlichen Rapport.
 
-Die Feuerwehr sorgt nach jedem Einsatz für eine sofortige Wiederherstellung der Einsatzbereitschaft.
+<sup>4</sup> Einsatz- und Verrechnungsrapporte an die zentrale Inkassostelle der GVZ sind innert 30 Tagen und nach den Vorgaben der GVZ einzureichen.
 
-# 6.13 Grossereignisse
+# G. Übergangsbestimmung
 
-Bei Grossereignissen bilden Statthalter, Gemeindebehörden, Vertreter der Gebäudeversicherung sowie die Chefs der im Einsatz stehenden Dienste ein koordinierendes Organ. Vorbehalten bleibt die Kantonale Katastrophenorganisation.
+###### § 33
 
-# 6.14 Einsatzrapport
+Betriebsfeuerwehren haben diese Vollzugsvorschriften bis 31. Dezember 2012 umzusetzen. Andernfalls werden sie aufgelöst.
 
-Über jeden Einsatz hat der Einsatzleiter innert zehn Tagen zuhanden der Gemeindebehörden und des Statthalters einen schriftlichen Rapport zu erstellen.
-
-# 7. Inkraftsetzung
-
-Diese Vollzugsvorschriften treten auf den 1. Januar 1995 in Kraft.
-
-# 8. Publikation
-
-Veröffentlichung im Amtsblatt, Textteil, und in der Gesetzessammlung.
-
-[^1]: OS 53, 83.
-[^2]: 861.1.
-[^3]: 861.2.
+[^1]: OS 65, 688; Begründung siehe ABl 2010, 1931.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: LS 861.1.
