@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.10"
 title: "Loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/58581/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11078"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ septembre
 Loi
 d'introduction de la loi fédérale sur les allocations
 familiales (LILAFam)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -62,7 +66,9 @@ Art. 4 Les caisses de compensation pour allocations familiales actives dans
 le canton doivent respecter les dispositions de la présente loi et de la LAFam
 ainsi que les dispositions d'exécution de ces deux lois.
 
-FO 2008 No 43
+o
+
+FO 2008 N 43
 1)
 RS 836.2
 2)
@@ -173,7 +179,6 @@ prestations, au prélèvement des cotisations et à leur organisation.
 
 Les caisses doivent soumettre ces textes et leur modification à l'approbation
 de l'autorité de surveillance.
-
 Gestion
 
 Art. 14 L'administration de chaque caisse doit être séparée de celle des
@@ -338,18 +343,18 @@ CHAPITRE 6
 Dispositions d'exécution et finales
 Voies de droit
 
-Art. 28 1Les décisions des caisses de compensation pour allocations
+Art. 286) 1Les décisions des caisses de compensation pour allocations
 familiales peuvent faire l'objet d'une opposition auprès de celles-ci.
 2
 
 Les décisions sur opposition des caisses de compensation pour allocations
-familiales peuvent faire l'objet d'un recours auprès du Tribunal administratif.
+familiales peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
 3
 
 Les décisions de l'autorité de surveillance peuvent faire l'objet d'un recours,
 dans un délai de 30 jours, auprès du département désigné par le Conseil
-d'Etat, puis, dans le même délai, auprès du Tribunal administratif. La loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19796), est
+d'Etat, puis, dans le même délai, auprès du Tribunal cantonal. La loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19797), est
 applicable.
 Dispositions
 d'exécution
@@ -362,52 +367,10 @@ Droit supplétif
 
 Art. 30 A défaut d'une prescription suffisante dans la LAFam et ses
 dispositions d'exécution, de la loi fédérale sur la partie générale du droit des
-assurances sociales (LPGA), du 6 octobre 20007), et ses dispositions
+assurances sociales (LPGA), du 6 octobre 20008), et ses dispositions
 d'exécution et dans la présente loi et ses dispositions d'exécution, la législation
 en matière d'AVS est applicable par analogie.
-
-Modifications de
-lois
-a) loi sur la
-promotion de
-l'agriculture
-
-Art. 31 La loi sur la promotion de l'agriculture, du 23 juin 19978), est modifiée
-comme suit:
-Art. 32 à 35
-Abrogés
-
-5)
-6)
-7)
-8)
-
-RSN 831.0
-RSN 152.130
-RS 830.1
-RSN 910.1
-
-5
-
-822.10
-b) loi sur le statut
-de la fonction
-publique
-
-Art. 32 La loi sur le statut de la fonction publique (LSt), du 28 juin 19959), est
-modifiée comme suit:
-Art. 58, al. 510)
-
-c) loi sur le fonds
-pour la
-formation et le
-perfectionnement professionnels
-
-Art. 33 La loi sur le fonds pour la formation et le perfectionnement
-professionnels, du 17 août 199911), est modifiée comme suit:
-Art. 4, al. 212)
-Art. 6, al.313)
-Art. 7, al. 114)
+Art. 31 à 339)
 
 Disposition
 transitoire
@@ -419,6 +382,23 @@ valables durant une année à compter de l'entrée en vigueur de la présente lo
 
 Si elles souhaitent continuer à déployer une activité dans le canton, les
 caisses doivent déposer une demande en vue de leur reconnaissance et
+5)
+6)
+7)
+8)
+9)
+
+RSN 831.0
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RSN 152.130
+RS 830.1
+er
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+5
+
+822.10
 remplir toutes les conditions prévues par les législations fédérale et cantonale
 en matière d'allocations familiales, à l'exception de celle ayant trait aux
 nombres minimaux d'employeurs assujettis et de salariés concernés prévue
@@ -431,7 +411,7 @@ surveillance dans un délai de trois mois à compter de l'entrée en vigueur de 
 présente loi.
 Abrogation
 
-Art. 35 La loi sur les allocations familiales (LAF), du 24 mars 199715), est
+Art. 35 La loi sur les allocations familiales (LAF), du 24 mars 199710), est
 abrogée.
 
 Référendum
@@ -449,20 +429,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 15 octobre 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
-9)
-
-RSN 152.510
-Texte inséré dans ladite L
-11)
-RSN 414.111
-12)
-Texte inséré dans ladite L
-13)
-Texte inséré dans ladite L
-14)
-Texte inséré dans ladite L
-15)
-FO 1997 N° 26
 10)
 
 6
+
+FO 1997 N° 26
