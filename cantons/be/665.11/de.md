@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "665.11"
 title: "Verordnung zum Gesetz über die Hundetaxe"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/109090/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20520"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Hundetaxe
 Der Regierungsrat des Kantons Bern,
-in Vollziehung des Gesetzes vom 25. Oktober 1903 über die Hundetaxe [BSG 665.1] ,
+in Vollziehung des Gesetzes vom 25. Oktober 1903 über die Hundetaxe [BSG 665.1],
 verordnet:
 Art. 1 [Fassung vom 17. 9. 2003]
 Jede Einwohnergemeinde beschliesst jährlich mit dem Voranschlag der laufenden Rechnung die im
@@ -29,32 +29,27 @@ Hundes für seinen Eigentümer oder Besitzer Rücksicht zu nehmen.
 Art. 3
 Die jährliche Abgabe für einen Hund wird jeweilen im Monat August für das laufende Jahr bezogen, die in
 Artikel 4–8 hiernach vorgesehenen Fälle vorbehalten.
-Art. 4
-[Fassung vom 2. 12. 1992] Für Hunde, welche von Einwohnern des Kantons nach dem ordentlichen Bezug
-
-der Abgabe im August, aber vor dem 1. Januar des nächsten Jahres angeschafft werden und für welche
-die Taxe für das laufende Jahr noch in keiner Gemeinde des Kantons entrichtet worden ist, wird vier
-Wochen nach der Anschaffung eine Jahresabgabe erhoben.
-Art. 5
-[Fassung vom 2. 12. 1992] Nicht im Kanton wohnhafte Personen, welche denselben mit Hunden betreten,
-
-wie Viehhändler, Metzger, Fuhrleute, Hausierer, herumziehende Menageriebesitzer, Fremde, die sich in
-Kurorten des Kantons aufhalten, Durchreisende, sind, wenn ihre Anwesenheit auf bernischem Gebiet nicht
-über vier Wochen dauert, von der Pflicht zur Entrichtung der Hundetaxe befreit. Dauert die Anwesenheit
-über vier Wochen, wird eine Jahresabgabe erhoben.
-Art. 6
-[Fassung vom 2. 12. 1992] Ausserhalb des Kantons wohnhafte Jäger, welche zu irgendeiner Zeit auf
-
-bernischem Gebiet jagen, haben für jeden Hund, den sie auf die Jagd mitnehmen, die volle jährliche
-Abgabe an die erste bernische Gemeinde zu bezahlen, deren Bezirk sie als Jäger mit ihren Hunden
-betreten.
-Art. 7
-[Fassung vom 2. 12. 1992] Der Eigentümer oder Besitzer eines Hundes, welcher denselben an einem
-
-andern als an seinem Wohnorte unterbringt, hat, wenn der Aufenthalt des Hundes in jener Gemeinde
-sechs Monate gedauert hat, an dieselbe innerhalb acht Tagen die Hälfte der daselbst festgesetzten
-jährlichen Abgabe zu entrichten, wogegen er in seiner Wohnsitzgemeinde ebenfalls nur die Hälfte der dort
-festgesetzten jährlichen Abgabe zu bezahlen hat.
+Art. 4 [Fassung vom 2. 12. 1992]
+Für Hunde, welche von Einwohnern des Kantons nach dem ordentlichen Bezug der Abgabe im August,
+aber vor dem 1. Januar des nächsten Jahres angeschafft werden und für welche die Taxe für das laufende
+Jahr noch in keiner Gemeinde des Kantons entrichtet worden ist, wird vier Wochen nach der Anschaffung
+eine Jahresabgabe erhoben.
+Art. 5 [Fassung vom 2. 12. 1992]
+Nicht im Kanton wohnhafte Personen, welche denselben mit Hunden betreten, wie Viehhändler, Metzger,
+Fuhrleute, Hausierer, herumziehende Menageriebesitzer, Fremde, die sich in Kurorten des Kantons
+aufhalten, Durchreisende, sind, wenn ihre Anwesenheit auf bernischem Gebiet nicht über vier Wochen
+dauert, von der Pflicht zur Entrichtung der Hundetaxe befreit. Dauert die Anwesenheit über vier Wochen,
+wird eine Jahresabgabe erhoben.
+Art. 6 [Fassung vom 2. 12. 1992]
+Ausserhalb des Kantons wohnhafte Jäger, welche zu irgendeiner Zeit auf bernischem Gebiet jagen,
+haben für jeden Hund, den sie auf die Jagd mitnehmen, die volle jährliche Abgabe an die erste bernische
+Gemeinde zu bezahlen, deren Bezirk sie als Jäger mit ihren Hunden betreten.
+Art. 7 [Fassung vom 2. 12. 1992]
+Der Eigentümer oder Besitzer eines Hundes, welcher denselben an einem andern als an seinem
+Wohnorte unterbringt, hat, wenn der Aufenthalt des Hundes in jener Gemeinde sechs Monate gedauert
+hat, an dieselbe innerhalb acht Tagen die Hälfte der daselbst festgesetzten jährlichen Abgabe zu
+entrichten, wogegen er in seiner Wohnsitzgemeinde ebenfalls nur die Hälfte der dort festgesetzten
+jährlichen Abgabe zu bezahlen hat.
 Art. 8
 Eigentümer oder Besitzer von Hunden, welche dieselben als Zughunde verwenden und sie täglich aus
 ihrer Wohnsitzgemeinde in eine andere Gemeinde des Kantons verbringen oder verbringen lassen, haben
@@ -85,13 +80,14 @@ befestigt wird.
 Ortspolizeikasse zu entschädigen; aus derselben sind auch die Kosten für die zu verabfolgenden Zeichen
 zu bestreiten.
 Art. 11
-1 [Fassung vom 2. 12. 1992] Wer Hundetaxen hinterzieht, verfällt der gesetzlichen Strafe.
+1 Wer Hundetaxen hinterzieht, verfällt der gesetzlichen Strafe. [Fassung vom 2. 12. 1992]
 2 Wird jemand wegen Widerhandlung gegen das Gesetz vom 25. Oktober 1903 über die Hundetaxe [BSG
 
 665.1] angezeigt, so eröffnet ihm die Ortspolizeibehörde die gesetzliche Busse. Nimmt er diese an und
 
 erlegt sie nebst der schuldigen Taxe, so findet kein gerichtliches Verfahren gegen ihn statt; andernfalls ist
-nach Massgabe des Gesetzes über das Strafverfahren [BSG 321.1] vorzugehen.
+nach Massgabe der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO [SR 312.0; BBl
+2007 6977]) [Fassung vom 27. 10. 2010] vorzugehen.
 Art. 12
 1 Nach Massgabe des Artikels 11 ohne gerichtliches Verfahren bezahlte Bussen fallen in die Kasse der
 
@@ -113,5 +109,9 @@ Der Präsident: Gobat
 Der Staatsschreiber: Kistler
 Anhang
 Änderungen
-2. 12. 1992 V GS 1992/440, in Kraft am 31. 12. 1992
-17. 9. 2003 V BAG 03–88, in Kraft am 1. 1. 2004
+2.12.1992 V
+GS 1992/440, in Kraft am 31. 12. 1992
+17.9.2003 V
+BAG 03–88, in Kraft am 1. 1. 2004
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011

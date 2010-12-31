@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "665.11"
 title: "Verordnung zum Gesetz über die Hundetaxe"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/109090/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20520"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 concernant l'exécution de la loi sur la taxe des chiens
 Le Conseil-exécutif du canton de Berne,
-vu la loi du 25 octobre 1903 sur la taxe des chiens [RSB 665.1] ,
+vu la loi du 25 octobre 1903 sur la taxe des chiens [RSB 665.1],
 arrêté:
 Article premier [Teneur du 17. 9. 2003]
 Les communes municipales fixent chaque année, dans le budget du compte de fonctionnement, la taxe à
@@ -28,7 +28,7 @@ Art. 3
 La taxe sera perçue au mois d'août, sauf dans les cas prévus aux articles 4 à 8 ci-après.
 Art. 4 [Teneur du 2. 12. 1992]
 Pour les chiens que se procurent les habitants du canton postérieurement à la perception ordinaire du
-mois d'août, mais avant le 1 er janvier de l'année suivante, et pour lesquels la taxe de l'année en cours n'a
+mois d'août, mais avant le 1er janvier de l'année suivante, et pour lesquels la taxe de l'année en cours n'a
 encore été acquittée dans aucune commune du canton, cette taxe est perçue dans les quatre semaines
 après l'acquisition du chien.
 Art. 5 [Teneur du 2. 12. 1992]
@@ -56,17 +56,16 @@ Art. 9
 1 La taxe annuelle n'est jamais due qu'une fois pour le même chien, quand même son propriétaire ou son
 
 maître changerait de commune de domicile ou céderait le chien à un habitant d'une autre commune.
-
 Toutefois, le propriétaire ou le maître du chien est tenu, s'il en est requis par l'autorité de police, de justifier
 du paiement de la taxe par la production de sa quittance.
 2 Il n'est pas dérogé par le présent article aux dispositions des articles 7 et 8 ci-dessus.
 
 Art. 10
-1 Le conseil communal charge une ou plusieurs personnes du contrôle des chiens et de la perception de la
+1 Le conseil communal charge une ou plusieurs personnes du contrôle des chiens et de la perception de
 
-taxe; il publie chaque année l'avis nécessaire. Les préposés à ce service tiennent un registre dans lequel
-ils inscrivent aussi exactement que possible le signalement de chaque chien (race, âge, sexe, robe), ainsi
-que le nom et le domicile du propriétaire. La taxe payée, ils délivrent au propriétaire une quittance
+la taxe; il publie chaque année l'avis nécessaire. Les préposés à ce service tiennent un registre dans
+lequel ils inscrivent aussi exactement que possible le signalement de chaque chien (race, âge, sexe, robe),
+ainsi que le nom et le domicile du propriétaire. La taxe payée, ils délivrent au propriétaire une quittance
 conforme à l'inscription, et lui remettent aussi une plaque de métal, qu'il devra fixer au collier du chien.
 2 Les personnes chargées du contrôle sont rétribuées par la caisse communale; cette caisse paie
 
@@ -77,7 +76,8 @@ Art. 11 [Teneur du 2. 12. 1992]
 
 l'autorité de police locale notifie l'amende encourue. Si le contrevenant paie cette amende avec la taxe,
 aucune poursuite judiciaire n'est exercée contre lui; dans le cas contraire, il sera procédé conformément
-aux dispositions du Code de procédure pénale [RSB 321.1] .
+aux dispositions du code de procédure pénale suisse du 5 octobre 2007 (CPP) [RS 312.0; FF 2007 6583]
+[Teneur du 27. 10. 2010] .
 Art. 12
 1 Les amendes perçues sans qu'il ait été besoin de recourir à des poursuites judiciaires sont versées dans
 
@@ -97,9 +97,15 @@ Au nom du Conseil-exécutif,
 le Président: Gobat
 le Chancelier: Kistler
 Appendice
-2. 4. 1904 O BL II/39; en vigueur dès le 2. 4. 1904
+2.4.1904 O
+BL II/39; en vigueur dès le 2. 4. 1904
 Modifications
-2. 12. 1992 O BL 1992/461; en vigueur dès le 31. 12. 1992
-17. 9. 2003 O ROB 03–88; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des
-prestations publiques dans les domaines de compétence de la Direction de la police et des affaires
-militaires; en vigueur dès le 1. 1. 2004
+2.12.1992 O
+BL 1992/461; en vigueur dès le 31. 12. 1992
+17.9.2003 O
+ROB 03–88; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
+publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
+vigueur dès le 1. 1. 2004
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
