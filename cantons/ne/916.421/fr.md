@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421"
 title: "Règlement concernant la police sanitaire des animaux"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/58342/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11034"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la police sanitaire des animaux
 
 Etat au
 er
-1 juillet 2009
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 er
@@ -27,8 +27,7 @@ er
 1)
 
 vu la loi fédérale sur les épizooties (LFE), du 1 juillet 1966 ;
-2)
-vu l'ordonnance sur les épizooties (OFE), du 27 juin 1995 ;
+vu l'ordonnance sur les épizooties (OFE), du 27 juin 19952);
 3)
 vu la loi cantonale sur la lutte contre les épizooties, du 13 décembre 1971 ;
 vu la loi cantonale portant adhésion à la convention intercantonale sur le
@@ -47,32 +46,32 @@ Article premier4) 1Le Département de l'économie (ci-après: le département)
 est l'autorité cantonale de surveillance.
 2
 
-Le service vétérinaire cantonal, ci-après le service, dirige la police sanitaire
-des animaux et la lutte contre les épizooties.
+Le service de la consommation et des affaires vétérinaires (ci-après: le
+service) dirige la police sanitaire des animaux et la lutte contre les épizooties.
 3
 
-Le Conseil d'Etat nomme un vétérinaire cantonal, qui dirige le service, et en
-règle la suppléance.
-
+Le Conseil d'Etat nomme un vétérinaire cantonal, qui dirige la police sanitaire
+des animaux, et en règle la suppléance.
 4
 
-Le département désigne un nombre suffisant de vétérinaires officiels, en règle
-générale un par district et son suppléant, ainsi qu'un nombre suffisant
-d'inspecteurs du bétail, en règle générale un par district et son suppléant.
+Le département désigne un nombre suffisant de vétérinaires officiels.
+
 5
 
-Le service désigne un vétérinaire de contrôle pour chaque exploitation
-détenant des animaux à onglons ou plus de 50 poules.
+Abrogé.
 
 Agents de la
 police sanitaire
 
-Art. 2 Les agents de la police sanitaire des animaux sont le vétérinaire
-cantonal, les vétérinaires officiels, les vétérinaires de contrôle, l'inspecteur
-cantonal du bétail, les inspecteurs du bétail, les contrôleurs des viandes, les
-équarrisseurs, leurs suppléants, ainsi que les collaborateurs du service
-chargés de tâches en rapport avec la police sanitaire des animaux et les
-auxiliaires chargés de tâches spéciales par le service.
+Art. 25) 1Les agents de la police sanitaire des animaux sont le vétérinaire
+cantonal, les vétérinaires officiels, les équarisseurs, leurs suppléants, ainsi que
+les collaborateurs du service chargés de tâches en rapport avec la police
+sanitaire des animaux et les auxiliaires chargés de tâches spéciales par le
+service.
+2
+
+Ils doivent avoir suivi la formation prévue par les législations fédérales et
+cantonales pertinentes ou s'engager à la suivre.
 
 o
 
@@ -84,47 +83,50 @@ RS 916.401
 3)
 RSN 916.420
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 17 novembre 2010 (FO 2010 N°46)
+er
+avec effet au 1 janvier 2011
+5)
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
 
 1
 
 916.421
+3
+
+Ils peuvent remplir leurs fonctions jusqu'à l'âge de 65 ans révolus.
+
+4
+
+Les vétérinaires officiels peuvent mettre un terme à leurs activités moyennant
+avis écrit donné trois mois à l'avance au service. En cas de faute grave, le
+chef de département peut révoquer les vétérinaires officiels.
 Collaboration
 
-Art. 3 Les polices cantonale et communale doivent, lorsqu'elles en sont
-requises, seconder les agents de la police sanitaire des animaux dans
-l'exercice de leurs fonctions.
+Art. 36) La police neuchâteloise doit, lorsqu'elle en est requise, seconder les
+agents de la police sanitaire des animaux dans l'exercice de leurs fonctions.
+7)
 
-Cessation
-d'activité
-1. D'office
+Art. 4
 
-Art. 4 Les agents de la police sanitaire des animaux peuvent remplir leurs
-fonctions jusqu'à l'âge de 65 ans révolus.
+8)
 
-2. Révocation
+Art. 5
 
-Art. 5 Les vétérinaires officiels, les inspecteurs du bétail et leurs suppléants
-peuvent être révoqués, en cas de faute grave, par le chef du département.
-
-3. Résiliation des
-fonctions
-
-Art. 6 Les vétérinaires officiels, les vétérinaires de contrôle, les inspecteurs
-du bétail et leurs suppléants peuvent en tout temps résilier leurs fonctions
-moyennant avis écrit donné trois mois à l'avance au service.
-
-Formation
-
-Art. 7 Pour être nommés, les agents de la police sanitaire des animaux
-doivent avoir suivi la formation prévue par les législations fédérales et
-cantonales pertinentes ou s'engager à la suivre.
+Art. 69)
+Art. 710)
 
 Section 2: Tâches et compétences
 Vétérinaire
 cantonal
 
-Art. 85) 1Le vétérinaire cantonal est compétent pour prendre toutes les
+11)
+
+1
+
+Art. 8
+Le vétérinaire cantonal est compétent pour prendre toutes les
 mesures prévues dans le domaine de la police sanitaire des animaux et dans
 celui de la lutte contre les épizooties et dont l'application n'est pas confiée à un
 autre organe ou agent.
@@ -134,7 +136,6 @@ Il collabore avec le médecin cantonal dans la lutte contre les zoonoses, avec
 le pharmacien cantonal pour ce qui a trait au contrôle des médicaments
 vétérinaires et des aliments médicamenteux et avec le chimiste cantonal pour
 ce qui concerne le contrôle des denrées alimentaires.
-
 3
 
 Il dirige et instruit les agents de la police sanitaire des animaux.
@@ -151,87 +152,59 @@ par le vétérinaire cantonal et établissent les certificats vétérinaires off
 
 Ils peuvent être appelés à effectuer des tâches dans les domaines de la
 protection des animaux et du contrôle des denrées alimentaires.
-
 3
 
 Le service édicte un cahier des charges concernant les tâches des
 vétérinaires officiels.
-
-Vétérinaire de
-contrôle
-
-Art. 10 Les vétérinaires de contrôle exécutent les tâches que leur confient le
-vétérinaire cantonal et les vétérinaires officiels et effectuent les examens
-prévus dans le cadre de la surveillance des troupeaux.
-
+Art. 1012)
 Vétérinaires
 praticiens
 
 Art. 11 Les vétérinaires autorisés à pratiquer dans le canton sont tenus de
 prêter leur concours au vétérinaire cantonal, notamment lorsqu'il s'agit de
 contrôler les troupeaux et de procéder à des traitements ou des vaccinations.
-5)
+6)
+
+er
+
+Teneur selon A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+8)
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+9)
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+10)
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+11)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+12)
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+7)
 
 2
 
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-
 916.421
-Inspecteur
-cantonal du bétail
+13)
 
 Art. 12
 
-1
-
-L'inspecteur cantonal du bétail a les tâches suivantes:
-
-– contrôle des registres d'exploitation;
-– contrôle des documents d'accompagnement;
-– contrôle de l'identification du bétail;
-– enquêtes dans les exploitations en rapport avec la police sanitaire des
-animaux;
-– suppléance des inspecteurs du bétail;
-– toute autre tâche dans le domaine de la lutte contre les épizooties, sur
-mandat du vétérinaire cantonal.
-2
-
-Le vétérinaire cantonal peut lui confier des tâches dans les domaines de la
-protection des animaux et du contrôle des denrées alimentaires.
-Inspecteurs du
-bétail
-
-Art. 136)
-
-1
-
-Les inspecteurs du bétail ont les tâches suivantes:
-
-– contrôle des expositions et des marchés de bétail sous l'angle de la police
-sanitaire des animaux;
-– contrôle de l'estivage, de l'hivernage et de la transhumance du bétail;
-– surveillance de la mise et du maintien sous séquestre d'exploitations
-agricoles;
-– suppléance de l'inspecteur cantonal du bétail;
-– toute autre tâche dans le domaine de la lutte contre les épizooties, sur
-mandat du vétérinaire cantonal ou, avec l'accord du service et pour d'autres
-mandats, du service de l'agriculture;
-– établissement d'un rapport d'activité annuel.
-2
-
-En cas de maladie, de congé, d'absence ou d'empêchement majeur, ils sont
-tenus d'aviser le service.
-
+Art. 1314)
 Equarrisseurs
 
-Art. 14 1Les équarrisseurs sont seuls habilités à équarrir, excorier et détruire
+1
+
+Art. 14 Les équarrisseurs sont seuls habilités à équarrir, excorier et détruire
 les cadavres d'animaux, sous réserve des dispositions légales fédérales en la
 matière.
 2
 
 Ils sont tenus d'annoncer sans délai au vétérinaire cantonal la suspicion ou le
 constat d'une maladie épizootique sur un cadavre.
-
 3
 
 Ils tiennent un registre conformément aux dispositions de l'article 12 de
@@ -241,38 +214,23 @@ l'arrêté d'exécution de la loi concernant l'élimination des déchets animaux
 Section 3: Rémunération des agents de la police sanitaire des animaux
 Conditions
 
+15)
+
 Art. 15
+publique.
 
 1
 
-Le vétérinaire cantonal est soumis au statut de la fonction publique.
+Le vétérinaire cantonal est soumis au statut de la fonction
 
 2
 
-Le Conseil d'Etat fixe les conditions de rémunération des vétérinaires officiels,
-des vétérinaires de contrôle et des inspecteurs du bétail par arrêté spécial.
+Le Conseil d'Etat fixe les conditions de rémunération des vétérinaires officiels.
 
-6)
+Section 4: Formation continue16)
+17)
 
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-
-3
-
-916.421
-Section 4: Formation initiale et continue
-Formation initiale
-
-1
-
-Art. 16 Le service est chargé de la formation initiale des inspecteurs du
-bétail et de leurs suppléants. Pour ce faire, il tient compte de leur cahier des
-charges.
-2
-
-S'il a subi avec succès les examens organisés par le service à l'issue de la
-formation initiale, l'inspecteur du bétail reçoit une attestation du département,
-qui l'autorise à exercer des fonctions officielles.
-
+Art. 16
 Formation
 continue
 
@@ -281,13 +239,12 @@ sont tenus de prendre part aux cours de perfectionnement organisés par
 l'Office vétérinaire fédéral ou le service.
 
 Section 5: Dispositions diverses
-Qualité des agents Art. 18
+Qualité des agents Art. 1818)
 
 1
 
-Dans l'exercice de leurs fonctions, les organes de la police sanitaire
-des animaux ont la qualité de fonctionnaires de la police judiciaire.
-
+Dans l'exercice de leurs fonctions, les organes de la police
+sanitaire des animaux ont la qualité d'agents de la police judiciaire.
 2
 
 A ce titre, ils ont accès en tout temps aux entreprises, locaux, installations,
@@ -304,6 +261,30 @@ le secret au sujet des faits dont ils ont connaissance dans l'exercice de leur
 fonction. La communication de renseignements ou de documents à
 l'administration cantonale est autorisée.
 
+13)
+
+er
+
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+15)
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+16)
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+17)
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+18)
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+14)
+
+3
+
+916.421
 CHAPITRE 2
 Trafic d'animaux et de produits animaux
 Section 1: Trafic d'animaux
@@ -311,11 +292,11 @@ Registre des
 détentions
 d'animaux
 
-Art. 207) 1Le service de l'agriculture est responsable de la mise et de la tenue
-à jour du registre de toutes les détentions d'animaux des espèces bovine,
-ovine, caprine et porcine du canton, ainsi que de la transmission de ces
-données à la Confédération, conformément à l'article 7 de l'ordonnance sur les
-épizooties (OFE), du 27 juin 1995.
+Art. 2019) 1Le service de l'agriculture est responsable de la mise et de la
+tenue à jour du registre de toutes les détentions de bovins, d'ovins, de caprins,
+de porcins, d'équidés, de volailles et d'abeilles du canton, ainsi que de la
+transmission de ces données à la Confédération, conformément à l'article 7 de
+l'ordonnance sur les épizooties (OFE), du 27 juin 1995.
 2
 
 Le service participe à l'exécution de cette tâche.
@@ -330,23 +311,16 @@ Le service contrôle la bonne tenue des registres d'effectifs, des
 documents d'accompagnement et de l'identification des animaux des espèces
 bovine, ovine, caprine et porcine selon l'article 14 de la loi fédérale sur les
 épizooties (LFE), du 1er juillet 1966.
-
 2
 
 Dans la mesure du possible, il effectue simultanément des contrôles
 concernant le respect de la législation sur la protection des animaux et la
 notification de l'emploi d'antibiotiques.
-
-7)
-
-4
-
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-
-916.421
 Identification
 
-Art. 22 1Le détenteur d'animaux des espèces bovine, ovine, caprine et
+1
+
+Art. 22 Le détenteur d'animaux des espèces bovine, ovine, caprine et
 porcine doit commander les marques d'identification directement auprès de
 l'exploitant de la banque de données sur le trafic des animaux.
 2
@@ -383,23 +357,29 @@ d'élucider le cas.
 Marchés,
 expositions, etc.
 
-1
-
-Art. 26 Les marchés, les foires, les expositions et les ventes aux enchères
+Art. 26 1Les marchés, les foires, les expositions et les ventes aux enchères
 d'animaux, ainsi que les autres manifestations semblables doivent être
 annoncés au service au moins un mois à l'avance.
+
+19)
+
+4
+
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25) et A du 17 novembre 2010 (FO 2010 N°
+er
+46) avec effet au 1 janvier 2011
+
+916.421
 2
 
 Le vétérinaire cantonal ordonne les mesures sanitaires nécessaires et
 désigne les agents de la police sanitaire des animaux chargés de la
 surveillance et du contrôle de la manifestation.
-
 3
 
 Tous les frais liés aux mesures sanitaires, à la surveillance et au contrôle des
 marchés, foires, expositions, ventes aux enchères et autres manifestations
 semblables sont à la charge des organisateurs.
-
 4
 
 Les concours de bétail sont organisés par le département selon un règlement
@@ -423,14 +403,12 @@ service.
 Le vétérinaire cantonal délivre une autorisation lorsque les conditions de
 l'OFE sont remplies et détermine en outre les mesures de police des
 épizooties applicables.
-
-5
-
-916.421
 Commerce du
 bétail
 
-Art. 29 1Le commerce du bétail est régi par les dispositions de la convention
+1
+
+Art. 29 Le commerce du bétail est régi par les dispositions de la convention
 intercantonale sur le commerce du bétail, de son règlement d'exécution et de
 l'OFE.
 2
@@ -443,32 +421,10 @@ triple de l'effectif dans le cas du petit bétail (veaux âgés de moins de troi
 mois, moutons, chèvres et porcs).
 
 Section 2: Trafic de produits animaux
-Déchets de
-cuisine et restes
-de repas
+Art. 3020)
+21)
 
-1
-
-Art. 30 Quiconque veut collecter des déchets de cuisine et des restes de
-repas destinés à l'alimentation des animaux, préparer des aliments pour
-animaux avec ces déchets ou céder à des tiers des déchets cuits doit au
-préalable déposer une demande auprès du service.
-2
-
-Le service délivre une autorisation lorsque les dispositions de la législation
-fédérale sont remplies.
-
-3
-
-La surveillance de la valorisation des déchets de cuisine et des restes de
-repas incombe au service, qui peut solliciter la collaboration de l'inspection des
-denrées alimentaires.
-Poissons et
-déchets
-
-Art. 31 Le service délivre les autorisations pour valoriser des poissons morts
-et des déchets de poissons comme aliments pour des porcs ou des poissons.
-
+Art. 31
 Insémination
 
 Art. 32 1Quiconque veut procéder à l'insémination en tant que technicieninséminateur ou en tant que détenteur d'animaux exerçant dans sa propre
@@ -478,6 +434,18 @@ auprès du service.
 
 Le service délivre les autorisations de pratiquer l'insémination artificielle.
 
+20)
+21)
+
+er
+
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+
+5
+
+916.421
 CHAPITRE 3
 Lutte contre les épizooties
 Définitions
@@ -488,7 +456,6 @@ les maladies mentionnées aux articles 2 à 5 OFE.
 
 Le département peut prendre au besoin des mesures à l'égard d'autres
 maladies menaçant la santé des animaux.
-
 Epizooties
 hautement
 contagieuses
@@ -504,9 +471,6 @@ Art. 35 Le vétérinaire cantonal désigne les vétérinaires ou les autres
 personnes chargées de tâches dans le cadre des campagnes de surveillance
 du cheptel et fixe les conditions de leur intervention.
 
-6
-
-916.421
 Estimation du
 bétail
 
@@ -517,16 +481,15 @@ experts désignés par le vétérinaire cantonal.
 
 L'estimation peut, dans les trois jours dès sa communication, faire l'objet d'un
 recours auprès du département.
-
 3
 
 Le litige est tranché par un surexpert désigné par le chef du département; si
 l'expertise est confirmée, les frais du recours sont mis à la charge de son
 auteur.
-
 Désinfection
 
 1
+
 Art. 37 Les produits utilisés pour les désinfections ordonnées officiellement
 sont fournis par le service.
 2
@@ -534,7 +497,6 @@ sont fournis par le service.
 Celui-ci peut faire appel à des entreprises spécialisées pour exécuter les
 travaux de nettoyage et de désinfection et faire participer les détenteurs aux
 frais.
-
 Contention
 
 Art. 38 1Les détenteurs doivent contenir leurs bêtes traitées ou examinées
@@ -543,7 +505,6 @@ par les agents de la police sanitaire des animaux.
 
 Dans les étables à stabulation libre, un dispositif permettant d'isoler et
 d'immobiliser les animaux doit être à disposition.
-
 3
 
 Le vétérinaire cantonal peut faire appel à des aides, aux frais du détenteur
@@ -558,26 +519,26 @@ aidés financièrement par la Confédération.
 
 Pareurs d'onglons
 
+6
+
 Art. 40 1Les pareurs d'onglons doivent être au bénéfice d'une autorisation
 délivrée par le service pour exercer leur profession dans le canton.
+
+916.421
 2
 
 Cette autorisation peut leur être retirée s'ils enfreignent les prescriptions
 relatives à la police sanitaire des animaux.
+Analyses
 
-Laboratoire
-vétérinaire
-
-Art. 41 Sauf disposition contraire de la législation fédérale ou prise par le
+Art. 4122) 1Sauf disposition contraire de la législation fédérale ou prise par le
 vétérinaire cantonal, les échantillons prélevés dans le cadre de la prophylaxie
-et de la lutte contre les épizooties doivent être envoyés au laboratoire
-vétérinaire cantonal.
+et de la lutte contre les épizooties doivent être envoyés au service.
+2
 
-Rapport annuel
-
-Art. 42 Le vétérinaire cantonal établit un rapport annuel de ses activités à
-l'intention du chef du département.
-
+En cas de non-respect de l'alinéa précédent, les frais d'analyses ne sont pas
+pris en charge par le service.
+Art. 4223)
 Aliments pour
 animaux
 
@@ -590,15 +551,11 @@ sont à leur charge.
 Le vétérinaire cantonal détermine le genre et le nombre d'échantillons devant
 être soumis à l'analyse.
 
-7
-
-916.421
-
 CHAPITRE 5
 Dispositions financières
 En général
 
-8)
+24)
 
 1
 
@@ -611,14 +568,13 @@ charge des détenteurs. Les frais internes restent à la charge de l'Etat.
 
 Les frais externes sont facturés aux détenteurs par le biais d'émoluments, qui
 font l'objet d'un règlement spécial du Conseil d'Etat.
-
 3
 
 Le service est chargé de la gestion financière de la prophylaxie et de la lutte
 contre les épizooties.
 Cas particuliers
 
-Art. 459)
+Art. 4525)
 
 1
 
@@ -631,7 +587,6 @@ spécial:
 – les autorisations;
 – les prestations et les contrôles spéciaux, non effectués d'office et ayant
 occasionné plus de travail que les contrôles habituels;
-
 – l'importation d'animaux;
 – les analyses effectuées à la demande de tiers.
 3
@@ -642,23 +597,45 @@ Frais
 
 Art. 46 En règle générale, toute visite vétérinaire précédant l'annonce d'un
 cas suspect au vétérinaire cantonal a lieu aux frais du détenteur de l'animal.
+22)
 
+er
+
+Teneur selon A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+er
+Abrogé par A du 17 novembre 2010 (FO 2010 N°46) avec effet au 1 janvier 2011
+24)
+er
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
+25)
+er
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
+23)
+
+7
+
+916.421
 Produits
 
-Art. 4710)
+Art. 4726)
 
 Analyses
 
-Art. 4811) 1Les frais d'analyse d'échantillons à l'égard d'épizooties hautement
+Art. 48
+Les frais d'analyse d'échantillons à l'égard d'épizooties hautement
 contagieuses, à éradiquer ou à combattre selon les articles 2 à 4 OFE
 concernant l'importation, l'exportation, le transit, l'exposition, l'estivage,
 l'hivernage ou le pacage des animaux sont à charge des détenteurs
+
+27)
+
+1
+
 2
 
 Les frais d'analyse d'échantillons à l'égard d'épizooties à surveiller selon
 l'article 5 OFE sont à la charge du détenteur, sauf exception ordonnée par le
 vétérinaire cantonal.
-
 Indemnisation
 
 Art. 49 1Les propriétaires qui subissent des dommages par suite de la perte
@@ -669,25 +646,6 @@ aux articles 31 à 36 LFE.
 Les indemnités allouées se montent à 90% de la valeur estimée par le ou les
 experts conformément à l'article 36 du présent règlement; le produit des
 parties utilisables est compris dans ces indemnités.
-
-8)
-
-er
-
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
-10)
-er
-Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec ef fet rétroactif au 1 janvier 2006
-11)
-er
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
-9)
-
-8
-
-916.421
 3
 
 Pour les animaux qui ont succombé à une épizootie, les indemnités sont de
@@ -710,135 +668,136 @@ les épizooties ou leur prophylaxie.
 
 CHAPITRE 7
 Dispositions transitoires et finales
+28)
+
 Contributions
 d'estivage
 
-Art. 5212)
+Art. 52
 
 Modification du
 droit en vigueur
 
 Art. 53 L'article 2, alinéa 1, du règlement concernant la production animale,
-du 17 décembre 199713), est abrogé et remplacé par la disposition suivante:
-Art. 214)
+29)
+du 17 décembre 1997 , est abrogé et remplacé par la disposition suivante:
+Art. 230)
 Art. 54 1Le règlement général d'exécution de la loi sur la promotion de
-l'agriculture, du 17 décembre 199715), est complété par la disposition suivante:
-Art. 60a16)
+l'agriculture, du 17 décembre 199731), est complété par la disposition suivante:
+26)
+
+er
+
+Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
+28)
+Abrogé par R du 22 juin 2009 (FO 2009 N° 25)
+29)
+RSN 916.310.0
+30)
+Texte inséré dans ledit R
+27)
+
+8
+
+916.421
+32)
+
+Art. 60a
 2
 
 L'article 15 de ce règlement est abrogé.
 
 Art. 55 Les articles premier, 2, 3, alinéa 1, 4, alinéa 1, 6, alinéa 2, et 8, alinéa
 2, de l'arrêté concernant la lutte officielle contre l'arthrite/encéphalite caprine,
-du 22 octobre 199717), sont abrogés et remplacés par les dispositions
-suivantes18):
-Art. 56 1Les articles 5 et 20 du règlement concernant la police sanitaire des
-abeilles, du 13 novembre 197019), sont abrogés et remplacés par les
-20)
-dispositions suivantes :
+du 22 octobre 199733), sont abrogés et remplacés par les dispositions
+34)
+suivantes :
+1
+
+Art. 56 Les articles 5 et 20 du règlement concernant la police sanitaire des
+abeilles, du 13 novembre 197035), sont abrogés et remplacés par les
+dispositions suivantes36):
 2
 
 Les articles 21 à 23 de ce règlement sont abrogés.
 
-12)
-
-Abrogé par R du 22 juin 2009 (FO 2009 N° 25)
-RSN 916.310.0
-14)
-Texte inséré dans ledit R
-15)
-RSN 910.10
-16)
-Texte inséré dans ledit R
-17)
-FO 1997 N° 82
-18)
-Texte inséré dans ledit R
-19)
-RSN 916.423
-20)
-Texte inséré dans ledit R
-13)
-
-9
-
-916.421
 Art. 57 Les rubriques "Taxes pour laissez-passer – Formulaire D" et
 "Registre de contrôle des entrées et sorties" de l'article premier de l'arrêté
 fixant les indemnités, vacations et frais versés aux inspecteurs des ruchers, du
-2 octobre 199521), sont abrogées.
+2 octobre 199537), sont abrogées.
 Abrogation du
 droit en vigueur
 
 Art. 58 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) l'arrêté d'application des nouvelles prescriptions fédérales sur les mesures
-22)
-à prendre pour combattre les épizooties, du 5 avril 1968 ;
-23)
-b) le règlement concernant la police sanitaire des animaux, du 20 avril 1971 ;
-
+à prendre pour combattre les épizooties, du 5 avril 196838);
+b) le règlement concernant la police sanitaire des animaux, du 20 avril 197139);
 c) le règlement concernant les inspecteurs du bétail et leurs suppléants, du 8
-janvier 194624);
+40)
+janvier 1946 ;
 d) l'arrêté concernant l'introduction illégale dans le canton de bétail bovin
-étranger, du 2 juin 196725);
-26)
-e) l'arrêté concernant la lutte contre la rage, du 2 septembre 1975 ;
-
+41)
+étranger, du 2 juin 1967 ;
+e) l'arrêté concernant la lutte contre la rage, du 2 septembre 197542);
 f) l'arrêté concernant la lutte contre l'IBR/IPV (rhinotrachéite et vaginite
-infectieuse des bovins), du 25 mai 197927);
+43)
+infectieuse des bovins), du 25 mai 1979 ;
 g) l'arrêté sur les mesures contre l'arthrite/encéphalite des chèvres et l'aide au
-service sanitaire caprin, du 19 février 199228);
+44)
+service sanitaire caprin, du 19 février 1992 ;
 h) l'arrêté fixant le tarif des indemnités versées aux inspecteurs du bétail et
 aux autres agents de la police sanitaire, les prix des laissez-passer, ainsi
-que les taxes et émoluments perçus par la Caisse cantonale des
-épizooties, du 30 mai 198429);
-i) l'arrêté fixant les indemnités versées aux préleveurs laitiers requis pour le
-contrôle des troupeaux, du 15 avril 199330);
-j) l'arrêté fixant les indemnités versées aux gardes-chasse auxiliaires requis
+
 31)
+
+RSN 910.10
+Texte inséré dans ledit R
+33)
+FO 1997 N° 82
+34)
+Texte inséré dans ledit R
+35)
+RSN 916.423
+36)
+Texte inséré dans ledit R
+37)
+RSN 916.423.10
+38)
+RLN IV 41
+39)
+RLN IV 595
+40)
+RLN II 90
+41)
+RLN III 824
+42)
+RLN VI 202
+43)
+RLN VII 300
+44)
+RLN XVI 264
+32)
+
+9
+
+916.421
+que les taxes et émoluments perçus par la Caisse cantonale des
+épizooties, du 30 mai 198445);
+i) l'arrêté fixant les indemnités versées aux préleveurs laitiers requis pour le
+contrôle des troupeaux, du 15 avril 199346);
+j) l'arrêté fixant les indemnités versées aux gardes-chasse auxiliaires requis
+47)
 pour la vaccination des renards contre la rage, du 15 avril 1993 ;
 k) l'arrêté fixant les indemnités versées aux tatoueurs officiels du service
-vétérinaire, du 15 avril 199332);
+vétérinaire, du 15 avril 199348);
 l) l'arrêté fixant les indemnités versées aux marqueurs de syndicats d'élevage
-bovins, du 15 avril 199333);
+bovins, du 15 avril 199349);
 m) le règlement d'exécution concernant le pacage, sur les pâturages situés
 des deux côtés de la frontière ou à cheval sur celle-ci, des animaux des
 espèces chevaline, asine et leur croisement, ainsi que des espèces bovine,
-ovine et caprine, du 8 juin 192834).
-
-21)
-
-RSN 916.423.10
-RLN IV 41
-23)
-RLN IV 595
-24)
-RLN II 90
-25)
-RLN III 824
-26)
-RLN VI 202
-27)
-RLN VII 300
-28)
-RLN XVI 264
-29)
-RLN X 233
-30)
-FO 1993 N° 30
-31)
-FO 1993 N° 30
-32)
-FO 1993 N° 30
-33)
-FO 1993 N° 30
-34)
-RLN I 584
-22)
-
-10
-
-916.421
+ovine et caprine, du 8 juin 192850).
 Entrée en vigueur,
 publication
 
@@ -853,15 +812,27 @@ Le présent règlement entre en vigueur le 1er juillet 1999.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11
+45)
+
+RLN X 233
+FO 1993 N° 30
+47)
+FO 1993 N° 30
+48)
+FO 1993 N° 30
+49)
+FO 1993 N° 30
+50)
+RLN I 584
+46)
+
+10
 
 916.421
 TABLE DES MATIERES
 
 Règlement concernant la police sanitaire des animaux
 CHAPITRE PREMIER
-
-12
 
 Article
 
@@ -870,16 +841,14 @@ Section 1: Autorités
 Organisation ...................................................................................
 Agents de la police sanitaire ...........................................................
 Collaboration ...................................................................................
-Cessation d'activité .........................................................................
-1. D'office .......................................................................................
-2. Révocation .................................................................................
-3. Résiliation des fonctions .............................................................
-Formation ........................................................................................
+Abrogé .............................................................................................
+Abrogé .............................................................................................
+Abrogé .............................................................................................
+Abrogé .............................................................................................
 
 1
 2
 3
-4
 4
 5
 6
@@ -888,10 +857,10 @@ Formation ......................................................................
 Section 2: Tâches et compétences
 Vétérinaire cantonal ........................................................................
 Vétérinaire officiel ...........................................................................
-Vétérinaire de contrôle ....................................................................
+Abrogé .............................................................................................
 Vétérinaires praticiens .....................................................................
-Inspecteur cantonal du bétail ..........................................................
-Inspecteurs du bétail .......................................................................
+Abrogé .............................................................................................
+Abrogé .............................................................................................
 Equarrisseurs ..................................................................................
 
 8
@@ -908,8 +877,8 @@ Conditions .....................................................................
 
 15
 
-Section 4: Formation initiale et continue
-Formation initiale .............................................................................
+Section 4: Formation continue
+Abrogé .............................................................................................
 Formation continue .........................................................................
 
 16
@@ -950,16 +919,18 @@ Commerce du bétail ............................................................
 29
 
 Section 2: Trafic de produits animaux
-Déchets de cuisine et restes de repas ............................................
-Poissons et déchets ........................................................................
+Abrogé .............................................................................................
+Abrogé .............................................................................................
+Insémination ...................................................................................
 
 30
 31
+32
+11
 
 916.421
-Insémination ...................................................................................
 
-32
+12
 
 CHAPITRE 3
 Lutte contre les épizooties
@@ -981,8 +952,8 @@ CHAPITRE 4
 Dispositions diverses
 Services sanitaires ..........................................................................
 Pareurs d'onglons ...........................................................................
-Laboratoire vétérinaire ....................................................................
-Rapport annuel ...............................................................................
+Analyses ..........................................................................................
+Abrogé .............................................................................................
 Aliments pour animaux ....................................................................
 
 39
@@ -1026,5 +997,3 @@ Entrée en vigueur, publication ................................................
 53–57
 58
 59
-
-13
