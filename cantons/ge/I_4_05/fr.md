@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/173198/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -538,10 +538,10 @@ responsables.(30)
 Art. 35 Sûretés
 1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application;
 mention en est faite au registre foncier.
-2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 80, alinéa 1, lettre d,
-chiffre 3°, de la loi d’application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit
-immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de l’article 17, alinéa 3, de la
-valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(25)
+2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celle prévue à l’article 160, alinéa 1, lettre d,
+chiffre 3, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité
+des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de
+l’article 17, alinéa 3, de la valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif. (39)
 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
 Art. 36(35) Recouvrement
 Le recouvrement des impôts, subventions, créances et amendes prévus par l'article 34, s'effectue selon le mode fixé à l'article 36 de la loi relative à la perception et aux garanties des
@@ -659,16 +659,16 @@ de 10 jours pour intervenir à la procédure et faire ses observations écrites 
 ou non intervenu.
 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7.
 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
-5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56M à 56P de la loi sur
-l’organisation judiciaire, du 22 novembre 1941.(25)
+5 Si le bail porte sur des locaux commerciaux, les voies de droit sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 88 et suivants de la loi sur
+l’organisation judiciaire, du 26 septembre 2010.(39)
 
 Section 2 Autres domaines de protection
 Art. 45(25) Application de la législation fédérale
 Les locataires de logements ou de locaux soumis à la présente loi bénéficient, à l’exception des règles relatives à la fixation des loyers dans les logements, de la protection instituée par
 le titre huitième du code des obligations (bail à loyer). Les articles 31 à 31C de la présente loi sont réservés.
 Art. 46 Procédure
-1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi instituant la commission de conciliation en matière de baux et le Tribunal des baux
-et loyers, du 4 décembre 1977.
+1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi organisant la commission de conciliation en matière de baux et loyers, du 28
+novembre 2010, et par les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(39)
 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit à agir devant les autorités judiciaires compétentes.
 Art. 47 Bail type
 Le Conseil d’Etat, après consultation des milieux intéressés, établit un bail type obligatoire pour les logements et les locaux soumis au contrôle des loyers. A ce bail est jointe une notice
@@ -762,8 +762,8 @@ b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété pri
 12. n. : 23A
 27.11.1986 24.01.1987
 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le
-Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à
-l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
+Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article
+23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
 13. n.t. : 42/3-7, 43-44
 05.06.1987 01.08.1987
 14. n.t. : 23
@@ -787,7 +787,7 @@ a. : 30/4, 31/5, 32
 20. n.t. : 3/1-2, 4/1-2, 5
 11.02.1993 17.04.1993
 21. n. : 23B, 24/1d, 30A;
-13.10.19956 09.12.1995
+13.10.1995 09.12.1995
 n.t. : 16, 25/a, 26/d, 30/1, 31A
 22. n.t. : 13
 20.02.1998 25.04.1998
@@ -819,33 +819,20 @@ n.t. : 14F/1
 36. a. : 51/2h, 51/3
 37. n. : 2A; n.t. : chap. II, 2
 38. n.t. : 31C/1a
+39. n.t. : 35/2, 44/5, 46/1
 
 30.08.2001 27.10.2001
 
-30.08.2001
-05.10.2001
-23.01.2004
-07.10.2005
-17.02.2006
-
-27.10.2001
-01.12.2001
-20.03.2004
-10.12.2005
-29.04.2006
-
-20.05.2007
-16.12.2007
-14.03.2008
-26.06.2008
-10.10.2008
-14.05.2009
-27.09.2009
-
-19.06.2007
-29.01.2008
-13.01.2009
-01.01.2009
-13.12.2008
-31.10.2009
-01.01.2010
+30.08.2001 27.10.2001
+05.10.2001 01.12.2001
+23.01.2004 20.03.2004
+07.10.2005 10.12.2005
+17.02.2006 29.04.2006
+20.05.2007 19.06.2007
+16.12.2007 29.01.2008
+14.03.2008 13.01.2009
+26.06.2008 01.01.2009
+10.10.2008 13.12.2008
+14.05.2009 31.10.2009
+27.09.2009 01.01.2010
+28.11.2010 01.01.2011
