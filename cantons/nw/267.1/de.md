@@ -3,399 +3,262 @@ jurisdiction: "NW"
 number: "267.1"
 title: "Gesetz über die Ausübung des Anwaltsberufes"
 lang: "de"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/66844/de"
+version: "2011-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/267.1/versions/858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12998"
-format: "pdf"
+format: "lexwork"
 ---
 
-267.1 Gesetz über die Ausübung des Anwaltsberufes (Kantonales Anwaltsgesetz)
-vom 4. Februar 2004 1
+267.1
+
+Gesetz<br>über die Ausübung des Anwaltsberufes \*
+
+(Kantonales Anwaltsgesetz, AnwG)
+
+vom 04.02.2004 (Stand 01.01.2011)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 3 und 34 des Bundesgesetzes vom 23. Juni 2000
-über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) 2 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 3 und 34 des Bundesgesetzes vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz vollzieht das Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte und regelt die Vertretung der Parteien vor den Gerichten und den Strafuntersuchungsbehörden, den Erwerb des Anwaltspatentes, die Ausübung des Anwaltsberufes im Kanton sowie die Aufsicht über die Anwältinnen und Anwälte.
 
-Dieses Gesetz vollzieht das Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte und regelt die Vertretung
-der Parteien vor den Gerichten und den Strafuntersuchungsbehörden, den Erwerb des Anwaltspatentes, die Ausübung
-des Anwaltsberufes im Kanton sowie die Aufsicht über die Anwältinnen und Anwälte.
-Art. 2
+###### Art. 2 Anwaltskommission 1. Wahl, Organisation
 
-Anwaltskommission
-1. Wahl, Organisation
+<sup>1</sup> Der Regierungsrat wählt die Anwaltskommission mit fünf Mitgliedern, in der die Gerichte und die im Kanton registrierten Anwältinnen und Anwälte vertreten sind; er bezeichnet das Präsidium und das Vizepräsidium.
 
-1 Der Regierungsrat wählt die Anwaltskommission mit fünf Mitgliedern, in der die Gerichte und die im Kanton
-registrierten Anwältinnen und Anwälte vertreten sind; er bezeichnet das Präsidium und das Vizepräsidium.
-2 Das Sekretariat wird durch eine Gerichtsschreiberin oder einen Gerichtsschreiber des Obergerichts besorgt.
+<sup>2</sup> Das Sekretariat wird durch eine Gerichtsschreiberin oder einen Gerichtsschreiber des Obergerichts besorgt.
 
-Art. 3
+###### Art. 3 2. Zuständigkeiten
 
-2. Zuständigkeiten
+<sup>1</sup> Die Anwaltskommission ist die Aufsichtsbehörde im Sinne von Art. 14 BGFA und hat folgende Aufgaben:
 
-Die Anwaltskommission ist die Aufsichtsbehörde im Sinne von Art. 14 BGFA und hat folgende Aufgaben:
-1.
+- 1. Führung des kantonalen Anwaltsregisters und der öffentliche Liste gemäss BGFA;
+- 2. Durchführung und Entscheide in Aufsichts- und Disziplinarverfahren;
+- 3. Befreiung vom Berufsgeheimnis;
+- 4. Erteilung der Praktikantenbewilligung;
+- 5. Abnahme der Anwaltsprüfung und Erteilung des Anwaltspatentes;
+- 6. Abnahme der Eignungsprüfung nach Art. 31 BGFA und Führung des Eignungsgespräches nach Art. 32 BGFA;
+- 7. Entscheid über den Registereintrag;
+- 8. Veranlassung der nach diesem Gesetz oder dem BGFA erforderlichen Veröffentlichungen im Amtsblatt;
+- 9. alle weiteren Entscheide im Zusammenhang mit der Aufsicht über die Anwältinnen und Anwälte, soweit sie nicht ausdrücklich einer anderen Instanz übertragen sind.
 
-Führung des kantonalen Anwaltsregisters und der öffentliche Liste gemäss BGFA;
+# 2 Parteivertretung
 
-2.
+###### Art. 4 Recht zur Parteivertretung 1. Grundsatz
 
-Durchführung und Entscheide in Aufsichts- und Disziplinarverfahren;
+<sup>1</sup> Zur vertraglichen Vertretung von Parteien vor den Gerichten und den Strafuntersuchungsbehörden des Kantons ist berechtigt, wer im kantonalen Anwaltsregister eingetragen ist oder die Freizügigkeit nach dem BGFA geniesst.
 
-3.
+<sup>2</sup> … \*
 
-Befreiung vom Berufsgeheimnis;
+###### Art. 5 2. Praktikantenbewilligung
 
-4.
+<sup>1</sup> Personen, die zu Ausbildungszwecken bei einer Anwältin oder einem Anwalt mit Eintrag im kantonalen Anwaltsregister tätig sind und Parteien vor den Gerichten und den Strafuntersuchungsbehörden vertreten wollen, bedürfen einer Praktikantenbewilligung der Anwaltskommission.
 
-Erteilung der Praktikantenbewilligung;
+<sup>2</sup> Die Bewilligung wird erteilt, wenn:
 
-5.
+- 1. die Voraussetzungen nach Art. 7 Abs. 1 Buchstabe a und Art. 8 Abs. 1 Buchstabe a–c BGFA erfüllt sind;
+- 2. die Gesuchstellerin oder der Gesuchsteller zwei Monate bei der verantwortlichen Anwältin beziehungsweise dem Anwalt oder in der Rechtspflege tätig war;
+- 3. sicher gestellt ist, dass die Tätigkeit der Praktikantin beziehungsweise des Praktikanten unter der Verantwortung der Anwältin oder des Anwaltes erfolgt.
 
-Abnahme der Anwaltsprüfung und Erteilung des Anwaltspatentes;
+<sup>3</sup> Die Bewilligung gilt für zwei Jahre und kann widerrufen werden, wenn das Verhalten der Praktikantin oder des Praktikanten zu begründeter Beanstandung Anlass gibt.
 
-6.
+###### Art. 6 Nachweis der Berechtigung
 
-Abnahme der Eignungsprüfung nach Art. 31 BGFA und Führung des Eignungsgespräches nach Art. 32 BGFA;
+<sup>1</sup> Anwältinnen und Anwälte haben sich auf Verlangen der Gerichte und der Strafuntersuchungsbehörden über ihren Registereintrag gemäss BGFA auszuweisen.
 
-7.
+<sup>2</sup> Die Gerichte und die Strafuntersuchungsbehörden sowie die Anwaltskommission können von dienstleistungserbringenden Anwältinnen und Anwälten aus Mitgliedstaaten der EU verlangen, dass sie ihre Anwaltsqualifikation nachweisen.
 
-Entscheid über den Registereintrag;
+# 3 Anwaltspatent
 
-8.
+###### Art. 7 Erwerb, Berufsbezeichnung
 
-Veranlassung der nach diesem Gesetz oder dem BGFA erforderlichen Veröffentlichungen im Amtsblatt;
+<sup>1</sup> Wer das Anwaltspatent des Kantons erwerben will, hat die Anwaltsprüfung zu bestehen.
 
-9.
+<sup>2</sup> Wer die Prüfung im Kanton bestanden hat, ist berechtigt, die Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt zu verwenden.
 
-alle weiteren Entscheide im Zusammenhang mit der Aufsicht über die Anwältinnen und Anwälte, soweit sie nicht
-ausdrücklich einer anderen Instanz übertragen sind.
+###### Art. 8 Anwaltsprüfung 1. Zulassungsvoraussetzungen
 
-II.
+<sup>1</sup> Zur Anwaltsprüfung wird zugelassen, wer:
 
-PARTEIVERTRETUNG
+- 1. die Voraussetzungen nach Art. 7 Abs.1 Buchstabe a und Art. 8 Abs. 1 Buchstabe a–c BGFA erfüllt;
+- 2. hauptberuflich während achtzehn Monaten in der Schweiz bei einer oder einem im Anwaltsregister nach BGFA eingetragenen Anwältin oder Anwalt oder in der Rechtspflege praktisch tätig war, und
+- 3. vor der Einreichung des Gesuches mindestens ein Jahr ununterbrochen Wohnsitz im Kanton hatte.
 
-Art. 4
+<sup>2</sup> Von der praktischen Tätigkeit gemäss Abs. 1 Ziffer 2 sind mindestens sechs Monate bei einer Anwältin oder einem Anwalt auszuüben.
 
-Recht zur Parteivertretung
-1. Grundsatz
+<sup>3</sup> Auf die Erfüllung des Wohnsitzerfordernisses gemäss Abs. 1 Ziffer 3 wird verzichtet, wenn die Kandidatin oder der Kandidat während mindestens zwölf Monaten eine praktische Tätigkeit im Sinne von Abs. 1 Ziffer 2 im Kanton ausübte.
 
-1 Zur vertraglichen Vertretung von Parteien vor den Gerichten und den Strafuntersuchungsbehörden des Kantons ist
-berechtigt, wer im kantonalen Anwaltsregister eingetragen ist oder die Freizügigkeit nach dem BGFA geniesst.
-2 Diese Regelung gilt nicht im Verfahren vor der Friedensrichterin oder dem Friedensrichter.
+<sup>4</sup> Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche Prüfung bestanden hat.
 
-Art. 5
+###### Art. 9 2. Inhalt, Umfang
 
-2. Praktikantenbewilligung
+<sup>1</sup> Die Prüfung besteht mindestens aus zwei schriftlichen und einem mündlichen Teil. Sie ist auf die anwaltliche Tätigkeit ausgerichtet.
 
-1 Personen, die zu Ausbildungszwecken bei einer Anwältin oder einem Anwalt mit Eintrag im kantonalen
-Anwaltsregister tätig sind und Parteien vor den Gerichten und den Strafuntersuchungsbehörden vertreten wollen,
-bedürfen einer Praktikantenbewilligung der Anwaltskommission.
-2 Die Bewilligung wird erteilt, wenn:
+<sup>2</sup> Die Kandidatin oder der Kandidat hat sich bei der Prüfung über die zur Ausübung des Anwaltsberufes erforderlichen juristischen Kenntnisse auszuweisen.
 
-1.
+###### Art. 10 3. Bewertung
 
-die Voraussetzungen nach Art. 7 Abs. 1 Buchstabe a und Art. 8 Abs. 1 Buchstabe a - c BGFA erfüllt sind;
+<sup>1</sup> Die Prüfungsteile werden mit «bestanden» oder mit «nicht bestanden» bewertet.
 
-2.
+<sup>2</sup> Die Anwaltsprüfung ist bestanden, wenn alle Teile mit bestanden bewertet sind.
 
-die Gesuchstellerin oder der Gesuchsteller zwei Monate bei der verantwortlichen Anwältin beziehungsweise dem
-Anwalt oder in der Rechtspflege tätig war;
+###### Art. 11 4. Wiederholung
 
-3.
+<sup>1</sup> Jeder nicht bestandene Prüfungsteil kann zwei Mal wiederholt werden.
 
-sicher gestellt ist, dass die Tätigkeit der Praktikantin beziehungsweise des Praktikanten unter der Verantwortung
-der Anwältin oder des Anwaltes erfolgt.
+<sup>2</sup> Ein bestandener Prüfungsteil wird während drei Jahren an die Anwaltsprüfung angerechnet.
 
-3 Die Bewilligung gilt für zwei Jahre und kann widerrufen werden, wenn das Verhalten der Praktikantin oder des
-Praktikanten zu begründeter Beanstandung Anlass gibt.
+<sup>3</sup> Das Nichtbestehen der Anwaltsprüfung in einem anderen Kanton wird angerechnet.
 
-Art. 6
+###### Art. 12 5. Anwaltspatent, Veröffentlichung
 
-Nachweis der Berechtigung
+<sup>1</sup> Nach bestandener Prüfung stellt die Anwaltskommission das Anwaltspatent aus.
 
-1 Anwältinnen und Anwälte haben sich auf Verlangen der Gerichte und der Strafuntersuchungsbehörden über ihren
-Registereintrag gemäss BGFA auszuweisen.
-2 Die Gerichte und die Strafuntersuchungsbehörden sowie die Anwaltskommission können von
-dienstleistungserbringenden Anwältinnen und Anwälten aus Mitgliedstaaten der EU verlangen, dass sie ihre
-Anwaltsqualifikation nachweisen.
+<sup>2</sup> Die Erteilung des Anwaltspatentes ist im Amtsblatt zu veröffentlichen.
 
-III.
+###### Art. 13 6. Gebühren
 
-ANWALTSPATENT
+<sup>1</sup> Für die Durchführung der Anwaltsprüfung werden Gebühren erhoben. Sie sind im Voraus zu entrichten.
 
-Art. 7
+<sup>2</sup> Die Wiederholung der Prüfung ist gebührenpflichtig.
 
-Erwerb, Berufsbezeichnung
+# 4 Anwaltsregister und öffentliche Liste
 
-1 Wer das Anwaltspatent des Kantons erwerben will, hat die Anwaltsprüfung zu bestehen.
-2 Wer die Prüfung im Kanton bestanden hat, ist berechtigt, die Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt
-zu verwenden.
+###### Art. 14 Registerführung
 
-Art. 8
+<sup>1</sup> Die Anwaltskommission führt das Anwaltsregister gemäss Art. 5 BGFA und die öffentliche Liste gemäss Art. 28 BGFA.
 
-Anwaltsprüfung
-1. Zulassungsvoraussetzungen
+<sup>2</sup> Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen nach Art. 8 BGFA dürfen im Zeitpunkt der Einreichung nicht älter als drei Monate sein.
 
-1 Zur Anwaltsprüfung wird zugelassen, wer:
+###### Art. 15 Veröffentlichung
 
-1.
+<sup>1</sup> Der Eintrag und die Löschung im Anwaltsregister oder in der öffentlichen Liste sind im Amtsblatt zu veröffentlichen.
 
-die Voraussetzungen nach Art. 7 Abs.1 Buchstabe a und Art. 8 Abs. 1 Buchstabe a - c BGFA erfüllt;
+###### Art. 16 Meldepflicht
 
-2.
+<sup>1</sup> Wird ein Verlustschein, lautend auf eine Anwältin oder einen Anwalt ausgestellt, hat dies das Konkurs- und Betreibungsamt der Anwaltskommission unverzüglich zu melden.
 
-hauptberuflich während achtzehn Monaten in der Schweiz bei einer oder einem im Anwaltsregister nach BGFA
-eingetragenen Anwältin oder Anwalt oder in der Rechtspflege praktisch tätig war, und
+<sup>2</sup> Wird gegen eine Anwältin oder einen Anwalt eine Strafuntersuchung wegen eines Verbrechens oder eines vorsätzlichen Vergehens eröffnet, haben dies die Strafuntersuchungsbehörden der Anwaltskommission unverzüglich zu melden.
 
-3.
+<sup>3</sup> Im Übrigen gilt die Meldepflicht gemäss Art. 15 BGFA.
 
-vor der Einreichung des Gesuches mindestens ein Jahr ununterbrochen Wohnsitz im Kanton hatte.
+# 5 Berufsregeln, Aufsicht und Disziplinarrecht
 
-2 Von der praktischen Tätigkeit gemäss Abs. 1 Ziffer 2 sind mindestens sechs Monate bei einer Anwältin oder einem
-Anwalt auszuüben.
-3 Auf die Erfüllung des Wohnsitzerfordernisses gemäss Abs. 1 Ziffer 3 wird verzichtet, wenn die Kandidatin oder der
-Kandidat während mindestens zwölf Monaten eine praktische Tätigkeit im Sinne von Abs. 1 Ziffer 2 im Kanton ausübte.
-4 Zur mündlichen Prüfung wird nur zugelassen, wer die schriftliche Prüfung bestanden hat.
+###### Art. 17 Grundsatz
 
-Art. 9
+<sup>1</sup> Ungeachtet eines Eintrages im Anwaltsregister beziehungsweise in der öffentlichen Liste gelten für die selbstständigen und unabhängigen Anwältinnen und Anwälte die Berufsregeln nach Art. 12 und das Berufsgeheimnis nach Art. 13 BGFA; sie unterstehen der Aufsicht und dem Disziplinarrecht.
 
-2. Inhalt, Umfang
+###### Art. 18 Aufsicht
 
-1 Die Prüfung besteht mindestens aus zwei schriftlichen und einem mündlichen Teil. Sie ist auf die anwaltliche
-Tätigkeit ausgerichtet.
-2 Die Kandidatin oder der Kandidat hat sich bei der Prüfung über die zur Ausübung des Anwaltsberufes erforderlichen
-juristischen Kenntnisse auszuweisen.
+<sup>1</sup> Die Anwaltskommission kann verbindliche Weisungen erteilen und Disziplinarmassnahmen verfügen.
 
-Art. 10
+<sup>2</sup> Sie kann von Amtes wegen prüfen, ob eine Anwältin oder ein Anwalt die persönlichen Voraussetzungen gemäss Art. 8 BGFA erfüllt.
 
-3. Bewertung
+###### Art. 19 Disziplinarverfahren 1. Grundsätze
 
-1 Die Prüfungsteile werden mit "bestanden" oder mit "nicht bestanden" bewertet.
-2 Die Anwaltsprüfung ist bestanden, wenn alle Teile mit bestanden bewertet sind.
+<sup>1</sup> Für das Verfahren, die Massnahmen, die Verjährung und die Löschung von Disziplinarmassnahmen gelten die Vorschriften des BGFA sowie der Gesetzgebung über die Verwaltungsrechtspflege[^2].
 
-Art. 11
+<sup>2</sup> Die Anordnung eines befristeten oder dauernden Berufsausübungsverbotes gemäss Art. 17 Abs. 1 Buchstabe d und e BGFA ist im Amtsblatt zu veröffentlichen.
 
-4. Wiederholung
+###### Art. 20 2. Einleitung
 
-1 Jeder nicht bestandene Prüfungsteil kann zwei Mal wiederholt werden.
-2 Ein bestandener Prüfungsteil wird während drei Jahren an die Anwaltsprüfung angerechnet.
-3 Das Nichtbestehen der Anwaltsprüfung in einem anderen Kanton wird angerechnet.
+<sup>1</sup> Die Anwaltskommission leitet das Disziplinarverfahren von Amtes wegen oder aufgrund einer Anzeige ein.
 
-Art. 12
+<sup>2</sup> Sie kann von der Eröffnung eines Verfahrens absehen, sofern sie die Vorwürfe als offensichtlich unbegründet erachtet.
 
-5. Anwaltspatent, Veröffentlichung
+# 6 Amtliche Kosten
 
-1 Nach bestandener Prüfung stellt die Anwaltskommission das Anwaltspatent aus.
-2 Die Erteilung des Anwaltspatentes ist im Amtsblatt zu veröffentlichen.
+###### Art. 21 Grundsatz
 
-Art. 13
+<sup>1</sup> Für sämtliche Amtshandlungen im Zusammenhang mit dem Vollzug dieses Gesetzes, insbesondere für das Einspracheverfahren betreffend den Registereintrag, werden amtliche Kosten erhoben.
 
-6. Gebühren
+<sup>2</sup> Der Regierungsrat regelt die Gebühren.
 
-1 Für die Durchführung der Anwaltsprüfung werden Gebühren erhoben. Sie sind im Voraus zu entrichten.
-2 Die Wiederholung der Prüfung ist gebührenpflichtig.
+###### Art. 22 Kostentragung
 
-IV.
+<sup>1</sup> Wer Anlass zu einer Amtshandlung oder einem Verfahren gibt, trägt unter Vorbehalt von Absatz 2 die Kosten.
 
-ANWALTSREGISTER UND ÖFFENTLICHE LISTE
+<sup>2</sup> Im Disziplinarverfahren richtet sich die Kostentragung nach Art. 426–428 der Schweizerischen Strafprozessordnung (StPO)[^3]. \*
 
-Art. 14
+# 7 Rechtsschutz
 
-Registerführung
+###### Art. 23 Einsprache
 
-1 Die Anwaltskommission führt das Anwaltsregister gemäss Art. 5 BGFA und die öffentliche Liste gemäss Art. 28
-BGFA.
-2 Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen nach Art. 8 BGFA dürfen im Zeitpunkt
-der Einreichung nicht älter als drei Monate sein.
+<sup>1</sup> Gegen die Verfügung der Anwaltskommission betreffend den Eintrag oder die Löschung im kantonalen Anwaltsregister kann binnen 20 Tagen nach erfolgter Zustellung bei der Anwaltskommission Einsprache eingereicht werden.
 
-Art. 15
+###### Art. 24 Verwaltungsgerichtsbeschwerde
 
-Veröffentlichung
+<sup>1</sup> Gegen den Einspracheentscheid der Anwaltskommission und jeden anderen, in Anwendung des BGFA oder dieses Gesetzes ergangenen Entscheid, kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Verwaltungsgericht eingereicht werden.
 
-Der Eintrag und die Löschung im Anwaltsregister oder in der öffentlichen Liste sind im Amtsblatt zu veröffentlichen.
-Art. 16
+<sup>2</sup> Bei Beschwerden gegen Prüfungsentscheide steht dem Verwaltungsgericht keine Ermessenskontrolle zu.
 
-Meldepflicht
+# 8 Übergangs- und Schlussbestimmungen
 
-1 Wird ein Verlustschein, lautend auf eine Anwältin oder einen Anwalt ausgestellt, hat dies das Konkurs- und
-Betreibungsamt der Anwaltskommission unverzüglich zu melden.
-2 Wird gegen eine Anwältin oder einen Anwalt eine Strafuntersuchung wegen eines Verbrechens oder eines
-vorsätzlichen Vergehens eröffnet, haben dies die Strafuntersuchungsbehörden der Anwaltskommission unverzüglich zu
-melden.
-3 Im Übrigen gilt die Meldepflicht gemäss Art. 15 BGFA.
+###### Art. 25 Vollzug
 
-V.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen sowie Vorschriften über:
 
-BERUFSREGELN, AUFSICHT UND DISZIPLINARRECHT
+- 1. den Inhalt und die Durchführung der Anwaltsprüfung;
+- 2. den Inhalt und die Durchführung der Eignungsprüfung nach Art. 31 BGFA sowie des Eignungsgespräches nach Art. 32 BGFA;
+- 3. die Höhe der Gebühren.
 
-Art. 17
+###### Art. 26 Übergangsbestimmungen
 
-Grundsatz
+<sup>1</sup> Die vor Inkrafttreten dieses Gesetzes erteilten Anwaltspatente behalten ihre Gültigkeit.
 
-Ungeachtet eines Eintrages im Anwaltsregister beziehungsweise in der öffentlichen Liste gelten für die selbstständigen
-und unabhängigen Anwältinnen und Anwälte die Berufsregeln nach Art. 12 und das Berufsgeheimnis nach Art. 13 BGFA;
-sie unterstehen der Aufsicht und dem Disziplinarrecht.
-Art. 18
+<sup>2</sup> Anwältinnen und Anwälte, die am 1. Juni 2002 über eine kantonale Berufsausübungsbewilligung verfügen und im Kanton eine Kanzlei führen, werden ohne Erhebung von Gebühren und in einem vereinfachten Verfahren in das Anwaltsregister eingetragen. Die Anwaltskommission regelt das Verfahren.
 
-Aufsicht
+<sup>3</sup> Anwältinnen und Anwälte, die nicht im kantonalen Anwaltsregister eingetragen sind, keine Freizügigkeit geniessen und im Zeitpunkt des Inkrafttretens dieses Gesetzes eine Partei in einem gerichtlichen Verfahren vertreten, dürfen die Vertretung bis zum Entscheid oder Urteil der betreffenden Instanz weiterführen.
 
-1 Die Anwaltskommission kann verbindliche Weisungen erteilen und Disziplinarmassnahmen verfügen.
-2 Sie kann von Amtes wegen prüfen, ob eine Anwältin oder ein Anwalt die persönlichen Voraussetzungen gemäss Art.
-8 BGFA erfüllt.
+###### Art. 27 Änderung bisherigen Rechts 1. Gerichtsgesetz
 
-Art. 19
+<sup>1</sup> Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)[^4] wird wie folgt geändert: …
 
-Disziplinarverfahren
-1. Grundsätze
+###### Art. 28 2. Zivilprozessordnung
 
-1 Für das Verfahren, die Massnahmen, die Verjährung und die Löschung von Disziplinarmassnahmen gelten die
+<sup>1</sup> Das Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordung)[^5] wird wie folgt geändert: …
 
-Vorschriften des BGFA sowie der Gesetzgebung über die Verwaltungsrechtspflege 3 .
-2 Die Anordnung eines befristeten oder dauernden Berufsausübungsverbotes gemäss Art. 17 Abs. 1 Buchstabe d und
-e BGFA ist im Amtsblatt zu veröffentlichen.
+###### Art. 29 Aufhebung bisherigen Rechts
 
-Art. 20
+<sup>1</sup> Die Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)[^6] wird aufgehoben.
 
-2. Einleitung
+###### Art. 30 Inkrafttreten
 
-1 Die Anwaltskommission leitet das Disziplinarverfahren von Amtes wegen oder aufgrund einer Anzeige ein.
-2 Sie kann von der Eröffnung eines Verfahrens absehen, sofern sie die Vorwürfe als offensichtlich unbegründet
-erachtet.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-VI.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^7] fest.
 
-AMTLICHE KOSTEN
+A 2004, 245, 2035
 
-Art. 21
+# Änderungstabelle - Nach Beschluss
 
-Grundsatz
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.02.2004 | 01.12.2004 | Erlass | Erstfassung | A 2004, 245, 2035 |
+| 09.06.2010 | 01.01.2011 | Erlasstitel | geändert | A 2010, 1031, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 4 Abs. 2 | aufgehoben | A 2010, 1031, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 22 Abs. 2 | geändert | A 2010, 1031, 1575 |
 
-1 Für sämtliche Amtshandlungen im Zusammenhang mit dem Vollzug dieses Gesetzes, insbesondere für das
-Einspracheverfahren betreffend den Registereintrag, werden amtliche Kosten erhoben.
-2 Der Regierungsrat regelt die Gebühren.
+# Änderungstabelle - Nach Artikel
 
-Art. 22
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.02.2004 | 01.12.2004 | Erstfassung | A 2004, 245, 2035 |
+| Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 4 Abs. 2 | 09.06.2010 | 01.01.2011 | aufgehoben | A 2010, 1031, 1575 |
+| Art. 22 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 
-Kostentragung
-
-1 Wer Anlass zu einer Amtshandlung oder einem Verfahren gibt, trägt unter Vorbehalt von Absatz 2 die Kosten.
-2 Im Disziplinarverfahren richtet sich die Kostentragung nach den Paragrafen 48 ff. der Strafprozessordnung 4 .
-
-VII.
-
-RECHTSSCHUTZ
-
-Art. 23
-
-Einsprache
-
-Gegen die Verfügung der Anwaltskommission betreffend den Eintrag oder die Löschung im kantonalen Anwaltsregister
-kann binnen 20 Tagen nach erfolgter Zustellung bei der Anwaltskommission Einsprache eingereicht werden.
-Art. 24
-
-Verwaltungsgerichtsbeschwerde
-
-1 Gegen den Einspracheentscheid der Anwaltskommission und jeden anderen, in Anwendung des BGFA oder dieses
-Gesetzes ergangenen Entscheid, kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Verwaltungsgericht
-eingereicht werden.
-2 Bei Beschwerden gegen Prüfungsentscheide steht dem Verwaltungsgericht keine Ermessenskontrolle zu.
-
-VIII.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 25
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen sowie Vorschriften über:
-1.
-
-den Inhalt und die Durchführung der Anwaltsprüfung;
-
-2.
-
-den Inhalt und die Durchführung der Eignungsprüfung nach Art. 31 BGFA sowie des Eignungsgespräches nach Art.
-32 BGFA;
-
-3.
-
-die Höhe der Gebühren.
-
-Art. 26
-
-Übergangsbestimmungen
-
-1 Die vor Inkrafttreten dieses Gesetzes erteilten Anwaltspatente behalten ihre Gültigkeit.
-2 Anwältinnen und Anwälte, die am 1. Juni 2002 über eine kantonale Berufsausübungsbewilligung verfügen und im
-Kanton eine Kanzlei führen, werden ohne Erhebung von Gebühren und in einem vereinfachten Verfahren in das
-Anwaltsregister eingetragen. Die Anwaltskommission regelt das Verfahren.
-3 Anwältinnen und Anwälte, die nicht im kantonalen Anwaltsregister eingetragen sind, keine Freizügigkeit geniessen
-und im Zeitpunkt des Inkrafttretens dieses Gesetzes eine Partei in einem gerichtlichen Verfahren vertreten, dürfen die
-Vertretung bis zum Entscheid oder Urteil der betreffenden Instanz weiterführen.
-
-Art. 27
-
-Änderung bisherigen Rechts
-1. Gerichtsgesetz
-
-Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz) 5 wird wie folgt
-geändert:
-Art. 60 ...
-Art. 60a ...
-Art. 28
-
-2. Zivilprozessordnung
-
-Das Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordung) 6 wird wie folgt geändert:
-Art. 103 Abs. 1 Ziff. 3 und 4 ...
-Art. 104 ...
-Art. 29
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten (Anwaltsverordnung)
-7 wird aufgehoben.
-Art. 30
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-
-Endnoten
-1
-
-A 2004, 245, 2035; Datum des Inkrafttretens: 1. Dezember 2004
-
-2
-
-SR 935.61
-
-3
-
-NG 265.1
-
-4
-
-NG 263.1
-
-5
-
-NG 261.1
-
-6
-
-NG 262.1
-
-7
-
-A 1972, 519, 981
+[^1]: SR 935.61
+[^2]: NG 265.1
+[^3]: SR 312.0
+[^4]: NG 261.1
+[^5]: NG 262.1
+[^6]: A 1972, 519, 981
+[^7]: Datum des Inkrafttretens: 1. Dezember 2004
