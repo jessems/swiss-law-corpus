@@ -1,160 +1,166 @@
 ---
 jurisdiction: "AR"
 number: "145.12"
-title: "Verordnung über die Anstellung und Besoldung von Gerichtspräsidentinnen und -präsidenten sowie über die Entschädigung an nebenamtliche Richterinnen und Richter"
+title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/186907/de"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
-format: "pdf"
+format: "lexwork"
 ---
 
-989
-
-Ausserrhodische
-AusserrhodischeGesetzessammlung
-Gesetzessammlung
-
 145.12
 
-Verordnung
-über die Anstellung und Besoldung von
-Gerichtspräsidentinnen und -präsidenten
-sowie die Entschädigung an
-nebenamtliche Richterinnen und Richter
-Änderung vom 20. August 2007
-Der Kantonsrat von Appenzell Ausserrhoden
+Besoldungsverordnung<br>für die gerichtlichen Organe
+
+vom 13.09.2010 (Stand 01.01.2011)
+
+Der Kantonsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 94 Abs. 3 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^1],
+
 beschliesst:
 
-I.
-Die Verordnung vom 12. Mai 2003 über die Anstellung und Besoldung von
-Gerichtspräsidentinnen und -präsidenten sowie die Entschädigung an nebenamtliche Richterinnen und Richter wird wie folgt geändert:
+# (1.) I. Allgemeine Bestimmungen
 
-Art. 1
-(Abs. 1 und 2 unverändert)
-3
+###### Art. 1 Anstellungsbedingungen
 
-Sie treten unabhängig der Amtsdauer am Ende jenes Monats in den Ruhestand, in dem sie das ordentliche Rentenalter gemäss kantonalem Personalgesetz1) erreicht haben.
+<sup>1</sup> Soweit die Anwendung die richterliche Unabhängigkeit nicht beeinträchtigt und diese Verordnung keine Ausnahmen vorsieht, gilt das Personalgesetz[^2] mit seinen Ausführungsbestimmungen sinngemäss.
 
-Art. 3
-(Abs. 1 unverändert)
-2
+###### Art. 2 Spesen
 
-Der Ferienanspruch beträgt fünf Wochen bis zum 50. Altersjahr, anschliessend sechs Wochen1).
+<sup>1</sup> Für die Entschädigung von Spesen gilt das Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit[^3].
 
-1)
+# (2.) II. Besoldungen
 
-vgl. Art. 49 PG
+###### Art. 3 Vermittler und Vermittlerinnen
 
-1
+<sup>1</sup> Die jährliche Grundentschädigung für den Vermittler oder die Vermittlerin beträgt Fr. 9 000.–. Diese deckt die ersten 50 anbegehrten Vermittlungen eines Kalenderjahres. Für jede weitere Vermittlung wird je nach Ausgang des Verfahrens eine Fallpauschale ausgerichtet:
 
-145.12
+- a) bei Urteilsvorschlägen/Entscheiden[^4]
+- b) bei Vergleichen, Klageanerkennungen, Klagerückzügen[^5]
+- c) übrige Vermittlungen[^6]
 
-Anstellung und Besoldung
+<sup>2</sup> Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen werden am Jahresende ausbezahlt.
 
-989
+###### Art. 4 Präsident oder Präsidentin, Vizepräsidenten und Vizepräsidentinnen des Kantonsgerichtes
 
-Art. 5
-Die Jahresbesoldung beträgt bei vollem Pensum mit der Wahl 94 %, nach vier
-Amtsjahren 97 %, nach acht Amtsjahren 100 % und nach zwölf Amtsjahren
-103 % des Mittelwerts der Gehaltsklasse 18 des Anhangs 1 zur BVO1). Nach
-16 Amtsjahren kann der Kantonsrat auf Antrag der Justizkommission die Besoldung bis auf das Maximum der Gehaltsklasse 18 des Anhangs 1 zur BVO1)
-erhöhen.
+<sup>1</sup> Die Jahresbesoldung des Präsidenten oder der Präsidentin sowie der Vizepräsidenten und Vizepräsidentinnen des Kantonsgerichtes beträgt
 
-Art. 6
+- a) im 1.–4. Dienstjahr
+- b) nach vier Dienstjahren
+- c) nach acht Dienstjahren
+- d) nach zwölf Dienstjahren
+- e) nach sechzehn Dienstjahren
 
-Spesen
+des Mittelwertes der Gehaltsklasse 18 des Anhangs 1 zur Besoldungsverordnung[^7].
 
-Für Spesen gilt das Reglement über die Entschädigung von Inkonvenienzen,
-Spesen, Pikettdienst und ausserordentliche Arbeitszeit (REIS)2).
+<sup>2</sup> Der Präsident oder die Präsidentin bezieht zusätzlich eine jährliche Präsidialzulage von Fr. 5 000–.
 
-Art. 9
-(Abs. 1 unverändert)
-2
+###### Art. 5 Präsident oder Präsidentin, Vizepräsidenten und Vizepräsidentinnen des Obergerichtes
 
-Der Ferienanspruch beträgt fünf Wochen bis zum 50. Altersjahr, anschliessend sechs Wochen3).
+<sup>1</sup> Die Jahresbesoldung des Präsidenten oder der Präsidentin des Obergerichtes beträgt
 
-Art. 11
-Die Jahresbesoldung beträgt mit der Wahl 96 % nach vier Amtsjahren 99,5 %
-und nach acht Amtsjahren 103 % des Mittelwerts der Gehaltsklasse 20 des
-Anhangs 1 zur BVO1). Nach zwölf Amtsjahren kann der Kantonsrat auf Antrag
-der Justizkommission die Besoldung bis auf das Maximum der Gehaltsklasse
-20 des Anhangs 1 zur BVO1) erhöhen.
+- a) im 1. – 4. Amtsjahr
+- b) nach vier Amtsjahren
+- c) nach acht Amtsjahren
+- d) nach zwölf Amtsjahren
+- e) nach sechzehn Amtsjahren
 
-1)
+des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^8].
 
-bGS 142.211
-bGS 142.211.1
-3)
-vgl. Art. 49 PG
-2)
+<sup>2</sup> Die Jahresbesoldung der Vizepräsidenten und Vizepräsidentinnen des Obergerichtes beträgt bei vollem Pensum
 
-2
+- a) im 1.–4. Amtsjahr
+- b) nach vier Amtsjahren
+- c) nach acht Amtsjahren
+- d) nach zwölf Amtsjahren
+- e) nach sechzehn Amtsjahren
 
-989
+des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^9].
 
-Art. 12
+###### Art. 6 Frühere Tätigkeiten
 
-Anstellung und Besoldung
+<sup>1</sup> Bei der Anfangseinstufung wird eine frühere Tätigkeit in einem Gerichtspräsidium einer vergleichbaren gerichtlichen Instanz berücksichtigt.
 
-145.12
+<sup>2</sup> Die Anfangseinstufung wird von der Justizkommission abschliessend festgelegt.
 
-Spesen
+# (3.) III. Entschädigungen an nebenamtliche Richter und Richterinnen sowie an Mitglieder der Schlichtungsstellen
 
-Für Spesen gilt das Reglement über die Entschädigung von Inkonvenienzen,
-Spesen, Pikettdienst und ausserordentliche Arbeitszeit (REIS)1).
+###### Art. 7 Taggelder
 
-Art. 14
-Das Personalgesetz von Appenzell Ausserrhoden mit seinen Ausführungsbestimmungen gilt für die Gerichtspräsidentinnen und -präsidenten sinngemäss, soweit diese Verordnung keine Ausnahmen vorsieht und soweit deren
-Anwendung die richterliche Unabhängigkeit nicht beeinträchtigen kann.
+<sup>1</sup> Die nebenamtlichen Richter und Richterinnen beziehen für Gerichts- und Kommissionssitzungen folgende Taggelder:
 
-Art. 16
-Die Richterinnen und Richter beziehen folgende Jahresentschädigungen:
-a) Oberrichter/in
-Fr. 5000.–
-b) Verwaltungsrichter/in
-Fr. 5000.–
-c) Kantonsrichter/in
-Fr. 4000.–
-d) Jugendrichter/in
-Fr. 900.–
-e) Mitglieder der Aufsichtsbehörde für Sch + K
-Fr. 700.–
-f) Mitglieder der Justizaufsichtskommission
-Fr. 700.–
-Jugendrichterinnen und Jugendrichter werden für Betreuungsaufgaben gemäss den Artikeln 17 und 18 dieser Verordnung entschädigt.
+- a) Ganzer Tag
+- b) Halber Tag
 
-Art. 17
-Die nebenamtlichen Richterinnen und Richter beziehen für Gerichts- und
-Kommissionssitzungen folgende Taggelder:
-Ganzer Tag
-Fr. 250.–
-Halber Tag
-Fr. 125.–
+<sup>2</sup> Die Mitglieder der Schlichtungsstellen beziehen für Kommissionssitzungen folgende Taggelder:
 
-Art. 18
+- a) Ganzer Tag
+- b) Halber Tag
 
-Spesen
+<sup>3</sup> Die Präsidenten und Präsidentinnen der Schlichtungsstellen beziehen für Kommissionssitzungen folgende Taggelder:
 
-Die nebenamtlichen Richterinnen und Richter haben Anspruch auf Spesen
-nach dem Reglement über die Entschädigung von Inkonvenienzen, Spesen,
-Pikettdienst und ausserordentliche Arbeitszeit (REIS)1).
-1)
+- a) Ganzer Tag
+- b) Halber Tag
 
-bGS 142.211.1
+###### Art. 8 Jahresentschädigungen
 
-3
+<sup>1</sup> Richter und Richterinnen beziehen folgende Jahresentschädigungen:
 
-145.12
+- a) Oberrichter, Oberrichterin
+- b) Kantonsrichter, Kantonsrichterin
+- c) Mitglieder der Aufsichtsbehörde für Schuldbetreibung und Konkurs
 
-Anstellung und Besoldung
+###### Art. 9 Nebenamtliche Einzelrichter und Einzelrichterinnen, Fachrichter und Fachrichterinnen
 
-989
+<sup>1</sup> Nebenamtliche Stellvertreter und Stellvertreterinnen der Einzelrichter und Einzelrichterinnen des Kantons- und Obergerichtes und Fachrichter oder Fachrichterinnen haben Anspruch auf Entschädigung nach Zeitaufwand.
 
-Art. 19
-Der Regierungsrat kann die Entschädigungen nach Art. 15 und 16 dieser Verordnung periodisch der Teuerung anpassen.
+<sup>2</sup> Der Stundenansatz beträgt Fr. 100.– (exkl. allfällige MWST).
 
-II.
-Diese Änderung trittt am 1. Januar 2008 in Kraft.
+###### Art. 10 Anpassung an veränderte Lebenskosten
 
-4
+<sup>1</sup> Die Entschädigungen gemäss Art. 3 und 7–9 werden durch die Justizkommission regelmässig überprüft. Die Justizkommission erstattet dem Kantonsrat Bericht und stellt bei Bedarf Antrag.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 11 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 12. Mai 2003 über die Anstellung und Besoldung von Gerichtspräsidentinnen und -präsidenten sowie über die Entschädigung an nebenamtliche Richterinnen und Richter[^10]wird aufgehoben.
+
+###### Art. 12 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 30. Oktober 2006 über die Pensionskasse von Appenzell Ausserrhoden[^11] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+###### Art. 13 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^12]
+
+Lf. Nr. / Abl. 1174
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 13.09.2010 | 01.01.2011 | Erlass | Erstfassung | 1174 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 13.09.2010 | 01.01.2011 | Erstfassung | 1174 |
+
+[^1]: KV (bGS 111.1)
+[^2]: PG (bGS 142.21)
+[^3]: REIS (bGS 142.211.1)
+[^4]: Art. 210 ff. Zivilprozessordnung (ZPO; SR 272)
+[^5]: Art. 208 Zivilprozessordnung (ZPO; SR 272)
+[^6]: Art. 209 Zivilprozessordnung (ZPO; SR 272)
+[^7]: BVO (bGS 142.211)
+[^8]: BVO (bGS 142.211)
+[^9]: BVO (bGS 142.211)
+[^10]: bGS 145.12; lf. Nr. 835; Abl. 2003, S. 586
+[^11]: bGS 142.213
+[^12]: 1. Januar 2011 (RRB vom 21. Dezember 2010; Abl. 2010, S. 1579)
