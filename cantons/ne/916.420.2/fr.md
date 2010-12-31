@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.420.2"
 title: "Règlement concernant les équipes d'intervention en cas d'épizooties hautement contagieuses"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62859/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11935"
 format: "pdf"
 ---
@@ -19,11 +19,13 @@ concernant les équipes d'intervention
 en cas d'épizooties hautement contagieuses
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
-vu l'ordonnance sur les épizooties (OFE), du 27 juin 19952);
+2)
+vu l'ordonnance sur les épizooties (OFE), du 27 juin 1995 ;
 vu le préavis du vétérinaire cantonal;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
@@ -54,22 +56,17 @@ Equipes
 d'intervention
 1. Nombre
 
-Art. 4
-pied.
-
-1
-
-Pour l'ensemble du canton, deux équipes d'intervention sont mises sur
-
+Art. 4 1Pour l'ensemble du canton, deux équipes d'intervention sont mises
+sur pied.
 2
 
 En cas de besoin, il peut être fait appel à des équipes d'autres cantons.
 
 2. Membres
 
-Art. 5 1Les membres des équipes peuvent remplir leurs fonctions dès l'âge de
-18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme physique
-et leur santé le permettent.
+Art. 54) 1Les membres des équipes peuvent remplir leurs fonctions dès l'âge
+de 18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme
+physique et leur santé le permettent.
 2
 
 Ils doivent être domiciliés dans le canton.
@@ -77,14 +74,18 @@ Ils doivent être domiciliés dans le canton.
 3
 
 Les membres de ces équipes sont désignés par le chef du département.
+o
 
-FO 1996 No 97
+FO 1996 N 97
 1)
 RS 916.40
 2)
 RS 916.401
 3)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4)
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
 
 1
 
@@ -98,8 +99,8 @@ métiers adéquates (bouchers, équarrisseurs, ouvriers d'abattoirs, etc.).
 
 Les membres des équipes d'intervention peuvent être libérés de leurs
 fonctions par le chef du département, moyennant demande écrite, dûment
-motivée et adressée au moins 3 mois à l'avance au service vétérinaire
-cantonal (ci-après: le service).
+motivée et adressée au moins 3 mois à l'avance au service de la
+consommation et des affaires vétérinaires (ci-après: le service).
 6
 
 Tout membre d'équipe ne donnant pas satisfaction peut être démis de ses
@@ -133,7 +134,9 @@ auxiliaires. Ils sont fournis:
 – à défaut, par la collectivité publique compétente.
 Equipement
 
-Art. 7 1Le service est chargé d'acquérir l'équipement
+1
+
+Art. 7 Le service est chargé d'acquérir l'équipement
 conformément aux directives de l'Office vétérinaire fédéral.
 
 d'intervention,
@@ -210,8 +213,10 @@ En cas d'épizootie
 et d'exercices
 pratiques
 
-Art. 13 1En cas d'épizootie hautement contagieuse, les membres des équipes
-d'intervention doivent être immédiatement mobilisables, sur ordre du
+1
+
+Art. 13 En cas d'épizootie hautement contagieuse, les membres des
+équipes d'intervention doivent être immédiatement mobilisables, sur ordre du
 vétérinaire cantonal, et se tenir à la disposition de ce dernier, sauf en cas de
 maladie, accident ou autre empêchement majeur.
 2
@@ -244,60 +249,67 @@ CHAPITRE 7
 Indemnisation
 En général
 
-Art. 15 Les membres de l'équipe d'intervention sont indemnisés comme suit:
+Art. 155) Les membres de l'équipe d'intervention sont indemnisés comme
+suit:
 1. Vacations pour les travaux indemnisés en fonction du temps:
-– chef d'équipe ......................................................
-– autres membres de l'équipe ...............................
-– auxiliaires ...........................................................
+– chef d'équipe ....................................................
+– autres membres de l'équipe .............................
+– auxiliaires .........................................................
 
 Fr.
 Fr.
 Fr.
 
-50.– / par heure
-30.– / par heure
-20.– / par heure
+65.– / par heure
+35.– / par heure
+25.– / par heure
 
 2. Cours de formation et exercices:
-– par journée ....................................................................
-– par demi-journée ...........................................................
+5)
 
-Fr.
-Fr.
+er
 
-120.–
-60.–
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
 
-y compris frais de déplacement.
 3
 
 916.420.2
+– par journée ..................................................................
+– par demi-journée .........................................................
+
+Fr.
+Fr.
+
+150.–
+100.–
+
+y compris frais de déplacement.
 Vétérinaire officiel
 
 Art. 16 Le vétérinaire officiel requis en cas d'épizootie hautement
-contagieuse est rémunéré conformément à l'arrêté fixant le tarif des indemnités
-versées aux vétérinaires requis pour la lutte contre les épizooties, du 4 mars
-19914).
+contagieuse est rémunéré conformément à l'arrêté fixant le tarif des
+indemnités versées aux vétérinaires requis pour la lutte contre les épizooties,
+du 4 mars 19916).
 
 Perte de gain
 
-Art. 17 Les employeurs des membres salariés de l'équipe d'intervention ainsi
-que les membres indépendants peuvent adresser une demande d'indemnité
-compensatoire au service, qui en arrêtera le montant en appliquant par
-analogie la loi fédérale sur le régime des allocations pour perte de gain en
-faveur des personnes servant dans l'armée ou dans la protection civile, du 25
-septembre 19525).
+Art. 177) Les employeurs des membres salariés de l'équipe d'intervention
+ainsi que les membres indépendants peuvent adresser une demande
+d'indemnité compensatoire au service, qui en arrêtera le montant en
+appliquant par analogie la loi fédérale sur les allocations pour perte de gain en
+cas de service et de maternité (LAPG), du 25 septembre 19528).
 
 Absence de
 rémunération
 
-Art. 18 1Le détenteur des animaux sous séquestre, son personnel et le
+Art. 189) 1Le détenteur des animaux sous séquestre, son personnel et le
 personnel mis à disposition par la collectivité publique concernée ne sont pas
 rémunérés pour leur aide.
 2
 
-Les fonctionnaires cantonaux ne sont pas rémunérés spécialement pour leurs
-prestations dans le cadre d'une intervention ou lors des cours de formation.
+Les titulaires de fonction publique ne sont pas rémunérés spécialement pour
+leurs prestations dans le cadre d'une intervention ou lors des cours de
+formation.
 Indemnité de
 déplacement
 
@@ -325,10 +337,16 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
+6)
+7)
+8)
+9)
 
 4
 
 RSN 916.421.32; actuellement A du 21 octobre 1998 (FO 1998 N° 82)
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
 RS 834.1
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
