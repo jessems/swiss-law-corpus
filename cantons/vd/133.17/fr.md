@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.17"
 title: "LOI sur les dossiers de police judiciaire"
 lang: "fr"
-version: "2005-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5934993e-ed64-40a2-93e8-dacfa8861745/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/43ee8b72-0efd-4412-9ccf-0715bd1f5817/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19101"
 format: "portal-html"
 ---
@@ -43,7 +43,7 @@ décrète
 
 <sup>1</sup> Les informations doivent être exactes et mises à jour.
 
-<sup>2</sup> Les informations inexactes seront corrigées, celles qui sont périmées éliminées. Seront notamment éliminées les informations concernant les mineurs qui n'ont pas fait l'objet de la mesure prévue à l'article 91, chiffre 2 CP si, au bout de dix ans, aucune nouvelle information n'a été recueillie sur leur compte.
+<sup>2</sup> Les informations inexactes seront corrigées, celles qui sont périmées éliminées.
 
 ###### Art. 4 Utilisation
 
@@ -81,13 +81,13 @@ décrète
 
 <sup>2</sup> Le droit d'obtenir des renseignements peut être limité, suspendu ou refusé si un intérêt public prépondérant l'exige. Il en va de même si la communication des renseignements est contraire à des intérêts prépondérants ou légitimes de tiers ou de la personne concernée elle-même.
 
-<sup>3</sup> Les dispositions du Code de procédure pénale sur l'enquête sont réservées.
+<sup>3</sup> Les dispositions du Code de procédure pénale[^8] sur l'enquête sont réservées.
 
-###### Art. 8b Autorités compétentes[^8]
+###### Art. 8b Autorités compétentes[^9]
 
 <sup>1</sup> Hors procédure pénale, la demande de renseignements est traitée par un juge cantonal (ci-après: le juge) désigné à cet effet au début de chaque législature par le Tribunal cantonal.
 
-###### Art. 8c Procédure[^9]
+###### Art. 8c Procédure[^10]
 
 <sup>1</sup> La demande de renseignements est adressée au juge.
 
@@ -99,7 +99,7 @@ décrète
 
 <sup>5</sup> Le juge communique par écrit sa décision à la personne qui a demandé des renseignements et à la police. En cas d'acceptation, il lui fait transmettre par écrit les renseignements personnels qui la concernent. En cas de refus, il en indique brièvement les motifs. Sa décision est définitive.
 
-###### Art. 8d Droit de rectification[^10]
+###### Art. 8d Droit de rectification[^11]
 
 <sup>1</sup> Celui qui apprend qu'une information inexacte le concernant figure dans un dossier de police judiciaire peut en demander la rectification.
 
@@ -113,19 +113,19 @@ décrète
 
 <sup>6</sup> Le juge renseigne le requérant sur les mesures qu'il a ordonnées. Sa décision est définitive.
 
-###### Art. 8e Emolument[^11]
+###### Art. 8e Emolument[^12]
 
 <sup>1</sup> La procédure est gratuite.
 
 <sup>2</sup> Le juge peut toutefois mettre à la charge du requérant un émolument de 50 à 150 francs en cas de renouvellement abusif d'une demande déclarée irrecevable ou rejetée.
 
-###### Art. 8f Données non pertinentes ou inadéquates[^12]
+###### Art. 8f Données non pertinentes ou inadéquates[^13]
 
 <sup>1</sup> Les articles 8b à 8e s'appliquent par analogie à la radiation des données non pertinentes ou inadéquates (art. 2).
 
 # Chapitre III Communication de renseignements
 
-###### Art. 9 Destinataire[^13]
+###### Art. 9 Destinataire[^14]
 
 <sup>1</sup> Le commandement de la police cantonale est autorisé à renseigner:
 
@@ -152,7 +152,7 @@ décrète
 
 <sup>1</sup> Les renseignements sont communiqués à titre confidentiel et ne peuvent être utilisés qu'aux fins pour lesquelles leur transmission a été autorisée. Ces renseignements ne peuvent pas être enregistrés dans un autre fichier.
 
-# Chapitre IV …[^14]
+# Chapitre IV …[^15]
 
 # Chapitre V Disposition finale
 
@@ -167,11 +167,11 @@ décrète
 [^5]: Historique: Modif. 1 du 22.05.1989 (Modification Art. 7; entrée en vigueur au 25.07.1989)
 [^6]: Historique: Modif. 1 du 22.05.1989 (Modification Al. 1; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1; entrée en vigueur au 01.09.2023; Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
 [^7]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8a; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification tArt; entrée en vigueur au 01.09.2023; Introduction Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^8]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8b; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Modification Al. 1; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^9]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8c; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Modification Al. 1,3; entrée en vigueur au 01.09.2023; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2023; Modification Al. 5; entrée en vigueur au 01.09.2023; Introduction Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^10]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8d; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Modification tArt; entrée en vigueur au 01.09.2023; Modification Al. 1,6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^11]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8e; entrée en vigueur au 25.07.1989)
-[^12]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8f; entrée en vigueur au 25.07.1989)
-[^13]: Historique: Modif. 2 du 18.01.2005 (Modification Al. 1 a; entrée en vigueur au 01.05.2005)
-[^14]: Historique: Modif. 1 du 22.05.1989 (Abrogation ; entrée en vigueur au 25.07.1989)
-[^15]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^8]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^9]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8b; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Modification Al. 1; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^10]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8c; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Modification Al. 1,3; entrée en vigueur au 01.09.2023; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2023; Modification Al. 5; entrée en vigueur au 01.09.2023; Introduction Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^11]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8d; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Modification tArt; entrée en vigueur au 01.09.2023; Modification Al. 1,6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^12]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8e; entrée en vigueur au 25.07.1989)
+[^13]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8f; entrée en vigueur au 25.07.1989)
+[^14]: Historique: Modif. 2 du 18.01.2005 (Modification Al. 1 a; entrée en vigueur au 01.05.2005)
+[^15]: Historique: Modif. 1 du 22.05.1989 (Abrogation ; entrée en vigueur au 25.07.1989)
