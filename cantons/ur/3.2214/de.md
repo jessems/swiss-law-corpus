@@ -1,23 +1,23 @@
 ---
 jurisdiction: "UR"
 number: "3.2214"
-title: "REGLEMENT über die Quellensteuer"
+title: "REGLEMENT über die Quellensteuer und das vereinfachte Abrechnungsverfahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87167/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/87168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17694"
 format: "pdf"
 ---
 
 3.2214
 REGLEMENT
-über die Quellensteuer
-(vom 9. Januar 1995 1 ; Stand am 1. Januar 2008)
+über die Quellensteuer und das vereinfachte Abrechnungsverfahren
+(vom 5. Juni 2012 1 ; Stand am 1. Januar 2011)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 139 des Gesetzes vom 17. Mai 1992 über die direkten
-Steuern (StG) 2 und Artikel 104 bzw. 139 Absatz 2 des Bundesgesetzes vom
-14. Dezember 1990 über die direkte Bundessteuer (DBG) 3 ,
+gestützt auf Artikel 43 Absatz 6 und 125 des Gesetzes vom 26. September
+2010 über die direkten Steuern (StG) 2 und Artikel 104 bzw. 139 Absatz 2
+des Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) 3 ,
 beschliesst:
 1. Kapitel:
 
@@ -27,11 +27,8 @@ Artikel 1
 
 Zweck und Geltungsbereich
 
-1 Dieses
-
-Reglement enthält Ausführungsbestimmungen zur Quellenbesteuerung im Kanton Uri. Es regelt insbesondere Organisation und Verfahren der Quellenbesteuerung.
-2 Wo dieses Reglement für Personen die männliche Form wählt, gilt es auch
-für weibliche Personen.
+Dieses Reglement führt die Vorschriften über die Quellenbesteuerung im
+Kanton Uri gemäss den Artikeln 100 ff. StG und über das vereinfachte Abrechnungsverfahren gemäss Artikel 43 StG näher aus.
 2. Kapitel:
 
 NATÜRLICHE PERSONEN MIT STEUERRECHTLICHEM
@@ -39,104 +36,81 @@ WOHNSITZ ODER AUFENTHALT IM KANTON
 
 1. Abschnitt:
 
-Steuerpflicht und Steuerberechnung
+Ermittlung der Quellensteuer
 
-Artikel 2 4
-
-Der Quellensteuer unterworfene Personen
-
-Der Quellensteuer unterliegen alle ausländischen Arbeitnehmerinnen und
-Arbeitnehmer ohne fremdenpolizeiliche Niederlassungsbewilligung mit
-steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Uri für die Einkünfte
-aus unselbstständiger Erwerbstätigkeit. Die Steuerpflicht beginnt mit der
-Aufnahme der unselbstständigen Erwerbstätigkeit und endet mit deren
-___________
-1
-
-AB vom 13. Januar 1995
-RB 3.2211
-3
-SR 642.11
-4
-Fassung gemäss RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-2
-
-1
-
-3.2214
-Aufgabe. Davon ausgenommen sind Einkünfte, die der Besteuerung nach
-Artikel 8a unterstehen.
-Artikel 3
+Artikel 2
 
 Steuerbare Leistungen
 
-1 Zu den Einkünften aus unselbständiger Erwerbstätigkeit (Bar- und Natural-
+Überwälzt die Schuldnerin oder der Schuldner der steuerbaren Leistung die
+Quellensteuer nicht auf die steuerpflichtige Person, erbringt sie oder er damit eine zusätzliche Leistung. Diese Leistung ist zum Bruttolohn zu rechnen.
+Artikel 3
 
-leistungen) gehören insbesondere auch sämtliche Lohnzulagen, wie Familien- und Kinderzulagen, Leistungsprämien, Überzeit-, Ferien- und Feiertagsentschädigungen, Baustellenzulagen sowie Weg- und Versetzungsentschädigungen, sofern sie nicht reinen Spesenersatz darstellen.
-2 Naturalleistungen (Verpflegung und Unterkunft) und Trinkgelder sind in der
-Regel nach den Ansätzen der eidgenössischen Alters- und Hinterlassenenversicherung zu bewerten.
-3 Der Quellensteuer unterworfen sind ebenso alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie
-aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren
-Stelle tretende Kapitalleistungen.
-Artikel 4
-
-Steuertarif auf Erwerbseinkommen
+Steuertarif auf Erwerbseinkünften
 
 1 Der Steuerabzug an der Quelle richtet sich nach den Tarifen:
 
 a) für alleinstehende Steuerpflichtige (Tarif A);
-b) für verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende
-Alleinverdiener, in eingetragener rechtlich und tatsächlich ungetrennter
-Partnerschaft lebende Alleinverdiener sowie verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit minderjährigen oder
-in der beruflichen Ausbildung stehenden Kindern oder mit unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und
-deren Unterhalt zur Hauptsache bestreiten (Tarif B); 5
-c) für verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende
-Ehegatten, die beide hauptberuflich erwerbstätig sind sowie eingetragene Partner in rechtlich und tatsächlich ungetrennter Partnerschaft, die
-beide hauptberuflich erwerbstätig sind (Tarif C); 6
-d) für im Nebenerwerb tätige Steuerpflichtige (Tarif D).
-2 Der Regierungsrat erlässt für den ganzen Kanton einheitliche Pauschaltarife gemäss Absatz 1 für die Staats-, Gemeinde-, Kirchen- und direkte
-Bundessteuer.
-3 Wird eine steuerpflichtige Person von mehreren Arbeitgebern entlöhnt, so
-ist der Steuersatz des Gesamteinkommens massgebend. Stellt sich heraus,
 ___________
-5
-
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-6
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
+1
 2
+3
+
+AB vom 22. Juni 2012
+RB 3.2211
+SR 642.11
+
+1
 
 3.2214
-dass die Quellenbesteuerung ungenügend war, wird der Mehrbetrag dem
-Steuerpflichtigen durch die Einwohnergemeinde direkt in Rechnung gestellt.
-4 Die Steuer wird von den Bruttoeinkünften berechnet.
-5 Ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können die Verwaltung der Einwohnergemeinde ersuchen,
-ihnen nachträglich die Abzüge zu gewähren, die nicht in den Tarifen berücksichtigt sind. Solche Gesuche sind schriftlich bis Ende März des auf die
-Fälligkeit der Leistung folgenden Kalenderjahres einzureichen. Zuviel bezahlte Steuern werden zinslos zurückbezahlt. Artikel 175 StG wird sinngemäss angewendet. 7
-Artikel 5
+b) für verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende
+Alleinverdienende sowie verwitwete, getrennt lebende, geschiedene und
+ledige steuerpflichtige Personen, die mit minderjährigen oder in der beruflichen Ausbildung stehenden Kindern oder mit unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten (Tarif B);
+c) für Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende
+Ehegatten, die beide hauptberuflich erwerbstätig sind (Tarif C);
+d) für im Nebenerwerb tätige steuerpflichtige Personen (Tarif D).
+2 Die Finanzdirektion erlässt für den ganzen Kanton einheitliche Pauschaltarife für die Kantons-, Gemeinde-, Kirchen- und direkte Bundessteuer.
+3 Wird eine steuerpflichtige Person von mehreren Arbeitgeberinnen oder
+Arbeitgebern entlöhnt, so ist der Steuersatz des Gesamteinkommens massgebend. Stellt sich heraus, dass die Quellenbesteuerung ungenügend war,
+wird der Mehrbetrag der steuerpflichtigen Person durch das zuständige
+Gemeindesteueramt direkt in Rechnung gestellt.
+4 Ausländische Arbeitnehmerinnen und Arbeitnehmer mit steuerrechtlichem
+Wohnsitz oder Aufenthalt im Kanton können das zuständige Gemeindesteueramt ersuchen, ihnen nachträglich die Abzüge zu gewähren, die in den
+Tarifen nicht berücksichtigt sind. Solche Gesuche sind schriftlich bis Ende
+März des auf die Fälligkeit der Leistung folgenden Kalenderjahrs einzureichen.
+Artikel 4
 
 Steuertarif auf Ersatzeinkünften
 
-1 Ersatzeinkünfte werden nach dem entsprechenden Tarif gemäss Artikel 4
+1 Ersatzeinkünfte werden nach dem entsprechenden Tarif gemäss Artikel 3
 
 Absatz 1 an der Quelle wie folgt besteuert:
 a) Kapitalabfindungen für wiederkehrende Leistungen unter Berücksichtigung der Erwerbseinkünfte zu dem Steuersatz, der sich ergäbe, wenn
 anstelle der einmaligen Leistung eine entsprechende jährliche Leistung
 ausbezahlt würde;
-b) Taggelder und übrige Ersatzeinkünfte, die der Arbeitgeber ausbezahlt,
-zusammen mit den Arbeitseinkünften;
+b) Taggelder und übrige Ersatzeinkünfte, die die Arbeitgeberin oder der
+Arbeitgeber ausbezahlt, zusammen mit den Arbeitseinkünften;
 c) Taggelder und übrige Ersatzeinkünfte, die der Versicherer direkt dem
 Versicherten ausrichtet. Absatz 2 bleibt vorbehalten.
-2 Zum Satz von 11 Prozent (Staats-, Gemeinde- und Kirchensteuern) werden Taggelder und übrige Ersatzeinkünfte an der Quelle besteuert, die der
-Versicherer nicht nach Massgabe des versicherten Verdienstes ausrichtet
-oder die neben ein allfälliges Erwerbseinkommen treten können.
+2 Zum Satz von 16 Prozent (Kantons-, Gemeinde- und direkte Bundessteuer) werden Taggelder und übrige Ersatzeinkünfte an der Quelle besteuert,
+die der Versicherer nicht nach Massgabe des versicherten Verdiensts ausrichtet oder die neben ein allfälliges Erwerbseinkommen treten können.
 3 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der
 Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren
-Leistung. 8
+Leistung.
+
+2
+
+3.2214
+Artikel 5
+
+Besondere Berufskosten von Expatriates
+
+1 Vorübergehend in der Schweiz tätige leitende angestellte Spezialistinnen
+
+und Spezialisten (Expatriates) können besondere Berufskosten in Abzug
+bringen.
+2 Die bundessteuerliche Expatriates-Verordnung vom 3. Oktober 2000 findet
+sinngemäss Anwendung.
 2. Abschnitt:
 
 Vorbehalt der ordentlichen Veranlagung
@@ -147,130 +121,87 @@ Nachträgliche ordentliche Veranlagung
 
 1 Übersteigen die dem Steuerabzug an der Quelle unterworfenen Bruttoein-
 
-künfte der steuerpflichtigen Person oder ihres Ehegatten oder eingetragenen Partners, die in rechtlich und tatsächlich ungetrennter Ehe oder in
-rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben, in
-einem Kalenderjahr den Betrag von 120 000 Franken, so wird eine nach___________
-7
+künfte der steuerpflichtigen Person oder ihrer oder ihrem in ungetrennter
+Ehe lebenden Ehegattin oder Ehegatten in einem Kalenderjahr den Betrag
+von 120 000 Franken, wird eine nachträgliche ordentliche Veranlagung
+durchgeführt. Die an der Quelle abgezogenen Steuern werden zinslos angerechnet. Die nachträgliche ordentliche Veranlagung wird auch beibehalten,
+wenn die vorerwähnte Limite vorübergehend oder dauernd unterschritten
+wird. Der Abzug an der Quelle bleibt als Sicherungssteuer bestehen.
+2 Im Falle einer nachträglichen ordentlichen Veranlagung kann auf die Erhebung der Quellensteuer verzichtet werden, wenn die Arbeitgeberin oder
+der Arbeitgeber hinreichende Sicherheit für die Bezahlung der geschuldeten
+Steuern bietet.
+Artikel 7
 
-Eingefügt durch RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-8
-Eingefügt durch RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
+Wechsel zwischen Quellensteuer und
+ordentlicher Veranlagung
+
+1 Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person,
+
+die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt,
+unterliegen bisher der Quellensteuer unterworfene Personen ab Beginn des
+folgenden Monats der ordentlichen Veranlagung.
+2 Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einer oder
+einem Ehegattin oder Ehegatten, die oder der das Schweizer Bürgerrecht
+oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmerinnen und Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats dem
+Steuerabzug an der Quelle.
+3 Wenn ein Einkommen in der gleichen Steuerperiode zunächst der Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, hat der Übergang von der einen zur anderen Besteuerungsart dieselben Folgen, wie wenn die steuerpflichtige Person ihren Wohnsitz ins Ausland verlegt oder in der Schweiz Wohnsitz begründet.
 
 3
 
 3.2214
-trägliche ordentliche Veranlagung durchgeführt. Die an der Quelle abgezogenen Steuern werden zinslos angerechnet. Die nachträgliche ordentliche
-Veranlagung wird auch beibehalten, wenn die vorerwähnte Limite vorübergehend oder dauernd unterschritten wird. Der Abzug an der Quelle bleibt als
-Sicherungssteuer bestehen. 9
-2 Im Falle nachträglicher ordentlicher Veranlagung gemäss Absatz 1 kann
-auf die Erhebung der Quellensteuer verzichtet werden, wenn der Arbeitgeber hinreichende Sicherheit für die Bezahlung der geschuldeten Steuer
-bietet.
-3 Die nachträgliche ordentliche Veranlagung richtet sich nach Artikel 71 ff.
-StG. 10
-Artikel 7 11
-
-Wechsel zwischen Quellensteuer
-und ordentlicher Veranlagung
-
-1 Erhält eine bisher an der Quelle besteuerte Person die Niederlassungs-
-
-bewilligung, so wird sie im ordentlichen Verfahren veranlagt:
-a) wenn sie alleinstehend ist, ab Beginn des folgenden Monats;
-b) wenn sie verheiratet ist oder in eingetragener Partnerschaft lebt, zusammen mit dem Ehegatten oder dem eingetragenen Partner ohne Niederlassungsbewilligung, ab Beginn des folgenden Monats.
-2 Heiratet eine bisher an der Quelle besteuerte Person eine Person mit
-Schweizer Bürgerrecht oder mit Niederlassungsbewilligung, oder begründet
-mit einer solchen Person eine eingetragene Partnerschaft, so wird sie ab
-Beginn des folgenden Monats im ordentlichen Verfahren veranlagt.
-3 Die Scheidung oder die Auflösung der eingetragenen Partnerschaft sowie
-die gerichtliche oder dauernde tatsächliche Trennung von einem Ehegatten
-oder eingetragenen Partner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung löst für einen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der
-Quelle aus.
-4 Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der
-Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt
-unterliegt, hat der Übergang von der einen zur anderen Besteuerungsart
-dieselben Folgen, wie wenn die steuerpflichtige Person ihren Wohnsitz ins
-Ausland verlegt oder in der Schweiz Wohnsitz begründet.
-
-___________
-9
-
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-10
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-11
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
-4
-
-3.2214
 Artikel 8
 
-Ordentliche Veranlagung für übriges Einkommen
-und Vermögen
+Ordentliche Veranlagung für übrige Einkünfte und Vermögen
 
-1 Steuerbares Einkommen, das nicht dem Steuerabzug an der Quelle unter-
+1 Einkünfte, die nicht dem Steuerabzug an der Quelle unterliegen, und Ver-
 
-liegt, und steuerbares Vermögen werden im ordentlichen Verfahren besteuert. Für die Bestimmung des Steuersatzes ist das an der Quelle besteuerte
-Einkommen mitzuberücksichtigen.
-2 Erhält die steuerpflichtige Person die Vergütungen von einem Leistungsschuldner im Ausland und werden diese nicht von einer Betriebsstätte oder
-einer festen Einrichtung in der Schweiz getragen, so wird die steuerpflichtige Person im ordentlichen Verfahren veranlagt.
-3 Die Steuerpflichtigen haben bei der Verwaltung der zuständigen Einwohnergemeinde eine Steuererklärung anzufordern und ausgefüllt einzureichen.
+mögen werden im ordentlichen Verfahren besteuert.
+2 Erhält die steuerpflichtige Person die Vergütungen von einer Leistungs-
+
+schuldnerin oder einem Leistungsschuldner im Ausland und werden diese
+nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz
+getragen, so wird die steuerpflichtige Person im ordentlichen Verfahren veranlagt.
+3 Die steuerpflichtige Person hat beim zuständigen Gemeindesteueramt
+eine Steuererklärung anzufordern und ausgefüllt einzureichen.
 3. Abschnitt:
 
-Vereinfachtes Abrechnungsverfahren 12
+Vereinfachtes Abrechnungsverfahren
 
-Artikel 8a 13
+Artikel 9
 
 Geltungsbereich
 
 Für kleine Arbeitsentgelte aus unselbstständiger Erwerbstätigkeit kann die
-Arbeitgeberin oder der Arbeitgeber die Steuer der in seinem Betrieb
-beschäftigten Arbeitnehmerinnen und Arbeitnehmer gemäss Bundesgesetz
-gegen die Schwarzarbeit in einem vereinfachten Verfahren an der Quelle
-abrechnen, sofern:
+Arbeitgeberin oder der Arbeitgeber die Steuer der im Betrieb beschäftigten
+Arbeitnehmerinnen und Arbeitnehmer gemäss Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit 4 in einem vereinfachten Verfahren an der Quelle abrechnen, sofern:
 a) der einzelne Lohn den Grenzbetrag nach Artikel 7 des Bundesgesetzes
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 14 nicht
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 5 nicht
 übersteigt;
-b) die gesamte jährliche Lohnsumme des Betriebes den zweifachen Betrag
+b) die gesamte jährliche Lohnsumme des Betriebs den zweifachen Betrag
 der maximalen jährlichen Altersrente der AHV nicht übersteigt, und
 c) die Löhne des gesamten Personals im vereinfachten Verfahren abgerechnet werden.
-Artikel 8b 15
+Artikel 10
 
 Bemessungsgrundlage
 
-Die Steuer ist auf der Grundlage der von der Arbeitgeberin oder vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttoeinkünfte und der
-Kinderzulagen zu berechnen.
-
-___________
-12
-
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-13
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-14
-SR 831.40
-15
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-
-5
-
-3.2214
-Artikel 8c 16
+Die Steuer ist auf der Grundlage der von der Arbeitgeberin oder vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttoeinkünfte und der Kinderzulagen zu berechnen.
+Artikel 11
 
 Steuersatz
 
 Die im vereinfachten Abrechnungsverfahren zu erhebende Quellensteuer
-beträgt für den Kanton und die Gemeinden total 4,5 Prozent und für die
-direkte Bundessteuer 0,5 Prozent der Bruttoeinkünfte inklusive Kinderzulagen. Damit sind die Einkommenssteuern von Bund, Kanton, Einwohnergemeinden und Landeskirchen oder deren Kirchgemeinden abgegolten.
-Artikel 8d 17
+beträgt für den Kanton und die Gemeinden total 4,5 Prozent und für die direkte Bundessteuer 0,5 Prozent der Bruttoeinkünfte inklusive Kinderzulagen. Damit sind die Einkommenssteuern von Bund, Kanton, Einwohnergemeinden und Landeskirchen oder deren Kirchgemeinden abgegolten.
+___________
+4
+5
+
+SR 822.41
+SR 831.40
+
+4
+
+3.2214
+Artikel 12
 
 Pflichten der Arbeitgeberin oder des Arbeitgebers
 
@@ -282,53 +213,49 @@ die geschuldeten Steuern periodisch abzuliefern.
 2 Wird die Steuer für steuerpflichtige Personen mit Wohnsitz oder Aufenthalt
 im Kanton Uri auf Betreibung durch die AHV-Ausgleichskasse nicht bezahlt,
 erstattet diese dem zuständigen Gemeindesteueramt Meldung.
-Artikel 8e 18
+Artikel 13
 
 Pflichten der AHV-Ausgleichskassen
 
-1 Die AHV-Ausgleichskassen erheben die Steuern und liefern die eingegan-
+1 Die AHV-Ausgleichskassen erheben die Quellensteuern im vereinfachten
 
-genen Quellensteuern nach Abzug der ihr zustehenden Bezugsprovision
-dem Gemeindesteueramt ab, in dem die steuerpflichtige Person am 31. Dezember des massgebenden Kalenderjahres ihren Wohnsitz oder Aufenthalt
-hat.
-2 Hat eine steuerpflichtige Person Wohnsitz oder Aufenthalt im Ausland,
-haben die AHV-Ausgleichskassen die eingegangenen Quellensteuern dem
-Gemeindesteueramt abzuliefern, in dem die steuerpflichtige Person am
-31. Dezember des massgebenden Kalenderjahres ihren Arbeitsort hat.
-3 Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort der
-steuerpflichtigen Person bekannt, sind die Quellensteuern dem Gemeindesteueramt abzuliefern, in dem die Arbeitgeberin oder der Arbeitgeber Sitz
+Abrechnungsverfahren.
+AHV-Ausgleichskassen haben die eingegangenen Quellensteuern
+nach Abzug der ihnen zustehenden Bezugsprovision bis spätestens Ende
+Mai des dem Kalenderjahr folgenden Jahrs dem Amt für Steuern abzuliefern. Sie erstellen dazu eine schriftliche Abrechnung.
+3 Das Amt für Steuern berechnet die Gemeindesteueranteile und überweist
+diese an die anspruchsberechtigten Gemeinden wie folgt:
+a) für Personen mit Wohnsitz oder Aufenthalt dem Gemeindesteueramt, in
+dem die steuerpflichtige Person am 31. Dezember des massgebenden
+Kalenderjahrs ihren Wohnsitz oder Aufenthalt hat;
+b) für Personen mit Wohnsitz oder Aufenthalt im Ausland dem Gemeindesteueramt, in dem die steuerpflichtige Person am 31. Dezember des
+massgebenden Kalenderjahrs ihren Arbeitsort hat;
+c) für Personen, deren Wohnsitz und Arbeitsort unbekannt ist, dem Gemeindesteueramt, in dem die Arbeitgeberin oder der Arbeitgeber Sitz
 oder Wohnsitz hat.
-4 Die AHV-Ausgleichskassen haben die eingegangenen Quellensteuern bis
-spätestens Ende Mai des dem Kalenderjahr folgenden Jahres den
-zuständigen Gemeindesteuerämtern abzuliefern. Sie erstellen dazu eine
-schriftliche Abrechnung.
-5 Die AHV-Ausgleichskasse stellt der steuerpflichtigen Person und dem Amt
+4 Die AHV-Ausgleichskasse stellt der steuerpflichtigen Person und dem Amt
 für Steuern eine Bestätigung über den Steuerabzug aus.
+2 Die
 
-___________
-16
-
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-17
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-18
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-
-6
-
-3.2214
 3. Kapitel:
 
 NATÜRLICHE UND JURISTISCHE PERSONEN
-OHNE STEUERRECHTLICHEN WOHNSITZ
-ODER AUFENTHALT IN DER SCHWEIZ
+OHNE STEUERRECHTLICHEN WOHNSITZ ODER
+AUFENTHALT IN DER SCHWEIZ
 
-Artikel 9
+Artikel 14
 
-Künstler, Sportler und Referenten
+Steuerbare Leistungen
+
+Überwälzt die Schuldnerin oder der Schuldner der steuerbaren Leistung die
+Quellensteuer nicht auf die steuerpflichtige Person, erbringt sie oder er damit eine zusätzliche Leistung. Diese Leistung ist zum Bruttolohn zu rechnen.
+
+5
+
+3.2214
+Artikel 15
+
+Künstlerinnen, Künstler, Sportlerinnen, Sportler,
+Referentinnen und Referenten
 
 1 Als Tageseinkünfte gelten die Bruttoeinkünfte einschliesslich aller Zulagen
 
@@ -338,207 +265,189 @@ Zahl der Auftritts- und Probetage.
 schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
 3 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent
 der Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
-4 Naturalleistungen werden in der Regel nach den für die eidgenössische
-Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-5 Die Steuer (Staats-, Gemeinde- und Kirchensteuern) richtet sich nach
-Artikel 130 StG.
-Artikel 10
+4 Die Quellensteuer beträgt 15 Prozent der Tageseinkünfte für den Kanton
+und die Gemeinden, zuzüglich direkte Bundesteuer gemäss Artikel 92 Absatz 2 DBG.
+Artikel 16
 
-Verwaltungsräte
+Mitglieder des Verwaltungsrats
 
 1 Als
 
 steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller
 Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die
 nicht der steuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
-2 Die Steuer (Staats-, Gemeinde- und Kirchensteuern) beträgt 20 Prozent
-der Bruttoeinkünfte.
-Artikel 11
+2 Die Quellensteuer für den Kanton, die Gemeinden und die direkte Bundessteuer beträgt 20 Prozent der Bruttoeinkünfte.
+Artikel 17
 
-Hypothekargläubiger
+Hypothekargläubigerinnen und -gläubiger
 
 1 Als steuerbare Einkünfte gelten die Bruttoeinkünfte. Dazu gehören auch
 
 Zinsen, die nicht der steuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
-2 Die Steuer (Staats-, Gemeinde- und Kirchensteuern) beträgt 12 Prozent
-der Bruttoeinkünfte. 19
-Artikel 12
+2 Die Quellensteuer für den Kanton, die Gemeinden und die direkte Bundessteuer beträgt 18 Prozent der Bruttoeinkünfte.
+Artikel 18
 
-Im Ausland wohnhafte Empfänger von Renten
+Im Ausland wohnhafte Empfängerinnen und Empfänger
+von Renten
 
 1 Soweit keine abweichende staatsvertragliche Regelung besteht, unterlie-
 
-gen die Renten nach den Artikeln 133 und 134 StG der Quellensteuer.
+gen die Renten nach den Artikeln 110 und 111 StG der Quellensteuer.
 2 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern
 
-Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung
-___________
-19
+Vertragsstaat zusteht, so hat sich die Schuldnerin oder der Schuldner der
+steuerbaren Leistung den ausländischen Wohnsitz der Empfängerin oder
+des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu
+überprüfen.
+3 Die Quellensteuer für den Kanton, die Gemeinden und die direkte Bundessteuer beträgt 16 Prozent der Rente.
+6
 
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
+3.2214
+Artikel 19
+
+Im Ausland wohnhafte Empfängerinnen und Empfänger
+von Kapitalleistungen
+
+1 Kapitalleistungen aus öffentlich-rechtlichem und privatrechtlichem Arbeits-
+
+verhältnis gemäss den Artikeln 110 und 111 StG unterliegen, ungeachtet
+der staatsvertraglichen Regelung, immer der Quellensteuer.
+2 Die Quellensteuer wird nach Artikel 45 Absatz 2 StG und Artikel 38 Absatz
+2 DBG berechnet.
+4. Kapitel:
+
+ORGANISATION UND VERFAHREN
+
+Artikel 20
+
+Einheitliches Verfahrensrecht
+
+Bei einem streitigen Quellensteuerabzug richtet sich das Verfahren auch
+hinsichtlich der direkten Bundessteuer nach den für die Anfechtung und
+Überprüfung einer Verfügung über kantonalrechtliche Quellensteuern
+massgebenden kantonalen Verfahrensvorschriften.
+Artikel 21
+
+Mitwirkung anderer Behörden
+
+Die Behörden, insbesondere das Amt für Arbeit und Migration, sind verpflichtet, dem zuständigen Gemeindesteueramt nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
+Artikel 22
+
+Pflichten der Schuldnerin oder des Schuldners
+der steuerbaren Leistung
+
+Die Schuldnerin oder der Schuldner der steuerbaren Leistung sind verpflichtet, sämtliche zur richtigen Steuererhebung notwendigen Massnahmen zu
+treffen, insbesondere:
+a) vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht und
+den anwendbaren Tarif festzustellen;
+b) dem zuständigen Gemeindesteueramt innert zehn Tagen sämtliche bei
+ihm ein- und austretenden ausländischen Arbeitskräfte sowie deren
+Wohnsitzwechsel zu melden;
+c) dem zuständigen Gemeindesteueramt innert zehn Tagen sämtliche Ausfalltage infolge Unfall, Krankheit und Arbeitslosigkeit, soweit sie oder er
+für diesbezügliche Lohnausfallentschädigungen nicht Schuldnerin oder
+Schuldner der Quellensteuer ist, zu melden;
+d) den Steuerbezug auch vorzunehmen, wenn die steuerpflichtige Person
+in einem andern Kanton der Besteuerung unterliegt;
+e) dem zuständigen Gemeindesteueramt jährlich die der nachträglichen,
+ordentlichen Veranlagung unterliegenden steuerpflichtigen Personen zu
+melden.
 
 7
 
 3.2214
-den ausländischen Wohnsitz des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprüfen.
-3 Die Steuer (Staats-, Gemeinde- und Kirchensteuern) beträgt 8 Prozent der
-Bruttoeinkünfte. 20
-Artikel 13
+Artikel 23
 
-Im Ausland wohnhafte Empfänger von Kapitalleistungen
+Pflichten der steuerpflichtigen Person
+
+1 Die steuerpflichtige Person hat dem zuständigen Gemeindesteueramt so-
+
+wie der Schuldnerin oder dem Schuldner der steuerbaren Leistung über die
+für die Erhebung der Quellensteuern massgebenden Verhältnisse mündlich
+oder schriftlich Auskunft zu erteilen.
+2 Die steuerpflichtige Person kann vom zuständigen Gemeindesteueramt
+zur Nachzahlung von zu wenig abgezogenen Quellensteuern verpflichtet
+werden, im Falle von Artikel 3 Absatz 3 sowie, wenn ein Nachbezug bei der
+Schuldnerin oder beim Schuldner nicht möglich ist.
+Artikel 24
+
+Doppelbesteuerungsabkommen
 
 1 Kapitalleistungen
 
-gemäss Artikel 134 StG sowie Kapitalleistungen aus
-öffentlich-rechtlichem Arbeitsverhältnis im Sinne von Artikel 133 StG unterliegen ungeachtet der staatsvertraglichen Regelung immer der Quellensteuer.
-2 Die Steuer (Staats-, Gemeinde- und Kirchensteuern) wird nach Artikel 50
-Absatz 2 StG berechnet.
-4. Kapitel:
-
-PFLICHTEN UND AUFGABEN
-
-Artikel 14
-
-Pflichten des Schuldners der steuerbaren Leistung
-
-1 Der Schuldner der steuerbaren Leistung, insbesondere der Arbeitgeber, ist
-
-zu folgenden Vorkehrungen verpflichtet. Er
-a) stellt vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht
-und den anwendbaren Tarif fest;
-b) meldet der Verwaltung der zuständigen Einwohnergemeinde innert 10
-Tagen sämtliche bei ihm ein- und austretenden ausländischen Arbeitskräfte sowie deren Wohnsitzwechsel;
-c) meldet der Verwaltung der zuständigen Einwohnergemeinde innert 10
-Tagen sämtliche Ausfalltage infolge Unfall, Krankheit und Arbeitslosigkeit, soweit er für diesbezügliche Lohnausfallentschädigungen nicht
-Schuldner der Quellensteuer ist;
-d) ist verpflichtet, die eingeforderten Quellensteuern mit der Verwaltung der
-zuständigen Einwohnergemeinde quartalsweise abzurechnen und abzuliefern. Abrechnung und Ablieferung haben innert 30 Tagen nach Quartalsende zu erfolgen;
-e) ist verpflichtet, den Steuerbezug auch vorzunehmen, wenn der Steuerpflichtige in einem andern Kanton der Besteuerung unterliegt;
-f) meldet der Verwaltung der zuständigen Einwohnergemeinde jährlich die
-der nachträglichen, ordentlichen Veranlagung unterliegenden Steuerpflichtigen.
-2 Bei verspäteter Ablieferung der Quellensteuer hat der Schuldner der steuerbaren Leistung einen Verzugszins nach Artikel 198 StG zu entrichten.
-___________
-20
-
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-
-8
-
-3.2214
-Artikel 15
-
-Pflichten des Steuerpflichtigen
-
-1 Der Steuerpflichtige hat der zuständigen Einwohnergemeinde sowie dem
-
-Schuldner der steuerbaren Leistung über die für die Erhebung der Quellensteuern massgebenden Verhältnisse mündlich oder schriftlich Auskunft zu
-erteilen.
-2 Der Steuerpflichtige kann von der zuständigen Einwohnergemeinde zur
-Nachzahlung von zuwenig abgezogenen Quellensteuern verpflichtet werden, im Falle von Artikel 4 Absatz 3 hievor sowie, wenn ein Nachbezug
-beim Schuldner nicht möglich ist.
-Artikel 16
+aus Einrichtungen der beruflichen Vorsorge oder aus
+anerkannten Formen der gebundenen Selbstvorsorge sind auch um die
+Quellensteuer zu kürzen, wenn sie auf Grund eines Doppelbesteuerungsabkommens im Wohnsitzstaat steuerbar sind.
+2 Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten
+Formen der gebundenen Selbstvorsorge sind nur um die Quellensteuer zu
+kürzen, wenn nicht ein Doppelbesteuerungsabkommen das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis
+dem ausländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben,
+wenn und solange der Wohnsitz in diesem Staat von der Empfängerin oder
+vom Empfänger der steuerbaren Leistung nachgewiesen wird.
+3 Im Übrigen sind die Schuldnerin oder der Schuldner der steuerbaren Leistung zur ungekürzten Auszahlung oder Gutschrift von Leistungen nach den
+Artikeln 107 bis 109 StG ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im Kanton befreit.
+Artikel 25
+1 Ist
 
 Interkantonale und interkommunale Verhältnisse
 
-1 Ist
+die der Quellensteuer unterliegende Person nicht im Kanton steuerpflichtig, überweist das Amt für Steuern bzw. das zuständige Gemeindesteueramt die eingegangenen Steuererträge der Steuerbehörde des zur
+Besteuerung befugten Kantons.
+2 Steuerpflichtige Personen mit ausserkantonaler Schuldnerin oder ausserkantonalem Schuldner der steuerbaren Leistung unterliegen der Quellensteuer nach den Vorschriften im Kanton Uri. Die von der ausserkantonalen Schuldnerin oder dem Schuldner abgezogene und überwiesene Steuer
+wird an die nach diesem Reglement geschuldete Steuer angerechnet. Der
+steuerpflichtigen Person werden zu viel bezogene Steuern zinslos zurückerstattet; zu wenig bezogene Steuern werden von diesem zinslos nachgefordert. Nachbezug und Rückerstattung erfolgen durch das kantonale Steueramt bzw. dem zuständigen Gemeindesteueramt direkt bei der steuerpflichtigen Person.
+3 Das Amt für Steuern bzw. das zuständige Gemeindesteueramt kann mit
+der ausserkantonalen Schuldnerin oder dem ausserkantonalen Schuldner
+8
 
-die der Quellensteuer unterliegende Person nicht im Kanton steuerpflichtig, überweist das Amt für Steuern bzw. die zuständige Einwohnergemeinde die eingegangenen Steuererträge der Steuerbehörde des zur
-Besteuerung befugten Kantons. 21
-2 Steuerpflichtige mit ausserkantonalem Schuldner der steuerbaren Leistung unterliegen der Quellensteuer nach urnerischem Recht. Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die
-nach diesem Reglement geschuldete Steuer angerechnet. Dem Steuerpflichtigen werden zuviel bezogene Steuern zinslos zurückerstattet; zuwenig
-bezogene Steuern werden von diesem zinslos nachgefordert. Nachbezug
-und Rückerstattung erfolgen durch das kantonale Steueramt bzw. die zuständige Einwohnergemeinde direkt beim Steuerpflichtigen.
-3 Das Amt für Steuern bzw. die zuständige Einwohnergemeinde kann mit
-dem ausserkantonalen Schuldner die Abrechnung und Ablieferung der
-Quellensteuer nach urnerischem Recht (Tarif) vereinbaren. 22
-4 Wechselt der Steuerpflichtige seinen Wohnsitz oder Aufenthalt, so ist die
-neue Einwohnergemeinde bzw. der neue Kanton ab Beginn des auf den
-Wechsel folgenden Monats zuständig. 23
-Artikel 17
+3.2214
+die Abrechnung und Ablieferung der Quellensteuer nach den Quellensteuervorschriften im Kanton Uri (Tarif) vereinbaren.
+4 Wechselt die steuerpflichtige Person ihren Wohnsitz oder Aufenthalt, so ist
+das neue Gemeindesteueramt bzw. der neue Kanton ab Beginn des auf den
+Wechsel folgenden Monats zuständig.
+Artikel 26
 
-Aufgaben der Fremdenpolizei
+Aufgaben des Gemeindesteueramts
 
-Die Fremdenpolizei meldet der Verwaltung der zuständigen Einwohnergemeinde jeden Zu- und Wegzug sowie die Stellenwechsel der ausländischen
-Arbeitskräfte.
-Artikel 18
+1 Das Gemeindesteueramt der Wohnsitz- oder Aufenthaltsgemeinde ist für
 
-Aufgaben der Verwaltung der Einwohnergemeinde
+die Quellenbesteuerung zuständig.
+2 Das zuständige Gemeindesteueramt:
 
-1 Die Verwaltung der zuständigen Einwohnergemeinde:
+a) entscheidet und verfügt über die Unterstellung einer ausländischen
+steuerpflichtigen Person unter die Quellensteuer (Art. 120 StG);
+b) führt ein Register über sämtliche quellensteuerpflichtigen Personen;
+c) überwacht die Anwendung dieses Reglements durch die Schuldnerin
+oder den Schuldner der steuerbaren Leistung und führt Kontrollen durch.
+Dabei arbeitet es mit dem Amt für Steuern zusammen;
+d) erstellt jährlich eine Abrechnung über die eingegangenen Quellensteuern;
+e) hat die Quellensteueranteile für den Kanton und den Bund gemäss Weisung der Finanzdirektion abzuliefern.
+3 Die von der Schuldnerin oder dem Schuldner der steuerbaren Leistung
+eingereichten Abrechnungsdoppel sind dem Amt für Steuern mit der Abrechnung einzureichen.
+5. Kapitel:
 
-___________
-21
+STEUERBEZUG
 
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-22
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-23
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
+Artikel 27
+
+Fälligkeit der Steuer
+
+Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
+Artikel 28
+
+Abrechnungs- und Zahlungsfristen
+
+1 Die Schuldnerin oder der Schuldner der steuerbaren Leistungen hat innert
+
+30 Tagen nach Quartalsende dem zuständigen Gemeindesteueramt eine
+Abrechnung einzureichen.
+2 Nach Rechnungsstellung durch das zuständige Gemeindesteueramt ist
+der Steuerbetrag innert 30 Tagen zu bezahlen.
+3 Das zuständige Gemeindesteueramt ist ermächtigt, abweichende Vereinbarungen zu treffen.
 
 9
 
 3.2214
-a) entscheidet und verfügt über die Unterstellung eines ausländischen
-Steuerpflichtigen unter die Quellensteuer (Art. 175 StG, Art. 137 DBG);
-b) führt ein Register über sämtliche quellensteuerpflichtigen Personen;
-c) überwacht die Anwendung dieses Reglements durch den Schuldner der
-steuerbaren Leistung und führt Kontrollen durch. Dabei arbeitet sie mit
-dem Amt für Steuern zusammen; 24
-d) erstellt jährlich eine Abrechnung über die eingegangenen Quellensteuern;
-e) hat die Quellensteueranteile für den Kanton und den Bund gemäss den
-Weisungen des Amtes für Finanzen abzuliefern. 25
-2 Die vom Schuldner der steuerbaren Leistung eingereichten Abrechnungsdoppel sind dem Amt für Steuern mit der Abrechnung einzureichen. 26
-5. Kapitel:
-
-VERFAHREN UND BEZUG
-
-Artikel 19 27
-
-Vollzug
-
-Der Vollzug dieses Reglements obliegt dem Amt für Steuern. Die Verwaltungen der Einwohnergemeinden sind zur Mitarbeit verpflichtet.
-Artikel 20 28
-
-Rechtsmittel
-
-Für das Einsprache- und Beschwerdeverfahren sind die Bestimmungen des
-Steuergesetzes massgebend. Diese Vorschrift gilt auch für den Fall von
-Artikel 139 Absatz 2 DBG.
-Artikel 21
-
-Nachforderung
-
-Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, verpflichtet ihn das Gemeindesteueramt zur
-Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt
-vorbehalten.
-
-___________
-24
-
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-25
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-26
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-27
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-28
-Fassung gemäss RRB vom 2. Oktober 2001, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 12. Oktober 2001).
-
-10
-
-3.2214
-Artikel 22
+Artikel 29
 
 Rückerstattung
 
@@ -546,99 +455,71 @@ Rückerstattung
 
 eine an der Quelle steuerpflichtige Person die Kirchensteuer einer
 Konfession bezahlt, der sie nicht angehört, so kann sie die erhobene Kirchensteuer zurückfordern.
-2 Die erhobene Quellensteuer auf Kapitalleistungen nach Artikel 13 hievor
-wird zinslos zurückerstattet, wenn der Empfänger der Kapitalleistung dem
-Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung
-Kenntnis hat.
-3 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
-vorgenommen, muss er dem Steuerpflichtigen die Differenz zurückzahlen.
-Das Gemeindesteueramt kann dem Steuerpflichtigen die zuviel bezogene
-und abgerechnete Quellensteuer auch direkt zurückerstatten oder ihm,
-wenn er weiterhin in der Gemeinde steuerpflichtig ist, den Betrag gutschreiben.
-4 Das Verfahren richtet sich nach Artikel 202 StG.
-Artikel 23
-
-Fälligkeit der Steuer
-
-Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die
-Steuer ist ungeachtet allfälliger Einwände oder Lohnpfändungen zu
-erheben.
-Artikel 24 29
+2 Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu
+hohen Steuerabzug vorgenommen, muss sie oder er der steuerpflichtigen
+Person die Differenz zurückzahlen. Das zuständige Gemeindesteueramt
+kann der steuerpflichtigen Person die zu viel bezogene und abgerechnete
+Quellensteuer auch direkt zurückerstatten oder ihr, wenn sie weiterhin in der
+Gemeinde steuerpflichtig ist, den Betrag gutschreiben.
+Artikel 30
 
 Bezugs- und Inkassoprovision
 
-1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine
+1 Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält für die
 
-Bezugsprovision von 4 Prozent des gesamten Quellensteuerbetrages.
-Diese Bezugsprovision ist vom Kanton und den Einwohnergemeinden
-gemäss ihren Steueranteilen zu übernehmen.
-2 Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das Gemeindesteueramt die Bezugsprovision herabsetzen.
-Muss mangels Einreichung einer Abrechnung eine Schätzung vorgenommen werden, entfällt die Bezugsprovision.
-3 Die Einwohnergemeinde erhält für ihre Mitwirkung bei der Steuererhebung
-eine Inkassoprovision von 36 Franken für jede im Quellensteuerregister der
-Einwohnergemeinde eingetragene Person. Für den Bezug der Kirchensteuer können die Einwohnergemeinden gemäss Artikel 195 Absatz 2 StG
-eine angemessene Entschädigung erheben.
-4 Die AHV-Ausgleichskassen erhalten für Ihre Mitwirkung bei der Steuererhebung im vereinfachten Verfahren nach Artikel 8a eine Inkassoprovision
-von 10 Prozent des gesamten von ihnen einkassierten Quellensteuer___________
-29
-
-Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 9. November 2007).
-
-11
-
-3.2214
-betrags. Die Inkassoprovision ist vom Kanton und den Gemeinden nach
-ihren Steueranteilen zu übernehmen. 30
-Artikel 25 31
+Mitwirkung eine Bezugsprovision von 4 Prozent des gesamten Quellensteuerbetrags. Diese Bezugsprovision ist vom Kanton, den Einwohner- und
+Kirchgemeinden gemäss ihren Steueranteilen zu übernehmen.
+2 Verletzt die Schuldnerin oder der Schuldner der steuerbaren Leistung die
+Verfahrenspflichten, kann das zuständige Gemeindesteueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung eine
+Schätzung vorgenommen werden, entfällt die Bezugsprovision.
+3 Das zuständige Gemeindesteueramt erhält für seine Mitwirkung bei der
+Steuererhebung eine Inkassoprovision von 36 Franken für jede im Quellensteuerregister der Einwohnergemeinde eingetragene Person.
+Artikel 31
 
 Aufteilung
 
-1 Das Amt für Steuern ermittelt in Verbindung mit den zuständigen Instan-
+1 Massgeblich für die Aufteilung des Quellensteuerertrags ist der Bruttoer-
 
-zen die Grundlagen der auf die direkte Bundessteuer, die Staatssteuer und
-die Gemeindesteuern entfallenden Anteile.
-2 Die Aufteilung des Quellensteuerertrages erfolgt im Verhältnis der Steuersätze. Massgeblich ist der Bruttoertrag vor Abzug der Bezugsprovisionen.
-Die Aufteilung des Kirchensteueranteiles erfolgt im Verhältnis der
-Konfessionszugehörigkeit gemäss der letzten allgemeinen Volkszählung.
-3 Gestützt darauf und im Rahmen des übergeordneten Rechts bestimmt der
-Regierungsrat die Höhe der einzelnen Anteile (Art. 126 StG).
-Artikel 26
+trag nach Abzug der Bezugsprovision gemäss Artikel 29 Absatz 1.
+2 Die Aufteilung erfolgt im Verhältnis der einfachen Steuern der natürlichen
+
+Personen und der Steuerfüsse auf den Kanton, die Einwohnergemeinde
+und die Landeskirche oder deren Kirchgemeinden. Die Aufteilung des Kirchensteueranteils bestimmt sich nach den konfessionellen Anteilen der Bevölkerung.
+3 Die Finanzdirektion legt den Verteiler fest.
+Artikel 32
 
 Abrechnung mit dem Bund
 
-Die kantonale Verwaltung für die direkte Bundessteuer erstellt jährlich eine
-Abrechnung über die an der Quelle erhobene direkte Bundessteuer.
+Das Amt für Steuern erstellt jährlich eine Abrechnung über die an der Quelle
+erhobene direkte Bundessteuer und liefert diese dem Bund ab.
+
+10
+
+3.2214
 6. Kapitel:
 
 SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
 
-Artikel 27
-Die Quellensteuern der Jahre 1994 und ältere sind nach den damals gültigen Tarifen und Vorschriften zu erheben und abzurechnen.
-Artikel 28
+Artikel 33
+Die Quellensteuern der Jahre 2010 und ältere sind nach den damals gültigen Tarifen und Vorschriften zu erheben und abzurechnen.
+Artikel 34
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 20. Dezember 1982 über die Aufenthaltersteuer
-(Quellensteuer) 32 wird aufgehoben.
-Artikel 29
+Das Reglement vom 9. Januar 1995 über die Quellensteuer 6 wird aufgehoben.
+Artikel 35
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 1995 in Kraft.
+Dieses Reglement tritt rückwirkend auf den 1. Januar 2011 in Kraft.
 
-Im Namen des Regierungsrates
-Der Landammann: Alberik Ziegler
-Der Kanzleidirektor: Dr. Peter Huber
+Im Namen des Regierungsrats
+Der Landammann: Josef Dittli
+Der Kanzleidirektor: Roman Balli
+
 ___________
-30
+6
 
-Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 25. Januar 2008).
-31
-Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 9. November 2007).
-32
 RB 3.2214
 
-12
+11
