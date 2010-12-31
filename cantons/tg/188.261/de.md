@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.261"
 title: "Reglement der Pensionskasse der Katholischen Landeskirche des Kantons Thurgau (PKL) in Frauenfeld"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/88470/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/88474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17912"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ BVG
 
 1) SR 831.40
 
-1/2006
+1/2011
 
 1
 
@@ -114,7 +114,7 @@ Für die Verbindlichkeiten der Kasse haftet ihr Vermögen.
 
 2
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -155,17 +155,17 @@ obligatorischen Versicherungspflicht aussprechen, wenn der AHVpflichtige Jahresl
 Aufnahmepflichtige Arbeitnehmer
 und Arbeitnehmerinnen
 
+Aufnahmezeitpunkt
+
 1) SR 831.40
 
-1/2006
+1/2011
 
 3
 
 188.261
 
 Pensionskasse - R der Katholischen Landeskirche
-
-Aufnahmezeitpunkt
 
 2.2
 
@@ -220,7 +220,7 @@ Versicherung der Invaliditätsleistungen sowie der das Altersguthaben
 übersteigenden Todesfallkapitalien erlischt in jedem Fall mit Erreichen
 des Pensionsalters gemäss Ziffer 2.3.1.
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -253,7 +253,6 @@ oder
 Fähigkeiten entsprechend voll beschäftigt werden kann.
 
 188.261
-
 Vorsorgeschutz
 
 – Beginn, Ende
@@ -263,7 +262,7 @@ Vorsorgeschutz
 
 1) SR 831.40
 
-1/2006
+1/2011
 
 5
 
@@ -316,9 +315,11 @@ Angaben über ihre Personalvorsorge enthält.
 Auf Anfrage erteilt die Pensionskasse der versicherten Person weitere
 Auskünfte über ihre Vorsorge und die Geschäftstätigkeit.
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
+
+188.261
 
 2.5
 2.5.1
@@ -351,13 +352,12 @@ erfolgt auf Grund des Leistungsgrades gemäss Ziffer 4.1.5, resp. 4.1.6.
 2
 Der dem «invaliden» Teil der Versicherung zu Grunde gelegte Lohn
 bleibt konstant.
+3
+Im «aktiven» Teil der Versicherung wird das im Rahmen der Erwerbsfähigkeit erzielte Einkommen als Jahreslohn betrachtet. Dabei werden die
 1
-
-188.261
 
 Jahreslohn,
 versicherter Lohn
-
 – Bestimmung
 des Jahreslohnes
 
@@ -373,7 +373,7 @@ Arbeitsunfähigkeit
 
 1) SR 831.40
 
-1/2006
+1/2011
 
 7
 
@@ -381,8 +381,6 @@ Arbeitsunfähigkeit
 
 Pensionskasse - R der Katholischen Landeskirche
 
-3
-Im «aktiven» Teil der Versicherung wird das im Rahmen der Erwerbsfähigkeit erzielte Einkommen als Jahreslohn betrachtet. Dabei werden die
 in Ziff. 2.5.2 festgelegten Lohnlimiten sowie der Koordinationsbetrag der
 Aufteilung der Versicherung entsprechend angepasst. Der versicherte
 Lohn entspricht im Minimum dem Mindestlohn gemäss BVG 1).
@@ -397,6 +395,9 @@ Jährliche
 Anpassungen
 
 Gesundheitserklärung
+
+Versicherung
+mehrerer Löhne
 
 2.7
 Ist die versicherte Person bei der Aufnahme in die Versicherung teilweise
@@ -417,18 +418,20 @@ Die versicherte Person ist in ihren Gesundheitserklärungen wie auch dem
 untersuchenden Arzt gegenüber zur wahrheitsgemässen Auskunft verpflichtet. Wer eine erhebliche Tatsache, die er kannte oder kennen musste,
 verschweigt oder darüber unrichtige Angaben macht, gibt der PKL das
 Recht, innert vier Wochen, nachdem sie von der Verletzung dieser Anzeigepflicht Kenntnis erhalten hat, vom betroffenen Versicherungsverhältnis zurückzutreten.
+2.11
+Für einen Arbeitnehmer, der für mehrere der PKL angeschlossene Arbeitgeber tätig ist und gemäss Ziffer 2.1.1 zu versichern ist, entspricht der
 
 1) SR 831.40
 2) SR 220
 
 8
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
-2.11
-Für einen Arbeitnehmer, der für mehrere der PKL angeschlossene Arbeitgeber tätig ist und gemäss Ziffer 2.1.1 zu versichern ist, entspricht der
+188.261
+
 Jahreslohn dem gesamten von allen Arbeitgebern bezogenen AHV-Jahreslohn.
 2.12
 Die vollen Leistungen werden auch bei Selbsttötung erbracht oder wenn
@@ -458,11 +461,6 @@ BVG 1) vorgeschriebenen Invaliden- und Hinterlassenenrenten (vgl. Ziff.
 Der Anspruch auf die in diesem Reglement umschriebenen Invalidenund Hinterlassenenleistungen besteht unabhängig davon, ob die Invalidität
 oder der Tod durch Krankheit oder durch Unfall verursacht wurde.
 
-188.261
-
-Versicherung
-mehrerer Löhne
-
 Umfang des Vorsorgeschutzes
 
 Übersicht über
@@ -474,7 +472,7 @@ Militärversicherung
 
 1) SR 831.40
 
-1/2006
+1/2011
 
 9
 
@@ -525,7 +523,7 @@ Vorbezüge im Rahmen der Wohneigentumsförderung und Teilauszahlungen infolge Sc
 
 10
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -576,7 +574,7 @@ dabei zugrunde gelegte Alterskapital besteht aus
 – den zukünftigen Zinsen auf diesem Altersguthaben für die noch
 fehlenden Jahre bis zum Pensionsalter
 
-1/2006
+1/2011
 
 Zins- und Umwandlungssatz
 für gesetzliche
@@ -646,7 +644,7 @@ Der Kapitalbezug anstelle der Altersrente ist möglich (vgl. Ziffer 6.1.6).
 Mit dem Bezug des Kapitals entfallen die Ansprüche auf Altersrente,
 Pensionierten-Kinderrenten und Ehegattenrente.
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -678,7 +676,7 @@ zu mindestens 20 %, aber weniger als 40 % arbeitsunfähig war und
 bei Erhöhung der Arbeitsunfähigkeit, deren Ursache zur Invalidität
 geführt hat, auf mindestens 40 % versichert war; oder
 
-1/2006
+1/2011
 
 Allgemeines
 
@@ -753,7 +751,7 @@ Anspruch auf Invaliditätsleistungen besteht, wenn der Invaliditätsgrad
 gemäss Ziffer 4.1.3 mindestens 25 % beträgt. Die Leistungen werden in
 folgendem Ausmass ausgerichtet:
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -797,7 +795,7 @@ Volldeckung aufweist
 und erwächst der PKL dadurch vor Ablauf der 24-monatigen Wartefrist
 eine Leistungspflicht, so ist der Arbeitgeber dafür ersatzpflichtig.
 
-1/2006
+1/2011
 
 188.261
 
@@ -868,7 +866,7 @@ Die Rentenberechtigung besteht über das Schlussalter des Kindes hinaus,
 solange das Kind in Ausbildung steht oder zumindest 70 % invalid ist,
 längstens jedoch bis zur Vollendung des 25. Altersjahres.
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -915,7 +913,7 @@ Ziffer 4.2.3
 5.1.3
 Die Ehegattenrente wird an den überlebenden Ehegatten ausgerichtet.
 
-1/2006
+1/2011
 
 – Höhe der
 Leistungen
@@ -982,7 +980,7 @@ nach BVG 1) beeinträchtigen.
 
 18
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -1018,7 +1016,7 @@ Kein Anspruch auf das Todesfallkapital haben Personen, die eine
 Ehegattenrente aus einer in- oder ausländischen Vorsorgeeinrichtung
 beziehen.
 
-1/2006
+1/2011
 
 – Unverheiratete
 
@@ -1078,7 +1076,7 @@ Die jährliche Waisenrente beträgt
 Ziffer 4.2.3.
 – nach Erreichen des Pensionsalters 20 % der Altersrente.
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -1135,7 +1133,7 @@ Teuerungsausgleich
 
 1) SR 831.40
 
-1/2006
+1/2011
 
 21
 
@@ -1193,7 +1191,7 @@ Minimum vier Jahresrenten, mindestens aber dem vorhandenen Altersguthaben.
 Der geschiedene Ehegatte kann eine Kapitalabfindung nach den gleichen
 Regeln verlangen wie der überlebende Ehegatte.
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -1245,7 +1243,7 @@ Vorsorgeeinrichtungen, mit Ausnahme von Hilflosenentschädigungen, Abfindungen u
 anspruchsberechtigten Person werden ebenfalls berücksichtigt. Bezügern
 von Invalidenleistungen wird überdies das weiterhin erzielte oder zumutbarerweise noch erzielbare Erwerbseinkommen angerechnet.
 
-1/2006
+1/2011
 
 Für Kürzung
 anrechenbare
@@ -1307,7 +1305,7 @@ Regulativ umschriebene Begrenzung.
 
 24
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
@@ -1339,7 +1337,7 @@ entsprechend reduziert.
 Die versicherte Person hat die Möglichkeit, zur Schliessung der durch den
 Vorbezug entstandenen Vorsorgelücke auf ihre Kosten eine Zusatzversicherung bei der Winterthur Leben abzuschliessen.
 
-1/2006
+1/2011
 
 188.261
 
@@ -1408,13 +1406,13 @@ aufgebracht.
 
 26
 
-1/2006
+1/2011
 
 188.261
 
 Pensionskasse - R der Katholischen Landeskirche
 
-7.2.2
+7.2.2 1)
 Die versicherte Person erbringt jährlich folgenden Beitrag (Ansätze in %
 des versicherten Lohnes):
 Alter Männer/Frauen
@@ -1432,28 +1430,28 @@ Total
 55 – 65 / 64
 
 ––
-2,8
-4,0
-6,0
-7,2
+2.8
+4.0
+6.0
+7.2
 
-1,4
-1,4
-1,4
-1,4
-1,4
+2.0
+2.0
+2.0
+2.0
+2.0
 
-1,4
-4,2
-5,4
-7,4
-8,6
+2.0
+4.8
+6.0
+8.0
+9.2
 
 – Versicherte
 
 Die Beiträge werden ihr durch den Arbeitgeber jeweils direkt vom Lohn
 abgezogen.
-7.2.3
+7.2.3 1)
 Der Arbeitgeber erbringt jährlich folgenden Beitrag (Ansätze in % des
 versicherten Lohnes):
 Alter Männer/Frauen
@@ -1471,22 +1469,22 @@ Total
 55 – 65 / 64
 
 ––
-4,2
-6,0
-9,0
-10,8
+4.2
+6.0
+9.0
+10.8
 
-2,1
-2,1
-2,1
-2,1
-2,1
+3.0
+3.0
+3.0
+3.0
+3.0
 
-2,1
-6,3
-8,1
-11,1
-12,6
+3.0
+7.2
+9.0
+12.0
+13.8
 
 Die Katholische Landeskirche vergütet den Kirchgemeinden (Arbeitgeber) einen Drittel ihrer Beiträge.
 7.2.4
@@ -1496,13 +1494,17 @@ in erster Linie die von der Winterthur Leben vergüteten Überschussanteile
 herangezogen. Sollte das Vermögen der PKL zur Deckung des Restbetrages nicht ausreichen, werden die Beiträge des Arbeitgebers und der
 versicherten Person angepasst.
 
-1/2006
-
 – Arbeitgeber
 
 – Landeskirche
 
 – PKL
+
+1) Fassung gemäss V vom 8. September 2010, in Kraft gesetzt auf den 1. Januar
+
+2011.
+
+1/2011
 
 27
 
@@ -1525,8 +1527,6 @@ Verwendung
 Einkauf von
 Beitragsjahren
 
-– Voraussetzungen
-
 Pensionskasse - R der Katholischen Landeskirche
 
 7.2.5
@@ -1535,15 +1535,17 @@ endet mit dem Erreichen des Pensionsalters bzw. mit dem vorherigen Tod
 oder im Zeitpunkt der vorzeitigen Auflösung des Arbeitsverhältnisses
 bzw. wenn die versicherte Person nicht mehr dieser Vorsorge unterstellt
 ist. Die Beitragspflicht entfällt während einer allfälligen Beitragsbefreiung bei Invalidität.
-2
-Die Arbeitgeber überweisen die Arbeitnehmer- und Arbeitgeberbeiträge
-quartalsweise im Voraus an die Pensionskasse.
+1)2Die Arbeitgeber überweisen die Arbeitnehmer- und Arbeitgeberbeiträge
+an die Pensionskasse zu Beginn des jeweiligen Versicherungsjahres im
+Voraus, spätestens 30 Tage nach Rechnungsstellung. Für spätere
+Beitragszahlungen ist ein um ¼ % höherer Verzugszins als der der PKL
+verrechnete Verzugszins zu bezahlen.
 1
 
 7.3
 Die Beiträge für den Sicherheitsfonds werden von der PKL an den
 gesamtschweizerischen Sicherheitsfonds weitergeleitet. Dieser verwendet
-sie gemäss den Bestimmungen von BVG 1) Art. 56.
+sie gemäss den Bestimmungen von BVG 2) Art. 56.
 7.4
 7.4.1
 Neu in die Kasse eintretende Versicherte sind verpflichtet, die gesamte
@@ -1555,27 +1557,34 @@ früheren Vorsorgeeinrichtung einfordern.
 Die von der versicherten Person in die Personalvorsorge eingebrachte
 Freizügigkeitsleistung wird zur Erhöhung des Altersguthabens verwendet.
 7.5
+
+1) Fassung gemäss V vom 8. September 2010, in Kraft gesetzt auf den 1. Januar
+
+2011.
+
+2) SR 831.40
+
+28
+
+1/2011
+
+Pensionskasse - R der Katholischen Landeskirche
+
 7.5.1
 Beiträge für den Einkauf von Beitragsjahren können geleistet werden,
 wenn das vorhandene Altersguthaben, unter Anrechnung aller Freizügigkeitsleistungen aus früheren Vorsorgeverhältnissen sowie Bezüge für
 Wohneigentum, kleiner ist als dasjenige, das sich ergeben hätte, wenn die
 versicherte Person ab dem vorgesehenen Mindestaufnahmezeitpunkt in
-1) SR 831.40
-
-28
-
-1/2006
-
-Pensionskasse - R der Katholischen Landeskirche
-
-188.261
-
 dieser Vorsorge versichert gewesen wäre. Der maximal zu leistende Beitrag entspricht der Differenz zwischen diesen beiden Beträgen.
 7.5.2
 Die Beiträge werden zur Erhöhung des Altersguthabens verwendet.
 7.5.3
 Die steuerliche Abzugsberechtigung dieser Beiträge richtet sich nach dem
 eidgenössischen und kantonalen Steuerrecht.
+
+188.261
+
+– Voraussetzungen
 
 – Verwendung
 der Mittel
@@ -1599,13 +1608,6 @@ Beitragsprimatkasse.
 8.2.1
 Die Freizügigkeitsleistung entspricht dem bis zum Austritt erworbenen
 Altersguthaben, inkl. eingebrachten Freizügigkeitsleistungen aus früherer
-Vorsorge, geleisteten Beiträgen für den Einkauf von Beitragsjahren,
-sonstigen Einlagen und Zinsen.
-8.2.2
-Die Freizügigkeitsleistung hat mindestens dem Anspruch nach Artikel 17
-FZG 1) zu entsprechen, der sich wie folgt zusammensetzt:
-
-1
 
 – Austritt aus der
 Personalvorsorge
@@ -1614,11 +1616,9 @@ Freizügigkeitsleistung
 
 – Höhe
 
-– Mindestanspruch
-
 1) SR 831.42
 
-1/2006
+1/2011
 
 29
 
@@ -1626,18 +1626,10 @@ Freizügigkeitsleistung
 
 Pensionskasse - R der Katholischen Landeskirche
 
-a.
+Vorsorge, geleisteten Beiträgen für den Einkauf von Beitragsjahren,
+sonstigen Einlagen und Zinsen.
 
-Eingebrachte Freizügigkeitsleistungen und allenfalls von der versicherten Person geleistete einmalige Beiträge, beides samt Zinsen
-b. Summe der von der versicherten Person für die Altersleistungen
-gemäss Ziffer 7.2.2. geleisteten Beiträge samt Zinsen
-c. Zuschlag auf der nach b. ermittelten Summe. Der Zuschlag beträgt
-im Alter 21 vier Prozent und erhöht sich jährlich um vier Prozent bis
-höchstens hundert Prozent. Das Alter ergibt sich aus der Differenz
-zwischen dem Kalenderjahr und dem Geburtsjahr.
-2
-Die Freizügigkeitsleistung muss ferner mindestens dem Altersguthaben
-nach Artikel 15 BVG 1) entsprechen.
+– Mindestanspruch
 
 – Fälligkeit
 
@@ -1648,10 +1640,25 @@ neue Vorsorgeeinrichtung
 
 – Barauszahlung
 
+8.2.2
+Die Freizügigkeitsleistung hat mindestens dem Anspruch nach Artikel 17
+FZG 1) zu entsprechen, der sich wie folgt zusammensetzt:
+a. Eingebrachte Freizügigkeitsleistungen und allenfalls von der versicherten Person geleistete einmalige Beiträge, beides samt Zinsen
+b. Summe der von der versicherten Person für die Altersleistungen
+gemäss Ziffer 7.2.2. geleisteten Beiträge samt Zinsen
+c. Zuschlag auf der nach b. ermittelten Summe. Der Zuschlag beträgt
+im Alter 21 vier Prozent und erhöht sich jährlich um vier Prozent bis
+höchstens hundert Prozent. Das Alter ergibt sich aus der Differenz
+zwischen dem Kalenderjahr und dem Geburtsjahr.
+2
+Die Freizügigkeitsleistung muss ferner mindestens dem Altersguthaben
+nach Artikel 15 BVG 2) entsprechen.
+1
+
 8.2.3
 Die Freizügigkeitsleistung wird fällig mit dem Austritt aus der Personalvorsorge. Kann sie erst nach diesem Zeitpunkt überwiesen werden, so
 wird sie verzinst. Der Zinssatz richtet sich nach Artikel 2 Absatz 3 und 4
-des Freizügigkeitsgesetzes 2).
+des Freizügigkeitsgesetzes 1).
 8.3
 8.3.1
 Die Freizügigkeitsleistung wird gemäss Angaben der versicherten Person
@@ -1662,22 +1669,25 @@ Die Freizügigkeitsleistung wird auf ihr Begehren bar an die versicherte
 Person ausbezahlt, wenn
 a. sie den Wirtschaftsraum Schweiz und Liechtenstein endgültig verlässt
 b. sie eine selbständige Erwerbstätigkeit aufnimmt und der obligatorischen Vorsorge nicht mehr untersteht
-c. die Freizügigkeitsleistung weniger als ein jährlicher Beitrag der versicherten Person beträgt.
+1) SR 831.42
+2) SR 831.40
+
+30
+
+1/2011
+
+Pensionskasse - R der Katholischen Landeskirche
+
+188.261
+
+c.
+
+die Freizügigkeitsleistung weniger als ein jährlicher Beitrag der versicherten Person beträgt.
 2
 Die Barauszahlung an verheiratete versicherte Personen ist nur zulässig,
 wenn der Ehegatte schriftlich zustimmt.
 3
 Soweit die Freizügigkeitsleistung verpfändet ist, ist für die Barauszahlung die schriftliche Zustimmung des Pfandgläubigers erforderlich.
-
-1) SR 831.40
-2) SR 831.42
-
-30
-
-1/2006
-
-Pensionskasse - R der Katholischen Landeskirche
-
 8.3.3
 Kann die Freizügigkeitsleistung weder auf eine andere Vorsorgeeinrichtung übertragen noch bar ausbezahlt werden, so wird sie im Einvernehmen mit der versicherten Person durch die Ausstellung einer Freizügigkeitspolice oder die Einzahlung auf ein Freizügigkeitskonto sichergestellt. Andernfalls wird die Freizügigkeitsleistung spätestens zwei Jahre
 nach dem Austritt an die Auffangeinrichtung überwiesen.
@@ -1702,14 +1712,8 @@ Erhöhung des überobligatorischen Altersguthabens verwendet.
 8.5
 Bei einer Änderung des Beschäftigungsgrades bleibt das vorhandene
 Altersguthaben der versicherten Person vollumfänglich erhalten.
-8.6
-Wechselt eine versicherte Person ihre Stelle und ist der neue Arbeitgeber
-ebenfalls der PKL angeschlossen, so wird keine Freizügigkeitsabrechnung
-erstellt.
 
-1/2006
-
-188.261
+1/2011
 
 Freizügigkeitspolice
 
@@ -1727,13 +1731,18 @@ Leistungen
 Änderung des
 Beschäftigungsgrades
 
-Wechsel innerhalb der Vorsorgeeinrichtung
-
 31
 
 188.261
 
+Wechsel innerhalb der Vorsorgeeinrichtung
+
 Pensionskasse - R der Katholischen Landeskirche
+
+8.6
+Wechselt eine versicherte Person ihre Stelle und ist der neue Arbeitgeber
+ebenfalls der PKL angeschlossen, so wird keine Freizügigkeitsabrechnung
+erstellt.
 
 9. Vermögen
 Deckungsmittel
@@ -1767,24 +1776,27 @@ sicher und ertragreich anzulegen. Die Anlagevorschriften des BVG 1) und
 der kantonalen Aufsichtsbehörde sind zu beachten.
 9.4
 
-– Rechnungsjahr
+1) SR 831.40
+
+32
+
+1/2011
+
+Pensionskasse - R der Katholischen Landeskirche
+
+188.261
 
 9.4.1
 Die Kasse führt eine eigene Rechnung, die mit dem 31. Dezember abgeschlossen wird.
 
-– Schattenrechnung
+– Rechnungsjahr
 
 9.4.2
 Zur Kontrolle der Verbindlichkeiten nach BVG 1) wird neben der
 Rechnung gemäss Absatz 9.4.1 eine sogenannte Schattenrechnung nach
 den Vorschriften dieses Gesetzes geführt.
-1) SR 831.40
 
-32
-
-1/2006
-
-Pensionskasse - R der Katholischen Landeskirche
+– Schattenrechnung
 
 9.5
 Die Kosten der Verwaltung, der Kontrolle und versicherungstechnischen
@@ -1803,11 +1815,6 @@ jeweils den veränderten Verhältnissen anzupassen.
 Zeigt sich in zwei aufeinander folgenden Bilanzen ein sich vergrössernder
 erheblicher versicherungstechnischer Fehlbetrag und lassen die Verhältnisse in der Zukunft keine Verbesserung erwarten, hat die Verwaltungskommission die notwendigen Massnahmen zur Wiederherstellung des
 finanziellen Gleichgewichts einzuleiten.
-9.6.4
-Die Überprüfung soll im Übrigen auch aufzeigen, ob die reglementarischen Bestimmungen bezüglich Leistungen und Finanzierung den
-gesetzlichen Vorschriften des BVG 1) entsprechen.
-
-188.261
 
 – Verwaltungskosten
 
@@ -1823,19 +1830,23 @@ Bilanzfehlbetrag,
 Pflichten der
 Kasse
 
-Gesetzeskonformität
-
 1) SR 831.40
 
-1/2006
+1/2011
 
 33
 
 188.261
 
-Ausserordentliche Verhältnisse
-
 Pensionskasse - R der Katholischen Landeskirche
+
+Gesetzeskonformität
+
+9.6.4
+Die Überprüfung soll im Übrigen auch aufzeigen, ob die reglementarischen Bestimmungen bezüglich Leistungen und Finanzierung den
+gesetzlichen Vorschriften des BVG 1) entsprechen.
+
+Ausserordentliche Verhältnisse
 
 9.7
 Wenn infolge ausserordentlicher Ereignisse wie Krieg, Epidemien, Katastrophen, Entwertung von Kassenvermögen usw. die Grundlagen der
@@ -1857,10 +1868,6 @@ Kirchenrates
 
 Verwaltungskommission
 
-– Bestellung
-
-34
-
 10.1.2
 Obliegenheiten und Befugnisse
 Dem Kirchenrat stehen zu:
@@ -1875,6 +1882,15 @@ Gegenseitigkeitsabkommen, unter Vorbehalt der Genehmigung durch
 die Synode
 g. Wahl der Kontrollstelle
 10.2
+
+1) SR 831.40
+
+34
+
+1/2011
+
+Pensionskasse - R der Katholischen Landeskirche
+
 10.2.1
 1
 Die Verwaltungskommission besteht aus 6 Mitgliedern. Fünf davon
@@ -1884,11 +1900,6 @@ bestimmt ein Mitglied aus seiner Mitte.
 Die Amtsdauer der Verwaltungskommission beträgt vier Jahre.
 3
 Die Verwaltungskommission konstituiert sich selbst.
-
-1/2006
-
-Pensionskasse - R der Katholischen Landeskirche
-
 10.2.2
 Der Verwaltungskommission obliegen:
 a. Die Leitung der Kasse nach den Vorschriften des Gesetzes und den
@@ -1903,7 +1914,6 @@ f. die Antragstellung an den Kirchenrat zur Wahl der Kontrollstelle
 g. die Festsetzung der Art der Zeichnung und der Zeichnungsberechtigten
 h. jährliche Orientierung der Mitglieder über Jahresbericht und Jahresrechnung
 10.2.3
-1
 Der Präsident hat die Verwaltungskommission so oft einzuberufen, als es
 die Geschäfte erfordern. Sie ist beschlussfähig, wenn die Mehrzahl der
 Mitglieder anwesend ist.
@@ -1915,18 +1925,18 @@ Bei Stimmengleichheit ist das entsprechende Geschäft auf Begehren
 eines Drittels der Kommissionsmitglieder nochmals zu behandeln. Kommt
 nach zweimaliger Beratung keine Einigung zustande, hat der Präsident
 den Stichentscheid.
+1
+
 10.3
 1
 Der Geschäftsführer besorgt die administrative Geschäftsführung der
 Kasse und die Verwaltung des Vermögens nach den Weisungen der Verwaltungskommission.
-2
-Ist er nicht selbst Mitglied der Verwaltungskommission, nimmt er an
-deren Sitzungen mit beratender Stimme teil.
-10.4
-Die Kontrollstelle hat die vom BVG 1) vorgeschriebenen Zulassungsbedingungen zu erfüllen.
-1
+
+1/2011
 
 188.261
+
+– Bestellung
 
 – Aufgaben
 
@@ -1936,29 +1946,31 @@ Beschlüsse
 Geschäftsführer,
 Aufgaben
 
-Kontrollstelle
-
-1) SR 831.40
-
-1/2006
-
 35
 
 188.261
 
 Pensionskasse - R der Katholischen Landeskirche
 
+Ist er nicht selbst Mitglied der Verwaltungskommission, nimmt er an
+deren Sitzungen mit beratender Stimme teil.
+2
+
+Kontrollstelle
+
+Publikation
+
+Schweigepflicht
+
+10.4
+1
+Die Kontrollstelle hat die vom BVG 1) vorgeschriebenen Zulassungsbedingungen zu erfüllen.
 2
 Sie hat alljährlich die formelle Geschäftsführung, die Rechnung und die
 Kapitalanlagen der PKL zu prüfen und hierüber dem Kirchenrat schriftlich Bericht zu erstatten.
 3
 Die Berichte der Kontrollstelle sind der kantonalen Aufsichtsbehörde
 bekannt zu geben.
-
-Publikation
-
-Schweigepflicht
-
 10.5
 Die Jahresrechnung und der Jahresbericht werden im Rechenschaftsbericht des Kirchenrates publiziert.
 10.6
@@ -1966,31 +1978,32 @@ Die Mitglieder der Verwaltungskommission und der Geschäftsführer sind
 zu Verschwiegenheit über die ihnen in Ausübung ihrer Tätigkeit zur
 Kenntnis gelangenden persönlichen und finanziellen Verhältnisse der
 Kassenmitglieder und ihrer Angehörigen verpflichtet. Im Übrigen gilt das
-kantonale Verantwortlichkeitsgesetz 1) und das Verwaltungsrechtspflegegesetz 2). Die Schweigepflicht besteht auch nach dem Ausscheiden aus
+kantonale Verantwortlichkeitsgesetz 2) und das Verwaltungsrechtspflegegesetz 3). Die Schweigepflicht besteht auch nach dem Ausscheiden aus
 dem Amte weiter.
 
 11. Beschwerderecht
 Beschwerden
 
 Einsprachen gegen Beschlüsse der Kassenorgane werden vom Kirchenrat entschieden. Die Beschwerdefrist beträgt 14 Tage. Für das Verfahren
-gelten die Bestimmungen der §§ 48 bis 55 des Kirchenorganisationsgesetzes 3) sinngemäss. Subsidiär sind die Bestimmungen des Verwaltungsrechtspflegegesetzes 2) anwendbar.
-2
-Vorbehalten bleibt der Weiterzug gemäss den Bestimmungen des BVG 4)
-an die zuständigen Organe.
+gelten die Bestimmungen der §§ 48 bis 55 des Kirchenorganisationsgesetzes 4) sinngemäss. Subsidiär sind die Bestimmungen des Verwaltungsrechtspflegegesetzes 3) anwendbar.
 1
 
-1) 170.3
-2) 170.1
-3) 188.21
-4) SR 831.40
+1) SR 831.40
+2) 170.3
+3) 170.1
+4) 188.21
 
 36
 
-1/2006
+1/2011
 
 Pensionskasse - R der Katholischen Landeskirche
 
 188.261
+
+2
+Vorbehalten bleibt der Weiterzug gemäss den Bestimmungen des BVG 1)
+an die zuständigen Organe.
 
 12. Schlussbestimmungen
 12.1
@@ -2020,17 +2033,6 @@ Die zuständige Aufsichtsbehörde entscheidet, ob die Voraussetzungen
 und das Verfahren erfüllt sind und genehmigt den Verteilungsplan.
 1
 
-12.2.3
-Die Verwendung des Kassenvermögens zu andern als zu Personalvorsorgezwecken ist ausgeschlossen.
-12.3
-Dieses Reglement kann vom Katholischen Kirchenrat des Kantons
-Thurgau unter Beachtung der gesetzlichen Vorschriften jederzeit geändert
-werden.
-
-1
-
-1/2006
-
 Lücken im
 Reglement
 
@@ -2045,11 +2047,9 @@ andere Vorsorgeeinrichtung
 
 – Aufsichtsbehörde
 
-– Verbot der
-Zweckentfremdung
+1) SR 831.40
 
-Anpassung des
-Reglements
+1/2011
 
 37
 
@@ -2057,8 +2057,14 @@ Reglements
 
 Pensionskasse - R der Katholischen Landeskirche
 
-Das Reglement und dessen spätere Änderungen werden der Aufsichtsbehörde jeweils zur Kenntnis gebracht.
-2
+– Verbot der
+Zweckentfremdung
+
+12.2.3
+Die Verwendung des Kassenvermögens zu andern als zu Personalvorsorgezwecken ist ausgeschlossen.
+
+Anpassung des
+Reglements
 
 Inkrafttreten
 
@@ -2066,10 +2072,18 @@ Besitzesgarantie
 
 38
 
+12.3
+Dieses Reglement kann vom Katholischen Kirchenrat des Kantons
+Thurgau unter Beachtung der gesetzlichen Vorschriften jederzeit geändert
+werden.
+2
+Das Reglement und dessen spätere Änderungen werden der Aufsichtsbehörde jeweils zur Kenntnis gebracht.
+1
+
 12.4
 Dieses Reglement tritt auf den 1. Januar 2005 in Kraft und es ersetzt jenes
 vom 4. Januar 2000.
 12.5
 Die laufenden Renten werden durch die Reglementsrevision nicht berührt.
 
-1/2006
+1/2011
