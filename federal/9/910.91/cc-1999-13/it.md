@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle forme di azienda
 910.91
 
 (Ordinanza sulla terminologia agricola, OTerm)
-del 7 dicembre 1998 (Stato 1° gennaio 2009)
+del 7 dicembre 1998 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -219,7 +219,7 @@ il gestore non può prendere decisioni per la gestione dell’azienda indipenden
 
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4873). Vedi comunque l’eccezione di cui all’ art. 5 cpv. 2 dell’O
-sull’agricoltura biologica del 22 set. 1997 (RS 910.18).
+sull’agricoltura biologica del 22 set. 1997 (RU 1997 2498).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4873).
 RS 910.13
@@ -643,18 +643,24 @@ c.
 
 la funzione di cura è predominante.
 
-3 Le superfici ai sensi del capoverso 1 lettere d, e nonché f sono considerate super-
+3 Le superfici ai sensi del capoverso 1 lettere d, e nonché f sono considerate superfi-
 
-ficie agricola utile, se:
-a.
+cie agricola utile se il gestore dimostra che:
 
 25
 26
 
 8
 
-il gestore dimostra che si tratta di superfici ai sensi dell’articolo 14 capoverso 1 lettere a, b, d oppure e, situate al di fuori del settore di utilizzazione non
-agricola, e che la loro destinazione principale è l’utilizzazione agricola; e
+a.
+
+le superfici sono situate al di fuori del settore di utilizzazione non agricola e
+la loro destinazione principale è l’utilizzazione agricola;
+
+b.
+
+si tratta di superfici di proprietà o per le quali è stato concluso un contratto
+scritto di affitto conformemente all’articolo 14 capoverso 1 lettere a, b, d oppure e;
 
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
@@ -662,13 +668,17 @@ Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
 
 Terminologia agricola
 
-b.
-
 910.91
 
-per le superfici di cui al capoverso 1 lettere e nonché f, è stato concluso un
-contratto scritto di affitto conformemente alle disposizioni determinanti della
-LAAgr27, e se la particella gestita ha una superficie di almeno 25 are.28
+c.
+
+il contratto di affitto per le superfici di cui al capoverso 1 lettere e ed f è stato
+concluso per scritto conformemente alle disposizioni determinanti della
+LAAgr27; e
+
+d.
+
+la particella gestita ha una superficie di almeno 25 are.28
 
 Art. 1729
 
@@ -726,10 +736,10 @@ rotazione viene sfruttata durante almeno un ciclo vegetativo.
 31
 
 RS 221.213.2
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2493).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5869).
 Nuovo testo giusta il n. 50 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 RS 631.0
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 3813).
@@ -1025,7 +1035,7 @@ comuni di terre, edifici o installazioni dell’azienda divisa, e
 gestisce l’azienda come gestore indipendente.
 
 Abrogato dall’art. 14 dell’O del 8 nov. 2006 sulle designazioni «montagna» e «alpe»,
-con effetto dal 1° gen. 2007 (RS 910.19).
+con effetto dal 1° gen. 2007 (RU 2006 4833).
 Originario avanti l’art. 30. Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal
 1° gen. 2004 (RU 2003 4873).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
@@ -1209,8 +1219,8 @@ Pecore munte
 Altri ovini di oltre 1 anno
 Capretti fino a 1 anno (compresi nei coefficienti degli animali di sesso
 femminile)
-Agnelli magri (ingrasso) fino a 1/2 anno che non devono essere compresi
-nelle madri (ingrasso di agnelli magri di un anno)
+Agnelli magri (ingrasso) fino a 1/2 anno che non devono essere computati
+sulle madri (ingrasso di agnelli magri su tutto l’arco dell’anno)
 
 0,25
 0,17
@@ -1232,8 +1242,7 @@ Capre nane: tenuta di animali da reddito (grandi effettivi, a scopo di lucro)
 0,0
 0,085
 
-Nuovo testo giusta il n. II dell’O del 26 nov. 2003 (RU 2003 4873). Aggiornato dal n. II
-dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3813).
+Nuovo testo giusta il n. II dell’O del 26 nov. 2003 (RU 2003 4873, 2010 1645). Aggiornato dal n. II dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3813).
 
 Terminologia agricola
 
