@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 40"
 title: "Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170366/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30934"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ Art. 3 Fonds énergie des collectivités publiques
 1 Il est institué un financement spécial dénommé fonds énergie des collectivités publiques.
 Financement
 
-2 Ce fonds est alimenté par la suppression progressive, sur cinq ans, des rabais sur les tarifs perçus par les Services industriels de Genève auprès de l’Etat, de la Ville de Genève et
-des autres communes genevoises pour la fourniture de l’eau, du gaz et de l’électricité, en application de l’article 31 de la loi sur l’organisation des Services industriels de Genève, du 5
+2 Ce fonds est alimenté par la suppression progressive, sur 5 ans, des rabais sur les tarifs perçus par les Services industriels de Genève auprès de l’Etat, de la Ville de Genève et des
+autres communes genevoises pour la fourniture de l’eau, du gaz et de l’électricité, en application de l’article 31 de la loi sur l’organisation des Services industriels de Genève, du 5
 octobre 1973.
 Budget
 
@@ -96,8 +96,8 @@ de Genève de collaborer de façon adéquate à la réalisation du projet.
 Art. 9 Décision
 Le département, sur préavis de la commission d’attribution, statue sur chaque demande.
 Art. 9A (2) Commission de recours
-Les décisions prises en application de la présente loi peuvent faire l'objet d'un recours préalable auprès de la commission cantonale de recours en matière administrative, dans sa
-composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Les décisions prises en application de la présente loi peuvent faire l'objet d'un recours préalable auprès du Tribunal administratif de première instance (3), dans sa composition prévue
+par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 Art. 10 Autorité d’exécution
 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 Art. 11 Dispositions finales
@@ -126,10 +126,13 @@ Entrée en vigueur
 
 11.06.1999
 18.09.2008
+01.01.2011
 
 01.01.2000
 01.01.2009
+01.01.2011
 
 Modifications :
 1. n.t. : 9/3
 2. n. : 9A; a. : 9/2, 9/3
+3. n.t. : rectification selon 7C/1, B 2 05 (9A)
