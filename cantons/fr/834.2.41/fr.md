@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/23356/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -45,19 +45,21 @@ Lits longs séjours
 1.3 Résidence des Chênes, 1700 Fribourg
 1.4 Home bourgeoisial des Bonnesfontaines, 1700 Fribourg
 1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
+1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 
 110
 88
 70
-80
+87
 32
+65
+
 1
 
 Liste des établissements médico-sociaux – O
 
 834.2.41
 
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 1.7 Résidence Les Epinettes, 1723 Marly
 1.8 Résidence Saint-Martin, 1741 Cottens
 1.9 Home du Gibloux, 1726 Farvagny
@@ -65,12 +67,11 @@ Liste des établissements médico-sociaux – O
 1.11 Villa Beausite, 1700 Fribourg
 1.12 Maison Sainte Jeanne-Antide, 1762 Givisiez
 
-65
 50
-78
+83
 48
 55
-60
+76
 28
 
 Lits courts séjours
@@ -84,23 +85,33 @@ Lits courts séjours
 5
 
 Places en foyer de jour
+1.1 Home médicalisé de la Sarine,
+1752 Villars-sur-Glâne
 1.9 Home du Gibloux, 1726 Farvagny
 (Foyer de jour du Gibloux, 1726 Farvagny)
-
-5
-
 2
+
+8
+5
 
 SINGINE
 
 Lits longs séjours
-2.1 Pflegeheim des Sensebezirks, 1712 Tafers
-2.2 Pflegeheim Sonnmatt, 3185 Schmitten
-2.3 Pflegeheim Wolfacker, 3186 Düdingen
-2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-2.5 Alters- und Pflegeheim Bachmatte, 1716 Plaffeien
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-2.7 Pflegeheim Auried, 3175 Flamatt
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+2.7
+
+Pflegeheim des Sensebezirks, 1712 Tafers
+Pflegeheim Sonnmatt, 3185 Schmitten
+Pflegeheim Wolfacker, 3186 Düdingen
+Alters- und Pflegeheim Region Aergera, 1735 Giffers
+Alters- und Pflegeheim Bachmatte, 1716 Plaffeien
+Alters- und Pflegeheim St. Martin, 1712 Tafers
+Pflegeheim Auried, 3175 Flamatt
 
 93
 49
@@ -115,29 +126,31 @@ Lits courts séjours
 2.2 Pflegeheim Sonnmatt, 3185 Schmitten
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
+2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
 
 3
 1
 2
 1
+3
 2
 
 Liste des établissements médico-sociaux – O
 
 834.2.41
 
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
 2.7 Pflegeheim Auried, 3175 Flamatt
+2.8 La Famille au Jardin, 1717 St. Ursen
 
 3
-2
+1
 
 Places en foyer de jour
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 (Tagesheim St. Wolfgang, 3186 Düdingen)
 2.8 La Famille au Jardin, 1717 St. Ursen
 
-4
+8
 10
 
 3
@@ -155,12 +168,8 @@ Lits longs séjours
 3.8 Foyer Saint-Vincent, 1628 Vuadens
 3.9 Foyer Saint-Germain, 1663 Gruyères
 3.10 Foyer Saint-Joseph, 1625 Sâles
-3.11 EMS Les Camélias, Hôpital psychiatrique cantonal,
-1633 Marsens
+3.11 …
 3.12 Foyer Saint-Joseph, 1642 Sorens
-Lits courts séjours
-3.10 Foyer Saint-Joseph, 1625 Sâles
-4
 
 33
 85
@@ -172,38 +181,43 @@ Lits courts séjours
 38
 31
 31
-6
 22
 
+Lits courts séjours
+3.3 Home de la Vallée de la Jogne, 1637 Charmey
+3.10 Foyer Saint-Joseph, 1625 Sâles
+4
+
+1
 3
 
 LAC
 
 Lits longs séjours
-4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Morat
-4.2 Pflegeheim Jeuss, 1793 Jeuss
-4.3 Home médicalisé Saint-François, 1784 Courtepin
+4.1
+4.2
+4.3
+4.4
+
+Medizinisches Pflegeheim des Seebezirks, 3280 Morat
+Pflegeheim Jeuss, 1793 Jeuss
+Home médicalisé Saint-François, 1784 Courtepin
+Home pour personnes âgées du Vully, 1786 Sugiez
 
 65
 46
 44
+32
 3
 
 Liste des établissements médico-sociaux – O
 
-4.4
-4.5
-4.6
-4.7
-
 834.2.41
 
-Home pour personnes âgées du Vully, 1786 Sugiez
-Alters- und Pflegeheim Kerzers, 3210 Kerzers
-Altersheim Ulmiz, 3214 Ulmiz
-Résidence Beaulieu, 3280 Morat
+4.5 Alters- und Pflegeheim Kerzers, 3210 Kerzers
+4.6 Altersheim Ulmiz, 3214 Ulmiz
+4.7 Résidence Beaulieu, 3280 Morat
 
-32
 34
 18
 20
@@ -218,7 +232,6 @@ Lits courts séjours
 Places en foyer de jour
 4.2 Pflegeheim Jeuss, 1793 Jeuss
 (Tagesstätte « Les Platanes », 1793 Jeuss)
-
 5
 
 5
@@ -230,17 +243,18 @@ Lits longs séjours
 5.2 Foyer de Notre-Dame Auxiliatrice, 1678 Siviriez
 5.3 Foyer Sainte-Marguerite,1687 Vuisternens-devantRomont
 
+89
+55
 42
 
 Lits courts séjours
+5.1 Home médicalisé du district de la Glâne,
+1681 Billens
 5.3 Foyer Sainte-Marguerite, 1687 Vuisternens-devant-Romont
-
-3
-
 6
 
-89
-55
+1
+3
 
 BROYE
 
@@ -253,7 +267,7 @@ Lits longs séjours
 76
 48
 32
-35
+38
 
 Lits courts séjours
 6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
@@ -261,18 +275,18 @@ Lits courts séjours
 
 4
 7
+
+Places en foyer de jour
 4
 
 Liste des établissements médico-sociaux – O
 
-Places en foyer de jour
 6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
 (Foyer de jour Les Mouettes, 1470 Estavayer-le-Lac)
 7
 
 834.2.41
-
-8
+7
 
 VEVEYSE
 
@@ -294,15 +308,34 @@ Places en foyer de jour
 7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
 (Foyer de jour Maison Saint-Joseph,
 1618 Châtel-Saint-Denis)
+8 AUTRES ÉTABLISSEMENTS
+Lits longs séjours
+8.1 EMS Les Camélias, Réseau fribourgeois
+de soins en santé mentale, 1633 Marsens
+8.2 Institution de santé pour les religieuses
+et religieux, 1700 Fribourg
+(personnes des niveaux de soins C et D)
 
 8
+
+15
+
+50
 
 Art. 2
 L’arrêté du 4 décembre 2001 fixant la liste des établissements médicosociaux du canton de Fribourg (RSF 834.2.41) est abrogé.
 Art. 3
 1 La présente ordonnance entre en vigueur avec effet rétroactif au 1er juillet
+
 2007.
-2 Elle peut, dans les trente jours dès sa publication, faire l’objet d’un
+Elle peut, dans les trente jours dès sa publication, faire l’objet d’un
 recours au Tribunal administratif fédéral.
+2
 
 5
+
+Liste des établissements médico-sociaux – O
+
+834.2.41
+
+6
