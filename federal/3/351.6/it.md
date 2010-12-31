@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/237"
 title: "Legge federale del 22 giugno 2001 sulla cooperazione con la Corte penale internazionale (LCPI)"
 short: "LCPI"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20070101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cooperazione con la Corte penale internazionale
 351.6
 
 (LCPI)
-del 22 giugno 2001 (Stato 13 giugno 2006)
+del 22 giugno 2001 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoverso 1 della Costituzione federale1;
@@ -151,6 +151,13 @@ misure ordinate dall’Ufficio centrale e senza intraprendere propri atti proced
 merito.
 2 Gli atti delle autorità di esecuzione non sono impugnabili.
 
+Art. 6
+
+Immunità
+
+1 Su domanda del Dipartimento federale di giustizia e polizia (Dipartimento), il
+
+Consiglio federale decide sulle questioni in materia di immunità ai sensi dell’articolo
 5
 6
 
@@ -161,15 +168,8 @@ RS 0.312.1
 
 Cooperazione con la Corte penale internazionale
 
-Art. 6
-
 351.6
 
-Immunità
-
-1 Su domanda del Dipartimento federale di giustizia e polizia (Dipartimento), il
-
-Consiglio federale decide sulle questioni in materia di immunità ai sensi dell’articolo
 98 in relazione con l’articolo 27 dello Statuto7 che si pongono nell’esecuzione di una
 richiesta.
 2 Nei casi di cui al capoverso 1, il Dipartimento può ordinare arresti o altre misure
@@ -354,14 +354,7 @@ oggetto diverso dalla consegna o dall’estradizione, l’Ufficio centrale decid
 3 Se ha dato la precedenza alla richiesta dello Stato, ma quest’ultima è in seguito
 
 respinta, l’Ufficio centrale ne informa senza indugio la Corte.
-Art. 15
 
-Indennità
-
-1 Le disposizioni del diritto federale in materia di indennità per carcerazione ingiu-
-
-stificata e altri pregiudizi sofferti si applicano per analogia ai procedimenti svolti in
-Svizzera, su richiesta della Corte e conformemente alla presente legge, contro la persona perseguita.
 11
 
 RS 0.312.1
@@ -369,9 +362,16 @@ RS 0.312.1
 5
 
 351.6
+Art. 15
 
 Assistenza giudiziaria
 
+Indennità
+
+1 Gli articoli 429 e 431 del Codice di procedura penale del 5 ottobre 200712 (CPP) si
+
+applicano per analogia ai procedimenti svolti in Svizzera, su richiesta della Corte e
+conformemente alla presente legge, contro la persona perseguita.13
 2 L’indennità può essere ridotta o negata se la persona perseguita ha provocato per
 
 sua colpa l’apertura dell’inchiesta o la propria carcerazione o ha intralciato o prolungato temerariamente il procedimento.
@@ -389,7 +389,7 @@ fissato.
 
 4 L’indennità è negata nella misura in cui la Corte abbia già accordato o rifiutato
 
-un’indennità conformemente all’articolo 85 dello Statuto12.
+un’indennità conformemente all’articolo 85 dello Statuto14.
 
 Capitolo 3: Consegna delle persone perseguite o condannate dalla Corte
 Sezione 1: Condizioni
@@ -402,7 +402,7 @@ Principio
 risulta che il reato è di competenza della Corte.
 2 Se la Corte esamina un’eccezione in ordine alla propria competenza secondo gli
 
-articoli 17–19 dello Statuto13, l’Ufficio centrale può soprassedere all’esecuzione
+articoli 17–19 dello Statuto15, l’Ufficio centrale può soprassedere all’esecuzione
 della richiesta sino a quando la Corte non abbia deciso.
 3 Se un cittadino svizzero è consegnato alla Corte, l’Ufficio centrale le chiede che
 
@@ -414,6 +414,14 @@ Contenuto della richiesta e documenti a sostegno
 1 La richiesta di arresto e di consegna di una persona contro cui la Corte ha emesso
 
 un mandato d’arresto contiene:
+
+12
+13
+14
+15
+
+6
+
 a.
 
 dati segnaletici della persona ricercata sufficienti a identificarla e informazioni concernenti il luogo in cui probabilmente si trova;
@@ -426,15 +434,19 @@ c.
 
 i motivi d’arresto.
 
+RS 312.0
+Nuovo testo giusta il n. II 14 dell'all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+RS 0.312.1
+RS 0.312.1
+
+Cooperazione con la Corte penale internazionale
+
+351.6
+
 2 La richiesta di arresto e di consegna di una persona la cui colpevolezza è già stata
 
 riconosciuta contiene:
-
-12
-13
-
-6
-
 a.
 
 una copia del mandato d’arresto;
@@ -443,14 +455,7 @@ b.
 
 una copia della sentenza;
 
-RS 0.312.1
-RS 0.312.1
-
-Cooperazione con la Corte penale internazionale
-
 c.
-
-351.6
 
 se la persona ricercata è stata condannata a una pena, una copia della condanna unitamente, in caso di pena detentiva, all’indicazione della parte di
 pena già scontata e della parte che resta da scontare.
@@ -463,7 +468,7 @@ un breve esposto dei fatti essenziali atto a consentire una valutazione giuridic
 
 b.
 
-le disposizioni applicabili dello Statuto14 e del Regolamento di procedura e
+le disposizioni applicabili dello Statuto16 e del Regolamento di procedura e
 di prova della Corte.
 
 Sezione 2: Carcerazione in vista di consegna e sequestro conservativo
@@ -509,11 +514,17 @@ Ordine di arresto in vista di consegna
 
 1 L’ordine di arresto in vista di consegna può essere impugnato mediante ricorso
 
-dinanzi al Tribunale penale federale entro dieci giorni dalla notificazione scritta.15
+dinanzi al Tribunale penale federale entro dieci giorni dalla notificazione scritta.17
 L’ordine contiene:
+16
 
-14
-15
+RS 0.312.1
+
+7
+
+351.6
+
+Assistenza giudiziaria
 
 a.
 
@@ -522,16 +533,6 @@ le indicazioni sulla persona perseguita e sul reato contestatole;
 b.
 
 la menzione del fatto che la Corte ne chiede la consegna;
-
-RS 0.312.1
-Nuovo testo giusta il n. 14 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-
-7
-
-351.6
-
-Assistenza giudiziaria
 
 c.
 
@@ -549,10 +550,11 @@ richiesta. La informa sulle condizioni della consegna e della consegna semplific
 (art. 23). La persona perseguita è brevemente interrogata sulla sua situazione personale nonché su eventuali obiezioni contro l’ordine di arresto in vista di consegna o la
 consegna e sui motivi di tali obiezioni; il patrocinatore può partecipare a questa
 audizione.
-4 L’ordine di arresto in vista di consegna può essere impugnato mediante ricorso
+4 L’ordine di arresto in vista di consegna può essere impugnato mediante reclamo
 
-dinanzi al Tribunale penale federale entro dieci giorni dalla notificazione scritta.16 Il
-ricorso non ha effetto sospensivo, salvo disposizione contraria della Corte dei reclami penali o del suo presidente.17
+dinanzi alla Corte dei reclami penali del Tribunale penale federale entro dieci giorni
+dalla notificazione scritta. Alla procedura di reclamo si applicano per analogia gli
+articoli 379–392 CPP18.19
 Art. 20
 
 Carcerazione in vista di consegna
@@ -564,45 +566,44 @@ procedura.
 
 revocata in qualsiasi fase della procedura. La persona perseguita può presentare in
 ogni momento una domanda di scarcerazione. Prima di decidere, l’Ufficio centrale
-ne informa la Corte e tiene pienamente conto delle sue raccomandazioni. La decisione dell’Ufficio centrale può essere impugnata mediante ricorso dinanzi al Tribunale
-penale federale entro dieci giorni dalla notificazione scritta.18 Il ricorso non ha
-effetto sospensivo, salvo disposizione contraria della Corte dei reclami penali o del
-suo presidente.19
+ne informa la Corte e tiene pienamente conto delle sue raccomandazioni. La decisione dell’Ufficio centrale può essere impugnata mediante reclamo dinanzi alla Corte
+dei reclami penali del Tribunale penale federale entro dieci giorni dalla notificazione
+scritta. Alla procedura di reclamo si applicano per analogia gli articoli 379–392
+CPP20.21
 3 Se la persona perseguita si trova già in carcere preventivo o espiatorio, l’ordine di
 
 arresto in vista di consegna comporta, fatte salve altre istruzioni della Corte, gli
 effetti principali seguenti:
+a.
 
-16
 17
 18
 19
+20
+21
 
 8
 
-a.
-
 la persona perseguita non può essere liberata né espulsa dalla Svizzera senza
 il consenso dell’Ufficio centrale;
+Nuovo testo giusta il n. 14 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+RS 312.0
+Nuovo testo giusta il n. II 14 dell'all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+RS 312.0
+Nuovo testo dei IV e V per. giusta il N. II 14 dell'all. 1 del Codice di diritto processuale
+penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+
+Cooperazione con la Corte penale internazionale
+
+351.6
 
 b.
 
 qualsiasi agevolazione delle condizioni di carcerazione è subordinata al consenso dell’Ufficio centrale;
 
-Nuovo testo giusta il n. 14 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo del per. giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale
-federale, in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo del per. giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-Cooperazione con la Corte penale internazionale
-
 c.
-
-351.6
 
 la concessione dei diritti di visita e il controllo della corrispondenza avvengono d’intesa con l’Ufficio centrale.
 
@@ -620,7 +621,9 @@ dall’inizio della carcerazione in vista di consegna.
 
 mente, la scarcerazione di cui al capoverso 1 non pregiudica l’arresto ulteriore e la
 consegna della persona perseguita.
-4 Per il rimanente, alla scarcerazione si applicano gli articoli 53–60 della legge federale del 15 giugno 193420 sulla procedura penale.
+4 Per il rimanente, alla scarcerazione si applicano per analogia le disposizioni sulla
+
+cauzione di cui agli articoli 238–240 CPP22.23
 
 Sezione 3: Decisione di consegna
 Art. 22
@@ -655,20 +658,23 @@ consegna, sempreché non vi si oppongano considerazioni speciali.
 2 Se lo ritiene necessario ai fini dell’autorizzazione, l’Ufficio centrale può chiedere
 
 alla Corte di trasmettergli i documenti di cui all’articolo 17.
-3 La persona perseguita può revocare la rinuncia di cui al capoverso 1 fintanto che
-
-l’Ufficio centrale non abbia autorizzato la consegna.
-
-20
+22
+23
 
 RS 312.0
+Nuovo testo giusta il n. II 14 dell'all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 9
 
 351.6
-Art. 24
 
 Assistenza giudiziaria
+
+3 La persona perseguita può revocare la rinuncia di cui al capoverso 1 fintanto che
+
+l’Ufficio centrale non abbia autorizzato la consegna.
+Art. 24
 
 Autorizzazione della consegna
 
@@ -733,7 +739,6 @@ Principio della specialità
 
 Una persona consegnata alla Corte può essere perseguita, punita o incarcerata dalla
 stessa per tutti i reati di sua competenza.
-
 10
 
 Cooperazione con la Corte penale internazionale
@@ -758,7 +763,7 @@ Principio
 a sostegno risulta che il reato è di competenza della Corte.
 2 Se la Corte esamina un’eccezione in ordine alla propria competenza secondo gli
 
-articoli 17–19 dello Statuto21, l’Ufficio centrale può differire l’esecuzione della
+articoli 17–19 dello Statuto24, l’Ufficio centrale può differire l’esecuzione della
 richiesta sino alla decisione della Corte; rimane salva la facoltà di ordinare o mantenere misure cautelari.
 Art. 30
 
@@ -767,7 +772,7 @@ Forme di cooperazione
 La cooperazione secondo il presente capitolo può comprendere qualsiasi atto processuale non considerato inammissibile dal diritto svizzero che faciliti le inchieste e
 il perseguimento penale concernenti reati di competenza della Corte o serva a recuperare il prodotto di simili reati, segnatamente:
 
-21
+24
 
 a.
 
@@ -841,7 +846,7 @@ Su domanda esplicita della Corte, le richieste sono eseguite nelle forme da essa
 a.
 
 le dichiarazioni di testimoni e periti sono confermate nella forma prescritta
-dallo Statuto22 o dal Regolamento di procedura e di prova della Corte;
+dallo Statuto25 o dal Regolamento di procedura e di prova della Corte;
 
 b.
 
@@ -871,7 +876,7 @@ l’Ufficio centrale dà seguito alla richiesta secondo le disposizioni del pres
 b.
 
 deve essere avviata una procedura secondo la legge federale del 20 marzo
-198123 sull’assistenza internazionale in materia penale se in virtù del diritto
+198126 sull’assistenza internazionale in materia penale se in virtù del diritto
 interno dello Stato richiedente il reato contestato è un crimine grave.
 
 Sezione 2: Singole forme di cooperazione
@@ -884,8 +889,8 @@ Principi che reggono l’interrogatorio
 all’assistenza di un interprete competente e alle traduzioni necessarie per rispettare
 l’equità.
 
-22
-23
+25
+26
 
 12
 
@@ -904,7 +909,7 @@ deponendo testimonierebbe contro sé stesso o contro una delle persone menzionat
 
 b.
 
-il suo rifiuto è inteso a impedire la divulgazione di informazioni confidenziali in relazione con la sicurezza nazionale secondo l’articolo 72 dello Statuto24.
+il suo rifiuto è inteso a impedire la divulgazione di informazioni confidenziali in relazione con la sicurezza nazionale secondo l’articolo 72 dello Statuto27.
 
 3 Prima dell’interrogatorio la persona interrogata deve essere informata dei suoi
 diritti secondo il capoverso 2.
@@ -955,7 +960,7 @@ Citazione a comparire
 deve essere allegata una copia della disposizione del Regolamento di procedura e di
 prova della Corte concernente l’autoincriminazione. Tale disposizione deve pervenire alla persona interessata in una lingua che quest’ultima comprende.
 
-24
+27
 
 RS 0.312.1
 
@@ -975,7 +980,7 @@ Atti d’inchiesta in territorio svizzero
 
 1 Se il Procuratore ne fa richiesta, l’Ufficio centrale può autorizzarlo a compiere in
 
-territorio svizzero atti d’inchiesta ai sensi dell’articolo 99 paragrafo 4 dello Statuto25.
+territorio svizzero atti d’inchiesta ai sensi dell’articolo 99 paragrafo 4 dello Statuto28.
 2 L’Ufficio centrale ne informa le autorità cui competerebbero tali atti in virtù del
 
 diritto svizzero.
@@ -1014,11 +1019,11 @@ o di restituzione
 1 Su richiesta della Corte, gli oggetti o i beni sequestrati a scopo conservativo pos-
 
 sono esserle in ogni momento consegnati a scopo di confisca, di devoluzione al
-Fondo per le vittime (art. 79 dello Statuto26) o di restituzione.
+Fondo per le vittime (art. 79 dello Statuto29) o di restituzione.
 2 Gli oggetti e i beni di cui al capoverso 1 comprendono:
 
-25
-26
+28
+29
 
 14
 
@@ -1194,7 +1199,7 @@ Cooperazione con la Corte penale internazionale
 351.6
 
 3 Il detentore di documenti ha il diritto di informare il proprio mandante dell’esistenza di una richiesta e di tutti i fatti con essa connessi, sempreché l’Ufficio centrale non l’abbia espressamente vietato, a titolo eccezionale o su domanda della
-Corte, comminandogli le sanzioni di cui all’articolo 292 del Codice penale27.
+Corte, comminandogli le sanzioni di cui all’articolo 292 del Codice penale30.
 
 Art. 47
 
@@ -1218,7 +1223,7 @@ centrale emana una decisione motivata concernente la concessione e la portata de
 cooperazione.
 
 Sezione 4: Rimedi giuridici
-Art. 4928
+Art. 4931
 
 Ricorso al Tribunale penale federale
 
@@ -1230,8 +1235,8 @@ Legittimazione a ricorrere
 
 È legittimata a ricorrere qualsiasi persona:
 
-27
-28
+30
+31
 
 a.
 
@@ -1252,7 +1257,7 @@ può ragionevolmente esigere che lo faccia.
 
 RS 311.0
 Nuovo testo giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 17
 
@@ -1266,7 +1271,7 @@ Motivi e termine di ricorso
 1 Il ricorrente può far valere la violazione del diritto federale, compreso l’eccesso o
 
 l’abuso del potere di apprezzamento.
-2 Se il ricorrente invoca motivi che, secondo le disposizioni dello Statuto29, possono
+2 Se il ricorrente invoca motivi che, secondo le disposizioni dello Statuto32, possono
 
 essere valutati soltanto dalla Corte, l’Ufficio centrale le trasmette l’atto di ricorso,
 sempreché essa non abbia già deciso.
@@ -1281,12 +1286,12 @@ Art. 52
 Effetto sospensivo
 
 1 I ricorsi hanno effetto sospensivo.
-2 In caso d’urgenza ai sensi dell’articolo 99 paragrafo 2 dello Statuto30, l’Ufficio
+2 In caso d’urgenza ai sensi dell’articolo 99 paragrafo 2 dello Statuto33, l’Ufficio
 centrale può chiedere al Tribunale penale federale e al Tribunale federale di togliere
-l’effetto sospensivo.31
+l’effetto sospensivo.34
 3 Se tolgono l’effetto sospensivo, il Tribunale penale federale e il Tribunale federale
 
-possono subordinare la loro decisione alla condizione di cui all’articolo 93 paragrafo 8 capoverso b dello Statuto.32
+possono subordinare la loro decisione alla condizione di cui all’articolo 93 paragrafo 8 capoverso b dello Statuto.35
 
 Capitolo 5: Esecuzione delle sanzioni pronunciate dalla Corte
 Sezione 1: Decisioni penali
@@ -1309,19 +1314,19 @@ dimora abitualmente in Svizzera.
 
 nato dimora abitualmente all’estero, sempreché disponga di beni in Svizzera.
 
-29
-30
-31
 32
+33
+34
+35
 
 18
 
 RS 0.312.1
 RS 0.312.1
 Nuovo testo giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 Cooperazione con la Corte penale internazionale
 
@@ -1366,7 +1371,7 @@ Spese
 
 1 Le spese di trasporto e le spese di cui all’articolo 100 paragrafo 1 capoversi c–e
 
-dello Statuto33 sono a carico della Corte.
+dello Statuto36 sono a carico della Corte.
 2 La Confederazione assume le altre spese di esecuzione delle pene. Ai fini del cal-
 
 colo delle spese di carcerazione sono determinanti le tariffe pattuite tra la Corte e lo
@@ -1377,9 +1382,9 @@ Sezione 2: Ordinanze di confisca
 Art. 58
 L’articolo 41 si applica per analogia all’esecuzione delle ordinanze di confisca se la
 Corte si è già pronunciata sull’impiego degli oggetti o dei beni conformemente agli
-articoli 75 o 79 dello Statuto34 e chiede alla Svizzera di procedere all’esecuzione.
-33
-34
+articoli 75 o 79 dello Statuto37 e chiede alla Svizzera di procedere all’esecuzione.
+36
+37
 
 RS 0.312.1
 RS 0.312.1
@@ -1395,20 +1400,7 @@ Art. 59
 
 Modifica del diritto vigente
 
-Gli atti normativi seguenti sono modificati come segue:
-1. Legge federale del 20 marzo 198135 sull’assistenza internazionale in materia
-penale
-Ingresso
-...
-Art. 1 cpv. 1, frase introduttiva
-...
-2. Decreto federale del 21 dicembre 1995 36 concernente la cooperazione con i
-tribunali internazionali incaricati del perseguimento penale delle violazioni
-gravi del diritto internazionale umanitario
-Ingresso
-...
-Art. 34 cpv. 4
-...
+...38
 Art. 60
 
 Referendum ed entrata in vigore
@@ -1416,14 +1408,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200237
+Data dell’entrata in vigore: 1° luglio 200239
 
-35
-36
-37
+38
+39
 
 20
 
-RS 351.1. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 351.20. Le modifiche qui appresso sono inserite nel DF menzionato.
-DCF del 4 feb. 2002 (RU 2002 1512).
+Le modifiche possono essere consultate alla RU 2002 1493.
+DCF del 4 feb. 2002

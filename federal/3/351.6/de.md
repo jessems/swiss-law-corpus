@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/237"
 title: "Bundesgesetz vom 22. Juni 2001 über die Zusammenarbeit mit dem Internationalen Strafgerichtshof (ZISG)"
 short: "ZISG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20070101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit dem Internationalen Strafgerichtshof
 351.6
 
 (ZISG)
-vom 22. Juni 2001 (Stand am 13. Juni 2006)
+vom 22. Juni 2001 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 Absatz 1 der Bundesverfassung1,
@@ -359,10 +359,9 @@ SR 0.312.1
 5
 
 351.6
+Art. 14
 
 Rechtshilfe
-
-Art. 14
 
 Konkurrierende Ersuchen
 
@@ -380,10 +379,10 @@ Art. 15
 
 Entschädigung
 
-1 Die Bestimmungen des Bundesrechts über die Entschädigung für ungerechtfertigte
+1 Die Artikel 429 und 431 der Strafprozessordnung vom 5. Oktober 200712 (StPO)
 
-Haft und andere Nachteile gelten sinngemäss für Verfahren, die auf Ersuchen des
-Gerichtshofs gegen die verfolgte Person nach diesem Gesetz in der Schweiz durchgeführt worden sind.
+gelten sinngemäss für Verfahren, die auf Ersuchen des Gerichtshofs gegen die
+verfolgte Person nach diesem Gesetz in der Schweiz durchgeführt worden sind.13
 2 Die Entschädigung kann herabgesetzt oder verweigert werden, wenn die verfolgte
 
 Person die Untersuchung oder die Haft schuldhaft verursacht oder das Verfahren
@@ -402,7 +401,7 @@ das Überstellungsersuchen mit den dazugehörigen Unterlagen nicht fristgerecht 
 4 Die
 
 Entschädigung wird verweigert, soweit der Gerichtshof eine solche nach
-Artikel 85 des Statuts12 zugesprochen oder abgelehnt hat.
+Artikel 85 des Statuts14 zugesprochen oder abgelehnt hat.
 
 3. Kapitel:
 Überstellung der vom Gerichtshof verfolgten oder verurteilten
@@ -419,10 +418,15 @@ Gerichtshofs fällt.
 
 11
 12
+13
+14
 
 6
 
 SR 0.312.1
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 14 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 SR 0.312.1
 
 Zusammenarbeit mit dem Internationalen Strafgerichtshof
@@ -431,7 +435,8 @@ Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
 2 Prüft der Gerichtshof eine Anfechtung der Zuständigkeit nach den Artikeln 17–19
 
-des Statuts13, so kann die Zentralstelle die Erledigung des Ersuchens so lange aufschieben, bis der Gerichtshof entschieden hat.
+des Statuts15, so kann die Zentralstelle die Erledigung des Ersuchens so lange
+aufschieben, bis der Gerichtshof entschieden hat.
 3 Wird eine Schweizer Bürgerin oder ein Schweizer Bürger dem Gerichtshof über-
 
 stellt, so ersucht die Zentralstelle diesen um Rückführung nach Abschluss des Verfahrens.
@@ -482,7 +487,7 @@ Beurteilung der Tat erlaubt;
 
 b.
 
-die anwendbaren Bestimmungen des Statuts14 sowie der Verfahrens- und
+die anwendbaren Bestimmungen des Statuts16 sowie der Verfahrens- und
 Beweisordnung des Gerichtshofs.
 
 2. Abschnitt: Überstellungshaft und Sicherstellung
@@ -492,8 +497,8 @@ Fahndung, Festnahme und Sicherstellung
 
 1 Ersuchen um Fahndung und Festnahme enthalten:
 
-13
-14
+15
+16
 
 a.
 
@@ -566,11 +571,10 @@ erklärt ihr die Voraussetzungen der Überstellung und der vereinfachten Überst
 (Art. 23). Die verfolgte Person wird kurz über ihre persönlichen Verhältnisse einvernommen und befragt, ob und aus welchen Gründen sie Einwendungen gegen den
 Überstellungshaftbefehl oder die Überstellung erhebt; ihr Rechtsbeistand kann dabei
 mitwirken.
-4 Gegen den Überstellungshaftbefehl kann innert zehn Tagen ab der schriftlichen
+4 Gegen den Überstellungshaftbefehl kann die verfolgte Person innert zehn Tagen ab
 
-Eröffnung beim Bundesstrafgericht Beschwerde geführt werden.15 Die Beschwerde
-hat keine aufschiebende Wirkung, ausser wenn die Beschwerdekammer oder ihr
-Präsident beziehungsweise ihre Präsidentin sie anordnet.16
+der schriftlichen Eröffnung Beschwerde bei der Beschwerdekammer des Bundesstrafgerichts führen. Für das Beschwerdeverfahren gelten die Artikel 379–392
+StPO17 sinngemäss.18
 Art. 20
 
 Überstellungshaft
@@ -578,15 +582,15 @@ Art. 20
 1 Die Überstellungshaft bleibt grundsätzlich während des ganzen Verfahrens auf-
 
 rechterhalten.
-15
-16
+
+17
+18
 
 8
 
-Fassung gemäss Anhang Ziff. 14 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-Fassung des Satzes gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 14 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 
 Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
@@ -596,9 +600,10 @@ Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
 wenn dies nach den Umständen angezeigt erscheint. Die verfolgte Person kann
 jederzeit ein Haftentlassungsgesuch einreichen. Vor ihrem Entscheid informiert die
-Zentralstelle den Gerichtshof und berücksichtigt dessen Empfehlungen vollumfänglich. Gegen den Entscheid der Zentralstelle kann innert zehn Tagen ab der schriftlichen Eröffnung beim Bundesstrafgericht Beschwerde geführt werden.17 Die
-Beschwerde hat keine aufschiebende Wirkung, ausser wenn die Beschwerdekammer
-oder ihr Präsident beziehungsweise ihre Präsidentin sie anordnet.18
+Zentralstelle den Gerichtshof und berücksichtigt dessen Empfehlungen vollumfänglich. Gegen den Entscheid der Zentralstelle kann die verfolgte Person innert zehn
+Tagen ab der schriftlichen Eröffnung Beschwerde bei der Beschwerdekammer des
+Bundessstrafgerichts führen. Für das Beschwerdeverfahren gelten die Artikel 379–
+392 StPO19 sinngemäss.20
 3 Befindet sich die verfolgte Person bereits in Untersuchungs- oder Strafhaft, so hat
 
 der Überstellungshaftbefehl, andere Anweisungen des Gerichtshofs vorbehalten, insbesondere folgende Wirkungen:
@@ -631,27 +636,28 @@ Absatz 1 mit der Versetzung in die Überstellungshaft.
 3 Ist die Person nach Absatz 1 aus der Haft entlassen worden, so schliesst dies ihre
 spätere Festnahme und Überstellung nicht aus, wenn das Überstellungsersuchen und
 die dazugehörigen Unterlagen zu einem späteren Zeitpunkt übermittelt werden.
-4 Im Übrigen gelten für die Haftentlassung die Artikel 53–60 des Bundesgesetzes
+4 Im Übrigen gelten für die Haftentlassung sinngemäss die Artikel 238–240 StPO21
 
-vom 15. Juni 193419 über die Bundesstrafrechtspflege.
+über die Sicherheitsleistung.
 
 3. Abschnitt: Überstellungsentscheid
 Art. 22
 
 Rechtliches Gehör
 
-1 Das Überstellungsersuchen und die dazugehörigen Unterlagen werden der verfolg-
+1 Das Überstellungsersuchen und die dazugehörigen Unterlagen werden der ver-
 
-ten Person und gegebenenfalls ihrem Rechtsbeistand vorgelegt.
+folgten Person und gegebenenfalls ihrem Rechtsbeistand vorgelegt.
+2 Die ausführende Behörde erklärt der verfolgten Person die Voraussetzungen der
 
-17
-18
+Überstellung sowie der vereinfachten Überstellung und weist sie auf ihr Recht hin:
 19
+20
+21
 
-Fassung des Satzes gemäss Anhang Ziff. 14 des Strafgerichtsgesetzes vom 4. Okt. 2002,
-in Kraft seit 1. April 2004 (SR 173.71).
-Fassung des Satzes gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 312.0
+Fassung vierter und fünfter Satz gemäss Anhang 1 Ziff. II 14 der Strafprozessordnung
+vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 SR 312.0
 
 9
@@ -660,9 +666,6 @@ SR 312.0
 
 Rechtshilfe
 
-2 Die ausführende Behörde erklärt der verfolgten Person die Voraussetzungen der
-
-Überstellung sowie der vereinfachten Überstellung und weist sie auf ihr Recht hin:
 a.
 
 die Zuständigkeit des Gerichtshofs anzufechten;
@@ -676,6 +679,9 @@ sie keinen Rechtsbeistand hat, sich von der Zentralstelle einen Rechtsbeistand o
 
 und befragt, ob und aus welchen Gründen sie Einwendungen gegen die Überstellung
 erhebt. Ihr Rechtsbeistand kann dabei mitwirken.
+4 Im Übrigen gelten für die Haftentlassung sinngemäss die Artikel 238–240 StPO22
+
+über die Sicherheitsleistung.23
 Art. 23
 
 Vereinfachte Überstellung
@@ -717,17 +723,23 @@ lichen Anordnungen im Einvernehmen mit dem Gerichtshof.
 
 vereinbarte Zeitspanne aufschieben, wenn die zu überstellende Person in der
 Schweiz wegen anderer strafbarer Handlungen verfolgt wird oder sich in Haft befindet.
-3 Wird die Überstellung abgelehnt, so hebt die Zentralstelle die Überstellungshaft
-
-auf.
+22
+23
 
 10
 
+SR 312.0
+Eingefügt durch Anhang 1 Ziff. II 14 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
 Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
-Art. 26
-
 351.6
+
+3 Wird die Überstellung abgelehnt, so hebt die Zentralstelle die Überstellungshaft
+
+auf.
+Art. 26
 
 Vorübergehende Zuführung
 
@@ -779,11 +791,11 @@ Grundsatz
 Ersuchen und den dazugehörigen Unterlagen hervorgeht, dass die Tat in die Zuständigkeit des Gerichtshofs fällt.
 2 Prüft der Gerichtshof eine Anfechtung seiner Zuständigkeit nach den Artikeln 17–
 
-19 des Statuts20, so kann die Zentralstelle die Erledigung des Ersuchens so lange
+19 des Statuts24, so kann die Zentralstelle die Erledigung des Ersuchens so lange
 aufschieben, bis der Gerichtshof entschieden hat; die Anordnung vorsorglicher
 Massnahmen wird davon nicht berührt.
 
-20
+24
 
 SR 0.312.1
 
@@ -870,7 +882,7 @@ Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
 a.
 
-Die Aussagen von Zeugen und Sachverständigen werden in der vom Statut21
+Die Aussagen von Zeugen und Sachverständigen werden in der vom Statut25
 oder von der Verfahrens- und Beweisordnung des Gerichtshofs vorgeschriebenen Form bekräftigt.
 
 b.
@@ -903,7 +915,7 @@ Gerichtshofs fällt;
 
 b.
 
-ist ein Verfahren nach dem Rechtshilfegesetz vom 20. März 198122 durchzuführen, wenn es sich um ein schweres Verbrechen nach dem innerstaatlichen
+ist ein Verfahren nach dem Rechtshilfegesetz vom 20. März 198126 durchzuführen, wenn es sich um ein schweres Verbrechen nach dem innerstaatlichen
 Recht des ersuchenden Staates handelt.
 
 2. Abschnitt: Einzelne Formen der Zusammenarbeit
@@ -918,9 +930,9 @@ Dolmetscher beigezogen und die erforderlichen Übersetzungen zur Verfügung
 gestellt, um dem Gebot der Fairness Genüge zu tun.
 2 Die Person kann die Aussage verweigern, wenn sie:
 
-21
-22
-23
+25
+26
+27
 
 a.
 
@@ -931,7 +943,7 @@ schuldig bekennen würde; oder
 b.
 
 mit der Aussageverweigerung die Offenlegung vertraulicher Informationen
-im Zusammenhang mit der nationalen Sicherheit nach Artikel 72 des Statuts23 verhindern will.
+im Zusammenhang mit der nationalen Sicherheit nach Artikel 72 des Statuts27 verhindern will.
 
 SR 0.312.1
 SR 351.1
@@ -971,8 +983,7 @@ von Schuld oder Unschuld zur Last gelegt wird;
 c.
 
 das Recht, sich von einem Rechtsbeistand ihrer Wahl verteidigen zu lassen,
-oder, falls sie keinen Rechtsbeistand hat, das Recht, sich von der Zentralstelle einen Rechtsbeistand oder gegebenenfalls einen amtlichen Rechtsbeistand
-bestellen zu lassen;
+oder, falls sie keinen Rechtsbeistand hat, das Recht, sich von der Zentralstelle einen Rechtsbeistand oder gegebenenfalls einen amtlichen Rechtsbeistand bestellen zu lassen;
 
 d.
 
@@ -998,8 +1009,9 @@ diger muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkr
 abgegeben werden, die sie versteht.
 2 Die vorgeladene Person ist nicht verpflichtet, der Vorladung Folge zu leisten. Die
 
-Zentralstelle holt beim Gerichtshof eine schriftliche Zusicherung ein, die den Zeugen oder Sachverständigen freies Geleit garantiert, wenn ein entsprechendes Gesuch
-gestellt wird.
+Zentralstelle holt beim Gerichtshof eine schriftliche Zusicherung ein, die den
+Zeugen oder Sachverständigen freies Geleit garantiert, wenn ein entsprechendes
+Gesuch gestellt wird.
 
 14
 
@@ -1013,7 +1025,7 @@ Untersuchungshandlungen auf schweizerischem Hoheitsgebiet
 
 1 Die Zentralstelle kann den Ankläger auf dessen Ersuchen ermächtigen, Unter-
 
-suchungshandlungen im Sinne von Artikel 99 Absatz 4 des Statuts24 auf schweizerischem Hoheitsgebiet vorzunehmen.
+suchungshandlungen im Sinne von Artikel 99 Absatz 4 des Statuts28 auf schweizerischem Hoheitsgebiet vorzunehmen.
 2 Die Zentralstelle informiert die Behörden, die nach schweizerischem Recht für die
 
 Untersuchungshandlungen zuständig wären.
@@ -1039,11 +1051,11 @@ Schriftstücke oder Vermögenswerte, die zu Beweiszwecken
 beschlagnahmt wurden, sowie Akten und Entscheide werden dem Gerichtshof auf
 dessen Ersuchen zur Verfügung gestellt.
 
-2 Machen Dritte, die gutgläubig Rechte erworben haben, Behörden oder Geschädig-
+2 Machen Dritte, die gutgläubig Rechte erworben haben, Behörden oder Geschä-
 
-te, die ihren gewöhnlichen Aufenthalt in der Schweiz haben, Rechte an Gegenständen, Schriftstücken oder Vermögenswerten nach Absatz 1 geltend, so werden diese
-nur herausgegeben, wenn der Gerichtshof die kostenlose Rückgabe nach Abschluss
-seines Verfahrens zusichert.
+digte, die ihren gewöhnlichen Aufenthalt in der Schweiz haben, Rechte an Gegenständen, Schriftstücken oder Vermögenswerten nach Absatz 1 geltend, so werden
+diese nur herausgegeben, wenn der Gerichtshof die kostenlose Rückgabe nach
+Abschluss seines Verfahrens zusichert.
 3 Die Herausgabe kann aufgeschoben werden, solange die Gegenstände, Schriftstü-
 
 cke oder Vermögenswerte für ein in der Schweiz hängiges Strafverfahren benötigt
@@ -1056,11 +1068,11 @@ oder zur Rückerstattung
 1 Gegenstände
 
 oder Vermögenswerte, die zu Sicherungszwecken beschlagnahmt
-wurden, können dem Gerichtshof auf Ersuchen jederzeit zur Einziehung, zur Zuweisung an den Treuhandfonds (Art. 79 des Statuts25) oder zur Rückerstattung herausgegeben werden.
+wurden, können dem Gerichtshof auf Ersuchen jederzeit zur Einziehung, zur Zuweisung an den Treuhandfonds (Art. 79 des Statuts29) oder zur Rückerstattung herausgegeben werden.
 2 Gegenstände und Vermögenswerte nach Absatz 1 umfassen:
 
-24
-25
+28
+29
 
 a.
 
@@ -1245,7 +1257,7 @@ im Interesse eines schweizerischen Verfahrens.
 
 über das Vorliegen eines Ersuchens und alle damit zusammenhängenden Tatsachen
 zu informieren, sofern die Zentralstelle dies nicht ausnahmsweise oder auf Ersuchen
-des Gerichtshofs unter Hinweis auf die Strafdrohung nach Artikel 292 des Strafgesetzbuches26 ausdrücklich untersagt hat.
+des Gerichtshofs unter Hinweis auf die Strafdrohung nach Artikel 292 des Strafgesetzbuches30 ausdrücklich untersagt hat.
 Art. 47
 
 Vereinfachtes Verfahren
@@ -1270,7 +1282,7 @@ Erachtet die Zentralstelle das Ersuchen als ganz oder teilweise erledigt, so erl
 eine begründete Verfügung über die Gewährung und den Umfang der Zusammenarbeit.
 
 4. Abschnitt: Rechtsmittel
-Art. 4927
+Art. 4931
 
 Beschwerde an das Bundesstrafgericht
 
@@ -1281,8 +1293,8 @@ Beschwerdelegitimation
 
 Zur Beschwerdeführung ist berechtigt, wer:
 
-26
-27
+30
+31
 
 18
 
@@ -1299,7 +1311,7 @@ c.
 ein schutzwürdiges Interesse an der Änderung oder Aufhebung der Verfügung hat; und
 SR 311.0
 Fassung gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Zusammenarbeit mit dem Internationalen Strafgerichtshof
 
@@ -1318,7 +1330,7 @@ Beschwerdegründe und -frist
 schreitung oder des Missbrauchs des Ermessens, gerügt werden.
 2 Macht die beschwerdeführende Person Gründe geltend, die nach den Bestimmun-
 
-gen des Statuts28 nur vom Gerichtshof beurteilt werden können, so leitet die Zentralstelle die Beschwerdeschrift an diesen weiter, sofern er noch nicht entschieden hat.
+gen des Statuts32 nur vom Gerichtshof beurteilt werden können, so leitet die Zentralstelle die Beschwerdeschrift an diesen weiter, sofern er noch nicht entschieden hat.
 3 Beschwerden gegen eine Schlussverfügung müssen innert zehn Tagen ab deren
 
 Zustellung eingereicht werden.
@@ -1330,12 +1342,12 @@ Art. 52
 Aufschiebende Wirkung
 
 1 Beschwerden haben aufschiebende Wirkung.
-2 In dringenden Fällen im Sinne von Artikel 99 Absatz 2 des Statuts29 kann die Zen-
+2 In dringenden Fällen im Sinne von Artikel 99 Absatz 2 des Statuts33 kann die Zen-
 
-tralstelle beim Bundesstrafgericht und beim Bundesgericht den Entzug der aufschiebenden Wirkung beantragen.30
+tralstelle beim Bundesstrafgericht und beim Bundesgericht den Entzug der aufschiebenden Wirkung beantragen.34
 3 Entzieht das Bundesstrafgericht oder das Bundesgericht der Beschwerde die auf-
 
-schiebende Wirkung, so kann dieser Entscheid mit der in Artikel 93 Absatz 8 Buchstabe b des Statuts genannten Bedingung verknüpft werden.31
+schiebende Wirkung, so kann dieser Entscheid mit der in Artikel 93 Absatz 8 Buchstabe b des Statuts genannten Bedingung verknüpft werden.35
 
 5. Kapitel: Vollstreckung der Sanktionen des Gerichtshofs
 1. Abschnitt: Strafentscheide
@@ -1347,10 +1359,10 @@ Voraussetzungen
 
 Strafentscheids des Gerichtshofs auf dessen Ersuchen übernehmen, wenn die verurteilte Person:
 
-28
-29
-30
-31
+32
+33
+34
+35
 
 a.
 
@@ -1363,9 +1375,9 @@ in der Schweiz ihren gewöhnlichen Aufenthalt hat.
 SR 0.312.1
 SR 0.312.1
 Fassung gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 32 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 19
 
@@ -1419,12 +1431,12 @@ Kosten
 
 1 Die Transportkosten sowie die Kosten nach Artikel 100 Absatz 1 Buchstaben c–e
 
-des Statuts32 werden vom Gerichtshof getragen.
+des Statuts36 werden vom Gerichtshof getragen.
 2 Der Bund trägt die übrigen Kosten des Strafvollzugs. Für die Berechnung der Haft-
 
 kosten sind die Ansätze massgebend, die zwischen dem Gerichtshof und dem Gaststaat nach Artikel 103 Absatz 4 des Statuts für den Strafvollzug vereinbart wurden.
 
-32
+36
 
 20
 
@@ -1437,7 +1449,7 @@ Zusammenarbeit mit dem Internationalen Strafgerichtshof
 2. Abschnitt: Einziehungsanordnungen
 Art. 58
 Auf die Vollstreckung von Einziehungsanordnungen ist Artikel 41 sinngemäss
-anwendbar, wenn der Gerichtshof nach Artikel 75 oder 79 des Statuts33 über die
+anwendbar, wenn der Gerichtshof nach Artikel 75 oder 79 des Statuts37 über die
 Verwendung der Gegenstände oder Vermögenswerte bereits entschieden hat und
 von der Schweiz die Vollstreckung verlangt.
 
@@ -1446,19 +1458,7 @@ Art. 59
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Erlasse werden wie folgt geändert:
-1. Rechtshilfegesetz vom 20. März 198134
-Ingress
-…
-Art. 1 Abs. 1 Einleitungssatz
-...
-2. Bundesbeschluss vom 21. Dezember 199535 über die Zusammenarbeit mit den
-Internationalen Gerichten zur Verfolgung von schwerwiegenden
-Verletzungen des humanitären Völkerrechts
-Ingress
-…
-Art. 34 Abs. 4
-...
+…38
 Art. 60
 
 Referendum und Inkrafttreten
@@ -1466,17 +1466,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200236
+Datum des Inkrafttretens: 1. Juli 200239
 
-33
-34
-35
-36
+37
+38
+39
 
 SR 0.312.1
-SR 351.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 351.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-BRB vom 4. Febr. 2002 (AS 2002 1513)
+Die Änderungen können unter AS 2002 1493 konsultiert werden.
+BRB vom 4. Febr. 2002
 
 21
 
