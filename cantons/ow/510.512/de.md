@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.512"
 title: "Ausführungsbestimmungen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/69954/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/69955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13790"
 format: "pdf"
 ---
@@ -39,13 +39,20 @@ Rechtsschutz
 Gegen Verfügungen betreffend das Rayonverbot und die Meldeauflagen
 kann innert 20 Tagen beim Sicherheits- und Justizdepartement schriftlich
 und begründet Beschwerde erhoben werden.
+
 2
 
-Gegen Verfügungen betreffend den Polizeigewahrsam kann innert
-20 Tagen beim Kantonsgerichtspräsidium II Beschwerde geführt werden.
-Der Beschwerde ist die aufschiebende Wirkung entzogen. Das
-Kantonsgerichtspräsidium II fällt innert nützlicher Frist einen Entscheid. Im
-Übrigen richtet sich das Verfahren nach Art. 64b der Strafprozessordnung4.
+Gegen Verfügungen betreffend Polizeigewahrsam kann innert 20 Tagen
+beim Kantonsgerichtspräsidium Beschwerde geführt werden. Der
+Beschwerde
+ist
+die
+aufschiebende
+Wirkung
+entzogen.
+Das
+Kantonsgerichtspräsidium fällt innert nützlicher Frist einen Entscheid. Im
+Übrigen richtet sich das Verfahren nach der Strafprozessordnung.4
 Art. 3
 
 Aufhebung bisherigen Rechts
@@ -59,13 +66,16 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten am 1. Januar 2010 in Kraft.
 
 1
+
 2
 3
 4
 5
 
-ABl 2009, 2165
+ABl 2009, 2165, geändert durch die Ausführungsbestimmungen über die Anpassung
+des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivilund Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember
+2010, in Kraft seit 1. Januar 2011 (ABl 2010, 2394 Ziff. 9)
 GDB 510.51
 GDB 101
-GDB 320.11
+Geändert durch AB zur Justizreform vom 6. Dezember 2010
 ABl 2007, 1000
