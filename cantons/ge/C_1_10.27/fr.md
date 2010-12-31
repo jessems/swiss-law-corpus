@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.27"
 title: "Règlement du cycle d'orientation 2001"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/173348/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31231"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ l’enseignement secondaire, du 14 octobre 1998.
 Art. 5 Conseil de direction
 1 Les directrices et les directeurs de collège sont réunis en conseil de direction sous la présidence de la directrice ou du directeur général.
 2 Le conseil de direction préavise toutes les questions qui lui sont soumises par la direction générale et émet des propositions concernant le fonctionnement et l’évolution de l’école,
-notamment dans les domaines de l’enseignement, des programmes, des manuels, des méthodes et de l’administration.
+notammentdans les domaines de l’enseignement, des programmes, des manuels, des méthodes et de l’administration.
 
 Chapitre III Corps enseignant
 Art. 6 Statut et missions de la maîtresse ou du maître
@@ -125,7 +125,7 @@ professionnelle et de l’infirmière ou de l’infirmier collaborent à la miss
 des élèves en difficulté. L’équipe travaille en lien étroit avec les enseignantes, les enseignants et les membres de la direction.
 2 La conseillère ou le conseiller social intervient à la fois en tant qu’assistant social, éducateur, animateur ou médiateur sur toutes les questions qui lui sont soumises qu’elles soient
 d’ordre social, scolaire, personnel ou familial.
-3 La ou le psychologue détaché par le service médico-pédagogique assure les fonctions d’assistance psychologique et psychothérapeutique et d’aide à l’orientation auprès des élèves,
+3 La ou le psychologue détaché par le service médico-pédagogique assure les fonctions d’assistance psychologique etpsychothérapeutique et d’aide à l’orientation auprès des élèves,
 de leurs parents et des autres partenaires de l’école. Ses prestations sont définies par un accord entre le cycle d’orientation et le service.
 4 La ou le psychologue conseiller d’orientation scolaire et professionnelle détaché par l’office pour l’orientation, la formation professionnelle et continue assure la fonction d’aide à
 l’élaboration des projets d’études ou de formation professionnelle auprès des élèves, de leurs parents et des autres partenaires de l’école. Ses prestations sont définies par un accord
@@ -212,7 +212,7 @@ Les élèves non francophones, inscrits à leur arrivée à Genève au cycle d�
 attentifs aux conséquences que peut entraîner cette dispense sur leurs études ultérieures.
 Art. 28 Ecoles privées
 Les élèves provenant des écoles privées passent en principe des épreuves d’orientation. Pour les admissions en 7 e , il est tenu compte, de manière adéquate, des préavis
-circonstanciés des directions des écoles privées. Pour les admissions en 8e et 9 e année, il est tenu compte, de manière adéquate, des demandes motivées des écoles de provenance
+circonstanciés des directions des écoles privées. Pour les admissions en 8e et 9 e année, il est tenu compte, de manière adéquate,des demandes motivées des écoles de provenance
 portant sur les dispenses d’épreuves d’orientation.
 
 Chapitre IX Evaluation et travail scolaire
@@ -455,8 +455,8 @@ a) d'une orientation scolaire;
 b) d'une promotion au degré suivant;
 c) de l'obtention du certificat.
 6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
-Art. 55A(7) Recours au Tribunal administratif
-1 Les décisions de la direction générale du cycle d’orientation et celles du conseil de discipline peuvent faire l'objet d'un recours au Tribunal administratif.
+Art. 55A(7) Recours à la chambre administrative de la Cour de justice (9)
+1 Les décisions de la direction générale du cycle d’orientation et celles du conseil de discipline peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (9).
 2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 3 L'article 55, alinéas 4 et 5, est applicable.
 
@@ -476,24 +476,13 @@ C 1 10.27
 
 R du cycle d'orientation 2001
 
-10.10.2001
-
 Date d'adoption
-
-27.08.2001
 
 Entrée en vigueur
 
-1. n.t. : 6/1
-2. n.t. : 13/4
-3. n. : 25/3; n.t. : 25/2
-4. n.t. : 25/2
-5. n.t. : 6/1, 12
-6. n. : (d. : 1 >> 1A) 1;
-n.t. : intitulé du règlement, 2°cons., chap. I
-7. n. : 46A, 54A, 54B, 54C, 54D, 54E, 55A;
-n.t. : 30/2, 30/5, 46, 47/2, 49, 50/2, 51/2, 52, 53, 54, 55
-8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+10.10.2001
+
+27.08.2001
 
 12.06.2002
 23.03.2005
@@ -514,7 +503,20 @@ n.t. : 30/2, 30/5, 46, 47/2, 49, 50/2, 51/2, 52, 53, 54, 55
 30.08.2010
 
 31.08.2010
+01.01.2011
 
 31.08.2010
+01.01.2011
 
 Modifications :
+1. n.t. : 6/1
+2. n.t. : 13/4
+3. n. : 25/3; n.t. : 25/2
+4. n.t. : 25/2
+5. n.t. : 6/1, 12
+6. n. : (d. : 1 >> 1A) 1;
+n.t. : intitulé du règlement, 2°cons., chap. I
+7. n. : 46A, 54A, 54B, 54C, 54D, 54E, 55A;
+n.t. : 30/2, 30/5, 46, 47/2, 49, 50/2, 51/2, 52, 53, 54, 55
+8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (55A (note), 55A/1
