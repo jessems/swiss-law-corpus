@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/121806/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -353,10 +353,11 @@ Sozialdienste) unterliegen der Beschwerde an die Vormundschaftsbehörde.
 
 Jugendamtes unterliegen der Beschwerde an die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom
 10. 11. 1993].
-3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können an den Appellationshof des
+3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können an das Obergericht
 
-Obergerichts weitergezogen werden (Art. 26c Abs. 3 des Gesetzes vom 28. Mai 1911 betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches [EG ZGB [BSG 211.1]]). [Fassung vom 3. 12. 2003]
+[Fassung vom 27. 10. 2010] weitergezogen werden (Art. 26c Abs. 3 des Gesetzes vom 28. Mai 1911
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches [EG ZGB [BSG 211.1]]). [Fassung vom
+3. 12. 2003]
 4 Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über die
 
 Verwaltungsrechtspflege [BSG 155.21]. [Fassung vom 3. 7. 1985]
@@ -418,3 +419,5 @@ BAG 05–128, in Kraft am 1. 1. 2006
 BAG 08–29, in Kraft am 1. 5. 2008
 12.11.2008 V
 BAG 08–128, in Kraft am 1. 2. 2009
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
