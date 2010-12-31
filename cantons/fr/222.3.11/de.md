@@ -1,42 +1,87 @@
 ---
 jurisdiction: "FR"
 number: "222.3.11"
-title: "Ausführungsreglement zum Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
+title: "Verordnung über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "de"
-version: "1997-06-01"
-source: "https://www.lexfind.ch/tolv/19666/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/19668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4550"
 format: "pdf"
 ---
 
 222.3.11
-Ausführungsreglement
-vom 3. Juni 1997
+Verordnung
+vom 30. November 2010
 
-zum Ausführungsgesetz über den Mietvertrag und den
-nichtlandwirtschaftlichen Pachtvertrag (MPVR)
+über den Mietvertrag und den nichtlandwirtschaftlichen
+Pachtvertrag (MPVV)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 24 und 27 des Ausführungsgesetzes vom 9. Mai
-1996 über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag
-(MPVG);
-auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+gestützt auf die Artikel 22 Abs. 2 und 23 Abs. 1 und 2 der Verordnung des
+Bundes vom 9. Mai 1990 über die Miete und Pacht von Wohn- und
+Geschäftsräumen (VMWG);
+gestützt auf die Artikel 24 Abs. 2 und 27 Abs. 4 des Ausführungsgesetzes
+vom 9. Mai 1996 über den Mietvertrag und den nichtlandwirtschaftlichen
+Pachtvertrag (MPVG);
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-Zinssatz für hinterlegte Mietzinse
-Der nach Artikel 24 Abs. 2 MPVG hinterlegte Mietzins wird mit dem bei
-der betreffenden Bank üblichen Zinssatz für Sparhefte verzinst.
+
+Schlichtungskommissionen
+a) Zusammensetzung
+Die Sicherheits- und Justizdirektion veröffentlicht im Staatskalender des
+Kantons Freiburg die Zusammensetzung der Schlichtungskommissionen
+sowie ihre örtliche Zuständigkeit.
 Art. 2
-Begriff des Wohnungsmangels
-Ein Wohnungsmangel nach Artikel 27 Abs. 1 MPVG besteht, wenn der
-Leerwohnungsbestand im Kanton unter 1,8 % des Wohnungsbestands
-liegt.
+
+b) Geschäftsstatistik
+
+1 Die Schlichtungskommissionen erstellen zuhanden des Amtes für Justiz
+
+halbjährlich eine Statistik der ihnen unterbreiteten Fälle. Sie nennen für
+jeden Fall die von den Parteien angeführten Gründe und den Ausgang des
+Streits.
+2 Das Amt für Justiz verfasst halbjährlich einen Bericht zuhanden des
+Eidgenössischen Volkswirtschaftsdepartements.
 Art. 3
-Inkrafttreten und Veröffentlichung
-1 Dieses Reglement wird rückwirkend auf den 1. Juni 1997 in Kraft
-gesetzt.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+
+Bekanntgabe richterlicher Urteile
+
+Die
+Gerichtsbehörden
+stellen
+dem
+Eidgenössischen
+Volkswirtschaftsdepartement ein Doppel der Urteile über angefochtene
+Mietzinse oder andere Forderungen der Vermieter zu.
 
 1
+
+222.3.11
+Art. 4
+
+Zinssatz für hinterlegte Mietzinse
+
+Der nach Artikel 24 Abs. 2 MPVG hinterlegte Mietzins wird mit dem bei
+der betreffenden Bank üblichen Zinssatz für Sparhefte verzinst.
+Art. 5
+
+Begriff des Wohnungsmangels
+
+Wohnungsmangel nach Artikel 27 Abs. 1 MPVG besteht, wenn der
+Leerwohnungsbestand im Kanton unter 1,8 % des Wohnungsbestands liegt.
+Art. 6
+
+Aufhebung bisherigen Rechts
+
+Das Ausführungsreglement vom 3. Juni 1997 zum Ausführungsgesetz über
+den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag (MPVR)
+(SGF 222.3.11) wird aufgehoben.
+Art. 7
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+2
