@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "414.4"
 title: "Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/23045/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5240"
 format: "pdf"
 ---
@@ -73,16 +73,22 @@ enfantines, primaires et du cycle d’orientation.
 CHAPITRE 2
 Organisation
 Art. 5
+
 Conseil d’Etat
+
 1 Dans les limites de la présente loi, le Conseil d’Etat définit la politique
+
 générale en matière de subventionnement des constructions scolaires.
 2 Il fixe les critères et la procédure détaillée d’attribution des subventions.
 3 Il prend les décisions qui sont placées dans sa compétence par la présente
+
 loi.
 Art. 6
 Direction compétente
-1 La Direction chargée des constructions scolaires 1) (ci-après : la
+La Direction chargée des constructions scolaires 1) (ci-après : la
 Direction) est l’autorité d’application de la présente loi.
+1
+
 2
 
 Constructions scolaires, subventions – L
@@ -150,7 +156,8 @@ Conseil d’Etat, et qui sont justifiées par la prévision d’un degré suffis
 d’utilisation scolaire, fixé par le règlement d’exécution.
 Art. 10
 
-Législations sur les marchés publics, la police des constructions
+Législations sur les marchés publics, la police des
+constructions
 et les communes
 L’octroi d’une subvention implique, pour le requérant, le respect de la
 législation sur les marchés publics, sur les forêts et la protection contre les
@@ -158,9 +165,10 @@ catastrophes naturelles et sur l'énergie, des dispositions légales en matière
 de police des constructions et de la législation relative aux communes.
 CHAPITRE 4
 Calcul des subventions
+
 Art. 11
 Montant des subventions
-1 Les frais résultant de la réalisation d’infrastructures nouvelles ou de
+Les frais résultant de la réalisation d’infrastructures nouvelles ou de
 l’agrandissement d’infrastructures existantes sont subventionnés de
 manière forfaitaire. Toutefois, si les coûts effectifs selon le décompte final
 sont inférieurs au montant du forfait, la subvention est calculée sur la base
@@ -175,111 +183,26 @@ règlement d’exécution.
 piste d’athlétisme de 100 mètres, pour l’école du cycle d’orientation, sont
 subventionnés sur la base des coûts effectifs et des standards de qualité et
 de quantité définis par le règlement d’exécution.
+1
 
 4
 
-414.4
-
 Constructions scolaires, subventions – L
+
+414.4
 
 5 A l’exception des subventions pour les locations, il n’est pas attribué de
 
 subvention lorsque le montant de celle-ci est inférieur à 15 000 francs.
 6 Les forfaits peuvent être périodiquement adaptés à l’évolution des prix
+
 (indice du coût de la construction du Mittelland).
 Art. 12
 
 Taux de subventionnement
 a) Ecoles enfantines et primaires
-1 Le taux de subventionnement dépend de la capacité financière issue du
-calcul de la classification des communes. Le barème pour l’octroi de la
-subvention aux constructions et aux transformations d’écoles enfantines et
-primaires est fixé comme il suit :
-Indice de capacité financière
-
-Taux applicable en %
-
-< 60
-
-37
-
-> 60–65
-
-34
-
-> 65–70
-
-31
-
-> 70–75
-
-28
-
-> 75–80
-
-25
-
-> 80–85
-
-22
-
-> 85–90
-
-19
-
-> 90–95
-
-16
-
-> 95–100
-
-13
-
-> 100–110
-
-10
-
-> 110–120
-
-9
-
-> 120–130
-
-8
-
-> 130–140
-
-7
-
-> 140–150
-
-6
-
-> 150–160
-
-5
-
-> 160–170
-
-4
-5
-
-414.4
-
-Constructions scolaires, subventions – L
-
-> 170–180
-
-3
-
-> 180–190
-
-2
-
->190
-
-1
-
+1 Le taux de subventionnement est fixé à 16,8 % du montant
+subventionnable.
 2 Si des constructions ou des transformations sont réalisées ou financées en
 commun par plusieurs communes ou par une association de communes, le
 taux déterminant pour le calcul de la subvention accordée à chaque
@@ -289,7 +212,6 @@ obtenue par le nombre total des habitants des communes intéressées.
 3 Pour les travaux reconnus de transformation d’un bâtiment scolaire, une
 réduction de 10 % sur le total des frais est opérée au titre d’entretien
 courant.
-
 Art. 13
 b) Ecoles du cycle d’orientation
 Le taux de la subvention pour les écoles du cycle d’orientation est de 45 % du
@@ -297,8 +219,11 @@ montant subventionnable.
 CHAPITRE 5
 Procédure
 Art. 14
+
 Demande préalable
+
 1 Toute commune ou association de communes qui envisage de procéder à
+
 des travaux hors de l’entretien courant doit déposer une demande préalable
 auprès de la Direction, au plus tard au stade de l’avant-projet.
 2 La Direction analyse cette demande en fonction des données et prévisions
@@ -308,17 +233,17 @@ Art. 15
 Approbation du programme des locaux
 Le programme des locaux est soumis à l’approbation de la Direction, sur le
 préavis de la Commission.
-Art. 16
-Préavis sur le montant provisoire de subventionnement
-Le projet définitif ainsi que les devis sont examinés par la Direction, sur le
-préavis de la Commission. Dans les limites des crédits d’engagement
 
-6
+5
 
 Constructions scolaires, subventions – L
 
 414.4
 
+Art. 16
+Préavis sur le montant provisoire de subventionnement
+Le projet définitif ainsi que les devis sont examinés par la Direction, sur le
+préavis de la Commission. Dans les limites des crédits d’engagement
 décidés par le Grand Conseil, le Conseil d’Etat approuve le projet et arrête
 le montant provisoire de subventionnement.
 Art. 17
@@ -354,33 +279,42 @@ Art. 21
 Paiement de la subvention
 Le paiement de la subvention a lieu selon les disponibilités budgétaires.
 Art. 22
+
 Acomptes
+
 1 En cours d’exécution des travaux, la Direction peut décider le versement
+
 d’acomptes proportionnels aux dépenses présumées, sur la présentation
 d’un décompte partiel.
-2 Le montant de l’acompte est proportionnel au rapport entre les dépenses
-subventionnables selon le décompte partiel et le total des dépenses
-subventionnables selon le devis approuvé.
-7
+6
 
 Constructions scolaires, subventions – L
 
 414.4
 
-3 En aucun cas le montant total de ces acomptes ne peut excéder 80 % du
+2 Le montant de l’acompte est proportionnel au rapport entre les dépenses
 
+subventionnables selon le décompte partiel et le total des dépenses
+subventionnables selon le devis approuvé.
+3 En aucun cas le montant total de ces acomptes ne peut excéder 80 % du
 montant, déterminé provisoirement, de la subvention.
 Art. 23
+
 Remboursement des subventions
+
 1 Quand une construction qui a donné lieu à une subvention vient à perdre
+
 son affectation scolaire, la commune ou l’association de communes est
 astreinte à un remboursement.
 2 La somme remboursable équivaut à la subvention versée réduite de 5 %
 par année complète d’utilisation de la construction et de 10 % par année
 complète d’utilisation des pavillons scolaires provisoires.
 Art. 24
+
 Voies de droit
+
 1 Les décisions rendues en application de la présente loi sont sujettes à
+
 recours, conformément au code de procédure et de juridiction
 administrative.
 2 Toutefois, la décision relative à l’approbation d’un projet définitif ou à
@@ -389,8 +323,11 @@ auprès de l’autorité qui a pris la décision.
 CHAPITRE 6
 Dispositions finales
 Art. 25
+
 Dispositions transitoires
+
 1 Les projets concernant des écoles enfantines et des écoles primaires qui,
+
 au moment de l’entrée en vigueur de la présente loi, ont déjà fait l’objet
 d’une approbation du programme des locaux par la Direction sont régis par
 l’ancien droit.
@@ -402,14 +339,14 @@ Art. 26
 Modification
 La loi du 8 mai 2003 sur les écoles libres publiques (RSF 411.4.1) est
 modifiée comme il suit :
-…
 
-8
+7
 
 Constructions scolaires, subventions – L
 
 414.4
 
+…
 Art. 27
 Abrogations
 Sont abrogés :
@@ -422,4 +359,4 @@ Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1) Date d’entrée en vigueur : 1er juillet 2006 (ACE 29.11.2005).
 
-9
+8

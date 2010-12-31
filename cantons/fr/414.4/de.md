@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "414.4"
 title: "Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/23045/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5240"
 format: "pdf"
 ---
@@ -72,16 +72,22 @@ Primarschul- und Orientierungsschulgebäuden.
 2. KAPITEL
 Organisation
 Art. 5
+
 Staatsrat
+
 1 In den Grenzen dieses Gesetzes legt der Staatsrat die allgemeine Politik
+
 im Bereich der Beitragsleistung an Schulbauten fest.
 2 Er legt die Kriterien und das detaillierte Verfahren für die Gewährung der
+
 Beiträge fest.
 3 Er trifft die Entscheide, für die er laut diesem Gesetz zuständig ist.
+
 Art. 6
 Zuständige Direktion
 Die für die Schulbauten zuständige Direktion 1) (die Direktion) ist
 Vollzugsbehörde dieses Gesetzes.
+
 1
 
 2
@@ -158,9 +164,10 @@ und über die Energie, die baupolizeilichen Bestimmungen und die
 Gesetzgebung über die Gemeinden einhalten.
 4. KAPITEL
 Beitragsberechnung
+
 Art. 11
 Beitragshöhe
-1 Die Kosten für die Realisierung neuer Infrastrukturen oder die
+Die Kosten für die Realisierung neuer Infrastrukturen oder die
 Erweiterung bestehender Infrastrukturen werden pauschal subventioniert.
 Liegen die tatsächlichen Kosten jedoch unter dem Pauschalbetrag, so wird
 der Beitrag auf der Basis der tatsächlichen Kosten berechnet.
@@ -173,110 +180,28 @@ Ausführungsreglement festgelegt werden, subventioniert.
 Orientierungsschulen werden auf der Basis der tatsächlichen Kosten und
 der Qualitäts- und Quantitätsstandards, die im Ausführungsreglement
 festgelegt werden, subventioniert.
+1
 
 4
 
-414.4
-
 Schulbauten, Beiträge – G
+
+414.4
 
 5 Mit Ausnahme der Beiträge an die Mietkosten werden keine Beiträge
 
 unter 15 000 Franken gewährt.
-6 Die Pauschalen können periodisch der Preisentwicklung angepasst
+Die Pauschalen können periodisch der Preisentwicklung angepasst
 werden (Baupreisindex Espace Mittelland).
+
+6
+
 Art. 12
 
 Beitragssätze
 a) Kindergärten und Primarschulen
-1 Der Beitragssatz hängt von der Finanzkraft ab, die aus der Berechnung
-der Klassifikation der Gemeinden hervorgeht. Die Skala für die
-Gewährung von Beiträgen an Bauten und Umbauten von Kindergartenund Primarschulgebäuden wird wie folgt festgelegt:
-Finanzkraftindex
-
-Anwendbarer Satz in %
-
-< 60
-
-37
-
-> 60–65
-
-34
-
-> 65–70
-
-31
-
-> 70–75
-
-28
-
-> 75–80
-
-25
-
-> 80–85
-
-22
-
-> 85–90
-
-19
-
-> 90–95
-
-16
-
-> 95–100
-
-13
-
-> 100–110
-
-10
-
-> 110–120
-
-9
-
-> 120–130
-
-8
-
-> 130–140
-
-7
-
-> 140–150
-
-6
-
-> 150–160
-
-5
-
-> 160–170
-
-4
-5
-
-414.4
-
-Schulbauten, Beiträge – G
-
-> 170–180
-
-3
-
-> 180–190
-
-2
-
-> 190
-
-1
-
+1 Der Beitragssatz wird auf 16,8 % des beitragsberechtigten Betrages
+festgelegt.
 2 Werden die Bauten oder Umbauten von mehreren Gemeinden oder einem
 Gemeindeverband realisiert oder finanziert, so wird der bestimmende Satz
 für die Berechnung des jeder Gemeinde gewährten Beitrags erreicht, indem
@@ -285,7 +210,6 @@ betreffenden Gemeinde multipliziert und die erreichte Summe durch die
 Gesamteinwohnerzahl der betroffenen Gemeinden dividiert wird.
 3 Bei den anerkannten Umbauarbeiten werden auf den Gesamtkosten 10 %
 für den laufenden Unterhalt abgezogen.
-
 Art. 13
 b) Orientierungsschulgebäude
 Der Beitragssatz beträgt bei den Gebäuden der Orientierungsschule 45 % des
@@ -294,28 +218,30 @@ beitragsberechtigten Betrags.
 Verfahren
 Art. 14
 Vorgesuch
-1 Gemeinden oder Gemeindeverbände, die Arbeiten ausserhalb des
+Gemeinden oder Gemeindeverbände, die Arbeiten ausserhalb des
 laufenden Unterhalts planen, müssen spätestens im Stadium des
 Vorprojekts bei der Direktion ein Vorgesuch einreichen.
 2 Die Direktion prüft das Gesuch aufgrund der Angaben und mit Rücksicht
 auf die Prognosen der Schülerstatistik sowie auf pädagogische,
 betriebliche und wirtschaftliche Kriterien.
+1
+
 Art. 15
 Genehmigung des Raumprogramms
 Das Raumprogramm wird der Direktion auf Antrag der Kommission zur
 Genehmigung vorgelegt.
-Art. 16
-Stellungnahme zum provisorischen Beitragsbetrag
-Das definitive Projekt und die Kostenvoranschläge werden von der
-Direktion auf Antrag der Kommission geprüft. In den Grenzen der
-Verpflichtungskredite, die vom Grossen Rat beschlossen wurden, heisst
 
-6
+5
 
 Schulbauten, Beiträge – G
 
 414.4
 
+Art. 16
+Stellungnahme zum provisorischen Beitragsbetrag
+Das definitive Projekt und die Kostenvoranschläge werden von der
+Direktion auf Antrag der Kommission geprüft. In den Grenzen der
+Verpflichtungskredite, die vom Grossen Rat beschlossen wurden, heisst
 der Staatsrat das Projekt gut und beschliesst den provisorischen
 Beitragsbetrag.
 Art. 17
@@ -354,6 +280,13 @@ Verpflichtungskredits.
 Art. 21
 Zahlung des Beitrags
 Der Beitrag wird entsprechend den budgetären Möglichkeiten ausbezahlt.
+
+6
+
+Schulbauten, Beiträge – G
+
+414.4
+
 Art. 22
 Akontozahlungen
 1 Wird eine Teilabrechnung vorgelegt, so kann die Direktion während der
@@ -362,27 +295,25 @@ voraussichtlichen Ausgaben stehen.
 2 Der Betrag der Akontozahlung entspricht dem Verhältnis der
 beitragsberechtigten Ausgaben gemäss Teilabrechnung zum Total der
 beitragsberechtigten Ausgaben gemäss genehmigtem Voranschlag.
-7
-
-Schulbauten, Beiträge – G
-
-414.4
-
 3 Diese Akontozahlungen dürfen in keinem Fall insgesamt höher sein als
-
 80 % des provisorisch festgelegten Gesamtbeitrags.
 Art. 23
 Rückerstattung
-1 Wird ein Bau, an den ein Beitrag gezahlt wurde, nicht mehr für
+Wird ein Bau, an den ein Beitrag gezahlt wurde, nicht mehr für
 schulische Zwecke genutzt, so ist die Gemeinde oder der
 Gemeindeverband zur Rückerstattung des Beitrags verpflichtet.
 2 Der Rückerstattungsbetrag entspricht dem ausbezahlten Beitrag,
 abzüglich 5 % je vollständiges Nutzungsjahr bei einem Bau
 beziehungsweise 10 % je vollständiges Nutzungsjahr bei provisorischen
 Pavillons.
+1
+
 Art. 24
+
 Rechtsmittel
+
 1 Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit
+
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 angefochten werden.
 2 Ein Entscheid über die Genehmigung eines definitiven Projekts oder über
@@ -398,22 +329,21 @@ Raumprogramm beim Inkrafttreten dieses Gesetzes bereits von der
 Direktion genehmigt wurde, werden nach bisherigem Recht behandelt.
 2 Die Projekte für Orientierungsschulbauten, die zum Zeitpunkt des
 Inkrafttretens dieses Gesetzes bereits vom Staatsrat bewilligt wurden oder
-für die bereits ein Beitrag festgelegt wurde, werden nach bisherigem Recht
-behandelt.
 1
 
-Art. 26
-Änderung bisherigen Rechts
-Das Gesetz vom 8. Mai 2003 über die Freien öffentlichen Schulen (SGF
-411.4.1) wird wie folgt geändert:
-…
-
-8
+7
 
 Schulbauten, Beiträge – G
 
 414.4
 
+für die bereits ein Beitrag festgelegt wurde, werden nach bisherigem Recht
+behandelt.
+Art. 26
+Änderung bisherigen Rechts
+Das Gesetz vom 8. Mai 2003 über die Freien öffentlichen Schulen (SGF
+411.4.1) wird wie folgt geändert:
+…
 Art. 27
 Aufhebung bisherigen Rechts
 Aufgehoben werden:
@@ -425,4 +355,4 @@ Inkrafttreten
 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
 1) Datum des Inkrafttretens: 1. Juli 2006 (StRB 29.11.2005).
 
-9
+8
