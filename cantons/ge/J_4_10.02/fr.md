@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 10.02"
 title: "Règlement relatif à l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux victimes d’infractions"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/175064/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31381"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b) pour la victime faisant ménage commun avec l’auteur de l’infraction lors
 2 L’alinéa 1 ne s’applique qu’à la victime directe de l’infraction, à l’exclusion des personnes que l’article 2 de la loi fédérale sur l’aide aux victimes d’infractions, du 4 octobre 1991,
 assimile aux victimes.
 Art. 4 (1) Voies de recours
-Les décisions prises par l’instance d’indemnisation peuvent faire l’objet d’un recours au Tribunal administratif.
+Les décisions prises par l’instance d’indemnisation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (3).
 Art. 5 (1) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 1993.
 
@@ -63,10 +63,13 @@ Entrée en vigueur
 
 04.11.1998
 10.03.2010
+11.01.2011
 
 12.11.1998
 01.06.2010
+11.01.2011
 
 Modifications :
 1. n. : (d. : 3-4 >> 4-5) 3
 2. n.t. : 1/3, 1/4
+3. n.t. : rectification selon 7C/1, B 2 05 (4)
