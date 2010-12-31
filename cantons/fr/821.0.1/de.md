@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/21872/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -2414,8 +2414,7 @@ a) wer gegen das Rauchverbot nach Artikel 35a verstösst;
 b) wer Raucherräume bereitstellt, die die Voraussetzungen nach Artikel
 35a Abs. 3 nicht erfüllen.
 2 Der Versuch ist strafbar.
-3 Zuwiderhandlungen werden gemäss der Strafprozessordnung verfolgt und
-verurteilt.
+3 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 KAPITEL 9a
 Datenbearbeitung und Gebühren
 Art. 129 Bearbeitung von Personendaten
