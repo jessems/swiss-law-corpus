@@ -1,734 +1,595 @@
 ---
 jurisdiction: "TI"
 number: "6.4.6.1.5"
-title: "Decreto esecutivo concernente il premio riconosciuto ai singoli assicuratori malattie per l’applicazione delle riduzioni individuali di premio LAMal per l’anno 2009"
+title: "Decreto esecutivo concernente il premio riconosciuto ai singoli assicuratori malattie per l’applicazione delle riduzioni individuali di premio LAMal per l’anno 2011"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108796/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/108812/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20468"
 format: "pdf"
 ---
-
-6.4.6.1.5: DE concernente il premio riconosciuto ai singoli assicuratori malattie per l’applicazione delle
-riduzioni individuali di premio LAMal per l’anno 2009 - 14 ottobre 2008
 
 6.4.6.1.5
 Decreto esecutivo
 concernente il premio riconosciuto ai singoli assicuratori malattie
 per l’applicazione delle riduzioni individuali di premio LAMal
-per l’anno 2009
-(del 14 ottobre 2008)
+per l’anno 2011
+(del 19 ottobre 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti gli art. 33 e 49 lett. b) LCAMal;
-esaminati i premi approvati dall’UFSP che gli assicuratori autorizzati all’esercizio intendono praticare nel
-Cantone Ticino per l’anno 2009 nell’assicurazione obbligatoria delle cure medico-sanitarie (LAMal);
-considerato che l’importo di riduzione di premio é pari alla diﬀerenza tra la quota media cantonale
-ponderata, o il premio riconosciuto all’assicuratore se è inferiore, e la quota minima a carico dell’assicurato;
+esaminati i premi approvati dall’UFSP che gli assicuratori autorizzati all’esercizio intendono
+praticare nel Cantone Ticino per l’anno 2011 nell’assicurazione obbligatoria delle cure medicosanitarie (LAMal);
+considerato che l’importo di riduzione di premio è pari alla differenza tra la quota media cantonale
+ponderata, o il premio riconosciuto all’assicuratore se è inferiore, e la quota minima a carico
+dell’assicurato;
 ritenuto il preavviso dell’Istituto delle assicurazioni sociali;
 considerati i principi di Alleggerimento della legislazione cantonale;
-d e c r e t a :
-1
-
+decreta:
+1Per l’anno 2011, per il calcolo delle riduzioni di premio LAMal sono approvati i premi
 Art. 1
-Per l’anno 2009, per il calcolo delle riduzioni di premio LAMal sono approvati i premi riconosciuti
-per i singoli assicuratori per le seguenti categorie di assicurati:
+riconosciuti per i singoli assicuratori per le seguenti categorie di assicurati:
 a) adulti;
 b) giovani adulti di età compresa tra 18 e 25 anni;
 c) minorenni;
-2
-La tabella dei premi riconosciuti è pubblicata come allegato al presente DE.
+2La tabella dei premi riconosciuti è pubblicata come allegato al presente DE.
+
 Art. 2
-Agli assicuratori menzionati è assegnato un termine di 30 giorni dalla notiﬁca di questo decreto
-per presentare eventuali osservazioni relative ai premi riconosciuti ai sensi della LCAMal.
-1
-
+Agli assicuratori menzionati è assegnato un termine di 30 giorni dalla notifica di questo
+decreto per presentare eventuali osservazioni relative ai premi riconosciuti ai sensi della LCAMal.
+1Gli assicuratori che si trovano nella necessità di modificare il premio per
 Art. 3
-Gli assicuratori che si trovano nella necessità di modiﬁcare il premio per l’assicurazione
-obbligatoria delle cure medico-sanitarie nel corso del 2009 devono darne immediata comunicazione
-all’Ufficio dell’assicurazione malattia, Bellinzona, allegando i documenti di approvazione dell’UFSP.
-2
-Il valore della quota media cantonale ponderata non viene tuttavia modificato.
-1
-
+l’assicurazione obbligatoria delle cure medico-sanitarie nel corso del 2011 devono darne
+immediata comunicazione all’Istituto delle assicurazioni sociali, Cassa Cantonale di
+compensazione AVS/AI/IPG, Ufficio delle prestazioni, Bellinzona, allegando i documenti di
+approvazione dell’UFSP.
+2Il valore della quota media cantonale ponderata non viene tuttavia modificato.
+1Se l’UFSP apporta nel corso dell’anno modifiche ai premi che figurano nell’elenco
 Art. 4
-Se l’UFSP apporta nel corso dell’anno modiﬁche ai premi che ﬁgurano nell’elenco citato, anche
-il calcolo della riduzione di premio relativa al singolo assicuratore viene modificato di conseguenza.
-2
-Il valore della quota media cantonale ponderata non viene tuttavia modificato.
-1
-
+citato, anche il calcolo della riduzione di premio relativa al singolo assicuratore viene modificato di
+conseguenza.
+2Il valore della quota media cantonale ponderata non viene tuttavia modificato.
+1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi.
 Art. 5
-Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2
-Esso entra in vigore il 1° gennaio 2009 e mantiene la sua validità fino al 31 dicembre 2009.
+2Esso entra in vigore il 1° gennaio 2011 e mantiene la sua validità fino al 31 dicembre 2011.
 
-Pubblicato nel BU 2008, 584.
+Pubblicato nel BU 2010, 448.
 
-Premi riconosciuti per il calcolo delle riduzioni individuali di premio per l’anno 2009
+Premi riconosciuti per il calcolo delle riduzioni individuali di premio per l’anno 2011
 Assicuratore
 
-AEROSANA
+AGILIA
 AGRISANO
 AMB
 AQUILANA
-ARCOSANA
-ASSURA
-ATUPRI
-AUXILIA
 
 Maggiorenni
-Assicurati > 25 anni
-Con
-Senza
-Premio
-Infortunio Infortunio ricon. Per
-sussidio
-4’452.00 4’230.00 4’332.10
-3’986.40 3’787.20 3’878.80
-4’476.00 4’162.80 4’306.90
-3’816.00 3’588.00 3’692.90
-3’888.00 3’615.60 3’740.90
-3’660.00 3’404.40 3’522.00
-3’984.00 3’784.80 3’876.40
-4’140.00 3’850.80 3’983.80
-
-Assicurati tra 19 e 25 anni
-Con
-Senza
-Premio
-Infortunio Infortunio ricon. per
-sussidio
-3’561.60
-3’384.00
-3’439.10
-3’388.80
-3’219.60
-3’272.10
-4’118.40
-3’830.40
-3’919.70
-3’052.80
-2’870.40
-2’926.90
-3’110.40
-2’893.20
-2’960.50
-3’660.00
-3’404.40
-3’483.60
-2’988.00
-2’839.20
-2’885.30
-3’312.00
-3’080.40
-3’152.20
-
 Minorenni
+Assicurati > 25 anni
+Assicurati tra 19 e 25 anni
 Assicurati < 19 anni
 Con
 Senza
-infortunio infortunio
-1’112.40
-877.20
-931.20
-954.00
-972.00
-696.00
-1’036.80
-1’035.60
-
-1’057.20
-832.80
-866.40
-897.60
-903.60
-648.00
-985.20
-962.40
-
 Premio
-ricon. per
+Premio
+Premio
+Con
+Senza
+Con
+Senza
+infortunio infortunio ricon. Per infortunio Infortunio ricon. per infortunio infortunio ricon. per
 sussidio
-1’112.40
-877.20
-931.20
-954.00
-972.00
-696.00
-1’036.80
-1’035.60
+sussidio
+sussidio
+4'260.00
+4'047.60
+4'145.30
+3'621.60
+3'441.60
+3'497.40 1'065.60
+1'012.80
+1'065.60
+4'394.40
+4'174.80
+4'275.80
+3'735.60
+3'548.40
+3'606.40
+967.20
+919.20
+967.20
+4'680.00
+4'352.40
+4'503.10
+4'305.60
+4'004.40
+4'097.80
+970.80
+903.60
+970.80
+4'188.00
+3'937.20
+4'052.60
+3'560.40
+3'346.80
+3'413.00 1'047.60
+985.20 1'047.60
 
+serie III/2000
+
+1
+
+ARCOSANA
+4'464.00
+ASSURA
+4'172.40
+ATUPRI
+4'320.00
+AUXILIA
+4'668.00
 AVANEX
-
-3 840.00 3’571.20 3’694.80
-
-3’264.00
-
-3’036.00
-
-3’106.70
-
-960.00
-
-892.80
-
-960.00
-
-AVANTIS
-CMEL
+4'248.00
+AVENIR
+4'428.00
+COMPACT
+4'704.00
 CONCORDIA
+5'101.20
 CPT
+4'351.20
 CSS
-ASSICURAZIONE
+4'776.00
+ASSICURAZION
+E
 EASY SANA
-EGK-CASSA DELLA
-SALUTE
-EOS
-FAMILIAS
-FONCTION
-PUBLIQUE
+4'152.00
+EGK-CASSA
+4'195.20
+DELLA SALUTE
 GALENOS
+4'308.00
 HELSANA
-HERMES
-HOTELA
+4'824.00
 INDIVO
+4'704.00
 INNOVA
+4'704.00
 INSTITUT
+4'680.00
 INGENBOHL
 INTRAS
-KK MALTERS
+4'284.00
 KLUG
+4'704.00
 KOLPING
-LA CAISSE
-VAUDOISE
-L’AVENIR
+5'700.00
 MAXI.CH
-MOOVE SYMPANY
-SA
+4'428.00
+MOOVE
+4'704.00
+SYMPANY SA
 MUTUEL
+4'308.00
 ASSURANCES
-NATURA
-ASSURANCES
-OEKK GRIGIONI
-PANORAMA
+OEKK
+4'380.00
+GRIGIONI
 PHILOS
+4'632.00
 PROGRES
+4'932.00
 PROVITA
+4'502.40
 RHENUSANA
+4'704.00
 SANA 24
-SANA TOP
+4'704.00
+SANAGATE AG 4'440.00
 SANITAS
+4'570.80
 SANSAN
+5'352.00
 SUPRA
+4'806.00
 SWICA
-TROISTORRENTS
-UNIVERSA
-VEREIN ST.MORITZ
+5'038.80
 VISANA
-VITA SURSELVA
+6'006.00
+VITA
+4'704.00
+SURSELVA
 VIVACARE
-VIVAO SYMPANY
-BASEL
-VIVAO SYMPANY
-SCHWEIZ AG
+4'658.40
+VIVAO
+4'980.00
+SYMPANY AG
 WINCARE
-XUNDHEIT
+4'568.40
 
-4’080.00
-4’800.00
-4’628.40
-4’022.40
+2
 
-3’925.80
-4’618.60
-4’501.40
-3’914.20
+4'152.00
+3'880.80
+4'104.00
+4 341.60
+3'951.60
+4'118.40
+4'399.20
+4'842.00
+4'134.00
+4'441.20
 
-3’753.60
-4’416.00
-3’685.20
-3’218.40
+4'295.50
+4'014.90
+4'203.40
+4'491.70
+4'087.90
+4'260.80
+4'539.40
+4'961.20
+4'233.90
+4'595.20
 
-3’492.00
-4’107.60
-3’498.00
-3’057.60
+4'152.00
+4'172.40
+3'888.00
+4'341.60
+4'248.00
+4'118.40
+4'704.00
+4'336.80
+3'699.60
+4'059.60
 
-3’573.10
-4’203.20
-3’556.00
-3’107.40
+3'860.40
+3'880.80
+3'693.60
+4'036.80
+3'951.60
+3'830.40
+4'399.20
+4'116.00
+3'514.80
+3'775.20
 
+3'950.80
+3'971.20
+3'753.90
+4'131.30
+4'043.50
+3'919.70
+4'493.70
+4'184.40
+3'572.10
+3'863.40
+
+1'116.00
+794.40
+1'123.20
+1'167.60
+1'274.40
+967.20
+1'176.00
+1'166.40
+1'088.40
+1'194.00
+
+1'038.00
+739.20
+1 068.00
+1'084.80
+1'185.60
+900.00
+1'100.40
+1'107.60
+1'034.40
+1'110.00
+
+1'116.00
+794.40
+1'123.20
+1'167.60
+1'274.40
+967.20
+1'176.00
+1'166.40
+1'088.40
+1'194.00
+
+3'861.60
+3'986.40
+
+3'995.20
+4'082.40
+
+3'861.60
+3'776.40
+
+3'591.60
+3'588.00
+
+3'675.30
+3'646.40
+
+969.60
+966.00
+
+902.40
 916.80
-916.80
-1’110.00
-1’005.60
 
-853.20
-853.20
-1’053.60
-956.40
+969.60
+966.00
 
-916.80
-916.80
-1’110.00
-1’005.60
+4'006.80
+4'486.80
+4'375.20
+4'380.00
+4'446.00
 
-4’380.00 4’074.00 4’214.80
-4’224.00 3’928.80 4’064.60
+4'145.40
+4'641.90
+4'526.40
+4'529.00
+4'553.60
 
-3’504.00
-3’886.80
+3'588.00
+4'100.40
+4'704.00
+4'236.00
+4'680.00
 
-3’259.20
-3’615.60
+3'336.00
+3'813.60
+4'375.20
+3'948.00
+4'446.00
 
-3’335.10
-3’699.70
+3'414.10
+3'902.50
+4'477.10
+4'037.30
+4'518.50
 
-1’095.60
-926.40
+1'020.00
+1'060.80
+1'411.20
+1'224.00
+1'323.60
 
-1’018.80
-861.60
+948.00
+987.60
+1'312.80
+1'140.00
+1'257.60
 
-1’095.60
-926.40
+1'020.00
+1'060.80
+1'411.20
+1'224.00
+1'323.60
 
-3’840.00 3’648.00 3’736.30
-4’200.00 3’906.00 4’041.20
-3’996.00 3’736.80 3’856.00
+4'070.40
+4'515.60
+5'358.00
+4'118.40
+4'468.80
 
-3’456.00
-3’864.00
-3’996.00
+4'168.70
+4'602.30
+5'515.30
+4'260.80
+4'577.00
 
-3’283.20
-3’594.00
-3’736.80
+3'642.00
+4'704.00
+4'902.00
+4'428.00
+4'233.60
 
-3’336.80
-3’677.70
-3’817.20
+3'459.60
+4'515.60
+4'608.00
+4'118.40
+4'022.40
 
-883.20
-926.40
-999.60
+3'516.10
+4'574.00
+4'699.10
+4'214.40
+4'087.90
 
-838.80
-861.60
-934.80
+1'071.60
+1'176.00
+1'044.00
+1'328.40
+1'317.60
 
-883.20
-926.40
-999.60
+1'017.60
+1'129.20
+981.60
+1'236.00
+1'252.80
 
-4’068.00
-3’996.00
-4’296.00
-4’260.00
-4’440.00
-4’356.00
-4’716.00
+1'071.60
+1'176.00
+1'044.00
+1'328.40
+1'317.60
 
-3’783.60
-3’896.40
-3’996.00
-3’962.40
-4’129.20
-4’051.20
-4’392.00
+4'006.80
 
-3’914.40
-3’942.20
-4’134.00
-4’099.30
-4’272.20
-4’191.40
-4’541.00
+4'145.40
 
-3’742.80
-3’121.20
-3’436.80
-3’919.20
-3’552.00
-3’702.00
-4’248.00
+4'006.80
 
-3’481.20
-3’044.40
-3’196.80
-3’645.60
-3’303.60
-3’444.00
-3’960.00
+3'727.20
 
-3’562.30
-3’068.20
-3’271.20
-3’730.40
-3’380.60
-3’524.00
-4’049.30
+3'813.90
 
-916.80
-1’021.20
-944.40
-916.80
-1’243.20
-1’219.20
-1’236.00
+984.00
 
-853.20
-997.20
-878.40
-853.20
-1’156.80
-1’134.00
-1’152.00
+915.60
 
-916.80
-1’021.20
-944.40
-916.80
-1’243.20
-1’219.20
-1’236.00
+984.00
 
-4’716.00
-3’840.00
-3’996.00
-4’536.00
-4’560.00
+4'074.00
 
-4’480.80
-3’648.00
-3’796.80
-4’309.20
-4’332.00
+4'214.80
 
-4’589.00
-3’736.30
-3’888.40
-4’413.50
-4’436.90
+3'942.00
 
-4’716.00
-3’033.60
-3’397.20
-4’536.00
-3’739.20
+3'667.20
 
-4’480.80
-2’882.40
-3’228.00
-4’309.20
-3’553.20
+3'752.40
 
-4’553.70
-2’929.30
-3’280.50
-4’379.50
-3’610.90
+1'095.60
 
-1’260.00
-883.20
-999.60
-1’134.00
-936.00
+1'020.00
 
-1’197.60
-838.80
-950.40
-1’077.60
-889.20
+1'095.60
 
-1’260.00
-883.20
-999.60
-1’134.00
-936.00
+4'308.00
+4'587.60
+4'232.40
+4'468.80
+4'396.80
+4'129.20
+4'274.40
+4'977.60
+4'470.00
+4'687.20
+5'613.60
+4'671.60
 
-3’960.00 3’682.80 3’810.30
-3’960.00 3’682.80 3’810.30
-4’356.00 4’051.20 4’191.40
+4'457.00
+4'746.00
+4'356.60
+4'577.00
+4'538.10
+4'272.20
+4'410.70
+5'149.80
+4'624.60
+4'848.90
+5'794.10
+4'686.50
 
-3’643.20
-3’643.20
-3’702.00
+4'308.00
+4'438.80
+4'052.40
+3'998.40
+4'233.60
+4'440.00
+4'114.80
+5'352.00
+4'806.00
+4'536.00
+4'804.80
+4'416.00
 
-3’388.80
-3’388.80
-3’444.00
+4'006.80
+4'129.20
+3'808.80
+3'799.20
+3'957.60
+4'129.20
+3'848.40
+4'977.60
+4'470.00
+4'219.20
+4'491.60
+4'384.80
 
-3’467.70
-3’467.70
-3’524.00
+4'100.20
+4'225.20
+3'884.30
+3'861.00
+4'043.20
+4'225.50
+3'931.00
+5'093.70
+4'574.20
+4'317.40
+4'588.70
+4'394.50
 
-933.60
-933.60
-1’219.20
-
-868.80
-868.80
-1’134.00
-
-933.60
-933.60
-1’219.20
-
-4’296.00 4’081.20 4’180.00
-
-3’651.60
-
-3’469.20
-
-3’525.70
-
-1’203.60
-
-1’143.60
-
-1’203.60
-
-4’080.00 3’794.40 3’925.80
-
-3’753.60
-
-3’492.00
-
-3’573.10
-
-950.40
-
-884.40
-
-950.40
-
-4’404.00
-4’032.00
-4’116.00
-4’188.00
-4’308.00
-4’056.00
-4’476.00
-4’082.40
-4’056.00
-3’787.20
-4’488.00
-4’178.40
-4’522.80
-4’200.00
-3’960.00
-4’296.00
-4’928.40
-4’356.00
-3’998.40
-
-4’238.10
-3’879.70
-3’960.50
-4’029.90
-4’145.40
-3’924.50
-4’355.50
-3’977.40
-3’903.10
-3’654.40
-4’318.90
-4’020.90
-4’352.40
-4’041.20
-3’810.30
-4’134.00
-4’802.00
-4’337.20
-3’895.40
-
-4’052.40
-3’225.60
-3’787.20
-3’853.20
-3’661.20
-3’650.40
-3’580.80
-3’266.40
-4’056.00
-3’030.00
-3’814.80
-4’117.20
-3’619.20
-3’864.00
-3’643.20
-3’952.80
-3’451.20
-3’840.00
-3’199.20
-
-3’769.20
-3’000.00
-3’523.20
-3’584.40
-3’405.60
-3’430.80
-3’403.20
-3’110.40
-3’772.80
-2’833.20
-3’548.40
-3’829.20
-3’366.00
-3’594.00
-3’388.80
-3’676.80
-3’286.80
-3’810.00
-3’046.80
-
-3’857.00
-3’069.90
-3’605.00
-3’667.70
-3’484.80
-3’498.90
-3’458.30
-3’158.80
-3’860.60
-2’894.20
-3’631.00
-3’918.50
-3’444.50
-3’677.70
-3’467.70
-3’762.40
-3’337.80
-3’819.30
-3’094.00
-
-928.80
-1’008.00
-932.40
-933.60
-1’162.80
-1’054.80
-1’119.60
-1’022.40
-1’014.00
-946.80
-1’122.00
-976.80
-1’131.60
-928.80
-916.80
-927.60
-1’086.00
-960.00
-1’002.00
-
-864.00
-938.40
-867.60
-868.80
-1’082.40
-991.20
-1’063.20
 974.40
-943.20
-885.60
-1’044.00
-909.60
-1’052.40
-864.00
-853.20
-862.80
-1’034.40
-952.80
-954.00
-
-928.80
-1’008.00
-932.40
-933.60
-1’162.80
-1’054.80
-1’119.60
-1’022.40
-1’014.00
-946.80
-1’122.00
+1'330.80
+1'125.60
+1'176.00
+1'412.40
 976.80
-1’131.60
-928.80
-916.80
-927.60
-1’086.00
-960.00
-1’002.00
+1'143.60
+1'338.00
+1'124.40
+1'260.00
+1'323.60
+1'068.00
 
-4’056.00 3’772.80 3’903.10
+907.20
+1'238.40
+1'058.40
+1'117.20
+1'321.20
+908.40
+1'070.40
+1'244.40
+1'046.40
+1'172.40
+1'237.20
+1'060.80
 
-3’244.80
+974.40
+1'330.80
+1'125.60
+1'176.00
+1'412.40
+976.80
+1'143.60
+1'338.00
+1'124.40
+1'260.00
+1'323.60
+1'068.00
 
-3’018.00
+4'353.60
+4'632.00
 
-3’088.30
+4'493.80
+4'792.10
 
-1’014.00
+4'192.80
+4'233.60
 
-943.20
+3'919.20
+3'938.40
 
-1’014.00
+4'004.00
+4'029.90
 
-4’056.00 3’772.80 3’903.10
-4’308.00 4’028.40 4’157.00
-4’344.00 4’192.80 4’262.40
+1'399.20
+1'245.60
 
-3’244.80
-3’446.40
-3’562.80
+1'308.00
+1'159.20
 
-3’018.00
-3’223.20
-3’439.20
+1'399.20
+1'245.60
 
-3’088.30
-3’292.40
-3’477.50
+4'272.00
 
-1’014.00
-1’077.60
-1’086.00
+4'408.30
 
-943.20
-1’008.00
-1’048.80
+4'112.40
 
-1’014.00
-1’077.60
-1’086.00
+3'846.00
 
-3’794.40
-4’464.00
-4’393.20
-3’822.00
+3'928.60
 
-4’096.80
-3’750.00
-3’828.00
-3’895.20
-4’006.80
-3’812.40
-4’252.80
-3’888.00
-3’772.80
-3’541.20
-4’174.80
-3’886.80
-4’207.20
-3’906.00
-3’682.80
-3’996.00
-4’694.40
-4’321.20
-3’807.60
+1'142.40
+
+1'069.20
+
+1'142.40
+
+serie III/2000
