@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.410"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/65929/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/65932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12777"
 format: "pdf"
 ---
@@ -42,6 +42,7 @@ Für jeden Kreis ist ein Grundbuchamt zuständig.
 
 Der Regierungsrat regelt die Organisation der Grundbuchämter und
 bestimmt ihren Sitz.
+
 3
 
 Die Grundbuchämter sind kantonale Amtsstellen.5
@@ -63,7 +64,37 @@ Grundbuchanlegung
 
 Das eidgenössische Grundbuch wird nach Einwohnergemeinden angelegt
 und geführt.
+
+1
+
+2
+3
+4
+5
+
+LB XVII, 226; geändert durch Nachtrag vom 19. November 1993, vom
+Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993, in
+Kraft seit 1. Januar 1994 (LB XXII, 356), Nachtrag vom 11. September 1997, in Kraft
+seit 1. Januar 1998 (LB XXIV, 383), das Gesetz über das Entlastungsprogramm (GAP)
+für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005, (ABl 2004,
+1486), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), Nachtrag vom 29. November 2007, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 26. Februar 2008, in Kraft seit 1. Februar 2008
+(ABl 2007, 1972), Nachtrag vom 25. April 2008, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 2. Juli 2008, in Kraft seit 1. Juli 2008 (ABl 2008,
+703), und das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar
+2011 (ABl 2010, 1030/1061 Ziff. III. 8. und 1327)
+SR 210
+GDB 101
+GDB 210.1
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 6.)
+
+Verordnung über das Grundbuch
+
 Art. 4
+
+213.41
 
 Aufsichtsbehörde
 
@@ -76,9 +107,9 @@ Die Aufsicht über die Grundbuchämter führt der Regierungsrat.
 Er veranlasst regelmässige Inspektionen.
 
 3
+
 Er kann die unmittelbare Aufsicht über die Führung des Grundbuches
 einem Grundbuchinspektor übertragen.
-
 Art. 56
 
 Art. 6
@@ -87,110 +118,43 @@ Depositenstelle
 
 Depositenstelle der beim Grundbuchamt hinterlegten Gelder ist die
 Obwaldner Kantonalbank.
-
-Verordnung über das Grundbuch
-
-Art. 7
-
-213.41
+Art. 77
 
 Zuständigkeit des Kantonsgerichtspräsidenten
 
 1
 
-Der zuständige Richter
-Kantonsgerichtspräsident:
-
-in
-
-den
-
-folgenden
-
-Fällen
-
-ist
-
-der
-
+Der zuständige Richter in den folgenden Fällen ist der Kantonsgerichtspräsident:
 ZGB
-Art. 662
-
-Eigentumszuweisung bei ausserordentlicher Ersitzung,
-
-Art. 669
-
-Festlegung einer ungewissen Grenze,
-
-Art. 712c
-
-Einsprache gegen die Verfügung über ein Stockwerk,
-
-Art. 712i
-
-Eintragung des Pfandrechtes der Stockwerkeigentümergemeinschaft,
-
-Art. 779d, 779k
-
-Vorläufige Eintragung des Pfandrechtes für die Heimfallsentschädigung und den Baurechtszins,
-
-Art. 811
-
-Entlassung kleinerer Stücke eines Grundstückes aus der
-Pfandhaft,
-
 Art. 833, 852
-
-Ordnung der Pfandrechte,
-
-Art. 839
-
-Eintragung eines Bauhandwerkerpfandrechts, Beurteilung hinreichender Sicherheit für die Forderung,
-
-Art. 860, 861
-
-Anordnung über die Stellvertretung und die Hinterlegung
-von Zahlungen bei Schuldbrief und Gült,
-
-Art. 864, 870,
-871
-
-Kraftloserklärung des Pfandtitels,
-
-Art. 960, 961,
-966
-
-Vormerkung von Verfügungsbeschränkungen und
-vorläufigen Eintragungen,
-
+Art. 861
 Art. 976, 977
 
-Anfechtung der Löschung und Verfügungen auf
-Berichtigung.
-
-Eidgenössische Grundbuchverordnung
-Art. 51
+Ordnung der Pfandrechte,
+Anordnung über die Hinterlegung von Zahlungen bei
+Schuldbrief und Gült,
+Anfechtung der Löschung und Verfügung auf Berichtigung.
 
 2
 
-Verfügung zur nachträglichen Angabe eines Bevollmächtigten oder zur Streichung bei Schuldbrief und Gült.
-
-Der Kantonsgerichtspräsident entscheidet im summarischen Verfahren.
+Im Übrigen bestimmt sich die Zuständigkeit des Richters nach der
+Zivilprozessordung8 und dem Gerichtsorganisationsgesetz9.
 
 II. Anlage und Führung des Grundbuches
-Art. 87
+Art. 810
 
 EDV-Grundbuch
 
 1
 
 Das Grundbuch wird mit elektronischer Datenverarbeitung (EDVGrundbuch) gemäss XIII. Abschnitt der eidgenössischen Verordnung
-betreffend das Grundbuch8 geführt.
+betreffend das Grundbuch11 geführt.
+
 2
 
 Der Regierungsrat kann die computerunterstützte Grundbuchführung
 bewilligen.
-Art. 8a9
+Art. 8a12
 
 Datenübernahme
 
@@ -203,12 +167,7 @@ Die Daten des Papiergrundbuches werden fortlaufend ins EDV-Grundbuch
 Neue Grundstücke des kantonalen Grundbuches sind im EDV-Grundbuch
 einzutragen. Dies gilt auch für Übertragungen auf neue Blätter gemäss Art.
 95 GBV.
-
-Verordnung über das Grundbuch
-
 Art. 9
-
-213.41
 
 Liegenschaftsbeschreibung
 
@@ -216,11 +175,32 @@ Liegenschaftsbeschreibung
 
 Die Liegenschaftsbeschreibung wird in das Hauptbuchblatt aufgenommen,
 soweit sie nicht durch das Vermessungswerk gegeben ist.
+
+6
+7
+8
+9
+10
+11
+12
+
+Aufgehoben durch Nachtrag vom 11. September 1997
+Fassung gemäss Gesetz über die Justizreform (Ziff. III. 8.)
+SR 272
+GDB 134.1
+Fassung gemäss Nachtrag vom 11. September 1997
+SR 211.432.1
+Eingefügt durch Nachtrag vom 11. September 1997
+
+Verordnung über das Grundbuch
+
+213.41
+
 2
 
 Der Regierungsrat bestimmt auf Antrag der Nomenklaturkommission die
 amtliche Schreibweise der Flurnamen; sie ist im Grundbuch anzuwenden.
-Art. 1010
+Art. 1013
 
 Aufnahme von Grundstücken
 
@@ -231,18 +211,20 @@ Miteigentumsanteile bei Eröffnung selbständiger Blätter sowie der als
 Grundstücke in das Grundbuch aufgenommenen selbständigen und
 dauernden Rechte und Bergwerke werden mit einer eigenen Numerierung
 bezeichnet, soweit sie nicht eine eigene Vermessungsnummer erhalten.
+
 2
 
 Grundstücke, die im Miteigentum von Ehegatten stehen, sowie
 Miteigentumsanteile an Autoabstellplätzen, kleinen Landparzellen, Wäldern
 und Alpen müssen nicht als selbständige Grundstücke im Grundbuch
 aufgenommen werden.
+
 3
+
 Die Verselbständigung von Miteigentumsanteilen darf auch unterbleiben,
 wenn glaubhaft dargetan wird, dass das Miteigentumsverhältnis nur
 vorübergehenden Charakter aufweist.
-
-Art. 1111
+Art. 1114
 
 Hilfsregister
 
@@ -253,21 +235,21 @@ an
 
 Dienstbarkeiten,
 
-Art. 12 und 1312
-Art. 1413
+Art. 12 und 1315
+Art. 1416
 
 Belege
 
 Die Belege werden in Faszikeln oder in chronologischer Reihenfolge
 entsprechend der Ordnungsnummer des Tagebuches aufbewahrt.
-Art. 1514
+Art. 1517
 
 Archivierung der alten Grundbuchanlagen
 
 Das vor 1912 angelegte kantonale Grundbuch und Gültenprotokoll sowie die
 seither bestehende Grundbuchanlage sind mit allen Bestandteilen im Archiv
 der Grundbuchämter geschützt aufzubewahren.
-Art. 1615
+Art. 1618
 
 Aufbewahrung entkräfteter Pfandtitel
 
@@ -275,6 +257,7 @@ Aufbewahrung entkräfteter Pfandtitel
 
 Nach 1912 ausgestellte Inhaberpfandtitel, die nicht zurückverlangt werden,
 sind zu vernichten.
+
 2
 
 Namenpfandtitel sind vom Grundbuchamt aufzubewahren.
@@ -285,18 +268,33 @@ Nicht zurückverlangte Altgülten sowie Fotokopien von historisch wertvollen
 zurückverlangten Titeln sind an das Staatsarchiv abzuliefern, ausgenommen
 jene der Talschaft Engelberg, die im Archiv der Einwohnergemeinde
 aufzubewahren sind.
-Art. 1716
+
+13
+14
+15
+16
+17
+18
+
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Aufgehoben durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+
+Verordnung über das Grundbuch
+
+Art. 1719
+
+213.41
 
 Stichwortverzeichnis
 
 Der Regierungsrat veröffentlicht als Anleitung ein Stichwortverzeichnis der
 Liegenschaftsgattungen, Dienstbarkeiten, Grundlasten, Vormerkungen und
 Anmerkungen.
-
-Verordnung über das Grundbuch
-Art. 17a17
-
-213.41
+Art. 17a20
 
 Veröffentlichung und Kosten
 
@@ -304,6 +302,7 @@ Veröffentlichung und Kosten
 
 Im Amtsblatt, ausgenommen in der elektronischen Fassung im Internet,
 wird innert angemessener Frist der Erwerb von Grundstücken veröffentlicht.
+
 2
 
 Die Veröffentlichung umfasst:
@@ -313,7 +312,9 @@ aufgeführten Gebäude;
 b. die Namen und den Wohnort oder den Sitz der Personen, die das
 Eigentum veräussern und derjenigen, die es erwerben;
 c. bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
+
 3
+
 Nicht veröffentlicht werden der Erwerb durch Erbgang, der Erwerb kleiner
 Flächen sowie geringfügiger Anteile oder Wertquoten, wie insbesondere:
 a. der Erwerb von Strassenparzellen;
@@ -327,15 +328,16 @@ Zehntel des gemeinschaftlichen Grundstücks und bei Stockwerkeigentum der Erwerb
 
 Für die Veröffentlichungen des Erwerbs von Grundstücken ist das
 Grundbuchamt zuständig.
+
 5
 
 Für die Veröffentlichung des Grundstückerwerbs im Amtsblatt wird je
 Handänderung eine Publikationsgebühr von pauschal Fr. 40.– erhoben. Sie
 ist vom Grundbuchamt gemäss Art. 11 der Verordnung über die
-Beurkundungs-, Grundbuch- und Schätzungsgebühren18 als Auslage in
+Beurkundungs-, Grundbuch- und Schätzungsgebühren21 als Auslage in
 Rechnung zu stellen und quartalsweise mit dem Amtsblattverlag
 abzurechnen.
-Art. 17b19
+Art. 17b22
 
 Zugriff
 
@@ -344,19 +346,37 @@ Zugriff
 Der Regierungsrat entscheidet über Art und Umfang des Zugriffs auf Daten
 des Hauptbuches für Grundbuchgeometer, Amtsstellen des Kantons,
 Gemeinden, andere öffentlich-rechtliche Körperschaften und Urkundspersonen.
+
 2
+
 Er kann im Rahmen der bundesrechtlichen Bestimmungen weiteren
 Personen und Behörden einen direkten oder mittelbaren Zugriff gewähren.
 Er hört dabei zuvor das Grundbuchamt und den Datenschutzbeauftragten
 an.
-
-Art. 17c20
+Art. 17c23
 
 Datenschutz und Datensicherheit
 
 Der Regierungsrat erlässt ein Datenschutz- und Datensicherheitskonzept
 und ordnet die erforderlichen Massnahmen an.
-Art. 1821
+
+19
+20
+21
+22
+23
+
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 25. April 2008
+GDB 213.61
+Eingefügt durch Nachtrag vom 29. November 2007
+Eingefügt durch Nachtrag vom 11. September 1997
+
+Verordnung über das Grundbuch
+
+Art. 1824
+
+213.41
 
 Vorschriften für das Papiergrundbuch
 
@@ -367,11 +387,6 @@ b. das Hauptbuch des eidgenössischen Grundbuches wird in Loseblattform
 geführt; der Regierungsrat bestimmt das Muster der losen Blätter;
 c. die Hilfsregister gemäss Art. 108 GBV werden computerunterstützt
 geführt;
-
-Verordnung über das Grundbuch
-
-213.41
-
 d. die Eintragungen in das Tagebuch und Hauptbuch sind durch
 periodische Mikroverfilmung sämtlicher Grundbuchblätter und durch
 Einlagerung des Filmgutes gemäss Weisung des Regierungsrates
@@ -389,27 +404,30 @@ Eintragung in das bisherige kantonale Grundbuch die Grundbuchwirkung im
 Sinne von Art. 48 des Schlusstitels zum ZGB in bezug auf Begründung,
 Übertragung, Abänderung oder Löschung der dinglichen Rechte an
 Grundstücken zu.
+
 2
 
 Die Bestimmungen der eidgenössischen Grundbuchverordnung sind
 sachgemäss anwendbar.
+
 3
 
 Das bisherige kantonale Grundbuch darf bis zur Einführung des
 eidgenössischen Grundbuches in Buch- oder Loseblattform weitergeführt
-werden.22
+werden.25
+
 4
 
 Im bisherigen kantonalen Grundbuch kann die Übereinstimmung der
 Grundbuch- und Vermessungsparzellen in Umfang und Numerierung fehlen.
-Art. 20 bis 2223
+Art. 20 bis 2226
 
 Art. 23
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung zum kantonalen Einführungsgesetz des Schweizerischen
-Zivilgesetzbuches vom 16. Dezember 191124 wird aufgehoben, soweit sie
+Zivilgesetzbuches vom 16. Dezember 191127 wird aufgehoben, soweit sie
 dieser Verordnung widerspricht, insbesondere die Art. 1 bis 19, 29, 32, 33
 und 34.
 Art. 24
@@ -421,81 +439,30 @@ Art. 25
 
 Genehmigung durch den Bundesrat
 
-Diese Verordnung unterliegt der Genehmigung durch den Bundesrat.25
-Art. 26
+Diese Verordnung unterliegt der Genehmigung durch den Bundesrat.28
 
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.26
-
-1
-
-2
-3
-
-LB XVII, 226; geändert durch Nachtrag vom 19. November 1993, vom
-Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993, in
-Kraft seit 1. Januar 1994 (LB XXII, 356), Nachtrag vom 11. September 1997, in Kraft
-seit 1. Januar 1998 (LB XXIV, 383), das Gesetz über das Entlastungsprogramm (GAP)
-für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005, (ABl 2004,
-1486), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420), Nachtrag vom 29. November 2007, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 26. Februar 2008, in Kraft seit 1. Februar 2008
-(ABl 2007, 1972), und Nachtrag vom 25. April 2008, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 2. Juli 2008, in Kraft seit 1. Juli 2008 (ABl 2008,
-703)
-SR 210
-GDB 101
-
-Verordnung über das Grundbuch
-
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
 24
 25
 26
+27
+28
 
-GDB 210.1
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 6.)
-Aufgehoben durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-SR 211.432.1
-Eingefügt durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 25. April 2008
-GDB 213.61
-Eingefügt durch Nachtrag vom 29. November 2007
-Eingefügt durch Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
 Geändert durch Nachtrag vom 11. September 1997
 Aufgehoben durch Nachtrag vom 11. September 1997
 LB V, 85 und 431, sowie VIII, 383
 Vom Bundesrat am 1. Mai 1980 genehmigt
+
+Verordnung über das Grundbuch
+
+Art. 26
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.29
+
+29
+
 Vom Regierungsrat auf 1. Januar 1981 in Kraft gesetzt
 
 213.41
