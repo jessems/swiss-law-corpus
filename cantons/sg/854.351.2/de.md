@@ -3,252 +3,189 @@ jurisdiction: "SG"
 number: "854.351.2"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/71776/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.351.2/versions/1119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14205"
-format: "pdf"
+format: "lexwork"
 ---
 
 854.351.2
 
-Ausführungsbestimmungen
-über die Fischerei im Linthkanal
-vom 5. November 19941
+Ausführungsbestimmungen über die Fischerei im Linthkanal
+
+vom 14.06.2010 (Stand 01.01.2011)
+
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
-gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz,
-Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und
-Walensee vom 10. September 19932,
-beschliesst:
 
-I. Allgemeine Bestimmungen
-Geltungsbereich
-§ 1.
-1 Diese Ausführungsbestimmungen regeln die Fischerei im Linthkanal.
-2 Die Grenzen des Linthkanals gegenüber dem Obersee und dem
-Walensee ergeben sich aus dem Anhang.
-Signalisation
-§ 2.
-1 Die Fischereikommission ordnet die Signalisation von Kanalanfang
-und Kanalende im Gelände an.
+gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee vom 10. September 1993[^1],
 
-II. Fischereiberechtigungen
-Linthkanalpatente
-§ 3.
-1 Das Linthkanalpatent berechtigt Personen über 16 Jahren zur
-Angelfischerei in der Form der Flug-, Grund-, Zapfen- und
-Spinnfischerei mit einer einzigen von Hand geführten Angelrute.
-2 Zum Fischfang mit der Flug-, Zapfen- und Grundangel dürfen als
-Köder natürliche oder künstliche Würmer, Maden, Fliegen, Mücken und
-deren Larven sowie tote Köderfische verwendet werden.
-3 Verboten ist die Verwendung von:
-a) mehr als drei einfachen Haken;
-b) Mehrfachangeln mit Ausnahme eines einzigen Zwei- oder
-Dreiangels ohne Widerhaken;
-c) am Ende der Schnur montierten Schwimmeinrichtungen und/oder
-Beschwerungen;
-d) nicht aus Konkordatsgewässern stammenden Köderfischen;
-e) Köderfischen, für die in den Konkordatsgewässern ein Schonmass
-oder eine Schonzeit gilt;
-f) Spinnern, Löffeln, Wobblern oder Köderfischen in der Zeit vom 1.
-Oktober bis 31. Januar;
-g) Fischeiern und deren Imitation.
-4 Verboten ist zudem jegliche Art von Anfütterung.
-5 Das Linthkanalpatent kann für ein Kalenderjahr oder für die Zeit vom
-1. Juni bis 30. August für dreissig Tage erworben werden.
-Fischerei in den Haaben
-§ 4.
-1 Personen bis 16 Jahre können in den Kanalhaaben die Angelfischerei
-bewilligungsfrei mit einer einfachen Angel und einem fest montierten
-Schwimmer ausüben.
-2 Als Köder dürfen nur Würmer, Maden oder Brotreste verwendet
-werden.
-Fangzeiten
-§ 5.
-1 Im Linthkanal, einschliesslich in den Haaben, darf nicht gefischt
-werden
+beschliesst:[^2]
 
-a) während der Sommerzeit
+# (1.) A. Allgemeine Bestimmungen
 
-von 23.00 Uhr bis 04.00 Uhr;
+###### § 1 Geltungsbereich
 
-b) während der übrigen Zeit
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die Fischerei im Linthkanal.
 
-von 20.00 Uhr bis 06.00 Uhr.
+<sup>2</sup> Die Kantone signalisieren Kanalanfang und Kanalende.
 
-III. Schonbestimmungen
-Schonzeiten
-§ 6.
-1 Es gelten folgende Schonzeiten:
+# (2.) B. Fischereiberechtigungen
 
-a)
-b)
-c)
-d)
+###### § 2 Linthkanalpatente
 
-Forellen bis 45 cm
-Forellen über 45 cm
-Äschen
-Felchen
+<sup>1</sup> Das Linthkanalpatent wird als Jahres- oder Tagespatent abgegeben. Es berechtigt Personen ab 12 Jahren zur Angelfischerei. Massgebend ist das Kalenderjahr, in dem das 12. Altersjahr vollendet wird.
 
-1. Oktober bis 31. Januar
-1. August bis 31. Januar
-1. Januar bis 30. April
-20. November bis 31. Januar
+<sup>2</sup> Jahrespatente gelten für ein Kalenderjahr. Sie können beim Sekretariat der Fischereikommission bezogen werden. Für den Erwerb von Jahrespatenten ist ein Sachkundenachweis erforderlich.
 
-Schonmasse
-§ 7.
-1 Die gefangenen Fische dürfen von der Kopfspitze bis zum Ende der
-natürlich ausgebreiteten Schwanzflosse folgende Masse nicht
-unterschreiten (Mindestmasse) bzw. nicht überschreiten
-(Höchstmasse):
+<sup>3</sup> Das Sekretariat der Fischereikommission bestimmt in Absprache mit den Fachstellen der Konkordatskantone weitere Ausgabestellen für Tagespatente und regelt die Abgabemodalitäten.
 
-a) Forellen
-b) Äschen
-c) Felchen
+###### § 3 Patentgebühren
 
-Mindestmasse
+<sup>1</sup> Die Patentgebühren betragen bei Wohnsitz:
 
-Höchstmasse
-1. August bis 31. Januar
+- a) in einem Vertragskanton: Jahrespatent Fr. 150.–, Tagespatent Fr. 30.–
+- b) in einem anderen Kanton: Jahrespatent Fr. 250.–, Tagespatent Fr. 30.–
+- c) im Ausland: Jahrespatent Fr. 300.–, Tagespatent Fr. 30.–
 
-32 cm
-32 cm
-28 cm
+<sup>2</sup> Jugendliche bis 16 Jahre bezahlen für das Jahrespatent die halben Patentgebühren. Massgebend ist das Kalenderjahr, in dem das 16. Altersjahr vollendet wird.
 
-45 cm
-–
-–
+<sup>3</sup> Die Ausgabestellen für Tagespatente können zusätzlich zu den Patentgebühren nach Absatz 1 eine Patentausstellgebühr von Fr. 5.– pro abgegebenem Tagespatent erheben.
 
-Schongebiete
-§ 8.
-1 Der Kanalabschnitt zwischen Walensee und der Eisenbahnbrücke
-Ziegelbrücke-Niederurnen ist für den Fischfang vom 1. Oktober bis 31.
-Januar gesperrt.
-Fangzahlbeschränkung
-§ 9.
-1 Ein Fischer darf an einem Tag insgesamt höchstens sechs Edelfische
-(Forellen, Äschen, Felchen) fangen, wovon maximal vier Forellen.
-2 Ein Fischer darf in einem Kalenderjahr höchstens hundert Edelfische
-fangen.
-3 Lebend oder tot mitgeführte Fische werden auf die Fangzahl
-angerechnet.
-Watverbot
-§ 10.
-1 Die Angelfischerei ist vom 1. Oktober bis 30. April nur von der
-Wasserlinie aus gestattet.
+###### § 4 Kinder und Jugendliche
 
-IV. Ausgabe der Patente
-Ausgabestelle der Patente
-§ 11.
-1 Linthkanalpatente können beim Sekretariat der Fischereikommission,
-Walcheplatz 1, 8090 Zürich, bezogen werden.
-2 Der Präsident entscheidet über die Verweigerung und den Entzug von
-Patenten.
-Patentgebühren
-§ 12.
-1 Patentbezüger mit Wohnsitz:
+<sup>1</sup> Fischereiberechtigte können Kinder und Jugendliche bis zum vollendeten 12. Altersjahr an ihrer Stelle und unter ihrer Aufsicht fischen lassen. Gefangene Fische werden der Fangzahl der fischereiberechtigten Person zugerechnet und müssen in deren Fangstatistik eingetragen werden.
 
-Jahrespatent
-Fr.
+# (3.) C. Erlaubte Gerätschaften
 
-a) in einem Vertragskanton
-b) in einem anderen Kanton
-c) im Ausland
+###### § 5 Fanggeräte und Hilfsmittel
 
-158.–
-276.–
-362.–
+<sup>1</sup> Für die Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 
-V. Rechte und Pflichten der Berechtigten
+- a) eine Angelrute;
+- b) höchstens zwei Köder;
+- c) natürliche und künstliche Köder mit maximal zwei Anbissstellen pro Köder (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
+- d) tote Köderfische, Köderfisch-Imitationen (Löffel, Spinner, Wobler, Gummifische und in ihrer Wirkung vergleichbare Köder) sind nur in der Zeit vom 1. Februar bis zum 30. September erlaubt;
+- e) Feumer (Kescher) zum Anlanden gefangener Fische;
+- f) Fanggeräte zum Köderfischfang gemäss § 7.
 
-Patent für 30 Tage
-Fr.
+<sup>2</sup> Das Anfüttern der Fische ist verboten.
 
-92.–
-120.–
-120.–
+###### § 6 Widerhaken
 
-Ausweispflicht
-§ 13.
-1 Der Inhaber eines Linthkanalpatentes ist verpflichtet, das Patent und
-einen amtlichen Ausweis beim Fischen auf sich zu tragen und sich
-gegenüber den staatlichen Aufsichtsorganen und Grundeigentümern
-auszuweisen.
-Statistikpflicht
-§ 14.
-1 Der Inhaber eines Linthkanalpatentes hat jeden gefangenen Fisch
-unverzüglich in die Fangstatistik einzutragen.
-2 Die Fangstatistik ist bei der Patentausgabestelle erhältlich.
-3 Die Fangstatistik ist nach Ablauf der Gültigkeit des Patentes,
-spätestens Ende Februar des nächsten Jahres, dem Sekretariat der
-Fischereikommission, Walcheplatz 1, 8090 Zürich, einzureichen.
-Meldepflicht
-§ 15.
-1 Der Fang von markierten Fischen ist unter Angabe von Länge,
-Gewicht, Fangort, Fangdatum und Fangzeit dem Sekretariat der
-Fischereikommission, Walcheplatz 1, 8090 Zürich, der kantonalen
-Fischereiverwaltung oder der Fischereiaufsicht sofort zu melden. Die
-Marke ist der Meldung beizulegen.
+<sup>1</sup> Das Verwenden von Widerhaken ist verboten.
 
-VI. Aufsicht und Bewirtschaftung
-Fischereiaufsicht
-§ 16.
-1 Die Fischereiaufsicht wird durch die staatlichen Aufsichtsorgane der
-Kantone Glarus, Schwyz und St.Gallen ausgeübt.
-Besondere Bewirtschaftungsmassnahmen
-§ 17.
-1 Nach Absprache mit der Fischereikommission können die Kantone
-Schwyz, Glarus und St.Gallen für besondere Zwecke spezielle Fangund Erhebungsgeräte einsetzen und von den Schonbestimmungen
-abweichen.
+###### § 7 Köderfische
 
-VII. Massnahmen
-Massnahmen bei Verletzung der Statistikpflicht
-§ 18.
-1 Das Patent ist Personen zu verweigern oder zu entziehen, die
-a) die Statistikpflicht nach § 14 innert des letzten Jahres verletzt haben;
-b) innert der letzten fünf Jahre fischereirechtliche Vorschriften
-übertreten haben.
+<sup>1</sup> Das Verwenden lebender Köderfische ist verboten. Als tote Köderfische dürfen nur Fische verwendet werden, die aus dem Linthkanal, Zürichsee oder Walensee stammen.
 
-VIII. Schlussbestimmungen
-Inkraftsetzung
-§ 19.
-1 Diese Ausführungsbestimmungen treten nach Genehmigung durch
-das Eidgenössische Departement des Innern am 1. Januar 1995 in
-Kraft.
-Aufhebung
-§ 20.
-1 Mit Inkrafttreten dieser Ausführungsbestimmungen werden die
-Ausführungsbestimmungen über die Fischerei im Linthkanal vom 14.
-Dezember 19893 samt den darauf beruhenden Beschlüssen
-aufgehoben.
-Veröffentlichung
-§ 21.
-1 Die Ausführungsbestimmungen sind in den Gesetzessammlungen der
-Kantone Schwyz, Glarus und St.Gallen zu veröffentlichen.
-Zürich, 21. Oktober 1994
-Für den Kanton Zürich,
-Direktion der Finanzen:
+<sup>2</sup> Das Verwenden von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m2 ist nur Inhabern von Jahrespatenten erlaubt.
 
-Dr. Eric Honegger, Regierungsrat
-St.Gallen, 31. Oktober 1994
-Für den Kanton St.Gallen,
-Finanzdepartement:
-lic. iur. Peter Schönenberger, Regierungsrat
-Schwyz, 25. Oktober 1994
-Für den Kanton Schwyz,
-Militär- und Polizeidepartement:
-Oskar Kälin, Regierungsrat
-Glarus, 3. November 1994
-Für den Kanton Glarus,
-Polizeidirektion:
-Rudolph Gisler, Landesstatthalter
-Pfäffikon, 5. November 1994
-Für den Kanton Zürich:
-Dr. Markus Gröber
+<sup>3</sup> Köderfische dürfen nur für den Eigenbedarf gefangen werden.
 
-Anhang
+# (4.) D. Schonbestimmungen
 
-1 Vom Bundesrat genehmigt am 12. Dezember 1994; in Vollzug ab 1.
-Januar 1995.
-2 sGS 854.351.
-3 nGS 26–23 (sGS 854.351.2).
+###### § 8 Schonzeiten
+
+<sup>1</sup> Es gelten folgende Schonzeiten:
+
+- a) Forelle: 1. Oktober bis 31. Januar;
+- b) Äsche: 1. Februar bis 31. Mai;
+- c) Felchen: 1. Dezember bis 31. Januar.
+
+###### § 9 Schonmasse
+
+<sup>1</sup> Die gefangen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestmasse aufweisen:
+
+- a) Forelle: 32 cm;
+- b) Äsche: 32 cm;
+- c) Felchen: 25 cm.
+
+###### § 10 Fangzeiten
+
+<sup>1</sup> Im Linthkanal darf gefischt werden:
+
+- a) während der Sommerzeit von 04.00 Uhr bis 23.00 Uhr;
+- b) während der übrigen Zeit von 06.00 Uhr bis 20.00 Uhr.
+
+###### § 11 Fangzahlbeschränkung
+
+<sup>1</sup> Fischerinnen und Fischer dürfen an einem Tag höchstens 4 Forellen oder Äschen sowie höchstens 6 Felchen fangen.
+
+<sup>2</sup> Fischerinnen und Fischer dürfen in einem Kalenderjahr höchstens 100 Edelfische (Forellen, Äschen und Felchen) fangen.
+
+###### § 12 Schongebiete
+
+<sup>1</sup> Die Fischereikommission kann Schongebiete festlegen. Sie setzt die Fischereiberechtigten in geeigneter Weise darüber in Kenntnis.
+
+###### § 13 Watverbot
+
+<sup>1</sup> Das Waten ist vom 1. November bis 30. April verboten.
+
+# (5.) E. Rechte und Pflichten der Berechtigten
+
+###### § 14 Ausweispflicht
+
+<sup>1</sup> Die Fischereiberechtigung, die Fischfangstatistik sowie ein amtlicher Ausweis sind bei der Fischereiausübung stets mitzuführen und den Aufsichtsorganen vorzuweisen.
+
+###### § 15 Statistikpflicht
+
+<sup>1</sup> Der Inhaber eines Linthkanalpatentes hat jeden gefangenen Fisch unverzüglich (bevor weitergefischt wird) in die Fangstatistik einzutragen.
+
+<sup>2</sup> Die Fangstatistik ist nach Ablauf der Gültigkeit des Patentes, spätestens Ende Februar des nächsten Jahres, dem Sekretariat der Fischereikommission einzureichen. Nicht eingereichte Fangstatistiken können kostenpflichtig gemahnt werden.
+
+###### § 16 Meldepflicht
+
+<sup>1</sup> Der Fang markierter Fische ist unter Angaben von Länge, Gewicht, Fangdatum und -ort der Patentausgabestelle, der kantonalen Fischereiverwaltung oder der Fischereiaufsicht sofort zu melden. Die Marke ist der Meldung beizulegen.
+
+# (6.) F. Aufsicht und Bewirtschaftung
+
+###### § 17 Fischereiaufsicht
+
+<sup>1</sup> Die Organe der Fischereiaufsicht sind:
+
+- a) die Leiterin oder der Leiter der zuständigen Stelle des Kantons und ihre oder seine Stellvertretung;
+- b) die kantonalen Fischereiaufseherinnen und -aufseher;
+- c) die kantonalen Wildhüterinnen und Wildhüter;
+- d) die von den Kantonen zugelassenen privaten Fischereiaufseherinnen und Fischereiaufseher.
+
+<sup>2</sup> Die Aufsichtsorgane nach § 17 Abs. 1 Bst. a bis c üben die Fischereiaufsicht ohne Rücksicht auf die Kantonsgrenzen entlang des ganzen Kanals aus.
+
+<sup>3</sup> Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen Auskünfte zu erteilen sowie Ausweise, Patente, Statistiken, Gerätschaften, Behältnisse und gefangene Fische auf Verlangen vorzuweisen. Sie können unberechtigt gefangene Tiere sowie verbotene Hilfsmittel und Gerätschaften beschlagnahmen.
+
+<sup>4</sup> Die Aufsichtsorgane weisen sich bei Amtshandlungen aus.
+
+###### § 18 Besondere Bewirtschaftungsmassnahmen
+
+<sup>1</sup> Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandesregulierungen oder Forschungszwecke von den Schutzbestimmungen abweichen sowie unter ihrer Aufsicht besondere Fanggeräte zulassen.
+
+# (7.) G. Schlussbestimmungen
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation am 1. Januar 2011 in Kraft.
+
+###### § 20 Aufhebung
+
+<sup>1</sup> Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Linthkanal vom 5. November 1994[^3] samt den darauf beruhenden Beschlüssen aufgehoben.
+
+###### § 21 Veröffentlichung
+
+<sup>1</sup> Die Ausführungsbestimmungen sind in den Gesetzessammlungen der Kantone Schwyz, Glarus und St.Gallen zu veröffentlichen.
+
+nGS 46–65
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–65 | 14.06.2010 | 01.01.2011 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 14.06.2010 | 01.01.2011 | Erlass | Grunderlass | 46–65 |
+
+[^1]: sGS 854.351.
+[^2]: Vom Eidg Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 23. Februar 2011; im Amtsblatt veröffentlicht am 10. Januar 2011, ABl 2011, 84 ff.; in Vollzug ab 1. Januar 2011.
+[^3]: nGS 29–95 (sGS 854.351.2).
