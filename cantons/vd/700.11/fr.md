@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "700.11"
 title: "LOI sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/97693/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/97701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19170"
 format: "pdf"
 ---
 
-Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.01.2009 (en vigueur)
+Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur l'aménagement du territoire et les constructions
@@ -2073,11 +2073,11 @@ Autres dispositions pénales réservées
 1
 Toutes autres dispositions pénales, tant fédérales que cantonales, demeurent réservées.
 Art. 132
-Hypothèque légale 8
+Hypothèque légale 8, 19
 1
-Les créances de l'autorité fondées sur la présente loi, prévues notamment aux articles 47, alinéa 2, chiffre 6, 50, 72, 87,
-alinéas 4 et 5, 92, alinéas 3 et 4, 105, premier alinéa, 118, alinéa 2, et 130, alinéa 2, sont garanties par une hypothèque
-légale, conformément aux articles 188 à 190 de la loi d'introduction du Code civil A.
+Les créances de l'autorité fondées sur la présente loi, notamment aux articles 47, alinéa 2, chiffre 6, 50, 72, 87,
+alinéas 4 et 5, 92, alinéas 3 et 4, 105, alinéa 1, 118, alinéa 2 et 130, alinéa 2, sont garanties par une hypothèque légale
+conformément au code de droit privé judiciaire vaudois A.
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de l'autorité
@@ -2197,7 +2197,7 @@ Tableau des modifications ( LATC )
 700.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2011
 
 Loi sur l'aménagement du territoire et les constructions (LATC)
 du 04.12.1985
@@ -3410,7 +3410,11 @@ t,2
 3
 4
 
+700.11-19
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -3418,9 +3422,54 @@ Modification
 Modification
 Modification
 
+(RA/FAO 26.01.2010)
+
 historique
 historique
 historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+132
+
+Alinéa(s)
+
+700.11-20
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 01.06.2010)
+
+historique
+
+ev le 01.03.2011
+
+(RA/FAO 31.12.2010)
+
+bloc le 18.05.2010
+Actes liés
+Art.
+103a
+
+Alinéa(s)
+
+En vigueur le
+01.01.2011
+
+Etat
+Introduction
+
 historique
 
 700.11
@@ -3547,4 +3596,4 @@ Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 132 lien vers article
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
