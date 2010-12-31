@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.501"
 title: "Direktionsverordnung über die Gebühren des Departements für klinische Veterinärmedizin der Vetsuisse-Fakultät der Universität Bern"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132271/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23560"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Ordonnance
 de Direction fixant les émoluments du département de médecine
 vétérinaire clinique de la faculté Vetsuisse de l'Université de Berne
 (ODEmo DVC)
-La Direction de l’instruction publique du canton de Berne,
-vu l’article 68, alinéa 2, de la loi du 5 septembre 1996 sur l’Université (LUni) [RSB 436.11] et l’article 122a
-de l’ordonnance du 27 mai 1998 sur l’Université (OUni) [RSB 436.111.1] ,
+La Direction de l'instruction publique du canton de Berne,
+vu l'article 68, alinéa 2, de la loi du 5 septembre 1996 sur l'Université (LUni) [RSB 436.11] et l'article 122a
+de l'ordonnance du 27 mai 1998 sur l'Université (OUni) [RSB 436.111.1] ,
 arrête:
 
 Art. 1
@@ -96,10 +96,10 @@ Art. 10
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2009.
 Berne, le 20 mai 2009
-Le directeur de l’instruction publique:Pulver
-Annexe 1
-concernant l’article 4
-Tarif des émolumentsprélevés par le département de médecine vétérinaire clinique
+Le directeur de l'instruction publique:Pulver
+Annexe 1 [Teneur du 15. 10. 2010]
+à l'article 4
+Tarif des émoluments prélevés par le département de médecine vétérinaire clinique
 1. Petits animaux
 1.1 Prestations générales
 Prestation
@@ -119,10 +119,16 @@ cardiaque)
 
 15
 
+Détermination du temps de
+saignement des muqueuses,
+matériel incl.
+
+30
+
 Mesure de la tension artérielle
 patient ambulatoire
 
-12
+30
 
 Prise de sang patient ambulatoire
 
@@ -138,6 +144,9 @@ médicament et injection incl.
 
 30
 
+PT
+complexe
+
 Induction de vomissements,
 médicament, injection et
 administration de charbon actif
@@ -145,16 +154,22 @@ incl.
 
 55
 
-PT
-complexe
+Diététique, première consultation
 
-Première consultation, jusqu’à 30
-min.
+60
+
+Diététique, consultations
+ultérieures
+
+40
+
+Première consultation, jusqu'à 30
+min
 
 60
 
 Première consultation, par
-période de 30 min.
+période de 30 min
 supplémentaires
 
 30
@@ -176,7 +191,7 @@ médication incl.
 
 30
 
-Ponction à l’aiguille fine (PAF),
+Ponction à l'aiguille fine (PAF),
 par endroit ponctionné, matériel
 médical général incl., anesthésie
 excl. (catégorie B) [ Les
@@ -188,7 +203,7 @@ sur les petits animaux sont réparties
 par catégories, de A à J (pour les
 forfaits de base, cf. chapitre 1.6).]
 
-Consultation suivante, jusqu’à 30
+Consultation suivante, jusqu'à 30
 min.
 
 45
@@ -200,15 +215,10 @@ supplémentaires
 25
 
 Ponction articulaire, par
-articulation, matériel médical
-général incl. (catégorie B)
+articulation, matériel médical incl.
+(catégorie B)
 
 25
-
-Etablissement de certificat de
-santé, consultation excl.
-
-15
 
 Hospitalisation, par 24 heures,
 nourriture normale et soins incl.
@@ -247,7 +257,7 @@ jour, 16–40 kg, matériel médical
 30
 
 Perfusion s.c., solutions de base
-et matériel médical général incl.
+et matériel médical incl.
 
 20
 
@@ -309,8 +319,8 @@ anesthésie excl. (catégorie B)
 20
 
 Aspiration médullaire, matériel
-médical général incl., anesthésie
-excl. (catégorie B)
+médical incl., anesthésie excl.
+(catégorie B)
 
 50
 
@@ -333,7 +343,7 @@ complémentaire: autre
 60
 
 Traitement de médecine
-complémentaire: pose d’implant
+complémentaire: pose d'implant
 en or, anesthésie et matériel excl.
 
 60
@@ -343,7 +353,11 @@ téléphoniques, par 15 min.
 
 30
 
-Lavage d’estomac, anesthésie
+Anesthésie brève, sans intubation
+
+50
+
+Lavage d'estomac, anesthésie
 excl. (catégorie B)
 
 100
@@ -357,33 +371,41 @@ perfusion)
 
 100
 
-Supplément d’urgence de 9 h 00
+Supplément d'urgence de 9 h 00
 à 22 h 00, jours ouvrables
 
 90
 
-Supplément d’urgence
-consultation d’un cadre
+Supplément d'urgence
+consultation d'un cadre
 vétérinaire <60 min.
 
 100
 
-Supplément d’urgence
-consultation d’un cadre
+Supplément d'urgence
+consultation d'un cadre
 vétérinaire >60 min.
 
 200
 
-Supplément d’urgence jours
+100
+
+150
+
+Supplément d'urgence jours
 ouvrables après 22 h 00, weekend et jours fériés
+Physiothérapie, par jour
 
 125
-
-Physiothérapie, par jour
 
 15
 
 30
+
+Péricardiocentèse, matériel et
+anesthésie excl.
+
+60
 
 Ponction abdominale, matériel
 médical général incl.
@@ -394,12 +416,6 @@ Ponction thoracique, par côté
 
 20
 
-100
-
-150
-
-45
-
 Réanimation, par 10 min.
 
 50
@@ -408,7 +424,11 @@ Bain, soins du pelage
 
 20
 
-Apport d’oxygène par voie
+Etablissement d'ordonnances
+
+6
+
+Apport d'oxygène par voie
 nasale, par jour (oxygène incl.)
 
 30
@@ -420,7 +440,7 @@ Caisson hyperbare, par jour
 
 Sédation, médicament incl.
 
-15
+30
 
 Pose de cathéter artériel,
 cathéter et petit matériel médical
@@ -475,18 +495,25 @@ général incl.
 
 Pose de cathéter veineux central,
 cathéter excl., matériel médical
-général incl., anesthésie excl.
-(catégorie B)
+incl., anesthésie excl. (catégorie
+B)
 
 75
 
+45
+
 Stabilisation de patient suite à
-une torsion d’estomac (O2,
+une torsion d'estomac (O2,
 cathéter veineux, analgésie,
 monitorage, pose de
 sonde/ponction, colloïde)
 
 120
+
+Consultation/conseil
+téléphoniques, par 15 min
+
+26
 
 Drain thoracique, par côté,
 matériel et radiographie de
@@ -496,7 +523,7 @@ contrôle incl., anesthésie excl.
 100
 
 Transport et élimination cadavre
-d’animal de compagnie
+d'animal de compagnie
 
 11
 
@@ -544,7 +571,7 @@ matériel incl., anesthésie excl.
 Thérapie comportementale,
 première consultation
 
-60
+120
 
 Thérapie comportementale,
 consultations ultérieures
@@ -568,7 +595,7 @@ médicaments, frais de port incl.
 20
 
 Traitement de plaies hors de la
-salle d’opération, anesthésie excl.
+salle d'opération, anesthésie excl.
 (catégorie B)
 
 50
@@ -579,10 +606,20 @@ cadre vétérinaire, par période de
 
 40
 
+Etablissement de certificat,
+consultation excl.
+
+45
+
+Cystocentèse (prélèvement
+d'urine)
+
+20
+
 100
 
 1.2 Analyses rapides/laboratoire
-d’urgence
+d'urgence
 Prestation
 
 PT
@@ -622,9 +659,6 @@ Chimie: analyse complète
 Rapidpoint
 
 36
-
-PT
-complexe
 
 Coagulation: temps de
 thromboplastine partiel (PTT)
@@ -700,19 +734,23 @@ bandelettes réactives
 
 13
 
+PT
+complexe
+
 1.3 Médecine interne
 Prestation
+Enregistrement ECG (rythme
+cardiaque) et interprétation
 
 PT
 simple
 
 PT
 normal
-
-Enregistrement ECG (rythme
-cardiaque) et interprétation
-
 60
+
+PT
+complexe
 
 Enregistrement ECG télémétrique
 (holter), par 24 heures
@@ -744,9 +782,6 @@ incl., anesthésie excl. (catégorie
 D)
 
 200
-
-PT
-complexe
 
 Endoscopie: extraction de corps
 étranger, par 30 min., anesthésie
@@ -824,7 +859,7 @@ incl., par traitement
 350
 
 Hémodialyse: supplément
-d’urgence, jours ouvrables de 17
+d'urgence, jours ouvrables de 17
 h 00 à 7 h 00 et week-end
 
 100
@@ -881,7 +916,7 @@ médical général incl., par séance
 Transfusion de sang complet
 (don et matériel médical incl.),
 par séance, supplément
-d’urgence excl.
+d'urgence excl.
 
 300
 
@@ -1060,7 +1095,7 @@ anesthésie excl. (catégorie C)
 800
 
 Chirurgie cervico-faciale: larynx:
-latéralisation de l’aryténoïde,
+latéralisation de l'aryténoïde,
 anesthésie excl. (catégorie F)
 
 500
@@ -1249,7 +1284,7 @@ anesthésie excl. (catégorie G)
 
 Orthopédie: membres
 postérieurs: opération de
-l’articulation tarsienne,
+l'articulation tarsienne,
 anesthésie excl. (catégorie H)
 
 150
@@ -1281,7 +1316,7 @@ anesthésie excl. (catégorie C)
 660
 
 Orthopédie: membres antérieurs: 150
-opération de l’omoplate,
+opération de l'omoplate,
 anesthésie excl. (catégorie H)
 
 460
@@ -1289,7 +1324,7 @@ anesthésie excl. (catégorie H)
 760
 
 Orthopédie: membres antérieurs: 150
-opération de l’articulation
+opération de l'articulation
 scapulo-humérale, anesthésie
 excl. (catégorie H)
 
@@ -1298,7 +1333,7 @@ excl. (catégorie H)
 760
 
 Orthopédie: membres antérieurs: 350
-arthroscopie de l’articulation
+arthroscopie de l'articulation
 scapulo-humérale, anesthésie
 excl. (catégorie G)
 
@@ -1307,7 +1342,7 @@ excl. (catégorie G)
 1000
 
 Orthopédie: membres antérieurs: 460
-fracture de l’humérus, anesthésie
+fracture de l'humérus, anesthésie
 excl. (catégorie H)
 
 660
@@ -1339,7 +1374,7 @@ anesthésie excl. (catégorie H)
 760
 
 Orthopédie: membres antérieurs: 460
-opération de l’articulation
+opération de l'articulation
 carpienne, anesthésie excl.
 (catégorie H)
 
@@ -1356,15 +1391,15 @@ anesthésie excl. (catégorie H)
 660
 
 Orthopédie: membres antérieurs: 150
-opération d’orteils/d’articulations
-d’orteils, anesthésie excl.
+opération d'orteils/d'articulations
+d'orteils, anesthésie excl.
 (catégorie C)
 
 460
 
 760
 
-Orthopédie: ablation d’implant,
+Orthopédie: ablation d'implant,
 anesthésie excl. (catégorie B)
 
 50
@@ -1406,11 +1441,18 @@ anesthésie excl. (catégorie F)
 
 800
 
-400
-
 600
 
 1000
+
+Chirurgie thoracique:
+péricardectomie partielle,
+anesthésie excl. (catégorie H)
+Chirurgie thoracique: canal
+artériel persistant (CAP),
+anesthésie excl. (catégorie J)
+
+400
 
 Chirurgie thoracique: arc aortique 400
 droit persistant, anesthésie excl.
@@ -1450,13 +1492,6 @@ excl. (catégorie H)
 
 800
 
-Chirurgie thoracique:
-péricardectomie partielle,
-anesthésie excl. (catégorie H)
-Chirurgie thoracique: canal
-artériel persistant (CAP),
-anesthésie excl. (catégorie J)
-
 Chirurgie thoracique: lobectomie 300
 du poumon, anesthésie excl.
 (catégorie H)
@@ -1467,7 +1502,7 @@ du poumon, anesthésie excl.
 
 Chirurgie thoracique: opération
 300
-de l’œ sophage, anesthésie excl.
+de l'œ sophage, anesthésie excl.
 (catégorie F)
 
 600
@@ -1577,6 +1612,8 @@ césarienne, anesthésie excl.
 
 770
 
+1000
+
 Chirurgie uro-génitale:
 urétrostomie, anesthésie excl.
 (catégorie F)
@@ -1617,11 +1654,9 @@ anesthésie excl. (catégorie H)
 Chirurgie viscérale: péritonite,
 anesthésie excl. (catégorie F)
 
-600
-
-1000
-
 300
+
+600
 
 1000
 
@@ -1714,9 +1749,9 @@ intestin, anesthésie excl.
 800
 
 Chirurgie viscérale: appareil
-digestif: torsion d’estomac,
+digestif: torsion d'estomac,
 syndrome de volvulus-dilatation
-d’estomac, anesthésie excl.
+d'estomac, anesthésie excl.
 (catégorie H)
 
 300
@@ -1779,18 +1814,15 @@ simple
 PT
 normal
 
-PT
-complexe
-
 Biopsie, anesthésie locale excl.
 
 31
 
-Rapport d’expertise
+Rapport d'expertise
 
 30
 
-Aspiration à l’aiguille fine
+Aspiration à l'aiguille fine
 
 26
 
@@ -1799,7 +1831,7 @@ le dentiste
 
 15
 
-Prélèvement d’écouvillon
+Prélèvement d'écouvillon
 
 14
 
@@ -1837,6 +1869,9 @@ par min.
 
 7
 
+PT
+complexe
+
 1.6 Anesthésiologie
 Prestation
 
@@ -1845,9 +1880,6 @@ simple
 
 PT
 normal
-
-PT
-complexe
 
 Pose de patch de Fentanyl
 
@@ -1879,6 +1911,9 @@ Anesthésie locale
 Anesthésie locale (infiltration)
 
 5
+
+PT
+complexe
 
 Anesthésie locale
 (intraarticulaire)
@@ -1978,7 +2013,7 @@ Anesthésie générale, catégorie J
 
 300
 
-Maintien de l’anesthésie
+Maintien de l'anesthésie
 générale, catégories A à J,
 chaque heure supplémentaire
 
@@ -1997,15 +2032,27 @@ Prestation
 PT
 simple
 
+PT
+normal
+
+Impression de clichés
+radiographiques
+
+8
+
+Gravure de CD ou de DVD
+supplémentaires
+
+8
+
 Urographie (produits de contraste
 incl.)
+
+209
+
 Examen de clichés
 radiographiques référés, sauf
 dysplasies
-
-PT
-normal
-209
 
 60
 
@@ -2030,6 +2077,11 @@ Tomodensitométrie (CT) (15–25
 kg), anesthésie incl.
 
 630
+
+PT
+complexe
+
+120
 
 Tomodensitométrie (CT) (>25
 kg), anesthésie incl.
@@ -2081,18 +2133,9 @@ Echoendoscopie thorax/abdomen
 
 Scintigraphie inflammatoire
 
-PT
-complexe
-
 205
 
 300
-
-120
-
-1200
-
-400
 
 Examen fonctionnel respiratoire
 
@@ -2115,8 +2158,8 @@ Cœur: fonction myocardique
 410
 
 Intervention avec intensificateur
-d’image, p.ex. corps étranger
-dans l’œsophage
+d'image, p.ex. corps étranger
+dans l'œsophage
 
 115
 
@@ -2126,14 +2169,11 @@ Scintigraphie osseuse
 Examens par produits de
 contrastes, autres
 
-205
 145
 
+300
+
 250
-
-Radiographie de contrôle grande
-taille
-
 85
 
 Radiographie de contrôle petite
@@ -2144,9 +2184,6 @@ taille ou postopératoire
 TRM (<7 kg), anesthésie incl.
 
 680
-
-TRM (>25 kg), anesthésie incl.
-
 820
 
 860
@@ -2185,9 +2222,22 @@ Scintigraphie rénale au DTPA
 Scintigraphie rénale IOH,
 anesthésie excl. (catégorie B)
 
+400
+
+205
+
+Radiographie de contrôle grande
+taille
+
+TRM (>25 kg), anesthésie incl.
+
+1200
+
 205
 
 400
+
+1200
 
 Scintigraphie rénale au MAG3
 (ERPF), anesthésie excl.
@@ -2214,8 +2264,6 @@ excl. (catégorie B)
 Pertechnétate SSP, anesthésie
 excl. (catégorie B)
 
-300
-
 155
 
 310
@@ -2231,8 +2279,6 @@ incl., anesthésie excl. (catégorie
 B)
 
 550
-
-1200
 
 Radiographies (2 clichés) grande
 taille, anesthésie excl. (catégorie
@@ -2284,24 +2330,24 @@ anesthésie excl. (catégorie B)
 
 310
 
-Echographie de l’abdomen,
+Echographie de l'abdomen,
 anesthésie excl. (catégorie B)
 
 165
 
-Echographie de l’œil et ses
+Echographie de l'œil et ses
 annexes, anesthésie excl.
 (catégorie B)
 
 140
 
-Echographie de l’appareil
+Echographie de l'appareil
 locomoteur, anesthésie excl.
 (catégorie B)
 
 140
 
-Echographie d’un organe,
+Echographie d'un organe,
 anesthésie excl. (catégorie B)
 
 115
@@ -2324,7 +2370,7 @@ B)
 165
 
 Echographie, bref examen en
-salle d’urgence
+salle d'urgence
 
 45
 
@@ -2351,7 +2397,12 @@ rapide/contrôle, anesthésie excl.
 
 85
 
-Radiographie de l’urètre et du
+Cystocentèse guidée par
+ultrasons
+
+60
+
+Radiographie de l'urètre et du
 vagin, anesthésie excl. (catégorie
 B)
 
@@ -2385,7 +2436,7 @@ Analyses sur mandat externe
 
 3
 
-Traitement et envoi d’échantillon
+Traitement et envoi d'échantillon
 à laboratoire externe
 
 6
@@ -2438,16 +2489,19 @@ Coagulation: PT
 
 16
 
+PT
+complexe
+
 Hématologie: vitesse de
 sédimentation
 
 12
 
-Hématologie: statut complet
+Hématologie: status complet
 
 32
 
-Hématologie: statut complet,
+Hématologie: status complet,
 différenciation manuelle
 
 41
@@ -2457,11 +2511,11 @@ protéines totales
 
 11
 
-Hématologie: statut partiel
+Hématologie: status partiel
 
 16
 
-Hématologie: statut partiel,
+Hématologie: status partiel,
 réticulocytes
 
 22
@@ -2485,17 +2539,17 @@ Chimie clinique: acides biliaires
 
 24,5
 
-Chimie clinique: calcium ionisé
+Chimie clinique: calcium et
+magnésium ionisés
 
-20
-
-PT
-complexe
+38
 
 Chimie clinique: lactate
-Chimie clinique: profils
 
 7,5
+
+Chimie clinique: profils
+
 20
 
 75
@@ -2504,7 +2558,7 @@ Selles: sang occulte
 
 14,5
 
-Test croisé, jusqu’à 3 donneurs
+Test croisé, jusqu'à 3 donneurs
 
 35
 
@@ -2520,7 +2574,7 @@ Urine: poids spécifique
 
 4,5
 
-Urine: statut
+Urine: status
 
 23
 
@@ -2575,6 +2629,9 @@ min.
 
 60
 
+PT
+complexe
+
 Examen neurologique après
 transfert interne, par période de
 30 min. supplémentaires
@@ -2592,9 +2649,6 @@ EEG, anesthésie incl.
 EMG, anesthésie incl.
 
 80
-
-PT
-complexe
 
 100
 
@@ -2636,11 +2690,12 @@ complexe
 
 1.10 Dermatologie
 Prestation
-Première consultation
-dermatologie
 
 PT
 simple
+
+Première consultation
+dermatologie
 
 90
 
@@ -2656,12 +2711,12 @@ transfert interne, par période de
 
 30
 
-Test d’allergie: série intracutanée,
+Test d'allergie: série intracutanée,
 anesthésie incl.
 
 300
 
-Test d’allergie: série intracutanée,
+Test d'allergie: série intracutanée,
 par allergène, anesthésie incl.
 
 25
@@ -2675,19 +2730,19 @@ anesthésie locale incl.)
 
 200
 
-Prélèvement d’échantillon
+Prélèvement d'échantillon
 
 15
 
 Microscopie, sans prélèvement
-d’échantillon
+d'échantillon
 
 30
 
 50
 
 Microscopie, avec prélèvement
-d’échantillon
+d'échantillon
 
 40
 
@@ -2720,23 +2775,36 @@ Prestation
 PT
 simple
 
-Flap conjonctival, par 1/4 h,
+Frottis cytologique
+
+20
+
+Flap conjonctival, par ¼ h,
 anesthésie excl.
 
 175
+
+Biopsie
+
+110
 
 Biomicroscopie ophtalmologie
 
 30
 
-Cryochirurgie, par 1/4 h,
+Cryochirurgie, par ¼ h,
 anesthésie excl. (catégorie C)
 
 175
 
+Dacryocystotomie, par ¼ h,
+anesthésie excl.
+
+178
+
 Débridement de cornée
 
-50
+25
 
 Transposition du canal salivaire
 de la parotide, anesthésie incl.
@@ -2758,7 +2826,7 @@ anesthésie excl. (catégorie B)
 
 140
 
-Entropion, par 1/4 h, anesthésie
+Entropion, par ¼ h, anesthésie
 excl. (catégorie C)
 
 175
@@ -2778,7 +2846,7 @@ de la cornée)
 
 10
 
-Gonioscopie (test de l’angle
+Gonioscopie (test de l'angle
 iridéocornéen)
 
 45
@@ -2790,19 +2858,36 @@ Gonioscopie, test de dépistage
 Kératotomie superficielle,
 sédation excl.
 
+50
+
+Débridement et kératotomie
+superficielle, sédation excl.
+
 75
+
+Débridement, kératotomie
+superficielle et pose d'une lentille
+de contact, sédation et lentille
+excl.
+
+150
+
+Suture de la cornée, par ¼ h,
+anesthésie excl. (catégorie C)
+
+160
 
 Consultation interne
 ophtalmologie
 
 45
 
-Aspiration de kyste irien, par 1/4
-h, anesthésie excl. (catégorie C)
+Aspiration de kyste irien, par ¼h,
+anesthésie excl. (catégorie C)
 
 175
 
-Kératectomie, par 1/4 h,
+Kératectomie, par ¼ h,
 anesthésie excl. (catégorie E)
 
 175
@@ -2811,22 +2896,40 @@ Consultation ophtalmologie
 
 50
 
+Pose de lentilles de contact
+
+25
+
+Nettoyage et pose de lentilles de
+contact
+
+35
+
 Consultation de contrôle
 ophtalmologie
 
 40
 
-Lésion de la cornée, par 1/4 h,
+Lésion de la cornée, par ¼ h,
 anesthésie excl. (catégorie E)
 
 175
 
-Plastie palpébrale, par 1/4 h,
+Anesthésie brève, sans intubation
+
+50
+
+Chirurgie au laser, par ¼ h,
+anesthésie excl. (catégorie C)
+
+250
+
+Plastie palpébrale, par ¼ h,
 anesthésie excl. (catégorie C)
 
 175
 
-Lésion de la paupière, par 1/4 h,
+Lésion de la paupière, par ¼ h,
 anesthésie excl. (catégorie C)
 
 175
@@ -2836,22 +2939,21 @@ excl. (catégorie E)
 
 870
 
-Résection des plis du nez, par
-1/4 h, anesthésie excl. (catégorie
-D)
+Résection des plis du nez, par ¼
+h, anesthésie excl. (catégorie D)
 
 175
 
 Opération de la membrane
-nictitante, par 1/4 h, anesthésie
+nictitante, par ¼ h, anesthésie
 excl. (catégorie D)
 
-175
+165
 
 Tarsorraphie, anesthésie excl.
 (catégorie D)
 
-150
+100
 
 Opération de prolaps bulbaire,
 anesthésie incl.
@@ -2866,10 +2968,15 @@ Ophtalmoscopie indirecte
 
 30
 
-Orbitotomie, par 1/4 h,
-anesthésie excl. (catégorie F)
+Orbitotomie, par ¼ h, anesthésie
+excl. (catégorie F)
 
 350
+
+Paracentèse, anesthésie excl.
+(catégorie C)
+
+80
 
 Cristallin unilatéral, anesthésie
 excl. (catégorie F)
@@ -2897,10 +3004,19 @@ Test lacrymal de Schirmer
 
 20
 
+Sédation, médication incl.
+
+30
+
+Injection sous-cutanée,
+médication excl.
+
+27
+
 Tarsorraphie unilatérale,
 anesthésie excl. (catégorie D)
 
-150
+140
 
 Tonométrie (mesure de la
 pression intraoculaire)
@@ -2909,14 +3025,20 @@ pression intraoculaire)
 
 Rinçage du canal lacrymal
 
-75
+65
 
-Résection de tumeur, par 1/4 h,
+Pose de cathéter dans canal
+lacrymal unilatéral, sédation excl.,
+anesthésie excl.
+
+150
+
+Résection de tumeur, par ¼ h,
 anesthésie excl. (catégorie E)
 
 175
 
-Test de dépistage ophtalmologie
+Test de dépistage, certificat incl.
 
 70
 
@@ -2934,16 +3056,16 @@ Acupuncture, par séance
 
 30
 
-Examen d’achat chirurgie
+Examen d'achat chirurgie
 
 300
 
-Examen d’achat médecine
+Examen d'achat médecine
 interne
 
 300
 
-Examen d’achat complet
+Examen d'achat complet
 
 500
 
@@ -2967,7 +3089,7 @@ Examen par scopie
 
 500
 
-Examen d’entrée
+Examen d'entrée
 
 50
 
@@ -2981,7 +3103,7 @@ localisation supplémentaire
 
 50
 
-Prélèvement d’échantillon pour
+Prélèvement d'échantillon pour
 examen spécial
 
 45
@@ -3053,7 +3175,7 @@ de 2 ans
 
 38
 
-Pension jument d’élevage avec
+Pension jument d'élevage avec
 poulain
 
 42
@@ -3088,9 +3210,18 @@ poulain)
 
 500
 
-Ferrage, par heure
+Etablissement d'ordonnances
 
-120
+6
+
+Consultation/conseil
+téléphoniques, par 15 min
+
+26
+
+Ferrage, par période de 15 min
+
+25
 
 Sédation, médicament excl.
 
@@ -3128,13 +3259,13 @@ cadre vétérinaire, par période de
 40
 
 Supplément pour consultation
-d’urgence de 17 h 00 à 8 h 00 et
+d'urgence de 17 h 00 à 8 h 00 et
 week-end
 
 250
 
 Supplément pour consultation
-d’urgence de 8 h 00 à 17 h 00
+d'urgence de 8 h 00 à 17 h 00
 
 150
 
@@ -3156,13 +3287,13 @@ cardiaque)
 
 60
 
+PT
+complexe
+
 Enregistrement ECG télémétrique
 (holter), par 24 heures
 
 100
-
-PT
-complexe
 
 Cathétérisation de la vessie
 jument
@@ -3182,11 +3313,11 @@ Opération de Caslick
 
 87
 
-CEM prise d’écouvillon étalon
+CEM prise d'écouvillon étalon
 
 60
 
-CEM prise d’écouvillon jument
+CEM prise d'écouvillon jument
 
 65
 
@@ -3203,7 +3334,7 @@ Echocardiographie
 
 218
 
-Biopsie de l’endomètre
+Biopsie de l'endomètre
 
 87
 
@@ -3308,7 +3439,7 @@ endoscopie excl.
 
 26
 
-Rinçage d’estomac, par période
+Rinçage d'estomac, par période
 de 15 min.
 
 50
@@ -3329,8 +3460,8 @@ Examen rectal (suivants)
 
 29
 
-Dissolution d’une obstruction de
-l’œ sophage, par période de 15
+Dissolution d'une obstruction de
+l'œ sophage, par période de 15
 min.
 
 50
@@ -3343,7 +3474,7 @@ Examen de gestation (suivi)
 
 40
 
-Prise d’écouvillon jument
+Prise d'écouvillon jument
 
 43
 
@@ -3359,7 +3490,7 @@ Examen sur tapis roulant
 
 200
 
-Examen de l’appareil respiratoire,
+Examen de l'appareil respiratoire,
 poumons incl.
 
 232
@@ -3368,7 +3499,7 @@ Rinçage de matrice
 
 51
 
-Prise d’écouvillon vaginal pour
+Prise d'écouvillon vaginal pour
 cytologie
 
 22
@@ -3382,7 +3513,7 @@ Tourner (BNM), anesthésie excl.
 150
 
 2.3 Analyses rapides/laboratoire
-d’urgence
+d'urgence
 Prestation
 
 PT
@@ -3432,11 +3563,10 @@ chambre de Neubauer
 
 30
 
-2.4 Chirurgie
-
 PT
 complexe
 
+2.4 Chirurgie
 Prestation
 
 PT
@@ -3445,7 +3575,7 @@ simple
 PT
 normal
 
-Incision d’abcès/d’hématome, par
+Incision d'abcès/d'hématome, par
 période de 30 min., anesthésie
 excl.
 
@@ -3500,7 +3630,7 @@ anesthésie excl.
 
 500
 
-Examen d’entrée colique
+Examen d'entrée colique
 
 182
 
@@ -3542,8 +3672,8 @@ matériel incl.
 
 48
 
-Assainissement d’abcès ou
-d’ongle incarné
+Assainissement d'abcès ou
+d'ongle incarné
 
 100
 
@@ -3573,11 +3703,6 @@ anesthésie excl.
 
 333
 
-Cryptorchide inguinal, anesthésie
-excl.
-
-261
-
 PT
 complexe
 
@@ -3586,6 +3711,11 @@ complexe
 44
 
 400
+
+Cryptorchide inguinal, anesthésie
+excl.
+
+261
 
 Examen de boiterie
 
@@ -3710,17 +3840,21 @@ tendon, bourse, anesthésie excl.
 
 116
 
-Pose de bandage de soutien et
-de bandage d’Anguss haut,
-matériel incl.
+Antibiose congestive (adm.
+locale, amycine et sédation incl.)
 
-61
+100
 
 500
 
 Pose de bandage de soutien et
-de bandage d’Anguss bas,
+de bandage d'Anguss haut,
 matériel incl.
+Pose de bandage de soutien et
+de bandage d'Anguss bas,
+matériel incl.
+
+61
 
 10
 
@@ -3772,7 +3906,7 @@ incl.
 
 26
 
-Toilette et rinçage d’une plaie,
+Toilette et rinçage d'une plaie,
 par période de 30 min.
 
 14
@@ -3808,12 +3942,17 @@ anesthésie
 
 30
 
-Traitement d’acupuncture par
+Traitement d'acupuncture par
 anesthésiologie, par séance
 
 40
 
 Anesthésie locale
+
+30
+
+PT
+complexe
 
 50
 
@@ -3838,13 +3977,13 @@ intraveineuse, par min.
 
 1,6
 
-Maintien de l’anesthésie
+Maintien de l'anesthésie
 générale, par min.
 
 0,5
 
 Contrôle intensif intraopératoire
-par l’anesthésiologie, par heure
+par l'anesthésiologie, par heure
 
 100
 
@@ -3854,12 +3993,6 @@ réveil, par min.
 0,3
 
 2.6 Radiologie
-
-30
-
-PT
-complexe
-
 Prestation
 
 PT
@@ -3887,14 +4020,23 @@ Arthrographie, anesthésie excl.
 
 400
 
+Examen de clichés
+radiographiques référés
+
+64
+
+107
+
+129
+
 Fistulographie, anesthésie excl.
-Implants d’iridium, anesthésie
+Implants d'iridium, anesthésie
 excl.
 
 120
-500
+512
 
-1000
+1024
 
 Scintigraphie osseuse cheval
 couché, anesthésie excl.
@@ -3920,7 +4062,7 @@ Myélographie, anesthésie excl.
 
 900
 
-Radiographie examen d’achat,
+Radiographie examen d'achat,
 anesthésie excl.
 
 570
@@ -3953,7 +4095,7 @@ anesthésie excl.
 48
 
 Radiographie complète
-évaluation d’élevage de l’étalon,
+évaluation d'élevage de l'étalon,
 anesthésie excl.
 
 600
@@ -3991,12 +4133,6 @@ anesthésie excl. )
 
 120
 
-Radiographie membres prox.,
-articulations (par cliché suppl.),
-anesthésie excl.
-
-60
-
 2'000
 
 1200
@@ -4004,6 +4140,12 @@ anesthésie excl.
 930
 
 155
+
+Radiographie membres prox.,
+articulations (par cliché suppl.),
+anesthésie excl.
+
+60
 
 Radiographie os naviculaires (3
 clichés par côté), anesthésie
@@ -4026,11 +4168,6 @@ Radiographie colonne vertébrale
 
 48
 
-Copie de cliché radiographique,
-anesthésie excl.
-
-50
-
 Sédation pour radiologie (forfait)
 
 30
@@ -4042,13 +4179,13 @@ scintigraphie, anesthésie excl.
 
 200
 
-Echographie de l’œil, anesthésie
+Echographie de l'œil, anesthésie
 excl.
 
 140
 
-Biopsie guidée par ultrasons,
-anesthésie excl.
+Echographie biopsie guidée par
+ultrasons, anesthésie excl.
 
 100
 
@@ -4083,8 +4220,7 @@ excl.
 
 120
 
-Expertise d’assurance,
-anesthésie excl.
+Expertise d'assurance
 
 128
 
@@ -4112,7 +4248,7 @@ Analyses sur mandat externe
 
 3
 
-Traitement et envoi d’échantillon
+Traitement et envoi d'échantillon
 à laboratoire externe
 
 6
@@ -4160,11 +4296,11 @@ Hématologie: fibrinogène
 
 11
 
-Hématologie: statut complet
+Hématologie: status complet
 
 27
 
-Hématologie: statut complet,
+Hématologie: status complet,
 différenciation manuelle
 
 36
@@ -4174,7 +4310,7 @@ protéines totales
 
 11
 
-Hématologie: statut partiel
+Hématologie: status partiel
 
 16
 
@@ -4193,7 +4329,7 @@ Chimie clinique: analyse unique
 
 5
 
-Chimie clinique: a-HBDH
+Chimie clinique: α-HBDH
 
 18
 
@@ -4201,9 +4337,10 @@ Chimie clinique: acides biliaires
 
 24,5
 
-Chimie clinique: calcium ionisé
+Chimie clinique: calcium et
+magnésium ionisés
 
-20
+38
 
 Chimie clinique: lactate
 
@@ -4219,7 +4356,7 @@ Selles: sang occulte
 
 14,5
 
-Test croisé, jusqu’à 3 donneurs
+Test croisé, jusqu'à 3 donneurs
 
 35
 
@@ -4235,7 +4372,7 @@ Urine: poids spécifique
 
 4,5
 
-Urine: statut
+Urine: status
 
 23
 
@@ -4290,7 +4427,7 @@ normal
 
 EMG, anesthésie incl.
 
-72
+200
 
 Ponction lombaire, cytologie incl.
 
@@ -4353,7 +4490,7 @@ complexe
 
 200
 
-Prélèvement d’échantillon
+Prélèvement d'échantillon
 
 15
 
@@ -4364,14 +4501,14 @@ Contrôle ultérieur dermatologie
 60
 
 Microscopie, avec prélèvement
-d’échantillon
+d'échantillon
 
 40
 
 60
 
 Microscopie, sans prélèvement
-d’échantillon
+d'échantillon
 
 30
 
@@ -4390,45 +4527,51 @@ simple
 PT
 normal
 
-Flap conjonctival, par 1/4 h
+Flap conjonctival, par ¼ h
 anesthésie excl.
 
 200
+
+Prélèvement conjonctival
+
+80
 
 Biomicroscopie
 
 30
 
-Implant de cyclosporine
+Pose d'un implant de
+cyclosporine, implant incl.,
+anesthésie excl.
 
-500
+1000
 
-Cryochirurgie, par 1/4 h,
+Cryochirurgie, par ¼ h,
 anesthésie excl.
 
 190
 
-Dacryocystotomie, par 1/4 h,
+Dacryocystotomie, par ¼ h,
 anesthésie excl.
 
 400
 
 Débridement
 
-50
+40
 
 Entropion, correction bilatérale,
 anesthésie excl.
 
 250
 
-Entropion, par 1/4 h, anesthésie
+PT
+complexe
+
+Entropion, par ¼ h, anesthésie
 excl.
 
 200
-
-PT
-complexe
 
 Entropion, correction unilatérale,
 anesthésie excl.
@@ -4456,10 +4599,24 @@ sédation excl.
 
 100
 
-Kératectomie, par 1/4 h,
+Suture de la cornée, par ¼ h,
+anesthésie excl.
+
+204
+
+Lésion de la cornée, par ¼ h,
+anesthésie excl.
+
+204
+
+Kératectomie , par ¼ h,
 anesthésie excl.
 
 200
+
+Pose de lentilles de contact
+
+28
 
 Consilium ophtalmologie
 
@@ -4474,12 +4631,17 @@ ophtalmologie
 
 50
 
-Plastie palpébrale, par 1/4 h,
+Chirurgie au laser, par ¼ h,
+anesthésie excl.
+
+250
+
+Plastie palpébrale, par ¼ h,
 anesthésie excl.
 
 200
 
-Lésion de la paupière, par 1/4 h,
+Lésion de la paupière, par ¼ h,
 anesthésie excl.
 
 200
@@ -4490,7 +4652,7 @@ excl.
 1400
 
 Opération de membrane
-nictitante, par 1/4 h, anesthésie
+nictitante, par ¼ h, anesthésie
 excl.
 
 200
@@ -4507,10 +4669,14 @@ Ophtalmoscopie indirecte
 
 30
 
-Orbitotomie, par 1/4 h anesthésie
+Orbitotomie, par ¼ h anesthésie
 excl.
 
 400
+
+Paracentèse, anesthésie excl.
+
+92
 
 Cristallin bilatéral, anesthésie
 excl.
@@ -4522,14 +4688,37 @@ excl.
 
 1500
 
+Atrésie du point lacrymal
+bilatérale, anesthésie excl.
+
+207
+
+Atrésie du point lacrymal
+unilatérale, anesthésie excl.
+
+138
+
+Sédation (forfait), médication incl.
+
+60
+
+Pose d'un cathéter veineux,
+cathéter incl.
+
+57
+
 Test lacrymal de Schirmer
 
 20
 
+Injection sous-cutanée
+
+35
+
 Tarsorraphie unilatérale,
 anesthésie excl.
 
-200
+160
 
 Cathéter thérapeutique, sédation
 excl.
@@ -4538,7 +4727,7 @@ excl.
 
 Tonométrie
 
-35
+45
 
 Rinçage du canal lacrymal
 (prestation)
@@ -4550,7 +4739,7 @@ lacrymal unilatéral, sédation excl.
 
 250
 
-Résection de tumeur, par 1/4 h,
+Résection de tumeur, par ¼ h,
 anesthésie excl.
 
 200
@@ -4570,7 +4759,7 @@ Prestation
 PT
 simple
 
-Ponction d’abcès
+Ponction d'abcès
 Examen andrologique partiel
 
 15
@@ -4582,7 +4771,7 @@ Examen andrologique partiel
 115
 135
 
-Test à l’atropine
+Test à l'atropine
 
 200
 
@@ -4596,7 +4785,7 @@ Lever dans la baignoire
 
 100
 
-Lever avec l’ascenseur
+Lever avec l'ascenseur
 
 25
 
@@ -4626,7 +4815,7 @@ min.
 80
 
 Etablissement de rapport pour
-l’assurance
+l'assurance
 
 49,5
 
@@ -4654,9 +4843,7 @@ Anesthésie diagnostique
 
 24
 
-Pose d’aimant permanent
-Pose de sonde à demeure,
-matériel incl.
+Pose d'aimant permanent
 
 PT
 complexe
@@ -4670,57 +4857,61 @@ Examen andrologique taureau
 PT
 normal
 
+31
+
 150
 
 100
 
-31
+Pose de sonde à demeure,
+matériel incl.
+
 15
 
 18
 
-Examen d’entrée veau d’élevage 23
+Examen d'entrée veau d'élevage 23
 
 48,5
 
-Examen d’entrée taureau adulte
+Examen d'entrée taureau adulte
 
 48
 
 97
 
-Examen d’entrée génisse non
+Examen d'entrée génisse non
 portante
 
 29
 
 60
 
-Examen d’entrée petit ruminant
+Examen d'entrée petit ruminant
 
 17
 
 37
 
-Examen d’entrée vache
+Examen d'entrée vache
 
 48
 
 65
 
-Examen d’entrée lama, alpaga
+Examen d'entrée lama, alpaga
 
 29
 
 80
 
-Examen d’entrée veau d’engrais
+Examen d'entrée veau d'engrais
 
 17
 
 37
 
-Examen d’entrée génisse
+Examen d'entrée génisse
 portante
 
 42
@@ -4743,20 +4934,12 @@ locale incl.)
 
 10
 
-25
-
-97
-
-100
-
-46
-
 Raclage de peau, frottis
 
 12
 
 Raclage de peau, prélèvement
-d’échantillon
+d'échantillon
 
 10
 
@@ -4765,11 +4948,11 @@ microscopique
 
 29,5
 
-Prise d’échantillon de selles
+Prise d'échantillon de selles
 
 6
 
-Prise d’échantillons de lait
+Prise d'échantillons de lait
 
 4
 
@@ -4801,6 +4984,14 @@ génisse
 
 20
 
+25
+
+97
+
+100
+
+46
+
 15
 
 100
@@ -4812,7 +5003,7 @@ génisse
 
 30
 
-Prise d’échantillon d’urine
+Prise d'échantillon d'urine
 
 6
 
@@ -4846,18 +5037,16 @@ ruminant, par période de 30 min.
 Examen clinique lama, alpaga,
 par période de 30 min.
 
-60
-
 80
 
 100
+
+60
 
 Examen clinique génisse, vache, 60
 taureau, par période de 30 min.
 
 80
-
-100
 
 Consultation de 18 h 00 à 7 h 00
 
@@ -4944,6 +5133,8 @@ Tonte
 
 25
 
+100
+
 Sondage lors de tympanie
 
 23
@@ -4957,7 +5148,7 @@ anesthésie excl.
 
 36
 
-Biopsie à l’aiguille
+Biopsie à l'aiguille
 
 14
 
@@ -5069,12 +5260,12 @@ Echographie mamelle
 
 51
 
-Biopsie de l’utérus, interprétation 60
+Biopsie de l'utérus, interprétation 60
 incl.
 
 100
 
-Lavage de plaie/d’abcès
+Lavage de plaie/d'abcès
 
 10
 
@@ -5103,7 +5294,7 @@ supplémentaire, par période de
 100
 
 Supplément pension en écurie
-d’isolement, par jour
+d'isolement, par jour
 
 9
 
@@ -5138,7 +5329,7 @@ PT
 complexe
 
 3.2 Analyses rapides/laboratoire
-d’urgence
+d'urgence
 Prestation
 
 PT
@@ -5148,7 +5339,7 @@ CMT, liquide synovial
 
 10
 
-Test de glutal à l’écurie
+Test de glutal à l'écurie
 
 12
 
@@ -5165,7 +5356,7 @@ Selles test hemo FEC
 15
 
 Microhématocrite, protéines
-totales à l’écurie
+totales à l'écurie
 
 12
 
@@ -5175,20 +5366,20 @@ sodium
 5
 
 Chlorure du jus de panse à
-l’écurie
+l'écurie
 
 15
 
 20
 
 Examen du jus de panse à
-l’écurie
+l'écurie
 
 30
 
 35
 
-Urine: stick d’acétone
+Urine: stick d'acétone
 
 5
 
@@ -5204,6 +5395,7 @@ Urine: bandelettes réactives
 3.3 Médecine de
 troupeau/diagnostic de
 troupeau/gynécologie/obstétrique
+
 Prestation
 
 PT
@@ -5287,8 +5479,8 @@ Biopsies cutanées
 
 17
 
-Extraction d’os fœ taux hors de
-l’utérus
+Extraction d'os fœ taux hors de
+l'utérus
 
 50
 
@@ -5381,7 +5573,7 @@ semestre
 
 42
 
-SVT forfait vaches, jusqu’à 30
+SVT forfait vaches, jusqu'à 30
 animaux/par animal et par
 semestre
 
@@ -5428,12 +5620,12 @@ Délivre
 
 29
 
-Suivi de l’hygiène des mamelles, 150
+Suivi de l'hygiène des mamelles, 150
 forfait, un mois par exploitation
 
 256
 
-Prélèvement d’échantillon avec
+Prélèvement d'échantillon avec
 30
 cathéter Folmer Nielsen, analyse
 incl.
@@ -5510,12 +5702,16 @@ simple
 PT
 normal
 
-Ouverture d’abcès, anesthésie
+Ouverture d'abcès, anesthésie
 incl.
 
 15
 
 36
+
+3.4 Chirurgie
+PT
+complexe
 
 Ablation de trayon
 supplémentaire, anesthésie incl.
@@ -5524,13 +5720,11 @@ supplémentaire, anesthésie incl.
 
 95
 
-3.4 Chirurgie
-
 Pose de semelle de bois
 
 48,5
 
-Pose de bandage d’Anguss
+Pose de bandage d'Anguss
 
 22
 
@@ -5547,7 +5741,7 @@ Atresia ani, anesthésie incl.
 
 125
 
-Parage d’onglons en vue d’une
+Parage d'onglons en vue d'une
 opération, par pied
 
 16
@@ -5557,26 +5751,19 @@ anesthésie incl.
 
 350
 
-Opération d’appendice avec
+Opération d'appendice avec
 ablation, anesthésie incl.
 
 294
 
 471
 
-Opération d’appendice avec
+Opération d'appendice avec
 entérotomie, anesthésie incl.
 
 294
 
 389
-
-PT
-complexe
-
-500
-
-589
 
 Pose de trocart de Buff, matériel
 et anesthésie incl.
@@ -5603,7 +5790,7 @@ incl.
 320
 
 Exérèse partie caudale
-d’épididyme, anesthésie incl.
+d'épididyme, anesthésie incl.
 
 29
 
@@ -5627,21 +5814,21 @@ anesthésie incl.
 
 294
 
-Iléus de l’intestin grêle sans
+Iléus de l'intestin grêle sans
 entérotomie, anesthésie incl.
 
 294
 
 368
 
-Iléus de l’intestin grêle avec
+Iléus de l'intestin grêle avec
 entérotomie, anesthésie incl.
 
 294
 
 382
 
-Iléus de l’intestin grêle avec
+Iléus de l'intestin grêle avec
 résection, anesthésie incl.
 
 368
@@ -5677,14 +5864,24 @@ Enlèvement de fils
 
 Ablation de tissu adipeux,
 anesthésie incl.
+Pose de bandage de fixation
 
 150
 
 225
-
-Pose de bandage de fixation
-
 83
+
+500
+
+589
+
+442
+
+400
+
+480
+
+300
 
 Enlèvement de bandage de
 fixation
@@ -5699,14 +5896,6 @@ fixation
 Opération de corps étranger,
 anesthésie incl.
 
-442
-
-400
-
-480
-
-300
-
 181
 
 294
@@ -5714,7 +5903,7 @@ anesthésie incl.
 360
 
 Extraction de corps étranger hors 36
-de l’œsophage, anesthésie incl.
+de l'œsophage, anesthésie incl.
 
 73
 
@@ -5741,13 +5930,9 @@ incl.
 Castration petit ruminant,
 anesthésie incl.
 
-68
-
 48
 
-700
-
-100
+68
 
 Castration camélidé du Nouveau 206
 Monde mâle, anesthésie incl.
@@ -5763,14 +5948,12 @@ Cataplasme
 
 7,5
 
-Excision d’ulcère d’onglon,
+Excision d'ulcère d'onglon,
 anesthésie incl.
 
 36
 
 Pose de bandage sur onglon
-
-48
 
 65
 
@@ -5778,9 +5961,6 @@ Pose de bandage sur onglon
 
 14
 50
-
-Petite intervention chirurgicale,
-anesthésie incl.
 
 15
 
@@ -5792,9 +5972,6 @@ bandage
 11
 
 17
-
-Vache sur table d’opération
-
 31
 
 LDA, laparatomie, anesthésie
@@ -5815,13 +5992,24 @@ LDA, fixation percutanée,
 anesthésie incl.
 LDA, tourner, anesthésie incl.
 
+500
+
 120
 51
 
 Application de Lehmanstrich
 Tarsorraphie, anesthésie incl.
 
-500
+100
+
+48
+
+Petite intervention chirurgicale,
+anesthésie incl.
+
+Vache sur table d'opération
+
+700
 
 100
 5
@@ -5866,6 +6054,8 @@ adhérences, anesthésie incl.
 
 350
 
+510
+
 500
 
 Hernie ombilicale, anesthésie
@@ -5873,14 +6063,12 @@ incl.
 
 169
 
+Pose d'anneau nasal, anesthésie
+incl.
+
 320
 
 420
-
-Pose d’anneau nasal, anesthésie
-incl.
-
-510
 
 22
 
@@ -5937,7 +6125,7 @@ anesthésie incl.
 
 145
 
-Laparotomie d’exploration,
+Laparotomie d'exploration,
 anesthésie incl.
 
 160
@@ -5970,7 +6158,7 @@ abomasotomie, anesthésie incl.
 
 516
 
-Reposition d’articulation coxofémorale, anesthésie incl.
+Reposition d'articulation coxofémorale, anesthésie incl.
 
 147
 
@@ -5992,7 +6180,7 @@ Bandage de protection
 
 Résection de tendon, résection
 74
-partielle d’os du pied, anesthésie
+partielle d'os du pied, anesthésie
 incl.
 
 147
@@ -6005,7 +6193,7 @@ Séquestrectomie, anesthésie incl. 221
 
 442
 
-Résection d’os sésamoïde,
+Résection d'os sésamoïde,
 anesthésie incl.
 
 220
@@ -6019,6 +6207,7 @@ par heure
 Bandage de soutien
 
 117
+
 10
 
 15
@@ -6073,7 +6262,7 @@ anesthésie incl.
 
 542
 
-Résection de tumeur sur l’œil, par 100
+Résection de tumeur sur l'œil, par 100
 période de 30 min., anesthésie
 incl.
 
@@ -6116,7 +6305,7 @@ Correction des dents
 
 40
 
-Amputation d’onglon, anesthésie 118
+Amputation d'onglon, anesthésie 118
 incl.
 
 159
@@ -6196,8 +6385,8 @@ Copies de cliché radiographique
 
 8
 
-Scintigraphie d’un membre ou
-d’une zone
+Scintigraphie d'un membre ou
+d'une zone
 
 631
 
@@ -6233,7 +6422,7 @@ Analyses sur mandat externe
 
 3
 
-Traitement et envoi d’échantillon
+Traitement et envoi d'échantillon
 à laboratoire externe
 
 6
@@ -6248,11 +6437,9 @@ Electrophorèse: urine
 
 Electrophorèse: protéines
 sériques
-
-26,5
-
 Excrétion fractionnelle
 
+26,5
 18,5
 
 50
@@ -6275,11 +6462,11 @@ Hématologie: fibrinogène
 
 11
 
-Hématologie: statut complet
+Hématologie: status complet
 
 27
 
-Hématologie: statut complet,
+Hématologie: status complet,
 différenciation manuelle
 
 36
@@ -6289,7 +6476,7 @@ protéines totales
 
 11
 
-Hématologie: statut partiel
+Hématologie: status partiel
 
 16
 
@@ -6312,15 +6499,16 @@ Chimie clinique: acides biliaires
 
 24,5
 
-Chimie clinique: calcium ionisé
+Chimie clinique: calcium et
+magnésium ionisés
 
-20
+38
 
 Chimie clinique: lactate
 
 7,5
 
-Chimie clinique: a-HBDH
+Chimie clinique: α-HBDH
 
 18
 
@@ -6350,7 +6538,7 @@ Urine: poids spécifique
 
 4,5
 
-Urine: statut
+Urine: status
 
 23
 
@@ -6389,10 +6577,11 @@ Cytologie: examen spécial
 
 20
 
+150
+
 Cytologie: sécrétions
 trachéobronchiques ou LBA
 
-150
 38
 
 3.8 Neurologie
@@ -6478,7 +6667,7 @@ anesthésie locale incl.)
 
 200
 
-Prélèvement d’échantillon
+Prélèvement d'échantillon
 
 15
 
@@ -6489,14 +6678,14 @@ Contrôle ultérieur dermatologie
 40
 
 Microscopie, avec prélèvement
-d’échantillon
+d'échantillon
 
 30
 
 40
 
 Microscopie, sans prélèvement
-d’échantillon
+d'échantillon
 
 20
 
@@ -6514,24 +6703,167 @@ Prestation
 PT
 simple
 
-Consultation
+Frottis cytologique
 
-45
-
-Consilium interne
-
-40
-
-Consultation de contrôle
-
-25
+20
 
 Electrorétinogramme
 
 200
 
+Consilium interne
+
+40
+
+Consultation
+
+45
+
+Consultation de contrôle
+
+25
+
+Injection sous-cutanée
+
+28
+
+Rinçage du canal lacrymal
+
+67
+
+Prélèvement conjonctival
+
+71
+
+Kératotomie superficielle,
+sédation excl.
+
+80
+
+Débridement
+
+20
+
+Test à la fluorescéine
+
+10
+
+Test lacrymal de Schirmer
+
+16
+
+Tonométrie (mesure de la
+pression intraoculaire)
+
+45
+
+Flap conjonctival, par ¼h
+
+204
+
+Dacryocystotomie, par ¼ h
+
+306
+
+Entropion, correction bilatérale,
+anesthésie excl.
+
+226
+
+Entropion, correction unilatérale,
+anesthésie excl.
+
+135
+
+Enucléation, anesthésie excl.
+
+670
+
+Eviscération avec prothèse,
+anesthésie excl.
+
+1020
+
+Suture de la cornée, par ¼ h,
+anesthésie excl.
+
+204
+
+Kératectomie, par ¼ h,
+anesthésie excl.
+
+204
+
+Lésion de la cornée, par ¼ h,
+anesthésie excl.
+
+204
+
+Plastie palpébrale, par ¼ h,
+anesthésie excl.
+
+204
+
+Cryochirurgie, par ¼ h,
+anesthésie excl.
+
+191
+
+Lésion de la paupière, par ¼ h,
+anesthésie excl.
+
+191
+
+Opération de la membrane
+nictitante, par ¼ h, anesthésie
+excl.
+
+204
+
+Cristallin bilatéral, anesthésie
+excl.
+
+2244
+
+Cristallin unilatéral, anesthésie
+excl.
+
+1800
+
+Atrésie du point lacrymal
+bilatérale, anesthésie excl.
+
+203.60
+
+Atrésie du point lacrymal
+unilatérale, anesthésie excl.
+
+153
+
+Tarsorraphie unilatérale,
+anesthésie excl.
+
+153
+
+Pose de cathéter dans canal
+lacrymal unilatéral, anesthésie
+excl.
+
+260
+
+Cathéter thérapeutique, sédation
+excl.
+
+169
+
+Résection de tumeur par ¼ h,
+anesthésie excl.
+
+204
+
 4. Porcs
 4.1 Prestations générales
+
 Prestation
 
 PT
@@ -6549,7 +6881,7 @@ Visite de cheptel
 
 150
 
-Visite d’un animal
+Visite d'un animal
 
 30
 
@@ -6566,7 +6898,7 @@ Euthanasie minipig
 
 10
 
-Biopsie cutanée (à l’aiguille)
+Biopsie cutanée (à l'aiguille)
 
 14
 
@@ -6605,8 +6937,6 @@ Ecouvillons de crottin, suivants
 
 3
 
-50
-
 Bref examen clinique verrat
 
 14
@@ -6624,7 +6954,7 @@ Bref examen clinique goret
 11
 
 Bref examen clinique porc
-d’engraissement
+d'engraissement
 
 6
 
@@ -6642,7 +6972,7 @@ Bref examen clinique minipig
 
 17
 
-Prise d’échantillons de lait
+Prise d'échantillons de lait
 
 6
 
@@ -6670,8 +7000,8 @@ Pension minipig
 
 6
 
-Recherche d’acariens de la gale,
-prélèvement d’échantillon excl.
+Recherche d'acariens de la gale,
+prélèvement d'échantillon excl.
 
 10
 
@@ -6688,13 +7018,15 @@ normal
 PT
 complexe
 
+50
+
 4.2 Médecine interne
 Prestation
 
 PT
 simple
 
-Ponction d’abcès
+Ponction d'abcès
 
 5
 
@@ -6703,14 +7035,14 @@ Ponction de la cavité abdominale
 18
 
 Blister (sperme)
+Prise de sang minipig
 
 5
 
 50
-
-Prise de sang minipig
-
 17
+
+100
 
 Prise de sang porc >30 kg,
 première
@@ -6732,20 +7064,20 @@ suivante
 
 10
 
-Examen d’entrée porcelet/goret
+Examen d'entrée porcelet/goret
 
 17
 
-Examen d’entrée porc
-d’engraissement
+Examen d'entrée porc
+d'engraissement
 
 19
 
-Examen d’entrée minipig
+Examen d'entrée minipig
 
 21
 
-Examen d’entrée truie/verrat
+Examen d'entrée truie/verrat
 
 21
 
@@ -6770,16 +7102,8 @@ Injection i.m. porcelet/goret
 
 5
 
-100
-
-30
-
-30
-
-32
-
 Injection i.m. porc
-d’engraissement/truie/ verrat
+d'engraissement/truie/ verrat
 
 8
 
@@ -6804,7 +7128,7 @@ Injection s.c. porcelet/goret
 5
 
 Injection s.c. porc
-d’engraissement/truie/verrat
+d'engraissement/truie/verrat
 
 8
 
@@ -6848,6 +7172,12 @@ incl.
 
 20
 
+30
+
+30
+
+32
+
 4.3 Chirurgie
 Prestation
 
@@ -6860,7 +7190,7 @@ normal
 PT
 complexe
 
-Ouverture d’abcès
+Ouverture d'abcès
 
 25
 
@@ -6873,7 +7203,7 @@ Enlèvement de fils
 5
 
 Extraction de corps étranger hors
-de l’œsophage
+de l'œsophage
 
 30
 
@@ -6907,7 +7237,7 @@ Hydrothérapie
 
 10
 
-Opération d’iléus
+Opération d'iléus
 
 130
 
@@ -6933,13 +7263,13 @@ Castration minipig porcelet
 
 60
 
-50
-
 100
 
 Soins des onglons (par pied)
 
 10
+
+14
 
 Pose/changement de bandage
 sur onglon
@@ -6962,7 +7292,7 @@ Prolapsus rectal, reposition
 
 20
 
-Opération d’abcès ombilical
+Opération d'abcès ombilical
 
 45
 
@@ -6971,11 +7301,11 @@ Opération de hernie ombilicale
 40
 
 Rétention des arrière-faix,
-rinçage d’utérus
+rinçage d'utérus
 
 17
 
-Laparotomie d’exploration
+Laparotomie d'exploration
 
 120
 
@@ -6999,7 +7329,7 @@ Traitement de plaie, par 15 min.
 
 10
 
-Rinçage de plaie/d’abcès, par 15
+Rinçage de plaie/d'abcès, par 15
 min.
 
 12
@@ -7008,11 +7338,11 @@ Correction des dents
 
 31
 
-Amputation d’onglon
+Amputation d'onglon
 
 110
 
-14
+50
 
 30
 
@@ -7024,13 +7354,13 @@ Prestation
 PT
 simple
 
-Consilium interne anesthésiologie
-
 PT
 normal
 
 PT
 complexe
+
+Consilium interne anesthésiologie
 
 45
 
@@ -7083,7 +7413,7 @@ Analyses sur mandat externe
 
 3
 
-Traitement et envoi d’échantillon
+Traitement et envoi d'échantillon
 à laboratoire externe
 
 6
@@ -7102,11 +7432,13 @@ sériques
 26,5
 
 Excrétion fractionnée
-Coagulation: fibrinogène
 
 20
 
 50
+
+Coagulation: fibrinogène
+
 16
 
 Coagulation: PT (temps de
@@ -7240,7 +7572,7 @@ complexe
 
 200
 
-Prélèvement d’échantillon
+Prélèvement d'échantillon
 
 15
 
@@ -7251,18 +7583,22 @@ Contrôle ultérieur dermatologie
 40
 
 Microscopie, avec prélèvement
-d’échantillon
+d'échantillon
 
 30
 
 40
 
 Microscopie, sans prélèvement
-d’échantillon
-Appendice
-20.5.2009 OD
-ROB 09–56; en vigueur dès le 1. 8. 2009
+d'échantillon
 
 20
 
 30
+
+Appendice
+20.5.2009 OD
+ROB 09–56; en vigueur dès le 1. 8. 2009
+Modification
+15.10.2010 OD
+ROB 10–80; en vigueur dès le 1. 1. 2011

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.501"
 title: "Direktionsverordnung über die Gebühren des Departements für klinische Veterinärmedizin der Vetsuisse-Fakultät der Universität Bern"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132271/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23560"
 format: "pdf"
 ---
@@ -97,11 +97,11 @@ Inkrafttreten
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 Bern, 20. Mai 2009
 Der Erziehungsdirektor: Pulver
-Anhang I
+Anhang I [Fassung vom 15. 10. 2010]
 zu Artikel 4
 Gebührentarif des Departements für klinische Veterinärmedizin
 1. Kleintiere
-1. Allgemeine Leistungen
+1. 1 Allgemeine Leistungen
 Leistung
 
 TP
@@ -118,9 +118,13 @@ Aufnahme EKG (Rhythmusstreifen)
 
 15
 
+Bestimmung der Mukosa-Blutungszeit inkl. Material
+
+30
+
 Blutdruckmessung ambulanter Patient
 
-12
+30
 
 Blutentnahme ambulanter Patient
 
@@ -134,8 +138,8 @@ Erbrechen indizieren inkl. Medikament und Injektion
 
 30
 
-Erbrechen induzieren inkl. Medikament und Injektion
-und Verabreichung von Aktivkohle
+Erbrechen induzieren inkl. Medikament und Injektion und
+Verabreichung von Aktivkohle
 
 55
 
@@ -148,8 +152,7 @@ Erstkonsultation jede weiteren 30 Min.
 30
 
 Euthanasie ambulanter Patient, inkl. Medikation und
-Venenkatheter und inkl. Konsultation, exkl.
-Notfallzuschlag
+Venenkatheter und inkl. Konsultation, exkl. Notfallzuschlag
 
 90
 
@@ -164,14 +167,13 @@ Euthanasie hospitalisierter Patient, inkl. Medikation
 
 30
 
-Feinnadelaspiration pro Stelle inkl. allg. med.
-Material, exkl. Anaesthesie (Kategorie B)
+Feinnadelaspiration pro Stelle inkl. allg. med. Material, exkl.
+Anaesthesie (Kategorie B) [Vollnarkosen im Bereich Kleintiere
 
 12
 
-[Vollnarkosen im Bereich Kleintiere werden in Kategorien
-A bis J eingeteilt. Die entsprechenden Basispauschalen
-finden sich in Kapitel 1.6.]
+werden in Kategorien A bis J eingeteilt. Die entsprechenden
+Basispauschalen finden sich in Kapitel 1.6.]
 
 Folgekonsultation bis 30 Min.
 
@@ -181,43 +183,36 @@ Folgekonsultation jede weiteren 30 Min.
 
 25
 
-Gelenkspunktion pro Gelenk, inkl. allg. med. Material
-(Kategorie B)
+Gelenkspunktion pro Gelenk, inkl. allg. med. Material (Kategorie
+B)
 
 25
 
-Gesundheitszeugnis erstellen, exkl. Konsultation
-
-15
-
-Hospitalisation pro 24 Stunden inkl. Normalfutter und
-Pflege
+Hospitalisation pro 24 Stunden inkl. Normalfutter und Pflege
 
 40
 
-Implantation und Registrierung Mikrochip, exkl.
-Konsultation
+Implantation und Registrierung Mikrochip, exkl. Konsultation
 
 55
 
-Infusion intravenös (i.v.) pro Tag, inkl. kristalline
-Infusionslösung und allg. med. Verbrauchsmaterial,
-ohne Hospitalisation
+Infusion intravenös (i.v.) pro Tag, inkl. kristalline Infusionslösung
+und allg. med. Verbrauchsmaterial, ohne Hospitalisation
 
 18
 
-Infusion i.v. mit Kolloiden pro Tag <16 kg, inkl. allg.
-med. Verbrauchsmaterial
+Infusion i.v. mit Kolloiden pro Tag < 16 kg, inkl. allg. med.
+Verbrauchsmaterial
 
 15
 
-Infusion i.v. mit Kolloiden pro Tag >40 kg, inkl. allg.
-med. Verbrauchsmaterial
+Infusion i.v. mit Kolloiden pro Tag > 40 kg, inkl. allg. med.
+Verbrauchsmaterial
 
 60
 
-Infusion i.v. mit Kolloiden pro Tag 16–40 kg, inkl. allg.
-med. Verbrauchsmaterial
+Infusion i.v. mit Kolloiden pro Tag 16–40 kg, inkl. allg. med.
+Verbrauchsmaterial
 
 30
 
@@ -250,7 +245,7 @@ Intensivpflege zusätzlicher Aufwand/Tag
 
 100
 
-Intensivpflegepauschale >40 kg/Tag
+Intensivpflegepauschale > 40 kg/Tag
 
 120
 
@@ -258,7 +253,7 @@ Intensivpflegepauschale >40 kg/Tag
 
 270
 
-Intensivpflegepauschale <16 kg/Tag
+Intensivpflegepauschale < 16 kg/Tag
 
 75
 
@@ -268,7 +263,7 @@ Intensivpflegepauschale <16 kg/Tag
 
 Intensivpflegepauschale 16–40 kg/Tag
 
-0
+90
 
 135
 
@@ -282,58 +277,69 @@ Klistier applizieren exkl. Anaesthesie (Kategorie B)
 
 20
 
-Knochenmarksaspiration, inkl. allg. med. Material,
-exkl. Anaesthesie (Kategorie B)
+Knochenmarksaspiration, inkl. allg. med. Material, exkl.
+Anaesthesie (Kategorie B)
 
 50
 
-Knochenmarksbiopsie, exkl. Material, exkl.
-Anaesthesie (Kategorie B)
+Knochenmarksbiopsie, exkl. Material, exkl. Anaesthesie
+(Kategorie B)
 
 60
 
-Komplementärmedizinische Behandlung: Therapie
-mit Blutegeln, pro Anwendung
+Komplementärmedizinische Behandlung: Therapie mit Blutegeln,
+pro Anwendung
 
 25
 
 Komplementärmedizinische Behandlung übrige
-Komplementärmedizinische Behandlung:
-Goldimplantate implantieren, exkl. Anaesthesie und
-exkl. Material
 
 30
 
 60
-60
 
-100
+Komplementärmedizinische Behandlung: Goldimplantate
+implantieren, exkl. Anaesthesie und exkl. Material
+
+60
 
 Konsultation/Beratung am Telefon pro 15 Min.
 
 30
 
+Kurzanaesthesie ohne Tubus
+
+50
+
 Magenspülung exkl. Anaesthesie (Kategorie B)
 
 100
 
-Notfallstabilisation (Sauerstoff, Aufwärmen,
-Monitoring, Venenkatheter, Infusion)
+Notfallstabilisation (Sauerstoff, Aufwärmen, Monitoring,
+Venenkatheter, Infusion)
 
 50
 
 100
 
+100
+
+150
+
 Notfallzuschlag 9–22 Uhr werktags
 
 90
 
-Notfallzuschlag Konsultation Kadertierarzt >60 Min.
+Notfallzuschlag Konsultation Kadertierarzt < 60 Min.
+
+100
+
+Notfallzuschlag Konsultation Kadertierarzt > 60 Min.
 
 200
 
-Notfallzuschlag nach 22 Uhr werktags, an
-Wochenenden und Feiertagen
+Notfallzuschlag nach 22 Uhr werktags, an Wochenenden und
+Feiertagen
 
 125
 
@@ -342,6 +348,10 @@ Physiotherapie/Tag
 15
 
 30
+
+Perikardiozentese exkl. Material, exkl. Anaesthesie
+
+60
 
 Punktion Abdomen inkl. allg. med. Material
 
@@ -359,10 +369,6 @@ Reinigungsbad, Fellpflege
 
 20
 
-Reinigungsbad, Fellpflege
-
-20
-
 Sauerstoff nasal pro Tag (inkl. Sauerstoff)
 
 30
@@ -373,65 +379,58 @@ Sauerstoffkäfig pro Tag (inkl. Sauerstoff)
 
 Sedation, inkl. Medikament
 
-15
+30
 
-Setzen arterieller Katheter, inkl. Katheter und med.
-Kleinmaterial
+Setzen arterieller Katheter, inkl. Katheter und med. Kleinmaterial
 
 25
 
-Setzen Harnkatheter, exkl. Katheter, inkl. med.
-Kleinmaterial
+Setzen Harnkatheter, exkl. Katheter, inkl. med. Kleinmaterial
 
 30
 
-Setzen PEG-Tubus (Perkutane endoskopische
-Gastrostomie), exkl. Tubus, exkl. Anaesthesie,
-(Kategorie B)
+Setzen PEG-Tubus (Perkutane endoskopische Gastrostomie),
+exkl. Tubus, exkl. Anaesthesie, (Kategorie B)
 
 200
 
-Setzen Sonde Nasal, inkl. Material, exkl. Anaesthesie
-(Kategorie B)
+Setzen Sonde Nasal, inkl. Material, exkl. Anaesthesie (Kategorie
+B)
 
 37
 
 Setzen Sonde Naso-Oesophageal, inkl. Material und
-Kontrollröntgen, exkl. Anaesthesie und exkl. Sonde
-(Kategorie B)
+Kontrollröntgen, exkl. Anaesthesie und exkl. Sonde (Kategorie B)
 
 80
 
-Setzen Sonde Naso-Tracheal inkl. Material, exkl.
-Anaesthesie (Kategorie B)
+Setzen Sonde Naso-Tracheal inkl. Material, exkl. Anaesthesie
+(Kategorie B)
 
 37
 
-Setzen Sonde Oesophageal inkl. Material und
-Kontrollröntgen, exkl. Sonde und Anaesthesie
-(Kategorie B)
+Setzen Sonde Oesophageal inkl. Material und Kontrollröntgen,
+exkl. Sonde und Anaesthesie (Kategorie B)
 
 80
 
-Setzen venöser Katheter, mit Katheter, inkl. allg.
-medizinisches Material
+Setzen venöser Katheter, mit Katheter, inkl. allg. medizinisches
+Material
 
 20
 
-Setzen zentralvenöser Katheter exkl. Katheter, inkl.
-allg. medizinisches Material, exkl. Anaesthesie
-(Kategorie B)
+Setzen zentralvenöser Katheter exkl. Katheter, inkl. allg.
+medizinisches Material, exkl. Anaesthesie (Kategorie B)
 
 75
 
-Stabilisierung Patient bei Magendrehung (O2,
-Venenkatheter, Analgesie, Monitoring,
-Sondierung/Punktion, Kolloide)
+Stabilisierung Patient bei Magendrehung (O2, Venenkatheter,
+Analgesie, Monitoring, Sondierung/Punktion, Kolloide)
 
 120
 
-Thoraxdrain pro Seite, inkl. Material und
-Kontrollröntgen, exkl. Anaesthesie (Kategorie B)
+Thoraxdrain pro Seite, inkl. Material und Kontrollröntgen, exkl.
+Anaesthesie (Kategorie B)
 
 100
 
@@ -443,12 +442,7 @@ Transport und Entsorgung Hundekörper L (25–40 kg)
 
 37
 
-150
-
-45
-
-Transport und Entsorgung Hundekörper M (10–25
-kg)
+Transport und Entsorgung Hundekörper M (10–25 kg)
 
 26
 
@@ -456,8 +450,7 @@ Transport und Entsorgung Hundekörper S (bis 10 kg)
 
 16
 
-Transport und Entsorgung Hundekörper XL (ab 40
-kg)
+Transport und Entsorgung Hundekörper XL (ab 40 kg)
 
 45
 
@@ -469,26 +462,26 @@ Ventilationstherapie erste 3 Stunden (inkl. Sauerstoff)
 
 300
 
-Ventilationstherapie jede weitere Stunde (inkl.
-Sauerstoff)
+Ventilationstherapie jede weitere Stunde (inkl. Sauerstoff)
 
 60
 
-Verbandswechsel inkl. Material, exkl. Anaesthesie
-(Kategorie B)
+Verbandswechsel inkl. Material, exkl. Anaesthesie (Kategorie B)
 
 24
 
 Verhaltenstherapeutische Beratung, erstmalig
 
-60
+120
+
+45
 
 Verhaltenstherapeutische Beratung, weitere
 
 40
 
-Versäumte Konsultation exkl. Benachrichtigung in
-den 24 h vor Termin
+Versäumte Konsultation exkl. Benachrichtigung in den 24 h vor
+Termin
 
 100
 
@@ -500,14 +493,22 @@ Vorbereitung und Versand Medikamente inkl. Porto
 
 20
 
-Wundversorgung ausserhalb Operationssaal, exkl.
-Anaesthesie (Kategorie B)
+Wundversorgung ausserhalb Operationssaal, exkl. Anaesthesie
+(Kategorie B)
 
 50
 
 Zusätzlicher Aufwand Kadertierarztpro 15 Min.
 
 40
+
+Zeugnis erstellen, exkl. Konsultation
+
+45
+
+Zystozentese (Harnabnahme)
+
+20
 
 100
 
@@ -600,9 +601,6 @@ Thromboelastometrie: Heptem
 
 40
 
-TP
-komplex
-
 Troponin-T Einzelanalyse
 
 30
@@ -610,6 +608,9 @@ Troponin-T Einzelanalyse
 Urin: Spezifisches Gewicht u/o Teststreifen
 
 13
+
+TP
+komplex
 
 1.3 Leistungen Innere Medizin
 Leistung
@@ -628,73 +629,73 @@ Aufnahme EKG Telemetrisch (Holter) pro 24 Stunden
 
 100
 
-Endoskopie: Ballonierung Striktur erstes Mal, exkl.
-Anaesthesie (Kategorie B)
+Endoskopie: Ballonierung Striktur erstes Mal, exkl. Anaesthesie
+(Kategorie B)
 
 250
 
-Endoskopie: Ballonierung Striktur weitere, exkl.
-Anaesthesie (Kategorie B)
+TP
+komplex
+
+Endoskopie: Ballonierung Striktur weitere, exkl. Anaesthesie
+(Kategorie B)
 
 200
 
-Endoskopie: Bronchoalveoläre Lavage (BAL), exkl.
-Anaesthesie (Kategorie B)
+Endoskopie: Bronchoalveoläre Lavage (BAL), exkl. Anaesthesie
+(Kategorie B)
 
 50
 
-Endoskopie: Bronchoskopie, inkl. BAL, exkl.
-Anaesthesie (Kategorie D)
+Endoskopie: Bronchoskopie, inkl. BAL, exkl. Anaesthesie
+(Kategorie D)
 
 200
 
-Endoskopie: Fremdkörperentfernung pro 30 Min.,
-exkl. Anaesthesie (Kategorie C)
+Endoskopie: Fremdkörperentfernung pro 30 Min., exkl.
+Anaesthesie (Kategorie C)
 
 250
 
-Endoskopie: Gastro-Duodenoskopie, inkl. Entnahme
-Biopsie, exkl. Anaesthesie (Kategorie D)
+Endoskopie: Gastro-Duodenoskopie, inkl. Entnahme Biopsie,
+exkl. Anaesthesie (Kategorie D)
 
 200
 
-Endoskopie: Gastrointestinaltrakt gesamt, exkl.
-Anaesthesie (Kategorie E)
+Endoskopie: Gastrointestinaltrakt gesamt, exkl. Anaesthesie
+(Kategorie E)
 
 400
 
-Endoskopie: Kolonoskopie inkl. Entnahme Biopsie,
-exkl. Anaesthesie (Kategorie B)
+Endoskopie: Kolonoskopie inkl. Entnahme Biopsie, exkl.
+Anaesthesie (Kategorie B)
 
 200
 
-Endoskopie: Oesophago-Gastroskopie inkl.
-Entnahme Biopsie, exkl. Anaesthesie (Kategorie B)
+Endoskopie: Oesophago-Gastroskopie inkl. Entnahme Biopsie,
+exkl. Anaesthesie (Kategorie B)
 
 150
 
-Endoskopie: Oesophagoskopie, exkl. Anaesthesie
-(Kategorie B)
+Endoskopie: Oesophagoskopie, exkl. Anaesthesie (Kategorie B)
 
 130
 
-Endoskopie: Pharyngo-Laryngsoskopie, exkl.
-Anaesthesie (Kategorie B)
+Endoskopie: Pharyngo-Laryngoskopie, exkl. Anaesthesie
+(Kategorie B)
 
 120
 
-Endoskopie: Rhinoskopie inkl. Entnahme Biopsie,
-exkl. Anaesthesie (Kategorie C)
+Endoskopie: Rhinoskopie inkl. Entnahme Biopsie, exkl.
+Anaesthesie (Kategorie C)
 
 250
 
-Endoskopie: Vaginoskopie, exkl. Anaesthesie
-(Kategorie B)
+Endoskopie: Vaginoskopie, exkl. Anaesthesie (Kategorie B)
 
 150
 
-Endoskopie: Vorbereitung Kolonoskopie inkl.
-Medikation
+Endoskopie: Vorbereitung Kolonoskopie inkl. Medikation
 
 100
 
@@ -702,8 +703,8 @@ Endoskopie: Zystoskopie
 
 250
 
-Endoskopie: andere Eingriffe pro 20 Min. exkl.
-Anaesthesie (Kategorie D)
+Endoskopie: andere Eingriffe pro 20 Min. exkl. Anaesthesie
+(Kategorie D)
 
 150
 
@@ -711,8 +712,7 @@ Hämodialyse akut, inkl. Material, pro Anwendung
 
 500
 
-Hämodialyse chronisch, inkl. Material, pro
-Behandlung
+Hämodialyse chronisch, inkl. Material, pro Behandlung
 
 350
 
@@ -729,55 +729,48 @@ Impfpass ausstellen
 
 25
 
-Test: ACTH-Stimulationstest, inkl. Medikation ohne
-Labor
+Test: ACTH-Stimulationstest, inkl. Medikation ohne Labor
 
 38
-
-TP
-komplex
 
 Test: Maulschleimhautblutungszeit
 
 30
 
-Test: Suppressionstest Dexamethason (high/low
-dose) ohne Labor
+Test: Suppressionstest Dexamethason (high/low dose) ohne
+Labor
 
 38
 
-Test: TRH-Stimulationstest, inkl. Medikation ohne
-Labor
+Test: TRH-Stimulationstest, inkl. Medikation ohne Labor
 
 44
 
-Transfusion autolog, inkl. allg. med. Material, pro
-Anwendung
+Transfusion autolog, inkl. allg. med. Material, pro Anwendung
 
 100
 
-Transfusion EC-Suspension (pro Transfusion) inkl.
-allg. med. Material
+Transfusion EC-Suspension (pro Transfusion) inkl. allg. med.
+Material
 
 150
 
-Transfusion Plasma inkl. allg. med. Material, pro
-Anwendung
+Transfusion Plasma inkl. allg. med. Material, pro Anwendung
 
 150
 
-Transfusion Vollblut komplett (inkl. Spende, inkl. med.
-Material) pro Anwendung, exkl. Notfallzuschlag
+Transfusion Vollblut komplett (inkl. Spende, inkl. med. Material)
+pro Anwendung, exkl. Notfallzuschlag
 
 300
 
-Zytostatika-Infusion exkl. Medikamente inkl. allg.
-med. Material, pro Anwendung
+Zytostatika-Infusion exkl. Medikamente inkl. allg. med. Material,
+pro Anwendung
 
 63
 
-Zytostatika-Injektion exkl. Medikamente, inkl. allg.
-med. Material, pro Anwendung
+Zytostatika-Injektion exkl. Medikamente, inkl. allg. med. Material,
+pro Anwendung
 
 45
 
@@ -787,8 +780,7 @@ Leistung
 TP
 einfach
 
-Chirurgie allgemein: Voruntersuchung durch
-Chirurgie pro Stunde
+Chirurgie allgemein: Voruntersuchung durch Chirurgie pro Stunde
 
 TP
 normal
@@ -814,8 +806,7 @@ Chirurgie allgemein: Cast anlegen
 
 56
 
-Hautchirurgie: Hautgraft, exkl. Anaesthesie
-(Kategorie E)
+Hautchirurgie: Hautgraft, exkl. Anaesthesie (Kategorie E)
 
 200
 
@@ -823,24 +814,24 @@ Hautchirurgie: Hautgraft, exkl. Anaesthesie
 
 1000
 
-Hautchirurgie: Hauttumorexzision, exkl. Anaesthesie 150
-(Kategorie D)
+Hautchirurgie: Hauttumorexzision, exkl. Anaesthesie (Kategorie
+D)
+
+150
 
 300
 
 400
 
-Kopf- und Halschirurgie: Augenlidoperationen, exkl.
-Anaesthesie (Kategorie C)
-
-200
+Kopf- und Halschirurgie: Augenlidoperationen, exkl. Anaesthesie 200
+(Kategorie C)
 
 300
 
 400
 
-Kopf- und Halschirurgie: Brachycephalensyndrom,
-exkl. Anaesthesie (Kategorie F)
+Kopf- und Halschirurgie: Brachycephalensyndrom, exkl.
+Anaesthesie (Kategorie F)
 
 250
 
@@ -848,26 +839,15 @@ exkl. Anaesthesie (Kategorie F)
 
 600
 
-Kopf- und Halschirurgie: Parathyreoidektomie, exkl.
-Anaesthesie (Kategorie F)
-
-200
+Kopf- und Halschirurgie: Parathyreoidektomie, exkl. Anaesthesie 200
+(Kategorie F)
 
 400
 
 800
 
-Kopf- und Halschirurgie: Thymektomie, exkl.
-Anaesthesie (Kategorie F)
-
-400
-
-600
-
-800
-
-Kopf- und Halschirurgie: Thyreoidektomie, exkl.
-Anaesthesie (Kategorie F)
+Kopf- und Halschirurgie: Thymektomie, exkl. Anaesthesie
+(Kategorie F)
 
 400
 
@@ -875,8 +855,17 @@ Anaesthesie (Kategorie F)
 
 800
 
-Kopf- und Halschirurgie: Tonsillektomie, exkl.
-Anaesthesie (Kategorie C)
+Kopf- und Halschirurgie: Thyreoidektomie, exkl. Anaesthesie
+(Kategorie F)
+
+400
+
+600
+
+800
+
+Kopf- und Halschirurgie: Tonsillektomie, exkl. Anaesthesie
+(Kategorie C)
 
 100
 
@@ -884,8 +873,8 @@ Anaesthesie (Kategorie C)
 
 500
 
-Kopf-Hals: Trachealkollaps mit Stent, exkl.
-Anaesthesie (Kategorie F), exkl. Implantat
+Kopf-Hals: Trachealkollaps mit Stent, exkl. Anaesthesie
+(Kategorie F), exkl. Implantat
 
 300
 
@@ -893,8 +882,8 @@ Anaesthesie (Kategorie F), exkl. Implantat
 
 600
 
-Kopf- und Halschirurgie: Tracheotomie, exkl.
-Anaesthesie (Kategorie C)
+Kopf- und Halschirurgie: Tracheotomie, exkl. Anaesthesie
+(Kategorie C)
 
 150
 
@@ -902,28 +891,20 @@ Anaesthesie (Kategorie C)
 
 250
 
-Kopf-und Hals: Gehörgangsresektion Total Ear Canal
-Ablation (TECA), exkl. Anaesthesie (Kategorie G)
+Kopf-und Hals: Gehörgangsresektion Total Ear Canal Ablation
+(TECA), exkl. Anaesthesie (Kategorie G)
 
 300
 
 500
 
-Kopf-und Hals: Gehörgangsresektion Total Ear Canal
-Ablation und Laterale Bulla-Osteotomie (TECA-LBO),
-exkl. Anaesthesie (Kategorie H)
+Kopf-und Hals: Gehörgangsresektion Total Ear Canal Ablation
+und Laterale Bulla-Osteotomie (TECA-LBO), exkl. Anaesthesie
+(Kategorie H)
 
 500
 
 700
-
-Kopf- und Hals: Speicheldrüsenoperationen, exkl.
-Anaesthesie (Kategorie C)
-
-200
-
-Kopf-und Hals: Kehlkopf: Arytenoid Lateralisation,
-exkl. Anaesthesie (Kategorie F)
 
 400
 
@@ -933,93 +914,103 @@ exkl. Anaesthesie (Kategorie F)
 
 750
 
-Neurochirurgie: Intrakranielle Chirurgie, exkl.
-Anaesthesie (Kategorie H)
+Kopf- und Hals: Speicheldrüsenoperationen, exkl. Anaesthesie
+(Kategorie C)
 
-500
+200
 
-800
-
-1200
-
-Neurochirurgie: Entfernung Meningiom, exkl.
-Anaesthesie (Kategorie H)
-
-500
-
-800
-
-1200
-
-Neurochirurgie: Traumabehandlung und
-Stabilisierung Halswirbelsäule, exkl. Anaesthesie
-(Kategorie H)
-
-500
-
-800
-
-1200
-
-Neurochirurgie: Atlantoaxiale Instabilität, exkl.
+Kopf-und Hals: Kehlkopf: Arytenoid Lateralisation, exkl.
 Anaesthesie (Kategorie F)
-
-500
-
-800
-
-1200
-
-Neurochirurgie: Diskusvorfall Halswirbelsäule, exkl.
-Anaesthesie (Kategorie G)
-
-500
-
-800
-
-1200
-
-Neurochirurgie: Thorakolumbales Trauma, exkl.
-Anaesthesie (Kategorie H)
-
-500
-
-800
-
-1200
-
-Neurochirurgie: Lumbaler Diskusvorfall, exkl.
-Anaesthesie (Kategorie G)
-
-500
-
-800
-
-1200
-
-Neurochirurgie: Lumbales Trauma, exkl. Anaesthesie 500
+Neurochirurgie: Intrakranielle Chirurgie, exkl. Anaesthesie
 (Kategorie H)
 
-800
-
-1200
-
-Neurochirurgie: Thorakolumbaler Diskusvorfall, exkl. 500
-Anaesthesie (Kategorie G)
+500
 
 800
 
 1200
 
-Neurochirurgie: Wobbleroperation, exkl. Anaesthesie 500
+Neurochirurgie: Entfernung Meningiom, exkl. Anaesthesie
+(Kategorie H)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Traumabehandlung und Stabilisierung
+Halswirbelsäule, exkl. Anaesthesie (Kategorie H)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Atlantoaxiale Instabilität, exkl. Anaesthesie
+(Kategorie F)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Diskusvorfall Halswirbelsäule, exkl. Anaesthesie
+(Kategorie G)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Thorakolumbales Trauma, exkl. Anaesthesie
+(Kategorie H)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Lumbaler Diskusvorfall, exkl. Anaesthesie
+(Kategorie G)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Lumbales Trauma, exkl. Anaesthesie (Kategorie
+H)
+
+500
+
+800
+
+1200
+
+Neurochirurgie: Thorakolumbaler Diskusvorfall, exkl. Anaesthesie 500
 (Kategorie G)
 
 800
 
 1200
 
-Orthopädie: Hintergliedmassen: Beckenoperation,
-exkl. Anaesthesie (Kategorie H)
+Neurochirurgie: Wobbleroperation, exkl. Anaesthesie (Kategorie
+G)
+
+500
+
+800
+
+1200
+
+Orthopädie: Hintergliedmassen: Beckenoperation, exkl.
+Anaesthesie (Kategorie H)
 
 460
 
@@ -1027,8 +1018,8 @@ exkl. Anaesthesie (Kategorie H)
 
 1050
 
-Orthopädie: Hintergliedmassen: Azetabulumfraktur,
-exkl. Anaesthesie (Kategorie H)
+Orthopädie: Hintergliedmassen: Azetabulumfraktur, exkl.
+Anaesthesie (Kategorie H)
 
 460
 
@@ -1036,16 +1027,8 @@ exkl. Anaesthesie (Kategorie H)
 
 1100
 
-Orthopädie: Hintergliedmassen: Femur-Operationen, 460
-exkl. Anaesthesie (Kategorie H)
-
-760
-
-1100
-
-Orthopädie: Hintergliedmassen:
-Kniegelenksoperationen, exkl. Anaesthesie
-(Kategorie H)
+Orthopädie: Hintergliedmassen: Femur-Operationen, exkl.
+Anaesthesie (Kategorie H)
 
 460
 
@@ -1053,8 +1036,17 @@ Kniegelenksoperationen, exkl. Anaesthesie
 
 1100
 
-Orthopädie: Hintergliedmassen: Arthroskopie Knie,
-exkl. Anaesthesie (Kategorie G)
+Orthopädie: Hintergliedmassen: Kniegelenksoperationen, exkl.
+Anaesthesie (Kategorie H)
+
+460
+
+760
+
+1100
+
+Orthopädie: Hintergliedmassen: Arthroskopie Knie, exkl.
+Anaesthesie (Kategorie G)
 
 350
 
@@ -1062,9 +1054,8 @@ exkl. Anaesthesie (Kategorie G)
 
 1000
 
-Orthopädie: Hintergliedmassen: Tibial Plateau
-Leveling Osteotomy (TPLO), exkl. Anaesthesie
-(Kategorie J)
+Orthopädie: Hintergliedmassen: Tibial Plateau Leveling
+Osteotomy (TPLO), exkl. Anaesthesie (Kategorie J)
 
 500
 
@@ -1072,7 +1063,25 @@ Leveling Osteotomy (TPLO), exkl. Anaesthesie
 
 700
 
-Orthopädie: Hintergliedmassen: Tibiafraktur, exkl.
+Orthopädie: Hintergliedmassen: Tibiafraktur, exkl. Anaesthesie
+(Kategorie H)
+
+150
+
+460
+
+760
+
+Orthopädie: Hintergliedmassen: Tibia-Operationen, exkl.
+Anaesthesie (Kategorie G)
+
+150
+
+460
+
+760
+
+Orthopädie: Hintergliedmassen: Tarsalgelenk-Operationen, exkl.
 Anaesthesie (Kategorie H)
 
 150
@@ -1081,24 +1090,8 @@ Anaesthesie (Kategorie H)
 
 760
 
-Orthopädie: Hintergliedmassen:Tibia-Operationen,
-exkl. Anaesthesie (Kategorie G)
-
-150
-
-460
-
-760
-
-Orthopädie: Hintergliedmassen: TarsalgelenkOperationen, exkl. Anaesthesie (Kategorie H)
-
-150
-
-460
-
-760
-
-Orthopädie: Hintergliedmassen: MetatarsusOperationen, exkl. Anaesthesie (Kategorie H)
+Orthopädie: Hintergliedmassen: Metatarsus-Operationen, exkl.
+Anaesthesie (Kategorie H)
 
 150
 
@@ -1107,102 +1100,104 @@ Orthopädie: Hintergliedmassen: MetatarsusOperationen, exkl. Anaesthesie (Katego
 660
 
 Orthopädie: Hintergliedmassen: Operationen an
-150
-Zehen/Zehengelenkeexkl. Anaesthesie (Kategorie C)
-
-360
-
-660
-
-Orthopädie: Vordergliedmassen: Operationen an
-Skapula, exkl. Anaesthesie (Kategorie H)
-
-150
-
-460
-
-760
-
-Orthopädie: Vordergliedmassen: SchultergelenkOperationen, exkl. Anaesthesie (Kategorie H)
-
-150
-
-460
-
-760
-
-Orthopädie: Vordergliedmassen: Arthroskopie
-Schultergelenk, exkl. Anaesthesie (Kategorie G)
-
-350
-
-750
-
-1000
-
-Orthopädie: Vordergliedmassen: Humerus​fraktur,
-exkl. Anaesthesie (Kategorie H)
-
-460
-
-660
-
-1100
-
-Orthopädie: Vordergliedmassen:
-460
-Ellbogenoperationen, exkl. Anaesthesie (Kategorie H)
-
-660
-
-1100
-
-Orthopädie: Vordergliedmassen: Arthroskopie
-Ellenbogen, exkl. Anaesthesie (Kategorie G)
-
-350
-
-750
-
-1000
-
-Orthopädie: Vordergliedmassen:
-Radiusfraktur/Ulnafraktur, exkl. Anaesthesie
-(Kategorie H)
-
-150
-
-460
-
-760
-
-Orthopädie: Vordergliedmassen: CarpalgelenkOperationen, exkl. Anaesthesie (Kategorie H)
-
-460
-
-660
-
-1100
-
-Orthopädie: Vordergliedmassen:
-150
-Metacarpaloperationen, exkl. Anaesthesie (Kategorie
-H)
-
-360
-
-660
-
-Orthopädie: Vordergliedmassen:
-150
 Zehen/Zehengelenke exkl. Anaesthesie (Kategorie C)
 
+150
+
+360
+
+660
+
+Orthopädie: Vordergliedmassen: Operationen an Skapula, exkl.
+Anaesthesie (Kategorie H)
+
+150
+
 460
 
 760
 
-Orthopädie: Implantate entfernen, exkl. Anaesthesie
-(Kategorie B)
+Orthopädie: Vordergliedmassen: Schultergelenk-Operationen,
+exkl. Anaesthesie (Kategorie H)
+
+150
+
+460
+
+760
+
+Orthopädie: Vordergliedmassen: Arthroskopie Schultergelenk,
+exkl. Anaesthesie (Kategorie G)
+
+350
+
+750
+
+1000
+
+Orthopädie: Vordergliedmassen: Humerusfraktur, exkl.
+Anaesthesie (Kategorie H)
+
+460
+
+660
+
+1100
+
+Orthopädie: Vordergliedmassen: Ellbogenoperationen, exkl.
+Anaesthesie (Kategorie H)
+
+460
+
+660
+
+1100
+
+Orthopädie: Vordergliedmassen: Arthroskopie Ellenbogen, exkl.
+Anaesthesie (Kategorie G)
+
+350
+
+750
+
+1000
+
+Orthopädie: Vordergliedmassen: Radiusfraktur/Ulnafraktur, exkl.
+Anaesthesie (Kategorie H)
+
+150
+
+460
+
+760
+
+Orthopädie: Vordergliedmassen: Carpalgelenk-Operationen, exkl. 460
+Anaesthesie (Kategorie H)
+
+660
+
+1100
+
+Orthopädie: Vordergliedmassen: Metacarpaloperationen, exkl.
+Anaesthesie (Kategorie H)
+
+150
+
+360
+
+660
+
+Orthopädie: Vordergliedmassen: Zehen/Zehengelenke exkl.
+Anaesthesie (Kategorie C)
+
+150
+
+460
+
+760
+
+Orthopädie: Implantate entfernen, exkl. Anaesthesie (Kategorie
+B)
 
 50
 
@@ -1210,8 +1205,8 @@ Orthopädie: Implantate entfernen, exkl. Anaesthesie
 
 400
 
-Thoraxchirurgie: Thorakotomie allgemein, exkl.
-Anaesthesie (KategorieG)
+Thoraxchirurgie: Thorakotomie allgemein, exkl. Anaesthesie
+(Kategorie G)
 
 300
 
@@ -1219,8 +1214,7 @@ Anaesthesie (KategorieG)
 
 900
 
-Thoraxchirurgie: Thorakoskopie, exkl. Anaesthesie
-(Kategorie J)
+Thoraxchirurgie: Thorakoskopie, exkl. Anaesthesie (Kategorie J)
 
 350
 
@@ -1228,8 +1222,7 @@ Thoraxchirurgie: Thorakoskopie, exkl. Anaesthesie
 
 1500
 
-Thoraxchirurgie: Pyothorax, exkl. Anaesthesie
-(Kategorie F)
+Thoraxchirurgie: Pyothorax, exkl. Anaesthesie (Kategorie F)
 
 300
 
@@ -1237,34 +1230,48 @@ Thoraxchirurgie: Pyothorax, exkl. Anaesthesie
 
 900
 
+Thoraxchirurgie: Entfernung eines Teiles des Herzbeutels –
+Perikardektomie, exkl. Anaesthesie (Kategorie H)
+
 400
 
 800
 
-Thoraxchirurgie: Entfernung eines Teiles des
-Herzbeutels – Perikardektomie, exkl. Anaesthesie
+Thoraxchirurgie: Persistierender Ductus arteriosus Botalli (PDA), 400
+exkl. Anaesthesie (Kategorie J)
+
+600
+
+1000
+
+Thoraxchirurgie: Persistierender Rechter Aortenbogen (PRAA),
+exkl. Anaesthesie (Kategorie J)
+
+400
+
+600
+
+1000
+
+Thoraxchirurgie: Diaphragmalhernie, exkl. Anaesthesie
+(Kategorie E)
+
+200
+
+400
+
+800
+
+Thoraxchirurgie: Hiatushernie, exkl. Anaesthesie (Kategorie F)
+
+200
+
+400
+
+800
+
+Thoraxchirurgie: Pleuropericardiale Hernie, exkl. Anaesthesie
 (Kategorie H)
-Thoraxchirurgie: Persistierender Ductus arteriosus
-Botalli (PDA), exkl. Anaesthesie (Kategorie J)
-
-400
-
-600
-
-1000
-
-Thoraxchirurgie: Persistierender Rechter
-Aortenbogen (PRAA), exkl. Anaesthesie (Kategorie
-J)
-
-400
-
-600
-
-1000
-
-Thoraxchirurgie: Diaphragmalhernie, exkl.
-Anaesthesie (Kategorie E)
 
 200
 
@@ -1272,44 +1279,24 @@ Anaesthesie (Kategorie E)
 
 800
 
-Thoraxchirurgie: Hiatushernie, exkl. Anaesthesie
+Thoraxchirurgie: Lobektomie Lunge, exkl. Anaesthesie (Kategorie 300
+H)
+
+600
+
+900
+
+Thoraxchirurgie: Ösophagusoperationen, exkl. Anaesthesie
 (Kategorie F)
 
-200
-
-400
-
-800
-
-Thoraxchirurgie: Pleuropericardiale Hernie, exkl.
-Anaesthesie (Kategorie H)
-
-200
-
-400
-
-800
-
-Thoraxchirurgie: Lobektomie Lunge, exkl.
-Anaesthesie (Kategorie H)
-
 300
 
 600
 
 900
 
-Thoraxchirurgie: Ösophagusoperationen, exkl.
-Anaesthesie (Kategorie F)
-
-300
-
-600
-
-900
-
-Uro-Genitalchirurgie: Vagina-Operationen, exkl.
-Anaesthesie (Kategorie E)
+Uro-Genitalchirurgie: Vagina-Operationen, exkl. Anaesthesie
+(Kategorie E)
 
 150
 
@@ -1317,8 +1304,8 @@ Anaesthesie (Kategorie E)
 
 400
 
-Uro-Genitalchirurgie: Ektopische Ureteren, exkl.
-Anaesthesie (Kategorie F)
+Uro-Genitalchirurgie: Ektopische Ureteren, exkl. Anaesthesie
+(Kategorie F)
 
 300
 
@@ -1326,8 +1313,8 @@ Anaesthesie (Kategorie F)
 
 1000
 
-Uro-Genitalchirurgie: Episiotomie, exkl. Anaesthesie
-(Kategorie C)
+Uro-Genitalchirurgie: Episiotomie, exkl. Anaesthesie (Kategorie
+C)
 
 300
 
@@ -1335,36 +1322,32 @@ Uro-Genitalchirurgie: Episiotomie, exkl. Anaesthesie
 
 500
 
-Uro-Genitalchirurgie: Kastration Rüde, inkl.
-Anaesthesie
+Uro-Genitalchirurgie: Kastration Rüde, inkl. Anaesthesie
 
 220
 
 340
 
-Uro-Genitalchirurgie: Kastration Kater, inkl.
-Anaesthesie
+Uro-Genitalchirurgie: Kastration Kater, inkl. Anaesthesie
 
 60
 
 110
 
-Uro-Genitalchirurgie: Ovariektomie Hündin, inkl.
-Anaesthesie
+Uro-Genitalchirurgie: Ovariektomie Hündin, inkl. Anaesthesie
 
 535
 
 770
 
-Uro-Genitalchirurgie: Ovariektomie Katze, inkl.
-Anaesthesie
+Uro-Genitalchirurgie: Ovariektomie Katze, inkl. Anaesthesie
 
 150
 
 230
 
-Uro-Genitalchirurgie: Ovariektomie laparoskopisch,
-inkl. Anaesthesie
+Uro-Genitalchirurgie: Ovariektomie laparoskopisch, inkl.
+Anaesthesie
 
 1000
 
@@ -1372,8 +1355,8 @@ inkl. Anaesthesie
 
 1400
 
-Uro-Genitalchirurgie: Ovariohysterektomie Hündin,
-inkl. Anaesthesie
+Uro-Genitalchirurgie: Ovariohysterektomie Hündin, inkl.
+Anaesthesie
 
 535
 
@@ -1381,8 +1364,8 @@ inkl. Anaesthesie
 
 1000
 
-Uro-Genitalchirurgie: Penisamputation, exkl.
-Anaesthesie (Kategorie F)
+Uro-Genitalchirurgie: Penisamputation, exkl. Anaesthesie
+(Kategorie F)
 
 300
 
@@ -1390,8 +1373,8 @@ Anaesthesie (Kategorie F)
 
 800
 
-Uro-Genitalchirurgie: Prostataoperationen, exkl.
-Anaesthesie (Kategorie F)
+Uro-Genitalchirurgie: Prostataoperationen, exkl. Anaesthesie
+(Kategorie F)
 
 300
 
@@ -1399,8 +1382,8 @@ Anaesthesie (Kategorie F)
 
 800
 
-Uro-Genitalchirurgie: Sectio Caesarea, exkl.
-Anaesthesie (Kategorie H)
+Uro-Genitalchirurgie: Sectio Caesarea, exkl. Anaesthesie
+(Kategorie H)
 
 300
 
@@ -1408,26 +1391,21 @@ Anaesthesie (Kategorie H)
 
 770
 
-Uro-Genitalchirurgie: Urethrostomie, exkl.
-Anaesthesie (Kategorie F)
-
-300
+Uro-Genitalchirurgie: Urethrostomie, exkl. Anaesthesie (Kategorie 300
+F)
 
 600
 
 800
 
-Uro-Genitalchirurgie: Zystotomie, exkl. Anaesthesie
-(Kategorie E)
-
-300
+Uro-Genitalchirurgie: Zystotomie, exkl. Anaesthesie (Kategorie E) 300
 
 400
 
 600
 
-Viszeralchirurgie: Explorative Laparotomie, exkl.
-Anaesthesie (Kategorie F)
+Viszeralchirurgie: Explorative Laparotomie, exkl. Anaesthesie
+(Kategorie F)
 
 200
 
@@ -1435,17 +1413,15 @@ Anaesthesie (Kategorie F)
 
 600
 
-Viszeralchirurgie: Laparoskopie, exkl. Anaesthesie
-(Kategorie H)
-
-350
+Viszeralchirurgie: Laparoskopie, exkl. Anaesthesie (Kategorie H) 350
 
 750
 
 1500
 
-Viszeralchirurgie: Peritonitis, exkl. Anaesthesie
-(Kategorie F)
+1000
+
+Viszeralchirurgie: Peritonitis, exkl. Anaesthesie (Kategorie F)
 
 300
 
@@ -1453,8 +1429,8 @@ Viszeralchirurgie: Peritonitis, exkl. Anaesthesie
 
 1000
 
-Viszeralchirurgie: Bauchwandhernie, exkl.
-Anaesthesie (Kategorie E)
+Viszeralchirurgie: Bauchwandhernie, exkl. Anaesthesie
+(Kategorie E)
 
 200
 
@@ -1462,8 +1438,8 @@ Anaesthesie (Kategorie E)
 
 800
 
-Viszeralchirurgie: Leber: Portocavaler Shunt, exkl.
-Anaesthesie (Kategorie J)
+Viszeralchirurgie: Leber: Portocavaler Shunt, exkl. Anaesthesie
+(Kategorie J)
 
 400
 
@@ -1471,8 +1447,8 @@ Anaesthesie (Kategorie J)
 
 1000
 
-Viszeralchirurgie: Leber: Lobektomie, exkl.
-Anaesthesie ( Kategorie H)
+Viszeralchirurgie: Leber: Lobektomie, exkl. Anaesthesie (
+Kategorie H)
 
 300
 
@@ -1480,21 +1456,18 @@ Anaesthesie ( Kategorie H)
 
 1000
 
-Viszeralchirurgie: Leber: Biopsie, exkl. Anaesthesie
-(Kategorie C)
+Viszeralchirurgie: Leber: Biopsie, exkl. Anaesthesie (Kategorie C) 150
+
+300
+
+Viszeralchirurgie: Leber: Gallenstein/ -blasenresektion, exkl.
+Anaesthesie (Kategorie G)
 
 150
 
 300
 
-Viszeralchirurgie: Leber: Gallenstein/ blasenresektion, exkl. Anaesthesie (Kategorie G)
-
-150
-
-300
-
-Viszeralchirurgie; Splenektomie, exkl. Anaesthesie
-(Kategorie F)
+Viszeralchirurgie; Splenektomie, exkl. Anaesthesie (Kategorie F)
 
 200
 
@@ -1502,9 +1475,8 @@ Viszeralchirurgie; Splenektomie, exkl. Anaesthesie
 
 600
 
-Viszeralchirurgie: Endokrinologie:
-Nebennierenresektion, exkl. Anaesthesie (Kategorie
-E)
+Viszeralchirurgie: Endokrinologie: Nebennierenresektion, exkl.
+Anaesthesie (Kategorie E)
 
 400
 
@@ -1513,8 +1485,7 @@ E)
 800
 
 Viszeralchirurgie: Endokrinologie: Partielle
-Pankreatektomie/Insulinom, exkl. Anaesthesie
-(Kategorie E)
+Pankreatektomie/Insulinom, exkl. Anaesthesie (Kategorie E)
 
 200
 
@@ -1522,17 +1493,8 @@ Pankreatektomie/Insulinom, exkl. Anaesthesie
 
 800
 
-1000
-
-Viszeralchirurgie: Magen-Darm-Trakt: DünndarmOperationen, exkl. Anaesthesie (Kategorie G )
-
-200
-
-400
-
-800
-
-Viszeralchirurgie: Magen-Darm-Trakt: DickdarmOperationen, exkl. Anaesthesie (Kategorie G)
+Viszeralchirurgie: Magen-Darm-Trakt: Dünndarm-Operationen,
+exkl. Anaesthesie (Kategorie G)
 
 200
 
@@ -1540,8 +1502,16 @@ Viszeralchirurgie: Magen-Darm-Trakt: DickdarmOperationen, exkl. Anaesthesie (Kat
 
 800
 
-Viszeralchirurgie: Magen-Darm-Trakt:
-Magendrehung, Magen-Dilatations-VolvulusSyndrom, exkl. Anaesthesie (Kategorie H)
+Viszeralchirurgie: Magen-Darm-Trakt: Dickdarm-Operationen,
+exkl. Anaesthesie (Kategorie G)
+
+200
+
+400
+
+800
+
+Viszeralchirurgie: Magen-Darm-Trakt: Magendrehung, MagenDilatations-Volvulus-Syndrom, exkl. Anaesthesie (Kategorie H)
 
 300
 
@@ -1549,34 +1519,37 @@ Magendrehung, Magen-Dilatations-VolvulusSyndrom, exkl. Anaesthesie (Kategorie H)
 
 1000
 
-Viszeralchirurgie: Niere: Nephrektomie, exkl.
+Viszeralchirurgie: Niere: Nephrektomie, exkl. Anaesthesie
+(Kategorie F)
+
+300
+
+600
+
+800
+
+Viszeralchirurgie: Nierenoperationen, exkl. Anaesthesie
+(Kategorie G)
+
+300
+
+600
+
+800
+
+Viszeralchirurgie: Magen-Darm-Trakt: Perianaloperationen, exkl.
 Anaesthesie (Kategorie F)
 
-300
-
-600
-
-800
-
-Viszeralchirurgie: Nierenoperationen, exkl.
-Anaesthesie (Kategorie G)
-
-300
-
-600
-
-800
-
-Viszeralchirurgie: Magen-Darm-Trakt:
 200
-Perianaloperationen, exkl. Anaesthesie (Kategorie F)
 
 400
 
 800
 
-Viszeralchirurgie: Magen-Darm-Trakt: Perinealhernie, 200
-exkl. Anaesthesie (Kategorie F)
+Viszeralchirurgie: Magen-Darm-Trakt: Perinealhernie, exkl.
+Anaesthesie (Kategorie F)
+
+200
 
 400
 
@@ -1615,8 +1588,7 @@ Tupferprobe entnehmen
 
 14
 
-Zahnbehandlung pro Min., exkl. Anaesthesie
-(Kategorie C)
+Zahnbehandlung pro Min., exkl. Anaesthesie (Kategorie C)
 
 7
 
@@ -1632,8 +1604,7 @@ Kieferfrakturen pro Min. exkl. Implantat
 
 7
 
-Orthodontische Eingriffe, exkl. Zahntechniker pro
-Min.
+Orthodontische Eingriffe, exkl. Zahntechniker pro Min.
 
 7
 
@@ -1657,18 +1628,20 @@ einfach
 TP
 normal
 
+TP
+komplex
+
 Applikation Fentanyl-Patch
 
 5
 
-Begleitung für Postoperative Röntgen, pro
-Anwendung
+Begleitung für Postoperative Röntgen, pro Anwendung
 
 30
 
 Sedation durch Anaesthesiologie pro Min.
 
-0,5
+0.5
 
 Lokalanästhesie (Brachialplexus)
 
@@ -1689,9 +1662,6 @@ Lokalanästhesie (Infiltration)
 Lokalanästhesie (Intra-artikulär)
 
 5
-
-TP
-komplex
 
 Lokalanästhesie (Leitungsanästhesie)
 
@@ -1785,8 +1755,7 @@ Vollnarkose Kategorie J
 
 300
 
-Narkose-Fortführung alle Kategorien jede weitere
-Stunde
+Narkose-Fortführung alle Kategorien jede weitere Stunde
 
 40
 
@@ -1802,17 +1771,23 @@ Leistung
 TP
 einfach
 
-Ausscheidungsurographie (inkl. Kontrastmittel)
-Beurteilung überwiesene Bilder andere als
-Dysplasien
-
 TP
 normal
 
-TP
-komplex
+Ausdruck Röntgenfilm
+
+8
+
+Brennen zusätzliche CD oder DVD
+
+8
+
+Ausscheidungsurographie (inkl. Kontrastmittel)
 
 209
+
+Beurteilung überwiesene Bilder andere als Dysplasien
+
 60
 
 100
@@ -1821,7 +1796,7 @@ Bulla/Zahnserie, Nasengänge (4 Proj.)
 
 160
 
-Computertomographie (<7 kg) inkl. Anaesthesie
+Computertomographie (< 7 kg) inkl. Anaesthesie
 
 580
 
@@ -1829,11 +1804,16 @@ Computertomographie (7–15 kg) inkl. Anaesthesie
 
 610
 
+TP
+komplex
+
+120
+
 Computertomographie (15–25 kg) inkl. Anaesthesie
 
 630
 
-Computertomographie (>25 kg) inkl. Anaesthesie
+Computertomographie (> 25 kg) inkl. Anaesthesie
 
 680
 
@@ -1849,13 +1829,11 @@ CT-Reihenuntersuchungen, ohne Anästhesie
 
 500
 
-Dysplasie: Beurteilung überwiesene Röntgenbilder
-weitere
+Dysplasie: Beurteilung überwiesene Röntgenbilder weitere
 
 20
 
-Dysplasie: Beurteilung überwiesene Röntgenbilder
-einzelne
+Dysplasie: Beurteilung überwiesene Röntgenbilder einzelne
 
 40
 
@@ -1863,19 +1841,13 @@ Dysplasie: HD- & ED-Röntgen, inkl. Anästhesie
 
 405
 
-Dysplasie: HD-, ED- & OCD-Röntgen, inkl.
-Anaesthesie
+Dysplasie: HD-, ED- & OCD-Röntgen, inkl. Anaesthesie
 
 465
 
-Dysplasie: HD-, ED oder OCD-Röntgen, inkl.
-Anästhesie
+Dysplasie: HD-, ED oder OCD-Röntgen, inkl. Anästhesie
 
 240
-
-120
-
-1 200
 
 Echoendoskopie Thorax/Abdomen
 
@@ -1916,14 +1888,11 @@ Kontrastmitteluntersuchungen andere
 
 145
 
-250
-85
-
 Kontroll-Röntgen klein oder postoperativ
 
 60
 
-MRT (<7 kg) inkl. Anaesthesie
+MRT (< 7 kg) inkl. Anaesthesie
 
 680
 820
@@ -1950,25 +1919,20 @@ MRT Spezielle Leistung
 
 1000
 
-Nierenszintigraphie DMSA (Anatomie), exkl.
-Anaesthesie (Kategorie B)
-
-205
-
-Nierenszintigraphie DTPA (GFR), exkl. Anaesthesie
+Nierenszintigraphie DMSA (Anatomie), exkl. Anaesthesie
 (Kategorie B)
 
 205
 
-Nierenszintigraphie IOH, exkl. Anaesthesie
-(Kategorie B)
+Nierenszintigraphie DTPA (GFR), exkl. Anaesthesie (Kategorie B)
 
+205
 205
 
 400
 
-Nierenszintigraphie MAG3 (ERPF), exkl. Anaesthesie
-(Kategorie B)
+Nierenszintigraphie MAG3 (ERPF), exkl. Anaesthesie (Kategorie
+B)
 
 305
 
@@ -1980,58 +1944,63 @@ PKD-Katzen-Reihenuntersuchung
 
 85
 
-Probenentnahme Ultraschall-Kontrolle (FNA), exkl.
-Anaesthesie (Kategorie B)
+Probenentnahme Ultraschall-Kontrolle (FNA), exkl. Anaesthesie
+(Kategorie B)
 
 45
 
 PSS-Pertechnetat, exkl. Anaesthesie (Kategorie B)
 
-155
+300
 
-310
-
-Pyelographie (nach Ultraschallzentese), exkl.
-Anaesthesie (Kategorie B)
-
-190
-
-Radioiodtherapie inkl. Szintigraphie, exkl.
-Anaesthesie (Kategorie B)
-
-550
-
-Röntgen (2 Aufnahmen) gross, exkl. Anaesthesie
-(Kategorie B)
-
-115
-
-Röntgen (2 Aufnahmen) klein, exkl. Anaesthesie
-(Kategorie B)
-
-95
-
-Röntgenaufnahme einzeln gross, exkl. Anaesthesie
-(Kategorie B)
-
+250
 85
 
-Röntgenaufnahme einzeln klein, exkl. Anaesthesie
-(Kategorie B)
+Nierenszintigraphie IOH, exkl. Anaesthesie (Kategorie B)
 
-65
-
-Röntgen Kontrollaufnahmen
-
-300
+400
 
 205
 
 Kontroll-Röntgen gross
 
-MRT (>25 kg) inkl. Anaesthesie
+MRT (> 25 kg) inkl. Anaesthesie
 
-400
+1 200
+
+155
+
+310
+
+Pyelographie (nach Ultraschallzentese), exkl. Anaesthesie
+(Kategorie B)
+
+190
+
+Radioiodtherapie inkl. Szintigraphie, exkl. Anaesthesie (Kategorie
+B)
+
+550
+
+Röntgen (2 Aufnahmen) Gross, exkl. Anaesthesie (Kategorie B)
+
+115
+
+Röntgen (2 Aufnahmen) Klein, exkl. Anaesthesie (Kategorie B)
+
+95
+
+1200
+
+Röntgenaufnahme einzeln Gross, exkl. Anaesthesie (Kategorie B)
+
+85
+
+Röntgenaufnahme einzeln Klein, exkl. Anaesthesie (Kategorie B)
+
+65
+
+Röntgen Kontrollaufnahmen
 
 60
 
@@ -2045,13 +2014,12 @@ Röntgenkopie pro Film
 
 14
 
-1200
-
 Schichtaufnahme, exkl. Anaesthesie (Kategorie B)
-Schilddrüsen-Pertechnetat, exkl. Anaesthesie
-(Kategorie B)
 
 45
+
+Schilddrüsen-Pertechnetat, exkl. Anaesthesie (Kategorie B)
+
 155
 
 310
@@ -2060,18 +2028,15 @@ Ultraschall Abdomen, exkl. Anaesthesie (Kategorie B)
 
 165
 
-Ultraschall Auge & Adnexa, exkl. Anaesthesie
-(Kategorie B)
+Ultraschall Auge & Adnexa, exkl. Anaesthesie (Kategorie B)
 
 140
 
-Ultraschall Bewegungsapparat, exkl. Anaesthesie
-(Kategorie B)
+Ultraschall Bewegungsapparat, exkl. Anaesthesie (Kategorie B)
 
 140
 
-Ultraschall einzelnes Organ, exkl. Anaesthesie
-(Kategorie B)
+Ultraschall einzelnes Organ, exkl. Anaesthesie (Kategorie B)
 
 115
 
@@ -2079,13 +2044,13 @@ Ultraschall Hals, exkl. Anaesthesie (Kategorie B)
 
 165
 
-Ultraschall Herz (inkl. Vermessungen und Doppler),
-exkl. Anaesthesie (Kategorie B)
+Ultraschall Herz (inkl. Vermessungen und Doppler), exkl.
+Anaesthesie (Kategorie B)
 
 260
 
-Ultraschall Herz (inkl. Vermessungen), exkl.
-Anaesthesie (Kategorie B)
+Ultraschall Herz (inkl. Vermessungen), exkl. Anaesthesie
+(Kategorie B)
 
 165
 
@@ -2103,18 +2068,20 @@ Ultraschall Trächtigkeit
 
 115
 
-Ultraschallgeführte Biopsie, exkl. Anaesthesie
+Ultraschallgeführte Biopsie, exkl. Anaesthesie (Kategorie B)
+
+85
+
+Ultraschall-Untersuchung abgekürzt/Kontrolle, exkl. Anaesthesie
 (Kategorie B)
 
 85
 
-Ultraschall-Untersuchung abgekürzt/Kontrolle, exkl.
-Anaesthesie (Kategorie B)
+Ultraschallgeführte Zystozentese
 
-85
+60
 
-Urethro-Vaginographie, exkl. Anaesthesie (Kategorie
-B)
+Urethro-Vaginographie, exkl. Anaesthesie (Kategorie B)
 
 130
 
@@ -2126,8 +2093,8 @@ Zuschlag Beurteilung von Röntgenbildern Express
 
 20
 
-Zystographie, Urethrozystographie, exkl. Anaesthesie
-(Kategorie B)
+Zystographie, Urethrozystographie, exkl. Anaesthesie (Kategorie
+B)
 
 160
 
@@ -2150,7 +2117,7 @@ Bearbeitung und Versand Probe an externes Labor
 
 Blutgasanalyse
 
-24,5
+24.5
 
 Coombstest
 
@@ -2162,7 +2129,7 @@ Elektrophorese: Harn
 
 Elektrophorese: Serumproteine
 
-26,5
+26.5
 
 FeLV/FIV Snap Test
 
@@ -2186,6 +2153,9 @@ Gerinnung: PT (Quick)
 
 16
 
+TP
+komplex
+
 Gerinnung: PTT
 
 16
@@ -2193,9 +2163,6 @@ Gerinnung: PTT
 Gerinnung: Thrombinzeit
 
 16
-
-TP
-komplex
 
 Hämatologie: Blutsenkungsreaktion
 
@@ -2205,8 +2172,7 @@ Hämatologie: grosser Status
 
 32
 
-Hämatologie: grosser Status manuelle
-Differenzierung
+Hämatologie: grosser Status manuelle Differenzierung
 
 41
 
@@ -2236,15 +2202,15 @@ Klinische Chemie: Einzelanalyse (1 Parameter)
 
 Klinische Chemie: Gallensäuren
 
-24,5
+24.5
 
 Klinische Chemie: ionisiertes Calcium
 
-20
+38
 
 Klinische Chemie: Laktat
 
-7,5
+7.5
 
 Klinische Chemie: Profile
 
@@ -2254,7 +2220,7 @@ Klinische Chemie: Profile
 
 Kot: Okkultes Blut
 
-14,5
+14.5
 
 Kreuztest bis 3 Spender
 
@@ -2266,11 +2232,11 @@ Urin: Protein/Creatinin Index
 
 Urin: Sediment
 
-12,5
+12.5
 
 Urin: spezifisches Gewicht
 
-4,5
+4.5
 
 Urin: Status
 
@@ -2278,23 +2244,23 @@ Urin: Status
 
 Urin: Teststreifen
 
-6,5
+6.5
 
 Zytologie (FNA): 1 Organ
 
-54,5
+54.5
 
 Zytologie (FNA): 2 und mehrere Organe
 
-87,5
+87.5
 
-Zytologie: 2 und mehrere Ergüsse, Synovia, BAL
+Zytologie: 2 und mehrere Ergüsse, Synovia, BAL's
 
 97
 
 Zytologie: Erguss, Synovia, BAL
 
-60,5
+60.5
 
 Zytologie: Gesamtprotein und Zellzahl
 
@@ -2318,13 +2284,13 @@ normal
 
 1.9 Neurologische Leistungen
 Leistung
-Neurologische Untersuchung nach interner
-Überweisung, erste 30 Min.
+Neurologische Untersuchung nach interner Überweisung, erste
+30 Min.
 
 60
 
-Neurologische Untersuchung nach interner
-Überweisung, jede weiteren 30 Min.
+Neurologische Untersuchung nach interner Überweisung, jede
+weiteren 30 Min.
 
 30
 
@@ -2340,9 +2306,6 @@ EMG inkl. Anaesthesie
 
 80
 
-TP
-komplex
-
 100
 
 EMG/Nervenleitgeschwindigkeit
@@ -2352,6 +2315,9 @@ EMG/Nervenleitgeschwindigkeit
 Liquorpunktion inkl. Zytologie
 
 90
+
+TP
+komplex
 
 Muskel- und Nervenbiopsie, inkl. Anaesthesie
 
@@ -2387,13 +2353,13 @@ Erstkonsultation Dermatologie
 
 90
 
-Dermatologische Untersuchung nach interner
-Überweisung, erste 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, erste
+30 Min.
 
 60
 
-Dermatologische Untersuchung nach interner
-Überweisung, jede weiteren 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, jede
+weiteren 30 Min.
 
 30
 
@@ -2401,13 +2367,11 @@ Allergietest: Intrakutan, Serie, inkl. Anaesthesie
 
 300
 
-Allergietest: Intrakutan, pro Allergen, inkl.
-Anaesthesie
+Allergietest: Intrakutan, pro Allergen, inkl. Anaesthesie
 
 25
 
-Entnahme Hautbiopsien (inkl. Sedation und
-Lokalanästhesie)
+Entnahme Hautbiopsien (inkl. Sedation und Lokalanästhesie)
 
 80
 
@@ -2431,8 +2395,7 @@ Mikroskopie mit Probeentnahme
 
 60
 
-Video-Otoskopie (pro 10 Min.), exkl. Anaesthesie
-(Kategorie B)
+Video-Otoskopie (pro 10 Min.), exkl. Anaesthesie (Kategorie B)
 
 40
 
@@ -2458,24 +2421,35 @@ Leistung
 TP
 einfach
 
+Abstrich für Zytologie
+
+20
+
 BHL pro 1/4 h exkl. Anaesthesie
 
 175
+
+Biopsie
+
+110
 
 Biomikroskopie Ophthalmologie
 
 30
 
-Kryochirurgie pro 1/4 h exkl. Anaesthesie (Kategorie
-C)
+Kryochirurgie pro 1/4 h exkl. Anaesthesie (Kategorie C)
 
 175
 
+Dacryocystotomie pro 1/4 h exkl. Narkose
+
+178
+
 Debridement der Hornhaut
 
-50
+25
 
-Ductus Parot transposition, inkl. Anaesthesie
+Ductus Parot transposition, exkl. Anaesthesie
 
 500
 
@@ -2483,13 +2457,11 @@ Elektroretinogramm exkl. Anaesthesie (Kategorie B)
 
 150
 
-Entropium heften beidseitig exkl. Anaesthesie
-(Kategorie B)
+Entropium heften beidseitig exkl. Anaesthesie (Kategorie B)
 
 220
 
-Entropium heften einseitig exkl. Anaesthesie
-(Kategorie B)
+Entropium heften einseitig exkl. Anaesthesie (Kategorie B)
 
 140
 
@@ -2501,7 +2473,7 @@ Enukleation exkl. Anaesthesie (Kategorie D)
 
 490
 
-Eviszeration exkl. Anaesthesie (Kategorie E)
+Eviszeration mit Prothese exkl. Anaesthesie (Kategorie E)
 
 650
 
@@ -2519,19 +2491,30 @@ Gonioskopie VSU
 
 Grid Keratotomie, exkl. Sedation
 
+50
+
+Debridement und Grid Keratotomie, exkl. Sedation
+
 75
+
+Debridement, Grid Karatotomie und Kontaktlinse setzen, exkl.
+Sedation und exkl. Linse
+
+150
+
+Hornhautnaht pro 1/4 h exkl. Narkose (Kategorie C)
+
+160
 
 Interne Konsultation Ophthalmologie
 
 45
 
-Iriszystenaspiration pro 1/4 h exkl. Anaesthesie
-(Kategorie C)
+Iriszystenaspiration pro 1/4 h exkl. Anaesthesie (Kategorie C)
 
 175
 
-Keratektomie pro 1/4 h exkl. Anaesthesie (Kategorie
-E)
+Keratektomie pro 1/4 h exkl. Anaesthesie (Kategorie E)
 
 175
 
@@ -2539,30 +2522,35 @@ Konsultation Ophthalmologie
 
 50
 
+Kontaktlinsen einsetzen
+
+25
+
+Kontaktlinsen reinigen und einsetzen
+
+35
+
 Kontrollkonsultation Ophthalmologie
 
 40
 
-Korneaverletzung pro 1/4 h exkl. Anaesthesie
-(Kategorie E)
+Korneaverletzung pro 1/4 h exkl. Anaesthesie (Kategorie E)
 
 175
 
-Kontrollkonsultation Ophthalmologie
+Kurzanaesthesie ohne Tubus durch Ophthalmologie
 
-40
+50
 
-Korneaverletzung pro 1/4 h exkl. Anaesthesie
-(Kategorie E)
+Laserchirurgie pro 1/4 h exkl. Narkose (Kategorie C)
 
-175
+250
 
 Lidplastik pro 1/4 h exkl. Anaesthesie (Kategorie C)
 
 175
 
-Lidverletzung pro 1/4 h exkl. Anaesthesie (Kategorie
-C)
+Lidverletzung pro 1/4 h exkl. Anaesthesie (Kategorie C)
 
 175
 
@@ -2570,19 +2558,17 @@ Linsenluxation exkl. Anaesthesie (Kategorie E)
 
 870
 
-Nasenfaltenresektion pro 1/4 h exkl. Anaesthesie
-(Kategorie D)
+Nasenfaltenresektion pro 1/4 h exkl. Anaesthesie (Kategorie D)
 
 175
 
-Nickhautoperation pro 1/4 h exkl. Anaesthesie
-(Kategorie D)
+Nickhautoperation pro 1/4 h exkl. Anaesthesie (Kategorie D)
 
-175
+165
 
 Nickhautschürze exkl. Anaesthesie (Kategorie D)
 
-150
+100
 
 Operation Bulbusprolaps inkl. Anaesthesie
 
@@ -2600,6 +2586,10 @@ Orbitotomie pro 1/4 h exkl. Anaesthesie (Kategorie F)
 
 350
 
+Parazentese exkl. Anaesthesie (Kategorie C)
+
+80
+
 Phaco einseitig exkl. Anaesthesie (Kategorie F)
 
 800
@@ -2608,23 +2598,29 @@ Phaco beidseitig exkl. Anaesthesie (Kategorie G)
 
 1300
 
-Punkttumatresie einseitig exkl. Anaesthesie
-(Kategorie D)
+Punkttumatresie einseitig exkl. Anaesthesie (Kategorie D)
 
 100
 
-Punktumatresie beidseitig exkl. Anaesthesie
-(Kategorie E)
+Punktumatresie beidseitig exkl. Anaesthesie (Kategorie E)
 
 150
 
-Schirmer-Tränentest
+Schirmer Tränentest
 
 20
 
+Sedation durch Ophthalmologie inkl. Medikation
+
+30
+
+Subkonj. Injektion exkl. Medikation
+
+27
+
 Tarsoraphie einseitig exkl. Anaesthesie (Kategorie D)
 
-150
+140
 
 Tonometrie (Messung des Augeninnendruckes)
 
@@ -2632,14 +2628,17 @@ Tonometrie (Messung des Augeninnendruckes)
 
 Tränenkanalspülung
 
-75
+65
 
-Tumorresektion pro 1/4 h exkl. Anaesthesie
-(Kategorie E)
+Tränenkatheter einseitig exkl. Narkose
+
+150
+
+Tumorresektion pro 1/4 h exkl. Anaesthesie (Kategorie E)
 
 175
 
-Vorsorgeuntersuchung Ophthalmologie
+Vorsorgeuntersuchung mit Zeugnis
 
 70
 
@@ -2653,6 +2652,9 @@ einfach
 TP
 normal
 
+TP
+komplex
+
 Akupunktur-Behandlung, pro Anwendung
 
 30
@@ -2664,9 +2666,6 @@ Ankaufsuntersuchung chirurgisch
 Ankaufsuntersuchung internistisch
 
 300
-
-TP
-komplex
 
 Ankaufsuntersuchung komplett
 
@@ -2764,18 +2763,17 @@ Pension Zuchtstute mit Fohlen
 
 42
 
-Pflege und Betreuung Stufe 1 pro Tag (Medikation 1
-bis 2)
+Pflege und Betreuung Stufe 1 pro Tag (Medikation 1 bis 2)
 
 20
 
-Pflege und Betreuung Stufe 2 pro Tag (Medikation >2
-und/oder Überwachung >1)
+Pflege und Betreuung Stufe 2 pro Tag (Medikation > 2 und/oder
+Überwachung > 1)
 
 50
 
-Pflege und Betreuung Stufe 3 pro Tag (Medikation >4
-und/oder Überwachung >4)
+Pflege und Betreuung Stufe 3 pro Tag (Medikation > 4 und/oder
+Überwachung > 4)
 
 100
 
@@ -2784,14 +2782,22 @@ Intensivpatient)
 
 280
 
-Pflege und Betreuung Stufe 5 pro Tag (Stufe 3 und
-dauernde Intensivbetreuung Fohlen)
+Pflege und Betreuung Stufe 5 pro Tag (Stufe 3 und dauernde
+Intensivbetreuung Fohlen)
 
 500
 
-Schmiedearbeiten pro Stunde
+Rezept ausstellen
 
-120
+6
+
+Telefonische oder persönliche Beratung pro 1/4 h
+
+26
+
+Schmiedearbeiten pro 15 Min.
+
+25
 
 Sedation exkl. Medikament
 
@@ -2821,8 +2827,7 @@ Zusätzlicher Aufwand Kadertierarzt pro 15 Min.
 
 40
 
-Zuschlag Notfallkonsultation 17 bis 8 Uhr oder am
-Wochenende
+Zuschlag Notfallkonsultation 17 bis 8 Uhr oder am Wochenende
 
 250
 
@@ -2931,8 +2936,8 @@ Impfung applizieren, exkl. Impfstoff
 
 30
 
-Infusion intravenös (i.v.) pro Tag, inkl. kristalline
-Infusionslösung und allg. Verbrauchsmaterial
+Infusion intravenös (i.v.) pro Tag, inkl. kristalline Infusionslösung
+und allg. Verbrauchsmaterial
 
 50
 
@@ -2960,6 +2965,9 @@ Kardiologische Belastungsprobe (inkl. Telemetrie)
 
 170
 
+TP
+komplex
+
 Knochenmarkpunktion
 
 80
@@ -2975,9 +2983,6 @@ Laryngo-Tracheoskopie
 Laryngo-Tracheoskopie/Luftsackskopie
 
 145
-
-TP
-komplex
 
 Luftsackspülung exkl. Endoskopie
 
@@ -3108,8 +3113,7 @@ einfach
 TP
 normal
 
-Abszess, Hämatom spalten pro 30 Min., exkl.
-Anaesthesie
+Abszess, Hämatom spalten pro 30 Min., exkl. Anaesthesie
 
 145
 
@@ -3117,28 +3121,24 @@ Arthrodese, exkl. Anaesthesie
 
 1454
 
-Arthroskopie/Tendovaginoskopie (pro Gel.), exkl.
-Anaesthesie
+Arthroskopie/Tendovaginoskopie (pro Gel.), exkl. Anaesthesie
 
 872
-
-Cast anlegen, exkl. Anaesthesie
-
-58
-
-Cerclage exkl. Anaesthesie
-Chirurgische Anaesthesie für Gelenke,
-Sehnenscheiden Bursa-Eingriffe
-
-80
-
-100
-58
 
 TP
 komplex
 
-120
+Cast anlegen, exkl. Anaesthesie
+Cerclage exkl. Anaesthesie
+
+58
+80
+
+100
+
+Chirurgische Anaesthesie für Gelenke, Sehnenscheiden BursaEingriffe
+
+58
 
 Chirurgische Anästhesie allgemein
 
@@ -3184,8 +3184,8 @@ Griffelbeinresektion partiell
 
 291
 
-Grundpauschale zahnärztliche Untersuchung und
-Behandlung, exkl. Leistungen Belegtierarzt
+Grundpauschale zahnärztliche Untersuchung und Behandlung,
+exkl. Leistungen Belegtierarzt
 
 50
 
@@ -3205,7 +3205,7 @@ Hufabszess oder Nageltritt sanieren
 
 Hufverband anlegen inkl. Material
 
-22,50
+22.50
 
 31
 
@@ -3241,8 +3241,7 @@ Laparotomie (diagnostisch/reduz.), exkl. Anaesthesie
 
 1090
 
-Laparotomie (therapeutisch/normal), exkl.
-Anaesthesie
+Laparotomie (therapeutisch/normal), exkl. Anaesthesie
 
 1745
 
@@ -3274,18 +3273,15 @@ Neurektomie pro Gliedmasse, exkl. Anaesthesie
 
 299
 
-Ovariektomie laparoskopisch einseitig, exkl.
-Anaesthesie
+Ovariektomie laparoskopisch einseitig, exkl. Anaesthesie
 
 873
 
-Ovariektomie laparoskopisch zweiseitig, exkl.
-Anaesthesie
+Ovariektomie laparoskopisch zweiseitig, exkl. Anaesthesie
 
 1454
 
-Patellaband-Desmotomie (einseitig), exkl.
-Anaesthesie
+Patellaband-Desmotomie (einseitig), exkl. Anaesthesie
 
 196
 
@@ -3293,9 +3289,7 @@ Penisamputation, exkl. Anaesthesie
 
 400
 
-Periosteal Stripping, exkl. Anaesthesie
-
-145
+120
 
 44
 
@@ -3303,17 +3297,21 @@ Periosteal Stripping, exkl. Anaesthesie
 
 145
 
+Periosteal Stripping, exkl. Anaesthesie
+
+145
+
 Punktion Synoviale Struktur, exkl. Anaesthesie
 
 58
 
-Robert-Jones-Verband hoch anlegen inkl. Material
+Robert-Jones-Verband Hoch anlegen inkl. Material
 
 61
 
 124
 
-Robert-Jones-Verband tief anlegen, inkl. Material
+Robert-Jones-Verband Tief anlegen, inkl. Material
 
 19
 
@@ -3331,16 +3329,19 @@ Sinus bone-flap, exkl. Anaesthesie
 
 356
 
-Spülung Gelenk, Sehnenscheide, Bursa, exkl.
-Anaesthesie
+Spülung Gelenk, Sehnenscheide, Bursa, exkl. Anaesthesie
 
 116
 
-Stütz-/Anguss-Verband hoch anlegen inkl. Material
+Stauungsantibiose (inkl. Lokala., Amikin, Sedation)
+
+100
+
+Stütz-/Anguss-Verband Hoch anlegen inkl. Material
 
 61
 
-Stütz-/Anguss-Verband tief anlegen, inkl. Material
+Stütz-/Anguss-Verband Tief anlegen, inkl. Material
 
 90
 
@@ -3378,13 +3379,13 @@ Verband anlegen (exkl. Material)
 
 20
 
-Wund-Verband hoch anlegen, inkl. Material
+Wund-Verband Hoch anlegen, inkl. Material
 
 43
 
 65
 
-Wund-Verband tief anlegen, inkl. Material
+Wund-Verband Tief anlegen, inkl. Material
 
 22
 
@@ -3421,8 +3422,7 @@ Voruntersuchung für Anaesthesie
 
 30
 
-Akupunktur-Behandlung durch Anaesthesiologie pro
-Anwendung
+Akupunktur-Behandlung durch Anaesthesiologie pro Anwendung
 
 40
 
@@ -3453,20 +3453,20 @@ Epiduralkatheter setzen
 
 Intravenöse Vollnarkose pro Min.
 
-1,6
+1.6
 
 Fortführung Vollnarkose pro Min.
 
-0,5
+0.5
 
-Intraoperative Intensivbetreuung durch
-Anaesthesiologie pro Stunde
+Intraoperative Intensivbetreuung durch Anaesthesiologie pro
+Stunde
 
 100
 
 Überwachung Aufwachphase pro Min.
 
-0,3
+0.3
 
 2.6 Radiologische Leistungen
 Leistung
@@ -3492,23 +3492,31 @@ Arthrographie, exkl. Anaesthesie
 
 120
 
+250
+
+400
+
+Beurteilung überwiesener Bilder
+
+64
+
+107
+
+129
+
 Fistulographie, exkl. Anaesthesie
 Iridiumspickung, exkl. Anaesthesie
 
-250
 120
+512
 
-500
+1 024
 
-1 000
-
-Knochenszintigraphie am liegenden Pferd, exkl.
-Anaesthesie
+Knochenszintigraphie am liegenden Pferd, exkl. Anaesthesie
 
 768
 
-Knochenszintigraphie am stehenden Pferd, exkl.
-Anaesthesie
+Knochenszintigraphie am stehenden Pferd, exkl. Anaesthesie
 
 623
 
@@ -3516,7 +3524,7 @@ MRT inkl. Anaesthesie
 
 700
 
-000
+1000
 
 MRT Spezielle Leistung
 
@@ -3530,18 +3538,17 @@ Röntgen Ankaufsuntersuch, exkl. Anaesthesie
 
 570
 
-Röntgen dist. Gliedmassen, Gelenke (2 Aufnahmen),
-exkl. Anaesthesie
+Röntgen dist. Gliedmassen, Gelenke (2 Aufnahmen), exkl.
+Anaesthesie
 
 96
 
-Röntgen dist. Gliedmassen, Gelenke (pro weitere
-Aufnahme), exkl. Anaesthesie
+Röntgen dist. Gliedmassen, Gelenke (pro weitere Aufnahme),
+exkl. Anaesthesie
 
 48
 
-Röntgen Dornen Sattellage (2 Aufnahmen), exkl.
-Anaesthesie
+Röntgen Dornen Sattellage (2 Aufnahmen), exkl. Anaesthesie
 
 96
 
@@ -3557,8 +3564,7 @@ Röntgen Hengstkörung komplett, exkl. Anaesthesie
 
 600
 
-Röntgen Hufreihe (1 Aufnahme pro Seite), exkl.
-Anaesthesie
+Röntgen Hufreihe (1 Aufnahme pro Seite), exkl. Anaesthesie
 
 96
 
@@ -3568,33 +3574,29 @@ Röntgen ISG/Becken/Hüftgelenk, exkl. Anaesthesie
 
 100
 
-Röntgen Kopf/Sinus/Larynx (3 Aufnahmen), exkl.
-Anaesthesie
+Röntgen Kopf/Sinus/Larynx (3 Aufnahmen), exkl. Anaesthesie
 
 144
 
-Röntgen Kopf/Zähne (2 Aufnahmen), exkl.
-Anaesthesie
+Röntgen Kopf/Zähne (2 Aufnahmen), exkl. Anaesthesie
 
 96
 
-Röntgen Oesophagus (Barium-Schluck), exkl.
-Anaesthesie
+Röntgen Oesophagus (Barium-Schluck), exkl. Anaesthesie
 
 400
 
-Röntgen prox. Gliedmassen, Gelenke (2
-Aufnahmen), exkl. Anaesthesie)
+Röntgen prox. Gliedmassen, Gelenke (2 Aufnahmen), exkl.
+Anaesthesie)
 
 120
 
-Röntgen prox. Gliedmassen, Gelenke (pro weitere
-Aufnahme), exkl. Anaesthesie
+Röntgen prox. Gliedmassen, Gelenke (pro weitere Aufnahme),
+exkl. Anaesthesie
 
 60
 
-Röntgen Strahlbeine (3 Aufnahmen pro Seite), exkl.
-Anaesthesie
+Röntgen Strahlbeine (3 Aufnahmen pro Seite), exkl. Anaesthesie
 
 288
 
@@ -3606,8 +3608,7 @@ Röntgen Thorax, exkl. Anaesthesie
 
 180
 
-Röntgen Wirbelsäule (pro Aufnahme), exkl.
-Anaesthesie
+Röntgen Wirbelsäule (pro Aufnahme), exkl. Anaesthesie
 
 48
 
@@ -3619,10 +3620,7 @@ Sedation für Radiologie (pauschal)
 
 30
 
-Szintigraphische Oesophagus-Schluckstudie, exkl.
-Anaesthesie
-
-400
+Szintigraphische Oesophagus-Schluckstudie, exkl. Anaesthesie
 
 100
 
@@ -3636,18 +3634,7 @@ Ultraschall Biopsie, exkl. Anaesthesie
 
 100
 
-2 000
-
-1 200
-
-930
-
-155
-
-300
-
-Ultraschall FNP/Injektion (pro Region), exkl.
-Anaesthesie
+Ultraschall FNA/Injektion (pro Region), exkl. Anaesthesie
 
 50
 
@@ -3655,18 +3642,25 @@ Ultraschall Kontrolluntersuchung, exkl. Anaesthesie
 
 140
 
-Ultraschall Kurzuntersuch (15–20 Min.), exkl.
-Anaesthesie
+Ultraschall Kurzuntersuch (15–20 Min.), exkl. Anaesthesie
 
 75
 
-Ultraschall weitere Kontrolle Bauchnaht, exkl.
-Anaesthesie
+Ultraschall weitere Kontrolle Bauchnaht, exkl. Anaesthesie
 
 20
 
-Ultraschalluntersuchung (pro Region), exkl.
-Anaesthesie
+2000
+
+1200
+
+930
+
+155
+
+300
+
+Ultraschalluntersuchung (pro Region), exkl. Anaesthesie
 
 190
 
@@ -3674,7 +3668,7 @@ Ultraschalluntersuchung rektal, exkl. Anaesthesie
 
 120
 
-Versicherungsexpertise, exkl. Anaesthesie
+Versicherungsexpertise
 
 128
 
@@ -3705,7 +3699,7 @@ Bearbeitung und Versand Probe an externes Labor
 
 Blutgasanalyse
 
-24,5
+24.5
 
 Elektrophorese: Harn
 
@@ -3713,7 +3707,7 @@ Elektrophorese: Harn
 
 Elektrophorese: Serumproteine
 
-26,5
+26.5
 
 Fraktionierte Exkretion
 
@@ -3745,8 +3739,7 @@ Hämatologie: grosser Status
 
 27
 
-Hämatologie: grosser Status, manuelle
-Differenzierung
+Hämatologie: grosser Status, manuelle Differenzierung
 
 36
 
@@ -3770,13 +3763,13 @@ Klinische Chemie Einzelanalyse (1 Parameter)
 
 5
 
-Klinische Chemie: a-HBDH
+Klinische Chemie: α-HBDH
 
 18
 
 Klinische Chemie: Gallensäuren
 
-24,5
+24.5
 
 Klinische Chemie: ionisiertes Calcium
 
@@ -3784,7 +3777,7 @@ Klinische Chemie: ionisiertes Calcium
 
 Klinische Chemie: Laktat
 
-7,5
+7.5
 
 Klinische Chemie: Profile
 
@@ -3794,14 +3787,11 @@ Klinische Chemie: Profile
 
 Kot: Okkultes Blut
 
-14,5
+14.5
 
 Kreuztest bis 3 Spender
 
 35
-
-TP
-komplex
 
 Urin: Protein/Creatinin Index
 
@@ -3809,11 +3799,11 @@ Urin: Protein/Creatinin Index
 
 Urin: Sediment
 
-12,5
+12.5
 
 Urin: spezifisches Gewicht
 
-4,5
+4.5
 
 Urin: Status
 
@@ -3825,15 +3815,18 @@ Urin: Teststreifen
 
 Zytologie (FNA): 1 Organ
 
-54,5
+54.5
 
 Zytologie (FNA): 2 und mehrere Organe
 
-87,5
+87.5
 
 Zytologie: Bauchhöhlenpunktat
 
 47
+
+TP
+komplex
 
 Zytologie: Gelenkspunktat
 
@@ -3867,7 +3860,7 @@ normal
 
 EMG inkl. Anaesthesie
 
-72
+200
 
 Liquorpunktion inkl. Zytologie
 
@@ -3877,13 +3870,13 @@ Nachuntersuchung Neurologie
 
 45
 
-Neurologische Untersuchung nach interner
-Überweisung, erste 30 Min.
+Neurologische Untersuchung nach interner Überweisung, erste
+30 Min.
 
 60
 
-Neurologische Untersuchung nach interner
-Überweisung, jede weiteren 30 Min.
+Neurologische Untersuchung nach interner Überweisung, jede
+weiteren 30 Min.
 
 30
 
@@ -3903,18 +3896,17 @@ Erstkonsultation Dermatologie
 
 90
 
-Dermatologische Untersuchung nach interner
-Überweisung, erste 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, erste
+30 Min.
 
 60
 
-Dermatologische Untersuchung nach interner
-Überweisung, jede weiteren 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, jede
+weiteren 30 Min.
 
 30
 
-Entnahme Hautbiopsien (inkl. Sedation und
-Lokalanästhesie)
+Entnahme Hautbiopsien (inkl. Sedation und Lokalanästhesie)
 
 80
 
@@ -3960,20 +3952,21 @@ einfach
 TP
 normal
 
-BHL pro 1/4 h Anaesthesie
+BHL pro 1/4 h exkl. Anaesthesie
 
 200
+
+Biopsieentnahme Bindehaut
+
+80
 
 Biomikroskopie
 
 30
 
-TP
-komplex
+Ciclosporinimplantat einsetzen, inkl. Implantat, exkl. Narkose
 
-Ciclosporinimplantat
-
-500
+1000
 
 Kryochirurgie pro 1/4 h exkl. Anaesthesie
 
@@ -3985,7 +3978,7 @@ Dacryocystotomie pro 1/4 h exkl. Anaesthesie
 
 Debridement
 
-50
+40
 
 Entropium heften beidseitig exkl. Anaesthesie
 
@@ -3998,6 +3991,9 @@ Entropium pro 1/4 h exkl. Anaesthesie
 Entropium heften einseitig exkl. Anaesthesie
 
 150
+
+TP
+komplex
 
 Enukleation exkl. Anaesthesie
 
@@ -4019,9 +4015,21 @@ Grid Keratomie exkl. Sedation
 
 100
 
+Hornhautnaht pro 15 Min. exkl. Anaesthesie
+
+204
+
+Korneaverletzung pro 15 Min. exkl. Anaesthesie
+
+204
+
 Keratektomie pro 1/4 h exkl. Anaesthesie
 
 200
+
+Kontaktlinsen einsetzen
+
+28
 
 Konsilium Ophthalmologie
 
@@ -4034,6 +4042,10 @@ Konsultation Ophthalmologie
 Kontrollkonsultation Ophthalmologie
 
 50
+
+Laserchirurgie pro 15 Min. exkl. Anaesthesie
+
+250
 
 Lidplastik pro 1/4 h exkl. Anaesthesie
 
@@ -4067,6 +4079,10 @@ Orbitotomie pro 1/4 h exkl. Anaesthesie
 
 400
 
+Parazentese exkl. Anaesthesie
+
+92
+
 Phaco beidseitig exkl. Anaesthesie
 
 2200
@@ -4075,13 +4091,34 @@ Phaco einseitig exkl. Anaesthesie
 
 1500
 
-Schirmer-Tränentest
+Punktumatresie beidseitig exkl. Narkose
+
+207
+
+Punktumatresie einseitig exkl. Narkose
+
+138
+
+Sedation durch Ophthalmolgie pauschal inkl. Medikation
+
+60
+
+Setzen eines Katheters venös verbleibend durch Ophthalmolgie,
+inkl. Katheter
+
+57
+
+Schirmer Tränentest
 
 20
 
+Subkonj. Injektion
+
+35
+
 Tarsoraphie einseitig exkl. Anaesthesie
 
-200
+160
 
 Therapiekatheter exkl. Sedation
 
@@ -4089,7 +4126,7 @@ Therapiekatheter exkl. Sedation
 
 Tonometrie
 
-35
+45
 
 Tränenkanalspülung (Leistung)
 
@@ -4113,6 +4150,7 @@ Zytologieabstrich am Auge
 
 3.Wiederkäuer
 3.1 Allgemeine Leistungen
+
 Leistung
 
 TP
@@ -4121,29 +4159,17 @@ einfach
 Abszesspunktion
 Andrologische Teiluntersuchung
 
-TP
-normal
-
-TP
-komplex
-
-7
 15
 
 70
 
 135
 
-Andrologische Untersuchung kleiner Wiederkäuer
-Andrologische Untersuchung Stier
-
-115
-135
-
-Atropinprobe
-
 200
-17,5
+
+300
+
+17.5
 
 Aufstellen im Wasserbad
 
@@ -4179,7 +4205,7 @@ Behandlung pro 30 Min.
 
 Bericht an Versicherung
 
-49,5
+49.5
 
 Blutentnahme
 
@@ -4191,7 +4217,7 @@ Bolzenschuss und Entbluten
 
 BSP-Probe
 
-17,5
+17.5
 
 Dermatologische Untersuchung
 
@@ -4206,6 +4232,15 @@ Diagnostische Anästhesie
 24
 
 Eingeben eines Verweilmagneten
+
+150
+
+100
+
+31
+
+Einlegen Verweilkatheters inkl. Zubehör
+
 15
 
 18
@@ -4214,7 +4249,7 @@ Eintrittsuntersuchung Aufzuchtkalb
 
 23
 
-48,5
+48.5
 
 Eintrittsuntersuchung erwachsener Stier
 
@@ -4282,7 +4317,7 @@ Hautgeschabsel Probenentnahme
 
 Hautgeschabsel mikroskopische Beurteilung
 
-29,5
+29.5
 
 Entnahme von Kotprobe
 
@@ -4292,47 +4327,35 @@ Entnahme von Milchproben
 
 4
 
-Euthanasie i.v. hospitalisierter Patient, exkl.
-Medikament
+Euthanasie i.v. hospitalisierter Patient, exkl. Medikament
 
 6
-60
-
-80
 
 Fluoreszeinprobe
 
-12
+135
 
-Führen pro Tag
+115
 
-15
-
-Funktionelle Klauenpflege pro Kuh
-
-16
-
-Gelenkspunktion
-Gynäkologischer Ultraschall Rind
-
-150
-
-100
-
-31
-
-Einlegen Verweilkatheters inkl. Zubehör
+Atropinprobe
 
 Expertise pro 30 Min.
 
-300
+TP
+komplex
 
-20
-17,5
+7
 
-17
+Andrologische Untersuchung kleiner Wiederkäuer
+Andrologische Untersuchung Stier
 
-30
+TP
+normal
+
+60
+
+80
+12
 
 25
 
@@ -4346,31 +4369,46 @@ Expertise pro 30 Min.
 
 100
 
+Führen pro Tag
+Funktionelle Klauenpflege pro Kuh
+
+15
+16
+
+Gelenkspunktion
+Gynäkologischer Ultraschall Rind
+
+20
+
 24
+
+17.5
+17
+
+30
 
 Harnentnahme
 
 6
 
-Infusion intravenös (i.v.) pro Tag, exkl. kristalline
-Infusionslösung und allg. Verbrauchsmaterial
+Infusion intravenös (i.v.) pro Tag, exkl. kristalline Infusionslösung
+und allg. Verbrauchsmaterial
 
-17,5
+17.5
 
 Injektion i.m.
 
-4,5
+4.5
 
 Injektion i.v.
 
-5,5
+5.5
 
 Injektion s.c.
 
-4,5
+4.5
 
-Klinische Untersuchung Kalb, kleiner Wiederkäuer
-pro 30 Min.
+Klinische Untersuchung Kalb, kleiner Wiederkäuer pro 30 Min.
 
 60
 
@@ -4414,11 +4452,11 @@ Künstliche Besamung
 
 Leberbiopsie Entnahme
 
-29,5
+29.5
 
 Pansensaft-Übertragung pro Anwendung
 
-17,5
+17.5
 
 passiver Milchentzug pro Anwendung
 
@@ -4430,7 +4468,7 @@ Pension Gitzi, Lamm pro Tag
 
 Pension Kalb, Schaf, Ziege pro Tag
 
-7,5
+7.5
 
 Pension Kuh pro Tag
 
@@ -4492,8 +4530,7 @@ Stanzbiopsie
 
 14
 
-Transfusion Plasma inkl. med. Material, pro
-Anwendung
+Transfusion Plasma inkl. med. Material, pro Anwendung
 
 100
 
@@ -4617,23 +4654,23 @@ Zeugnis auf vorgedrucktem Formular
 
 Zeugnis nicht vorgedrucktes Formular
 
-49,5
+49.5
 
-Zusätzliche gynäkologische Spezialuntersuchung pro 60
-30 Min.
+Zusätzliche gynäkologische Spezialuntersuchung pro 30 Min.
 
-80
+60
 
 Zuschlag Pension Isolationsstallung pro Tag
 
-9
+80
 
 16
 
 100
 
-Spezielle Untersuchung Kalb, kleiner Wiederkäuer
-pro 30 Min.
+9
+
+Spezielle Untersuchung Kalb, kleiner Wiederkäuer pro 30 Min.
 
 20
 
@@ -4718,11 +4755,10 @@ Urin: Magnesiumtest Harn Merckognost
 
 Urin: Teststreifen
 
-6,5
+6.5
 
 3.3
-Bestandesmedizin/Bestandesdiagnostik/Gynäkologie/
-Geburtshilfe
+Bestandesmedizin/Bestandesdiagnostik/Gynäkologie/Geburtshilfe
 Leistung
 
 TP
@@ -4746,8 +4782,7 @@ Anästhesie für Enthornen Kalb
 
 12
 
-Bestandesbetreuung konventionell
-Kühe/Tier/Halbjahr
+Bestandesbetreuung konventionell Kühe/Tier/Halbjahr
 
 30
 
@@ -4765,10 +4800,9 @@ Ultraschall/Tier/Monat
 
 6
 
-Bestandesbetreuung konventionell Kühe und
-Rinder/Tier/Monat
+Bestandesbetreuung konventionell Kühe und Rinder/Tier/Monat
 
-4,5
+4.5
 
 Besuch ausserhalb Betreuungsprogramm
 
@@ -4854,7 +4888,9 @@ Gyn. Ultraschall Ziege
 
 20
 
-Gynäkologische Untersuchung ausserhalb Betreuung 12
+Gynäkologische Untersuchung ausserhalb Betreuung
+
+12
 
 16
 
@@ -4870,7 +4906,7 @@ Gynäkologischer Ultraschall nachfolgende Tiere
 
 Injektion intramuskulär
 
-4,50
+4.5
 
 ITB Pauschale Kühe/Tier/Monat
 
@@ -4890,7 +4926,7 @@ ITB Pauschale Rinder/Tier/Halbjahr
 
 ITB Pauschale Rinder/Tier/Monat
 
-3,5
+3.5
 
 Kaiserschnitt Grosstier inkl. Anästhesie
 
@@ -4920,21 +4956,20 @@ Nachgeburt ablösen
 
 29
 
-Pauschale Betreuung Eutergesundheitein
-Monat/Betrieb
+Pauschale Betreuung Eutergesundheitein Monat/Betrieb
 
 150
 
 256
 
-Probenentnahme Folmer-Nielsen inklusive
-Beurteilung
+Probenentnahme Folmer-Nielsen inklusive Beurteilung
 
 30
 
+50
+
 Progesterontest im Serum
 
-50
 36
 
 Progesterontest in der Milch
@@ -4951,7 +4986,7 @@ Prolapsus uteri Reponieren
 
 Spritze abgeben
 
-4,50
+4.5
 
 Teilfoetotomie
 
@@ -5019,7 +5054,7 @@ Afterzitzen entfernen, inkl. Anaesthesie
 
 Anbringen einer Holzsohle
 
-48,5
+48.5
 
 Angussverband
 
@@ -5037,7 +5072,7 @@ Atresia ani, inkl. Anaesthesie
 
 125
 
-Ausschneiden von Klauen pro Bein als OPVorbereitung
+Ausschneiden von Klauen pro Bein als OP-Vorbereitung
 
 TP
 komplex
@@ -5052,15 +5087,13 @@ Bauchhernien-Operation, inkl. Anaesthesie
 
 350
 
-Blinddarm-Operation mit Amputation, inkl.
-Anaesthesie
+Blinddarm-Operation mit Amputation, inkl. Anaesthesie
 
 294
 
 471
 
-Blinddarm-Operation mit Enterotomie, inkl.
-Anaesthesie
+Blinddarm-Operation mit Enterotomie, inkl. Anaesthesie
 
 294
 
@@ -5136,14 +5169,6 @@ Enthornen Kuh, inkl. Anaesthesie
 
 37
 
-589
-
-442
-
-400
-
-480
-
 Enthornen Rind, inkl. Anaesthesie
 
 37
@@ -5160,8 +5185,15 @@ Fäden ziehen
 
 14
 
-Fettgewebsprolaps aus Scheide entfernen, inkl.
-Anaesthesie
+589
+
+442
+
+400
+
+480
+
+Fettgewebsprolaps aus Scheide entfernen, inkl. Anaesthesie
 
 150
 
@@ -5189,8 +5221,7 @@ FK-Operation, inkl. Anaesthesie
 
 360
 
-Fremdkörperentfernung aus Schlund, inkl.
-Anaesthesie
+Fremdkörperentfernung aus Schlund, inkl. Anaesthesie
 
 36
 
@@ -5222,8 +5253,7 @@ Kastration kleine Wiederkäuer, inkl. Anaesthesie
 
 68
 
-Kastration Neuweltkameliden männlich, inkl.
-Anaesthesie
+Kastration Neuweltkameliden männlich, inkl. Anaesthesie
 
 206
 
@@ -5235,7 +5265,7 @@ Kastration Stierkälber Burdizzo, inkl. Anaesthesie
 
 Kataplasma
 
-7,5
+7.5
 
 Klauengeschwür ausschneiden, inkl. Anaesthesie
 
@@ -5319,14 +5349,15 @@ Marsupialisation: 2. Operation, inkl. Anaesthesie
 
 295
 
-Milchsteinentfernung via Strichkanal, inkl.
-Anaesthesie
+Milchsteinentfernung via Strichkanal, inkl. Anaesthesie
 
 29
 
 59
 
-Nabelabszess mit Verwachsungen, inkl. Anaesthesie 218
+Nabelabszess mit Verwachsungen, inkl. Anaesthesie
+
+218
 
 350
 
@@ -5334,11 +5365,11 @@ Nabelabszess mit Verwachsungen, inkl. Anaesthesie 218
 
 Nabelhernie, inkl. Anaesthesie
 
+169
+
 320
 
 420
-
-169
 
 Nasenring einsetzen, inkl. Anaesthesie
 
@@ -5346,7 +5377,7 @@ Nasenring einsetzen, inkl. Anaesthesie
 
 22
 
-Operationsvorbereitung Speziell pro 30 Min.
+Operationsvorbereitung, Speziell pro 30 Min.
 
 60
 
@@ -5374,11 +5405,11 @@ Pansenschnitt mit Naht, inkl. Anaesthesie
 
 181
 
-Pansenstich, inkl. Anaesthesie
-
 218
 
 380
+
+Pansenstich, inkl. Anaesthesie
 
 32
 
@@ -5446,8 +5477,7 @@ Schutzverband
 
 23
 
-Sehnenresektion, Teilresektion Klauenbein, inkl.
-Anaesthesie
+Sehnenresektion, Teilresektion Klauenbein, inkl. Anaesthesie
 
 74
 
@@ -5483,8 +5513,7 @@ Stützverband
 
 20
 
-Synovektomie gem. Beugesehnenscheiden, inkl.
-Anaesthesie
+Synovektomie gem. Beugesehnenscheiden, inkl. Anaesthesie
 
 177
 
@@ -5504,8 +5533,7 @@ Theloskopie, inkl. Anaesthesie
 
 93
 
-Theloskopische Entfernung einer Stenose, inkl.
-Anaesthesie
+Theloskopische Entfernung einer Stenose, inkl. Anaesthesie
 
 117
 
@@ -5545,8 +5573,7 @@ Wundbehandlung
 
 50
 
-Wundnähte Kornea, Lid pro 30 Min., inkl.
-Anaesthesie
+Wundnähte Kornea, Lid pro 30 Min., inkl. Anaesthesie
 
 100
 
@@ -5584,19 +5611,17 @@ Zitzenamputation, inkl. Anaesthesie
 
 177
 
-Zitzennaht nach Verletzung pro 30 Min., inkl.
-Anaesthesie
+Zitzennaht nach Verletzung pro 30 Min., inkl. Anaesthesie
 
 80
 
 110
 
-Zitzen-Ops Stenosen mit Hug’scher Lanzette, inkl.
-Anaesthesie
+Zitzen-Ops Stenosen mit Hug'scher Lanzette, inkl. Anaesthesie
 
 140
 
-17,5
+17.5
 
 3.5 Anaesthesiologische Leistungen
 Leistung
@@ -5617,8 +5642,6 @@ Internes Konsilium Anaesthesiologie
 90
 
 150
-
-3.6 Radiologische Leistungen
 
 Leistung
 
@@ -5673,7 +5696,13 @@ Ultraschall durch Radiologie
 
 90
 
+3.6 Radiologische Leistungen
+
+3.7 Laborleistungen
+
 115
+
+Leistung
 
 TP
 einfach
@@ -5681,11 +5710,6 @@ einfach
 TP
 normal
 
-TP
-komplex
-
-3.7 Laborleistungen
-Leistung
 Annahme externer Analyseaufträge
 
 3
@@ -5696,7 +5720,7 @@ Bearbeitung und Versand Probe an externes Labor
 
 Blutgasanalyse
 
-24,5
+24.5
 
 Elektrophorese: Harn
 
@@ -5704,11 +5728,11 @@ Elektrophorese: Harn
 
 Elektrophorese: Serumproteine
 
-26,5
+26.5
 
 Fraktionelle Exkretion
 
-18,5
+18.5
 
 50
 
@@ -5732,8 +5756,7 @@ Hämatologie: grosser Status
 
 27
 
-Hämatologie: grosser Status, manuelle
-Differenzierung
+Hämatologie: grosser Status, manuelle Differenzierung
 
 36
 
@@ -5759,17 +5782,17 @@ Klinische Chemie Einzelanalyse (1 Parameter)
 
 Klinische Chemie: Gallensäuren
 
-24,5
+24.5
 
 Klinische Chemie: ionisiertes Calcium
 
-20
+38
 
 Klinische Chemie: Laktat
 
-7,5
+7.5
 
-Klinische Chemie: a-HBDH
+Klinische Chemie: α-HBDH
 
 18
 
@@ -5781,23 +5804,23 @@ Klinische Chemie: Profile
 
 Kot: Okkultes Blut
 
-14,5
+14.5
 
 Pansensaftanalyse
 
 30
 
-Pansensaft-Chlorid
+Pansensaft Chlorid
 
 14
 
 Urin: Sediment
 
-12,5
+12.5
 
 Urin: spezifisches Gewicht
 
-4,5
+4.5
 
 Urin: Status
 
@@ -5809,11 +5832,11 @@ Urin: Teststreifen
 
 Zytologie (FNA): 1 Organ
 
-54,5
+54.5
 
 Zytologie (FNA): 2 und mehrere Organe
 
-87,5
+87.5
 
 Zytologie: Bauchhöhlenpunktat
 
@@ -5832,15 +5855,17 @@ Zytologie: Knochenmark
 84
 
 Zytologie: Spezialuntersuchung
+Zytologie: Tracheobronchialsekretion oder BAL
+3.8 Neurologische Leistungen
 
 20
-
-Zytologie: Tracheobronchialsekretion oder BAL
 
 150
 38
 
-3.8 Neurologische Leistungen
+TP
+komplex
+
 Leistung
 
 TP
@@ -5898,18 +5923,17 @@ Erstkonsultation Dermatologie
 
 45
 
-Dermatologische Untersuchung nach interner
-Überweisung, erste 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, erste
+30 Min.
 
 30
 
-Dermatologische Untersuchung nach interner
-Überweisung, jede weitere 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, jede
+weitere 30 Min.
 
 15
 
-Entnahme Hautbiopsien (inkl. Sedation und
-Lokalanästhesie)
+Entnahme Hautbiopsien (inkl. Sedation und Lokalanästhesie)
 
 80
 
@@ -5951,21 +5975,141 @@ Leistung
 TP
 einfach
 
-Konsultation
+Abstrich für Zytologie
 
-45
+20
+
+Elektroretinogramm
+
+200
 
 Internes Konsilium
 
 40
 
+Konsultation
+
+45
+
 Kontrollkonsultation
 
 25
 
-Elektroretinogramm
+Subkonj. Injektion
 
-200
+28
+
+Tränenkanalspülung
+
+67
+
+Biopsie Bindehaut
+
+71
+
+Grid Keratotomie ohne Sedation
+
+80
+
+Debridement
+
+20
+
+Fluoreszeinprobe
+
+10
+
+Schirmer Tränentest
+
+16
+
+Tonometrie (Messung des Augeninnendruckes)
+
+45
+
+BHL pro 15 Min.
+
+204
+
+Dacryocystotomie pro 15 Min.
+
+306
+
+Entropium heften beidseitig exkl. Narkose
+
+226
+
+Entropium heften einseitig exkl. Narkose
+
+135
+
+Enukleation exkl. Narkose
+
+670
+
+Eviszeration mit Prothese exkl. Narkose
+
+1020
+
+Hornhautnaht pro 15 Min. exkl. Narkose
+
+204
+
+Keratektomie pro 15 Min. exkl. Narkose
+
+204
+
+Korneaverletzung pro 15 Min. exkl. Narkose
+
+204
+
+Lidplastik pro 15 Min. exkl. Narkose
+
+204
+
+Kryochirurgie pro 15 Min. exkl. Narkose
+
+191
+
+Lidverletzung pro 15 Min. exkl. Narkose
+
+191
+
+Nickhautoperation pro 15 Min. exkl. Narkose
+
+204
+
+Phaco beidseitig exkl. Narkose
+
+2244
+
+Phaco einseitig exkl. Narkose
+
+1800
+
+Punktumatresie beidseitig exkl. Narkose
+
+203.60
+
+Punktumatresie einseitig exkl. Narkose
+
+153
+
+Tarsortherapie einseitig exkl. Narkose
+
+153
+
+Tränenkatheter einseitig exkl. Sedation
+
+260
+
+Therapiekatheter exkl. Sedation durch Ophthalmologie
+
+169
+
+Tumorresektion pro 15 Min. exkl. Narkose
+
+204
 
 4. Schweine
 4.1 Allgemeine Leistungen
@@ -6012,7 +6156,7 @@ Hautgeschabsel entnehmen, inkl. Anaesthesie
 
 Inhalationsnarkose pro Min.
 
-0,5
+0.5
 
 Konsultation Werktags 7 bis 17 Uhr
 
@@ -6072,6 +6216,8 @@ Kurze klinische Untersuchung Minipig
 
 17
 
+50
+
 Milchprobenentnahme
 
 6
@@ -6100,8 +6246,7 @@ Pension Minipig
 
 6
 
-Untersuchung auf Räudemilben, exkl.
-Probenentnahme
+Untersuchung auf Räudemilben, exkl. Probenentnahme
 
 10
 
@@ -6116,8 +6261,6 @@ normal
 
 TP
 komplex
-
-50
 
 4.2 Leistungen Innere Medizin
 Leistung
@@ -6158,8 +6301,6 @@ Blutentnahme Schwein <30 kg, weitere
 Blutentnahme Schwein >30 kg, weitere
 
 10
-
-100
 
 Eintrittsuntersuchung Ferkel/Jager
 
@@ -6245,6 +6386,14 @@ Ultraschall Abszess
 
 20
 
+100
+
+30
+
+30
+
+32
+
 Ultraschall Bauchhöhle
 
 30
@@ -6257,16 +6406,9 @@ Ultraschall andere
 
 25
 
-Verweilkatheter Setzen inkl. Katheter und med.
-Kleinmaterial
+Verweilkatheter Setzen inkl. Katheter und med. Kleinmaterial
 
 20
-
-30
-
-30
-
-32
 
 4.3 Chirurgische Leistungen
 Leistung
@@ -6331,8 +6473,6 @@ Ileus-Operation
 130
 
 150
-
-50
 
 Kaiserschnitt
 
@@ -6422,6 +6562,12 @@ Wunde/Abszess spülen pro 15 Min.
 
 12
 
+50
+
+30
+
+150
+
 Zahnkorrektur
 
 31
@@ -6429,10 +6575,6 @@ Zahnkorrektur
 Zehenamputation
 
 110
-
-30
-
-150
 
 4.4 Anaesthesiologische Leistungen
 Leistung
@@ -6505,7 +6647,7 @@ Bearbeitung und Versand Probe an externes Labor
 
 Blutgasanalyse
 
-24,5
+24.5
 
 Elektrophorese: Harn
 
@@ -6513,7 +6655,7 @@ Elektrophorese: Harn
 
 Elektrophorese: Serumproteine
 
-26,5
+26.5
 
 Fraktionierte Exkretion
 
@@ -6545,8 +6687,7 @@ Hämatologie: grosser Status
 
 27
 
-Hämatologie: grosser Status, manuelle
-Differenzierung
+Hämatologie: grosser Status, manuelle Differenzierung
 
 36
 
@@ -6572,7 +6713,7 @@ Klinische Chemie Einzelanalyse (1 Parameter)
 
 Klinische Chemie: Gallensäuren
 
-24,5
+24.5
 
 Klinische Chemie: ionisiertes Calcium
 
@@ -6580,7 +6721,7 @@ Klinische Chemie: ionisiertes Calcium
 
 Klinische Chemie: Laktat
 
-7,5
+7.5
 
 Klinische Chemie: Profile
 
@@ -6590,7 +6731,7 @@ Klinische Chemie: Profile
 
 Kot: Okkultes Blut
 
-14,5
+14.5
 
 Urin: Protein/Kreatinin-Index
 
@@ -6598,11 +6739,11 @@ Urin: Protein/Kreatinin-Index
 
 Urin: Sediment
 
-12,5
+12.5
 
 Urin: spezifisches Gewicht
 
-4,5
+4.5
 
 Urin: Status
 
@@ -6610,7 +6751,7 @@ Urin: Status
 
 Urin: Teststreifen
 
-6,5
+6.5
 
 4.7 Dermatologische Leistungen
 Leistung
@@ -6625,18 +6766,17 @@ Erstkonsultation Dermatologie
 
 45
 
-Dermatologische Untersuchung nach interner
-Überweisung, erste 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, erste
+30 Min.
 
 30
 
-Dermatologische Untersuchung nach interner
-Überweisung, jede weiter 30 Min.
+Dermatologische Untersuchung nach interner Überweisung, jede
+weiter 30 Min.
 
 15
 
-Entnahme Hautbiopsien (inkl. Sedation und
-Lokalanästhesie)
+Entnahme Hautbiopsien (inkl. Sedation und Lokalanästhesie)
 
 80
 
@@ -6672,3 +6812,6 @@ Mikroskopie exkl. Probeentnahme
 Anhang II
 20.5.2009 DV
 BAG 09–56, in Kraft am 1. 8. 2009
+Änderungen
+15.10.2010 DV
+BAG 10–80, in Kraft am 1. 1. 2011
