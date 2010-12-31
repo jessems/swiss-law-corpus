@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.111"
 title: "Anwaltsverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/503/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/112"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Anwaltsverordnung
 
 (AnwV)
 
-Vom 18.05.2005 (Stand 01.07.2009)
+Vom 18.05.2005 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 3 Abs. 2, 15 Abs. 2, 16 Abs. 4 und 19 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004[^1] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf die §§ 3 Abs. 2, 5a, 15 Abs. 2, 16 Abs. 4 und 19 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004[^1] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
 
 beschliesst:
 
@@ -169,6 +169,20 @@ beschliesst:
 
 <sup>2</sup> Das der Verwaltung angehörende Mitglied der Anwaltskommission erhält für die Korrektur der schriftlichen Prüfungsarbeiten ausserhalb der ordentlichen Arbeitszeit eine Entschädigung von Fr. 150. – pro Stunde.
 
+# 3<sup>bis</sup>. Abwesenheit der Anwältinnen und Anwälte \*
+
+###### § 17a \* I. Meldung der Abwesenheit und der Stellvertretung
+
+<sup>1</sup> Die Anwältin oder der Anwalt kann Abwesenheiten namentlich wegen Krankheit, Ferien oder Militärdiensts schriftlich den Gerichten oder verwaltungsinternen Rechtsmittelbehörden, bei denen von ihr oder ihm betreute Verfahren hängig sind, melden.
+
+<sup>2</sup> Sie oder er hat eine Stellvertretung für dringende Fälle und Abwesenheiten von mehr als einem Monat zu bezeichnen.
+
+###### § 17b \* II. Wirkung
+
+<sup>1</sup> Während der den Gerichten oder verwaltungsinternen Rechtsmittelbehörden rechtzeitig gemeldeten Abwesenheit der Anwältin oder des Anwalts dürfen weder Verhandlungen durchgeführt noch Zustellungen an die Anwältin oder den Anwalt beziehungsweise ihre oder seine Partei vorgenommen werden.
+
+<sup>2</sup> Vorbehalten bleiben Fälle, für welche eine Stellvertretung zu bezeichnen ist (§ 17a).
+
 # 4. Schluss- und Übergangsbestimmungen \*
 
 ###### § 18 I. Aufhebung bisherigen Rechts
@@ -222,12 +236,17 @@ Dr. Grünenfelder
 | 05.05.2009 | 01.07.2009 | § 16 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | 2009 S. 140 |
 | 05.05.2009 | 01.07.2009 | Titel 4. | geändert | 2009 S. 140 |
 | 05.05.2009 | 01.07.2009 | § 18a | eingefügt | 2009 S. 140 |
+| 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-11 |
+| 23.06.2010 | 01.01.2011 | Titel 3<sup>bis</sup>. | eingefügt | 2010/5-11 |
+| 23.06.2010 | 01.01.2011 | § 17a | eingefügt | 2010/5-11 |
+| 23.06.2010 | 01.01.2011 | § 17b | eingefügt | 2010/5-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.05.2005 | 01.07.2005 | Erstfassung | 2005 S. 177 |
+| Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
 | § 2 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
 | § 4 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 6 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
@@ -240,6 +259,9 @@ Dr. Grünenfelder
 | § 10 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 10a | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
 | § 16 Abs. 1, lit. a<sup>bis</sup>) | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
+| Titel 3<sup>bis</sup>. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
+| § 17a | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
+| § 17b | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
 | Titel 4. | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 18a | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
 
