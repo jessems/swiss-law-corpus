@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.11"
 title: "Gesetz betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103358/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19931"
 format: "pdf"
 ---
@@ -411,9 +411,9 @@ obligatoire des soins.
 2 Il n'est pas perçu de frais de procédure; le tribunal peut toutefois mettre tout ou partie des frais à la
 
 charge d'une partie qui a agi à la légère ou de manière téméraire.
-3 Pour le surplus, les compétences et la procédure sont régies par les dispositions du Code de procédure
+3 Pour le surplus, les compétences et la procédure sont régies par les dispositions du code de procédure
 
-civile du canton de Berne (CPC).
+civile suisse du 19 décembre 2008 (CPC) [RS 272]. [Teneur du 11. 6. 2009]
 II. Assurance-accidents
 Art. 38
 Le Tribunal arbitral des assurances sociales connaît des litiges entre les assureurs d'une part et les
@@ -464,14 +464,14 @@ Art. 42
 Secret professionnel
 Les parties à la procédure sont déliées du secret professionnel dans la mesure où cela est nécessaire à la
 constatation des faits.
-Art. 43
+Art. 43 [Teneur du 11. 6. 2009]
 Organisation
-1 La composition du Tribunal arbitral des assurances sociales et de l'autorité de jugement, l'élection des
+1 La composition du Tribunal arbitral des assurances sociales et de l'autorité appelée à statuer, l'élection
 
-juges et la désignation de la présidence sont régies par la LPJA.
-2 Le fonctionnement du Tribunal arbitral est fixé dans le règlement sur l'organisation du Tribunal
+des juges et la désignation des présidents et présidentes neutres sont régies par la loi du 11 juin 2009 sur
+l'organisation des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1].
+2 Le Tribunal administratif fixe la marche des affaires dans un règlement.
 
-administratif (art. 129, 2e al., lit. e LPJA [RSB 155.21]).
 2. Procédure
 Art. 44
 Dépôt de la demande
@@ -488,15 +488,14 @@ convention.
 3 Si la procédure de conciliation échoue, une autorisation d'introduire l'action est délivrée à la partie
 
 demanderesse. Le délai pour l'introduction de l'action est de trois mois.
-4 Les dispositions du CPC sur la tentative de conciliation s'appliquent par analogie à la procédure de
+4 Les articles 202 ss CPC s'appliquent par analogie à la procédure de conciliation, à moins que la
 
-conciliation, à moins que la présente loi n'en dispose autrement.
+présente loi n'en dispose autrement. [Teneur du 11. 6. 2009]
 Art. 46
 Procédure d'action
 1 Le président ou la présidente neutre du Tribunal arbitral des assurances sociales dirige la procédure
 
-d'action et désigne les représentants ou représentantes des assureurs et des fournisseurs de prestations
-concernés.
+d'action. [Teneur du 11. 6. 2009]
 2 Les dispositions de la LPJA s'appliquent par analogie à la procédure d'action, à moins que la présente
 
 loi n'en dispose autrement.
@@ -512,8 +511,8 @@ accordé pour ce faire, la demande est déclarée irrecevable.
 
 des autorités de justice administrative indépendantes de l'administration.
 Art. 48
-
 Indemnités
+
 Les membres du Tribunal arbitral des assurances sociales perçoivent les indemnités prévues pour
 l'administration de la justice et des tribunaux.
 V. Dispositions transitoires et finales
@@ -567,3 +566,10 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.11.2006 L
 ROB 07–86; en vigueur dès le 1. 1. 2008
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]
