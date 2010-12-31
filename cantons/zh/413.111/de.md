@@ -1,22 +1,19 @@
 ---
 jurisdiction: "ZH"
 number: "413.111"
-title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen an Mittel- und Berufsschulen"
+title: "Mittel- und Berufsschullehrerverordnung"
 lang: "de"
-version: "1999-08-01"
-source: "https://www.lexfind.ch/tolv/130281/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
 
-Mittel- und Berufsschullehrerverordnung
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
-Verordnung
-über das Anstellungsverhältnis der Lehrpersonen
-an Mittel- und Berufsschulen
-(Mittel- und Berufsschullehrerverordnung)
+Mittel- und Berufsschullehrerverordnung (MBVO)10
 (vom 7. April 1999)1
 Der Regierungsrat beschliesst:
 
@@ -40,20 +37,20 @@ diejenigen gemäss Abs. 1 lit. b und c sind unbefristet.
 3 Unbefristete Anstellungsverhältnisse gemäss Abs. 1 lit. c werden
 öffentlich ausgeschrieben.
 4 Die Anstellung erfolgt unbefristet, sofern die Lehrperson in den
-Fächern, in denen sie Unterricht erteilt, über einen Hochschulabschluss verfügt und das Diplom für das Höhere Lehramt erworben
-oder eine andere gleichwertige fachliche und pädagogische Ausbildung abgeschlossen hat und Unterrichtserfahrung von wenigstens
-einem Jahr aufweist.
+Fächern, in denen sie Unterricht erteilt, über einen Hochschulabschluss
+verfügt und das Diplom für das Höhere Lehramt erworben oder eine
+andere gleichwertige fachliche und pädagogische Ausbildung abgeschlossen hat und Unterrichtserfahrung von wenigstens einem Jahr
+aufweist.
+5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
+oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 1. 09 - 63
+1. 1. 11 - 71
 
 1
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung
-
-5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
-oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
 Besondere
 Aufgaben
@@ -62,8 +59,7 @@ Aufgaben
 Rahmen der Klassen- und Schulführung sowie der Schulverwaltung
 zusätzliche Aufgaben, wobei in der Regel ein Beschäftigungsgrad von
 mindestens 50% vorausgesetzt wird.
-2 Die Teilnahme der Lehrpersonen an den sie betreffenden Konventen, Konferenzen und Veranstaltungen der Schule sowie die Mitwirkung bei Aufnahme- und Abschlussprüfungen gelten nicht als
-besondere Aufgaben.
+2 Die Teilnahme der Lehrpersonen an den sie betreffenden Konventen, Konferenzen und Veranstaltungen der Schule sowie die Mitwirkung bei Aufnahme- und Abschlussprüfungen gelten nicht als besondere Aufgaben.
 
 Lehrpersonen
 an Hauswirtschaftskursen
@@ -71,41 +67,47 @@ an Hauswirtschaftskursen
 § 5. Der Regierungsrat regelt das Arbeitsverhältnis der Lehrpersonen an Hauswirtschaftskursen der kantonalen Mittelschulen.
 
 III. Lohn
-Einreihung und
 Lohnklassen
+und -stufen
 
-§ 6. 1 Die Einreihung der Lehrpersonen in die Lohnklassen
-erfolgt gemäss dem Anhang zu dieser Verordnung.
-2 Für jede Lohnklasse bestehen 19 Stufen.
+§ 6.10 1 Der Einreihungsplan für die Entlöhnung der Lehrpersonen weist sechs Lohnklassen auf.
+2 In jeder Lohnklasse bestehen 27 Lohnstufen.
+3 Die Lohnstufe 3 einer Lohnklasse bildet das Lohnminimum, die
+Lohnstufe 23 das erste und die Lohnstufe 27 das zweite Lohnmaximum. Bei den Lohnstufen 1 und 2 handelt es sich um Anlaufstufen.
+4 Die Lohnhöhe pro Lohnklasse und Lohnstufe ist in Teil B des
+Anhanges festgelegt.
 
-Anfangslohn
-und
-Anrechnung
-von Dienstjahren
+Einreihung
 
-§ 7. 1 Für die Anrechnung von Dienstjahren gelten entsprechend
-dem Beschäftigungsgrad folgende Grundsätze:
-a. Voll angerechnet wird der nach Abschluss der Fachausbildung an
-einer öffentlichen Mittel- oder Berufsschule des Kantons Zürich
-oder einer andern gleichwertigen Schule als Lehrperson geleistete
-Schuldienst.
-b. Angemessen angerechnet werden namentlich Unterricht auf einer
-unteren Schulstufe oder Assistenztätigkeit an Hochschulen, anderweitige Berufserfahrungen, die im unmittelbaren Zusammenhang
-mit der Unterrichtstätigkeit stehen, Erfahrungen in Erziehungsund Betreuungsarbeit sowie die praktische Berufstätigkeit nach
-abgeschlossener Ausbildung in wissenschaftlichen, technischen,
-kaufmännischen oder künstlerischen Berufen.
-c. Nicht anrechenbar sind Jahre, in denen kein Stufenaufstieg gewährt wurde.
-2 Die Bildungsdirektion regelt die Einzelheiten.
+§ 6 a.9 Die Lehrpersonen werden gemäss Teil A des Anhangs in
+die Lohnklasse eingereiht.
+
+Einstufung
+
+§ 7.10 1 Hat eine Lehrperson keine Unterrichts- und Berufserfahrung, wird sie in der Regel in der Lohnstufe 3 (Lohnminimum) eingestuft. Ist die Lehrperson in einer Anlaufstufe eingestuft worden, ist
+sie innerhalb von zwei Jahren in die Lohnstufe 3 zu führen.
+2 Unterrichts- und andere Berufstätigkeit werden wie folgt angerechnet:
+a. Voll angerechnet wird unabhängig vom tatsächlichen Beschäftigungsgrad der Schuldienst, den die Person nach Abschluss der
+Fachausbildung an einer öffentlichen Mittel- oder Berufsschule des
+Kantons Zürich oder einer andern gleichwertigen Schule als Lehrperson geleistet hat.
 
 2
 
-Mittel- und Berufsschullehrerverordnung
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
-§ 8. Nach dem Erwerb eines Diploms erfolgt auf Beginn des Erwerb
+b. Angemessen angerechnet werden namentlich Unterricht auf einer
+unteren Schulstufe oder Assistenztätigkeit an Hochschulen, anderweitige Berufserfahrungen, die im unmittelbaren Zusammenhang
+mit der Unterrichtstätigkeit stehen, Erfahrungen in Erziehungs- und
+Betreuungsarbeit sowie die praktische Berufstätigkeit nach abgeschlossener Ausbildung in wissenschaftlichen, technischen, kaufmännischen oder künstlerischen Berufen.
+3 Beim Wechsel der Schule oder beim Wiedereintritt an einer Mittel- und Berufsschule innert zwei Jahren wird die bisherige Einstufung
+übernommen. Bei einem späteren Wiedereintritt wird mindestens die
+bisherige Einstufung gewährt.
+4 Die Bildungsdirektion regelt die Einzelheiten.
+§ 8. Nach dem Erwerb eines Diploms erfolgt auf Beginn des fol- Erwerb
 eines Diploms
-folgenden Monats die Umteilung in die entsprechende Lohnklasse.
+genden Monats die Umteilung in die entsprechende Lohnklasse.
 § 9. 1 Die Berechnung des Lohnanspruchs beruht auf 40 Schul- Berechnung
 wochen. Eine Schulwoche entspricht 1/40, ein Semester 20/40 des Jahres- des Lohnes
 grundlohns.
@@ -124,28 +126,31 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – ohne Fachabschluss: Lohnklasse 17, Stufe 3,
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
-b. an Berufsschulen 1/1020 des Jahresgrundlohns:
-– ohne Fachabschluss: Lohnklasse 17, Stufe 3
-– mit Fachabschluss: an Berufsmittelschulen Lohnklasse 20, Stufe
-3 an Berufsschulen Lohnklasse 19, Stufe 3
-§ 11. Der Regierungsrat erlässt besondere Bestimmungen über Mitarbeiterbeurteilung
-Stufenaufstieg, Beförderung und Rückstufung.
 
-IV. Zulagen
-§ 12. 1 Den Rektorinnen und Rektoren der Mittelschulen, der Zulagen der
-Gewerblich-Industriellen und der Kaufmännischen Berufsschulen Schulleitungswird neben der Lehrerbesoldung eine jährliche Zulage von 28% eines mitglieder
-Jahresgrundlohns von Stufe 11 der Lohnklasse 22 ausgerichtet.
-1. 1. 09 - 63
+1. 1. 11 - 71
 
 3
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
-2 Den Prorektorinnen und Prorektoren der Mittelschulen sowie
-den Prorektorinnen, Prorektoren, Abteilungsleiterinnen und Abteilungsleitern der Gewerblich-Industriellen und der Kaufmännischen
-Berufsschulen wird eine jährliche Zulage von 18% eines Jahresgrundlohns von Stufe 11 der Lohnklasse 22 ausgerichtet.
+b. an Berufsschulen 1/1020 des Jahresgrundlohns:
+– ohne Fachabschluss: Lohnklasse 17, Stufe 3
+– mit Fachabschluss: an Berufsmittelschulen Lohnklasse 20, Stufe
+3 an Berufsschulen Lohnklasse 19, Stufe 3
+§ 11.11
+
+IV. Zulagen
+Zulagen der
+Schulleitungsmitglieder
+
+§ 12. 1 Den Rektorinnen und Rektoren der Mittelschulen, der
+Gewerblich-Industriellen und der Kaufmännischen Berufsschulen wird
+neben der Lehrerbesoldung eine jährliche Zulage von 28% eines Jahresgrundlohns von Stufe 11 der Lohnklasse 22 ausgerichtet.
+2 Den Prorektorinnen und Prorektoren der Mittelschulen sowie den
+Prorektorinnen, Prorektoren, Abteilungsleiterinnen und Abteilungsleitern der Gewerblich-Industriellen und der Kaufmännischen Berufsschulen wird eine jährliche Zulage von 18% eines Jahresgrundlohns
+von Stufe 11 der Lohnklasse 22 ausgerichtet.
 3 Den Stellvertretungen der Abteilungsleiterinnen und Abteilungsleiter der Gewerblich-Industriellen Berufsschulen wird eine jährliche
 Zulage von 9% eines Jahresgrundlohns von Stufe 11 der Lohnklasse 22
 ausgerichtet.
@@ -154,8 +159,7 @@ Zulagen für
 Lehrpersonen
 
 § 13. 1 Einsätze bei Aufnahme- und Abschlussprüfungen, die das
-Lehrpensum übersteigen, werden nur Lehrbeauftragten gesondert
-vergütet.
+Lehrpensum übersteigen, werden nur Lehrbeauftragten gesondert vergütet.
 2 Für Aufgaben, die eine regelmässige, erhebliche Mehrbelastung
 mit sich bringen, können Zulagen ausgerichtet oder Entlastungen
 gewährt werden.
@@ -171,10 +175,14 @@ ausserhalb der normalen Arbeitszeit stattfindet, kann die Bildungsdirektion eine
 Zulage zur Grundbesoldung festsetzen. Die Besoldung einschliesslich
 Zulage darf 1/880 der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht überschreiten.
 
-V. Übergangs- und Schlussbestimmungen
-Überführung
+4
 
-§ 15. 1 Die Überführung erfolgt auf Beginn des Schuljahres 2000/01.
+Mittel- und Berufsschullehrerverordnung (MBVO)
+
+413.111
+
+V. Übergangs- und Schlussbestimmungen
+§ 15. 1 Die Überführung erfolgt auf Beginn des Schuljahres 2000/01. Überführung
 2 Hauptlehrpersonen und Lehrbeauftragte IV und III an Mittelschulen sowie Hauptlehrpersonen an Berufsschulen werden unbefristet gemäss § 3 Abs.1 lit. c angestellt.
 3 Lehrbeauftragte II und I an Mittelschulen, die die Bedingungen
 für eine unbefristete Anstellung erfüllen, sowie Lehrbeauftragte III
@@ -183,26 +191,27 @@ angestellt.
 4 Lehrbeauftragte I an Mittel- und Berufsschulen werden befristet
 gemäss § 3 Abs. 1 lit. a angestellt.
 5 Die Schulkommission bzw. Aufsichtskommission kann in Härtefällen Ausnahmeregelungen treffen.
-4
-
-Mittel- und Berufsschullehrerverordnung
-
-413.111
-
-6 Die Überführung erfolgt auf Grund der bisher angerechneten
+6 Die Überführung erfolgt aufgrund der bisher angerechneten
 Dienstjahre. Der heutige Besitzstand bezüglich des Lohns bleibt gewahrt, sofern keine Reduktion der Zusatzaufgaben gemäss § 4 Abs. 1
 erfolgt.
-
-§ 16. Die Vollendung der für die Dienstaltersgeschenke der se- Dienstaltersmesterweise ernannten Lehrpersonen erforderlichen Dienstjahre vor geschenk
-dem 1. Januar 1994 berechtigt nicht zu einem Nachbezug.
+§ 16. Die Vollendung der für die Dienstaltersgeschenke der semes- Dienstaltersterweise ernannten Lehrpersonen erforderlichen Dienstjahre vor dem geschenk
+1. Januar 1994 berechtigt nicht zu einem Nachbezug.
 § 17. 1 Diese Verordnung tritt unter Vorbehalt der Genehmigung Inkrafttreten
 durch den Kantonsrat8 auf Beginn des Herbstsemesters 1999/2000 in
 Kraft.
 2 Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 19885
 und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
-Der Regierungsrat erlässt die Überführungsbestimmungen für die
-Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
+Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 19867 in Kraft.
+
+1. 1. 11 - 71
+
+5
+
+413.111
+
+Mittel- und Berufsschullehrerverordnung (MBVO)
+
 4 Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der
 folgenden Erlasse:
 a. Mittelschullehrerverordnung vom 7. Dezember 19885,
@@ -219,18 +228,24 @@ LS 177.10.
 6 Aufgehoben; OS 50, 690.
 7 LS 413.305.
 8 Genehmigt am 7. Juni 1999.
+9 Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft
+seit 1. Januar 2011.
+10 Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft
+seit 1. Januar 2011.
+11 Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In
+Kraft seit 1. Januar 2011.
+12 Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610).
+In Kraft seit 1. Januar 2011.
 2
 
-1. 1. 09 - 63
+6
 
-5
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung
-
 Anhang zur Mittel- und Berufsschullehrerverordnung
-A. Einreihungsplan
+A. Einreihungsplan (§ 6 a)10
 Folgende Lohnklassen der Personalverordnung (PVO)3 ergeben
 die Basis für den Jahresgrundlohn von Lehrpersonen am Mittelschulen, Berufsschulen und Berufsmittelschulen:
 I. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b
@@ -244,7 +259,8 @@ Eidgenössischem Turn- und Sportlehrerdiplom I,
 Schulmusik I und Zeichnen I
 – mit Lehrdiplom in einem Instrument oder in Sologesang
 – an Hauswirtschaftskursen der kantonalen Mittelschulen für Hauswirtschaftsunterricht/Internatsleitung
-b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung
+b. an Berufsschulen für Lehrpersonen mit höchstem
+Fachabschluss und angemessener pädagogischer Ausbildung
 – ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
 – ohne Diplom der Universität Zürich für das höhere
 Lehramt im allgemein bildenden Unterricht der
@@ -253,29 +269,31 @@ Berufsschulen
 Klasse 20 a. an Mittelschulen
 – mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL)
 
-6
+1. 1. 11 - 71
 
-Mittel- und Berufsschullehrerverordnung
+7
 
 413.111
+
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
 b. an Berufsschulen
 – für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweizerischen Instituts
 für Berufspädagogik (SIBP), Hochschulabschluss
 oder gleichwertiger Ausbildung
 – mit Diplom der Universität Zürich für das Höhere
-Lehramt im allgemein bildenden Unterricht der
-Berufsschulen
+Lehramt im allgemein bildenden Unterricht der Berufsschulen
 – mit dem Fähigkeitszeugnis der Universität Zürich
 als Sekundarlehrer sprachlich-historischer bzw.
 mathematisch-naturwissenschaftlicher Richtung für
 Sprach- bzw. Mathematikunterricht
 – mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
 c. an Berufsmittelschulen und kaufmännischen Berufsschulen
-– für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, ohne Diplom
-für das Höhere Lehramt
+– für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, ohne Diplom für
+das Höhere Lehramt
 Klasse 21 a. an Mittelschulen
-– mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
+– mit Hochschulabschluss und Diplom für das Höhere
+Lehramt (DHL)
 – mit Eidgenössischem Turn- und Sportlehrerdiplom
 II, Schulmusik II oder Zeichnen II
 – an Hauswirtschaftskursen der kantonalen Mittelschulen für Internatsleitung/Werken
@@ -290,16 +308,14 @@ II. Lehrpersonen gemäss § 3 Abs. 1 lit. c
 Klasse 19 b. an Berufsschulen für Lehrpersonen mit Fachabschluss
 – für die Fächer Textverarbeitung und Bürokommunikation
 
-1. 1. 09 - 63
+8
 
-7
+Mittel- und Berufsschullehrerverordnung (MBVO)
+
+–
+–
 
 413.111
-
-Mittel- und Berufsschullehrerverordnung
-
-–
-–
 
 Instruktoren und Instruktorinnen für die praktische
 Ausbildung an Lehrwerkstätten
@@ -320,7 +336,8 @@ Sprach- bzw. Mathematikunterricht
 – mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
 – Leitung von Lehrwerkstätten
 Klasse 22 a. an Mittelschulen
-– mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
+– mit Hochschulabschluss und Diplom für das Höhere
+Lehramt (DHL)
 – mit Eidgenössischem Turn- und Sportlehrerdiplom
 II, Schulmusik II oder Zeichnen II
 b. an Berufsmittelschulen und kaufmännischen Berufsschulen
@@ -332,176 +349,421 @@ abgeschlossenem Hochschulstudium und Diplom
 für das Höhere Lehramt ausgebildet sind und dieses
 unterrichten
 c. Schulleitungsmitglieder
-III. Besondere Bestimmungen
-Die Einreihung der Lehrpersonen mit Diplom II (Turnen, Schulmusik, Zeichnen) erfolgt bis und mit dem Kalenderjahr, in dem sie das
-25. Altersjahr vollenden, in die Lohnklasse 20, Stufe 1, im 26. Altersjahr Stufe 2, ab 27. Altersjahr Lohnklasse 21, Stufe 1.
-8
+III.11
+
+1. 1. 11 - 71
+
+9
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung
+Mittel- und Berufsschullehrerverordnung (MBVO)
 
-B. Lohnskalen
-Jahresstufen
+B. Lohnskala (§ 6)12
+Lohnstufen
 
-Klasse 17
-Fr.
+Klasse
+17
 
-Klasse 18
-Fr.
+Klasse
+18
 
-Klasse 19
-Fr.
+Klasse
+19
 
-Klasse 20
-Fr.
+Klasse
+20
 
-Klasse 21
-Fr.
+Klasse
+21
 
-Klasse 22
-Fr.
+Klasse
+22
+
+27
+
+127 220
+
+135 725
+
+145 010
+
+155 105
+
+166 062
+
+177 911
+
+26
+
+125 964
+
+134 386
+
+143 578
+
+153 575
+
+164 422
+
+176 157
+
+25
+
+124 707
+
+133 046
+
+142 147
+
+152 046
+
+162 782
+
+174 403
+
+24
+
+123 453
+
+131 708
+
+140 716
+
+150 515
+
+161 143
+
+172 646
+
+2. Maximum
+
+1. Maximum
+
+23
+
+122 198
+
+130 370
+
+139 284
+
+148 985
+
+159 504
+
+170 889
+
+22
+
+120 943
+
+129 031
+
+137 854
+
+147 454
+
+157 867
+
+169 134
+
+21
+
+119 687
+
+127 691
+
+136 424
+
+145 922
+
+156 229
+
+167 378
+
+20
+
+118 432
+
+126 351
+
+134 993
+
+144 391
+
+154 589
+
+165 621
 
 19
+
+117 177
+
+125 010
+
+133 560
+
+142 859
+
+152 949
+
+163 865
+
 18
+
+115 922
+
+123 672
+
+132 129
+
+141 330
+
+151 312
+
+162 111
+
 17
+
+114 666
+
+122 334
+
+130 698
+
+139 799
+
+149 673
+
+160 356
+
 16
+
+113 410
+
+120 994
+
+129 267
+
+138 269
+
+148 034
+
+158 600
+
 15
+
+112 154
+
+119 654
+
+127 835
+
+136 738
+
+146 395
+
+156 844
+
 14
+
+111 294
+
+118 314
+
+126 405
+
+135 208
+
+144 757
+
+155 089
+
 13
+
+110 432
+
+116 974
+
+124 975
+
+133 678
+
+143 118
+
+153 334
+
 12
+
+109 179
+
+115 636
+
+123 544
+
+132 147
+
+141 479
+
+151 577
+
 11
+
+107 924
+
+114 297
+
+122 112
+
+130 617
+
+139 839
+
+149 821
+
 10
+
+104 994
+
+111 962
+
+118 772
+
+127 045
+
+136 017
+
+145 724
+
 9
+
+102 064
+
+108 836
+
+115 433
+
+123 472
+
+132 191
+
+141 626
+
 8
+
+99 133
+
+105 711
+
+112 095
+
+119 899
+
+128 369
+
+137 530
+
 7
+
+96 206
+
+102 584
+
+109 547
+
+116 329
+
+124 546
+
+133 436
+
 6
+
+94 066
+
+99 459
+
+106 208
+
+112 758
+
+120 721
+
+129 339
+
 5
+
+91 139
+
+96 336
+
+102 868
+
+109 977
+
+116 898
+
+125 240
+
 4
+
+88 207
+
+93 999
+
+99 530
+
+106 404
+
+113 076
+
+121 143
+
+Minimum
+
 3
+
+85 279
+
+90 873
+
+96 191
+
+102 836
+
+110 040
+
+117 048
+
+Anlaufstufen
+
 2
+
+82 348
+
+87 746
+
+93 641
+
+99 262
+
+106 218
+
+112 952
+
 1
 
-126 839
-124 334
-121 833
-119 329
-116 827
-114 323
-111 819
-110 102
-107 601
-104 680
-101 759
-98 836
-95 918
-93 785
-90 866
-87 943
-85 024
-82 102
-79 180
+79 418
 
-135 319
-132 648
-129 980
-127 309
-124 636
-121 968
-119 296
-116 624
-113 955
-111 627
-108 510
-105 395
-102 277
-99 162
-96 048
-93 718
-90 601
-87 484
-84 371
+84 624
 
-144 576
-141 722
-138 867
-136 016
-133 161
-130 307
-127 453
-124 601
-121 747
-118 417
-115 088
-111 760
-109 219
-105 890
-102 560
-99 232
-95 903
-93 361
-90 032
+90 302
 
-154 641
-151 591
-148 539
-145 486
-142 432
-139 381
-136 329
-133 278
-130 226
-126 665
-123 103
-119 540
-115 981
-112 421
-109 648
-106 086
-102 528
-98 965
-95 404
+95 690
 
-165 565
-162 295
-159 027
-155 762
-152 492
-149 225
-145 957
-142 690
-139 421
-135 610
-131 796
-127 985
-124 173
-120 360
-116 548
-112 738
-109 711
-105 900
-102 087
+102 393
 
-177 379
-173 881
-170 378
-166 877
-163 375
-159 876
-156 375
-152 875
-149 373
-145 288
-141 202
-137 119
-133 037
-128 952
-124 865
-120 781
-116 698
-112 614
-109 317
+109 645
 
-1. 1. 09 - 63
-
-9
+10
