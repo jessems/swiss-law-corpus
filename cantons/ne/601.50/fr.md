@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.50"
 title: "Règlement sur le contrôle des finances"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57828/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10944"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ décembre
 
 Règlement
 sur le contrôle des finances
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le contrôle des finances (LCCF), du 3 octobre 20061);
@@ -57,8 +61,8 @@ Les questions concernant le budget sont discutées avec le Conseil d'Etat.
 
 Emoluments
 
-Art. 5 Les émoluments prévus à l'article 9 LCCF sont les suivants:
-a) 150 francs par heure ou fraction d'heure et
+Art. 52) Les émoluments prévus à l'article 9 LCCF sont les suivants:
+a) 160 francs par heure et fraction d'heure et
 b) le montant des frais de déplacements et des autres frais effectifs.
 
 Contrôle interne
@@ -68,18 +72,24 @@ domaines de compétences, des méthodes et des mesures en matière
 d'organisation visant à protéger le patrimoine de l'Etat, à assurer une tenue
 exacte et fiable des livres comptables et à garantir le respect des normes
 légales.
+
+o
+
+FO 2006 N 98
+1)
+RSN 601.3
+2)
+er
+Teneur selon A du 6 décembre 2010 (FO 2010 N° 49) avec effet au 1 janvier 2011
+
+1
+
+601.50
 2
 
 Ils émettent notamment des directives, établissent des cahiers des charges et
 prennent toutes autres mesures nécessaires pour assurer le déroulement
 correct des procédures de travail.
-FO 2006 No 98
-1)
-RSN 601.3
-
-1
-
-601.50
 3
 
 Le CCF contrôle la fiabilité du système de contrôle interne. Il peut émettre luimême des directives, ou participer à leur élaboration.
@@ -147,19 +157,15 @@ Les entités concernées par le rapport sont également informées de la
 publication.
 Abrogation
 
-Art. 12 Les règlements suivants sont abrogés:
-– le règlement concernant l'inspection des finances de l'Etat, du 13 janvier
-19932);
-
-2)
-
 2
 
-FO 1993 N° 5
+Art. 12 Les règlements suivants sont abrogés:
 
 601.50
+– le règlement concernant l'inspection des finances de l'Etat, du 13 janvier
+19933);
 – Le règlement concernant la révision des comptes à l'Université, du 26 juin
-20033).
+20034).
 Entrée en vigueur
 
 Art. 13 Le présent arrêté entre en vigueur le 1er janvier 2007.
@@ -171,7 +177,9 @@ chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
+4)
 
+FO 1993 N° 5
 FO 2003 N° 49
 
 3
