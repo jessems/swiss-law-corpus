@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.08"
 title: "Règlement sur les émoluments de l’office cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176685/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31534"
 format: "pdf"
 ---
@@ -208,22 +208,19 @@ r) examen théorique de contrôle
 
 Art. 4 Echange obligatoire du permis
 Dès qu’une des mentions portées sur un permis de conduire ne correspond plus à la réalité, celui-ci doit être échangé.
-Art. 5 (8) Moniteurs et écoles de conduite
+Art. 5 (25) Moniteurs et écoles de conduite
 Emoluments pour moniteurs et écoles de conduite :
-a) (23)
-b) (23)
-c) (23)
-d) délivrance du permis de moniteur de conduite
+a) délivrance du permis de moniteur de conduite
 
 50 F
 
-e) inspection d’une école de conduite
+b) inspection d’une école de conduite
 
-180 F
+240 F
 
-f) inspection complémentaire (12)
+c) inspection complémentaire
 
-100 F
+140 F
 
 Chapitre II Véhicules
 Art. 6 (8) Cyclomoteurs
@@ -258,16 +255,14 @@ c) prolongation d’un permis ou d’un certificat international
 Art. 8 (15) Autorisation de circuler
 1 Emoluments pour autorisation de circuler :
 a) autorisation liée à un permis de circulation d’un véhicule spécial
-
-40 F
-
 b) autorisation spéciale pour circuler en dehors des heures légales ou avec un chargement hors norme selon le temps consacré
 c) supplément pour requête réceptionnée moins de 48 heures à l’avance
+2 Les émoluments de contrôle technique officiel, d’immatriculation et d’usage de plaques de contrôle sont perçus en sus.
 
+40 F
 80 à 500 F
 50 F
 
-2 Les émoluments de contrôle technique officiel, d’immatriculation et d’usage de plaques de contrôle sont perçus en sus.
 Art. 9 (8) Contrôle technique périodique
 1 Contrôle technique ou contrôle périodique officiel des véhicules (pesée éventuelle non comprise) :
 a) véhicules automobiles légers
@@ -276,15 +271,15 @@ a) véhicules automobiles légers
 
 b) remorques légères
 
-50 F
+70 F
 
-c) véhicules automobiles lourds
+c) véhicules automobiles lourds et semi-remorques lourdes
 
-190 F (18)
+210 F
 
 d) remorques lourdes
 
-125 F (18)
+140 F
 
 e) motocycles, motocycles légers et véhicules à 3 roues
 de la catégorie pour motocycles
@@ -293,15 +288,15 @@ de la catégorie pour motocycles
 
 f) remorques pour motocycles
 
-25 F
+50 F
 
-g) tracteurs et autres véhicules agricoles
+g) tracteurs et autres véhicules agricoles, chariots à moteur et de travail légers
 
 50 F
 
 h) cyclomoteurs
 
-25 F
+30 F(25)
 
 2 Contrôle technique partiel d’un véhicule automobile ou d’une remorque :
 a) véhicules automobiles légers
@@ -310,23 +305,23 @@ a) véhicules automobiles légers
 
 b) remorques légères
 
-25 F
+35 F
 
 c) véhicules automobiles lourds
 
-75 F(12)
+75 F
 
 d) remorques lourdes
 
-60 F(18)
+75 F
 
-e) motocycles, motocycles légers, cyclomoteurs et véhicules à 3 roues de la catégorie pour motocycles
+e) motocycles, motocycles légers, remorques pour motocycles, cyclomoteurs et véhicules à 3 roues de la catégorie pour motocycles
 
-25 F
+30 F
 
-f) tracteurs et autres véhicules agricoles
+f) tracteurs et autres véhicules agricoles, chariots à moteur et de travail légers
 
-25 F
+30 F(25)
 
 3 Contrôle technique ou contrôle périodique de véhicules immatriculés au nom des TPG et effectués dans leurs locaux :
 a) véhicules lourds
@@ -343,40 +338,46 @@ c) contrôle partiel véhicules lourds
 
 d) contrôle partiel véhicules légers 35 F(20)
 
-Art. 10 Expertise spéciale et contrôle technique sur demande
+Art. 10(25) Expertise spéciale et contrôle technique sur demande
 1 Contrôle précédant l’immatriculation d’un véhicule muni d’un certificat de conformité de l’UE ou dont le détenteur bénéficie de privilèges et d’immunités diplomatiques :
-a) véhicules légers 150 F (23)
-b) véhicules lourds 200 F (12)
+a) véhicules légers 150 F
+b) véhicules lourds 200 F
 2 Expertise spéciale et contrôle technique effectués sur demande :
 a) véhicules automobiles légers :
 1° non homologués
 
-200 F (18)
+200 F
 
-2° sans bordereau type
+2° neufs, homologués
 
-200 F (18)
+150 F
 
-b) véhicules automobiles lourds :
+b) véhicules automobiles lourds et semi-remorques lourdes :
 1° non homologués
-2° sans bordereau type
 
-500 F (18)
 500 F
+
+2° neufs, homologués
+
+320 F
 
 c) motocycles, motocycles légers, cyclomoteurs et véhicules à 3 roues de la catégorie des motocycles :
 1° non homologués
-2° sans bordereau type
 
-200 F (18)
 200 F
+
+2° neufs, homologués
+
+150 F
 
 d) tracteurs et autres véhicules agricoles :
 1° non homologués
-2° sans bordereau type
 
-400 F (18)
 400 F
+
+2° neufs, homologués
+
+150 F
 
 e) remorques légères :
 inférieures à 750 kg
@@ -386,48 +387,41 @@ inférieures à 750 kg
 supérieures à 750 kg :
 1° non homologuées
 
-200 F (18)
-
-2° sans bordereau type
-
 200 F
 
+2° neuves, homologuées
+
+150 F
+
 f) remorques lourdes :
-
-g)
-
 1° non homologuées
 
-500 F (18)
+500 F
 
-2° sans bordereau type
+2° neuves, homologuées
 
-500 F (18)
+270 F
 
-remorques pour motocycles :
+g) remorques pour motocycles :
+
 1° non homologuées
-
-100 F (18)
-
-2° sans bordereau type
 
 100 F
 
-h)
+2° neuves, homologuées
 
-contrôle du bruit des véhicules non homologués
+100 F
 
-220 F (18)
+h) contrôle du bruit des véhicules non homologués
 
-i)
+220 F
 
-contrôle du bruit à l’arrêt des véhicules d’importation directe
+i) contrôle du bruit à l’arrêt des véhicules d’importation directe
 
-100 F (12)
+100 F
 
-3 Ces émoluments sont perçus en sus des émoluments d’immatriculation. (12)
-4 Lorsqu’un contrôle technique officiel est effectué à la demande d’un détenteur, les émoluments prévus à l’article 9, alinéa 1, sont perçus. (12)
-5 Les expertises techniques sur mandat spécial, judiciaire ou non, sont facturées au tarif par heure de 160 F (18)
+3 Ces émoluments sont perçus en sus des émoluments d’immatriculation.
+4 Les expertises techniques sur mandat spécial, judiciaire ou non, sont facturées au tarif par heure de 180 F
 
 Art. 11(9) Immatriculation
 1 Délivrance des plaques de contrôle, avec changement de numéro de plaques, transfert de celles-ci d’un véhicule sur un autre, changement de détenteur ou immatriculation
@@ -506,33 +500,27 @@ Art. 14 Reprise de plaques déposées
 2 Celles-ci sont gardées en dépôt pendant une année au plus.
 Art. 15(12) Contrôle des taxis et taximètres
 a) contrôle technique annuel des taxis, contrôle du compteur non compris
-
-70 F
-
 b) contrôle du compteur horokilométrique (taximètre)
 
-40 F
+70 F
+70 F(25)
 
-Art. 16(8) Préavis technique
+Art. 16(25) Préavis technique
+Examen de plan de construction ou de transformation de véhicule, par heure 180 F
 
-Examen de plan de construction ou de transformation de véhicule, par heure 160 F (18)
+Art. 17(25) Supplément pour déplacement et intervention sur place
+a) contrôle technique officiel ou expertise effectués en dehors des locaux de l'office cantonal des automobiles et de la navigation, par déplacement
 
-Art. 17(12) Supplément pour déplacement et intervention sur place
-a) contrôle technique officiel ou expertise effectués en dehors des locaux de l’office cantonal des automobiles et de la navigation (22), par déplacement
-
-85 F
+125 F
 
 b) contrôle périodique de véhicules agricoles et de véhicules de chantier, par déplacement et par véhicule
 
 15 F
 
-c) contrôle des installations techniques et des locaux d’une entreprise en relation avec l’attribution, la titularité ou le maintien de plaques professionnelles ou d’essais
-
-180 F
-
+c) contrôle des installations techniques et des locaux d'une entreprise en relation avec l'attribution, la titularité ou le maintien de plaques professionnelles 240 F
 d) inspection ou enquête locale complémentaire
 
-100 F
+140 F
 
 Art. 18(8) Confirmation de validité de signature
 Confirmation de la validité d’une signature apposée sur un rapport d’expertise (formule 13.20A) et destinée à être utilisée dans un autre canton, pour la première mise en
@@ -592,65 +580,63 @@ Chapitre V Fourrière et séquestre
 Art. 24 Véhicules mis en fourrière ou séquestrés, frais de garde
 1 a) mise en fourrière, saisie ou séquestre
 
-120 F
+220 F (25)
 
 b) mise en fourrière, saisie ou séquestre d’un cyclomoteur ou cycle
 
-40 F
+50 F(25)
 
 c) mise en fourrière d’un cyclomoteur non conforme
 
-80 F
+100 F (25)
 
 d) frais de garde, par jour, dès le 4 e jour à compter de la date de mise en fourrière :
-1° autocars, camions et remorques lourdes
+1° véhicules lourds
 
-50 F
+60 F
 
-2° voitures et remorques légères
+2° véhicules légers
 
-20 F
+25 F
 
 3° motocycles
 
-10 F
+15 F
 
 4° cyclomoteurs et cycles
-
-3F
-
 e) abandon d'un véhicule en mains de l'autorité, outre les frais effectifs payés au déconstructeur
 
-50 F(16)
+5 F(25)
+75 F(25)
 
 f) démontage, vérifications, abandon d’un cyclomoteur non-conforme, en fonction du temps consacré 50 à 100 F (12)
 2 L’Etat ne répond des dommages survenus à des véhicules stationnés dans les locaux de la fourrière que dans les limites de la loi sur la responsabilité de l’Etat et des communes, du
 24 février 1989.(3)
 3 Frais de garde pour véhicules en fourrière suite à décision judiciaire, par trimestre ou fraction de trimestre :
-1° autocars, camions et remorques 500 F
-2° voitures et remorques légères
+1° véhicules lourds
 
-200 F
+750 F
+
+2° véhicules légers
+
+300 F
 
 3° motocycles
 
-100 F
+150 F
 
-4° cyclomoteurs et cycles (8)
-
-30 F
-
+4° cyclomoteurs et cycles 50 F(25)
 4 Les émoluments de la lettre d sont applicables dès le lendemain de la décision de levée du séquestre ou de la saisie par l’autorité judiciaire compétente. (9)
 
 Titre III(1) Navigation
 Chapitre I Conducteurs
 Art. 25(2) Permis de conduire
-a) forfait pour l'obtention d'un permis de conduire comprenant les frais de dossier pour l'enregistrement de la demande, le manuel « Naviguer dans les eaux suisses »,
-l'examen théorique, un maximum de 2 répétitions en cas d'échec, la délivrance du permis de conduire ainsi que les changements d'état civil et d'adresse
-
-145 F (20)
-
+a) forfait pour l'obtention d'un permis de conduire, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, un maximum de 2 répétitions
+en cas d'échec, la délivrance du permis de conduire ainsi que les changements d'état civil et d'adresse
 b) il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
+
+145 F (25)
+
 1° pour les bateaux de la catégorie A
 
 120 F
@@ -695,18 +681,18 @@ c) établissement d’un permis de conduire en échange d’un permis d’un aut
 
 90 F
 
-d) délivrance d’un permis de conduire suisse au vu d’un permis de conduire étranger, y compris la remise du manuel « Naviguer dans les eaux suisses »
+d) délivrance d'un permis de conduire suisse au vu d'un permis de conduire étranger
 
-110 F
+110 F (25)
 
 e) autorisation de subir un examen dans un autre canton
 
 30 F
 
 f) les candidats au bénéfice d’une autorisation de leur canton de domicile de subir l’examen dans le canton de Genève doivent s’acquitter de l’émolument suivant :
-1° examen théorique, y compris 2 répétitions et le manuel « Naviguer dans les eaux suisses »
+1° examen théorique, y compris 2 répétitions
 
-50 F
+50 F(25)
 
 2° examen pratique :
 2.1° pour les bateaux des catégories A, D et D1, par catégorie et par examen
@@ -723,9 +709,9 @@ a) forfait comprenant la délivrance d’un permis de navigation, les changement
 
 95 F(20)
 
-b) remise en vigueur, sans modification, d’un permis de navigation annulé
+b) remise en vigueur, sans modification, d'un permis de navigation annulé
 
-25 F
+30 F(25)
 
 c) autorisation pour bateau ayant son lieu de stationnement à l’étranger
 
@@ -741,6 +727,9 @@ e) autres autorisations
 
 Art. 28(8) Contrôles et expertises
 a) mesure du bruit, de la pollution, de la stabilité, essais divers, selon le genre de bateau, le temps consacré et les appareils utilisés, par heure
+
+120 F (16)
+
 b) expertise complète d’un bateau sur réquisition comprenant : recherches, établissement d’un rapport, de plans, de documentation, photographie, selon le temps
 consacré et les fournitures utilisées
 
@@ -767,11 +756,6 @@ e) bateaux servant au transport professionnel de personnes ou de marchandises, b
 
 Art. 30(2)
 Art. 31(8) Plaques
-
-120 F (16)
-50 à
-1 000 F
-
 a) remise ou échange de plaques de contrôle autocollantes :
 1° la paire
 
@@ -782,12 +766,13 @@ a) remise ou échange de plaques de contrôle autocollantes :
 40 F
 
 b) émolument d’usage des plaques de contrôle professionnelles
-
-150 F
-
 c) supplément pour l'attribution d'un numéro de signe distinctif choisi par le détenteur, pour autant que le numéro ne soit pas déjà attribué
 
+150 F
 300 F (17)
+
+50 à
+1 000 F
 
 Chapitre III Autorisations et divers
 Art. 32(8) Autorisations, enquêtes et homologations
@@ -877,7 +862,6 @@ Art. 41(8) Examen individuel
 Examen théorique individuel 100 F
 
 Art. 42(8) Retard et absence à l’examen
-
 1 Absence d’un candidat :
 a) à l’examen théorique
 
@@ -889,6 +873,7 @@ d’aptitude, un examen théorique ou pratique ou une course de contrôle ne se 
 ou le test ne peut avoir lieu, l’émolument reste dû à l’office cantonal des automobiles et de la navigation(22).(12)
 Art. 43 Contrôles techniques et inspections successifs
 Les émoluments sont perçus lors de chaque contrôle technique ou inspection, également en cas de renvoi.
+
 Art. 44(12) Absence à un contrôle ou à une inspection
 1 Lorsque sans excuse valable, parvenue à l’autorité au moins 2 jours ouvrables (48 heures) à l’avance, un véhicule ou un bateau n’est pas présenté à un contrôle technique ou à une
 inspection, malgré une convocation ou un rendez-vous, ou encore qu’il s’est présenté avec un retard tel que le contrôle ou l’inspection ne peut avoir lieu, l’émolument reste néanmoins
@@ -955,19 +940,14 @@ f) authentification d’un document
 
 30 F
 
-g) abonnement forfaitaire annuel pour la fourniture de renseignements téléphoniques aux compagnies d’assurances, professionnels de la branche, institutions bancaires,
-permanences juridiques et agents de renseignements, selon contrat et tranches :
+g) abonnement forfaitaire pour la fourniture de renseignements, selon tranches :
 1° jusqu’à 100 renseignements
 
-75 F
+200 F
 
 2° jusqu’à 500 renseignements
 
-250 F
-
-3° plus de 500 renseignements
-
-500 F
+750 F (25)
 
 h) travaux de développements informatiques, par personne et par heure
 
@@ -986,16 +966,19 @@ Le département est autorisé à vendre, aux prix fixés par l’autorité comp�
 Art. 53A(2) Modalité de perception
 1 Les émoluments et frais décidés en application du présent règlement sont payables au comptant ou peuvent faire l’objet d’une facture et sont alors exigibles à 30 jours. Lors de l’envoi
 d’un rappel en recommandé, un supplément de 10 F est perçu.(12)
-
 2 Les factures, décomptes ou autres documents comptables, les rappels d’échéance adressés aux intéressés avec sommation de payer, y compris les enregistrements y relatifs sur
 des supports de données ou d’image, sont assimilés à un jugement exécutoire conformément à l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 53B(20) Réclamation – Recours
-1 A l'exclusion des décisions fondées sur l'article 48 qui sont définitives et celles qui sont fondées sur les articles 22, 23, 34 et 35 qui doivent faire l'objet d'un recours auprès du Tribunal
-administratif dans le délai imparti dans la décision, les décisions prises en application du présent règlement peuvent faire l'objet d'une réclamation écrite auprès du service notificateur
-dans les 30 jours.
-2 Les décisions sur réclamation peuvent faire l'objet d'un recours auprès du Tribunal administratif dans les 30 jours à compter de la notification de la décision attaquée.
+1 A l'exclusion des décisions fondées sur l'article 48 qui sont définitives et celles qui sont fondées sur les articles 22, 23, 34 et 35 qui doivent faire l'objet d'un recours auprès de la
+chambre administrative de la Cour de justice(26) dans le délai imparti dans la décision, les décisions prises en application du présent règlement peuvent faire l'objet d'une réclamation
+écrite auprès du service notificateur dans les 30 jours.
+2 Les décisions sur réclamation peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (26) dans les 30 jours à compter de la notification de la
+décision attaquée.
+Art. 53C(25) Prescription
+La perception et le remboursement d'émolument se prescrivent dans un délai de 5 ans, non compris l'année courante.
 
 Titre V Délégation de pouvoir
+
 Art. 54(8) Adaptation du montant des émoluments
 1 Le département est autorisé à adapter partiellement ou totalement le montant des émoluments selon l’indice genevois des prix à la consommation. L’adaptation ne peut dépasser la
 moitié du montant fixé pour chaque émolument.
@@ -1087,6 +1070,9 @@ a. : 26/g, 38
 23. n.t. : 2/b, 2/d 6°, 2/d 8°, 2/d 11°, 3/m 2.2, 3/m 2.3, 3/p, 10/1a;
 a. : 5/a, 5/b, 5/c
 24. n.t. : rectification selon 7C/1, B 2 05 (1)
+25. n. : 53C;
+n.t. : 5, 9/1, 9/2, 10, 15/b, 16, 17, 24/1a, 24/1b, 24/1c, 24/1d, 24/1e, 24/3, 25/a, 26/d, 26/f 1°, 27/b, 52/g
+26. n.t. : rectification selon 7C/1, B 2 05 (53B/1, 53B/2)
 
 18.09.1989
 11.10.1989
@@ -1151,7 +1137,13 @@ a. : 5/a, 5/b, 5/c
 01.09.2009
 
 18.05.2010
+15.12.2010
 
 18.05.2010
+01.01.2011
 
-Modifications et commentaires :
+01.01.2011
+
+01.01.2011
+
+Modifications et commentaire :
