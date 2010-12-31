@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49563/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49567/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006
-1.7.2009
+1.1.2011
 
 1
 
@@ -78,6 +78,8 @@ penali
 Parificazione dei
 sessi
 
+4 1)
+
 Art. 4a 2)
 1
 Manifestazioni su suolo pubblico necessitano di un'autorizzazione del
@@ -94,28 +96,17 @@ della Confederazione e del Cantone.
 2
 Le multe possono essere inflitte solo sulla base di esplicite comminatorie
 di sanzioni penali previste dalla legge.
-3
-Il procedimento è regolato dalle prescrizioni sulla procedura del diritto
-penale amministrativo dei comuni. 5)
+3 5)
+Le disposizioni generali valide per il diritto penale cantonale si applicano per analogia anche alle disposizioni penali dei comuni.
+4 6)
+La procedura si conforma alla legge d'applicazione del Codice di
+diritto processuale penale svizzero 7).
 1
 
-Art. 5a 6)
+Art. 5a 8)
 Le designazioni di persone, funzioni e professioni contenute nella
 presente legge si riferiscono ad entrambi i sessi, se dal senso delle legge
 non risulta altrimenti.
-
-II.
-I. Disposizioni
-generali
-
-4 1)
-
-Organi comunali
-
-Art. 6 7)
-1
-Gli aventi diritto di voto costituiscono nel loro complesso il supremo organo comunale. Essi esercitano i loro diritti nell'assemblea comunale o,
-per quanto previsto dallo statuto comunale, con la votazione per urna.
 
 1) Abrogazione
 
@@ -126,22 +117,32 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Numerazione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-5) Vedi specialmente gli art. 177 sgg. LGP, CSC 350.000
-6) Introduzione giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413;
+5) Testo giusta numero 3 dell'appendice LACPP, FUC 2010, 2461; entrato in
+vigore il 1° gennaio 2011
+6) Introduzione giusta numero 3 dell'appendice LACPP, FUC 2010, 2461; entrata
+in vigore il 1° gennaio 2011
+7) CSC 350.100
+8) Introduzione giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413;
 PGC 1999/2000, 939
-7) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
-posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 2
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
+II.
+
 175.050
 
-2
+Organi comunali
 
+Art. 6 1)
+1
+Gli aventi diritto di voto costituiscono nel loro complesso il supremo or- I. Disposizioni
+gano comunale. Essi esercitano i loro diritti nell'assemblea comunale o, generali
+per quanto previsto dallo statuto comunale, con la votazione per urna.
+2
 Gli altri organi ordinari del comune sono il municipio (la sovrastanza) e
 la commissione della gestione. I comuni possono prevedere organi comunali supplementari.
 3
@@ -151,10 +152,10 @@ nelle competenze dell'assemblea comunale, a un parlamento comunale;
 b) sostituire le decisioni dell'assemblea comunale con la votazione per
 urna e le attribuire le deliberazioni dell'assemblea comunale ad un
 parlamento comunale.
-Art. 7 1)
+Art. 7 2)
 Per il diritto di voto in affari comunali fa stato la legge cantonale sui diritti II. Diritto al voto
 politici.
-Art. 8 2)
+Art. 8 3)
 1
 Nell'assemblea comunale o con votazione per urna viene deciso su tutte III. Assemblea
 e votale questioni che secondo la legislazione comunale o cantonale devono es- comunale
@@ -163,39 +164,38 @@ sere sottoposte alla totalità degli aventi diritto di voto.
 1. In generale
 2
 Ogni assemblea comunale regolarmente convocata delibera validamente.
-Art. 9 3)
+Art. 9 4)
 Nei comuni senza parlamento comunale non possono essere sottratte 2. Competenze
 trasferibili
 all'assemblea comunale o alla votazione per urna le seguenti competenze: non
 a) Comuni senza
-parlamento
-a) l'elezione del municipio (della sovrastanza) e della commissione della
+a) l'elezione del municipio (della sovrastanza) e della commissione della parlamento
 comunale
 gestione;
-b) l'accettazione e la modifica dello statuto e delle leggi comunali, fatta
-eccezione delle relative disposizioni di esecuzione;
-c) l'approvazione del preventivo e del conto d'esercizio, nonché la determinazione del tasso delle imposte;
-d) l'accensione di nuovi prestiti obbligazionari e la prestazione di fideiussioni;
-e) l'acquisizione, l'alienazione e la costituzione in pegno di proprietà
-fondiarie, così come la concessione e il riscatto di servitù e di oneri
-fondiari; per disposizioni di diritto reale di natura secondaria e per
 1) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-2) Testo e introduzione del capoverso 2 giusta DGC del 7 dic. 2005; M del 6 set.
+2) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
+
+posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
+3) Testo e introduzione del capoverso 2 giusta DGC del 7 dic. 2005; M del 6 set.
 
 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006
-3) Testo della nota marginale e delle lettere a ed e, nonché introduzione delle
+4) Testo della nota marginale e delle lettere a ed e, nonché introduzione delle
 lettere i e k giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posti in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.7.2009
+1.1.2011
 
 3
 
 175.050
 
 Legge sui comuni
+b)
+c)
+d)
+e)
 
 f)
 
@@ -209,6 +209,13 @@ b) Comuni con
 parlamento
 comunale
 
+l'accettazione e la modifica dello statuto e delle leggi comunali, fatta
+eccezione delle relative disposizioni di esecuzione;
+l'approvazione del preventivo e del conto d'esercizio, nonché la determinazione del tasso delle imposte;
+l'accensione di nuovi prestiti obbligazionari e la prestazione di fideiussioni;
+l'acquisizione, l'alienazione e la costituzione in pegno di proprietà
+fondiarie, così come la concessione e il riscatto di servitù e di oneri
+fondiari; per disposizioni di diritto reale di natura secondaria e per
 rettifiche di confine, nonché per misure nel quadro della politica fondiaria e delle aree edificabili dei comuni può essere dichiarato(a)
 competente il municipio (la sovrastanza);
 1)il rilascio e la modifica sostanziale di concessioni di sfruttamento
@@ -231,13 +238,7 @@ degli aventi diritto di voto delle frazioni;
 b) 4)l'accettazione e la modifica dello statuto comunale;
 c) l'autorizzazione di spese che superano un importo da stabilire nella
 legislazione comunale;
-d) 5)il rilascio e la modifica sostanziale di concessioni di sfruttamento
-idrico, la costituzione di altri speciali diritti di congodimento con una
-durata di oltre 30 anni, nonché l'esercizio del diritto di riversione nel
-quadro della legislazione sul diritto delle acque; 6)
-e) la decisione sulla creazione di una corporazione comunale o
-regionale o sulla relativa adesione;
-f) la decisione relativa all'aggregazione con altri comuni.
+
 1) Testo giusta art. 80 legge sui diritti d'acqua; CSC 810.100
 2) Cfr. specialmente la legge cantonale sui diritti d'acqua, CSC 810.100, e il
 
@@ -248,36 +249,42 @@ delle lettere e-f, nonché del capoverso 2 giusta DGC del 7 dic. 2005; M del
 6 set. 2005, 997; PGC 2005/2006, 749; posti in vigore il 1° lug. 2006 con DG
 del 23 mag. 2006
 4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-5) Testo giusta art. 80 legge sui diritti d'acqua; CSC 810.100
-6) Cfr. specialmente la legge cantonale sui diritti d'acqua, CSC 810.100, e il
-regolamento d'applicazione. CSC 810.110
 
 4
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
 175.050
 
+1)il rilascio e la modifica sostanziale di concessioni di sfruttamento
+idrico, la costituzione di altri speciali diritti di congodimento con una
+durata di oltre 30 anni, nonché l'esercizio del diritto di riversione nel
+quadro della legislazione sul diritto delle acque; 2)
+e) la decisione sulla creazione di una corporazione comunale o
+regionale o sulla relativa adesione;
+f) la decisione relativa all'aggregazione con altri comuni.
 2
 Leggi comunali, preventivo, tasso d'imposta e rendiconto annuale,
 nonché gli affari secondo l'articolo 9 lettera e vanno sottoposti a referendum facoltativo o obbligatorio.
 
+d)
+
 Art. 11
-1 1)
+1 3)
 Il diritto d'iniziativa, di presentare proposte e quello di petizione nel 3. Diritti politici
-comune sono garantiti a norma della legge cantonale sui diritti politici 2).
+comune sono garantiti a norma della legge cantonale sui diritti politici 4).
 2
 Nell'assemblea comunale ogni avente diritto di voto può chiedere ragguagli al municipio (alla sovrastanza) sullo stadio e l'evasione di una pratica comunale. Il ragguaglio va fornito al più tardi nella susseguente assemblea comunale. Questo può essere rinviato se vi si oppongono importanti interessi del comune o di terzi.
-3 3)
+3 5)
 Il comune informa periodicamente ed adeguatamente la popolazione in
 merito alla propria attività.
 Art. 12
-1 4)
+1 6)
 La procedura per la votazione in affari comunali è regolata dalla le- 4. Procedura
 gislazione comunale. Sussidiariamente valgono le prescrizioni della legge
-cantonale sui diritti politici. 5)
+cantonale sui diritti politici. 7)
 2
 Si possono prendere decisioni soltanto su pratiche figuranti nell'ordine
 del giorno, che è da inviare almeno cinque giorni prima dell'assemblea comunale.
@@ -285,40 +292,37 @@ Art. 13
 1
 Una risoluzione dell'assemblea comunale o adottata in votazione per 5. Riesame
 urna può sempre essere riproposta. Sono riservati diritti di terzi.
-2
-Prima della decorrenza di un anno dall'entrata in vigore di una decisione,
-si deve entrare nel merito di una domanda di riesame solo se ciò viene deciso dalla maggioranza di due terzi dei votanti.
-Art. 14
-1
-II municipio (la sovrastanza) è l'autorità amministrativa e poliziana del IV. Municipio
-(sovrastanza)
-comune.
-1. Competenze,
-composizione
+1) Testo giusta art. 80 legge sui diritti d'acqua; CSC 810.100
+2) Cfr. specialmente la legge cantonale sui diritti d'acqua, CSC 810.100, e il
 
-1) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
+regolamento d'applicazione. CSC 810.110
+3) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-2) CSC 150.100
-3) Introduzione
+4) CSC 150.100
+5) Introduzione
 
 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° gen. 2006 con DG del 23 mag. 2006
-4) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
+6) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-5) CSC 150.100
-1.7.2009
+7) CSC 150.100
+1.1.2011
 
 5
 
 175.050
 
 Legge sui comuni
-Esso(a) ha tutte le competenze che non sono attribuite a un altro organo
-dal diritto federale o cantonale, dallo statuto o dalla legislazione comunale.
-3 1)
-Esso(a) si compone di regola di almeno cinque membri.
+Prima della decorrenza di un anno dall'entrata in vigore di una decisione,
+si deve entrare nel merito di una domanda di riesame solo se ciò viene deciso dalla maggioranza di due terzi dei votanti.
+
 2
+
+IV. Municipio
+(sovrastanza)
+1. Competenze,
+composizione
 
 2. Rappresentanza del comune
 di fronte a terzi
@@ -333,8 +337,15 @@ competenze
 VI. Organi di
 revisione
 
-VII. Votazioni ed
-elezioni
+Art. 14
+II municipio (la sovrastanza) è l'autorità amministrativa e poliziana del
+comune.
+2
+Esso(a) ha tutte le competenze che non sono attribuite a un altro organo
+dal diritto federale o cantonale, dallo statuto o dalla legislazione comunale.
+3 1)
+Esso(a) si compone di regola di almeno cinque membri.
+1
 
 Art. 15
 1
@@ -357,9 +368,6 @@ rapporto scritto e formulare delle proposte.
 2
 Per la revisione dei conti e della gestione il comune può inoltre
 incaricare l'Ispettorato cantonale dei comuni 4) o esperti privati.
-Art. 19
-In votazioni ed elezioni che vengono indette dal municipio (dalla sovrastanza), da speciali autorità, da una commissione o da una delegazione,
-ogni membro è obbligato ad esprimere il voto. Sono riservate le disposizioni sulla ricusa.
 
 1) Introduzione
 
@@ -373,13 +381,17 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 6
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
-Art.
-
 175.050
+
+Art. 19
+In votazioni ed elezioni che vengono indette dal municipio (dalla sovra- VII. Votazioni ed
+stanza), da speciali autorità, da una commissione o da una delegazione, elezioni
+ogni membro è obbligato ad esprimere il voto. Sono riservate le disposizioni sulla ricusa.
+Art.
 
 20 1)
 
@@ -409,12 +421,6 @@ I membri della commissione della gestione devono ricusarsi durante la
 verifica della contabilità e della gestione, di un'autorità, di una commissione o di un ufficio pubblico a cui loro stessi, oppure una persona che si
 trova con loro in stato di esclusione ai sensi dell'articolo 22,
 appartengono.
-Art. 24
-La responsabilità degli organi comunali per danni da essi cagionati XII. Responsabidegli organi
-nell'esercizio delle loro funzioni ufficiali è regolata dalla legge cantonale lità
-comunali
-sulla responsabilità delle autorità, dei funzionari e delle corporazioni di
-diritto pubblico. 5)
 
 1) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 2) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
@@ -426,13 +432,19 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-5) CSC 170.050
-
-1.7.2009
+1.1.2011
 
 7
 
 175.050
+
+Legge sui comuni
+3 1)
+In ambito giudiziario la ricusa si conforma alle disposizioni della legge
+sulla giustizia amministrativa 2).
+
+XII. Responsabilità degli organi
+comunali
 
 XIII. Protocolli
 1. Redazione
@@ -440,14 +452,17 @@ XIII. Protocolli
 2. Presa in
 visione
 
-Legge sui comuni
-
+Art. 24
+La responsabilità degli organi comunali per danni da essi cagionati
+nell'esercizio delle loro funzioni ufficiali è regolata dalla legge cantonale
+sulla responsabilità delle autorità, dei funzionari e delle corporazioni di
+diritto pubblico. 3)
 Art. 25
 Nell'assemblea comunale, nel municipio (sovrastanza) ed in ogni altra
 autorità comunale devono essere redatti protocolli separati dai quali risultino almeno gli estremi delle risoluzioni ed il risultato delle elezioni. I medesimi devono essere firmati dal protocollista, e, dopo l'approvazione, da
 chi ha presieduto.
 Art. 26
-1 1)
+1 4)
 I protocolli dell'assemblea comunale e quelli delle pubbliche sedute
 del parlamento comunale possono essere presi in visione da ogni avente
 diritto di voto.
@@ -460,41 +475,42 @@ Al diritto di presa in visione dei protocolli può essere dato seguito mediante 
 III.
 I. Consistenza
 
-II. Proprietà
-
-III. Amministrazione
-
 Proprietà e amministrazione del patrimonio comunale
 
-Art. 27 2)
+Art. 27 5)
 Il patrimonio del Comune è composto:
 a) dalle cose destinate all'uso pubblico;
 b) dai beni amministrativi;
 c) dal patrimonio di congodimento;
 d) dai beni finanziari;
-Art. 28
-La proprietà del patrimonio comunale spetta al comune politico, fatta riserva dell'articolo 79.
-Art. 29 3)
-1
-Il comune provvede ad una buona amministrazione del suo patrimonio
-secondo i riconosciuti principi del bilancio.
-2
-Il conto delle giacenze deve essere collocato su basi solide mediante riserve secondo il piano di ammortamento.
 
-1) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
+1) Introduzione giusta numero 3 dell'appendice LOG, FUC 2010, 2598; entrata in
+
+vigore il 1° gennaio 2011
+2) CSC 370.100
+3) CSC 170.050
+4) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 8
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
 175.050
 
+Art. 28
+La proprietà del patrimonio comunale spetta al comune politico, fatta ri- II. Proprietà
+serva dell'articolo 79.
+Art. 29 1)
+1
+Il comune provvede ad una buona amministrazione del suo patrimonio III. Amministrazione
+secondo i riconosciuti principi del bilancio.
+2
+Il conto delle giacenze deve essere collocato su basi solide mediante riserve secondo il piano di ammortamento.
 Art. 30
 1
 Il patrimonio di congodimento del comune è destinato, a seconda delle IV. Patrimonio di
@@ -513,56 +529,45 @@ pascoli in
 capi di bestiame che l'avente diritto ha svernato con foraggio raccolto in dei
 particolare
 territorio comunale.
-2 1)
+2 2)
 Se vi sono pascoli per un maggior numero di capi, il comune adotta
 una regolamentazione del diritto di congodimento adeguata alla propria
 situazione.
 Art.
 
-32 2)
+32 3)
 
 Art. 33
-1 3)
+1 4)
 Per la concessione dei congodimenti il comune riscuote le relative 4. Tasse di
 congodimento e
 tasse o fitti.
 contributi alle
-2 4)
+2 5)
 I cittadini e i domiciliati sono parificati per quanto riguarda l'ammon- spese
 tare delle tasse di congodimento.
 3
-... 5)
-4
 ... 6)
+4
+... 7)
 5
 Per i godimenti effettivamente tratti il comune può inoltre prelevare dagli
 aventi diritto un'adeguata partecipazione alle spese.
-Art. 34
-Le proprietà fondiarie che appartengono al patrimonio di congodimento 5. Alienazione
-del comune non devono essere alienate se con ciò vengono notevolmente
-limitati nel loro complesso i congodimenti pubblici dello stesso genere.
-2
-Sono escluse da queste limitazioni le alienazioni effettuate per l'adempimento di compiti pubblici o per la costruzione di opere che rientrano nel
-pubblico interesse.
-1
-
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-2) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.7.2009
+1.1.2011
 
 9
 
 175.050
 
-Legge sui comuni
-3 1)
-Le decisioni, per le quali è richiesto il consenso del comune patriziale
-ai sensi dell'articolo 81 lettera d, possono essere iscritte a registro fondiario solo 30 giorni dopo l'avvenuta approvazione.
+5. Alienazione
 
 6. Diritti di
 congodimento
@@ -571,6 +576,19 @@ permanenti
 7. Costituzione in
 pegno
 
+Legge sui comuni
+
+Art. 34
+1
+Le proprietà fondiarie che appartengono al patrimonio di congodimento
+del comune non devono essere alienate se con ciò vengono notevolmente
+limitati nel loro complesso i congodimenti pubblici dello stesso genere.
+2
+Sono escluse da queste limitazioni le alienazioni effettuate per l'adempimento di compiti pubblici o per la costruzione di opere che rientrano nel
+pubblico interesse.
+3 1)
+Le decisioni, per le quali è richiesto il consenso del comune patriziale
+ai sensi dell'articolo 81 lettera d, possono essere iscritte a registro fondiario solo 30 giorni dopo l'avvenuta approvazione.
 Art. 35
 All'alienazione è parificata la costituzione di diritti di superficie e di sorgente, nonché di altri diritti di congodimento reali o personali della durata
 di 30 o più anni.
@@ -601,8 +619,6 @@ agricole nell'abitato.
 Dal conto dei ricavi dalle vendite di terreno si possono prelevare mezzi
 mezzi che provengono dall'alienazione di patrimoni di congodimento del
 comune patriziale o per i quali è necessario il consenso del comune patriziale secondo l'articolo 81 lettera d, solo in base ad una decisione concorde dei competenti organi dei comuni politico e patriziale.
-3
-Il conto dei ricavi delle vendite di terreno viene amministrato dal comune politico.
 
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
@@ -614,13 +630,16 @@ Il conto dei ricavi delle vendite di terreno viene amministrato dal comune polit
 
 10
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
-IV.
-
 175.050
+
+3
+Il conto dei ricavi delle vendite di terreno viene amministrato dal comune politico.
+
+IV.
 
 Lavoro comunitario, imposte e altre contribuzioni
 
@@ -655,7 +674,7 @@ mune.
 5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.7.2009
+1.1.2011
 
 11
 
@@ -740,7 +759,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 
 12
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -789,7 +808,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 del 23 mag. 2006
 5) Introduzione
 
-1.7.2009
+1.1.2011
 
 13
 
@@ -852,7 +871,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 14
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -903,7 +922,7 @@ La corporazione e i comuni compartecipanti devono essere sentiti preventivamente
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 3) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.7.2009
+1.1.2011
 
 15
 
@@ -981,7 +1000,7 @@ del 23 mag. 2006
 
 16
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -1044,7 +1063,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
-1.7.2009
+1.1.2011
 
 17
 
@@ -1114,7 +1133,7 @@ del municipio (della sovrastanza). Esso(a) decide in prima istanza su ricorsi av
 
 18
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -1174,7 +1193,7 @@ stabilisca norme speciali.
 2006, FUC 3404; entrato in vigore il 1° gen. 2007
 5) Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
 
-1.7.2009
+1.1.2011
 
 19
 
@@ -1228,7 +1247,7 @@ menti e ai servizi, CSC 170.340, la competenza per l'approvazione dell'emanazion
 
 20
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -1281,7 +1300,7 @@ giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° gen. 2006 con DG del 23 mag. 2006
 2) Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC
 2005/2006, 749; posta in vigore il 1° gen. 2006 con DG del 23 mag. 2006
-1.7.2009
+1.1.2011
 
 21
 
@@ -1355,7 +1374,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 22
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -1413,7 +1432,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 2006, FUC 3404; entrato in vigore il 1° gen. 2007
 7) Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
 posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
-1.7.2009
+1.1.2011
 
 23
 
@@ -1482,7 +1501,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 24
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
@@ -1541,7 +1560,7 @@ posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
 del 23 mag. 2006
 6) CSC 730.200
-1.7.2009
+1.1.2011
 
 25
 
@@ -1593,21 +1612,20 @@ PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006
 
 26
 
-1.7.2009
+1.1.2011
 
 Legge sui comuni
 
 175.050
 
 Art. 100
+1
 Il Governo può emanare le sue ingiunzioni a autorità comunali sotto 5. Sanzioni
 comminatoria dei disposti penali previsti dall'articolo 292 CP 1).
 2
 Nei casi di grave violazione dei doveri d'ufficio o di reiterato rifiuto di
 dare seguito a ingiunzioni delle autorità cantonali di vigilanza spetta al
 Governo il diritto di decretare, nei confronti di membri di autorità comunali, la destituzione dalla carica.
-1
-
 Art. 101
 Se necessario e su loro richiesta, il Cantone presta ai comuni il proprio III. Aiuto per la
 esecutorietà di
@@ -1650,7 +1668,7 @@ appartiene al comune politico.
 6) PDG, 137 (per la LICC vedi CSC 210.100)
 7) RC 1962, 186; (per la LEDP vedi CSC 150.100)
 
-1.7.2009
+1.1.2011
 
 27
 
@@ -1687,4 +1705,4 @@ AGS 2006, FUC 3404; entrata in vigore il 1° gen. 2007
 
 28
 
-1.7.2009
+1.1.2011
