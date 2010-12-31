@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.60"
 title: "Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/63507/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12106"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ les substances et les préparations dangereuses (RChim)
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection contre les substances et les préparations
@@ -139,11 +139,11 @@ l’intervention de l’autorité se heurte à des difficultés considérables o
 un travail particulièrement important.
 Recours
 
-Art. 6 Les décisions des services et offices peuvent faire l’objet d’un recours
-hiérarchique au département et les décisions de ce dernier au Tribunal
-administratif conformément à la loi sur l’organisation du Conseil d’Etat et de
+Art. 611) Les décisions des services et offices peuvent faire l’objet d’un
+recours hiérarchique au département et les décisions de ce dernier au Tribunal
+cantonal conformément à la loi sur l’organisation du Conseil d’Etat et de
 l’administration cantonale (LCE), du 22 mars 1983, et à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197911).
+et la juridiction administratives (LPJA), du 27 juin 197912).
 
 Entrée en vigueur
 et publication
@@ -160,9 +160,12 @@ Il sera publié dans la Feuille officielle et inséré au Recueil systématique 
 législation neuchâteloise.
 
 10)
+
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+12)
+RSN 152.130
 11)
 
 2
-
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-RSN 152.130
