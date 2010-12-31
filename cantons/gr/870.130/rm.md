@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.130"
 title: "Verordnung über die Erhebung von Gebühren und Kosten von den Motorfahrzeug- und Fahrradhaltern im Kanton Graubünden"
 lang: "rm"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/40857/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40862/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7853"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ Per permiss u midadas da permiss ston vegnir incassadas las suandantas Taxas d'e
 taxas per manischunza u manischunz sco er per vehichel, sch'i na vegn da permiss
 betg fixà insatge auter qua sutvart:
 1. En general
-60.–
 a) 3)permiss nov u duplicat
+60.–
 b) remplazzament da permiss illegibels, midaments
 d'insaquala maniera e.u.v.
 20.–
@@ -39,7 +39,7 @@ Elavuraziun da la dumonda
 3. Permiss dad ir cun auto
 a) 7)barat d'in permiss da manischar ester
 200.–
-b) .... 8)
+b) ... 8)
 4. Documents dal vehichel
 a) permiss nov u duplicat per mofas
 30.–
@@ -64,12 +64,12 @@ per onn e vehichel
 
 Taxas d'examen
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
+Taxas e custs dals possessurs da vehichels a motor e da velos
 
 Art. 2
 Per controllar examinaziuns da manischunzas e da manischunzs vegnan
 incassadas las suandantas taxas:
-1. examens da teoria 1)
+1. Examens da teoria 1)
 a) teoria generala en gruppas
 35.–
 b) teoria tecnica/teoria OLR
@@ -93,8 +93,8 @@ f) categoria C1
 180.–
 g) categoria D
 240.–
-180.–
 h) 3)categoria D1
+180.–
 i) categoria BE
 140.–
 k) categoria CE/C1E/DE/D1E
@@ -121,7 +121,7 @@ persunas invalidas sco er per las
 registraziuns che resultan da quai en il
 permiss da manischar/resp. en ils
 documents dal vehichel na vegnan mess
-a quint nagins custs.
+a quint nagins custs
 
 1) versiun tenor CR dals 21 d'avrigl 1992
 2) versiun tenor CR dals 25 da favrer 2003
@@ -136,51 +136,60 @@ a quint nagins custs.
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
+Taxas e custs dals possessurs da vehichels a motor e da velos
 
+s)
 3.
 
-s) 1)transports professiunals da persunas
-Examinaziuns da vehichels 2)
-Vehichel pt
-examina- examinà per part
-en kg
-ziuns sup- dal tip
-examinà dal
-plementatip
-ras
-fin
-1 000 50.–
-50.–
-50.–
-fin
-3 500 70.–
-70.–
-140.–
-fin
-6 000 100.–
-100.–
-210.–
-fin
-12 000 140.–
-140.–
-230.–
-fin
-18 000 210.–
-210.–
-280.–
-fin
-32 000 280.–
-280.–
-420.–
-sur
-32 000 380.–
-380.–
-490.–
+1)transports professiunals da persunas
 
 140.–
+
+Examinaziuns da vehichels 2)
+Vehichel pt
+en kg
+
+examina- examinà
+ziuns sup- dal tip
+plementaras
+1 000 50.–
+50.–
+3 500 70.–
+70.–
+6 000 100.–
+100.–
+12 000 140.–
+140.–
+18 000 210.–
+210.–
+32 000 280.–
+280.–
+32 000 380.–
+380.–
+
+per part
+examinà dal
+tip
+
 betg examinà
 dal tip
+
+fin
+fin
+fin
+fin
+fin
+fin
+sur
+
+50.–
+140.–
+210.–
+230.–
+280.–
+420.–
+490.–
+
 140.–
 210.–
 280.–
@@ -190,8 +199,8 @@ dal tip
 630.–
 
 3)Tar semiremortgas èn mo dus terzs dal pais total decisivs per la
-
 valitaziun da las taxas.
+
 4.
 
 Cas spezials 4)
@@ -201,9 +210,6 @@ b) interrupziun u refusa d'ina examinaziun
 dal vehichel
 c) 5)examinaziuns supplementaras pervia
 da mancanzas
-d)
-
-6)surtaxa d'examinaziun
 
 taxa d'examinaziun
 cumplaina
@@ -213,25 +219,12 @@ cumplaina
 ¼ ura cumenzada fin
 la taxa d'examinaziun
 correspundenta
-tar las taxas
-d'examinaziun vegn
-mess a quint en cas
-da temp impundì
-extraordinariamain e
-da lavur impudida
-extraordinariamain
-ina surtaxa
-d'examinaziun da
-70.– francs per
-mintga ½ ura
-cumenzada.
 
 1) integraziun tenor CR dals 25 da favrer 2003
 2) versiun tenor CR dals 25 da favrer 2003
 3) versiun tenor CR dals 15 da zercladur 2004; entra en vigur il 1. da schaner 2005
 4) versiun tenor CR dals 23 da november 1993
 5) versiun tenor CR dals 26 da zercladur 2007; entra en vigur il 1. d'october 2007
-6) versiun tenor CR dals 25 da favrer 2003
 
 1-1-2011
 
@@ -239,20 +232,24 @@ cumenzada.
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
+Taxas e custs dals possessurs da vehichels a motor e da velos
+d)
+
+1)surtaxa d'examinaziun
+
 e)
 
-1)acceptaziun parziala, midadas tecnicas
+2)acceptaziun parziala, midadas tecnicas
 e mancanzas annunziadas da la polizia
 
 f)
 
-2)elavuraziun da las confermas da
+3)elavuraziun da las confermas da
 
 reparatura
 g)
 
-3)En cas ch'in termin permanent resp.
+4)en cas ch'in termin permanent resp.
 
 ch'in termin per manaschis da garaschas
 n'è betg vegnì annullà u duvrà entaifer il
@@ -262,9 +259,21 @@ Taxas e
 permissiuns
 spezialas
 
+tar las taxas
+d'examinaziun vegn
+mess a quint en cas
+da temp impundì
+extraordinariamain e
+da lavur impundida
+extraordinariamain
+ina surtaxa
+d'examinaziun da
+70.– francs per
+mintga ½ ura
+cumenzada
 35.– francs per
 mintga ¼ ura
-cumenzada.
+cumenzada
 20.–
 35.– francs per
 mintga ¼ ura
@@ -272,10 +281,10 @@ cumenzada fin la taxa
 d'examinaziun
 correspundenta
 
-Art. 3 4)
-5)Per funcziuns uffizialas e permissiuns spezialas vegnan incassadas las
+Art. 3 5)
+6)Per funcziuns uffizialas e permissiuns spezialas vegnan incassadas las
 suandantas taxas:
-a) 6)retratga poliziala da numers d'immatriculaziun
+a) 7)retratga poliziala da numers d'immatriculaziun
 e/u da documents da vehichels
 200.–
 b) da tuttas sorts certificats
@@ -286,14 +295,15 @@ retratgs
 
 1) versiun tenor CR dals 25 da favrer 2003
 2) versiun tenor CR dals 25 da favrer 2003
-3) integraziun tenor CR dals 26 da zercladur 2007; entra en vigur il 1. d'october
+3) versiun tenor CR dals 25 da favrer 2003
+4) integraziun tenor CR dals 26 da zercladur 2007; entra en vigur il 1. d'october
 
 2007
-4) versiun tenor CR dals 7 da matg 1991
-5) versiun tenor CR dals 16 da november 2004; entra en vigur il 1. da schaner
+5) versiun tenor CR dals 7 da matg 1991
+6) versiun tenor CR dals 16 da november 2004; entra en vigur il 1. da schaner
 
 2005
-6) versiun tenor CR dals 23 da november 1993
+7) versiun tenor CR dals 23 da november 1993
 
 4
 
@@ -301,56 +311,51 @@ retratgs
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
+Taxas e custs dals possessurs da vehichels a motor e da velos
 
 d)
 e)
-
-f)
-g)
-h)
-
-i)
-j)
-k)
-l)
 
 1)taxa per metter puspè en il traffic incl. taxa da
 deposit sco er taxa da remessa tar permissiuns
 spezialas deponidas
 2)disposiziuns en la procedura da mesiras
-d'administraziun e da chastis
+administrativas
 
-40.–
-tenor la lescha
-davart la
-giurisdicziun
-administrativa 3)
-respectivamain
-tenor la
-procedura
-penala 4)
-
-5)prolungaziun da la durada da consegna da
-
+4)prolungaziun da la durada da consegna da
 numers d'immatriculaziun mintgamai
-6)elavuraziun dal rapport d'examinaziun 13.20 A
+g) 5)elavuraziun dal rapport d'examinaziun 13.20 A
 d'acceptaziun da sasez
-7)examinaziun da la dumonda per l'emprima
+h) 6)examinaziun da la dumonda per l'emprima
 concessiun d'in document dal vehichel collectiv
 (numer da la vendidra u dal vendider da
 vehichels) e visita oculara.
 – per vehichels a motor
 – per ulteriuras chaussas
 – per l'examinaziun da controlla periodica
-8)taxa d'elavuraziun tar la concessiun d'in ulteriur
+7)
+i)
+taxa d'elavuraziun tar la concessiun d'in ulteriur
 ulteriur document dal vehichel collectiv
-9)elavuraziun code 178
-10)examinaziun d'abilitad da las petentas e dals
+8)elavuraziun code 178
+j)
+k) 9)examinaziun d'abilitad da las petentas e dals
 petents per in document dal vehichel collectiv
-11)examinaziun da la dumonda per l'emprima
+10)examinaziun da la dumonda per l'emprima
+l)
 concessiun da la permissiun per las acceptaziuns
 da sasez tras in manaschi (inspecziun da l'indriz)
+m) 11)instrucziun da las referendarias e dals
+referendaris
+n) 12)inspecziun da las scolas da manischar
+
+40.–
+tenor la lescha
+davart la
+giurisdicziun
+administrativa 3)
+
+f)
 
 50.–
 20.–
@@ -362,78 +367,76 @@ da sasez tras in manaschi (inspecziun da l'indriz)
 50.–
 240.–
 320.–
+240.–
+330.–
 
 1) versiun tenor CR dals 25 da favrer 2003
-2) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la le-
+2) versiun tenor la cifra 12 da l'agiunta tar la ORtLItCPP, FUC 2010, 4818; entrà
 
-scha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5033; entrà
-en vigur il 1. da schaner 2007
+en vigur il 1. da schaner 2011
 3) DG 370.100
-4) DG 350.000
+4) versiun tenor CR dals 25 da favrer 2003
 5) versiun tenor CR dals 25 da favrer 2003
 6) versiun tenor CR dals 25 da favrer 2003
 7) versiun tenor CR dals 25 da favrer 2003
-8) versiun tenor CR dals 25 da favrer 2003
-9) integraziun tenor CR dals 16 da november 2004; entra en vigur il 1. da schaner
+8) integraziun tenor CR dals 16 da november 2004; entra en vigur il 1. da schaner
+
 2005
+9) versiun tenor CR dals 25 da favrer 2003
 10) versiun tenor CR dals 25 da favrer 2003
 11) versiun tenor CR dals 25 da favrer 2003
+12) versiun tenor CR dals 25 da favrer 2003
+
 1-1-2011
 
 5
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
-1)instrucziun da las referendarias e dals
-referendaris
-n) 2)inspecziun da las scolas da manischar
-o) 3)permissiun per far l'examen da manischar en in
+Taxas e custs dals possessurs da vehichels a motor e da velos
+1)permissiun per far l'examen da manischar en in
 auter chantun
-p) 4)permissiun per l'admissiun a la scolaziun sco
+30.–
+p) 2)permissiun per l'admissiun a la scolaziun sco
 magistra u sco magister da manischar incl.
 l'examinaziun dals documents
-q) 5)admissiun da la permissiun per instructuras e
+240.–
+q) 3)admissiun da la permissiun per instructuras e
 per instructurs da persunas che fan l'emprendissadi da manischunza u da manischunz da camiuns
-r) ... 6 )
+120.–
+r) ... 4 )
 s) valitaziun d'EED, per andament
+200.–
 t) valitaziun d'EED, retratga collectiva, tenor la
 glista, mintgamai il minimum
+20.–
 u) controllas medicinalas, psicologicas,
 psicotecnicas ed er autras van a disfavur da la
 candidata u dal candidat resp. da la possessura u
 dal possessur dal permiss.
-v) 7)per funcziuns uffizialas spezialas che n'èn anc
+v) 5)per funcziuns uffizialas spezialas che n'èn anc
 betg vegnidas descrittas, p.ex. visitas ocularas,
 temp impundì per expertisas e.u.v. vegn mess a
 quint in import da 70.– francs per mes'ura
 cumenzada
-w) 8)supplements d'urgenza per funcziuns uffizialas
-ordaifer ils termins d'elavuraziun usitads
-u cunvegnas da termins
-
-m)
-
-240.–
-330.–
-30.–
-240.–
-120.–
-200.–
-20.–
-
+w) 6)supplements d'urgenza per funcziuns uffizialas
 20.– francs fin
+ordaifer ils termins d'elavuraziun usitads
 tar la taxa da
+u cunvegnas da termins
 basa cumplaina
+7)Tar engaschaments da lavur extraordinaris ordaifer ils lieus d'examinaziun usitads vegnan mess a quint ils custs supplementars tenor ils princips
+da la regenza per la cumpensaziun dals custs da producziun.
+
+o)
 
 1) versiun tenor CR dals 25 da favrer 2003
 2) versiun tenor CR dals 25 da favrer 2003
 3) versiun tenor CR dals 25 da favrer 2003
-4) versiun tenor CR dals 25 da favrer 2003
+4) abolì tenor CR dals 26 da zercladur 2007; entra en vigur il 1. d'october 2007
 5) versiun tenor CR dals 25 da favrer 2003
-6) abolì tenor CR dals 26 da zercladur 2007; entra en vigur il 1. d'october 2007
+6) integraziun tenor CR dals 25 da favrer 2003
 7) versiun tenor CR dals 25 da favrer 2003
-8) integraziun tenor CR dals 25 da favrer 2003
 
 6
 
@@ -441,11 +444,9 @@ basa cumplaina
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
-1)Tar engaschaments da lavur extraordinaris ordaifer ils lieus d'examinaziun usitads vegnan mess a quint ils custs supplementars tenor ils princips
-da la regenza per la cumpensaziun dals custs da producziun.
+Taxas e custs dals possessurs da vehichels a motor e da velos
 
-Art. 4 2)
+Art. 4 1)
 1
 Per numers d'immatriculaziun e per tavlas da signal vegnan incassadas Numers
 d'immatriculaziun
@@ -466,15 +467,15 @@ conjugals èn dispensadas da questa taxa.
 Per nettegiar numers d'immatriculaziun restituids u deponids en moda
 sbagliada vegnan mess a quint 20.– francs a disfavur da la possessura u
 dal possessur.
-3 3)
+3 2)
 Sche l'uffizi per il traffic sin via reparta ad ina possessura u ad in
 possessur in numer d'immatriculaziun determinà u determinabel tenor lur
 giavisch, alura è el autorisà d'incassar ina taxa supplementara.
-Art. 5 4)
+Art. 5 3)
 Per permissiuns spezialas vegnan incassadas:
 1. Permissiuns singulas;
-1.1 5)taxa per conceder ina permissiun
-1.2 6)taxa supplementara per il surpassament dals
+1.1 4)taxa per conceder ina permissiun
+1.2 5)taxa supplementara per il surpassament dals
 pais legals respectivamain signalisads sin vias
 lateralas e principalas:
 a) per t/km cumenzada sur il pais permess
@@ -482,9 +483,13 @@ b) tar il surpassament dal pais per axa permess
 s'augmenta la taxa supplementara tenor
 bustab a) per 25% per mintga tonna
 cumenzada.
-1.3 7)taxa supplementara per il surpassament dals
+1.3 6)taxa supplementara per il surpassament dals
 pais legals respectivamain signalisads sin vias
 naziunalas:
+a) fin 30 km traject per 10 t cumenzadas sur il
+pais permess
+b) fin 60 km traject per 10 t cumenzadas sur il
+pais permess
 
 50.–
 
@@ -494,13 +499,15 @@ spezialas
 
 –.15
 
+30.–
+60.–
+
 1) versiun tenor CR dals 25 da favrer 2003
-2) versiun tenor CR dals 25 da favrer 2003
-3) integraziun tenor CR dals 25 da favrer 2003
-4) versiun tenor CR dals 23 da november 1993
-5) versiun tenor CR dals 25 da favrer 2003
+2) integraziun tenor CR dals 25 da favrer 2003
+3) versiun tenor CR dals 23 da november 1993
+4) versiun tenor CR dals 25 da favrer 2003
+5) versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
 6) versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
-7) versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
 
 1-1-2011
 
@@ -508,8 +515,8 @@ spezialas
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
-a)
+Taxas e custs dals possessurs da vehichels a motor e da velos
+c)
 
 2.
 
@@ -521,11 +528,7 @@ Taxas per
 permissiuns
 excepziunalas
 
-fin 30 km traject per 10 t cumenzadas sur il
-pais permess
-b) fin 60 km traject per 10 t cumenzadas sur il
-pais permess
-c) fin 120 km traject per 10 t cumenzadas sur il
+fin 120 km traject per 10 t cumenzadas sur il
 pais permess
 d) fin 240 km traject per 10 t cumenzadas sur il
 pais permess
@@ -551,8 +554,6 @@ a la petenta u al petent ils custs che resultan da
 quai tras l'uffizi chantunal da construcziun
 bassa.
 
-30.–
-60.–
 120.–
 240.–
 480.–
@@ -565,6 +566,7 @@ bassa.
 6 5)
 
 Art. 7
+1
 Per permissiuns spezialas tenor l'artitgel 2 da l'ordinaziun executiva da la
 regenza tar l'ordinaziun executiva dal cussegl grond tar la lescha federala
 davart il traffic sin via 6) , importa la taxa 10 fin 1 000 francs.
@@ -580,7 +582,7 @@ davart il traffic sin via 6) , importa la taxa 10 fin 1 000 francs.
 
 1-1-2011
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
+Taxas e custs dals possessurs da vehichels a motor e da velos
 
 2
 3
@@ -615,8 +617,9 @@ l'assicuranza
 b) 7)velos a motor
 taxa (numer d'immatriculaziun e/u vignetta)
 incl. part dals custs administrativs
-25.–
 assicuranza da responsabladad collectiva
+
+25.–
 tenor il contract da
 l'assicuranza
 c) assicuranza d'in di per velos a motor tenor l'artitgel 93
@@ -631,7 +634,6 @@ settember, importa l'assicuranza da responsabladad collectiva la mesadad
 da la tariffa annuala.
 3
 Tgi che cumprova ch'el haja in’assicuranza da responsabladad suffizienta, na sto betg pajar la premia d'assicuranza collectiva.
-
 1) versiun tenor CR dals 25 da favrer 2003
 2) abolì tenor CR dals 25 da favrer 2003
 3) DG 870.110
@@ -649,7 +651,7 @@ Tgi che cumprova ch'el haja in’assicuranza da responsabladad suffizienta, na s
 
 870.130
 
-Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
+Taxas e custs dals possessurs da vehichels a motor e da velos
 Da la taxa fixada sut ils bustabs b) e c) restan tschintg francs al post da
 distribuziun sco indemnisaziun da las expensas.
 5
@@ -663,8 +665,8 @@ Art. 10 2)
 Remplazzaments Numers d'immatriculaziun da mofas e vignettas donnegiads, engulads u
 da numers
 d'immatriculaziun pers, remplazzan ils posts da distribuziun gratuitamain tras tals cun la
-medema durada da valaivladad, sch'ins mussa il document dal vehichel.
 pers e da
+medema durada da valaivladad, sch'ins mussa il document dal vehichel.
 vignettas per
 velos a motor
 
