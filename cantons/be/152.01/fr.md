@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/128412/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -494,8 +494,8 @@ Régions administratives et arrondissements administratifs
 décentralisées ordinaires du canton.
 2 Les régions administratives comprennent chacune un ou plusieurs arrondissements administratifs et
 
-constituent les zones de compétence des commissions d’estimation en matière d’expropriation, des
-chambres de conciliation, des bureaux du registre foncier et des offices des poursuites et des faillites.
+constituent les zones de compétence [Teneur du 11. 6. 2009] des bureaux du registre foncier et des offices
+des poursuites et des faillites.
 3 Le territoire cantonal est subdivisé comme suit en cinq régions administratives avec leurs
 
 arrondissements administratifs:
@@ -509,8 +509,8 @@ région administrative du Seeland: arrondissements administratifs de Biel/Bienne
 
 c
 
-région administrative de l’Emmental et de la Haute-Argovie: arrondissements administratifs de
-l’Emmental et de la Haute-Argovie;
+région administrative de l'Emmental et de la Haute-Argovie: arrondissements administratifs de
+l'Emmental et de la Haute-Argovie;
 
 d
 
@@ -518,11 +518,11 @@ région administrative de Berne-Mittelland: arrondissement administratif de Bern
 
 e
 
-région administrative de l’Oberland: arrondissements administratifs de Thoune, du HautSimmental et de Gessenay, de Frutigen et du Bas-Simmental, et d’Interlaken-Oberhasli.
+région administrative de l'Oberland: arrondissements administratifs de Thoune, du HautSimmental et de Gessenay, de Frutigen et du Bas-Simmental, et d'Interlaken-Oberhasli.
 
-4 La répartition des communes entre les arrondissements administratifs est précisée à l’annexe 2.
-5 Le Grand Conseil modifie l’annexe lorsqu’il crée une commune ou en supprime une par voie d’arrêté.
-6 Le Conseil-exécutif adapte l’annexe lorsqu’il approuve le changement de nom d’une commune.
+4 La répartition des communes entre les arrondissements administratifs est précisée à l'annexe 2.
+5 Le Grand Conseil modifie l'annexe lorsqu'il crée une commune ou en supprime une par voie d'arrêté.
+6 Le Conseil-exécutif adapte l'annexe lorsqu'il approuve le changement de nom d'une commune.
 
 Art. 39b [Introduit le 28. 3. 2006]
 Tâches des autorités des régions et des arrondissements administratifs
@@ -767,17 +767,18 @@ période de fonctions ainsi que le devoir d'information et de communication qui 
 
 f
 
-les détails de la réglementation relative à l’usage des langues dans l’arrondissement administratif
-de Biel/Bienne, [Teneur du 28. 3. 2006]
+les détails de la réglementation relative à l'usage des langues dans l'arrondissement administratif
+de Biel/Bienne et, pour les autorités régionales, dans l'arrondissement administratif du Seeland,
+[Teneur du 11. 6. 2009]
 
 g
 
-les principes régissant les activités des services cantonaux sur le marché pour l’exploitation
+les principes régissant les activités des services cantonaux sur le marché pour l'exploitation
 marginale du patrimoine administratif, [Introduite le 26. 3. 2002]
 
 h
 
-l’assurance-qualité des activités de l’administration. [Introduite le 26. 3. 2002]
+l'assurance-qualité des activités de l'administration. [Introduite le 26. 3. 2002]
 
 Art. 51
 Rapport avec la législation antérieure
@@ -866,9 +867,9 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 5. Commune municipale de Busswil bei Melchnau,
 6. Commune municipale de Gondiswil,
 7. ... [Abrogé le 8. 8. 2006]
-8. Commune municipale de Kleindietwil,
+8. ... [Abrogé le 27. 4. 2010]
 9. Commune municipale de Langenthal,
-10. Commune municipale de Leimiswil,
+10. ... [Abrogé le 27. 4. 2010]
 11. Commune municipale de Lotzwil,
 12. Commune municipale de Madiswil,
 13. Commune municipale de Melchnau,
@@ -902,12 +903,11 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 4. District bilingue de Bienne, ayant pour chef-lieu Biel/Bienne: [Teneur du 15. 12. 2004]
 1. Commune municipale de Biel/Bienne, [Teneur du 15. 12. 2004]
 2. Commune municipale d'Evilard.
-
 5. District germanophone de Büren, ayant pour chef-lieu Büren:
 1. Commune municipale d'Arch,
 2. Commune municipale de Büetigen,
 3. Commune municipale de Büren an der Aare,
-4. Commune municipale de Busswil bei Büren,
+4. ... [Abrogé le 25. 11. 2010]
 5. Commune municipale de Diessbach bei Büren,
 6. Commune municipale de Dotzigen,
 7. Commune municipale de Lengnau (BE),
@@ -1205,10 +1205,10 @@ districts de Bienne et de Nidau.
 2. Commune municipale de Lauenen,
 3. Commune municipale de Saanen.
 21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
-1. Commune municipale d'Albligen,
+1. ... [Abrogé le 19. 10. 2010]
 2. Commune municipale de Guggisberg, [Teneur du 25. 11. 2004]
 3. Commune mixte de Rüschegg,
-4. Commune municipale de Wahlern. [Teneur du 26. 11. 2003]
+4. Commune municipale de Schwarzenburg. [Teneur du 19. 10. 2010]
 
 22. District germanophone de Seftigen, ayant pour chef-lieu Belp:
 1.
@@ -1322,7 +1322,7 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 1. Commune municipale d'Attiswil,
 2. Commune municipale de Berken,
 3. Commune municipale de Bettenhausen,
-4. Commune municipale de Bollodingen,
+4. ... [Abrogé le 10. 8. 2010]
 5. Commune municipale de Farnern,
 6. Commune municipale de Graben,
 7. Commune municipale de Heimenhausen,
@@ -1347,7 +1347,7 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 26. Commune mixte de Wolfisberg.
 
 Annexe 2 [Introduite le 28. 3. 2006]
-à l'article 39a
+à l'article 39a de la loi d'organisation
 Les régions administratives et les arrondissements administratifs énumérés à l'article 39a se composent
 des communes suivantes:
 1. Région administrative francophone du Jura bernois et arrondissement administratif francophone
@@ -1360,8 +1360,8 @@ du Jura bernois
 6. Commune municipale de Corgémont,
 7. Commune municipale de Cormoret,
 8. Commune municipale de Cortébert,
-
 9. Commune municipale de Court,
+
 10. Commune municipale de Courtelary,
 11. Commune mixte de Crémines,
 12. Commune mixte de Diesse,
@@ -1402,8 +1402,8 @@ du Jura bernois
 47. Commune municipale de Tramelan,
 48. Commune municipale de Vauffelin,
 49. Commune municipale de Villeret.
-
 2. Région administrative bilingue du Seeland
+
 a) Arrondissement administratif de Biel/Bienne
 1. Commune municipale d'Aegerten,
 2. Commune municipale de Bellmund,
@@ -1437,7 +1437,7 @@ b) Arrondissement administratif du Seeland [Teneur du 11. 6. 2009]
 6. Commune municipale de Büetigen,
 7. Commune municipale de Bühl,
 8. Commune municipale de Büren an der Aare,
-9. Commune municipale de Busswil bei Büren,
+9. ... [Abrogé le 25. 11. 2010]
 10. Commune municipale de Diessbach bei Büren,
 11. Commune municipale de Dotzigen,
 12. Commune municipale d'Epsach,
@@ -1446,8 +1446,8 @@ b) Arrondissement administratif du Seeland [Teneur du 11. 6. 2009]
 15. Commune municipale de Gals,
 16. Commune municipale de Gampelen,
 17. Commune municipale de Grossaffoltern,
-
 18. Commune municipale de Hagneck,
+
 19. Commune municipale de Hermrigen,
 20. Commune municipale de Jens,
 21. Commune municipale d'Ins,
@@ -1486,10 +1486,10 @@ a) Arrondissement administratif de la Haute-Argovie
 5. Commune municipale de Berken,
 6. Commune municipale de Bettenhausen,
 7. Commune municipale de Bleienbach,
-8. Commune municipale de Bollodingen,
+8. ... [Abrogé le 10. 8. 2010]
 9. Commune municipale de Busswil bei Melchnau,
-
 10. Commune municipale d'Eriswil,
+
 11. Commune municipale de Farnern,
 12. Commune municipale de Gondiswil,
 13. Commune municipale de Graben,
@@ -1499,9 +1499,9 @@ a) Arrondissement administratif de la Haute-Argovie
 17. Commune municipale de Herzogenbuchsee,
 18. Commune municipale de Huttwil,
 19. Commune municipale d'Inkwil,
-20. Commune municipale de Kleindietwil,
+20. ... [Abrogé le 27. 4. 2010]
 21. Commune municipale de Langenthal,
-22. Commune municipale de Leimiswil,
+22. ... [Abrogé le 27. 4. 2010]
 23. Commune municipale de Lotzwil,
 24. Commune municipale de Madiswil,
 25. Commune municipale de Melchnau,
@@ -1531,8 +1531,8 @@ a) Arrondissement administratif de la Haute-Argovie
 49. Commune municipale de Wangen an der Aare,
 50. Commune municipale de Wangenried,
 51. ... [Abrogé le 29. 4. 2008]
-
 52. Commune municipale de Wiedlisbach,
+
 53. Commune mixte de Wolfisberg,
 54. Commune municipale de Wynau,
 55. Commune municipale de Wyssachen.
@@ -1573,8 +1573,8 @@ b) Arrondissement administratif de l'Emmental
 34. Commune municipale de Sumiswald,
 35. Commune municipale de Trachselwald,
 36. Commune municipale de Trub,
-
 37. Commune municipale de Trubschachen,
+
 38. Commune municipale d'Utzenstorf,
 39. Commune municipale de Willadingen,
 40. Commune municipale de Wynigen,
@@ -1591,7 +1591,7 @@ Berne-Mittelland
 
 2.
 
-Commune municipale d'Albligen,
+... [Abrogé le 19. 10. 2010]
 
 3.
 
@@ -1646,8 +1646,8 @@ Commune municipale de Bern,
 32. Commune municipale de Häutligen,
 33. Commune municipale de Herbligen,
 34. Commune municipale d'Iffwil,
-
 35. Commune municipale d'Ittigen,
+
 36. Commune municipale de Jaberg,
 37. Commune municipale de Jegenstorf,
 38. Commune municipale de Kaufdorf,
@@ -1689,8 +1689,8 @@ Commune municipale de Bern,
 74. Commune municipale d'Ostermundigen,
 75. Commune municipale de Riggisberg,
 76. Commune municipale de Rubigen,
-
 77. Commune municipale de Rüeggisberg,
+
 78. Commune municipale de Rümligen,
 79. Commune municipale de Rüschegg,
 80. ... [Abrogé le 5. 8. 2008]
@@ -1703,7 +1703,7 @@ Commune municipale de Bern,
 87. Commune municipale de Trimstein,
 88. Commune municipale d'Urtenen-Schönbühl,
 89. Commune municipale de Vechigen,
-90. Commune municipale de Wahlern,
+90. Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010]
 91. Commune municipale de Wald (BE),
 92. Commune municipale de Walkringen,
 93. Commune municipale de Wichtrach,
@@ -1731,9 +1731,9 @@ a) Arrondissement administratif de Thoune
 12. Commune municipale de Höfen,
 13. Commune municipale de Homberg,
 14. Commune municipale de Horrenbach-Buchen,
-
 15. Commune municipale de Kienersrüti,
 16. ... [Abrogé le 5. 8. 2008]
+
 17. Commune municipale de Niederstocken,
 18. Commune municipale d'Oberhofen am Thunersee,
 19. Commune municipale d'Oberlangenegg,
@@ -1773,10 +1773,10 @@ c) Arrondissement administratif de Frutigen et du Bas-Simmental
 7. Commune municipale de Kandergrund,
 8. Commune municipale de Kandersteg,
 9. Commune municipale de Krattigen,
-
 10. Commune municipale d'Oberwil im Simmental,
 11. Commune municipale de Reichenbach im Kandertal,
 12. Commune municipale de Spiez,
+
 13. Commune municipale de Wimmis.
 d) Arrondissement administratif d'Interlaken-Oberhasli
 1. Commune municipale de Beatenberg,
@@ -1815,11 +1815,11 @@ ROB 95–116; en vigueur dès le 1. 1. 1996
 Modifications
 19.2.1997 O
 ROB 97–27; en vigueur dès le 1. 7. 1996
-
 1.12.1999 L
 ROB 00–29 (art. 30); L cantonale sur le Contrôle des finances; en vigueur dès le 1. 1. 2001
 30.1.2001 AGC
 ROB 01–54; en vigueur dès le 1. 10. 2001
+
 12.12.2001 L
 ROB 02–5; en vigueur dès le 25. 2. 2002
 26.3.2002 L
@@ -1870,11 +1870,11 @@ personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009 [ACE no 2008 du
 3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
-
 8.8.2006 AGC
 ROB 06–98; AGC concernant la fusion des communes municipales de Gutenberg et de Madiswil en une
 commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
 8.8.2006 AGC
+
 ROB 06–99; AGC concernant la fusion des communes municipales de Forst et de Längenbühl en une
 commune municipale du nom de Forst-Längenbühl; en vigueur dès le 1. 1. 2007
 28.11.2006 L
@@ -1906,7 +1906,9 @@ ROB 09–43 (ch. 2); AGC concernant la transformation de la commune mixte de Bol
 municipale; en vigueur dès le 1. 7. 2009
 11.6.2009 L
 ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
-vigueur dès le 1. 1. 2010 [ACE no 1885 du 28 octobre 2009]
+vigueur dès le 1. 1. 2010 [ACE no 1885 du 28 octobre 2009] et le 1. 1. 2011 [ACE no 591 du 21. 4. 2010; ROB
+10–44]
+
 11.8.2009 AGC
 ROB 09–79 (ch. 2); AGC concernant la fusion des communes municipales de Tüscherz-Alfermée et de
 Twann en une commune municipale du nom de Twann-Tüscherz; en vigueur dès le 1. 1. 2010
@@ -1916,3 +1918,15 @@ en vigueur dès le 1. 7. 2010
 13.10.2009 AGC
 ROB 09–107 (ch. 2); AGC concernant la fusion des communes municipales d'Untersteckholz et de
 Langenthal en une commune municipale du nom de Langenthal; en vigueur dès le 1. 1. 2010
+27.4.2010 AGC
+ROB 10–42 (ch. 2); AGC concernant la fusion des communes municipales de Kleindietwil, de Leimiswil et
+de Madiswil en une commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2011
+10.8.2010 AGC
+ROB 10–110 (ch. 2); AGC concernant la fusion des communes municipales de Bettenhausen et de
+Bollodingen en une commune municipale du nom de Bettenhausen; en vigueur dès le 1. 1. 2011
+19.10.2010 AGC
+ROB 10–111 (ch. 3); AGC concernant la fusion des communes municipales de Wahlern et d'Albliggen en
+une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
+25.11.2010 AGC
+ROB 10–112 (ch. 2); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
+commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
