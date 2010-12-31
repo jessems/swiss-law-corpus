@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/135321/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/135322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
-Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.12.2008 (en vigueur)
+Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -41,7 +41,6 @@ vigueur le 1er décembre 2008.
 
 Annexe 1
 Fonctions hors périmètre DECFO-SYSREM
-
 Fonctions formation
 Préapprentissage
 Apprenti
@@ -67,11 +66,9 @@ Médecin chef de Service
 Magistrats judiciaires
 Juge cantonal
 Président de tribunal
-Juge d’instruction
 Juge de paix
 Juge des assurances
 Procureur général
-Substitut du Procureur général
 Magistrats politiques
 Conseiller d’Etat
 Préfet
@@ -81,17 +78,11 @@ Nettoyeur*
 Intervenant
 Traducteur
 Expert
-Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes es conditions de rémunération de
-tt
-l é
-l’Et t f
-t l’ bj t d’ b è
-i
-é
-ié lté i
-t( f
-t 17 d l
-é
+Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes conditions de rémunération des
+nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
+Convention)
+
+2
 
 e
 
@@ -1417,7 +1408,7 @@ Tableau des modifications ( RCF )
 172.315.1
 
 en vigueur
-Etat au 01.12.2008
+Etat au 01.01.2011
 
 Règlement relatif à la classification des fonctions (RCF)
 
@@ -1469,7 +1460,6 @@ en vigueur
 
 Annexe 1
 Fonctions hors périmètre DECFO-SYSREM
-
 Fonctions formation
 Préapprentissage
 Apprenti
@@ -1495,11 +1485,9 @@ Médecin chef de Service
 Magistrats judiciaires
 Juge cantonal
 Président de tribunal
-Juge d’instruction
 Juge de paix
 Juge des assurances
 Procureur général
-Substitut du Procureur général
 Magistrats politiques
 Conseiller d’Etat
 Préfet
@@ -1509,17 +1497,11 @@ Nettoyeur*
 Intervenant
 Traducteur
 Expert
-Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes es conditions de rémunération de
-tt
-l é
-l’Et t f
-t l’ bj t d’ b è
-i
-é
-ié lté i
-t( f
-t 17 d l
-é
+Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes conditions de rémunération des
+nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
+Convention)
+
+2
 
 e
 
