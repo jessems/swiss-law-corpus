@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Ordinanza del 5 luglio 2006 sugli emolumenti dell'Istituto federale di metrologia (Oem-METAS)"
 short: "Oem-METAS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20070101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sugli emolumenti dell’Ufficio federale di metrologia
 (Oem-METAS)
-del 5 luglio 2006 (Stato 29 agosto 2006)
+del 5 luglio 2006 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 20 della legge federale del 9 giugno 19771 sulla metrologia,
@@ -55,15 +55,6 @@ Art. 4
 Determinazione degli emolumenti
 
 1 Gli emolumenti sono calcolati secondo il tempo impiegato.
-2 La tariffa oraria è di:
-
-a.
-
-120 franchi per il personale del settore amministrativo;
-
-b.
-
-205 franchi per i collaboratori del settore metrologico.
 
 RU 2006 3439
 1
@@ -76,9 +67,34 @@ RS 172.010.1
 1
 
 941.298.2
-Art. 5
 
 Commercio
+
+2 La tariffa oraria è di:
+
+franchi
+
+a.
+
+per il personale del settore amministrativo
+
+126.–
+
+b.
+
+per i collaboratori del settore metrologico
+
+215.– . 4
+
+Art. 4a5
+
+Adeguamento al rincaro
+
+Il Dipartimento federale di giustizia e polizia può adeguare, per l’inizio dell’anno
+successivo, la tariffa oraria all’aumento dell’indice svizzero dei prezzi al consumo,
+per quanto l’aumento sia almeno del 5 per cento dall’entrata in vigore della presente
+ordinanza o dall’ultimo adeguamento.
+Art. 5
 
 Supplemento
 
@@ -116,8 +132,24 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 novembre 20024 sugli emolumenti dell’Ufficio federale di metrologia è abrogata.
+L’ordinanza del 6 novembre 20026 sugli emolumenti dell’Ufficio federale di metrologia è abrogata.
+
+4
+5
+6
+
+2
+
+Nuovo testo giusta il n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011
+(RU 2009 4803).
+Introdotto dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4803).
+[RU 2002 4342, 2006 1089 n.III 5]
+
+Emolumenti dell’Ufficio federale di metrologia
+
 Art. 9
+
+941.298.2
 
 Disposizione transitoria
 
@@ -133,8 +165,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
+3
+
+941.298.2
+
 4
 
-2
-
-[RU 2002 4342, 2006 1089 n.III 5]
+Commercio
