@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/48736/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -1082,7 +1082,8 @@ c) la commission des beaux-arts;
 d) la commission pour l'encouragement des lettres jurassiennes;
 e) la commission de la Bibliothèque cantonale jurassienne;
 f) la commission du Musée jurassien des sciences naturelles;
-g) la commission des musées.
+g) la commission des musées;
+h)68) la commission des archives.
 SECTION 5 : Office des sports
 
 Attributions
@@ -1109,13 +1110,10 @@ Art. 79 A l'Office des sports sont adjointes :
 a) la commission des sports;
 b) la commission "Jeunesse et Sport".
 SECTION 6 : …38)
-
 Art. 80 et 8138)
-
 20
 
 172.111
-
 CHAPITRE VII : Département des Finances
 SECTION 1 : Dispositions générales
 Attributions du
@@ -2262,6 +2260,9 @@ Abrogée par le ch. I du décret du 27 mai 2009, en vigueur depuis le 1er septem
 67)
 Nouvelle teneur selon le ch. I du décret du 27 mai 2009, en vigueur depuis le
 1er septembre 2009
+68)
+Introduite par l'article 31 de la loi du 20 octobre 2010 sur l'archivage (RSJU 441.21), en
+vigueur depuis le 1er janvier 2011
 
 40
 
