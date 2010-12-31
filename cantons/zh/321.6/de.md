@@ -1,192 +1,112 @@
 ---
 jurisdiction: "ZH"
 number: "321.6"
-title: "Verordnung über die Strafmediation"
+title: "Verordnung über die Mediation im Jugendstrafverfahren"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/132164/de"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/321.6-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23538"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Strafmediation
+Verordnung über die Mediation im Jugendstrafverfahren
 
-321.6
+(vom 3. November 2010)[^1][^2]
 
-Verordnung
-über die Strafmediation
-(vom 5. März 2008)1
 Der Regierungsrat,
-gestützt auf §§ 34 c Abs. 4 und 383 Abs. 3 StPO3 und Art. 8 Abs. 3 des
-Jugendstrafgesetzes vom 20. Juni 2003 (JStG)4,
+
+gestützt auf Art. 8 Abs. 3 des Bundesgesetzes vom 20. Juni 2003 über das Jugendstrafrecht (JStG)[^3] und § 156 GOG[^4],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Das Amt für Justizvollzug betreibt die Stelle für Strafmedia- Zuständige
-Stelle
-tion im Sinne von § 34 c Abs. 1 StPO3.
-2 Die Stelle führt auch die Mediationsverfahren im Jugendstrafverfahren durch. Ausnahmsweise kann eine andere geeignete Organisation oder Person mit der Durchführung einer Mediation beauftragt
-werden.
-§ 2. 1 Als Mediatorinnen oder Mediatoren im Sinne von § 1 dür- Mediator
-fen nur Personen tätig sein, die über die für die Durchführung einer a. Fähigkeiten
-Strafmediation erforderlichen Fähigkeiten verfügen.
-2 Sie müssen insbesondere:
-a. eine von Fachkreisen anerkannte Mediationsausbildung abgeschlossen haben,
-b. Kenntnisse im Straf- und Strafprozessrecht aufweisen,
-c. über einen guten Leumund verfügen.
-§ 3. Die Mediatorinnen und Mediatoren sind zur Verschwiegen- b. Verschwiegenheit verpflichtet. Sie geben ohne die Zustimmung der Parteien keine heit
-aus dem Mediationsverfahren erhaltenen Informationen oder Akten
-weiter.
-§ 4. Die Mediatorinnen und Mediatoren sind unabhängig von c. Unabhängigden Untersuchungsbehörden und unparteilich. Sie üben keinen Druck keit
-auf die Parteien aus, um eine Einigung zu erreichen. Für sie gelten die
-Ausstandsgründe nach §§ 95 und 96 GVG2.
+# A. Allgemeine Bestimmungen
 
-1. 4. 08 - 60
+###### § 1 Stelle für Mediation im Jugendstrafverfahren
 
-1
+Die Oberjugendanwaltschaft betreibt die Stelle für Mediation im Jugendstrafverfahren im Sinne von § 156 GOG[^4].
 
-321.6
+###### § 2 Mediator – a. Fähigkeiten
 
-Verordnung über die Strafmediation
+<sup>1</sup> Als Mediatorinnen oder Mediatoren dürfen nur Personen tätig sein, die über die für die Durchführung einer Strafmediation erforderlichen Fähigkeiten verfügen.
 
-B. Anordnung einer Mediation
-Voraussetzungen
-a. Im
-Erwachsenenstrafverfahren
+<sup>2</sup> Sie müssen insbesondere:
 
-§ 5. 1 Im Erwachsenenstrafverfahren kann die Untersuchungsbehörde die Durchführung einer Mediation anordnen, wenn die Voraussetzungen nach § 34 c Abs. 1 StPO3 erfüllt sind und ein Kostenvorschuss
-von Fr. 400 bezahlt oder erlassen wurde.
-2 Begründete Aussicht nach § 34 c Abs. 1 Ziff. 1 StPO3 besteht, wenn
-insbesondere
-a. die Tatumstände im Wesentlichen geklärt sind,
-b. die angeschuldigte Person den Sachverhalt grundsätzlich eingestanden hat und die Bereitschaft zeigt, sich mit der Tat, den Tatfolgen und der geschädigten Person auseinanderzusetzen sowie
-Verantwortung für ihr Verhalten zu übernehmen,
-c. ein bedeutender Konflikt zwischen der angeschuldigten und der
-geschädigten Person vorliegt,
-d. kein grosses Machtgefälle zwischen der geschädigten und der angeschuldigten Person besteht und sie in der Lage sind, ihre Interessen
-eigenständig wahrzunehmen.
+- a. eine von Fachkreisen anerkannte Mediationsausbildung abgeschlossen haben,
+- b. Kenntnisse im Straf- und Strafprozessrecht sowie insbesondere im Jugendstraf- und Jugendstrafprozessrecht aufweisen,
+- c. über einen guten Leumund verfügen.
 
-b. Im Jugendstrafverfahren
+###### § 3 b. Verschwiegenheit
 
-§ 6. Im Jugendstrafverfahren kann unter den Voraussetzungen
-von Art. 8 Abs. 1 oder Art. 21 Abs. 3 JStG4 die Durchführung einer
-Mediation angeordnet werden.
+Die Mediatorinnen und Mediatoren sind zur Verschwiegenheit verpflichtet. Sie geben ohne die Zustimmung der anordnenden Behörde und der Parteien keine aus dem Mediationsverfahren erhaltenen Informationen oder Akten weiter.
 
-Mediationstauglichkeit
+###### § 4 c. Unabhängigkeit
 
-§ 7. Die anordnenden Behörden und die Stelle nach § 1 Abs. 1
-können gemeinsam Kriterien zur Beurteilung der Mediationstauglichkeit festlegen, für Fälle von häuslicher Gewalt in Zusammenarbeit
-mit der kantonalen Interventionsstelle gegen häusliche Gewalt.
+Die Mediatorinnen und Mediatoren sind von den anordnenden Behörden unabhängig und unparteilich. Sie üben keinen Druck auf die Parteien aus, um eine Einigung zu erreichen. Für sie gelten die Ausstandsgründe nach Art. 56 StPO[^5].
 
-Information
+# B. Anordnung einer Mediation
 
-§ 8. Kommt eine Mediation in Frage, informiert die anordnende
-Behörde die angeschuldigte und die geschädigte Person über die Möglichkeit und die Tragweite einer Mediation im Strafverfahren.
+###### § 5 Auftrag
 
-Auftrag
+<sup>1</sup> Die anordnende Behörde erteilt der Stelle für Mediation im Jugendstrafverfahren oder einer Organisation oder Person nach § 156 Abs. 1 Satz 2 GOG[^4] einen schriftlichen Auftrag und setzt eine Frist an, innert der das Mediationsverfahren abgeschlossen werden muss. Die Frist beträgt in der Regel drei Monate. Sie kann auf begründetes Gesuch der Mediatorin oder des Mediators auf längstens sechs Monate verlängert werden.
 
-§ 9. 1 Die anordnende Behörde erteilt der Stelle oder der Organisation oder Person nach § 1 Abs. 2 Satz 2 einen schriftlichen Auftrag
-und setzt eine Frist an, innert der das Mediationsverfahren abgeschlossen werden muss. Die Frist beträgt in der Regel sechs Monate. Sie kann
-auf begründetes Gesuch der Mediatorin oder des Mediators auf längstens ein Jahr verlängert werden.
-2 Die anordnende Behörde übermittelt der Mediatorin oder dem
-Mediator die Akten des Strafverfahrens, ermahnt sie oder ihn zur
-gewissenhaften Auftragserfüllung und weist auf die Pflicht zur Verschwiegenheit hin.
-3 Sie kann sich jederzeit über den Stand des Mediationsverfahrens
-informieren.
-2
+<sup>2</sup> Die Behörde übermittelt der Mediatorin oder dem Mediator die Akten des Strafverfahrens, ermahnt sie oder ihn zur gewissenhaften Auftragserfüllung und weist auf die Pflicht zur Verschwiegenheit hin.
 
-Verordnung über die Strafmediation
+<sup>3</sup> Sie kann sich jederzeit über den Stand des Mediationsverfahrens informieren.
 
-321.6
+# C. Mediationsverfahren
 
-C. Mediationsverfahren
-§ 10. 1 Die Mediatorin oder der Mediator prüft, ob sich die Vorprüfung
-Mediation für die Parteien und die Art des Konfliktes eignet. Sie oder
-er kann hierzu ein Vorgespräch mit der angeschuldigten und der
-geschädigten Person führen.
-2 Gelangt die Mediatorin oder der Mediator zum Schluss, dass der
-Fall für die Mediation nicht geeignet ist, informiert sie oder er die auftraggebende Behörde. Diese führt das Strafverfahren weiter.
-3 Besteht Aussicht auf eine Lösung des Konfliktes, orientiert die
-Mediatorin oder der Mediator die Parteien über die Ziele, die Rahmenbedingungen und den Ablauf des Mediationsverfahrens. Sie oder
-er weist die Parteien auf ihre Rechte und Pflichten hin.
-§ 11. 1 Die Mediatorinnen oder Mediatoren arbeiten auf eine Mediation
-zwischen den Parteien frei verhandelte Vereinbarung hin. Nötigenfalls
-wird eine Dolmetscherin oder ein Dolmetscher beigezogen.
-2 Die Sitzungen sind nicht öffentlich. Die Mediatorin oder der
-Mediator kann den Parteien gestatten, sich von ihrer gesetzlichen
-Vertretung oder einer Person ihres Vertrauens begleiten zu lassen.
-3 Die Parteien können sich im späteren Verlauf des Strafverfahrens
-nicht auf Äusserungen berufen, die im Mediationsverfahren gemacht
-worden sind.
-§ 12. Führt die Mediation zu einer Einigung, wird diese in einer Abschluss des
-schriftlichen Vereinbarung festgehalten und durch die Parteien unter- Verfahrens
-zeichnet. Die Vereinbarung soll einen Antrag zu den prozessualen a. Einigung
-Kosten-, Entschädigungs- und Genugtuungsfolgen enthalten.
-§ 13. 1 Führt die Mediation zu keiner Einigung, stellt die Media- b. Scheitern
-torin oder der Mediator das Scheitern fest.
-2 Eine Mediation gilt namentlich auch dann als gescheitert, wenn
-a. eine Partei oder ihre gesetzliche Vertretung das Einverständnis zur
-Durchführung der Mediation schriftlich zurückzieht,
-b. eine Partei unentschuldigt am Verfahren nicht teilnimmt,
-c. eine Mediation auf Grund des Verhaltens der angeschuldigten
-Person nicht mehr sinnvoll erscheint,
-d. keine Aussicht auf eine Einigung mehr besteht,
-e. sie innert der angesetzten Frist zu keinem Ergebnis geführt hat.
-3 Ist eine Mediation gescheitert, ist eine erneute Anordnung im
-gleichen Strafverfahren in der Regel ausgeschlossen.
+###### § 6 Vorprüfung
 
-1. 4. 08 - 60
+<sup>1</sup> Die Mediatorin oder der Mediator prüft, ob sich die Mediation für die Parteien und die Art des Konfliktes eignet. Sie oder er kann hierzu ein Vorgespräch mit den Parteien führen.
 
-3
+<sup>2</sup> Gelangt die Mediatorin oder der Mediator zum Schluss, dass der Fall für die Mediation nicht geeignet ist, informiert sie oder er die Behörde. Diese führt das Strafverfahren weiter.
 
-321.6
+<sup>3</sup> Besteht Aussicht auf eine Lösung des Konfliktes, orientiert die Mediatorin oder der Mediator die Parteien über die Ziele, die Rahmenbedingungen und den Ablauf des Mediationsverfahrens. Sie oder er weist die Parteien auf ihre Rechte und Pflichten hin.
 
-Verordnung über die Strafmediation
+###### § 7 Mediation
 
-Mitteilung des
-Ergebnisses
+<sup>1</sup> Die Mediatorin oder der Mediator arbeitet auf eine zwischen den Parteien frei verhandelte Vereinbarung hin. Nötigenfalls wird eine Dolmetscherin oder ein Dolmetscher beigezogen.
 
-§ 14. 1 Die Mediatorin oder der Mediator teilt der auftraggebenden Behörde das Ergebnis der Mediation mit und reicht eine abgeschlossene Vereinbarung ein. Den Grund für das Scheitern gibt sie
-oder er nur an, wenn dies für den Entscheid über die Auflage der Kosten des Mediationsverfahrens massgeblich erscheint.
-2 Die Mitteilung enthält Angaben über den Zeitaufwand und die
-Auslagen im Mediationsverfahren.
+<sup>2</sup> Die Sitzungen sind nicht öffentlich. Die Mediatorin oder der Mediator kann den Parteien gestatten, sich von ihrer gesetzlichen Vertretung oder einer Vertrauensperson begleiten zu lassen. Die Zulassung der Vertrauensperson der beschuldigten Person richtet sich nach Art. 13 JStPO[^6].
 
-Pauschalgebühr
+<sup>3</sup> Die Parteien können sich im späteren Verlauf des Strafverfahrens nicht auf Äusserungen berufen, die im Mediationsverfahren gemacht worden sind.
 
-§ 15. 1 Im Erwachsenenstrafverfahren setzt die Untersuchungsbehörde für das Mediationsverfahren eine Pauschalgebühr von Fr. 400
-bis Fr. 1000 fest.
-2 Die Gebühr kann bei besonders hohem Aufwand oder hohen
-Auslagen bis auf das Doppelte erhöht und bei geringem Aufwand und
-geringen Auslagen bis auf einen Fünftel herabgesetzt werden.
-3 Über die Auflage und den Bezug der Kosten wird bei Abschluss
-des Strafverfahrens nach den Bestimmungen der Strafprozessordnung3
-befunden.
-4 Im Jugendstrafverfahren trägt der Staat die Kosten des Mediationsverfahrens.
+###### § 8 Abschluss des Verfahrens – a. Einigung
 
-Vollzug der
-Vereinbarung
+Führt die Mediation zu einer Einigung, wird diese in einer schriftlichen Vereinbarung festgehalten und durch die Parteien unterzeichnet. Die Vereinbarung soll einen Antrag zu den prozessualen Kosten-, Entschädigungs- und Genugtuungsfolgen enthalten.
 
-§ 16. 1 Die Parteien tragen die Verantwortung für den Vollzug der
-abgeschlossenen Vereinbarung. Die Mediatorin oder der Mediator
-kann sich bei den Parteien erkundigen, ob die Vereinbarung eingehalten wurde.
-2 Die Untersuchungsbehörde kann eine Einstellung des Verfahrens
-im Sinne von § 39 a Ziff. 5 StPO3 vom Nachweis abhängig machen, dass
-die Vereinbarung umgesetzt wurde.
+###### § 9 b. Scheitern
 
-D. Schlussbestimmungen
-Übergangsbestimmung
+<sup>1</sup> Führt die Mediation zu keiner Einigung, stellt die Mediatorin oder der Mediator das Scheitern fest.
 
-§ 17. Die Verordnung findet auch auf Mediationsverfahren Anwendung, die bei ihrem Inkrafttreten bereits eingeleitet sind. Ausgenommen ist § 15 Abs. 1 und 2.
-§ 18. Diese Verordnung tritt am 1. April 2008 in Kraft.
+<sup>2</sup> Eine Mediation gilt namentlich auch dann als gescheitert, wenn
 
-Inkrafttreten
+- a. eine Partei das Einverständnis zur Durchführung der Mediation schriftlich zurückzieht,
+- b. eine Partei unentschuldigt am Verfahren nicht teilnimmt,
+- c. eine Mediation aufgrund des Verhaltens der angeschuldigten Person nicht mehr sinnvoll erscheint,
+- d. keine Aussicht auf eine Einigung mehr besteht,
+- e. sie innert der angesetzten Frist zu keinem Ergebnis geführt hat.
 
-1
+###### § 10 Mitteilung des Ergebnisses
 
-OS 63, 101; Begründung siehe ABl 2008, 410.
-LS 211.1.
-3 LS 321.
-4 SR 311.1.
-2
+<sup>1</sup> Die Mediatorin oder der Mediator teilt der anordnenden Behörde das Ergebnis der Mediation mit und reicht im Falle der Einigung die abgeschlossene Vereinbarung ein.
 
-4
+<sup>2</sup> Die Mitteilung enthält Angaben über den Zeitaufwand und die Auslagen im Mediationsverfahren.
+
+###### § 11 Vollzug der Vereinbarung
+
+Die Parteien tragen die Verantwortung für den Vollzug der abgeschlossenen Vereinbarung. Die Mediatorin oder der Mediator kann sich bei den Parteien erkundigen, ob die Vereinbarung eingehalten wurde.
+
+# D. Übergangsbestimmung
+
+###### § 12
+
+Für Mediationsaufträge in Erwachsenenstrafverfahren, die vor dem 1. Januar 2011 erteilt worden sind, kommt das bisherige Recht zur Anwendung.
+
+[^1]: OS 65, 763; Begründung siehe ABl 2010, 2429.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: SR 311.1.
+[^4]: LS 211.1.
+[^5]: SR 312.0.
+[^6]: SR 312.1.
