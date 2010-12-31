@@ -3,13 +3,11 @@ jurisdiction: "TI"
 number: "722.300"
 title: "Legge sulle acque sotterranee"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/122720/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122732/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22117"
 format: "pdf"
 ---
-
-9.1.3.2: L sulle acque sotterranee - 12 settembre 1978
 
 9.1.3.2
 Legge
@@ -18,225 +16,241 @@ sulle acque sotterranee
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 2 giugno 1970 n. 1649 del Consiglio di Stato;
-richiamato l’ art. 99 della Legge di applicazione del Codice civile svizzero,
-d e c r e t a :
+richiamato l’art. 99 della Legge di applicazione del Codice civile svizzero,
+decreta:
 Capitolo I
 Generalità
 Scopo della legge
 Art. 1
-La presente Legge disciplina l’ accertamento e l’ utilizzazione delle acque sotterranee giusta l’
-art. 99 della Legge di applicazione e complemento del Codice civile svizzero, ad esclusione delle sorgenti,
-disciplinate dall’ art. 704 del Codice civile svizzero.
+La presente Legge disciplina l’accertamento e l’utilizzazione delle acque sotterranee
+giusta l’art. 99 della Legge di applicazione e complemento del Codice civile svizzero, ad
+esclusione delle sorgenti, disciplinate dall’art. 704 del Codice civile svizzero.
 Capitolo II
 Catasto delle acque sotterranee
 Formazione;
 Dipartimento competente
 Art. 2
-Il Dipartimento competente, detto in seguito Dipartimento, allestisce e aggiorna un catasto delle
-acque sotterranee per tutto il territorio del Cantone.
+Il Dipartimento competente, detto in seguito Dipartimento, allestisce e aggiorna un
+catasto delle acque sotterranee per tutto il territorio del Cantone.
 Contenuto
 Art. 3
 Il catasto consta:
-a)
-di una carta alla scala non inferiore all’ 1:25’ 000 nella quale sono segnate le zone in cui le acque
-sotterranee sono presenti in misura rilevante;
-b) di un registro dei diritti di captazione preesistenti alla entrata in vigore della presente legge, e di quelli di
-captazione concessi o autorizzati in virtù della stessa, esclusi quelli di cui all’ art. 28;
+a) di una carta alla scala non inferiore all’1:25’000 nella quale sono segnate le zone in cui le
+acque sotterranee sono presenti in misura rilevante;
+b) di un registro dei diritti di captazione preesistenti alla entrata in vigore della presente legge,
+e di quelli di captazione concessi o autorizzati in virtù della stessa, esclusi quelli di cui
+all’art. 28;
 c) dei documenti giustificativi.
 Delimitazione delle zone e accertamento
 dei diritti preesistenti
 a) Procedura preliminare
-1La carta di cui all’ art. 3, lett. a) è pubblicata per un periodo di tre mesi nei Comuni interessati,
+1La carta di cui all’art. 3, lett. a) è pubblicata per un periodo di tre mesi nei Comuni
 Art. 4
-previo avviso pubblico.
-2Gli interessati devono notiﬁcare, entro il termine di 30 giorni dalla scadenza del termine di pubblicazione di
-cui al primo Capitoloverso, le captazioni di acque sotterranee esistenti e ogni altro diritto con la relativa
-descrizione riferentisi alle zone di presenza di acque sotterranee segnate sulla carta.
+interessati, previo avviso pubblico.
+2Gli interessati devono notificare, entro il termine di 30 giorni dalla scadenza del termine di
+pubblicazione di cui al primo Capitoloverso, le captazioni di acque sotterranee esistenti e ogni
+altro diritto con la relativa descrizione riferentisi alle zone di presenza di acque sotterranee
+segnate sulla carta.
 b) Pubblicazione
 Art. 5
 Il catasto è pubblicato per un periodo di tre mesi:
 a) presso il Dipartimento, per tutto il Cantone;
 b) presso gli Uffici dei registri e i Comuni interessati limitatamente alle rispettive giurisdizioni.
 Ricorsi
-1I ricorsi contro il catasto possono essere proposti al Dipartimento entro 30 giorni dalla scadenza
-Art. 6
-del periodo di pubblicazione.
-2
-I ricorsi contro la decisione del Dipartimento devono essere presentati entro 30 giorni al Consiglio di
-[1]
-Stato.
-3La procedura di ricorso è disciplinata dalla legge di procedura per le cause amministrative.
-4È riservato l’ art. 8.
-Decadenza
 
+1
+
+1I ricorsi contro il catasto possono essere proposti al Dipartimento entro 30 giorni
+Art. 6
+dalla scadenza del periodo di pubblicazione.
+2I ricorsi contro la decisione del Dipartimento devono essere presentati entro 30 giorni al
+1
+Consiglio di Stato.
+3La procedura di ricorso è disciplinata dalla legge di procedura per le cause amministrative.
+4È riservato l’art. 8.
+
+Decadenza
 1I diritti che non sono fatti valere nel termine di ricorso decadono.
 Art. 7
-2L’ avviso di pubblicazione del catasto deve avvertire gli interessati delle conseguenze della decorrenza
-infruttuosa dei termini.
-
+2L’avviso di pubblicazione del catasto deve avvertire gli interessati delle conseguenze della
+decorrenza infruttuosa dei termini.
 Diritti acquisiti e privati;
 contestazioni; perenzione
-1Per le contestazioni sull’ esistenza o l’ ampiezza dei diritti privati o acquisiti l’ Autorità
-Art.
-8
-amministrativa assegna agli interessati un termine di almeno tre mesi per far valere le loro ragioni davanti al
-giudice civile.
-2È perenta l’ azione che non sia proposta nel termine assegnato.
+1Per le contestazioni sull’esistenza o l’ampiezza dei diritti privati o acquisiti l’Autorità
+Art. 8
+amministrativa assegna agli interessati un termine di almeno tre mesi per far valere le loro
+ragioni davanti al giudice civile.
+2È perenta l’azione che non sia proposta nel termine assegnato.
 Modificazioni
 Art. 9
-Le norme degli articoli da 4 a 8 sono pure applicabili per le modiﬁcazioni dei limiti delle zone di
-presenza delle acque sotterranee.
+Le norme degli articoli da 4 a 8 sono pure applicabili per le modificazioni dei limiti
+delle zone di presenza delle acque sotterranee.
 Mancata iscrizione, effetti
 Art. 10
-L’ omissione dal catasto di un bacino o di un corso d’ acqua sotterraneo non ne esclude la natura
-pubblica.
+L’omissione dal catasto di un bacino o di un corso d’acqua sotterraneo non ne
+esclude la natura pubblica.
 Capitolo III
 Concessione e autorizzazione
 In generale
-1Le captazioni di acque sotterranee sono soggette a concessione o a autorizzazione giusta le
+1Le captazioni di acque sotterranee sono soggette a concessione o a autorizzazione
 Art. 11
-norme degli articoli 12 e seguenti, riservate le disposizioni di leggi speciali, in particolare di quelle di polizia
-edilizia e sanitaria.
+giusta le norme degli articoli 12 e seguenti, riservate le disposizioni di leggi speciali, in
+particolare di quelle di polizia edilizia e sanitaria.
 2I diritti acquisiti non sono soggetti a procedura di concessione.
 A. Concessione
 Oggetto
-1Sono soggette a concessione le captazioni di acque sotterranee in misura superiore a
-Art.
-12
-cinquanta litri il minuto.
-2Sono riservati i casi speciali di cui all’ art. 28.
+1Sono soggette a concessione le captazioni di acque sotterranee in misura superiore
+Art. 12
+a cinquanta litri il minuto.
+2Sono riservati i casi speciali di cui all’art. 28.
 Domanda
 a) Contenuto
-1La domanda dev’ essere presentata al Consiglio di Stato per il tramite del Dipartimento
-Art.
-13
-corredata dei documenti stabiliti dal regolamento d’ applicazione.
-2Della presentazione della domanda è dato avviso nel Foglio ufficiale e all’ albo dei Comuni interessati.
+1La domanda dev’essere presentata al Consiglio di Stato per il tramite del
+Art. 13
+Dipartimento corredata dei documenti stabiliti dal regolamento d’applicazione.
+2Della presentazione della domanda è dato avviso nel Foglio ufficiale e all’albo dei Comuni
+interessati.
 b) Pubblicazione
-3Gli atti sono deposti per il periodo di un mese presso il Dipartimento e le cancellerie dei Comuni interessati.
+3Gli atti sono deposti per il periodo di un mese presso il Dipartimento e le cancellerie dei Comuni
+interessati.
 c) Reiezione senza pubblicazione
+1
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+
+2
+
 Art. 14
-Quando vi siano evidenti ragioni d’ interesse pubblico il Consiglio di Stato può respingere la
-domanda senza la pubblicazione di cui all’ art. 13.
+Quando vi siano evidenti ragioni d’interesse pubblico il Consiglio di Stato può
+respingere la domanda senza la pubblicazione di cui all’art. 13.
 d) Opposizione
-Art.
-15
+Art. 15
 Eventuali opposizioni devono essere presentate al Consiglio di Stato per il tramite del
-Dipartimento entro 15 giorni dalla scadenza del periodo di pubblicazione. L’ opposizione può essere
-formulata:
-a) per un previsto o verosimile sfruttamento delle acque da parte di enti pubblici o di privati per scopi di
-utilità pubblica;
-b)
-per il pregiudizio che la concessione richiesta comportasse per il funzionamento di captazioni
-preesistenti, oppure per il regime delle acque sotterranee o la vegetazione di una determinata zona;
+Dipartimento entro 15 giorni dalla scadenza del periodo di pubblicazione. L’opposizione può
+essere formulata:
+a) per un previsto o verosimile sfruttamento delle acque da parte di enti pubblici o di privati per
+scopi di utilità pubblica;
+b) per il pregiudizio che la concessione richiesta comportasse per il funzionamento di
+captazioni preesistenti, oppure per il regime delle acque sotterranee o la vegetazione di una
+determinata zona;
 c) per altri interessi collettivi preminenti o altri diritti preesistenti.
 e) Decisione
-1Le opposizioni sono intimate al richiedente, con l’ assegnazione di un termine perentorio per le
+1Le opposizioni sono intimate al richiedente, con l’assegnazione di un termine
 Art. 16
-osservazioni.
+perentorio per le osservazioni.
+2Il Consiglio di Stato decide sulla domanda e sulle eventuali opposizioni tenendo conto della
 2
-Il Consiglio di Stato decide sulla domanda e sulle eventuali opposizioni tenendo conto della migliore
-
-[2]
-utilizzazione dell’acqua nell’interesse della collettività.
+migliore utilizzazione dell’acqua nell’interesse della collettività.
 3Le contestazioni di natura civile sono rinviate al giudice civile.
-4Se la concessione comporta un’ espropriazione, è applicabile la legge cantonale relativa.
+4Se la concessione comporta un’espropriazione, è applicabile la legge cantonale relativa.
 5La concessione è data con la riserva dei diritti dei terzi.
 Contenuto della concessione
-1L’ atto di concessione ﬁssa le condizioni di utilizzazione: esso indica particolarmente i modi e i
+1L’atto di concessione fissa le condizioni di utilizzazione: esso indica particolarmente
 Art. 17
-tempi di captazione dell’ acqua, i quantitativi e gli scopi della utilizzazione.
-2La concessione ha una durata massima di venti anni, tenuto conto degli interessi della collettività, dell’
-importanza e dell’ ampiezza degli impianti.
-3Se l’ acqua è utilizzata a scopi di pubblica utilità da parte di un ente pubblico la concessione può avere una
-durata massima di trent’ anni.
+i modi e i tempi di captazione dell’acqua, i quantitativi e gli scopi della utilizzazione.
+2La concessione ha una durata massima di venti anni, tenuto conto degli interessi della
+collettività, dell’importanza e dell’ampiezza degli impianti.
+3Se l’acqua è utilizzata a scopi di pubblica utilità da parte di un ente pubblico la concessione può
+avere una durata massima di trent’anni.
 4La concessione è personale: non è trasferibile senza il consenso del Consiglio di Stato.
-5La durata massima della concessione è di quarant’ anni quando l’ acqua sia utilizzata a scopi di pubblica
-utilità e mediante grandi impianti da un consorzio di comuni.
+5La durata massima della concessione è di quarant’anni quando l’acqua sia utilizzata a scopi di
+pubblica utilità e mediante grandi impianti da un consorzio di comuni.
 Decadenza
-1La concessione decade se entro due anni dal suo rilascio il concessionario non provvede all’
+1La concessione decade se entro due anni dal suo rilascio il concessionario non
 Art. 18
-utilizzazione dell’ acqua.
-2Se si rende necessaria un’ espropriazione per l’ esercizio della concessione, o per altri motivi importanti, il
-Consiglio di Stato può prorogare il termine di cui al primo Capitoloverso.
+provvede all’utilizzazione dell’acqua.
+2Se si rende necessaria un’espropriazione per l’esercizio della concessione, o per altri motivi
+importanti, il Consiglio di Stato può prorogare il termine di cui al primo Capitoloverso.
 Modifica o revoca
 a) casi straordinari
 Art. 19
-In periodi di grave penuria di acqua il Consiglio di Stato può ridurre temporaneamente le quantità
-di acqua concessionate.
-b)
-Interesse
-pubblico;
-conseguimento
-fraudolento;
+In periodi di grave penuria di acqua il Consiglio di Stato può ridurre
+temporaneamente le quantità di acqua concessionate.
+b) Interesse pubblico; conseguimento fraudolento;
 inadempienze
-1La concessione può essere modiﬁcata o revocata in ogni tempo, previa diﬃda del Dipartimento,
+1La concessione può essere modificata o revocata in ogni tempo, previa diffida del
 Art. 20
-per motivi di interesse pubblico.
-2Essa è pure revocata quando sia stata ottenuta con indicazioni false o inveritiere, o previa diﬃda, quando il
-concessionario non rispetti le condizioni.
-3È riservata l’ azione penale.
+Dipartimento, per motivi di interesse pubblico.
+2Essa è pure revocata quando sia stata ottenuta con indicazioni false o inveritiere, o previa
+diffida, quando il concessionario non rispetti le condizioni.
+3È riservata l’azione penale.
 Indennità
+2
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+
+3
+
 1Nessuna indennità è dovuta al concessionario alla scadenza della concessione.
 Art. 21
-2Al concessionario è dovuta una indennità, da stabilire in conformità delle norme previste per il riscatto delle
-aziende di interesse pubblico della legge sulla municipalizzazione dei servizi pubblici:
+2Al concessionario è dovuta una indennità, da stabilire in conformità delle norme previste per il
+riscatto delle aziende di interesse pubblico della legge sulla municipalizzazione dei servizi
+pubblici:
 a) quando la concessione sia revocata per motivi di interesse pubblico;
-b) quando lo Stato chieda che gli impianti e i fondi del concessionario passino in suo uso e proprietà.
+b) quando lo Stato chieda che gli impianti e i fondi del concessionario passino in suo uso e
+proprietà.
+
 Rinnovo
 Art. 22
 
-Per il rinnovo della concessione sono applicabili gli artt. 11 e seguenti.
+Per il rinnovo della concessione sono applicabili gli art. 11 e seguenti.
 B. Autorizzazione
 
 Oggetto
 Art. 23
-Sono soggette ad autorizzazione le captazioni di acqua sotterranea ﬁno a cinquanta litri il minuto
-o fino a duecentocinquanta litri il minuto se destinate all’ irrigazione di fondi agricoli.
+Sono soggette ad autorizzazione le captazioni di acqua sotterranea fino a cinquanta
+litri il minuto o fino a duecentocinquanta litri il minuto se destinate all’irrigazione di fondi agricoli.
 Domanda
 a) contenuto
-Art.
-24
-La domanda dev’ essere presentata al Dipartimento corredata dei documenti stabiliti dal
-regolamento d’ applicazione.
+Art. 24
+La domanda dev’essere presentata al Dipartimento corredata dei documenti stabiliti
+dal regolamento d’applicazione.
 b) decisione e ricorso
-1Il Dipartimento decide sentito l’ avviso dei Comuni e dei Consorzi di Comuni interessati.
+1Il Dipartimento decide sentito l’avviso dei Comuni e dei Consorzi di Comuni
 Art. 25
-2
-
-Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di Stato.
-3L’ autorizzazione è data con la riserva dei diritti dei terzi.
-
-[3]
-
-Contenuto dell’ autorizzazione
-1L’ autorizzazione stabilisce le condizioni d’ utilizzazione e la durata e in particolare i modi e i
+interessati.
+2Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di
+3
+Stato.
+3L’autorizzazione è data con la riserva dei diritti dei terzi.
+Contenuto dell’autorizzazione
+1L’autorizzazione stabilisce le condizioni d’utilizzazione e la durata e in particolare i
 Art. 26
-tempi di captazione dell’ acqua, i quantitativi e gli scopi dell’ utilizzazione.
-2L’ autorizzazione può avere durata massima di cinque anni.
-3L’ autorizzazione è personale; non è trasferibile senza il consenso del Dipartimento.
+modi e i tempi di captazione dell’acqua, i quantitativi e gli scopi dell’utilizzazione.
+2L’autorizzazione può avere durata massima di cinque anni.
+3L’autorizzazione è personale; non è trasferibile senza il consenso del Dipartimento.
 Modifica o revoca
-1L’ autorizzazione può essere modiﬁcata o revocata in ogni tempo quando ciò sia imposto da un
+1L’autorizzazione può essere modificata o revocata in ogni tempo quando ciò sia
 Art. 27
-interesse pubblico; la modifica o la revoca sono precedute, di regola, da un congruo termine di preavviso.
-2L’ autorizzazione è pure revocabile quando il titolare non ne rispetti le condizioni o quando essa sia stata
-ottenuta con indicazioni false o inveritiere; è riservata l’ azione penale.
+imposto da un interesse pubblico; la modifica o la revoca sono precedute, di regola, da un
+congruo termine di preavviso.
+2L’autorizzazione è pure revocabile quando il titolare non ne rispetti le condizioni o quando essa
+sia stata ottenuta con indicazioni false o inveritiere; è riservata l’azione penale.
 C. Captazioni provvisorie
 Captazioni provvisorie
 Art. 28
-Le captazioni provvisorie superiori ai cinquanta litri il minuto determinate da circostanze d’
-emergenza (come siccità, rottura di impianti di distribuzione e simili) sono autorizzate direttamente dal
-Dipartimento e possono essere date per la durata massima di due mesi.
+Le captazioni provvisorie superiori ai cinquanta litri il minuto determinate da
+circostanze d’emergenza (come siccità, rottura di impianti di distribuzione e simili) sono
+autorizzate direttamente dal Dipartimento e possono essere date per la durata massima di due
+mesi.
 D. Tasse
 Principio
-1Le concessioni, le autorizzazioni e le captazioni provvisorie sono soggette alle tasse ﬁssate dal
+
+3
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+
+4
+
+1Le concessioni, le autorizzazioni e le captazioni provvisorie sono soggette alle tasse
 Art. 29
-regolamento di applicazione, giusta i criteri seguenti.
-2Le tasse per le concessioni e le autorizzazioni saranno ﬁssate in proporzione alla quantità di acqua di cui è
-permesso il prelievo e non supereranno, per anno, fr. 0,50 per litro minuto; sarà tenuto conto dello scopo
-del prelievo.
-3Le tasse per le captazioni provvisorie non supereranno fr. 500.--; potranno essere previste esenzioni per
-casi eccezionali.
+fissate dal regolamento di applicazione, giusta i criteri seguenti.
+2Le tasse per le concessioni e le autorizzazioni saranno fissate in proporzione alla quantità di
+acqua di cui è permesso il prelievo e non supereranno, per anno, fr. 0,50 per litro minuto; sarà
+tenuto conto dello scopo del prelievo.
+3Le tasse per le captazioni provvisorie non supereranno fr. 500.--; potranno essere previste
+esenzioni per casi eccezionali.
+
 Esenzioni
 Art. 30
 
@@ -246,43 +260,43 @@ Disposizioni varie, penalità
 
 Sondaggi, trivellazioni,
 scavi importanti
-1I sondaggi, le trivellazioni o gli scavi in genere nelle zone di presenza delle acque sotterranee
+1I sondaggi, le trivellazioni o gli scavi in genere nelle zone di presenza delle acque
 Art. 31
-devono essere autorizzati dal Dipartimento; sono riservate le norme della legge federale contro l’
-inquinamento delle acque e le relative norme cantonali di applicazione.
-2L’ autorizzazione è esente da tasse.
+sotterranee devono essere autorizzati dal Dipartimento; sono riservate le norme della legge
+federale contro l’inquinamento delle acque e le relative norme cantonali di applicazione.
+2L’autorizzazione è esente da tasse.
 Vigilanza; ricorso
-1Il Dipartimento vigila sull’ osservanza della presente legge.
+1Il Dipartimento vigila sull’osservanza della presente legge.
 Art. 32
-2In particolare esso può ispezionare, in ogni tempo, gli impianti di captazione privati e pubblici, veriﬁcare il
-funzionamento o ordinare le misure del caso.
-3
-Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di Stato, le cui
-[4]
-decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
+2In particolare esso può ispezionare, in ogni tempo, gli impianti di captazione privati e pubblici,
+verificare il funzionamento o ordinare le misure del caso.
+3Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di
+4
+Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
 Penalità
-1I contravventori alle norme della presente legge sono punibili con multa ﬁno a fr. 20’000.-Art. 33
-secondo le norme della Legge di procedura per le contravvenzioni, dal Dipartimento competente.
-2Le persone giuridiche sono solidalmente responsabili del pagamento di multe inﬂitte a organi o incaricati
-che hanno commesso l’ infrazione nell’ esercizio aziendale.
+1I contravventori alle norme della presente legge sono punibili con multa fino a fr.
+Art. 33
+20'000.-- secondo le norme della legge del 20 aprile 2010 di procedura per le contravvenzioni,
+5
+dal Dipartimento competente.
+2Le persone giuridiche sono solidalmente responsabili del pagamento di multe inflitte a organi o
+incaricati che hanno commesso l’infrazione nell’esercizio aziendale.
 Capitolo V
 Norme finali
 Entrata in vigore
-
 Art. 34
-Decorsi i termini per l’ esercizio del diritto di referendum, la legge è pubblicata nel Bollettino
-ufficiale delle leggi e degli atti esecutivi del Cantone. Il Consiglio di Stato ne fissa l’ entrata in vigore.
+Decorsi i termini per l’esercizio del diritto di referendum, la legge è pubblicata nel
+Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone. Il Consiglio di Stato ne fissa
+l’entrata in vigore.
 
 Messa in vigore a contare dal 1° aprile 1979.
 
 Pubblicata nel BU 1979, 53.
 
-[1]
-[2]
-[3]
-[4]
+4
+5
 
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
+
+5
