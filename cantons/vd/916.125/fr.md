@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/761a3b4c-84b9-447e-ad33-cf1e7f7c88d8/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/084cef60-b35b-4444-9ba7-61bec069d81a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "portal-html"
 ---
@@ -255,6 +255,10 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat organise le contrôle qualitatif et quantitatif de la vendange par la voie d'un règlement[^37] .
 
+<sup>2</sup> L'office décide, selon la procédure fixée par le Conseil d'Etat, en matière de registre des vignes, d'acquits et de contrôle quantitatif de la production.
+
+<sup>3</sup> Les décisions de l'office sont susceptibles de recours auprès du département. La loi sur la procédure administrative[^13] est applicable pour le surplus.
+
 # Chapitre VII Economie
 
 ###### Art. 28 Division du vignoble[^38]
@@ -361,9 +365,9 @@ décrète
 
 <sup>1</sup> Les taxes sont prélevées par l'OVV. Elles sont exigibles le 30 juin de chaque année.
 
-<sup>2</sup> Les taxes sont communiquées aux propriétaires et encaveurs sous forme d'un bordereau, qui peut faire l'objet d'un recours auprès du département. La loi sur la procédure administrative est applicable.
+<sup>2</sup> Les taxes sont communiquées aux propriétaires et encaveurs sous forme d'un bordereau, qui peut faire l'objet d'un recours auprès de l'office. La décision de l'office est susceptible de recours au département.
 
-<sup>3</sup> Le recours s'exerce dans les 10 jours à compter de la communication du bordereau.
+<sup>3</sup> Le recours en matière de taxes s'exerce dans les 10 jours à compter de la communication du bordereau ou de la décision sur recours. La loi sur la procédure administrative est applicable pour le surplus.
 
 <sup>4</sup> …
 
@@ -389,7 +393,7 @@ décrète
 
 <sup>1</sup> Le département, par l'office, peut organiser des essais permanents ou temporaires et des démonstrations pouvant contribuer à l'amélioration des méthodes de culture de la vigne et d'utilisation de ses produits.
 
-<sup>2</sup> Il accorde une contribution financière à l'Ecole d'ingénieurs de Changins.
+<sup>2</sup> …
 
 ###### Art. 43 Délégation de tâches et de compétences[^56]
 
