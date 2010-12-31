@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein (avec ac.)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20060101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 11 décembre 20002
 Instruments de ratification échangés le 18 décembre 2000
 Entré en vigueur le 1er janvier 2001
 
-(Etat le 27 février 2007)
+(Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse
 et
@@ -94,7 +94,7 @@ Michael Ritter
 
 2
 
-Redevance sur le trafic des poids lourds liée aux prestations –
+Redevance sur le trafic des poids lourds liée aux prestations.
 Tr. avec le Liechtenstein
 
 0.641.851.41
@@ -214,7 +214,7 @@ lourds qui est déterminée selon le mode de répartition fixé à l’appendice
 
 4
 
-Redevance sur le trafic des poids lourds liée aux prestations –
+Redevance sur le trafic des poids lourds liée aux prestations.
 Tr. avec le Liechtenstein
 
 0.641.851.41
@@ -327,7 +327,7 @@ RS 0.741.751.4
 
 0.641.851.41
 
-Redevance sur le trafic des poids lourds liée aux prestations –
+Redevance sur le trafic des poids lourds liée aux prestations.
 Tr. avec le Liechtenstein
 
 En foi de quoi, les plénipotentiaires apposent leur signature au bas du présent
@@ -355,32 +355,32 @@ Appendice I
 Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids
 lourds liée aux prestations, art. 2 à 6, 8, 9, 11 à 13, 14, al. 1 et 2, art. 15, 17, 18, 20
 à 22.
-⇒ RS 641.81; RO 2000 98
+ RS 641.81; RO 2000 98
 Appendice II
 Ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds
 liée aux prestations (ordonnance relative à une redevance sur le trafic des poids
 lourds), art. 1 à 36, 41 à 45, 47, 48, al. 1, 2 (première partie de la phrase) et 3,
 art. 49, 50, 52 à 57, 59 (point 3, sous réserve des dispositions EEE), art. 61, et
 annexe 1.
-⇒ RS 641.811; RO 2000 1170
+ RS 641.811; RO 2000 1170
 Ordonnance du 23 décembre 1999 sur le montage d’appareils, durant l’année 2000,
 pour l’exécution de la loi sur la redevance sur le trafic des poids lourds.
-⇒ RS 641.814.1; RO 2000 341 (abrogée le 31.12.2000)
+ RS 641.814.1; RO 2000 341 (abrogée le 31.12.2000)
 Ordonnance du 19 juin 1995 sur les exigences techniques requises pour les véhicules
 routiers (OETV), art. 110, al. 2, let. e.
-⇒ RS 741.41; RO 1995 4425
+ RS 741.41; RO 1995 4425
 Appendice III
 Les ordonnances suivantes du Département concernant la redevance sur le trafic des
 poids lourds:
 Ordonnance du DFF du 1er septembre 2000 sur les remboursements de la redevance
 sur le trafic des poids lourds pour les parcours initiaux et terminaux en trafic combiné non accompagné*.
-⇒ RS 641.811.22; RO 2000 2621
+ RS 641.811.22; RO 2000 2621
 Ordonnance du DFF du 16 octobre 2000 sur les remboursements de la redevance sur
 le trafic des poids lourds pour les transports de bois brut*.
-⇒ RS 641.811.31; RO 2000 2739
+ RS 641.811.31; RO 2000 2739
 Ordonnance du DFF du 5 mai 2000 sur l’indemnisation des autorités cantonales
 pour l’exécution de la législation sur la redevance poids lourds*.
-⇒ RS 641.811.911; RO 2000 2535
+ RS 641.811.911; RO 2000 2535
 
 *
 
@@ -389,7 +389,7 @@ pour l’exécution de la législation sur la redevance poids lourds*.
 La date de l’entrée en vigueur des ordonnances sera communiquée aux autorités
 de la Principauté de Liechtenstein par la voie diplomatique.
 
-Redevance sur le trafic des poids lourds liée aux prestations –
+Redevance sur le trafic des poids lourds liée aux prestations.
 Tr. avec le Liechtenstein
 
 0.641.851.41
@@ -417,67 +417,67 @@ d.
 quatre critères selon ch. 1 est opéré tous les cinq ans conformément au modèle selon
 ch. 3.
 3. Calcul du pourcentage de la part du Liechtenstein selon les quatre critères:
-3.1 Longueur des routes (2003)
+3.1 Longueur des routes (2008)
 Suisse (d’après l’Annuaire statistique)
 
-71 293
+71 384
 
 Liechtenstein (d’après les annonces de l’Office
 des ponts et chaussées et des communes)
 
-383
+396
 
 Total des deux pays
 
-71 676
+71 780
 
 Part du Liechtenstein
 
-383: 71 676 × 100
+396 : 71 780  100
 
-0,534 %
+0,552 %
 
-3.2 Population résidente (2003)
+3.2 Population résidente (2008)
 Suisse (d’après l’Annuaire statistique)
 
-7 364 000
+7 702 000
 
 Liechtenstein (d’après l’Annuaire statistique)
 
-34 294
+35 589
 
 Total des deux pays
 
-7 398 294
+7 737 589
 
 Part du Liechtenstein
 
-34 294: 7 398 294 × 100
+35 589 : 7 737 589  100
 
-0,464 %
+0,460 %
 
 3.3 Véhicules pour le trafic lourd
-(camions y compris les tracteurs à sellette) (2003)
+(camions y compris les tracteurs à sellette) (2008)
 Suisse (d’après l’Annuaire statistique)
 Liechtenstein (d’après l’Annuaire statistique)
 
-48 307
-652
+51 101
+622
 
 Total des deux pays
 
-48 959
+51 723
 
 Part du Liechtenstein
 
-652: 48 959 × 100
+622 : 51 723  100
 
 4
 
-1,332 %
+1,203 %
 
-Mis à jour selon l'échange de notes du 28 sept. 2006, en vigueur depuis le 1er janv. 2006
-(RO 2007 551).
+Mis à jour selon les échanges de notes du 28 sept. 2006 (RO 2007 551) et du
+1er juin 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 3683).
 
 9
 
@@ -485,39 +485,37 @@ Mis à jour selon l'échange de notes du 28 sept. 2006, en vigueur depuis le 1er
 
 Impôts indirects
 
-3.4 Rapports de poids importation et exportation directes (commerce extérieur)
-Part totale de la Suisse en t (2003)
+3.4 Rapports de poids importation et exportation directes
+(commerce extérieur) (2008)
+(source: statistiques de la Direction générale des douanes suisses)
+Part totale de la Suisse en t
 Importation
 Exportation
 
-44 909 151
-14 507 538
+50 457 252
+16 530 109
 
 Total importation/exportation CH
 
-59 416 689
+66 987 361
 
-Part totale du Liechtenstein en t (2003)
+Part totale du Liechtenstein en t
 Importation
 Exportation
 
-404 492
-232 543
+483 246
+291 683
 
 Total importation/exportation liechtensteinoises
 
-637 035
+774 929
 
 Total importation/exportation des deux pays:
-
-60 053 724
-
-(source: statistiques de la Direction générale
-des douanes suisses)
 Part du Liechtenstein
 
 10
 
-637 035: 60 053 724 × 100
+67 762 290
+774 929 : 67 762 290  100
 
-1,061 %
+1,144 %
