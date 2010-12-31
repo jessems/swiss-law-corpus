@@ -3,106 +3,74 @@ jurisdiction: "TG"
 number: "211.34"
 title: "Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/85958/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.34/versions/2366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17486"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.34
 
-Verordnung des Obergerichts über die Errichtung
-des öffentlichen Inventars
-vom 10. November 1988
+Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars
 
-§ 1
-1 Die Bezirksgerichtspräsidenten teilen die nach § 172 ZPO 1) erteilten
-Bewilligungen der Errichtung des öffentlichen Inventars dem Gesuchsteller und dem zuständigen Notariat mit.
-2 In der Verfügung ist die mit dem Rechnungsruf nach Artikel 582 ZGB 2)
-zu verbindende Frist festzulegen.
-§ 2
-1 Das zuständige Notariat nimmt das Inventar nach Artikel 581 ZGB 2)
-auf und publiziert den in Artikel 582 ZGB vorgesehenen Rechnungsruf
-im kantonalen Amtsblatt.
-2 Wenn die Verhältnisse es erfordern, kann die Bekanntmachung auch
-durch andere Blätter erfolgen.
-§ 3
-1 Ämtern mit öffentlichen Büchern und Registern ist vom Rechnungsruf
-speziell Mitteilung zu machen, unter Hinweis auf Artikel 583 ZGB 2).
-2 Zu diesen Ämtern zählen namentlich Grundbuch-, Betreibungs-,
-Steuer- und Handelsregisteramt.
-§ 4
-Die Inventarisierung erfolgt durch das Notariat sinngemäss nach den für
-die Aufnahme des amtlichen Inventars geltenden Richtlinien.
+(Inventarverordnung)
 
-Bewilligungsentscheid und
-Festlegung der
-Fristen
+vom 27.05.2010 (Stand 01.01.2011)
 
-Errichtung und
-Publikation
+###### § 1 Bewilligungsentscheid und Frist für den Rechnungsruf
 
-Aufnahme von
-Amtes wegen
+<sup>1</sup> Die Einzelrichterin oder der Einzelrichter des Bezirksgerichts teilt die Bewilligung der Errichtung des öffentlichen Inventars dem Gesuchsteller und dem zuständigen Notariat mit.
 
-Inventarisierung
+<sup>2</sup> Im Entscheid ist die Frist für den Rechnungsruf gemäss Art. 582 des Schweizerischen Zivilgesetzbuchs (ZGB)[^1] festzulegen.
 
-1)
-271
-2)
+###### § 2 Verwaltung
 
-SR 210
+<sup>1</sup> Zuständige Behörde nach Art. 585 Abs. 2 ZGB ist die Einzelrichterin oder der Einzelrichter des Bezirksgerichts.
 
-2/1998
+<sup>2</sup> Die Einzelrichterin oder der Einzelrichter veranlasst die zur Sicherung der Erbmasse erforderlichen Massnahmen.
 
-1
+###### § 3 Errichtung des Inventars und Publikation des Rechnungsrufs
 
-211.34
+<sup>1</sup> Das zuständige Notariat nimmt das Inventar nach Art. 581 ZGB auf und publiziert den Rechnungsruf im kantonalen Amtsblatt. Wenn die Verhältnisse es erfordern, kann die Bekanntmachung auch durch andere Blätter erfolgen.
 
-Auflage und
-Erklärung über
-den Erwerb der
-Erbschaft
+###### § 4 Aufnahme von Amtes wegen
 
-Ausschlagung der
-Erbschaft
+<sup>1</sup> Ämtern mit öffentlichen Büchern und Registern ist vom Rechnungsruf unter Hinweis auf Art. 583 ZGB speziell Miteilung zu machen. Das gilt insbesondere für das Grundbuchamt, das Betreibungsamt, das Amt für Handelsregister und Zivilstandswesen sowie das Steueramt.
 
-Verwaltung
+###### § 5 Inventarisierung
 
-Aktenaufbewahrung
+<sup>1</sup> Die Inventarisierung erfolgt durch das Notariat sinngemäss nach den für die Aufnahme des amtlichen Inventars geltenden Richtlinien.
 
-Inkraftsetzung
+###### § 6 Auflage
 
-Errichtung des öffentlichen Inventars – V des Obergerichts
+<sup>1</sup> Nach Ablauf der Frist für den Rechnungsruf schliesst das Notariat das Inventar ab und legt es gemäss Art. 584 ZGB zur Einsicht der Beteiligten auf. Die Beteiligten sind unter Hinweis auf die Auflagefrist schriftlich zu benachrichtigen.
 
-§ 5
-1 Nach Ablauf der Auskündigungsfrist schliesst das Notariat das Inventar
-ab und legt es nach Artikel 584 ZGB 1) zur Einsicht der Beteiligten auf.
-Die Beteiligten sind unter Hinweis auf die Auflagefrist schriftlich zu
-benachrichtigen.
-2 Gleichzeitig setzt das Notariat den Erben Frist zur Abgabe der
-Erklärung nach Artikel 587 ZGB 1). Der Wortlaut der Bestimmungen von
-Artikel 587 bis 592 ZGB 1) ist vollständig anzugeben; ausserdem ist
-darauf hinzuweisen, dass die Erklärung beim Bezirksgerichtspräsidium
-einzureichen ist.
-3 Für die Ansetzung der Frist nach Absatz 1 und 2 dieser Bestimmung
-holt das Notariat vorgängig die Instruktionen des Bezirksgerichtspräsidenten ein.
-§ 6
-Wird die Erbschaft ausgeschlagen, so wird das Konkursamt mit der
-Durchführung der Liquidation betraut.
-§ 7
-1 Behörde im Sinne von Artikel 585 Absatz 2 ZGB 1) ist der Gerichtspräsident.
-2 Im Rahmen seiner Aufsichtskompetenz liegt insbesondere auch die Veranlassung aller zur Sicherung der Erbmasse erforderlichen Massnahmen.
-§ 8
-Die Inventarakten sind beim Notariat zu archivieren. Die Vorschriften
-der Notariatsverordnung sind sinngemäss anwendbar.
-§ 9
-Diese Verordnung tritt am 1. Januar 1989 in Kraft.
+<sup>2</sup> Während der Auflagefrist können Änderungen oder Ergänzungen des Inventars verlangt und vorgenommen werden.
 
-1)
+###### § 7 Erklärung über den Erwerb der Erbschaft
 
-2
+<sup>1</sup> Nach Ablauf der Auflagefrist setzt das Notariat nach Einholung entsprechender Instruktionen seitens der Einzelrichterin oder des Einzelrichters des Bezirksgerichts den Erben Frist zur Abgabe der Erklärung nach Art. 587 ZGB. Der Wortlaut der Bestimmungen von Art. 587 bis Art. 592 ZGB ist vollständig mitzuteilen; ausserdem ist darauf hinzuweisen, dass die Erklärung bei der Einzelrichterin oder beim Einzelrichter des Bezirksgerichts einzureichen ist.
 
-SR 210
+<sup>2</sup> Für eine allfällige Verlängerung der Erklärungsfrist ist die Einzelrichterin oder der Einzelrichter des Bezirksgerichts zuständig.
 
-2/1998
+###### § 8 Ausschlagung der Erbschaft
+
+<sup>1</sup> Wird die Erbschaft ausgeschlagen, so wird das Konkursamt mit der Durchführung der Liquidation betraut.
+
+###### § 9 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars vom 10. November 1988 wird aufgehoben.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+ABl. 24/2010
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 27.05.2010 | 01.01.2011 | Erstfassung | ABl. 24/2010 |
+
+[^1]: SR 210
