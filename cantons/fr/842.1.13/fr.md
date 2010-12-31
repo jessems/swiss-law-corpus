@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/23894/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 Arrête :
 Art. 1
 1 Le revenu déterminant au sens de l’article 14 LALAMal est donné par le
-revenu annuel net de la taxation de la dernière période fiscale (code 4.91
-de l’avis de taxation), auquel sont ajoutés :
+revenu annuel net de la taxation de la dernière période fiscale (code 4.91 de
+l’avis de taxation), auquel sont ajoutés :
 a) pour le contribuable salarié ou retraité :
 – les primes et cotisations d’assurance (codes 4.11 à 4.14)
 – les intérêts passifs privés pour la part qui excède 30 000 francs
@@ -40,6 +40,8 @@ a) pour le contribuable salarié ou retraité :
 b) pour le contribuable indépendant :
 – les primes de caisse-maladie et accidents (code 4.11)
 – les autres primes et cotisations (code 4.12)
+– le rachat d’années d’assurance (2e pilier, caisse de pension) pour la
+part qui excède 15 000 francs (code 4.14)
 
 1
 
@@ -47,18 +49,16 @@ Assurance-maladie, ayants droit à la réduction des primes – O
 
 842.1.13
 
-le rachat d’années d’assurance (2e pilier, caisse de pension) pour la
-part qui excède 15 000 francs (code 4.14)
-– les intérêts passifs privés pour la part qui excède 30 000 francs
+–
+
+les intérêts passifs privés pour la part qui excède 30 000 francs
 (code 4.21)
 – les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs (code 4.31)
 – le vingtième (5 %) de la fortune imposable (code 7.91).
 2 Pour les personnes imposées à la source, le revenu déterminant
-correspond à 80 % du revenu brut soumis à l’impôt, augmenté du
-vingtième de la fortune imposable.
-–
-
+correspond à 80 % du revenu brut soumis à l’impôt, augmenté du vingtième
+de la fortune imposable.
 Art. 2
 1 Ont droit à la réduction des primes les assurés ou les familles qui ont un
 
@@ -66,7 +66,7 @@ revenu déterminant inférieur à :
 – 38 500 francs pour les personnes seules sans enfant ;
 – 45 900 francs pour les personnes seules avec enfant(s) à charge ;
 – 55 400 francs pour les couples mariés.
-2 A ces montants s’ajoutent 11 000 francs par enfant à charge.
+2 A ces montants s’ajoutent 11 500 francs par enfant à charge.
 Art. 3
 Les assurés ou les familles dont le revenu brut ou les actifs bruts (code
 3.91) excèdent 150 000 francs de revenu ou 1 million de francs de fortune
@@ -80,32 +80,33 @@ Art. 4
 
 –
 
-23 % de la prime moyenne régionale pour les assurés ou les familles
-qui ont un revenu déterminant de moins de 15 % inférieur à la limite
-légale applicable ;
-40 % de la prime moyenne régionale pour les assurés ou les familles
-qui ont un revenu déterminant entre 15 et 29,99 % inférieur à la limite
-légale applicable ;
-63 % de la prime moyenne régionale pour les assurés ou les familles
-qui ont un revenu déterminant entre 30 et 59,99 % inférieur à la limite
-légale applicable ;
+–
 
+–
+
+23 % de la prime moyenne régionale pour les assurés ou les familles qui
+ont un revenu déterminant de moins de 15 % inférieur à la limite légale
+applicable ;
+40 % de la prime moyenne régionale pour les assurés ou les familles qui
+ont un revenu déterminant entre 15 et 29,99 % inférieur à la limite
+légale applicable ;
+63 % de la prime moyenne régionale pour les assurés ou les familles qui
+ont un revenu déterminant entre 30 et 59,99 % inférieur à la limite
+légale applicable ;
+73 % de la prime moyenne régionale pour les assurés ou les familles qui
+ont un revenu déterminant de 60 % ou plus inférieur à la limite légale
+applicable ;
+100 % de la prime moyenne régionale pour les bénéficiaires de l’aide
+sociale matérielle.
 2
 
 Assurance-maladie, ayants droit à la réduction des primes – O
 
 842.1.13
 
-–
-
-73 % de la prime moyenne régionale pour les assurés ou les familles
-qui ont un revenu déterminant de 60 % ou plus inférieur à la limite
-légale applicable ;
-– 100 % de la prime moyenne régionale pour les bénéficiaires de l’aide
-sociale matérielle.
 2 Pour les enfants et les jeunes adultes en formation jusqu’à 25 ans, le taux
-de la réduction s’élève au minimum à 50 % de la prime moyenne
-régionale.
+
+de la réduction s’élève au minimum à 50 % de la prime moyenne régionale.
 3 Le montant de la prime moyenne pris en compte est celui qui a été fixé
 par le Département fédéral de l’intérieur pour le calcul des prestations
 complémentaires à l’AVS et à l’AI.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/23894/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -33,6 +33,7 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 beschliesst:
 Art. 1
 1 Als anrechenbares Einkommen im Sinne von Artikel 14 KVGG gilt das
+
 Nettojahreseinkommen gemäss der letzten Steuerveranlagung (Code 4.91
 der Veranlagungsanzeige), erhöht:
 a) für die steuerpflichtigen Personen mit unselbständiger Erwerbstätigkeit
@@ -45,6 +46,7 @@ Franken übersteigen (Code 4.31)
 – ein Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.91);
 b) für die steuerpflichtigen Personen mit selbständiger Tätigkeit um:
 – die Prämien an die Kranken- und Unfallversicherung (Code 4.11)
+– die übrigen Prämien und Beiträge (Code 4.12)
 1
 
 Krankenversicherung, Prämienverbilligung – V
@@ -52,11 +54,9 @@ Krankenversicherung, Prämienverbilligung – V
 842.1.13
 
 –
-–
 
-die übrigen Prämien und Beiträge (Code 4.12)
-den Einkauf von Beitragsjahren (2. Säule, Pensionskasse), soweit
-er 15 000 Franken übersteigt (Code 4.14)
+den Einkauf von Beitragsjahren (2. Säule, Pensionskasse), soweit er
+15 000 Franken übersteigt (Code 4.14)
 – die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
 (Code 4.21)
 – die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
@@ -66,17 +66,16 @@ Franken übersteigen (Code 4.31)
 Einkommen 80 % des steuerbaren Bruttoeinkommens zuzüglich eines
 Zwanzigstels des steuerbaren Vermögens.
 Art. 2
-Anspruch auf Prämienverbilligung haben Versicherte und Familien,
-deren anrechenbares Einkommen folgende Grenzen nicht erreicht:
+1 Anspruch auf Prämienverbilligung haben Versicherte und Familien, deren
+
+anrechenbares Einkommen folgende Grenzen nicht erreicht:
 – 38 500 Franken für alleinstehende Personen;
 – 45 900 Franken für alleinstehende Personen mit unterhaltsberechtigten
 Kindern;
 – 55 400 Franken für Ehepaare.
 2
-Diese Einkommensgrenzen werden um 11 000 Franken je
+Diese Einkommensgrenzen werden um 11 500 Franken je
 unterhaltsberechtigtes Kind erhöht.
-1
-
 Art. 3
 Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken oder
 deren Bruttovermögenswerte 1 Million Franken übersteigen (Code 3.91),
@@ -88,11 +87,16 @@ Art. 4
 
 –
 
+–
+
 23 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen weniger als 15 % unter der
 gesetzlichen Einkommensgrenze liegt;
 40 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen zwischen 15 und 29,99 %
+unter der gesetzlichen Einkommensgrenze liegt;
+63 % der regionalen Durchschnittsprämie bei Versicherten und
+Familien, deren anrechenbares Einkommen zwischen 30 und 59,99 %
 unter der gesetzlichen Einkommensgrenze liegt;
 
 2
@@ -103,10 +107,7 @@ Krankenversicherung, Prämienverbilligung – V
 
 –
 
-63 % der regionalen Durchschnittsprämie bei Versicherten und
-Familien, deren anrechenbares Einkommen zwischen 30 und 59,99 %
-unter der gesetzlichen Einkommensgrenze liegt;
-– 73 % der regionalen Durchschnittsprämie bei Versicherten und
+73 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen 60 % oder mehr unter der
 gesetzlichen Einkommensgrenze liegt;
 – 100 % der regionalen Durchschnittsprämie bei Personen, die von der
