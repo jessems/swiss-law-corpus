@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28902/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -29,29 +29,40 @@ Forstwirtschaft,
 
 beschliesst:
 Art. 1
+
 Zweck (Art. 64 WSG)
+
 1 Diese Verordnung legt die Beitragsarten sowie die Berechnung und die
+
 Kriterien für die Festsetzung der Kantonsbeiträge für den Wald und den
 Schutz vor Naturereignissen fest.
 2 Für Fragen, die nicht in dieser Verordnung geregelt sind, gilt die
 Subventionsgesetzgebung.
 Art. 2
+
 Berechnungsart der Beiträge
+
 1 Die Beiträge werden in Form von Pauschalen oder als Prozentsatz des
+
 Betrags der anrechenbaren Ausgaben festgesetzt.
-2 Die anrechenbaren Ausgaben werden grundsätzlich aufgrund von
-Pauschalbeträgen festgelegt. In Ermangelung von Pauschalbeträgen
-werden sie aufgrund tatsächlicher Ausgaben berechnet.
+Die anrechenbaren Ausgaben werden grundsätzlich aufgrund von
+Pauschalbeträgen festgelegt. In Ermangelung von Pauschalbeträgen werden
+sie aufgrund tatsächlicher Ausgaben berechnet.
+
+2
 
 1
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
+Art. 3
+
 921.16
 
-Art. 3
 Höchstbetrag der anrechenbaren Ausgaben
+
 1 Der Höchstbetrag der anrechenbaren Ausgaben wird für jedes Vorhaben
+
 von der für die Erteilung von Beiträgen zuständigen Behörde im Voraus
 bestimmt.
 2 Bei der Festlegung werden die rationellsten Arbeitsmethoden
@@ -65,11 +76,13 @@ Mindestbetrag der anrechenbaren Ausgaben 500 Franken.
 1
 
 Art. 5
+
 Rückerstattung im Fall einer Zweckänderung
+
 Erfährt das subventionierte Objekt innert zwanzig Jahren seit der
 Auszahlung der letzten Beitragsrate eine Zweckänderung, so kann die für
-die Erteilung von Beiträgen zuständige Behörde verlangen, dass der
-Beitrag ganz oder teilweise zurückerstattet wird.
+die Erteilung von Beiträgen zuständige Behörde verlangen, dass der Beitrag
+ganz oder teilweise zurückerstattet wird.
 Art. 6
 Förderung von Betriebseinheiten (Art. 10 und 11 WSG)
 Beiträge für Werkhöfe (Anhang, Ziff. 2.4) werden nur rationellen
@@ -89,6 +102,9 @@ Berechnungskriterium Finanzkraft der Gemeinden und anderer
 juristischer Personen (Art. 66 Abs. 2 Bst. c WSG)
 1 Die Abstufung des Beitragssatzes (Satz) wird aufgrund des im Anhang
 vorgesehenen kantonalen Höchstsatzes (Höchstsatz) festgelegt.
+2 Die Finanzkraft der Gemeinden wird durch ihren Steuerpotenzialindex
+bestimmt. Ist die Finanzkraft der Gemeinden das einzige Kriterium für die
+Festlegung des Beitrags, so muss der Satz wie folgt abgestuft werden:
 Art. 8
 
 2
@@ -97,26 +113,22 @@ Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 921.16
 
-2
-
-Die Finanzkraft der Gemeinden wird durch ihren Finanzkraftindex
-bestimmt. Ist die Finanzkraft der Gemeinden das einzige Kriterium für die
-Festlegung des Beitrags, so muss der Satz wie folgt abgestuft werden:
-a) Finanzkraftindex ≤ 70:
+a) Steuerpotenzialindex ≤ 60:
 100 % des Höchstsatzes
-b) 70 < Finanzkraftindex ≤ 85:
+b) 60 < Steuerpotenzialindex ≤ 75:
 80 % des Höchstsatzes
-c) 85 < Finanzkraftindex ≤ 100:
+c) 75 < Steuerpotenzialindex ≤ 90:
 60 % des Höchstsatzes
-d) 100 < Finanzkraftindex ≤ 115:
+d) 90 < Steuerpotenzialindex ≤ 105:
 40 % des Höchstsatzes
-e) 115 < Finanzkraftindex ≤ 130:
+e) 105 < Steuerpotenzialindex ≤ 120:
 20 % des Höchstsatzes
-f) 130 < Finanzkraftindex:
+f) 120 < Steuerpotenzialindex:
 kein Beitrag
 3 Ist der Beitrag für einen Gemeindeverband bestimmt und die Finanzkraft
 das einzige Kriterium für die Festlegung des Beitrags, so muss der Satz im
-Verhältnis zur Finanzkraft jeder einzelnen Gemeinde abgestuft werden.
+Verhältnis zum Steuerpotenzialindex jeder einzelnen Gemeinde abgestuft
+werden.
 4 Ist für die Revierkörperschaften (Art. 10 und 11 WSG) und
 Waldverbesserungskörperschaften (Art. 13 WSG; Art. 8 Bst. a und 21 ff
 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen) die
@@ -131,15 +143,10 @@ Berechnungskriterium Finanzkraft natürlicher Personen
 1 Die Abstufung des Beitragssatzes (Satz) wird aufgrund des im Anhang
 vorgesehenen kantonalen Höchstsatzes (Höchstsatz) festgelegt.
 2 Die Finanzkraft natürlicher Personen wird einerseits bestimmt durch das
-Nettojahreseinkommen
-der
-letzten
-in
-Kraft
-getretenen
-Veranlagungsanzeige (Code 4.91) und andererseits durch die in ihrer
-letzten Steuererklärung aufgeführten Vermögenswerte (Art. 53–59 des
-Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern).
+Nettojahreseinkommen der letzten in Kraft getretenen Veranlagungsanzeige
+(Code 4.91) und andererseits durch die in ihrer letzten Steuererklärung
+aufgeführten Vermögenswerte (Art. 53–59 des Gesetzes vom 6. Juni 2000
+über die direkten Kantonssteuern).
 3 Natürliche Personen, deren Nettoeinkommen 130 000 Franken oder deren
 Vermögenswerte 1 Million Franken übersteigen, haben kein Anrecht auf
 einen Beitrag, wenn die Finanzkraft das einzige Kriterium für die
@@ -148,25 +155,22 @@ Festlegung des Beitrags ist.
 so muss der Satz wie folgt abgestuft werden:
 a) Nettoeinkommen ≤ 50 000 Fr.:
 100 % des Höchstsatzes
+b) 50 000 Fr. < Nettoeinkommen ≤ 70 000 Fr.:
+80 % des Höchstsatzes
+c) 70 000 Fr. < Nettoeinkommen ≤ 90 000 Fr.:
+60 % des Höchstsatzes
 Art. 9
 
 3
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-b)
-c)
-d)
-e)
+d) 90 000 Fr. < Nettoeinkommen ≤ 110 000 Fr.:
+e) 110 000 Fr. < Nettoeinkommen ≤ 130 000 Fr.:
 
 921.16
-
-50 000 Fr. < Nettoeinkommen ≤ 70 000 Fr.:
-80 % des Höchstsatzes
-70 000 Fr. < Nettoeinkommen ≤ 90 000 Fr.:
-60 % des Höchstsatzes
-90 000 Fr. < Nettoeinkommen ≤ 110 000 Fr.: 40 % des Höchstsatzes
-110 000 Fr. < Nettoeinkommen ≤ 130 000 Fr.: 20 % des Höchstsatzes
+40 % des Höchstsatzes
+20 % des Höchstsatzes
 
 Art. 10
 Technische Ausführungsweisungen
@@ -175,16 +179,22 @@ Weisungen zur Ausführung der Förderungsmassnahmen. Die Weisungen
 werden von der Direktion der Institutionen und der Land- und
 Forstwirtschaft genehmigt.
 Art. 11
+
 Änderungen
+
 Die Verordnung vom 3. Dezember 2002 über die Bekämpfung des
 Borkenkäfers (SGF 921.12) wird wie folgt geändert:
 …
 Art. 12
+
 Übergangsbestimmung
+
 Diese Verordnung ist auf Beitragsgesuche, die bei ihrem Inkrafttreten
 hängig sind, anwendbar.
 Art. 13
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. April 2004 in Kraft.
 
 4
@@ -195,7 +205,6 @@ Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Anhang
 Subventionierte Massnahmen, Beitragsarten und -kriterien
-
 1
 
 Von Bund und Kanton unterstützte Massnahmen
@@ -254,12 +263,6 @@ Holzerlösen
 20–120 Franken pro
 m3 Holz
 
-5
-
-921.16
-
-Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
-
 Andere Kosten
 (Begleitmassnahmen)
 
@@ -269,6 +272,12 @@ Pauschalbetrag
 Hektare beeinflusste
 Waldfläche und
 Vierjahresperiode
+
+5
+
+921.16
+
+Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Planung und Leitung
 der Arbeiten
@@ -337,15 +346,6 @@ Massnahmen
 
 Arten/Kriterien
 
-Kantonaler Satz
-oder Pauschalbetrag
-
-6
-
-921.16
-
-Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
-
 Instandstellung,
 Verbesserung oder
 ausnahmsweise
@@ -353,6 +353,19 @@ Neuerstellung von
 Waldwegen
 
 Fixer Satz
+
+Kantonaler Satz
+oder Pauschalbetrag
+
+60 % der
+anrechenbaren
+Ausgaben
+
+6
+
+921.16
+
+Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Errichtung,
 Verbesserung oder
@@ -364,10 +377,6 @@ Bedeutung des Projekts
 für die vom Perimeter
 anrechenbaren
 betroffenen Schutzwälder Ausgaben
-
-60 % der
-anrechenbaren
-Ausgaben
 
 1.3 Biologische Vielfalt des Waldes (Art. 64d WSG)
 1.3.1 Waldreservate
@@ -421,18 +430,12 @@ Hektare und
 Vertragsjahr
 
 1.3.3 Waldbehandlung zur Erhaltung der biologischen Vielfalt
-Massnahmen
-
-Arten/Kriterien
-
 Kantonaler Satz
 oder Pauschalbetrag
 
-7
+Massnahmen
 
-Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
-
-921.16
+Arten/Kriterien
 
 Schaffung von stufigen
 Waldrändern
@@ -450,6 +453,11 @@ Pauschalbetrag
 
 4000 Franken pro
 behandelte Hektare
+7
+
+921.16
+
+Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Pflanzung seltener
 Baumarten, ohne
@@ -525,19 +533,20 @@ und
 Vierjahresperiode
 
 Nur vom Kanton unterstützte Massnahmen (Art. 64 WSG)
+
+2.1 Verjüngung und Jungwaldpflege (Art. 64 Bst. a WSG)
+Massnahmen
+
+Arten/Kriterien
+
+Kantonaler Satz
+oder Pauschalbetrag
+
 8
 
 921.16
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
-
-2.1 Verjüngung und Jungwaldpflege (Art. 64 Bst. a WSG)
-Kantonaler Satz
-oder Pauschalbetrag
-
-Massnahmen
-
-Arten/Kriterien
 
 Defizitäre Holzernte
 zur Bestandesverjüngung
@@ -572,8 +581,8 @@ oder Pauschalbetrag
 
 Zusätzliche Kosten für Pauschalbetrag gemäss
 die Begründung, Pflege Bedeutung der
-oder Verjüngung von
 Erholungsfunktion
+oder Verjüngung von
 Beständen, für die
 defizitäre Holzernte aus
 Sicherheitsgründen, für
@@ -604,8 +613,6 @@ oder Pauschalbetrag
 
 9
 
-921.16
-
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Zusätzliche Kosten für Pauschalbetrag gemäss
@@ -623,6 +630,7 @@ wie Baumartenmischung und
 Erhöhung der
 Bestandesvielfalt)
 
+921.16
 20–150 Franken pro
 Hektare und Jahr
 
@@ -670,8 +678,8 @@ Finanzkraft
 anrechenbaren
 Ausgaben
 
-2.5 Massnahmen zur Verbesserung der
-Bewirtschaftungsbedingungen (Art. 64 Bst. e WSG)
+2.5 Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen
+(Art. 64 Bst. e WSG)
 Massnahmen
 
 Arten/Kriterien
@@ -766,10 +774,12 @@ Hektare
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-Planung und Umsetzung Art des Projekts
+Planung und Umsetzung
 von Schutzmassnahmen
 gegen Naturgefahren
 (gemäss Art. 38 WSG)
+
+Art des Projekts
 
 13,5–45 % der
 anrechenbaren
@@ -793,8 +803,8 @@ oder Pauschalbetrag
 anrechenbaren
 Ausgaben
 
-2.8 Beratung der Waldeigentümerinnen und Waldeigentümer (Art.
-64 Bst. h WSG)
+2.8 Beratung der Waldeigentümerinnen und Waldeigentümer (Art. 64
+Bst. h WSG)
 Massnahmen
 
 Arten/Kriterien
