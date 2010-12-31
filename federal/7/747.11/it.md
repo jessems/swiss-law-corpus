@@ -4,1528 +4,808 @@ sr: "747.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/62_63_63"
 title: "Legge federale del 28 settembre 1923 sul registro del naviglio"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/62_63_63/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-40-62_63_63-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/62_63_63/20110101/it/xml/fedlex-data-admin-ch-eli-cc-40-62_63_63-20110101-it-xml-2.xml"
+format: "akn"
 ---
 
-Legge federale
-sul registro del naviglio
-
 747.11
 
-del 28 settembre 1923 (Stato 13 giugno 2006)
+Legge federale<br>sul registro del naviglio
+
+del 28 settembre 1923 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 24ter, 64 e 64bis della Costituzione federale1;
-visto il messaggio del Consiglio federale del 31 ottobre 1922,
+
+visti gli articoli 24<sup>ter</sup>, 64 e 64<sup>bis</sup> della Costituzione federale[^1], <br>visto il messaggio del Consiglio federale del 31 ottobre 1922,
+
 decreta:
 
-I. Registro del naviglio
-a. Autorità
-Art. 12
-A.3 Ufficio del
-registro del
-naviglio e
-autorità della
-navigazione
-renana
+# I. Registro del naviglio
 
-1 Gli uffici del registro fondiario dichiarati competenti dal Consiglio
+## a. Autorità
 
-federale (uffici del registro del naviglio, detti qui di seguito «uffici del
-registro») tengono un registro federale del naviglio, nel quale devono
-essere eseguite tutte le iscrizioni ed annotazioni previste dalla legge.
-2 L’autorità
+### A.<sup>[^2]</sup> Ufficio del registro del <br>naviglio e autorità della <br>navigazione <br>renana
 
-della navigazione renana del Cantone nel cui registro
-dev’essere intavolata una nave adoperata sul Reno a valle di Rheinfelden (nave renana) è competente per il rilascio e il ritiro:
-a.
+###### Art. 1[^3]
 
-del documento previsto nell’articolo 2 capoverso 3 della Convenzione riveduta per la navigazione sul Reno, del 17 ottobre
-18684;
+<sup>1</sup> Gli uffici del registro fondiario dichiarati competenti dal Consiglio federale (uffici del registro del naviglio, detti qui di seguito «uffici del registro») tengono un registro federale del naviglio, nel quale devono essere eseguite tutte le iscrizioni ed annotazioni previste dalla legge.
 
-b.
+<sup>2</sup>
 
-dell’attestazione di cui all’articolo 4 capoversi 2 e 3 della presente legge.5
+L’autorità della navigazione renana del Cantone nel cui registro dev’essere intavolata una nave adoperata sul Reno a valle di Rheinfelden (nave renana) è competente per il rilascio e il ritiro:
 
-Art. 2
-B. Vigilanza
+- a. del documento previsto nell’articolo 2 capoverso 3 della Convenzione riveduta per la navigazione sul Reno, del 17 ottobre 1868[^4];
+- b. dell’attestazione di cui all’articolo 4 capoversi 2 e 3 della presente legge.[^5]
 
-1 Le autorità cantonali di vigilanza sul registro fondiario invigilano la
+### B. Vigilanza
 
-tenuta del registro del naviglio (detto qui di seguito «registro»).
-2 L’autorità superiore di vigilanza è il Consiglio federale.
+###### Art. 2
 
-CS 7 305
-1
-[CS 1 3]
-2
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-3
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-4
-RS 0.747.224.101
-5
-Introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
+<sup>1</sup> Le autorità cantonali di vigilanza sul registro fondiario invigilano la tenuta del registro del naviglio (detto qui di seguito «registro»).
 
-1
+<sup>2</sup> L’autorità superiore di vigilanza è il Consiglio federale.
 
-747.11
+<sup>3</sup> Sono applicabili per analogia le disposizioni concernenti la vigilanza sul registro fondiario.
 
-Navigazione
+### C. Ricorso
 
-3 Sono applicabili per analogia le disposizioni concernenti la vigilanza
+###### Art. 3[^6]
 
-sul registro fondiario.
-Art. 36
-C. Ricorso
+<sup>1</sup> Contro la gestione dell’ufficio del registro si può ricorrere all’autorità cantonale di vigilanza. Se il ricorso è diretto contro il rifiuto di una richiesta d’iscrizione, d’annotazione, di modificazione o di radiazione, il termine di ricorso è di trenta giorni. In tutti gli altri casi non è fissato alcun termine.
 
-1 Contro la gestione dell’ufficio del registro si può ricorrere all’autorità
+<sup>2</sup> Le decisioni dell’autorità della navigazione renana possono essere impugnate presso un’autorità cantonale di ricorso. I Cantoni disciplinano la procedura.[^7]
 
-cantonale di vigilanza. Se il ricorso è diretto contro il rifiuto di una
-richiesta d’iscrizione, d’annotazione, di modificazione o di radiazione,
-il termine di ricorso è di trenta giorni. In tutti gli altri casi non è fissato
-alcun termine.
-2 Le decisioni dell’autorità della navigazione renana possono essere
+<sup>3</sup> …[^8]
 
-impugnate presso un’autorità cantonale di ricorso. I Cantoni disciplinano la procedura.7
-3 ...8
+## b. Intavolazione
 
-b. Intavolazione
-Art. 49
-A. Intavolazione
-I. Obbligatoria
+### A. Intavolazione
 
-1 Sono intavolate nel registro le navi che:
+#### I. Obbligatoria
 
-a.
+###### Art. 4[^9]
 
-appartengono per più della metà a uno o più proprietari domiciliati in Svizzera ovvero a una o più società commerciali o
-persone giuridiche o loro filiali con sede in Svizzera;
+<sup>1</sup>
 
-b.
+Sono intavolate nel registro le navi che:
 
-sono adibite al trasporto professionale di persone o di merci in
-acque interne svizzere, quelle confinarie comprese, o sul Reno
-a valle di Rheinfelden, e
+- a. appartengono per più della metà a uno o più proprietari domiciliati in Svizzera ovvero a una o più società commerciali o persone giuridiche o loro filiali con sede in Svizzera;
+- b. sono adibite al trasporto professionale di persone o di merci in acque interne svizzere, quelle confinarie comprese, o sul Reno a valle di Rheinfelden, e
+- c. hanno una portata di almeno 20 t o, se non sono adibite al trasporto di merci, un dislocamento di almeno 10 m<sup>3</sup>.
 
-c.
+<sup>2</sup>
 
-hanno una portata di almeno 20 t o, se non sono adibite al trasporto di merci, un dislocamento di almeno 10 m3.
+Una nave renana è tuttavia intavolata nel registro soltanto se l’autorità della navigazione renana attesta all’ufficio del registro che la nave:
 
-2 Una nave renana è tuttavia intavolata nel registro soltanto se l’auto-
+- a. può battere bandiera svizzera sul Reno, e
+- b. appartiene a un’impresa o filiale economicamente e commercialmente indipendente che disponga in Svizzera di un’organizzazione adeguata per provvedere alla sua gestione, armamento e equipaggiamento.
 
-rità della navigazione renana attesta all’ufficio del registro che la nave:
+<sup>3</sup> Se gli atti di gestione sono compiuti a bordo, dal capitano o da un membro dell’equipaggio, e l’autorità della navigazione renana attesta una corrispondente dichiarazione del proprietario, una nave renana può essere intavolata nel registro soltanto se non appartiene in proprietà, comproprietà o proprietà comune a una persona giuridica o a una società commerciale.
 
-6
-7
-8
+<sup>4</sup> Se vi sono interessi legittimi, il Consiglio federale può, designando l’ufficio del registro competente, autorizzare l’intavolazione di navi adoperate in altre acque.
 
-9
+#### II. Facoltativa
 
-2
+###### Art. 5[^10]
 
-a.
+<sup>1</sup> Su richiesta del proprietario, possono essere intavolate nel registro anche navi non adibite al trasporto professionale di persone o merci. Tali navi devono avere una portata di almeno 10 t o, se non sono adibite al trasporto di merci, un dislocamento di almeno 5 m<sup>3</sup>; devono inoltre adempiere le altre condizioni di cui all’articolo 4 capoverso 1.
 
-può battere bandiera svizzera sul Reno, e
+<sup>2</sup> Se si tratta di una nave renana adibita al trasporto professionale, devono essere adempite anche le condizioni di cui all’articolo 4 capoversi 2 e 3.
 
-b.
+#### III. Esclusione
 
-appartiene a un’impresa o filiale economicamente e commercialmente indipendente che disponga in Svizzera di un’organizzazione adeguata per provvedere alla sua gestione, armamento e equipaggiamento.
+###### Art. 6
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Introdotto dal n. I della LF del 4 ott. 1985 (RU 1986 1130; FF 1984 II 1357). Abrogato dal
-n. 79 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal
-1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
+<sup>1</sup> Le navi appartenenti a un’impresa che eserciti la navigazione in virtù di una concessione della Confederazione, non sono intavolate nel registro; ad esse si applica la legge federale del 25 settembre 1917[^11] concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese.
 
-Registro del naviglio – LF
+<sup>2</sup> Inoltre la presente legge non è applicabile al naviglio delle Ferrovie federali svizzere.[^12]
 
-747.11
+### B. Procedura di intavolazione
 
-3 Se gli atti di gestione sono compiuti a bordo, dal capitano o da un
+#### I. Obbligo della notificazione
 
-membro dell’equipaggio, e l’autorità della navigazione renana attesta
-una corrispondente dichiarazione del proprietario, una nave renana può
-essere intavolata nel registro soltanto se non appartiene in proprietà,
-comproprietà o proprietà comune a una persona giuridica o a una
-società commerciale.
-4 Se vi sono interessi legittimi, il Consiglio federale può, designando
+###### Art. 7
 
-l’ufficio del registro competente, autorizzare l’intavolazione di navi
-adoperate in altre acque.
-Art. 510
-II. Facoltativa
+<sup>1</sup> Il proprietario di una nave che soddisfi alle condizioni dell’articolo 4 è tenuto a notificarla per l’intavolazione nel registro prima d’iniziare con essa le corse regolari.
 
-1 Su richiesta del proprietario, possono essere intavolate nel registro
+<sup>2</sup> Se la nave è in comproprietà, l’obbligo della notificazione corre per ciascuno dei comproprietari. Esso incombe, nelle società in nome collettivo, in accomandita e in accomandita per azioni, ai soci personalmente responsabili, nelle società anonime e nelle società cooperative, ai loro rappresentanti autorizzati a firmare.
 
-anche navi non adibite al trasporto professionale di persone o merci.
-Tali navi devono avere una portata di almeno 10 t o, se non sono adibite al trasporto di merci, un dislocamento di almeno 5 m3; devono
-inoltre adempiere le altre condizioni di cui all’articolo 4 capoverso 1.
-2 Se si tratta di una nave renana adibita al trasporto professionale,
+<sup>3</sup> Se vi sono più persone tenute alla notificazione, basta quella d’una di esse.
 
-devono essere adempite anche le condizioni di cui all’articolo 4 capoversi 2 e 3.
-Art. 6
-III. Esclusione
+#### II. Intavolazione d’ufficio
 
-1 Le navi appartenenti a un’impresa che eserciti la navigazione in virtù
+###### Art. 8
 
-di una concessione della Confederazione, non sono intavolate nel
-registro; ad esse si applica la legge federale del 25 settembre 191711
-concernente la costituzione di pegni sulle imprese di strade ferrate e di
-navigazione e la liquidazione forzata di queste imprese.
-2 Inoltre la presente legge non è applicabile al naviglio delle Ferrovie
+<sup>1</sup> Se per una nave che soddisfa alle condizioni di cui all’articolo 4 non è eseguita la notificazione, l’ufficio del registro invita la o le persone tenute alla stessa, a presentarla entro dieci giorni o ad esporgli per iscritto i motivi del rifiuto.
 
-federali svizzere.12
-Art. 7
-B. Procedura di
-intavolazione
-I. Obbligo della
-notificazione
+<sup>2</sup> Se la persona invitata rifiuta di fare la notificazione o non comunica entro il termine fissato i motivi del rifiuto, l’ufficio del registro sottopone il caso all’autorità di vigilanza. Questa decide senza indugio se si avverino le condizioni di cui all’articolo 4.
 
-1 Il proprietario di una nave che soddisfi alle condizioni dell’articolo 4
+<sup>3</sup> Se l’autorità di vigilanza considera come date le condizioni dell’intavolazione e non è stato presentato, o è stato respinto un ricorso al Tribunale federale, l’autorità di vigilanza ordina all’ufficio del registro di procedere all’intavolazione.[^13]
 
-è tenuto a notificarla per l’intavolazione nel registro prima d’iniziare
-con essa le corse regolari.
-2 Se la nave è in comproprietà, l’obbligo della notificazione corre per
+#### III. Notificazione
 
-ciascuno dei comproprietari. Esso incombe, nelle società in nome
-collettivo, in accomandita e in accomandita per azioni, ai soci personalmente responsabili, nelle società anonime e nelle società cooperative, ai loro rappresentanti autorizzati a firmare.
-10
-11
-12
+##### a. Ufficio <br>del registro <br>competente <br>per luogo
 
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-RS 742.211
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+###### Art. 9[^14]
 
-3
+<sup>1</sup> L’intavolazione compete all’ufficio del registro dichiarato competente dal Consiglio federale per le acque in cui è adoperata la nave.
 
-747.11
+<sup>2</sup> Se più uffici del registro di diversi Cantoni sono competenti per le stesse acque, il proprietario può notificare la nave presso l’ufficio di sua scelta. Ogni Cantone può nondimeno stabilire che le navi di proprietari domiciliati o con sede nel suo territorio debbano essere intavolate in un suo registro.
 
-Navigazione
+##### b. Forma e <br>contenuto
 
-3 Se vi sono più persone tenute alla notificazione, basta quella d’una di
+###### Art. 10[^15]
 
-esse.
-Art. 8
-II. Intavolazione
-d’ufficio
+<sup>1</sup> La notificazione è fatta al competente ufficio del registro mediante una dichiarazione scritta, firmata dal notificante.
 
-1 Se per una nave che soddisfa alle condizioni di cui all’articolo 4 non
+<sup>2</sup>
 
-è eseguita la notificazione, l’ufficio del registro invita la o le persone
-tenute alla stessa, a presentarla entro dieci giorni o ad esporgli per
-iscritto i motivi del rifiuto.
-2 Se la persona invitata rifiuta di fare la notificazione o non comunica
+La notificazione deve indicare:
 
-entro il termine fissato i motivi del rifiuto, l’ufficio del registro sottopone il caso all’autorità di vigilanza. Questa decide senza indugio se si
-avverino le condizioni di cui all’articolo 4.
-3 Se l’autorità di vigilanza considera come date le condizioni dell’inta-
+- 1. la data e il luogo della costruzione della nave e il nome del costruttore;
+- 2. il tipo e il materiale di costruzione della nave;
+- 3.[^16] la portata della nave o, trattandosi di nave non adibita al trasporto di merci, il suo dislocamento, come pure, per le navi con propulsione propria, la potenza motrice;
+- 4. il nome e gli altri segni distintivi della nave;
+- 5. la lunghezza, la larghezza e la profondità d’immersione della nave;
+- 6. il nome, il domicilio e la nazionalità del o dei proprietari;
+- 7. le acque in cui è adoperata la nave;
+- 7<sup>bis</sup>.[^17] per le navi renane adibite al trasporto professionale di persone o merci, l’attestazione di cui all’articolo 4 capoversi 2 e 3;
+- 8. il registro svizzero od estero in cui è od era intavolata la nave;
+- 9. ove occorra, il carattere condizionale della notificazione conformemente all’articolo 15.
 
-volazione e non è stato presentato, o è stato respinto un ricorso al
-Tribunale federale, l’autorità di vigilanza ordina all’ufficio del registro
-di procedere all’intavolazione.13
-Art. 914
-III. Notificazione 1 L’intavolazione compete all’ufficio del registro dichiarato compea. Ufficio
-tente dal Consiglio federale per le acque in cui è adoperata la nave.
-del registro
-competente
-2 Se più uffici del registro di diversi Cantoni sono competenti per le
-per luogo
+<sup>3</sup> Se sopraggiungono mutamenti nei fatti menzionati ai numeri 2 a 5, essi devono essere immediatamente notificati all’ufficio del registro dalla persona tenuta alla notificazione giusta l’articolo 7, se si tratta di una nave la cui intavolazione è obbligatoria, e dal proprietario per quelle la cui intavolazione è facoltativa.
 
-stesse acque, il proprietario può notificare la nave presso l’ufficio di
-sua scelta. Ogni Cantone può nondimeno stabilire che le navi di proprietari domiciliati o con sede nel suo territorio debbano essere intavolate in un suo registro.
-Art. 1015
+##### c. Prova
 
-b. Forma e
-contenuto
+###### Art. 11[^18]
 
-1 La notificazione è fatta al competente ufficio del registro mediante
+<sup>1</sup> Chi notifica la nave per l’intavolazione deve rendere verosimili il suo diritto di proprietà e le indicazioni di cui all’articolo 10 capoverso 2 numeri 1 a 7, 8 e 9.[^19]
 
-una dichiarazione scritta, firmata dal notificante.
-2 La notificazione deve indicare:
+<sup>2</sup> Chi notifica mutamenti, giusta l’articolo 10 capoverso 3, ne fornirà la giustificazione.
 
-13
-14
-15
+<sup>3</sup> I documenti giustificativi possono essere prodotti in una lingua ufficiale della Confederazione.
 
-4
+##### d. Documenti da allegare per le navi estere
 
-1.
+###### Art. 12[^20]
 
-la data e il luogo della costruzione della nave e il nome del
-costruttore;
+Se la nave era intavolata in un registro estero, alla notificazione va unita una dichiarazione dell’ufficio estero, attestante che la nave è stata radiata dal registro.
 
-2.
+#### IV. Esame e iscrizione
 
-il tipo e il materiale di costruzione della nave;
+###### Art. 13[^21]
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+<sup>1</sup> L’ufficio del registro, se considera come date le condizioni dell’intavolazione, intavola la nave, iscrive i diritti reali e le annotazioni dichiarati e rilascia un certificato d’intavolazione.
 
-Registro del naviglio – LF
+<sup>2</sup> L’intavolazione di una nave non costituisce in sé una sede stabile nel luogo dell’intavolazione né si ha come importazione della nave in Svizzera.
 
-747.11
+#### V. Intavolazione indebita
 
-3.16 la portata della nave o, trattandosi di nave non adibita al trasporto di merci, il suo dislocamento, come pure, per le navi
-con propulsione propria, la potenza motrice;
-4.
+###### Art. 14[^22]
 
-il nome e gli altri segni distintivi della nave;
+<sup>1</sup> Se una nave è stata intavolata indebitamente, ognuno che ne sia pregiudicato nei suoi diritti reali può chiedere, entro cinque anni dall’intavolazione, che la nave sia radiata dal registro. Rimangono riservati i diritti reali acquisiti da terzi in buona fede per effetto dell’iscrizione, e le azioni di risarcimento.
 
-5.
+<sup>2</sup> La causa può essere proposta al giudice competente giusta l’articolo 37.
 
-la lunghezza, la larghezza e la profondità d’immersione della
-nave;
+#### VI. Intavolazione condizionale
 
-6.
+###### Art. 15[^23]
 
-il nome, il domicilio e la nazionalità del o dei proprietari;
+<sup>1</sup> Su richiesta, una nave intavolata all’estero può essere intavolata condizionalmente nel registro, intavolazione, iscrizioni e annotazioni essendo fatte con la clausola ch’esse diverranno efficaci solo allor che la nave sarà stata radiata dal registro estero precedente.
 
-7.
+<sup>2</sup> Al notificante è rilasciato un estratto del registro con le iscrizioni e le annotazioni condizionali e con la clausola che queste diverranno efficaci solo allor che la nave sarà stata radiata dal registro precedente.
 
-le acque in cui è adoperata la nave;
+<sup>3</sup> Prodotta la dichiarazione attestante che la nave è stata radiata dal registro precedente, l’ufficio del registro cancella la clausola d’intavolazione e d’iscrizione condizionali e rilascia il certificato d’intavolazione. L’effetto dell’intavolazione, delle iscrizioni e delle annotazioni risale al momento della radiazione della nave dal registro precedente.
 
-7bis.17 per le navi renane adibite al trasporto professionale di persone o merci, l’attestazione di cui all’articolo 4 capoversi 2 e
-3;
-8.
+#### VII. Grida e purgazione di diritti di pegno legali
 
-il registro svizzero od estero in cui è od era intavolata la nave;
+###### Art. 16[^24]
 
-9.
+<sup>1</sup> L’intavolazione e la radiazione di una nave sono pubblicate nel *Foglio ufficiale svizzero di commercio* dall’ufficio del registro. I Cantoni possono inoltre prescrivere la pubblicazione nel Foglio ufficiale cantonale.
 
-ove occorra, il carattere condizionale della notificazione conformemente all’articolo 15.
+<sup>2</sup> In caso di alienazione contrattuale della nave, l’ufficio del registro, a richiesta dell’acquirente e per informazione di questo, invita, mediante avviso pubblicato due volte nel *Foglio ufficiale svizzero di com**mercio,* i titolari di crediti garantiti da diritti di pegno legali dispensati da iscrizione (art. 53<sup>bis</sup>) a comunicargli, entro il termine di almeno un mese dalla seconda pubblicazione, se essi intendono mantenere il diritto di pegno anche nei confronti dell’acquirente.
 
-3 Se sopraggiungono mutamenti nei fatti menzionati ai numeri 2 a 5,
+<sup>3</sup> Il creditore che lascia trascorrere infruttuosamente questo termine perde il proprio diritto di pegno sulla nave; a questo diritto è in tal caso sostituito un diritto di pegno legale dispensato da iscrizione sul credito spettante all’alienante per il pagamento del prezzo di vendita, in quanto ancora scoperto.
 
-essi devono essere immediatamente notificati all’ufficio del registro
-dalla persona tenuta alla notificazione giusta l’articolo 7, se si tratta di
-una nave la cui intavolazione è obbligatoria, e dal proprietario per
-quelle la cui intavolazione è facoltativa.
-Art. 1118
-c. Prova
+#### VIII.<sup>[^25]</sup> Distintivo esterno
 
-1 Chi notifica la nave per l’intavolazione deve rendere verosimili il suo
+###### Art. 17
 
-diritto di proprietà e le indicazioni di cui all’articolo 10 capoverso 2
-numeri 1 a 7, 8 e 9.19
-2 Chi notifica mutamenti, giusta l’articolo 10 capoverso 3, ne fornirà la
+<sup>1</sup> Tutti i battelli intavolati nel registro sono muniti di un distintivo esterno.
 
-giustificazione.
-3 I documenti giustificativi possono essere prodotti in una lingua uffi-
+<sup>2</sup> Il Consiglio federale stabilisce la forma, la dimensione e il collocamento del distintivo.
 
-ciale della Confederazione.
-Art. 1220
-d. Documenti da
-allegare per le
-navi estere
+### C.<sup>[^26]</sup> Trasferimento e <br>radiazione
 
-16
-17
-18
-19
-20
+#### I. Trasferimento in un altro <br>registro
 
-Se la nave era intavolata in un registro estero, alla notificazione va
-unita una dichiarazione dell’ufficio estero, attestante che la nave è stata
-radiata dal registro.
+###### Art. 18[^27]
 
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+<sup>1</sup> Se una nave intavolata è adoperata permanentemente in acque soggette alla competenza di un altro ufficio del registro, o se il proprietario intende trasferire la sua nave in un altro registro designato per le stesse acque, questi è tenuto a presentare all’ufficio presso cui è intavolata la nave una richiesta scritta, corredata del certificato d’intavolazione, intesa al trasferimento della nave nel nuovo registro.
 
-5
+<sup>2</sup> L’ufficio del registro in cui è intavolata la nave trasmette all’altro un estratto completo di tutte le iscrizioni ed annotazioni, come anche i documenti giustificativi che la concernono. Sulla scorta di quest’elementi, il nuovo ufficio del registro intavola la nave e procede alle iscrizioni e annotazioni, ne avverte i titolari di diritti reali e di annotazioni, rende pubblico il trasferimento in conformità dell’articolo 16 capoverso 1 e rilascia al proprietario un nuovo certificato d’intavolazione.
 
-747.11
+<sup>3</sup> L’intavolazione della nave nel nuovo registro è comunicata al precedente ufficio del registro, il quale, sulla scorta di questa comunicazione, procede alla radiazione della nave.
 
-Navigazione
+<sup>4</sup> Quanto al foro ed al luogo d’esecuzione, durante un anno a contare dalla pubblicazione ufficiale del trasferimento, i titolari di diritti reali sulla nave possono ancora prevalersi del luogo d’intavolazione precedente.[^28]
 
-Art. 1321
-IV. Esame e
-iscrizione
+#### I a.Cessazione delle condizioni d’intavolazione
 
-1 L’ufficio del registro, se considera come date le condizioni dell’inta-
+###### Art. 19[^29]
 
-volazione, intavola la nave, iscrive i diritti reali e le annotazioni dichiarati e rilascia un certificato d’intavolazione.
-2 L’intavolazione di una nave non costituisce in sé una sede stabile nel
+<sup>1</sup> Se le condizioni dell’intavolazione in Svizzera secondo l’articolo 4 non sono più adempite, il proprietario e, in caso di alienazione contrattuale, anche l’acquirente, o soltanto quest’ultimo se si tratta di devoluzione d’eredità o di esecuzione forzata, devono, senza indugio, presentare una richiesta scritta, corredata del certificato d’intavolazione, intesa alla radiazione della nave. È applicabile l’articolo 7 capoversi 2 e 3. Se la richiesta inerente a una nave renana non è presentata, l’autorità di vigilanza può, d’ufficio, ordinare la radiazione e farla menzionare nel registro.[^30]
 
-luogo dell’intavolazione né si ha come importazione della nave in
-Svizzera.
-Art. 1422
-V. Intavolazione
-indebita
+<sup>2</sup> L’ufficio menziona la richiesta nel registro e ne informa con lettera raccomandata i titolari di iscrizioni e di annotazioni, invitandoli a fare opposizione entro venti giorni e avvertendoli che in caso contrario la nave sarà radiata dal registro. Dal momento della menzione, il proprietario di una nave renana può prevalersi dell’intavolazione della nave in un registro svizzero soltanto a tutela di diritti derivanti da iscrizioni e annotazioni.[^31]
 
-1 Se una nave è stata intavolata indebitamente, ognuno che ne sia pre-
+<sup>3</sup> In caso d’opposizione, la nave non può essere radiata; l’ufficio del registro comunica al proprietario le opposizioni proposte. Se si tratta di una nave renana, l’opposizione diventa però inefficace dopo cinque anni e la nave va allora radiata, salvo divieto del giudice.[^32]
 
-giudicato nei suoi diritti reali può chiedere, entro cinque anni dall’intavolazione, che la nave sia radiata dal registro. Rimangono riservati i
-diritti reali acquisiti da terzi in buona fede per effetto dell’iscrizione, e
-le azioni di risarcimento.
-2 La causa può essere proposta al giudice competente giusta l’arti-
+<sup>4</sup> Se non vi è opposizione, la nave è radiata dal registro.
 
-colo 37.
-Art. 1523
-VI. Intavolazione condizionale
+#### II. Perdita. <br>Innavigabilità
 
-1 Su richiesta, una nave intavolata all’estero può essere intavolata con-
+###### Art. 20
 
-dizionalmente nel registro, intavolazione, iscrizioni e annotazioni
-essendo fatte con la clausola ch’esse diverranno efficaci solo allor che
-la nave sarà stata radiata dal registro estero precedente.
-2 Al notificante è rilasciato un estratto del registro con le iscrizioni e le
+<sup>1</sup> In caso di perdita e di innavigabilità permanente di una nave intavolata, il proprietario è tenuto a darne senza indugio avviso all’ufficio del registro. È applicabile l’articolo 7 capoversi 2 e 3.
 
-annotazioni condizionali e con la clausola che queste diverranno
-efficaci solo allor che la nave sarà stata radiata dal registro precedente.
-3 Prodotta la dichiarazione attestante che la nave è stata radiata dal
+<sup>2</sup> L’ufficio menziona l’avviso nel registro e ne informa con lettera raccomandata i titolari di iscrizioni ed annotazioni, avvertendoli che, trascorsi sei mesi, la nave sarà radiata dal registro sempreché non vi sia fatta opposizione.
 
-registro precedente, l’ufficio del registro cancella la clausola d’intavolazione e d’iscrizione condizionali e rilascia il certificato d’intavolazione. L’effetto dell’intavolazione, delle iscrizioni e delle annotazioni risale al momento della radiazione della nave dal registro precedente.
+<sup>3</sup> L’opposizione contro la radiazione della nave diventa inefficace dopo cinque anni e la nave va allora radiata salvo divieto del giudice.[^33]
 
-21
-22
-23
+#### III. Cessazione delle condizioni per l’intavolazione <br>obbligatoria
 
-6
+###### Art. 21
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+<sup>1</sup> Se una nave, pur potendo rimanere intavolata nel registro, cessa di rispondere alle condizioni dell’intavolazione obbligatoria, ne sarà fatta menzione nel registro.[^34]
 
-Registro del naviglio – LF
+<sup>2</sup> Le iscrizioni e annotazioni concernenti le navi sono mantenute fin tanto che il proprietario non abbia fatto uso del diritto conferitogli dall’articolo 22.
 
-747.11
+#### IV. Navi intavolate facoltativamente
 
-Art. 1624
-VII. Grida e
-purgazione di
-diritti di pegno
-legali
+###### Art. 22
 
-1 L’intavolazione
+Le navi che non rispondono alle condizioni dell’articolo 4 possono, in ogni tempo, a richiesta scritta del proprietario, essere di nuovo radiate dal registro, purché non esistano iscrizioni o annotazioni o i titolari di iscrizioni o di annotazioni consentano per iscritto alla radiazione.
 
-e la radiazione di una nave sono pubblicate nel
-Foglio ufficiale svizzero di commercio dall’ufficio del registro. I
-Cantoni possono inoltre prescrivere la pubblicazione nel Foglio ufficiale cantonale.
+### D. Spese
 
-2 In caso di alienazione contrattuale della nave, l’ufficio del registro, a
+###### Art. 23
 
-richiesta dell’acquirente e per informazione di questo, invita, mediante
-avviso pubblicato due volte nel Foglio ufficiale svizzero di commercio,
-i titolari di crediti garantiti da diritti di pegno legali dispensati da
-iscrizione (art. 53bis) a comunicargli, entro il termine di almeno un
-mese dalla seconda pubblicazione, se essi intendono mantenere il
-diritto di pegno anche nei confronti dell’acquirente.
-3 Il creditore che lascia trascorrere infruttuosamente questo termine
+Le spese derivanti all’ufficio del registro dalla procedura di cui agli articoli 13 a 22 sono sopportate dal proprietario della nave; l’ufficio del registro è autorizzato a chiedergli un acconto adeguato.
 
-perde il proprio diritto di pegno sulla nave; a questo diritto è in tal caso
-sostituito un diritto di pegno legale dispensato da iscrizione sul credito
-spettante all’alienante per il pagamento del prezzo di vendita, in quanto ancora scoperto.
-Art. 17
-VIII.25 Distintivo esterno
+## c. Impianto e tenuta del registro del naviglio
 
-1 Tutti i battelli intavolati nel registro sono muniti di un distintivo
+### A. Libro mastro
 
-esterno.
-2 Il Consiglio federale stabilisce la forma, la dimensione e il colloca-
+###### Art. 24
 
-mento del distintivo.
-Art. 1826
-C.27 Trasferimento e
-radiazione
-I. Trasferimento
-in un altro
-registro
+<sup>1</sup> A ciascuna nave intavolata nel registro è assegnato un foglio speciale con un numero d’ordine.
 
-1 Se una nave intavolata è adoperata permanentemente in acque sog-
+<sup>2</sup> In ciascun foglio sono iscritti, in rubriche speciali, oltre alla descrizione della nave, quale risulta dalla notificazione di intavolazione, i diritti menzionati nell’articolo 26 capoverso 1 numeri 1 a 3.
 
-gette alla competenza di un altro ufficio del registro, o se il proprietario intende trasferire la sua nave in un altro registro designato per le
-stesse acque, questi è tenuto a presentare all’ufficio presso cui è intavolata la nave una richiesta scritta, corredata del certificato d’intavolazione, intesa al trasferimento della nave nel nuovo registro.
-2 L’ufficio del registro in cui è intavolata la nave trasmette all’altro un
+### B. Giornale; <br>documenti <br>giustificativi
 
-estratto completo di tutte le iscrizioni ed annotazioni, come anche i
-documenti giustificativi che la concernono. Sulla scorta di quest’elementi, il nuovo ufficio del registro intavola la nave e procede alle iscrizioni e annotazioni, ne avverte i titolari di diritti reali e di annotazioni,
-24
-25
-26
-27
+###### Art. 25
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuova numerazione giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
+<sup>1</sup> Le notificazioni per l’iscrizione sono registrate senza indugio nel giornale nell’ordine cronologico della loro presentazione, con l’indicazione del richiedente e della relativa domanda.
 
-7
+<sup>2</sup> I documenti all’appoggio dei quali sono fatte le iscrizioni nel registro debbono essere debitamente allegati e conservati.
 
-747.11
+### C. Iscrizioni e annotazioni
 
-Navigazione
+###### Art. 26
 
-rende pubblico il trasferimento in conformità dell’articolo 16 capoverso 1 e rilascia al proprietario un nuovo certificato d’intavolazione.
-3 L’intavolazione della nave nel nuovo registro è comunicata al prece-
+<sup>1</sup>
 
-dente ufficio del registro, il quale, sulla scorta di questa comunicazione, procede alla radiazione della nave.
-4 Quanto al foro ed al luogo d’esecuzione, durante un anno a contare dal-
+Nel registro sono iscritti i seguenti diritti sulle navi:
 
-la pubblicazione ufficiale del trasferimento, i titolari di diritti reali sulla
-nave possono ancora prevalersi del luogo d’intavolazione precedente.28
-Art. 1929
-Ia.Cessazione
-delle condizioni
-d’intavolazione
+- 1. la proprietà;
+- 2. gli usufrutti;
+- 3. i diritti di pegno.
 
-1 Se le condizioni dell’intavolazione in Svizzera secondo l’articolo 4
+<sup>2</sup> Questi diritti nascono e ricevono grado e data dall’iscrizione nel libro mastro.
 
-non sono più adempite, il proprietario e, in caso di alienazione contrattuale, anche l’acquirente, o soltanto quest’ultimo se si tratta di
-devoluzione d’eredità o di esecuzione forzata, devono, senza indugio,
-presentare una richiesta scritta, corredata del certificato d’intavolazione, intesa alla radiazione della nave. È applicabile l’articolo 7
-capoversi 2 e 3. Se la richiesta inerente a una nave renana non è presentata, l’autorità di vigilanza può, d’ufficio, ordinare la radiazione e
-farla menzionare nel registro.30
-2 L’ufficio menziona la richiesta nel registro e ne informa con lettera
+<sup>3</sup> Il loro effetto risale al giorno dell’iscrizione nel giornale a condizione che siano in pari tempo prodotti i documenti giustificativi prescritti dalla legge, o che, trattandosi di iscrizioni provvisorie, questi siano posteriormente prodotti in tempo utile.
 
-raccomandata i titolari di iscrizioni e di annotazioni, invitandoli a fare
-opposizione entro venti giorni e avvertendoli che in caso contrario la
-nave sarà radiata dal registro. Dal momento della menzione, il proprietario di una nave renana può prevalersi dell’intavolazione della nave in
-un registro svizzero soltanto a tutela di diritti derivanti da iscrizioni e
-annotazioni.31
-3 In caso d’opposizione, la nave non può essere radiata; l’ufficio del
+<sup>4</sup> Gli accessori sono menzionati a richiesta del proprietario e, menzionati che siano, non possono essere cancellati senza il consenso di tutti gli aventi diritto risultanti dal registro.
 
-registro comunica al proprietario le opposizioni proposte. Se si tratta di
-una nave renana, l’opposizione diventa però inefficace dopo cinque
-anni e la nave va allora radiata, salvo divieto del giudice.32
-4 Se non vi è opposizione, la nave è radiata dal registro.
+### D. Annotazioni
 
-28
-29
-30
-31
-32
+###### Art. 27
 
-8
+<sup>1</sup> Nel registro del naviglio possono essere annotati i diritti di prelazione, di ricupero, di compera e i contratti di locazione.
 
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Per. 3 introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Per. 2 introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Per. 2 introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
+<sup>2</sup>
 
-Registro del naviglio – LF
+Possono inoltre essere annotate le restrizioni della facoltà di disporre:
 
-747.11
+- 1. in virtù di un ordine dell’autorità, a garanzia di pretese contestate od esecutive;
+- 2.[^35] per effetto di un pignoramento;
+- 3. in virtù di un rapporto giuridico per il quale l’annotazione è espressamente prevista.
 
-Art. 20
-II. Perdita.
-Innavigabilità
+<sup>3</sup> Mediante l’annotazione, i diritti personali e le limitazioni della facoltà di disporre diventano efficaci in confronto ai diritti posteriormente acquisiti.
 
-1 In caso di perdita e di innavigabilità permanente di una nave intavo-
+### E. Disposizioni applicabili <br>del CC<sup>[^36]</sup>
 
-lata, il proprietario è tenuto a darne senza indugio avviso all’ufficio del
-registro. È applicabile l’articolo 7 capoversi 2 e 3.
-2 L’ufficio menziona l’avviso nel registro e ne informa con lettera
+###### Art. 28
 
-raccomandata i titolari di iscrizioni ed annotazioni, avvertendoli che,
-trascorsi sei mesi, la nave sarà radiata dal registro sempreché non vi
-sia fatta opposizione.
-3 L’opposizione
+Gli articoli 955, 961, 963 a 966, 967 capoversi 1 e 2, 969 a 971, 973 a 977 del Codice civile svizzero[^37] sono applicabili per analogia al registro del naviglio.
 
-contro la radiazione della nave diventa inefficace
-dopo cinque anni e la nave va allora radiata salvo divieto del giudice.33
-Art. 21
+## d. Certificato d’intavolazione
 
-III. Cessazione
-delle condizioni
-per l’intavolazione
-obbligatoria
+### A. In generale
 
-1 Se una nave, pur potendo rimanere intavolata nel registro, cessa di
+###### Art. 29
 
-rispondere alle condizioni dell’intavolazione obbligatoria, ne sarà fatta
-menzione nel registro.34
-2 Le iscrizioni e annotazioni concernenti le navi sono mantenute fin
+<sup>1</sup> Al proprietario della nave è rilasciato un certificato d’intavolazione che riproduce esattamente il contenuto del registro, eccettuate le restrizioni della facoltà di disporre.
 
-tanto che il proprietario non abbia fatto uso del diritto conferitogli
-dall’articolo 22.
-Art. 22
-IV. Navi
-intavolate
-facoltativamente
+<sup>2</sup> Non possono essere iscritti diritti reali né annotati diritti personali nel registro se non si provvede in pari tempo a rettificare il certificato d’intavolazione. In quest’ultimo si dovrà pure menzionare la radiazione della nave dal registro.
 
-Le navi che non rispondono alle condizioni dell’articolo 4 possono, in
-ogni tempo, a richiesta scritta del proprietario, essere di nuovo radiate
-dal registro, purché non esistano iscrizioni o annotazioni o i titolari di
-iscrizioni o di annotazioni consentano per iscritto alla radiazione.
-Art. 23
+<sup>3</sup> In caso d’alienazione della nave, l’ufficio del registro deve annullare il certificato d’intavolazione dell’alienante e rilasciare un nuovo certificato d’intavolazione al compratore.
 
-D. Spese
+### B. Perdita
 
-Le spese derivanti all’ufficio del registro dalla procedura di cui agli
-articoli 13 a 22 sono sopportate dal proprietario della nave; l’ufficio
-del registro è autorizzato a chiedergli un acconto adeguato.
+###### Art. 30
 
-c. Impianto e tenuta del registro del naviglio
-Art. 24
-A. Libro mastro
+<sup>1</sup> La perdita del certificato d’intavolazione va senz’indugio notificata all’ufficio del registro e provata.
 
-1 A ciascuna nave intavolata nel registro è assegnato un foglio speciale
+<sup>2</sup> Se l’ufficio del registro ritiene giustificata la perdita, esso pubblica nel *Foglio ufficiale svizzero di commercio* e, se è necessario, in altri fogli, un avviso col quale il detentore del certificato d’intavolazione è diffidato a presentarlo, entro un mese, all’ufficio del registro, con l’avvertimento che in caso contrario il certificato sarà dichiarato nullo.
 
-con un numero d’ordine.
+<sup>3</sup> Se il certificato non è presentato entro questo termine, esso è dichiarato nullo dall’ufficio del registro. La dichiarazione di nullità dev’essere pubblicata una volta negli stessi fogli.
 
-33
-34
+<sup>4</sup> Avvenuta che sia questa pubblicazione, è rilasciato un nuovo certificato al proprietario della nave.
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+<sup>5</sup> Le spese di procedura sono sopportate dal proprietario della nave; questi può essere tenuto a pagare un acconto adeguato.
 
-9
+# II. Diritti reali sulle navi intavolate
 
-747.11
+## a. Proprietà e usufrutto
 
-Navigazione
+### A. Proprietà
 
-2 In ciascun foglio sono iscritti, in rubriche speciali, oltre alla descri-
+#### I. Acquisto
 
-zione della nave, quale risulta dalla notificazione di intavolazione, i
-diritti menzionati nell’articolo 26 capoverso 1 numeri 1 a 3.
-Art. 25
-B. Giornale;
-documenti
-giustificativi
+##### a. Iscrizione
 
-1 Le notificazioni per l’iscrizione sono registrate senza indugio nel
+###### Art. 31
 
-giornale nell’ordine cronologico della loro presentazione, con l’indicazione del richiedente e della relativa domanda.
-2 I documenti all’appoggio dei quali sono fatte le iscrizioni nel registro
+<sup>1</sup> Per l’acquisto della proprietà su di una nave intavolata occorre l’iscrizione nel registro.
 
-debbono essere debitamente allegati e conservati.
-Art. 26
-C. Iscrizioni e
-annotazioni
+<sup>2</sup> Nei casi di successione, espropriazione, esecuzione forzata o sentenza, l’acquirente diventa proprietario già prima dell’iscrizione, ma può disporre della nave nel registro solo quando l’iscrizione sia stata eseguita.
 
-1 Nel registro sono iscritti i seguenti diritti sulle navi:
+##### b. Modi di <br>acquisto
 
-1.
+##### 1. Trasmissione
 
-la proprietà;
+###### Art. 32
 
-2.
+<sup>1</sup> Il contratto traslativo della proprietà su di una nave intavolata richiede per la sua validità la forma scritta.
 
-gli usufrutti;
+<sup>2</sup> La forma scritta consiste in ciò che le parti sottoscrivono un documento contenente le indicazioni necessarie per l’iscrizione. L’articolo 13 capoverso 2 del Codice delle obbligazioni[^38] non è applicabile.
 
-3.
+##### 2. Prescrizione acquisitiva
 
-i diritti di pegno.
+###### Art. 33
 
-2 Questi diritti nascono e ricevono grado e data dall’iscrizione nel libro
+<sup>1</sup> Ove taluno sia indebitamente iscritto nel registro del naviglio come proprietario, la sua proprietà non può essergli contestata se egli ha posseduto la nave in buona fede, pacificamente e senza interruzione per cinque anni.
 
-mastro.
-3 Il loro effetto risale al giorno dell’iscrizione nel giornale a condizione
+<sup>2</sup> Per il computo dei termini, per l’interruzione e la sospensione della prescrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
 
-che siano in pari tempo prodotti i documenti giustificativi prescritti
-dalla legge, o che, trattandosi di iscrizioni provvisorie, questi siano
-posteriormente prodotti in tempo utile.
-4 Gli accessori sono menzionati a richiesta del proprietario e, menzio-
+##### c. Diritto all’iscrizione
 
-nati che siano, non possono essere cancellati senza il consenso di tutti
-gli aventi diritto risultanti dal registro.
-Art. 27
-D. Annotazioni
+###### Art. 34
 
-1 Nel registro del naviglio possono essere annotati i diritti di prela-
+<sup>1</sup> Il titolo d’acquisto conferisce all’acquirente una azione personale contro l’alienante per fare eseguire l’iscrizione nel registro e, in caso di rifiuto dell’alienante, il diritto di farsi giudizialmente riconoscere la proprietà.
 
-zione, di ricupero, di compera e i contratti di locazione.
-2 Possono inoltre essere annotate le restrizioni della facoltà di disporre:
+<sup>2</sup> Nei casi di espropriazione, successione, esecuzione forzata o sentenza del giudice, l’acquirente può ottenere direttamente l’iscrizione.
 
-1.
+#### II. Perdita
 
-in virtù di un ordine dell’autorità, a garanzia di pretese contestate od esecutive;
+###### Art. 35
 
-2.35 per effetto di un pignoramento;
-3.
+<sup>1</sup> Il diritto di proprietà su di una nave intavolata si estingue con la cancellazione dell’iscrizione.
 
-35
+<sup>2</sup> Riguardo all’espropriazione, il momento del trapasso della proprietà è determinato dalle rispettive leggi federali e cantonali.
 
-10
+<sup>3</sup> In caso di cancellazione dell’iscrizione per radiazione della nave (art. 19 a 22) restano riservate le disposizioni del Codice civile svizzero[^39] sulla proprietà mobiliare, salvo che la nave venga contemporaneamente intavolata, con uguale efficacia, in un registro estero.[^40]
 
-in virtù di un rapporto giuridico per il quale l’annotazione è
-espressamente prevista.
+### B. Usufrutto
 
-Nuovo testo giusta il n. 20 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
+###### Art. 36
 
-Registro del naviglio – LF
+<sup>1</sup> Per la costituzione di un usufrutto convenzionale su di una nave intavolata è necessario un contratto scritto (art. 32 cpv. 2) e l’iscrizione nel registro.
 
-747.11
+<sup>2</sup> L’usufrutto legale è opponibile ai terzi che ne abbiano cognizione, ancorché non iscritto.
 
-3 Mediante l’annotazione, i diritti personali e le limitazioni della facol-
+<sup>3</sup> Sono del resto applicabili per analogia le disposizioni del Codice civile svizzero[^41] sull’usufrutto.
 
-tà di disporre diventano efficaci in confronto ai diritti posteriormente
-acquisiti.
-Art. 28
-E. Disposizioni
-applicabili
-del CC36
+###### Art. 37[^42]
 
-Gli articoli 955, 961, 963 a 966, 967 capoversi 1 e 2, 969 a 971, 973 a
-977 del Codice civile svizzero37 sono applicabili per analogia al registro del naviglio.
+## b. Diritti di pegno
 
-d. Certificato d’intavolazione
-Art. 29
-A. In generale
+### A. Ipoteca navale
 
-1 Al proprietario della nave è rilasciato un certificato d’intavolazione
+#### I. Condizioni
 
-che riproduce esattamente il contenuto del registro, eccettuate le restrizioni della facoltà di disporre.
-2 Non possono essere iscritti diritti reali né annotati diritti personali nel
+##### a. Credito
 
-registro se non si provvede in pari tempo a rettificare il certificato
-d’intavolazione. In quest’ultimo si dovrà pure menzionare la radiazione della nave dal registro.
-3 In caso d’alienazione della nave, l’ufficio del registro deve annullare
+##### 1. In genere
 
-il certificato d’intavolazione dell’alienante e rilasciare un nuovo certificato d’intavolazione al compratore.
-Art. 30
-B. Perdita
+###### Art. 38
 
-1 La perdita del certificato d’intavolazione va senz’indugio notificata
+<sup>1</sup> Qualsiasi credito presente, futuro od anche solamente eventuale può essere garantito mediante diritto di pegno (ipoteca navale).
 
-all’ufficio del registro e provata.
-2 Se l’ufficio del registro ritiene giustificata la perdita, esso pubblica
+<sup>2</sup> Nella costituzione dell’ipoteca deve essere determinato l’importo del credito in moneta svizzera.
 
-nel Foglio ufficiale svizzero di commercio e, se è necessario, in altri
-fogli, un avviso col quale il detentore del certificato d’intavolazione è
-diffidato a presentarlo, entro un mese, all’ufficio del registro, con
-l’avvertimento che in caso contrario il certificato sarà dichiarato nullo.
-3 Se il certificato non è presentato entro questo termine, esso è dichia-
+<sup>3</sup> Se l’obbligazione è indeterminata, deve essere indicato l’importo massimo della garanzia della nave per tutte le pretese del creditore.
 
-rato nullo dall’ufficio del registro. La dichiarazione di nullità
-dev’essere pubblicata una volta negli stessi fogli.
-4 Avvenuta che sia questa pubblicazione, è rilasciato un nuovo certi-
+##### 2. Obbligazioni di prestiti
 
-ficato al proprietario della nave.
-5 Le spese di procedura sono sopportate dal proprietario della nave;
+###### Art. 39
 
-questi può essere tenuto a pagare un acconto adeguato.
-36
-37
+Le obbligazioni di un prestito, nominative o al portatore, possono essere garantite con pegno:
 
-RS 210
-RS 210
+- 1. mediante la costituzione di un’ipoteca navale per l’intiero prestito, con designazione di un rappresentante dei creditori e del debitore;
+- 2. mediante la costituzione di un’ipoteca navale per l’intiero prestito a favore dell’istituto o della persona incaricata dell’emissione e la costituzione, a favore dei creditori delle obbligazioni, di un diritto di pegno sul titolo ipotecario complessivo.
 
-11
+##### b. Nave
 
-747.11
+###### Art. 40
 
-Navigazione
+<sup>1</sup> Nella costituzione dell’ipoteca navale, l’oggetto del pegno deve essere indicato esattamente; non occorre che il debitore ne sia proprietario.
 
-II. Diritti reali sulle navi intavolate
-a. Proprietà e usufrutto
-Art. 31
-A. Proprietà
-I. Acquisto
-a. Iscrizione
+<sup>2</sup> L’ipoteca può essere costituita per il medesimo credito sopra più navi, se queste appartengono allo stesso proprietario o sono proprietà di più condebitori solidali.
 
-1 Per
+<sup>3</sup> In tutti gli altri casi, a costituire un’ipoteca sopra più navi, per il medesimo credito, occorre che ognuna di esse ne sia gravata per una determinata parte, nel qual caso, salvo patto contrario, l’onere è ripartito in proporzione del valore di ognuna.
 
-l’acquisto della proprietà su di una nave intavolata occorre
-l’iscrizione nel registro.
+#### II. Costituzione ed estinzione
 
-2 Nei casi di successione, espropriazione, esecuzione forzata o sen-
+##### a. Costituzione
 
-tenza, l’acquirente diventa proprietario già prima dell’iscrizione, ma
-può disporre della nave nel registro solo quando l’iscrizione sia stata
-eseguita.
-Art. 32
-b. Modi di
-acquisto
-1. Trasmissione
+###### Art. 41
 
-1 Il contratto traslativo della proprietà su di una nave intavolata richie-
+<sup>1</sup> L’ipoteca navale nasce con l’iscrizione nel registro, riservate le eccezioni stabilite dalla legge. Il contratto d’ipoteca richiede per la sua validità la forma scritta. È applicabile l’articolo 32 capoverso 2.
 
-de per la sua validità la forma scritta.
-2 La forma scritta consiste in ciò che le parti sottoscrivono un docu-
+<sup>2</sup> Se la nave è una comproprietà, ogni comproprietario può gravare d’ipoteca la sua quota. Se è una proprietà comune, non può essere ipotecata che nel suo complesso e in nome di tutti i proprietari.
 
-mento contenente le indicazioni necessarie per l’iscrizione. L’articolo
-13 capoverso 2 del Codice delle obbligazioni38 non è applicabile.
-Art. 33
-2. Prescrizione
-acquisitiva
+<sup>3</sup> Il creditore può ottenere, a richiesta, un estratto del registro relativo all’ipoteca, il quale però vale solo come mezzo di prova e non come carta-valore.
 
-1 Ove taluno sia indebitamente iscritto nel registro del naviglio come
+##### b. Estinzione
 
-proprietario, la sua proprietà non può essergli contestata se egli ha
-posseduto la nave in buona fede, pacificamente e senza interruzione
-per cinque anni.
-2 Per il computo dei termini, per l’interruzione e la sospensione della
+###### Art. 42
 
-prescrizione acquisitiva valgono le norme circa la prescrizione dei
-crediti.
-Art. 34
-c. Diritto
-all’iscrizione
+<sup>1</sup> L’ipoteca navale si estingue con la cancellazione dell’iscrizione. Se il credito è estinto, il proprietario della nave ipotecata può esigere dal creditore che autorizzi la cancellazione dell’iscrizione.
 
-1 Il titolo d’acquisto conferisce all’acquirente una azione personale
+<sup>2</sup> L’estinzione in seguito ad espropriazione è regolata dalle disposizioni del diritto di espropriazione.
 
-contro l’alienante per fare eseguire l’iscrizione nel registro e, in caso di
-rifiuto dell’alienante, il diritto di farsi giudizialmente riconoscere la
-proprietà.
-2 Nei casi di espropriazione, successione, esecuzione forzata o sen-
+<sup>3</sup> Il proprietario della nave, che non è personalmente debitore, può riscattare il credito alle medesime condizioni alle quali il debitore è autorizzato all’estinzione del debito.
 
-tenza del giudice, l’acquirente può ottenere direttamente l’iscrizione.
-Art. 35
-II. Perdita
+<sup>4</sup> Pagando il creditore, il proprietario è surrogato nei suoi diritti.
 
-1 Il diritto di proprietà su di una nave intavolata si estingue con la
+#### III. Effetti
 
-cancellazione dell’iscrizione.
+##### a. Estensione della garanzia
 
-38
+###### Art. 43
 
-12
+<sup>1</sup> L’ipoteca grava sulla nave con tutte le sue parti costitutive e gli accessori.
 
-RS 220
+<sup>2</sup> Sono riservati i diritti dei terzi sugli accessori.
 
-Registro del naviglio – LF
+##### b. Noli
 
-747.11
+###### Art. 44
 
-2 Riguardo all’espropriazione, il momento del trapasso della proprietà
+<sup>1</sup> Se la nave gravata è data in locazione, il diritto del creditore si estende anche ai crediti per i noli decorrenti dopo introdotta l’esecuzione per realizzazione del pegno o dopo la dichiarazione di fallimento del debitore, fino alla realizzazione.
 
-è determinato dalle rispettive leggi federali e cantonali.
-3 In
+<sup>2</sup> Tale diritto è opponibile ai locatari dal momento in cui fu loro notificata l’esecuzione e fu pubblicato il fallimento.
 
-caso di cancellazione dell’iscrizione per radiazione della nave
-(art. 19 a 22) restano riservate le disposizioni del Codice civile svizzero39 sulla proprietà mobiliare, salvo che la nave venga contemporaneamente intavolata, con uguale efficacia, in un registro estero.40
+<sup>3</sup> Le convenzioni con cui il proprietario avesse disposto dei noli non ancora scaduti ed i pignoramenti di questi da parte di altri creditori, non sono opponibili al creditore pignoratizio, che avesse promosso l’esecuzione in via di realizzazione del pegno prima della scadenza dei noli stessi.
 
-Art. 36
-B. Usufrutto
+<sup>4</sup> Le pretese del proprietario derivanti da un contratto di noleggio (charter) sono equiparate ai crediti per i noli di locazione.[^43]
 
-1 Per la costituzione di un usufrutto convenzionale su di una nave inta-
+##### c. Prescrizione
 
-volata è necessario un contratto scritto (art. 32 cpv. 2) e l’iscrizione nel
-registro.
-2 L’usufrutto legale è opponibile ai terzi che ne abbiano cognizione,
-
-ancorché non iscritto.
-3 Sono del resto applicabili per analogia le disposizioni del Codice
-
-civile svizzero41 sull’usufrutto.
-Art. 3742
-C. Foro
-
-Le cause per diritti di proprietà e d’usufrutto su navi intavolate possono essere proposte al giudice competente del luogo d’intavolazione
-o del domicilio svizzero del convenuto.
-
-b. Diritti di pegno
-Art. 38
-A. Ipoteca
-navale
-I. Condizioni
-a. Credito
-1. In genere
-
-1 Qualsiasi credito presente, futuro od anche solamente eventuale può
-
-essere garantito mediante diritto di pegno (ipoteca navale).
-2 Nella costituzione dell’ipoteca deve essere determinato l’importo del
-
-credito in moneta svizzera.
-3 Se
-
-l’obbligazione è indeterminata, deve essere indicato l’importo
-massimo della garanzia della nave per tutte le pretese del creditore.
-Art. 39
-
-2. Obbligazioni
-di prestiti
-
-39
-40
-41
-42
-
-Le obbligazioni di un prestito, nominative o al portatore, possono
-essere garantite con pegno:
-
-RS 210
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-RS 210
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-
-13
-
-747.11
-
-Navigazione
-
-1.
-
-mediante la costituzione di un’ipoteca navale per l’intiero prestito, con designazione di un rappresentante dei creditori e del
-debitore;
-
-2.
-
-mediante la costituzione di un’ipoteca navale per l’intiero
-prestito a favore dell’istituto o della persona incaricata
-dell’emissione e la costituzione, a favore dei creditori delle
-obbligazioni, di un diritto di pegno sul titolo ipotecario complessivo.
-
-Art. 40
-b. Nave
-
-1 Nella
-
-costituzione dell’ipoteca navale, l’oggetto del pegno deve
-essere indicato esattamente; non occorre che il debitore ne sia proprietario.
-
-2 L’ipoteca può essere costituita per il medesimo credito sopra più
-
-navi, se queste appartengono allo stesso proprietario o sono proprietà
-di più condebitori solidali.
-3 In tutti gli altri casi, a costituire un’ipoteca sopra più navi, per il
-
-medesimo credito, occorre che ognuna di esse ne sia gravata per una
-determinata parte, nel qual caso, salvo patto contrario, l’onere è ripartito in proporzione del valore di ognuna.
-Art. 41
-II. Costituzione
-ed estinzione
-a. Costituzione
-
-1 L’ipoteca
-
-navale nasce con l’iscrizione nel registro, riservate le
-eccezioni stabilite dalla legge. Il contratto d’ipoteca richiede per la sua
-validità la forma scritta. È applicabile l’articolo 32 capoverso 2.
-
-2 Se la nave è una comproprietà, ogni comproprietario può gravare
-
-d’ipoteca la sua quota. Se è una proprietà comune, non può essere
-ipotecata che nel suo complesso e in nome di tutti i proprietari.
-3 Il creditore può ottenere, a richiesta, un estratto del registro relativo
-
-all’ipoteca, il quale però vale solo come mezzo di prova e non come
-carta-valore.
-Art. 42
-b. Estinzione
-
-1 L’ipoteca navale si estingue con la cancellazione dell’iscrizione. Se il
-
-credito è estinto, il proprietario della nave ipotecata può esigere dal
-creditore che autorizzi la cancellazione dell’iscrizione.
-2 L’estinzione in seguito ad espropriazione è regolata dalle disposi-
-
-zioni del diritto di espropriazione.
-3 Il proprietario della nave, che non è personalmente debitore, può
-
-riscattare il credito alle medesime condizioni alle quali il debitore è
-autorizzato all’estinzione del debito.
-4 Pagando il creditore, il proprietario è surrogato nei suoi diritti.
-
-14
-
-Registro del naviglio – LF
-
-747.11
-
-Art. 43
-III. Effetti
-a. Estensione
-della garanzia
-
-1 L’ipoteca grava sulla nave con tutte le sue parti costitutive e gli
-
-accessori.
-2 Sono riservati i diritti dei terzi sugli accessori.
-
-Art. 44
-b. Noli
-
-1 Se la nave gravata è data in locazione, il diritto del creditore si esten-
-
-de anche ai crediti per i noli decorrenti dopo introdotta l’esecuzione
-per realizzazione del pegno o dopo la dichiarazione di fallimento del
-debitore, fino alla realizzazione.
-2 Tale diritto è opponibile ai locatari dal momento in cui fu loro noti-
-
-ficata l’esecuzione e fu pubblicato il fallimento.
-3 Le convenzioni con cui il proprietario avesse disposto dei noli non
-
-ancora scaduti ed i pignoramenti di questi da parte di altri creditori,
-non sono opponibili al creditore pignoratizio, che avesse promosso
-l’esecuzione in via di realizzazione del pegno prima della scadenza dei
-noli stessi.
-4 Le
-
-pretese del proprietario derivanti da un contratto di noleggio
-(charter) sono equiparate ai crediti per i noli di locazione.43
-
-Art. 45
-c. Prescrizione
+###### Art. 45
 
 I crediti garantiti da un’ipoteca navale iscritta non sono soggetti a prescrizione.
-Art. 4644
 
-d. Deprezzamento
+##### d. Deprezza-<br>mento
 
-In caso di deprezzamento del pegno, il creditore ha gli stessi diritti che
-sono conferiti al creditore pignoratizio dagli articoli 808 capoversi 1 e
-2, 809 e 810 capoverso 1 del Codice civile svizzero45.
-Art. 47
+###### Art. 46[^44]
 
-e. Posto di pegno
+In caso di deprezzamento del pegno, il creditore ha gli stessi diritti che sono conferiti al creditore pignoratizio dagli articoli 808 capoversi 1 e 2, 809 e 810 capoverso 1 del Codice civile svizzero[^45].
 
-43
-44
-45
-46
+##### e. Posto di pegno
 
-Le disposizioni del Codice civile svizzero46 sul posto del pegno
-(art. 813 a 815) sono applicabili per analogia all’ipoteca navale.
+###### Art. 47
 
-Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349 359;
-FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-RS 210
-RS 210
+Le disposizioni del Codice civile svizzero[^46] sul posto del pegno (art. 813 a 815) sono applicabili per analogia all’ipoteca navale.
 
-15
+##### f. Realizzazione
 
-747.11
+###### Art. 48
 
-Navigazione
+Gli articoli 816 a 819 del Codice civile svizzero[^47] sono applicabili per quanto concerne i diritti del creditore alla realizzazione.
 
-Art. 48
-f. Realizzazione
+##### g. Indennità d’assicurazione
 
-Gli articoli 816 a 819 del Codice civile svizzero47 sono applicabili per
-quanto concerne i diritti del creditore alla realizzazione.
+###### Art. 49
 
-g. Indennità
-d’assicurazione
+<sup>1</sup> Un’indennità d’assicurazione scaduta non può essere pagata al proprietario della nave assicurata senza il consenso di tutti i creditori garantiti, quali risultano dal registro.
 
-1 Un’indennità d’assicurazione scaduta non può essere pagata al pro-
+<sup>2</sup> Quando però sia data garanzia sufficiente, la somma deve essere rimessa al proprietario per la ricostituzione della nave soggetta al pegno.
 
-Art. 49
-prietario della nave assicurata senza il consenso di tutti i creditori
-garantiti, quali risultano dal registro.
-2 Quando però sia data garanzia sufficiente, la somma deve essere
+##### h. Alienazione
 
-rimessa al proprietario per la ricostituzione della nave soggetta al
-pegno.
-Art. 50
-h. Alienazione
+###### Art. 50
 
-1 In caso d’alienazione totale della nave ipotecata, i vincoli del debi-
+<sup>1</sup> In caso d’alienazione totale della nave ipotecata, i vincoli del debitore e della nave rimangono invariati, salvo convenzione contraria.
 
-tore e della nave rimangono invariati, salvo convenzione contraria.
-2 Nel caso però in cui il nuovo proprietario si sia assunto di pagare il
+<sup>2</sup> Nel caso però in cui il nuovo proprietario si sia assunto di pagare il debito ipotecario, il primo debitore è liberato, se il creditore non gli dichiara per iscritto entro il termine di un anno di tenerlo ancora obbligato.
 
-debito ipotecario, il primo debitore è liberato, se il creditore non gli
-dichiara per iscritto entro il termine di un anno di tenerlo ancora obbligato.
-3 L’assunzione del debito da parte dell’acquirente dev’essere notificata
+<sup>3</sup> L’assunzione del debito da parte dell’acquirente dev’essere notificata al creditore dall’ufficio del registro, con accenno alla precedente disposizione.
 
-al creditore dall’ufficio del registro, con accenno alla precedente
-disposizione.
-4 Il termine di un anno per la dichiarazione del creditore decorre da
+<sup>4</sup> Il termine di un anno per la dichiarazione del creditore decorre da questa notificazione.
 
-questa notificazione.
-Art. 51
-B. Ipoteche
-legali
+### B. Ipoteche legali
 
-1 Danno diritto ad ottenere la costituzione di un’ipoteca legale:
+###### Art. 51
 
-1.
+<sup>1</sup>
 
-il credito del venditore sopra la nave venduta;
+Danno diritto ad ottenere la costituzione di un’ipoteca legale:
 
-2.
+- 1. il credito del venditore sopra la nave venduta;
+- 2. i crediti derivanti dalla divisione fra coeredi, o membri di una indivisione, sopra le navi che spettano alla comunione;
+- 3. i crediti risultanti dalla riparazione di una nave, sulla nave stessa.
 
-i crediti derivanti dalla divisione fra coeredi, o membri di una
-indivisione, sopra le navi che spettano alla comunione;
+<sup>2</sup> Le ipoteche legali menzionate in questo articolo devono, per essere valide, esser iscritte nel registro. L’iscrizione deve avvenire, nei casi di cui ai numeri 1 e 2, entro tre mesi dalla traslazione della proprietà, nei casi di cui al numero 3, entro tre mesi dal ritiro, da parte del proprietario, della nave riparata.
 
-3.
+<sup>3</sup> Gli articoli 38 a 50 della presente legge sono applicabili per analogia alle ipoteche legali.
 
-i crediti risultanti dalla riparazione di una nave, sulla nave stessa.
+### C. …
 
-2 Le ipoteche legali menzionate in questo articolo devono, per essere
+###### Art. 52[^48]
 
-valide, esser iscritte nel registro. L’iscrizione deve avvenire, nei casi di
-cui ai numeri 1 e 2, entro tre mesi dalla traslazione della proprietà, nei
-casi di cui al numero 3, entro tre mesi dal ritiro, da parte del proprietario, della nave riparata.
-3 Gli articoli 38 a 50 della presente legge sono applicabili per analogia
+### D. Pegno manuale e <br>ritenzione
 
-alle ipoteche legali.
-47
+###### Art. 53
 
-16
+Su di una nave intavolata non può essere costituito un diritto di pegno manuale né fatto valere un diritto di ritenzione.
 
-RS 210
+# II<sup>bis</sup>. Privilegi sulle navi della navigazione interna[^49]
 
-Registro del naviglio – LF
+## Condizioni ed effetti
 
-747.11
+###### Art. 53<sup>bis</sup> [^50]
 
-Art. 5248
-C. Foro
+<sup>1</sup>
 
-Le azioni concernenti i diritti di pegno su navi intavolate a tenore degli
-articoli 38, 51 e 53bis possono essere proposte al giudice competente
-del luogo d’intavolazione o del domicilio svizzero del convenuto.
-Art. 53
+I crediti seguenti, compresi gli interessi e le spese procedurali per l’ottenimento di un titolo esecutivo, fruiscono, su la nave, le sue parti integranti ed i suoi accessori, di un diritto di pegno legale dispensato da iscrizione (privilegio) e prevalente ai diritti di pegno contrattuali (ipoteche navali) secondo l’articolo 38 e alle ipoteche legali secondo l’articolo 51:
 
-D. Pegno
-manuale e
-ritenzione
+- 1. in caso di pignoramento o sequestro della nave, le spese di manutenzione, a contare dall’inizio di tali provvedimenti, comprese quelle di raddobbo indispensabili alla conservazione della nave;
+- 2. i crediti derivanti dai contratti di arruolamento del capitano e degli altri membri dell’equipaggio, fermo restando che i crediti da stipendi, salari o remunerazioni sono privilegiati soltanto fino ad un importo corrispondente ad un periodo semestrale;
+- 3. i crediti per assistenza o salvataggio come anche le contribuzioni della nave alle avarie comuni;
+- 4. le pretese di rimborso delle spese incorse dal creditore di un’ipoteca navale per i provvedimenti intesi a togliere od evitare il deprezzamento del pegno, conformemente agli articoli 808 capoverso 3 e 810 capoverso 2 del Codice civile svizzero[^51].
 
-Su di una nave intavolata non può essere costituito un diritto di pegno
-manuale né fatto valere un diritto di ritenzione.
+<sup>2</sup> Fruiscono parimente di un diritto di pegno legale i crediti sorti mentre la nave è esercita da una persona che non ne sia il proprietario, salvo che questi siasi trovato spossessato illecitamente ed il creditore non sia stato in buona fede. I diritti di pegno legali dispensati da iscrizione nascono indipendentemente dal fatto che la nave sia intavolata in Svizzera o all’estero o non sia affatto intavolata.
 
-IIbis. Privilegi sulle navi della navigazione interna49
-Art. 53bis 50
-Condizioni ed
-effetti
+<sup>3</sup> Il grado dei diritti di pegno legali dispensati da iscrizione si determina secondo l’ordine d’enumerazione dei medesimi nel capoverso 1. I crediti di cui al capoverso 1 numero 3 sono tuttavia graduati nell’ordine inverso alle date in cui sono sorti. Se il ricavo da ripartire è insufficiente, la ripartizione fra i creditori dello stesso grado avviene proporzionalmente all’importo dei loro crediti.
 
-1 I crediti seguenti, compresi gli interessi e le spese procedurali per
+<sup>4</sup> I diritti di pegno legali dispensati da iscrizione cessano con l’estinzione del credito garantito, con la realizzazione forzata della nave come anche con lo spirare del termine di un anno a contare dal giorno in cui il credito garantito è divenuto esigibile e, ove trattisi di crediti per assistenza o salvataggio, a contare dal giorno in cui le operazioni sono terminate, salvo che il creditore, entro questo termine, abbia fatto valere il suo diritto di pegno mediante azione, esecuzione in via di realizzazione del pegno o insinuazione nel fallimento, ovvero salvo che gli sia stato concesso un sequestro.
 
-l’ottenimento di un titolo esecutivo, fruiscono, su la nave, le sue parti
-integranti ed i suoi accessori, di un diritto di pegno legale dispensato
-da iscrizione (privilegio) e prevalente ai diritti di pegno contrattuali
-(ipoteche navali) secondo l’articolo 38 e alle ipoteche legali secondo
-l’articolo 51:
-1.
+# III. Esecuzione forzata
 
-in caso di pignoramento o sequestro della nave, le spese di
-manutenzione, a contare dall’inizio di tali provvedimenti,
-comprese quelle di raddobbo indispensabili alla conservazione
-della nave;
+## A. Diritto <br>applicabile
 
-2.
+###### Art. 54
 
-i crediti derivanti dai contratti di arruolamento del capitano e
-degli altri membri dell’equipaggio, fermo restando che i crediti
-da stipendi, salari o remunerazioni sono privilegiati soltanto
-fino ad un importo corrispondente ad un periodo semestrale;
+<sup>1</sup> L’esecuzione su navi intavolate avviene secondo le regole dell’esecuzione sugli immobili, sempreché non sia disposto altrimenti nella presente legge o nel regolamento d’esecuzione. Le incombenze dell’ufficio del registro fondiario sono eseguite dall’ufficio del registro del naviglio.
 
-3.
+<sup>2</sup> Nella procedura d’esecuzione l’ipoteca navale è equiparata alla ipoteca immobiliare.
 
-i crediti per assistenza o salvataggio come anche le contribuzioni della nave alle avarie comuni;
+<sup>3</sup> Se una nave gravata da diritti di pegno contrattuali o legali non è intavolata in un registro svizzero, il creditore può promuovere l’esecuzione in via di pignoramento o di fallimento contro un debitore domiciliato in Svizzera ovvero, nonostante il diritto di pegno, far sequestrare la nave anche se il debitore è domiciliato in Svizzera. Alla procedura sono applicabili per analogia gli articoli 54 capoversi 1 e 2 e 57 a 61.[^52]
 
-4.
+## B. Disposizioni speciali
 
-le pretese di rimborso delle spese incorse dal creditore di
-un’ipoteca navale per i provvedimenti intesi a togliere od evitare il deprezzamento del pegno, conformemente agli articoli
-808 capoverso 3 e 810 capoverso 2 del Codice civile svizzero51.
+### I. Competenza
 
-2 Fruiscono parimente di un diritto di pegno legale i crediti sorti men-
+###### Art. 55[^53]
 
-tre la nave è esercita da una persona che non ne sia il proprietario,
-48
-49
-50
-51
+<sup>1</sup> L’esecuzione per la realizzazione del pegno deve essere domandata all’ufficio d’esecuzione competente nel luogo svizzero in cui la nave è intavolata ed è condotta da esso ufficio anche se la nave non si trovi nel suo circondario.
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349 359;
-FF 1970 II 989).
-Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349 359;
-FF 1970 II 989).
-RS 210
+<sup>2</sup> Anche il pignoramento, l’amministrazione e la realizzazione della nave devono avvenire a cura dell’ufficio d’esecuzione suddetto.
 
-17
+### II. Procedura di pignoramento
 
-747.11
+#### a. Ordine
 
-Navigazione
+###### Art. 56
 
-salvo che questi siasi trovato spossessato illecitamente ed il creditore
-non sia stato in buona fede. I diritti di pegno legali dispensati da iscrizione nascono indipendentemente dal fatto che la nave sia intavolata in
-Svizzera o all’estero o non sia affatto intavolata.
-3 Il grado dei diritti di pegno legali dispensati da iscrizione si deter-
+<sup>1</sup> Se è stata iniziata la procedura di pignoramento, le navi sono pignorate solo quando il restante patrimonio mobile e immobile del debitore non basti a coprire il credito o quando il debitore e il creditore lo chiedano entrambi. Resta riservato l’articolo 95 capoverso 3 della legge federale dell’11 aprile 1889[^54] sulla esecuzione e sul fallimento.
 
-mina secondo l’ordine d’enumerazione dei medesimi nel capoverso 1.
-I crediti di cui al capoverso 1 numero 3 sono tuttavia graduati nell’ordine inverso alle date in cui sono sorti. Se il ricavo da ripartire è insufficiente, la ripartizione fra i creditori dello stesso grado avviene
-proporzionalmente all’importo dei loro crediti.
-4 I diritti di pegno legali dispensati da iscrizione cessano con l’estin-
+<sup>2</sup> Essendovi più navi, sono pignorate dapprima quelle che non si trovano in viaggio e da ultimo quelle che navigano in acque estere.
 
-zione del credito garantito, con la realizzazione forzata della nave
-come anche con lo spirare del termine di un anno a contare dal giorno
-in cui il credito garantito è divenuto esigibile e, ove trattisi di crediti
-per assistenza o salvataggio, a contare dal giorno in cui le operazioni
-sono terminate, salvo che il creditore, entro questo termine, abbia fatto
-valere il suo diritto di pegno mediante azione, esecuzione in via di
-realizzazione del pegno o insinuazione nel fallimento, ovvero salvo
-che gli sia stato concesso un sequestro.
+#### b. Effetti
 
-III. Esecuzione forzata
-Art. 54
-A. Diritto
-applicabile
+###### Art. 57
 
-1 L’esecuzione su navi intavolate avviene secondo le regole dell’ese-
+<sup>1</sup> Essendo pignorata una nave, il certificato d’intavolazione dev’essere consegnato senz’indugio all’ufficio d’esecuzione che lo prende in custodia. Il proprietario e il capitano o pilota della nave sono tenuti a metterla a disposizione dell’ufficio d’esecuzione non appena siano invitati a farlo.
 
-cuzione sugli immobili, sempreché non sia disposto altrimenti nella
-presente legge o nel regolamento d’esecuzione. Le incombenze
-dell’ufficio del registro fondiario sono eseguite dall’ufficio del registro
-del naviglio.
-2 Nella procedura d’esecuzione l’ipoteca navale è equiparata alla ipo-
+<sup>2</sup> Durante il tempo del pignoramento, il capitano o pilota della nave deve tenersi agli ordini dell’ufficio d’esecuzione. I proventi derivanti dai contratti d’utilizzazione della nave devono essere consegnati a questo ufficio.[^55]
 
-teca immobiliare.
-3 Se una nave gravata da diritti di pegno contrattuali o legali non è
+<sup>3</sup> Se il proprietario della nave ne è anche capitano o pilota, l’ufficio d’esecuzione può in ogni tempo sostituirlo con una terza persona.
 
-intavolata in un registro svizzero, il creditore può promuovere l’esecuzione in via di pignoramento o di fallimento contro un debitore
-domiciliato in Svizzera ovvero, nonostante il diritto di pegno, far
-sequestrare la nave anche se il debitore è domiciliato in Svizzera. Alla
-procedura sono applicabili per analogia gli articoli 54 capoversi 1 e 2 e
-57 a 61.52
+<sup>4</sup> La nave pignorata è presa in custodia ufficiale, in quanto siavi pericolo che essa venga trasportata all’estero, salvo che i creditori che hanno chiesto l’esecuzione non rinuncino per iscritto a detta custodia.
 
-52
+<sup>5</sup> Con i proventi incassati durante il tempo del pignoramento, possono essere fatti dei pagamenti parziali ai creditori che hanno chiesto l’esecuzione.
 
-18
+#### c. Termine per la domanda di <br>vendita
 
-Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349 359;
-FF 1970 II 989).
+###### Art. 58
 
-Registro del naviglio – LF
+Se una nave è stata pignorata, la domanda di realizzazione può essere presentata al più presto un mese e al più tardi un anno dopo il pignoramento. Se più creditori partecipano al pignoramento, questi termini decorrono dal giorno dell’ultima domanda di pignoramento.
 
-747.11
+### III. Esecuzione per la realizzazione del pegno
 
-Art. 5553
-B. Disposizioni
-speciali
-I. Competenza
+###### Art. 59
 
-1 L’esecuzione per la realizzazione del pegno deve essere domandata
+<sup>1</sup> Nell’esecuzione per la realizzazione del pegno, l’ufficio d’esecuzione amministra il pegno dal giorno dell’intimazione del precetto esecutivo, sempreché il creditore non vi rinunci esplicitamente o col non anticipare il denaro delle spese. Durante l’amministrazione è applicabile l’articolo 57.
 
-all’ufficio d’esecuzione competente nel luogo svizzero in cui la nave è
-intavolata ed è condotta da esso ufficio anche se la nave non si trovi
-nel suo circondario.
-2 Anche il pignoramento, l’amministrazione e la realizzazione della
-nave devono avvenire a cura dell’ufficio d’esecuzione suddetto.
+<sup>2</sup> Se il debitore o il proprietario del pegno hanno fatto opposizione al precetto esecutivo, l’ufficio d’esecuzione fissa al creditore un termine di venti giorni perché o intenti direttamente un’azione per il riconoscimento del credito o l’accertamento del diritto di pegno, oppure presenti una domanda di rigetto dell’opposizione, e, qualora questa domanda fosse respinta, intenti, davanti ai tribunali ordinari, entro venti giorni dalla decisione definitiva della domanda, un’azione per il riconoscimento del credito o del diritto di pegno. Questo invito è accompagnato dalla diffida che in caso d’inosservanza dei termini fissati, le somme già incassate dall’ufficio d’esecuzione saranno trasmesse al debitore o proprietario del pegno.
 
-Art. 56
-II. Procedura di
-pignoramento
-a. Ordine
+<sup>3</sup> La realizzazione può essere chiesta al più presto un mese e al più tardi un anno dall’intimazione del precetto esecutivo.
 
-1 Se è stata iniziata la procedura di pignoramento, le navi sono pigno-
+### IV. Fallimento
 
-rate solo quando il restante patrimonio mobile e immobile del debitore
-non basti a coprire il credito o quando il debitore e il creditore lo chiedano entrambi. Resta riservato l’articolo 95 capoverso 3 della legge
-federale dell’11 aprile 188954 sulla esecuzione e sul fallimento.
-2 Essendovi più navi, sono pignorate dapprima quelle che non si trova-
+###### Art. 60
 
-no in viaggio e da ultimo quelle che navigano in acque estere.
-Art. 57
-b. Effetti
+<sup>1</sup> Quando il proprietario sia stato dichiarato in fallimento, l’amministrazione del fallimento designa il luogo dove il proprietario o il capitano o pilota deve condurre immediatamente il battello. Le spese che ne derivano sono addossate alla massa.
 
-1 Essendo pignorata una nave, il certificato d’intavolazione dev’essere
+<sup>2</sup> Il certificato d’intavolazione va consegnato senza indugio all’amministrazione del fallimento.
 
-consegnato senz’indugio all’ufficio d’esecuzione che lo prende in
-custodia. Il proprietario e il capitano o pilota della nave sono tenuti a
-metterla a disposizione dell’ufficio d’esecuzione non appena siano
-invitati a farlo.
-2 Durante il tempo del pignoramento, il capitano o pilota della nave
+### V. Incanto
 
-deve tenersi agli ordini dell’ufficio d’esecuzione. I proventi derivanti
-dai contratti d’utilizzazione della nave devono essere consegnati a
-questo ufficio.55
-3 Se il proprietario della nave ne è anche capitano o pilota, l’ufficio
+###### Art. 61
 
-d’esecuzione può in ogni tempo sostituirlo con una terza persona.
-4 La nave pignorata è presa in custodia ufficiale, in quanto siavi peri-
+<sup>1</sup> Quando una nave sia venduta all’incanto, i debiti ipotecari, compresi gli interessi garantiti da pegno e non ancora pagati, si devono pagare in contanti col ricavo della vendita, anche se il capitale non è esigibile.
 
-colo che essa venga trasportata all’estero, salvo che i creditori che
-hanno chiesto l’esecuzione non rinuncino per iscritto a detta custodia.
-5 Con i proventi incassati durante il tempo del pignoramento, possono
+<sup>2</sup> Se le autorità hanno dovuto ordinare, nel pubblico interesse, la rimozione di una nave incagliata, smantellata o affondata, le spese corrispondenti, come quelle della realizzazione, sono, in caso di esecuzione forzata sulla nave, compensate avantutto con la somma ricavata dalla realizzazione.[^56]
 
-essere fatti dei pagamenti parziali ai creditori che hanno chiesto l’esecuzione.
+# IV. Disposizioni penali[^57]
 
-53
-54
-55
+## A. Multe<br>disciplinari
 
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-RS 281.1
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+###### Art. 62[^58]
 
-19
+Chiunque trasgredisce l’obbligo di notificazione stabilito negli arti-coli 7, 10, 18, 19 e 20 è punito con una multa disciplinare da 10 a 1000 franchi, inflitta dall’autorità cantonale di vigilanza.
 
-747.11
+## B. Pene
 
-Navigazione
+### I. Per la <br>violazione dei diritti dei terzi
 
-Art. 58
-c. Termine per la
-domanda di
-vendita
+###### Art. 63
 
-Se una nave è stata pignorata, la domanda di realizzazione può essere
-presentata al più presto un mese e al più tardi un anno dopo il pignoramento. Se più creditori partecipano al pignoramento, questi termini
-decorrono dal giorno dell’ultima domanda di pignoramento.
-Art. 59
+<sup>1</sup> Chiunque notifica per l’intavolazione una nave già registrata in Svizzera o all’estero, tacendo all’ufficio del registro l’intavolazione precedente; chiunque, all’estero, costituisce dei diritti di pegno contrattuali o d’usufrutto o fa annotare dei diritti personali su di una nave intavolata in Svizzera, recando così pregiudizio alla situazione giuridica degli aventi diritto iscritti nel registro svizzero, è punito con la detenzione o con la multa.[^59]
 
-III. Esecuzione
-per la realizzazione del pegno
+<sup>2</sup> Se l’azione è dovuta a negligenza, l’autore sarà punito con la multa fino a 10 000 franchi.
 
-1 Nell’esecuzione per la realizzazione del pegno, l’ufficio d’esecuzione
-amministra il pegno dal giorno dell’intimazione del precetto esecutivo,
-sempreché il creditore non vi rinunci esplicitamente o col non anticipare il denaro delle spese. Durante l’amministrazione è applicabile
-l’articolo 57.
-2 Se il debitore o il proprietario del pegno hanno fatto opposizione al
+### II. Reati in <br>materia di <br>esecuzione e di fallimento
 
-precetto esecutivo, l’ufficio d’esecuzione fissa al creditore un termine
-di venti giorni perché o intenti direttamente un’azione per il riconoscimento del credito o l’accertamento del diritto di pegno, oppure presenti una domanda di rigetto dell’opposizione, e, qualora questa domanda
-fosse respinta, intenti, davanti ai tribunali ordinari, entro venti giorni
-dalla decisione definitiva della domanda, un’azione per il riconoscimento del credito o del diritto di pegno. Questo invito è accompagnato
-dalla diffida che in caso d’inosservanza dei termini fissati, le somme
-già incassate dall’ufficio d’esecuzione saranno trasmesse al debitore o
-proprietario del pegno.
-3 La realizzazione può essere chiesta al più presto un mese e al più
+###### Art. 64[^60]
 
-tardi un anno dall’intimazione del precetto esecutivo.
-Art. 60
-IV. Fallimento
+Il proprietario o il capitano o pilota della nave che non osserva gli ordini impartitigli dall’ufficio d’esecuzione e fallimenti o dall’amministrazione del fallimento, segnatamente non tenendo la nave a disposizione conforme alla richiesta fattagli, è punito con la detenzione o con la multa.
 
-1 Quando il proprietario sia stato dichiarato in fallimento, l’ammini-
+### III. Infrazioni commesse nell’esercizio di una azienda, da mandatari e <br>simili
 
-strazione del fallimento designa il luogo dove il proprietario o il capitano o pilota deve condurre immediatamente il battello. Le spese che
-ne derivano sono addossate alla massa.
-2 Il certificato d’intavolazione va consegnato senza indugio all’ammi-
+###### Art. 65[^61]
 
-nistrazione del fallimento.
-Art. 61
-V. Incanto
+<sup>1</sup> Se l’infrazione è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale, o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
-1 Quando una nave sia venduta all’incanto, i debiti ipotecari, compresi
+<sup>2</sup> Il padrone d’azienda o il datore di lavoro, il mandante o la persona rappresentata che era a conoscenza dell’infrazione o ne ha avuto successivamente notizia e, benché ne avesse la possibilità, non si è adoperato per impedirla o per paralizzarne gli effetti, è punibile come l’autore.
 
-gli interessi garantiti da pegno e non ancora pagati, si devono pagare in
-contanti col ricavo della vendita, anche se il capitale non è esigibile.
-2 Se le autorità hanno dovuto ordinare, nel pubblico interesse, la rimo-
+<sup>3</sup> Se l’infrazione è da attribuirsi al fatto che il padrone di azienda o il datore di lavoro, il mandante o la persona rappresentata ha violato i suoi doveri di vigilanza o di diligenza, questi soggiace alle stesse disposizioni penali come l’autore, ma la pena è soltanto della multa.
 
-zione di una nave incagliata, smantellata o affondata, le spese corrispondenti, come quelle della realizzazione, sono, in caso di esecuzione
+<sup>4</sup> Se il padrone d’azienda o il datore di lavoro, il mandante o la persona rappresentata è una persona giuridica, una società in nome collettivo o in accomandita, una ditta individuale o una comunità di persone senza personalità giuridica, i capoversi 2 e 3 si applicano agli organi, ai membri degli organi, ai soci preposti alla gestione, alle persone effettivamente dirigenti o ai liquidatori colpevoli.
 
-20
+### IV. Procedimento penale
 
-Registro del naviglio – LF
+###### Art. 65<sup>bis</sup> [^62]
 
-747.11
+Il procedimento e il giudizio per i reati contemplati nella presente legge incombono ai Cantoni.
 
-forzata sulla nave, compensate avantutto con la somma ricavata dalla
-realizzazione.56
+# V. Disposizioni finali e transitorie
 
-IV. Disposizioni penali57
-Art. 6258
-A. Multe
-disciplinari
+## A. Ordinanze <br>del Consiglio <br>federale
 
-Chiunque trasgredisce l’obbligo di notificazione stabilito negli arti-coli
-7, 10, 18, 19 e 20 è punito con una multa disciplinare da 10 a 1000
-franchi, inflitta dall’autorità cantonale di vigilanza.
-Art. 63
+###### Art. 66
 
-B. Pene
-I. Per la
-violazione dei
-diritti dei terzi
+<sup>1</sup> Il Consiglio federale emana le disposizioni necessarie per l’esecuzione della presente legge e specialmente quelle sull’impianto e la tenuta del registro, sulle tasse da riscuotere e sull’obbligo degli uffici del registro di comunicare le intavolazioni alle autorità federali.[^63]
 
-1 Chiunque notifica per l’intavolazione una nave già registrata in Sviz-
+<sup>2</sup> Il Consiglio federale stabilisce quali condizioni debbano essere adempite affinché una nave renana possa battere bandiera svizzera. Esso può prescrivere che le società anonime o in accomandita per azioni cui appartengono tali navi possano emettere soltanto azioni nominative.[^64]
 
-zera o all’estero, tacendo all’ufficio del registro l’intavolazione precedente; chiunque, all’estero, costituisce dei diritti di pegno contrattuali
-o d’usufrutto o fa annotare dei diritti personali su di una nave intavolata in Svizzera, recando così pregiudizio alla situazione giuridica
-degli aventi diritto iscritti nel registro svizzero, è punito con la detenzione o con la multa.59
-2 Se l’azione è dovuta a negligenza, l’autore sarà punito con la multa
+## B. Adattamento al nuovo diritto
 
-fino a 10 000 franchi.
-Art. 6460
-II. Reati in
-materia di
-esecuzione e di
-fallimento
+###### Art. 67[^65]
 
-56
-57
+<sup>1</sup> Il proprietario di una nave renana deve, entro un anno dall’entrata in vigore della modificazione della presente legge del 4 ottobre 1985[^66], produrre all’ufficio del registro un’attestazione secondo cui le nuove condizioni di cui all’articolo 4 capoversi 2 e 3 risultano adempite per l’intavolazione della sua nave. L’ufficio del registro può, per gravi motivi, prorogare il termine di un anno al massimo.
 
-58
-59
-60
+<sup>2</sup> Se l’attestazione non è prodotta in tempo utile, la nave è radiata dal registro giusta l’articolo 19.
 
-Il proprietario o il capitano o pilota della nave che non osserva gli
-ordini impartitigli dall’ufficio d’esecuzione e fallimenti o dall’amministrazione del fallimento, segnatamente non tenendo la nave a disposizione conforme alla richiesta fattagli, è punito con la detenzione o
-con la multa.
+<sup>3</sup> Le navi già intavolate nel registro al momento dell’entrata in vigore della modificazione della presente legge del 4 ottobre 1985 possono rimanervi intavolate anche se non hanno la nuova grandezza minima richiesta.
 
-Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349 359;
-FF 1970 II 989).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
+## C. Entrata in <br>vigore
 
-21
+###### Art. 68
 
-747.11
+Il Consiglio federale fisserà la data dell’entrata in vigore della presente legge.
 
-Navigazione
+Data dell’entrata in vigore: 1° aprile 1924[^67]
 
-Art. 6561
-III. Infrazioni
-commesse
-nell’esercizio di
-una azienda, da
-mandatari e
-simili
-
-1 Se l’infrazione è commessa nella gestione degli affari di una persona
-
-giuridica, di una società in nome collettivo o in accomandita o di una
-ditta individuale, o altrimenti nell’esercizio di incombenze d’affari o di
-servizio per terze persone, le disposizioni penali si applicano alle
-persone fisiche che l’hanno commessa.
-2 Il padrone d’azienda o il datore di lavoro, il mandante o la persona
-
-rappresentata che era a conoscenza dell’infrazione o ne ha avuto
-successivamente notizia e, benché ne avesse la possibilità, non si è
-adoperato per impedirla o per paralizzarne gli effetti, è punibile come
-l’autore.
-3 Se l’infrazione è da attribuirsi al fatto che il padrone di azienda o il
-
-datore di lavoro, il mandante o la persona rappresentata ha violato i
-suoi doveri di vigilanza o di diligenza, questi soggiace alle stesse disposizioni penali come l’autore, ma la pena è soltanto della multa.
-4 Se il padrone d’azienda o il datore di lavoro, il mandante o la persona
-
-rappresentata è una persona giuridica, una società in nome collettivo o
-in accomandita, una ditta individuale o una comunità di persone senza
-personalità giuridica, i capoversi 2 e 3 si applicano agli organi, ai
-membri degli organi, ai soci preposti alla gestione, alle persone effettivamente dirigenti o ai liquidatori colpevoli.
-Art. 65bis 62
-IV. Procedimento penale
-
-Il procedimento e il giudizio per i reati contemplati nella presente
-legge incombono ai Cantoni.
-
-V. Disposizioni finali e transitorie
-Art. 66
-A. Ordinanze
-del Consiglio
-federale
-
-1 Il Consiglio federale emana le disposizioni necessarie per l’esecu-
-
-zione della presente legge e specialmente quelle sull’impianto e la
-tenuta del registro, sulle tasse da riscuotere e sull’obbligo degli uffici
-del registro di comunicare le intavolazioni alle autorità federali.63
-2 Il
-
-Consiglio federale stabilisce quali condizioni debbano essere
-adempite affinché una nave renana possa battere bandiera svizzera.
-Esso può prescrivere che le società anonime o in accomandita per
-
-61
-62
-63
-
-22
-
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349 359;
-FF 1970 II 989).
-Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972
-(RU 1972 349 359; FF 1970 II 989).
-
-Registro del naviglio – LF
-
-747.11
-
-azioni cui appartengono tali navi possano emettere soltanto azioni
-nominative.64
-Art. 6765
-B. Adattamento
-al nuovo diritto
-
-1 Il proprietario di una nave renana deve, entro un anno dall’entrata in
-
-vigore della modificazione della presente legge del 4 ottobre 198566,
-produrre all’ufficio del registro un’attestazione secondo cui le nuove
-condizioni di cui all’articolo 4 capoversi 2 e 3 risultano adempite per
-l’intavolazione della sua nave. L’ufficio del registro può, per gravi
-motivi, prorogare il termine di un anno al massimo.
-2 Se l’attestazione non è prodotta in tempo utile, la nave è radiata dal
-
-registro giusta l’articolo 19.
-3 Le navi già intavolate nel registro al momento dell’entrata in vigore
-
-della modificazione della presente legge del 4 ottobre 1985 possono
-rimanervi intavolate anche se non hanno la nuova grandezza minima
-richiesta.
-Art. 68
-C. Entrata in
-vigore
-
-Il Consiglio federale fisserà la data dell’entrata in vigore della presente
-legge.
-Data dell’entrata in vigore: 1° aprile 192467
-
-64
-
-65
-66
-67
-
-Abrogato dall’art. 63 della LF del 3 ott. 1975 sulla navigazione interna (RS 747.201).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Questa modifica è entrata in vigore il 15 lug. 1986 (RU 1986 1130 1134).
-DCF del 24 mar. 1924 (RU 40 83).
-
-23
-
-747.11
-
-24
-
-Navigazione
+[^1]: [CS 1 3]
+[^2]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^3]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^4]: RS 0.747.224.101
+[^5]: Introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^6]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^7]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^8]: Introdotto dal n. I della LF del 4 ott. 1985 (RU 1986 1130; FF 1984 II 1357). Abrogato dal n. 79 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^9]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^10]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^11]: RS 742.211
+[^12]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^13]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^14]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^15]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^16]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^17]: Introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^18]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^19]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^20]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^21]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^22]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^23]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^24]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^25]: Nuova numerazione giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^26]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^27]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^28]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^29]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^30]: Per. 3 introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^31]: Per. 2 introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^32]: Per. 2 introdotto dal n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^33]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^34]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^35]: Nuovo testo giusta il n. 20 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^36]: RS 210
+[^37]: RS 210
+[^38]: RS 220
+[^39]: RS 210
+[^40]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^41]: RS 210
+[^42]: Abrogato dal n. II 22 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^43]: Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^44]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^45]: RS 210
+[^46]: RS 210
+[^47]: RS 210
+[^48]: Abrogato dal n. II 22 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^49]: Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^50]: Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^51]: RS 210
+[^52]: Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^53]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^54]: RS 281.1
+[^55]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^56]: Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^57]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
+[^58]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^59]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^60]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^61]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^62]: Introdotto dal n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^63]: Nuovo testo giusta il n. I della LF dell’8 ott. 1971, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^64]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^65]: Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 15 lug. 1986 (RU 1986 1130; FF 1984 II 1357).
+[^66]: Questa modifica è entrata in vigore il 15 lug. 1986 (RU 1986 1130 1134).
+[^67]: DCF del 24 mar. 1924 (RU 40 83)
