@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 25"
 title: "Loi sur les prestations cantonales accordées aux chômeurs en fin de droit"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/175119/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31388"
 format: "pdf"
 ---
@@ -86,7 +86,7 @@ c) les sommes versées au titre d’une obligation d’entretien en vertu du dro
 3 L’Hospice général est autorisé à demander à la caisse-maladie du bénéficiaire toute information au sujet des cotisations qu’il doit acquitter.
 Art. 7 Fortune
 1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l'intéressé les éléments suivants, évalués conformément à la loi surl'imposition des
-personnes physiques, du 27 septembre 2009 :(9)
+personnes physiques, du 27 septembre 2009 :(10)
 a) les immeubles, quel que soit le lieu de leur situation;
 b) les valeurs mobilières de toute nature, les mises de fonds, apports et commandites, représentant une part d’intérêt dans une entreprise, une société ou une association;
 c) les créances hypothécaires et chirographaires;
@@ -94,7 +94,7 @@ d) le capital engagé dans une entreprise y compris les marchandises, les approv
 e) les assurances-vie et vieillesse pour leur valeur de rachat;
 f) l’argent comptant, les dépôts dans les banques et caisses d’épargne, les soldes de comptes courants et tous titres représentant la possession d’une somme d’argent;
 g) le cheptel, tant mort que vif.
-2 Les diminutions et les déductions prévues aux articles 50, lettre e, et 58 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ne sont pas applicables. (9)
+2 Les diminutions et les déductions prévues aux articles 50, lettre e, et 58 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ne sont pas applicables. (10)
 3 Les biens dont l’intéressé s’est dessaisi comptent comme s’ils lui appartenaient.
 4 Est assimilée à la fortune de l’intéressé celle de son conjoint non séparé de corps ni de fait ou de son partenaire enregistré non séparé de fait et celle des enfants à charge. (8)
 
@@ -238,14 +238,14 @@ pièces nécessaires à l’application de la présente loi.
 tous les renseignements et toutes les pièces utiles au contrôle des éléments déterminants.
 Art. 35(4) Secret de fonction
 1 Les membres du personnel chargés d’appliquer la présente loi sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs
-fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(10), du 5 octobre 2001, ne leur permet pas de les
+fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, ne leur permet pas de les
 communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel chargés d’appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des
 informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration de l’Hospice général, par l’intermédiaire de leur
 direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue.
 4 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-5 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (9)
 6 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son
 président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 Art. 36 Ressources
@@ -259,16 +259,16 @@ décision, auprès du président du conseil d'administration de l'Hospice géné
 2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut
 être formé recours.
 
-Art. 38(5) Recours
-Si l'intéressé ou son représentant légal s'estime lésé par une décision sur opposition du président du conseil d'administration de l'Hospice général, il peut former recours, par écrit et
-dans les trente jours qui suivent la notification de la décision sur opposition, auprès du Tribunal cantonal des assurances sociales.
+Art. 38(12) Recours
+Si l’intéressé ou son représentant légal s’estime lésé par une décision sur opposition du président du conseil d’administration de l’Hospice général, il peut former recours, par écrit et
+dans les 30 jours qui suivent la notification de la décision sur opposition, auprès de la chambre des assurances sociales de la Cour de justice.
 Art. 39 Remise
 1 Les demandes de remise prévues à l’article 20, alinéas 2 et 3, doivent être formulées dans le délai de 30 jours dès la notification de la demande de remboursement.
 2 L’alinéa 1 de l’article 37 est applicable.
 
 Titre VI Dispositions finales et transitoires
 Art. 40 Evaluation
-1 Les effets de la présente loi sont évalués tous les cinq ans par une instance extérieure désignée par le Conseil d’Etat. (7)
+1 Les effets de la présente loi sont évalués tous les 5 ans par une instance extérieure désignée par le Conseil d’Etat. (7)
 2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 41 Règlement d’application
 Le Conseil d’Etat édicte le règlement d’application de la présente loi.
@@ -311,11 +311,15 @@ Entrée en vigueur
 01.01.2005
 01.07.2008
 
+27.08.2009
 27.09.2009
 31.08.2010
+26.09.2010
 
+01.01.2011
 01.01.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 25/4, 31/1a, 37-38
@@ -327,5 +331,7 @@ Modifications :
 7. n.t. : 40/1
 8. n.t. : 3/1, 5/2a, 7/4, 8/1, 18/4, 22/3, 25/3;
 a. : 7/5
-9. n.t. : 7/1 phr. 1, 7/2
-10. n.t. : rectification selon 7C/1, B 2 05 (35/1)
+9. n.t. : 35/5
+10. n.t. : 7/1 phr. 1, 7/2
+11. n.t. : rectification selon 7C/1, B 2 05 (35/1)
+12. n.t. : 38
