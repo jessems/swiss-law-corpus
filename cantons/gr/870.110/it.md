@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/40950/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40959/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -43,13 +43,13 @@ b) si occupa della tassazione e dell'incasso delle imposte di circolazione
 e della tassa sul traffico pesante;
 c) autorizza veicoli e trasporti speciali, nonché viaggi speciali su tratti
 stradali con limitazioni di peso segnalate;
-d) è l'autorità penale cantonale ai sensi dell'articolo 17 LALCStr 3).
-
+d) ... 3)
 1) CSC 110.100
 2) RS 741.01
-3) CSC 870.100
+3) Abrogazione giusta numero 11 dell'appendice alla OLACPP, FUC 2010, 4817;
 
-1.1.2009
+entrata in vigore il 1° gennaio 2011
+1.1.2011
 
 1
 
@@ -112,7 +112,7 @@ autisti; OLR1 3)) e dei conducenti professionali di veicoli leggeri per il trasp
 
 2
 
-1.1.2009
+1.1.2011
 
 OLALCStr
 
@@ -171,7 +171,7 @@ Pagamenti e accrediti vengono computati con le fatture non saldate.
 Non vengono addebitati né interessi rimuneratori, né interessi di mora.
 1) RS 741.621
 
-1.1.2009
+1.1.2011
 
 3
 
@@ -187,8 +187,6 @@ Rimborso
 
 Riduzione
 d'ufficio
-
-4
 
 OLALCStr
 
@@ -230,22 +228,25 @@ alla presa in consegna da parte dell'Ufficio della circolazione.
 Art. 15
 1
 L'imposta di circolazione viene ridotta:
-a) del 60 percento per veicoli a motore leggeri con emissioni massime
-di CO2 di 160 g/km;
-b) del 80 percento per veicoli a motore leggeri con emissioni massime
+a) 1)del 60 percento per veicoli a motore leggeri con emissioni massime
 di CO2 di 140 g/km;
+b) 2)dell'80 percento per veicoli a motore leggeri con emissioni massime
+di CO2 di 120 g/km;
 c) dell'80 percento per veicoli a motore pesanti della classe EURO con i
 limiti più severi ottenibile sul mercato svizzero.
-2
-Veicoli a motore leggeri conformemente al capoverso 1 con motori
-diesel non possono inoltre superare emissioni di polveri fini di 0,01 g/km.
+1) Testo giusta DG del 10 agosto 2010; entrato in vigore il 1° gennaio 2011
+2) Testo giusta DG del 10 agosto 2010; entrato in vigore il 1° gennaio 2011
 
-1.1.2009
+4
+
+1.1.2011
 
 OLALCStr
 
 870.110
 
+Veicoli a motore leggeri conformemente al capoverso 1 con motori
+diesel non possono inoltre superare emissioni di polveri fini di 0,01 g/km.
 3
 Il detentore deve comprovare quale criterio di riduzione soddisfa il suo
 veicolo. Lo stesso vale per i veicoli sottoposti all'approvazione del tipo
@@ -256,6 +257,7 @@ prima volta il 1° gennaio 2011.
 5
 Il diritto alla riduzione dell'imposta di circolazione inizia e termina per
 analogia secondo le regole dell'articolo 13.
+2
 
 Art. 16
 1
@@ -299,7 +301,7 @@ controllo.
 I comuni devono fatturare entro il 15 novembre le tasse e i premi riscossi. Essi tengono degli elenchi delle targhe di controllo distribuite e dei
 cambiamenti e li tengono a disposizione dell'Ufficio della circolazione.
 
-1.1.2009
+1.1.2011
 
 5
 
@@ -323,18 +325,29 @@ dei comuni autorizzati.
 2
 Essi comunicano i casi di infrazione alla Procura pubblica, su riserva
 delle disposizioni particolari dell'articolo 19 LALCStr 1).
-3
-Denuncie per contravvenzioni a regolazioni locali del traffico, il cui sanzionamento spetta al comune, vanno inoltrate al comune.
-Art. 20
-1
-La Procura pubblica stabilisce i casi di contravvenzione di lieve entità ai
-sensi dell'articolo 17 capoverso 2 LALCStr 2) e li inoltra all'Ufficio della
-circolazione per l'ulteriore elaborazione.
+3 2)
+Denunce per contravvenzioni a regolazioni locali del traffico vanno
+inoltrate al comune, nella misura in cui esso sia competente per il
+perseguimento e il giudizio, conformemente alla legislazione
+d'applicazione del Codice di diritto processuale penale svizzero 3).
+Art. 20 4)
+Le multe disciplinari possono essere riscosse dai comuni autorizzati
+unicamente se la fattispecie è chiara in fatto e in diritto e se il colpevole si
+dichiara d'accordo con la riscossione diretta.
 2
-La Polizia cantonale e i comuni autorizzati assegnano direttamente
-all'Ufficio della circolazione i reati in materia di circolazione stradale
-definiti di lieve entità dalla Procura pubblica e quelli conformemente
-all'elenco delle multe dell'ordinanza concernente le multe disciplinari.
+Per la riscossione di multe sul posto la Polizia cantonale rilascia ai
+comuni autorizzati ricevute per multe disciplinari e moduli concernenti il
+termine di riflessione conformemente alle prescrizioni del diritto federale.
+3
+Nell'autorizzazione il Dipartimento stabilisce in particolare la
+regolamentazione per quanto riguarda l'incasso e la procedura
+amministrativa.
+4
+Se i presupposti per una multa disciplinare non sono soddisfatti, il
+comune deve denunciare l'infrazione alla procura pubblica tramite la
+Polizia cantonale. La riscossione di cauzioni si conforma al diritto
+federale.
+1
 
 VII.
 Entrata in vigore
@@ -345,14 +358,20 @@ Disposizioni finali
 
 Art. 21
 La presente ordinanza entra in vigore il 1° gennaio 2009. Essa sostituisce
-l'ordinanza d'esecuzione del Governo del 24 ottobre 1977 3).
+l'ordinanza d'esecuzione del Governo del 24 ottobre 1977 5).
 
 1) CSC 870.100
-2) CSC 870.100
-3) AGS 1977, 209 e modifiche secondo indice della Collezione ufficiale delle
+2) Testo giusta numero 11 dell'appendice alla OLACPP, FUC 2010, 4817; entrato
+
+in vigore il 1° gennaio 2011
+3) CSC 350.100
+4) Testo giusta numero 11 dell'appendice alla OLACPP, FUC 2010, 4817; entrato
+
+in vigore il 1° gennaio 2011
+5) AGS 1977, 209 e modifiche secondo indice della Collezione ufficiale delle
 
 leggi cantonali
 
 6
 
-1.1.2009
+1.1.2011
