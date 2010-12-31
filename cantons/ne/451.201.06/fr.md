@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.06"
 title: "Règlement transitoire des études Bachelor du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/63097/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12004"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ des études Bachelor
 du Conservatoire de musique neuchâtelois
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -63,7 +64,9 @@ Il est complété par les annexes suivantes:
 a) procédure d'admission aux études Bachelor du Conservatoire de musique
 neuchâtelois (annexe 1)2);
 
-FO 2006 No 88
+o
+
+FO 2006 N 88
 1)
 RSN 451.20
 2)
@@ -146,8 +149,6 @@ académique
 
 Art. 6
 
-1
-
 Le début de l’année académique est fixé au début de la semaine 38.
 
 2
@@ -163,6 +164,8 @@ début de la semaine 8.
 5)
 
 2
+
+1
 
 Cette annexe n'est pas publiée. Il est possible de l'obtenir auprès du Conservatoire de
 musique neuchâtelois
@@ -273,7 +276,6 @@ Art. 13 1Avec l’accord des directions respectives, les étudiants peuvent
 de modules
 
 école d’immatriculation ou d’inscription.
-
 2
 
 L'école dans laquelle l’étudiant s’inscrit à un module de formation générale est
@@ -282,8 +284,7 @@ des unités d’enseignement et le résultat de l'évaluation du module à l'éc
 d’inscription ou d’immatriculation.
 Circulation des
 Art. 14 1Avec l’accord des directions respectives, les étudiants peuvent
-étudiants: échange
-s’inscrire à des unités d’enseignement dans une autre école que leur école
+étudiants: échange s’inscrire à des unités d’enseignement dans une autre école que leur école
 des unités
 d’immatriculation ou d’inscription.
 d'enseignement
@@ -411,19 +412,19 @@ La qualification des modules est définie selon l'échelle suivante:
 
 note numérique
 note ECTS
-0 à 3.4 ............................................................................................
+0 à 3.4 ...........................................................................................
 F
-3.5 à 3.9 ..........................................................................................
+3.5 à 3.9 ........................................................................................
 FX
-4 à 4.3 ............................................................................................
+4 à 4.3 ...........................................................................................
 E
-4.4 à 4.7 ..........................................................................................
+4.4 à 4.7 ........................................................................................
 D
-4.8 à 5.1 ..........................................................................................
+4.8 à 5.1 ........................................................................................
 C
-5.2 à 5.5 ..........................................................................................
+5.2 à 5.5 ........................................................................................
 B
-5.6 à 6 ............................................................................................
+5.6 à 6 ...........................................................................................
 A
 
 5
@@ -519,9 +520,9 @@ Recours
 
 Art. 308) Les décisions prises par le directeur ou par un jury d'examen en
 vertu du présent règlement peuvent faire l'objet d'un recours au Département
-de l'éducation, de la culture et des sports, puis auprès du Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19799).
+de l'éducation, de la culture et des sports, puis auprès du Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 19799).
 Art. 3110)
 
 Désinscription
@@ -554,10 +555,12 @@ neuchâteloise.
 
 8)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
+9)
 RSN 152.130
 10)
 Abrogé par A du 18 février 2008 (FO 2008 N° 14)
-9)
 
 7
