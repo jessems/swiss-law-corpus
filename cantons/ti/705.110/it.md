@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.110"
 title: "Regolamento di applicazione della Legge edilizia"
 lang: "it"
-version: "2010-04-02"
-source: "https://www.lexfind.ch/tolv/110476/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/110481/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20644"
 format: "pdf"
 ---
@@ -491,8 +491,21 @@ Art. 40
 lorda i rifugi di protezione civile, le piscine familiari, gli archivi e i magazzini sotterranei, non accessibili al
 pubblico e che non servono per il lavoro.
 2Nell'indice di occupazione non vengono computati i balconi non calcolati nella distanza dal confine.
-Registri degli indici
+3
+Per il computo della superﬁcie utile lorda, ediﬁcabile e ediﬁcata, lo spessore dei muri perimetrali con
 [34]
+isolamento termico dei nuovi edifici è considerato nella misura di 35 centimetri al massimo.
+4
+Il bonus sulla superﬁcie utile lorda ai sensi dell’art. 40a cpv. 3 della legge, è concesso soltanto per la
+realizzazione di nuovi ediﬁci certiﬁcati almeno con la classe AB secondo la Certiﬁcazione energetica
+cantonale degli ediﬁci (CECE) ai sensi dell’art. 36 del Regolamento sull’utilizzazione dell’energia o che
+hanno ottenuto un certiﬁcato provvisorio Minergie-P. Nell’ambito della ristrutturazione di ediﬁci esistenti è
+suﬃciente una certiﬁcazione CECE di classe BB oppure un certiﬁcato provvisorio Minergie. In ogni caso, la
+certiﬁcazione CECE o il certiﬁcato provvisorio Minergie devono essere prodotti assieme alla domanda di
+[35]
+costruzione.
+Registri degli indici
+[36]
 Art.40a
 I Comuni esercitano il controllo delle quantità ediﬁcatorie tramite un registro uﬃciale allestito
 secondo i disposti dell'art. 38b) della Legge edilizia.
@@ -523,7 +536,7 @@ CAPITOLO IV
 Polizia del fuoco
 Competenze:
 a) Municipi
-[35] 1
+[37] 1
 Art. 44a
 Il Municipio veriﬁca il rispetto delle normative sulla polizia del fuoco al momento del rilascio
 della licenza edilizia, e prima dell'uso di ogni nuovo ediﬁcio o impianto, richiede il certiﬁcato di collaudo al
@@ -532,7 +545,7 @@ proprietario.
 funzionamento dei dispositivi antincendio, esigendo, se del caso, i provvedimenti necessari al ripristino della
 situazione legale.
 b) Dipartimento competente
-[36] 1
+[38] 1
 Art. 44b)
 Il Dipartimento vigila sull’esecuzione delle veriﬁche da parte degli organi comunali,
 sostituendosi al Municipio nei casi di inadempienza, accollandone le spese al Comune.
@@ -542,36 +555,36 @@ L’UDC funge da consulente dei Comuni nell’applicazione delle prescrizioni an
 L’UDC allestisce un elenco nel quale sono iscritti i tecnici riconosciuti nel campo speciﬁco della polizia del
 fuoco. Tale elenco viene pubblicato sul Foglio ufficiale e aggiornato periodicamente.
 Norme tecniche applicabili
-[37] 1
+1
+
+[39] 1
 Art. 44c)
 Sono applicabili le prescrizioni di protezione antincendio emanate dal Dipartimento, che
 provvede al loro costante aggiornamento. Nei campi speciﬁci, sono pure applicabili le normative emanate
 dalle Associazioni professionali riconosciute di cui all’allegato 3. I materiali e le parti della costruzione, i
 prodotti per gli impianti e gli impianti per la sicurezza devono essere certiﬁcati da un ente accreditato
-[38]
+[40]
 federalmente.
-[39]
+[41]
 2
 Il Dipartimento può emanare direttive tecniche complementari.
 3
 In caso di contrasto tra diverse norme e direttive tecniche, fa stato quella che oﬀre il maggior grado di
 sicurezza. In caso di contestazione il Dipartimento decide in merito, sentite le parti, entro 30 giorni.
 Attestato di conformità
-1
-
-[40] 1
+[42] 1
 Art. 44d)
 L’attestato di conformità con le prescrizioni antincendio deve far parte della documentazione
 presentata al momento dell’inoltro della domanda di costruzione, relativa ad ediﬁci ad uso collettivo, quali gli
 Istituti di cura, scuole, alberghi, fabbriche, empori, sale di svago, come pure quelli concernenti ediﬁci di
 grande mole, costruzioni sotterranee e impianti per il deposito di carburante e gas. L’UDC può chiedere
-[41]
+[43]
 complementi d’informazione.
 2
 Tale documento, sottoscritto da un tecnico riconosciuto nel campo speciﬁco della polizia del fuoco, deve
 attestare la conformità del progetto con le norme tecniche vigenti.
 Certificato di collaudo
-[42] 1
+[44] 1
 Art. 44e
 Prima dell'occupazione di ogni ediﬁcio o della messa in esercizio di ogni impianto, il Municipio
 deve richiedere al proprietario di certiﬁcare che l'ediﬁcio o l'impianto è stato realizzato secondo le
@@ -580,10 +593,10 @@ prescrizioni antincendio.
 polizia del fuoco e dal Municipio.
 3
 Nel caso di ediﬁci e impianti di cui all’art. 44d) il Municipio deve trasmettere all’UDC copia del certiﬁcato di
-[43]
+[45]
 collaudo.
 Manutenzione
-[44] 1
+[46] 1
 Art. 44f
 Il proprietario dell'ediﬁcio e dell'impianto deve mantenere costantemente eﬃcienti i dispositivi
 e gli attrezzi per la prevenzione e la sicurezza contro gli incendi.
@@ -591,7 +604,7 @@ e gli attrezzi per la prevenzione e la sicurezza contro gli incendi.
 periodici delle apparecchiature tecniche per la prevenzione contro gli incendi, imposte dalle normative in
 vigore.
 Edifici e impianti ad uso collettivo esistenti
-[45] 1
+[47] 1
 Art. 44g
 Il proprietario degli ediﬁci e impianti di cui all'art. 44d), realizzati prima dell'1.1.97, che
 costituiscono un reale pericolo per le cose e le persone secondo il diritto precedente, deve adattare i
@@ -599,7 +612,7 @@ medesimi secondo un concetto di protezione che renda accettabile il rischio resi
 2Il Municipio può concedere esenzioni all'adeguamento unicamente sulla base di una perizia che certiﬁchi
 che il rischio residuo presente sia accettabile.
 Tecnici riconosciuti
-[46] 1
+[48] 1
 Art. 44h
 Sono considerati tecnici riconosciuti a sensi dell'art. 41d) LE gli ingegneri e gli architetti ETH,
 STS e i tecnici iscritti al REG B, che esercitano da almeno 3 anni nel campo dell'edilizia, e che sono in
@@ -611,11 +624,14 @@ campo specifico.
 3Gli artigiani che adempiono i presupposti di cui all'art. 4 del DE concernente il controllo degli impianti di
 combustione del 14.6.94 possono eseguire lavori di manutenzione agli impianti di combustione.
 Commissione consultiva
-[47] 1
+[49] 1
 Art. 44i
 Il Dipartimento è assistito nell’esecuzione dei compiti che la Legge gli aﬃda ed in particolare
 per ciò che concerne l’emanazione delle direttive tecniche complementari di cui all’art. 44c, da una
 Commissione consultiva composta di nove membri:
+
+-
+
 un rappresentante dell’Associazione Svizzera d’Assicurazioni;
 un rappresentante della Federazione cantonale ticinese dei corpi pompieri;
 un rappresentante della Scuola Universitaria Professionale della Svizzera Italiana;
@@ -630,9 +646,6 @@ I singoli enti ed associazioni propongono al Dipartimento i propri rappresentant
 Il Dipartimento del territorio, tramite l’Uﬃcio delle domande di costruzione e dell’esame d’impatto
 ambientale, assicura il segretariato della Commissione.
 4
-
-4
-
 Ai lavori della Commissione partecipa pure, senza diritto di voto, il rappresentante pro tempore del
 Dipartimento del territorio in seno a Commissioni federali.
 5
@@ -683,19 +696,19 @@ Art. 49
 accordo delle parti, nemmeno col consenso dell'autorità, tranne che nei casi espressamente previsti dalla
 legge, dai piani o dai regolamenti.
 2Le restrizioni di diritto pubblico sussistono anche senza iscrizione nel registro fondiario.
+
 Ritrovamenti archeologici
-[48]
+[50]
 Art. 50
 Chiunque, scavando nel proprio terreno o nell’altrui terreno, scopre oggetti archeologici,
 reliquie o altre costruzioni antiche, deve sospendere lo scavo, provvedere perché nessuno manometta i
 ritrovamenti e darne immediata notizia al Municipio e all’Ufficio dei beni culturali.
 Notifica delle decisioni al Dipartimento
-[49]
+[51]
 Art. 51
 Tutte le decisioni di concessione della licenza edilizia, siano esse nella forma della procedura
 ordinaria (art. 4 ss. LE), di sospensione lavori (art. 42 cpv. 1 LE), di demolizione (art. 43 LE) e di sanzione
 pecuniaria (art. 44 LE) devono essere notificate anche all’UDC.
-
 Vigilanza
 Art. 52
 Il Dipartimento vigila sull'osservanza della legge nei Comuni, facendone rapporto al Consiglio di
@@ -705,7 +718,7 @@ Disposizioni finali
 Art. 53
 2Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in
 vigore il 1° gennaio 1993.
-[50]
+[52]
 Allegato 1
 Elenco della legislazione che prevede competenze cantonali
 1. - Legge federale sulla pianiﬁcazione del territorio (LPT) del 22 giugno 1979: art. 24/25 cpv. 1: ediﬁci e
@@ -747,9 +760,13 @@ Legge cantonale d'applicazione della Legge federale 11.10.1902-13.3.1903, (RL 8.
 - Ordinanza federale generale sulla protezione delle acque (OGen) del 19 giugno 1972;
 - Ordinanza federale sull'immissione delle acque di rifiuto dell'8 dicembre 1975;
 Ordinanza federale contro l'inquinamento delle acque con liquidi nocivi (Oliq) del 28 settembre
+
+-
+
 1981;
 Legge cantonale di applicazione della LF sulla protezione delle acque dall'inquinamento, del 2
 aprile 1975 (RL 9.1.1.2): art. 80 ogni intervento che possa avere effetto sulle acque;
+
 6. -
 
 Ordinanza federale sul rilascio della concessione agli impianti di trasporto a fune dell'8 novembre
@@ -835,13 +852,15 @@ concessione di deroghe;
 19. -
 
 Legge sulle acque sotterranee, del 12.9.1978 (RL 9.1.3.2 - 9.1.3.2.1): art. 31; i sondaggi, le
+
 trivellazioni o gli scavi in genere nelle zone di presenza di acque sotterranee devono essere
 autorizzati dal Dipartimento;
 - Legge cantonale riguardante l'utilizzazione delle acque, del 17.5.1894 (RL 9.1.6.1): art. 1;
-
-20. 21. -
+20. -
 
 Legge sui territori soggetti a pericoli naturali, del 29.1.1990 (RL 7.1.1.2): art. 2, 6;
+
+21. -
 
 Legge sulla promozione della salute e il coordinamento sanitario (Legge sanitaria), del 18.4.1989
 (RL 6.1.1.1): art. 38 cpv. 2, stabili di uso pubblico e collettivo;
@@ -871,7 +890,7 @@ geometra assuntore.
 b) ai Municipi dei Comuni di:
 (Comuni dotati di adeguata organizzazione tecnica)
 nessuna delega.
-[51]
+[53]
 Allegato 3
 Elenco delle norme tecniche applicabili nel campo della protezione antincendio
 A) Prescrizioni generali
@@ -900,6 +919,7 @@ Postfach
 Ufficio Centrale Svizzero per l'importazione dei Carburanti e Combustibili Liquidi - CARBURA
 Löwenstrasse 3
 Postfach
+
 8021 Zurigo
 Centro d'Informazione per la Prevenzione degli Incendi - CIPI (BfB)
 Bundesgasse 20
@@ -909,7 +929,6 @@ Centrale Svizzera per le Costruzioni in Acciaio - CSC (SZS)
 Seefeldstrasse 25
 Postfach
 8034 Zurigo
-
 Federazione Svizzera dei Pompieri - FSP (SFV)
 Ufficio Tecnico
 Ensingerstrasse 37
@@ -943,7 +962,7 @@ Nordstrasse 15
 8035 Zurigo
 Allegato 4
 
-[52]
+[54]
 
 Distanza dai corsi d’acqua (art. 34 cpv. 1)
 1. Distanza minima da corsi d’acqua particolarmente pregiati, iscritti in inventari naturalistici o che
@@ -952,7 +971,6 @@ Distanza dal corso d’acqua (in metri)*
 
 Larghezza naturale del fondo dell’alveo (in metri)**
 2. Distanza dagli altri corsi d’acqua
-
 Distanza dal corso d’acqua (in metri)*
 
 Larghezza naturale del fondo dell’alveo (in
@@ -977,16 +995,6 @@ Pubblicato nel BU 1993, 10.
 [12]
 [13]
 [14]
-[15]
-[16]
-[17]
-[18]
-[19]
-[20]
-[21]
-[22]
-[23]
-[24]
 
 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
 Frase modificata dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
@@ -1002,17 +1010,17 @@ Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Lett. modificata dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 128.
 Lett. modificata dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 128.
-Cpv. introdotto dal R 22.8.2006; in vigore dal 25.8.2006 - BU 2006, 308.
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
 [25]
 [26]
 [27]
@@ -1040,10 +1048,20 @@ Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 [48]
 [49]
 [50]
-384.
 [51]
 [52]
+384.
 
+Cpv. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 128.
+Cpv. introdotto dal R 22.8.2006; in vigore dal 25.8.2006 - BU 2006, 308.
+Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Art. modificato dal R 30.3.2010; in vigore dal 2.4.2010 - BU 2010, 133; precedente modifica: BU 2006, 128.
 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Art. modiﬁcato dal R 4.3.1998; in vigore dal 10.3.1998 - BU 1998, 65; introdotto dal R 13.11.1996 - BU 1996,
@@ -1053,6 +1071,8 @@ Art. abrogato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Cpv. modificato dal R 11.1.2006; in vigore dal 13.1.2006 - BU 2006, 28.
+Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
+Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
 Art. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Art. introdotti dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70; precedente modifica: BU 1996, 377.
@@ -1070,5 +1090,9 @@ Art. introdotto dal R 24.9.2002; in vigore dal 27.9.2002 - BU 2002, 335.
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70; precedente modifica: BU 1996, 377.
 Allegato modiﬁcato dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175; precedente modiﬁca: BU 1996,
+
+[53]
+[54]
+
 Allegato introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 384.
 Allegato introdotto dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 81.
