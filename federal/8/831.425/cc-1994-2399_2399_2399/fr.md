@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.425
 
 (Ordonnance sur le libre passage, OLP)
-du 3 octobre 1994 (Etat le 1er janvier 2009)
+du 3 octobre 1994 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)1,
@@ -308,17 +308,14 @@ des prestations.
 conformément à l’art. 36, al. 1, LPP, dans les limites de la prévoyance minimale
 légale. Celle-ci est déterminée par l’avoir de vieillesse acquis par l’assuré en vertu
 de la LPP en cas de libre passage.
-4 Le montant du capital de prévoyance correspond:
+4 Pour la police de libre passage, le montant du capital de prévoyance correspond à
+la réserve mathématique. 23
+5 Pour un compte de libre passage sous forme d’épargne pure, le montant du capital
 
-a.
-
-pour la police de libre passage, à la réserve mathématique;
-
-b.23 pour le compte de libre passage sous forme d’épargne pure, à la prestation
-de sortie apportée, majorée des intérêts;
-c.24 pour le compte de libre passage sous forme d’épargne liée à des placements
-(épargne-titres), à la valeur des placements, les frais administratifs pouvant
-être déduits si cela a été convenu par écrit.
+de prévoyance correspond à la prestation de sortie apportée, majorée des intérêts, et,
+pour un compte de libre passage sous forme d’épargne liée à des placements (épargne-titres), à la valeur actuelle de ces derniers. Les frais administratifs et le coût des
+assurances complémentaires au sens de l’art. 10, al. 3, 2e phrase, peuvent être
+déduits si cela a été convenu par écrit. 24
 19
 20
 21
@@ -331,10 +328,10 @@ Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1
 (RO 2000 3086).
 RS 831.40
 RS 220
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 4651).
-Introduite par le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 4651).
+Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4431).
+Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4431).
 
 5
 
@@ -424,22 +421,30 @@ Financement
 2 Les frais résultant de la couverture supplémentaire des risques de décès et d’inva-
 
 lidité peuvent être prélevés sur le capital de prévoyance ou couverts par des cotisations supplémentaires.
-Art. 19
+Art. 1935
 
-Dispositions en matière de placement pour les fondations
-de libre passage
+Dispositions en matière de placement
 
-1 Les fonds d’une fondation de libre passage doivent être placés sous forme de
+1 Les fonds des comptes de libre passage sous forme d’épargne pure sont placés sous
 
-dépôts d’épargne (compte) auprès d’une banque soumise à la loi du 8 novembre
-1934 sur les banques35 ou, en cas d’épargne-titres, dans un placement collectif
-soumis à une autorité de surveillance suisse.36
-2 Les placements effectués par une fondation en son nom auprès d’une banque sont
+forme de dépôt d’épargne auprès d’une banque soumise à la surveillance de
+l’Autorité fédérale de surveillance des marchés financiers (FINMA). Le montant du
+capital de prévoyance doit en tout temps répondre aux dispositions de l’art. 13, al. 5.
+2 Les placements effectués par une fondation de libre passage en son nom auprès
 
-considérés comme des dépôts d’épargne de chacun des assurés, au sens de la loi
-8 novembre 1934 sur les banques.
-3 Les art. 71, al. 1, LPP37 et 49 à 58 OPP 238 s’appliquent par analogie au placement
-de la fortune sous forme d’épargne-titres.39
+d’une banque sont considérés comme des dépôts d’épargne de chacun des assurés,
+au sens de la loi du 8 novembre 1934 sur les banques36.
+3 L’institution supplétive est, pour le placement de fonds relevant du domaine du
+
+libre passage, soumise aux dispositions en matière de placement des art. 71 LPP37 et
+49 à 58 OPP 238, applicables aux institutions de prévoyance. Elle doit en particulier
+veiller à ce que la fortune soit employée conformément à sa destination et, dans le
+placement de sa fortune, à ce que la sécurité de ses prestations soit suffisamment
+garantie.
+4 L’autorité de surveillance de l’institution supplétive peut en particulier ordonner
+
+des expertises et des tests de résistance. Si la sécurité des prestations s’avère insuffisante, elle prend les mesures appropriées; elle peut aussi exiger un ajustement des
+placements.
 
 32
 
@@ -449,29 +454,77 @@ de la fortune sous forme d’épargne-titres.39
 36
 37
 38
-39
 
 Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
 invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 RS 831.40
 RS 220
+Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4431).
 RS 952.0
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 4651).
 RS 831.40
 RS 831.441.1
-Introduit par le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 4651).
 
 7
 
 831.425
+Art. 19a39
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Section 2a40 Centrale du 2e pilier
-Art. 19a
+Dispositions en matière de placement sous forme d’épargne-titres
+
+1 En cas d’épargne-titres, l’assuré doit être expressément informé des risques encou-
+
+rus.
+2 Les art. 49 à 58 OPP 240 s’appliquent par analogie au placement de la fortune. Le
+
+montant du capital de prévoyance déposé sur un compte de libre passage sous forme
+d’épargne pure peut être pris en compte dans l’évaluation de la capacité de risque et
+de la diversification des placements.
+3 Les titres doivent être déposés auprès d’une banque ou d’un négociant en valeurs
+
+mobilières soumis à la surveillance de la FINMA. Les négociants en valeurs mobilières doivent être autorisés par la FINMA à accepter des dépôts. Sont autorisés les
+placements suivants:
+
+39
+40
+
+8
+
+a.
+
+obligations bénéficiant de la garantie directe ou indirecte de la Confédération ou des cantons, lettres de gage suisses, obligations de caisse et dépôts à
+échéance fixe de banques soumises à la surveillance de la FINMA, ces
+créances étant libellées en francs suisses; il est possible de renoncer à une
+limite par débiteur;
+
+b.
+
+placements collectifs soumis à la surveillance de la FINMA, ou distribués en
+Suisse avec l’autorisation de celle-ci, ou lancés par une fondation de placement suisse;
+
+c.
+
+placements opérés dans le cadre d’un mandat de gestion de fortune conclu
+par la fondation de libre passage avec une banque, un négociant en valeurs
+mobilières, une direction de fonds ou un gestionnaire de placements collectifs suisses soumis à la surveillance de la FINMA; l’évaluation des parts du
+portefeuille, l’achat et le rachat de celles-ci, l’intérêt des assurés impliqués et
+la couverture des droits de participation doivent être clairement garantis en
+tout temps; le mandat de gestion de fortune doit mentionner explicitement
+que les art. 49 à 58 OPP 2 s’appliquent par analogie.
+
+Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4431).
+RS 831.441.1
+
+Ordonnance sur le libre passage
+
+831.425
+
+Section 2a41 Centrale du 2e pilier
+Art. 19abis42
 
 Registre des avoirs oubliés
 
@@ -540,17 +593,18 @@ pourraient détenir des avoirs de prévoyance, des comptes ou des polices de lib
 
 bénéficiaires.
 
-40
-
-8
+41
+42
 
 Introduite par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
+Anciennement art. 19a.
 
-Ordonnance sur le libre passage
-
-Art. 19e
+9
 
 831.425
+Art. 19e
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Rapport
 
@@ -564,7 +618,7 @@ Financement
 1 Le fonds de garantie couvre les coûts engendrés par la Centrale du 2e pilier au
 
 moyen des cotisations visées à l’art. 16 de l’ordonnance du 22 juin 1998 sur le
-«fonds de garantie LPP»41; ces coûts sont comptabilisés séparément.
+«fonds de garantie LPP»43; ces coûts sont comptabilisés séparément.
 2 Le fonds de garantie peut, à la fin de l’année civile, prélever auprès des institutions
 qui gèrent des comptes ou des polices de libre passage une cotisation couvrant les
 coûts qui résultent pour lui de la transmission de cas.
@@ -573,67 +627,69 @@ Section 3
 
 Dispositions finales
 
-Art. 2042
+Art. 2044
 Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 novembre 198643 sur le maintien de la prévoyance et le libre
+L’ordonnance du 12 novembre 198645 sur le maintien de la prévoyance et le libre
 passage est abrogée.
 Art. 22
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (OPP 2)44 est modifiée comme il suit:
-Art. 11, al. 3, let. a
-…
-2. L’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour
-les cotisations versées à des formes reconnues de prévoyance (OPP 3)45 est modifiée
-comme il suit:
-Art. 3, al. 2, let. d
-…
-
-41
-42
-43
-44
-45
-
-RS 831.432.1
-Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[RO 1986 2008]
-RS 831.441.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 831.461.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-9
-
-831.425
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Art. 2346
-Art. 23a47
+...46
+Art. 2347
+Art. 23a48
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-Dispositions transitoires de la modification du 19 septembre 200848
-Le placement des fonds des institutions de libre passage doit être adapté à la présente modification avant le 1er janvier 2011.
-
+43
+44
+45
 46
 47
-
 48
 
 10
 
+RS 831.432.1
+Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[RO 1986 2008]
+Les modifications peuvent être consultées au RO 1994 2399.
 Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
+
+Ordonnance sur le libre passage
+
+831.425
+
+Dispositions transitoires de la modification du 19 septembre 200849
+Dispositions transitoires de la modification du 17 septembre 201050
+Le placement des fonds appartenant aux fondations de libre passage doit être adapté
+aux dispositions des modifications du 19 septembre 200851 et du 17 septembre 2010
+d’ici au 1er janvier 2012.
+
+49
+50
+51
+
+RO 2008 4651. Abrogées par le ch. I de l'O du 17 sept. 2010, avec effet au 1er janv. 2011
+(RO 2010 4431).
+RO 2010 4431
 RO 2008 4651
+
+11
+
+831.425
+
+12
+
+Prévoyance professionnelle vieillesse, survivants et invalidité

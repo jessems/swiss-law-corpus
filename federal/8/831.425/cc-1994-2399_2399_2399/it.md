@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.425
 
 (Ordinanza sul libero passaggio, OLP)
-del 3 ottobre 1994 (Stato 1° gennaio 2009)
+del 3 ottobre 1994 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge del 17 dicembre 19931 sul libero passaggio (LFLP);
@@ -131,7 +131,7 @@ risparmio;
 
 RS 831.40
 
-Libero passaggio – O
+Libero passaggio. O
 
 b.
 
@@ -274,7 +274,7 @@ Abrogato dal n. 3 dell’all. all’O del 27 ott. 2004, con effetto dal 1° gen.
 RS 831.40
 RS 220
 
-Libero passaggio – O
+Libero passaggio. O
 
 Art. 1220
 
@@ -304,19 +304,13 @@ contanti (art. 5 LFLP) e il prelievo anticipato (art. 30c LPP21 e art. 331e CO22
 prezzi in conformità con l’articolo 36 capoverso 1 LPP nei limiti della previdenza
 minima legale. Quest’ultima è calcolata in base all’avere di vecchiaia acquisito giusta
 la LPP in caso di libero passaggio.
-4 L’ammontare del capitale di previdenza equivale:
+4 Per la polizza di libero passaggio, l’ammontare del capitale di previdenza equivale
+alla riserva matematica.23
+5 Per il conto di libero passaggio sotto forma di risparmio puro, l’ammontare del
 
-a.
-
-per la polizza di libero passaggio, alla riserva matematica;
-
-b.23
-
-per il conto di libero passaggio sotto forma di risparmio puro, alla prestazione
-d’uscita apportata, unitamente agli interessi;
-
-c.24 per il conto di libero passaggio sotto forma di risparmio vincolato a investimenti (risparmio in titoli): al valore corrente dell’investimento; se convenuto
-per scritto, possono essere dedotte le spese amministrative.
+capitale di previdenza equivale alla prestazione d’uscita apportata, unitamente agli
+interessi; per il conto di libero passaggio sotto forma di risparmio vincolato a investimenti (risparmio in titoli) equivale al valore corrente dell’investimento. Se convenuto per scritto, possono essere dedotte le spese amministrative e le spese per le
+assicurazioni complementari di cui all’articolo 10 capoverso 3 secondo periodo.24
 Art. 14
 
 Pagamento in contanti
@@ -333,10 +327,8 @@ Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 20
 (RU 2000 3086).
 RS 831.40
 RS 220
-Nuovo testo giusta il n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4651).
-Introdotta dal n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4651).
+Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
 
 5
 
@@ -414,7 +406,7 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 RS 831.40
 RS 220
 
-Libero passaggio – O
+Libero passaggio. O
 
 Art. 18
 
@@ -426,24 +418,90 @@ Finanziamento
 2 Le spese di copertura supplementare dei rischi morte e invalidità possono essere
 
 prelevate dal capitale di previdenza o finanziate con premi supplementari.
-Art. 19
+Art. 1934
 
-Norme destinate alle fondazioni di libero passaggio in materia
-di investimenti
+Norme in materia di investimenti
 
-1 I fondi provenienti da fondazioni di libero passaggio possono essere investiti sotto
+1 I fondi dei conti di libero passaggio sotto forma di risparmio puro devono essere
 
-forma di depositi a risparmio (conti) presso una banca sottoposta alla legge
-dell’8 novembre 193434 sulle banche oppure, nel caso di risparmio in titoli, in un
-investimento collettivo sottoposto a un’autorità di vigilanza svizzera.35
-2 I fondi investiti da una fondazione a nome proprio presso una banca sono conside-
+investiti come depositi a risparmio presso una banca sottoposta alla vigilanza della
+Autorità federale di vigilanza sui mercati finanziari (FINMA). L’ammontare del
+capitale di previdenza deve sempre rispettare le norme di cui all’articolo 13 capoverso 5.
+2 I fondi investiti da una fondazione di libero passaggio a nome proprio presso una
 
-rati, ai sensi della legge dell’8 novembre 1934 sulle banche, come depositi a risparmio
-di ogni singolo assicurato.
-3 Gli articoli 71 capoverso 1 LPP36 e 49–58 OPP 237 si applicano per analogia all’investimento del patrimonio sotto forma di risparmio in titoli.38
+banca sono considerati, ai sensi della legge dell’8 novembre 193435 sulle banche,
+come depositi a risparmio di ogni singolo assicurato.
+3 Per l’investimento dei fondi nel settore del libero passaggio, l’istituto collettore è
 
-Sezione 2a:39 Ufficio centrale del 2° pilastro
-Art. 19a
+soggetto alle norme in materia di investimenti di cui all’articolo 71 LPP36 e agli
+articoli 49–58 OPP 237. L’istituto deve in particolare assicurarsi che il patrimonio sia
+impiegato conformemente agli scopi previsti e che la sicurezza delle prestazioni sia
+sufficientemente garantita.
+4 L’autorità preposta alla vigilanza sull’istituto collettore può in particolare ordinare
+l’esecuzione di perizie e simulazioni di crisi (stress test). Se la sicurezza delle prestazioni risulta essere non sufficientemente garantita, prende misure appropriate; può
+anche esigere modifiche all’investimento del patrimonio.
+
+Art. 19a38
+
+Norme in materia di investimenti per il risparmio in titoli
+
+1 I rischi legati al risparmio in titoli devono sempre essere segnalati esplicitamente
+
+all’assicurato.
+2 Per l’investimento del patrimonio sono applicabili per analogia gli articoli 49–58
+
+OPP 239. Per la valutazione della capacità di rischio e della diversificazione in diverse
+categorie di investimenti si può tenere conto dell’ammontare del capitale di previdenza su conti di libero passaggio sotto forma di risparmio puro.
+3 I titoli devono essere depositati presso banche o commercianti di valori mobiliari
+
+soggetti alla vigilanza della FINMA. I commercianti di valori mobiliari devono
+disporre di un’autorizzazione della FINMA alla custodia in deposito. Sono ammesse
+le seguenti possibilità di investimento:
+a.
+34
+35
+36
+37
+38
+39
+
+obbligazioni con garanzia diretta o indiretta della Confederazione o dei
+Cantoni, lettere di pegno svizzere, obbligazioni di cassa e depositi a termine di
+Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+RS 952.0
+RS 831.40
+RS 831.441.1
+Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+RS 831.441.1
+
+7
+
+831.425
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+banche soggette alla vigilanza della FINMA; i crediti devono essere in franchi
+svizzeri; si può rinunciare ad applicare le limitazioni per i singoli debitori;
+b.
+
+investimenti collettivi di capitale soggetti alla vigilanza della FINMA,
+distribuiti con la sua autorizzazione o emessi da fondazioni d’investimento
+svizzere;
+
+c.
+
+investimenti nel quadro di un contratto di gestione patrimoniale concluso
+dalla fondazione di libero passaggio con banche, commercianti di valori
+mobiliari, direzioni di fondi o gerenti patrimoniali di investimenti collettivi di
+capitale svizzeri soggetti alla vigilanza della FINMA; la determinazione,
+l’acquisto e la vendita delle quote di questo tipo di investimenti, gli interessi
+degli assicurati che vi partecipano e la copertura dei diritti di partecipazione
+devono essere costantemente chiaramente garantiti; il contratto di gestione
+patrimoniale deve prevedere esplicitamente il rispetto per analogia degli
+articoli 49–58 OPP 2.
+
+Sezione 2a:40 Ufficio centrale del 2° pilastro
+Art. 19abis41
 
 Registro degli averi dimenticati
 
@@ -469,13 +527,6 @@ stro. Provvede segnatamente all’osservanza delle disposizioni della legislazio
 protezione dei dati e alla sicurezza dei dati.
 3 Nel registro sono iscritti i seguenti dati:
 
-34
-35
-36
-37
-38
-39
-
 a.
 
 cognome e nome, data di nascita e numero AVS degli assicurati, nonché
@@ -485,25 +536,17 @@ b.
 il nome degli istituti di previdenza o degli istituti che gestiscono conti o
 polizze di libero passaggio per gli assicurati interessati.
 
-RS 952.0
-Nuovo testo giusta il n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4651).
-RS 831.40
-RS 831.441.1
-Introdotto dal n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4651).
-Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
-
-7
-
-831.425
 Art. 19b
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Consultazione del registro
 
 Il registro può essere consultato:
+
+40
+41
+
+8
+
 a.
 
 dall’Ufficio federale delle assicurazioni sociali (UFAS);
@@ -512,7 +555,14 @@ b.
 
 dalle autorità cantonali di sorveglianza.
 
+Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
+Originario art. 19a.
+
+Libero passaggio. O
+
 Art. 19c
+
+831.425
 
 Obbligo di annuncio
 
@@ -549,79 +599,70 @@ Finanziamento
 1 Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabi-
 
 lizzare separatamente nel rendiconto annuale, per mezzo dei contributi di cui
-all’articolo 16 dell’ordinanza del 22 giugno 199840 sul Fondo di garanzia LPP.
+all’articolo 16 dell’ordinanza del 22 giugno 199842 sul Fondo di garanzia LPP.
 2 Il Fondo di garanzia può riscuotere dagli istituti che gestiscono conti o polizze di
 
 libero passaggio, alla fine di ogni anno civile, un contributo destinato a coprire le
 spese risultanti dai casi trasmessi.
 
-40
-
-8
-
-RS 831.432.1
-
-Libero passaggio – O
-
-831.425
-
 Sezione 3: Disposizioni finali
-Art. 2041
+Art. 2043
 Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 novembre 198642 sul mantenimento della previdenza e del libero
+L’ordinanza del 12 novembre 198644 sul mantenimento della previdenza e del libero
 passaggio è abrogata.
+42
+43
+44
+
+RS 831.432.1
+Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1986 2008]
+
+9
+
+831.425
 Art. 22
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 18 aprile 198443 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità (OPP 2) è modificata come segue:
-Art. 11 cpv. 3 lett. a
-…
-2. L’ordinanza del 13 novembre 198544 sulla legittimazione alle deduzioni fiscali per
-i contributi a forme di previdenza riconosciute (OPP 3)
-è modificata come segue:
-Art. 3 cpv. 2 lett. d
-…
-Art. 2345
-Art. 23a46
+...45
+Art. 2346
+Art. 23a47
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 19 settembre 200847
-L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato alla
-presente modifica entro il 1° gennaio 2011.
-41
-42
-43
-44
+Disposizione finale della modifica del 19 settembre 200848
+Disposizione finale della modifica del 17 settembre 201049
+L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato
+entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200850 e
+del 17 settembre 2010.
+
 45
 46
-
 47
 
-Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1986 2008]
-RS 831.441.1. Testo inserito nell’O menzionata.
-RS 831.461.3. Testo inserito nell’O menzionata.
+48
+49
+50
+
+10
+
+Le modifiche possono essere consultate alla RU 1994 2399.
 Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773). Abrogato dal n. IV 48 dell’O del
 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
 1° gen. 2008 (RU 2007 4477).
+RU 2008 4651. Abrogata dal n. I dell'O del 17 set. 2010, con effetto dal 1° gen. 2011
+(RU 2010 4431).
+RU 2010 4431
 RU 2008 4651
-
-9
-
-831.425
-
-10
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
