@@ -1,303 +1,379 @@
 ---
 jurisdiction: "BE"
 number: "873.111"
-title: "Dekret über die Gebäudeversicherung"
+title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101457/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/253457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19769"
 format: "pdf"
 ---
 
+1
+
 873.111
-3. Februar 1971
 
-Dekret
-über die Gebäudeversicherung
-Der Grosse Rat des Kantons Bern,
-auf Antrag des Regierungsrates,
+Gebäudeversicherungsverordnung (GVV)
+vom 27.10.2010 (Stand 01.01.2011)
+
+Regierungsrat des Kantons Bern,
+gestützt auf Artikel 12 Absatz 4, 24 Absatz 2, 42 Absatz 2, 45 Absatz 3 und 59
+des Gebäudeversicherungsgesetzes vom 9. Juni 2010 (GVG1)),
 beschliesst:
-I. Gebäudeversicherung des Kantons Bern
-Art. 1
-Organe
-a Verwaltungsrat und Ausschuss
-1 Der Verwaltungsrat besteht aus einer oder einem Vorsitzenden und 14 Mitgliedern. [Fassung vom 23. 3.
 
-1992]
-2 Der Verwaltungsrat kann bestimmte Befugnisse einem aus dem Vorsitzenden und vier Mitgliedern
+1 Gegenstand der Gebäudeversicherung
+Art. 1 Begriff
+1
+Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren oder
+Sachen eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen, einem bleibenden Zweck zu dienen bestimmt und nach den Regeln der
+Baukunde erstellt sind.
+2
 
-bestehenden Ausschuss übertragen.
-3 Die Volkswirtschaftsdirektorin oder der Volkswirtschaftsdirektor gehört dem Verwaltungsrat von Amtes
+Mit dem Gebäude zu versichern sind die Einrichtungen der Eigentümerin oder
+des Eigentümers, die ortsgebunden sind und das Gebäude vollenden.
+3
 
-wegen an. [Eingefügt am 23. 3. 1992]
-Art. 2
-b Direktion
-Die Direktion hat die Interessen der Gebäudeversicherung zu wahren, sie nach aussen zu vertreten und
-die Beschlüsse der vorgesetzten Behörden und Organe auszuführen.
-Art. 3
-c Kontrollstelle
-1 Zwei vom Verwaltungsrat für die Dauer von zwei Jahren gewählte Rechnungsrevisoren haben die
+Mit dem Gebäude sind überdies alle anderen Einrichtungen der Eigentümerin
+oder des Eigentümers, die mit dem Gebäude fest verbunden sind, zu versichern. Nicht mit dem Gebäude zu versichern sind in der Regel jedoch die
+betrieblichen Einrichtungen gewerblicher und industrieller Anlagen.
+Art. 2 Bauversicherung
+1
+Bauvorhaben ab einem Versicherungswert von 25'000 Franken unterliegen
+der Bauversicherungspflicht gegen Feuer- und Elementarschäden.
+2
 
-Rechnung zu prüfen. Alljährlich scheidet der amtsältere Revisor aus.
-2 Die Gebäudeversicherung lässt die Rechnung jährlich durch eine Treuhandstelle prüfen.
+Für den Abschluss einer Bauversicherung hat die Hauseigentümerin oder der
+Hauseigentümer der Gebäudeversicherung Bern (GVB) einen Antrag einzureichen. Auf Verlangen sind der GVB ein Situationsplan, die Baupläne und ein
+Kostenvoranschlag einzureichen.
+3
 
-Art. 4
-Geschäftsreglement
-Die Befugnisse der einzelnen Organe sind in einem Geschäftsreglement zu umschreiben.
-II. Versicherungspflicht
-Art. 5
-Gebäudebegriff
-1 Als Gebäude gilt jedes Erzeugnis der Bautätigkeit, das zur Aufnahme von Menschen, Tieren oder
+Die Bauversicherung erstreckt sich auf das ganze Bauvorhaben, wie es sich
+aus den eingereichten Unterlagen ergibt und soweit es bei der Ermittlung der
+Versicherungswerte zu berücksichtigen ist.
 
-Sachen geeignet und einem bleibenden Zweck zu dienen bestimmt ist.
-2 Die Gebäudeversicherung erlässt die Bestimmungen darüber, welche Gebäudeteile und -einrichtungen
+1)
 
-mit dem Gebäude zu versichern sind. Diese Bestimmungen bedürfen der Genehmigung durch den
-Regierungsrat.
-Art. 6
-Gebäudeähnliche Objekte
-1 Als gebäudeähnliche Objekte gelten selbständige Erzeugnisse der Bautätigkeit, sofern sie aus
+BSG BSG 873.11
+* Änderungstabellen am Schluss des Erlasses
+10-101
 
-dauerhaftem Material erstellt sind, wie Brücken, Zisternen, Brunnen, Treppen, Landungsstege, Silos.
-2 Die Bestimmungen über die Gebäudeversicherung gelten für die freiwillige Versicherung
+873.111
 
-gebäudeähnlicher Objekte sinngemäss.
+2
 
-3 Die freiwillige Versicherung ist schriftlich zu kündigen.
+Art. 3 Freiwillige Versicherung
+1
+Bauvorhaben und Gebäude mit einem Versicherungswert von weniger als
+25'000 Franken werden nur auf Antrag der Eigentümerin oder des Eigentümers
+versichert.
 
-Art. 7
-Bauversicherung
-1 Der Bauversicherung unterliegen Bauvorhaben, deren voraussichtliche Kosten, soweit sie das Gebäude
+2 Versicherungswerte
+Art. 4 Neuwert
+1
+Als Neuwert gilt der ortsübliche Kostenaufwand, den die Erstellung des Gebäudes in gleicher Art, gleicher Grösse und gleichem Ausbau erfordert.
+Art. 5 Weitere Wertarten
+1
+Aus wichtigen Gründen, namentlich wegen erheblicher Altersentwertung oder
+bedeutendem Nachholbedarf im Unterhalt oder besonderer baulicher Beschaffenheit des Gebäudes, kann die GVB das Gebäude zu einem vom Neuwert abweichenden Wert versichern.
+2
 
-betreffen, 20 000 Franken übersteigen.
-2 Für Bauvorhaben, die während der Bauzeit nicht versichert werden müssen, kann der Eigentümer eine
+Folgende vom Neuwert abweichende Wertarten können versichert werden:
 
-Bauversicherung abschliessen.
-3 Für den Abschluss einer Bauversicherung hat der Eigentümer der Gebäudeversicherung einen
+a
+b
+c
+d
 
-schriftlichen Antrag einzureichen, dem ein Situationsplan, die Baupläne und ein Kostenvoranschlag
-beizulegen sind. In besondern Fällen kann auf diese Unterlagen teilweise verzichtet werden.
-4 Die Bauversicherung erstreckt sich auf das ganze Bauvorhaben, wie es sich aus den eingereichten
+reduzierter Neuwert (35 bis 60% des Neuwertes),
+konstanter Wert (20 bis 35% des Neuwertes),
+Abbruchwert (weniger als 20% des Neuwertes),
+vereinbarter Wert.
+3
+Ist ein Gebäude einem hohen Schadenrisiko ausgesetzt, kann die GVB entsprechend diesem Risiko das Gebäude zu einem vom Neuwert abweichenden
+Wert versichern.
 
-Unterlagen ergibt und soweit es bei der Ermittlung der Versicherungswerte zu berücksichtigen ist.
-5 Für die Berechnung der Prämie der Bauversicherung wird auf die ermittelten Versicherungswerte
+3 Wiederherstellung
+Art. 6 Wiederherstellung
+1
+Ein Gebäude gilt als wiederhergestellt, wenn es die geschädigte Eigentümerin
+oder der geschädigte Eigentümer oder ein ihr oder ihm gleichgestellter Dritter
+wie folgt erstellt hat:
+a
+b
+c
+d
 
-abgestellt. Bei grossen Bauvorhaben kann die Gebäudeversicherung nach Baufortschritt Teilzahlungen
-verlangen.
-Art. 8
-Anmeldung zur Versicherung
-1 Die Anmeldung zur Versicherung ist der Gemeinde oder der Gebäudeversicherung einzureichen.
-2 Eine der Gemeinde eingereichte Anmeldung ist unverzüglich der Gebäudeversicherung zu senden.
+am alten Ort oder an einem anderen, in der Nähe gelegenen, geeigneten
+Ort,
+zum gleichen Zweck,
+in seiner ursprünglichen Grösse oder grösser und
+in seinem ursprünglichen Ausbau oder besser.
 
-III. Versicherungswerte
-Art. 9
-Versicherungswerte
-a Neuwert
-Als Neuwert gilt der Kostenaufwand, den die Erstellung des Gebäudes in gleicher Art, gleicher Grösse
-und gleichem Ausbau erfordert.
-Art. 10
-b Zeitwert
-Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes
-zufolge Alters, Abnützung oder aus andern Gründen eingetreten ist.
-Art. 11
-Ausnahmen von der Neuwertversicherung
-Aus wichtigen Gründen von der Neuwertversicherung ausgeschlossen sind insbesondere Gebäude:
-1. die nicht den bau- oder feuerpolizeilichen Vorschriften oder nicht den Regeln der Baukunde
-entsprechend erstellt worden sind;
-2. die elementarschadengefährdet sind;
-3. die nach einem Schadenfall voraussichtlich nicht wiederaufgebaut werden oder werden dürfen.
-Art. 12
-Numerierung der Gebäude
-1 Die Gebäude sind zu numerieren.
-2 Die Gebäudeversicherung bestimmt, wer für die Numerierung der Gebäude verantwortlich ist und wer
+3
 
-die Kosten hiefür zu tragen hat.
-IV. Finanzierung
-Art. 13
-Nichtzuschlagspflichtige Nachbargebäude
+873.111
 
-1 Der Prämienzuschlag ist für ein Nachbargebäude nicht zu entrichten, wenn dieses durch eine
+2
 
-Brandmauer, durch massive Zwischenbauten oder durch andere gleichwertige Massnahmen von einem
-zuschlagspflichtigen Gebäude abgetrennt ist.
-2 Ohne anderslautende Vereinbarung sind die Prämienzuschläge vom Eigentümer zu entrichten, dessen
+Erfüllt das wiederhergestellte Gebäude diese Bedingungen nicht vollständig,
+so entscheidet die GVB unter billiger Berücksichtigung der gesamten Umstände, in welchem Umfang die Entschädigung zu kürzen ist.
+3
 
-Gebäude den Zuschlag begründet.
-Art. 14
-Äufnung des Reservefonds
-Der Reservefonds ist so lange zu äufnen, bis er wenigstens den dreieinhalbfachen Betrag der jährlichen
-Prämieneinnahmen erreicht hat.
-V. Versicherungsleistungen
-Art. 15
-Begriff der Explosion
-Als Explosion gilt eine auf dem Ausdehnungsbestreben von Gasen oder Dämpfen beruhende, plötzlich
-verlaufende Kraftäusserung, gleichgültig ob die Gase oder Dämpfe bereits vor der Explosion vorhanden
-waren oder erst bei derselben gebildet worden sind. Im Falle der Explosion von Behältern aller Art (Kessel,
-Apparate, Rohrleitungen, Maschinen usw.) wird noch vorausgesetzt, dass ihre Wandung eine Trennung in
-solchem Umfange erleidet, dass durch Ausströmen von Gas, Dampf oder Flüssigkeit ein plötzlicher
-Ausgleich der Spannungen innerhalb und ausserhalb des Behälters stattfindet.
-Art. 15 a [Eingefügt am 12. 2. 1976]
-Kriegerische Ereignisse – Innere Unruhen
-1 Als kriegerische Ereignisse gelten:
+Der Versicherungswert bildet die obere Grenze der Entschädigung für die
+Wiederherstellung.
+Art. 7 Wiederherstellung durch Dritte
+1
+Der geschädigten Eigentümerin oder dem geschädigten Eigentümer sind
+gleichgestellt:
+a
 
-1. Krieg, d. h. die bewaffnete Auseinandersetzung zwischen zwei oder mehreren Staaten sowie
-Vorbereitungshandlungen dazu;
-2. Neutralitätsverletzung, d. h. die Beeinträchtigung der territorialen Integrität der Schweiz;
-3. Bürgerkrieg, d. h. die bewaffnete Auseinandersetzung zwischen zwei oder mehreren
-gegnerischen Parteien innerhalb der Schweiz.
-2 Als «Innere Unruhen» gelten Gewalttätigkeiten gegen Personen oder Sachen, die begangen werden:
+Personen, die zum Zeitpunkt des Schadensereignisses einen Rechtstitel
+auf den Erwerb des Gebäudes besassen,
+b
+Personen, die das Gebäude gemäss Erb- oder Familienrecht von der
+Eigentümerin oder vom Eigentümer erworben haben,
+c
+Personen, die zum Zeitpunkt des Schadensereignisses Grundpfandgläubigerin oder -gläubiger waren oder eine Bürgschaft stellten und das Gebäude zur Wahrung ihrer Interessen erworben haben.
+2
+Aus wichtigen Gründen kann die GVB noch andere Personen der geschädigten Eigentümerin oder dem geschädigten Eigentümer gleichstellen.
+Art. 8 Vorteilsanrechnung
+1
+Wird das Gebäude in der Nähe wiederhergestellt und erwachsen der Eigentümerin oder dem Eigentümer hieraus wesentliche wirtschaftliche Vorteile, so
+kann die GVB die Entschädigung entsprechend kürzen, höchstens jedoch bis
+zum Verkehrswert des Gebäudes vor dem Schaden.
 
-1. durch eine erhebliche Zahl von Menschen anlässlich von Aufruhr, Aufstand, Ausschreitungen,
-Krawall, Rebellion, Tumult u. dgl.;
-2. durch einzelne im Rahmen der Tätigkeit einer in- oder ausländischen Organisation, die durch
-Terror oder andere Gewaltmassnahmen politische oder soziale Ziele zu verwirklichen sucht.
-Art. 16
-Wiederherstellung
-1 Ein Gebäude gilt als wiederhergestellt, wenn es vom geschädigten Eigentümer oder einem ihm
+4 Entschädigung
+Art. 9 Entschädigungsgrundsätze
+1
+Massgebend für die Festsetzung der Entschädigung sind der Versicherungswert und die Versicherungsdeckung am Tag des Schadensereignisses. Artikel
+25 und 26 GVG bleiben vorbehalten.
+2
 
-gleichgestellten Dritten am alten Ort, oder sei es an einem andern in der Nähe gelegenen geeigneteren
-Ort, zum gleichen Zweck, in seiner ursprünglichen Grösse oder grösser und in seinem ursprünglichen
-Ausbau oder besser wiederhergestellt worden ist.
-2 Erfüllt das wiederhergestellte Gebäude diese Bedingungen nicht vollständig, so entscheidet die
+Die zur Wiederherstellung verwendbaren Gebäudeteile werden nicht entschädigt.
+3
 
-Gebäudeversicherung unter billiger Berücksichtigung der gesamten Umstände.
-Art. 17
-Wiederherstellung durch Dritte
-Dem geschädigten Eigentümer sind gleichgestellt: Personen, die im Zeitpunkt des Schadenereignisses
-einen Rechtstitel auf den Erwerb des Gebäudes besassen oder die das Gebäude gemäss Erb- oder
-Familienrecht vom Eigentümer erworben haben, sowie Personen, die im Zeitpunkt des
-Schadenereignisses Pfandgläubiger oder Bürgen waren und das Gebäude zur Wahrung ihrer Interessen
-erworben haben; aus wichtigen Gründen können noch andere Personen dem Eigentümer gleichgestellt
-werden.
-Art. 18
+Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder
+sonstigen Gründen hat die GVB nicht zu vergüten.
+4
 
-Wiederherstellung an anderer Stelle
-Wird das Gebäude in der Nähe wiederhergestellt und erwachsen dem Eigentümer hieraus wesentliche
-wirtschaftliche Vorteile, so kann die Gebäudeversicherung die Entschädigung entsprechend kürzen,
-höchstens jedoch bis zum Verkehrswert des Gebäudes.
-Art. 19
-Teilweise Wiederherstellung
-Wird das Gebäude teilweise wiederhergestellt, so bemisst sich die Entschädigung für den nicht
-wiederhergestellten Teil nach Artikel 31 Gesetz [BSG 873.11]
-Art. 20
-Wiederherstellung bei Teilschaden
-Bei Teilschaden ist ein Gebäude wiederhergestellt, wenn alle Schäden behoben sind.
-Art. 21
-Minderwert-Entschädigung
-Für Schäden, die nicht behoben werden können oder deren Behebungskosten in einem offenbaren
-Missverhältnis zur Beschädigung stehen, z. B. für Risse oder blosse Schönheitsfehler, kann eine
-angemessene Minderwert-Entschädigung vergütet werden.
-Art. 22
-Abbruchwert
-Als Abbruchwert gilt der Verkaufswert beschädigter Gebäudeteile, soweit dieser die Kosten ihres
-Abbruchs übersteigt.
-VI. Verfahren im Schadenfall
-Art. 23 [Fassung vom 28. 3. 2006]
-Schadenmeldeverfahren
-1 Der Eigentümer kann einen Schaden der Gemeinde oder der Gebäudeversicherung melden.
-2 Die Gemeinde leitet die Meldung unverzüglich an die Gebäudeversicherung weiter.
+Bei Nichtwiederherstellung wird die Entschädigung ausbezahlt, wenn der
+Schadenplatz eingeebnet und gesäubert worden ist.
 
-Art. 24
-Pflichten des Regierungsstatthalters im Schadenfall
-1 Der Regierungsstatthalter leitet die amtliche Untersuchung zur Ermittlung der Schadenursache (Art. 39
+873.111
 
-Gesetz [BSG 873.11].
-2 Er veranlasst die Einleitung eines Strafverfahrens, wenn Anhaltspunkte dafür bestehen, dass ein
+4
 
-Schaden schuldhaft verursacht worden ist oder eine andere strafbare Handlung vorliegt.
-3 Er ordnet die Räumung des Schadenplatzes an, insbesondere lässt er Gebäudeteile niederreissen, die
+Art. 10 Mehrwertsteuer
+1
+Die GVB vergütet die zur Schadenbehebung erforderlichen Aufwendungen
+grundsätzlich einschliesslich der Mehrwertsteuer. Bei Vorsteuerabzugsberechtigten wird der Vorsteuerabzug, welcher gegenüber der Steuerverwaltung geltend gemacht werden kann, in Abzug gebracht.
+2
 
-einzustürzen drohen; er trifft Vorkehren zum Schutz noch vorhandener Gebäudeteile (Erstellung von
-Notdächern usw.) und alle andern erforderlichen Sofortmassnahmen.
-Art. 25
-Entschädigungsgrundsätze
-1 Massgebend für die Festsetzung der Entschädigung ist der Versicherungswert am Tage der
+Der Vorsteuerabzug hat keine Auswirkung auf den Prämiensatz.
 
-Schadenschätzung.
-2 Die zur Wiederherstellung verwendbaren Gebäudeteile sind nicht zu entschädigen.
-3 Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder sonstigen Gründen hat die
+5 Präventionsbeiträge
+Art. 11 Präventionsbeiträge der privaten Versicherer
+1
+Der Präventionsbeitrag der privaten Versicherungsgesellschaften beträgt pro
+Jahr 5 Rappen auf 1000 Franken ihres Versicherungskapitals an Fahrhabe im
+Kanton Bern.
+Art. 12 Präventionsbeitrag der GVB
+1
+Der Präventionsbeitrag der GVB nach Artikel 42 Absatz 1 GVG ist ein selbstständiger, separat ausgewiesener und separat abgerechneter Bestandteil der
+Jahresrechnung.
+Art. 13 Verwendung der Präventionsbeiträge
+1
+Die Präventionsbeiträge nach Artikel 11 und 12 sind für die Schadensverhütung und die Schadenbekämpfung zu verwenden.
 
-Gebäudeversicherung nicht zu vergüten.
-Art. 26
-Entschädigungszahlung
-1 Bei Wiederherstellung wird die Entschädigung ausbezahlt, wenn der Schaden behoben ist. Bei grossen
+6 Zusatzversicherungen
+Art. 14 Transparenzgebot
+1
+Die GVB darf die angebotenen Zusatzversicherungen nicht mit Erträgen aus
+der obligatorischen Versicherung vergünstigen.
+2
 
-Schäden können nach Baufortschritt Teilzahlungen geleistet werden.
+Zusatzversicherungen nach Artikel 17 bis 21 sind von Tochtergesellschaften
+der GVB anzubieten.
+3
 
-2 Bei Nichtwiederherstellung wird die Entschädigung ausbezahlt, wenn der Schadenplatz eingeebnet und
+Alle Leistungen, welche die Tochtergesellschaften von der GVB beziehen,
+sind nach kaufmännischen Grundsätzen zu verrechnen.
+4
 
-gesäubert worden ist.
-VII. Ausschluss und Nichtaufnahme
-Art. 27
-Ausschluss und Nichtaufnahme
-1 Der Ausschluss eines Gebäudes von der Versicherung oder die Nichtaufnahme in diese darf erst verfügt
+Die GVB darf ihre Daten den Tochtergesellschaften nur im Rahmen von Artikel 11 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG 2)) zur Verfügung stellen.
 
-werden, wenn der Eigentümer erfolglos aufgefordert worden ist, den Gefahrenzustand innert
-angemessener Frist zu beheben.
-2 In besondern Fällen kann der Ausschluss sofort verfügt werden.
-3 Sobald der Eigentümer den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt ist, hat die
+2)
 
-Gebäudeversicherung das Gebäude wieder in die Versicherung aufzunehmen.
-4 Der Ausschluss, die Nichtaufnahme und die Wiederaufnahme sind dem Eigentümer, den
+BSG 152.04
 
-Grundpfandgläubigern, dem Grundbuchamt und der Gemeinde schriftlich mitzuteilen.
-VIII. Feuerpolizei und Löschbeiträge
-Art. 28
-Zuständigkeit
-Den Löschbeitrag der privaten Versicherungsgesellschaften setzt der Regierungsrat und denjenigen der
-Gebäudeversicherung der Verwaltungsrat fest.
-Art. 29
-Verwendung der Löschbeiträge
-1 Die Löschbeiträge sind für die Schadenverhütung und die Schadenbekämpfung zu verwenden.
-2 Bei der Bemessung der Beiträge ist der Wert der geschützten Sachen angemessen zu berücksichtigen.
+5
 
-IX. Schluss- und Übergangsbestimmungen
-Art. 30
-Mitwirkung des Staates und der Gemeinden
-1 Die Gemeinden haben darüber zu wachen, dass alle versicherungspflichtigen Gebäude und
+873.111
 
-Bauvorhaben auf ihrem Gebiet bei der Gebäudeversicherung versichert sind.
-2 Die Regierungsstatthalter als Aufsichtsbehörde für die Wehrdienste (Art. 40, 44–47 Dekret über das
+Art. 15 Prämiengestaltung
+1
+Die Prämien sind nach betriebswirtschaftlichen Grundsätzen festzulegen.
+2
 
-Feuerwehrwesen und die Abwehr von Elementarschäden vom 26. Mai 1953 [Aufgehoben durch
-Feuerschutz- und Wehrdienstgesetz (FWG) vom 20. 1. 1994; BSG 871.11] beraten in Verbindung mit den
-regionalen Feuerwehrorganisationen (Amtsfeuerwehrverbände) die Gebäudeversicherung darüber, wie die
-Schadenverhütung und -bekämpfung gefördert werden kann und wie die Löschbeiträge verwendet werden
-sollen.
-3 Die Grundbuchämter haben der Gebäudeversicherung unentgeltlich die erforderlichen
+Dem Solidaritätsgedanken wird bei der Festlegung der Prämien angemessen
+Rechnung getragen.
+Art. 16 Versicherungen für gebäudeähnliche Objekte
+1
+Gebäudeähnliche Objekte sind selbstständige Erzeugnisse der Bautätigkeit
+(wie Brücken, Zisternen, Brunnen, Treppen, Landungsstege, Stützmauern,
+Schwimmbecken, Silos) oder andere von Menschenhand geschaffene, die Nutzungsmöglichkeiten von gebäudeähnlichen Objekten ergänzende Werke.
+2
 
-Grundbuchauszüge zu erstellen.
-4 Die Strafgerichte haben der Gebäudeversicherung die Strafakten unentgeltlich zuzustellen.
+Die Eigentümerin oder der Eigentümer kann der GVB beantragen, gebäudeähnliche Objekte zu versichern.
+Art. 17 Versicherungen zur Verbesserung der obligatorischen Deckung und
+Leistung
+1
+Zur Verbesserung der obligatorischen Deckung und Leistung kann die zuständige Tochtergesellschaft namentlich
+a
+b
+c
+d
+e
 
-Art. 31
-Aufhebung der Bezirksbrandkassen
-1 Die Gebäudeversicherung erlässt die Bestimmungen über die vermögensmässige Verschmelzung der
+Schäden versichern, die entstanden sind durch Dritteinwirkung von Personen oder Tieren,
+die Verzinsung der Entschädigungszahlungen versichern,
+eine Neuwertdeckung bei Entwertungen von mehr als 40 Prozent anbieten,
+eine pauschalisierte Bauversicherung anbieten,
+erhöhte Räumungskosten oder präventive Sofortmassnahmen versichern.
 
-Bezirksbrandkassen mit der Zentralbrandkasse.
-2 Die Gebäudeversicherung hat dafür zu sorgen, dass auch nach einer vollständigen Aufhebung der
+Art. 18 Gebäudeumgebungsversicherungen
+1
+Die zuständige Tochtergesellschaft kann für Gebäudeumgebungsschäden infolge versicherter Ereignisse Versicherungen anbieten.
+2
 
-Bezirksbrandkassen die Verbindung zu den Gebäudeeigentümern und den Gemeinden über die
-Regierungsstatthalter erhalten bleibt.
-3 Die Bestimmungen bedürfen der Genehmigung durch den Regierungsrat.
+Als Gebäudeumgebungsversicherung gilt namentlich die Versicherung für in
+unmittelbarer Umgebung von Gebäuden entstehende Räumungs- und Renaturierungskosten oder Schäden an gebäudeähnlichen Objekten.
+Art. 19 Beschränkte Erdbebenversicherungen
+1
+Die zuständige Tochtergesellschaft kann Erdbebenversicherungen mit beschränkten Leistungen anbieten.
+2
 
-Art. 32
-Aufhebung von Vorschriften
+Als Erdbebenversicherung gilt die Versicherung für Schäden an Gebäuden
+aufgrund eines Erdbebens.
 
-Mit dem Inkrafttreten dieses Dekretes werden aufgehoben:
-1. das Dekret über das Schätzungswesen vom 18. November 1914;
-2. das Dekret betreffend die Verwaltung der kantonalen Brandversicherungsanstalt vom 12. März
-1919;
-3. das Dekret über die Verwendung der Beiträge zur Förderung des Schutzes gegen Brandschaden
-vom 3. Februar 1938.
-Bern, 3. Februar 1971
-Im Namen des Grossen Rates
-Der Präsident: Cattin
-Der Staatsschreiber i. V.: Kehrli
-Anhang
-Änderungen
-12.2.1976 D
-GS 1976/39, in Kraft am 12. 2. 1976
-23.3.1992 D
-über die Organisation der Volkswirtschaftsdirektion, GS 1992/108 (Art. 14), in Kraft am 1. 1. 1993
-28.3.2006 D
-BAG 08–135, in Kraft am 1. 1. 2010
+873.111
+
+6
+
+Art. 20 Beschränkte Terror- und Unruhenversicherungen
+1
+Die zuständige Tochtergesellschaft kann für Schäden an Gebäuden infolge
+Terror oder Unruhen Versicherungen mit beschränkten Leistungen anbieten.
+2
+
+Als Terror gilt die Tätigkeit einer in- oder ausländischen Organisation, die
+durch Gewaltmassnahmen politische oder soziale Ziele zu verwirklichen sucht.
+3
+
+Als Unruhen gelten namentlich Aufruhr, Aufstand, Ausschreitungen, Krawall,
+Rebellion und Tumult, sofern sich daran eine erhebliche Anzahl von Menschen
+beteiligt.
+Art. 21 Gebäudewasserversicherungen
+1
+Die zuständige Tochtergesellschaft kann Gebäudewasserversicherungen für
+Wasserschäden an Gebäuden anbieten, die nicht durch die obligatorische Versicherung gedeckt sind.
+
+7 Vollzugsbestimmungen
+Art. 22 Allgemeine Versicherungsbedingungen
+1
+Die GVB und ihre Tochtergesellschaften konkretisieren die Ausgestaltung der
+angebotenen Versicherungen durch Allgemeine Versicherungsbedingungen.
+Art. 23 Ermittlung der Versicherungswerte
+1
+Die Hauseigentümerin oder der Hauseigentümer kann frühestens fünf Jahre
+nach der letzten Gebäudeschätzung eine neue Schätzung verlangen. Unabhängig davon kann eine Schätzung nach einer Handänderung oder nach einer
+wesentlichen Veränderung des Gebäudevolumens oder der Gebäudenutzung
+oder nach nachweislich wertvermehrenden Investitionen verlangt werden.
+2
+
+Die GVB kann jederzeit nach ihrem Ermessen eine Gebäudeschätzung
+durchführen.
+3
+
+Für Schätzungen im Bereich der obligatorischen Versicherung kann die GVB
+einen Kostenbeitrag verlangen. Die GVB kann für die Durchführung von Schätzungen Dritte beiziehen.
+Art. 24 Mitwirkung des Kantons und der Gemeinden
+1
+Die Gemeinden überwachen, dass alle versicherungspflichtigen Gebäude und
+Bauvorhaben auf ihrem Gebiet bei der GVB versichert sind.
+2
+
+Die Grundbuchämter haben der GVB unentgeltlich die erforderlichen Grundbuchauszüge zu erstellen.
+
+7
+
+873.111
+
+3
+
+Die Strafverfolgungsbehörden haben der GVB die Untersuchungsakten unentgeltlich zuzustellen.
+Art. 25 Nummerierung der Gebäude
+1
+Die Gebäude sind von den Gemeinden gemäss der Vermessungs- und der
+Strassengesetzgebung zu nummerieren.
+2
+
+Die GVB kann den Gemeinden die Hausnummernschilder unentgeltlich zur
+Verfügung stellen.
+3
+
+Die GVB führt in ihren Systemen den Bernischen Gebäudeidentifikator.
+
+8 Übergangs- und Schlussbestimmungen
+Art. 26 Weiterführung der beschränkten Deckung für Terror und innere Unruhen
+1
+Bis zum Zeitpunkt, in dem eine Tochtergesellschaft eine Versicherung gemäss Artikel 20 anbietet, kann die GVB der Hauseigentümerin oder dem Hauseigentümer eine beschränkte Deckung für Schäden, die unmittelbar oder mittelbar durch Terror oder innere Unruhen entstanden sind, unentgeltlich anbieten.
+Art. 27 Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+Bern, 27. Oktober 2010
+
+Im Namen des Regierungsrates
+Der Präsident: Perrenoud
+Der Staatsschreiber: Nuspliger
+
+873.111
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+27.10.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+10-101
+
+9
+
+873.111
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+27.10.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+10-101
