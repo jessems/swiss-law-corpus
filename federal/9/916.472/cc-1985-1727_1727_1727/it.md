@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20081001-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,21 +14,20 @@ sulle tasse dell’Ufficio federale di veterinaria
 
 916.472
 
-(OT-UFV)1
-del 30 ottobre 1985 (Stato 1° ottobre 2008)
+(Ordinanza sulle tasse dell’UFV)1
+del 30 ottobre 1985 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 5 della legge federale del 9 marzo 19782 sulla protezione
-degli animali;
-visto l’articolo 45 capoverso 2 della legge federale del 9 ottobre 19923
-sulle derrate alimentari;
-visto l’articolo 56 della legge del 1° luglio 19664 sulle epizoozie;
+visto l’articolo 7 capoverso 2 della legge del 16 dicembre 20052 sulla protezione
+degli animali,
+visto l’articolo 45 capoverso 2 della legge del 9 ottobre 19923 sulle derrate
+alimentari;
+visto l’articolo 56 della legge del 1° luglio 19664, sulle epizoozie;
 visto l’articolo 46a della legge del 21 marzo 19975 sull’organizzazione del Governo
 e dell’Amministrazione;
-visto l’articolo 65 capoverso 1 della legge federale del 15 dicembre 20006
-sui medicamenti e i dispositivi medici;
-visto l’allegato 11 dell’Accordo del 21 giugno 19997 tra la Comunità europea e
-la Confederazione Svizzera sul commercio di prodotti agricoli,8
+visto l’articolo 65 capoverso 1 della legge del 15 dicembre 20006 sugli agenti terapeutici;
+visto l’allegato 11 dell’accordo del 21 giugno 19997 tra la Confederazione Svizzera
+e la Comunità europea sul commercio di prodotti agricoli,8
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -43,11 +42,11 @@ specie nell’ambito del commercio internazionale.
 
 RU 1985 1727
 1
-Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2709).
+Nuovo testo giusta il n. 2 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
+dal 1° gen. 2011 (RU 2010 3953).
 2
-[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006
-2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
+RS 455
 3
 RS 817.0
 4
@@ -59,8 +58,9 @@ RS 812.21
 7
 RS 0.916.026.81
 8
-Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2709).
+Nuovo testo giusta il n. 2 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
+dal 1° gen. 2011 (RU 2010 3953).
 9
 Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2709).
@@ -100,6 +100,17 @@ Art. 514
 Spese
 
 Oltre agli esborsi di cui all’articolo 6 OgeEm15 sono fatturati:
+
+10
+11
+12
+13
+14
+15
+16
+
+2
+
 a.
 
 gli onorari secondo l’ordinanza del 12 dicembre 199616 sulle diarie e indennità dei membri delle commissioni extraparlamentari;
@@ -114,26 +125,6 @@ c.
 i costi per esami effettuati in laboratori dell’Ufficio federale o affidati ad
 altri laboratori.
 
-Art. 617
-
-Tasse per le visite veterinarie di confine
-
-1 L’ufficio doganale fissa la tassa per la visita veterinaria di confine (art. 15–18)
-
-secondo le prescrizioni doganali vigenti. Gli articoli 12 e 14 OgeEm18 non sono
-applicabili.
-10
-11
-12
-13
-14
-15
-16
-17
-18
-
-2
-
 Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2709).
 RS 172.041.1
@@ -145,21 +136,27 @@ Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 200
 (RU 2006 2709).
 RS 172.041.1
 RS 172.311
-Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2709).
-RS 172.041.1
 
-Tasse dell'Ufficio federale di veterinaria
+Tasse dell’Ufficio federale di veterinaria
+
+Art. 617
 
 916.472
 
+Tasse per le visite veterinarie di confine
+
+1 L’ufficio doganale fissa la tassa per la visita veterinaria di confine (art. 15–18)
+
+secondo le prescrizioni doganali vigenti. Gli articoli 12 e 14 OgeEm18 non sono
+applicabili.
 2 Per le visite veterinarie di confine effettuate fuori dall’orario di lavoro ordinario
+
 sono riscosse in aggiunta alla tassa forfetaria secondo le aliquote del capitolo 2, la
 tassa calcolata in funzione del dispendio di tempo e i costi di viaggio.
 3 La tassa per la visita veterinaria di confine è riscossa per tutti gli invii accettati alla
+
 visita indipendentemente dal fatto che siano ammessi all’importazione, respinti o
 contestati in altro modo.
-
 Art. 719
 
 Riscossione delle tasse
@@ -186,21 +183,17 @@ la procedura sono disciplinate dall’articolo 109 della legge federale del 1° 
 192521 sulle dogane.
 Art. 9 a 1422
 
-Capitolo 2: Tariffa delle tasse
-Sezione 1:23 Controllo in caso d’importazione o transito
-Art. 15
-
-Partite d’importazione
-
-In caso d’importazione le tasse per i controlli di animali e prodotti animali da parte
-del servizio veterinario di confine e degli organi di controllo di cui all’articolo 29
+17
+18
 19
 20
 21
 
 22
-23
 
+Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2709).
+RS 172.041.1
 Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2709).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
@@ -211,8 +204,6 @@ Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 200
 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
 18 mar. 2005 sulle dogane (RS 631.0)
 Abrogati dal n. I dell’O del 16 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2709).
-Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2785).
 
 3
 
@@ -220,6 +211,14 @@ Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 200
 
 Agricoltura
 
+Capitolo 2: Tariffa delle tasse
+Sezione 1:23 Controllo in caso d’importazione o transito
+Art. 15
+
+Partite d’importazione
+
+In caso d’importazione le tasse per i controlli di animali e prodotti animali da parte
+del servizio veterinario di confine e degli organi di controllo di cui all’articolo 29
 capoverso 1 dell’ordinanza del 18 aprile 200724 sulla conservazione delle specie
 ammontano a:
 Fr.
@@ -267,13 +266,8 @@ di cui all’articolo 4 lettera a dell’ordinanza del 18 aprile 200727 concerne
 all’articolo 4 lettera a dell’ordinanza del 27 agosto 200828 concernente
 l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi
 terzi è riscossa una tassa supplementare di 150 franchi.
-Art. 18
 
-Estivazione e svernamento, pascolo giornaliero
-
-Le tasse per la visita veterinaria al confine ammontano a 1,60 franchi per ogni animale delle specie bovina, ovina, caprina e suina, ma almeno a 16 franchi per singoli
-animali e al massimo a 160 franchi per intere mandrie:
-
+23
 24
 25
 26
@@ -282,14 +276,8 @@ animali e al massimo a 160 franchi per intere mandrie:
 
 4
 
-a.
-
-in caso di reimportazione di animali svizzeri dopo l’estivazione o lo svernamento;
-
-b.
-
-in caso di importazione di animali stranieri per l’estivazione o lo svernamento;
-
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007 (RU 2007
+2785).
 RS 453
 RS 632.10
 Introdotto dal n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4193).
@@ -298,7 +286,21 @@ RS 916.443.13
 
 916.472
 
-Tasse dell'Ufficio federale di veterinaria
+Tasse dell’Ufficio federale di veterinaria
+
+Art. 18
+
+Estivazione e svernamento, pascolo giornaliero
+
+Le tasse per la visita veterinaria al confine ammontano a 1,60 franchi per ogni animale delle specie bovina, ovina, caprina e suina, ma almeno a 16 franchi per singoli
+animali e al massimo a 160 franchi per intere mandrie:
+a.
+
+in caso di reimportazione di animali svizzeri dopo l’estivazione o lo svernamento;
+
+b.
+
+in caso di importazione di animali stranieri per l’estivazione o lo svernamento;
 
 c.
 
@@ -315,6 +317,8 @@ Art. 20
 1 Per l’esame di una domanda d’autorizzazione concernente i sistemi di stabulazione
 
 e impianti di stabulazione sono riscosse le tasse seguenti:
+
+29
 
 Fr.
 
@@ -348,12 +352,16 @@ visita all’azienda
 
 50.–
 
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2785).
+
+5
+
+916.472
+
+Agricoltura
+
 2 Oltre alle tasse sono computate le spese seguenti:
-
-29
-30
-
-31
 
 a.
 
@@ -364,49 +372,32 @@ b.
 
 le spese per il materiale;
 
-c.
+c.31
 
-le spese per l’eventuale esame pratico (art. 28 cpv. 2 dell’O del 27 mag.
-198131 sulla protezione degli animali).
+le spese per l’esame pratico (art. 82 cpv. 2 dell’O del 23 apr. 200832 sulla
+protezione degli animali).
 
-Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2785).
-[RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 139, 1974 5,
-1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
-1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
-1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,1995 3 3867 all.
-n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953. RU 2001 2197
-all. n. I 2]
-[RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
-2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1. RU 2008 2985 all. 6 n. I]. Vedi ora l'O del
-23 apr. 2008 (RS 455.1).
-
-5
-
-916.472
-
-Agricoltura
-
-Sezione 3a:32 Approvazione dei progetti di macelli
+Sezione 3a:33 Approvazione dei progetti di macelli
 Art. 20a
 1 Per l’approvazione dei progetti inerenti ai macelli, l’Ufficio federale riscuote le
-
 tasse e le spese seguenti:
-a.
-b.
-c.
-
 Fr.
+
+a.
 
 per l’esame di documenti riguardanti domande per
 nuove costruzioni, una tassa di base di
 
 200.– a 1000.–
 
+b.
+
 per l’esame di documenti riguardanti domande di
 trasformazione, una tassa di base di
 
 100.– a 1000.–
+
+c.
 
 per l’approvazione dei progetti
 
@@ -416,9 +407,35 @@ per l’approvazione dei progetti
 
 funzione del tempo impiegato più le spese.
 
-Sezione 4: Controlli per l’esportazione di animali e di prodotti animali33
-Art. 2134
-Art. 21a35
+30
+
+31
+
+32
+33
+
+6
+
+[RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 139, 1974 5,
+1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
+1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
+1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,1995 3 3867 all.
+n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953. RU 2001 2197
+all. n. I 2]
+Nuovo testo giusta il n. 2 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
+dal 1° gen. 2011 (RU 2010 3953).
+RS 455.1
+Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
+1° lug. 1995 (RU 1995 1666).
+
+916.472
+
+Tasse dell’Ufficio federale di veterinaria
+
+Sezione 4: Controlli per l’esportazione di animali e di prodotti animali34
+Art. 2135
+Art. 21a36
 
 Prestazioni di servizio dell’Ufficio federale
 
@@ -426,13 +443,6 @@ Per le sue prestazioni di servizio l’Ufficio federale riscuote le tasse seguen
 Fr.
 
 a.
-
-32
-33
-34
-35
-
-6
 
 verifica delle condizioni d’esportazione e dei testi
 dei certificati
@@ -451,20 +461,7 @@ tassa in base al tempo impiegato e spese per:
 1. l’esame dei piani edilizi;
 2. gli esami sistematici delle merci.
 
-Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
-1° lug. 1995 [RU 1995 1666].
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1422).
-Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
-Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
-il transito e l’esportazione di animali e prodotti animali [RU 1988 800]. Nuovo testo
-giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007 (RU 2007 2785).
-
-916.472
-
-Tasse dell'Ufficio federale di veterinaria
-
-Sezione 5: 36 Controllo di prodotti immunologici
+Sezione 5: 37 Controllo di prodotti immunologici
 Art. 22
 1 Le tasse per gli esami e i controlli di prodotti immunologici ammontano secondo la
 
@@ -494,34 +491,20 @@ controllo di un lotto di fabbricazione
 
 tamente.
 
-Sezione 6: 37 ...
-Art. 23
-
-Sezione 7: 38 ...
-Art. 24
-
-Sezione 8:39
-Perfezionamento ed esami degli organi incaricati di assumere
-le varie funzioni nel Servizio veterinario pubblico
-Art. 24a
-1 Per il perfezionamento degli organi incaricati di assumere le varie funzioni nel
-
-Servizio veterinario pubblico, l’Ufficio federale riscuote i seguenti importi massimi
-per coprire le spese dei corsi:
-
+34
+35
 36
+
 37
-38
-39
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1422).
-Abrogata dal n. I dell'O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4193).
-Abrogata dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
-Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
-1° lug. 1995 [RU 1995 1666]. Nuovo testo giusta il n. 6 dell’all. 2 dell’O del 24 gen. 2007
-concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate
-nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
+Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
+il transito e l’esportazione di animali e prodotti animali (RU 1988 800). Nuovo testo
+giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007 (RU 2007 2785).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 
 7
 
@@ -529,6 +512,20 @@ nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
 
 Agricoltura
 
+Sezione 6: 38 ...
+Art. 23
+
+Sezione 7: 39 ...
+Art. 24
+
+Sezione 8:40
+Perfezionamento ed esami degli organi incaricati di assumere
+le varie funzioni nel Servizio veterinario pubblico
+Art. 24a
+1 Per il perfezionamento degli organi incaricati di assumere le varie funzioni nel
+
+Servizio veterinario pubblico, l’Ufficio federale riscuote i seguenti importi massimi
+per coprire le spese dei corsi:
 Fr.
 
 a.
@@ -594,6 +591,23 @@ gli esami trichinoscopici
 
 esso riscuote una tassa di 50 franchi.
 
+38
+39
+40
+
+8
+
+Abrogata dal n. I dell'O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4193).
+Abrogata dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
+Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
+1° lug. 1995 (RU 1995 1666). Nuovo testo giusta il n. 6 dell’all. 2 dell’O del 24 gen. 2007
+concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate
+nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+Tasse dell’Ufficio federale di veterinaria
+
+916.472
+
 Capitolo 3: Disposizioni finali
 Art. 25
 
@@ -602,48 +616,43 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 1.
 
-La tariffa del 13 giugno 197740 delle tasse dell’Ufficio federale di veterinaria;
+La tariffa del 13 giugno 197741 delle tasse dell’Ufficio federale di veterinaria;
 
 2.
 
-La tariffa delle tasse del 1° aprile 197241 per la visita veterinaria di confine
+La tariffa delle tasse del 1° aprile 197242 per la visita veterinaria di confine
 del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
 
 Art. 26
 
 Disposizione transitoria
 
-La tariffa del 13 giugno 197742 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
+La tariffa del 13 giugno 197743 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1986.
 
-40
 41
 42
-
-8
+43
 
 [RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
 [RU 1972 715]
 [RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
 
-Tasse dell'Ufficio federale di veterinaria
+9
 
 916.472
-Allegato43
-
-43
-
-Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Abrogato dal n. I dell’O del
-18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
-
-9
 
 Agricoltura
 
+Allegato44
+
+44
+
 10
 
-916.472
+Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Abrogato dal n. I dell’O del
+18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).

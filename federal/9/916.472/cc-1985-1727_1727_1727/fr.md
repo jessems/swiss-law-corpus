@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20081001-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ par l’Office vétérinaire fédéral
 
 916.472
 
-(OEmol-OVF)1
-du 30 octobre 1985 (Etat le 1er octobre 2008)
+(Ordonnance sur les émoluments de l’OVF)1
+du 30 octobre 1985 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
-vu l’art. 5 de la loi fédérale du 9 mars 1978 sur la protection des animaux2,
-vu l’art. 45, al. 2 de la loi du 9 octobre 1992 sur les denrées alimentaires3,
+vu l’art. 7, al. 2, de la loi du 16 décembre 2005 sur la protection des animaux2,
+vu l’art. 45, al. 2, de la loi du 9 octobre 1992 sur les denrées alimentaires3,
 vu l’art. 56 de la loi du 1er juillet 1966 sur les épizooties4,
-vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration5,
-vu l’art 65, al. 1 de la loi du 15 décembre 2000 sur les produits thérapeutiques6
+vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration5,
+vu l’art. 65, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques6,
 vu l’annexe 11 de l’Accord du 21 juin 1999 entre la Communauté européenne et la
 Confédération suisse relatif aux échanges de produits agricoles7,8
 arrête:
@@ -43,12 +43,11 @@ alimentaires, la protection des animaux et la conservation des espèces dans le 
 
 RO 1985 1727
 1
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2709).
+Tit. court introduit par le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système
+informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011
+(RO 2010 3953).
 2
-[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
-16 déc. 2005 (RS 455).
+RS 455
 3
 RS 817.0
 4
@@ -60,8 +59,9 @@ RS 812.21
 7
 RS 0.916.026.81
 8
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2709).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système
+informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011
+(RO 2010 3953).
 9
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2709).
@@ -138,9 +138,9 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2709).
 RS 172.041.1
-RS 172.311
+[RO 1997 167. RO 2009 6137 ch. II 2]
 
-Emoluments perçus par l'Office vétérinaire fédéral
+Emoluments perçus par l’Office vétérinaire fédéral
 
 Art. 617
 
@@ -299,7 +299,7 @@ RS 916.443.13
 
 916.472
 
-Emoluments perçus par l'Office vétérinaire fédéral
+Emoluments perçus par l’Office vétérinaire fédéral
 
 Art. 18
 
@@ -380,14 +380,13 @@ RO 2001 2197 annexe ch. I 2]
 5
 
 916.472
-c.
 
 Agriculture
 
-les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du
-27 mai 1981 sur la protection des animaux31).
+c.31 les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23
+avril 2008 sur la protection des animaux32).
 
-Section 3a32 Approbation des plans d’abattoirs
+Section 3a33 Approbation des plans d’abattoirs
 Art. 20a
 1 L’Office fédéral perçoit pour l’approbation des plans d’abattoirs les émoluments et
 
@@ -419,9 +418,9 @@ Fr.
 en dehors de la procédure d’approbation.
 
 Section 4
-Contrôles en vue de l’exportation d’animaux et de produits animaux33
-Art. 2134
-Art. 21a35
+Contrôles en vue de l’exportation d’animaux et de produits animaux34
+Art. 2135
+Art. 21a36
 
 Prestations de l’Office fédéral
 
@@ -430,13 +429,13 @@ Fr.
 
 a.
 b.
-
 31
 
 32
 33
 34
 35
+36
 
 6
 
@@ -449,11 +448,12 @@ Légalisation de certificats
 
 10.— à 20.—
 
-[RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
-2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1.
-RO 2008 2965 annexe 6 ch. I]. Voir actuellement l’O du 23 avril 2008 (RS 455.1).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système
+informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011
+(RO 2010 3953).
+RS 455.1
 Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-en vigueur depuis le 1er juillet 1995 [RO 1995 1666].
+en vigueur depuis le 1er juillet 1995 (RO 1995 1666).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1422).
 Abrogé par le ch. I de l’O du 18 avril 2007, avec effet au 1er juillet 2007 (RO 2007 2785).
@@ -463,7 +463,7 @@ ch. I de l’O du 18 avril 2007, en vigueur depuis 1er juillet 2007 (RO 2007 278
 
 916.472
 
-Emoluments perçus par l'Office vétérinaire fédéral
+Emoluments perçus par l’Office vétérinaire fédéral
 
 c.
 
@@ -471,7 +471,7 @@ Emoluments en fonction du temps consacré pour:
 1. l’examen des plans de construction,
 2. les examens d’ensemble.
 
-Section 536
+Section 537
 
 Contrôle des produits immunologiques
 
@@ -507,21 +507,21 @@ entre 400.– et 3000.–
 
 à part.
 
-Section 637
+Section 638
 
 ...
 
 Art. 23
 
-Section 738
+Section 739
 
 ...
 
 Art. 24
 
-36
 37
 38
+39
 
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1422).
@@ -534,7 +534,7 @@ Abrogée par le ch. I de l’O du 8 mars 2002 (RO 2002 1422).
 
 Agriculture
 
-Section 839
+Section 840
 Formation qualifiante et examens des organes chargés d’assumer
 des fonctions dans le Service vétérinaire public
 Art. 24a
@@ -619,22 +619,22 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-39
-
 40
+
+41
 
 8
 
-l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral40;
+l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral41;
 
 Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-[RO 1995 1666]. Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
+(RO 1995 1666). Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
 concernant la formation de base, la formation qualifiante et la formation continue des
 personnes travaillant dans le Service vétérinaire public, en vigueur depuis le
-1er avril 2007 (RS 916.402).
+1er avril 2007 (RO 2007 561).
 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 
-Emoluments perçus par l'Office vétérinaire fédéral
+Emoluments perçus par l’Office vétérinaire fédéral
 
 2.
 
@@ -644,18 +644,18 @@ Art. 26
 
 le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la frontière
 concernant le bétail d’estivage et d’hivernage exporté temporairement en
-République fédérale d’Allemagne ou en Autriche41.
+République fédérale d’Allemagne ou en Autriche42.
 Disposition transitoire
 
-L’ordonnance du 13 juin 197742 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 197743 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
-41
 42
+43
 
 [RO 1972 791]
 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
@@ -666,9 +666,9 @@ La présente ordonnance entre en vigueur le 1er janvier 1986.
 
 Agriculture
 
-Annexe43
+Annexe44
 
-43
+44
 
 10
 
