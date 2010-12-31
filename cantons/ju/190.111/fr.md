@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.111"
 title: "Décret sur les communes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47785/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8996"
 format: "pdf"
 ---
@@ -69,7 +69,6 @@ et à se prononcer à leur sujet;
 1
 
 190.111
-
 b) les règlements arrêtés par le conseil général de la commune, le
 conseil communal ou une autorité d'un syndicat de communes,
 durant vingt jours après la publication de leur adoption.
@@ -249,21 +248,13 @@ force de leur approbation.
 Sont réservées les dispositions légales spéciales concernant l'effet
 anticipé ainsi que les prescriptions réglementaires avec effet rétroactif
 approprié.
-14. Emoluments
-
-Art. 18 1 Il n'est pas perçu d'émolument lors de l'examen préalable et de
-l'approbation des règlements.
-2
-
-Un émolument pouvant aller jusqu'à 2 000 francs peut être perçu si la
-procédure cause un travail considérable, lorsque par exemple les
-oppositions sont nombreuses ou difficiles à liquider.
+Art. 187)
 
 4
 
 190.111
 
-15. Publication
+14. Publication
 
 Art. 19 Le conseil communal publie (art. 6, al. 1) :
 a) l'entrée en vigueur des règlements approuvés, en indiquant les
@@ -321,15 +312,15 @@ communes
 Art. 23 1 Le Service des communes s'efforce de remédier à l'état de
 choses constaté en instruisant les intéressés ou en leur donnant les
 avertissements voulus.
-2
-
-Il prend les mesures dictées par les circonstances sur la base des lois
-spéciales qui l'y autorisent.
 
 5
 
 190.111
 
+2
+
+Il prend les mesures dictées par les circonstances sur la base des lois
+spéciales qui l'y autorisent.
 3
 
 Lorsque le Service des communes n'arrive pas à remédier à l'état de
@@ -384,15 +375,15 @@ En règle générale, celui qui porte plainte devant l'autorité de
 surveillance ne peut ni exiger l'ouverture d'une enquête ou la
 communication du résultat de celle-ci, ni être admis comme partie dans
 la procédure d'enquête.
-3
-
-Il n'est pas ouvert d'enquête officielle lorsqu'une procédure judiciaire a
-été introduite qui permettra d'éclaircir suffisamment les irrégularités.
 
 6
 
 190.111
 
+3
+
+Il n'est pas ouvert d'enquête officielle lorsqu'une procédure judiciaire a
+été introduite qui permettra d'éclaircir suffisamment les irrégularités.
 3. Suspension
 de la procédure
 
@@ -448,16 +439,16 @@ procédure qui se sont formés lors de l'adoption du règlement (décision
 prise de façon irrégulière sur le plan formel) doivent être invoqués par la
 voie du recours en matière communale.
 
+7
+
+190.111
+
 c) Publication de
 décisions
 
 Art. 32 Si le juge administratif annule une élection faite par les ayants
 droit au vote ou une décision prise par ces derniers, le conseil communal
 veille à la publication immédiate de la décision (art. 6, al. 1).
-
-7
-
-190.111
 
 3. Péremption du
 droit de contester
@@ -537,6 +528,8 @@ Le secrétaire général : Joseph Boinay
 5)
 6)
 
+7)
+
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111)
 RSJU 190.11
 RSJU 701.11
@@ -545,5 +538,12 @@ RS 311.0
 Nouvelle teneur selon le ch. Vlll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
 2007
+Abrogé par l'article 30, alinéa 2, lettre e, du décret du 24 mars 2010 fixant les
+émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le 1er
+janvier 2011
 
 9
+
+190.111
+
+10
