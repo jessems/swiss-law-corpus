@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/169860/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -685,14 +685,15 @@ Art. 115 Mode et date
 L’élection des magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, a lieu conformément aux articles 50, 132 et 133 de la constitution genevoise, au cours de
 la période allant du 15 avril au 15 mai.
 Art. 116 (23) Conditions
-1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire.
-L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction
-de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes.
+1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du
+26 septembre 2010(44). L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la
+première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des
+prud’hommes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
 Art. 117 Bulletin
-1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire. Les candidats sont regroupés par taux d’activité et leur
-nom et profession sont indiqués en regard de chacune de ces fonctions.(27)
+1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés
+par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27)
 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls.
 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
@@ -706,6 +707,10 @@ titulaires les sièges vacants.(36)
 l’ensemble des électeurs cantonaux réunis en conseil général, comme pour l’élection générale.
 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30)
 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
+Art. 119A(43) Candidatures pour une demi-charge
+1 Les candidats qui se présentent en vue d’exercer une fonction à demi-charge sont traités de la même manière que ceux qui se présentent en vue d’exercer cette fonction à pleine
+charge, dans les limites de l’article 28, alinéa 2, de la loi sur l’organisation judiciaire, du 26 septembre 2010.
+2 Lorsque les postes vacants ne sont pas entièrement pourvus, une nouvelle élection est organisée.
 
 § 6 Tribunaux de prud’hommes
 Dispositions générales et élection par le Grand Conseil (17)
@@ -736,12 +741,12 @@ Art. 123 (17) Liste de candidats
 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins
 avant le jour du scrutin.
 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
+
 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats
 (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
 Art. 124 (17) Bulletins
 Par bulletins, il faut comprendre :
-
 a) les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de candidats à élire;
 b) les bulletins des organisations professionnelles reproduisant les listes des candidats déposés au service des votations et élections (34) conformément à l’article 123.
 Art. 125 (17) Composition
@@ -812,13 +817,13 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 président ou le vice-président du groupe concerné en informe le Conseil d’Etat, lequel peut décider, après consultation des organisations professionnelles, de procéder à un scrutin
 complémentaire.
 Art. 140 (17) Fin de la fonction de prud’hommes
-1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire :
+
+1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
 a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 b) lorsque le titulaire employeur devient salarié ou inversement.
 2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité, de la police et de l’environnement (40).
-
 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité, de la police et de l’environnement (40) les cas de fin de fonction dont il a
 connaissance.
 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
@@ -897,7 +902,6 @@ Election complémentaire
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales.
 4 Le délai de dépôt des candidatures est fixé par le règlement.
 Art. 165 Ordre de remplacement
-
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
 Art. 166 (9) Liste épuisée en cours de législature
 Si la liste est épuisée, avant les 3 mois qui précèdent la date de l’élection générale, la procédure prévue à l’article 164 s’applique.
@@ -948,11 +952,8 @@ Titre III Voies de recours et sanctions pénales
 Chapitre I Voies de recours
 Art. 179 Recours en matière fédérale
 Les recours contre les votations fédérales et l’élection au Conseil national sont régis par les dispositions de la loi fédérale sur les droits politiques.
-Art. 180 (18) Recours en matière cantonale et communale
-1 Les recours en matière de votations et d’élections cantonales et communales sont régis par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et
-par la loi sur la procédure administrative, du 12 septembre 1985.
-2 Le recours au Tribunal administratif est ouvert contre les violations de la procédure des opérations électorales indépendamment de l’existence d’une décision au sens de l’article 56A,
-alinéa 2, de la loi sur l’organisation judiciaire.
+Art. 180 (43) Recours en matière cantonale et communale
+Le recours à la chambre administrative de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l'existence d'une décision.
 Art. 181 (38) Ouverture des urnes
 Si l'examen du recours nécessite l'ouverture des urnes, ou de l'urne électronique, il y est procédé, conformément à l'article 74, en présence des présidents et des vice-présidents
 intéressés.
@@ -970,10 +971,10 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
+
 b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
-
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne, (9)
 4° distribue des bulletins de vote dans les locaux de vote,
@@ -1176,6 +1177,8 @@ a. : 73/3
 40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3)
 41. n.t. : 75A/1
 42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72)
+43. n. : 119A; n.t. : 180
+44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1)
 
 17.11.2006
 
@@ -1199,11 +1202,15 @@ a. : 73/3
 18.05.2010
 02.07.2010
 31.08.2010
+26.09.2010
+01.01.2011
 
 26.01.2010
 18.05.2010
 31.08.2010
 31.08.2010
+01.01.2011
+01.01.2011
 
 a. approuvée par le Conseil fédéral
 le 17.03.1993
