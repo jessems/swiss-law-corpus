@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42793/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ Jagdpatente können bei den vom Amt für Jagd und Fischerei be- Patentausgabeste
 zeichneten Patentausgabestellen gelöst werden.
 2 3)
 Das Amt publiziert die Patentausgabestellen im Kantonsamtsblatt.
-3 4)
-Die Patentausgabe erfolgt ab 10. August.
+3
+... 4)
 Art. 4
 1
 Beim Lösen des Patentes sind den Ausgabestellen ein gültiger Personal- Unterlagen
@@ -51,10 +51,10 @@ getreten
 3) Fassung gemäss RB vom 17. November 2009; am 1. Januar 2010 in Kraft
 
 getreten
-4) Einfügung gemäss RB vom 17. November 2009; am 1. Januar 2010 in Kraft
+4) Aufgehoben gemäss RB vom 9. November 2010; am 1. Januar 2011 in Kraft
 
-getreten
-1.01.2010
+getreten.
+1.01.2011
 
 1
 
@@ -115,7 +115,7 @@ Das Amt für Jagd und Fischerei ordnet alle zehn Jahre eine Nachkontrolle der Wa
 
 2
 
-1.01.2010
+1.01.2011
 
 Regierungsrätliche Jagdverordnung (RJV)
 
@@ -173,7 +173,7 @@ Vor einem jagdfreien Tag und am Ende der Hoch- und Niederjagd dürfen
 Motorfahrzeuge nach Ende der Schusszeit für die Heimfahrt verwendet
 werden.
 
-1.01.2010
+1.01.2011
 
 3
 
@@ -248,7 +248,7 @@ getreten
 
 4
 
-1.01.2010
+1.01.2011
 
 Regierungsrätliche Jagdverordnung (RJV)
 
@@ -299,7 +299,7 @@ das Wild an Ort aufbrechen und versorgen. Vor dem Abtransport der
 Beute ist die Wildhut zu benachrichtigen.
 1) SR 922.01
 
-1.01.2010
+1.01.2011
 
 5
 
@@ -378,7 +378,7 @@ oder in diese eindringen.
 
 6
 
-1.01.2010
+1.01.2011
 
 Regierungsrätliche Jagdverordnung (RJV)
 
@@ -406,11 +406,11 @@ VII.
 Jagdpolizei
 
 Art. 31
-1
+1 1)
 Die Aufgaben und Befugnisse der Jagdaufsichtsorgane gemäss Artikel Stellung der
-Jagd44 Absatz 1 des kantonalen Jagdgesetzes 1) richten sich nach der kantona- amtlichen
+Jagd44 Absatz 1 des kantonalen Jagdgesetzes 2) richten sich nach der amtlichen
 aufsichtsorgane
-len Strafprozessordnung 2).
+Strafprozessordnung 3) und der kantonalen Einführungsgesetzgebung 4).
 2
 Die Jagdaufsichtsorgane haben namentlich alle ihnen zur Kenntnis gelangenden Widerhandlungen gegen die Jagdgesetzgebung anzuzeigen, bei
 Verdacht einer strafbaren Handlung die ersten Erhebungen vorzunehmen,
@@ -428,10 +428,14 @@ als wildernde Hunde.
 Hunde dürfen nur von Wildhütern und Jagdaufsehern erlegt werden,
 wenn sie Wild gerissen oder wiederholt gewildert haben.
 
-1) BR 740.000
-2) BR 350.000
+1) Fassung
 
-1.01.2010
+gemäss Anhang Ziffer 7 RVzEGzStPO, KA 2010, S. 4816; am 1.
+Januar 2011 in Kraft getreten
+2) BR 740.000
+3) SR 312.0
+4) BR 350.100
+1.01.2011
 
 7
 
@@ -484,7 +488,7 @@ bezahlen.
 
 8
 
-1.01.2010
+1.01.2011
 
 Regierungsrätliche Jagdverordnung (RJV)
 
@@ -503,6 +507,6 @@ Inkrafttreten
 1) AGS 1990, 2274 und Änderungen gemäss AGS 1994, 3057; AGS 1995, 3270;
 
 AGS 1996, 3775; AGS 1998, 4143; AGS 1998, 4284 und AGS KA 2004, 2780
-1.01.2010
+1.01.2011
 
 9
