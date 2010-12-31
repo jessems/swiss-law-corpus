@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "842.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei"
 lang: "de"
-version: "2009-08-04"
-source: "https://www.lexfind.ch/tolv/63519/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12108"
 format: "pdf"
 ---
@@ -708,11 +708,11 @@ Seeforelle (Salvelinus namaycush)
 
 4.
 
-in Gewässern über 800 m Meereshöhe gefangene
+in Gewässern über 800 m Meereshöhe gefangene Kanadische Forelle
+(Salvelinus namaycush)
 
 30 cm
 
-Kanadische Forelle (Salvelinus namaycush)
 5.
 
 Bachsaibling
@@ -729,8 +729,8 @@ Aesche
 3 Werden Fische oder Krebse gefangen, die diese Mindestmasse nicht aufweisen, sind sie sorgfältig vom Fanggerät zu
 lösen und ins gleiche Gewässer zurückzusetzen.
 4 Für die Fischerei im Vierwaldstättersee gelten die Fangmindestmasse gemäss den Ausführungsbestimmungen zur
-Vereinbarung über die Fischerei im Vierwaldstättersee 5 . 14
 
+Vereinbarung über die Fischerei im Vierwaldstättersee 5 . 14
 § 43
 
 Laichfischfang
@@ -793,9 +793,10 @@ Fangstatistik
 1 Jeder Inhaber eines Fischereipatentes (ausgenommen Tagespatent) und jeder Inhaber einer Fischereipacht für sich
 und die gemäss § 27 zugelassenen Inhaber von Fischerkarten und Vereinsausweisen sind verpflichtet, eine Fangstatistik
 zu führen.
-
 2 Das amtliche Formular für die Fangstatistik wird beim Erwerb der Fischereiberechtigung abgegeben. 11
+
 3 Die Fangstatistik über das abgelaufene Jahr ist spätestens bis zum 10. Januar unaufgefordert bei der zuständigen
+
 Direktion 4 einzureichen.
 4 Wer die Fangstatistik nicht rechtzeitig abliefert und unvollständige oder falsche Angaben macht, hat eine Gebühr von
 Fr. 50.– zu bezahlen. Wird die Fangstatistik nach erfolgter Mahnung nicht binnen der angesetzten Frist eingereicht, wird
@@ -870,6 +871,7 @@ Halten von Wasservögeln
 
 Besitzer von Enten und andern Wasservögeln sind verpflichtet, diese während der Fischereischonzeiten durch
 Einzäunungen von den Laichplätzen fernzuhalten.
+
 VI.
 § 55
 
@@ -944,7 +946,7 @@ Strafverfahren
 1 Die zuständige Direktion kann vor Abschluss der Untersuchung Einsicht in die Akten verlangen und
 Ergänzungsanträge einreichen.
 2 Im übrigen richten sich die Untersuchung und Beurteilung von Übertretungen der eidgenössischen und kantonalen
-Vorschriften über die Fischerei nach der Strafprozessordnung 8 .
+Vorschriften über die Fischerei nach der Schweizerischen Strafprozessordnung (StPO) 18 . 19
 
 VIII.
 
@@ -1101,3 +1103,11 @@ Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in
 
 Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 943; in Kraft seit 4. August 2009; vom Bund
 genehmigt am 12. Mai 2010
+
+18
+
+SR 312.0
+
+19
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft seit 1. Januar 2011
