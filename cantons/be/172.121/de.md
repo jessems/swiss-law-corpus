@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122429/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ Gondiswil
 
 20.
 
-Kleindietwil
+... [Aufgehoben am 1. 12. 2010]
 
 21.
 
@@ -124,7 +124,7 @@ Langenthal
 
 22.
 
-Leimiswil
+... [Aufgehoben am 1. 12. 2010]
 
 23.
 
@@ -264,7 +264,7 @@ Büren an der Aare
 
 56.
 
-Busswil bei Büren
+... [Aufgehoben am 22. 12. 2010]
 
 57.
 
@@ -675,10 +675,10 @@ Amtsbezirk Saanen
 [Lauenen bei Gstaad]
 309. Saanen
 Amtsbezirk Schwarzenburg
-310. Albligen
+310. ... [Aufgehoben am 1. 12. 2010]
 311. Guggisberg
 312. Rüschegg
-313. Wahlern
+313. Schwarzenburg [Fassung vom 1. 12. 2010]
 Amtsbezirk Seftigen
 314. Belp
 315. Belpberg
@@ -693,8 +693,8 @@ Amtsbezirk Seftigen
 324. Kienersrüti
 325. Kirchdorf (BE)
 326. Kirchenthurnen
-327. Lohnstorf
 
+327. Lohnstorf
 328. Mühledorf (BE)
 [Mühledorf bei Kirchdorf]
 329. Mühlethurnen
@@ -738,8 +738,8 @@ Amtsbezirk Thun
 [Homberg bei Thun]
 361. Horrenbach-Buchen
 362. ... [Aufgehoben am 1. 11. 2006]
-363. Oberhofen am Thunersee
 
+363. Oberhofen am Thunersee
 364. Oberlangenegg
 365. Pohlern
 366. Schwendibach
@@ -769,7 +769,7 @@ Amtsbezirk Wangen
 387. Attiswil
 388. Berken
 389. Bettenhausen
-390. Bollodingen
+390. ... [Aufgehoben am 1. 12. 2010]
 391. Farnern
 392. Graben
 393. Heimenhausen
@@ -781,8 +781,8 @@ Amtsbezirk Wangen
 399. Oberbipp
 400. ... [Aufgehoben am 24. 10. 2007]
 401. Ochlenberg
-402. ... [Aufgehoben am 15. 10. 2008]
 
+402. ... [Aufgehoben am 15. 10. 2008]
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -793,8 +793,8 @@ Amtsbezirk Wangen
 410. ... [Aufgehoben am 15. 10. 2008]
 411. Wiedlisbach
 412. Wolfisberg
-
-6. Stempel mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956 abzuändern,
+6. Stempel
+mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956 abzuändern,
 vorhandene gedruckte Briefköpfe in angemessener Frist durch Neudruck oder Stempelaufdruck
 anzupassen.
 7. Dieser Beschluss ist in die Gesetzessammlung aufzunehmen.
@@ -829,6 +829,10 @@ BAG 06–126, in Kraft am 1. 1. 2007
 BAG 07–132, in Kraft am 1. 1. 2008
 15.10.2008 RRB
 BAG 08–116, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
-
 11.11.2009 RRB
+
 BAG 09–143, in Kraft am 1. 1. 2010
+1.12.2010 RRB
+BAG 10–106, in Kraft am 1. 1. 2011
+22.12.2010 RRB
+BAG 11–7, in Kraft am 1. 1. 2011
