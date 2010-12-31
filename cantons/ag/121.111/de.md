@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.111"
 title: "Verordnung über Einbürgerungen und Bürgerrechtsentlassungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.111/versions/681/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.111/versions/1015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/103"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Einbürgerungen und Bürgerrechtsentlassungen
 
-Vom 08.12.1993 (Stand 01.01.2007)
+Vom 08.12.1993 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -53,23 +53,16 @@ beschliesst:
 
 <sup>1</sup> Dem Gesuch gemäss § 5 KBüG sind zusätzlich beizulegen:
 
-- a) unabhängig vom Zivilstand:
-  -  Fotokopie des Ausländerausweises der vom Gesuch betroffenen Personen;
-  -  Auszug aus dem Betreibungsregister über die letzten zehn Jahre für Personen, die bei Gesuchseinreichung mündig sind;
-  -  Aufstellung über die Aufenthalts- und Schulorte sowie Arbeitsstellen in der Schweiz;
-  -  Geburtsschein mit Angabe der Eltern;
-  -  Geburtsscheine der einbezogenen Kinder mit Angabe der Eltern.
-- b) nach Verheiratung ausserdem:
-  -  Eheschein der aktuellen Ehe;
-  -  Geburtsscheine der nicht in das Gesuch einbezogenen mündigen Familienmitglieder mit Angabe der Eltern.
-- c) nach Auflösung der Vorehe überdies:
-  -  Urkunde über die Auflösung der Vorehe durch Tod oder Gerichtsurteil;
-  -  Eheschein der Vorehe.
-- d) \* nach Begründung einer eingetragenen Partnerschaft ausserdem:
-  -  Ausweis über den registrierten Familienstand oder Partnerschaftsurkunde.
-- e) \* nach Auflösung einer eingetragenen Partnerschaft überdies:
-  -  Ausweis über den registrierten Familienstand oder
-  -  Urkunde über die Auflösung der eingetragenen Partnerschaft durch Tod oder Gerichtsurteil sowie Partnerschaftsurkunde.
+- 1. \* Fotokopie des Ausländerausweises der vom Gesuch betroffenen Personen,
+- 2. \* Auszug aus dem Betreibungsregister über die letzten zehn Jahre für Personen, die bei Gesuchseinreichung mündig sind,
+- 3. \* Aufstellung über die Aufenthalts- und Schulorte sowie Arbeitsstellen in der Schweiz,
+- 4. \* eine Bestätigung über den registrierten Personenstand für ausländische Staatsangehörige und Staatenlose von Personen ohne Kinder,
+- 5. \* Ausweis über den registrierten Familienstand von Personen mit Kindern.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
 
 ###### § 6 c) Zum Gesuch gemäss § 6 KBüG
 
@@ -84,7 +77,7 @@ beschliesst:
 <sup>1</sup> Dem Gesuch um Bürgerrechtsentlassung sind beizulegen:
 
 - 1. Bescheinigung über den aktuellen Wohnsitz aller Familienmitglieder;
-- 2. Familienschein;
+- 2. \* Ausweis über den registrierten Familienstand;
 - 3. Familienbüchlein.
 
 ###### § 8 Berichterstattung
@@ -128,6 +121,17 @@ Bd. 14 S. 511
 | 13.09.2006 | 01.01.2007 | § 5 Abs. 1, lit. d) | eingefügt | 2006 S. 177 |
 | 13.09.2006 | 01.01.2007 | § 5 Abs. 1, lit. e) | eingefügt | 2006 S. 177 |
 | 13.09.2006 | 01.01.2007 | § 6 Abs. 1, lit. 3. | geändert | 2006 S. 177 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. 1. | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. 2. | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. 3. | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. 4. | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. 5. | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. a) | aufgehoben | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. b) | aufgehoben | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. c) | aufgehoben | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. d) | aufgehoben | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. e) | aufgehoben | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 7 Abs. 1, lit. 2. | geändert | 2010/5-30 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -135,9 +139,20 @@ Bd. 14 S. 511
 |---|---|---|---|---|
 | Erlass | 08.12.1993 | 01.01.1994 | Erstfassung | Bd. 14 S. 511 |
 | § 1 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 347 |
+| § 5 Abs. 1, lit. 1. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 5 Abs. 1, lit. 2. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 5 Abs. 1, lit. 3. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 5 Abs. 1, lit. 4. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 5 Abs. 1, lit. 5. | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 5 Abs. 1, lit. a) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
+| § 5 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
+| § 5 Abs. 1, lit. c) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
 | § 5 Abs. 1, lit. d) | 13.09.2006 | 01.01.2007 | eingefügt | 2006 S. 177 |
+| § 5 Abs. 1, lit. d) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
 | § 5 Abs. 1, lit. e) | 13.09.2006 | 01.01.2007 | eingefügt | 2006 S. 177 |
+| § 5 Abs. 1, lit. e) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
 | § 6 Abs. 1, lit. 3. | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 177 |
+| § 7 Abs. 1, lit. 2. | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
 | § 8 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 347 |
 | § 9 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 347 |
 
