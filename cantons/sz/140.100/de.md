@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84859/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ a) Schadenersatz
 
 Das Gemeinwesen haftet für den Schaden, den ein Funktionär in Ausübung
 hoheitlicher Verrichtungen einem Dritten widerrechtlich zufügt.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -166,7 +166,7 @@ Verwaltungsgericht.
 2
 Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
@@ -184,21 +184,22 @@ d) Prüfungsbefugnis
 Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf in
 einem Verantwortlichkeitsverfahren nicht überprüft werden.
 III. Strafrechtliche Verantwortlichkeit
-§ 17
+§ 17 6
 
 Verweis auf andere Erlasse
 
-Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung
-ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsgesetzes bestraft.
-2
-Vorbehalten bleibt § 4 der Strafprozessordnung.
 1
+Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung
+ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsrechts bestraft.
+2
+Vorbehalten bleibt § 104 der Justizverordnung.
 
 IV. Disziplinarische Verantwortlichkeit
-§ 18 6
+§ 18 7
 
 Grundsatz
 
+1
 Funktionäre können disziplinarisch zur Verantwortung gezogen werden, wenn
 sie ihre Amts- oder Dienstpflicht verletzen. Ausgenommen sind die Angestellten
 nach § 1 Abs. 2 Buchstabe c.
@@ -206,7 +207,6 @@ nach § 1 Abs. 2 Buchstabe c.
 Das Disziplinarverfahren wird unabhängig von der vermögensrechtlichen und
 strafrechtlichen Verantwortlichkeit durchgeführt. Ist gegen den Funktionär eine
 Strafuntersuchung eingeleitet, so kann das Disziplinarverfahren sistiert werden.
-1
 
 § 19
 
@@ -259,7 +259,7 @@ V. Schlussbestimmungen
 Abänderungen des früheren Rechts
 
 Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
-1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch: 7
+1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch: 8
 
 § 37 Abs. 2
 Für Schaden, der durch den Zivilstandsbeamten rechtswidrig verursacht wird,
@@ -274,7 +274,7 @@ Gemeinde und erst nach dieser der Kanton.
 Für Schaden, der von Mitgliedern des Regierungsrates rechtswidrig verursacht
 wird, haftet der Kanton.
 Die §§ 234-239 werden aufgehoben.
-2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz: 8
+2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz: 9
 
 Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 1
@@ -283,12 +283,12 @@ erteilen oder ihnen gegenüber eine Ordnungsbusse von Fr. 20.- bis Fr. 200.ausf�
 Verfahren einleiten.
 2
 Ordnungsstrafen können durch Beschwerde angefochten werden.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
 140.100
-3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch: 9
+3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch: 10
 
 § 49
 Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrechtlichen Aufgabe, die ihre Amts- oder Dienstpflicht vorsätzlich oder grobfahrlässig verletzen, werden, sofern nicht ein Tatbestand der Art. 312 ff. StGB vorliegt, mit Haft oder Busse bestraft.
@@ -297,12 +297,12 @@ Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrech
 Aufhebung früheren Rechts
 
 Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung
-der Behörden und das Dienstverhältnis des Staatspersonals 10 werden aufgehoben.
+der Behörden und das Dienstverhältnis des Staatspersonals 11 werden aufgehoben.
 § 24
 
 Genehmigung
 
-§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.11
+§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.12
 § 25
 1
 2
@@ -310,10 +310,11 @@ Genehmigung
 Inkraftsetzung
 
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Der Regierungsrat wird mit dem Vollzug beauftragt.12
+Der Regierungsrat wird mit dem Vollzug beauftragt.13
 
 1
-GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18538), vom 22. März 2000 (PBV, GS 19-567) und vom 24. Oktober 2007 (VRP, GS 21-148a).
+GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a) und
+vom 18. November 2009 (Justizverordnung, GS 22-82l).
 2
 Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI
 1970 486).
@@ -325,20 +326,23 @@ Buchstabe a in der Fassung vom 6. Juni 1974.
 5
 Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
 6
-Abs. 1 in der Fassung vom 22. März 2000.
+Abs. 1 und 2 in der Fassung vom 18. November 2009.
 7
-GS 7-16.
+Abs. 1 in der Fassung vom 22. März 2000.
 8
-GS 13-422.
+GS 7-16.
 9
-GS 12-204.
+GS 13-422.
 10
-GS 15-737.
+GS 12-204.
 11
-Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
+GS 15-737.
 12
+Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
+13
 Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am
-am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819) und vom
-24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
+am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24.
+Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 18. November 2009 am 1. Januar
+2011 (Abl 2010 1508).
 
 6
