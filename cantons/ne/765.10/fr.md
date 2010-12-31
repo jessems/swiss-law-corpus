@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.10"
 title: "Arrêté réglementant la procédure de commande de l’offre de trafic local"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/64021/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12239"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mars
 Arrêté
 réglementant la procédure de commande de l’offre de
 trafic local
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 17 de la loi sur les transports publics (LTP), du 1er octobre 19961);
@@ -44,7 +48,7 @@ l'ordonnance sur l'indemnisation du trafic régional des voyageurs (OITRV), du
 Autorité
 compétente
 
-Art. 4 L'office cantonal des transports (OCTR) est compétent pour fixer le
+Art. 43) Le service cantonal des transports (SCTR) est compétent pour fixer le
 cadre financier de l'offre, ainsi que les objectifs à atteindre par les entreprises
 concessionnaires.
 
@@ -58,8 +62,8 @@ Coûts
 subséquents des
 investissements
 
-Art. 6 Les coûts subséquents des investissements ne peuvent être intégrés
-dans les comptes prévisionnels que si l'OCTR a donné préalablement son
+Art. 64) Les coûts subséquents des investissements ne peuvent être intégrés
+dans les comptes prévisionnels que si le SCTR a donné préalablement son
 accord, avant que l'investissement ne soit effectué.
 
 Exécution
@@ -80,10 +84,6 @@ Le présent arrêté entre en vigueur le 1er avril 2010.
 
 Il sera applicable, pour la première fois, à la procédure de commande de
 l'offre 2011.
-3
-
-Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
-neuchâteloise.
 o
 
 FO 2010 N 12
@@ -91,5 +91,19 @@ FO 2010 N 12
 RSN 765.1
 2)
 RS 745.16
+3)
+er
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+4)
+er
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 
 1
+
+765.10
+3
+
+Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
+neuchâteloise.
+
+2
