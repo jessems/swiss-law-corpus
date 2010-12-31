@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.100.1"
 title: "Arrêté concernant la perception de la part communale à l'Onde Verte et au trafic régional et local en matière de transports publics"
 lang: "fr"
-version: "2005-04-13"
-source: "https://www.lexfind.ch/tolv/54873/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10321"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ concernant la perception de la part communale
 à l'Onde Verte et au trafic régional et local
 en matière de transports publics
 
+Etat au
+er
+1 janvier 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les transports publics (LTP), du 1er octobre 19961);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -27,18 +31,18 @@ arrête:
 
 Principes
 
-Article premier 1Conformément aux dispositions légales en la matière, le
+Article premier2) 1Conformément aux dispositions légales en la matière, le
 Conseil d’Etat arrête au début de chaque année le montant et la répartition de
 la part communale pour l’année écoulée.
 2
 
-L’office cantonal des transports (ci-après: l’office) est chargé de la facturation
-et de l’encaissement de la part communale.
+Le service cantonal des transports (ci-après: le service) est chargé de la
+facturation et de l’encaissement de la part communale.
 Facturation
 
-Art. 2 1Sur la base du montant prévisionnel et de la répartition provisoire de la
-part communale pour l’année en cours, l’office facture aux communes trois
-acomptes, en cours d'année.
+Art. 23) 1Sur la base du montant prévisionnel et de la répartition provisoire de
+la part communale pour l’année en cours, le service facture aux communes
+trois acomptes, en cours d'année.
 2
 
 Le solde, représentant la différence entre le montant de la facture définitive et
@@ -75,8 +79,16 @@ Le présent arrêté entre en vigueur le 13 avril 2005.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2005 No 29
+o
+
+FO 2005 N 29
 1)
 RSN 765.1
+2)
+er
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+3)
+er
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 
 1
