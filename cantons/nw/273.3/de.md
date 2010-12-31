@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "273.3"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66729/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12976"
 format: "pdf"
 ---
@@ -70,11 +70,18 @@ Art. 6
 
 Amt für Justiz
 
-1 Das Amt für Justiz ist als Strafvollzugsbehörde zuständig für den Straf- und Massnahmenvollzug an Erwachsenen
-und Jugendlichen.
+1 Das Amt für Justiz ist als Strafvollzugsbehörde zuständig für den Straf- und Massnahmenvollzug an Erwachsenen.
+
+11
 2 Es ist für alle Anordnungen und Verfügungen zuständig, die durch die Gesetzgebung nicht einer andern Instanz
 zugewiesen werden.
 
+Art. 6a
+
+Jugendanwältin, Jugendanwalt 11
+
+Die Jugendanwältinnen und Jugendanwälte sind für den Vollzug von Strafen und Schutzmassnahmen an Jugendlichen
+zuständig.
 Art. 7
 
 Sozialamt
@@ -93,8 +100,8 @@ Strafvollzuges;
 3.
 
 den Vollzug der Aufsicht und der persönlichen Betreuung im Sinne von Art. 12 und 13 JStG 3 , sofern diese von der
-
 urteilenden Instanz dem Sozialamt zugewiesen werden.
+
 2 Das Sozialamt unterstützt die zuständigen Instanzen bei der Platzierung von Erwachsenen und Jugendlichen in
 geeigneten Anstalten des Massnahmenvollzugs.
 
@@ -174,6 +181,7 @@ Art. 17
 Strafunterbrechung, Verlegung
 
 1 Die Strafvollzugsbehörde entscheidet auf Antrag der Anstaltsleitung über Begehren um Unterbrechung eines Strafoder Massnahmenvollzuges aus wichtigen Gründen.
+
 2 Sie kann eine Person zur Fortsetzung des Straf- oder Massnahmenvollzugs in eine andere Vollzugsanstalt,
 psychiatrische Klinik oder anerkannte private Institution verlegen, wenn:
 
@@ -205,7 +213,7 @@ Art. 19
 Ambulante Behandlung
 
 Die Strafvollzugsbehörde ist zuständig für sämtliche Anordnungen und Verfügungen im Zusammenhang mit der
-ambulanten Behandlung nach den Art. 63-63b StGB 2 , soweit sie nicht dem Gericht vorbehalten sind.
+ambulanten Behandlung nach den Art. 63–63b StGB 2 , soweit sie nicht dem Gericht vorbehalten sind.
 Art. 20
 
 Verwahrung und stationäre therapeutische Behandlung
@@ -235,7 +243,8 @@ Art. 22
 Verkehrsunterricht
 
 1 Die Strafvollzugsbehörde erlässt das Aufgebot zum Verkehrsunterricht. Vorbehalten bleiben die Vorschriften über das
-Vorverfahren nach § 191 StPO 5 .
+
+Vorverfahren gemäss Art. 95 des Gerichtsgesetzes 12 . 11
 2 Der Verkehrsunterricht wird durch die Polizei erteilt; er muss dem Alter der Jugendlichen angepasst sein und auf die
 begangenen Verletzungen von Strassenverkehrsvorschriften Bezug nehmen.
 
@@ -266,13 +275,13 @@ Art. 25
 Kostentragung
 1. Vollzugskosten
 
-1 Der Kanton trägt gemäss Art. 380 StGB 2 und Art. 43 JStG 3 die Vollzugskosten von Nidwaldner
-Strafgerichtsbehörden ausgesprochenen Strafen und Massnahmen.
-2 Die Strafvollzugsbehörde entscheidet gemäss Art. 380 Abs. 2 StGB 2 und Art. 43 Abs. 4 und 5 JStG 3 über die
+1 Der Kanton trägt gemäss Art. 380 StGB 2 und Art. 45 der Jugendstrafprozessordnung (JStPO) 13 die
 
-Beteiligung der verurteilten Person beziehungsweise deren Eltern an den Kosten des Straf- und Massnahmenvollzuges
-beziehungsweise der Schutzmassnahmen.
+Vollzugskosten. 11
+2 Die Strafvollzugsbehörde entscheidet gemäss Art. 380 Abs. 2 StGB 2 und Art. 45 Abs. 5 und 6 JStPO über die
 
+Beteiligung der verurteilten Person an den Vollzugskosten sowie der Eltern von Jugendlichen an den Kosten der
+Schutzmassnahmen und der Beobachtung. 11
 3 Kommunale und kantonale Instanzen erteilen der Strafvollzugsbehörde kostenlos die für die Erhebung der
 Kostenbeteiligung benötigten Auskünfte und gewähren ihr auf Verlangen Einsicht in amtliche Akten.
 
@@ -333,12 +342,12 @@ Art. 31
 1. Sozialhilfeverordnung 1
 
 Die Vollziehungsverordnung vom 2. Juli 1997 zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung 1) 9 wird wie folgt
-geändert: ...
+geändert: …
 Art. 32
 
 2. Polizeiverordnung
 
-Die Vollziehungsverordnung zum Gesetz über das Polizeiwesen (Polizeiverordnung) 10 wird wie folgt geändert: ...
+Die Vollziehungsverordnung zum Gesetz über das Polizeiwesen (Polizeiverordnung) 10 wird wie folgt geändert: …
 Art. 33
 
 Inkrafttreten
@@ -361,7 +370,7 @@ SR 311.1
 
 4
 
-NG 263.2
+NG 263.2 (heute: NG 273.1)
 
 5
 
@@ -386,3 +395,15 @@ NG 761.11
 10
 
 NG 911.11
+
+11
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+12
+
+NG 261.1
+
+13
+
+SR 312.1
