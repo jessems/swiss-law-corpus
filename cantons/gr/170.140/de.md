@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/50139/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Der Zeitpunkt der Eröffnung der Sessionen wird jeweils durch das Ratssekretaria
 2) BR 110.100
 3) BR 170.100
 
-1.07.2009
+1.01.2011
 
 1
 
@@ -84,8 +84,8 @@ nachverlegt werden, wenn dies aufgrund des Geschäftsverzeichnisses erforderlich
 
 Art. 3
 Die Nichtteilnahme an einer Session ist frühzeitig, in der Regel spätestens
-zwei Wochen vor Beginn der Session, dem zuständigen Kreisamt zu melden. Das Kreisamt teilt der Standeskanzlei die Einsitznahme von Stellvertreterinnen oder Stellvertretern spätestens am Freitag vor der Eröffnung
-der Session mit. Vorbehalten bleiben besondere Fälle.
+zwei Wochen vor Beginn der Session, dem zuständigen Kreisamt zu melden. Das Kreisamt teilt der Standeskanzlei die Einsitznahme von Stellvertreterinnen oder Stellvertretern spätestens am Freitag vor der
+Eröffnung der Session mit. Vorbehalten bleiben besondere Fälle.
 Art. 4
 Das Ratssekretariat bedient die Mitglieder des Grossen Rates und die
 Stellvertreterinnen und Stellvertreter mindestens 20 Tage vor der Eröffnungssitzung mit den Botschaften und allfälligen weiteren Unterlagen.
@@ -104,7 +104,7 @@ das Los.
 
 2
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -121,6 +121,7 @@ der Worte „Ich schwöre es“ geleistet.
 Die Formel des Gelübdes lautet: „Sie als gewählte Präsidentin beziehungsweise als gewählter Präsident des Grossen Rates (als gewählte Mitglieder des Grossen Rates), geloben, alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen zu erfüllen.“ Das Gelübde wird durch das
 Nachsprechen der Worte „Ich gelobe es“ geleistet.
 Art. 8
+1
 Die Feier zur Wahl der Standespräsidentin oder des Standespräsidenten Feier Standespräsidentin,
 findet am letzten Tag der Augustsession statt.
 -präsident
@@ -128,7 +129,6 @@ findet am letzten Tag der Augustsession statt.
 Der Kanton beteiligt sich mit einem angemessenen Beitrag an den Kosten der Feier.
 3
 Die Höhe dieses Beitrages legt die Präsidentenkonferenz periodisch fest.
-1
 
 II.
 
@@ -143,7 +143,8 @@ Die Präsidentin oder der Präsident beziehungsweise in Stellvertretung die Zust
 Vizepräsidentin oder der Vizepräsident hat insbesondere folgende Aufgaben und Befugnisse:
 a) Leitung der Ratsverhandlungen, Handhabung der Sitzungspolizei und
 Überwachung der Einhaltung des Grossratsgesetzes sowie der Geschäftsordnung;
-b) Unterzeichnung zusammen mit der Kanzleidirektorin oder dem Kanzleidirektor der vom Rat ausgehenden Beschlüsse;
+b) Unterzeichnung zusammen mit der Kanzleidirektorin oder dem
+Kanzleidirektor der vom Rat ausgehenden Beschlüsse;
 c) Aufsicht über die Ratsdienste;
 d) Einberufung und Leitung der Präsidentenkonferenz;
 e) Vertretung des Grossen Rates nach aussen.
@@ -151,7 +152,7 @@ Art. 10
 Die Stimmenzählenden führen die Präsenzlisten und zählen bei Abstim- Stimmenzählende
 mungen die Stimmen in dem ihnen zugewiesenen Sektor.
 
-1.07.2009
+1.01.2011
 
 3
 
@@ -192,7 +193,8 @@ d) die Festsetzung der Traktandenliste;
 e) die Festsetzung der Sitzungszeiten und Sitzungsdauer;
 f) den Entscheid über die Vor- oder Nachverlegung einer Session;
 g) den Entscheid über den Verzicht auf eine Session;
-h) die Festsetzung von Zeitpunkt und Dauer von ausserordentlichen Sessionen;
+h) die Festsetzung von Zeitpunkt und Dauer von ausserordentlichen
+Sessionen;
 i) die Festlegung des Verteilschlüssels, nach dem während der Amtsperiode die Sitze und die Präsidien in den Kommissionen auf die
 Fraktionen verteilt werden;
 j) die Antragstellung an den Grossen Rat auf Vorschlag der Fraktionen
@@ -207,7 +209,7 @@ o) die Kreditfreigabe an die Kommissionen für ausserordentliche Aufwendungen;
 p) die formelle Prüfung der parlamentarischen Vorstösse sowie ihre
 allfällige Überweisung an ein Ratsorgan;
 q) den Entscheid über Auskunfts- und Akteneinsichtsbegehren der Ratsmitglieder nach Anhören der Regierung;
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 r)
@@ -268,7 +270,7 @@ zur Stimmabgabe verpflichtet.
 nungen im Zusammenhang mit dem Erlass des GOG, Art 2, Ziff. 1, AGS 2007,
 KA 1043; am 1. Januar 2008 in Kraft getreten.
 2) BR 170.100
-1.07.2009
+1.01.2011
 
 5
 
@@ -338,7 +340,7 @@ Art. 19
 1
 Der Grosse Rat hat folgende ständige Kommissionen:
 a) Geschäftsprüfungskommission;
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -365,19 +367,21 @@ Geschäfte zuhanden des Rates;
 c) Koordination mit den Kommissionen, die dieselben oder ähnliche
 Fragen bearbeiten.
 Art. 21
-1
 Die Kommission für Staatspolitik und Strategie ist für die Ausarbeitung Kommission für
 und
 der übergeordneten politischen Ziele und Leitsätze des Grossen Rates zu- Staatspolitik
 Strategie
 ständig.
 2
-Sie berät die von der Regierung vorgelegten mittelfristigen Planungen im
-Aufgaben- und Finanzbereich vor und sorgt für die Koordination der Planungen.
+Sie berät die von der Regierung vorgelegten mittelfristigen Planungen
+im Aufgaben- und Finanzbereich vor und sorgt für die Koordination der
+Planungen.
 3
 Sie überprüft die mittelfristigen Planungen des Grossen Rates und der
 Regierung auf die Erfüllung der gesetzten Ziele und die Wirksamkeit der
 Massnahmen und ist zuständig für die Berichterstattung und die Beantragung von Korrekturmassnahmen.
+1
+
 Art. 22
 1
 GeschäftsDie Geschäftsprüfungskommission besteht aus 13 Mitgliedern.
@@ -391,7 +395,7 @@ mit kantonalen Aufgaben beauftragten Institutionen;
 Zuständigkeiten
 b) orientiert sich nachträglich über die Verwaltungstätigkeit und den Geschäftsgang sowie über die laufenden Arbeiten;
 
-1.07.2009
+1.01.2011
 
 7
 
@@ -418,8 +422,8 @@ nicht dem Grossen Rat zur Beschlussfassung vorlegen will.
 Die Geschäftsprüfungskommission kann weiter:
 a) … 4)
 b) von anderen Kommissionen vorzuberatende Vorlagen und Geschäfte
-mit finanziellen Auswirkungen prüfen und dem Grossen Rat ebenfalls
-Antrag stellen.
+mit finanziellen Auswirkungen prüfen und dem Grossen Rat
+ebenfalls Antrag stellen.
 Der Grosse Rat kann der Geschäftsprüfungskommission weitere Aufgaben
 überweisen.
 5
@@ -450,7 +454,7 @@ Januar 2007 in Kraft getreten.
 
 8
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 c)
@@ -474,8 +478,7 @@ Protokolle
 2
 Über besonders wichtige Geschäfte orientiert die Geschäftsprüfungskommission den Grossen Rat während des Jahres und stellt allenfalls Anträge.
 3
-Die Präsidentenkonferenz, die Mitglieder der Regierung, das Ratssekretariat und die Standeskanzlei erhalten zur Information eine Traktandenliste
-der Sitzung der Gesamtkommission.
+Die Präsidentenkonferenz, die Mitglieder der Regierung, das Ratssekretariat und die Standeskanzlei erhalten zur Information eine Traktandenliste der Sitzung der Gesamtkommission.
 4
 Mittels Protokollauszügen werden die Regierung über Grundsatzentscheide der Geschäftsprüfungskommission und die einzelnen Departementsvorsteherinnen oder Departementsvorsteher über wichtige behandelte Sachgeschäfte ihres Departementes informiert.
 Art. 26
@@ -502,7 +505,7 @@ Sie nimmt Stellung zu allen die Justiz betreffenden Berichten und Vorlagen und k
 2008 in Kraft getreten.
 2) BR 170.100
 
-1.07.2009
+1.01.2011
 
 9
 
@@ -514,9 +517,15 @@ Geschäftsprüfungskommission Stellung.
 5
 Sie entscheidet Beschwerden gegen die Regierungsratswahlen.
 6 1)
-Sie bereitet die Wahlen in das Kantons- und das Verwaltungsgericht im
-Sinne des Gerichtsorganisationsgesetzes vor.
+Sie bereitet die Wahlen in das Kantons- und das Verwaltungsgericht
+sowie in die Schlichtungsbehörde für Gleichstellungssachen im Sinne des
+Gerichtsorganisationsgesetzes 2) vor.
 4
+
+2. Berichterstattung und
+Protokolle
+
+Redaktionskommission
 
 Art. 27
 Die Kommission für Justiz und Sicherheit erstellt über ihre Tätigkeit
@@ -526,14 +535,6 @@ jährlich einen Bericht mit Anträgen an den Grossen Rat.
 Sicherheit den Grossen Rat während des Jahres und stellt allenfalls Anträge.
 3
 Die Kommission für Justiz und Sicherheit kann mittels Protokollauszügen die betroffenen Stellen über wichtige behandelte Sachgeschäfte informieren.
-
-2. Berichterstattung und
-Protokolle
-
-1
-
-Redaktionskommission
-
 1
 
 Art. 28
@@ -552,16 +553,17 @@ c) die Genehmigung der Protokolle;
 d) die Genehmigung der Erläuterung an das Volk.
 5
 Die Redaktionskommission kann zur Abklärung umstrittener Sachverhalte Rats- und Regierungsmitglieder sowie die zuständigen Departementsmitarbeitenden zu ihren Sitzungen einladen.
+1
 
-1) Einfügung
+1) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
 
-gemäss VO über die Aufhebung und Anpassung grossrätlicher
-Verordnungen im Zusammenhang mit dem Erlass des GOG, Art 2, Ziff. 1, AGS
-2007, KA 1043; am 1. Januar 2008 in Kraft getreten.
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Zivilprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 1, AGS 2010,
+KA 4820; am 1. Januar 2011 in Kraft getreten
+2) BR 173.000
 
 10
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -613,7 +615,7 @@ oder dem Kanzleidirektor steht ein Antragsrecht zu.
 3) Einfügung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Ja-
 
 nuar 2008 in Kraft getreten.
-1.07.2009
+1.01.2011
 
 11
 
@@ -632,7 +634,8 @@ Wortlautprotokoll
 Geschäftsordnung des Grossen Rates (GGO)
 
 Art. 33
-Die Standeskanzlei stellt insbesondere folgende weitere Dienste zur Verfügung:
+Die Standeskanzlei stellt insbesondere folgende weitere Dienste zur
+Verfügung:
 a) Weibeldienst zur Bedienung des Grossen Rates und seiner Organe;
 b) Übersetzungsdienst;
 c) Informationsdienst;
@@ -646,12 +649,13 @@ Das Beschlussprotokoll über die Verhandlungen des Grossen Rates wird
 in deutscher Sprache geführt und enthält:
 a) den Namen der oder des Vorsitzenden, die Zahl der Anwesenden und
 die Namen der abwesenden Ratsmitglieder;
-b) die Verhandlungsgegenstände, den vollen Wortlaut der zur Abstimmung gebrachten Anträge und die Ergebnisse von Abstimmungen und
-Wahlen;
+b) die Verhandlungsgegenstände, den vollen Wortlaut der zur Abstimmung gebrachten Anträge und die Ergebnisse von Abstimmungen
+und Wahlen;
 c) die eingereichten parlamentarischen Vorstösse;
 d) alle Beschlüsse und Erlasse.
 2
-Es wird von der Präsidentin oder dem Präsidenten und von der Protokollführerin oder dem Protokollführer unterzeichnet.
+Es wird von der Präsidentin oder dem Präsidenten und von der
+Protokollführerin oder dem Protokollführer unterzeichnet.
 3
 An der übernächsten Sitzung liegt das Beschlussprotokoll zur Einsicht
 auf. Über Berichtigungsanträge und die formelle Genehmigung des Beschlussprotokolls entscheidet die Redaktionskommission.
@@ -667,7 +671,7 @@ selber vor dem Grossen Rat vertreten haben.
 3
 Über die Berichtigungsanträge und die formelle Genehmigung des Wortlautprotokolls entscheidet die Redaktionskommission.
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -691,7 +695,6 @@ Die Standespräsidentin oder der Standespräsident erhält ausserdem eine
 einmalige Präsidial- und Repräsentationszulage von 12 000 Franken, die
 Standesvizepräsidentin oder der Standesvizepräsident eine einmalige Repräsentationszulage von 4 000 Franken.
 Art. 38
-1
 Die Mitglieder des Grossen Rates erhalten für jede Sitzung in Chur eine Mahlzeiten- und
 Mahlzeitenentschädigung von 60 Franken und im Falle der Übernachtung Übernachtungsentschädigung
 eine zusätzliche Entschädigung von 150 Franken.
@@ -705,6 +708,8 @@ Rates eine Spesenentschädigung von 130 Franken je Sitzungstag.
 Als Wohnsitz gilt der Ort, wo die Ausweisschriften hinterlegt sind.
 5
 Die Standespräsidentin oder der Standespräsident und die Standesvizepräsidentin oder der Standesvizepräsident haben Anspruch auf Entschädigung der effektiven Auslagen, die ihnen aus Repräsentationspflichten entstehen.
+1
+
 Art. 39
 1
 Während der Dauer der Session werden die Entschädigungen gemäss Ar- Sonderfälle
@@ -719,7 +724,7 @@ Für Reisen zu den Ratssitzungen werden den Mitgliedern des Grossen Reisekosten-
 Rates die effektiven Reisespesen vergütet, das heisst Bahn erste Klasse, Reisezeitentschädigung
 Postauto und Privatauto (Kilometerentschädigung nach den für das kantonale Personal geltenden Bestimmungen).
 
-1.07.2009
+1.01.2011
 
 13
 
@@ -728,7 +733,6 @@ Postauto und Privatauto (Kilometerentschädigung nach den für das kantonale Per
 Geschäftsordnung des Grossen Rates (GGO)
 Den Mitgliedern des Grossen Rates wird zusätzlich zu den effektiven
 Reisespesen eine Reisezeitentschädigung in gleicher Höhe entrichtet.
-
 2
 
 B.
@@ -760,15 +764,14 @@ eine Kilometerentschädigung nach den für das kantonale Personal geltenden Best
 Die Präsidentenkonferenz kann Kommissionspräsidenten oder allenfalls
 auch andern Kommissionsmitgliedern bei besonders starker Inanspruchnahme ausnahmsweise eine zusätzliche Entschädigung zusprechen.
 Art. 42
-Die Mitglieder der Geschäftsprüfungskommission, welche an mindestens
-zwei Drittel der Sitzungen eines Amtsjahres teilnehmen, haben zudem Anspruch auf ein Fixum von 4 000 Franken je Amtsjahr. Die Präsidentin oder
-der Präsident erhält zusätzlich 1 000 Franken je Amtsjahr als Präsidialzulage.
+Die Mitglieder der Geschäftsprüfungskommission, welche an mindestens zwei Drittel der Sitzungen eines Amtsjahres teilnehmen, haben zudem Anspruch auf ein Fixum von 4 000 Franken je Amtsjahr. Die Präsidentin oder der Präsident erhält zusätzlich 1 000 Franken je Amtsjahr als
+Präsidialzulage.
 2
 Hinsichtlich der Spesen- und Reiseentschädigung bei Sitzungen ist die
 für andere Kommissionen geltende Regelung anwendbar. Davon ausgenommen sind Augenscheine und Besichtigungen, bei welchen die effektiven Spesen vergütet werden.
 1
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -827,7 +830,7 @@ Das Sitzungsgeld verliert auch, wer den ganzen Tag abwesend ist.
 
 ferenz an den Grossen Rat vom 22. September 2008; am 1. November 2008 in
 Kraft getreten.
-1.07.2009
+1.01.2011
 
 15
 
@@ -884,7 +887,7 @@ Bei Sachvorlagen behandelt der Rat zunächst die Eintretensfrage. Liegt
 kein begründeter Antrag der Regierung oder bei Vorlagen über Anträge
 auf Direktbeschluss und parlamentarische Initiativen der zuständigen Vorberatungskommission vor, kann Eintreten nur mit Zweidrittelmehrheit beschlossen werden.
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -910,8 +913,10 @@ Anträge
 
 Art. 53
 1
-Alle Anträge sind mündlich vorzubringen und auf Verlangen der Standes- Form
-präsidentin oder dem Standespräsidenten, der Präsidentin oder dem Präsidenten der Kommission und der Vertreterin oder dem Vertreter der Regierung schriftlich einzureichen.
+Alle Anträge sind mündlich vorzubringen und auf Verlangen der Form
+Standespräsidentin oder dem Standespräsidenten, der Präsidentin oder
+dem Präsidenten der Kommission und der Vertreterin oder dem Vertreter
+der Regierung schriftlich einzureichen.
 2
 Wichtige Anträge zu Gesetzes- oder Verordnungsvorlagen sollen vor der
 Beratung durch die Kommission bei ihrer Präsidentin oder ihrem Präsidenten eingereicht werden. Die Antragstellerin oder der Antragsteller kann
@@ -930,7 +935,7 @@ Die Präsidentin oder der Präsident eröffnet vor jeder Abstimmung über Diskus
 den vorgelegten Gegenstand die Diskussion. Vor Eröffnung der allgemeinen Diskussion erteilt sie oder er das Wort den Berichterstattenden und
 Kommissionsmitgliedern. In der folgenden allgemeinen Diskussion wird
 
-1.07.2009
+1.01.2011
 
 17
 
@@ -943,15 +948,6 @@ Mitgliedern der Regierung statt.
 2
 Will sich die Standespräsidentin oder der Standespräsident an der Diskussion beteiligen, übernimmt die Vizepräsidentin oder der Vizepräsident
 den Vorsitz.
-
-Anstandspflicht
-
-Redezeit
-
-Schlusswort
-
-18
-
 Art. 55
 Bei aller Freiheit der Diskussion hat sich die oder der Sprechende aller
 ehrverletzenden Ausdrücke zu enthalten. Ein allfälliger Verstoss gegen
@@ -965,7 +961,22 @@ kommen, so kann ihr die Präsidentin oder der Präsident das Wort entziehen.
 3
 Erhebt die Rednerin oder der Redner Einspruch gegen den Entzug des
 Wortes, so entscheidet der Rat. Bei fortgesetztem ungebührlichem Benehmen kann der Rat mit zwei Drittel der Stimmen ein Mitglied von der Sitzung ausschliessen.
+
+Anstandspflicht
+
 1
+
+Redezeit
+
+1
+
+Schlusswort
+
+Art. 57
+Ist die Diskussion erschöpft, so hat die Referentin oder der Referent der
+Kommission oder, wenn die Kommission nicht einstimmig ist, zunächst
+
+18
 
 Art. 56
 Mit Ausnahme der Kommissionsreferentinnen und -referenten und der
@@ -984,13 +995,8 @@ Beschwerden.
 5
 Es ist stets gestattet, das Wort zu begehren, um die Beachtung der Geschäftsordnung zu verlangen, Ordnungsanträge zu stellen oder auf eine
 persönliche Bemerkung zu antworten.
-1
 
-Art. 57
-Ist die Diskussion erschöpft, so hat die Referentin oder der Referent der
-Kommission oder, wenn die Kommission nicht einstimmig ist, zunächst
-
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1036,7 +1042,7 @@ Die Stimmabgabe erfolgt bei offenen Abstimmungen durch Aufstehen.
 3
 Es zählen nur Stimmen, die am eigenen Platz abgegeben werden.
 
-1.07.2009
+1.01.2011
 
 19
 
@@ -1101,7 +1107,7 @@ Ratsmitglieder, Fraktionen und Kommissionen können bei der Standespräsidentin 
 versehen. Die Standespräsidentin oder der Standespräsident bringt sie dem
 Rat in der gleichen Sitzung zur Kenntnis.
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1156,7 +1162,7 @@ oder aus der Ratsmitte bekämpft oder Diskussion vom Rat beschlossen
 wird. Sinngemäss gelten diesfalls die allgemeinen Regeln über die Redezeit.
 2
 Wenn ein sachlicher Zusammenhang mit einem hängigen Geschäft besteht, können beantwortete Aufträge gleichzeitig beraten werden.
-1.07.2009
+1.01.2011
 
 21
 
@@ -1225,7 +1231,7 @@ Der Rat befindet an einer nächsten Sitzung nach der Einreichung eines
 Antrages auf Direktbeschluss, ob dieser erheblich erklärt und ob eine
 Kommission mit der Vorberatung beauftragt werden soll.
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1252,8 +1258,7 @@ Parlamentarische Initiativen werden schriftlich eingereicht.
 Sie sind mit einer Begründung zu versehen und werden sämtlichen Ratsmitgliedern nach der Einreichung zur Kenntnis gebracht.
 3
 Die Präsidentenkonferenz weist nach Anhören der Regierung eine parlamentarische Initiative zurück, wenn:
-a) sie sich auf einen Gegenstand bezieht, welcher schon als Ratsgeschäft
-hängig ist;
+a) sie sich auf einen Gegenstand bezieht, welcher schon als Ratsgeschäft hängig ist;
 b) der Gegenstand von der Regierung als Vorlage vorbereitet und innerhalb eines halben Jahres dem Grossen Rat vorgelegt wird.
 4
 Wenn die Rückweisung nicht akzeptiert wird, entscheidet der Grosse Rat
@@ -1278,7 +1283,7 @@ Der Grosse Rat berät den Entwurf und die Anträge der Kommission wie Behandlung
 Grossen Rat
 eine Vorlage der Regierung.
 
-1.07.2009
+1.01.2011
 
 23
 
@@ -1339,7 +1344,7 @@ Die Berechnung des absoluten Mehrs erfolgt für jede Wahl gesondert.
 
 24
 
-1.07.2009
+1.01.2011
 
 Geschäftsordnung des Grossen Rates (GGO)
 
@@ -1386,7 +1391,7 @@ Amtsantritt vereidigen oder ins Gelübde nehmen.
 
 1) BR 150.100
 
-1.07.2009
+1.01.2011
 
 25
 
@@ -1423,4 +1428,4 @@ Rat (Grossratsgesetz) in Kraft.
 
 26
 
-1.07.2009
+1.01.2011
