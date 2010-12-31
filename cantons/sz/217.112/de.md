@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "217.112"
 title: "Normalarbeitsvertrag für Arbeitnehmer in der Landwirtschaft"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/85517/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17389"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf Art. 359, 359a und 360 des Schweizerischen Obligationenrechts[^2] sowie § 1 Ziff. 4 der kantonalen Vollzugsverordnung zum Schweizerischen Obligationenrecht,[^3]
+gestützt auf Art. 359, 359a und 360 des Schweizerischen Obligationenrechts[^2] sowie § 1 Ziff. 4 des Einführungsgesetzes zum Schweizerischen Obligationenrecht,[^3]
 
 beschliesst den folgenden Normalarbeitsvertrag für Arbeitnehmer in der Landwirtschaft:
 
@@ -202,9 +202,9 @@ Für den Gesundheitsschutz von Jugendlichen, schwangeren Frauen und stillenden M
 
 # IX. Schlussbestimmungen
 
-###### § 23 Streitigkeiten aus dem Arbeitsverhältnis
+###### § 23[^9] Streitigkeiten aus dem Arbeitsverhältnis
 
-Die Zivilprozessordnung[^9] sowie Art. 343 des Schweizerischen Obligationenrechts sind anwendbar.
+Die Schweizerische Zivilprozessordnung[^10] ist anwendbar.
 
 ###### § 24 Abgabe des Normalarbeitsvertrages
 
@@ -212,13 +212,13 @@ Der Arbeitgeber hat dem Arbeitnehmer vor Beginn des Arbeitsverhältnisses ein Ex
 
 ###### § 25 Aufhebung eines Erlasses
 
-Der Normalarbeitsvertrag für Arbeitnehmer in der Landwirtschaft vom 25. September 1984[^10] wird aufgehoben.
+Der Normalarbeitsvertrag für Arbeitnehmer in der Landwirtschaft vom 25. September 1984[^11] wird aufgehoben.
 
 ###### § 26 Inkrafttreten und Veröffentlichung
 
-Der Normalarbeitsvertrag tritt am 1. Juli 2001 in Kraft. Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Der Normalarbeitsvertrag tritt am 1. Juli 2001 in Kraft.[^12] Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2001 1117.
+[^1]: GS 20-117 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131l).
 [^2]: SR 220.
 [^3]: SRSZ 217.110.
 [^4]: SR 831.10.
@@ -226,5 +226,7 @@ Der Normalarbeitsvertrag tritt am 1. Juli 2001 in Kraft. Er wird im Amtsblatt ve
 [^6]: SR 832.20.
 [^7]: SR 832.10.
 [^8]: SR 831.40.
-[^9]: SRSZ 232.110.
-[^10]: GS 17-505.
+[^9]: Fassung vom 7. Dezember 2010.
+[^10]: SR 272.
+[^11]: GS 17-505.
+[^12]: Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
