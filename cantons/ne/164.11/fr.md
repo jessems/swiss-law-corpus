@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "164.11"
-title: "Arrêté concernant le tarif des frais de procédure"
+title: "Arrêté temporaire fixant les tarifs des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60681/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11484"
 format: "pdf"
 ---
@@ -12,18 +12,22 @@ format: "pdf"
 164.11
 22
 décembre
-2009
+2010
 
 Arrêté
-concernant le tarif des frais de procédure
+temporaire fixant les tarifs des frais, des émoluments de
+chancellerie et des dépens en matière civile, pénale et
+administrative
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le code de procédure civile (CPCN), du 30 septembre 19911);
-vu le code de procédure pénale neuchâtelois (CPPN), du 19 avril 19452);
-vu la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793);
-sur la proposition du Tribunal cantonal et du conseiller d'Etat, chef du
-Département de la justice, de la sécurité et des finances,
+Etat au
+er
+1 janvier 2011
+
+vu le décret déléguant temporairement au Conseil d'Etat la compétence de
+fixer les tarifs des frais, des émoluments de chancellerie et des dépens en
+matière civile, pénale et administrative, du 2 novembre 20101);
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+sécurité et des finances,
 arrête:
 
 TITRE PREMIER
@@ -31,136 +35,560 @@ Dispositions générales
 Champ
 d'application
 
-Article premier Les frais de procédure en matière civile et pénale, ainsi qu'en
-matière administrative de recours, sont fixés conformément au présent tarif.
+Article premier Les frais, les émoluments de chancellerie et les dépens en
+matière civile, pénale ainsi qu'en matière administrative de recours, sont fixés
+conformément au présent arrêté.
 
-Dévolution
+Comptabilisation
+et versement
 
-Art. 2 Toutes les sommes perçues par les services de l'Etat, en application
-du présent tarif, doivent être comptabilisées et versées à la caisse de l'Etat,
-conformément aux directives élaborées par le Département de la justice, de la
-sécurité et des finances.
-
-Frais de procédure Art. 3
-
-Les frais de procédure comprennent:
-
-a) les émoluments;
-b) les débours.
-Emoluments
-
-Art. 4 Les émoluments représentent une contribution que le justiciable paie
-pour l'intervention de l'autorité.
-
-Débours
-
-Art. 5 Les débours comprennent toutes les sommes avancées ou à payer par
-l'Etat au cours de la procédure ou en rapport avec elle, notamment les
-honoraires des experts, les indemnités versées aux témoins, interprètes,
-traducteurs ainsi que les frais de déplacements.
+Art. 2 Toutes les sommes perçues par les autorités en application du présent
+arrêté doivent être comptabilisées et versées à la caisse de l'Etat,
+conformément aux directives élaborées par le département en charge des
+finances.
 
 Autorité
 compétente
 
-Art. 6 Les frais sont arrêtés par l'autorité saisie de la cause.
+Art. 3 Les frais, les émoluments de chancellerie et les dépens sont arrêtés
+par l'autorité saisie de la cause.
 
 Liste de frais
 
-Art. 7 1Les frais avancés en cours de procédure sont comptabilisés et, en
-règle générale, portés sur une liste de frais jointe au dossier.
+Art. 4 Les frais avancés en cours de procédure sont comptabilisés et portés
+sur une liste de frais jointe au dossier.
+
+Perception
+
+Art. 5 1En matière civile, les frais et les émoluments de chancellerie sont
+perçus par le greffe.
+2
+
+En matière pénale, ils sont perçus par le service de la justice.
+
+3
+
+En matière administrative, ils sont perçus:
+
+a) pour les décisions rendues par la Cour de droit public, par le greffe;
+b) pour les décisions rendues par d'autres autorités cantonales, par le service
+désigné par le Conseil d'Etat.
+
 o
 
-FO 2009 N 51
+FO 2010 N 51
 1)
-RSN 251.1
-2)
-RSN 322.0
-3)
-RSN 152.130
+RSN 164.1
 
 1
 
 164.11
+Evaluation des
+frais
+
+Art. 6 1Lorsque le présent tarif laisse une marge d'appréciation à l'autorité,
+celle-ci fixe les frais à raison de sa mise à contribution, de l'importance de la
+cause et de ses difficultés.
 2
 
-En matière pénale, lorsqu'une autorité judiciaire se dessaisit d'une affaire
-sans mettre fin à la cause par sa décision, elle établit et signe une liste de frais
-où elle inscrit notamment l'émolument qu'elle propose pour la phase de la
-procédure au cours de laquelle elle a instrumenté. L'autorité judiciaire
-compétente pour arrêter les frais est tenue de fixer un émolument pour
-chacune des phases de la procédure, en s'inspirant des propositions des
-autorités qui ont instrumenté avant elle.
-Perception
+L'autorité tient compte notamment du fait qu'elle a dû ou non motiver sa
+décision par écrit.
 
-Art. 8 Les frais sont perçus:
-1. en matière civile, par le greffe;
-2. en matière pénale, par le service de la justice;
-3. en matière administrative:
-a) pour les décisions rendues par le Tribunal administratif, par son greffe;
-b) pour les décisions rendues par d'autres autorités cantonales, par le
-service de la justice;
-c) pour les autres décisions administratives, par le service que désigne la
-collectivité de droit public ou de droit privé en cause.
+Augmentation des
+frais
+
+Art. 7 Les frais peuvent être augmentés jusqu'au double lorsque la cause
+présente des difficultés particulières.
+
+Réduction ou
+renonciation aux
+frais
+
+Art. 8 1En cas de désistement, de retrait, de retrait du recours, de jugement
+par défaut, de transaction, d'irrecevabilité et, d'une manière générale, lorsque
+la cause ne se termine pas par un jugement ou une décision au fond, les frais
+peuvent être réduits en conséquence.
+2
+
+A titre exceptionnel, il peut être renoncé aux frais.
 
 Remise des frais
 
-Art. 9 1Les frais de procédure peuvent être remis, en tout et en partie, lorsque
-l'équité ou l'opportunité l'exige, notamment lorsqu'une procédure est annulée
-ensuite d'une erreur dont les parties ne sont pas responsables.
-2
+Art. 9 1Les frais peuvent être remis, en tout ou en partie, lorsque l'équité ou
+l'opportunité l'exige.
+2La remise est de la compétence de l'autorité saisie de la cause.
+3
 
-La remise est de la compétence de l'autorité saisie de la cause ou du
-Département de la justice, de la sécurité et des finances lorsque l'autorité en
-est dessaisie.
+Si l'autorité est dessaisie, la remise est de la compétence du département en
+charge des finances.
+Voies de droit
 
-Recours
-
-Art. 10 1En matière civile et administrative, les dispositions régissant le
-recours de droit cantonal au fond sont applicables par analogie aux recours
-relatifs à l'application du présent tarif.
-2
-
-En matière pénale, est ouvert le recours à la Chambre d'accusation (art. 88
-CPP).
+Art. 10 En matière de frais et d'émoluments de chancellerie, les voies de droit
+sont celles qui régissent la procédure au fond.
 
 TITRE II
-Emoluments de décision
+Procédure civile
 CHAPITRE PREMIER
-Dispositions communes
-Evaluation de
-l'émolument
+Emolument forfaitaire de conciliation
+Selon la valeur
+litigieuse
 
-Art. 11 Lorsque le présent tarif laisse une marge d'appréciation à l'autorité,
-celle-ci fixe l'émolument à raison de sa mise à contribution, de l'importance de
-la cause et de ses difficultés.
+Art. 11 L'émolument forfaitaire de conciliation est fixé selon le tarif suivant:
+si la valeur litigieuse est:
+Fr.
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-Réduction de
-l'émolument
-
-Art. 12 L'émolument peut être réduit en cas de retrait de la demande ou du
-recours, de désistement, l'acquiescement, de transaction et, d'une manière
-générale, toutes les fois qu'une cause n'aboutit pas à un jugement ou à une
-décision au fond.
+En cas de
+proposition de
+jugement (art. 210
+CPC) et de
+décision (art. 212
+CPC)
 
 2
 
-164.11
-Augmentation de
-l'émolument
+inférieure à
+de
+de
+de
+de
+de
+de
+de
+en dessus de
 
-Art. 13 L'émolument maximum peut être doublé lorsque la cause présente
-des difficultés particulières ou lorsqu'une partie est téméraire ou use de
-procédés de mauvaise foi.
+8.000.–
+8.001.–
+30.001.–
+50.001.–
+100.001.–
+200.001.–
+500.001.–
+1.000.001.–
+2.000.000.–
+
+Fr.
+à
+à
+à
+à
+à
+à
+à
+
+30.000,–
+50.000.–
+100.000.–
+200.000.–
+500.000.–
+1.000.000.–
+2.000.000.–
+
+Fr.
+
+de
+de
+de
+de
+de
+
+600.–
+900.–
+1.200.–
+1.900.–
+3.000.–
+3‰
+
+Fr.
+forfait
+forfait
+forfait
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+maximum
+
+200.–
+400.–
+500.–
+800.–
+1.100.–
+1.800.–
+2.900.–
+5.000.–
+15.000.–
+
+Art. 12 1Dans les cas où elle soumet aux parties une proposition de jugement
+au sens de l'article 210, alinéa 1, lettre c, CPC, la Chambre de conciliation peut
+augmenter l'émolument forfaitaire de conciliation jusqu'à 400 francs.
+2
+
+Il en est de même lorsque la Chambre de conciliation statue au fond au sens
+de l'article 212 CPC.
+
+164.11
+Audiences
+supplémentaires
+(art. 203, al. 4
+CPC)
+
+Art. 13 1Lorsque la Chambre de conciliation tient des audiences de
+conciliation supplémentaires, un émolument forfaitaire additionnel est dû pour
+chaque audience.
+2
+
+Cet émolument est équivalent au plus à la moitié de l'émolument prévu pour
+l'audience de conciliation selon l'article 11.
+
+Exhaustivité
+
+Art. 14 Les émoluments prévus aux articles précédents couvrent l'ensemble
+des opérations menées par la Chambre de conciliation.
 
 CHAPITRE 2
-En matière administrative
-Tribunal
-administratif et
-Conseil d'Etat
+Emolument forfaitaire de décision
+Selon la valeur
+litigieuse
 
-Art. 14 1Devant le Tribunal administratif, le Conseil d’Etat et les autres
-autorités, en règle générale, l'émolument de décision n'excède pas 6000
+Art. 15 L'émolument forfaitaire de décision est fixé selon le tarif suivant:
+si la valeur litigieuse est:
+Fr.
+–
+–
+–
+–
+–
+
+Droit de la famille
+1. Principe
+
+inférieure à
+de
+de
+de
+en dessus de
+
+8.000.–
+8.001.–
+30.001.–
+100.001.–
+1.000.000.–
+
+Fr.
+à
+à
+à
+
+de
+30.000.– de
+100.000.– de
+1.000.000.– de
+
+Fr.
+400.–
+400.–
+3.000.–
+5.000.–
+3%
+
+Fr.
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+
+800.–
+3.000.–
+5.000.–
+30.000.–
+
+Art. 16 1Pour les causes relevant du droit de la famille au sens des titres III à
+XII du code civil, l'émolument est fixé en fonction du revenu et de la fortune
+des parties.
+2
+
+Le revenu et la fortune sont le revenu et la fortune nets déterminants pour le
+taux retenus par la dernière taxation entrée en force au titre de l'impôt direct
+cantonal, auxquels s'ajoutent les ressources que les parties reçoivent de tiers
+pour subvenir à leur entretien.
+
+3
+
+Le juge tient compte des variations du revenu et de la fortune nets intervenus
+depuis lors.
+
+2. Calcul de
+l'émolument
+
+Art. 17 1L'émolument est de 1% à 3% du revenu et de 1‰ à 3‰ de la fortune
+des parties.
+2
+
+En cas de divorce sur requête commune, l'émolument s'élève à 1% du revenu
+et à 1‰ de la fortune des parties.
+
+3
+
+L'émolument est au minimum de 500 francs.
+
+CHAPITRE 3
+Frais d'administration des preuves
+Principe
+
+Art. 18 1Les frais d'administration des preuves correspondent aux frais
+effectifs engagés.
+2
+
+Si ces frais n'excèdent pas 200 francs, ils peuvent être remplacés par un
+montant forfaitaire.
+
+Indemnisation des
+tiers (art. 160 al. 3
+CPC)
+
+Art. 19 1Le tiers appelé à témoigner ou à collaborer à l'administration des
+preuves reçoit, à titre d'indemnité équitable:
+
+3
+
+164.11
+a) un montant de vingt francs par heure consacrée à cette activité;
+b) une indemnité correspondant aux frais de transport effectifs, cette indemnité
+ne pouvant toutefois excéder le prix d'un billet de deuxième classe, double
+course, pour l'utilisation des services d'une entreprise publique de
+transports de la station la plus rapprochée de son domicile ou de son lieu de
+travail jusqu'au lieu où siège l'autorité.
+2Si
+
+l'indemnité ne couvre pas la perte de gain résultant de l'intervention du
+tiers, s'il est retenu plus d'un jour ou si sa participation entraîne pour lui des
+frais spéciaux extraordinaires, l'indemnité due selon l'alinéa précédent peut
+être augmentée en tenant compte des particularités de la cause.
+
+Experts (art. 184
+al. 3 CPC)
+
+Art. 20 La rémunération de l'expert est fixée en fonction de l'importance et de
+la difficulté du travail, sur proposition préalable de l'expert.
+
+CHAPITRE 4
+Frais de traduction – frais de représentation de l'enfant
+Rémunération (art. Art. 21 La rémunération des traducteurs et des interprètes, ainsi que celle du
+95 CPC)
+curateur de l'enfant ou de son représentant est fixée en fonction de
+
+l'importance et de la difficulté du travail, sur proposition préalable de leur part.
+
+CHAPITRE 5
+Emoluments particuliers
+Sentence arbitrale
+(art. 386 CPC)
+
+Art. 22
 francs.
+
+1
+
+L'émolument pour le dépôt d'une sentence arbitrale est de 400
+
+2
+
+L'émolument pour l'attestation du caractère exécutoire d'une sentence
+arbitrale est de 200 francs.
+
+Juridiction
+gracieuse
+
+Art. 23 Les décisions prises en juridiction gracieuse sont soumises aux
+émoluments suivants:
+a) mise à ban
+b) légalisation par le juge
+
+20 francs par signature
+
+c) pour un dépôt d'argent, de titres ou
+autres valeurs, par année
+
+1‰ de la valeur du dépôt, mais au
+moins 200 francs
+
+d) pour toute autre mesure destinée à
+assurer la dévolution d'une
+hérédité (notamment procès-verbal
+d'un testament oral, apposition ou
+levée de scellés, inventaire,
+administration d'office ou
+liquidation officielle, désignation
+d'un représentant de la
+communauté héréditaire), par
+décision ou mesure
+
+jusqu'à 10.000 francs
+
+e) pour la liquidation officielle d'une
+succession
+f) pour toute autre opération
+4
+
+entre 200 et 5.000 francs
+
+selon l'article 15
+
+164.11
+effectuée ou décision prise par un
+juge dans une procédure
+gracieuse
+Enchères
+publiques
+
+Art. 24
+
+jusqu'à 10.000 francs
+
+1Pour les enchères publiques, il est dû un émolument de:
+
+a) 3% de la valeur des objets criés s'il s'agit de meubles;
+b) 3‰ de cette valeur s'il s'agit d'immeubles.
+2L'émolument est calculé:
+
+a) sur le prix de vente, lorsque la chose est adjugée au plus haut enchérisseur;
+b) sur l'enchère la plus haute dans les autres cas, même si la chose est retirée
+après coup par l'exposant.
+3L'émolument
+
+est d'au moins 200 francs l'heure de séance, les fractions
+d'heures comptant pour une heure entière.
+
+4Lorsque le Tribunal civil autorise la vente aux enchères d'objets mobiliers par
+
+une autre personne que le greffier, il est dû un émolument de décision de 100
+à 1000 francs, selon l'importance de la vente.
+Devant le Tribunal
+cantonal
+
+Art. 25 L'émolument dû pour les procédures menées devant le Tribunal
+cantonal est fixé selon les mêmes règles que celles applicables devant le
+Tribunal d'instance.
+
+TITRE III
+Procédure pénale
+CHAPITRE PREMIER
+Débours
+Débours
+
+Art. 26
+
+1
+
+Les débours correspondent aux frais effectifs engagés.
+
+2
+
+Dans les cas simples, les frais de port et de téléphone peuvent être compris
+dans l'émolument.
+
+CHAPITRE 2
+Emoluments
+Ministère public
+
+Art. 27 Les causes traitées par le ministère public donnent lieu à la
+perception des émoluments suivants:
+a) pour la procédure de conciliation: de 50 à 1.000 francs;
+b) pour la procédure d'instruction, la procédure de l'ordonnance pénale et les
+autres procédures: de 100 à 10.000 francs.
+
+Tribunal pénal des
+mineurs
+
+Art. 28 Les causes traitées par le Tribunal pénal des mineurs donnent lieu à
+la perception de l'émolument suivant:
+a) pour l'instruction de la cause et le jugement par le juge des mineurs: de 50
+à 1.000 francs;
+b) pour la procédure devant le Tribunal des mineurs: de 100 à 2.000 francs.
+
+Tribunal de police
+
+Art. 29 Les causes traitées par le Tribunal de police donnent lieu à la
+perception d'un émolument de 100 à 10.000 francs.
+
+5
+
+164.11
+Tribunal criminel
+
+Art. 30 Les causes traitées par le Tribunal criminel donnent lieu à la
+perception d'un émolument de 800 à 15.000 francs.
+
+Tribunal des
+mesures de
+contrainte
+
+Art. 31 Les causes traitées par le Tribunal des mesures de contrainte
+donnent lieu à la perception d'un émolument de 100 à 2.000 francs.
+
+Cour des mesures
+de protection de
+l'enfant et de
+l'adulte
+
+Art. 32 Les recours et les appels traités par la Cour des mesures de
+protection de l'enfant et de l'adulte donnent lieu à la perception d'un
+émolument de 100 à 2.000 francs.
+
+Autorité de recours Art. 33 Les recours traités par l'Autorité de recours en matière
+en matière pénale donnent lieu à la perception d'un émolument de 100 à 3.000 francs.
+Cour pénale
+
+pénale
+
+Art. 34 Les causes traitées par la Cour pénale donnent lieu à la perception de
+l'émolument suivant:
+a) pour les appels: de 100 à 15.000 francs;
+b) pour les demandes de révision: de 200 à 2.000 francs.
+
+Pluralité de
+prévenus
+
+Art. 35 Lorsque plusieurs prévenus sont impliqués dans la même cause,
+l'émolument peut être augmenté en proportion.
+
+Frais
+d'administration
+des preuves
+
+Art. 36 Les dispositions de la présente loi relatives aux frais d'administration
+des preuves et aux frais de traduction en procédure civile sont applicables en
+procédure pénale.
+
+Liste de frais
+
+Art. 37 Lorsqu'une autorité se dessaisit d'une affaire sans mettre fin à la
+cause par sa décision, elle établit et signe une liste de frais où elle inscrit
+notamment l'émolument qu'elle propose pour la phase de la procédure au
+cours de laquelle elle a instrumenté. L'autorité judiciaire compétente pour
+arrêter les frais est tenue de fixer un émolument pour chacune des phases de
+la procédure, en s'inspirant des propositions des autorités qui ont instrumenté
+avant elle.
+
+TITRE IV
+Procédure administrative
+CHAPITRE PREMIER
+Frais
+Emolument de
+décision
+
+Art. 38 1Devant le Tribunal cantonal, le Conseil d'Etat et les autres autorités,
+l'émolument de décision n'excède pas 6.000 francs.
 2
 
 Il peut être porté jusqu'à 15.000 francs dans les contestations de nature
@@ -168,726 +596,319 @@ pécuniaire.
 
 Interprétation
 
-Art. 15 1Lorsqu'elle est admise, la demande en interprétation d'une décision
+Art. 39 1Lorsqu'elle est admise, la demande en interprétation d'une décision
 est gratuite.
-2
+2Lorsqu'elle est rejetée, le présent tarif s'applique.
 
-Lorsqu'elle est rejetée, le présent tarif s'applique.
+6
 
+164.11
 Révision et
 reconsidération
 
-Art. 16 L’article 14 s'applique par analogie à la révision ou à la
+Art. 40 L’article 38 s'applique par analogie à la révision ou à la
 reconsidération d'une décision rendue sur recours.
 
 Action de droit
 administratif
 
-Art. 17 Les règles valables en matière civile s'appliquent par analogie à
-l'action de droit administratif.
-
-CHAPITRE 3
-En matière civile
-Montant litigieux
-
-Art. 18 1Pour toute cause présentant une valeur litigieuse, l'émolument est,
-sous réserve des exceptions résultant des dispositions suivantes, de 5 à 10%
-de cette valeur, mais au minimum de 400 francs.
-2
-
-Pour la partie de la valeur litigieuse comprise entre 8000 et 100.000 francs,
-l'émolument est de 3 à 5%; pour la partie comprise entre 100.000 et 1 million, il
-est de 2 à 3%; pour la partie excédant 1 million, il est de 0,5 à 1.5%.
-3
-
-En cas de jugement oral, l'émolument est de 3 à 6% de la valeur litigieuse,
-mais au minimum de 200 francs. Si le jugement doit ensuite être motivé par
-écrit, il est dû un émolument supplémentaire de 2 à 4%, mais au minimum de
-200 francs.
-
-Cas particuliers
-
-Art. 19 1La valeur litigieuse est déterminée par le montant de la demande
-reconventionnelle si ce montant excède celui de la demande principale.
-2
-
-Si l'objet de la demande est un droit incorporel ou une chose d'une autre
-nature qu'une somme d'argent, le tribunal l'apprécie et l'émolument est fixé en
-conséquence.
-Droit de la famille
-
-Art. 20 1Pour les causes relevant du droit de la famille, l'émolument est fixé
-en fonction du revenu annuel total des parties et de leur fortune.
-2
-
-La fortune et le revenu effectifs (avant déduction sociales), retenus lors de la
-dernière taxation au titre de l'impôt direct cantonal au moment du dépôt de la
-demande au greffe, sont déterminants, sous réserve des preuves administrées
-3
-
-164.11
-en procédure, les libéralités que les parties capables de travailler reçoivent de
-leurs proches ou de tiers pour subvenir à leur entretien étant toutefois ajoutées
-au revenu.
-3
-
-Un montant de 3000 francs est déduit du revenu pour chaque enfant à charge
-et pour chaque personne incapable de gagner sa vie à l'entretien de laquelle la
-partie pourvoit, à l'exception de son conjoint.
-
-4
-
-L'émolument est de 1% à 3% du revenu et de 1‰ à 3‰ de la fortune des
-parties. Il est au minimum de 500 francs.
-5
-
-En cas de divorce sur requête commune, l’émolument s’élève en principe à
-1% du revenu et 1‰ de la fortune des parties, mais il ne peut être inférieur à
-0,75% du revenu ni supérieur à 2% du revenu des parties. Il est au minimum
-de 400 francs.
-
-Procédure
-contentieuse
-
-Art. 21
-
-1
-
-En dérogation aux articles 18 à 20, l'émolument dû est le suivant:
-
-a) pour une audience de conciliation .....
-
-Fr. 200.–
-
-à
-
-Fr.
-
-500.–
-
-b) pour une ordonnance rendue avant
-l'introduction
-d'une
-demande
-principale et concernant les mesures
-provisoires ou une preuve à futur ......
-
-Fr. 300.–
-
-à
-
-Fr.
-
-3000.–
-
-c) pour une ordonnance de mesures
-protectrices de l'union conjugale
-selon la difficulté de la cause et la
-situation économique des parties ......
-
-Fr. 300.–
-
-à
-
-Fr.
-
-1500.–
-
-d) pour tout autre cause instruite selon
-les règles de la procédure sommaire
-et pour celles portant sur les baux
-d'habitation
-et
-de
-locaux
-commerciaux selon la difficulté de la
-cause et les montants en litige ..........
-
-Fr. 200.–
-
-à
-
-Fr.
-
-3000.–
-
-e) pour une cause jugée à nouveau par
-un tribunal de district ensuite de
-renvoi par la Cour de cassation civile
-
-Fr. 200.–
-
-à
-
-Fr.
-
-1000.–
-
-f) pour une opération effectuée ou une
-ordonnance rendue à l'occasion d'un
-arbitrage ...........................................
-
-Fr. 400.–
-
-à
-
-Fr.
-
-4000.–
-
-g) pour l'exécution d'une commission
-rogatoire, sauf lorsqu'il convient
-d'accorder la gratuité aux cantons et
-aux Etats étrangers qui assurent la
-réciprocité..........................................
-
-Fr. 200.–
-
-à
-
-Fr.
-
-1000.–
-
-h) pour une décision rendue sur
-demande d'exequatur ou d'exécution
-forcée ...............................................
-
-Fr. 200.–
-
-à
-
-Fr.
-
-2000.–
-
-i) pour une demande en révision .........
-
-Fr. 200.–
-
-à
-
-Fr.
-
-2000.–
-
-j) pour une demande en interprétation
-de jugement ......................................
-
-Fr. 200.–
-
-à
-
-Fr.
-
-1000.–
-
-aucun émolument n'étant perçu si la demande est fondée.
-
-4
-
-164.11
-2
-
-Un émolument est dû même en cas de retrait de la demande ou de la requête.
-
-Extension à
-d'autres
-procédures
-
-Art. 22 Les dispositions qui précèdent s'appliquent par analogie dans les cas
-où, la procédure étant en principe gratuite, le juge peut néanmoins mettre des
-frais à la charge du plaideur défaillant, téméraire ou qui use de procédés de
-mauvaise foi, notamment en matière de juridiction des prud'hommes, ou
-devant l'autorité régionale de conciliation en matière de bail à loyer ou de bail à
-ferme.
-
-Procédure
-gracieuse
-
-Art. 23 Sont dus les émoluments suivants:
-a) pour une permission de mise à ban ..
-
-Fr. 150.–
-
-par immeuble
-mis à ban
-
-b) pour une légalisation par le président
-du tribunal ........................................
-
-Fr.
-
-par signature
-
-c) pour un dépôt d'argent, de titres ou
-autres valeurs, par année ..................
-
-1‰ de la valeur du dépôt,
-mais au moins Fr. 200.–
-
-d) pour le dépôt d'un testament .............
-
-Fr. 100.–
-
-e) pour toute autre mesure destinée à
-assurer la dévolution d'une hérédité
-(procès-verbal d'un testament oral,
-ouverture d'un testament, apposition
-ou levée de scellés, inventaire,
-administration d'office ou liquidation
-officielle,
-désignation
-d'un
-représentant de la communauté
-héréditaire, etc.)
-par vacation ......................................
-
-Fr. 100.–
-
-à
-
-Fr.
-
-1000.–
-
-f) pour
-l'administration
-d'une
-succession faisant l'objet d'un
-bénéfice d'inventaire ou d'une
-liquidation officielle ...........................
-
-Fr. 200.–
-
-à
-
-Fr.
-
-2000.–
-
-g) pour la délivrance d'un certificat
-d'hérédité ..........................................
-
-Enchères
-
-20.–
-
-2‰ de l'actif net de la
-succession, mais au moins
-Fr. 200.– et au plus Fr. 2000.–
-
-h) pour l'enregistrement d'un certificat
-d'hérédité ..........................................
-
-Fr.
-
-i) pour toute autre opération effectuée
-ou décision prise par un juge dans
-une procédure non contentieuse ......
-
-Fr. 200.–
-
-Art. 24
-
-20.–
-
-à
-
-Fr.
-
-2000.–
-
-1
-
-Pour les enchères publiques, il est payé un émolument de:
-
-a) 3% de la valeur des objets criés s'il s'agit de meubles, l'émolument étant
-réduit de moitié s'il s'agit d'enchères agricoles;
-b) 3‰ de cette valeur s'il s'agit d'immeubles.
-
-5
-
-164.11
-2
-
-L'émolument est calculé:
-
-– sur le prix de vente, lorsque la chose est adjugée au plus haut enchérisseur;
-– sur l'enchère la plus haute dans les autres cas, même si la chose est retirée
-après coup par l'exposant.
-3
-
-L'émolument est d'au moins 200 francs l'heure de séance, les fractions
-d'heures comptant pour une heure entière.
-
-4
-
-Lorsque le président du tribunal de district autorise la vente aux enchères
-d'objets mobiliers par une autre personne que le greffier, il est dû un
-émolument de décision de 100 à 1000 francs, selon l'importance de la vente.
-
-Recours
-
-Autorité tutélaire
-
-Art. 25 L'émolument dû est le suivant:
-a) en cas d'appel ..................................
-
-Fr. 400.–
-
-à
-
-Fr.
-
-5000.–
-
-b) pour une procédure de recours en
-cassation ..........................................
-
-Fr. 300.–
-
-à
-
-Fr.
-
-5000.–
-
-c) pour une procédure de recours en
-nullité ou en révision de jugement
-arbitral ..............................................
-
-Fr. 400.–
-
-à
-
-Fr.
-
-5000.–
-
-Art. 26 1Pour toute séance, décision ou opération, il est dû un émolument de
-100 à 2000 francs.
-2
-
-Aucun émolument n'est dû si le pupille a moins de 20.000 francs de fortune
-ou moins de 40.000 francs de revenu.
-
-Autorité tutélaire
-de surveillance
-
-Art. 27
-
-1
-
-Pour chaque décision, il est dû un émolument de 200 à 2000 francs.
-
-2
-
-Il y a lieu à dispense d'émoluments dans les mêmes éventualités qu'à l'article
-précédent.
-
-CHAPITRE 4
-En matière pénale
-Emolument
-
-Art. 28
-
-1
-
-Il est dû un émolument de:
-
-1. pour un mandat de répression ou une
-ordonnance pénale ...........................
-
-Fr.
-
-50.–
-
-à
-
-Fr.
-
-1000.–
-
-2. pour une ordonnance du ministère
-public contre laquelle une partie peut
-recourir .............................................
-
-Fr.
-
-50.–
-
-à
-
-Fr.
-
-1000.–
-
-3. pour instruction:
-a) dans les causes de police,
-correctionnelles et relevant de la
-Cour d’assises ainsi que du
-Tribunal pénal économique...........
-
-Fr. 400.–
-
-à
-
-Fr. 10.000.–
-
-Fr.
-
-à
-
-Fr.
-
-b) dans les causes confiées au juge
-d'instruction par la Cour de
-cassation pénale ..........................
-
-6
-
-50.–
-
-500.–
-
-164.11
-4. pour la procédure devant la Chambre
-d'accusation, lorsque la loi ne déclare
-pas la procédure gratuite ..................
-
-Fr. 200.–
-
-à
-
-Fr.
-
-2000.–
-
-5. pour la procédure préparatoire aux
-débats et le jugement:
-a) dans les causes de police ............
-
-Fr. 100.–
-
-à
-
-Fr.
-
-2000.–
-
-b) dans les causes correctionnelles .
-
-Fr. 400.–
-
-à
-
-Fr. 10.000.–
-
-c) dans les causes relevant de la
-Cour d'assises .............................
-
-Fr. 800.–
-
-à
-
-Fr. 10.000.–
-
-6. pour la procédure devant la Cour de
-cassation pénale:
-a) en cas de pourvoi en cassation ....
-
-Fr. 200.–
-
-à
-
-Fr.
-
-3000.–
-
-b) en cas de pourvoi en révision .......
-
-Fr. 200.–
-
-à
-
-Fr.
-
-2000.–
-
-c) pour une décision présidentielle et
-pour toute autre décision ..............
-
-Fr. 100.–
-
-à
-
-Fr.
-
-400.–
-
-Fr.
-
-à
-
-Fr.
-
-500.–
-
-7. pour les décisions postérieures au
-jugement:
-a) par le président de l'autorité
-judiciaire qui a statué en la cause .
-
-50.–
-
-2
-
-Lorsque plusieurs prévenus sont impliqués dans la même cause l'émolument
-peut être augmenté en proportion.
-
-TITRE III
+Art. 41 Les dispositions de la présente loi applicables à la procédure civile
+sont applicables à l'action de droit administratif.
+
+CHAPITRE 2
+Débours
+Art. 42 Les frais de ports, d'expédition et de téléphone sont calculés
+forfaitairement à raison de 10% de l'émolument arrêté.
+2Les autres débours sont comptés à raison des dépenses effectives.
+
+TITRE V
 Emoluments de chancellerie
-Extrait
+Pages
+dactylographiées
+et photocopies
+
+Art. 43 1Pour tout avis, attestations, copie, extrait ou expédition, exécuté ou
+rédigé après la clôture d'une procédure, il est dû un émolument de 20 francs
+par page dactylographiée.
+2
+
+Pour toute photocopie, il est dû un émolument de 1 franc.
 
 Recherche
 
-Art. 29 Pour tout avis, attestation, copie, extrait, expédition, exécuté ou
-rédigé après la clôture d'une procédure, il est dû:
-a) par page dactylographiée .................
+Art. 44 Pour toute recherche conduisant à la remise d'un document, effectuée
+hors procès par un membre du personnel judiciaire, il est dû un émolument de
+chancellerie de 80 francs par heure.
 
-Fr.
+Visas et
+légalisations
 
-10.—
+Art. 45 1Pour un visa ou une légalisation, il est perçu un émolument de 20
+francs par pièce présentée ou signature légalisée.
+2
 
-b) par photocopie ..................................
+L'émolument comprend les débours.
 
-Fr.
-Fr.
+TITRE V bis2)
+Exonération de droit cantonal
+Droit du bail
 
-1.— jusqu'à la 5e, puis
-0.50 pour les suivantes
+Art. 45a3) En matière de bail à loyer portant sur des habitations, il n'est perçu
+ni frais judiciaires ni émoluments de chancellerie pour les litiges portant sur
+des locaux d'habitation, lorsque ceux-ci – de par leur objet ou leur montant sont soumis à la procédure simplifiée.
 
-Art. 30 Pour toute recherche effectuée hors procès par un fonctionnaire et
-occasionnant plus d'un quart d'heure de travail, il est dû un émolument de
-chancellerie de 40 francs par heure ou fraction d'heure.
+Témérité
 
-TITRE IV
-Débours
-Imputations
-internes
+Art. 45b4) L'article 115 CPC est applicable en cas de témérité.
 
-Art. 31 Les frais facturés par les services de l'administration cantonale sont
-comptés parmi les débours.
+TITRE VI
+Assistance judiciaire et défenseur d'office: Rémunération
+Tarif horaire
 
-Témoins
+Art. 46 1La rémunération du défenseur d'office, du conseil juridique gratuit, du
+conseil juridique commis d'office ou de l'avocat chargé du mandat d'assistance
 
-Art. 32
+2)
+3)
+4)
 
-1
+er
 
-Tout témoin reçoit:
-
-a) une indemnité de 20 francs par heure que sa comparution lui fait perdre, les
-fractions d'heure comptant pour une heure entière;
+Introduit par A du 2 février 2011 (FO 2011 N° 5) av ec effet rétroactif au 1 janvier 2011
+er
+Introduit par A du 2 février 2011 (FO 2011 N° 5) av ec effet rétroactif au 1 janvier 2011
+er
+Introduit par A du 2 février 2011 (FO 2011 N° 5) av ec effet rétroactif au 1 janvier 2011
 
 7
 
 164.11
-b) une indemnité correspondant aux frais de transport effectifs, cette indemnité
-ne pouvant toutefois excéder le prix d'un billet de deuxième classe, double
-course, pour l'utilisation des services d'une entreprise publique de
-transports de la station la plus rapprochée du domicile ou du lieu de travail
-jusqu'au lieu où siège l'autorité.
+(ci-après: défenseur d'office) est calculée à 180 francs de l'heure, taxe sur la
+valeur ajoutée (TVA) non comprise.
 2
 
-Si l'indemnité ne couvre pas la perte de gains effective que cause sa
-comparution au témoin, lorsqu'il est retenu plus d'un jour ou que son audition
-entraîne pour lui des frais spéciaux extraordinaires, l'indemnité due à l'alinéa
-précédent est augmentée d'une manière équitable. L'autorité saisie, son
-président ou le juge instructeur fixe souverainement le montant de cette
-indemnité.
+L'autorité saisie peut appliquer un tarif horaire inférieur à la rémunération du
+conseil juridique gratuit, lorsque les circonstances et l'équité l'exigent.
+Frais de
+déplacement
 
-Experts,
-traducteurs et
-interprètes
-
-Art. 33 1Les honoraires des experts, traducteurs et interprètes sont fixés en
-fonction de l'importance et de la difficulté du travail.
+Art. 47 1Le frais de déplacement effectifs du défenseur d'office sont
+remboursés.
 2
 
-Si des experts, traducteurs et interprètes sont appelés à fonctionner hors de la
-commune de leur domicile ou du lieu de leur travail, ils sont indemnisés en
-outre, pour leur frais de transport et de déplacement, de la même manière que
-les magistrats et les fonctionnaires de l'Etat.
-
-Frais de transport
-non remboursés
-
-Art. 34 Les témoins, experts, traducteurs et interprètes n'ont pas droit au
-montant du prix du transport s'ils sont au bénéfice d'un permis de libre
-parcours ou d'un abonnement payé par l'Etat.
+En cas d'utilisation d'un véhicule automobile, les frais sont calculés selon
+l'indemnité kilométrique fixée par le Conseil d'Etat.
 
 Autres frais
 
-Art. 35 1Les frais de ports, d'expédition et de téléphone sont calculés
-forfaitairement à raison de:
-a) 10% de l'émolument arrêté, s'il s'agit d'une cause instruite devant le
-Tribunal cantonal, l'une de ses cours ou une autorité administrative de
-recours;
-b) 15% de cet émolument dans les autres cas.
-2
+Art. 48 1Les frais de ports, de copies et de téléphone sont calculés selon les
+frais effectifs ou forfaitairement à raison de 10% de la rémunération.
 
-Si l'émolument arrêté ne dépasse pas 400 francs, les frais sont calculés
-forfaitairement à raison de 20% de cet émolument.
+TITRE VII
+Dépens
+CHAPITRE PREMIER
+En matière civile
+Honoraires
+1. Principe
 
-3
-
-Dans les cas prévus aux articles 23, 24, 29 et 30, ces frais sont compris dans
-l'émolument.
-
-4
-
-Dans le cas prévu à l'article 28, chiffre 1, les frais de ports sont calculés à
-raison de la dépense effective.
-5
-
-Les autres débours sont comptés à raison des dépenses effective.
-
-Exonération
-
-Art. 36 En matière pénale, aucun débours n'est dû si aucune partie n'est
-condamnée aux frais.
-
-TITRE V
-Dispositions finales
-Abrogation
-
-Art. 37 L'arrêté concernant le tarif des frais de procédure, du 10 août 1983,
-est abrogé4).
-
-4)
-
-8
-
-RLN IX 345
-
-164.11
-Entrée en vigueur
-
-Art. 38
+Art. 49
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2010.
+Les honoraires sont proportionnés à la valeur litigieuse.
 
 2
 
-Il est applicable à toute cause pendante à cette date.
+Ils sont fixés dans les limites prévues au présent tarif, en fonction du temps
+nécessaire à la cause, de sa nature, de son importance, de sa difficulté, du
+résultat obtenu ainsi que de la responsabilité encourue par le représentant.
 
+2. Tarif
+
+Art. 50 Les honoraires, taxe sur la valeur ajoutée (TVA) non comprise, sont
+fixés selon le tarif suivant:
+si la valeur litigieuse est:
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+3. Droit de la
+famille
+
+inférieure à
+de
+de
+de
+de
+de
+de
+de
+en dessus de
+
+Fr.
+8.000.–
+8.001.–
+20.001.–
+50.001.–
+100.001.–
+200.001.–
+500.001.–
+1.000.001.–
+2.000.000.–
+
+Fr.
+à
+à
+à
+à
+à
+à
+à
+
+20.000,–
+50.000.–
+100.000.–
+200.000.–
+500.000.–
+1.000.000.–
+2.000.000.–
+
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+
+Fr.
+2.500.–
+5.000.–
+10.000.–
+15.000.–
+25.000.–
+35.000.–
+45.000.–
+55.000.–
+3%
+
+Art. 51 Pour les causes relevant du droit de la famille au sens des titres III à
+XII du code civil, les honoraires sont fixés à 15.000 francs au plus, taxe sur la
+valeur ajoutée (TVA) non comprise.
+2
+
+Toutefois, si des intérêts patrimoniaux importants sont en jeu, l'autorité saisie
+les apprécie et les honoraires sont alors fixés en application de l'article 49.
+
+Majoration et
+minoration
+
+8
+
+Art. 52 1Dans les causes qui ont nécessité un travail particulier, notamment
+lorsque les moyens de preuve ont été longs et difficiles à réunir ou à
+coordonner, que le dossier a pris une ampleur considérable, que les questions
+
+164.11
+de fait ou de droit ont été spécialement compliquées, que le représentant
+assiste plusieurs parties ou que son client est opposé à plusieurs parties,
+l'autorité saisie peut accorder des honoraires d'un montant supérieur à celui
+prévu par le présent tarif.
+2
+
+Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt
+des parties au procès, ou entre la rémunération due d'après le présent tarif et
+le travail effectif du représentant, l'autorité saisie peut ramener les honoraires
+au dessous du minimum prévu par le présent tarif.
 3
+
+En cas de désistement, de retrait, de retrait du recours, de jugement par
+défaut, de transaction, d'irrecevabilité et, d'une manière générale, lorsque la
+cause ne se termine pas par un jugement ou une décision au fond, les
+honoraires peuvent être réduits en conséquence.
+Frais de
+déplacement
+
+Art. 53
+
+1
+
+Les frais de déplacement effectifs du représentant sont remboursés.
+
+2
+
+En cas d'utilisation d'un véhicule automobile, les frais sont calculés selon
+l'indemnité kilométrique fixée par le Conseil d'Etat.
+
+Autres frais
+
+Art. 54 Les frais de ports, de copies et de téléphone sont calculés selon les
+frais effectifs ou forfaitairement à raison de 10% des honoraires.
+
+Etat des
+honoraires et des
+frais
+
+Art. 55 1Avant le prononcé de l'autorité saisie, la partie qui prétend à des
+dépens dépose un état des honoraires et des frais.
+2
+
+A défaut, l'autorité saisie fixe les dépens sur la base du dossier.
+
+Relation entre la
+partie et son
+représentant
+
+Art. 56 Le présent arrêté ne s'applique pas aux honoraires que le
+représentant peut demander à son client.
+
+CHAPITRE 2
+En matière pénale
+Conclusions civiles Art. 57
+
+Lorsque la partie plaignante fait valoir des conclusions civiles, les
+dispositions du présent arrêté relatives aux dépens en matière civile sont
+applicables.
+
+CHAPITRE 3
+En matière administrative
+Droit applicable
+
+Art. 58 Les dispositions du présent arrêté relatives aux dépens en matière
+civile sont applicables, sous réserve des dispositions qui suivent.
+
+Honoraires
+
+Art. 59 Si l'indemnité de dépens n'est pas mise à la charge de la personne
+qui a recouru, les honoraires sont fixés à 4.000 francs au plus.
+
+TITRE VIII
+Dispositions transitoire et finales
+Application du
+nouveau droit
+
+Art. 60 Le présent arrêté est applicable à toutes les causes pendantes devant
+les autorités à son entrée en vigueur.
+
+9
+
+164.11
+Entrée en vigueur
+et publication
+
+Art. 61 1Le présent arrêté entre en vigueur le 1er janvier 2011 et a effet
+jusqu'au 31 décembre 2012.
+2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9
+10
