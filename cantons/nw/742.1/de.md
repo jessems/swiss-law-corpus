@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/64197/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
 
 742.1 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
-(Krankenversicherungsgesetz)
+(Krankenversicherungsgesetz, kKVG) 11
 vom 25. Oktober 2006 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 18. März 1994 über die
@@ -60,6 +60,11 @@ die Festlegung der zusätzlichen Mittel im Rahmen des Voranschlags für die Fina
 
 die Festsetzung von Gesamtbeiträgen für die Finanzierung der Spitäler und Pflegeheime (Art. 36).
 
+3. 11
+
+die Festlegung des kantonalen Anteils an die Abgeltung der Leistungen der Akut- und Übergangspflege und der
+stationären Leistungen (Art. 25a Abs. 2 und Art. 49a Abs. 2 KVG 2 ).
+
 Art. 5
 
 Regierungsrat
@@ -69,9 +74,9 @@ Der Regierungsrat ist zuständig für:
 
 die Festsetzung der Richtprämien (Art. 18);
 
-2.
+2. 11
 
-die Festlegung der bedarfsgerechten Spitalversorgung (Art. 39 Abs. 1 lit. d KVG);
+die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG);
 
 3.
 
@@ -102,13 +107,22 @@ erbringt (Art. 44 Abs. 2 KVG);
 3.
 
 die Regelung der Mitwirkung des Kantons an der Institution zur Förderung der Gesundheit und zur Verhütung von
-Krankheiten (Art. 19 Abs. 2 KVG);
 
+Krankheiten (Art. 19 Abs. 2 KVG);
 4.
 
 alle weiteren Aufgaben, die gemäss KVG in die Zuständigkeit der Kantone fallen und die nicht durch die
-
 Gesetzgebung einer anderen Instanz übertragen sind.
+
+Art. 6a
+
+Amt 11
+
+1 Das Amt vollzieht die Bestimmungen über die Restfinanzierung der Pflegeleistungen sowie über die Finanzierung der
+Akut- und Übergangspflege.
+2 Der Regierungsrat kann die Aufgaben des Amtes einer Anstalt des Kantons, einer anderen Unternehmung
+übertragen.
+
 Art. 7
 
 Ausgleichskasse Nidwalden
@@ -223,9 +237,9 @@ Art. 15
 2 Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird
 dieser Betrag ausgerichtet.
 3 Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die
-
 Familienzulagen 5 . Übersteigt das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen AHV-Altersrente,
 entfällt die Berechtigung.
+
 Art. 16
 
 Anspruchsberechtigte Personen
@@ -290,7 +304,6 @@ Information
 
 1 Die Ausgleichskasse informiert die Bevölkerung über die Prämienverbilligung und stellt denjenigen Personen eine
 Meldung zu, die aufgrund der Vorjahreswerte mutmasslich einen Anspruch auf Prämienverbilligung haben.
-
 2 Aus der Zustellung oder der Unterlassung der Meldung entstehen keine Rechtsansprüche.
 3 Die Ausgleichskasse kann die Einwohnerämter der Gemeinden und das für Ausländerinnen und Ausländer
 zuständige kantonale Amt anhalten, Informationsmaterial zur Prämienverbilligung abzugeben.
@@ -368,15 +381,217 @@ Art. 28
 Rückerstattungspflicht
 
 1 Zu Unrecht ausgerichtete Leistungen sind von der Ausgleichskasse bei den Personen, Behörden oder Institutionen,
-
 welche sie bezogen haben, zurückzufordern.
 2 Der Rückforderungsanspruch verjährt binnen eines Jahres nach dem Zeitpunkt, in dem die Ausgleichskasse vom
 Sachverhalt Kenntnis erhielt.
 3 Der Rückforderungsanspruch verwirkt fünf Jahre nach der Auszahlung.
 
-V.
+V. 11
+A.
 
-RECHTSSCHUTZ UND SCHIEDSGERICHT
+PFLEGEFINANZIERUNG
+Allgemeine Bestimmungen
+
+Art. 28a
+
+Grundsatz
+
+Der Kanton übernimmt:
+1.
+
+die Restfinanzierung der Pflegeleistungen bei Krankheit gemäss Art. 25a Abs. 5 KVG;
+
+2.
+
+zusammen mit den Krankenversicherern die Finanzierung der Akut- und Übergangspflege gemäss Art. 25a Abs. 2
+KVG.
+
+Art. 28b
+
+Koordination
+
+Alle an der Aufgabenerfüllung Beteiligten haben den Vollzug der Bestimmungen betreffend die Pflegefinanzierung, die
+Ergänzungsleistungen und die Hilflosenentschädigung zu koordinieren.
+Art. 28c
+
+Meldepflicht bei veränderten Verhältnissen
+
+Die Bezügerinnen und Bezüger von Beiträgen an die Kosten der Pflegeleistungen oder Angehörigen sowie Dritte, denen
+die Leistung zukommt, haben jede wesentliche Änderung der für die Leistung massgebenden Verhältnisse zu melden.
+B.
+
+Pflegeleistungen
+
+Art. 28d
+
+Vergütung
+
+1 Die Vergütungen für die Pflegeleistungen sind zu tragen durch:
+
+1.
+
+den Krankenversicherer gemäss Art. 11 KVG;
+
+2.
+
+die versicherte Person; und
+
+3.
+
+den Kanton.
+2 Der Anteil des Krankenversicherers richtet sich nach den Bestimmungen der KLV 12 .
+
+3 Versicherte Personen haben nach Vollendung des 18. Lebensjahres von den nicht von Sozialversicherungen
+gedeckten Pflegekosten neben der Kostenbeteiligung gemäss Art. 64 KVG:
+
+1.
+
+bei Pflegeleistungen der Pflegeheime 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages zu
+tragen;
+
+2.
+
+bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause je
+Tag 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages zu tragen.
+
+4 Der Kanton übernimmt die verbleibenden Restkosten. Sie berechnen sich anhand der Pflegetaxe nach Bedarfsstufe
+beziehungsweise nach Art der Leistung abzüglich der Beiträge des Krankenversicherers und der versicherten Person.
+
+Art. 28e
+
+Interkantonale Verhältnisse
+
+1 Die Restkosten der Pflegeleistungen ausserkantonaler Leistungserbringer, die für versicherte Personen mit Wohnsitz
+im Kanton Nidwalden erbracht werden, berechnen sich gestützt auf die Pflegetaxe des Kantons Nidwalden.
+
+2 Der Kanton kann gestützt auf interkantonale Vereinbarungen unter Vorbehalt der Genehmigung des Landrates die
+Restkosten der Pflegeleistungen für Personen mit ausserkantonalem Wohnsitz übernehmen. Die Restkosten berechnen
+sich gestützt auf die Pflegetaxe des Kantons Nidwalden.
+
+Art. 28f
+
+Taxe für Pflegeleistungen
+1. Festlegung
+
+1 Der Regierungsrat legt je Kalenderjahr eine für alle als Leistungserbringer anerkannten Pflegeheime,
+Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause verbindliche Taxe für Pflegeleistungen
+bei Krankheit (Pflegetaxe) fest.
+2 Die Pflegetaxe deckt die Kosten für die erbrachten Pflegeleistungen, die durch die KLV 12 anerkannt sind.
+3 Der Regierungsrat bestimmt:
+
+1.
+
+bei Pflegeleistungen der Pflegeheime für jede Pflegebedarfsstufe gemäss Art. 7a Abs. 3 KLV eine Taxe je Tag und
+Person;
+
+2.
+
+bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für
+jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
+Vergütung richtet sich nach dem Zeitaufwand.
+4 Die Leistungserbringer dürfen für Pflegeleistungen keine die Taxe übersteigenden Vergütungen in Rechnung stellen.
+
+Art. 28g
+
+2. Höhe
+
+1 Für die Höhe der Taxen sind die Kosten massgebend, die bei wirksamer, zweckmässiger und wirtschaftlicher
+Leistungserbringung in der notwendigen Qualität anfallen.
+2 Die Daten der Führungsinstrumente gemäss Art. 28k und des Controllings gemäss Art. 28l bilden die Grundlagen für
+die Festlegung der Pflegetaxe.
+
+Art. 28h
+
+3. Verfahren
+
+1 Die Leistungserbringer haben jeweils für das Kalenderjahr spätestens fünf Monate vor dessen Beginn bei der
+Direktion einen Antrag zur Höhe der Pflegetaxe einzureichen.
+2 Der Regierungsrat legt jeweils für das Kalenderjahr spätestens drei Monate vor dessen Beginn die Höhe der
+Pflegetaxe mittels Verfügung fest.
+3 Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören. 13
+4 Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe haben keine aufschiebende Wirkung, sofern
+
+diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird. 13
+Art. 28i
+
+Beiträge an Pflegeleistungen
+1. Geltendmachung, Erlöschen des Anspruchs
+
+1 Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen
+Antrag zu stellen.
+2 Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des
+
+ATSG 3 .
+Art. 28j
+
+2. Verfahren
+
+Der Regierungsrat regelt in einer Verordnung insbesondere:
+1.
+
+die Antragsstellung durch die versicherte Person;
+
+2.
+
+die Rechnungsstellung und die Abrechnung durch die Leistungserbringer;
+
+3.
+
+den Zeitpunkt und die Form des Entscheids über kantonale Beiträge durch das Amt;
+
+4.
+
+die Auszahlung der kantonalen Beiträge.
+
+Art. 28k
+
+Führungsinstrumente
+
+Die Leistungserbringer verfügen über geeignete Führungsinstrumente; insbesondere führen sie nach einheitlicher
+Methode zur Ermittlung ihrer Betriebs- und Investitionskosten und zur Erfassung ihrer Leistungen eine Kostenrechnung
+
+und eine Leistungsstatistik. Diese beinhalten alle notwendigen Daten für:
+1.
+
+die Beurteilung der Wirtschaftlichkeit der Leistungserbringung;
+
+2.
+
+Betriebsvergleiche mit kantonalen und ausserkantonalen Leistungserbringern;
+
+3.
+
+die Festlegung der Pflegetaxe;
+
+4.
+
+die Pflegeheimplanung.
+
+Art. 28l
+
+Controlling
+
+1 Die Direktion hat die Einhaltung der bei der Leistungserbringung zu beachtenden Grundsätze gemäss Art. 28g Abs. 1
+zu überwachen und die Wirtschaftlichkeit der Pflegeleistungen zu ermitteln.
+2 Sie kann Überprüfungen selber vornehmen oder durch Dritte ausführen lassen.
+3 Die Leistungserbringer sind verpflichtet, der Direktion alle für das Controlling erforderlichen Unterlagen gemäss Art.
+28k zur Einsicht vorzulegen. Die Direktion bestimmt diese in einer Richtlinie.
+
+C.
+
+Akut- und Übergangspflege
+
+Art. 28m
+
+Kostentragung, Verfahren
+
+1 Der Kanton trägt für die Kantonseinwohnerinnen und -einwohner den gemäss Art. 4 Ziff. 3 festgelegten Anteil an die
+Abgeltung der Akut- und Übergangspflege.
+2 Der Regierungsrat regelt das Verfahren in einer Verordnung.
+
+VI.
+
+RECHTSSCHUTZ UND SCHIEDSGERICHT 11
 
 Art. 29
 
@@ -412,11 +627,11 @@ Art. 32
 1 Das Verfahren richtet sich nach den Vorschriften der Verordnung über die Sozialversicherungsrechtspflege 7 .
 2 Es findet kein Vermittlungsverfahren statt.
 3 Die Entschädigung der Vertreterinnen und der Vertreter der Beteiligten richtet sich nach den Bestimmungen des
-
 Entschädigungsgesetzes 8 über die Entschädigung der Mitglieder eines Gerichtes.
-VI.
 
-FINANZIELLE BESTIMMUNGEN
+VII.
+
+FINANZIELLE BESTIMMUNGEN 11
 
 Art. 33
 
@@ -424,6 +639,7 @@ Finanzierung
 1. Prämienverbilligung
 
 Die Prämienverbilligung wird finanziert durch Beiträge des Bundes und des Kantons.
+
 Art. 34
 
 2. Spitalkosten ausserkantonaler Spitäler
@@ -442,9 +658,9 @@ Art. 36
 Globalbudget für Pflegeheime und Spitäler
 
 Der Landrat kann Gesamtbeiträge für die Finanzierung der Spitäler und Pflegeheime festsetzen (Art. 51 und 54 KVG).
-VII.
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN 11
 
-SCHLUSSBESTIMMUNGEN
+VIII.
 
 Art. 37
 
@@ -466,6 +682,13 @@ das Einführungsgesetz vom 28. April 1996 zum Bundesgesetz über die Krankenvers
 die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung (Krankenversicherungsverordnung) 10 .
 
+Art. 38a
+
+Übergangsbestimmung zur Änderung
+vom 9. Juni 2010 13
+
+Der Regierungsrat legt die Pflegetaxe für das Jahr 2011 spätestens bis zum 30. September 2010 oder im Monat des
+Inkrafttretens dieses Artikels mittels Verfügung fest.
 Art. 39
 
 Inkrafttreten
@@ -513,3 +736,15 @@ A 1996, 557
 10
 
 A 1996, 903, 1516
+
+11
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 1. Januar 2011
+
+12
+
+SR 832.112.31
+
+13
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 16. August 2010
