@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.102"
 title: "Arrêté sur l'emploi des véhicules automobiles à chenilles"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54613/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10267"
 format: "pdf"
 ---
@@ -18,12 +18,15 @@ Arrêté
 sur l'emploi des véhicules automobiles à chenilles
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
 vu la loi d'introduction des prescriptions fédérales sur la circulation routière, du
-1er octobre 19682);
+er
+2)
+1 octobre 1968 ;
 sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
@@ -42,7 +45,12 @@ sur les pistes de ski, sur les chemins réservés aux luges ou aux promeneurs et
 sur toute voie semblable, est interdit. Cependant, une autorisation spéciale
 peut être délivrée conformément aux articles 3 et suivants du présent arrêté
 par l'autorité compétente.
-Art. 34) 1L'emploi de véhicules à chenilles en dehors de la voie publique est
+4)
+
+1
+
+Art. 3
+L'emploi de véhicules à chenilles en dehors de la voie publique est
 soumis à une autorisation délivrée par le service des automobiles et de la
 navigation.
 2
@@ -117,7 +125,7 @@ de la gestion du territoire.
 2
 
 Les décisions du Département de la gestion du territoire peuvent elles-mêmes
-faire l'objet d'un recours au Tribunal administratif.
+faire l'objet d'un recours au Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives est officielle.
@@ -144,11 +152,14 @@ adaptées le 31 décembre 1971 au plus tard aux dispositions du présent arrêt�
 
 2
 
-Teneur selon A du 27 juin 1980 (RLN VII 699), A du 8 octobre 1990 (RLN XV 184) et A du 24
-mai 2006 (FO 2006 N° 39)
+Teneur selon A du 8 octobre 1990 (RLN XV 184), A du 24 mai 2006 (FO 2006 N° 39) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 761.102
-Art. 116) Le Département de la gestion du territoire est chargé de l'application
+6)
+
+Art. 11 Le Département de la gestion du territoire est chargé de l'application
 du présent arrêté, qui sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
