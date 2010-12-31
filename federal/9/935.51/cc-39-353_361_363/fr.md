@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/39/353_361_363"
 title: "Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels"
 short: "LLP"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20080801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les loteries et les paris professionnels
 
 935.51
 
-du 8 juin 1923 (Etat le 1er août 2008)
+du 8 juin 1923 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 35, al. 3, 34ter, 36 et 64bis de la constitution1,
@@ -123,10 +123,10 @@ d’une administration publique.
 
 2
 
-Dans les textes allemand et italien, cet article est divisé en deux alinéas. L’al. 2 correspond
-à la 2e phrase du présent texte.
+Dans les textes allemand et italien, cet art. est divisé en deux alinéas. L’al. 2 correspond à
+la 2e phrase du présent texte.
 
-Loteries et paris professionnels – LF
+Loteries et paris professionnels. LF
 
 935.51
 
@@ -239,7 +239,7 @@ publique
 Le canton a le droit de soumettre les loteries d’utilité publique ou de
 bienfaisance à des restrictions plus sévères ou de les interdire complètement.
 
-2. ...
+2. …
 Art. 17 à 264
 Art. 275
 Art. 28 à 326
@@ -251,13 +251,13 @@ Art. 28 à 326
 4
 
 Abrogés par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-Abrogé par le ch. 132 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+Abrogé par le ch. 132 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Abrogés par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-Loteries et paris professionnels – LF
+Loteries et paris professionnels. LF
 
 935.51
 
@@ -313,8 +313,7 @@ d’annonces de loteries autres que des emprunts à primes, sont exclus
 du transport par la poste et retournés à l’expéditeur avec indication des
 motifs.
 
-Nouvelle dénomination selon le ch. 1 de l’appendice à la loi du 21 juin 1991 sur les
-télécommunications [RO 1992 581]. Actuellement «La Poste suisse».
+Nouvelle dénomination selon le ch. 1 de l’app. à la L du 21 juin 1991 sur les télécommunications (RO 1992 581; FF 1988 I 1260). Actuellement: La Poste suisse.
 
 5
 
@@ -323,8 +322,7 @@ télécommunications [RO 1992 581]. Actuellement «La Poste suisse».
 Services
 
 Art. 37
-B. Paris
-professionnels
+B. Paris professionnels
 
 La poste ne transporte pas les envois ouverts de communications provenant d’une entreprise de paris prohibée et relatives à la conclusion
 de paris, non plus que les envois fermés dont l’extérieur indique qu’ils
@@ -346,7 +344,7 @@ cumulées.
 2 La mise dans une loterie n’est pas punissable.
 
 Art. 399
-2. ...
+2. …
 
 Art. 4010
 3. Colportage
@@ -354,14 +352,14 @@ Art. 4010
 Celui qui colporte professionnellement des valeurs de loteries autorisées est puni d’une amende de 1000 francs au plus.
 Art. 41
 
-4. Autres contraventions
+4. Autres
+contraventions
 
-1 ...11
+1 …11
 celui qui contrevient aux dispositions des lois, ordonnances ou décisions visant l’organisation et l’exploitation de loteries;
-...12
-
+…12
 est puni de l’amende jusqu’à 1000 francs.
-2 ...13
+2 …13
 
 8
 
@@ -376,26 +374,25 @@ est puni de l’amende jusqu’à 1000 francs.
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
 la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
-LF du 13 déc. 2002 (RO 2006 3459).
+LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Nouvelle teneur selon le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour
-formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF
-2007 5789).
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
+FF 2007 5789).
 Par. abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Par. abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-Loteries et paris professionnels – LF
+Loteries et paris professionnels. LF
 
 935.51
 
 Art. 42
-II. Paris
-professionnels
+II. Paris professionnels
 
 Celui qui, professionnellement, conclut, négocie ou fournit l’occasion
 de conclure des paris interdits;
@@ -425,8 +422,8 @@ et 41, cumuler la peine privative de liberté et l’amende.
 Art. 45
 
 3. Personnes
-morales
-et sociétés
+morales et
+sociétés
 
 Lorsqu’une personne morale ou une société enfreint les art. 38 à 42
 dans l’exploitation de son négoce, les organes agissants de la personne
@@ -440,15 +437,15 @@ I. Juridiction
 Les cantons poursuivent et jugent les infractions à la présente loi.
 Art. 4815
 
-II. ...
+II. …
 
 14
 15
 
 Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 7
 
@@ -463,64 +460,23 @@ participation
 Lorsqu’une infraction a été commise par plusieurs personnes en différents lieux, l’autorité compétente pour poursuivre et juger l’auteur
 principal poursuit et juge également l’instigateur, le complice et le
 fauteur. Si l’infraction a été commise par plusieurs co-auteurs, l’autorité compétente est celle du lieu où la première instruction a été ouverte.
-Art. 5016
+Art. 50 e 5116
 
-IV. ...
+IV. et V. …
 
-Art. 5117
-V. ...
+Art. 5217
+VI. Communication au Ministère
+public de la
+Confédération
 
-Art. 52
-VI. Recours en
-cassation
-
-1 Les
-
-gouvernements cantonaux communiquent immédiatement au
-Département fédéral de justice et police une expédition intégrale de
-tous les jugements, ainsi que des ordonnances des autorités de renvoi
-rendus sur leur territoire en application de la présente loi.
-
-2 En conformité des art. 160 ss de la loi fédérale du 22 mars 1893 sur
-
-l’organisation judiciaire fédérale18, le Département fédéral de justice et
-police peut recourir en cassation19 auprès du Tribunal fédéral contre
-les jugements au fond rendus par les tribunaux cantonaux en application de la présente loi, ainsi que contre les ordonnances des autorités
-cantonales de renvoi.
+Les autorités pénales des cantons communiquent immédiatement et
+gratuitement au Ministère public de la Confédération tous les jugements et prononcés pénaux rendus en application de la présente loi.
 
 E. Dispositions transitoires et finales
-A. ...
+Art. 5318
+A. …
 
-Art. 5320
-Art. 5421
-
-16
-17
-18
-
-19
-20
-21
-
-8
-
-Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-[RO 28 113 402, 37 718, 43 459 art. 80 al. 2, 44 765; RS 1 141 art. 16 let. c et in fine,
-disp. fin. mod. 20 juin 1947, 3 295 art. 342 al. 2 ch. 4. RS 3 521 art. 169].
-Aux dispositions mentionnées correspondent actuellement les art. 268 ss PP (RS 312.0).
-Actuellement «le procureur général de la Confédération peut se pourvoir en nullité»
-(art. 268 ss PP – RS 312.0).
-Disp. trans. sans objet.
-Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-
-Loteries et paris professionnels – LF
-
-935.51
-
+Art. 5419
 Art. 55
 B. Dispositions
 finales
@@ -536,19 +492,38 @@ cantonales contraires à la présente loi.
 Art. 56
 II. Exécution
 
+16
+17
+18
+19
+
+8
+
 1 Le
 
 Conseil fédéral édicte les prescriptions et prend les mesures
 nécessaires pour l’exécution de la présente loi.
 
+Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+Nouvelle teneur selon le ch. II 31 de l'annexe 1 au code de procédure pénale du
+5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Disp. trans. sans objet.
+Abrogé par le ch. II 54 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+
+Loteries et paris professionnels. LF
+
+935.51
+
 2 Il peut, par voie d’ordonnance, soumettre aux dispositions sur les
 
 loteries des entreprises analogues.
-Date de l’entrée en vigueur: 1er juillet 192422
+Date de l’entrée en vigueur: 1er juillet 192420
 
-22
+20
 
-ACF du 30 oct. 1923 (RO 39 374)
+ACF du 30 oct. 1923.
 
 9
 
