@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.220"
 title: "Arrêté instituant le Tribunal arbitral cantonal prévu par la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2008-03-15"
-source: "https://www.lexfind.ch/tolv/63557/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12121"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ mars
 2008
 
 Arrêté
-instituant le Tribunal arbitral cantonal
-prévu par la loi fédérale sur l'assurance-invalidité
+instituant le Tribunal arbitral cantonal prévu par la loi
+fédérale sur l'assurance-invalidité
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-invalidité (LAI), du 19 juin 19591);
@@ -27,15 +31,15 @@ arrête:
 
 Composition
 
-Article premier 1Le tribunal arbitral cantonal prévu par la loi fédérale sur
+Article premier3) 1Le tribunal arbitral cantonal prévu par la loi fédérale sur
 l’assurance-invalidité se compose:
-a) d’un président désigné en son sein par le Tribunal administratif à chaque
-renouvellement des autorités judiciaires;
+a) d’un président désigné en son sein par la Cour de droit public du Tribunal
+cantonal;
 b) de deux arbitres représentant les assureurs et les fournisseurs de prestation
 désignés de cas en cas par les parties.
 2
 
-Le président a pour suppléant les autres membres du Tribunal administratif.
+Le président a pour suppléants les autres membres de la Cour de droit public.
 
 Secrétariat
 
@@ -49,12 +53,12 @@ administratif.
 2
 
 Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19793), notamment l'article 60 et, par renvoi, les articles 51 à
+(LPJA), du 27 juin 19794), notamment l'article 60 et, par renvoi, les articles 51 à
 56, sont applicables par analogie.
 Désignation des
 arbitres
 
-Art. 4 1Dès que l'échange des écritures est terminé, le président invite les
+Art. 45) 1Dès que l'échange des écritures est terminé, le président invite les
 parties à désigner leur arbitre.
 2
 
@@ -62,24 +66,33 @@ Si l'une des parties ne s'exécute pas, le président lui fixe un délai péremp
 pour le faire.
 3
 
-Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par le Tribunal
-administratif.
-Rémunération
+Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par la Cour de droit
+public.
 
-Art. 5 Le Conseil d'Etat arrête la rémunération des membres du Tribunal
-arbitral.
+o
 
-FO 2008 No 16
+FO 2008 N 16
 1)
 RS 831.20
 2)
 RSN 820.10
 3)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+4)
 RSN 152.130
+5)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 1
 
 820.220
+Rémunération
+
+Art. 5 Le Conseil d'Etat arrête la rémunération des membres du Tribunal
+arbitral.
+
 Disposition
 transitoire
 
