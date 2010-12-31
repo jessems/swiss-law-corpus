@@ -5,25 +5,27 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordinanza del 10 giugno 1985 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-della legge sulla ricerca
+relativa alla legge federale sulla promozione
+della ricerca e dell’innovazione
 
 420.11
 
-(Ordinanza sulla ricerca)
-del 10 giugno 1985 (Stato 1° gennaio 2009)
+(Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)1
+del 10 giugno 1985 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 32 della legge sulla ricerca (LR) del 7 ottobre 19831 (legge),
+visti gli articoli 16b capoverso 1 lettera d e 32 della legge federale
+del 7 ottobre 19832 sulla promozione della ricerca e dell’innovazione (LPRI),3
 ordina:
 
 Sezione 1: Nuove istituzioni di promovimento della ricerca
-(art. 5 lett. a n. 3 e art. 7 cpv. 2 LR)
+(art. 5 lett. a n. 3 e art. 7 cpv. 2 LPRI4)
 
 Art. 1
 
@@ -33,8 +35,7 @@ Possono essere riconosciute come nuove istituzioni di promovimento della ricerca
 istituzioni scientifiche che:
 a.
 
-svolgono, secondo gli articoli 7 e 9 della legge, compiti che presentano un
-rilevante interesse pubblico e che non sono adempiuti da istituzioni già riconosciute, e
+svolgono, secondo gli articoli 7 e 9 LPRI5, compiti che presentano un rilevante interesse pubblico e che non sono adempiuti da istituzioni già riconosciute, e
 
 b.
 
@@ -47,12 +48,38 @@ Domande
 1 Le domande di riconoscimento devono essere presentate al Dipartimento federale
 
 dell’interno (DFI); questo consulta le istituzioni di promovimento della ricerca e
-chiede successivamente il parere del Consiglio svizzero della scienza e della tecnologia.2
+chiede successivamente il parere del Consiglio svizzero della scienza e della tecnologia.6
 2 Ogni domanda deve contenere:
+
+RU 1985 775
+1
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+2
+RS 420.1
+3
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+4
+Nuova espressione giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461). Di detta mod. è tenuto conto in tutto il presente testo.
+5
+Nuova espressione giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461). Di detta mod. è tenuto conto in tutto il presente testo.
+6
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+
+1
+
+420.11
+
+Scienza e ricerca
 
 a.
 
-una descrizione dei compiti giusta gli articoli 7 e 9 della legge, che l’istituzione ha finora adempiuto e che intende svolgere in avvenire;
+una descrizione dei compiti giusta gli articoli 7 e 9 LPRI, che l’istituzione ha
+finora adempiuto e che intende svolgere in avvenire;
 
 b.
 
@@ -71,19 +98,6 @@ e.
 
 i rapporti di attività e i rapporti contabili degli ultimi cinque anni.
 
-RU 1985 775
-1
-RS 420.1
-2
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-
-1
-
-420.11
-
-Scienza e ricerca
-
 Art. 3
 
 Approvazione degli statuti e dei regolamenti
@@ -94,7 +108,7 @@ regolamenti.
 2 Può stabilire condizioni e oneri.
 
 Sezione 2: Programmi nazionali di ricerca
-(art. 6 cpv. 2 LR)
+(art. 6 cpv. 2 LPRI)
 
 Art. 4
 
@@ -131,6 +145,8 @@ la cui esplorazione può condurre, nello spazio di cinque anni, a risultati util
 
 3 All’atto della scelta dei programmi dev’essere tenuto conto delle loro possibilità di:
 
+2
+
 a.
 
 servire come base scientifica a decisioni governative e amministrative;
@@ -140,33 +156,21 @@ b.
 essere elaborati in un progetto internazionale che presenta simultaneamente
 un grande interesse per la Svizzera.
 
-Art. 53
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+Art. 57
+
+420.11
 
 Vaglio e selezione delle proposte
 
 1 I servizi federali e ogni persona fisica o giuridica possono presentare alla Segreteria
 
-di Stato per l’educazione e la ricerca (Segreteria di Stato)4 proposte concernenti i
+di Stato per l’educazione e la ricerca (Segreteria di Stato)8 proposte concernenti i
 programmi nazionali di ricerca.
-
-3
-4
-
-2
-
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-Ordinanza sulla ricerca
-
-420.11
-
 2 La Segreteria di Stato procede periodicamente al vaglio di tutte le proposte presen-
 
-tate.5 Allestisce un elenco delle priorità tenendo conto dello scopo dei programmi
+tate.9 Allestisce un elenco delle priorità tenendo conto dello scopo dei programmi
 nazionali di ricerca secondo l’articolo 4. A tal fine si avvale del sostegno di periti
 esterni dell’amministrazione e di altri ambienti interessati.
 3 Per i temi selezionati come prioritari secondo il capoverso 2, elabora brevi proposte
@@ -176,12 +180,12 @@ ricerca e altre condizioni determinanti per il programma.
 4 Esso incarica il Fondo nazionale svizzero di effettuare uno studio di fattibilità per
 
 ciascuna delle proposte di programma e di redigere in base a detto studio un abbozzo
-di programma con orientamento scientifico.6
+di programma con orientamento scientifico.10
 5 Esso può incaricare il Fondo nazionale svizzero di procedere, nel quadro dello
 
 studio delle proposte di programma, a studi speciali, segnatamente a perizie relative
-allo stato delle conoscenze in campi selezionati.7
-Art. 68
+allo stato delle conoscenze in campi selezionati.11
+Art. 612
 
 Esame e scelta dei programmi
 
@@ -196,25 +200,27 @@ l’esecuzione di compiti federali;
 b.
 
 valuta l’utilità dei risultati previsti secondo gli schizzi di progetto per gli utilizzatori e raccoglie per questo scopo i pareri degli ambienti interessati della
-politica e della società.9
+politica e della società.13
 
 2 Tenendo conto dei risultati delle consultazioni di cui nel capoverso 1, seleziona
 
-periodicamente proposte di nuovi programmi e le sottopone al DFI.10 Al riguardo
+periodicamente proposte di nuovi programmi e le sottopone al DFI.14 Al riguardo
 può fondarsi sul parere del Consiglio svizzero della scienza e della tecnologia.
-3 Il DFI propone periodicamente al Consiglio federale l’esecuzione di uno fino a tre
-
-programmi nazionali di ricerca.11 In tale ambito, tiene conto del fatto che per i programmi nazionali di ricerca può essere stanziato per periodo di sussidio al massimo il
-12 per cento in media del bilancio ordinario del Fondo nazionale svizzero.
-
-5
-6
 7
 8
+
 9
 10
 11
+12
+13
+14
 
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
 (RU 2004 4263).
 Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
@@ -227,8 +233,6 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 2004, in vigore dal 1° gen. 200
 (RU 2004 4871).
 Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
 (RU 2004 4263).
-Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
-(RU 2004 4263).
 
 3
 
@@ -236,13 +240,17 @@ Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 200
 
 Scienza e ricerca
 
+3 Il DFI propone periodicamente al Consiglio federale l’esecuzione di uno fino a tre
+
+programmi nazionali di ricerca.15 In tale ambito, tiene conto del fatto che per i programmi nazionali di ricerca può essere stanziato per periodo di sussidio al massimo il
+12 per cento in media del bilancio ordinario del Fondo nazionale svizzero.
 Art. 7
 
 Esecuzione dei programmi
 
 1 Il Fondo nazionale svizzero designa per ogni programma selezionato un gruppo
 
-direttivo o crea un’altra struttura adeguata di direzione.12
+direttivo o crea un’altra struttura adeguata di direzione.16
 2 Esso allestisce un piano di esecuzione per ogni programma. Detto piano di esecu-
 
 zione tiene conto dell’entità e della durata del programma relativamente alla sua
@@ -257,7 +265,7 @@ il calendario di realizzazione del programma;
 
 c.
 
-la ripartizione sommaria dei mezzi finanziari tra i principali oggetti di ricerca.13
+la ripartizione sommaria dei mezzi finanziari tra i principali oggetti di ricerca.17
 
 3 Il DFI approva il piano d’esecuzione, dopo aver sentito i servizi interessati
 dell’Amministrazione federale.
@@ -266,11 +274,11 @@ dell’Amministrazione federale.
 grammi.
 Art. 8
 
-Rapporto, analisi e verifica degli effetti14
+Rapporto, analisi e verifica degli effetti18
 
 1 Il Fondo nazionale svizzero informa regolarmente il pubblico e gli interessati sullo
 
-stato e la progressione dei lavori nei programmi nazionali di ricerca.15
+stato e la progressione dei lavori nei programmi nazionali di ricerca.19
 2 Terminato un programma, compila un rapporto finale che consente agli interessati
 
 di analizzare e di utilizzare i risultati e che indica in quale misura sono stati conseguiti gli scopi stabiliti nel piano d’esecuzione.
@@ -280,21 +288,14 @@ mento dei suoi compiti; essa ne promuove l’applicazione fuori del suo ambito.
 4 Un programma nazionale di ricerca terminato è sottoposto, secondo le necessità, a
 
 una verifica unica degli effetti. La Segreteria di Stato decide, d’intesa con il Fondo
-nazionale svizzero, le modalità e assegna i mandati corrispondenti.16
-Art. 8a17
+nazionale svizzero, le modalità e assegna i mandati corrispondenti.20
 
-Direttive
-
-Il DFI elabora le direttive che disciplinano dettagliatamente la procedura per il vaglio
-e l’esame dei temi per i programmi nazionali di ricerca nonché per il loro controllo.
-Il Consiglio federale approva tali direttive18.
-12
-13
-14
 15
 16
 17
 18
+19
+20
 
 4
 
@@ -302,21 +303,28 @@ Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 200
 (RU 2004 4263).
 Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
 (RU 2004 4263).
+Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
+(RU 2004 4263).
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1861).
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1861).
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria di
-Stato (RU 2004 4263).
 
-Ordinanza sulla ricerca
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+Art. 8a21
 
 420.11
 
-Sezione 2bis:19 Poli di ricerca nazionali
-(art. 6 cpv. 2 e 8 lett. h LR)
+Direttive
+
+Il DFI elabora le direttive che disciplinano dettagliatamente la procedura per il vaglio
+e l’esame dei temi per i programmi nazionali di ricerca nonché per il loro controllo.
+Il Consiglio federale approva tali direttive22.
+
+Sezione 2bis:23 Poli di ricerca nazionali
+(art. 6 cpv. 2 e 8 lett. h LPRI)
 
 Art. 8b
 
@@ -364,6 +372,21 @@ al risultato di una valutazione intermedia.
 4 Un centro di competenze (leading house) secondo il capoverso 2 è l’organo direttivo a livello organizzativo e scientifico del polo di ricerca nazionale. I compiti che
 incombono al centro di competenze sono segnatamente i seguenti:
 
+21
+22
+23
+
+Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
+Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria
+di Stato (RU 2004 4263).
+Introdotta dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
+
+5
+
+420.11
+
+Scienza e ricerca
+
 a.
 
 il coordinamento a livello superiore di tutte le istituzioni e di tutti i gruppi di
@@ -380,26 +403,14 @@ la gestione operativa e il controllo dei fondi del polo di ricerca nazionale.
 5 Un centro di competenze (leading house) secondo i capoversi 2 e 4 può essere
 
 istituito presso le seguenti istituzioni:
-
-19
-
-Introdotta dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-
-5
-
-420.11
-
-Scienza e ricerca
-
 a.
 
 gli organi incaricati della ricerca universitaria secondo l’articolo 5 lettera b
-della legge;
+LPRI;
 
 b.
 
-le scuole universitarie professionali riconosciute dalla Confederazione
-secondo la legge federale del 6 ottobre 199520 sulle scuole universitarie professionali;
+le scuole universitarie professionali riconosciute dalla Confederazione secondo la legge federale del 6 ottobre 199524 sulle scuole universitarie professionali;
 
 c.
 
@@ -407,7 +418,7 @@ le scuole universitarie professionali riconosciute dai Cantoni secondo la legisl
 
 d.
 
-i centri di ricerca secondo l’articolo 16 capoversi 1 e 3 lettera c della legge;
+i centri di ricerca secondo l’articolo 16 capoversi 1 e 3 lettera c LPRI;
 
 e.
 
@@ -441,17 +452,25 @@ istituzioni di ricerca interessate;
 
 b.
 
-chiede il parere del Consiglio svizzero della scienza e della tecnologia in
-vista della proposta di cui alla lettera c;
+chiede il parere del Consiglio svizzero della scienza e della tecnologia in vista della proposta di cui alla lettera c;
 
 c.
 
-presenta una proposta motivata al DFI concernente l’istituzione di poli di
-ricerca nazionali.
+presenta una proposta motivata al DFI concernente l’istituzione di poli di ricerca nazionali.
 
 3 Il DFI decide in merito all’istituzione di poli di ricerca nazionali e fissa, per ognuno
 
 di essi, il quadro finanziario. Può determinare condizioni per la loro attuazione. Per i
+24
+
+6
+
+RS 414.71
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
+
 poli di ricerca nazionali con una partecipazione determinante di scuole universitarie
 professionali decide d’intesa con il Dipartimento federale dell’economia (DFE).
 Art. 8d
@@ -461,18 +480,7 @@ Notifica della decisione
 1 Il Fondo nazionale svizzero, se dopo aver esaminato la domanda decide di non
 
 proporre la realizzazione del centro di ricerca interessato, ne informa gli autori
-mediante decisione secondo l’articolo 13 capoversi 1 e 2 della legge.
-
-20
-
-6
-
-RS 414.71
-
-Ordinanza sulla ricerca
-
-420.11
-
+mediante decisione secondo l’articolo 13 capoversi 1 e 2 LPRI.
 2 Il DFI notifica la sua decisione secondo l’articolo 8c capoverso 3 agli autori delle
 domande concernenti un polo di ricerca nazionale la cui realizzazione è stata raccomandata dal Fondo nazionale svizzero.
 
@@ -488,12 +496,12 @@ cui istituzione è stata decisa dal DFI.
 nazionale tiene conto del quadro finanziario fissato dal DFI e delle condizioni poste
 per la loro attuazione. Rispetta il principio secondo il quale i risultati delle ricerche
 svolte nell’ambito di poli di ricerca nazionali sono pubblici conformemente agli
-articoli 7 capoverso 1 e 28 capoverso 1 della legge.
+articoli 7 capoverso 1 e 28 capoverso 1 LPRI.
 3 Consulta la Segreteria di Stato sulla normativa prevista secondo il capoverso 2. Le
 
 normative contrattuali tra il Fondo nazionale svizzero e le istituzioni partecipanti
 sono giuridicamente vincolanti soltanto se sono approvate dalla Segreteria di Stato
-per quanto attiene alle condizioni poste dal DFI conformemente all’articolo 8c capoverso 3.21
+per quanto attiene alle condizioni poste dal DFI conformemente all’articolo 8c capoverso 3.25
 Art. 8f
 
 Controllo: valutazione e verifica degli effetti
@@ -515,15 +523,8 @@ Interruzione di poli di ricerca nazionali
 
 periodo di finanziamento quadriennale di interrompere poli di ricerca nazionali. La
 procedura di decisione è retta dalle disposizioni dell’articolo 8c capoversi 2 e 3.
-2 Se le circostanze lo esigono, la decisione di interruzione può essere adottata anche
 
-durante il periodo di finanziamento quadriennale.
-3 In caso di interruzione di un polo di ricerca nazionale, il Fondo nazionale svizzero
-
-accorda per dodici mesi al massimo un finanziamento che permetta di concludere il
-polo.
-
-21
+25
 
 Nuovo testo giusta il n. I dell’O del 24 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4871).
@@ -531,18 +532,26 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 2004, in vigore dal 1° gen. 200
 7
 
 420.11
-Art. 8h
 
 Scienza e ricerca
+
+2 Se le circostanze lo esigono, la decisione di interruzione può essere adottata anche
+
+durante il periodo di finanziamento quadriennale.
+3 In caso di interruzione di un polo di ricerca nazionale, il Fondo nazionale svizzero
+
+accorda per dodici mesi al massimo un finanziamento che permetta di concludere il
+polo.
+Art. 8h
 
 Direttive
 
 Il DFI elabora le direttive che disciplinano dettagliatamente il bando di concorso, la
 selezione, la realizzazione e il controllo di poli di ricerca nazionali. Il Consiglio
-federale approva tali direttive22.
+federale approva tali direttive26.
 
-Sezione 2ter:23Contributi per i costi indiretti di ricerca (overhead)
-(art. 7 cpv. 3 e art. 8 cpv. 5 LR)
+Sezione 2ter:27Contributi per i costi indiretti di ricerca (overhead)
+(art. 7 cpv. 3 e art. 8 cpv. 5 LPRI)
 
 Art. 8i
 
@@ -560,7 +569,7 @@ agli organi incaricati della ricerca universitaria;
 
 b.
 
-ai centri di ricerca sostenuti dalla Confederazione secondo l’articolo 16 capoverso 3 lettera c della legge;
+ai centri di ricerca sostenuti dalla Confederazione secondo l’articolo 16 capoverso 3 lettera c LPRI;
 
 c.
 
@@ -586,7 +595,21 @@ finanziamento corrispondente.
 3 I contributi sono versati in due rate uguali alla fine del primo e del terzo trimestre
 
 dell’anno civile.
+
+26
+27
+
+8
+
+Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria
+di Stato (RU 2004 4263).
+Introdotta dal n. I dell’O del 26 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4617).
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
 Art. 8k
+
+420.11
 
 Regolamento
 
@@ -603,20 +626,7 @@ il rimborso dei contributi in casi motivati quali l’abbandono di un progetto.
 
 2 Il regolamento deve essere approvato dal Consiglio federale.
 
-22
-23
-
-8
-
-Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria di
-Stato (RU 2004 4263).
-Introdotta dal n. I dell’O del 26 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4617).
-
-Ordinanza sulla ricerca
-
 Art. 8l
-
-420.11
 
 Rapporto e controllo
 
@@ -628,12 +638,13 @@ ricerca.
 2 Nel
 
 quadro del controllo dell’adempimento del contratto di prestazioni di cui
-all’articolo 31a della legge, il DFI verifica se è stato rispettato il tasso di contribuzione massimo stabilito nel decreto di finanziamento (art. 8j cpv. 1 lett. b) e approva
-il rapporto.
+all’articolo 31a LPRI, il DFI verifica se è stato rispettato il tasso di contribuzione
+massimo stabilito nel decreto di finanziamento (art. 8j cpv. 1 lett. b) e approva il
+rapporto.
 
 Sezione 3:
 Contributi diretti e altri provvedimenti dell’amministrazione federale
-(art. 6 cpv. 3 e 4 nonché art. 15 e 16 LR)24
+(art. 6 cpv. 3 e 4 nonché art. 15 e 16 LPRI)28
 
 Art. 9
 
@@ -658,12 +669,23 @@ c.
 
 le prestazioni federali auspicate.
 
-3 Le consultazioni previste dalla legge sono svolte dal dipartimento competente.
+3 Le consultazioni previste dalla LPRI sono svolte dal dipartimento competente.
 
 Questo, sentito il DFI, presenta al Consiglio federale una proposta nella quale indica
 in particolare gli oneri di personale e finanziari connessi con l’istituzione o
 l’assunzione del centro di ricerca.
+
+28
+
+Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
+(RU 2004 4263).
+
+9
+
+420.11
 Art. 10
+
+Scienza e ricerca
 
 Contributi e altri provvedimenti
 
@@ -672,8 +694,6 @@ Contributi e altri provvedimenti
 dipartimento competente secondo la natura dei pertinenti compiti, in caso di dubbio,
 al DFI.
 2 Ogni domanda dev’essere motivata. Di regola contiene:
-
-24
 
 a.
 
@@ -684,15 +704,7 @@ b.
 una descrizione delle attività presenti e future, nonché dei motivi per cui
 dev’essere fornito un contributo federale;
 
-Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
-(RU 2004 4263).
-
-9
-
-420.11
 c.
-
-Scienza e ricerca
 
 una ricapitolazione delle spese necessarie all’adempimento dei compiti, della
 situazione finanziaria e delle prestazioni federali auspicate.
@@ -701,19 +713,14 @@ situazione finanziaria e delle prestazioni federali auspicate.
 
 liari e dei centri di ricerca devono essere proporzionati sia alle prestazioni di quest’ultimi, sia alla partecipazione finanziaria di altre collettività, istituzioni o imprese
 interessate.
-4 Il
+4 Il Dipartimento competente decide, in virtù dell’articolo 16 capoverso 7 LPRI, in
 
-Dipartimento competente decide, in virtù dell’articolo 16 capoverso 7 della
-legge, in merito al raggruppamento amministrativo e all’organizzazione razionale dei
-centri di ricerca secondo l’articolo 16 capoverso 1 della legge. Disciplina autonomamente l’attuazione e la procedura di cui all’articolo 16 capoverso 2 della legge ed
-elabora direttive sottoposte all’approvazione del Consiglio federale.25
+merito al raggruppamento amministrativo e all’organizzazione razionale dei centri di
+ricerca secondo l’articolo 16 capoverso 1 LPRI. Disciplina autonomamente
+l’attuazione e la procedura di cui all’articolo 16 capoverso 2 LPRI ed elabora direttive sottoposte all’approvazione del Consiglio federale.29
+5 Il Dipartimento competente decide, in virtù dell’articolo 16 capoverso 7 LPRI,
 
-5 Il
-
-Dipartimento competente decide, in virtù dell’articolo 16 capoverso 7 della
-legge, sull’assegnazione di contributi alle istituzioni di ricerca e ai servizi scientifici
-ausiliari.26
-
+sull’assegnazione di contributi alle istituzioni di ricerca e ai servizi scientifici ausiliari.30
 6 Il DFI può, nel quadro dei crediti stanziati, accordare contributi a istituzioni che
 
 promuovono il dialogo tra scienza e società. I principi seguenti sono applicabili:
@@ -723,7 +730,7 @@ il sostegno avviene sotto forma di contributi fissi, unici o periodici;
 
 b.
 
-il DFI conclude con i beneficiari una convenzione sulle prestazioni.27
+il DFI conclude con i beneficiari una convenzione sulle prestazioni.31
 
 7 Il DFI e il DFE possono, nei limiti dei crediti autorizzati, accordare a istituzioni
 
@@ -731,9 +738,9 @@ scientifiche, segnatamente alle università cantonali e alle scuole universitari
 sapere e del trasferimento di tecnologia e di sapere; possono sostenere questi sforzi
 con altri provvedimenti. In merito sono applicabili i principi seguenti:
 
-25
-26
-27
+29
+30
+31
 
 10
 
@@ -746,47 +753,44 @@ b.
 i contributi sono versati a istituzioni che, nell’ambito di programmi specifici,
 lavorano in rete a livello regionale o nazionale;
 
-c.
-
-l’ammontare dei contributi deve essere proporzionato alle prestazioni proprie
-delle istituzioni beneficiarie a favore della valorizzazione del sapere e del
-trasferimento di tecnologia e di sapere;
-
-d.
-
-il dipartimento competente conclude un contratto di prestazioni con le istituzioni beneficiarie. Il DFI può delegare questa competenza alla Segreteria di
-Stato; il DFE all’Ufficio federale della formazione professionale e della tecnologia (art. 31a LR);
-
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 Introdotto dal n. I dell’O del 28 giu. 2000 (RU 2000 1861). Nuovo testo giusta il n. I
 dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 
-Ordinanza sulla ricerca
+Ordinanza sulla promozione della ricerca e dell’innovazione
 
-e.
+c.
 
 420.11
 
+l’ammontare dei contributi deve essere proporzionato alle prestazioni proprie
+delle istituzioni beneficiarie a favore della valorizzazione del sapere e del
+trasferimento di tecnologia e di sapere;
+
+d.32 il dipartimento competente conclude un contratto di prestazioni con le istituzioni beneficiarie. Il DFI può delegare questa competenza alla Segreteria di
+Stato (art. 31a LPRI).
+e.
+
 i servizi federali coordinano le loro misure di sostegno; garantiscono segnatamente che i contratti di prestazioni siano sufficientemente concertati per
 quanto concerne l’ammontare dei contribuiti, l’attribuzione dei compiti e le
-procedure di controllo. Nell’ambito dell’esame delle domande possono consultare a questo scopo esperti designati di comune accordo.28
+procedure di controllo. Nell’ambito dell’esame delle domande possono consultare a questo scopo esperti designati di comune accordo.33
 
-Art. 10a29
+Art. 10a34
 
 Dichiarazioni comuni d’intenti nell’ambito della COST
 
 Il DFI è autorizzato a decidere in merito alla conclusione di Dichiarazioni comuni
 d’intenti nell’ambito della Cooperazione Europea nel settore della ricerca scientifica
 e tecnica (COST). Può delegare questa competenza alla Segreteria di Stato.
-Art. 10b30
+Art. 10b35
 
 Rappresentanza nel Comitato della COST
 
-La Segreteria di Stato e l’Ufficio dell’integrazione DFAE/DFE31, in nome della
-Segreteria di Stato dell’economia (SECO)32, rappresentano la Svizzera nel Comitato
-di alti funzionari della COST.
-Art. 10c33
+La Segreteria di Stato e l’Ufficio dell’integrazione DFAE/DFE36, in nome della
+Segreteria di Stato dell’economia37, rappresentano la Svizzera nel Comitato di alti
+funzionari della COST.
+Art. 10c38
 
 Accordo d’esecuzione per i programmi di cooperazione nell’ambito
 dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia per
@@ -799,22 +803,25 @@ per l’energia nucleare (NEA) dell’Organizzazione per la cooperazione e lo sv
 economico (OCSE). Può delegare tale competenza all’Ufficio federale dell’energia e
 all’Ispettorato federale della sicurezza nucleare.
 
-28
-29
-30
-31
 32
 33
+34
+35
+36
+37
+38
 
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
 Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
 Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotto dal n. I dell’O del 28 giu. 2000 (RU 2000 1861). Nuovo testo giusta il n. 8
-dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare,
-in vigore dal 1° gen. 2009 (RS 732.21).
+Introdotto dal n. I dell’O del 28 giu. 2000 (RU 2000 1861). Nuovo testo giusta il
+n. 8 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare,
+in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 11
 
@@ -822,14 +829,14 @@ in vigore dal 1° gen. 2009 (RS 732.21).
 
 Scienza e ricerca
 
-Art. 10d34
+Art. 10d39
 
 Accordi di esecuzione nell’ambito della Comunità europea
 dell’energia nucleare (EURATOM)
 
 1 Il DFI è autorizzato a decidere il rinnovo di accordi di esecuzione nell’ambito
 
-dell’Accordo di cooperazione del 14 settembre 197835 tra la Confederazione Svizzera e la Comunità europea dell’energia nucleare nel campo della fusione termonucleare controllata e della fisica dei plasmi.
+dell’Accordo di cooperazione del 14 settembre 197840 tra la Confederazione Svizzera e la Comunità europea dell’energia nucleare nel campo della fusione termonucleare controllata e della fisica dei plasmi.
 2 La Segreteria di Stato è competente per le proroghe nell’ambito degli accordi di
 
 esecuzione in vigore.
@@ -837,7 +844,7 @@ esecuzione in vigore.
 
 DFAE/DFE, l’Ufficio federale dell’energia e l’Amministrazione federale delle
 finanze.
-Art. 10e36
+Art. 10e41
 
 Rinnovo di delegazioni svizzere nell’ambito di cooperazioni
 internazionali
@@ -868,8 +875,8 @@ la Comunità europea dell’energia nucleare (EURATOM).
 che rientrano nella competenza della Commissione delle Comunità europee e
 l’Ufficio federale dell’energia per i progetti legati a EURATOM.
 
-Sezione 3bis:37 Contributi per la cooperazione scientifica bilaterale
-(art. 16 cpv. 3 lett. d LR)
+Sezione 3bis:42 Contributi per la cooperazione scientifica bilaterale
+(art. 16 cpv. 3 lett. d LPRI)
 
 Art. 10f
 
@@ -880,21 +887,20 @@ Principi
 prioritari della politica scientifica estera della Confederazione. I contributi in favore
 della cooperazione scientifica bilaterale previsti in leggi o ordinanze specifiche non
 rientrano tra questi contributi.
-34
-35
-36
-37
+
+39
+40
+41
+42
 
 12
 
 Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 RS 0.424.11
-Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
-(RU 2004 4263).
-Introdotta dal n. I dell’O del 27 feb. 2008, in vigore dal 1° apr. 2008
-(RU 2008 683).
+Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
+Introdotta dal n. I dell’O del 27 feb. 2008, in vigore dal 1° apr. 2008 (RU 2008 683).
 
-Ordinanza sulla ricerca
+Ordinanza sulla promozione della ricerca e dell’innovazione
 
 420.11
 
@@ -953,8 +959,7 @@ un rappresentante dell’UFFT;
 
 c.
 
-un rappresentante degli organi che in virtù del loro settore di competenza
-sono responsabili della valutazione (art. 10k cpv. 2);
+un rappresentante degli organi che in virtù del loro settore di competenza sono responsabili della valutazione (art. 10k cpv. 2);
 
 d.
 
@@ -997,22 +1002,22 @@ un rappresentante della leading house.
 
 3 Possono essere invitati a partecipare alle sedute i rappresentanti di altre istituzioni.
 
-Art. 10k
+Art. 10k43
 
 Messa a concorso e valutazione scientifica dei progetti
 di cooperazione
 
 1 La leading house mette a concorso, su mandato della Segreteria di Stato e d’intesa
-con il Fondo nazionale svizzero e l’UFFT/CTI, i progetti di cooperazione. Nel bando
-di concorso sono menzionati i criteri e le modalità procedurali.
-2 Il Fondo nazionale svizzero e l’UFFT/CTI sono responsabili, nel relativo settore di
-
+con il Fondo nazionale svizzero e la Commissione per la tecnologia e l’innovazione
+(CTI), i progetti di cooperazione. Nel bando di concorso sono menzionati i criteri e
+le modalità procedurali.
+2 Il Fondo nazionale svizzero e la CTI sono responsabili, nel rispettivo settore di
 competenza, della valutazione scientifica dei progetti di cooperazione. Essi:
+
 a.
 
-valutano ed esaminano gli aspetti scientifici dei progetti di cooperazione
-tenendo conto in particolare dell’eccellenza scientifica e, per quanto riguarda
-l’UFFT/CTI, dell’impatto dei progetti sul mercato;
+valutano ed esaminano gli aspetti scientifici dei progetti di cooperazione tenendo conto in particolare dell’eccellenza scientifica e, per quanto riguarda
+la CTI, dell’impatto dei progetti sul mercato;
 
 b.
 
@@ -1020,8 +1025,8 @@ raccomandano alla Segreteria di Stato i progetti di alto livello scientifico.
 
 3 La Segreteria di Stato considera per la fase di selezione i progetti raccomandati dal
 
-Fondo nazionale svizzero e dall’UFFT/CTI e li trasmette al comitato di gestione
-strategica nazionale. Informa i responsabili dei progetti non presi in considerazione.
+Fondo nazionale svizzero e dalla CTI e li trasmette al comitato di gestione strategica
+nazionale. Informa i responsabili dei progetti non presi in considerazione.
 Art. 10l
 
 Selezione dei progetti di cooperazione e decisione finale
@@ -1036,18 +1041,519 @@ accordi bilaterali, delle priorità della cooperazione scientifica bilaterale e 
 3 I progetti di cooperazione presi in considerazione dai gruppi di lavoro bilaterali
 sono integrati nel contratto di prestazioni stipulato tra la Segreteria di Stato e la
 leading house. Nel contratto sono menzionati per ogni progetto il contenuto, la
+
+43
+
+14
+
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
+
 durata, le modalità e gli importi di finanziamento, la partecipazione di terzi e le
 modalità di rendiconto.
 4 La Segreteria di Stato comunica le decisioni ai responsabili dei progetti.
 
-14
+Sezione 3ter:44 Promozione dell’innovazione
+(art. 16a–16i LPRI)
 
-Ordinanza sulla ricerca
+Art. 10m
+
+Basi per la promozione dell’innovazione
+(art. 16a cpv. 4 LPRI)
+
+1 L’UFFT elabora all’attenzione del Consiglio federale le basi per la promozione
+
+dell’innovazione, segnatamente la strategia in materia di politica dell’innovazione.
+2 L’UFFT coordina tale attività con altri servizi federali, in particolare con la CTI.
+
+Art. 10n
+
+Valutazione della promozione dell’innovazione
+(art. 16a cpv. 5 LPRI)
+
+L’UFFT garantisce la valutazione dell’efficacia e dell’efficienza della promozione
+dell’innovazione. Ogni quattro anni riferisce al Consiglio federale sui risultati di tale
+valutazione.
+Art. 10nbis
+
+Valutazione dell’attività della CTI
+(art. 16f cpv. 5 LPRI)
+
+1 La CTI effettua il monitoring e il controlling dei provvedimenti da essa sostenuti.
+2 Il rapporto d’attività di cui all’articolo 16f capoverso 5 LPRI contiene in partico-
+
+lare:
+a.
+
+indicazioni su come sono state attuate le direttive strategiche della Confederazione;
+
+b.
+
+indicazioni sugli effetti economici risultanti dall’attività di promozione;
+
+c.
+
+una panoramica di tutti i progetti e di tutte le domande.
+
+Art. 10o
+
+Contributi CTI a favore di progetti di ricerca applicata e sviluppo
+(art. 16b cpv. 1 e 16f cpv. 1 LPRI)
+
+1 La CTI accorda contributi a progetti di ricerca applicata e sviluppo solo se i partner
+
+che assicurano la valorizzazione del progetto (partner attuatori) sono in grado di
+dimostrare che i risultati della ricerca saranno presumibilmente sfruttati sul mercato.
+A tale riguardo occorre considerare:
+
+44
+
+a.
+
+gli effetti previsti del progetto sulla competitività dei partner attuatori o
+sull’economia;
+
+b.
+
+la prevista creazione di valore aggiunto in Svizzera derivante dall’attuazione;
+
+Introdotta dal n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011 (RU 2010 5461).
+
+15
+
+420.11
+c.
+
+Scienza e ricerca
+
+l’utilità economica prevista per il partner attuatore.
+
+2 La CTI sostiene i progetti al massimo fino alla dimostrazione della capacità dei
+
+prodotti o dei procedimenti di affermarsi sul mercato.
+3 Sono esclusi contributi diretti ai partner attuatori.
+
+Art. 10p
+
+Istituzioni di ricerca aventi diritto ai contributi
+(art. 16b cpv. 1 LPRI)
+
+1 Possono beneficiare dei contributi le seguenti scuole universitarie:
+
+a.
+
+i politecnici federali e le istituzioni di ricerca del settore dei PF;
+
+b.
+
+le università e gli istituti universitari che secondo la legge dell’8 ottobre
+199945 sull’aiuto alle università hanno diritto a contributi;
+
+c.
+
+le scuole universitarie professionali autorizzate secondo la legge del 6 ottobre 199546 sulle scuole universitarie professionali;
+
+d.
+
+le alte scuole pedagogiche riconosciute secondo il diritto cantonale.
+
+2 La CTI valuta il diritto ai contributi di un centro di ricerca in base ai seguenti
+
+criteri:
+a.
+
+l’attività di ricerca è lo scopo del centro di ricerca;
+
+b.
+
+i responsabili e i proprietari dei centri di ricerca non ottengono vantaggi pecuniari dall’attività del centro;
+
+c.
+
+in termini di qualità, la ricerca del centro di ricerca è comparabile a quella
+delle scuole universitarie aventi diritto ai contributi;
+
+d.
+
+il centro di ricerca collabora regolarmente con le scuole universitarie di cui al
+capoverso 1.
+
+Art. 10q
+
+Partecipazione dei partner attuatori
+(art. 16b cpv. 1 lett. d LPRI)
+
+1 Il partner attuatore fornisce la propria partecipazione alla metà dei costi complessi-
+
+vi del progetto corrispondendo in contanti all’istituzione avente diritto ai contributi
+una parte uguale almeno al 10 per cento dei contributi federali.
+2 In singoli casi, la CTI può:
+
+a.
+
+fissare un’aliquota inferiore al 10 per cento qualora le capacità economiche
+del partner attuatore non siano sufficienti;
+
+b.
+
+fissare un’aliquota superiore al 10 per cento qualora l’attività di ricerca
+dell’istituzione di ricerca avente diritto ai contributi abbia marcatamente le
+caratteristiche di una prestazione di servizio.
+
+3 La CTI può, in via eccezionale, fissare una partecipazione del partner attuatore ai
+
+costi complessivi del progetto inferiore al 50 per cento se:
+45
+46
+
+16
+
+RS 414.20
+RS 414.71
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
 
 420.11
 
+a.
+
+il progetto presenta rischi di realizzazione superiori alla media e nel contempo promette un successo economico superiore alla media;
+
+b.
+
+i risultati previsti non giovano unicamente al partner attuatore, bensì anche a
+una vasta cerchia di utenti non coinvolti nel progetto; o
+
+c.
+
+la partecipazione del partner attuatore, insieme a un finanziamento di terzi
+che non derivi da fondi della Confederazione, copre almeno la metà dei costi.
+
+Art. 10r
+
+Progetti senza partner attuatori
+(art. 16b cpv. 2 LPRI)
+
+1 La CTI può sostenere studi di fattibilità, prototipi e impianti sperimentali relativi a
+
+progetti con un significativo potenziale innovativo e senza partner attuatori se tali
+progetti preliminari:
+a.
+
+forniscono risultati segnatamente sotto forma di simulazioni computerizzate,
+modelli di calcolo, risultati di misurazioni sperimentali, dati statistici nonché
+rapporti su studi clinici e preclinici;
+
+b.
+
+contribuiscono a una valutazione affidabile delle possibilità di valorizzazione
+economica dei risultati della ricerca e dei rischi ad essa legati; e
+
+c.
+
+sono effettuati in una prima fase di sviluppo con l’intento di convincere eventuali partner attuatori del potenziale dello sfruttamento economico dei risultati della ricerca.
+
+2 La CTI può sostenere studi di fattibilità, prototipi e impianti sperimentali senza
+
+partner attuatori al massimo per 18 mesi.
+Art. 10s
+
+Calcolo dei contributi a favore di progetti di ricerca applicata e
+sviluppo
+(art. 16b LPRI)
+
+1 I contributi per i progetti di ricerca applicata e sviluppo nonché la partecipazione
+
+dei partner attuatori sono calcolati in base ai costi complessivi di progetto computabili.
+2 I costi complessivi di progetto computabili sono:
+
+a.
+
+i costi per il personale impiegato nel progetto nonché la retribuzione per prestazioni di ricerca di terzi connesse al progetto;
+
+b.
+
+i costi per apparecchiature e materiali connessi al progetto;
+
+c.
+
+i costi per l’utilizzo di apparecchiature e impianti di produzione, così come
+altri costi connessi al progetto, in particolare per l’infrastruttura e per le spese
+di viaggio.
+
+3 Non rientrano tra i costi complessivi di progetto computabili in particolare i costi
+
+per:
+a.
+
+l’ottimizzazione del prodotto e dei processi di fabbricazione in serie;
+
+b.
+
+le certificazioni;
+
+c.
+
+l’immissione sul mercato.
+17
+
+420.11
+
+Scienza e ricerca
+
+4 I contributi CTI coprono i costi degli aventi diritto ai contributi di cui al capo-
+
+verso 2 lettera a. In casi motivati, coprono inoltre i costi di cui al capoverso 2 lettera b.
+5 I contributi coprono in ogni caso al massimo la metà dei costi complessivi di pro-
+
+getto computabili. Sono fatti salvi contributi CTI più cospicui erogati per progetti di
+cui all’articolo 10q capoverso 3 lettere a e b nonché all’articolo 10r.
+6 I contributi per i costi indiretti di progetto (overhead) sono accordati unicamente
+alle scuole universitarie professionali con una contabilità analitica. Essi confluiscono
+nei contributi per i costi del personale.
+7 I dettagli relativi al calcolo dei contributi sono definiti nell’allegato.
+
+Art. 10t
+
+Assegni per l’innovazione
+(art. 16b LPRI)
+
+1 Le
+
+piccole e le medie imprese possono richiedere un importo (assegno per
+l’innovazione) alla CTI per l’elaborazione di un breve studio di fattibilità da parte di
+un’istituzione di ricerca di cui all’articolo 10p.
+
+2 L’impresa stipula una convenzione di collaborazione con un’istituzione di ricerca
+
+di cui all’articolo 10p. L’istituzione può riscuotere l’assegno per l’innovazione
+presso la CTI sulla base di un contratto secondo l’articolo 10y capoverso 1. La convenzione di collaborazione è oggetto di tale contratto.
+3 L’importo unitario massimo per assegno e l’importo complessivo a disposizione
+
+sono definiti in base al decreto di finanziamento del Parlamento.
+4 Un’impresa può ricevere al massimo un assegno per l’innovazione ogni quattro
+
+anni.
+Art. 10u
+
+Imprenditorialità basata sulla scienza
+(art. 16c cpv. 1 LPRI)
+
+1 La CTI può sostenere mediante contributi programmi per la sensibilizzazione di
+
+potenziali imprenditori e programmi per la formazione di giovani imprenditori prima
+e dopo la costituzione dell’impresa.
+2 I programmi devono soddisfare le seguenti condizioni minime:
+
+a.
+
+gli istruttori possiedono un’esperienza imprenditoriale pratica coronata da
+successo. È ammessa una deroga in via eccezionale per gli istruttori che insegnano in un ambito molto specifico;
+
+b
+
+l’operatore che offre il programma definisce criteri chiari per la selezione dei
+partecipanti. Tali criteri riguardano in particolare l’impegno dei partecipanti
+e la qualità della loro idea imprenditoriale.
+
+3 La CTI definisce con l’operatore di un programma che intende sostenere un mas-
+
+simale di spesa entro i limiti dei fondi disponibili.
+
+18
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+Art. 10v
+
+420.11
+
+Costituzione e sviluppo di imprese la cui attività è basata
+sulla scienza
+(art. 16c cpv. 2 LPRI )
+
+1 I giovani imprenditori possono ottenere assistenza, consulenza e sostegno dalla CTI
+
+se sono soddisfatte le condizioni seguenti:
+a.
+
+la sede dell’impresa si trova in Svizzera oppure il luogo di costituzione
+dell’impresa è la Svizzera;
+
+b.
+
+il prodotto, il processo o il piano imprenditoriale:
+1. è innovativo e basato sulla scienza, e
+2. presenta un importante potenziale di mercato;
+
+c.
+
+il gruppo costitutivo mostra un grande impegno nel progetto e dispone delle
+competenze necessarie per l’attuazione.
+
+2 La CTI stipula un contratto con il giovane imprenditore secondo l’articolo 10y
+capoverso 1. Tale contratto definisce, in particolare, gli obiettivi intermedi e gli
+ulteriori obblighi dell’avente diritto.
+
+Art. 10w
+
+Promozione del trasferimento di sapere e tecnologie tra le istituzioni
+di ricerca e l’economia
+(art. 16c cpv. 3 LPRI)
+
+1 La CTI può accordare contributi a organizzazioni senza scopo di lucro per le loro
+
+prestazioni di promozione dello scambio di informazioni tra le istituzioni di ricerca e
+l’economia.
+2 Essa fissa con tali organizzazioni, in un contratto secondo l’articolo 10y capoverso
+1, un limite di spesa annuo entro i limiti dei fondi disponibili. Essa considera a tal
+fine gli altri flussi di capitali da parte di enti pubblici e di terzi a favore delle organizzazioni in questione e altre misure regionali nel settore del trasferimento di sapere
+e tecnologie.
+
+Art. 10x
+
+Domanda di contribuzione a progetti di ricerca applicata e sviluppo
+
+1 L’istituzione di ricerca e i partner attuatori presentano congiuntamente la domanda
+
+di contribuzione per un progetto di ricerca applicata e sviluppo.
+2 La domanda include:
+
+a.
+
+la descrizione del progetto;
+
+b.
+
+i costi complessivi di progetto previsti, ripartiti per anno secondo le categorie
+definite all’articolo 10s capoverso 2;
+
+c.
+
+il contributo CTI richiesto;
+
+d.
+
+le prestazioni proprie dei partner attuatori.
+
+3 La descrizione del progetto costituisce una base sufficiente per effettuare la valuta-
+
+zione scientifica ed economica dei lavori previsti. Essa fornisce informazioni in
+particolare riguardo ai seguenti elementi:
+
+19
+
+420.11
+
+Scienza e ricerca
+
+a.
+
+livello innovativo rispetto allo stato attuale della ricerca e della tecnologia
+nonché in relazione alla situazione di concorrenza sul mercato;
+
+b.
+
+pianificazione dell’iter di progetto, obiettivi quantitativi e programma di attuazione per il raggiungimento dell’utilità economica;
+
+c.
+
+risorse personali e materiali necessarie per la realizzazione del progetto;
+
+d.
+
+competenze dei richiedenti necessarie per la riuscita del progetto.
+
+Art. 10y
+
+Contratto sulla concessione di misure promozionali
+(art. 16f cpv. 1 e 28a cpv. 1 lett. c LPRI)
+
+1 Se la CTI approva una domanda di contribuzione o un’altra misura promozionale,
+
+stipula un contratto con il richiedente. Tale contratto disciplina segnatamente:
+a.
+
+l’oggetto e la portata della misura promozionale;
+
+b.
+
+gli obblighi dei richiedenti.
+
+2 Se la CTI vincola la concessione di contributi alla condizione che il partner di
+
+ricerca e il partner attuatore abbiano stipulato una convenzione sulla proprietà intellettuale e sui diritti di utilizzazione, oppure se il partner di ricerca e il partner attuatore presentano tale convenzione alla CTI prima della stipula del contratto di cui al
+capoverso 1, tale convenzione deve stabilire segnatamente:
+a.
+
+che i partner attuatori, in relazione ai beni e ai servizi che si basano sui risultati del progetto sostenuto, hanno diritto all’utilizzo e alla valorizzazione gratuiti dei risultati del progetto sostenuto nonché alla proprietà intellettuale;
+
+b.
+
+eventuali diritti a indennità;
+
+c.
+
+la tutela del segreto e i diritti di pubblicazione.
+
+3 In casi motivati, nella convenzione il partner di ricerca e il partner attuatore pos-
+
+sono convenire un disciplinamento che deroghi alle disposizioni di cui al capoverso
+2 lettera a. La deroga può interessare il diritto alla proprietà intellettuale ma non il
+diritto dei partner attuatori all’utilizzo e alla valorizzazione gratuiti dei risultati del
+progetto sostenuto.
+4 La CTI deve essere informata di tutti i depositi di brevetto effettuati in relazione ad
+
+un progetto in corso.
+Art. 10z
+
+Programmi e progetti internazionali
+(art. 16d e 16f cpv. 2 e 3 LPRI)
+
+1 Fatto salvo il capoverso 2, l’UFFT ha i seguenti compiti nell’ambito dei programmi
+
+e dei progetti internazionali:
+
+20
+
+a.
+
+prepara le basi per accordi sulla partecipazione a programmi internazionali
+nell’ambito dell’innovazione;
+
+b.
+
+partecipa alla concezione, alla pianificazione e alla realizzazione di attività di
+promozione in seno a organi internazionali;
+
+c.
+
+promuove l’informazione sui programmi internazionali.
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
+
+2 La CTI ha i seguenti compiti nell’ambito dei programmi e dei progetti internazio-
+
+nali:
+a.
+
+partecipa alla concezione, alla pianificazione e alla realizzazione di attività di
+promozione nonché alla valutazione di progetti internazionali in seno a organi internazionali, per quanto negli accordi internazionali non sia prevista una
+diversa assegnazione delle competenze. Essa valuta tali progetti, emette raccomandazioni e decide in merito alla concessione di contributi CTI ai partner
+ricercatori svizzeri;
+
+b.
+
+promuove l’informazione sui programmi, per quanto negli accordi internazionali non sia prevista una diversa assegnazione delle competenze.
+
 Sezione 4: Politica di ricerca, pianificazione
-(art. 20 a 27 LR)
+(art. 20 a 27 LPRI)
 
 Art. 11
 
@@ -1055,9 +1561,10 @@ Finalità della politica svizzera di ricerca
 
 1 Il DFI fissa il termine entro il quale il Consiglio svizzero della scienza e della
 
-tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.38
-2 Svolge le consultazioni secondo l’articolo 22 capoverso 2 della legge.
+tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.47
+2 Il DFI e il DFE svolgono le consultazioni di cui all’articolo 22 capoverso 2 LPRI
 
+nei loro rispettivi settori di competenza.48
 Art. 12
 
 Programmi pluriennali
@@ -1077,48 +1584,48 @@ svolta;
 
 c.
 
-il modo di coordinamento delle loro attività di cui agli articoli 17 e 18 della
-legge;
+il modo di coordinamento delle loro attività di cui agli articoli 17 e 18 LPRI;
 
 d.
 
 le ripercussioni a livello del personale e a livello finanziario.
 
-2 La Segreteria di Stato fissa il termine entro il quale le istituzioni di promovimento
+2 La Segreteria di Stato fissa per le istituzioni di promovimento della ricerca, e
 
-della ricerca devono presentare i loro programmi pluriennali.39
+l’UFFT per la CTI, il termine entro il quale devono presentare i loro programmi
+pluriennali. 49
+
+47
+48
+49
+
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+
+21
+
+420.11
+
+Scienza e ricerca
+
 3 I Politecnici federali e gli istituti annessi coordinano i loro programmi pluriennali
 
-con la pianificazione secondo la legge federale dell’8 ottobre 199940 sull’aiuto alle
-università.41
+con la pianificazione secondo la legge federale dell’8 ottobre 199950 sull’aiuto alle
+università.51
 Art. 13
 
 Verificazione dei programmi pluriennali
 
 1 Ogni organo della ricerca verifica, all’atto dell’allestimento della pianificazione
 
-annua secondo l’articolo 27 della legge, la validità del suo programma pluriennale.
-2 Comunica al DFI i motivi per i quali sono necessarie modificazioni.
+annua secondo l’articolo 27 LPRI, la validità del suo programma pluriennale.
+2 L’organo della ricerca, ad eccezione della CTI, comunica al DFI i motivi per i quali
 
-38
-39
-40
-41
-
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-RS 414.20
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-
-15
-
-420.11
-
-Scienza e ricerca
-
+sono necessarie eventuali modifiche; la CTI li comunica al DFE.52
 Art. 14
 
 Piano di ripartizione delle istituzioni di promovimento della ricerca
@@ -1129,11 +1636,11 @@ dell’onere complessivo; a titolo di comparazione, devono essere menzionate le 
 corrispondenti dei due anni precedenti. La ripartizione prevista dev’essere motivata.
 
 Sezione 5: Disposizioni comuni per gli organi della ricerca
-(art. 28a, 31 e 31a LR)42
+(art. 28a, 31 e 31a LPRI)53
 
 Art. 15
 
-Rapporti43
+Rapporti54
 
 1 Le istituzioni di promovimento della ricerca e la Conferenza universitaria svizzera
 
@@ -1142,7 +1649,7 @@ attività.
 2 Le istituzioni di promovimento della ricerca includono nei loro programmi plurien-
 
 nali un rapporto su attività finanziate con risorse federali durante i quattro anni precedenti.
-Art. 15a44
+Art. 15a55
 
 Proprietà intellettuale
 
@@ -1151,12 +1658,28 @@ Proprietà intellettuale
 tive al promovimento della valorizzazione dei risultati della ricerca, tali condizioni
 comprendono in particolare i seguenti punti:
 
-42
-43
-44
-45
+50
+51
+52
+53
+54
+55
 
-16
+22
+
+RS 414.20
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
+Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
 
 a.
 
@@ -1178,17 +1701,7 @@ d.
 
 se l’istituzione per la quale il ricercatore lavora sfrutta i diritti di proprietà
 intellettuale sui risultati della ricerca, versa al ricercatore un equo compenso
-secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni45;
-
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-RS 220
-
-Ordinanza sulla ricerca
-
-420.11
+secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni56;
 
 e.
 
@@ -1196,14 +1709,11 @@ se l’istituzione per la quale il ricercatore lavora non sfrutta i diritti di p
 parte del ricercatore, quest’ultimo può chiedere il ritrasferimento dei diritti di
 proprietà intellettuale;
 
-f.
-
-se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
+f.57 se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
 ottengono risultati rilevanti in materia di diritti di proprietà intellettuale,
-l’istituzione sostenuta dalla Confederazione partecipa allo sfruttamento di
-tali diritti almeno nella proporzione in cui la Confederazione ha partecipato
-al costo complessivo del progetto in questione. Le disposizioni di cui alle lettere b–e sono applicabili per analogia.
-
+l’istituzione sostenuta dalla Confederazione partecipa allo sfruttamento di tali diritti almeno nella proporzione in cui la Confederazione ha partecipato al
+costo complessivo del progetto in questione. Sono esclusi i progetti di ricerca
+applicata e di sviluppo di cui all’articolo 10o. Le disposizioni di cui alle lettere b-e sono applicabili per analogia.
 2 Se l’istituzione per la quale il ricercatore lavora non adempie i suoi obblighi vin-
 
 colati allo stanziamento di aiuti federali, la Confederazione può ridurre i contributi
@@ -1213,10 +1723,25 @@ Sezione 6: Entrata in vigore
 Art. 16
 La presente ordinanza entra in vigore il 1° luglio 1985.
 
-Disposizioni transitorie della modifica del 26 settembre 200846
+56
+57
+
+RS 220
+Nuovo testo giusta il n. I dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011
+(RU 2010 5461).
+
+23
+
+420.11
+
+Scienza e ricerca
+
+Disposizioni transitorie della modifica del 26 settembre 200858
 Per l’anno 2009 vige quanto segue:
 
-46
+58
+
+24
 
 a.
 
@@ -1228,10 +1753,105 @@ i contributi sono versati in un’unica rata entro la fine dell’anno.
 
 RU 2008 4617
 
-17
+420.11
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+Allegato59
+(art. 10s cpv.7)
+
+Calcolo dei contributi CTI a favore di progetti di ricerca
+applicata e sviluppo
+1.
+
+Sono computabili i costi per il personale delle seguenti categorie:
+
+1.1
+
+responsabile di progetto;
+
+1.2
+
+sostituto responsabile di progetto;
+
+1.3
+
+scienziato esperto;
+
+1.4
+
+collaboratore scientifico;
+
+1.5
+
+tecnico, programmatore.
+
+2.
+
+I costi per il personale sono composti dal salario lordo (inclusa la 13a mensilità) e dalle prestazioni sociali. Nel settore dei PF la quota del datore di lavoro pari al 14 per cento per i contributi sociali è computata in modo addizionale.
+
+3.
+
+Per ogni categoria vale il rispettivo importo massimo orario (con e senza
+overhead) seguente:
+Categoria
+
+Tariffa A
+(con
+overhead)
+Fr.
+
+Tariffa B
+(senza
+overhead)
+Fr.
+
+Responsabile di progetto
+
+148
+
+105
+
+Sostituto responsabile di progetto
+
+127
+
+87
+
+Scienziato esperto
+
+105
+
+71
+
+Collaboratore scientifico
+
+84
+
+60
+
+Tecnico, programmatore
+
+74
+
+54
+
+Tariffa A: è applicata alle scuole universitarie professionali con contabilità
+analitica e comprende le prestazioni sociali del datore di lavoro e i costi comuni generati dal progetto (overhead). È fatta la salva la disposizione transitoria della modifica del 24 novembre 2010.
+Tariffa B: è applicata alle scuole universitarie che non rientrano nella tariffa
+A e ai centri di ricerca senza scopo di lucro e comprende le prestazioni sociali del datore di lavoro. È fatta la salva la disposizione transitoria della modifica del 24 novembre 2010.
+4. Il massimo di ore lavorative computabili è:
+a)
+152 ore lavorative per persona e mese;
+b) 1824 ore lavorative per persona e anno.
+59
+
+Introdotto dal n. II dell'O del 24 nov. 2010 in vigore dal 1° gen. 2011 (RU 2010 5461).
+
+25
 
 420.11
 
-18
+26
 
 Scienza e ricerca
