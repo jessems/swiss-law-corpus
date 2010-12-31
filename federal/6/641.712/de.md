@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Verordnung vom 8. Juni 2007 über die CO<sub>2</sub>-Abgabe (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100401-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.712
 
 (CO2-Verordnung)
-vom 8. Juni 2007 (Stand am 1. April 2010)
+vom 8. Juni 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6, 7 Absatz 3, 10, 11, 15 und 15bis Absatz 1 des
@@ -981,23 +981,19 @@ je 1000 kg
 
 1999
 
-– – – – – mittel und schwer
-– – – – andere Destillate und Produkte:
-
-114.20
-je 1000 l
-bei 15 °C
-
-– – – – Gasöl
 24
+
 25
 
 14
 
-95.50
+– – – – – mittel und schwer
+– – – – andere Destillate und Produkte:
+
+114.20
 
 Fassung gemäss Ziff. I der V des UVEK vom 19. Nov. 2009 (AS 2009 5945). Bereinigt
-gemäss Ziff. II der V vom 12. Mai 2010, in Kraft seit 1. April 2010 (AS 2010 2167).
+gemäss Ziff. II der V vom 12. Mai 2010 (AS 2010 2167) und Art. 6 der CO2-Kompensationsverordnung vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2011 17).
 SR 632.10 Anhang
 
 641.712
@@ -1010,19 +1006,16 @@ Warenbezeichnung
 
 Abgabesatz
 Fr.
+je 1000 l
+bei 15 °C
+
+– – – – Gasöl
+
+95.50
 je 1000 kg
 
-9100
-9900
-
 – – – – andere
-– Ölabfälle:
-– – Polychlordiphenyle (PCB), Polychlorterphenyle
-(PCT) oder Polybromdiphenyle (PBB) enthaltend
-– – andere
 
-114.20
-114.20
 114.20
 je 1000 l
 bei 15 °C
