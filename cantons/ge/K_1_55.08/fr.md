@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 55.08"
 title: "Règlement sur le sort du cadavre et la sépulture"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178768/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31736"
 format: "pdf"
 ---
@@ -27,14 +27,14 @@ Art. 1 Levée de corps
 1 En cas de levée de corps, le certificat ou constat de décès est établi par le médecin appelé sur les lieux.
 2 Si la police ordonne le transfert du corps à l'Institut universitaire de médecine légale (ci-après : l'institut), le certificat de décès est délivré par le directeur de l'institut ou un médecin
 autorisé par lui.
-3 Dès que le corps a été identifié, les proches sont avertis par la police, le juge d'instruction chargé du dossier ou le parquet.
+3 Dès que le corps a été identifié, les proches sont avertis par la police ou par le Ministère public (2).
 4 Les examens médico-légaux sont pratiqués dans le délai le plus bref possible. Dès que les circonstances le permettent, le corps peut être présenté aux proches et est remis à leur
 disposition.
 Art. 2 Contrôle
 L'institut est chargé de la vérification des décès, sous la surveillance du département de la sécurité, de la police et de l’environnement (1).
 Art. 3 Enquête judiciaire
 1 S'il y a intérêt à déterminer exactement les causes et circonstances d'un décès, le département de la sécurité, de la police et de l’environnement (1) sursoit à l'autorisation d'inhumer ou
-d'incinérer. Il dénonce immédiatement les faits au procureur général et lui transmet le dossier.
+d'incinérer. Il dénonce immédiatement les faits au Ministère public(2) et lui transmet le dossier.
 2 Dans ce cas, le corps est déposé à l'institut, à disposition des autorités judiciaires.
 
 Chapitre II Inhumation, incinération, transport et exhumation de cadavres
@@ -80,8 +80,11 @@ Entrée en vigueur
 01.09.2006
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (2, 3, 8/1)
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 3/1, 8/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/3, 3/1)
