@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 07"
 title: "Loi sur l'Hospice général"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/178615/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31723"
 format: "pdf"
 ---
@@ -193,7 +193,7 @@ Les relations entre l'Hospice général et son personnel sont régies par la lé
 médicaux.
 Art. 24 Secret de fonction
 1 Le conseil d'administration, la direction et les membres du personnel sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs
-fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(1), du 5 octobre 2001, ne leur permet pas de les
+fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(2), du 5 octobre 2001, ne leur permet pas de les
 communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel chargés d'effectuer des enquêtes en lien avec l'octroi de prestations d'aide sociale sont assermentés par le Conseil d'Etat conformément à la loi sur la
@@ -204,7 +204,7 @@ de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation r
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son
 président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+7 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (1)
 Art. 25 Communication de données
 La communication de données personnelles pertinentes, y compris par voie électronique, est autorisée :
 a) entre l'Hospice général et les différents services de l'Etat et des communes lorsqu'elle est nécessaire à l'accomplissement des tâches prévues par une loi;
@@ -275,9 +275,12 @@ Entrée en vigueur
 
 16.05.2006
 
+27.08.2009
 31.08.2010
 
+01.01.2011
 31.08.2010
 
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (24/1)
+Modifications :
+1. n.t. : 24/7
+2. n.t. : rectification selon 7C/1, B 2 05 (24/1)
