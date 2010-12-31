@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20100301-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 1. März 2010)
+vom 24. März 2000 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -88,14 +88,14 @@ Bundespersonal
 f.7
 
 des Bundesverwaltungsgerichts, des Bundesstrafgerichts und des Bundespatentgerichts, soweit das Verwaltungsgerichtsgesetz vom 17. Juni 20058,
-das Strafgerichtsgesetz vom 4. Oktober 20029 und das Patentgerichtsgesetz
-vom 20. März 200910 nichts anderes vorsehen;
+das Strafbehördenorganisationsgesetz vom 19. März 20109 und das Patentgerichtsgesetz vom 20. März 200910 nichts anderes vorsehen;
 
 g.
 
 des Bundesgerichtes nach dem Bundesrechtspflegegesetz vom 16. Dezember
-194311.
+194311;
 
+h.12 des Sekretariats der Aufsichtsbehörde über die Bundesanwaltschaft.
 2 Es gilt nicht:
 
 a.
@@ -105,7 +105,7 @@ gewählten Personen;
 
 b.
 
-für Lehrlinge, die dem Bundesgesetz vom 19. April 197812 über die Berufsbildung unterstehen.
+für Lehrlinge, die dem Bundesgesetz vom 19. April 197813 über die Berufsbildung unterstehen.
 
 Art. 3
 
@@ -120,6 +120,7 @@ Arbeitgeber
 11
 
 12
+13
 
 2
 
@@ -141,13 +142,13 @@ die Schweizerischen Bundesbahnen;
 
 e.
 
-das Bundesgericht.
+das Bundesgericht;
 
-Fassung gemäss Anhang Ziff. 1 des Patentgerichtsgesetzes vom 20. März 2009, in Kraft
-seit 1. März 2010 (SR 173.41).
+Fassung gemäss Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 SR 173.32
 SR 173.71
-SR 173.41; AS 2010 513
+SR 173.41
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -162,6 +163,8 @@ Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang
 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Heute:
 nach dem Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Abs. 3, 1991 857 Anhang Ziff. 4,
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2, Anhang Ziff. 1,
 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang
@@ -171,14 +174,16 @@ Ziff. I 1]. Heute: das BG vom 13. Dez. 2002 (SR 412.10)
 
 Gesetz
 
+f.14 die Bundesanwaltschaft;
+g.15 die Aufsichtsbehörde über die Bundesanwaltschaft.
 2 Die Departemente, die Bundeskanzlei, die Gruppen und Ämter sowie die dezentra-
 
 lisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat
-die entsprechenden Befugnisse überträgt.13
+die entsprechenden Befugnisse überträgt.16
 3 Das
 
 Bundesverwaltungsgericht, das Bundesstrafgericht und das Bundespatentgericht gelten als Arbeitgeber, soweit ihnen die einschlägigen Gesetze oder der
-Bundesrat die entsprechenden Befugnisse übertragen.14
+Bundesrat die entsprechenden Befugnisse übertragen.17
 
 Art. 4
 
@@ -193,6 +198,12 @@ Absätzen 2 und 3 genannten Ziele beitragen.
 2 Die Arbeitgeber setzen ihr Personal auf zweckmässige, wirtschaftliche und sozial
 
 verantwortbare Weise ein; sie treffen geeignete Massnahmen:
+
+14
+15
+16
+17
+
 a.
 
 zur Gewinnung und Erhaltung von geeignetem Personal;
@@ -240,27 +251,27 @@ k.
 
 zu einer umfassenden Information ihres Personals.
 
+Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Eingefügt durch Anhang Ziff. 5 des Strafgerichtsgesetzes vom 4. Okt. 2002
+(AS 2003 2133; BBl 2001 4202). Fassung gemäss Anhang Ziff. 1 des Patentgerichtsgesetzes vom 20. März 2009, in Kraft seit 1. März 2010 (AS 2010 513; BBl 2008 455).
+
+3
+
+172.220.1
+
+Bundespersonal
+
 3 Sie sorgen für die Verhinderung von Willkür im Arbeitsverhältnis und führen ein
 
 Beurteilungssystem ein, das auf Mitarbeitergesprächen aufbaut; dieses bildet die
 Grundlage für eine leistungsgerechte Entlöhnung und zielorientierte Entwicklung
 der Angestellten.
-
-13
-14
-
-Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Eingefügt durch Anhang Ziff. 5 des Strafgerichtsgesetzes vom 4. Okt. 2002 (SR 173.71).
-Fassung gemäss Anhang Ziff. 1 des Patentgerichtsgesetzes vom 20. März 2009, in Kraft
-seit 1. März 2010 (SR 173.41).
-
-3
-
-172.220.1
 Art. 5
-
-Bundespersonal
 
 Koordination und Controlling
 
@@ -270,7 +281,7 @@ prüft periodisch, ob die Ziele dieses Gesetzes erreicht werden; er erstattet de
 Massnahmen. Er vereinbart mit den parlamentarischen Aufsichtskommissionen
 Form und Inhalt der Berichterstattung.
 2 Er sorgt dafür, dass die Arbeitgeber ein geeignetes Controlling-System anwenden.
-3 Der Bundesrat kann das Personalwesen der nach Artikel 2 Absatz 4 RVOG15 mit
+3 Der Bundesrat kann das Personalwesen der nach Artikel 2 Absatz 4 RVOG18 mit
 
 Verwaltungsaufgaben betrauten Organisationen und Dritten durch eine geeignete
 Fachstelle koordinieren lassen.
@@ -286,7 +297,7 @@ geregelten Rechten und Pflichten.
 2 Soweit dieses Gesetz und andere Bundesgesetze nichts Abweichendes bestimmen,
 
 gelten für das Arbeitsverhältnis sinngemäss die einschlägigen Bestimmungen des
-Obligationenrechts16 (OR).
+Obligationenrechts19 (OR).
 3 Das Arbeitsverhältnis wird im Rahmen der Bestimmungen nach Absatz 2 durch
 
 Ausführungsbestimmungen (Art. 37), insbesondere den
@@ -312,8 +323,8 @@ len.
 
 sind die zivilen Gerichte zuständig.
 
-15
-16
+18
+19
 
 4
 
@@ -324,7 +335,7 @@ SR 220
 
 Gesetz
 
-Art. 6a17
+Art. 6a20
 
 Entlöhnung und weitere Vertragsbedingungen
 des obersten Kaders und der Mitglieder leitender Organe
@@ -365,20 +376,20 @@ Unternehmen und Anstalten, die diesem Gesetz unterstellt sind, kapital- und stim
 6 Der Bundesrat sorgt dafür, dass die Grundsätze nach den Absätzen 1–5 für alle
 
 privatrechtlichen Unternehmen sinngemäss angewendet werden, die der Bund kapital- und stimmenmässig beherrscht und die ihren Sitz in der Schweiz haben. Ausgenommen sind Gesellschaften, deren Aktien an einer Börse kotiert sind. Für diese
-gelten die Artikel 663bbis und 663c Absatz 3 des Obligationenrechts18.19
+gelten die Artikel 663bbis und 663c Absatz 3 des Obligationenrechts21.22
 
-17
+20
 
-18
-19
+21
+22
 
 Eingefügt durch Ziff. I 2 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
 Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
-Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297 300;
+Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297;
 BBl 2002 7496 7514).
 SR 220
 Fassung gemäss Ziff. II des BG vom 7. Okt. 2005, in Kraft seit 1. Jan. 2007
-(AS 2006 2629 2632; BBl 2004 4471).
+(AS 2006 2629; BBl 2004 4471).
 
 5
 
@@ -429,7 +440,7 @@ ren geschlossen werden. Dauert es länger, so gilt es als unbefristet. Ohne Unte
 aneinander gereihte befristete Arbeitsverhältnisse gelten ebenfalls nach fünf Jahren
 als unbefristet. Der Bundesrat kann für bestimmte Berufskategorien Ausnahmen
 vorsehen.
-3 …20
+3 …23
 4 Die
 
 Bundesversammlung und das Bundesgericht können je für ihren Bereich
@@ -442,12 +453,12 @@ lungsorgan unabhängig sein muss, die Wahl auf Amtsdauer vorsehen.
 
 Personen aus wichtigen Gründen vor Ablauf der Amtsdauer umgestalten oder auflösen.
 
-20
+23
 
 6
 
 Aufgehoben durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 172.220.1
 
@@ -465,7 +476,7 @@ auf jeden Zeitpunkt beendigen.
 a.
 
 beim Erreichen der Altersgrenze nach Artikel 21 des Bundesgesetzes vom
-20. Dezember 194621 über die Alters- und Hinterlassenenversicherung
+20. Dezember 194624 über die Alters- und Hinterlassenenversicherung
 (AHVG);
 
 b.
@@ -528,10 +539,9 @@ zugestehen, wenn keine wesentlichen Interessen entgegenstehen.
 6 Nach Ablauf der Probezeit gelten als Gründe für die ordentliche Kündigung durch
 
 den Arbeitgeber:
-a.
-21
 
-die Verletzung wichtiger gesetzlicher oder vertraglicher Pflichten;
+24
+
 SR 831.10
 
 7
@@ -539,6 +549,10 @@ SR 831.10
 172.220.1
 
 Bundespersonal
+
+a.
+
+die Verletzung wichtiger gesetzlicher oder vertraglicher Pflichten;
 
 b.
 
@@ -599,11 +613,28 @@ wichtige Formvorschriften verletzt;
 
 b.
 
-nach Artikel 12 Absätze 6 und 7 nicht begründet ist; oder
+nach Artikel 12 Absätze 6 und 7 nicht begründet ist;
 
 c.
 
-zur Unzeit nach Artikel 336c OR22 erfolgt ist.
+zur Unzeit nach Artikel 336c OR25 erfolgt ist; oder
+
+d.26 deshalb ausgesprochen wurde, weil die betroffene Person in guten Treuen
+eine Anzeige nach Artikel 22a Absatz 1 oder eine Meldung nach Artikel 22a
+Absatz 4 erstattet oder weil sie als Zeuge oder Zeugin ausgesagt hat.
+
+25
+26
+
+8
+
+SR 220
+Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+
+172.220.1
+
+Gesetz
 
 2 Verlangt der Arbeitgeber bei der Beschwerdeinstanz nicht innert 30 Tagen nach
 
@@ -613,21 +644,13 @@ Eingang der geltend gemachten Nichtigkeit die Feststellung der Gültigkeit der K
 möglich ist, eine zumutbare andere Arbeit an, wenn er oder die Beschwerdeinstanz
 die Kündigung aufgehoben hat, insbesondere weil sie:
 a.
-22
-
-8
 
 missbräuchlich nach Artikel 336 OR ist; oder
-SR 220
-
-Gesetz
-
-172.220.1
 
 b.
 
 diskriminierend nach Artikel 3 oder 4 des Gleichstellungsgesetzes vom
-24. März 199523 ist.
+24. März 199527 ist.
 
 4 Für die Kündigung zur Unzeit durch die angestellte Person gilt Artikel 336d OR.
 5 Vorbehalten bleibt die Entschädigung nach Artikel 19 des vorliegenden Gesetzes.
@@ -655,8 +678,23 @@ die Kaufkraft anpassen.
 6 Die Beträge der maximal auszurichtenden Löhne (einschliesslich Nebenleistungen)
 
 der obersten Kaderfunktionen der Bundesverwaltung sowie die weiteren mit diesen
-Personen vereinbarten Vertragsbedingungen sind öffentlich zugänglich.24
+Personen vereinbarten Vertragsbedingungen sind öffentlich zugänglich.28
+
+27
+28
+
+SR 151.1
+Eingefügt durch Ziff. I 2 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
+Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
+Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297;
+BBl 2002 7496 7514).
+
+9
+
+172.220.1
 Art. 16
+
+Bundespersonal
 
 Teuerungsausgleich
 
@@ -669,22 +707,7 @@ berücksichtigt dabei seine wirtschaftliche und finanzielle Lage sowie die Verh�
 
 dieser Bestimmungen über den Teuerungsausgleich. Können sich die Vertragsparteien nicht über dessen Umfang einigen, so legt ihn das Schiedsgericht (Art. 38
 Abs. 3) fest.
-
-23
-24
-
-SR 151.1
-Eingefügt durch Ziff. I 2 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
-Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
-Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297 300;
-BBl 2002 7496 7514).
-
-9
-
-172.220.1
 Art. 17
-
-Bundespersonal
 
 Arbeitszeit, Ferien und Urlaub
 
@@ -737,6 +760,12 @@ bisherigen Arbeit weiterbeschäftigen kann.
 5 Der Bundesrat kann durch Verordnung für weiteres Personal Entschädigungen
 
 vorsehen. Er regelt den Rahmen für allfällige Abgangsentschädigungen bei Beendigung im gegenseitigen Einvernehmen nach Artikel 10 Absatz 1.
+10
+
+172.220.1
+
+Gesetz
+
 6 Die Ausführungsbestimmungen regeln:
 
 a.
@@ -756,12 +785,6 @@ regeln.
 8 Die Ausführungsbestimmungen können die Ausrichtung der Entschädigung als
 
 Rente vorsehen.
-10
-
-172.220.1
-
-Gesetz
-
 Art. 20
 
 Wahrung der Interessen der Arbeitgeber
@@ -816,6 +839,32 @@ Amtsgeheimnis.
 2 Die Ausführungsbestimmungen regeln die Schweigepflicht in Ergänzung der Spe-
 
 zialgesetzgebung.
+
+11
+
+172.220.1
+Art. 22a29
+
+Bundespersonal
+
+Anzeigepflichten, Anzeigerechte und Schutz
+
+1 Die Angestellten sind verpflichtet, alle von Amtes wegen zu verfolgenden Verbre-
+
+chen oder Vergehen, die sie bei ihrer amtlichen Tätigkeit festgestellt haben oder die
+ihnen gemeldet worden sind, den Strafverfolgungsbehörden, ihren Vorgesetzten
+oder der Eidgenössischen Finanzkontrolle (EFK) anzuzeigen.
+2 Vorbehalten bleiben Anzeigepflichten aus anderen Bundesgesetzen.
+3 Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168
+
+und 169 der Strafprozessordnung vom 5. Oktober 200730 zur Aussage- oder Zeugnisverweigerung berechtigt sind.
+4 Die Angestellten sind berechtigt, andere Unregelmässigkeiten, die sie bei ihrer
+
+amtlichen Tätigkeit festgestellt haben oder die ihnen gemeldet worden sind, der EFK
+zu melden. Die EFK klärt den Sachverhalt ab und trifft die notwendigen Massnahmen.
+5 Wer in guten Treuen eine Anzeige oder Meldung erstattet oder wer als Zeuge oder
+
+Zeugin ausgesagt hat, darf deswegen nicht in seiner beruflichen Stellung benachteiligt werden.
 Art. 23
 
 Nebenbeschäftigung
@@ -832,13 +881,6 @@ Einschränkung von Rechten des Personals
 auswärtigen Angelegenheiten oder für die Sicherstellung der Landesversorgung mit
 lebensnotwendigen Gütern und Dienstleistungen erforderlich ist, kann der Bundesrat
 das Streikrecht für bestimmte Kategorien von Angestellten beschränken oder aufheben.
-
-11
-
-172.220.1
-
-Bundespersonal
-
 2 Aus den gleichen Gründen kann er:
 
 a.
@@ -858,6 +900,20 @@ Verletzung der arbeitsrechtlichen Pflichten
 
 letzung arbeitsrechtlicher Pflichten den geordneten Vollzug der Aufgaben wieder
 sicherstellen.
+
+29
+30
+
+12
+
+Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+SR 312.0
+
+172.220.1
+
+Gesetz
+
 2 Bei Fahrlässigkeit können sie als Massnahmen die Verwarnung, den Verweis oder
 
 die Änderung des Aufgabenkreises vorsehen.
@@ -892,12 +948,7 @@ digen Personendaten.
 2 Die
 
 Ausführungsbestimmungen regeln im Rahmen des Bundesgesetzes vom
-19. Juni 199225 über den Datenschutz:
-
-25
-
-12
-
+19. Juni 199231 über den Datenschutz:
 a.
 
 die Voraussetzungen und die Zuständigkeit für die Bearbeitung besonders
@@ -909,12 +960,6 @@ die Voraussetzungen und die Zuständigkeit für die Bearbeitung besonders
 schützenswerter Personendaten und von Persönlichkeitsprofilen nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992 über den
 Datenschutz, soweit diese für die Personalentwicklung notwendig ist und die
 betroffene Person ihr schriftlich zugestimmt hat;
-
-SR 235.1
-
-Gesetz
-
-172.220.1
 
 c.
 
@@ -931,6 +976,17 @@ Gesundheitsdaten
 1 Der zuständige ärztliche Dienst behandelt die Personendaten über die Gesundheit
 
 vertraulich; er bewahrt die diesbezüglichen Akten auf.
+
+31
+
+SR 235.1
+
+13
+
+172.220.1
+
+Bundespersonal
+
 2 Er darf den interessierten Stellen über die Schlussfolgerungen aus ärztlichen Fest-
 
 stellungen nur so weit Auskunft erteilen, als das für die Beurteilung der Anstellungs-, Versicherungs- oder Arbeitstauglichkeit von Bewerberinnen und Bewerbern
@@ -974,13 +1030,7 @@ son.
 3 Sie regeln ferner die Anrechnung der Leistungen obligatorischer in- und auslän-
 
 discher Sozialversicherungen an den Lohn und weitere Leistungen.
-
-13
-
-172.220.1
 Art. 30
-
-Bundespersonal
 
 Eintritt in die Rechte des Personals
 
@@ -992,7 +1042,19 @@ haften, tritt der Arbeitgeber im Zeitpunkt des Ereignisses bis zur Höhe seiner 
 Partnerin oder den eingetragenen Partner der angestellten Person, ihre Verwandten
 in auf- und absteigender Linie oder mit ihr in häuslicher Gemeinschaft lebende
 Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig
-herbeigeführt haben.26
+herbeigeführt haben.32
+
+32
+
+14
+
+Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+172.220.1
+
+Gesetz
+
 Art. 31
 
 Sozialmassnahmen und Sozialleistungen
@@ -1000,7 +1062,7 @@ Sozialmassnahmen und Sozialleistungen
 1 Der Bundesrat regelt die Leistungen, die den Angestellten für den Unterhalt ihrer
 
 Kinder in Ergänzung zu den Familienzulagen nach den Familienzulagenordnungen
-der Kantone ausgerichtet werden.27
+der Kantone ausgerichtet werden.33
 2 Die Ausführungsbestimmungen können Massnahmen vorsehen, welche die Kin-
 
 derbetreuung erleichtern. Sie können zu Gunsten von Angestellten, die abhängige
@@ -1023,10 +1085,7 @@ Weitere Massnahmen und Leistungen
 
 Die Ausführungsbestimmungen können zusätzlich vorsehen:
 
-26
-27
-
-14
+33
 
 a.
 
@@ -1039,15 +1098,6 @@ Treueprämien;
 c.
 
 Massnahmen und Leistungen zur Förderung von Erfindungen und zur Auszeichnung von Verbesserungsvorschlägen;
-
-Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-Fassung gemäss Anhang Ziff. 1 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
-
-Gesetz
-
-172.220.1
 
 d.
 
@@ -1066,15 +1116,24 @@ g.
 
 Vergünstigungen auf Leistungen und Erzeugnissen des Bundes.
 
-4b. Abschnitt:28 Berufliche Vorsorge
+Fassung gemäss Anhang Ziff. 1 des Familienzulagengesetzes vom 24. März 2006,
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+
+15
+
+172.220.1
+
+Bundespersonal
+
+4b. Abschnitt:34 Berufliche Vorsorge
 Art. 32a
 
 Versichertes Personal
 
-1 Angestellte der Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstaben a, b, e, f
+1 Angestellte der Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstaben a, b und
 
-und g, sind bei PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität
-und Tod versichert.
+e–h sind bei PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und
+Tod versichert.35
 2 Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechtsper-
 
 sönlichkeit und eigener Rechnung, die gestützt auf ein Spezialgesetz ein von diesem
@@ -1089,7 +1148,7 @@ Arbeitgeber
 
 1 Der Bundesrat gilt als Arbeitgeber im Sinne des PUBLICA-Gesetzes vom 20. De-
 
-zember 200629 für die Angestellten nach Artikel 32a; Absatz 2 ist vorbehalten.
+zember 200636 für die Angestellten nach Artikel 32a; Absatz 2 ist vorbehalten.
 2 Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechts-
 
 persönlichkeit und eigener Rechnung sind Arbeitgeber für ihre Angestellten.
@@ -1103,31 +1162,35 @@ Anschluss an PUBLICA
 1 Der
 
 Anschluss der Arbeitgeber an PUBLICA nach Artikel 4 Absatz 1 des
-PUBLICA-Gesetzes vom 20. Dezember 200630 erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung
+PUBLICA-Gesetzes vom 20. Dezember 200637 erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung
 durch das Eidgenössische Finanzdepartement (EFD).
-28
-
-29
-30
-
-Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
-1. Mai 2008 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen
-(SR 172.222.1; AS 2008 577).
-SR 172.222.1
-SR 172.222.1
-
-15
-
-172.220.1
-
-Bundespersonal
-
 2 Die Vorsorgereglemente bilden Bestandteil des Anschlussvertrages.
 3 Der Abschluss und die Änderung des Anschlussvertrages bedarf der Mitwirkung
 
 und der Zustimmung des paritätischen Organs. Anschlussverträge von anderen
 Arbeitgebern als dem Bundesrat bedürfen zu ihrer Rechtsverbindlichkeit zudem der
 Genehmigung durch den Bundesrat.
+
+34
+
+35
+36
+37
+
+16
+
+Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
+1. Mai 2008 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen
+(AS 2007 2239 2008 577; BBl 2005 5829).
+Fassung gemäss Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+SR 172.222.1
+SR 172.222.1
+
+172.220.1
+
+Gesetz
+
 Art. 32d
 
 Vorsorgewerke
@@ -1175,13 +1238,6 @@ Vorsorgewerk über.
 
 Vorsorgewerk zurückgelassen werden, wenn die Interessen des Bundes an der
 Ausgliederung oder dem Statuswechsel dies erfordern.
-
-16
-
-172.220.1
-
-Gesetz
-
 3 Der nach dem Austritt oder Statuswechsel für die aktiven Versicherten zuständige
 
 Arbeitgeber ist auch für die Finanzierung der Arbeitgeberpflichten für die zurückgelassenen Rentenbeziehenden zuständig. Er gleicht PUBLICA einen allfälligen
@@ -1190,7 +1246,12 @@ vorhandene Vermögen gedeckten finanziellen Nachteil aus.
 4 Der Bund kann die Finanzierung dieser Pflichten übernehmen, wenn der Bundesrat
 
 zuvor Arbeitgeber war und ein Gesetz nicht etwas anderes vorsieht.
+17
+
+172.220.1
 Art. 32g
+
+Bundespersonal
 
 Finanzierung der Vorsorge
 
@@ -1207,7 +1268,7 @@ Vorsorgewerke fest.
 gestaffelt.
 4 Die Vorsorgereglemente können im Rahmen von Artikel 66 Absatz 1 des Bundes-
 
-gesetzes vom 25. Juni 198231 über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR32 Abweichungen von der paritätischen
+gesetzes vom 25. Juni 198238 über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR39 Abweichungen von der paritätischen
 Finanzierung vorsehen, namentlich bei der Finanzierung der Risikoleistungen und
 der Altersleistungen für besondere Personalkategorien.
 5 Als versicherbarer Lohn gelten der AHV-pflichtige Lohn und die Zuschläge nach
@@ -1231,29 +1292,32 @@ Erhebung der Arbeitgeberbeiträge
 Die Arbeitgeber erheben die PUBLICA geschuldeten Arbeitgeberbeiträge bei ihren
 Verwaltungseinheiten in der Form eines vom Alter der angestellten Personen unabhängigen Beitrags auf der Summe der versicherten Verdienste. Dies gilt nicht für
 Arbeitgeber nach Artikel 32a Absatz 2.
-
-31
-32
-
-SR 831.40
-SR 220
-
-17
-
-172.220.1
 Art. 32i
-
-Bundespersonal
 
 Altersvorsorge
 
 1 Die Beitragspflicht für die Altersvorsorge im Beitragsprimat beginnt am 1. Januar
 
 nach dem vollendeten 21. Altersjahr und dauert bis zum Ende der Beitragspflicht
-gemäss AHVG33.
+gemäss AHVG40.
 2 Die Vorsorgereglemente können bestimmen, dass die Beiträge an die Altersvor-
 
 sorge bis zum 70. Altersjahr rentenbildend sind.
+
+38
+39
+40
+
+18
+
+SR 831.40
+SR 220
+SR 831.10
+
+172.220.1
+
+Gesetz
+
 3 Beendet die versicherte Person zwischen dem vollendeten 60. und 70. Altersjahr
 
 das Arbeitsverhältnis oder reduziert sie den Beschäftigungsgrad, so kann sie die
@@ -1271,7 +1335,7 @@ Vorsorge für Invalidität und Tod
 dem vollendeten 17. Altersjahr.
 2 Invalidenleistungen werden ausgerichtet, wenn die versicherte Person nach Arti-
 
-kel 23 BVG34 anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers
+kel 23 BVG41 anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers
 durch Beendigung des Anstellungsverhältnisses beziehungsweise die sie ersetzenden
 Versicherungsleistungen aufhören. Sofern der Arbeitgeber die volle Finanzierung
 übernimmt, richtet PUBLICA Invalidenrenten aus, wenn gemäss medizinischer
@@ -1279,41 +1343,39 @@ Untersuchung lediglich eine Berufsinvalidität vorliegt und die Wiedereinglieder
 erfolglos bleibt.
 3 Die Leistungen bei Invalidität und Tod basieren auf dem projizierten Altersgut-
 
-haben, das bis zum Ende der Beitragspflicht gemäss AHVG35 erworben werden
+haben, das bis zum Ende der Beitragspflicht gemäss AHVG42 erworben werden
 kann. Die Projektion dieses Guthabens erfolgt mit einem Realzins von 1,5 Prozent.
 Die Anschlussverträge können höhere Zinssätze vorsehen.
 Art. 32k
 
 Überbrückungsrente und Zusatzleistungen des Arbeitgebers
 
-1 Bei Pensionierungen vor dem Ende der Beitragspflicht gemäss AHVG36 sehen die
+1 Bei Pensionierungen vor dem Ende der Beitragspflicht gemäss AHVG43 sehen die
 
 Vorsorgereglemente eine Überbrückungsrente zur Altersrente vor.
 2 Die Überbrückungsrente wird durch den Arbeitgeber und die versicherte Person im
 
 Kapitaldeckungsverfahren finanziert. Der Arbeitgeber beteiligt sich an der Finanzierung höchstens im Umfang von 50 Prozent. Der Anteil des Arbeitgebers kann zu
 Gunsten der versicherten Person bei besonderen Personalkategorien oder aus sozialen Gründen erhöht werden.
-33
-34
-35
-36
-
-18
-
-SR 831.10
-SR 831.40
-SR 831.10
-SR 831.10
-
-172.220.1
-
-Gesetz
-
 3 Der Bundesrat kann für bestimmte Personalkategorien, die nicht bis zum ordent-
 
 lichen Rücktrittsalter im Dienst bleiben können, eine befristete, vom Arbeitgeber
 finanzierte und ausbezahlte Zusatzleistung zu den Leistungen von PUBLICA vorsehen.
+
+41
+42
+43
+
+SR 831.40
+SR 831.10
+SR 831.10
+
+19
+
+172.220.1
 Art. 32l
+
+Bundespersonal
 
 Anpassung der Renten an die Teuerung aus Vermögenserträgen
 von PUBLICA
@@ -1329,7 +1391,7 @@ geber. Er hat keine Auswirkungen auf die ehemaligen Bundesangestellten, die im
 Zeitpunkt der Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als
 PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk beziehen. Ebenfalls keine Auswirkungen hat der Entscheid auf die Rentnerinnen und
 Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter
-Satz PUBLICA-Gesetz vom 20. Dez. 200637), solange diese Rentnerinnen und Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember 2006
+Satz PUBLICA-Gesetz vom 20. Dez. 200644), solange diese Rentnerinnen und Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember 2006
 in das Vorsorgewerk Bund überführt worden sind.
 Art. 32m
 
@@ -1349,34 +1411,39 @@ a.
 auf die ehemaligen Bundesangestellten, die im Zeitpunkt der ausserordentlichen Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als
 PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk
 beziehen oder die innerhalb eines gemeinschaftlichen Vorsorgewerks nach
-Artikel 32d Absätze 1 und 2 einem anderen PUBLICA angeschlossenen Arbeitgeber zugeordnet sind; und
+Artikel 32d Absätze 1 und 2 einem anderen PUBLICA angeschlossenen
+Arbeitgeber zugeordnet sind; und
 
 b.
 
 auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand
 angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez.
-200638).
+200645).
 
 3 Die Arbeitgeber vergüten PUBLICA das zur Finanzierung der ausserordentlichen
 
 Teuerungsanpassung erforderliche Deckungskapital.
+4 Keinen Anspruch auf die ausserordentliche Teuerungsanpassung haben Renten-
 
-37
-38
+beziehende, die ihre Mitgliedschaft freiwillig weitergeführt (Art. 6 Abs. 3 PKBStatuten vom 24. Aug. 199446 und Art. 10 der V vom 25. April 200147 über die
+Versicherung im Kernplan der Pensionskasse des Bundes, PKBV 1) oder die den
+44
+45
+46
+47
+
+20
 
 SR 172.222.1
 SR 172.222.1
-
-19
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+[AS 2001 2327, 2002 2667, 2003 1290, 2004 5011, 2006 4705 Ziff. II 13 5631,
+2007 2871 Anhang Ziff. II 3. AS 2008 2181 Ziff. I 2]
 
 172.220.1
 
-Bundespersonal
+Gesetz
 
-4 Keinen Anspruch auf die ausserordentliche Teuerungsanpassung haben Renten-
-
-beziehende, die ihre Mitgliedschaft freiwillig weitergeführt (Art. 6 Abs. 3 PKBStatuten vom 24. Aug. 199439 und Art. 10 der V vom 25. April 200140 über die
-Versicherung im Kernplan der Pensionskasse des Bundes, PKBV 1) oder die den
 wegfallenden versicherten Verdienst nach einer Herabsetzung des Lohnes wegen
 Reduktion des Beschäftigungsgrades oder wegen veränderter dienstlicher Beanspruchung freiwillig beibehalten haben (Art. 25 Abs. 2 und 3 PKB-Statuten und Art. 71
 Abs. 2–4 PKBV 1).
@@ -1408,7 +1475,7 @@ Betriebsteils auf einen Dritten;
 
 e.
 
-im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196441.
+im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196448.
 
 3 Sie führen mit den Organisationen des Personals Verhandlungen.
 4 Die Ausführungsbestimmungen regeln die Mitwirkung des Personals und seiner
@@ -1427,21 +1494,6 @@ erlässt der Arbeitgeber eine Verfügung.
 2 Das erstinstanzliche Verfahren sowie das Beschwerdeverfahren nach den Arti-
 
 keln 35 und 36 sind kostenlos, ausser bei Mutwilligkeit.
-39
-40
-41
-
-20
-
-[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
-[AS 2001 2327, 2002 2667, 2003 1290, 2004 5011, 2006 4705 Ziff. II 13 5631,
-2007 2871 Anhang Ziff. II 3. AS 2008 2181 Ziff. I 2]
-SR 822.11
-
-172.220.1
-
-Gesetz
-
 Art. 35
 
 Interne Beschwerde
@@ -1449,25 +1501,38 @@ Interne Beschwerde
 1 Verfügungen des Arbeitgebers unterliegen der Beschwerde an die in den Ausfüh-
 
 rungsbestimmungen bezeichnete interne Beschwerdeinstanz.
+
+48
+
+SR 822.11
+
+21
+
+172.220.1
+
+Bundespersonal
+
 2 Ausgenommen sind erstinstanzliche Verfügungen des Bundesrates und der Depar-
 
 temente sowie Verfügungen der Verwaltungsdelegation und des Generalsekretärs
 oder der Generalsekretärin der Bundesversammlung. Der Bundesrat kann durch
 Verordnung weitere erstinstanzliche Verfügungen ausnehmen.
-Art. 3642
+Art. 3649
 
 Richterliche Beschwerdeinstanzen
 
-1 Die Beschwerdeentscheide der internen Beschwerdeinstanz nach Artikel 35 Ab-
+1 Die
 
-satz 1 sowie die Verfügungen der Organe nach Artikel 35 Absatz 2 können beim
+Beschwerdeentscheide der internen Beschwerdeinstanz nach Artikel 35
+Absatz 1 sowie die Verfügungen der Organe nach Artikel 35 Absatz 2 können beim
 Bundesverwaltungsgericht angefochten werden.
+
 2 Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesgericht
 
 betreffen, beurteilt eine Rekurskommission bestehend aus den Präsidenten oder
 Präsidentinnen der Verwaltungsgerichte der Kantone Waadt, Luzern und Tessin. Im
 Verhinderungsfall kommen die Regeln zur Anwendung, die für das Verwaltungsgericht gelten, an dem das betroffene Mitglied arbeitet. Das Verfahren richtet sich
-nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200543. Die Kommission wird
+nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200550. Die Kommission wird
 vom Mitglied präsidiert, dessen Arbeitssprache die Sprache des Verfahrens ist.
 3 Beschwerden
 
@@ -1476,29 +1541,13 @@ gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesstrafgericht betreffen
 4 Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesverwal-
 
 tungsgericht betreffen, beurteilt das Bundesstrafgericht.
-Art. 36a44
+Art. 36a51
 
 Streitigkeiten über leistungsabhängige Lohnanteile
 
 In Streitigkeiten über leistungsabhängige Lohnanteile ist die Beschwerde an eine
 richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der
 Geschlechter betrifft.
-
-42
-43
-44
-
-Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 173.32
-Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-21
-
-172.220.1
-
-Bundespersonal
 
 7. Abschnitt: Ausführungsbestimmungen
 Art. 37
@@ -1513,6 +1562,23 @@ die Arbeitgeber in der zur Aufgabenerfüllung notwendigen Autonomie nicht einsch
 Parlamentsdienste und des Bundesgerichts, soweit die Bundesversammlung oder das
 Bundesgericht für ihr Personal nicht ergänzende oder abweichende Bestimmungen
 erlassen.
+
+49
+50
+51
+
+22
+
+Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+SR 173.32
+Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+172.220.1
+
+Gesetz
+
 3 Der Bundesrat kann die Zuständigkeit zum Erlass von Ausführungsbestimmungen
 
 an die Arbeitgeber, oder, wo sich dies sachlich aufdrängt, an geeignete Fachstellen
@@ -1538,7 +1604,7 @@ dem Schiedsgericht Entscheidbefugnisse in weiteren Fällen von Uneinigkeit über
 a.
 
 Organe, welche an Stelle der ordentlichen staatlichen Organe über Streitigkeiten zwischen den Parteien des GAV entscheiden; soweit der GAV kein
-vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;45
+vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;52
 
 b.
 
@@ -1549,107 +1615,36 @@ die Erhebung von Beiträgen für den Vollzug des GAV.
 der strittigen Fragen eine Schlichtungskommission an. Diese unterbreitet ihnen
 Lösungsvorschläge.
 
-45
-
-22
-
-Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-172.220.1
-
-Gesetz
-
 8. Abschnitt: Schlussbestimmungen
 Art. 39
 
 Aufhebung bisherigen Rechts
 
-1 Das Beamtengesetz vom 30. Juni 192746 wird aufgehoben.
+1 Das Beamtengesetz vom 30. Juni 192753 wird aufgehoben.
 2 Artikel 48 Absätze 1–5ter des Beamtengesetzes vom 30. Juni 1927 bleibt weiterhin
 
 in Kraft.
 3 Der Bundesrat kann vorsehen, dass weitere Bestimmungen des Beamtengesetzes
 
 vom 30. Juni 1927 für beschränkte Zeit weiterhin in Kraft bleiben.
-Art. 40
+52
+53
 
-Änderung bisherigen Rechts
-
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196847
-wird wie folgt geändert:
-Ingress48
-…
-Art. 71c Abs. 449
-…
-2. Das Bundesgesetz vom 6. Oktober 198950 über Besoldung und berufliche
-Vorsorge der Magistratspersonen wird wie folgt geändert:
-Ingress
-…
-Art. 1 Abs. 1 und 4
-1 …51
-4 Aufgehoben
-
-46
-47
-48
-49
-50
-51
-
+Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
 1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
-SR 172.021
-Der Ingr. hat heute eine neue Fassung.
-Dieser Art. ist heute aufgehoben.
-SR 172.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Dieser Abs. hat heute eine neue Fassung.
 
 23
 
 172.220.1
+Art. 40
 
 Bundespersonal
 
-3. Das Bundesrechtspflegegesetz vom 16. Dezember 194352 wird wie folgt geändert:
-Ingress
-…
-Art. 100 Abs. 1 Bst. e
-…
-Art. 104 Bst. c Ziff. 2
-Aufgehoben
-4. Das Bundesgesetz vom 4. Oktober 197453 über Massnahmen zur Verbesserung
-des Bundeshaushaltes wird wie folgt geändert:
-Ingress
-…
-Art. 2 und 2a
-Aufgehoben
+Änderung bisherigen Rechts
 
-52
-
-53
-
-24
-
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 1029 Art. 11 Abs. 2, 2002 863
-Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7
-3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
-Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-172.220.1
-
-Gesetz
-
+…54
 Art. 41
 
 Übergangsbestimmungen
@@ -1660,20 +1655,20 @@ rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
 Arbeitsverhältnis:
 a.
 
-bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195954;
+bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195955;
 
 b.
 
 bei den Schweizerischen Bundesbahnen nach der Angestelltenordnung der
-SBB vom 2. Juli 199355;
+SBB vom 2. Juli 199356;
 
 c.
 
-bei der Schweizerischen Post nach der Angestelltenordnung Post56.
+bei der Schweizerischen Post nach der Angestelltenordnung Post57.
 
 2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
 
-vom 30. Juni 192757 stützten, zeitlich begrenzt für anwendbar erklären.
+vom 30. Juni 192758 stützten, zeitlich begrenzt für anwendbar erklären.
 3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem
 
 Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
@@ -1682,30 +1677,27 @@ Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Besc
 gesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es sei
 denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem
 Recht aufgelöst worden.
-Art. 41a58
+Art. 41a59
 
 Übergangsbestimmungen zur Änderung vom 20. Dezember 2006
 
 1 Die Vorbereitung des Wechsels zum Beitragsprimat richtet sich nach Artikel 26
 
-des PUBLICA-Gesetzes vom 20. Dezember 200659. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den
+des PUBLICA-Gesetzes vom 20. Dezember 200660. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den
 Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
-2 Solange für Frauen ein tieferes AHV-Alter als für die Männer gilt, sehen die Vor-
-
-sorgereglemente vor:
-a.
-
 54
-
 55
+
 56
 57
 58
-
 59
 
-dass für Frauen, die zwischen dem vollendeten 64. und 65. Altersjahr in Pension gehen, der für das Alter 65 angewendete Umwandlungssatz gilt;
+60
 
+24
+
+Die Änderungen können unter AS 2001 894 konsultiert werden.
 [AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
@@ -1717,16 +1709,22 @@ AS 2001 2197 Anhang Ziff. I 4]
 [BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
 1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
 Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
-1. Mai 2008 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen (SR 172.222.1;
-AS 2008 577).
+1. Mai 2008 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen (AS 2007 2239
+2008 577; BBl 2005 5829).
 SR 172.222.1
 
-25
-
 172.220.1
-b.
 
-Bundespersonal
+Gesetz
+
+2 Solange für Frauen ein tieferes AHV-Alter als für die Männer gilt, sehen die Vor-
+
+sorgereglemente vor:
+a.
+
+dass für Frauen, die zwischen dem vollendeten 64. und 65. Altersjahr in Pension gehen, der für das Alter 65 angewendete Umwandlungssatz gilt;
+
+b.
 
 dass die Projektion der Altersguthaben zur Ermittlung der Leistungen bei
 Invalidität und Tod für Männer und Frauen bis zum vollendeten
@@ -1747,16 +1745,22 @@ Inkrafttreten
 
 Personalkategorien gestaffelt in Kraft setzen.
 Datum des Inkrafttretens:
-für die SBB: 1. Januar 200160
+für die SBB: 1. Januar 200161
 für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, das Bundesgericht und
-die Parlamentsdienste61 sowie die Post62: 1. Januar 2002
+die Parlamentsdienste62 sowie die Post63: 1. Januar 2002
 
-60
 61
 62
-
-26
+63
 
 Art. 1 Abs. 1 der V vom 20. Dez. 2000 (AS 2001 917).
 Art. 1 Abs. 1 der V vom 3. Juli 2001 (AS 2001 2197).
-Art. 1 Abs. 1 der V vom 21. Nov. 2001 (SR 172.220.116).
+Art. 1 Abs. 1 der V vom 21. Nov. 2001 (AS 2001 3292).
+
+25
+
+172.220.1
+
+26
+
+Bundespersonal
