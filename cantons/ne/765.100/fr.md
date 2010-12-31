@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.100"
 title: "Règlement concernant l'octroi d'autorisations cantonales pour le transport des voyageurs"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/61619/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11644"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mai
 Règlement
 concernant l'octroi d'autorisations cantonales pour le
 transport des voyageurs (RATV)
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le transport de voyageurs (LTV), du 20 mars 20091);
@@ -54,25 +58,10 @@ Il est compétent en matière d'autorisations cantonales.
 
 Il veille à l'exécution du présent règlement; il peut notamment établir des
 directives.
-b) Office
+b) Service
 
-Art. 3 1L'office
+Art. 34) 1Le service des transports (SCTR) est l'organe d'exécution du
 département.
-
-des
-
-transports
-
-(OCTR)
-
-est
-
-l'organe
-
-d'exécution
-
-du
-
 2
 
 Il est compétent pour procéder à la consultation et préparer les décisions du
@@ -91,6 +80,9 @@ RS 745.1
 RS 745.11
 3)
 RSN 765.1
+4)
+er
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 
 1
 
@@ -123,8 +115,8 @@ Lors de l'octroi, il est également tenu compte de la coordination avec les
 lignes de transports publics existantes.
 Demandes
 
-Art. 6 1Les demandes d'octroi, de renouvellement, de transfert ou de
-modification d'autorisations doivent être adressées à l'OCTR au plus tard trois
+Art. 65) 1Les demandes d'octroi, de renouvellement, de transfert ou de
+modification d'autorisations doivent être adressées au SCTR au plus tard trois
 mois avant la date prévue pour le début des courses.
 2
 
@@ -153,17 +145,23 @@ sont pris en compte;
 l) comprendre l'autorisation délivrée en application de l'article 4;
 m) comprendre une attestation de l'autorité communale autorisant l'utilisation
 de point d'arrêts sur le domaine public;
-n) indiquer, pour les demandes de transport par automobiles, la désignation
-des véhicules de ligne et de réserve ainsi que des remorques pour
+5)
+
 2
 
+er
+
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+
 765.100
+n) indiquer, pour les demandes de transport par automobiles, la désignation
+des véhicules de ligne et de réserve ainsi que des remorques pour
 passagers destinés à l'usage (marque, type, année de construction, nombre
 de places offertes), s'ils ne sont pas déjà utilisés dans un service au
 bénéfice d'une concession.
 3
 
-L'OCTR peut, si nécessaire, demander d'autres indications complémentaires
+Le SCTR peut, si nécessaire, demander d'autres indications complémentaires
 au requérant ou renoncer à certaines indications prévues à l'alinéa 2 en cas de
 renouvellement.
 Consultations
@@ -201,7 +199,7 @@ intérieure.
 Obligations de
 renseigner
 
-Art. 12 A la demande de l'OCTR, le requérant ou le bénéficiaire d'une
+Art. 126) A la demande du SCTR, le requérant ou le bénéficiaire d'une
 autorisation est tenu de lui fournir tout document ou renseignement utile.
 
 Emoluments
@@ -226,27 +224,33 @@ vigueur du présent règlement conformément aux dispositions de ce dernier.
 
 Abrogation
 
-Art. 16 Le règlement concernant l'octroi d'autorisations cantonales pour le
-transport de voyageurs (RATV), du 31 mars 19994), est abrogé.
+6)
 
-4)
+er
 
-FO 1999 N° 29
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 
 3
 
 765.100
+Art. 16 Le règlement concernant l'octroi d'autorisations cantonales pour le
+transport de voyageurs (RATV), du 31 mars 19997), est abrogé.
 Entrée en vigueur
 et publication
 
 Art. 17
-2
 
 1
 
 Le présent règlement entre en vigueur le 1er juin 2010.
 
+2
+
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
+7)
+
 4
+
+FO 1999 N° 29
