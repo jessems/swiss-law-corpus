@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20090801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° agosto 2009)
+del 19 novembre 2003 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -395,7 +395,7 @@ di tirocinio e rappresenta la rete verso l’esterno.
 RS 822.11
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+mod. è tenuto conto in tutto il presente testo.
 RS 415.022
 RS 415.022.1
 RS 814.501
@@ -577,7 +577,7 @@ rappresentate tenendo conto della loro grandezza e del loro potenziale economico
 9
 
 Nuovo testo giusta l'art. 35 cpv. 2 dell'O del 24 giu. 2009 sulla maturità professionale,
-in vigore dal 1° ago. 2009 (RS 412.103.1).
+in vigore dal 1° ago. 2009 (RU 2009 3447).
 RS 412.103.1
 
 9
@@ -858,7 +858,7 @@ descrizione in inglese del contenuto della formazione o della qualifica specific
 11
 
 Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
-con effetto dal 1° ago. 2006 (RS 412.109.3).
+con effetto dal 1° ago. 2006 (RU 2006 2639).
 
 13
 
@@ -1606,7 +1606,10 @@ La riduzione è di al massimo un terzo.
 
 Sezione 5: Fondo per la formazione professionale
 Art. 68
+
+Richiesta di dichiarazione di obbligatorietà13
 (art. 60 LFPr)
+
 1 Le richieste di dichiarazione di obbligatorietà della partecipazione a un fondo per
 
 la formazione professionale sono presentate da:
@@ -1651,23 +1654,49 @@ dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offe
 occupa prevalentemente di formazione e di formazione continua nel ramo o se
 partecipa a una simile offerta.
 
+13
+
 24
+
+Introdotta dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
 
 Formazione professionale. O
 
 412.101
 
-4 Chi fornisce già prestazioni ai sensi dell’articolo 60 capoverso 6 LFPr versa la
+4 a 7 ...14
+
+Art. 68a15
+
+Riscossione dei contributi
+(art. 60 LFPr)
+
+1 L’organizzazione del mondo del lavoro addebita i contributi alle aziende assog-
+
+gettate.
+2 Chi fornisce già prestazioni ai sensi dell’articolo 60 capoverso 6 LFPr versa la
 
 differenza fra la prestazione già fornita e l’importo che viene riscosso per alimentare
 il fondo per la formazione professionale dichiarato di obbligatorietà generale. La
 differenza è calcolata proporzionalmente ai contributi per la stessa prestazione.
-5 L’utilizzazione delle risorse del fondo è verificata periodicamente.
-6 Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbliga-
+3 L’organizzazione del mondo del lavoro dispone in merito ai contributi mediante
+
+decisione se l’azienda lo richiede o è inadempiente.
+4 Le decisioni sui contributi passate in giudicato sono parificate alle decisioni giudi-
+
+ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188916 sulla esecuzione e sul fallimento.
+Art. 68b17
+
+Verifica dell’utilizzazione delle risorse del fondo,
+tenuta dei conti e revisione
+(art. 60 LFPr)
+
+1 L’utilizzazione delle risorse del fondo è verificata periodicamente.
+2 Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbliga-
 
 tori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964
-del Codice delle obbligazioni13.
-7 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
+del Codice delle obbligazioni18.
+3 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
 annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono
 trasmessi per conoscenza all’Ufficio federale.
 
@@ -1679,6 +1708,12 @@ Riconoscimento
 
 1 L’Ufficio federale riconosce i diplomi e i certificati esteri se:
 
+14
+15
+16
+17
+18
+
 a.
 
 sono rilasciati o riconosciuti dallo Stato d’origine; e
@@ -1686,6 +1721,19 @@ sono rilasciati o riconosciuti dallo Stato d’origine; e
 b.
 
 sono equipollenti a un certificato o a un titolo svizzero.
+
+Abrogati dal n. I dell'O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
+Introdotto dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+RS 281.1
+Introdotto dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell'art. 68b.
+RS 220
+
+25
+
+412.101
+
+Istruzione professionale
 
 2 Un diploma o un certificato estero è equipollente a un diploma o a un certificato
 
@@ -1711,22 +1759,8 @@ il ciclo di formazione comprende, oltre a qualifiche teoriche, anche qualifiche 
 lieri.
 4 Sono fatti salvi gli accordi internazionali.
 
-Art. 69a14
-
-13
-14
-
-RS 220
-Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dal n. 2 dell’all.
-all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, con effetto dal 1° ago. 2006
-(RS 412.109.3).
-
-25
-
-412.101
+Art. 69a19
 Art. 70
-
-Istruzione professionale
 
 Provvedimenti di compensazione
 (art. 68 LFPr)
@@ -1747,6 +1781,18 @@ al possesso di un determinato diploma o certificato.
 i cicli di formazione di adeguamento o altre procedure di qualificazione.
 4 I costi dei provvedimenti di compensazione sono addebitati ai candidati.
 
+19
+
+26
+
+Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dal n. 2 dell’all.
+all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, con effetto dal 1° ago. 2006
+(RU 2006 2639).
+
+Formazione professionale. O
+
+412.101
+
 Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 71
@@ -1762,40 +1808,22 @@ altrimenti disciplinata.
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
 a.
 
-Accordo del 21 giugno 199915 tra la Confederazione Svizzera, da una parte,
+Accordo del 21 giugno 199920 tra la Confederazione Svizzera, da una parte,
 e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196016 istitutiva dell’Associazione europea di
+Convenzione del 4 gennaio 196021 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
-Art. 71a17
+Art. 71a22
 
 Emolumenti dell’Ufficio federale
 
 Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
 d’attività dell’Ufficio federale sono disciplinati nell’ordinanza sugli emolumenti
-UFFT del 16 giugno 200618.
-
-15
-16
-17
-18
-
-26
-
-RS 0.142.112.681
-RS 0.632.31
-Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, in vigore
-dal 1° ago. 2006 (RS 412.109.3).
-RS 412.109.3
-
-Formazione professionale. O
-
+UFFT del 16 giugno 200623.
 Art. 72
-
-412.101
 
 Diritto d’accesso e obbligo d’informazione
 (art. 65 cpv. 4 LFPr)
@@ -1818,6 +1846,23 @@ perseguimento penale.
 
 zione nel registro pubblico è cancellata.
 
+20
+21
+22
+23
+
+RS 0.142.112.681
+RS 0.632.31
+Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, in vigore
+dal 1° ago. 2006 (RU 2006 2639).
+RS 412.109.3
+
+27
+
+412.101
+
+Istruzione professionale
+
 Sezione 2: Abrogazione e modifica del diritto vigente
 Art. 74
 1 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
@@ -1825,7 +1870,7 @@ Art. 74
 
 federale è competente dell’abrogazione dei regolamenti di tirocinio
 emanati dal Dipartimento in base all’articolo 12 della legge federale del 19 aprile
-197819 sulla formazione professionale.
+197824 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -1844,18 +1889,6 @@ stabilite nei rispettivi atti normativi in materia di formazione.
 3 Per il riconoscimento dei cicli di formazione e per le conversioni di titoli nei settori
 
 finora disciplinati dal diritto intercantonale, fino all’entrata in vigore degli atti normativi in materia di formazione l’Ufficio federale applica le disposizioni corrispondenti del diritto intercantonale anteriore.
-19
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
-1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
-
-27
-
-412.101
-
-Istruzione professionale
-
 4 Nel settore delle professioni sanitarie, la competenza per il riconoscimento dei cicli
 
 di formazione e per le conversioni di titoli nonché per il riconoscimento di diplomi e
@@ -1869,12 +1902,28 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197820 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197825 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
 2 La Commissione federale per i responsabili della formazione professionale verifica
 
 l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
+
+24
+
+25
+
+28
+
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
+1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2,
+1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+[RU 1979 1687]
+
+Formazione professionale. O
+
+412.101
+
 a.
 
 formatori attivi in corsi interaziendali e in altri luoghi di formazione equivalenti, in scuole d’arti e mestieri e in altre istituzioni riconosciute di formazione professionale pratica;
@@ -1903,37 +1952,21 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 disciplinamento:
 a.
 
-20
-21
-22
-
-28
-
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197821 sulla formazione professionale,
-2. legge del 29 aprile 199822 sull’agricoltura,
-
-[RU 1979 1687]
-[RU 1979 1687]
-RS 910.1
-
-Formazione professionale. O
-
-3.
-4.
-b.
-
-Art. 78
-
-412.101
-
-legge forestale del 4 ottobre 199123,
-legge federale del 19 giugno 199224 sugli aiuti finanziari alle scuole
+1. legge federale del 19 aprile 197826 sulla formazione professionale,
+2. legge del 29 aprile 199827 sull’agricoltura,
+3. legge forestale del 4 ottobre 199128,
+4. legge federale del 19 giugno 199229 sugli aiuti finanziari alle scuole
 superiori di lavoro sociale;
+
+b.
 
 gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
 capoverso 1.
+
+Art. 78
+
 Progetti di costruzione e locazioni
 (art. 73 cpv. 3 LFPr)
 
@@ -1945,6 +1978,22 @@ preliminare o un progetto di costruzione.
 2 Se è presentato un programma dei locali con piano d’occupazione o un progetto
 
 preliminare, i sussidi sono concessi conformemente al diritto anteriore soltanto se un
+26
+27
+28
+29
+
+[RU 1979 1687]
+RS 910.1
+RS 921.0
+[RU 1992 1973. RU 2003 4557 all. I 2]
+
+29
+
+412.101
+
+Istruzione professionale
+
 progetto di costruzione è presentato entro quattro anni dall’entrata in vigore della
 LFPr.
 3 Se è stato assegnato un sussidio per un progetto di costruzione, il conteggio finale
@@ -1966,51 +2015,33 @@ Sezione 4: Entrata in vigore
 Art. 79
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-23
-24
+30
 
-RS 921.0
-[RU 1992 1973. RU 2003 4557 all. I 2]
-
-29
+Formazione professionale. O
 
 412.101
-
-Istruzione professionale
-
 Allegato
 (art. 74)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197925 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197930 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-
-1. Ordinanza del 14 dicembre 199826 sulla gestione immobiliare e la
-logistica della Confederazione (OILC)
-Art. 21 cpv. 1
-…
-
-2. Ordinanza del 30 novembre 199227 sulle foreste
-Art. 33
-…
-Art. 51 cpv. 2 e 3
-2 Abrogato
-3…
-
-25
-26
-
-27
+...31
 
 30
+31
 
 [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26,
 2001 979 n. II].
-[RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all . 2 n. 1,
-2004 305 all. n. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957
-all. 4 n. II 1. RU 2008 6279 art. 42]
+Le modifiche possono essere consultate alla RU 2003 5047.
 
-RS 921.01. Le modifichr qui appresso sono inserite nell’O menzionata.
+31
+
+412.101
+
+32
+
+Istruzione professionale
