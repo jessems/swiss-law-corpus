@@ -1,132 +1,233 @@
 ---
 jurisdiction: "GR"
 number: "350.140"
-title: "Verordnung über das Strafregister und die Leumundszeugnisse"
+title: "Verordnung über die Leumundszeugnisse"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48232/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48253/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9086"
 format: "pdf"
 ---
 
 350.140
 
-Ordinaziun davart il register penal ed ils attestats
-da buna conduita
-1)sa basond sin l'art. 367 al. 5 dal cudesch penal svizzer 2), sin l'art. 14 da
+Ordinaziun davart ils attestats da buna conduita *
+dals 18-08-1992 (versiun dals 01-01-2011)
 
-l'ordinaziun dal cussegl federal dals 29 da settember 2006 davart il
-register penal 3) e sin l'art. 227 al. 2 da la lescha davart la procedura
-penala 4)
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1), *
 concludida da la regenza ils 18 d'avust 1992
 
-I.
+1. … *
+Art. 1 *
 
-Register penal
+…
 
-Art. 1 5)
-1
-Il post chantunal da coordinaziun vegn manà da la polizia chantunala a Post chantunal da
-coordinaziun
-norma dal dretg federal.
-6)
-2
-El sto ademplir er las ulteriuras incumbensas tenor l'ordinaziun dal
-cussegl federal davart il register penal.
-Art.
+Art. 2 *
 
-2 7)
+…
 
-Art.
+Art. 3 *
 
-3 8)
+…
 
-1) versiun tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
+Art. 4 *
 
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1047; entrà en vigur il 1. d'avrigl 2007
-2) CS 311.0
-3) CS 331
-4) DG 350.000
-5) versiun tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1047; entrà en vigur il 1. d'avrigl 2007
-6) integraziun tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun
-e l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
-administrativa; CUL 2007, FUC 1047; entrà en vigur il 1. d'avrigl 2007
-7) abolì tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1047; entrà en vigur il 1. d'avrigl 2007
-8) abolì tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1048; entrà en vigur il 1. d'avrigl 2007
-1-7-2007
+…
 
-1
+Art. 5 *
 
-350.140
+…
 
-Cumpetenza
-
-Cuntegn
-
-Taxa
-
-Ordinaziun davart il register penal ed ils attestats da buna conduita
-
-Art.
-
-4 1)
-
-Art.
-
-5 2)
-
-II.
-
-Attestats da buna conduita
-
+2. Attestats da buna conduita
 Art. 6
-Per emetter attestats da buna conduita per las abitantas e per ils abitants da
-la vischnanca èn cumpetentas las vischnancas.
+Cumpetenza
+1
+Per emetter attestats da buna conduita per las abitantas e per ils abitants da la
+vischnanca èn cumpetentas las vischnancas.
 Art. 7
-1 3)
-In attestat da buna conduita dastga vegnir emess mo sin basa d'in extract dal register penal. En quel ston vegnir inditgadas las inscripziuns
-betg extinguidas davart la persuna pertutgada u vegnir fatga la remartga
-ch'i n'existan naginas inscripziuns da quest gener.
-2
-... 4)
-Art. 8 5)
-Las autoritads communalas èn autorisadas da pretender ina taxa da 25
-francs per emetter in attestat da buna conduita.
+Cuntegn
+1
+In attestat da buna conduita dastga vegnir emess mo sin basa d'in extract dal
+register penal. En quel ston vegnir inditgadas las inscripziuns betg extinguidas
+davart la persuna pertutgada u vegnir fatga la remartga ch'i n'existan naginas
+inscripziuns da quest gener. *
+1)
 
-1) abolì tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
+DG 110.100
 
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1048; entrà en vigur il 1. d'avrigl 2007
-2) abolì tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1048; entrà en vigur il 1. d'avrigl 2007
-3) versiun tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1048; entrà en vigur il 1. d'avrigl 2007
-4) abolì tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1048; entrà en vigur il 1. d'avrigl 2007
-5) versiun tenor l'art. 1 cifra 4 da l'ordinaziun da la regenza davart l'adattaziun e
-l'aboliziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1048; entrà en vigur il 1. d'avrigl 2007
+* tabellas da las modificaziuns a la fin dal relasch
 
+1
+
+350.140
 2
 
-1-7-2007
+…*
 
-Ordinaziun davart il register penal ed ils attestats da buna conduita
+Art. 8 *
+Taxa
+1
+Las autoritads communalas èn autorisadas da pretender ina taxa da 25 francs per
+emetter in attestat da buna conduita.
 
-III.
+3. Disposiziuns finalas
+Art. 9
+Entrada en vigur
+1
+Questa ordinaziun entra en vigur il 1. da settember 1992. Ella remplazza
+l'ordinaziun da la regenza davart il register penal chantunal dals 11 da november
+19741).
+
+1)
+
+2
+
+CUL 1974, 630, e midadas tenor il register da materias dal DG
 
 350.140
 
-Disposiziuns finalas
+Tabella da las modificaziuns - tenor conclus
+Conclus
+18-08-1992
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+21-12-2010
+21-12-2010
+21-12-2010
+21-12-2010
 
-Art. 9
-Questa ordinaziun entra en vigur il 1. da settember 1992. Ella remplazza Entrada en vigur
-l'ordinaziun da la regenza davart il register penal chantunal dals 11 da
-november 1974 1).
+Entrada en vigur
+01-09-1992
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
 
-1) CUL 1974, 630 e midadas tenor il register da materias dal DG
+Element
+relasch
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8
+titel dal relasch
+ingress
+Titel 1.
+Art. 1
 
-1-7-2007
+Modificaziun
+emprima versiun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+aboliziun
+revisiun totala
+midada
+midada
+aboliziun
+aboliziun
+
+Publicaziun en la CUL
+2007, 1047
+2007, 1047
+2007, 1047
+2007, 1047
+2007, 1048
+2007, 1048
+2007, 1048
+2010
+2010
+2010
+2010
 
 3
+
+350.140
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+titel dal relasch
+ingress
+Titel 1.
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8
+
+4
+
+Conclus
+18-08-1992
+21-12-2010
+21-12-2010
+21-12-2010
+21-12-2010
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+20-03-2007
+
+Entrada en vigur
+01-09-1992
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+01-04-2007
+
+Modificaziun
+emprima versiun
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+aboliziun
+revisiun totala
+
+Publicaziun en la CUL
+2010
+2010
+2010
+2010
+2007, 1047
+2007, 1047
+2007, 1047
+2007, 1047
+2007, 1048
+2007, 1048
+2007, 1048
