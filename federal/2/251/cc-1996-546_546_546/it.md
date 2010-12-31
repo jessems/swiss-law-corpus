@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui cartelli e altre limitazioni della concorrenza
 251
 
 (Legge sui cartelli, LCart)
-del 6 ottobre 1995 (Stato 1° gennaio 2009)
+del 6 ottobre 1995 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 capoverso 1, 961, 97 capoverso 2 e 1222 della Costituzione
@@ -52,21 +52,19 @@ sono verificate all’estero.
 
 RU 1996 546
 1
-A questa disposizione corrisponde l’articolo 31bis della Costituzione federale del
-29 mag. 1874 (CS 1 3)
+A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 1874 (CS 1 3)
 2
-A questa disposizione corrisponde l’articolo 64 della Costituzione federale del
-29 mag. 1874 (CS 1 3)
+A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 (CS 1 3)
 3
 RS 101
 4
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+(RU 2004 1385; FF 2002 1835 4927).
 5
 FF 1995 I 389
 6
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
 
 1
 
@@ -131,10 +129,10 @@ un contratto, il controllo diretto o indiretto di una o più imprese fino allora
 indipendenti o di una parte di esse.
 
 Per. introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+(RU 2004 1385; FF 2002 1835 4927).
 RS 942.20
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+(RU 2004 1385; FF 2002 1835 4927).
 
 LF sui cartelli e altre limitazioni della concorrenza
 
@@ -205,8 +203,8 @@ b.
 gli accordi di specializzazione e di razionalizzazione, ivi compresi gli
 accordi concernenti l’utilizzazione di schemi di calcolo;
 
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
 
 3
 
@@ -282,8 +280,8 @@ alla realizzazione di interessi pubblici preponderanti.
 
 4
 
-Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
 
 LF sui cartelli e altre limitazioni della concorrenza
 
@@ -352,11 +350,11 @@ a.
 crea o rafforza una posizione dominante sul mercato che può sopprimere la
 concorrenza efficace, e
 
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
 RS 952.0
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
+(RU 2004 1385; FF 2002 1835 4927).
 
 5
 
@@ -410,27 +408,30 @@ d’affari senza mandato.
 
 limitazione lecita della concorrenza subisce un impedimento più grave di quello che
 esige l’attuazione della limitazione medesima.
-Art. 13
 
-Esercizio dell’azione di soppressione e di cessazione
-
-Per garantire il diritto alla soppressione o alla cessazione della limitazione della
-concorrenza, il giudice può, su richiesta dell’attore, ordinare in particolare che:
 15
 16
+
 17
 
 6
 
 RS 952.0
 Nuovo testo giusta il n. 8 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
 RS 220
 
 LF sui cartelli e altre limitazioni della concorrenza
 
+Art. 13
+
 251
 
+Esercizio dell’azione di soppressione e di cessazione
+
+Per garantire il diritto alla soppressione o alla cessazione della limitazione della
+concorrenza, il giudice può, su richiesta dell’attore, ordinare in particolare che:
 a.
 
 i contratti sono in tutto o in parte nulli;
@@ -441,17 +442,7 @@ il responsabile della limitazione della concorrenza deve concludere con la
 persona impedita contratti conformi al mercato e alle condizioni usuali del
 settore economico.
 
-Art. 14
-
-Foro
-
-1 I Cantoni designano per il loro territorio un giudice competente per esaminare
-
-come istanza cantonale unica le azioni per limitazioni della concorrenza. Il giudice è
-anche competente per esaminare altre azioni civili proposte contemporaneamente
-all’azione per limitazione della concorrenza e connesse materialmente con quest’ultima.
-2 …18
-
+Art. 1418
 Art. 15
 
 Valutazione della liceità di una limitazione della concorrenza
@@ -464,40 +455,7 @@ della concorrenza.
 
 come necessaria per la tutela di interessi pubblici preponderanti, la causa è trasmessa
 al Consiglio federale per decisione.
-Art. 16
-
-Tutela di segreti d’affari
-
-1 Nelle
-
-contestazioni per limitazioni della concorrenza devono essere tutelati i
-segreti di fabbricazione e d’affari delle parti.
-
-2 La parte avversa ha accesso ai mezzi di prova che potrebbero rivelare tali segreti
-
-soltanto nella misura compatibile con la tutela di questi ultimi.
-Art. 17
-
-Misure cautelari
-
-1 Per garantire le pretese derivanti da una limitazione della concorrenza, il giudice
-
-può ordinare le misure cautelari necessarie, su richiesta di una delle parti.
-2 Gli articoli 28c a 28f del Codice civile svizzero19 si applicano per analogia alle
-
-misure cautelari.
-
-18
-19
-
-Abrogato dal n. 15 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-RS 210
-
-7
-
-251
-
-Cartelli
+Art. 16 e 1719
 
 Capitolo 4: Disposizioni di procedura amministrativa
 Sezione 1: Autorità in materia di concorrenza
@@ -518,6 +476,26 @@ devono essere esperti indipendenti.
 
 altre autorità. Emana raccomandazioni (art. 45 cpv. 2) e preavvisi (art. 46 cpv. 2)
 all’indirizzo delle autorità politiche e fornisce pareri (art. 47 cpv. 1).
+18
+19
+20
+21
+
+Abrogato dal n. II 16 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Abrogati dal n. II 16 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
+(RU 2004 1385; FF 2002 1835 4927).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
+
+7
+
+251
+
+Cartelli
+
 Art. 19
 
 Organizzazione
@@ -549,24 +527,7 @@ la metà dei membri, ma in ogni caso almeno tre membri.
 2 Le decisioni sono prese alla maggioranza semplice dei membri presenti; a parità di
 
 voti prevale quello del presidente.
-
-20
-21
-22
-
-8
-
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-LF sui cartelli e altre limitazioni della concorrenza
-
 Art. 22
-
-251
 
 Ricusazione di membri della Commissione
 
@@ -592,7 +553,20 @@ gli interessati, i terzi e le autorità.
 2 La segreteria allestisce preavvisi (art. 46 cpv. 1) e consiglia i servizi e le imprese su
 
 questioni concernenti la presente legge.
+
+22
+23
+
+8
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+RS 172.021
+
+LF sui cartelli e altre limitazioni della concorrenza
+
 Art. 24
+
+251
 
 Personale della segreteria
 
@@ -616,16 +590,6 @@ necessarie allo svolgimento del suo compito.
 4 Le pubblicazioni delle autorità della concorrenza non devono rivelare alcun segreto
 
 d’affari.
-
-23
-
-RS 172.021
-
-9
-
-251
-
-Cartelli
 
 Sezione 2: Inchieste su limitazioni della concorrenza
 Art. 26
@@ -659,6 +623,12 @@ Comunicazione
 terzi devono annunciare entro 30 giorni se intendono partecipare all’inchiesta.
 3 L’omissione della pubblicazione non impedisce gli atti d’inchiesta.
 
+9
+
+251
+
+Cartelli
+
 Art. 29
 
 Conciliazione
@@ -683,14 +653,7 @@ ulteriori misure di inchiesta.
 
 Commissione può revocare o modificare la sua decisione su proposta della segreteria
 o degli interessati.
-
-10
-
-LF sui cartelli e altre limitazioni della concorrenza
-
 Art. 31
-
-251
 
 Autorizzazione eccezionale
 
@@ -719,6 +682,20 @@ Avvio della procedura di esame
 1 Ricevuta la comunicazione di una concentrazione di imprese (art. 9), la Commis-
 
 sione della concorrenza decide in merito all’opportunità di un esame del progetto di
+24
+25
+
+10
+
+Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+
+LF sui cartelli e altre limitazioni della concorrenza
+
+251
+
 concentrazione. Entro un mese dalla comunicazione del progetto di concentrazione
 la Commissione deve notificare alle imprese interessate l’avvio della procedura di
 esame. Se l’avvio della procedura di esame non viene notificato alle imprese interessate entro detto termine, la concentrazione può essere realizzata senza riserve.
@@ -743,21 +720,6 @@ effettuata eccezionalmente a titolo provvisorio o se va mantenuta in sospeso.
 
 Commissione esegue l’esame entro quattro mesi sempreché non ne venga
 impedita da circostanze imputabili alle imprese partecipanti.
-
-24
-25
-
-Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-11
-
-251
-
-Cartelli
-
 Art. 34
 
 Effetti giuridici
@@ -783,6 +745,17 @@ imprese partecipanti possono chiedere entro 30 giorni per il tramite del Diparti
 un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di
 interesse pubblico. In caso di presentazione di una simile richiesta, il termine per
 interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.26
+26
+
+Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+
+11
+
+251
+
+Cartelli
+
 2 La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può
 
 anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una
@@ -805,21 +778,6 @@ merito al ripristino della concorrenza efficace. Essa impartisce un termine all�
 3 Se accetta le proposte, la Commissione può ordinare in che modo ed entro quale
 
 termine le imprese partecipanti devono eseguire i provvedimenti.
-
-26
-27
-
-12
-
-Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-LF sui cartelli e altre limitazioni della concorrenza
-
-251
-
 4 Se nonostante diffida le imprese partecipanti non presentano proposte o se queste
 
 ultime non sono accettate, la Commissione può ordinare:
@@ -861,6 +819,17 @@ all’autorizzazione.
 
 zionale.
 
+27
+
+12
+
+Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+
+LF sui cartelli e altre limitazioni della concorrenza
+
+251
+
 Sezione 4: Procedura e rimedi giuridici
 Art. 39
 
@@ -880,19 +849,6 @@ Assistenza amministrativa
 
 I servizi della Confederazione e dei Cantoni hanno l’obbligo di collaborare alle
 inchieste delle autorità in materia di concorrenza e di mettere a disposizione i documenti necessari.
-
-28
-29
-
-RS 172.021
-RS 172.021
-
-13
-
-251
-
-Cartelli
-
 Art. 4230
 
 Misure di inchiesta
@@ -914,6 +870,30 @@ sul trasporto aereo tra la Svizzera e la CE
 1 La Commissione della concorrenza è l’autorità svizzera competente per la cooperazione con gli organi della Comunità europea secondo l’articolo 11 dell’Accordo
 del 21 giugno 199934 tra la Confederazione Svizzera e la Comunità europea sul
 trasporto aereo.
+28
+29
+30
+31
+32
+33
+34
+
+RS 172.021
+RS 172.021
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
+(RU 2004 1385; FF 2002 1835 4927).
+RS 273
+RS 313.0
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
+RS 0.748.127.192.68
+
+13
+
+251
+
+Cartelli
+
 2 Un’impresa che si oppone alla verifica effettuata nell’ambito di una procedura
 
 basata sull’articolo 11 dell’Accordo può essere sottoposta, su richiesta della Commissione della Comunità europea, a misure di inchiesta secondo l’articolo 42; è
@@ -925,15 +905,6 @@ Partecipazione di terzi all’inchiesta
 1 Possono annunciare la loro partecipazione all’inchiesta su una limitazione della
 
 concorrenza:
-
-30
-31
-32
-33
-34
-
-14
-
 a.
 
 le persone che a motivo della limitazione della concorrenza sono impedite
@@ -946,18 +917,6 @@ le associazioni professionali ed economiche autorizzate per statuto a difendere 
 c.
 
 le organizzazioni di importanza nazionale o regionale che per statuto si dedicano alla difesa dei consumatori.
-
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-RS 273
-RS 313.0
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-RS 0.748.127.192.68
-
-LF sui cartelli e altre limitazioni della concorrenza
-
-251
 
 2 La segreteria può esigere che i gruppi di sei o più partecipanti ad un’inchiesta
 
@@ -983,7 +942,21 @@ Raccomandazioni alle autorità
 
 renza efficace, in particolare tramite l’elaborazione e l’applicazione di prescrizioni
 giuridico-economiche.
+
+35
+36
+
+14
+
+RS 172.021
+Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+
+LF sui cartelli e altre limitazioni della concorrenza
+
 Art. 46
+
+251
 
 Preavvisi
 
@@ -1005,22 +978,6 @@ Pareri
 importanza sostanziale. Nelle questioni di importanza secondaria può incaricarne la
 segreteria.
 2 …37
-
-35
-36
-37
-
-RS 172.021
-Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-
-15
-
-251
-
-Cartelli
 
 Art. 48
 
@@ -1051,14 +1008,26 @@ capoverso 3 è applicabile per analogia. L’importo è calcolato in funzione de
 durata e della gravità delle pratiche illecite. Nella determinazione dell’importo è
 tenuto adeguatamente conto del presunto guadagno che l’impresa ha conseguito con
 le pratiche illecite.
-2 Se l’impresa collabora a rilevare e a eliminare la limitazione della concorrenza, si
-può rinunciare in tutto o in parte alla sanzione.
-3 Non vi è sanzione se:
 
+37
 38
 39
 
-16
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
+Originario avanti art. 50.
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla fine del presente testo.
+
+15
+
+251
+
+Cartelli
+
+2 Se l’impresa collabora a rilevare e a eliminare la limitazione della concorrenza, si
+può rinunciare in tutto o in parte alla sanzione.
+3 Non vi è sanzione se:
 
 a.
 
@@ -1074,16 +1043,7 @@ c.
 
 il Consiglio federale ha autorizzato una limitazione della concorrenza in virtù dell’articolo 8.
 
-Originario avanti art. 50.
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla
-fine del presente testo.
-
-LF sui cartelli e altre limitazioni della concorrenza
-
 Art. 5040
-
-251
 
 Infrazioni in relazione con conciliazioni e decisioni dell’autorità
 
@@ -1114,7 +1074,19 @@ Art. 52
 Altre infrazioni
 
 All’impresa che non adempie o adempie solo in parte il suo obbligo di fornire informazioni o di presentare i documenti è addossato un importo sino a 100 000 franchi.
+
+40
+
+16
+
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
+(RU 2004 1385; FF 2002 1835 4927).
+
+LF sui cartelli e altre limitazioni della concorrenza
+
 Art. 53
+
+251
 
 Procedura41
 
@@ -1129,27 +1101,8 @@ Art. 53a
 
 a.
 
-40
-41
-42
-43
-
 le decisioni relative a inchieste concernenti limitazioni della concorrenza ai
 sensi degli articoli 26–31;
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-
-17
-
-251
-
-Cartelli
 
 b.
 
@@ -1178,6 +1131,24 @@ Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell
 (art. 40), esegue senza comunicazione una concentrazione soggetta a comunicazione
 oppure viola decisioni in relazione con le concentrazioni di imprese, è punito con la
 multa sino a 20 000 franchi.
+
+41
+42
+43
+
+Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
+
+17
+
+251
+
+Cartelli
+
 Art. 56
 
 Prescrizione
@@ -1198,16 +1169,6 @@ Procedura e rimedi giuridici
 2 Autorità di perseguimento penale è la segreteria, d’intesa con un membro della pre-
 
 sidenza. Autorità di giudizio è la Commissione.
-
-44
-
-18
-
-RS 313.0
-
-LF sui cartelli e altre limitazioni della concorrenza
-
-251
 
 Capitolo 6: Esecuzione di accordi internazionali
 Art. 58
@@ -1240,6 +1201,19 @@ Art. 59a
 1 Il Consiglio federale fa valutare l’efficacia delle misure e l’esecuzione della pre-
 
 sente legge.
+44
+45
+
+18
+
+RS 313.0
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
+FF 2002 1835 4927).
+
+LF sui cartelli e altre limitazioni della concorrenza
+
+251
+
 2 Il Consiglio federale riferisce all’Assemblea federale al termine della valutazione,
 
 ma al più tardi cinque anni dopo l’entrata in vigore della presente disposizione, e
@@ -1257,19 +1231,6 @@ Diritto previgente: abrogazione
 
 La legge federale del 20 dicembre 198546 sui cartelli e le organizzazioni analoghe è
 abrogata.
-45
-46
-
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385 1390; FF 2002 1835 4927).
-[RU 1986 874, 1992 288 all. n. 12]
-
-19
-
-251
-
-Cartelli
-
 Art. 62
 
 Disposizioni transitorie
@@ -1296,21 +1257,31 @@ Data dell’entrata in vigore:
 art. 18 a 25: 1° febbraio 199648
 le disposizioni rimanenti: 1° luglio 199649
 
+46
+47
+48
+49
+
+[RU 1986 874, 1992 288 all. n. 12]
+[RU 1986 874, 1992 288 all. n. 12]
+DCF del 26 gen. 1996
+O del 17 giu. 1996 (RU 1996 1805)
+
+19
+
+251
+
+Cartelli
+
 Disposizione finale della modifica del 20 giugno 200350
 Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno
 dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale
 disposizione.
 
-47
-48
-49
 50
 
 20
 
-[RU 1986 874, 1992 288 all. n. 12]
-DCF del 26 gen. 1996 (RU 1996 562)
-O del 17 giu. 1996 (RU 1996 1805)
 RU 2004 1385; FF 2002 1835 4927
 
 LF sui cartelli e altre limitazioni della concorrenza
@@ -1319,48 +1290,15 @@ LF sui cartelli e altre limitazioni della concorrenza
 Allegato
 
 Modifica del diritto federale vigente
-1. Legge del 19 settembre 197851 sull’organizzazione
-dell’amministrazione
-Art. 58 cpv. 1 lett. D
-…
+…51
 
-2. Legge federale del 20 dicembre 196852 sulla procedura
-amministrativa
-Art. 14 cpv. 1 lett. d e cpv. 2
-…
-
-3. Legge federale del 20 dicembre 198553 sulla sorveglianza dei prezzi
-Art. 5 cpv. 2, 3 e 4, nonché sezione 7 (titolo)
-…
-Art. 2
-…
-Art. 6 primo periodo
-…
-Art. 14 cpv. 1 primo periodo
-…
-Art. 15 cpv. 1
-…
 51
 
-52
-53
-
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
-n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770,
-1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050
-all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022 art. 63]
-RS 172.021. La modifica qui appresso é inserita nella L menzionata.
-RS 942.20. Le modifiche qui appresso sono inserite nella LF menzionata.
+Le modifiche possono essere consultate alla RU 1996 546.
 
 21
 
 251
-Art. 16
-…
-Art. 17 primo periodo
-…
-Art. 20 primo periodo
-…
 
 22
 
