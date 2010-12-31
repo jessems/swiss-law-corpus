@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/100941/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/100951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -122,19 +122,7 @@ Arbeitsaufwandes und der Bedeutung der einzelnen Verrichtungen gemäss einer im 
 ASV [Fassung vom 27. 1. 1999] ausgearbeiteten speziellen Honorarordnung des Verbandes bernischer
 Notarinnen und Notare angemessen zu vergüten.
 Art. 11
-Kantonale Bodenverbesserungskommission
-1. Zusammensetzung
-1 Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident sitzen der
-
-Bodenverbesserungskommission als Spruchbehörde vor.
-2 Die Personen, die das Präsidium oder das Vizepräsidium innehaben, müssen über eine abgeschlossene
-
-juristische Ausbildung verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das
-Notariatsregister des Kantons Bern berechtigt. Die übrigen Mitglieder der Kommission sind
-landwirtschaftliche, forstwirtschaftliche oder kulturtechnische Sachverständige. [Fassung vom 25. 10. 2006]
-3 An den Kommissionssitzungen nehmen neben der oder dem Vorsitzenden mindestens zwei Mitglieder
-
-sowie die Sekretärin oder der Sekretär teil.
+... [Aufgehoben am 27. 10. 2010]
 Art. 12
 2. Verfahren
 1 Die oder der Vorsitzende bestimmt und instruiert das Verfahren.
@@ -146,29 +134,21 @@ und die Trägerin, soweit sie nicht selber Partei ist, sind zur Vernehmlassung e
 oder wünscht es eine Besprechung, ordnet die oder der Vorsitzende eine Verhandlung an.
 Art. 13
 3. Administration
-1 Die Sekretärin oder der Sekretär ist berechtigt, im Auftrage der oder des Vorsitzenden
+1 Die Gerichtsschreiberin oder der Gerichtsschreiber [Fassung vom 27. 10. 2010] ist berechtigt, im Auftrage
 
-Instruktionsverfügungen zu unterzeichnen.
+der oder des Vorsitzenden Instruktionsverfügungen zu unterzeichnen.
 2 Sie oder er führt das Verhandlungsprotokoll und fertigt nach den Erwägungen der Kommission und den
 
 Weisungen der oder des Vorsitzenden die Entscheide aus.
-3 Die zuständige Stelle führt das Rechnungswesen.
+3 ... [Aufgehoben am 27. 10. 2010]
 
-Art. 14
+Art. 14 [Fassung vom 27. 10. 2010]
 4. Ausstand und Ablehnung
-Für Ausstand und Ablehnung eines Mitgliedes der Kommission oder des Sekretariats gelten die
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege.
+Für Ausstand und Ablehnung eines Mitgliedes der Kommission, der Gerichtsschreiberin oder des
+Gerichtsschreibers gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 Art. 15
-5. Entschädigungen
-1 Präsidentin oder Präsident, Vizepräsidentin oder Vizepräsident, Mitglieder und Sekretärinnen und
-
-Sekretäre werden gemäss Dekret vom 11. Dezember 1985 betreffend die Taggelder und
-Reiseentschädigungen in der Gerichts- und Justizverwaltung [BSG 166.1] entschädigt.
-2 Weitergehende zusätzliche Entschädigungen können nur mit Zustimmung der Volkswirtschaftsdirektion
-
-und der Finanzdirektion bewilligt werden.
-3 Keinen Anspruch auf Taggelder haben kantonale Angestellte.
-
+... [Aufgehoben am 27. 10. 2010]
 2. Vorbereitung des Unternehmens
 Art. 16
 Beizugsgebiet
@@ -192,7 +172,6 @@ sofern sie nicht von der Gemeinde zu tragen sind.
 Genossenschaftsgründung.
 Art. 18
 2. Auflage
-
 1 Ist die amtliche Mitwirkung zugesichert, so legt die zuständige Gemeinde folgende Akten gemäss Artikel
 
 30 VBWG [BSG 913.1] während 30 Tagen öffentlich auf:
@@ -269,7 +248,6 @@ Stelle kann besondere, dem Unternehmen angepasste Durchführungsvorschriften erl
 Art. 23
 Anmerkung im Grundbuch
 Die zuständige Stelle ordnet die Anmerkung binnen 30 Tagen nach der Beschlussfassung oder der
-
 Anordnung von Amtes wegen an.
 Art. 24
 Genehmigung
@@ -284,6 +262,7 @@ des Einführungsgesetzes zum Zivilgesetzbuch [BSG 211.1] bedürfen der Genehmigu
 Volkswirtschaftsdirektion wie ein genossenschaftliches Unternehmen.
 3. Die Boden- oder Waldverbesserungsgenossenschaft
 Art. 25
+
 Organe
 1. Genossenschaftsversammlung
 1 Der Genossenschaftsversammlung stehen insbesondere die Änderung der Statuten sowie Wahlen und
@@ -506,10 +485,11 @@ vor.
 
 Wald zusätzlich der Bestandeswert (Wert der Bestockung).
 4 Ausgehend von der Bodenwertkarte ermittelt die Schätzungskommission die Bonitierungswerte.
-5 Über den Bestand bestrittener privater Rechte und Lasten urteilt die Zivilgerichtsbehörde am Ort der
+5 Über den Bestand bestrittener privater Rechte und Lasten urteilt das zuständige Regionalgericht
 
-gelegenen Sache. Bestrittene Rechte sind als bestehend zu betrachten, wenn die Einsprecherin oder der
-Einsprecher innert der von der Schätzungskommission gesetzten Frist keine Klage einreicht.
+[Fassung vom 27. 10. 2010] . Bestrittene Rechte sind als bestehend zu betrachten, wenn die Einsprecherin
+oder der Einsprecher innert der von der Schätzungskommission gesetzten Frist keine Klage einreicht.
+
 Art. 40
 Neuzuteilung
 1 Die Projektleitung stellt zusammen mit der Schätzungskommission die für die Neuzuteilung
@@ -565,7 +545,6 @@ Kostenverteilung.
 
 Unternehmen auf andere Weise besondere Vorteile erwachsen, hat die Grundeigentümerin oder der
 Grundeigentümer der Trägerin eine Entschädigung zu leisten.
-
 3 Beim Ausgleich einer Mehr- oder Minderzuteilung ist der Bonitätswert nebst einem angemessenen
 
 Zuschlag bis zur Höhe des Verkehrswertes zu entschädigen. In den anderen Fällen ist der Verkehrswert
@@ -582,6 +561,7 @@ vernachlässigt die Pflichten zur Vorbereitung der Übergabe, so kann die zustä
 Massnahmen zur Sicherung des Antritts treffen.
 5. Sicherung der Boden- oder Waldverbesserung
 Art. 45
+
 Unterhalt, Bewirtschaftung, Benützung
 1. Allgemein
 Die zuständige Stelle überwacht den Unterhalt der Anlagen und deren Benützung.
@@ -628,7 +608,6 @@ Garantieerklärung
 1 Ist die Gemeinde Bauherrin, kann sie anstelle der Grundbuchanmerkung eine Garantieverpflichtung für
 
 die Rückerstattungen im Sinne der eidgenössischen Bodenverbesserungsverordnung eingehen.
-
 2 Eine Baubewilligung darf erst erteilt werden, wenn die Rückerstattung erfolgt ist. Das zuständige
 
 Gemeindeorgan macht die Baubewilligungsbehörde auf die Rückerstattungspflicht aufmerksam.
@@ -644,6 +623,7 @@ Verjährung
 Kenntnis erhalten hat.
 6. Rechtspflege
 Art. 51
+
 Auflage
 1 Bei Auflagen sind den bekannten Grundeigentümerinnen und Grundeigentümern, bei der Neuordnung
 
@@ -692,7 +672,6 @@ von Artikel 20 eingesetzt wurde, versucht die zuständige Stelle eine gütliche 
 
 Bodenverbesserungskommission.
 7. Übergangs- und Schlussbestimmungen
-
 Art. 54
 Altersgrenze
 Für Mitglieder des Vorstandes und der Schätzungskommission sowie Rechnungsrevisorinnen und revisoren, welche beim Inkrafttreten dieser Verordnung bereits im Amt sind, gilt die Altersgrenze nach
@@ -705,6 +684,7 @@ Aufhebung von Erlassen
 2. Verordnung vom 27. April 1994 über die Geschäftsführung der Bodenverbesserungskommission,
 3. Verordnung vom 31. Juli 1964 über das Verfahren bei Anmeldung und Vollzug einer
 Güterzusammenlegung im Grundbuch und die Obliegenheiten des beigezogenen Notars.
+
 Art. 56
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
@@ -726,3 +706,5 @@ Kraft am 1. 1. 2006
 BAG 06–122, in Kraft am 1. 1. 2007
 25.8.2010 V
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
