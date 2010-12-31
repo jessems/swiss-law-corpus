@@ -1,170 +1,117 @@
 ---
 jurisdiction: "SG"
 number: "871.13"
-title: "Verordnung über die Entschädigungen der Blitzschutzkontrolleure"
+title: "Verordnung über die Blitzschutzkontrolle"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/80874/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.13/versions/506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16373"
-format: "pdf"
+format: "lexwork"
 ---
 
 871.13
 
-Verordnung
-über die Entschädigungen der Blitzschutzkontrolleure
-vom 21. April 1970 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-in Ausführung von Art. 54 des Gesetzes über den Feuerschutz vom 18. Juni
-19682 sowie von Art. 50 der Vollzugsverordnung zum Gesetz über den
-Feuerschutz vom 9. Dezember 19693
-als Verordnung:
+Verordnung<br>über die Blitzschutzkontrolle
 
-Geltungsbereich
-Art. 1.
-1 Diese Verordnung regelt die Entschädigungen der Gemeindeaufseher und
-der Bezirksaufseher für die Prüfung und die Begutachtung von
-Blitzschutzanlagen.4
-Voraussetzungen
-Art. 2.
-1 Der Aufseher hat die Prüfung selber vorzunehmen oder, soweit er einen
-Gehilfen beizieht, persönlich zu überwachen.
-2 Die Aufseher haben sich und die Gehilfen auf eigene Kosten gegen Unfall
-und Haftpflicht zu versichern.
-3 Die Aufseher haber ferner für die nötigen Hilfsgeräte, wie Leitern und Seile,
-zu sorgen. Für besondere Gerüstungen haben die Gebäudeeigentümer
-aufzukommen.
-Tarif
-a) Ansätze
-Art. 3.
-1 Die Entschädigungen der Aufseher richten sich nach dem Tarif im Anhang
-zu dieser Verordnung.
-b) Bemessung
-Art. 4.
-1 Die Zulagen für die Prüfung der Blitzschutzanlagen an Kirchtürmen und
-Hochkaminen dürfen nur berechnet werden, wenn die Türme und Kamine
-bestiegen werden.
-2 Für Rapporte, Korrespondenzen und dergleichen darf der Gemeindeaufseher
-für jeden eigenen Arbeitstag höchstens eine Arbeitsstunde in Rechnung
-stellen. Der Zeitaufwand für die Prüfung der Pläne von Neuanlagen sowie für
-Rapporte, Korrespondenzen und dergleichen des Bezirksaufsehers ist durch
-die Grundtaxe abgegolten.
-3 Sind am gleichen Ort mehrere Anlagen zu prüfen, so dürfen die
-Reiseentschädigung und die Vergütung für auswertiges Übernachten nur
-einmal berechnet werden.
-Kostentragung
-Art. 5.
-1
-Die Entschädigungen für die Prüfung der Blitzschutzanlagen werden vom
-Feuerschutzfond der Gebäudeversicherungsanstalt übernommen.5
-2
-Nachprüfungen einer neuen Anlage oder einer grösseren Änderung wegen
-fehler- oder mangelhafter Ausführung gehen zulasten des Erstellers der
-Anlage.6
-3
-Die vom Gebäudeeigentümer oder seinem Vertreter verschuldeten
-Nachprüfungen nach periodischen Prüfungen oder Blitzeinschlägen gehen
-zulasten des Gebäudeeigentümers.7
-Verfahren
-a) Bescheinigungen
-Art. 6.
-1
-Der Gemeindeaufseher hat über seine Prüfungen vom Gebäudeeigentümer
-oder dessen Vertreter eine Bescheinigung einzuholen.
-2 Die Besteigung von Kirchtürmen und Hochkaminen ist besonders
-bescheinigen zu lassen.
+vom 21.12.2010 (Stand 01.01.2011)
 
-b) Rechnungstellung
-Art. 7.
-1 Die Rechnungen der Bezirksaufseher an den Feuerschutzfond sind
-vierteljährlich dem kantonalen Amt für Feuerschutz einzureichen.
-2
-Die Rechnungen der Gemeindeaufseher an den Feuerschutzfond sind
-zusammen mit den Bescheinigungen gemäss Art. 6 jeweils bis spätestens 1.
-Oktober dem kantonalen Amt für Feuerschutz einzureichen.
-3 Für die Rechnungstellung ist das beim kantonalen Amt für Feuerschutz zu
-beziehende Formular zu verwenden.
-c) Festsetzung im Streitfall
-Art. 8.
-1 Im Streitfall werden die Entschädigungen der Blitzschutzkontrolleure vom
-Finanzdepartement festgesetzt.8
-Aufhebung bisherigen Rechtes
-Art. 9.
-1
-Die Verordnung über die Entschädigungen der Blitzableiteraufseher vom 9.
-Dezember 19639 wird aufgehoben.
-Vollzugsbeginn
-Art. 10.
-1
-Diese Verordnung wird ab 1. Mai 1970 angewendet.
+Die Regierung des Kantons St.Gallen
 
-Anhang
-Tarif der Entschädigungen gemäss Art. 3 der Verordnung
+erlässt
 
-Nr.
+gestützt auf Art. 54 des Gesetzes über den Feuerschutz vom 18. Juni 1968[^1]
 
-Fr.
+als Verordnung:[^2]
 
-1 10 Grundtaxe für die Prüfung von Neuanlagen
-sowie von in erheblichem Umfang geänderten
-Anlagen durch den Bezirksaufseher, je nach
-Grösse der Anlage
+###### Art. 1 Geltungsbereich
 
-29.- bis 43.-
+<sup>1</sup> Dieser Erlass regelt:
 
-2 11 Entschädigung je Arbeits- und Reisestunde:
-a) Bezirksaufseher
-b) Gemeindeaufseher:
-1. für eigene Tätigkeit
-2. für Gehilfen
-3
+- a) die Vornahme von Prüfung und Begutachtung der Blitzschutzanlagen durch Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure;
+- b) die Entschädigung der Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure.
 
-Zulagen:
-a) für die Prüfung von Blitzschutzanlagen an
-Kirchtürmen:
-1. bis 25 m Höhe
-2. über 25 m Höhe
-b) für die Prüfung von Blitzschutzanlagen an
-Hochkaminen:
-1. bis 25 m Höhe
-2. über 25 m Höhe
+<sup>2</sup> Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure sind:[^3][^4]
 
-4 12 Reiseentschädigung
+- 1. Regionalaufseherinnen und Regionalaufseher;
+- 2. Gemeindekontrolleurinnen und Gemeindekontrolleure.
 
-5
+###### Art. 2 Prüfung und Begutachtung a) Vornahme
 
-Entschädigung für notwendiges auswärtiges
-Übernachten
+<sup>1</sup> Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure nehmen die Prüfung und die Begutachtung in der Regel selber vor.
 
-60.55.42.-
+<sup>2</sup> Sie können Hilfspersonen beiziehen.
 
-55.65.-
+<sup>3</sup> Sie entlöhnen die beigezogenen Hilfspersonen und versichern diese gegen Unfall.
 
-40.45.gemäss Verordnung über die
-Vergütungen an Kommissionen und
-Experten der staatlichen Verwaltung
-vom 10. Februar 1970 13
-20.-
+###### Art. 3 b) Beschaffung der Geräte
 
-1 nGS 7, 92; nGS 23-88. In Vollzug ab 1. Mai 1970. Geändert durch
-Nachtrag vom 8. August 1972, nGS 8, 193; II. Nachtrag vom 13. August
-1974, nGS 9, 641; III. Nachtrag vom 8. Juli 1980, nGS 15-43; IV. Nachtrag
-vom 13. November 1984, nGS 19-112; V. Nachtrag vom 9. August 1988,
-nGS 23-87; VI. Nachtrag vom 10. September 1991, nGS 26-112; VII.
-Nachtrag vom 7. Januar 2002, nGS 37-17.
-2 sGS 871.1.
-3 sGS 871.11.
-4 Art. 29 FSG, sGS 871.1; Art. 39 ff. VV zum FSG, sGS 871.11.
+<sup>1</sup> Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure beschaffen die für die Prüfung und die Begutachtung erforderlichen Geräte selber und auf eigene Kosten, soweit ihnen diese nicht vom Amt für Feuerschutz zur Verfügung gestellt werden.
 
-5 Art. 53 Abs. 1 Ziff. 1 GVG, sGS 873.1; Art. 7 Abs. 1 Ziff. 3 der V über die
-Beiträge aus dem Feuerschutzfond, sGS 872.3; Art. 45 Abs. 1 VV zum FSG,
-sGS 871.11.
-6 Art. 45 Abs. 2 der VV zum FSG, sGS 871.11.
-7 Art. 45 Abs. 2 der VV zum FSG, sGS 871.11.
-8 Art. 46 VV zum FSG, sGS 871.11.
-9 nGS 2, 503; nGS 5, 330.
-10 Fassung gemäss III. Nachtrag.
-11 Fassung gemäss VII. Nachtrag.
-12 Fassung gemäss III. Nachtrag.
-13 sGS 145.1.
+###### Art. 4 Entschädigung a) nach Stundenansatz
+
+<sup>1</sup> Die Entschädigung für die Vornahme von Prüfung und Begutachtung bemisst sich nach dem damit verbundenen zeitlichen Aufwand.
+
+<sup>2</sup> Für die Ermittlung des zeitlichen Aufwandes werden angerechnet:
+
+- a) die Vornahme von Prüfung und Begutachtung;
+- b) die Vor- und Nachbereitung von Prüfung und Begutachtung;
+- c) der Arbeitsweg.
+
+<sup>3</sup> Das Finanzdepartement legt die Stundenansätze fest.
+
+###### Art. 5 b) nach Pauschale
+
+<sup>1</sup> Mit einer Pauschale werden entschädigt:
+
+- a) die Teilnahme an Kursen und Tagungen;
+- b) Abendsitzungen;
+- c) die Benützung von privater Büroinfrastruktur, soweit sie zur Ausübung der Tätigkeiten der Blitzschutzkontrolle benötigt wird.
+
+<sup>2</sup> Das Finanzdepartement legt die Ansätze fest.
+
+###### Art. 6 c) Spesenvergütung
+
+<sup>1</sup> Die Entschädigung der Spesen richtet sich nach den für das Staatspersonal geltenden Bestimmungen über die Spesenvergütung.[^5]
+
+###### Art. 7 Rechnungsstellung
+
+<sup>1</sup> Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure stellen dem Amt für Feuerschutz in der Regel vierteljährlich Rechnung.
+
+<sup>2</sup> Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure stellen für Arbeitsleistungen von Hilfspersonen dem Amt für Feuerschutz gesondert Rechnung.
+
+###### Art. 8 [^6]
+
+###### Art. 9 b) Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Entschädigungen der Blitzschutzkontrolleure vom 21. April 1970[^7] wird aufgehoben.
+
+###### Art. 10 c) Übergangsbestimmung
+
+<sup>1</sup> Prüfungen und Begutachtungen, die vor Vollzugsbeginn dieses Erlasses vorgenommen wurden, werden nach der Verordnung über die Entschädigungen der Blitzschutzkontrolleure vom 21. April 1970[^8] entschädigt.
+
+###### Art. 11 d) Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
+
+nGS 46–35
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–35 | 21.12.2010 | 01.01.2011 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 21.12.2010 | 01.01.2011 | Erlass | Grunderlass | 46–35 |
+
+[^1]: sGS 871.1.
+[^2]: In Vollzug ab 1. Januar 2011.
+[^3]: Art. 40 f. der VV zum Gesetz über den Feuerschutz, sGS 871.11.
+[^4]: Art. 40 f. der VV zum Gesetz über den Feuerschutz, sGS 871.11.
+[^5]: Spesenverordnung, sGS 143.6.
+[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^7]: nGS 37–18 (sGS 871.13).
+[^8]: nGS 37–18 (sGS 871.13).
