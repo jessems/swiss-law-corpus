@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.31"
 title: "Gesetz über den gewerbsmässigen Viehhandel"
 lang: "de"
-version: "1922-07-01"
-source: "https://zh.odat.ch/cc/916.31-053.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/916.31-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21797"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -96,13 +96,13 @@ Die Stallungen der Viehhändler unterstehen der Aufsicht der Organe der Tierseuc
 
 Wer gewerbsmässig mit Hausgeflügel hausieren will, bedarf einer Bewilligung der zuständigen Direktion des Regierungsrates. Die §§ 3, 4, 5, 10 und 15 dieses Gesetzes finden entsprechende Anwendung.
 
-###### § 15[^10]
+###### § 15[^10][^11]
 
-<sup>1</sup> Wer, ohne die Bewilligung zu besitzen, im Sinne von § 2 dieses Gesetzes den Viehhandel betreibt, wird mit einer Polizeibusse von Fr. 100 bis Fr. 1000 bestraft.
+<sup>1</sup> Wer, ohne die Bewilligung zu besitzen, im Sinne von § 2 dieses Gesetzes den Viehhandel betreibt, wird mit einer Busse von Fr. 100 bis Fr. 1000 bestraft.
 
-<sup>2</sup> Andere Übertretungen dieses Gesetzes und der auf Grund desselben erlassenen Verordnung und Verfügungen werden mit Polizeibusse bis Fr. 200 bestraft.
+<sup>2</sup> Andere Übertretungen dieses Gesetzes und der aufgrund desselben erlassenen Verordnung und Verfügungen werden mit Busse bis Fr. 200 bestraft.
 
-<sup>3</sup> Die Anwendung des Strafgesetzbuches und der eidgenössischen Strafbestimmungen bleibt vorbehalten.
+<sup>3</sup> Die Anwendung des Strafgesetzbuches[^12] und der eidgenössischen Strafbestimmungen bleibt vorbehalten.
 
 ###### § 16
 
@@ -124,3 +124,5 @@ Der Kantonsrat wird ermächtigt, für den Kanton Zürich den Beitritt zu einem i
 [^8]: Vgl. § 20 des Viehhandelskonkordats (LS 916.32).
 [^9]: Vgl. § 19 des Viehhandelskonkordats (LS 916.32).
 [^10]: Vgl. §§ 26 und 27 des Viehhandelskonkordats (LS 916.32).
+[^11]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^12]: SR 311.0.
