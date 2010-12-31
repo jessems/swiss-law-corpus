@@ -1,491 +1,309 @@
 ---
 jurisdiction: "VD"
 number: "173.21"
-title: "LOI sur l'organisation du ministère public"
+title: "LOI sur le Ministère public"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122279/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/aa6ccf7d-a9fc-4d58-84ef-75b31334176a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22060"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 30.11.1954, entrée en vigueur le 10.12.1954 - Etat au 01.01.2011 (en vigueur)
-
 LOI
-sur l'organisation du ministère public
-(LOMP)
 
-173.21
+sur le Ministère public
 
-du 30 novembre 1954
+(LMPu)
+
+du 19 mai 2009
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 78 de la Constitution du Canton de Vaud du 1er mars 1885
-
-A
+vu l'article 14 du Code de procédure pénale suisse (Code de procédure pénale, CPP) du 5 octobre 2007[^1]
 
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1
-1
+# Chapitre I Dispositions générales
 
-Le ministère public exerce l'action publique dans les causes pénales et dans les cas spéciaux prévus par la loi civile. Les
-lois, arrêtés et règlements déterminent au surplus ses attributions et fonctions.
-Art. 2
-1
-2
+###### Art. 1
 
-Le ministère public se compose du procureur général, de substituts du procureur général et d'un secrétariat.
-Le nombre des substituts est fixé par arrêté.
+<sup>1</sup> La présente loi régit l'organisation et les compétences du Ministère public.
 
-Art. 3
+###### Art. 2 Compétences générales[^2]
 
-4
+<sup>1</sup> Le Ministère public exerce les compétences que lui attribue le Code de procédure pénale suisse (ci-après : CPP)[^1] .
 
-1
+<sup>2</sup> Il est compétent pour poursuivre les contraventions et les délits de droit cantonal.
 
-Les officiers du ministère public, soit le procureur général et les substituts, sont nommés par le Conseil d'Etat pour une
-durée de cinq ans à compter du 1er janvier de l'année qui suit le renouvellement du Conseil d'Etat; ils sont rééligibles.
-2
+<sup>3</sup> En matière civile, il exerce les compétences que lui attribuent les lois spéciales.
 
-Le procureur général donne un préavis sur la nomination des substituts.
+# Chapitre II Organisation
 
-3
+###### Art. 3 Siège[^3]
 
-Si une vacance se produit au cours d'une période de cinq ans, le nouvel officier du ministère public est nommé pour la fin
-de cette période.
-Art. 4
-1
+<sup>1</sup> Le Ministère public est composé du Ministère public central et de quatre ministères publics d'arrondissement, dont les sièges sont fixés par le Conseil d'Etat, sur proposition du procureur général.
 
-Les personnes majeures, de nationalité suisse, qui ne sont pas privées de leurs droits civiques et n'ont pas subi de
-condamnation pour des actes contraires à la probité ou à l'honneur, peuvent seules être officiers du ministère public.
-2
+<sup>2</sup> Sur proposition du procureur général, le Conseil d'Etat délimite les arrondissements.
 
-Le magistrat qui n'est pas domicilié dans le canton lors de sa nomination doit y prendre domicile dans le délai fixé par le
-Conseil d'Etat.
-Art. 5
-1
+###### Art. 4 Magistrats du Ministère public[^4]
 
-Il ne doit exister aucune parenté ni alliance en ligne directe, ni aucune parenté en ligne collatérale jusqu'au troisième degré
-inclusivement, entre les officiers du ministère public, entre lesdits officiers et les conseillers d'Etat, ni entre le procureur
-général et le juge d'instruction cantonal.
-2
+<sup>1</sup> Les magistrats du Ministère public sont :
 
-Si une alliance se forme à un degré prohibé, celui qui y donne lieu est réputé démissionnaire.
+- a. le procureur général ;
+- b. le ou les procureurs généraux adjoints ;
+- c. les premiers procureurs d'arrondissement ;
+- d. les procureurs.
 
-Art. 6
-1
+<sup>2</sup> Le nombre de procureurs généraux adjoints et de procureurs est fixé par arrêté.
 
-Au moment d'entrer en charge et après chaque réélection, les officiers du ministère public sont assermentés par le Conseil
-d'Etat en présence d'une délégation du Tribunal cantonal.
-2
-3
+<sup>3</sup> Le Conseil d'Etat désigne, parmi les procureurs généraux adjoints, le suppléant du procureur général, sur proposition de ce dernier.
 
-Ils font la même promesse que les magistrats judiciaires.
-Le substitut par intérim (art. 13) est assermenté par le préfet du district de Lausanne.
+###### Art. 5 Collaborateurs du Ministère public
 
-Art. 7
-1
-2
+<sup>1</sup> Les collaborateurs du Ministère public sont les collaborateurs juridiques et administratifs du Ministère public central et des ministères publics d'arrondissement.
 
-1, 2, 3
-A
+###### Art. 6 Procureur extraordinaire[^5]
 
-Le Grand Conseil fixe par décret le salaire du procureur général.
-Le Conseil d'Etat fixe le salaire des substituts.
+<sup>1</sup> Si la récusation du procureur général est prononcée, le Bureau du Grand Conseil désigne un procureur extraordinaire.
 
-173.21
-3
+<sup>2</sup> Si la récusation d'un autre procureur est prononcée, le procureur général peut soit se saisir de l'affaire, soit désigner un autre procureur.
 
-L. organisation du ministère public
-B
+# Chapitre III Election et nomination
 
-Les articles 23, 25, 28, 30 à 33, 35, 40 et 60 à 62 de la loi sur le personnel de l'Etat de Vaud s'appliquent par analogie à
-tous les officiers du ministère public.
-4
+###### Art. 7 Election du procureur général[^6]
 
-Les articles 14, 17, alinéa 1, 19, alinéa 2, 21, 22, 24 et 26 de la loi sur le personnel de l'Etat de Vaud s'appliquent
-pareillement aux substituts.
-5
+<sup>1</sup> Sur préavis de la Commission de présentation, le procureur général est élu par le Grand Conseil pour une durée de cinq ans à compter du 1er janvier qui suit le renouvellement du Grand Conseil.
 
-La durée des fonctions des officiers du ministère public est régie par l'article 48 de la loi d'organisation judiciaire
-appliqué par analogie.
+<sup>2</sup> Si une vacance se produit au cours d'une période de cinq ans, le procureur général est nommé pour la fin de cette période.
 
-C
+<sup>3</sup> Le procureur général est rééligible.
 
-Art. 8
-1
+<sup>4</sup> Pour le surplus, les articles 155 et 156 de la loi sur le Grand Conseil[^7] sont applicables par analogie à l'élection du procureur général.
 
-Les officiers du ministère public ne peuvent exercer aucune profession, ni aucun mandat politique; ils ne peuvent accepter
-aucun autre mandat de nature à nuire à l'exercice de leur charge ou inconciliable avec leur situation officielle.
-Art. 9
+###### Art. 8 Nomination des autres procureurs[^8]
 
-5
+<sup>1</sup> Les autres procureurs sont nommés par le Conseil d'Etat, sur proposition du procureur général, pour une durée de cinq ans à compter du 1er février de l'année qui suit le renouvellement du Conseil d'Etat.
 
-1
+<sup>2</sup> Ils sont rééligibles.
 
-Les officiers du ministère public se récusent lorsque l'un d'eux, son conjoint, son partenaire enregistré ou la personne avec
-laquelle il mène de fait une vie de couple:
- est partie à un procès civil dans lequel la loi prévoit la possibilité d'une intervention du ministère public;
- est ou pourrait être impliqué dans une cause pénale.
-2
+<sup>3</sup> Si une vacance se produit au cours d'une période de cinq ans, le procureur est nommé pour la fin de cette période.
 
-Le Conseil d'Etat désigne alors un procureur extraordinaire.
+<sup>4</sup> Sur proposition du procureur général, le Conseil d'Etat peut nommer des procureurs suppléants. Les procureurs suppléants n'occupent pas de poste et sont rémunérés par indemnités.
 
-Art. 10
-1
+###### Art. 9 Remplacement[^9]
 
-Lorsqu'un parent ou allié jusqu'au troisième degré d'un officier du ministère public se trouve dans l'un des cas prévus à
-l'article 9, le Conseil d'Etat en est informé. Il désigne, s'il y a lieu, un procureur extraordinaire.
-Art. 11
-1
+<sup>1</sup> En cas d'empêchement durable du procureur général, le Bureau du Grand Conseil désigne un des procureurs généraux adjoints procureur général par intérim.
 
-Le Conseil d'Etat peut désigner un procureur extraordinaire pour une affaire civile ou pénale déterminée, lorsque les
-circonstances l'exigent.
-Art. 12
-1
+<sup>2</sup> En cas d'empêchement durable d'un autre procureur, le Conseil d'Etat, sur proposition du procureur général, peut désigner un procureur par intérim.
 
-En cas d'empêchement durable du procureur général, le Conseil d'Etat désigne un procureur général par intérim.
+<sup>3</sup> Pour les empêchements d'une durée inférieure à six mois, cette compétence appartient au chef du département auquel le Ministère public est rattaché administrativement, sur proposition du procureur général.
 
-Art. 13
-1
+###### Art. 10 Conditions[^10]
 
-En cas d'empêchement durable d'un substitut, le Conseil d'Etat, sur proposition du procureur général, peut désigner un
-substitut par intérim.
-Art. 14
-1
-2
+<sup>1</sup> Les personnes majeures, de nationalité suisse, qui ne sont pas privées de leurs droits civiques et n'ont pas été condamnées pour des actes contraires à la probité ou à l'honneur, peuvent seules être magistrats du Ministère public.
 
-Le ministère public est placé sous la haute surveillance du Conseil d'Etat.
-Le procureur général jouit toutefois d'un pouvoir propre dans les interventions judiciaires du ministère public.
+<sup>2</sup> Les magistrats du Ministère public doivent être au bénéfice d'une formation juridique complète ou jugée équivalente.
 
-Art. 15
-1
-2
+<sup>3</sup> Le magistrat du Ministère public qui n'est pas domicilié dans le canton lors de sa nomination doit y prendre domicile dans le délai fixé par le Conseil d'Etat.
 
-Le procureur général est le chef du ministère public.
-Il ne peut toutefois prescrire aux substituts les conclusions à prendre à l'audience.
+###### Art. 11 Incompatibilité[^11] – a) Parenté et alliance
 
-Art. 16
-1
-2
+<sup>1</sup> Il ne doit exister aucune parenté ni alliance en ligne directe, ni aucune parenté en ligne collatérale jusqu'au troisième degré inclusivement, ni partenariat enregistré ou vie de couple de fait entre les magistrats du Ministère public et les conseillers d'Etat et entre les magistrats d'un même office.
 
-Le Conseil d'Etat est l'autorité disciplinaire.
-Il agit d'office.
+###### Art. 12 b) Activités diverses
 
-3
+<sup>1</sup> Les magistrats du Ministère public ne peuvent participer à aucune activité ni exercer aucune profession qui soit de nature à nuire à l'exercice de leur charge, à compromettre leur situation officielle ou à gêner leur indépendance.
 
-Il requiert, s'il y a lieu ou si le magistrat en cause le demande, l'avis d'un conseil disciplinaire composé de deux conseillers
-d'Etat, d'un juge cantonal et de deux présidents de tribunaux qu'il désigne.
-Art. 17
-1
+<sup>2</sup> Les magistrats du Ministère public ne peuvent exercer la profession d'avocat, d'avocat-conseil, de notaire et d'agent d'affaires breveté, ni être magistrats judiciaires ou collaborateurs de l'ordre judiciaire.
 
-Le Conseil d'Etat, ou le conseil disciplinaire, instruit une enquête qu'il peut confier à l'un de ses membres ou à un
-magistrat de l'ordre judiciaire.
+<sup>3</sup> Les magistrats du Ministère public annoncent leurs activités accessoires à leur autorité d'engagement.
 
-173.21
+###### Art. 13 c) Activités politique[^12]
 
-Ministère public
-2
+<sup>1</sup> Les magistrats du Ministère public et leurs collaborateurs ne peuvent assumer aucun mandat politique.
 
-Le magistrat en cause doit être entendu; il peut consulter le dossier, entreprendre des preuves et se faire assister d'un
-avocat; l'enquête close, il reçoit communication écrite de l'accusation et peut requérir un complément d'enquête.
-Art. 18
-1
+###### Art. 14 Assermentation[^13]
 
-Le Conseil d'Etat peut prononcer le rappel à l'ordre, le blâme, l'amende jusqu'à 1'000 francs ou la destitution, sans
-préjudice de sanctions pénales ou civiles. Ces peines ne peuvent être cumulées.
-2
+<sup>1</sup> Au moment d'entrer en charge et après chaque réélection, le procureur général est assermenté par le Grand Conseil en même temps que les juges cantonaux.
 
-La poursuite disciplinaire se prescrit par cinq ans dès la commission de l'acte.
+<sup>2</sup> Les autres magistrats du Ministère public sont assermentés par le Conseil d'Etat en présence d'une délégation du Tribunal cantonal.
 
-Art. 19
-1
+<sup>3</sup> La promesse est la même que celle prévue pour les magistrats judiciaires.
 
-L'ouverture de poursuites pénales contre un officier du ministère public, en raison d'actes commis dans l'exercice de ses
-fonctions, est subordonnée à l'autorisation du tribunal d'accusation.
-Art. 20
-1
-2
+###### Art. 15 Collaborateurs[^14]
 
-3
-A
+<sup>1</sup> Le procureur général est l'autorité d'engagement des collaborateurs du Ministère public. Il peut déléguer cette compétence.
 
-La loi sur le personnel de l'Etat de Vaud s'applique au personnel du secrétariat du ministère public.
-Le procureur est l'autorité d'engagement. Il peut déléguer cette compétence à l'un de ses substituts.
+# Chapitre IV Rapport de travail
 
-Art. 21
-1
+###### Art. 16 Application de la LPers
 
-La loi du 12 janvier 1837 sur l'organisation du ministère public est abrogée.
+<sup>1</sup> Les articles 30 à 33, 35, 41, 42, 55, 62 de la loi sur le personnel de l'Etat de Vaud[^15] s'appliquent par analogie aux magistrats du Ministère public.
 
-Art. 22
-1
+###### Art. 17 Rémunération[^16]
 
-A
+<sup>1</sup> Le Grand Conseil fixe par décret le salaire du procureur général[^17] .
 
-L'article 74, chiffre 14, de la loi du 10 novembre 1920 sur l'organisation du Conseil d'Etat est remplacé par la disposition
-suivante:
- «14. des questions administratives relatives au ministère public;»
-Art. 23
-1
+<sup>2</sup> Le Conseil d'Etat fixe le salaire des autres procureurs.
 
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur dès sa
-promulgation.
-Entrée en vigueur : 10.12.1954.
+# Chapitre V Fin des rapports de travail
 
-Tableau des modifications ( LOMP )
+###### Art. 18 Démission[^18]
 
-173.21
+<sup>1</sup> Le procureur général peut en tout temps présenter sa démission auprès du Grand Conseil en respectant un préavis de six mois ; celui-ci peut être abrégé avec l'accord du Bureau du Grand Conseil.
 
-en vigueur
-Etat au 01.01.2011
+<sup>2</sup> Les autres procureurs peuvent en tout temps présenter leur démission moyennant respect d'un délai de six mois pour la fin d'un mois. Ce délai peut être abrégé avec l'accord de l'autorité d'engagement.
 
-Loi sur l'organisation du ministère public (LOMP)
-(RA/FAO 1954 344)
+###### Art. 19 Renvoi et discipline[^19]
 
-du 30.11.1954
-EMPL :
-23.11.1954 pm 794
+<sup>1</sup> Les articles 31 à 45 de la loi d'organisation judiciaire[^20] s'appliquent par analogie au renvoi pour justes motifs et à la discipline des magistrats du Ministère public.
 
-ev le 10.12.1954
+###### Art. 20 Autorités compétentes[^21]
 
-(RA/FAO 1954 344)
+<sup>1</sup> Les autorités compétentes pour ouvrir la procédure, renvoyer et statuer sur les sanctions disciplinaires à l'encontre du procureur général sont les mêmes que celles prévues pour les juges cantonaux.
 
-ev le 01.01.1981
+<sup>2</sup> Le Conseil d'Etat est l'autorité disciplinaire des autres procureurs.
 
-(RA/FAO 1981 593)
+<sup>3</sup> Il agit d'office ou sur requête du procureur général.
 
-1er débat :
-2ème débat :
-23.11.1954 pm 807, 809, 814 30.11.1954 am 890
+<sup>4</sup> Les décisions du Conseil d'Etat peuvent faire l'objet d'un recours auprès du Tribunal neutre.
 
-Abrogé et remplacé par loi du 19.05.2009 sur le Ministère public
+# Chapitre VI Surveillance
 
-(RA/FAO 1981 593)
+###### Art. 21 Surveillance[^22]
 
-173.21-01
+<sup>1</sup> Le secret de l'instruction et l'indépendance du Ministère public sont garantis.
 
-modif. en
+<sup>2</sup> Le Ministère public est soumis à la surveillance du Conseil d'Etat.
 
-EMPL :
-05.12.1979 am 788
+<sup>3</sup> Le Conseil d'Etat peut lui donner des instructions de portée générale en matière d'administration ou de finances.
 
-1er débat :
-10.12.1979 pm 969
+<sup>4</sup> L'activité du Ministère public dans des cas d'espèce n'est pas soumise à la surveillance du Conseil d'Etat. Celui-ci ne peut pas donner d'instructions relatives à l'ouverture, au déroulement ou à la clôture de la procédure, à la représentation de l'accusation devant le tribunal ni au dépôt de recours.
 
-2ème débat :
-12.12.1979 am 990, 995
+<sup>5</sup> Le Conseil d'Etat n'a pas accès aux dossiers du Ministère public.
 
-Art.
-7
+###### Art. 22 Relations avec le Grand Conseil[^23]
 
-En vigueur le
+<sup>1</sup> Par l'intermédiaire du Conseil d'Etat, le procureur général adresse au Grand Conseil chaque année un rapport sur l'activité du Ministère public.
 
-Etat
-Modification
+<sup>2</sup> Le Conseil d'Etat remet le rapport tel quel au Grand Conseil. Il peut y adjoindre ses remarques.
 
-bloc le 12.12.1979
+<sup>3</sup> Si l'indépendance du Ministère public est menacée, le procureur général peut saisir directement le Grand Conseil.
 
-Alinéa(s)
-4,5
+# Chapitre VII Organisation et compétence
 
-(RA/FAO 1984 249)
+###### Art. 23 Procureur général[^24]
 
-173.21-02
+<sup>1</sup> Le procureur général dirige le Ministère public, veille à sa bonne marche et tient le contrôle des enquêtes en cours.
 
-modif. en
+<sup>2</sup> Il fixe les règles relatives aux attributions des premiers procureurs d'arrondissement.
 
-EMPL :
-30.05.1984 pm 1042
+<sup>3</sup> Il surveille l'activité des procureurs et peut leur donner des instructions générales. Sous réserve des refus d'approbation prévus à l'article 29 de la loi d'introduction du Code de procédure pénale suisse (ci-après : LVCPP)[^25] , il ne peut donner de prescription quant aux décisions à prendre en cours d'enquête, lors de la clôture de celles-ci, ou quant aux conclusions à prendre dans l'acte d'accusation, en audience, en recours ou en appel.
 
-1er débat :
-12.06.1984 pm 1541
+<sup>4</sup> Le procureur général peut en tout temps :
 
-2ème débat :
-18.06.1984 am 1780, 1781
+- dessaisir un autre procureur d'un dossier pour le traiter lui-même ou en saisir un autre procureur ;
+- se dessaisir d'un dossier qu'il traite et en saisir un autre procureur.
 
-Art.
-7
+<sup>5</sup> Il peut déléguer au Ministère public central ses compétences d'approbation des ordonnances de classement, de non-entrée en matière ou de suspension de la procédure, et d'opposition aux ordonnances pénales rendues par les procureurs d'arrondissement et les autorités compétentes en matière de contraventions. Il règle l'attribution des recours contre les décisions rendues en matière de contraventions.
 
-En vigueur le
+###### Art. 24 Ministère public central[^26]
 
-Etat
-Modification
+<sup>1</sup> Le Ministère public central est dirigé par le procureur général. Il est composé :
 
-historique
+- du ou des procureurs généraux adjoints ;
+- des procureurs du Ministère public central.
 
-ev le 01.01.1985
+<sup>2</sup> Le Ministère public central est compétent sur l'ensemble du canton.
 
-(RA/FAO 1984 249)
+###### Art. 25 Compétences du Ministère public central[^27]
 
-bloc le 18.06.1984
+<sup>1</sup> Le Ministère public central est compétent :
 
-Alinéa(s)
-5
+- pour mener les enquêtes entrant dans ses attributions, telles que définies par le procureur général ;
+- pour exercer les compétences d'approbation et de contrôle déléguées par le procureur général.
 
-(RA/FAO 01.03.2005)
+<sup>2</sup> Il est l'autorité compétente en matière d'entraide et de conflits de fors. Il a notamment la compétence :
 
-173.21-03
+- de recevoir et d'exécuter les commissions rogatoires provenant d'une autorité étrangère au canton ;
+- de recevoir l'information prévue à l'article 52, alinéa 1 du CPP[^1] ;
+- d'intervenir dans les enquêtes instruites par l'autorité fédérale, lorsque la loi exige le concours de l'autorité judiciaire cantonale ;
+- de représenter les autorités cantonales devant le Tribunal pénal fédéral en matière de conflits de fors ;
+- de présenter une demande d'extradition auprès de l'Office fédéral de la justice (OFJ) jusqu'à jugement définitif et exécutoire ; il a qualité pour recourir contre la décision de l'OFJ de ne pas présenter une telle demande ;
+- de recevoir les demandes d'exécution d'une extradition ordonnée par l'OFJ ;
+- de présenter une demande de délégation de poursuite pénale et pour recourir contre un refus de l'OFJ ;
+- de recevoir une demande de délégation de poursuite pénale ;
+- d'ordonner la suspension d'une action pénale dans le cadre de l'article 20 de la loi fédérale sur l'entraide internationale en matière pénale[^28] .
 
-modif. en
+###### Art. 26 Compétences des ministères publics d'arrondissement[^29]
 
-EMPL :
-08.12.2004 pm 5995
+<sup>1</sup> Les ministères publics d'arrondissement sont compétents selon les règles de for au sens du CPP[^1] , sous réserve des compétences du Ministère public central.
 
-1er débat :
-08.12.2004 pm 6147, 6150
+<sup>2</sup> Le procureur général décide de l'affectation des procureurs d'arrondissement et détermine dans quelle mesure ils sont compétents hors de leur arrondissement.
 
-2ème débat :
-18.01.2005 am 6974
+###### Art. 27 Compétences pour recourir[^30]
 
-Art.
-7
-20
-20
+<sup>1</sup> Peut seul interjeter recours ou former appel auprès du Tribunal cantonal le Ministère public qui a mis le prévenu en accusation. Demeurent réservées les compétences du procureur général au sens de l'article 23, alinéa 4 de la présente loi.
 
-En vigueur le
+<sup>2</sup> Le procureur général ou ses adjoints sont seuls compétents pour saisir le Tribunal fédéral.
 
-Etat
-Modification
-Modification
-Introduction
+###### Art. 28 Délégation
 
-historique
+<sup>1</sup> Sous sa responsabilité, le procureur peut confier à un collaborateur autorisé selon l'article 28 LVCPP[^25] l'audition du prévenu, du témoin et de la personne appelée à donner des renseignements.
 
-ev le 01.05.2005
+<sup>2</sup> Celui qui est entendu par un collaborateur peut en tout temps demander d'être entendu par le procureur personnellement.
 
-(RA/FAO 26.04.2005)
+# Chapitre VIII Dispositions transitoires et finales
 
-bloc le 18.01.2005
+###### Art. 29 Entrée en fonction
 
-Alinéa(s)
-1-4
-1
-2
+<sup>1</sup> Les magistrats du Ministère public entrent en fonction le 1er janvier 2011.
 
-173.21-04
+<sup>2</sup> La période de fonction des juges d'instruction prend fin au 31 décembre 2010.
 
-(RA/FAO 21.04.2006)
+<sup>3</sup> Les magistrats du Ministère public sont nommés jusqu'à la fin de la législature judiciaire.
 
-modif. en
+###### Art. 30 Abrogation
 
-historique
-historique
-historique
+<sup>1</sup> La loi du 30 novembre 1954 sur l'organisation du Ministère public est abrogée.
 
-ev le 01.07.2006
+###### Art. 31 Entrée en vigueur
 
-(RA/FAO 16.06.2006)
+<sup>1</sup> La présente loi entre en vigueur le 1er janvier 2011.
 
-bloc le 21.03.2006
-EMPL :
-07.03.2006 pm 8432
+###### Art. 32 Exécution
 
-1er débat :
-07.03.2006 pm 8432
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 31 ci-dessus.
 
-2ème débat :
-21.03.2006 pm 9271
-
-En vertu de l'art. 2, le mandat du procureur général et des substituts est prolongé jusqu'au 31 décembre 2007.
-Art.
-Alinéa(s)
-En vigueur le
-Etat
-1,3
-Modification
-3
-
-173.21-05
-
-(RA/FAO 26.12.2006)
-
-modif. en
-
-ev le 01.01.2007
-
-historique
-
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
-EMPL :
-13.12.2006 am 6638
-
-1er débat :
-13.12.2006 am 6794
-
-2ème débat :
-19.12.2006 pm 7105
-
-Art.
-9
-
-En vigueur le
-
-Etat
-Modification
-
-173.21-99
-
-Alinéa(s)
-1
-
-(RA/FAO 16.06.2009)
-
-acte
-
-historique
-
-ev le 01.01.2011
-
-abrogé le 19.05.2009
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-(RA/FAO 27.04.2010)
-
-Tableau des commentaires (LOMP)
-
-173.21
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur l'organisation du ministère public (LOMP)
-du 30.11.1954
-Préambule
-Comm. A : Actuellement Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01), qui ne contient
-pas de dispositions analogues
-
-Art. 7
-
-lien vers article
-
-Comm. A : Décret du 02.06.1987 fixant le traitement du procureur général ( RSV 173.215)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-Comm. C : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-
-Art. 20
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Abrogée par l'article 81 de la loi du 11.02.1970 sur l'organisation du Conseil d'Etat (
-RSV 172.115). L'article 7 alinéa 2 du règlement du 01.07.2007 sur les départements de
-l'administration ( RSV 172.215.1) rattache administrativement le Ministère public au
-Département de l'intérieur
+[^1]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^2]: Historique: Modif. 2 du 31.05.2022 (Abrogation Al. 3; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^3]: Historique: Modif. 2 du 31.05.2022 (Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^4]: Historique: Modif. 2 du 31.05.2022 (Modification Al. 1, b-d; entrée en vigueur au 01.01.2023; Introduction Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Abrogation Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^5]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^6]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Modification Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^7]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^8]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 4; entrée en vigueur au 01.01.2011) / Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1,3,4; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^9]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023; Abrogation Al. 3; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^10]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Abrogation Al. 3; entrée en vigueur au 01.01.2023; Introduction Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^11]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^12]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^13]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^14]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^15]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^16]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^17]: Décret du 16.03.2010 fixant le salaire du procureur général (BLV 173.215)
+[^18]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^19]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^20]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^21]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-4; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^22]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Modification Al. 2-4; entrée en vigueur au 01.01.2023; Abrogation Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^23]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-3; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^24]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Modification Al. 2-3; entrée en vigueur au 01.01.2023; Abrogation Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^25]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^26]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^27]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^28]: Loi fédérale du 20.03.1981 sur l'entraide internationale en matière pénale (RS 351.1)
+[^29]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
+[^30]: Historique: Modif. 2 du 31.05.2022 (Introduction Art. 4, Al. 1, e; entrée en vigueur au 01.01.2023; Introduction Art. 4, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 10, Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 11, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 13, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 14, Al. 2bis; entrée en vigueur au 01.01.2023; Introduction Art. 16a; entrée en vigueur au 01.01.2023; Introduction Art. 20a; entrée en vigueur au 01.01.2023; Introduction Art. 22a; entrée en vigueur au 01.01.2023; Introduction Art. 23, Al. 1bis,1ter; entrée en vigueur au 01.01.2023; Introduction Art. 23a; entrée en vigueur au 01.01.2023; Introduction Art. 24a; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 33; entrée en vigueur au 01.01.2023)
