@@ -1,325 +1,264 @@
 ---
 jurisdiction: "FR"
 number: "214.5.16"
-title: "Verordnung über die Grundbuchgebühren"
+title: "Tarif der festen Grundbuchgebühren"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18151/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4245"
 format: "pdf"
 ---
 
 214.5.16
-Verordnung
-vom 29. April 2002
+Tarif
+vom 26. Oktober 2010
 
-über die Grundbuchgebühren
+der festen Grundbuchgebühren
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 28. Februar 1986 über das Grundbuch (GBG);
+gestützt auf das Gesetz vom 28. Februar 1986 über das Grundbuch (GBG),
+insbesondere auf den Artikel 78;
 auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
-Umfang und besondere Auslagen
-1 Die festen Gebühren sind Entschädigungen für die Kosten der Eintragung
-im Tagebuch und auf den Blättern, des Versands, der
-Eintragungserklärungen, der Anzeigen und für die Auslagen der
-Mikroverfilmung sowie für die üblichen Auslagen. Löschungen sind in den
-Eintragungsgebühren inbegriffen.
-2 Die besonderen Auslagen werden zusätzlich erhoben; es sind dies
-insbesondere:
-a) die Kosten für den Versand ins Ausland;
-b) die Telefonkosten ins Ausland.
-3 Der Tarif der besonderen Auslagen wird von der Finanzdirektion
-festgesetzt.
+Grundsatz
+1 Die Grundbuchämter erheben feste Gebühren nach diesem Tarif.
+2 Gebührenpflichtig ist, wer einen Nutzen aus dem Eintrag zieht oder
+grundbuchliche Verrichtungen veranlasst.
 Art. 2
 Feste Gebühren
-Feste Gebühren werden erhoben:
-1. für jede Nachforschung oder Auskunft, die die
-Mitwirkung eines Angestellten erfordert
+Feste Gebühren werden erhoben für:
 Fr.
-a) je Viertelstunde
-5.–
-b) mindestens
-5.–
-2. für Briefe, Beglaubigungen, die Erstellung von
-Anmeldungen
-a) für die erste Seite, nach Zeitaufwand
-15.– bis 100.–
-1
-
-Grundbuchgebühren – V
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-8.
-
-9.
-
-b) für jede zusätzliche Seite
-für die Erstellung eines Grundbuchauszuges
+1. Auskunft, Nachforschung, Vorprüfung von Akten
+von längerer Dauer als 15 Minuten
+– je Viertelstunde
+10.–
+2. Anmeldungen, Anzeigen
+– nach Zeitaufwand
+20.– bis 100.–
+3. Grundbuchauszüge
 a) einzelner Auszug (Grundbuchblatt, informatisiertes
 Grundbuch, kantonaler Kataster)
-b) mehrere
-eigentumsmässig zusammenhängende
-Auszüge ab dem 2. Auszug
-für die Bestätigung von maschinengeschriebenen
-Auszügen (aus dem kantonalen Kataster): die Hälfte der
-Gebühr gemäss Ziffer 3
-für die Eigentumsübertragung oder Eintragung des
-Eigentümers nach Artikel 76 GBG für
-a) ein bis zehn Grundstücke
-b) jeden Abschnitt von je zehn weiteren Grundstücken
-c) jede zusätzliche Gemeinde
-Für den Namenswechsel bzw. die Firmenänderung
-ohne Eigentumsübertragung: die Hälfte der Gebühr
-gemäss Ziffer 5
-bei
-Stockwerkeigentum
-und
-immatrikuliertem
-Miteigentum für
-a) die Bodenparzelle
-b) die Aufnahme jedes Anteils
-c) jede Anmerkung (Reglement usw.) pro StWE
-d) jede Vormerkung (Vorkaufsrecht usw.) pro StWE
-bei Dienstbarkeiten oder Grundlasten für
-a) die Eintragung als feste Gebühr
-b) die Eintragung je Grundstück (herrschendes oder
-dienendes Grundstück)
-bei Grundpfandrechten für
-a) die Eintragung, die Pfandausdehnung, Aufteilung
-und Vereinigung (die Ausstellung des Titels, die
-Rangerklärung und die Vormerkung des Rechtes auf
-freie Pfandstellen inbegriffen):
-– von ein bis zu zehn Grundstücken
-– für jeden Abschnitt von je zehn weiteren
-Grundstücken
-
-214.5.16
-10.–
-
 20.–
+b) mehrere
+eigentumsmässig
+zusammenhängende
+Auszüge, ab dem 2. Auszug
 10.–
+4. Bestätigung von maschinengeschriebenen
+Auszügen (aus dem kantonalen Kataster)
+die Hälfte der Gebühr
+nach Ziffer 3
+5. Eigentumsübertragung oder Eintragung des Eigentümers
+nach Artikel 76 GBG
+120.–
+1
 
-100.–
-10.–
-10.–
+Grundbuchgebühren – T
 
-100.–
-30.–
-10.–
-10.–
-50.–
-5.–
-
-130.–
-10.–
-2
-
-Grundbuchgebühren – V
-
-– für jede zusätzliche Gemeinde
-b) die Eintragung einer festen Pfandstelle:
-– für ein bis zehn Grundstücke
-– für jeden Abschnitt von je zehn zusätzlichen
-Grundstücken
-– für jede zusätzliche Gemeinde
-c) die Änderung einer Eintragung (Abtretung einer
+6. Namenswechsel bzw. Firmenänderung
+ohne Eigentumsübertragung
+7. Anzeige an die Grundpfandgläubiger
+– je Anzeige
+8. Stockwerkeigentum und immatrikuliertes Miteigentum
+a) für die Bodenparzelle
+b) für die Aufnahme jedes Anteils
+c) für jede Anmerkung (Reglement usw.), pro StWE
+d) für jede Vormerkung (Vorkaufsrecht usw.),
+pro StWE
+9. Dienstbarkeiten oder Grundlasten
+a) für die Eintragung als feste Gebühr
+b) für die Eintragung je Grundstück (herrschendes oder
+dienendes Grundstück)
+c) für die Eintragung einer Rangnachsetzung
+10. Grundpfandrechte
+a) für die Eintragung, die Pfandausdehnung,
+Aufteilung und Vereinigung (die Rangerklärung und
+die Vormerkung des Rechtes auf freie Pfandstellen
+inbegriffen), pro Pfandrecht
+b) für die Eintragung einer festen Pfandstelle
+c) für die Änderung einer Eintragung (Abtretung einer
 Forderung,
 Faustpfand,
 Umwandlung
 eines
-Pfandrechtes, Eintragung des neuen Eigentümers,
-Erhöhung oder Herabsetzung des Pfandbetrages,
-Änderung des Zinsfusses, Rangnachsetzung von
-Grundpfandrechten und ähnlicher Verrichtungen):
-– je Pfandrecht für die erste Gemeinde
-– für jeden Abschnitt von je zehn weiteren
-Grundstücken
-– für jede zusätzliche Gemeinde
-d) die
-Pfandentlassung,
-die
-Eintragung
-der
-Pfandentlassung auf dem Titel inbegriffen:
-– je Pfandrecht mit ein bis zehn Grundstücken
-– für jeden Abschnitt von je zehn weiteren
-Grundstücken
-– für jede zusätzliche Gemeinde
-e) die Erstellung eines Schuldbriefes durch den
-Grundbuchverwalter
-f) die
+Pfandrechtes, Erhöhung oder Herabsetzung des
+Pfandbetrages,
+Änderung
+des
+Zinsfusses,
+Rangnachgangserklärung von Grundpfandrechten
+und ähnlicher Verrichtungen), pro Pfandrecht
+d) für die Pfandentlassung, die Eintragung der
+Pfandentlassung auf dem Titel inbegriffen, pro
+Pfandrecht
+e) für die Erstellung eines Schuldbriefes oder die
 Abänderung
 der
 Bezeichnung
 des
 Pfandgegenstandes auf dem Titel
-g) die Eintragung des neuen Eigentümers auf dem
-Titel nach Artikel 76 Abs. 2 GBG, je Titel
-10. für Vormerkungen und Anmerkungen
-a) als feste Gebühr
-b) je Grundstück
-11. für Verbale betreffend
-a) Strassen, je eingetragenes oder gelöschtes
-Grundstück
-b) Teilung oder Modifikation:
+f) für die Eintragung des neuen Eigentümers auf dem
+Titel nach Artikel 76 Abs. 2 GBG, pro Titel
+11. Vormerkungen und Anmerkungen
 
 214.5.16
-10.–
+
+60.–
+30.–
 100.–
-10.–
-10.–
-
 30.–
 10.–
 10.–
-
-30.–
-10.–
-10.–
-30.–
-20.–
-30.–
 50.–
 5.–
+50.–
 
+100.–
+100.–
+
+50.–
+
+50.–
+
+30.–
+30.–
+
+2
+
+Grundbuchgebühren – T
+
+214.5.16
+
+a) als feste Gebühr
+50.–
+b) je Grundstück
+5.–
+c) für die Nachgangserklärung
+50.–
+12. Verbale
+a) Strassen-, Teilungs- oder Modifikationsverbale, je
+eingetragenes oder gelöschtes Grundstück
+30.–
+b) je Gesuch um Pfandentlassungsbewilligung
 20.–
+c) für
+jede
+übertragene
+Dienstbarkeit,
+jedes
+übertragene
+Pfandrecht,
+jede
+übertragene
+Vormerkung oder Anmerkung
+10.–
+13. Abweisungsentscheide
+– je Entscheid
+30.– bis 100.–
+14. Belege, die vom Grundbuchverwalter erstellt werden
+– je Beleg, nach Zeitaufwand
+30.– bis 500.–
+15. Eigentumsübergänge
+– für jede Veröffentlichung
+30.–
+16. Fotokopien
+a) bis 20 Seiten, je Seite
+2.–
+b) ab der 21. Seite, je Seite
+1.–
+c) für Plankopien, je Seite
+5.–
+17. Abfrage der elektronischen Datenbank Intercapi
+a) Datenbankanschluss, je Unternehmen
+– für die erste Benutzerin oder den ersten
+Benutzer, pro Jahr
+100.–
+– für die weiteren Benutzerinnen und Benutzer,
+pro Benutzer/in und Jahr
+30.–
 
 3
 
-Grundbuchgebühren – V
+Grundbuchgebühren – T
 
 214.5.16
 
-–
-–
-
-eines neuen oder modifizierten Grundstücks
-20.–
-für jede übertragene Dienstbarkeit, jedes
-übertragene Pfandrecht, jede übertragene
-Vormerkung oder Anmerkung
-10.–
-12. für die Abweisung einer Anmeldung, nach Zeitaufwand 30.– bis 100.–
-13. je Beleg, der vom Grundbuchverwalter erstellt wird,
-nach Zeitaufwand
-30.– bis 500.–
-14. für jede Veröffentlichung eines Eigentumsüberganges
-30.–
-15. für Fotokopien, je Seite
-a) bis 20 Seiten
-2.–
-b) ab der 21. Seite
-1.–
-c) für Plankopien
-5.–
-16. für die Abfrage in der elektronischen Datenbank
-Intercapi
-a) für jede angeschlossene Benutzerin und jeden
-angeschlossenen Benutzer, jährlich
-100.–
-b) pro Abfrage in der Datenbank:
+b) Abfrage in der Datenbank
 – bei vollständigem Zugang zu den Daten,
 aufgrund der Anzahl Abfragen pro Monat
-•
-bis 100 Abfragen
+• bis 100 Abfragen, je Abfrage
 2.50
-•
-von 101 bis 400 Abfragen
+• von 101 bis 400 Abfragen, je Abfrage
 1.85
-•
-ab 401 Abfragen
+• ab 401 Abfragen, je Abfrage
 1.25
 – bei teilweisem Zugang zu den Daten, aufgrund
 der Anzahl Abfragen pro Monat
-•
-bis 100 Abfragen
+• bis 100 Abfragen, je Abfrage
 1.30
-•
-von 101 bis 400 Abfragen
+• von 101 bis 400 Abfragen, je Abfrage
 0.95
-•
-ab 401 Abfragen
+• ab 401 Abfragen, je Abfrage
 0.65
 – bei teilweisem Zugang zu den Rubriken
 Eigentum und Katasterbezeichnung, aufgrund
 der Anzahl Abfragen pro Monat
-•
-bis 100 Abfragen
+• bis 100 Abfragen, je Abfrage
 0.80
-•
-von 101 bis 400 Abfragen
+• von 101 bis 400 Abfragen, je Abfrage
 0.60
-•
-ab 401 Abfragen
+• ab 401 Abfragen, je Abfrage
 0.40
-
+– sofern der Zugang auf ein Gemeindegebiet
+beschränkt ist und die entsprechenden
+Daten nicht oder nur teilweise
+informatisiert sind
+50 % der Gebühr nach
+Buchstabe b, 2. Strich
+18. Massenextraktion und Lieferung von Daten, im
+Verhältnis zur Datenmenge (Masseinheit: Megabyte)
+a) bei einer einzelnen Extraktion und Lieferung oder
+bei regelmässiger Extraktion und Lieferung in
+Intervallen von einem halben Jahr oder einem Jahr
+– je Megabyte
+60.–
+– mindestens
+120.–
+b) bei regelmässiger Extraktion und Lieferung in
+Intervallen bis höchstens 3 Monate
+– je Megabyte
+30.–
+– mindestens
+60.–
+Art. 3
+Nicht ausdrücklich vorgesehene Fälle
+Für die nicht ausdrücklich vorgesehenen Fälle gilt Artikel 2 sinngemäss.
 4
 
-Grundbuchgebühren – V
-
-sofern der Zugang auf ein Gemeindegebiet
-beschränkt ist und die entsprechenden Daten
-nicht oder nur teilweise informatisiert sind,
-gemäss Buchstabe b, 2. Strich, wobei die
-Gebühr auf 50 % festgesetzt wird
-17. für die Massenextraktion von Daten, im Verhältnis zur
-Datenmenge (Masseinheit: Megabyte)
-a) bei einer einzelnen Extraktion:
-– pro Megabyte
-– mindestens
-b) bei regelmässiger Extraktion, in Intervallen bis
-höchstens 3 Monate:
-– pro Megabyte
-– mindestens
+Grundbuchgebühren – T
 
 214.5.16
 
-–
-
-60.–
-120.–
-
-30.–
-60.–
-
-Art. 3
-Nicht ausdrücklich vorgesehene Fälle
-Artikel 2 gilt sinngemäss für die nicht ausdrücklich vorgesehenen Fälle.
 Art. 4
 
-Rechnungsstellung für Grundstücke in mehreren
-Grundbuchkreisen
+Rechnungsstellung für Grundstücke
+in mehreren Grundbuchkreisen
 1 Die festen Gebühren werden von jedem Grundbuchamt erhoben, wenn
-grundbuchliche
-Verrichtungen
-Grundstücke
-in
-mehreren
-Grundbuchkreisen betreffen.
+grundbuchliche Verrichtungen Grundstücke in mehreren Grundbuchkreisen
+betreffen.
 2 Die verhältnismässige Gebühr für alle Verrichtungen wird vom
-Grundbuchamt erhoben, in dessen Kreis die Grundstücke mit dem
-höchsten Wert gelegen sind.
-3 Artikel 68 des Ausführungsreglementes vom 9. Dezember 1986 zum
+Grundbuchamt erhoben, in dessen Kreis die Grundstücke mit dem höchsten
+Wert gelegen sind.
+3 Der Artikel 68 des Ausführungsreglements vom 9. Dezember 1986 zum
 Gesetz über das Grundbuch bleibt vorbehalten.
-
 Art. 5
-Aufhebung
-Der Tarif der Grundbuchgebühren vom 9. Dezember 1986 (SGF 214.5.16)
-wird aufgehoben.
+Aufhebung bisherigen Rechts
+Die Verordnung vom 29. April 2002 über die Grundbuchgebühren (SGF
+214.5.16) wird aufgehoben.
 Art. 6
 Inkrafttreten
-Diese Verordnung tritt am 1. Juni 2002 in Kraft.
+Dieser Tarif tritt am 1. Januar 2011 in Kraft.
 
 5
