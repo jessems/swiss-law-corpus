@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/171243/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -1393,7 +1393,11 @@ Isolation thermique
 isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences
 peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures
 et fenêtres.(40)
-Art. 114A(44)Isolation périphérique de constructions existantes
+Art. 114 Transformation et rénovation d'immeubles existants
+En cas de transformation ou de rénovation importante d'un immeuble existant, des mesures visant à
+économiser l'énergie doivent être prises, lorsque leur coût n'est pas disproportionné par rapport au résultat
+obtenu.
+Art. 114A(44) Isolation périphérique de constructions existantes
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul
 
 des rapports de surface.
@@ -1419,7 +1423,6 @@ Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, s
 Titre IV Sécurité des constructions et installations
 Art. 120 Champ d’application
 Les dispositions du présent titre sont applicables à toutes les constructions, quelle que soit la date de leur
-
 établissement.
 Art. 121 Entretien des constructions
 1 Une construction, une installation et, d’une manière générale, toute chose doit remplir en tout temps les
@@ -1476,8 +1479,8 @@ que présente l’absence de porte intérieure.
 
 Art. 126 Locaux d’habitation
 1 Il est interdit d’utiliser pour l’habitation de nuit des locaux qui prennent air et lumière sur des cours fermées.
-2 Les locaux destinés à l’habitation de nuit doivent avoir un volume d’air de 15 m3 au moins et être pourvus
 
+2 Les locaux destinés à l’habitation de nuit doivent avoir un volume d’air de 15 m3 au moins et être pourvus
 d’une fenêtre d’une surface de 1 m2 au moins.
 3 Il est interdit de louer, de sous-louer ou d’utiliser pour l’habitation des alcôves qui sont séparées des locaux
 dont elles dépendent par une porte ou par tout autre dispositif.
@@ -1497,10 +1500,10 @@ sélective des déchets.(25)
 des conteneurs et du mode de conditionnement des résidus.
 3 Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent
 disposer d’un accès satisfaisant à la voie publique.
+
 4 Le règlement d’application fixe les normes relatives aux dimensions et à l’aménagement des locaux.
 
 Titre V Mesures administratives
-
 Art. 129 Nature des mesures
 Dans les limites des dispositions de l’article 130, le département peut ordonner, à l’égard des constructions,
 des installations ou d’autres choses les mesures suivantes :
@@ -1578,10 +1581,10 @@ de veiller à l’observation de la loi.
 
 Art. 139 Redevance
 1 Lorsqu’une construction ou une installation n’est pas conforme à l’autorisation donnée ou si, entreprise sans
+
 autorisation, elle n’est pas conforme aux prescriptions légales, le Conseil d’Etat peut la laisser subsister, à titre
 précaire, si elle ne nuit pas à la sécurité, à la salubrité ou à l’esthétique, moyennant le paiement, en plus de
 l’amende, d’une redevance annuelle dont il fixe le montant et la durée selon la gravité de l’infraction.
-
 2 Cette redevance doit être au moins égale au bénéfice annuel résultant de l’infraction et sa durée ne peut être
 supérieure à 30 ans. En cas de vente, le nouveau propriétaire est tenu du paiement de cette redevance.
 3 En cas de retard dans le paiement, la redevance est productive d’intérêts au taux de 5% l’an dès son
@@ -1635,23 +1638,23 @@ que pour la part le concernant.
 accompagnée de la décision ou du bordereau dûment visé par le conseiller d’Etat chargé de ce département.
 
 Chapitre III Voies de recours
-Section 1(26) Composition de la commission cantonale de recours en
-matière administrative(42)
-Art. 143(42) Composition
-Lorsqu’elle est compétente pour statuer en matière de constructions, la commission cantonale de recours en
-matière administrative est composée d’un juge du Tribunal de première instance, qui la préside, et de deux
-juges assesseurs spécialisés en matière de construction, d'urbanisme et d'hygiène publique.
+Section 1(26) Composition du Tribunal administratif de première
+instance(48)
+Art. 143(47) Composition
+Lorsqu’il est compétent pour statuer en matière de constructions, le Tribunal administratif de première instance
+siège dans la composition d’un juge, qui le préside, et de deux juges assesseurs spécialisés en matière de
+construction, d’urbanisme et d’hygiène publique.
 Art. 144 Fonctionnement
 1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l’instruction des recours.
-2 Chaque section rend sa décision au nom de la commission de recours.
+2 Chaque section rend sa décision au nom du Tribunal administratif de première instance(48).
 
-Section 2 Recours à la commission(30)
+Section 2 Recours au Tribunal administratif de première instance(48)
 Art. 145 Recours
 
 en général
 
 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article
-151 peut être déférée à la commission de recours; l’article 150 est réservé.
+151 peut être déférée au Tribunal administratif de première instance(48); l’article 150 est réservé.
 de la commune
 
 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également
@@ -1662,14 +1665,14 @@ des associations
 
 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts,
 se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de
+
 l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26)
-Composition de la commission
-
+Composition du Tribunal administratif de première instance(48)
 4 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les
+démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal
+administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette
+dernière loi.(19)
 
-démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, la commission siège
-
-dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(19)
 Art. 146 Moyens
 1 Le recours dirigé contre une autorisation définitive, précédée d’une autorisation préalable en force au sens de
 l’article 5, alinéa 1, ou d’un plan localisé de quartier en force, ne peut porter sur les objets tels qu’agréés par
@@ -1679,22 +1682,23 @@ localisé de quartier en force, le recours n’a pas d’effet suspensif à moin
 recourant.
 
 Art. 147(39) Publication des recours
-1 La commission de recours publie dans la Feuille d'avis officielle tous les recours dont elle est saisie contre les
-autorisations délivrées par le département ou les refus.
-2 L'avis publié par la commission de recours mentionne que les tiers disposent d'un délai de 30 jours pour
-intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de
-recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
+1 Le Tribunal administratif de première instance(48) publie dans la Feuille d'avis officielle tous les recours dont
+elle est saisie contre les autorisations délivrées par le département ou les refus.
+2 L'avis publié par le Tribunal administratif de première instance(48) mentionne que les tiers disposent d'un
 
+délai de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront
+plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
 Art. 148 Ouvrage d’utilité publique
 Le recours dirigé contre une autorisation définitive concernant un ouvrage déclaré d’utilité publique par le Grand
 Conseil n’a pas d’effet suspensif, à moins qu’il ne soit restitué sur requête du recourant.
 
-Section 3 Recours au Tribunal administratif
+Section 3 Recours à la chambre administrative de la Cour de justice(48)
 Art. 149 Recours et qualité pour agir
-1 En cas de recours au Tribunal administratif contre les décisions de la commission de recours, l’article 146 est
-applicable par analogie.(26)
-2 Lorsque le recours porte sur une autorisation de construire confirmée par la commission de recours, le
-recourant n’est pas autorisé à répliquer aux réponses au recours.
+1 En cas de recours à la chambre administrative de la Cour de justice(48) contre les décisions du Tribunal
+
+administratif de première instance(48), l’article 146 est applicable par analogie.(26)
+2 Lorsque le recours porte sur une autorisation de construire confirmée par le Tribunal administratif de
+première instance(48), le recourant n’est pas autorisé à répliquer aux réponses au recours.
 Art. 150(42)
 
 Titre VII Dispositions finales et transitoires
@@ -1933,8 +1937,7 @@ Modifications :
 
 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI;
 a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119,
-119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III,
-119I
+119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
 05.10.2001
 
@@ -2040,3 +2043,17 @@ n.t. : 7, 137/1, 137/5
 18.05.2010
 
 18.05.2010
+
+47. n.t. : 143
+
+26.09.2010
+
+01.01.2011
+
+48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2
+du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1,
+149/2)
+
+01.01.2011
+
+01.01.2011
