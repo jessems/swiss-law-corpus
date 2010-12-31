@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "179.11"
 title: "LOI sur la profession d'agent d'affaires breveté"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/111919/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20780"
 format: "pdf"
 ---
 
-Adopté le 20.05.1957, entrée en vigueur le 01.07.1957 - Etat au 01.01.2009 (en vigueur)
+Adopté le 20.05.1957, entrée en vigueur le 01.07.1957 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur la profession d'agent d'affaires breveté
@@ -33,71 +33,55 @@ Art. 1
 
 L'agent d'affaires breveté représente professionnellement les parties devant les autorités judiciaires et les autorités de
 poursuites et de faillites, dans la mesure prévue dans la présente loi.
-Art. 2
+Art. 2 2, 9
 1
 
-2
+L'agent d'affaires breveté:
+a.
+b.
+c.
+d.
+e.
+f.
+g.
 
-L'agent d'affaires breveté :
-
-
-
-
-
-
+peut assister les parties dans les affaires patrimoniales soumises à la procédure simplifiée selon l'article 243,
+alinéa 1 CPC A ;
+...
+peut procéder dans les causes de prononcé de séparation de biens et de rétablissement du régime antérieur
+(art. 185, 187, al. 2 et 191 CC B) ;
+peut représenter les parties ou les assister en procédure de conciliation, à l'exception des procès en nullité de
+mariage, en séparation de corps, en constatation et contestation de filiation et en interdiction ;
+peut représenter les parties ou les assister dans les affaires soumises à la procédure sommaire en vertu de
+l'article 248 CPC ;
+peut représenter les parties ou les assister dans les affaires relevant de la compétence du Tribunal des baux ;
+peut assister les parties dans les causes relevant de la compétence des tribunaux de prud'hommes.
 
-Art. 3
-
-peut seul assister les parties dans les causes dont la valeur litigieuse n'excède pas la compétence du juge de
-paix ;
-peut, moyennant procuration, représenter les parties, avec l'assistance d'un avocat, devant les tribunaux ;
-est autorisé à procéder, sans l'assistance d'un avocat, en matière de séparation de biens judiciaires,
-conformément au Code civil ;
-peut représenter sans procuration les parties ou les assister aux audiences de conciliation, à l'exception des
-procès en nullité de mariage, en séparation de corps, en divorce, en constatation et contestation de filiation et en
-interdiction ;
-peut représenter sans procuration les parties ou les assister dans les affaires jugées en la forme sommaire en
-vertu de la législation sur la poursuite pour dettes et la faillite ;
-peut représenter sans procuration les parties ou les assister dans les procédures en prolongation de bail
-(art. 267 ss CO) et dans celles appliquant la législation sur les abus dans le secteur locatif.
-
-2
-
+Art. 3 2, 8
 1
 
 En matière pénale, l'agent d'affaires breveté est autorisé, moyennant procuration spéciale, à déposer plainte pénale et à
-procéder pour le plaignant devant le juge informateur, en cas d'infractions relatives à la faillite et à la poursuite pour dettes
-A
-(art. 163 à 170 et 323 à 325 CPS ).
+procéder pour la partie plaignante devant le Ministère public, en cas d'infractions relatives à la faillite et à la poursuite pour
+dettes (art. 163 à 170 et 323 à 325 CP A).
 2
 
-Il est en outre autorisé, moyennant procuration spéciale, à prendre connaissance des enquêtes pénales sur mandat d'une
-partie, soit lors de l'avis de prochaine clôture de l'enquête, soit lors de la notification de la décision prise par le juge.
-Art. 3a
-1
-2
+Il est en outre autorisé, moyennant procuration spéciale, à prendre connaissance des enquêtes pénales sur mandat de la
+partie plaignante, soit lors de l'avis de prochaine clôture de l'enquête, soit lors de la notification de l'ordonnance rendue par
+le magistrat du Ministère public.
+Art. 3a 2, 9
 
-2
+…
 
-La procuration conférée à un agent d'affaires breveté doit être littérale; elle est dispensée de toute légalisation.
-A l'exception des cas où une procuration spéciale est requise, la procuration peut être générale.
+Art. 4 9
 
-Art. 4
-1
+…
 
-L'agent d'affaires breveté peut vaquer aux premières opérations des procès instruits en la forme ordinaire ou accélérée et
-obtenir du président un délai pour justifier de sa vocation par la production d'une procuration et, s'il y a lieu, des
-autorisations légales. Cette justification doit en tout cas intervenir avant le jugement.
 Art. 5
 1
 
 L'agent d'affaires breveté peut procéder pour le compte du créancier, sans procuration littérale, à toutes les opérations de
 la poursuite et de la procédure de plainte.
-
-179.11
 2
-
-L. profession d'agent d'affaires breveté
 
 Il doit toutefois, à la requête du débiteur, justifier de sa vocation; cette justification peut résulter d'une simple lettre.
 
@@ -108,15 +92,17 @@ L'agent d'affaires breveté est personnellement responsable des frais occasionn�
 vocation pour agir.
 Art. 7
 1
-
-A
-
-Le Tribunal cantonal établit les principes applicables en matière d'honoraires dus à titre de dépens et en arrête le tarif .
-
 2
+
+Le Tribunal cantonal établit les principes applicables en matière d'honoraires dus à titre de dépens et en arrête le tarif A.
 
 Dans les autres cas, les honoraires de l'agent d'affaires breveté sont fixés par analogie avec le tarif en tenant compte
 notamment de l'usage, de l'importance et de la difficulté de l'affaire et du résultat obtenu.
+
+179.11
+
+L. profession d'agent d'affaires breveté
+
 Art. 8
 1
 
@@ -127,10 +113,7 @@ des honoraires pourra y figurer globalement.
 
 Le détail des opérations, avec la liste des débours et encaissements, est porté au grand livre, au chapitre du client.
 
-Art. 9
-
-1
-
+Art. 9 1
 1
 
 L'agent d'affaires breveté peut et, si le client le demande, doit soumettre sa note à la modération du juge dont relève le
@@ -155,12 +138,9 @@ règlement de compte avec son client.
 Art. 11
 1
 
-A
-
-Les lois qui régissent les magistratures et les fonctions officielles déterminent les incompatibilités entre celles-ci et la
+Les lois qui régissent les magistratures et les fonctions officielles Adéterminent les incompatibilités entre celles-ci et la
 profession d'agent d'affaires breveté. L'exercice de cette profession est incompatible avec la pratique du Barreau et du
-B
-notariat .
+notariat B.
 
 Chapitre II
 
@@ -176,31 +156,23 @@ Art. 13
 
 Il est interdit à toute personne non pourvue d'une autorisation de pratiquer d'offrir ses services au public, par la voie des
 journaux ou autrement, dans une forme qui puisse induire en erreur et faire croire qu'elle a obtenu cette autorisation, par
-exemple en se qualifiant «agent d'affaires» ou en annonçant qu'elle est au bénéfice du brevet de capacité nécessaire pour
+exemple en se qualifiant "agent d'affaires" ou en annonçant qu'elle est au bénéfice du brevet de capacité nécessaire pour
 l'exercice de cette profession ou qu'elle l'a exercée précédemment.
-Art. 14
+Art. 14 5
 1
-2
-3
-
-5
 
 Toute contravention à l'article 13 est punie de l'amende.
-A
 
-La poursuite est exercée conformément aux dispositions de la loi sur les contraventions .
+2
+
+La poursuite est exercée conformément aux dispositions de la loi sur les contraventions A.
+
+3
 
 Si l'intérêt public l'exige, le juge ordonne la publication du jugement dans un ou plusieurs journaux de son choix aux frais
 du condamné.
-
-Autres professions juridiques
-
-Art. 15
+Art. 15 2
 1
-
-179.11
-
-2
 
 Le brevet de capacité est délivré par le Tribunal cantonal à la suite d'examens auxquels procède une commission d'experts.
 
@@ -209,26 +181,30 @@ Art. 16
 
 La commission d'experts, nommée par le Tribunal cantonal, est composée d'un juge cantonal, président, d'un avocat
 chargé de la rédaction du rapport et d'un agent d'affaires breveté.
-Art. 17
+Art. 17 2
 1
-2
-
-3
-
-2
 
 Les examens ont lieu en deux séries, chaque série comportant un examen oral et un examen écrit.
+
+2
+
 La première série comprend:
- une composition écrite sur une question en rapport avec les connaissances que doit posséder un agent d'affaires
+1. une composition écrite sur une question en rapport avec les connaissances que doit posséder un agent d'affaires
 breveté en matière de droit civil, de droit des obligations et de droit public fédéral et cantonal;
- une épreuve orale de droit civil et de droit des obligations;
- une épreuve orale portant sur les éléments du droit public fédéral et cantonal.
+2. une épreuve orale de droit civil et de droit des obligations;
+3. une épreuve orale portant sur les éléments du droit public fédéral et cantonal.
+
+Autres professions juridiques
+3
+
+179.11
+
 La deuxième série comprend:
- la rédaction d'actes de procédure et de poursuite;
- une épreuve orale sur la procédure civile contentieuse et non contentieuse, et sur l'organisation judiciaire;
- une épreuve orale sur la législation sur la poursuite pour dettes et la faillite;
- une épreuve orale sur les éléments du droit et de la procédure pénale en matière de délits de poursuite;
- une épreuve orale sur la législation sur la représentation des parties et sur la profession d'agent d'affaires
+1. la rédaction d'actes de procédure et de poursuite;
+2. une épreuve orale sur la procédure civile contentieuse et non contentieuse, et sur l'organisation judiciaire;
+3. une épreuve orale sur la législation sur la poursuite pour dettes et la faillite;
+4. une épreuve orale sur les éléments du droit et de la procédure pénale en matière de délits de poursuite;
+5. une épreuve orale sur la législation sur la représentation des parties et sur la profession d'agent d'affaires
 breveté.
 
 4
@@ -236,65 +212,67 @@ breveté.
 Le candidat ne peut se présenter plus de trois fois à chaque série d'examens. Il ne peut répéter un examen auquel il a
 échoué moins de six mois après l'échec. Le même délai minimum doit être observé entre la première et la seconde série
 d'examens.
-Art. 18
-
-2
-
+Art. 18 2
 1
 
 Sur requête des candidats, le Tribunal cantonal fixe chaque année une ou plusieurs sessions d'examens. Par la voie de la
 «Feuille des avis officiels», il invite les candidats à lui envoyer leur demande d'inscription dans un délai déterminé. Les
 candidats sont avisés, au moins deux mois à l'avance, de la date de la session.
-Art. 19
+Art. 19 2, 3
 1
+
+Pour être admis aux examens de première série, il faut :
+1.
+2.
+3.
 
 2
 
-2, 3
-
-Pour être admis aux examens de première série, il faut:
- être Suisse ou ressortissant d'un Etat membre de l'Union européenne et âgé d'au moins 21 ans;
- jouir d'une bonne réputation;
- avoir travaillé en qualité d'employé agréé d'un agent d'affaires breveté pratiquant dans le canton depuis cinq ans
+être Suisse ou ressortissant d'un Etat membre de l'Union européenne et âgé d'au moins 21 ans ;
+jouir d'une bonne réputation ;
+avoir travaillé en qualité d'employé agréé d'un agent d'affaires breveté pratiquant dans le canton depuis cinq ans
 au moins, et en produire un témoignage favorable.
-La durée du stage prévu à l'alinéa précédent est de:
- un an pour les licenciés en droit d'une université suisse ou pour les porteurs d'un titre jugé équivalent en vertu
-d'un traité international;
- deux ans pour les porteurs d'un titre de fin de gymnase ou du diplôme de l'Ecole supérieure de commerce ou
-d'un titre jugé équivalent, et pour les porteurs du brevet d'aptitudes aux fonctions de préposé aux poursuites et
-aux faillites;
- cinq ans pour ceux qui n'ont pas l'un des titres mentionnés ci-dessus.
 
-Art. 20
+La durée du stage prévu à l'alinéa précédent est de :
+a.
+b.
+c.
+
+un an pour les licenciés en droit d'une université suisse ou pour les porteurs d'un titre jugé équivalent en vertu
+d'un traité international ;
+deux ans pour les porteurs d'un titre de fin de gymnase ou du diplôme de l'Ecole supérieure de commerce ou
+d'un titre jugé équivalent, et pour les porteurs du brevet d'aptitudes aux fonctions de préposé aux poursuites et
+aux faillites ;
+cinq ans pour ceux qui n'ont pas l'un des titres mentionnés ci-dessus.
+
+Art. 20 2
 1
 
-2
-A
-
-Un règlement édicté par le Tribunal cantonal détermine l'organisation des examens et le mode d'appréciation des
+Un règlement Aédicté par le Tribunal cantonal détermine l'organisation des examens et le mode d'appréciation des
 épreuves.
 Art. 21
 1
 
 Le candidat qui a subi avec succès les examens et désire exercer la profession présente une requête au Tribunal cantonal
 pour obtenir l'autorisation de pratiquer.
-
-179.11
-Art. 22
+Art. 22 2, 3
 1
 
-L. profession d'agent d'affaires breveté
+Pour être autorisé à pratiquer, il faut :
+1.
+2.
+3.
+4.
+5.
+6.
 
-2, 3
-
-Pour être autorisé à pratiquer, il faut:
- être porteur du brevet pour l'exercice de la profession d'agent d'affaires breveté;
- avoir l'exercice des droits civils;
- fournir au Tribunal cantonal la garantie exigée par la présente loi;
- n'avoir été, dans les cinq ans précédant la demande d'autorisation de pratiquer, sous le coup d'aucun acte de
-défaut de biens, provisoire ou définitif;
- être Suisse ou ressortissant d'un pays membre de l'Union européenne et domicilié dans le canton;
- jouir d'une bonne réputation.
+être porteur du brevet pour l'exercice de la profession d'agent d'affaires breveté ;
+avoir l'exercice des droits civils ;
+fournir au Tribunal cantonal la garantie exigée par la présente loi ;
+n'avoir été, dans les cinq ans précédant la demande d'autorisation de pratiquer, sous le coup d'aucun acte de
+défaut de biens, provisoire ou définitif ;
+être Suisse ou ressortissant d'un pays membre de l'Union européenne et domicilié dans le canton ;
+jouir d'une bonne réputation.
 
 2
 
@@ -302,22 +280,35 @@ Le Tribunal cantonal peut refuser l'autorisation de pratiquer aux candidats qui 
 probité ou de moralité.
 Art. 23
 1
-2
 
 Le candidat indique la localité dans laquelle il s'établira.
+
+2
+
 Tout changement ultérieur de domicile est communiqué au Tribunal cantonal.
 
 Art. 24
 1
 
 Si toutes les conditions sont remplies, mais avant d'inscrire le requérant au tableau des agents d'affaires brevetés, le
-Tribunal cantonal lui fait prêter la promesse suivante:
- «Vous promettez de vous acquitter de votre profession avec dignité, en agent d'affaires loyal et probe, et de ne
+Tribunal cantonal lui fait prêter la promesse suivante :
+
+179.11
+
+L. profession d'agent d'affaires breveté
+
+–
+
+"Vous promettez de vous acquitter de votre profession avec dignité, en agent d'affaires loyal et probe, et de ne
 jamais employer des moyens qui pourraient blesser l'ordre public et les moeurs.
- »Vous promettez de ne vous charger d'aucune cause que, d'après vos lumières, vous réputerez mal fondée.
- »Vous promettez d'observer fidèlement, dans l'exercice de votre profession, les lois et arrêtés qui y sont relatifs,
+"Vous promettez de ne vous charger d'aucune cause que, d'après vos lumières, vous réputerez mal fondée.
+"Vous promettez d'observer fidèlement, dans l'exercice de votre profession, les lois et arrêtés qui y sont relatifs,
 de conserver soigneusement tous les actes, titres et documents qui pourraient vous être confiés par vos
-mandants, d'être diligent et exact dans la gestion de leurs intérêts et de leur rendre bon et fidèle compte.»
+mandants, d'être diligent et exact dans la gestion de leurs intérêts et de leur rendre bon et fidèle compte."
+
+–
+–
+
 2
 
 Cette lecture terminée, l'agent d'affaires lève la main et prononce les mots «Je le promets».
@@ -330,13 +321,15 @@ soins du Tribunal cantonal.
 Art. 26
 1
 
-Le Tribunal cantonal dresse le tableau des agents d'affaires brevetés autorisés à pratiquer dans le canton; il le tient à jour.
+Le Tribunal cantonal dresse le tableau des agents d'affaires brevetés autorisés à pratiquer dans le canton ; il le tient à jour.
 
 Art. 27
 1
-2
 
 L'agent d'affaires breveté qui renonce à pratiquer en informe le Tribunal cantonal, qui fait procéder à une publication.
+
+2
+
 L'octroi d'une nouvelle autorisation est régi par les articles 22 et 66, dernier alinéa.
 
 Art. 28
@@ -355,11 +348,6 @@ Art. 30
 Le Tribunal cantonal suspend l'agent d'affaires breveté qui ne justifie pas, dans les 30 jours dès la délivrance contre lui
 d'un acte de défaut de biens, du paiement de sa dette. Si l'agent d'affaires breveté n'apporte pas cette preuve dans le délai de
 six mois, le Tribunal cantonal lui retire le droit de pratiquer.
-
-Autres professions juridiques
-
-179.11
-
 Art. 31
 1
 
@@ -380,8 +368,8 @@ Art. 34
 
 En cas de retrait du droit de pratiquer, le Tribunal cantonal désigne un agent d'affaires breveté suppléant chargé de
 sauvegarder les intérêts des clients et, le cas échéant, de liquider le bureau. Le suppléant est choisi parmi les agents
-d'affaires brevetés au tableau. Ces décisions sont portées à la connaissance du public par insertion dans la «Feuille des avis
-officiels». En cas de suspension, le Tribunal cantonal prend les mêmes mesures et les publie s'il le juge opportun.
+d'affaires brevetés au tableau. Ces décisions sont portées à la connaissance du public par insertion dans la "Feuille des avis
+officiels". En cas de suspension, le Tribunal cantonal prend les mêmes mesures et les publie s'il le juge opportun.
 2
 
 Ces mêmes dispositions peuvent être prises par le Tribunal cantonal lorsque les circonstances le justifient (absence
@@ -391,6 +379,11 @@ Art. 35
 
 En cas de décès d'un agent d'affaires breveté pratiquant, l'agent d'affaires breveté désigné par le défunt ou, à ce défaut, par
 le Tribunal cantonal, procède à la remise ou à la liquidation du bureau.
+
+Autres professions juridiques
+
+179.11
+
 Art. 36
 1
 
@@ -398,12 +391,10 @@ Les frais de l'agent d'affaires breveté suppléant sont supportés par l'agent 
 à leur défaut, par l'Etat.
 
 Chapitre III
-Art. 37
 
 Des employés agréés
 
-2
-
+Art. 37 2
 1
 
 Dès qu'il a atteint l'âge de 20 ans révolus, et après avoir été agréé par le Tribunal cantonal, l'employé d'un agent d'affaires
@@ -413,16 +404,14 @@ compte et sous la responsabilité de son patron.
 
 Il ne peut toutefois comparaître seul devant les autorités judiciaires qu'après avoir travaillé pendant un an au moins
 comme employé agréé.
-Art. 38
+Art. 38 2, 3
 1
 
-2, 3
-
 Pour être agréé, l'employé doit:
- être Suisse ou ressortissant d'un Etat membre de l'Union européenne et âgé de 19 ans révolus;
- être domicilié dans le canton;
- avoir l'exercice des droits civils s'il est majeur ou émancipé;
- jouir d'une bonne réputation.
+1. être Suisse ou ressortissant d'un Etat membre de l'Union européenne et âgé de 19 ans révolus;
+2. être domicilié dans le canton;
+3. avoir l'exercice des droits civils s'il est majeur ou émancipé;
+4. jouir d'une bonne réputation.
 
 2
 
@@ -433,18 +422,11 @@ Art. 39
 
 Le Tribunal cantonal dresse le tableau des employés agréés; il le tient à jour.
 
-Art. 40
+Art. 40 2
 1
-
-2
 
 Il délivre aux employés agréés ayant une année de pratique une attestation qui est présentée par l'employé aux magistrats
 devant lesquels il procède pour la première fois ou qui demandent à la voir.
-
-179.11
-
-L. profession d'agent d'affaires breveté
-
 Art. 41
 1
 
@@ -460,17 +442,14 @@ Dans les deux cas, l'agent d'affaires breveté veille à ce que l'attestation d�
 immédiatement au Tribunal cantonal.
 
 Chapitre IV
-Art. 42
 
 De la garantie
 
-1
-
+Art. 42 1
 1
 
 Pour couvrir la responsabilité découlant de son activité professionnelle, l'agent d'affaires breveté remet au Tribunal
-A
-cantonal une garantie dont le montant est fixé par une décision du Tribunal cantonal, qui est publiée .
+cantonal une garantie dont le montant est fixé par une décision du Tribunal cantonal, qui est publiée A.
 2
 
 Cette garantie est destinée à assurer l'exécution des obligations contractées par les agents d'affaires brevetés et la
@@ -478,22 +457,25 @@ réparation des dommages causés dans l'exercice de leur profession.
 Art. 43
 1
 
+Cette garantie peut consister:
+a. en un dépôt d'espèces ou de titres admis pour des placements pupillaires;
+b. en une hypothèque;
+c. en un cautionnement ou une assurance-cautionnement.
+
 2
 
-Cette garantie peut consister:
- en un dépôt d'espèces ou de titres admis pour des placements pupillaires;
- en une hypothèque;
- en un cautionnement ou une assurance-cautionnement.
 Le Tribunal cantonal juge si la valeur de la garantie offerte est suffisante.
 
-Art. 44
-
-1
-
+Art. 44 1
 1
 
 L'agent d'affaires breveté est tenu de conserver constamment à sa valeur minimum la garantie qu'il a donnée; à ce défaut,
 l'autorisation de pratiquer lui est retirée.
+
+179.11
+
+L. profession d'agent d'affaires breveté
+
 Art. 45
 1
 
@@ -524,19 +506,17 @@ Les agents d'affaires brevetés tiennent une comptabilité de toutes les opérat
 compte de clients ou de tiers.
 2
 
-Ils sont notamment tenus d'inscrire dans un grand livre ou sur des fiches comptables numérotées et répertoriées les affaires
-qui leur sont confiées, en indiquant les opérations faites, les débours, les sommes encaissées et remises. Le montant des
-honoraires peut y figurer globalement.
+Ils sont notamment tenus d'inscrire dans un grand livre ou sur des fiches comptables numérotées et répertoriées les
+affaires qui leur sont confiées, en indiquant les opérations faites, les débours, les sommes encaissées et remises. Le montant
+des honoraires peut y figurer globalement.
 Art. 48
 1
-2
 
 L'agent d'affaires breveté et l'employé agréé sont liés par le secret professionnel.
+
+2
+
 A ce titre, ils ne peuvent être obligés de révéler ce qu'un client leur a confié, même s'ils sont déliés par lui du secret.
-
-Autres professions juridiques
-
-179.11
 
 Art. 49
 1
@@ -554,10 +534,7 @@ mandants et de leur représenter, chaque fois qu'ils en sont requis, les titres 
 Ils sont notamment tenus, lorsque durant le procès ou la poursuite, ou après liquidation de ceux-ci, ils reçoivent un
 acompte important ou l'acquittement intégral de leur créance, d'en aviser leurs mandants dans les dix jours dès cette
 réception.
-Art. 50a
-
-2
-
+Art. 50a 2
 1
 
 Les agents d'affaires brevetés sont tenus de se charger à tour de rôle des causes des parties ou bénéfice de l'assistance
@@ -576,14 +553,18 @@ Art. 53
 1
 
 Il est interdit aux agents d'affaires brevetés, sous les peines prévues à l'article 64 ci-dessous:
- de faire, soit eux-mêmes, soit par leurs employés ou autres personnes interposées, l'acquisition d'aucun titre ou
+a. de faire, soit eux-mêmes, soit par leurs employés ou autres personnes interposées, l'acquisition d'aucun titre ou
 droit litigieux; exception est faite pour le cas où ces titres ou droits litigieux sont exposés en mise publique,
 lorsque les agents d'affaires brevetés ne les acquièrent pas pour leur compte personnel;
- de stipuler à leur profit une portion quelconque d'une dette contestée, pour le cas où leurs démarches seraient
+b. de stipuler à leur profit une portion quelconque d'une dette contestée, pour le cas où leurs démarches seraient
 suivies de succès.
+
+Autres professions juridiques
 
 Chapitre VI
 Art. 54
+
+179.11
 
 De la Chambre des agents d'affaires brevetés
 
@@ -596,9 +577,11 @@ parmi les membres de l'Ordre des avocats vaudois et de trois agents d'affaires b
 cantonal pour une période de cinq ans. Le Tribunal cantonal désigne aussi pour la même période comme suppléants, un
 juge cantonal, un avocat faisant partie de l'Ordre des avocats vaudois et deux agents d'affaires brevetés.
 2
-3
 
 Les membres de la Chambre et leurs suppléants sont rééligibles.
+
+3
+
 Un greffier du Tribunal cantonal remplit la fonction de secrétaire de la Chambre.
 
 Art. 55
@@ -612,14 +595,12 @@ Art. 56
 Les membres de la Chambre et leurs suppléants peuvent être récusés ou se récuser spontanément si les relations qu'ils ont
 avec l'agent d'affaires breveté ou l'une des parties intéressées sont de nature à compromettre leur impartialité.
 2
-3
 
 La demande de récusation est adressée au président de la Chambre, qui statue et désigne, le cas échéant, un suppléant.
+
+3
+
 La demande de récusation du président est adressée au Tribunal cantonal.
-
-179.11
-
-L. profession d'agent d'affaires breveté
 
 Art. 57
 1
@@ -634,22 +615,15 @@ Du contrôle et de la discipline
 Art. 58
 1
 
-A
-
-Les présidents des tribunaux d'arrondissement procèdent chaque année à une inspection des bureaux des agents d'affaires
+Les présidents des tribunaux d'arrondissement Aprocèdent chaque année à une inspection des bureaux des agents d'affaires
 brevetés établis dans leur ressort. Cette inspection porte sur l'activité professionnelle de l'agent d'affaires breveté, à
 l'exclusion du contrôle financier.
 Art. 59
 1
 
-A
-
-Les présidents des tribunaux d'arrondissement adressent au Tribunal cantonal un rapport détaillé sur la manière dont
+Les présidents des tribunaux d'arrondissement Aadressent au Tribunal cantonal un rapport détaillé sur la manière dont
 l'agent d'affaires breveté exerce sa profession et sur les manquements ou infractions qu'ils auraient pu constater.
-Art. 60
-
-4
-
+Art. 60 4
 1
 
 La Chambre des agents d'affaires brevetés procède à des inspections périodiques de tous les bureaux, portant notamment
@@ -663,11 +637,11 @@ extraordinaires peuvent être mis à la charge de l'agent d'affaires breveté qu
 
 La Chambre peut charger de ces inspections un ou plusieurs de ses membres et s'adjoindre, le cas échéant, un expert.
 Celui-ci peut être récusé dans les mêmes conditions qu'un membre de la Chambre.
-Art. 61
+Art. 61 8
 1
 
-Le juge d'instruction cantonal avise immédiatement la Chambre des agents d'affaires brevetés de l'ouverture et de la
-clôture de toute enquête pénale dirigée contre un agent d'affaires breveté.
+Le procureur général avise immédiatement la Chambre des agents d'affaires brevetés de l'ouverture et de la clôture de
+toute enquête pénale dirigée contre un agent d'affaires breveté.
 Art. 62
 1
 
@@ -678,15 +652,20 @@ Art. 63
 
 Dans les cas graves, le Tribunal cantonal peut suspendre provisoirement l'agent d'affaires breveté. Les dispositions des
 articles 34, premier alinéa, et 36 sont applicables.
+
+179.11
+
+L. profession d'agent d'affaires breveté
+
 Art. 64
 1
 
 Les peines disciplinaires applicables aux agents d'affaires brevetés en cas d'infraction à la loi, de violation de leurs devoirs
 professionnels ou de la promesse qu'ils ont prêtée sont:
- le blâme;
- l'amende jusqu'à mille francs;
- la suspension pour deux ans au maximum;
- le retrait du droit de pratiquer.
+– le blâme;
+– l'amende jusqu'à mille francs;
+– la suspension pour deux ans au maximum;
+– le retrait du droit de pratiquer.
 2
 
 Ces peines ne peuvent être cumulées.
@@ -694,8 +673,7 @@ Ces peines ne peuvent être cumulées.
 3
 
 Le prononcé d'une amende vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et
-A
-la faillite .
+la faillite A.
 Art. 65
 1
 
@@ -705,18 +683,13 @@ mêmes faits.
 
 Que l'action pénale ou civile se termine par un non-lieu, une condamnation, un acquittement ou un déboutement, l'autorité
 disciplinaire n'en conserve pas moins le droit de prononcer une peine.
-
-179.11
-
-Autres professions juridiques
-
 Art. 66
 1
 
 L'action disciplinaire s'éteint:
- par le décès de l'agent d'affaires breveté;
- par une prescription de cinq ans à compter du jour où l'infraction a été commise;
- par la renonciation de l'agent d'affaires breveté à la pratique de sa profession.
+a. par le décès de l'agent d'affaires breveté;
+b. par une prescription de cinq ans à compter du jour où l'infraction a été commise;
+c. par la renonciation de l'agent d'affaires breveté à la pratique de sa profession.
 
 2
 
@@ -731,10 +704,7 @@ Art. 67
 
 En cas de plainte ou de dénonciation manifestement mal fondées, le président de la Chambre peut décider de ne pas entrer
 en matière.
-Art. 68
-
-7
-
+Art. 68 7
 1
 
 La Chambre des agents d'affaires brevetés procède à une enquête contradictoire. Elle informe l'agent d'affaires breveté des
@@ -752,26 +722,20 @@ décision.
 
 La Chambre peut prononcer les peines prévues à l'article 64, alinéa 1.
 
-Art. 69
-Art. 70
-
-7
+Art. 69 7
 
 …
 
-7
-
+Art. 70 7
 1
 
 La Chambre peut mettre tout ou partie des frais de l'enquête et un émolument de cent à mille francs à la charge de l'agent
 d'affaires breveté frappé d'une peine disciplinaire ou, en cas de plainte abusive, à la charge du dénonçant.
 2
 
-A
+Cette décision vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite A.
 
-Cette décision vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite .
-
-Art. 71
+Art. 71 9
 1
 
 Toute citation à comparaître en qualité de témoin devant la Chambre doit mentionner qu'une amende pouvant aller jusqu'à
@@ -782,19 +746,18 @@ Toute personne à qui des explications ou renseignements sont demandés par la C
 qu'une amende pouvant aller jusqu'à cent cinquante francs peut être prononcée contre elle si elle refuse, sans motif légitime,
 de les fournir.
 3
-
-A
-
-Les dispositions du Code de procédure civile sur l'obligation de témoigner et sur la production de pièces par un tiers sont
-au surplus applicables.
 4
+
+Les dispositions du Code de procédure civile suisse sur l'obligation de collaborer (art. 160 ss CPC) Asont applicables.
 
 La notification de l'amende se fait sous pli recommandé, avec mention du droit de recours dans les dix jours, par mémoire,
 au Tribunal cantonal.
-Art. 72
 
-7
+Autres professions juridiques
 
+179.11
+
+Art. 72 7
 1
 
 Sous réserve de la disposition qui précède, les décisions de la Chambre sont prises à la majorité des voix. Elles sont
@@ -807,19 +770,13 @@ est applicable.
 
 A
 
-179.11
-Art. 73
-
-L. profession d'agent d'affaires breveté
-
-6
-
+Art. 73 6
 1
 
-Les décisions de la Chambre et celles du Tribunal cantonal peuvent, en tout temps, faire l'objet d'une demande de révision,
-lorsque des faits ou des moyens de preuve sérieux et dont l'autorité disciplinaire n'a pas eu connaissance viennent à être
-invoqués. Le droit de demander la révision n'appartient qu'à l'agent d'affaires breveté et, en cas de décès de celui-ci, à son
-conjoint, son partenaire enregistré, ses ascendants ou descendants.
+Les décisions de la Chambre et celles du Tribunal cantonal peuvent, en tout temps, faire l'objet d'une demande de
+révision, lorsque des faits ou des moyens de preuve sérieux et dont l'autorité disciplinaire n'a pas eu connaissance viennent
+à être invoqués. Le droit de demander la révision n'appartient qu'à l'agent d'affaires breveté et, en cas de décès de celui-ci, à
+son conjoint, son partenaire enregistré, ses ascendants ou descendants.
 2
 
 L'autorité qui a rendu la décision statue sur la recevabilité; le cas échéant, elle ordonne une nouvelle enquête et rend une
@@ -859,7 +816,7 @@ Tableau des modifications ( LPAg )
 179.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2013
 
 Loi sur la profession d'agent d'affaires breveté (LPAg)
 du 20.05.1957
@@ -1218,9 +1175,13 @@ Art.
 Alinéa(s)
 1
 
+En vigueur le
+
 3
 
-En vigueur le
+179.11-10
+
+modif. en
 
 Etat
 Modification
@@ -1228,6 +1189,287 @@ Abrogation
 Abrogation
 Modification
 
+(RA/FAO 09.10.2012)
+
+historique
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 30.11.2012)
+
+bloc le 25.09.2012
+Actes liés
+Art.
+C3
+C4
+C7
+9
+9
+10
+11a
+12
+13
+19
+19
+21
+22
+23
+24
+25
+
+Alinéa(s)
+
+3
+4
+1
+1
+1
+1,2a-b
+2c
+1
+1 ch.3-5,2
+2
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+Abrogation
+
+historique
+
+26
+27
+28
+29
+29
+30
+31
+32
+33
+34
+34
+35
+37
+37
+38
+38
+38
+39
+40
+41
+41
+41a
+42
+42
+42
+43
+44
+45
+46
+48
+48
+55
+58
+59
+60
+61
+62
+63
+64
+66
+67
+67
+67a
+67b
+68
+68
+70
+70
+71
+71
+72
+73
+
+1
+1
+1
+1
+2
+1
+
+1
+1,2
+1bis
+1
+1,2
+3
+1 ch.1 et 3,2
+1 ch.5
+1 ch.2
+1
+1
+1-3
+1bis
+1
+1bis
+2
+
+1,2
+1bis,3
+1
+
+1
+
+1,2
+3
+1
+2-5
+
+1,4
+2
+1
+1bis
+1,2
+4
+1
+
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Introduction
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 historique
 historique
@@ -1251,7 +1493,8 @@ Art. 3 lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 7 lien vers article
-Comm. A : Tarif du 22.02.1972 des honoraires d'agent d'aﬀaires breveté dus à titre de dépens ( RSV 179.11.3)
+Comm. A : Tarif du 22.02.1972 des honoraires d'agent d'aﬀaires breveté dus à titre de dépens (
+RSV 179.11.3). Abrogé par Tarif du 23.11.2010 des dépens en matière civile (RSV 270.11.6)
 
 Art. 11 lien vers article
 Comm. A : Voir art. 19 de la loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01) et art.11 de la loi du
@@ -1260,7 +1503,7 @@ Comm. B : Voir loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11) et loi
 RSV 178.11)
 
 Art. 14 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 18.11.1969 sur les contraventions (RSV 312.11)
 
 Art. 20 lien vers article
 Comm. A : Règlement du 20.04.1982 concernant les épreuves pour l'obtention du brevet de capacité d'agent
@@ -1273,11 +1516,26 @@ Art. 58 lien vers article
 Comm. A : Mise à jour par la loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise
 ensuite de la réforme de l'organisation judiciaire (RA 1999 159)
 
+Art. 58 lien vers article
+Comm. A : Mise à jour par la loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise
+ensuite de la réforme de l'organisation judiciaire (RA 1999 159)
+
+Art. 59 lien vers article
+
+Comm. A : Mise à jour par la loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise
+ensuite de la réforme de l'organisation judiciaire (RA 1999 159)
+
 Art. 59 lien vers article
 Comm. A : Mise à jour par la loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise
 ensuite de la réforme de l'organisation judiciaire (RA 1999 159)
 
 Art. 64 lien vers article
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 64 lien vers article
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 70 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 70 lien vers article
@@ -1286,5 +1544,11 @@ Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la failli
 Art. 71 lien vers article
 Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
+Art. 71 lien vers article
+Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+
 Art. 72 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
+Art. 72 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
