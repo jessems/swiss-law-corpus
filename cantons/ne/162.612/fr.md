@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.612"
 title: "Loi concernant les mesures de prévoyance en faveur des magistrats de l'ordre judiciaire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/61106/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11557"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les mesures de prévoyance
 en faveur des magistrats de l'ordre judiciaire
 
 Etat au
-1er janvier 2010
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 5 février 1990,
@@ -91,17 +92,7 @@ RS 831.10
 1
 
 162.612
-b) indemnité
-
-Art. 6 1S'ils ne remplissent pas les conditions requises pour le versement
-d'une pension, les magistrats non-réélus ont droit:
-a) à une indemnité de base correspondant à un quart de traitement annuel;
-b) à une indemnité supplémentaire égale à un sixième de traitement annuel
-par période complète de fonction.
-2
-
-Ces indemnités leur sont dues sans égard à la prestation de libre passage à
-laquelle leur affiliation à la Caisse de pensions leur donne droit.
+Art. 63)
 Réduction des
 pensions
 
@@ -113,9 +104,10 @@ dépasse le traitement versé pour la fonction qu'ils occupaient auparavant.
 
 Renvoi
 
-Art. 8 Les dispositions de la loi instituant une Caisse de pensions unique
+Art. 84) Les dispositions de la loi instituant une Caisse de pensions unique
 pour la fonction publique du canton de Neuchâtel (LCPFPub), du 24 juin
-20084), sont applicables pour le surplus.
+5)
+2008 , sont applicables pour le surplus.
 
 Intervention de
 l'Etat
@@ -123,18 +115,9 @@ l'Etat
 Art. 9 L'Etat rembourse à la Caisse de pensions les sommes correspondant
 aux charges supplémentaires que l'application de la présente loi occasionne
 pour elle.
+6)
 
-Modification du
-droit antérieur
-
-Art. 10 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19795),
-est modifiée comme il suit:
-
-3)
-
-Art. 25, al. 46)
-7)
-Art. 44c, al. 3
+Art. 10
 Promulgation
 
 Art. 11
@@ -151,21 +134,21 @@ pensions de l'Etat de Neuchâtel, du 19 mars 1990.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Loi promulguée par le Conseil d'Etat le 17 octobre 1990. L'entrée en vigueur
-est fixée avec effet au 1er janvier 1991.
+Loi promulguée par le Conseil d'Etat le 17 octobre 1990.
+L'entrée en vigueur est fixée avec effet au 1er janvier 1991.
 
 3)
 4)
 5)
 6)
-7)
 
 2
 
 er
 
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
 Teneur selon L du 24 juin 2008 (FO 2008 N° 33) avec effet au 1 janvier 2010
 RSN 152.550
-RSN 161.1
-Texte inséré dans ladite loi
-Texte inséré dans ladite loi
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
