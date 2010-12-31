@@ -1,0 +1,105 @@
+---
+jurisdiction: "BL"
+number: "790.486"
+title: "Verordnung über das Naturschutzgebiet «Zinggibrunn», Muttenz"
+lang: "de"
+version: "2011-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.486/versions/1350/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4115"
+format: "lexwork"
+---
+
+790.486
+
+Verordnung<br>über das Naturschutzgebiet «Zinggibrunn», Muttenz
+
+Vom 14.12.2010 (Stand 01.01.2011)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz,
+
+beschliesst:
+
+###### § 1 Schutzgebiet
+
+<sup>1</sup> Das Naturschutzgebiet «Zinggibrunn», Muttenz, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 2659 - 2662, 2665, 2709 - 2711, 2713, 2718, 2719, 2873, 4657 und 6002, sowie Teilflächen der Parzellen Nr. 2745 und 2871, alle im Grundbuch Muttenz.
+
+<sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 7,41 ha.
+
+###### § 2 Schutzziele
+
+<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
+
+- a. Erhaltung und Förderung der Lebensraum- und Strukturvielfalt, insbesondere der Gebüsche, Hecken, Einzelbäume und Steinhaufen;
+- b. Förderung von Magerwiesen und -weiden als Orchideen-Lebensraum und Orchideen-Ersatzstandort;
+- c. Erhaltung und Förderung der Feuchtstandorte sowie des Weihers als Amphibien-Laichgewässer und Lebensraum für Wasserlebewesen;
+- d. Sicherung und Förderung des Biotopverbunds innerhalb des Rebgebiets;
+- e. Erhaltung und Förderung der seltenen und der geschützten Tier- und Pflanzenarten, insbesondere Orchideen, Vögel, Reptilien, Amphibien, Schmetterlinge und Gehäuseschnecken.
+
+###### § 3 Schutzmassnahmen
+
+<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+
+<sup>2</sup> Verboten sind insbesondere:
+
+- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Schutzkonzept vorgesehen sind;
+- b. Umbrechen des Bodens im Bereich der Magerwiesen und -weiden;
+- c. Aktivitäten, welche die gebietsspezifischen Naturwerte gefährden oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von Standorten seltener oder geschützter Arten;
+- d. Durchführen von nicht bewilligten Veranstaltungen;
+- e. Campieren oder Modellfliegen;
+- f. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+- g. Laufenlassen von Hunden;
+- h. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln auf den Magerwiesen und Magerweiden und an den Waldrändern;
+- i. Pflücken, Ausgraben oder unbewilligtes Ansiedeln von Pflanzen sowie Stören und unbewilligtes Sammeln, Fangen oder Aussetzen von Tieren.
+
+<sup>3</sup> Vorbehalten bleiben sämtliche Aufwertungs- und Pflegemassnahmen gemäss den Schutzzielen sowie zur Bekämpfung von Problemarten. Der Unterhalt bestehender Wege sowie die Rechte der privaten Grundeigentümerin bezüglich Eigengebrauch bleiben gewährleistet.
+
+<sup>4</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle und der Grundeigentümerin vorgenommen werden.
+
+<sup>5</sup> Bodeneingriffe und Begehungen zur Dokumentation archäologischer Befunde sind in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+
+###### § 4 Bewilligungen
+
+<sup>1</sup> Alle Veranstaltungen ab 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Für Veranstaltungen im Offenland erteilt der Gemeinderat die Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
+
+###### § 5 Aufsicht, Pflege und Unterhalt
+
+<sup>1</sup> Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem Landwirtschaftlichen Zentrum, den Grundeigentümern und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes vom 20. November 1991[^2].
+
+<sup>2</sup> Die den Schutzzielen entsprechende Pflege ist mittels Bewirtschaftungsvereinbarungen sicherzustellen.
+
+<sup>3</sup> Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+
+###### § 6 Haftung
+
+<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+
+<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+
+###### § 7 Übertretungen
+
+<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+
+<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit der Gemeinderat oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+GS 37.0300
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 14.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0300 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 14.12.2010 | 01.01.2011 | Erstfassung | GS 37.0300 |
+
+[^1]: SGS 790, GS 31.59
+[^2]: SGS 790, GS 31.59
