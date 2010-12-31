@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "961.1"
 title: "Gesetz über die Freiburger Kantonalbank"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/27086/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5867"
 format: "pdf"
 ---
@@ -27,7 +27,9 @@ Raison sociale et nature juridique
 La Banque cantonale de Fribourg (ci-après: la Banque) est une personne
 morale de droit public distincte de l’Etat.
 Art. 2
+
 But
+
 La Banque a pour but :
 a) de contribuer au développement de l’économie du canton ;
 b) de pourvoir aux besoins financiers de la population et de lui fournir la
@@ -40,19 +42,22 @@ Garantie de l’Etat
 1 L’Etat garantit les engagements financiers de la Banque.
 2 En couverture de cette garantie, la Banque verse chaque année à l’Etat
 
-une indemnité qui tient compte des risques et des résultats de la Banque.
-Le montant de cette indemnité est fixé d’un commun accord entre le
-Conseil d’Etat et le conseil d’administration de la Banque, sur la
-proposition du président de la direction générale. A défaut d’accord, le
-Conseil d’Etat tranche.
+une indemnité qui tient compte des risques et des résultats de la Banque. Le
+montant de cette indemnité est fixé d’un commun accord entre le Conseil
+d’Etat et le conseil d’administration de la Banque, sur la proposition du
+président de la direction générale. A défaut d’accord, le Conseil d’Etat
+tranche.
+
 1
 
 Banque cantonale de Fribourg – L
 
+Art. 4
+
 961.1
 
-Art. 4
 Siège
+
 La Banque a son siège à Fribourg.
 Art. 5
 Capital de dotation et titres de participation
@@ -63,7 +68,9 @@ concurrence de la moitié du montant du capital de dotation ; le conseil
 d’administration en fixe les modalités par un règlement. Les titres de
 participation ne bénéficient pas de la garantie de l’Etat.
 Art. 6
+
 Impôts sur le bénéfice et le capital
+
 La Banque est soumise aux impôts cantonaux, communaux et
 ecclésiastiques sur le bénéfice et le capital, selon le régime applicable aux
 sociétés de capitaux.
@@ -90,6 +97,8 @@ commerce de valeurs mobilières.
 2 La Banque gère l’agence de la Banque nationale suisse.
 3 Elle exerce son activité essentiellement sur le territoire du canton de
 Fribourg.
+4 Les opérations dans les autres cantons et à l’étranger sont admises dans la
+mesure où elles ne comportent pas de risques particuliers et pour autant que
 
 2
 
@@ -97,15 +106,13 @@ Banque cantonale de Fribourg – L
 
 961.1
 
-4 Les opérations dans les autres cantons et à l’étranger sont admises dans la
-
-mesure où elles ne comportent pas de risques particuliers et pour autant
-que les besoins en capitaux et en crédits de l’économie du canton n’en
-soient pas affectés.
+les besoins en capitaux et en crédits de l’économie du canton n’en soient
+pas affectés.
 5 ...
-
 Art. 9
+
 Prises de participation
+
 La participation à des entreprises publiques ou privées n’est autorisée que
 si cette participation sert l’intérêt direct de la Banque ou de l’économie
 fribourgeoise ou si elle se révèle nécessaire à la consolidation passagère de
@@ -118,7 +125,9 @@ Art. 11
 Emprunts publics
 La Banque peut émettre des emprunts publics.
 Art. 12
+
 Prêts aux organes et au personnel
+
 La Banque ne peut accorder des crédits aux membres de ses organes et de
 son personnel qu’en vertu des principes généralement reconnus dans la
 branche.
@@ -127,28 +136,32 @@ Surveillance et administration
 Art. 13
 Surveillance
 Banque est soumise à la surveillance intégrale de la Commission
-fédérale des banques, conformément à l’article 3a al. 2 de la loi fédérale
-sur les banques et les caisses d’épargne.
+fédérale des banques, conformément à l’article 3a al. 2 de la loi fédérale sur
+les banques et les caisses d’épargne.
 2 Le Conseil d’Etat garantit son assistance administrative pour assurer
 l’exécution des décisions et mesures prises par la Commission fédérale des
 banques. Il veille en outre à l’observation, par la Banque, des prescriptions
 légales cantonales.
 1 La
 
+Art. 14
+
+Comptes
+
+Les comptes annuels, accompagnés des rapports du conseil
+d’administration et de l’organe de révision, sont soumis à l’approbation du
+Grand Conseil.
+Art. 15
+
+Organes
+
+Les organes de la Banque sont :
 3
 
 Banque cantonale de Fribourg – L
 
 961.1
 
-Art. 14
-Comptes
-Les comptes annuels, accompagnés des rapports du conseil
-d’administration et de l’organe de révision, sont soumis à l’approbation du
-Grand Conseil.
-Art. 15
-Organes
-Les organes de la Banque sont :
 a) le conseil d’administration ;
 b) la direction générale ;
 c) l’audit externe.
@@ -162,38 +175,44 @@ collaborateurs d’autres banques ou établissements financiers et les
 personnes faisant partie de leurs organes de révision.
 2…
 Art. 17
-Secret de fonction
-Les membres des organes et le personnel ont le devoir de garder le secret
-absolu sur toutes les affaires de la Banque, même après la fin de leur
-mandat ou de leurs rapports contractuels.
+
+Secret bancaire et secret de fonction
+
+Les membres des organes et le personnel sont soumis au secret bancaire ;
+les règles de la législation sur le personnel de l’Etat relatives au secret de
+fonction leur sont en outre applicables par analogie.
 Art. 18
 Rétribution des organes
 Le président du conseil d’administration et les administrateurs ont droit à
 des allocations fixes et des jetons de présence fixés par le conseil
 d’administration.
 Art. 19
+
 Responsabilité des organes et du personnel
+
 La responsabilité de la Banque, de ses organes et de son personnel est régie
 par le droit fédéral.
-
-4
-
-Banque cantonale de Fribourg – L
-
-961.1
-
 A. Conseil d’administration
 Art. 20
+
 Composition
-1 Le conseil d’administration est composé de sept membres. Trois
-membres sont nommés par le Grand Conseil, trois par le Conseil d’Etat et
-un par le conseil d’administration lui-même.
+
+1 Le conseil d’administration est composé de sept membres. Trois membres
+
+sont nommés par le Grand Conseil, trois par le Conseil d’Etat et un par le
+conseil d’administration lui-même.
 2 Ces membres doivent disposer des connaissances professionnelles
 nécessaires.
 3 Un membre du Conseil d’Etat ne peut pas assumer la présidence du
 conseil d’administration.
 4 Les membres du conseil d’administration sont nommés pour une période
 de quatre ans au plus et débutant ordinairement un 1er juin. Ils sont
+4
+
+Banque cantonale de Fribourg – L
+
+961.1
+
 rééligibles mais, dans tous les cas, la durée totale de leur mandat ne peut
 excéder douze ans.
 5 Les dispositions sur la durée du mandat prévues à l’alinéa 4 sont
@@ -209,15 +228,14 @@ Nomination du président et durée du mandat
 
 période de quatre ans, par le Conseil d’Etat, sur la proposition du conseil
 d’administration.
-2 Il prend contact régulièrement avec le président de la direction générale
-et donne son avis sur toutes les questions importantes. Ils informent tous
-deux régulièrement la Direction du Conseil d’Etat chargée des relations
-avec la Banque 1).
+2 Il prend contact régulièrement avec le président de la direction générale et
+donne son avis sur toutes les questions importantes. Ils informent tous deux
+régulièrement la Direction du Conseil d’Etat chargée des relations avec la
+Banque 1).
 1) Actuellement : Direction des finances.
-3 Le
+3 Le conseil d’administration désigne un vice-président qui est nommé pour
+une durée de quatre ans. Il remplace le président en cas d’absence.
 
-conseil d’administration désigne un vice-président qui est nommé
-pour une durée de quatre ans. Il remplace le président en cas d’absence.
 Art. 22
 
 Convocation et quorum
@@ -229,16 +247,11 @@ huit fois par année. Il le réunit, en outre, lorsque deux administrateurs ou l
 direction générale en font la demande.
 2 Le conseil d’administration est apte à délibérer valablement si quatre
 membres au moins sont présents.
-5
-
-Banque cantonale de Fribourg – L
-
-961.1
-
 3 En cas d’égalité des voix, le président départage.
-
 Art. 23
+
 Voix consultative
+
 Le président et les membres de la direction générale assistent aux séances
 du conseil d’administration avec voix consultative.
 Art. 24
@@ -251,8 +264,18 @@ Secrétaire
 Le procès-verbal de chaque séance est signé par le président et le
 secrétaire.
 
+5
+
+Banque cantonale de Fribourg – L
+
 Art. 25
+
+961.1
+
 Compétences
+
+1
+
 Le conseil d’administration assume la direction supérieure et la
 surveillance générale de la Banque. Il arrête les principes généraux de la
 politique de la Banque.
@@ -263,9 +286,9 @@ a) il adopte le règlement général et arrête les règlements internes ;
 b) il nomme le président de la direction générale, les directeurs, les
 directeurs de succursales de région, les directeurs adjoints, le chef de
 l’audit interne, les auditeurs et les sous-directeurs ; il fixe leur
-traitement initial et peut prononcer leur révocation. Il nomme
-également les fondés de pouvoir et désigne par ailleurs les membres de
-la direction générale ;
+traitement initial et peut prononcer leur révocation. Il nomme également
+les fondés de pouvoir et désigne par ailleurs les membres de la direction
+générale ;
 c) il approuve l’organisation générale de la Banque, élaborée par la
 direction générale ;
 d) il décide de l’ouverture ou de la suppression des succursales ;
@@ -276,14 +299,6 @@ h) il donne procuration pour plaider les affaires de sa compétence et
 confère pouvoirs en vue de traiter des affaires déterminées ;
 i) il désigne les personnes qui, par leur signature, engagent la Banque à
 l’égard des tiers ;
-1
-
-6
-
-Banque cantonale de Fribourg – L
-
-961.1
-
 j) il décide de l’achat et de la vente d’immeubles à l’usage de la Banque,
 ainsi que des travaux d’entretien et de rénovation d’immeubles qui
 dépassent le montant fixé par le règlement général ;
@@ -297,6 +312,12 @@ m) il adopte le budget général de la Banque et il arrête les comptes annuels
 et le rapport de gestion ;
 n) il prend régulièrement connaissance des octrois de crédits de la
 direction générale, des rapports de l’organe de révision bancaire et de
+6
+
+Banque cantonale de Fribourg – L
+
+961.1
+
 l’audit interne ainsi que des situations financières trimestrielles
 présentées par le président de la direction générale ;
 o) il désigne l’organe de révision au sens de la loi fédérale sur les banques
@@ -307,14 +328,38 @@ et des membres de la direction générale et du chef de l’audit interne. Il
 peut déléguer l’examen de cette tâche à un comité selon l’article 26
 al. 2.
 Art. 26
+
 Délégation des compétences
+
 1 Une partie des attributions du conseil d’administration peut être déléguée
+
 par le règlement général à la direction générale, au président de la direction
 générale ou aux directeurs.
 2 Le conseil d’administration peut aussi créer des comités spéciaux.
 B. Comité de banque
 Art. 27 à 31
 …
+C. Direction générale
+Art. 32
+Composition
+La direction générale est composée du président et des membres de la
+direction générale.
+Art. 33
+
+Compétences
+
+1
+
+La direction générale gère les affaires courantes de la Banque,
+conformément à la présente loi, aux règlements et aux décisions du conseil
+d’administration.
+2 La direction générale a les attributions suivantes :
+a) elle est chargée de pourvoir à la bonne marche de l’établissement, à son
+développement et au maintien de l’unité dans la gestion des affaires ;
+b) elle émet les préavis sur les affaires à soumettre au conseil
+d’administration ;
+c) elle engage les collaborateurs de la Banque et fixe leur traitement ; elle
+peut prononcer leur révocation ;
 
 7
 
@@ -322,24 +367,6 @@ Banque cantonale de Fribourg – L
 
 961.1
 
-C. Direction générale
-Art. 32
-Composition
-La direction générale est composée du président et des membres de la
-direction générale.
-Art. 33
-Compétences
-1 La direction générale gère les affaires courantes de la Banque,
-conformément à la présente loi, aux règlements et aux décisions du conseil
-d’administration.
-2 La direction générale a les attributions suivantes :
-a) elle est chargée de pourvoir à la bonne marche de l’établissement, à
-son développement et au maintien de l’unité dans la gestion des
-affaires ;
-b) elle émet les préavis sur les affaires à soumettre au conseil
-d’administration ;
-c) elle engage les collaborateurs de la Banque et fixe leur traitement ; elle
-peut prononcer leur révocation ;
 d) elle fixe les taux d’intérêt ;
 e) elle fixe, dans le cadre de la politique salariale définie par le conseil
 d’administration, le traitement des directeurs adjoints, des sousdirecteurs, des directeurs de succursales de région, des directeurs de
@@ -359,18 +386,16 @@ Les membres de la direction générale ne peuvent faire partie des ordres
 législatif et exécutif cantonaux, de l’administration cantonale ni du pouvoir
 judiciaire ; ils ne peuvent exercer aucune autre activité commerciale ou
 industrielle.
-8
-
-Banque cantonale de Fribourg – L
-
-961.1
-
 Art. 36
+
 Affaires spéculatives
+
 Toute opération spéculative est interdite aux membres de la direction
 générale et au personnel.
 Art. 37
+
 Président de la direction générale
+
 Le président de la direction générale est nommé par le conseil
 d’administration qui peut le révoquer.
 Art. 38
@@ -380,15 +405,20 @@ Surveillance
 1 Le président de la direction générale est placé sous la surveillance du
 
 conseil d’administration.
-
 2 Cette surveillance est exercée spécialement par le président du conseil
 
 d’administration.
-
 Art. 39
 Compétences particulières
 Le président de la direction générale exerce la surveillance de tout le
 personnel de la Banque.
+
+8
+
+Banque cantonale de Fribourg – L
+
+961.1
+
 D. Audit externe
 Art. 40
 Désignation
@@ -397,24 +427,23 @@ l’article 727 du code des obligations, désigné par le conseil
 d’administration. L’organe de révision bancaire au sens de la loi fédérale
 sur les banques et les caisses d’épargne peut être chargé de cette fonction.
 Art. 41
+
 Attributions
-1 La mission de l’organe de révision indépendant est celle qui est prévue
-par le code des obligations.
+
+1 La mission de l’organe de révision indépendant est celle qui est prévue par
+
+le code des obligations.
 2 Il adresse au conseil d’administration et aux autres organes de la banque
 le rapport annuel de révision.
 3 Il présente à la fin de chaque exercice, à l’intention du Grand Conseil, un
 rapport qui est joint à celui du conseil d’administration.
-
-9
-
-Banque cantonale de Fribourg – L
-
-961.1
-
 E. Audit interne
 Art. 42
+
 Tâches
+
 1 L’audit interne est responsable de la révision de la Banque. Il exerce son
+
 activité en toute indépendance et il est directement subordonné au conseil
 d’administration.
 2 Il est chargé d’examiner dans leurs détails les opérations découlant de
@@ -425,11 +454,16 @@ d’administration et à la direction générale.
 4 Il peut être chargé de mandats spéciaux par le conseil d’administration.
 F. Autres fonctions
 Art. 43
-Les attributions relatives aux autres fonctions, soit directeurs adjoints,
-sous-directeurs, directeurs de succursales de région, directeurs de
-succursales 2, fondés de pouvoir, mandataires commerciaux et
-collaborateurs, sont fixées par un règlement ou par les directives de la
-direction générale.
+Les attributions relatives aux autres fonctions, soit directeurs adjoints, sousdirecteurs, directeurs de succursales de région, directeurs de succursales 2,
+fondés de pouvoir, mandataires commerciaux et collaborateurs, sont fixées
+par un règlement ou par les directives de la direction générale.
+
+9
+
+Banque cantonale de Fribourg – L
+
+961.1
+
 G. Signatures
 Art. 44
 La Banque est engagée par la signature collective à deux des personnes
@@ -439,13 +473,6 @@ Art. 45
 L’organisation et le fonctionnement de la Caisse de prévoyance du
 personnel de la Banque sont fixés par un règlement spécial, établi par le
 comité de la Caisse.
-
-10
-
-Banque cantonale de Fribourg – L
-
-961.1
-
 CHAPITRE 4
 Comptes, bilan et répartition des bénéfices
 Art. 46
@@ -473,6 +500,13 @@ Disposition transitoire
 Les membres du conseil d’administration en fonction au moment de
 l’entrée en vigueur de la loi le demeurent jusqu’à la fin de la période pour
 laquelle ils ont été nommés.
+
+10
+
+Banque cantonale de Fribourg – L
+
+961.1
+
 Art. 49
 La loi du 20 novembre 1913 sur la Banque de l’Etat de Fribourg est
 abrogée.
