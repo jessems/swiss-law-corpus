@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.110"
 title: "Regolamento sulla polizia"
 lang: "it"
-version: "2009-12-29"
-source: "https://www.lexfind.ch/tolv/120127/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120130/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21747"
 format: "pdf"
 ---
@@ -567,15 +567,20 @@ c) gli avventizi o volontari, in particolare dei corpi pompieri, con mansioni oc
 incarico delle autorità comunali.
 2Ad essi si applicano le disposizioni ordinarie in materia di armi, attività di sorveglianza, e consimili.
 II. Deleghe
-1I municipi formulano al Dipartimento le richieste di delega conformemente all’art. 26 cpv. 2 e 3
 Art. 52
-della legge e alle norme speciali.
+
+1
+
+I municipi presentano al Dipartimento le richieste di delega secondo gli art. 26 cpv. 2 e 26a della
+[12]
+legge e le norme speciali.
 2Deleghe sono concesse soltanto ai Comuni che dispongono di agenti di polizia, tenuto conto del numero e
 della formazione.
 3Deleghe limitate, segnatamente in materia di circolazione stradale, possono essere concesse per
 l’esercizio tramite ausiliari di polizia, alle condizioni stabilite dal Dipartimento.
 4La delega concessa ad un Comune si estende all’operato dei suoi agenti sul territorio di un altro, per le
 prestazioni previste da convenzioni intercomunali.
+
 III. Collaborazione
 1La collaborazione intercomunale di polizia è possibile segnatamente:
 Art. 53
@@ -595,10 +600,34 @@ a) formula preavvisi al Dipartimento in materia di riconoscimenti, deleghe, unif
 b) organizza o esercita la vigilanza sulla formazione degli agenti di polizia comunale;
 c) promuove la collaborazione intercomunale in materia di polizia.
 3Sono riservate in ogni caso le competenze dei municipi.
+bis[13]
+Capitolo IV
+Competenze della polizia nella procedura penale
+
+Interrogatori
+(art. 142 cpv. 2 CPP)
+[14]
+Art. 54a
+Sono abilitati a interrogare imputati, persone informate sui fatti e testimoni:
+a) tutti gli agenti della polizia cantonale;
+b) tutti gli agenti delle polizie comunali, nell’ambito delle deleghe secondo l’articolo 26a della legge sulla
+polizia;
+c) i funzionari degli altri organi pubblici con compiti di sicurezza, limitatamente alle contravvenzioni.
+Arresto provvisorio
+(art. 219 cpv. 5 CPP e art. 7 cpv. 2 LPol)
+[15]
+Art. 54b
+Sono autorizzati a ordinare l’arresto oltre le tre ore i quadri superiori della polizia cantonale,
+segnatamente, gli ufficiali, i commissari-capo e gli aiutanti.
+Collaborazione con il Ministero pubblico
+(art. 307 CPP e art. 2 cpv. 2 e 3 LPol)
+[16]
+Art. 54c
+La polizia cantonale si organizza in modo autonomo per garantire l’esecuzione eﬃcace delle
+istruzioni del Ministero pubblico e degli atti di cui all’articolo 2 capoverso 3 LPol.
 Capitolo V
 Disposizioni finali
 I. Disposizioni abrogative
-
 Art. 55
 È abrogato il regolamento di applicazione della legge 22 gennaio 1963 sulla polizia cantonale,
 del 7 maggio 1965.
@@ -620,6 +649,11 @@ Pubblicato nel BU 1990, 63.
 [9]
 [10]
 [11]
+[12]
+[13]
+[14]
+[15]
+[16]
 
 Lett. modificata dal R 18.2.2009; in vigore dal 20.2.2009 - BU 2009, 130.
 Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
@@ -632,3 +666,8 @@ Cpv. modificato dal R 23.6.2009; in vigore dal 26.6.2009 - BU 2009, 286.
 Cpv. modificato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
 Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993, 73.
 Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582; precedente modifica: BU 1999, 87.
+Cpv. modificato dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+Capitolo introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
