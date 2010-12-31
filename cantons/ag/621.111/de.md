@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/660/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/1007/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 07.12.1994 (Stand 01.01.2009)
+Vom 07.12.1994 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -169,13 +169,13 @@ beschliesst:
 
 ###### § 25 Steuervergehen
 
-<sup>1</sup> Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die in der kantonalen Strafprozessordnung[^6] bezeichneten Behörden zuständig.
+<sup>1</sup> Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die kantonalen Strafbehörden zuständig. \*
 
 # 9. Schlussbestimmungen und Inkrafttreten
 
 ###### § 26 Bisheriges Recht
 
-<sup>1</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983[^6] wird aufgehoben.
 
 <sup>2</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983 bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung der direkten Bundessteuer vom 9. Dezember 1940 mit seitherigen Änderungen anwendbar bleiben.
 
@@ -207,6 +207,7 @@ Bd. 14 S. 721
 | 28.06.2000 | 01.01.2001 | § 2a | eingefügt | 2000 S.157 |
 | 21.05.2008 | 01.01.2009 | § 7 | totalrevidiert | 2008 S. 467 |
 | 12.11.2008 | 01.01.2009 | § 18a | eingefügt | 2008 S. 515 |
+| 23.06.2010 | 01.01.2011 | § 25 Abs. 1 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -218,11 +219,11 @@ Bd. 14 S. 721
 | § 7 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 467 |
 | § 18a | 12.11.2008 | 01.01.2009 | eingefügt | 2008 S. 515 |
 | § 20a | 18.11.1998 | 01.01.1999 | eingefügt | 1998 S. 315 |
+| § 25 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 
 [^1]: SR 642.11
 [^2]: SAR 661.110
 [^3]: SAR 221.150
 [^4]: SAR 651.100
 [^5]: SR 281.1
-[^6]: SAR 251.100
-[^7]: AGS Bd. 11 S. 89
+[^6]: AGS Bd. 11 S. 89
