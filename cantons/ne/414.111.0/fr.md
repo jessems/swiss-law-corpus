@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/60008/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ pour la formation et le perfectionnement professionnels
 
 Etat au
 er
-1 juillet 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -135,8 +135,8 @@ Voies de droit
 
 Art. 810) Les décisions des caisses peuvent faire l'objet d'une opposition dans
 un délai de trente jours auprès de la caisse. La décision sur opposition peut
-faire l'objet d'un recours auprès du Tribunal administratif conformément à la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 197911).
+faire l'objet d'un recours auprès du Tribunal cantonal conformément à la loi sur
+la procédure et la juridiction administratives (LPJA), du 27 juin 197911).
 
 lI. Conditions de prise en charge des actions
 Prestations du
@@ -186,8 +186,9 @@ Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
 9)
 Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
 10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
-du 21 mai 2010 (FO 2010 N° 21)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 21 mai 2010 (FO 2010 N° 21) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 11)
 RSN 152.130
 12)
