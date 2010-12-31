@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/131706/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ b. Behörden und Verwaltungen des Kantons und der Gemeinden,
 c. Organisationen und Personen des öffentlichen und privaten Rechts,
 soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 1
 
@@ -117,7 +117,7 @@ jeweiligen Stand der Technik.
 und erforderlich ist.
 2 Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 3
 
@@ -194,8 +194,9 @@ von Personena. eine rechtliche Bestimmung dazu ermächtigt,
 daten
 b. die betroffene Person im Einzelfall eingewilligt hat oder
 a. Allgemein
-c. es zur Abwendung einer unmittelbar drohenden Gefahr für Leib
-und Leben notwendig ist.
+c.20 es im Einzelfall zur Abwendung einer drohenden Gefahr für Leib
+und Leben unentbehrlich oder der notwendige Schutz anderer
+wesentlicher Rechtsgüter höher zu gewichten ist.
 2 Einem anderen öffentlichen Organ sowie den Organen anderer
 Kantone oder des Bundes gibt es im Einzelfall Personendaten ausserdem bekannt, wenn das Organ, das Personendaten verlangt, diese zur
 Erfüllung seiner gesetzlichen Aufgaben benötigt.
@@ -205,8 +206,9 @@ kannt, wenn
 a. eine hinreichend bestimmte Regelung in einem formellen Gesetz
 dazu ermächtigt,
 b. die betroffene Person im Einzelfall ausdrücklich in die Bekanntgabe von besonderen Personendaten eingewilligt hat oder
-c. es zur Abwendung einer unmittelbar drohenden Gefahr für Leib
-und Leben notwendig ist.
+c.20 es im Einzelfall zur Abwendung einer drohenden Gefahr für Leib
+und Leben unentbehrlich oder der notwendige Schutz anderer
+wesentlicher Rechtsgüter höher zu gewichten ist.
 2 Einem anderen öffentlichen Organ sowie den Organen anderer
 Kantone oder des Bundes gibt es im Einzelfall besondere Personendaten ausserdem bekannt, wenn das Organ, das besondere Personendaten verlangt, diese zur Erfüllung seiner gesetzlichen Aufgaben
 benötigt.
@@ -214,17 +216,20 @@ benötigt.
 tung für nicht personenbezogene Zwecke bekannt geben, sofern dies personenbezogene
 nicht durch eine rechtliche Bestimmung ausgeschlossen ist.
 Zwecke
-2 Die Empfängerin oder der Empfänger hat nachzuweisen, dass die
-Personendaten anonymisiert werden, aus den Auswertungen keine
-Rückschlüsse auf betroffene Personen möglich sind und die ursprünglichen Personendaten nach der Auswertung vernichtet werden.
-1. 10. 10 - 70
+
+1. 1. 11 - 71
 
 5
 
 170.4
-d. Grenzüberschreitend
 
 Gesetz über die Information und den Datenschutz (IDG)
+
+2 Die Empfängerin oder der Empfänger hat nachzuweisen, dass die
+Personendaten anonymisiert werden, aus den Auswertungen keine
+Rückschlüsse auf betroffene Personen möglich sind und die ursprünglichen Personendaten nach der Auswertung vernichtet werden.
+
+d. Grenzüberschreitend
 
 § 19. An Empfängerinnen und Empfänger, die dem EuroparatsÜbereinkommen zum Schutz des Menschen bei der automatischen
 Verarbeitung personenbezogener Daten nicht unterstehen, gibt das
@@ -261,7 +266,6 @@ Personendaten
 2 Das öffentliche Organ gibt Personendaten trotz Sperrung bekannt,
 wenn die gesuchstellende Person nachweist, dass die Sperrung sie an
 der Verfolgung eigener Rechte gegenüber der betroffenen Person hindert.
-
 6
 
 Gesetz über die Information und den Datenschutz (IDG)
@@ -299,7 +303,7 @@ ren und betrifft das Gesuch Personendaten oder als vertraulich klas- betroffener
 sifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritter
 Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 7
 
@@ -384,7 +388,7 @@ b. berät Privatpersonen über ihre Rechte,
 c. überwacht die Anwendung der Vorschriften über den Datenschutz,
 d. vermittelt zwischen betroffenen Personen und öffentlichen Organen bei Streitigkeiten betreffend den Datenschutz,
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 9
 
@@ -410,8 +414,7 @@ und Einwirkungsbefugnisse
 sind.
 2 Will das öffentliche Organ einer Empfehlung nicht folgen, erlässt
 es eine Verfügung.
-3 Die oder der Beauftragte ist berechtigt, die Verfügung nach
-Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19598 anzufechten.
+3 Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19598 anzufechten.
 
 Zusammenarbeit
 
@@ -476,7 +479,7 @@ a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
 b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19816: . . .16
 c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19598: . . .16
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 11
 
@@ -516,6 +519,9 @@ Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
 2010.
 19 Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft
 seit 1. September 2010.
+20 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 12
