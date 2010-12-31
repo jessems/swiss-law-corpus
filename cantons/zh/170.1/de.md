@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.1"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/129097/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22991"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ dieses Gesetz keine Anwendung.
 Gesetzes solidarisch mit den vormundschaftlichen Behörden sowie
 dem Handelsregisterführer und seiner Aufsichtsbehörde.12
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -82,8 +82,7 @@ bei Tötung
 insbesondere diejenigen der Bestattung, zu ersetzen.
 2 Ist der Tod nicht sofort eingetreten, muss namentlich auch für die
 Kosten der versuchten Heilung und für die Nachteile der Arbeitsunfähigkeit Ersatz geleistet werden.
-3 Haben andere Personen durch die Tötung ihren Versorger
-verloren, ist auch für diesen Schaden Ersatz zu leisten.
+3 Haben andere Personen durch die Tötung ihren Versorger verloren, ist auch für diesen Schaden Ersatz zu leisten.
 
 4. Schadenersatz
 bei Körperverletzung
@@ -146,7 +145,7 @@ des geschädigten Dritten gegen den Kanton17 das Recht der Nebenintervention zu.
 D. Deckung
 2 Ansprüche auf Besoldung, auf Leistungen aus Versicherungsein- des Schadens
 richtungen sowie auf ähnliche Vergütungen können mit Schadenersatzforderungen verrechnet werden, soweit sie nicht der Zwangsvollstreckung entzogen sind.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -210,8 +209,8 @@ Vierter Abschnitt: Geltendmachung und Beurteilung der Ansprüche
 a. in der Regel die Zivilgerichte,
 Zuständigkeit
 b. das Obergericht, wenn der Anspruch mit widerrechtlichem Verhalten von Angestellten des Verwaltungsgerichts oder des Sozialversicherungsgerichts begründet wird,
-c. das Verwaltungsgericht, wenn der Anspruch mit widerrechtlichem
-Verhalten von Angestellten des Obergerichts oder des Kassationsgerichts begründet wird.
+c.18 das Verwaltungsgericht, wenn der Anspruch mit widerrechtlichem
+Verhalten von Angestellten des Obergerichts begründet wird,
 2 Über Ansprüche des Kantons gegen Gemeinden entscheidet das
 Verwaltungsgericht im Klageverfahren.
 3 Über Ansprüche zwischen staatlichen Angestellten und dem Kanton erlässt die Anstellungsbehörde eine Verfügung. Diese kann nach
@@ -234,11 +233,12 @@ Kanton17 nicht gebunden.
 bei Schädigung
 tuung sind schriftlich einzureichen:9
 Dritter
-a. dem Regierungsrat bei Ansprüchen gegen den Kanton17,
+17
+a. dem Regierungsrat bei Ansprüchen gegen den Kanton ,
 1. Vorverfahren
 b. der Gemeindevorsteherschaft bei Ansprüchen gegen die Gemeinde,
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -358,7 +358,7 @@ Bundesversammlung auf den vom Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft7.
 2 Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -397,6 +397,9 @@ In Kraft seit 1. Juli 2009.
 856). In Kraft seit 1. Juli 2009.
 17 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+18 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 569; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 8
