@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "228.1"
 title: "Arrêté concernant l'organisation du registre du commerce"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55050/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10359"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'organisation du registre du commerce
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 927 du code des obligations1);
@@ -54,7 +54,7 @@ de
 
 2
 
-Ses décisions peuvent faire l'objet d'un recours au Tribunal administratif.
+Ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 Art. 36) L'office du registre du commerce relève administrativement du service
 de l'économie.
@@ -79,9 +79,14 @@ RS 210
 4)
 RSN 152.100
 5)
-Teneur selon A du 1er juillet 1998 (FO 1998 No 50) et A du 24 mai 2006 (FO 2006 N° 39)
+er
+o
+Teneur selon A du 1 juillet 1998 (FO 1998 N 50), A du 24 mai 2006 (FO 2006 N° 39) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 6)
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1er janvier 2008
+er
+Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1 janvier 2008
 
 1
 
@@ -103,4 +108,6 @@ neuchâteloise.
 
 2
 
-FO 1994 No 96
+o
+
+FO 1994 N 96
