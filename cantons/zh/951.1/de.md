@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.1"
 title: "Kantonalbankgesetz"
 lang: "de"
-version: "2007-05-20"
-source: "https://www.lexfind.ch/tolv/123187/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22175"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ des kantonalen Rechts mit Sitz in Zürich.
 lichen und sozialen Aufgaben im Kanton beizutragen. Sie unterstützt
 eine umweltverträgliche Entwicklung im Kanton.
 2 Sie befriedigt die Anlage- und Finanzierungsbedürfnisse durch
-eine auf Kontinuität ausgerichtete Geschäftspolitik. Dabei berücksichtigt sie insbesondere die Anliegen der kleinen und mittleren Unternehmungen, der Arbeitnehmerinnen und der Arbeitnehmer, der
-Landwirtschaft und der öffentlichrechtlichen Körperschaften. Sie fördert das Wohneigentum und den preisgünstigen Wohnungsbau.
+eine auf Kontinuität ausgerichtete Geschäftspolitik. Dabei berücksichtigt sie insbesondere die Anliegen der kleinen und mittleren Unternehmungen, der Arbeitnehmerinnen und der Arbeitnehmer, der Landwirtschaft und der öffentlichrechtlichen Körperschaften. Sie fördert
+das Wohneigentum und den preisgünstigen Wohnungsbau.
 § 3. Die Bank ist nach kaufmännischen Grundsätzen zu führen Führung nach
 kaufmännischen
 und hat einen angemessenen Gewinn anzustreben.
@@ -44,7 +44,7 @@ lichkeiten.
 ihre eigenen Mittel nicht ausreichen.
 2 Die Haftung erfasst nachrangige Verbindlichkeiten und das Partizipationskapital nicht.
 
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 1
 
@@ -110,9 +110,9 @@ Kantonalbankgesetz
 6. die Wahl der Revisionsstelle,
 7. die Genehmigung des Reglements über die Entschädigungen der
 Mitglieder des Bankrates.
-§ 12. 1 Der Kantonsrat bestimmt die zur Durchführung der Kantonsrätliche
+§ 12. 1 Der Kantonsrat bestimmt die zur Durchführung der Ober- Kantonsrätliche
 Kommission
-Oberaufsicht zuständige Kommission.12
+aufsicht zuständige Kommission.12
 2 Steuerbeamte sowie für andere Banken tätige Personen sind als
 Mitglieder dieser Kommission nicht wählbar.
 3 Der Kommission obliegt insbesondere:
@@ -147,7 +147,7 @@ das Bankpräsidium
 die Generaldirektion
 die Revisionsstelle
 
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 Bankorgane
 
@@ -157,9 +157,11 @@ Bankorgane
 
 Kantonalbankgesetz
 
-2 Die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts und
-des Kassationsgerichts sowie Mitglieder von Steuerbehörden, Steuerbeamte und für andere Banken tätige Personen dürfen dem Bankrat
-und dem Bankpräsidium nicht angehören. Vereinbar mit der Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.
+2 Die Mitglieder des Kantonsrates, des Regierungsrates und der
+obersten kantonalen Gerichte sowie Mitglieder von Steuerbehörden,
+Steuerbeamte und für andere Banken tätige Personen dürfen dem
+Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der
+Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.13
 3 Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte9 sinngemäss angewendet.
 
 Bankrat
@@ -187,6 +189,7 @@ des Stellvertreters der Chefinspektorin oder des Chefinspektors,
 8. der Erlass des Reglements über die Entschädigungen der Mitglieder des Bankrats, unter Vorbehalt der Genehmigung durch den
 Kantonsrat,
 9. die Genehmigung von Spezialreglementen,
+
 4
 
 Kantonalbankgesetz
@@ -198,8 +201,7 @@ der Erwerb und die Veräusserung von Tochtergesellschaften und
 anderen wesentlichen Beteiligungen sowie die Errichtung von Stiftungen,
 11. die Genehmigung des Budgets und der Jahresplanung,
 12. die Verabschiedung der Jahresrechnung und des Geschäftsberichts
-zuhanden des Kantonsrates sowie der weiteren Berichte des
-Bankrats zuhanden der kantonsrätlichen Kommission,
+zuhanden des Kantonsrates sowie der weiteren Berichte des Bankrats zuhanden der kantonsrätlichen Kommission,
 13. der Entscheid über die dem Bankrat gemäss Organisationsreglement vorbehaltenen Gegenstände,
 14. der Entscheid über die dem Bankrat gemäss Bundesrecht vorbehaltenen Gegenstände.
 § 15 a.6 1 Der Bankrat bildet Ausschüsse, welchen er Aufgaben im Ausschüsse
@@ -225,7 +227,7 @@ eine einwandfreie Geschäftsführung bieten.10
 5.7 die Ernennung und Entlassung der nicht vom Bankrat gewählten
 Mitglieder des Direktionskaders,
 
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 5
 
@@ -255,8 +257,9 @@ Wahl folgenden Geschäftsjahr. Wiederwahl ist möglich.
 und die Gewinnverteilung den gesetzlichen Vorschriften entsprechen.
 Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis
 ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung,
-oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht im Sinne von § 12 Abs. 3 Ziffer 5 zuhanden der kantonsrätlichen Kommission. Als bankengesetzliche Revisionsstelle führt sie die
-gemäss Bankengesetz4 vorgeschriebenen Prüfungen durch.
+oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht im Sinne von § 12 Abs. 3 Ziff. 5 zuhanden der kantonsrätlichen
+Kommission. Als bankengesetzliche Revisionsstelle führt sie die gemäss
+Bankengesetz4 vorgeschriebenen Prüfungen durch.
 
 Inspektorat
 
@@ -302,11 +305,11 @@ Verbindlichkeiten und den Inhaberinnen und Inhabern von Partizipationsscheinen f
 Haftung sind beim Verwaltungsgericht geltend zu machen. Kanton
 und Bank werden dabei vom Kantonsrat vertreten.
 3 Die Angestellten der Bank haften dieser für den Schaden, den sie
-durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Die Haftung richtet sich nach den Bestimmungen des Arbeitsvertragsrechts, soweit nicht die Anstellungsbestimmungen, Reglemente oder Dienstordnungen etwas anderes bestimmen. Ansprüche
-aus dieser Haftung sind von der Bank bei den Zivilgerichten geltend
-zu machen.
+durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Die Haftung richtet sich nach den Bestimmungen des Arbeitsvertragsrechts, soweit nicht die Anstellungsbestimmungen, Reglemente
+oder Dienstordnungen etwas anderes bestimmen. Ansprüche aus dieser Haftung sind von der Bank bei den Zivilgerichten geltend zu
+machen.
 
-1. 10. 07 - 58
+1. 1. 11 - 71
 
 7
 
@@ -326,7 +329,8 @@ Einwohnerzahl zuzuweisen.
 Neunter Abschnitt: Personalvorsorge
 Personalvorsorge
 
-§ 27. 1 Für die vollamtlichen Mitglieder der Organe und die Angestellten der Bank bestehen Personalvorsorgeeinrichtungen, bei
+§ 27. 1 Für die vollamtlichen Mitglieder der Organe und die
+Angestellten der Bank bestehen Personalvorsorgeeinrichtungen, bei
 deren Verwaltung die Versicherten mitwirken.
 2 Die Pensionskasse der Bank ist eine selbstständige öffentlichrechtliche Anstalt mit Sitz und Domizil beim Hauptsitz der Bank.
 
@@ -341,7 +345,7 @@ Kantonalbank vom 28. Mai 1978 (teilrevidiert am 4. Juni 1989) aufgehoben.
 
 OS 54, 353.
 LS 171.1.
-3 LS 951.11.
+3 Nicht in LS.
 4 SR 952.0.
 5 In Kraft seit 1. Januar 1998 (OS 54, 416).
 6 Eingefügt durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005
@@ -368,7 +372,9 @@ Aufgehoben durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar
 2005.
 12 Fassung gemäss G vom 16. April 2007 (OS 62, 263; ABl 2007, 161). In Kraft
 seit 20. Mai 2007.
-
-1. 10. 07 - 58
+13 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 588; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
+1. 1. 11 - 71
 
 9
