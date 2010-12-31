@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101049/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -62,24 +62,19 @@ e
 
 un ou plusieurs particuliers.
 
-Art. 3
+Art. 3 [Teneur du 11. 6. 2009]
 Commission des améliorations foncières
-1 Le Grand Conseil nomme pour une période de fonction de quatre ans une Commission cantonale des
-
-améliorations foncières, qui est une instance de recours indépendante de l'administration comptant entre
-12 et 17 membres. Il en désigne également le président ou la présidente et le vice-président ou la viceprésidente.
-2 La Direction de l'économie publique nomme le ou la secrétaire de la commission et au besoin, un
-
-président ou une présidente extraordinaire.
+L'élection et l'organisation de la Commission des améliorations foncières sont régies par la loi du 11 juin
+2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1].
 2. Préparation du projet
 Art. 4
 Périmètre
-
 1 La superficie totale sur laquelle porte le projet constitue le périmètre.
 2 Le périmètre s'étend sur une superficie de terre dont les limites sont naturelles ou économiques, et
 
 comprend tous les immeubles qui sont nécessaires à la mise en œuvre rationnelle du projet ou qui en
 retirent un avantage.
+
 3 Pour la réalisation de mesures d'aménagement, d'autres zones peuvent être incluses dans le périmètre.
 
 Art. 5
@@ -135,11 +130,11 @@ Approbation
 
 leur opportunité et à l'intérêt public.
 Art. 11
-
 Collectivité de personnes en qualité d'organisme responsable
 1 Lorsque le projet est entrepris par une collectivité de personnes n'ayant pas encore constitué une
 
 corporation, les propriétaires constituent ensemble une collectivité de droit public sans personnalité
+
 juridique jusqu'à l'approbation du projet.
 2 Cette collectivité se substitue aux initiateurs ou initiatrices et prend les mesures nécessaires à
 
@@ -204,9 +199,9 @@ Autorisation obligatoire
 Le service compétent de la Direction de l'économie publique doit avoir donné son autorisation avant que
 ne commencent les travaux pour la réalisation d'un projet d'amélioration foncière ou forestière bénéficiant
 du soutien financier des pouvoirs publics.
-
 Art. 17
 Modifications ultérieures
+
 1 Les décisions portant sur une modification ultérieure essentielle du projet, notamment du périmètre, et
 
 des statuts requièrent l'approbation de la Direction de l'économie publique.
@@ -267,9 +262,9 @@ publique telle que l'émolument d'inscription au registre foncier ou l'impôt su
 
 l'imposition différée.
 Art. 23
-
 Obligation d'entretien
 Les propriétaires ont l'obligation
+
 a
 
 d'exploiter le sol ou la forêt améliorés conformément à leur affectation,
@@ -346,6 +341,7 @@ d'ordonner l'expropriation si une réduction supplémentaire n'est pas appropri�
 immeubles de quelques propriétaires sont nécessaires.
 
 Art. 28
+
 Nouvelle répartition, droit de préemption et transfert de la possession
 1 Les immeubles concernés par un remaniement parcellaire doivent faire l'objet d'une nouvelle répartition
 
@@ -408,8 +404,8 @@ améliorations foncières.
 
 supérieur en matière de procédure s'appliquent.
 Art. 33
-
 Qualité pour former opposition et pour recourir
+
 1 Ont qualité pour former opposition et pour recourir les propriétaires des immeubles ou d’autres titulaires
 
 de droits réels qui sont particulièrement atteints par le projet et peuvent faire valoir un intérêt digne de
@@ -450,6 +446,9 @@ Approuvée par le Département fédéral de justice et police le 21 novembre 199
 Appendice
 16.6.1997 L
 ROB 97–128; en vigueur dès le 1. 1. 1998
-Modification
+Modifications
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]

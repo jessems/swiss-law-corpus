@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101049/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -62,25 +62,20 @@ e
 
 eine oder mehrere Einzelpersonen.
 
-Art. 3
+Art. 3 [Fassung vom 11. 6. 2009]
 Bodenverbesserungskommission
-1 Der Grosse Rat wählt für eine Amtsdauer von vier Jahren eine kantonale
-
-Bodenverbesserungskommission von 12 bis 17 Mitgliedern als verwaltungsunabhängige
-Rechtsmittelinstanz. Er bezeichnet die Personen, welche das Präsidium und das Vizepräsidium
-innehaben.
-2 Die Volkswirtschaftsdirektion ernennt die Sekretärin oder den Sekretär der Kommission und bestimmt
-
-nötigenfalls eine ausserordentliche Präsidentin oder einen ausserordentlichen Präsidenten.
+Die Wahl der Mitglieder der Bodenverbesserungskommission sowie deren Organisation richten sich nach
+den Vorschriften des Gesetzes vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG [BSG 161.1]).
 2. Vorbereitung des Unternehmens
 Art. 4
 Beizugsgebiet
 1 Die gesamte in das Unternehmen einbezogene Fläche bildet das Beizugsgebiet (Perimeter).
-
 2 Das Beizugsgebiet erstreckt sich auf eine natürlich oder wirtschaftlich abgegrenzte Bodenfläche und
 
 umfasst alle Grundstücke, die für die zweckmässige Durchführung des Unternehmens nötig sind oder
 daraus Vorteile ziehen.
+
 3 Für die Realisierung raumplanerischer Anliegen können weitere Gebiete einbezogen werden.
 
 Art. 5
@@ -136,11 +131,11 @@ Genehmigung
 und im öffentlichen Interesse liegen.
 Art. 11
 Personengemeinschaft als Trägerin
-
 1 Bei gemeinschaftlichen Unternehmen, deren Trägerin nicht bereits eine Körperschaft bildet, entsteht
 
 nach der Annahme des Unternehmens bis zur Genehmigung eine sämtliche Beteiligten umfassende
 öffentlichrechtliche Gemeinschaft ohne Rechtspersönlichkeit.
+
 2 Diese Gemeinschaft tritt an die Stelle der Initiantinnen und Initianten des Unternehmens und trifft die zur
 
 Genehmigung und Durchführung des Unternehmens notwendigen Massnahmen.
@@ -208,7 +203,6 @@ Bewilligungspflicht
 Der Baubeginn bei einer mit öffentlichen Mitteln unterstützten Boden- oder Waldverbesserung bedarf der
 Bewilligung der zuständigen Stelle der Volkswirtschaftsdirektion.
 Art. 17
-
 Nachträgliche Änderungen
 1 Beschlüsse über nachträgliche wesentliche Änderungen des Unternehmens, insbesondere des
 
@@ -270,7 +264,6 @@ Handänderungssteuern, Grundbuchgebühren und dergleichen erhoben werden.
 
 Steueraufschub.
 Art. 23
-
 Unterhaltspflicht
 1 Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet,
 
@@ -351,6 +344,7 @@ Grundeigentümerinnen oder Grundeigentümer benötigt werden, die Enteignung anz
 
 Art. 28
 Neuzuteilung, Vorkaufsrecht und Besitzesübergang
+
 1 Von Zusammenlegungen betroffene Grundstücke sind zonengerecht, in der Regel wert- und
 
 funktionsentsprechend sowie nach betriebswirtschaftlichen Grundsätzen neu zuzuteilen.
@@ -410,11 +404,11 @@ Interessen betroffen sind. [Fassung vom 10. 4. 2008]
 2 Das gleiche Recht kommt den nach Bundesrecht oder Baugesetzgebung befugten Organisationen und
 
 Behörden zu.
-
 3 Absatz 1 gilt auch in Fällen, in denen die Vorschriften des Koordinationsgesetzes zur Anwendung
 
 gelangen.
 7. Ausführungs- und Schlussbestimmungen
+
 Art. 34
 Ausführungbestimmungen
 1 Der Regierungsrat kann mit Verordnung ergänzende Vorschriften betreffend Verfahren sowie Unterhalt,
@@ -450,3 +444,6 @@ BAG 97–128, in Kraft am 1. 1. 1998
 Änderungen
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011
