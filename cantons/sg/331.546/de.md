@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.546"
 title: "Regierungsbeschluss über den Vertrag zwischen der Klinik Stephanshorn, St.Gallen, und santésuisse - Die Schweizer Krankenversicherer betreffend stationäre Behandlungen auf der allgemeinen Abteilung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/73598/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14566"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 331.546
 
 Regierungsbeschluss
-zum Tarifvertrag zwischen der Klinik Stephanshorn und santésuisse
-– Die Schweizer Krankenversicherer betreffend stationäre
-Behandlungen auf der allgemeinen Abteilung
-vom 21. August 2007 1
+über den Vertrag zwischen der Klinik Stephanshorn, St.Gallen, und
+santésuisse – Die Schweizer Krankenversicherer betreffend
+stationäre Behandlungen auf der allgemeinen Abteilung
+vom 29. März 2011 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
@@ -23,28 +23,28 @@ Krankenversicherung vom 18. März 19942
 als Beschluss:
 
 Art. 1.
-1 Der zwischen der Klinik Stephanshorn und santésuisse – Die Schweizer
-Krankenversicherer abgeschlossene Tarifvertrag betreffend stationäre
-Behandlungen auf der allgemeinen Abteilung vom 28. Juni 20073 wird
+1 Der zwischen der Klinik Stephanshorn, St.Gallen, und santésuisse – Die
+Schweizer Krankenversicherer abgeschlossene Vertrag vom 23. Dezember
+2010 betreffend stationäre Behandlungen auf der allgemeinen Abteilung wird
 genehmigt.
 Art. 2.
-1 Der Regierungsbeschluss über die Festsetzung des Tarifs der Klinik
-Stephanshorn AG für stationäre, krankenversicherte Patientinnen und
-Patienten der allgemeinen Abteilung vom 4. Oktober 20054 wird aufgehoben.
+1 Der Regierungsbeschluss zum Tarifvertrag zwischen der Klinik
+Stephanshorn und santésuisse – Die Schweizer Krankenversicherer betreffend
+stationäre Behandlungen auf der allgemeinen Abteilung vom 21. August
+20073 wird aufgehoben.
 Art. 3.
-1 Dieser Beschluss wird ab 1. Juli 2007 angewendet.
+1 Dieser Beschluss wird ab 1. Januar 2011 angewendet.
 Art. 4.
-1 Gegen diesen Beschluss kann nach Art. 34 des Bundesgesetzes über das
-Bundesverwaltungsgericht vom 17. Juni 20055 Beschwerde an das
-Bundesverwaltungsgericht erhoben werden.
-Die Präsidentin der Regierung:
-lic. phil. Kathrin Hilber
+1 Gegen diesen Beschluss kann nach Art. 53 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19944 Beschwerde beim
+Bundesverwaltungsgericht geführt werden.
+Der Präsident der Regierung:
+Willi Haag
 Der Staatssekretär:
-lic. iur. Martin Gehrer
+Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 3. September 2007, ABl 2007, 2583; in
-Vollzug ab 1. Juli 2007.
+1 Im Amtsblatt veröffentlicht am 11. April 2011, ABl 2011, 1015; in
+Vollzug ab 1. Januar2011.
 2 SR 832.10.
-3 ABl 2007.
-4 nGS 40–73 (sGS 331.546).
-5 SR 173.32.
+3 nGS 42–118 (sGS 331.546).
+4 SR 832.10.
