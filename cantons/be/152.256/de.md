@@ -3,88 +3,83 @@ jurisdiction: "BE"
 number: "152.256"
 title: "Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen"
 lang: "de"
-version: "1999-09-01"
-source: "https://www.lexfind.ch/tolv/126476/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/242774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22622"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-152.256
-2. Juli 1980
+Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen
 
-Verordnung
-über die Taggelder und Reiseentschädigungen der Mitglieder
-staatlicher Kommissionen
+vom 02.07.1980 (Stand 01.01.2011)
+
 Der Regierungsrat des Kantons Bern,
+
 auf Antrag der Finanzdirektion,
+
 beschliesst:
-Art. 1
-1 Diese Verordnung regelt die Taggelder und Reiseentschädigungen der Mitglieder staatlicher
 
-Kommissionen, soweit hierfür nicht besondere Vorschriften bestehen.
-2 Als staatliche Kommissionen gelten solche, die auf gesetzlichen Bestimmungen beruhen oder vom
+###### Art. 1
 
-Regierungsrat eingesetzt worden sind.
-Art. 2 [Fassung vom 4. 12. 1991]
-1 Anspruch auf Entschädigungen und ein Taggeld nach dieser Verordnung haben die von der
+<sup>1</sup> Diese Verordnung regelt die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen, soweit hierfür nicht besondere Vorschriften bestehen.
 
-Wahlbehörde bezeichneten Kommissionsmitglieder sowie die Sekretäre bzw. Protokollführer.
-2 Keinen Anspruch auf ein Taggeld haben Kommissionsmitglieder sowie Sekretäre bzw. Protokollführer,
+<sup>2</sup> Als staatliche Kommissionen gelten solche, die auf gesetzlichen Bestimmungen beruhen oder vom Regierungsrat eingesetzt worden sind.
 
-die vom Staat besoldet werden.
-3 Die Mitglieder von Arbeits- und Projektgruppen werden nach den Bestimmungen der Verordnung über
+###### Art. 2 \*
 
-die Dienst- und Besoldungsverhältnisse des Personals der bernischen Staatsverwaltung [Aufgehoben, jetzt
-Personalverordnung vom 18. 5. 2005; BSG 153.011.1] entschädigt. [Entspricht dem bisherigen Absatz 2,
-Fassung vom 21. 12. 1988]
+<sup>1</sup> Anspruch auf Entschädigungen und ein Taggeld nach dieser Verordnung haben die von der Wahlbehörde bezeichneten Kommissionsmitglieder sowie die Sekretäre bzw. Protokollführer.
 
-Art. 3
-1 Das Taggeld beträgt: [Absatz 1Fassung vom 9. 6. 1999]
+<sup>2</sup> Keinen Anspruch auf ein Taggeld haben Kommissionsmitglieder sowie Sekretäre bzw. Protokollführer, die vom Staat besoldet werden.
 
-a
-b
+<sup>3</sup> Die Mitglieder von Arbeits- und Projektgruppen werden nach den Bestimmungen der Verordnung über die Dienst- und Besoldungsverhältnisse des Personals der bernischen Staatsverwaltung[^1] entschädigt.
 
-Fr.
-für den halben Tag oder bei einer Sitzungsdauer bis 60.–
-zu 4 Stunden
-für den ganzen Tag oder bei einer Sitzungsdauer von 90.–
-mehr als 4 Stunden
+###### Art. 3
 
-2 Mit dem Taggeld sind allfällige Auslagen für Hauptmahlzeiten oder Zwischenverpflegungen abgegolten.
+<sup>1</sup> Das Taggeld beträgt:[^2] \*
 
-Werden anlässlich von Sitzungen oder Besichtigungen in staatseigenen Betrieben, Heimen und Anstalten
-Mahlzeiten eingenommen, sind diese durch die Kommissionsmitglieder zu bezahlen. Massgebend ist der
-jeweils durch den Regierungsrat festgelegte Mahlzeitenpreis der 1. Kategorie. [Fassung vom 21. 12. 1988]
-3 Kommissionsmitglieder, die als Arbeitnehmer im Stunden- oder Taglohn nach Arbeitsvertragsrecht
+- a für den halben Tag oder bei einer Sitzungsdauer bis zu 4 Stunden: CHF 70.–
+- b für den ganzen Tag oder bei einer Sitzungsdauer von mehr als 4 Stunden: CHF 110.–
 
-angestellt sind, haben Anspruch auf eine zusätzliche Entschädigung im Umfang des nachgewiesenen
-Verdienstausfalles.
-Art. 4 [Fassung vom 21. 12. 1988]
-Für das Übernachten mit Frühstück erfolgt die Entschädigung nach den einschlägigen Bestimmungen der
-Verordnung über die Dienst- und Besoldungsverhältnisse des Personals der bernischen Staatsverwaltung
-[Aufgehoben, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1] .
-Art. 5 [Fassung vom 21. 12. 1988]
-Als Reiseentschädigung wird der Betrag ausgerichtet, der den Billettkosten 1. Klasse entspricht. Sofern
-vom Wohnort bzw. Dienstort des Kommissionsmitgliedes zum Sitzungsort kein öffentliches Transportmittel
-zur Verfügung steht, wird für die Benützung privater Motorfahrzeuge eine Kilometerentschädigung
-ausgerichtet, die dem jeweils gültigen Höchstansatz der vom Regierungsrat festgesetzten
-Kilometerentschädigungen für Dienstfahrten mit privaten Motorfahrzeugen entspricht.
+<sup>2</sup> Mit dem Taggeld sind allfällige Auslagen für Hauptmahlzeiten oder Zwischenverpflegungen abgegolten. Werden anlässlich von Sitzungen oder Besichtigungen in staatseigenen Betrieben, Heimen und Anstalten Mahlzeiten eingenommen, sind diese durch die Kommissionsmitglieder zu bezahlen. Massgebend ist der jeweils durch den Regierungsrat festgelegte Mahlzeitenpreis der 1. Kategorie. \*
 
-Art. 6
-Diese Verordnung tritt auf den 1. Januar 1981 in Kraft. Auf diesen Zeitpunkt wird die Verordnung vom 22.
-April 1969 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen
-aufgehoben.
-Bern, 2. Juli 1980
-Im Namen des Regierungsrates
-Der Präsident: Favre
-Der Staatsschreiber: Josi
-Anhang
-2.7.1980 V
-GS 1980/132, in Kraft am 1. 1. 1981
-Änderungen
-21.12.1988 V
-GS 1988/323, in Kraft am 1. 1. 1989
-4.12.1991 V
-GS 1991/268, in Kraft am 1. 1. 1992
-9.6.1999 V
-BAG 99–67, in Kraft am 1. 9. 1999
+<sup>3</sup> Kommissionsmitglieder, die als Arbeitnehmer im Stunden- oder Taglohn nach Arbeitsvertragsrecht angestellt sind, haben Anspruch auf eine zusätzliche Entschädigung im Umfang des nachgewiesenen Verdienstausfalles.
+
+###### Art. 4 \*
+
+<sup>1</sup> Für das Übernachten mit Frühstück erfolgt die Entschädigung nach den einschlägigen Bestimmungen der Verordnung über die Dienst- und Besoldungsverhältnisse des Personals der bernischen Staatsverwaltung[^3].
+
+###### Art. 5 \*
+
+<sup>1</sup> Als Reiseentschädigung wird der Betrag ausgerichtet, der den Billettkosten 1. Klasse entspricht. Sofern vom Wohnort bzw. Dienstort des Kommissionsmitgliedes zum Sitzungsort kein öffentliches Transportmittel zur Verfügung steht, wird für die Benützung privater Motorfahrzeuge eine Kilometerentschädigung ausgerichtet, die dem jeweils gültigen Höchstansatz der vom Regierungsrat festgesetzten Kilometerentschädigungen für Dienstfahrten mit privaten Motorfahrzeugen entspricht.
+
+###### Art. 6
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1981 in Kraft. Auf diesen Zeitpunkt wird die Verordnung vom 22. April 1969 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen aufgehoben.
+
+Bern, 2. Juli 1980 Im Namen des Regierungsrates Der Präsident: Favre Der Staatsschreiber: Josi
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 02.07.1980 | 01.01.1981 | Erlass | Erstfassung | 1980 d 132 \| f 132 |
+| 21.12.1988 | 01.01.1989 | Art. 3 Abs. 2 | geändert | 1988 d 323 \| f 334 |
+| 21.12.1988 | 01.01.1989 | Art. 4 | geändert | 1988 d 323 \| f 334 |
+| 21.12.1988 | 01.01.1989 | Art. 5 | geändert | 1988 d 323 \| f 334 |
+| 04.12.1991 | 01.01.1992 | Art. 2 | geändert | 1991 d 268 \| f 282 |
+| 17.11.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | 10-103 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.07.1980 | 01.01.1981 | Erstfassung | 1980 d 132 \| f 132 |
+| Art. 2 | 04.12.1991 | 01.01.1992 | geändert | 1991 d 268 \| f 282 |
+| Art. 3 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 10-103 |
+| Art. 3 Abs. 2 | 21.12.1988 | 01.01.1989 | geändert | 1988 d 323 \| f 334 |
+| Art. 4 | 21.12.1988 | 01.01.1989 | geändert | 1988 d 323 \| f 334 |
+| Art. 5 | 21.12.1988 | 01.01.1989 | geändert | 1988 d 323 \| f 334 |
+
+[^1]: Aufgehoben, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1
+[^2]: Absatz 1Fassung vom 17. 11. 2010
+[^3]: Aufgehoben, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1
