@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.32"
 title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/20347/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
@@ -27,44 +27,51 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 Arrête :
 Art. 1
 En général
-1 Une Commission consultative de libération conditionnelle et d’examen
-de la dangerosité (ci-après : la Commission) est instituée. Ses membres et
-les membres suppléants sont nommés par le Conseil d’Etat pour une
-période de quatre ans.
+1 Une Commission consultative de libération conditionnelle et d’examen de
+la dangerosité (ci-après : la Commission) est instituée. Ses membres et les
+membres suppléants sont nommés par le Conseil d’Etat pour une période de
+quatre ans.
 2 La Commission relève de la Direction de la sécurité et de la justice.
 Art. 2
+
 Composition
+
 1 La Commission est composée :
+
 a) d’un ou d'une juge cantonal-e, qui la préside ;
-b) du procureur ou de la procureure général-e, qui peut déléguer un
-substitut ou une substitute ;
+b) du procureur ou de la procureure général-e, qui peut déléguer un ou une
+procureur-e ;
 c) d’un président ou d'une présidente de tribunal d’arrondissement ;
 d) du directeur ou de la directrice des Etablissements de Bellechasse, qui
 peut déléguer un adjoint ou une adjointe ;
 e) du ou de la chef-fe du Service de probation, qui peut déléguer un
 adjoint ou une adjointe ;
+f) d’un ou d'une médecin psychiatre, qui dispose d’une suppléance ;
+
 1
 
 Libération conditionnelle, Commission consultative – O
 
 340.32
 
-f) d’un ou d'une médecin psychiatre, qui dispose d’une suppléance ;
 g) d’un ou d'une psychologue-psychothérapeute, qui dispose d’une
 suppléance.
-2 Elle peut constituer une sous-commission pour l’examen de la
-dangerosité de la personne condamnée dans le cas prévu à l’article 3 al. 2.
+2 Elle peut constituer une sous-commission pour l’examen de la dangerosité
+de la personne condamnée dans le cas prévu à l’article 3 al. 2.
 3 Le ou la chef-fe du Service de l’application des sanctions pénales et des
 prisons assiste aux séances avec voix consultative.
 4 Le secrétariat est assuré par le Service de l’application des sanctions
 pénales et des prisons.
 Art. 3
+
 Tâches
+
 1 La Commission donne son avis au Service de l’application des sanctions
+
 pénales et des prisons :
 a) avant que celui-ci ne décide de la libération conditionnelle de la
-personne condamnée à une peine (art. 86 CP) de plus de deux ans, à
-une mesure thérapeutique institutionnelle (art. 62 al. 1 et 62d CP) ou à
+personne condamnée à une peine (art. 86 CP) de plus de deux ans, à une
+mesure thérapeutique institutionnelle (art. 62 al. 1 et 62d CP) ou à
 l’internement (art. 64a al. 1 et 64b CP) ;
 b) avant que celui-ci ne décide de la levée d’une mesure thérapeutique
 institutionnelle (art. 62c al. 1 et 62d CP).
@@ -72,29 +79,36 @@ institutionnelle (art. 62c al. 1 et 62d CP).
 est question d’un placement dans un établissement d’exécution des peines
 ouvert ou de l’octroi d’allégements dans l’exécution (art. 75a al. 1 CP).
 Art. 4
+
 Fonctionnement
-1 La Commission se réunit autant de fois que nécessaire, mais au moins
-une fois par trimestre.
-2 La Commission, ou une délégation de celle-ci, entend les personnes
+
+1 La Commission se réunit autant de fois que nécessaire, mais au moins une
+
+fois par trimestre.
+La Commission, ou une délégation de celle-ci, entend les personnes
 condamnées si elle l’estime opportun.
-3 Les membres de la Commission ont le droit de visiter et d’interroger,
-dans les établissements et les prisons, les personnes condamnées dont le
-cas est à l’examen.
+3 Les membres de la Commission ont le droit de visiter et d’interroger, dans
+les établissements et les prisons, les personnes condamnées dont le cas est à
+l’examen.
 4 La Commission prend ses décisions en séance. Toutefois, en cas
 d’urgence, elle peut se prononcer par voie de circulation.
+2
+
 Art. 5
+
 Abrogation
+
 L’arrêté du 27 janvier 1975 concernant la Commission consultative de
 libération conditionnelle (RSF 340.32) est abrogé.
+Art. 6
 
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2007.
 2
 
 Libération conditionnelle, Commission consultative – O
 
 340.32
-
-Art. 6
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 3
