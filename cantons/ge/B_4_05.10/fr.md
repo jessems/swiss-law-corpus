@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2010-08-15"
-source: "https://www.lexfind.ch/tolv/169769/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ b) le service communication et information, qui comprend :
 c) la direction des affaires juridiques, qui comprend :
 1° le service de la législation,
 2° la section des recours au Conseil d’Etat,
-3° le greffe de la Cour d’appel de la magistrature;
+3° le greffe de la Cour d’appel du pouvoir judiciaire (7);
 d) le service administratif du Conseil d’Etat;
 e) le service du protocole;
 f) les attachés aux questions fédérales.
@@ -59,16 +59,17 @@ b) le préposé à la protection des données et à la transparence.
 Art. 3 Finances (DF)
 1 Le département des finances comprend :
 a) le secrétariat général, qui comprend :
-1° le contrôle interne,
-2° les finances,
-3° les ressources humaines,
-4° la logistique,
-5° les systèmes d’information;
+1° la direction supports et organisation qui comprend :
+– les finances,
+– les ressources humaines,
+– la logistique,
+– les systèmes d’information,
+2° le contrôle interne; (4)
 b) la direction générale des finances de l'Etat, qui comprend :
-1° la direction de la comptabilité générale de l'Etat de Genève,
+1° la direction finance et comptabilité de l'Etat de Genève,
 2° la direction de la trésorerie générale de l'Etat de Genève,
 3° la direction du budget de l'Etat de Genève,
-4° la centrale commune d'achats;
+4° la direction de la centrale commune d'achats; (4)
 c) la direction générale de l'administration fiscale cantonale, qui comprend :
 1° la direction des personnes morales, des titres et de l'immobilier,
 2° la direction des personnes physiques,
@@ -107,9 +108,9 @@ b) le secrétariat général, qui comprend :
 5° la logistique, qui comprend :
 – le service technique,
 – le service de la restauration scolaire,
+
 6° le service de la recherche en éducation,
 7° le service cantonal de la culture,
-
 8° le service Le Point,
 9° le service de l'enseignement privé,
 10° la coordination du sport;
@@ -191,7 +192,8 @@ g) l’office de l’environnement, qui comprend : (3)
 3° le service de protection de l'air,
 4° le service de protection contre le bruit et les rayonnements non ionisants,
 5° le service de l'énergie,
-6° le service d'intervention environnementale;
+6° le service de l'environnement des entreprises, (5)
+7° le service de toxicologie de l'environnement bâti; (6)
 h) l'office des droits humains, qui comprend :
 1° le service pour la promotion de l'égalité entre homme et femme,
 2° le bureau de l'intégration des étrangers,
@@ -211,27 +213,24 @@ g) le Club suisse de la presse;
 h) les corps de musique d'Elite et de Landwehr;
 i) (1)
 3 (1)
+
 4 Le département assure le secrétariat des organismes suivants :
 a) la commission d'évaluation de la dangerosité;
 b) (1)
-
 Art. 6 Constructions et technologies de l’information (DCTI)
 1 Le département des constructions et des technologies de l'information comprend :
 a) le secrétariat général, qui comprend :
-1° la direction support, qui comprend :
-– les finances,
-– les ressources humaines,
-– la logistique,
-– l'organisation et les systèmes d'information,
-2° la gestion des risques et le contrôle interne; (3)
-b) l’office des autorisations de construire, qui comprend :
-1° la direction technique, qui comprend :
-– le service de la police du feu,
-– le service d’inspection des chantiers,
-2° la direction administrative, qui comprend :
-– le service juridique,
-3° le service de toxicologie de l’environnement bâti,
-4° les services région; (3)
+1° les finances,
+2° les ressources humaines,
+3° la logistique,
+4° l'organisation et les systèmes d'information,
+5° la gestion des risques et le contrôle interne; (6)
+b) l'office de l'urbanisme, qui comprend :
+1° la direction de la planification directrice cantonale et régionale,
+2° la direction de la planification directrice localisée et mise en œuvre des grands projets,
+3° la direction des plans d'affectation et requêtes,
+4° la direction du projet Praille – Acacias – Vernets (PAV),
+5° la direction des autorisations de construire; (6)
 c) l’office du logement, qui comprend :
 1° le service immobilier,
 2° le service des locataires,
@@ -251,11 +250,9 @@ f) l'office du génie civil, qui comprend :
 1° la direction opérationnelle et des grands projets, (3)
 2° la direction des ponts et chaussées, (3)
 3° la direction de la voirie cantonale;
-g) la direction générale de l'aménagement du territoire, qui comprend :
-1° la direction de la planification directrice cantonale et régionale, (3)
-2° la direction de la planification directrice localisée et mise en œuvre des grands projets, (3)
-3° la direction des plans d’affectation et requêtes, (3)
-4° la direction du projet Praille – Acacias – Vernets (PAV); (3)
+g) la direction générale des investissements, qui comprend :
+1° la direction de la comptabilité des investissements et des immobilisations,
+2° la direction de la planification, du budget et du contrôle financier des investissements; (6)
 h) le centre des technologies de l'information, qui comprend :
 1° la direction pôle client,
 2° la direction du centre de solutions,
@@ -315,9 +312,9 @@ b) la direction générale de l'action sociale, qui comprend :
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
 1° le service de l'office régional de placement,
-
 2° le service des mesures pour l'emploi,
 3° le service des employeurs, (3)
+
 4° le service des emplois de solidarité,
 5° le service de la caisse cantonale genevoise de chômage;
 d) l'office cantonal de l'inspection et des relations du travail, qui comprend :
@@ -405,6 +402,16 @@ Entrée en vigueur
 15.08.2010
 08.07.2010
 
+01.12.2010
+07.12.2010
+22.12.2010
+01.01.2011
+
+09.12.2010
+16.12.2010
+01.01.2011
+01.01.2011
+
 Modifications :
 1. n.t. : 2/1a 1°;
 a. : 3/2b, 4/3, 5/2b, 5/2c, 5/2i, 5/3, 5/4b, 6/2, 9/3b
@@ -412,3 +419,7 @@ a. : 3/2b, 4/3, 5/2b, 5/2c, 5/2i, 5/3, 5/4b, 6/2, 9/3b
 3. n. : 6/1g 4°;
 n.t. : 2, 5/1g phr. 1, 6/1a 2°, 6/1b, 6/1c, 6/1f 1°, 6/1f 2°, 6/1g 1°, 6/1g 2°, 6/1g 3°, 7/1b 4°, 8/1a 4°, 8/1c 3°, 8/1d 2°, 9/1c 3°, 9/1c 4°, 9/2;
 a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
+4. n.t. : 3/1a, 3/1b
+5. n.t. : 5/1g 6°
+6. n. : 5/1g 7°; n.t. : 6/1a, 6/1b, 6/1g
+7. n.t. : rectification selon 7C/1, B 2 05 (2/1c 3°)
