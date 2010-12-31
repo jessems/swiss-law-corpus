@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Wettbewerbsbeschränkungen
 251
 
 (Kartellgesetz, KG)
-vom 6. Oktober 1995 (Stand am 1. Januar 2009)
+vom 6. Oktober 1995 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27 Absatz 1, 961, 97 Absatz 2 und 1222
@@ -59,12 +59,12 @@ Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS 1 3].
 SR 101
 4
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 5
 BBl 1995 I 468
 6
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 1
 
@@ -124,14 +124,14 @@ die Fusion von zwei oder mehr bisher voneinander unabhängigen Unternehmen;
 b.
 
 jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der
-Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen
-unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige Unternehmen oder Teile von solchen erlangen.
+Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige
+Unternehmen oder Teile von solchen erlangen.
 
 Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 SR 942.20
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 251
 
@@ -147,9 +147,9 @@ Unzulässige Wettbewerbsabreden
 
 tungen erheblich beeinträchtigen und sich nicht durch Gründe der wirtschaftlichen
 Effizienz rechtfertigen lassen, sowie Abreden, die zur Beseitigung wirksamen Wettbewerbs führen, sind unzulässig.
-2 Wettbewerbsabreden sind durch Gründe der wirtschaftlichen Effizienz gerechtfer-
+2 Wettbewerbsabreden sind durch Gründe der wirtschaftlichen Effizienz gerecht-
 
-tigt, wenn sie:
+fertigt, wenn sie:
 a.
 
 notwendig sind, um die Herstellungs- oder Vertriebskosten zu senken, Produkte oder Produktionsverfahren zu verbessern, die Forschung oder die
@@ -200,7 +200,7 @@ b.
 Abreden über die Spezialisierung und Rationalisierung, einschliesslich diesbezügliche Abreden über den Gebrauch von Kalkulationshilfen;
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 3
 
@@ -272,7 +272,7 @@ f.
 die an den Abschluss von Verträgen gekoppelte Bedingung, dass die Vertragspartner zusätzliche Leistungen annehmen oder erbringen.
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 251
 
@@ -307,7 +307,7 @@ b.
 mindestens zwei der beteiligten Unternehmen einen Umsatz in der Schweiz
 von je mindestens 100 Millionen Franken erzielten.
 
-2 ...12
+2 …12
 3 Bei Versicherungsgesellschaften treten an die Stelle des Umsatzes die jährlichen
 
 Bruttoprämieneinnahmen, bei Banken und übrigen Finanzintermediären die Bruttoerträge, sofern sie den Rechnungslegungsvorschriften gemäss dem Bankengesetz
@@ -336,10 +336,10 @@ für die Meldepflicht von Unternehmenszusammenschlüssen in einzelnen
 Wirtschaftszweigen besondere Voraussetzungen schaffen.
 
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 SR 952.0
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 5
 
@@ -395,29 +395,26 @@ Ansprüche aus Wettbewerbsbehinderung
 
 durch eine unzulässige Wettbewerbsbeschränkung in der Aufnahme oder
 Ausübung des Wettbewerbs behindert wird, hat Anspruch auf:
+a.
 
 15
 16
-17
 
 6
 
-a.
-
 Beseitigung oder Unterlassung der Behinderung;
-
-b.
-
-Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts17;
 
 SR 952.0
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-SR 220
+in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 251
 
 Kartellgesetz
+
+b.
+
+Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts17;
 
 c.
 
@@ -448,17 +445,7 @@ b.
 der oder die Verursacher der Wettbewerbsbehinderung mit dem Behinderten
 marktgerechte oder branchenübliche Verträge abzuschliessen haben.
 
-Art. 14
-
-Gerichtsstand
-
-1 Die Kantone bezeichnen für Klagen aufgrund einer Wettbewerbsbeschränkung ein
-
-Gericht, welches für das Kantonsgebiet als einzige kantonale Instanz entscheidet. Es
-beurteilt auch andere zivilrechtliche Ansprüche, wenn sie gleichzeitig mit der Klage
-geltend gemacht werden und mit ihr sachlich zusammenhängen.
-2 ...18
-
+Art. 1418
 Art. 15
 
 Beurteilung der Zulässigkeit einer Wettbewerbsbeschränkung
@@ -471,43 +458,23 @@ in einem zivilrechtlichen Verfahren die Zulässigkeit einer Wettbewerbsbeschrän
 
 Verwirklichung überwiegender öffentlicher Interessen notwendig, so entscheidet der
 Bundesrat.
-Art. 16
+Art. 16 und 1719
 
-Wahrung von Geschäftsgeheimnissen
-
-1 In
-
-Streitigkeiten über Wettbewerbsbeschränkungen sind die Fabrikations- und
-Geschäftsgeheimnisse der Parteien zu wahren.
-
-2 Beweismittel, durch die solche Geheimnisse offenbart werden können, dürfen der
-
-Gegenpartei nur so weit zugänglich gemacht werden, als dies mit der Wahrung der
-Geheimnisse vereinbar ist.
-
+17
 18
+19
 
-Aufgehoben durch Anhang Ziff. 15 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
+SR 220
+Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 7
 
 251
 
 Kartelle
-
-Art. 17
-
-Vorsorgliche Massnahmen
-
-1 Zum Schutze von Ansprüchen, die aufgrund einer Wettbewerbsbeschränkung ent-
-
-stehen, kann das Gericht auf Antrag einer Partei die notwendigen vorsorglichen
-Massnahmen anordnen.
-2 Auf
-
-vorsorgliche Massnahmen sind die Artikel 28c–28f des Schweizerischen
-Zivilgesetzbuches19 sinngemäss anwendbar.
 
 4. Kapitel: Verwaltungsrechtliches Verfahren
 1. Abschnitt: Wettbewerbsbehörden
@@ -551,22 +518,6 @@ besondere die Einzelheiten der Organisation, namentlich die Zuständigkeiten des
 Präsidiums, der einzelnen Kammern und der Gesamtkommission.
 2 Das Geschäftsreglement bedarf der Genehmigung durch den Bundesrat.
 
-19
-20
-21
-
-8
-
-SR 210
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
-
-251
-
-Kartellgesetz
-
 Art. 21
 
 Beschlussfassung
@@ -578,6 +529,21 @@ anwesend sind.
 2 Sie fassen ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder;
 
 bei Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
+
+20
+21
+
+8
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
+(AS 2004 1385; BBl 2002 2022 5506).
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
+(AS 2004 1385; BBl 2002 2022 5506).
+
+251
+
+Kartellgesetz
+
 Art. 22
 
 Ausstand von Kommissionsmitgliedern
@@ -627,6 +593,7 @@ geben, die er für die Erfüllung seiner Aufgaben benötigt.
 4 Die Veröffentlichungen der Wettbewerbsbehörden dürfen keine Geschäftsgeheim-
 
 nisse preisgeben.
+
 22
 
 SR 172.021
@@ -697,7 +664,7 @@ gung über die zu treffenden Massnahmen oder die Genehmigung einer einvernehmlic
 10
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 251
 
@@ -754,9 +721,9 @@ bewilligt.
 25
 
 Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 11
 
@@ -817,9 +784,9 @@ seit Eingang des Antrages.
 12
 
 Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 251
 
@@ -885,8 +852,8 @@ Art. 39
 
 Grundsatz
 
-Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes28
-vom 20. Dezember 1968 anwendbar, soweit dieses Gesetz nicht davon abweicht.
+Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom
+20. Dezember 196828 anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
 28
 
@@ -952,11 +919,11 @@ werden; Artikel 44 ist anwendbar.
 
 SR 172.021
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 SR 273
 SR 313.0
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 SR 0.748.127.192.68
 
 251
@@ -1011,20 +978,13 @@ Empfehlungen an Behörden
 2 Sie kann den Behörden Empfehlungen zur Förderung von wirksamem Wettbewerb
 
 unterbreiten, insbesondere hinsichtlich der Schaffung und Handhabung wirtschaftsrechtlicher Vorschriften.
-Art. 46
-
-Stellungnahmen
-
-1 Entwürfe von wirtschaftsrechtlichen Erlassen des Bundes oder andern Bundes-
-
-erlassen, die den Wettbewerb beeinflussen können, sind dem Sekretariat vorzulegen.
 
 35
 36
 
 SR 172.021
 Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 15
 
@@ -1032,6 +992,13 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Kartelle
 
+Art. 46
+
+Stellungnahmen
+
+1 Entwürfe von wirtschaftsrechtlichen Erlassen des Bundes oder andern Bundes-
+
+erlassen, die den Wettbewerb beeinflussen können, sind dem Sekretariat vorzulegen.
 Es prüft diese auf Wettbewerbsverfälschungen oder übermässige Wettbewerbsbeschränkungen hin.
 2 Die Wettbewerbskommission nimmt im Vernehmlassungsverfahren Stellung zu
 
@@ -1045,7 +1012,7 @@ Gutachten
 
 bewerbsfragen von grundsätzlicher Bedeutung. Sie kann das Sekretariat in Fällen
 von untergeordneter Bedeutung beauftragen, an ihrer Stelle Gutachten zu erstatten.
-2 ...37
+2 …37
 
 Art. 48
 
@@ -1077,24 +1044,24 @@ Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 4 beteiligt ist oder sich nach Artikel 7 unzulässig verhält, wird mit einem Betrag bis
 zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten
 Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst
-sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu berücksichtigen.
-37
+sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mut37
 38
 39
 
 16
 
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 Ursprünglich vor Art. 50.
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses
-Erlasses.
+(AS 2004 1385; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses Erlasses.
 
 251
 
 Kartellgesetz
 
+massliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu
+berücksichtigen.
 2 Wenn das Unternehmen an der Aufdeckung und der Beseitigung der Wettbewerbs-
 
 beschränkung mitwirkt, kann auf eine Belastung ganz oder teilweise verzichtet
@@ -1147,11 +1114,10 @@ Andere Verstösse
 Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von
 Urkunden nicht oder nicht richtig erfüllt, wird mit einem Betrag bis zu 100 000
 Franken belastet.
-
 40
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 17
 
@@ -1214,11 +1180,11 @@ bestraft.
 18
 
 Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 
 251
 
@@ -1333,7 +1299,7 @@ Referendum und Inkrafttreten
 20
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
+(AS 2004 1385; BBl 2002 2022 5506).
 [AS 1986 874, 1992 288 Anhang Ziff. 12]
 [AS 1986 874, 1992 288 Anhang Ziff. 12]
 
@@ -1345,7 +1311,7 @@ Schlussbestimmung zur Änderung vom 20. Juni 200348
 Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49a gemeldet oder aufgelöst, so entfällt eine Belastung nach
 dieser Bestimmung.
 Datum des Inkrafttretens:
-Artikel 18-25 am 1. Februar 199649
+Artikel 18–25 am 1. Februar 199649
 alle übrigen Bestimmungen am 1. Juli 199650
 
 48
@@ -1353,7 +1319,7 @@ alle übrigen Bestimmungen am 1. Juli 199650
 50
 
 AS 2004 1385; BBl 2002 2022 5506
-BRB vom 24. Jan. 1996 (AS 1996 562)
+BRB vom 24. Jan. 1996
 V vom 17. Juni 1996 (AS 1996 1805)
 
 21
@@ -1365,58 +1331,10 @@ Kartelle
 Anhang
 
 Änderung von Bundesgesetzen
-1. Verwaltungsorganisationsgesetz vom 19. September 197851
-Art. 58 Abs. 1 Bst. D
-D. Administrativ zugeordnete Ämter und Dienste
-Der Bundeskanzlei und den Departementen sind folgende Ämter und Dienste administrativ zugeordnet:
-Einfügen:
-…
+…51
 
-2. Verwaltungsverfahrensgesetz vom 20. Dezember 196852
-Art. 14 Abs. 1 Bst. d und Abs. 2
-…
-
-3. Preisüberwachungsgesetz vom 20. Dezember 198553
-In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum
-7. Abschnitt wird der Begriff «Kartellkommission» durch den Begriff … ersetzt.
-Art. 2
-…
-Art. 6 erster Satz
-…
-Art. 14 Abs. 1 erster Satz
-…
 51
-
-52
-53
 
 22
 
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
-1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
-Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
-Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1.
-AS 1997 2022 Art. 63]
-SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Kartellgesetz
-
-251
-
-Art. 15 Abs. 1
-…
-Art. 16
-…
-Art. 17 erster Satz
-…
-Art. 20 erster Halbsatz
-…
-
-23
-
-251
-
-24
-
-Kartelle
+Die Änderungen können unter AS 1996 546 konsultiert werden.
