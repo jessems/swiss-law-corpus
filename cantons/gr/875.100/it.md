@@ -1,160 +1,83 @@
 ---
 jurisdiction: "GR"
 number: "875.100"
-title: "Ausführungsverordnung zum Bundesgesetz über die Luftfahrt (Luftfahrtgesetz) vom 21. Dezember 1948"
+title: "Kantonale Luftfahrtverordnung"
 lang: "it"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/40691/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/263443/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7841"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-875.100
+Ordinanza cantonale sulla navigazione aerea (OCNA)
 
-Ordinanza di attuazione della legge federale sulla
-navigazione aerea (LNA) del 21 dicembre 1948 1)
-emanata dal Gran Consiglio il 18 novembre 1950 2)
-in virtù dell'art. 15 cpv. 3 della Costituzione cantonale 3)
+del 16 novembre 2010 (stato 1 gennaio 2011)
 
-I.
+emanata dal Governo il 16 novembre 2010
 
-Regolamento delle competenze
+visto l'art. 45 cpv. 1 della Costituzione cantonale[^1]
 
-Art. 1
-Se singole incombenze di vigilanza vengono delegate a organi cantonali o Vigilanza
-ad autorità comunali ai sensi dell'articolo 4 della legge federale, il
-Governo ne stabilisce la competenza.
-Art. 2
-La sovrastanza comunale è l'autorità locale nel senso della legge federale Autorità locale
-sulla navigazione aerea e della relativa ordinanza federale d'esecuzione. 4)
-Verificandosi circostanze particolari, le funzioni dell'autorità locale
-possono essere affidate al competente posto di polizia.
-Art. 3
-Il Governo è competente quando la legge federale o l'ordinanza federale Competenza del
-d'esecuzione prevedono il parere del Governo cantonale o quando spetta Governo
-ad esso il diritto di ricorso. Esso può delegare questa competenza a un
-dipartimento. 5)
-Art. 4
-L'ufficio di circolo è competente a collaborare all'inchiesta amministrativa Inchiesta amministrativa sugli
-sugli incidenti aerei.
-incidenti aerei
+# 1. Disposizioni generali
 
-1) RS 748.0
-2) M 3 ott. 1950, 250; PGC 1950 224; approvata dal Consiglio Federale il 19 feb.
+###### Art. 1 Oggetto
 
-1951
-3) La nuova Costituzione non contiene una corrispondente norma di delega (cfr.
+<sup>1</sup> La presente ordinanza disciplina, fatto salvo il diritto federale, la competenza delle autorità cantonali nel settore della legislazione federale in materia di navigazione aerea.
 
-art. 103 cpv. 1 e 2 Cost. cant.); CSC 110.100
-4) Abrogata e sostituita dall'ordinanza del Consiglio Federale sulla navigazione
+###### Art. 2 Dipartimento competente
 
-aerea, RS 748.01
-5) Per affari della navigazione aerea è competente il DCTF
+<sup>1</sup> Il Dipartimento infrastrutture, energia e mobilità (di seguito: Dipartimento) è il Dipartimento competente nel settore dell'aviazione civile.
 
-1.7.2007
+<sup>2</sup> Il Dipartimento coordina a livello cantonale le procedure di concessione e di autorizzazione conformemente al diritto sulla navigazione aerea.
 
-1
+# 2. Competenze
 
-875.100
+###### Art. 3 Governo
 
-Competenza del
-Dipartimento di
-giustizia e polizia
+<sup>1</sup> Il Governo è competente per:
 
-Ordinanza sulla navigazione aerea
+- a) le prese di posizione relative a progetti legislativi della Confederazione;
+- b) il consenso in merito alla ridefinizione o all'eliminazione di aree di atterraggio in montagna.
 
-Art. 5
-1
-Il Dipartimento di giustizia e polizia 1) è competente per il rilascio di
-dichiarazioni nel senso degli articoli 87 e 115 dell'ordinanza federale
-d'esecuzione della legge sulla navigazione aerea. 2) Esso è pure
-competente a inoltrare opposizioni giusta l'articolo 103 dell'ordinanza
-federale d'esecuzione. 3)
-2
-I testi per le manifestazioni di pubblicità vanno prima presentati in
-visione al Dipartimento di giustizia e polizia. 4)
+###### Art. 4 Dipartimento
 
-II.
-Revoca del
-sequestro
-conservativo
+<sup>1</sup> Il Dipartimento è competente in particolare per:
 
-Art. 6 5)
-Per la revoca del sequestro conservativo é competente il presidente del
-Tribunale distrettuale. La procedura si conforma per analogia alle
-disposizioni sulla giurisprudenza facoltativa (art. 10 e 12 LICC).
+- a) prese di posizione in merito a concessioni d'esercizio, autorizzazioni d'esercizio e regolamenti d'esercizio per aerodromi.
+- b) prese di posizione per l'autorizzazione di costruzioni e impianti che servono interamente o in prevalenza all'esercizio di un aerodromo;
+- c) prese di posizione in merito a manifestazioni aeronautiche pubbliche, nonché in merito ad atterraggi esterni in montagna e su specchi d'acqua pubblici.
 
-III.
-Commissione
-federale
-d'inchiesta,
-commissioni di
-ricorso
+<sup>2</sup> Il Dipartimento può richiedere la determinazione o la soppressione di zone riservate e linee di arretramento nell'area confinante con aerodromi.
 
-Disposizioni procedurali
+###### Art. 5 Ufficio per l'agricoltura e la geoinformazione
 
-Disposizioni diverse
+<sup>1</sup> All'Ufficio per l'agricoltura e la geoinformazione competono l'accettazione, l'esame formale e l'inoltro all'Ufficio federale dell'aviazione civile di notifiche concernenti ostacoli alla navigazione aerea.
 
-Art. 7
-Il Governo designa il rappresentante del Cantone e il suo supplente nella
-Commissione federale d'inchiesta (art. 25 della legge sulla navigazione
-aerea). Esso designa inoltre di volta in volta il rappresentante del Cantone
-nella Commissione di ricorso 6) da costituirsi in ogni singolo caso ai sensi
-dell’articolo 82 dell’ordinanza federale d'esecuzione. 7)
+###### Art. 6 Comuni
 
-1) Ora DCTF
-2) Vedi
+<sup>1</sup> L'autorizzazione per la costruzione e la modifica di edifici e impianti che non servono interamente o in prevalenza all'esercizio dell'aerodromo (impianti annessi) si conforma al diritto cantonale in materia di pianificazione territoriale e alle legislazioni edilizie comunali.
 
-nota all'art. 2; ora è prescritta solo una dichiarazione (domanda
-d'autorizzazione per manifestazioni aeronautiche) ai sensi dell'art. 87 ordinanza
-del Consiglio federale sulla navigazione aerea, RS 748.01
-3) Vedi ora l'art. ordinanza del Consiglio federale sulla navigazione aerea, RS
-748.01
-4) Ora DCTF
-5) Testo giusta DGC del 5 ott. 1999; M 23 feb. 1999, 57; PGC 1999/2000, 179 (1a
-lett.) 417 (2a lett.); vedi anche CSC 210.100 (LICC)
-6) Questi ricorsi concernono la procedura per l'uso senza indennizzo di proprietà
-fondiarie; vedi l'art. 50 legge sulla navigazione aerea, RS 748.0
-7) Sostituita dall'ordinanza del Consiglio Federale sulla navigazione aerea, RS
-748.01
+<sup>2</sup> Prima di decidere in merito alla licenza edilizia, i comuni devono interpellare l'Ufficio federale dell'aviazione civile.
 
-2
+###### Art. 7 Procura pubblica
 
-1.7.2007
+<sup>1</sup> La competenza di richiedere atti istruttori in caso di incidenti aerei e di eventi gravi spetta alla Procura pubblica.
 
-Ordinanza sulla navigazione aerea
+# 3. Disposizione finale
 
-875.100
+###### Art. 8 Entrata in vigore
 
-Art. 8
-Le autorità comunali del ramo costruzioni hanno da notificare all'Ufficio Ostacoli al volo
-aeronautico federale 1) i progetti la cui realizzazione rappresenterebbe un
-ostacolo al volo nel senso dell'articolo 67 dell'ordinanza federale
-d'esecuzione. 2) Il permesso di costruzione può venir rilasciato solo previa
-decisione dell'Ufficio aeronautico federale ai sensi dell'articolo 68
-capoverso 4 dell'ordinanza federale d'esecuzione. 3) Queste disposizioni
-valgono anche per i progetti tendenti a spostare o modificare ostacoli al
-volo (art. 69 dell'ordinanza federale d'esecuzione) 4).
-Art. 9
-Nei casi d'applicazione della giurisdizione penale cantonale la competenza Giurisdizione
-e la procedura si conformano alle norme della legge d'introduzione al penale cantonale
-codice penale. 5)
-Art. 10
-La presente ordinanza di attuazione entra in vigore il 1o gennaio 1951 Entrata in vigore
-(dopo l'approvazione dell'articolo 6 da parte del Consiglio Federale 6)).
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-1) Ai sensi dell'art. 70 ordinanza del Consiglio Federale sulla navigazione aerea la
+Tabella modifiche - Secondo decisione
 
-notifica va fatta alla competente autorità cantonale; come tale il Governo ha
-designato il 7 gennaio 1955 l'Ufficio cantonale della bonifica e misurazione
-fondiaria (ora: Ufficio per l'agricoltura e la geoinformazione).
-2) Sostituita dall'ordinanza del Consiglio Federale sulla navigazione aerea, RS
-748.01
-3) Ora dell'art. 71 ordinanza dei Consiglio Federale sulla navigazione aerea, RS
-748.01
-4) Ora art. 70 ordinanza del Consiglio Federale sulla navigazione aerea, RS 748.01
-5) Ora della LGP, CSC 350.000
-6) Approvato dal Consiglio Federale il 19 febbraio 1951
-1.7.2007
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 16.11.2010 | 01.01.2011 | atto normativo | prima versione | - |
 
-3
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 16.11.2010 | 01.01.2011 | prima versione | - |
+
+[^1]: CSC 110.100
