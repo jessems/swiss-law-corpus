@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173304/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ sont détenues ainsi que du personnel de ces établissements.
 Chapitre II Autorisation d’exploiter
 Art. 4 Principe
 1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de
-l'économie et de la santé(15) (ci-après : département).
+l'économie et de la santé(16) (ci-après : département).
 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification
 des conditions de l’autorisation antérieure.
 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un
@@ -276,7 +276,7 @@ Art. 49 Interdiction de servir des boissons alcooliques
 1 Il est interdit de servir des boissons alcooliques :
 a) aux adolescents de moins de 16 ans, à moins qu’ils ne soient accompagnés d’une personne ayant autorité sur eux;
 b) aux personnes en état d’ébriété;
-c) aux personnes auxquelles l’accès à des débits de boissons alcooliques a été interdit en application de l’article 56 du code pénal suisse, du 21 décembre 1937;
+c) (15)
 d) aux personnes mises sous tutelle pour cause d’ivrognerie en application de l’article 370 du code civil suisse, du 10 décembre 1907.
 2 L’exploitant ainsi que toute personne participant à l’exploitation ou à l’animation de l’établissement ne doivent pas inciter le personnel à faire usage de boissons alcooliques.
 3 Le département prend les mesures adéquates pour assurer, à l’attention des exploitants, la publicité à donner aux interdictions prévues à l’alinéa 1, lettres c et d, ainsi qu’à leur levée.
@@ -434,7 +434,7 @@ a) autorisation d’exploiter (art. 4)
 
 10 à 500 F
 
-b) (4)
+b)(4)
 c) accord de principe de création (art. 8A)
 
 10 à 500 F (4)
@@ -593,7 +593,8 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 12. a. : 74/2
 13. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
 14. n.t. : 5/2, 7/2a
-15. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+15. a. : 49/1c
+16. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 
 01.01.1997
 
@@ -607,6 +608,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 17.11.2006
 01.01.2008
 24.01.2008
+27.08.2009
 18.05.2010
 
 25.06.1994
@@ -619,4 +621,5 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 27.01.2007
 01.01.2008
 01.07.2008
+01.01.2011
 18.05.2010
