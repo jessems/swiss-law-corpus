@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "371.311"
 title: "Verordnung über die Leichenschau, die Legalinspektion und die Legalobduktion"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.311/versions/853/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.311/versions/1311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/66"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Leichenschau, die Legalinspektion und die Legalobduktion
 
-Vom 09.12.1946 (Stand 01.01.2010)
+Vom 09.12.1946 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 116 Abs. 4 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^1], \*
+gestützt auf § 29 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^1], \*
 
 beschliesst:
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 7 Legalinspektion a) Voraussetzung, Meldepflicht
 
-<sup>1</sup> Bemerkt der Leichenschauer Anzeichen, die einen gewaltsamen Tod als möglich erscheinen lassen, ist die Todesursache unabgeklärt oder ist die Identität der Leiche unbekannt, so hat der Leichenschauer dem Bezirksamt sofort Mitteilung zu machen. Dieses ordnet eine Legalinspektion an.
+<sup>1</sup> Bemerkt die Leichenschauerin oder der Leichenschauer Anzeichen, die einen gewaltsamen Tod als möglich erscheinen lassen, ist die Todesursache unabgeklärt oder ist die Identität der Leiche unbekannt, so hat sie oder er der Staatsanwaltschaft sofort Mitteilung zu machen. Diese ordnet eine Legalinspektion an. \*
 
 <sup>2</sup> Die Pflicht zur Erstattung einer Anzeige liegt jedermann, insbesondere Ärzten, Mitgliedern von Gemeindebehörden und Beamten ob, die Wahrnehmungen machen, welche auf einen gewaltsamen oder unabgeklärten Tod hinweisen.
 
@@ -53,9 +53,9 @@ beschliesst:
 
 ###### § 9 c) Organisation
 
-<sup>1</sup> An der Legalinspektion haben der Bezirksamtmann, der Amtsarzt, ein Kantonspolizist sowie ein Protokollführer teilzunehmen. Nötigenfalls ist ein Vertreter der Gemeindebehörden zuzuziehen. \*
+<sup>1</sup> An der Legalinspektion haben die Staatsanwältin oder der Staatsanwalt, die Amtsärztin oder der Amtsarzt, eine Kantonspolizistin oder ein Kantonspolizist sowie eine Protokollführerin oder ein Protokollführer teilzunehmen. Nötigenfalls ist eine Vertreterin oder ein Vertreter der Gemeindebehörden zuzuziehen. \*
 
-<sup>2</sup> Wird ein Verbrechen vermutet, so ist sofort die Staatsanwaltschaft zu benachrichtigen.
+<sup>2</sup> … \*
 
 ###### § 10 d) Zeit und Ort
 
@@ -75,13 +75,13 @@ beschliesst:
 
 ###### § 12 Legalobduktion
 
-<sup>1</sup> Wird durch die Legalinspektion der Verdacht eines Verbrechens nicht mit Sicherheit ausgeschlossen oder ist anzunehmen, dass eine bessere Abklärung der Todesursache erreicht werden kann, ordnet das Bezirksamt von sich aus oder auf Antrag des Amtsarzts die Legalobduktion an. \*
+<sup>1</sup> Wird durch die Legalinspektion der Verdacht eines Verbrechens nicht mit Sicherheit ausgeschlossen oder ist anzunehmen, dass eine bessere Abklärung der Todesursache erreicht werden kann, ordnet die Staatsanwaltschaft von sich aus oder auf Antrag der Amtsärztin oder des Amtsarzts die Legalobduktion an. \*
 
-<sup>2</sup> Diese ist in der Regel durch die Ärzte der kantonalen Prosektur vorzunehmen und besteht in der Öffnung und Untersuchung des Körpers nach den hiefür geltenden wissenschaftlichen Grundsätzen.
+<sup>2</sup> Diese ist von der vom Regierungsrat bezeichneten ärztlichen Stelle vorzunehmen und besteht in der Öffnung und Untersuchung des Körpers nach den hierfür geltenden wissenschaftlichen Grundsätzen. \*
 
 ###### § 13 Zulässigkeit der Bestattung
 
-<sup>1</sup> In allen Fällen von Legalinspektionen und Legalobduktionen darf die Bestattung der Leiche erst auf Anordnung des Bezirksamtes, das nötigenfalls die Zustimmung der Staatsanwaltschaft einzuholen hat, stattfinden.
+<sup>1</sup> In allen Fällen von Legalinspektionen und Legalobduktionen darf die Bestattung der Leiche erst auf Anordnung der Staatsanwaltschaft stattfinden. \*
 
 ###### § 14 \* Kosten
 
@@ -137,6 +137,13 @@ Bd. 3 S. 496
 | 11.11.2009 | 01.01.2010 | § 12 Abs. 1 | geändert | 2009 S. 417 |
 | 11.11.2009 | 01.01.2010 | § 14 | totalrevidiert | 2009 S. 471 |
 | 11.11.2009 | 01.01.2010 | § 15 | aufgehoben | 2009 S. 417 |
+| 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 9 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 9 Abs. 2 | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 13 Abs. 1 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -144,17 +151,24 @@ Bd. 3 S. 496
 |---|---|---|---|---|
 | Erlass | 09.12.1946 | 01.01.1947 | Erstfassung | Bd. 3 S. 496 |
 | Ingress | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
 | § 2 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
 | § 3 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
 | § 4 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
 | § 5 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
 | § 6 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 471 |
+| § 7 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 9 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| § 9 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 9 Abs. 2 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 11 Abs. 4 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
 | § 12 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 417 |
+| § 12 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 13 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 14 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 471 |
 | § 15 | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 417 |
 | § 17 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 400 |
 
-[^1]: SAR 251.100
+[^1]: SAR 251.200
