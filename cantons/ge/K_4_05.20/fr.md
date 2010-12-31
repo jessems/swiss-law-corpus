@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.20"
 title: "Règlement sur la recherche biomédicale avec des personnes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178695/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31731"
 format: "pdf"
 ---
@@ -83,8 +83,8 @@ Art. 13 Sanctions
 1 Toute infraction au présent règlement est passible des sanctions prévues par la loi sur la santé, du 7 avril 2006.
 2 En cas de grave infraction à la loi fédérale sur les produits thérapeutiques, le département peut retirer l'autorisation citée à l'article 8.
 Art. 14 Voies de recours
-Toute décision prise par le département en vertu du présent règlement peut faire l'objet d'un recours auprès du Tribunal administratif. Le recours est régi par les articles 56A et suivants
-de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+Toute décision prise par le département en vertu du présent règlement peut faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (3). Le recours est régi
+par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010(3), et par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 15 Clause abrogatoire
 Le règlement sur les essais cliniques de produits thérapeutiques, du 11 décembre 2002, est abrogé.
 Art. 16 Entrée en vigueur
@@ -111,10 +111,13 @@ Entrée en vigueur
 01.07.2007
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n. : (d. : 3°cons. >> 4°cons.) 3°cons.;
 n.t. : 3/3
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (14)
