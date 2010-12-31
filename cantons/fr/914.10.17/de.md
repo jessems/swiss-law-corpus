@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.17"
 title: "Verordnung über die Entschädigungen der Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die Sanima"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/18857/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4393"
 format: "pdf"
 ---
@@ -36,30 +36,36 @@ Tierseuchenbekämpfung oder im Auftrag der Sanima ausführen, entrichtet.
 2 Werden grossräumige Interventionen in einer Region angeordnet, so
 erlässt der Staatsrat eine besondere Berechnungsweise (besonderer Tarif).
 Art. 2
+
 Inhalt der Entschädigung
+
 Die Entschädigung deckt die eigentlichen tierärztlichen Verrichtungen
 sowie alle damit zusammenhängenden Kosten ab, namentlich die Kosten
 für:
 a) die Vorbereitung, den Weg und den Transport;
 b) die Kennzeichnung der Tiere;
 c) das Material für Probeentnahmen;
+d) das Verfassen von Berichten;
 1
 
 Tierseuchen, Entschädigungen der Tierärzte – V
 
 914.10.17
 
-d) das Verfassen von Berichten;
 e) die Verpackung und den Versand der Berichte und des erhobenen
 Materials.
 Art. 3
+
 Berechnung der Entschädigung
+
 1 Die Entschädigung wird aufgrund des in dieser Verordnung festgelegten
+
 Taxpunktwerts berechnet.
-2 Dieser Taxpunktwert wird auf 1.45 Franken festgelegt.
+2 Dieser Taxpunktwert wird auf 1.49 Franken, inkl. MWST, festgelegt.
 3 Der Taxpunktwert basiert auf dem Landesindex der Konsumentenpreise.
-Er wird diesem Index angepasst, sofern sich dieser seit dem Inkrafttreten
-dieser Verordnung um mindestens 5 % verändert hat.
+
+Er wird diesem Index angepasst, sofern sich dieser seit dem 1. Januar 2011
+um mindestens 5 % verändert hat.
 Art. 4
 
 Bekämpfung der Tierseuchen
@@ -84,7 +90,9 @@ Entschädigung mit 21 Punkten.
 bei speziellen vom Kantonstierarzt vorgeschriebenen Tätigkeiten zwischen
 20.00 und 07.00 Uhr sowie an Sonn- und Feiertagen um 50 % erhöht.
 Art. 5
+
 b) Entschädigungen für besondere Verrichtungen
+
 Die besonderen Verrichtungen werden wie folgt entschädigt:
 Punkte
 
@@ -93,12 +101,18 @@ a) Blutentnahmen auf dem Betrieb
 Kategorien)
 1. Einzeltier
 2. mehrere Tiere
+• 1 bis 30 Tiere (pro Tier)
+• jedes weitere Tier
 
 11
-
+6
+5
 2
 
 Tierseuchen, Entschädigungen der Tierärzte – V
+
+–
+–
 
 b)
 
@@ -107,10 +121,8 @@ c)
 d)
 e)
 
-• 1 bis 30 Tiere (pro Tier)
-• jedes weitere Tier
-– Zuchtstiere (ab 18 Monaten)
-– Mutterkühe und Maststiere im Freilaufstall
+Zuchtstiere (ab 18 Monaten)
+Mutterkühe und Maststiere im Freilaufstall
 1. Einzeltier
 2. mehrere Tiere
 • 1 bis 30 Tiere (pro Tier)
@@ -124,8 +136,8 @@ Lamas
 • jedes weitere Tier
 – Geflügel (pro Tier)
 Blutentnahmen in Schlachthöfen (die
-Grundentschädigung ist inbegriffen, wenn die
-Entnahme im Rahmen der Fleischkontrolle erfolgt)
+Grundentschädigung ist inbegriffen, wenn die Entnahme
+im Rahmen der Fleischkontrolle erfolgt)
 – in kleinen Schlachthöfen (pro Tier)
 – in grossen Schlachthöfen (pro Tier)
 Entnahme von Milchproben auf dem Betrieb
@@ -138,8 +150,6 @@ Kotentnahme oder Tupferproben
 – Sammelprobe (pro Betrieb)
 
 914.10.17
-6
-5
 12
 11
 10
@@ -254,9 +264,10 @@ Rahmen der Bekämpfung von EP/APP wird mit 66 Punkten berechnet.
 des Berichts.
 Art. 7
 
-d) Amtliche Verrichtungen auf Verlangen des
-Kantonstierarztes
+d) Amtliche Verrichtungen auf Verlangen des Kantonstierarztes
+
 1 Die Einführungs- und Ausbildungskurse werden wie folgt entschädigt:
+
 Punkte
 
 a)
@@ -282,11 +293,13 @@ b) Reiseauslagen, km oder SBB-Billett 1. Klasse
 die Verrichtung zwischen 20.00 und 07.00 Uhr oder an Sonn- und
 Feiertagen vorgenommen werden muss.
 Art. 8
-e) Verschiedenes
-Die Entschädigung für das Verfassen von Bescheinigungen und
-speziellen Berichten wird mit 6 Punkten berechnet.
 
-1
+e) Verschiedenes
+
+1 Die Entschädigung für das Verfassen von Bescheinigungen und speziellen
+
+Berichten wird mit 6 Punkten berechnet.
+2 Pakete und Briefe werden vorfrankiert verschickt.
 
 5
 
@@ -294,17 +307,20 @@ Tierseuchen, Entschädigungen der Tierärzte – V
 
 914.10.17
 
-2 Pakete und Briefe werden vorfrankiert verschickt.
 3 Die Kosten für Eilsendungen werden nur gegen Quittung zurückerstattet.
 
 Art. 9
+
 f) Entschädigungsverfahren
-1 Für jeden Auftrag muss eine Honorarrechnung mit dem vom
-Veterinäramt zur Verfügung gestellten Formular erstellt werden.
-2 Die Honorarrechnungen müssen innert drei Monaten nach der
-Ausführung der geforderten Leistung dem Veterinäramt zugestellt werden.
-Die Rechnungen des vierten Quartals müssen dem Veterinäramt spätestens
-bis am 10. Januar des folgenden Jahres zugestellt werden.
+
+1 Für jeden Auftrag muss eine Honorarrechnung mit dem vom Veterinäramt
+
+zur Verfügung gestellten Formular erstellt werden.
+2 Die Honorarrechnungen müssen innert drei Monaten nach der Ausführung
+
+der geforderten Leistung dem Veterinäramt zugestellt werden. Die
+Rechnungen des vierten Quartals müssen dem Veterinäramt spätestens bis
+am 10. Januar des folgenden Jahres zugestellt werden.
 Art. 10
 Amtliche Verrichtungen für die Sanima
 Von Tierärzten für die Sanima ausgeführte amtliche Verrichtungen für
@@ -328,7 +344,9 @@ Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen
 Verrichtungen für die Nutztierversicherungsanstalt (SGF 914.10.17) wird
 aufgehoben.
 Art. 12
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. März 2008 in Kraft.
 
 6
