@@ -3,23 +3,25 @@ jurisdiction: "AI"
 number: "211.600"
 title: "Vermessungsgesetz"
 lang: "de"
-version: "2003-04-27"
-source: "https://www.lexfind.ch/tolv/187470/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1456"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
-220
+211.600
 
 Vermessungsgesetz (VermG)
 vom 24. April 19941
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 in Vollzug der Verordnung über die amtliche Vermessung vom 18. November 1992
 (VAV) sowie gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
+
 l. Allgemeine Bestimmungen
 Art. 1
 1
@@ -48,9 +50,11 @@ Zuständigkeiten
 Die weiteren Zuständigkeiten und die Aufgaben des Departementes werden auf
 dem Verordnungswege geregelt.
 Art. 3
+Die Nutzniesser* der Daten der amtlichen Vermessung sind Dauerbenützer und
+gelegentliche Benützer.
+
 1
 
-Die Nutzniesser der Daten der amtlichen Vermessung sind Dauerbenützer und gelegentliche Benützer.
 2
 
 Dauerbenützer sind Kanton, Bezirke und Feuerschaugemeinde Appenzell, öffentlichrechtliche Körperschaften und ähnliche Organisationen sowie juristische oder
@@ -58,15 +62,16 @@ natürliche Personen, welche regelmässig und grossflächig Daten der amtlichen
 Vermessung nutzen und/oder zur Dokumentation eigenwirtschaftlicher Tätigkeiten
 benützen.
 
-1 Mit Revisionen vom 30. April 2000 und 27. April 2003.
+1 Mit Revisionen vom 30. April 2000, 27. April 2003 und 25. April 2010.
 2 Titel und Ingress abgeändert durch LdsgB vom 27. April 2003.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Nutzniesser der
 Daten der amtlichen Vermessung
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-220
+211.600
 
 2
 
@@ -77,13 +82,13 @@ Art. 4
 Vermessungsaufsicht
 
 Die Standeskommission legt zusammen mit der vom Bund vorgesehenen Dienststelle fest, welche Aufgaben gemäss Art. 42 VAV und gemäss Art. 2 dieses Gesetzes vom Bund übernommen werden.
-Art. 5
 
 Zutritt; Entfernung von Gegenständen;
 Schutz der Fixpunkte
 
 1
 
+Art. 5
 Die mit der amtlichen Vermessung beauftragten Personen können Liegenschaften
 und Gebäude betreten, sowie Pflanzen oder andere Gegenstände vorübergehend
 versetzen oder entfernen.
@@ -124,10 +129,10 @@ Nachführung der amtlichen Vermessung und schliesst mit ihm einen Nachführungsv
 1 Aufgehoben (Abs. 3) durch VerwVG vom 30. April 2000. Abgeändert durch LdsgB vom 27. April
 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
-220
+211.600
 
 III. Kostentragung
 Art. 8
@@ -152,17 +157,17 @@ sowie der periodischen Nachführung (Art. 24 VAV).
 3
 
 Die Kompetenz im Sinne von Art. 23 Abs. 2 VAV fällt der Standeskommission zu.
-Art. 10
+Art. 101
 
-Kanton und Bezirke tragen nach Abzug der Bundesbeiträge die Kosten für die Erneuerung und für den Unterhalt der amtlichen Vermessung. Die Aufteilung wird auf
-dem Verordnungswege geregelt.
+Die Kosten für die Erneuerung und den Unterhalt der amtlichen Vermessung trägt
+der Kanton, unter Vereinnahmung der Bundesbeiträge.
 
 Erneuerung und
 Unterhalt
 
 Art. 11
-Die Kosten für die Sicherung und Haltung der Daten der amtlichen Vermessung trägt
-der Kanton.
+Die Kosten für die Sicherung und Haltung der Daten der amtlichen Vermessung
+trägt der Kanton.
 
 Datensicherung
 und Datenhaltung
@@ -172,8 +177,7 @@ Art. 12
 1
 
 Die Standeskommission bestimmt, wer Auszüge und Auswertungen der amtlichen
-Vermessung abgeben darf und erlässt die diesbezüglichen Modalitäten. Vorbehalten
-bleibt die Verordnung des Bundes über die gesteigerte Nutzung (Art. 39 VAV).
+Vermessung abgeben darf und erlässt die diesbezüglichen Modalitäten. Vorbehalten bleibt die Verordnung des Bundes über die gesteigerte Nutzung (Art. 39 VAV).
 2
 
 Für den Bezug von EDV-Daten der amtlichen Vermessung wird eine Gebühr erhoben. Diese beträgt im Rahmen der durch den Grossen Rat zu erlassenden Verordnung bis Fr. 500.— pro ha, wobei die Verordnung für Dauerbenützer und gelegentliche Benützer unterschiedliche Tarife vorsehen kann.
@@ -182,12 +186,14 @@ Für den Bezug von EDV-Daten der amtlichen Vermessung wird eine Gebühr erhoben.
 Die Standeskommission bestimmt, welche grafischen Auswertungen nach einem
 speziellen Tarif abgegeben werden. Das Departement legt die diesbezüglichen Modalitäten fest.
 
+1 Abgeändert durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
 Abgabe der Daten der amtlichen
 Vermessung
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-220
+211.600
 
 4
 
@@ -219,15 +225,15 @@ durchgeführt werden.
 
 Übergangsmassnahmen dürfen das mit dem Bund vereinbarte langfristige Programm der Vermessungsvorhaben nicht beeinträchtigen.
 Art. 15
-Kosten der
-Übergangsmassnahmen
+Kosten der Übergangsmassnahmen
 
 1
 
 Die Kosten allfälliger Übergangsmassnahmen werden durch die beteiligten Dauerbenützer getragen.
 2
 
-Bevor Übergangsmassnahmen getroffen werden, stellt das Departement deren Finanzierung durch die beteiligten Nutzniesser sicher.
+Bevor Übergangsmassnahmen getroffen werden, stellt das Departement deren
+Finanzierung durch die beteiligten Nutzniesser sicher.
 2. Automationsgerechter Übersichtsplan
 Art. 16
 
@@ -247,23 +253,38 @@ Die Dauerbenützer tragen die Kosten beim allfälligen Erstellen eines automatio
 
 Das Departement ist verantwortlich, die Kostenträgerschaft unter den Dauerbenützern für einen automationsgerechten Übersichtsplan sicherzustellen.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
-220
+211.600
 
 VI. Ausführungs- und Schlussbestimmungen
 Art. 18
 Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
+Art. 18a1
 
 Ausführungsbestimmungen
 
-Art. 191
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar 1995
-in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden Bestimmungen aufgehoben.
+1
+
+Übergang Entflechtung der
+Finanzströme
+
+Arbeiten, die zur Umsetzung der Bundesvorgaben betreffend die Erneuerung der
+amtlichen Vermessung ausgeführt werden, werden noch bis Ende 2015 nach altem
+Recht finanziert.
+2
+
+Beiträge, die das Jahr 2010 oder ein früheres Jahr betreffen, werden noch nach
+altem Recht bezahlt.
+Art. 192
+Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar
+1995 in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden
+Bestimmungen aufgehoben.
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 5. Juli 1994.
 
-1 Aufgehoben (letzter Teilsatz) durch LdsgB vom 27. April 2003.
+1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Aufgehoben (letzter Teilsatz) durch LdsgB vom 27. April 2003.
 
 Inkrafttreten und
 Aufhebung bisherigen Rechts
