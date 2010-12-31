@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.16"
 title: "Tarif der Kosten für die Katastererstellung der Gebäude"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/28234/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6014"
 format: "pdf"
 ---
@@ -51,10 +51,9 @@ Arrête :
 Cadastration des bâtiments, frais – T
 
 Art. 1
-1
-
-Le tarif des frais, destiné à couvrir les coûts de la cadastration des
+1 Le tarif des frais, destiné à couvrir les coûts de la cadastration des
 bâtiments, est arrêté comme il suit :
+
 Tranches de valeurs
 Fr.
 
@@ -64,11 +63,11 @@ Frais
 Fr.
 
 Frais avec majoration
-TVA (7,6 %)
+TVA (7,6 %) 1)
 
 200.–
 
-215.20
+216.00
 
 0
 
@@ -78,7 +77,7 @@ TVA (7,6 %)
 
 240.–
 
-258.25
+259.20
 
 101 000
 
@@ -88,7 +87,7 @@ TVA (7,6 %)
 
 480.–
 
-516.50
+518.40
 
 201 000
 
@@ -98,7 +97,7 @@ TVA (7,6 %)
 
 720.–
 
-774.70
+777.60
 
 301 000
 
@@ -108,7 +107,7 @@ TVA (7,6 %)
 
 960.–
 
-1 032.95
+1 036.80
 
 401 000
 
@@ -118,7 +117,7 @@ TVA (7,6 %)
 
 1 200.–
 
-1 291.20
+1 296.00
 
 501 000
 
@@ -128,7 +127,7 @@ TVA (7,6 %)
 
 1 440.–
 
-1 549.45
+1 555.20
 
 601 000
 
@@ -138,7 +137,7 @@ TVA (7,6 %)
 
 1 680.–
 
-1 807.70
+1 814.40
 
 701 000
 
@@ -148,7 +147,7 @@ TVA (7,6 %)
 
 1 920.–
 
-2 065.90
+2 073.60
 
 801 000
 
@@ -158,7 +157,7 @@ TVA (7,6 %)
 
 2 160.–
 
-2 324.15
+2 332.80
 
 901 000
 
@@ -168,7 +167,7 @@ TVA (7,6 %)
 
 2 400.–
 
-2 582.40
+2 592.00
 
 1 001 000
 
@@ -178,7 +177,7 @@ TVA (7,6 %)
 
 2 640.–
 
-2 840.65
+2 851.20
 
 1 101 000
 
@@ -188,7 +187,7 @@ TVA (7,6 %)
 
 2 880.–
 
-3 098.90
+3 110.40
 
 1 201 000
 
@@ -198,7 +197,7 @@ TVA (7,6 %)
 
 3 120.–
 
-3 357.10
+3 369.60
 
 1 301 000
 
@@ -208,7 +207,7 @@ TVA (7,6 %)
 
 3 360.–
 
-3 615.35
+3 628.80
 
 1 401 000
 
@@ -218,7 +217,7 @@ TVA (7,6 %)
 
 3 600.–
 
-3 873.60
+3 888.00
 
 1 501 000
 
@@ -228,7 +227,7 @@ TVA (7,6 %)
 
 3 840.–
 
-4 131.85
+4 147.20
 
 1 601 000
 
@@ -238,7 +237,7 @@ TVA (7,6 %)
 
 4 080.–
 
-4 390.10
+4 406.40
 
 1 701 000
 
@@ -248,7 +247,7 @@ TVA (7,6 %)
 
 4 320.–
 
-4 648.30
+4 665.60
 
 1 801 000
 
@@ -258,7 +257,7 @@ TVA (7,6 %)
 
 4 560.–
 
-4 906.55
+4 924.80
 
 1 901 000
 
@@ -268,7 +267,7 @@ TVA (7,6 %)
 
 4 800.–
 
-5 164.80
+5 184.00
 
 2 001 000
 
@@ -278,7 +277,7 @@ TVA (7,6 %)
 
 5 040.–
 
-5 423.05
+5 443.20
 
 2 101 000
 
@@ -288,8 +287,7 @@ TVA (7,6 %)
 
 5 280.–
 
-5 681.30
-
+5 702.40
 2
 
 214.6.16
@@ -303,7 +301,7 @@ Frais
 Fr.
 
 Frais avec majoration
-TVA (7,6 %)
+TVA (7,6 %) 1)
 
 2 201 000
 
@@ -313,7 +311,7 @@ TVA (7,6 %)
 
 5 520.–
 
-5 939.50
+5 961.60
 
 2 301 000
 
@@ -323,7 +321,7 @@ TVA (7,6 %)
 
 5 760.–
 
-6 197.75
+6 220.80
 
 2 401 000
 
@@ -333,7 +331,7 @@ TVA (7,6 %)
 
 6 000.–
 
-6 456.00
+6 480.00
 
 2 501 000
 
@@ -343,7 +341,7 @@ TVA (7,6 %)
 
 6 240.–
 
-6 714.25
+6 739.20
 
 2 601 000
 
@@ -353,7 +351,7 @@ TVA (7,6 %)
 
 6 480.–
 
-6 972.50
+6 998.40
 
 2 701 000
 
@@ -363,7 +361,7 @@ TVA (7,6 %)
 
 6 720.–
 
-7 230.70
+7 257.60
 
 2 801 000
 
@@ -373,7 +371,7 @@ TVA (7,6 %)
 
 6 960.–
 
-7 488.95
+7 516.80
 
 2 901 000
 
@@ -383,7 +381,7 @@ TVA (7,6 %)
 
 7 200.–
 
-7 747.20
+7 776.00
 
 3 001 000
 
@@ -393,7 +391,7 @@ TVA (7,6 %)
 
 7 440.–
 
-8 005.45
+8 035.20
 
 3 101 000
 
@@ -403,7 +401,7 @@ TVA (7,6 %)
 
 7 680.–
 
-8 263.70
+8 294.40
 
 3 201 000
 
@@ -413,14 +411,17 @@ TVA (7,6 %)
 
 7 920.–
 
-8 521.90
+8 553.60
 
 10 000.–
 
-10 760.00
+10 800.00
 
 Plus de 5 millions
 
+1) Montants adaptés à l’augmentation temporaire du taux normal de la TVA à
+
+8 % (RO 2010, p. 2055).
 2 La tranche prise en considération est déterminée à partir de la valeur fixée
 
 par la commission d’estimation de l’Etablissement cantonal d’assurance des
@@ -437,10 +438,6 @@ d’assurance des bâtiments.
 5 Pour les modifications de la base de données ou des plans par suite de
 suppression, de changement ou d’adjonction de numéro d’adresse, les frais
 perçus sont de 100 francs par numéro supprimé, modifié ou ajouté.
-Art. 2
-1 Le tarif du 13 décembre 1988 des émoluments pour la cadastration des
-
-bâtiments (RSF 214.6.16) est abrogé.
 
 3
 
@@ -448,9 +445,12 @@ Cadastration des bâtiments, frais – T
 
 214.6.16
 
+Art. 2
+1 Le tarif du 13 décembre 1988 des émoluments pour la cadastration des
+bâtiments (RSF 214.6.16) est abrogé.
 2 Il reste toutefois applicable pour les cadastrations ordonnées avant le 1er
-
 mai 2005.
+
 Art. 3
 Le présent tarif entre en vigueur le 1er mai 2005.
 
