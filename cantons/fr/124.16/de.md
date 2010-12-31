@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.16"
 title: "Verordnung über den Preis der amtlichen Veröffentlichungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/29381/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6184"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Da die eidgenössischen Räte beschlossen haben, die indirekte
 Unterstützung gewisser Veröffentlichungen aufzuheben, sind die
 Versandkosten des Amtsblattes, für das der Bund nun keine finanzielle
 Unterstützung mehr zahlt, seit dem 1. Januar 2008 beträchtlich gestiegen.
-Des Weiteren sind die Preise der übrigen amtlichen Veröffentlichungen
-seit 2002 nicht mehr dem Landesindex der Konsumentenpreise angepasst
+Des Weiteren sind die Preise der übrigen amtlichen Veröffentlichungen seit
+2002 nicht mehr dem Landesindex der Konsumentenpreise angepasst
 worden.
 Aus diesen Gründen ist es angezeigt, die Preise der amtlichen
 Veröffentlichungen zu erhöhen.
@@ -33,8 +33,11 @@ Auf Antrag der Staatskanzlei,
 beschliesst:
 1. GRUNDPREIS
 Art. 1
+
 Amtliche Sammlung
+
 1 Die Amtliche Sammlung des Kantons Freiburg (ASF) kostet:
+
 Fr.
 
 a) Jahresabonnement für die Ausgabe in einer Sprache
@@ -44,16 +47,15 @@ b) Jahresabonnement für die Ausgaben in beiden Sprachen
 200.–
 300.–
 
+Art. 2
+Systematische Gesetzessammlung
+Die Systematische Gesetzessammlung des Kantons Freiburg (SGF) kostet
+pro Sprache:
 1
 
 Amtliche Veröffentlichungen, Preis – V
 
 124.16
-
-Art. 2
-Systematische Gesetzessammlung
-Die Systematische Gesetzessammlung des Kantons Freiburg (SGF) kostet
-pro Sprache:
 Fr.
 
 a)
@@ -97,22 +99,38 @@ nach Umfang
 
 Art. 3
 Amtsblatt
-1 Ein Jahresabonnement des Amtsblatts (ABl) kostet 82 Franken, die
-Einzelnummer 2 Franken.
+1 Die Preise für das Amtsblatt (ABl) sind die folgenden:
+Fr.
+
+a) einfaches Jahresabonnement
+(gedruckte oder elektronische Version)
+85.–
+b) kombiniertes Jahresabonnement
+(gedruckte und elektronische Version)
+100.–
+c) Einzelnummer (nur gedruckte Version)
+2.–
 2 Der Preis für die Veröffentlichung von Texten im Amtsblatt wird mit der
 Zustimmung der Staatskanzlei festgelegt.
 Art. 4
+
 Sonderdrucke
+
 1 Die Staatskanzlei legt den Preis der Sonderdrucke je nach Seitenzahl fest.
-2 Die Preise sind Bruttopreise. Zusätzlich werden die Kosten für
+2
+
+Die Preise sind Bruttopreise. Zusätzlich werden die Kosten für
 Verpackung und Versand in Rechnung gestellt.
 Art. 5
+
 Übrige amtliche Veröffentlichungen
-Die Staatskanzlei legt den Preis der übrigen amtlichen
-Veröffentlichungen fest.
-2 Der Preis des Amtlichen Tagblattes der Sitzungen des Grossen Rates
-wird auf Antrag des Grossratssekretariats festgelegt.
-1
+
+1 Die Staatskanzlei legt den Preis der übrigen amtlichen Veröffentlichungen
+
+fest.
+2 Der Preis des Amtlichen Tagblattes der Sitzungen des Grossen Rates wird
+
+auf Antrag des Grossratssekretariats festgelegt.
 
 2
 
@@ -134,7 +152,11 @@ g) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten
 Bundesämter;
 h) die schweizerischen Universitäten.
 2
-Inwieweit die Direktionen und die ihnen unterstellten
+Inwieweit die Direktionen
+und
+die
+ihnen
+unterstellten
 Verwaltungseinheiten ein Gratisabonnement erhalten, wird von der
 Staatskanzlei festgelegt.
 Art. 7
@@ -152,7 +174,11 @@ e) die freiburgischen National- und Ständeräte und -rätinnen;
 f) die Bundeskanzlei und die eidgenössischen Gerichte;
 g) die schweizerischen Universitäten.
 2
-Inwieweit die Direktionen und die ihnen unterstellten
+Inwieweit die Direktionen
+und
+die
+ihnen
+unterstellten
 Verwaltungseinheiten gratis die gesamte Systematische Gesetzessammlung
 und ihre Nachführungen erhalten, wird von der Staatskanzlei festgelegt.
 Art. 8
@@ -162,6 +188,7 @@ Amtsblatt
 1 Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
 
 a) die Gemeinden des Kantons;
+b) die Oberämter;
 
 3
 
@@ -169,7 +196,6 @@ Amtliche Veröffentlichungen, Preis – V
 
 124.16
 
-b) die Oberämter;
 c) die Gerichtsbehörden des Kantons.
 2 Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
 a) die Mitglieder des Staatsrats und des Grossen Rates;
@@ -179,7 +205,11 @@ d) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten
 Bundesämter;
 e) die schweizerischen Universitäten.
 3
-Inwieweit die Direktionen und die ihnen unterstellten
+Inwieweit die Direktionen
+und
+die
+ihnen
+unterstellten
 Verwaltungseinheiten ein Gratisabonnement erhalten, wird von der
 Staatskanzlei festgelegt.
 3. PREISERMÄSSIGUNG
@@ -196,11 +226,15 @@ b) die Mitglieder des Grossen Rats.
 Notariatspraktikum machen, erhalten einen Rabatt von 10 %.
 4. SCHLUSSBESTIMMUNGEN
 Art. 10
+
 Aufhebung bisherigen Rechts
+
 Der Beschluss vom 4. Dezember 2001 über den Preis der amtlichen
 Veröffentlichungen der Erlasse (SGF 124.16) wird aufgehoben.
 Art. 11
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 4
