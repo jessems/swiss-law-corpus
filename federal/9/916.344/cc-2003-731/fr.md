@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Ordonnance du 26 novembre 2003 sur les effectifs maximums dans la production de viande et d'ufs (Ordonnance sur les effectifs maximums, OEM)"
 short: "OEM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20040101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production de viande et d’œufs
 916.344
 
 (Ordonnance sur les effectifs maximums, OEM)
-du 26 novembre 2003 (Etat le 22 décembre 2003)
+du 26 novembre 2003 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 46, al. 1 et 3, 47, al. 2, et 177, al. 1, de la loi du 29 avril 1998 sur
@@ -168,25 +168,27 @@ b.
 les porcelets et les jeunes porcs (jusqu’à 30 kg) que l’exploitation produit
 elle-même.
 
-Art. 5
+Art. 52
 
-Communautés d’exploitation
+Communautés d’exploitation et communautés partielles
+d’exploitation
 
-Pour les communautés d’exploitation, le plafonnement des effectifs selon les art. 2 à
-4 s’applique à chaque exploitation membre de la communauté.
-Art. 6
-
-Communautés partielles d’exploitation
-
-Pour les communautés partielles d’exploitation, le plafonnement des effectifs selon
-les art. 2 à 4 s’applique aussi bien à l’ensemble de la communauté partielle
-d’exploitation qu’à chacune des exploitations membres de la communauté.
+Pour les communautés d’exploitation et les communautés partielles d’exploitation,
+le plafonnement des effectifs selon les art. 2 à 4 s’applique à chaque exploitation
+membre de la communauté.
 
 2
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5881).
 
 Effectifs maximums dans la production de viande et d’œufs
 
 916.344
+
+Art. 63
 
 Section 3
 Exploitations fournissant les prestations écologiques requises
@@ -196,7 +198,7 @@ Art. 7
 
 vrer de l’engrais de ferme à des tiers, le plafond de l’effectif autorisé est calculé
 compte tenu des prestations requises en vertu de l’annexe 1, ch. 2.1, al. 2 et 3, de
-l’ordonnance du 7 décembre 1998 sur les paiements directs2.
+l’ordonnance du 7 décembre 1998 sur les paiements directs4.
 2 Si ce plafond dépasse les effectifs prévus aux art. 2 à 4, les exploitations doivent
 
 adresser, sur un formulaire ad hoc, une demande d’enregistrement de leur effectif à
@@ -217,6 +219,10 @@ Art. 8
 Dispositions générales
 
 Des autorisations d’exception au sens des art. 9 et 10 ne sont accordées que si:
+
+3
+4
+
 a.
 
 l’exploitation d’où sont issus les sous-produits peut prouver que l’élimination de ces derniers pose un problème d’ordre régional;
@@ -239,24 +245,22 @@ e.
 
 l’autorité cantonale compétente confirme que la protection des eaux (réservoirs de stockage en nombre suffisant et contrats de prise en charge d’engrais de ferme) est garantie dans l’exploitation élevant des porcs.
 
-Art. 9
-
-Mise en valeur des sous-produits issus de la transformation du lait
-
-Sur demande, l’office accorde une autorisation d’exception aux exploitations élevant
-des porcs qui mettent en valeur les sous-produits issus de la transformation du lait, si
-ces sous-produits couvrent au moins 30 % des besoins énergétiques des porcs.
-
-2
-
+Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5881).
 RS 910.13
 
 3
 
 916.344
-Art. 10
+Art. 95
 
 Agriculture
+
+Mise en valeur des sous-produits issus de la transformation du lait
+
+Sur demande, l’office accorde une autorisation d’exception aux exploitations élevant
+des porcs qui mettent en valeur les sous-produits issus de la transformation du lait, si
+ces sous-produits couvrent au moins 25 % des besoins énergétiques des porcs.
+Art. 10
 
 Mise en valeur des sous-produits d’abattage, de boucherie ou
 d’autres denrées alimentaires
@@ -273,8 +277,8 @@ b.
 
 si les installations de traitement et de conditionnement des sous-produits,
 éventuellement existantes, satisfont aux exigences de l’ordonnance du
-3 février 1993 concernant l’élimination des déchets animaux3 et des art. 40 à
-47 de l’ordonnance du 27 juin 1995 sur les épizooties4;
+3 février 1993 concernant l’élimination des déchets animaux6 et des art. 40 à
+47 de l’ordonnance du 27 juin 1995 sur les épizooties7;
 
 c.
 
@@ -304,25 +308,31 @@ Effectif maximum
 
 Les autorisations prévues en vertu des art. 8 à 11 portent au plus sur 200 % de
 l’effectif maximum de la catégorie d’animaux concernée.
-Art. 13
 
-Demande
+5
+6
 
-Le requérant adresse sa demande à l’office en y joignant les pièces nécessaires.
-
-3
-4
+7
 
 4
 
-RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5881).
+[RO 1993 920, 1996 1215 ch. II, 1998 1575 annexe ch. 2, 1999 1523 annexe ch. 2,
+2001 259 ch. II 1337 annexe ch. 4, 2002 4325 art. 5. RO 2004 3079 art. 43 al. 1]. Voir actuellement l’O du 23 juin 2004 concernant l’élimination des sous-produits animaux
+(RS 916.441.22).
 RS 916.401
 
 Effectifs maximums dans la production de viande et d’œufs
 
-Art. 14
+Art. 13
 
 916.344
+
+Demande
+
+Le requérant adresse sa demande à l’office en y joignant les pièces nécessaires.
+Art. 14
 
 Autorisation d’exception
 
@@ -348,7 +358,7 @@ leurs effectifs ou cessé leur activité
 Art. 15
 1 Les exploitations qui, dans les années 1993 et 1994, ont reçu des contributions en
 
-vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations5 n’ont pas le
+vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations8 n’ont pas le
 droit, durant 20 ans après la réduction des effectifs ou la cessation de leur activité, de
 les accroître à nouveau ou de reprendre la production.
 2 L’office peut autoriser une exploitation à accroître à nouveau ses effectifs ou à re-
@@ -367,7 +377,7 @@ Prélèvement d’une taxe
 
 L’office prélève une taxe lorsque le nombre d’animaux gardés dépasse:
 
-5
+8
 
 a.
 
@@ -377,19 +387,19 @@ b.
 
 l’effectif fixé par autorisation d’exception ou lors d’un enregistrement;
 
-c.
-
-l’effectif autorisé par l’office après une réduction du cheptel, à l’occasion
-d’une campagne de désaffectation.
-
 [RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 ch. I 2]
 
 5
 
 916.344
-Art. 17
+c.
 
 Agriculture
+
+l’effectif autorisé par l’office après une réduction du cheptel, à l’occasion
+d’une campagne de désaffectation.
+
+Art. 17
 
 Montant de la taxe
 
@@ -470,31 +480,29 @@ Autorisation de construction et de transformation de bâtiments
 Les autorités cantonales compétentes autorisent la construction et la transformation
 de bâtiments pour les effectifs maximums visés aux art. 2 à 4 à moins que l’office
 n’ait préalablement garanti un effectif plus élevé en vertu des art. 7 à 12.
-Art. 21
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 7 décembre 1998 sur les effectifs maximums6 est abrogée.
-6
 
 6
-
-[RO 1999 452, 2000 403]
 
 Effectifs maximums dans la production de viande et d’œufs
 
-Art. 22
+Art. 21
 
 916.344
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 7 décembre 1998 sur les effectifs maximums9 est abrogée.
+Art. 22
 
 Dispositions transitoires
 
 1 La
 
 mention relative au plafonnement des effectifs dans le temps selon
-l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations7, qui a été inscrite au
+l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitations10, qui a été inscrite au
 registre foncier en tant que restriction de la propriété fondée sur le droit public, reste
 valable pendant une durée de 20 ans.
+
 2 L’office du registre foncier radie d’office une telle mention si, depuis l’entrée en
 
 force de la décision concernant la réduction de l’effectif ou la cessation de l’activité,
@@ -508,8 +516,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-7
+9
+10
 
+[RO 1999 452, 2000 403]
 [RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 ch. I 2]
 
 7
