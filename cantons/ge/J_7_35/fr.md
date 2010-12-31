@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 35"
 title: "Loi concernant les Rentes genevoises – Assurance pour la vieillesse"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170380/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30936"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ c) 2 membres désignés par les assurés, selon la procédure fixée par le règ
 3 Les membres du conseil nommés par le Conseil d’Etat sont désignés en fonction de leurs compétences respectives, en matière actuarielle, en matière immobilière et en matière
 financière.
 4 Les membres du conseil d’administration sont immédiatement rééligibles.
-5 Le conseil d’administration élit sont bureau.
+5 Le conseil d’administration élit son bureau.
 Art. 7 Incompatibilité
 Les membres du conseil d’administration ne doivent être ni directement, ni indirectement fournisseurs des Rentes genevoises, ou chargés de travaux pour son compte.
 Art. 8 Rôle et compétences du conseil d’administration
@@ -111,9 +111,9 @@ brièvement motivée et adressée aux Rentes genevoises dans les 30 jours dès l
 2 Après examen, le conseil d’administration notifie à l’intéressé une nouvelle décision motivée et indiquant les voies et délai de recours prévus à l’article 17.
 3 A défaut de recours, la décision du conseil d’administration est exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 17 Recours
-1 L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal des assurances sociales contre les décisions du Conseil d'administration portant sur leurs droits ou leurs
-obligations.(1)
-2 Le recours s'exerce par acte écrit adressé au Tribunal cantonal des assurances sociales dans les 30 jours à compter de la notification de la décision attaquée. (1)
+1 L'assuré ou ses ayants droit peuvent interjeter recours à la chambre des assurances sociales de la Cour de justice (2) contre les décisions du conseil d'administration portant sur leurs
+droits ou leurs obligations.(1)
+2 Le recours s'exerce par acte écrit adressé à la chambre des assurances sociales de la Cour de justice (2) dans les 30 jours à compter de la notification de la décision attaquée. (1)
 3 Le for est à Genève.
 
 Chapitre VII Dispositions finales et transitoires
@@ -145,8 +145,11 @@ Entrée en vigueur
 30.01.1993
 
 18.09.2008
+01.01.2011
 
 01.01.2009
+01.01.2011
 
 Modifications:
 1. n.t. : 17/1, 17/2
+2. n.t. : rectification selon 7C/1, B 2 05 (17/1, 17/2)
