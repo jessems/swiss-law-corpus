@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172029/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ dans le canton de Genève. Les alinéas 2, 3 et 4 du présent article sont rése
 2 La direction générale de l’agriculture (1) du département de l’intérieur et de la mobilité (2) est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits
 phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures
 prévues par la loi.
-3 Le service de toxicologie de l’environnement bâti (1) du département des constructions et des technologies de l’information (2) est l'autorité compétente pour l'application de l'article 87,
-alinéa 5, de l'ordonnance sur les produits chimiques.
+3 Le service de toxicologie de l'environnement bâti du département de la sécurité, de la police et de l'environnement est l'autorité compétente pour l'application de l'article 87, alinéa 5,
+de l'ordonnance sur les produits chimiques. (3)
 4 L'office cantonal de l'inspection et des relations du travail du département de la solidarité et de l'emploi est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité
 et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assurance-accidents, du 20
 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la loi.
@@ -50,10 +50,10 @@ Art. 4 Prélèvement d'échantillon
 consultés au préalable sur le choix des campagnes d'analyses.
 3 Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle l'échantillon a été prélevé.
 Art. 5 Décisions et voie de recours
-Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi peuvent faire l'objet d'un recours auprès du Tribunal administratif. Le recours est régi par les
-articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
-Art. 6 Tribunal de police
-Le Tribunal de police connaît des infractions prévues par la loi.
+Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (4). Le
+recours est régi par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010(4), et par la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 6 Tribunal pénal (4)
+Le Tribunal pénal(4) connaît des infractions prévues par la loi.
 
 Chapitre II Dispositions finales et transitoires
 Art. 7 Clause abrogatoire
@@ -79,10 +79,16 @@ Entrée en vigueur
 
 11.11.2008
 18.05.2010
+22.12.2010
+01.01.2011
 
 11.11.2008
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3)
+3. n.t. : 1/3
+4. n.t. : rectification selon 7C/1, B 2 05 (5, 6 (note), 6)
