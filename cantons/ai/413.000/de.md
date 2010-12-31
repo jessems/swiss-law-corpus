@@ -3,160 +3,140 @@ jurisdiction: "AI"
 number: "413.000"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/187565/de"
+version: "2011-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/413.000/versions/1498/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/786"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+413.000
 
-451
+Einführungsgesetz zum Bundesgesetz über die Berufsbildung \*
 
-Einführungsgesetz
-zum Bundesgesetz über die Berufsbildung (EG BBG)
-vom 25. April 20041
+(EG BBG)
+
+vom 25.04.2004 (Stand 01.01.2011)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002
-(Berufsbildungsgesetz, BBG) sowie Art. 20 Abs. 1 der Kantonsverfassung vom
-24. Wintermonat 1872,2
+
+gestützt auf das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (Berufsbildungsgesetz, BBG) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-I. Allgemeine Bestimmungen
-Art. 1
-Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die Berufsbildung.
 
-Geltungsbereich
+# I. Allgemeine Bestimmungen
 
-Art. 23
-1
+###### Art. 1 Geltungsbereich
 
-Für die Anwendung dieses Gesetzes ist grundsätzlich der Ort des Lehrbetriebes
-massgebend.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die Berufsbildung.
 
-Lehrortsprinzip
+###### Art. 2 \* Lehrortsprinzip
 
-2
+<sup>1</sup> Für die Anwendung dieses Gesetzes ist grundsätzlich der Ort des Lehrbetriebes massgebend.
 
-Ausnahmen werden durch Verordnung festgelegt.
-Art. 34
+<sup>2</sup> Ausnahmen werden durch Verordnung festgelegt.
 
-1
+###### Art. 3 Zuständigkeit
 
-Die Aufsicht über den Vollzug des Gesetzes und der dazugehörenden Ausführungsbestimmungen obliegt der Standeskommission.
+<sup>1</sup> Die Aufsicht über den Vollzug des Gesetzes und der dazugehörenden Ausführungsbestimmungen obliegt der Standeskommission.
 
-Zuständigkeit
+<sup>2</sup> Für den Vollzug ist, wenn nichts anderes festgelegt ist, das Erziehungsdepartement (nachfolgend Departement genannt) zuständig. \*
 
-2
+# II. Berufliche Bildung
 
-Für den Vollzug ist, wenn nichts anderes festgelegt ist, das Erziehungsdepartement
-(nachfolgend Departement genannt) zuständig.
-II. Berufliche Bildung
-Art. 4
-Der Kanton ergreift Massnahmen, die Personen mit nachschulischen Fördermassnahmen am Ende der obligatorischen Schulzeit auf die berufliche Grundausbildung
-vorbereiten.
+###### Art. 4 Nachschulische Fördermassnahmen
 
-1 Mit Revisionen vom 8. Februar 2005 und 30. April 2006.
-2 Titel und Ingress abgeändert durch LdsgB vom 30. April 2006.
-3 Abgeändert durch LdsgB vom 30. April 2006.
-4 Ergänzt (Abs. 2) durch LdsgB vom 30. April 2006.
+<sup>1</sup> Der Kanton ergreift Massnahmen, die Personen mit nachschulischen Fördermassnahmen am Ende der obligatorischen Schulzeit auf die berufliche Grundausbildung vorbereiten.
 
-Nachschulische
-Fördermassnahmen
+###### Art. 5 \* Angebot
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>1</sup> Der Kanton sorgt für ein bedarfsgerechtes Angebot an
 
-451
+- a) Berufsfachschulen (Art. 22 Abs. 1 BBG),
+- b) überbetrieblichen Kursen in Zusammenarbeit mit den Organisationen der Arbeitswelt (Art. 23 Abs. 2 BBG),
+- c) Berufsmaturitätsunterricht (Art. 25 Abs. 3 BBG),
+- d) berufsorientierter Weiterbildung (Art. 31 BBG),
 
-2
+indem er insbesondere den ungehinderten Zugang zu solchen Bildungsangeboten anderer Kantone gewährleistet.
 
-Art. 51
-Angebot
+###### Art. 6 Kosten
 
-Der Kanton sorgt für ein bedarfsgerechtes Angebot an
-a) Berufsfachschulen (Art. 22 Abs. 1 BBG),
-b) überbetrieblichen Kursen in Zusammenarbeit mit den Organisationen der
-Arbeitswelt (Art. 23 Abs. 2 BBG),
-c) Berufsmaturitätsunterricht (Art. 25 Abs. 3 BBG),
-d) berufsorientierter Weiterbildung (Art. 31 BBG),
-indem er insbesondere den ungehinderten Zugang zu solchen Bildungsangeboten
-anderer Kantone gewährleistet.
-Art. 62
+<sup>1</sup> Der Kanton übernimmt die Kosten des beruflichen Unterrichts, unter Vereinnahmung der Bundesbeiträge. \*
 
-Kosten
+<sup>2</sup> Der Kanton übernimmt die Kosten: \*
 
-1
+- a) der überbetrieblichen Kurse, welche dem Kanton nach Abzug der Leistungen des Bundes, der Organisationen der Arbeitswelt und der Lehrbetriebe belastet werden;
+- b) der Qualifikationsverfahren, soweit sie dem Kanton belastet werden;
+- c) der Zwischenprüfungen, soweit sie vom Kanton angeordnet werden;
+- d) der Lehrmeisterkurse, soweit sie nicht durch Kursgelder gedeckt werden;
+- e) für Lehrstellenabklärungen;
+- f) für anerkannte Veranstaltungen der berufsorientierten Weiterbildung;
+- g) für höhere Berufsbildung.
 
-Der Kanton übernimmt zusammen mit den Lehrortsbezirken die Kosten des beruflichen Unterrichts, soweit sie dem Kanton nach Abzug des Bundesbeitrages belastet
-werden. Die Höhe des Lehrortsbeitrages wird durch den Grossen Rat festgelegt.
-2
+<sup>3</sup> Der Kanton übernimmt die Kosten der lehrbegleitenden Berufsmaturitätsschule, soweit sie dem Kanton nach Abzug des Bundesbeitrages belastet werden.
 
-Der Kanton übernimmt die Kosten:
-a) der überbetrieblichen Kurse, welche dem Kanton nach Abzug der Leistungen
-des Bundes, der Organisationen der Arbeitswelt und der Lehrbetriebe belastet
-werden;
-b) der Qualifikationsverfahren, soweit sie dem Kanton belastet werden;
-c) der Zwischenprüfungen, soweit sie vom Kanton angeordnet werden;
-d) der Lehrmeisterkurse, soweit sie nicht durch Kursgelder gedeckt werden;
-e) für Lehrstellenabklärungen;
-f) für anerkannte Veranstaltungen der berufsorientierten Weiterbildung;
-g) für höhere Berufsbildung.
-3
+<sup>4</sup> Der Kanton übernimmt die Kosten der Berufsmaturitätsschule für Berufsleute (BMB), soweit sie nicht durch Beiträge des Bundes und des Standortkantons sowie durch ein Schulgeld des Studierenden gedeckt sind. Das Schulgeld des Studierenden wird durch die Standeskommission festgelegt.
 
-Der Kanton übernimmt die Kosten der lehrbegleitenden Berufsmaturitätsschule,
-soweit sie dem Kanton nach Abzug des Bundesbeitrages belastet werden.
-4
+<sup>5</sup> Für die Berufs-, Studien- und Laufbahnberatung Erwachsener, welche eine Erstausbildung abgeschlossen haben und während mindestens fünf Jahren erwerbstätig waren, erhebt der Kanton kostendeckende Gebühren.
 
-Der Kanton übernimmt die Kosten der Berufsmaturitätsschule für Berufsleute
-(BMB), soweit sie nicht durch Beiträge des Bundes und des Standortkantons sowie
-durch ein Schulgeld des Studierenden gedeckt sind. Das Schulgeld des Studierenden wird durch die Standeskommission festgelegt.
-5
+###### Art. 7 \* Beiträge
 
-Für die Berufs-, Studien- und Laufbahnberatung Erwachsener, welche eine Erstausbildung abgeschlossen haben und während mindestens fünf Jahren erwerbstätig
-waren, erhebt der Kanton kostendeckende Gebühren.
-Art. 73
-Beiträge
+<sup>1</sup> Der Kanton kann Beiträge gewähren:
 
-1
+- a) für Bauten, die der Berufsbildung dienen;
+- b) an Organisationen der Berufsbildung sowie der Berufs-, Studien- und Laufbahnberatung.
 
-Der Kanton kann Beiträge gewähren:
-a) für Bauten, die der Berufsbildung dienen;
-b) an Organisationen der Berufsbildung sowie der Berufs-, Studien- und
-Laufbahnberatung.
-1 Abgeändert durch LdsgB vom 30. April 2006.
-2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
-3 Abgeändert durch LdsgB vom 30. April 2006.
+<sup>2</sup> Die Leistung von Beiträgen gemäss Abs. 1 lit. b dieses Artikels sowie allfällige weitere Beiträge im Rahmen des Bundesgesetzes spricht das Departement zu.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
+# III. Strafbestimmungen
 
-451
+###### Art. 8 \*
 
-2
+<sup>1</sup> Zuwiderhandlungen gemäss Art. 62 und 63 BBG werden nach den Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung vom 26. April 2009 (EG StPO) verfolgt. \*
 
-Die Leistung von Beiträgen gemäss Abs. 1 lit. b dieses Artikels sowie allfällige weitere Beiträge im Rahmen des Bundesgesetzes spricht das Departement zu.
-III. Strafbestimmungen
-Art. 81
-1
+<sup>2</sup> Disziplinarmassnahmen werden durch Verordnung festgelegt.
 
-Zuwiederhandlungen gemäss Art. 62 und 63 BBG werden nach den Bestimmungen
-des Gesetzes über die Strafprozessordnung vom 27. April 1986 verfolgt.
-2
+# IV. Schlussbestimmungen
 
-Disziplinarmassnahmen werden durch Verordnung festgelegt.
-IV. Schlussbestimmungen
-Art. 9
+###### Art. 9 Ausführungsbestimmungen
 
-Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
 
-Ausführungsbestimmungen
+###### Art. 10 \* Inkraftsetzung
 
-Art. 102
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde am 1. August 2004 in
-Kraft.
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde am 1. August 2004 in Kraft.
 
-1 Abgeändert durch LdsgB vom 30. April 2006.
-2 Absatzzahl 1 sowie Abs. 2 und 3 aufgehoben durch StKB vom 8. Februar 2005.
+cGS -
 
-Inkraftsetzung
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.2004 | 01.08.2004 | Erlass | Erstfassung | - |
+| 08.02.2005 | 08.02.2005 | Art. 10 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Erlasstitel | geändert | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 3 Abs. 2 | eingefügt | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 7 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 8 | geändert | - |
+| 26.04.2009 | 01.01.2011 | Art. 8 Abs. 1 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 6 Abs. 1 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.2004 | 01.08.2004 | Erstfassung | - |
+| Erlasstitel | 30.04.2006 | 30.04.2006 | geändert | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 3 Abs. 2 | 30.04.2006 | 30.04.2006 | eingefügt | - |
+| Art. 5 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 Abs. 1 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 6 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 7 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 8 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 8 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 10 | 08.02.2005 | 08.02.2005 | geändert | - |
