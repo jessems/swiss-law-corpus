@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/324/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen un
 
 (EG BGFA)
 
-Vom 02.11.2004 (Stand 01.01.2009)
+Vom 02.11.2004 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -59,6 +59,10 @@ beschliesst:
 - b) der amtlichen Verteidigung;
 - c) des Staates an eine anwaltlich vertretene Person im Falle des Obsiegens oder der Rückweisung an die Vorinstanz;
 - d) der Gegenpartei für deren Anwaltskosten.
+
+###### § 5a \* Abwesenheit der Anwältinnen und Anwälte
+
+<sup>1</sup> Der Regierungsrat regelt durch Verordnung, wie bei Abwesenheit einer Anwältin oder eines Anwalts ausserhalb des Stillstands der Fristen zu verfahren ist.
 
 # 2. Anwaltskommission
 
@@ -177,7 +181,7 @@ beschliesst:
 
 <sup>3</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^4] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*
+*Text im betreffenden Erlass eingefügt.* \*
 
 <sup>4</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^5] wird wie folgt geändert:
 
@@ -221,13 +225,17 @@ i.V. Meier
 |---|---|---|---|---|
 | 02.11.2004 | 01.07.2005 | Erlass | Erstfassung | 2005 S. 168 |
 | 04.12.2007 | 01.01.2009 | § 9 | totalrevidiert | 2008 S. 362 |
+| 23.03.2010 | 01.01.2011 | § 5a | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 20 Abs. 3 | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.11.2004 | 01.07.2005 | Erstfassung | 2005 S. 168 |
+| § 5a | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 9 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 362 |
+| § 20 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 
 [^1]: SR 935.61
 [^2]: AGS Bd. 12 S. 419; 1997 S. 355
