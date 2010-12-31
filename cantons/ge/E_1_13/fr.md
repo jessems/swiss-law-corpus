@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170467/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -44,9 +44,10 @@ Art. 4 Obligations des communes
 Les autorités communales doivent mettre à la disposition des officiers de l’état civil le personnel, le matériel et les locaux nécessaires.
 Art. 5 (3) Autorité de surveillance
 Le département de la sécurité, de la police et de l’environnement (11) (ci‑après : département) constitue l’autorité de surveillance de l’état civil.
-Art. 6 (6) Délégation de compétence
-La compétence attribuée au Conseil d’Etat par l’article 16, lettre g, de la loi d’application du code civil et du code des obligations, du 7 mai 1981 (autorisations pour la célébration du
-mariage d’un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l’un des départements.
+Art. 6 (12) Délégation de compétence
+La compétence attribuée au Conseil d’Etat par l’article 103, alinéa 1, lettre c, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010
+(autorisations pour la célébration du mariage d’un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l’un
+des départements.
 Art. 7 (3) Attributions du département de la sécurité, de la police et de l’environnement (11)
 Le département est l’autorité compétente dans les cas suivants :
 a) demande de rectification (art. 50, al. 2, ordonnance); (9)
@@ -121,10 +122,12 @@ Entrée en vigueur
 16.12.1999
 28.02.2006
 18.05.2010
+28.11.2010
 
 01.01.2000
 28.02.2006
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 7/c, 9
@@ -141,3 +144,4 @@ a. : 3/2
 9. n.t. : 1/1, 3/3, 7/a, 8/a
 10. n.t. : rectification selon 7C/1, B 2 05 (5, 7)
 11. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note))
+12. n.t. : 6
