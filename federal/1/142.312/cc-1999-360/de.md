@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 1. Januar 2009)
+vom 11. August 1999 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -376,9 +376,7 @@ kantonale Behörde auf diese Pflicht hin.
 2 Als Erwerbseinkommen gilt grundsätzlich der massgebende Lohn nach Artikel 5
 
 AHVG21.
-3 Nicht als abgabepflichtiges Erwerbseinkommen im Sinne von Absatz 2 gilt jedes
 
-Ersatzeinkommen, welches weniger als 100 Prozent des massgebenden Lohnes nach
 19
 20
 21
@@ -393,6 +391,9 @@ Asylverordnung 2
 
 142.312
 
+3 Nicht als abgabepflichtiges Erwerbseinkommen im Sinne von Absatz 2 gilt jedes
+
+Ersatzeinkommen, welches weniger als 100 Prozent des massgebenden Lohnes nach
 Absatz 2 der bisherigen Erwerbstätigkeit beträgt, namentlich Leistungen nach dem
 Arbeitslosenversicherungsgesetz vom 25. Juni 198222 sowie dem Bundesgesetz vom
 19. Juni 195923 über die Invalidenversicherung. Gleiches gilt für Entschädigungen
@@ -840,7 +841,7 @@ F
 
 Faktor der Familienstruktur pro Kanton.
 
-V des EDI vom 31. Okt. 2008 über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
+V des EDI über die Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
 SR 832.10
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Juli 2008
 (AS 2009 235).
@@ -1558,8 +1559,8 @@ die Kosten für die Aus- und Weiterbildung nach Artikel 47 Absatz 3.
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
-Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007
-5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Asylverordnung 2
 
@@ -1950,10 +1951,10 @@ Interkantonale Transporte für inhaftierte Personen
 1 Das BFM kann an die Betriebskosten der interkantonalen Transporte von inhaftier-
 
 ten Personen einen jährlichen Beitrag leisten.
-2 Der Beitrag des Bundes bemisst sich nach der Zahl der in die Zuständigkeit des
+2 Der Beitrag des Bundes beläuft sich, unabhängig von der Anzahl der Personen, die
 
-Asylgesetzes fallenden transportierten Personen im Verhältnis zur Zahl der insgesamt transportierten Personen pro Geschäftsjahr. Das BFM entrichtet den jährlichen
-Beitrag an die KKJPD.
+im Auftrage des Bundes transportiert werden, auf einen Drittel der Gesamtkosten
+des Transportsystems. Das BFM entrichtet den jährlichen Beitrag an die KKJPD.66
 3 Für den interkantonalen Transport von Personen, welche nach den Leistungsnor-
 
 men der Transportbetreiber mit den interkantonalen Häftlingstransporten transportiert werden können, die aber trotzdem polizeilich begleitet werden, richtet das BFM
@@ -1962,6 +1963,7 @@ keine Begleitpauschale nach Artikel 58 Absatz 2 Buchstabe a aus.
 63
 64
 65
+66
 
 28
 
@@ -1971,12 +1973,14 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 6087).
 
 Asylverordnung 2
 
 142.312
 
-Art. 6066
+Art. 6067
 Art. 61
 
 Kontrolle
@@ -2001,26 +2005,26 @@ Zweck der Rückkehrhilfe
 pflichtgemässen Rückkehr in den Heimat-, Herkunfts- oder einen Drittstaat von Personen nach Artikel 63.
 2 Selbständige Rückkehr bedeutet, dass eine Person aus eigenem Antrieb oder auf-
 
-grund einer entsprechenden Verfügung die Schweiz verlässt.67
+grund einer entsprechenden Verfügung die Schweiz verlässt.68
 3 Rückkehrhilfemassnahmen können auch Leistungen umfassen, die den Wiederein-
 
-gliederungsprozess der rückkehrenden Person unterstützen.68
+gliederungsprozess der rückkehrenden Person unterstützen.69
 4 Rückkehrhilfe wird nur einmal gewährt. Reisen die Begünstigten nicht aus oder
 
-wieder ein, so haben sie die ausbezahlten Beträge rückzuerstatten.69
-Art. 6370
+wieder ein, so haben sie die ausbezahlten Beträge rückzuerstatten.70
+Art. 6371
 
 Begünstigte
 
 Begünstigte von Rückkehrhilfeleistungen sind Personen, deren Anwesenheitsverhältnis nach dem AsylG oder nach den Bestimmungen der vorläufigen Aufnahmen
-des AuG71 geregelt ist.
+des AuG72 geregelt ist.
 
-66
 67
 68
 69
 70
 71
+72
 
 Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
 (AS 2006 933).
@@ -2043,11 +2047,11 @@ Bürgerrecht. Niederlassung und Aufenthalt
 
 Einschränkungen
 
-1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:72
+1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:73
 
 a.
 
-…73
+…74
 
 b.
 
@@ -2062,14 +2066,14 @@ sie:
 3. eine zumutbare Arbeit nicht annehmen,
 4. die Fürsorgeleistungen missbräuchlich verwenden;
 
-d.74 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
-2 …75
+d.75 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
+2 …76
 3 Der Bezug von Leistungen der Rückkehrhilfe darf keine Verzögerung der Ausreise
 
 bewirken.
-4 …76
+4 …77
 
-2. Abschnitt:77 Rückkehrberatung
+2. Abschnitt:78 Rückkehrberatung
 (Art. 93 Abs. 1 Bst. a AsylG)
 
 Art. 65
@@ -2080,12 +2084,12 @@ Rückkehrberatung
 
 Rückkehrberatungsstellen in den Kantonen, in den Empfangsstellen und an den
 Flughäfen Zürich-Kloten und Genf-Cointrin sorgen für die Verbreitung von Informationen über Rückkehr und Rückkehrhilfe bei kantonalen Behörden, interessierten
-72
 73
 74
 75
 76
 77
+78
 
 30
 
@@ -2107,7 +2111,7 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 Asylverordnung 2
 
 privaten Institutionen und bei Personen aus dem Asylbereich sowie bei Personen
-nach Artikel 60 AuG78. Die Rückkehrberatungsstellen führen individuelle Rückkehrberatungen für Interessierte durch.
+nach Artikel 60 AuG79. Die Rückkehrberatungsstellen führen individuelle Rückkehrberatungen für Interessierte durch.
 Art. 67
 
 Zuständigkeiten
@@ -2153,7 +2157,7 @@ Jura
 Luzern
 Neuenburg
 
-78
+79
 
 Franken
 
@@ -2216,7 +2220,7 @@ Bürgerrecht. Niederlassung und Aufenthalt
 
 ersten Quartal des laufenden Kalenderjahres im Umfang von 80 Prozent auf die
 Ausgleichskonten der Kantone beim Eidgenössischen Kassen- und Rechnungswesen. Der Restbetrag wird jeweils am Ende des Kalenderjahres ausbezahlt, soweit
-der Beitrag gemäss Bundesgesetz vom 5. Oktober 199079 über Finanzhilfen und
+der Beitrag gemäss Bundesgesetz vom 5. Oktober 199080 über Finanzhilfen und
 Abgeltungen nicht gekürzt oder zurückgefordert wird.
 6 Voraussetzung für die Entrichtung der Bundesbeiträge nach Absatz 5 ist das Vor-
 
@@ -2246,7 +2250,7 @@ unterbreiten. Dieses äussert sich zur Zweckmässigkeit des Projektes und entsch
 Art. 69 und 70
 Aufgehoben
 
-3. Abschnitt:80 Programme im Ausland
+3. Abschnitt:81 Programme im Ausland
 (Art. 93 Abs. 1 Bst. c AsylG)
 
 Art. 71
@@ -2258,8 +2262,8 @@ Allgemeines
 bestimmter Personengruppen im Heimat-, Herkunfts- oder Drittstaat und sind zeitlich befristet. Einzelne Teile solcher Programme können auch vor der Ausreise der
 betreffenden Personen stattfinden.
 
-79
 80
+81
 
 32
 
@@ -2302,7 +2306,7 @@ Programme im Sinne von Artikel 71.
 tements für auswärtige Angelegenheiten plant die Programme im Ausland und setzt
 sie um. Dabei handelt sie im Einvernehmen mit dem BFM.
 
-4. Abschnitt:81 Individuelle Rückkehrhilfe
+4. Abschnitt:82 Individuelle Rückkehrhilfe
 (Art. 93 Abs. 1 Bst. d AsylG)
 
 Art. 73
@@ -2327,7 +2331,7 @@ Alter und Aufenthaltsdauer.
 
 Pauschale durch eine materielle Zusatzhilfe ergänzt werden. Darunter fallen indivi-
 
-81
+82
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
@@ -2423,7 +2427,7 @@ Aufgaben der Hilfswerke
 1 Die Schweizerische Flüchtlingshilfe (SFH) ist zuständig für die Koordination und
 
 Sicherstellung der Aufgaben, die den zugelassenen Flüchtlingshilfsorganisationen
-(Hilfswerke) nach Artikel 24 der AsylV 182 übertragen sind.
+(Hilfswerke) nach Artikel 24 der AsylV 183 übertragen sind.
 2 Die Hilfswerke sind zuständig für die Rekrutierung, die Instruktion und die Kon-
 
 trolle ihrer Vertretungen.
@@ -2439,7 +2443,7 @@ Pauschalbeitrag fest.
 
 jede Anhörung werden die Hilfswerke mit einem Pauschalbeitrag von
 305 Franken entschädigt. Diese Pauschale wird mit dem gleichen Index wie beim
-Bundespersonal der Teuerung angepasst.83
+Bundespersonal der Teuerung angepasst.84
 
 3 Die Pauschalbeiträge nach Absatz 2 werden von der SFH dem BFM quartalsweise
 
@@ -2452,11 +2456,11 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 2 vom 22. Mai 199184 wird aufgehoben.
+Die Asylverordnung 2 vom 22. Mai 199185 wird aufgehoben.
 
-82
 83
 84
+85
 
 SR 142.311
 Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
@@ -2538,20 +2542,20 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 41–43 treten am 1. Januar 2001 in Kraft.
 
-Schlussbestimmungen zur Änderung vom 24. März 200485
+Schlussbestimmungen zur Änderung vom 24. März 200486
 Für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren
 Wegweisungsentscheid nach Artikel 44 des Gesetzes vor Inkrafttreten dieser Verordnungsänderung rechtskräftig wurde, richtet der Bund den Kantonen die Pauschalen für Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Gesetzes bis
 längstens zum Ablauf der Ausreisefrist aus. Hat der Bund den Kantonen im Rahmen
 der Vollzugsunterstützung nach Artikel 22a des Bundesgesetzes vom 26. März
-193186 über Aufenthalt und Niederlassung der Ausländer die weitere Abgeltung der
+193187 über Aufenthalt und Niederlassung der Ausländer die weitere Abgeltung der
 Sozialhilfekosten zugesichert, so richtet er ihnen die Pauschalen nach Artikel 88
 Absatz 1 Buchstabe a des Gesetzes bis längstens neun Monate nach Inkrafttreten
 dieser Verordnungsänderung aus. Voraussetzung dazu ist, dass die Kantone das
 Gesuch um Vollzugsunterstützung inklusive Kostenübernahme bis spätestens Ende
 des Monats, in dem diese Verordnung in Kraft tritt, eingereicht haben.
 
-85
 86
+87
 
 AS 2004 1657
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
@@ -2568,11 +2572,11 @@ Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Schlussbestimmung zur Änderung vom 3. Dezember 200487
+Schlussbestimmung zur Änderung vom 3. Dezember 200488
 Die Pauschale nach Artikel 30 Absatz 3 wird für das Jahr 2005 der Teuerung nach
 dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2004 angepasst.
 
-Übergangsbestimmung zur Änderung vom 24. Oktober 200788
+Übergangsbestimmung zur Änderung vom 24. Oktober 200789
 1 Der Bund richtet den Kantonen für jede Person, deren Asyl- und Wegweisungsent-
 
 scheid vor dem 1. Januar 2008 rechtskräftig geworden ist oder deren vorläufige
@@ -2604,15 +2608,15 @@ Rechtskraft der Verfügung über eine erste Vermögenswertabnahme an die Dauer d
 Sonderabgabepflicht angerechnet.
 7 Rückerstattungen, welche gestützt auf eine Zwischenabrechnung nach Artikel 16
 
-AsylV 2 in der Fassung vom 11. August 199989 geleistet wurden, werden den von
+AsylV 2 in der Fassung vom 11. August 199990 geleistet wurden, werden den von
 dieser Zwischenabrechnung betroffenen, sonderabgabepflichtigen Personen vollumfänglich an die Sonderabgabepflicht angerechnet.
 8 Sicherheitsleistungen nach den Artikeln 86 Asylgesetz in der Fassung vom 26. Juni
 
-199890 und 14c Absatz 6 ANAG91 werden unter Anrechnung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000 Fran87
-88
+199891 und 14c Absatz 6 ANAG92 werden unter Anrechnung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000 Fran88
 89
 90
 91
+92
 
 38
 
@@ -2629,11 +2633,11 @@ Asylverordnung 2
 ken vom Bund vereinnahmt und vollumfänglich an die Sonderabgabepflicht angerechnet. Die über den Betrag von 15 000 Franken hinausgehenden Sicherheitsleistungen werden den Kontoinhaberinnen und -inhabern ausbezahlt oder an die
 Sonderabgabepflicht des Ehegatten angerechnet.
 
-Übergangsbestimmung zur Änderung vom 12. Dezember 200892
+Übergangsbestimmung zur Änderung vom 12. Dezember 200893
 Die Pauschalen nach den Artikeln 22 und 23a werden rückwirkend ab dem 1. Juli
 2008 dem Stand der Teuerung per 31. Oktober 2007 angepasst.
 
-92
+93
 
 AS 2009 235
 
