@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23175/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -23,9 +23,9 @@ Sur la proposition de la Direction des finances et de la Chancellerie d’Etat,
 Arrête :
 Art. 1
 Les émoluments à percevoir pour les actes émanant du Grand Conseil, du
-Collège électoral, du Conseil d’Etat, du Tribunal cantonal, des Directions
-et de la Chancellerie cantonale sont fixés, selon le tarif suivant, sans
-préjudice des taxes et émoluments prévus dans les lois, des droits de
+Conseil de la magistrature, du Conseil d’Etat, du Tribunal cantonal, des
+Directions et de la Chancellerie cantonale sont fixés, selon le tarif suivant,
+sans préjudice des taxes et émoluments prévus dans les lois, des droits de
 timbre et d’enregistrement, des frais et débours :
 Concessions, autorisations, approbations
 Fr.
