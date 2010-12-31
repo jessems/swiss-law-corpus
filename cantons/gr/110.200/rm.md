@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50597/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50599/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ gunda lectura)
 
 M dals 27 da matg 2008, 67; PCG 2008/2009, 69; entrà en vigur il 1. da schaner
 2009
-1-7-2010
+1-7-2011
 
 1
 
@@ -77,14 +77,14 @@ Lescha davart la divisiun dal chantun Grischun en districts e circuls
 Pratval, Roten (Rodels), Scharàns (Scharans), Sched (Scheid) 1), Seglias (Sils i.D.), Tràn (Trans) 2), Tumegl (Tumegl/Tomils) 3) e
 Veulden (Feldis/Veulden) 4);
 il circul da Valragn cun las vischnancas da Medel [Valragn] 5), Nufenen, Spleia (Splügen) 6), Sur [Valragn] (Sufers) e Valragn (Hinterrhein);
-il circul da Schons cun las vischnancas d'Andeer 7), Calantgil (Innerferrera) 8), Casti-Vargistagn (Casti-Wergenstein), Clugén (Clugin) 9),
-Donat (Donath) 10), Farera (Ausserferrera) 11), Lon (Lohn), Maton
+il circul da Schons cun las vischnancas d'Andeer 7), Calantgil (Innerferrera) 8), Casti-Vargistagn (Casti-Wergenstein), Clugén (Clugin) 9 ),
 
 1) Veulden, Sched, Tràn e Tumegl han fusiunà a la vischnanca da Tumegl; CCG
 
 dals 28 d'avust 2008; M dals 27 da matg 2008, 49; PCG 2008/2009, 76; entrà en
 vigur il 1. da schaner 2009
-2) Veulden, Sched, Tràn e Tumegl han fusiunà a la vischnanca da Tumegl; CCG
+2)
+Veulden, Sched, Tràn e Tumegl han fusiunà a la vischnanca da Tumegl; CCG
 dals 28 d'avust 2008; M dals 27 da matg 2008, 49; PCG 2008/2009, 76; entrà en
 vigur il 1. da schaner 2009
 3) Veulden, Sched, Tràn e Tumegl han fusiunà a la vischnanca da Tumegl; CCG
@@ -103,16 +103,10 @@ december 2008; M dals 19 d'avust 2008, 533; PCG 2008/2009, 424; entrà en vigur 
 1. da schaner 2008
 9) Andeer, Clugén e Pignieu han fusiunà a la vischnanca d'Andeer; CCG dals 9 da
 december 2008; M dals 19 d'avust 2008, 533; PCG 2008/2009, 424; entrà en vigur il 1. da schaner 2009
-10) Donat e Pazen-Farden han fusiunà a la vischnanca da Donat; CCG dals 26 da
-november 2002; M dals 17 da settember 2002, 177; PCG 2002/2003, 700; ils
-nums locals tudestgs èn vegnids midads sco suonda: Patzen en Pazen e Fardün
-en Farden
-11) Farera e Calantgil han fusiunà a la vischnanca da Farera; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 418; PCG 2007/2008, 349; entrà en vigur il
-1. da schaner 2008
 
 2
 
-1-7-2010
+1-7-2011
 
 Lescha davart la divisiun dal chantun Grischun en districts e circuls
 
@@ -124,17 +118,14 @@ IV.
 
 V.
 1.
-2.
-3.
-4.
 
 110.200
 
-(Mathon), Pazen-Farden (Patzen-Fardün) 1), Pignieu (Pignia) 2),
-Runtgaglia (Rongellen) e Ziràn-Reschen (Zillis-Reischen);
-il circul da Tusaun cun las vischnancas da Cazas (Cazis) 3), Flearda
-(Flerden), Masagn (Masein), Preaz (Präz) 4), Purtagn (Portein) 5),
-Sarn 6), Tartar 7), Tschappina, Tusaun (Thusis) ed Urmagn (Urmein).
+Donat (Donath) 1 ), Farera (Ausserferrera) 2 ), Lon (Lohn), Maton
+(Mathon), Pazen-Farden (Patzen-Fardün) 3), Pignieu (Pignia) 4), RunRuntgaglia (Rongellen) e Ziràn-Reschen (Zillis-Reischen);
+il circul da Tusaun cun las vischnancas da Cazas (Cazis) 5), Flearda
+(Flerden), Masagn (Masein), Preaz (Präz) 6), Purtagn (Portein) 7),
+Sarn 8), Tartar 9), Tschappina, Tusaun (Thusis) ed Urmagn (Urmein).
 
 District dal Plaun cumpigliond:
 il circul da Razén cun las vischnancas da Domat (Domat/Ems), Panaduz (Bonaduz) e Razén (Rhäzüns);
@@ -144,24 +135,20 @@ il circul da Trin cun las vischnancas da Favugn (Felsberg), Flem
 District da l'En cumpigliond:
 il circul da Ramosch cun las vischnancas da Ramosch, Samignun
 (Samnaun) e Tschlin;
-il circul da Suot Tasna cun las vischnancas da Ftan, Scuol e Sent;
-il circul da Sur Tasna cun las vischnancas d'Ardez, Guarda, Lavin,
-Susch, Tarasp e Zernez;
-8)il circul da la Val Müstair cun las vischnancas da Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava.
 
 1) Donat e Pazen-Farden han fusiunà a la vischnanca da Donat; CCG dals 26 da
 
 november 2002; M dals 17 da settember 2002, 177; PCG 2002/2003, 700; ils
 nums locals tudestgs èn vegnids midads sco suonda: Patzen en Pazen e Fardün
 en Farden
-2) Andeer, Clugén e Pignieu han fusiunà a la vischnanca d'Andeer; CCG dals 9 da
+2) Farera e Calantgil han fusiunà a la vischnanca da Farera; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 418; PCG 2007/2008, 349; entrà en vigur il
+1. da schaner 2008
+3) Donat e Pazen-Farden han fusiunà a la vischnanca da Donat; CCG dals 26 da
+november 2002; M dals 17 da settember 2002, 177; PCG 2002/2003, 700; ils
+nums locals tudestgs èn vegnids midads sco suonda: Patzen en Pazen e Fardün
+en Farden
+4) Andeer, Clugén e Pignieu han fusiunà a la vischnanca d'Andeer; CCG dals 9 da
 december 2008; M dals 19 d'avust 2008, 533; PCG 2008/2009, 424; entrà en vigur il 1. da schaner 2009
-3) Cazas, Purtagn, Preaz, Sarn e Tartar han fusiunà a la vischnanca da Cazas; CCG
-dals 8 da december 2009; M dals 25 d'avust 2009, 187; PCG 2009/2010, 273;
-entrà en vigur il 1. da schaner 2010
-4) Cazas, Purtagn, Preaz, Sarn e Tartar han fusiunà a la vischnanca da Cazas; CCG
-dals 8 da december 2009; M dals 25 d'avust 2009, 187; PCG 2009/2010, 273;
-entrà en vigur il 1. da schaner 2010
 5) Cazas, Purtagn, Preaz, Sarn e Tartar han fusiunà a la vischnanca da Cazas; CCG
 dals 8 da december 2009; M dals 25 d'avust 2009, 187; PCG 2009/2010, 273;
 entrà en vigur il 1. da schaner 2010
@@ -171,16 +158,27 @@ entrà en vigur il 1. da schaner 2010
 7) Cazas, Purtagn, Preaz, Sarn e Tartar han fusiunà a la vischnanca da Cazas; CCG
 dals 8 da december 2009; M dals 25 d'avust 2009, 187; PCG 2009/2010, 273;
 entrà en vigur il 1. da schaner 2010
-8) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava han fusiunà a la
-vischnanca da Val Müstair; CCG dals 28 d'avust 2008; M dals 3 da zercladur
-2008, 167; PCG 2008/2009, 78; entrà en vigur il 1. da schaner 2009
-1-7-2010
+8) Cazas, Purtagn, Preaz, Sarn e Tartar han fusiunà a la vischnanca da Cazas; CCG
+dals 8 da december 2009; M dals 25 d'avust 2009, 187; PCG 2009/2010, 273;
+entrà en vigur il 1. da schaner 2010
+9) Cazas, Purtagn, Preaz, Sarn e Tartar han fusiunà a la vischnanca da Cazas; CCG
+dals 8 da december 2009; M dals 25 d'avust 2009, 187; PCG 2009/2010, 273;
+entrà en vigur il 1. da schaner 2010
+1-7-2011
 
 3
 
 110.200
 
 Lescha davart la divisiun dal chantun Grischun en districts e circuls
+2.
+3.
+4.
+
+il circul da Suot Tasna cun las vischnancas da Ftan, Scuol e Sent;
+il circul da Sur Tasna cun las vischnancas d'Ardez, Guarda, Lavin,
+Susch, Tarasp e Zernez;
+1)il circul da la Val Müstair cun las vischnancas da Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava.
 
 VI.
 1.
@@ -188,7 +186,7 @@ VI.
 
 District da Landquart cumpigliond:
 il circul dals Tschintg Vitgs cun las vischnancas da Haldenstein, Igis,
-Mastrils, Says 1), Trimmis 2), Vaz sut (Untervaz) e Zizers;
+Mastrils, Says 2), Trimmis 3), Vaz sut (Untervaz) e Zizers;
 il circul da Maiavilla cun las vischnancas da Fläsch, Jenins, Maiavilla
 (Maienfeld) e Malans.
 
@@ -198,30 +196,19 @@ VII.
 
 District da Malögia cumpigliond:
 
-il circul da la Bregaglia cun las vischnancas da Bondo 3), Castasegna 4), Soglio 5), Stampa 6) e Vicosoprano 7);
+il circul da la Bregaglia cun las vischnancas da Bondo 4), Castasegna 5), Soglio 6), Stampa 7) e Vicosoprano 8);
 il circul da l'Engiadin'ota cun las vischnancas da Bever, Madulain, La
 Punt-Chamues-ch, Puntraschigna (Pontresina), Samedan, San Murezzan (St. Moritz), S-chanf, Schlarigna (Celerina/Schlarigna), Segl (Sils
 i.E./Segl), Silvaplauna (Silvaplana) e Zuoz.
 
-VIII. District da la Moesa cumpigliond:
-1.
-2.
-3.
+1) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava han fusiunà a la
 
-il circul da la Calanca cun las vischnancas d'Arvigo, Braggio, Buseno, Castaneda, Cauco, Rossa, Sta. Maria i.C. e Selma;
-il circul da Mesauc cun las vischnancas da Lostallo, Mesauc (Mesocco) e Soazza;
-il circul da Roveredo cun las vischnancas da Cama, Grono, Leggia,
-Roveredo, San Vittore e Verdabbio.
-
-1) Says e Trimmis han fusiunà a la vischnanca da Trimmis; CCG dals 3 da decem-
-
-ber 2007; M dals 14 d'avust 2007, 383; PCG 2007/2008, 344; entrà en vigur il
-1. da schaner 2008
+vischnanca da Val Müstair; CCG dals 28 d'avust 2008; M dals 3 da zercladur
+2008, 167; PCG 2008/2009, 78; entrà en vigur il 1. da schaner 2009
 2) Says e Trimmis han fusiunà a la vischnanca da Trimmis; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 383; PCG 2007/2008, 344; entrà en vigur il
 1. da schaner 2008
-3) Bondo, Castasegna, Soglio, Stampa e Vicosoprano han fusiunà a la vischnanca
-da Bregaglia; CCG dals 11 da favrer 2009; M dals 4 da november 2009, 895;
-PCG 2008/2009, 619; entrà en vigur il 1. da schaner 2010
+3) Says e Trimmis han fusiunà a la vischnanca da Trimmis; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 383; PCG 2007/2008, 344; entrà en vigur il
+1. da schaner 2008
 4) Bondo, Castasegna, Soglio, Stampa e Vicosoprano han fusiunà a la vischnanca
 da Bregaglia; CCG dals 11 da favrer 2009; M dals 4 da november 2009, 895;
 PCG 2008/2009, 619; entrà en vigur il 1. da schaner 2010
@@ -234,12 +221,22 @@ PCG 2008/2009, 619; entrà en vigur il 1. da schaner 2010
 7) Bondo, Castasegna, Soglio, Stampa e Vicosoprano han fusiunà a la vischnanca
 da Bregaglia; CCG dals 11 da favrer 2009; M dals 4 da november 2009, 895;
 PCG 2008/2009, 619; entrà en vigur il 1. da schaner 2010
+8) Bondo, Castasegna, Soglio, Stampa e Vicosoprano han fusiunà a la vischnanca
+da Bregaglia; CCG dals 11 da favrer 2009; M dals 4 da november 2009, 895;
+PCG 2008/2009, 619; entrà en vigur il 1. da schaner 2010
 
 4
 
-1-7-2010
+1-7-2011
 
 Lescha davart la divisiun dal chantun Grischun en districts e circuls
+
+110.200
+
+VIII. District da la Moesa cumpigliond:
+1.
+2.
+3.
 
 IX.
 1.
@@ -249,10 +246,11 @@ IX.
 X.
 1.
 2.
-3.
-4.
 
-110.200
+il circul da la Calanca cun las vischnancas d'Arvigo, Braggio, Buseno, Castaneda, Cauco, Rossa, Sta. Maria i.C. e Selma;
+il circul da Mesauc cun las vischnancas da Lostallo, Mesauc (Mesocco) e Soazza;
+il circul da Roveredo cun las vischnancas da Cama, Grono, Leggia,
+Roveredo, San Vittore e Verdabbio.
 
 District da la Plessur cumpigliond:
 il circul da Cuira cun la vischnanca da Cuira (Chur);
@@ -261,11 +259,8 @@ il circul dal Scanvetg cun las vischnancas d'Arosa, Calfreisen, Castiel, Langwie
 St. Peter 7).
 
 District dal Partenz/Tavau cumpigliond:
-
 il circul da Tavau cun la vischnanca da Tavau (Davos) 8);
 il circul da Jenaz cun las vischnancas da Fideris, Furna e Jenaz;
-il circul da Claustra cun la vischnanca da Claustra-Serneus (KlostersSerneus);
-il circul da Küblis cun las vischnancas da Cunter en il Partenz (Conters i.P.), Küblis e Saas (Saas i.P.);
 
 1) Churwalden, Malix e Parpan han fusiunà a la vischnanca da Churwalden; CCG
 
@@ -290,14 +285,15 @@ december 2007; M dals 14 d'avust 2007, 400; PCG 2007/2008, 348; entrà en vigur 
 8) Tavau e Tain han fusiunà a la vischnanca da Tavau; CCG dals 28 d'avust 2008;
 M dals 27 da matg 2008, 67; PCG 2008/2009, 69; entrà en vigur il 1. da schaner
 2009
-1-7-2010
+1-7-2011
 
 5
 
 110.200
 
 Lescha davart la divisiun dal chantun Grischun en districts e circuls
-
+3.
+4.
 5.
 6.
 7.
@@ -308,30 +304,23 @@ XI.
 
 3.
 
-4.
-5.
-
+il circul da Claustra cun la vischnanca da Claustra-Serneus (KlostersSerneus);
+il circul da Küblis cun las vischnancas da Cunter en il Partenz (Conters i.P.), Küblis e Saas (Saas i.P.);
 il circul da Luzein cun las vischnancas da Luzein, St. Antönien 1) e
 St. Antönien-Ascharina 2);
-il circul da Schiers cun las vischnancas da Grüsch e Schiers;
-il circul da Seewis cun las vischnancas da Fanas, Seewis 3) e
-Valzeina.
+il circul da Schiers cun las vischnancas da Grüsch 3) e Schiers;
+il circul da Seewis cun las vischnancas da Fanas 4), Seewis 5) e
+Valzeina 6).
 
 District da la Surselva cumpigliond:
 il circul da la Cadi cun las vischnancas da Breil (Breil/Brigels), Medel/Lucmagn, Mustér (Disentis/Mustér), Schlans, Sumvitg, Tujetsch
 e Trun;
 il circul da la Foppa cun las vischnancas da Castrisch, Falera,
-Flond 4), Glion (Ilanz), Laax, Ladir, Luven, Pitasch Riein, Ruschein,
+Flond 7), Glion (Ilanz), Laax, Ladir, Luven, Pitasch Riein, Ruschein,
 Sagogn, Schluein, Schnaus, Sevgein, Valendau (Valendas) e Versomi
 (Versam);
-il circul da la Lumnezia cun las vischnancas da Camuns 5), Cumbel,
-Degen, Duin (Duvin), Lumbrein, Morissen, S. Martin, Surcasti 6),
-Surcuolm 7), Tersnaus 8), Uors-Peiden 9), Val S. Pieder (Vals), Vella,
-Vella, Vignogn e Vrin;
-il circul da Rueun cun las vischnancas d'Andiast, Pigniu, Rueun, Siat,
-Sursaissa (Obersaxen) e Vuorz (Waltensburg/Vuorz);
-il circul da Stussavgia cun las vischnancas da Stussavgia (Safien) e
-Tenna.
+il circul da la Lumnezia cun las vischnancas da Camuns 8), Cumbel,
+Degen, Duin (Duvin), Lumbrein, Morissen, S. Martin, Surcasti 9 ),
 
 1) St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antö-
 
@@ -339,34 +328,46 @@ nien; CCG dal 1. da settember 2006; M dals 30 da matg 2006, 331; PCG
 2006/2007, 272
 2) St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M dals 30 da matg 2006, 331; PCG
 2006/2007, 272
-3) Seewis en il Partenz (Seewis i.P.)
-4) Flond e Surcuolm han fusiunà a la vischnanca da Mundaun; CCG dals 9 da december 2008; M dals 19 d'avust 2008, 547; PCG 2008/2009, 426; entrà en vigur
-il 1. da schaner 2009
-5) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; CCG dals 27 da november 2001; M dals 11 da settember 2001, 407; PCG
-2001/2002, 434
-6) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+3) Grüsch, Fanas e Valzeina han fusiunà a la vischnanca da Grüsch; CCG dals 7 da
+december 2011; M dals 24 d'avust 2010, 401; PCG 2010/2011, 372; entrà en vigur il 1. da schaner 2011
+4) Grüsch, Fanas e Valzeina han fusiunà a la vischnanca da Grüsch; CCG dals 7 da
+december 2011; M dals 24 d'avust 2010, 401; PCG 2010/2011, 372; entrà en vigur il 1. da schaner 2011
+5) Seewis en il Partenz (Seewis i.P.)
+6) Grüsch, Fanas e Valzeina han fusiunà a la vischnanca da Grüsch; CCG dals 7 da
+december 2011; M dals 24 d'avust 2010, 401; PCG 2010/2011, 372; entrà en vigur il 1. da schaner 2011
 7) Flond e Surcuolm han fusiunà a la vischnanca da Mundaun; CCG dals 9 da december 2008; M dals 19 d'avust 2008, 547; PCG 2008/2009, 426; entrà en vigur
 il 1. da schaner 2009
-8) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+8) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; CCG dals 27 da november 2001; M dals 11 da settember 2001, 407; PCG
+2001/2002, 434
 9) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
 
 6
 
-1-7-2010
+1-7-2011
 
 Lescha davart la divisiun dal chantun Grischun en districts e circuls
 
+4.
+5.
+
 110.200
+
+Surcuolm 1), Tersnaus 2), Uors-Peiden 3), Val S. Pieder (Vals), Vella,
+Vella, Vignogn e Vrin;
+il circul da Rueun cun las vischnancas d'Andiast, Pigniu, Rueun, Siat,
+Sursaissa (Obersaxen) e Vuorz (Waltensburg/Vuorz);
+il circul da Stussavgia cun las vischnancas da Stussavgia (Safien) e
+Tenna.
 
 Art. 2
 1
-Las prescripziuns da la lescha da vischnancas dal chantun Grischun 1) da- Midadas
+Las prescripziuns da la lescha da vischnancas dal chantun Grischun 4) Midadas
 davart l'incorporaziun sco er davart la fixaziun e davart la midada da
 cunfins communals vegnan applitgadas confurm al senn per ils circuls che
 appartegnan al medem district.
 2
 La fixaziun e la midada dals cunfins da la vischnanca e dal circul vala
-senza auter er per il district.
+senz'auter er per il district.
 3
 Midadas en l'effectiv dals districts pon mo succeder cun la revisiun da
 questa lescha.
@@ -384,11 +385,16 @@ vegn manada.
 Art. 4
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha cun il me- Aboliziun dal
 dretg vertent
-dem num dal 1. d'avrigl 1851 2).
+dem num dal 1. d'avrigl 1851 5).
 
-1) DG 175.050
-2) vDG 17 e midadas tenor il register da materias dal DG
+1) Flond e Surcuolm han fusiunà a la vischnanca da Mundaun; CCG dals 9 da de-
 
-1-7-2010
+cember 2008; M dals 19 d'avust 2008, 547; PCG 2008/2009, 426; entrà en vigur
+il 1. da schaner 2009
+2) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+3) Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+4) DG 175.050
+5) vDG 17 e midadas tenor il register da materias dal DG
+1-7-2011
 
 7
