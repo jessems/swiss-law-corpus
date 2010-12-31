@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.210"
 title: "Dekret über das Verfahren gemäss § 18 Spitalgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/983/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/310"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG)
-Vom 2. Dezember 2003 (Stand 1. Januar 2009)
+Vom 2. Dezember 2003 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 18 Abs. 2 des Spitalgesetzes (SpiG) vom 25. Februar 2003 1),
@@ -27,7 +27,8 @@ Inhalt und Modalitäten des jährlichen Leistungsvertrags keine Einigung erzielt
 werden konnte.
 2
 Soweit das Spitalgesetz oder dieses Dekret keine Abweichungen enthalten, gelten
-die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2). 3)
+die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2). 3)
 § 2
 Verfügung
 1
@@ -69,16 +70,15 @@ Die Beschwerdefrist beträgt 30 Tage. 1)
 Richterlich bestimmte Fristen sind nur ausnahmsweise, aus wichtigen Gründen, zu
 erstrecken.
 3
-Die Vorschriften über die Gerichtsferien gelten nicht.
+Die Vorschriften über den Stillstand der Fristen des Zivilprozessrechts gelten
+nicht. 2)
 1
 
 § 5
 Zweiter Schriftenwechsel
+1
 Auf die Anordnung eines zweiten Schriftenwechsels ist in der Regel zu verzichten.
 Statt dessen kann möglichst rasch eine mündliche Verhandlung angesetzt werden.
-
-1
-
 § 6
 Beweiserhebung
 Die Unterlagen aus den vorangegangenen Vertragsverhandlungen sind offen zu
@@ -111,9 +111,7 @@ Beteiligten über den voraussichtlichen Zeitpunkt der Eröffnung zu informieren.
 Fassung gemäss Ziff. 4. des Dekrets über die Anpassung der kantonalen Dekrete an das
 Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1. Januar 2009
 (AGS 2008 S. 392).
-Fassung gemäss Ziff. 4. des Dekrets über die Anpassung der kantonalen Dekrete an das
-Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 392).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
 
 331.210
 § 9
