@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/177018/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a) de modifier l’architecture, le volume, l’implantation, la destination, la
 b) la création de nouveaux logements, notamment dans les combles;
 c) la création d’installations nouvelles d’une certaine importance, telles que chauffage, distribution d’eau chaude, ascenseur, salles de bains et cuisines;
 d) la rénovation, c’est-à-dire la remise en état, même partielle, de tout ou partie d’une maison d’habitation, en améliorant le confort existant sans modifier la distribution des
-logements, sous réserve de l’alinéa 2 ci-dessous.(2)
+logements, sous réserve de l’alinéa 2 ci‑dessous.(2)
 2 Par travaux d’entretien, non assujettis à la présente loi, il faut entendre les travaux courants d’entretien faisant partie des frais d’exploitation ordinaires d’une maison d’habitation. Les
 travaux raisonnables d’entretien régulier ne sont pas considérés comme travaux de transformation, pour autant qu’ils n’engendrent pas une amélioration du confort existant.(2)
 Changement d’affectation
@@ -59,7 +59,7 @@ c) l’aliénation d’appartements loués, en application de l’article 39.
 4 Il n’y a pas de changement d’affectation lorsque des locaux à usage commercial, administratif, artisanal ou industriel ont été temporairement affectés à l’habitation et qu’ils retrouvent
 leur destination commerciale, administrative, artisanale ou industrielle antérieure, pour autant qu’ils n’aient jamais été précédemment affectés au logement.(2)
 Art. 4 Compétence
-Le département des constructions et des technologies de l’information (9) (ci-après : le département) est l’autorité compétente pour l’application de la présente loi.
+Le département des constructions et des technologies de l’information (9) (ci‑après : département) est l’autorité compétente pour l’application de la présente loi.
 
 Chapitre II Démolitions
 Art. 5 Principe
@@ -86,7 +86,7 @@ c) du genre de l’immeuble;
 d) du nombre de pièces et des appartements, ainsi que de la surface des logements nouvellement créés.
 3 Par besoins prépondérants de la population, il faut entendre les loyers accessibles à la majorité de la population.
 Au 1 er janvier 1999, les loyers correspondant aux besoins prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce par année.
-Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des
+Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous les 2 ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des
 contribuables personnes physiques.
 La fourchette des loyers peut exceptionnellement être dépassée si des circonstances particulières le justifient, soit si :
 – la surface brute locative des pièces est importante;
@@ -151,7 +151,7 @@ d) du nombre de pièces et de la surface des appartements ainsi que de la surfac
 e) des exigences liées à l’objectif de préservation du patrimoine.
 3 Par besoins prépondérants de la population, il faut entendre les loyers accessibles à la majorité de la population. Au 1 er janvier 1999, les loyers correspondant aux besoins
 prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce par année. Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous
-les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques. (7)
+les 2 ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques. (7)
 4 La fourchette des loyers peut exceptionnellement être dépassée si la surface brute locative des pièces est importante. (7)
 5 La fourchette des loyers peut être dépassée si des circonstances particulières le justifient, soit si :
 – la protection du patrimoine génère des coûts supplémentaires.
@@ -194,8 +194,8 @@ niveau lorsqu’il apparaît qu’il permet économiquement au propriétaire de 
 4 Le coût des travaux se rapportant à une surélévation d'immeubles au sens des articles 23, alinéas 3 à 7, et 27, alinéas 3 à 7, de la loi sur les constructions et les installations
 diverses, du 14 avril 1988, ne peut pas être répercuté sur le montant des loyers des logements existants.(10)
 Art. 12 Durée du contrôle
-Les loyers et les prix de vente maximaux ainsi fixés sont soumis au contrôle de l’Etat, pendant une période de cinq à dix ans pour les constructions nouvelles et pendant une période de
-trois ans pour les immeubles transformés ou rénovés, durée qui peut être portée à cinq ans en cas de transformation lourde.(2)
+Les loyers et les prix de vente maximaux ainsi fixés sont soumis au contrôle de l’Etat, pendant une période de 5 à 10 ans pour les constructions nouvelles et pendant une période de 3
+ans pour les immeubles transformés ou rénovés, durée qui peut être portée à 5 ans en cas de transformation lourde. (2)
 Art. 13 Affectation locative
 Lorsqu’une autorisation est accordée, le département impose, en règle générale, l’affectation locative des logements pendant la durée du contrôle des loyers institué par l’article 12.
 Art. 14 Modifications pendant le contrôle
@@ -238,7 +238,7 @@ Art. 17 Crédit d’investissement
 conjoncturel.
 Budgets d’investissement
 
-2 Ce crédit est réparti en deux tranches annuelles de 10 000 000 F inscrites au budget d’investissement des années 1996 et 1997 sous la rubrique 52.01.00.568.01.
+2 Ce crédit est réparti en 2 tranches annuelles de 10 000 000 F inscrites au budget d’investissement des années 1996 et 1997 sous la rubrique 52.01.00.568.01.
 Financement
 
 3 Le financement de ce crédit est assuré par le recours à l’emprunt dans les limites du cadre directeur du plan financier quadriennal adopté le 2 septembre 1992 par le Conseil d’Etat
@@ -252,7 +252,7 @@ Crédit complémentaire d’investissement
 d’investissement en 1997 sous la rubrique 52.01.00.568.01.(1)
 Evaluation
 
-6 Tous les deux ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8)
+6 Tous les 2 ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8)
 Crédit d’investissement
 
 7 Un second crédit supplémentaire de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et permettre la mise
@@ -332,7 +332,7 @@ Lorsqu’il constate ou apprend qu’un appartement demeure vide sans motif lég
 les dispositions du présent chapitre et l’invite à indiquer par écrit dans les 15 jours les motifs pour lesquels et la date depuis laquelle l’appartement est laissé vide.
 Art. 31 Sommation
 1 Lorsqu’à l’expiration du délai de l’article 30, deuxième phrase, le propriétaire ne rapporte pas la preuve d’un motif légitime quant au maintien d’un appartement vide, ou lorsqu’il ne
-donne pas suite à la demande de renseignements, le département peut lui adresser une sommation. Il l’invite à relouer dans le délai de deux mois l’appartement vide, à un loyer
+donne pas suite à la demande de renseignements, le département peut lui adresser une sommation. Il l’invite à relouer dans le délai de 2 mois l’appartement vide, à un loyer
 raisonnable, soit au locataire de son choix, soit à une personne proposée par l’office du logement social.
 2 La sommation mentionne que le refus d’y donner suite est passible, conformément à l’article 44, de l’amende administrative prévue à l’article 137 de la loi sur les constructions et les
 installations diverses, du 14 avril 1988, et qu’il ouvre la faculté à l’Etat de prendre des mesures prévues par l’article 32.
@@ -443,28 +443,27 @@ individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraie
 3 La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent solidairement de l’amende et des frais.
 
 Chapitre X Voies de recours
-Art. 45(11) Recours à la commission cantonale de recours en matière administrative
+Art. 45(11) Recours au Tribunal administratif de première instance (15)
 1 Les décisions prises et autorisations délivrées par le département en application de la présente loi doivent être publiées dans la Feuille d’avis officielle et sont susceptibles d’un
-recours, dans les 30 jours, auprès de la commission cantonale de recours en matière administrative. La publication mentionne l’application de la présente loi.
-2 Les décisions prises par le département ou le Conseil d'Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d'un recours dans le délai de 30 jours auprès du Tribunal
-administratif. Dans le cas d'application des articles 26 à 38 de la présente loi, le recours n'a pas d'effet suspensif, sauf s'il est restitué à la requête du recourant.
-Composition de la commission de recours
+recours, dans les 30 jours, auprès du Tribunal administratif de première instance (15). La publication mentionne l’application de la présente loi.
+2 Les décisions prises par le département ou le Conseil d'Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d'un recours dans le délai de 30 jours auprès de la
+chambre administrative de la Cour de justice(15). Dans le cas d'application des articles 26 à 38 de la présente loi, le recours n'a pas d'effet suspensif, sauf s'il est restitué à la requête
+du recourant.
+Composition du Tribunal administratif de première instance
 
-3 Pour les causes relevant de l’application de la présente loi, la commission cantonale de recours en matière administrative siège dans la composition suivante :
-a) 1 juge au Tribunal de première instance, qui la préside;
-b) 1 architecte représentant les milieux professionnels de sa branche;
-c) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
-d) 1 représentant des milieux immobiliers;
-e) 1 représentant des organisations de défense des locataires.
-4 (12)
+3 Pour les causes relevant de l’application de la présente loi, le Tribunal administratif de première instancesiège dans la composition d’un juge, qui le préside, et des juges assesseurs
+suivants :
+a) 1 architecte représentant les milieux professionnels de sa branche;
+b) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
+c) 1 représentant des bailleurs;
+d) 1 représentant des organisations de défense des locataires. (14)
+4 Les juges assesseurs sont élus sur proposition des organisations représentatives intéressées. (14)
 Qualité pour recourir
 
-5 Ont la qualité pour recourir auprès de la commission cantonale de recours en matière administrative et du Tribunal administratif contre les décisions prises en vertu de la présente loi
-les personnes visées à l’article 60 de la loi sur la procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de
-propriétaires d’importance cantonale, qui existent depuis 3 ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
-Art. 46(3) Recours au Tribunal administratif
-Au surplus, le recours au Tribunal administratif contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi
-sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+5 Ont la qualité pour recourir auprès du Tribunal administratif de première instance (15) et de la chambre administrative de la Cour de justice (15) contre les décisions prises en vertu de
+la présente loi les personnes visées à l’article 60 de la loi sur la procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de
+locataires et de propriétaires d’importance cantonale, qui existent depuis 3 ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
+Art. 46(14)
 Art. 47(3)
 
 Chapitre XI Dispositions finales et transitoires
@@ -528,6 +527,12 @@ faveur des locataires et de l’emploi)
 17.09.2009
 05.08.2010
 
+26.09.2010
+01.01.2011
+
+01.01.2011
+01.01.2011
+
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
 2. n. : 6/3, 8/2 phr. 3, 11/2-3, 15/6, 42A-43A, 50/3;
@@ -546,3 +551,5 @@ a. : 24/3, 47
 13. n. : 6/3 paragraphes 5, 6 et 7, 9/6;
 n.t. : 6/3 paragraphe 4;
 a. : 9/5b, 9/5c
+14. n. : 45/4; n.t. : 45/3; a. : 46
+15. n.t. : rectification selon 7C/1, B 2 05 (45 (note), 45/1, 45/2, 45/5)
