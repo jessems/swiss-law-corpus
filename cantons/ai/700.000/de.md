@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "700.000"
 title: "Baugesetz"
 lang: "de"
-version: "2009-04-26"
-source: "https://www.lexfind.ch/tolv/3071/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/967"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 700.000
@@ -50,8 +50,8 @@ c) Erteilung von Ausnahmebewilligungen gemäss Art. 64 dieses Gesetzes;
 
 Der Grosse Rat erlässt eine Verordnung zum Baugesetz. Er genehmigt den kantonalen Richtplan und kantonale Sondernutzungspläne. Er kann allgemein anerkannte
 1 Mit Revisionen vom 30. April 1989, 28. April 1991, 25. April 1993, 30. April 1995, 28. April 1996,
-25. April 1999, 30. April 2000, 29. April 2001, 27. April 2003, 25. April 2004, 24. April 2005 und 26.
-April 2009.
+25. April 1999, 30. April 2000, 29. April 2001, 27. April 2003, 25. April 2004, 24. April 2005 und
+26. April 2009.
 2 Ingress abgeändert durch LdsgB vom 25. April 2004.
 3 Ergänzt (Abs. 1 lit. b), abgeändert (Abs. 2) durch LdsgB vom 28. April 1991. Änderung der Zuständigkeitsregelung in Abs. 1 lit. c, Abs. 5 und 6 (Aufhebung der Landesbaukommission), Streichung von
 Abs. 1 lit. e und Anfügung von Abs. 7 durch LdsgB vom 30. April 1995 (Inkrafttreten: 19. Juni 1995).
@@ -61,7 +61,7 @@ Abs. 1 lit. e und Anfügung von Abs. 7 durch LdsgB vom 30. April 1995 (Inkrafttr
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -125,7 +125,7 @@ April 2004.
 2 Abgeändert (Abs. 2 und 3) und eingefügt (Abs. 4) durch LdsgB vom 30. April 1995 (Inkrafttreten:
 19. Juni 1995). Abgeändert (Abs. 1, 3 und 4) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 700.000
@@ -193,7 +193,7 @@ Genehmigung des Grossen Rates rechtskräftig. Geringfügige Planänderungen sind
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -251,7 +251,7 @@ Für Materialabbaustellen und Deponien über 50’000 m oder bei einer Dauer von
 geändert (Abs. 3) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom 25. April
 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 700.000
@@ -305,7 +305,7 @@ vom 27. April 2003.
 
 Rechtsschutz
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -360,7 +360,7 @@ Gleichzeitig mit dem Zonenplan legen die Bezirke fest, in welcher zeitlichen Rei
 aufgehoben durch LdsgB vom 27. April 2003.
 7 Neue Fassung durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 700.000
@@ -415,7 +415,7 @@ abgeändert (Abs. 1 Ziff. II. lit. b) und eingefügt (Abs. 3 vorletzte Linea) du
 
 Zonenarten
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -480,7 +480,7 @@ Grundeigentümern zu tragen.
 2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 3 Eingefügt durch LdsgB vom 30. April 1989.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
 700.000
@@ -542,7 +542,7 @@ Weitere Details, wie Nutzungsart, geschlossene bauliche Einheit der Neu- und Erw
 
 Weilerzonen
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -605,7 +605,7 @@ Fassung durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom 25.
 2004.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 11
 
 700.000
@@ -675,7 +675,7 @@ Kanton angemessene Beiträge, die vom Grossen Rat bestimmt werden. Die Beitragsl
 Natur-, Landschafts- und
 Ortsbildschutzzonen
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -747,7 +747,7 @@ wenn sie mit dem bisherigen Recht und dem aufgelegten Plan oder Reglement übere
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Neue Fassung durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 13
 
 700.000
@@ -802,7 +802,7 @@ vom 26. April 1998 (StrG, Inkrafttreten: 1. Januar 1999).
 
 Quartierplan
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -869,7 +869,7 @@ Der Grosse Rat erlässt auf dem Verordnungswege für die Erstellung von Quartier
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003 und 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 15
 
 700.000
@@ -927,7 +927,7 @@ durch LdsgB vom 25. April 2004.
 Erschliessung
 durch Private
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -982,7 +982,7 @@ Die Ausführungsvorschriften werden durch den Grossen Rat auf dem Verordnungsweg
 
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 17
 
 700.000
@@ -1044,7 +1044,7 @@ durch LdsgB vom 27. April 2003.
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1104,7 +1104,7 @@ mit einem zeitlich nicht beschränkten Bauverbot belastet, so kann der Grundeige
 1 Abgeändert (Abs. 2, 3 und 4) durch LdsgB vom 25. April 2004.
 2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 19
 
 700.000
@@ -1165,7 +1165,7 @@ Kostentragung beigezogen.
 Kostentragung
 und Beiträge
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1223,7 +1223,7 @@ weniger einschneidende Massnahmen nicht genügen.
 1 Abgeändert (Abs. 4) durch LdsgB vom 30. April 1995 (vgl. Fussnote zu Art. 2) und vom 27. April
 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 21
 
 700.000
@@ -1283,7 +1283,7 @@ gemäss GrRB vom 30. November 1999). Ergänzt durch LdsgB vom 27. April 2003.
 
 Hygiene
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1347,7 +1347,7 @@ Abstellflächen erzielten Einsparung.
 2 Neue Fassung durch LdsgB vom 27. April 2003.
 3 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 23
 
 700.000
@@ -1412,7 +1412,7 @@ LdsgB vom 27. April 2003.
 
 Gewässerabstand
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1470,7 +1470,7 @@ b) keine öffentlichen Interessen entgegenstehen.
 und eingefügt (Abs. 4) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1, 2 und 5) durch LdsgB
 vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 25
 
 700.000
@@ -1534,7 +1534,7 @@ genehmigt am 20. November 1995. Ergänzt (Abs. 1 lit. d) durch LdsgB vom 27. Apr
 
 Baubewilligungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1590,7 +1590,7 @@ bei Zonen- und Quartierplänen sowie für die zur Errichtung und Änderung von B
 3 Eingefügt durch LdsgB vom 27. April 2003. Abgeändert durch LdsgB vom 25. April 2004.
 4 Eingefügt durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 27
 
 700.000
@@ -1657,7 +1657,7 @@ der Baute den gesetzlichen Vorschriften oder den genehmigten Plänen nicht ent1 
 Beginn und Einstellung der
 Bauarbeiten
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1715,7 +1715,7 @@ von ihm beauftragte Amtsstelle verfügen.
 2 Abgeändert (Abs. 1, 3 und 4) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 2, 4 und 5) durch
 LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 29
 
 700.000
@@ -1760,7 +1760,7 @@ Kostenvorschüsse verlangt werden können.
 
 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -1774,7 +1774,7 @@ Zuwiderhandlungen
 1
 
 Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes und dessen Ausführungserlasse und gestützt darauf erlassenen Verfügungen werden mit Busse bis zu
-Fr. 50’000.— nach StPO bestraft.
+Fr. 50’000.— nach den Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung bestraft.
 2
 
 Leichte Fälle werden von den Bezirksbehörden mit Bussen bis Fr. 3’000.– geahndet.
@@ -1798,18 +1798,18 @@ Der Grosse Rat bestimmt, unter Vorbehalt der Genehmigung der Art. 34 Abs. 2, Art
 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.
 Datum des Inkrafttretens: 17. März 19866
 Vom Bundesrat genehmigt am 19. Juni 1985.
-
 1 Abgeändert (Art. 77 Abs. 1; vgl. Fussnote zu Art. 2) durch LdsgB vom 30. April 1995. Aufgehoben
 (Art. 77 Abs. 2) durch VerwGG vom 25. April 1999. Aufgehoben (Art. 77) durch VerwVG vom 30. April 2000. Aufgehoben (Art. 78) durch LdsgB vom 25. April 2004.
 2 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom
-24. April 2005 (Inkrafttreten: 1. Januar 2007).
+24. April 2005 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch EG StPO vom 26. April
+2009 (Inkrafttreten: 1. Januar 2011).
 3 Letzter Satz aufgehoben durch LdsgB vom 27. April 2003. Ganzer Artikel neu gefasst durch LdsgB
 vom 25. April 2004.
 4 Aufgehoben (Art. 81) durch LdsgB vom 27. April 2003. Aufgehoben (Art. 82 und Art. 83) durch LdsgB
 vom 25. April 2004.
 6 Inkraftsetzung durch GrRB vom 17. März 1986.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 31
 
 700.000
@@ -1940,7 +1940,7 @@ Landwirtschaft mit besonderer Nutzung
 10
 10
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 700.000
 
@@ -2092,7 +2092,7 @@ Duldung öffentlicher Einrichtungen
 21
 21
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 33
 
 Art. 53
