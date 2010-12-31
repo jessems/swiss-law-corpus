@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20080701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 1° luglio 2008)
+del 4 novembre 1987 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -61,10 +61,10 @@ Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 200
 (RU 2001 2981).
 4
 Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 5
 Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 6
 Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2981).
@@ -148,13 +148,13 @@ nell’allegato.
 Nuovo testo giusta il n. I dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2981).
 Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
 Ordinanza sulla tara
 
@@ -189,10 +189,12 @@ Allegato13
 4
 
 Nuovo testo giusta il n. II 5 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995). Aggiornato
-dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane (RS 631.01), dall’art. 2 dell’O
+dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane (RU 2007 1469), dall’art. 2 dell’O
 dell’8 giu. 2007 (RU 2007 2885) e dell’O del 16 mag. 2007 che modifica la tariffa
 doganale in allegato alla L sulla tariffa delle dogane e altri atti normativi concernenti la
-spelta, in vigore dal 1° lug. 2008 (RU 2007 2271).
+spelta (RU 2007 2271) e dal n. I cpv. 2 dell'O del 27 ott. 2010 concernente la modifica
+della tariffa doganale nell’allegato 1 della legge sulla tariffa delle dogane e l’adeguamento
+dell’ordinanza sulla tara, in vigore dal 1° gen. 2011 (RU 2010 5057).
 
 632.13
 
@@ -759,17 +761,21 @@ di tara
 10
 100
 10
+
 24
 
 10
 100
 10
+
 25
 
 10
+
 26
 
 100
+
 26
 26
 
@@ -783,6 +789,7 @@ di tara
 10
 5
 10
+
 27
 
 100
@@ -791,34 +798,42 @@ di tara
 15
 100
 15
+
 26
 
 15
+
 26
 
 15
+
 26
 
-15
-10
-15
-10
 15
 10
 15
 10
+15
+10
+15
+10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
@@ -885,9 +900,11 @@ di tara
 26
 
 10
+
 26
 
 10
+
 26
 
 100
@@ -1261,6 +1278,7 @@ di tara
 
 10
 15
+
 30
 
 5
