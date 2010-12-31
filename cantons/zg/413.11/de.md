@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/112544/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/112547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 413.11
 §2
@@ -123,7 +123,7 @@ Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2
 414.11
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 413.11
 2
@@ -153,45 +153,45 @@ kann bei der Volkswirtschaftsdirektion Beschwerde erhoben werden.
 2
 Die Notengebung wird nur in Bezug auf Verfahrensfehler und Willkür
 überprüft.
-§9
-c) Zivilrechtliche Streitigkeiten
-Bei Streitigkeiten aus dem Lehrverhältnis hat in allen Fällen vor Einreichung der Klage ein Einigungsversuch vor dem Amt für Berufsbildung stattzufinden.
+§ 93)
 § 10
 Schlussbestimmungen
 a) Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Erlasse aufgehoben, insbesondere:
 a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
-22. Mai 19863);
+22. Mai 19864);
+b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 19965);
 Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 415; GS 29, 219); in Kraft am 1. Aug. 2006.
 Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 3)
+Aufgehoben durch § 128 GOG vom 26. Aug. 2010 (GS 30, 619); in Kraft am 1. Jan. 2011.
+4)
 GS 22, 779
+5)
+GS 25, 509
 1)
 2)
 
 4
 
 413.11
-b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 19961);
 c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons am Institut
-für Finanzdienstleistungen Zug vom 28. November 19962);
+für Finanzdienstleistungen Zug vom 28. November 19961);
 d) Kantonsratsbeschluss betreffend Beteiligung des Kantons an der Zuger
-Techniker- und Informatikschule vom 19. Dezember 19913);
-e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19904).
+Techniker- und Informatikschule vom 19. Dezember 19912);
+e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19903).
 § 11
 b) Inkrafttreten
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung. Es tritt am 1. Januar 2002 in Kraft.
 
-GS 25, 509
 GS 25, 525
-3)
 GS 23, 915
-4)
+3)
 GS 24, 780
 1)
 2)
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
