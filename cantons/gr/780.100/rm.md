@@ -3,92 +3,72 @@ jurisdiction: "GR"
 number: "780.100"
 title: "Gesetz über das Salzregal des Kantons Graubünden"
 lang: "rm"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/42337/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/263364/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7991"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-780.100
-
-Lescha davart il regal da sal dal chantun Grischun
-acceptada dal pievel ils 5 da mars 1961 1)
-Art. 1
-1
-Il dretg da producir e d'importar sco er da cumprar e da vender sal sin il Regal da sal e
-territori dal chantun Grischun ha exclusivamain il chantun, e quai en la cunvegna
-interchantunala
-furma d'in regal.
-2 2)
-Il chantun sa participescha a la cunvegna interchantunala davart la
-vendita da sal en Svizra dals 22 da november 1973. L'execuziun da la
-participaziun vegn surdada a la regenza.
-Art. 2 3)
-Il regal da sal cumpiglia sal da tut gener ed aua da sal sco er tut las Dimensiun dal
-materias maschadadas cun sal (NaCl) en il senn da la cunvegna regal da sal
-interchantunala.
-Art.
-abolì
-
-3 4)
-
-Art. 4 5)
-Cuntravenziuns cunter las disposiziuns da questa lescha e da l'ordinaziun Disposiziuns
-executiva appartegnenta 6) vegnan chastiadas dal departament da finanzas penalas
-e militar cun ina multa da 100 fin 5 000 francs. Sche l'autura u l'autur dal
-delict agescha per regl da gudagnar, n'è il departament betg lià a la summa
-maximala.
-
-1) M dals 26 da settember 1960, 179; PCG 1960, 373
-2) versiun tenor la lescha davart l'adattaziun da conclus e da disposiziuns da
-
-participaziun vi da concordats e vi da cunvegnas a la constituziun chantunala
-dals 18 da zercladur 2005; CUL 2005, FUC_2052 e FUC_3268; entrada en
-vigur il 1. da november 2005
-3) versiun tenor il conclus dal pievel dals 20 d'october 1974; vesair A tar l'art. 1 al.
-2
-4) eliminaziun tras il conclus dal pievel dals 20 d'october 1974; vesair A tar l'art. 1
-al. 2
-5) versiun tenor la revisiun tras l'art. 1 cifra 12 da la lescha davart l'adattaziun da
-leschas a l'art. 6 cifra 1 CEDU ed a l'art. 98a OG; CUL 1995, 3409
-6) vesair DER tar questa lescha, DG 780.110
-1-7-2006
-
-1
-
-780.100
-
 Lescha davart il regal da sal dal chantun Grischun
 
-Confiscaziun
+dals 05-03-1961 (versiun dals 01-01-2011)
 
-Art. 5 1)
-Il departament da finanzas e militar dispona la confiscaziun da sal importà
-u commerzialisà illegalmain.
+acceptada dal pievel ils 5 da mars 1961[^1]
 
-Ordinaziun
-executiva
+###### Art. 1 Regal da sal e cunvegna interchantunala
 
-Disposiziuns
-finalas
+<sup>1</sup> Il dretg da producir e d'importar sco er da cumprar e da vender sal sin il territori dal chantun Grischun ha exclusivamain il chantun, e quai en la furma d'in regal.
 
-Art. 6
-Il cussegl grond relascha las disposiziuns executivas necessarias 2).
-Art. 7
-1
-Questa lescha entra en vigur il 1. da fanadur 1961.
-2
-Cun l'entrada en vigur da la lescha vegnan abolids l'ordinaziun davart il
-regal da sal dals 5 da zercladur 1856 3) e l'artitgel 230 alinea 2 da la lescha
-davart la procedura penala dals 8 da zercladur 1958 4).
+<sup>2</sup> Il chantun sa participescha a la cunvegna interchantunala davart la vendita da sal en Svizra dals 22 da november 1973. L'execuziun da la participaziun vegn surdada a la regenza. \*
 
-1) versiun tenor la revisiun tras l'art. 1 cifra 12 da la lescha davart l'adattaziun da
+###### Art. 2 \* Dimensiun dal regal da sal
 
-leschas a l'art. 6 cifra 1 CEDU ed a l'art. 98a OG; CUL 1995, 3409
-2) vesair DER tar questa lescha, DG 780.110
-3) vDG 1290
-4) CUL 1958, 141
+<sup>1</sup> Il regal da sal cumpiglia sal da tut gener ed aua da sal sco er tut las materias maschadadas cun sal (NaCl) en il senn da la cunvegna interchantunala.
 
-2
+###### Art. 3 \*…
 
-1-7-2006
+###### Art. 4 \* Disposiziuns penalas
+
+<sup>1</sup> Cuntravenziuns cunter las disposiziuns da questa lescha e da l'ordinaziun executiva appartegnenta[^2] vegnan chastiadas dal departament ch'è cumpetent per las finanzas cun ina multa da 100 fin 5000 francs. Sche l'autura u l'autur dal delict agescha per regl da gudagnar, n'è il departament betg lià a la summa maximala.
+
+###### Art. 5 \* Confiscaziun
+
+<sup>1</sup> Il departament ch'è cumpetent per las finanzas dispona la confiscaziun da sal importà u commerzialisà illegalmain.
+
+###### Art. 6 Ordinaziun executiva
+
+<sup>1</sup> Il cussegl grond relascha las disposiziuns executivas necessarias.[^3]
+
+###### Art. 7 Disposiziuns finalas
+
+<sup>1</sup> Questa lescha entra en vigur il 1. da fanadur 1961.
+
+<sup>2</sup> Cun l'entrada en vigur da la lescha vegnan abolids l'ordinaziun davart il regal da sal dals 5 da zercladur 1856[^4] e l'artitgel 230 alinea 2 da la lescha davart la procedura penala dals 8 da zercladur 1958[^5].
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 05-03-1961 | 01-07-1961 | relasch | emprima versiun | - |
+| 18-06-2005 | 01-11-2005 | Art. 1 al. 2 | midada | 2005, 2052, 3268 |
+| 18-06-2005 | 01-11-2005 | Art. 2 | revisiun totala | 2005, 2052, 3268 |
+| 18-06-2005 | 01-11-2005 | Art. 3 | aboliziun | 2005, 2052, 3268 |
+| 16-06-2010 | 01-01-2011 | Art. 4 | revisiun totala | 2010, 2410 |
+| 16-06-2010 | 01-01-2011 | Art. 5 | revisiun totala | 2010, 2410 |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 05-03-1961 | 01-07-1961 | emprima versiun | - |
+| Art. 1 al. 2 | 18-06-2005 | 01-11-2005 | midada | 2005, 2052, 3268 |
+| Art. 2 | 18-06-2005 | 01-11-2005 | revisiun totala | 2005, 2052, 3268 |
+| Art. 3 | 18-06-2005 | 01-11-2005 | aboliziun | 2005, 2052, 3268 |
+| Art. 4 | 16-06-2010 | 01-01-2011 | revisiun totala | 2010, 2410 |
+| Art. 5 | 16-06-2010 | 01-01-2011 | revisiun totala | 2010, 2410 |
+
+[^1]: M dals 26 da settember 1960, 179; PCG 1960, 373
+[^2]: DG 780.110
+[^3]: vesair OECG tar questa lescha, DG 780.110
+[^4]: vDG 1290
+[^5]: CUL 1958, 141
