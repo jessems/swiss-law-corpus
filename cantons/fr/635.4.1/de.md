@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/26571/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/26574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -43,62 +43,79 @@ von 152,6 Punkten, was einer Steigerung von 5 % im Verhältnis zum
 letzten Referenzindex (145,3 Punkte) entspricht (Dezember 1982 = 100
 Punkte).
 Art. 2
+
 Kompetenzdelegation
+
+1
+
 Der Staatsrat ist ermächtigt, im Rahmen des gesetzlichen Tarifes die
 Steuern für neue Fahrzeugkategorien festzusetzen.
-
+2 Er passt den für Personenwagen anwendbaren Tarif nach Artikel 7 Abs. 2,
+2. Satz, dieses Gesetzes (sogenannte Energieetikette) jeweils im September
+auf der Grundlage des Steuerertrages pro Kategorie an.
 1
 
 Besteuerung der Fahrzeuge – G
 
+Art. 3
+
 635.4.1
 
-Art. 3
 Steuersubjekt
+
 Die Steuer ist vom Fahrzeughalter zu entrichten. Der Fahrzeugeigentümer
 haftet solidarisch mit dem Fahrzeughalter für die Bezahlung der Steuer.
 Art. 4
+
 Auswechselbare Schilder
+
 1 Der im Besitze von auswechselbaren Schildern stehende Fahrzeughalter
+
 bezahlt die Steuer für das höchsttaxierte Fahrzeug, zuzüglich 40 % der
 Steuer für das zweite Fahrzeug.
 2 Wenn zwei schwere Lastwagen abwechslungsweise mit den gleichen
 Schildern verkehren, so beträgt die Steuer für das zweite Fahrzeug
 zuzüglich 20 %.
 Art. 5
+
 Steuerbefreiung
-Die
-Fahrzeuge
-öffentlich
-konzessionierter
-Betriebe
-für
-Personentransporte gemäss Fahrplan sowie die Fahrzeuge des
-Feuerwehrdienstes sind von der Fahrzeugsteuer befreit.
+
+1 Die Fahrzeuge öffentlich konzessionierter Betriebe für Personentransporte
+
+gemäss Fahrplan sowie die Fahrzeuge des Feuerwehrdienstes sind von der
+Fahrzeugsteuer befreit.
 2 Die für die Fahrzeugsteuer zuständige Direktion 1) kann auch die
 Fahrzeuge unbemittelter Kranken teilweise oder gänzlich von der Steuer
 befreien.
-1
-
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 6
+
 Steuerperioden
+
 1 Die Steuer für Fahrzeuge der Tarifkategorie 2 (Motorfahrräder) ist für ein
+
 Jahr berechnet und unteilbar.
-2 Die Steuer für Fahrzeuge der übrigen Tarifkategorien wird nach
-Massgabe der Tage geschuldet, während denen der Fahrzeughalter im
-Besitz der Kontrollschilder war, jedoch für mindestens dreissig Tage.
+2 Die Steuer für Fahrzeuge der übrigen Tarifkategorien wird nach Massgabe
+
+der Tage geschuldet, während denen der Fahrzeughalter im Besitz der
+Kontrollschilder war, jedoch für mindestens dreissig Tage.
 3 Die Steuer wird jährlich, jeweils für ein ganzes Jahr erhoben.
 Art. 7
+
 Steuergrundlage
+
+1
+
 Die Motorfahrräder, Landwirtschaftstraktoren, Sattelschlepper,
 Arbeitsmaschinen und ähnliche Motorfahrzeuge werden nach
 Fahrzeugkategorien einheitlich besteuert.
 2 Die Personenwagen, Motorräder und ähnliche Motorfahrzeuge, die
 leichten Sattelschlepper, Traktoren und Nutzfahrzeuge bis 999 kg Nutzlast
-werden auf Grund des Motor-Hubraumes besteuert.
-1
+werden auf Grund des Motor-Hubraumes besteuert. Die Besteuerung der
+Personenwagen auf Grund des Motor-Hubraumes wird jedoch je nach
+Energie- und Umwelteffizienz der Fahrzeuge (sogenannte Energieetikette)
+gemäss folgenden Bestimmungen abgestuft:
 
 2
 
@@ -106,13 +123,21 @@ Besteuerung der Fahrzeuge – G
 
 635.4.1
 
-3
-
-Die Motorfahrzeuge mit einer Nutzlast von 1000 kg und mehr, die
+a) Die Fahrzeuge der Kategorie A werden ab ihrer ersten Inverkehrsetzung
+für die Dauer von drei Kalenderjahren von der Steuer befreit.
+b) Die Besteuerung der Fahrzeuge der Kategorien D, E, F, G und der
+kategorielosen Fahrzeuge wird proportional erhöht, um die sich aus der
+Steuerbefreiung der Fahrzeuge der Kategorie A ergebenden
+Mindereinnahmen zu kompensieren.
+c) Die Besteuerung der Fahrzeuge der Kategorien B und C sowie der
+Fahrzeuge der Kategorie A, die keinen Anspruch auf Steuerbefreiung
+mehr haben, wird nicht erhöht.
+Die oben genannten Kategorien (A–G) werden vom Bundesrecht festgelegt.
+3 Die Motorfahrzeuge mit einer Nutzlast von 1000 kg und mehr, die
 Transportanhänger und Transportsattelanhänger werden auf Grund der
 Nutzlast besteuert.
-4 Die Kleinbusse und Gesellschaftswagen (Autocars) werden auf Grund
-der Sitzplätze besteuert. Der Führersitz wird nicht gezählt.
+4 Die Kleinbusse und Gesellschaftswagen (Autocars) werden auf Grund der
+Sitzplätze besteuert. Der Führersitz wird nicht gezählt.
 Art. 8
 
 Verfahren
@@ -137,24 +162,16 @@ Aushändigung der Kontrollschilder oder Kennmarken zu bezahlen.
 oder zwei Raten bezahlt werden; die erste Anzahlung ist fällig bei der
 Aushändigung der Kontrollschilder oder zu Beginn der Steuerperiode; die
 zweite Rate ist fällig zu Beginn der zweiten Hälfte des Kalenderjahres; die
-zweite Rate ist für die ganze Dauer des Halbjahres zu bezahlen, selbst
-wenn der Fahrzeughalter die Schilder vor Jahresende abzugeben gedenkt.
+zweite Rate ist für die ganze Dauer des Halbjahres zu bezahlen, selbst wenn
+der Fahrzeughalter die Schilder vor Jahresende abzugeben gedenkt.
 3…
 4…
 Art. 10
+
 Entzug der Kontrollschilder
+
 Wird der geschuldete Steuerbetrag nicht innert Monatsfrist nach Fälligkeit
 bezahlt, so werden die Kontrollschilder entzogen. Der Fahrzeughalter oder
--eigentümer hat den Steuerbetrag zu entrichten, welcher der Periode,
-während der er im Besitz der Schilder ist, entspricht.
-Art. 11
-Rückerstattung von Steuern
-Zuviel bezahlte Steuern werden dem Fahrzeughalter, der die
-Kontrollschilder vor Ende des Kalenderjahres endgültig abgibt,
-zurückerstattet; werden die Schilder nur zeitweise abgegeben, so wird der
-überschüssige Steuerbetrag auf die Steuerperiode des folgenden Jahres
-angerechnet. Das gleiche gilt bei Ersatz eines Fahrzeuges einer höheren
-Steuerklasse durch ein solches einer niedrigeren Steuerklasse.
 
 3
 
@@ -162,18 +179,34 @@ Besteuerung der Fahrzeuge – G
 
 635.4.1
 
+-eigentümer hat den Steuerbetrag zu entrichten, welcher der Periode,
+während der er im Besitz der Schilder ist, entspricht.
+Art. 11
+
+Rückerstattung von Steuern
+
+Zuviel bezahlte Steuern werden dem Fahrzeughalter, der die
+Kontrollschilder vor Ende des Kalenderjahres endgültig abgibt,
+zurückerstattet; werden die Schilder nur zeitweise abgegeben, so wird der
+überschüssige Steuerbetrag auf die Steuerperiode des folgenden Jahres
+angerechnet. Das gleiche gilt bei Ersatz eines Fahrzeuges einer höheren
+Steuerklasse durch ein solches einer niedrigeren Steuerklasse.
 Art. 12
+
 Verwirkung – Verjährung
-1 Das Recht zur Besteuerung eines im Kanton stationierten Fahrzeuges
+
+1
+
+Das Recht zur Besteuerung eines im Kanton stationierten Fahrzeuges
 erlischt nach fünf Jahren seit Beendigung der Steuerperiode.
 2 Die Steuerforderung des Staates gegenüber dem Fahrzeughalter und
--eigentümer sowie das Recht des Fahrzeughalters auf Rückerstattung
-zuviel bezahlter Steuern erlischt nach fünf Jahren seit Ende des Jahres, in
-dessen Verlauf die Steuerforderung oder das Recht auf
-Steuerrückerstattung entstanden sind.
+-eigentümer sowie das Recht des Fahrzeughalters auf Rückerstattung zuviel
+bezahlter Steuern erlischt nach fünf Jahren seit Ende des Jahres, in dessen
+Verlauf die Steuerforderung oder das Recht auf Steuerrückerstattung
+entstanden sind.
 Art. 13
 Wohnsitzwechsel
-1 Der Vorsteher der Einwohnerkontrolle erkundigt sich bei allen neuen
+Der Vorsteher der Einwohnerkontrolle erkundigt sich bei allen neuen
 Einwohnern, die sich in der Gemeinde niederlassen, ob sie
 Motorfahrzeughalter sind. Er teilt dem Amt für Strassenverkehr und
 Schifffahrt von Amtes wegen den Namen, den Vornamen, das
@@ -181,25 +214,18 @@ Geburtsdatum, den Heimatort, die Adresse und das Datum der Ankunft der
 Motorfahrzeughalter mit.
 2 Die Mitteilung erfolgt innert einer Frist von fünfzehn Tagen in einer vom
 Amt für Strassenverkehr und Schifffahrt genehmigten Form.
-3 Die Verpflichtung des Fahrzeughalters, beim Amt für Strassenverkehr
-und Schifffahrt vorzusprechen, um den Wohnsitzwechsel im
-Fahrzeugausweis eintragen zu lassen, richtet sich nach Bundesrecht.
+3 Die Verpflichtung des Fahrzeughalters, beim Amt für Strassenverkehr und
+Schifffahrt vorzusprechen, um den Wohnsitzwechsel im Fahrzeugausweis
+eintragen zu lassen, richtet sich nach Bundesrecht.
+1
+
 Art. 14
+
 Änderung am Fahrzeug
+
 Jede an einem besteuerten Fahrzeug vorgenommene Änderung, soweit
 dadurch die Besteuerungsgrundlage berührt wird, ist unverzüglich der
 zuständigen kantonalen Amtsstelle zu melden.
-Art. 14a Rechtsmittel
-1 Gegen Verfügungen, welche die Steuer festsetzen, kann innert dreissig
-Tagen bei der Behörde, welche die angefochtene Verfügung getroffen hat,
-Einsprache erhoben werden.
-2 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht
-anfechtbar.
-Art. 15
-Strafbestimmungen
-Wer den Bestimmungen der Artikel 13 und 14 dieses Gesetzes
-zuwiderhandelt, wird mit einer Busse von 50 bis 1000 Franken bestraft; sie
-wird vom Oberamtmann gemäss dem Strafverfahrensrecht ausgesprochen.
 
 4
 
@@ -207,8 +233,25 @@ wird vom Oberamtmann gemäss dem Strafverfahrensrecht ausgesprochen.
 
 Besteuerung der Fahrzeuge – G
 
+Art. 14a
+
+Rechtsmittel
+
+1 Gegen Verfügungen, welche die Steuer festsetzen, kann innert dreissig
+
+Tagen bei der Behörde, welche die angefochtene Verfügung getroffen hat,
+Einsprache erhoben werden.
+2 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht
+anfechtbar.
+Art. 15
+Strafbestimmung
+Wer den Bestimmungen der Artikel 13 und 14 dieses Gesetzes
+zuwiderhandelt, wird mit einer Busse von 50 bis 1000 Franken bestraft. Die
+Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 Art. 16
+
 Aufhebungsklausel
+
 Mit Inkrafttreten dieses Gesetzes werden alle entgegenstehenden
 Bestimmungen aufgehoben, insbesondere:
 1. das Gesetz vom 13. Mai 1960 über die Besteuerung der
@@ -233,76 +276,122 @@ Fr.
 a) Motoreinachser
 b) Andere
 4. Selbstfahrende landwirtschaftliche Arbeitsmaschinen:
-a) …
-b) Arbeitskarren, Motorkarren, Erntemaschinen und
-Kombinationsfahrzeuge
-5. Gewerbliche Arbeitsmaschinen:
-a) bis 3500 kg Gesamtgewicht
-b) über 3500 kg Gesamtgewicht
-c) Arbeitskarren
-6. Motorkarren:
 
 35.–
 44.–
 109.–
 
-109.–
-133.–
-219.–
-110.–
-
 5
 
 Besteuerung der Fahrzeuge – G
 
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+a) …
+b) Arbeitskarren, Motorkarren, Erntemaschinen und
+Kombinationsfahrzeuge
+Gewerbliche Arbeitsmaschinen:
+a) bis 3500 kg Gesamtgewicht
+b) über 3500 kg Gesamtgewicht
+c) Arbeitskarren
+Motorkarren:
 – bis 1000 kg Nutzlast
 – über 1000 kg Nutzlast
-7. Motorräder, Motorschlitten:
+Motorräder, Motorschlitten:
 – bis 50 cm3 (leichte Motorräder)
 – von 51 bis 150 cm3
 – von 151 bis 250 cm3
 – über 250 cm3, für jeweils 250 cm3 mehr
 – zusätzliche Steuer für Soziussitz
-8. Motorradseitenwagen, Motorrad-Dreiräder,
+Motorradseitenwagen, Motorrad-Dreiräder,
 dreirädrige Motorfahrzeuge
 und Kleinmotorfahrzeuge:
 – bis 250 cm3
 – über 250 cm3
 – zusätzliche Steuer für Soziussitz
-9. Personenwagen, leichte Sattelschlepper,
+Personenwagen, leichte Sattelschlepper,
 Traktoren und Nutzfahrzeuge bis 999 kg
 Nutzlast:
-–
 bis
 400 cm3
-– von
+von
 401
 bis
 600 cm3
-– von
+von
 601
 bis
 800 cm3
-– von
+von
 801
 bis
 1000 cm3
-– von
+von
 1001
 bis
 1200 cm3
-– von
+von
 1201
 bis
 1400 cm3
-– von
+von
 1401
 bis
 1600 cm3
-– von
+von
 1601
 bis
 1800 cm3
+
+635.4.1
+
+109.–
+133.–
+219.–
+110.–
+110.–
+219.–
+52.–
+72.–
+92.–
+18.–
+40.–
+
+120.–
+144.–
+40.–
+
+223.–
+256.–
+288.–
+320.–
+352.–
+376.–
+400.–
+423.–
+6
+
+Besteuerung der Fahrzeuge – G
+
+635.4.1
+
 – von
 1801
 bis
@@ -331,42 +420,6 @@ bis
 3001
 bis
 3200 cm3
-
-635.4.1
-110.–
-219.–
-52.–
-72.–
-92.–
-18.–
-40.–
-
-120.–
-144.–
-40.–
-
-223.–
-256.–
-288.–
-320.–
-352.–
-376.–
-400.–
-423.–
-447.–
-471.–
-497.–
-521.–
-597.–
-633.–
-668.–
-
-6
-
-Besteuerung der Fahrzeuge – G
-
-635.4.1
-
 – von
 3201
 bis
@@ -433,14 +486,14 @@ bis
 – von 5 bis 5,999 Tonnen Nutzlast
 – von 6 bis 6,999 Tonnen Nutzlast
 – von 7 bis 7,999 Tonnen Nutzlast
-– von 8 bis 14,999 Tonnen Nutzlast,
-für jede zusätzliche Tonne Nutzlast
-– ab 15 Tonnen Nutzlast,
-für jede zusätzliche Tonne Nutzlast
-11. Kleinbusse, Gesellschaftswagen (Autocars):
-– mit 10 bis 24 Plätzen, pro Passagiersitzplatz
-– ab 25 Plätzen, pro Passagiersitzplatz
 
+447.–
+471.–
+497.–
+521.–
+597.–
+633.–
+668.–
 705.–
 739.–
 774.–
@@ -464,16 +517,19 @@ für jede zusätzliche Tonne Nutzlast
 1482.–
 1610.–
 1739.–
-128.–
-124.–
-60.–
-48.–
 
 7
 
 Besteuerung der Fahrzeuge – G
 
-die Steuer wird für Fahrzeuge, die ausschliesslich
+von 8 bis 14,999 Tonnen Nutzlast,
+für jede zusätzliche Tonne Nutzlast
+– ab 15 Tonnen Nutzlast,
+für jede zusätzliche Tonne Nutzlast
+11. Kleinbusse, Gesellschaftswagen (Autocars):
+– mit 10 bis 24 Plätzen, pro Passagiersitzplatz
+– ab 25 Plätzen, pro Passagiersitzplatz
+– die Steuer wird für Fahrzeuge, die ausschliesslich
 für den Schülertransport verwendet werden, um
 33 % ermässigt
 12. Sattelschlepper
@@ -496,20 +552,18 @@ d) Sachentransport- und Sportgeräteanhänger:
 – von 8 bis 8,999 Tonnen Nutzlast
 – für jede zusätzliche Tonne Nutzlast
 e) Landwirtschaftliche Arbeitsanhänger:
-– Die Steuer für den Anhänger ist in der Steuer
-für den Traktor inbegriffen
+– Die Steuer für den Anhänger ist in der Steuer für
+den Traktor inbegriffen
 f) Arbeitsanhänger
-g) Anhänger von Arbeitskarren:
-– Die Steuer für den Anhänger an einem
-Arbeitskarren ist in der Steuer für das
-Zugfahrzeug inbegriffen
-– Die Steuer für einen Anhänger an einem
-landwirtschaftlichen Arbeitskarren ist in der
-Steuer für das Zugfahrzeug inbegriffen
 
 635.4.1
 
 –
+
+128.–
+124.–
+60.–
+48.–
 
 1750.–
 
@@ -534,7 +588,14 @@ Steuer für das Zugfahrzeug inbegriffen
 
 Besteuerung der Fahrzeuge – G
 
-Mehrere Anhänger an gewerblichen Traktoren
+g) Anhänger von Arbeitskarren:
+– Die Steuer für den Anhänger an einem
+Arbeitskarren ist in der Steuer für das
+Zugfahrzeug inbegriffen
+– Die Steuer für einen Anhänger an einem
+landwirtschaftlichen Arbeitskarren ist in der
+Steuer für das Zugfahrzeug inbegriffen
+– Mehrere Anhänger an gewerblichen Traktoren
 unterliegen einer einzigen Steuer, nämlich der
 Steuer für den Anhänger mit der grössten
 Nutzlast
@@ -565,8 +626,6 @@ j) Personentransportanhänger:
 
 635.4.1
 
-–
-
 113.–
 158.–
 234.–
@@ -584,5 +643,10 @@ j) Personentransportanhänger:
 527.–
 207.–
 144.–
-
 9
+
+Besteuerung der Fahrzeuge – G
+
+635.4.1
+
+10
