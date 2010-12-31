@@ -3,297 +3,175 @@ jurisdiction: "AR"
 number: "822.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/6739/de"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.411/versions/328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1861"
-format: "pdf"
+format: "lexwork"
 ---
 
-1099
-
-Ausserrhodische Gesetzessammlung
-
 822.411
 
-Verordnung
-zum Einführungsgesetz zum Bundesgesetz
-über die Familienzulagen
+Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen
+
 (V zum FamZG)
-vom 16. Dezember 2008
+
+vom 16.12.2008 (Stand 01.01.2011)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf das Einführungsgesetz vom 1. Dezember 2008 zum Bundes1)
-gesetz über die Familienzulagen ,
+
+gestützt auf das Einführungsgesetz vom 1. Dezember 2008 zum Bundesgesetz über die Familienzulagen[^1],
+
 verordnet:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# (1.) I. Allgemeine Bestimmungen
 
-Zuständiges Departement
+###### Art. 1 Zuständiges Departement
 
-Das Departement Inneres und Kultur ist zuständiges Departement im Sinne
-des EG zum FamZG.
+<sup>1</sup> Das Departement Inneres und Kultur ist zuständiges Departement im Sinne des EG zum FamZG.
 
-II. Anerkennung von Familienausgleichskassen
-Art. 2
+# (2.) II. Anerkennung von Familienausgleichskassen
 
-Verfahren (Art. 11 Abs. 2 EG zum FamZG)
+###### Art. 2 Verfahren (Art. 11 Abs. 2 EG zum FamZG)
 
-1
+<sup>1</sup> Anerkennungen von Familienausgleichskassen werden per 1. Januar ausgesprochen. Gesuche um Anerkennung sind bis zum 31. August des Vorjahres einzureichen. Die Gesuche haben vollständige Angaben über Organisation, Organe und Finanzen der gesuchstellenden Kasse sowie deren Reglement zu enthalten.
 
-Anerkennungen von Familienausgleichskassen werden per 1. Januar
-ausgesprochen. Gesuche um Anerkennung sind bis zum 31. August des
-Vorjahres einzureichen. Die Gesuche haben vollständige Angaben über
-Organisation, Organe und Finanzen der gesuchstellenden Kasse sowie
-deren Reglement zu enthalten.
+<sup>2</sup> Sämtliche nach der Anerkennung eingetretenen Änderungen in Belangen, welche eine Grundlage bildeten für die Anerkennung, sind dem Departement mitzuteilen.
 
-1)
+###### Art. 3 Widerruf der Anerkennung (Art. 12 EG zum FamZG)
 
-EG zum FamZG (bGS 822.41)
+<sup>1</sup> Erhält das Departement Kenntnis von Tatsachen, welche einen Widerruf der Anerkennung zur Folge haben, setzt es der Familienausgleichskasse eine angemessene Frist, um den gesetzmässigen Zustand wieder herzustellen.
 
-1
+<sup>2</sup> Verstreicht die Frist ungenutzt, verfügt das Departement den Widerruf.
 
-822.411
+# (3.) III. Verfahren
 
-V zum FamZG
+###### Art. 4 Geltendmachung
 
-1099
+<sup>1</sup> Anspruchsberechtigte Arbeitnehmende machen ihren Anspruch auf Familienzulagen beim Arbeitgebenden geltend.
 
-2
+<sup>2</sup> Macht die anspruchsberechtigte Person die Familienzulage nicht selber geltend, kann der Anspruch vom andern Elternteil sowie von der Person, Sozialhilfestelle oder Einrichtung, welche für das Kind sorgt, geltend gemacht werden.
 
-Sämtliche nach der Anerkennung eingetretenen Änderungen in Belangen,
-welche eine Grundlage bildeten für die Anerkennung, sind dem Departement
-mitzuteilen.
-Art. 3
+###### Art. 5 Anmeldung
 
-Widerruf der Anerkennung (Art. 12 EG zum FamZG)
+<sup>1</sup> Selbständigerwerbende machen ihren Anspruch mit einer Anmeldung bei der Familienausgleichskasse geltend.
 
-1
+<sup>2</sup> Arbeitgebenden melden die anspruchsberechtigten Arbeitnehmenden der Familienausgleichskasse.
 
-Erhält das Departement Kenntnis von Tatsachen, welche einen Widerruf
-der Anerkennung zur Folge haben, setzt es der Familienausgleichskasse
-eine angemessene Frist, um den gesetzmässigen Zustand wieder
-herzustellen.
+###### Art. 6 Verfügung
 
-2
+<sup>1</sup> Die Familienausgleichskasse entscheidet über den Anspruch in Form einer Verfügung.
 
-Verstreicht die Frist ungenutzt, verfügt das Departement den Widerruf.
+###### Art. 7 Auszahlung
 
-III. Verfahren
-Art. 4
+<sup>1</sup> Die Zulagen für Arbeitnehmende werden jeweils auf Ende des Monats fällig. Sie werden durch den Arbeitgebenden ausgerichtet und auf der Lohnabrechnung separat aufgeführt.
 
-Geltendmachung
+<sup>2</sup> Die Arbeitgebenden haben periodisch mit der Familienausgleichskasse abzurechnen.
 
-1
+<sup>3</sup> Die Zulagen für Selbständigerwerbende werden durch die Familienausgleichskasse in der Regel vierteljährlich ausgerichtet. Die Verrechnung mit geschuldeten Beiträgen ist zulässig.
 
-Anspruchsberechtigte Arbeitnehmende machen ihren Anspruch auf
-Familienzulagen beim Arbeitgebenden geltend.
+###### Art. 8 Nichterwerbstätige (Art. 8 Abs. 3 EG zum FamZG)
 
-2
+<sup>1</sup> Nichterwerbstätige melden ihren Anspruch bei der Familienausgleichskasse Appenzell Ausserrhoden an.
 
-Macht die anspruchsberechtigte Person die Familienzulage nicht selber
-geltend, kann der Anspruch vom andern Elternteil sowie von der Person,
-Sozialhilfestelle oder Einrichtung, welche für das Kind sorgt, geltend
-gemacht werden.
-Art. 5
+<sup>2</sup> Dem Gesuch legen sie die für die Prüfung notwendigen Unterlagen bei, insbesondere die in den letzten zwölf Monaten zuletzt eingereichte Steuererklärung.
 
-Anmeldung
+<sup>3</sup> Hat die antragstellende Person keine Steuererklärung eingereicht oder macht sie geltend, dass die tatsächlichen Verhältnisse massgeblich von der eingereichten Steuererklärung abweichen, hat sie die anspruchsbegründenden Tatsachen nachzuweisen.
 
-1
+<sup>4</sup> Die Zulagen für Nichterwerbstätige werden durch die Familienausgleichskasse Appenzell Ausserrhoden ausgerichtet.
 
-Selbständigerwerbende machen ihren Anspruch mit einer Anmeldung bei
-der Familienausgleichskasse geltend.
+###### Art. 9 Familienausgleichskassen
 
-2
+<sup>1</sup> Die Familienausgleichskassen regeln die Details des Verfahrens. Sie stellen die notwendigen Formulare zur Verfügung.
 
-Arbeitgebenden melden die anspruchsberechtigten Arbeitnehmenden der
-Familienausgleichskasse.
-Art. 6
+# (4.) IV. Aufsicht und Kontrolle
 
-Verfügung
+###### Art. 10 Grundsatz (Art. 19 und 20 EG zum FamZG)
 
-Die Familienausgleichskasse entscheidet über den Anspruch in Form einer
-Verfügung.
+<sup>1</sup> Die Familienausgleichskassen stellen dem Departement innert drei Monaten unentgeltlich die geprüfte Jahresrechnung, den Revisionsbericht sowie die notwendigen statistischen Angaben zu.
 
-2
+<sup>2</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenversicherung[^2] über die Kassenrevisionen und Arbeitgeberkontrollen gelten sinngemäss.
 
-1099
+###### Art. 11 Register
 
-Art. 7
+<sup>1</sup> Die Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen Arbeitgebenden, der Nichterwerbstätigen, der Selbständigerwerbenden sowie der Arbeitnehmenden ohne beitragspflichtige Arbeitgebende.
 
-V zum FamZG
+# (5.) V. Familienausgleichskasse Appenzell Ausserrhoden [^3]
 
-822.411
+###### Art. 12 Organisation
 
-Auszahlung
+<sup>1</sup> Die Verordnung über die Organisation der Ausgleichskasse[^4] findet sinngemäss Anwendung.
 
-1
+###### Art. 13 Abrechnungsstellen
 
-Die Zulagen für Arbeitnehmende werden jeweils auf Ende des Monats
-fällig. Sie werden durch den Arbeitgebenden ausgerichtet und auf der
-Lohnabrechnung separat aufgeführt.
-2
+<sup>1</sup> Die Familienausgleichskasse Appenzell Ausserrhoden kann Verbandsausgleichskassen im Sinne der Art. 53 ff. des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^5], denen im Kanton Appenzell Ausserrhoden domizilierte Arbeitgebende und bzw. oder Selbständigerwerbende angeschlossen sind, die Erhebung der Beiträge und die Ausrichtung der Zulagen übertragen. Die Einzelheiten sind jeweils in einer Vereinbarung zu regeln.
 
-Die Arbeitgebenden haben periodisch mit der Familienausgleichskasse
-abzurechnen.
-3
+###### Art. 14 Beitragssätze (Art. 6 Abs. 3 EG zum FamZG)
 
-Die Zulagen für Selbständigerwerbende werden durch die Familienausgleichskasse in der Regel vierteljährlich ausgerichtet. Die Verrechnung mit
-geschuldeten Beiträgen ist zulässig.
-Art. 8
+<sup>1</sup> Der Beitragssatz beträgt 1.4 Prozent für Arbeitgebende und 1.7 Prozent für Selbständigerwerbende. \*
 
-Nichterwerbstätige (Art. 8 Abs. 3 EG zum FamZG)
+###### Art. 15 Nichterwerbstätige (Art. 8 Abs. 3 EG zum FamZG)
 
-1
+<sup>1</sup> Die Ausgleichskasse stellt dem Kanton bis zum 15. Dezember Rechnung für:
 
-Nichterwerbstätige melden ihren Anspruch bei der Familienausgleichskasse Appenzell Ausserrhoden an.
+- a) die im laufenden Jahr an die Nichterwerbstätigen ausgerichteten Zulagen abzüglich der Beiträge der Nichterwerbstätigen;
+- b) die Durchführungskosten.
 
-2
+###### Art. 16 Kassenrevision
 
-Dem Gesuch legen sie die für die Prüfung notwendigen Unterlagen bei,
-insbesondere die in den letzten zwölf Monaten zuletzt eingereichte Steuererklärung.
+<sup>1</sup> Die Familienausgleichskasse ist jährlich durch das Revisionsorgan der kantonalen Ausgleichskasse zu prüfen.
 
-3
+###### Art. 17 Information
 
-Hat die antragstellende Person keine Steuererklärung eingereicht oder
-macht sie geltend, dass die tatsächlichen Verhältnisse massgeblich von der
-eingereichten Steuererklärung abweichen, hat sie die anspruchsbegründenden Tatsachen nachzuweisen.
+<sup>1</sup> Die Familienausgleichskasse informiert die möglichen Anspruchsberechtigten angemessen über ihre Ansprüche.
 
-4
+# (6.) VI. Verschiedene Bestimmungen
 
-Die Zulagen für Nichterwerbstätige werden durch die Familienausgleichskasse Appenzell Ausserrhoden ausgerichtet.
-Art. 9
+###### Art. 18 Kassenwechsel
 
-Familienausgleichskassen
+<sup>1</sup> Ein Wechsel der Familienausgleichskasse kann jeweils nur auf den Jahresanfang erfolgen.
 
-Die Familienausgleichskassen regeln die Details des Verfahrens. Sie stellen
-die notwendigen Formulare zur Verfügung.
+<sup>2</sup> Wer zu einer anderen Familienausgleichskasse wechselt, meldet der bisherigen Familienausgleichskasse den Austritt bis zum 31. August des dem Wechsel vorangehenden Jahres.
 
-IV. Aufsicht und Kontrolle
-Art. 10 Grundsatz (Art. 19 und 20 EG zum FamZG)
-1
+<sup>3</sup> Die bisherige Familienausgleichskasse meldet der neuen Familienausgleichskasse sowie dem Departement den Austritt.
 
-Die Familienausgleichskassen stellen dem Departement innert drei
-Monaten unentgeltlich die geprüfte Jahresrechnung, den Revisionsbericht
-sowie die notwendigen statistischen Angaben zu.
-3
+###### Art. 19 Statistik
 
-822.411
+<sup>1</sup> Das Departement sorgt für die Datenerhebung nach den Bestimmungen des Bundesrechts[^6].
 
-1099
+<sup>2</sup> Das Departement kann diese Aufgabe ganz oder teilweise der Familienausgleichskasse Appenzell Ausserrhoden übertragen. Diese wird dafür durch den Kanton entschädigt.
 
-V zum FamZG
+# (7.) VII. Schlussbestimmungen
 
-2
+###### Art. 20 Aufhebung bisherigen Rechts
 
-Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassen1)
-versicherung über die Kassenrevisionen und Arbeitgeberkontrollen gelten
-sinngemäss.
-Art. 11 Register
-Die Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen Arbeitgebenden, der Nichterwerbstätigen, der Selbständigerwerbenden sowie der Arbeitnehmenden ohne beitragspflichtige Arbeitgebende.
+<sup>1</sup> Die Verordnung vom 29. Oktober 1984 zum Gesetz über die Kinderzulagen[^7] wird aufgehoben.
 
-V. Familienausgleichskasse Appenzell Ausserrhoden
-(Art. 13 EG zum FamZG)
-Art. 12 Organisation
-2)
+###### Art. 21 Inkrafttreten
 
-Die Verordnung über die Organisation der Ausgleichskasse findet sinngemäss Anwendung.
-Art. 13 Abrechnungsstellen
-Die Familienausgleichskasse Appenzell Ausserrhoden kann Verbandsausgleichskassen im Sinne der Art. 53 ff. des Bundesgesetzes über die Alters3)
-und Hinterlassenenversicherung , denen im Kanton Appenzell Ausserrhoden domizilierte Arbeitgebende und bzw. oder Selbständigerwerbende
-angeschlossen sind, die Erhebung der Beiträge und die Ausrichtung der
-Zulagen übertragen. Die Einzelheiten sind jeweils in einer Vereinbarung zu
-regeln.
-Art. 14 Beitragssätze (Art. 6 Abs. 3 EG zum FamZG)
-Der Beitragssatz beträgt 1.7 Prozent für Arbeitgebende und 2.8 Prozent für
-Selbständigerwerbende.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist zum EG zum FamZG[^8] am 1. Januar 2009 in Kraft.[^9]
 
-1)
-2)
-3)
+Lf. Nr. / Abl. 1099
 
-4
+# Änderungstabelle - Nach Beschluss
 
-AHVG (SR 831.10)
-bGS 831.1
-AHVG (SR 831.10)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1099 |
+| 29.06.2010 | 01.01.2011 | Art. 14 Abs. 1 | geändert | 1163 / 2010, S. 837 |
 
-1099
+# Änderungstabelle - Nach Artikel
 
-V zum FamZG
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1099 |
+| Art. 14 Abs. 1 | 29.06.2010 | 01.01.2011 | geändert | 1163 / 2010, S. 837 |
 
-822.411
-
-Art. 15 Nichterwerbstätige (Art. 8 Abs. 3 EG zum FamZG)
-Die Ausgleichskasse stellt dem Kanton bis zum 15. Dezember Rechnung
-für:
-a) die im laufenden Jahr an die Nichterwerbstätigen ausgerichteten Zulagen
-abzüglich der Beiträge der Nichterwerbstätigen;
-b) die Durchführungskosten.
-Art. 16 Kassenrevision
-Die Familienausgleichskasse ist jährlich durch das Revisionsorgan der
-kantonalen Ausgleichskasse zu prüfen.
-Art. 17 Information
-Die Familienausgleichskasse informiert die möglichen Anspruchsberechtigten angemessen über ihre Ansprüche.
-
-VI. Verschiedene Bestimmungen
-Art. 18 Kassenwechsel
-1
-
-Ein Wechsel der Familienausgleichskasse kann jeweils nur auf den
-Jahresanfang erfolgen.
-2
-
-Wer zu einer anderen Familienausgleichskasse wechselt, meldet der
-bisherigen Familienausgleichskasse den Austritt bis zum 31. August des
-dem Wechsel vorangehenden Jahres.
-3
-
-Die bisherige Familienausgleichskasse meldet der neuen Familienausgleichskasse sowie dem Departement den Austritt.
-Art. 19 Statistik
-
-1
-
-Das Departement sorgt für die Datenerhebung nach den Bestimmungen
-1)
-des Bundesrechts .
-
-1)
-
-Art. 20 Familienzulagenverordnung (FamZV; SR 836.21)
-
-5
-
-822.411
-
-V zum FamZG
-
-1099
-
-2
-
-Das Departement kann diese Aufgabe ganz oder teilweise der Familienausgleichskasse Appenzell Ausserrhoden übertragen. Diese wird dafür
-durch den Kanton entschädigt.
-
-VII. Schlussbestimmungen
-Art. 20 Aufhebung bisherigen Rechts
-1)
-
-Die Verordnung vom 29. Oktober 1984 zum Gesetz über die Kinderzulagen
-wird aufgehoben.
-Art. 21 Inkrafttreten
-Diese Verordnung tritt unter Vorbehalt des unbenützten Ablaufs der
-2)
-3)
-Referendumsfrist zum EG zum FamZG am 1. Januar 2009 in Kraft.
-
-1)
-
-bGS 822.411 (lf. Nr. 689)
-Abl. 2008, S. 1230
-3)
-Die Referendumsfrist ist am 3. Februar 2009 unbenützt abgelaufen
-(Abl. 2009, S. 179).
-2)
-
-6
+[^1]: EG zum FamZG (bGS 822.41)
+[^2]: AHVG (SR 831.10)
+[^3]: Art. 13 EG zum FamZG
+[^4]: bGS 831.1
+[^5]: AHVG (SR 831.10)
+[^6]: Art. 20 Familienzulagenverordnung (FamZV; SR 836.21)
+[^7]: bGS 822.411 (lf. Nr. 689)
+[^8]: Abl. 2008, S. 1230
+[^9]: Die Referendumsfrist ist am 3. Februar 2009 unbenützt abgelaufen (Abl. 2009, S. 179).
