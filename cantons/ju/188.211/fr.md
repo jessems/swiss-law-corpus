@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.211"
 title: "Règlement sur le stage et les examens d’avocat"
 lang: "fr"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/48704/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9195"
 format: "pdf"
 ---
@@ -75,10 +75,21 @@ vérification
 SECTION 1 : Stage
 Entrée en stage
 
-Art. 6 1 Peut entrer en stage le candidat qui est régulièrement inscrit au
+Art. 68) 1 Peut entrer en stage le candidat qui est régulièrement inscrit au
 tableau des avocats stagiaires, conformément à l’article 32 de la loi
 concernant la profession d’avocat1).
 2
+
+Le président de la commission statue sur l'admission au stage lorsque le
+candidat réunit manifestement les conditions prévues par la loi concernant la
+profession d’avocat1).
+
+3
+
+Si tel n'est pas le cas, le président soumet la demande d'admission aux
+autres membres de la commission.
+
+4
 
 A son entrée en stage, le candidat fait la promesse solennelle devant le
 président du Tribunal cantonal. Il ne la fait pas à nouveau s’il est appelé, en
@@ -97,6 +108,10 @@ dans la durée du stage à raison de quatre semaines au plus sur l’année. Les
 vacances auxquelles le stagiaire a droit ne sont pas considérées comme
 interruption du stage.
 
+2
+
+188.211
+
 3
 
 La commission des examens d’avocat peut réduire la durée minimale du
@@ -107,10 +122,6 @@ son inscription au tableau. Cependant, la réduction ne peut excéder trois mois
 et, dans tous les cas, l’équivalence ne peut être accordée qu’à raison de la
 moitié de la période au cours de laquelle le candidat a exercé l’activité
 concernée.
-
-2
-
-188.211
 4
 
 Le stage devra être accompli au plus tard au moment de l’inscription à
@@ -152,21 +163,29 @@ procédure et à plaider devant les tribunaux. L’avocat maître de stage forme
 personnellement le stagiaire, y consacre le temps nécessaire, veille à ce qu’il
 reçoive une formation complète et à ce qu’il puisse exercer pleinement ses
 activités de stagiaire.
+
+3
+
+188.211
+
 5
 
 Les activités du stagiaire auprès des autorités judiciaires consistent à suivre
 les audiences des tribunaux civils, pénaux et administratifs et à prendre part à
 l’activité qui s’y déroule, notamment en rédigeant les considérants de
 jugements et en effectuant des recherches juridiques.
+
+6
+
+Le maître de stage accorde au stagiaire le temps nécessaire à la
+fréquentation des cours destinés à compléter sa formation.9)
+
 Certificat de fin
 de stage
 
-Art. 10 L’accomplissement du stage est constaté par des certificats délivrés
-par les maîtres de stage auprès desquels le stagiaire a travaillé.
-
-3
-
-188.211
+Art. 108) L’accomplissement du stage est constaté par des attestations
+délivrées par les maîtres de stage auprès desquels le stagiaire a travaillé.
+Celles-ci indiquent la durée du stage.
 
 Compétences de
 la commission
@@ -188,9 +207,9 @@ Il porte sur les connaissances théoriques et pratiques des candidats.
 
 Art. 13 1 Le candidat subit trois épreuves écrites dans les matières
 suivantes :
-a) droit public et procédure administrative fédérale et jurassienne;
-b) droit privé et procédure civile fédérale et jurassienne;
-c) droit pénal et procédure pénale fédérale et jurassienne.
+a) droit public et procédure administrative;
+b) droit privé et procédure civile;
+c) droit pénal et procédure pénale.8)
 2
 
 Nature des
@@ -206,24 +225,24 @@ alinéa 3, de la loi concernant la profession d’avocat1).
 
 Le candidat dispose des textes légaux. Il peut en outre consulter les
 ouvrages et la jurisprudence mis à sa disposition par les examinateurs.
-Epreuves orales
-
-Art. 15 Le candidat subit quatre épreuves orales, d’une durée de trente
-minutes chacune, portant sur les branches suivantes :
-a) principes généraux de la procédure civile, procédure civile jurassienne,
-éléments de procédure civile fédérale et du droit de la poursuite et de la
-faillite;
-b) principes généraux de la procédure pénale, procédure pénale jurassienne
-et éléments de procédure pénale fédérale;
-c) droit public jurassien, selon une liste des actes normatifs cantonaux établie
-par la commission des examens;
-d) principes généraux de la procédure administrative, procédure
-administrative jurassienne, éléments de procédure administrative fédérale,
-législation sur la profession d’avocat.
 
 4
 
 188.211
+
+Epreuves orales
+
+Art. 158) Le candidat subit cinq épreuves orales, d’une durée de trente
+minutes chacune, portant sur les branches suivantes :
+a) procédure civile, voies de recours au niveau fédéral et procédures
+judiciaires et de plainte du droit de la poursuite pour dettes et de la faillite;
+b) procédure pénale et voies de recours au niveau fédéral;
+c) droit public jurassien, selon une liste des actes normatifs cantonaux établie
+par la commission des examens;
+d) procédure administrative jurassienne, éléments de procédure
+administrative fédérale et voies de recours au niveau fédéral;
+e) législation sur la profession d’avocat, organisation judiciaire jurassienne et
+garanties fondamentales en matière de justice.
 
 Epreuve de
 plaidoirie
@@ -264,6 +283,11 @@ Examinateurs
 Art. 20 1 Avant chaque session d’examens, le président répartit entre cinq
 membres au moins les matières sur lesquelles portent tant les épreuves
 écrites que les épreuves orales.
+
+5
+
+188.211
+
 2
 
 Cinq examinateurs sont désignés pour corriger chaque épreuve écrite, dont
@@ -286,10 +310,6 @@ l’article 39 du Code de procédure administrative2) sont réalisées.
 
 Il en va de même lorsque le candidat a accompli une partie de son stage à
 l’étude de l’examinateur.
-
-5
-
-188.211
 
 3
 
@@ -328,10 +348,14 @@ plus d’une épreuve ou une note inférieure à 2 dans une épreuve.
 
 3
 
-L'examen est réussi si le candidat obtient aux quatre épreuves orales et à
-l'épreuve de plaidoirie une moyenne de 4 et pour autant que, dans ces cinq
+L'examen est réussi si le candidat obtient aux cinq épreuves orales et à
+l'épreuve de plaidoirie une moyenne de 4 et pour autant que, dans ces six
 épreuves, il n'ait pas obtenu une note inférieure à 4 dans plus d'une épreuve
-ou une note inférieure à 2 dans une épreuve.
+ou une note inférieure à 2 dans une épreuve.8)
+
+6
+
+188.211
 
 Tentatives et
 échecs
@@ -343,7 +367,6 @@ orales et de l'épreuve de plaidoirie peuvent être passées trois fois chacune.
 La série réussie des épreuves écrites est acquise, de même que toute
 épreuve écrite, orale ou l'épreuve de plaidoirie pour laquelle le candidat a
 obtenu une note qui n'est pas inférieure à 5.4)
-
 3
 
 Sous réserve des cas de force majeure sur lesquels la commission des
@@ -356,10 +379,6 @@ Le candidat qui influe ou essaie d’influer sur la note d’une épreuve écrit
 trichant, notamment en utilisant des moyens non autorisés, est réputé avoir
 échoué à la série des examens écrits. La personne chargée de la surveillance
 des travaux écrits signale le cas à la commission des examens qui statue.
-6
-
-188.211
-
 Certificat
 d'examen
 
@@ -394,6 +413,11 @@ Modalités et
 contenu
 
 Art. 30 1 L’épreuve d’aptitude se déroule oralement.
+
+7
+
+188.211
+
 2
 
 Elle porte sur les matières qui font l’objet des épreuves écrites et orales de
@@ -401,6 +425,7 @@ l’examen d’avocat et qui sont substantiellement différentes de celles
 comprises dans le cadre de la formation suivie par le candidat dans son Etat
 de provenance. Il est également tenu compte de l’expérience professionnelle
 du candidat.
+
 3
 
 Les exigences de l’épreuve d’aptitude sont définies précisément, dans
@@ -411,12 +436,8 @@ Application
 
 Art. 31 Pour le surplus, les dispositions pertinentes de la section 2 ci-dessus
 s’appliquent par analogie.
-
-7
-
-188.211
-
 SECTION 4 : Entretien de vérification
+
 Inscription
 
 Art. 32
@@ -443,13 +464,6 @@ d'automne
 
 Art. 33a6) Lors de la session d'examens d'automne 2010, les épreuves orales
 porteront sur les branches suivantes :
-
-Abrogation du
-droit antérieur
-
-Art. 34 Le règlement du 18 novembre 1980 sur le stage et les examens
-d'avocat est abrogé.
-
 a) éléments principaux du Code de procédure civile suisse, procédure civile
 jurassienne, voies de recours au niveau fédéral et procédures judiciaires
 et de plainte du droit de la poursuite pour dettes et de la faillite;
@@ -457,13 +471,18 @@ b) éléments principaux du Code de procédure pénale suisse, procédure
 pénale jurassienne et voies de recours au niveau fédéral;
 c) droit public jurassien, selon une liste des actes normatifs cantonaux établie
 par la commission des examens;
-d) procédure administrative jurassienne, éléments de procédure
-administrative fédérale, voies de recours au niveau fédéral et législation
-sur la profession d'avocat.
 
 8
 
 188.211
+d) procédure administrative jurassienne, éléments de procédure
+administrative fédérale, voies de recours au niveau fédéral et législation
+sur la profession d'avocat.
+Abrogation du
+droit antérieur
+
+Art. 34 Le règlement du 18 novembre 1980 sur le stage et les examens
+d'avocat est abrogé.
 
 Entrée en
 vigueur
@@ -484,6 +503,10 @@ Le premier greffier : Jean Moritz
 6)
 7)
 
+8)
+
+9)
+
 RSJU 188.11
 RSJU 175.1
 RS 935.61
@@ -493,6 +516,9 @@ Abrogé par le ch. l du règlement du 24 janvier 2008, en vigueur depuis le 1er 
 Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er octobre 2010
 Nouvelle teneur du titre selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le
 1er octobre 2010
+Nouvelle teneur selon le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er janvier
+2011
+Introduit par le ch. I du règlement du 15 juin 2010, en vigueur depuis le 1er janvier 2011
 
 9
 
