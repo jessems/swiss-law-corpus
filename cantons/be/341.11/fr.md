@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/119125/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -47,37 +47,7 @@ Si le tribunal décide dans son jugement de maintenir la personne condamnée en 
 peine ou de la mesure ou l’autorise à exécuter immédiatement la peine ou la mesure prononcée, elle est
 placée dans un établissement d’exécution de l’OPLE.
 Art. 5
-Transmission des jugements et des dossiers pénaux
-Les autorités d'instruction et les tribunaux transmettent immédiatement le dispositif de leurs décisions et
-jugements à l'OPLE, quelle que soit la date de l'entrée en force,
-a
-
-si la personne purgeait une peine ou subissait une mesure – en régime ordinaire ou par
-anticipation – et qu’elle a été acquittée ou condamnée à une peine pécuniaire, à un travail
-d’intérêt général, à une peine privative de liberté prononcée avec sursis ou sursis partiel, [Teneur
-du 13. 12. 2006]
-
-b
-
-si la personne purgeait une peine ou subissait une mesure – en régime ordinaire ou par
-anticipation – et qu’elle a été condamnée à une peine privative de liberté prononcée avec sursis
-ou sursis partiel ou à une mesure, et retourne à l’exécution des peines et mesures, [Teneur du
-13. 12. 2006]
-
-c
-
-si la personne condamnée reste détenue ou qu'elle est placée en détention,
-
-d
-
-si la personne condamnée a été autorisée par le tribunal à purger sa peine privative de liberté
-[Teneur du 13. 12. 2006] ou subir sa mesure immédiatement, ou
-
-e
-
-si la personne condamnée à une mesure ambulatoire ou à une mesure institutionnelle [Teneur du
-13. 12. 2006] est en liberté.
-
+... [Abrogé le 14. 10. 2009]
 Art. 6
 Lieu d'exécution
 1 L’autorité de placement et d’exécution [Teneur du 14. 10. 2009] fixe le lieu d'exécution des peines et
@@ -90,6 +60,7 @@ Art. 7 [Teneur du 14. 10. 2009]
 Placement
 L’autorité de placement et d’exécution se fonde sur le dossier pour déterminer le lieu où la personne
 condamnée doit exécuter la peine ou la mesure et notifie une décision formelle de placement.
+
 Art. 8
 Transfert
 L’autorité de placement et d’exécution [Teneur du 14. 10. 2009] peut transférer une personne détenue,
@@ -99,22 +70,12 @@ traitement le requiert ou si sa réinsertion en est facilitée.
 2. Ajournement et prescription
 Art. 9 [Teneur du 14. 10. 2009]
 Ajournement [Teneur du 14. 10. 2009]
-1 L’autorité de placement et d’exécution statue sur les demandes d’ajournement de l’exécution d’une
-
-peine ou d’une mesure.
-2 L’article 242 de la loi fédérale du 15 juin 1934 sur la procédure pénale (PPF) [RS 312.0] est réservé.
-
+L'autorité de placement et d'exécution statue sur les demandes d'ajournement de l'exécution d'une peine
+ou d'une mesure.
 Art. 10
 ... [Abrogé le 14. 10. 2009]
-Art. 11 [Teneur du 13. 12. 2006]
-Prescription
-1 En cas de doute sur la prescription du travail d’intérêt général, l’OPLE soumet la question à la Chambre
-
-d’accusation de la Cour suprême.
-2 En cas de doute sur la prescription d’une peine privative de liberté ou d’une mesure, la préfecture
-
-soumet la question à la Chambre d’accusation. L’OPLE effectue cette démarche pour les personnes
-condamnées qui ne sont pas domiciliées dans le canton de Berne.
+Art. 11
+... [Abrogé le 14. 10. 2009]
 2a. Autorité de placement et d'exécution [Introduit le 14. 10. 2009]
 Art. 11a [Introduit le 14. 10. 2009]
 1 La Section de l’application des peines et mesures (SAPEM) de l’OPLE et ses services assument toutes
@@ -126,7 +87,6 @@ assument toutes les tâches et compétences incombant à l’autorité d’exéc
 d’intérêt général.
 3. Etablissements d'exécution
 3.1 Généralités
-
 Art. 12
 Etablissements fermés
 1 Les établissements fermés et les sections fermées des établissements ouverts [Teneur du 13. 12. 2006]
@@ -153,6 +113,7 @@ détention avant jugement, séparées des personnes en exécution de peine ou de
 St-Jean que pour des hommes, et dans les Etablissements de Hindelbank que pour des femmes.
 Art. 15
 Règlement
+
 1 Chaque établissement d'exécution édicte un règlement contenant les prescriptions de détail utiles au
 
 déroulement de l'exécution et le soumet à l'approbation de la Direction de la police et des affaires militaires
@@ -291,7 +252,6 @@ Détention administrative et privation de liberté à des fins d’assistance [T
 1 La détention en phase préparatoire, la détention en vue du renvoi ou de l’expulsion et la détention pour
 
 insoumission [Teneur du 14. 10. 2009] sont possibles dans les établissements d'exécution bernois, dans le
-
 respect des prescriptions de séparation.
 2 A titre exceptionnel et dans le respect des prescriptions de séparation [Teneur du 14. 10. 2009] , les
 
@@ -381,6 +341,7 @@ Les commissions spécialisées remettent à la direction de l'OPLE un rapport d'
 Art. 30
 Indemnités
 Les membres des commissions spécialisées sont indemnisés conformément à l'ordonnance du 2 juillet
+
 1980 concernant les indemnités journalières et de déplacement des membres des commissions
 cantonales [RSB 152.256].
 4. Registre d'exécution
@@ -410,7 +371,6 @@ exécutés par le canton de Berne.
 
 Art. 34
 Données personnelles
-
 Les données saisies dans le REPM, si elles sont connues, sont les suivantes:
 a
 
@@ -474,15 +434,20 @@ autres données concernant l'exécution.
 Art. 35 [Teneur du 14. 10. 2009]
 Saisie
 L’OPLE est seul habilité à saisir des données dans le REPM.
+
 Art. 36
 Consultation
 1 Les collaborateurs et collaboratrices de l'OPLE sont autorisées [Teneur du 14. 10. 2009] à consulter le
 
 REPM, si et dans la mesure où cela s'avère nécessaire pour remplir leurs tâches.
-2 L'OPLE donne des informations sur les données saisies aux autorités de poursuite pénale et de justice,
+2 L'OPLE peut donner des droits d'accès au registre aux autorités bernoises de poursuite pénale et de
 
-tant à l'intérieur qu'à l'extérieur du canton, dans la mesure où ces autorités peuvent faire valoir un intérêt
-fondé.
+justice dans la mesure où elles en ont besoin pour retrouver un lieu de séjour ou traiter une condamnation
+à un travail d'intérêt général. [Teneur du 14. 10. 2009]
+3 Il [Teneur du 14. 10. 2009] donne des informations sur les données saisies aux autorités de poursuite
+
+pénale et de justice, tant à l'intérieur qu'à l'extérieur du canton, dans la mesure où ces autorités peuvent
+faire valoir un intérêt fondé. [Ancien alinéa 2]
 Art. 37
 Responsabilité
 1 Chaque autorité habilitée à consulter veille au respect de la protection des données.
@@ -532,6 +497,7 @@ un motif de sécurité ou de preuve, ou si elles revêtent une importance de car
 historique.
 5. Plan d'exécution
 Art. 43
+
 1 Si le séjour probable au sein d'un établissement d'exécution dépasse les six mois, les spécialistes de
 
 cette institution établissent un plan d'exécution, en collaboration avec la personne détenue et en tenant
@@ -576,7 +542,6 @@ d'embrasser la cellule d'un seul regard.
 4 La personne détenue est elle-même responsable des valeurs et objets personnels qui n'ont pas été
 
 inventoriés et déposés auprès de l'établissement.
-
 6.2 Assistance et aumônerie
 Art. 45
 Assistance
@@ -602,6 +567,7 @@ Autre assistance religieuse
 1 Les établissements d'exécution prévoient pour les personnes qui ne sont pas membres d’une Eglise
 
 nationale une assistance religieuse appropriée.
+
 2 La direction de l'établissement décide dans chaque cas, d'entente avec les spécialistes au sens de
 
 l'article 46, si les entretiens et les manifestations d'assistance religieuses peuvent avoir lieu au titre de
@@ -631,7 +597,6 @@ terrain.
 2 L'introduction dans l'établissement, la possession, la consommation et le commerce de ces produits font
 
 l'objet d'une sanction disciplinaire prononcée par la direction de l’établissement et éventuellement d'une
-
 dénonciation. En cas de consommation, la direction de l'établissement peut opter pour des mesures
 pédagogiques au lieu de la sanction.
 Art. 52
@@ -653,6 +618,7 @@ Formation et perfectionnement
 1 Dans le plan de l'exécution, la formation et le perfectionnement scolaires ou professionnels sont en
 
 principe considérés comme du travail ordinaire.
+
 2 La direction de l'établissement décide dans quelle mesure le temps passé à apprendre peut être compté
 
 comme temps de travail.
@@ -684,7 +650,6 @@ Art. 59
 4. Réduction du pécule
 En cas de maladie, d'accident, d'incapacité de travail involontaire ou de manque de travail, la part du
 pécule attribuée est décidée par la direction de l'établissement; elle ne sera pas inférieure à 50 pour cent
-
 du pécule moyen défini par le concordat.
 Art. 60
 5. Retrait du droit au pécule
@@ -710,6 +675,7 @@ une utilisation normale. La saisie du pécule pour couvrir les dommages est poss
 2 La poursuite disciplinaire ou pénale de dommages causés volontairement est réservée.
 
 Art. 63
+
 Versement
 1 Au moment de la libération, la personne détenue reçoit un décompte.
 2 La direction de l'établissement décide si le montant peut être versé en totalité ou en partie à la personne
@@ -802,7 +768,6 @@ est détenue dans un établissement d'exécution fermé ou une section fermée d
 d'exécution ouvert.
 Art. 73
 Déroulement
-
 Le déroulement des phases de l'exécution est régi par les prescriptions fédérales et les directives
 concordataires.
 Art. 74
@@ -826,8 +791,10 @@ Art. 77
 Soutien après la libération définitive
 La personne définitivement libérée de la peine ou de la mesure peut s'adresser à la Section de la
 probation et des formes particulières d’exécution de peines (SPFP), unité de l’OPLE, [Teneur du 14. 10.
+
 2009] dans la perspective d'un soutien après la libération.
-9. Formes d’exécution des peines [Teneur du 14. 10. 2009]
+
+9. Formes d'exécution des peines [Teneur du 14. 10. 2009]
 9.1 Peines privatives de liberté [Teneur du 13. 12. 2006]
 Art. 78 [Teneur du 13. 12. 2006]
 Formes de peines privatives de liberté [Teneur du 14. 10. 2009]
@@ -860,7 +827,6 @@ subie avant le jugement est inférieur à six mois, la peine est généralement 
 [Teneur du 14. 10. 2009] .
 Art. 81
 ... [Abrogé le 13. 12. 2006]
-
 Art. 82 [Teneur du 13. 12. 2006]
 4. Dispositions communes
 Si, lors de l’exécution, il y a concours de peines privatives de liberté, elles sont exécutées en fonction de
@@ -890,6 +856,7 @@ Procédure
 1. Exécution par journées séparées [Teneur du 13. 12. 2006]
 L’exécution par journées séparées est autorisée par l’autorité de placement et d’exécution dans une
 décision écrite, sur demande de la personne concernée.
+
 Art. 85a [Introduit le 13. 12. 2006]
 2. Semi-détention
 1 L’autorité de placement et d’exécution [Teneur du 14. 10. 2009] vérifie si les conditions préalables d’une
@@ -958,6 +925,7 @@ Procédure
 
 l’accomplissement du travail d’intérêt général. Si celui-ci a été ordonné à la place de l’amende en vertu de
 l’article 107 CP [RS 311.0], le délai est d’un an.
+
 2 Lorsque, au cours de l’exécution, il y a concours de travaux d’intérêt général, ceux-ci sont exécutés
 
 conjointement. Les délais prévus à l’alinéa 1 sont prolongés de manière appropriée si la durée totale des
@@ -981,12 +949,11 @@ si l'absence a été excusée.
 
 changement de domicile pendant la période d'exécution du travail d'intérêt général.
 Art. 93
-Proposition de conversion, attribution d’un autre travail [Teneur du 13. 12. 2006]
-1 L’OPLE propose au tribunal qui a rendu la décision entrée en force la conversion en peine pécuniaire ou
+Proposition de conversion, attribution d'un autre travail [Teneur du 13. 12. 2006]
+1 L'autorité d'exécution propose au tribunal qui a statué en première instance [Teneur du 14. 10. 2009] la
 
-en peine privative de liberté lorsque, en dépit des avertissements, la personne condamnée [Teneur du 13.
-12. 2006]
-
+conversion en peine pécuniaire ou en peine privative de liberté lorsque, en dépit des avertissements, la
+personne condamnée [Teneur du 13. 12. 2006]
 a
 
 manque à plusieurs reprises à son travail sans raison valable ou cesse de travailler;
@@ -1011,12 +978,16 @@ ou
 
 f
 
-revient, en cours d’exécution, sur sa décision d’accepter un travail d’intérêt général. [Teneur du
+revient, en cours d'exécution, sur sa décision d'accepter un travail d'intérêt général. [Teneur du
 13. 12. 2006]
 
-2 La personne condamnée se verra attribuer un autre travail pour autant qu'on ne puisse proposer la
+2 Si la personne condamnée se trouve depuis plus de trois mois en détention avant jugement, en
 
-conversion [Teneur du 13. 12. 2006] au sens de l’alinéa 1 lorsque
+exécution de peine privative de liberté ou en exécution de mesure institutionnelle, l'autorité d'exécution
+propose la conversion sans avertissement préalable. [Teneur du 14. 10. 2009]
+3 La personne condamnée se verra attribuer un autre travail pour autant qu'on ne puisse proposer la
+
+conversion [Teneur du 13. 12. 2006] au sens de l'alinéa 1 lorsque
 a
 
 le ou la bénéficiaire renonce à occuper la personne condamnée alors que celle-ci n'a commis
@@ -1025,7 +996,7 @@ aucune faute;
 b
 
 il a été prouvé que la personne condamnée accomplit un travail qui ne lui convient pas et qu'elle
-ne peut poursuivre.
+ne peut poursuivre. [Ancien alinéa 2]
 
 Art. 94
 ... [Abrogé le 13. 12. 2006]
@@ -1034,6 +1005,7 @@ Responsabilité civile, assurance-accidents
 1 Le canton répond du dommage causé de manière illicite à autrui par une personne condamnée lorsque
 
 ledit dommage résulte de l'accomplissement du travail d'intérêt général. Le dommage est indemnisé
+
 contre cession de la part correspondante de la créance du lésé ou de la lésée au canton.
 2 La personne condamnée est assurée par le canton contre les suites d'accident, dans la mesure où cette
 
@@ -1064,7 +1036,6 @@ Obligation de collaborer
 Les personnes concernées sont tenues de se soumettre aux directives qui leur sont imposées dans le
 jugement ou la décision et de suivre consciencieusement les accords passés avec le service de probation.
 Art. 107
-
 Obligation d'annoncer
 Si la personne concernée se soustrait obstinément à l'assistance de probation, l'OPLE est tenue d'en
 informer l'autorité de décision.
@@ -1082,6 +1053,7 @@ L'OPLE veille à maintenir un effectif suffisant de collaborateurs et collaborat
 Art. 111
 2. Mandat
 Les collaborateurs et collaboratrices bénévoles fournissent un travail de soutien concret fondé sur la
+
 relation humaine, en collaboration avec le personnel du service de probation.
 Art. 112
 3. Perfectionnement
@@ -1113,7 +1085,6 @@ commission.
 Art. 116 à 121
 ... [Abrogés le 14. 10. 2009]
 12a. Exécution pour personnes dangereuses [Introduit le 14. 10. 2009]
-
 Art. 122 [Titre marginal abrogé le 14. 10. 2009]
 L'OPLE édicte des dispositions, dans le cadre des directives concordataires, sur l'exécution des peines et
 mesures pour personnes considérées comme dangereuses.
@@ -1132,6 +1103,7 @@ Compétence
 
 infractions sont dirigées contre la personne dirigeant l'établissement.
 Art. 125
+
 2. Institutions privées
 1 En cas d'exécution des peines et mesures dans une institution de droit privé, la direction de l'institution
 
@@ -1167,7 +1139,6 @@ détenue.
 
 de besoin.
 Art. 129
-
 Local disciplinaire
 1 Le local disciplinaire sera pourvu d'un apport en air frais suffisant et d'un éclairage naturel suffisant
 
@@ -1189,6 +1160,7 @@ service médical compétent.
 Art. 131
 Il sera procédé à un contrôle des sanctions disciplinaires prononcées et des mesures de protection et de
 sécurité ordonnées. Les indications suivantes seront consignées par écrit:
+
 a
 
 date de l'incident,
@@ -1279,6 +1251,7 @@ en nombre suffisant dans tous les établissements et sections.
 Art. 137
 Collaboration
 Toutes les personnes travaillant dans l'exécution des peines et mesures collaborent étroitement les unes
+
 avec les autres dans l'intérêt général de la réinsertion sociale des personnes condamnées. Elles
 collaborent activement avec les services publics chargés de tâches analogues, telles que l'aide sociale,
 l'orientation professionnelle et la recherche d'emplois ainsi qu'avec des organisations d'entraide et
@@ -1321,7 +1294,6 @@ l'exécution de la peine.
 Art. 140
 Collectivité publique
 La collectivité publique chargée de l'aide sociale est la commune de domicile de la personne détenue.
-
 Art. 141
 Recettes, domicile dans le canton
 1 La collectivité publique chargée de l'aide sociale porte à la compensation des charges d'aide sociale les
@@ -1347,6 +1319,7 @@ fédérale du 24 juin 1977 sur la compétence en matière d'assistance des perso
 4 L'établissement obtient généralement de l'autorité compétente une garantie préalable de prise en
 
 charge.
+
 Art. 143
 Personnes sans domicile suisse
 1 L'OPLE supporte les frais d'exécution ordinaires occasionnés par les mesures institutionnelles ou
@@ -1368,15 +1341,16 @@ militaires.
 
 charge.
 Art. 145
-Frais pendant la détention provisoire
-1 L'établissement d’exécution facture périodiquement les frais d'exécution ordinaires de la détention
+Frais pendant la détention avant jugement [Teneur du 14. 10. 2009]
+1 L'établissement d'exécution facture périodiquement les frais d'exécution ordinaires de la détention avant
 
-provisoire au service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques.
-2 L'établissement facture immédiatement les frais d'exécution extraordinaires de la détention provisoire au
+jugement [Teneur du 14. 10. 2009] au service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques.
+2 L'établissement facture immédiatement les frais d'exécution extraordinaires de la détention avant
 
-service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-3 L'établissement obtient généralement du service de juges d'instruction compétent une garantie préalable
+jugement [Teneur du 14. 10. 2009] au service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques.
+3 L'établissement obtient généralement du ministère public [Teneur du 14. 10. 2009] une garantie préalable
 
 de prise en charge.
 15.2 Participation
@@ -1385,7 +1359,6 @@ Frais extraordinaires
 1 L'établissement d'exécution peut décider, en tenant compte de la situation financière de la personne
 
 détenue, si et dans quelle mesure elle doit participer au financement des frais d'exécution extraordinaires.
-
 2 La participation peut être perçue sur le compte libre ou sur le compte bloqué.
 3 Sans l'accord de la personne détenue, aucun prélèvement ne peut être opéré sur le compte bloqué qui
 
@@ -1442,39 +1415,39 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Appendice
-
 5.5.2004 O
 ROB 04–31; en vigueur dès le 1. 7. 2004 et le 1. 1. 2006
 Modifications
 13.12.2006 O
 ROB 07–19; en vigueur dès le 1. 1. 2007
 Dispositions transitoires
-1. Rachat d’amendes
-Le rachat d’amendes prononcées avant le 31 décembre 2006 en application de l’ancien droit doit
-être accompli gratuitement au profit d’institutions sociales, d’œuvres d’utilité publique,
-d’administrations publiques ou de personnes dans le besoin. Les dispositions des articles 97 à
-103 abrogés dans la présente modification s’appliquent, la compétence des préfectures étant
-remplacée par celle de l’OPLE. [Teneur du 14. 10. 2009]
-2. Exécution de peines privatives de liberté prononcées en application de l’ancien droit
-2.1 Champ d’application
-Les peines privatives de liberté prononcées en application de l’ancien droit peuvent être
-exécutées par journées séparées si elles ne dépassent pas quatre semaines, en semidétention si elles ne dépassent pas douze mois, et sous forme de travail d’intérêt
+1. Rachat d'amendes
+Le rachat d'amendes prononcées avant le 31 décembre 2006 en application de l'ancien droit doit
+être accompli gratuitement au profit d'institutions sociales, d'œuvres d'utilité publique,
+d'administrations publiques ou de personnes dans le besoin. Les dispositions des articles 97 à
+103 abrogés dans la présente modification s'appliquent, la compétence des préfectures étant
+remplacée par celle de l'OPLE. [Teneur du 14. 10. 2009]
+2. Exécution de peines privatives de liberté prononcées en application de l'ancien droit
+
+2.1 Champ d'application
+Les peines privatives de liberté prononcées en application de l'ancien droit peuvent être
+exécutées par journées séparées si elles ne dépassent pas quatre semaines, en semidétention si elles ne dépassent pas douze mois, et sous forme de travail d'intérêt
 général si elles ne dépassent pas trois mois.
 Si la peine prononcée dépasse douze mois et que le solde de peine après imputation de
 la détention subie avant le jugement est inférieur à six mois, le régime de semi-détention
 est généralement appliqué.
-Si, lors de l’exécution, il y a concours de plusieurs peines privatives de liberté, elles sont
+Si, lors de l'exécution, il y a concours de plusieurs peines privatives de liberté, elles sont
 considérées dans leur globalité et leur durée totale est déterminante.
 2.2 Conditions
 2.2.1 Exécution par journées séparées et semi-détention
-Les conditions préalables à l’exécution d’une peine privative de liberté sous
-forme de journées séparées et de semi-détention sont régies par l’article 83.
-2.2.2 Travail d’intérêt général
-L’exécution d’une peine privative de liberté sous forme de travail d’intérêt
+Les conditions préalables à l'exécution d'une peine privative de liberté sous
+forme de journées séparées et de semi-détention sont régies par l'article 83.
+2.2.2 Travail d'intérêt général
+L'exécution d'une peine privative de liberté sous forme de travail d'intérêt
 général est admise seulement si
 a
 
-il existe une occupation d’intérêt général adéquate;
+il existe une occupation d'intérêt général adéquate;
 
 b
 
@@ -1483,89 +1456,47 @@ lui est attribué;
 
 c
 
-la personne concernée n’est pas considérée comme dangereuse,
-qu’elle ne risque pas de s’évader, et que des raisons personnelles,
-familiales ou professionnelles ne s’y opposent pas; et
+la personne concernée n'est pas considérée comme dangereuse,
+qu'elle ne risque pas de s'évader, et que des raisons personnelles,
+familiales ou professionnelles ne s'y opposent pas; et
 
 d
 
-l’on peut supposer que la personne concernée saura assumer les
-contraintes liées au régime particulier et n’abusera pas de la
+l'on peut supposer que la personne concernée saura assumer les
+contraintes liées au régime particulier et n'abusera pas de la
 confiance qui lui est faite.
 
 2.3 Procédure
 2.3.1 Dispositions communes
-L’exécution d’une peine privative de liberté par journées séparées ou sous
-forme de travail d’intérêt général est autorisée par l’OPLE dans une décision
+L'exécution d'une peine privative de liberté par journées séparées ou sous
+forme de travail d'intérêt général est autorisée par l'OPLE dans une décision
 écrite, sur demande de la personne concernée. [Teneur du 14. 10. 2009]
 2.3.2 Exécution par journées séparées et semi-détention
-La procédure est régie par les dispositions de l’article 86.
-2.3.3 Travail d’intérêt général
-La demande d’exécution de la peine privative de liberté sous la forme d’un
-travail d’intérêt général doit être adressée par écrit, au plus tard dans les dix
-jours qui suivent la citation à entrer en détention, à l’autorité d’exécution, qui
+La procédure est régie par les dispositions de l'article 86.
+2.3.3 Travail d'intérêt général
+La demande d'exécution de la peine privative de liberté sous la forme d'un
+travail d'intérêt général doit être adressée par écrit, au plus tard dans les dix
+jours qui suivent la citation à entrer en détention, à l'autorité d'exécution, qui
 statue dans une décision écrite. [Teneur du 14. 10. 2009]
-
 2.4 Déroulement
 2.4.1 Dispositions communes
-Le déroulement de l’exécution par journées séparées, de la semi-détention et
-du travail d’intérêt général est régi par les dispositions des articles 88, 89, 91,
+Le déroulement de l'exécution par journées séparées, de la semi-détention et
+du travail d'intérêt général est régi par les dispositions des articles 88, 89, 91,
 91b et 92.
-2.4.2 Travail d’intérêt général
-La personne condamnée exécute le travail d’intérêt général en plus de son
-travail ou de sa formation actuels. Le chômage n’exclut pas l’exécution de
-privatives
-de liberté transitoires
-sous forme est
-de travail
-général. 2011.
-3. La validité peines
-des présentes
-dispositions
-limitéed’intérêt
-au 31 décembre
-14.10.2009
-O
-2.5 Révocation,
-attribution d’un autre travail
-Lorsque
-la personne
-condamnée
-ROB 09–124;
-en vigueur
-dès le
-1. 1. 2010 renonce à purger sa peine privative de liberté sous la
-forme
-d’un travail d’intérêt général ou qu’une interruption de l’exécution sous la forme
-Disposition
-transitoire
-d’unmodification
-travail d’intérêt
-généralégalement
-est indiquée,
-l’OPLE révoque
-la décision
-l’un
-La présente
-s’applique
-à l’exécution
-du travail
-d’intérêt lorsqu’il
-général,existe
-des peines
-des
-motifs
-énoncés
-à
-l’article
-93,
-alinéa
-1.
+2.4.2 Travail d'intérêt général
+La personne condamnée exécute le travail d'intérêt général en plus de son
+travail ou de sa formation actuels. Le chômage n'exclut pas l'exécution de
+peines privatives de liberté sous forme de travail d'intérêt général.
+
+3. La validité des présentes dispositions transitoires est limitée au 31 décembre 2011.
+
+14.10.2009 O
+ROB 09–124; en vigueur dès le 1. 1. 2010 et le 1. 1. 2011
+Disposition transitoire
+La présente modification s'applique également à l'exécution du travail d'intérêt général, des peines
 privatives de liberté et des mesures qui ont été prononcés avant son entrée en vigueur et ne sont pas ou
-Dans les cas
-prévus à l’article 93, alinéa 2, l’OPLE attribue un autre travail.
-pas intégralement
-exécutés.
-Lorsque l’autorisation est révoquée, l’OPLE ordonne l’exécution du solde de la peine
-privative de liberté, en conformité avec les articles 78 à 80 et 82. [Teneur du 14. 10.
-2009]
+pas intégralement exécutés.
+Entrée en vigueur
+Les articles 5, 11, 36, alinéa 2, 93 et 145 entrent en vigueur en même temps que la loi du 11 juin 2009
+portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure
+pénale applicable auxmineurs (LiCPM) [1. 1. 2011].
