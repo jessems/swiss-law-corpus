@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/32926/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/32927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6738"
 format: "pdf"
 ---
@@ -51,7 +51,9 @@ f. Lokale von Vereinen, wenn
 1. sie ausschliesslich im Rahmen von Vereinsanlässen betrieben werden;
 2. sie nur Mitgliedern und gelegentlichen Gästen in deren Begleitung
 zugänglich sind;
-7. 5. 2006 – 30/31
+3. der Betrieb der Vereinswirtschaft innerhalb der Vereinstätigkeit eine
+untergeordnete Stellung einnimmt;
+1. 7. 2010 – 35
 
 1
 
@@ -59,8 +61,6 @@ IX B/22/1
 
 Gastgewerbegesetz
 
-3. der Betrieb der Vereinswirtschaft innerhalb der Vereinstätigkeit eine
-untergeordnete Stellung einnimmt;
 g. Alp- oder Sömmerungsbetriebe, wenn die gastgewerbliche Tätigkeit zur
 Hauptsache der Direktvermarktung von Alpprodukten dient;
 h. Warenverkaufsautomaten für Speisen und alkoholfreie Getränke;
@@ -78,27 +78,25 @@ Das Departement für Sicherheit und Justiz (Departement) übt die Aufsicht
 
 II. Gastgewerbliche Tätigkeit
 A. Bewilligungswesen
-Art. 6
+Art. 6*
 Bewilligungspflicht
 Für die Ausübung einer gastgewerblichen Tätigkeit gemäss Artikel 2 dieses
-Gesetzes ist dem Gemeinderat ein Bewilligungsgesuch einzureichen.
-Art. 7
+Gesetzes und für den Betrieb eines Raucherlokals gemäss den Bestimmungen des Bundesgesetzes zum Schutz vor Passivrauchen ist dem Gemeinderat ein Bewilligungsgesuch einzureichen.
+Art. 7*
 Zuständigkeit
-1
-Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
+1 Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
 zuständig.
 2
-Er holt vor der Erteilung die Stellungnahme der glarnerischen Fachstelle
-für Brandschutz und Feuerwehr (KSV) sowie der kantonalen Fachstelle für
-Lebensmittel- und Giftkontrolle (Lebensmittelinspektorat) ein.
+Er holt vor der Erteilung die Stellungnahmen der glarnerischen Fachstelle
+für Brandschutz und Feuerwehr (KSV) sowie der für die Lebensmittelkontrolle und der für Gesundheitsförderung und Prävention zuständigen
+Verwaltungsbehörde ein.
 
 Art. 8
 Bewilligung
 1
 
 Die Bewilligung bezieht sich auf eine bestimmte Person und einen bestimmten Betrieb oder Anlass.
-2
-Sie wird in der Regel auf unbestimmte Zeit erteilt.
+2 Sie wird in der Regel auf unbestimmte Zeit erteilt.
 2
 
 Gastgewerbegesetz
@@ -110,11 +108,11 @@ Voraussetzung der Bewilligung
 Die Bewilligung wird nur erteilt, wenn
 a. die gesuchstellende Person mündig und gut beleumdet ist;
 b. sich aus den Stellungnahmen gemäss Artikel 7 Absatz 2 keine Hinderungsgründe ergeben.
-Art. 10
+Art. 10*
 Entzug der Bewilligung
 Die Bewilligung kann auf bestimmte oder unbestimmte Zeit entzogen werden, wenn:
 a. im Betrieb gegen Vorschriften der Betäubungsmittelgesetzgebung, der
-Lebensmittelgesetzgebung, der Arbeitsgesetzgebung sowie der feuerpolizeilichen Gesetzgebung verstossen worden ist;
+Lebensmittelgesetzgebung, der Arbeitsgesetzgebung, der feuerpolizeilichen Gesetzgebung sowie der Passivraucherschutzgesetzgebung verstossen wird;
 b. sich der Betriebsinhaber oder die Betriebsinhaberin anderweitiger
 schwerer Verstösse, insbesondere Vergehen oder Verbrechen, schuldig
 gemacht hat.
@@ -129,15 +127,18 @@ Gebrauch gemacht wurde.
 B. Schliessungszeit
 Art. 12
 Grundsatz
-1 Die Schliessungszeit dauert von 24.00 Uhr bis 5.00 Uhr.
+1
+
+Die Schliessungszeit dauert von 24.00 Uhr bis 5.00 Uhr.
+Beherbergungsbetrieben dürfen Speisen und Getränke an übernachtende Gäste ohne zeitliche Einschränkung abgegeben werden.
 2 In
 
-Beherbergungsbetrieben dürfen Speisen und Getränke an übernachtende Gäste ohne zeitliche Einschränkung abgegeben werden.
 Art. 13
 Ausnahmen
-1 Der Beginn der Schliessungszeit kann für Freitag/Samstag und Samstag/Sonntag auf 1.00 Uhr festgelegt werden.
+1
 
-7. 5. 2006 – 30/31
+Der Beginn der Schliessungszeit kann für Freitag/Samstag und Samstag/Sonntag auf 1.00 Uhr festgelegt werden.
+1. 7. 2010 – 35
 
 3
 
@@ -195,7 +196,7 @@ b. an Jugendliche unter 16 Jahren.
 2 An Jugendliche unter 18 Jahren dürfen keine gebrannten Wasser abgegeben werden.
 
 D. Besondere Bestimmungen
-Art. 17 *
+Art. 17*
 Gästekontrolle
 Wer gegen Entgelt Gäste beherbergt, hat von jedem Gast bei dessen
 Ankunft gemäss den einschlägigen Vorschriften einen Meldeschein ausfüllen zu lassen und denselben der Kantonspolizei und den weiteren
@@ -292,12 +293,14 @@ Logiergäste verfallen keiner Busse.
 2
 
 VII. Rechtsschutz
-Art. 25
+Art. 25*
 1
 
 Gegen Verfügungen des Gemeinderates und des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 2
 Verfügungen und Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das Verwaltungsgericht.
+3 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in
+koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz.
 
 VIII. Übergangs- und Schlussbestimmungen
 Art. 26
@@ -315,7 +318,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 3. Mai 1964
 
 GS III G/1
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 7
 
@@ -334,6 +337,14 @@ LG 4. Mai 2008
 (SBE 10. Bd. Heft 7 S. 479)
 Art. 17 in Kraft ab 1. Juli 2008 (EG zum BG über die Ausländerinnen
 und Ausländer und zum Asylgesetz)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 324)
+Art. 6, 7 Abs. 2, 10 Bst. a in Kraft ab 2. Mai 2010 (B des RR vom
+11. Mai 2010)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 382)
+Art. 25 Abs 3 (n) in Kraft ab 1. Januar 2011 (Raumentwicklungs- und
+Baugesetz)
 
 1) B des RR vom 11. Mai 1998
 
