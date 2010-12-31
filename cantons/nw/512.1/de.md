@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "512.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/181108/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/181120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32124"
 format: "pdf"
 ---
@@ -74,10 +74,10 @@ Art. 4
 der Ertrag der einfachen Steuer (je Einheit) der Einkommenssteuern, der Vermögenssteuern und der Nach- und
 Strafsteuern der natürlichen Personen;
 
-2.
+2. 14
 
 der Ertrag der Gewinnsteuern, der Kapitalsteuern sowie der Nachsteuern und Steuerstrafen der juristischen
-Personen, geteilt durch 3.6;
+Personen, geteilt durch 3.6 für die Steuerperioden 2008 bis 2010 sowie durch 2.4 ab Steuerperiode 2011;
 
 3.
 
@@ -88,23 +88,29 @@ die anteilsmässigen Verzugszinsen;
 die anteilsmässigen Ertragsminderungen. 8
 2 Als Sondererträge gelten:
 
-1.
+1. 8
 
-50 Prozent der Sondererträge aus Abgeltungen für gemeinwirtschaftliche Leistungen der Gemeinden, geteilt durch
-den gewichteten Steuerfuss gemäss Art. 12 Abs. 3;
+50 Prozent der Sondererträge aus Abgeltungen für gemeinwirtschaftliche Leistungen der Gemeinden, geteilt
+durch den gewichteten Steuerfuss gemäss Art. 12 Abs. 3;
 
-2.
+2. 8
 
-Leistungen des Kantons an die Gemeinden im Zusammenhang mit der Steuerstrategie 2008 (Teilrevision vom 27.
-Juni 2007 des Steuergesetzes) 9 geteilt durch den entsprechenden Steuerfuss für das Jahr 2007. 8
+Leistungen des Kantons an die Gemeinden im Zusammenhang mit der Steuerstrategie 2008 (Teilrevision vom
+27. Juni 2007 des Steuergesetzes) 9 geteilt durch den entsprechenden Steuerfuss für das Jahr 2007;
 
 3. 10
 
 Leistungen des Kantons an die Gemeinden im Zusammenhang mit der Steuergesetzrevision 2009 (Teilrevision
-vom 28. Mai 2008 des Steuergesetzes 11 ) geteilt durch den entsprechenden Steuerfuss für das Jahr 2008.
+vom 28. Mai 2008 des Steuergesetzes 11 ) geteilt durch den entsprechenden Steuerfuss für das Jahr 2008;
+
+4. 14
+
+Leistungen des Kantons an die Gemeinden im Zusammenhang mit der Steuergesetzrevision 2011 (Teilrevision
+vom 17. März 2010 des Steuergesetzes) 15 geteilt durch den entsprechenden Steuerfuss für das Jahr 2010.
 
 3 Erhalten mehrere Gemeinden solche Sondererträge gemäss Abs. 2 Ziffer 1, werden diese den betreffenden
 Gemeinden unter Berücksichtigung der Einwohnerzahlen angerechnet, wobei der Freibetrag je Einwohnerin und
+
 Einwohner bei allen betroffenen Gemeinden gleich hoch ist; die Anrechnung erfolgt zu höchstens 50 Prozent. 8
 4 Die übrigen Steuern und Erträge der Gemeinden werden nicht berücksichtigt.
 
@@ -296,6 +302,7 @@ Art. 15
 Aufteilung
 
 Die Aufteilung der Finanzkraftausgleichs-Beiträge einer Gemeinde auf die Politische Gemeinde und die Schulgemeinde
+
 erfolgt im Verhältnis des aufgrund des Steuerertrages gewichteten Steuerfusses aller Politischen Gemeinden und
 Schulgemeinden.
 C.
@@ -389,6 +396,7 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden für bereits erfolgt
 Restabschreibungsdauer und die Abschreibung durch die einzelnen Gemeinden neu festgelegt. Diese Festlegung bedarf
 der Genehmigung durch die Finanzdirektion.
 3 Für die Berechnung des Zinsaufwandes gemäss Abs. 1 Ziffer 3 werden vom Buchwert des Vorjahres die
+
 zweckgebundenen zinslosen Darlehen abgezogen.
 4 Der Regierungsrat legt den für die Berechnung des Zinsaufwandes anwendbaren Zinssatz fest.
 
@@ -483,6 +491,7 @@ Stellungnahme des Regierungsrates
 1 Der Regierungsrat nimmt zum Vorhaben nach erfolgter Prüfung zuhanden des administrativen Rates Stellung. Ist die
 Realisierung des Vorhabens entweder sachlich oder zeitlich nicht vordringlich, hat der Regierungsrat eine ablehnende
 Stellungnahme abzugeben.
+
 2 Zusammen mit der ablehnenden Stellungnahme hat der Regierungsrat der Gemeinde mitzuteilen, in welchem
 Umfang und für welchen Zeitraum der Finanzkraftausgleich beziehungsweise der Normausgleich für Schulgemeinden
 gekürzt wird, sofern das Vorhaben trotzdem verwirklicht wird.
@@ -615,3 +624,11 @@ Fassung gemäss Landratsbeschluss vom 21. Oktober 2009, A 2009, 1853, A 2010, 71
 13
 
 NG 171.2
+
+14
+
+Fassung gemäss Landratsbeschluss vom 17. März 2010, A 2010, 501, 1348; in Kraft seit 1. Januar 2011
+
+15
+
+A 2010, 501, 1348; NG 521.1
