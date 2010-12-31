@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.196"
 title: "Arrêté concernant l'apprentissage et l'examen d'apprentissage de la profession d'agriculteur"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/57005/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10792"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de la profession d'agriculteur
 
 Etat au
 er
-1 mars 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19782);
@@ -31,8 +31,10 @@ vu l'ordonnance sur la formation professionnelle agricole, du 13 décembre
 vu le règlement de l'apprentissage et de l'examen de fin d'apprentissage pour
 agriculteurs, de l'association des groupements et organisations romands de
 l'agriculture, du 1er août 1995;
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19815);
-vu la loi cantonale sur la promotion de l'agriculture, du 23 juin 19976);
+5)
+vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 ;
+6)
+vu la loi cantonale sur la promotion de l'agriculture, du 23 juin 1997 ;
 vu le règlement général d'exécution de la loi sur la promotion de l'agriculture,
 du 17 décembre 19977);
 sur la proposition des conseillers d'Etat, chefs du Département de l'économie
@@ -61,7 +63,9 @@ d'entreprises
 Art. 3 1La commission de formation professionnelle agricole assume les
 visites d'exploitations destinées à s'assurer que les conditions pour former les
 apprentis sont réalisées.
-FO 1998 No 33
+o
+
+FO 1998 N 33
 2)
 RS 412.10
 3)
@@ -147,13 +151,11 @@ Neuchâtel.
 Le financement du solde des frais de cours supplémentaires est supporté,
 après déductions des subsides et autres participations, à raison de 50% par
 l'Etat et 50% par l'entreprise d'apprentissage.
-Autorité de recours Art. 1112)
+Autorité de
+recours
 
-Les décisions rendues en application du présent arrêté peuvent
-faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
-conformément à la loi sur la procédure et la juridiction administratives, du 27
-juin 197913).
-
+Art. 1112) Les décisions rendues en application du présent arrêté peuvent
+faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
 9)
 
 RSN 414.621
@@ -161,14 +163,16 @@ Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 11)
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 12)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-13)
-RSN 152.130
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°51) avec effet au 1 janvier 2011
 10)
 
 2
 
 414.196
+conformément à la loi sur la procédure et la juridiction administratives, du 27
+juin 197913).
 Abrogation
 
 Art. 12 Le présent arrêté remplace et abroge l'arrêté concernant
@@ -184,8 +188,10 @@ de l'application du présent arrêté qui entre en vigueur immédiatement.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+13)
 14)
 
+RSN 152.130
 FO 1996 N° 44
 
 3
