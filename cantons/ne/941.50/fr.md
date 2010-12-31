@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.50"
 title: "Loi sur les collectes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60957/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11535"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ septembre
 1991
 
 Loi
-sur les collectes
+sur les collectes (LColl)1)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
@@ -40,8 +40,8 @@ Collectes
 susceptibles
 d'autorisation
 
-Art. 2 Seules peuvent être autorisées les collectes organisées dans un but de
-bienfaisance ou d'utilité publique.
+Art. 2 Seules peuvent être autorisées les collectes organisées dans un but
+de bienfaisance ou d'utilité publique.
 
 Opérations libres
 
@@ -74,19 +74,23 @@ une région et un but déterminés.
 
 Elle peut être soumise à des conditions.
 
-c) refus
+1)
 
-Art. 6 L'autorisation est notamment refusée:
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 RLN XVI 582
 
 1
 
 941.50
+c) refus
+
+Art. 6 L'autorisation est notamment refusée:
 a) si le but de bienfaisance ou d'utilité publique invoqué n'est pas rendu
 vraisemblable;
 b) si l'œuvre bénéficiaire ou les personnes responsables de l'organisation de
 la collecte ne présentent pas toutes les qualités nécessaires pour en
 garantir la régularité.
+
 Comptes
 
 Art. 7 1A l'issue de la collecte, l'organisateur doit présenter ses comptes à
@@ -104,19 +108,23 @@ Il fixe le sort des fonds recueillis sans autorisation, ou qui excèdent le mont
 nécessaire à la réalisation du but poursuivi, ou recueillis dans un but devenu
 irréalisable.
 
-Procédure et voies Art. 9
+Procédure et voies Art. 92)
 de droit
 
-Sous réserve des prescriptions particulières de la présente loi et de ses
-dispositions d'exécution, la procédure et les voies de droit sont régies par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19791), et la
-loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 19832).
+1
 
-Pénalités
+La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 1979.
+2
 
-Art. 103) 1Les infractions à la présente loi et à ses dispositions d'exécution
-sont punies de l'amende.
+Les décisions prises en application de la présente loi peuvent faire l'objet d'un
+recours au département désigné par le Conseil d'Etat, puis au Tribunal
+cantonal.
+Contraventions
+
+Art. 103) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
+40.000 francs.
 2
 La tentative et la complicité sont punissables.
 
@@ -135,12 +143,11 @@ Il fixe la date de son entrée en vigueur.
 Promulguée par le Conseil d'Etat le 11 novembre 1992, avec effet au 1er
 janvier 1993.
 
-1)
 2)
 3)
 
 2
 
-RSN 152.130
-RSN 152.100
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45)
