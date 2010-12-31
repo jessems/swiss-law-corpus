@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/659"
 title: "Verordnung vom 24. September 2004 über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen (VMAD)"
 short: "VMAD"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/659/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-659-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/659/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-659-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 Auslandschweizerinnen sowie der Doppelbürger und
 Doppelbürgerinnen
 (VMAD)
-vom 24. September 2004 (Stand am 1. Januar 2010)
+vom 24. September 2004 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 5 und 5 Absatz 3 des Militärgesetzes
@@ -79,24 +79,17 @@ sie für den Militärdienst genügende Kenntnisse einer Schweizer Landessprache 
 c.
 
 sie für keinen anderen Staat bereits Militärdienst geleistet haben.
-
-Art. 4
-
 Ausbildungsdienstpflicht
 
-1 Personen, die sich freiwillig zur Rekrutierung melden, sind verpflichtet, die Rekru-
+Art. 45
 
-tierungstage zu absolvieren, wenn ihre Anmeldung vom Führungsstab der Armee
-angenommen wird.
-2 Die
-
-Ausbildungsdienstpflicht der nach dieser Verordnung rekrutierten militärdiensttauglichen Personen richtet sich nach der Verordnung vom 19. November
-20035 über die Militärdienstpflicht (MDV).
+Die Ausbildungsdienstpflicht richtet sich nach der Verordnung vom 19. November
+20036 über die Militärdienstpflicht.
 Art. 5
 
-Einrückungspflicht und Verwendung im Aktivdienst
+Einrückungspflicht und Verwendung im Landesverteidigungsdienst7
 
-1 Bei Bedarf der Armee können für den Aktivdienst:
+1 Bei Bedarf der Armee können für den Landesverteidigungsdienst:8
 
 a.
 
@@ -109,7 +102,9 @@ alle anderen Auslandschweizer und Auslandschweizerinnen zur Rekrutierung aufgebo
 2 Der Führungsstab der Armee bestimmt den Einrückungsort und die Ausrüstung mit
 
 dem Aufgebot.
-3 Die Verwendung im Aktivdienst richtet sich nach dem Bedarf der Armee.
+3 Die Verwendung im Landesverteidigungsdienst richtet sich nach dem Bedarf der
+
+Armee.9
 4 Nicht aufgeboten werden Auslandschweizer und Auslandschweizerinnen, die das
 
 Bürgerrecht des Wohnsitzstaates besitzen, wenn dieser Staat das Einrücken durch
@@ -120,48 +115,56 @@ Art. 6
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
+a.
 
 4
 5
 6
 7
+8
+9
+10
 
 2
 
-a.
-
-der Bundesratsbeschluss vom 17. November 19716 über den Militärdienst
+der Bundesratsbeschluss vom 17. November 197110 über den Militärdienst
 der Auslandschweizer und der Doppelbürger;
 
-b.
-
-die Verordnung vom 9. Juni 19877 über das Einrücken der Auslandschweizer bei einer Kriegsmobilmachung.
-
 SR 511.11
+Fassung gemäss Ziff. I 8 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 SR 512.21
+Fassung gemäss Ziff. I 8 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 8 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 8 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 [AS 1971 1645]
-[AS 1987 825]
 
 Militärdienstpflicht der Auslandschweizer und Doppelbürger
+
+b.
 
 Art. 7
 
 511.13
 
+die Verordnung vom 9. Juni 198711 über das Einrücken der Auslandschweizer bei einer Kriegsmobilmachung.
 Änderung bisherigen Rechts
 
-Die Verordnung vom 10. April 20028 über die Rekrutierung wird wie folgt geändert:
-Art. 1 Abs. 2
-...
+...12
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-8
+11
+12
 
-SR 511.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1987 825]
+Die Änderung kann unter AS 2004 4357 konsultiert werden.
 
 3
 
