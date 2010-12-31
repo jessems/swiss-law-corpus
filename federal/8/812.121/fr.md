@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (Loi sur les stupéfiants, LStup)"
 short: "LStup"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20101201-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les stupéfiants et les substances psychotropes
 812.121
 
 (Loi sur les stupéfiants, LStup)1
-du 3 octobre 1951 (Etat le 1er décembre 2010)
+du 3 octobre 1951 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 118 et 123 de la Constitution2,3
@@ -142,8 +142,8 @@ réglementation est moins étendue.11
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er juillet 1996 (RO 1996 1677; FF 1994 III 1249).
 Nouvelle dénomination selon le ch. II 3 de l’annexe à la loi du 15 déc. 2000
-sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790;
-FF 1999 3151). Il a été tenu compte de cette modification dans tout le présent texte.
+sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF
+1999 3151). Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
 RS 812.21
@@ -152,7 +152,7 @@ thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517)
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 812.121
 
@@ -267,7 +267,7 @@ Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le
 Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le
 1er janv. 2010 (RO 2009 2623; FF 2006 8141 8211).
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 812.121
 
@@ -401,7 +401,7 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 
 812.121
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 4 Les stocks éventuels de stupéfiants prohibés doivent être transformés, sous sur-
 
@@ -411,7 +411,7 @@ cette possibilité, ils doivent être détruits.
 
 publique peut accorder des autorisations exceptionnelles en tant que les stupéfiants
 visés aux al. 1 et 3 sont utilisés à des fins scientifiques ou de lutte contre les stupéfiants ou que les substances visées à l’al. 1, let. b et c, sont destinées à une application médicale limitée.31
-6 à 8 ...32
+6 à 8 …32
 
 Art. 8a33
 
@@ -516,7 +516,7 @@ Introduit par le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv.
 
 812.121
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 Art. 12
 1 Les cantons peuvent priver, pour un temps déterminé ou à titre définitif, des droits
@@ -596,12 +596,12 @@ activité officielle ou professionnelle, lorsqu’ils estiment que des mesures d
 
 ment ou d’assistance agréée sont tenus d’observer, à propos de tels avis, le secret de
 fonction et le secret professionnel au sens des art. 320 et 321 du code pénal suisse45.
-Ce personnel n’est pas obligé de témoigner en justice ou de renseigner dans la mesure où ses déclarations concernent la situation de la personne protégée ou une infraction visée à l’art. 19a.
+…46
 3 Lorsqu’un éducateur, un assistant social et le personnel auxiliaire dont ils disposent
 
 apprennent qu’une personne qui leur est confiée a commis une infraction à l’art. 19a
 de la présente loi, ils ne sont pas tenus de la dénoncer.
-Art. 15a46
+Art. 15a47
 1 Pour prévenir l’abus des stupéfiants, les cantons encouragent l’information et les
 
 consultations et créent les institutions nécessaires à cet effet.
@@ -622,6 +622,7 @@ et l’administration des stupéfiants destinés au traitement des personnes dé
 44
 45
 46
+47
 
 10
 
@@ -630,26 +631,28 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
 RS 311.0. Actuellement «des art. 320 à 321bis».
+Phrase abrogée par le ch. II 27 de l'annexe 1 au code de procédure pénale du 5 oct. 2007,
+avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975
 (RO 1975 1220; FF 1973 I 1303).
 
 812.121
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 6 Lorsque, du fait de sa dépendance, une personne pourrait constituer un danger pour
 
 la circulation publique, le service qui en a connaissance avise l’office compétent en
 la matière.
-Art. 15b47
+Art. 15b48
 1 Les personnes dépendantes peuvent être placées ou retenues dans un établissement
 
-approprié en vertu des dispositions du code civil suisse48 sur la privation de liberté à
+approprié en vertu des dispositions du code civil suisse49 sur la privation de liberté à
 des fins d’assistance.
 2 Les cantons peuvent ordonner le traitement ambulatoire ou le contrôle post-hospi-
 
 talier.
-Art. 15c49
+Art. 15c50
 1 La Confédération encourage, par l’octroi de subventions ou par d’autres mesures, la
 
 recherche scientifique sur les effets des stupéfiants, les causes et les conséquences de
@@ -675,10 +678,10 @@ canton, qui ne dispensent pas eux-mêmes des stupéfiants.
 
 vent remettre à l’institut, en nombre suffisant, un double de chaque bulletin de livraison.
 
-47
-
 48
+
 49
+50
 
 Introduit par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Nouvelle
 teneur selon le ch. III de la LF du 6 oct. 1978 modifiant le CC (privation de liberté à des
@@ -697,38 +700,38 @@ Art. 17
 1 Les maisons, personnes et instituts en possession d’une autorisation en vertu des
 
 art. 4 et 14, al. 2, doivent tenir à jour une comptabilité de toutes les opérations qu’ils
-effectuent avec des stupéfiants.50
+effectuent avec des stupéfiants.51
 2 Les maisons et personnes visées à l’art. 4 doivent renseigner l’institut à la fin de
 
-chaque année sur leur commerce et leurs stocks de stupéfiants.51
+chaque année sur leur commerce et leurs stocks de stupéfiants.52
 3 Les maisons et personnes autorisées à cultiver des plantes à alcaloïdes ou du chan-
 
 vre en vue d’en extraire des stupéfiants, à fabriquer et à préparer des stupéfiants doivent en outre renseigner, chaque trimestre, l’institut sur l’étendue de leurs cultures et
-sur la nature et les quantités de stupéfiants qu’elles ont extraites, fabriquées et préparées.52
+sur la nature et les quantités de stupéfiants qu’elles ont extraites, fabriquées et préparées.53
 4 Les personnes autorisées aux termes de l’art. 9 à acquérir, à employer et à dispenser
 des stupéfiants ou qui sont responsables, au sens de l’art. 14, al. 1 doivent en justifier
 l’emploi.
 5 Le Conseil fédéral édicte des dispositions sur la détention et la désignation des stu-
 
 péfiants ainsi que sur la réclame faite à leur sujet et les indications figurant dans les
-prospectus d’emballage.53
+prospectus d’emballage.54
 Art. 18
 1 Les maisons, personnes, établissements et instituts soumis au contrôle officiel sont
 
 tenus de rendre leurs cultures, leurs locaux de fabrication, magasins et entrepôts
 accessibles aux organes de surveillance, de leur présenter leurs stocks de stupéfiants
 et de leur soumettre toutes les pièces justificatives. Ils doivent, sur leur demande,
-renseigner en tout temps les autorités.54
+renseigner en tout temps les autorités.55
 2 Les fonctionnaires de la Confédération et des cantons chargés de la surveillance du
 trafic des stupéfiants sont astreints au secret, sans limite de temps, au sens de
-l’art. 320 du code pénal suisse55.
+l’art. 320 du code pénal suisse56.
 
-50
 51
 52
 53
 54
 55
+56
 
 12
 
@@ -746,9 +749,9 @@ RS 311.0
 
 812.121
 
-Stupéfiants – LF
+Stupéfiants. LF
 
-Chapitre 3a56
+Chapitre 3a57
 Traitement de données dans le cadre des accords d’association
 à Schengen
 Art. 18a
@@ -758,19 +761,17 @@ accords
 d’association à Schengen
 
 La communication de données personnelles à des autorités compétentes des Etats liés
-par un des accords d’association à Schengen57 est assimilée à une communication
+par un des accords d’association à Schengen58 est assimilée à une communication
 entre organes fédéraux.
-Art. 18b58
+Art. 18b59
 Art. 18c
 
 Droit d’accès
 
 Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection des
-données.59 En outre, le maître du fichier fournit les informations dont il dispose
+données.60 En outre, le maître du fichier fournit les informations dont il dispose
 concernant l’origine des données.
-Art. 18d et 18e60
-
-56
+Art. 18d et 18e61
 
 57
 
@@ -780,15 +781,17 @@ Art. 18d et 18e60
 
 60
 
+61
+
 Introduit par l’art. 3 ch. 9 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. f; FF 2004 5593).
 Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
 européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application
-et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avril 2005 entre la
+et au développement de l’acquis de Schengen (RS 0.362.31); ac. du 28 avril 2005 entre la
 Confédération suisse et le Royaume du Danemark portant sur la création de droits et
 d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33);
-Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume
+ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume
 de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de
 Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable
 de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège
@@ -816,7 +819,7 @@ Substances thérapeutiques
 
 Dispositions pénales
 
-Art. 1961
+Art. 1962
 1. Celui qui, sans droit, cultive des plantes à alcaloïdes ou du chanvre en vue de la
 production de stupéfiants,
 celui qui, sans droit, fabrique, extrait, transforme ou prépare des stupéfiants,
@@ -831,7 +834,7 @@ financement,
 celui qui, publiquement, provoque à la consommation des stupéfiants ou révèle des
 possibilités de s’en procurer ou d’en consommer,
 est passible, s’il a agi intentionnellement, d’une peine privative de liberté de trois ans
-au plus ou d’une peine pécuniaire. Dans les cas graves, la peine sera une peine privative de liberté de un an au moins qui pourra être cumulée avec une peine pécuniaire62.
+au plus ou d’une peine pécuniaire. Dans les cas graves, la peine sera une peine privative de liberté de un an au moins qui pourra être cumulée avec une peine pécuniaire63.
 2. Le cas est grave notamment lorsque l’auteur
 a.
 
@@ -847,14 +850,14 @@ c.
 se livre au trafic par métier et qu’il réalise ainsi un chiffre d’affaires ou un
 gain important.
 
-3. Si l’auteur agit par négligence dans les cas visés sous ch. 1 ci-dessus, il est passible d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire63.
+3. Si l’auteur agit par négligence dans les cas visés sous ch. 1 ci-dessus, il est passible d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire64.
 4. L’auteur d’une infraction commise à l’étranger, appréhendé en Suisse et qui n’est
 pas extradé, est passible des peines prévues sous ch. 1 et 2, si l’acte est réprimé dans
 le pays où il l’a perpétré.
 
-61
 62
 63
+64
 
 14
 
@@ -865,14 +868,14 @@ en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur du membre de phrase selon le ch. 3 de l’annexe à la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 812.121
 
-Art. 19a64
+Art. 19a65
 1. Celui qui, sans droit, aura consommé intentionnellement des stupéfiants ou celui
 qui aura commis une infraction à l’art. 19 pour assurer sa propre consommation est
-passible de l’amende65.
+passible de l’amende66.
 2. Dans les cas bénins, l’autorité compétente pourra suspendre la procédure ou
 renoncer à infliger une peine. Une réprimande peut être prononcée.
 3. Il est possible de renoncer à la poursuite pénale lorsque l’auteur de l’infraction est
@@ -880,28 +883,28 @@ déjà soumis, pour avoir consommé des stupéfiants, à des mesures de protecti
 contrôlées par un médecin, ou s’il accepte de s’y soumettre. La poursuite pénale sera
 engagée, s’il se soustrait à ces mesures.
 4. Lorsque l’auteur sera victime d’une dépendance aux stupéfiants, le juge pourra
-ordonner son renvoi dans une maison de santé. L’art. 44 du code pénal suisse66 est
+ordonner son renvoi dans une maison de santé. L’art. 44 du code pénal suisse67 est
 applicable par analogie.
-Art. 19b67
+Art. 19b68
 Celui qui se borne à préparer pour lui-même la consommation de stupéfiants ou à
 permettre à des tiers d’en consommer simultanément en commun après leur en avoir
 fourni gratuitement, n’est pas punissable s’il s’agit de quantités minimes.
-Art. 19c68
+Art. 19c69
 Celui qui, intentionnellement, décide ou tente de décider quelqu’un à consommer
 sans droit des stupéfiants est passible de l’amende.
 Art. 20
-1.69 Celui qui présente une demande contenant de fausses indications pour se procurer ou procurer à autrui un permis d’importation, de transit ou d’exportation,
+1.70 Celui qui présente une demande contenant de fausses indications pour se procurer ou procurer à autrui un permis d’importation, de transit ou d’exportation,
 celui qui, sans autorisation, à l’intérieur du pays ou à l’étranger, détourne de leur lieu
-de destination des stupéfiants ou des substances au sens de l’art. 3, al. 1, pour lesquels il possède un permis suisse d’exportation,70
+de destination des stupéfiants ou des substances au sens de l’art. 3, al. 1, pour lesquels il possède un permis suisse d’exportation,71
 
-64
 65
-
 66
+
 67
 68
 69
 70
+71
 
 Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975
 (RO 1975 1220; FF 1973 I 1303).
@@ -928,7 +931,7 @@ le médecin, le médecin-dentiste, le médecin-vétérinaire ou le pharmacien qu
 le médecin ou le médecin-vétérinaire qui prescrit des stupéfiants en dehors de ces
 cas,
 est passible, s’il a agi intentionnellement, d’une peine privative de liberté de trois ans
-au plus ou d’une peine pécuniaire. Dans les cas graves, la peine sera une peine privative de liberté d’un an au moins qui pourra être cumulée avec une peine pécuniaire71.
+au plus ou d’une peine pécuniaire. Dans les cas graves, la peine sera une peine privative de liberté d’un an au moins qui pourra être cumulée avec une peine pécuniaire72.
 2. Si le délinquant a agi par négligence, il est passible de l’amende.
 Art. 21
 1. Celui qui n’établit pas les bulletins de livraison et ne tient pas les contrôles prescrits ou qui inscrit de fausses indications ou néglige de consigner celles qui sont
@@ -936,23 +939,23 @@ requises par les art. 16 et 17, al. 1,
 celui qui fait usage de bulletins de livraison ou de registres contenant des indications
 fausses ou incomplètes,
 est passible, s’il a agi intentionnellement, d’une peine privative de liberté de deux
-ans au plus ou d’une peine pécuniaire72.
+ans au plus ou d’une peine pécuniaire73.
 2. Si le délinquant a agi par négligence, il est passible de l’amende.
 Art. 22
 Celui qui contrevient aux prescriptions de la présente loi ou à ses dispositions d’exécution est passible de l’amende, s’il n’y a pas infraction au sens des art. 19 à 21.
-Art. 2373
+Art. 2374
 1 Si un fonctionnaire chargé de l’exécution de cette loi commet intentionnellement
 
 une infraction au sens des art. 19 à 22, les pénalités sont aggravées de manière adéquate.
 2 Le fonctionnaire chargé de combattre le trafic illicite de stupéfiants qui, à des fins
 
 d’enquête, accepte une offre de stupéfiants n’est pas punissable même s’il ne dévoile
-pas son identité et sa fonction.74
+pas son identité et sa fonction.75
 
-71
 72
 73
 74
+75
 
 16
 
@@ -965,48 +968,51 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 Nouvelle teneur selon l’art. 24 ch. 2 de la LF du 20 juin 2003 sur l’investigation secrète,
 en vigueur depuis le 1er janv. 2005 (RO 2004 1409; FF 1998 3689).
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 812.121
 
-Art. 2475
+Art. 2476
 Les avantages pécuniaires illicites qui se trouvent en Suisse seront également acquis
-à l’Etat lorsque l’infraction aura été commise à l’étranger. A défaut de for selon
-l’art. 348 du code pénal suisse76, le canton dans lequel se trouvent les biens est compétent pour la confiscation.
-Art. 2577
+à l’Etat lorsque l’infraction aura été commise à l’étranger. A défaut de for au sens de
+l’art. 32 du code de procédure pénale du 5 octobre 2007 (CPP)77, le canton dans
+lequel se trouvent les biens est compétent pour la confiscation. 78
+Art. 2579
 Art. 26
-A défaut de prescriptions de la présente loi, sont applicables les dispositions générales du code pénal suisse78.
+A défaut de prescriptions de la présente loi, sont applicables les dispositions générales du code pénal suisse80.
 Art. 27
-1 Sont réservées les dispositions spéciales du code pénal suisse79 et les prescriptions
+1 Sont réservées les dispositions spéciales du code pénal suisse81 et les prescriptions
 
 de la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de
-divers objets usuels80.
+divers objets usuels82.
 2 En cas d’importation, d’exportation ou de transit illégaux de stupéfiants selon
 
-l’art. 19, les dispositions pénales de la loi fédérale du 1er octobre 1925 sur les douanes81 et de l’arrêté du Conseil fédéral du 29 juillet 1941 instituant un impôt sur le
-chiffre d’affaires82 ne sont pas applicables.83
+l’art. 19, les dispositions pénales de la loi fédérale du 1er octobre 1925 sur les douanes83 et de l’arrêté du Conseil fédéral du 29 juillet 1941 instituant un impôt sur le
+chiffre d’affaires84 ne sont pas applicables.85
 Art. 28
 1 La poursuite pénale incombe aux cantons.
 2 Les jugements, prononcés administratifs ayant un caractère pénal et ordonnances de
 
 non-lieu doivent être communiqués immédiatement, en expédition complète, au
 Ministère public de la Confédération, à l’intention du Conseil fédéral.
-
-75
 76
 77
 78
 79
 80
 81
-
 82
-
 83
+
+84
+
+85
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-RS 311.0. Actuellement «l’art. 342».
+RS 312.0
+Nouvelle teneur de la phrase selon le ch. II 27 de l'annexe 1 au code de procédure pénale
+du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Abrogé par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303).
 RS 311.0
 RS 311.0
@@ -1033,30 +1039,27 @@ Substances thérapeutiques
 
 Office central
 
-Art. 2984
+Art. 2986
 1 L’Office fédéral de la police est l’office central suisse chargé de réprimer le trafic
 
 illicite des stupéfiants. Il collabore, dans les limites des prescriptions en vigueur sur
 l’entraide judiciaire et de la pratique suivie en la matière, à la lutte menée par les
 autorités d’autres Etats contre le trafic illicite des stupéfiants. Il recueille les renseignements propres à prévenir les infractions à la présente loi et à faciliter la poursuite
 des délinquants. Pour l’exécution de ces tâches, il est en rapport avec les offices
-intéressés de l’administration fédérale (Office fédéral de la santé publique, …85,
+intéressés de l’administration fédérale (Office fédéral de la santé publique, …87,
 Direction générale des douanes), la Direction générale de La Poste Suisse,
 l’entreprise fédérale de télécommunications, les autorités cantonales de police, les
 offices centraux des autres pays et l’Organisation internationale de police criminelle
-– INTERPOL.86
-2 En matière d’entraide judiciaire internationale, les dispositions de la loi fédérale du
+– INTERPOL.88
+2 En
 
-15 juin 1934 sur la procédure pénale87 sont applicables lors de la recherche de preuves dans des causes pénales concernant des stupéfiants.
+matière d’entraide judiciaire internationale, les dispositions pertinentes du
+CPP89 sont applicables lors de la recherche de preuves dans des causes pénales
+concernant des stupéfiants.90
 3 Les cantons doivent signaler à temps à l’office central toute poursuite pénale enga-
 
 gée pour réprimer une infraction à la présente loi.
-4 Est
-
-réservé le droit du procureur général de la Confédération d’ordonner des
-recherches dans les limites de l’art. 259 de la loi fédérale sur la procédure pénale. Ce
-droit peut également être exercé pour l’exécution des demandes d’entraide judiciaire
-de l’étranger.
+4 … 91
 
 Chapitre 6
 
@@ -1070,22 +1073,28 @@ Art. 30
 
 nomme les membres sur la proposition du Département fédéral de l’intérieur.
 
-84
-85
 86
 87
+88
+89
+90
+91
 
 18
 
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le
-1er janv. 1970 (RO 1970 9; FF 1968 I 784).
+1er janv. 1970 (RO 1970 9 13; FF 1968 I 784).
 La désignation de l’unité administrative a été supprimée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. 19 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 RS 312.0
+Nouvelle teneur selon le ch. II 27 de l'annexe 1 au code de procédure pénale
+du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Abrogé par le ch. II 27 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec
+effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-Stupéfiants – LF
+Stupéfiants. LF
 
 812.121
 
@@ -1093,7 +1102,7 @@ Art. 31
 1 Le Conseil fédéral fixe le montant des émoluments que l’institut perçoit pour les
 
 autorisations d’importation, d’exportation et de fabrication délivrées. Il peut lui
-déléguer cette compétence.88
+déléguer cette compétence.92
 2 Il édicte des prescriptions particulières pour l’acquisition, l’emploi, le contrôle et la
 
 détention des stupéfiants nécessaires à l’armée.
@@ -1102,8 +1111,8 @@ détention des stupéfiants nécessaires à l’armée.
 Conseil fédéral édicte dans chaque cas des dispositions réglant les droits accordés,
 les conditions détaillées de leur exercice ainsi que le mode de contrôle. Le cas
 échéant, il peut édicter, lors de la réglementation du contrôle, des prescriptions qui
-dérogent à la loi.89
-Art. 3290
+dérogent à la loi.93
+Art. 3294
 L’institut établit les rapports que prévoient les conventions internationales.
 Art. 33
 Les autorités cantonales compétentes et l’institut mettent en sûreté les stupéfiants qui
@@ -1114,10 +1123,10 @@ Art. 34
 
 gnent les autorités et organes compétents pour:
 
-88
-89
-90
-91
+92
+93
+94
+95
 
 a.
 
@@ -1139,7 +1148,7 @@ commerce des stupéfiants (art. 12);
 
 e.
 
-surveiller les autorités et organes mentionnés sous let. a à d ainsi que les institutions de traitement et d’assistance agréées.91
+surveiller les autorités et organes mentionnés sous let. a à d ainsi que les institutions de traitement et d’assistance agréées.95
 
 Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 15 déc. 2000 sur les produits
 thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
@@ -1158,11 +1167,11 @@ Substances thérapeutiques
 
 2 Les dispositions cantonales d’exécution sont communiquées au Département fédé-
 
-ral de l’intérieur.92
+ral de l’intérieur.96
 3 Les cantons peuvent percevoir des taxes pour l’octroi des autorisations (art. 4 et
 
 14), pour les dispositions particulières qu’ils prennent et les contrôles qu’ils font.
-Art. 3593
+Art. 3597
 Art. 36
 Les gouvernements cantonaux adressent chaque année au Conseil fédéral un rapport
 sur l’application de la loi et les observations qu’elle a suscitées.
@@ -1170,14 +1179,14 @@ Art. 37
 1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 2 Dès l’entrée en vigueur de la présente loi, sont abrogées la loi fédérale du 2 octobre
 
-1924 sur les stupéfiants94, ainsi que les dispositions contraires des lois et ordonnances fédérales et cantonales.
-Date de l’entrée en vigueur: 1er juin 195295
+1924 sur les stupéfiants98, ainsi que les dispositions contraires des lois et ordonnances fédérales et cantonales.
+Date de l’entrée en vigueur: 1er juin 195299
 
-92
+96
 
-93
-94
-95
+97
+98
+99
 
 20
 
@@ -1186,4 +1195,4 @@ d’actes législatifs des cantons par la Confédération, en vigueur depuis le 
 (RO 1991 362; FF 1988 II 1293).
 Abrogé par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303).
 [RS 4 449]
-ACF du 4 mars 1952.
+ACF du 4 mars 1952
