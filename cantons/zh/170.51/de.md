@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "170.51"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/170.51-065.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/170.51-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22886"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Publikationsverordnung
+Publikationsverordnung (PublV)[^1]
 
-(vom 2. Dezember 1998)[^1]
+(vom 2. Dezember 1998)[^2]
 
 # I. Amtliche Publikationsorgane
 
@@ -24,10 +24,10 @@ Die Staatskanzlei ist besorgt für die Herausgabe der Offiziellen Gesetzessammlu
 
 <sup>1</sup> In die Offizielle Gesetzessammlung werden aufgenommen:
 
-- a. die Verfassung[^2],
+- a. die Verfassung[^3],
 - b. die Gesetze,
 - c. die rechtsetzenden Abkommen (Konkordate) mit dem Bund, anderen Kantonen oder Staaten,
-- d. die rechtsetzenden Erlasse, wie Verordnungen und Reglemente des Kantonsrates, des Regierungsrates und seiner Direktionen, des Kassationsgerichts, des Obergerichts, des Sozialversicherungsgerichts und des Verwaltungsgerichts sowie die Normalarbeitsverträge, die allgemeinverbindlichen Gesamtarbeitsverträge und die allgemeinverbindlichen Mietverträge,
+- d. [^1] die rechtsetzenden Erlasse, wie Verordnungen und Reglemente des Kantonsrates, des Regierungsrates und seiner Direktionen, der obersten kantonalen Gerichte sowie die Normalarbeitsverträge, die allgemeinverbindlichen Gesamtarbeitsverträge und die allgemeinverbindlichen Mietverträge,
 - e. die rechtsetzenden Erlasse interkantonaler Kommissionen,
 - f. die rechtsetzenden Erlasse des Bildungsrates, des Verkehrsrates, der kirchlichen Behörden, der selbständigen öffentlichrechtlichen Anstalten und anderer kantonaler Organe,
 - g. weitere Erlasse und Beschlüsse, soweit ein Interesse an der Veröffentlichung vorausgesetzt werden kann.
@@ -42,7 +42,7 @@ Die Staatskanzlei ist besorgt für die Herausgabe der Offiziellen Gesetzessammlu
 
 <sup>2</sup> Wird die Entfernung eines Erlasses vom Regierungsrat aus der Loseblattsammlung angeordnet, wird der Beschluss in der Offiziellen Gesetzessammlung veröffentlicht.
 
-###### § 4[^3] Register
+###### § 4[^4] Register
 
 Das Register zur Offiziellen Gesetzessammlung wird jährlich auf den Stichtag 1. Januar herausgegeben. Es enthält ein Sachregister, ein systematisches Register und eine Liste der Erlasse, bei denen die Rechtskraft festgestellt worden ist, die aber weder ganz noch teilweise in Kraft gesetzt worden sind.
 
@@ -67,7 +67,7 @@ In den Inseratenteil des Amtsblattes werden Anzeigen aufgenommen, die von Behör
 
 <sup>2</sup> Die Staatskanzlei kann die Aufnahme von privaten Inseraten ohne Angabe von Gründen verweigern.
 
-###### § 9[^3] Textteil
+###### § 9[^4] Textteil
 
 <sup>1</sup> Im Textteil des Amtsblattes werden veröffentlicht:
 
@@ -111,17 +111,17 @@ Die Gemeinden erhalten auf Verlangen unentgeltlich je ein Exemplar der Offiziell
 
 # II. Arten und Zeitpunkt der Veröffentlichung
 
-###### § 13[^3] Zeitpunkt der Veröffentlichung
+###### § 13 Zeitpunkt der Veröffentlichung
 
-<sup>1</sup> Erlasse gemäss § 2 Abs. 1 werden vollständig veröffentlicht, sobald der Zeitpunkt des gesamten oder teilweisen Inkrafttretens feststeht.
+<sup>1</sup> Erlasse gemäss § 2 Abs. 1 werden in der Offiziellen Gesetzessammlung vollständig veröffentlicht, sobald sie rechtskräftig sind und der Zeitpunkt des gesamten oder teilweisen Inkrafttretens feststeht.[^1]
 
-<sup>2</sup> Wird ein Erlass vorerst nur teilweise in Kraft gesetzt, wird in der Loseblattsammlung angemerkt, welche Teile noch nicht in Kraft sind.
+<sup>2</sup> Wird ein Erlass vorerst nur teilweise in Kraft gesetzt, wird in der Loseblattsammlung angemerkt, welche Teile noch nicht in Kraft sind.[^4]
 
-<sup>3</sup> Erlasse gemäss § 2 Abs. 1 lit. d–g sind unmittelbar nach ihrer Verabschiedung der Staatskanzlei zu übermitteln.
+<sup>3</sup> Erlasse gemäss § 2 Abs. 1 lit. d–g sind unmittelbar nach ihrer Verabschiedung der Staatskanzlei zu übermitteln.[^4]
 
 ###### § 14 Ausserordentliche Bekanntmachung
 
-<sup>1</sup> Die ausserordentliche Bekanntmachung nach § 8 des Gesetzes[^4] erfolgt insbesondere als:
+<sup>1</sup> Die ausserordentliche Bekanntmachung nach § 8 des Gesetzes[^5] erfolgt insbesondere als:
 
 - a. Bekanntmachung über Radio und Fernsehen durch die Schweizerische Radio- und Fernsehgesellschaft (SRG) und die lokalen Fernseh- und Rundfunkveranstalter,
 - b. Abgabe entsprechender Pressemitteilungen,
@@ -133,11 +133,11 @@ Die Gemeinden erhalten auf Verlangen unentgeltlich je ein Exemplar der Offiziell
 
 ###### § 15 Veröffentlichung durch Verweisung
 
-Die Staatskanzlei gibt bekannt, wo rechtsetzende Erlasse und Teile von ihnen, die gemäss § 9 des Gesetzes[^4] nur durch Verweisung publiziert werden, bezogen werden können.
+Die Staatskanzlei gibt bekannt, wo rechtsetzende Erlasse und Teile von ihnen, die gemäss § 9 des Gesetzes[^5] nur durch Verweisung publiziert werden, bezogen werden können.
 
 ###### § 16 Informatikunterstützte Informationssysteme
 
-<sup>1</sup> Die Veröffentlichung auf informatikunterstützten Informationssystemen gemäss § 11 des Gesetzes[^4] erfolgt durch die Staatskanzlei.
+<sup>1</sup> Die Veröffentlichung auf informatikunterstützten Informationssystemen gemäss § 11 des Gesetzes[^5] erfolgt durch die Staatskanzlei.
 
 <sup>2</sup> Sie beschränkt sich auf die Publikation der Rechtsdaten, einschliesslich der wesentlichen Zugriffshilfen wie Register, Indexe und Volltextsuche, und auf die Veröffentlichung von Texten, welche Rechtsdaten der breiten Öffentlichkeit erläutern.
 
@@ -159,7 +159,7 @@ Die Staatskanzlei gibt bekannt, wo rechtsetzende Erlasse und Teile von ihnen, di
 
 <sup>1</sup> Die Staatskanzlei kann bei der Herausgabe der amtlichen Publikationsorgane mit Dritten zusammenarbeiten oder Dritte damit beauftragen.
 
-<sup>2</sup> Sie entscheidet über die Bewilligung gemäss § 12 des Gesetzes[^4].
+<sup>2</sup> Sie entscheidet über die Bewilligung gemäss § 12 des Gesetzes[^5].
 
 # III. Schlussbestimmungen
 
@@ -171,7 +171,8 @@ Die Verordnung über das Amtsblatt und die Gesetzessammlung vom 17. Dezember 198
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-[^1]: OS 54, 906.
-[^2]: LS 101.
-[^3]: Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 508; ABl 2005, 1569). In Kraft seit 1. Januar 2006.
-[^4]: LS 170.5.
+[^1]: Fassung durch RRB vom 3. November 2010 (OS 65, 768; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^2]: OS 54, 906.
+[^3]: LS 101.
+[^4]: Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 508; ABl 2005, 1569). In Kraft seit 1. Januar 2006.
+[^5]: LS 170.5.
