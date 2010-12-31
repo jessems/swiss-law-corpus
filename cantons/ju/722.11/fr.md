@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "722.11"
 title: "Loi sur la construction et l'entretien des routes"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/49714/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9394"
 format: "pdf"
 ---
@@ -65,10 +65,10 @@ bordures, les balises, les installations d'éclairage, les installations
 d'évacuation des eaux : aqueducs, saignées, caniveaux, fossés; les
 bandes gazonnées, les terre-pleins centraux, les accotements stabilisés
 et non stabilisés; les talus dont l'entretien ne saurait être le fait des
-bordiers, les remblais, les murs, les escaliers, les installations et ouvrages
-de protection tels que barrières, barrières de sécurité, plantations; les
-ponts, les viaducs, les tunnels et autres ouvrages d'art; les panneaux de
-signalisation de toute sorte; etc.
+bordiers, les remblais, les murs, les escaliers, les installations et
+ouvrages de protection tels que barrières, barrières de sécurité,
+plantations; les ponts, les viaducs, les tunnels et autres ouvrages d'art;
+les panneaux de signalisation de toute sorte; etc.
 4
 
 Les murs de soutènement et de revêtement rendus nécessaires par la
@@ -90,6 +90,7 @@ de l'Equipement (dénommé ci-après : "Département") qui prescrit le type,
 l'emplacement, les dimensions et la conception des voies d'accès et de
 sortie. Demeurent réservés l'octroi du permis de construire et les
 autorisations relevant de la police du commerce et de l'industrie.
+
 3. Ouvrages de
 protection
 
@@ -217,13 +218,14 @@ la présente loi, aux communes.
 2
 
 Dans le cadre de cette souveraineté, l'Etat et les communes ont
-l'obligation de construire et d'entretenir des routes publiques (charge de la
-construction des routes). Demeurent réservées toutes dispositions
+l'obligation de construire et d'entretenir des routes publiques (charge de
+la construction des routes). Demeurent réservées toutes dispositions
 légales dérogatoires.
 3
 
 La souveraineté en matière de routes s'étend en outre aux routes
 privées ouvertes effectivement au trafic, dans la mesure prévue par la loi.
+
 4
 
 Les routes cantonales sont propriété de l'Etat et les routes communales,
@@ -306,6 +308,7 @@ L'affectation à l'usage général de routes privées ne peut être décidée
 par l'autorité communale compétente qu'avec le consentement clairement
 exprimé du propriétaire. Le Département est compétent lorsque la route
 est située sur le territoire de plusieurs communes.
+
 3
 
 La constitution d'une servitude en faveur de la collectivité équivaut à
@@ -325,6 +328,7 @@ L'affectation peut être restreinte à des modes d'utilisation déterminés
 
 L'affectation ne peut être révoquée par l'autorité compétente qu'après
 une publication officielle impartissant un délai d'opposition de 30 jours.
+
 VIII. Classification
 
 Art. 16 1 Une route publique est censée classée au sens de l'article 5 de
@@ -336,7 +340,8 @@ Gouvernement a la faculté de modifier la classification.
 Lorsque la classification d'une route est modifiée, celui à qui en
 incombait l'entretien est tenu en règle générale de la remettre en bon état
 et, au préalable, de l'aborner et de l'immatriculer selon les prescriptions. Il
-paiera en outre une indemnité pour le rachat de son obligation d'entretien.
+paiera en outre une indemnité pour le rachat de son obligation
+d'entretien.
 3
 
 L'indemnité de rachat se monte en règle générale à vingt fois le montant
@@ -351,7 +356,6 @@ de rachat ne sera versée. Les contestations de nature financière nées de
 la classification sont jugées selon les cas par le juge administratif ou la
 Cour administrative, conformément aux dispositions du Code de
 procédure administrative5).
-
 6
 
 722.11
@@ -464,10 +468,10 @@ c) que la plus-value des biens-fonds résultant de la construction de la
 route sera déduite de l'indemnité.
 4
 
-Lorsque les intéressés ont été entendus et que toutes les mesures utiles
-pour l'estimation du terrain ont été ordonnées, le Département décide
-l'envoi en possession anticipé du terrain nécessaire, si les travaux de
-construction de la route doivent commencer avant la clôture de la
+Lorsque les intéressés ont été entendus et que toutes les mesures
+utiles pour l'estimation du terrain ont été ordonnées, le Département
+décide l'envoi en possession anticipé du terrain nécessaire, si les travaux
+de construction de la route doivent commencer avant la clôture de la
 procédure de remembrement.
 
 8
@@ -576,6 +580,7 @@ celles de l'aménagement du territoire.3)
 
 Le Gouvernement édicte par voie d'ordonnance les dispositions
 techniques nécessaires.
+
 5
 
 Lorsque les routes cantonales ou communales sont construites en
@@ -617,9 +622,9 @@ L'Etat accorde une subvention allant jusqu'à 50 % pour les frais
 d'installation d'éclairage des routes cantonales à l'intérieur des localités.
 4
 
-Il accorde les subventions prévues aux articles 39, alinéa 5, et 46, alinéa
-3, pour les frais d'éclairage des routes nationales urbaines non couverts
-par d'éventuels subsides fédéraux.
+Il accorde les subventions prévues aux articles 39, alinéa 5, et 46,
+alinéa 3, pour les frais d'éclairage des routes nationales urbaines non
+couverts par d'éventuels subsides fédéraux.
 5
 
 Les communes peuvent, par voie de règlement, astreindre les
@@ -681,6 +686,7 @@ circulation.
 En cas de dérangement du trafic, les propriétaires bordiers toléreront
 que leurs terrains soient utilisés temporairement afin de maintenir la
 circulation, moyennant pleine et entière indemnité.
+
 3
 
 Lorsque l'indemnité ne peut être convenue, le juge administratif ou la
@@ -778,6 +784,7 @@ nécessaires, comprenant des bandes libres des deux côtés de la route,
 pourront être mis à l'enquête publique avant l'établissement des plans
 d'exécution (art. 35, al. 5). Les effets des plans de route généraux sont
 limités à cinq ans.
+
 b) Procédure
 aa) Etablissement du plan
 
@@ -795,14 +802,14 @@ chaussées.
 Le conseil communal ou l'organe compétent désigné par le règlement
 communal invite à une séance de conciliation, sur mandat du Service des
 ponts et chaussées, les propriétaires fonciers et toute personne au
-bénéfice de droits réels qui ont fait opposition parce qu'ils s'estiment lésés
-dans leurs intérêts légitimes. Le Service des ponts et chaussées conduit
-les pourparlers, dont le déroulement et le résultat seront consignés dans
-un procès-verbal qui sera soumis aux intéressés pour information et pour
-signature. Les plans, accompagnés des certificats de mise à l'enquête, de
-toutes les autres pièces, ainsi que du rapport et des propositions du
-conseil communal, seront ensuite classés et envoyés dans les 30 jours
-au Service des ponts et chaussées.
+bénéfice de droits réels qui ont fait opposition parce qu'ils s'estiment
+lésés dans leurs intérêts légitimes. Le Service des ponts et chaussées
+conduit les pourparlers, dont le déroulement et le résultat seront
+consignés dans un procès-verbal qui sera soumis aux intéressés pour
+information et pour signature. Les plans, accompagnés des certificats de
+mise à l'enquête, de toutes les autres pièces, ainsi que du rapport et des
+propositions du conseil communal, seront ensuite classés et envoyés
+dans les 30 jours au Service des ponts et chaussées.
 3
 
 Les plans pour la construction de nouvelles routes doivent être
@@ -818,6 +825,7 @@ demeurent expressément réservés.
 
 Les plans approuvés peuvent être consultés par les intéressés dans les
 administrations communales.
+
 bb) Modifications
 
 Art. 34 1 Les dispositions de l'article 33 s'appliquent par analogie à toute
@@ -857,9 +865,9 @@ réservés ou les libérer en supprimant ou en modifiant le plan de route.
 
 L'approbation du plan de route implique l'octroi du droit d'expropriation à
 l'Etat ou aux communes (art. 36), notamment en ce qui concerne
-l'acquisition des terrains prévus par le plan pour la construction, l'entretien
-et l'exploitation de la route et les travaux d'adaptation sur des fonds
-voisins.
+l'acquisition des terrains prévus par le plan pour la construction,
+l'entretien et l'exploitation de la route et les travaux d'adaptation sur des
+fonds voisins.
 4
 
 Les effets des plans spéciaux sont déterminés par les dispositions en
@@ -926,6 +934,7 @@ Sont comptés comme frais d'acquisition du terrain les montants dus
 pour bâtiments, arbres ou autres préjudices, ainsi que les indemnités
 dues en connexité avec cette acquisition, notamment du fait
 d'alignements ou d'autres restrictions apportées à la propriété foncière.
+
 5
 
 Les contestations concernant le montant des contributions et des
@@ -940,9 +949,9 @@ administrative. Restent réservés les articles 84 et suivants.
 
 Les communes peuvent exiger des contributions de la part des
 propriétaires fonciers en proportion des avantages que ceux-ci retirent de
-l'aménagement de la route. Le total des contributions ne dépassera pas la
-moitié des frais supportés par la commune. Sont applicables par analogie
-les articles 41 et 42.
+l'aménagement de la route. Le total des contributions ne dépassera pas
+la moitié des frais supportés par la commune. Sont applicables par
+analogie les articles 41 et 42.
 4. Trottoirs,
 places de
 stationnement
@@ -1008,6 +1017,7 @@ analogie.
 Pour la construction et l'aménagement de leurs routes, les communes
 établissent des plans spéciaux conformément à la loi sur les
 constructions et l'aménagement du territoire4).
+
 3
 
 La procédure du plan spécial cantonal peut être utilisée pour la
@@ -1034,12 +1044,14 @@ En règle générale, une subvention ne sera accordée que lorsque la
 chaussée aura une largeur minimum de 4 m 20. Pour les routes à trafic
 général de transit ne seront pas subventionnées les parties de route
 nécessitées par le trafic local.
+
 3
 
 Des subventions sont accordées pour la construction, acquisition des
 terrains non comprise. Aucune subvention ne sera accordée lorsque la
 commune aura commencé les travaux avant que la décision de
 subventionner la construction ne soit prise.
+
 4
 
 Les subventions cantonales sont calculées selon les dispositions de la
@@ -1129,18 +1141,20 @@ possible maintenues en bon état et propres à garantir un trafic sûr.
 2
 
 L'entretien et le nettoyage des routes publiques incombent à leurs
-propriétaires, à moins que d'autres personnes ou d'autres propriétaires de
-biens-fonds n'y soient tenus en vertu de dispositions de droit public ou
+propriétaires, à moins que d'autres personnes ou d'autres propriétaires
+de biens-fonds n'y soient tenus en vertu de dispositions de droit public ou
 privé.
 3
 
 Lorsqu'une obligation de droit privé, reconnue ou constatée par une
 décision judiciaire, figure dans un règlement communal, elle est
 considérée comme une obligation de contribution de droit public.
+
 4
 
 Le Parlement peut décider, par voie d'arrêté, que l'entretien de tronçons
 déterminés de routes communales incombe à l'Etat.11)
+
 2. Prestations
 des communes
 pour l'entretien
@@ -1154,6 +1168,7 @@ les services de l'Etat n'est pas suffisant.
 
 En ce qui concerne les prestations des communes pour maintenir les
 routes cantonales praticables en hiver, il est fait renvoi à l'article 47.
+
 3. Subventions
 de l'Etat pour
 l'entretien des
@@ -1174,6 +1189,7 @@ pour le versement de subventions pour l'entretien d'une route communale
 sont remplies. Le Département est compétent lorsque le montant de la
 subvention n'excède pas 10 000 francs. Il prend sa décision après avoir
 requis le corapport du Département des Finances12.
+
 3
 
 Le Canton assure le subventionnement équitable des frais d'entretien et
@@ -1197,12 +1213,12 @@ dispositions contraires du présent article, applicables à l'entretien des
 routes en hiver.
 3
 
-Pour parer, dans la mesure du possible, aux dangers occasionnés par le
-verglas et la neige glissante, on aura recours à des mesures appropriées.
-L'indemnisation pour les dommages importants causés à un terrain
-contigu du fait de l'entretien des routes en hiver incombe à celui qui doit
-assumer l'entretien de la route, sous réserve d'un droit récursoire contre
-d'autres personnes responsables. Lorsque l'indemnité ne peut être
+Pour parer, dans la mesure du possible, aux dangers occasionnés par
+le verglas et la neige glissante, on aura recours à des mesures
+appropriées. L'indemnisation pour les dommages importants causés à un
+terrain contigu du fait de l'entretien des routes en hiver incombe à celui
+qui doit assumer l'entretien de la route, sous réserve d'un droit récursoire
+contre d'autres personnes responsables. Lorsque l'indemnité ne peut être
 convenue, elle sera fixée par le juge civil.
 4
 
@@ -1242,6 +1258,7 @@ sur les routes communales, ainsi que pour l'acquisition de chasse-neige
 et de fraiseuses, lorsqu'il s'agit de routes communales importantes en
 région de montagne ou lorsque les communes en cause ont de lourdes
 charges financières.
+
 5. Indemnité
 pour un usage
 extraordinaire
@@ -1276,11 +1293,13 @@ des dispositions légales.
 Dans le cadre de l'usage général, le mouvement a la priorité sur le
 stationnement. Il n'y a pas usage général lorsque la route est utilisée de
 façon prédominante à des fins autres que celles intéressant le trafic.
+
 3
 
 Personne ne peut invoquer un droit quelconque à l'encontre de la
 communauté pour s'opposer à la suppression ou à la restriction de
 l'usage général.
+
 4
 
 L'utilisation d'une route publique, de quelque façon que ce soit, ne
@@ -1366,14 +1385,16 @@ l'assentiment du propriétaire de la route est nécessaire.
 3
 
 L'autorisation peut être assortie de charges et de conditions. Elle est
-délivrée contre paiement d'un émolument dont le montant sera fixé, dans
-le cadre du tarif prévu, compte tenu du profit qui en résulte. L'Etat et la
-commune ne perçoivent pas d'émoluments l'un à l'égard de l'autre.
+délivrée contre paiement d'un émolument fixé par la législation sur les
+émoluments. L'Etat et la commune ne perçoivent pas d'émoluments l'un à
+l'égard de l'autre.22)
+
 4
 
 Le bénéficiaire d'une autorisation a l'obligation de prendre toute mesure
 utile pour prévenir les accidents et de signaliser les installations selon les
 prescriptions édictées par la Confédération.3)
+
 5
 
 Le bénéficiaire de l'autorisation doit payer tous les frais supplémentaires
@@ -1388,12 +1409,13 @@ L'autorisation peut être retirée en tout temps sans indemnité.
 7
 
 Par décision du Parlement, les communes et les propriétaires de routes
-privées affectées à l'usage général peuvent être astreints, moyennant une
-indemnité équitable, à mettre leur route à disposition pour des
+privées affectées à l'usage général peuvent être astreints, moyennant
+une indemnité équitable, à mettre leur route à disposition pour des
 installations ou à toutes autres fins particulières en rapport avec le trafic.
 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge
 compétent en matière d'expropriation. En cas d'urgence, le
 Gouvernement peut prendre une mesure provisoire.
+
 2. Autorisation
 spéciale
 
@@ -1460,11 +1482,11 @@ de la route.
 Les conduites artificielles appartenant à des tiers, les ponts, les
 passages supérieurs, les aqueducs, les installations d'irrigation et
 d'évacuation seront construits et entretenus selon les prescriptions de
-l'autorité de surveillance de la route. Lorsque des installations doivent être
-modifiées par suite de travaux routiers, les dépenses qui en découlent
-sont supportées par le propriétaire de ces installations. La réparation du
-dommage causé par ces installations incombe à ceux qui en sont
-propriétaires ou qui les utilisent au moment où il se produit.
+l'autorité de surveillance de la route. Lorsque des installations doivent
+être modifiées par suite de travaux routiers, les dépenses qui en
+découlent sont supportées par le propriétaire de ces installations. La
+réparation du dommage causé par ces installations incombe à ceux qui
+en sont propriétaires ou qui les utilisent au moment où il se produit.
 
 25
 
@@ -1484,6 +1506,7 @@ raisons d'urbanisme l'exigent, le stationnement des véhicules à moteur
 est interdit sur des routes publiques, des chemins et des places qui ne
 sont pas expressément réservés à cet usage. Au besoin, des signaux
 d'interdiction seront posés.
+
 4. Emplacements
 d'arrêt
 
@@ -1496,10 +1519,12 @@ déposer des colis postaux et des marchandises.
 
 Les emplacements d'arrêt se trouveront si possible en dehors de la
 chaussée.
+
 3
 
 En vue d'assurer la fluidité du trafic, l'autorité de surveillance de la route
 peut exiger la suppression ou le déplacement de certains arrêts.
+
 4
 
 Demeurent réservées les dispositions de la Confédération sur le trafic
@@ -1625,6 +1650,7 @@ dans son terrain des canalisations évacuant l'eau de la route. Demeurent
 réservées les conventions et obligations existantes. Ces installations sont
 des parties intégrantes de la route; au besoin, elles sont établies selon la
 procédure applicable en matière de plans de routes.
+
 4
 
 Le propriétaire d'une canalisation générale est tenu de recevoir l'eau de
@@ -1632,6 +1658,7 @@ la route lorsque ladite canalisation le permet. Le propriétaire de la route
 lui paiera une contribution forfaitaire en proportion du profit qu'il en retire.
 Les bouches d'égout et les raccordements au collecteur principal sont
 construits et entretenus par le propriétaire de la route.
+
 5
 
 Le déversement des eaux usées ou de l'eau provenant d'un toit ou
@@ -1708,6 +1735,7 @@ Lorsque les installations précitées sont transformées ou restaurées,
 elles doivent être placées aux distances prescrites. Le propriétaire de la
 route peut procéder à l'expropriation du terrain nécessaire pour le nouvel
 emplacement.
+
 3
 
 3. Utilisation de
@@ -1725,6 +1753,7 @@ empiéter sur la zone d'interdiction.
 
 Sont autorisés exceptionnellement, sous réserve des dispositions des
 articles 58 et 59 :
+
 1. les parties saillantes de bâtiments en porte-à-faux qui n'empiètent pas
 de plus de 2 m sur la zone d'interdiction et s'élèvent à 4 m 50 au
 moins au-dessus de la chaussée;
@@ -1957,6 +1986,7 @@ sommation écrite restée sans effet.
 Dans l'application de cet article, on tiendra compte dans une mesure
 convenable des exigences de la protection de la nature et de la
 sauvegarde du patrimoine national.
+
 XII. Forêts
 
 Art. 75 1 Une zone d'une largeur de 6 m au plus doit être déboisée le
@@ -1965,6 +1995,7 @@ long d'une route cantonale traversant ou longeant une forêt.
 
 Au besoin, une zone plus large devra être déboisée afin d'assurer la
 visibilité.
+
 3
 
 La zone à déboiser peut être délimitée par un plan d'alignement.
@@ -1999,9 +2030,9 @@ En ce qui concerne la distance des clôtures à la limite des routes
 publiques est applicable l'article 68, alinéa 1.
 4
 
-Les clôtures en fil de fer barbelé dépourvues d'un dispositif de protection
-suffisante doivent être aménagées à une distance d'au moins 2 m de la
-limite de la route.
+Les clôtures en fil de fer barbelé dépourvues d'un dispositif de
+protection suffisante doivent être aménagées à une distance d'au moins 2
+m de la limite de la route.
 XIV. Restrictions
 de propriété en
 faveur de routes
@@ -2048,8 +2079,9 @@ Art. 79 1 Le Service des ponts et chaussées dirige la construction et
 l'entretien des routes cantonales.
 2
 
-L'autorité communale compétente dirige la construction et l'entretien des
-routes communales.
+L'autorité communale compétente dirige la construction et l'entretien
+des routes communales.
+
 b) Routes
 nationales
 urbaines (routes
@@ -2186,6 +2218,7 @@ Les mesures relatives à l'exécution de décisions prises par les autorités
 compétentes peuvent faire l'objet d'un recours conformément au Code de
 procédure administrative5). Lorsque le recours est rejeté, la décision fait
 mention d'un nouveau délai pour l'exécution des travaux.21)
+
 3
 
 Les travaux qui n'ont pas été exécutés dans le délai imparti ou selon les
@@ -2286,6 +2319,7 @@ par les recettes générales, au besoin par voie d'emprunt.
 Le versement des subventions de l'Etat prévues par la présente loi pour
 la construction et l'entretien des routes communales, non comprises les
 routes nationales urbaines, est assuré de la façon suivante :
+
 1. 15 % du produit de l'imposition annuelle des véhicules à moteur;
 2. 50 % au maximum de la subvention fédérale annuelle octroyée à des
 fins routières, provenant du produit net des droits de douane sur les
@@ -2363,6 +2397,10 @@ Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis
 21)
 Nouvelle teneur selon le ch. VIl de la modification du 27 mai 2009 du Code de
 procédure administrative, en vigueur depuis le 1er septembre 2009
+22)
+Nouvelle teneur selon le ch. Vll de la loi du 24 mars 2010 modifiant des actes
+législatifs liés à la révision de la législation sur les émoluments, en vigueur depuis le
+1er janvier 2011
 2)
 
 41
