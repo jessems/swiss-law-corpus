@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/177454/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31606"
 format: "pdf"
 ---
@@ -148,19 +148,16 @@ prévu par la loi fédérale.
 Art. 20 Autorisations pour bateaux étrangers
 Les détenteurs de bateaux habituellement stationnés à l'étranger doivent être au bénéfice d'une autorisation pour la mise à l’eau du bateau.
 
-Section 2 Constatation de l’ébriété
-Art. 21 Prise de sang et autres constatations
-1 Pour établir l’ébriété, la prise de sang constitue l’examen approprié auquel les conducteurs de bateaux ou les personnes impliquées dans un accident sont soumis.
-2 Est réservée la constatation de l’ébriété d’après l’état et le comportement de l’intéressé ou les indications obtenues sur la quantité d’alcool consommée, notamment lorsque la prise
-de sang ne peut être effectuée.
-3 La prise de sang et l’examen médical y relatif sont ordonnés par :
-a) le procureur général;
-b) le juge d’instruction;
-c) le conseiller d’Etat chargé de la police;
-d) le chef de la police et les officiers de police désignés.
-4 En cas de flagrant délit, les autres officiers de police peuvent également ordonner la prise de sang et l’examen médical y relatif.
-Art. 22 Dispositions applicables
-Les articles 138 à 142c de l’ordonnance réglant l’admission des personnes et des véhicules à la circulation routière, du 27 octobre 1976, sont applicables par analogie.
+Section 2(2) Contrôle de la capacité de conduire
+Art. 21(2) Mesures de contrôle
+1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de bateaux ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage
+de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
+a) le Ministère public;
+b) tout fonctionnaire de police.
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des fonctionnaires
+de police titulaires d’un grade ou d’une fonction déterminés.
+Art. 22(2) Dispositions applicables
+Les articles 10 à 19 de l’ordonnance sur le contrôle de la circulation routière, du 28 mars 2007, s’appliquent par analogie.
 
 Chapitre V Usages particuliers
 Section 1 Manifestations nautiques
@@ -178,9 +175,9 @@ Art. 25 Bateaux et conducteurs étrangers
 3 Cette règle s’applique par analogie aux conducteurs étrangers en ce qui concerne le permis de conduire.
 Art. 26 Dérogations
 Dans le cadre d’une manifestation nautique autorisée, des dérogations à certaines dispositions relatives à la construction et à l’équipement de bateaux peuvent être accordées, si la
-
 sécurité de la navigation n’en est pas affectée.
 Art. 27 Interdiction ou restriction de navigation et de stationnement
+
 La navigation et le stationnement dans la zone où se déroule la manifestation peuvent être partiellement ou complètement interdits.
 Art. 28 Surveillance
 1 L’autorité compétente veille à ce qu’un contrôle particulier de la navigation ait lieu aux abords de la zone occupée par la manifestation.
@@ -267,10 +264,10 @@ a) est à l’eau ou entreposé sur le domaine public sans numéro de contrôle,
 b) gêne la navigation;
 c) a coulé sur ses amarres ou se trouve en mauvais état d’entretien et constitue un danger de pollution;
 d) est entreposé sans droit sur le domaine public;
-
 e) occupe une place sans autorisation, au sens de l’article 10;
 f) occupe sans droit une place réservée aux visiteurs.
 2 Les mesures prévues à l'alinéa 1, lettres d à f, peuvent également être prises par les gardes-ports.
+
 3 Les bateaux enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais liés à la mise en fourrière.
 4 Si, après sommation, le bateau n'est pas retiré, il peut être vendu aux enchères ou de gré à gré ou détruit selon son état.
 
@@ -307,8 +304,11 @@ Entrée en vigueur
 16.05.2006
 
 17.11.2006
+27.08.2009
 
 27.01.2007
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : 41/1
+2. n.t. : section 2 du chap. IV, 21, 22
