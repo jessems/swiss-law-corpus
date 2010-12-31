@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.111"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.111/versions/839/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.111/versions/1009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1216"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)
 
-Vom 18.08.1966 (Stand 01.01.2009)
+Vom 18.08.1966 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -113,7 +113,7 @@ beschliesst:
 
 ###### § 15 Strafverfolgung
 
-<sup>1</sup> Das Strafverfahren richtet sich nach den Vorschriften des kantonalen Gesetzes über die Strafrechtspflege (Strafprozessordnung) vom 11. November 1958[^4].
+<sup>1</sup> Das Strafverfahren richtet sich nach den Vorschriften der Schweizerischen Strafprozessordnung[^4]. \*
 
 # 4. Schlussbestimmungen
 
@@ -182,6 +182,7 @@ Bd. 6 S. 370
 | 15.02.2006 | 01.07.2006 | § 17 Abs. 1, lit. i) | eingefügt | 2006 S. 34 |
 | 24.01.2007 | 01.05.2007 | § 9 | totalrevidiert | 2007 S. 17 |
 | 21.05.2008 | 01.01.2009 | § 14 | aufgehoben | 2008 S. 476 |
+| 23.06.2010 | 01.01.2011 | § 15 Abs. 1 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -211,6 +212,7 @@ Bd. 6 S. 370
 | § 12 | 15.02.2006 | 01.07.2006 | totalrevidiert | 2006 S. 34 |
 | § 13 | 15.02.2006 | 01.07.2006 | totalrevidiert | 2006 S. 34 |
 | § 14 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 476 |
+| § 15 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 16 | 15.02.2006 | 01.07.2006 | aufgehoben | 2006 S. 34 |
 | § 17 Abs. 1 | 15.02.2006 | 01.07.2006 | geändert | 2006 S. 34 |
 | § 17 Abs. 1, lit. i) | 15.02.2006 | 01.07.2006 | eingefügt | 2006 S. 34 |
@@ -218,7 +220,7 @@ Bd. 6 S. 370
 [^1]: SR 822.11
 [^2]: SR 822.114
 [^3]: SAR 961.151
-[^4]: SAR 251.100
+[^4]: SR 312.0
 [^5]: AGS Bd. 1 S. 345
 [^6]: AGS Bd. 1 S. 484; aufgehoben (AGS 2000 S. 302)
 [^7]: AGS Bd. 1 S. 508
