@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.11"
 title: "Reglement über die Hilfe und Pflege zu Hause"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28250/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6017"
 format: "pdf"
 ---
@@ -38,10 +38,12 @@ Person zu berücksichtigen sind
 2. Einkäufe – Besorgungen
 – für die Person, die nicht selber die Geschäfte aufsuchen kann,
 einkaufen (Ernährung, Kleidung usw.)
-– die Person bei ihren Käufen beraten (Preis-QualitätsVerhältnis) und ihr beim Aufstellen ihres Budgets helfen
+– die Person bei ihren Käufen beraten (Preis-Qualitäts-Verhältnis)
+und ihr beim Aufstellen ihres Budgets helfen
 3. Pflege der Wäsche
 – Wäsche und Kleidung zweckmässig pflegen (waschen, bügeln,
 ausbessern)
+
 1
 
 Hilfe und Pflege zu Hause – R
@@ -50,12 +52,15 @@ Hilfe und Pflege zu Hause – R
 
 –
 
-wenn nötig die Person in Fragen der Wäsche- und
-Kleiderpflege beraten
+wenn nötig die Person in Fragen der Wäsche- und Kleiderpflege
+beraten
 4. Wohnung
 – die
 Wohnung
-unterhalten (mit Ausnahme grosser
+unterhalten
+(mit
+Ausnahme
+grosser
 Reinigungsarbeiten, für die der Dienst in Absprache mit der
 Familie oder der eingetragenen Partnerin bzw. dem
 eingetragenen Partner Dritte zuziehen kann)
@@ -80,31 +85,26 @@ für Personen mit Atemproblemen, die Prävention und Erkennung von
 Tuberkulose sowie die Unterweisung von Diabetikerinnen und Diabetikern
 in Pflege- und Ernährungsbelangen.
 Art. 2
+
 b) Ausführung
-1 Die Untersuchungen, die Behandlungen und die Pflege werden ärztlich
-verschrieben. Ausgeführt werden sie vom Pflegepersonal oder von den
-Hilfen je nach deren Ausbildung und Kompetenzen entsprechend der
-Ermittlung der erforderlichen Pflege. Die Ermittlung der erforderlichen
-Pflege erfolgt durch eine Pflegefachperson und wird von der
-verantwortlichen Person des Dienstes validiert. Sie umfasst die Beurteilung
-des Allgemeinzustands der Patientin oder des Patienten, die Beurteilung
-des Umfelds und der benötigten Pflege und Hilfe.
 
-2
+1
 
-Hilfe und Pflege zu Hause – R
-
-823.11
-
-2
-
-Die ärztlich verschriebenen Ergotherapie-Leistungen werden von
+Pflegeleistungen, einschliesslich Leistungen der Akut- und
+Übergangspflege, werden nach Artikel 8 KLV verschrieben und abgeklärt.
+2 Die ärztlich verschriebenen Ergotherapie-Leistungen werden von
 Ergotherapeutinnen oder Ergotherapeuten erteilt.
 3 Leistungen, die ausschliesslich als Hilfe zu Hause gelten, werden vom
 Hilfspersonal je nach dessen Ausbildung und Kompetenzen entsprechend
 der Beurteilung ausgeführt; die Beurteilung erfolgt durch eine
 Hauspflegerin oder einen Hauspfleger und wird von der verantwortlichen
 Person des Dienstes validiert. Die Leistungen können vorübergehend den
+2
+
+Hilfe und Pflege zu Hause – R
+
+823.11
+
 ganzen Tag über erteilt werden, wenn die Person unfähig ist, sich mit der
 Haushaltsführung, dem Unterhalt und der Erziehung der Kinder zu
 befassen.
@@ -112,23 +112,11 @@ Art. 3
 
 Bezirkskommission
 a) Kompetenzen
-1 Die Bezirkskommission erarbeitet das Reglement über die Gewährung
-der
-Pauschalentschädigung.
-Dieses
-regelt
-namentlich
-die
-Beurteilungskriterien und die Voraussetzungen für die Erteilung der
-Entschädigung.
-Die
-Kommission
-schlägt
-die
-Höhe
-der
-Pauschalentschädigung so vor, dass diese regelmässig den
-Lebenshaltungskosten angepasst wird.
+1 Die Bezirkskommission erarbeitet das Reglement über die Gewährung der
+Pauschalentschädigung. Dieses regelt namentlich die Beurteilungskriterien
+und die Voraussetzungen für die Erteilung der Entschädigung. Die
+Kommission schlägt die Höhe der Pauschalentschädigung so vor, dass diese
+regelmässig den Lebenshaltungskosten angepasst wird.
 2 Die Bezirkskommission nimmt zuhanden der Direktion für Gesundheit
 und Soziales (die Direktion) Stellung zu den Anträgen, die den
 Personalbestand betreffen.
@@ -141,14 +129,29 @@ sowie die wirtschaftliche und geografische Deckung des Bedarfs zum Ziel.
 Gesundheitswesens und den Sozialdiensten insbesondere die Information
 der Bevölkerung und die Versorgung der Leistungsempfängerinnen und
 -empfänger in rationellster und wirtschaftlichster Weise.
-
 Art. 4
+
 b) Zusammensetzung und Organisation
+
 1 Die Bezirkskommission besteht aus mindestens sieben Mitgliedern, die
+
 vom Gemeindeverband bezeichnet werden. Dieser sorgt dafür, dass
 Berufspersonen vertreten sind, die auf dem Gebiet der Versorgung zu
 Hause zuständig sind.
 2 Die Kommission organisiert sich selbst.
+Art. 5
+
+Rahmenbedingungen
+
+1
+
+Die Rahmenbedingungen für den Betrieb der Dienste und weiteren
+Institutionen des Gesundheitswesens umfassen insbesondere:
+a) die Einsatzzeiten der Dienste;
+b) die Modalitäten der Zusammenarbeit und der Koordination;
+c) die anerkannten Qualitätsnormen;
+d) die qualitativen und quantitativen Normen für die Personaldotierung;
+e) den Kontenplan und den Statistikkatalog für die Leistungen.
 
 3
 
@@ -156,25 +159,13 @@ Hilfe und Pflege zu Hause – R
 
 823.11
 
-Art. 5
-Rahmenbedingungen
-1 Die Rahmenbedingungen für den Betrieb der Dienste und weiteren
-Institutionen des Gesundheitswesens umfassen insbesondere:
-a) die Einsatzzeiten der Dienste;
-b) die Modalitäten der Zusammenarbeit und der Koordination;
-c) die anerkannten Qualitätsnormen;
-d) die qualitativen und quantitativen Normen für die Personaldotierung;
-e) den Kontenplan und den Statistikkatalog für die Leistungen.
-2 Die Berufs- und Dachorganisationen sowie die Bezirkskommissionen
+2
+
+Die Berufs- und Dachorganisationen sowie die Bezirkskommissionen
 werden für die Aufstellung der anerkannten Qualitätsnormen angehört.
-Diese
-Organisationen,
-die
-Bezirkskommissionen
-und
-der
-Gemeindeverband werden auch für die Aufstellung der qualitativen und
-quantitativen Normen für die Personaldotierung angehört.
+Diese Organisationen, die Bezirkskommissionen und der Gemeindeverband
+werden auch für die Aufstellung der qualitativen und quantitativen Normen
+für die Personaldotierung angehört.
 Art. 6
 
 Subvention
@@ -194,23 +185,22 @@ Wohngemeinde und dem nächsten Arbeitsort befinden.
 Ausschluss des Verwaltungspersonals, und das Personal für Pflege und
 Hilfe, dessen Dotation von der Direktion nach Artikel 10 Bst. e HPflG
 festgesetzt wird. Der Beitrag wird aus der Summe der Gehälter und
-Sozialleistungen berechnet, Fahrkosten inbegriffen, nach Abzug der
-Bundesbeiträge und der Einnahmen aus der Verrechnung zu Lasten der
-obligatorischen Krankenpflegeversicherung.
+Sozialleistungen einschliesslich der Fahrkosten berechnet; die Einnahmen
+aus
+der
+Verrechnung
+zu
+Lasten
+der
+obligatorischen
+Krankenpflegeversicherung werden vorgängig abgezogen.
 4
 Das Gesetz über das Staatspersonal (StPG) und dessen
 Ausführungsreglement (StPR) gelten sinngemäss für die Arbeits- und die
 Feriendauer sowie für die subventionierten Gehälter.
-
-4
-
-Hilfe und Pflege zu Hause – R
-
-823.11
-
 Art. 7
 b) Weitere Massnahmen
-1 Die Direktion subventioniert die Leistungsverträge, die sie nach dem
+Die Direktion subventioniert die Leistungsverträge, die sie nach dem
 Gesetz erteilt.
 2 Die Subvention wird in Form eines Pauschalbetrags gewährt; dieser ist
 abhängig von den Kosten, die für die Ausführung des Auftrags anfallen.
@@ -219,20 +209,34 @@ Vorbehalten bleiben die Bestimmungen des Subventionsgesetzes.
 den Verbleib zu Hause erteilen, müssen ihr Beitragsgesuch bis zum 31.
 März des Jahres einreichen, das dem zu subventionierenden Geschäftsjahr
 vorausgeht.
+1
+
+4
+
+Hilfe und Pflege zu Hause – R
+
 Art. 8
+
+823.11
+
 c) Zahlungen
+
 Der Staat überweist den beauftragten Diensten im Laufe des Jahres
-vierteljährliche Anzahlungen von insgesamt bis zu 80 % des Betrags, der
-in den vom Staatsrat beschlossenen Voranschlag eingetragen ist. Für die
+vierteljährliche Anzahlungen von insgesamt bis zu 80 % des Betrags, der in
+den vom Staatsrat beschlossenen Voranschlag eingetragen ist. Für die
 Dienste für Hilfe und Pflege erfolgt die Schlussabrechnung aufgrund ihrer
 von den Gemeindeverbänden genehmigten Jahresrechnung.
 Art. 9
+
 Aufhebung bisherigen Rechts
+
 Das Ausführungsreglement vom 4. Februar 1991 zum Gesetz über die
 spitalexterne Krankenpflege und die Familienhilfe (SGF 823.11) wird
 aufgehoben.
 Art. 10
+
 Inkrafttreten
+
 Dieses Reglement wird rückwirkend auf den 1. Januar 2006 in Kraft
 gesetzt.
 

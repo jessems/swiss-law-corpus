@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.11"
 title: "Reglement über die Hilfe und Pflege zu Hause"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28250/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6017"
 format: "pdf"
 ---
@@ -36,22 +36,19 @@ compte tenu du budget et de l’état de santé de la personne
 nutrition
 2. Achats – courses
 – faire les achats pour la personne qui ne peut pas se rendre ellemême dans les magasins (alimentation, habillement, etc.)
-– conseiller la personne dans ses achats (rapport qualité–prix,
-etc.) et l’aider à établir son budget
+– conseiller la personne dans ses achats (rapport qualité–prix, etc.)
+et l’aider à établir son budget
 3. Entretien du linge
 – entretenir de façon appropriée le linge et les vêtements (lessive,
 repassage, raccommodage)
-
+– conseiller, au besoin, la personne pour l’entretien du linge et des
+vêtements
 1
 
 Aide et soins à domicile – R
 
 823.11
 
-–
-
-conseiller, au besoin, la personne pour l’entretien du linge et
-des vêtements
 4. Logement
 – entretenir le ménage (à l’exception des grands travaux de
 nettoyage pour lesquels le service peut, avec l’accord de la
@@ -74,35 +71,36 @@ aux personnes éprouvant des difficultés respiratoires, la prévention et le
 dépistage de la tuberculose ainsi que l’enseignement infirmier et diététique
 des personnes diabétiques.
 Art. 2
+
 b) Exécution
-1 Les examens, les traitements et les soins sont prescrits par un ou une
-médecin. Ils sont effectués par le personnel soignant ou les aides selon leur
-formation et leurs compétences respectives, conformément à l’évaluation
-des soins requis faite par un infirmier ou une infirmière et validée par la
-personne responsable du service. L’évaluation des soins requis comprend
-l’appréciation de l’état général du patient ou de la patiente, l’évaluation de
-son environnement ainsi que celle des soins et de l’aide dont il ou elle a
-besoin.
+
+1 Les soins, y compris les soins aigus et de transition, sont prescrits et
+
+évalués conformément à l’article 8 OPAS.
 2 Les prestations d’ergothérapie, prescrites par un ou une médecin, sont
+
 fournies par des ergothérapeutes.
-3 Les prestations relevant exclusivement de l’aide à domicile sont
+Les prestations relevant exclusivement de l’aide à domicile sont
 effectuées par le personnel d’aide selon sa formation et ses compétences,
-2
-
-Aide et soins à domicile – R
-
-823.11
-
 conformément à l’évaluation faite par un ou une aide familial-e et validée
 par la personne responsable du service. Elles peuvent être temporairement
 fournies toute la journée en cas d’incapacité de la personne de s’occuper de
 la tenue du ménage, de l’entretien et de l’éducation des enfants.
+
+3
+
 Art. 3
 
 Commission de district
 a) Compétences
 1 La commission de district élabore le règlement concernant l’octroi de
 l’indemnité forfaitaire. Ce règlement comprend notamment les critères
+2
+
+Aide et soins à domicile – R
+
+823.11
+
 d’évaluation et les conditions pour l’octroi de l’indemnité. La commission
 fait une proposition sur le montant de l’indemnité forfaitaire de manière
 que cette indemnité soit régulièrement adaptée au coût de la vie.
@@ -111,52 +109,56 @@ santé et des affaires sociales (ci-après : la Direction), les demandes
 concernant l’effectif du personnel.
 3 La commission de district veille à la collaboration des services d’aide et
 de soins à domicile entre eux et avec les autres institutions de santé. Cette
-collaboration a pour objet la prise en charge adéquate des bénéficiaires et
-la couverture économique et géographique des besoins.
+collaboration a pour objet la prise en charge adéquate des bénéficiaires et la
+couverture économique et géographique des besoins.
 4 A cet effet, elle organise notamment, avec les institutions de santé et les
 services sociaux, l’information de la population et la prise en charge des
 bénéficiaires de la manière la plus rationnelle et la plus économique.
 Art. 4
+
 b) Composition et organisation
+
 1 La commission de district est composée d’au minimum sept membres
+
 désignés par l’association de communes qui veille à ce que des
 professionnels compétents dans le domaine du maintien à domicile soient
 représentés.
 2 La commission s’organise elle-même.
 Art. 5
+
 Conditions cadres
+
 1 Les conditions cadres d’exploitation des services et autres institutions de
+
 santé comprennent notamment :
 a) l’horaire d’intervention des services ;
 b) les modalités de collaboration et de coordination ;
 c) les normes de qualité reconnues ;
 d) les normes qualitatives et quantitatives de dotation ;
 e) le plan comptable et le catalogue statistique relatif aux prestations.
-3
-
-Aide et soins à domicile – R
-
-823.11
-
 2 Les organismes professionnels et faîtiers ainsi que les commissions de
-
 district sont entendus en vue de l’établissement des normes de qualité
 reconnues. Ces organismes, les commissions de district ainsi que
 l’association de communes sont également entendus en vue de
 l’établissement des normes qualitatives et quantitatives de dotation.
-
 Art. 6
 
 Subvention
 a) Prestations d’aide et de soins à domicile
 1 Pour les prestations d’aide et de soins à domicile selon l’article 5 LASD,
 les services présentent leur demande de subvention sur la base des derniers
+3
+
+Aide et soins à domicile – R
+
+823.11
+
 comptes approuvés par l’association de communes, jusqu’au 30 juin de
 l’année suivant l’année comptable considérée et selon les formes fixées par
 la Direction.
 2 Les frais de déplacement du domicile au lieu de travail ne sont pas
-subventionnés. Le lieu de travail est défini dans le contrat d’engagement
-ou le cahier des charges du collaborateur ou de la collaboratrice. S’il y a
+subventionnés. Le lieu de travail est défini dans le contrat d’engagement ou
+le cahier des charges du collaborateur ou de la collaboratrice. S’il y a
 plusieurs lieux de travail, seuls sont subventionnés les frais pour les trajets
 menant aux lieux de travail situés au-delà d’un rayon compris entre la
 commune de domicile et le lieu de travail le plus rapproché de celle-ci.
@@ -164,14 +166,17 @@ commune de domicile et le lieu de travail le plus rapproché de celle-ci.
 du personnel administratif, et le personnel soignant et d’aide dont la
 dotation est fixée par la Direction en vertu de l’article 10 let. e LASD. La
 subvention est calculée sur la somme des salaires et des charges sociales,
-frais de déplacement inclus, déduction faite des subventions fédérales et
-des recettes issues de la facturation à la charge de l’assurance obligatoire
-des soins.
+frais de déplacement inclus, déduction faite des recettes issues de la
+facturation à la charge de l’assurance obligatoire des soins.
 4 La loi sur le personnel de l’Etat (LPers) et le règlement du personnel de
 l'Etat (RPers) s’appliquent par analogie aux durées du travail et des
 vacances ainsi qu’aux salaires subventionnés.
 Art. 7
+
 b) Autres mesures
+
+1
+
 La Direction subventionne les mandats de prestations qu’elle attribue
 conformément à la loi.
 2 La subvention est attribuée sous la forme d’un montant forfaitaire fondé
@@ -180,14 +185,6 @@ les dispositions de la loi sur les subventions.
 3 Les institutions de santé fournissant les autres mesures de maintien à
 domicile doivent remettre leur demande de subvention jusqu’au 31 mars de
 l’année précédant l’exercice comptable à subventionner.
-1
-
-4
-
-Aide et soins à domicile – R
-
-823.11
-
 Art. 8
 c) Versements
 L’Etat verse aux services mandatés, en cours d’année, des acomptes
@@ -199,8 +196,17 @@ Art. 9
 Abrogation
 Le règlement du 4 février 1991 d’exécution de la loi sur les soins et l’aide
 familiale à domicile (RSF 823.11) est abrogé.
+
+4
+
+Aide et soins à domicile – R
+
 Art. 10
+
+823.11
+
 Entrée en vigueur
+
 Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier
 2006.
 
