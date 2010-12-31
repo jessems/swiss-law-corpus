@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.310"
 title: "Verordnung über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/84565/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17133"
 format: "pdf-layout"
 ---
@@ -41,9 +41,9 @@ Diese Verordnung regelt die Organisation und das Verfahren für die Ausführung 
 
 <sup>3</sup> Vorbehalten bleibt die Zuständigkeit gesamtarbeitsvertraglich eingesetzter Schlichtungsstellen.
 
-###### § 4 Wahl
+###### § 4[^7] Wahl
 
-<sup>1</sup> Der Regierungsrat wählt für eine vierjährige Amtsdauer die Schlichtungsstelle. Diese setzt sich zusammen aus einer Frau und einem Mann sowie je einem Ersatzmitglied.
+<sup>1</sup> Der Regierungsrat wählt für eine vierjährige Amtsdauer die Schlichtungsstelle. Ihre Zusammensetzung richtet sich nach der Schweizerischen Zivilprozessordnung.
 
 <sup>2</sup> Der Regierungsrat kann ein Sekretariat bestimmen.
 
@@ -53,11 +53,11 @@ Diese Verordnung regelt die Organisation und das Verfahren für die Ausführung 
 
 <sup>2</sup> Sie führt Schlichtungsverhandlungen sowohl im Zusammenhang mit privatrechtlichen als auch öffentlich-rechtlichen Arbeitsverhältnissen durch.
 
-###### § 6 Verfahren
+###### § 6[^8] Verfahren
 
 <sup>1</sup> Vor Einreichung einer gerichtlichen Klage oder einer Beschwerde ist ein Schlichtungsverfahren durchzuführen.
 
-<sup>2</sup> Soweit das Bundesrecht nichts anderes vorsieht, gelten für das Schlichtungsverfahren sinngemäss die Bestimmungen über das Sühneverfahren der Zivilprozessordnung.
+<sup>2</sup> Das Schlichtungsverfahren richtet sich nach der Schweizerischen Zivilprozessordnung.
 
 <sup>3</sup> Führen die durch Gesamtarbeitsvertrag eingesetzten Organe das Schlichtungsverfahren durch, so ist der Klage eine von den Schlichtungsorganen ausgestellte Bescheinigung über den Abschluss und das Ergebnis des Schlichtungsverfahrens beizulegen.
 
@@ -67,15 +67,15 @@ Die Schlichtungsstelle steht unter der Aufsicht des Regierungsrates.
 
 # III. Gerichtliche Verfahren
 
-###### § 8 Privatrechtliche Arbeitsverhältnisse
+###### § 8[^9] Privatrechtliche Arbeitsverhältnisse
 
-Der Einzelrichter beurteilt Streitigkeiten über Diskriminierungen im Erwerbsleben im beschleunigten Verfahren.
+Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten Verfahren nach der Schweizerischen Zivilprozessordnung beurteilt.
 
 ###### § 9 Öffentlich-rechtliche Arbeitsverhältnisse
 
 <sup>1</sup> Die Verwaltungsbehörden und die Gerichte des Kantons und der Bezirke befinden mittels Verfügungen über die Unterlassung, die Beseitigung und die Feststellung von Diskriminierungen im Erwerbsleben.
 
-<sup>2</sup> Für den Erlass dieser Verfügungen ist die Verordnung über die Verwaltungsrechtspflege[^7] anwendbar.
+<sup>2</sup> Für den Erlass dieser Verfügungen ist die Verordnung über die Verwaltungsrechtspflege[^10] anwendbar.
 
 ###### § 10 Verwaltungsrechtspflege
 
@@ -85,7 +85,7 @@ Der Einzelrichter beurteilt Streitigkeiten über Diskriminierungen im Erwerbsleb
 
 <sup>3</sup> Kommt keine Einigung zustande, ist innert 20 Tagen seit Eröffnung der Schlichtungsbescheinigung Beschwerde einzureichen.
 
-# IV. Gleichstellungskommission[^8]
+# IV. Gleichstellungskommission[^11]
 
 ###### § 11 Wahl
 
@@ -133,24 +133,27 @@ Der Einzelrichter beurteilt Streitigkeiten über Diskriminierungen im Erwerbsleb
 
 Die Kommission kann mit Förderungsbeiträgen Programme und Tätigkeiten unterstützen, die neuartig sind und vom Bund nicht unterstützt werden.
 
-# V. Schlussbestimmungen[^9]
+# V. Schlussbestimmungen[^12]
 
-###### § 17[^10] Referendum, Inkrafttreten
+###### § 17[^13] Referendum, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
 
-[^1]: AbI 1996 731, mit Änderungen vom 10. September 1997 (AbI 1997 1373).
-[^2]: Fassung vom 10. September 1997; in Kraft getreten am 1. Januar 1998 (AbI 1997 1640).
+[^1]: GS 19-116 mit Änderungen vom 10. September 1997 (GS 19-208) und vom 18. November 2009 (Justizverordnung, GS 22-82m).
+[^2]: Fassung vom 10. September 1997.
 [^3]: BbI 1995 S. 382 ff.
 [^4]: SRSZ 100.000.
-[^5]: Fassung vom 10. September 1997; in Kraft getreten am 1. Januar 1998 (AbI 1997 1640).
+[^5]: Fassung vom 10. September 1997.
 [^6]: Abs. 2 neu eingefügt am 10. September 1997.
-[^7]: SRSZ 234.110.
-[^8]: Abschnitt IV., §§ 11 bis 16, neu eingefügt am 10. September 1997.
-[^9]: Fassung vom 10. September 1997.
-[^10]: Bisheriger § 12 in der Numerierung vom 10. September 1997.
-[^11]: Am 1. Juli 1996 in Kraft getreten (AbI 1996 900).
+[^7]: Abs. 1 in der Fassung vom 18. November 2009.
+[^8]: Abs. 2 in der Fassung vom 18. November 2009.
+[^9]: Fassung vom 18. November 2009.
+[^10]: SRSZ 234.110.
+[^11]: Abschnitt IV., §§ 11 bis 16, neu eingefügt am 10. September 1997.
+[^12]: Fassung vom 10. September 1997.
+[^13]: Bisheriger § 12 in der Nummerierung vom 10. September 1997.
+[^14]: Am 1. Juli 1996 in Kraft getreten (AbI 1996 900). Inkrafttreten der Änderungen vom 10. September 1997 am 1. Januar 1998 (Abl 1997 1640) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
