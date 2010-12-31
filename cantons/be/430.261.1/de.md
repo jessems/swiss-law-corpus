@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/116279/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/116293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -424,7 +424,7 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 11. 11. 2009]
+Anhang 1 [Fassung vom 22. 12. 2010]
 Gemeinde
 
 Wahlkreis
@@ -809,10 +809,6 @@ Bern
 
 Bern-Stadt
 
-Albligen
-
-Bern–Süd
-
 Allmendingen
 
 Bern–Süd
@@ -925,6 +921,10 @@ Rüschegg
 
 Bern–Süd
 
+Schwarzenburg
+
+Bern–Süd
+
 Tägertschi
 
 Bern–Süd
@@ -934,10 +934,6 @@ Toffen
 Bern–Süd
 
 Trimstein
-
-Bern–Süd
-
-Wahlern
 
 Bern–Süd
 
@@ -1185,10 +1181,6 @@ Bleienbach
 
 Oberaargau
 
-Bollodingen
-
-Oberaargau
-
 Busswil bei Melchnau
 
 Oberaargau
@@ -1241,19 +1233,11 @@ Inkwil
 
 Oberaargau
 
-Kleindietwil
-
-Oberaargau
-
 Koppigen
 
 Oberaargau
 
 Langenthal
-
-Oberaargau
-
-Leimiswil
 
 Oberaargau
 
@@ -1769,10 +1753,6 @@ Büren an der Aare
 
 Seeland
 
-Busswil bei Büren
-
-Seeland
-
 Diessbach bei Büren
 
 Seeland
@@ -1987,7 +1967,6 @@ BAG 05–105, in Kraft am 1. 6. 2005
 Änderungen
 1.11.2006 V
 über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 06–127 (II.), in
-
 Kraft am 1. 1. 2007
 24.10.2007 V
 über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 07–131 (II.), in
@@ -1996,4 +1975,9 @@ Kraft am 1. 1. 2008
 über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
 Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 11.11.2009 V
+
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
+1.12.2010 V
+über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
+22.12.2010 V
+über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
