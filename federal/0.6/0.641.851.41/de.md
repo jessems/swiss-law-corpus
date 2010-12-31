@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Vertrag vom 11. April 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein (mit Vereinb.)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20060101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ In Kraft getreten am 1. Januar 2001
 Bereinigt durch Notenaustausch vom 28. September 2006.
 Rückwirkend in Kraft getreten am 1. Januar 2006.
 
-(Stand am 27. Februar 2007)
+(Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat
 und
@@ -160,8 +160,7 @@ Sie wendet liechtensteinisches Recht, jedoch schweizerisches Verfahrensrecht an.
 Die Rechtsmittel richten sich nach schweizerischem Recht.
 2 Die zuständigen liechtensteinischen Behörden vollziehen die Gesetzgebung über
 
-die Schwerverkehrsabgabe analog zu den Zuständigkeiten der entsprechenden
-Behörden der Schweizer Kantone für die in Liechtenstein immatrikulierten Fahrzeuge.
+die Schwerverkehrsabgabe analog zu den Zuständigkeiten der entsprechenden Behörden der Schweizer Kantone für die in Liechtenstein immatrikulierten Fahrzeuge.
 3 Soweit liechtensteinische Fahrzeuge betroffen sind, werden die Widerhandlungen
 
 gegen die Gesetzgebung über die Schwerverkehrsabgabe von den liechtensteinischen Behörden verfolgt und beurteilt.
@@ -203,16 +202,15 @@ Pool zugeführt.
 2 Jeder der beiden Vertragsstaaten erhält aus dem Pool jährlich den Anteil am Netto-
 
 ertrag aus der Schwerverkehrsabgabe, der sich nach dem in der Anlage IV festgelegten Verteilungsmodus ergibt.
+3 Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der jährlichen
 
-4
+Betriebskosten der Eidgenössischen Zollverwaltung und der anderen Vollzugs4
 
 Leistungsabhängige Schwerverkehrsabgabe Vertrag mit dem Fürstentum Liechtenstein
 
 0.641.851.41
 
-3 Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der jährlichen
-
-Betriebskosten der Eidgenössischen Zollverwaltung und der anderen Vollzugsbehörden unter Berücksichtigung der Investitionskosten. Als Betriebskosten gelten
+behörden unter Berücksichtigung der Investitionskosten. Als Betriebskosten gelten
 sämtliche Aufwendungen, die für die Erhebung der Schwerverkehrsabgabe anfallen.
 Art. 7
 
@@ -340,26 +338,26 @@ Anlagen
 Anlage I
 Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe,
 Artikel 2–6, 8, 9, 11–13, 14 Absätze 1 und 2, 15, 17, 18, 20–22.
-⇒ SR 641.81; AS 2000 98
+ SR 641.81; AS 2000 98
 Anlage II
 Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe
 (Schwerverkehrsabgabeverordnung), Artikel 1–36, 41–45, 47, 48 Absätze 1, 2
 (erster Satzteil) und 3, 49, 50, 52–57, 59 (Punkt 3 unter Vorbehalt der EWR-Bestimmungen), 61 sowie Anhang 1
-⇒ SR 641.811; AS 2000 1170
+ SR 641.811; AS 2000 1170
 Verordnung vom 23. Dezember 1999 über den Einbau von Geräten für den Vollzug
 des Schwerverkehrsabgabegesetzes im Jahr 2000
-⇒ SR 641.814.1; AS 2000 341 (am 31.12.2000 aufgehoben)
+ SR 641.814.1; AS 2000 341 (am 31.12.2000 aufgehoben)
 Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS), Artikel 110 Absatz 2 Buchstabe e
-⇒ SR 741.41; AS 1995 4425
+ SR 741.41; AS 1995 4425
 Anlage III
 Folgende auf der Schwerverkehrsabgabeverordnung basierende Departementsverordnungen:
 Verordnung des EFD vom 1. September 2000 über Rückerstattungen der Schwerverkehrsabgabe für Transporte im Vor- und Nachlauf des unbegleiteten kombinierten Verkehrsa
-⇒ SR 641.811.22; AS 2000 2621
+ SR 641.811.22; AS 2000 2621
 Verordnung des EFD vom 16. Oktober 2000 über Rückerstattungen der Schwerverkehrsabgabe für Transporte von Rohholza
-⇒ SR 641.811.31; AS 2000 2739
+ SR 641.811.31; AS 2000 2739
 Verordnung des EFD vom 5. Mai 2000 über die Entschädigung der kantonalen
 Behörden für den Vollzug der Gesetzgebung über die Schwerverkehrsabgabea
-⇒ SR 641.811.911; AS 2000 2535
+ SR 641.811.911; AS 2000 2535
 
 a
 
@@ -394,35 +392,35 @@ d.
 vier Kriterien gemäss Ziffer 1 erfolgt alle fünf Jahre nach dem Modell gemäss Ziffer 3.
 3. Berechnung des prozentualen Anteils des Fürstentums Liechtenstein an den vier
 Kriterien:
-3.1 Strassenlänge in km (2003)
+3.1 Strassenlänge in km (2008)
 Schweiz (gemäss statistischem Jahrbuch)
 Liechtenstein (gemäss Meldungen des
 Tiefbauamtes und der Gemeinden)
 Total beider Länder
 Anteil FL
 
-71 293
-383
-71 676
-383:71 676 × 100
+71 384
+396
+71 780
+396 : 71 780  100
 
-0,534 %
+0,552 %
 
-3.2 Wohnbevölkerung (2003)
+3.2 Wohnbevölkerung (2008)
 Schweiz (gemäss statistischem Jahrbuch)
 Liechtenstein (gemäss statistischem
 Jahrbuch)
 Total beider Länder
 Anteil FL
 
-7 364 000
-34 294
-7 398 294
-34 294:7 398 294 × 100
+7 702 000
+35 589
+7 737 589
+35 589 : 7 737 589  100
 
-0,464 %
+0,460 %
 
-3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2003)
+3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2008)
 Schweiz (gemäss statistischem Jahrbuch)
 Liechtenstein (gemäss statistischem
 Jahrbuch)
@@ -431,15 +429,15 @@ Anteil FL
 
 3
 
-48 307
-652
-48 959
-652:48 959 × 100
+51 101
+622
+51 723
+622 : 51 723  100
 
-1,332 %
+1,203 %
 
-Bereinigt gemäss Notenaustausch vom 28. Sept. 2006, in Kraft seit 1. Jan. 2006
-(AS 2007 551).
+Bereinigt gemäss Notenaustauschen vom 28. Sept. 2006 (AS 2007 551) und vom 1. Juni
+2011, in Kraft seit 1. Jan. 2011 (AS 2011 3683).
 
 9
 
@@ -447,39 +445,36 @@ Bereinigt gemäss Notenaustausch vom 28. Sept. 2006, in Kraft seit 1. Jan. 2006
 
 Indirekte Steuern
 
-3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel)
-Anteil CH total in t (2003)
+3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2008)
+(Quelle: Statistik der schweizerischen Oberzolldirektion)
+Anteil CH total in t
 Einfuhr
 Ausfuhr
 
-44 909 151
-14 507 538
+50 457 252
+16 530 109
 
 Total CH Ein-/Ausfuhr
 
-59 416 689
+66 987 361
 
-Anteil FL total in t (2003)
+Anteil FL total in t
 Einfuhr
 Ausfuhr
 
-404 492
-232 543
+483 246
+291 683
 
 Total FL Ein-/Ausfuhr
 
-637 035
+774 929
 
 Total Ein-/Ausfuhr beider Länder
-
-60 053 724
-
-(Quelle: Statistik der schweizerischen
-Oberzolldirektion)
 Anteil FL
 
 10
 
-637 035:60 053 724 x 100
+67 762 290
+774 929 : 67 762 290  100
 
-1,061 %
+1,144 %

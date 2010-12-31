@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Trattato dell' 11 aprile 2000 tra la Confederazione svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein (con acc.)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20060101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’11 dicembre 20002
 Ratificato con strumenti scambiati il 18 dicembre 2000
 Entrato in vigore il 1° gennaio 2001
 
-(Stato 27 febbraio 2007)
+(Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero
 e
@@ -51,7 +51,7 @@ delle modifiche previste nel diritto relativo alla tassa sul traffico pesante co
 
 RU 2001 826; FF 2000 3302
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
+Il testo originale ted. è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
 Raccolta.
 2
 RU 2001 825
@@ -94,7 +94,7 @@ Michael Ritter
 
 2
 
-Tassa sul traffico pesante commisurata alle prestazioni –
+Tassa sul traffico pesante commisurata alle prestazioni.
 Tratt. con il Liechtenstein
 
 0.641.851.41
@@ -210,7 +210,7 @@ s’intendono tutte le spese per la riscossione della tassa sul traffico pesante
 
 4
 
-Tassa sul traffico pesante commisurata alle prestazioni –
+Tassa sul traffico pesante commisurata alle prestazioni.
 Tratt. con il Liechtenstein
 
 Art. 7
@@ -325,7 +325,7 @@ Michael Ritter
 
 RS 0.741.751.4
 
-Tassa sul traffico pesante commisurata alle prestazioni –
+Tassa sul traffico pesante commisurata alle prestazioni.
 Tratt. con il Liechtenstein
 
 0.641.851.41
@@ -335,32 +335,32 @@ Allegato I
 Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante
 commisurata alle prestazioni,
 articoli 2–6, 8, 9, 11–13, 14 capoversi 1 e 2, art. 15, 17, 18, 20–22.
-⇒ RS 641.81; RU 2000 98
+ RS 641.81; RU 2000 98
 Allegato II
 Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata
 alle prestazioni (ordinanza sul traffico pesante),
 articoli 1–36, 41–45, 47, 48 capoversi 1, 2 (prima parte del periodo) e 3, 49, 50, 52–
 57, 59 (punto 3 fatte salve le disposizioni SEE), 61 nonché l’Allegato 1
-⇒ RS 641.811; RU 2000 1170
+ RS 641.811; RU 2000 1170
 Ordinanza del 23 dicembre 1999 sul montaggio, nel corso del 2000, di apparecchi
 per l’esecuzione della legge concernente la tassa sul traffico pesante
-⇒ RS 641.814.1; RU 2000 341 (abrogata il 31 dicembre 2000)
+ RS 641.814.1; RU 2000 341 (abrogata il 31 dicembre 2000)
 Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali
 (OETV),
 articolo 110 capoverso 2 lettera e
-⇒ RS 741.41; RU 1995 4425
+ RS 741.41; RU 1995 4425
 Allegato III
 Le ordinanze dipartimentali qui appresso che si fondano sull’ordinanza concernente
 la tassa sul traffico pesante:
 Ordinanza del DFF del 1° settembre 2000 concernente le restituzioni della tassa sul
 traffico pesante per i percorsi iniziali e finali eseguiti nel traffico combinato non
 accompagnato*.
-⇒ RS 641.811.22; RU 2000 2621
+ RS 641.811.22; RU 2000 2621
 Ordinanza del DFF del 16 ottobre 2000 concernente le restituzioni della tassa sul
 traffico pesante per i trasporti di legname greggio*.
-⇒ RS 641.811.31; RU 2000 2739
+ RS 641.811.31; RU 2000 2739
 Ordinanza del DFF del 5 maggio 2000 concernente il compenso delle autorità cantonali per l’esecuzione della legislazione sul traffico pesante*.
-⇒ RS 641.811.911; RU 2000 2535
+ RS 641.811.911; RU 2000 2535
 *
 
 La data dell’entrata in vigore dell’O verrà comunicata alle autorità del Liechtenstein per
@@ -394,107 +394,112 @@ d.
 criteri di cui al paragrafo 1 viene effettuato ogni cinque anni conformemente al
 modello di cui alla cifra 3.
 3. Computo della quota del Liechtenstein secondo i quattro criteri:
-3.1 Lunghezza della rete stradale in km (2003)
-Svizzera (conformemente all’annuario statistico)
+3.1 Lunghezza della rete stradale in km (2008)
+Svizzera (conformemente all’annuario
+statistico)
 
-71 293
+71 384
 
 Liechtenstein (conformemente alle notifiche
-dell’ufficio del genio civile e dei Comuni)
+dell’Ufficio del genio civile e dei Comuni)
 
-383
-
-Totale dei due Paesi
-
-71 676
-383: 71 676 × 100
-
-Quota FL
-
-0,534 %
-
-3.2 Popolazione residente (2003)
-Svizzera (conformemente all’annuario statistico)
-Liechtenstein (conformemente all’annuario
-statistico)
-
-7 364 000
-34 294
+396
 
 Totale dei due Paesi
 
-7 398 294
+71 780
 
 Quota Liechtenstein
 
-34 294: 7 398 294 × 100
+396 : 71 780  100
 
-0,463 %
+0,552 %
 
-3.3 Autoveicoli pesanti (autocarri inclusi i trattori a sella) (2003)
-Svizzera (conformemente all’annuario statistico)
+3.2 Popolazione residente (2008)
+Svizzera (conformemente all’annuario
+statistico)
 Liechtenstein (conformemente all’annuario
 statistico)
 
-48 307
-652
+7 702 000
+35 589
 
 Totale dei due Paesi
 
-48 959
+7 737 589
 
 Quota Liechtenstein
 
-652: 48 959 × 100
+35 589 : 7 737 589  100
+
+0,460 %
+
+3.3 Autoveicoli pesanti (autocarri inclusi i trattori a sella) (2008)
+Svizzera (conformemente all’annuario
+statistico)
+Liechtenstein (conformemente all’annuario
+statistico)
+
+51 101
+622
+
+Totale dei due Paesi
+
+51 723
+
+Quota Liechtenstein
+
+622 : 51 723  100
 
 4
 
 8
 
-Aggiornato dallo scambio di note del 28 set. 2006, in vigore dal 1° gen. 2006
-(RU 2007 551)
+1,203 %
 
-1,332 %
-
-Tassa sul traffico pesante commisurata alle prestazioni –
-Tratt. con il Liechtenstein
+Aggiornato dagli scambi di note del 28 set. 2006 (RU 2007 551) e del 1° giu. 2011, in
+vigore dal 1° gen. 2011 (RU 2011 3683).
 
 0.641.851.41
 
-3.4 Rapporto ponderale importazione-esportazione dirette (commercio esterno)
-Quota CH totale in t (2003)
+Tassa sul traffico pesante commisurata alle prestazioni.
+Tratt. con il Liechtenstein
+
+3.4 Rapporto ponderale importazione-esportazione dirette
+(commercio esterno) (2008)
+(Fonte: Statistica della Direzione generale delle dogane svizzere)
+Quota CH totale in t
 Importazione
 Esportazione
 
-44 909 151
-14 507 538
+50 457 252
+16 530 109
 
 Totale CH importazione/esportazione
 
-59 416 689
+66 987 361
 
-Quota Liechtenstein totale in t (2003)
+Quota Liechtenstein totale in t
 Importazione
 Esportazione
 
-404 492
-232 543
+483 246
+291 683
 
-Totale Liechtenstein importazione/esportazione
+Totale Liechtenstein importazione/
+esportazione
 
-637 035
+774 929
 
 Totale import./esport. dei due Paesi:
 
-60 053 724
+67 762 290
 
-(Fonte: Statistica della Direzione generale delle
-dogane svizzera)
 Quota Liechtenstein
 
-637 035: 60 053 724 × 100
+774 929 : 67 762 290  100
 
-1,061 %
+1,144 %
 
 9
 
