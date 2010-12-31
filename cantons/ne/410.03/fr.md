@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.03"
 title: "Arrêté temporaire sur les structures d'accueil parascolaire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63453/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12093"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ décembre
 
 Arrêté
 temporaire sur les structures d'accueil parascolaire1)
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur les aides financières à l'accueil extrafamilial pour enfants,
@@ -88,7 +92,6 @@ a) elles sont constituées sous la forme de personnes morales ou gérées par
 des collectivités publiques;
 b) elles ne poursuivent aucun but lucratif;
 c) elles sont autorisées à exercer une activité, conformément à l'OPEE;
-
 d) pour les structures d'accueil parascolaire ouvertes après le 1er janvier 2005,
 elles ont sollicité les subventions fédérales au sens de l'ordonnance sur les
 aides financières à l'accueil extrafamilial pour enfants;
@@ -98,6 +101,7 @@ f) en cas de structure intercommunale, les communes dont l'institution dépend
 ont préavisé favorablement la demande de subventionnement forfaitaire;
 g) elles facturent un prix de journée n'excédant pas le prix de référence de la
 journée, toutes subventions forfaitaires déduites.
+
 2. Forfaits
 
 Art. 6 1Durant la période scolaire, le forfait maximum s'élève à 1100 francs
@@ -106,7 +110,6 @@ par place d'accueil autorisée par année scolaire.
 
 Durant la période des vacances scolaires, le forfait maximum s'élève à
 200 francs par place d'accueil autorisée par année scolaire.
-
 3. Octroi en
 Art. 7 1Durant la période scolaire, chaque place d'accueil parascolaire reçoit
 période scolaire un subventionnement forfaitaire annuel maximum, si elle remplit les conditions
@@ -125,7 +128,6 @@ Dans les autres cas, le forfait est réduit proportionnellement.
 
 Les principes relatifs aux calculs d'octroi du forfait figurent à l'annexe 1 du
 présent arrêté.
-
 4. Octroi en
 période de
 vacances
@@ -144,7 +146,6 @@ Dans les autres cas, le forfait est réduit proportionnellement.
 
 Les principes relatifs aux calculs d'octroi du forfait figurent à l'annexe 2 du
 présent arrêté.
-
 5. Versement
 
 2
@@ -186,7 +187,6 @@ s'assurant qu'ils sont conformes au budget préalablement accepté.
 
 L'office contrôle également l'adéquation entre les comptes et le taux
 d'occupation déclaré de la structure d'accueil.
-
 Gestion
 raisonnable de la
 structure d'accueil
@@ -208,7 +208,6 @@ L'office contrôle l'affectation du bénéfice.
 Un éventuel bénéfice d'exploitation réalisé par la structure d'accueil est
 provisionné au fonds de fluctuation de recettes; le montant du fonds ne doit
 pas excéder 10% des recettes de l'année de référence.
-
 3
 
 Si le bénéfice d'exploitation excède le montant prévu à l'alinéa 1, il doit être
@@ -242,16 +241,9 @@ enfant
 enfant
 enfant
 imposable selon
-A
-charge
-A
-charge
-A
-charge
-A
-charge pour 3
-A
-charge
+A charge
+A charge
+A charge A charge A charge pour 3
 chiffre 6.16
 pour 1
 pour 2
@@ -267,15 +259,15 @@ enfants
 parents
 parents
 parents
-parents placés et
 parents
+parents placés et
 fiscale
 placé
 placés
 en % du
+en % du
 en % du en % du en % du
 plus
-en % du
 prix de
 prix de
 prix de
@@ -284,9 +276,9 @@ prix de
 en Fr.
 en Fr.
 en Fr.
+référence
 référence
 référence référence référence
-référence
 Inférieur à 20'000
 
 Prix étudié au cas par cas
@@ -754,15 +746,14 @@ Le revenu net correspond à celui de la taxation fiscale la plus récente.
 En cas d'autorité parentale conjointe et de garde commune ou alternée, le
 taux de participation est déterminé par les revenus cumulés des père et mère,
 selon le chiffre 6.16 de leur déclaration fiscale.
-
-4
-
-410.03
 Modification du
 taux de
 participation en
 cours d'année
 
+4
+
+410.03
 Art. 16 1Le taux de participation des responsables légaux peut être revu, sur
 demande, lorsque les circonstances l'exigent, en particulier en cas de
 modification notable et durable de la situation familiale ou financière des
@@ -771,12 +762,10 @@ responsables légaux.
 
 En cas de modification du taux de participation des responsables légaux, le
 revenu déterminant se fonde sur les données financières les plus actuelles.
-
 3
 
 La modification du taux de participation des responsables légaux prend effet à
 la date du dépôt de la demande.
-
 Prise en charge
 des coûts de
 l'accueil
@@ -797,7 +786,6 @@ qui leur incombe.
 
 L'institution subventionnée facture à la commune de domicile de l'enfant la
 part non couverte par la participation des représentants légaux.
-
 3
 
 Aucune facturation supplémentaire au coût de l'accueil n'est admise.
@@ -812,17 +800,16 @@ CHAPITRE 7
 Dispositions finales
 Voies de droit
 
-Art. 20 1Les décisions de l'office peuvent faire l'objet d'un recours auprès du
+Art. 206) 1Les décisions de l'office peuvent faire l'objet d'un recours auprès du
 département.
 2
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
-Tribunal administratif.
-
+Tribunal cantonal.
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+administratives (LPJA), du 27 juin 19797).
 Entrée en vigueur
 et publication
 
@@ -833,7 +820,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 6)
+7)
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 5
@@ -851,9 +842,10 @@ courtes, la contribution est réduite en proportion.
 3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
 pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
 suivants:
- Accueil du matin: avant le début de l'école
- Accueil de midi: repas compris
- Accueil de l'après-midi: après la fin de l'école
+ Accueil du matin: avant le début de l'école
+ Accueil de midi: repas compris
+ Accueil de l'après-midi: après la fin de l'école
+
 Calcul de la subvention cantonale par place occupée
 
 1. Contribution forfaitaire par année (F):
@@ -894,9 +886,9 @@ la contribution est réduite en proportion.
 3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
 pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
 suivants:
- Accueil du matin: avant le début de l'école
- Accueil de midi: repas compris
- Accueil de l'après-midi: après la fin de l'école
+ Accueil du matin: avant le début de l'école
+ Accueil de midi: repas compris
+ Accueil de l'après-midi: après la fin de l'école
 
 Calcul de la subvention cantonale par place occupée
 
