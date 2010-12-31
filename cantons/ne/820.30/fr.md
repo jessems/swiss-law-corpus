@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.30"
 title: "Loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61012/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11544"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ novembre
 Loi
 d'introduction de la loi fédérale sur les
 prestations complémentaires à l'AVS et à l'AI (LCPC)
+
+Etat au
+1er janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -66,13 +69,13 @@ dépenses personnelles.
 
 Afin de déterminer les taxes journalières applicables aux homes privés
 autorisés à exploiter selon la loi de santé (LS), du 6 février 19953), le Conseil
-FO 2007 No 86
+o
+
+FO 2007 N 86
 1)
 RS 831.30
 2)
 RS 831.301
-3)
-RSN 800.1
 
 1
 
@@ -147,11 +150,13 @@ Secret de fonction
 Art. 9 Les personnes chargées de l'application de la présente loi sont tenues
 de garder le secret à l'égard des tiers sur leurs constatations et observations.
 
+3)
 4)
 5)
 
 2
 
+RSN 800.1
 RSN 832.30
 RSN 832.301
 
@@ -222,19 +227,19 @@ CHAPITRE 4
 Procédure et voies de droit
 Principes
 
-Art. 14 1Les décisions portant sur des prestations complémentaires peuvent
+Art. 146) 1Les décisions portant sur des prestations complémentaires peuvent
 faire l’objet d’une opposition, dans les trente jours dès leur notification, auprès
 de la Caisse cantonale de compensation.
 2
 
 Les décisions sur opposition et celles contre lesquelles la voie de l'opposition
 n'est pas ouverte peuvent faire l’objet d’un recours, dans les trente jours dès
-leur notification, auprès du Tribunal administratif.
+leur notification, auprès du Tribunal cantonal.
 3
 
 La loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
-du 6 octobre 20006), et la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19797), s'appliquent pour le surplus.
+du 6 octobre 20007), et la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19798), s'appliquent pour le surplus.
 
 CHAPITRE 5
 Dispositions finales
@@ -243,12 +248,16 @@ antérieur
 
 La loi d'introduction de la loi fédérale sur les prestations
 complémentaires à l'assurance-vieillesse, survivants et invalidité (LCPC), du
-10 novembre 19998), est abrogée.
+10 novembre 19999), est abrogée.
 
 6)
 7)
 8)
+9)
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RS 830.1
 RSN 152.130
 FO 1999 N° 89
