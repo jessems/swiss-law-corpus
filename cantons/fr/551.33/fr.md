@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.33"
 title: "Reglement betreffend die Pensionierung der Beamten der Kantonspolizei"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24533/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5497"
 format: "pdf"
 ---
@@ -23,8 +23,12 @@ justice, de la police et des affaires militaires,
 
 Arrête :
 Art. 1
+
 Age de la retraite
-1 L’âge de la retraite des membres du corps de la gendarmerie et des
+
+1
+
+L’âge de la retraite des membres du corps de la gendarmerie et des
 membres du corps de la police de sûreté (ci-après : agents de police) est
 fixé à 60 ans.
 2 Les rapports de service cessent de plein droit à la fin du mois au cours
@@ -47,11 +51,14 @@ complémentaire pré-AVS.
 
 Police cantonale, retraite des agents – R
 
+Art. 5
+
 551.33
 
-Art. 5
 b) Extinction du droit à la rente
+
 1 Le droit à la rente complémentaire pré-AVS s’éteint à la fin du mois au
+
 cours duquel l’agent de police retraité a atteint l’âge donnant droit à une
 rente AVS.
 2 Lorsque l’agent retraité décède avant cet âge, le droit à la rente
@@ -73,7 +80,6 @@ c) Cotisations
 1 La rente complémentaire pré-AVS est financée par des cotisations dont la
 
 charge est répartie paritairement entre l’Etat et les agents de police.
-
 2 Le taux total des cotisations paritaires est de 1,9 % du traitement au sens
 
 de la législation sur l’AVS (0,95 % à la charge de l’Etat et 0,95 % à la
@@ -89,11 +95,9 @@ d) Remboursement des cotisations personnelles
 1 L’agent de police qui quitte la Police cantonale avant l’âge de 60 ans a
 
 droit au remboursement de ses cotisations personnelles, sans intérêts.
-Le remboursement n’a pas lieu en cas de cessation des rapports de
-service pour cause d’invalidité ou de décès.
+2 Le remboursement n’a pas lieu en cas de cessation des rapports de service
 
-2
-
+pour cause d’invalidité ou de décès.
 Art. 7a
 
 e) Rachat obligatoire
@@ -114,14 +118,13 @@ Traitement AVS × [37,5 – (60 – âge d’affiliation)] × taux de cotisation
 Le traitement AVS correspond au traitement mensuel au sens de la législation sur l’AVS au moment
 de l’affiliation, ramené à l’année.
 L’âge au moment de l’affiliation correspond à l’âge exact, arrondi au mois entier suivant.
-3
+3 Le rachat peut se faire en un ou plusieurs versements effectués au moment
 
-Le rachat peut se faire en un ou plusieurs versements effectués au
-moment de l’entrée en service ou prendre la forme d’un amortissement
-actuariel par retenue supplémentaire sur le salaire aux conditions fixées
-dans l’annexe 2 de l’arrêté du 22 février 1994 fixant les bases de calcul du
-rachat et de son amortissement à la Caisse de prévoyance du personnel de
-l’Etat. Les deux formes de rachat peuvent être combinées.
+de l’entrée en service ou prendre la forme d’un amortissement actuariel par
+retenue supplémentaire sur le salaire aux conditions fixées dans l’annexe 2
+de l’arrêté du 22 février 1994 fixant les bases de calcul du rachat et de son
+amortissement à la Caisse de prévoyance du personnel de l’Etat. Les deux
+formes de rachat peuvent être combinées.
 Art. 8
 
 Fonds pré-AVS
@@ -146,7 +149,9 @@ des cotisations prévu par l’article 7.
 3 Il est porté sur ces avances et ces placements un intérêt d’un taux de
 3,5%.
 Art. 10
+
 c) Equilibre financier
+
 L’équilibre financier du fonds pré-AVS est réalisé selon le système de la
 répartition des dépenses, calculée sur une période de dix ans.
 
@@ -164,8 +169,7 @@ aa) Caisse de prévoyance
 de prévoyance, conformément à une convention passée entre l’Etat et la
 Caisse de prévoyance.
 2 L’administration de la Caisse de prévoyance établit au 31 décembre de
-chaque année les comptes du fonds pré-AVS ainsi qu’un rapport de
-gestion.
+chaque année les comptes du fonds pré-AVS ainsi qu’un rapport de gestion.
 Art. 12
 
 bb) Comité du fonds pré-AVS
@@ -173,9 +177,9 @@ bb) Comité du fonds pré-AVS
 1 Les comptes ainsi que le rapport de gestion sont soumis à l’approbation
 
 d’un organe de surveillance composé du conseiller d’Etat-Directeur des
-finances qui le préside, d’un représentant de la Direction de la sécurité et
-de la justice, d’un représentant du Service du personnel et d’organisation et
-de deux représentants des associations des agents de police.
+finances qui le préside, d’un représentant de la Direction de la sécurité et de
+la justice, d’un représentant du Service du personnel et d’organisation et de
+deux représentants des associations des agents de police.
 2 Lorsque le réajustement du taux de cotisation devient nécessaire, l’organe
 de surveillance propose au Conseil d’Etat, sur la base d’une expertise
 actuarielle, la modification de ce taux.
@@ -188,7 +192,6 @@ Recours
 Les contestations relatives aux prétentions fondées sur le présent
 règlement sont tranchées par le Tribunal cantonal.
 2 L’article 133 de la loi sur le personnel de l’Etat est applicable.
-
 1
 
 Art. 15
@@ -196,12 +199,19 @@ Art. 15
 Dispositions transitoires
 a) Remboursement des cotisations payées avant 1975
 1 Outre le remboursement prévu par l’article 7, l’agent de police entré en
-fonction avant le 1er juillet 1975 a droit, s’il quitte la Police cantonale
-avant l’âge de 60 ans, à celui des cotisations personnelles versées jusqu’à
-cette date, sans intérêts. Ce remboursement n’a pas lieu en cas de cessation
-des rapports de service pour cause d’invalidité ou de décès.
-2 Le remboursement est effectué par l’Administration des finances, à
-charge du compte général de l’Etat.
+fonction avant le 1er juillet 1975 a droit, s’il quitte la Police cantonale avant
+l’âge de 60 ans, à celui des cotisations personnelles versées jusqu’à cette
+date, sans intérêts. Ce remboursement n’a pas lieu en cas de cessation des
+rapports de service pour cause d’invalidité ou de décès.
+2 Le remboursement est effectué par l’Administration des finances, à charge
+du compte général de l’Etat.
+Art. 16
+
+b) Interruption du rachat facultatif
+
+1 Les agents de police qui, au moment de l’entrée en vigueur du présent
+
+règlement, procèdent à l’amortissement d’un rachat, peuvent interrompre
 
 4
 
@@ -209,21 +219,20 @@ Police cantonale, retraite des agents – R
 
 551.33
 
-Art. 16
-b) Interruption du rachat facultatif
-1 Les agents de police qui, au moment de l’entrée en vigueur du présent
-règlement, procèdent à l’amortissement d’un rachat, peuvent interrompre
 celui-ci dès qu’ils ont racheté quatre années rétroactives d’affiliation
 conformément à l’article 2.
 2 La demande d’interruption doit être faite auprès de la Caisse de
 prévoyance jusqu’au 30 juin 1984.
-3 L’interruption prend effet dès la notification de la décision de la Caisse
-de prévoyance à l’intéressé.
+3 L’interruption prend effet dès la notification de la décision de la Caisse de
+prévoyance à l’intéressé.
 Art. 16a c) Rachat paritaire
 Le rachat paritaire auquel les aspirants et les agents de police ont dû
 procéder en application de l’article 2 du présent règlement dans son
 ancienne teneur reste acquis à la prévoyance de l’assuré.
-Art. 16b d) Rachat selon l’article 7a
+Art. 16b
+
+d) Rachat selon l’article 7a
+
 Le rachat auquel les agents de police sont soumis en application de l’article
 7a s’applique à tous les agents qui rejoignent la Police cantonale à partir du
 1er janvier 2005. Les agents déjà au service de l’Etat avant cette date ne
@@ -241,8 +250,8 @@ de police.
 Art. 18
 Entrée en vigueur et publication
 1 Ce règlement entre en vigueur le 1er janvier 1984.
-2 Toutefois, les articles 2, 3, 6 et 7 entrent en vigueur rétroactivement au
-1er juillet 1983.
+2 Toutefois, les articles 2, 3, 6 et 7 entrent en vigueur rétroactivement au 1er
+juillet 1983.
 3 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
 
