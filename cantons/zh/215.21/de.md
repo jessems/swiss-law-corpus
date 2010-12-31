@@ -3,109 +3,112 @@ jurisdiction: "ZH"
 number: "215.21"
 title: "Verordnung des Obergerichts über die Durchführung der Wahl der durch die Anwaltschaft zu wählenden Mitglieder und Ersatzmitglieder der Aufsichtskommission"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/130177/de"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/215.21-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23146"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Mitglieder und Ersatzmitglieder der Aufsichtskommission – Wahl
+Verordnung des Obergerichts über die Durchführung der Wahl der durch die Anwaltschaft zu wählenden Mitglieder und Ersatzmitglieder der Aufsichtskommission
 
-215.21
+(vom 15. Dezember 2004)[^1]
 
-Verordnung
-des Obergerichts über die Durchführung der Wahl
-der durch die Anwaltschaft zu wählenden Mitglieder
-und Ersatzmitglieder der Aufsichtskommission
-(vom 15. Dezember 2004)1
 Das Obergericht des Kantons Zürich,
-gestützt auf § 48 lit. d des Anwaltsgesetzes5,
+
+gestützt auf § 48 lit. d des Anwaltsgesetzes[^2],
+
 verordnet:
-§ 1. Die Wahl der von der Anwaltschaft in die Aufsichtskommission über die Anwältinnen und Anwälte abzuordnenden Mitglieder
-und Ersatzmitglieder wird von der Verwaltungskommission des Obergerichts vorbereitet.
-Das Obergericht bestellt ein Wahlbüro von fünf Mitgliedern,
-wovon zwei der Anwaltschaft angehören, sowie aus deren Mitte den
-Präsidenten oder die Präsidentin. Es bestellt zudem den Protokollführer oder die Protokollführerin.
-Das Wahlbüro führt die Wahl durch.
-§ 2. Das Stimmregister enthält die Namen der im kantonalen
-Anwaltsregister und im Anwaltsverzeichnis aufgezeichneten Anwältinnen und Anwälte und wird von der Kanzlei der Aufsichtskommission geführt.
-§ 3. Das Stimmregister wird vor jeder Wahl auf einen bestimmten
-Zeitpunkt geschlossen. Dieser Zeitpunkt ist unter Ansetzung einer
-zehntägigen, von der Publikation an laufenden Einsprachefrist im
-Amtsblatt zu veröffentlichen.
-Einsprachen werden von der Verwaltungskommission des Obergerichts erledigt.
-Das bereinigte Stimmregister ist bis zur Beendigung des Wahlverfahrens für die Stimmberechtigung der Anwältinnen und Anwälte
-und ihre Wählbarkeit in die Aufsichtskommission massgebend.
 
-1. 4. 05 - 48
+###### § 1
 
-1
+<sup>1</sup> Die Wahl der von der Anwaltschaft in die Aufsichtskommission über die Anwältinnen und Anwälte abzuordnenden Mitglieder und Ersatzmitglieder wird von der Verwaltungskommission des Obergerichts vorbereitet.
 
-215.21
+<sup>2</sup> Das Obergericht bestellt ein Wahlbüro von fünf Mitgliedern, wovon zwei der Anwaltschaft angehören, sowie aus deren Mitte den Präsidenten oder die Präsidentin. Es bestellt zudem den Protokollführer oder die Protokollführerin.
 
-Mitglieder und Ersatzmitglieder der Aufsichtskommission – Wahl
+<sup>3</sup> Das Wahlbüro führt die Wahl durch.
 
-§ 4. Nach Bereinigung des Stimmregisters werden die Stimmberechtigten im Amtsblatt aufgefordert, binnen Frist der Verwaltungskommission des Obergerichtes schriftliche Wahlvorschläge einzureichen,
-die von mindestens fünfzehn Stimmberechtigten unterzeichnet sein
-müssen. Diesen Vorschlägen ist die Erklärung beizulegen, dass sie eine
-allfällige Wahl annehmen.
-Für die Einhaltung der Frist gilt § 193 GVG4.
-Sind Mitglieder und Ersatzmitglieder der Aufsichtskommission zu
-wählen, so ist im Vorschlag anzugeben, für welche Eigenschaft er erfolge.
-Verspätete oder mangelhafte Vorschläge sind ungültig.
-§ 5. Stimmt die Zahl der Vorgeschlagenen mit der Zahl der zu
-Wählenden überein oder ist sie kleiner, so werden die Vorgeschlagenen
-vom Wahlbüro als gewählt erklärt.
-Soweit notwendig, werden nach § 4 weitere Vorschläge eingeholt.
-Übersteigt die Zahl der Vorgeschlagenen die Zahl der zu Wählenden, so nimmt das Wahlverfahren nach Massgabe der folgenden Vorschriften seinen Fortgang.
-§ 6. Die Kanzlei der Aufsichtskommission erstellt die Stimmrechtsausweise.
-Das Wahlbüro bestimmt den Wahltermin. Dieser ist den Stimmberechtigten spätestens zwanzig Tage im Voraus unter Zustellung der
-Liste der Vorgeschlagenen, des Stimmrechtsausweises, des Stimmzettels und eines als solches gekennzeichneten Stimmkuverts bekannt
-zu geben.
-Stimmberechtigte, die nicht rechtzeitig in den Besitz der genannten
-Unterlagen gelangen, haben diese unverzüglich beim Wahlbüro anzufordern.
-§ 7. Die Wahl ist geheim; die Stimmabgabe freigestellt.
-Es werden höchstens zwei Wahlgänge durchgeführt. Im ersten
-Wahlgang entscheidet das absolute, im zweiten das relative Mehr der
-abgegebenen Stimmen, und zwar auch dann, wenn im zweiten Wahlgang andere Kandidaten als im ersten in der Wahl stehen.
-§ 8. Der Wahlzettel ist im Stimmkuvert zu verschliessen. Die
-Stimmabgabe erfolgt auf der Obergerichtskanzlei oder auf dem
-Korrespondenzweg. Sie ist nur gültig, wenn der unterzeichnete Stimmrechtsausweis zusammen mit dem handschriftlich ausgefüllten Wahlzettel spätestens am Wahltermin bis 17.00 Uhr bei der Obergerichtskanzlei eingetroffen ist.
+###### § 2
 
-2
+Das Stimmregister enthält die Namen der im kantonalen Anwaltsregister und im Anwaltsverzeichnis aufgezeichneten Anwältinnen und Anwälte und wird von der Kanzlei der Aufsichtskommission geführt.
 
-Mitglieder und Ersatzmitglieder der Aufsichtskommission – Wahl
+###### § 3
 
-215.21
+<sup>1</sup> Das Stimmregister wird vor jeder Wahl auf einen bestimmten Zeitpunkt geschlossen. Dieser Zeitpunkt ist unter Ansetzung einer zehntägigen, von der Publikation an laufenden Einsprachefrist im Amtsblatt zu veröffentlichen.
 
-Die Wahlzettel sind im Stimmkuvert verschlossen von der Obergerichtskanzlei bis zur Auszählung in einer Urne aufzubewahren.
-§ 9. Das Wahlbüro ermittelt das Wahlresultat innert drei Werktagen nach dem Wahltermin.
-Das Protokoll der Auszählung und die versiegelten Wahlzettel
-werden vom Wahlbüro nach erfolgter Auszählung der Verwaltungskommission des Obergerichts zugestellt.
-§ 10. Das Wahlergebnis wird vom Wahlbüro im Amtsblatt veröffentlicht.
-§ 11. Rekurse, die sich auf Mängel des Wahlverfahrens oder die
-Feststellung des Wahlergebnisses beziehen, sind binnen 30 Tagen nach
-Veröffentlichung an die Verwaltungskommission des Obergerichts zu
-richten.
-§ 12. Im Übrigen sind für das Wahlverfahren das kantonale
-Wahlgesetz2 und die zugehörige Vollziehungsverordnung3 analog anwendbar.
-§ 13. Rücktrittsgesuche von Mitgliedern und Ersatzmitgliedern
-der Aufsichtskommission sind dem Obergericht mit schriftlicher Begründung einzureichen.
-§ 14. Diese Verordnung tritt auf den 1. Januar 2005 in Kraft.
-Das Reglement des Obergerichts über die Wahl der von der
-Rechtsanwaltschaft zu wählenden Mitglieder und Ersatzmitglieder der
-Aufsichtskommission über die Rechtsanwälte vom 19. Dezember 1979
-wird aufgehoben.
+<sup>2</sup> Einsprachen werden von der Verwaltungskommission des Obergerichts erledigt.
 
-1
+<sup>3</sup> Das bereinigte Stimmregister ist bis zur Beendigung des Wahlverfahrens für die Stimmberechtigung der Anwältinnen und Anwälte und ihre Wählbarkeit in die Aufsichtskommission massgebend.
 
-OS 60, 12.
-161.
-3 161.1.
-4 211.1.
-5 215.1.
-2
+###### § 4
 
-1. 4. 05 - 48
+<sup>1</sup> Nach Bereinigung des Stimmregisters werden die Stimmberechtigten im Amtsblatt aufgefordert, binnen Frist der Verwaltungskommission des Obergerichtes schriftliche Wahlvorschläge einzureichen, die von mindestens fünfzehn Stimmberechtigten unterzeichnet sein müssen. Diesen Vorschlägen ist die Erklärung beizulegen, dass sie eine allfällige Wahl annehmen.
 
-3
+<sup>2</sup> Für die Einhaltung der Frist gilt § 11 VRG[^3].[^4]
+
+<sup>3</sup> Sind Mitglieder und Ersatzmitglieder der Aufsichtskommission zu wählen, so ist im Vorschlag anzugeben, für welche Eigenschaft er erfolge.
+
+<sup>4</sup> Verspätete oder mangelhafte Vorschläge sind ungültig.
+
+###### § 5
+
+<sup>1</sup> Stimmt die Zahl der Vorgeschlagenen mit der Zahl der zu Wählenden überein oder ist sie kleiner, so werden die Vorgeschlagenen vom Wahlbüro als gewählt erklärt.
+
+<sup>2</sup> Soweit notwendig, werden nach § 4 weitere Vorschläge eingeholt.
+
+<sup>3</sup> Übersteigt die Zahl der Vorgeschlagenen die Zahl der zu Wählenden, so nimmt das Wahlverfahren nach Massgabe der folgenden Vorschriften seinen Fortgang.
+
+###### § 6
+
+<sup>1</sup> Die Kanzlei der Aufsichtskommission erstellt die Stimmrechtsausweise.
+
+<sup>2</sup> Das Wahlbüro bestimmt den Wahltermin. Dieser ist den Stimmberechtigten spätestens zwanzig Tage im Voraus unter Zustellung der Liste der Vorgeschlagenen, des Stimmrechtsausweises, des Stimmzettels und eines als solches gekennzeichneten Stimmkuverts bekannt zu geben.
+
+<sup>3</sup> Stimmberechtigte, die nicht rechtzeitig in den Besitz der genannten Unterlagen gelangen, haben diese unverzüglich beim Wahlbüro anzufordern.
+
+###### § 7
+
+<sup>1</sup> Die Wahl ist geheim; die Stimmabgabe freigestellt.
+
+<sup>2</sup> Es werden höchstens zwei Wahlgänge durchgeführt. Im ersten Wahlgang entscheidet das absolute, im zweiten das relative Mehr der abgegebenen Stimmen, und zwar auch dann, wenn im zweiten Wahlgang andere Kandidaten als im ersten in der Wahl stehen.
+
+###### § 8
+
+<sup>1</sup> Der Wahlzettel ist im Stimmkuvert zu verschliessen. Die Stimmabgabe erfolgt auf der Obergerichtskanzlei oder auf dem Korrespondenzweg. Sie ist nur gültig, wenn der unterzeichnete Stimmrechtsausweis zusammen mit dem handschriftlich ausgefüllten Wahlzettel spätestens am Wahltermin bis 17.00 Uhr bei der Obergerichtskanzlei eingetroffen ist.
+
+<sup>2</sup> Die Wahlzettel sind im Stimmkuvert verschlossen von der Obergerichtskanzlei bis zur Auszählung in einer Urne aufzubewahren.
+
+###### § 9
+
+<sup>1</sup> Das Wahlbüro ermittelt das Wahlresultat innert drei Werktagen nach dem Wahltermin.
+
+<sup>2</sup> Das Protokoll der Auszählung und die versiegelten Wahlzettel werden vom Wahlbüro nach erfolgter Auszählung der Verwaltungskommission des Obergerichts zugestellt.
+
+###### § 10
+
+Das Wahlergebnis wird vom Wahlbüro im Amtsblatt veröffentlicht.
+
+###### § 11
+
+Rekurse, die sich auf Mängel des Wahlverfahrens oder die Feststellung des Wahlergebnisses beziehen, sind binnen 30 Tagen nach Veröffentlichung an die Verwaltungskommission des Obergerichts zu richten.
+
+###### § 12
+
+Im Übrigen sind für das Wahlverfahren das kantonale Wahlgesetz[^5] und die zugehörige Vollziehungsverordnung[^6] analog anwendbar.
+
+###### § 13
+
+Rücktrittsgesuche von Mitgliedern und Ersatzmitgliedern der Aufsichtskommission sind dem Obergericht mit schriftlicher Begründung einzureichen.
+
+###### § 14
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2005 in Kraft.
+
+<sup>2</sup> Das Reglement des Obergerichts über die Wahl der von der Rechtsanwaltschaft zu wählenden Mitglieder und Ersatzmitglieder der Aufsichtskommission über die Rechtsanwälte vom 19. Dezember 1979 wird aufgehoben.
+
+[^1]: OS 60, 12.
+[^2]: LS 215.1.
+[^3]: LS 175.2.
+[^4]: Fassung gemäss B vom 3. November 2010 (OS 65, 852; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^5]: LS 161.
+[^6]: LS 161.1.
