@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/98236/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -1602,23 +1602,12 @@ Art. 139 Abrogation / Dispositions transitoires
 1
 Toutes les dispositions contraires à la présente loi sont abrogées, en particulier la loi sur la santé du 9 février 1996.
 2
-Dans l’attente d’une législation spécifique, la participation du canton aux
-dépenses d’investissements et d’exploitation des établissements médicosociaux et des centres médico-sociaux est fixée de la manière suivante:
-a) la participation du canton aux dépenses d’investissements des établissements médico-sociaux pour personnes âgées s’élève à 30 pour cent des dépenses retenues;
-b) la participation du canton aux dépenses d’exploitation des établissements
-médico-sociaux pour personnes âgées s’élève au maximum à 30 pour cent
-des dépenses retenues, sur la base d’enquêtes périodiques et conformément
-à la planification;
-c) la participation du canton aux dépenses d’investissements des centres médico-sociaux s’élève à 50 pour cent des dépenses retenues, le solde étant à
-la charge des communes, à l’exception des investissements financés par le
-compte d’exploitation;
-d) la participation du canton aux dépenses d’exploitation des centres médicosociaux s’élève à 62,5 pour cent de l’excédent des dépenses retenues, le
-solde étant pris en charge par les communes.
+…1
 Art. 140 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d’Etat arrête la date d’entrée en vigueur de la présente loi. 1
+Le Conseil d’Etat arrête la date d’entrée en vigueur de la présente loi. 2
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 14
 février 2008.
 Le président du Grand Conseil: Georges Mariétan
@@ -1626,4 +1615,7 @@ Le chef du Service parlementaire: Claude Bumann
 
 1
 
+Abrogé par l’art. 10 du décret concernant le financement des soins de longue durée du
+5 mai 2010. En vigueur depuis le 1 er janv. 2011 (BO No 35/2010)
+2
 Entrée en vigueur le 1 er juillet 2009 (BO No 17/2009)
