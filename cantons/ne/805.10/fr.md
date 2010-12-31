@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.10"
 title: "Loi sur la protection des eaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56098/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10565"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la protection des eaux (LCPE)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédéral sur la protection des eaux contre la pollution, du 8 octobre
@@ -31,7 +31,9 @@ CHAPITRE PREMIER
 But et autorités compétentes
 But
 
-Article premier 1La présente loi a pour but d'assurer la protection des eaux,
+1
+
+Article premier La présente loi a pour but d'assurer la protection des eaux,
 de prévenir leur pollution et de remédier aux atteintes existantes.
 2
 
@@ -40,8 +42,10 @@ sur la protection des eaux contre la pollution.
 Compétences
 a) Conseil d'Etat
 
-Art. 2 1Le Conseil d'Etat exerce la haute surveillance en matière de protection
-des eaux.
+1
+
+Art. 2 Le Conseil d'Etat exerce la haute surveillance en matière de
+protection des eaux.
 2
 
 Il a notamment les attributions suivantes:
@@ -64,7 +68,6 @@ protéger les eaux intercantonales et conclure avec l'étranger des accords
 limités;
 h) fixer aux communes les délais d'exécution des mesures de protection des
 eaux.
-
 RLN X 436
 1)
 RS 814.20
@@ -89,11 +92,16 @@ c) fixer aux particuliers des mesures de protection des eaux et leurs délais
 d'exécution;
 d) approuver les projets établis par les communes et les particuliers, sous
 réserve de l'article 5, alinéa 2.
-c) Service de la
-Art. 4 1Le service cantonal de la protection de l'environnement remplit la
-protection de
-fonction de service technique au sens de la loi fédérale.
-l'environnement
+c) Service
+cantonal
+
+2)
+
+1
+
+Art. 4
+Le service cantonal en charge de la protection de l'environnement
+remplit la fonction de service technique au sens de la loi fédérale.
 2
 
 Il est l'organe d'exécution du département et conseille les communes.
@@ -133,12 +141,18 @@ Afin d'accomplir leur tâches, elles peuvent adopter un règlement et créer
 notamment des syndicats intercommunaux.
 Droit réservé
 
-2
-
 Art. 6 Les dispositions des lois spéciales telles que la loi sur les eaux, la loi
 concernant le traitement des déchets solides, la loi concernant la création d'un
 service cantonal de la protection de l'environnement, la loi sur les
 améliorations foncières demeurent réservées.
+
+2)
+
+2
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 805.10
 CHAPITRE 2
@@ -221,8 +235,10 @@ feu.
 805.10
 Expropriation
 
-Art. 162) En cas d'expropriation, la loi sur l'expropriation pour cause d'utilité
-publique, du 26 janvier 19873), est applicable.
+3)
+
+Art. 16 En cas d'expropriation, la loi sur l'expropriation pour cause d'utilité
+publique, du 26 janvier 19874), est applicable.
 
 CHAPITRE 4
 Dispositions financières
@@ -232,8 +248,8 @@ communes
 a) Construction
 
 Art. 17 1L'Etat subventionne à raison de 40% la construction par les
-communes d'ouvrages et d'installations servant exclusivement à l'évacuation et
-à l'épuration des eaux usées.
+communes d'ouvrages et d'installations servant exclusivement à l'évacuation
+et à l'épuration des eaux usées.
 2
 
 Exceptionnellement, le Conseil d'Etat peut accorder des subventions
@@ -245,11 +261,13 @@ Toutefois, l'ensemble des subventions fédérales et cantonales ne peut pas
 être supérieur au 90% des frais.
 b) Amélioration
 
-Art. 18 1En plus de la subvention prévue à l'article 17, alinéa 1, l'Etat peut
+1
+
+Art. 18 En plus de la subvention prévue à l'article 17, alinéa 1, l'Etat peut
 participer jusqu'à 60% aux frais des études et des travaux d'amélioration
 d'ouvrages et d'installations existants, s'il n'est plus possible par des mesures
-d'exploitation de réduire les quantités de matière polluante en-dessous du seuil
-acceptable pour l'exutoire.
+d'exploitation de réduire les quantités de matière polluante en-dessous du
+seuil acceptable pour l'exutoire.
 2
 
 Peuvent bénéficier de cette subvention:
@@ -260,9 +278,10 @@ b) la construction de canalisations séparatives dans une zone prévue en
 système unitaire dans le plan directeur approuvé.
 3
 
-Le taux de la subvention est fixé en fonction de l'amélioration escomptée et de
-la capacité financière de la commune qui prend à sa charge au moins 5% des
-frais après déduction de l'ensemble des subventions fédérales et cantonales.
+Le taux de la subvention est fixé en fonction de l'amélioration escomptée et
+de la capacité financière de la commune qui prend à sa charge au moins 5%
+des frais après déduction de l'ensemble des subventions fédérales et
+cantonales.
 Elimination des
 déchets
 
@@ -290,8 +309,8 @@ Art. 21 1L'Etat peut subventionner jusqu'à concurrence de 40% la
 construction d'ouvrages et d'installations d'épuration des institutions reconnues
 d'utilité publique.
 
-2)
 3)
+4)
 
 4
 
@@ -324,14 +343,20 @@ Les subventions fédérales sont sollicitées par l'intermédiaire du départeme
 
 Financement
 
-Art. 244) Les subventions cantonales sont couvertes par des crédits
+Art. 245) Les subventions cantonales sont couvertes par des crédits
 d'engagement.
 
 Taxes
 
-Art. 255) 1Les communes sont tenues de percevoir des contributions
+Art. 25
+Les communes sont tenues de percevoir des contributions
 annuelles pour couvrir les frais de construction et d'exploitation des ouvrages
 et installations servant à l'évacuation et à l'épuration des eaux usées.
+
+6)
+
+1
+
 2
 
 Ces contributions sont perçues sous forme de taxes de nature causale,
@@ -372,24 +397,27 @@ b) Procédure
 Art. 28 1La demande d'autorisation est adressée
 accompagnée des documents nécessaires à son examen.
 
+5)
+6)
+
 au
 
 département
 
+er
+
+Teneur selon L du 22 juin 1996 (FO 1996 N° 39) avec effet au 1 janvier 1996
+er
+Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1 janvier 2001
+
+5
+
+805.10
 2
 
 Le dossier est ensuite transmis à la commune concernée qui le met à
 l'enquête publique pendant 20 jours, sauf dans les cas prévus à l'article 27,
 alinéa 1, lettres a et b.
-4)
-5)
-
-Teneur selon L du 22 juin 1996 (FO 1996 N° 39) avec effet au 1er janvier 1996
-Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2001
-
-5
-
-805.10
 3
 
 L'ouverture de l'enquête publique fait l'objet de deux publications dans la
@@ -432,11 +460,13 @@ La demande d'autorisation est soumise à l'approbation du département.
 3
 
 Les communes qui disposent d'un service technique qualifié peuvent, à leur
-demande, être dispensées par le Conseil d'Etat de l'obligation de soumettre les
-demandes à l'approbation du département.
+demande, être dispensées par le Conseil d'Etat de l'obligation de soumettre
+les demandes à l'approbation du département.
 b) Procédure
 
-Art. 33 1La demande d'autorisation est adressée
+1
+
+Art. 33 La demande d'autorisation est adressée
 accompagnée des documents nécessaires à son examen.
 
 à
@@ -464,20 +494,20 @@ eaux fait l'objet d'une mise à l'enquête publique dans les communes
 protection
 
 intéressées, selon la procédure prévue à l'article 28.
-
 2
 
 Toute personne touchée dans ses intérêts peut, pendant le délai de mise à
 l'enquête, adresser ses objections motivées au Conseil communal qui, au
+
+6
+
+805.10
 terme de la mise à l'enquête, retourne le dossier au département accompagné
 de ses observations et de son préavis.
 3
 
 Le Conseil d'Etat statue librement.
 
-6
-
-805.10
 Plan directeur des
 égouts
 
@@ -493,34 +523,88 @@ procédure prévue pour les plans et règlements d'aménagement.
 Le plan est soumis à la sanction du Conseil d'Etat.
 
 CHAPITRE 7
-Voies de recours
-Art. 37 1Les décisions des autorités communales ou du service cantonal de
-la protection de l'environnement peuvent faire l'objet de recours au
-département.
+Procédure - voies de droit7)
+Généralités
+
+Art. 378) 1La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19799).
 2
 
-Les décisions du département peuvent faire l'objet de recours au Tribunal
-administratif.
+Les décisions des autorités communales ou du service cantonal en charge de
+la protection de l'environnement peuvent faire l'objet de recours au
+département.
 3
 
-Le Conseil d'Etat est autorité de recours en ce qui concerne les décisions
-relatives aux plans.
+Les décisions du département peuvent faire l'objet de recours au Tribunal
+cantonal.
+Décisions du
+Conseil d'Etat
+
+Art. 37a10) 1Les décisions prises par le Conseil d'Etat en application de la
+présente loi peuvent faire l'objet d'un recours au Tribunal cantonal, sous
+réserve de l'alinéa 2.
+2
+
+Les décisions prises par le Conseil d'Etat en application des articles 9, 34, et
+36 sont définitives.
+Décisions relatives Art. 37b11)
+aux plans
+
+1
+
+Le Conseil d'Etat est autorité de recours en ce qui concerne les
+décisions relatives aux plans.
+2
+
+Ses décisions sont définitives.
 
 CHAPITRE 8
 Dispositions pénales, transitoires et finales
 Dispositions
 pénales
 
-Art. 386) 1Toute infraction aux dispositions de la présente loi ou de ses
-mesures d'exécution est passible de l'amende.
+12)
+
+1
+
+Art. 38
+Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
+jusqu'à 40.000 francs.
 2
 
-La poursuite à lieu conformément aux dispositions du code de procédure
-pénale.
+La tentative et la complicité sont punissables.
+
+7)
+
+er
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+9)
+RSN 152.130
+10)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+11)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+12)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+8)
+
+7
+
+805.10
 Dispositions
 transitoires
 
-Art. 39 1Les plans et règlements communaux adoptés dans le domaine de la
+1
+
+Art. 39 Les plans et règlements communaux adoptés dans le domaine de la
 protection des eaux restent en vigueur jusqu'à leur modification, dans la
 mesure où ils ne sont pas contraires à la présente loi.
 2
@@ -530,7 +614,7 @@ périmètres de protection.
 Abrogation
 
 Art. 40 La loi sur la protection des eaux contre la pollution, du 24 mars
-19587), est abrogée.
+195813), est abrogée.
 
 Exécution
 
@@ -548,29 +632,22 @@ Loi promulguée par arrêté du 17 décembre 1984. L'entrée en vigueur est
 immédiate.
 Loi approuvée par le Conseil fédéral le 14 mai 1985.
 
-6)
-7)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-RLN II 696
-
-7
-
-805.10
-Disposition transitoire à la modification du 23 juin 19998)
+Disposition transitoire à la modification du 23 juin 199914)
 1
 
 Si à cette date une commune n'a pas édicté un arrêté instituant une taxe
 conforme à la présente loi et à sa réglementation d'exécution, son Conseil
-général sera tenu d'adopter un tel arrêté d'urgence, sous la seule réserve de la
-sanction du Conseil d'Etat.
+général sera tenu d'adopter un tel arrêté d'urgence, sous la seule réserve de
+la sanction du Conseil d'Etat.
 2
 
 A défaut, le Conseil d'Etat édictera un arrêté qui restera applicable jusqu'à
 l'entrée en vigueur d'un nouvel arrêté communal en bonne et due forme.
 
-8)
+13)
+14)
 
 8
 
+RLN II 696
 FO 1999 N° 50
