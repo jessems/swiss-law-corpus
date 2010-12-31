@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Ordonnance du 5 juillet 2006 sur les émoluments de l'Institut fédéral de métrologie (OEm-METAS)"
 short: "OEm-METAS"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de métrologie
 (OEm-METAS)
-du 5 juillet 2006 (Etat le 29 août 2006)
+du 5 juillet 2006 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie1,
@@ -70,22 +70,29 @@ Commerce
 Tarif des émoluments
 
 1 Les émoluments sont calculés selon la durée du travail.
-2 Le tarif horaire s’élève:
+2 Le tarif horaire s’élève à:
 
 Francs
 
 a.
 
-pour le personnel du secteur administratif, à
+pour le personnel du secteur administratif
 
-120.–
+126.–
 
 b.
 
-pour le personnel du secteur métrologie, à
+pour le personnel du secteur métrologie
 
-205.–
+215.– 4
 
+Art. 4a5
+
+Adaptation au renchérissement
+
+Le Département fédéral de justice et police adapte, pour le début de l’année suivante, le tarif horaire à l’augmentation de l’indice suisse des prix à la consommation
+lorsque cette augmentation est d’au moins 5 % depuis l’entrée en vigueur ou la
+dernière adaptation de la présente ordonnance.
 Art. 5
 
 Majoration des émoluments
@@ -126,12 +133,27 @@ par la faute de l’assujetti, les émoluments déjà dus sont facturés.
 
 cas de retard dans le paiement de l’émolument, l’office peut interrompre
 l’activité en cours.
+
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 4803).
+Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 4803).
+
+Emoluments de l’Office fédéral de métrologie
+
 Art. 8
+
+941.298.2
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 6 novembre 2002 fixant les émoluments de l’Office fédéral de
-métrologie4 est abrogée.
+métrologie6 est abrogée.
 Art. 9
 
 Dispositions transitoires
@@ -139,17 +161,6 @@ Dispositions transitoires
 1 L’ancien droit reste applicable aux émoluments concernant une activité qui n’a pas
 
 encore pris fin lors de l’entrée en vigueur de la présente ordonnance.
-
-4
-
-2
-
-[RO 2002 4342, 2006 1089 ch. III 5]
-
-Emoluments de l’Office fédéral de métrologie
-
-941.298.2
-
 2 Les prescriptions de la présente ordonnance sont applicables aux prestations divi-
 
 sibles qui débutent après son entrée en vigueur.
@@ -158,6 +169,10 @@ Art. 10
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
+
+6
+
+[RO 2002 4342, 2006 1089 ch. III 5]
 
 3
 
