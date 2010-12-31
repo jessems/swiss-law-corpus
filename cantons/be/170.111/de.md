@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/122664/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -338,8 +338,8 @@ geführten Protokolle sowie die Öffentlichkeit von Akten der Gemeinde richtet s
 über die Information der Bevölkerung und über den Datenschutz.
 Art. 34
 Veröffentlichungen
-Informationen, welche die Gemeinde veröffentlichen muss, werden im amtlichen Amtsanzeiger [Fassung
-vom 25. 8. 2010] bekanntgemacht.
+Informationen, welche die Gemeinde veröffentlichen muss, werden im amtlichen Anzeiger [Fassung vom
+25. 8. 2010] bekanntgemacht.
 
 V. Protokoll
 Art. 35
@@ -429,7 +429,7 @@ behandelt.
 3 Gegen Verfügungen der Genehmigungsbehörden kann nach den Bestimmungen des Gesetzes vom 23.
 
 Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) und des Gemeindegesetzes
-Beschwerde geführt werden. [Fassung vom 29. 10. 2008] .
+Beschwerde geführt werden. [Fassung vom 29. 10. 2008]
 Art. 44
 Rechtswirkungen von Erlassen
 1 Die Gemeinden bestimmen den Zeitpunkt des Inkrafttretens ihrer Erlasse.
@@ -494,35 +494,30 @@ beurteilt.
 Art. 51
 Verfahren
 1. Anwendbares Recht
-Das Verfahren richtet sich sinngemäss nach den einschlägigen Bestimmungen des Gesetzes über das
-Strafverfahren (StrV) [BSG 321.1].
+Das Verfahren richtet sich sinngemäss nach den einschlägigen Bestimmungen der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (StPO) [SR 312.0; BBl 2007 6977] . [Fassung vom 27. 10. 2010]
 Art. 52
 2. Einspruch
 Die angeschuldigte Person kann gegen die Bussenverfügung innert zehn Tagen seit der Zustellung bei
 der Gemeinde schriftlich Einspruch erheben.
 Art. 53
 3. Folgen des Einspruchs
-1 Wird Einspruch erhoben, so fällt die Bussenverfügung dahin. Vorbehalten bleibt Artikel 54.
-2 Die Gemeinde übermittelt diesfalls die Akten dem Untersuchungsrichteramt als Anzeige zur weiteren
+1 Wird Einspruch erhoben, so fällt die Bussenverfügung dahin. [Fassung vom 27. 10. 2010]
+2 Die Gemeinde übermittelt diesfalls die Akten der zuständigen Staatsanwaltschaft [Fassung vom 27. 10.
 
-Folgegebung.
-3 Das Strafmandatsverfahren gemäss Artikel 262 ff. StrV [BSG 321.1] findet nicht statt.
+2010] als Anzeige zur weiteren Folgegebung.
+3 ... [Aufgehoben am 27. 10. 2010]
 
 Art. 54
-4. Rückzug des Einspruchs
-1 Die angeschuldigte Person kann den Einspruch bis zum Schluss des Beweisverfahrens im
-
-Hauptverfahren zurückziehen. Diesfalls wird die Bussenverfügung der Gemeinde rechtskräftig.
-2 Wird der Einspruch zurückgezogen, sind die entstandenen Mehrkosten der einsprechenden Person
-
-aufzuerlegen.
+... [Aufgehoben am 27. 10. 2010]
 Art. 55
 5. Vollzug
+
 1 Die rechtskräftige Busse ist innert 30 Tagen an die Gemeinde zu bezahlen.
 2 Wird die Busse nicht innert Frist bezahlt, überweist die Gemeinde die Bussenverfügung dem
 
-zuständigen Gerichtskreis zur Bestimmung der Ersatzfreiheitsstrafe (Art. 36 Abs. 2 i.V.m. 106 Abs. 5 StGB
-[SR 311.0]). [Fassung vom 26. 4. 2006]
+zuständigen Regionalgericht [Fassung vom 27. 10. 2010] zur Bestimmung der Ersatzfreiheitsstrafe (Art. 36
+Abs. 2 i.V.m. 106 Abs. 5 StGB [SR 311.0]). [Fassung vom 26. 4. 2006]
 Art. 56
 Einzug gerichtlich festgelegter Bussen
 Der Kanton zieht die gerichtlich festgesetzten Bussen ein und leitet die eingegangenen Beträge an die
@@ -673,12 +668,12 @@ bisherigen Absätzen 2 bis 5]
 6 Der Finanzplan ist öffentlich. [Die Absätze 3 bis 6 entsprechen den bisherigen Absätzen 2 bis 5]
 
 Art. 64a [Eingefügt am 23. 2. 2005]
-
 Kleinstkörperschaften
 1 Für den Finanzplan von Kleinstkörperschaften gelten erleichterte Anforderungen.
 2 Als Kleinstkörperschaften im Sinne von Absatz 1 gelten Unterabteilungen, Kirchgemeinden,
 
 Burgergemeinden und burgerliche Korporationen, Gemeindeverbände und Schwellenkorporationen, deren
+
 Bestandesrechnung eine Bilanzsumme von weniger als 1 000 000 Franken oder deren Laufende
 Rechnung einen Umsatz von weniger als 100 000 Franken aufweisen. Massgebend ist dabei je der
 Durchschnitt der drei vorangehenden Rechnungsjahre.
@@ -753,7 +748,6 @@ Beschluss
 1 Der Voranschlag der Laufenden Rechnung und die Anlage der obligatorischen [Fassung vom 23. 2. 2005]
 
 Gemeindesteuern bzw. der Kirchensteuern sind gemeinsam zu beschliessen.
-
 2 Der Voranschlag wird vor Beginn des Rechnungsjahres beschlossen.
 3 Ist dies ausnahmsweise nicht möglich, informiert der Gemeinderat das Amt für Gemeinden und
 
@@ -901,6 +895,7 @@ e
 Wiederbeschaffungswerte und Einlagen in die Spezialfinanzierung Abwasser.
 
 2.5 Bewertungsgrundsätze und Abschreibungen
+
 Art. 81
 Finanzvermögen
 1 Das Finanzvermögen wird zu seinem Beschaffungs- oder Herstellungswert bilanziert.
@@ -966,6 +961,7 @@ zum Buchwert zu erfolgen, falls die Gemeinde diese Trägerschaft errichtet oder 
 deshalb aufgewertet wird, muss im Rahmen der Aufwertung eine Rückstellung in Form einer
 Spezialfinanzierung «Übertragung Verwaltungsvermögen» gebildet werden. Diese Spezialfinanzierung ist
 nicht zu verzinsen.
+
 3 Die Einlage in diese Spezialfinanzierung muss bei der Übertragung des Verwaltungsvermögens
 
 erfolgen, um die Aufwertung zu neutralisieren.
@@ -1103,6 +1099,7 @@ sind solche von gemeindeeigenen Banken und Personalvorsorgeeinrichtungen. [Fassu
 2.11 Transparenz des Finanzhaushaltes
 Art. 96
 ... [Aufgehoben am 23. 2. 2005]
+
 Art. 97
 1 Die Gemeinde gibt in einem öffentlichen Verzeichnis Auskunft über alle Verpflichtungen und
 
@@ -1199,6 +1196,7 @@ Ausgabe. [Eingefügt am 23. 2. 2005]
 4 Die Befugnis eines Organs zur Bewilligung wiederkehrender Ausgaben entspricht betragsmässig zehn
 
 Prozent seiner Befugnis zur Bewilligung einmaliger Ausgaben. [Eingefügt am 23. 2. 2005]
+
 Art. 101
 Gebundene Ausgaben
 1 Ausgaben sind gebunden, wenn bezüglich ihrer Höhe, dem Zeitpunkt ihrer Vornahme oder anderer
@@ -1252,11 +1250,11 @@ Rahmenkredit
 1 Der Rahmenkredit ist ein Verpflichtungskredit für mehrere Einzelvorhaben, die zueinander in einer
 
 sachlichen Beziehung stehen.
-
 2 Bei Beschlussfassung über den Rahmenkredit ist festzulegen, welches Organ die Einzelvorhaben
 
 beschliessen kann.
 Art. 109
+
 Abrechnung
 1 Über jeden Verpflichtungskredit ist nach Abschluss des Vorhabens abzurechnen.
 2 Die Abrechnung ist demjenigen Organ zur Kenntnis zu bringen, welches den Verpflichtungskredit
@@ -1312,12 +1310,12 @@ führen, sind die Bestimmungen dieses Abschnittes anwendbar.
 2 Soweit dieser Abschnitt keine Abweichungen vorsieht, gelten die Bestimmungen über den
 
 Finanzhaushalt. Insbesondere sind die Finanzbuchhaltung und die Jahresrechnung nach dem
-
 anwendbaren Rechnungsmodell zu führen bzw. zu erstellen. [Fassung vom 25. 6. 2003]
 3 Abweichungen von den Bestimmungen über den Finanzhaushalt, die für die Einführung von
 
 wirkungsorientierten Steuerungsmodellen erforderlich sind, bedürfen einer Bewilligung des Amtes für
 Gemeinden und Raumordnung.
+
 Art. 116 [Fassung vom 23. 2. 2005]
 1 Die Bewilligung gemäss Artikel 115 Absatz 3 wird erteilt, wenn die Gemeinde nachweist, dass sie die
 
@@ -1442,7 +1440,6 @@ zur Jahresrechnung».
 2 Das Amt für Gemeinden und Raumordnung prüft gestützt auf diesen Bestätigungsbericht, ob es
 
 aufsichtsrechtliche Massnahmen gestützt auf Artikel 142 einleiten muss und beschafft sich so zudem
-
 allgemeine Finanzdaten und Informationen zur Beurteilung der Finanzlage der Gemeinden.
 3 Die Gemeinden reichen die Bestätigung dem Amt für Gemeinden und Raumordnung mit Kopie an das
 
@@ -1450,6 +1447,7 @@ Regierungsstatthalteramt vor Ende Juli ein.
 4 Die Justiz-, Gemeinde- und Kirchendirektion erlässt nähere Vorschriften zum Inhalt der «Bestätigung der
 
 Gemeinde zur Jahresrechnung».
+
 Art. 127
 Sonderprüfung
 1 Ist die Rechnungsprüfung nicht einer Revisionsstelle gemäss Artikel 122 Absatz 1 Buchstabe c
@@ -1500,7 +1498,6 @@ Früherkennungssystem
 1 Das Amt für Gemeinden und Raumordnung erstellt aufgrund der Tabelle «Ergebnisse der
 
 Finanzplanung» ein internes System für die Früherkennung von Fehlentwicklungen bei den
-
 Finanzhaushalten der Einwohnergemeinden, gemischten Gemeinden, Gesamtkirchgemeinden und
 Kirchgemeinden. Es informiert das Regierungsstatthalteramt über das Resultat des
 Früherkennungssystems.
@@ -1565,17 +1562,17 @@ vom 20. Mai 1973 [Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11] .
 Fall zur Rechnungsprüfung gemäss Art. 123 und 124 befähigt sein.
 Art. 148
 Altrechtliche Bilanzfehlbeträge
-1 Der Regierungsrat legt im Sanierungsplan gemäss Artikel 137 Absatz 2 des Gemeindegesetzes [BSG
+1 Der Regierungsrat legt im Sanierungsplan gemäss Artikel 137 Absatz 2 des Gemeindegesetzes
 
-170.11] fest, innert welcher Frist Bilanzfehlbeträge, die vor dem 1. Januar 1999 entstanden sind,
-
-abzuschreiben sind.
+[Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11] fest, innert welcher Frist Bilanzfehlbeträge,
+die vor dem 1. Januar 1999 entstanden sind, abzuschreiben sind.
 2 Die im Sanierungsplan festgelegte jährlich abzuschreibende Quote wird als gebundene Ausgabe in
 
 Voranschlag und Jahresrechnung [Fassung vom 23. 2. 2005] eingestellt.
 Art. 149
 Einführung des Neuen Rechnungsmodells
 Ab 2002 führen alle Gemeinden ihre Rechnungen nach dem Neuen Rechnungsmodell (NRM).
+
 Art. 150
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
@@ -1628,7 +1625,6 @@ BAG 05–22, in Kraft am 1. 5. 2005
 Die Vorschriften über den erweiterten Anhang zur Jahresrechnung (Art. 80a), über die Integration von
 Gemeindeunternehmen (Art. 95 Abs. 2) sowie über das zu führende Verzeichnis (Art. 97) finden erstmals
 Anwendung für die Ablage der Jahresrechnung 2006.
-
 26.4.2006 V
 BAG 06–51, in Kraft am 1. 1. 2007
 29.10.2008 V
@@ -1636,6 +1632,9 @@ BAG 08–122, in Kraft am 1. 1. 2009
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
 4.11.2009 V
+
 über die Archivierung, BAG 09–137 (Art. 33), in Kraft am 1. 1. 2010
 25.8.2010 V
 BAG 10–68, in Kraft am 1. 11. 2010
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011

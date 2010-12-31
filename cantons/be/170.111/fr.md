@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/122664/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -494,36 +494,32 @@ commises par des enfants ou des adolescents.
 Art. 51
 Procédure
 1. Droit applicable
-Les dispositions du Code de procédure pénale (CPP) [RSB 321.1] s'appliquent par analogie à la
-procédure.
+Les dispositions du code de procédure pénale suisse du 5 octobre 2007 (CPP) [RSB 312.0; FF 2007 6583]
+[Teneur du 27. 10. 2010] s'appliquent par analogie à la procédure.
+
 Art. 52
 2. Opposition
 La personne inculpée peut faire opposition par écrit devant la commune dans un délai de dix jours à
-compter de la notification du mandat de répression.
+compter de la notification de la décision [Teneur du 27. 10. 2010] .
 Art. 53
 3. Effets de l'opposition
-1 L'opposition rend le mandat de répression caduc. L'article 54 est réservé.
-2 La commune transmet alors le dossier au service de juges d'instruction qui le traitera comme une
+1 L'opposition rend la décision caduque. [Teneur du 27. 10. 2010]
+2 La commune transmet alors le dossier au ministère public compétent [Teneur du 27. 10. 2010] qui le
 
-dénonciation.
-3 La procédure du mandat de répression au sens des articles 262 ss CPP [RSB 321.1] est alors exclue.
+traitera comme une dénonciation.
+3 ... [Abrogé le 27. 10. 2010]
 
 Art. 54
-4. Retrait de l'opposition
-1 La personne inculpée peut retirer son opposition jusqu'à la fin de la procédure d'administration des
-
-preuves dans la procédure des débats. Dans ce cas, le mandat de répression décerné par la commune
-entre en force.
-2 En cas de retrait de l'opposition, les frais supplémentaires occasionnés sont mis à la charge de la
-
-personne qui a formé opposition.
+... [Abrogé le 27. 10. 2010]
 Art. 55
+
 5. Exécution
 1 L'amende entrée en force doit être payée dans un délai de 30 jours à la commune.
-2 Si l'amende n'est pas payée dans le délai imparti, la commune transmet le mandat de répression à
+2 Si l'amende n'est pas payée dans le délai imparti, la commune transmet la décision au tribunal régional
 
-l'arrondissement judiciaire compétent afin qu'il fixe la peine privative de liberté de substitution (art. 36, al. 2
+[Teneur du 27. 10. 2010] compétent afin qu'il fixe la peine privative de liberté de substitution (art. 36, al. 2
 en relation avec l'art. 106, al. 5 CP [RS 311.0]). [Teneur du 26. 4. 2006]
+
 Art. 56
 Perception des amendes prononcées judiciairement
 Le canton perçoit les amendes prononcées judiciairement et transmet les montants encaissés aux
@@ -669,12 +665,12 @@ prescriptions sur la forme et le contenu du plan financier. [Anciens alinéas 2 
 6 Le plan financier est public. [Anciens alinéas 2 à 5]
 
 Art. 64a [Introduit le 23. 2. 2005]
-
 Petites collectivités
 1 Les exigences auxquelles doit satisfaire le plan financier des petites collectivités sont allégées.
 2 Sont réputés petites collectivités au sens de l'alinéa 1 les sections de communes, les paroisses, les
 
 communes et corporations bourgeoises, les syndicats de communes et les corporations de digues dont le
+
 total du bilan est inférieur à 1 000 000 francs ou dont le volume des transactions inscrites au compte de
 fonctionnement n'atteint pas 100 000 francs. La moyenne des trois exercices précédents est déterminante
 à cet égard.
@@ -747,7 +743,6 @@ Principe
 prescriptions sur le contenu minimal du budget. [Introduit le 23. 2. 2005]
 Art. 68
 Arrêté
-
 1 Le budget du compte de fonctionnement et la quotité des impôts communaux obligatoires [Teneur du 23.
 
 2. 2005] ou de l'impôt paroissial sont arrêtés en même temps.
@@ -807,7 +802,6 @@ Le patrimoine administratif comprend les valeurs indispensables à l'accomplisse
 publiques.
 Art. 75a [Introduit le 23. 2. 2005]
 Subdivision de biens-fonds
-
 Un bien-fonds peut être subdivisé entre le patrimoine administratif et le patrimoine financier
 a
 
@@ -953,7 +947,6 @@ Dépréciations complémentaires
 1 La commune peut comptabiliser des dépréciations complémentaires si celles-ci ont été autorisées avec
 
 le budget ou par l'adoption d'un crédit additionnel.
-
 2 Les dépréciations complémentaires sont récapitulées séparément.
 3 Les crédits additionnels au sens de l'alinéa 1 doivent faire l'objet d'un point distinct de l'ordre du jour et
 
@@ -1020,7 +1013,6 @@ Avances
 Les avances aux financements spéciaux sont remboursées dans un délai de huit ans à compter de leur
 première inscription au bilan par les futurs excédents de revenus réalisés par la tâche concernée.
 2.7 Facturation des activités et prestations de la commune
-
 Art. 89
 Bases légales à la perception d'émoluments
 1 La commune fixe les principes applicables au calcul et à la perception des émoluments dans un acte
@@ -1097,9 +1089,9 @@ assurer la transparence et la comparabilité des comptes annuels.
 2 Les imputations internes, en particulier celles d'intérêts et de dépréciations, sont comptabilisées sur la
 
 base des charges et des revenus effectifs lorsqu'un financement spécial est concerné.
-
 2.10 Comptabilités séparées et entreprises communales [Teneur du 23. 2. 2005]
 Art. 95
+
 Admissibilité et intégration
 1 Si l'accomplissement de tâches particulières exige une comptabilité séparée, la commune est autorisée
 
@@ -1246,10 +1238,10 @@ Taxe sur la valeur ajoutée
 Le montant des crédits et les arrêtés de compte y relatifs doivent inclure la taxe sur la valeur ajoutée.
 Art. 106
 Types de crédits
-
 Les dépenses sont décidées sous forme de crédit d'engagement, de crédit budgétaire ou de crédit
 additionnel.
 Art. 107
+
 Crédit d'engagement
 Un crédit d'engagement est décidé pour
 a
@@ -1312,7 +1304,6 @@ cette dernière peut faire examiner s'il y a eu violation du devoir de diligence
 prises.
 Art. 113
 Placements
-
 1 Les placements sont des opérations financières qui modifient la structure du patrimoine financier mais
 
 pas son total.
@@ -1373,11 +1364,11 @@ l'enveloppe budgétaire pour chaque produit ou groupe de produits, ou pour tous 
 d'une unité d'organisation. Le règlement peut autoriser le report de crédits sur l'exercice suivant.
 Art. 119 [Teneur du 25. 6. 2003]
 Controlling [Teneur du 25. 6. 2003]
-
 La commune veille au moyen du controlling à ce que les prestations, les effets, ainsi que les charges et
 les revenus ou les coûts et les rentrées financières soient enregistrés et évalués. Les résultats sont portés
 à la connaissance du corps électoral ou du parlement communal.
 Art. 120
+
 ... [Abrogé le 25. 6. 2003]
 Art. 121
 Examen des résultats
@@ -1440,7 +1431,6 @@ comptes communaux en application du 1er alinéa doivent prouver qu'ils ont concl
 responsabilité civile garantissant une somme appropriée.
 Art. 125
 Tâches
-
 1 L'organe de vérification des comptes contrôle la comptabilité et le compte annuel aux points de vue
 
 formel et matériel.
@@ -1501,12 +1491,12 @@ Obligation d'informer
 Tous les services cantonaux qui accomplissent des tâches de surveillance informent les autres services
 cantonaux concernés des événements importants et de la manière dont ils les ont traités.
 Art. 141
-
 Visites de contrôle
 1 Le préfet ou la préfète se rend aussi souvent que nécessaire, mais au moins tous les quatre ans, dans
 
 les communes de son arrondissement administratif [Teneur du 14. 10. 2009] pour se rendre compte si elles
 sont administrées régulièrement et conformément au droit.
+
 2 Il ou elle peut faire appel à des services cantonaux pour les visites.
 3 Il ou elle rapporte par écrit à la Direction de la justice, des affaires communales et des affaires
 
@@ -1571,11 +1561,11 @@ le groupement de communes et ses usagers.
 4 Le droit applicable et la juridiction doivent être clairement précisés dans le règlement du groupement de
 
 communes.
-
 5 Le Conseil-exécutif peut, pour de justes motifs, autoriser une autre réglementation. Il lui incombe de
 
 régler avec les cantons voisins le statut des groupements de communes intercantonaux.
 XII. Dispositions transitoires et finales
+
 Art. 147
 Vérification des comptes
 1 Les organes de vérification des comptes en fonction au moment de l'entrée en vigueur de la présente
@@ -1635,11 +1625,11 @@ Entrée en vigueur
 
 officielles (publication extraordinaire).
 Berne, 16 décembre 1998
-
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 Appendice
+
 16.12.1998 O
 ROB 99–7; en vigueur dès le 1. 1. 1999
 Modifications
@@ -1665,3 +1655,6 @@ en vigueur dès le 1. 1. 2010
 ROB 09–137 (art. 33); O sur l'archivage (OArch); en vigueur dès le 1. 1. 2010
 25.8.2010 O
 ROB 10–68; en vigueur dès le 1. 11. 2010
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
