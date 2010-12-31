@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/107707/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/107709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Décret
 concernant la procédure d'octroi du permis de construire (DPC)
 Le Grand Conseil du canton de Berne,
-vu l’article 143, alinéa 1, lettre b de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0] et l’article
-99 de l’ordonnance fédérale du 5 septembre 1979 sur la signalisation routière (OSR) [RS 741.21], [Teneur
+vu l'article 143, alinéa 1, lettre b de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0] et l'article
+99 de l'ordonnance fédérale du 5 septembre 1979 sur la signalisation routière (OSR) [RS 741.21], [Teneur
 du 28. 1. 2009]
 
 sur proposition du Conseil-exécutif,
@@ -701,10 +701,9 @@ Publication
 1 L'autorité d'octroi du permis de construire procède à la publication de la demande. L'article 27 est
 
 réservé.
-2 La publication a lieu dans deux numéros consécutifs de la feuille officielle d'avis ou, à défaut d'un pareil
+2 La publication a lieu dans deux numéros consécutifs de la feuille officielle d'avis. [Teneur du 26. 1. 2010]
 
-organe, selon l'usage local. La publication dans la Feuille officielle cantonale est réservée pour les cas où
-la législation la prévoit.
+La publication dans la Feuille officielle cantonale est réservée pour les cas où la législation la prévoit.
 3 La publication contiendra
 
 a
@@ -742,15 +741,15 @@ seraient pas annoncées à l'autorité communale dans le délai d'opposition (ar
 
 h
 
-la communication, en cas d’oppositions collectives et d’oppositions multicopiées ou en grande
-partie identiques, de l’obligation d’indiquer le nom de la personne autorisée à représenter
-valablement le groupe d’opposants, [Introduite le 28. 1. 2009]
+la communication, en cas d'oppositions collectives et d'oppositions multicopiées ou en grande
+partie identiques, de l'obligation d'indiquer le nom de la personne autorisée à représenter
+valablement le groupe d'opposants, [Introduite le 28. 1. 2009]
 
 i
 
-la communication selon laquelle l’autorité peut publier les décisions et les décisions sur recours
-dans la feuille officielle d’avis ou la feuille officielle cantonale si la notification par la poste
-implique des frais excessifs en raison du nombre élevé d’oppositions. [Introduite le 28. 1. 2009]
+la communication selon laquelle l'autorité peut publier les décisions et les décisions sur recours
+dans la feuille officielle d'avis ou la feuille officielle cantonale si la notification par la poste
+implique des frais excessifs en raison du nombre élevé d'oppositions. [Introduite le 28. 1. 2009]
 
 Art. 27 [Teneur du 28. 1. 2009]
 Petit permis de construire non publié
@@ -842,10 +841,10 @@ Réserve de droit
 
 sur les droits privés qui sont touchés par le projet, ainsi que sur les prétentions en indemnités qui
 pourraient en découler.
-
 2 Toute personne ayant la jouissance et l'exercice des droits civils a qualité pour présenter une réserve de
 
 droit.
+
 3 Les dispositions sur la compensation des charges sont réservées (art. 30 et 31 LC [RSB 721.0] ).
 
 Art. 33
@@ -996,7 +995,6 @@ Délai
 2 Le délai de validité du permis de construire ne commence pas à courir ou est suspendu lorsque, pour
 
 des raisons juridiques, le permis ne peut pas être utilisé et que le maître de l’ouvrage entreprend les
-
 démarches qu’il peut être attendu de lui pour écarter ce qui empêche l’exécution. [Teneur du 28. 1. 2009]
 3 Le délai court encore au moins un an après la suppression de l'empêchement.
 
@@ -1070,7 +1068,6 @@ cette seule modification. Il convient d'appliquer le droit en vigueur au moment 
 modification du projet a été présentée.
 Art. 44
 Demande de dérogation a posteriori
-
 1 Les demandes de dérogation déposées a posteriori dans le cadre d'une procédure ordinaire d'octroi du
 
 permis de construire font l'objet d'une publication. [Teneur du 29. 4. 1996]
@@ -1146,7 +1143,6 @@ et de la protection de la bonne foi. [Anciens alinéas 2 à 4]
 
 inachevées, entretenues de manière négligente ou contraires de toute autre façon à la réglementation (art.
 45, 2e al. lit. c et art. 47 LC [RSB 721.0]). [Anciens alinéas 2 à 4]
-
 8 Elle communique le début des travaux, par acte judiciaire ou lettre recommandée, aux personnes qui ont
 
 annoncé une demande en compensation des charges (art. 31, 2e al. LC [RSB 721.0]). [Anciens alinéas 2 à
@@ -1218,6 +1214,7 @@ accomplit en matière de police des constructions.
 2 Les dépenses comprennent les indemnités de déplacement, les indemnités des témoins, les frais
 
 d'examens techniques, les honoraires d'experts, les taxes postales, téléphoniques et télégraphiques, les
+
 frais d'annonce, mais non pas les coûts résultant des actions entreprises selon l'article 33a, 2e alinéa de la
 loi sur les constructions [RSB 721.0].
 3 La commune édicte un tarif des émoluments.
@@ -1268,7 +1265,6 @@ des capteurs solaires» ne serait pas retirée, les 2e et 3e alinéas sont rése
 
 articles 6 et 57 seront caduques et l'article 6 sera remplacé par la réglementation suivante:
 Art. 6 Aucun permis de construire n'est nécessaire pour
-
 a
 
 les capteurs et les cellules solaires jusqu'à 2 m2 de surface au maximum (petites installations);
@@ -1330,17 +1326,19 @@ ROB 05–50; en vigueur dès le 1. 8. 2005
 14.12.2004 D
 ROB 06–81 (II.); D fixant les émoluments en matière pénale (DEmoPén); en vigueur dès le 1. 1. 2007
 ACE no 1671 du 6 septembre 2006 (ROB 06–89):
-
 3. Les autres modifications du décret du 7 novembre 1996 fixant les émoluments en matière pénale
 adoptées par le Grand Conseil le 14 décembre 2004 qui comportent des modifications indirectes
 du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 février 1970
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
-concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
+concernant la procédure d'octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
 28.3.2006 D
+
 ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 4.6.2008 D
 ROB 08–132; en vigueur dès le 1. 1. 2009
 28.1.2009 D
 ROB 09–65; en vigueur dès le 1. 9. 2009
+26.1.2010 D
+ROB 10–84 (II.); D sur les droits politiques (DDP); en vigueur dès le 1. 1. 2011
