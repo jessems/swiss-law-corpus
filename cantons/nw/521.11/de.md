@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/181026/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/181027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Wohnsitzwechsel innerhalb des Kantons
 
 1 Beim Wechsel des steuerrechtlichen Wohnsitzes innerhalb des Kantons bleibt die Steuerpflicht für das laufende
 Steuerjahr in der bisherigen Steuergemeinde unverändert.
-2 Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unterschiedlichen Steuergemeinden steuerrechtlichen
+2 Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unter-schiedlichen Steuergemeinden steuerrechtlichen
 Wohnsitz hatten, für die laufende Steuerperiode in derjenigen Steuergemeinde besteuert, in welcher sie am Ende dieser
 Periode ihren steuerrechtlichen Wohnsitz haben. 24
 3 Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse die Regeln für interkantonale Sachverhalte. 24
@@ -122,7 +122,7 @@ B.
 § 7
 
 Einkommenssteuer
-Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
+Bewertung der Naturaleinkünfte von Unselbstständig-erwerbenden
 
 1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in
 der Regel nach den für die eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -168,7 +168,7 @@ Prozent, kann die verbleibende Beteiligung als Geschäftsvermögen beibehalten w
 
 Umstrukturierungen
 
-1 ... 19
+1 … 19
 2 Bei einer Überführung eines Personenunternehmens in eine Holdinggesellschaft oder Verwaltungsgesellschaft
 werden die stillen Reserven im Zeitpunkt des Übergangs festgehalten. Die steuerpflichtige Person hat zu diesem Zweck
 
@@ -255,7 +255,7 @@ abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
 
 1 Der Pauschalabzug für die übrigen notwendigen Berufskosten richtet sich nach dem Anhang.
 
-2 ... 15
+2 … 15
 3 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der
 Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV) 4 ist
 sinngemäss anwendbar.
@@ -276,7 +276,7 @@ Korporationsgesetzgebung 14 . 15
 1 Den Aufwendungen für eine unselbständige Nebenerwerbstätigkeit wird mit einem Pauschalabzug Rechnung
 
 getragen. Die Pauschale richtet sich nach dem Anhang. 19
-2 ... 19
+2 … 19
 
 § 22
 
@@ -337,11 +337,14 @@ sind.
 
 § 26
 
-4. Rücklagen für Forschungs- und Entwicklungsprojekte
+4. Rückstellungen für Forschungs- und Entwicklungsprojekte 25
 
-Als Mindestanforderung für den Nachweis eigener Forschungs- und Entwicklungsprojekte ist den Steuerbehörden ein
-schriftliches Forschungs- beziehungsweise Entwicklungskonzept mit Projektbeschrieb, Zeit- und Kostenrahmen
-einzureichen.
+1 Als Mindestanforderung für den Nachweis von Forschungs- und Entwicklungsaufträgen an Dritte sowie von eigenen
+Forschungs- und Entwicklungsprojekten ist den Steuerbehörden ein schriftliches Forschungs- beziehungsweise
+Entwicklungskonzept mit Projektbeschrieb, Zeit- und Kostenrahmen einzureichen.
+2 Rückstellungen für Forschungs- und Entwicklungsaufträge an Dritte beziehungsweise für eigene Forschungs- und
+Entwicklungsprojekte sind nur zulässig, soweit diese in wesentlichem Umfang auch in der Schweiz durchgeführt werden.
+
 § 27
 
 5. Ersatzbeschaffungen
@@ -418,7 +421,6 @@ Biomasse inklusive Holz oder Biogas.
 
 3 Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, kann der Abzug
 nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
-
 4 Die Abzugsquote für Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien
 beträgt in den ersten 5 Jahren nach Anschaffung 50 Prozent, nachher 100 Prozent.
 
@@ -464,7 +466,7 @@ Steuerperiode sowie das erste Bezugsdatum des Gebäudes massgebend; es werden nu
 
 § 33
 
-... 24
+… 24
 
 § 34
 
@@ -503,7 +505,6 @@ Pauschalabzug geltend machen. Der Pauschalabzug richtet sich nach dem Anhang.
 Sozialabzüge
 
 Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
-
 § 37
 
 Reduzierter Steuersatz für ausgeschüttete Gewinne
@@ -588,7 +589,6 @@ nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstüc
 
 2 Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so
 können die Grundstücke für die Schatzung vereinigt werden, wenn keine getrennte Bewertung möglich ist.
-
 3 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen, soweit sie für
 den Wert eines Grundstückes von Bedeutung sind.
 4 Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann auf die Schatzung von Grundstücken
@@ -601,10 +601,10 @@ verzichtet werden.
 a) nichtlandwirtschaftliche Grundstücke
 
 1 Die Bewertung der nichtlandwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln des
-Schweizerischen Schätzerhandbuches vom 15. April 2005 der Schweizerischen Vereinigung kantonaler
-Grundstückbewertungsexperten, der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen
-Verbandes der Immobilien-Treuhänder. 18
-2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht überschritten wird, dürfen vereinfachte Verfahren
+Schweizerischen Schätzerhandbuches der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten,
+der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen Verbandes der Immobilien-Treuhänder
+in der jeweils aktuellen Auflage. 25
+2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht über-schritten wird, dürfen vereinfachte Verfahren
 angewendet werden.
 
 § 44
@@ -612,10 +612,11 @@ angewendet werden.
 b) landwirtschaftliche Grundstücke
 
 1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden
+
 Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes 8 . 24
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
-3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirtschaftlichen Grundstücken zu bewerten, wenn
+3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirt-schaftlichen Grundstücken zu bewerten, wenn
 die Bewirtschaftung des landwirtschaftlichen Grundstückes oder Gewerbes weniger als 100 Standardarbeitstage
 erfordert.
 4 Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die eine Fläche von weniger als 2 500 m²
@@ -661,9 +662,9 @@ Festlegung des Zeitpunktes für den Geschäftsabschluss, wenn das daraus resulti
 weniger als 12 Monate umfasst.
 2 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die
 Steuerperiode massgeblichen Einkommens herangezogen.
+
 3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung
 heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die
-
 Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der
 Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht,
 können die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf 12 Monate
@@ -690,9 +691,9 @@ Internationale Steuerausscheidung
 Im internationalen Verhältnis kann die Steuerausscheidung objektmässig vorgenommen werden, wenn dadurch auf
 Dauer eine Über- oder Unterbesteuerung vermieden werden kann, oder wenn für die direkte Bundessteuer eine
 objektmässige Ausscheidung vorgenommen wird.
-Sitzwechsel innerhalb des Kantons 15
-
 § 50
+
+Sitzwechsel innerhalb des Kantons 15
 
 1 Beim Wechsel des steuerrechtlichen Sitzes innerhalb des Kantons bleibt die Steuerpflicht für die laufende
 Steuerperiode in der bisherigen Steuergemeinde unverändert.
@@ -723,27 +724,27 @@ Strafsteuer Anwendung.
 Steuererleichterungen
 
 Steuererleichterungen können nur Unternehmen gewährt werden, die der ordentlichen Besteuerung unterliegen. Im
-Übrigen findet § 6 sinngemäss Anwendung.
+Übrigen findet § 6 sinnge-mäss Anwendung.
 § 53
 
-Geschäftsmässig begründeter Aufwand
+Geschäftsmässig begründeter Aufwand 25
 
-Auf Rücklagen für Forschungs- und Entwicklungsprojekte findet § 26 sinngemäss Anwendung.
+Auf Rückstellungen für Forschungs- und Entwicklungsprojekte findet § 26 sinngemäss Anwendung.
 § 54
 
 Umstrukturierungen
 
-1 ... 19
-2 ... 19
-3 ... 19
-4 ... 19
+1 … 19
+2 … 19
+3 … 19
+4 … 19
 5 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
 den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserven im Zeitpunkt des Übertrags
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
-6 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
-im Zeitpunkt der Realisierung noch vorhanden sind.
 
-7 ... 19
+6 Eine allfällige spätere Besteuerung beschränkt sich auf den festge-haltenen Bestand an stillen Reserven, soweit sie
+im Zeitpunkt der Reali-sierung noch vorhanden sind.
+7 … 19
 
 § 55
 
@@ -760,12 +761,31 @@ Reserven fehlt.
 2 Ein qualifizierter Fehlbetrag im Sinne von Art. 670 des Obligationenrechts 6 ist nicht Voraussetzung für die
 
 Verrechnung von Verlusten mit Sanierungsleistungen.
+Kapitalgewinne auf Beteiligungen 25
+
 § 57
 
-Kapitalgewinne auf Beteiligungen
-
-Für die Ermittlung der Quote von 20 Prozent können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet
+Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet
 werden.
+§ 57a
+
+Nettolizenzerträge 25
+
+1 Die Ermässigung des Gewinnsteuersatzes für Nettolizenzerträge aus der Nutzung von immateriellen Gütern wird nur
+auf Antrag gewährt und soweit keine Eigennutzung vorliegt. Sie schliesst die Besteuerung als Holding- oder
+Verwaltungsgesellschaft aus. Der Nachweis der Lizenzerträge obliegt der steuerpflichtigen Person.
+2 Lizenzerträge sind Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von
+Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematographischer
+Filme, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Mitteilung
+gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden. Zum Lizenzertrag gehören ebenso
+Veräusserungsgewinne. Lizenzerträge sind auch solche aus der Nutzung von immateriellen Gütern unter verbundenen
+Unternehmen.
+3 Der Nettolizenzertrag entspricht dem Ertrag der Lizenz abzüglich der anteiligen Finanzierungskosten, des
+proportional nach Erträgen verteilten Verwaltungsaufwandes sowie der anteiligen Steuern. Der Nachweis des effektiven
+Verwaltungsaufwandes bleibt vorbehalten. Als Finanzierungskosten gelten Schuldzinsen sowie weitere Kosten, die
+wirtschaftlich den Schuldzinsen gleichzustellen sind. Überdies sind die direkt zuordenbaren Abschreibungen sowie die
+Lizenzzahlungen an andere Unternehmen (Sublizenzierung) in Abzug zu bringen.
+
 III.
 
 QUELLENSTEUERN
@@ -803,8 +823,8 @@ alleinverdienende alleinstehende Personen (Tarif A);
 2.
 
 alleinverdienende verheiratete Personen sowie alleinverdienende alleinstehende Personen mit Unterhaltsleistungen
-gegenüber Kindern (Tarif B);
 
+gegenüber Kindern (Tarif B);
 3.
 
 doppelverdienende verheiratete Personen (Tarif C);
@@ -829,7 +849,7 @@ Die in den Steuertarifen berücksichtigten Abzüge für Berufsauslagen und Sozia
 Ergänzende ordentliche Veranlagung
 
 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden sämtliche Abzüge nur gewährt, soweit sie nicht
-bereits im Quellensteuertarif berücksichtigt wurden.
+bereits im Quellen-steuertarif berücksichtigt wurden.
 § 62
 
 Nachträgliche ordentliche Veranlagung
@@ -894,8 +914,8 @@ hierfür vorgesehenen Formular zu melden.
 § 66
 
 Internationale Verhältnisse
-1. Rückerstattung
 
+1. Rückerstattung
 Weist ein Abkommen des Bundes zur Vermeidung einer Doppelbesteuerung das Besteuerungsrecht an einer
 Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen
 Selbstvorsorge dem Wohnsitzstaat zu, wird die Steuer der steuerpflichtigen Person zinslos zurückerstattet, wenn sie:
@@ -926,18 +946,16 @@ Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes 20
 Anwendbares Recht 20
 
 1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des
-
 Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
 Abrechnung.
-2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
+2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b-d der Verordnung über die Quellensteuer bei der
 
 direkten Bundessteuer (Quellensteuerverordnung) 21 .
 IV.
+§ 68
 
 VERKEHRSSTEUERN AUF GRUNDSTÜCKEN
 Aufschiebende Wirkung bei der Grundstückgewinnsteuer 12
-
-§ 68
 
 1 Bei einem Aufschub der Grundstückgewinnsteuer werden die bisherigen Anlagekosten als Erwerbspreis
 übernommen.
@@ -964,11 +982,9 @@ Steuersätze
 Bei teilweisem Steueraufschub wird die Eigentumsdauer lediglich auf dem aufgeschobenen Gewinnanteil nicht
 unterbrochen.
 V.
-
-ERBSCHAFTS- UND SCHENKUNGSSTEUERN
-
 § 71
 
+ERBSCHAFTS- UND SCHENKUNGSSTEUERN
 Gegenstand der Erbschafts- und Schenkungssteuer
 
 1 Für die Ermittlung der Erbanteile gilt § 4 sinngemäss.
@@ -980,6 +996,7 @@ dem unentgeltlich zugewendeten Anteil.
 Stiftungen
 
 1 Grundsätzlich sind Zuwendungen an eine Stiftung beziehungsweise die Widmung eines Vermögens für einen
+
 besonderen Zweck und zur Errichtung einer Stiftung mit der Erbschafts- beziehungsweise Schenkungssteuer zu
 erfassen. Sie unterliegen in der Regel als sogenannte übrige Fälle einem Steuersatz von 15 Prozent (vgl. Art. 164 Abs. 1
 Ziff. 4 des Steuergesetzes).
@@ -996,12 +1013,7 @@ erhoben.
 
 § 72a
 
-Ermässigung bei Unternehmensnachfolge 20
-
-Beträgt die zugewendete beziehungsweise zugewiesene Beteiligung weniger als 20 Prozent und hält die Empfängerin
-oder der Empfänger nach der Zuwendung beziehungsweise Zuweisung mindestens 20 Prozent des einbezahlten
-Kapitals oder bestimmt die Empfängerin oder der Empfänger nach der Zuwendung beziehungsweise Zuweisung nach
-den Stimmrechtsverhältnissen über mindestens 20 Prozent des Kapitals, so wird die Ermässigung ebenfalls gewährt.
+… 25
 
 VI.
 
@@ -1028,16 +1040,14 @@ beziehungsweise seine Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 
 § 74a
 
-Zusätzliche Schätzerinnen und Schätzer 19
+… 25
 
-Die vom Regierungsrat als Schätzerinnen und Schätzer zusätzlich ernannten Personen sind für die Schatzungen
-gemäss Art. 172 Abs. 2 Ziff. 1–5 des Steuergesetzes zuständig. Sie führen auch den für die amtliche Güterschatzung in
-der Regel erforderlichen vorgängigen Augenschein durch.
 § 75
 
 Verwaltungskosten
 
 1 Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem
+
 Gesamtsteuerertrag des Kantons und der Gemeinden belastet. 19
 2 Die Verwaltungskosten beinhalten:
 
@@ -1085,27 +1095,32 @@ das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
 das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
 
 4. 22
+
+das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
+
+kantonale Steueramt;
 5.
 
 das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und Kantonsbeiträgen an Landwirtschaftsbetriebe und
 Einzelpersonen an das kantonale Steueramt;
 
 6. 22
-§ 77
-
-das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
-kantonale Steueramt;
 
 das Amt für Wirtschaft und Standortentwicklung: jede erteilte Bewilligung zur Berufsausübung an das
 Gemeindesteueramt.
+
+§ 77
+
 Feststellung des Steuerdomizils
 
 Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die
 allfällige Steuerveranlagung zuständig sind.
 C.
-§ 78
 
 Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
+
+§ 78
+
 Steuererklärung bei unbeschränkter Steuerpflicht
 
 Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton haben in ihrer Steuererklärung neben den
@@ -1155,7 +1170,8 @@ Schatzungsverfahren
 Revisionsschatzung
 
 1 Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt vor, wenn sich der Wert der letzten
-allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert.
+allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert. Als wesentlich gelten auch Um- und
+Erneuerungsbauten, wenn der aufgewendete Betrag 20 Prozent des Neuwertes übersteigt. 25
 2 Bei mehreren kleineren Veränderungen ist eine Revisionsschatzung vorzunehmen, wenn die Summe aller
 Veränderungen die 20 Prozentmarke erreicht hat.
 
@@ -1191,9 +1207,9 @@ mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im H
 3.
 
 im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren Geschäftsbetrieb oder ihre Beteiligung an
-
 einem inländischen Geschäftsbetrieb, ihre inländische Betriebsstätte, ihren inländischen Grundbesitz oder ihre
 durch inländische Grundstücke gesicherte Forderung aufgibt;
+
 4.
 
 bei Konkurseröffnung über die steuerpflichtige Person;
@@ -1239,10 +1255,27 @@ Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende
 wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein
 Reinvermögen von weniger als Fr. 25 000.– (Alleinstehende) beziehungsweise Fr. 40 000.– (Verheiratete) besitzen,
 haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
-VII.
+F.
 § 87
 
+Archivierung von Steuerakten 25
+§ 86b
+
+Aufbewahrungspflicht 25
+
+1 Steuerakten sind mindestens während 15 Jahren nach Ablauf der Steuerperiode aufzubewahren. Davon
+ausgenommen sind Güterschatzungsakten, welche dauernd aufzubewahren sind.
+2 Die Vernichtung von nicht archivwürdigen Steuerakten nach Ablauf der Aufbewahrungsfrist erfolgt gemäss dem
+Gesetz über die Aktenführung und die Archivierung (Archivierungsgesetz) 26 .
+
+VII.
+§ 88
+
 STEUERSTRAFRECHT
+Strafzumessung bei Strafverfügungen
+
+§ 88
+
 Strafzumessung bei Strafverfügungen
 1. Grundsätze
 
@@ -1279,7 +1312,7 @@ das Verhalten nach der Tat;
 
 die Straflast beziehungsweise Strafempfindlichkeit.
 
-§ 88
+§ 89
 
 2. Verletzungen von Verfahrenspflichten
 
@@ -1302,34 +1335,32 @@ bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemess
 Höchstbetrag von Fr. 10 000.– erreicht ist.
 
 VIII.
+§ 90
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-§ 89
-
 Beteiligungen im gewillkürten Geschäftsvermögen
 
 Beteiligungsrechte im Privatvermögen, die vor dem Inkrafttreten dieser Verordnung erworben wurden, können nicht zum
 gewillkürten Geschäftsvermögen erklärt werden.
-§ 90
+§ 91
 
 Bilanzierung von Rauhfuttervorräten
 
 Bei der erstmaligen Bilanzierung in der Steuerperiode 2001 von selbstproduzierten Vorräten, die für den Verbrauch auf
 dem eigenen Betrieb bestimmt sind, sind für die Steuerperiode 2001 Fr. 700.– je rauhfutterverzehrende GrossviehEinheit zu bilanzieren.
-§ 91
+§ 92
 
 Zuständigkeit
 
 Auf laufende Verfahren finden mit dem Inkrafttreten dieser Verordnung die neuen Zuständigkeitsbestimmungen
 Anwendung.
-§ 92
+§ 93
 
 Verzinsung
 
 Die Berechnung von Verzugs-, Rückerstattungs- oder Vergütungszinsen für Veranlagungsperioden bis zum Jahre 2000
 richtet sich nach den bisher geltenden Ansätzen.
-§ 93
+§ 94
 
 Provisorische Steuerrechnung 2001
 
@@ -1337,7 +1368,7 @@ Provisorische Steuerrechnung 2001
 Vorperiode abgestellt, so sind die provisorischen Steuerbeträge anhand der Tarife der Steuerperiode 2000 zu ermitteln.
 2 Für sämtliche provisorischen Rechnungen gelten jedoch die Steuerfüsse der Steuerperiode 2001.
 
-§ 94
+§ 95
 
 Inkrafttreten
 
@@ -1443,3 +1474,11 @@ Fassung gemäss Regierungsratsbeschluss vom 25. November 2008, A 2008, 2379; in 
 24
 
 Fassung gemäss Regierungsratsbeschluss vom 22. Dezember 2009, A 2010, 8; in Kraft seit 1. Januar 2010
+
+25
+
+Fassung gemäss Regierungsratsbeschluss vom 16. November 2010, A 2010, 2003; in Kraft seit 1. Januar 2011
+
+26
+
+NG 323.1
