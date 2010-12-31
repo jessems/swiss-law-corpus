@@ -1,114 +1,71 @@
 ---
 jurisdiction: "SO"
 number: "835.1"
-title: "Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn"
+title: "Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO)"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/81131/de"
+version: "2011-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/835.1/versions/3735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16423"
-format: "pdf"
+format: "lexwork"
 ---
 
 835.1
-Verwaltungskostenbeiträge der
-Ausgleichskasse des Kantons Solothurn
-1
 
-B des Volkswirtschafts-Departementes ) vom 31. August 1990
+Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO)
 
-Das Volkswirtschafts-Departement des Kantons Solothurn
-gestützt auf Artikel 69 des Bundesgesetzes über die Alters- und Hinterlas2
-3
-senenversicherung ) sowie auf § 8 des Einführungsgesetzes über die AHV )
-des Kantons Solothurn und auf Antrag der Aufsichtskommission
+Vom 30.08.2010 (Stand 01.01.2011)
+
+Der Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (AKSO) und der Invalidenversicherungs-Stelle des Kantons Solothurn (nachfolgend: Verwaltungsrat)
+
+gestützt auf Artikel 69 Absatz 1 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^1] (AHVG) und § 31 Absatz 3 Buchstabe i des Sozialgesetzes (SG)[^2]
+
 beschliesst:
-§ 1.
-Allgemeines
-1
-Die Ausgleichskasse erhebt im Rahmen der bundesrechtlichen Bestimmungen von den ihr angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen besondere Beiträge zur Deckung der aus
-dem Vollzug der Sozialversicherungswerke des Bundes entstehenden Verwaltungskosten.
-2
-Von Mitgliedern, welche ihrer Beitragspflicht nicht ordnungsgemäss
-nachkommen oder welche die Abrechnungsunterlagen nicht fristgemäss
-einreichen, kann die Ausgleichskasse einen von den nachstehenden Bestimmungen abweichenden Verwaltungskostenbeitrag, höchstens jedoch
-3% der massgebenden Versicherungsbeiträge, erheben.
-4
 
-§ 2. ) Beiträge der Arbeitgeber
-Die Verwaltungskostenbeiträge der Arbeitgeber an die Ausgleichskasse
-des Kantons Solothurn werden nach Massgabe der beitragspflichtigen
-Lohnsumme aus dem Vorjahr in Prozenten der massgebenden Versicherungsbeiträge wie folgt bemessen:
-Lohnsumme
-100 001 Franken
-200 001 Franken
-500 001 Franken
-1 000 001 Franken
-ab 10 000 001 Franken
+###### § 1 Allgemeines
 
-Beitragsansatz
-bis
-bis
-bis
-bis
-bis
+<sup>1</sup> Die Ausgleichskasse erhebt im Rahmen der bundesrechtlichen Bestimmungen von den ihr angeschlossenen Arbeitgebenden, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge zur Deckung der aus dem Vollzug der Sozialversicherungswerke des Bundes entstehenden Verwaltungskosten.
 
-100 000 Franken
-200 000 Franken
-500 000 Franken
-1 000 000 Franken
-10 000 000 Franken
+<sup>2</sup> Von Arbeitgebenden, welche ihrer Beitragspflicht nicht ordnungsgemäss nachkommen oder welche die Abrechnungsunterlagen nicht fristgemäss einreichen, kann die Ausgleichskasse einen von den nachstehenden Bestimmungen abweichenden Verwaltungskostenbeitrag, höchstens jedoch 5% der massgebenden Versicherungsbeiträge, erheben.
 
-3.00%
-2.75%
-2.25%
-1.75%
-1.50%
-1.25%
+###### § 2\* Verwaltungskostenbeiträge der Arbeitgebenden
 
-________________
-1
+<sup>1</sup> Die Verwaltungskostenbeiträge der Arbeitgebenden an die Ausgleichskasse des Kantons Solothurn werden nach Massgabe der beitragspflichtigen Lohnsumme aus dem Vorjahr in Prozenten der massgebenden Versicherungsbeiträge wie folgt bemessen. Bei einer Lohnsumme bis 100'000 Franken beträgt der Beitragsansatz 3.30%. Bei einer Lohnsumme ab 100'001 Franken bis 200'000 Franken beträgt der Beitragsansatz 3.05%. Bei einer Lohnsumme ab 200'001 Franken bis 500'000 Franken beträgt der Beitragsansatz 2.55%. Bei einer Lohnsumme ab 500'001 Franken bis 1'000'000 Franken beträgt der Beitragsansatz 2.05%. Bei einer Lohnsumme ab 1'000'001 Franken bis 10’000'000 Franken beträgt der Beitragsansatz 1.80% und bei einer Lohnsumme ab 10'000'001 Franken beträgt der Beitragsansatz 1.55%.
 
-)
+###### § 3 Verwaltungskostenbeiträge der Selbstständigerwerbenden
 
-2
+<sup>1</sup> Die Verwaltungskostenbeiträge der Selbstständigerwerbenden an die Ausgleichskasse des Kantons Solothurn werden nach Massgabe des beitragspflichtigen jährlichen Erwerbseinkommens in Prozenten der massgebenden Versicherungsbeiträge wie folgt bemessen. Bei einem Erwerbseinkommen bis 50'000 Franken beträgt der Verwaltungskostenbeitragssatz 5%. Bei einem Erwerbseinkommen ab 50'001 Franken bis 100'000 Franken beträgt der Verwaltungskostenbeitragssatz 4%. Ab einem Erwerbseinkommen von 100'001 Franken beträgt der Verwaltungskostenbeitragssatz 3%.
 
-)
-)
-)
+###### § 4 Verwaltungskostenbeiträge der Nichterwerbstätigen
 
-3
-4
+<sup>1</sup> Die Verwaltungskostenbeiträge der Nichterwerbstätigen an die Ausgleichskasse des Kantons Solothurn betragen 5% der massgebenden bundesrechtlichen Versicherungsbeiträge.
 
-Zuständigkeit ab 1. Januar 1995 Aufsichtskommission über AHV, IV und die
-Familienausgleichskassen.
-SR 831.10.
-BGS 831.11.
-§ 2 Fassung vom 20. August 2001.
+###### § 5 Inkrafttreten
 
-1
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
 
-835.1
-§ 3.
-Beiträge der Selbständigerwerbenden
-Von den Selbständigerwerbenden erhebt die Ausgleichskasse einen Verwaltungskostenbeitrag von 3% der massgebenden Versicherungsbeiträge.
-§ 4.
-Beiträge der Nichterwerbstätigen
-Von den Nichterwerbstätigen erhebt die Ausgleichskasse einen Verwaltungskostenbeitrag von 3% der massgebenden Versicherungsbeiträge.
-1
+###### § 6 Aufhebung bisherigen Rechts
 
-§ 5.
-Inkrafttreten )
-Dieser Beschluss tritt auf den 1. Januar 1991 in Kraft und ist auf alle seit
-diesem Zeitpunkt neu entstehenden Beiträge anwendbar. Der Beschluss ist
-im Amtsblatt zu veröffentlichen.
-Publiziert im Amtsblatt vom 27. September 1990.
+<sup>1</sup> Der Beschlusses vom 31. August 1990 des Volkswirtschaftsdepartements[^3] und der Beschluss vom 19. November 2009 des Verwaltungsrats[^4] sind aufgehoben.
 
-________________
-1
+Publiziert im Amtsblatt vom 22. Oktober 2010.
 
-)
+GS 105, 173
 
-2
+# \* Änderungstabelle - Nach Beschluss
 
-Inkrafttreten der Änderungen vom:
-- 20. August 2001 am 1. Januar 2001.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.08.2010 | 01.01.2011 | Erlass | Erstfassung | GS 105, 173 |
+| 15.11.2010 | 01.01.2011 | § 2 | totalrevidiert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.08.2010 | 01.01.2011 | Erstfassung | GS 105, 173 |
+| § 2 | 15.11.2010 | 01.01.2011 | totalrevidiert | - |
+
+[^1]: SR 831.10.
+[^2]: BGS 831.1.
+[^3]: BGS 835.1.
+[^4]: Amtsblatt Nr. 51-52, 18. Dezember 2009, S. 2355f.
