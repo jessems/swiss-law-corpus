@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/130830/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Polizeiorganisationsgesetz (POG)
 
 551.1
 
-Polizeiorganisationsgesetz (POG)10
+Polizeiorganisationsgesetz (POG)11
 (vom 29. November 2004)1
 Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Regierungsrates vom 22. Januar 20032 und der Kommission für Justiz und öffentliche Sicherheit
@@ -43,7 +43,7 @@ gen ihrer Polizei über eine ihren Aufgaben entsprechende Ausbildung der Polizei
 verfügen.
 2 Die Angehörigen der Polizei werden vereidigt.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 1
 
@@ -59,7 +59,7 @@ und Ausweise müssen sich von denjenigen der Polizeikräfte deutlich
 unterscheiden.
 2 Polizeiliche Zwangsmassnahmen und strafprozessuale Ermittlungshandlungen bleiben den Angehörigen der Polizei vorbehalten. Transport und Betreuung von bereits arretierten Personen können durch
 Hilfskräfte und beauftragte Dritte erfolgen.
-§ 6.11
+§ 6.12
 
 II. Polizeiliche Aufgaben
 Allgemeines
@@ -73,8 +73,7 @@ Kriminalpolizeiliche
 Aufgaben
 
 § 8. 1 Die kriminalpolizeilichen Aufgaben umfassen die Verhütung strafbarer Handlungen, die Feststellung von Straftaten und deren
-Aufklärung nach Massgabe des Gerichtsverfassungsgesetzes3 und der
-Strafprozessordnung4.
+Aufklärung nach Massgabe der StPO7.14
 2 Diese Aufgaben werden unterteilt in Grundversorgung und Einsatz der Spezialdienste.
 
 Sicherheitspolizeiliche
@@ -136,7 +135,7 @@ Aufgaben
 derlichen Massnahmen an.
 2 Die Kantonspolizei betreibt die Polizeigefängnisse.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 3
 
@@ -151,7 +150,10 @@ a. Schutz der Personen und Gebäude, für welche der Bund völkerrechtliche Schu
 b. Schutz besonders gefährdeter eidgenössischer und kantonaler
 Magistratspersonen,
 c. Schutz eidgenössischer sowie kantonaler Behörden und Einrichtungen,
-d. Schutz gefährdeter Personen im Auftrag des Bundes.
+d. Schutz gefährdeter Personen im Auftrag des Bundes,
+e. Anordnung der Überwachung des Fernmeldeverkehrs gemäss
+Art. 3 Abs. 1 des Bundesgesetzes vom 6. Oktober 2000 betreffend
+die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)9.13
 
 Verkehrspolizeiliche
 Aufgaben
@@ -182,22 +184,27 @@ Kundgebungen und anderen Veranstaltungen.
 
 Verkehrspolizeiliche
 Aufgaben
+a. Im
+Allgemeinen15
 
 § 18. 1 Die Gemeindepolizei nimmt folgende verkehrspolizeiliche Aufgaben wahr:
 a. Überwachung des ruhenden Verkehrs sowie der Fussgänger und
 Radfahrer,
 b. Überwachung des Verkehrs auf Gemeindestrassen,
-c. Feststellung und Ahndung von Verstössen gegen die Verkehrsregeln, ausgenommen Unfälle mit Verletzungs- oder Todesfolgen,
-
 4
 
 Polizeiorganisationsgesetz (POG)
 
 551.1
 
+c. Feststellung und Ahndung von Verstössen gegen die Verkehrsregeln, ausgenommen Unfälle mit Verletzungs- oder Todesfolgen,
 d. Verkehrsregelung bei Veranstaltungen,
 e. Verkehrsunterricht an der Volksschule und am Kindergarten.
-2 Vorbehalten bleiben die §§ 353 und 356 der Strafprozessordnung4.
+2 Vorbehalten bleiben §§ 170 und 172 GOG3.14
+§ 18 a.15 1 Die gemäss § 2 zuständige Direktion legt die Grund- b. Verkehrssätze für die Aus- und Weiterbildung der Instruktorinnen und Instruk- unterricht
+toren des Verkehrsunterrichts fest.
+2 Der Verkehrsunterricht vermittelt den Kindern das nötige Wissen, um sich im Verkehr zu bewegen und die Regeln einzuhalten.
+3 Der Bildungsrat erlässt Empfehlungen zu Inhalten, Qualitätsanforderungen und Umfang des Verkehrsunterrichts.
 § 19. Die Gemeindepolizei stellt Übertretungen fest und ahndet Übertretungen
 sie.
 § 20. Gemeinden, die über eine eigene Gemeindepolizei verfü- Übernahme
@@ -218,34 +225,39 @@ Winterthur folgende kriminalpolizeiliche Aufgaben wahr:
 a. Bearbeiten von Antragsdelikten mit Ausnahme schwer wiegender
 Fälle,
 b. Bearbeiten überschaubarer und untergeordneter Offizialdelikte.
-3 Mittels Vereinbarung5 zwischen dem Regierungsrat und der Stadt
+3 Mittels Vereinbarung4 zwischen dem Regierungsrat und der Stadt
 Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen
 werden.
+
+1. 1. 11 - 71
+
+5
+
+551.1
+
+Polizeiorganisationsgesetz (POG)
+
 4 Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach
 § 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen
 Spezialdienst der Kantonspolizei abzutreten.
-§ 22. Die Stadtpolizeien Zürich und Winterthur nehmen neben Sicherheitsden Aufgaben nach § 17 folgende sicherheitspolizeiliche Aufgaben polizeiliche
+
+Sicherheitspolizeiliche
 Aufgaben
-wahr:
+
+§ 22. Die Stadtpolizeien Zürich und Winterthur nehmen neben
+den Aufgaben nach § 17 folgende sicherheitspolizeiliche Aufgaben wahr:
 a. Entgegennahme von polizeilichen Notrufen und Veranlassung der
 erforderlichen Massnahmen,
 b. Schutz gefährdeter Personen und Einrichtungen gemäss § 14
 Abs. 4 in Absprache mit der Kantonspolizei.
 
-1. 7. 09 - 65
-
-5
-
-551.1
 Verkehrspolizeiliche
 Aufgaben
-
-Polizeiorganisationsgesetz (POG)
 
 § 23. 1 Die Stadtpolizeien Zürich und Winterthur nehmen die
 verkehrspolizeilichen Aufgaben wahr, ausgenommen die Aufgaben
 gemäss § 15 Abs. 1.
-2 Vorbehalten bleiben die kantonalen Signalisationsvorschriften7.
+2 Vorbehalten bleiben die kantonalen Signalisationsvorschriften6.
 
 IV. Zusammenarbeit
 Gegenseitige
@@ -274,17 +286,6 @@ Gemeinsame
 Einsätze
 
 § 27. 1 Die Kantonspolizei leitet gemeinsame Einsätze der Kantonspolizei und der kommunalen Polizei.
-2 Bei Einsätzen in den Städten Zürich und Winterthur wird das
-Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
-
-Grossereignisse
-
-§ 28. 1 Erfordert eine Lage Schutz- oder Rettungsmassnahmen,
-die mit den verfügbaren Mitteln der für den Ereignisort zuständigen
-öffentlichen Dienste voraussichtlich nicht rechtzeitig bewältigt werden
-können, trifft die Kantonspolizei die sofort erforderlichen Massnahmen, koordiniert und leitet die eingesetzten Kräfte.
-2 Bei Ereignissen in den Städten Zürich und Winterthur wird die
-Einsatzleitung in der Regel bei der Stadtpolizei belassen.
 
 6
 
@@ -292,6 +293,15 @@ Polizeiorganisationsgesetz (POG)
 
 551.1
 
+2 Bei Einsätzen in den Städten Zürich und Winterthur wird das
+Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
+
+§ 28. 1 Erfordert eine Lage Schutz- oder Rettungsmassnahmen, Grossereignisse
+die mit den verfügbaren Mitteln der für den Ereignisort zuständigen
+öffentlichen Dienste voraussichtlich nicht rechtzeitig bewältigt werden
+können, trifft die Kantonspolizei die sofort erforderlichen Massnahmen, koordiniert und leitet die eingesetzten Kräfte.
+2 Bei Ereignissen in den Städten Zürich und Winterthur wird die
+Einsatzleitung in der Regel bei der Stadtpolizei belassen.
 § 29. 1 Die Kantonspolizei arbeitet mit Polizeistellen und Behör- Kantonsübergreifende
 den anderer Kantone, des Bundes und des Auslandes zusammen.
 Zusammen2 Die Zusammenarbeit umfasst insbesondere die Mitwirkung bei
@@ -319,8 +329,18 @@ kantonalen Einsätzen. Er berücksichtigt dabei namentlich Art und bei ausserkan
 Ausmass des Einsatzes sowie die Aufwendungen der Beteiligten.
 Einsätzen
 
+1. 1. 11 - 71
+
+7
+
+551.1
+
+Polizeiorganisationsgesetz (POG)
+
 VI. Information und Datenbearbeitung
-§ 33. 1 Die Polizei ist befugt, im öffentlichen Interesse und im Information
+Information
+
+§ 33. 1 Die Polizei ist befugt, im öffentlichen Interesse und im
 Rahmen ihrer Zuständigkeit die Bevölkerung und Betroffene zu
 informieren, sofern keine überwiegenden schützenswerten Interessen
 Privater oder des Gemeinwesens entgegenstehen.
@@ -328,14 +348,7 @@ Privater oder des Gemeinwesens entgegenstehen.
 Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende
 Absprachen bleiben vorbehalten.
 
-1. 7. 09 - 65
-
-7
-
-551.1
 Datenbearbeitung
-
-Polizeiorganisationsgesetz (POG)
 
 § 34. 1 Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und
 zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu
@@ -343,6 +356,16 @@ geeignete Datenbearbeitungssysteme zu betreiben.
 2 Die Kantonspolizei und die kommunalen Polizeien sind befugt,
 einander Zugriff auf ihre Datenbestände zu gewähren, soweit dies zur
 Erfüllung der polizeilichen Aufgaben notwendig ist.
+
+Nachführung
+von Datensystemen
+
+§ 34 a.13 1 Die Strafbehörden teilen der Polizei zur Nachführung
+der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Einstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen
+seit Eintritt der Rechtskraft mit.
+2 Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen
+gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
+Anlass.
 
 VII. Schluss- und Übergangsbestimmungen
 Ausführungsbestimmungen
@@ -356,30 +379,26 @@ b. Voraussetzungen und Höhe der von den Gemeinden an die Kantonspolizei zu leis
 c. die polizeiliche Bearbeitung von Daten, das Betreiben von entsprechenden Datensystemen und den Daten- und Informationsaustausch mit anderen Polizeistellen und Behörden,
 d. den Bestand der Kantonspolizei, Aufnahmebedingungen sowie
 Ausbildung und personalrechtliche Stellung ihrer Mitarbeitenden,
-e. die Leistungen an Angehörige des Polizeikorps und der FlughafenSicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und
-Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die
-Militärversicherung.
-2 Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
-
-Aufhebung
-bisherigen
-Rechts
-
-§ 36. Das Gesetz betreffend das Kantonspolizeikorps vom
-27. Juni 1897 wird aufgehoben.
-
-Änderung
-geltenden
-Rechts
-
-§ 37. Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der
-Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .9
 
 8
 
 Polizeiorganisationsgesetz (POG)
 
 551.1
+
+e. die Leistungen an Angehörige des Polizeikorps und der FlughafenSicherheitspolizei der Kantonspolizei bei Unfällen und Berufskrankheiten mit Invaliditäts- oder Todesfolge, die auf die besondere Gefahr des Polizeidienstes und der polizeilichen Aus- und
+Weiterbildung oder auf die besondere Stellung als Polizeiangehörige zurückzuführen sind, analog zum Bundesgesetz über die
+Militärversicherung.
+2 Die Bestimmungen gemäss lit. a und b bedürfen der Genehmigung durch den Kantonsrat.
+§ 36. Das Gesetz betreffend das Kantonspolizeikorps vom Aufhebung
+bisherigen
+27. Juni 1897 wird aufgehoben.
+Rechts
+
+§ 37. Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Änderung
+geltenden
+Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .10
+Rechts
 
 § 38. An Stelle der Übernahme der ärztlichen Behandlungs- Übergangskosten durch den Staat wird den am 1. Juli 1999 aktiven Korpsangehö- bestimmung
 rigen im Sinne einer befristeten und degressiven Übergangslösung ein
@@ -393,18 +412,36 @@ versicherten Besoldung. Der Regierungsrat regelt die Einzelheiten.
 OS 60, 463. Inkrafttreten: 1. Januar 2006 (OS 60, 472).
 ABl 2003, 263.
 3 LS 211.1.
-4 LS 321.
-5 LS 551.151.
-6 LS 552.1.
-7 LS 741.2.
+4 LS 551.151.
+5 LS 552.1.
+6 LS 741.2.
+7 SR 312.0.
 8 SR 514.54.
-9 Text siehe OS 60, 471.
-10 Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856).
-In Kraft seit 1. Juli 2009.
-11 Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006,
-856). In Kraft seit 1. Juli 2009.
+9 SR 780.1.
+10 Text siehe OS 60, 471.
 2
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 9
+
+551.1
+
+11
+
+Polizeiorganisationsgesetz (POG)
+
+Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856).
+In Kraft seit 1. Juli 2009.
+12 Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006,
+856). In Kraft seit 1. Juli 2009.
+13 Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen
+Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009,
+1489). In Kraft seit 1. Januar 2011.
+14 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
+15 Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In
+Kraft seit 1. Januar 2011.
+
+10
