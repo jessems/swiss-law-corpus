@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.0.31"
 title: "Verordnung über die flankierenden Massnahmen zum freien Personenverkehr"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/19372/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/19375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4493"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Personenverkehr (FMV)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Abkommen vom 21. Juni 1999 zwischen der Europäischen
-Gemeinschaft und ihren Mitgliedstaaten einerseits und der
-Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit;
+Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen
+Eidgenossenschaft andererseits über die Freizügigkeit;
 gestützt auf das Bundesgesetz vom 8. Oktober 1999 über die minimalen
 Arbeits- und Lohnbedingungen für in die Schweiz entsandte
 Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen
 (Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und
-Arbeitnehmer, EntsG) und die dazugehörige Verordnung vom 21. Mai
-2003 (EntsV);
+Arbeitnehmer, EntsG) und die dazugehörige Verordnung vom 21. Mai 2003
+(EntsV);
 gestützt auf die Artikel 360a–360f des Obligationenrechts (OR) vom 30.
 März 1911;
 gestützt auf das Bundesgesetz vom 28. September 1956 über die
@@ -44,25 +44,33 @@ Diese Verordnung:
 a) bezeichnet die kantonalen Organe, die mit der Ausführung der
 Bundesgesetzgebung über die entsandten Arbeitnehmerinnen und
 Arbeitnehmer beauftragt sind;
+b) legt die Finanzierung der flankierenden Massnahmen fest;
+
 1
 
 Freier Personenverkehr, flankierende Massnahmen – V
 
 866.0.31
 
-b) legt die Finanzierung der flankierenden Massnahmen fest;
 c) regelt die Voraussetzungen für die Beobachtung und Kontrolle des
 Arbeitsmarkts.
 Art. 3
+
 Staatsrat
+
 1 Der Staatsrat, der seine Befugnisse durch die Volkswirtschaftsdirektion
+
 (die Direktion) ausübt, hat die Oberaufsicht über die Ausführung dieser
 Verordnung.
 2 Er erlässt bei Bedarf Normalarbeitsverträge gemäss Bundesgesetzgebung.
 3 Er erlässt bei Bedarf weitere Vollzugsbestimmungen.
 Art. 4
+
 Amt für den Arbeitsmarkt
-1 Das Amt für den Arbeitsmarkt (das Amt) ist für die Ausführung der
+
+1
+
+Das Amt für den Arbeitsmarkt (das Amt) ist für die Ausführung der
 Bundesgesetzgebung über die entsandten Arbeitnehmerinnen und
 Arbeitnehmer sowie der übrigen flankierenden Massnahmen zuständig.
 2 Es hat namentlich folgende Befugnisse:
@@ -78,16 +86,21 @@ gemäss Artikel 360b Abs. 5 OR.
 d) Es erfüllt alle anderen Aufgaben, die nicht ausdrücklich einer anderen,
 durch diese Verordnung bezeichneten Behörde übertragen werden.
 Art. 5
+
 Amt für Bevölkerung und Migration
+
 1 Das Amt für Bevölkerung und Migration ist für das Meldeverfahren im
+
 Sinne der Bundesgesetzgebung zuständig.
-2 Es empfängt insbesondere alle Meldungen, die nicht direkt dem
+Es empfängt insbesondere alle Meldungen, die nicht direkt dem
 Staatssekretariat für Wirtschaft (seco) oder dem Bundesamt für
 Zuwanderung, Integration und Auswanderung (imes) elektronisch
 zugestellt werden.
 3 Es informiert die tripartite Kommission innert zwei Tagen über jede
 Meldung, die ihm zugestellt wird, und registriert die vollständige Meldung
 unverzüglich im Zentralen Ausländerregister.
+2
+
 2
 
 Freier Personenverkehr, flankierende Massnahmen – V
@@ -108,9 +121,12 @@ des Arbeitsmarkts.
 4 Bei Bedarf kann die Kommission bestimmte Aufgaben an Dritte
 vergeben.
 Art. 7
+
 b) Zusammensetzung
+
 1 Die Kommission setzt sich aus fünfzehn Mitgliedern zusammen.
 2 Sie wird von einem Mitglied der Direktion präsidiert und setzt sich ferner
+
 aus fünf Vertreterinnen und Vertretern der Arbeitgeberverbände, fünf
 Vertreterinnen und Vertretern der Arbeitnehmerverbände sowie vier
 Vertreterinnen und Vertretern des Staats zusammen.
@@ -118,32 +134,46 @@ Vertreterinnen und Vertretern des Staats zusammen.
 Sozialpartner und der Direktion bezeichnet.
 4 Das Sekretariat der Kommission wird vom Amt geführt.
 Art. 8
+
 c) Sitzungen
-1 Die Kommission wird von der vorsitzenden Person mindestens einmal
-pro Halbjahr einberufen, und sooft sie es für nötig erachtet.
+
+1 Die Kommission wird von der vorsitzenden Person mindestens einmal pro
+
+Halbjahr einberufen, und sooft sie es für nötig erachtet.
 2 Die vorsitzende Person kann die Kommission auch auf Verlangen eines
+
 Kommissionsmitglieds einberufen.
-3 Die Kommission kann je nach Traktanden weitere Personen zu den
+Die Kommission kann je nach Traktanden weitere Personen zu den
 Sitzungen einladen.
+
+3
+
 Art. 9
+
 d) Beschlüsse
+
 1 Die Beschlüsse werden in einem Protokoll festgehalten.
 2 Jedes Mitglied der Kommission verfügt über eine Stimme.
 3 Die Kommission ist nur verhandlungsfähig, wenn mindestens die Hälfte
+
 der Mitglieder anwesend ist.
 4 Sie trifft ihre Beschlüsse mit der Mehrheit der anwesenden Mitglieder.
+
 Bei Stimmengleichheit hat die vorsitzende Person den Stichentscheid.
 
 3
 
 Freier Personenverkehr, flankierende Massnahmen – V
 
+Art. 10
+
 866.0.31
 
-Art. 10
 e) Aufgaben
+
 1 Die Kommission erfüllt ihre Aufgaben gemäss der Bundesgesetzgebung.
 2 Sie muss ferner:
+
 a) die Mitglieder des Exekutivbüros bezeichnen, die Funktionsweise des
 Exekutivbüros und des Organs zur Beobachtung des Arbeitsmarkts
 festlegen und überwachen;
@@ -158,8 +188,8 @@ e) mit Unterstützung von Inspektorinnen und Inspektoren die Einhaltung
 der durch Normalarbeitsverträge erlassenen Mindestlöhne gemäss
 Artikel 7 Abs. 1 Bst. b EntsG kontrollieren;
 f) relevante Informationen über die üblichen Löhne in bestimmten
-Branchen und Berufskategorien aufstellen und namentlich im
-Amtsblatt regelmässig veröffentlichen;
+Branchen und Berufskategorien aufstellen und namentlich im Amtsblatt
+regelmässig veröffentlichen;
 g) einen jährlichen Tätigkeitsbericht zuhanden der Direktion für Arbeit
 des Staatssekretariats für Wirtschaft (seco) verfassen.
 Art. 11
@@ -172,32 +202,44 @@ vertreten.
 2 Die vorsitzende Person, die eine Vertreterin oder ein Vertreter des Staats
 sein muss, und die Mitglieder werden von der Kommission bezeichnet.
 Art. 12
+
 b) Einberufung
+
 1 Das Büro wird von der vorsitzenden Person mindestens einmal alle zwei
+
 Monate einberufen, und sooft sie es für nötig erachtet.
-2 Die vorsitzende Person kann das Büro auch auf Verlangen eines
-Mitglieds des Büros einberufen.
+2 Die vorsitzende Person kann das Büro auch auf Verlangen eines Mitglieds
+
+des Büros einberufen.
 3 Das Büro kann je nach Traktanden weitere Personen zu den Sitzungen
+
 einladen.
 
 4
 
 Freier Personenverkehr, flankierende Massnahmen – V
 
+Art. 13
+
 866.0.31
 
-Art. 13
 c) Beschlüsse
+
 1 Die Beschlüsse werden in einem Protokoll festgehalten.
 2 Jedes Mitglied des Büros verfügt über eine Stimme.
-3 Das Büro ist nur verhandlungsfähig, wenn mindestens die Hälfte der
+3
+
+Das Büro ist nur verhandlungsfähig, wenn mindestens die Hälfte der
 Mitglieder anwesend ist.
 4 Es trifft seine Beschlüsse mit der Mehrheit der anwesenden Mitglieder.
 Bei Stimmengleichheit hat die vorsitzende Person den Stichentscheid.
 Art. 14
+
 d) Aufgaben
+
 1 Die Aufgaben des Büros werden von der Kommission festgelegt.
 2 Es muss namentlich:
+
 a) die vom Organ zur Beobachtung des Arbeitsmarkts gelieferten Daten
 beurteilen;
 b) die für die Bestimmung der üblichen Löhne erforderlichen
@@ -210,28 +252,35 @@ e) die Einhaltung der festgelegten Mindestlöhne kontrollieren;
 f) die Missbrauchs- oder Verstossrisiken prüfen;
 g) einen jährlichen Bericht zuhanden der Kommission verfassen.
 Art. 15
+
 Organ zur Beobachtung des Arbeitsmarkts
+
 1 Das Organ zur Beobachtung des Arbeitsmarkts (das Beobachtungsorgan)
+
 steht der Kommission zur Verfügung, die seine Arbeitsweise und die
 Befugnisse festlegt.
 2 Das Beobachtungsorgan stützt sich namentlich auf die Schweizerische
 Lohnstrukturerhebung und deren Ausweitung auf den Kanton Freiburg
 sowie auf ein statistisches System zur Evaluation der üblichen Löhne.
 Art. 16
+
 Amtsgeheimnis und Datenschutz
+
 Personen, die beim Vollzug dieser Verordnung mitwirken, sind
 verpflichtet, über Informationen, die ihnen in Ausübung ihrer Funktion zur
-Kenntnis gelangen, gegenüber Dritten Stillschweigen zu bewahren. Sie
-sind ebenfalls verpflichtet, die Gesetzgebung über den Datenschutz zu
-befolgen.
+Kenntnis gelangen, gegenüber Dritten Stillschweigen zu bewahren. Sie sind
+ebenfalls verpflichtet, die Gesetzgebung über den Datenschutz zu befolgen.
+
 5
 
 Freier Personenverkehr, flankierende Massnahmen – V
 
+Art. 17
+
 866.0.31
 
-Art. 17
 Finanzierung
+
 1 Die Kommission und ihr Sekretariat werden vom Kanton finanziert.
 2 Die Sozialpartner, die Vertragspartei eines vom Staatsrat für allgemein
 verbindlich erklärten Gesamtarbeitsvertrages (GAV) sind, haben Anspruch
@@ -240,8 +289,11 @@ Vollzug der Gesetzgebung zusätzlich zum üblichen Vollzug des GAV
 entstehen.
 3 Der Kanton stellt die nötigen finanziellen Mittel für den Vollzug dieser
 Verordnung bereit.
+
 Art. 18
+
 Rechtsmittel
+
 Verfügungen, die in Anwendung dieser Verordnung erlassen werden,
 können
 mit
@@ -254,8 +306,8 @@ die
 Verwaltungsrechtspflege angefochten werden.
 Art. 19
 Strafverfolgung
-Strafbare Handlungen gemäss der Bundesgesetzgebung werden nach der
-Strafprozessordnung verfolgt und beurteilt.
+Strafbare Handlungen gemäss der Bundesgesetzgebung werden nach dem
+Justizgesetz verfolgt und beurteilt.
 Art. 20
 Inkrafttreten
 Diese Verordnung wird rückwirkend auf den 1. Juni 2004 in Kraft gesetzt.
