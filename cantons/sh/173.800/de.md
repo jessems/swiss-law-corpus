@@ -3,249 +3,180 @@ jurisdiction: "SH"
 number: "173.800"
 title: "Gesetz über das Anwaltswesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/72576/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/173.800/versions/1733/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14362"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.800
 
-Gesetz
-betreffend das Anwaltswesen
-vom 17. Mai 2004
+Gesetz<br>über das Anwaltswesen \*
 
-Der Kantonsrat Schaffhausen
-beschliesst als Gesetz:
+Vom 17.05.2004 (Stand 01.01.2011)
 
-I.
+Der Kantonsrat Schaffhausen,
 
-Gegenstand und Grundlagen
+beschliesst:
 
-Art. 1
-1
-Gegenstand
-Dieses Gesetz findet Anwendung auf
-und Geltungsa) Personen, welche das Anwaltspatent erlangen wollen;
-bereich
-b) Personen, welche gewerbsmässig Parteien vor den Gerichten
-des Kantons Schaffhausen vertreten oder vertreten wollen.
-2
-Es vollzieht die Bestimmungen des Bundesgesetzes über die
-Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000.
-Art. 2
-Zur gewerbsmässigen Vertretung vor den Schaffhauser Gerichten Gewerbsist berechtigt, wer im kantonalen Anwaltsregister eingetragen ist mässige
-Vertretung
-oder Freizügigkeit nach Bundesrecht geniesst.
-a) Grundsatz
-Art. 3
-1
-b) Ausnahmen
-Zur Prozessvertretung sind im Weiteren befugt:
-a) Amtsvormundinnen und Amtsvormünder im Bereich ihrer Berufsaufgabe;
-b) Berufs- und Arbeitersekretärinnen und -sekretäre sowie Personen in ähnlicher Stellung zur Vertretung von Unselbstständigerwerbenden in Zivilstreitigkeiten aus Arbeitsrecht, Mietverhältnissen betreffend Wohnraum sowie in Sozialversicherungsstreitigkeiten;
+# 1 Gegenstand und Grundlagen
 
-Amtsblatt 2004, S. 717.
-Schaffhauser Rechtsbuch 1997
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1/2005
+<sup>1</sup> Dieses Gesetz regelt den Erwerb und den Verlust des Anwaltspatents sowie die anwaltliche Prozessvertretung. \*
 
-1
+<sup>2</sup> Es vollzieht die Bestimmungen des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000.
 
-173.800
+###### Art. 2 Gewerbsmässige Vertretung: Grundsatz
 
-G betreffend das Anwaltswesen
+<sup>1</sup> Zur gewerbsmässigen Vertretung vor den Schaffhauser Gerichten ist berechtigt, wer im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit nach Bundesrecht geniesst.
 
-c) Treuhänderinnen und Treuhänder in Steuersachen, Streitigkeiten über die Leistung von Beiträgen an die Sozialversicherung
-und summarischen Verfahren betreffend Betreibungssachen.
-d) Verwalterinnen oder Verwalter von Liegenschaften zur Vertretung von Vermieterinnen oder Vermietern bzw. Verpächterinnen
-oder Verpächtern in Miet- oder Pachtsachen.
-2
-Das Gericht kann in diesen Fällen Personen von der Vertretung
-ausschliessen, wenn es zur gehörigen Wahrung der Interessen der
-Partei erforderlich erscheint.
+###### Art. 3 \* …
 
-Anwaltspatent
+###### Art. 4 Anwaltspatent
 
-Anwaltsexamen
-a) Zulassung
+<sup>1</sup> Die Aufsichtsbehörde erteilt das Anwaltspatent Personen, welche das Anwaltsexamen des Kantons Schaffhausen bestanden haben.
 
-b) Inhalt
+###### Art. 5 Anwaltsexamen: Zulassung
 
-Substitution
+<sup>1</sup> Zum Anwaltsexamen wird zugelassen, wer die fachlichen und persönlichen Voraussetzungen nach Bundesrecht für den Eintrag in das kantonale Register erfüllt, mit Ausnahme der unabhängigen Berufsausübung.
 
-2
+<sup>2</sup> Das Examen kann zweimal wiederholt werden.
 
-Art. 4
-Die Aufsichtsbehörde erteilt das Anwaltspatent Personen, welche
-das Anwaltsexamen des Kantons Schaffhausen bestanden haben.
-Art. 5
-1
-Zum Anwaltsexamen wird zugelassen, wer die fachlichen und
-persönlichen Voraussetzungen nach Bundesrecht für den Eintrag
-in das kantonale Register erfüllt, mit Ausnahme der unabhängigen
-Berufsausübung.
-2
-Das Examen kann zweimal wiederholt werden.
-3
-Das Obergericht kann die Zulassungsvoraussetzungen, insbesondere bezüglich des erforderlichen Praktikums, näher umschreiben und für Wiederholungsprüfungen eine Wartefrist einführen.
-Art. 6
-1
-Durch das Anwaltsexamen muss sich die Bewerberin oder der
-Bewerber über die für den Anwaltsberuf erforderlichen theoretischen und praktischen Kenntnisse ausweisen.
-2
-Das Examen besteht aus einem schriftlichen und einem mündlichen Teil. Es ist praxisbezogen auf das Bundesrecht und das
-Recht des Kantons Schaffhausen auszurichten.
-3
-Das Obergericht erlässt auf Antrag der Aufsichtsbehörde das Prüfungsreglement.
-Art. 7
-Die Aufsichtsbehörde kann Bewerberinnen und Bewerbern, welche zu Ausbildungszwecken im Büro einer im Kanton Schaffhausen praktizierenden, registrierten Anwältin oder eines Anwalts tätig
-sind, die Prozessvertretung gestatten.
+<sup>3</sup> Das Obergericht kann die Zulassungsvoraussetzungen, insbesondere bezüglich des erforderlichen Praktikums, näher umschreiben und für Wiederholungsprüfungen eine Wartefrist einführen.
 
-1
+###### Art. 6 Anwaltsexamen: Inhalt
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Durch das Anwaltsexamen muss sich die Bewerberin oder der Bewerber über die für den Anwaltsberuf erforderlichen theoretischen und praktischen Kenntnisse ausweisen.
 
-173.800
+<sup>2</sup> Das Examen besteht aus einem schriftlichen und einem mündlichen Teil. Es ist praxisbezogen auf das Bundesrecht und das Recht des Kantons Schaffhausen auszurichten.
 
-G betreffend das Anwaltswesen
-2
+<sup>3</sup> Das Obergericht erlässt auf Antrag der Aufsichtsbehörde das Prüfungsreglement.
 
-Die Bewilligung wird erteilt, sofern die bundesrechtlichen Voraussetzungen für den Eintrag in das kantonale Register erfüllt sind,
-vorbehältlich des Praktikums und des Examens.
-3
-Sie wird auf höchstens zwei Jahre befristet und kann in begründeten Fällen einmal um weitere zwei Jahre verlängert werden.
-4
-Die substituierte Person untersteht der Aufsicht nach diesem Gesetz. Ihre Prozesshandlungen können der Anwältin oder dem Anwalt zugerechnet werden.
+###### Art. 6a \* Verlust des Anwaltspatents
 
-II.
+<sup>1</sup> Die Aufsichtsbehörde entzieht der Inhaberin oder dem Inhaber das Anwaltspatent, wenn sie oder er nicht mehr handlungsfähig oder vertrauenswürdig ist und der Schutz der Rechtsuchenden und der Rechtspflege nicht anders gewährleistet werden kann.
 
-Aufsicht und Verfahren
+<sup>2</sup> Die Inhaberin oder der Inhaber des Anwaltspatents kann gegenüber der Aufsichtsbehörde schriftlich den Verzicht auf das Anwaltspatent erklären.
 
-Art. 8
-1
-Das Obergericht ernennt eine seiner Aufsicht unterstehende Auf- Aufsichtssichtsbehörde aus drei Mitgliedern, drei Ersatzleuten sowie der behörde
-a) Bestellung
-Sekretärin oder dem Sekretär und deren Stellvertretung.
-und Konsti2
-In der Aufsichtsbehörde sind Gerichte und Anwaltschaft vertreten. tuierung
-3
-Die Aufsichtsbehörde konstituiert sich selbst.
-Art. 9
-b) Aufgaben
-Die Aufsichtsbehörde
-a) führt das kantonale Register und die Anwaltsliste;
-b) entscheidet über die Zulassung zum Anwaltsexamen, führt dieses durch und erteilt das Anwaltspatent;
-c) entscheidet über die Zulassung zur Eignungsprüfung und zum
-Gespräch zur Prüfung der beruflichen Fähigkeiten und führt diese durch;
-d) übt die Aufsicht über die Anwältinnen und Anwälte aus;
-e) entscheidet über Gesuche um Entbindung der Anwältinnen und
-Anwälte vom Berufsgeheimnis;
-f) besorgt allfällige weitere durch das Bundesrecht dem Kanton
-zugewiesene Aufgaben.
-2
-Sie kann untergeordnete Geschäfte an das Präsidium, einzelne
-Mitglieder oder das Sekretariat delegieren.
-1
+###### Art. 6b \* Wiedererteilung des Anwaltspatents
 
-Art. 10
-Die Aufsichtsbehörde leitet von Amtes wegen oder auf Anzeige Disziplinarverhin das Disziplinarverfahren ein. In Bagatellfällen kann sie von der fahren
-Eröffnung eines Verfahrens absehen.
-2
-Die betroffene Person ist anzuhören und über den Entscheid zu
-orientieren.
-1
+<sup>1</sup> Die Aufsichtsbehörde kann das Anwaltspatent wiedererteilen, wenn die Voraussetzungen für dessen Verlust nicht mehr bestehen und der Schutz der Rechtsuchenden und der Rechtspflege es zulässt. War die Inhaberin oder der Inhaber beim Verlust des Anwaltspatents nicht vertrauenswürdig, kann das Anwaltspatent frühestens nach fünf Jahren wiedererteilt werden.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die Wiedererteilung ist ausgeschlossen, solange ein strafrechtliches Berufsverbot dauert.
 
-1/2005
+<sup>3</sup> Die Aufsichtsbehörde kann die vollständige oder teilweise Wiederholung der Anwaltsprüfung anordnen.
 
-3
+###### Art. 7 Substitution
 
-173.800
+<sup>1</sup> Die Aufsichtsbehörde kann Bewerberinnen und Bewerbern, welche zu Ausbildungszwecken im Büro einer im Kanton Schaffhausen praktizierenden, registrierten Anwältin oder eines Anwalts tätig sind, die Prozessvertretung gestatten.
 
-G betreffend das Anwaltswesen
-3
+<sup>2</sup> Die Bewilligung wird erteilt, sofern die bundesrechtlichen Voraussetzungen für den Eintrag in das kantonale Register erfüllt sind, vorbehältlich des Praktikums und des Examens.
 
-Die Bestimmungen der Strafprozessordnung über die Beweismittel und die Kosten- und Entschädigungsfolgen sind sinngemäss
-anwendbar.
+<sup>3</sup> Sie wird auf höchstens zwei Jahre befristet und kann in begründeten Fällen einmal um weitere zwei Jahre verlängert werden.
 
-Rechtsschutz
+<sup>4</sup> Die substituierte Person untersteht der Aufsicht nach diesem Gesetz. Ihre Prozesshandlungen können der Anwältin oder dem Anwalt zugerechnet werden.
 
-Verfahrenskosten
+###### Art. 7a \* Veröffentlichung
 
-Kosten und
-Entschädigung
-der Aufsichtsbehörde
+<sup>1</sup> Der Erwerb und der Verlust des Anwaltspatents sowie die Bewilligung der Substitution werden im Amtsblatt für den Kanton Schaffhausen veröffentlicht.
 
-Art. 11
-Die Entscheide der Aufsichtsbehörde können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
-Art. 12
-Die Aufsichtsbehörde erhebt für ihre Amtshandlungen Kosten.
-Diese bestehen aus den Gebühren für die amtliche Tätigkeit und
-allfälligen Barauslagen.
-2
-Wer das Verfahren veranlasst, hat die Kosten zu tragen. Besondere Regelungen bleiben vorbehalten.
-3
-Die Gebühren betragen Fr. 300.-- bis Fr. 5'000.--. Das Obergericht
-erlässt einen Gebührentarif.
-1
+# 2 Aufsicht und Verfahren
 
-Art. 13
-1
-Der Kanton trägt die aus der Tätigkeit der Aufsichtsbehörde erwachsenden Kosten.
-2
-Das Obergericht setzt die Entschädigungen an die Mitglieder der
-Aufsichtsbehörde sowie an die Sekretärin oder den Sekretär fest.
+###### Art. 8 \* Konstituierung der Aufsichtsbehörde
 
-III.
+<sup>1</sup> Die Konstituierung der Aufsichtsbehörde wird im Justizgesetz[^1] geregelt.
 
-Übergangs- und Schlussbestimmungen
+###### Art. 9 \* Verfahren
 
-Art. 14
-Ausführungsbestimmungen
+<sup>1</sup> Das Verfahren vor der Aufsichtsbehörde richtet sich unter Vorbehalt der folgenden Bestimmungen sinngemäss nach Art. 35 ff. des Verwaltungsrechtspflegegesetzes[^2].
 
-Das Obergericht erlässt die notwendigen Ausführungsbestimmungen.
+###### Art. 10 Disziplinar- und Patententzugsverfahren \*
 
-Bisherige
-Fähigkeitsausweise
+<sup>1</sup> Die Aufsichtsbehörde leitet von Amts wegen oder auf Anzeige hin das Disziplinar- oder das Patententzugsverfahren ein. In Bagatellfällen kann sie von der Eröffnung eines Verfahrens absehen. \*
 
-Art. 15
-1
-Die nach altem Recht erteilten Fähigkeitsausweise bleiben gültig.
-2
-Für die Prozessvertretung haben sich die Inhaberinnen und Inhaber der nach altem Recht erteilten Fähigkeitsausweise innert sechs
-Monaten in das kantonale Register eintragen zu lassen.
+<sup>2</sup> Die betroffene Person ist anzuhören und über den Entscheid zu orientieren.
 
-In-Kraft-Treten
+<sup>3</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^3] über die Beweismittel und die Kosten- und Entschädigungsfolgen sind sinngemäss anwendbar. \*
 
-4
+###### Art. 11 Rechtsschutz
 
-Art. 16
-Dieses Gesetz untersteht dem Referendum. Es steht zudem unter
-dem Vorbehalt, dass das Volk der Revision von Art. 78 Abs. 3 der
-Kantonsverfassung vom 17. Juni 2002 zustimmt.
-2
-Dieses Gesetz tritt mit der Revision von Art. 78 Abs. 3 der Kantonsverfassung in Kraft 1) .
-1
+<sup>1</sup> Die Entscheide der Aufsichtsbehörde können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 12 Verfahrenskosten
 
-173.800
+<sup>1</sup> Die Aufsichtsbehörde erhebt für ihre Amtshandlungen Kosten. Diese bestehen aus den Gebühren für die amtliche Tätigkeit und allfälligen Barauslagen.
 
-G betreffend das Anwaltswesen
-3
+<sup>2</sup> Wer das Verfahren veranlasst, hat die Kosten zu tragen. Besondere Regelungen bleiben vorbehalten.
 
-Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-3
-Es ersetzt das Dekret betreffend das Anwaltswesen vom 17. Dezember 2001.
+<sup>3</sup> Die Gebühren betragen Fr. 300.00 bis Fr. 5'000.00. Das Obergericht erlässt einen Gebührentarif.
 
-Fussnoten:
-1) In Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1798).
-2) Amtsblatt 2004, S. 717.
+###### Art. 13 Kosten und Entschädigung der Aufsichtsbehörde
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Der Kanton trägt die aus der Tätigkeit der Aufsichtsbehörde erwachsenden Kosten.
 
-1/2005
+<sup>2</sup> Das Obergericht setzt die Entschädigungen an die Mitglieder der Aufsichtsbehörde sowie an die Sekretärin oder den Sekretär fest.
 
-5
+# 3 Übergangs- und Schlussbestimmungen
+
+###### Art. 14 Ausführungsbestimmungen
+
+<sup>1</sup> Das Obergericht erlässt die notwendigen Ausführungsbestimmungen.
+
+###### Art. 15 Bisherige Fähigkeitsausweise
+
+<sup>1</sup> Die nach altem Recht erteilten Fähigkeitsausweise bleiben gültig.
+
+<sup>2</sup> Für die Prozessvertretung haben sich die Inhaberinnen und Inhaber der nach altem Recht erteilten Fähigkeitsausweise innert sechs Monaten in das kantonale Register eintragen zu lassen.
+
+###### Art. 16 In-Kraft-Treten
+
+<sup>1</sup> Dieses Gesetz untersteht dem Referendum. Es steht zudem unter dem Vorbehalt, dass das Volk der Revision von Art. 78 Abs. 3 der Kantonsverfassung vom 17. Juni 2002 zustimmt.
+
+<sup>2</sup> Dieses Gesetz tritt mit der Revision von Art. 78 Abs. 3 der Kantonsverfassung in Kraft[^4].
+
+<sup>3</sup> Es ist im Amtsblatt zu veröffentlichen[^5] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>4</sup> Es ersetzt das Dekret betreffend das Anwaltswesen vom 17. Dezember 2001.
+
+Abl. 2004, S. 717
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.05.2004 | 01.01.2005 | Erlass | Erstfassung | Abl. 2004, S. 717 |
+| 09.11.2009 | 01.01.2011 | Erlasstitel | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 1 Abs. 1 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 3 | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 6a | eingefügt | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 6b | eingefügt | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 7a | eingefügt | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 8 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 9 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 10 | Titel geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 10 Abs. 1 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 10 Abs. 3 | geändert | Abl. 2010, S. 546, S. 549 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.05.2004 | 01.01.2005 | Erstfassung | Abl. 2004, S. 717 |
+| Erlasstitel | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 1 Abs. 1 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 3 | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| Art. 6a | 09.11.2009 | 01.01.2011 | eingefügt | Abl. 2010, S. 546, S. 549 |
+| Art. 6b | 09.11.2009 | 01.01.2011 | eingefügt | Abl. 2010, S. 546, S. 549 |
+| Art. 7a | 09.11.2009 | 01.01.2011 | eingefügt | Abl. 2010, S. 546, S. 549 |
+| Art. 8 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 9 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 10 | 09.11.2009 | 01.01.2011 | Titel geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 10 Abs. 1 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 10 Abs. 3 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+
+[^1]: SHR 173.200.
+[^2]: SHR 172.200.
+[^3]: SR 312.0.
+[^4]: In Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1798).
+[^5]: Amtsblatt 2004, S. 717.
