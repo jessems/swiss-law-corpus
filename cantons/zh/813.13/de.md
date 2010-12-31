@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.13"
 title: "Patientinnen- und Patientengesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/129545/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23053"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ heitswesen zuständige Direktion des Regierungsrates.
 § 4. Die Behandlung richtet sich nach den anerkannten Regeln Behandlungsgrundsätze
 der Berufsausübung.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -62,7 +62,7 @@ Institution behandelt, so werden Streitigkeiten über Rechte und Pflichten nach 
 3 Vorbehalten bleibt das besondere Verfahren bei der Anordnung
 von Zwangsmassnahmen.
 4 Gegen Entscheide der Kantonalen Ethikkommission kann Rekurs
-an den Regierungsrat erhoben werden.10
+an den Regierungsrat erhoben werden.11
 
 2. Abschnitt: Behandlungsverhältnis im Allgemeinen
 A. Aufnahme, Verlegung und Entlassung
@@ -71,7 +71,7 @@ Aufnahme
 § 6. 1 Über die Aufnahme von Patientinnen und Patienten entscheiden die Institutionen gemäss ihrem Leistungs- und Versorgungsauftrag. Dabei berücksichtigen sie die Beurteilung der einweisenden
 Ärztinnen und Ärzte.
 2 Vorbehalten bleiben die Aufnahme- und Beistandspflichten
-gemäss Gesundheitsgesetz5.
+gemäss Gesundheitsgesetz6.
 
 Eintrittsorientierung
 
@@ -132,7 +132,7 @@ Patienten bedarf der Zustimmung ihrer gesetzlichen Vertretung. Fehlt
 eine gesetzliche Vertretung, braucht es die Zustimmung der nachbetreuenden Bezugsperson. Ist die Nachbetreuung nicht gewährleistet, können sich die Ärztinnen und Ärzte zwecks allfälliger Anordnung
 vormundschaftlicher Massnahmen an die Vormundschaftsbehörden
 wenden.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -172,7 +172,7 @@ dürfen nur mit deren Einverständnis erteilt werden.
 vorbehandelnde Ärztin oder den vorbehandelnden Arzt wird vermutet, ausser die Patientin oder der Patient äussert sich dagegen.
 3 Informationen aufgrund besonderer gesetzlicher Meldepflichten
 und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis
-gemäss Art. 320 und 321 StGB6 bleiben vorbehalten.
+gemäss Art. 320 und 321 StGB7 bleiben vorbehalten.
 
 Vor- und Nachbehandlung
 
@@ -210,12 +210,12 @@ Akteneinsicht kann mit Rücksicht auf schutzwürdige Interessen Dritter eingesch
 2 Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten
 oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder
 einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320
-und 321 StGB6 gewährt werden.
+und 321 StGB7 gewährt werden.
 3 Das Verfahren richtet sich nach der Datenschutzgesetzgebung4.
 4 Für die Abgabe von Kopien aus Patientendokumentationen wird
 eine kostendeckende Gebühr verlangt.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -250,10 +250,10 @@ Unabhängige
 Instanz für
 Transplantationen
 
-§ 21 a.8 1 Unabhängige Instanz für die Zustimmung zur Entnahme
+§ 21 a.9 1 Unabhängige Instanz für die Zustimmung zur Entnahme
 regenerierbarer Gewebe oder Zellen urteilsunfähiger oder unmündiger Personen gemäss Art. 13 Abs. 2 lit. i des Transplantationsgesetzes
-vom 8. Oktober 20047 ist die Kantonale Ethikkommission.
-2 . . .11
+vom 8. Oktober 20048 ist die Kantonale Ethikkommission.
+2 . . .12
 
 Ausdehnung
 von operativen
@@ -311,7 +311,7 @@ sind die verantwortlichen Ärztinnen und Ärzte sowie in Notsituatio- Rechtsschu
 nen bis zum Eintreffen der verantwortlichen Ärztinnen und Ärzte das
 zuständige Fachpersonal.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -322,10 +322,8 @@ Patientinnen- und Patientengesetz
 2 Die Patientinnen und Patienten werden über die Gründe der Anordnung unterrichtet und darauf aufmerksam gemacht, dass sie das
 Gericht anrufen können.
 3 Die Beschreibung und der Ablauf der Zwangsmassnahmen werden separat dokumentiert und in die Patientendokumentation aufgenommen.
-4 Gegen die Anordnung von Zwangsmassnahmen können die
-Patientinnen und Patienten sowie ihre Bezugspersonen innert zehn
-Tagen gerichtliche Beurteilung beim Einzelrichteramt verlangen. Für
-das Verfahren sind die Bestimmungen betreffend fürsorgerische Freiheitsentziehung analog anwendbar.
+4 Gegen die Anordnung von Zwangsmassnahmen können die Patientinnen und Patienten sowie ihre Bezugspersonen innert zehn Tagen gerichtliche Beurteilung beim Einzelgericht gemäss § 30 GOG5
+verlangen. Für das Verfahren sind die Bestimmungen betreffend fürsorgerische Freiheitsentziehung analog anwendbar.13
 
 B. Lehrveranstaltungen und Forschung
 Lehrveranstaltungen
@@ -392,7 +390,7 @@ Obduktion erfolgen
 a. mit Einwilligung der gesetzlichen Vertretung, wenn die verstorbene Person unmündig oder entmündigt war,
 b. mit Einwilligung der Bezugspersonen in den übrigen Fällen.
 3 Sind weder Bezugspersonen noch gesetzliche Vertretung vorhanden oder erreichbar, ist die Obduktion unzulässig.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 9
 
@@ -407,7 +405,7 @@ Verdacht auf eine Krankheit, die eine Gefahr für die Allgemeinheit
 darstellt.
 5 Die gesetzliche Vertretung und die Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
 
-§ 33.9
+§ 33.10
 
 4. Abschnitt: Schlussbestimmungen
 Aufhebung bisherigen Rechts
@@ -422,17 +420,21 @@ OS 59, 180.
 In Kraft seit 1. Januar 2005 (OS 59, 360).
 3 ABl 2002, 273.
 4 LS 170.4, LS 170.41.
-5 LS 810.1.
-6 SR 311.0.
-7 SR 810.21.
-8 Eingefügt durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft
+5 LS 211.1.
+6 LS 810.1.
+7 SR 311.0.
+8 SR 810.21.
+9 Eingefügt durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft
 seit 1. Juli 2008.
-9 Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft
+10 Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft
 seit 1. Juli 2008.
-10 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+11 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-11 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+12 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+13 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 10
