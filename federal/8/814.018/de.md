@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organischen Verbindungen
 814.018
 
 (VOCV)
-vom 12. November 1997 (Stand am 1. Januar 2009)
+vom 12. November 1997 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a und 35c des Umweltschutzgesetzes
@@ -304,10 +304,8 @@ den, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum
 Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der
 Oberzolldirektion eine Abgabedeklaration bis zum 15. Tag des Monats einreichen,
 der auf die Entstehung der Abgabeforderung folgt.13
-2 Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzu-
-
-bezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von
-sechs Monaten nach Abschluss des Geschäftsjahres einreichen.
+2 Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzubezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von sechs
+Monaten nach Abschluss des Geschäftsjahres einreichen.
 3 Die Deklaration enthält Angaben über Art und Menge der in Verkehr gebrachten
 
 oder verwendeten VOC. Sie erfolgt auf einem amtlichen Formular. Die Oberzolldirektion kann andere Formen zulassen.
@@ -548,7 +546,7 @@ Aufgehoben durch Ziff. I der V vom 2. April 2008, mit Wirkung seit 1. Juni 2008
 (AS 2008 1765).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 SR 631.0
 Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Juni 2008
 (AS 2008 1765)
@@ -609,18 +607,21 @@ ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 melden die Anzahl Personen, welche die Voraussetzungen nach Absatz 4
 erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für Gesundheit.
 
-6 Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Vertei-
+6 Der Abgabeertrag wird den Versicherern jeweils bis zum 31. Mai des Verteilungs-
 
-lungsjahres anteilsmässig ausgerichtet.
+jahres anteilsmässig ausgerichtet.31
 
 28
 29
 30
+31
 
 Fassung gemäss Ziff. I der V von 2. April 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 1765).
 SR 832.10
 SR 833.1
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 2175).
 
 9
 
@@ -644,9 +645,9 @@ Art. 25
 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
 1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.31
+2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.32
 
-31
+32
 
 10
 
@@ -655,18 +656,18 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
 814.018
-Anhang 132
+Anhang 133
 (Art. 2 Bst. a)
 
 Stoff-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.33
+Zolltarif-Nr.34
 
 2914.1100
 2707.5090
 2707.1090 + 2902.2090
 ex 2909.1999
-34
+35
 
 ex 2909.1999
 2711.1390 + ex 2901.1019
@@ -686,10 +687,10 @@ ex 2914.2200
 ex 2902.9099 + ex 3805.9000
 2903.1200
 
-32
 33
-*
 34
+*
+35
 
 Stoff(e)/Stoffgruppe(n)
 
@@ -1009,12 +1010,12 @@ Fraktionen bis 240 °C.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 235
+Anhang 236
 (Art. 2 Bst. b)
 
 Produkte-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.36
+Zolltarif-Nr.37
 
 Produkt(e)/Produktegruppe(n)
 
@@ -1056,7 +1057,7 @@ Synthetische organische Gerbstoffe; anorganische Gerbstoffe; Gerbstoffzubereitun
 – synthetische organische Gerbstoffe
 – andere
 
-37
+38
 
 1000
 2000
@@ -1078,9 +1079,9 @@ ex 2209. 0000
 3202.
 1000
 9000
-35
 36
 37
+38
 
 14
 

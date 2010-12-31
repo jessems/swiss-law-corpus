@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la taxe d’incitation sur les composés organiques volatils
 (OCOV)
-du 12 novembre 1997 (Etat le 1er janvier 2009)
+du 12 novembre 1997 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 35a et 35c de la loi fédérale du 7 octobre 19831 sur la protection
@@ -513,8 +513,7 @@ uniquement:
 
 a.
 
-du styrène, lorsqu’elles attestent qu’elles utilisent au moins une tonne de
-cette substance par an; ou
+du styrène, lorsqu’elles attestent qu’elles utilisent au moins une tonne de cette substance par an; ou
 
 b.
 
@@ -571,7 +570,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1e
 Abrogé par le ch. I de l’O du 2 avril 2008, avec effet au 1er juin 2008 (RO 2008 1765).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 Introduit par le ch. 43 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
-depuis le 1er mai 2007 (RS 631.01).
+depuis le 1er mai 2007 (RO 2007 1469).
 RS 631.0
 
 Taxe d’incitation sur les composés organiques volatils
@@ -655,12 +654,11 @@ RS 833.1
 
 Protection de l’équilibre écologique
 
-5 Ils informent l’Office fédéral de la santé publique, avant le 20 mars de l’année de
+5 Ils informent l’Office fédéral de la santé publique du nombre de personnes rem-
 
-redistribution, du nombre de personnes remplissant les conditions fixées à l’al. 4.
-6 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
-
-30 avril de l’année de redistribution.
+plissant les conditions fixées à l’al. 4, au plus tard le 20 mars de l’année de redistribution.32
+6 Le produit de la taxe est versé proportionnellement aux assureurs, au plus tard le
+31 mai de l’année de redistribution. 33
 7 Les assureurs sont indemnisés de leurs dépenses par les intérêts dont ils bénéficient
 
 du fait du versement anticipé de leur part du produit de la taxe.
@@ -681,29 +679,35 @@ Art. 25
 Entrée en vigueur et première perception de la taxe d’incitation
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.32
+2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.34
 
 32
+33
+34
 
 10
 
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 2175).
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 2175).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
 814.018
 
 Taxe d’incitation sur les composés organiques volatils
 
-Annexe 133
+Annexe 135
 (art. 2, let. a)
 
 Liste positive des substances (composés organiques volatils
 [COV], soumis à la taxe)
-No du tarif34
+No du tarif36
 
 COV
 
 2915.2100
-ex352915.3980
+ex372915.3980
 2915.3100
 2915.3980
 ex 2915.3980
@@ -764,9 +768,9 @@ ex
 ex 2914.2200
 ex 2902.9099 + ex 3805.9000
 
-33
-34
 35
+36
+37
 
 No-CAS
 
@@ -873,43 +877,43 @@ chlorure de méthylène)
 1,2-diéthoxyéthane (éther diéthylique
 629-14-1
 d’éthylèneglycol)
-1,2-diméthoxyéthane
 110-71-4
+1,2-diméthoxyéthane
 1,4-dioxanne (dioxyde de diéthylène)
 123-91-1
-essence et ses fractions (mélanges
 divers
+essence et ses fractions (mélanges
 d’hydrocarbures essentiellement non aromatiques)
-éthanol, seulement s’il s’agit d’alcools
 64-17-5
+éthanol, seulement s’il s’agit d’alcools
 impropres à la consommation
 (art. 31 de la loi fédérale sur l’alcool)
 éther de bis (2-éthoxyéthyle) (éther diéthylique 112-36-7
 de diéthylèneglycol)
 éther de bis (2-méthoxyéthyle) (éther diméthy- 111-96-6
 lique de diéthylèneglycol)
-éther éthylique (oxyde de diéthyle, éther)
 60-29-7
+éther éthylique (oxyde de diéthyle, éther)
 éther diméthylique (oxyde de diméthyle)
 115-10-6
-éther diisopropylique (oxyde de diisopropyle)
 108-20-3
+éther diisopropylique (oxyde de diisopropyle)
 éther di-n-propylique (oxyde de dipropyle)
 111-43-3
 1-éthoxypropane-2-ol (éther 1-éthylique
 1569-02-4
 d’alpha-propylèneglycol)
-2-éthoxyéthanol (éther monoéthylique
 110-80-5
+2-éthoxyéthanol (éther monoéthylique
 d’éthylèneglycol, éthylglycol)
-éthylbenzène
 100-41-4
+éthylbenzène
 formaldehyde (méthanal)
 50-00-0
 formiate d’éthyle
 109-94-4
-formiate de méthyle
 107-31-3
+formiate de méthyle
 heptane
 142-82-5
 hexane
@@ -920,8 +924,8 @@ huiles légères et préparations*
 divers
 D-limonène ([R]-p-mentha-1,8-diene)
 5989-27-5
-DL-limonène ([RS]-p-mentha-1,8-diene)
 138-86-3
+DL-limonène ([RS]-p-mentha-1,8-diene)
 L-limonène ([S]-p-mentha-1,8-diene)
 5989-54-8
 D-, DL- et L-limonène d’essences terpéniques
@@ -929,8 +933,8 @@ D-, DL- et L-limonène d’essences terpéniques
 mélanges d’hydrocarbures aromatiques
 divers
 (entre autres solvant Naphta)
-méthanol (alcool méthylique)
 67-56-1
+méthanol (alcool méthylique)
 1-méthoxypropane-2-ol (éther 1-méthylique
 107-98-2
 d’alpha-propylèneglycol)
@@ -965,8 +969,8 @@ méthylcyclohexane
 2-méthylpropane (alcool isobutylique,
 75-28-5
 isobutane)
-N-méthyl-2-pyrrolidone (1-méthyl-2-pyrroli872-50-4
-done,1-méthyl-2-pyrroli-dinone)
+872-50-4
+N-méthyl-2-pyrrolidone (1-méthyl-2-pyrrolidone,1-méthyl-2-pyrroli-dinone)
 pentane
 109-66-0
 pentane-1-ol (alcool pentylique)
@@ -983,8 +987,8 @@ propane-1-ol (alcool propylique)
 71-23-8
 propane-2-ol (alcool isopropylique)
 67-63-0
-2-propoxyéthanol
 2807-30-9
+2-propoxyéthanol
 styrène
 100-42-5
 tetrachloroéthylène (perchloroéthylène)
@@ -999,13 +1003,13 @@ triméthylbenzènes (1,2,3-,1,2,4- et 1,3,5526-73-8
 triméthylbenzène)
 95-63-6
 108-67-8
-white-spirits (mélanges d’hydrocarbures
 divers
+white-spirits (mélanges d’hydrocarbures
 essentiellement non-aromatiques)*
 o-xylène
 95-47-6
-m-xylène
 108-38-3
+m-xylène
 p-xylène
 106-42-3
 xylènes (mélanges d’isomères)
@@ -1051,12 +1055,12 @@ fractions dont le point d’ébullition ne dépasse pas 240 °C
 
 Protection de l’équilibre écologique
 
-Annexe 236
+Annexe 238
 (art. 2, let. b)
 
 Liste positive des produits (mélanges et objets importés
 contenant des COV soumis à la taxe)
-No du tarif37
+No du tarif39
 
 Produit(s)/groupe(s) de produits
 
@@ -1097,7 +1101,7 @@ autres dérivés:
 – extrait de mimosa
 – autres
 
-38
+40
 
 1000
 2000
@@ -1117,9 +1121,9 @@ ex 2209. 0000
 2000
 9000
 
-36
-37
 38
+39
+40
 
 14
 
