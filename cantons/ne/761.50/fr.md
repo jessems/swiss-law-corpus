@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.50"
 title: "Arrêté concernant les pistes et la pratique du motocross"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53272/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10018"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant les pistes et la pratique du motocross
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 et 72 de la loi sur la circulation routière, du 19 décembre
@@ -38,8 +39,14 @@ sur un terrain accidenté et aménagé, mettant en jeu l'habilité du conducteur
 
 Piste
 
-Art. 24) 1Une piste de motocross ne peut être aménagée qu'aux endroits
+Art. 2
+Une piste de motocross ne peut être aménagée qu'aux endroits
 autorisés par le Département de la gestion du territoire.
+
+4)
+
+1
+
 2
 
 La pratique du motocross est interdite en dehors des pistes autorisées.
@@ -61,8 +68,8 @@ b) Procédure
 
 Art. 46) 1Après réception de la demande d'autorisation, le service des
 automobiles et de la navigation:
-– requiert les informations complémentaires qui peuvent être utiles à l'examen
-du projet;
+– requiert les informations complémentaires qui peuvent être utiles à
+l'examen du projet;
 – procède à une vision des lieux;
 
 RLN VII 446
@@ -112,8 +119,11 @@ d'année en année.
 
 e) Emolument
 
-Art. 7 1L'autorisation est soumise au paiement d'un émolument de 50 francs à
-200 francs.
+Art. 7 L'autorisation est soumise au paiement d'un émolument de 50 francs
+à 200 francs.
+
+1
+
 2
 
 En cas de simple renouvellement, l'émolument ne dépassera pas 50 francs.
@@ -155,10 +165,12 @@ circulation routière (art. 52 LCR).
 
 Pénalités
 
-Art. 12 1Toute contravention au présent arrêté ainsi qu'à ses règlements
+Art. 12 Toute contravention au présent arrêté ainsi qu'à ses règlements
 d'application est punissables d'une amende de 2000 francs au plus, sans
 
 2
+
+1
 
 761.50
 préjudice des peines plus sévères que le contrevenant peut encourir en vertu
@@ -169,7 +181,9 @@ En cas de récidive, la peine est l'amende ou les arrêts.
 
 Abus
 
-Art. 13 1En cas d'abus, la fermeture d'une piste peut être ordonnée pour une
+1
+
+Art. 13 En cas d'abus, la fermeture d'une piste peut être ordonnée pour une
 durée limitée ou indéterminée.
 2
 
@@ -178,9 +192,8 @@ S'il y a récidive, l'utilisation de la piste peut être interdite à titre déf
 Recours
 
 Art. 147) Les décisions prises par la commission peuvent faire l'objet d'un
-recours au Département de la gestion du territoire, puis au Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives.
+recours au Département de la gestion du territoire, puis au Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives.
 
 Entrée en vigueur
 
@@ -193,9 +206,12 @@ Art. 16 Le présent arrêté sera publié dans la Feuille officielle et inséré
 Recueil de la législation neuchâteloise.
 
 7)
+
 8)
 
-Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
+er
+22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
