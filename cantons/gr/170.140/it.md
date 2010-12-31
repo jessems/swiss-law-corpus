@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/50139/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50143/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ ufficiale cantonale la data dell'apertura delle sessioni.
 2) CSC 110.100
 3) CSC 170.100
 
-1.7.2009
+1.1.2011
 
 1
 
@@ -123,7 +123,7 @@ parità decide la sorte.
 
 2
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -174,7 +174,7 @@ Art. 10
 Gli scrutatori tengono una lista delle presenze e nelle votazioni contano i Scrutatori
 voti all'interno del settore loro attribuito.
 
-1.7.2009
+1.1.2011
 
 3
 
@@ -231,7 +231,7 @@ r) la nomina di tre scrutatori;
 s) la designazione di scrutatori speciali per l'organizzazione di elezioni;
 t) l'organizzazione di particolari eventi del Gran Consiglio;
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -292,7 +292,7 @@ cui la legge o l'ordinanza non prevedano altrimenti.
 Gran Consiglio in relazione all'emanazione della LOG, art. 2 n. 1, AGS 2007,
 FUC 1043; entrato in vigore il 1° gen. 2008
 2) CSC 170.100
-1.7.2009
+1.1.2011
 
 5
 
@@ -361,7 +361,7 @@ Il Gran Consiglio ha le seguenti commissioni permanenti:
 a) Commissione della gestione;
 b) Commissione di redazione;
 c) Commissione strategica e di politica statale;
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -416,7 +416,7 @@ cui sono stati affidati compiti cantonali;
 b) si informa a posteriori circa l'attività amministrativa e l'andamento
 degli affari come pure circa i lavori in corso;
 
-1.7.2009
+1.1.2011
 
 7
 
@@ -474,7 +474,7 @@ vigore il 1° gen. 2007
 
 8
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 b)
@@ -537,7 +537,7 @@ sul Gran Consiglio;
 1° gen. 2008
 2) CSC 170.100
 
-1.7.2009
+1.1.2011
 
 9
 
@@ -554,7 +554,8 @@ domande di creazione di impieghi, di trasformazione di impieghi e di crediti agg
 Essa decide in merito a ricorsi contro le elezioni dei Consiglieri di Stato.
 6 1)
 Essa prepara le elezioni nel Tribunale cantonale e nel Tribunale
-amministrativo conformemente alla legge sull'organizzazione giudiziaria.
+amministrativo, nonché nell'autorità di conciliazione in materia di parità
+dei sessi conformemente alla legge sull'organizzazione giudiziaria 2).
 
 2. Rapporto e
 protocolli
@@ -595,14 +596,16 @@ Per chiarire fattispecie contestate, la Commissione di redazione può invitare a
 collaboratori dipartimentali competenti.
 1
 
-1) Introduzione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
+1) Testo giusta l'ordinanza sull'abrogazione e sull'adeguamento di ordinanze del
 
-del Gran Consiglio in relazione all'emanazione della LOG, art. 2 n. 1, AGS
-2007, FUC 1043; entrata in vigore il 1° gen. 2008
+Gran Consiglio in relazione all'entrata in vigore del Codice di procedura civile e
+della legge cantonale d'applicazione articolo 2 numero 1, AGS 2010, FUC 2010,
+4820; entrato in vigore il 1° gennaio 2011
+2) CSC 173.000
 
 10
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -660,7 +663,7 @@ segretario. Il Cancelliere ha un diritto di proposta.
 3) Introduzione giusta PGC 2007/2008, 118; M del 29 mag. 2007; 209; entrata in
 
 vigore il 1° gen. 2008
-1.7.2009
+1.1.2011
 
 11
 
@@ -719,7 +722,7 @@ Gran Consiglio.
 La Commissione di redazione decide in merito alle proposte di rettifica e
 all'approvazione formale del protocollo.
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -781,7 +784,7 @@ autopostale e auto privata (indennità per chilometro secondo le disposizioni vi
 Oltre alle spese di trasferta effettive, ai deputati al Gran Consiglio viene
 corrisposta un'indennità per tempo di trasferta dello stesso ammontare.
 
-1.7.2009
+1.1.2011
 
 13
 
@@ -847,7 +850,7 @@ presidenti del 22 settembre 2008; entrato in vigore il 1 novembre 2008
 
 14
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -905,7 +908,7 @@ nersi da qualsiasi espressione di approvazione o di disapprovazione. Se il massm
 pubblico non dà seguito alle esortazioni del presidente, questi potrà fare
 sgomberare la tribuna.
 
-1.7.2009
+1.1.2011
 
 15
 
@@ -965,7 +968,7 @@ chiedere al Gran Consiglio se debba avvenire una seconda lettura. Se
 richiesta, una seconda lettura può essere decisa anche per le ordinanze.
 Nel caso di progetti importanti la commissione preparatoria esamina d'uf-
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -1018,7 +1021,7 @@ dal tema oppure contravviene più volte al decoro parlamentare, il presidente pu
 Se l'oratore reclama contro il ritiro della parola, decide il Gran Consiglio.
 In caso di ripetuto contegno scorretto il Gran Consiglio con una maggioranza di due terzi può escludere un membro dalla seduta.
 
-1.7.2009
+1.1.2011
 
 17
 
@@ -1085,7 +1088,7 @@ nessuna della proposte principali ottiene la maggioranza assoluta, si deve
 votare quale delle proposte, che hanno ottenuto il minor numero di voti,
 debba essere eliminata. Si applica la stessa procedura alle proposte rimanenti fino a che una raggiunga la maggioranza assoluta.
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -1142,7 +1145,7 @@ Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai
 sensi del capoverso 1, possono essere modificate solo con una procedura
 legislativa ordinaria.
 
-1.7.2009
+1.1.2011
 
 19
 
@@ -1213,7 +1216,7 @@ Con decisione a maggioranza i firmatari possono:
 a) ritirare l'incarico fino alla conclusione delle deliberazioni in Gran
 Consiglio;
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -1266,7 +1269,7 @@ Una discussione ha luogo soltanto se decisa dal Gran Consiglio. In
 questo caso fanno stato per analogia le regole generali circa la durata degli
 interventi.
 
-1.7.2009
+1.1.2011
 
 21
 
@@ -1337,7 +1340,7 @@ votazione se l'iniziativa parlamentare è provvisoriamente sostenuta dalla
 maggioranza dei deputati presenti. Se è il caso, l'iniziativa viene trasmessa
 ad una commissione per l'esame preliminare.
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -1393,7 +1396,7 @@ maggioranza relativa.
 
 1) CSC 110.100
 
-1.7.2009
+1.1.2011
 
 23
 
@@ -1461,7 +1464,7 @@ secondo scienza e coscienza". Testo della promessa solenne: "Lo prometto."
 
 24
 
-1.7.2009
+1.1.2011
 
 Regolamento organico del Gran Consiglio (ROGC)
 
@@ -1503,6 +1506,6 @@ modifiche secondo indice AGS
 3) AGS 1994, 3205
 4) FUC 2000, 658 e AGS 2003, 1490
 
-1.7.2009
+1.1.2011
 
 25
