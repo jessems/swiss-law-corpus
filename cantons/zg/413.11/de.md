@@ -3,195 +3,159 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/112544/de"
+version: "2011-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.11/versions/148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.11
 
-Einführungsgesetz
-zu den Bundesgesetzen über die Berufsbildung
-und die Fachhochschulen
+Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen
+
 (EG Berufsbildung)
-vom 30. August 20011)
+
+Vom 30. August 2001 (Stand 1. Januar 2011)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf die Bundesgesetze über die Berufsbildung2) vom 19. April 1978
-und die Fachhochschulen3) vom 6. Oktober 1995 sowie § 41 Bst. b der Kantonsverfassung4),
+
+gestützt auf die Bundesgesetze über die Berufsbildung[^1] vom 19. April 1978 und die Fachhochschulen[^2] vom 6. Oktober 1995 sowie § 41 Bst. b der Kantonsverfassung[^3],
+
 beschliesst:
 
-§1
-Zweck
-Dieses Gesetz regelt in Ausführung und Ergänzung der Bundesgesetzgebung über die Berufsbildung und die Fachhochschulen die berufliche Ausund Weiterbildung sowie die höhere Berufsbildung. Es bildet den Rahmen für
-berufsorientierte Bildungsmassnahmen, die den Jugendlichen und Erwachsenen unter Berücksichtigung ihrer individuellen Voraussetzungen gute Perspektiven für eine erfolgreiche berufliche und persönliche Entwicklung erschliessen. Gleichzeitig leistet es für die zugerische Volkswirtschaft einen
-Beitrag zu guten Rahmenbedingungen.
+###### § 1 Zweck
+
+<sup>1</sup> Dieses Gesetz regelt in Ausführung und Ergänzung der Bundesgesetzgebung über die Berufsbildung und die Fachhochschulen die berufliche Aus- und Weiterbildung sowie die höhere Berufsbildung. Es bildet den Rahmen für berufsorientierte Bildungsmassnahmen, die den Jugendlichen und Erwachsenen unter Berücksichtigung ihrer individuellen Voraussetzungen gute Perspektiven für eine erfolgreiche berufliche und persönliche Entwicklung erschliessen. Gleichzeitig leistet es für die zugerische Volkswirtschaft einen Beitrag zu guten Rahmenbedingungen.
+
+###### § 2 Zuständigkeiten
+
+<sup>1</sup> Der Regierungsrat
+
+- a) genehmigt Änderungen von interkantonalen Konkordaten im Bereich der Berufsbildung und der Fachhochschulen, soweit sie nicht rechtsetzenden Charakter haben;
+- b) kann interkantonalen Schulvereinbarungen im Bereich der Berufsbildung beitreten, soweit sie nicht rechtsetzenden Charakter haben;
+- c) kann den Geltungsbereich dieses Gesetzes auf Berufe ausdehnen, die der Bundesgesetzgebung nicht unterstellt sind;
+- d) \* kann Berufsfachschulen, die nicht in § 3 aufgeführt sind, diesem Gesetz unterstellen;
+- e) kann höhere Bildungsgänge und höhere Bildungseinrichtungen im berufsbildenden Bereich ergänzend zu eidgenössisch geregelten Bildungsgängen anerkennen;
+- f) \* entscheidet über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute;
+- g) entscheidet über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte;
+- h) kann Leistungsaufträge aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende vergeben;
+- i) kann Investitions- und Betriebsbeiträge an Einrichtungen der Berufsbildung und Beiträge an Lernende für den ausserkantonalen Schulbesuch gewähren;
+- j) kann staatliche Beiträge an Weiterbildungsanbietende oder die Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung abhängig machen.
+
+<sup>2</sup> Das Amt für Berufsbildung
+
+- a) vollzieht die eidgenössische und kantonale Gesetzgebung. Es ist die zuständige Behörde gemäss eidgenössischer Berufsbildungsgesetzgebung und bearbeitet alle Aufgaben, soweit keine andere Behörde bestimmt ist;
+- b) trifft Massnahmen für ein quantitativ und qualitativ ausgewogenes Angebot an Ausbildungsplätzen der beruflichen Grundausbildung;
+- c) koordiniert die berufsorientierten Bildungsangebote in den nachobligatorischen Bildungsbereichen.
+
+<sup>3</sup> Das Amt für Berufsberatung
+
+- a) übt die Berufsberatung aus;
+- b) unterhält eine Informations- und Dokumentationsstelle;
+- c) veröffentlicht den Lehrstellennachweis.
+
+###### § 3 Berufsfachschulen \*
+
+<sup>1</sup> Der Kanton führt eine Gewerblich-industrielle, eine Kaufmännische und eine Landwirtschaftliche Berufsfachschule.
+
+<sup>2</sup> Diese kantonalen Berufsfachschulen gemäss Abs. 1 oder allenfalls weitere Berufsfachschulen können in eine gemeinsame Führungsstruktur eingebunden werden.
+
+###### § 4 Höhere Bildungsgänge und Bildungseinrichtungen
+
+<sup>1</sup> Der Kanton fördert die tertiäre Bildung durch höhere Bildungsgänge und -einrichtungen, bei welchen höhere Berufsabschlüsse möglich sind.
+
+<sup>2</sup> Er führt eine Höhere Fachschule für Wirtschaft, eine Höhere Fachschule für Gesundheit und eine Höhere Fachschule für Technik und Gestaltung. \*
+
+<sup>3</sup> Er beteiligt sich an der Zuger Techniker- und Informatikschule und am Fachhochschulinstitut für Finanzdienstleistungen Zug.
+
+<sup>4</sup> Er kann mit einfachem Kantonsratsbeschluss weitere Höhere Fachschulen oder Einrichtungen von Fachhochschulen führen oder sich an solchen beteiligen.
+
+###### § 5 Weiterbildung
+
+<sup>1</sup> Der Kanton unterstützt den Grundsatz des lebenslangen Lernens und damit die Förderung der Arbeitsmarktfähigkeit durch bedarfsgerechte Weiterbildungseinrichtungen und -angebote.
+
+<sup>2</sup> Die kantonalen Berufsfachschulen führen Weiterbildungszentren. \*
+
+<sup>3</sup> Der Kanton kann von ihm anerkannten, privaten Bildungsinstitutionen Leistungsaufträge erteilen.
+
+###### § 6 Kantonsbeiträge
+
+<sup>1</sup> Der Kanton trägt zusammen mit dem Bund die Kosten für den schulischen Teil der beruflichen Grundausbildung. § 7 Abs. 3 des Gesetzes über die kantonalen Schulen[^4] findet sinngemäss Anwendung.
+
+<sup>2</sup> Er unterstützt zusammen mit dem Bund die ausseruniversitäre tertiäre Bildung analog der Ausbildung von Studierenden an Hochschulen.
+
+<sup>3</sup> Er kann ausserordentlicherweise Beiträge an Kurse im quartären Bereich leisten.
+
+<sup>4</sup> Er kann Investitions- und Betriebsbeiträge an die von ihm anerkannten Einrichtungen gewähren.
+
+<sup>5</sup> … \*
+
+###### § 7 \* Rechtspflege - Einsprache
+
+<sup>1</sup> Gegen Zeugnisnoten, gegen die Notengebung bei Abschlussprüfungen sowie gegen alle übrigen Entscheide, die auf Noten basieren, kann Einsprache erhoben werden.
+
+<sup>2</sup> Der Einspracheentscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die Promotion oder das Qualifikationsverfahren hat.
+
+###### § 8 \* Rechtspflege - Beschwerde
+
+<sup>1</sup> Gegen Verfügungen und Einspracheentscheide, die nicht endgültig sind, kann bei der Volkswirtschaftsdirektion Beschwerde erhoben werden.
+
+<sup>2</sup> Die Notengebung wird nur in Bezug auf Verfahrensfehler und Willkür überprüft.
+
+###### § 9 \* …
+
+###### § 10 Schlussbestimmungen – Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
+
+- a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 22. Mai 1986[^5];
+- b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 1996[^6];
+- c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons am Institut für Finanzdienstleistungen Zug vom 28. November 1996[^7];
+- d) Kantonsratsbeschluss betreffend Beteiligung des Kantons an der Zuger Techniker- und Informatikschule vom 19. Dezember 1991[^8];
+- e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 1990[^9].
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Es tritt am 1. Januar 2002 in Kraft.
 
 GS 27, 219
-SR 412.10
-3)
-SR 414.71
-4)
-BGS 111.1
-1)
-2)
 
-1
-2. A. – 1. 1. 2009 – 6
+# Änderungstabelle - Nach Beschluss
 
-413.11
-§2
-Zuständigkeiten
-Der Regierungsrat
-a) genehmigt Änderungen von interkantonalen Konkordaten im Bereich der
-Berufsbildung und der Fachhochschulen, soweit sie nicht rechtsetzenden
-Charakter haben;
-b) kann interkantonalen Schulvereinbarungen im Bereich der Berufsbildung
-beitreten, soweit sie nicht rechtsetzenden Charakter haben;
-c) kann den Geltungsbereich dieses Gesetzes auf Berufe ausdehnen, die der
-Bundesgesetzgebung nicht unterstellt sind;
-d) kann Berufsfachschulen, die nicht in § 3 aufgeführt sind, diesem Gesetz
-unterstellen;1)
-e) kann höhere Bildungsgänge und höhere Bildungseinrichtungen im berufsbildenden Bereich ergänzend zu eidgenössisch geregelten Bildungsgängen anerkennen;
-f) entscheidet über die Angebotsbereiche und die Rahmenbedingungen der
-vom Kanton geführten oder unterstützten Berufsfachschulen, Höheren
-Fachschulen und Fachhochschulinstitute;1)
-g) entscheidet über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte;
-h) kann Leistungsaufträge aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende vergeben;
-i) kann Investitions- und Betriebsbeiträge an Einrichtungen der Berufsbildung und Beiträge an Lernende für den ausserkantonalen Schulbesuch gewähren;
-j) kann staatliche Beiträge an Weiterbildungsanbietende oder die Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung abhängig machen.
-2
-Das Amt für Berufsbildung
-a) vollzieht die eidgenössische und kantonale Gesetzgebung. Es ist die zuständige Behörde gemäss eidgenössischer Berufsbildungsgesetzgebung
-und bearbeitet alle Aufgaben, soweit keine andere Behörde bestimmt ist;
-b) trifft Massnahmen für ein quantitativ und qualitativ ausgewogenes Angebot an Ausbildungsplätzen der beruflichen Grundausbildung;
-c) koordiniert die berufsorientierten Bildungsangebote in den nachobligatorischen Bildungsbereichen.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.08.2001 | 01.01.2002 | Erlass | Erstfassung | GS 27, 219 |
+| 02.06.2005 | 01.08.2006 | § 6 Abs. 5 | aufgehoben | GS 28, 415 |
+| 30.03.2006 | 01.07.2006 | § 2 Abs. 1, d) | geändert | GS 28, 697 |
+| 30.03.2006 | 01.07.2006 | § 2 Abs. 1, f) | geändert | GS 28, 697 |
+| 30.03.2006 | 01.07.2006 | § 3 | Titel geändert | GS 28, 697 |
+| 30.03.2006 | 01.07.2006 | § 4 Abs. 2 | geändert | GS 28, 697 |
+| 30.03.2006 | 01.07.2006 | § 5 Abs. 2 | geändert | GS 28, 697 |
+| 28.08.2008 | 01.01.2009 | § 7 | totalrevidiert | GS 29, 933 |
+| 28.08.2008 | 01.01.2009 | § 8 | totalrevidiert | GS 29, 933 |
+| 26.08.2010 | 01.01.2011 | § 9 | aufgehoben | GS 30, 619 |
 
-1)
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.08.2001 | 01.01.2002 | Erstfassung | GS 27, 219 |
+| § 2 Abs. 1, d) | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
+| § 2 Abs. 1, f) | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
+| § 3 | 30.03.2006 | 01.07.2006 | Titel geändert | GS 28, 697 |
+| § 4 Abs. 2 | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
+| § 5 Abs. 2 | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
+| § 6 Abs. 5 | 02.06.2005 | 01.08.2006 | aufgehoben | GS 28, 415 |
+| § 7 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
+| § 8 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
+| § 9 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 619 |
 
-Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
-
-413.11
-Das Amt für Berufsberatung
-a) übt die Berufsberatung aus;
-b) unterhält eine Informations- und Dokumentationsstelle;
-c) veröffentlicht den Lehrstellennachweis.
-3
-
-§3
-Berufsfachschulen1)
-1
-Der Kanton führt eine Gewerblich-industrielle, eine Kaufmännische und
-eine Landwirtschaftliche Berufsfachschule.
-2
-Diese kantonalen Berufsfachschulen gemäss Abs. 1 oder allenfalls weitere Berufsfachschulen können in eine gemeinsame Führungsstruktur eingebunden werden.
-§4
-Höhere Bildungsgänge und Bildungseinrichtungen
-1
-Der Kanton fördert die tertiäre Bildung durch höhere Bildungsgänge und
--einrichtungen, bei welchen höhere Berufsabschlüsse möglich sind.
-2
-Er führt eine Höhere Fachschule für Wirtschaft, eine Höhere Fachschule für Gesundheit und eine Höhere Fachschule für Technik und Gestaltung.1)
-3
-Er beteiligt sich an der Zuger Techniker- und Informatikschule und am
-Fachhochschulinstitut für Finanzdienstleistungen Zug.
-4
-Er kann mit einfachem Kantonsratsbeschluss weitere Höhere Fachschulen oder Einrichtungen von Fachhochschulen führen oder sich an solchen beteiligen.
-§5
-Weiterbildung
-1
-Der Kanton unterstützt den Grundsatz des lebenslangen Lernens und
-damit die Förderung der Arbeitsmarktfähigkeit durch bedarfsgerechte Weiterbildungseinrichtungen und -angebote.
-2
-Die kantonalen Berufsfachschulen führen Weiterbildungszentren.1)
-3
-Der Kanton kann von ihm anerkannten, privaten Bildungsinstitutionen
-Leistungsaufträge erteilen.
-§6
-Kantonsbeiträge
-1
-Der Kanton trägt zusammen mit dem Bund die Kosten für den schulischen Teil der beruflichen Grundausbildung. § 7 Abs. 3 des Gesetzes über die
-kantonalen Schulen2) findet sinngemäss Anwendung.
-1)
-2)
-
-Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
-414.11
-
-3
-2. A. – 1. 1. 2009 – 6
-
-413.11
-2
-Er unterstützt zusammen mit dem Bund die ausseruniversitäre tertiäre
-Bildung analog der Ausbildung von Studierenden an Hochschulen.
-3
-Er kann ausserordentlicherweise Beiträge an Kurse im quartären Bereich leisten.
-4
-Er kann Investitions- und Betriebsbeiträge an die von ihm anerkannten
-Einrichtungen gewähren.
-5
-…1)
-§ 72)
-Rechtspflege
-a) Einsprache
-1
-Gegen Zeugnisnoten, gegen die Notengebung bei Abschlussprüfungen
-sowie gegen alle übrigen Entscheide, die auf Noten basieren, kann Einsprache erhoben werden.
-2
-Der Einspracheentscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die Promotion oder das Qualifikationsverfahren hat.
-
-§ 82)
-b) Beschwerde
-1
-Gegen Verfügungen und Einspracheentscheide, die nicht endgültig sind,
-kann bei der Volkswirtschaftsdirektion Beschwerde erhoben werden.
-2
-Die Notengebung wird nur in Bezug auf Verfahrensfehler und Willkür
-überprüft.
-§9
-c) Zivilrechtliche Streitigkeiten
-Bei Streitigkeiten aus dem Lehrverhältnis hat in allen Fällen vor Einreichung der Klage ein Einigungsversuch vor dem Amt für Berufsbildung stattzufinden.
-§ 10
-Schlussbestimmungen
-a) Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
-Erlasse aufgehoben, insbesondere:
-a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
-22. Mai 19863);
-Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 415; GS 29, 219); in Kraft am 1. Aug. 2006.
-Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
-3)
-GS 22, 779
-1)
-2)
-
-4
-
-413.11
-b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 19961);
-c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons am Institut
-für Finanzdienstleistungen Zug vom 28. November 19962);
-d) Kantonsratsbeschluss betreffend Beteiligung des Kantons an der Zuger
-Techniker- und Informatikschule vom 19. Dezember 19913);
-e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19904).
-§ 11
-b) Inkrafttreten
-Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Es tritt am 1. Januar 2002 in Kraft.
-
-GS 25, 509
-GS 25, 525
-3)
-GS 23, 915
-4)
-GS 24, 780
-1)
-2)
-
-5
-2. A. – 1. 1. 2009 – 6
+[^1]: SR 412.10
+[^2]: SR 414.71
+[^3]: BGS 111.1
+[^4]: 414.11
+[^5]: GS 22, 779
+[^6]: GS 25, 509
+[^7]: GS 25, 525
+[^8]: GS 23, 915
+[^9]: GS 24, 780
