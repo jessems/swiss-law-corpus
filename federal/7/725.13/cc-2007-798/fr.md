@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Loi fédérale du 6 octobre 2006 sur le fonds d'infrastructure pour le trafic d'agglomération, le réseau des routes nationales de même que pour les routes principales dans les régions de montagne et les régions périphériques (Loi sur le fonds d'infrastructure, LFInfr)"
 short: "LFInfr"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20080101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sur le fonds d’infrastructure pour le trafic d’agglomération,
 le réseau des routes nationales de même que pour les routes principales
 dans les régions de montagne et les régions périphériques
 (Loi sur le fonds d’infrastructure, LFInfr)
-du 6 octobre 2006 (Etat le 1er janvier 2008)
+du 6 octobre 2006 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 86, al. 3, et 173, al. 2, de la Constitution (Cst.)1,
@@ -99,9 +99,9 @@ Art. 4
 
 Utilisation des moyens
 
-1 Les moyens du fonds d’infrastructure sont destinés à assurer le déroulement effi-
+1 Les moyens du fonds d’infrastructure sont destinés à assurer le déroulement effica-
 
-cace et écologique des déplacements exigés par une société et une économie compétitives.
+ce et écologique des déplacements exigés par une société et une économie compétitives.
 2 L’utilisation des moyens repose sur une vision globale des transports, qui:
 
 a.
@@ -230,7 +230,7 @@ Travaux publics
 Endettement et intérêts
 
 1 Le fonds ne doit pas s’endetter.
-2 Les liquidités ne portent pas intérêt.
+2 Les créances envers la Confédération ne portent pas intérêt.5
 
 Art. 10
 
@@ -244,21 +244,34 @@ Art. 11
 Comptes du fonds
 
 1 Les comptes du fonds comprennent le compte de résultat et le bilan.
-2 Le compte de résultat présente:
+2 Le compte de résultats présente:
 
 a.
 
-les recettes, composées des versements prévus à l’art. 2 et de la capitalisation des extensions des routes nationales en construction;
+en tant que revenus:
+1. les versements au sens de l’art. 2,
+2. l’inscription à l’actif des routes nationales en construction au sens de
+l’art. 1, al. 2, let. a et b,
+3. l’inscription à l’actif des prêts pour des projets ferroviaires dans le
+cadre du trafic d’agglomération;
 
 b.
 
-les dépenses, composées des prélèvements pour le financement des tâches
-prévues à l’art. 1, al. 2, et du report dans le bilan de la Confédération des
-extensions des routes nationales achevées.
+en tant que charges:
+1. les sommes prélevées pour le financement des tâches prévues à l’art. 1,
+al. 2,
+2. la réévaluation des routes nationales en construction et des prêts affectés à des projets ferroviaires dans le cadre du trafic d’agglomération. 6
 
-3 Le bilan présente les liquidités, les extensions des routes nationales en construction
+3 Le bilan présente:
 
-et le capital de dotation.
+a.
+
+à l’actif: l’actif circulant et l’actif immobilisé;
+
+b.
+
+au passif: les fonds étrangers et les fonds propres. 7
+
 Art. 12
 
 Adoption des comptes et planification financière
@@ -269,7 +282,25 @@ fédérale, qui les approuve par un arrêté fédéral simple.
 2 Il établit une planification financière et la soumet à l’Assemblée fédérale avec le
 
 budget.
+
+5
+6
+7
+
+4
+
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+
+Loi sur le fonds d'infrastructure
+
 Art. 13
+
+725.13
 
 Dissolution du fonds
 
@@ -287,22 +318,15 @@ périphériques dépassant le cadre du fonds d’infrastructure
 redevance sur le trafic des poids lourds liée aux prestations (RPLP) à partir de 2008
 sont affectés au maintien de la qualité des routes principales dans les régions de
 montagne et les régions périphériques. L’art. 8 est applicable.
-
-4
-
-Loi sur le fonds d'infrastructure
-
-725.13
-
 2 S’il n’y a pas d’augmentation des recettes de la RPLP à partir de 2008 ou que
 
 celle-ci n’est que partielle, le financement sera assuré par le fonds d’infrastructure.
 Le Conseil fédéral peut augmenter le crédit d’ensemble prévu à l’art. 3 de la somme
-correspondante.5
+correspondante.8
 3 A l’entrée en vigueur de la loi du 6 octobre 2006 concernant l’adoption et la modi-
 
 fication d’actes dans le cadre de la péréquation financière et de la répartition des
-tâches entre la Confédération et les cantons (RPT)6, le Conseil fédéral calcule les
+tâches entre la Confédération et les cantons (RPT)9, le Conseil fédéral calcule les
 montants globaux affectés aux routes principales en accordant au facteur de
 l’altitude et du caractère de route de montagne un poids quatre fois plus élevé
 qu’aux autres facteurs.
@@ -322,12 +346,24 @@ Art. 16
 Exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
+
+8
+9
+
+RO 2008 1889
+Cette loi entre en vigueur le 1er janv. 2008 (RO 2007 5779 5817).
+
+5
+
+725.13
 Art. 17
+
+Travaux publics
 
 Coordination de l’entrée en vigueur
 
-Si la RPT7 n’entre pas en vigueur au plus tard avec la présente loi, celle-ci entre en
-vigueur avec les nouvelles dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire8 telles
+Si la RPT10 n’entre pas en vigueur au plus tard avec la présente loi, celle-ci entre en
+vigueur avec les nouvelles dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire11 telles
 qu’elles figurent dans l’annexe.
 Art. 18
 
@@ -336,45 +372,35 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 20089
+Date de l’entrée en vigueur: 1er janvier 200812
 
-5
+10
+11
+12
+
 6
-7
-8
-9
 
-RO 2008 1889
-Cette LF entre en vigueur le 1er janv. 2008 (RO 2007 5779 5817).
 RO 2007 5779
 RS 725.116.2
-ACF du 7 nov. 2007 (RO 2007 6022).
+ACF du 7 nov. 2007
 
-5
+Loi sur le fonds d'infrastructure
 
 725.13
-
-Travaux publics
-
 Annexe
 (art. 17)
 
 Modification du droit en vigueur
-La loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles
-minérales à affectation obligatoire10 est modifiée comme suit:
-Titre précédant l’art. 17a
-...
-Art. 17a
-...
-Art. 17b
-...
-Art. 17c
-...
-Art. 17d
-...
+... 13
 
-10
+13
 
-6
+La modification peut être consultée au RO 2007 6017.
 
-RS 725.116.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+7
+
+725.13
+
+8
+
+Travaux publics

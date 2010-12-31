@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Legge federale del 6 ottobre 2006 concernente il fondo infrastrutturale per il traffico d'agglomerato, la rete delle strade nazionali, nonché le strade principali nelle regioni di montagna e nelle regioni periferiche (Legge sul fondo infrastrutturale, LFIT)"
 short: "LFIT"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20080101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ d’agglomerato, la rete delle strade nazionali,
 nonché le strade principali nelle regioni di montagna
 e nelle regioni periferiche
 (Legge sul fondo infrastrutturale, LFIT)
-del 6 ottobre 2006 (Stato 1° gennaio 2008)
+del 6 ottobre 2006 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 86 capoverso 3 e 173 capoverso 2 della Costituzione federale
@@ -200,13 +200,6 @@ Strade principali nelle regioni di montagna e nelle regioni periferiche
 di montagna e nelle regioni periferiche sono versate sotto forma di contributi forfettari. Questi contributi sono calcolati in funzione della lunghezza delle strade.
 2 Il Consiglio federale designa i Cantoni beneficiari.
 
-Art. 9
-
-Indebitamento e remunerazione
-
-1 Il fondo non può indebitarsi.
-2 Le liquidità non sono remunerate.
-
 3
 
 RS 725.116.2
@@ -214,9 +207,16 @@ RS 725.116.2
 3
 
 725.13
-Art. 10
+Art. 9
 
 Lavori pubblici
+
+Indebitamento e remunerazione
+
+1 Il fondo non può indebitarsi.
+2 I crediti nei confronti della Confederazione non sono remunerati.4
+
+Art. 10
 
 Procedura di prelievo
 
@@ -231,17 +231,30 @@ Contabilità del fondo
 
 a.
 
-entrate: sono composte dai versamenti di cui all’articolo 2 come pure dall’attivazione degli ampliamenti delle strade nazionali in costruzione;
+come ricavi;
+1. i versamenti di cui all’articolo 2,
+2. l’attivazione delle strade nazionali in costruzione di cui all’articolo 1
+capoverso 2 lettere a e b,
+3. l’attivazione dei mutui per progetti ferroviari concernenti il traffico
+negli agglomerati;
 
 b.
 
-uscite: sono composte dai prelievi per il finanziamento dei compiti di cui
-all’articolo 1 capoverso 2 come pure dal riporto nel bilancio federale degli
-ampliamenti delle strade nazionali terminati.
+come spese:
+1. i prelievi per il finanziamento dei compiti di cui all’articolo 1 capoverso 2,
+2. la rettificazione di valore delle strade nazionali in costruzione e dei
+mutui per progetti ferroviari concernenti il traffico negli agglomerati.5
 
-3 Il bilancio attesta le liquidità, gli ampliamenti delle strade nazionali in costruzione
+3 Il bilancio contempla:
 
-e il capitale di dotazione.
+a.
+
+tra gli attivi: la sostanza circolante e la sostanza fissa;
+
+b.
+
+tra i passivi: il capitale di terzi e il capitale proprio.6
+
 Art. 12
 
 Approvazione della contabilità e pianificazione finanziaria
@@ -252,7 +265,25 @@ zione dell’Assemblea federale con decreto federale semplice.
 2 Esso elabora una pianificazione finanziaria e la trasmette per conoscenza all’As-
 
 semblea federale insieme al preventivo.
+
+4
+5
+6
+
+4
+
+Nuovo testo giusta il n. 4 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+
+Legge sul fondo infrastrutturale
+
 Art. 13
+
+725.13
 
 Scioglimento del fondo
 
@@ -273,14 +304,7 @@ montagna e nelle regioni periferiche. È applicabile l’articolo 8.
 2 Se dal 2008 la TTPCP non viene aumentata o viene aumentata solo parzialmente, i
 mezzi mancanti sono versati dal fondo infrastrutturale. Il Consiglio federale può
 aumentare di conseguenza il credito complessivo di cui all’articolo 3.
-
-4
-
-Legge sul fondo infrastrutturale
-
-725.13
-
-3 A partire dall’entrata in vigore della legge federale del 6 ottobre 20064 che emana e
+3 A partire dall’entrata in vigore della legge federale del 6 ottobre 20067 che emana e
 modifica atti legislativi per la nuova impostazione della perequazione finanziaria e
 della ripartizione dei compiti tra Confederazione e Cantoni (NPC), nel calcolo dei
 contributi globali per le strade principali il Consiglio federale conferisce al fattore
@@ -300,13 +324,23 @@ Art. 16
 Esecuzione
 
 Il Consiglio federale emana le disposizioni d’esecuzione.
+
+7
+
+Entra in vigore il 1° gen. 2008 (RU 2007 5779).
+
+5
+
+725.13
 Art. 17
+
+Lavori pubblici
 
 Coordinamento con l’entrata in vigore della NPC
 
-Se la NPC5 non entra in vigore al più tardi contemporaneamente alla presente legge,
+Se la NPC8 non entra in vigore al più tardi contemporaneamente alla presente legge,
 con l’entrata in vigore di quest’ultima sono messe in vigore conformemente
-all’allegato le nuove disposizioni della legge federale del 22 marzo 19856 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
+all’allegato le nuove disposizioni della legge federale del 22 marzo 19859 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
 Art. 18
 
 Referendum ed entrata in vigore
@@ -314,44 +348,35 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Dta dell'entrata in vigore: 1° gennaio 20087
+Data dell'entrata in vigore: 1° gennaio 200810
 
-4
-5
+8
+9
+10
+
 6
-7
 
-Entra in vigore il 1° gen. 2008 (RU 2007 5779).
 RS 2007 5779
 RS 725.116.2
-DCF del 7 nov. 2007 (RU 2007 6022).
+DCF del 7 nov. 2007
 
-5
+Legge sul fondo infrastrutturale
 
 725.13
-
-Lavori pubblici
-
 Allegato
 (art. 17)
 
 Modifica del diritto vigente
-La legge federale del 22 marzo 19858 concernente l’utilizzazione dell’imposta sugli
-oli minerali a destinazione vincolata è modificata come segue:
-Titolo prima dell’art. 17a
+...11
 
-...
-Art. 17a
-...
-Art. 17b
-...
-Art. 17c
-...
-Art. 17d
-...
+11
+
+La modifica può essere consultata alla RU 2007 6017.
+
+7
+
+725.13
 
 8
 
-6
-
-RS 725.116.2. Le modifiche qui appresso sono inserite nella LF menzionata.
+Lavori pubblici
