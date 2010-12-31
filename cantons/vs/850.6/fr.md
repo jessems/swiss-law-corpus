@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/93564/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/93565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -50,13 +50,18 @@ Art. 4
 Rôle de l'Etat
 1
 Le Conseil d'Etat veille à l'application de la présente loi.
-2
-Il s'assure que les dispositions prises pour la collectivité en général tiennent
-compte également de la situation des personnes handicapées.
+
+1
+
+Introduit par l’annexe I de la loi sur les subventions du 13 nov. 1995. En vigueur
+depuis le 1 er mai 1996 (RO/VS 1996, 54)
 
 850.6
--23
+-22
 
+Il s'assure que les dispositions prises pour la collectivité en général tiennent
+compte également de la situation des personnes handicapées.
+3
 Le département compétent appelé ci-après département, planifie, en
 collaboration avec les institutions et organisations concernées, les mesures
 générales favorisant l'intégration des personnes handicapées.
@@ -228,10 +233,10 @@ d'habitation
 Le département peut accorder, en cas de nécessité, une aide financière pour
 l'hébergement d'une personne handicapée dans sa propre famille, dans une
 famille d'accueil ou dans une communauté d'habitation en lieu et place de
+l'hébergement dans un établissement lorsque la mesure s'avère plus favorable
 
 850.6
--5l'hébergement dans un établissement lorsque la mesure s'avère plus favorable
-à l'épanouissement de la personne intéressée sans toutefois entraîner des frais
+-5à l'épanouissement de la personne intéressée sans toutefois entraîner des frais
 disproportionnés.
 2
 Il peut également, pour favoriser le maintien à domicile, accorder, dans les
@@ -297,7 +302,7 @@ conseils, par des activités sociales, culturelles, sportives, par l'organisatio
 loisirs et de vacances.
 
 Chapitre 5: Subventionnement des institutions spécialisées
-Art. 252
+Art. 25
 Conditions
 Pour obtenir, en vertu de la présente loi, une subvention d'investissement ou
 d'exploitation, une institution spécialisée publique ou privée doit remplir les
@@ -306,10 +311,10 @@ a) être reconnue d'utilité publique par le Conseil d'Etat;
 b) être liée à l'Etat par une convention en force;
 c) ne pas disposer de ressources suffisantes;
 d) garantir une exploitation rationnelle et économique;
-e) abrogé
+e) …2
 f) percevoir auprès des personnes handicapées ou de leurs représentants une
 contribution adéquate dont le Conseil d'Etat fixe le montant.
-Art. 262
+Art. 26
 Reconnaissance d'utilité publique
 1
 Pour être reconnue d'utilité publique, une institution spécialisée doit:
@@ -317,9 +322,9 @@ a) justifier son existence par le but recherché et par l'effectif des personnes
 handicapées à prendre en charge;
 b) respecter les exigences du département concernant la répartition
 fonctionnelle et géographique des activités;
-c) abrogé.
+c) ...3
 2
-Abrogé
+…4
 
 1. Subventions aux investissements
 Art. 27
@@ -331,22 +336,36 @@ la rénovation, l'adaptation, la transformation et l'équipement des
 2
 La loi du 24 juin 1980 sur la gestion et le contrôle administratifs et financiers
 du canton est applicable.
-Art. 282
+
+2
+
+Abrogé par le ch. II/1 6 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+3
+Abrogé par le ch. II/1 6 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+4
+Abrogé par le ch. II/1 6 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+
+850.6
+-7Art. 28
 Taux
 1
 Le taux de subventionnement varie de 45 à 75 pour cent, le solde étant
-amorti par le compte d’exploitation des institutions.
+amorti par le compte d’exploitation des institutions.5
 2
-Abrogé
+…6
 Art. 29
 Remboursement
 L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché.
 Une cessation d'activité ou un changement d'affectation antérieurs entraînent
 un remboursement pro rata temporis de la subvention. L'obligation de
 rembourser fait l'objet d'une décision du Conseil d'Etat.
-
-850.6
--7Art. 30
+Art. 30
 Etablissements hors canton
 Une subvention ne peut être versée hors canton qu'en échange de droits de
 placement correspondant à des besoins cantonaux permanents.
@@ -357,7 +376,7 @@ Principe
 L'Etat et les communes participent aux frais d'exploitation des établissements
 et des structures des institutions spécialisées au prorata des personnes
 handicapées accueillies, domiciliées en Valais.
-Art. 322
+Art. 32
 Montant de la subvention
 1
 Le département fixe la contribution aux frais d'exploitation en tenant compte
@@ -368,13 +387,33 @@ l'exploitation.
 Lors du calcul du déficit, il est fait abstraction des recettes propres: revenus
 des biens, produits des collectes et autres apports de même nature.
 3
-Pour les institutions sans mandat de prestations, la subvention n’excède pas
-en principe 80 pour cent du déficit. Si les recettes propres de l’exercice ne
-couvrent pas entièrement le solde du déficit restant, le Conseil d’Etat peut,
-pour de justes motifs, décider la prise en charge de la différence par l'Etat.
-4
-Pour les institutions au bénéfice d’un mandat de prestations, la limite de 80
-pour cent n’est pas applicable.
+La subvention n’excède pas en principe 80 pour cent du déficit. Si les
+recettes propres de l’exercice ne couvrent pas entièrement le solde du déficit
+restant, le Conseil d’Etat peut, pour de justes motifs, décider la prise en charge
+de la différence par l'Etat.7
+
+5
+
+Nouvelle teneur selon le ch. II/16 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+6
+Abrogé par le ch. II/1 6 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+7
+Nouvelle teneur selon le ch. II/16 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+
+850.6
+-84
+
+La subvention peut être versée sous forme de subventions journalières
+forfaitaires ou sur la base d'un mandat de prestations. En ce cas, la limite de
+80 pour cent du déficit n'est pas applicable. 8
 Art. 33
 Placement hors canton
 1
@@ -388,7 +427,7 @@ Art. 34
 Etablissements privés
 En cas de nécessité, le département peut autoriser le placement de personnes
 handicapées dans des établissements privés et contribuer aux frais y relatifs.
-Art. 352
+Art. 35
 Répartition des dépenses de subventionnement à l'exploitation
 1
 La dépense globale des frais d'exploitation découlant des articles 31 à 34 de
@@ -396,10 +435,7 @@ la présente loi est répartie entre l'Etat et les communes, à raison d'un tier
 les communes et de deux tiers pour l'Etat.
 2
 La contribution des communes est répartie selon les critères de la loi sur
-l’harmonisation du financement des régimes sociaux et d’insertion socioprofessionnelle.
-
-850.6
--8-
+l’harmonisation du financement des régimes sociaux et d’insertion socioprofessionnelle.9
 
 Chapitre 6: Dispositions diverses
 Art. 36
@@ -420,7 +456,22 @@ Commission
 Il est constitué une commission cantonale pour les personnes handicapées.
 Les milieux intéressés y sont représentés. Le Conseil d'Etat en fixe la
 composition et en désigne les membres sur la proposition du département.
-2
+
+8
+
+Nouvelle teneur selon le ch. II/16 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+9
+Nouvelle teneur selon le ch. II/16 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+
+850.6
+-92
+
 Cette commission cantonale est un organe consultatif du Conseil d'Etat dans
 les domaines concernant les personnes handicapées.
 3
@@ -453,37 +504,17 @@ La présente loi abroge:
 – le décret du 12 mai 1982 concernant les mesures d'intégration
 professionnelle des handicapés, ainsi que toutes autres dispositions
 contraires prises antérieurement par le canton en la matière.
-
-850.6
--9Art. 42
+Art. 42
 Entrée en vigueur
 1
 La présente loi est soumise à la votation populaire.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur.
+Le Conseil d'Etat fixe la date de son entrée en vigueur. 10
 Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 31
 janvier 1991.
 Le président du Grand Conseil: Bernard Premand
 Les secrétaires: Jean-Dominique Cipolla, Hermann Fux
-Intitulé et modifications
 
-Publication
+10
 
-L sur l’intégration des personnes handicapées du
-31 janvier 1991
-RO/VS 1992,9
-1
-L sur les subventions du 13 novembre 1995: n.: art.
-3bis
-RO/VS 1996, 54
-2
-Modification du 13 septembre 2007: n.t.: art. 25,
-26, 28, 32, 35 (valable jusqu’au 31.12.2010)
-BO No 52/2007
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-Entrée
-en vigueur
-1.3.1993
-1.5.1996
-1.1.2008
+Entrée en vigueur le 1 er mars 1993 (RO/VS 1992, 9)
