@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.520"
 title: "Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid"
 lang: "de"
-version: "1953-10-29"
-source: "https://www.lexfind.ch/tolv/81710/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16578"
 format: "pdf-layout"
 ---
@@ -37,21 +37,23 @@ beschliesst:
 
 <sup>2</sup> Das Nähere ordnet der Regierungsrat in einer Vereinbarung mit dem Schweizerischen Azetylenverein.
 
-###### § 4
+###### § 4[^2]
 
-Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten Lager, Apparate und Anlagen geltenden Vorschriften werden nach der Verordnung über Verhängung von Geldbussen von den Bezirksämtern mit Fr. 5.- bis Fr. 500.- gebüsst.
+Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 500.-- gebüsst.
 
 ###### § 5
 
-Die kantonsrätliche Verordnung betreffend Herstellung und Verwendung des Azetylengases vom 7. August 1902[^2] wird aufgehoben.
+Die kantonsrätliche Verordnung betreffend Herstellung und Verwendung des Azetylengases vom 7. August 1902[^3] wird aufgehoben.
 
 ###### § 6
 
-Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.
+Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.[^4]
 
 ###### § 7
 
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 
-[^1]: GS 13-486.
-[^2]: GS 4-182.
+[^1]: GS 13-486 mit Änderung vom 18. November 2009 (JV, GS 22-82ac).
+[^2]: Fassung vom 18. November 2009.
+[^3]: GS 4-182.
+[^4]: Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
