@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.211"
 title: "Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81477/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16533"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Der Kanton überweist der Ausgleichskasse Schwyz rechtzeitig die zur Auszahlung 
 2
 Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Ausgleichskasse Schwyz zu überprüfen.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 1
 
@@ -72,6 +72,7 @@ Bemessung der Gemeindeanteile
 Für die Berechnung der einzelnen Gemeindeanteile (§ 10 Abs. 2 des Gesetzes)
 ist die Einwohnerzahl gemäss der jährlichen Statistik des Volkswirtschaftsdepartements über die Personen mit zivilrechtlichem Wohnsitz in den Gemeinden
 massgebend.
+
 II. Heimtaxen und Betrag für persönliche Auslagen
 §6
 
@@ -90,6 +91,19 @@ Vorübergehender Heimaufenthalt
 
 Bei einem vorübergehenden Heimaufenthalt wird die Ergänzungsleistung wie bei
 zu Hause lebenden Personen berechnet.
+§ 7a 3
+
+Tagestaxen bei pflegebedürftigen Personen
+
+1
+Als anrechenbare Tagestaxen gemäss § 5 Abs. 1 des Gesetzes werden bei
+pflegebedürftigen Personen höchstens 700 Prozent des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt. Diese Begrenzung gilt nicht, wenn aufgrund einer Schwerstpflegebedürftigkeit höhere Pflegekosten in Rechnung gestellt werden.
+2
+Eine Schwerstpflegebedürftigkeit ist ausgewiesen, wenn der zeitliche Pflegebedarf gemäss Art. 7a der Krankenpflege-Leistungsverordnung4 höher ist als
+240 Minuten pro Tag.
+3
+Je 20 Minuten höherem Pflegebedarf erhöht sich der Ansatz bei einem Pflegeheimaufenthalt gemäss § 5 Abs. 1 des Gesetzes um 40 Prozent, jedoch höchstens auf 1 100 Prozent.
+
 III. Krankheits- und Behinderungskosten
 
 1. Allgemeine Bestimmungen
@@ -99,8 +113,11 @@ Zeitlich massgebende Kosten
 
 Ausgewiesene Krankheits- und Behinderungskosten werden vergütet, wenn die
 Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht wird
+2
+
+362.211
 und die Kosten in einem Zeitabschnitt entstanden sind, während dem die Voraussetzungen nach den Artikeln 4 – 6 des Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober
-20063 erfüllt sind.
+20065 erfüllt sind.
 §9
 
 Verhältnis zu Leistungen anderer Versicherungen
@@ -117,9 +134,6 @@ angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung
 nicht von den ausgewiesenen Kosten abgezogen.
 1
 
-2
-
-362.211
 § 10
 
 Vergütung nach dem Tod des Versicherten
@@ -148,14 +162,20 @@ für die Anschaffung von Hilfsmitteln im Ausland werden nicht vergütet.
 
 Vergütung von Zahnbehandlungskosten
 
+1
 Für die Vergütung sind der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen sowie für zahntechnische Arbeiten massgebend.
-2
+
+SRSZ 1.2.2011
+
+3
+
+362.211
 Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich
 höher als Fr. 2 500.--, so ist der EL-Stelle vor der Behandlung ein Kostenvoranschlag einzureichen.
 3
 Wurde eine Behandlung von über Fr. 2 500.-- ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens Fr. 2 500.-- vergütet. Eine höhere Vergütung ist möglich, wenn der Versicherte nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt ist.
-1
+2
 
 3. Kosten für Hilfe, Pflege und Betreuung zu Hause sowie in Tagesstrukturen
 (Art. 14 Abs. 1 Bst. b ELG)
@@ -163,19 +183,14 @@ Wurde eine Behandlung von über Fr. 2 500.-- ohne genehmigten Kostenvoranschlag 
 
 Haushalthilfe
 
+1
 Die notwendige hauswirtschaftliche Hilfe im eigenen Haushalt wird vergütet,
 wenn die Hilfe durch eine anerkannte Spitexorganisation erbracht wird.
 2
 Wird die Hilfe durch eine Person erbracht, welche nicht im gleichen Haushalt
 wohnt oder nicht über eine anerkannte Spitexorganisation eingesetzt wird, können pro Stunde höchstens Fr. 25.-- und pro Jahr höchstens Fr. 4 800.-- vergütet
 werden.
-1
 
-SRSZ 1.2.2008
-
-3
-
-362.211
 § 14
 
 Kosten für Hilfe, Pflege und Betreuung zu Hause (Art. 14 Abs. 1
@@ -209,6 +224,9 @@ von einer anerkannten Spitexorganisation erbracht werden kann, und das Anforderu
 Wird die von der Ausgleichskasse Schwyz bestimmte Fachperson nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die Kosten
 nicht vergütet.
 
+4
+
+362.211
 § 16
 
 c) Kosten für Pflege und Betreuung durch Familienangehörige
@@ -241,10 +259,6 @@ a) bei Beschäftigungen mit einer Entlöhnung in Geld von über Fr. 50.-- pro
 Monat;
 b) bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 ELG.
 
-4
-
-362.211
-
 4. Kosten für Bade- und Erholungskuren (Art. 14 Abs. 1 Bst. c ELG)
 § 18
 
@@ -264,6 +278,7 @@ vollen Kosten nach Abzug der Leistungen Dritter und eines angemessenen Betrages 
 
 Erholungskuren
 
+1
 Die Kosten für ärztlich verordnete Erholungskuren werden nach Abzug der
 Leistungen Dritter und eines angemessenen Betrages für den Lebensunterhalt
 vergütet, wenn die Kur in einem Heim oder Spital durchgeführt wurde.
@@ -271,7 +286,12 @@ vergütet, wenn die Kur in einem Heim oder Spital durchgeführt wurde.
 Erbringt die Krankenkasse keine Leistungen für Pflegemassnahmen gemäss
 KVG, so kann höchsten pro Tag der Ansatz gemäss § 5 Abs. 1 des Gesetzes für
 nicht pflegebedürftige Personen vergütet werden.
-1
+
+SRSZ 1.2.2011
+
+5
+
+362.211
 
 5. Diätkosten (Art. 14 Abs. 1 Bst. d ELG)
 § 20
@@ -284,8 +304,8 @@ Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten
 Es wird höchstens ein jährlicher Pauschalbetrag von Fr. 2 100.-- vergütet.
 1
 
-6. Transportkosten zur nächstgelegenen Behandlungsstelle (Art. 14 Abs. 1 Bst.
-e ELG)
+6. Transportkosten zur nächstgelegenen Behandlungsstelle (Art. 14 Abs. 1
+Bst. e ELG)
 § 21
 
 Transportkosten
@@ -302,20 +322,15 @@ anderen Transportmittels angewiesen, so werden diese Kosten vergütet.
 Transportkosten zu den Tagesstrukturen sind den medizinischen Behandlungsorten gleichgestellt.
 1
 
-SRSZ 1.2.2008
-
-5
-
-362.211
-
 7. Hilfsmittel (Art. 14 Abs. 1 Bst. f ELG)
-§ 22
+§ 22 6
 
 Anspruch
 
 Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 Bst. f
 ELG Anspruch auf die Vergütung der Anschaffungskosten oder auf die leihweise
-Abgabe der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte).
+Abgabe der in § 25a aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte
+und Behandlungsgeräte).
 2
 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel
 nicht aufgrund der Bestimmungen der AHV, der IV oder der Kranken-, Unfall-,
@@ -323,24 +338,35 @@ oder Militärversicherung abgegeben werden.
 3
 Die Anschaffung- und Mietkosten werden vergütet, sofern die Ausführungen
 des Hilfsmittels einfach und zweckmässig sind.
+4
+Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel kein Anspruch
+auf ein neues Gerät.
 1
 
-§ 23
+§ 23 7
 
 Besondere Bestimmungen
 
 1
 Bezüger von Ergänzungsleistungen haben Anspruch auf die Vergütung in der
 Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
+
+6
+
+362.211
 a) die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
-Altersversicherung4 aufgeführt sind; und
+Altersversicherung8 aufgeführt sind; und
 b) an welche die AHV einen Kostenbeitrag geleistet hat.
 2
 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen
 eines chirurgischen Eingriffes eingesetzt werden.
 3
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-
+4
+Zusatzkosten für Materialien, welche für den Betrieb eines Hilfsmittels notwendig sind, können übernommen werden, sofern der Bedarf ausgewiesen und
+die Kosten für die Materialien verhältnismässig hoch sind.
+5
+Die Abgabe von Zweitgeräten ist bei ausgewiesenem Bedarf möglich.
 § 24
 
 Abklärung
@@ -360,17 +386,37 @@ Bst. f ELG.
 
 Abgabe aus IV-Depots und Rücknahme
 
+1
 Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV-Depot
 vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
 2
 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener
 Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung
 massgebend.
-1
 
-6
+§ 25a 9
+
+Liste der Hilfsmittel
+
+Im Sinne dieser Verordnung gelten als Hilfsmittel:
+a) Rumpforthesen, sofern eine funktionelle Insuffizienz der Wirbelsäule mit
+erheblichen Rückenbeschwerden sowie klinisch und radiologisch nachweisbaren Veränderungen der Wirbelsäule vorliegt, die durch medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen ist,
+b) Atmungsapparate bei Ateminsuffizienz,
+c) Inhalationsapparate,
+d) Zusätze zu Sanitäreinrichtungen, sofern ein Versicherter ohne diesen Behelf
+allein nicht zur betreffenden Körperhygiene fähig ist,
+e) Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber für die
+Hauspflege notwendig ist,
+f) Elektrobetten, sofern ärztlich bescheinigt ist, dass ein Elektrobett für die
+Hauspflege eine absolute Notwendigkeit darstellt,
+g) Nachtstühle,
+SRSZ 1.2.2011
+
+7
 
 362.211
+h) Coxarthrosestühle,
+i) Aufzugständer (Bettgalgen).
 
 8. Kostenbeteiligung in der Krankenpflegeversicherung (Art. 14 Abs. 1 Bst. g
 ELG)
@@ -379,14 +425,15 @@ ELG)
 Franchise und Selbstbehalt
 
 Vergütet werden höchstens die minimalen Kostenbeteiligungen der Versicherten
-(Franchise und Selbstbehalt) nach Art. 64 des Bundesgesetzes über die Krankenversicherung.5
+(Franchise und Selbstbehalt) nach Art. 64 des Bundesgesetzes über die Krankenversicherung.10
 IV. Schlussbestimmungen
 § 27
 
 Aufhebung bisherigen Rechts
 
 Die Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung vom 21. Dezember 19706 wird aufgehoben.
+Hinterlassenen- und Invalidenversicherung vom 21. Dezember 197011 wird
+aufgehoben.
 § 28
 
 Inkrafttreten
@@ -395,166 +442,39 @@ Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt unter Vorbehalt der Genehmigung durch den Bund 7 am 1. Januar
-2008 in Kraft.8
+Sie tritt unter Vorbehalt der Genehmigung durch den Bund 12 am 1. Januar
+2008 in Kraft.13
 
-Anhang
-
-Liste Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (§ 21 Abs. 1)
-l. Hilfsmittel
+Anhang 14
 1
 
-Orthesen
-
-1.1
-
-Rumpforthesen,
-sofern eine funktionelle Insuffizienz der Wirbelsäule mit erheblichen
-Rückenbeschwerden sowie klinisch und radiologisch nachweisbaren
-Veränderungen der Wirbelsäule vorliegt, die durch medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen ist.
-
-2
-
-Schuhwerk
-
-2.1
-
-Kostspielige orthopädische Änderungen/Schuhzurichtungen an Konfektionsschuhen.
-
-SRSZ 1.2.2008
-
-7
-
-362.211
-3
-
-Starbrillen oder Kontaktlinsen nach Staroperation
-
-3.1
-
-Für provisorische Starbrillen direkt nach der Operation wird nur eine
-Leihgebühr von höchstens Fr. 60.-- vergütet.
-
-4
-
-Hilfsmittel für Blinde und hochgradig Sehschwache
-
-4.1*
-
-Blindenlangstöcke
-
-4.2*
-
-Blindenführhunde,
-sofern die Eignung des Versicherten als Führhundehalter erwiesen ist
-und er sich dank dieser Hilfe ausserhalb des Hauses selbstständig
-fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
-
-4.3*
-
-Punktschriftschreibmaschinen
-
-4.4*
-
-Tonbandgeräte,
-für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband gesprochener Literatur.
-
-5
-
-Hilfsmittel für den Kontakt mit der Umwelt
-
-5.1*
-
-Elektrische Schreibmaschinen,
-sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der
-oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
-Schreibmaschine bedienen kann.
-
-5.2*
-
-Automatische Schreibgeräte,
-sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist
-und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt
-treten kann.
-
-5.3*
-
-Tonbandgeräte,
-sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener
-Literatur auf einen solchen Behelf angewiesen ist.
-
-5.4*
-
-Seitenwendegeräte,
-sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät
-erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
-
-5.6*
-
-Steuerungsgeräte zur selbständigen Bedienung des Telefons,
-sofern ein schwerstgelähmter Versicherter, der nicht in einem Spital
-oder einer Institution für Chronischkranke untergebracht ist, nur durch
-diese Vorrichtung mit der Umwelt in Kontakt treten kann.
-
-8
-
-362.211
-II. Pflegehilfsgeräte und Behandlungsgeräte
-6*
-
-Atmungsapparate bei Ateminsuffizienz
-
-7*
-
-Inhalationsapparate
-
-8*
-
-Automatische Zusätze zu Sanitäreinrichtungen,
-sofern ein Versicherter ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist.
-
-9*
-
-Krankenheber,
-sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist.
-
-10*
-
-Elektrobetten,
-sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege
-eine absolute Notwendigkeit darstellt.
-
-11*
-
-Nachtstühle
-
-12*
-
-Coxarthrosestühle
-
-13*
-
-Aufzugständer (Bettgalgen)
-
-* Nur leihweise Abgabe
-1
-
-GS 21-122.
+GS 21-122 mit Änderung vom 3. November 2010 (PflegefinanzierungsV, GS 22-123a).
 SRSZ 362.100.
 3
-BBl 2006, S. 8389 ff.
+Neu eingefügt am 3. November 2010.
 4
-Verordnung vom 28. August 1978, SR 831.135.1.
+SR 832.112.31.
 5
-SR 832.10.
+BBl 2006, S. 8389 ff.
 6
-GS 15-827.
+Abs. 1 in der Fassung vom und Abs. 4 neu eingefügt am 3. November 2010.
 7
-Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
+Abs. 4 und 5 neu eingefügt am 3. November 2010.
 8
-Abl 2008 26.
+Verordnung vom 28. August 1978, SR 831.135.1.
+9
+Neu eingefügt am 3. November 2010.
+10
+SR 832.10.
+11
+GS 15-827.
+12
+Vom Eidg. Departement des Innern genehmigt am 15. Januar 2008.
+13
+Abl 2008 26. Änderung vom 3. November 2010 ist am 1. Januar 2011 (Abl 2010 2425) in
+Kraft getreten.
+14
+Aufgehoben am 3. November 2010.
 2
 
-SRSZ 1.2.2008
-
-9
+8
