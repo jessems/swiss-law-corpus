@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.111"
 title: "Verordnung des Regierungsrates über das Zivilstandswesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/92274/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/92276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18461"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ I. Allgemeine Bestimmungen
 Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das
 Zivilstandswesen 2) und ist in diesem Bereich Ausführungsvorschrift zum
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 3).
-§ 2
+§ 2 4)
 Die Zivilstandsämter der Bezirke haben ihren jeweiligen Amtssitz in
-Amriswil, Arbon, Diessenhofen, Frauenfeld, Kreuzlingen, Sirnach, Steckborn und Weinfelden.
-§ 3 4)
-Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV 5)) können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene
+Amriswil, Frauenfeld, Kreuzlingen, Sirnach und Weinfelden.
+§ 3 5)
+Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV 6)) können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene
 Partnerschaften periodisch veröffentlichen.
 § 4
 Urteile der kantonalen Gerichte, die eine Änderung des Personenstandes
@@ -43,14 +43,18 @@ Gerichtsurteilen
 
 1) Vom Bund genehmigt im August 2005.
 2) SR 211.112
-3) 210
-4) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
+3) 210.1
+4) Fassung gemäss RRV vom 4. Mai 2010, vom Bund genehmigt am 29. Juni
+
+2010, in Kraft gesetzt auf den 1. Januar 2011.
+
+5) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
 
 nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
 
-5) SR 211.112.2
+6) SR 211.112.2
 
-1/2007
+1/2011
 
 1
 
@@ -105,7 +109,7 @@ nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
 
 2
 
-1/2007
+1/2011
 
 Zivilstandswesen - RRV
 
@@ -118,28 +122,29 @@ Die von der Gemeinde bezeichnete Amtsstelle hat den Todesfall unverzüglich dem 
 3
 Todesfälle in Spitälern, Alters- und Pflegeheimen sowie Anstalten sind
 direkt dem zuständigen Zivilstandsamt zu melden.
-§ 9
-Das Bezirksamt ist für die Ausstellung des Leichenpasses zuständig.
+§ 9 1)
+1
+Das Amt für Handelsregister und Zivilstandswesen ist für die
+Ausstellung des Leichenpasses zuständig.
 2
-Das Bezirksamt ist für die ausnahmsweise Bewilligung der Bestattung
-gemäss Artikel 36 Absatz 2 ZStV 1) zuständig.
+Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Artikel 36 Absatz 2 ZStV 2)
+zuständig.
+§ 10 1)
 1
-
-§ 10
-1
-Wer ein Kind unbekannter Abstammung findet, hat umgehend das
-Bezirksamt des Auffindungsortes zu benachrichtigen.
+Wer ein Kind unbekannter Abstammung findet, hat umgehend die
+Kantonspolizei zu benachrichtigen.
 2
-Es veranlasst umgehend die polizeilichen Ermittlungen und erstattet dem
-zuständigen Zivilstandsamt Meldung.
-§ 11 2)
-1
+Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet
+dem zuständigen Zivilstandsamt Meldung.
+§ 11 3)
 Für die Durchführung der Trauung wird keine Gebühr erhoben, wenn der
 Bräutigam oder die Braut im betroffenen Zivilstandskreis Wohnsitz hat.
 2
 Für die Beurkundung der eingetragenen Partnerschaft wird keine Gebühr
 erhoben, wenn eine der beiden Partnerinnen oder einer der beiden Partner
 im betroffenen Zivilstandskreis Wohnsitz hat.
+1
+
 § 12
 Die vor 1876 von den Pfarrämtern geführten Zivilstandsregister bis zum
 Jahre 1800 zurück und die Zivilstandsregister, die älter als 120 Jahre sind,
@@ -164,12 +169,16 @@ Partnerschaft
 
 Register
 
-1) SR 211.112.2
-2) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
+1) Fassung gemäss RRV vom 4. Mai 2010 vom Bund genehmigt am 29. Juni 2010,
+
+in Kraft gesetzt auf den 1. Januar 2011.
+
+2) SR 211.112.2
+3) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
 
 nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
 
-1/2007
+1/2011
 
 3
 
@@ -178,38 +187,18 @@ nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
 Zivilstandswesen - RRV
 
 IV. Übergangs- und Schlussbestimmungen
-Ehevorbereitungsverfahren,
-Trauung
-
-Übrige
-Zivilstandsfälle
-
-Aufhebung
-bisherigen
-Rechtes
+§§ 13 - 15 1)
 
 Inkrafttreten
 
-4
-
-§ 13
-1
-Verfahren um Durchführung des Ehevorbereitungsverfahrens, die bis
-zum 30. Juni 2005 eingeleitet werden, können von den bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten zu Ende geführt werden.
-2
-Die bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten können
-Trauungen bis zum 30. September 2005 vornehmen, wenn bis zum
-30. Juni 2005 das Ehevorbereitungsverfahren abgeschlossen ist oder eine
-Trauungsermächtigung vorgewiesen wird.
-§ 14
-Zivilstandsfälle, die am 30. Juni 2005 hängig sind, sind vorbehältlich von
-§ 13 an das Zivilstandsamt des zuständigen Bezirks zur Weiterbehandlung
-zu übergeben.
-§ 15
-Die Verordnung des Regierungsrates über das Zivilstandswesen vom
-20. Dezember 1999 wird aufgehoben.
 § 16
 Diese Verordnung tritt nach Genehmigung des Bundes auf den 1. Juli
 2005 in Kraft.
 
-1/2007
+1) Fassung gemäss RRV vom 4. Mai 2010, vom Bund genehmigt am 29. Juni
+
+2010, in Kraft gesetzt auf den 1. Januar 2011.
+
+4
+
+1/2011
