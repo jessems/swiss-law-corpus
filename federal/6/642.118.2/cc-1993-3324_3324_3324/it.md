@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo1)
-del 19 ottobre 1993 (Stato 1° agosto 2008)
+del 19 ottobre 1993 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -380,7 +380,7 @@ cassa di compensazione AVS.
 6
 
 Introdotta dal n. 1 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RS 822.411).
+1° gen. 2008 (RU 2007 373).
 RS 831.101
 
 Imposta alla fonte
@@ -420,6 +420,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1995.
 Imposte
 
 Appendice9
+(art. 3 cpv. 3, 4 cpv. 1, 11 cpv. 1 e art. 12)
 1.
 
 L’imposta alla fonte sui proventi sostitutivi di cui all’articolo 3 capoverso 3
@@ -434,7 +435,8 @@ effettuata quando in un anno civile le entrate lorde superano 120 000 franchi.
 
 L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in
 capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli
-articoli 36, 38 e 204 LIFD, come segue:
+articoli 38, 204 e 214 LIFD, come segue:
+–
 –
 –
 –
@@ -448,22 +450,25 @@ sui seguenti
 sui seguenti
 sui seguenti
 sui seguenti
+sui seguenti
 
 25 000 franchi
 25 000 franchi
 25 000 franchi
 25 000 franchi
 25 000 franchi
-650 000 franchi
+25 000 franchi
+740 000 franchi
 
 0,00 %
-0,25 %
-0,65 %
-1,10 %
-1,70 %
+0,20 %
+0,55 %
+0,90 %
+1,30 %
+2,05 %
 2,60 %
 
-Sulle prestazioni in capitale superiori a 775 000 franchi l’imposta alla fonte
+Sulle prestazioni in capitale superiori a 890 000 franchi l’imposta alla fonte
 ammonta uniformemente al 2,30 per cento dell’ammontare lordo.
 4.
 
@@ -494,6 +499,5 @@ per anno civile;
 fr. 1000.—
 per anno civile.
 
-Introdotta dal n. I dell’O del DFF del 2 ago. 1994, in vigore dal 1° gen. 1995
-(RU 1994 1788). Aggiornata dal n. I dell’O del DFF del 10 lug. 2006,
-in vigore dal 1° gen. 2007 (RU 2006 4277).
+Introdotta dal n. I dell’O del DFF del 2 ago. 1994 (RU 1994 1788). Aggiornata dal n. I
+dell’O del DFF del 28 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4481).
