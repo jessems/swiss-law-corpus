@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.16"
 title: "Verordnung über den Preis der amtlichen Veröffentlichungen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/29381/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6184"
 format: "pdf"
 ---
@@ -33,8 +33,11 @@ Sur la proposition de la Chancellerie d’Etat,
 Arrête :
 1. PRIX DE BASE
 Art. 1
+
 Recueil officiel
+
 1 Les prix pour le Recueil officiel fribourgeois (ROF) sont les suivants :
+
 Fr.
 
 a) livraison annuelle dans une langue
@@ -48,10 +51,12 @@ part (art. 4).
 
 Publications officielles, prix – O
 
+Art. 2
+
 124.16
 
-Art. 2
 Recueil systématique
+
 Les prix pour le Recueil systématique de la législation fribourgeoise (RSF)
 sont les suivants (par langue) :
 Fr.
@@ -82,6 +87,8 @@ partie IX
 mise à jour semestrielle complète
 mise à jour semestrielle d'une partie séparée
 
+Art. 3
+
 1070.–
 170.–
 140.–
@@ -95,10 +102,20 @@ mise à jour semestrielle d'une partie séparée
 80.–
 selon le volume
 
-Art. 3
 Feuille officielle
-1 Le prix de l’abonnement annuel à la Feuille officielle (FO) est de 82
-francs. Le prix au numéro est de 2 francs.
+
+1 Les prix pour la Feuille officielle (FO) sont les suivants :
+
+Fr.
+
+a) abonnement annuel simple
+(version imprimée ou électronique)
+85.–
+b) abonnement annuel combiné
+(versions imprimée et électronique)
+100.–
+c) numéro séparé (version imprimée uniquement)
+2.–
 2 Le prix à payer pour les insertions dans la Feuille officielle est fixé en
 accord avec la Chancellerie d’Etat.
 Art. 4
@@ -111,31 +128,45 @@ fonction de leur nombre de pages.
 2 Les prix sont bruts. Les frais d’emballage et d’expédition sont facturés en
 
 sus.
-Art. 5
-Autres publications officielles
-Le prix de vente des autres publications officielles est fixé par la
-Chancellerie d’Etat.
-2 Le prix de vente du Bulletin officiel des séances du Grand Conseil est
-fixé sur la proposition du Secrétariat du Grand Conseil.
-1
 
 2
 
 Publications officielles, prix – O
 
+Art. 5
+
 124.16
 
+Autres publications officielles
+
+1
+
+Le prix de vente des autres publications officielles est fixé par la
+Chancellerie d’Etat.
+2 Le prix de vente du Bulletin officiel des séances du Grand Conseil est fixé
+sur la proposition du Secrétariat du Grand Conseil.
 2. GRATUITÉ
 Art. 6
+
 Recueil officiel
+
 1 Obtiennent, sur demande, un abonnement gratuit au Recueil officiel :
-a) les membres du Conseil d’Etat et du Grand Conseil ;
-b) le Secrétariat du Grand Conseil ;
-c) les autorités judiciaires du canton ;
-d) les préfectures ;
-e) les communes du canton ;
-f) les personnes du canton élues aux Chambres fédérales ;
-g) la Chancellerie fédérale, les tribunaux fédéraux et les offices fédéraux
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+les membres du Conseil d’Etat et du Grand Conseil ;
+le Secrétariat du Grand Conseil ;
+les autorités judiciaires du canton ;
+les préfectures ;
+les communes du canton ;
+les personnes du canton élues aux Chambres fédérales ;
+la Chancellerie fédérale, les tribunaux fédéraux et les offices fédéraux
 intéressés ;
 h) les universités suisses.
 2 Les Directions et leurs unités administratives reçoivent un abonnement
@@ -156,7 +187,13 @@ collection du Recueil systématique et ses mises à jour dans la mesure fixée
 par la Chancellerie d’Etat.
 1
 
+3
+
+Publications officielles, prix – O
+
 Art. 8
+
+124.16
 
 Feuille officielle
 
@@ -164,13 +201,6 @@ Feuille officielle
 
 a) les communes du canton ;
 b) les préfectures ;
-
-3
-
-Publications officielles, prix – O
-
-124.16
-
 c) les autorités judiciaires du canton.
 2 Obtiennent, sur demande, un abonnement gratuit à la Feuille officielle :
 a) les membres du Conseil d’Etat et du Grand Conseil ;
