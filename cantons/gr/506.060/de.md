@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45341/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Investitionsbeiträge
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2009
+1.01.2011
 
 1
 
@@ -105,7 +105,7 @@ ab 4 bis 6 Prozent CMI-Korrektur nach unten, Reduktion um 4 Prozent
 ab 6 Prozent CMI-Korrektur nach unten, Reduktion um 6 Prozent
 1
 
-1.01.2009
+1.01.2011
 
 Verordnung zum Krankenpflegegesetz
 
@@ -156,7 +156,7 @@ Fallzahlen mit Angaben über die Herkunft, das Alter, den Kostenträger und die 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
 2) BR 506.000
-1.01.2009
+1.01.2011
 
 3
 
@@ -166,6 +166,7 @@ Verordnung zum Krankenpflegegesetz
 c)
 d)
 e)
+
 f)
 
 Auszahlung der
@@ -173,6 +174,7 @@ Betriebs- und
 Investitionsbeiträge
 
 Art. 8
+1
 Auf der Basis der provisorischen Fallzahlen werden jeweils bis Ende des
 Quartalsfolgemonats provisorische Leistungsbeiträge ausgerichtet.
 2
@@ -180,34 +182,46 @@ Die definitive Festsetzung der Leistungsbeiträge erfolgt durch das Gesundheitsa
 3
 Die übrigen Betriebsbeiträge und die Investitionsbeiträge des Kantons
 werden jeweils zu einem Viertel am Ende jedes Quartals ausgerichtet.
-1
 
 II.
 Anforderungen
+
+jeweils innert 30 Tagen nach Ende eines Quartals die Daten der medizinischen Statistik inklusive der fakultativen Daten im Minimaldatensatz;
+die für den Kantonsbeitrag massgebenden Finanzdaten anhand eines
+vom Gesundheitsamt zur Verfügung gestellten Formulars;
+1)bis spätestens am 31. März des Folgejahres die einer ordentlichen
+Revision gemäss Art. 727 OR unterzogene Jahresrechnung mit der
+Anlagebuchhaltung, den umfassenden Bericht der Revisionsstelle,
+die Kostenrechnung, das Ergebnis der von der Regierung vorgegebenen Qualitätsmessungen, die Fluktuationsrate des Personals, die Absenzenrate des Personals sowie die vom Gesundheitsamt verlangten
+Daten;
+die Anstellungsverträge mit den Chefärzten und Leitenden Ärzten.
 
 Rechnungslegung der Spitäler
 
 Art. 9
 1
 Spitäler, die Anspruch auf den kantonalen Betriebsbeitrag erheben, sind
-verpflichtet, die Kosten und Leistungen gemäss der Verordnung des Bundesrates über die Kostenermittlung und die Leistungserfassung durch
-Spitäler und Pflegeheime in der Krankenversicherung (VKL) 1) zu ermitteln und zu erfassen.
+verpflichtet, die Kosten und Leistungen gemäss der Verordnung des Bundesrates über die Kostenermittlung und die Leistungserfassung durch Spitäler und Pflegeheime in der Krankenversicherung (VKL) 2) zu ermitteln
+und zu erfassen.
 2
 Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 3
 Spitäler mit einer Pflegeabteilung haben für diese eine separate Rechnung zu führen.
 
+1) Fassung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
+
+getreten
+2) SR 832.104
+
+4
+
+1.01.2011
+
+Verordnung zum Krankenpflegegesetz
+
 III.
 
-Investitionsbeiträge
-
-jeweils innert 30 Tagen nach Ende eines Quartals die Daten der medizinischen Statistik inklusive der fakultativen Daten im Minimaldatensatz;
-die für den Kantonsbeitrag massgebenden Finanzdaten anhand eines
-vom Gesundheitsamt zur Verfügung gestellten Formulars;
-bis spätestens am 31. März des Folgejahres die Jahresrechnung mit
-der Anlagebuchhaltung, die Kostenrechnung sowie die übrigen vom
-Gesundheitsamt verlangten Unterlagen;
-die Anstellungsverträge mit den Chefärzten und Leitenden Ärzten.
+506.060
 
 Beiträge an die Angebote zur stationären Pflege und
 Betreuung von Langzeitpatienten und von betagten
@@ -215,18 +229,8 @@ Personen
 
 Art. 10
 1
-Das Departement erteilt nach Beurteilung der Grundlagen zu Zweckbestimmung, Bedarf, Standortwahl, Betriebsführungskonzept, Raumprogramm, Kostenschätzung, Terminplan und Finanzierung die zur Weiterbearbeitung des Projekts notwendigen Weisungen.
-
-1) SR 832.104
-
-4
-
-1.01.2009
-
-Verordnung zum Krankenpflegegesetz
-
-506.060
-
+Das Departement erteilt nach Beurteilung der Grundlagen zu Zweckbe- Investitionsstimmung, Bedarf, Standortwahl, Betriebsführungskonzept, Raumpro- beiträge
+gramm, Kostenschätzung, Terminplan und Finanzierung die zur Weiterbearbeitung des Projekts notwendigen Weisungen.
 2
 Die Regierung entscheidet gestützt auf das gemäss den Weisungen des
 Departementes überarbeitete Projekt über die Beitragsberechtigung und
@@ -234,34 +238,130 @@ die Höhe des kantonalen Beitrags.
 3
 Investitionsbeiträge werden nur gewährt, wenn der Bedarf ausgewiesen
 ist und eine positive Stellungnahme der Planungsregion vorliegt.
-
-Art. 11
+Art. 11 1)
 1
 Als wirtschaftliche Alters- und Pflegeheime und Pflegegruppen gelten Festlegung
-die Institutionen mit dem tiefsten durchschnittlichen Aufwand pro Pflege- Maximaltarife
-tag, die:
-a) im Besitz einer Betriebsbewilligung ohne Auflagen sind und
-b) zusammen in dem der Beschlussfassung vorangehenden Jahr mindestens 75 Prozent der von den beitragsberechtigten Institutionen mit einer Betriebsbewilligung ohne Auflagen ausgewiesenen Pflegetage erbracht haben.
+die Institutionen mit den tiefsten durchschnittlichen Kosten pro Pflegetag, anerkannte
+Kosten
+die
+a) im Besitz einer Betriebsbewilligung ohne Auflagen zu den in Artikel
+16 Absatz 1 Litera d und e, Artikel 17 Absatz 1 und Artikel 18 der
+Verordnung zum Gesundheitsgesetz vorgegebenen Anforderungen an
+die Strukturqualität sind und
+b) in dem der Beschlussfassung vorangehenden Jahr mindestens 75 Prozent der von den Institutionen gemäss Litera a ausgewiesenen Pflegetage erbracht haben.
 2
-Der durchschnittliche Aufwand pro Pflegetag ergibt sich aus den Pensions-, Betreuungs- und Pflegekosten bei durchschnittlicher Pflegebedürftigkeit gemäss Kostenrechnung. Für die Anlagenutzung werden Kosten
-bis zu zehn Franken pro Pflegetag anerkannt.
+Die durchschnittlichen Kosten pro Pflegetag ergeben sich aus dem Total
+der Pensions-, Betreuungs- und Pflegekosten bei mittlerem Pflegebedarf.
 3
-Der Investitionsanteil an dem von den Alters- und Pflegeheimen und
-Pflegegruppen erhobenen Tarif ist in der Betriebsrechnung separat aufzuführen und in der Bilanz als zweckgebundene Reserve für Neuinvestitionen zu verbuchen.
-4
-Die Alters- und Pflegeheime und Pflegegruppen sind verpflichtet, die
-vom Gesundheitsamt verlangten Unterlagen bis am 31. März des Folgejahres einzureichen.
+Das Departement legt anhand des gewichteten arithmetischen Mittels der
+durchschnittlichen Kosten der wirtschaftlichen Alters- und Pflegeheime
+und Pflegegruppen die anerkannten Kosten und die maximale Kostenbeteiligung der Bewohner gemäss Artikel 21b Absatz 1 des Gesetzes fest.
+Für die Instandsetzung und Erneuerung werden 25 Franken pro Pflegetag
+anerkannt.
+Art. 11a 2)
+Alters- und Pflegeheime und Pflegegruppen, die Anspruch auf Leistungs- Leistungsbeiträge
+1. Einzureichende
+beiträge erheben, haben dem Gesundheitsamt
+Unterlagen
+1) Fassung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
+
+getreten
+2) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
+
+getreten
+1.01.2011
+
 5
-Die Maximaltarife der Alters- und Pflegeheime und Pflegegruppen, die
-die vom Gesundheitsamt verlangten Unterlagen nicht einreichen, werden
-maximal in der Höhe des Vorjahres festgelegt.
+
+506.060
+
+Verordnung zum Krankenpflegegesetz
+a)
+
+b)
+c)
+
+2. Auszahlung
+
+3. Rechnungslegung
+
+die einer ordentlichen Revision gemäss Art. 727 OR unterzogene Jahresrechnung mit der Anlagebuchhaltung, den umfassenden Bericht
+der Revisionsstelle, die Kostenrechnung, das Ergebnis der von der
+Regierung vorgegebenen Qualitätsmessungen, die Fluktuationsrate
+des Personals, die Absenzenrate des Personals sowie die vom Gesundheitsamt verlangten Daten bis am 31. März des Folgejahres einzureichen;
+jeweils innert zehn Tagen nach Ende eines Quartals die Anzahl der je
+Pflegebedarfsstufe erbrachten Pflegetage für Pflegeleistungen und für
+Leistungen der Akut- und Übergangspflege zu melden;
+bis am 31. März des Folgejahres die für die Überprüfung der Anforderungen an die Strukturqualität im Beitragsjahr erforderlichen Unterlagen einzureichen.
+
+Art. 11b 1)
+1
+Das Gesundheitsamt richtet auf Basis der je Pflegebedarfsstufe gemeldeten Pflegetage für Pflegeleistungen und für Leistungen der Akut- und
+Übergangspflege jeweils bis Ende des Quartalsfolgemonats provisorische
+Leistungsbeiträge aus.
+2
+Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfolgt nach Prüfung der massgebenden Daten.
+3
+Artikel 2 gilt sinngemäss.
+Art. 11c 2)
+1
+Die Jahresrechnung ist gemäss den von der Stiftung für Fachempfehlungen zur Rechnungslegung erlassenen Grundsätzen zur Rechnungslegung
+(Swiss GAAP FER) und dem darauf beruhenden Handbuch des Bündner
+Spital- und Heimverbandes zu erstellen. Das Handbuch ist vom Gesundheitsamt zu genehmigen.
+2
+Die freien Reserven dürfen einen halben Jahresumsatz und die zweckgebundenen Reserven für die Instandsetzung und Erneuerung der Anlagen
+die Differenz zwischen dem Anschaffungswert und dem Restwert der Anlagen nicht übersteigen.
+3
+Investitionen mit einem Anschaffungswert von 10 000 Franken oder
+mehr pro Objekt sind in der Anlagebuchhaltung zu erfassen und während
+der Nutzungsdauer linear abzuschreiben. Die Nutzungsdauer richtet sich
+nach dem Handbuch Anlagebuchhaltung für Alters- und Pflegeheime des
+Verbands Heime und Institutionen Schweiz.
+
+1) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
+
+getreten
+2) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
+
+getreten
+
 6
-Die Artikel 2 und Artikel 9 Absätze 1 und 2 gelten sinngemäss.
+
+1.01.2011
+
+Verordnung zum Krankenpflegegesetz
+
+506.060
+
+Die Kostenrechnung ist gemäss dem Handbuch des Verbands Heime und
+Institutionen Schweiz und den Vorgaben des Gesundheitsamts zu erstellen.
+5
+Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
+4
+
+Art. 11d 1)
+1
+Eine Kürzung gemäss Artikel 21g Litera a des Gesetzes wird vorgenom- 4. Beitragsmen, wenn die Anforderungen gemäss Artikel 16 Absatz 1 Litera d und e, kürzung
+Artikel 17 Absatz 1 und Artikel 18 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
+2
+Auf eine Kürzung gemäss Artikel 21g Litera f des Gesetzes kann verzichtet werden, wenn für fehlende Ausbildungs- und Praktikumsplätze
+Abgeltungsbeiträge in den Ausbildungsfonds des Spital- und Heimverbandes Graubünden entrichtet werden.
+3
+Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden
+Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
+Art. 11e 2)
+1
+Die den Gemeinden einzureichenden Unterlagen wie auch die Periodi- Gemeinden
+zität der Auszahlung der kommunalen Leistungsbeiträge haben die Altersund Pflegeheime und die Pflegegruppen mit den zahlungspflichtigen
+Wohnsitzgemeinden zu vereinbaren.
+2
+Bezüglich der Finanzierung des Gemeindeanteils an den Pflegekosten
+von Personen, die direkt aus dem Ausland in ein Alters- und Pflegeheim
+oder in eine Pflegegruppe eintreten, haben sich die Gemeinden der betreffenden Planungsregion untereinander zu verständigen.
 
 IV.
 
-Beiträge an die Institutionen für Kinder- und
-Jugendpsychiatrie
+Beiträge an die Institutionen für Kinder- und Jugendpsychiatrie
 
 Art. 12
 1
@@ -272,9 +372,15 @@ Es können Vorschusszahlungen bis maximal 70 Prozent des Vorjahresdefizits ausge
 3
 Die Artikel 2 und Artikel 9 Absätze 1 und 2 gelten sinngemäss.
 
-1.01.2009
+1) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
 
-5
+getreten
+2) Einfügung gemäss RB vom 21. Dezember 2010: am 1. Januar 2011 in Kraft
+
+getreten
+1.01.2011
+
+7
 
 506.060
 
@@ -290,7 +396,7 @@ Einrichtungskosten
 Bau- und
 Einrichtungskosten
 
-6
+8
 
 Verordnung zum Krankenpflegegesetz
 
@@ -309,13 +415,11 @@ b) die Kosten des Erwerbs von betriebsnotwendigen Grundstücken und
 Gebäuden zu ortsüblichen Bedingungen.
 c) Anschlussgebühren und -beiträge für Erschliessungsanlagen wie
 Wasserversorgung, Kanalisation und Abwasserreinigungsanlagen,
-Elektrizität usw., soweit sie durch verbindliche Gemeindeerlasse festgelegt sind und die Standort- oder Regionalgemeinden ihre
-Kostenanteile leisten;
+Elektrizität usw., soweit sie durch verbindliche Gemeindeerlasse festgelegt sind und die Standort- oder Regionalgemeinden ihre Kostenanteile leisten;
 2
 Als anrechenbare Einrichtungskosten gelten die Kosten des betriebsnotwendigen Inventars.
 3
-Beiträge an die Kosten von Planungen und Wettbewerben vor der
-Genehmigung der Grundlagen gemäss Phase I werden nur geleistet, wenn
+Beiträge an die Kosten von Planungen und Wettbewerben vor der Genehmigung der Grundlagen gemäss Phase I werden nur geleistet, wenn
 das Departement der Auftragserteilung zugestimmt hat.
 Art. 15
 Es werden keine Beiträge geleistet an:
@@ -325,7 +429,7 @@ c) über das übliche Mass hinausgehende Gebühren für Baubewilligungen;
 d) Erschliessungskosten ausserhalb des eigentlichen Baugrundstückes
 sowie Perimeterbeiträge;
 e) Bauherren-Haftpflichtversicherungen und Selbstbehalte im Schadenfall sowie Bauversicherungen;
-1.01.2009
+1.01.2011
 
 Verordnung zum Krankenpflegegesetz
 f)
@@ -364,60 +468,105 @@ das Gesundheitsamt ausbezahlt.
 
 V.
 
-Beiträge an die Dienste der häuslichen Pflege und
-Betreuung
+Beiträge an die Dienste der häuslichen Pflege und Betreuung und an die anerkannten Pflegefachpersonen 1)
 
-Art. 17
-Ein Dienst der häuslichen Pflege und Betreuung wird als beitragsberech- Anerkennungsvoraussetzungen
-tigt anerkannt, wenn er:
-a) im Besitz eines Leistungsauftrags einer Gemeinde beziehungsweise
-einer Gemeindeverbindung ist;
-b) alle beitragsberechtigten Leistungen im gesamten Tätigkeitsgebiet erbringt.
-Art. 18
-1
-Pflege- oder betreuungsbedürftige Personen gemäss Artikel 31d Absatz 1 Anspruch auf
-Leistungen
-des Gesetzes sind:
-a) kranke, verunfallte, rekonvaleszente, behinderte, betagte und sterbende Menschen;
-b) Frauen vor und/oder nach der Geburt;
-c) pflegende Angehörige im Sinne einer vorübergehenden Entlastung.
-1.01.2009
+Art. 17 2)
+Selbständig erwerbende Pflegefachpersonen werden als beitragsberechtigt Anerkennungsvoraussetzungen
+anerkannt, wenn sie
+für Pflegefacha) eine zweijährige Berufserfahrung im Kompetenzbereich Pflege und personen
+Betreuung, welche nicht länger als fünf Jahre zurückliegt, nachwiesen;
+b) über ein Pflege- und Betreuungskonzept verfügen;
+c) an Werktagen während mindestens fünf Stunden telefonisch erreichbar sind;
 
-7
+1) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+1.01.2011
+
+9
 
 506.060
 
 Verordnung zum Krankenpflegegesetz
-Der Dienst kann vom Gesundheitsamt auf begründetes Gesuch hin von
-der Leistungspflicht befreit werden:
-a) bei aufwändigen Therapien, welche den Einsatz von ständig zu überwachenden medizintechnischen Geräten erfordern;
-b) bei ausgewiesener physischer oder psychischer Gefährdung der Mitarbeitenden oder anderweitiger Unzumutbarkeit der Leistungserbringung.
-2
+d)
+e)
+f)
+g)
+h)
+i)
+
+Anspruch auf
+Leistungen
 
 Beitragsberechtigte
 Leistungen
 
-Zeitbudget
+die Stellvertretung während Ferien und anderen Abwesenheiten geregelt ist;
+für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst rund
+um die Uhr bereitgestellt werden kann;
+eine vom Gesundheitsamt anerkannte Weiterbildung als Einsatzleiterin oder als Einsatzleiter absolviert haben;
+eine Schulung zur Abklärung des Pflegebedarfs auf dem aktuellen
+Instrument nachweisen;
+jährlich Weiterbildungen im Umfang von mindestens einem Prozent
+der geleisteten Stunden absolvieren;
+jährlich einen Qualitätsbericht gemäss Vereinbarung des Schweizer
+Berufsverbands der Pflegefachfrauen und Pflegefachmänner mit dem
+Branchenverband der Schweizerischen Krankenversicherer einreichen.
 
-Art. 19
+Art. 18
 1
-Pflegerische Leistungen gemäss Artikel 31a Absatz 2 Litera a des Gesetzes 1) sind die gemäss der Krankenversicherungsgesetzgebung von der
-obligatorischen Krankenpflegeversicherung zu übernehmenden Leistungen.
+Pflege- oder betreuungsbedürftige Personen gemäss Artikel 31d Absatz 1
+des Gesetzes sind:
+a) kranke, verunfallte, rekonvaleszente, behinderte, betagte und sterbende Menschen;
+b) Frauen vor und/oder nach der Geburt;
+c) pflegende Angehörige im Sinne einer vorübergehenden Entlastung.
+2 ) 1)
+Ein Dienst mit kommunalem Leistungsauftrag kann vom
+Gesundheitsamt auf begründetes Gesuch hin von der Leistungspflicht
+befreit werden:
+a) bei aufwändigen Therapien, welche den Einsatz von ständig zu überwachenden medizintechnischen Geräten erfordern;
+b) bei ausgewiesener physischer oder psychischer Gefährdung der Mitarbeitenden oder anderweitiger Unzumutbarkeit der Leistungserbringung.
+Art. 19 2)
+1
+Beitragsberechtigt sind Pflegeleistungen und Leistungen der Akut- und
+Übergangspflege für im Kanton wohnhafte Personen, an welche die obligatorische Krankenpflegeversicherung Beiträge leistet.
 2
-Hauswirtschaftliche und betreuerische Leistungen gemäss Artikel 31a
-Absatz 2 Litera b des Gesetzes sind:
-a) Unterstützung in der Haushaltsführung oder vorübergehende selbstständige Führung derselben;
+Beitragsberechtigte hauswirtschaftliche und betreuerische Leistungen
+sind folgende Leistungen für im Kanton wohnhafte Personen:
+
+1) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+
+10
+
+1.01.2011
+
+Verordnung zum Krankenpflegegesetz
+
+506.060
+
+a)
+
+Unterstützung in der Haushaltsführung oder vorübergehende selbstständige Führung derselben;
 b) Mithilfe in der Betreuung der Kinder, wenn der betreuende Elternteil
 wegen Krankheit, Unfall, Wochenbett oder Rekonvaleszenz ausfällt;
 c) Aktivierung, Anleitung und Begleitung zur Gestaltung des Alltags;
 d) Massnahmen zur Gesundheitsförderung und Prävention.
 3
-Der Mahlzeitendienst gemäss Artikel 31a Absatz 2 Litera c des Gesetzes
-umfasst die Lieferung von Mahlzeiten nach Hause.
+Der beitragsberechtigte Mahlzeitendienst umfasst die Lieferung von
+Mahlzeiten nach Hause für im Kanton wohnhafte Personen.
 Art. 20
+1
+Zeitbudget
 Der maximale Umfang der beitragsberechtigten Leistungen umfasst:
-a) bei den pflegerischen Leistungen den von den Krankenversicherern
-anerkannten Leistungsumfang;
+a) 1)bei den Pflegeleistungen und den Leistungen der Akut- und Übergangspflege den von den Krankenversicherern anerkannten Leistungsumfang;
 b) bei den hauswirtschaftlichen und betreuerischen Leistungen 20 Stunden pro Woche;
 c) beim Mahlzeitendienst eine Mahlzeit pro Tag.
 2
@@ -428,67 +577,146 @@ b) auf maximal 168 Stunden pro Woche bei Personen, denen der Eintritt
 in eine stationäre Einrichtung nicht möglich ist sowie bei Schwerkranken und Sterbenden;
 c) auf maximal 168 Stunden pro Woche bei Krankheit oder Unfall der
 Haushalt führenden Person in Haushalten mit unterstützungspflichtigen Kindern und Jugendlichen.
-1
-
-1) BR 506.000
-
-8
-
-1.01.2009
-
-Verordnung zum Krankenpflegegesetz
-
-506.060
-
+3 2)
+Der Umfang der beitragsberechtigten Leistungen gemäss Absatz 1 Litera b kann durch die Einsatzleitung während der Akut- und Übergangspflege auf maximal 168 Stunden pro Woche ausgedehnt werden.
 Art. 21
 Die Bedarfsabklärung ist vor dem ersten Einsatz bei den Klientinnen Bedarfsabklärung
 beziehungsweise Klienten zu Hause durchzuführen. Es ist ein schriftlicher
 Auftrag über die zu erbringenden Leistungen abzuschliessen.
 2
 In Fällen, welche einen sofortigen Einsatz notwendig machen, ist die Bedarfsabklärung innerhalb der nächsten fünf Arbeitstage durchzuführen.
-3
-Die zu erbringenden Leistungen sind regelmässig dem Bedarf anzupassen.
 1
 
-Art. 22
-1
-Als wirtschaftliche Dienste gelten die Dienste mit dem gemäss der en- Festlegung des
-geren Betriebsrechnung tiefsten Aufwand pro verrechenbare Stunde, die: anerkannten
-Aufwands
-a) im Besitz einer Betriebsbewilligung ohne Auflagen sind und
-b) zusammen in dem der Beschlussfassung vorangehenden Jahr mindestens 75 Prozent der von den beitragsberechtigten Diensten mit einer
-Betriebsbewilligung ohne Auflagen ausgewiesenen verrechenbaren
-Stunden erbracht haben.
-2
-Bei der Festlegung des pro Leistungskategorie und Leistungseinheit
-anerkannten Aufwands werden die gegenüber dem der Beschlussfassung
-vorangehenden Jahr durch die Teuerung und exogene Faktoren verursachten Aufwand- und Ertragsänderungen berücksichtigt.
-3 1)
-Das Departement legt die Leistungsbeiträge fest.
-Art. 23
-Leistungsbeiträge
-Dienste, die Anspruch auf Leistungsbeiträge erheben, haben:
-1. Einzureichende
-a) die statistischen Daten, die Jahresrechnung mit der Anlagebuchhal- Unterlagen
-tung und die Kostenrechnung gemäss den Vorgaben des Gesundheitsamts sowie die übrigen vom Gesundheitsamt verlangten Unterlagen
-bis am 31. März des Folgejahres einzureichen;
-b) jeweils innert zehn Tagen nach Ende eines Semesters die Anzahl der
-in den beitragsberechtigten Leistungskategorien erbrachten Leistungseinheiten zu melden;
-c) bis am 31. März des Folgejahres die für die Überprüfung der Anforderungen an die Strukturqualität im Beitragsjahr erforderlichen Unterlagen einzureichen.
+1) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-1) Einfügung gemäss Art. 1 Ziff. 9 der Verordnung betreffend die Übertragung von
+getreten
+2) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2009
+getreten
+1.01.2011
 
-9
+11
 
 506.060
 
-2. Auszahlung
+Verordnung zum Krankenpflegegesetz
+3
+Die zu erbringenden Leistungen sind regelmässig dem Bedarf anzupassen.
 
-3. Rechnungslegung
+Festlegung der
+anerkannten
+Kosten
+1. Dienste mit
+kommunalem
+Leistungsauftrag
+
+2. Dienste ohne
+kommunalen
+Leistungsauftrag
+und Pflegefachpersonen
+
+Leistungsbeiträge
+1. Einzureichende
+Unterlagen
+
+Art. 22 1)
+1
+Als wirtschaftliche Dienste gelten die Dienste mit den tiefsten durchschnittlichen Kosten pro verrechnete Stunde, die
+a) im Besitz einer Betriebsbewilligung ohne Auflagen zu den in Artikel
+21 Absatz 1 Litera b und c und Artikel 22 der Verordnung zum Gesundheitsgesetz vorgegebenen Anforderungen an die Strukturqualität
+sind und
+b) in dem der Beschlussfassung vorangehenden Jahr mindestens 75 Prozent der von den Diensten gemäss Litera a ausgewiesenen verrechneten Stunden erbracht haben.
+2
+…
+3
+Das Departement legt anhand des gewichteten arithmetischen Mittels der
+durchschnittlichen Kosten der wirtschaftlichen Dienste mit kommunalem
+Leistungsauftrag die anerkannten Kosten und die maximale Kostenbeteiligung der Klienten gemäss Artikel 31b Absatz 1 und 2 des Gesetzes fest.
+Art. 22a 2)
+Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag
+und der anerkannten Pflegefachpersonen betragen 85 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
+Art. 23
+3)Dienste und anerkannte Pflegefachpersonen, die Anspruch auf Leistungsbeiträge erheben, haben dem Gesundheitsamt:
+a) die statistischen Daten, die Jahresrechnung mit der Anlagebuchhaltung und die Kostenrechnung gemäss den Vorgaben des Gesundheitsamtes, das Ergebnis der von der Regierung vorgegebenen Qualitätsmessungen, die Fluktuationsrate des Personals, die Absenzenrate des
+Personals sowie die vom Gesundheitsamt verlangten Daten bis am
+31. März des Folgejahres einzureichen;
+b) jeweils innert zehn Tagen nach Ende eines Quartals die Anzahl der in
+den beitragsberechtigten Leistungskategorien erbrachten Leistungseinheiten zu melden;
+
+1) Fassung sowie Aufhebung von Absatz 2 gemäss RB vom 21. Dezember 2010;
+
+am 1. Januar 2011 in Kraft getreten
+2) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+3) Fassung
+
+Einleitungssatz sowie von Litera a und b gemäss RB vom 21.
+Dezember 2010; am 1. Januar 2011 in Kraft getreten
+
+12
+
+1.01.2011
+
+Verordnung zum Krankenpflegegesetz
+c)
+
+506.060
+
+bis am 31. März des Folgejahres die für die Überprüfung der Anforderungen an die Strukturqualität im Beitragsjahr erforderlichen Unterlagen einzureichen.
+
+Art. 24
+1 1)
+Das Gesundheitsamt richtet auf der Basis der pro beitragsberechtigte 2. Auszahlung
+Leistungskategorie gemeldeten Leistungseinheiten jeweils bis Ende des
+Quartalsfolgemonats provisorische Leistungsbeiträge aus.
+2 2)
+Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfolgt nach Prüfung der massgebenden Daten3
+Artikel 2 gilt sinngemäss.
+Art. 25
+3)Die Jahresrechnung ist gemäss den Vorgaben des Gesundheitsamts zu 3. Rechnungslegung
+erstellen.
+2 4)
+Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen.
+3
+Investitionen mit einem Anschaffungswert von über 3 000 Franken pro
+Objekt sind in der Anlagebuchhaltung zu erfassen und während der Nutzungsdauer linear abzuschreiben. Die Nutzungsdauer richtet sich nach
+dem Handbuch des Spitex Verbandes Schweiz.
+4 5)
+Die Kostenrechnung ist gemäss dem Handbuch des Spitex Verbandes
+Schweiz und den Vorgaben des Gesundheitsamts zu führen.
+5
+Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
+6 6)
+Das Gesundheitsamt kann bei den Diensten ohne kommunalen Leistungsauftrag sowie den anerkannten Pflegefachpersonen die Anforderungen an die Rechnungslegung reduzieren oder diese von der Pflicht zur
+Führung einer Kostenrechnung befreien.
+1
+
+1) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+3) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+4) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+5) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+6) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+1.01.2011
+
+13
+
+506.060
+
+4. Beitragskürzung
 
 Anstellung
 pflegender
@@ -496,34 +724,16 @@ Angehöriger
 
 Verordnung zum Krankenpflegegesetz
 
-Art. 24
+Art. 25a 1)
 1
-Das Gesundheitsamt richtet auf der Basis der pro beitragsberechtigte
-Leistungskategorie gemeldeten Leistungseinheiten jeweils bis Ende Januar beziehungsweise Juli provisorische Leistungsbeiträge aus.
+Eine Kürzung gemäss Artikel 31f Litera a des Gesetzes wird vorgenommen, wenn die personellen Anforderungen gemäss Artikel 21 Litera b und
+c und Artikel 22 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
 2
-Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfolgt nach Prüfung der statistischen Daten und der Finanzdaten.
+Auf eine Kürzung gemäss Artikel 31f Litera g des Gesetzes kann verzichtet werden, wenn für fehlende Ausbildungs- und Praktikumsplätze
+Ausbildungsbeiträge in den Ausbildungsfonds des Spitex Verbands Graubünden entrichtet werden.
 3
-Artikel 2 gilt sinngemäss.
-Art. 25
-Zur Ermittlung des engeren Ergebnisses der Betriebsrechnung sind folgende Aufwendungen und Erträge auszuscheiden:
-a) bei den Aufwendungen: Sämtliche Aufwendungen für die Erbringung
-von nicht beitragsberechtigten Leistungen; Spenden und Zuwendungen; Äufnung von Fonds; unverhältnismässige Aufwendungen aller
-Art;
-b) bei den Erträgen: Sämtliche Erträge aus den nicht beitragsberechtigten Leistungen; Subventionen; Spenden und Zuwendungen.
-2
-Erträge aus dem Austausch von Pflege- und Betreuungskräften sowie aus
-Versicherungsleistungen sind aufwandmindernd zu verbuchen.
-3
-Investitionen mit einem Anschaffungswert von über 3 000 Franken pro
-Objekt sind in der Anlagebuchhaltung zu erfassen und während der Nutzungsdauer linear abzuschreiben. Die Nutzungsdauer richtet sich nach
-dem Handbuch des Spitex Verbandes Schweiz.
-4
-Die Kostenrechnung ist gemäss dem Handbuch des Spitex Verbandes
-Schweiz zu führen.
-5
-Die Absätze 1 und 2 von Artikel 9 gelten sinngemäss.
-1
-
+Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden
+Ausbildungsbeiträge bedürfen der Genehmigung der Regierung.
 Art. 26
 Pflegende Angehörige können durch die Dienste der häuslichen Pflege
 und Betreuung angestellt werden, wenn:
@@ -534,29 +744,38 @@ mindestens zwei Monate angelegt ist;
 c) sie noch nicht das AHV-Alter erreicht haben.
 
 VII.
-Anerkennungsvoraussetzungen
+Gemeinden
 
-10
+Dienstleistungsangebot
 
 Beiträge an die Dienste der Mütter- und Väterberatung
 
-Art. 27
-Artikel 17 gilt sinngemäss.
-
-1.01.2009
-
-Verordnung zum Krankenpflegegesetz
-
-506.060
-
+Art. 27 2)
+Die den Gemeinden einzureichenden Unterlagen wie auch die Periodizität
+der Auszahlung der kommunalen Leistungsbeiträge haben die Dienste und
+die anerkannten Pflegefachpersonen mit den zahlungspflichtigen Wohnsitzgemeinden zu vereinbaren.
 Art. 28
-Die Beratung bei der Pflege und Betreuung von Säuglingen und Kleinkin- Dienstleistungsangebot
-dern hat mindestens die folgenden Angebote zu beinhalten:
+Die Beratung bei der Pflege und Betreuung von Säuglingen und Kleinkindern hat mindestens die folgenden Angebote zu beinhalten:
 a) eine Erstberatung in Form eines Hausbesuchs;
 b) eine Beratung pro Monat in einer Beratungsstelle in der Region oder
 in Form eines Hausbesuchs;
 c) Telefonberatung an fünf Werktagen pro Woche während jeweils einer
 Stunde.
+1) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
+
+getreten
+
+14
+
+1.01.2011
+
+Verordnung zum Krankenpflegegesetz
+
+506.060
+
 Art. 29
 Dienste, die Anspruch auf Beiträge erheben, haben bis am 31. März des Beiträge
 1. Einzureichende
@@ -570,34 +789,46 @@ Beilage der Bestätigungen der Gemeinden zu melden;
 c) die für die Überprüfung der Erfüllung der Anforderungen an die
 Strukturqualität im Beitragsjahr erforderlichen Unterlagen einzureichen.
 Art. 30
-1
 Das Gesundheitsamt richtet jeweils bis Ende Juli auf der Basis der ge- 2. Auszahlung
 mäss Artikel 30 Absatz 1 Litera b 1) gemeldeten Kinder provisorische Beiträge aus.
 2
 Die Absätze 2 und 3 von Artikel 24 gelten sinngemäss.
-Art. 31
+1
+
+Art. 31 2)
 Die Dienste der Mütter- und Väterberatung haben folgende Anforderun- 3. Strukturqualität
 gen an die Strukturqualität zu erfüllen:
-a) die Mitarbeitenden haben über ein gesamtschweizerisch anerkanntes
-Diplom als Pflegefachfrau beziehungsweise Pflegefachmann oder
-eine gleichwertige Ausbildung sowie eine vom Gesundheitsamt anerkannte Weiterbildung in Beratung zu verfügen;
-b) mindestens 80 Prozent der Eltern beziehungsweise anderer Bezugspersonen der im Tätigkeitsgebiet der Dienste wohnhaften Kinder
-im ersten Lebensjahr sind in Form eines Hausbesuches oder in der
-Beratungsstelle zu beraten.
+a) die Leiterin beziehungsweise der Leiter hat über ein gesamt-schweizerisch anerkanntes Diplom als Pflegefachperson oder eine gleichwertige Ausbildung sowie eine vom Gesundheitsamt anerkannte Wieterbildung in Beratung im Umfang von mindestens 300 Lektionen zu
+verfügen;
+b) die Mitarbeitenden haben über ein gesamtschweizerisch anerkan¬ntes Diplom als Pflegefachperson oder eine gleichwertige Ausbil¬dung sowie eine vom Gesundheitsamt anerkannte Weiterbildung
+in Bera-tung im Umfang von mindestens 90 Lektionen zu verfügen;
+c) die Dienste verfügen über ein Beratungskonzept;
+d) mindestens 80 Prozent der Eltern beziehungsweise anderer Bezugspersonen der im Tätigkeitsgebiet der Dienste wohnhaften Kinder im
+ersten Lebensjahr sind in Form eines Hausbesuches oder in der Beratungsstelle zu beraten.
+e) pro Jahr ist mindestens ein Elternbildungskurs zu Themen der Gesundheitsförderung und Prävention von Säuglingen und Kleinkindern
+durchzuführen.
 
 1) recte: Artikel 29 Litera b
+2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-1.01.2009
+getreten
+1.01.2011
 
-11
+15
 
 506.060
 
-Verordnung zum Krankenpflegegesetz
-c)
+4. Rechnungslegung
 
-pro Jahr sind mindestens zwei Elternbildungskurse zu Themen der
-Gesundheitsförderung und Prävention von Säuglingen und Kleinkindern durchzuführen.
+Verordnung zum Krankenpflegegesetz
+
+Art. 31a 1)
+1
+Die Jahresrechnung ist nach den Vorgaben des Gesundheitsamts zu erstellen.
+2
+Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen.
+3
+Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 
 VIII. Schlussbestimmungen
 Übergangsbestimmungen
@@ -609,6 +840,13 @@ Investitionsbeiträge
 b) Ausgleich mit
 Investitionsbeiträgen gemäss
 Verteilschlüssel
+
+c) Zugesicherte
+Investitionsbeiträge
+
+2. Alters- und
+Pflegeheime und
+Pflegegruppen
 
 Art. 32
 Die geleisteten Investitionsbeiträge des Kantons an die Spitäler werden
@@ -625,61 +863,154 @@ Art. 33
 1
 Die Summen der gewichteten bezogenen Investitionsbeiträge an die einzelnen Spitäler werden addiert und gemäss dem für das Jahr 2005 gültigen
 Verteilschlüssel für Investitionsbeiträge aufgeteilt. Von den so berechneten
-Beiträgen werden die gewichteten bezogenen Investitionsbeiträge
-abgezogen.
+Beiträgen werden die gewichteten bezogenen Investitionsbeiträge abgezogen.
 2
 Die Differenz wird linear in den zehn Jahren nach Inkrafttreten dieser
 Ausführungsbestimmungen durch Anrechnung an die gemäss Verteilschlüssel berechneten Investitionsbeiträge ausgeglichen.
-
-c) Zugesicherte
-Investitionsbeiträge
-
 Art. 34
 Die Auszahlung der nach bisherigem Recht zugesicherten Investitionsbeiträge erfolgt ohne Prüfung der Abrechnung.
-
-2. Alters- und
-Pflegeheime und
-Pflegegruppen
-
 Art. 35
-Teilabrechnungen von Bauprojekten werden als Abrechnungen gemäss
-Artikel 49c des Gesetzes 1) anerkannt.
-
-Inkrafttreten,
-Aufhebung
-bisherigen Rechts
-
-Art. 36
 1
-Diese Verordnung tritt zusammen mit der Teilrevision des Krankenpflegegesetzes vom 13. Juni 2007 in Kraft 2).
-2
-Auf diesen Zeitpunkt werden aufgehoben:
-a) Verordnung zum Krankenpflegegesetz vom 14. Dezember 2004 3);
+Teilabrechnungen von Bauprojekten werden als Abrechnungen gemäss
+Artikel 49c des Gesetzes 2) anerkannt.
+2 3)
+Die Jahresrechnung gemäss der Vorgabe von Artikel 11c Absatz 1 ist
+spätestens für das Rechnungsjahr 2014 zu erstellen.
 
-1) BR 506.000
-2) 1. Januar 2008
-3) AGS 2004, KA 2004_4396, BR 506.060
+1) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-12
+getreten
+2) BR 506.000
+3) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-1.01.2009
+getreten
+
+16
+
+1.01.2011
 
 Verordnung zum Krankenpflegegesetz
-b)
-c)
-d)
 
 506.060
 
-Tarifordnung für Organisationen der häuslichen Pflege und Betreuung vom 26. September 1994 1);
-Reglement für den Austausch von Pflege- und Betreuungskräften und
-den Einsatz von überregionalen Organisationen vom 7. Juli 1998 2);
-Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom 7. Juli 1998 3).
+Art. 35a 1)
+Die Anerkennungsvoraussetzungen gemäss Artikel 17 Litera b, f und g
+sind bis Ende 2011 zu erfüllen.
+Art. 35b 2)
+Die Verordnung zum Gesundheitsgesetz vom 16. Dezember 2008 3) wird Änderung von
+Erlassen
+wie folgt geändert:
+Art. l7 Abs. 1, 6 und 7
+1
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn der
+für eine angemessene Pflege und Betreuung der Bewohnerinnen und
+Bewohner, die Qualitätssicherung und die Betreuung der Lernenden
+notwendige Personalbestand vorhanden ist und die von der Regierung
+festgelegte Anzahl an Ausbildungs- und Praktikumsplätzen für Gesundheits- und Sozialberufe zur Verfügung gestellt wird.
+6
+Die Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen
+sind verpflichtet:
+a) Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit
+(FaGe) im Umfang von mindestens einem Zwanzigstel des für
+eine angemessene Pflege und Betreuung notwendigen Personalbestandes bereitzustellen;
+b) Praktikumsplätze pro Lehrjahr HF Pflege im Umfang von mindestens einem Sechzigstel des für eine angemessene Pflege und
+Betreuung notwendigen Personalbestandes bereitzustellen.
+7
+Bisheriger Absatz 6
+Art. l8 lit. b und c
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen haben
+folgende Qualitätsvorgaben zu erfüllen:
+b) der Betrieb gewährleistet eine angemessene Pflege- und Betreuungsqualität;
+c) die Mitarbeitenden absolvieren im Umfang von mindestens einem
+Prozent der geleisteten Stunden interne oder externe Weiterbildungen.
 
-1) AGS 1994, 3109 und Änderungen gemäss Register zur AGS; BR 506.095
-2) AGS 1998, 4125, BR 506.100
-3) AGS 1998, 4130; BR 506.110
+1) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-1.01.2009
+getreten
+2) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft
 
-13
+getreten
+3) BR 500.010
+
+1.01.2011
+
+17
+
+506.060
+
+Verordnung zum Krankenpflegegesetz
+
+Art. 21 lit. c, d und e
+Die Dienste der häuslichen Pflege und Betreuung erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn sie
+c) pro Lernende der Ausbildungsgänge Pflege und Betreuung 0.1
+Stelle für deren Begleitung vorhanden sind;
+d) Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit
+(FaGe) im Umfang von mindestens einem Zwanzigstel des effektiven Personalbestandes für Pflege und Betreuung bereitstellen;
+e) Praktikumsplätze pro Lehrjahr für die ersten zwei Lehrjahre HF
+Pflege im Umfang von mindestens einem Sechzigstel des effektiven Personalbestandes für Pflege und Betreuung bereitstellen.
+
+3. Qualitätsvorgaben
+
+Art. 22 lit. a
+Die Dienste der häuslichen Pflege und Betreuung haben folgende
+Qualitätsvorgaben zu erfüllen:
+a) die Dienste setzen ein prozessorientiertes Qualitätsmanagementsystem ein, welches Standards zu den vom Gesundheitsamt festgelegten Bereichen beinhaltet;
+
+III.
+
+Qualitätsmessungen
+
+3. Dienste der
+häuslichen Pflege
+und Betreuung
+
+18
+
+Qualitätsbeurteilung der Einrichtungen der Gesundheitspflege und der Angebote zur Pflege und Betreuung
+
+Art. 22a
+Die Einrichtungen der Gesundheitspflege, die Angebote zur stationären Pflege und Betreuung von betagten und pflegebedürftigen Personen sowie die Dienste der häuslichen Pflege und Betreuung haben
+sich an den von der Regierung festgelegten Qualitätsmessungen von
+gesamtschweizerischen Organisationen zu beteiligen.
+
+IV.
+
+Berufsausübungsbewilligungen
+
+V.
+
+Schlussbestimmungen
+
+Art. 38a
+Die Vorgabe gemäss Artikel 22 Litera a ist bis spätestens ab 1. Januar
+2013 zu erfüllen.
+
+1.01.2011
+
+Verordnung zum Krankenpflegegesetz
+
+506.060
+
+Art. 36
+Diese Verordnung tritt zusammen mit der Teilrevision des Krankenpfle- Inkrafttreten,
+Aufhebung
+gegesetzes vom 13. Juni 2007 in Kraft 1).
+bisherigen Rechts
+2
+Auf diesen Zeitpunkt werden aufgehoben:
+a) Verordnung zum Krankenpflegegesetz vom 14. Dezember 2004 2);
+b) Tarifordnung für Organisationen der häuslichen Pflege und Betreuung vom 26. September 1994 3);
+c) Reglement für den Austausch von Pflege- und Betreuungskräften und
+den Einsatz von überregionalen Organisationen vom 7. Juli 1998 4);
+d) Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom 7. Juli 1998 5).
+1
+
+1) 1. Januar 2008
+2) AGS 2004, KA 2004_4396, BR 506.060
+3) AGS 1994, 3109 und Änderungen gemäss Register zur AGS; BR 506.095
+4) AGS 1998, 4125, BR 506.100
+5) AGS 1998, 4130; BR 506.110
+
+1.01.2011
+
+19

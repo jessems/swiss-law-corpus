@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45341/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45346/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -42,15 +42,15 @@ giene pubblica viene autorizzato dall'ospedale a pubblicare i suoi dati dati d'e
 d'esercizio. I dati riferiti a persone possono essere pubblicati solo in forma
 anonima.
 Art. 2a 2)
-Il Dipartimento stabilisce i sussidi agli investimenti a favore degli Sussidi agli
+Il Dipartimento stabilisce i sussidi agli investimenti a favore degli ospe- Sussidi agli
 investimenti
-ospedali.
+dali.
 
 1) CSC 506.000
 2) Introduzione giusta art. 1 n. 9 dell'ordinanza sulla delega di competenze del
 
 Governo ai dipartimenti e ai servizi, CSC 170.340; entrata in vigore il 1° gennaio 2009
-1.1.2009
+1.1.2011
 
 1
 
@@ -117,7 +117,7 @@ percento
 dal 4 al 6 percento di correzione del CMI verso il basso, riduzione del 4
 percento
 
-1.1.2009
+1.1.2011
 
 Ordinanza della legge sulla cura degli ammalati
 
@@ -167,7 +167,7 @@ a) la statistica ospedaliera e la statistica medica secondo le direttive dell'Uf
 
 Governo ai dipartimenti e ai servizi, CSC 170.340; entrata in vigore il 1° gennaio 2009
 2) CSC 506.000
-1.1.2009
+1.1.2011
 
 3
 
@@ -178,7 +178,26 @@ b)
 c)
 d)
 e)
+
 f)
+
+Versamento dei
+sussidi d'esercizio
+e agli investimenti
+
+Art. 8
+1
+In base ai numeri provvisori di casi, vengono versati sussidi provvisori
+alle prestazioni entro la fine del mese che segue la fine del trimestre.
+2
+La determinazione definitiva dei sussidi alle prestazioni avviene da parte
+dell'Ufficio dell'igiene pubblica dopo l'esame dei dati statistici e dei dati
+finanziari.
+3
+Gli altri sussidi d'esercizio e i sussidi agli investimenti del Cantone vengono versati sempre per un quarto alla fine di ogni trimestre.
+
+II.
+Requisiti
 
 i numeri provvisori di casi con indicazioni relative alla provenienza,
 all'età, a chi si assume i costi e al tipo di assicurazione dei singoli
@@ -187,25 +206,14 @@ i dati della statistica medica compresi i dati facoltativi nell'insieme
 minimo di dati, entro 30 giorni dalla fine di un trimestre;
 i dati finanziari determinanti per il sussidio cantonale in base a un
 modulo messo a disposizione dall'Ufficio dell'igiene pubblica;
-il conto annuale insieme alla contabilità degli investimenti, il calcolo
-dei costi e gli altri documenti richiesti dall'Ufficio dell'igiene pubblica, entro il 31 marzo dell'anno seguente;
+1)il conto annuale sottoposto a una revisione ordinaria conformemente all'articolo 727 CO insieme alla contabilità degli investimenti,
+il rapporto completo dell'ufficio di revisione, il calcolo dei costi, il
+risultato dei rilevamenti della qualità prescritti dal Governo, il tasso
+di fluttuazione e di assenze del personale e i dati richiesti dall'Ufficio
+dell'igiene pubblica, entro il 31 marzo dell'anno seguente;
 i contratti d'impiego dei primari e dei direttori medici.
 
-Art. 8
-Versamento dei
-In base ai numeri provvisori di casi, vengono versati sussidi provvisori
-sussidi d'esercizio alle prestazioni entro la fine del mese che segue la fine del trimestre.
-e agli investi2
-menti
-La determinazione definitiva dei sussidi alle prestazioni avviene da parte
-dell'Ufficio dell'igiene pubblica dopo l'esame dei dati statistici e dei dati
-finanziari.
-3
-Gli altri sussidi d'esercizio e i sussidi agli investimenti del Cantone vengono versati sempre per un quarto alla fine di ogni trimestre.
-1
-
-II.
-Requisiti
+Rendiconto degli ospedali
 
 Art. 9
 1
@@ -213,37 +221,32 @@ Gli ospedali che fanno valere sussidi d'esercizio cantonali sono tenuti a
 calcolare e a registrare i costi e le prestazioni in base all'ordinanza del
 Consiglio federale sul calcolo dei costi e la registrazione delle prestazioni
 da parte degli ospedali e delle case di cura nell'assicurazione malattie
-(OCPre) 1).
+(OCPre) 2).
 2
 L'anno d'esercizio deve corrispondere all'anno civile.
 3
 Gli ospedali con un reparto di cura devono tenere una contabilità separata per quest'ultimo.
 
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) RS 832.104
+
+4
+
+1.1.2011
+
+Ordinanza della legge sulla cura degli ammalati
+
 III.
 
-Sussidi agli
-investimenti
-
-Rendiconto degli ospedali
+506.060
 
 Sussidi alle offerte per la cura e l'assistenza stazionarie
 a pazienti lungodegenti e persone anziane
 
 Art. 10
 1
-Dopo avere valutato le basi relative allo scopo, alla necessità, alla scelta
-del luogo, al concetto di gestione, al programma degli spazi, alla stima dei
-
-1) RS 832.104
-
-4
-
-1.1.2009
-
-Ordinanza della legge sulla cura degli ammalati
-
-506.060
-
+Dopo avere valutato le basi relative allo scopo, alla necessità, alla scelta Sussidi agli
+del luogo, al concetto di gestione, al programma degli spazi, alla stima dei investimenti
 costi, allo scadenzario e al finanziamento, il Dipartimento impartisce le
 istruzioni necessarie all'ulteriore elaborazione del progetto.
 2
@@ -252,33 +255,129 @@ Sulla base del progetto rielaborato secondo le istruzioni del Dipartimento, il G
 Sussidi agli investimenti vengono accordati soltanto se la necessità è
 comprovata e se vi è una presa di posizione positiva della regione di
 pianificazione.
-Art. 11
+Art. 11 1)
 1
 Sono considerate case per anziani e di cura e unità di cura economiche le Determinazione
-delle tariffe
-istituzioni con la minor spesa media per giorno di cura che:
-massime
-a) dispongono di un'autorizzazione d'esercizio senza condizioni e che
-b) nell'anno precedente la decisione hanno fornito insieme almeno il 75
-percento dei giorni di cura dichiarati dalle istituzioni con
-un'autorizzazione senza condizioni aventi diritto a sussidi.
+dei costi
+istituzioni con i minori costi medi per giorno di cura che
+riconosciuti
+a) dispongono di un'autorizzazione d'esercizio senza condizioni e soddisfano i requisiti posti alla qualità della struttura prescritti dall'articolo
+16 capoverso 1 lettere d ed e, dall'articolo 17 capoverso 1 e dall'articolo 18 dell'ordinanza relativa alla legge sull'igiene pubblica e che
+b) nell'anno precedente la decisione hanno fornito almeno il 75 percento
+dei giorni di cura dichiarati dalle istituzioni secondo la lettera a.
 2
-La spesa media per giorno di cura risulta dalle spese di pensione, assistenza e cura in caso di necessità di cure media, secondo il calcolo dei
-costi. Per l'usura degli impianti vengono riconosciuti costi fino a dieci
-franchi per giorno di cura.
+I costi medi per giorno di cura risultano dal totale delle spese di pensione, assistenza e cura in caso di necessità di cure media.
 3
-La quota della tariffa riscossa dalle case per anziani e di cura e dalle
-unità di cura destinata agli investimenti deve essere indicata separatamente nel conto d'esercizio e deve essere registrata a bilancio quale
-riserva vincolata per nuovi investimenti.
-3
-Le case per anziani e di cura e le unità di cura sono tenute a inoltrare,
-entro il 31 marzo dell'anno seguente, la documentazione richiesta
-dall'Ufficio dell'igiene pubblica.
+Sulla base della media aritmetica ponderata dei costi medi delle case per
+anziani e di cura e delle unità di cura economiche, il Dipartimento stabilisce i costi riconosciuti e la partecipazione ai costi massima degli ospiti
+conformemente all'articolo 21b capoverso 1 della legge. Per la sistemazione e il rinnovo vengono riconosciuti 25 franchi per giorno di cura.
+Art. 11a 2)
+Le case per anziani e di cura che fanno valere un diritto a sussidi alle Sussidi alle
+prestazioni devono inoltrare o comunicare all'Ufficio dell'igiene pubblica prestazioni
+1. Documentaa) il conto annuale sottoposto a una revisione ordinaria conformemente zione da inoltrare
+all'articolo 727 CO insieme alla contabilità degli investimenti, il rapporto completo dell'ufficio di revisione, il calcolo dei costi, il
+risultato dei rilevamenti della qualità prescritti dal Governo, il tasso
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+1.1.2011
+
 5
-Le tariffe massime delle case per anziani e di cura e delle unità di cura
-che non inoltrano la documentazione richiesta dall'Ufficio dell'igiene pubblica vengono fissate al massimo al livello dell'anno precedente.
+
+506.060
+
+Ordinanza della legge sulla cura degli ammalati
+
+b)
+c)
+
+2. Versamento
+
+3. Presentazione
+dei conti
+
+di fluttuazione e di assenze del personale e i dati richiesti dall'Ufficio
+dell'igiene pubblica, entro il 31 marzo dell'anno seguente;
+entro dieci giorni dopo la fine di un trimestre, il numero di giorni di
+cura forniti per prestazioni di cura e per prestazioni di cure acute e
+transitorie, suddivisi per bisogno di cure;
+entro il 31 marzo dell'anno seguente, la documentazione necessaria
+per verificare i requisiti posti alla qualità della struttura nell'anno di
+sussidio.
+
+Art. 11b 1)
+1
+Sulla base dei giorni di cura notificati per livello di bisogno di cure per
+prestazioni di cura e prestazioni di cure acute e transitorie, l'Ufficio dell'igiene pubblica versa sussidi alle prestazioni provvisori entro la fine del
+mese seguente la conclusione del trimestre.
+2
+La determinazione definitiva dei sussidi alle prestazioni da parte
+dell'Ufficio dell'igiene pubblica avviene dopo l'esame dei dati determinanti.
+3
+L'articolo 2 fa stato per analogia.
+Art. 11c 2)
+Il conto annuale va allestito conformemente ai principi per la presentazione dei conti emanati dalla Fondazione per le raccomandazioni relative
+alla presentazione dei conti (Swiss GAAP RPC) e al manuale della
+Federazione grigionese ospedali e case di cura basato su di esse. Il manuale va approvato dall'Ufficio dell'igiene pubblica.
+2
+Le riserve libere non possono superare la metà della cifra d'affari
+annuale e le riserve vincolate per la sistemazione e il rinnovo degli
+impianti non possono superare la differenza tra il valore d'acquisto e il
+valore residuo degli impianti.
+3
+Gli investimenti con un valore d'acquisto di 10 000 franchi o più per
+oggetto devono essere registrati nella contabilità degli investimenti e
+sottoposti a un ammortamento lineare per la durata d'utilizzazione. La
+durata d'utilizzazione si conforma al manuale di contabilità degli investimenti per case per anziani e di cura dell'Associazione degli istituti sociali
+e di cura svizzeri.
+4
+Il calcolo dei costi va allestito conformemente al manuale dell'Associazione degli istituti sociali e di cura svizzeri e alle direttive dell'Ufficio
+dell'igiene pubblica.
+5
+L'anno d'esercizio deve corrispondere all'anno civile.
+1
+
+1) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+
 6
-L'articolo 2 e l'articolo 9 capoversi 1 e 2 fanno stato per analogia.
+
+1.1.2011
+
+Ordinanza della legge sulla cura degli ammalati
+
+506.060
+
+Art. 11d 1)
+1
+Si procede a una riduzione conformemente all'articolo 21g lettera a della 4. Riduzione dei
+legge, se non sono soddisfatti i requisiti conformemente all'articolo 16 sussidi
+capoverso 1 lettere d ed e, all'articolo 17 capoverso 1 e all'articolo 18
+dell'ordinanza relativa alla legge sull'igiene pubblica.
+2
+Si può rinunciare a una riduzione conformemente all'articolo 21g lettera
+f della legge, se per posti di formazione e di pratica mancanti vengono
+versati contributi di formazione al fondo di formazione della Federazione
+grigionese ospedali e case di cura.
+3
+Il regolamento del fondo di formazione e l'ammontare dei contributi di
+formazione da versare vanno sottoposti al Governo per approvazione.
+Art. 11e 2)
+1
+Le case per anziani e di cura e le unità di cura devono concordare con i Comuni
+comuni di domicilio tenuti al pagamento la documentazione da inoltrare ai
+comuni, come pure la periodicità del versamento dei sussidi comunali alle
+prestazioni.
+2
+I comuni della regione di pianificazione interessata devono accordarsi tra
+loro per quanto riguarda il finanziamento della quota comunale alle spese
+di cura di persone che entrano in una casa per anziani o di cura o in
+un'unità di cura provenienti direttamente dall'estero.
 
 IV.
 
@@ -295,16 +394,28 @@ Possono essere versati anticipi fino a un massimo del 70 percento del
 disavanzo dell'anno precedente.
 3
 L'articolo 2 e l'articolo 9 capoversi 1 e 2 fanno stato per analogia.
+Art. 13
+Nel calcolo del risultato d'esercizio in senso stretto, le spese e i ricavi Risultato
+d'esercizio in
+seguenti non vengono riconosciuti:
+senso stretto
+a) spese: ammortamenti su immobili e mobili, accantonamenti su crediti
+ai pazienti; interessi passivi ipotecari, su prestiti e su altri capitali;
+1) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
-1.1.2009
+2011
+2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
-5
+2011
+1.1.2011
+
+7
 
 506.060
 
-Risultato
-d'esercizio in
-senso stretto
+Ordinanza della legge sulla cura degli ammalati
+
+b)
 
 Sussidi agli
 investimenti
@@ -316,21 +427,15 @@ computabili
 di attrezzatura
 non computabili
 
-6
+8
 
-Ordinanza della legge sulla cura degli ammalati
-
-Art. 13
-Nel calcolo del risultato d'esercizio in senso stretto, le spese e i ricavi
-seguenti non vengono riconosciuti:
-a) spese: ammortamenti su immobili e mobili, accantonamenti su crediti
-ai pazienti; interessi passivi ipotecari, su prestiti e su altri capitali;
 spese per modifiche edilizie e spese di attrezzatura se non superano i
 20 000 franchi per oggetto; spese edilizie e di attrezzatura non
 computabili conformemente all'articolo 15 della presente ordinanza;
 perdite da aziende accessorie; elargizioni, donazioni e accantonamenti; accrescimento di fondi e spese sproporzionate di ogni genere;
-b) ricavi: interessi attivi ipotecari, su prestiti e su altri capitali; introiti da
+ricavi: interessi attivi ipotecari, su prestiti e su altri capitali; introiti da
 aziende accessorie; sovvenzioni, donazioni e assegnazioni.
+
 Art. 14
 1
 Sono spese edilizie computabili:
@@ -359,23 +464,21 @@ proprio e i contributi di comprensorio;
 e) le assicurazioni di responsabilità civile dei committenti, le franchigie
 in caso di sinistro e le assicurazioni edilizie;
 f) le spese di riparazione nei casi di danni non assicurati;
+g) le spese per perizie relative alla progettazione e alla costruzione, che
+non siano state approvate dal Dipartimento;
+g) le diarie, le spese di viaggio e altre spese della commissione edilizia,
+se superano le aliquote previste per le commissioni competenti in
+materia di costruzioni cantonali;
 
-1.1.2009
+1.1.2011
 
 Ordinanza della legge sulla cura degli ammalati
-g)
-g)
 i)
 k)
 l)
 
 506.060
 
-le spese per perizie relative alla progettazione e alla costruzione, che
-non siano state approvate dal Dipartimento;
-le diarie, le spese di viaggio e altre spese della commissione edilizia,
-se superano le aliquote previste per le commissioni competenti in
-materia di costruzioni cantonali;
 le spese per la posa della prima pietra, le feste di copertura dell'edificio e d'inaugurazione, la decorazione, le fotografie per la documentazione edilizia, gli scritti celebrativi e simili;
 le spese per avvocati e le spese giudiziarie;
 le spese di finanziamento.
@@ -398,40 +501,40 @@ del conteggio e il collaudo dell'opera.
 
 V.
 
-Sussidi ai servizi di cura e assistenza a domicilio
+Sussidi ai servizi di cura e assistenza a domicilio e agli
+infermieri diplomati riconosciuti 1)
 
-Art. 17
-Un servizio di cura e assistenza a domicilio è riconosciuto avente diritto a Presupposti per il
-riconoscimento
-sussidio se:
-a) dispone di un mandato di prestazioni di un comune, rispettivamente
-di una corporazione di comuni;
-b) fornisce tutte le prestazioni aventi diritto a sussidi nell'intero
-comprensorio di attività.
-Art. 18
-1
-Sono persone bisognose di cura o di assistenza conformemente all'arti- Diritto a
-prestazioni
-colo 31d capoverso 1 della legge:
-a) persone malate, infortunate, convalescenti, invalide, anziane e in fin
-di vita;
-b) donne prima e/o dopo il parto;
-c) congiunti che dispensano cure ai sensi di uno sgravio temporaneo.
+Art. 17 2)
+Gli infermieri diplomati indipendenti vengono riconosciuti come aventi Presupposti per il
+riconoscimento di
+diritto a sussidi se
+infermieri
+a) dimostrano un'esperienza professionale di due anni nel settore di diplomati
+competenza cura e assistenza che risalga a non più di cinque anni
+prima;
+b) dispongono di un piano di cura e di assistenza;
+c) nei giorni feriali sono reperibili telefonicamente per almeno cinque
+ore;
+d) la supplenza durante le vacanze e altre assenze è regolamentata;
+e) può essere messo a disposizione a breve termine un servizio di picchetto 24 ore su 24 per gli utenti per i quali vi è da attendersi il
+sopravvenire di una situazione di crisi;
+f) hanno frequentato un perfezionamento professionale per capointervento riconosciuto dall'Ufficio dell'igiene pubblica;
+g) dimostrano di aver seguito una formazione sull'uso dell'attuale strumento per la verifica del bisogno;
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
 
-1.1.2009
+1.1.2011
 
-7
+9
 
 506.060
 
 Ordinanza della legge sulla cura degli ammalati
-Su richiesta motivata, l'Ufficio dell'igiene pubblica può esentare il servizio dall'obbligo di fornire prestazioni:
-a) in caso di terapie onerose che richiedono l'impiego di attrezzature
-mediche che devono essere costantemente sorvegliate;
-b) in caso di comprovata minaccia fisica o psichica dei collaboratori o
-se per altri motivi la fornitura di prestazioni non può essere pretesa.
+h)
+i)
 
-2
+Diritto a
+prestazioni
 
 Prestazioni aventi
 diritto a sussidi
@@ -439,28 +542,61 @@ diritto a sussidi
 Tempo a
 disposizione
 
-Art. 19
-Le prestazioni di cura secondo l'articolo 31a capoverso 2 lettera a della
-legge 1) sono le prestazioni a carico dell'assicurazione obbligatoria delle
-cure medico-sanitarie conformemente alla legislazione in materia di
-assicurazione malattie.
+frequentano annualmente perfezionamenti professionali in misura di
+almeno l'uno percento delle ore prestate;
+inoltrano annualmente un rapporto sulla qualità conforme alla
+convenzione tra l'Associazione svizzera infermiere e infermieri e il
+Concordato degli assicuratori malattia svizzeri.
+
+Art. 18
+1
+Sono persone bisognose di cura o di assistenza conformemente all'articolo 31d capoverso 1 della legge:
+a) persone malate, infortunate, convalescenti, invalide, anziane e in fin
+di vita;
+b) donne prima e/o dopo il parto;
+c) congiunti che dispensano cure ai sensi di uno sgravio temporaneo.
+2 1)
+Su richiesta motivata, l'Ufficio dell'igiene pubblica può esentare un
+servizio con mandato di prestazioni comunale dall'obbligo di fornire prestazioni:
+a) in caso di terapie onerose che richiedono l'impiego di attrezzature
+mediche che devono essere costantemente sorvegliate;
+b) in caso di comprovata minaccia fisica o psichica dei collaboratori o
+se per altri motivi la fornitura di prestazioni non può essere pretesa.
+Art. 19 2)
+Hanno diritto a sussidi le prestazioni di cura e le prestazioni di cure acute
+e transitorie per persone domiciliate nel Cantone per le quali l'assicurazione malattie obbligatoria versa contributi.
 2
-Sono prestazioni di economia domestica e di assistenza secondo l'articolo 31a capoverso 2 lettera b della legge:
+Sono prestazioni di economia domestica e di assistenza aventi diritto a
+sussidi le seguenti prestazioni per persone domiciliate nel Cantone:
 a) l'assistenza nella gestione dell'economia domestica o la temporanea
 gestione indipendente della stessa;
-b) l'aiuto nell'assistenza ai bambini se il genitore che se ne occupa è assente per malattia, infortunio, puerperio o convalescenza;
+b) l'aiuto nell'assistenza ai bambini se il genitore che se ne occupa è
+assente per malattia, infortunio, puerperio o convalescenza;
 c) l'attivazione, l'istruzione e l'accompagnamento nell'organizzazione
 della vita quotidiana;
 d) le misure di promozione della salute e di prevenzione.
 3
-Il servizio pasti secondo l'articolo 31a capoverso 2 lettera c della legge
-comprende la consegna di pasti a domicilio.
+Il servizio pasti avente diritto a sussidi comprende la consegna di pasti a
+domicilio per persone domiciliate nel Cantone.
 1
 
 Art. 20
+1
 L'entità massima delle prestazioni aventi diritto a sussidi ammonta:
-a) per le prestazioni di cura all'entità riconosciuta dagli assicuratori
-malattia;
+
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+
+10
+
+1.1.2011
+
+Ordinanza della legge sulla cura degli ammalati
+
+506.060
+
+1)per le prestazioni di cura e le prestazioni di cure acute e transitorie
+all'entità riconosciuta dagli assicuratori malattia;
 b) per le prestazioni di economia domestica e di assistenza a 20 ore la
 settimana;
 c) per il servizio pasti a un pasto al giorno.
@@ -475,22 +611,16 @@ un'istituzione stazionaria non è possibile, nonché in caso di malati
 gravi e di persone in fin di vita;
 c) ad al massimo 168 ore la settimana in caso di malattia o infortunio
 della persona che gestisce l'economia domestica in economie
-1
-
-1) CSC 506.000
-
-8
-
-1.1.2009
-
-Ordinanza della legge sulla cura degli ammalati
-
-506.060
-
 domestiche con bambini e adolescenti nei confronti dei quali esiste
 un obbligo di mantenimento.
+3 2)
+Durante le cure acute e transitorie, il capointervento può estendere
+l'entità delle prestazioni aventi diritto a sussidi secondo il capoverso 1
+lettera b a un massimo di 168 ore a settimana.
+
+a)
+
 Art. 21
-1
 La verifica del bisogno deve essere effettuata a casa degli utenti prima Verifica del
 del primo intervento. Deve essere stipulato un mandato scritto riguardo bisogno
 alle prestazioni da fornire.
@@ -499,89 +629,168 @@ Nei casi che richiedono un intervento immediato, la verifica del bisogno
 deve essere svolta entro i cinque giorni lavorativi seguenti.
 3
 Le prestazioni da fornire devono essere regolarmente adeguate al bisogno.
-Art. 22
 1
-Sono considerati servizi economici i servizi con la minor spesa per ora Determinazione
-della spesa
-fatturabile secondo il conto d'esercizio in senso stretto che:
-riconosciuta
-a) dispongono di un'autorizzazione d'esercizio senza condizioni e che
-b) nell'anno precedente la decisione hanno fornito insieme almeno il 75
-percento delle ore computabili dichiarate dai servizi con un'autorizzazione senza condizioni aventi diritto a sussidi.
-2
-Nella determinazione della spesa riconosciuta per categoria di prestazioni e unità di prestazione vengono considerati i cambiamenti di spesa e
-ricavi rispetto all'anno precedente la decisione provocati dal rincaro e da
-fattori esogeni.
-3 1)
-Il Dipartimento stabilisce i sussidi alle prestazioni.
-Art. 23
-Sussidi alle
-I servizi che fanno valere un diritto a sussidi alle prestazioni devono:
+
+Art. 22 3)
+1
+Sono considerati economici i servizi con i più bassi costi medi per ora Determinazione
+dei costi
+fatturata che
+riconosciuti
+a) dispongono di un'autorizzazione d'esercizio senza condizioni e soddi- 1. Servizi con
+di
+sfano i requisiti posti alla qualità della struttura prescritti dall'articolo mandato
 prestazioni
-a) inoltrare entro il 31 marzo dell'anno seguente i dati statistici, il conto 1. Documentazioannuale con la contabilità degli investimenti e il calcolo dei costi ne da inoltrare
-secondo le direttive dell'Ufficio dell'igiene pubblica, nonché l'altra
-documentazione richiesta dall'Ufficio dell'igiene pubblica;
-b) notificare entro dieci giorni dalla fine di un semestre il numero di
-unità di prestazione fornite nelle categorie di prestazioni aventi diritto
-a sussidi;
-c) inoltrare entro il 31 marzo dell'anno seguente la documentazione
-necessaria per verificare i requisiti posti alla qualità della struttura
-nell'anno di sussidio.
+21 capoverso 1 lettere b e c e dall'articolo 22 dell'ordinanza relativa comunale
+alla legge sull'igiene pubblica e che
 
-1) Introduzione giusta art. 1 n. 9 dell'ordinanza sulla delega di competenze del
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
-Governo ai dipartimenti e ai servizi, CSC 170.340; entrata in vigore il 1° gennaio 2009
-1.1.2009
+2011
+3) Testo e abrogazione del capoverso 2 giusta DG del 21 dicembre 2010; entrati in
 
-9
+vigore il 1° gennaio 2011
+1.1.2011
+
+11
 
 506.060
 
+Ordinanza della legge sulla cura degli ammalati
+b)
+
+nell'anno precedente la decisione hanno fornito almeno il 75 percento
+delle ore fatturate dichiarate dai servizi conformemente alla lettera a.
+
+…
+Sulla base della media aritmetica ponderata dei costi medi dei servizi
+economici con mandato di prestazioni comunale, il Dipartimento stabilisce i costi riconosciuti e la partecipazione ai costi massima degli utenti
+conformemente all'articolo 31b capoversi 1 e 2 della legge.
+
+2
+
+3
+
+2. Servizi senza
+mandato di
+prestazioni
+comunale e
+infermieri
+diplomati
+Sussidi alle
+prestazioni
+1. Documentazione da inoltrare
+
 2. Versamento
 
-3. Rendiconto
+Art. 22a 1)
+I costi riconosciuti dei servizi senza mandato di prestazioni comunale e
+degli infermieri diplomati riconosciuti ammontano all'85 percento dei
+costi riconosciuti dei servizi con mandato di prestazioni comunale.
+Art. 23 2)
+I servizi e gli infermieri diplomati riconosciuti che fanno valere un diritto
+a sussidi alle prestazioni devono inoltrare o notificare all'Ufficio dell'igiene pubblica:
+a) entro il 31 marzo dell'anno seguente i dati statistici, il conto annuale
+con la contabilità degli investimenti e il calcolo dei costi secondo le
+direttive dell'Ufficio dell'igiene pubblica, il risultato dei rilevamenti
+della qualità prescritti dal Governo, il tasso di fluttuazione e di
+assenze del personale, nonché i dati richiesti dall'Ufficio dell'igiene
+pubblica;
+b) entro dieci giorni dalla fine di un trimestre il numero di unità di
+prestazione fornite nelle categorie di prestazioni aventi diritto a sussidi;
+c) inoltrare entro il 31 marzo dell'anno seguente la documentazione
+necessaria per verificare i requisiti posti alla qualità della struttura
+nell'anno di sussidio.
+Art. 24
+1 3)
+Sulla base delle unità di prestazione notificate per ogni categoria di
+prestazioni avente diritto a sussidi, l'Ufficio dell'igiene pubblica versa sussidi alle prestazioni provvisori entro la fine del mese seguente la chiusura
+del trimestre.
 
-Assunzione di
-congiunti che
-dispensano cure
+1) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
-10
+2011
+2) Testo della frase introduttiva, come pure delle lettere a e b giusta DG del
+
+21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+3) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+
+12
+
+1.1.2011
 
 Ordinanza della legge sulla cura degli ammalati
 
-Art. 24
-1
-Sulla base delle unità di prestazione notificate per ogni categoria di
-prestazioni avente diritto a sussidi, l'Ufficio dell'igiene pubblica versa
-sussidi alle prestazioni provvisori entro la fine di gennaio, rispettivamente
-luglio.
-2
+506.060
+
+2 1)
 La determinazione definitiva dei sussidi alle prestazioni da parte
-dell'Ufficio dell'igiene pubblica avviene dopo l'esame dei dati statistici e
-dei dati finanziari.
+dell'Ufficio dell'igiene pubblica avviene dopo l'esame dei dati determinanti.
 3
 L'articolo 2 fa stato per analogia.
+
 Art. 25
-Nella determinazione del risultato in senso stretto del conto d'esercizio
-devono essere dedotti le spese e i ricavi seguenti:
-a) spese: tutte le spese per la fornitura di prestazioni non aventi diritto a
-sussidi; donazioni ed elargizioni; accrescimento di fondi; spese sproporzionate di ogni genere;
-b) ricavi: tutti i ricavi da prestazioni non aventi diritto a sussidi; sovvenzioni; donazioni ed elargizioni.
-2
-I ricavi dallo scambio di personale di cura e di assistenza, nonché da prestazioni assicurative devono essere contabilizzati come riduzione della
-spesa.
+1 2)
+Il conto annuale va allestito secondo le direttive dell'Ufficio dell'igiene 3. Rendiconto
+pubblica.
+2 3)
+Le riserve libere non possono superare la metà della cifra d'affari
+annua.
 3
 Gli investimenti con un valore d'acquisto superiore ai 3'000 franchi per
 oggetto devono essere registrati nella contabilità degli investimenti e
 sottoposti a un ammortamento lineare per la durata d'utilizzazione. La
 durata d'utilizzazione si conforma al manuale dell'Associazione svizzera
 d'assistenza e cure a domicilio.
-4
+4 4)
 Il calcolo dei costi deve essere tenuto conformemente al manuale
-dell'Associazione svizzera d'assistenza e cure a domicilio.
+dell'Associazione svizzera d'assistenza e cure a domicilio e alle direttive
+dell'Ufficio dell'igiene pubblica.
 5
-I capoversi 1 e 2 dell'articolo 9 fanno stato per analogia.
+L'anno d'esercizio deve corrispondere all'anno civile.
+6 5)
+Nel caso di servizi senza mandato di prestazioni comunale o di infermieri diplomati riconosciuti, l'Ufficio dell'igiene pubblica può ridurre i
+requisiti posti alla presentazione dei conti oppure esentare dall'obbligo di
+tenere un calcolo dei costi.
+Art. 25a 6)
+Si procede a una riduzione conformemente all'articolo 31g lettera a della 4. Riduzione dei
+legge, se non sono soddisfatti i requisiti posti al personale conformemente sussidi
+all'articolo 21 lettere b e c e all'articolo 22 dell'ordinanza relativa alla
+legge sull'igiene pubblica.
+2
+Si può rinunciare a una riduzione conformemente all'articolo 31f lettera
+g della legge, se per posti di formazione e di pratica mancanti vengono
+versati contributi di formazione nel fondo di formazione dell'Associazione
+Spitex Grigioni.
 1
+
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+3) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+4) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+5) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+6) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+1.1.2011
+
+13
+
+506.060
+
+Ordinanza della legge sulla cura degli ammalati
+Il regolamento del fondo di formazione e l'ammontare dei contributi di
+formazione da versare vanno sottoposti al Governo per approvazione.
+3
+
+Assunzione di
+congiunti che
+dispensano cure
+
+Comuni
 
 Art. 26
 I congiunti che dispensano cure possono venire assunti dai servizi di cura
@@ -590,35 +799,31 @@ a) possono dimostrare di aver concluso con successo un corso di ausiliario di cu
 b) l'intervento fa fronte a una situazione di lunga durata e se
 l'assunzione dura almeno due mesi;
 c) non hanno ancora raggiunto l'età AVS.
-
-1.1.2009
-
-Ordinanza della legge sulla cura degli ammalati
+Art. 27 1)
+I servizi e gli infermieri diplomati riconosciuti devono concordare con i
+comuni di domicilio tenuti al pagamento la documentazione da inoltrare ai
+comuni, come pure la periodicità del versamento dei sussidi comunali alle
+prestazioni.
 
 VII.
+Offerta di
+prestazioni
 
-506.060
+Sussidi
+1. Documentazione da inoltrare
 
 Sussidi ai servizi di consulenza alle madri e ai padri
 
-Art. 27
-L'articolo 17 fa stato per analogia.
-
-Presupposti per il
-riconoscimento
-
 Art. 28
-La consulenza nella cura e assistenza di lattanti e bambini piccoli deve Offerta di
-prestazioni
+La consulenza nella cura e assistenza di lattanti e bambini piccoli deve
 includere almeno le offerte seguenti:
 a) la prima consulenza sotto forma di visita a domicilio;
 b) una consulenza al mese presso un consultorio della regione o sotto
 forma di visita a domicilio;
 c) una consulenza telefonica durante cinque giorni lavorativi per settimana, della durata di un'ora.
 Art. 29
-I servizi che fanno valere un diritto a sussidi, entro il 31 marzo dell'anno Sussidi
-1. Documentazioseguente devono:
-ne da inoltrare
+I servizi che fanno valere un diritto a sussidi, entro il 31 marzo dell'anno
+seguente devono:
 a) inoltrare i dati statistici e il conto annuale secondo le direttive
 dell'Ufficio dell'igiene pubblica, nonché l'altra documentazione da
 esso richiesta;
@@ -627,37 +832,62 @@ dicembre dell'anno precedente erano residenti nel comprensorio di
 attività del servizio, allegando le conferme dei comuni;
 c) inoltrare la documentazione necessaria per verificare l'adempimento
 dei requisiti posti alla qualità della struttura nell'anno di sussidio.
+
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+
+14
+
+1.1.2011
+
+Ordinanza della legge sulla cura degli ammalati
+
+506.060
+
 Art. 30
 1
 Entro la fine di luglio, l'Ufficio dell'igiene pubblica versa sussidi provvi- 2. Versamento
 sori sulla base dei bambini notificati secondo l'articolo 30 capoverso 1 lettera b 1).
 2
 I capoversi 2 e 3 dell'articolo 24 fanno stato per analogia.
-Art. 31
+Art. 31 2)
 I servizi di consulenza alle madri e ai padri devono soddisfare i seguenti 3. Qualità della
 struttura
 requisiti posti alla qualità della struttura:
-a) i collaboratori devono disporre di un diploma di infermiere riconosciuto a livello nazionale oppure di una formazione equivalente, nonché di un perfezionamento professionale in consulenza riconosciuto
-dall'Ufficio dell'igiene pubblica;
-b) almeno l'80 percento dei genitori, rispettivamente delle altre persone
+a) il direttore deve disporre di un diploma di infermiere riconosciuto a
+livello nazionale oppure di una formazione equivalente, nonché di un
+perfezionamento professionale in consulenza della durata di almeno
+300 ore-lezione riconosciuto dall'Ufficio dell'igiene pubblica;
+b) i collaboratori devono disporre di un diploma di infermiere riconosciuto a livello nazionale oppure di una formazione equivalente, nonché di un perfezionamento professionale in consulenza della durata di
+almeno 90 ore-lezione riconosciuto dall'Ufficio dell'igiene pubblica;
+c) i servizi dispongono di un piano di consulenza;
+d) almeno l'80 percento dei genitori, rispettivamente delle altre persone
 di riferimento dei bambini nel primo anno di vita residenti nel
+comprensorio di attività dei servizi devono ricevere consulenza sotto
+forma di una visita a domicilio o presso il consultorio;
+e) ogni anno va svolto almeno un corso di formazione per genitori su
+temi relativi alla promozione della salute di lattanti e di bambini piccoli e alla prevenzione.
+Art. 31a 3)
+1
+Il conto annuale va allestito secondo le direttive dell'Ufficio dell'igiene 4. Presentazione
+dei conti
+pubblica.
+2
+Le riserve libere non possono superare la metà della cifra d'affari annua.
+3
+L'anno d'esercizio deve corrispondere all'anno civile.
+
 1) Corretto: articolo 29 lettera b
+2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+3) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
-1.1.2009
+2011
+1.1.2011
 
-11
+15
 
 506.060
 
 Ordinanza della legge sulla cura degli ammalati
-
-c)
-
-comprensorio di attività dei servizi devono ricevere consulenza sotto
-forma di una visita a domicilio o presso il consultorio;
-ogni anno devono venire svolti almeno due corsi di formazione per
-genitori su temi relativi alla promozione della salute di lattanti e di
-bambini piccoli e alla prevenzione.
 
 VIII. Disposizioni finali
 Disposizioni
@@ -679,10 +909,6 @@ garantiti
 
 2. Case per anziani e di cura e
 unità di cura
-
-Entrata in vigore,
-abrogazione del
-diritto previgente
 
 Art. 32
 I sussidi agli investimenti versati dal Cantone agli ospedali vengono
@@ -708,23 +934,148 @@ Art. 34
 Il versamento dei sussidi agli investimenti garantiti secondo il diritto
 previgente avviene senza esame del conteggio.
 Art. 35
+1
 I conteggi parziali di progetti di costruzione vengono riconosciuti quali
 conteggi secondo l'articolo 49c della legge 1).
+2 2)
+Il conto annuale conformemente alla direttiva dell'articolo 11c capoverso 1 va allestito al più tardi per l'esercizio 2014.
+Art. 35 a 3)
+I presupposti per il riconoscimento conformemente all'articolo 17 lettere
+b, f e g devono essere soddisfatti entro la fine del 2011.
+
+1) CSC 506.000
+2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+3) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+
+16
+
+1.1.2011
+
+Ordinanza della legge sulla cura degli ammalati
+
+506.060
+
+Art. 35b 1)
+L'ordinanza relativa alla legge sull'igiene pubblica del 16 dicembre Modifica di atti
+normativi
+2008 2) è modificata come segue:
+Art. 17 cpv. 1, 6 e 7
+Le case per anziani e di cura, le unità di cura e gli appartamenti
+protetti soddisfano le esigenze di quantità relative al personale, se
+è disponibile l'effettivo di personale necessario per la cura e l'assistenza adeguate degli ospiti, per garantire la qualità e per seguire
+gli apprendisti e se viene messo a disposizione il numero di posti
+di formazione e di pratica stabilito dal Governo nelle professioni
+sanitarie e sociali.
+6
+Le case per anziani e di cura, le unità di cura e gli appartamenti
+protetti sono tenuti a:
+a) mettere a disposizione per ogni anno di tirocinio posti di
+apprendistato per operatori sociosanitari (OSS) in misura di
+almeno un ventesimo dell'effettivo di personale necessario
+per una cura e un'assistenza adeguate;
+b) mettere a disposizione per ogni anno di tirocinio per infermieri SSS posti di pratica in misura di almeno un sessantesimo dell'effettivo di personale necessario per una cura e
+un'assistenza adeguate.
+7
+Attuale capoverso 6
+1
+
+Art. 18 lett. b e c
+Le case per anziani e di cura, le unità di cura e gli appartamenti
+protetti devono soddisfare le seguenti direttive sulla qualità:
+b) l'esercizio garantisce una qualità di cura e di assistenza adeguata;
+c) i collaboratori seguono corsi di perfezionamento interni o
+esterni in misura pari almeno all'uno percento delle ore prestate.
+Art. 21 lett. c, d ed e
+I servizi di cura e assistenza a domicilio soddisfano i requisiti dal
+punto di vista del personale se:
+c) sono destinati all'accompagnamento 0,1 impieghi per ogni
+apprendista dei cicli di formazione cura e assistenza;
+
+1) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
+
+2011
+2) CSC 500.010
+
+1.1.2011
+
+17
+
+506.060
+
+Ordinanza della legge sulla cura degli ammalati
+d)
+
+e)
+
+3. Direttive sulla
+qualità
+
+Art. 22 lett. a
+I servizi di cura e assistenza a domicilio devono soddisfare le
+seguenti direttive sulla qualità:
+a)
+i servizi applicano un sistema di management della qualità
+orientato al processo che include standard relativi ai settori
+stabiliti dall'Ufficio dell'igiene pubblica;
+
+III.
+
+Rilevamenti della
+qualità
+
+3. Servizi di cura
+e assistenza a
+domicilio
+
+Entrata in vigore,
+abrogazione del
+diritto previgente
+
+mettono a disposizione per ogni anno di tirocinio posti di
+apprendistato per operatori sociosanitari (OSS) in misura di
+almeno un sessantesimo del personale effettivo di cura e assistenza;
+mettono a disposizione per i primi due anni di tirocinio per
+infermieri SSS posti di pratica in misura di almeno un
+sessantesimo del personale effettivo di cura e assistenza.
+
+Valutazione della qualità delle strutture sanitarie
+e delle offerte di cura e assistenza
+
+Art. 22a
+Le strutture sanitarie, le offerte per la cura e l'assistenza stazionarie di persone anziane e bisognose di cure, nonché i servizi di cura
+e assistenza a domicilio devono partecipare ai rilevamenti della
+qualità di organizzazioni operanti a livello nazionale stabiliti dal
+Governo.
+
+IV.
+
+Autorizzazioni all'esercizio della professione
+
+V.
+
+Disposizioni finali
+
+Art. 38a
+La direttiva conformemente all'articolo 22 lettera a deve essere
+soddisfatta entro il 1° gennaio 2013.
 Art. 36
 1
 La presente ordinanza entra in vigore contemporaneamente alla revisione
-parziale della legge sulla cura degli ammalati del 13 giugno 2007 2).
+parziale della legge sulla cura degli ammalati del 13 giugno 2007 1).
 2
 A tale data sono abrogati:
 a) ordinanza della legge sulla cura degli ammalati del 14 dicembre
-2004 3);
-1) CSC 506.000
-2) 1° gennaio 2008
-3) AGS 2004, FUC 2004_4396, CSC 506.060
+2004 2);
+1) 1° gennaio 2008
+2) AGS 2004, FUC 2004_4396, CSC 506.060
 
-12
+18
 
-1.1.2009
+1.1.2011
 
 Ordinanza della legge sulla cura degli ammalati
 b)
@@ -744,6 +1095,6 @@ cure del 7 luglio 1998 3).
 2) AGS 1998, 4125, CSC 506.100
 3) AGS 1998 , 4130; CSC 506.110
 
-1.1.2009
+1.1.2011
 
-13
+19
