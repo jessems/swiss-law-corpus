@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.1"
 title: "Gesetz über Jagd und Vogelschutz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/922.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/922.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22938"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -371,11 +371,11 @@ Gefallenes Wild gehört dem Pächter, in Schongebieten dem Staat oder der Gemein
 
 <sup>1</sup> Grundeigentümern, Pächtern und Verwaltern von Gutsbetrieben ist gestattet:
 
-- Das Erlegen von schadenstiftenden Wildschweinen, Dachsen, Füchsen, Iltissen[^19], Mardern, Eichhörnchen[^19], Elstern, Eichelhähern, Krähen <sup>15</sup> sowie von Haus- und Feldsperlingen im Umkreis von 100 Metern von ihren Wohn- und Wirtschaftsgebäuden. Einsam gelegene Gebäude können als Wohn- und Wirtschaftsgebäude nur gelten, wenn und solange sie dauernd bewohnt oder mit Haustieren besetzt sind, die täglicher Wartung bedürfen;
+- Das Erlegen von schadenstiftenden Wildschweinen, Dachsen, Füchsen, Iltissen[^19], Mardern, Eichhörnchen[^19], Elstern, Eichelhähern, Krähen <sup>12</sup> sowie von Haus- und Feldsperlingen im Umkreis von 100 Metern von ihren Wohn- und Wirtschaftsgebäuden. Einsam gelegene Gebäude können als Wohn- und Wirtschaftsgebäude nur gelten, wenn und solange sie dauernd bewohnt oder mit Haustieren besetzt sind, die täglicher Wartung bedürfen;
 - zur Zeit der Fruchtreife das Erlegen von Amseln, Drosseln[^20], Staren sowie von Haus- und Feldsperlingen in Weinbergen, Obst- und Beerenpflanzungen, von Dachsen in Weinbergen und von Eichhörnchen[^19] in Obstgärten;
-- das Erlegen von Haus- und Feldsperlingen, Wildtauben[^21] und verwilderten Haustauben, Krähen<sup>15</sup> und wilden Enten[^22] in Getreideäckern, Gärtnereien und Gemüsefeldern zu Zeiten, in denen sie daselbst Schaden anrichten können;
-- das Erlegen von Haus- und Feldsperlingen sowie Krähen <sup>15</sup> in eingefriedigten Geflügelhöfen und Kleintierhaltungen;
-- das Zerstören der Nester von Krähen <sup>15</sup> , Eichelhähern und Elstern in Baumgärten und Parkanlagen sowie von Haussperlingen und verwilderten Haustauben an Häusern. Die zuständige Direktion[^2] kann den Gemeinden das Recht einräumen, den Bestand an verwilderten Haustauben durch Abschuss, Einfangen und Vernichtung der Bruten zu vermindern, soweit dies zur Verhinderung von Schäden an Bauwerken oder im Interesse der Hygiene erforderlich ist.
+- das Erlegen von Haus- und Feldsperlingen, Wildtauben[^21] und verwilderten Haustauben, Krähen<sup>12</sup> und wilden Enten[^22] in Getreideäckern, Gärtnereien und Gemüsefeldern zu Zeiten, in denen sie daselbst Schaden anrichten können;
+- das Erlegen von Haus- und Feldsperlingen sowie Krähen <sup>12</sup> in eingefriedigten Geflügelhöfen und Kleintierhaltungen;
+- das Zerstören der Nester von Krähen <sup>12</sup> , Eichelhähern und Elstern in Baumgärten und Parkanlagen sowie von Haussperlingen und verwilderten Haustauben an Häusern. Die zuständige Direktion[^2] kann den Gemeinden das Recht einräumen, den Bestand an verwilderten Haustauben durch Abschuss, Einfangen und Vernichtung der Bruten zu vermindern, soweit dies zur Verhinderung von Schäden an Bauwerken oder im Interesse der Hygiene erforderlich ist.
 
 <sup>2</sup> Für den bei der Ausübung dieser Befugnisse entstehenden Schaden sind die Grundbesitzer haftbar.
 
@@ -428,27 +428,11 @@ Das Aussetzen von Wild ist nur mit Erlaubnis der zuständigen Direktion[^2] zul�
 
 <sup>3</sup> Für Wildschadenverhütungsmassnahmen im Rahmen eines naturnahen Waldbaues ohne Flächenschutzmassnahmen sowie an besonders wildschadengefährdeten Orten in der offenen Flur kann vom Staat ein Beitrag geleistet werden.
 
-###### § 46
+###### § 46[^25]
 
-<sup>1</sup> Streitigkeiten zwischen dem Geschädigten und dem Jagdpächter über Wildschaden entscheidet ein vom Gemeinderat auf eine vierjährige Amtsdauer gewählter sachverständiger Schiedsrichter.
+Können sich der Geschädigte und der Jagdpächter über einen Wildschaden nicht einigen, entscheidet die zuständige Direktion.
 
-<sup>2</sup> Die Klage ist beim Gemeinderat schriftlich einzureichen, der sie an den Schiedsrichter weiterleitet.
-
-<sup>3</sup> Übersteigt der Streitwert den Betrag, über welchen nach dem Gerichtsverfassungsgesetz der Friedensrichter zu entscheiden befugt ist, so kann jede Partei verlangen, dass als weitere Schiedsrichter der Friedensrichter und ein zweiter Sachverständiger zugezogen werden. Dieser Sachverständige wird vom Bezirksgericht ebenfalls auf eine vierjährige Amtsdauer gewählt.
-
-<sup>4</sup> Der Entscheid ist den Parteien schriftlich, aber ohne Begründung mitzuteilen.
-
-<sup>5</sup> Bis zu Streitwerten, welche nach dem Gerichtsverfassungsgesetz[^25] in die endgültige Zuständigkeit des Einzelrichters fallen, kann der Entscheid des Schiedsgerichts nur mit Nichtigkeitsbeschwerde an das Bezirksgericht oder mit Revision angefochten werden. Bei einem höheren Streitwert können die Parteien die Streitigkeit innert 20 Tagen seit der Mitteilung des Entscheids direkt beim Bezirksgericht anhängig machen.
-
-<sup>6</sup> Für den Ausstand der Schiedsrichter gelten die Bestimmungen des Gerichtsverfassungsgesetzes[^25].
-
-###### § 47
-
-Der Streitfall soll, sofern nicht wichtige Gründe für eine Verschiebung des Entscheides sprechen, innerhalb zehn Tagen von der Einleitung der Klage an erledigt werden; jedenfalls muss innert dieser Frist eine erstmalige Feststellung des Schadens erfolgen.
-
-###### § 48
-
-Die Kosten des Verfahrens trägt die unterliegende Partei.
+§§ 47 und 48.[^26]
 
 # IV. Vogelschutz
 
@@ -466,7 +450,7 @@ Alle Vogelarten, die nicht nach der Gesetzgebung des Bundes oder Kantons jagdbar
 
 ###### § 51
 
-<sup>1</sup> Die Direktion[^3] unterstützt Massnahmen zur Erhaltung und Vermehrung der geschützten Vogelarten, insbesondere durch Anlage von Vogelschutzgebieten, Schonung von Schilf- und Gebüschgruppen, Anbringen von Nistkästen und kann im Rahmen des Voranschlagskredits an gleichartige Bestrebungen von Vereinen und an die Instruktion des Forstpersonals, der Jagdaufseher und der Wildhüter Subventionen gewähren.[^26]
+<sup>1</sup> Die Direktion[^3] unterstützt Massnahmen zur Erhaltung und Vermehrung der geschützten Vogelarten, insbesondere durch Anlage von Vogelschutzgebieten, Schonung von Schilf- und Gebüschgruppen, Anbringen von Nistkästen und kann im Rahmen des Voranschlagskredits an gleichartige Bestrebungen von Vereinen und an die Instruktion des Forstpersonals, der Jagdaufseher und der Wildhüter Subventionen gewähren.[^27]
 
 <sup>2</sup> Bei Meliorationen, Bodenverbesserungen usw. soll soweit möglich für zweckmässigen Ersatz der verschwindenden Nistgelegenheiten für Vögel und für Schutzstätten des Wildes gesorgt werden.
 
@@ -482,7 +466,7 @@ Die Erziehungsbehörden sorgen dafür, dass die Jugend mit den freilebenden Tier
 
 <sup>2</sup> Die Revierpächter sind berechtigt, Jagdaufseher anzustellen. Diese müssen im Besitz eines amtlichen Ausweises und einer Jagdkarte sein. Hinsichtlich ihrer Person bedarf es der Zustimmung des für das Revier zuständigen Gemeinderats.
 
-<sup>3</sup> Als Jagdaufseher und Wildhüter dürfen nur Schweizerbürger angestellt werden. Sie sind vom Statthalter ins Handgelübde zu nehmen. § 11 gilt auch für die Wildhüter. Den rechtzeitig erstatteten Meldungen der Jagdaufseher und Wildhüter kommt die nämliche Beweiskraft zu wie nach § 336 bis 338 StPO[^27] den Meldungen der Polizeiangestellten.
+<sup>3</sup> Als Jagdaufseher und Wildhüter dürfen nur Schweizerbürger angestellt werden. Sie sind vom Statthalter ins Handgelübde zu nehmen. § 11 gilt auch für die Wildhüter.[^25]
 
 ###### § 54
 
@@ -521,7 +505,7 @@ Die auf der Jagd verwendeten nicht zulässigen sowie die zu unerlaubter Jagd geb
 
 <sup>2</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zu diesem Gesetz[^30].
 
-<sup>3</sup> Durch dieses Gesetz wird dasjenige vom 4. September 1921 über Jagd und Vogelschutz aufgehoben. <sup>15</sup>
+<sup>3</sup> Durch dieses Gesetz wird dasjenige vom 4. September 1921 über Jagd und Vogelschutz aufgehoben. <sup>12</sup>
 
 [^1]: OS 34, 229 und GS VII, 224.
 [^2]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
@@ -547,10 +531,9 @@ Die auf der Jagd verwendeten nicht zulässigen sowie die zu unerlaubter Jagd geb
 [^22]: Mit Ausnahme der in SR 922.0 Art. 5 Abs. 2 geschützten Arten.
 [^23]: LS 922.5.
 [^24]: Fassung gemäss G vom 15. März 2004 (OS 59, 506). In Kraft seit 1. April 2005 (OS 59, 508).
-[^25]: LS 211.1.
-[^26]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^27]: LS 321.
+[^25]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^26]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^27]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 [^28]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^29]: Vom Bundesrat genehmigt am 19. Juni 1929.
 [^30]: LS 922.11.
-[^31]: LS 702.476.
