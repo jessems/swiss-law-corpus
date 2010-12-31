@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.20"
 title: "Arrêté d'application de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/54240/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10196"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté d'application
 de l'ordonnance sur la limitation de l'admission des
 fournisseurs de prestations à pratiquer à charge de
 l'assurance-maladie obligatoire
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 55a de la loi fédérale sur l'assurance-maladie, du 18 mars 19941)
@@ -61,7 +65,6 @@ peut être assortie de conditions.
 Le Département de la santé et des affaires sociales (ci-après: le département)
 augmente de manière appropriée les limites fixées à l’annexe 1 de
 l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à
-
 o
 
 FO 2010 N 12
@@ -117,7 +120,7 @@ spécialité en question.
 Procédure
 d’admission
 
-Art. 5 1Le fournisseur de prestations qui entend se prévaloir d'une exception
+Art. 53) 1Le fournisseur de prestations qui entend se prévaloir d'une exception
 au sens de l'article 4 doit s'adresser au département, par l’intermédiaire du
 service cantonal de la santé publique (ci-après: le service).
 2Avant
@@ -128,15 +131,20 @@ spécialité concernée ainsi que de santésuisse.
 3La décision du département est communiquée à l'intéressé ainsi qu'à la SNM
 
 et à santésuisse.
-4La décision peut faire l'objet d'un recours auprès du Tribunal administratif. La
+4La
 
+décision peut faire l'objet d'un recours auprès du Tribunal cantonal. La
 procédure et les voies de droit sont régies par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19793).
+juridiction administratives (LPJA), du 27 juin 19794).
 
 3)
+4)
 
 2
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 821.121.20
@@ -209,7 +217,7 @@ Abrogation
 
 Art. 8 Le présent arrêté abroge l'arrêté d'application de l'ordonnance sur la
 limitation de l'admission des fournisseurs de prestations à pratiquer à charge
-de l'assurance-maladie obligatoire, du 27 juin 20054).
+de l'assurance-maladie obligatoire, du 27 juin 20055).
 
 Entrée en vigueur
 
@@ -221,7 +229,7 @@ Art. 9
 
 neuchâteloise.
 
-4)
+5)
 
 4
 
