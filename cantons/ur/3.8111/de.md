@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "3.8111"
 title: "POLIZEIGESETZ"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/90553/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/90554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18232"
 format: "pdf"
 ---
 
 3.8111
 POLIZEIGESETZ (PolG)
-(vom 30. November 2008 1 ; Stand am 1. Januar 2009)
+(vom 30. November 2008 1 ; Stand am 1. Januar 2011)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung 2 ,
@@ -202,42 +202,25 @@ Artikel 14
 Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht besteht, dass die gesuchte Person verunfallt oder Opfer eines
 Verbrechens geworden ist oder wenn sie sich selbst oder Dritte gefährden
 könnte.
-Artikel 15
+Artikel 15 4
 
-Vorläufige Festnahme
-a) Voraussetzungen
+Festnahme bei Übertretungen
 
-1 Die Kantonspolizei ist verpflichtet und jede Privatperson berechtigt, eine
+Soll eine Person, die bei der Begehung einer Übertretung auf frischer Tat
+ertappt oder unmittelbar danach angetroffen wurde, länger als drei Stunden
+festgehalten werden, muss dies durch einen Offizier oder eine Offizierin der
+Kantonspolizei angeordnet werden.
 
-Person vorläufig festzunehmen, wenn:
-a) eine öffentliche Aufforderung zu ihrer Festnahme ergangen ist;
-b) sie bei einem Verbrechen oder schweren Vergehen ertappt wird; oder
-c) unmittelbar nach begangenem Verbrechen oder schwerem Vergehen
-gewichtige Anhaltspunkte für ihre Täterschaft bestehen.
-2 Die Kantonspolizei kann ferner eine Person festnehmen, wenn diese polizeilich ausgeschrieben ist oder nach der glaubwürdigen Mitteilung Dritter
-eines Verbrechens oder Vergehens verdächtigt wird und ein Haftgrund nach
-der Strafprozessordnung 4 gegeben ist.
 ___________
 4
 
-RB 3.9222
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 
 4
 
 3.8111
-Artikel 16
-
-b) Behandlung des vorläufig Festgenommenen
-
-1 Privatpersonen
-
-sind verpflichtet, die Festgenommenen sofort der Kantonspolizei zu übergeben.
-2 Die Kantonspolizei muss der vorläufig festgenommenen Person den
-Grund der Festnahme mitteilen. Sie muss sie befragen und sie entweder
-freilassen oder, wenn ein Haftgrund nach der Strafprozessordnung 5 gegeben ist, der zum Erlass des Haftbefehls zuständigen Behörde zuführen. Vor
-ihrem Entscheid kann die Kantonspolizei die unaufschiebbaren Abklärungen
-treffen. Die Festnahme darf 24 Stunden nicht übersteigen.
-3 Die festgenommene Person hat das Recht, zur Befragung durch die Polizei einen Anwalt oder eine Anwältin oder eine Person ihres Vertrauens beizuziehen. Ist sie verhindert, muss die Einvernahme deswegen nicht verschoben werden.
+Artikel 16 5
 Artikel 17
 
 Erkennungsdienstliche Massnahmen
@@ -271,14 +254,6 @@ registrieren, sind diese von Amtes wegen zu vernichten und entsprechende
 Registraturhinweise sind zu löschen:
 a) wenn feststeht, dass sie nicht mehr benötigt werden;
 b) spätestens nach einem Jahr, soweit sie nicht weiterhin für ein Straf-, Zivil- oder Verwaltungsverfahren benötigt werden.
-___________
-5
-
-RB 3.9222
-
-5
-
-3.8111
 Artikel 19
 
 Befragung, Vorladung und Vorführung
@@ -289,9 +264,24 @@ Sie hat die Personen dabei auf ihre Rechte hinzuweisen.
 kann Personen unter Angabe des Zwecks schriftlich oder mündlich
 vorladen. In der Vorladung muss auf die Möglichkeit der polizeilichen Vorführung hingewiesen werden, sofern keine besonderen Umstände, wie zeitliche Dringlichkeit, vorliegen.
 3 Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden
-Grund keine Folge oder ist ernsthaft zu befürchten, sie werde nicht erscheinen, kann die Kantonspolizei sie mit Zustimmung des Verhöramts vorführen.
-2 Sie
+Grund keine Folge oder ist ernsthaft zu befürchten, sie werde nicht erschei2 Sie
 
+___________
+5
+
+Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+
+5
+
+3.8111
+nen, kann die Kantonspolizei sie mit Zustimmung der Staatsanwaltschaft
+vorführen. 6
+Artikel 19a 7
+
+Zeugeneinvernahme
+
+Die Angehörigen der Kantonspolizei sind berechtigt, im Auftrag der Staatsanwaltschaft Zeugen einzuvernehmen.
 Artikel 20
 
 Polizeigewahrsam
@@ -323,6 +313,15 @@ c) ihr Verhalten den dringenden Verdacht begründet, sie werde ein Verbrechen od
 d) sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen
 oder fürsorgerischen Gründen aufzuhalten hat;
 e) sie vermisst wird; oder
+___________
+6
+
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+7
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+
 6
 
 3.8111
@@ -358,39 +357,36 @@ und dabei Bild-, Ton- und andere Aufzeichnungen machen, wenn dies dazu
 dient, Straftaten zu verhindern oder aufzudecken und wenn andere Massnahmen weniger Erfolg versprechen oder erschwert wären.
 2 Als allgemein zugängliche Orte gelten auch virtuelle Begegnungsräume im
 Internet, die einem unbeschränkten Benutzerkreis offenstehen.
-3 Hat die Observation zwei Wochen gedauert, so ist das Verhöramt zu informieren. Die Observation darf nur fortgesetzt werden, wenn das Verhöramt das bewilligt.
+3 Hat die Observation zwei Wochen gedauert, so ist die Staatsanwaltschaft
+zu informieren. Die Observation darf nur fortgesetzt werden, wenn die
+8
+Staatsanwaltschaft das bewilligt.
 4 Die von der Observation direkt betroffenen Personen werden nach Abschluss über die Massnahme informiert, sofern der Erfolg der Massnahme
 dadurch nicht gefährdet wird.
 5 Gegen die durchgeführte Observation kann die betroffene Person beim
-zuständigen Landgerichtspräsidium Rekurs einreichen. Im Gerichtsbezirk
-Uri entscheidet das Präsidium der zivilrechtlichen Abteilung des Landgerichts, im Gerichtsbezirk Ursern die Stellvertretung des Landgerichtspräsidiums. Die Bestimmungen der Strafprozessordnung 6 über den Rekurs sind
-sinngemäss anzuwenden.
+Obergericht Beschwerde einreichen. Das Verfahren richtet sich nach der
+Schweizerischen Strafprozessordnung 9 . 10
 
 ___________
-6
+8
 
-RB 3.9222
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+9
+SR 312.0
+10
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 
 7
 
 3.8111
-Artikel 24
-
-Verdeckte Ermittlung
-
-1 Für den Einsatz verdeckter Ermittlungspersonen gelten die Bestimmungen
-
-des Bundesgesetzes vom 20. Juni 2003 über die verdeckte Ermittlung
-(BVE) 7 .
-2 Richterliche Genehmigungsbehörde gemäss Artikel 8 Absatz 1 Buchstabe
-b des Bundesgesetzes über die verdeckte Ermittlung ist im Gerichtsbezirk
-Uri das Präsidium der zivilrechtlichen Abteilung und im Gerichtsbezirk Ursern die Stellvertretung des Landgerichtspräsidiums.
+Artikel 24 11
 Artikel 25
 
 Durchsuchen von Personen
 
 1 Die Kantonspolizei kann eine Person durchsuchen, wenn:
-
 a) dies nach den Umständen zum Schutz der Kantonspolizei oder Dritter
 erforderlich erscheint;
 b) Gründe für ein polizeiliches Festhalten nach diesem Gesetz oder nach
@@ -401,10 +397,12 @@ d) das erforderlich ist, um ihre Identität festzustellen;
 e) sie sich erkennbar in einem zurechnungsunfähigen Zustand oder in hilfloser Lage befindet und die Durchsuchung zu ihrem Schutz erforderlich
 ist.
 2 Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, die Massnahme ertrage keinen Aufschub.
+
 Artikel 26
-1 Die
 
 Durchsuchen von Sachen
+
+1 Die
 
 Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen,
 wenn:
@@ -414,15 +412,6 @@ b) Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
 c) Verdacht besteht, dass sich in ihnen ein Gegenstand oder Spuren befinden, die sicherzustellen sind.
 2 Die Durchsuchung wird möglichst in Gegenwart der Person durchgeführt,
 die die Sachherrschaft ausübt.
-
-___________
-7
-
-SR 312.8
-
-8
-
-3.8111
 Artikel 27
 
 Betreten nicht öffentlich zugänglicher Grundstücke und
@@ -436,6 +425,15 @@ durchsuchen, wenn:
 a) dies zur Abwehr einer erheblichen Gefahr notwendig ist;
 b) Grund zur Annahme besteht, dass eine Person zum Schutz von Leib und
 Leben Hilfe benötigt;
+___________
+11
+
+Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+
+8
+
+3.8111
 c) dies dringend notwendig ist, um weitere polizeiliche Aufgaben zu erfüllen.
 2 Die Massnahme wird möglichst in Gegenwart der Person durchgeführt, die
 die Sachherrschaft ausübt.
@@ -476,17 +474,15 @@ b) niemand Anspruch auf die Sache oder das Tier erhebt;
 c) die Sache oder das Tier rasch an Wert verliert; oder
 d) die Verwahrung, Pflege oder Erhaltung mit unverhältnismässig hohen
 Kosten oder Schwierigkeiten verbunden ist.
-
-9
-
-3.8111
-2 Eine
-
-sichergestellte Sache darf vernichtet und ein sichergestelltes Tier
+2 Eine sichergestellte Sache darf vernichtet und ein sichergestelltes Tier
 darf getötet werden, wenn:
 a) die Voraussetzungen der Verwertung erfüllt sind und die Aufwendungen
 für die Aufbewahrung und Verwertung den erzielbaren Erlös offensichtlich übersteigen; oder
 b) die Vernichtung zur Abwehr einer Gefahr für die öffentliche Ruhe, Ordnung und Sicherheit erforderlich erscheint.
+
+9
+
+3.8111
 Artikel 31
 
 d) Kosten
@@ -524,9 +520,6 @@ im öffentlich zugänglichen Raum und im Verkehr
 gen und Kundgebungen Personen beobachten sowie diese und deren Äusserungen in Bild und Ton aufzeichnen, wenn Anzeichen bestehen, dass es
 zu strafbaren Handlungen kommen könnte.
 2 Sie kann technische Mittel, namentlich Videogeräte einsetzen, um öffentlich zugängliche Strassen, Plätze und Räume zu überwachen, wenn das
-10
-
-3.8111
 erforderlich erscheint, um die öffentliche Ruhe, Ordnung und Sicherheit zu
 gewährleisten.
 3 In jedem Fall kann die Kantonspolizei technische Mittel einsetzen, um den
@@ -535,8 +528,14 @@ Strassenverkehr zu überwachen.
 werden, wenn Delikte vorgefallen sind. Sie sind zu vernichten, sobald der
 Grund für die Aufzeichnung weggefallen ist.
 5 Das Nähere ordnet der Landrat in einer Verordnung.
-6 Im Rahmen dieser Bestimmung und der darauf gestützten Verordnung
+10
+
+3.8111
+6 Im
+
+Rahmen dieser Bestimmung und der darauf gestützten Verordnung
 können die Gemeinden Massnahmen nach Absatz 2 ergreifen. Dabei entdeckte strafbare Handlungen haben sie der Kantonspolizei anzuzeigen.
+
 Artikel 34
 
 Zuführung unmündiger, entmündigter oder
@@ -576,15 +575,15 @@ Gebrauch der Schusswaffe
 
 Kantonspolizei darf die Schusswaffe einsetzen, wenn kein anderes
 verfügbares Mittel genügt, um das überwiegende polizeiliche Ziel zu erreichen.
-11
-
-3.8111
 2 Die Schusswaffe darf insbesondere eingesetzt werden:
-
 a) bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden
 Drohung gegen Dritte oder Angehörige der Kantonspolizei;
 b) um Personen anzuhalten, die ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder einer solchen Tat dringend verdächtigt sind und sich der Festnahme oder einem bereits angeordneten
 Freiheitsentzug durch Flucht zu entziehen versuchen;
+
+11
+
+3.8111
 c) wenn Informationen oder eigene Feststellungen zur Gewissheit oder
 zum dringenden Verdacht Anlass geben, dass Personen für andere eine
 unmittelbar drohende Gefahr für Leib und Leben darstellen und sich der
@@ -622,9 +621,6 @@ ist der betroffenen Person schriftlich zu übergeben; sie gilt sofort.
 2 Die Kantonspolizei trifft die Wegweisungsverfügung in Absprache mit dem
 Verhöramt, um zu klären, ob keine anderen strafprozessualen Massnahmen
 anwendbar sind.
-12
-
-3.8111
 Artikel 40
 
 Vollzug
@@ -633,11 +629,17 @@ Vollzug
 
 Wohnung ab. Die weggewiesene Person erhält Gelegenheit, die nötigen
 Gegenstände des persönlichen Bedarfs mitzunehmen. Sie gibt der Kantonspolizei eine Zustelladresse an.
-2 Die Kantonspolizei informiert die weggewiesene Person über den räumlichen Bereich, auf welchen sich die Wegweisung und das Betretungsverbot
+
+12
+
+3.8111
+2 Die Kantonspolizei informiert die weggewiesene Person über den räumli-
+
+chen Bereich, auf welchen sich die Wegweisung und das Betretungsverbot
 beziehen, über die Folgen der Missachtung der amtlichen Wegweisung
-nach Artikel 292 des Schweizerischen Strafgesetzbuches 8 und über die Tatsache, dass die Wegweisung auf Antrag der weggewiesenen Person vom
-zuständigen Landgerichtspräsidium genehmigt werden muss. Im gleichen
-Sinn informiert sie die gefährdete Person.
+nach Artikel 292 des Schweizerischen Strafgesetzbuches 12 und über die
+Tatsache, dass die Wegweisung auf Antrag der weggewiesenen Person
+vom zuständigen Landgerichtspräsidium genehmigt werden muss. Im gleichen Sinn informiert sie die gefährdete Person.
 3 Erscheinen vormundschaftliche Massnahmen angezeigt, meldet die Kantonspolizei die Wegweisung so bald als möglich der Vormundschaftsbehörde am Wohnort oder bei Dringlichkeit jener am Aufenthaltsort der betroffenen Person.
 Artikel 41
 
@@ -660,13 +662,13 @@ Gerichtliche Schutzmassnahmen
 
 die gefährdete Person innert sieben Tagen nach der Wegweisung
 beim zuständigen Gericht um Schutzmassnahmen nach Artikel 28 ff., 137
-oder 175 ff. ZGB 9 ersucht, verlängert sich das Rückkehrverbot ohne Weiteres bis zu dessen Entscheid.
+oder 175 ff. ZGB 13 ersucht, verlängert sich das Rückkehrverbot ohne Weiteres bis zu dessen Entscheid.
 2 Das Gericht informiert die Kantonspolizei über den Eingang des Gesuchs
 und teilt die Verlängerung den betroffenen Personen mit.
 
 ___________
-8
-9
+12
+13
 
 SR 311.0
 SR 210
@@ -682,8 +684,9 @@ Artikel 43
 
 Grundsatz
 
-Soweit dieses Gesetz nichts anderes bestimmt, gelten die Vorschriften des
-Gesetzes über den Schutz von Personendaten 10 .
+Soweit dieses Gesetz oder die Schweizerische Strafprozessordnung 14
+nichts anderes bestimmen, gelten die Vorschriften des Gesetzes über den
+Schutz von Personendaten 15 .
 Artikel 44
 
 Datenbearbeitung und Datenbearbeitungssysteme
@@ -722,8 +725,10 @@ a) wenn feststeht, dass sie nicht mehr benötigt werden;
 b) spätestens nach einem Jahr, soweit sie nicht weiterhin für ein Straf-, Zivil- oder Verwaltungsverfahren benötigt werden.
 
 ___________
-10
+14
+15
 
+SR 312.0
 RB 2.2511
 
 14
@@ -757,6 +762,17 @@ fe, wenn diese darum ersuchen.
 2 Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet wer-
 
 den soll, richtet sich nach dem Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Kantonspolizei geltenden Recht.
+6a. Kapitel: 16 POLIZEILICHE ERMITTLUNG
+Artikel 49a
+
+Polizeiliches Ermittlungsverfahren als Teil
+des Strafverfahrens
+
+1 Das polizeiliche Ermittlungsverfahren als Teil des Strafverfahrens richtet
+
+sich nach den Bestimmungen der Schweizerischen Strafprozessordnung 17 .
+2 Die Polizei hat die Anweisungen der Staatsanwaltschaft zu befolgen und
+deren Aufträge zu erfüllen.
 7. Kapitel:
 
 ORGANISATION
@@ -769,24 +785,28 @@ Grundsatz
 
 ben unter Berücksichtigung der regionalen Gegebenheiten zweckmässig
 erfüllen kann.
-2 Die Kantonspolizei ist der zuständigen Direktion 11 unterstellt und wird von
+___________
+16
+
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+17
+SR 312.0
+
+15
+
+3.8111
+2 Die Kantonspolizei ist der zuständigen Direktion 18 unterstellt und wird von
+
 der Polizeikommandantin oder dem Polizeikommandanten geführt.
 3 In gerichtspolizeilichen Angelegenheiten handelt die Kantonspolizei nach
+
 den Weisungen der gerichtlichen Organe.
 Artikel 51
 
 Wohnsitz
 
 Sofern ein überwiegendes öffentliches Interesse besteht, kann die Anstellungsbehörde den Angehörigen des Polizeikorps einen bestimmten Wohnsitz vorschreiben.
-
-___________
-11
-
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-
-15
-
-3.8111
 Artikel 52
 
 Handeln in dienstfreier Zeit
@@ -805,7 +825,7 @@ Artikel 53
 
 Verwaltungsgebühren
 
-Die Kantonspolizei erhebt Gebühren nach den Bestimmungen der Gebührenverordnung 12 und des Gebührenreglements 13 .
+Die Kantonspolizei erhebt Gebühren nach den Bestimmungen der Gebührenverordnung 19 und des Gebührenreglements 20 .
 Artikel 54
 
 Abgeltung polizeilicher Leistungen
@@ -825,26 +845,25 @@ d) von der Gesuchstellerin oder vom Gesuchsteller für den Schutz von
 e) von Personen, die die Kantonspolizei missbräuchlich alarmiert haben.
 3 Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten
 des Aufwands. Der Regierungsrat legt die Ansätze in einem Reglement fest.
-Artikel 55
-
-Belohnung und Vorzeigegeld
-
-Die zuständige Direktion 14 kann eine angemessene Belohnung in Aussicht
-und Vorzeigegeld zur Verfügung stellen, wenn dies für die Rettung von
-Menschenleben oder für besondere Ermittlungsformen notwendig ist.
-
 ___________
-12
-13
-14
+18
+19
+20
 
+Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 3.2512
 RB 3.2521
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 
 16
 
 3.8111
+Artikel 55
+
+Belohnung und Vorzeigegeld
+
+Die zuständige Direktion 21 kann eine angemessene Belohnung in Aussicht
+und Vorzeigegeld zur Verfügung stellen, wenn dies für die Rettung von
+Menschenleben oder für besondere Ermittlungsformen notwendig ist.
 Artikel 56
 
 Schadenersatz bei Hilfeleistung Dritter
@@ -891,6 +910,10 @@ Hoheitliche Befugnisse
 deln, Unterlassen oder Dulden vorschreibt und dieses Verhalten rechtmässig durchsetzen kann. Dazu gehören insbesondere polizeiliche Massnahmen nach diesem Gesetz.
 2 Private Sicherheitskräfte verfügen über keine hoheitlichen Befugnisse.
 Ihnen können keine hoheitlichen Befugnisse übertragen werden.
+___________
+21
+
+Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 
 17
 
@@ -905,7 +928,7 @@ Bewilligungspflicht
 
 1 Wer gewerbsmässig private Sicherheitsdienste anbieten oder leisten will,
 
-benötigt dazu eine Bewilligung der zuständigen Direktion 15 .
+benötigt dazu eine Bewilligung der zuständigen Direktion 22 .
 2 Eine Bewilligung benötigt insbesondere, wer gewerbsmässig:
 a) als Privatdetektiv oder Privatdetektivin tätig ist;
 b) Objekt- oder Personenschutz anbietet;
@@ -933,12 +956,12 @@ e) eine genügende Betriebshaftpflichtversicherung abgeschlossen hat; und
 f) nur entsprechend ihrer Aufgabe ausgebildete Sicherheitskräfte einsetzt.
 2 Juristische Personen bezeichnen für die Erteilung der Bewilligung eine
 Vertreterin oder einen Vertreter. Diese müssen jederzeit nachweisen können, dass das mit gewerbsmässigen Sicherheitsdiensten beauftragte Personal die Bewilligungsvoraussetzungen erfüllt.
-3 Die Bewilligung kann unter Auflagen erteilt werden. Die zuständige Direktion 16 kann sie entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind
+3 Die Bewilligung kann unter Auflagen erteilt werden. Die zuständige Direktion 23 kann sie entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind
 oder wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin gegen
 
 ___________
-15
-16
+22
+23
 
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -946,7 +969,7 @@ Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
 18
 
 3.8111
-die Auflagen verstossen hat. In leichten Fällen kann die zuständige Direktion 17 eine Verwarnung aussprechen.
+die Auflagen verstossen hat. In leichten Fällen kann die zuständige Direktion 24 eine Verwarnung aussprechen.
 Artikel 62
 
 Rechte und Pflichten aus der Bewilligung
@@ -956,6 +979,10 @@ a) ist, soweit zumutbar, zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
 b) hat alles zu unterlassen, was zu Verwechslungen mit der Kantonspolizei
 führen könnte;
 c) hat den Mitarbeitenden einen aussagekräftigen Firmenausweis auszustellen, der der Kantonspolizei auf Verlangen jederzeit vorzuweisen ist.
+Artikel 62a 25 Gerichtliche Verbote
+Allgemeine gerichtliche Verbote, die nach Artikel 239 der Zivilprozessordnung des Kantons Uri vom 23. März 1994 26 rechtskräftig verfügt worden
+sind, gelten als unbefristete gerichtliche Verbote im Sinne von Artikel 258
+ZPO, wenn sie nicht ausdrücklich befristet worden sind.
 Artikel 63
 
 Aufsicht
@@ -981,22 +1008,28 @@ Artikel 65
 1 Wer
 
 auf öffentlichem Grund einen Anlass veranstaltet, der gesteigerten
-Gemeingebrauch bedeutet oder die öffentliche Ruhe, Ordnung und Sicherheit beeinträchtigen kann, hat vorgängig eine Bewilligung bei der zuständigen Behörde einzuholen.
+Gemeingebrauch bedeutet oder die öffentliche Ruhe, Ordnung und Sicher-
+
+___________
+24
+
+Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+26
+RB 9.2211
+25
+
+19
+
+3.8111
+heit beeinträchtigen kann, hat vorgängig eine Bewilligung bei der zuständigen Behörde einzuholen.
 2 Die Bewilligung wird erteilt, wenn ihr keine überwiegenden öffentlichen
 Interessen entgegenstehen. Sie kann mit Bedingungen und Auflagen erteilt
 werden.
 3 Die Gesuch stellende Person kann verpflichtet werden, einen angemessenen Sicherheits- und Ordnungsdienst einzurichten. Die Bestimmungen über
 die privaten Sicherheitsdienste sind dabei anzuwenden.
-___________
-17
-
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-
-19
-
-3.8111
 4 Diese Bestimmung gilt auch für Anlässe auf privatem Grund, sofern sie die
-
 öffentliche Ruhe, Ordnung und Sicherheit beeinträchtigen können.
 12. Kapitel:
 
@@ -1007,7 +1040,6 @@ Artikel 66
 Strafen
 
 1 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
-
 a) die Kantonspolizei in der Ausübung ihres Dienstes stört, deren Anordnungen nicht nachkommt oder den Zweck der Anordnung vereitelt;
 b) bei der Personenkontrolle, bei erkennungsdienstlichen Massnahmen, bei
 der Befragung oder bei einer Durchsuchung seine oder ihre Mitwirkung
@@ -1019,6 +1051,7 @@ e) ohne Bewilligung gewerbsmässigen Sicherheitsdienst leistet;
 f) die Anordnungen der Kantonspolizei im Zusammenhang mit häuslicher
 Gewalt missachtet.
 2 Das Verfahren richtet sich nach den Bestimmungen über die Strafrechtspflege.
+
 13. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -1033,17 +1066,11 @@ Artikel 68
 Rechtsmittel
 
 Verfügungen nach diesem Gesetz oder der darauf gestützten Rechtserlasse
-können nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 18 angefochten werden, soweit die besondere Gesetzgebung
-nichts anderes bestimmt.
-
-___________
-18
-
-RB 2.2345
-
-20
+können nach den Bestimmungen der Verordnung über die Verwaltungs20
 
 3.8111
+rechtspflege 27 angefochten werden, soweit die besondere Gesetzgebung
+nichts anderes bestimmt.
 Artikel 69
 
 Inkrafttreten
@@ -1054,5 +1081,10 @@ in Kraft.
 Im Namen des Volkes
 Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
+
+___________
+27
+
+RB 2.2345
 
 21
