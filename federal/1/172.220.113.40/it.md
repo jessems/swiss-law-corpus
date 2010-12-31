@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° gennaio 2010)
+del 18 settembre 2003 (Stato 1° gennaio 2011)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -402,19 +402,19 @@ Stipendio
 1 Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo
 
 stipendio minimo e quello massimo della categoria cui appartiene il professore.
-2 Gli stipendi minimi e massimi ammontano (stato 2010):
+2 Gli stipendi minimi e massimi ammontano (stato 2011):
 
 a.
 
-per i professori ordinari rispettivamente a 204 733 e 269 384 franchi;
+per i professori ordinari rispettivamente a 206 166 e 271 270 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 175 112 e 239 763 franchi;
+per i professori straordinari rispettivamente a 176 338 e 241 441 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 145 456 e 210 107 franchi.15
+per i professori assistenti rispettivamente a 146 474 e 211 578 franchi.15
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -455,12 +455,12 @@ differenza tra il salario minimo e quello massimo previsti dall’articolo 16 ca
 15
 16
 
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 10 dic. 2009, approvata dal CF
-il 17 feb. 2010, in vigore dal 1° gen. 2010 (RU 2010 801).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
+23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 7 dic. 2010, approvata dal CF
+il 23 feb. 2011, in vigore dal 1° gen. 2011 (RU 2011 929).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
+23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
 7
 
@@ -525,11 +525,11 @@ b.
 
 il professore non abbia agito intenzionalmente o per negligenza grave.
 
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
+23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 RS 172.220.113
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
+23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 RS 172.220.113.43
 
 Corpo professorale dei PF
@@ -681,15 +681,15 @@ Prestazioni che integrano l’assegno familiare
 misura in cui questo è inferiore a:
 a.
 
-4336 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4366 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2799 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2819 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 c.
 
-3164 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3186 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
 al guadagno.26
 
@@ -731,8 +731,8 @@ essere versata ai professori il cui coniuge o partner registrato è impossibilit
 RS 830.1
 Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 10 dic. 2009, approvata dal CF
-il 17 feb. 2010, in vigore dal 1° gen. 2010 (RU 2010 801).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 7 dic. 2010, approvata dal CF
+il 23 feb. 2011, in vigore dal 1° gen. 2011 (RU 2011 929).
 RS 836.2
 Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -872,8 +872,8 @@ RS 220
 Nuovo testo giusta in n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal
 CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 RS 172.021
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
+23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 RS 172.220.113
 
 13
