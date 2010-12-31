@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2009-05-19"
-source: "https://www.lexfind.ch/tolv/63138/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "pdf"
 ---
 
-911.1 Gesetz über das Polizeiwesen (Polizeigesetz)
+911.1 Gesetz über das Polizeiwesen (Polizeigesetz, PolG) 20
 vom 26. April 1987 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -615,8 +615,9 @@ Information der Bevölkerung
 
 1 Die Polizei ist befugt, die Bevölkerung zu informieren, wenn öffentliche Interessen eine Orientierung gebieten; diese
 Interessen sind gegenüber den Interessen von beteiligten Privaten oder des Kantons abzuwägen.
-2 Bei der Verfolgung von Straftaten richtet sich die Information nach den Bestimmungen der Strafprozessordnung 7 .
+2 Bei der Verfolgung von Straftaten richtet sich die Information nach den Bestimmungen der Schweizerischen
 
+Strafprozessordnung (StPO 21 ) und der Jugendstrafprozessordnung (JStPO 22 ). 20
 Art. 51
 
 Ausweispflicht
@@ -638,10 +639,9 @@ Art. 52
 Verhältnis zu andern Gesetzen
 
 1 Soweit andere Gesetze der Polizei Aufgaben zuweisen, ohne dabei die Befugnisse der Polizei näher zu regeln, ist
-dieses Gesetz anwendbar
-2 Für die Verfolgung von Straftaten gilt die Strafprozessordnung 1 , unter Vorbehalt strafprozessualer Bestimmungen
+dieses Gesetz anwendbar.
+2 Für die Verfolgung von Straftaten gilt die StPO 21 und JStPO 22 . 20
 
-des Bundesrechts.
 Art. 53
 
 Zuständigkeit
@@ -692,9 +692,9 @@ Art. 56
 
 Erkennungsdienstliche Massnahmen 15
 
-1 Die Polizei kann nebst den in der Strafprozessordnung 7 vorgesehenen Fällen erkennungsdienstliche Massnahmen
-vornehmen an Personen:
+1 Die Polizei kann nebst den in der StPO 21 vorgesehenen Fällen erkennungsdienstliche Massnahmen vornehmen an
 
+Personen: 20
 1.
 
 deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt;
@@ -729,8 +729,8 @@ Befragung, Auskunftspflicht
 1 Die Polizei kann eine Person über Sachverhalte befragen, deren Kenntnis zur Erfüllung einer polizeilichen Aufgabe
 von Bedeutung ist.
 2 Jedermann muss der Polizei jene Auskünfte erteilen, die zur Abwendung einer Gefahr notwendig sind; die
+Bestimmungen der StPO 21 über die Zeugnisverweigerungsrechte sind anwendbar. 20
 
-Bestimmungen der Strafprozessordnung 7 über die Zeugnisverweigerungsrechte sind anwendbar.
 Art. 58
 
 Vorladung
@@ -797,7 +797,7 @@ Auffinden vermisster Personen 18
 Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
 2 Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post-
 
-und Fernmeldeverkehrs (BÜPF) 19 und § 72 Abs. 3 Ziff. 2 und Abs. 4 StPO 7 .
+und Fernmeldeverkehrs (BÜPF) 19 . 20
 Art. 62
 
 Massnahmen auf Ersuchen von Amtsstellen oder Privaten
@@ -916,7 +916,7 @@ festgenommen werden darf;
 3.
 
 Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sichergestellt werden darf.
-2 Bei der Durchsuchung von Aufzeichnungen ist § 67 der Strafprozessordnung 7 anzuwenden.
+2 Bei der Durchsuchung von Aufzeichnungen sind Art. 246–248 StPO 21 anzuwenden. 20
 
 Art. 69
 
@@ -1140,7 +1140,7 @@ Die Einwohnerkontrollen geben der Polizei durch ein Abrufverfahren Daten zur Per
 Art. 85 –89
 X.
 
-... 16
+… 16
 
 ZWANGSANWENDUNG UND STRAFEN
 
@@ -1288,11 +1288,11 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 1.
 
 Gesetz vom 25. April 1971 über die Haftung des Gemeindewesens und seiner Funktionäre (Haftungsgesetz 3 ):
-Art. 4 ...
+Art. 4 …
 
 2.
 
-Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz 11 ): Art. 9 Abs. 1 Ziff. 8 ...
+Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz 11 ): Art. 9 Abs. 1 Ziff. 8 …
 
 Art. 99
 
@@ -1389,3 +1389,15 @@ Fassung gemäss Landratsbeschluss vom 11. März 2009, A 2009, 389, 948; in Kraft
 19
 
 SR 780.1
+
+20
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+21
+
+SR 312.0
+
+22
+
+SR 312.1
