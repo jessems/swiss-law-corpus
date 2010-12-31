@@ -3,730 +3,393 @@ jurisdiction: "OW"
 number: "133.21"
 title: "Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/68072/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.21/versions/969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13272"
-format: "pdf"
+format: "lexwork"
 ---
 
 133.21
-Verordnung
-über das Verwaltungs- und
-Verwaltungsbeschwerdeverfahren
+
+Verordnung<br>über das Verwaltungs- und Verwaltungsbeschwerdeverfahren
+
 (Verwaltungsverfahrensverordnung)
-vom 29. Januar 19981
+
+vom 29.01.1998 (Stand 01.01.2011)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 70 des Staatsverwaltungsgesetzes vom 8. Juni 19972,
+
+gestützt auf Artikel 70 des Staatsverwaltungsgesetzes vom 8. Juni 1997[^1],
+
 beschliesst:
 
-I. Gemeinsame Bestimmungen
-1. Allgemeines
-Art. 1
+# 1. Gemeinsame Bestimmungen
 
-Zuständigkeit
+## 1.1. Allgemeines
 
-1
+###### Art. 1 Zuständigkeit
 
-Die Gesetzgebung legt die Zuständigkeit der Behörden und Amtsstellen
-fest; abweichende Absprachen zwischen Behörden, Amtsstellen und
-Parteien sind unbeachtlich.
-2
+<sup>1</sup> Die Gesetzgebung legt die Zuständigkeit der Behörden und Amtsstellen fest; abweichende Absprachen zwischen Behörden, Amtsstellen und Parteien sind unbeachtlich.
 
-Die Behörde oder Amtsstelle prüft ihre Zuständigkeit von Amtes wegen.
+<sup>2</sup> Die Behörde oder Amtsstelle prüft ihre Zuständigkeit von Amtes wegen.
 
-3
+<sup>3</sup> Hält sie sich für unzuständig, so leitet sie die Eingabe an die zuständige Instanz weiter und teilt dies der absendenden Person mit.
 
-Hält sie sich für unzuständig, so leitet sie die Eingabe an die zuständige
-Instanz weiter und teilt dies der absendenden Person mit.
-Art. 2
+###### Art. 2 Rechtshilfe
 
-Rechtshilfe
+<sup>1</sup> Die Verwaltungsbehörden und Amtsstellen von Kanton und Gemeinden sowie der andern öffentlich-rechtlichen Körperschaften sind gegenseitig zur Rechtshilfe verpflichtet.
 
-1
+<sup>2</sup> Vorbehalten bleiben besondere Vorschriften über die Auskunfts- und Anzeigepflicht, den Datenschutz und das Steuergeheimnis.
 
-Die Verwaltungsbehörden und Amtsstellen von Kanton und Gemeinden
-sowie der andern öffentlich-rechtlichen Körperschaften sind gegenseitig zur
-Rechtshilfe verpflichtet.
-2
+###### Art. 2a \* Verfügung über Realakte
 
-Vorbehalten bleiben besondere Vorschriften über die Auskunfts- und
-Anzeigepflicht, den Datenschutz und das Steuergeheimnis.
-Art. 2a3
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlungen zuständig ist, welche sich auf öffentliches Recht stützen und Rechte oder Pflichten berühren, verlangen, dass sie:
 
-Verfügung über Realakte
+- a. widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
+- b. die Folgen widerrechtlicher Handlungen beseitigt;
+- c. die Widerrechtlichkeit von Handlungen feststellt.
 
-1
-Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für
-Handlungen zuständig ist, welche sich auf öffentliches Recht stützen und
-Rechte oder Pflichten berühren, verlangen, dass sie:
-a. widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
-b. die Folgen widerrechtlicher Handlungen beseitigt;
-c. die Widerrechtlichkeit von Handlungen feststellt.
-2
+<sup>2</sup> Die Behörde entscheidet durch Verfügung.
 
-Die Behörde entscheidet durch Verfügung.
+###### Art. 3 Parteien
 
-Art. 3
+<sup>1</sup> Im Verwaltungsverfahren gilt als Partei, wer von der zu erlassenden Verfügung berührt wird, ein schutzwürdiges Interesse hat und sich am Verfahren beteiligt oder daran von Amtes wegen beteiligt wird.
 
-Parteien
+<sup>2</sup> Im Beschwerdeverfahren ist Partei:
 
-1
+- a. wer bereits vor der Vorinstanz Parteirechte ausübte und dies weiterhin tun will,
+- b. jede Drittperson, die neu beschwert wird und Parteirechte ausüben will.
 
-Im Verwaltungsverfahren gilt als Partei, wer von der zu erlassenden
-Verfügung berührt wird, ein schutzwürdiges Interesse hat und sich am
-Verfahren beteiligt oder daran von Amtes wegen beteiligt wird.
-2
+<sup>3</sup> Am Beschwerdeverfahren ist die Vorinstanz wie eine Partei beteiligt.
 
-Im Beschwerdeverfahren ist Partei:
-a. wer bereits vor der Vorinstanz Parteirechte ausübte und dies weiterhin
-tun will,
-b. jede Drittperson, die neu beschwert wird und Parteirechte ausüben will.
-3
+###### Art. 4 Vertretung
 
-Am Beschwerdeverfahren ist die Vorinstanz wie eine Partei beteiligt.
+<sup>1</sup> Die Parteien können sich verbeiständen und, soweit nicht persönliches Handeln oder Erscheinen nötig ist, aufgrund schriftlicher Vollmacht vertreten lassen.
 
-Verwaltungsverfahrensverordnung
+<sup>2</sup> Bei Kollektiveingaben oder gleichlautenden Einzeleingaben ist eine Vertretung anzugeben. Erfolgt dies nicht innert angemessener Frist, so bezeichnet die Behörde oder Amtsstelle eine Vertretung aus dem Kreis der Personen, welche die Eingabe gemacht haben.
 
-Art. 4
+###### Art. 5 Feststellung des Sachverhalts
 
-133.21
+<sup>1</sup> Die Behörde oder Amtsstelle bzw. ein von ihr mit der Feststellung des Sachverhalts betrautes Mitglied oder eine betraute Person stellt den Sachverhalt von Amtes wegen fest und trifft die hiefür erforderlichen vorsorglichen Massnahmen.
 
-Vertretung
+<sup>2</sup> Das Beweisverfahren erfolgt in sinngemässer Anwendung der Zivilprozessordnung[^2].
 
-1
+## 1.2. Verfahrensgrundsätze
 
-Die Parteien können sich verbeiständen und, soweit nicht persönliches
-Handeln oder Erscheinen nötig ist, aufgrund schriftlicher Vollmacht vertreten
-lassen.
-2
-Bei Kollektiveingaben oder gleichlautenden Einzeleingaben ist eine
-Vertretung anzugeben. Erfolgt dies nicht innert angemessener Frist, so
-bezeichnet die Behörde oder Amtsstelle eine Vertretung aus dem Kreis der
-Personen, welche die Eingabe gemacht haben.
+###### Art. 6 Anhörung
 
-Art. 5
+<sup>1</sup> Die Behörde oder Amtsstelle hört die Parteien an, bevor sie verfügt oder entscheidet.
 
-Feststellung des Sachverhalts
+<sup>2</sup> Sind von einer Verfügung wahrscheinlich zahlreiche Personen berührt oder lassen sich die Parteien ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen, so kann die Behörde oder Amtsstelle stattdessen vor ihrer Verfügung das Gesuch oder die beabsichtigte Verfügung öffentlich auflegen und gleichzeitig im Amtsblatt bekanntmachen, dass Einwendungen innert einer angemessenen Frist erhoben werden müssen.
 
-1
+<sup>3</sup> Die Behörde oder Amtsstelle kann auf die Anhörung verzichten:
 
-Die Behörde oder Amtsstelle bzw. ein von ihr mit der Feststellung des
-Sachverhalts betrautes Mitglied oder eine betraute Person stellt den
-Sachverhalt von Amtes wegen fest und trifft die hiefür erforderlichen
-vorsorglichen Massnahmen.
-2
-Das Beweisverfahren
-Zivilprozessordnung4.
+- a. bei nicht selbständig anfechtbaren Vor- und Zwischenentscheiden;
+- b. wenn Gefahr im Verzuge ist;
+- c. soweit den Parteibegehren entsprochen wird;
+- d. bei Verfügungen, die mit Einsprache anfechtbar sind;
+- e. bei Vollstreckungsverfügungen.
 
-erfolgt
+###### Art. 7 Akteneinsicht
 
-in
-
-sinngemässer
-
-Anwendung
-
-der
-
-2. Verfahrensgrundsätze
-Art. 6
-
-Anhörung
-
-1
-Die Behörde oder Amtsstelle hört die Parteien an, bevor sie verfügt oder
-entscheidet.
-2
-
-Sind von einer Verfügung wahrscheinlich zahlreiche Personen berührt oder
-lassen sich die Parteien ohne unverhältnismässigen Aufwand nicht vollzählig
-bestimmen, so kann die Behörde oder Amtsstelle stattdessen vor ihrer
-Verfügung das Gesuch oder die beabsichtigte Verfügung öffentlich auflegen
-und gleichzeitig im Amtsblatt bekanntmachen, dass Einwendungen innert
-einer angemessenen Frist erhoben werden müssen.
-3
-
-Die Behörde oder Amtsstelle kann auf die Anhörung verzichten:
-a. bei nicht selbständig anfechtbaren Vor- und Zwischenentscheiden,
-b. wenn Gefahr im Verzuge ist,
-c. soweit den Parteibegehren entsprochen wird,
-d. bei Verfügungen, die mit Einsprache anfechtbar sind,
-e. bei Vollstreckungsverfügungen.
-Art. 7
-
-Akteneinsicht
+<sup>1</sup> Die Parteien haben Anspruch auf Einsicht in die Verfahrensakten, wie Eingaben von Parteien, Vernehmlassungen von Behörden oder Amtsstellen, alle als Beweismittel dienenden Aktenstücke und Niederschriften eröffneter Verfügungen, soweit nicht überwiegende öffentliche oder private Interessen deren Geheimhaltung erfordern.
 
-1
+<sup>2</sup> Die Akteneinsicht erfolgt am Sitz der verfügenden Behörde oder Amtsstelle oder einer von diesen bezeichneten Stelle. Eine Partei kann gegen Kostenersatz von den Akten durch die Amtsstelle Kopien herstellen lassen oder in deren Einvernehmen selbst herstellen, soweit dies für die Verwaltung zu keinem unverhältnismässigen Aufwand führt.
 
-Die Parteien haben Anspruch auf Einsicht in die Verfahrensakten, wie
-Eingaben von Parteien, Vernehmlassungen von Behörden oder Amtsstellen,
-alle als Beweismittel dienenden Aktenstücke und Niederschriften eröffneter
-Verfügungen, soweit nicht überwiegende öffentliche oder private Interessen
-deren Geheimhaltung erfordern.
-2
+<sup>3</sup> Die Zustellung von Akten erfolgt nur an Anwältinnen und Anwälte und sofern die Zustellung nicht einen unverhältnismässigen Verwaltungsaufwand darstellt.
 
-Die Akteneinsicht erfolgt am Sitz der verfügenden Behörde oder Amtsstelle
-oder einer von diesen bezeichneten Stelle. Eine Partei kann gegen
-Kostenersatz von den Akten durch die Amtsstelle Kopien herstellen lassen
-oder in deren Einvernehmen selbst herstellen, soweit dies für die Verwaltung
-zu keinem unverhältnismässigen Aufwand führt.
-3
+<sup>4</sup> Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, so darf auf dieses zu ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde oder Amtsstelle von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ihr ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu bezeichnen.
 
-Die Zustellung von Akten erfolgt nur an Anwältinnen und Anwälte und
-sofern die Zustellung nicht einen unverhältnismässigen Verwaltungsaufwand
-darstellt.
-4
+###### Art. 8 Mitwirkungsrechte
 
-Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, so darf
-auf dieses zu ihrem Nachteil nur abgestellt werden, wenn ihr die Behörde
+<sup>1</sup> Die Parteien oder ihre Vertretungen haben das Recht, der Befragung von Auskunftspersonen oder Zeugen beizuwohnen, ergänzende Fragen zu stellen und an amtlichen Augenscheinen teilzunehmen. Eine Verhandlung oder ein Augenschein braucht nicht verschoben zu werden, weil eine am Verfahren beteiligte Person an der Teilnahme verhindert ist.
 
-Verwaltungsverfahrensverordnung
+###### Art. 9 Parteivorbringen und Beweisanerbieten
 
-133.21
+<sup>1</sup> Die Behörde oder Amtsstelle nimmt die ihr angebotenen Beweise ab, wenn diese zur Abklärung des Sachverhalts tauglich erscheinen.
 
-oder Amtsstelle von seinem für die Sache wesentlichen Inhalt mündlich oder
-schriftlich Kenntnis und ihr ausserdem Gelegenheit gegeben hat, sich zu
-äussern und Gegenbeweismittel zu bezeichnen.
-Art. 8
+<sup>2</sup> Sie würdigt, bevor sie verfügt, alle erheblichen und rechtzeitigen Vorbringen und Beweismittel.
 
-Mitwirkungsrechte
+<sup>3</sup> Verspätete Parteivorbringen, die ausschlaggebend erscheinen, kann sie trotz der Verspätung berücksichtigen.
 
-Die Parteien oder ihre Vertretungen haben das Recht, der Befragung von
-Auskunftspersonen oder Zeugen beizuwohnen, ergänzende Fragen zu
-stellen und an amtlichen Augenscheinen teilzunehmen. Eine Verhandlung
-oder ein Augenschein braucht nicht verschoben zu werden, weil eine am
-Verfahren beteiligte Person an der Teilnahme verhindert ist.
-Art. 9
+###### Art. 10 Inhalt der Verfügung
 
-Parteivorbringen und Beweisanerbieten
+<sup>1</sup> Eine Verfügung muss enthalten:
 
-1
-Die Behörde oder Amtsstelle nimmt die ihr angebotenen Beweise ab, wenn
-diese zur Abklärung des Sachverhalts tauglich erscheinen.
-2
-Sie würdigt, bevor sie verfügt, alle erheblichen und rechtzeitigen
-Vorbringen und Beweismittel.
-3
+- a. die Bezeichnung der verfügenden Behörde oder Amtsstelle und die Namen der Behördemitglieder, die in den Ausstand getreten sind;
+- b. den Sachverhalt und die Begründung, unter Angabe der angewendeten Vorschriften;
+- c. die Verfügungsformel;
+- d. die Festlegung der Kosten und der Kostentragungspflicht;
+- e. den Hinweis auf das zulässige ordentliche Rechtsmittel, mit Angabe von Frist und Instanz (Rechtsmittelbelehrung);
+- f. die Adressatinnen oder Adressaten;
+- g. das Datum der Beschlussfassung und des Versands;
+- h. die Unterschrift, ausser bei Massenverfügungen.
 
-Verspätete Parteivorbringen, die ausschlaggebend erscheinen, kann sie
-trotz der Verspätung berücksichtigen.
-Art. 10
+###### Art. 11 Eröffnung von Verfügungen
 
-Inhalt der Verfügung
+<sup>1</sup> Die Behörde oder Amtsstelle eröffnet Verfügungen den Parteien und weiteren am Verfahren beteiligten Privaten sowie Behörden und Amtsstellen schriftlich.
 
-Eine Verfügung muss enthalten:
-a. die Bezeichnung der verfügenden Behörde oder Amtsstelle und die
-Namen der Behördemitglieder, die in den Ausstand getreten sind,
-b. den Sachverhalt und die Begründung, unter Angabe der angewendeten
-Vorschriften,
-c. die Verfügungsformel,
-d. die Festlegung der Kosten und der Kostentragungspflicht,
-e. den Hinweis auf das zulässige ordentliche Rechtsmittel, mit Angabe von
-Frist und Instanz (Rechtsmittelbelehrung),
-f. die Adressatinnen oder Adressaten,
-g. das Datum der Beschlussfassung und des Versands,
-h. die Unterschrift, ausser bei Massenverfügungen.
-Art. 11
+<sup>2</sup> Verfügungen werden grundsätzlich durch die Post zugestellt.
 
-Eröffnung von Verfügungen
+<sup>3</sup> Die Behörde oder Amtsstelle kann eine Verfügung ohne Begründung im Amtsblatt eröffnen:
 
-1
+- a. gegenüber einer Partei, die unbekannten Aufenthalts ist oder sich im Ausland aufhält und in der Schweiz keine Zustelladresse bezeichnet hat;
+- b. an eine Vielzahl von Beteiligten, die sich ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen lassen.
 
-Die Behörde oder Amtsstelle eröffnet Verfügungen den Parteien und
-weiteren am Verfahren beteiligten Privaten sowie Behörden und Amtsstellen
-schriftlich.
-2
+###### Art. 12 Berichtigung
 
-Verfügungen werden grundsätzlich durch die Post zugestellt.
+<sup>1</sup> Die Berichtigung von Schreib- oder Rechnungsfehlern kann jederzeit erfolgen. Sie ist den Parteien sofort mitzuteilen.
 
-3
-Die Behörde oder Amtsstelle kann eine Verfügung ohne Begründung im
-Amtsblatt eröffnen:
-a. gegenüber einer Partei, die unbekannten Aufenthalts ist oder sich im
-Ausland aufhält und in der Schweiz keine Zustelladresse bezeichnet hat;
-b. an eine Vielzahl von Beteiligten, die sich ohne unverhältnismässigen
-Aufwand nicht vollzählig bestimmen lassen.
+###### Art. 13 Widerruf
 
-Art. 12
+<sup>1</sup> Die Behörde oder Amtsstelle oder ihre Aufsichtsbehörde kann eine Verfügung jederzeit ändern oder aufheben, wenn der Widerruf die Betroffenen nicht belastet oder wenn dies wichtige öffentliche Interessen gebieten.
 
-Berichtigung
+<sup>2</sup> Erleidet eine Person, die im Vertrauen auf die Verfügung gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden, so hat sie Anspruch auf Entschädigung, wenn sie am Widerruf kein Verschulden trifft. Der Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
 
-Die Berichtigung von Schreib- oder Rechnungsfehlern kann jederzeit
-erfolgen. Sie ist den Parteien sofort mitzuteilen.
+###### Art. 14 Aktenaufbewahrungspflicht
 
-Verwaltungsverfahrensverordnung
+<sup>1</sup> Nach Eintritt der Rechtskraft einer Verfügung sind die Verfahrensakten während mindestens 20 Jahren an geeigneter Stelle aufzubewahren.
 
-Art. 13
+<sup>2</sup> Originalurkunden sind den Parteien auf Verlangen zurückzuerstatten.
 
-133.21
+# 2. Verwaltungsbeschwerdeverfahren
 
-Widerruf
+###### Art. 15 Beschwerdeerhebung
 
-1
+<sup>1</sup> Die Beschwerde ist schriftlich und im Doppel bei der Beschwerdeinstanz einzureichen. Die angefochtene Verfügung ist beizulegen.
 
-Die Behörde oder Amtsstelle oder ihre Aufsichtsbehörde kann eine
-Verfügung jederzeit ändern oder aufheben, wenn der Widerruf die
-Betroffenen nicht belastet oder wenn dies wichtige öffentliche Interessen
-gebieten.
-2
+<sup>2</sup> Die Beschwerde hat einen Antrag und eine kurze Begründung sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Die Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.
 
-Erleidet eine Person, die im Vertrauen auf die Verfügung gutgläubig
-Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden,
-so hat sie Anspruch auf Entschädigung, wenn sie am Widerruf kein
-Verschulden trifft. Der Anspruch richtet sich gegen das Gemeinwesen,
-dessen Organ die widerrufene Verfügung getroffen hat.
-Art. 14
+<sup>3</sup> Genügt die Beschwerde diesen Anforderungen nicht, so ist der beschwerdeführenden Person eine kurze Nachfrist zur Verbesserung anzusetzen mit der Androhung, dass nach unbenütztem Fristablauf aufgrund der Akten entschieden, oder wenn Antrag, Begründung oder Unterschrift fehlen, auf die Beschwerde nicht eingetreten wird.
 
-Aktenaufbewahrungspflicht
+###### Art. 16 Beschwerdeinstruktion
 
-1
-Nach Eintritt der Rechtskraft einer Verfügung sind die Verfahrensakten
-während mindestens 20 Jahren an geeigneter Stelle aufzubewahren.
-2
+<sup>1</sup> Die Instruktion der Beschwerde ist Sache des Präsidenten bzw. der Präsidentin oder des damit betrauten Behördemitglieds.
 
-Originalurkunden sind den Parteien auf Verlangen zurückzuerstatten.
+<sup>2</sup> Die Beschwerdeinstanz bzw. deren Kanzlei teilt den am vorinstanzlichen Verfahren Beteiligten sowie allfälligen weiteren Beteiligten schriftlich mit, dass Beschwerde erhoben wurde, und orientiert sie gleichzeitig über die instruierende Behörde oder Person.
 
-II. Verwaltungsbeschwerdeverfahren
-Art. 15
+###### Art. 17 Verfahren
 
-Beschwerdeerhebung
+<sup>1</sup> Kann auf die Beschwerde eingetreten werden und erweist sie sich nicht als offensichtlich unbegründet, stellt die instruierende Behörde oder Person der Vorinstanz und allfälligen Gegenparteien oder andern Beteiligten eine Kopie der Beschwerde zu und fordert sie zur Einreichung einer schriftlichen Vernehmlassung innert angemessener Frist auf.
 
-1
+<sup>2</sup> Die Vorinstanz hat der instruierenden Behörde oder Person innert derselben Frist die Akten zuzustellen.
 
-Die Beschwerde ist schriftlich und im Doppel bei der Beschwerdeinstanz
-einzureichen. Die angefochtene Verfügung ist beizulegen.
-2
+<sup>3</sup> Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet und eine mündliche Verhandlung durchgeführt werden.
 
-Die Beschwerde hat einen Antrag und eine kurze Begründung sowie die
-Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu
-enthalten. Die Beweismittel sind genau zu bezeichnen und, soweit möglich,
-beizulegen.
-3
+###### Art. 18 Neue Verfügung
 
-Genügt die Beschwerde diesen Anforderungen nicht, so ist der
-beschwerdeführenden Person eine kurze Nachfrist zur Verbesserung
-anzusetzen mit der Androhung, dass nach unbenütztem Fristablauf aufgrund
-der Akten entschieden, oder wenn Antrag, Begründung oder Unterschrift
-fehlen, auf die Beschwerde nicht eingetreten wird.
-Art. 16
+<sup>1</sup> Die Vorinstanz kann in der Regel bis zu ihrer Vernehmlassung die angefochtene Verfügung in Wiedererwägung ziehen.
 
-Beschwerdeinstruktion
+<sup>2</sup> Sie eröffnet eine neue Verfügung ohne Verzug den Parteien und bringt sie der Beschwerdeinstanz zur Kenntnis.
 
-1
+###### Art. 19 Vergleichsvorschlag
 
-Die Instruktion der Beschwerde ist Sache des Präsidenten bzw. der
-Präsidentin oder des damit betrauten Behördemitglieds.
-2
-Die Beschwerdeinstanz bzw. deren Kanzlei teilt den am vorinstanzlichen
-Verfahren Beteiligten sowie allfälligen weiteren Beteiligten schriftlich mit,
-dass Beschwerde erhoben wurde, und orientiert sie gleichzeitig über die
-instruierende Behörde oder Person.
+<sup>1</sup> Die instruierende Behörde oder Person ist berechtigt, den Parteien eine gütliche Regelung vorzuschlagen, sofern das materielle Recht dies zulässt.
 
-Art. 17
+###### Art. 20 Beschwerdeentscheid
 
-Verfahren
+<sup>1</sup> Bei Aufhebung der angefochtenen Verfügung entscheidet in der Regel die Beschwerdeinstanz in der Sache selbst.
 
-1
+<sup>2</sup> Ist der Sachverhalt von der Vorinstanz ungenügend abgeklärt oder ist die angefochtene Verfügung unter Verletzung wesentlicher Verfahrensgrundsätze erlassen worden, so kann die Beschwerdeinstanz die Sache zur neuen Beurteilung an die Vorinstanz zurückweisen.
 
-Kann auf die Beschwerde eingetreten werden und erweist sie sich nicht als
-offensichtlich unbegründet, stellt die instruierende Behörde oder Person der
-Vorinstanz und allfälligen Gegenparteien oder andern Beteiligten eine Kopie
-der Beschwerde zu und fordert sie zur Einreichung einer schriftlichen
-Vernehmlassung innert angemessener Frist auf.
-2
+###### Art. 21 Zustellung des Beschwerdeentscheids
 
-Die Vorinstanz hat der instruierenden Behörde oder Person innert
-derselben Frist die Akten zuzustellen.
-3
+<sup>1</sup> Der Beschwerdeentscheid ist der beschwerdeführenden Person, der Vorinstanz und weiteren am Beschwerdeverfahren Beteiligten schriftlich zuzustellen.
 
-Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet und eine
-mündliche Verhandlung durchgeführt werden.
+# 3. Rechtsbehelfe
 
-Verwaltungsverfahrensverordnung
+###### Art. 22 Wiedererwägung
 
-Art. 18
+<sup>1</sup> Ein rechtskräftig erledigtes Verfahren ist auf Begehren einer Partei durch die Behörde oder Amtsstelle in Wiedererwägung zu ziehen, falls
 
-133.21
+- a. eine gegenüber dem Tatbestand des ersten Entscheides wesentlich veränderte Sachlage vorliegt oder die gesuchstellende Person für die Beurteilung der Verhältnisse erhebliche Tatsachen oder Beweismittel anruft, die früher nicht bekannt waren oder die sie in jenem Verfahren nicht geltend machte, weil sie dazu nicht in der Lage war oder weil dafür keine Veranlassung bestand;
+- b. die Verfügung durch eine strafbare Handlung beeinflusst worden ist;
+- c. die Behörde oder Amtsstelle sich in einem offenkundigen Irrtum über entscheidende Tatsachen befunden hat oder zwingende öffentliche Interessen es rechtfertigen.
 
-Neue Verfügung
+<sup>2</sup> Lehnt die Behörde oder Amtsstelle die Wiedererwägung ab, so kann dieser Entscheid angefochten werden.
 
-1
+###### Art. 23 Aufsichtsbeschwerde
 
-Die Vorinstanz kann in der Regel bis zu ihrer Vernehmlassung die
-angefochtene Verfügung in Wiedererwägung ziehen.
-2
+<sup>1</sup> Tatsachen, die ein Einschreiten gegen eine Behörde oder Amtsstelle im öffentlichen Interesse als erforderlich erscheinen lassen, können der Aufsichtsbehörde jederzeit angezeigt werden, sofern der Erlass einer anfechtbaren Verfügung oder die Erhebung einer Beschwerde nicht möglich ist. \*
 
-Sie eröffnet eine neue Verfügung ohne Verzug den Parteien und bringt sie
-der Beschwerdeinstanz zur Kenntnis.
-Art. 19
+<sup>2</sup> Wer anzeigt, hat vorbehältlich anderer Vorschrift keine Parteirechte. Die Behörde oder Amtsstelle hat aber Auskunft über die Erledigung der Anzeige zu geben.
 
-Vergleichsvorschlag
+# 4. Verfahrenskosten \*
 
-Die instruierende Behörde oder Person ist berechtigt, den Parteien eine
-gütliche Regelung vorzuschlagen, sofern das materielle Recht dies zulässt.
-Art. 20
+###### Art. 23a \* Begriffe
 
-Beschwerdeentscheid
+<sup>1</sup> Die Verfahrenskosten bestehen aus den amtlichen Kosten und den Parteientschädigungen.
 
-1
+<sup>2</sup> Die amtlichen Kosten bestehen aus den Gebühren für die behördliche Tätigkeit (Spruchgebühren, Schreibgebühren usw.), den Beweiskosten und andern Barauslagen der Behörde oder Amtsstelle.
 
-Bei Aufhebung der angefochtenen Verfügung entscheidet in der Regel die
-Beschwerdeinstanz in der Sache selbst.
-2
+<sup>3</sup> Die Parteientschädigung ist eine Vergütung für die Kosten der berufsmässigen Parteivertretung und das notwendige, besonders aufwendige Erscheinen der Parteien vor Behörden, Amtsstellen und Sachverständigen.
 
-Ist der Sachverhalt von der Vorinstanz ungenügend abgeklärt oder ist die
-angefochtene Verfügung unter Verletzung wesentlicher Verfahrensgrundsätze erlassen worden, so kann die Beschwerdeinstanz die Sache zur
-neuen Beurteilung an die Vorinstanz zurückweisen.
-Art. 21
+###### Art. 23b \* Kostenbevorschussung a. für amtliche Kosten
 
-Zustellung des Beschwerdeentscheids
+<sup>1</sup> Die Behörde oder Amtsstelle kann von der Partei, die ein Verfahren einleitet und kostenpflichtig werden kann, einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen.
 
-Der Beschwerdeentscheid ist der beschwerdeführenden Person, der
-Vorinstanz und weiteren am Beschwerdeverfahren Beteiligten schriftlich
-zuzustellen.
+<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die Behörde oder Amtsstelle auf die Rechtsvorkehr nicht einzutreten.
 
-III. Rechtsbehelfe
-Art. 22
+###### Art. 23c \* b. für Beweiskosten
 
-Wiedererwägung
+<sup>1</sup> Die Behörde oder Amtsstelle kann von der interessierten Partei, die im Falle eines ihr ungünstigen Entscheides voraussichtlich kostenpflichtig würde, für kostspielige Beweisvorkehren, namentlich Gutachten, einen angemessenen Kostenvorschuss verlangen.
 
-1
-Ein rechtskräftig erledigtes Verfahren ist auf Begehren einer Partei durch
-die Behörde oder Amtsstelle in Wiedererwägung zu ziehen, falls
-a. eine gegenüber dem Tatbestand des ersten Entscheides wesentlich
-veränderte Sachlage vorliegt oder die gesuchstellende Person für die
-Beurteilung der Verhältnisse erhebliche Tatsachen oder Beweismittel
-anruft, die früher nicht bekannt waren oder die sie in jenem Verfahren
-nicht geltend machte, weil sie dazu nicht in der Lage war oder weil dafür
-keine Veranlassung bestand;
-b. die Verfügung durch eine strafbare Handlung beeinflusst worden ist;
-c. die Behörde oder Amtsstelle sich in einem offenkundigen Irrtum über
-entscheidende Tatsachen befunden hat oder zwingende öffentliche
-Interessen es rechtfertigen.
-2
+<sup>2</sup> Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, ist die Beweisvorkehr nur durchzuführen, soweit das öffentliche Interesse es erfordert.
 
-Lehnt die Behörde oder Amtsstelle die Wiedererwägung ab, so kann dieser
-Entscheid angefochten werden.
-Art. 23
+###### Art. 23d \* Kostenentscheid
 
-Aufsichtsbeschwerde
+<sup>1</sup> Die Behörde oder Amtsstelle legt in ihrer Verfügung zu Lasten der pflichtigen Partei oder Vorinstanz die Verfahrenskosten nach den Bemessungsgrundsätzen des Allgemeinen Gebührengesetzes[^3] fest.
 
-1
+<sup>2</sup> Wenn die Rechtsmittelinstanz die angefochtene Verfügung aufhebt oder ändert, kann sie die Kosten der vorinstanzlichen Verfahren neu festsetzen und verlegen.
 
-Tatsachen, die ein Einschreiten gegen eine Behörde oder Amtsstelle im
-öffentlichen Interesse als erforderlich erscheinen lassen, können der
-Aufsichtsbehörde jederzeit angezeigt werden, sofern der Erlass einer
-anfechtbaren Verfügung oder die Erhebung einer Beschwerde nicht möglich
-ist.5
-2
+###### Art. 23e \* Amtliche Kosten a. Grundsätze der Verlegung
 
-Wer anzeigt, hat vorbehältlich anderer Vorschrift keine Parteirechte. Die
-Behörde oder Amtsstelle hat aber Auskunft über die Erledigung der Anzeige
-zu geben.
+<sup>1</sup> Die Partei hat die amtlichen Kosten zu tragen:
 
-Verwaltungsverfahrensverordnung
+- a. im erstinstanzlichen Verwaltungsverfahren, wenn sie den Entscheid in ihrem eigenen Interesse oder durch ihr Verhalten veranlasst hat;
+- b. im Einspracheverfahren, wenn sie mutwillig eine unzulässige oder offensichtlich unbegründete Einsprache erhoben hat;
+- c. im Rechtsmittelverfahren, wenn sie unterliegt oder auf ihr Rechtsmittel nicht eingetreten wurde.
 
-133.21
+<sup>2</sup> Der Rückzug eines Rechtsmittels oder eines Rechtsbehelfs wird einer Abweisung gleichgestellt.
 
-IV. Verfahrenskosten6
-Art. 23a7
+<sup>3</sup> Kosten, die eine Partei durch pflichtwidriges Verhalten im Verfahren oder verspätetes Vorbringen von Tatsachen und Beweismitteln verursacht, gehen zu ihren Lasten, auch wenn sie obsiegt.
 
-Begriffe
+###### Art. 23f \* b. Kostenpflicht der Vorinstanz und Befreiung oder Ermässigung
 
-1
+<sup>1</sup> Einer Vorinstanz werden keine amtlichen Kosten auferlegt, ausser wenn das Gemeinwesen unter eigenem Namen als Partei beteiligt ist, oder der beteiligten Behörde oder Amtsstelle grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
 
-Die Verfahrenskosten bestehen aus den amtlichen Kosten und den
-Parteientschädigungen.
-2
-Die amtlichen Kosten bestehen aus den Gebühren für die behördliche
-Tätigkeit (Spruchgebühren, Schreibgebühren usw.), den Beweiskosten und
-andern Barauslagen der Behörde oder Amtsstelle.
-3
+<sup>2</sup> Die Behörde oder Amtsstelle kann die amtlichen Kosten ermässigen oder auf die Kostenauflage verzichten, wenn die Parteien an der Streitsache nicht wirtschaftlich interessiert sind oder wenn besondere Gründe, insbesondere das öffentliche Interesse an einer Abklärung der Streitfrage, dies rechtfertigen.
 
-Die Parteientschädigung ist eine Vergütung für die Kosten der
-berufsmässigen Parteivertretung und das notwendige, besonders
-aufwendige Erscheinen der Parteien vor Behörden, Amtsstellen und
-Sachverständigen.
-Art. 23b8
+<sup>3</sup> Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die amtlichen Kosten angemessen herabgesetzt.
 
-Kostenbevorschussung
-a. für amtliche Kosten
+###### Art. 23g \* c. Gebührenrahmen
 
-1
-Die Behörde oder Amtsstelle kann von der Partei, die ein Verfahren
-einleitet und kostenpflichtig werden kann, einen angemessenen Vorschuss
-zur Sicherstellung der amtlichen Kosten verlangen.
-2
+<sup>1</sup> Für die amtlichen Kosten gilt der Gebührenrahmen der Verordnung zum Allgemeinen Gebührengesetz[^4].
 
-Wenn die Partei den Vorschuss trotz Androhung der Folgen innert
-eingeräumter Frist nicht leistet und das Verfahren nicht von Amtes wegen
-durchzuführen ist, braucht die Behörde oder Amtsstelle auf die
-Rechtsvorkehr nicht einzutreten.
-Art. 23c9
+###### Art. 23h \* Parteientschädigung
 
-b. für Beweiskosten
+<sup>1</sup> Wenn an Rechtsmittelverfahren Parteien mit gegensätzlichen Interessen beteiligt sind, wird der obsiegenden Partei zu Lasten jener, die unterliegt oder Rückzug erklärt, eine angemessene Parteientschädigung zugesprochen, die jedoch höchstens Fr. 5 000.– beträgt. In ausserordentlichen Fällen kann die Entschädigung ohne Bindung an diese Bemessungsgrenze festgelegt werden.
 
-1
+<sup>2</sup> Wenn der Vorinstanz grobe Verfahrensfehler oder offenbare Rechtsverletzungen zu Last fallen, wird der obsiegenden Partei zu Lasten des Gemeinwesens, dem die Vorinstanz angehört, eine angemessene Vergütung für ihre Vertretungskosten zugesprochen.
 
-Die Behörde oder Amtsstelle kann von der interessierten Partei, die im
-Falle eines ihr ungünstigen Entscheides voraussichtlich kostenpflichtig
-würde, für kostspielige Beweisvorkehren, namentlich Gutachten, einen
-angemessenen Kostenvorschuss verlangen.
-2
+<sup>3</sup> Massgebend für die Festsetzung der Parteientschädigung sind die persönliche und wirtschaftliche Bedeutung der Sache für die Partei, die Schwierigkeit der Sache, der Umfang und die Art der Arbeit sowie der Zeitaufwand.
 
-Wenn die Partei den Vorschuss trotz Androhung der Folgen innert
-eingeräumter Frist nicht leistet, ist die Beweisvorkehr nur durchzuführen,
-soweit das öffentliche Interesse es erfordert.
-Art. 23d10
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
 
-Kostenentscheid
+###### Art. 23i \* Kostenerlass
 
-1
+<sup>1</sup> Die entscheidende Behörde oder Amtsstelle kann einer bedürftigen Partei die ihr auferlegten amtlichen Kosten auf begründetes Gesuch hin ganz oder teilweise erlassen.
 
-Die Behörde oder Amtsstelle legt in ihrer Verfügung zu Lasten der
-pflichtigen Partei oder Vorinstanz die Verfahrenskosten nach den
-Bemessungsgrundsätzen des Allgemeinen Gebührengesetzes11 fest.
-2
+# 5. Vollstreckung \*
 
-Wenn die Rechtsmittelinstanz die angefochtene Verfügung aufhebt oder
-ändert, kann sie die Kosten der vorinstanzlichen Verfahren neu festsetzen
-und verlegen.
-Art. 23e12
+###### Art. 24 Vollstreckbarkeit
 
-Amtliche Kosten
-a. Grundsätze der Verlegung
+<sup>1</sup> Verfügungen und Beschwerdeentscheide sind vollstreckbar, wenn sie nicht mit einem ordentlichen Rechtsmittel angefochten werden können, die Frist dazu unbenützt verstrichen ist oder wenn keine aufschiebende Wirkung besteht.
 
-1
+###### Art. 25 Zuständigkeit
 
-Die Partei hat die amtlichen Kosten zu tragen:
-a. im erstinstanzlichen Verwaltungsverfahren, wenn sie den Entscheid in
-ihrem eigenen Interesse oder durch ihr Verhalten veranlasst hat;
-b. im Einspracheverfahren, wenn sie mutwillig eine unzulässige oder
-offensichtlich unbegründete Einsprache erhoben hat;
-c. im Rechtsmittelverfahren, wenn sie unterliegt oder auf ihr Rechtsmittel
-nicht eingetreten wurde.
-2
+<sup>1</sup> Die Vollstreckung einer Verfügung oder eines Beschwerdeentscheids obliegt in der Regel der ersten Instanz.
 
-Der Rückzug eines Rechtsmittels oder eines Rechtsbehelfs wird einer
-Abweisung gleichgestellt.
+<sup>2</sup> Das Inkasso der Kosten des Beschwerdeverfahrens obliegt der Beschwerdeinstanz.
 
-Verwaltungsverfahrensverordnung
+###### Art. 26 Verhältnismässigkeit
 
-133.21
+<sup>1</sup> Sofern keine Dringlichkeit besteht, sind die Ersatzvornahme und der amtliche Zwang unter Ansetzung einer angemessenen Frist und unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches[^5] anzudrohen.
 
-3
+# 6. Ergänzendes Recht \*
 
-Kosten, die eine Partei durch pflichtwidriges Verhalten im Verfahren oder
-verspätetes Vorbringen von Tatsachen und Beweismitteln verursacht, gehen
-zu ihren Lasten, auch wenn sie obsiegt.
-Art. 23f13
+###### Art. 27
 
-b. Kostenpflicht der Vorinstanz und Befreiung
-oder Ermässigung
+<sup>1</sup> Soweit diese Verordnung keine Bestimmungen enthält, gelten sinngemäss die Vorschriften des Bundesgesetzes über das Verwaltungsverfahren[^6].
 
-1
+# 7. Übergangs- und Schlussbestimmungen \*
 
-Einer Vorinstanz werden keine amtlichen Kosten auferlegt, ausser wenn
-das Gemeinwesen unter eigenem Namen als Partei beteiligt ist, oder der
-beteiligten Behörde oder Amtsstelle grobe Verfahrensmängel oder offenbare
-Rechtsverletzungen zur Last fallen.
-2
+###### Art. 28 Änderung bisherigen Rechts
 
-Die Behörde oder Amtsstelle kann die amtlichen Kosten ermässigen oder
-auf die Kostenauflage verzichten, wenn die Parteien an der Streitsache nicht
-wirtschaftlich interessiert sind oder wenn besondere Gründe, insbesondere
-das öffentliche Interesse an einer Abklärung der Streitfrage, dies
-rechtfertigen.
-3
-Wenn eine kostenpflichtige Partei nur teilweise unterliegt, werden die
-amtlichen Kosten angemessen herabgesetzt.
+<sup>1</sup> ...[^7]
 
-Art. 23g14
+###### Art. 29 Aufhebung bisherigen Rechts
 
-c. Gebührenrahmen
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Weisungen des Regierungsrates zum Verwaltungsverfahren (Akteneinsichtsrecht und rechtliches Gehör) vom 28. August 1984[^8] aufgehoben.
 
-Für die amtlichen Kosten gilt der Gebührenrahmen der Verordnung zum
-Allgemeinen Gebührengesetz15.
-Art. 23h16
+###### Art. 30 Hängige Verfahren
 
-Parteientschädigung
+<sup>1</sup> Diese Verordnung findet auf alle Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens hängig sind.
 
-1
+<sup>2</sup> Verfahrenshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre Gültigkeit.
 
-Wenn an Rechtsmittelverfahren Parteien mit gegensätzlichen Interessen
-beteiligt sind, wird der obsiegenden Partei zu Lasten jener, die unterliegt
-oder Rückzug erklärt, eine angemessene Parteientschädigung zugesprochen, die jedoch höchstens Fr. 5 000.– beträgt. In ausserordentlichen
-Fällen kann die Entschädigung ohne Bindung an diese Bemessungsgrenze
-festgelegt werden.
-2
-Wenn der Vorinstanz grobe Verfahrensfehler oder offenbare Rechtsverletzungen zu Last fallen, wird der obsiegenden Partei zu Lasten des
-Gemeinwesens, dem die Vorinstanz angehört, eine angemessene
-Vergütung für ihre Vertretungskosten zugesprochen.
-3
+###### Art. 31 Inkrafttreten
 
-Massgebend für die Festsetzung der Parteientschädigung sind die
-persönliche und wirtschaftliche Bedeutung der Sache für die Partei, die
-Schwierigkeit der Sache, der Umfang und die Art der Arbeit sowie der
-Zeitaufwand.
-4
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9] Sie untersteht dem fakultativen Referendum.
 
-Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
+**Informationen zum Erlass**
 
-Art. 23i17
+Ursprüngliche Fundstelle: OGS 1999, 5
 
-Kostenerlass
+geändert durch:
 
-Die entscheidende Behörde oder Amtsstelle kann einer bedürftigen Partei
-die ihr auferlegten amtlichen Kosten auf begründetes Gesuch hin ganz oder
-teilweise erlassen.18
-V. Vollstreckung19
-Art. 24
+- das Allgemeine Gebührengesetz vom 21. April 2005, inKraft seit 1. Juli 2005 (OGS 2005, 29),
+- die Ausführungsbestimmungen über dieUmsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (ÜbergangsrechtlicheAnpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
+- das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 3. und OGS 2010, 41)
 
-Vollstreckbarkeit
+OGS 1999, 5
 
-Verfügungen und Beschwerdeentscheide sind vollstreckbar, wenn sie nicht
-mit einem ordentlichen Rechtsmittel angefochten werden können, die Frist
-dazu unbenützt verstrichen ist oder wenn keine aufschiebende Wirkung
-besteht.
+# Änderungstabelle - Nach Beschluss
 
-Verwaltungsverfahrensverordnung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.01.1998 | 01.04.1998 | Erlass | Erstfassung | OGS 1999, 5 |
+| 21.04.2005 | 01.07.2005 | Titel 4. | geändert | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23a | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23b | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23c | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23d | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23e | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23f | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23g | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23h | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Art. 23i | eingefügt | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Titel 5. | geändert | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Titel 6. | geändert | OGS 2005, 29 |
+| 21.04.2005 | 01.07.2005 | Titel 7. | eingefügt | OGS 2005, 29 |
+| 25.11.2008 | 01.01.2009 | Art. 2a | eingefügt | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 23 Abs. 1 | geändert | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 23i | totalrevidiert | OGS 2008, 98 |
+| 21.05.2010 | 01.01.2011 | Art. 2a | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 23 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 23i | totalrevidiert | OGS 2010, 33 |
 
-Art. 25
+# Änderungstabelle - Nach Artikel
 
-133.21
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.01.1998 | 01.04.1998 | Erstfassung | OGS 1999, 5 |
+| Art. 2a | 25.11.2008 | 01.01.2009 | eingefügt | OGS 2008, 98 |
+| Art. 2a | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 23 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
+| Art. 23 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Titel 4. | 21.04.2005 | 01.07.2005 | geändert | OGS 2005, 29 |
+| Art. 23a | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23b | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23c | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23d | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23e | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23f | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23g | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23h | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23i | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 23i | 25.11.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 98 |
+| Art. 23i | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Titel 5. | 21.04.2005 | 01.07.2005 | geändert | OGS 2005, 29 |
+| Titel 6. | 21.04.2005 | 01.07.2005 | geändert | OGS 2005, 29 |
+| Titel 7. | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
 
-Zuständigkeit
-
-1
-
-Die Vollstreckung einer Verfügung oder eines Beschwerdeentscheids
-obliegt in der Regel der ersten Instanz.
-2
-
-Das Inkasso der
-Beschwerdeinstanz.
-Art. 26
-
-Kosten
-
-des
-
-Beschwerdeverfahrens
-
-obliegt
-
-der
-
-Verhältnismässigkeit
-
-Sofern keine Dringlichkeit besteht, sind die Ersatzvornahme und der
-amtliche Zwang unter Ansetzung einer angemessenen Frist und unter
-Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches20 anzudrohen.
-VI. Ergänzendes Recht21
-Art. 27
-Soweit diese Verordnung keine Bestimmungen enthält, gelten sinngemäss
-die Vorschriften des Bundesgesetzes über das Verwaltungsverfahren22.
-VII. Übergangs- und Schlussbestimmungen23
-Art. 28
-
-Änderung bisherigen Rechts
-
-Art. 16 Abs. 2 der Verordnung betreffend Vollzug des Arbeitsgesetzes und
-das Verfahren bei Zivilstreitigkeiten aus dem Dienstverhältnis vom 29. März
-196624 wird wie folgt geändert:
-«Gegen Verfügungen und Entscheide des Departementes kann innert
-30 Tagen nach ihrer Eröffnung beim Regierungsrat als letzter kantonaler
-Instanz Beschwerde erhoben werden.»
-Art. 29
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Verordnung werden die Weisungen des
-Regierungsrates zum Verwaltungsverfahren (Akteneinsichtsrecht und
-rechtliches Gehör) vom 28. August 198425 aufgehoben.
-Art. 30
-
-Hängige Verfahren
-
-1
-
-Diese Verordnung findet auf alle Verfahren Anwendung, die im Zeitpunkt
-des Inkrafttretens hängig sind.
-2
-Verfahrenshandlungen, die nach bisherigem Recht erfolgt sind, behalten
-ihre Gültigkeit.
-
-Art. 31
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.26 Sie
-untersteht dem fakultativen Referendum.
-
-1
-
-2
-
-LB XXV, 22; geändert durch das Allgemeine Gebührengesetz vom 21. April 2005, in
-Kraft seit 1. Juli 2005 (ABl 2005, 553), und die Ausführungsbestimmungen über die
-Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar
-2009 (ABl 2008, 1987)
-GDB 130.1
-
-Verwaltungsverfahrensverordnung
-
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-
-133.21
-
-Eingefügt durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 1.a.)
-GDB 240.11
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 1.b.)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.a)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.b)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.c)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.d)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.e)
-GDB 643.1
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.f)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.g)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.h)
-GDB 643.11
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.i)
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.k)
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 1.c.)
-Geändert durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.l)
-SR 311.0
-Geändert durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.m)
-SR 172.021
-Geändert durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 1.n)
-GDB 841.11
-LB XIX, 49
-Vom Regierungsrat auf 1. April 1998 in Kraft gesetzt
+[^1]: GDB 130.1
+[^2]: SR 272
+[^3]: GDB 643.1
+[^4]: GDB 643.11
+[^5]: SR 311.0
+[^6]: SR 172.021
+[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1999, 5 konsultiert werden
+[^8]: OGS 1986, 22
+[^9]: Vom Regierungsrat auf 1. April 1998 in Kraft gesetzt
