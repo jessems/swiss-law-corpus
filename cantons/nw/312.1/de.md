@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66459/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "pdf"
 ---
@@ -476,15 +476,21 @@ Primarschule:
 
 3.
 
-– einklassige Abteilung
+–
+
+einklassige Abteilung
 
 17–24
 
-– Abteilung mit zwei oder drei Klassen
+–
+
+Abteilung mit zwei oder drei Klassen
 
 12–20
 
-– Abteilung mit mehr als drei Klassen
+–
+
+Abteilung mit mehr als drei Klassen
 
 8–16
 
@@ -492,20 +498,28 @@ Orientierungsschule:
 
 4.
 
-– einklassige Abteilung
+–
+
+einklassige Abteilung
 
 16–24
 
-– mehrklassige Abteilung
+–
+
+mehrklassige Abteilung
 
 12–16
 
 Einführungsklasse, Kleinklasse und Werkschule:
-– einklassige Abteilung
+–
+
+einklassige Abteilung
 
 8–12
 
-– mehrklassige Abteilung
+–
+
+mehrklassige Abteilung
 
 8–10
 
@@ -944,15 +958,15 @@ Anforderungen, Genehmigungsverfahren, Benützung und Unterhalt 10
 
 Art. 62
 
-... 10
+… 10
 
 Art. 63
 
-... 10
+… 10
 
 Art. 64
 
-... 10
+… 10
 
 III.
 
@@ -1240,8 +1254,9 @@ Strafbestimmung
 
 1 Wer vorsätzlich gegen Art. 60 dieses Gesetz oder dessen Ausführungsbestimmungen verstösst, wird mit Busse bis
 zu Fr. 5'000.– bestraft.
-2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 6 und der Strafprozessordnung 7 .
+2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 6 und der Schweizerischen Strafprozessordnung
 
+(StPO) 12 . 13
 VII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -1283,6 +1298,7 @@ Art. 85
 Aufhebung bisherigen Rechts
 
 1 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom
+
 30. April 1972 über das Bildungswesen (Bildungsgesetz) 4 und die Vollziehungsverordnung vom 7. Februar 1986 zum
 Gesetz über das Bildungswesen (Bildungsverordnung) 8 .
 2 Alle gestützt auf das Bildungsgesetz vom 30. April 1972 und die Bildungsverordnung vom 7. Februar 1986 von der
@@ -1341,3 +1357,11 @@ Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in
 11
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+12
+
+SR 312.0
+
+13
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft seit 1. Januar 2011
