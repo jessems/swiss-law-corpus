@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.11"
 title: "LOI sur la responsabilité de l'Etat, des communes et de leurs agents"
 lang: "fr"
-version: "2009-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1cbb9955-2406-4257-82b5-97bd38d4844d/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/93dd13db-ed66-4ef1-8d77-3e441d66cf08/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22115"
 format: "portal-html"
 ---
@@ -46,7 +46,7 @@ décrète
 | 3bis. | les membres du Tribunal administratif ; |
 | 4. | les professeurs de l'Université ; |
 | 5. | les magistrats de l'ordre judiciaire ; |
-| 6. | le procureur général et ses substituts ; |
+| 6. | les magistrats du Ministère public ; |
 | 7. | ... |
 | 8. | les membres des commissions permanentes et temporaires ; |
 | 9. | les collaborateurs de l'Etat au sens de loi sur le personnel de l'Etat de Vaud <sup>[^4]</sup> ; |
@@ -138,41 +138,35 @@ décrète
 
 ###### Art. 17[^5]
 
-<sup>1</sup> La cause est jugée par un tribunal arbitral, de cinq membres, siégeant au chef-lieu du canton.
+<sup>1</sup> La cause est jugée par la juridiction civile ordinaire.
 
-<sup>2</sup> Les membres de ce tribunal sont désignés sous l'autorité du président du Tribunal cantonal et ne peuvent faire partie de l'administration quand le défendeur est un conseiller d'Etat ; ils sont désignés sous l'autorité du président du Conseil d'Etat et ne peuvent appartenir à l'ordre judiciaire quand le défendeur est un juge cantonal.
+<sup>2</sup> Le Tribunal neutre est compétent pour connaître des appels et des recours.
 
-<sup>3</sup> Dans le mois qui suit la notification de la décision du Grand Conseil d'intenter action, chaque partie propose comme arbitres quatre personnes.
+<sup>3</sup> ...
 
-<sup>4</sup> Dans les vingt jours suivants, le président du Conseil d'Etat ou du Tribunal cantonal décide si ces personnes remplissent les conditions posées à l'alinéa 2 du présent article et il désigne lui-même les arbitres qui manquent ou qui remplacent ceux qui n'ont pas été valablement proposés.
+<sup>4</sup> ...
 
-<sup>5</sup> Il invite ensuite chaque partie à lui faire savoir dans les dix jours quels sont les deux arbitres proposés par ou pour l'autre partie qu'elle accepte, faute de quoi il les désigne lui-même.
+<sup>5</sup> ...
 
-<sup>6</sup> Ces quatre arbitres choisissent leur président à l'unanimité ; s'ils ne s'entendent pas, le président du tribunal arbitral est désigné par le président du Conseil d'Etat ou du Tribunal cantonal.
+<sup>6</sup> ...
 
-<sup>7</sup> Une fois formé, le tribunal désigne son greffier et son ou ses huissiers.
+<sup>7</sup> ...
 
 ###### Art. 18[^6]
 
-<sup>1</sup> Le jugement du tribunal arbitral peut être attaqué par un recours en nullité au Tribunal cantonal :
+<sup>1</sup> Le Code de procédure civile suisse[^7] est applicable aux procédures fondées sur la présente loi.
 
-- 1. s'il porte sur des faits autres que ceux que concerne la décision du Grand Conseil d'intenter action ;
-- 2. s'il viole des formes essentielles de tout jugement, notamment si le dispositif est incomplet, inintelligible ou en contradiction avec les considérants ;
-- 3. s'il y a application arbitraire de la loi.
+<sup>2</sup> ...
 
-<sup>2</sup> Les règles ordinaires sur la récusation et sur la procédure de seconde instance sont applicables.
-
-<sup>3</sup> Si le jugement est annulé, la cause est renvoyée à un autre tribunal arbitral, constitué conformément à l'article 17.
+<sup>3</sup> ...
 
 ###### Art. 19
 
 <sup>1</sup> Le Conseil d'Etat ne peut intenter une action directe ou récursoire fondée sur les articles 9 et 10 contre un agent de l'ordre judiciaire sans l'accord du Tribunal cantonal.
 
-###### Art. 20[^7]
+###### Art. 20[^8]
 
-<sup>1</sup> S'il donne son accord, le Tribunal cantonal désigne le tribunal devant lequel l'action doit être portée.
-
-<sup>2</sup> La cause est instruite en la forme ordinaire.
+...
 
 # Chapitre V Dispositions finales
 
@@ -218,6 +212,6 @@ décrète
 [^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^5]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3-7; entrée en vigueur au 01.01.2011)
 [^6]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
-[^7]: Historique: Modif. 8 du 16.12.2009 (Abrogation Art. 20; entrée en vigueur au 01.01.2011)
-[^8]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^7]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^8]: Historique: Modif. 8 du 16.12.2009 (Abrogation Art. 20; entrée en vigueur au 01.01.2011)
 [^9]: Code des obligations du 30 mars 1911, RS 220
