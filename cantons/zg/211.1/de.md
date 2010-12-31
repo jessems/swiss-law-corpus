@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/106836/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "pdf"
 ---
@@ -23,29 +23,29 @@ I. TITEL3)
 Zuständige Behörden und Verfahren
 I. Abschnitt
 Gerichtsbehörden und Schätzungskommission
-§1
-Kantonsgerichtspräsidium und Kantonsgericht
-1
-Die Zuständigkeit des Kantonsgerichtspräsidiums und des Kantonsgerichts für Massnahmen, Anordnungen oder Entscheide gestützt auf das
-Schweizerische Zivilgesetzbuch richtet sich nach den Bestimmungen des Gesetzes über die Organisation der Gerichtsbehörden vom 3. Oktober 1940 4) und
-der Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940 5).
-2
-Auf das Verfahren sind die Bestimmungen der Zivilprozessordnung für
-den Kanton Zug vom 3. Oktober 19401) anwendbar.
+§ 14)
+Zuständigkeit der Gerichte
+Die Zuständigkeit der Gerichte für Massnahmen, Anordnungen oder
+Entscheide gestützt auf das Schweizerische Zivilgesetzbuch richtet sich nach
+den Bestimmungen der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 20085) sowie des Gesetzes über die
+Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz,
+GOG) vom 26. August 2010.6)
 GS 10, 21 (SH III, 13)
 SR 210
 3)
 I. Titel mit den §§ 1–12 Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 203); vom Bund genehmigt
 am 3. Okt. 2001; in Kraft am 17. Nov. 2001.
 4)
-BGS 161.1
+Fassung gemäss § 128 GOG vom 26. Aug. 2010 (GS 30, 619); in Kraft am 1. Jan. 2011.
 5)
-BGS 222.1
+SR 272
+6)
+BGS 161.1
 1)
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 §2
@@ -123,7 +123,7 @@ Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 20
 1)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 §8
@@ -188,7 +188,7 @@ ist der Bürgerrat zudem für folgende Fälle zuständig:
 4. Art. 368–372 ZGB (Errichtung einer Vormundschaft);
 5. Art. 392–395 ZGB (Errichtung einer Beistandschaft und Beiratschaft).
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 3
@@ -265,7 +265,7 @@ BGS 171.1
 2)
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 III. Abschnitt
@@ -340,7 +340,7 @@ BGS 213.2
 2)
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 IV. Abschnitt
@@ -421,7 +421,7 @@ Aufgehoben durch Änderung vom 30. Aug. 2001 (GS 27, 203).
 1)
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 771)
@@ -509,7 +509,7 @@ vgl. Anhang zu BGS 731.1
 1)
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 871)
@@ -594,7 +594,7 @@ Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text 
 (SH III, 13).
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 darin befindlichen, ihrer Konstruktion nach für das Werk berechneten
@@ -682,7 +682,7 @@ sowie durch RRB vom 24. Juni 1975 betr. die Ersatz-Bauvorschriften für die Geme
 Unterägeri, Baar und Cham (ABl 1975, 816, Ziff. 1468).
 
 17
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 2
@@ -769,7 +769,7 @@ Ersatz zu leisten.
 Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
 
 19
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 108
@@ -853,7 +853,7 @@ Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug v
 Dieser Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
 
 21
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 1161)
@@ -937,7 +937,7 @@ Privatwege, Brücken und Stege, deren Benützung mehreren Grundbesitzern zusteht
 ist, in der Regel auf gemeinsame Kosten im Verhältnis der Benutzung zu
 unterhalten.
 23
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 125
@@ -979,15 +979,12 @@ den belasteten Eigentümer gegen eine ihrem Wert entsprechende Entschädigung ab
 24
 
 211.1
-§ 129
-Ablösung von Dienstbarkeiten1)
-Die Bestimmungen des Gesetzes betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19002) bleiben vorbehalten.
-
+§ 1291)
 V. Wasserrecht
 § 130
 Ableitung von Quellen – Art. 705
 In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz
-vom 27. Oktober 19043).
+vom 27. Oktober 19042).
 § 131
 Benützung der Bäche
 1
@@ -1007,23 +1004,22 @@ erheben, wenn sie durch jenes an der bisherigen Benutzung des Wassers verhindert
 Zum Schaden vorhandener Etablissemente darf das Wasser oberhalb
 nicht abgeleitet oder zurückgehalten und unterhalb nicht durch neue Vorrichtungen gestaut werden; auch sind ältere Wasserwerke bei ihren hergebrachten
 Befugnissen zu schützen, ohne Rücksicht darauf, ob letztere für das betriebene Gewerbe als unumgänglich nötig erscheinen.
-Dieser Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
-BGS 215.21
-3)
-G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144
-Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
-1)
-2)
-
-25
-2. A. – 1. 1. 2008 – 3
-
-211.1
 § 133
 Rationelle Ausnützung der Bäche
 1
 Im Interesse möglichster Ausnützung des Wassers sind, abgesehen von
 den Verpflichtungen gemäss Art. 711 ZGB, die berechtigten Eigentümer verpflichtet, an dem Überfluss auch andere nachbarliche Grundstücke, welche
+1)
+2)
+
+Aufgehoben durch § 128 GOG vom 26. Aug. 2010 (GS 30, 619); in Kraft am 1. Jan. 2011.
+G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144
+Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
+
+25
+2. A. – 1. 1. 2011 – 12
+
+211.1
 das Wasser zu Trinkzwecken benützen müssen, gegen volle Entschädigung
 teilnehmen zu lassen.
 2
@@ -1036,6 +1032,7 @@ Wasserwerkanlagen an öffentlichen Gewässern
 Die obigen Bestimmungen über die Rechte und Pflichten der Grundeigentümer an privaten Bächen gelten auch für die Inhaber von privaten
 Wasserrechten, bzw. Wasserwerkanlagen an öffentlichen Gewässern, soweit
 sie nicht durch den Inhalt und Umfang der staatlichen Konzession eine Einschränkung erfahren.
+
 VI. Grundpfandrecht
 § 135
 Zinsfuss – Art. 795
@@ -1108,7 +1105,7 @@ am 17. Nov. 2001.
 2)
 
 27
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 1401)
@@ -1200,7 +1197,7 @@ BG vom 25. Juni 1930 über die Ausgabe von Pfandbriefen – SR 211.423.4).
 2)
 
 29
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 148
@@ -1276,7 +1273,7 @@ Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 20
 2)
 
 31
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 1571)
@@ -1359,7 +1356,7 @@ Fassung gemäss Änderung vom 16. Dez. 2004 (GS 28, 303); in Kraft am 26. Febr. 
 Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 
 33
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 1641)
@@ -1442,7 +1439,7 @@ Aufgehoben durch Änderung vom 30. Aug. 2001 (GS 27, 203).
 1)
 
 35
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 § 174
@@ -1533,7 +1530,7 @@ Heute binnen 20 Tagen (§ 43 VRG).
 2)
 
 37
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2011 – 12
 
 211.1
 a) für die Eigentumsübertragung die auf öffentlicher Beurkundung beruhende Vormerkung am Hypothekenprotokoll und Eintragung im Kaufsregister;
