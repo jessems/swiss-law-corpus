@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "650.11.1"
 title: "ARRÊTÉ en matière de perception des impôts et taxes communaux"
 lang: "fr"
-version: "2005-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5f8ab5d5-6884-4f6f-847e-7695279daf80/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/650.11.1?id=3a52bf80-d945-49aa-93c7-ebed6116b51e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18909"
 format: "portal-html"
 ---
@@ -21,17 +21,17 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu les articles 36 et 38 de la loi du 5 décembre 1956 sur les impôts communaux[^1]
 
-vu le préavis du Département des finances
+vu le préavis du Département des finances[^2]
 
 arrête
 
-###### Art. 1[^2]
+###### Art. 1[^3]
 
 <sup>1</sup> Les communes qui perçoivent des impôts et taxes dont les éléments de base sont déterminés par des offices cantonaux obtiennent les données nécessaires, soit directement de l'office intéressé, soit par l'intermédiaire de l'Office d'impôt de district.
 
 <sup>2</sup> Pour ces prestations, l'Etat perçoit annuellement de chaque commune une indemnité qui se calcule d'après le nombre de contribuables payant l'impôt ou la taxe, par catégorie d'impôt et taxes.
 
-###### Art. 2[^3]
+###### Art. 2[^4]
 
 <sup>1</sup> Si le recouvrement des impôts et taxes communaux est confié à l'Office d'impôt de district, l'Etat perçoit chaque année, outre les indemnités prévues à l'article premier :
 
@@ -42,25 +42,26 @@ arrête
 
 <sup>1</sup> L'émolument prévu à l'article 2, lettre b, est également perçu annuellement pour les prestations que l'Etat fournit aux communes en matière d'impôts perçus à la source.
 
-###### Art. 4[^4]
+###### Art. 4[^5]
 
 <sup>1</sup> Le tarif des indemnités et émoluments est fixé comme il suit :
 
 | Réf | Libellé |  |  | Par unité ou taux |
 |---|---|---|---|---|
 | Art. 1. | Communication des éléments de base de l'impôt ou taxe |  |  |  |
-|  | - | émolument général |  | Fr. 10.- |
-|  | - | émolument spécial pour l'impôt sur les chiens |  | Fr. 5.- |
+|  | - | émolument général |  | Fr. 13.- |
+|  | - | émolument spécial pour l'impôt sur les chiens |  | Fr. 6.50 |
 | Art. 2. lettre a) | Travaux de l'office de district sur des éléments de base propres aux communes |  |  |  |
-|  | - | impôt foncier |  | Fr. 5.- |
+|  | - | impôt foncier |  | Fr. 6.50 |
 |  | - | taxes service du feu |  | Fr. 5.- |
 |  | - | taxe épuration des eaux |  | Fr. 5.- |
-|  | - | impôt personnel | taxe précalculée ou taxe fixe | Fr. 5.- |
-|  | - | impôt non pompier | Fr. 5.- |  |
+|  | - | impôt personnel | taxe précalculée ou taxe fixe | Fr. 6.50 |
+|  | - | impôt non pompier | Fr. 6.50 |  |
 |  | - | autres taxes analogues | Fr. 5.- |  |
 |  | - | mêmes taxes avec calcul selon barème |  | Fr. 5.- |
-| Art. 2. lettre b) | - | Emolument de recouvrement général |  | 2°/oo |
-| Art. 3. | - | Emolument de recouvrement spécial (impôt perçu à la source |  | 5,8°/oo |
+| Art. 2. lettre b) | - | Emolument de recouvrement général |  | 2,15‰ |
+| Art. 3. | - | Emolument de recouvrement spécial |  |  |
+|  |  | (impôt perçu à la source) |  | 6,3‰ |
 
 ###### Art. 5
 
@@ -78,7 +79,7 @@ arrête
 
 <sup>4</sup> Les conservateurs du Registre foncier autorisent la consultation de leurs registres en vue du relevé annuel des éléments nécessaires à la perception de l'impôt foncier sans défalcation ou d'autres taxes perçues à partir de l'estimation fiscale de l'immeuble.
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 <sup>1</sup> Les communes qui confient la perception de leurs impôts et taxes à l'Office d'impôt de district adressent une requête à cet effet au Département des finances qui se prononce après examen des modalités techniques d'exécution par l'Administration cantonale des impôts.
 
@@ -107,8 +108,8 @@ arrête
 <sup>1</sup> Le Département des finances est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er mars 1999.
 
 [^1]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-[^2]: Historique: Modif. 1 du 08.01.2001 (Modification Art. 1; entrée en vigueur au 01.01.2001)
-[^3]: Historique: Modif. 1 du 08.01.2001 (Modification Art. 2; entrée en vigueur au 01.01.2001)
-[^4]: Historique: Modif. 2 du 07.12.2005 (Modification Al. 1; entrée en vigueur au 01.01.2005) / Modif. 3 du 15.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^5]: Historique: Modif. 1 du 08.01.2001 (Modification Art. 7; entrée en vigueur au 01.01.2001)
-[^6]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 08.01.2001 (Modification Art. 1; entrée en vigueur au 01.01.2001)
+[^4]: Historique: Modif. 1 du 08.01.2001 (Modification Art. 2; entrée en vigueur au 01.01.2001)
+[^5]: Historique: Modif. 2 du 07.12.2005 (Modification Al. 1; entrée en vigueur au 01.01.2005) / Modif. 3 du 15.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^6]: Historique: Modif. 1 du 08.01.2001 (Modification Art. 7; entrée en vigueur au 01.01.2001)
