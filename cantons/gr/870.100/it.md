@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/41006/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41011/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7867"
 format: "pdf"
 ---
@@ -27,33 +27,36 @@ Disposizioni generali
 Art. 1
 Il Governo può delegare a organizzazioni private determinati compiti Delega di compiti
 nell'ambito del diritto in materia di circolazione stradale.
-Art. 2
-In caso di reati in materia di circolazione stradale, la Polizia cantonale e Audizione di
-gli organi di polizia autorizzati dall'autorità cantonale possono interrogare testimoni
-testimoni.
+Art.
+
+2 5)
+
 Art. 3
 Il detentore di un veicolo è tenuto a indicare alla Polizia chi ha guidato il Obbligo di inforveicolo oppure a chi egli l'ha affidato. Questo obbligo di informazione de- mazione
-cade se è adempiuto il presupposto del diritto di non deporre ai sensi della
-legge sulla giustizia penale. 5)
+cade se è adempiuto il presupposto del diritto di non deporre ai sensi del
+Codice di procedura penale. 6)
 Art. 4
 La Polizia può far rimuovere a spese del detentore, rispettivamente del Rimozione di
 conducente i veicoli che ostacolano la circolazione o che sono stati veicoli
+posteggiati illecitamente, se costui non può essere raggiunto in tempo
+utile.
 
 1) PGC 2007/2008, 581
 2) CSC 110.100
 3) RS 741.01
 4) Pagina 793
-5) CSC 350.000
+5) Abrogazione giusta numero 26 dell'appendice alla LACPP, FUC 2010, 2472;
 
-1.1.2009
+entrata in vigore il 1° gennaio 2011
+6) RS 312.0
+
+1.1.2011
 
 1
 
 870.100
 
 Legge d'applicazione della legge federale sulla circolazione stradale
-posteggiati illecitamente, se costui non può essere raggiunto in tempo
-utile.
 
 Viaggi di servizio
 
@@ -70,8 +73,6 @@ procedure
 Autorizzazioni di
 accesso
 
-2
-
 Regolazione del traffico
 
 Art. 6
@@ -82,7 +83,7 @@ e altre disposizioni in materia di regolazione del traffico su strade cantonali.
 Il comune deve essere preventivamente sentito se una regolazione su una
 strada cantonale interessa anche strade comunali.
 Art. 7
-Il comune regola la circolazione locale sulle strade comunali. Provvedimenti alla circolazione sottostanno all'approvazione dell'autorità cantonale.
+1)Il comune regola la circolazione locale sulle strade comunali, ad eccezione delle limitazioni della velocità. Provvedimenti alla circolazione sottostanno all'approvazione dell'autorità cantonale.
 2
 Provvedimenti alla circolazione con segnali di prescrizione o precedenza
 necessitano una previa approvazione dell'autorità cantonale. Una volta
@@ -107,7 +108,13 @@ atto normativo.
 2
 Per il rilascio dell'autorizzazione può essere riscossa una tassa.
 3
-L'autorizzazione per veicoli a motore pesanti può essere vincolata al versamento di contributi per le spese di manutenzione supplementari a se1.1.2009
+L'autorizzazione per veicoli a motore pesanti può essere vincolata al versamento di contributi per le spese di manutenzione supplementari a se1) Testo giusta numero 26 dell'appendice alla LACPP, FUC 2010, 2472; entrato in
+
+vigore il 1° gennaio 2011
+
+2
+
+1.1.2011
 
 Legge d'applicazione della legge federale sulla circolazione stradale
 
@@ -155,11 +162,12 @@ Cantone;
 d) un veicolo per detentore, se per problemi di salute permanenti egli
 stesso o i suoi congiunti dipendono da esso e se viene utilizzato
 prevalentemente per questi problemi.
-Art. 13
+Art.
+13
 1
 L'imposta di circolazione viene ridotta fino al 50 percento per:
 
-1.1.2009
+1.1.2011
 
 Riduzione
 dell'imposta
@@ -196,59 +204,26 @@ IV.
 Comminatoria di
 pena
 
-Competenza
-1. Autorità giudiziaria
-
-2. Autorità cantonale
-
-4
-
-Disposizioni penali e procedura
-
 Art. 15
 1
 Le contravvenzioni a disposizioni della presente legge o a norme emanate in base alla stessa vengono punite con la multa fino a 1 000 franchi.
 2
-Le contravvenzioni a prescrizioni di circolazione comunali approvate
-vengono punite con la multa fino a 500 franchi, in caso di recidiva fino a
-2 000 franchi. Se devono essere giudicate fattispecie elencate nell'elenco
-delle multe dell'ordinanza concernente le multe disciplinari, fanno stato
-gli importi fissati in quest'ultima.
-Art. 16
-Le contravvenzioni a disposizioni della legislazione federale sulla circolazione stradale vengono giudicate dal giudice ordinario, se non è competente un'autorità cantonale.
-Art. 17
-1
-Le contravvenzioni a norme cantonali sulla circolazione e a quelle elencate nell'elenco delle multe dell'ordinanza concernente le multe disciplinari vengono giudicate da un'autorità cantonale.
-2
-Essa punisce anche contravvenzioni di lieve entità ai sensi degli articoli
-90 numero 1, 92 capoverso 1, 93 numero 2, 95 numero 1, 96 numero 1, 98
+... 1)
+Art.
 
-1.1.2009
-
-Legge d'applicazione della legge federale sulla circolazione stradale
-
-870.100
-
-e 99 LCStr, 1) nonché contravvenzioni alle relative ordinanze e direttive
-del Consiglio federale, se non vi è da giudicare contemporaneamente un
-incidente stradale o un altro grave reato.
-Art. 18
-1
-Le contravvenzioni a regolazioni locali del traffico approvate vengono 3. Autorità comugiudicate dalla sovrastanza comunale o dall'autorità comunale competente nale
-in base alla legislazione comunale, se non si è contemporaneamente
-verificata una contravvenzione ad altre disposizioni il cui giudizio rientri
-nella competenza del giudice penale o dell'autorità cantonale.
-2
-Per la procedura fanno stato le disposizioni della legge sulla giustizia penale 2) relative alla procedura penale dinanzi ad autorità amministrative,
-fatte salve le disposizioni speciali della Confederazione concernenti la
-procedura della multa disciplinare.
-Art. 19
-La procedura della multa disciplinare viene attuata dalla Polizia canto- Procedura della
+Procedura della
 multa disciplinare
-nale e dai comuni autorizzati.
 nella circolazione
+stradale
+
+Disposizioni penali e procedura
+
+16 – 18 2)
+
+Art. 19
+La procedura della multa disciplinare viene attuata dalla Polizia cantonale e dai comuni autorizzati.
 2
-Il Dipartimento stabilisce quali comuni vengono autorizzati e in quale stradale
+Il Dipartimento stabilisce quali comuni vengono autorizzati e in quale
 misura.
 3
 A seconda delle necessità, dietro indennizzo la Polizia cantonale organizza per i comuni corsi d'istruzione sull'applicazione della procedura
@@ -256,66 +231,69 @@ della multa disciplinare. La frequenza del corso di base e dei corsi di
 aggiornamento è obbligatoria.
 1
 
+1) Abrogazione giusta numero 26 dell'appendice alla LACPP, FUC 2010, 2472;
+
+entrata in vigore il 1° gennaio 2011
+2) Abrogazione giusta numero 26 dell'appendice alla LACPP, FUC 2010, 2472;
+
+entrata in vigore il 1° gennaio 2011
+
+4
+
+1.1.2011
+
+Legge d'applicazione della legge federale sulla circolazione stradale
+
 V.
+
+870.100
 
 Rimedi giuridici
 
 Art. 20
-Le decisioni di comuni che sulla base dell'articolo 7 capoverso 4 sono Rimedi giuridici
-al
-autorizzati alla regolazione del traffico e alla posa della segnaletica auto- 1.Ricorso
+Le decisioni di comuni che sulla base dell'articolo 7 capoverso 4 sono Ricorso al1)
 Governo
-nome possono essere impugnate direttamente con ricorso al Governo.
-Art. 21
-Le decisioni su ricorso del Dipartimento nelle procedure per provvedi- 2. Appello al Trimenti amministrativi possono essere impugnate con appello al Tribunale bunale cantonale
-cantonale in virtù dell'articolo 141 e segg. LGP° 3).
+autorizzati alla regolazione del traffico e alla posa della segnaletica autonome possono essere impugnate direttamente con ricorso al Governo.
+Art.
 
-1) RS 741.01
-2) CSC 350.000
-3) CSC 350.000
-
-1.1.2009
-
-5
-
-870.100
-
-Legge d'applicazione della legge federale sulla circolazione stradale
+21 2)
 
 VI.
-Modifiche di atti
-normativi
 
 Disposizioni finali
 
 Art. 22
-La legge stradale del Cantone dei Grigioni del 1° settembre 2005
+La legge stradale del Cantone dei Grigioni del 1° settembre 2005 Modifiche di atti
+normativi
 (CSC 807.100) è modificata come segue:
 Art. 57
 Abrogato
 Art. 61 cpv. 1 lett. e)
 Abrogata
-
-Diritto transitorio
-
-Referendum,
-entrata in vigore
-
 Art. 23
 1
-Le procedure pendenti vengono portate a termine secondo il diritto
+Le procedure pendenti vengono portate a termine secondo il diritto Diritto transitorio
 precedente anche dopo l'entrata in vigore della presente legge.
 2
 La procedura di impugnazione si conforma al nuovo diritto, se al momento della sua entrata in vigore non è ancora scaduto il termine di impugnazione.
 Art. 24
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo 3).
 2
-Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore 4) della presente legge.
 
-1) Il termine di referendum è scaduto inutilizzato il 17 settembre 2008
-2) Posta in vigore il 1° gennaio 2009 con DG dell'8 dicembre 2008
+Referendum,
+entrata in vigore
 
-6
+1) Testo giusta numero 26 dell'appendice alla LACPP, FUC 2010, 2472; entrato in
 
-1.1.2009
+vigore il 1° gennaio 2011
+2) Abrogazione giusta numero 26 dell'appendice alla LACPP, FUC 2010, 2472;
+
+entrata in vigore il 1° gennaio 2011
+3) Il termine di referendum è scaduto inutilizzato il 17 settembre 2008
+4) Posta in vigore il 1° gennaio 2009 con DG dell'8 dicembre 2008
+
+1.1.2011
+
+5
