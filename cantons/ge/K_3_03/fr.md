@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178703/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -54,11 +54,11 @@ a) le directeur de la direction générale de la santé;
 b) le médecin cantonal;
 c) le pharmacien cantonal;
 d) le procureur général et le président du tribunal tutélaire, et les suppléants désignés par eux parmi des magistrats du pouvoir judiciaire. Ils assistent de droit aux séances de la
-commission de surveillance pour tous les dossiers concernant l'application de l'article 1, alinéa 2, lettre b, de la présente loi A ce titre, ils peuvent s'adresser aux institutions de
+commission de surveillance pour tous les dossiers concernant l'application de l'article 1, alinéa 2, lettre b, de la présente loi. A ce titre, ils peuvent s'adresser aux institutions de
 santé pour s'informer des dossiers dont ils sont saisis.
 4 Lorsque la nature de l'affaire le justifie, la commission de surveillance peut, de cas en cas, associer à ses travaux, avec droit de vote, tout autre praticien ou spécialiste de la branche
 concernée par l'affaire en cause.
-5 Lorsque la commission de surveillance est saisie conformément à l’article 7, alinéa 1, lettres c à f de la présente loi, elle peut faire appel à un psychiatre figurant sur la liste établie à
+5 Lorsque la commission de surveillance est saisie conformément à l’article 7, alinéa 1, lettres c à f, de la présente loi, elle peut faire appel à un psychiatre figurant sur la liste établie à
 cet effet par le Conseil d’Etat, lequel a droit de vote.
 6 Pour les affaires vétérinaires, le vétérinaire cantonal assiste aux séances, sans droit de vote.
 Art. 4 Nomination
@@ -88,15 +88,16 @@ avril 2006.
 2 En cas de concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de la santé et la loi sur l’information du public, l’accès aux
 documents et la protection des données personnelles, du 5 octobre 2001, la commission de surveillance statue sur l’ensemble des griefs et prétentions fondés sur l’une ou l’autre de
 ces lois selon les dispositions de procédure de la présente loi. Les compétences de la commission du secret professionnel, instituée par la loi sur la santé, du 7 avril 2006, sont
-réservées. Le Tribunal administratif doit cependant inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
+réservées. La chambre administrative de la Cour de justice(5) doit cependant inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de
+recours.(2)
 3 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente
 pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts.(2)
 4 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat. (2)
 
 Titre III Procédure
 Chapitre 1 Règles générales
-Art. 8 Saisine de la commission de surveillance
 
+Art. 8 Saisine de la commission de surveillance
 1 La commission de surveillance peut se saisir d'office ou être saisie par le dépôt d’une plainte émanant du patient concerné. Cette plainte peut également émaner de son représentant
 thérapeutique au sens de la loi sur la santé, du 7 avril 2006, ou de son représentant légal (ci-après : personne habilitée à décider des soins en son nom).
 2 La commission de surveillance peut également être saisie par une dénonciation du département, des professionnels de la santé, des institutions de la santé, d'autres autorités ou de
@@ -121,14 +122,14 @@ Art. 12 Huis clos
 La commission de surveillance, son bureau, ses sous-commissions, ses délégations et l'instance de médiation siègent à huis clos.
 Art. 13 Autres règles de procédure
 1 Un règlement particulier détermine le fonctionnement de la commission de surveillance et de son instance de médiation.
-2 Le patient peut, au besoin, être mis au bénéfice de l'assistance juridique conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+2 L’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985. (4)
 3 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, est applicable.
 
 Chapitre II Classement
 Art. 14 Plaintes
 Le bureau peut classer, sans instruction préalable et par une décision sommairement motivée, les plaintes qui sont manifestement irrecevables ou mal fondées.
 Art. 15 Dénonciations
-Lebureau peut également classer les dénonciations manifestement mal fondées, ainsi que celles dont l'objet ne peut être déterminé ou se situe hors du champ de compétences de la
+Le bureau peut également classer les dénonciations manifestement mal fondées, ainsi que celles dont l'objet ne peut être déterminé ou se situe hors du champ de compétences de la
 commission de surveillance. Il en informe le dénonciateur par simple avis. Il détermine s'il y a lieu d'informer les personnes mises en cause de la dénonciation et de son classement.
 
 Chapitre III Médiation
@@ -177,14 +178,15 @@ Art. 21 Notification de la décision
 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation par la commission de surveillance. Il est tenu compte, à cet égard, de tous les intérêts publics et
 privés en présence, notamment, s'il y a lieu, du secret médical protégeant des tiers.
 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière appropriée de l’issue de la procédure concernant l’un de ses employés.
-Art. 22 Recours
 
-1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours au Tribunal administratif, lequel a accès au
-dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles il a ainsi accès.(2)
+Art. 22 Recours
+1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours à la chambre administrative de la Cour de
+justice(5), laquelle a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a
+ainsi accès.(2)
 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
 3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de
-santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, le Tribunal administratif doit inviter le préposé cantonal à
-la protection des données et à la transparence à participer à la procédure de recours. (2)
+santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la chambre administrative de la Cour de justice (5) doit
+inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
 
 Chapitre V Délégations
 Art. 23 Composition
@@ -211,22 +213,24 @@ a) la commission de surveillance statue sur recours sur les décisions d'admissi
 b) la commission de surveillance statue d'office sur les décisions refusant la sortie;
 c) la commission de surveillance statue sur les demandes d'interdiction ou de levée des mesures de contrainte.
 De même, la commission de surveillance procède à l'audition du médecin qui a refusé la sortie et de celui qui a imposé les mesures de contraintes.
-2 Les recours interjetés en vertu de l’article 7, alinéa 1, lettre d de la présente loi se font sous forme de simples requêtes.
+2 Les recours interjetés en vertu de l’article 7, alinéa 1, lettre d, de la présente loi se font sous forme de simples requêtes.
 3 Lorsque les délégations statuent sur le maintien de l’admission non volontaire en vertu de l'article 10 de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006, ou en
-tant qu’organe de recours en vertu des articles 9, alinéa 1 et 12 alinéa 3 de ladite loi ou encore lorsqu’elle statue sur une demande d’interdiction ou de levée des mesures de contrainte
-en vertu de l’article 51, alinéa 2 de la loi sur la santé, du 7 avril 2006, elle doit se prononcer dans les 3 jours ouvrables. Dès réception de la demande, la délégation décide si elle a effet
-suspensif.
+tant qu’organe de recours en vertu des articles 9, alinéa 1, et 12, alinéa 3, de ladite loi ou encore lorsqu’elle statue sur une demande d’interdiction ou de levée des mesures de
+contrainte en vertu de l’article 51, alinéa 2, de la loi sur la santé, du 7 avril 2006, elle doit se prononcer dans les 3 jours ouvrables. Dès réception de la demande, la délégation décide si
+elle a effet suspensif.
 Art. 30 Recours
-1 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettres c à e, de la présente loi peuvent faire l'objet d'un recours à la Cour de justice dans un délai de 10
-jours, laquelle a accès au dossier médical du patient concerné.
-2 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettre f, de la présente loi peuvent faire l’objet d’un recours au Tribunal administratif dans un délai de 10
-jours, lequel a accès au dossier médical du patient concerné.
+1 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettres c à e, de la présente loi peuvent faire l'objet d'un recours à la chambre civile de la Cour de justice
+
+(5)
+
+dans un délai de 10 jours, laquelle a accès au dossier médical du patient concerné.
+2 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettre f, de la présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de
+justice(5) dans un délai de 10 jours, laquelle a accès au dossier médical du patient concerné.
 3 Les proches de la personne concernée ont également qualité pour recourir.
-4 Lorsqu'ils sont saisis d'un recours fondé sur l'article 7, alinéa 1, lettres d à f, de la présente loi, la Cour de justice et le Tribunal administratif doivent convoquer les parties dans les 3
-jours ouvrables et statuer à bref délai. Dans les autres cas, le délai de convocation est porté à 30 jours au plus.
-5 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice ou du Tribunal administratif. En cas de demande d'effet suspensif, la Cour de justice et le Tribunal
-administratif doivent statuer dans les 3 jours ouvrables sur cette requête lorsqu'ils sont saisis d'un recours fondé sur l'article 7, alinéa 1, lettres d à f de la présente loi. Dans les autres
-cas, la Cour de justice et le Tribunal administratif doivent statuer dans les 30 jours.
+4 Lorsqu'elle est saisie d'un recours fondé sur l'article 7, alinéa 1, lettres d à f, de la présente loi, la Cour de justice (5) doit convoquer les parties dans les 3 jours ouvrables et statuer à
+bref délai. Dans les autres cas, le délai de convocation est porté à 30 jours au plus.
+5 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice (5). En cas de demande d'effet suspensif, la Cour de justice (5) doit statuer dans les 3 jours ouvrables
+sur cette requête lorsqu'elle est saisie d'un recours fondé sur l'article 7, alinéa 1, lettres d à f, de la présente loi. Dans les autres cas, la Cour de justice(5) doit statuer dans les 30 jours.
 
 Titre IV Dispositions finales et transitoires
 Art. 31 Dispositions d'application
@@ -265,11 +269,17 @@ Entrée en vigueur
 01.01.2010
 
 18.05.2010
+26.09.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 7/1b, 19
 2. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 22/3;
 n.t. : 22/1
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+4. n.t. : 13/2
+5. n.t. : rectification selon 7C/1, B 2 05 (7/2, 22/1, 22/3, 30/1, 30/2, 30/4, 30/5)
