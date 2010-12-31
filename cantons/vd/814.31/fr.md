@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.31"
 title: "LOI sur la protection des eaux contre la pollution"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/22b81c43-279c-40c5-918d-665ad653f4ee/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7dc86501-328b-4f7e-8f0e-270a12f0c47c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21716"
 format: "portal-html"
 ---
@@ -499,13 +499,13 @@ décrète
 
 ###### Art. 73 Pénalités[^79]
 
-<sup>1</sup> Celui qui, sans qu'il y ait délit au sens des articles 37 à 39 de la loi fédérale ou infraction punissable en application du Code pénal au sens de l'article 41 de la loi fédérale, contrevient à la présente loi, aux règlements d'application cantonaux, aux règlements communaux ou aux décisions fondées sur ces lois et règlements est passible des peines prévues par l'article 40 de la loi fédérale. La poursuite a lieu conformément à la loi sur les contraventions, et, dans les cas visés par les articles 37 à 39 et 41 de la loi fédérale, conformément aux dispositions du Code de procédure pénale.
+<sup>1</sup> Toute infraction à la présente loi qui n'est pas réprimée par le droit fédéral est passible d'une amende.
 
-<sup>2</sup> Elle est sans préjudice du droit de l'Etat ou de la commune d'exiger la réparation du dommage causé par l'auteur de l'infraction.
+<sup>2</sup> Elle est poursuivie conformément à la loi sur les contraventions.
 
 ###### Art. 74 Hypothèque légale[^80]
 
-<sup>1</sup> Les taxes, redevances, impôts et contributions prévus aux articles 65, 66 et 67 ci-dessus, ainsi que le remboursement des frais avancés par l'Etat ou la commune en vertu des articles 34 et 72 de la présente loi sont garantis par une hypothèque légale privilégiée, conformément aux articles 188 et 190 de la loi d'introduction du Code civil.
+<sup>1</sup> Les créances de l'Etat résultant de la présente loi, ainsi que le remboursement des frais assurés par l'Etat pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois.
 
 <sup>2</sup> Dans le cas des articles 34 et 72 ci-dessus, la durée de l'hypothèque légale est de dix ans.
 
