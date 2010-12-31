@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177401/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Art. 5 Statut juridique
 2 Ils sont responsables des actes commis par leurs employés dans l’exercice de leur activité, même s’il s’agit d’un membre du personnel nommé ou employé par l’Etat de Genève. (8)
 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, s’applique.(11)
 3 Ils sont placés sous la surveillance et le contrôle du Conseil d’Etat, et plus spécialement du département auquel ressortit la santé publique (ci-après : département). Les compétences
-du département de l’instruction publique, de la culture et du sport (33) en matière d’enseignement et de recherche sont réservées.
+du département de l’instruction publique, de la culture et du sport (34) en matière d’enseignement et de recherche sont réservées.
 4 Les budgets, les comptes rendus, les tarifs d’hospitalisation et ceux des soins et des prestations médico-ambulatoires, la nomination et la révocation des employés principaux, les
 règlements internes et statut du personnel doivent être approuvés par le Conseil d’Etat.(8)
 5 Le Conseil d’Etat dresse la liste des employés principaux.
@@ -113,7 +113,7 @@ Art. 9 (25) Secret de fonction
 1 Les conseils d’administration, les directeurs et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au
 secret professionnel institué par l’article 321 du code pénal.(30)
 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux
-documents et la protection des données personnelles(34), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+documents et la protection des données personnelles(35), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les
 limites nécessaires à l’administration des soins et à leur facturation.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
@@ -121,7 +121,7 @@ limites nécessaires à l’administration des soins et à leur facturation.
 dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent
 témoigner que dans le cadre de l’autorisation reçue.
 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+7 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (32)
 8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son
 président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 9 L’accès des personnes soignées dans un établissement public médical aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la
@@ -137,9 +137,9 @@ Les établissements publics médicaux appliquent les dispositions de la loi sur 
 Art. 11 Limite d’âge
 1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans.
 2 Afin de conserver la collaboration d'un membre de leur personnel difficilement remplaçable à brève échéance, et avec son accord, les conseils d'administration peuvent autoriser,
-dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.(32)
+dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.(33)
 3 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur
-l’université, du 13 juin 2008. (32)
+l’université, du 13 juin 2008. (33)
 Art. 11A(3) Pratique privée
 Bénéficiaires(22)
 
@@ -167,7 +167,7 @@ Ressources
 
 2 Les ressources des établissements se composent :
 a) du produit de la facturation des frais relatifs aux services dispensés;
-b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (33);
+b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
 c) des revenus du patrimoine;
 d) d’une subvention d’exploitation et d’une subvention d’investissement fixées chaque année par le Grand Conseil dans le cadre de la loi sur les dépenses et les recettes du
 canton de Genève.
@@ -257,8 +257,8 @@ Conseil d’Etat prévu par l’article 38 de cette loi institue une commission 
 4 A titre exceptionnel et sur proposition du conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier
 n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université
 n'envisage pas la création d'un poste professoral.
-5 Les médecins chefs de service sont engagés pour un premier mandat de trois ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un
-préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4
+5 Les médecins chefs de service sont engagés pour un premier mandat de 3 ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un
+préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(35), du 4
 décembre 1997, est applicable pour le surplus.
 
 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie
@@ -386,6 +386,24 @@ a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du ti
 20. n.t. : 17A/5
 21. n.t. : 17C/6
 22. n. : 11B; n.t. : 11/A (note)
+23. n. : 2/2e
+24. n. : 17E/2;
+n.t. : 10A, 17A/1c, 17C/1, 17C/6;
+a. : 11A/4
+25. n.t. : 9
+26. n. : 21A bis; a. : 21A/2
+27. n.t. : 6/4
+28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
+n.t. : 20/1a
+29. n.t. : rectification selon 7C/1, B 2 05 (17B)
+30. n. : 9A;
+n.t. : 9/1, 9/9, 10A, 17;
+a. : chap. VIII, 17A-17E
+31. n.t. : 11/2, 21A bis/3
+32. n.t. : 9/7
+33. n. : (d. : 11/2 >> 11/3) 11/2
+34. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
+35. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5)
 
 15.09.1988
 
@@ -418,17 +436,18 @@ a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du ti
 
 23.03.1995
 14.09.1995
-21.02.19976
-11
-21.01.200026
+21.02.1997
+21.01.2000
 11.05.2001
 
 13.05.1995
 11.11.1995
 12.04.1997
+18.03.2000
+01.09.2001
 
 05.10.2001
-25.10.200239
+25.10.2002
 18.03.2005
 15.12.2005
 
@@ -437,18 +456,20 @@ a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du ti
 14.05.2005
 14.02.2006
 
-28.02.200652
+28.02.2006
 07.04.2006
 
 28.02.2006
 01.09.2006
 
 13.06.2008
+27.08.2009
 07.05.2010
 18.05.2010
 31.08.2010
 
 17.03.2009
+01.01.2011
 06.07.2010
 18.05.2010
 31.08.2010
@@ -457,25 +478,4 @@ a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
 Modifications :
 
-23. n. : 2/2e
-24. n. : 17E/2;
-n.t. : 10A, 17A/1c, 17C/1, 17C/6;
-a. : 11A/4
-25. n.t. : 9
-26. n. : 21A bis; a. : 21A/2
-27. n.t. : 6/4
-28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
-n.t. : 20/1a
-29. n.t. : rectification selon 7C/1, B 2 05 (17B)
-30. n. : 9A;
-n.t. : 9/1, 9/9, 10A, 17;
-a. : chap. VIII, 17A-17E
-31. n.t. : 11/2, 21A bis/3
-32. n. : (d. : 11/2 >> 11/3) 11/2
-33. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
-34. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5)
-
 01.01.1988
-
-18.03.2000
-01.09.2001
