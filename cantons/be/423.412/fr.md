@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117596/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 28 octobre 2009
 
 Ordonnance
-sur la Sous-conférence de Berne-Mittelland pour l’encouragement des
+sur la Sous-conférence de Berne-Mittelland pour l'encouragement des
 activités culturelles (OSCC Berne-Mittelland)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 13c, l’article 13g et l’article 17 de la loi du 11 février 1975 sur l’encouragement des activités
+vu l'article 13c, l'article 13g et l'article 17 de la loi du 11 février 1975 sur l'encouragement des activités
 culturelles (LEAC) [RSB 423.11],
-sur proposition de la Direction de l’instruction publique,
+sur proposition de la Direction de l'instruction publique,
 arrête:
 
 Art. 1
@@ -126,18 +126,44 @@ le président: Käser
 le chancelier: Nuspliger
 Annexe 1
 à l'article 1
-Font partie de la Sous-conférence de Berne-Mittelland pour l’encouragement des activités culturelles les
+Font partie de la Sous-conférence de Berne-Mittelland pour l'encouragement des activités culturelles les
 communes suivantes:
-1. Berne (commune centrale)
-2. Aarberg
-3. Allmendingen
-4. Bäriswil
-5. Bätterkinden
-6. Belp
-7. Belpberg
+1.
 
-8. Biglen
-9. Bolligen
+Berne (commune centrale)
+
+2.
+
+Aarberg
+
+3.
+
+Allmendingen
+
+4.
+
+Bäriswil
+
+5.
+
+Bätterkinden
+
+6.
+
+Belp
+
+7.
+
+Belpberg
+
+8.
+
+Biglen
+
+9.
+
+Bolligen
+
 10. Bowil
 11. Bremgarten bei Bern
 12. Büren zum Hof
@@ -195,6 +221,7 @@ communes suivantes:
 63. Schalunen
 64. Schlosswil
 65. Schüpfen
+65a. Schwarzenburg [Introduit le 1. 12. 2010]
 66. Seedorf
 67. Stettlen
 68. Tägertschi
@@ -202,7 +229,7 @@ communes suivantes:
 70. Trimstein
 71. Urtenen-Schönbühl
 72. Vechigen
-73. Wahlern
+73. ... [Abrogé le 1. 12. 2010]
 74. Wald (BE)
 75. Walkringen
 76. Wichtrach
@@ -215,3 +242,6 @@ communes suivantes:
 Appendice
 28.10.2009 O
 ROB 09–136; en vigueur dès le 1. 1. 2010
+Modification
+1.12.2010 O
+ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
