@@ -4,18 +4,17 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20090525-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFI
 sur les boissons alcooliques1
-du 23 novembre 2005 (Etat le 25
 
 817.022.110
 
-mai 2009)
+du 23 novembre 2005 (Etat le 1er janvier 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -343,7 +342,7 @@ dénomination spécifique, le nom ou la raison sociale et l’adresse du product
 
 d.
 
-les indications requises à l’art. 8, al. 1, let. i, n, o et q de l’ordonnance du
+les indications requises à l’art. 2, al. 1, let. i, n, o et q de l’ordonnance du
 DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)15;
 
 e.16 les indications requises à l’art. 8 OEDAl.
@@ -2255,7 +2254,8 @@ Disposition transitoire de la modification du 7 mars 200860
 Les vins issus des vendanges 2008 ou antérieures à 2008 et non conforme aux modifications du 7 mars 2008 de la présente ordonnance peuvent être élaborés et étiquetés selon l’ancien droit. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
 
 Disposition transitoire de la modification du 11 mai 200961
-Les vins non conformes aux modifications du 11 mai 2009 de la présente ordonnance peuvent être étiquetées selon l’ancien droit jusqu’au 31 décembre 2010. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks.
+Les vins non conformes aux modifications du 11 mai 2009 de la présente ordonnance peuvent être étiquetés selon l’ancien droit jusqu’au 30 juin 2012. Ils peuvent
+être remis au consommateur jusqu’à épuisement des stocks.
 
 58
 59
@@ -2267,7 +2267,7 @@ Les vins non conformes aux modifications du 11 mai 2009 de la présente ordonnan
 [RO 1999 1848]
 RO 2006 4967
 RO 2008 1017
-RO 2009 2021
+RO 2010 6391
 
 Boissons alcooliques
 

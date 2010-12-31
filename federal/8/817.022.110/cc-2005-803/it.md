@@ -4,8 +4,8 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle bevande alcoliche"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20090525-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle bevande alcoliche
 
 817.022.110
 
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 nonché 27 capoverso 3
@@ -902,7 +902,6 @@ naturidentici.
 in massa.
 26
 27
-
 28
 29
 
@@ -910,7 +909,6 @@ in massa.
 
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1017).
 Specie di frutto o di bacca.
-
 Contenuto minimo di succo di frutti o di bacche.
 Specie di frutto o di bacca.
 
@@ -2159,10 +2157,9 @@ alle modifiche del 7 marzo 2008 della presente ordinanza possono essere elaborat
 ed etichettati secondo il diritto anteriore. Possono essere consegnati ai consumatori
 fino a esaurimento delle scorte.
 
-Disposizione transitoria alla modifica dell'11 maggio 200956
-I vini non conformi alle modifiche dell'11 maggio 2009 della presente ordinanza
-possono essere etichettati secondo il diritto previgente fino al 31 dicembre 2010.
-Possono essere consegnati ai consumatori sino a esaurimento delle scorte.
+Disposizione transitoria della modifica dell’11 maggio 200956
+I vini non conformi alle modifiche dell’11 maggio 2009 della presente ordinanza
+possono essere etichettati secondo il diritto anteriore fino al 30 giugno 2012. Possono essere consegnati ai consumatori sino a esaurimento delle scorte.
 
 54
 55
@@ -2170,7 +2167,7 @@ Possono essere consegnati ai consumatori sino a esaurimento delle scorte.
 
 RU 2006 4967
 RU 2008 1017
-RU 2009 2021
+RU 2010 6391
 
 29
 
